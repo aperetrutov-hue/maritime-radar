@@ -96,6 +96,7 @@ def fetch(window="1d", extra=()):
             src = name
             if name is None:  # Google News: "Headline - Source"
                 src = (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
+                if src and title.endswith(" - " + src): title = title[: -len(src) - 3]
                 while " - " in title and title.rsplit(" - ", 1)[1].strip() in (src, "ABC News", "CBS News", "NBC News", "AP News", "Yahoo"):
                     title = title.rsplit(" - ", 1)[0]
                 if " - " in title and len(title.rsplit(" - ", 1)[1]) < 30: title = title.rsplit(" - ", 1)[0]
@@ -159,9 +160,11 @@ For every item return one JSON object:
 - "politics_only": true if it is only politics/policy/business with no event a viewer would watch
 - "us_related": true if US people, US ships/ports/waters, US cruise lines, or a story US viewers follow
 - "breaking": true only for a sudden event happening now: collision, sinking, capsizing, grounding, fire, rescue,
-  missing people, ship stranded/stuck, bridge strike, or a major report on a famous accident just released
+  missing people, ship stranded/stuck, bridge strike, or a major report on a famous accident just released.
+  FALSE for look-backs, anniversaries, trials and follow-ups of events that happened days or months ago.
 - "story_key": stable short kebab-case name of the STORY (not the article). Items about the same event MUST share
-  one key. Reuse a key from KNOWN STORIES when it is the same story.
+  one key. Reuse a key from KNOWN STORIES only when it is truly the same event (same ship, place and date);
+  a different accident gets a new key even if it looks similar.
 - "topic": 2-5 plain words naming the story for a human, e.g. "Dali bridge strike"
 - "names": ship names and people central to the story (max 4)
 - "score": 0-100 value for the channel: US connection, drama, famous name (Titanic, Concordia, Carnival,
@@ -232,6 +235,9 @@ def remember(it, c, hot_key):
     s["us"] |= bool(c.get("us_related")); s["breaking"] |= bool(c.get("breaking"))
     s["hot"] = hot_key
     if it["source"] not in s["sources"]: s["sources"].append(it["source"])
+    s.setdefault("recent", []).append({"source": it["source"], "published": it["published"],
+                                       "trade": it["source"] in CFG["feeds"]})
+    s["recent"] = [r for r in s["recent"] if NOW - parse(r["published"]) < timedelta(hours=12)][-20:]
     s["names"] = list(dict.fromkeys(s["names"] + (c.get("names") or [])))[:6]
     s["headlines"] = (s["headlines"] + [it["title"]])[-6:]
     stories[key] = s
@@ -305,8 +311,11 @@ def run_alerts():
         if c.get("politics_only") or it["id"] in day.get("fallback_sent", []): continue
         stories = load("stories.json", {})
         recently = s["alerted"] and NOW - parse(s["alerted"]) < timedelta(days=3)
-        if c.get("breaking") and c["score"] >= CFG["alert"]["min_score"] and not recently:
-            kind = "update" if hot_key else "us" if c.get("us_related") else "world"
+        # Google News sometimes re-dates old articles: alert only when a trade site or 2+ outlets report it now
+        rec = s.get("recent", [])
+        confirmed = any(r["trade"] for r in rec) or len({r["source"] for r in rec}) >= 2
+        if s["breaking"] and s["score"] >= CFG["alert"]["min_score"] and not recently and confirmed:
+            kind = "update" if hot_key else "us" if s["us"] else "world"
             tg(alert_text(it, c, kind), preview=True)
             s["alerted"] = iso(NOW)
             day["alerts"].append({"title": it["title"], "link": it["link"], "story": c["story_key"],
@@ -390,9 +399,9 @@ Rules:
 Return JSON: {{"picks":[{{"key":"...","label":"...","posted":0,"why":"...","angle":"...","yt_query":"..."}}],
 "also":["..."]}}"""
 
-def run_morning(send=True):
+def run_morning(send=True, force=False):
     day = daily()
-    if send and day["morning_sent"]: print("morning already sent"); return
+    if send and day["morning_sent"] and not force: print("morning already sent"); return
     stories = load("stories.json", {})
     cands = []
     for key, s in stories.items():
@@ -496,8 +505,9 @@ if __name__ == "__main__":
         loc = NOW.astimezone(TZ)
         hh, mm = map(int, CFG["morning_time"].split(":"))
         # cron fires at two UTC times to cover summer/winter time; only the one near 08:45 local sends
-        if "--force" in sys.argv or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or loc.replace(hour=hh, minute=mm) - timedelta(minutes=20) <= loc < loc.replace(hour=hh, minute=mm) + timedelta(hours=3):
-            run_morning()
+        forced = "--force" in sys.argv or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+        if forced or loc.replace(hour=hh, minute=mm) - timedelta(minutes=20) <= loc < loc.replace(hour=hh, minute=mm) + timedelta(hours=3):
+            run_morning(force=forced)
         else: print("not morning in Vilnius yet:", loc)
     elif mode == "preview": run_morning(send="--send" in sys.argv)
     elif mode == "init": run_init()
