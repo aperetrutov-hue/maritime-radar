@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -2084,6 +2084,20 @@
    "story": "stamford-bicyclist-car-collision",
    "title": "Bicyclist in critical condition after collision with car in Stamford, driver charged",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "inwood-gasoline-tanker-rollover",
+   "title": "Georgia woman identified as driver killed in massive gasoline tanker explosion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-tanker-accident-india",
+   "title": "Student among 11 killed after tanker overturns on autorickshaw in Jharkhand",
+   "us": false
   }
  ],
  "learned": [
