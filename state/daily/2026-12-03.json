@@ -1,8 +1,74 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Spanish frigate joins EU's first boarding of 'shadow fleet' tanker"
+  },
+  {
+   "conf": 90,
+   "reason": "Delivery of naval vessels to the Libyan National Army, connected to ongoing regional armed conflict and factional division in Libya.",
+   "title": "Eastern Libya Forces Commission New Turkish-Built Naval Vessels"
+  },
+  {
+   "conf": 75,
+   "reason": "Return to Suez Canal relates to commercial shipping routes recovering from Red Sea conflict security threats.",
+   "title": "Hapag-Lloyd to make full return to Suez Canal in early 2027, CEO says"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "connor-barwin-team-dinner",
+   "title": "Connor Barwin and Chris Long host fourth annual team dinner",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "slades-ferry-grille-opening",
+   "title": "Despite continued challenges, Slade’s Ferry Grille in Somerset inches closer to opening",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mv-barima-defects-inquiry",
+   "title": "MV Commission of Inquiry told of multiple defects plaguing MV Barima for years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-caribbean-towel-rule",
+   "title": "Royal Caribbean quietly introduces towel rule that has passengers paying $25 extra",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-immersive-experience-houston",
+   "title": "Experience the Titanic’s secrets in Houston until January 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jan-de-nul-cable-vessel",
+   "title": "Jan De Nul Pursues Cable Laying Dominance with World’s Largest Vessel",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }
