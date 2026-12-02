@@ -1544,10 +1544,11 @@
   "headlines": [
    "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
    "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea",
-   "Iranian bulk carrier sinks in Caspian Sea, 15 missing"
+   "Iranian bulk carrier sinks in Caspian Sea, 15 missing",
+   "Ship sinks in Caspian Sea off Iran: 15 people missing — media"
   ],
   "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
-  "last_seen": "2026-12-02T20:16:54+00:00",
+  "last_seen": "2026-12-02T21:17:40+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVN6VVR4cTFfRFlXRHN5SDVvSjg0X2lENlo2U0dYNkpWSnlaZFd4aXo2VFQ1UHhRdkxKTkN1Q1g0dnRYTGZZaXlNNjNrckFpSTBVREVndVJLTVVvTVJiZHFRMWU4VUN0U2FuY0ZVT0FFQVpRSXd0c2IwYy1JTUQzT3JfeVh5VGl1WUQ5d1l1eXVsTDdUd3pyNDdoMENmS0Y4QUViTE9B0gGuAUFVX3lxTE1LLUtsVUlOOHBkUklrUktPVUFqOE9ERlFLYUItZmt6SUZsLXdOaGZGODZOTzBUdS1WY1AtZEcyZER0T21RS2U2S0VNYU5OSWFkMTI2eHRubjdqendxMGtyWWc5U3ZEWDVpdkhxTzFlU0hpSDJjUnkzRXhEM1h1a3ZnM2pKd0hjblNTWTl3ZFdpVlZlempOdnRKdGNPTWhieTF0U3Y3WDFOSGVRWm9WZw?oc=5",
    "published": "2026-12-02T19:38:48+00:00",
@@ -1577,7 +1578,8 @@
   "sources": [
    "The Maritime Executive",
    "NDTV",
-   "TABNAK"
+   "TABNAK",
+   "TengriNews"
   ],
   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
   "topic": "Iranian cargo ship sinks in Caspian Sea",
@@ -7475,6 +7477,39 @@
   "topic": "San Francisco shipwreck oil spill",
   "us": true
  },
+ "san-jose-fatal-car-crash-teen": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T21:17:40+00:00",
+  "headlines": [
+   "Teen driver dies weeks after San Jose crash that left young girl dead"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T21:17:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eNIBjAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eA?oc=5",
+   "published": "2026-12-02T20:23:00+00:00",
+   "title": "Teen driver dies weeks after San Jose crash that left young girl dead"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eNIBjAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eA?oc=5",
+  "names": [],
+  "one_line": "A teen driver died weeks following a fatal car crash in San Jose.",
+  "recent": [
+   {
+    "published": "2026-12-02T20:23:00+00:00",
+    "source": "NBC Bay Area",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NBC Bay Area"
+  ],
+  "title": "Teen driver dies weeks after San Jose crash that left young girl dead",
+  "topic": "San Jose fatal car crash",
+  "us": true
+ },
  "san-juan-harbor-plane-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -8452,30 +8487,37 @@
   "breaking": false,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Aboard History: Titanic Immersive Experience Comes to Houston"
+   "Aboard History: Titanic Immersive Experience Comes to Houston",
+   "Immersive Titanic experience in Houston"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T20:57:22+00:00",
+  "last_seen": "2026-12-02T21:17:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQVl1WDFtR3EwdE9pZi1QNU5yOU04ZnFPQUEtbE5ZQ29VS1BfLXNoQzV2NXcyTzE0M2tmdFhEUjF4TV8yRVVCWkNnSWZzdVRuMWRWYm95WFgyTW5BYnE3Rkt6WXZYQXVYZjVvSlhJVDAtaER1ZjI3U2w5Z1lGZVNjS0tNXzFwSnY5MHBtbUluVW81REhrNnQ0c3QxZ2ZrbTh0VjhfbWlVbFduWloxR0FOc1Q0OV9OSTlUMVdWS1gxTDJwRzBZODc3UXAweGdxMEY1cTFZUFRSOW53cUdNMDFxTjBsYUd3NHpqY25WRFdEbUQ1TEhMTkpJZUxjUTNNTWRKUFYwSXBiaFdoZUs1RzBR?oc=5",
-   "published": "2026-12-02T20:30:25+00:00",
-   "title": "Aboard History: Titanic Immersive Experience Comes to Houston"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbjI1eHU5S21XTmQzRTBBT2cwVlpydGYxSGhFamJLRzgxQ0FxS09xaERJT3ZMTzNJR05IWW95VjlFV2pScnJEUDMyR1k4RUt1dzBXdmt4M1JUTHdkbGxDaWNwZUVTMXBXVG5FZ21yYUVpVVB0Z0xDRjlUZUM?oc=5",
+   "published": "2026-12-02T20:54:33+00:00",
+   "title": "Immersive Titanic experience in Houston"
   },
-  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQVl1WDFtR3EwdE9pZi1QNU5yOU04ZnFPQUEtbE5ZQ29VS1BfLXNoQzV2NXcyTzE0M2tmdFhEUjF4TV8yRVVCWkNnSWZzdVRuMWRWYm95WFgyTW5BYnE3Rkt6WXZYQXVYZjVvSlhJVDAtaER1ZjI3U2w5Z1lGZVNjS0tNXzFwSnY5MHBtbUluVW81REhrNnQ0c3QxZ2ZrbTh0VjhfbWlVbFduWloxR0FOc1Q0OV9OSTlUMVdWS1gxTDJwRzBZODc3UXAweGdxMEY1cTFZUFRSOW53cUdNMDFxTjBsYUd3NHpqY25WRFdEbUQ1TEhMTkpJZUxjUTNNTWRKUFYwSXBiaFdoZUs1RzBR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbjI1eHU5S21XTmQzRTBBT2cwVlpydGYxSGhFamJLRzgxQ0FxS09xaERJT3ZMTzNJR05IWW95VjlFV2pScnJEUDMyR1k4RUt1dzBXdmt4M1JUTHdkbGxDaWNwZUVTMXBXVG5FZ21yYUVpVVB0Z0xDRjlUZUM?oc=5",
   "names": [],
-  "one_line": "A Titanic immersive exhibition opens in Houston.",
+  "one_line": "An immersive Titanic exhibition opens to the public in Houston.",
   "recent": [
    {
     "published": "2026-12-02T20:30:25+00:00",
     "source": "KHOU",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T20:54:33+00:00",
+    "source": "CW39 Houston",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "KHOU"
+   "KHOU",
+   "CW39 Houston"
   ],
-  "title": "Aboard History: Titanic Immersive Experience Comes to Houston",
+  "title": "Immersive Titanic experience in Houston",
   "topic": "Titanic immersive experience Houston",
   "us": true
  },
