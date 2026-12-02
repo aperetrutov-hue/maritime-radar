@@ -606,6 +606,9 @@ def run_morning(send=True, force=False):
             else: lab = ("UPDATE" if fresh_news else "STILL BEST") + f" · story from {dm(began)} · latest news {dm(lat['published'])}"
             if isinstance(p.get("posted"), int) and p["posted"] > 0: lab += f" · you posted {p['posted']}"
             head = lat if old else s  # an old story is shown by its newest development, not by the old headline
+            if "youtu" in head["link"]:  # the story came from the competitor watch: show it as news, not as a video
+                head = {"title": s.get("one_line") or s["topic"],
+                        "link": "https://news.google.com/search?q=" + urllib.parse.quote_plus(s["topic"])}
             L.append(f'{n}. <b><a href="{e(head["link"])}">{e(head["title"])}</a></b>  [{e(lab)}]')
             if p.get("why") or p.get("angle"): L.append(f"   Why: {e(p.get('why'))}   Angle: {e(p.get('angle'))}")
     else:
