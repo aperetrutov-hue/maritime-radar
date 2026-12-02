@@ -1569,23 +1569,25 @@
  },
  "caspian-sea-cargo-ship-sinks-dec-2026": {
   "alerted": "2026-12-02T17:41:33+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-02T20:16:54+00:00",
+  "brk_at": "2026-12-02T23:38:54+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-02T17:41:33+00:00",
   "headlines": [
    "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
    "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea",
    "Iranian bulk carrier sinks in Caspian Sea, 15 missing",
-   "Ship sinks in Caspian Sea off Iran: 15 people missing — media"
+   "Ship sinks in Caspian Sea off Iran: 15 people missing — media",
+   "Cargo ship sinks off Iran’s Anzali port in Caspian storm, nine crew missing",
+   "Cargo ship sank in the Caspian: THERE ARE DEAD PEOPLE"
   ],
   "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
-  "last_seen": "2026-12-02T21:17:40+00:00",
+  "last_seen": "2026-12-02T23:38:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVN6VVR4cTFfRFlXRHN5SDVvSjg0X2lENlo2U0dYNkpWSnlaZFd4aXo2VFQ1UHhRdkxKTkN1Q1g0dnRYTGZZaXlNNjNrckFpSTBVREVndVJLTVVvTVJiZHFRMWU4VUN0U2FuY0ZVT0FFQVpRSXd0c2IwYy1JTUQzT3JfeVh5VGl1WUQ5d1l1eXVsTDdUd3pyNDdoMENmS0Y4QUViTE9B0gGuAUFVX3lxTE1LLUtsVUlOOHBkUklrUktPVUFqOE9ERlFLYUItZmt6SUZsLXdOaGZGODZOTzBUdS1WY1AtZEcyZER0T21RS2U2S0VNYU5OSWFkMTI2eHRubjdqendxMGtyWWc5U3ZEWDVpdkhxTzFlU0hpSDJjUnkzRXhEM1h1a3ZnM2pKd0hjblNTWTl3ZFdpVlZlempOdnRKdGNPTWhieTF0U3Y3WDFOSGVRWm9WZw?oc=5",
-   "published": "2026-12-02T19:38:48+00:00",
-   "title": "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTQ2a0JjYzZwUVoyaWRvNWtRbFJIYm9QTmVDekJhaWVlVlY4SFNsY0JOMEtOR0lNTGVVRDV1NVV1V3Y0VWxkRDBQNHNiNl92YVg1R2czbWFIb1FuSFVHWmNJX2QxbG4wNGh6cHpWZm9rWWdjdVZKTTVsdW1pd0tvT2lrS1drZW9RbGxKbmFKXzFtRXBOai1KalpHai05V3JFMmNQWllCSFJjVGNIZTNrS1RuRW41RmNz?oc=5",
+   "published": "2026-12-02T21:17:18+00:00",
+   "title": "Cargo ship sinks off Iran’s Anzali port in Caspian storm, nine crew missing"
   },
   "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
   "names": [],
@@ -1605,6 +1607,16 @@
     "published": "2026-12-02T14:08:25+00:00",
     "source": "TABNAK",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T21:17:18+00:00",
+    "source": "The Insight International",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T20:27:47+00:00",
+    "source": "Medianews.az",
+    "trade": false
    }
   ],
   "score": 75,
@@ -1612,7 +1624,9 @@
    "The Maritime Executive",
    "NDTV",
    "TABNAK",
-   "TengriNews"
+   "TengriNews",
+   "The Insight International",
+   "Medianews.az"
   ],
   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
   "topic": "Iranian cargo ship sinks in Caspian Sea",
@@ -5683,15 +5697,15 @@
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "At least 100 migrants killed as boat capsizes off Mauritania: Vessel carrying hundreds was travelling from ...",
    "Over 100 killed as migrant boat capsizes off Mauritania",
    "Over 100 Dead as Migrant Boat Carrying Around 300 Capsizes Off Mauritania",
    "Boat Capsizes Off Mauritania Killing More Than 100 Migrants",
    "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water",
-   "More than 220 migrants die off Mauritania in latest Fortress Europe atrocity"
+   "More than 220 migrants die off Mauritania in latest Fortress Europe atrocity",
+   "At least 224 migrants killed after boat capsizes off Mauritania, Senegal official says"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T23:28:50+00:00",
+  "last_seen": "2026-12-02T23:38:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92U1F0c0hQa0JXcGN0TThzdDZJb0N1c0J3akJUeXItWXpRbFJzWFJUYU9CSkFUTjlESVduY2VzN3lJUnIwRWFMM2VLelI2ak83Z2NTeXZOTDdTcUl3MUxuNTgzOUpMQzR1?oc=5",
    "published": "2026-12-02T19:08:02+00:00",
@@ -5729,7 +5743,8 @@
    "RTV English",
    "SuaraGarut.ID",
    "Gulf News",
-   "World Socialist Web Site"
+   "World Socialist Web Site",
+   "İlke Haber Ajansı"
   ],
   "title": "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast",
   "topic": "Migrant boat capsizes off Mauritania",

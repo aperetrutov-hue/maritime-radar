@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,27 @@
    "score": 40,
    "story": "turkey-cocaine-ship-seizure",
    "title": "Turkey Seizes 136 kg of Cocaine From Cameroon-Flagged Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Cargo ship sinks off Iran’s Anzali port in Caspian storm, nine crew missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Cargo ship sank in the Caspian: THERE ARE DEAD PEOPLE",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "At least 224 migrants killed after boat capsizes off Mauritania, Senegal official says",
    "us": false
   }
  ],
