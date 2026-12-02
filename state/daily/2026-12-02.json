@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -28,6 +28,13 @@
    "time": "2026-12-02T17:01:06+00:00",
    "title": "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast",
    "topic": "Cargo ship sinks off Iran port"
+  },
+  {
+   "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "time": "2026-12-02T17:41:33+00:00",
+   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
+   "topic": "Iranian cargo ship sinks in Caspian Sea"
   }
  ],
  "blocked": [
@@ -215,6 +222,21 @@
    "conf": 85,
    "reason": "NATO meeting and sanctions against Russian satellite/space network linked to the Ukraine war",
    "title": "Ed Miliband arrives in Brussels for NATO meeting as UK becomes first member of the alliance to sanction Russia's answer to Starlink, Rassvet"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian Shadow Fleet Tanker Strikes Bridge, Temporarily Shutting Dardanelles to Shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia dismisses Ukraine's Black Sea truce offer after Crimea bridge attack"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly discusses the ongoing war in Ukraine and spillover dangers.",
+   "title": "US top diplomat warns of severe dangers from Ukraine war spillover"
   }
  ],
  "items": [
@@ -1575,6 +1597,62 @@
    "story": "msc-foundation-coral-restoration-ocean-cay",
    "title": "MSC Foundation resumes coral restoration at Ocean Cay as marine heat stress eases",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "first-responders-quick-action",
+   "title": "First Responders’ Quick Action Saves Hundreds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "limon-cruise-planning-december-2026",
+   "title": "Limón Cruise Planning: Mein Schiff 1, Viking Mars Share Dec. 14",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "carnival-cruise-ships-size-ranking",
+   "title": "Carnival Cruise Ships by Size: Ranked Largest to Smallest",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "baltic-dry-bulk-index-gains",
+   "title": "Larger vessel gains propel Baltic dry bulk index to near one-week high",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "psa-mol-roro-terminal-singapore",
+   "title": "Joint PSA and MOL Ro-Ro terminal starts operations in Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "eni-gas-discovery-indonesia",
+   "title": "Eni discovers significant gas reserves offshore Indonesia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "fpso-campos-basin-named-china",
+   "title": "FPSO for Brazil's Campos Basin officially named in China",
+   "us": false
   }
  ],
  "learned": [

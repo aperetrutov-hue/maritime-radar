@@ -656,6 +656,39 @@
   "topic": "Ammonia fuel bunkering barges",
   "us": false
  },
+ "baltic-dry-bulk-index-gains": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Larger vessel gains propel Baltic dry bulk index to near one-week high"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/larger-vessel-gains-propel-baltic-dry-bulk-index-to-near-one-week-high",
+   "published": "2026-12-02T17:31:49+00:00",
+   "title": "Larger vessel gains propel Baltic dry bulk index to near one-week high"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/larger-vessel-gains-propel-baltic-dry-bulk-index-to-near-one-week-high",
+  "names": [],
+  "one_line": "The Baltic dry bulk index rises to a near one-week high.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:31:49+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Larger vessel gains propel Baltic dry bulk index to near one-week high",
+  "topic": "Baltic dry bulk index gains",
+  "us": false
+ },
  "baltic-leader-egypt-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -1246,6 +1279,39 @@
   "topic": "Norovirus outbreak on Caribbean Princess",
   "us": true
  },
+ "carnival-cruise-ships-size-ranking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Carnival Cruise Ships by Size: Ranked Largest to Smallest"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/simple-guide-on-carnival-ships-by-size/27127",
+   "published": "2026-12-02T17:35:40+00:00",
+   "title": "Carnival Cruise Ships by Size: Ranked Largest to Smallest"
+  },
+  "link": "https://www.cruisehive.com/simple-guide-on-carnival-ships-by-size/27127",
+  "names": [],
+  "one_line": "A ranking of Carnival cruise ships by size from largest to smallest.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:35:40+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Carnival Cruise Ships by Size: Ranked Largest to Smallest",
+  "topic": "Carnival cruise ships size ranking",
+  "us": true
+ },
  "carnival-itinerary-change": {
   "alerted": null,
   "big_sent": false,
@@ -1371,6 +1437,41 @@
   ],
   "title": "Carpe Diem’s Routine Survey Turns Into Eight-and-a-Half-Month Refit at MB92",
   "topic": "Carpe Diem megayacht refit",
+  "us": false
+ },
+ "caspian-sea-cargo-ship-sinks-dec-2026": {
+  "alerted": "2026-12-02T17:41:33+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T17:41:33+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
+   "published": "2026-12-02T17:22:53+00:00",
+   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing"
+  },
+  "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
+  "names": [],
+  "one_line": "An Iranian cargo ship sank in the Caspian Sea with ten crew members missing.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:22:53+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
+  "topic": "Iranian cargo ship sinks in Caspian Sea",
   "us": false
  },
  "cedar-rapids-road-crash": {
@@ -2586,6 +2687,39 @@
   "topic": "Electric hydrofoil pilot boat",
   "us": false
  },
+ "eni-gas-discovery-indonesia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Eni discovers significant gas reserves offshore Indonesia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/gas/eni-discovers-significant-gas-reserves-offshore-indonesia",
+   "published": "2026-12-02T17:22:32+00:00",
+   "title": "Eni discovers significant gas reserves offshore Indonesia"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/gas/eni-discovers-significant-gas-reserves-offshore-indonesia",
+  "names": [],
+  "one_line": "Eni discovers significant gas reserves offshore Indonesia.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:22:32+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Eni discovers significant gas reserves offshore Indonesia",
+  "topic": "Eni gas discovery offshore Indonesia",
+  "us": false
+ },
  "equinor-norway-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -2743,6 +2877,39 @@
   "topic": "Film awards contender",
   "us": true
  },
+ "first-responders-quick-action": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "First Responders’ Quick Action Saves Hundreds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzVlRVlBLU9kb0NRTmkzaktoTVpLUnFENG1aSWpWR1pzaFdMUUZPM1lnWW9wSi1Ec2pzRlMxRlNKVUdCakhOWVhybzN1d29ET0FEMFJnUm1KZDZ0MDNIVTJhbDluNkNiNk4wZ1RGLW5pSnFjUkFmazFIM09MR1lPUmdMdE5Cdw?oc=5",
+   "published": "2026-12-02T17:00:00+00:00",
+   "title": "First Responders’ Quick Action Saves Hundreds"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzVlRVlBLU9kb0NRTmkzaktoTVpLUnFENG1aSWpWR1pzaFdMUUZPM1lnWW9wSi1Ec2pzRlMxRlNKVUdCakhOWVhybzN1d29ET0FEMFJnUm1KZDZ0MDNIVTJhbDluNkNiNk4wZ1RGLW5pSnFjUkFmazFIM09MR1lPUmdMdE5Cdw?oc=5",
+  "names": [],
+  "one_line": "First responders take quick action to save hundreds.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:00:00+00:00",
+    "source": "God's World News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "God's World News"
+  ],
+  "title": "First Responders’ Quick Action Saves Hundreds",
+  "topic": "First responders rescue action",
+  "us": true
+ },
  "flatbush-collapse-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -2862,6 +3029,39 @@
   ],
   "title": "Former Edmonton Oilers draft pick is now a billionaire who owns Bill Gates' mega-yacht",
   "topic": "Billionaire mega-yacht owner",
+  "us": false
+ },
+ "fpso-campos-basin-named-china": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "FPSO for Brazil's Campos Basin officially named in China"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-cosco-qidong-naming",
+   "published": "2026-12-02T17:13:26+00:00",
+   "title": "FPSO for Brazil's Campos Basin officially named in China"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-cosco-qidong-naming",
+  "names": [],
+  "one_line": "An FPSO for Brazil's Campos Basin is officially named in China.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:13:26+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "FPSO for Brazil's Campos Basin officially named in China",
+  "topic": "FPSO for Campos Basin named",
   "us": false
  },
  "fred-olsen-fleet-fiesta": {
@@ -4178,6 +4378,42 @@
   ],
   "title": "Liberia Remains World’s Largest Ship Registry For 4th Year As Fleet Nears 330 Million GT",
   "topic": "Liberia world largest ship registry",
+  "us": false
+ },
+ "limon-cruise-planning-december-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Limón Cruise Planning: Mein Schiff 1, Viking Mars Share Dec. 14"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME9LdERpM01pcUtKbWI1ZDV0aXJyVHVIU3JCM2ZZR016d1A2ZDJJNXZNNHVTYXRUc2ZfdWhQNWE1bU5VUVVjMzZQR1Q0cmlLVXRGbWJBcGFwaGZyZE1BS3B2NTlSZlZlSDJuSHVCVEloTkhxQ2NCWkJyYlNwTUg3Rm5pQlJZQk1FMy0tdldrRUFiYTBSWGhaNEFUdFE?oc=5",
+   "published": "2026-12-02T17:07:55+00:00",
+   "title": "Limón Cruise Planning: Mein Schiff 1, Viking Mars Share Dec. 14"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME9LdERpM01pcUtKbWI1ZDV0aXJyVHVIU3JCM2ZZR016d1A2ZDJJNXZNNHVTYXRUc2ZfdWhQNWE1bU5VUVVjMzZQR1Q0cmlLVXRGbWJBcGFwaGZyZE1BS3B2NTlSZlZlSDJuSHVCVEloTkhxQ2NCWkJyYlNwTUg3Rm5pQlJZQk1FMy0tdldrRUFiYTBSWGhaNEFUdFE?oc=5",
+  "names": [
+   "Mein Schiff 1",
+   "Viking Mars"
+  ],
+  "one_line": "Mein Schiff 1 and Viking Mars share a port call in Limón.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:07:55+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Limón Cruise Planning: Mein Schiff 1, Viking Mars Share Dec. 14",
+  "topic": "Limón cruise ship visit",
   "us": false
  },
  "lindblad-expeditions-acquisition": {
@@ -5972,6 +6208,39 @@
   "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?",
   "topic": "Christmas cruises to Progreso",
   "us": true
+ },
+ "psa-mol-roro-terminal-singapore": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:41:33+00:00",
+  "headlines": [
+   "Joint PSA and MOL Ro-Ro terminal starts operations in Singapore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:41:33+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/ports/psa-mol-singapore-roro-terminal",
+   "published": "2026-12-02T17:25:06+00:00",
+   "title": "Joint PSA and MOL Ro-Ro terminal starts operations in Singapore"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/ports/psa-mol-singapore-roro-terminal",
+  "names": [],
+  "one_line": "A joint PSA and MOL Ro-Ro terminal starts operations in Singapore.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:25:06+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Joint PSA and MOL Ro-Ro terminal starts operations in Singapore",
+  "topic": "PSA and MOL Ro-Ro terminal",
+  "us": false
  },
  "psa-mol-singapore-roro": {
   "alerted": null,
