@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -262,6 +262,11 @@
    "conf": 90,
    "reason": "Involves allegations of ship attacks linked to the ongoing war in Ukraine.",
    "title": "Russia drags Albania into row, claiming Ukraine used its coast for Libya ship attacks"
+  },
+  {
+   "conf": 85,
+   "reason": "disputed waters geopolitical tension",
+   "title": "Chinese research vessel on 6th day inside PH EEZ — PCG"
   }
  ],
  "items": [
@@ -1887,6 +1892,34 @@
    "score": 45,
    "story": "lake-superior-cargo-ship-scrapped",
    "title": "Cargo ship that nearly sank in Lake Superior towed away to be scrapped",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Read Death toll in Gumla tanker-auto collision rises to 10, four children and four women among dead (Ld)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-truck-crash",
+   "title": "One-eyed driver who hit and killed pensioner almost exactly a year after ploughing into another elderly woman is spared jail",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-tragedy-child",
+   "title": "Two children killed during New Jersey bloodbath that also saw cop murdered by gunman",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orca-health-checks-drone-dog",
+   "title": "Scientists Are Using a Drone and a Poop-Sniffing Dog to Check on Endangered Orcas",
    "us": true
   }
  ],
