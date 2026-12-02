@@ -1455,12 +1455,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 31,
+    "hours": 32,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.2,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 139309
+    "views": 138924
    }
   ]
  },
@@ -3334,21 +3334,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 142,
+    "hours": 143,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 237009
+    "views": 237837
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 95,
+    "hours": 96,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 33.2,
+    "ratio": 33.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 109386
+    "views": 110313
    }
   ]
  },
@@ -3932,6 +3932,41 @@
   "topic": "Historic schooner ready to sail",
   "us": true
  },
+ "hobsonville-point-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T20:27:10+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-02T20:27:10+00:00",
+  "headlines": [
+   "Boat fire sends thick smoke across Auckland's Hobsonville Point"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T20:27:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGVLdExNNGxjbmRIVTFXT3JQNUNSVXE3OExJM1JyRk5YOUFXRjNuRGZtNGEyMDNic0ZzemVZSU4ySkVZa1k4YXotUlJxcDFDbFZLYWJ2RUgzQkZiMk1WSUQ2MnI3RXVVMDRnUGhTZG55Uk03elFKS09vbmhRdDdJSk9aUkNSS0lrRUZyYS1Qa2hidk1CeEVYZ191LWpiUTA?oc=5",
+   "published": "2026-12-02T19:56:03+00:00",
+   "title": "Boat fire sends thick smoke across Auckland's Hobsonville Point"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGVLdExNNGxjbmRIVTFXT3JQNUNSVXE3OExJM1JyRk5YOUFXRjNuRGZtNGEyMDNic0ZzemVZSU4ySkVZa1k4YXotUlJxcDFDbFZLYWJ2RUgzQkZiMk1WSUQ2MnI3RXVVMDRnUGhTZG55Uk03elFKS09vbmhRdDdJSk9aUkNSS0lrRUZyYS1Qa2hidk1CeEVYZ191LWpiUTA?oc=5",
+  "names": [],
+  "one_line": "A boat fire sent thick smoke billowing across Auckland's Hobsonville Point.",
+  "recent": [
+   {
+    "published": "2026-12-02T19:56:03+00:00",
+    "source": "1News",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "1News"
+  ],
+  "title": "Boat fire sends thick smoke across Auckland's Hobsonville Point",
+  "topic": "Boat fire in Auckland",
+  "us": false
+ },
  "hockey-heritage-night": {
   "alerted": null,
   "big_sent": false,
@@ -4148,12 +4183,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 173,
+    "hours": 174,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 83284
+    "views": 83988
    }
   ]
  },
@@ -4294,12 +4329,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 7.1,
+    "ratio": 7.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 132644
+    "views": 134162
    }
   ]
  },
@@ -4490,6 +4525,41 @@
   "title": "Italy Fines Netflix 420000 Euros Over Michelangelo David Scene",
   "topic": "Italy fines Netflix over David scene",
   "us": false
+ },
+ "jason-schreckenstein-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T20:27:10+00:00",
+  "headlines": [
+   "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T20:27:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
+   "published": "2026-12-02T19:35:02+00:00",
+   "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
+  "names": [
+   "Jason Schreckenstein"
+  ],
+  "one_line": "An off-duty police detective was killed in a crash with a tractor-trailer.",
+  "recent": [
+   {
+    "published": "2026-12-02T19:35:02+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer",
+  "topic": "Fatal highway vehicle crash",
+  "us": true
  },
  "kairos-sailors-evacuation": {
   "alerted": null,
@@ -5450,12 +5520,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 163,
+    "hours": 164,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.2,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1315418
+    "views": 1318282
    }
   ]
  },
@@ -7161,12 +7231,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 23,
+    "hours": 24,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 1.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 67672
+    "views": 68957
    }
   ]
  },
@@ -7270,6 +7340,41 @@
   ],
   "title": "Oil from a 1953 S.F. shipwreck is washing up on the California coast",
   "topic": "San Francisco shipwreck oil spill",
+  "us": true
+ },
+ "san-juan-harbor-plane-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T20:27:10+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-02T20:27:10+00:00",
+  "headlines": [
+   "Coast Guard rescues pilot following aircraft crash in San Juan Harbor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T20:27:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+   "published": "2026-12-02T20:24:28+00:00",
+   "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard rescued a pilot following an aircraft crash in San Juan Harbor.",
+  "recent": [
+   {
+    "published": "2026-12-02T20:24:28+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+  "topic": "Coast Guard aircraft rescue",
   "us": true
  },
  "scenic-emerald-rhine-danube-resume": {
@@ -7406,6 +7511,43 @@
   "topic": "Seaworthiness legal duties",
   "us": false
  },
+ "senator-dardanelles-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T20:27:10+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-02T20:27:10+00:00",
+  "headlines": [
+   "Russian-Flagged Tanker Senator Hits Bridge and Runs Aground in the Dardanelles"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T20:27:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY2lVQjA0UEpqRGNoWTZsWmM1ejYtZ2tRUVFDVEVVMDA3M2M2SzZPXzdZOG1ldnNkNnpiNnEtT0RvZ3JnbzZFWHNwTF9KeGVHWGFYa1lsalN4Ykp2M1htX3N5dDlITldybWVfSlV0OEw5OEU1dXVvUnl4YkJTd3FCYjlDM0s4elNPMDBKNEZpUW00dHhwRUJCQ3BVMG9pNDRMRTVCU2MzS211MHlJakJ3dW9PU3gyemVXODcxRDRpcDlaNUU?oc=5",
+   "published": "2026-12-02T11:25:24+00:00",
+   "title": "Russian-Flagged Tanker Senator Hits Bridge and Runs Aground in the Dardanelles"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY2lVQjA0UEpqRGNoWTZsWmM1ejYtZ2tRUVFDVEVVMDA3M2M2SzZPXzdZOG1ldnNkNnpiNnEtT0RvZ3JnbzZFWHNwTF9KeGVHWGFYa1lsalN4Ykp2M1htX3N5dDlITldybWVfSlV0OEw5OEU1dXVvUnl4YkJTd3FCYjlDM0s4elNPMDBKNEZpUW00dHhwRUJCQ3BVMG9pNDRMRTVCU2MzS211MHlJakJ3dW9PU3gyemVXODcxRDRpcDlaNUU?oc=5",
+  "names": [
+   "Senator"
+  ],
+  "one_line": "The Russian-flagged tanker Senator struck a bridge and ran aground in the Dardanelles.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:25:24+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Russian-Flagged Tanker Senator Hits Bridge and Runs Aground in the Dardanelles",
+  "topic": "Tanker hits bridge and grounds",
+  "us": false
+ },
  "shakopee-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -7481,12 +7623,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 127,
+    "hours": 128,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 269634
+    "views": 270046
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -2161,6 +2161,34 @@
    "score": 55,
    "story": "uscg-rescues-two-mariners",
    "title": "USCG Polar Star Departs on Historic 30th Mission to Antarctica",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "senator-dardanelles-grounding",
+   "title": "Russian-Flagged Tanker Senator Hits Bridge and Runs Aground in the Dardanelles",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hobsonville-point-boat-fire",
+   "title": "Boat fire sends thick smoke across Auckland's Hobsonville Point",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "jason-schreckenstein-crash",
+   "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "san-juan-harbor-plane-rescue",
+   "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
    "us": true
   }
  ],
