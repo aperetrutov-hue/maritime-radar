@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 40,
    "reason": "Political coalition building during ongoing Israeli conflict.",
    "title": "Israel’s Eisenkot racing to stitch coalition together as deadline nears"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to Ukraine-Russia armed conflict and naval actions",
+   "title": "Russia demands clarification regarding Ukraine's sinking of a warship in Libya."
   }
  ],
  "items": [
@@ -216,6 +221,41 @@
    "score": 30,
    "story": "canada-arctic-offshore-patrol-ship",
    "title": "Canada Strengthens Arctic Presence with New Arctic-Offshore Patrol Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Jharkhand CM expresses grief over deaths in Gumla tanker accident, directs officials to ensure assistance",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Jharkhand CM directs aid after tanker overturns, killing 10 in Gumla",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "small-business-feature",
+   "title": "Orillia fire chief on the importance of CTV's Toy Mountain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 12,
+   "story": "tanker-autorickshaw-crash",
+   "title": "11 killed as speeding cement tanker overturns and drags autorickshaw in Jharkhand",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "death-row-inmate-update",
+   "title": "Tennessee agrees to move Christa Pike out of isolation after botched execution",
    "us": true
   }
  ],
