@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -2189,6 +2189,27 @@
    "score": 55,
    "story": "san-juan-harbor-plane-rescue",
    "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-immersive-experience-houston",
+   "title": "Aboard History: Titanic Immersive Experience Comes to Houston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cozumel-pier-cruise-schedule-december",
+   "title": "Which Cozumel Pier Is Your Cruise Ship Using Dec. 3 to 6?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Final hours of firefighter dad who went overboard as wife begs to see footage",
    "us": true
   }
  ],
