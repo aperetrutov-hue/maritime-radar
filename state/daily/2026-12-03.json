@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "GasLog LNG carrier struck in 'projectile attack’ in Strait of Hormuz"
+  },
+  {
+   "conf": 40,
+   "reason": "Political coalition building during ongoing Israeli conflict.",
+   "title": "Israel’s Eisenkot racing to stitch coalition together as deadline nears"
   }
  ],
  "items": [
@@ -135,6 +140,48 @@
    "story": "oakland-warehouse-fire-anniversary",
    "title": "Memorial to honor Ghost Ship victims 10 years after fire killed 36 people in Oakland",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-truck-crash",
+   "title": "Off-duty NYPD detective killed in crash with tractor trailer",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uscg-transfers-aliens-bahamas",
+   "title": "Coast Guard transfers 19 aliens to The Bahamas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck provides unexpected windfall for crisis-hit Cubans",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "covid-variant-pj-2-1",
+   "title": "New PJ.2.1 Covid Variant Drives Cases Higher Across US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "More than 220 migrants die off Mauritania in latest Fortress Europe atrocity",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "turkey-cocaine-ship-seizure",
+   "title": "Turkey Seizes 136 kg of Cocaine From Cameroon-Flagged Ship",
+   "us": false
   }
  ],
  "morning_sent": false,
