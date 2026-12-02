@@ -2425,6 +2425,33 @@
   "topic": "Death Valley route shutdown",
   "us": true
  },
+ "delaware-human-trafficking-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T21:07:30+00:00",
+  "headlines": [
+   "Delaware human trafficking arrest: Texas man accused of trafficking missing teen"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T21:07:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oalZIeFJYMmN6YXJNQ25MSWRsWlhNUnlZUGxHT2djdDFiM3ItbUZtTnp5OXhCVjk4Wm9RelJSZjFvbWtxc2FDckxxRTEzYlNMNUdTVEpBOHIxM3M00gFiQVVfeXFMTVRWemFCWll0cGxTejM2eUtodEZrNkZrR1lTSkp1YkJiS3V1dzZoS2x5U2Yyd2xqOEROdkRuTnBwMGE2LXc5X0FCd3huZFl1alpmeEV0eDUyZHI0aUZ4bi04TVE?oc=5",
+   "published": "2026-12-01T21:24:01+00:00",
+   "title": "Delaware human trafficking arrest: Texas man accused of trafficking missing teen"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oalZIeFJYMmN6YXJNQ25MSWRsWlhNUnlZUGxHT2djdDFiM3ItbUZtTnp5OXhCVjk4Wm9RelJSZjFvbWtxc2FDckxxRTEzYlNMNUdTVEpBOHIxM3M00gFiQVVfeXFMTVRWemFCWll0cGxTejM2eUtodEZrNkZrR1lTSkp1YkJiS3V1dzZoS2x5U2Yyd2xqOEROdkRuTnBwMGE2LXc5X0FCd3huZFl1alpmeEV0eDUyZHI0aUZ4bi04TVE?oc=5",
+  "names": [],
+  "one_line": "A Texas man was arrested in Delaware for allegedly trafficking a missing teenager.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Delaware human trafficking arrest: Texas man accused of trafficking missing teen",
+  "topic": "Human trafficking arrest Delaware",
+  "us": true
+ },
  "deme-oranjewind-cable-laying": {
   "alerted": null,
   "big_sent": false,
@@ -5509,6 +5536,39 @@
   "topic": "Mein Schiff 6 Colombo visit",
   "us": false
  },
+ "michigan-f16-crash-body-cam": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T21:07:30+00:00",
+  "headlines": [
+   "Body camera shows how crews responded to Michigan F-16 crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T21:07:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUJQTld2LUwyWDdIVU9ZLXhYX1BCUmhlRGsxdnE3Y0lvRW9ldEk0aWRuVTl6WjhXWHhZd0I2eS1NQ24zLUVzZkE5a1JzbUNNeGV3R0VpZ0RhVHpVejIxeE1WZzh3VzZEWXhqVnc5cjU2VXpDNmZrcV90dE8wNjdaMkRvaV9HaEFPMjQzN3BlT1JkWEdNZWtEYW1zem40bmswblFXcVBSQ3hlS3dPR1ZIdW9jUHpSR2tIdElCVVlmX04?oc=5",
+   "published": "2026-12-02T19:35:49+00:00",
+   "title": "Body camera shows how crews responded to Michigan F-16 crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUJQTld2LUwyWDdIVU9ZLXhYX1BCUmhlRGsxdnE3Y0lvRW9ldEk0aWRuVTl6WjhXWHhZd0I2eS1NQ24zLUVzZkE5a1JzbUNNeGV3R0VpZ0RhVHpVejIxeE1WZzh3VzZEWXhqVnc5cjU2VXpDNmZrcV90dE8wNjdaMkRvaV9HaEFPMjQzN3BlT1JkWEdNZWtEYW1zem40bmswblFXcVBSQ3hlS3dPR1ZIdW9jUHpSR2tIdElCVVlmX04?oc=5",
+  "names": [],
+  "one_line": "Body camera footage shows the emergency response to a Michigan F-16 crash.",
+  "recent": [
+   {
+    "published": "2026-12-02T19:35:49+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Body camera shows how crews responded to Michigan F-16 crash",
+  "topic": "Michigan F-16 crash response",
+  "us": true
+ },
  "missing-persons-found-louisiana": {
   "alerted": null,
   "big_sent": false,
@@ -6240,14 +6300,15 @@
   "headlines": [
    "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
    "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
-   "Revisiting the site of the deadly Ghost Ship fire 10 years later"
+   "Revisiting the site of the deadly Ghost Ship fire 10 years later",
+   "Remembrances mark 10 years since Oakland Ghost Ship inferno that killed dozens"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T19:26:30+00:00",
+  "last_seen": "2026-12-02T21:07:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDFocUxXOGgzVTljdmNhRG8tSURoOFhyQzNpWFRiQXdJWUNhbVJCSmltZ085SnNoNFhsaU5HWUJlSUhNN0twM2ktcW5SdWFXV0xNam5zemY1OXh3MVpBVjRoZktrSHpFRlFob18wZlBhWGppZ3ZFdFlBR3ZMalIzZGc0UUx6SldQbTRSMEVzUE1MRFNrd2l1WkFRR0oxVzhrckFR0gGoAUFVX3lxTFBuR3VhMDhrWU1fVC1FbkthRTZGeDVwVTJ5NHE0Z1BhTUFpVkk5MVROSld1YVEzSUxKdjVRdmJhYWFxQUtuajdaUGtrMmVmMDRiTTRnSDlITTdYR195dXJXWnpVdVhQWlFHVlF0R0ZuaGZlNmZCLWUwd3lyVVV4VDV3WmJ6cnJfSXNoSEk0RkRlY2lWeGZkaER6Yi1zSzJQcnpMbS1HeTJHdA?oc=5",
-   "published": "2026-12-02T16:52:43+00:00",
-   "title": "Revisiting the site of the deadly Ghost Ship fire 10 years later"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalNzd1NCTUxXUlI2ZkZhRE5VMG1zWGJlUTBEZV94LTRyRjMySFRvMHplYjlnQldzenNoemFYR2NFNDJnQjR4ZUNGMjB2NUY4WWR5TVJQTFppR05id0NVQTVkUVhBUHFadGEyMmFucm1qX1hiaGdLem5DcW1odmNtTDVOMXhKZ01kZENV?oc=5",
+   "published": "2026-12-02T20:57:12+00:00",
+   "title": "Remembrances mark 10 years since Oakland Ghost Ship inferno that killed dozens"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUJtemNxbmJQekRXSF9VUmgzMVRLWV9uSTBhTGF0QkVwSEFXVGF0dWlHX20zdjVLdjFXa2ZDbzlobkYwaUQ2Sjd5ejI4ZFZXSzRORzdmTjlXYmJTMmR6MmhCbEwtcGp6MmIwNEZ4cFNLNVYtY0NYYmxSOEhvUFBrN2dFWlIzZk9ETzNsU3FSRHM?oc=5",
   "names": [],
@@ -6262,13 +6323,19 @@
     "published": "2026-12-02T16:52:43+00:00",
     "source": "KRON4",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T20:57:12+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
    "ABC7 Bay Area",
    "San Francisco Chronicle",
-   "KRON4"
+   "KRON4",
+   "CBS News"
   ],
   "title": "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
   "topic": "Oakland warehouse fire memorial",
@@ -8953,6 +9020,39 @@
   ],
   "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
   "topic": "Two US Navy ships collide",
+  "us": true
+ },
+ "uscg-apprehends-southern-california": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T21:07:30+00:00",
+  "headlines": [
+   "Coast Guard Apprehends 32 Off Southern California"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T21:07:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczdNLUJoQ195TGk2dVhwaVBHYkVkTEFuWjBJak5vMkpobEFWckpCOFBCVXRWVXRxYnZpT3UyNlU4SVNqT0s5SDc0aXJScmJXZVFMRE9jREFoY1RLRy1TV3dlRjhlY3duSlhsNXZJOUhSVFFMNG95MkRZcmFUaXhtU2p2ZS1rN1FWZGxoc05sTk13cm1xeW1Ldkd3?oc=5",
+   "published": "2026-12-02T21:00:00+00:00",
+   "title": "Coast Guard Apprehends 32 Off Southern California"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczdNLUJoQ195TGk2dVhwaVBHYkVkTEFuWjBJak5vMkpobEFWckpCOFBCVXRWVXRxYnZpT3UyNlU4SVNqT0s5SDc0aXJScmJXZVFMRE9jREFoY1RLRy1TV3dlRjhlY3duSlhsNXZJOUhSVFFMNG95MkRZcmFUaXhtU2p2ZS1rN1FWZGxoc05sTk13cm1xeW1Ldkd3?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard apprehended 32 people off the coast of Southern California.",
+  "recent": [
+   {
+    "published": "2026-12-02T21:00:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Coast Guard Apprehends 32 Off Southern California",
+  "topic": "Coast Guard southern California interception",
   "us": true
  },
  "uscg-bahamas-rescue": {
