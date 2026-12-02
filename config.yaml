@@ -1,0 +1,40 @@
+# Maritime Radar settings. You do not need to edit this. The AI decides what matters.
+label: "⚓ BOAT NEWS"          # first words of every Telegram message
+timezone: Europe/Vilnius
+morning_time: "08:45"
+my_channel_id: UCyvtTEPAZf_xDKoJcaj5JbA
+gemini_models: [gemini-3.5-flash-lite, gemini-flash-lite-latest]
+gemini_max_calls_per_day: 400   # free tier allows more; we stay far below
+youtube_max_searches_per_day: 15
+
+alert:
+  min_score: 65
+  big_sources: 5
+hot_min_score: 75
+max_age_hours: 48
+
+google_news: "https://news.google.com/rss/search?q={q}+when:{w}&hl=en-US&gl=US&ceid=US:en"
+queries:
+  - '"cruise ship" passengers'
+  - '"cruise ship" (stranded OR cancelled OR stuck OR "man overboard" OR norovirus)'
+  - '"Coast Guard" (rescued OR capsized OR missing OR sank)'
+  - '(tanker OR freighter OR barge OR "cargo ship") (collision OR allision OR aground OR "lost power")'
+  - 'ship bridge strike'
+  - 'Titanic OR submersible OR OceanGate'
+  - 'shipwreck (found OR discovered)'
+  - 'NTSB marine'
+  - 'ferry (crash OR sinks OR capsized)'
+  - 'superyacht (sinks OR fire OR capsized)'
+  - '"artificial reef" ship'
+  - 'orcas boat OR "whale strike"'
+  - '"container ship" (fire OR "containers lost")'
+  - '"Panama Canal" OR "port strike"'
+  - 'site:news.uscg.mil'
+  - 'site:ntsb.gov marine'
+
+feeds:
+  gCaptain: https://gcaptain.com/feed/
+  The Maritime Executive: https://maritime-executive.com/articles.rss
+  Cruise Hive: https://www.cruisehive.com/feed
+  Cruise Industry News: https://www.cruiseindustrynews.com/feed/
+  Marine Insight: https://www.marineinsight.com/feed/

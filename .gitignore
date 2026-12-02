@@ -1,0 +1,5 @@
+.venv/
+.test_*
+.alerts_dry.txt
+.feedtest.py
+__pycache__/
