@@ -31,6 +31,12 @@ queries:
   - '"Panama Canal" OR "port strike"'
   - 'site:news.uscg.mil'
   - 'site:ntsb.gov marine'
+  # follow-ups on famous past accidents (reports, trials, raising wrecks), no names needed
+  - '(yacht OR superyacht OR ship OR ferry OR "cruise ship") (investigation OR inquiry OR report OR verdict OR charged OR trial) (sank OR sinking OR capsized OR capsize OR collision)'
+  - '(wreck OR sunken) (raised OR salvage OR recovered OR "new footage")'
+  # navy / coast guard catches: narco subs, smuggling, odd discoveries at sea
+  - '("narco sub" OR "narco-sub" OR "semi-submersible" OR "drug sub") (navy OR "coast guard" OR seized OR caught OR intercepted)'
+  - '(navy OR "coast guard") (seized OR intercepted OR boarded) (boat OR vessel OR sub) (cocaine OR smuggling OR migrants)'
 
 feeds:
   gCaptain: https://gcaptain.com/feed/

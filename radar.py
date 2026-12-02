@@ -80,7 +80,8 @@ def hot_queries():
     for _, h in sorted(hot.items(), key=lambda x: x[1].get("last_seen", ""), reverse=True):
         names += [n for n in h.get("names", []) if n not in names]
     names = names[:30]
-    return [" OR ".join(f'"{n}"' for n in names[i:i + 5]) for i in range(0, len(names), 5)]
+    ctx = "(ship OR yacht OR boat OR vessel OR ferry OR cruise OR wreck OR captain OR crew OR sank OR sea)"
+    return ["(" + " OR ".join(f'"{n}"' for n in names[i:i + 5]) + ") " + ctx for i in range(0, len(names), 5)]
 
 def fetch(window="1d", extra=()):
     srcs = [(None, gn_url(q, window)) for q in list(CFG["queries"]) + hot_queries() + list(extra)]

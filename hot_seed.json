@@ -1,9 +1,74 @@
 {
- "american-heritage-new-orleans": {"topic": "American Heritage collision, New Orleans", "names": ["American Heritage", "Atlantic Asphalt"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "ss-united-states-reef": {"topic": "SS United States reef", "names": ["SS United States"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "villa-vie-odyssey": {"topic": "Villa Vie Odyssey", "names": ["Villa Vie Odyssey", "Villa Vie"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "msc-poesia": {"topic": "MSC Poesia", "names": ["MSC Poesia"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "costa-concordia": {"topic": "Costa Concordia / Schettino", "names": ["Costa Concordia", "Schettino"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "titanic-titan": {"topic": "Titanic / Titan sub", "names": ["Titanic", "OceanGate", "Titan submersible", "Triton"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"},
- "dali-key-bridge": {"topic": "Dali / Key Bridge", "names": ["Dali", "Key Bridge"], "added": "2026-12-02T00:00:00+00:00", "last_seen": "2026-12-02T00:00:00+00:00"}
+ "american-heritage-new-orleans": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "American Heritage",
+   "Atlantic Asphalt"
+  ],
+  "topic": "American Heritage collision, New Orleans"
+ },
+ "bayesian-superyacht": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Bayesian",
+   "Mike Lynch"
+  ],
+  "topic": "Bayesian superyacht sinking (Mike Lynch)"
+ },
+ "costa-concordia": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Costa Concordia",
+   "Schettino"
+  ],
+  "topic": "Costa Concordia / Schettino"
+ },
+ "dali-key-bridge": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Dali",
+   "Key Bridge"
+  ],
+  "topic": "Dali / Key Bridge"
+ },
+ "msc-poesia": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "MSC Poesia"
+  ],
+  "topic": "MSC Poesia"
+ },
+ "ss-united-states-reef": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "SS United States"
+  ],
+  "topic": "SS United States reef"
+ },
+ "titanic-titan": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Titanic",
+   "OceanGate",
+   "Titan submersible",
+   "Triton"
+  ],
+  "topic": "Titanic / Titan sub"
+ },
+ "villa-vie-odyssey": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Villa Vie Odyssey",
+   "Villa Vie"
+  ],
+  "topic": "Villa Vie Odyssey"
+ }
 }
