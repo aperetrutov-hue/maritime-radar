@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 39,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -2274,6 +2274,62 @@
    "score": 25,
    "story": "titanic-immersive-experience-houston",
    "title": "Immersive Titanic experience in Houston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "albany-cruise-calls-december",
+   "title": "Albany Cruise Calls: Noordam Dec. 8, Azamara Pursuit Cancelled",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "new-jersey-police-shooting",
+   "title": "New Jersey police officer killed in shooting rampage: Everything we know",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "st-pete-tampa-ferry-return",
+   "title": "St. Pete-to-Tampa ferry service returning in January as SunShine Ferry",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "steilacoom-speeding-boat-crash",
+   "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "obituary-james-wilhelm",
+   "title": "James (Jim) Alphonsus Wilhelm Obituary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "legend-of-the-seas-gift-shop-charge",
+   "title": "Legend of the Seas Gift Shop Accidentally Charges Cruise Guest More Than $2.7M",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "conroe-titanic-survivor-portrait",
+   "title": "Conroe artist to unveil Titanic survivor portrait at Dec. 10 event",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wwii-pow-ship-taiwan-identified",
+   "title": "US Identifies WWII POW Killed Aboard Ship Sunk in Taiwan",
    "us": true
   }
  ],
