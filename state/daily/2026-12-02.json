@@ -1,8 +1,79 @@
 {
- "ai_calls": 1,
- "alerts": [],
- "blocked": [],
- "items": [],
+ "ai_calls": 2,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
+   "story": "haegwangho-sinking",
+   "time": "2026-12-02T12:42:03+00:00",
+   "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say - ABC News - Breaking News, Latest News and Videos",
+   "topic": "Indonesian ferry capsizes"
+  }
+ ],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "Certification and approval of an amphibious vehicle for military defense forces use in Ukraine conflict",
+   "title": "Ukraine’s First Amphibious NKR 'Triton' Certified and Approved for Defense Forces Use"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Death toll in Gumla tanker-auto collision rises to 10, four children and four women among dead (Ld)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "zaev-titanic-trial",
+   "title": "Woman sings the soundtrack of the movie \"Titanic\", her dog \"joins\" her in a captivating duet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-tragedy-child",
+   "title": "Ex-husband of ‘1000-lb Sisters’ star arrested on child abuse charges",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "haegwangho-sinking",
+   "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say - ABC News - Breaking News, Latest News and Videos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "shakopee-car-crash",
+   "title": "Teen killed in Russell County crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "irish-road-deaths",
+   "title": "Restaurant in historic Cork landmark to close after almost 15 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "holiday-gifts-guide",
+   "title": "Disneyland Tickets 2027: New $249 Deal Offers Southern California Residents 3 Park Days",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "triton-central-basketball",
+   "title": "Indian Creek Boys JV Basketball @ Triton Central",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 3
 }
