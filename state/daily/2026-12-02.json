@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -314,6 +314,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trump rules out Iran deal as US disputes Strait of Hormuz oil tanker attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "WWII Pearl Harbor attack victim burial",
+   "title": "Wisconsin sailor who died after the attack on Pearl Harbor laid to rest"
   }
  ],
  "items": [
@@ -2122,6 +2127,41 @@
    "story": "small-business-feature",
    "title": "Belgian base jumper reveals terrifying footage of botched Auckland stunt",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Cause of Med Emre accident closer to being known after Maritime Rescue recovers black box 20 miles off Ibiza",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iranian bulk carrier sinks in Caspian Sea, 15 missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "buenavista-judicial-release",
+   "title": "Corazul Cancels Buenavista Sailing After Brazil Arrest",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-swimmers-kauai",
+   "title": "Middle Keys Marine Deputy Willie Guerra administered some first-aid for this young angler who cut his finger fishing near the Long Key Bridge! No serious injuries reported!",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "uscg-rescues-two-mariners",
+   "title": "USCG Polar Star Departs on Historic 30th Mission to Antarctica",
+   "us": true
   }
  ],
  "learned": [
