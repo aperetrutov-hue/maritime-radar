@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -237,6 +237,21 @@
    "conf": 100,
    "reason": "Directly discusses the ongoing war in Ukraine and spillover dangers.",
    "title": "US top diplomat warns of severe dangers from Ukraine war spillover"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Inside Europe’s efforts to tackle Russia’s ‘shadow fleet’"
+  },
+  {
+   "conf": 90,
+   "reason": "Targeting of a ship in a conflict zone off Libya",
+   "title": "What does targeting of a Russian ship off Libya tell us? | Daily Sabah"
+  },
+  {
+   "conf": 85,
+   "reason": "Mysterious attack on a Russian ship",
+   "title": "Russian Ship Feared Sunk In Mysterious Attack Off Egypt"
   }
  ],
  "items": [
@@ -1652,6 +1667,209 @@
    "score": 20,
    "story": "fpso-campos-basin-named-china",
    "title": "FPSO for Brazil's Campos Basin officially named in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Waiting for a booking, Bengaluru cabbie dies after water tanker rams parked car into electric pole",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-tanker-accident-india",
+   "title": "Jharkhand: 11 killed as tanker overturns onto auto-rickshaw; PM Modi announces Rs 2 lakh ex-gratia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "scenic-emerald-rhine-danube-resume",
+   "title": "Rainfall in Europe improves water levels for river cruises",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "first-responders-quick-action",
+   "title": "John Robert \"Robbie\" Hunt III Obituary (1976 - 2026) - Galivants Ferry, SC - Post and Courier",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "small-island-community-feature",
+   "title": "Herm Trident's departing crew member thankful for appreciation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dating-gossip-column",
+   "title": "Watch: Jungle first headliners announced for Latitude 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "first-responders-quick-action",
+   "title": "Fire official shares space heater safety tips",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "gale-force-winds-greece-ferries",
+   "title": "Grim ferry tales: Robben Island festive season plans hit snag as transport vessel turns back",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dating-gossip-column",
+   "title": "Ireland international in hot water after bizarre social media ‘scandal’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "orca-health-checks-drone-dog",
+   "title": "Carcass of whale killed by BC ferry preserved in ocean by Squamish Nation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "malaysia-three-crew-rescued",
+   "title": "67-year-old man dies after suspected drowning off Peng Chau Ferry Pier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "39 ships await passage through Istanbul's Bosphorus amid severe weather",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-truck-crash",
+   "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "chatsworth-helicopter-crash-lawsuit",
+   "title": "Family Of Reporter Killed In LA Helicopter Crash Sues Over Alleged Aircraft Defects",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "richland-township-vehicle-break-ins",
+   "title": "Moment 'Grinch' thieves steal two light-up reindeers from beneath village's £5,000 Christmas display",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-swimmers-kauai",
+   "title": "Coast Guard Rescues Distressed Swimmers ‘Clinging’ To Buoy Offshore Hawaii",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-door-prop-auction",
+   "title": "Titanic Hotel Belfast NYE masquerade ball with Strictly star John Nellis",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "small-business-feature",
+   "title": "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "small-island-community-feature",
+   "title": "A Fish That Hatched Just Two Years After Montana Became a State Has Been Found to Be Around 130 Years Old",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "galapagos-cruise-travel-review",
+   "title": "The apex predators that call NZ home",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "uss-john-f-kennedy-power",
+   "title": "New 100,000-ton Ford-class Aircraft Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-training-albemarle",
+   "title": "Coast Guard medevacs 73-year-old cruise ship passenger off southeastern Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carpe-diem-mb92-refit",
+   "title": "Carpe Diem’s Eight-Month Refit at MB92: More Than Meets the Eye",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Med Emre enters Cartagena waters under Guardia Civil escort",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-tragedy-child",
+   "title": "Mary Lynch: Mother of man accused of murdering Carrie Mullane denied bail",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "small-business-feature",
+   "title": "Iraqi diplomat held in Texas on charge of soliciting a minor online",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "storonsky-nixie-broker-lawsuit",
+   "title": "NIXIE: Lürssen’s Latest Megayacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Zim restarts Black Sea service suspended by the Contship Jet sinking",
    "us": false
   }
  ],

@@ -1079,18 +1079,33 @@
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Capsized Tanker Carrying 7,000 Tonnes of Diesel Nears Spanish Port Under Tow",
-   "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25"
+   "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
+   "Med Emre enters Cartagena waters under Guardia Civil escort"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdExSSEJsbzFNTU5heHdrY1hOazhLaGp4UUFxTVZISl9HV1k0VERRWVVsRVhybG1UWVRneUNSa2ZxaURnNjE2b2FtWGVxTHhDdndUU0M5eER5bE43VWZOT2YtcUNiUjl1NVY4NFJCdVZSYlN5ZWVhdmtFcFZ3QXVTSmpzOUdQbUM1VVR6NUNhOEZ4c1ZDSFNlUg?oc=5",
+   "published": "2026-12-02T16:30:02+00:00",
+   "title": "Med Emre enters Cartagena waters under Guardia Civil escort"
+  },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
-  "names": [],
+  "names": [
+   "Med Emre"
+  ],
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-02T16:30:02+00:00",
+    "source": "RUSSPAIN.com",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "gCaptain",
-   "Autonocion.com"
+   "Autonocion.com",
+   "RUSSPAIN.com"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -1160,17 +1175,19 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T15:16:12+00:00",
+  "brk_at": "2026-12-02T17:51:31+00:00",
   "brk_score": 65,
   "eff": 60,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Cargo ship runs aground off Istanbul coast amid severe storm",
    "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
-   "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded"
+   "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
+   "39 ships await passage through Istanbul's Bosphorus amid severe weather",
+   "Zim restarts Black Sea service suspended by the Contship Jet sinking"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:16:12+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
    "published": "2026-12-02T12:54:02+00:00",
@@ -1189,13 +1206,19 @@
     "published": "2026-12-02T12:54:02+00:00",
     "source": "Turkish Minute",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T10:56:29+00:00",
+    "source": "Türkiye Today",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "Türkiye Today",
    "Baku.ws",
-   "Turkish Minute"
+   "Turkish Minute",
+   "TradeWinds News"
   ],
   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
   "topic": "Cargo ship aground off Istanbul",
@@ -1410,14 +1433,15 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Carpe Diem’s Routine Survey Turns Into Eight-and-a-Half-Month Refit at MB92"
+   "Carpe Diem’s Routine Survey Turns Into Eight-and-a-Half-Month Refit at MB92",
+   "Carpe Diem’s Eight-Month Refit at MB92: More Than Meets the Eye"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NVE0xNkhwZ0NORVZMUGIwanhnVTBJUE9JYWR5Qy1RZ0hNNVF6ZXdETWxWM1Y1c1MyT1diTnh1V1dsX2xjcHlXVHJ3Y2poY2N5Rjc1NTVwQ3M0aWZ4UTB3MkJKNUV6Y2FDNEcyZ25POUxNWHdQTHZ3RjBROHQ?oc=5",
    "published": "2026-12-02T06:23:29+00:00",
-   "title": "Carpe Diem’s Routine Survey Turns Into Eight-and-a-Half-Month Refit at MB92"
+   "title": "Carpe Diem’s Eight-Month Refit at MB92: More Than Meets the Eye"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NVE0xNkhwZ0NORVZMUGIwanhnVTBJUE9JYWR5Qy1RZ0hNNVF6ZXdETWxWM1Y1c1MyT1diTnh1V1dsX2xjcHlXVHJ3Y2poY2N5Rjc1NTVwQ3M0aWZ4UTB3MkJKNUV6Y2FDNEcyZ25POUxNWHdQTHZ3RjBROHQ?oc=5",
   "names": [
@@ -1425,6 +1449,11 @@
   ],
   "one_line": "Superyacht Carpe Diem undergoes an extensive eight-and-a-half-month refit at MB92.",
   "recent": [
+   {
+    "published": "2026-12-02T06:23:29+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   },
    {
     "published": "2026-12-02T06:23:29+00:00",
     "source": "Megayacht News",
@@ -1537,19 +1566,26 @@
   "eff": 20,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit"
+   "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit",
+   "Family Of Reporter Killed In LA Helicopter Crash Sues Over Alleged Aircraft Defects"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHQ4OTBwYWdXX3BFYTl1SUpMdzZXckdNWU0xcUU0dnJKS3d5RDBXMWxnM3l0VGJwbjAxZkEwMlFTRFNlMGpGdUFnSTZyLUZaQ2tKMGRHdkxFb2ZYNmFSeUlEQ1I4SldRd25Odmw3TkdlUlppNUxnV0pPb1RxcFZRbUNOei00emZFakh2VExKaE91YlV4a0JEUjVwdEliZl9obDRPWUd2TERLQjJuUlBKb28zVGlMMXROQnlKTU5uekliQ3M4Yl93Q3B3S3hqNXM5U29YMA?oc=5",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXJKTmVtLWdIcHJvOXlZal9UbmgxbzVOOWNZRzdwbDNQVEt6UlNFanIwQ0g0R0Fsd1BWb251cWlQSTk1eHFFenk2U1lNdEx5S2FJVENsSU5mbWpqdVhZbTM1S1hfX09rSmtUUlRsb3ZNRXc5S2Y2MmttWExtR0QzOEVocm1rcXZlcjE5MnEzU1JuamwyX29lS05DRG1FM2VsYmd2N0RWeVhKSUJER2tDd2NPNzVlS0xyOUHSAdMBQVVfeXFMUE9ZanRPVFhXaEJqUjBkTzB3TDl5bkVpQ1JDNlRaNEw2RENQaXkwZDF0RlQybDJ0OUtrQXRqTHNJZm1jaklKMkNqYXZTaml5MTVvdEZwWmROekcydk14QjBTdU1GN2ZaS0lDdzk1eUZUSXNrVVYwMll5MmJpNDhmTUhXNUtHVGxEOUtPbTlHNWo0dU1RemlQVXprRWszZUhjVEdJQ0FhbGJOSk84a1BmNDJFalhnTG1aQ0l2WEQwNXpGS3hSSGFIbGFTTFJqWEs5LUtGZw?oc=5",
+   "published": "2026-12-01T23:17:15+00:00",
+   "title": "Family Of Reporter Killed In LA Helicopter Crash Sues Over Alleged Aircraft Defects"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXJKTmVtLWdIcHJvOXlZal9UbmgxbzVOOWNZRzdwbDNQVEt6UlNFanIwQ0g0R0Fsd1BWb251cWlQSTk1eHFFenk2U1lNdEx5S2FJVENsSU5mbWpqdVhZbTM1S1hfX09rSmtUUlRsb3ZNRXc5S2Y2MmttWExtR0QzOEVocm1rcXZlcjE5MnEzU1JuamwyX29lS05DRG1FM2VsYmd2N0RWeVhKSUJER2tDd2NPNzVlS0xyOUHSAdMBQVVfeXFMUE9ZanRPVFhXaEJqUjBkTzB3TDl5bkVpQ1JDNlRaNEw2RENQaXkwZDF0RlQybDJ0OUtrQXRqTHNJZm1jaklKMkNqYXZTaml5MTVvdEZwWmROekcydk14QjBTdU1GN2ZaS0lDdzk1eUZUSXNrVVYwMll5MmJpNDhmTUhXNUtHVGxEOUtPbTlHNWo0dU1RemlQVXprRWszZUhjVEdJQ0FhbGJOSk84a1BmNDJFalhnTG1aQ0l2WEQwNXpGS3hSSGFIbGFTTFJqWEs5LUtGZw?oc=5",
   "names": [],
-  "one_line": "Parents of a reporter killed in a Chatsworth helicopter crash filed a wrongful-death lawsuit.",
+  "one_line": "The family of a reporter killed in a Los Angeles helicopter crash has filed a lawsuit alleging aircraft defects.",
   "recent": [],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "Orange County Register"
+   "Orange County Register",
+   "Patch"
   ],
-  "title": "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit",
+  "title": "Family Of Reporter Killed In LA Helicopter Crash Sues Over Alleged Aircraft Defects",
   "topic": "Helicopter crash wrongful-death lawsuit",
   "us": true
  },
@@ -1632,20 +1668,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor"
+   "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor",
+   "Coast Guard Rescues Distressed Swimmers ‘Clinging’ To Buoy Offshore Hawaii"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR3l2S252Y3lLSjlRWkJjcmZRWElaZ3A2N1FGN2VHV3pJNThaYWU3VlMxMDFITTYxanhvdW1icjNjdTc4SnBSS0R3OEtIREZMU0ZWRWMyRU1sNzdqODBNU21EcDQ2cVdWaGZIZjZVZnprQVM1cFJ1RmF2ZVM5YS1RX2FGZG1LWDJpTFZVZjR1QkJrSE0yZ0tabWk0YUNteWxqWWduVw?oc=5",
+   "published": "2026-12-02T15:45:35+00:00",
+   "title": "Coast Guard Rescues Distressed Swimmers ‘Clinging’ To Buoy Offshore Hawaii"
+  },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWE4tYnIwV1VtYkpLZGRmSEhicnc5Um9xWE1ZT0g1Q2RQRDVBVVZPOVhPcHJFbUx2ZUhjN1R6UjdqX1EzbTh3VVFuUXNWZmpmRTBranhjeUp4cmxVT21tdGpPdW9KM0xDNWFsbU1EYUlhejFKZFJfRWU4MHN6aXdSdjM2ZEJrZHBDOWxRYlZoU1MxSTFpMndCV1JCZzRIeUZQLU4zT1ln?oc=5",
   "names": [],
   "one_line": "The Coast Guard pulled three swimmers off a buoy near Kauaʻi's Nāwiliwili Harbor.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-02T15:45:35+00:00",
+    "source": "nationalenquirer.com",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
-   "Hoodline"
+   "Hoodline",
+   "nationalenquirer.com"
   ],
   "title": "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor",
   "topic": "Coast Guard rescues swimmers",
@@ -1654,23 +1705,38 @@
  "coast-guard-training-albemarle": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_score": 40,
   "eff": 20,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Coast Guard to train at former Albemarle Hospital site"
+   "Coast Guard to train at former Albemarle Hospital site",
+   "Coast Guard medevacs 73-year-old cruise ship passenger off southeastern Puerto Rico"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnczYmtaekFhelhzTk1LQnpya3BhcWRlU2d5ZTBQbkhJbGlQR0FRU29Ydl82SDBwMzZESDByNnF2VW1qSGg2M3RFOTBvcDlITXR0NW5kX1JCa0FwZ3JKbmpZS2hDQXBQMkJza1VTU2xDWDBVUFdDQUlITG8xZU84MWNYT3JjTWwwdm9RR3ZFbE9wY3h2UWlKR2wyTTNISVBSQkNYV1A0N09va1J3QTIyTHZadzdJWVU?oc=5",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3lyWmVtN21VQVJtaWtMR2pRTVFwSkxLVXlabTNRTXBRRnZ0MG1VbEhsWGpfeEo0SzR0dVBHbkxDRk5HNkF4TWJvUG53Q281MFdyRWhMTHFCYl9HZS0wV1Vwd01wSjgyZ0lQNm5BOWFrV3E3RDVxYnlmUjhQSHN6NHY5Q2g0SWlsYTMyVFIzMGJlRk9NSWlUc2tfUVdGZ2N0aWo3Z2JtQV9jX0R4QWRWM01iUmJmUGNic3g0bFZCdEJCaFR1RURnU0ZlX1lBTGEtZVE?oc=5",
+   "published": "2026-12-02T17:29:31+00:00",
+   "title": "Coast Guard medevacs 73-year-old cruise ship passenger off southeastern Puerto Rico"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3lyWmVtN21VQVJtaWtMR2pRTVFwSkxLVXlabTNRTXBRRnZ0MG1VbEhsWGpfeEo0SzR0dVBHbkxDRk5HNkF4TWJvUG53Q281MFdyRWhMTHFCYl9HZS0wV1Vwd01wSjgyZ0lQNm5BOWFrV3E3RDVxYnlmUjhQSHN6NHY5Q2g0SWlsYTMyVFIzMGJlRk9NSWlUc2tfUVdGZ2N0aWo3Z2JtQV9jX0R4QWRWM01iUmJmUGNic3g0bFZCdEJCaFR1RURnU0ZlX1lBTGEtZVE?oc=5",
   "names": [],
-  "one_line": "The Coast Guard is set to train at the former Albemarle Hospital site.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
+  "one_line": "The U.S. Coast Guard successfully medevac'd a 73-year-old cruise ship passenger off the coast of southeastern Puerto Rico.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:29:31+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
   ],
-  "title": "Coast Guard to train at former Albemarle Hospital site",
+  "score": 40,
+  "sources": [
+   "NewsBreak: Local News & Alerts",
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard medevacs 73-year-old cruise ship passenger off southeastern Puerto Rico",
   "topic": "Coast Guard training site",
   "us": true
  },
@@ -2138,14 +2204,16 @@
   "breaking": false,
   "first_seen": "2026-12-02T17:01:06+00:00",
   "headlines": [
-   "Claire was turned off by date Chris. Read her brutal opinions on him"
+   "Claire was turned off by date Chris. Read her brutal opinions on him",
+   "Watch: Jungle first headliners announced for Latitude 2027",
+   "Ireland international in hot water after bizarre social media ‘scandal’"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSGE2WlpmUUFxMUJFTi1NR0w0ZDkzSkNITTlPQ1B2aWh4SEtHT1FGcVFVREZnQ1ZaQ3M0QXp1RkNzalphaWEwWFVuN1drTHVoa2N3bnR1aGw3QU84RzhtbnNueFNQcDJRcVV4QTc0YkFLZHlUVWxDVVFJcFhsUU1FejUyQjBtbGlqWEhxXzg0UzZXWm5iUkczQTZxM0tYU2NMTzlXQTUza1Rsak9zTlRmMV9GQmhSTjhqQ3hBRmxmTXktZ2RBalI4N2d0SXZrOXNuSFBDLWo0dmxPaEhCeEZJVTMyaEEwWXRxcmNyc2p2SS1lRkdsTHl4VWE3cFFVV0JnbXNLd0VlMWpNNThDWFkzVnlXRVdodw?oc=5",
-   "published": "2026-12-02T14:28:37+00:00",
-   "title": "Claire was turned off by date Chris. Read her brutal opinions on him"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pM1FhOHo1b3ZFSHVUcmR5d1J0V05aY3B4VzdmemdiSXFJRExwYXJxdkxyek1FdjdRdktGeWtoRVFmODBuZVN5a3JEOXJkTUNQY0NqWmRGdmk?oc=5",
+   "published": "2026-12-02T16:00:56+00:00",
+   "title": "Watch: Jungle first headliners announced for Latitude 2027"
   },
   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSGE2WlpmUUFxMUJFTi1NR0w0ZDkzSkNITTlPQ1B2aWh4SEtHT1FGcVFVREZnQ1ZaQ3M0QXp1RkNzalphaWEwWFVuN1drTHVoa2N3bnR1aGw3QU84RzhtbnNueFNQcDJRcVV4QTc0YkFLZHlUVWxDVVFJcFhsUU1FejUyQjBtbGlqWEhxXzg0UzZXWm5iUkczQTZxM0tYU2NMTzlXQTUza1Rsak9zTlRmMV9GQmhSTjhqQ3hBRmxmTXktZ2RBalI4N2d0SXZrOXNuSFBDLWo0dmxPaEhCeEZJVTMyaEEwWXRxcmNyc2p2SS1lRkdsTHl4VWE3cFFVV0JnbXNLd0VlMWpNNThDWFkzVnlXRVdodw?oc=5",
   "names": [],
@@ -2155,11 +2223,23 @@
     "published": "2026-12-02T14:28:37+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T16:00:56+00:00",
+    "source": "BBC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T13:24:54+00:00",
+    "source": "Extra.ie",
+    "trade": false
    }
   ],
   "score": 0,
   "sources": [
-   "Daily Mail"
+   "Daily Mail",
+   "BBC",
+   "Extra.ie"
   ],
   "title": "Claire was turned off by date Chris. Read her brutal opinions on him",
   "topic": "Dating review and opinions",
@@ -2354,23 +2434,31 @@
   "headlines": [
    "4-year-old starves to death at home after father dies more than a week earlier, police say",
    "Ex-husband of ‘1000-lb Sisters’ star arrested on child abuse charges",
-   "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel"
+   "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel",
+   "Mary Lynch: Mother of man accused of murdering Carrie Mullane denied bail"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fc1JndHV5TVNtMXVGbVJjT3B0TURkcHhBeUZ1Nl9Md1Zod2U2ZTd0VlpSNEpGYnNSMVBXemxINkF5MklRVlhzWDR4Q0xpTy1XOENfNDBCcFhEbHJq0gFiQVVfeXFMUDNrNkw4by1Sak5SUEdxSjFRNkVjWll3XzdBY21jb09YVWZXNWE1dV9CaVV4UURTMTdUY05SZDBvaUlxaVpyc2p1bFJ0Y2ZGODhyTnRlRkFVam1MZUk2a1MxX3c?oc=5",
-   "published": "2026-12-01T17:11:27+00:00",
-   "title": "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel"
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2RqYk5OaWJWWGJOTzdBNVgtOWVhVkpKM1JPZThva3F3SnhyVk5ybERqbGRyWWp1TTFhRFNrRXFlc1ppcjZNUzFXalFMU2I3LVhCbzZuOWhGM2N0amZKYzdoSVlxcWRRVExMZHg0QXNOaC1hQWhMOWVWM2VUMUxrandlNVo5SmhWV0dzVlJlOGpFUlRhUHRWSGtTb3FSRjlFWkZ6aVUyazZwWDhQYUIzTU9YSVZ4emJHQzZuT3RxSE9nZDA?oc=5",
+   "published": "2026-12-02T15:53:00+00:00",
+   "title": "Mary Lynch: Mother of man accused of murdering Carrie Mullane denied bail"
   },
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkRIRTl4Ynp4N2JCSW1zdlV0ZWoycHE3X1hMNUVJQ2JDSWU2VFdBNkwxdVNjYU1yNG9zejd5NFFtQ3EyYTlTYWE1X0xxX0h3MzZSaC1fTklpTXpEMU56NDFjZWxpR3IydVM4cFFSNUs1eWh3MFBKQXVMam04WmpzR1RRckJSQjJNQV9IMVJEbVJuR1h6MFV2LVBleGRkaVZmb0k1RUliLVNqdWcwWmc5REZIcC05SzdCamNxN2RzckhONGRxVnc0S2RFUmw0QdIBzgFBVV95cUxNSkRIRTl4Ynp4N2JCSW1zdlV0ZWoycHE3X1hMNUVJQ2JDSWU2VFdBNkwxdVNjYU1yNG9zejd5NFFtQ3EyYTlTYWE1X0xxX0h3MzZSaC1fTklpTXpEMU56NDFjZWxpR3IydVM4cFFSNUs1eWh3MFBKQXVMam04WmpzR1RRckJSQjJNQV9IMVJEbVJuR1h6MFV2LVBleGRkaVZmb0k1RUliLVNqdWcwWmc5REZIcC05SzdCamNxN2RzckhONGRxVnc0S2RFUmw0QQ?oc=5",
   "names": [],
   "one_line": "A young child tragically died at home after their father passed away.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-02T15:53:00+00:00",
+    "source": "Belfast Telegraph",
+    "trade": false
+   }
+  ],
   "score": 0,
   "sources": [
    "FOX 8 Local First",
-   "FOX 29 Philadelphia"
+   "FOX 29 Philadelphia",
+   "Belfast Telegraph"
   ],
   "title": "4-year-old starves to death at home after father dies more than a week earlier, police say",
   "topic": "Child welfare tragedy",
@@ -2883,10 +2971,12 @@
   "breaking": false,
   "first_seen": "2026-12-02T17:41:33+00:00",
   "headlines": [
-   "First Responders’ Quick Action Saves Hundreds"
+   "First Responders’ Quick Action Saves Hundreds",
+   "John Robert \"Robbie\" Hunt III Obituary (1976 - 2026) - Galivants Ferry, SC - Post and Courier",
+   "Fire official shares space heater safety tips"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:41:33+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzVlRVlBLU9kb0NRTmkzaktoTVpLUnFENG1aSWpWR1pzaFdMUUZPM1lnWW9wSi1Ec2pzRlMxRlNKVUdCakhOWVhybzN1d29ET0FEMFJnUm1KZDZ0MDNIVTJhbDluNkNiNk4wZ1RGLW5pSnFjUkFmazFIM09MR1lPUmdMdE5Cdw?oc=5",
    "published": "2026-12-02T17:00:00+00:00",
@@ -2904,7 +2994,9 @@
   ],
   "score": 20,
   "sources": [
-   "God's World News"
+   "God's World News",
+   "Post and Courier",
+   "WKYT"
   ],
   "title": "First Responders’ Quick Action Saves Hundreds",
   "topic": "First responders rescue action",
@@ -3135,14 +3227,15 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "I took my family on a Galapagos Islands cruise and it changed how I feel about wildlife"
+   "I took my family on a Galapagos Islands cruise and it changed how I feel about wildlife",
+   "The apex predators that call NZ home"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVkpTeWY1RXU5UzV1cTN6R1UzSVNhcDdtdC01eHhZNHZSWktBQWRWQ2FHbmY3S2Z3ang1Nmo0cFlseVV4bHdfX3pkTUdFdEVRWkFMRUJic1YtOGxTekRNZkhXMFI1cHVLcmFRTzgxQ0V0MmxyaV9ucGFPMnhQTkhPMlRVNTFMck5BM0s0YTZ0S25ma2N0N0l6T3hBX0x2aVZMd0UweDZCZzl4NVhxaGdJanRzdEszVWZyZ1BKOFlwUUVjNDdfOVBvTk1ld3hFV2VuNGZXZlJ2UzRkQkRyMGZ4NmVWdWI?oc=5",
-   "published": "2026-12-02T06:19:06+00:00",
-   "title": "I took my family on a Galapagos Islands cruise and it changed how I feel about wildlife"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTdockdLLXZaWFMtYVBsYldka2dxQmV5ZE8waVlRSkZLVm1vUEl4ZVp1dHAxazI4YWR5dF9wdHNnLU1wdWpmUExMekVvVXJnY1Jqd2lVdWRhWEVqNDlfX2hOVU9CUU9MRG13RUctVmJJd2FQcV9PVUxmZkxvYWFHekNfc1ZiOHpZOTh3?oc=5",
+   "published": "2026-12-02T15:53:26+00:00",
+   "title": "The apex predators that call NZ home"
   },
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVkpTeWY1RXU5UzV1cTN6R1UzSVNhcDdtdC01eHhZNHZSWktBQWRWQ2FHbmY3S2Z3ang1Nmo0cFlseVV4bHdfX3pkTUdFdEVRWkFMRUJic1YtOGxTekRNZkhXMFI1cHVLcmFRTzgxQ0V0MmxyaV9ucGFPMnhQTkhPMlRVNTFMck5BM0s0YTZ0S25ma2N0N0l6T3hBX0x2aVZMd0UweDZCZzl4NVhxaGdJanRzdEszVWZyZ1BKOFlwUUVjNDdfOVBvTk1ld3hFV2VuNGZXZlJ2UzRkQkRyMGZ4NmVWdWI?oc=5",
   "names": [],
@@ -3152,11 +3245,17 @@
     "published": "2026-12-02T06:19:06+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T15:53:26+00:00",
+    "source": "RNZ",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "RNZ"
   ],
   "title": "I took my family on a Galapagos Islands cruise and it changed how I feel about wildlife",
   "topic": "Galapagos Islands wildlife cruise review",
@@ -3171,10 +3270,16 @@
   "eff": 35,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Gale-force winds disrupt ferry services across Greece"
+   "Gale-force winds disrupt ferry services across Greece",
+   "Grim ferry tales: Robben Island festive season plans hit snag as transport vessel turns back"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXp1NjlLcFlpNktUUEVNMGhmZFBWSlJnYkE1SE9EdGlVVlVVYm5sMk44RDBMVnJ4REhNc0NSWXp2ZHExajRKYVVpZi0tcUJNQ1QwUDl4ZnZWSG1JV0pLWFA2MVhleExGaWNwMl9vZGxYblE4WmdqdE1MSkJuNVdrdWt5UmpkWlNqVVlSODVjR01ZR1dubmp0OFFqaWcyOEVlOV9pQ1l4RFYwWFR6RjJvam53XzJpM2dmZndscg?oc=5",
+   "published": "2026-12-02T10:17:26+00:00",
+   "title": "Grim ferry tales: Robben Island festive season plans hit snag as transport vessel turns back"
+  },
   "link": "https://www.cruisemapper.com/news/16993-gale-force-winds-disrupt-ferry-services-across-greece",
   "names": [],
   "one_line": "Gale-force winds caused widespread disruptions to ferry services across Greece.",
@@ -3183,11 +3288,17 @@
     "published": "2026-12-02T13:45:16+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T10:17:26+00:00",
+    "source": "News24",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "News24"
   ],
   "title": "Gale-force winds disrupt ferry services across Greece",
   "topic": "Gale-force winds disrupt Greek ferries",
@@ -3614,34 +3725,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T17:01:06+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-02T17:01:06+00:00",
   "headlines": [
-   "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst"
+   "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
+   "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
-   "published": "2026-12-02T15:47:32+00:00",
-   "title": "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst"
+   "published": "2026-12-02T17:35:47+00:00",
+   "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst"
   },
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
   "names": [],
-  "one_line": "One person died and the driver was taken into custody following a tractor-trailer crash on Route 109.",
+  "one_line": "One person died and a driver is in custody following a tractor-trailer crash on Route 109 in North Lindenhurst.",
   "recent": [
    {
     "published": "2026-12-02T15:47:32+00:00",
     "source": "Newsday",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T17:35:47+00:00",
+    "source": "Newsday",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 15,
   "sources": [
    "Newsday"
   ],
-  "title": "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
+  "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
   "topic": "Fatal tractor-trailer highway crash",
   "us": true
  },
@@ -4590,18 +4707,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
+  "brk_at": "2026-12-02T17:51:31+00:00",
   "brk_score": 30,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Three crew members were rescued #malaysiagazette"
+   "Three crew members were rescued #malaysiagazette",
+   "67-year-old man dies after suspected drowning off Peng Chau Ferry Pier"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2czc2RFSHlobW5JRnU0aFNFVmstNEtmR3pYZ0R4cGFfTVZNaXNVWjQ0U0tyd245Vk95RkhhZzgyMm4zdmFidmRiN01LMG9YQUZJUHN4dTM4cElUZl8zY2F3TUY1b1FlcEZNM2dKWm90Z0k1NFBtWURib1E3U2hxMUpXQU1XQTlFQVZUdjBpLWc3UlRfTkRucW9xazJoblJpS1VFTlFvSmZwZE1WTVlMZjBR?oc=5",
-   "published": "2026-12-02T14:26:01+00:00",
-   "title": "Three crew members were rescued #malaysiagazette"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEw2bWRZa2Z6UFF4ZEUxdEJlRFpOb0h6WXdESWJRaGNpZ2RwY1NDUVNNNGpDRkRoR1dnY1NJOXFGRXFkTHFqQWwxd0FoMDZtNkNPaVVNdGJkVVZ5TVMzV0c5eC15b0xSck9zYk1OYmVnQnJfRGRZQ1Q2WUpRUnJ6RWRuTzZnRVF1aHU4RlJ2czNBMjBmbkNOVmR4Z3dFWlE?oc=5",
+   "published": "2026-12-02T14:56:05+00:00",
+   "title": "67-year-old man dies after suspected drowning off Peng Chau Ferry Pier"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2czc2RFSHlobW5JRnU0aFNFVmstNEtmR3pYZ0R4cGFfTVZNaXNVWjQ0U0tyd245Vk95RkhhZzgyMm4zdmFidmRiN01LMG9YQUZJUHN4dTM4cElUZl8zY2F3TUY1b1FlcEZNM2dKWm90Z0k1NFBtWURib1E3U2hxMUpXQU1XQTlFQVZUdjBpLWc3UlRfTkRucW9xazJoblJpS1VFTlFvSmZwZE1WTVlMZjBR?oc=5",
   "names": [],
@@ -4611,11 +4729,17 @@
     "published": "2026-12-02T14:26:01+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T14:56:05+00:00",
+    "source": "Dimsum Daily",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Facebook"
+   "Facebook",
+   "Dimsum Daily"
   ],
   "title": "Three crew members were rescued #malaysiagazette",
   "topic": "Crew members rescued at sea",
@@ -5247,6 +5371,41 @@
   "topic": "MSC Poesia detained in Miami",
   "us": true
  },
+ "msc-seascape-homicide-galveston": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_score": 85,
+  "first_seen": "2026-12-02T17:51:31+00:00",
+  "headlines": [
+   "Firefighter went overboard during romantic cruise with surgeon wife"
+  ],
+  "hot": "msc-seascape-homicide-galveston",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
+   "published": "2026-12-02T15:55:14+00:00",
+   "title": "Firefighter went overboard during romantic cruise with surgeon wife"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
+  "names": [],
+  "one_line": "A firefighter went overboard during a cruise while traveling with his surgeon wife, sparking an investigation.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:55:14+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Firefighter went overboard during romantic cruise with surgeon wife",
+  "topic": "Suspected murder on cruise ship",
+  "us": true
+ },
  "msc-world-asia-naming": {
   "alerted": null,
   "big_sent": false,
@@ -5850,10 +6009,11 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas"
+   "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas",
+   "Carcass of whale killed by BC ferry preserved in ocean by Squamish Nation"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZGdOanpEdVFOUkZrdWFULUFFRmhqeVlab2xHTHFMc2FyODJCTDlsZ0o5LW9SbTRuNG5iQ1pYbEVMbEtBOGwxU2FIaTJPWjdUWHpUT0x3eVpQcmhFS2hSZmFPWUJBSjlWdkd1clJJOGdPaFhxeU9Ba2U2NVA?oc=5",
    "published": "2026-12-02T13:53:45+00:00",
@@ -5871,7 +6031,8 @@
   ],
   "score": 25,
   "sources": [
-   "Southgate News Herald"
+   "Southgate News Herald",
+   "KelownaNow"
   ],
   "title": "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas",
   "topic": "Orca health checks with drones",
@@ -6481,34 +6642,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Police investigate reports of vehicle break-ins in Richland Township"
+   "Police investigate reports of vehicle break-ins in Richland Township",
+   "Moment 'Grinch' thieves steal two light-up reindeers from beneath village's £5,000 Christmas display"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81azM4V0o2NGdyd1pHSmRlZHBBbGo3VURZZnlxb0IwQUZCSUF3dlhKNXpKdGdVbnp4Y05pZzFSNXJIQkhRRmlmVS1sZnFnYmxGdFBQMFBGSTFCTGVo0gFiQVVfeXFMTXZ1cTNuWTJadzlxVlRjNEZndTNNRFB2ZkFrUUJXN0FOWWR5OTUxcEs0WGZZb1pHZ2N5NjJiaFN3cXUyV3loT29CWEtHSHEwc2F0TFo2b0ZONEJiM3l0VVAtdWc?oc=5",
-   "published": "2026-12-02T03:17:18+00:00",
-   "title": "Police investigate reports of vehicle break-ins in Richland Township"
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXlnZmtkUkpyWWxUVjZrWm5sdHFuOEx2a0Z0ZHlxWmZadkUxVWw2SXBCZkNZOFZLcDNHUGpEM3UtM1d4N3V1dDhIRTEtaXhiLVVjYTFkaUk2RndrbFMxZmFUdmg3bnRWNHJQWUxueGNjVDVBU0pIQnhVUFRnQzFMYm5Fbk9xTmZjTFBWUDU5OURnVFc1cXhKcXVocEpXVmpuankyQXNZQno1MVI2aE54ZlZnbS04UGpHS3pCTDh2eEg2VmRfdlY0WTVFaFBjX3pLUFg4SUVNdHTSAd4BQVVfeXFMUEc4SThQbDFSc1ZPbVB2T0tleDYwXzZjTXNuNEQ3cmM5VWlueWo3alMwME1iUUk1YWNNS3g4ei12azJQT09fYWdSRUgySEhlQjFaZmVWc1BqZ0RDTnFUQzJfT1BfcGNzZlg1SFF5LUVrQjI0V3NJMmY0U2p1ckZZY1lJSmFtYlUzbktJUzJiNTZJVWRGVmJjSlA0YXNlNW1iMkEyb21vZ2ptRmNGTDZ6Qk5CSEp0R0VDU1cyVXZDM2lpQ1BwSGtqVGNjUjNoeThkMXZiUlhpeUdWcTJyRGR3?oc=5",
+   "published": "2026-12-02T13:46:30+00:00",
+   "title": "Moment 'Grinch' thieves steal two light-up reindeers from beneath village's £5,000 Christmas display"
   },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81azM4V0o2NGdyd1pHSmRlZHBBbGo3VURZZnlxb0IwQUZCSUF3dlhKNXpKdGdVbnp4Y05pZzFSNXJIQkhRRmlmVS1sZnFnYmxGdFBQMFBGSTFCTGVo0gFiQVVfeXFMTXZ1cTNuWTJadzlxVlRjNEZndTNNRFB2ZkFrUUJXN0FOWWR5OTUxcEs0WGZZb1pHZ2N5NjJiaFN3cXUyV3loT29CWEtHSHEwc2F0TFo2b0ZONEJiM3l0VVAtdWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXlnZmtkUkpyWWxUVjZrWm5sdHFuOEx2a0Z0ZHlxWmZadkUxVWw2SXBCZkNZOFZLcDNHUGpEM3UtM1d4N3V1dDhIRTEtaXhiLVVjYTFkaUk2RndrbFMxZmFUdmg3bnRWNHJQWUxueGNjVDVBU0pIQnhVUFRnQzFMYm5Fbk9xTmZjTFBWUDU5OURnVFc1cXhKcXVocEpXVmpuankyQXNZQno1MVI2aE54ZlZnbS04UGpHS3pCTDh2eEg2VmRfdlY0WTVFaFBjX3pLUFg4SUVNdHTSAd4BQVVfeXFMUEc4SThQbDFSc1ZPbVB2T0tleDYwXzZjTXNuNEQ3cmM5VWlueWo3alMwME1iUUk1YWNNS3g4ei12azJQT09fYWdSRUgySEhlQjFaZmVWc1BqZ0RDTnFUQzJfT1BfcGNzZlg1SFF5LUVrQjI0V3NJMmY0U2p1ckZZY1lJSmFtYlUzbktJUzJiNTZJVWRGVmJjSlA0YXNlNW1iMkEyb21vZ2ptRmNGTDZ6Qk5CSEp0R0VDU1cyVXZDM2lpQ1BwSGtqVGNjUjNoeThkMXZiUlhpeUdWcTJyRGR3?oc=5",
   "names": [],
-  "one_line": "Police investigate reports of vehicle break-ins in Richland Township.",
+  "one_line": "Thieves stole light-up reindeers from beneath a village's Christmas display.",
   "recent": [
    {
-    "published": "2026-12-02T03:17:18+00:00",
-    "source": "FOX 29 Philadelphia",
+    "published": "2026-12-02T13:46:30+00:00",
+    "source": "Daily Mail",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "FOX 29 Philadelphia"
+   "FOX 29 Philadelphia",
+   "Daily Mail"
   ],
-  "title": "Police investigate reports of vehicle break-ins in Richland Township",
+  "title": "Moment 'Grinch' thieves steal two light-up reindeers from beneath village's £5,000 Christmas display",
   "topic": "Vehicle break-ins police investigation",
   "us": true
  },
@@ -6545,10 +6708,16 @@
    "Commuters Rush to Collect ₹500 Notes After Scooter-Tanker C…",
    "Currency notes fly across K'taka NH after accident; hawala link suspected",
    "Cash spills on Mangaluru highway after truck hits scooter, mad rush to pick up money",
-   "Motorists scramble for cash after gas tanker crushes scooter carrying bag of money"
+   "Motorists scramble for cash after gas tanker crushes scooter carrying bag of money",
+   "Jharkhand: 11 killed as tanker overturns onto auto-rickshaw; PM Modi announces Rs 2 lakh ex-gratia"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmtmbTFva0hPb2E0UDFFRWFwN19TUjIwNTgyb3k1dWgyeU5UMS1wNGRwREx2ajFVRjA3S1EtOHRDQ0pzUERoQVc0VHY5SXg3NGkwQldDQkFnaW1SWll6WURGd2oxX2d6bzJxVHFGZVdnQXRIc3hBVlZjTzlBRlJMSjJtLW1tZmRvQmVjSTNaYjB5ODB0TTJXQ3Y2b1AyYmhhMkMxbTc5V0RHY2d0d2pjTXhyOUF0ZzU4cGNVcGZzUEROQklCLXNOdTFkT1JsbFhRNHfSAdcBQVVfeXFMT05JQ2R5MWQ0bmx3NlNYUEZ0azJaWUpQSm5uak1ZUUdyWEFubjRDM3RLWUZHNEw4UVZob2RJcWxlc2t2dXA1clR2blhzWGhxTzhiVm1McjVxMXB0T256S1d5aUNJMkNINGxfb2JZMUxUM01abVh3a0FaS2VTWnp0cTRlSFNsUExLM2NIWEUwZGJ5VU5FSnVHbXp1Zk41NUJRYTZpUmYtLURxVXRaMUpvT2xrdlRyNkxfSHNmcFhwREU0Tk9kNTJ0MDVSbm5ud3BReTJTM1JnMkE?oc=5",
+   "published": "2026-12-02T17:38:58+00:00",
+   "title": "Jharkhand: 11 killed as tanker overturns onto auto-rickshaw; PM Modi announces Rs 2 lakh ex-gratia"
+  },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeElzeUwwUDloai1rNmRHS21CTHNQM2NoVURIQXMtZjdsdUs2UHdGOGZkdnlIdVBvZ21IbWNfU0taWVF0ZkxBQncyRXNKYm9jWlN2TloySHUxek9RRTFHNExkM1N2OHMyLUVYYkk2V0hzcHlrQnR3QW5WaXczU0FrT2czRWJ1cHZBOFBDeF8yWkRsZ3JSLXZVLWV1UjZRWl8wbEJDeEJJMDl4R3Y0TERLdkxaWG9IcWo20gG-AUFVX3lxTE05RnQxLWNxVUt5ellGbzJKM3pwRml5SEhNUHgwMkt3S1hBdDdPa21TUjlvNEpOVnhzZkIyb0RpMnpldmdIRTE1aXFpdlBpZnd3Vmlfdjd1bDhwb3AwcUVFNjNYNEhzSnNNcElGVEVSVE1yWEtqLTNURllGQzJ3VXBjbXFhR1FiaGlhQTVreExKNkVHRElXb1g5UVVnbmE3MWdJQTBUNWlyQVVsSE9oNllxY05CRHE1VjZFbndrTlE?oc=5",
   "names": [],
   "one_line": "Cash spilled on a Mangaluru highway after a truck hit a scooter, triggering a mad rush to pick up money.",
@@ -6556,6 +6725,11 @@
    {
     "published": "2026-12-02T13:11:50+00:00",
     "source": "NeedToKnow.co.uk",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T17:38:58+00:00",
+    "source": "News9live",
     "trade": false
    }
   ],
@@ -6565,7 +6739,8 @@
    "Gujarat Samachar",
    "Rediff.com",
    "India Today",
-   "NeedToKnow.co.uk"
+   "NeedToKnow.co.uk",
+   "News9live"
   ],
   "title": "Cash spills on Mangaluru highway after truck hits scooter, mad rush to pick up money",
   "topic": "Road accident and cash looting",
@@ -6794,10 +6969,16 @@
   "eff": 35,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall"
+   "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall",
+   "Rainfall in Europe improves water levels for river cruises"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGNGbkZCa3ozS3hwZ1A5LXc1WFdobk5NcTFaQUZKN1NqNWVnQjM0dlU5NU9RR2pUXzduWVBMeV9CUkt5MDZVUFY4YjdVRFVsN3dKc1MwUUxIeDRjMmtHWi1kNE1lbXNoRm1zdlp5UV9QbElEYkUxa2J2WXBTSmpiVm9aejc1bGgweTlGX1dOSTFfeTUtbTNiQlM1RVM2YUQ2OHJGWA?oc=5",
+   "published": "2026-12-02T08:34:45+00:00",
+   "title": "Rainfall in Europe improves water levels for river cruises"
+  },
   "link": "https://www.cruisemapper.com/news/16997-scenic-emerald-cruises-resume-full-rhine-danube-operations",
   "names": [],
   "one_line": "Scenic and Emerald Cruises resumed full Rhine and Danube voyages following heavy rainfall and high water.",
@@ -6806,11 +6987,17 @@
     "published": "2026-12-02T13:45:16+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T08:34:45+00:00",
+    "source": "Travel Weekly",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Travel Weekly"
   ],
   "title": "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall",
   "topic": "Rhine and Danube river cruises resume",
@@ -7055,30 +7242,44 @@
   "breaking": false,
   "first_seen": "2026-12-02T17:01:06+00:00",
   "headlines": [
-   "Buying Black: Sugarlish Cookies"
+   "Buying Black: Sugarlish Cookies",
+   "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
+   "Iraqi diplomat held in Texas on charge of soliciting a minor online"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQVlzRHNfQWJxakdKcWhMN3VBbkNCSTJXakQ5M1g1QlZfR2ExY1lGemNLSEdYc0JVM3FqekhFa3E4LWtpVTRXSlFoMGxzWUJZQ00zcU01aU9hcGM50gFiQVVfeXFMTUU1R1FfWTBTMW5iTzhxWnFXcWdmM2FrdXEtemlFUU1ha0pGc2Y2ZUtZWnBYZllzQTJYcFFobDJUMGNMSHpyYTRZcFc2RXlMU2dkVTdZU0dlaWNuNkhtOVhfSXc?oc=5",
-   "published": "2026-12-02T16:15:15+00:00",
-   "title": "Buying Black: Sugarlish Cookies"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0lnRkdxRVhGZG9vRkJSOU9oZ1RMMldmRUF6WFlHaE5FVW42Z0c0WTJjbHkxLVFYWnl6THl2UWFmRGV4WU9sQlA2a2Y4QUZhVENrVU15R3RGbVhxUi1oVTRJS0E5MFJXTHQwT2x4S3dzZDc1Vy1xV3FGZGg0ZWJUSXZPOEplbUh4NWdJN01VaXNzd0hxTTNuS25uRnh5MkRFQVFMSFdMS1c3eGlsR24xN2tWOFJyUQ?oc=5",
+   "published": "2026-12-02T16:25:47+00:00",
+   "title": "Iraqi diplomat held in Texas on charge of soliciting a minor online"
   },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQVlzRHNfQWJxakdKcWhMN3VBbkNCSTJXakQ5M1g1QlZfR2ExY1lGemNLSEdYc0JVM3FqekhFa3E4LWtpVTRXSlFoMGxzWUJZQ00zcU01aU9hcGM50gFiQVVfeXFMTUU1R1FfWTBTMW5iTzhxWnFXcWdmM2FrdXEtemlFUU1ha0pGc2Y2ZUtZWnBYZllzQTJYcFFobDJUMGNMSHpyYTRZcFc2RXlMU2dkVTdZU0dlaWNuNkhtOVhfSXc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPenM4VW1jczgtbERSU25OQlh3VmRuQ1ZudnV2eTlQdTZYY3NQd1ZfMGNVZmVVaFhZQzUzem5YbERhVmkwWnF1bWpPZ3BGN1E1dW4zQWE3bVNfcVJWZFUzU0dOdEpPOFFvbjdBc2QyNHd2cVBNS0tqMWlfR2VJek5QZkdybjZ4SXJXS3NHOElhU3M2NHBqRTV3ajBHN2Flak9QMXYyRmdjR0VLa1g0SjJ1RUVJaEswcWJ4UHdtcFd6ZjFPV1ZlSmdnLUpiMGpaZlJnWVlObmhYaXdncFcwY2IyWnBFMmxzM0Y1OGNNWXpMdXAxRS1B?oc=5",
   "names": [],
-  "one_line": "A local television segment highlights a Philadelphia cookie business.",
+  "one_line": "A new Irish theatrical production explores the dark history of the Magdalene laundries for the holiday season.",
   "recent": [
    {
     "published": "2026-12-02T16:15:15+00:00",
     "source": "FOX 29 Philadelphia",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T14:51:30+00:00",
+    "source": "Irish Independent",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T16:25:47+00:00",
+    "source": "The Insight International",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "FOX 29 Philadelphia"
+   "FOX 29 Philadelphia",
+   "Irish Independent",
+   "The Insight International"
   ],
-  "title": "Buying Black: Sugarlish Cookies",
+  "title": "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
   "topic": "Local cookie business spotlight",
   "us": true
  },
@@ -7088,24 +7289,39 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Small island, big change"
+   "Small island, big change",
+   "Herm Trident's departing crew member thankful for appreciation",
+   "A Fish That Hatched Just Two Years After Montana Became a State Has Been Found to Be Around 130 Years Old"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzMWs0dU00TEt0azdsOHM4Tk5BbjlhZFlmWTctNUtveHJtRU10bXF0eU14c1ZCNkxFV0N5ckVqZVN6d29FcTY4M0NKb3JRbW4wVDdyNU9QVTQ?oc=5",
-   "published": "2026-12-01T19:51:13+00:00",
-   "title": "Small island, big change"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ya0hfZllsMkFmcDFsZXhmYmZzZmhtaGxIQlRYcjN3S0gwNFRZTlRUbUVvUEVCNmtEb2RzR2ZxcTdlNi1lbkN4STlTMk0ybGFPOUhFLUh1blA?oc=5",
+   "published": "2026-12-02T15:35:37+00:00",
+   "title": "Herm Trident's departing crew member thankful for appreciation"
   },
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzMWs0dU00TEt0azdsOHM4Tk5BbjlhZFlmWTctNUtveHJtRU10bXF0eU14c1ZCNkxFV0N5ckVqZVN6d29FcTY4M0NKb3JRbW4wVDdyNU9QVTQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xQWcyU1QtLURlMi1hMUZVVHZPaC1Vc3VneEgzV01GbUtHUFYyY1dPNThGOEVlUWluTnBQZkRWVDVQbkVYeDNQSTczWlNRTUFxSC1hS3hKaEdUZVlKQmU4bVBZOWRSMHNpRHJSelROdEdHdw?oc=5",
   "names": [],
-  "one_line": "A local feature explores changes on a small island community.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "The Signal"
+  "one_line": "A fish discovered in Montana has been scientifically estimated to be around 130 years old.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:35:37+00:00",
+    "source": "BBC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T13:15:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
+   }
   ],
-  "title": "Small island, big change",
+  "score": 15,
+  "sources": [
+   "The Signal",
+   "BBC",
+   "The Daily Galaxy"
+  ],
+  "title": "A Fish That Hatched Just Two Years After Montana Became a State Has Been Found to Be Around 130 Years Old",
   "topic": "Small island community change",
   "us": true
  },
@@ -7314,6 +7530,39 @@
   "topic": "Storm Argos disrupts Aegean ferries",
   "us": false
  },
+ "storonsky-nixie-broker-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:51:31+00:00",
+  "headlines": [
+   "NIXIE: Lürssen’s Latest Megayacht"
+  ],
+  "hot": "storonsky-nixie-broker-lawsuit",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43NnBVMWk2OU9pVnBPUkgtb3N0bXo4LW9BLWFhcm5SeWczeHRLTWM3a2NBUDRkMXBCSTNRQXBIUWdzaUVEc3lyd0lleXM5V1RiZ3YtRkw1ZEk3ZkRUYWlqTHZuYVRzR09odlRkZlY0Vm00dC0tU1UwOGt3?oc=5",
+   "published": "2026-12-02T14:19:47+00:00",
+   "title": "NIXIE: Lürssen’s Latest Megayacht"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43NnBVMWk2OU9pVnBPUkgtb3N0bXo4LW9BLWFhcm5SeWczeHRLTWM3a2NBUDRkMXBCSTNRQXBIUWdzaUVEc3lyd0lleXM5V1RiZ3YtRkw1ZEk3ZkRUYWlqTHZuYVRzR09odlRkZlY0Vm00dC0tU1UwOGt3?oc=5",
+  "names": [],
+  "one_line": "An overview of Lürssen's latest luxury megayacht delivery, Nixie.",
+  "recent": [
+   {
+    "published": "2026-12-02T14:19:47+00:00",
+    "source": "www.yachting-mag.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "www.yachting-mag.com"
+  ],
+  "title": "NIXIE: Lürssen’s Latest Megayacht",
+  "topic": "Lürssen megayacht Nixie delivery",
+  "us": false
+ },
  "streaming-free-movies-december": {
   "alerted": null,
   "big_sent": false,
@@ -7391,19 +7640,19 @@
   "eff": 20,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Six killed as tanker overturns on autorickshaw in Jharkhand's Gumla",
    "Death toll in Gumla tanker-auto collision rises to 10, four children and four women among dead (Ld)",
    "Four children among 10 killed in tanker-autorickshaw crash in Jharkhand’s Gumla",
    "At Least 10 Die After Cement Tanker Hits Auto in Jharkhand's Gumla",
    "At Least 6 Killed As Tanker Overturns On Auto Carrying Schoolchildren In Jharkhands Gumla",
-   "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla"
+   "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
+   "Waiting for a booking, Bengaluru cabbie dies after water tanker rams parked car into electric pole"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWm1VVUV0NlZwYi1yUE13ZTkzWkp3bDlTUlpaT2sxYU9ka2lsRzU3R2Ywb1pCejZjMTdvZEtBX0hoU2hIVlNDV0tFY1dRTDA4U0g4dGdqRVU5MEJoWFBfaFkzWXhLV2o1LWJGZWpON19iQmpBMl9RWS1NdkxiNElmUWk0WjF0M3Yybm1fOUlWUjR3VHd4WTk3VjZmazBaVVl2SmxBMVd0bUlmbTd0YTZlQzRTNXBNQnJrQ0tPQWVzS19Nbk5tUFHSAcYBQVVfeXFMT1ptVVVFdDZWcGItclBNd2U5M1pKd2w5U1JaWk9rMWFPZGtpbEc1N0dmMG9aQno2YzE3b2RLQV9IaFNoSFZTQ1dLRWNXUUwwOFNIOHRnakVVOTBCaFhQX2hZM1l4S1dqNS1iRmVqTjdfYkJqQTJfUVktTXZMYjRJZlFpNFoxdDN2Mm5tXzlJVlI0d1R3eFk5N1Y2ZmswWlVZdkpsQTFXdG1JZm03dGE2ZUM0UzVwTUJya0NLT0Flc0tfTW5ObVBR?oc=5",
-   "published": "2026-12-02T12:25:51+00:00",
-   "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla"
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaVZkYWtLWU9kX3R1WDAteXRmaEpINWZzSHhreFczNmhJQ2NvNUkyTWFpUmdfUDlyMXdTTTJodnNJdFkxS3d3dlJ2cE5GRDBwQlM2Z2p2SWRQcEs2XzZhNk1YZFVEX1JEXzZES0NMZm1oeHBrQVlsNVJmb09OVVQ1XzMyQ0tCMkxaT2w2MWVrUFFvaGFrb3U3dlNwUFhRcVpobXZab2xYNmxOZm1JMFFvcmdNcjNyTlk5ckx4UTQyNjBsTnFNR3c5UlByNklMazNvbTJ4b2ZvWEZFS1h2OG1RLUZFcTIwX0lYeE45M1Q2SlR2SG9DR3A4MklRVWs5UjVNYzRWanZVQ2dFQdIBigJBVV95cUxQaVZkYWtLWU9kX3R1WDAteXRmaEpINWZzSHhreFczNmhJQ2NvNUkyTWFpUmdfUDlyMXdTTTJodnNJdFkxS3d3dlJ2cE5GRDBwQlM2Z2p2SWRQcEs2XzZhNk1YZFVEX1JEXzZES0NMZm1oeHBrQVlsNVJmb09OVVQ1XzMyQ0tCMkxaT2w2MWVrUFFvaGFrb3U3dlNwUFhRcVpobXZab2xYNmxOZm1JMFFvcmdNcjNyTlk5ckx4UTQyNjBsTnFNR3c5UlByNklMazNvbTJ4b2ZvWEZFS1h2OG1RLUZFcTIwX0lYeE45M1Q2SlR2SG9DR3A4MklRVWs5UjVNYzRWanZVQ2dFQQ?oc=5",
+   "published": "2026-12-02T14:53:00+00:00",
+   "title": "Waiting for a booking, Bengaluru cabbie dies after water tanker rams parked car into electric pole"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWQySG41UlJkd2NRSWE1d0lOSE1FeWx1MFAyT0c0TFlOX0dRSnBWbDNYcnFfS3h1aG9iLVZjYXgwQl82Tnd3c3N5cmVreWRKN3FRVDd4Z2RVclRPd3VrSWo5QjBuVTc5cDgyalRSNkhyQ0thaE1fbXRlSVQzbzAtWG5ZZllxMXl4eWIwODVXNDFsQnZIUjVXOTl1T05rcjl1RnE1d21NczN6MTBGempMakREaGtMa00xbXBFdks3X0zSAcABQVVfeXFMTW1kMkhuNVJSZHdjUUlhNXdJTkhNRXlsdTBQMk9HNExZTl9HUUpwVmwzWHJxX0t4dWhvYi1WY2F4MEJfNk53d3NzeXJla3lkSjdxUVQ3eGdkVXJUT3d1a0lqOUIwblU3OXA4MmpUUjZIckNLYWhNX210ZUlUM28wLVhuWWZZcTF5eHliMDg1VzQxbEJ2SFI1Vzk5dU9Oa3I5dUZxNXdtTXMzejEwRnpqTGpERGhrTGtNMW1wRXZLN19M?oc=5",
   "names": [],
@@ -7428,6 +7677,11 @@
     "published": "2026-12-02T12:25:51+00:00",
     "source": "Republic World",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T14:53:00+00:00",
+    "source": "The Times of India",
+    "trade": false
    }
   ],
   "score": 20,
@@ -7438,7 +7692,8 @@
    "Telangana Today",
    "Asianet Newsable",
    "Free Press Journal",
-   "Republic World"
+   "Republic World",
+   "The Times of India"
   ],
   "title": "Tanker overturns on auto in Jharkhand’s Gumla, six killed; schoolchildren among victims",
   "topic": "Tanker overturns on autorickshaw",
@@ -7505,22 +7760,30 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750"
+   "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750",
+   "Titanic Hotel Belfast NYE masquerade ball with Strictly star John Nellis"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:51:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xeWtUY2hQSjVjY2RNRHEtS0dKSnV6N09vWmgtZUJseWtxNGR5cnBmUWtQLWRJMmVwNklHSE1tdHZCQ3hKLUQ1T0RTdmdXR3VZQXJVdGd1ZEtGOFBHdVRhZjhUdVEzNDlFLUE?oc=5",
-   "published": "2026-12-02T02:19:00+00:00",
-   "title": "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pblpXU1Fjc2IwZFhCTGdsNHVNYlA1QmdIeC1wbTB0YTEwQTBMUDgzOXAtZ21UOVhQM0w0TDdnV3A0SUNFcHFnUnd0c3c3a0cwNW0yM1MxV1U5eE16N1pHdVNYclAtMmFtdWpwU044SHZwbUczSjI4?oc=5",
+   "published": "2026-12-02T17:22:35+00:00",
+   "title": "Titanic Hotel Belfast NYE masquerade ball with Strictly star John Nellis"
   },
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xeWtUY2hQSjVjY2RNRHEtS0dKSnV6N09vWmgtZUJseWtxNGR5cnBmUWtQLWRJMmVwNklHSE1tdHZCQ3hKLUQ1T0RTdmdXR3VZQXJVdGd1ZEtGOFBHdVRhZjhUdVEzNDlFLUE?oc=5",
   "names": [],
   "one_line": "The famous wooden prop door from the film Titanic sells for over $700,000 at auction.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-02T17:22:35+00:00",
+    "source": "LoveBelfast",
+    "trade": false
+   }
+  ],
   "score": 35,
   "sources": [
-   "Parade Magazine"
+   "Parade Magazine",
+   "LoveBelfast"
   ],
   "title": "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750",
   "topic": "Titanic movie prop door auction",
@@ -8312,27 +8575,39 @@
   "eff": 45,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors"
+   "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors",
+   "New 100,000-ton Ford-class Aircraft Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWs4cC1WV3d5VzNlNWZPekFtN3poR3dpSUJMVEYybGM3UU8waHFYYUw2SmlNMlRld2JHNl82SmdVWHJGeFFlNENwM21zQkM4YkZCYS1CZzRuMkNrblc1UWc1UWVUeTQwQ3pOdVhfWjh5WkduMzdEYnpZSk1jcGFJb0V1cUVJWG9HclJ0eFdR?oc=5",
+  "last_seen": "2026-12-02T17:51:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ1ItZnVZN2puRGJwSmg2dmFmVDUxZXFWZ1Z2eEp6V0FrNVBZUGdWOE41cTFLTlVpcXBvRzNkTnZQX1JlSVVkZkdyTndNazFnODN6Mk94dEhjaUl3aFMzVlBFR3UwcDBZX3FtV0ZJdTdyeXRVUk51S29LaHF6emFoMV96a2NRa2VHekZZQXkwbnZIUWd4SGRmTTNvWEJQc25rUFpKdTh4WGxaWFA3SnRtc2R0VHkwcDdyN0ZUYU5pbXZsZ2NtbGxTbWIzajNZb0RCRlJaQnp0TQ?oc=5",
+   "published": "2026-12-02T16:17:05+00:00",
+   "title": "New 100,000-ton Ford-class Aircraft Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ1ItZnVZN2puRGJwSmg2dmFmVDUxZXFWZ1Z2eEp6V0FrNVBZUGdWOE41cTFLTlVpcXBvRzNkTnZQX1JlSVVkZkdyTndNazFnODN6Mk94dEhjaUl3aFMzVlBFR3UwcDBZX3FtV0ZJdTdyeXRVUk51S29LaHF6emFoMV96a2NRa2VHekZZQXkwbnZIUWd4SGRmTTNvWEJQc25rUFpKdTh4WGxaWFA3SnRtc2R0VHkwcDdyN0ZUYU5pbXZsZ2NtbGxTbWIzajNZb0RCRlJaQnp0TQ?oc=5",
   "names": [
    "USS John F. Kennedy"
   ],
-  "one_line": "The US carrier USS John F. Kennedy became the first to power a naval base using its nuclear reactors.",
+  "one_line": "The new Ford-class aircraft carrier USS John F. Kennedy uses its nuclear reactors to supply shore power to Naval Station Norfolk.",
   "recent": [
    {
     "published": "2026-12-02T12:27:10+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T16:17:05+00:00",
+    "source": "19FortyFive",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 60,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "19FortyFive"
   ],
-  "title": "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors",
+  "title": "New 100,000-ton Ford-class Aircraft Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
   "topic": "Carrier powers naval base",
   "us": true
  },
