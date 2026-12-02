@@ -1,4 +1,120 @@
 {
+ "702066d0812d": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "World’s First Large Floating Data Centre In US Could Be Supplied In 12 Months By Samsung Heavy"
+  ],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-02T13:47:33+00:00",
+  "link": "https://www.marineinsight.com/samsung-heavy-floating-data-centre-texas/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-heavy-floating-data-centre-texas",
+  "names": [
+   "Anthem of the Seas"
+  ],
+  "one_line": "Samsung Heavy Industries has completed the design for the world's first large floating data center planned in Texas.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:45:39+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 90,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "World’s First Large Floating Data Centre In US Could Be Supplied In 12 Months By Samsung Heavy",
+  "topic": "First large floating data centre",
+  "us": true,
+  "yt": [
+   {
+    "channel": "The Megaship Files",
+    "hours": 137,
+    "id": "LSNw0JOXrlg",
+    "published": "2026-11-26T20:17:21+00:00",
+    "ratio": 218.6,
+    "title": "The Anthem of the Seas Storm, Hour by Hour: What Passengers Never Saw",
+    "views": 220580
+   },
+   {
+    "channel": "Maritime Ledger",
+    "hours": 99,
+    "id": "KWJjVWiGuIM",
+    "published": "2026-11-28T10:31:23+00:00",
+    "ratio": 5.3,
+    "title": "How Malaysia Built a Shipping Powerhouse (without anyone noticing)",
+    "views": 153823
+   },
+   {
+    "channel": "Shaft Alley",
+    "hours": 63,
+    "id": "tOjFFLc3RZY",
+    "published": "2026-11-29T22:00:10+00:00",
+    "ratio": 2.7,
+    "title": "Why Do America's Nuclear Submarines Still Carry a Diesel Engine From the 1930s?",
+    "views": 100291
+   }
+  ]
+ },
+ "91e4584b4884": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Heavily delayed CalMac ferry meets speed requirements in sea trials"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.bairdmaritime.com/passenger/ferry/glen-rosa-clyde-sea-trials",
+  "names": [],
+  "one_line": "Ferguson Marine's new Ro-Pax ferry successfully met speed requirements during sea trials ahead of a 2027 handover.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:39:21+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Heavily delayed CalMac ferry meets speed requirements in sea trials",
+  "topic": "CalMac ferry meets speed requirements",
+  "us": false
+ },
+ "aesen-hybrid-crew-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.marinelink.com/news/aesen-adds-fuelsaving-hybrid-vessel-544719",
+  "names": [],
+  "one_line": "Aesen Group has added a new fuel-saving hybrid propulsion crew boat to its offshore fleet.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:33:01+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
+  "topic": "Hybrid crew boat addition",
+  "us": false
+ },
  "alaska-fishing-vessel-ntsb": {
   "alerted": null,
   "big_sent": false,
@@ -20,24 +136,61 @@
   "topic": "Alaska fishing vessel fatal trip NTSB",
   "us": true
  },
+ "allseas-malampaya-gas-project": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.marinelink.com/news/allseas-completes-deepwater-work-544706",
+  "names": [],
+  "one_line": "Allseas has completed offshore subsea installation work for the Malampaya gas development project in the Philippines.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:19:17+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project",
+  "topic": "Malampaya gas project installation",
+  "us": false
+ },
  "alternative-fuel-ship-orders": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Alternative-Fuel Ship Orders Hit Two-Year High as LNG Dominates Newbuilding Market"
+   "Alternative-Fuel Ship Orders Hit Two-Year High as LNG Dominates Newbuilding Market",
+   "Fleetzero and AET Debut World's Longest-Range Plug-In Hybrid-Electric Offshore Support Vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://gcaptain.com/alternative-fuel-ship-orders-hit-two-year-high-as-lng-dominates-newbuilding-market/",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOV9WeTEyR0tuRzlRUVhNY2hDQ1NrSGs3THNJZkxaWDc4S1pSNXJhTkkxSEtJeGlYMGYxMGVIWnBSN0ZiTElEZGU2ZGhLZnd3VW1icTFXOHd6b0VUdzU5bUlqNm8wS1diUEd2RjRybHF4aUI0R1ItSnlEUXhIS3dDX3EzN19MNlM0bnFxRzR4TVUxeXMyY1NYY0NzcnJMSDJuREh4b04xb01mZGItZVZ0Z0lvSjVJenlxYzRZOFgzNnZXV2hIM0UtV3pZVkJkRWUteURYODFUNkFqekxVdzc5cm5R?oc=5",
   "names": [],
-  "one_line": "Orders for alternative-fueled vessels reached a two-year monthly high with LNG dominating the market.",
-  "score": 20,
-  "sources": [
-   "gCaptain"
+  "one_line": "Fleetzero and AET debuted the world's longest-range plug-in hybrid-electric offshore support vessel.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:07:00+00:00",
+    "source": "PR Newswire",
+    "trade": false
+   }
   ],
-  "title": "Alternative-Fuel Ship Orders Hit Two-Year High as LNG Dominates Newbuilding Market",
+  "score": 30,
+  "sources": [
+   "gCaptain",
+   "PR Newswire"
+  ],
+  "title": "Fleetzero and AET Debut World's Longest-Range Plug-In Hybrid-Electric Offshore Support Vessel",
   "topic": "Alternative-fuel ship orders",
   "us": false
  },
@@ -226,24 +379,150 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 62,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Corn-Carrying Ship Sinks at Iran’s Anzali Port, Up to 15 Crew Members Missing",
-   "A cargo ship carrying Russian corn has sunk off the Iranian port of Anzali, and its crew is missing",
-   "13 crew missing after Iranian cargo ship sinks off Anzali"
+   "Cargo ship carrying Russian corn sinks off Iran’s coast",
+   "Russian cargo ship carrying corn to Iran sinks in Caspian Sea",
+   "Ship carrying 2,800 tons of Russian corn sank off Iranian port",
+   "An Iranian cargo ship carrying Russian grain sank in the Caspian Sea: 15 people missing",
+   "Ship carrying Russian corn sinks on Iran's Caspian lifeline, 11 missing",
+   "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, 15 crew members missing"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4ajVKWENXcTRwMG05bzV2RFJuM19DZUg5QkROSHZtSm9scU1wQ1hBd3R3SVhGSEVOQ0U3YlFPbUZtZEp3SFE?oc=5",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQREc1YUJqNzhBOEFRdFd0TWhBOW9XbzE4OGFUbmJRbnVQaVdRTXFNdXJDTVAwLXNYa2k3eDYtNmNCbWtNRGRycV9VTEtxdTBldlRfV3pZYVlPWWY2RGhCQjFVeTU1WFZxNThpS1I4RFRYa1dqQUk4ejZ6N2YzTmlJeVJIOHA3dUpIQkpBdm5ZX3ZHRFlqanFkcG9yaVhheHRWdmdXWDBfZmFKTjFINGNJaHloZW14RmlrSVVDRUF3WjBhSEVx?oc=5",
   "names": [],
-  "one_line": "A corn-carrying ship sank at Iran's Anzali Port, leaving up to 15 crew members missing.",
-  "score": 60,
+  "one_line": "A cargo ship carrying Russian corn sank off Iran's Caspian port of Anzali with 15 crew missing.",
+  "recent": [
+   {
+    "published": "2026-12-02T08:23:00+00:00",
+    "source": "Al Arabiya English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T11:35:48+00:00",
+    "source": "ASHARQ AL-AWSAT English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T11:34:55+00:00",
+    "source": "شبكة تواصل الإخبارية",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T12:04:27+00:00",
+    "source": "The Express Tribune",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T08:08:45+00:00",
+    "source": "Arab News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T08:57:29+00:00",
+    "source": "ARYnews.tv",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T12:16:49+00:00",
+    "source": "safety4sea",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T11:50:28+00:00",
+    "source": "Nacionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T07:23:00+00:00",
+    "source": "Mehr News Agency",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T08:06:25+00:00",
+    "source": "Report.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T12:38:00+00:00",
+    "source": "Saudi Gazette",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T07:45:45+00:00",
+    "source": "Arab News PK",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T09:26:39+00:00",
+    "source": "Demócrata",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T11:35:47+00:00",
+    "source": "شبكة تواصل الإخبارية",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T08:20:30+00:00",
+    "source": "Roya News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T10:28:04+00:00",
+    "source": "Türkiye Today",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T07:31:43+00:00",
+    "source": "Al-Bawaba",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T09:18:00+00:00",
+    "source": "Baku.ws",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T10:37:28+00:00",
+    "source": "Iran International",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T07:34:00+00:00",
+    "source": "TodayPress.tv",
+    "trade": false
+   }
+  ],
+  "score": 62,
   "sources": [
    "GünAz TV",
    "صوت الإمارات",
-   "Daily Beirut"
+   "Daily Beirut",
+   "Al Arabiya English",
+   "ASHARQ AL-AWSAT English",
+   "شبكة تواصل الإخبارية",
+   "The Express Tribune",
+   "Arab News",
+   "ARYnews.tv",
+   "safety4sea",
+   "Nacionale",
+   "Mehr News Agency",
+   "Report.az",
+   "Saudi Gazette",
+   "Arab News PK",
+   "Demócrata",
+   "Roya News",
+   "Türkiye Today",
+   "Al-Bawaba",
+   "Baku.ws",
+   "Iran International",
+   "TodayPress.tv"
   ],
-  "title": "Corn-Carrying Ship Sinks at Iran’s Anzali Port, Up to 15 Crew Members Missing",
+  "title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing",
   "topic": "Corn ship sinks at Iranian port",
   "us": false
  },
@@ -358,24 +637,63 @@
   "topic": "Ammonia fuel bunkering barges",
   "us": false
  },
+ "baltic-leader-egypt-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Russian cargo ship possibly sank off Egypt’s coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://insurancemarinenews.com/insurance-marine-news/russian-cargo-ship-possibly-sank-off-egypts-coast/",
+  "names": [],
+  "one_line": "A Russian cargo ship has reportedly sunk off the coast of Egypt.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:32:47+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Russian cargo ship possibly sank off Egypt’s coast",
+  "topic": "Russian cargo ship sinks off Egypt",
+  "us": false
+ },
  "baltic-sea-ancient-shipwreck": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "A unique find was discovered aboard a ship that sank more than 500 years ago on the seabed of the Baltic Sea"
+   "A unique find was discovered aboard a ship that sank more than 500 years ago on the seabed of the Baltic Sea",
+   "Divers Found a 250-Year-Old Shipwreck Off Norway Still Packed With Intact Chinese Porcelain and Crates No One Has Opened"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblQwc3ZwZFNpYVlSdVFDSk5GcEU0ZklvOGxhaXAzNEdwYnIyUlhGRmhuX0lONER4eWZqR3ozTTU5LXp3ZG9MUUhIbXA3WjFzT1g3c3JJUmxWR1BrTWhXeWhwb2RaZEZhMnRncE5XWDdKa3ZFdDFWa3dodFNkLWtjYlNNNzgyOHQ0UUhMeFJrNHFhRmFoUnFMNllTdElVcWNZc0JzbFVqU29Vd3RLRFE2Q3ZaSHRYeGRNOXdGeTRSYlJxMXlqbmktM3dyONIBygFBVV95cUxQX2lzaVFqdmhmOVNreXB4cnhoQmlWcVpsYmZWakQ5SXI0bnY1bHhaY2hWSUtfM2hFOEdPc192VWRhclFSa0NfNUpNZmxFS0haaUFQUDlkcldQMV9od0lPZzZBR1BnOTZmbWdFaGdUNlo3cWhFR2lwMWl2MHFzTjB0dm1Zd2gwbTNYUFY2dXZHRUVyOXFMUjByVVRuRGNJVjBrYmQweGhLUmNoN0JSMnAxRHV2alhtMkxHOFFXTmJ0YlE0dWFHNlgxcjVB?oc=5",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ2huT09Ha18tT1dZZWgwb2ZRR3VYZHUyU2NRTDE4Qy0zRDhfMm13Ym0ybDZSMWxCS184Y1NYei1GZlJ2Rzk3Q3VCYzNxQ0ZMY1NIMHdycExCMGk5bWQyYnJaZ2pOUXh6ZTFvdWkxREEtNDY4ZlQ3MmUxQnJabkVGWTFqUllBcXRfeW01LVRua09wb1Y3ZDJmcVdLczltZ29TZHhVUUtWak9TeWVhYmNBalc0QmlPTWYzN2x5Z1Fka19UbTVkS3YzM3BuUVJVV3ZNMG1xQzZJVU81cWhIRVVZMUtCNlRMT1pQ?oc=5",
   "names": [],
-  "one_line": "A unique artifact has been discovered aboard a ship that sank over 500 years ago in the Baltic Sea.",
-  "score": 35,
-  "sources": [
-   "Українські Національні Новини (УНН)"
+  "one_line": "Divers discovered a 250-year-old shipwreck off Norway filled with intact Chinese porcelain.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:15:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
+   }
   ],
-  "title": "A unique find was discovered aboard a ship that sank more than 500 years ago on the seabed of the Baltic Sea",
+  "score": 45,
+  "sources": [
+   "Українські Національні Новини (УНН)",
+   "The Daily Galaxy"
+  ],
+  "title": "Divers Found a 250-Year-Old Shipwreck Off Norway Still Packed With Intact Chinese Porcelain and Crates No One Has Opened",
   "topic": "Unique find on 500-year-old Baltic shipwreck",
   "us": false
  },
@@ -450,18 +768,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Tanker runs aground off Bulgaria after dragging anchor"
+   "Tanker runs aground off Bulgaria after dragging anchor",
+   "Tanker grounds off Bulgaria after anchor fails to hold"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTE9hZ09PMUEtLUdxSXdIZXBHaFExZWdQZ3hqSUYwT0VudzYxbFNCUllQRk9YSmlIUHo3aVpGbTBWVTN5d0YwZThxV0NhakswclFiTDQwMnU1d2IxckdpeWxuaDQ5UVhGWEFhVmlWejBWekVIanpkMWRkUVBraXgwdGplNlU?oc=5",
   "names": [],
   "one_line": "A tanker ran aground off the coast of Bulgaria after dragging its anchor during rough conditions.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:32:00+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
   "score": 55,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "Insurance Marine News"
   ],
   "title": "Tanker runs aground off Bulgaria after dragging anchor",
   "topic": "Tanker aground off Bulgaria",
@@ -509,24 +838,57 @@
   "topic": "Letters about a burglar",
   "us": false
  },
+ "california-floods": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Eye Opener: Floods rip through California"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnFvUlAxcmFmTFNEdFV0X2hoaEZ2eWxwM2U3WWlxZmdFU25hUnNCVjVQb01KMVpoZWJWUlJPZkRFeFFMX2Vhck0wdTh2NGlXTnRsM1FqN1dGaDFMR25nT2ljNlN6cExlZzFYdVhRNFNydkJFcVZnd19EM0lSTDF0eVBhc19CRkRLei1B?oc=5",
+  "names": [],
+  "one_line": "Severe floods ripped through parts of California.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:00:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Eye Opener: Floods rip through California",
+  "topic": "Floods rip through California",
+  "us": true
+ },
  "capsized-diesel-tanker-cartagena": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
   "breaking": true,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized Tanker Carrying 7,000 Tonnes of Diesel Nears Spanish Port Under Tow"
+   "Capsized Tanker Carrying 7,000 Tonnes of Diesel Nears Spanish Port Under Tow",
+   "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25"
   ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://gcaptain.com/capsized-tanker-carrying-7000-tonnes-of-diesel-nears-spanish-port-under-tow/",
+  "hot": "capsized-diesel-tanker-cartagena",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [],
-  "one_line": "A capsized tanker carrying 7,000 tonnes of diesel nears the Spanish port of Cartagena under tow.",
-  "score": 75,
+  "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
+  "recent": [],
+  "score": 85,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "Autonocion.com"
   ],
-  "title": "Capsized Tanker Carrying 7,000 Tonnes of Diesel Nears Spanish Port Under Tow",
+  "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
   "topic": "Capsized diesel tanker tow",
   "us": false
  },
@@ -534,20 +896,33 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Car Carrier Rescues Refugees Drifting in a Raft Off Crete"
+   "Car Carrier Rescues Refugees Drifting in a Raft Off Crete",
+   "Car Carrier Rescues 56 Sudanese Refugees South of Crete",
+   "Car carrier rescues 56 people from distressed boat off Crete"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://maritime-executive.com/article/car-carrier-rescues-refugees-drifting-in-a-raft-off-crete",
   "names": [
    "Hoegh Autoliners"
   ],
   "one_line": "A Hoegh Autoliners car carrier rescued a group of Sudanese refugees drifting on a raft south of Crete.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:02:09+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Wisevoter",
+   "safety4sea"
   ],
   "title": "Car Carrier Rescues Refugees Drifting in a Raft Off Crete",
   "topic": "Car carrier rescues refugees off Crete",
@@ -578,20 +953,31 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 60,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo ship runs aground off Istanbul coast amid severe storm"
+   "Cargo ship runs aground off Istanbul coast amid severe storm",
+   "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOek5xZGZ6eEJPQ1ZpTkEycDVZekxYbEEzX2N6a1FJTkV6Rkh0WEhuS0NxVUN0YVp0MGVYc1dvcmxncVZBU3hNVVE5NFhQenJLRUUtbjZFdmRVUXM4LV9nREw1RjlJdmZ1MlNlZDNyaGdKV1lfb0xQbXhCWFF4bFBLWjItdUdub1h3aVZabGM1aVZCVzNZeFMwdVlrMUR2UFZHZXMweENvQQ?oc=5",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckNoYjlha20yc2J4eVFnSUZOQkNycWhGVGdOdTk1d0NZaUtaOE84M0xhRnZmcGE3OTFzM2FiUTh2LUVPVXA4ZjJaRV9FRTZGWjI0M05QWTZweWJwTjVveDV3Z3NBUGNYcnVrUjVJYzgzb2o2ZDNvUVVNRnlMQUFfcFBFdTZGdlkzb0ZGeEtPRmcteVhBaFdMTmpHS2RPeVVZTWVDNVk4X0ZzcEU?oc=5",
   "names": [],
-  "one_line": "A cargo ship ran aground off the Istanbul coast amidst severe storm conditions.",
-  "score": 58,
-  "sources": [
-   "Türkiye Today"
+  "one_line": "A dry cargo ship sank off the coast of Istanbul with possible Azerbaijani crew on board.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:42:00+00:00",
+    "source": "Baku.ws",
+    "trade": false
+   }
   ],
-  "title": "Cargo ship runs aground off Istanbul coast amid severe storm",
+  "score": 60,
+  "sources": [
+   "Türkiye Today",
+   "Baku.ws"
+  ],
+  "title": "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
   "topic": "Cargo ship aground off Istanbul",
   "us": false
  },
@@ -599,22 +985,99 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo Ship Carrying Russian Corn Sinks off Iran’s Anzali Port"
+   "Cargo Ship Carrying Russian Corn Sinks off Iran’s Anzali Port",
+   "Ship carrying Russian corn sinks at Iran's Anzali port, up to 15 crew missing",
+   "Iran-bound ship carrying Russian corn capsizes off Caspian port, 15 missing",
+   "Cargo Ship Capsizes and Sinks Near Iranian Caspian Sea Port"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeU9Pcmx5OUs2dXIwMWt1OUxjSVJTWXlQQVZXaVBkbmo4UkV6QmlBOUxkR1VUdmRUVEpxZkNRUl9EZkxWWi1aQ1pDNk9nMFVQbWNnbkRXYWRnZkZFWkMwalcyWUJKWVZKcE55enN6ODZ0UUhzdlBGeERRbzRFQXVMYm1wZGdMVjhlM25uTXE3eWlTTXZ5Z2NELUNZQkRBaTRPU3gtVzk2RWo2NkwzcHN5bE1nVV_SAboBQVVfeXFMTUhyX1JDTUFLUGI2UnZUSlJaVWM4SE5FQ2FuTmtUWWdpZzRic3JZQmZNSEJOSV80Y3cwSFAxNDhEMjR0M184VExDanRHU1hyRmY3Y0Eyall2OEcwRU0yS0U3M2tZOXNiYU4yeFNYMU1CWnRXQTVUSWlxdTlySldQNDQ1OUlBcjdsM0hiX25pbG1PYUFPX3hQODBMS2lQM2VrZTJwckh3b0w5XzJfR201eXN0ME41SWptRXhB?oc=5",
   "names": [],
   "one_line": "A cargo ship carrying corn sank off Iran's Anzali Port.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:38:43+00:00",
+    "source": "Iran International",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T10:34:31+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-02T09:53:19+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
   "score": 70,
   "sources": [
-   "Tasnim"
+   "Tasnim",
+   "Iran International",
+   "Baird Maritime",
+   "MarineLink"
   ],
   "title": "Cargo Ship Carrying Russian Corn Sinks off Iran’s Anzali Port",
   "topic": "Cargo ship sinks off Iran port",
   "us": false
+ },
+ "caribbean-princess-norovirus-outbreak": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "CDC confirmed Norovirus as the cause of GI illness outbreak on Caribbean Princess"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16994-norovirus-confirmed-cause-gi-illness-caribbean-princess",
+  "names": [
+   "Caribbean Princess"
+  ],
+  "one_line": "The CDC confirmed norovirus as the cause of a gastrointestinal illness outbreak aboard Caribbean Princess.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "CDC confirmed Norovirus as the cause of GI illness outbreak on Caribbean Princess",
+  "topic": "Norovirus outbreak on Caribbean Princess",
+  "us": true
+ },
+ "carnival-itinerary-change": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmY2Smd5cTJwbGNWZHA5NUZWWVY2NlN3cEZJcnp1eXNhWWVwS2tFMHV6RXhSVTJoZ3NOUE1YMG1yQ1dfMVJ1UG5CREFleDUtdDVROFZYelZFRFNrSlk5b3BIbVI0TmtNRnU0X0xheFBQZTJrUFFaYU0zQy1kbmI2bUFZck5pcmVfU2VkZ1gxSmVVazlU?oc=5",
+  "names": [],
+  "one_line": "Carnival abruptly changed the entire cruising itineraries for three ships over safety concerns.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "The Sun"
+  ],
+  "title": "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’",
+  "topic": "Carnival changes ship itineraries",
+  "us": true
  },
  "carnival-luggage-policy": {
   "alerted": null,
@@ -623,21 +1086,64 @@
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Carnival Further Clarifies Luggage Policy, Hulken Bags Not Banned",
-   "Carnival Cruise Line Bans Hulken Rolling Totes and Wagon-Style Bags"
+   "Carnival Cruise Line Bans Hulken Rolling Totes and Wagon-Style Bags",
+   "Cruise line corrects luggage policy after spooking travelers with potential bag ban: ‘Had to repack everything’"
   ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "hot": "carnival-luggage-policy",
+  "kind": "fresh_news",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://www.cruisehive.com/carnival-cruise-line-bans-hulken-rolling-totes-and-wagon-style-bags/226128",
   "names": [
    "Carnival Cruise Line"
   ],
   "one_line": "Carnival Cruise Line prohibited Hulken rolling totes and wagon-style bags onboard.",
-  "score": 45,
+  "recent": [],
+  "score": 74,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "NY Post tag cruises"
   ],
   "title": "Carnival Cruise Line Bans Hulken Rolling Totes and Wagon-Style Bags",
   "topic": "Carnival cruise luggage policy",
+  "us": true,
+  "yt": [
+   {
+    "channel": "Cruise News Today",
+    "hours": 25,
+    "id": "Cmm_ssIXDp8",
+    "published": "2026-12-01T12:00:22+00:00",
+    "ratio": 3.0,
+    "title": "Carnival Cruise Line Bans Popular Type of Luggage",
+    "views": 130461
+   }
+  ]
+ },
+ "carnival-stoli-partnership": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Carnival Corporation Extends Partnership With Stoli Group"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEtGYmlZLURoVFhJUnpjUXVYRmdicEVVQXdlbHpxVlVYMmdqNmhNR3dmblpUaTI4aTJWZjJlM3FkZVVZSkhnR1VYTDlPajVhNDU0MTFxYVRIeEJUUlR5ZDFVLU15TUE5WWY3MmlmYm1oazhkaWFmREwxY0l2QmtXb0dB?oc=5",
+  "names": [],
+  "one_line": "Carnival Corporation extended its partnership with the Stoli Group.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:00:42+00:00",
+    "source": "Crew Center",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Crew Center"
+  ],
+  "title": "Carnival Corporation Extends Partnership With Stoli Group",
+  "topic": "Carnival Stoli partnership",
   "us": true
  },
  "cedar-rapids-road-crash": {
@@ -646,19 +1152,74 @@
   "breaking": true,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Crash causes road closures in Cedar Rapids"
+   "Crash causes road closures in Cedar Rapids",
+   "‘A big issue’: Busiest Cedar Rapids street to see reconstruction project"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hM0UwdXE0ODAyNnRHQXhna1FScXBvcW9mX01qUmEyRVZoS2gyVll2ZkI2NGFZVVpCc1NTOW5hR2dIZW96LVVEZnN6b2R0WVRTdTBUdHpseWNydHY2d0lzcnJkVXZDanZTSnhQMDRrcC1tMnR2bnRSR3VWc3k?oc=5",
   "names": [],
   "one_line": "A crash causes road closures in Cedar Rapids.",
+  "recent": [],
   "score": 5,
   "sources": [
-   "KCRG"
+   "KCRG",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Crash causes road closures in Cedar Rapids",
   "topic": "Cedar Rapids road crash",
+  "us": true
+ },
+ "celestyal-discovery-tarragona-cruises": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Celestyal Discovery ship begins Western Mediterranean winter cruises from Tarragona"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16990-celestyal-discovery-western-mediterranean-winter-season-from-tarragona",
+  "names": [
+   "Celestyal Discovery"
+  ],
+  "one_line": "The Celestyal Discovery ship has begun its Western Mediterranean winter cruises departing from Tarragona.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Celestyal Discovery ship begins Western Mediterranean winter cruises from Tarragona",
+  "topic": "Celestyal Discovery winter cruises",
+  "us": false
+ },
+ "chatsworth-helicopter-crash-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHQ4OTBwYWdXX3BFYTl1SUpMdzZXckdNWU0xcUU0dnJKS3d5RDBXMWxnM3l0VGJwbjAxZkEwMlFTRFNlMGpGdUFnSTZyLUZaQ2tKMGRHdkxFb2ZYNmFSeUlEQ1I4SldRd25Odmw3TkdlUlppNUxnV0pPb1RxcFZRbUNOei00emZFakh2VExKaE91YlV4a0JEUjVwdEliZl9obDRPWUd2TERLQjJuUlBKb28zVGlMMXROQnlKTU5uekliQ3M4Yl93Q3B3S3hqNXM5U29YMA?oc=5",
+  "names": [],
+  "one_line": "Parents of a reporter killed in a Chatsworth helicopter crash filed a wrongful-death lawsuit.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Orange County Register"
+  ],
+  "title": "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit",
+  "topic": "Helicopter crash wrongful-death lawsuit",
   "us": true
  },
  "child-pool-accident": {
@@ -682,6 +1243,34 @@
   "topic": "Child drowning incident",
   "us": true
  },
+ "china-methanol-bunkering-standard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "China Issues Its First Mandatory National Safety Standard For Ship-To-Ship Methanol Bunkering"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzVCZXFwdU5tcFdZTk40R21zSGdqelBILUI2aDdRQmJwcWJKVndHTUFqcF9sTkZSRmJuOW1MNnRBcHduNjdPNkFlOVZlaHhTLWZ5bWdOUUdacnBrZHZlLTd0NjNYLUFDdXhPdnBrZnBTRmh4V1Rsd0M0bE1qN1N0Szhxekpya0NM?oc=5",
+  "names": [],
+  "one_line": "China issued its first mandatory national safety standard for ship-to-ship methanol bunkering.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:18:57+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "China Issues Its First Mandatory National Safety Standard For Ship-To-Ship Methanol Bunkering",
+  "topic": "China methanol bunkering standard",
+  "us": false
+ },
  "cimc-raffles-h2-platform": {
   "alerted": null,
   "big_sent": false,
@@ -704,6 +1293,50 @@
   "title": "Il cantiere cinese CIMC Raffles ha varato la prima piattaforma semisommergibile al mondo per la produzione di H2 da energia eolica",
   "topic": "CIMC Raffles hydrogen wind platform",
   "us": false
+ },
+ "coast-guard-swimmers-kauai": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWE4tYnIwV1VtYkpLZGRmSEhicnc5Um9xWE1ZT0g1Q2RQRDVBVVZPOVhPcHJFbUx2ZUhjN1R6UjdqX1EzbTh3VVFuUXNWZmpmRTBranhjeUp4cmxVT21tdGpPdW9KM0xDNWFsbU1EYUlhejFKZFJfRWU4MHN6aXdSdjM2ZEJrZHBDOWxRYlZoU1MxSTFpMndCV1JCZzRIeUZQLU4zT1ln?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard pulled three swimmers off a buoy near Kauaʻi's Nāwiliwili Harbor.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor",
+  "topic": "Coast Guard rescues swimmers",
+  "us": true
+ },
+ "coast-guard-training-albemarle": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Coast Guard to train at former Albemarle Hospital site"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnczYmtaekFhelhzTk1LQnpya3BhcWRlU2d5ZTBQbkhJbGlQR0FRU29Ydl82SDBwMzZESDByNnF2VW1qSGg2M3RFOTBvcDlITXR0NW5kX1JCa0FwZ3JKbmpZS2hDQXBQMkJza1VTU2xDWDBVUFdDQUlITG8xZU84MWNYT3JjTWwwdm9RR3ZFbE9wY3h2UWlKR2wyTTNISVBSQkNYV1A0N09va1J3QTIyTHZadzdJWVU?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard is set to train at the former Albemarle Hospital site.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Coast Guard to train at former Albemarle Hospital site",
+  "topic": "Coast Guard training site",
+  "us": true
  },
  "cobh-titanic-bar-closure": {
   "alerted": null,
@@ -774,6 +1407,36 @@
   ],
   "title": "Cargo Ship Carrying Gas Cylinders Explodes In Colombia Leaving 15 Injured And 6 Missing",
   "topic": "Cargo ship gas cylinder explosion",
+  "us": false
+ },
+ "colombian-navy-narco-sub": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Colombian Navy Intercepts Drug Smuggling Boat in the Pacific"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFYwSlNuVFJIbTd5LTFLenVpR1B6X1A1amJNQjBaamlKcFVJM2VCZkVsY1l0TUt6WHNXdk95QjIwM0gxRHdTUUZiNjJGM0JVZE5tZ1VyYXBpWl9mUFh2NkxGYjlIS0VvNzBIX2F4YTRjZ2ppd3RwMlNITFVWRlBPTTJB?oc=5",
+  "names": [],
+  "one_line": "The Colombian Navy intercepted a drug smuggling boat in the Pacific Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:35:31+00:00",
+    "source": "The Diplomatic Insight",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "The Diplomatic Insight"
+  ],
+  "title": "Colombian Navy Intercepts Drug Smuggling Boat in the Pacific",
+  "topic": "Colombian Navy intercepts drug boat",
   "us": false
  },
  "corazul-cruise-restart": {
@@ -1022,29 +1685,92 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 80,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Tanker refloated after hitting bridge pier and running aground in Dardanelles",
    "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge",
    "Dardanelles reopens to two-way traffic after tugs refloat grounded Russian tanker",
    "Oil tanker under the flag of Russia ran aground in the Dardanelles · EIA",
-   "A Russian tanker collided with a bridge pier and blocked shipping in the Dardanelles"
+   "A Russian tanker collided with a bridge pier and blocked shipping in the Dardanelles",
+   "Russian Tanker Hits Çanakkale Bridge Pier And Runs Aground In Turkey's Dardanelles Strait"
   ],
   "hot": "dardanelles-tanker-grounding",
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzR0VDdXUzdGUFV0REI5bzgwcUY4eUtNb2dzVk1CQzVWWERJcEdrMHN3Q2lXd05sYnE5UnpwWEJ5YmNTM0xxQmVMVG5pWHJkZmpCeTZBVWIzNW9ydmZtWFFMM0xuUGFlWk9fa1dyUWtVQ0s2b2xxMFJpMlh5VmNHcmZzQ0t6VEY2d2JPMzdHYWNqV0hHaUl6MG9UYzZnaFBiWXV0QUFRSmxVcWgyUVNTQkpOUzM3NXIza0xpQ3dJdzdhMXFRUmpVVw?oc=5",
   "names": [],
   "one_line": "A drifting tanker ran aground in Turkey after scraping a bridge in the Dardanelles.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:24:58+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "safety4sea",
    "TradeWinds News",
    "Baird Maritime",
    "eia.media",
-   "Українські Національні Новини (УНН)"
+   "Українські Національні Новини (УНН)",
+   "Marine Insight"
   ],
   "title": "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge",
   "topic": "Tanker grounds in Dardanelles strait",
+  "us": false
+ },
+ "death-valley-road-closure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "California shuts down route through Death Valley National Park"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0tzUm10SGlHSkhJNWxSbm0tRDkxTTVuRTQ2Ty1Zem5fYTFIcU5waFU2N2NLeUYya29DRUxlaFFpbXVGTndYWjJ2TTQ0UVQ2T1V5MGZmRU1tNTBjM2l4TzdUUXN2ekxHZjBvVXB4S0t0SUU1QlpSY19hNXRDM3h0REI2LWNqdXF6Y1daSWY1R2ZIVnBMTmEteXluVVFhOUZ1cWJhaHBJSFR3SXg4UVdJOE9ya3JhWTdrUV95bw?oc=5",
+  "names": [],
+  "one_line": "California shut down a route through Death Valley National Park.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "California shuts down route through Death Valley National Park",
+  "topic": "Death Valley route shutdown",
+  "us": true
+ },
+ "deme-oranjewind-cable-laying": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.marinelink.com/news/deme-starts-cable-laying-ops-oranjewind-544717",
+  "names": [
+   "Viking Neptun"
+  ],
+  "one_line": "DEME has started cable laying operations at the OranjeWind offshore wind farm using the vessel Viking Neptun.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:04:05+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm",
+  "topic": "OranjeWind cable installation",
   "us": false
  },
  "derecktor-usace-survey-vessel": {
@@ -1070,6 +1796,56 @@
   "title": "Derecktor Begins Construction of Chartwell-Designed USACE Survey Vessel",
   "topic": "Derecktor USACE survey vessel",
   "us": true
+ },
+ "diesel-electric-retrofit-ctv": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "World's First Diesel-To-Electric Retrofit Crew Transfer Vessel Ready For Offshore Wind Work In UK"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RMzB6VnM3WUVaWG5iQTNDbnE5RElFYkdwcldEYnNrZUIyT0FncG9IUVh1MnQxVkR6MU1UdllwSkVJakdFTmVPZW1DN0FERUVlYVFGOXRLWWo5Nl9sanN0cnd4elBNb2dtRExUX2V1eFg2U2ZVOEktN2x3?oc=5",
+  "names": [],
+  "one_line": "The world's first diesel-to-electric retrofit crew transfer vessel is ready for offshore wind work in the UK.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:24:12+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "World's First Diesel-To-Electric Retrofit Crew Transfer Vessel Ready For Offshore Wind Work In UK",
+  "topic": "Diesel-to-electric crew transfer vessel",
+  "us": false
+ },
+ "dlrg-lifeboat-sinks-stade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "DLRG lifeboat sinks in Stade: cause unclear"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHRja25JMU1SN3lHTzNKUXRwNFBHd2Nqazk5UUNUelBwcEFfUEhtMDhPX3VRU3dtNXR1blN6OVZEOGhxeF9odGNXUjBnTHczekNzY0hBY2kyNlBjYnN5cEN5VVpFdWljek9EZ3o0UWJ1c1NJSWQtenZoN2FxbXFiQmNjZllJdE5BWTlGS3I5cXFvQVBzOEdBRG5SSnAxRjl1NVE?oc=5",
+  "names": [],
+  "one_line": "A DLRG lifeboat sank in Stade under an unclear cause.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "boote-magazin.de"
+  ],
+  "title": "DLRG lifeboat sinks in Stade: cause unclear",
+  "topic": "Lifeboat sinks in Stade",
+  "us": false
  },
  "domestic-tragedy-child": {
   "alerted": null,
@@ -1135,6 +1911,50 @@
   "topic": "Dominican Republic cruise passenger arrivals",
   "us": false
  },
+ "drifting-collision-risk": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Lessons learned: Drifting does not eliminate collision risk"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkE3Q043U2VWNUw4ZkpYYXg4NWFmUzBCZnZVa1BWeHY1OGZSTEd5VjY2OTBWcktzMy1uSkNYM2IzakZWdXUwTHRsa0lJTTI0b3BQQ3hySnBwZ3h6bnZhVFpZU3dJZXQtSUdIalVOUEQ0aFNGRWhLYjhfeEZURUtSVVJ6VmNGTU9QeVE?oc=5",
+  "names": [],
+  "one_line": "Safety advisory highlighting that drifting does not eliminate the risk of ship collisions.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Lessons learned: Drifting does not eliminate collision risk",
+  "topic": "Drifting and collision risk guidance",
+  "us": false
+ },
+ "driver-assaulted-after-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Driver assaulted by trio after crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlVRYWpTbUo0bEJpd1lyVWMwSE55MklINEYtdXYzRTZyV3JoWGp6dHRwZmFSZ0lVUjRHeWdrZ09LUFUzRHduODlOemVhZUFpVzlTaFZBMU1nNXFTZ3E4Wm9TMHo4OHBleW5OMTNDUjM2VTNZblZuQUEyUFJyTV9Xcnh5SFRKU1ZQVjMyN1lLUTlIM3ZtbG9uc3d3ampoT1NVdG1aelA3UVY0eEZxREJkZNIBtgFBVV95cUxNaUNCTjkzOTF1R0JyQmd1OHltajBINFlqbWcyTHc1U3lKYzVFX2VIVmw5S2FZN1ZSTEpYOEcxU3hWSGdKYWtIYTI1VE5vVndqTnA3Q0xJMW56VnRfVkJWMkZ5a2l5eXBkU0lVUk8wUTBaRTZLd1VZUFNmdGJHQ3R6cnREaUpid09GaDZDWUNhVGozS1FGeFpraGVjUDZ0QkRuZW5qVGt3UUFmUEJPVDNqcGtabUlYZw?oc=5",
+  "names": [],
+  "one_line": "A driver was assaulted by a trio of individuals following a vehicle crash.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "News24"
+  ],
+  "title": "Driver assaulted by trio after crash",
+  "topic": "Driver assaulted after crash",
+  "us": false
+ },
  "drone-rescue-technology": {
   "alerted": null,
   "big_sent": false,
@@ -1177,6 +1997,28 @@
   "topic": "Dublin pedestrian car accident",
   "us": false
  },
+ "dunfermline-football-match": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Dunfermline climb to second as Olamilekan Adams scores again"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1RSQWdxdTRqUTZzTlU1U0lkZnJnZUdDVG1aVzliUDAtX3pzZUhDOUJTeldCQjNNVzlsazlEQXp4MFFWY01tWkplalpJWmlQaXVFYWlhRUU3ZGZYX3lWQy1ZX19ZT1o5eVFHT3prWG00a0xzMXJCeGVvd2dIQXdaRGx1M1BUWFQ3VlhZZ3pmaElCdUtTUzN5c09xaVF6Z3BRSl80TFhTdFJ3LUxCbVJVTmMzUi1xdTM2b2s2c2ljQnN5dXI2UXc?oc=5",
+  "names": [],
+  "one_line": "Dunfermline climbed to second place after Olamilekan Adams scored another goal.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "The Irish News"
+  ],
+  "title": "Dunfermline climb to second as Olamilekan Adams scores again",
+  "topic": "Dunfermline football match result",
+  "us": false
+ },
  "dunsmoor-american-cooking": {
   "alerted": null,
   "big_sent": false,
@@ -1197,6 +2039,36 @@
   "title": "How Dunsmoor Rethinks American Heritage Cooking with Live Fire",
   "topic": "American heritage cooking feature",
   "us": true
+ },
+ "e8e5d54d1a18": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Norwegian Navy investigates near miss between frigate and feed carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.bairdmaritime.com/security/incidents/thor-heyerdahl-near-miss",
+  "names": [],
+  "one_line": "The Norwegian Navy is investigating a close near miss between a frigate and a feed carrier.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:18:26+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Norwegian Navy investigates near miss between frigate and feed carrier",
+  "topic": "Norwegian Navy frigate near miss",
+  "us": false
  },
  "edt-offshore-zpmc-vessel": {
   "alerted": null,
@@ -1428,6 +2300,56 @@
   "topic": "New cable-laying vessel enters service",
   "us": false
  },
+ "fleetzero-aet-hybrid-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.marinelink.com/news/fleetzero-aet-unveil-recordrange-544722",
+  "names": [],
+  "one_line": "Fleetzero and AET have unveiled a retrofitted offshore support vessel with extended hybrid-electric range.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:51:29+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
+  "topic": "Hybrid-electric offshore vessel",
+  "us": false
+ },
+ "former-hockey-player-mega-yacht": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Former Edmonton Oilers draft pick is now a billionaire who owns Bill Gates' mega-yacht"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWF9OclhaYzljN3FNUUhMaDd2bU5RNGJvZEdJOGdmSU5QS19mYll5VUNMNlBFSDl5d1c3WjBsYUxLVktWdGxTaEdVelNhUE5LUHY2eVpSQkd2QXBFYW5scndZZU9KcUFzd1BGdW9DdV9LQndOd0ZmbnpoUjlwMVA3aTZQS0FiTnZMTkRkdl8xMTV1SWNtWnYwbnZ0SQ?oc=5",
+  "names": [],
+  "one_line": "A former Edmonton Oilers draft pick is now a billionaire who owns Bill Gates' mega-yacht.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Daily Hive"
+  ],
+  "title": "Former Edmonton Oilers draft pick is now a billionaire who owns Bill Gates' mega-yacht",
+  "topic": "Billionaire mega-yacht owner",
+  "us": false
+ },
  "fred-olsen-fleet-fiesta": {
   "alerted": null,
   "big_sent": false,
@@ -1449,6 +2371,75 @@
   ],
   "title": "Fred. Olsen Hosts Three-Ship Meetup in Las Palmas",
   "topic": "Fred. Olsen three-ship meetup",
+  "us": false
+ },
+ "french-navy-narco-sub": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:23:40+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "fresh_news",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "link": "https://youtu.be/ter81RF87Ys",
+  "names": [],
+  "one_line": "The French Navy intercepts a narco submarine and makes a surprising discovery onboard.",
+  "recent": [],
+  "score": 90,
+  "sources": [],
+  "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
+  "topic": "French Navy intercepts narco submarine",
+  "us": false,
+  "yt": [
+   {
+    "channel": "The Yacht Report",
+    "hours": 136,
+    "id": "ter81RF87Ys",
+    "published": "2026-11-26T21:13:19+00:00",
+    "ratio": 2.6,
+    "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
+    "views": 233619
+   },
+   {
+    "channel": "SuperYacht & Marine News",
+    "hours": 90,
+    "id": "HxHK01JbKpM",
+    "published": "2026-11-28T19:30:17+00:00",
+    "ratio": 31.3,
+    "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
+    "views": 103311
+   }
+  ]
+ },
+ "gale-force-winds-greece-ferries": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Gale-force winds disrupt ferry services across Greece"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16993-gale-force-winds-disrupt-ferry-services-across-greece",
+  "names": [],
+  "one_line": "Gale-force winds caused widespread disruptions to ferry services across Greece.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Gale-force winds disrupt ferry services across Greece",
+  "topic": "Gale-force winds disrupt Greek ferries",
   "us": false
  },
  "galveston-wharves-terminal": {
@@ -1495,6 +2486,36 @@
   ],
   "title": "Outdoor Skating Rink Brings Winter Wonderland to Cruise Ship",
   "topic": "Genting Dream outdoor ice rink",
+  "us": false
+ },
+ "geonex1-usv-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "VESSEL REVIEW | GEOnex1 – Belgian operator's USV for offshore survey and inspection"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.bairdmaritime.com/unmanned/unmanned-survey/geonex1-uncrewed-survey-vessel-review",
+  "names": [
+   "GEOnex1"
+  ],
+  "one_line": "A Belgian operator has introduced a new unmanned surface vehicle for offshore survey and inspection work.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:56:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | GEOnex1 – Belgian operator's USV for offshore survey and inspection",
+  "topic": "GEOnex1 USV offshore survey",
   "us": false
  },
  "german-offshore-wind-hub": {
@@ -1651,6 +2672,28 @@
   "topic": "Science learning article on gravity",
   "us": false
  },
+ "grays-ferry-energy-plant": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Grays Ferry energy plant noise quiets after steam vent malfunction"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfcWVTZXp2QmtDYnllSjZCdFFWU3BxdC1qMnFoNW80RndoQ3JaaEVJM3ZuTnhheVlzblNvNkw0ODllUjlNTUJYekxWUHV5Q0VwNlFsZ0dXM1dneENn0gFiQVVfeXFMUGdlZlJiWlhXcmxwWWo2TjhfazItRkJMeDB5d1pmbGNVZlNTYnhZaHpDazExN2p3ejJ6Q29sOGE2ODB6QWYxUDcyaHJpcEwwRjhJa3d0eGZjZzFqZ3BsVnBFNkE?oc=5",
+  "names": [],
+  "one_line": "A Philadelphia energy plant noise quieted down following a steam vent malfunction.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Grays Ferry energy plant noise quiets after steam vent malfunction",
+  "topic": "Energy plant noise quiets",
+  "us": true
+ },
  "great-new-england-air-show": {
   "alerted": null,
   "big_sent": false,
@@ -1764,6 +2807,29 @@
   "topic": "Car and tanker motorway crash",
   "us": false
  },
+ "historic-schooner-nova-scotia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Historic U.S. schooner left sinking in a Nova Scotia harbour now ready to set sail"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUw0UTVzZ2dUN1JKQU5PV0Z0QV9jOUNsTkkwWWFJM3VvdE53eTVYWFJfWEZvRy0zYlBTUW1MUkZKalFWSDhNMlVHZGtjYTlWTVNiMEUtekY2X2dJZm5WdEo0ZXJyV1FHM003M0xwdFhfUjFzWG85ZDlqR2ozaENzQ3kzdTNDUmc3cmNSTmFaSG92aEFCb29zeGVYQU1ZS2UxU0pVWkRuWlZPZ1A1LVRYWTVtZEhGdw?oc=5",
+  "names": [],
+  "one_line": "A historic U.S. schooner left sinking in a Nova Scotia harbour is now ready to set sail.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "CFJC Today Kamloops",
+   "CityNews Halifax"
+  ],
+  "title": "Historic U.S. schooner left sinking in a Nova Scotia harbour now ready to set sail",
+  "topic": "Historic schooner ready to sail",
+  "us": true
+ },
  "hockey-heritage-night": {
   "alerted": null,
   "big_sent": false,
@@ -1808,6 +2874,34 @@
   "topic": "Holiday gift ideas",
   "us": true
  },
+ "holland-america-asia-ports": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "HAL-Holland America adds 5 new ports to 2028-2029 Asia cruise schedule"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16991-holland-america-adds-5-new-ports-asia-cruise-season",
+  "names": [],
+  "one_line": "Holland America Line added five new ports to its 2028-2029 Asia cruise schedule.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "HAL-Holland America adds 5 new ports to 2028-2029 Asia cruise schedule",
+  "topic": "Holland America adds Asia ports",
+  "us": true
+ },
  "holland-america-shore-excursions": {
   "alerted": null,
   "big_sent": false,
@@ -1829,6 +2923,36 @@
   ],
   "title": "Holland America Line Broadens Land Exploration Options",
   "topic": "Holland America land excursions",
+  "us": false
+ },
+ "hong-kong-ferry-drydock-collision": {
+  "alerted": "2026-12-02T13:45:16+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Hong Kong high-speed ferry collides with floating drydock, 22 injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/17000-hong-kong-high-speed-ferry-collides-with-floating-dry-dock",
+  "names": [],
+  "one_line": "A high-speed ferry collided with a floating drydock in Hong Kong, leaving 22 people injured.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Hong Kong high-speed ferry collides with floating drydock, 22 injured",
+  "topic": "Hong Kong ferry drydock collision",
   "us": false
  },
  "hurtigruten-culinary-ambassador": {
@@ -1853,6 +2977,36 @@
   "title": "Hurtigruten Appoints Orjan Johannessen as Culinary Ambassador",
   "topic": "Hurtigruten culinary ambassador appointment",
   "us": false
+ },
+ "idiots-in-boats-compilation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:23:40+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "link": "https://youtu.be/M9OkC7pcwYw",
+  "names": [],
+  "one_line": "A compilation of boat mistakes, collisions, and incidents caught on camera.",
+  "recent": [],
+  "score": 57,
+  "sources": [],
+  "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
+  "topic": "Idiots in boats caught on camera",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Unreal Zone",
+    "hours": 167,
+    "id": "M9OkC7pcwYw",
+    "published": "2026-11-25T14:00:02+00:00",
+    "ratio": 4.3,
+    "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
+    "views": 80656
+   }
+  ]
  },
  "ilhan-omar-doj-challenge": {
   "alerted": null,
@@ -1907,22 +3061,61 @@
   "breaking": false,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "IMO Members Slow Walks Decarbonization to Frustration of Shipowners"
+   "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
+   "Lessons learned: Speaking up only works when safety concerns are addressed"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://maritime-executive.com/article/imo-members-slow-walks-decarbonization-to-frustration-of-shipowners",
   "names": [
    "IMO"
   ],
   "one_line": "IMO members continued to slow walk decarbonization measures at the MEPC session in London.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:54:13+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "safety4sea"
   ],
   "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
   "topic": "IMO decarbonization slow walk",
   "us": false
+ },
+ "incredible-cruise-ship-videos": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:23:40+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "link": "https://youtu.be/Q3NszsFlLVQ",
+  "names": [],
+  "one_line": "A compilation of incredible cruise ship videos and incidents captured on camera.",
+  "recent": [],
+  "score": 57,
+  "sources": [],
+  "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
+  "topic": "Incredible cruise ship videos compilation",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Unreal Zone",
+    "hours": 71,
+    "id": "Q3NszsFlLVQ",
+    "published": "2026-11-29T13:59:55+00:00",
+    "ratio": 6.8,
+    "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
+    "views": 125626
+   }
+  ]
  },
  "india-weapon-export": {
   "alerted": null,
@@ -1944,6 +3137,89 @@
   "title": "Rising fame of India's prized weapon opens doors to a lucrative new frontier",
   "topic": "India weapon exports",
   "us": false
+ },
+ "indonesia-ferry-capsizes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
+  "names": [],
+  "one_line": "At least 6 people died and over 100 are missing after an Indonesian ferry capsized.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:02:47+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say",
+  "topic": "Indonesian ferry capsizes",
+  "us": false
+ },
+ "invictus-maxi-rib-sector": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Invictus Yachts owner to enter the maxi RIB sector"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://marineindustrynews.co.uk/invictus-yachts-owner-to-enter-the-maxi-rib-sector/",
+  "names": [],
+  "one_line": "The owner of Invictus Yachts prepares to launch a fourth boat brand targeting the maxi RIB sector.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Marine Industry News"
+  ],
+  "title": "Invictus Yachts owner to enter the maxi RIB sector",
+  "topic": "Invictus Yachts owner enters maxi RIBs",
+  "us": false
+ },
+ "inwood-gasoline-tanker-rollover": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Cleanup Continues Following Gasoline Tanker Rollover In Inwood",
+   "DEC works to contain 6,900-gallon gasoline spill from overturned tanker in Inwood",
+   "Watch: Fuel tanker overturns in Inwood"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTdkcDdybnBwSl9NdmZHRGo2XzctMzFSbE44NXQwZTRjU2VmOU52aEpJdzNQbVY2akxfWHBpYXhxVVdVUUlnZzFwWWt6ZlQ2X1FXb1lON3FWZkowdXhOY0FVaEZvRFY5N2tyQlNpN3lIS2ZDSF90ZlU0dTdaNlRSVFRuYS0yTW5vVVJmd0VJQ2J5c2Z0enhPWnJfQnNmX1JBaWNnNl92TUlHN3ZSeDhmTTV1dGRFZHJJRXRFY3V1TTJocHds?oc=5",
+  "names": [],
+  "one_line": "Cleanup continued following a gasoline tanker rollover in Inwood, Long Island.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:09:15+00:00",
+    "source": "News12 | Long Island",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "News12 | Long Island",
+   "Newsday"
+  ],
+  "title": "Cleanup Continues Following Gasoline Tanker Rollover In Inwood",
+  "topic": "Inwood gasoline tanker rollover cleanup",
+  "us": true
  },
  "irish-road-deaths": {
   "alerted": null,
@@ -2010,6 +3286,50 @@
   "topic": "Italy fines Netflix over David scene",
   "us": false
  },
+ "kansas-city-highway-closures": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Major Kansas City highway closures to overlap as Roy Blunt Luminary Park construction begins"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlFlM0lYWi1XQjJYaDd6TUtCUm9MOVA3Y04ydERJRUVObzQ2eGJ1SmJtN3AtdzBQR19jUTJ4Z0FxS2I2RTN0cWs1NS1vS0FVTHJuLVVuQVdET1EyNWJqRTdnTjMyR3h6VW9pbDlZT3pHYmVuRW1ZeWdSZ0pBSzNGMlc4cHNOVGk5ckJNWDZjU1NQOEwxSTNwa21wa3RVRUNjZy1mOVBEak5EMnRPTnhBLVJTTG13RGZlcmRJcXFNUHFSSG05bUdxZENCTzVybVpPX3V3Q2Q2WHhPU0l1SVhrNjJlTUVVVEI0SWVPVy1sU0w?oc=5",
+  "names": [],
+  "one_line": "Major Kansas City highway closures will overlap as park construction begins.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Major Kansas City highway closures to overlap as Roy Blunt Luminary Park construction begins",
+  "topic": "Kansas City highway closures",
+  "us": true
+ },
+ "kochi-fishing-boat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Fishing boat partially damaged after collision with ship off Kochi; four injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2JObmswNEFiY09pTEtBZ1RDYU1Qb3lVTU8xT0dKRUpfYWZaUC14a2M4VHJXam5uQlhmNVdTZG9JeFNlMmxKY2ZDbzZ3ZXJreGxUbjA2VjEzQmdzQk54UXF5ZS1lZ1A1NHNrc1BpRVdNZ0tZc3Q0QnRUMzhJZ1NpVHgzY3RubjRjdDhfclZSWjVGTDlNbFc5TlBQeEstN3hTU095eDFCMnFaTGdsYXNBRlk1UkJiXzdDLTkyNkVhZw?oc=5",
+  "names": [],
+  "one_line": "A fishing boat was partially damaged after a collision with a ship off Kochi, injuring four.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Kerala Kaumudi"
+  ],
+  "title": "Fishing boat partially damaged after collision with ship off Kochi; four injured",
+  "topic": "Fishing boat collision off Kochi",
+  "us": false
+ },
  "kr-ai-class-rules": {
   "alerted": null,
   "big_sent": false,
@@ -2033,6 +3353,28 @@
   "topic": "KR AI-powered search engine",
   "us": false
  },
+ "kyrenia-ferry-victims-exhumation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Bodies of two Kyrenia ferry victims dug up amid mix-up fears"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXVGV1Q2cUIzTGlZTnNFaklUdW11cmhYZVBhNVhSYzdnVFB0WHo0TkxhS0JKbVd0OVhzRlhHbUVRVWhhOHpjZDQ5OGVWRHhaaU1lVDZsQV96b0JxVllKdFMxbFZYZFhEY2FhVUJiWWk3WHVOWGJrTS0ybUotQWJPNnJ1dGlETVdJc05uem95NGt5LTBvUHlmeWJ6Yw?oc=5",
+  "names": [],
+  "one_line": "Bodies of two Kyrenia ferry victims were dug up amid mix-up fears.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Cyprus Mail"
+  ],
+  "title": "Bodies of two Kyrenia ferry victims dug up amid mix-up fears",
+  "topic": "Kyrenia ferry victims exhumation",
+  "us": false
+ },
  "latam-perishables-shipping": {
   "alerted": null,
   "big_sent": false,
@@ -2052,6 +3394,30 @@
   ],
   "title": "News Tradelanes: The ill wind that blows LatAm perishables shippers no good",
   "topic": "Latin America perishables shipping",
+  "us": true
+ },
+ "legend-of-the-seas-cabins": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Legend of the Seas Family Cabins and Kids Spaces: What to Know"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://cruiseradio.net/legend-of-the-seas-family-cabins-and-kids-spaces-what-to-know/",
+  "names": [
+   "Legend of the Seas"
+  ],
+  "one_line": "Royal Caribbean's newest ship highlights family-focused cabins and kids spaces.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Cruise Radio"
+  ],
+  "title": "Legend of the Seas Family Cabins and Kids Spaces: What to Know",
+  "topic": "Legend of the Seas family cabins",
   "us": true
  },
  "liberia-ship-registry-milestone": {
@@ -2106,20 +3472,31 @@
   "breaking": false,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Abandoned $50M superyacht left to rot in London for five years is called a 'ticking time bomb' and this is why"
+   "Abandoned $50M superyacht left to rot in London for five years is called a 'ticking time bomb' and this is why",
+   "Phi captain says £38m superyacht detained in London is ‘ticking time bomb’"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EelhUcUtweVFRSjRwT1Myb1dWQW4zdXFVem1VZnYzeVJpYXRMd1k0QUctaThKc1hxcDNaTTQ4NnFDeXd0N3o2S2F2Y1NXOG9EX2h4TWdXMWphb0FlZzRsY0lSLVBKVGtuZ1BlVg?oc=5",
-  "names": [],
+  "names": [
+   "Phi"
+  ],
   "one_line": "An abandoned $50 million superyacht left to rot in London for five years is highlighted as a ticking time bomb.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:15:00+00:00",
+    "source": "Marine Industry News",
+    "trade": true
+   }
+  ],
   "score": 50,
   "sources": [
-   "Supercar Blondie"
+   "Supercar Blondie",
+   "Marine Industry News"
   ],
   "title": "Abandoned $50M superyacht left to rot in London for five years is called a 'ticking time bomb' and this is why",
   "topic": "Abandoned superyacht in London",
-  "us": false
+  "us": true
  },
  "louisville-crane-barge-ntsb": {
   "alerted": null,
@@ -2140,6 +3517,30 @@
   ],
   "title": "NTSB details cause behind 2025 crane barge collision with powerlines near Louisville",
   "topic": "NTSB report on Louisville crane barge collision",
+  "us": true
+ },
+ "lummi-island-ferry-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Watch Lummi Island Ferry crew help put out boat fire (Video)",
+   "Ferry crew helps fight boat fire, rescue crew"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xYjE0cTNpZjZaTDVrRGRqUElyUlI1ZHU4T0tNVU9HY0h6Z2NVQzE0S2VEdnFxX3U4TTZwaVZRUUdyakhxN0M3RnlTdmpEUTAyb3RsYzdLX21MMG1WcjAwcndRaVB2VEZpVXV0OA?oc=5",
+  "names": [],
+  "one_line": "The Lummi Island Ferry crew helped put out a boat fire and participated in a rescue.",
+  "recent": [],
+  "score": 55,
+  "sources": [
+   "Bellingham Herald",
+   "KING5.com"
+  ],
+  "title": "Watch Lummi Island Ferry crew help put out boat fire (Video)",
+  "topic": "Lummi Island ferry boat fire rescue",
   "us": true
  },
  "maersk-apm-nansha-port": {
@@ -2213,6 +3614,34 @@
   "topic": "Man United football commentary",
   "us": false
  },
+ "maputo-cruise-season-start": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Maputo welcomes first cruise ship of the 2026-2027 Summer season"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/17001-maputo-welcomes-first-cruise-ship",
+  "names": [],
+  "one_line": "Maputo welcomed the first cruise ship of the summer season.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Maputo welcomes first cruise ship of the 2026-2027 Summer season",
+  "topic": "Maputo welcomes first cruise ship",
+  "us": false
+ },
  "marella-cruises-flying-program": {
   "alerted": null,
   "big_sent": false,
@@ -2236,22 +3665,76 @@
   "topic": "Marella expands fly-cruise options",
   "us": false
  },
- "mauritania-migrant-boat-capsizing": {
-  "alerted": "2026-12-02T12:20:38+00:00",
+ "mariner-rescued-miami": {
+  "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "first_seen": "2026-12-02T12:20:38+00:00",
+  "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast"
+   "Mariner stranded on sailboat for two days without food or water rescued near Miami"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGczQTgxUXk3X3dtSllleGprcGpoT0JZLTJrQ0h3SXFKRFhXTWh5N3pFWFFWbDdYNWtQWkJJOVVTa0RFUGxLMnR0aTNxMVJHakgtUGlQa1NrVHpWM2FqNTVtNXl5MG1XVGdrdTU5QkJRT2tTQnhmdGwwTmhjUk9QemlISXZVd3NjNDl6Si1UM1NUSUlsdGtTQ2tSUENUa0EwRXEyUG01WVVZNnA5TE0wUWhva3VpWTd3SDhtd1Q0bTU2UUo5NEE?oc=5",
+  "names": [],
+  "one_line": "A mariner stranded on a sailboat for two days without food or water was rescued near Miami.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "dailydispatch.com"
+  ],
+  "title": "Mariner stranded on sailboat for two days without food or water rescued near Miami",
+  "topic": "Sailor rescued near Miami",
+  "us": true
+ },
+ "mauritania-migrant-boat-capsizing": {
+  "alerted": "2026-12-02T12:20:38+00:00",
+  "big_sent": true,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-02T12:20:38+00:00",
+  "headlines": [
+   "Migrant boat carrying 300 people capsizes off Mauritania, over 100 feared dead",
+   "A boat carrying migrants from Senegal to Europe capsized off Mauritania, killing at least 100 people",
+   "At least 100 migrants killed as boat capsizes off Mauritania: Vessel carrying hundreds was travelling from ...",
+   "Over 100 killed as migrant boat capsizes off Mauritania",
+   "Over 100 Dead as Migrant Boat Carrying Around 300 Capsizes Off Mauritania",
+   "Boat Capsizes Off Mauritania Killing More Than 100 Migrants"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2Q5WTg3bTlQVkt2Tk1pYV8tOWVKRm5NRUtuRThGSTRTUDQteDZpd2xlVzdMZjVRRm5pOWFUcEN5T2FKVzBRekZaWnJmUU9jekljUlhVVDlCZ3piZENrVWxUc3g4czZjR3ZjZGJGREZDSUMwOHktYW0ybExKcTJNQWJITDlsT3lLMHU2MkdVdmU5dDNrX1NoUEh6QzBweDcwQWcwcHVlazJ1aE1NOHpZRFFob0xGdVBneFo2STJBUDBrajdkLVlWVWxGUUNfbFVZ0gHQAUFVX3lxTE0zZDlZODdtOVBWS3ZOTWlhXy05ZUpGbk1FS25FOEZJNFNQNC14Nml3bGVXN0xmNVFGbmk5YVRwQ3lPYUpXMFF6RlpacmZRT2N6SWNSWFVUOUJnemJkQ2tVbFRzeDhzNmNHdmNkYkZERkNJQzA4eS1hbTJsTEpxMk1BYkhMOWxPeUswdTYyR1V2ZTl0M2tfU2hQSHpDMHB4NzBBZzBwdWVrMnVoTU04ellEUWhvTEZ1UGd4WjZJMkFQMGtqN2QtWVZVbEZRQ19sVVk?oc=5",
   "names": [],
   "one_line": "Over 100 migrants are feared dead as a boat carrying 300 from Senegal capsizes off the Mauritania coast.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:48:22+00:00",
+    "source": "EL PAÍS English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T10:49:37+00:00",
+    "source": "شبكة تواصل الإخبارية",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
-   "Free Press Journal"
+   "Free Press Journal",
+   "Newsday",
+   "EL PAÍS English",
+   "LehighValleyLive.com",
+   "InfoMigrants",
+   "cwibc.co.id",
+   "bdnews24.com",
+   "شبكة تواصل الإخبارية",
+   "The Eastleigh Voice",
+   "vijesti.me",
+   "Bhaskar English",
+   "Jagonews24",
+   "RTV English",
+   "SuaraGarut.ID"
   ],
   "title": "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast",
   "topic": "Migrant boat capsizes off Mauritania",
@@ -2299,6 +3782,51 @@
   "topic": "Medieval ship preservation budget",
   "us": false
  },
+ "mein-schiff-3-bremerhaven-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Mein Schiff 3 cruise ship collides with 2 container ships in Bremerhaven, Germany",
+   "Mein Schiff 3 returns to cruises after repairs and replacements",
+   "TUI's Mein Schiff 3 returns to service after 5 weeks of repairs"
+  ],
+  "hot": "mein-schiff-3-bremerhaven-collision",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VZlFkV3h5TVBtMGc0Slg0QVUtckhLUnZTalNlSGNma0NYSFJmWDJCY1JsckdtbllubU8xMHNVX2ctbWdiWFZmSXU5NWNLWHpETE9fQVR1czFLaTdST0E?oc=5",
+  "names": [
+   "Mein Schiff 3",
+   "MSC Victorine"
+  ],
+  "one_line": "The cruise ship Mein Schiff 3 collided with two container ships in Bremerhaven, Germany.",
+  "recent": [
+   {
+    "published": "2026-12-02T05:53:05+00:00",
+    "source": "The Straits Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T07:30:33+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "The Straits Times",
+   "Insurance Marine News",
+   "CruiseMapper cruise news"
+  ],
+  "title": "Mein Schiff 3 cruise ship collides with 2 container ships in Bremerhaven, Germany",
+  "topic": "Cruise ship hits container ships",
+  "us": true
+ },
  "mein-schiff-6-colombo": {
   "alerted": null,
   "big_sent": false,
@@ -2343,6 +3871,51 @@
   "topic": "Missing persons remains found",
   "us": true
  },
+ "mississippi-river-tanker-allision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:23:40+00:00",
+  "headlines": [
+   "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
+   "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat"
+  ],
+  "hot": "mississippi-river-tanker-allision",
+  "kind": "follow_up",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYThyYmRZcEV3bTRWMTM0M3BieWNPX1NEdWVYeGE4eDllYlYwc0YzYVdqU1FwZDVHR0NvU3Fud2hXOG81OFdyQlNjaUJZRGgyekhZZmcwcDdDU0tZWF95NmxXbWdtY0cxY29HZUlSeWtXam40NzlJWUpPamhLWlRGUGo0ZjFRRGw4cXBaUTVQZw?oc=5",
+  "names": [
+   "Atlantic Asphalt",
+   "American Heritage"
+  ],
+  "one_line": "US honors first responders who saved nearly 200 people after a tanker sank a river cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:28:06+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Marine Insight",
+   "NTD News"
+  ],
+  "title": "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
+  "topic": "Tanker allision with river cruise ship",
+  "us": true,
+  "yt": [
+   {
+    "channel": "What's Going on With Shipping?",
+    "hours": 158,
+    "id": "HVX-1LjcyAk",
+    "published": "2026-11-25T23:28:13+00:00",
+    "ratio": 3.2,
+    "title": "How a Steering Failure Caused a Mississippi River Disaster",
+    "views": 1296011
+   }
+  ]
+ },
  "mitsubishi-triton-review": {
   "alerted": null,
   "big_sent": false,
@@ -2385,6 +3958,128 @@
   ],
   "title": "Dice, game tiles found at ship from Mongolian invasion in 1281",
   "topic": "Artifacts found from 1281 invasion ship",
+  "us": false
+ },
+ "msc-baltic-iii-salvage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "MSC Baltic III salvage nears completion 20 months after grounding"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2RsWlNMVzh5RElqdmtGMjg5S1VsSHQ1TEkxMWphVTMxNXU0VGo4UzFOeXhFVk8zSTZXM1pFREkyem5qS3FLcVRrMTdnbDJaU3ptaUV5WGd3dW0wMVg4dVg0VTBWZTZZbXNKclNjM1l6OXplWEYxSUhDOTV4SlFGbG1va285TEt3eWJjTGdn?oc=5",
+  "names": [
+   "MSC Baltic III"
+  ],
+  "one_line": "The salvage operation for the MSC Baltic III nears completion 20 months after its grounding.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:00:00+00:00",
+    "source": "Kuehne+Nagel",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Kuehne+Nagel"
+  ],
+  "title": "MSC Baltic III salvage nears completion 20 months after grounding",
+  "topic": "MSC Baltic III salvage completion",
+  "us": false
+ },
+ "msc-cruises-south-africa-season": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "MSC Cruises launches 2026-2027 South African cruises with MSC Armonia in Durban"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16998-msc-cruises-launches-2026-2027-south-african-season",
+  "names": [
+   "MSC Armonia"
+  ],
+  "one_line": "MSC Cruises launched its 2026-2027 South African cruise season with the arrival of MSC Armonia in Durban.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "MSC Cruises launches 2026-2027 South African cruises with MSC Armonia in Durban",
+  "topic": "MSC Cruises South African season",
+  "us": false
+ },
+ "msc-poesia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection"
+  ],
+  "hot": "msc-poesia",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmY1WmpYZDJrNHp3VjdmTDVFZG1oX1FRUUZYVXpWMnJmdFpOaVgxd3RnZDZBMWYxUHBRUDR5Y0lwaHk3SGZ3TElIRmpMeGFWWTBISnRVeC04S3JfbDNBWEtPdmFxWUtzcUlMT2N3TkdXNVBPT1FGZEx5T1drWFRqQmQtQ3B0RFR5a1g0akN4TjFQaFI0ZWhUWmdMTmdsM2xwQ04ydXlEZWxlQ2F0ME5V?oc=5",
+  "names": [
+   "MSC Poesia"
+  ],
+  "one_line": "The cruise ship MSC Poesia was detained at the Port of Miami as the Coast Guard conducted an inspection.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:05:49+00:00",
+    "source": "Speaks Media",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Speaks Media"
+  ],
+  "title": "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection",
+  "topic": "MSC Poesia detained in Miami",
+  "us": true
+ },
+ "msc-world-asia-naming": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "MSC World Asia named in Le Havre ahead of Mediterranean debut"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16992-msc-world-asia-named",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "MSC World Asia was officially named in Le Havre ahead of its upcoming Mediterranean debut.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "MSC World Asia named in Le Havre ahead of Mediterranean debut",
+  "topic": "MSC World Asia named in Le Havre",
   "us": false
  },
  "music-sondela-dali": {
@@ -2479,6 +4174,28 @@
   "topic": "Native American Heritage sports",
   "us": true
  },
+ "naval-architect-coast-guard-dispute": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Dumbf***ery Part II: Naval Architect vs. Coast Guard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://loosecannon.substack.com/p/dumbfery-part-ii-naval-architect",
+  "names": [],
+  "one_line": "A critical commentary examines ongoing policy disputes between naval architects and the Coast Guard.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "Dumbf***ery Part II: Naval Architect vs. Coast Guard",
+  "topic": "Naval architect vs Coast Guard debate",
+  "us": true
+ },
  "nba-grizzlies-76ers": {
   "alerted": null,
   "big_sent": false,
@@ -2563,6 +4280,28 @@
   "topic": "Norfolk holiday event",
   "us": true
  },
+ "north-cascades-highway-closure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "North Cascades Highway closes for winter"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzEzUWZGVnlzMkx2eFdJdjZwV2d3Smk3NTdDdFpwQ0t6UGZIQ0o0MENZS18wLWV6R0d5N09GQ3FZWXJPcUFpLTh0M21udGJpTmM5MlJTZEFYelRhQlNoYkNGdFNEb2ZxOEF6TklWc3F0OG1rWWhSdXlPS2N6aVhQN0hhQXhDWWVIdUtXR25Ca0ZtaFd5WWlHQjNR?oc=5",
+  "names": [],
+  "one_line": "The North Cascades Highway closed for the winter season.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "North Cascades Highway closes for winter",
+  "topic": "North Cascades Highway winter closure",
+  "us": true
+ },
  "norwegian-sun-dubai-cancel": {
   "alerted": null,
   "big_sent": false,
@@ -2592,18 +4331,21 @@
   "breaking": true,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns"
+   "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
+   "NCL cancels the Norwegian Sun's final voyage"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://www.cruisehive.com/norwegian-sun-farewell-voyage-cancelled-over-safety-concerns/225686",
   "names": [
    "Norwegian Sun"
   ],
   "one_line": "Norwegian Cruise Line cancelled the final farewell voyage of the Norwegian Sun due to safety concerns.",
+  "recent": [],
   "score": 50,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Travel Weekly"
   ],
   "title": "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
   "topic": "Norwegian Sun voyage cancelled",
@@ -2660,18 +4402,27 @@
   "breaking": false,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse"
+   "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
+   "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdG82U3BHNnNKcFN3SWpDWWVLN0VwMnRkaXZLZUVaWG1LYkJ1UGZwcjFEVUdMWWFvTS1UcnowRHVOVk4xOTRxazNRREJ0NlF2dHU2NlBoYmstRlVqeFVtWVBqdGxDcVJWLVhvVFFyalY2N3F6ajdqSFNRUVdkQVBiRU54TTdFOUNEN2FVN2JsMUdmQWE5TkVOdV93Y25JTGY1Q3JHbVFzS3BUWGNpMWZxRzE1ZmlQTHJtckgzOdIBwgFBVV95cUxOeVFWTzhUOFoyYzdMVlVzQWpXYmpPVUNVSlh6NnpwVVByX3llRkp1R1RQOVg1WmNtdWN0OHp3STQ3YjJXODRVWHBtbXZhZDF4YlRxSWoxcWE3TlQzejdJNWhiZFVPeWFTaGtON25XOFNJbWRKU3dfWmV6SWJBejZCWThIZzJVWXRNQVlYcGtyblNRdnNRU1VTVjBERmxSUUpZZmhyNHNtb3hiY01jbmNCLXFmWGVGRUhmUTZBd2VPZWVUUQ?oc=5",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUJtemNxbmJQekRXSF9VUmgzMVRLWV9uSTBhTGF0QkVwSEFXVGF0dWlHX20zdjVLdjFXa2ZDbzlobkYwaUQ2Sjd5ejI4ZFZXSzRORzdmTjlXYmJTMmR6MmhCbEwtcGp6MmIwNEZ4cFNLNVYtY0NYYmxSOEhvUFBrN2dFWlIzZk9ETzNsU3FSRHM?oc=5",
   "names": [],
-  "one_line": "A memorial was held on the 10th anniversary of the deadly Oakland warehouse fire.",
-  "score": 10,
-  "sources": [
-   "ABC7 Bay Area"
+  "one_line": "A retrospective look examines the lasting impact of reporting on the 2016 Ghost Ship fire.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:04:22+00:00",
+    "source": "San Francisco Chronicle",
+    "trade": false
+   }
   ],
-  "title": "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
+  "score": 15,
+  "sources": [
+   "ABC7 Bay Area",
+   "San Francisco Chronicle"
+  ],
+  "title": "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
   "topic": "Oakland warehouse fire memorial",
   "us": true
  },
@@ -2740,6 +4491,60 @@
   ],
   "title": "World’s Oldest Shipwreck Is at Dokos Island, Greece",
   "topic": "World's oldest shipwreck at Dokos Island",
+  "us": false
+ },
+ "oocl-chancay-san-antonio": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "OOCL Chancay Makes First Port Call at DP World San Antonio, Chile"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXh6WXJmWnp2VEVYMmpnWTY2TlRMMVp2WVZsV1ducjlxQlFsZnJyUkl5UlBSSktrNlhWT2RWU2RlR0QtQlY4TU4yb0ZFZm1MQXJEVC1TYzF4QnE3SmRGQzRjNDlHV1NaQW9tanl6RGNSOUY5a1BJMGpSc0tMdHA5UlRHbzVGUW5PSm9mdGlLR2hEdUdIdUNseGRwYzJaU1JLcVFURlZDMjdVMkU3UmF4Yw?oc=5",
+  "names": [
+   "OOCL Chancay"
+  ],
+  "one_line": "The container ship OOCL Chancay made its first port call at DP World San Antonio in Chile.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "OOCL Chancay Makes First Port Call at DP World San Antonio, Chile",
+  "topic": "OOCL Chancay port call",
+  "us": false
+ },
+ "orma-60-pierre-1er": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "World’s coolest yacht: ORMA 60 Pierre 1er"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFlFWDdjb1ZkaktNdTd3amhKUUlGVHIwZFN3NXc2N0JXbFhRcG1RWWNzMkQ2aHN4TzFmallvVHpEZlJLbVc5SGJaeUNhanpNUzIzTktsX3o1dmJoWGVwbGFwanZZTmdKZjNUQzVlWm9PWEx2OFVkbGU5dy1SRnBPMkkwcWNJc0ZHcHFpNWJB?oc=5",
+  "names": [
+   "Pierre 1er"
+  ],
+  "one_line": "A feature highlighting the historic ORMA 60 sailing trimaran Pierre 1er.",
+  "recent": [
+   {
+    "published": "2026-12-02T06:50:21+00:00",
+    "source": "Yachting World",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Yachting World"
+  ],
+  "title": "World’s coolest yacht: ORMA 60 Pierre 1er",
+  "topic": "ORMA 60 sailing yacht review",
   "us": false
  },
  "osu-basketball-game-recap": {
@@ -2920,6 +4725,34 @@
   "topic": "USCGC Polar Star Antarctic mission",
   "us": true
  },
+ "ponant-st-lawrence-itinerary-change": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Ponant changes winter 2027 St. Lawrence cruise itineraries, cancels Magdalen Islands (Canada)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16995-ponant-revises-2027-winter-st-lawrence-itineraries",
+  "names": [],
+  "one_line": "Ponant has altered its winter 2027 St. Lawrence cruise itineraries and cancelled stops at Magdalen Islands.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Ponant changes winter 2027 St. Lawrence cruise itineraries, cancels Magdalen Islands (Canada)",
+  "topic": "Ponant changes winter cruise itineraries",
+  "us": false
+ },
  "port-quebec-shore-power": {
   "alerted": null,
   "big_sent": false,
@@ -2939,6 +4772,36 @@
   ],
   "title": "Port of Quebec Welcomes $3 Million in Funding",
   "topic": "Port of Quebec shore power",
+  "us": false
+ },
+ "pretoria-flooded-house-water": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "BREAKING | R80 Million Litres of Water to Be Pumped Out of Flooded Public Works House in Pretoria"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3dTVGJKcjJnSDI4UmFNV2ZPWGVQWGJWRXhWUVlIdTZhbjRRd1VETmRXN0xvel85VkdsV3ZmQThxa2QxcnRGS0E5YW9Lb1I2ZGxyTmpwaktSeWFZMWNkLXlxMk1EOGRzMzI4TXNkekJGYlVUUkpBQ2pKR3VlemZaa3EtQWlkSy10akNTS0NpQ1NCXzh4cENjNjJmejFqeWQya1hwNnpfVC16RjJ3Sm9JODJJTHRBY0RfTzlhTHhJQQ?oc=5",
+  "names": [],
+  "one_line": "Authorities pump 80 million litres of water out of a flooded public works building in Pretoria.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:49:01+00:00",
+    "source": "Central News South Africa",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Central News South Africa"
+  ],
+  "title": "BREAKING | R80 Million Litres of Water to Be Pumped Out of Flooded Public Works House in Pretoria",
+  "topic": "Flooded public works house",
   "us": false
  },
  "psa-mol-singapore-roro": {
@@ -2995,18 +4858,27 @@
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Queen Elizabeth Resumes Caribbean Itinerary Without One Lifeboat",
-   "Lifeboat Issue Leaves Cunard’s Queen Elizabeth Stuck in San Juan"
+   "Lifeboat Issue Leaves Cunard’s Queen Elizabeth Stuck in San Juan",
+   "Cunard's ship Queen Elizabeth resumed Caribbean cruise after lifeboat incident in San Juan"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://www.cruisehive.com/queen-elizabeth-resumes-caribbean-itinerary-without-one-lifeboat/226171",
   "names": [
    "Queen Elizabeth"
   ],
   "one_line": "Cunard's Queen Elizabeth departed San Juan missing a lifeboat following technical difficulties.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
   "score": 55,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "CruiseMapper cruise news"
   ],
   "title": "Queen Elizabeth Resumes Caribbean Itinerary Without One Lifeboat",
   "topic": "Queen Elizabeth lifeboat issue",
@@ -3098,6 +4970,34 @@
   "topic": "Ravenel French trawler wreck found",
   "us": false
  },
+ "rem-offshore-csov-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Rem Offshore Takes Delivery of Third Vard-Built CSOV"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.marinelink.com/news/rem-offshore-takes-delivery-third-544710",
+  "names": [],
+  "one_line": "Rem Offshore has taken delivery of its third Vard-built commissioning service operation vessel.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:11:20+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Rem Offshore Takes Delivery of Third Vard-Built CSOV",
+  "topic": "Rem Offshore CSOV delivery",
+  "us": false
+ },
  "road-rage-human-remains": {
   "alerted": null,
   "big_sent": false,
@@ -3122,24 +5022,66 @@
  "road-tanker-accident-india": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "‘Cash Carpet’ On Mangaluru Road! Crowd Loots Rs 500 Notes After Bike-Tanker Collision",
-   "Commuters Rush to Collect ₹500 Notes After Scooter-Tanker C…"
+   "Commuters Rush to Collect ₹500 Notes After Scooter-Tanker C…",
+   "Currency notes fly across K'taka NH after accident; hawala link suspected",
+   "Cash spills on Mangaluru highway after truck hits scooter, mad rush to pick up money",
+   "Motorists scramble for cash after gas tanker crushes scooter carrying bag of money"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:20:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNENhU2tHU2F0WUFaaFQ0ZjlrbkVUYmU5TkVQU2xtVFpOM19ZVENobmVMTGZFbE80LWVYS19wRkdSaTNzeXpTNlBicjNPc0tKbHo2RFB1NVRXTGs4dE5RRGlxbFRvdHhlemJhaFhNNktpYXZnTmQ0ZkE1bk9Hdk5MZm84aXhYNl9ad0daVnkwOGdMWjVUaENqajBqT2RzVUtLX29GYW04TjZCRU9CR3RlSHV3ZzBPY05ycnBHZENicE9LNWpHZVVFbWU3MGpMRmJBbVlQRDVWc3lhX1I2Zms3bdIB5gFBVV95cUxQMGZGa2I4ZTlqWlp4cXBIOUNrM1dOZ0VfLXdFOVlXVzZIZmNzRTVseGR4ZmVPbDMwZml5bHo0WDR6ZXZDWXVPQ0kxei1tcHlPbXhmYVh1ZFN4SHVQSUtfQ2R4eFFJWmZOMXlGejBNa0J2WnpqTWhScU9pM2t6ZW9rS3VwTnJJS0xhLXI1MXBSMWRYUktONlk0SDFEUkFRZFZheTVieU5leTM1UWVfSmpHT00ySTRzNkEyd1FBMUJtaml3Tmw3eV9jV1phYWx3LUFXRlBQMmYycGYzRU1tb0hIM1VxeWFJZw?oc=5",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeElzeUwwUDloai1rNmRHS21CTHNQM2NoVURIQXMtZjdsdUs2UHdGOGZkdnlIdVBvZ21IbWNfU0taWVF0ZkxBQncyRXNKYm9jWlN2TloySHUxek9RRTFHNExkM1N2OHMyLUVYYkk2V0hzcHlrQnR3QW5WaXczU0FrT2czRWJ1cHZBOFBDeF8yWkRsZ3JSLXZVLWV1UjZRWl8wbEJDeEJJMDl4R3Y0TERLdkxaWG9IcWo20gG-AUFVX3lxTE05RnQxLWNxVUt5ellGbzJKM3pwRml5SEhNUHgwMkt3S1hBdDdPa21TUjlvNEpOVnhzZkIyb0RpMnpldmdIRTE1aXFpdlBpZnd3Vmlfdjd1bDhwb3AwcUVFNjNYNEhzSnNNcElGVEVSVE1yWEtqLTNURllGQzJ3VXBjbXFhR1FiaGlhQTVreExKNkVHRElXb1g5UVVnbmE3MWdJQTBUNWlyQVVsSE9oNllxY05CRHE1VjZFbndrTlE?oc=5",
   "names": [],
-  "one_line": "Crowds looted cash after a road collision involving a tanker in Mangaluru.",
-  "score": 10,
+  "one_line": "Cash spilled on a Mangaluru highway after a truck hit a scooter, triggering a mad rush to pick up money.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:11:50+00:00",
+    "source": "NeedToKnow.co.uk",
+    "trade": false
+   }
+  ],
+  "score": 15,
   "sources": [
    "Times Now",
-   "Gujarat Samachar"
+   "Gujarat Samachar",
+   "Rediff.com",
+   "India Today",
+   "NeedToKnow.co.uk"
   ],
-  "title": "‘Cash Carpet’ On Mangaluru Road! Crowd Loots Rs 500 Notes After Bike-Tanker Collision",
+  "title": "Cash spills on Mangaluru highway after truck hits scooter, mad rush to pick up money",
   "topic": "Road accident and cash looting",
+  "us": false
+ },
+ "rostock-bunkering-oil-spill": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Oil spill during bunkering operations prompts criminal investigation in Rostock",
+   "Lessons learned: Bunkering at anchor requires continuous risk assessment"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNGoyTW5EaVZSM21vUjVtU3lXcE9TWFdaOVpkdHNRUjBSWHM2djdMOGJYVzBOSU80OEtXaTRoendibHpicUFfaE5XU0l1aGN4MVNROGlRdDNwb3VqSVp3LUY0cEs0S0ZVaUJmM09CWGJDYmI3UlVuSjM4eXhZNDNETUJWTVZUOG9PYVJXUm1PRWxvemVNY3lWX1lybTJSZlRpcWFkejJR?oc=5",
+  "names": [],
+  "one_line": "An oil spill during bunkering operations has triggered a criminal investigation in Rostock.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:54:15+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Oil spill during bunkering operations prompts criminal investigation in Rostock",
+  "topic": "Oil spill criminal investigation in Rostock",
   "us": false
  },
  "royal-caribbean-china-market": {
@@ -3234,6 +5176,34 @@
   "title": "Oil from a 1953 S.F. shipwreck is washing up on the California coast",
   "topic": "San Francisco shipwreck oil spill",
   "us": true
+ },
+ "scenic-emerald-rhine-danube-resume": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16997-scenic-emerald-cruises-resume-full-rhine-danube-operations",
+  "names": [],
+  "one_line": "Scenic and Emerald Cruises resumed full Rhine and Danube voyages following heavy rainfall and high water.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall",
+  "topic": "Rhine and Danube river cruises resume",
+  "us": false
  },
  "scenic-group-cyber-week": {
   "alerted": null,
@@ -3347,6 +5317,64 @@
   "topic": "Deadly Shakopee car crash",
   "us": true
  },
+ "shakti-pumps-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Shakti Pumps Launches Liquid Ring Vacuum Pump At Plastpack 2026, Showcases Motors & Drives For Plastics"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0RQWGRzUWlxV281NnczVDlXTW9lZDctRWxxeHF4Zm1KbV8way14RUNtRDJFd2Q1QjJHblNCWWdZTjNTc3FzRGQweE1RZGZuczZKUGFaM29UUnN5TkVPWnFsOFVQV2lKZVlGMFEtd3k1Qi1jOTgyUDlxY3FOMmk3Z1hQZXE2OFlkZ20yOVBHQzlkYjlEMEtQc0ozTmJKeDRzc0pGeHNZSVFFcEk0blMzd1R5a1NpRTMtR1laUGNIdkZVanU1ajZ0cHR4anp4ME8yTXBBa3B0UUVadzlabzdmU0JSVmZ0SjctMU9oZFh6RGhzZ9IB8gFBVV95cUxNM0RQWGRzUWlxV281NnczVDlXTW9lZDctRWxxeHF4Zm1KbV8way14RUNtRDJFd2Q1QjJHblNCWWdZTjNTc3FzRGQweE1RZGZuczZKUGFaM29UUnN5TkVPWnFsOFVQV2lKZVlGMFEtd3k1Qi1jOTgyUDlxY3FOMmk3Z1hQZXE2OFlkZ20yOVBHQzlkYjlEMEtQc0ozTmJKeDRzc0pGeHNZSVFFcEk0blMzd1R5a1NpRTMtR1laUGNIdkZVanU1ajZ0cHR4anp4ME8yTXBBa3B0UUVadzlabzdmU0JSVmZ0SjctMU9oZFh6RGhzZw?oc=5",
+  "names": [],
+  "one_line": "Shakti Pumps launched a liquid ring vacuum pump and showcased industrial motors at Plastpack 2026.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:12:13+00:00",
+    "source": "Free Press Journal",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Free Press Journal"
+  ],
+  "title": "Shakti Pumps Launches Liquid Ring Vacuum Pump At Plastpack 2026, Showcases Motors & Drives For Plastics",
+  "topic": "Shakti Pumps product launch",
+  "us": false
+ },
+ "ship-collisions-rocks-compilation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:23:40+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "link": "https://youtu.be/uMzDMpBbquk",
+  "names": [],
+  "one_line": "A compilation of unbelievable moments showing boats and ships crashing into rocks.",
+  "recent": [],
+  "score": 49,
+  "sources": [],
+  "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
+  "topic": "Boats and ships crashing into rocks",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Boating Nomad",
+    "hours": 122,
+    "id": "uMzDMpBbquk",
+    "published": "2026-11-27T11:30:15+00:00",
+    "ratio": 2.7,
+    "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
+    "views": 266542
+   }
+  ]
+ },
  "shipping-rules-cop31": {
   "alerted": null,
   "big_sent": false,
@@ -3369,6 +5397,36 @@
   ],
   "title": "PortXchange Warns of Patchwork of Shipping Rules After COP31 Collapse",
   "topic": "Shipping rules after COP31",
+  "us": false
+ },
+ "singapore-strait-ship-hits-fishing-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 70,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured"
+  ],
+  "hot": "singapore-strait-ship-hits-fishing-boat",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0N5YlZ4TmRWMjdLM1BxNE8zaVJHNGMtUGhnRjYzZUpjWHZiek5oYjlwSjlTQkNEbTlNcEU0UTlQMkpwaDV0czFrRlBHZUpIOEcyWHRZMUszMVRqaDZzLS1iOFUyQm1kZnJuQ0dUa0gxblItZHY1NzB0UThIbnVveHZVOGRBckowRGlJS2NSWEZPWU5JRXlZRHhR?oc=5",
+  "names": [],
+  "one_line": "A ship rammed a fishing boat off the Kerala coast and sped off, injuring four fishermen.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:36:07+00:00",
+    "source": "Onmanorama",
+    "trade": false
+   }
+  ],
+  "score": 70,
+  "sources": [
+   "Onmanorama"
+  ],
+  "title": "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
+  "topic": "Ship rams fishing boat",
   "us": false
  },
  "south-africa-flood-damage": {
@@ -3538,6 +5596,36 @@
   "topic": "Stantec acquires Triton Environmental",
   "us": true
  },
+ "storm-argos-aegean-ferry-disruption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Storm Argos disrupts Aegean ferry services in Greece and Cyprus as winds reach 120 km/h"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://www.cruisemapper.com/news/16999-storm-argos-disrupts-ferry-services-greece-cyprus",
+  "names": [],
+  "one_line": "Storm Argos disrupted Aegean ferry services in Greece and Cyprus as winds reached 120 km/h.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:45:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Storm Argos disrupts Aegean ferry services in Greece and Cyprus as winds reach 120 km/h",
+  "topic": "Storm Argos disrupts Aegean ferries",
+  "us": false
+ },
  "streaming-free-movies-december": {
   "alerted": null,
   "big_sent": false,
@@ -3607,22 +5695,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Tanker overturns on auto in Jharkhand’s Gumla, six killed; schoolchildren among victims",
    "Six killed as tanker overturns on autorickshaw in Jharkhand's Gumla",
-   "Death toll in Gumla tanker-auto collision rises to 10, four children and four women among dead (Ld)"
+   "Death toll in Gumla tanker-auto collision rises to 10, four children and four women among dead (Ld)",
+   "Four children among 10 killed in tanker-autorickshaw crash in Jharkhand’s Gumla",
+   "At Least 10 Die After Cement Tanker Hits Auto in Jharkhand's Gumla"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWQySG41UlJkd2NRSWE1d0lOSE1FeWx1MFAyT0c0TFlOX0dRSnBWbDNYcnFfS3h1aG9iLVZjYXgwQl82Tnd3c3N5cmVreWRKN3FRVDd4Z2RVclRPd3VrSWo5QjBuVTc5cDgyalRSNkhyQ0thaE1fbXRlSVQzbzAtWG5ZZllxMXl4eWIwODVXNDFsQnZIUjVXOTl1T05rcjl1RnE1d21NczN6MTBGempMakREaGtMa00xbXBFdks3X0zSAcABQVVfeXFMTW1kMkhuNVJSZHdjUUlhNXdJTkhNRXlsdTBQMk9HNExZTl9HUUpwVmwzWHJxX0t4dWhvYi1WY2F4MEJfNk53d3NzeXJla3lkSjdxUVQ3eGdkVXJUT3d1a0lqOUIwblU3OXA4MmpUUjZIckNLYWhNX210ZUlUM28wLVhuWWZZcTF5eHliMDg1VzQxbEJ2SFI1Vzk5dU9Oa3I5dUZxNXdtTXMzejEwRnpqTGpERGhrTGtNMW1wRXZLN19M?oc=5",
   "names": [],
   "one_line": "Six people were killed when a tanker overturned onto an autorickshaw in Jharkhand.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:03:22+00:00",
+    "source": "Telangana Today",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T13:00:10+00:00",
+    "source": "Asianet Newsable",
+    "trade": false
+   }
+  ],
   "score": 20,
   "sources": [
    "Social News XYZ",
    "Business Upturn",
-   "tennews.in"
+   "tennews.in",
+   "Telangana Today",
+   "Asianet Newsable"
   ],
   "title": "Tanker overturns on auto in Jharkhand’s Gumla, six killed; schoolchildren among victims",
   "topic": "Tanker overturns on autorickshaw",
@@ -3707,6 +5813,28 @@
   ],
   "title": "Search called off for missing diver near Tofino",
   "topic": "Tofino missing diver search called off",
+  "us": false
+ },
+ "toronto-first-ferry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Toronto’s first ferry in more than six decades just docked in the harbour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1BLOTdlM0x2eGxPZm5mSHd6NlRIZzJSMTY4VWVTWVR3SS1IaUMtWFI0VVpKbXBCemtjZm16MDhjVlhNZ05KRjB0Sll6VkZuRkpRbnFSUTB1LUQ2Q0xvLVk0MDhQcXNGWFZLN0RNMHFERDBYOWcyLXotNnBWSkZ4UGVvdUZ6cERhWENuQWJxZXI0NHNiczVOMTF2WWtvWjhsUmxpZkdDQlprdDM3UWt0QVJLdkNDS3BkRkd1Rw?oc=5",
+  "names": [],
+  "one_line": "Toronto's first new ferry in over six decades has docked in the harbour.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Toronto’s first ferry in more than six decades just docked in the harbour",
+  "topic": "Toronto's new harbour ferry",
   "us": false
  },
  "transocean-valaris-acquisition": {
@@ -3916,6 +6044,28 @@
   "topic": "TRNC shipwreck grave mix-up",
   "us": false
  },
+ "tui-passenger-jailed-diversion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "TUI Passenger Jailed for 10 Months After Forcing Orlando-Bound Dreamliner to Divert"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmdaby11b3JCbjJ6ZVczeVNBZVdMZXgzejFncTE3bmN3d1dudXNQdjJVQi1lQUhBa3F2ckVOanFlanZHMVRyaEdzQld3cGVMaGMxWjVzX0JmUnViS0JmTm93UFhXallkcWxNYzlDUTIyQW1Zb3dQWm03ZnZJWEdKSW1Yc2Fib0Q5Mjkzb1dQdHFZbUg2b2VkZk5ja0IzTGxZMXl6dDFxLXlKZVppd213OHd3aDZTSDVtTkhKOVBqNkduUXc0?oc=5",
+  "names": [],
+  "one_line": "A TUI passenger was jailed for 10 months after forcing an Orlando-bound Dreamliner to divert.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "Rus Tourism News"
+  ],
+  "title": "TUI Passenger Jailed for 10 Months After Forcing Orlando-Bound Dreamliner to Divert",
+  "topic": "TUI passenger jailed after flight diversion",
+  "us": true
+ },
  "ucla-heritage-graphic": {
   "alerted": null,
   "big_sent": false,
@@ -3981,6 +6131,34 @@
   "title": "Unctad sees flat 2026 sea trade amid chokepoints",
   "topic": "Unctad sea trade outlook",
   "us": true
+ },
+ "underwater-robot-hull-repair": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "265-Kg Underwater Robot Designed To Work For 17 Hours Could Inspect And Repair Ship Hulls Without Dry Docking"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUtvaXF6aDN1bzRXX1RwOTdwYmN4NDB1OWxySUYyTF9rQTNCTFhBVkhfakpxV2JSSTFMdGJrajhrZmFOOU5xV0ZHeUpNdTVLMTdHSlBwQm9mWUlkaEc2VlRmeXZHbjVqNGdzYkZaMzFyZG5oRFUzQS1iMVRtdlZIcjZ3djdtSVp2UHdidA?oc=5",
+  "names": [],
+  "one_line": "A new 265-kg underwater robot was designed to inspect and repair ship hulls without dry docking.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:21:26+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "265-Kg Underwater Robot Designed To Work For 17 Hours Could Inspect And Repair Ship Hulls Without Dry Docking",
+  "topic": "Underwater hull repair robot",
+  "us": false
  },
  "us-cargo-robot-uss-midway": {
   "alerted": null,
@@ -4068,6 +6246,58 @@
   "topic": "US maritime nuclear readiness",
   "us": true
  },
+ "us-navy-ships-collision-caribbean": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_score": 80,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "2 US Navy ships collide in Caribbean, minor injuries reported"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmpHS3BxbE5mb3pseDJ0NTV6cTZtUjN6ZXg2M3JVV0d3NU41U3VmQmZZWXFKd3MzUm1nN3VUQjJQUlZDb2FLMU9xbGJvdTdBNGdtY19WZFVINVhNR3BLSmp5ODF0eWVvRWd3Q0dod3pDbmtPcjBIV2RKcy1TaG9fM1JpSnBuM2YzRC1pLS15RFBVTDZacWxTR0VuMWnSAaIBQVVfeXFMUGU4Q01md21kdkhuLTJmWEtlNFhOWWYyb2h1ck5rX0N5elRlekNFbVVLYTNILUdON0w3bFFZR0tNVG5BWUFiUFVoSThkei1zd2hzNEJPWUlCY1FfdHc5ejdvZUMzNmRYcGJtRzFqUlNueVdqY0FPRE9la09KYzdsRE44TlJvWE0weDQtbm9nSllrc1pWc0Uydm5rWC1uUFJVTkVR?oc=5",
+  "names": [],
+  "one_line": "Two US Navy ships collided in the Caribbean with minor injuries reported.",
+  "recent": [
+   {
+    "published": "2026-12-02T09:17:35+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 80,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
+  "topic": "Two US Navy ships collide",
+  "us": true
+ },
+ "uscg-bahamas-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "USCG crew from Elizabeth City assisted in rescuing stranded mariners near Bahamas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQWVtZ3IzWVpaTjdXSWtmVFhVX1VxR0NoeWV3V2FjdXo2R2FybVNpVHZjSjk3VHBPYVlUREpzR0V6ZkxRSHNhNjBTeFp5THp1bkN4S2dnZHdfQkVXLVlBbzhyQllRclpmQ2FvWC1GZl9tSzVaa3RLcGxkZ0RpRWNkbG5CNA?oc=5",
+  "names": [],
+  "one_line": "A US Coast Guard crew from Elizabeth City assisted in rescuing stranded mariners near the Bahamas.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "USCG crew from Elizabeth City assisted in rescuing stranded mariners near Bahamas",
+  "topic": "USCG rescues stranded mariners near Bahamas",
+  "us": true
+ },
  "uscg-mariner-credentials": {
   "alerted": null,
   "big_sent": false,
@@ -4135,6 +6365,28 @@
   ],
   "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
   "topic": "US Coast Guard Puerto Rico drug patrols",
+  "us": true
+ },
+ "uscg-rescues-two-mariners": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Coast Guard Aircrew Rescues Two Stranded Mariners"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcFlmZmszZXRFN05XaFZoeVhPWVJablBiM3R2Y25sMk81amY0RXp5TUE1XzlYOHNZWUp3TzFzNFNSY25iZEtVZmR2VUtBWVp3YmpGQ1lyNFFwUEl3Z1RjUW5aVVVQOWV6Um1maFhwYTJrR3Nwdmk2N0J2c01YQ3pvWWdFMk1PbnhLSHlObkhLcm1ucGl0?oc=5",
+  "names": [],
+  "one_line": "A Coast Guard aircrew successfully rescued two stranded mariners.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Coast Guard Aircrew Rescues Two Stranded Mariners",
+  "topic": "Coast Guard rescues mariners",
   "us": true
  },
  "uscg-san-diego-interdiction": {
@@ -4250,6 +6502,94 @@
   "topic": "USS Enterprise arrives for scrapping",
   "us": true
  },
+ "uss-john-f-kennedy-power": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWs4cC1WV3d5VzNlNWZPekFtN3poR3dpSUJMVEYybGM3UU8waHFYYUw2SmlNMlRld2JHNl82SmdVWHJGeFFlNENwM21zQkM4YkZCYS1CZzRuMkNrblc1UWc1UWVUeTQwQ3pOdVhfWjh5WkduMzdEYnpZSk1jcGFJb0V1cUVJWG9HclJ0eFdR?oc=5",
+  "names": [
+   "USS John F. Kennedy"
+  ],
+  "one_line": "The US carrier USS John F. Kennedy became the first to power a naval base using its nuclear reactors.",
+  "recent": [
+   {
+    "published": "2026-12-02T12:27:10+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors",
+  "topic": "Carrier powers naval base",
+  "us": true
+ },
+ "vermont-measles-outbreak": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Vermont reports largest measles outbreak in New England as case numbers rise nationwide"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOenhjWFN1LTlNX1JYb1NEdHdudFphM3haWjdFM2FUUmdaZVZ2em9zZjhBSFhObmpNamhVamF3MXJRQmVoSVlDTXNQVGJWLW1tVjVxOVU2WnB5RjY5YzNzNTFOdDF5eG5zTjAydGNVYS01QVEyZVdHR3pmQUhGOGtTR0lWN1V4WGdvRWJwaGNWb2M0bml5ZWFxVVFJclktRUpBWWRGVXdNVE5KbDYzVUhNMmtzUmtYMTh4Ulo4YlhxbkhwSkd6SDJjc2xzWGpVUTRIV0o1ZmlVcnE?oc=5",
+  "names": [],
+  "one_line": "Vermont reported the largest measles outbreak in New England as case numbers rise nationwide.",
+  "recent": [
+   {
+    "published": "2026-12-02T03:49:53+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Vermont reports largest measles outbreak in New England as case numbers rise nationwide",
+  "topic": "Vermont measles outbreak",
+  "us": true
+ },
+ "villa-vie-odyssey": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Ultra-Luxury Cruise Gets Canceled Just Days Before Departure",
+   "Many crew members still stuck on the Villa Vie Odyssey"
+  ],
+  "hot": "villa-vie-odyssey",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://insurancemarinenews.com/insurance-marine-news/many-crew-members-still-stuck-on-the-villa-vie-odyssey/",
+  "names": [],
+  "one_line": "Many crew members remain stuck aboard the residential cruise ship Villa Vie Odyssey.",
+  "recent": [
+   {
+    "published": "2026-12-02T07:27:09+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "AOL.com",
+   "Insurance Marine News"
+  ],
+  "title": "Many crew members still stuck on the Villa Vie Odyssey",
+  "topic": "Ultra-luxury cruise cancelled",
+  "us": true
+ },
  "wartsila-wagenborg-engines": {
   "alerted": null,
   "big_sent": false,
@@ -4340,6 +6680,34 @@
   "topic": "Wilderness Explorer returns to UnCruise",
   "us": true
  },
+ "wilmington-tanker-rollover": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "Andover Street in Wilmington reopened Wednesday morning after a tanker truck rollover caused a diesel fuel spill."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2ZHNWozMDBxaThpc1pnNUNpMEt4VHlUSGg2MkdFZy1DcXJFNXB6ZE9Pa3BMNDRJLV95VzBUeUdpejAtUE9qQU9kMFRUOVdtOXo5OVdsMGl2UThNa2FKRFdZWmoxeGVWbkI5TlhsVHI2ZnR4UkNMeF92anU1ZXBqUHZ2Y2syZzZjc0VKSzJJdUFiNlY5MjI0NG5HcjNvY2tYTm5FZ0k1UC1HaUdPRmhXQlJwOUpJNHVFSTZ2dGZ5VTIzREM2UW9wMW5EUmtBeHNCclpxbVNRTVpuQQ?oc=5",
+  "names": [],
+  "one_line": "Andover Street in Wilmington reopened after a tanker truck rollover caused a diesel fuel spill.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:26:35+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "Andover Street in Wilmington reopened Wednesday morning after a tanker truck rollover caused a diesel fuel spill.",
+  "topic": "Wilmington tanker truck rollover",
+  "us": true
+ },
  "wwi-spad-plane": {
   "alerted": null,
   "big_sent": false,
@@ -4360,6 +6728,32 @@
   "title": "108 Years Later, a WWI SPAD S.VII Returns to the Skies Over France",
   "topic": "WWI SPAD S.VII flight",
   "us": false
+ },
+ "wwii-pow-ship-identification": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T13:45:16+00:00",
+  "headlines": [
+   "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces",
+   "US Identifies WWII POW Killed in Japanese Ship Sinking",
+   "US Identifies WWII Airman Killed Aboard Japanese Prison Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd1FtOURpSnRCR3BIaVpheHhsMzhCSk0wSWRoM1EzTFg0LWhyYkVoQkJHc3k4cE9Dd3FjMDFKS3VVeXRKQU9kRElPZHBqdHU4bVJhT0lRTk56QTBYLUhRY2lCa0pJbUFGeDhNeEFocVRncFRBQUhOeWMwQlFFWmNWNHBQNURGaGZpX2t1cFN6bFE1b2pIeERaX0Rpb1UwVFk?oc=5",
+  "names": [],
+  "one_line": "The US identified the remains of a World War II POW who died on a Japanese ship sunk by American forces.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "CBS News",
+   "Demokratis.co.id",
+   "bsinews.id"
+  ],
+  "title": "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces",
+  "topic": "WWII POW ship identification",
+  "us": true
  },
  "yang-ming-ultra-large-vessels": {
   "alerted": null,

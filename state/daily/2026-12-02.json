@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -7,6 +7,13 @@
    "time": "2026-12-02T12:42:03+00:00",
    "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say - ABC News - Breaking News, Latest News and Videos",
    "topic": "Indonesian ferry capsizes"
+  },
+  {
+   "link": "https://www.cruisemapper.com/news/17000-hong-kong-high-speed-ferry-collides-with-floating-dry-dock",
+   "story": "hong-kong-ferry-drydock-collision",
+   "time": "2026-12-02T13:45:16+00:00",
+   "title": "Hong Kong high-speed ferry collides with floating drydock, 22 injured",
+   "topic": "Hong Kong ferry drydock collision"
   }
  ],
  "blocked": [
@@ -14,6 +21,171 @@
    "conf": 100,
    "reason": "Certification and approval of an amphibious vehicle for military defense forces use in Ukraine conflict",
    "title": "Ukraine’s First Amphibious NKR 'Triton' Certified and Approved for Defense Forces Use"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sanctioned Russian cargo ship linked to arms shipments presumed sunk off the coast of Egypt after drone attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Strait of Hormuz Attacks Hit Several Vessels, Including Tanker Leader"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2.\n\nTehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated those restrictions, as it seeks to assert control over the strategic waterway and exert pressure on Washington.\n\n The port city of Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of Hormuz, which carried nearly one-fifth of global crude oil supplies before the start of the Iran war. | via Reuters\n\nCourtesy: Reuters\n\nVisit www.gmanetwork.com/news for updates."
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "10 Indian Seafarers Safe After Drone Attack On Liberia-Flagged Tanker MT Leader In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "EU Boards Suspected Russian Shadow Fleet Tanker In Arabian Sea For The First Time"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Attacks The Boats That Rescue Tankers In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Experts Question Iran Claims of Mine Attacks in Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran claims further tanker incidents in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Oil Tankers Hit Sea Mines in Hormuz, Iran Says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Western Allies Consider More Ship Boardings to Disrupt Russian Shadow Fleet"
+  },
+  {
+   "conf": 90,
+   "reason": "attack on sanctioned ship linked to conflict zone",
+   "title": "Sanctioned Russian cargo ship said to have sunk off Egypt’s coast after coming under attack"
+  },
+  {
+   "conf": 85,
+   "reason": "attack on ship near conflict zone",
+   "title": "Russian Cargo Ship Feared Sunk Near Egypt After Crew Rescued"
+  },
+  {
+   "conf": 85,
+   "reason": "attack on ship linked to conflict zone",
+   "title": "Russian cargo ship possibly sank off Egypt’s coast, three sources say"
+  },
+  {
+   "conf": 85,
+   "reason": "attack on ship linked to conflict zone",
+   "title": "Russian Cargo Ship Baltic Leader Likely Sunk Off Egypt"
+  },
+  {
+   "conf": 90,
+   "reason": "attack on ship linked to conflict zone",
+   "title": "Russian Cargo Ship Baltic Leader Sinks After Attack Off Egypt"
+  },
+  {
+   "conf": 90,
+   "reason": "military cargo ship attack in conflict zone",
+   "title": "Russian Military Cargo Ship Baltic Leader Goes Missing After Suspected Attack in the Mediterranean"
+  },
+  {
+   "conf": 65,
+   "reason": "US travel warning regarding terrorism risks in Egypt, connected to regional Middle East conflict tensions.",
+   "title": "Egypt Travel Warning: US Issues New Safety Alert Over Terrorism Risks in Popular Tourist Destination"
+  },
+  {
+   "conf": 90,
+   "reason": "Boarding and inspection of a Russian-linked cargo ship under sanctions / shadow fleet scrutiny related to the Ukraine conflict.",
+   "title": "Sweden Boards Russian-Linked Cargo Ship Germanica HAV For The Second Time In A Month"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a sanctioned Russian ship in the Mediterranean",
+   "title": "Russian Cargo Ship Baltic Leader Sinks After Mediterranean Attack"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a sanctioned Russian cargo ship",
+   "title": "Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack"
+  },
+  {
+   "conf": 90,
+   "reason": "European Union energy spending on Russian liquefied natural gas amid sanctions and war-linked trade policies",
+   "title": "EU’s €10.3bn Russian LNG spend tops last year as cargo ban looms"
+  },
+  {
+   "conf": 85,
+   "reason": "Sanctions and trade restrictions targeting Russian diesel shipping routes",
+   "title": "What Russian diesel? No deliveries expected after last US-bound MR tanker changes course"
+  },
+  {
+   "conf": 90,
+   "reason": "European Union energy imports from Russia tied to ongoing sanctions and war economics",
+   "title": "EU Payments for Russian LNG Near €50 Billion as Import Ban Approaches"
+  },
+  {
+   "conf": 70,
+   "reason": "Management change for marine war risk insurance association",
+   "title": "Tindall Riley to take over UK War Risk Association’s management"
+  },
+  {
+   "conf": 80,
+   "reason": "Marine war risk insurance policy agent update",
+   "title": "Marine War Breach Agent from Markel Insurance"
+  },
+  {
+   "conf": 85,
+   "reason": "Combined maritime security force exploration in the Red Sea due to regional armed conflicts",
+   "title": "Red Sea and Indian Ocean countries exploring ideas for combined maritime security force"
+  },
+  {
+   "conf": 75,
+   "reason": "Involves a Russian diesel tanker linked to shadow fleet and sanctions monitoring near US waters",
+   "title": "Russian Diesel Tanker Drifts Away From US East Coast"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes on boats suspected of drug smuggling.",
+   "title": "NY Times: The U.S. Sank Their Boat. Here’s Their Story"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: A Civil War Ironclad Sat in River Mud for 102 Years — What Was Still Inside?"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: Why Does the Navy Keep Ships It Never Uses?"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: Why Would Japan Do This to Admiral Togo's Flagship?"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: How Is USS Olympia Still Afloat?"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: Which Liberty Ships Can Still Put to Sea?"
   }
  ],
  "items": [
@@ -72,8 +244,958 @@
    "story": "triton-central-basketball",
    "title": "Indian Creek Boys JV Basketball @ Triton Central",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mein-schiff-3-bremerhaven-collision",
+   "title": "Mein Schiff 3 cruise ship collides with 2 container ships in Bremerhaven, Germany",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "us-navy-ships-collision-caribbean",
+   "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian corn sinks off Iran’s Caspian port of Anzali",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "anzali-port-ship-sinks",
+   "title": "Ten seafarers missing after cargo ship sinks in Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "What happened to the cargo ship that sank off Iran's Anzali port? Three crew rescued, search goes on",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iranian bulk carrier sinks in north, 15 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "dardanelles-tanker-grounding",
+   "title": "Russian Tanker Hits Çanakkale Bridge Pier And Runs Aground In Turkey's Dardanelles Strait",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port, 12 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian corn sinks off Iran’s Caspian port of Anzali, 15 crew missing, Fars reports",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "anzali-port-ship-sinks",
+   "title": "Once missing sailors after a cargo ship sank in a port in northern Iran",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "anzali-port-ship-sinks",
+   "title": "Third sailor rescued from sunken Caspian cargo ship carrying Russian corn – UPDATED",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "Four children among 10 killed in tanker-autorickshaw crash in Jharkhand’s Gumla",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian corn sinks off Iran’s coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "road-tanker-accident-india",
+   "title": "Currency notes fly across K'taka NH after accident; hawala link suspected",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Russian cargo ship carrying corn to Iran sinks in Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "Ship carrying 2,800 tons of Russian corn sank off Iranian port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "anzali-port-ship-sinks",
+   "title": "An Iranian cargo ship carrying Russian grain sank in the Caspian Sea: 15 people missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "At Least 10 Die After Cement Tanker Hits Auto in Jharkhand's Gumla",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oocl-chancay-san-antonio",
+   "title": "OOCL Chancay Makes First Port Call at DP World San Antonio, Chile",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "indonesia-ferry-capsizes",
+   "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lummi-island-ferry-boat-fire",
+   "title": "Watch Lummi Island Ferry crew help put out boat fire (Video)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lummi-island-ferry-boat-fire",
+   "title": "Ferry crew helps fight boat fire, rescue crew",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "grays-ferry-energy-plant",
+   "title": "Grays Ferry energy plant noise quiets after steam vent malfunction",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "kyrenia-ferry-victims-exhumation",
+   "title": "Bodies of two Kyrenia ferry victims dug up amid mix-up fears",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "wilmington-tanker-rollover",
+   "title": "Andover Street in Wilmington reopened Wednesday morning after a tanker truck rollover caused a diesel fuel spill.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "inwood-gasoline-tanker-rollover",
+   "title": "Cleanup Continues Following Gasoline Tanker Rollover In Inwood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "inwood-gasoline-tanker-rollover",
+   "title": "DEC works to contain 6,900-gallon gasoline spill from overturned tanker in Inwood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "inwood-gasoline-tanker-rollover",
+   "title": "Watch: Fuel tanker overturns in Inwood",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "road-tanker-accident-india",
+   "title": "Cash spills on Mangaluru highway after truck hits scooter, mad rush to pick up money",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "road-tanker-accident-india",
+   "title": "Motorists scramble for cash after gas tanker crushes scooter carrying bag of money",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "cedar-rapids-road-crash",
+   "title": "‘A big issue’: Busiest Cedar Rapids street to see reconstruction project",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "north-cascades-highway-closure",
+   "title": "North Cascades Highway closes for winter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "chatsworth-helicopter-crash-lawsuit",
+   "title": "Parents of NBC/Telemundo reporter killed in Chatsworth helicopter crash file wrongful-death lawsuit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "villa-vie-odyssey",
+   "title": "Ultra-Luxury Cruise Gets Canceled Just Days Before Departure",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "dunfermline-football-match",
+   "title": "Dunfermline climb to second as Olamilekan Adams scores again",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "california-floods",
+   "title": "Eye Opener: Floods rip through California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tui-passenger-jailed-diversion",
+   "title": "TUI Passenger Jailed for 10 Months After Forcing Orlando-Bound Dreamliner to Divert",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "death-valley-road-closure",
+   "title": "California shuts down route through Death Valley National Park",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "carnival-itinerary-change",
+   "title": "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "kansas-city-highway-closures",
+   "title": "Major Kansas City highway closures to overlap as Roy Blunt Luminary Park construction begins",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "uscg-bahamas-rescue",
+   "title": "USCG crew from Elizabeth City assisted in rescuing stranded mariners near Bahamas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-methanol-bunkering-standard",
+   "title": "China Issues Its First Mandatory National Safety Standard For Ship-To-Ship Methanol Bunkering",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-john-f-kennedy-power",
+   "title": "US Carrier USS John F. Kennedy Becomes First To Power A Naval Base With Its Nuclear Reactors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "underwater-robot-hull-repair",
+   "title": "265-Kg Underwater Robot Designed To Work For 17 Hours Could Inspect And Repair Ship Hulls Without Dry Docking",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "msc-poesia",
+   "title": "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "diesel-electric-retrofit-ctv",
+   "title": "World's First Diesel-To-Electric Retrofit Crew Transfer Vessel Ready For Offshore Wind Work In UK",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "vermont-measles-outbreak",
+   "title": "Vermont reports largest measles outbreak in New England as case numbers rise nationwide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-training-albemarle",
+   "title": "Coast Guard to train at former Albemarle Hospital site",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "norwegian-sun-voyage-cancelled",
+   "title": "NCL cancels the Norwegian Sun's final voyage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "carnival-stoli-partnership",
+   "title": "Carnival Corporation Extends Partnership With Stoli Group",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "dlrg-lifeboat-sinks-stade",
+   "title": "DLRG lifeboat sinks in Stade: cause unclear",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "former-hockey-player-mega-yacht",
+   "title": "Former Edmonton Oilers draft pick is now a billionaire who owns Bill Gates' mega-yacht",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mariner-rescued-miami",
+   "title": "Mariner stranded on sailboat for two days without food or water rescued near Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "historic-schooner-nova-scotia",
+   "title": "Historic U.S. schooner left sinking in a Nova Scotia harbour now ready to set sail",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "uscg-rescues-two-mariners",
+   "title": "Coast Guard Aircrew Rescues Two Stranded Mariners",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-swimmers-kauai",
+   "title": "Coast Guard Pulls Three Swimmers Off Buoy Near Kauaʻi's Nāwiliwili Harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "car-carrier-rescues-refugees-crete",
+   "title": "Car Carrier Rescues 56 Sudanese Refugees South of Crete",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Senegal fears 224 dead after migrant boat bound for Spain’s Canary Islands sinks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pretoria-flooded-house-water",
+   "title": "BREAKING | R80 Million Litres of Water to Be Pumped Out of Flooded Public Works House in Pretoria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "shakti-pumps-launch",
+   "title": "Shakti Pumps Launches Liquid Ring Vacuum Pump At Plastpack 2026, Showcases Motors & Drives For Plastics",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-sinks-anzali-port",
+   "title": "Ship carrying Russian corn sinks at Iran's Anzali port, up to 15 crew missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "singapore-strait-ship-hits-fishing-boat",
+   "title": "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "driver-assaulted-after-crash",
+   "title": "Driver assaulted by trio after crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "orma-60-pierre-1er",
+   "title": "World’s coolest yacht: ORMA 60 Pierre 1er",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "anzali-port-ship-sinks",
+   "title": "Ship carrying Russian corn sinks on Iran's Caspian lifeline, 11 missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wwii-pow-ship-identification",
+   "title": "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, 15 crew members missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wwii-pow-ship-identification",
+   "title": "US Identifies WWII POW Killed in Japanese Ship Sinking",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "toronto-first-ferry",
+   "title": "Toronto’s first ferry in more than six decades just docked in the harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wwii-pow-ship-identification",
+   "title": "US Identifies WWII Airman Killed Aboard Japanese Prison Ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "kochi-fishing-boat-collision",
+   "title": "Fishing boat partially damaged after collision with ship off Kochi; four injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "msc-baltic-iii-salvage",
+   "title": "MSC Baltic III salvage nears completion 20 months after grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-sea-ancient-shipwreck",
+   "title": "Divers Found a 250-Year-Old Shipwreck Off Norway Still Packed With Intact Chinese Porcelain and Crates No One Has Opened",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "colombian-navy-narco-sub",
+   "title": "Colombian Navy Intercepts Drug Smuggling Boat in the Pacific",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "At least 100 dead in boat capsizing off Nouadhibou Mauritania coast as officials warn number may rise",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "More than 3,000 migrants rescued off Mauritania in last ten days",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Boat Capsizing Off Mauritania Kills More Than 100 Migrants",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "At least 100 migrants die as Senegal boat sinks off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Migrant boat carrying 300 people capsizes off Mauritania, over 100 feared dead",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "A boat carrying migrants from Senegal to Europe capsized off Mauritania, killing at least 100 people",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "At least 100 migrants killed as boat capsizes off Mauritania: Vessel carrying hundreds was travelling from ...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Over 100 killed as migrant boat capsizes off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Over 100 Dead as Migrant Boat Carrying Around 300 Capsizes Off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Boat Capsizes Off Mauritania Killing More Than 100 Migrants",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "drifting-collision-risk",
+   "title": "Lessons learned: Drifting does not eliminate collision risk",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "rostock-bunkering-oil-spill",
+   "title": "Oil spill during bunkering operations prompts criminal investigation in Rostock",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "car-carrier-rescues-refugees-crete",
+   "title": "Car carrier rescues 56 people from distressed boat off Crete",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "rostock-bunkering-oil-spill",
+   "title": "Lessons learned: Bunkering at anchor requires continuous risk assessment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "imo-decarbonization-slow-walk",
+   "title": "Lessons learned: Speaking up only works when safety concerns are addressed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "alternative-fuel-ship-orders",
+   "title": "Fleetzero and AET Debut World's Longest-Range Plug-In Hybrid-Electric Offshore Support Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "702066d0812d",
+   "title": "World’s First Large Floating Data Centre In US Could Be Supplied In 12 Months By Samsung Heavy",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "baltic-leader-egypt-sinking",
+   "title": "Russian cargo ship possibly sank off Egypt’s coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "bulgarian-tanker-aground",
+   "title": "Tanker grounds off Bulgaria after anchor fails to hold",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mein-schiff-3-bremerhaven-collision",
+   "title": "Mein Schiff 3 returns to cruises after repairs and replacements",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "villa-vie-odyssey",
+   "title": "Many crew members still stuck on the Villa Vie Odyssey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "91e4584b4884",
+   "title": "Heavily delayed CalMac ferry meets speed requirements in sea trials",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-sinks-anzali-port",
+   "title": "Iran-bound ship carrying Russian corn capsizes off Caspian port, 15 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "e8e5d54d1a18",
+   "title": "Norwegian Navy investigates near miss between frigate and feed carrier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "geonex1-usv-launch",
+   "title": "VESSEL REVIEW | GEOnex1 – Belgian operator's USV for offshore survey and inspection",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "fleetzero-aet-hybrid-vessel",
+   "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "aesen-hybrid-crew-boat",
+   "title": "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deme-oranjewind-cable-laying",
+   "title": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "rem-offshore-csov-delivery",
+   "title": "Rem Offshore Takes Delivery of Third Vard-Built CSOV",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "allseas-malampaya-gas-project",
+   "title": "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-sinks-anzali-port",
+   "title": "Cargo Ship Capsizes and Sinks Near Iranian Caspian Sea Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "legend-of-the-seas-cabins",
+   "title": "Legend of the Seas Family Cabins and Kids Spaces: What to Know",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "queen-elizabeth-lifeboat-issue",
+   "title": "Cunard's ship Queen Elizabeth resumed Caribbean cruise after lifeboat incident in San Juan",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "maputo-cruise-season-start",
+   "title": "Maputo welcomes first cruise ship of the 2026-2027 Summer season",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hong-kong-ferry-drydock-collision",
+   "title": "Hong Kong high-speed ferry collides with floating drydock, 22 injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "storm-argos-aegean-ferry-disruption",
+   "title": "Storm Argos disrupts Aegean ferry services in Greece and Cyprus as winds reach 120 km/h",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-cruises-south-africa-season",
+   "title": "MSC Cruises launches 2026-2027 South African cruises with MSC Armonia in Durban",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "scenic-emerald-rhine-danube-resume",
+   "title": "Scenic and Emerald Cruises resume full Rhine and Danube voyages after heavy rainfall",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ponant-st-lawrence-itinerary-change",
+   "title": "Ponant changes winter 2027 St. Lawrence cruise itineraries, cancels Magdalen Islands (Canada)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "caribbean-princess-norovirus-outbreak",
+   "title": "CDC confirmed Norovirus as the cause of GI illness outbreak on Caribbean Princess",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "gale-force-winds-greece-ferries",
+   "title": "Gale-force winds disrupt ferry services across Greece",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "msc-world-asia-naming",
+   "title": "MSC World Asia named in Le Havre ahead of Mediterranean debut",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "holland-america-asia-ports",
+   "title": "HAL-Holland America adds 5 new ports to 2028-2029 Asia cruise schedule",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "celestyal-discovery-tarragona-cruises",
+   "title": "Celestyal Discovery ship begins Western Mediterranean winter cruises from Tarragona",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "mein-schiff-3-bremerhaven-collision",
+   "title": "TUI's Mein Schiff 3 returns to service after 5 weeks of repairs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-luggage-policy",
+   "title": "Cruise line corrects luggage policy after spooking travelers with potential bag ban: ‘Had to repack everything’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "london-abandoned-superyacht",
+   "title": "Phi captain says £38m superyacht detained in London is ‘ticking time bomb’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "invictus-maxi-rib-sector",
+   "title": "Invictus Yachts owner to enter the maxi RIB sector",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "naval-architect-coast-guard-dispute",
+   "title": "Dumbf***ery Part II: Naval Architect vs. Coast Guard",
+   "us": true
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [
+    "Naval News",
+    "tippinsights"
+   ],
+   "known_before_video": true,
+   "news_lead_hours": 253,
+   "story": "french-navy-narco-sub",
+   "video": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine "
+  },
+  {
+   "first_outlets": [
+    "NBC 5 Dallas-Fort Worth",
+    "Yahoo",
+    "Cruise Radio"
+   ],
+   "known_before_video": true,
+   "news_lead_hours": 508,
+   "story": "carnival-luggage-policy",
+   "video": "Carnival Cruise Line Bans Popular Type of Luggage"
+  },
+  {
+   "first_outlets": [],
+   "known_before_video": true,
+   "news_lead_hours": null,
+   "story": "mississippi-river-tanker-allision",
+   "video": "How a Steering Failure Caused a Mississippi River Disaster"
+  },
+  {
+   "first_outlets": [
+    "Naval News",
+    "tippinsights"
+   ],
+   "known_before_video": true,
+   "news_lead_hours": 300,
+   "story": "french-navy-narco-sub",
+   "video": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard"
   }
  ],
  "morning_sent": true,
- "yt_searches": 9
+ "yt_searches": 11
 }

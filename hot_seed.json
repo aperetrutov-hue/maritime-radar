@@ -1,4 +1,12 @@
 {
+ "aidaperla-le-havre-breaks-moorings": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "AIDAperla"
+  ],
+  "topic": "Cruise ship torn from berth"
+ },
  "american-heritage-new-orleans": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
@@ -8,6 +16,15 @@
   ],
   "topic": "American Heritage collision, New Orleans"
  },
+ "barents-yacht-corinth-fatal-collision": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Barents yacht",
+   "Corinth Canal yacht"
+  ],
+  "topic": "Charter yacht kills fisherman"
+ },
  "bayesian-superyacht": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
@@ -16,6 +33,25 @@
    "Mike Lynch"
   ],
   "topic": "Bayesian superyacht sinking (Mike Lynch)"
+ },
+ "californian-titanic-inaction": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "SS Californian",
+   "Captain Stanley Lord"
+  ],
+  "topic": "Ship that watched Titanic sink"
+ },
+ "cheeki-rafiki-keel-loss": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Cheeki Rafiki",
+   "Rose-Noelle",
+   "MV Joyita"
+  ],
+  "topic": "Racing yacht lost keel, crew died"
  },
  "costa-concordia": {
   "added": "2026-12-02T00:00:00+00:00",
@@ -35,6 +71,34 @@
   ],
   "topic": "Dali / Key Bridge"
  },
+ "gabe-newell-leviathan-superyacht": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Leviathan",
+   "Gabe Newell",
+   "Draak",
+   "Equanimity"
+  ],
+  "topic": "Gabe Newell's 111m superyacht"
+ },
+ "ghost-ship-baltimore-1735": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Susannah Buckler"
+  ],
+  "topic": "1735 ghost ship Baltimore"
+ },
+ "mein-schiff-3-bremerhaven-collision": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Mein Schiff 3",
+   "MSC Victorine"
+  ],
+  "topic": "Cruise ship hits container ships"
+ },
  "msc-poesia": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
@@ -42,6 +106,49 @@
    "MSC Poesia"
   ],
   "topic": "MSC Poesia"
+ },
+ "msc-seascape-homicide-galveston": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "MSC Seascape",
+   "Jason Leon Watford"
+  ],
+  "topic": "Suspected murder on cruise ship"
+ },
+ "olympic-hawke-collision-1911": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "RMS Olympic",
+   "HMS Hawke"
+  ],
+  "topic": "Olympic and HMS Hawke collision"
+ },
+ "pathfinder-stolen-sailboat-newport-shootout": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Brendan Norris"
+  ],
+  "topic": "Stolen sailboat ends in shootout"
+ },
+ "singapore-strait-ship-hits-fishing-boat": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "First Margaux",
+   "Luqing Yuanyu 108"
+  ],
+  "topic": "Ship runs into fishing boat"
+ },
+ "ss-bannockburn-disappearance-1902": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "SS Bannockburn"
+  ],
+  "topic": "Lake Superior freighter vanished"
  },
  "ss-united-states-reef": {
   "added": "2026-12-02T00:00:00+00:00",
@@ -51,14 +158,22 @@
   ],
   "topic": "SS United States reef"
  },
+ "storonsky-nixie-broker-lawsuit": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Nik Storonsky",
+   "Nixie"
+  ],
+  "topic": "Revolut founder sued over yacht"
+ },
  "titanic-titan": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
   "names": [
    "Titanic",
    "OceanGate",
-   "Titan submersible",
-   "Triton"
+   "Titan submersible"
   ],
   "topic": "Titanic / Titan sub"
  },
@@ -67,7 +182,8 @@
   "last_seen": "2026-12-02T00:00:00+00:00",
   "names": [
    "Villa Vie Odyssey",
-   "Villa Vie"
+   "Villa Vie",
+   "Mikael Petterson"
   ],
   "topic": "Villa Vie Odyssey"
  }

@@ -33,5 +33,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add state
           git diff --cached --quiet || git commit -q -m "state $(date -u +%FT%TZ)"
-          git pull -q --rebase -X theirs || true
-          git push -q || true
+          for i in 1 2 3; do
+            git pull -q --rebase -X theirs && git push -q && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::state push failed"; exit 1

@@ -1,4 +1,20 @@
 {
+ "702066d0812d": {
+  "added": "2026-12-02T13:47:33+00:00",
+  "last_seen": "2026-12-02T13:47:33+00:00",
+  "names": [
+   "Anthem of the Seas"
+  ],
+  "topic": "Anthem of the Seas severe Atlantic storm encounter"
+ },
+ "aidaperla-le-havre-breaks-moorings": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "AIDAperla"
+  ],
+  "topic": "Cruise ship torn from berth"
+ },
  "american-heritage-new-orleans": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T12:20:38+00:00",
@@ -7,6 +23,15 @@
    "Atlantic Asphalt"
   ],
   "topic": "American Heritage collision, New Orleans"
+ },
+ "barents-yacht-corinth-fatal-collision": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Barents yacht",
+   "Corinth Canal yacht"
+  ],
+  "topic": "Charter yacht kills fisherman"
  },
  "bayesian-superyacht": {
   "added": "2026-12-02T00:00:00+00:00",
@@ -17,11 +42,36 @@
   ],
   "topic": "Bayesian superyacht sinking (Mike Lynch)"
  },
+ "californian-titanic-inaction": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "SS Californian",
+   "Captain Stanley Lord"
+  ],
+  "topic": "Ship that watched Titanic sink"
+ },
  "capsized-diesel-tanker-cartagena": {
   "added": "2026-12-02T12:20:38+00:00",
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "names": [],
   "topic": "Capsized diesel tanker tow"
+ },
+ "carnival-luggage-policy": {
+  "added": "2026-12-02T13:22:15+00:00",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "names": [],
+  "topic": "Carnival Cruise Line luggage policy update"
+ },
+ "cheeki-rafiki-keel-loss": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Cheeki Rafiki",
+   "Rose-Noelle",
+   "MV Joyita"
+  ],
+  "topic": "Racing yacht lost keel, crew died"
  },
  "costa-concordia": {
   "added": "2026-12-02T00:00:00+00:00",
@@ -43,9 +93,34 @@
  },
  "dardanelles-tanker-grounding": {
   "added": "2026-12-02T12:20:38+00:00",
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "names": [],
   "topic": "Tanker grounds in Dardanelles strait"
+ },
+ "french-navy-narco-sub": {
+  "added": "2026-12-02T13:22:15+00:00",
+  "last_seen": "2026-12-02T13:23:40+00:00",
+  "names": [],
+  "topic": "French Navy intercepts narco submarine"
+ },
+ "gabe-newell-leviathan-superyacht": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Leviathan",
+   "Gabe Newell",
+   "Draak",
+   "Equanimity"
+  ],
+  "topic": "Gabe Newell's 111m superyacht"
+ },
+ "ghost-ship-baltimore-1735": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Susannah Buckler"
+  ],
+  "topic": "1735 ghost ship Baltimore"
  },
  "haegwangho-sinking": {
   "added": "2026-12-02T12:42:03+00:00",
@@ -53,19 +128,92 @@
   "names": [],
   "topic": "Indonesian ferry capsizes"
  },
+ "hong-kong-ferry-drydock-collision": {
+  "added": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "names": [],
+  "topic": "Hong Kong ferry drydock collision"
+ },
+ "indonesia-ferry-capsizes": {
+  "added": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "names": [],
+  "topic": "Indonesian ferry capsizes"
+ },
+ "mein-schiff-3-bremerhaven-collision": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "names": [
+   "Mein Schiff 3",
+   "MSC Victorine"
+  ],
+  "topic": "Cruise ship hits container ships"
+ },
+ "mississippi-river-tanker-allision": {
+  "added": "2026-12-02T13:22:15+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
+  "names": [
+   "Atlantic Asphalt",
+   "American Heritage"
+  ],
+  "topic": "Tanker allision with river cruise ship"
+ },
  "msc-poesia": {
   "added": "2026-12-02T00:00:00+00:00",
-  "last_seen": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "names": [
    "MSC Poesia"
   ],
   "topic": "MSC Poesia"
+ },
+ "msc-seascape-homicide-galveston": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "MSC Seascape",
+   "Jason Leon Watford"
+  ],
+  "topic": "Suspected murder on cruise ship"
  },
  "new-york-harbor-boat-capsizing": {
   "added": "2026-12-02T12:20:38+00:00",
   "last_seen": "2026-12-02T12:20:38+00:00",
   "names": [],
   "topic": "New York Harbor boat capsizing"
+ },
+ "olympic-hawke-collision-1911": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "RMS Olympic",
+   "HMS Hawke"
+  ],
+  "topic": "Olympic and HMS Hawke collision"
+ },
+ "pathfinder-stolen-sailboat-newport-shootout": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Brendan Norris"
+  ],
+  "topic": "Stolen sailboat ends in shootout"
+ },
+ "singapore-strait-ship-hits-fishing-boat": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "First Margaux",
+   "Luqing Yuanyu 108"
+  ],
+  "topic": "Ship runs into fishing boat"
+ },
+ "ss-bannockburn-disappearance-1902": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "SS Bannockburn"
+  ],
+  "topic": "Lake Superior freighter vanished"
  },
  "ss-united-states-reef": {
   "added": "2026-12-02T00:00:00+00:00",
@@ -75,29 +223,38 @@
   ],
   "topic": "SS United States reef"
  },
+ "storonsky-nixie-broker-lawsuit": {
+  "added": "2026-12-02T00:00:00+00:00",
+  "last_seen": "2026-12-02T00:00:00+00:00",
+  "names": [
+   "Nik Storonsky",
+   "Nixie"
+  ],
+  "topic": "Revolut founder sued over yacht"
+ },
  "titanic-titan": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
   "names": [
    "Titanic",
    "OceanGate",
-   "Titan submersible",
-   "Triton"
+   "Titan submersible"
   ],
   "topic": "Titanic / Titan sub"
  },
- "us-military-drug-boat-strike": {
-  "added": "2026-12-02T12:20:38+00:00",
-  "last_seen": "2026-12-02T12:20:38+00:00",
+ "us-navy-ships-collision-caribbean": {
+  "added": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T13:45:16+00:00",
   "names": [],
-  "topic": "US military strike on drug boat"
+  "topic": "Two US Navy ships collide"
  },
  "villa-vie-odyssey": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
   "names": [
    "Villa Vie Odyssey",
-   "Villa Vie"
+   "Villa Vie",
+   "Mikael Petterson"
   ],
   "topic": "Villa Vie Odyssey"
  }

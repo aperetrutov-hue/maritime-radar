@@ -18,7 +18,7 @@ import feedparser, requests, yaml
 
 ROOT = Path(__file__).resolve().parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
-STATE = ROOT / "state"
+STATE = Path(os.environ.get("RADAR_STATE") or ROOT / "state")  # RADAR_STATE: test in a copy, not the live folder
 TZ = ZoneInfo(CFG["timezone"])
 NOW = datetime.now(timezone.utc)
 UA = {"User-Agent": "Mozilla/5.0 (MaritimeRadar; +github actions)"}
@@ -63,10 +63,7 @@ NOISE = re.compile(r"\b(stocks?|shares (rose|fell|rise|fall|jump)|earnings|quart
 CONFLICT = re.compile(r"\b(houthis?|hezbollah|hamas|gaza|idf|irgc|crimea(n)? bridge|kerch bridge|sevastopol|"
                       r"shadow fleet|missiles?|torpedo(ed)?|naval drones?|sea drones?|drone (attack|strike)s?|"
                       r"airstrikes?|military strikes?|strikes?\b[^.]{0,30}\bdrug boats?|drug boats?\b[^.]{0,30}\bstrikes?|boat strikes? (in|off) (the )?(caribbean|pacific)|war zone|warship attack|"
-                      r"kyiv|zelensky|putin)\b", re.I)
-US_WORDS = re.compile(r"\b(coast guard|uscg|ntsb|carnival|royal caribbean|norwegian cruise|florida|texas|louisiana|"
-                      r"new orleans|mississippi|alaska|hawaii|california|new york|baltimore|miami|galveston|"
-                      r"seattle|u\.s\.|us\b|american|ohio river|great lakes|chesapeake|puget|gulf of america)", re.I)
+                      r"kyiv|zelensky|putin|hormuz|bab[- ]el[- ]mandeb)\b", re.I)
 ACCIDENT = re.compile(r"\b(collision|collides|capsiz\w*|sank|sinks|sinking|aground|grounded|fire|explosion|"
                       r"man overboard|missing|rescued|stranded|allision|bridge strike|lost power|adrift)\b", re.I)
 
@@ -74,24 +71,52 @@ ACCIDENT = re.compile(r"\b(collision|collides|capsiz\w*|sank|sinks|sinking|agrou
 def gn_url(q, window):
     return CFG["google_news"].format(q=urllib.parse.quote_plus(q), w=window)
 
+def str_names(xs, n=8):
+    """Only real, non-empty strings (the AI sometimes returns null or numbers inside lists)."""
+    return [x.strip() for x in xs if isinstance(x, str) and x.strip()][:n] if isinstance(xs, list) else []
+
 def hot_queries():
     hot = load("hot_stories.json", {})
     names = []
     for _, h in sorted(hot.items(), key=lambda x: x[1].get("last_seen", ""), reverse=True):
-        names += [n for n in h.get("names", []) if n not in names]
-    names = names[:30]
-    ctx = "(ship OR yacht OR boat OR vessel OR ferry OR cruise OR wreck OR captain OR crew OR sank OR sea)"
-    return ["(" + " OR ".join(f'"{n}"' for n in names[i:i + 5]) + ") " + ctx for i in range(0, len(names), 5)]
+        names += [n for n in str_names(h.get("names")) if n not in names]
+    names = names[:60]
+    ctx = "(ship OR yacht OR boat OR vessel OR cruise)"  # keep it short: long queries make Google ignore when:1d
+    return ["(" + " OR ".join(f'"{n}"' for n in names[i:i + 6]) + ") " + ctx for i in range(0, len(names), 6)]
 
-def fetch(window="1d", extra=()):
-    srcs = [(None, gn_url(q, window)) for q in list(CFG["queries"]) + hot_queries() + list(extra)]
+def learned_queries():
+    """Searches the system taught itself (ytwatch.py): story types it once missed + outlets that are often first."""
+    qs = [q for q in load("learned_queries.json", {}) if isinstance(q, str) and len(q) < 200]
+    feeds = " ".join(CFG["feeds"].values())
+    src = sorted(load("learned_sources.json", {}).items(), key=lambda x: -x[1].get("points", 0))
+    doms = [d for d, v in src if v.get("points", 0) >= 5 and len(v.get("stories", [])) >= 2 and d not in feeds][:12]
+    words = "(ship OR boat OR yacht OR cruise OR vessel)"
+    qs += ["(" + " OR ".join(f"site:{d}" for d in doms[i:i + 3]) + ") " + words for i in range(0, len(doms), 3)]
+    return qs
+
+def fetch(window="1d", extra=(), slow=True):
+    """slow=True also runs the hourly searches (hot-story names, learned searches); False = base searches only."""
+    qs = list(CFG["queries"]) + (hot_queries() + learned_queries() if slow else []) + list(extra)
+    srcs = [(None, gn_url(q, window)) for q in qs]
     srcs += [(name, url) for name, url in CFG["feeds"].items()]
-    items, seen_ids = [], set()
+    by_id, g_ok, g_fail, g_blocked = {}, 0, 0, False
     for name, url in srcs:
+        if name is None and g_blocked: g_fail += 1; continue
         try:
-            f = feedparser.parse(requests.get(url, headers=UA, timeout=25).content)
+            r = requests.get(url, headers=UA, timeout=25)
+            if r.status_code != 200:
+                print("feed fail", r.status_code, url[:100])
+                if name is None:
+                    g_fail += 1
+                    if r.status_code in (429, 503): g_blocked = True  # Google says slow down: stop asking this run
+                continue
+            f = feedparser.parse(r.content)
         except Exception as ex:
-            print("feed fail", url, ex); continue
+            print("feed fail", url[:100], ex)
+            if name is None: g_fail += 1
+            continue
+        if name is None:
+            g_ok += 1; time.sleep(0.4)
         for en in f.entries:
             title = (en.get("title") or "").strip()
             src = name
@@ -102,14 +127,22 @@ def fetch(window="1d", extra=()):
                     title = title.rsplit(" - ", 1)[0]
                 if " - " in title and len(title.rsplit(" - ", 1)[1]) < 30: title = title.rsplit(" - ", 1)[0]
             t = en.get("published_parsed") or en.get("updated_parsed")
-            pub = datetime(*t[:6], tzinfo=timezone.utc) if t else NOW
+            try: pub = min(datetime(*t[:6], tzinfo=timezone.utc), NOW) if t else NOW
+            except (TypeError, ValueError): pub = NOW
             i = hid(title)
-            if not title or i in seen_ids: continue
-            seen_ids.add(i)
+            if not title or not en.get("link"): continue
+            first = by_id.get(i)
+            if first:  # same headline from another outlet: keep it as a second source
+                if src != first["source"] and all(a["source"] != src for a in first["also"]):
+                    first["also"].append({"source": src, "published": iso(pub), "direct": name is not None})
+                continue
             summ = re.sub(r"<[^>]+>|\s+", " ", en.get("summary") or "").strip()[:220] if name else ""
-            items.append({"id": i, "title": title, "link": en.get("link"), "source": src,
-                          "published": iso(pub), "summary": summ})
-    return items
+            by_id[i] = {"id": i, "title": title, "link": en.get("link"), "source": src, "published": iso(pub),
+                        "summary": summ, "direct": name is not None, "also": []}
+    health = load("fetch_health.json", {})
+    health["google_fail_runs"] = health.get("google_fail_runs", 0) + 1 if (g_fail and not g_ok) else 0
+    save("fetch_health.json", health)
+    return list(by_id.values())
 
 def prefilter(items, max_age_h):
     out = []
@@ -121,6 +154,7 @@ def prefilter(items, max_age_h):
 
 # ---------- Gemini ----------
 class AIError(Exception): pass
+DEAD = set()  # keys that were refused in this run: the run ends red so GitHub emails the owner
 
 def gemini(prompt, day):
     if day["ai_calls"] >= CFG["gemini_max_calls_per_day"]: raise AIError("daily AI budget used")
@@ -138,7 +172,9 @@ def gemini(prompt, day):
                 if r.status_code == 429 or r.status_code >= 500:
                     last = f"{model} HTTP {r.status_code}"; time.sleep(8 * (attempt + 1)); continue
                 if r.status_code != 200:
-                    last = f"{model} HTTP {r.status_code}: {r.text[:200]}"; break
+                    last = f"{model} HTTP {r.status_code}: {r.text[:200]}"
+                    if r.status_code in (401, 403): DEAD.add("GEMINI_API_KEY")
+                    break
                 txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
                 txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
                 return json.loads(txt)
@@ -167,9 +203,21 @@ For every item return one JSON object:
   one key. Reuse a key from KNOWN STORIES only when it is truly the same event (same ship, place and date);
   a different accident gets a new key even if it looks similar.
 - "topic": 2-5 plain words naming the story for a human, e.g. "Dali bridge strike"
-- "names": ship names and people central to the story (max 4)
-- "score": 0-100 value for the channel: US connection, drama, famous name (Titanic, Concordia, Carnival,
-  SS United States...), visual footage likely, novelty, follow-up to a hot story. Routine industry news < 30.
+- "names": the specific ship names and people central to the story (max 4, exact spelling). Never agencies,
+  companies, cruise lines, ports, cities or seas.
+- "score": 0-100 = how well a video on this would do on the channel. Learned from 158 viral maritime videos:
+  * Footage first: real video of the moment (onboard, CCTV, drone, phone) raises the score sharply. No video and no
+    strong official document = medium at best.
+  * A big familiar vessel with passengers (cruise ship, riverboat, ferry, famous liner) beats a small or niche one;
+    ship-vs-ship or ship-vs-dock contact is enough even with zero deaths. Yacht-only stories score lower unless
+    there is a death, a crime or a household-name owner.
+  * US link multiplies: US port, river or coast, US passengers, or NTSB / Coast Guard / FBI involved.
+  * Serial potential: an open question with dated next steps (investigation, arrest, court, bankruptcy, salvage)
+    means several videos. A new report, briefing or arrest on an older big story scores high again.
+  * Human stakes in one sentence: a named person, a number and a clear "how did that happen".
+  * Famous-name hook: a ship or owner viewers already know (SS United States, Titanic-linked, Icon of the Seas).
+  * Score low (under 35): cruise prices, deals, loyalty and policy news, shipyard finance, broker lawsuits, yacht
+    tours, orders and deliveries, routine medevacs, minor outbreaks with no name or video, anything not maritime.
 - "one_line": one plain sentence: what happened
 
 KNOWN STORIES (key: topic):
@@ -180,73 +228,119 @@ ITEMS:
 
 Return only a JSON array."""
 
-def classify(items, day):
+def known_stories(limit=150):
+    """Story keys the AI should reuse: the newest stories plus the whole hot memory, with names."""
     stories, hot = load("stories.json", {}), load("hot_stories.json", {})
-    known = {**{k_: v.get("topic", "") for k_, v in hot.items()}, **{k_: v["topic"] for k_, v in stories.items()}}
-    known_txt = "\n".join(f"{k_}: {v}" for k_, v in list(known.items())[-150:]) or "(none)"
+    def label(v):
+        ns = str_names(v.get("names"), 3)
+        return str(v.get("topic") or "") + (f" ({', '.join(ns)})" if ns else "")
+    recent = sorted(stories.items(), key=lambda x: str(x[1].get("last_seen") or ""), reverse=True)[:limit]
+    known = {k_: label(v) for k_, v in recent}
+    for k_, h in hot.items(): known.setdefault(k_, label(h))
+    return known
+
+def clean(r):
+    """Force the AI's answer into the types the code expects."""
+    try: r["score"] = max(0, min(100, int(float(r.get("score") or 0))))
+    except (TypeError, ValueError): r["score"] = 0
+    r["names"] = str_names(r.get("names"), 4)
+    key = r.get("story_key")
+    r["story_key"] = re.sub(r"[^a-z0-9]+", "-", str(key).lower()).strip("-")[:80] if isinstance(key, (str, int)) and key else ""
+    for f in ("topic", "one_line", "war_reason"): r[f] = str(r.get(f) or "")[:240] if not isinstance(r.get(f), (list, dict)) else ""
+    return r
+
+def classify(items, day):
+    known = known_stories()
     out = {}
     for i in range(0, len(items), 30):
         batch = items[i:i + 30]
         lines = "\n".join(json.dumps({"id": it["id"], "title": it["title"], "source": it["source"],
                                       "summary": it["summary"]}, ensure_ascii=False) for it in batch)
+        known_txt = "\n".join(f"{k_}: {v}" for k_, v in known.items()) or "(none)"
         res = gemini(CLASSIFY.format(today=local_today(), known=known_txt, items=lines), day)
         for r in res if isinstance(res, list) else []:
-            if isinstance(r, dict) and r.get("id"): out[r["id"]] = r
+            if isinstance(r, dict) and isinstance(r.get("id"), str):
+                out[r["id"]] = clean(r)
+                if r["story_key"]: known.setdefault(r["story_key"], r["topic"])  # later batches reuse new keys
         if i + 30 < len(items): time.sleep(4)
     return out
 
 def hot_match(it, c):
+    """Is this item about a remembered hot story? By the AI's story key, or by a full multi-word name in the title
+    (single words like "Dali" or "Barents" match too much, so those rely on the AI)."""
     hot = load("hot_stories.json", {})
     if c.get("story_key") in hot: return c["story_key"]
     t = it["title"].lower()
     for key, h in hot.items():
-        if any(n.lower() in t for n in h.get("names", []) if len(n) > 3): return key
+        if any(re.search(r"\b" + re.escape(n.lower()) + r"\b", t) for n in str_names(h.get("names")) if " " in n and len(n) > 7):
+            return key
     return None
 
 # ---------- Telegram ----------
 def tg(text, preview=False):
+    """Send one message. True = delivered (or dry run). Never raises."""
     tok, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not tok or not chat:
-        print("[no telegram env] would send:\n" + text); return
-    r = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", timeout=30,
-                      data={"chat_id": chat, "text": text, "parse_mode": "HTML",
-                            "disable_web_page_preview": "false" if preview else "true"})
-    if r.status_code != 200: print("telegram error", r.status_code, r.text[:200])
+        print("[no telegram env] would send:\n" + text); return True
+    data = {"chat_id": chat, "text": text[:4090], "parse_mode": "HTML",
+            "disable_web_page_preview": "false" if preview else "true"}
+    for attempt in range(3):
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", timeout=30, data=data)
+        except (requests.ConnectionError, requests.ConnectTimeout) as ex:
+            print("telegram not reached", type(ex).__name__); time.sleep(3); continue
+        except requests.RequestException as ex:  # e.g. read timeout: it may have been delivered, do not send twice
+            print("telegram unsure", type(ex).__name__); return True
+        if r.status_code == 200: return True
+        print("telegram error", r.status_code, r.text[:200])
+        if r.status_code in (401, 403, 404): DEAD.add("TELEGRAM_TOKEN"); return False
+        if r.status_code == 400 and "parse_mode" in data:  # bad HTML: send as plain text
+            data.pop("parse_mode"); data["text"] = re.sub(r"<[^>]+>", "", text)[:4090]; continue
+        if r.status_code == 429 or r.status_code >= 500:
+            try: wait = int(r.json().get("parameters", {}).get("retry_after", 3))
+            except (ValueError, TypeError): wait = 3
+            time.sleep(min(wait, 20)); continue
+        return False
+    return False
 
-def alert_text(it, c, kind, unchecked=False):
+def alert_text(it, c, kind):
     head = {"update": "🔥 UPDATE", "us": "🇺🇸🚨 US BREAKING", "world": "🌍🚨 WORLD BREAKING"}[kind]
     topic = c.get("topic") or "Breaking"
     lines = [f"{LABEL} · {e(topic)}", head, f'<b><a href="{e(it["link"])}">{e(it["title"])}</a></b>']
     if c.get("one_line"): lines.append(e(c["one_line"]))
     lines.append(f"{e(it['source'])} · {ago(parse(it['published']))}")
-    if unchecked: lines.append("⚠️ unchecked (AI was down)")
     return "\n".join(lines)
 
 # ---------- state updates ----------
 def remember(it, c, hot_key):
     stories = load("stories.json", {})
     key = c["story_key"]
-    s = stories.setdefault(key, {"topic": c.get("topic", key), "title": it["title"], "link": it["link"],
+    s = stories.setdefault(key, {"topic": c.get("topic") or key, "title": it["title"], "link": it["link"],
                                  "one_line": c.get("one_line", ""), "score": 0, "first_seen": iso(NOW),
                                  "sources": [], "names": [], "us": False, "breaking": False,
                                  "alerted": None, "big_sent": False, "headlines": []})
     if c["score"] > s["score"]:
-        s.update(score=c["score"], title=it["title"], link=it["link"], one_line=c.get("one_line", s["one_line"]))
+        s.update(score=c["score"], title=it["title"], link=it["link"], one_line=c.get("one_line") or s["one_line"])
     s["last_seen"] = iso(NOW)
-    s["us"] |= bool(c.get("us_related")); s["breaking"] |= bool(c.get("breaking"))
+    s["us"] = bool(s["us"]) or c.get("us_related") is True
+    s["breaking"] = bool(s["breaking"]) or c.get("breaking") is True
     s["hot"] = hot_key
-    if it["source"] not in s["sources"]: s["sources"].append(it["source"])
-    s.setdefault("recent", []).append({"source": it["source"], "published": it["published"],
-                                       "trade": it["source"] in CFG["feeds"]})
+    s.setdefault("recent", [])
+    for src in [it] + it.get("also", []):  # every outlet that carries this headline
+        if src["source"] not in s["sources"]: s["sources"].append(src["source"])
+        s["recent"].append({"source": src["source"], "published": src["published"], "trade": bool(src.get("direct"))})
     s["recent"] = [r for r in s["recent"] if NOW - parse(r["published"]) < timedelta(hours=12)][-20:]
-    s["names"] = list(dict.fromkeys(s["names"] + (c.get("names") or [])))[:6]
+    s["sources"] = s["sources"][-40:]
+    if c.get("breaking") is True and NOW - parse(it["published"]) < timedelta(hours=12):
+        s["brk_at"] = iso(NOW); s["brk_score"] = max(s.get("brk_score", 0), c["score"])  # a fresh breaking report
+    s["names"] = list(dict.fromkeys(str_names(s["names"]) + c["names"]))[:6]
     s["headlines"] = (s["headlines"] + [it["title"]])[-6:]
     stories[key] = s
     save("stories.json", stories)
     if c["score"] >= CFG["hot_min_score"]:
         hot = load("hot_stories.json", {})
-        h = hot.setdefault(hot_key or key, {"topic": c.get("topic", key), "names": [], "added": iso(NOW)})
-        h["names"] = list(dict.fromkeys(h["names"] + (c.get("names") or [])))[:8]
+        h = hot.setdefault(hot_key or key, {"topic": c.get("topic") or key, "names": [], "added": iso(NOW)})
+        h["names"] = list(dict.fromkeys(str_names(h.get("names")) + c["names"]))[:8]
         h["last_seen"] = iso(NOW)
         save("hot_stories.json", hot)
     return s
@@ -261,16 +355,24 @@ def prune():
                               if NOW - parse(h.get("last_seen", h["added"])) < timedelta(days=365)})
 
 # ---------- modes ----------
+def notice(text):
+    tg(f"{LABEL} · ⚠️ Radar problem\n{text}")
+
 def run_alerts():
     day = daily()
     seen = load("seen.json", {})
     pending = load("pending.json", [])  # items the AI could not check yet
-    fresh = [it for it in prefilter(fetch(), CFG["max_age_hours"]) if it["id"] not in seen]
+    last_slow = load("last_slow.json", {}).get("at")
+    slow = not last_slow or NOW - parse(last_slow) > timedelta(minutes=50)
+    if slow: save("last_slow.json", {"at": iso(NOW)})
+    fresh = [it for it in prefilter(fetch(slow=slow), CFG["max_age_hours"]) if it["id"] not in seen]
+    if load("fetch_health.json", {}).get("google_fail_runs") == 6:  # exactly 6: one notice per outage
+        notice("Google News refused 6 runs in a row. The trade feeds still work. I keep trying.")
     todo = {it["id"]: it for it in pending + fresh}.values()
     todo = [it for it in todo if NOW - parse(it["published"]) < timedelta(hours=CFG["max_age_hours"])]
     print(f"new items: {len(fresh)}, to classify: {len(todo)}")
     if not todo:
-        save_daily(day); prune(); maybe_morning_fallback(); return
+        save("pending.json", []); save_daily(day); prune(); maybe_morning_fallback(); return
     for it in todo:
         if CONFLICT.search(it["title"] + " " + it["summary"]):
             day["blocked"].append({"title": it["title"], "reason": "conflict word (safety layer)", "conf": 100})
@@ -279,55 +381,64 @@ def run_alerts():
     last_ai = load("last_ai.json", {}).get("at")
     urgent = any(ACCIDENT.search(it["title"]) for it in todo)
     if not urgent and len(todo) < 30 and last_ai and NOW - parse(last_ai) < timedelta(minutes=30):
-        print("nothing urgent; AI waits"); save("pending.json", todo); save("seen.json", seen); save_daily(day); return
+        print("nothing urgent; AI waits")
+        save("pending.json", todo); save("seen.json", seen); save_daily(day); maybe_morning_fallback(); return
     save("last_ai.json", {"at": iso(NOW)})
     try:
         cls = classify(todo, day)
-        pending = [it for it in todo if it["id"] not in cls]  # AI skipped them: retry next run
     except AIError as ex:
+        # Nothing unchecked is ever sent: items wait until the AI is back (they expire after max_age_hours).
         print("AI failed:", ex)
-        fallback_sent = set(day.setdefault("fallback_sent", []))
-        for it in todo:  # strict fallback: clear US accidents only
-            txt = it["title"]
-            if it["id"] in fallback_sent or not (US_WORDS.search(txt) and ACCIDENT.search(txt)): continue
-            tg(alert_text(it, {"topic": "Unchecked alert"}, "us", unchecked=True), preview=True)
-            fallback_sent.add(it["id"])
-        day["fallback_sent"] = sorted(fallback_sent)
-        save("pending.json", todo[-200:]); save("seen.json", seen); save_daily(day)
+        fails = load("ai_fail.json", {"n": 0}); fails["n"] += 1; save("ai_fail.json", fails)
+        if fails["n"] == 6: notice("The AI check failed 6 runs in a row, so no alerts go out until it is back. I keep trying.")
+        save("pending.json", todo[-300:]); save("seen.json", seen); save_daily(day); maybe_morning_fallback(); return
+    save("ai_fail.json", {"n": 0})
+    pending = [it for it in todo if it["id"] not in cls][-300:]  # AI skipped them: retry next run
+    try:
+        for it in todo:
+            c = cls.get(it["id"])
+            if not c: continue
+            seen[it["id"]] = iso(NOW)
+            try: handle_item(it, c, day)
+            except Exception as ex: print("item failed:", it["title"][:80], repr(ex))  # one bad item never stops the run
+    finally:
+        save("pending.json", pending); save("seen.json", seen); save_daily(day)
+    prune()
+    maybe_morning_fallback()
+
+def handle_item(it, c, day):
+    if c.get("war_related") is not False:  # anything but a clear "false" is blocked
+        conf = c.get("war_conf")
+        day["blocked"].append({"title": it["title"], "reason": c["war_reason"],
+                               "conf": conf if isinstance(conf, (int, float)) else 50})
         return
-    for it in todo:
-        c = cls.get(it["id"])
-        if not c: continue
-        seen[it["id"]] = iso(NOW)
-        c["score"] = int(c.get("score") or 0)
-        if c.get("war_related"):
-            day["blocked"].append({"title": it["title"], "reason": c.get("war_reason", ""),
-                                   "conf": c.get("war_conf", 50)}); continue
-        hot_key = hot_match(it, c)
-        if hot_key: c["score"] = min(100, c["score"] + 10)
-        c["story_key"] = c.get("story_key") or it["id"]
-        s = remember(it, c, hot_key)
-        day["items"].append({"title": it["title"], "story": c["story_key"], "score": c["score"],
-                             "breaking": c.get("breaking"), "us": c.get("us_related")})
-        if c.get("politics_only") or it["id"] in day.get("fallback_sent", []): continue
-        stories = load("stories.json", {})
-        recently = s["alerted"] and NOW - parse(s["alerted"]) < timedelta(days=3)
-        # Google News sometimes re-dates old articles: alert only when a trade site or 2+ outlets report it now
-        rec = s.get("recent", [])
-        confirmed = any(r["trade"] for r in rec) or len({r["source"] for r in rec}) >= 2
-        if s["breaking"] and s["score"] >= CFG["alert"]["min_score"] and not recently and confirmed:
-            kind = "update" if hot_key else "us" if s["us"] else "world"
-            tg(alert_text(it, c, kind), preview=True)
+    if c.get("politics_only") is True: return
+    hot_key = hot_match(it, c)
+    if hot_key: c["score"] = min(100, c["score"] + 10)
+    c["story_key"] = c["story_key"] or it["id"]
+    s = remember(it, c, hot_key)
+    day["items"] = (day["items"] + [{"title": it["title"], "story": c["story_key"], "score": c["score"],
+                                     "breaking": c.get("breaking") is True, "us": c.get("us_related") is True}])[-600:]
+    stories = load("stories.json", {})
+    recently = s["alerted"] and NOW - parse(s["alerted"]) < timedelta(days=3)
+    # Google News sometimes re-dates old articles: alert only when a trade feed or 2+ outlets report it right now,
+    # a fresh article was judged breaking in the last 12 hours, and the story itself is new (or a remembered hot one).
+    rec = s.get("recent", [])
+    confirmed = any(r.get("trade") for r in rec) or len({r["source"] for r in rec}) >= 2
+    fresh_brk = s.get("brk_at") and NOW - parse(s["brk_at"]) < timedelta(hours=12) \
+        and s.get("brk_score", 0) >= CFG["alert"]["min_score"]
+    young = bool(hot_key) or NOW - parse(s["first_seen"]) < timedelta(hours=48)
+    if fresh_brk and young and not recently and confirmed:
+        kind = "update" if hot_key else "us" if s["us"] else "world"
+        if tg(alert_text(it, c, kind), preview=True):
             s["alerted"] = iso(NOW)
             day["alerts"].append({"title": it["title"], "link": it["link"], "story": c["story_key"],
                                   "topic": c.get("topic"), "time": iso(NOW)})
-        elif s["alerted"] and not s["big_sent"] and len(s["sources"]) >= CFG["alert"]["big_sources"]:
-            tg(f'{LABEL} · {e(s["topic"])}\n🔥🔥 BIG — now {len(s["sources"])} sources · <a href="{e(s["link"])}">open</a>')
+    elif recently and not s["big_sent"] and len(s["sources"]) >= CFG["alert"]["big_sources"]:
+        if tg(f'{LABEL} · {e(s["topic"])}\n🔥🔥 BIG — now {len(s["sources"])} sources · <a href="{e(s["link"])}">open</a>'):
             s["big_sent"] = True
-        stories[c["story_key"]] = s
-        save("stories.json", stories)
-    save("pending.json", pending); save("seen.json", seen); save_daily(day); prune()
-    maybe_morning_fallback()
+    stories[c["story_key"]] = s
+    save("stories.json", stories)
 
 def maybe_morning_fallback():
     """GitHub cron can be late or skipped: the alerts run sends the morning message if it is still missing."""
@@ -387,6 +498,10 @@ CANDIDATE STORIES (from the last 7 days; "eff" = score minus 10 per day since th
 THE CHANNEL'S RECENT UPLOADS (newest first):
 {uploads}
 
+"competitor_videos" = other maritime channels already have an outlier video on it: proof that viewers want this
+story. Best of all is a strong story with real demand that few channels covered yet. A story with many news outlets
+now but no competitor video is an open field: say so.
+
 Rules:
 - Pick at most 3, best first. Rank old and new together by eff and real value. Never push weak news just because
   it is new. If nothing is strong (eff below about 50), pick fewer.
@@ -405,26 +520,37 @@ def run_morning(send=True, force=False):
     if send and day["morning_sent"] and not force: print("morning already sent"); return
     stories = load("stories.json", {})
     cands = []
+    def war(*texts): return bool(CONFLICT.search(" ".join(str(t or "") for t in texts)))
     for key, s in stories.items():
+        if war(s.get("title"), s.get("topic"), s.get("one_line")): continue  # second safety layer for the digest
         days_quiet = (NOW - parse(s["last_seen"])).total_seconds() / 86400
         s["eff"] = round(s["score"] - 10 * max(0, days_quiet - 0.5))
         if s["eff"] >= 35: cands.append((key, s))
     cands = sorted(cands, key=lambda x: -x[1]["eff"])[:14]
-    up = feedparser.parse(requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={CFG['my_channel_id']}",
-                                       headers=UA, timeout=25).content).entries[:15]
-    uploads = "\n".join(f"- {x.title} ({x.get('published', '')[:10]})" for x in up) or "(none)"
+    try:
+        up = feedparser.parse(requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={CFG['my_channel_id']}",
+                                           headers=UA, timeout=25).content).entries[:15]
+    except Exception as ex:
+        print("uploads feed fail", ex); up = []
+    uploads = "\n".join(f"- {x.get('title', '')} ({x.get('published', '')[:10]})" for x in up) or "(none)"
     picks, also = [], []
     if cands:
         ctext = "\n".join(json.dumps({"key": key, "topic": s["topic"], "title": s["title"], "one_line": s["one_line"],
                                       "score": s["score"], "eff": s["eff"], "first_seen": s["first_seen"][:10],
                                       "last_new": s["last_seen"][:16], "sources": len(s["sources"]),
-                                      "hot": bool(s.get("hot")), "headlines": s["headlines"][-4:]},
+                                      "hot": bool(s.get("hot")), "headlines": s["headlines"][-4:],
+                                      "news_outlets_now": len({r["source"] for r in s.get("recent", [])}),
+                                      "competitor_videos": [f'{y["channel"]}: {k(y["views"])} views in {y["hours"]}h, x{y["ratio"]} their normal'
+                                                            for y in s.get("yt", [])[:2]]},
                                      ensure_ascii=False) for key, s in cands)
         try:
             r = gemini(RANK.format(today=local_today(), cands=ctext, uploads=uploads), day)
-            picks = [p for p in r.get("picks", []) if p.get("key") in stories][:3]
-            also = r.get("also", [])[:3]
-        except AIError as ex:
+            if not isinstance(r, dict): raise AIError("bad rank shape")
+            ok = {key for key, _ in cands}
+            picks = [p for p in (r.get("picks") or []) if isinstance(p, dict) and isinstance(p.get("key"), str)
+                     and p["key"] in ok and not war(p.get("why"), p.get("angle"))][:3]
+            also = [a for a in (r.get("also") or []) if isinstance(a, str) and not war(a)][:3]
+        except Exception as ex:
             print("AI rank failed:", ex)
             picks = [{"key": key, "label": "", "why": "", "angle": "", "yt_query": s["topic"]} for key, s in cands[:3]]
     loc = NOW.astimezone(TZ)
@@ -433,12 +559,16 @@ def run_morning(send=True, force=False):
         L.append("🎯 <b>TODAY'S PICKS</b>")
         for n, p in enumerate(picks, 1):
             s = stories[p["key"]]
-            lab = p.get("label", "")
+            lab = str(p.get("label") or "")
             if lab == "STILL BEST": lab += f" — since {parse(s['first_seen']).astimezone(TZ).strftime('%-d %b')}"
-            if p.get("posted"): lab += f" · you posted {p['posted']}"
+            if isinstance(p.get("posted"), int) and p["posted"] > 0: lab += f" · you posted {p['posted']}"
             L.append(f'{n}. <b><a href="{e(s["link"])}">{e(s["title"])}</a></b>  [{e(lab)}]')
             if p.get("why") or p.get("angle"): L.append(f"   Why: {e(p.get('why'))}   Angle: {e(p.get('angle'))}")
-            L.append("   " + yt_line(p.get("yt_query") or s["topic"], day))
+            if s.get("yt"):
+                y = s["yt"][0]
+                L.append(f'   ▶ {k(y["views"])} views in {y["hours"]}h · {e(y["channel"])} · ×{y["ratio"]:.0f} their normal')
+            else:
+                L.append("   " + yt_line(str(p.get("yt_query") or s["topic"]), day))
     else:
         L.append("🎯 No strong story today.")
     since = NOW - timedelta(hours=24)
@@ -448,16 +578,30 @@ def run_morning(send=True, force=False):
         L += ["", "🚨 Yesterday's breaking: " + " · ".join(f'<a href="{e(a["link"])}">{e(a.get("topic") or a["title"])}</a>'
                                                        for a in alerts[:6])]
     if also: L += ["➕ Also: " + " · ".join(e(a) for a in also)]
+    picked = {p["key"] for p in picks}
+    viral = sorted([(key, s) for key, s in stories.items() if key not in picked and s.get("yt")
+                    and not war(s.get("title"), s.get("topic"), s["yt"][0].get("title"))
+                    and NOW - parse(s["yt"][0]["published"]) < timedelta(days=4)], key=lambda x: -x[1]["yt"][0]["views"])[:3]
+    if viral:
+        L.append("📺 Viral on YouTube: " + " · ".join(
+            f'<a href="https://youtu.be/{s["yt"][0]["id"]}">{e(s["topic"])}</a> {k(s["yt"][0]["views"])} ×{s["yt"][0]["ratio"]:.0f}'
+            for _, s in viral))
     blocked_24 = len(daily((loc - timedelta(days=1)).date().isoformat())["blocked"]) + len(day["blocked"])
     L.append(f"🛡 Blocked as war: {blocked_24}")
     if loc.weekday() == 0:
         week = [b for i in range(7) for b in daily((loc - timedelta(days=i)).date().isoformat())["blocked"]]
-        border = sorted(week, key=lambda b: b.get("conf", 50))[:2]
-        L.append(f"🔎 Filter check: blocked {len(week)} as war this week. Most borderline: "
-                 + (" · ".join(e(b["title"][:70]) for b in border) or "none"))
+        L.append(f"🔎 Filter check: blocked {len(week)} as war this week.")  # count only: never print war headlines
+        days = [daily((loc - timedelta(days=i)).date().isoformat()) for i in range(7)]
+        learned = [x for d in days for x in d.get("learned", [])]
+        if learned:
+            had = sum(1 for x in learned if x.get("known_before_video"))
+            src = sorted(load("learned_sources.json", {}).values(), key=lambda v: -v.get("points", 0))[:3]
+            L.append(f"🧠 Learning: {len(learned)} viral competitor stories this week, I had {had} before their video. "
+                     f"New searches learned: {sum(len(d.get('misses', [])) for d in days)}. Fastest sources: "
+                     + (", ".join(e(v.get("outlet")) for v in src) or "none yet"))
     text = "\n".join(L)
     if send:
-        tg(text); day["morning_sent"] = True
+        if tg(text): day["morning_sent"] = True   # not delivered -> the next 10-minute run tries again
     else:
         print(text)
     save_daily(day)
@@ -484,9 +628,9 @@ def run_test():
     for it in items:
         c = cls.get(it["id"], {})
         sc = int(c.get("score") or 0)
-        hk = c.get("story_key") in hot or any(n.lower() in it["title"].lower() for h in hot.values() for n in h["names"])
+        hk = c.get("story_key") in hot
         if hk: sc = min(100, sc + 10)
-        if CONFLICT.search(it["title"] + " " + it["summary"]) or c.get("war_related"): route = "blocked"
+        if CONFLICT.search(it["title"] + " " + it["summary"]) or c.get("war_related") is not False: route = "blocked"
         elif c.get("breaking") and sc >= 65 and not c.get("politics_only"): route = "instant"
         else: route = "morning"
         rows.append((route, sc, it["title"][:90], c.get("war_related"), (c.get("war_reason") or "")[:60],
@@ -513,3 +657,6 @@ if __name__ == "__main__":
     elif mode == "preview": run_morning(send="--send" in sys.argv)
     elif mode == "init": run_init()
     elif mode == "test": run_test()
+    if DEAD:
+        print("::error::refused key(s):", ", ".join(sorted(DEAD)), "- update them in the repo: Settings > Secrets")
+        sys.exit(1)

@@ -1,9 +1,10 @@
-# Maritime Radar settings. You do not need to edit this. The AI decides what matters.
+# Maritime Radar settings. You do not need to edit this. The AI decides what matters,
+# and the system teaches itself new searches and sources (state/learned_*.json).
 label: "⚓ BOAT NEWS"          # first words of every Telegram message
 timezone: Europe/Vilnius
 morning_time: "08:45"
 my_channel_id: UCyvtTEPAZf_xDKoJcaj5JbA
-gemini_models: [gemini-3.5-flash-lite, gemini-flash-lite-latest]
+gemini_models: ["gemini-3.5-flash-lite", "gemini-flash-lite-latest"]
 gemini_max_calls_per_day: 400   # free tier allows more; we stay far below
 youtube_max_searches_per_day: 15
 
@@ -13,34 +14,101 @@ alert:
 hot_min_score: 75
 max_age_hours: 48
 
+# Competitor watch (ytwatch.py): YouTube is the teacher, not the source. An outlier video = proof of demand.
+watch:
+  every_minutes: 55
+  min_views: 20000
+  ratio: 2.5            # views vs that channel's normal video
+  ratio_fast: 1.3       # already above normal within 36 hours
+  max_age_days: 7
+  alert_ratio: 5        # instant "VIRAL ON YOUTUBE" alert only above this...
+  alert_views: 100000   # ...and this, within 72 hours
+  max_alerts_per_day: 2
+  max_learned: 25
+
 google_news: "https://news.google.com/rss/search?q={q}+when:{w}&hl=en-US&gl=US&ceid=US:en"
+# Searches come from a study of 158 viral videos on 38 maritime channels (2026-12-02): they follow the story TYPES
+# that go viral, with no ship names. Names of hot stories are searched automatically from state/hot_stories.json.
 queries:
-  - '"cruise ship" passengers'
-  - '"cruise ship" (stranded OR cancelled OR stuck OR "man overboard" OR norovirus)'
-  - '"Coast Guard" (rescued OR capsized OR missing OR sank)'
-  - '(tanker OR freighter OR barge OR "cargo ship") (collision OR allision OR aground OR "lost power")'
-  - 'ship bridge strike'
-  - 'Titanic OR submersible OR OceanGate'
-  - 'shipwreck (found OR discovered)'
-  - 'NTSB marine'
-  - 'ferry (crash OR sinks OR capsized)'
-  - 'superyacht (sinks OR fire OR capsized)'
-  - '"artificial reef" ship'
-  - 'orcas boat OR "whale strike"'
-  - '"container ship" (fire OR "containers lost")'
-  - '"Panama Canal" OR "port strike"'
-  - 'site:news.uscg.mil'
-  - 'site:ntsb.gov marine'
-  # follow-ups on famous past accidents (reports, trials, raising wrecks), no names needed
-  - '(yacht OR superyacht OR ship OR ferry OR "cruise ship") (investigation OR inquiry OR report OR verdict OR charged OR trial) (sank OR sinking OR capsized OR capsize OR collision)'
-  - '(wreck OR sunken) (raised OR salvage OR recovered OR "new footage")'
-  # navy / coast guard catches: narco subs, smuggling, odd discoveries at sea
-  - '("narco sub" OR "narco-sub" OR "semi-submersible" OR "drug sub") (navy OR "coast guard" OR seized OR caught OR intercepted)'
-  - '(navy OR "coast guard") (seized OR intercepted OR boarded) (boat OR vessel OR sub) (cocaine OR smuggling OR migrants)'
+  - "\"cruise ship\" (collision OR collides OR \"crashes into\" OR allision OR \"breaks moorings\" OR \"broke free\" OR \"ran aground\" OR listing)"
+  - "(tanker OR \"cargo ship\" OR \"container ship\" OR \"bulk carrier\" OR freighter) (collision OR collided OR allision OR capsized OR sank OR \"ran aground\")"
+  - "(ship OR vessel OR barge OR tanker) (\"struck the bridge\" OR \"hits bridge\" OR \"strikes bridge\" OR \"struck a pier\" OR \"crashes into dock\" OR \"hit the dock\")"
+  - "(ferry OR riverboat OR \"river cruise\" OR \"tour boat\" OR \"passenger vessel\" OR \"dinner cruise\") (capsized OR sank OR collision OR fire OR aground OR evacuated)"
+  - "(\"video shows\" OR \"caught on camera\" OR \"dramatic video\" OR footage) (\"cruise ship\" OR \"cargo ship\" OR tanker OR ferry OR yacht) (crash OR collision OR sinking OR capsizes OR \"rogue wave\")"
+  - "NTSB (marine OR vessel OR ship OR towboat OR barge OR ferry) (investigation OR \"preliminary report\" OR \"final report\" OR \"probable cause\" OR briefing)"
+  - "(MAIB OR \"Transportation Safety Board\" OR \"Coast Guard investigation\" OR \"Marine Board of Investigation\") (report OR findings OR hearing) (sinking OR capsize OR collision OR grounding)"
+  - "\"cruise ship\" passenger (FBI OR homicide OR murder OR arrested OR \"found dead\" OR assault OR stabbing)"
+  - "\"cruise ship\" (overboard OR \"went overboard\" OR \"jumped from\" OR \"fell from\" OR \"missing passenger\" OR \"search suspended\")"
+  - "\"cruise ship\" (\"Coast Guard\" OR CDC) (detained OR \"failed inspection\" OR outbreak OR norovirus OR \"lost power\" OR fire OR stranded)"
+  - "(\"cruise line\" OR \"cruise ship\" OR \"residential ship\") (bankruptcy OR \"Chapter 11\" OR \"ship arrested\" OR \"ceases operations\" OR \"passengers stranded\" OR \"ordered off\")"
+  - "(superyacht OR megayacht OR \"luxury yacht\" OR \"charter yacht\") (sank OR sinks OR fire OR \"ran aground\" OR collision OR capsized OR \"captain arrested\")"
+  - "(billionaire OR founder OR celebrity) (superyacht OR megayacht) (lawsuit OR sued OR abandoned OR neglected OR delivered OR \"sea trials\")"
+  - "\"Coast Guard\" (rescues OR rescued OR \"found alive\" OR \"adrift for\" OR \"taking on water\" OR \"abandon ship\" OR capsized) (sailboat OR \"fishing vessel\" OR yacht OR boaters OR crew)"
+  - "(\"narco sub\" OR \"semi-submersible\" OR \"stolen yacht\" OR \"stolen sailboat\" OR \"ghost ship\" OR \"found adrift\") (\"Coast Guard\" OR navy OR police OR intercepted OR seized)"
+  - "(\"ocean liner\" OR \"historic ship\" OR \"museum ship\" OR shipwreck) (\"artificial reef\" OR scuttled OR \"final voyage\" OR scrapped OR \"wreck found\" OR \"wreck discovered\" OR \"located after\")"
+  - "Titanic OR submersible OR OceanGate"
+  - "orcas boat OR \"whale strike\""
+  - "\"Panama Canal\" OR \"port strike\""
+  - "site:news.uscg.mil"
+  - "site:ntsb.gov marine"
+  - "(yacht OR superyacht OR ship OR ferry OR \"cruise ship\") (investigation OR inquiry OR report OR verdict OR charged OR trial) (sank OR sinking OR capsized OR capsize OR collision)"
+  - "(wreck OR sunken) (raised OR salvage OR recovered OR \"new footage\")"
+  - "(navy OR \"coast guard\") (seized OR intercepted OR boarded) (boat OR vessel OR sub) (cocaine OR smuggling OR migrants)"
+  - "\"container ship\" (fire OR \"containers lost\" OR \"lost power\" OR \"lost steering\")"
+  - "site:safety4sea.com (accident OR collision OR grounding OR fire OR sinks)"
 
 feeds:
-  gCaptain: https://gcaptain.com/feed/
-  The Maritime Executive: https://maritime-executive.com/articles.rss
-  Cruise Hive: https://www.cruisehive.com/feed
-  Cruise Industry News: https://www.cruiseindustrynews.com/feed/
-  Marine Insight: https://www.marineinsight.com/feed/
+  "gCaptain": https://gcaptain.com/feed/
+  "The Maritime Executive": https://maritime-executive.com/articles.rss
+  "Cruise Hive": https://www.cruisehive.com/feed
+  "Cruise Industry News": https://www.cruiseindustrynews.com/feed/
+  "Marine Insight": https://www.marineinsight.com/feed/
+  "Insurance Marine News": https://www.insurancemarinenews.com/feed/
+  "Baird Maritime": https://www.bairdmaritime.com/feed
+  "MarineLink": https://www.marinelink.com/news/rss
+  "Professional Mariner": https://professionalmariner.com/feed/
+  "Cruise Radio": https://cruiseradio.net/feed/
+  "Cruise Law News": https://www.cruiselawnews.com/feed/
+  "CruiseMapper cruise news": https://www.cruisemapper.com/rss
+  "NY Post tag cruises": https://nypost.com/tag/cruises/feed/
+  "NY Post tag coast-guard": https://nypost.com/tag/coast-guard/feed/
+  "NY Post tag yachts": https://nypost.com/tag/yachts/feed/
+  "Marine Industry News": https://marineindustrynews.co.uk/feed/
+  "Loose Cannon": https://loosecannon.substack.com/feed
+  "UK MAIB": https://www.gov.uk/government/organisations/marine-accident-investigation-branch.atom
+
+watch_channels:
+  - {id: UCAwniUYYxhjOGhM86x0h0Bg, name: "The Yacht Report (ex eSysman SuperYachts)"}
+  - {id: UCt-7eJBT7HIMpvmBzMDuVqA, name: "Cruise News Today (Cruise Radio)"}
+  - {id: UCT_yBgKSiwb3WP4ACPnF5nA, name: "What's Going on With Shipping?"}
+  - {id: UCci4yRyGbq5qenHztxtnE3w, name: "Cruise Hive"}
+  - {id: UCXuvvrj1tZ5oFYMRrFXhwFw, name: "SuperYacht & Marine News"}
+  - {id: UC404kEt4oyD8CNsMU735dvg, name: "The Shiplife"}
+  - {id: UCwVBc3YzxbJjTJVrlL77MrQ, name: "Be The Captain"}
+  - {id: UCsIimABfeRDqoWmdWO87XZg, name: "Sail Away Magazine"}
+  - {id: UCU4MrOmalNBJHAK69q6ue9w, name: "Waterline Stories"}
+  - {id: UCXzVgptziJQeoMGXGMniUWA, name: "Historic Travels"}
+  - {id: UCqFivW2VWJtGfvrMreyjNbw, name: "La Lido Loca"}
+  - {id: UCNaN5ErzxbnDYfn95bv69Ew, name: "The Microcosm"}
+  - {id: UCsE8PTncfn2Vga48jH46HnQ, name: "Oceanliner Designs"}
+  - {id: UCuE0IrwnUdbmB39Lk1Y8XkA, name: "Embrace Today"}
+  - {id: UC0aIsXns5h_smhjSpm7eYrg, name: "The Travel Scouts"}
+  - {id: UCjw9YUv4UoA3d0V_Pc6zLTQ, name: "Brick Immortar"}
+  - {id: UC2DgneLd-cGZ2sFw-RZ8DVQ, name: "Boating Nomad"}
+  - {id: UC__0nIHpSnvXOBVXbF8VGNg, name: "Marine Insight"}
+  - {id: UCX99blR1pC2290NcBa_FsPA, name: "Titanic: Honor & Glory"}
+  - {id: UCbq-TTBQZi1G4hhao4f6ALg, name: "SuperYacht Times"}
+  - {id: UCe5dWbxxvQqDAHmyMrEF7Kw, name: "NTSBgov"}
+  - {id: UCUM0WOtnJVCmNUFkNGd-rGA, name: "Big Old Boats"}
+  - {id: UCgqEtxyRqK8CmGknQhKSNdA, name: "Unreal Zone"}
+  # channels the operator follows (added 2026-12-02)
+  - {id: UC5UwWocd9b4F-GdEyJ4SKxA, name: "Vibe with Mike"}
+  - {id: UC2CF-5q0NxY0bYlT18cyQTw, name: "Shaft Alley"}
+  - {id: UChS4VG1jXDcxDnUvwcMcxtg, name: "Neu"}
+  - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "One Small Cause"}
+  - {id: UCs_mkRncXs-95rtzz4xcmrQ, name: "Final Berth"}
+  - {id: UCPh417ttf71EEvqko7-lloQ, name: "The Megaship Files"}
+  - {id: UCrepb4V31vXlQoSWQn1SVzg, name: "Built & Broken"}
+  - {id: UCp_4jPuOy1m0zJnpL02wtyQ, name: "Maritime Ledger"}
+  - {id: UC5_HIscbiDZM0dMX-nCksuA, name: "Casual Navigation"}
+  - {id: UCJDkIWNJwY0wHg13ORIyVCw, name: "Still Onboard"}
