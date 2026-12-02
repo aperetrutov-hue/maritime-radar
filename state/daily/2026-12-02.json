@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -1153,6 +1153,223 @@
    "score": 30,
    "story": "naval-architect-coast-guard-dispute",
    "title": "Dumbf***ery Part II: Naval Architect vs. Coast Guard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "At Least 6 Killed As Tanker Overturns On Auto Carrying Schoolchildren In Jharkhands Gumla",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-new-orleans",
+   "title": "Attorney representing Lackawanna County survivors of New Orleans riverboat crash discusses lawsuit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "american-heritage-new-orleans",
+   "title": "Mobile riverboat captain recounts rescue of hundreds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "richland-township-vehicle-break-ins",
+   "title": "Police investigate reports of vehicle break-ins in Richland Township",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "small-island-community-feature",
+   "title": "Small island, big change",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "man-pleads-for-boat-fire",
+   "title": "‘Hurry, save my boat!’: Man pleads for help as flames engulf vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "edinburgh-flat-block-demolition",
+   "title": "Edinburgh flat block completely demolished months after roof 'consumed' by flames",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "california-floods",
+   "title": "First responders rescue residents trapped by California flooding",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "man-charged-vehicular-homicide-i80",
+   "title": "Man charged with vehicular homicide for I-80 crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "galapagos-cruise-travel-review",
+   "title": "I took my family on a Galapagos Islands cruise and it changed how I feel about wildlife",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "malaysia-three-crew-rescued",
+   "title": "Three crew members were rescued #malaysiagazette",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iranian cargo ship sinks in Caspian Sea, 11 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "anzali-port-ship-sinks",
+   "title": "Ship Carrying Russian Corn Sinks Near Iran's Anzali Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "fatal-tanker-crash-uk",
+   "title": "Fundraiser launched after dad with 'heart of gold' killed in fuel-tanker crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tanker-autorickshaw-crash",
+   "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "harare-mutare-road-crash",
+   "title": "Three Die in Harare-Mutare Road crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lummi-island-ferry-boat-fire",
+   "title": "More than just a ride: Lummi Island Ferry responds to boat fire near Lane Spit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mangaluru-cruise-season-start",
+   "title": "Mangaluru Welcomes First Cruise Ship Of 2026-27 Season, Silver Muse Arrives With 375 Passengers (WATCH)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-crew-lobster-chowder-pcp",
+   "title": "Someone Spiked the Titanic Crew’s Lobster Chowder with PCP in 1996, and Police Never Found Out Who",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-door-prop-auction",
+   "title": "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "iberian-orcas-new-calves",
+   "title": "Three new calves offer hope for critically endangered Iberian orcas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orca-health-checks-drone-dog",
+   "title": "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "iberian-orcas-new-calves",
+   "title": "Three new orca calves born in the Strait of Gibraltar this year",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "recaap-armed-robbery-report-nov-2026",
+   "title": "ReCAAP ISC: One incident of armed robbery 24-30 November",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carpe-diem-mb92-refit",
+   "title": "Carpe Diem’s Routine Survey Turns Into Eight-and-a-Half-Month Refit at MB92",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fleetzero-aet-hybrid-vessel",
+   "title": "Fleetzero, AET Debut Plug-In Hybrid Vessel With About 10 MWh Battery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-outdoor-skating-rink",
+   "title": "AIDA Adds Ice Rink to Two Ships for Winter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "derecktor-usace-survey-vessel",
+   "title": "Derecktor begins construction of 75-foot survey vessel for Army Corps",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bodrum-cruise-port-2026-stats",
+   "title": "Bodrum Cruise Port records 125 cruise ship calls and 128,005 passengers in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-sun-voyage-cancelled",
+   "title": "NCL-Norwegian Cruise Line cancels Norwegian Sun’s farewell voyage to Dubai",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "crystal-symphony-serenity-meeting",
+   "title": "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter",
    "us": true
   }
  ],
