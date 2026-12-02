@@ -581,6 +581,35 @@
   "topic": "Asinara fake shipwreck trial",
   "us": false
  },
+ "astoria-grande-heraklion-overnight": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:31:19+00:00",
+  "headlines": [
+   "Astoria Grande Overnight in Heraklion: Plan for Dec. 7 and 8"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:31:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGlQVGE2X3RoYmhVbE9yel9uS29wQkNvdHpFelZqNTFjU0NDVHBBN0cxQURtdHZlRUQ1cFlSV3BZN1dTa0ltNjZRUzVfdnZkdnF0QmRDRXFleW14ZGdNZDV3bWZ3NUgyX2FhTVh1MDV2R3NuM1pkZ0hESmh2REg1LTdhX2lweXhJa1E?oc=5",
+   "published": "2026-12-01T21:56:40+00:00",
+   "title": "Astoria Grande Overnight in Heraklion: Plan for Dec. 7 and 8"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGlQVGE2X3RoYmhVbE9yel9uS29wQkNvdHpFelZqNTFjU0NDVHBBN0cxQURtdHZlRUQ1cFlSV3BZN1dTa0ltNjZRUzVfdnZkdnF0QmRDRXFleW14ZGdNZDV3bWZ3NUgyX2FhTVh1MDV2R3NuM1pkZ0hESmh2REg1LTdhX2lweXhJa1E?oc=5",
+  "names": [
+   "Astoria Grande"
+  ],
+  "one_line": "The cruise ship Astoria Grande plans an overnight stop in Heraklion on December 7 and 8.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Astoria Grande Overnight in Heraklion: Plan for Dec. 7 and 8",
+  "topic": "Astoria Grande Heraklion visit",
+  "us": false
+ },
  "australia-china-antarctic-pact": {
   "alerted": null,
   "big_sent": false,
@@ -4915,6 +4944,39 @@
   "title": "MSC Cruises launches 2026-2027 South African cruises with MSC Armonia in Durban",
   "topic": "MSC Cruises South African season",
   "us": false
+ },
+ "msc-foundation-coral-restoration-ocean-cay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:31:19+00:00",
+  "headlines": [
+   "MSC Foundation resumes coral restoration at Ocean Cay as marine heat stress eases"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:31:19+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17007-msc-foundation-resumes-coral-restoration-ocean-cay",
+   "published": "2026-12-02T17:31:19+00:00",
+   "title": "MSC Foundation resumes coral restoration at Ocean Cay as marine heat stress eases"
+  },
+  "link": "https://www.cruisemapper.com/news/17007-msc-foundation-resumes-coral-restoration-ocean-cay",
+  "names": [],
+  "one_line": "The MSC Foundation resumes coral restoration efforts at Ocean Cay as marine heat stress eases.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:31:19+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "MSC Foundation resumes coral restoration at Ocean Cay as marine heat stress eases",
+  "topic": "MSC coral restoration Ocean Cay",
+  "us": true
  },
  "msc-poesia": {
   "alerted": null,
