@@ -152,6 +152,11 @@ def _run(force=False):
             m = R.clean(m)  # force types: names list of strings, story_key text, topic text
             if not r or not m["story_key"]: continue
             if m.get("kind") not in ("fresh_news", "follow_up", "past_story", "evergreen"): m["kind"] = "past_story"
+            vtext = f'{r["title"]} {r.get("desc", "")}'
+            known_st = stories.get(m["story_key"]) or hot.get(m["story_key"])
+            if m["kind"] == "evergreen" or (known_st and not R.same_story(vtext, known_st, need=1)):
+                # never file a video under a news story it does not match (the AI once put 8 unrelated videos into one): zero shared names or words = not the same story
+                m["story_key"] = "yt-" + (R.slug(m["topic"]) or m["id"].lower())
             text = r["title"] + " " + r["desc"]
             blocked = m.get("war_or_politics") is not False or bool(R.CONFLICT.search(text)) or m.get("maritime") is False
             r["story"] = m["story_key"]; r["kind"] = m.get("kind", ""); r["blocked"] = blocked

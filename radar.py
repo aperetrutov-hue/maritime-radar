@@ -239,14 +239,31 @@ def known_stories(limit=150):
     for k_, h in hot.items(): known.setdefault(k_, label(h))
     return known
 
+def slug(x): return re.sub(r"[^a-z0-9]+", "-", str(x).lower()).strip("-")[:80]
+
+COMMON = set("""ship ships boat boats vessel vessels cruise cruises yacht yachts ferry tanker cargo container news
+video videos what when where with from that this they have after into over about their were been will says said
+first world worlds large year years still really happened story maritime marine navy coast guard port ocean""".split())
+def words(t): return {w for w in re.findall(r"[a-z0-9]{4,}", str(t or "").lower()) if w not in COMMON}
+def same_story(text, st, extra_names=(), need=2):
+    """Is this text (a video title + description) really about story st? A shared ship/person name, or 2+ shared
+    distinctive words. The AI alone is not trusted to join a video to a story."""
+    low = str(text or "").lower()
+    names = [n.lower() for n in str_names(st.get("names")) + list(extra_names)]
+    if any(n in low for n in names): return True
+    ref = words(" ".join([str(st.get("topic")), str(st.get("title")), " ".join(st.get("headlines") or [])]))
+    return len(words(text) & ref) >= need
+
 def clean(r):
     """Force the AI's answer into the types the code expects."""
     try: r["score"] = max(0, min(100, int(float(r.get("score") or 0))))
     except (TypeError, ValueError): r["score"] = 0
     r["names"] = str_names(r.get("names"), 4)
     key = r.get("story_key")
-    r["story_key"] = re.sub(r"[^a-z0-9]+", "-", str(key).lower()).strip("-")[:80] if isinstance(key, (str, int)) and key else ""
+    r["story_key"] = slug(key) if isinstance(key, (str, int)) and key else ""
     for f in ("topic", "one_line", "war_reason"): r[f] = str(r.get(f) or "")[:240] if not isinstance(r.get(f), (list, dict)) else ""
+    if re.fullmatch(r"[0-9a-f]{12}", r["story_key"]) or r["story_key"] == str(r.get("id") or "").lower():
+        r["story_key"] = slug(r["topic"])  # the AI copied an item id as the story name: such a key means nothing
     return r
 
 def classify(items, day):
@@ -505,11 +522,10 @@ def yt_check(st, query, day):
         res = yt("search", part="id", q=query, type="video", order="relevance", maxResults=25,
                  publishedAfter=iso(start).replace("+00:00", "Z"), relevanceLanguage="en")
         ids = [x["id"]["videoId"] for x in res.get("items", [])]
-        names = [n.lower() for n in str_names(st.get("names"))]
         out = []
         for v in (yt("videos", part="statistics,snippet", id=",".join(ids))["items"] if ids else []):
             sn = v["snippet"]; text = (sn.get("title", "") + " " + sn.get("description", "")).lower()
-            if names and not any(n in text for n in names): continue  # a search can return unrelated big videos
+            if not same_story(text, st): continue  # a search can return unrelated big videos
             out.append({"id": v["id"], "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""),
                         "views": int(v["statistics"].get("viewCount", 0)),
                         "published": sn["publishedAt"].replace("Z", "+00:00")})
@@ -560,7 +576,8 @@ Rules:
 - posted: how many of the channel's uploads cover this story (0 if none). If posted > 0, the angle MUST be new
   (new facts, backstory, investigation, what happens next, a similar past disaster). If no new angle is left, skip it.
 - why: one short line. angle: one short line. yt_query: 3-6 words to search YouTube for this story.
-- also: up to 3 other notable stories, each one short line (max 12 words), not war, not the picks.
+- also: up to 3 other notable stories whose "started" or latest_news is in the last 3 days, each one short line
+  (max 12 words), not war, not the picks. Never present an old event as if it just happened.
 
 Return JSON: {{"picks":[{{"key":"...","posted":0,"why":"...","angle":"...","yt_query":"..."}}],
 "also":["..."]}}"""
