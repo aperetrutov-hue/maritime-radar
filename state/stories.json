@@ -314,58 +314,66 @@
   "topic": "American Heritage Basketball",
   "us": true
  },
- "anzali-port-ship-sinks": {
+ "animal-abuse-investigation": {
   "alerted": null,
   "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Footage of animal abuse allegedly in Irish greyhound facility being investigated"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFVCMHhvVWJLS3ZMSWoyMFZqOFRTUnFwNHFWZ09keEdRYXNCZjJxdDZEUjRxY25HaVVBSFBJWUZPbmhGeEtmbUprLWpSM0ZpeHFCdXVFRTNTZ0N2eDVZZTdETlJaenVZRE00ZW1FM0hLalB4Ty1YR016Z044eHhNd182VjlhVWNoLUlmdXo4N0pmTkZYN0J6dnlNcXBOTnZrN09EVDRBWTl2OE1uVDczZ2xFUFJxRndJR3RQWTZuVDZCT3BwTnhwNlhzaw?oc=5",
+   "published": "2026-12-02T15:48:09+00:00",
+   "title": "Footage of animal abuse allegedly in Irish greyhound facility being investigated"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFVCMHhvVWJLS3ZMSWoyMFZqOFRTUnFwNHFWZ09keEdRYXNCZjJxdDZEUjRxY25HaVVBSFBJWUZPbmhGeEtmbUprLWpSM0ZpeHFCdXVFRTNTZ0N2eDVZZTdETlJaenVZRE00ZW1FM0hLalB4Ty1YR016Z044eHhNd182VjlhVWNoLUlmdXo4N0pmTkZYN0J6dnlNcXBOTnZrN09EVDRBWTl2OE1uVDczZ2xFUFJxRndJR3RQWTZuVDZCT3BwTnhwNlhzaw?oc=5",
+  "names": [],
+  "one_line": "Footage alleging animal abuse at an Irish greyhound facility is under investigation.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:48:09+00:00",
+    "source": "Irish Independent",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Irish Independent"
+  ],
+  "title": "Footage of animal abuse allegedly in Irish greyhound facility being investigated",
+  "topic": "Greyhound facility abuse investigation",
+  "us": false
+ },
+ "anzali-port-ship-sinks": {
+  "alerted": "2026-12-02T17:01:06+00:00",
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
-  "brk_score": 62,
+  "brk_at": "2026-12-02T17:01:06+00:00",
+  "brk_score": 68,
   "eff": 62,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Ship carrying 2,800 tons of Russian corn sank off Iranian port",
-   "An Iranian cargo ship carrying Russian grain sank in the Caspian Sea: 15 people missing",
-   "Ship carrying Russian corn sinks on Iran's Caspian lifeline, 11 missing",
-   "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, 15 crew members missing",
    "Iranian cargo ship sinks in Caspian Sea, 11 missing",
-   "Ship Carrying Russian Corn Sinks Near Iran's Anzali Port"
+   "Ship Carrying Russian Corn Sinks Near Iran's Anzali Port",
+   "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast",
+   "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
+   "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, bodies of crew member and rescuer found",
+   "Cargo Ship Carrying Russian Corn Sinks Off Iran"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:01:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jbm04WEozOXdCYkVWaXlQNnpPVXRkWUhENDlXaEp0VXlUeUJSbjAwRnBwNEdKdnhTaGY4V1B3MzZrTS1EeWRIRU9SSE5uUmY5UzF2MjU2bW5sZEc3Y3JtV0YzbVU0OEJnMlNIeXBwTTItNWhSZy1hMEROTFhQdw?oc=5",
-   "published": "2026-12-02T15:01:00+00:00",
-   "title": "Ship Carrying Russian Corn Sinks Near Iran's Anzali Port"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxNFRfb1c5YUV1V2c2d0RZTl9Jc0locllhQUtEYmRaNGM4aF9PazFqNkNzWFV2djFwU3h1LVU0WXk4WXVkNlU5bUNraWJLMzhfSHhsaWhTckM2aXZSRllMc3lXLTJkMGRzYnpMajYzY2YxaVlseVJF?oc=5",
+   "published": "2026-12-02T16:00:44+00:00",
+   "title": "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQREc1YUJqNzhBOEFRdFd0TWhBOW9XbzE4OGFUbmJRbnVQaVdRTXFNdXJDTVAwLXNYa2k3eDYtNmNCbWtNRGRycV9VTEtxdTBldlRfV3pZYVlPWWY2RGhCQjFVeTU1WFZxNThpS1I4RFRYa1dqQUk4ejZ6N2YzTmlJeVJIOHA3dUpIQkpBdm5ZX3ZHRFlqanFkcG9yaVhheHRWdmdXWDBfZmFKTjFINGNJaHloZW14RmlrSVVDRUF3WjBhSEVx?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGFpc2Zzd3RtVEd3TFB5a2k3YkdDSnZPcXM0TlpwV0E4VnlmY2xQdlVRelliRnBqclVDcFN2Y2xnUkRLc21EZGN0ZkRSWnBRLVYyeFpUb05UQmtrNmVzR3VhNTZ2NkJqS1dmeXZBQzc4YzhPa0NzRmxoNlk5eElqWGxzSnR1OW9yNzVTSjBwU3gwZDdOR2NjeFJ5VnYxOE5YeW9DTzc4SVI2RC1fSndDRHlOUHVKRVdFdmNkNzVnOVltX2JrYlpIeFJPS1VEcDVrcGRTLWQtQm9pbjFraGRR?oc=5",
   "names": [],
-  "one_line": "A cargo ship carrying Russian corn sank off Iran's Caspian port of Anzali with 15 crew missing.",
+  "one_line": "One person died and nine were missing after an Iranian cargo ship sank in the Caspian Sea.",
   "recent": [
-   {
-    "published": "2026-12-02T08:08:45+00:00",
-    "source": "Arab News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T08:57:29+00:00",
-    "source": "ARYnews.tv",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T12:16:49+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T11:50:28+00:00",
-    "source": "Nacionale",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T07:23:00+00:00",
-    "source": "Mehr News Agency",
-    "trade": false
-   },
    {
     "published": "2026-12-02T08:06:25+00:00",
     "source": "Report.az",
@@ -440,9 +448,34 @@
     "published": "2026-12-02T15:01:00+00:00",
     "source": "JFeed",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T16:00:44+00:00",
+    "source": "Kursiv Media Узбекистан",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T08:23:00+00:00",
+    "source": "Al Arabiya English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T16:25:56+00:00",
+    "source": "Roya News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T15:26:00+00:00",
+    "source": "Apa.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T15:59:24+00:00",
+    "source": "SuaraGarut.ID",
+    "trade": false
    }
   ],
-  "score": 62,
+  "score": 68,
   "sources": [
    "GünAz TV",
    "صوت الإمارات",
@@ -469,9 +502,12 @@
    "The Manila Times",
    "Aaj English TV",
    "Daily Sun",
-   "JFeed"
+   "JFeed",
+   "Kursiv Media Узбекистан",
+   "Apa.az",
+   "SuaraGarut.ID"
   ],
-  "title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing",
+  "title": "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
   "topic": "Corn ship sinks at Iranian port",
   "us": false
  },
@@ -868,6 +904,39 @@
   "topic": "Letters about a burglar",
   "us": false
  },
+ "cabo-rojo-cruise-arrival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "The largest cruise ship in the world arrives this Thursday in Cabo Rojo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3ZuampCa0tSNkZKcU13eHJnRjhBc2NLcDY3RTlXVkU3YW8xVDhFY1h3clF4U3lMUUt2OVNoQzg4UnA2MWQ4NjRRUVZ5QXVkMDlxSE9fVm9JYUt1OTRaZ2hVY2RhZ0Q5ZTNZbWVRSTlwYVl4NzRoc2l3RW1jWkZscTM1ZjVYaFBSNmlkdEdub292aVJqZTJzcVFYOXpHd2VUOTVDWXZOMVgwN3Z3UXdJ?oc=5",
+   "published": "2026-12-02T14:41:42+00:00",
+   "title": "The largest cruise ship in the world arrives this Thursday in Cabo Rojo"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3ZuampCa0tSNkZKcU13eHJnRjhBc2NLcDY3RTlXVkU3YW8xVDhFY1h3clF4U3lMUUt2OVNoQzg4UnA2MWQ4NjRRUVZ5QXVkMDlxSE9fVm9JYUt1OTRaZ2hVY2RhZ0Q5ZTNZbWVRSTlwYVl4NzRoc2l3RW1jWkZscTM1ZjVYaFBSNmlkdEdub292aVJqZTJzcVFYOXpHd2VUOTVDWXZOMVgwN3Z3UXdJ?oc=5",
+  "names": [],
+  "one_line": "The world's largest cruise ship arrived in Cabo Rojo.",
+  "recent": [
+   {
+    "published": "2026-12-02T14:41:42+00:00",
+    "source": "De Último Minuto",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "De Último Minuto"
+  ],
+  "title": "The largest cruise ship in the world arrives this Thursday in Cabo Rojo",
+  "topic": "Largest cruise ship arrives in Cabo Rojo",
+  "us": true
+ },
  "california-floods": {
   "alerted": null,
   "big_sent": false,
@@ -1202,12 +1271,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 27,
+    "hours": 29,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
-    "ratio": 3.1,
+    "ratio": 3.2,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 133014
+    "views": 136174
    }
   ]
  },
@@ -1761,33 +1830,39 @@
   "breaking": false,
   "first_seen": "2026-12-02T15:11:41+00:00",
   "headlines": [
-   "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter"
+   "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter",
+   "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-02T17:01:06+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17004-crystal-symphony-crystal-serenity-meet-off-tortola",
-   "published": "2026-12-02T15:11:41+00:00",
-   "title": "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter"
+   "published": "2026-12-02T17:01:06+00:00",
+   "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter"
   },
   "link": "https://www.cruisemapper.com/news/17004-crystal-symphony-crystal-serenity-meet-off-tortola",
   "names": [
    "Crystal Symphony",
    "Crystal Serenity"
   ],
-  "one_line": "Crystal Symphony and Crystal Serenity cross paths in a rare ship-to-ship encounter off Tortola.",
+  "one_line": "The luxury cruise ships Crystal Symphony and Crystal Serenity held a rare ship-to-ship encounter off Tortola in the British Virgin Islands.",
   "recent": [
    {
     "published": "2026-12-02T15:11:41+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T17:01:06+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 35,
   "sources": [
    "CruiseMapper cruise news"
   ],
-  "title": "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter",
+  "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter",
   "topic": "Crystal ships meet off Tortola",
   "us": true
  },
@@ -1926,6 +2001,74 @@
   "title": "Drifting Russian tanker grounds in Turkey after scraping Dardanelles bridge",
   "topic": "Tanker grounds in Dardanelles strait",
   "us": false
+ },
+ "dating-gossip-column": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Claire was turned off by date Chris. Read her brutal opinions on him"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSGE2WlpmUUFxMUJFTi1NR0w0ZDkzSkNITTlPQ1B2aWh4SEtHT1FGcVFVREZnQ1ZaQ3M0QXp1RkNzalphaWEwWFVuN1drTHVoa2N3bnR1aGw3QU84RzhtbnNueFNQcDJRcVV4QTc0YkFLZHlUVWxDVVFJcFhsUU1FejUyQjBtbGlqWEhxXzg0UzZXWm5iUkczQTZxM0tYU2NMTzlXQTUza1Rsak9zTlRmMV9GQmhSTjhqQ3hBRmxmTXktZ2RBalI4N2d0SXZrOXNuSFBDLWo0dmxPaEhCeEZJVTMyaEEwWXRxcmNyc2p2SS1lRkdsTHl4VWE3cFFVV0JnbXNLd0VlMWpNNThDWFkzVnlXRVdodw?oc=5",
+   "published": "2026-12-02T14:28:37+00:00",
+   "title": "Claire was turned off by date Chris. Read her brutal opinions on him"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSGE2WlpmUUFxMUJFTi1NR0w0ZDkzSkNITTlPQ1B2aWh4SEtHT1FGcVFVREZnQ1ZaQ3M0QXp1RkNzalphaWEwWFVuN1drTHVoa2N3bnR1aGw3QU84RzhtbnNueFNQcDJRcVV4QTc0YkFLZHlUVWxDVVFJcFhsUU1FejUyQjBtbGlqWEhxXzg0UzZXWm5iUkczQTZxM0tYU2NMTzlXQTUza1Rsak9zTlRmMV9GQmhSTjhqQ3hBRmxmTXktZ2RBalI4N2d0SXZrOXNuSFBDLWo0dmxPaEhCeEZJVTMyaEEwWXRxcmNyc2p2SS1lRkdsTHl4VWE3cFFVV0JnbXNLd0VlMWpNNThDWFkzVnlXRVdodw?oc=5",
+  "names": [],
+  "one_line": "A lifestyle column shares harsh opinions on a recent date.",
+  "recent": [
+   {
+    "published": "2026-12-02T14:28:37+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Claire was turned off by date Chris. Read her brutal opinions on him",
+  "topic": "Dating review and opinions",
+  "us": false
+ },
+ "death-row-inmate-update": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Death row inmate Christa Pike moved out of solitary confinement after surviving botched execution"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1N0alI2QVNyYldFR1oxZ0M5WXg0a3N2SURTY0ctM2xCUEhCMEFJSF9acjg3c0JyT2k4eUh2Rk9QMEl1LW5QanhMNkU1TEtma0dyX2xqdk1QaXJZQTB2X2llYVNFUERXV0plVzA1ZGFPTWpUNkpiZnNmQ212Rk83M3RiZ250dFZCaTRfNkp3S1NBWXdmTmN1U3otVnhfOTdBSmJMYg?oc=5",
+   "published": "2026-12-02T06:24:20+00:00",
+   "title": "Death row inmate Christa Pike moved out of solitary confinement after surviving botched execution"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1N0alI2QVNyYldFR1oxZ0M5WXg0a3N2SURTY0ctM2xCUEhCMEFJSF9acjg3c0JyT2k4eUh2Rk9QMEl1LW5QanhMNkU1TEtma0dyX2xqdk1QaXJZQTB2X2llYVNFUERXV0plVzA1ZGFPTWpUNkpiZnNmQ212Rk83M3RiZ250dFZCaTRfNkp3S1NBWXdmTmN1U3otVnhfOTdBSmJMYg?oc=5",
+  "names": [
+   "Christa Pike"
+  ],
+  "one_line": "Death row inmate Christa Pike was moved out of solitary confinement following a survived execution attempt.",
+  "recent": [
+   {
+    "published": "2026-12-02T06:24:20+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Death row inmate Christa Pike moved out of solitary confinement after surviving botched execution",
+  "topic": "Death row inmate removed from solitary",
+  "us": true
  },
  "death-valley-road-closure": {
   "alerted": null,
@@ -2080,20 +2223,61 @@
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "4-year-old starves to death at home after father dies more than a week earlier, police say",
-   "Ex-husband of ‘1000-lb Sisters’ star arrested on child abuse charges"
+   "Ex-husband of ‘1000-lb Sisters’ star arrested on child abuse charges",
+   "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fc1JndHV5TVNtMXVGbVJjT3B0TURkcHhBeUZ1Nl9Md1Zod2U2ZTd0VlpSNEpGYnNSMVBXemxINkF5MklRVlhzWDR4Q0xpTy1XOENfNDBCcFhEbHJq0gFiQVVfeXFMUDNrNkw4by1Sak5SUEdxSjFRNkVjWll3XzdBY21jb09YVWZXNWE1dV9CaVV4UURTMTdUY05SZDBvaUlxaVpyc2p1bFJ0Y2ZGODhyTnRlRkFVam1MZUk2a1MxX3c?oc=5",
+   "published": "2026-12-01T17:11:27+00:00",
+   "title": "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel"
+  },
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkRIRTl4Ynp4N2JCSW1zdlV0ZWoycHE3X1hMNUVJQ2JDSWU2VFdBNkwxdVNjYU1yNG9zejd5NFFtQ3EyYTlTYWE1X0xxX0h3MzZSaC1fTklpTXpEMU56NDFjZWxpR3IydVM4cFFSNUs1eWh3MFBKQXVMam04WmpzR1RRckJSQjJNQV9IMVJEbVJuR1h6MFV2LVBleGRkaVZmb0k1RUliLVNqdWcwWmc5REZIcC05SzdCamNxN2RzckhONGRxVnc0S2RFUmw0QdIBzgFBVV95cUxNSkRIRTl4Ynp4N2JCSW1zdlV0ZWoycHE3X1hMNUVJQ2JDSWU2VFdBNkwxdVNjYU1yNG9zejd5NFFtQ3EyYTlTYWE1X0xxX0h3MzZSaC1fTklpTXpEMU56NDFjZWxpR3IydVM4cFFSNUs1eWh3MFBKQXVMam04WmpzR1RRckJSQjJNQV9IMVJEbVJuR1h6MFV2LVBleGRkaVZmb0k1RUliLVNqdWcwWmc5REZIcC05SzdCamNxN2RzckhONGRxVnc0S2RFUmw0QQ?oc=5",
   "names": [],
   "one_line": "A young child tragically died at home after their father passed away.",
+  "recent": [],
   "score": 0,
   "sources": [
-   "FOX 8 Local First"
+   "FOX 8 Local First",
+   "FOX 29 Philadelphia"
   ],
   "title": "4-year-old starves to death at home after father dies more than a week earlier, police say",
   "topic": "Child welfare tragedy",
   "us": true
+ },
+ "domestic-tragedy-sydney": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNkaXFQYThXb2FvTDRnczJaalYxTWtkT0pvZEEwa1pWN3R4X3ZGOVJMbE5GcHNvNllaU3RQd1J4WW5ocFB4Y2dISFlrcWFJYVlCMDJON0QwS0pNMGZVSUNKU18zQkw1UlNEbHlHMWZIVnR2aUYxU0MtQVRkOFdMakN4X2ZMcjTSAYwBQVVfeXFMT0ptNDFPLThWM3kxdDF5TUlzQXlZX05YSTRTUjlZU2xIZEhBQmdhR214V0lNR0V3andacUl1NzhBR2M3ZmM1dWtZMGdINFFMeFdkN3NSdnQ5NF82bUJzaWJIOEVBYlp0QWNkTjN6dVBPT1BGR2ZIbmxISnotOGtjV3Z4ZjlOOWlTNTBRbWk?oc=5",
+   "published": "2026-12-02T10:09:34+00:00",
+   "title": "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNkaXFQYThXb2FvTDRnczJaalYxTWtkT0pvZEEwa1pWN3R4X3ZGOVJMbE5GcHNvNllaU3RQd1J4WW5ocFB4Y2dISFlrcWFJYVlCMDJON0QwS0pNMGZVSUNKU18zQkw1UlNEbHlHMWZIVnR2aUYxU0MtQVRkOFdMakN4X2ZMcjTSAYwBQVVfeXFMT0ptNDFPLThWM3kxdDF5TUlzQXlZX05YSTRTUjlZU2xIZEhBQmdhR214V0lNR0V3andacUl1NzhBR2M3ZmM1dWtZMGdINFFMeFdkN3NSdnQ5NF82bUJzaWJIOEVBYlp0QWNkTjN6dVBPT1BGR2ZIbmxISnotOGtjV3Z4ZjlOOWlTNTBRbWk?oc=5",
+  "names": [],
+  "one_line": "A final photograph emerged of a family central to a tragic murder-suicide in Sydney.",
+  "recent": [
+   {
+    "published": "2026-12-02T10:09:34+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney",
+  "topic": "Final photo emerges in Sydney murder-suicide",
+  "us": false
  },
  "dominica-cruise-season": {
   "alerted": null,
@@ -2530,6 +2714,39 @@
   "topic": "Film awards contender",
   "us": true
  },
+ "flatbush-collapse-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Flatbush collapse investigation triggers citywide construction crackdown"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRMalNSdkhFOTNYMEgtLVlMdW1iNml4VkZyeFA1Wm9rbTRIWTVHN3V0X2t1UmFZV1IycDBtMVZlLWJjRTU1YXQ4S2c0cFk2dTNWWEdkSmFyZjItNE5jd2tPNFdkNEUwbDQxNHhyWWxNaExsWkp4dEhlRDVYUjc4U1NZRC1YRm5ibFh6VFlDdjZUTGcycmJPd2lxck1wRlRDTHVsMGVyRHpuaEdvVTIwTmRfaWxYMTczbFNuNUhyUXY1NzM5aGRV?oc=5",
+   "published": "2026-12-02T13:14:51+00:00",
+   "title": "Flatbush collapse investigation triggers citywide construction crackdown"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRMalNSdkhFOTNYMEgtLVlMdW1iNml4VkZyeFA1Wm9rbTRIWTVHN3V0X2t1UmFZV1IycDBtMVZlLWJjRTU1YXQ4S2c0cFk2dTNWWEdkSmFyZjItNE5jd2tPNFdkNEUwbDQxNHhyWWxNaExsWkp4dEhlRDVYUjc4U1NZRC1YRm5ibFh6VFlDdjZUTGcycmJPd2lxck1wRlRDTHVsMGVyRHpuaEdvVTIwTmRfaWxYMTczbFNuNUhyUXY1NzM5aGRV?oc=5",
+  "names": [],
+  "one_line": "A building collapse investigation in Flatbush triggered a citywide construction crackdown.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:14:51+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Flatbush collapse investigation triggers citywide construction crackdown",
+  "topic": "Flatbush building collapse crackdown",
+  "us": false
+ },
  "fleeming-jenkin-commissioned": {
   "alerted": null,
   "big_sent": false,
@@ -2665,21 +2882,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 137,
+    "hours": 139,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.6,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 234185
+    "views": 234983
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 91,
+    "hours": 93,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 31.7,
+    "ratio": 32.3,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 104550
+    "views": 106374
    }
   ]
  },
@@ -3164,6 +3381,41 @@
   "topic": "Car and tanker motorway crash",
   "us": false
  },
+ "highway-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T17:01:06+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
+   "published": "2026-12-02T15:47:32+00:00",
+   "title": "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
+  "names": [],
+  "one_line": "One person died and the driver was taken into custody following a tractor-trailer crash on Route 109.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:47:32+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
+  "topic": "Fatal tractor-trailer highway crash",
+  "us": true
+ },
  "historic-schooner-nova-scotia": {
   "alerted": null,
   "big_sent": false,
@@ -3404,12 +3656,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 169,
+    "hours": 171,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 81191
+    "views": 81861
    }
   ]
  },
@@ -3517,12 +3769,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 73,
+    "hours": 75,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 6.8,
+    "ratio": 6.9,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 127109
+    "views": 129129
    }
   ]
  },
@@ -4501,15 +4753,16 @@
   "headlines": [
    "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
    "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
-   "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For"
+   "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
+   "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-02T15:16:12+00:00",
+  "last_seen": "2026-12-02T17:01:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVJBYzlPaTBLTWJ0RnVUWEtVY1hURVNkTUFaN3gyellfSDU4N1VzY3VURXZuQ2kyRW5oNnc3bkRwTlMxY2hva2ItY0x5LVk1SFlFeTdGVXVtTTB1TXN0cEFBaDBsT2ktbHlXbDN4UGtWWWoxNU1ZUVVNcmp4eVVhN3UzTkI5TFJJVUhTa1JQUnBfdk1zcWJPQXo2RktJY3dQemx1N3VzMFdMMy1XeE9xNmVzVFNEaWdHVmdqSEJleElHZC1RWVQwejJncw?oc=5",
-   "published": "2026-12-02T14:03:37+00:00",
-   "title": "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTjZVc19KRlpJdkZ2X0tnZ0J1RUlUejFoenpFVnQ2Z0RwejRwR1RCQ1lUOFdHUlMxMXpwc2dveXpGdDAwRnR6R0F1SEtIQ1JoWUoyZlVVWGFqUXZLTjNjNWdEd004LWVLbTd6bTZwTW5yeGl6X2hvTDkwV1NoYlFaS2pVOHVUeW1jaWwxaUJNUVhnTUU5eS1CQS1xWTIxQ1hSbktjQUo1aFNtdFdyTElQUGNjOXk2YnFLcjVDX2FUWmdUQ0ZraEY4X0Z3?oc=5",
+   "published": "2026-12-02T14:40:33+00:00",
+   "title": "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVJBYzlPaTBLTWJ0RnVUWEtVY1hURVNkTUFaN3gyellfSDU4N1VzY3VURXZuQ2kyRW5oNnc3bkRwTlMxY2hva2ItY0x5LVk1SFlFeTdGVXVtTTB1TXN0cEFBaDBsT2ktbHlXbDN4UGtWWWoxNU1ZUVVNcmp4eVVhN3UzTkI5TFJJVUhTa1JQUnBfdk1zcWJPQXo2RktJY3dQemx1N3VzMFdMMy1XeE9xNmVzVFNEaWdHVmdqSEJleElHZC1RWVQwejJncw?oc=5",
   "names": [
@@ -4527,6 +4780,11 @@
     "published": "2026-12-02T14:03:37+00:00",
     "source": "Speaks Media",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T14:40:33+00:00",
+    "source": "Speaks Media",
+    "trade": false
    }
   ],
   "score": 95,
@@ -4541,12 +4799,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 159,
+    "hours": 161,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.2,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1299849
+    "views": 1305329
    }
   ]
  },
@@ -5173,6 +5431,74 @@
   "topic": "Obituary",
   "us": true
  },
+ "oceania-arietta-steel-cutting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Oceania Cruises Cuts Steel for Sonata-Class Arietta"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceania-cruises-cuts-steel-for-sonata-class-arietta/",
+   "published": "2026-12-02T15:21:10+00:00",
+   "title": "Oceania Cruises Cuts Steel for Sonata-Class Arietta"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceania-cruises-cuts-steel-for-sonata-class-arietta/",
+  "names": [
+   "Gianluca Catalan"
+  ],
+  "one_line": "Oceania Cruises cut steel for the new Sonata-class cruise ship Oceania Arietta at Fincantieri's Genoa Sestri Shipyard.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:21:10+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Oceania Cruises Cuts Steel for Sonata-Class Arietta",
+  "topic": "Oceania Arietta steel cutting",
+  "us": true
+ },
+ "olc-cruise-engineer-jobs": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdqWEc0Q1BIbi1IRGZOakFUUDdIc3FGcUVIZGxRT0UwamJvY25ZdjduZGZjOFNlMFJRQzdBLU1FdFRZdUZZSjVfOHIwZS14QlBScF9PdFpsZ1Z6MWlZOUNiSjZiRFN0c0o0alJRaDRab2owRWlVUW42TmFJeUVaZzQ0VG1MZ013NVY4aTVpRUpwOW8?oc=5",
+   "published": "2026-12-02T16:41:19+00:00",
+   "title": "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdqWEc0Q1BIbi1IRGZOakFUUDdIc3FGcUVIZGxRT0UwamJvY25ZdjduZGZjOFNlMFJRQzdBLU1FdFRZdUZZSjVfOHIwZS14QlBScF9PdFpsZ1Z6MWlZOUNiSjZiRFN0c0o0alJRaDRab2owRWlVUW42TmFJeUVaZzQ0VG1MZ013NVY4aTVpRUpwOW8?oc=5",
+  "names": [],
+  "one_line": "OLC opened cruise engineer job applications with new hires starting in April 2027.",
+  "recent": [
+   {
+    "published": "2026-12-02T16:41:19+00:00",
+    "source": "BlogMickey.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "BlogMickey.com"
+  ],
+  "title": "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027",
+  "topic": "Cruise engineer jobs opening",
+  "us": true
+ },
  "oldest-shipwreck-dokos": {
   "alerted": null,
   "big_sent": false,
@@ -5552,6 +5878,39 @@
   "topic": "Flooded public works house",
   "us": false
  },
+ "progreso-christmas-cruises-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Which Cruise Ships Visit Progreso Over Christmas 2026?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpvUFRaTGtrNjh2WmRRcGdXb19taUhLWm5MdUZCY2FNc182V1BPa3daNWtJWDVZSDZDMVlaZUhCbHJBYTFoWnRaNm45UXpibEFKcXJsLUt4ck5GcGx6MWpDTGQ4YXdPV243cTNXQlI4RWZ4czF0Z0FudVZmd202cl9rVFVBUnM2?oc=5",
+   "published": "2026-12-02T16:20:25+00:00",
+   "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpvUFRaTGtrNjh2WmRRcGdXb19taUhLWm5MdUZCY2FNc182V1BPa3daNWtJWDVZSDZDMVlaZUhCbHJBYTFoWnRaNm45UXpibEFKcXJsLUt4ck5GcGx6MWpDTGQ4YXdPV243cTNXQlI4RWZ4czF0Z0FudVZmd202cl9rVFVBUnM2?oc=5",
+  "names": [],
+  "one_line": "An overview details which cruise ships are scheduled to visit Progreso over Christmas 2026.",
+  "recent": [
+   {
+    "published": "2026-12-02T16:20:25+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?",
+  "topic": "Christmas cruises to Progreso",
+  "us": true
+ },
  "psa-mol-singapore-roro": {
   "alerted": null,
   "big_sent": false,
@@ -5881,6 +6240,33 @@
   "topic": "Road accident and cash looting",
   "us": false
  },
+ "rocky-statue-winter-gear": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Local textile artists dress Philadelphia’s Rocky statue in winter gear"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TlZoR01QZDNIYjJRUFpmdFVHU01MZ3JER21ZRTZyUld3eVE2TkZITHhtSVhmNE9UXzdHM2tDSmJwdFVrVDdhMVlteHRFd3g4cENOdTlLNWZwVjRT0gFiQVVfeXFMUHFxNC1wd0ZfZDl0VEtSV083VWtkR3FjaW1ndWRWSGlyMml1eTBpeGVncEN6ZEN1RnQzZjFaOFVXS3hfSkU3THpyRFBWWHRqYjZhZ3NINUtsTmhVVG1OLXh1SWc?oc=5",
+   "published": "2026-12-02T03:22:44+00:00",
+   "title": "Local textile artists dress Philadelphia’s Rocky statue in winter gear"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TlZoR01QZDNIYjJRUFpmdFVHU01MZ3JER21ZRTZyUld3eVE2TkZITHhtSVhmNE9UXzdHM2tDSmJwdFVrVDdhMVlteHRFd3g4cENOdTlLNWZwVjRT0gFiQVVfeXFMUHFxNC1wd0ZfZDl0VEtSV083VWtkR3FjaW1ndWRWSGlyMml1eTBpeGVncEN6ZEN1RnQzZjFaOFVXS3hfSkU3THpyRFBWWHRqYjZhZ3NINUtsTmhVVG1OLXh1SWc?oc=5",
+  "names": [],
+  "one_line": "Local textile artists dressed Philadelphia's Rocky statue in winter gear.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Local textile artists dress Philadelphia’s Rocky statue in winter gear",
+  "topic": "Philadelphia Rocky statue dressed",
+  "us": true
+ },
  "rostock-bunkering-oil-spill": {
   "alerted": null,
   "big_sent": false,
@@ -5934,6 +6320,39 @@
   "title": "Royal Caribbean: Nearly 15% of 2026 China Homeport Guests Sourced Internationally",
   "topic": "Royal Caribbean China international guests",
   "us": false
+ },
+ "royal-caribbean-worker-rage-quit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:36+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "fresh_news",
+  "last_seen": "2026-12-02T17:01:36+00:00",
+  "link": "https://youtu.be/eWvKLcIE1FY",
+  "names": [
+   "Jo’Siah Shon",
+   "Mariner of the Seas"
+  ],
+  "one_line": "A Royal Caribbean entertainer speaks out about unpaid wages and living conditions aboard Mariner of the Seas after quitting.",
+  "recent": [],
+  "score": 74,
+  "sources": [],
+  "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
+  "topic": "Royal Caribbean worker rage quits",
+  "us": false,
+  "yt": [
+   {
+    "channel": "The Shiplife ",
+    "hours": 20,
+    "id": "eWvKLcIE1FY",
+    "published": "2026-12-01T20:04:01+00:00",
+    "ratio": 1.3,
+    "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
+    "views": 63452
+   }
+  ]
  },
  "russian-tanker-dardanelles": {
   "alerted": "2026-12-02T12:20:38+00:00",
@@ -6234,12 +6653,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 123,
+    "hours": 125,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 267316
+    "views": 268262
    }
   ]
  },
@@ -6298,6 +6717,39 @@
   "title": "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
   "topic": "Ship rams fishing boat",
   "us": false
+ },
+ "small-business-feature": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T17:01:06+00:00",
+  "headlines": [
+   "Buying Black: Sugarlish Cookies"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T17:01:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQVlzRHNfQWJxakdKcWhMN3VBbkNCSTJXakQ5M1g1QlZfR2ExY1lGemNLSEdYc0JVM3FqekhFa3E4LWtpVTRXSlFoMGxzWUJZQ00zcU01aU9hcGM50gFiQVVfeXFMTUU1R1FfWTBTMW5iTzhxWnFXcWdmM2FrdXEtemlFUU1ha0pGc2Y2ZUtZWnBYZllzQTJYcFFobDJUMGNMSHpyYTRZcFc2RXlMU2dkVTdZU0dlaWNuNkhtOVhfSXc?oc=5",
+   "published": "2026-12-02T16:15:15+00:00",
+   "title": "Buying Black: Sugarlish Cookies"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQVlzRHNfQWJxakdKcWhMN3VBbkNCSTJXakQ5M1g1QlZfR2ExY1lGemNLSEdYc0JVM3FqekhFa3E4LWtpVTRXSlFoMGxzWUJZQ00zcU01aU9hcGM50gFiQVVfeXFMTUU1R1FfWTBTMW5iTzhxWnFXcWdmM2FrdXEtemlFUU1ha0pGc2Y2ZUtZWnBYZllzQTJYcFFobDJUMGNMSHpyYTRZcFc2RXlMU2dkVTdZU0dlaWNuNkhtOVhfSXc?oc=5",
+  "names": [],
+  "one_line": "A local television segment highlights a Philadelphia cookie business.",
+  "recent": [
+   {
+    "published": "2026-12-02T16:15:15+00:00",
+    "source": "FOX 29 Philadelphia",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Buying Black: Sugarlish Cookies",
+  "topic": "Local cookie business spotlight",
+  "us": true
  },
  "small-island-community-feature": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-02T15:16:12+00:00",
    "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
    "topic": "Cargo ship aground off Istanbul"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxNFRfb1c5YUV1V2c2d0RZTl9Jc0locllhQUtEYmRaNGM4aF9PazFqNkNzWFV2djFwU3h1LVU0WXk4WXVkNlU5bUNraWJLMzhfSHhsaWhTckM2aXZSRllMc3lXLTJkMGRzYnpMajYzY2YxaVlseVJF?oc=5",
+   "story": "anzali-port-ship-sinks",
+   "time": "2026-12-02T17:01:06+00:00",
+   "title": "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast",
+   "topic": "Cargo ship sinks off Iran port"
   }
  ],
  "blocked": [
@@ -193,6 +200,21 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: Which Liberty Ships Can Still Put to Sea?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin invasion of NATO ally Estonia would fail within 72 hours… but incur huge British army losses, war game reveals"
+  },
+  {
+   "conf": 90,
+   "reason": "Armed attack on a Russian cargo ship linked to sanctions and conflict zone shipping",
+   "title": "Russian cargo ship Baltic Leader presumed sunk off Egypt after reporting an armed attack"
+  },
+  {
+   "conf": 85,
+   "reason": "NATO meeting and sanctions against Russian satellite/space network linked to the Ukraine war",
+   "title": "Ed Miliband arrives in Brussels for NATO meeting as UK becomes first member of the alliance to sanction Russia's answer to Starlink, Rassvet"
   }
  ],
  "items": [
@@ -1406,6 +1428,139 @@
    "story": "kairos-sailors-evacuation",
    "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oceania-arietta-steel-cutting",
+   "title": "Oceania Cruises Cuts Steel for Sonata-Class Arietta",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "olc-cruise-engineer-jobs",
+   "title": "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "progreso-christmas-cruises-2026",
+   "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "anzali-port-ship-sinks",
+   "title": "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, bodies of crew member and rescuer found",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "anzali-port-ship-sinks",
+   "title": "Cargo Ship Carrying Russian Corn Sinks Off Iran",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "small-business-feature",
+   "title": "Buying Black: Sugarlish Cookies",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "rocky-statue-winter-gear",
+   "title": "Local textile artists dress Philadelphia’s Rocky statue in winter gear",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-tragedy-child",
+   "title": "Texas man accused of sex trafficking missing teen, 2 others at Delaware hotel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "highway-truck-crash",
+   "title": "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "animal-abuse-investigation",
+   "title": "Footage of animal abuse allegedly in Irish greyhound facility being investigated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "flatbush-collapse-investigation",
+   "title": "Flatbush collapse investigation triggers citywide construction crackdown",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cabo-rojo-cruise-arrival",
+   "title": "The largest cruise ship in the world arrives this Thursday in Cabo Rojo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dating-gossip-column",
+   "title": "Claire was turned off by date Chris. Read her brutal opinions on him",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "death-row-inmate-update",
+   "title": "Death row inmate Christa Pike moved out of solitary confinement after surviving botched execution",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-tragedy-sydney",
+   "title": "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "crystal-symphony-serenity-meeting",
+   "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter",
+   "us": true
   }
  ],
  "learned": [
@@ -1446,6 +1601,13 @@
    "news_lead_hours": 300,
    "story": "french-navy-narco-sub",
    "video": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard"
+  },
+  {
+   "first_outlets": [],
+   "known_before_video": false,
+   "news_lead_hours": null,
+   "story": "royal-caribbean-worker-rage-quit",
+   "video": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship"
   }
  ],
  "morning_sent": true,
