@@ -335,6 +335,8 @@ def remember(it, c, hot_key):
         s["brk_at"] = iso(NOW); s["brk_score"] = max(s.get("brk_score", 0), c["score"])  # a fresh breaking report
     s["names"] = list(dict.fromkeys(str_names(s["names"]) + c["names"]))[:6]
     s["headlines"] = (s["headlines"] + [it["title"]])[-6:]
+    if not s.get("latest") or it["published"] >= s["latest"]["published"]:  # the newest development, with its date
+        s["latest"] = {"title": it["title"], "link": it["link"], "published": it["published"]}
     stories[key] = s
     save("stories.json", stories)
     if c["score"] >= CFG["hot_min_score"]:
@@ -466,27 +468,71 @@ def channel_median(cid, cache):
     cache[cid] = {"median": med, "subs": subs, "at": iso(NOW)}
     return med, subs
 
-def yt_line(query, day):
-    if not os.environ.get("YOUTUBE_API_KEY") or day["yt_searches"] >= CFG["youtube_max_searches_per_day"]:
-        return "▶ (YouTube check skipped)"
+def dm(x):
+    """'25 Oct' (adds the year when it is not this year)."""
+    d = (parse(x) if isinstance(x, str) else x).astimezone(TZ)
+    return f"{d.day} {d.strftime('%b')}" + ("" if d.year == NOW.astimezone(TZ).year else f" {d.year}")
+
+def story_start(st):
+    """When the story really began: the start of its main wave of news reports in the last 12 months (Google News).
+    The day WE first saw a story says nothing: an October accident can reach us in December through a follow-up."""
+    names = str_names(st.get("names"))[:2]
+    q = " ".join(f'"{n}"' for n in names) or str(st.get("topic") or "")
+    if not q: return None
+    q += " after:" + (NOW - timedelta(days=365)).date().isoformat()
+    try:
+        r = requests.get("https://news.google.com/rss/search?q=" + urllib.parse.quote_plus(q) + "&hl=en-US&gl=US&ceid=US:en",
+                         headers=UA, timeout=25)
+        if r.status_code != 200: return None
+        ds = sorted(datetime(*x.published_parsed[:6], tzinfo=timezone.utc)
+                    for x in feedparser.parse(r.content).entries if x.get("published_parsed"))
+    except Exception as ex:
+        print("story_start fail", ex); return None
+    if len(ds) < 3: return None
+    # The busiest 3 days = the story's main wave; walk back from there while reports are at most 4 days apart.
+    # (The plain earliest article is often an unrelated older event with the same words.)
+    n = max(range(len(ds)), key=lambda i: sum(1 for x in ds[i:] if x - ds[i] <= timedelta(days=3)))
+    while n > 0 and ds[n] - ds[n - 1] <= timedelta(days=4): n -= 1
+    return iso(min(ds[n], NOW))
+
+def yt_check(st, query, day):
+    """Biggest YouTube videos on this story since it began (not only the last days). None = check not done."""
+    if not os.environ.get("YOUTUBE_API_KEY") or day["yt_searches"] >= CFG["youtube_max_searches_per_day"]: return None
+    start = parse(st["started"]) - timedelta(days=2) if st.get("started") else NOW - timedelta(days=30)
+    start = max(start, NOW - timedelta(days=365))
     try:
         day["yt_searches"] += 1
-        res = yt("search", part="id", q=query, type="video", order="relevance", maxResults=10,
-                 publishedAfter=iso(NOW - timedelta(hours=72)).replace("+00:00", "Z"), relevanceLanguage="en")
+        res = yt("search", part="id", q=query, type="video", order="relevance", maxResults=25,
+                 publishedAfter=iso(start).replace("+00:00", "Z"), relevanceLanguage="en")
         ids = [x["id"]["videoId"] for x in res.get("items", [])]
-        if not ids: return "▶ No videos yet — open field"
-        v = max(yt("videos", part="statistics,snippet", id=",".join(ids))["items"],
-                key=lambda x: int(x["statistics"].get("viewCount", 0)))
-        views = int(v["statistics"].get("viewCount", 0))
-        if views < 5000: return "▶ No big videos yet — open field"
-        hrs = max(1, int((NOW - parse(v["snippet"]["publishedAt"].replace("Z", "+00:00"))).total_seconds() // 3600))
-        cache = load("yt_channels.json", {})
-        med, subs = channel_median(v["snippet"]["channelId"], cache)
-        save("yt_channels.json", cache)
-        out = f" · ×{views / med:.0f} outlier" if med and views / med >= 1.5 else ""
-        return f"▶ {k(views)} views in {hrs}h · {e(v['snippet']['channelTitle'])} ({k(subs)}){out}"
+        names = [n.lower() for n in str_names(st.get("names"))]
+        out = []
+        for v in (yt("videos", part="statistics,snippet", id=",".join(ids))["items"] if ids else []):
+            sn = v["snippet"]; text = (sn.get("title", "") + " " + sn.get("description", "")).lower()
+            if names and not any(n in text for n in names): continue  # a search can return unrelated big videos
+            out.append({"id": v["id"], "title": sn.get("title", ""), "channel": sn.get("channelTitle", ""),
+                        "views": int(v["statistics"].get("viewCount", 0)),
+                        "published": sn["publishedAt"].replace("Z", "+00:00")})
+        return sorted(out, key=lambda x: -x["views"])[:5]
     except Exception as ex:
-        print("youtube error", ex); return "▶ (YouTube check failed)"
+        print("youtube error", ex); return None
+
+def yt_videos(st):
+    """Search results + what the competitor watch already recorded, biggest first, no doubles."""
+    seen, out = set(), []
+    for v in sorted((st.get("ytc") or {}).get("videos", []) + [y for y in st.get("yt", []) if y.get("published")],
+                    key=lambda x: -x.get("views", 0)):
+        if v.get("id") in seen: continue
+        seen.add(v.get("id")); out.append(v)
+    return out
+
+def yt_text(st):
+    vids = [v for v in yt_videos(st) if v["views"] >= 5000]
+    if not vids:
+        return "▶ No big videos yet — open field" if st.get("ytc") or st.get("yt") else "▶ (YouTube check not done)"
+    return "▶ On YouTube: " + " · ".join(
+        f'<a href="https://youtu.be/{v["id"]}">{k(v["views"])}</a> {e(v["channel"])}, {dm(v["published"])}' for v in vids[:2]) \
+        + (f" · +{len(vids) - 2} more" if len(vids) > 2 else "")
 
 # ---------- morning ----------
 RANK = """You pick today's video topics for a US YouTube channel about maritime news. Today is {today}.
@@ -505,14 +551,18 @@ now but no competitor video is an open field: say so.
 Rules:
 - Pick at most 3, best first. Rank old and new together by eff and real value. Never push weak news just because
   it is new. If nothing is strong (eff below about 50), pick fewer.
-- label: "NEW" (first seen in the last 24 h), "UPDATE" (older or hot story with a new development),
-  "STILL BEST" (older story that still beats today's news, nothing new), "SERIES" (the channel already posted on it).
+- "started" = the date the story really began (first news reports). "first_seen" is only when we noticed it and
+  proves nothing. "latest_news" = the newest headline with its date. "youtube" = the biggest videos already made on
+  it, with dates.
+- A story that started more than 7 days ago and already has a big YouTube video is NOT a pick, unless latest_news
+  is a real new development (investigation report, arrest, verdict, salvage, new footage). A ship simply returning
+  to service, an anniversary or a recap is not a development: leave such stories out.
 - posted: how many of the channel's uploads cover this story (0 if none). If posted > 0, the angle MUST be new
   (new facts, backstory, investigation, what happens next, a similar past disaster). If no new angle is left, skip it.
 - why: one short line. angle: one short line. yt_query: 3-6 words to search YouTube for this story.
 - also: up to 3 other notable stories, each one short line (max 12 words), not war, not the picks.
 
-Return JSON: {{"picks":[{{"key":"...","label":"...","posted":0,"why":"...","angle":"...","yt_query":"..."}}],
+Return JSON: {{"picks":[{{"key":"...","posted":0,"why":"...","angle":"...","yt_query":"..."}}],
 "also":["..."]}}"""
 
 def run_morning(send=True, force=False):
@@ -534,9 +584,21 @@ def run_morning(send=True, force=False):
         print("uploads feed fail", ex); up = []
     uploads = "\n".join(f"- {x.get('title', '')} ({x.get('published', '')[:10]})" for x in up) or "(none)"
     picks, also = [], []
+    hot = load("hot_stories.json", {})
+    for key, s in cands[:6]:  # real start date + what YouTube already has, for the strongest candidates only
+        h = hot.get(s.get("hot") or key)
+        if "started" not in s: s["started"] = (h or {}).get("started") or story_start(s)
+        if h is not None and s.get("started") and not h.get("started"): h["started"] = s["started"]
+        if not s.get("ytc") or NOW - parse(s["ytc"]["at"]) > timedelta(hours=20):
+            vids = yt_check(s, " ".join(str_names(s.get("names"))[:2]) or s["topic"], day)
+            if vids is not None: s["ytc"] = {"at": iso(NOW), "videos": vids}
+    save("hot_stories.json", hot); save("stories.json", stories)
     if cands:
         ctext = "\n".join(json.dumps({"key": key, "topic": s["topic"], "title": s["title"], "one_line": s["one_line"],
                                       "score": s["score"], "eff": s["eff"], "first_seen": s["first_seen"][:10],
+                                      "started": (s.get("started") or "unknown")[:10],
+                                      "latest_news": f'{(s.get("latest") or {}).get("title", s["title"])} ({(s.get("latest") or {}).get("published", s["last_seen"])[:10]})',
+                                      "youtube": [f'{k(v["views"])} views, {v["channel"]}, {v["published"][:10]}' for v in yt_videos(s)[:3]],
                                       "last_new": s["last_seen"][:16], "sources": len(s["sources"]),
                                       "hot": bool(s.get("hot")), "headlines": s["headlines"][-4:],
                                       "news_outlets_now": len({r["source"] for r in s.get("recent", [])}),
@@ -552,23 +614,26 @@ def run_morning(send=True, force=False):
             also = [a for a in (r.get("also") or []) if isinstance(a, str) and not war(a)][:3]
         except Exception as ex:
             print("AI rank failed:", ex)
-            picks = [{"key": key, "label": "", "why": "", "angle": "", "yt_query": s["topic"]} for key, s in cands[:3]]
+            picks = [{"key": key, "why": "", "angle": ""} for key, s in cands[:3]
+                     if not s.get("started") or NOW - parse(s["started"]) < timedelta(days=7)]
     loc = NOW.astimezone(TZ)
     L = [f"{LABEL} · ☀️ Morning — {loc.strftime('%a')} {loc.day} {loc.strftime('%b')}", ""]
     if picks:
         L.append("🎯 <b>TODAY'S PICKS</b>")
         for n, p in enumerate(picks, 1):
             s = stories[p["key"]]
-            lab = str(p.get("label") or "")
-            if lab == "STILL BEST": lab += f" — since {parse(s['first_seen']).astimezone(TZ).strftime('%-d %b')}"
+            lat = s.get("latest") or {"title": s["title"], "link": s["link"], "published": s["last_seen"]}
+            began = parse(s["started"]) if s.get("started") else None
+            old = bool(began) and NOW - began > timedelta(days=3)
+            fresh_news = NOW - parse(lat["published"]) < timedelta(hours=48)
+            if not began: lab = f"news {dm(lat['published'])} · start date not found"
+            elif not old: lab = f"NEW · {dm(began)}"
+            else: lab = ("UPDATE" if fresh_news else "STILL BEST") + f" · story from {dm(began)} · latest news {dm(lat['published'])}"
             if isinstance(p.get("posted"), int) and p["posted"] > 0: lab += f" · you posted {p['posted']}"
-            L.append(f'{n}. <b><a href="{e(s["link"])}">{e(s["title"])}</a></b>  [{e(lab)}]')
+            head = lat if old else s  # an old story is shown by its newest development, not by the old headline
+            L.append(f'{n}. <b><a href="{e(head["link"])}">{e(head["title"])}</a></b>  [{e(lab)}]')
             if p.get("why") or p.get("angle"): L.append(f"   Why: {e(p.get('why'))}   Angle: {e(p.get('angle'))}")
-            if s.get("yt"):
-                y = s["yt"][0]
-                L.append(f'   ▶ {k(y["views"])} views in {y["hours"]}h · {e(y["channel"])} · ×{y["ratio"]:.0f} their normal')
-            else:
-                L.append("   " + yt_line(str(p.get("yt_query") or s["topic"]), day))
+            L.append("   " + yt_text(s))
     else:
         L.append("🎯 No strong story today.")
     since = NOW - timedelta(hours=24)
@@ -584,7 +649,7 @@ def run_morning(send=True, force=False):
                     and NOW - parse(s["yt"][0]["published"]) < timedelta(days=4)], key=lambda x: -x[1]["yt"][0]["views"])[:3]
     if viral:
         L.append("📺 Viral on YouTube: " + " · ".join(
-            f'<a href="https://youtu.be/{s["yt"][0]["id"]}">{e(s["topic"])}</a> {k(s["yt"][0]["views"])} ×{s["yt"][0]["ratio"]:.0f}'
+            f'<a href="https://youtu.be/{s["yt"][0]["id"]}">{e(s["topic"])}</a> {k(s["yt"][0]["views"])} ×{s["yt"][0]["ratio"]:.0f}, {e(s["yt"][0].get("channel"))}, {dm(s["yt"][0]["published"])}'
             for _, s in viral))
     blocked_24 = len(daily((loc - timedelta(days=1)).date().isoformat())["blocked"]) + len(day["blocked"])
     L.append(f"🛡 Blocked as war: {blocked_24}")

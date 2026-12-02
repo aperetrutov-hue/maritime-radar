@@ -6,7 +6,7 @@ morning_time: "08:45"
 my_channel_id: UCyvtTEPAZf_xDKoJcaj5JbA
 gemini_models: ["gemini-3.5-flash-lite", "gemini-flash-lite-latest"]
 gemini_max_calls_per_day: 400   # free tier allows more; we stay far below
-youtube_max_searches_per_day: 15
+youtube_max_searches_per_day: 30   # 100 quota units each, of 10,000 free a day
 
 alert:
   min_score: 65
