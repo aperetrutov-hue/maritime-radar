@@ -756,6 +756,41 @@
   "topic": "Bodrum cruise port traffic",
   "us": false
  },
+ "british-sub-tanker-collision-gibraltar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T15:16:12+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-02T15:16:12+00:00",
+  "headlines": [
+   "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T15:16:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
+   "published": "2026-12-02T05:15:17+00:00",
+   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
+  "names": [],
+  "one_line": "A British nuclear submarine collided with a tanker near Gibraltar.",
+  "recent": [
+   {
+    "published": "2026-12-02T05:15:17+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
+  "topic": "Nuclear submarine collides with tanker",
+  "us": false
+ },
  "bulgarian-tanker-aground": {
   "alerted": null,
   "big_sent": false,
@@ -991,35 +1026,47 @@
   "us": true
  },
  "cargo-ship-aground-istanbul": {
-  "alerted": null,
+  "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T13:45:16+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-02T15:16:12+00:00",
+  "brk_score": 65,
   "eff": 60,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Cargo ship runs aground off Istanbul coast amid severe storm",
-   "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board"
+   "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
+   "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckNoYjlha20yc2J4eVFnSUZOQkNycWhGVGdOdTk1d0NZaUtaOE84M0xhRnZmcGE3OTFzM2FiUTh2LUVPVXA4ZjJaRV9FRTZGWjI0M05QWTZweWJwTjVveDV3Z3NBUGNYcnVrUjVJYzgzb2o2ZDNvUVVNRnlMQUFfcFBFdTZGdlkzb0ZGeEtPRmcteVhBaFdMTmpHS2RPeVVZTWVDNVk4X0ZzcEU?oc=5",
+  "last_seen": "2026-12-02T15:16:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
+   "published": "2026-12-02T12:54:02+00:00",
+   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
   "names": [],
-  "one_line": "A dry cargo ship sank off the coast of Istanbul with possible Azerbaijani crew on board.",
+  "one_line": "A cargo ship ran aground off Istanbul during a severe storm, leaving ten crew members stranded.",
   "recent": [
    {
     "published": "2026-12-02T11:42:00+00:00",
     "source": "Baku.ws",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T12:54:02+00:00",
+    "source": "Turkish Minute",
+    "trade": false
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "Türkiye Today",
-   "Baku.ws"
+   "Baku.ws",
+   "Turkish Minute"
   ],
-  "title": "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
+  "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
   "topic": "Cargo ship aground off Istanbul",
   "us": false
  },
@@ -3655,6 +3702,41 @@
   "topic": "Italy fines Netflix over David scene",
   "us": false
  },
+ "kairos-sailors-evacuation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-02T15:16:12+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-02T15:16:12+00:00",
+  "headlines": [
+   "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T15:16:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3JldGppS3lGRWhuVTVzVG43dDhORmd2YXBTOWVBTElwMFZncFVjT2QzbzNuVEg2YUlXY0JQQUt6VkZTSzdZQ3RyZ0dTQU1JQkZIZ3AwYkxURDUxNUxZQ3p4WHYwWGhNWVQ2SEtqOEpjTWpPY2pfWG03OFRjTkxXZTB3VWlYTFFYWWgxNUdaZkl3WjVQc2R6SGN1dDlzTUVDSHhwdEtmbTlnQVgxQ0wzVg?oc=5",
+   "published": "2026-12-02T13:26:00+00:00",
+   "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3JldGppS3lGRWhuVTVzVG43dDhORmd2YXBTOWVBTElwMFZncFVjT2QzbzNuVEg2YUlXY0JQQUt6VkZTSzdZQ3RyZ0dTQU1JQkZIZ3AwYkxURDUxNUxZQ3p4WHYwWGhNWVQ2SEtqOEpjTWpPY2pfWG03OFRjTkxXZTB3VWlYTFFYWWgxNUdaZkl3WjVQc2R6SGN1dDlzTUVDSHhwdEtmbTlnQVgxQ0wzVg?oc=5",
+  "names": [],
+  "one_line": "Preparations are underway to evacuate two sailors from the vessel Kairos.",
+  "recent": [
+   {
+    "published": "2026-12-02T13:26:00+00:00",
+    "source": "Fakti.bg",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Fakti.bg"
+  ],
+  "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg",
+  "topic": "Sailors evacuation from vessel Kairos",
+  "us": false
+ },
  "kansas-city-highway-closures": {
   "alerted": null,
   "big_sent": false,
@@ -4418,30 +4500,42 @@
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
    "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
-   "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat"
+   "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
+   "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYThyYmRZcEV3bTRWMTM0M3BieWNPX1NEdWVYeGE4eDllYlYwc0YzYVdqU1FwZDVHR0NvU3Fud2hXOG81OFdyQlNjaUJZRGgyekhZZmcwcDdDU0tZWF95NmxXbWdtY0cxY29HZUlSeWtXam40NzlJWUpPamhLWlRGUGo0ZjFRRGw4cXBaUTVQZw?oc=5",
+  "last_seen": "2026-12-02T15:16:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVJBYzlPaTBLTWJ0RnVUWEtVY1hURVNkTUFaN3gyellfSDU4N1VzY3VURXZuQ2kyRW5oNnc3bkRwTlMxY2hva2ItY0x5LVk1SFlFeTdGVXVtTTB1TXN0cEFBaDBsT2ktbHlXbDN4UGtWWWoxNU1ZUVVNcmp4eVVhN3UzTkI5TFJJVUhTa1JQUnBfdk1zcWJPQXo2RktJY3dQemx1N3VzMFdMMy1XeE9xNmVzVFNEaWdHVmdqSEJleElHZC1RWVQwejJncw?oc=5",
+   "published": "2026-12-02T14:03:37+00:00",
+   "title": "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVJBYzlPaTBLTWJ0RnVUWEtVY1hURVNkTUFaN3gyellfSDU4N1VzY3VURXZuQ2kyRW5oNnc3bkRwTlMxY2hva2ItY0x5LVk1SFlFeTdGVXVtTTB1TXN0cEFBaDBsT2ktbHlXbDN4UGtWWWoxNU1ZUVVNcmp4eVVhN3UzTkI5TFJJVUhTa1JQUnBfdk1zcWJPQXo2RktJY3dQemx1N3VzMFdMMy1XeE9xNmVzVFNEaWdHVmdqSEJleElHZC1RWVQwejJncw?oc=5",
   "names": [
    "Atlantic Asphalt",
    "American Heritage"
   ],
-  "one_line": "US honors first responders who saved nearly 200 people after a tanker sank a river cruise ship.",
+  "one_line": "An asphalt tanker collided with a river cruise ship in New Orleans, resulting in dozens hospitalized and all passengers accounted for.",
   "recent": [
    {
     "published": "2026-12-02T12:28:06+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T14:03:37+00:00",
+    "source": "Speaks Media",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 95,
   "sources": [
    "Marine Insight",
-   "NTD News"
+   "NTD News",
+   "Speaks Media"
   ],
-  "title": "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
+  "title": "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
   "topic": "Tanker allision with river cruise ship",
   "us": true,
   "yt": [

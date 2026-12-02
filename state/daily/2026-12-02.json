@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-02T13:45:16+00:00",
    "title": "Hong Kong high-speed ferry collides with floating drydock, 22 injured",
    "topic": "Hong Kong ferry drydock collision"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
+   "story": "cargo-ship-aground-istanbul",
+   "time": "2026-12-02T15:16:12+00:00",
+   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
+   "topic": "Cargo ship aground off Istanbul"
   }
  ],
  "blocked": [
@@ -1371,6 +1378,34 @@
    "story": "crystal-symphony-serenity-meeting",
    "title": "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "british-sub-tanker-collision-gibraltar",
+   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "kairos-sailors-evacuation",
+   "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg",
+   "us": false
   }
  ],
  "learned": [
