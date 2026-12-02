@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -304,6 +304,11 @@
    "conf": 85,
    "reason": "Connected to war-linked sanctions on Russian fuel and shadow fleet tanker movements.",
    "title": "Trump’s Russian Diesel Deal Falters as Tanker Sails Away From U.S."
+  },
+  {
+   "conf": 90,
+   "reason": "checks video involving Iran and a US fighter jet",
+   "title": "Does the Video Show Iran Targeting a U.S. Fighter Jet?"
   }
  ],
  "items": [
@@ -2097,6 +2102,20 @@
    "score": 10,
    "story": "road-tanker-accident-india",
    "title": "Student among 11 killed after tanker overturns on autorickshaw in Jharkhand",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "small-business-feature",
+   "title": "Belgian base jumper reveals terrifying footage of botched Auckland stunt",
    "us": false
   }
  ],

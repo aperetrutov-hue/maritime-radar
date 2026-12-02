@@ -1523,18 +1523,19 @@
   "alerted": "2026-12-02T17:41:33+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T17:41:33+00:00",
+  "brk_at": "2026-12-02T19:56:43+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-02T17:41:33+00:00",
   "headlines": [
-   "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing"
+   "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
+   "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea"
   ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:41:33+00:00",
+  "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
+  "last_seen": "2026-12-02T19:56:43+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
-   "published": "2026-12-02T17:22:53+00:00",
-   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVN6VVR4cTFfRFlXRHN5SDVvSjg0X2lENlo2U0dYNkpWSnlaZFd4aXo2VFQ1UHhRdkxKTkN1Q1g0dnRYTGZZaXlNNjNrckFpSTBVREVndVJLTVVvTVJiZHFRMWU4VUN0U2FuY0ZVT0FFQVpRSXd0c2IwYy1JTUQzT3JfeVh5VGl1WUQ5d1l1eXVsTDdUd3pyNDdoMENmS0Y4QUViTE9B0gGuAUFVX3lxTE1LLUtsVUlOOHBkUklrUktPVUFqOE9ERlFLYUItZmt6SUZsLXdOaGZGODZOTzBUdS1WY1AtZEcyZER0T21RS2U2S0VNYU5OSWFkMTI2eHRubjdqendxMGtyWWc5U3ZEWDVpdkhxTzFlU0hpSDJjUnkzRXhEM1h1a3ZnM2pKd0hjblNTWTl3ZFdpVlZlempOdnRKdGNPTWhieTF0U3Y3WDFOSGVRWm9WZw?oc=5",
+   "published": "2026-12-02T19:38:48+00:00",
+   "title": "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea"
   },
   "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
   "names": [],
@@ -1544,11 +1545,17 @@
     "published": "2026-12-02T17:22:53+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T19:38:48+00:00",
+    "source": "NDTV",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "NDTV"
   ],
   "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
   "topic": "Iranian cargo ship sinks in Caspian Sea",
@@ -7543,10 +7550,11 @@
   "headlines": [
    "Buying Black: Sugarlish Cookies",
    "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
-   "Iraqi diplomat held in Texas on charge of soliciting a minor online"
+   "Iraqi diplomat held in Texas on charge of soliciting a minor online",
+   "Belgian base jumper reveals terrifying footage of botched Auckland stunt"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:51:31+00:00",
+  "last_seen": "2026-12-02T19:56:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0lnRkdxRVhGZG9vRkJSOU9oZ1RMMldmRUF6WFlHaE5FVW42Z0c0WTJjbHkxLVFYWnl6THl2UWFmRGV4WU9sQlA2a2Y4QUZhVENrVU15R3RGbVhxUi1oVTRJS0E5MFJXTHQwT2x4S3dzZDc1Vy1xV3FGZGg0ZWJUSXZPOEplbUh4NWdJN01VaXNzd0hxTTNuS25uRnh5MkRFQVFMSFdMS1c3eGlsR24xN2tWOFJyUQ?oc=5",
    "published": "2026-12-02T16:25:47+00:00",
@@ -7576,7 +7584,8 @@
   "sources": [
    "FOX 29 Philadelphia",
    "Irish Independent",
-   "The Insight International"
+   "The Insight International",
+   "Newstalk ZB"
   ],
   "title": "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
   "topic": "Local cookie business spotlight",
