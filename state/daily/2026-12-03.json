@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
  "blocked": [
   {
@@ -120,6 +120,20 @@
    "score": 70,
    "story": "dali-key-bridge",
    "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ups-pokemon-card-theft",
+   "title": "UPS worker charged for Pokémon card theft",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "Memorial to honor Ghost Ship victims 10 years after fire killed 36 people in Oakland",
    "us": true
   }
  ],
