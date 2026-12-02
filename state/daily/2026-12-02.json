@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
@@ -35,6 +35,13 @@
    "time": "2026-12-02T17:41:33+00:00",
    "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
    "topic": "Iranian cargo ship sinks in Caspian Sea"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXQ5R1JzY2VMZUVLdnlmdG42N2dTeFluMExkdkwzeWhHTmtGOFV1RWtfR3ZBOWRSOW5Jb0VqcDE0ZnFYamJiYXJocWthVTZlY3BNRVVKek1IQUJELXQwZmNtVENKR0RBa0xHVkVleEhCOURZQS1PSncwSUNhM0x5ZVRoMnBEdmVuUmNGeTNyQkJsS0xPRkFZ?oc=5",
+   "story": "msc-poesia",
+   "time": "2026-12-02T19:26:30+00:00",
+   "title": "Belize welcomes MSC Poesia on inaugural visit",
+   "topic": "MSC Poesia visits Belize"
   }
  ],
  "blocked": [
@@ -267,6 +274,21 @@
    "conf": 85,
    "reason": "disputed waters geopolitical tension",
    "title": "Chinese research vessel on 6th day inside PH EEZ — PCG"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "GasLog LNG carrier ‘targeted in a projectile attack’ in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks"
+  },
+  {
+   "conf": 80,
+   "reason": "Movement of Russian diesel tanker linked to international sanctions and trade restrictions.",
+   "title": "Last Tanker Carrying Russian Diesel Heads Away from US Coast"
   }
  ],
  "items": [
@@ -1921,6 +1943,97 @@
    "story": "orca-health-checks-drone-dog",
    "title": "Scientists Are Using a Drone and a Poop-Sniffing Dog to Check on Endangered Orcas",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carnival-itinerary-change",
+   "title": "Christmas Market Cruise Hit by Ship Swap Days Before Departure Despite Recent Rain",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "anzali-port-ship-sinks",
+   "title": "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "anzali-port-ship-sinks",
+   "title": "Ship With Russian Corn Sinks Near Iran Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "imo-false-flags-fraud",
+   "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-truck-crash",
+   "title": "Odalis Fernandez Rodriguez charged with driving while ability impaired in fatal North Lindenhurst crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "singapore-ship-arrests",
+   "title": "Chemical Tanker and Bulker Arrested in Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "Revisiting the site of the deadly Ghost Ship fire 10 years later",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "equinor-deepsea-atlantic",
+   "title": "Equinor Exercises Additional Well Option for Deepsea Atlantic Rig",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-world-asia-naming",
+   "title": "MSC World Asia Begins Inaugural Mediterranean Cruise Season From Barcelona on December 4",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-poesia",
+   "title": "Belize welcomes MSC Poesia on inaugural visit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "virgin-voyages-record-bookings",
+   "title": "Virgin Voyages Posts Best Month Ever as Bookings Rise 27% and Revenue Climbs 31%",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "buenavista-judicial-release",
+   "title": "Corazul Cancels Another Sailing Despite Partial Release of Buenavista",
+   "us": false
   }
  ],
  "learned": [

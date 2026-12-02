@@ -351,39 +351,31 @@
   "alerted": "2026-12-02T17:01:06+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-02T17:01:06+00:00",
+  "brk_at": "2026-12-02T19:26:30+00:00",
   "brk_score": 68,
   "eff": 62,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Iranian cargo ship sinks in Caspian Sea, 11 missing",
-   "Ship Carrying Russian Corn Sinks Near Iran's Anzali Port",
    "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast",
    "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
    "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, bodies of crew member and rescuer found",
-   "Cargo Ship Carrying Russian Corn Sinks Off Iran"
+   "Cargo Ship Carrying Russian Corn Sinks Off Iran",
+   "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing",
+   "Ship With Russian Corn Sinks Near Iran Port"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxNFRfb1c5YUV1V2c2d0RZTl9Jc0locllhQUtEYmRaNGM4aF9PazFqNkNzWFV2djFwU3h1LVU0WXk4WXVkNlU5bUNraWJLMzhfSHhsaWhTckM2aXZSRllMc3lXLTJkMGRzYnpMajYzY2YxaVlseVJF?oc=5",
-   "published": "2026-12-02T16:00:44+00:00",
-   "title": "Cargo ship carrying Russian grain sinks off Iran’s Caspian coast"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVZPdjBhT3dCNGdENG9rSDBnbzhZTjBPOXdPNVBmQ0dDQWl6N0Q5SWlKWVFfYnowSDVxdEROYU5QVXh6OEFzb2c5YUpVak9XVEpUWV9lZjZ6U0pKcVdDRXZlVXB3MmtSV1ZzUjNWcFdtRlkzOXVPVFpyb003UkhvQlVvZm5uSUVDSEhJRnpENUw2a05oS2NNODV6aGNTZzBOa1pzWGxCc0trekdtakt0Zy1yX0Z6dHpBaWJXbw?oc=5",
+   "published": "2026-12-02T17:05:31+00:00",
+   "title": "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing"
   },
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGFpc2Zzd3RtVEd3TFB5a2k3YkdDSnZPcXM0TlpwV0E4VnlmY2xQdlVRelliRnBqclVDcFN2Y2xnUkRLc21EZGN0ZkRSWnBRLVYyeFpUb05UQmtrNmVzR3VhNTZ2NkJqS1dmeXZBQzc4YzhPa0NzRmxoNlk5eElqWGxzSnR1OW9yNzVTSjBwU3gwZDdOR2NjeFJ5VnYxOE5YeW9DTzc4SVI2RC1fSndDRHlOUHVKRVdFdmNkNzVnOVltX2JrYlpIeFJPS1VEcDVrcGRTLWQtQm9pbjFraGRR?oc=5",
-  "names": [],
+  "names": [
+   "Tufan"
+  ],
   "one_line": "One person died and nine were missing after an Iranian cargo ship sank in the Caspian Sea.",
   "recent": [
-   {
-    "published": "2026-12-02T08:06:25+00:00",
-    "source": "Report.az",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T12:38:00+00:00",
-    "source": "Saudi Gazette",
-    "trade": false
-   },
    {
     "published": "2026-12-02T07:45:45+00:00",
     "source": "Arab News PK",
@@ -473,6 +465,16 @@
     "published": "2026-12-02T15:59:24+00:00",
     "source": "SuaraGarut.ID",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T17:05:31+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T15:01:00+00:00",
+    "source": "JFeed",
+    "trade": false
    }
   ],
   "score": 68,
@@ -505,7 +507,8 @@
    "JFeed",
    "Kursiv Media Узбекистан",
    "Apa.az",
-   "SuaraGarut.ID"
+   "SuaraGarut.ID",
+   "Data Portuaria"
   ],
   "title": "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
   "topic": "Corn ship sinks at Iranian port",
@@ -887,6 +890,41 @@
   ],
   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
   "topic": "Nuclear submarine collides with tanker",
+  "us": false
+ },
+ "buenavista-judicial-release": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T19:26:30+00:00",
+  "headlines": [
+   "Corazul Cancels Another Sailing Despite Partial Release of Buenavista"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazul-cancels-another-sailing-despite-partial-release-of-buenavista/",
+   "published": "2026-12-02T19:20:42+00:00",
+   "title": "Corazul Cancels Another Sailing Despite Partial Release of Buenavista"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazul-cancels-another-sailing-despite-partial-release-of-buenavista/",
+  "names": [
+   "Buenavista"
+  ],
+  "one_line": "Corazul Cruceros cancelled another sailing despite the partial judicial release of the cruise ship Buenavista.",
+  "recent": [
+   {
+    "published": "2026-12-02T19:20:42+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Corazul Cancels Another Sailing Despite Partial Release of Buenavista",
+  "topic": "Corazul cruise ship partial release",
   "us": false
  },
  "bulgarian-tanker-aground": {
@@ -1342,17 +1380,30 @@
   "eff": 40,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’"
+   "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’",
+   "Christmas Market Cruise Hit by Ship Swap Days Before Departure Despite Recent Rain"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0JTNzRKLVRuRUtUZE83SHU2VUMwMWV6U25yWG1WZHZTaVFWRlJlVWV3RW1sUV9YYUttOFF4dlkwMGg1ay03Qnd6YXNkWTR0Y3hzSUlzdGlYNjJWYXVYREZUazl6TG1DbUMtbmc0R0loVmxEVWNoMXZYOTdJaGlFYkNsWnhwVUpqdmV1MWlGMGwtRnE5TnpZMFd2bFhfTDFjMlRKeWJaSmtqQ0xybWVKUXhtX2dNY0E?oc=5",
+   "published": "2026-12-02T18:25:10+00:00",
+   "title": "Christmas Market Cruise Hit by Ship Swap Days Before Departure Despite Recent Rain"
+  },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmY2Smd5cTJwbGNWZHA5NUZWWVY2NlN3cEZJcnp1eXNhWWVwS2tFMHV6RXhSVTJoZ3NOUE1YMG1yQ1dfMVJ1UG5CREFleDUtdDVROFZYelZFRFNrSlk5b3BIbVI0TmtNRnU0X0xheFBQZTJrUFFaYU0zQy1kbmI2bUFZck5pcmVfU2VkZ1gxSmVVazlU?oc=5",
   "names": [],
   "one_line": "Carnival abruptly changed the entire cruising itineraries for three ships over safety concerns.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-02T18:25:10+00:00",
+    "source": "Cruise Hive",
+    "trade": false
+   }
+  ],
   "score": 40,
   "sources": [
-   "The Sun"
+   "The Sun",
+   "Cruise Hive"
   ],
   "title": "Carnival abruptly changes entire cruising itinerary for three ships over ‘safety concerns’",
   "topic": "Carnival changes ship itineraries",
@@ -1389,12 +1440,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 30,
+    "hours": 31,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.2,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 137866
+    "views": 139309
    }
   ]
  },
@@ -2815,6 +2866,39 @@
   "topic": "Eni gas discovery offshore Indonesia",
   "us": false
  },
+ "equinor-deepsea-atlantic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T19:26:30+00:00",
+  "headlines": [
+   "Equinor Exercises Additional Well Option for Deepsea Atlantic Rig"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOME55dnFTWmVOTGV2ZnkydVRKaENGY21GYUdCVTctVFZnWThTUm5zdVU4X3lqYVEwM3lzY1RJYlkyUXM3Rmg1cDJCbXlGLUxabklqZUFoaHZfNzdRNHlONWRhanBnbUxmUllGQk9mei1rdmpab25oYW5vZk9keTdGbjVlUGJsYk94b3c1QVhrcEJoTHJLbTBBbUljX1J5bFpBX256emt3LUhsOXlGdEpFRFdudzJDWFdyOHRSdVRB?oc=5",
+   "published": "2026-12-02T15:34:00+00:00",
+   "title": "Equinor Exercises Additional Well Option for Deepsea Atlantic Rig"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOME55dnFTWmVOTGV2ZnkydVRKaENGY21GYUdCVTctVFZnWThTUm5zdVU4X3lqYVEwM3lzY1RJYlkyUXM3Rmg1cDJCbXlGLUxabklqZUFoaHZfNzdRNHlONWRhanBnbUxmUllGQk9mei1rdmpab25oYW5vZk9keTdGbjVlUGJsYk94b3c1QVhrcEJoTHJLbTBBbUljX1J5bFpBX256emt3LUhsOXlGdEpFRFdudzJDWFdyOHRSdVRB?oc=5",
+  "names": [],
+  "one_line": "Equinor exercised an additional well option for the Deepsea Atlantic drilling rig.",
+  "recent": [
+   {
+    "published": "2026-12-02T15:34:00+00:00",
+    "source": "TradingView",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "TradingView"
+  ],
+  "title": "Equinor Exercises Additional Well Option for Deepsea Atlantic Rig",
+  "topic": "Equinor rig contract option",
+  "us": false
+ },
  "equinor-norway-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -3210,21 +3294,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 140,
+    "hours": 142,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
-    "ratio": 2.6,
+    "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 235788
+    "views": 237009
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 94,
+    "hours": 95,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 32.7,
+    "ratio": 33.2,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 107776
+    "views": 109386
    }
   ]
  },
@@ -3738,17 +3822,20 @@
   "headlines": [
    "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
    "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
-   "One-eyed driver who hit and killed pensioner almost exactly a year after ploughing into another elderly woman is spared jail"
+   "One-eyed driver who hit and killed pensioner almost exactly a year after ploughing into another elderly woman is spared jail",
+   "Odalis Fernandez Rodriguez charged with driving while ability impaired in fatal North Lindenhurst crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T18:11:44+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
-   "published": "2026-12-02T17:35:47+00:00",
-   "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst"
+   "published": "2026-12-02T19:04:57+00:00",
+   "title": "Odalis Fernandez Rodriguez charged with driving while ability impaired in fatal North Lindenhurst crash"
   },
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
-  "names": [],
+  "names": [
+   "Odalis Fernandez Rodriguez"
+  ],
   "one_line": "One person died and a driver is in custody following a tractor-trailer crash on Route 109 in North Lindenhurst.",
   "recent": [
    {
@@ -3764,6 +3851,11 @@
    {
     "published": "2026-12-02T13:54:17+00:00",
     "source": "Daily Mail",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T19:04:57+00:00",
+    "source": "Newsday",
     "trade": false
    }
   ],
@@ -4016,12 +4108,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 172,
+    "hours": 173,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
-    "ratio": 4.4,
+    "ratio": 4.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 82311
+    "views": 83284
    }
   ]
  },
@@ -4107,6 +4199,39 @@
   "topic": "IMO decarbonization slow walk",
   "us": false
  },
+ "imo-false-flags-fraud": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T19:26:30+00:00",
+  "headlines": [
+   "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzAwYkpsTm1UN1JBSEVOcTVCZTRTd0NDTW04bllLU0RwWkh4b3pONDRTTEZSUnRpa2hwYlpEZzJPWm1kUlZEaTNielVTM3lKZjhVM245dEQwYnRodmJfbGtxdlUxTkdjQ3lSRTVGdk55YlY1YndUc2lrZ1BxajIzeWVTbVptanpfUzYxSUlPWXM2UDlXQ1kyRDd3MzZiV0E?oc=5",
+   "published": "2026-12-02T18:10:49+00:00",
+   "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzAwYkpsTm1UN1JBSEVOcTVCZTRTd0NDTW04bllLU0RwWkh4b3pONDRTTEZSUnRpa2hwYlpEZzJPWm1kUlZEaTNielVTM3lKZjhVM245dEQwYnRodmJfbGtxdlUxTkdjQ3lSRTVGdk55YlY1YndUc2lrZ1BxajIzeWVTbVptanpfUzYxSUlPWXM2UDlXQ1kyRDd3MzZiV0E?oc=5",
+  "names": [],
+  "one_line": "The IMO identified nearly 600 ships flying false flags as part of expanding maritime fraud.",
+  "recent": [
+   {
+    "published": "2026-12-02T18:10:49+00:00",
+    "source": "gCaptain",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+  "topic": "IMO flags fraudulent ships",
+  "us": true
+ },
  "incredible-cruise-ship-videos": {
   "alerted": null,
   "big_sent": false,
@@ -4129,12 +4254,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 76,
+    "hours": 77,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 7.0,
+    "ratio": 7.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 130472
+    "views": 132644
    }
   ]
  },
@@ -4993,20 +5118,25 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-02T13:45:16+00:00",
+  "brk_at": "2026-12-02T19:26:30+00:00",
   "brk_score": 60,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Migrant boat carrying 300 people capsizes off Mauritania, over 100 feared dead",
    "A boat carrying migrants from Senegal to Europe capsized off Mauritania, killing at least 100 people",
    "At least 100 migrants killed as boat capsizes off Mauritania: Vessel carrying hundreds was travelling from ...",
    "Over 100 killed as migrant boat capsizes off Mauritania",
    "Over 100 Dead as Migrant Boat Carrying Around 300 Capsizes Off Mauritania",
-   "Boat Capsizes Off Mauritania Killing More Than 100 Migrants"
+   "Boat Capsizes Off Mauritania Killing More Than 100 Migrants",
+   "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUFpaVJ5aDhYMVNKLWVJREhnc010TjJpZ2pncjJwb3hNN1IxaFRRaGM0OU1IeEZ2RXFlTHF4eUl0b0ZXaW5KQXRWQmRuY2t5NDM5aF83RjFhbmJpdl9ENVhKLWlBWk5VZWgyUTIxMG04aTFQN2hKanU1RE12dXd1ZFR5XzZhMDlHTW5NbDZ5M2xkOG02b0hGbEVIeUdpclJ2NFBfTHhKYXQxamJqeHZjNGg3NmFScnpqZ0FyMFU1YXJWa3BnUjBucHJEaGROWWV1VFljWl9n0gHoAUFVX3lxTE1VQ09zTnpydlFVazVpUGVJU0hkTFdyS1pIbXJTbjdkMHFtUmw1YkVIX0NCbGcxeFR2dnhjcm1hTWVuOXNkb0FaZGxGa2ZwSWpWVndDalh5N3ZadnYxWWU4OUdMY3RzcENPTW94OHlyTjIwVlZ0c0JPTjdzRWFVcktHN0I2Wm5UVzBSWWplVFhWTzlwUnNLQUZnZUZZZms4RWJDNWlNeTgzSVFkbV9lTlJtTXB2VVNfZlVjV29fMUtGU1o3TTkwOXdLTXhMbVp4eXdkU0tGYUJ2X2VKZG14V0VHWWw1MnlNVDQ?oc=5",
+   "published": "2026-12-02T10:55:10+00:00",
+   "title": "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water"
+  },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2Q5WTg3bTlQVkt2Tk1pYV8tOWVKRm5NRUtuRThGSTRTUDQteDZpd2xlVzdMZjVRRm5pOWFUcEN5T2FKVzBRekZaWnJmUU9jekljUlhVVDlCZ3piZENrVWxUc3g4czZjR3ZjZGJGREZDSUMwOHktYW0ybExKcTJNQWJITDlsT3lLMHU2MkdVdmU5dDNrX1NoUEh6QzBweDcwQWcwcHVlazJ1aE1NOHpZRFFob0xGdVBneFo2STJBUDBrajdkLVlWVWxGUUNfbFVZ0gHQAUFVX3lxTE0zZDlZODdtOVBWS3ZOTWlhXy05ZUpGbk1FS25FOEZJNFNQNC14Nml3bGVXN0xmNVFGbmk5YVRwQ3lPYUpXMFF6RlpacmZRT2N6SWNSWFVUOUJnemJkQ2tVbFRzeDhzNmNHdmNkYkZERkNJQzA4eS1hbTJsTEpxMk1BYkhMOWxPeUswdTYyR1V2ZTl0M2tfU2hQSHpDMHB4NzBBZzBwdWVrMnVoTU04ellEUWhvTEZ1UGd4WjZJMkFQMGtqN2QtWVZVbEZRQ19sVVk?oc=5",
   "names": [],
   "one_line": "Over 100 migrants are feared dead as a boat carrying 300 from Senegal capsizes off the Mauritania coast.",
@@ -5019,6 +5149,11 @@
    {
     "published": "2026-12-02T10:49:37+00:00",
     "source": "شبكة تواصل الإخبارية",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T10:55:10+00:00",
+    "source": "Gulf News",
     "trade": false
    }
   ],
@@ -5037,7 +5172,8 @@
    "Bhaskar English",
    "Jagonews24",
    "RTV English",
-   "SuaraGarut.ID"
+   "SuaraGarut.ID",
+   "Gulf News"
   ],
   "title": "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast",
   "topic": "Migrant boat capsizes off Mauritania",
@@ -5235,12 +5371,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 162,
+    "hours": 163,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.2,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1309618
+    "views": 1315418
    }
   ]
  },
@@ -5386,7 +5522,7 @@
   "us": true
  },
  "msc-poesia": {
-  "alerted": null,
+  "alerted": "2026-12-02T19:26:30+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-02T13:45:16+00:00",
@@ -5394,10 +5530,16 @@
   "eff": 75,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection"
+   "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection",
+   "Belize welcomes MSC Poesia on inaugural visit"
   ],
   "hot": "msc-poesia",
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXQ5R1JzY2VMZUVLdnlmdG42N2dTeFluMExkdkwzeWhHTmtGOFV1RWtfR3ZBOWRSOW5Jb0VqcDE0ZnFYamJiYXJocWthVTZlY3BNRVVKek1IQUJELXQwZmNtVENKR0RBa0xHVkVleEhCOURZQS1PSncwSUNhM0x5ZVRoMnBEdmVuUmNGeTNyQkJsS0xPRkFZ?oc=5",
+   "published": "2026-12-02T17:17:05+00:00",
+   "title": "Belize welcomes MSC Poesia on inaugural visit"
+  },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmY1WmpYZDJrNHp3VjdmTDVFZG1oX1FRUUZYVXpWMnJmdFpOaVgxd3RnZDZBMWYxUHBRUDR5Y0lwaHk3SGZ3TElIRmpMeGFWWTBISnRVeC04S3JfbDNBWEtPdmFxWUtzcUlMT2N3TkdXNVBPT1FGZEx5T1drWFRqQmQtQ3B0RFR5a1g0akN4TjFQaFI0ZWhUWmdMTmdsM2xwQ04ydXlEZWxlQ2F0ME5V?oc=5",
   "names": [
    "MSC Poesia"
@@ -5408,11 +5550,17 @@
     "published": "2026-12-02T12:05:49+00:00",
     "source": "Speaks Media",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T17:17:05+00:00",
+    "source": "Belize News and Opinion on www.breakingbelizenews.com",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "Speaks Media"
+   "Speaks Media",
+   "Belize News and Opinion on www.breakingbelizenews.com"
   ],
   "title": "MSC Poesia Cruise Ship Detained at Port of Miami as Coast Guard Conducts Inspection",
   "topic": "MSC Poesia detained in Miami",
@@ -5460,10 +5608,16 @@
   "eff": 40,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "MSC World Asia named in Le Havre ahead of Mediterranean debut"
+   "MSC World Asia named in Le Havre ahead of Mediterranean debut",
+   "MSC World Asia Begins Inaugural Mediterranean Cruise Season From Barcelona on December 4"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLU4waFFZaDdjdkx0bG9HR0U1Q1QyN3NwdXdfY2NFNnlpTDIxenV2OWQyUm83VXdOMVl1aEhubTMwMV9wQUd1bllGTHc2c09Vc2N3QlBrNVEyQzJyN0Y1aFc0RG9IS3k0NjFKVThaTmhIUHNhWFJ1M1B4MGhwUDBuN1QwZFQ2Tzk1WTVrd0tEeHJ4dW5MZ2VobHNnNzl5UHMwV0o5dXM5cVhYSlo2MkppQk5COVdLRzhxLXJYLWFxaWIzN3RaUHFsZ2xvVQ?oc=5",
+   "published": "2026-12-02T16:32:48+00:00",
+   "title": "MSC World Asia Begins Inaugural Mediterranean Cruise Season From Barcelona on December 4"
+  },
   "link": "https://www.cruisemapper.com/news/16992-msc-world-asia-named",
   "names": [
    "MSC World Asia"
@@ -5474,11 +5628,17 @@
     "published": "2026-12-02T13:45:16+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T16:32:48+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Rus Tourism News"
   ],
   "title": "MSC World Asia named in Le Havre ahead of Mediterranean debut",
   "topic": "MSC World Asia named in Le Havre",
@@ -5864,10 +6024,16 @@
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
-   "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire"
+   "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
+   "Revisiting the site of the deadly Ghost Ship fire 10 years later"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDFocUxXOGgzVTljdmNhRG8tSURoOFhyQzNpWFRiQXdJWUNhbVJCSmltZ085SnNoNFhsaU5HWUJlSUhNN0twM2ktcW5SdWFXV0xNam5zemY1OXh3MVpBVjRoZktrSHpFRlFob18wZlBhWGppZ3ZFdFlBR3ZMalIzZGc0UUx6SldQbTRSMEVzUE1MRFNrd2l1WkFRR0oxVzhrckFR0gGoAUFVX3lxTFBuR3VhMDhrWU1fVC1FbkthRTZGeDVwVTJ5NHE0Z1BhTUFpVkk5MVROSld1YVEzSUxKdjVRdmJhYWFxQUtuajdaUGtrMmVmMDRiTTRnSDlITTdYR195dXJXWnpVdVhQWlFHVlF0R0ZuaGZlNmZCLWUwd3lyVVV4VDV3WmJ6cnJfSXNoSEk0RkRlY2lWeGZkaER6Yi1zSzJQcnpMbS1HeTJHdA?oc=5",
+   "published": "2026-12-02T16:52:43+00:00",
+   "title": "Revisiting the site of the deadly Ghost Ship fire 10 years later"
+  },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUJtemNxbmJQekRXSF9VUmgzMVRLWV9uSTBhTGF0QkVwSEFXVGF0dWlHX20zdjVLdjFXa2ZDbzlobkYwaUQ2Sjd5ejI4ZFZXSzRORzdmTjlXYmJTMmR6MmhCbEwtcGp6MmIwNEZ4cFNLNVYtY0NYYmxSOEhvUFBrN2dFWlIzZk9ETzNsU3FSRHM?oc=5",
   "names": [],
   "one_line": "A retrospective look examines the lasting impact of reporting on the 2016 Ghost Ship fire.",
@@ -5876,12 +6042,18 @@
     "published": "2026-12-02T12:04:22+00:00",
     "source": "San Francisco Chronicle",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T16:52:43+00:00",
+    "source": "KRON4",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
    "ABC7 Bay Area",
-   "San Francisco Chronicle"
+   "San Francisco Chronicle",
+   "KRON4"
   ],
   "title": "‘Prepared for the worst’: Here’s what we can’t forget from reporting on the 2016 Ghost Ship fire",
   "topic": "Oakland warehouse fire memorial",
@@ -6905,12 +7077,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 21,
+    "hours": 23,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 1.3,
+    "ratio": 1.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 65563
+    "views": 67672
    }
   ]
  },
@@ -7225,12 +7397,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 126,
+    "hours": 127,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 269024
+    "views": 269634
    }
   ]
  },
@@ -7257,6 +7429,33 @@
   ],
   "title": "PortXchange Warns of Patchwork of Shipping Rules After COP31 Collapse",
   "topic": "Shipping rules after COP31",
+  "us": false
+ },
+ "singapore-ship-arrests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T19:26:30+00:00",
+  "headlines": [
+   "Chemical Tanker and Bulker Arrested in Singapore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHpZSWo5VXlSSjFXamgxYTk0VkduRmhiMXVVc3daaXE2RndOaktlZ05KYVRsVkJ2dW9MUHZDMlc4RGctMm83MUNEam5NZ3BCUVVRM3Q5UURGVTcyVVdkRUNnOG9tb29MRUxYcDVIU1JMWlBpS0gwTG9QVm93V2Q3dmRjS1RhWC12NFVuTTZJakRWa1RGY3c?oc=5",
+   "published": "2026-12-02T05:17:25+00:00",
+   "title": "Chemical Tanker and Bulker Arrested in Singapore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHpZSWo5VXlSSjFXamgxYTk0VkduRmhiMXVVc3daaXE2RndOaktlZ05KYVRsVkJ2dW9MUHZDMlc4RGctMm83MUNEam5NZ3BCUVVRM3Q5UURGVTcyVVdkRUNnOG9tb29MRUxYcDVIU1JMWlBpS0gwTG9QVm93V2Q3dmRjS1RhWC12NFVuTTZJakRWa1RGY3c?oc=5",
+  "names": [],
+  "one_line": "A chemical tanker and a bulk carrier were arrested under judicial orders in Singapore.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Ship & Bunker"
+  ],
+  "title": "Chemical Tanker and Bulker Arrested in Singapore",
+  "topic": "Chemical Tanker and Bulker Arrested",
   "us": false
  },
  "singapore-strait-ship-hits-fishing-boat": {
@@ -8729,6 +8928,39 @@
   ],
   "title": "Many crew members still stuck on the Villa Vie Odyssey",
   "topic": "Ultra-luxury cruise cancelled",
+  "us": true
+ },
+ "virgin-voyages-record-bookings": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T19:26:30+00:00",
+  "headlines": [
+   "Virgin Voyages Posts Best Month Ever as Bookings Rise 27% and Revenue Climbs 31%"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T19:26:30+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/virgin-voyages-posts-best-month-ever-as-bookings-rise-27-and-revenue-climbs-31/226829",
+   "published": "2026-12-02T18:54:18+00:00",
+   "title": "Virgin Voyages Posts Best Month Ever as Bookings Rise 27% and Revenue Climbs 31%"
+  },
+  "link": "https://www.cruisehive.com/virgin-voyages-posts-best-month-ever-as-bookings-rise-27-and-revenue-climbs-31/226829",
+  "names": [],
+  "one_line": "Virgin Voyages reported its best booking month in company history with rising revenue and sales.",
+  "recent": [
+   {
+    "published": "2026-12-02T18:54:18+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Virgin Voyages Posts Best Month Ever as Bookings Rise 27% and Revenue Climbs 31%",
+  "topic": "Virgin Voyages record booking month",
   "us": true
  },
  "wartsila-wagenborg-engines": {
