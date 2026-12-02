@@ -2310,6 +2310,35 @@
   "topic": "DALI hits unicorn status with ALDI deal",
   "us": false
  },
+ "dali-key-bridge": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T22:48:31+00:00",
+  "headlines": [
+   "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore"
+  ],
+  "hot": "dali-key-bridge",
+  "last_seen": "2026-12-02T22:48:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
+   "published": "2026-12-02T07:36:30+00:00",
+   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
+  "names": [
+   "Dali"
+  ],
+  "one_line": "A judge has set the trial date for 2027 in Baltimore regarding the Key Bridge collapse.",
+  "recent": [],
+  "score": 70,
+  "sources": [
+   "WBFF"
+  ],
+  "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
+  "topic": "Key Bridge collapse trial date",
+  "us": true
+ },
  "damen-colombian-frigate": {
   "alerted": null,
   "big_sent": false,
@@ -3508,6 +3537,39 @@
   "topic": "Fred. Olsen three-ship meetup",
   "us": false
  },
+ "freighters-annapolis-anchorage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T22:48:31+00:00",
+  "headlines": [
+   "Why Freighters Wait Weeks Off Annapolis Instead Of Baltimore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T22:48:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGZDSnVJZFZ4Sk9LMWpGSDFzNFV1TGUwTXFrQUV4RFdTb0NKcjRaRDZtMjN6Sk16TEZacXJneWlBaUd6Nm43Tl9MYTdTek9BOE0zbVQwaWNseWdWNjlmcEJKVjJfSHM1MmF5R1pKUVhNYVVHcVdYRkZ4VVdibmZzYnVYYW0yb3owcE5iUHNEcGRBVnJfTUY3SlpUVnNpZw?oc=5",
+   "published": "2026-12-02T17:45:00+00:00",
+   "title": "Why Freighters Wait Weeks Off Annapolis Instead Of Baltimore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGZDSnVJZFZ4Sk9LMWpGSDFzNFV1TGUwTXFrQUV4RFdTb0NKcjRaRDZtMjN6Sk16TEZacXJneWlBaUd6Nm43Tl9MYTdTek9BOE0zbVQwaWNseWdWNjlmcEJKVjJfSHM1MmF5R1pKUVhNYVVHcVdYRkZ4VVdibmZzYnVYYW0yb3owcE5iUHNEcGRBVnJfTUY3SlpUVnNpZw?oc=5",
+  "names": [],
+  "one_line": "An analysis explains why commercial freighters wait for weeks off Annapolis instead of Baltimore.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:45:00+00:00",
+    "source": "WorldAtlas",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WorldAtlas"
+  ],
+  "title": "Why Freighters Wait Weeks Off Annapolis Instead Of Baltimore",
+  "topic": "Freighters wait off Annapolis",
+  "us": true
+ },
  "french-navy-narco-sub": {
   "alerted": null,
   "big_sent": false,
@@ -4009,10 +4071,11 @@
   "breaking": false,
   "first_seen": "2026-12-02T22:18:18+00:00",
   "headlines": [
-   "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling"
+   "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
+   "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T22:18:18+00:00",
+  "last_seen": "2026-12-02T22:48:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
    "published": "2026-12-02T21:25:52+00:00",
@@ -4026,11 +4089,17 @@
     "published": "2026-12-02T21:25:52+00:00",
     "source": "WAVY.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T16:26:12+00:00",
+    "source": "WNCT",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "WAVY.com"
+   "WAVY.com",
+   "WNCT"
   ],
   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
   "topic": "Hatteras Ocracoke ferry suspension",
@@ -5038,30 +5107,37 @@
   "breaking": false,
   "first_seen": "2026-12-02T21:47:58+00:00",
   "headlines": [
-   "Legend of the Seas Gift Shop Accidentally Charges Cruise Guest More Than $2.7M"
+   "Legend of the Seas Gift Shop Accidentally Charges Cruise Guest More Than $2.7M",
+   "Cruise Gift Shop Charge Error Hits Guest for $2.7M"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
+  "last_seen": "2026-12-02T22:48:31+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/legend-of-the-seas-gift-shop-accidentally-charges-cruise-guest-more-than-2-7m/226862",
-   "published": "2026-12-02T21:29:18+00:00",
-   "title": "Legend of the Seas Gift Shop Accidentally Charges Cruise Guest More Than $2.7M"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTd5dWFCb1FNVHNqWG42OXhzZDNZNjFIc2lNektHZFU4R1YtY1hGWVBDbElRMWl1NWxfZVZ5UFBFenpHSTRTVGlERFE2Y3g1TmhNMnJ0WGZXNHUzR3BmM0RGQnlkYnVPMFZwNzZLWGxQRkp6SmlzSlFZR3dnblJoQ2oxRmJOQS16Qm5F?oc=5",
+   "published": "2026-12-02T22:23:47+00:00",
+   "title": "Cruise Gift Shop Charge Error Hits Guest for $2.7M"
   },
-  "link": "https://www.cruisehive.com/legend-of-the-seas-gift-shop-accidentally-charges-cruise-guest-more-than-2-7m/226862",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTd5dWFCb1FNVHNqWG42OXhzZDNZNjFIc2lNektHZFU4R1YtY1hGWVBDbElRMWl1NWxfZVZ5UFBFenpHSTRTVGlERFE2Y3g1TmhNMnJ0WGZXNHUzR3BmM0RGQnlkYnVPMFZwNzZLWGxQRkp6SmlzSlFZR3dnblJoQ2oxRmJOQS16Qm5F?oc=5",
   "names": [],
-  "one_line": "A cruise guest was accidentally charged over 2.7 million dollars in the gift shop onboard Legend of the Seas.",
+  "one_line": "A cruise guest was mistakenly hit with a massive multi-million dollar gift shop charge.",
   "recent": [
    {
     "published": "2026-12-02T21:29:18+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-02T22:23:47+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Wisevoter"
   ],
-  "title": "Legend of the Seas Gift Shop Accidentally Charges Cruise Guest More Than $2.7M",
+  "title": "Cruise Gift Shop Charge Error Hits Guest for $2.7M",
   "topic": "Cruise guest charged millions",
   "us": true
  },
@@ -9854,6 +9930,39 @@
   "topic": "Vermont measles outbreak",
   "us": true
  },
+ "vessel-to-usv-conversion-kit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T22:48:31+00:00",
+  "headlines": [
+   "New drop-in kit permits conversion of existing vessels into USVs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T22:48:31+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/new-drop-in-kit-permits-conversion-of-existing-vessels-into-usvs",
+   "published": "2026-12-02T22:06:04+00:00",
+   "title": "New drop-in kit permits conversion of existing vessels into USVs"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/new-drop-in-kit-permits-conversion-of-existing-vessels-into-usvs",
+  "names": [],
+  "one_line": "A new drop-in kit allows existing vessels to be converted into uncrewed surface vehicles.",
+  "recent": [
+   {
+    "published": "2026-12-02T22:06:04+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "New drop-in kit permits conversion of existing vessels into USVs",
+  "topic": "Vessel USV conversion kit",
+  "us": false
+ },
  "villa-vie-odyssey": {
   "alerted": null,
   "big_sent": false,
@@ -9943,6 +10052,39 @@
   "topic": "Wärtsilä engines for Wagenborg ships",
   "us": false
  },
+ "washington-wildfires-disaster-declaration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T22:48:31+00:00",
+  "headlines": [
+   "Trump approves disaster declaration for devastating WA wildfires"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T22:48:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR0Z4Z1ZxX3RnRlRFcGFXYXNkV21NelIwSTB4RDVGYXVESGdydlRBTVFmdG10emtwRXQzdk04QUd5ZUFhWlBGYmhnTWowWEpYc29uRk5IRjdnSktNbm53clpOWEhWY2l0MUE5eHZIQ21QY1hnMGc?oc=5",
+   "published": "2026-12-02T22:15:36+00:00",
+   "title": "Trump approves disaster declaration for devastating WA wildfires"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR0Z4Z1ZxX3RnRlRFcGFXYXNkV21NelIwSTB4RDVGYXVESGdydlRBTVFmdG10emtwRXQzdk04QUd5ZUFhWlBGYmhnTWowWEpYc29uRk5IRjdnSktNbm53clpOWEhWY2l0MUE5eHZIQ21QY1hnMGc?oc=5",
+  "names": [],
+  "one_line": "President Trump approved a disaster declaration for devastating wildfires in Washington.",
+  "recent": [
+   {
+    "published": "2026-12-02T22:15:36+00:00",
+    "source": "MyNorthwest.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "MyNorthwest.com"
+  ],
+  "title": "Trump approves disaster declaration for devastating WA wildfires",
+  "topic": "Washington wildfires disaster declaration",
+  "us": true
+ },
  "waurn-ponds-navy-challenge": {
   "alerted": null,
   "big_sent": false,
@@ -9963,6 +10105,39 @@
   ],
   "title": "Waurn Ponds’ Navy challenge",
   "topic": "Waurn Ponds Navy challenge",
+  "us": false
+ },
+ "wexford-river-car-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-02T22:48:31+00:00",
+  "headlines": [
+   "Two men saved in ‘near impossible’ rescue in Wexford after car entered fast flowing river"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-02T22:48:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaEpPZHVOZFUtXzZvU0RQMVBVRk9zMWpmVFdLdlFlX1NIZHF2a3V4NjdPaW1TbV9BeG15a0NBWUxuV0xyZHJEbTFGWnJlbF9FbUxuN2VaR2JDY2k2STlaMU5RaWZzLWNpMzF5ZUxiTlFESEhRQTZSVHlQREVqaWU4ZzFxSWppRGFvSzlITEw4Qkxza1lBb0hjRFA4ZHBQa2RLOWswV0lETnlWOU4wNURVbTFVb0E4NExzdFZPbC1nMWpHcE5fZUkxS3B6UC1pTU04REhyVUJPTHo0YTFpb0g0?oc=5",
+   "published": "2026-12-02T11:17:24+00:00",
+   "title": "Two men saved in ‘near impossible’ rescue in Wexford after car entered fast flowing river"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaEpPZHVOZFUtXzZvU0RQMVBVRk9zMWpmVFdLdlFlX1NIZHF2a3V4NjdPaW1TbV9BeG15a0NBWUxuV0xyZHJEbTFGWnJlbF9FbUxuN2VaR2JDY2k2STlaMU5RaWZzLWNpMzF5ZUxiTlFESEhRQTZSVHlQREVqaWU4ZzFxSWppRGFvSzlITEw4Qkxza1lBb0hjRFA4ZHBQa2RLOWswV0lETnlWOU4wNURVbTFVb0E4NExzdFZPbC1nMWpHcE5fZUkxS3B6UC1pTU04REhyVUJPTHo0YTFpb0g0?oc=5",
+  "names": [],
+  "one_line": "Two men were saved in a difficult rescue operation in Wexford after their car entered a fast-flowing river.",
+  "recent": [
+   {
+    "published": "2026-12-02T11:17:24+00:00",
+    "source": "Irish Independent",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Irish Independent"
+  ],
+  "title": "Two men saved in ‘near impossible’ rescue in Wexford after car entered fast flowing river",
+  "topic": "Car rescue from fast-flowing river",
   "us": false
  },
  "whale-saves-biologist": {

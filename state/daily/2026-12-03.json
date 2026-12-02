@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 75,
    "reason": "Return to Suez Canal relates to commercial shipping routes recovering from Red Sea conflict security threats.",
    "title": "Hapag-Lloyd to make full return to Suez Canal in early 2027, CEO says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "GasLog LNG carrier struck in 'projectile attack’ in Strait of Hormuz"
   }
  ],
  "items": [
@@ -67,6 +72,55 @@
    "story": "jan-de-nul-cable-vessel",
    "title": "Jan De Nul Pursues Cable Laying Dominance with World’s Largest Vessel",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "legend-of-the-seas-gift-shop-charge",
+   "title": "Cruise Gift Shop Charge Error Hits Guest for $2.7M",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "washington-wildfires-disaster-declaration",
+   "title": "Trump approves disaster declaration for devastating WA wildfires",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "wexford-river-car-rescue",
+   "title": "Two men saved in ‘near impossible’ rescue in Wexford after car entered fast flowing river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "vessel-to-usv-conversion-kit",
+   "title": "New drop-in kit permits conversion of existing vessels into USVs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "freighters-annapolis-anchorage",
+   "title": "Why Freighters Wait Weeks Off Annapolis Instead Of Baltimore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "dali-key-bridge",
+   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
+   "us": true
   }
  ],
  "morning_sent": false,
