@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -203,6 +203,20 @@
    "story": "mauritania-migrant-boat-capsizing",
    "title": "At least 224 migrants killed after boat capsizes off Mauritania, Senegal official says",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "karnataka-bus-lorry-crash-vitla",
+   "title": "Karnataka Accident: Bengaluru-Mangaluru Bus Collides With Lorry In Vitla, Police Outpost Damaged (WATCH)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "canada-arctic-offshore-patrol-ship",
+   "title": "Canada Strengthens Arctic Presence with New Arctic-Offshore Patrol Ship",
+   "us": true
   }
  ],
  "morning_sent": false,
