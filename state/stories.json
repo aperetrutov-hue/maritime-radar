@@ -12140,6 +12140,41 @@
   "topic": "Coast Guard aircraft rescue",
   "us": true
  },
+ "sanlorenzo-sl80a-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:56:48+00:00",
+  "headlines": [
+   "First Sanlorenzo SL80A Yacht Launches, With 10 Already Sold"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:56:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnb0hRRnotZGtLcU1MTElSZ1hxRjBocEZlS1pQczZ2YXJlMndveFQ3RmVLenlKUUNuRGx2b3NYWkJ2OTNBYktfN3EyX2xTVW5aR3c4X181MFBMWXYwZDhaVV9nQ21NWVZMeXZfcDQtcWg?oc=5",
+   "published": "2026-12-03T16:54:52+00:00",
+   "title": "First Sanlorenzo SL80A Yacht Launches, With 10 Already Sold"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnb0hRRnotZGtLcU1MTElSZ1hxRjBocEZlS1pQczZ2YXJlMndveFQ3RmVLenlKUUNuRGx2b3NYWkJ2OTNBYktfN3EyX2xTVW5aR3c4X181MFBMWXYwZDhaVV9nQ21NWVZMeXZfcDQtcWg?oc=5",
+  "names": [
+   "Sanlorenzo SL80A"
+  ],
+  "one_line": "Sanlorenzo has launched its first SL80A yacht with ten units already sold.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:54:52+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Megayacht News"
+  ],
+  "title": "First Sanlorenzo SL80A Yacht Launches, With 10 Already Sold",
+  "topic": "Sanlorenzo SL80A yacht launch",
+  "us": false
+ },
  "saronic-port-alpha-pemamek": {
   "alerted": null,
   "big_sent": false,
@@ -12806,10 +12841,11 @@
   "brk_score": 10,
   "first_seen": "2026-12-03T16:18:06+00:00",
   "headlines": [
-   "OPP investigating fatal crash west of Smiths Falls"
+   "OPP investigating fatal crash west of Smiths Falls",
+   "UPDATE: Fatal collision shuts down Rideau Ferry Road near Perth"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T16:18:06+00:00",
+  "last_seen": "2026-12-03T16:56:48+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
    "published": "2026-12-03T16:08:06+00:00",
@@ -12823,11 +12859,17 @@
     "published": "2026-12-03T16:08:06+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:00:01+00:00",
+    "source": "Inside Ottawa Valley",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "CTV News"
+   "CTV News",
+   "Inside Ottawa Valley"
   ],
   "title": "OPP investigating fatal crash west of Smiths Falls",
   "topic": "Fatal crash west of Smiths Falls",
