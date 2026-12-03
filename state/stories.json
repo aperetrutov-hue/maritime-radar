@@ -4296,6 +4296,35 @@
   "topic": "Seaborne trade growth slowing",
   "us": true
  },
+ "gnv-phoenix-fire-naples": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T03:00:40+00:00",
+  "headlines": [
+   "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:00:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WbkYteU1YWGlLbktITEdkTloteW1fUU0xS2ZieUl0ZDJ1MEVIbl8ycllLM2ZHRktEVi1rbmNLQjlfUTBPRENwUGdGd3NUUlNZb2ZmTUFPTFE4Vm9RVUNiclptb3E3cUdL?oc=5",
+   "published": "2026-12-02T04:52:01+00:00",
+   "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WbkYteU1YWGlLbktITEdkTloteW1fUU0xS2ZieUl0ZDJ1MEVIbl8ycllLM2ZHRktEVi1rbmNLQjlfUTBPRENwUGdGd3NUUlNZb2ZmTUFPTFE4Vm9RVUNiclptb3E3cUdL?oc=5",
+  "names": [
+   "GNV Phoenix"
+  ],
+  "one_line": "A fire broke out on the Italian ferry GNV Phoenix during renovation work in the Port of Naples.",
+  "recent": [],
+  "score": 65,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
+  "topic": "GNV Phoenix fire in Naples",
+  "us": false
+ },
  "go-anywhere-uk-superyacht-platform": {
   "alerted": null,
   "big_sent": false,
@@ -4409,6 +4438,41 @@
   "topic": "Great New England Air Show",
   "us": true
  },
+ "gumla-tanker-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T03:00:40+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T03:00:40+00:00",
+  "headlines": [
+   "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:00:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NIQldnT0FES2hxNmxUM0plYktXRTdBVm4yVmtEUFktS1RWaUpRTkdqQkZGLW5JdDR3ZnhteEZiU2RpQkU1ZGFRdmV0MGJQMk85T2lKVjE5WXdMeXF5cGp3LS0zdjdjZVVKZzRfWndJdXRVRmJLZFhKSjJHemNyazVlRjJtQ0RuRXYxNEJzT1EzVzVUbDJheVVaOUozWjBSeXhDb0ZpOC1weDdQRnY0MnpXcklvU1U2N3dhTjJpTjdRVTV1TUZmb3B3eTRtNXk0U2J3QmpiTUnSAd4BQVVfeXFMT19FQ2VISkRSbjdhMW9aZlkxVXg1MjB1dTBvZ2lJZ1o4WTNOcXlhb3BCUUNfb0FIUGtzaVRIZXM3amlIendEWjN3RkNnbWliVnZoVy1WRklQc3p2OTBBY3NOeXpWZFlJX0pORWZpbzJoTndPdmJUWEdlbTdlb3NTaWJoRnczWGd0S0V0SmJRU1JTSUVJa01DSXYxRHFpWWlLbXBKcWgxNFRCcWVSTmtzektkc05zYUN2RDhXYkx2aTJmamJTVm44amxzMHd5TGdGVW9lT1NCdS00QnVVcFBB?oc=5",
+   "published": "2026-12-03T00:00:11+00:00",
+   "title": "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NIQldnT0FES2hxNmxUM0plYktXRTdBVm4yVmtEUFktS1RWaUpRTkdqQkZGLW5JdDR3ZnhteEZiU2RpQkU1ZGFRdmV0MGJQMk85T2lKVjE5WXdMeXF5cGp3LS0zdjdjZVVKZzRfWndJdXRVRmJLZFhKSjJHemNyazVlRjJtQ0RuRXYxNEJzT1EzVzVUbDJheVVaOUozWjBSeXhDb0ZpOC1weDdQRnY0MnpXcklvU1U2N3dhTjJpTjdRVTV1TUZmb3B3eTRtNXk0U2J3QmpiTUnSAd4BQVVfeXFMT19FQ2VISkRSbjdhMW9aZlkxVXg1MjB1dTBvZ2lJZ1o4WTNOcXlhb3BCUUNfb0FIUGtzaVRIZXM3amlIendEWjN3RkNnbWliVnZoVy1WRklQc3p2OTBBY3NOeXpWZFlJX0pORWZpbzJoTndPdmJUWEdlbTdlb3NTaWJoRnczWGd0S0V0SmJRU1JTSUVJa01DSXYxRHFpWWlLbXBKcWgxNFRCcWVSTmtzektkc05zYUN2RDhXYkx2aTJmamJTVm44amxzMHd5TGdGVW9lT1NCdS00QnVVcFBB?oc=5",
+  "names": [],
+  "one_line": "The Jharkhand Chief Minister expresses grief over a tanker accident in Gumla and directs officials to provide assistance.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:00:11+00:00",
+    "source": "Lokmat Times",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Lokmat Times"
+  ],
+  "title": "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance",
+  "topic": "Gumla tanker road accident",
+  "us": false
+ },
  "haegwangho-sinking": {
   "alerted": "2026-12-02T12:42:03+00:00",
   "big_sent": false,
@@ -4505,14 +4569,15 @@
    "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed",
    "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm",
    "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter",
-   "Hatteras-Ocracoke ferry service suspended; dredging needed to clear channel"
+   "Hatteras-Ocracoke ferry service suspended; dredging needed to clear channel",
+   "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T02:30:17+00:00",
+  "last_seen": "2026-12-03T03:00:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSkJvVFpncnpUdXEtWWRCakw5YVdfNzd2eERYMGt0c1M4UlZzYVEtV2N3YXpVTk5TSE1JRU1wWWh3VURySHFqT0NYN1ZHOVVtdzVnbjItZWlSb3dXa2ozRW5CXzlOWG9XOTJEZFVIZGUySTZZQWY4alZlOFBMZWdQMlUzT2U3UHktTUlKbVhKQ3VUUnhqR2Q0WWFlclRMMWRKTThEbzBnbHV2UHhrSUs2WGlUWHlrYnhzMHVkTnpmMmNzMkwwZHcwNWtiNmRqM2xqQ3RVR0E5ODZYYTRUY1Z5S2xmcThHMTdFMDhIWVNuUHNUaFY4N0RpTzlMQ0RzMDJ0Q0pwZWdNSy1mRHpR?oc=5",
-   "published": "2026-12-03T02:08:00+00:00",
-   "title": "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXY0ZVkyT0pUYktzYTEzR0hHODVzOFV3MzJlWHFpcWNBUFdBNVhrYi1MZWdVOEkyOWZhRlZUQTNQUVJEcS1lN1V5YXEtQ2ZUZWdFRmdXWU15SlpsRWkyT1JVYTFacWJnYXRUdzlBSFhIa19KcldDbG1nVU5qaXFaUGZsRDNUbzV6Uk5haWIxcXRsTzg1akxMQ3hLNXBETE5uUGdpWV9PTzE4b2VWNlRVQUl3?oc=5",
+   "published": "2026-12-03T02:52:33+00:00",
+   "title": "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
   "names": [],
@@ -4542,6 +4607,11 @@
     "published": "2026-12-02T23:19:30+00:00",
     "source": "Ocracoke Observer",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T02:52:33+00:00",
+    "source": "WCTI",
+    "trade": false
    }
   ],
   "score": 25,
@@ -4550,7 +4620,8 @@
    "WNCT",
    "NewsBreak: Local News & Alerts",
    "13newsnow.com",
-   "Ocracoke Observer"
+   "Ocracoke Observer",
+   "WCTI"
   ],
   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
   "topic": "Hatteras Ocracoke ferry suspension",
@@ -6949,6 +7020,41 @@
   "topic": "New York Harbor boat capsizing",
   "us": true
  },
+ "newark-police-activity": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T03:00:40+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-03T03:00:40+00:00",
+  "headlines": [
+   "Police activity shuts down street in Newark"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:00:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUNIBjAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUA?oc=5",
+   "published": "2026-12-02T17:50:14+00:00",
+   "title": "Police activity shuts down street in Newark"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUNIBjAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUA?oc=5",
+  "names": [],
+  "one_line": "Police activity shuts down a street in Newark.",
+  "recent": [
+   {
+    "published": "2026-12-02T17:50:14+00:00",
+    "source": "KRON4",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "KRON4"
+  ],
+  "title": "Police activity shuts down street in Newark",
+  "topic": "Newark street police shutdown",
+  "us": true
+ },
  "newfoundland-cruise-season": {
   "alerted": null,
   "big_sent": false,
@@ -7666,6 +7772,39 @@
   ],
   "title": "Panama Partnership-26: U.S. Marines with 2nd Battalion, 10th Marine Regiment and Partner forces conduct crew served range",
   "topic": "US Marines training in Panama",
+  "us": true
+ },
+ "pearl-harbor-telegram-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T03:00:40+00:00",
+  "headlines": [
+   "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:00:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzg3MW1WcE56NjY5STJReWZxOGdYU1hXMVlYamVBVVZweVBFM09Lazl1QjltcXg5WjU3YldoUmFkYXJub0JQaUQ0Unk0QTlHelhyX3VWRVFGUExlWVcyMWFBVVRwOUdIMzczTXRPVVFmNFlSX2piTUx5YmJTLTdlRy1ISjFwVHNoVXBVcmNTMVVVZlNlRlBIRVJsNA?oc=5",
+   "published": "2026-12-03T00:56:15+00:00",
+   "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzg3MW1WcE56NjY5STJReWZxOGdYU1hXMVlYamVBVVZweVBFM09Lazl1QjltcXg5WjU3YldoUmFkYXJub0JQaUQ0Unk0QTlHelhyX3VWRVFGUExlWVcyMWFBVVRwOUdIMzczTXRPVVFmNFlSX2piTUx5YmJTLTdlRy1ISjFwVHNoVXBVcmNTMVVVZlNlRlBIRVJsNA?oc=5",
+  "names": [],
+  "one_line": "An original Pearl Harbor telegram has been recovered nearly 85 years after the attack.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:56:15+00:00",
+    "source": "WJLA",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WJLA"
+  ],
+  "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack",
+  "topic": "Pearl Harbor telegram recovered",
   "us": true
  },
  "polar-star-antarctic-mission": {
@@ -8393,6 +8532,41 @@
   "title": "Russian-flagged tanker runs aground in Dardanelles, halting traffic",
   "topic": "Russian tanker aground in Dardanelles",
   "us": false
+ },
+ "sagamore-bridge-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T03:00:40+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-03T03:00:40+00:00",
+  "headlines": [
+   "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:00:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
+   "published": "2026-12-03T02:49:00+00:00",
+   "title": "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
+  "names": [],
+  "one_line": "Traffic is diverted after a fuel tanker and car collide head-on on the Sagamore Bridge.",
+  "recent": [
+   {
+    "published": "2026-12-03T02:49:00+00:00",
+    "source": "WCVB",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WCVB"
+  ],
+  "title": "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
+  "topic": "Sagamore Bridge tanker collision",
+  "us": true
  },
  "saipem-subsea7-deal": {
   "alerted": null,

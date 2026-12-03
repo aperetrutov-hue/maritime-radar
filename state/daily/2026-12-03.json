@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -479,6 +479,48 @@
    "score": 20,
    "story": "washington-cafes-near-ferry-docks",
    "title": "Six Washington Cafés Built Right Next To Ferry Docks Where Breakfast Comes With A Boat Horn",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pearl-harbor-telegram-recovery",
+   "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "newark-police-activity",
+   "title": "Police activity shuts down street in Newark",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gumla-tanker-accident",
+   "title": "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "gnv-phoenix-fire-naples",
+   "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday",
    "us": true
   }
  ],
