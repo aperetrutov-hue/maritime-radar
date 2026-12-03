@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -140,6 +140,16 @@
    "conf": 85,
    "reason": "Landmark international defense and nuclear deterrence declaration",
    "title": "Denmark and France to sign landmark declaration on nuclear deterrence"
+  },
+  {
+   "conf": 65,
+   "reason": "Diplomatic statements by Iranian leadership regarding regional relations and geopolitical tensions involving conflict actors.",
+   "title": "Iran seeks to build common future with regional countries, Pezeshkian says"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly concerns US foreign policy and military strikes involving Iran and regional conflicts.",
+   "title": "Rubio Says Trump ‘Sees No Need’ to Resume Iran Attacks"
   }
  ],
  "items": [
@@ -1415,6 +1425,34 @@
    "score": 30,
    "story": "adrirep-adriatic-sea-reporting",
    "title": "ADRIREP: Updated Adriatic Sea Reporting Requirements Effective 1 December 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iranian cargo ship travelling from Makhachkala sinks in Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "west-africa-migrant-boat-sinkings-2026",
+   "title": "More Than 100 Feared Dead in West Africa Sea Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "james-lightbourn-ocean-atomics-navy",
+   "title": "James Lightbourn and Ocean Atomics announce pact for US Navy work",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "k-line-lng-carriers-qatar-energy",
+   "title": "QatarEnergy's Pair of LNG Carrier Newbuilds Gets Named",
    "us": false
   }
  ],
