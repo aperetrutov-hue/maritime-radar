@@ -1053,15 +1053,15 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Containers partly unsecured before 16 lost at sea",
    "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
    "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
    "Containers lost after crew loosened lashings at sea to save time",
    "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
-   "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?"
+   "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?",
+   "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T15:29:42+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1BQUkNYU2s3ZjJqTklEZmYtYlA3eDZiWkFXZ19xXzdWWUZGZllqSlREa3RQQTRLUE9wMjdHNDl5OGFlUEtzRWRXTUl4bUNvbnlVSENMWVcxUUFYSzBFRm83TElrVHA1dHVBWU1heVNySTliaDNmNS1Ud2FWSk54eVFB?oc=5",
    "published": "2026-12-03T15:05:15+00:00",
@@ -1107,6 +1107,11 @@
     "published": "2026-12-03T15:05:15+00:00",
     "source": "Diplomacy and Law",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:26:47+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1119,7 +1124,8 @@
    "SuaraGarut.ID",
    "TradeWinds News",
    "BBC",
-   "Diplomacy and Law"
+   "Diplomacy and Law",
+   "Demokratis.co.id"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -2136,36 +2142,31 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T13:04:18+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-03T15:29:42+00:00",
+  "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "39 ships await passage through Istanbul's Bosphorus amid severe weather",
    "Zim restarts Black Sea service suspended by the Contship Jet sinking",
    "10 sailors rescued after a ship ran aground in Istanbul",
    "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul",
    "Cargo ship runs aground off Istanbul amid severe weather",
-   "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
+   "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
+   "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
+  "last_seen": "2026-12-03T15:29:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSElWTFBqYUZpQk5abi1PQW1EMndsbkM3LVlVOEl4NXBIOXpUQTJQLV9sZVpkdXVIZm9yYnZEclRRQ0pyV2ljd1V6MnVtUzM3M2tzQnA4ZU9UMEdKN2E3QXlWXzlCbDRRcTZRREh6aWhub095T3U5RkYzdjNNSFNaX0hNN3JCb1FMelJzWVBxRDZiNFRyT0lSZlp1VWkzZ2ZTdmN1U0FDNzFVUnhtaUR4Tg?oc=5",
-   "published": "2026-12-03T12:05:55+00:00",
-   "title": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDNWMnZwYS01VWZFWVJuNENiVmdlUnhtTjVGNWE3bjktWU83OVdoWXdxLUFLSTNDNnB3V01DMkZ1RVpOVVgtVllxa1FqQlNRNTFOZ2xkZ3YyanlxelpXX2hlc21uN3NFYXdlSE8tdkVDYkdIMHRvbkszR3ZSUDdzT241dldWM29MNUFnenFSc0NUTUZRY0s2c2hWOTR0NE9JSVFmVFRJcw?oc=5",
+   "published": "2026-12-03T13:45:20+00:00",
+   "title": "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDNWMnZwYS01VWZFWVJuNENiVmdlUnhtTjVGNWE3bjktWU83OVdoWXdxLUFLSTNDNnB3V01DMkZ1RVpOVVgtVllxa1FqQlNRNTFOZ2xkZ3YyanlxelpXX2hlc21uN3NFYXdlSE8tdkVDYkdIMHRvbkszR3ZSUDdzT241dldWM29MNUFnenFSc0NUTUZRY0s2c2hWOTR0NE9JSVFmVFRJcw?oc=5",
   "names": [
    "Alya Beren"
   ],
-  "one_line": "A cargo ship ran aground off Istanbul during a severe storm, leaving ten crew members stranded.",
+  "one_line": "The cargo ship Alya Beren ran aground off Istanbul amid a severe Black Sea storm.",
   "recent": [
-   {
-    "published": "2026-12-03T02:22:07+00:00",
-    "source": "Hispanatolia",
-    "trade": false
-   },
    {
     "published": "2026-12-03T09:34:14+00:00",
     "source": "AzerNews",
@@ -2180,9 +2181,14 @@
     "published": "2026-12-03T12:05:55+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:45:20+00:00",
+    "source": "Data Portuaria",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
    "Türkiye Today",
    "Baku.ws",
@@ -2191,9 +2197,10 @@
    "Hispanatolia",
    "AzerNews",
    "safety4sea",
-   "Marine Insight"
+   "Marine Insight",
+   "Data Portuaria"
   ],
-  "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
+  "title": "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm",
   "topic": "Cargo ship aground off Istanbul",
   "us": false
  },
@@ -2445,12 +2452,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 50,
+    "hours": 51,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 146299
+    "views": 146414
    }
   ]
  },
@@ -5186,21 +5193,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 161,
+    "hours": 162,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 244039
+    "views": 244209
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 115,
+    "hours": 116,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 36.3,
+    "ratio": 36.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 119775
+    "views": 120317
    }
   ]
  },
@@ -6503,12 +6510,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 192,
+    "hours": 193,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 90422
+    "views": 90710
    }
   ]
  },
@@ -6650,12 +6657,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 12.7,
+    "ratio": 12.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 236831
+    "views": 237737
    }
   ]
  },
@@ -8542,12 +8549,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 183,
+    "hours": 184,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.4,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1386092
+    "views": 1389683
    }
   ]
  },
@@ -11306,12 +11313,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 42,
+    "hours": 43,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.0,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 99242
+    "views": 99623
    }
   ]
  },
@@ -11898,12 +11905,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 147,
+    "hours": 148,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 276379
+    "views": 276826
    }
   ]
  },

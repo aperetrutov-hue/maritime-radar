@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -207,6 +207,11 @@
    "conf": 90,
    "reason": "Maritime transport costs increased by conflicts and climate factors.",
    "title": "Financial Times: Kostot e transportit detar janë rritur në nivele rekord për shkak të konflikteve dhe faktorëve klimatikë"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG Carrier Glasgow Hit by Projectiles in Strait of Hormuz"
   }
  ],
  "items": [
@@ -2057,6 +2062,20 @@
    "story": "jersey-shore-uscg-helicopter-rescue",
    "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-klipper-container-loss",
+   "title": "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured",
+   "us": false
   }
  ],
  "morning_sent": true,
