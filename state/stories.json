@@ -1816,6 +1816,33 @@
   "topic": "Methanol fuel dredging barge",
   "us": false
  },
+ "brightline-train-fatal-strike-florida": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T23:54:37+00:00",
+  "headlines": [
+   "25-year-old killed after being struck by Brightline train"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:54:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDliVFhfR0ZFcVN5RlhjY3JSa2hObXFVY3Q1U3ptYXFEdDRwNjZMWklpZnpTaEZzbGVSNU5oWXFMSlZXaVVOdElXejZHUmFCMF9HbF9ZYWNZakMxS2k2Z19QeDhqVVk5Qm1pTkszRUc2SjlkbVVfWU5ibXRpOVpNQ2VxQ2NlT0xYTzZVdkpDdWJZQTBvT1VGSF9CM3c2VXdVdkpHbDF3UmIzUTEtLWlfODMxbG95VEpMM0JBMWUyeEJpYlU?oc=5",
+   "published": "2026-12-03T11:41:47+00:00",
+   "title": "25-year-old killed after being struck by Brightline train"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDliVFhfR0ZFcVN5RlhjY3JSa2hObXFVY3Q1U3ptYXFEdDRwNjZMWklpZnpTaEZzbGVSNU5oWXFMSlZXaVVOdElXejZHUmFCMF9HbF9ZYWNZakMxS2k2Z19QeDhqVVk5Qm1pTkszRUc2SjlkbVVfWU5ibXRpOVpNQ2VxQ2NlT0xYTzZVdkpDdWJZQTBvT1VGSF9CM3c2VXdVdkpHbDF3UmIzUTEtLWlfODMxbG95VEpMM0JBMWUyeEJpYlU?oc=5",
+  "names": [],
+  "one_line": "A 25-year-old was killed after being struck by a Brightline train.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "25-year-old killed after being struck by Brightline train",
+  "topic": "Fatal train strike",
+  "us": true
+ },
  "brisbane-commercial-marina-opens": {
   "alerted": null,
   "big_sent": false,
@@ -2543,20 +2570,20 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T22:08:15+00:00",
+  "brk_at": "2026-12-03T23:54:37+00:00",
   "brk_score": 85,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
    "Cargo ship runs aground in Turkey due to severe storm",
    "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul",
    "Crew rescued by rope from storm-hit ship off Istanbul",
    "Seven Azerbaijanis among 10 rescued from grounded ship off Istanbul",
-   "Search and rescue efforts continue for 10 crew members of stranded vessel off Istanbul"
+   "Search and rescue efforts continue for 10 crew members of stranded vessel off Istanbul",
+   "Five crew members evacuated from ship off Istanbul as rescue resumes"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-03T22:08:15+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
    "published": "2026-12-03T21:52:02+00:00",
@@ -2568,11 +2595,6 @@
   ],
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
   "recent": [
-   {
-    "published": "2026-12-03T10:46:46+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
    {
     "published": "2026-12-03T12:05:55+00:00",
     "source": "Marine Insight",
@@ -2622,6 +2644,11 @@
     "published": "2026-12-03T20:09:09+00:00",
     "source": "İlke Haber Ajansı",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:23:08+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2644,7 +2671,8 @@
    "blue News",
    "Facebook",
    "Report.az",
-   "İlke Haber Ajansı"
+   "İlke Haber Ajansı",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
   "topic": "Cargo ship aground off Istanbul",
@@ -5631,24 +5659,24 @@
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T20:11:58+00:00",
-  "brk_score": 85,
+  "brk_at": "2026-12-03T23:54:37+00:00",
+  "brk_score": 95,
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Royal Caribbean Refused to Show Wife Footage of Husband Going Overboard",
-   "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard",
-   "Savannah firefighter dies after falling overboard on Royal Caribbean cruise",
    "Savannah firefighter dies after reportedly falling from cruise ship",
    "Georgia Firefighter Disappears Overboard From Cruise Ship",
-   "A Georgia Firefighter Mysteriously Went Overboard on a Thanksgiving Cruise. Now His Wife Is Demanding Answers"
+   "A Georgia Firefighter Mysteriously Went Overboard on a Thanksgiving Cruise. Now His Wife Is Demanding Answers",
+   "Savannah Firefighter Dies After Falling Overboard on Bahamas Cruise",
+   "Savannah Firefighter Dies After Falling Overboard in Bahamas",
+   "Firefighter dies after plunging overboard on cruise as wife finds daughter, 5, all alone"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T23:25:39+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DMzAwYUFDRzJkUmZIYXVqenRLZnpRQm51YU1Zd1VZd2N4anFzc25PYWFxQkhXZWtzdmE3ZnA0dWlIbmZUUy1mVlI4VjhIYXpoRUt4R09aQk1iUnJBaVJ6ZFdQNHU5dmFtanlrMGZlYkR5c3JCcVlITW5n?oc=5",
-   "published": "2026-12-03T22:08:00+00:00",
-   "title": "Georgia Firefighter Disappears Overboard From Cruise Ship"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vcHBNY0liUDg5R1o2eEdXWDViVk9TNTFiZ2lwMEs4enVyRThqcHllY3pxbGQzWHhQQVdmQ05EeFFiMmNxTExsYTg5WXZFSDR6S0hGM0RkQVJmdkM4RXpfQ3NIZGhLS0NMSDQ0U09Ra0t1Zw?oc=5",
+   "published": "2026-12-03T23:24:00+00:00",
+   "title": "Savannah Firefighter Dies After Falling Overboard on Bahamas Cruise"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -5656,11 +5684,6 @@
   ],
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
-   {
-    "published": "2026-12-03T13:49:00+00:00",
-    "source": "WJCL",
-    "trade": false
-   },
    {
     "published": "2026-12-03T16:12:12+00:00",
     "source": "Wide Open Country",
@@ -5740,6 +5763,26 @@
     "published": "2026-12-03T21:34:16+00:00",
     "source": "People.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T23:24:00+00:00",
+    "source": "Limapagi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T23:21:00+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T23:25:00+00:00",
+    "source": "SuaraGarut.ID",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T23:18:00+00:00",
+    "source": "The Mirror",
+    "trade": false
    }
   ],
   "score": 95,
@@ -5757,7 +5800,9 @@
    "cwibc.co.id",
    "People.com",
    "Cruise Law News",
-   "WSAV-TV"
+   "WSAV-TV",
+   "Limapagi",
+   "The Mirror"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -6199,6 +6244,41 @@
     "views": 124613
    }
   ]
+ },
+ "french-tugboat-strike-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T23:54:37+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-03T23:54:37+00:00",
+  "headlines": [
+   "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:54:37+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
+   "published": "2026-12-03T23:15:22+00:00",
+   "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation"
+  },
+  "link": "https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
+  "names": [],
+  "one_line": "Tugboat operators in 16 major French ports began an indefinite strike to defend cabotage regulations.",
+  "recent": [
+   {
+    "published": "2026-12-03T23:15:22+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
+  "topic": "French tugboat strike",
+  "us": false
  },
  "frying-pan-guide-brian-mark-hansen": {
   "alerted": null,
@@ -10738,6 +10818,33 @@
   "topic": "Emergency shoreline permits",
   "us": true
  },
+ "nc-officer-investigated-dragging-woman": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T23:54:37+00:00",
+  "headlines": [
+   "North Carolina officer investigated for dragging woman out of home"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:54:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXRHZ0ViNTBZWXBRYVR5LXpneGJaTTN5RUpobHNTOWZUYTNvNDc0WjM5YUdlYWg5X1BOWllkUC1KY3RYd1Q1c25zNWFKdHYwM19XckpaSWJKWTBHS0UyM0ZWSkJFR0NaMnNiWWZZLThQcnc2R29fT2JVQ1RqWTNnazQ0SHlJeVJaSzY1VmJjbVN0cTI4dEUxZFpsQ2RzNEhoYTl4T2l3?oc=5",
+   "published": "2026-12-03T11:47:00+00:00",
+   "title": "North Carolina officer investigated for dragging woman out of home"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXRHZ0ViNTBZWXBRYVR5LXpneGJaTTN5RUpobHNTOWZUYTNvNDc0WjM5YUdlYWg5X1BOWllkUC1KY3RYd1Q1c25zNWFKdHYwM19XckpaSWJKWTBHS0UyM0ZWSkJFR0NaMnNiWWZZLThQcnc2R29fT2JVQ1RqWTNnazQ0SHlJeVJaSzY1VmJjbVN0cTI4dEUxZFpsQ2RzNEhoYTl4T2l3?oc=5",
+  "names": [],
+  "one_line": "A North Carolina officer is under investigation after being recorded dragging a woman out of her home.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "North Carolina officer investigated for dragging woman out of home",
+  "topic": "Officer investigated for dragging woman",
+  "us": true
+ },
  "neil-diamond-musical-miami": {
   "alerted": null,
   "big_sent": false,
@@ -11060,18 +11167,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T14:50:49+00:00",
+  "brk_at": "2026-12-03T23:54:37+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-03T14:50:49+00:00",
   "headlines": [
-   "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection"
+   "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection",
+   "Norwegian Escape Delays Dec. 4 Check-In by 30 Minutes"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUluM3lQcjVBNHYxNW1YdWMwQVZUaDFhUkgxWDJmcnp2ZXE1NnU5QzRmOEJrWXViTzhlNE1wcnRrcGxZMnVkWm15dmoxWFpkZ3RmdkxPcDJ5S3hySDFWTFVBUUw0YTY1anVTbVhKcF9yV0gxamxlMkk1d0NQcTNPQjZtMDlkSDVNOUJUd1FzeWxWMTUyanJRamp6dHdmQWExblBv?oc=5",
-   "published": "2026-12-03T14:47:17+00:00",
-   "title": "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDB5T0RSc0JIbTNzRjBnVXN4aWpHbXp2RlJjMmktMUtITlFwMThaZmJqYUtxV0dIQXNCQ0Ywb1FJbjljTlNEZ3pRWWFLSWFpb010bWlndmI0Tld2bU5DYk5aZG5hVjJibThrY3ZBaWtWcmpKZm5la2NvbFduNUNmLVBZVXBLZGFCcnNZMWVjUWNoRWJnMGxvY3lrMks2clI5NWQwRE0wVWV4UQ?oc=5",
+   "published": "2026-12-03T23:04:37+00:00",
+   "title": "Norwegian Escape Delays Dec. 4 Check-In by 30 Minutes"
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUluM3lQcjVBNHYxNW1YdWMwQVZUaDFhUkgxWDJmcnp2ZXE1NnU5QzRmOEJrWXViTzhlNE1wcnRrcGxZMnVkWm15dmoxWFpkZ3RmdkxPcDJ5S3hySDFWTFVBUUw0YTY1anVTbVhKcF9yV0gxamxlMkk1d0NQcTNPQjZtMDlkSDVNOUJUd1FzeWxWMTUyanJRamp6dHdmQWExblBv?oc=5",
   "names": [
@@ -11083,11 +11191,17 @@
     "published": "2026-12-03T14:47:17+00:00",
     "source": "Cruise Hive",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T23:04:37+00:00",
+    "source": "deeparrival.com",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "deeparrival.com"
   ],
   "title": "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection",
   "topic": "Norwegian Escape Coast Guard delay",
@@ -12466,6 +12580,41 @@
   "topic": "USCGC Polar Star Antarctic mission",
   "us": true
  },
+ "polk-county-fake-cash-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T23:54:37+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T23:54:37+00:00",
+  "headlines": [
+   "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:54:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSE53WUVDclVFRzROb1hubGxfR2hUb2xZdEFYOVo2bEgtWEZLMFJOMWJfZWhIX0RJdXI0dGctelNaRnBnWC1nTnBXeWc3dldhNXF5Z0dQTldmYjYxNlp0anQ0WGpuVFJmWjE2VVVjdEtKem04ekl6WnVWeW1SeF8zWmVmTjJVYjJSODhXM0hZVDU4Z1pDcVprNWtFQjVDNkxxcEJDaFU1YkxtbThxM3RQOERydWlSRDAySTI5V2hMQjJYNnJtNmdwbHNfeHROTU9McC1HVUtQZDZ4aFZyU2U1UkJtc2RWM0phTmh0ckxMYS1OMlB5S0E?oc=5",
+   "published": "2026-12-03T19:01:38+00:00",
+   "title": "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSE53WUVDclVFRzROb1hubGxfR2hUb2xZdEFYOVo2bEgtWEZLMFJOMWJfZWhIX0RJdXI0dGctelNaRnBnWC1nTnBXeWc3dldhNXF5Z0dQTldmYjYxNlp0anQ0WGpuVFJmWjE2VVVjdEtKem04ekl6WnVWeW1SeF8zWmVmTjJVYjJSODhXM0hZVDU4Z1pDcVprNWtFQjVDNkxxcEJDaFU1YkxtbThxM3RQOERydWlSRDAySTI5V2hMQjJYNnJtNmdwbHNfeHROTU9McC1HVUtQZDZ4aFZyU2U1UkJtc2RWM0phTmh0ckxMYS1OMlB5S0E?oc=5",
+  "names": [],
+  "one_line": "A Polk County woman turned herself in after paying a rideshare driver with a fake $100 bill.",
+  "recent": [
+   {
+    "published": "2026-12-03T19:01:38+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100",
+  "topic": "Woman turns herself in for fake cash",
+  "us": true
+ },
  "ponant-st-lawrence-itinerary-change": {
   "alerted": null,
   "big_sent": false,
@@ -13788,6 +13937,33 @@
   "topic": "First large floating data centre",
   "us": true
  },
+ "san-diego-river-man-rescued": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T23:54:37+00:00",
+  "headlines": [
+   "Man rescued from San Diego River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:54:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVUZGJVQ05UNTZydmxpOERJVVUtZXJzRUtLZ1E1Rm1LTkJZMzRwMHpqZG1wd0RFT2dTUTdCdmEwVFFkd3VFQjg5djNqd3pzVlVuNW1GLXZaclVWb0Z4NWhPaXBRVFRGMUhFc21hX3NSOXBPblMyTGlMR2k4ZkpVY05zVXFHNUh3bllVZg?oc=5",
+   "published": "2026-12-03T03:57:25+00:00",
+   "title": "Man rescued from San Diego River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVUZGJVQ05UNTZydmxpOERJVVUtZXJzRUtLZ1E1Rm1LTkJZMzRwMHpqZG1wd0RFT2dTUTdCdmEwVFFkd3VFQjg5djNqd3pzVlVuNW1GLXZaclVWb0Z4NWhPaXBRVFRGMUhFc21hX3NSOXBPblMyTGlMR2k4ZkpVY05zVXFHNUh3bllVZg?oc=5",
+  "names": [],
+  "one_line": "A man was rescued from the San Diego River.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man rescued from San Diego River",
+  "topic": "Man rescued from river",
+  "us": true
+ },
  "san-francisco-events-roundup-dec": {
   "alerted": null,
   "big_sent": false,
@@ -14372,15 +14548,15 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Cubans scramble to recover goods from sunken container ship",
    "Shipwreck off Cuba brings beach scavenging amid deep economic crisis",
    "Cubans Travel Up to 90 Miles to Recover Goods From Sunken Cargo Ship Amid Economic Crisis: Report",
    "Cubans collect food and goods from sunken cargo ship",
    "Cubans Scour Beaches After Containership Sinks",
-   "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean"
+   "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean",
+   "International press gathers testimonies from Cubans searching for goods from the sunken ship near Artemisa"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdFFrYlJkU2JQcEFaczQ3c3B5WVRDNVRrV0hSLURUa0ZMb2R1YUNhdmI3N2VJN01CUVF0LUZQWk9mUnFkNVNteFhKWTBxQ3hSUHJNelhIaVJycWc1LWlwa0tRMnhHcGdPYm1yV0pSX0w5Q25rRlZBREtIZ2VUcWZzZmdneGpCanhsOGFCaFFlalp0cklyTGNYS1FqcFFWdU1zWXQ4bHBMTUdyV1lUSGgtQnRMa1dFV3ZKVHJYWkYwVFpKcDBnbkptNVNGYXU2d1V1Tk9MLUxOUjQwcVN0MFRMZnNQY1EzM083dDdnQ015T3EwUTZsZk1MOVUwLTRvbFU?oc=5",
    "published": "2026-12-03T22:55:20+00:00",
@@ -14429,6 +14605,11 @@
     "published": "2026-12-03T22:55:20+00:00",
     "source": "dailyadvance.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T21:40:39+00:00",
+    "source": "CiberCuba",
+    "trade": false
    }
   ],
   "score": 62,
@@ -14450,7 +14631,8 @@
    "upi",
    "The Maritime Executive",
    "Star Beacon",
-   "dailyadvance.com"
+   "dailyadvance.com",
+   "CiberCuba"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -14902,18 +15084,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T15:00:52+00:00",
+  "brk_at": "2026-12-03T23:54:37+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-03T15:00:52+00:00",
   "headlines": [
-   "Worker hospitalized after oil tanker crashes into utility truck in South Portland"
+   "Worker hospitalized after oil tanker crashes into utility truck in South Portland",
+   "Tanker truck crash shuts down both directions of I-20 in Gregg County"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:00:52+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPN1ppcXgtZ01sZ094eEhDY2ttYTczamtxQkRWOG82dWR1TERfLWhSLWE3d2ZleG9Mb2xUQ1lsRC1nZDhlMGV4RG9aaG5WMl85bmQ4VUlxU0tGbm1aa1M1WnZ3T29KT3Z6Y1J3dHpmTGZCZWFGcDhvRXFnM3VEcGR0R2taa0h5UVpBUGVLUEtRWHZ2Z1VuNGdUVVRRZnFDMmswZjFmUkxLQTJtSGFvMVNEcmRuMzRQNzBTUURqdllUZXYyYm1SQWFVSTNCNzNzTHFNU3djeEI0THFRbF9JbEtXZ0NtQWdNcHRwNHpHWWZZZ0l0ck9aM0x4d2ZsWmFiQVJMeG9zQTN6M0pSQkVaR0JNazZzQWU?oc=5",
-   "published": "2026-12-03T14:52:00+00:00",
-   "title": "Worker hospitalized after oil tanker crashes into utility truck in South Portland"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUdPQUNfbERrUlhFVVJ1SnJZbmxib1hsNTh1WndUdDVKVVpfeERGWGZvZ0dQdHRxT0ptM0M5RnJSZ1ZpaG80cGo1YUZDQU90dEs3MVVVMTdBUVAyTk9nZjhPX0RuSDR0eVN1R2U5a3BKYUVSMFZqUVM4My1BLVMtNkszb0dMUjVYQ2xYQ3ZzOXo3cno0ZnJZOUh1cHZ2aWlKQ2hMX3hpczBKSDB6VEp0eVVnWDFFcExYVW5maTJXTQ?oc=5",
+   "published": "2026-12-03T18:38:51+00:00",
+   "title": "Tanker truck crash shuts down both directions of I-20 in Gregg County"
   },
   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPN1ppcXgtZ01sZ094eEhDY2ttYTczamtxQkRWOG82dWR1TERfLWhSLWE3d2ZleG9Mb2xUQ1lsRC1nZDhlMGV4RG9aaG5WMl85bmQ4VUlxU0tGbm1aa1M1WnZ3T29KT3Z6Y1J3dHpmTGZCZWFGcDhvRXFnM3VEcGR0R2taa0h5UVpBUGVLUEtRWHZ2Z1VuNGdUVVRRZnFDMmswZjFmUkxLQTJtSGFvMVNEcmRuMzRQNzBTUURqdllUZXYyYm1SQWFVSTNCNzNzTHFNU3djeEI0THFRbF9JbEtXZ0NtQWdNcHRwNHpHWWZZZ0l0ck9aM0x4d2ZsWmFiQVJMeG9zQTN6M0pSQkVaR0JNazZzQWU?oc=5",
   "names": [],
@@ -14923,11 +15106,17 @@
     "published": "2026-12-03T14:52:00+00:00",
     "source": "newscentermaine.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T18:38:51+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "newscentermaine.com"
+   "newscentermaine.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Worker hospitalized after oil tanker crashes into utility truck in South Portland",
   "topic": "Tanker truck crash South Portland",
@@ -15841,24 +16030,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T18:33:46+00:00",
+  "brk_at": "2026-12-03T23:54:37+00:00",
   "brk_score": 50,
   "eff": 30,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
    "Small plane crashes into home and bursts into flames southeast of Dallas",
    "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion",
    "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
    "Small plane crashes into home in Kaufman County and bursts into flames, killing 2 on board",
-   "Small plane crashes into home in Texas and bursts into flames, killing 2 on board"
+   "Small plane crashes into home in Texas and bursts into flames, killing 2 on board",
+   "Plane Crashes Into Home and Bursts Into Flames"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVlWam00eVgtSmwzZFpFWU9tcVBPcFl4SHRsUTVqRkNmR1BZSDRvZjZxdjVJcnVjYU5GVW1kV1JwV1FxMzhpSDZoU0lmd05TMTVWTDBsRnROQUtQX21oYzRzaElVSWQ2OWxCa0psb3VhRHFRcUVUSS1FLXlQTjVMUkQ1Y0cwcjhvWEhRQTlQWnlrclJWem90NnczTnhQcW16UjhwQV9vakdFR2ltX2w0dWVjQk1sYTV5eHJ0UnJzN01EdV9sRmfSAcYBQVVfeXFMTlVZVmptNHlYLUpsM2RaRVlPbXFQT3BZeEh0bFE1akZDZkdQWUg0b2Y2cXY1SXJ1Y2FORlVtZFdScFdRcTM4aUg2aFNJZndOUzE1VkwwbEZ0TkFLUF9taGM0c2hJVUlkNjlsQmtKbG91YURxUXFFVEktRS15UE41TFJENWNHMHI4b1hIUUE5UFp5a3JSVnpvdDZ3M054UHFtelI4cEFfb2pHRUdpbV9sNHVlY0JNbGE1eXhydFJyczdNRHVfbEZn?oc=5",
-   "published": "2026-12-03T16:18:37+00:00",
-   "title": "Small plane crashes into home in Kaufman County and bursts into flames, killing 2 on board"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObE81amVQb2lYc3FrOVZCWmR4QTVlMEx2cW43TXNNaFhQLUpxXzY5aEQtTkpGNGJlMmVRb0ZxQl9xbmRZQjU1YVdkZGRPWXpVc2xQQTBqUXU1OFJPZDIyUE41aWdXazctbHVYdlo5U3N6U2ZtUDVEeFlKeFNtX1pZa210QTJtaTlvRDZob3R1OGFqZlpkSDEzV05DUm1oSVVJTXdNemNEVkhGNG8?oc=5",
+   "published": "2026-12-03T20:13:25+00:00",
+   "title": "Plane Crashes Into Home and Bursts Into Flames"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXNBQi1nYXVKSmxRVWxnR2JDOWdzUmtHNVZtQTVrUk1ReWNkZm9oRnk1bG5IUE1Eb3V4WEJWdmZGSXhvM1Rhb3owNVk2Nnc3TzhTX21FYXN6OWh6T2t0Rnd1YzdFNEwxRWNGeE1mZUFsWmFnZGFrMFprLTdSSi0ycG5nbm5EM043MXc?oc=5",
   "names": [],
@@ -15876,6 +16065,11 @@
    },
    {
     "published": "2026-12-03T16:07:46+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T20:13:25+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -18034,33 +18228,42 @@
  "western-states-storm-cleanup": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T23:54:37+00:00",
+  "brk_score": 30,
   "first_seen": "2026-12-03T15:20:15+00:00",
   "headlines": [
-   "Western states clean up from deadly storms"
+   "Western states clean up from deadly storms",
+   "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T23:54:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFQmdwel9WXy1URmxBMTlYTEtwR1NQcGo2SmhKanBDMzhfZmNrMWhRUEQwTmpVanRpRWhSTE5pTmJ2RnNNRXp1UFRxOWpxeUxlQWQwYkQwVVhhWUdfWFRjTVIwM2pacUhiVjFzdkgxLTIxekE0SEFWV0VvM2VpZw?oc=5",
-   "published": "2026-12-03T12:06:00+00:00",
-   "title": "Western states clean up from deadly storms"
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFIxb0RKMFN5bXI4Z3lTb3lNeVB3M25FamRmUnNmcHVtLTluRlRFbjB1dkpCU0xrVmxqVHkwU2U2S04zVk4zR2hJRkJWZXZXOGpheElFSmZ4OE1wTzdrZlQ1dVNiRTE2X0tuSTNzRE5SRmhBekM0TUdIeUI2ZWMyTVFKd0Q4S3JJVEFVT3JtNGlmOTJUaHpTOWxuNGRPekZOQWRmQWFGd01IY0dnZnBkbGdkSlJzaEZXQkRoS19lU05qMV9EbW1ZT3o1OWhLR1prNlFHRnV5Z1Q?oc=5",
+   "published": "2026-12-03T15:46:20+00:00",
+   "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations"
   },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFQmdwel9WXy1URmxBMTlYTEtwR1NQcGo2SmhKanBDMzhfZmNrMWhRUEQwTmpVanRpRWhSTE5pTmJ2RnNNRXp1UFRxOWpxeUxlQWQwYkQwVVhhWUdfWFRjTVIwM2pacUhiVjFzdkgxLTIxekE0SEFWV0VvM2VpZw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFIxb0RKMFN5bXI4Z3lTb3lNeVB3M25FamRmUnNmcHVtLTluRlRFbjB1dkpCU0xrVmxqVHkwU2U2S04zVk4zR2hJRkJWZXZXOGpheElFSmZ4OE1wTzdrZlQ1dVNiRTE2X0tuSTNzRE5SRmhBekM0TUdIeUI2ZWMyTVFKd0Q4S3JJVEFVT3JtNGlmOTJUaHpTOWxuNGRPekZOQWRmQWFGd01IY0dnZnBkbGdkSlJzaEZXQkRoS19lU05qMV9EbW1ZT3o1OWhLR1prNlFHRnV5Z1Q?oc=5",
   "names": [],
-  "one_line": "Western US states are cleaning up from a series of deadly storms.",
+  "one_line": "California firefighters carried out over 200 rescues and evacuations amid severe flooding.",
   "recent": [
    {
     "published": "2026-12-03T12:06:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:46:20+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 30,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "Western states clean up from deadly storms",
+  "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations",
   "topic": "Western states storm cleanup",
   "us": true
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -152,6 +152,104 @@
    "score": 45,
    "story": "shipwreck-windfall-cubans",
    "title": "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "texas-home-plane-crash",
+   "title": "Plane Crashes Into Home and Bursts Into Flames",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Dies After Falling Overboard on Bahamas Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Dies After Falling Overboard in Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter dies after plunging overboard on cruise as wife finds daughter, 5, all alone",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "french-tugboat-strike-dec-2026",
+   "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "western-states-storm-cleanup",
+   "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nc-officer-investigated-dragging-woman",
+   "title": "North Carolina officer investigated for dragging woman out of home",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "norwegian-escape-uscg-inspection-delay",
+   "title": "Norwegian Escape Delays Dec. 4 Check-In by 30 Minutes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Five crew members evacuated from ship off Istanbul as rescue resumes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "south-portland-tanker-truck-crash",
+   "title": "Tanker truck crash shuts down both directions of I-20 in Gregg County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "polk-county-fake-cash-arrest",
+   "title": "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "brightline-train-fatal-strike-florida",
+   "title": "25-year-old killed after being struck by Brightline train",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "san-diego-river-man-rescued",
+   "title": "Man rescued from San Diego River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-windfall-cubans",
+   "title": "International press gathers testimonies from Cubans searching for goods from the sunken ship near Artemisa",
    "us": false
   }
  ],
