@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
@@ -351,6 +351,48 @@
    "story": "ghost-ship-memorial-altar-grace-cathedral",
    "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-danish-navy-engines",
+   "title": "Multiple 175D Engines Bound for Royal Danish Navy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "american-west-paddlewheeler-retirement",
+   "title": "American Cruise Lines retires American West paddlewheeler",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "tennessee-jail-kitchen-explosion",
+   "title": "16 injured, including inmates, in Tennessee jail kitchen explosion",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "arizona-winter-storms",
+   "title": "Arizona storms bring heavy rain and mountain snow",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gabe-newell-counter-strike-knife",
+   "title": "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\"",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fleetzero-aet-hybrid-vessel",
+   "title": "AET and Fleetzero claim record range on plug-in hybrid offshore vessel",
+   "us": false
   }
  ],
  "morning_sent": false,

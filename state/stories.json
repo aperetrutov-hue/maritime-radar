@@ -359,6 +359,39 @@
   "topic": "American Heritage Basketball",
   "us": true
  },
+ "american-west-paddlewheeler-retirement": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T01:19:43+00:00",
+  "headlines": [
+   "American Cruise Lines retires American West paddlewheeler"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T01:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW84amZCS3pqM002RFAyZFp5QjM1THRuLXhnbUpreFFSMmJjZGdSVGxSTjhRa3BZQnE4OEFTRkxVb2tYdnFNYzludGZ2N2hJSVlxRlByT0xiczZ4VXZMMnd0S2RRYmx0aU11bXJRdHdrWEVmZ21oNHRfMGZYYkxKaVBCT0l6SVFTT2V3MWtvcHg0NjZvUnBRdkdZeDhCM0k?oc=5",
+   "published": "2026-12-03T01:16:33+00:00",
+   "title": "American Cruise Lines retires American West paddlewheeler"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW84amZCS3pqM002RFAyZFp5QjM1THRuLXhnbUpreFFSMmJjZGdSVGxSTjhRa3BZQnE4OEFTRkxVb2tYdnFNYzludGZ2N2hJSVlxRlByT0xiczZ4VXZMMnd0S2RRYmx0aU11bXJRdHdrWEVmZ21oNHRfMGZYYkxKaVBCT0l6SVFTT2V3MWtvcHg0NjZvUnBRdkdZeDhCM0k?oc=5",
+  "names": [],
+  "one_line": "American Cruise Lines has retired the American West paddlewheeler from its fleet.",
+  "recent": [
+   {
+    "published": "2026-12-03T01:16:33+00:00",
+    "source": "Travel Weekly",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Travel Weekly"
+  ],
+  "title": "American Cruise Lines retires American West paddlewheeler",
+  "topic": "American West paddlewheeler retirement",
+  "us": true
+ },
  "amtrak-airo-trains-upgrade": {
   "alerted": null,
   "big_sent": false,
@@ -614,6 +647,41 @@
   ],
   "title": "Apple TV just added lots of free classic movies, here’s everything new",
   "topic": "Apple TV adds free classic movies",
+  "us": true
+ },
+ "arizona-winter-storms": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T01:19:43+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-03T01:19:43+00:00",
+  "headlines": [
+   "Arizona storms bring heavy rain and mountain snow"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T01:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2hiaGlaeTRLNWc5RDE2cXNsLWRjYkE4TzVXQTNsem5PbTYwNWFUdF92a1ViZlZGSjZ6Uk9ZTUdFaThmUVhvOHZwREs4S1hXWGVhRklsdk9fMGg5RGRFWlJFUktxZktkNnR3ODRDb2VMTGNTNV8tdUI4YmJKNFR0TDVEcHZ3RGFtNVFBVmZ6MS1OcFNPckVYNEtGbmVSTlFZdkJlV0NiOUZCN1N1VVV6ZEpmLXQ?oc=5",
+   "published": "2026-12-02T14:40:33+00:00",
+   "title": "Arizona storms bring heavy rain and mountain snow"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2hiaGlaeTRLNWc5RDE2cXNsLWRjYkE4TzVXQTNsem5PbTYwNWFUdF92a1ViZlZGSjZ6Uk9ZTUdFaThmUVhvOHZwREs4S1hXWGVhRklsdk9fMGg5RGRFWlJFUktxZktkNnR3ODRDb2VMTGNTNV8tdUI4YmJKNFR0TDVEcHZ3RGFtNVFBVmZ6MS1OcFNPckVYNEtGbmVSTlFZdkJlV0NiOUZCN1N1VVV6ZEpmLXQ?oc=5",
+  "names": [],
+  "one_line": "Winter storms brought heavy rain and mountain snow across parts of Arizona.",
+  "recent": [
+   {
+    "published": "2026-12-02T14:40:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Arizona storms bring heavy rain and mountain snow",
+  "topic": "Arizona storms bring rain and snow",
   "us": true
  },
  "artemis-sailgp-win": {
@@ -3622,34 +3690,36 @@
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
    "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
-   "Fleetzero, AET Debut Plug-In Hybrid Vessel With About 10 MWh Battery"
+   "Fleetzero, AET Debut Plug-In Hybrid Vessel With About 10 MWh Battery",
+   "AET and Fleetzero claim record range on plug-in hybrid offshore vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-03T01:19:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFA5czQ5Q2I2VUdob0RLUXdoVFpEOVB2SHNlLXI1SmZfRW83aDJ2ejZnTUhTUVhHZDViTGplYk9SV2kwVkpnVDc1TUtBZlRrQzV4a2tENVYwNzhFandwWlVsU3p3SGVDMHN0QmdKSTB0alJSb3Y5Q0pqdnFMOFlvelJreXM?oc=5",
-   "published": "2026-12-02T13:59:10+00:00",
-   "title": "Fleetzero, AET Debut Plug-In Hybrid Vessel With About 10 MWh Battery"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGpWemUzMnFIQTktRV9TYkdLT0FvNU5rYUtjTmsyQ0VLZmJIU3ZGUXhXY2ppV3VzSXNYZHdjM0RVVmlzck8wak5ZRGxJNUIyY2lQb2dhWDF2UGtkNXd2MVN5djFSRXBfc0JLc1MyX3BmMzJGNlRRSVRhTEtMb3k3TTB1UXdiTjlqNEJPLXA0OGVNUU94dEtla2I1SnpRQVV1SWRUTnZDem1iZzVGVzFUN3ZPQ3hSU1FzSmxiSS1wM25OZw?oc=5",
+   "published": "2026-12-03T00:24:43+00:00",
+   "title": "AET and Fleetzero claim record range on plug-in hybrid offshore vessel"
   },
   "link": "https://www.marinelink.com/news/fleetzero-aet-unveil-recordrange-544722",
   "names": [],
   "one_line": "Fleetzero and AET have unveiled a retrofitted offshore support vessel with extended hybrid-electric range.",
   "recent": [
    {
-    "published": "2026-12-02T12:51:29+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
     "published": "2026-12-02T13:59:10+00:00",
     "source": "The EV Report",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T00:24:43+00:00",
+    "source": "TradeWinds News",
     "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "MarineLink",
-   "The EV Report"
+   "The EV Report",
+   "TradeWinds News"
   ],
   "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
   "topic": "Hybrid-electric offshore vessel",
@@ -3808,6 +3878,41 @@
     "views": 113390
    }
   ]
+ },
+ "gabe-newell-counter-strike-knife": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T01:19:43+00:00",
+  "headlines": [
+   "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\""
+  ],
+  "hot": "gabe-newell-leviathan-superyacht",
+  "last_seen": "2026-12-03T01:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObHlmQUdXdHVuTUwyNkVhYmRTTENyaGZDWXhSWHc1NHJiemthQWt5QUtnRVdVcjk3ZUlzZ3lwdUNNTTVJSF9DZUZMNWNDR1lISDVjOHdCZDU5d2Vqd2ZsY1lZZXJ2YlE5LWdnc0RnV3hKVk1JdXprRzkyZmRoOXZmQk1MNGpnaUlMRW5CNWl0T1BaM0ZkMWRDNU0yUUFudWlUTWdXenNzRjFLOC13UFlCalJmWERXQzBHNXJvczZ3ck1QeVhXQklFcGpXa3J3d2RZVmFJYmtraTVJeV9KOEF5TC10R3ZrSDU3a3k2X01kVDd0TnhZUVQ5TF82OWVyMjE4?oc=5",
+   "published": "2026-12-03T00:49:44+00:00",
+   "title": "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\""
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObHlmQUdXdHVuTUwyNkVhYmRTTENyaGZDWXhSWHc1NHJiemthQWt5QUtnRVdVcjk3ZUlzZ3lwdUNNTTVJSF9DZUZMNWNDR1lISDVjOHdCZDU5d2Vqd2ZsY1lZZXJ2YlE5LWdnc0RnV3hKVk1JdXprRzkyZmRoOXZmQk1MNGpnaUlMRW5CNWl0T1BaM0ZkMWRDNU0yUUFudWlUTWdXenNzRjFLOC13UFlCalJmWERXQzBHNXJvczZ3ck1QeVhXQklFcGpXa3J3d2RZVmFJYmtraTVJeV9KOEF5TC10R3ZrSDU3a3k2X01kVDd0TnhZUVQ5TF82OWVyMjE4?oc=5",
+  "names": [
+   "Gabe Newell"
+  ],
+  "one_line": "Valve developers recalled having to talk Gabe Newell out of selling a real-life Counter-Strike knife.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:49:44+00:00",
+    "source": "GamesRadar+",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "GamesRadar+"
+  ],
+  "title": "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\"",
+  "topic": "Gabe Newell Counter-Strike knife anecdote",
+  "us": true
  },
  "galapagos-cruise-travel-review": {
   "alerted": null,
@@ -8095,6 +8200,39 @@
    }
   ]
  },
+ "royal-danish-navy-engines": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T01:19:43+00:00",
+  "headlines": [
+   "Multiple 175D Engines Bound for Royal Danish Navy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T01:19:43+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/multiple-175d-engines-bound-for-royal-danish-navy",
+   "published": "2026-12-02T22:57:46+00:00",
+   "title": "Multiple 175D Engines Bound for Royal Danish Navy"
+  },
+  "link": "https://maritime-executive.com/article/multiple-175d-engines-bound-for-royal-danish-navy",
+  "names": [],
+  "one_line": "Everllence will supply 175D high-speed GenSets for four new support vessels for the Royal Danish Navy.",
+  "recent": [
+   {
+    "published": "2026-12-02T22:57:46+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Multiple 175D Engines Bound for Royal Danish Navy",
+  "topic": "Royal Danish Navy engine order",
+  "us": false
+ },
  "russian-tanker-dardanelles": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -9256,6 +9394,41 @@
   "title": "Tanker overturns on auto in Jharkhand’s Gumla, six killed; schoolchildren among victims",
   "topic": "Tanker overturns on autorickshaw",
   "us": false
+ },
+ "tennessee-jail-kitchen-explosion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T01:19:43+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-03T01:19:43+00:00",
+  "headlines": [
+   "16 injured, including inmates, in Tennessee jail kitchen explosion"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T01:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmhFMlZJSmV2TmZNT2hJT2NGQUdoZW9hS3d6ZDJRamNCV0p1LUxZZDhvcE9TOHNQaWtQcDlvUkw4bVo0QzRBODB3V2tQalNYa0xXOW81N2NNZXlkMzdHVmgwQ1BuOEZHR3hGR3dDLW1FMXpsYWhFLWhmSUh0a08xYWZSVzVSajExRXNldk5hbm5rcnBZWlhHTzNqNFBwQU1VTldDR1IwTUJGc3Jjd0HSAa4BQVVfeXFMUFpoRTJWSUpldk5mTU9oSU9jRkFHaGVvYUt3emQyUWpjQldKdS1MWWQ4b3BPUzhzUGlrUHA5b1JMOG1aNEM0QTgwd1drUGpTWGtMVzlvNTdjTWV5ZDM3R1ZoMENQbjhGR0d4Rkd3Qy1tRTF6bGFoRS1oZklIdGtPMWFmUlc1UmoxMUVzZXZOYW5ua3JwWVpYR08zajRQcEFNVU5XQ0dSME1CRnNyY3dB?oc=5",
+   "published": "2026-12-02T23:41:00+00:00",
+   "title": "16 injured, including inmates, in Tennessee jail kitchen explosion"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmhFMlZJSmV2TmZNT2hJT2NGQUdoZW9hS3d6ZDJRamNCV0p1LUxZZDhvcE9TOHNQaWtQcDlvUkw4bVo0QzRBODB3V2tQalNYa0xXOW81N2NNZXlkMzdHVmgwQ1BuOEZHR3hGR3dDLW1FMXpsYWhFLWhmSUh0a08xYWZSVzVSajExRXNldk5hbm5rcnBZWlhHTzNqNFBwQU1VTldDR1IwTUJGc3Jjd0HSAa4BQVVfeXFMUFpoRTJWSUpldk5mTU9oSU9jRkFHaGVvYUt3emQyUWpjQldKdS1MWWQ4b3BPUzhzUGlrUHA5b1JMOG1aNEM0QTgwd1drUGpTWGtMVzlvNTdjTWV5ZDM3R1ZoMENQbjhGR0d4Rkd3Qy1tRTF6bGFoRS1oZklIdGtPMWFmUlc1UmoxMUVzZXZOYW5ua3JwWVpYR08zajRQcEFNVU5XQ0dSME1CRnNyY3dB?oc=5",
+  "names": [],
+  "one_line": "A kitchen explosion at a Tennessee jail injured 16 people, including inmates.",
+  "recent": [
+   {
+    "published": "2026-12-02T23:41:00+00:00",
+    "source": "WKYT",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WKYT"
+  ],
+  "title": "16 injured, including inmates, in Tennessee jail kitchen explosion",
+  "topic": "Tennessee jail kitchen explosion",
+  "us": true
  },
  "texas-mosque-fires-investigation": {
   "alerted": null,
