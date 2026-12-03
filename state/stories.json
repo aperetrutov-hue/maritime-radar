@@ -1053,19 +1053,19 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
    "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
    "Containers lost after crew loosened lashings at sea to save time",
    "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
    "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?",
-   "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured"
+   "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured",
+   "Investigators solve mystery of why cargo ship lost 16 containers full of bananas"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:29:42+00:00",
+  "last_seen": "2026-12-03T15:39:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1BQUkNYU2s3ZjJqTklEZmYtYlA3eDZiWkFXZ19xXzdWWUZGZllqSlREa3RQQTRLUE9wMjdHNDl5OGFlUEtzRWRXTUl4bUNvbnlVSENMWVcxUUFYSzBFRm83TElrVHA1dHVBWU1heVNySTliaDNmNS1Ud2FWSk54eVFB?oc=5",
-   "published": "2026-12-03T15:05:15+00:00",
-   "title": "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzZfVy13NWNISE1qbXhYcnpfRTRIZ3YwMERNWEhhWmROdDhHRXR6M1dtR1phZm9pbEM4VVloT2l4TFhDQTRDOHFaS1hSYmtqUUdTUzIybnJvNFlIckstRGx1a015VFdnT0NldTRjTmJqVjNndDBWWDFxUEg3cExZVzJQQWdhTnhyMVpz?oc=5",
+   "published": "2026-12-03T15:26:34+00:00",
+   "title": "Investigators solve mystery of why cargo ship lost 16 containers full of bananas"
   },
   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
   "names": [
@@ -1112,6 +1112,11 @@
     "published": "2026-12-03T12:26:47+00:00",
     "source": "Demokratis.co.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:26:34+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1125,7 +1130,8 @@
    "TradeWinds News",
    "BBC",
    "Diplomacy and Law",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "AOL.co.uk"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -3287,6 +3293,41 @@
   ],
   "title": "Francesco Schettino Begins Anew After Prison",
   "topic": "Francesco Schettino post-prison life",
+  "us": false
+ },
+ "costa-victoria-scrapping-turkey": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:39:20+00:00",
+  "headlines": [
+   "The Ship “Costa Victoria” Will Be Scrapped in Turkey"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:39:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVEk1OWU1c2hNMWtnbzVYQVRXR29iMnVNcU5Iek1HNEdwTUtLa25NeUpxNEJPVjZOMG5XVV9pZ0FMSzdZR3RveV9UYW9xbEJUMDhYdUNyNjhxSWhmeFA2T0lvVFZyNm94NFhqbjNxMXlBd2s?oc=5",
+   "published": "2026-12-03T05:40:25+00:00",
+   "title": "The Ship “Costa Victoria” Will Be Scrapped in Turkey"
+  },
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVEk1OWU1c2hNMWtnbzVYQVRXR29iMnVNcU5Iek1HNEdwTUtLa25NeUpxNEJPVjZOMG5XVV9pZ0FMSzdZR3RveV9UYW9xbEJUMDhYdUNyNjhxSWhmeFA2T0lvVFZyNm94NFhqbjNxMXlBd2s?oc=5",
+  "names": [
+   "Costa Victoria"
+  ],
+  "one_line": "The cruise ship Costa Victoria is scheduled to be scrapped in Turkey.",
+  "recent": [
+   {
+    "published": "2026-12-03T05:40:25+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "The Ship “Costa Victoria” Will Be Scrapped in Turkey",
+  "topic": "Costa Victoria scrapping in Turkey",
   "us": false
  },
  "cotter-triton-basketball": {
@@ -7636,6 +7677,41 @@
   "topic": "Liberia world largest ship registry",
   "us": false
  },
+ "lifeboat-davit-safety-guidelines": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:39:20+00:00",
+  "headlines": [
+   "The Missing Link in Lifeboat Safety"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:39:20+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
+   "published": "2026-12-03T13:49:38+00:00",
+   "title": "The Missing Link in Lifeboat Safety"
+  },
+  "link": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
+  "names": [
+   "Paul Watkins"
+  ],
+  "one_line": "A lack of standardized terminology and guidelines for davit suspension parts creates safety risks for lifeboats.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:49:38+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "The Missing Link in Lifeboat Safety",
+  "topic": "Lifeboat safety standards and davit parts",
+  "us": false
+ },
  "lily-jean-wreckage-divers": {
   "alerted": null,
   "big_sent": false,
@@ -10195,6 +10271,41 @@
   "title": "Discover Panama City: Luxury at JW Marriott Panama and Adventures Beyond",
   "topic": "Panama City travel guide",
   "us": true
+ },
+ "panama-earthquake-december-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T15:39:20+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-03T15:39:20+00:00",
+  "headlines": [
+   "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:39:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFJVb3NQaFdBc2RTOGJfRFZ1azFyai1yaWJBQ2hnV1VyaXBsMzVoMzZ5TVJ1UEtvTldoX2g1V2d3MFByLUliWk9FeDlZYXNLN25lbW5kU2pRZko2WTJZYzJDaE1HRU4tMXlkdzFPd2gtRGVHZU43dTRmZ1ItR3BOTExQYWphS2twQ1RrOHJQTzNhMVk5bzQ2WEw1RUJsbmpNczZNOU5NYUpHT2N4T2xSbXJWYjRlUGpZWWlDZVRheEhnYjJXV2wxZ2NTQQ?oc=5",
+   "published": "2026-12-03T11:15:52+00:00",
+   "title": "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFJVb3NQaFdBc2RTOGJfRFZ1azFyai1yaWJBQ2hnV1VyaXBsMzVoMzZ5TVJ1UEtvTldoX2g1V2d3MFByLUliWk9FeDlZYXNLN25lbW5kU2pRZko2WTJZYzJDaE1HRU4tMXlkdzFPd2gtRGVHZU43dTRmZ1ItR3BOTExQYWphS2twQ1RrOHJQTzNhMVk5bzQ2WEw1RUJsbmpNczZNOU5NYUpHT2N4T2xSbXJWYjRlUGpZWWlDZVRheEhnYjJXV2wxZ2NTQQ?oc=5",
+  "names": [],
+  "one_line": "A magnitude 7.7 earthquake hit Panama near Herrera province and shook Panama City.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:15:52+00:00",
+    "source": "WKEF",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WKEF"
+  ],
+  "title": "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City",
+  "topic": "Magnitude 7.7 earthquake hits Panama",
+  "us": false
  },
  "panama-partnership-exercise": {
   "alerted": null,

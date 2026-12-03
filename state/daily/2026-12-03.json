@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2075,6 +2075,34 @@
    "score": 45,
    "story": "baltic-klipper-container-loss",
    "title": "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-klipper-container-loss",
+   "title": "Investigators solve mystery of why cargo ship lost 16 containers full of bananas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "costa-victoria-scrapping-turkey",
+   "title": "The Ship “Costa Victoria” Will Be Scrapped in Turkey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "panama-earthquake-december-2026",
+   "title": "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lifeboat-davit-safety-guidelines",
+   "title": "The Missing Link in Lifeboat Safety",
    "us": false
   }
  ],
