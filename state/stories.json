@@ -1395,17 +1395,23 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T13:45:16+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-03T02:30:17+00:00",
+  "brk_score": 62,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Car Carrier Rescues Refugees Drifting in a Raft Off Crete",
    "Car Carrier Rescues 56 Sudanese Refugees South of Crete",
-   "Car carrier rescues 56 people from distressed boat off Crete"
+   "Car carrier rescues 56 people from distressed boat off Crete",
+   "Höegh Autoliners’ car carrier rescues 56 people from raft south of Crete"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-03T02:30:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSllkUjhtTG9CeGlINGhQNTdVd01iLTZWaEoxREh3bE5EcTB1Y1VUM0NtTVREMXNmZnprWDA4bnkxTTJBZV9BeDhCUGkyZkF6Zk9ycVNhRkxUVXVTS1FfWFJ2STducnZLU2taYi16M2dGTlVXVkFLN1ljajBySlIwRHU4cVlaOWFXTUt1MkkwbXVoSjhOMThhUXBVUENfekNjZkdmb1BmbnZsY1F2QlR3YjRTZlRaOGVYOS1DcTJnaWNnamc?oc=5",
+   "published": "2026-12-03T02:00:30+00:00",
+   "title": "Höegh Autoliners’ car carrier rescues 56 people from raft south of Crete"
+  },
   "link": "https://maritime-executive.com/article/car-carrier-rescues-refugees-drifting-in-a-raft-off-crete",
   "names": [
    "Hoegh Autoliners"
@@ -1413,8 +1419,8 @@
   "one_line": "A Hoegh Autoliners car carrier rescued a group of Sudanese refugees drifting on a raft south of Crete.",
   "recent": [
    {
-    "published": "2026-12-02T12:02:09+00:00",
-    "source": "safety4sea",
+    "published": "2026-12-03T02:00:30+00:00",
+    "source": "Shipping Telegraph",
     "trade": false
    }
   ],
@@ -1422,7 +1428,8 @@
   "sources": [
    "The Maritime Executive",
    "Wisevoter",
-   "safety4sea"
+   "safety4sea",
+   "Shipping Telegraph"
   ],
   "title": "Car Carrier Rescues Refugees Drifting in a Raft Off Crete",
   "topic": "Car carrier rescues refugees off Crete",
@@ -1714,12 +1721,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 37,
+    "hours": 38,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.3,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 142616
+    "views": 143219
    }
   ]
  },
@@ -3640,30 +3647,36 @@
   "breaking": false,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Final hours of firefighter dad who went overboard as wife begs to see footage"
+   "Final hours of firefighter dad who went overboard as wife begs to see footage",
+   "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony"
   ],
-  "hot": null,
-  "last_seen": "2026-12-02T20:57:22+00:00",
+  "hot": "firefighter-man-overboard-footage-quest",
+  "last_seen": "2026-12-03T02:30:17+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9yZENBRlVSbVcxVVdFejJ3WUZFWGVTTUVQZ001TU4yZGhGLVJpaVVValpaaVdBTk1YTW5ULU5fXzFyWEt0Y2JyWVdTbmhFMW1iYnpZUVY2MzlBSUx1a0NkdW5Fei14TEVtTlRSZ0RlNG5sdF9WTDh6MEdFa2xGNnMyaUhWSFpoSlVnSlY1RmxMczZWWUZCaVJ5aw?oc=5",
    "published": "2026-12-02T20:41:50+00:00",
-   "title": "Final hours of firefighter dad who went overboard as wife begs to see footage"
+   "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9yZENBRlVSbVcxVVdFejJ3WUZFWGVTTUVQZ001TU4yZGhGLVJpaVVValpaaVdBTk1YTW5ULU5fXzFyWEt0Y2JyWVdTbmhFMW1iYnpZUVY2MzlBSUx1a0NkdW5Fei14TEVtTlRSZ0RlNG5sdF9WTDh6MEdFa2xGNnMyaUhWSFpoSlVnSlY1RmxMczZWWUZCaVJ5aw?oc=5",
   "names": [],
-  "one_line": "The family of a firefighter who went overboard from a cruise ship continues to plead for surveillance footage.",
+  "one_line": "The wife of a firefighter who vanished from a cruise ship is pleading to see balcony video evidence.",
   "recent": [
+   {
+    "published": "2026-12-02T20:41:50+00:00",
+    "source": "The Sun",
+    "trade": false
+   },
    {
     "published": "2026-12-02T20:41:50+00:00",
     "source": "The Sun",
     "trade": false
    }
   ],
-  "score": 75,
+  "score": 85,
   "sources": [
    "The Sun"
   ],
-  "title": "Final hours of firefighter dad who went overboard as wife begs to see footage",
+  "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
   "topic": "Firefighter man overboard investigation",
   "us": true
  },
@@ -3942,21 +3955,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 148,
+    "hours": 149,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 240707
+    "views": 241170
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 101,
+    "hours": 103,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 34.6,
+    "ratio": 34.7,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 113885
+    "views": 114215
    }
   ]
  },
@@ -4490,14 +4503,16 @@
   "headlines": [
    "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
    "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed",
-   "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm"
+   "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm",
+   "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter",
+   "Hatteras-Ocracoke ferry service suspended; dredging needed to clear channel"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T00:59:39+00:00",
+  "last_seen": "2026-12-03T02:30:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVRXRXpNdm5qSnNfLTdKajU5U3AwWElqcjFzYjZ3VEgwenk4elo0dENZT2dBQUVfVGtRZTl2emN6X0dzckstZjVqaXg2VVZzclY0U2dTQmRtWXhFTHMxc1dUby1oUl9iemVQMXpoaFo3cWQzMUszR29aV0tGWnhCenN0ckpTVzFqVU9qZUFoVThEb0FDMnZUNWFRbUJKeGZxRjNwZFd3ZGE0cXdYQ1ZwbDNKVXdtdVA5V2s5WlVtMFFxamxsRG5JRzB2QXh6UTJrUHJCNjVUcXlFRHc?oc=5",
-   "published": "2026-12-02T23:25:39+00:00",
-   "title": "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm"
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSkJvVFpncnpUdXEtWWRCakw5YVdfNzd2eERYMGt0c1M4UlZzYVEtV2N3YXpVTk5TSE1JRU1wWWh3VURySHFqT0NYN1ZHOVVtdzVnbjItZWlSb3dXa2ozRW5CXzlOWG9XOTJEZFVIZGUySTZZQWY4alZlOFBMZWdQMlUzT2U3UHktTUlKbVhKQ3VUUnhqR2Q0WWFlclRMMWRKTThEbzBnbHV2UHhrSUs2WGlUWHlrYnhzMHVkTnpmMmNzMkwwZHcwNWtiNmRqM2xqQ3RVR0E5ODZYYTRUY1Z5S2xmcThHMTdFMDhIWVNuUHNUaFY4N0RpTzlMQ0RzMDJ0Q0pwZWdNSy1mRHpR?oc=5",
+   "published": "2026-12-03T02:08:00+00:00",
+   "title": "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
   "names": [],
@@ -4517,13 +4532,25 @@
     "published": "2026-12-02T23:25:39+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T02:08:00+00:00",
+    "source": "13newsnow.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-02T23:19:30+00:00",
+    "source": "Ocracoke Observer",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "WAVY.com",
    "WNCT",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "13newsnow.com",
+   "Ocracoke Observer"
   ],
   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
   "topic": "Hatteras Ocracoke ferry suspension",
@@ -4912,12 +4939,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 179,
+    "hours": 180,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
-    "ratio": 4.6,
+    "ratio": 4.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 86524
+    "views": 86946
    }
   ]
  },
@@ -5058,12 +5085,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 83,
+    "hours": 84,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 7.9,
+    "ratio": 8.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 147594
+    "views": 152957
    }
   ]
  },
@@ -6420,12 +6447,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 170,
+    "hours": 171,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.3,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1339318
+    "views": 1343330
    }
   ]
  },
@@ -8299,12 +8326,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 29,
+    "hours": 30,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 1.7,
+    "ratio": 1.8,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 83939
+    "views": 87449
    }
   ]
  },
@@ -8757,12 +8784,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 134,
+    "hours": 135,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 271902
+    "views": 272076
    }
   ]
  },
@@ -10859,6 +10886,39 @@
   "title": "Wärtsilä 25 Engine Selected for Four New Royal Wagenborg EasyMax 2.0 Ships",
   "topic": "Wärtsilä engines for Wagenborg ships",
   "us": false
+ },
+ "washington-cafes-near-ferry-docks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T02:30:17+00:00",
+  "headlines": [
+   "Six Washington Cafés Built Right Next To Ferry Docks Where Breakfast Comes With A Boat Horn"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T02:30:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQekRDcFdoWXZPQ0JueUM2TXE5bHdVUE9mcEpSeWMxOUQ3TTVTRnVpdGhtaGJ0WkNpVGhScTE1SzlOaTRGWUtRakJJZDJkQUp5ZzluVWE3STZNaXJPWWxRVTdBQ1NoX1dZRUliTU5DejhzbGZWN0R2ckFSWjFOOWozeFNpUmlseTN2clU1QmNUTDNyN2M3XzNERW1YcUpsOXllUUVzY1RMZUxnNEN3dVl6b2FtUnV0WmlSc1VV?oc=5",
+   "published": "2026-12-03T02:14:00+00:00",
+   "title": "Six Washington Cafés Built Right Next To Ferry Docks Where Breakfast Comes With A Boat Horn"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQekRDcFdoWXZPQ0JueUM2TXE5bHdVUE9mcEpSeWMxOUQ3TTVTRnVpdGhtaGJ0WkNpVGhScTE1SzlOaTRGWUtRakJJZDJkQUp5ZzluVWE3STZNaXJPWWxRVTdBQ1NoX1dZRUliTU5DejhzbGZWN0R2ckFSWjFOOWozeFNpUmlseTN2clU1QmNUTDNyN2M3XzNERW1YcUpsOXllUUVzY1RMZUxnNEN3dVl6b2FtUnV0WmlSc1VV?oc=5",
+  "names": [],
+  "one_line": "A lifestyle article highlights Washington cafes located right next to ferry docks.",
+  "recent": [
+   {
+    "published": "2026-12-03T02:14:00+00:00",
+    "source": "Fast Food Club",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Fast Food Club"
+  ],
+  "title": "Six Washington Cafés Built Right Next To Ferry Docks Where Breakfast Comes With A Boat Horn",
+  "topic": "Washington cafes near ferry docks",
+  "us": true
  },
  "washington-wildfires-disaster-declaration": {
   "alerted": null,

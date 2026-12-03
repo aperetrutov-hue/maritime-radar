@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ukrainian naval drones sank Russia's Merkury warship in Libya, Zelenskyy confirms"
+  },
+  {
+   "conf": 90,
+   "reason": "Suez Canal routing affected by Red Sea conflict and Houthi attacks",
+   "title": "Hapag-Lloyd to make full return to Suez Canal in early 2027 : CEO"
   }
  ],
  "items": [
@@ -440,6 +445,41 @@
    "story": "capsized-diesel-tanker-cartagena",
    "title": "A ship carrying 7,000 tons of diesel fuel capsized in the Mediterranean Sea; the cause is unclear.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "car-carrier-rescues-refugees-crete",
+   "title": "Höegh Autoliners’ car carrier rescues 56 people from raft south of Crete",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "Hatteras-Ocracoke ferry service suspended; dredging needed to clear channel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "washington-cafes-near-ferry-docks",
+   "title": "Six Washington Cafés Built Right Next To Ferry Docks Where Breakfast Comes With A Boat Horn",
+   "us": true
   }
  ],
  "morning_sent": false,
