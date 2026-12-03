@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 39,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1454,6 +1454,27 @@
    "story": "k-line-lng-carriers-qatar-energy",
    "title": "QatarEnergy's Pair of LNG Carrier Newbuilds Gets Named",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "charleston-port-crane-accident",
+   "title": "Coast Guard Probes Crane Accident at Charleston Port",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Med Emre: Everything We Know About the Oil Tanker That Capsized in Ibiza and Was Towed to Cartagena (Story Being Updated)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "diane-rehm-health-update",
+   "title": "Diane Rehm Plans Medically Assisted Death After Cancer Diagnosis",
+   "us": true
   }
  ],
  "morning_sent": true,
