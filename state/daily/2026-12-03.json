@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -180,6 +180,21 @@
    "conf": 100,
    "reason": "Military attack causing casualties in Kuwait",
    "title": "Army defends effort to prevent \"loss of life\" in Kuwait attack that killed 6 service members"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tankers increasingly rely on double STS transfers amid Hormuz security threats"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "India confirms crew safe following tanker drone attack in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker carrying Russian diesel affected by sanctions and legal uncertainty tied to the Ukraine war.",
+   "title": "Tanker carrying Russian diesel turns away from US amid legal uncertainty"
   }
  ],
  "items": [
@@ -1813,6 +1828,62 @@
    "story": "sagamore-bridge-tanker-crash",
    "title": "Sagamore Bridge reopens after head-on crash involving fuel tanker",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "west-sussex-shipping-containers-investigation",
+   "title": "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-coast-guard-sea-turtle-rescue",
+   "title": "Coast Guard Frees Loggerhead Turtle From Crab-Trap Rope",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ss-united-states-reef",
+   "title": "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "rms-titanic-book-documentary",
+   "title": "About 10 Mistakes That Sank the Titanic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "jiaolong-deep-sea-dive-cook-islands",
+   "title": "COOK ISLANDS SCIENTIST MAKES HISTORIC DEEP-SEA DIVE\n \nCook Islands scientist Chloe Wragg became the first person from her country to directly observe the deep-sea environment within its exclusive economic zone on Saturday, Nov. 21. \n \nWragg joined Chinese pilots aboard China’s manned submersible Jiaolong in the Manihiki fracture zone, where the submersible reached a depth of about 5,000 meters during a roughly 10-hour mission.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "duck-hunter-footage-death",
+   "title": "Last seconds of terror for duck hunter, 18, revealed in footage before death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uscg-transfers-aliens-bahamas",
+   "title": "32 Suspected Migrants Apprehended Offshore Southern California In 2 Weeks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uk-pi-club-loading-in-rain",
+   "title": "UK P&I Club highlights risks beyond cargo damage when loading in rain",
+   "us": false
   }
  ],
  "morning_sent": true,

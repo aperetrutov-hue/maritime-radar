@@ -4062,6 +4062,33 @@
   "topic": "Dublin pedestrian car accident",
   "us": false
  },
+ "duck-hunter-footage-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:21:43+00:00",
+  "headlines": [
+   "Last seconds of terror for duck hunter, 18, revealed in footage before death"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdTBSWXVJTDFRZjNVbmlWeEE5VVY4UHAxTVU0TEFBcXlvcTl4NzNfUGYzdEdJMHFwXzRDc2Q4amtoaDBTREdpRzVnV01yeTVsaUVWalB3V091cFhHU3B4eDNfOXo4SzJ6YUVnSWVlR3lYYWlFRFE1T2sySUVWc3ZkR0VpdmVFZlY2YXBRbVdtOS1OZw?oc=5",
+   "published": "2026-12-02T21:51:53+00:00",
+   "title": "Last seconds of terror for duck hunter, 18, revealed in footage before death"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdTBSWXVJTDFRZjNVbmlWeEE5VVY4UHAxTVU0TEFBcXlvcTl4NzNfUGYzdEdJMHFwXzRDc2Q4amtoaDBTREdpRzVnV01yeTVsaUVWalB3V091cFhHU3B4eDNfOXo4SzJ6YUVnSWVlR3lYYWlFRFE1T2sySUVWc3ZkR0VpdmVFZlY2YXBRbVdtOS1OZw?oc=5",
+  "names": [],
+  "one_line": "Footage has been revealed showing the final moments of an 18-year-old duck hunter before a fatal accident.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "The Sun"
+  ],
+  "title": "Last seconds of terror for duck hunter, 18, revealed in footage before death",
+  "topic": "Duck hunter final footage investigation",
+  "us": false
+ },
  "dunfermline-football-match": {
   "alerted": null,
   "big_sent": false,
@@ -4840,14 +4867,15 @@
   "breaking": false,
   "first_seen": "2026-12-03T12:35:20+00:00",
   "headlines": [
-   "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck"
+   "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck",
+   "Coast Guard Frees Loggerhead Turtle From Crab-Trap Rope"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T12:35:20+00:00",
+  "last_seen": "2026-12-03T14:21:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGQ1Y01CRm1kS1dONHkyTngtR3F0RVhOX243MDFUZzdVZlc3QjBVU3RaVzJoeEhSN3FEX2xLOFRoTFhYWFNUSVRaMjlySkZtc0FackRaUmdrckZ6Szdlem1ueDNPbkdBRjZGTm5OR3U3Mzk2ZFdwTnd4WXV1YThlVw?oc=5",
-   "published": "2026-12-03T12:07:00+00:00",
-   "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDdDVDQtZlMtT18xMWVBNVhWLVZLenVXY1hodXEtcEIxbmQyb0RYMmRxcHZib0JybWY4WVk1bDFLSzhUR1I1NDRUYkJpWkJsYXFyQ2RpNnYxaEdqT0ZrSEZmVER1ejBpTm15NmhVR04zeTdsSVBvUnZ6OEVMQjRyVGhXZGZXME9XanR4ZUlWLW1FVV9qQS1mS1NwMA?oc=5",
+   "published": "2026-12-03T13:02:21+00:00",
+   "title": "Coast Guard Frees Loggerhead Turtle From Crab-Trap Rope"
   },
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGQ1Y01CRm1kS1dONHkyTngtR3F0RVhOX243MDFUZzdVZlc3QjBVU3RaVzJoeEhSN3FEX2xLOFRoTFhYWFNUSVRaMjlySkZtc0FackRaUmdrckZ6Szdlem1ueDNPbkdBRjZGTm5OR3U3Mzk2ZFdwTnd4WXV1YThlVw?oc=5",
   "names": [],
@@ -4857,11 +4885,17 @@
     "published": "2026-12-03T12:07:00+00:00",
     "source": "The Cool Down",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:02:21+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "The Cool Down"
+   "The Cool Down",
+   "Wisevoter"
   ],
   "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck",
   "topic": "Coast Guard sea turtle rescue",
@@ -6773,6 +6807,41 @@
   "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer",
   "topic": "Fatal highway vehicle crash",
   "us": true
+ },
+ "jiaolong-deep-sea-dive-cook-islands": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:21:43+00:00",
+  "headlines": [
+   "COOK ISLANDS SCIENTIST MAKES HISTORIC DEEP-SEA DIVE\n \nCook Islands scientist Chloe Wragg became the first person from her country to directly observe the deep-sea environment within its exclusive economic zone on Saturday, Nov. 21. \n \nWragg joined Chinese pilots aboard China’s manned submersible Jiaolong in the Manihiki fracture zone, where the submersible reached a depth of about 5,000 meters during a roughly 10-hour mission."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGRkeEtCYXlhb2JsRGViQzJ1dGdlRjV2TFMxOTFSZ1pydk1YMmpSTnducUY0eDBsUU0zeVptaERrek5EVU9PRjkzRzJBUjlPRGRLWFJheEhGUmRvOGVDSlRuVk8tanNwMHBsdk9PVi1hbFV0cEhxNVpvRlQwN19XWk5fcVZsMWJnTVRINGRJMG56Ukp3QnRuZHQ1VHdjU1lWbTFYb2dmVVpGSXhPcm9ZUEpYNENmUm5NbkMtemEzWDhjTmpaaUVSY2pwU0xCc2tWVkZ6dHlBV04?oc=5",
+   "published": "2026-12-03T14:10:07+00:00",
+   "title": "COOK ISLANDS SCIENTIST MAKES HISTORIC DEEP-SEA DIVE\n \nCook Islands scientist Chloe Wragg became the first person from her country to directly observe the deep-sea environment within its exclusive economic zone on Saturday, Nov. 21. \n \nWragg joined Chinese pilots aboard China’s manned submersible Jiaolong in the Manihiki fracture zone, where the submersible reached a depth of about 5,000 meters during a roughly 10-hour mission."
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGRkeEtCYXlhb2JsRGViQzJ1dGdlRjV2TFMxOTFSZ1pydk1YMmpSTnducUY0eDBsUU0zeVptaERrek5EVU9PRjkzRzJBUjlPRGRLWFJheEhGUmRvOGVDSlRuVk8tanNwMHBsdk9PVi1hbFV0cEhxNVpvRlQwN19XWk5fcVZsMWJnTVRINGRJMG56Ukp3QnRuZHQ1VHdjU1lWbTFYb2dmVVpGSXhPcm9ZUEpYNENmUm5NbkMtemEzWDhjTmpaaUVSY2pwU0xCc2tWVkZ6dHlBV04?oc=5",
+  "names": [
+   "Chloe Wragg"
+  ],
+  "one_line": "A Cook Islands scientist made a historic deep-sea dive to 5,000 meters aboard China's submersible Jiaolong.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:10:07+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "COOK ISLANDS SCIENTIST MAKES HISTORIC DEEP-SEA DIVE\n \nCook Islands scientist Chloe Wragg became the first person from her country to directly observe the deep-sea environment within its exclusive economic zone on Saturday, Nov. 21. \n \nWragg joined Chinese pilots aboard China’s manned submersible Jiaolong in the Manihiki fracture zone, where the submersible reached a depth of about 5,000 meters during a roughly 10-hour mission.",
+  "topic": "Deep-sea dive in Manihiki fracture zone",
+  "us": false
  },
  "k-line-lng-carriers-qatar-energy": {
   "alerted": null,
@@ -10469,30 +10538,37 @@
   "breaking": false,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'"
+   "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
+   "About 10 Mistakes That Sank the Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:12:16+00:00",
+  "last_seen": "2026-12-03T14:21:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0FuQ1VvVmQtZ09PUU9YMktUOUJneC1nTWxpNVNNSF9Ta3QxYVdBcmdWTG91azhqc0ppUEZZYldjaGM1QlBvYlo5cUFwOUw2ZnYyWnFmQm1FVGM3Mjl2OHNHdHEwd2RYRzNLTDRSZ29vclU5R0F3MmJWWEdDY0tCcTM1dG5nSEk5N3pXN0dHQ2h6a3RWMXNWa2F4SDhrejRJZXBOTnE2SWR4anJYUlhoenloWWtqdw?oc=5",
    "published": "2026-12-03T13:38:00+00:00",
    "title": "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'"
   },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0FuQ1VvVmQtZ09PUU9YMktUOUJneC1nTWxpNVNNSF9Ta3QxYVdBcmdWTG91azhqc0ppUEZZYldjaGM1QlBvYlo5cUFwOUw2ZnYyWnFmQm1FVGM3Mjl2OHNHdHEwd2RYRzNLTDRSZ29vclU5R0F3MmJWWEdDY0tCcTM1dG5nSEk5N3pXN0dHQ2h6a3RWMXNWa2F4SDhrejRJZXBOTnE2SWR4anJYUlhoenloWWtqdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [],
-  "one_line": "A new release explores the historical legacy and forgotten figures of the RMS Titanic disaster.",
+  "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
    {
     "published": "2026-12-03T13:38:00+00:00",
     "source": "Belfast News Letter",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T09:35:35+00:00",
+    "source": "WQED",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
-   "Belfast News Letter"
+   "Belfast News Letter",
+   "WQED"
   ],
-  "title": "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
+  "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
   "us": true
  },
@@ -11912,14 +11988,15 @@
   "headlines": [
    "Record-holder SS United States goes underwater on Florida's Gulf Coast",
    "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef",
-   "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait"
+   "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait",
+   "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-03T13:33:18+00:00",
+  "last_seen": "2026-12-03T14:21:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZ9IByAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZw?oc=5",
-   "published": "2026-12-03T04:42:05+00:00",
-   "title": "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnI4WFpLXzdvbHZKamk1MV90UG5zWDJGYXJPUmhCQUZGTThjanhfWkhDbnJYZHJOWkFkc2otX3FxYms4SG5pMkE3WHR4QWY1ZXJjbHFDVlNaZW5lQVhmcGt1OFI5ZENjdTBlOW1FSVFWdHotWF8wVlNVTDlaVlp3c1p2UjgwdGw5VnRLNGttTXZ4NHZRQnVMTWpnODZLeFBQ?oc=5",
+   "published": "2026-12-03T14:05:57+00:00",
+   "title": "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -11931,12 +12008,18 @@
     "published": "2026-12-03T04:42:05+00:00",
     "source": "uPolitics",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T14:05:57+00:00",
+    "source": "The Log Newspaper",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
    "KEYE",
-   "uPolitics"
+   "uPolitics",
+   "The Log Newspaper"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -13280,6 +13363,39 @@
   "topic": "UCLA heritage month graphic",
   "us": true
  },
+ "uk-pi-club-loading-in-rain": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:21:43+00:00",
+  "headlines": [
+   "UK P&I Club highlights risks beyond cargo damage when loading in rain"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWjhrRFpiRzFDYVp4UHFCR3pvU0VtNVZRRWFOOVYwREd1aTk3SWhXZDhEcVc3RlVYbkhYbnZ0ZWk5ODEzM0FWVUtnRWhrMXQ1Rk9FMkpma0ZfRGNFdmV6TkxrZXpFbFVZdndyTkhVS1h2SGNTMWRvbmhBUzNyYllXUWNRV0R5QmpLRzRPYkhNaGlMR0FZdVRn?oc=5",
+   "published": "2026-12-03T14:16:17+00:00",
+   "title": "UK P&I Club highlights risks beyond cargo damage when loading in rain"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWjhrRFpiRzFDYVp4UHFCR3pvU0VtNVZRRWFOOVYwREd1aTk3SWhXZDhEcVc3RlVYbkhYbnZ0ZWk5ODEzM0FWVUtnRWhrMXQ1Rk9FMkpma0ZfRGNFdmV6TkxrZXpFbFVZdndyTkhVS1h2SGNTMWRvbmhBUzNyYllXUWNRV0R5QmpLRzRPYkhNaGlMR0FZdVRn?oc=5",
+  "names": [],
+  "one_line": "The UK P&I Club issued an advisory highlighting hidden risks when loading cargo during rainy weather.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:16:17+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "UK P&I Club highlights risks beyond cargo damage when loading in rain",
+  "topic": "Risks of cargo loading in rain",
+  "us": false
+ },
  "uk-pi-tt-club-merger": {
   "alerted": null,
   "big_sent": false,
@@ -13778,30 +13894,32 @@
   "eff": 20,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Coast Guard transfers 19 aliens to The Bahamas"
+   "Coast Guard transfers 19 aliens to The Bahamas",
+   "32 Suspected Migrants Apprehended Offshore Southern California In 2 Weeks"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T23:28:50+00:00",
+  "last_seen": "2026-12-03T14:21:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDlhY0RLbDhEY0VIU3RYbFYzYXNiZUJldEp3bWVmcGx3cmFKNG5XVWlFTnVEYzFRQU1qSFBhYkNDdnl6V3hwT3djQjMxQzVvQ3RoRVFMY2h1RDVSNmw3U042MUJ3ekhMMV96NVpwMDBpOExqOTg4T3JYVjdkTnhCNXI1VzBEeDloU1Y2d0FkOC01ZU8wTWxheHlNQkFYdFBJdGc2M1BCVQ?oc=5",
-   "published": "2026-12-02T23:12:51+00:00",
-   "title": "Coast Guard transfers 19 aliens to The Bahamas"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZElGT3AyZ09BdmRzY3k4ckxUMEN4dEVJSXRIeG9BdkktdVVwQUV3Tm1zd2dVS0NFWTlTa0FXQ1dkRjYySUgyRGZhR09TUkhybXJCT3JYaHB3TzZqbGlVWkhiRXRSRVZzZHdiOGlhZ2JGSGpYLUZEV0NJaVVab05iRG9DM0JJaXk0R1RHbURveDZRbUhONElETGdsZ1RSS2pwU3pqMkhR?oc=5",
+   "published": "2026-12-03T14:05:50+00:00",
+   "title": "32 Suspected Migrants Apprehended Offshore Southern California In 2 Weeks"
   },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDlhY0RLbDhEY0VIU3RYbFYzYXNiZUJldEp3bWVmcGx3cmFKNG5XVWlFTnVEYzFRQU1qSFBhYkNDdnl6V3hwT3djQjMxQzVvQ3RoRVFMY2h1RDVSNmw3U042MUJ3ekhMMV96NVpwMDBpOExqOTg4T3JYVjdkTnhCNXI1VzBEeDloU1Y2d0FkOC01ZU8wTWxheHlNQkFYdFBJdGc2M1BCVQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZElGT3AyZ09BdmRzY3k4ckxUMEN4dEVJSXRIeG9BdkktdVVwQUV3Tm1zd2dVS0NFWTlTa0FXQ1dkRjYySUgyRGZhR09TUkhybXJCT3JYaHB3TzZqbGlVWkhiRXRSRVZzZHdiOGlhZ2JGSGpYLUZEV0NJaVVab05iRG9DM0JJaXk0R1RHbURveDZRbUhONElETGdsZ1RSS2pwU3pqMkhR?oc=5",
   "names": [],
-  "one_line": "The United States Coast Guard transferred 19 migrants to The Bahamas.",
+  "one_line": "Authorities apprehended 32 suspected migrants offshore Southern California over a two-week period.",
   "recent": [
    {
-    "published": "2026-12-02T23:12:51+00:00",
-    "source": "United States Coast Guard News (.mil)",
+    "published": "2026-12-03T14:05:50+00:00",
+    "source": "nationalenquirer.com",
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "nationalenquirer.com"
   ],
-  "title": "Coast Guard transfers 19 aliens to The Bahamas",
+  "title": "32 Suspected Migrants Apprehended Offshore Southern California In 2 Weeks",
   "topic": "Coast Guard transfers migrants",
   "us": true
  },
@@ -14319,14 +14437,15 @@
   "breaking": false,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "Investigation reveals why 13 shipping containers washed up on West Sussex beaches"
+   "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
+   "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:12:16+00:00",
+  "last_seen": "2026-12-03T14:21:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnI0alJCYVlBbFhiSW9leEJtVnR2aFUtY2U3S2hMdWdfUTBOTzdXQURRdWVLQWhhWkVqZjNkQ2pGdGRaYktWbmVrZ3hpdXpoYzh2bFJCMXEzYXVCLUx0YWsxYlVUVmc5OXFrdEc1RmNNTWllMzRJT2QteUk4QjlVUGlKS1M1Q1dlMW0zVm42X2ktUlhMRTdOZE5peXFrdGppeWdhNEVxeTRhcy1ObUg4YWxwcEsyMXZjQTRHd2drMGVOYTBpZXFPVFd1b2k0OUQwcjFCaGh3N2hySHZTblE?oc=5",
-   "published": "2026-12-03T13:46:00+00:00",
-   "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHZtaDhjd3ZLZTNEbk1CMGpLUGlKTV80NWxzZ19BbFVLaVlHTVFmQkQwSnVrSVFhaTNRaURmdkxFQk4tYVJ5NUxmcWtDX3c5eTlTczJtemNVM2tfa1VNQ1dTeTBTUEtESnpZdDVwVUVWTGE5R2hJS3R1VVNoODVoTC1rY2JIcV9BbDBvaTVmaG15dW1MNkRVU2VOZVF2d1ByLVg0TUp0ZHZZdw?oc=5",
+   "published": "2026-12-03T14:16:17+00:00",
+   "title": "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard"
   },
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnI0alJCYVlBbFhiSW9leEJtVnR2aFUtY2U3S2hMdWdfUTBOTzdXQURRdWVLQWhhWkVqZjNkQ2pGdGRaYktWbmVrZ3hpdXpoYzh2bFJCMXEzYXVCLUx0YWsxYlVUVmc5OXFrdEc1RmNNTWllMzRJT2QteUk4QjlVUGlKS1M1Q1dlMW0zVm42X2ktUlhMRTdOZE5peXFrdGppeWdhNEVxeTRhcy1ObUg4YWxwcEsyMXZjQTRHd2drMGVOYTBpZXFPVFd1b2k0OUQwcjFCaGh3N2hySHZTblE?oc=5",
   "names": [],
@@ -14336,11 +14455,17 @@
     "published": "2026-12-03T13:46:00+00:00",
     "source": "SussexWorld",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T14:16:17+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "SussexWorld"
+   "SussexWorld",
+   "safety4sea"
   ],
   "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
   "topic": "Containers wash up on beach",
