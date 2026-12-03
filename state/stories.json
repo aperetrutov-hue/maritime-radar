@@ -2249,15 +2249,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Med Emre enters Cartagena waters under Guardia Civil escort",
    "Cause of Med Emre accident closer to being known after Maritime Rescue recovers black box 20 miles off Ibiza",
    "A ship carrying 7,000 tons of diesel fuel capsized in the Mediterranean Sea; the cause is unclear.",
    "Med Emre: Everything We Know About the Oil Tanker That Capsized in Ibiza and Was Towed to Cartagena (Story Being Updated)",
    "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
-   "Stricken freighter reaches Cartagena – major operation involving 150 personnel!"
+   "Stricken freighter reaches Cartagena – major operation involving 150 personnel!",
+   "The Civil Guard Joins the Escort of the Tugboat for the Tanker \"Med Emre\" to Cartagena"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-03T19:22:16+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlJZWHdvem9QcHczNW9xT01lMmJEVk5fa1RiWlBDMmliOUtTSHRUS1J6Wk5wNEg5R0hoem9hTmlOTmdNbWwzbjRhQjI1em83NFFCMkFjNnRuRDhyUXgtMkt2MWd2bXMxcmhPQnFEOFJsZC16TUp5ZEVMV3B0bGxiemR6VXJ4cU5rN2E2bXJ3U29Dd2RpTkNFbWQ5T3MyRzRyUHR4bQ?oc=5",
    "published": "2026-12-03T17:00:59+00:00",
@@ -2283,6 +2283,11 @@
     "published": "2026-12-03T15:43:28+00:00",
     "source": "Spanien Press",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T10:27:07+00:00",
+    "source": "Puente de Mando",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2293,7 +2298,8 @@
    "Diario de Ibiza",
    "Vietnam.vn",
    "Forbes España",
-   "Spanien Press"
+   "Spanien Press",
+   "Puente de Mando"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -4036,14 +4042,15 @@
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
    "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
-   "Arup-SIBT Joint Venture Designs Key Bridge Rebuild"
+   "Arup-SIBT Joint Venture Designs Key Bridge Rebuild",
+   "Arup-SYSTRA JV Tapped to Design New Key Bridge"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-03T17:21:20+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5lWFBNb1VGQ3ZsVm4xd2d6SDV3QjVGMm1Ib05xaGpGaVlPOFdhSVU0QVpxRURaZGplV1ZrcHlVVWRPZVY5U3FhV21KajJUWmNUSEQ3dDZKOGhKOEZkbTMwQ1M3RGhpS2dZbk50YUlCV3JoODZzVzJDWkN2OVVLUUNUaEVGQ1ZUNVhldlY0a2JidmdPOUZnMnljeGR1Smlfc1RZ?oc=5",
-   "published": "2026-12-03T16:23:51+00:00",
-   "title": "Arup-SIBT Joint Venture Designs Key Bridge Rebuild"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanV0RzRSSmIwQmlYVkgwVWwybmJDb3lLSTB5Q05lNzIwSi1GREFCSVBNSzI1R0VwR1RiMXc3YXlSbl95WWwyVjNTVHN0enJnVG5EUmhkTllubTJJaTRVWmF6R0FJMmFqM1VDLS05SGVLS0RJMUozU1gzcW5QOXpyYjJMY21ZVXFQ?oc=5",
+   "published": "2026-12-03T19:40:19+00:00",
+   "title": "Arup-SYSTRA JV Tapped to Design New Key Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
   "names": [
@@ -4055,12 +4062,18 @@
     "published": "2026-12-03T16:23:51+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:40:19+00:00",
+    "source": "Engineering News-Record",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "WBFF",
-   "Wisevoter"
+   "Wisevoter",
+   "Engineering News-Record"
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
@@ -5368,20 +5381,20 @@
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T19:51:16+00:00",
+  "brk_at": "2026-12-03T20:11:58+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "‘Tragedy’: Firefighter falls from cruise ship on anniversary",
    "Savannah firefighter dies after falling from cruise ship balcony during family trip",
    "Wife of Firefighter Who Fell Overboard Says Cruise Officials Wouldn’t Show Her the Footage",
    "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
    "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
-   "Savannah firefighter missing after falling overboard on Royal Caribbean cruise"
+   "Savannah firefighter missing after falling overboard on Royal Caribbean cruise",
+   "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T19:51:16+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTd2Zi1kZFdjdkdsNFhad3JlcG5DSFdyT0pLY0lyT1hHWkxHRmhsUm1QaVdhNDczS1JveTl6dVp0Wk5yb2lzZTFnZkx5U2wyVGJrcUc4Rl9EY2lBY1RsRjFxODlDWWZyenFlSmwxUGx1ZFZ5VDZyRWM0M2ZSYnpyQlZYVS1DYWZ1T24xby1rUW5sUGVBbVhuV1VzMXVmNmtOd3k4cXV0UGpzWkFP?oc=5",
    "published": "2026-12-03T19:46:00+00:00",
@@ -5421,6 +5434,11 @@
    {
     "published": "2026-12-03T19:46:00+00:00",
     "source": "WTOC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T19:17:00+00:00",
+    "source": "WJCL",
     "trade": false
    }
   ],
@@ -7888,34 +7906,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T15:20:15+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-03T20:11:58+00:00",
+  "brk_score": 60,
   "first_seen": "2026-12-03T15:20:15+00:00",
   "headlines": [
-   "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore"
+   "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
+   "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSW5UWGhQZDRxTkxER3Q0QmxaaEg1bjhtbTlKLXpFRXh1eU9JRHlOblgwVF9XTzFUV0pTeHdOMG1jTmlyRVVkZ29hX21nN3hGcndEbE9FQ2VnZGdUUHpzWnIwMjJXYXlkdmZQaTRRZGZackxGWGlLWlpKTmpmN3IxLTZUVTBORzRVdXRweWdveEZXbHhPb05EWFNnMzZmTHpnMmFGa1lUNUdnbzN6UkJPWg?oc=5",
-   "published": "2026-12-03T15:09:00+00:00",
-   "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG1iT0RtRjZlb3FmbDZ0ZmstWDRUX2RiM1NVSGFsdDczZXh6SGFZUzk3X1VjWkw4cFdKekY3ZVVPV1ZrUlRISUpEQ3Eyc1oxMlBuaW84YjhlLWJ0V2pKMlVNSDg5WHRweDhMMmFXdl95cjVQbUpZYkRmb0lKMnhYWGRHa1BlcEdlOUpaRVhZa0tsUkl3dUZuMHhNOFkwN002Z01EblllWUJFcXBFMWxJbFRR?oc=5",
+   "published": "2026-12-03T19:59:31+00:00",
+   "title": "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSW5UWGhQZDRxTkxER3Q0QmxaaEg1bjhtbTlKLXpFRXh1eU9JRHlOblgwVF9XTzFUV0pTeHdOMG1jTmlyRVVkZ29hX21nN3hGcndEbE9FQ2VnZGdUUHpzWnIwMjJXYXlkdmZQaTRRZGZackxGWGlLWlpKTmpmN3IxLTZUVTBORzRVdXRweWdveEZXbHhPb05EWFNnMzZmTHpnMmFGa1lUNUdnbzN6UkJPWg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG1iT0RtRjZlb3FmbDZ0ZmstWDRUX2RiM1NVSGFsdDczZXh6SGFZUzk3X1VjWkw4cFdKekY3ZVVPV1ZrUlRISUpEQ3Eyc1oxMlBuaW84YjhlLWJ0V2pKMlVNSDg5WHRweDhMMmFXdl95cjVQbUpZYkRmb0lKMnhYWGRHa1BlcEdlOUpaRVhZa0tsUkl3dUZuMHhNOFkwN002Z01EblllWUJFcXBFMWxJbFRR?oc=5",
   "names": [],
-  "one_line": "A 4 a.m. mayday call triggered a Coast Guard helicopter rescue operation off the Jersey Shore.",
+  "one_line": "The Coast Guard rescues three people after a 40-foot fishing boat floods off the Charleston coast.",
   "recent": [
    {
     "published": "2026-12-03T15:09:00+00:00",
     "source": "NJ.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:59:31+00:00",
+    "source": "WCIV",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 60,
   "sources": [
-   "NJ.com"
+   "NJ.com",
+   "WCIV"
   ],
-  "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
+  "title": "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast",
   "topic": "Coast Guard helicopter rescue",
   "us": true
  },
@@ -10187,6 +10212,39 @@
   ],
   "title": "NC DEQ issues emergency permits for battered shoreline",
   "topic": "Emergency shoreline permits",
+  "us": true
+ },
+ "neil-diamond-musical-miami": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T20:11:58+00:00",
+  "headlines": [
+   "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T20:11:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWIyRzBpLVNJWENMdnpFYjF1amlTWk9ZWkdOeDNmVXFWcVpvM2lsaXBaSXF4VmRBeXZPTnJ6SUVxQmIyZ0p3TEhsY0RGSk5keG1wMXpqaG5FR1h5MUNRLWlxbF9abHcwT0NRdlF4TVFvSEtGcXpRenozOHRkQ3VodnR5VEg0dkFJRmV4NVZSdnJLR2dyUXpnSEVaYnVRTzJYeFFJTDYyWTFzQQ?oc=5",
+   "published": "2026-12-03T13:47:00+00:00",
+   "title": "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWIyRzBpLVNJWENMdnpFYjF1amlTWk9ZWkdOeDNmVXFWcVpvM2lsaXBaSXF4VmRBeXZPTnJ6SUVxQmIyZ0p3TEhsY0RGSk5keG1wMXpqaG5FR1h5MUNRLWlxbF9abHcwT0NRdlF4TVFvSEtGcXpRenozOHRkQ3VodnR5VEg0dkFJRmV4NVZSdnJLR2dyUXpnSEVaYnVRTzJYeFFJTDYyWTFzQQ?oc=5",
+  "names": [],
+  "one_line": "The Neil Diamond musical 'A Beautiful Noise' brings its production to Miami.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:47:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami",
+  "topic": "Musical theatre performance",
   "us": true
  },
  "netherlands-us-caribbean-counterdrug-agreement": {
@@ -13463,19 +13521,19 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck provides unexpected windfall for Cubans",
    "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel",
    "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship",
    "Cubans scramble to recover goods from sunken container ship",
    "Shipwreck off Cuba brings beach scavenging amid deep economic crisis",
-   "Cubans Travel Up to 90 Miles to Recover Goods From Sunken Cargo Ship Amid Economic Crisis: Report"
+   "Cubans Travel Up to 90 Miles to Recover Goods From Sunken Cargo Ship Amid Economic Crisis: Report",
+   "Cubans collect food and goods from sunken cargo ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUVnTWdvYlJyLUw1NkdhRUdreW1za0dGcG1HeloyeTZHdGVsTzREQXV5VjdUbktRSUZaQ3ZEcWthZUd3OExFNVFwSkdvMENPbTB0WHh0VlU4MjRtcXhNVlYxTG5zRUlWTmZkR0dqNnVlSmRiNFFqV0dKYmtweFdQR2ZPR1RfQQ?oc=5",
-   "published": "2026-12-03T18:19:16+00:00",
-   "title": "Cubans Travel Up to 90 Miles to Recover Goods From Sunken Cargo Ship Amid Economic Crisis: Report"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkltUkhCd2twNUtwS0t0SmdSdnZoUTBmdWNLLWNMYk9tODZjQVlxem5taENIdUgwRVVuM3VGeW0wV0x6UmNuS015VXlDZjN6TFI0bWhNRkZkQnJtdGh5NjNaN2FWa2FwaW03UDdYQm02dTdMbVRIZUNNZFFqUTI0T015OTZJMjlONFlzTzVoZ2JkMUtuT3JqN01B0gGfAUFVX3lxTE5oaGJtQ1h5aFBJOFlsaWw1NnFoNUU0N3VleTRkZU1KNGlPZE9EVW1zS05HOG5ydHZLU3U5V1ZxS3B4RjJKYUpqaW5MNEZMYURHNGNvUGpTckk1djdscFdWMmFMelEtb0pEN0Z2eThIVG5SWFJXRjNkMzZPcUdDbDNNVDhIV1M0X25MYVNfbzBIUy1PT1liblAxTlh2aHBKbw?oc=5",
+   "published": "2026-12-03T19:54:34+00:00",
+   "title": "Cubans collect food and goods from sunken cargo ship"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVNYldVMkkzbmswVzJ3RjZJTFJEc21aOEdUSktneTJaOVdMUWo3REVYX09GMDl2NzBpN0hicnZRSWFPSzBoVW5HTDBqQlltOGI4Y2szNUJwd09DeTBHR3FIOHhJc1E1VHl0TDF1eTk4TmVxR01LMUNvYWVkT05TdS00Qm5HQVQ0V2MwSnFQWDV3MzRDdzlyR1pRdw?oc=5",
   "names": [],
@@ -13510,6 +13568,11 @@
     "published": "2026-12-03T18:19:16+00:00",
     "source": "Latin Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:54:34+00:00",
+    "source": "upi",
+    "trade": false
    }
   ],
   "score": 60,
@@ -13527,7 +13590,8 @@
    "Dosya Haber",
    "Latin Times",
    "CBS News",
-   "The Independent"
+   "The Independent",
+   "upi"
   ],
   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -13810,14 +13874,15 @@
   "first_seen": "2026-12-03T16:18:06+00:00",
   "headlines": [
    "OPP investigating fatal crash west of Smiths Falls",
-   "UPDATE: Fatal collision shuts down Rideau Ferry Road near Perth"
+   "UPDATE: Fatal collision shuts down Rideau Ferry Road near Perth",
+   "Fatal collision in Drummond-North Elmsley kills woman, 53"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T16:56:48+00:00",
+  "last_seen": "2026-12-03T20:11:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
-   "published": "2026-12-03T16:08:06+00:00",
-   "title": "OPP investigating fatal crash west of Smiths Falls"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT21JT1lJTFYxR29BVEdXME5mSXIxTXZ6R3ZHMHU0QWZ3R3V0aU1ycUtWcG9SWVdhUlFxaEFEd3gxakxoeU4xUVhCdkhaZUhjTWdaUzBWeGtCbjN5LTEzYWpyLWJLbDJIc1owVUNmd2pSVFE0bGpjMzRSVzRfVmRzWg?oc=5",
+   "published": "2026-12-03T19:24:47+00:00",
+   "title": "Fatal collision in Drummond-North Elmsley kills woman, 53"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
   "names": [],
@@ -13832,12 +13897,18 @@
     "published": "2026-12-03T16:00:01+00:00",
     "source": "Inside Ottawa Valley",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:24:47+00:00",
+    "source": "hometownnews.ca",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "CTV News",
-   "Inside Ottawa Valley"
+   "Inside Ottawa Valley",
+   "hometownnews.ca"
   ],
   "title": "OPP investigating fatal crash west of Smiths Falls",
   "topic": "Fatal crash west of Smiths Falls",
