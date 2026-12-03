@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 77,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -3112,6 +3112,34 @@
    "score": 25,
    "story": "saint-john-border-services-boat",
    "title": "New Canada Border Services boat at work in Saint John Harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "former-nasa-contractor-lunar-rover-wheel",
+   "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia Firefighter Disappears Overboard During Family Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans Scour Beaches After Containership Sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "school-bus-driver-charged-hamilton-crash",
+   "title": "School bus driver charged in connection with fatal collision in Hamilton",
    "us": false
   }
  ],
