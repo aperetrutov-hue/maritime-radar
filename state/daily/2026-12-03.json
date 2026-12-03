@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -125,6 +125,11 @@
    "conf": 95,
    "reason": "Ship acquisitions directly driven by the Iran conflict and regional maritime squeeze.",
    "title": "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical military collaboration on ICBM development",
+   "title": "Russia is helping Iran build an ICBM that will put US and all of Europe within Tehran's range, Western spies reveal"
   }
  ],
  "items": [
@@ -1064,6 +1069,48 @@
    "score": 5,
    "story": "cork-restaurant-closure",
    "title": "A Popular Cork Restaurant To Close After 15 Years In Business",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "autadewadi-lake-tanker-dumping",
+   "title": "Autadewadi Lake Under Threat: Toxic Tanker Dumping Puts 5,000 Lives At Risk",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "spinning-ride-child-accident",
+   "title": "Carnival horror as family watch their child, six, get sucked into popular spinning ride enjoyed across America",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "speeding-driver-hit-and-run-jailed",
+   "title": "Speeding driver who killed woman, 24, in 80mph hit-and-run before ditching powerful Audi is jailed for more than 10 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "exeter-deep-sea-sharks-study",
+   "title": "Exeter researchers to investigate mysterious deep-sea sharks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "zeus-cat-train-travels",
+   "title": "Cat named Zeus who kept sneaking onto trains - including one to London",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-klipper-container-loss",
+   "title": "MAIB links Solent container loss to pre-arrival unlashing",
    "us": false
   }
  ],
