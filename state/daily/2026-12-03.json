@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -35,6 +35,13 @@
    "time": "2026-12-03T15:20:15+00:00",
    "title": "Mississippi River Collision Highlights Maritime Safety Concerns",
    "topic": "Mississippi River collision safety"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXlNR1AzcEQtX1NLcG5SdW1kbFBJSDVsZVdWUkItdGFhVkQ3RVJxcVhfbW9kY1JIVFB3SXBUbVhKY2VPUVNaNEdGSlRUbFAtdWRfVGk4V1dKSFdtMG5ocTJtX0U2a2Flbk5ZX0pCNkNqS2s5Z2I4RERtRENlRThuMDAwajVnNkpYckJNM0ktX0dESFJLTk5rMFZLZkFyVDhSYnE1bXJ1YTg4T1ZRdlF3a0FLVzBaTVZiQWpzaTNB?oc=5",
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "time": "2026-12-03T17:54:58+00:00",
+   "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
+   "topic": "Cruise passenger overboard incident"
   }
  ],
  "blocked": [
@@ -252,6 +259,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Involves aging tankers linked to Western sanctions and shadow fleet operations",
+   "title": "Shipping firm negotiates to buy ageing tankers hit by Western sanctions"
+  },
+  {
+   "conf": 75,
+   "reason": "Connected to Russian oil trade and international sanctions context",
+   "title": "Turkey and Brazil drive November rebound in Russian diesel exports after US deal"
   }
  ],
  "items": [
@@ -2536,6 +2553,104 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "american-heritage-new-orleans",
+   "title": "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-ocean-2027-trailer",
+   "title": "Road Trip: Legend of the Titanic at Mohegan Sun offers an immersive experience",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mohammad-ali-smuggling-arrest",
+   "title": "Oil Mafia kingpin Mohammad Ali held over red sanders smuggling",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "brownsville-woman-shot",
+   "title": "Woman shot in Brownsville, shooter remains at large",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Sagamore Bridge closed for 4 hours after fuel tanker, pickup crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rms-titanic-book-documentary",
+   "title": "A Plan to RAISE THE TITANIC | Popular Mechanics US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Brit presumed dead on Titanic 'actually survived because he missed departure after going to the pub'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ballet-lubbock-nutcracker",
+   "title": "Ballet Lubbock's The Nutcracker takes the stage next weekend",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "skyscrapers-of-the-sea-feature",
+   "title": "SKYSCRAPERS OF THE SEA | Popular Mechanics US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oscar-winner-mysterious-injury",
+   "title": "Oscar Winner, 52, Spotted With Mysterious Injury",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "hollywood-house-fire-fatality",
+   "title": "Boy dies in Hollywood house fire; grandmother saves older brother",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "gulf-of-finland-wreck-survey",
+   "title": "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage",
+   "us": false
   }
  ],
  "morning_sent": true,
