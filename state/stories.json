@@ -465,17 +465,20 @@
  "antipolo-water-treatment-plant-inauguration": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T10:37:47+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-03T08:02:59+00:00",
   "headlines": [
-   "President Ferdinand R. Marcos Jr. on Thursday inaugurated a 220-million-liters-per-day  water treatment plant in Antipolo City, Rizal to strengthen water supply in the East Zone amid the looming threat of a strong El Niño in 2027.\n\n \n\nMarcos led the inauguration of the Kaysakat Water Treatment Plant in Sitio Kaysakat, Barangay San Jose, which is expected to benefit more than one million residents in Antipolo City and the municipalities of Teresa and Baras.\n\nFULL STORY:https://www.pna.gov.ph/article/pbbm-opens-antipolo-water-plant-to-boost-supply-amid-el-nino-threat"
+   "President Ferdinand R. Marcos Jr. on Thursday inaugurated a 220-million-liters-per-day  water treatment plant in Antipolo City, Rizal to strengthen water supply in the East Zone amid the looming threat of a strong El Niño in 2027.\n\n \n\nMarcos led the inauguration of the Kaysakat Water Treatment Plant in Sitio Kaysakat, Barangay San Jose, which is expected to benefit more than one million residents in Antipolo City and the municipalities of Teresa and Baras.\n\nFULL STORY:https://www.pna.gov.ph/article/pbbm-opens-antipolo-water-plant-to-boost-supply-amid-el-nino-threat",
+   "Earthquake strikes Queensland coast as residents describe their homes shaking in frightening scenes: 'Scary'"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T08:02:59+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFZCemtDZXNZS1JZOUZoR3RsOWR6eTBpRmdJaHRvUWtHMVI2ZFh1LU42UkdOWTRHRy1QRnc1THF6NnlVRTFlbWdwWUhySmNXZUJDejd3U2cya05mUXJZVkdCcWhQYkplcU5oYldDOHF6MG9qY1R1ekZwU1BlTjZtcVhGelFXNlRjSGF5S0VSME1BaVRKNi0tcWI4LU0tQThmZUxhVThVQ1FBeFdxc3FNRnVCZkZKdWhnbm1BZng2U2I1ODZVZmxPbUNiVVR2QnlRWHBaNw?oc=5",
-   "published": "2026-12-03T02:29:13+00:00",
-   "title": "President Ferdinand R. Marcos Jr. on Thursday inaugurated a 220-million-liters-per-day  water treatment plant in Antipolo City, Rizal to strengthen water supply in the East Zone amid the looming threat of a strong El Niño in 2027.\n\n \n\nMarcos led the inauguration of the Kaysakat Water Treatment Plant in Sitio Kaysakat, Barangay San Jose, which is expected to benefit more than one million residents in Antipolo City and the municipalities of Teresa and Baras.\n\nFULL STORY:https://www.pna.gov.ph/article/pbbm-opens-antipolo-water-plant-to-boost-supply-amid-el-nino-threat"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejRlenVWLVFFcHVkSmxKNUNJNzlWcC1CMzBNR0pELUxld3pJSVdiMmJVTWlYaGg4Yi10a2lFTm0yR1l6QU9QbFJrXy1RNmJkVWNqbDhPUEh5RXhlNlM0YWgzaU1VdFFPZGRJd0RRYzFsZ3NwdmtNZGl6OWpmMkNvNFFaZ0ZZWEdNS0I0VkVBREFsQmw1OVBBZ2F3NHJwWUFS0gGmAUFVX3lxTE95X1daYlpNRlUwY1FXOEdwYURJWk40cTIxb1V0Q1Ntc2RtZVByNDZzX29ELTlCbHdkOFlDTVVPY0ZwVEM5V1JyTXpMRUtyR3VfTnhiZ0JycFRleUt3NFh2UW9uUEZSbFB1eExKb285TnZqRGc1RFUzVE9IMUthZU13N0NYSVRYUlhINkFMeXBxeHNLT2NaMzZyZW1NWm16aldkT2Q2dlE?oc=5",
+   "published": "2026-12-03T03:26:00+00:00",
+   "title": "Earthquake strikes Queensland coast as residents describe their homes shaking in frightening scenes: 'Scary'"
   },
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFZCemtDZXNZS1JZOUZoR3RsOWR6eTBpRmdJaHRvUWtHMVI2ZFh1LU42UkdOWTRHRy1QRnc1THF6NnlVRTFlbWdwWUhySmNXZUJDejd3U2cya05mUXJZVkdCcWhQYkplcU5oYldDOHF6MG9qY1R1ekZwU1BlTjZtcVhGelFXNlRjSGF5S0VSME1BaVRKNi0tcWI4LU0tQThmZUxhVThVQ1FBeFdxc3FNRnVCZkZKdWhnbm1BZng2U2I1ODZVZmxPbUNiVVR2QnlRWHBaNw?oc=5",
   "names": [
@@ -487,11 +490,17 @@
     "published": "2026-12-03T02:29:13+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T03:26:00+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
-   "Facebook"
+   "Facebook",
+   "Daily Mail"
   ],
   "title": "President Ferdinand R. Marcos Jr. on Thursday inaugurated a 220-million-liters-per-day  water treatment plant in Antipolo City, Rizal to strengthen water supply in the East Zone amid the looming threat of a strong El Niño in 2027.\n\n \n\nMarcos led the inauguration of the Kaysakat Water Treatment Plant in Sitio Kaysakat, Barangay San Jose, which is expected to benefit more than one million residents in Antipolo City and the municipalities of Teresa and Baras.\n\nFULL STORY:https://www.pna.gov.ph/article/pbbm-opens-antipolo-water-plant-to-boost-supply-amid-el-nino-threat",
   "topic": "Antipolo water treatment plant inauguration",
@@ -501,24 +510,24 @@
   "alerted": "2026-12-02T17:01:06+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T04:11:02+00:00",
+  "brk_at": "2026-12-03T10:37:47+00:00",
   "brk_score": 68,
   "eff": 68,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
    "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, bodies of crew member and rescuer found",
    "Cargo Ship Carrying Russian Corn Sinks Off Iran",
    "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing",
    "Ship With Russian Corn Sinks Near Iran Port",
-   "Iran cargo ship carrying 2,800 tonnes of Russian corn sinks at Anzali port"
+   "Iran cargo ship carrying 2,800 tonnes of Russian corn sinks at Anzali port",
+   "Two dead after cargo ship sinks off Iran, search for missing continues"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T04:11:02+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRG9KTnd4MlRJcXJpVTdVWnR6bHgwNjdRRTdwc091RDdERzdMYjkydzN5QktPclNQX1FkT01pQ2NoNE5CTEdMVkxuUEdUSXJkbmVEaVI4dU4yc0JzU3hiRnZnQmhQeW1EcmVDeE9WVWFKYmlZUW9RMXdtRndVYTVPdzlOT1Y0Q1NoM3lSWVBqdV9IbDJXRG9KdGhXZGl0cVRFQUJjSmpkb1ZjclRTZUd0b3JsVm9Icl9rd3lWMGdNb0JVVVNURWFxYlZKSk1aZ3pKSlJOb0ZzUE03QQ?oc=5",
-   "published": "2026-12-03T04:06:00+00:00",
-   "title": "Iran cargo ship carrying 2,800 tonnes of Russian corn sinks at Anzali port"
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VSXFfQkNBTXNkdEkwRndteXFPTThjSHdxLUNhUTJ5OS1weENOVzI5ZVY4XzhHNDgxSWtFbW9lc2MyQXhudHh1OVJEbEFwMkFSTEE?oc=5",
+   "published": "2026-12-03T09:59:23+00:00",
+   "title": "Two dead after cargo ship sinks off Iran, search for missing continues"
   },
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGFpc2Zzd3RtVEd3TFB5a2k3YkdDSnZPcXM0TlpwV0E4VnlmY2xQdlVRelliRnBqclVDcFN2Y2xnUkRLc21EZGN0ZkRSWnBRLVYyeFpUb05UQmtrNmVzR3VhNTZ2NkJqS1dmeXZBQzc4YzhPa0NzRmxoNlk5eElqWGxzSnR1OW9yNzVTSjBwU3gwZDdOR2NjeFJ5VnYxOE5YeW9DTzc4SVI2RC1fSndDRHlOUHVKRVdFdmNkNzVnOVltX2JrYlpIeFJPS1VEcDVrcGRTLWQtQm9pbjFraGRR?oc=5",
   "names": [
@@ -527,18 +536,13 @@
   "one_line": "One person died and nine were missing after an Iranian cargo ship sank in the Caspian Sea.",
   "recent": [
    {
-    "published": "2026-12-02T16:25:56+00:00",
-    "source": "Roya News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T17:05:31+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T04:06:00+00:00",
     "source": "Mid-Day",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T09:59:23+00:00",
+    "source": "Iran International",
     "trade": false
    }
   ],
@@ -874,14 +878,15 @@
    "Baltic Klipper report published",
    "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
    "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight",
-   "MAIB links Solent container loss to pre-arrival unlashing"
+   "MAIB links Solent container loss to pre-arrival unlashing",
+   "Containers partly unsecured before 16 lost at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:18:27+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://marineindustrynews.co.uk/maib-links-solent-container-loss-to-pre-arrival-unlashing/",
-   "published": "2026-12-03T08:30:58+00:00",
-   "title": "MAIB links Solent container loss to pre-arrival unlashing"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0V1cnJINUdmZ243LWdPRWRCTTRqbjV4T2xzbnZXNTBFNExLaXYtWFBBa0c3UnBlZlFIZ3FYLVBqWU5ycFhlWmV3akdvZHJxWUd6Qnd1eVYwNjRYanpCbDdoSGl5WE44T3BIUW1CLVhoenh2MFA5MUpIaHBieTJsRXFR?oc=5",
+   "published": "2026-12-03T09:53:37+00:00",
+   "title": "Containers partly unsecured before 16 lost at sea"
   },
   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
   "names": [
@@ -908,13 +913,19 @@
     "published": "2026-12-03T08:30:58+00:00",
     "source": "Marine Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-03T09:53:37+00:00",
+    "source": "Yahoo News New Zealand",
+    "trade": false
    }
   ],
   "score": 55,
   "sources": [
    "UK MAIB",
    "Isle of Wight County Press",
-   "Marine Industry News"
+   "Marine Industry News",
+   "Yahoo News New Zealand"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -982,6 +993,39 @@
   "topic": "Unique find on 500-year-old Baltic shipwreck",
   "us": false
  },
+ "bayesian-superyacht": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T10:37:47+00:00",
+  "headlines": [
+   "Panama Canal sets 49-foot Neopanamax draft after driest November"
+  ],
+  "hot": "bayesian-superyacht",
+  "last_seen": "2026-12-03T10:37:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTg5NG5aMWQ0Y244SUdnaFBWc0lGSDl3RXNqZDd6UFB2c3pkYUREMXhiUl9zRmdhZEVDV3ZzOHFXcy1PeHVYaFYwSE8yc2x1MTFXVU5QNEdkVDBYcmdIX2VTV1RnUHVvYldpQ2dXV1VLQXZid0hkS3ZUZWxmWTRiaVZCX05nUTl1YmQ0QmlIaE8?oc=5",
+   "published": "2026-12-03T10:29:37+00:00",
+   "title": "Panama Canal sets 49-foot Neopanamax draft after driest November"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTg5NG5aMWQ0Y244SUdnaFBWc0lGSDl3RXNqZDd6UFB2c3pkYUREMXhiUl9zRmdhZEVDV3ZzOHFXcy1PeHVYaFYwSE8yc2x1MTFXVU5QNEdkVDBYcmdIX2VTV1RnUHVvYldpQ2dXV1VLQXZid0hkS3ZUZWxmWTRiaVZCX05nUTl1YmQ0QmlIaE8?oc=5",
+  "names": [],
+  "one_line": "The Panama Canal sets a 49-foot Neopanamax draft restriction following a dry November.",
+  "recent": [
+   {
+    "published": "2026-12-03T10:29:37+00:00",
+    "source": "Port Technology",
+    "trade": false
+   }
+  ],
+  "score": 38,
+  "sources": [
+   "Port Technology"
+  ],
+  "title": "Panama Canal sets 49-foot Neopanamax draft after driest November",
+  "topic": "Panama Canal Neopanamax draft",
+  "us": true
+ },
  "belmont-county-cares-program": {
   "alerted": null,
   "big_sent": false,
@@ -1022,34 +1066,41 @@
   "eff": 15,
   "first_seen": "2026-12-03T04:41:15+00:00",
   "headlines": [
-   "Benetti wins the 2026 Boat Builder Awards with M/Y Dagger"
+   "Benetti wins the 2026 Boat Builder Awards with M/Y Dagger",
+   "US composite manufacturers build on America’s Cup expertise"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T04:41:15+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVVfMmlVR095ZC1TbTFfanZiWjU0TjJCb2N0UEtoTkQ2TzNZMjJQRHB2RHB2ckFVemdrT1pkUWJQTU42b1FLY09jTWtvQWFxWTgzZEI2OElwcW5Sel9YcUN1Q1ppbmdTWUhsY0JwRlJKcmZhZ2gwZThjVm82RWdfOEw1dkNZR2JpYkRqQUpjV3puVE50aUtjZXRUeTh1VFByT1E?oc=5",
-   "published": "2026-12-03T03:19:11+00:00",
-   "title": "Benetti wins the 2026 Boat Builder Awards with M/Y Dagger"
+   "link": "https://marineindustrynews.co.uk/us-composite-manufacturers-build-on-americas-cup-expertise/",
+   "published": "2026-12-03T08:45:15+00:00",
+   "title": "US composite manufacturers build on America’s Cup expertise"
   },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVVfMmlVR095ZC1TbTFfanZiWjU0TjJCb2N0UEtoTkQ2TzNZMjJQRHB2RHB2ckFVemdrT1pkUWJQTU42b1FLY09jTWtvQWFxWTgzZEI2OElwcW5Sel9YcUN1Q1ppbmdTWUhsY0JwRlJKcmZhZ2gwZThjVm82RWdfOEw1dkNZR2JpYkRqQUpjV3puVE50aUtjZXRUeTh1VFByT1E?oc=5",
+  "link": "https://marineindustrynews.co.uk/us-composite-manufacturers-build-on-americas-cup-expertise/",
   "names": [
    "Dagger"
   ],
-  "one_line": "Benetti wins the 2026 Boat Builder Award for the motor yacht Dagger.",
+  "one_line": "US composite manufacturers apply their America's Cup expertise to advanced marine architecture and design.",
   "recent": [
    {
     "published": "2026-12-03T03:19:11+00:00",
     "source": "Cyprus Shipping News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T08:45:15+00:00",
+    "source": "Marine Industry News",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "Cyprus Shipping News"
+   "Cyprus Shipping News",
+   "Marine Industry News"
   ],
-  "title": "Benetti wins the 2026 Boat Builder Awards with M/Y Dagger",
+  "title": "US composite manufacturers build on America’s Cup expertise",
   "topic": "Benetti wins boat builder award",
-  "us": false
+  "us": true
  },
  "best-places-watch-whales": {
   "alerted": null,
@@ -1419,30 +1470,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
+  "brk_at": "2026-12-03T10:37:47+00:00",
   "brk_score": 30,
   "eff": 45,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
    "Eye Opener: Floods rip through California",
    "First responders rescue residents trapped by California flooding",
-   "Chopper rescues and stricken cars towed as flash floods smash CA"
+   "Chopper rescues and stricken cars towed as flash floods smash CA",
+   "El Nino storm turns deadly as driver is killed in car trapped in rising water after record-breaking rainfall drenches California"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T00:29:20+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblRmRnZEeGpZUXRkb3MySlM2a21QNV84OUNPZ1ZjQXV1ekpZQXI5NkJUWGhRcVVyMnN3Tl9KSzhZSDNnN2h0LWM2SXBHN3Nfa2FkTDl2WVpueTE3UmZtY20wR0VWU3MzMV9xQ3duZEZoYmE1ekk5Z2NJN0RCUE1CZkIxbnQ0TUo1X2NLM0wyaXM4dHQxUkZJLS1TUlRkUU5oRGkyZUdlVklHMnRLWXdSb2EtcTJ3RDg?oc=5",
-   "published": "2026-12-02T04:19:29+00:00",
-   "title": "First responders rescue residents trapped by California flooding"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0hGdnpVajA5ZGdmRzgwR3FreFhRXzRpLXVvaF9FeTEtRlY1WXowTkNpY3EtdVF5U1J0bFdZTHd2TVhzR3JHeG5vSElFQmJJNHN3UnZXRTBzNnV6QVhKYkpycFpEUnhXM0taUGZjN0pYREJYbE5yQzhQZkhsR2wzUDNybFJfU0tvR1plMGZPQlBLc0xvU1Bj0gGcAUFVX3lxTE80WnhubXFyUm50M2tDQTgxWVFjVzJ3VW9NTDlXVUtXNEh3am51Q0Uyb2laR2NabVdQNm45X0dqTWwwYVVLYVRWaUFORGJPYWJfOF94a3JTdm9PR3d6dHdabWJhdF9mRzhpVUxMSVl1RUgxczRaSU1PaFJNV1Q4bE9HdW9vb1V3amVlRFV2WkROZ1BjbENyQTRWamYyeQ?oc=5",
+   "published": "2026-12-03T00:53:00+00:00",
+   "title": "El Nino storm turns deadly as driver is killed in car trapped in rising water after record-breaking rainfall drenches California"
   },
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXF1alZRU1hlZHpoWHNXaTlLVDI5YmlIV2VpU0JaQ2YzdzZVQjJBSkNCZjdYSmZCeG1mUWhhNUFkTWVtUk9KYUozTnNfQWdIMW04RVAxbzU4a1JUMHE3Qm1YTUlCc1llZi14ZlMxczJ2STlhczVjckl6NzF1VWtUZV84MF9JV0tvazNuTWdQdTRFOUZUWDg5UWVmSW5PcDkwRDUtNTd5Y1JpQjBfbC00STREa3VsT0FCUGdtTXNfTQ?oc=5",
-  "names": [],
+  "names": [
+   "Odalis Fernandez Rodriguez"
+  ],
   "one_line": "Chopper rescues and stranded cars are reported as flash floods hit California.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-03T00:53:00+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
    "CBS News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Daily Mail"
   ],
   "title": "Chopper rescues and stricken cars towed as flash floods smash CA",
   "topic": "Floods rip through California",
@@ -1938,12 +1999,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 45,
+    "hours": 46,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 145585
+    "views": 145836
    }
   ]
  },
@@ -4369,21 +4430,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 156,
+    "hours": 157,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 243000
+    "views": 243379
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 110,
+    "hours": 111,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 35.3,
+    "ratio": 35.6,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 116312
+    "views": 117343
    }
   ]
  },
@@ -4720,24 +4781,32 @@
   "eff": 65,
   "first_seen": "2026-12-03T03:00:40+00:00",
   "headlines": [
-   "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port"
+   "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
+   "ABS: Fire safety deficiencies dominate PSC detentions in Q3 2026"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WbkYteU1YWGlLbktITEdkTloteW1fUU0xS2ZieUl0ZDJ1MEVIbl8ycllLM2ZHRktEVi1rbmNLQjlfUTBPRENwUGdGd3NUUlNZb2ZmTUFPTFE4Vm9RVUNiclptb3E3cUdL?oc=5",
-   "published": "2026-12-02T04:52:01+00:00",
-   "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDhDR3BRRkhYMk1HM2t2LTQ3VmJBcWJHdi1PUnFsMHJBc1EzZURRbG5FbUo0Q1h0ZkF1dDlQcU53aWE2OER5QTlYcHlFckl3MTdoLVlvbXlaUm96TDFQMVZwVGNaQ092MmlQa3JxV053b1V6RW5nRUtCNFg2MGpRa2tCbnk2TmxJVWMzMGxsb0I?oc=5",
+   "published": "2026-12-03T10:01:58+00:00",
+   "title": "ABS: Fire safety deficiencies dominate PSC detentions in Q3 2026"
   },
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WbkYteU1YWGlLbktITEdkTloteW1fUU0xS2ZieUl0ZDJ1MEVIbl8ycllLM2ZHRktEVi1rbmNLQjlfUTBPRENwUGdGd3NUUlNZb2ZmTUFPTFE4Vm9RVUNiclptb3E3cUdL?oc=5",
   "names": [
    "GNV Phoenix"
   ],
   "one_line": "A fire broke out on the Italian ferry GNV Phoenix during renovation work in the Port of Naples.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-03T10:01:58+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
-   "Puente de Mando"
+   "Puente de Mando",
+   "safety4sea"
   ],
   "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
   "topic": "GNV Phoenix fire in Naples",
@@ -5468,12 +5537,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 187,
+    "hours": 188,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 88888
+    "views": 89454
    }
   ]
  },
@@ -5615,12 +5684,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 91,
+    "hours": 92,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 11.8,
+    "ratio": 12.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 219630
+    "views": 231510
    }
   ]
  },
@@ -5830,30 +5899,37 @@
   "eff": 5,
   "first_seen": "2026-12-03T00:59:39+00:00",
   "headlines": [
-   "Jack and Rose: Titanic Sports Edition"
+   "Jack and Rose: Titanic Sports Edition",
+   "Cayuga County residents on Titanic subject of new YouTube series"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T00:59:39+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEX2hJYVNIaHJ0WG9hdl95eFA4dUQxVHNyejZjbGMtNDJMZXBsekw1ZzNhNkJTMFBhdVAyMFU0dmVsYXRHdzBFSXB1Z19Vc3I2R3BRMTVOcEpmc0hwdlFtaGhHTXBQOGVPSHI5SUZuNjMwTDU1SUdKZmFQNjExdw?oc=5",
-   "published": "2026-12-03T00:37:00+00:00",
-   "title": "Jack and Rose: Titanic Sports Edition"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdQWmNxbFIyZlgwbnR3OVE2cUJXSERTbnlIWWpGYTIxQ1NVWExDbUxnVUNQMzVXY3Z3QVNlUC1oUkpRMzVVeXctd1VBSXpHSzRfYWFnZXFWVWZXaVM4czVBaVdicFdDS05jLTloUVdrZElJbUdqbktKU3cwbnJZRFlOVVM5Vm0wOW1iUGFWUnFpTm1t?oc=5",
+   "published": "2026-12-03T10:30:00+00:00",
+   "title": "Cayuga County residents on Titanic subject of new YouTube series"
   },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEX2hJYVNIaHJ0WG9hdl95eFA4dUQxVHNyejZjbGMtNDJMZXBsekw1ZzNhNkJTMFBhdVAyMFU0dmVsYXRHdzBFSXB1Z19Vc3I2R3BRMTVOcEpmc0hwdlFtaGhHTXBQOGVPSHI5SUZuNjMwTDU1SUdKZmFQNjExdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdQWmNxbFIyZlgwbnR3OVE2cUJXSERTbnlIWWpGYTIxQ1NVWExDbUxnVUNQMzVXY3Z3QVNlUC1oUkpRMzVVeXctd1VBSXpHSzRfYWFnZXFWVWZXaVM4czVBaVdicFdDS05jLTloUVdrZElJbUdqbktKU3cwbnJZRFlOVVM5Vm0wOW1iUGFWUnFpTm1t?oc=5",
   "names": [],
-  "one_line": "A sports media feature humorously reimagines Titanic characters Jack and Rose in a sports edition.",
+  "one_line": "Cayuga County residents with links to the Titanic are featured in a new YouTube series.",
   "recent": [
    {
     "published": "2026-12-03T00:37:00+00:00",
     "source": "TSN",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T10:30:00+00:00",
+    "source": "Auburn Citizen",
+    "trade": false
    }
   ],
-  "score": 5,
+  "score": 25,
   "sources": [
-   "TSN"
+   "TSN",
+   "Auburn Citizen"
   ],
-  "title": "Jack and Rose: Titanic Sports Edition",
+  "title": "Cayuga County residents on Titanic subject of new YouTube series",
   "topic": "Titanic sports edition feature",
   "us": true
  },
@@ -6824,27 +6900,32 @@
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Over 100 Dead as Migrant Boat Carrying Around 300 Capsizes Off Mauritania",
-   "Boat Capsizes Off Mauritania Killing More Than 100 Migrants",
    "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water",
    "More than 220 migrants die off Mauritania in latest Fortress Europe atrocity",
    "At least 224 migrants killed after boat capsizes off Mauritania, Senegal official says",
-   "Confusion as hundreds feared dead in boat incident off Mauritania"
+   "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "Over 100 dead in migrant boat capsize off Mauritania",
+   "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRFFpQ2hlLW1NbThLMWFiN21aakJUS0xfMU5BVkRIQzdpclhyeFgwdmdVeFRaRDR0bUszcnRYd01qSTlMYVVuS0pCdllNd3NKV0Z6OFVhLXY?oc=5",
-   "published": "2026-12-02T20:42:41+00:00",
-   "title": "Confusion as hundreds feared dead in boat incident off Mauritania"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemZRNUFBc0dnOGZzQWZ5M284c21zMXhHelpCTU9vMExJRUV1aVlFTHI0TmF6RDV6R05XWnU1aWtLeXJRX1FqalJLZHcyZnBiMXJ1aXE3VEdwbC1FbG5uMXd1d0xKV1ZNejRHdW1uTTJaT0NmRHlwVUExaUpLYVA4WlZmbHlNNW84Y2xpSW50eDlwQUpVeEt2bi0zR2xycDhlWVQwWktSR2o?oc=5",
+   "published": "2026-12-03T10:09:42+00:00",
+   "title": "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2Q5WTg3bTlQVkt2Tk1pYV8tOWVKRm5NRUtuRThGSTRTUDQteDZpd2xlVzdMZjVRRm5pOWFUcEN5T2FKVzBRekZaWnJmUU9jekljUlhVVDlCZ3piZENrVWxUc3g4czZjR3ZjZGJGREZDSUMwOHktYW0ybExKcTJNQWJITDlsT3lLMHU2MkdVdmU5dDNrX1NoUEh6QzBweDcwQWcwcHVlazJ1aE1NOHpZRFFob0xGdVBneFo2STJBUDBrajdkLVlWVWxGUUNfbFVZ0gHQAUFVX3lxTE0zZDlZODdtOVBWS3ZOTWlhXy05ZUpGbk1FS25FOEZJNFNQNC14Nml3bGVXN0xmNVFGbmk5YVRwQ3lPYUpXMFF6RlpacmZRT2N6SWNSWFVUOUJnemJkQ2tVbFRzeDhzNmNHdmNkYkZERkNJQzA4eS1hbTJsTEpxMk1BYkhMOWxPeUswdTYyR1V2ZTl0M2tfU2hQSHpDMHB4NzBBZzBwdWVrMnVoTU04ellEUWhvTEZ1UGd4WjZJMkFQMGtqN2QtWVZVbEZRQ19sVVk?oc=5",
   "names": [],
   "one_line": "Over 100 migrants are feared dead as a boat carrying 300 from Senegal capsizes off the Mauritania coast.",
   "recent": [
    {
-    "published": "2026-12-02T20:42:41+00:00",
-    "source": "BBC",
+    "published": "2026-12-03T05:37:45+00:00",
+    "source": "Ghanaian Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T10:09:42+00:00",
+    "source": "Legit News",
     "trade": false
    }
   ],
@@ -6867,7 +6948,9 @@
    "Gulf News",
    "World Socialist Web Site",
    "İlke Haber Ajansı",
-   "BBC"
+   "BBC",
+   "Ghanaian Times",
+   "Legit News"
   ],
   "title": "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast",
   "topic": "Migrant boat capsizes off Mauritania",
@@ -7080,65 +7163,59 @@
  "mississippi-river-tanker-allision": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T10:37:47+00:00",
+  "brk_score": 98,
   "eff": 94,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
    "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
    "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
    "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
-   "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship"
+   "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship",
+   "32 hurt after tanker hits river cruise ship on Mississippi River"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTjZVc19KRlpJdkZ2X0tnZ0J1RUlUejFoenpFVnQ2Z0RwejRwR1RCQ1lUOFdHUlMxMXpwc2dveXpGdDAwRnR6R0F1SEtIQ1JoWUoyZlVVWGFqUXZLTjNjNWdEd004LWVLbTd6bTZwTW5yeGl6X2hvTDkwV1NoYlFaS2pVOHVUeW1jaWwxaUJNUVhnTUU5eS1CQS1xWTIxQ1hSbktjQUo1aFNtdFdyTElQUGNjOXk2YnFLcjVDX2FUWmdUQ0ZraEY4X0Z3?oc=5",
-   "published": "2026-12-02T14:40:33+00:00",
-   "title": "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship"
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdmQwZFZTSzJYcTVSRDVBYTFqUVAzRFd2VHMzX2hFLWJ0elduSDBXc2JibC1XcnRIQnZMV3Z3b3BiVXY3SnVlQW5NS2dOMHJlMV9kQUtOaVZRT19ranQxcVNFYXJRSVFHSWJ1OElrUHdLTjRNN3E1bm93WG1RTXdLUjA2RWlyU3Bfdy1wUVUxY1pVZDM5RGo3S3J1Wi1wSGlHS3pwaWEtRUxfREh2Qk5nd29xZ2xzTEsyVU5Ed0tDb0VJaUZyZlgxVXRoODdNXzgxb2NycUhIWGNlQ1o3dnRMUmVvWmVHTmFJaWZrV3owSGc3VnhjLUVUOFlDWFF3b0l4MXJzdmhKWm5zT19lbzFJcnJiZ0ZYd2MyeTN0eVVReWRnRE9XcnV0UVdhNlk0ZTF4Zml4dEZ0MWY3WUZmNGczckxEVklHV3VIWjJfNlNGVmE1aTBv?oc=5",
+   "published": "2026-12-03T08:00:32+00:00",
+   "title": "32 hurt after tanker hits river cruise ship on Mississippi River"
   },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVJBYzlPaTBLTWJ0RnVUWEtVY1hURVNkTUFaN3gyellfSDU4N1VzY3VURXZuQ2kyRW5oNnc3bkRwTlMxY2hva2ItY0x5LVk1SFlFeTdGVXVtTTB1TXN0cEFBaDBsT2ktbHlXbDN4UGtWWWoxNU1ZUVVNcmp4eVVhN3UzTkI5TFJJVUhTa1JQUnBfdk1zcWJPQXo2RktJY3dQemx1N3VzMFdMMy1XeE9xNmVzVFNEaWdHVmdqSEJleElHZC1RWVQwejJncw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdmQwZFZTSzJYcTVSRDVBYTFqUVAzRFd2VHMzX2hFLWJ0elduSDBXc2JibC1XcnRIQnZMV3Z3b3BiVXY3SnVlQW5NS2dOMHJlMV9kQUtOaVZRT19ranQxcVNFYXJRSVFHSWJ1OElrUHdLTjRNN3E1bm93WG1RTXdLUjA2RWlyU3Bfdy1wUVUxY1pVZDM5RGo3S3J1Wi1wSGlHS3pwaWEtRUxfREh2Qk5nd29xZ2xzTEsyVU5Ed0tDb0VJaUZyZlgxVXRoODdNXzgxb2NycUhIWGNlQ1o3dnRMUmVvWmVHTmFJaWZrV3owSGc3VnhjLUVUOFlDWFF3b0l4MXJzdmhKWm5zT19lbzFJcnJiZ0ZYd2MyeTN0eVVReWRnRE9XcnV0UVdhNlk0ZTF4Zml4dEZ0MWY3WUZmNGczckxEVklHV3VIWjJfNlNGVmE1aTBv?oc=5",
   "names": [
    "Atlantic Asphalt",
    "American Heritage"
   ],
-  "one_line": "An asphalt tanker collided with a river cruise ship in New Orleans, resulting in dozens hospitalized and all passengers accounted for.",
+  "one_line": "Thirty-two people were injured after a tanker collided with a river cruise ship on the Mississippi River.",
   "recent": [
    {
-    "published": "2026-12-02T12:28:06+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T14:03:37+00:00",
-    "source": "Speaks Media",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T14:40:33+00:00",
-    "source": "Speaks Media",
+    "published": "2026-12-03T08:00:32+00:00",
+    "source": "WXLV",
     "trade": false
    }
   ],
-  "score": 95,
+  "score": 98,
   "sources": [
    "Marine Insight",
    "NTD News",
-   "Speaks Media"
+   "Speaks Media",
+   "WXLV"
   ],
   "started": "2026-11-13T08:00:00+00:00",
-  "title": "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
+  "title": "32 hurt after tanker hits river cruise ship on Mississippi River",
   "topic": "Tanker allision with river cruise ship",
   "us": true,
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 178,
+    "hours": 179,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
-    "ratio": 3.3,
+    "ratio": 3.4,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1365985
+    "views": 1373301
    }
   ]
  },
@@ -9474,12 +9551,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 37,
+    "hours": 38,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.0,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 96639
+    "views": 97729
    }
   ]
  },
@@ -9981,12 +10058,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 142,
+    "hours": 143,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 273850
+    "views": 274641
    }
   ]
  },
@@ -10022,19 +10099,19 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck provides unexpected windfall for crisis-hit Cubans",
    "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
    "Cubans brave the sea and the authorities to scavenge goods from a sunken cargo ship",
    "Cubans brave the sea to scavenge goods from a sunken cargo ship",
    "Cuba's economic crisis drives residents to scavenge goods from shipwreck",
-   "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents"
+   "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents",
+   "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T08:41:53+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XcGN5eGc2aTJ5cWJSX1lWS2dvTmktckJTZGI4QVg4dXk0aHBhdkVsZzNXOE05QnJHR01BOFloUWhiQTY5RkttVFYyTFd4Vm43aXlwZENTOU1ra0pFU2gxSGRqR2dNVjJPQ1ZGd0xQTQ?oc=5",
-   "published": "2026-12-03T06:58:20+00:00",
-   "title": "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDg4TnZPeTVPQTFPRU9pZG05YjlRWHVrUEJqbXhYbG1nU3YtYlhvWXFkNmlra01OVUs0OWdYRVBkMUJFcjV0SzZYUFdLZlZzcUM0Z3pnWW1SZHVTSUlSQU1YMy1SenlNNXdxeHRObXpqa3Y0bFFocmltYi12TDgwRGpiTk0?oc=5",
+   "published": "2026-12-03T10:09:37+00:00",
+   "title": "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVNYldVMkkzbmswVzJ3RjZJTFJEc21aOEdUSktneTJaOVdMUWo3REVYX09GMDl2NzBpN0hicnZRSWFPSzBoVW5HTDBqQlltOGI4Y2szNUJwd09DeTBHR3FIOHhJc1E1VHl0TDF1eTk4TmVxR01LMUNvYWVkT05TdS00Qm5HQVQ0V2MwSnFQWDV3MzRDdzlyR1pRdw?oc=5",
   "names": [],
@@ -10079,6 +10156,11 @@
     "published": "2026-12-03T06:58:20+00:00",
     "source": "Peradaban.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T10:09:37+00:00",
+    "source": "Yahoo News New Zealand",
+    "trade": false
    }
   ],
   "score": 60,
@@ -10090,7 +10172,8 @@
    "WKMG",
    "WHQR",
    "Latest news from Azerbaijan",
-   "Peradaban.id"
+   "Peradaban.id",
+   "Yahoo News New Zealand"
   ],
   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -10133,23 +10216,30 @@
   "eff": 68,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured"
+   "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
+   "Keralam: Coastal Police Intensify Probe Into Hit-and-Run Collision By Unidentified Ship Off Fort Kochi"
   ],
   "hot": "singapore-strait-ship-hits-fishing-boat",
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON1B1S1pvYUxNckhGN2Y4b3dieUlmc09HWUVSZUh2Zk9IVS01bFNMZnBpbmZWM045aHVGUVVHU1Z4aTV3TUpUYzRwbW9wWUNwWU0xdDNYQXpqZmx4UnNDbjJReGNUc0Q1X2dKa2tleF9lMWlLcWxxSzFNcnJBalBNZFJQRmxVbEZrendyNmNGZ1NabGw2WDA3UFR4S1pWcEtnUmk4NlRzSkF1VjM0YnJGT0gxQVhBYWkxX0o2d0laS0Z2VFU2UnN1RDd6OGJfbnJuRzQyS200YnJtVzlOQzR6NW1qdnctd9IB6wFBVV95cUxPdVJhWFNaZ0pNUk43MzVNLUU4c0xjSGFTSjItOHBRZzRIVGs0ZzdQRzBuS05LdVBBX2tRLWpTN3RvZzZaSDRaR083MFluWlhqMnI2YkpxZDcxZTN2VUQ0MGFza1VmUXgtWC1JX2cyeF81NXlWN1dsOWZDTVlibE1WN0xwb093bnJWSXBhQzd1a3RITDc0NW9aZGFIRFk2d1ZuMkdrWWFwRWFMUkFkMFRpd21rLVRWRFVrdzI3a0JZNURFOU9yZVpnc1pydDI4dklCNE1aU01KeW1XaWVoUkpWdnk5bG5YaGVCSUdz?oc=5",
+   "published": "2026-12-03T09:59:43+00:00",
+   "title": "Keralam: Coastal Police Intensify Probe Into Hit-and-Run Collision By Unidentified Ship Off Fort Kochi"
+  },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0N5YlZ4TmRWMjdLM1BxNE8zaVJHNGMtUGhnRjYzZUpjWHZiek5oYjlwSjlTQkNEbTlNcEU0UTlQMkpwaDV0czFrRlBHZUpIOEcyWHRZMUszMVRqaDZzLS1iOFUyQm1kZnJuQ0dUa0gxblItZHY1NzB0UThIbnVveHZVOGRBckowRGlJS2NSWEZPWU5JRXlZRHhR?oc=5",
   "names": [],
   "one_line": "A ship rammed a fishing boat off the Kerala coast and sped off, injuring four fishermen.",
   "recent": [
    {
-    "published": "2026-12-02T09:36:07+00:00",
-    "source": "Onmanorama",
+    "published": "2026-12-03T09:59:43+00:00",
+    "source": "ETV Bharat",
     "trade": false
    }
   ],
   "score": 70,
   "sources": [
-   "Onmanorama"
+   "Onmanorama",
+   "ETV Bharat"
   ],
   "title": "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
   "topic": "Ship rams fishing boat",
@@ -10398,10 +10488,11 @@
   "breaking": true,
   "first_seen": "2026-12-03T10:18:27+00:00",
   "headlines": [
-   "Carnival horror as family watch their child, six, get sucked into popular spinning ride enjoyed across America"
+   "Carnival horror as family watch their child, six, get sucked into popular spinning ride enjoyed across America",
+   "Boy, 7, accidentally hanged himself while jumping on mini trampoline, grieving mother's lawsuit says"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:18:27+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeV9ZY2xnZDg1WXlqdDBOS18yMkpoMXQ3djBrU2lqaTlkS2k4TEF5MWRtWktDSXRXdWxQMDR1bXBCV3M5alVkMGpGNV96WU55Z0pPOHRXZjF1VTh1OHIwNmJEa3NNSlg1QW5zdnFxb1VkRzY2akVLOERUcVYxMm1PRHJtaHB0RGM3SC00bkpVRk53X0E?oc=5",
    "published": "2026-12-02T21:38:13+00:00",
@@ -10795,14 +10886,15 @@
   "breaking": false,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "Man shot and killed in suburban street in rush hour as police launch murder probe"
+   "Man shot and killed in suburban street in rush hour as police launch murder probe",
+   "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T09:20:27+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHNWWnJ5TGNuRkFncEp6LUlGTXhVSzNfT2pLTVNQZVlxeHhOMEg5cjlJaWFrSmt1VXJpMy1xeHRqbWFhTHdtTU1iaUlTeVlibnpnQkFBZXlKMmV4U2pKandOY3Nnb2RXN3U1N2hmd01GRHJNOHJjRW9PR2I3QjdzMjB6enpCMmRrRmszRmE1bmpvRkxOTzJTVTlSa3VnYWZvMDVuLVJyd1pHVWJkdW55OWVBYmluXzVJLXE0c25n0gHDAUFVX3lxTE9YenJJckp6bmlJTFVnbExDbTZScDdwMlhqRlFJUUx2LVg3bDlkWENQZGlTVHk3ejhhYmloU0V2cGlHckJmWU5FYlFhYmxEZ1haN05NWmNDS0FUQkIzcFNWXzdTQjVTMGF1a3praC1RcFU0ekdZSk1LbUt5aWE2S2toS1RfcjNRWDR4d3pKQkxMRE9wZVFhSG1Qckxnd1djTGY2RnpDSlB5ckM4UjM4V3Q5c01EcC1wcWF2enBrTUxtVlZRQQ?oc=5",
-   "published": "2026-12-03T07:42:22+00:00",
-   "title": "Man shot and killed in suburban street in rush hour as police launch murder probe"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTFBOHRWWkdqN3c2a19YUGwybXk2aTNyS1pFYXB5Ty1NQkg0LWNDNVFOdTlVbElveTZtMTZZdHFQb2pWb0E4ZTN3aWJlTHNhVHhQMFZZQVpEdG1jVUx0akZ0YlowMjJUYnRLSHNuZWVmZmpOazFkcEdiY1pQaTdTRkQ5WVBfZFVaT2VTazB2ZGFlWlRaQ1dMS0p2RW5md3pKcl9xMmFva1Y2OE1VLWtHYzFDSTFvdDRSbWs2c9IBwgFBVV95cUxQSVdGbC1jSjhVRzI5ZlBWM3NxZDNKaFpYV2xJd2pHQlBtN2RWSUwwMTByYlVHVEVyQ1ZvV1pGS1hyWVlFZ0hZVGVSc21CQl9HSDl1NlFwR2VpRy1oYndVQ1RLUWRLOENLckN0OTYxcVFUSzNvYUdobW5pTVV3YmVFeHl1VmFlbTE5NDdQY19ydkt0YXMyaDBycVVqckk3eWNfNnBENmNITUJDNkVmd1dtMVN3d2FOcC1TS243UmJRWnJQdw?oc=5",
+   "published": "2026-12-03T10:06:25+00:00",
+   "title": "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHNWWnJ5TGNuRkFncEp6LUlGTXhVSzNfT2pLTVNQZVlxeHhOMEg5cjlJaWFrSmt1VXJpMy1xeHRqbWFhTHdtTU1iaUlTeVlibnpnQkFBZXlKMmV4U2pKandOY3Nnb2RXN3U1N2hmd01GRHJNOHJjRW9PR2I3QjdzMjB6enpCMmRrRmszRmE1bmpvRkxOTzJTVTlSa3VnYWZvMDVuLVJyd1pHVWJkdW55OWVBYmluXzVJLXE0c25n0gHDAUFVX3lxTE9YenJJckp6bmlJTFVnbExDbTZScDdwMlhqRlFJUUx2LVg3bDlkWENQZGlTVHk3ejhhYmloU0V2cGlHckJmWU5FYlFhYmxEZ1haN05NWmNDS0FUQkIzcFNWXzdTQjVTMGF1a3praC1RcFU0ekdZSk1LbUt5aWE2S2toS1RfcjNRWDR4d3pKQkxMRE9wZVFhSG1Qckxnd1djTGY2RnpDSlB5ckM4UjM4V3Q5c01EcC1wcWF2enBrTUxtVlZRQQ?oc=5",
   "names": [],
@@ -10810,6 +10902,11 @@
   "recent": [
    {
     "published": "2026-12-03T07:42:22+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T10:06:25+00:00",
     "source": "Daily Mail",
     "trade": false
    }
@@ -11229,21 +11326,33 @@
   "eff": 52,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Titanic Belfast awarded Platinum in NI Environmental Benchmarking Survey",
    "Titanic Belfast Hits Platinum Status In Environmental Survey",
    "Titanic artefacts go on display as exhibition opens in Ingliston",
    "Kilmacolm nine-year-old recognised for impressive Lego Titanic model",
    "Grace & Benny Graymont – NEARER, MY GOD, TO THEE (Lead Me, My Lord, to You) | Titanic Opera Version",
-   "Broadway’s ‘Titaníque’ Announces National Tour for 2027"
+   "Broadway’s ‘Titaníque’ Announces National Tour for 2027",
+   "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers"
   ],
   "hot": "titanic-titan",
-  "last_seen": "2026-12-02T12:20:38+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMzhfRzRSbXR0OVUzS3lCa2k5dDZvTTFSd2hZTThVMW1uSzdQUk5oNTNqTjhIbXkxaFNYVi16OS1qd1lMdUx6RWhfakdscXhhVG9rS3hnVUViME9VVnZiNGt6ZjhGekRMTGRRcjZyeEtzaFkxRGVXYi1Pek9hdUtzLWN3NW52UnBHRlpLWFJZZk0wX21tV0ZKenlicUpGZ0VhcFY3MGtKamppUGphcWY1TDN0eTZGQ213RGZaUUQ3bzNtM3QtbjNPem5VUFZKZzFRdkE3ZUphYVBhTlBJd05nUVVONXZzbER0OG55TVktVWJ2QkVsV1VkMNIB8gFBVV95cUxPOWFmUDlsdFdmY0FudFl0VldCd3ppb2JiVHlOT2V2V253Z05ES0JZSUUzNy1NZWF2TmFQYnlMRXRNS2ZSaW45SV9lU0ZjM0NDM2VlaFVtRTZPcGpkdDBXVnFEYnF1QTFCTE45Z2cxNmNYRjV6aXE5VEZISEJBOVVvdm80X2k1Qi1zaWt3VGEzSVBKQUdxaG9mTUhIaW5BcV9YNThiTUVaTTVMRlJTeE5sc2xZb19RSHYxY1pBcDNIN0RucFJwWG1mWWs0aHRMaFZYZXFFRlpKcXdHZERKNTMxXzNoLTFHR21yVmpoLTJRa3NYUQ?oc=5",
+   "published": "2026-12-03T10:17:47+00:00",
+   "title": "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers"
+  },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTZ0SG9FZkhrYjh2RjRhdmFELWl6SlcyX3RFaTVJNHdMampvbkhNVTZKM2VuMVFudEVudDVEdnJ0QXhVUGk3QTFKZFhLZTJSUU5YeFowZEJ6VzQ5M04xdU04V3VjV1QyYzZqMFBDQkVNbk9TdmVuTlg1V253OER5Z3U2MkcweDBOclAxZ0M1dktqSUh2eHAzTTJDR2JOZw?oc=5",
   "names": [
    "Titanic",
    "Titanic Belfast"
   ],
   "one_line": "An iconic Titanic door prop has been sold for $718,750 after spending 20 years in storage.",
+  "recent": [
+   {
+    "published": "2026-12-03T10:17:47+00:00",
+    "source": "The Economic Times",
+    "trade": false
+   }
+  ],
   "score": 55,
   "sources": [
    "Yahoo",
@@ -11254,7 +11363,8 @@
    "ScottishNews.com",
    "Greenock Telegraph",
    "CitiMuzik",
-   "TicketNews"
+   "TicketNews",
+   "The Economic Times"
   ],
   "title": "Iconic Titanic Door Prop Sells for $718,750 After 20 Years in Storage",
   "topic": "Titanic door prop sale",
@@ -12619,22 +12729,30 @@
   "breaking": false,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "This year, while going from West Africa to Europe 13 migrant boat has sunk"
+   "This year, while going from West Africa to Europe 13 migrant boat has sunk",
+   "Senegal presses TikTok to scrub posts promoting illegal migration"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T09:20:27+00:00",
+  "last_seen": "2026-12-03T10:37:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG5kcWNGQzExWFRLbzhfSFEyTlF1NGF2NUQzcG9Mb21pTXQ5Ti1jdFhHUG90XzFGSXJWZXE0V180WHNUZXNQd3BjTnZQWmFWLTRvc0g1dDJFckxSRXZ3UlRXRUh2NzV6ZjhFNG5MYldSSFAtR0tkdTE0ajJsdTNpdm11LUZGWnVQbEpzMG9xWU0?oc=5",
-   "published": "2026-12-02T18:44:35+00:00",
-   "title": "This year, while going from West Africa to Europe 13 migrant boat has sunk"
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/senegal-presses-tiktok-to-scrub-posts-promoting-illegal-migration",
+   "published": "2026-12-03T10:12:22+00:00",
+   "title": "Senegal presses TikTok to scrub posts promoting illegal migration"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG5kcWNGQzExWFRLbzhfSFEyTlF1NGF2NUQzcG9Mb21pTXQ5Ti1jdFhHUG90XzFGSXJWZXE0V180WHNUZXNQd3BjTnZQWmFWLTRvc0g1dDJFckxSRXZ3UlRXRUh2NzV6ZjhFNG5MYldSSFAtR0tkdTE0ajJsdTNpdm11LUZGWnVQbEpzMG9xWU0?oc=5",
   "names": [],
   "one_line": "Thirteen migrant boats have sunk this year while traveling from West Africa to Europe.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-03T10:12:22+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
   "score": 25,
   "sources": [
-   "Medianews.az"
+   "Medianews.az",
+   "Baird Maritime"
   ],
   "title": "This year, while going from West Africa to Europe 13 migrant boat has sunk",
   "topic": "West Africa migrant boat sinkings",

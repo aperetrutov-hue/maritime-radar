@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1112,6 +1112,125 @@
    "story": "baltic-klipper-container-loss",
    "title": "MAIB links Solent container loss to pre-arrival unlashing",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "west-africa-migrant-boat-sinkings-2026",
+   "title": "Senegal presses TikTok to scrub posts promoting illegal migration",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 98,
+   "story": "mississippi-river-tanker-allision",
+   "title": "32 hurt after tanker hits river cruise ship on Mississippi River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "anzali-port-ship-sinks",
+   "title": "Two dead after cargo ship sinks off Iran, search for missing continues",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "baltic-klipper-container-loss",
+   "title": "Containers partly unsecured before 16 lost at sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "suburban-street-shooting-murder-probe",
+   "title": "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "california-floods",
+   "title": "El Nino storm turns deadly as driver is killed in car trapped in rising water after record-breaking rainfall drenches California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "spinning-ride-child-accident",
+   "title": "Boy, 7, accidentally hanged himself while jumping on mini trampoline, grieving mother's lawsuit says",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "antipolo-water-treatment-plant-inauguration",
+   "title": "Earthquake strikes Queensland coast as residents describe their homes shaking in frightening scenes: 'Scary'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jack-and-rose-titanic-sports",
+   "title": "Cayuga County residents on Titanic subject of new YouTube series",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-titan",
+   "title": "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "bayesian-superyacht",
+   "title": "Panama Canal sets 49-foot Neopanamax draft after driest November",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "singapore-strait-ship-hits-fishing-boat",
+   "title": "Keralam: Coastal Police Intensify Probe Into Hit-and-Run Collision By Unidentified Ship Off Fort Kochi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Over 100 dead in migrant boat capsize off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gnv-phoenix-fire-naples",
+   "title": "ABS: Fire safety deficiencies dominate PSC detentions in Q3 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "benetti-boat-builder-award-dagger",
+   "title": "US composite manufacturers build on America’s Cup expertise",
+   "us": true
   }
  ],
  "morning_sent": true,
