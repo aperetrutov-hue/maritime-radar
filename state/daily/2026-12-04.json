@@ -1,7 +1,18 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 75,
+   "reason": "Analysis on Russian energy transport and tanker fleets linked to ongoing sanctions and geopolitical conflict.",
+   "title": "Will the Power of Siberia 2 Gas Pipeline Impact LNG Tankering?"
+  },
+  {
+   "conf": 80,
+   "reason": "US military and Coast Guard involvement in interdicting drug boats and cartels treated as armed security operations.",
+   "title": "WATCH: Six Colombian nationals detained as Coast Guard intercepts drug boats and over 7 million lethal doses of cocaine"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -37,6 +48,55 @@
    "story": "ibiza-voyage-recorder-beacon",
    "title": "Voyage recorder beacon recovered off Ibiza",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tampa-st-petersburg-ferry-service",
+   "title": "SunShine Ferry Will Link Downtown Tampa and St. Petersburg Starting Jan. 20",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "philly-marathon-rhabdomyolysis",
+   "title": "Rhabdomyolysis survivor shares his story from Philadelphia Marathon collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ayk-energy-danish-ferry-battery",
+   "title": "AYK Energy Secures Record Marine Battery Order for Danish Electric Ferries",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "port-richey-murder-suicide",
+   "title": "Man, woman found dead in apparent murder-suicide at Port Richey home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia Firefighter Disappears Overboard From Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "ss-united-states-reef",
+   "title": "Ocean liner is put to new use under water",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "philly-pickpocket-ring",
+   "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more",
+   "us": true
   }
  ],
  "morning_sent": false,
