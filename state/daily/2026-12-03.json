@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 30,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1036,6 +1036,34 @@
    "score": 40,
    "story": "titanic-sailor-missed-ship-pub",
    "title": "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "port-of-cork-ringaskiddy-dredging",
+   "title": "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ferry-workers-infant-urgent-care",
+   "title": "Ferry workers step in to bring infant to urgent care",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "cork-restaurant-closure",
+   "title": "A Popular Cork Restaurant To Close After 15 Years In Business",
    "us": false
   }
  ],

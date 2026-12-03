@@ -1638,24 +1638,24 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T03:30:43+00:00",
+  "brk_at": "2026-12-03T09:39:45+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo ship runs aground off Istanbul coast amid severe storm",
    "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
    "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
    "39 ships await passage through Istanbul's Bosphorus amid severe weather",
    "Zim restarts Black Sea service suspended by the Contship Jet sinking",
-   "10 sailors rescued after a ship ran aground in Istanbul"
+   "10 sailors rescued after a ship ran aground in Istanbul",
+   "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T03:30:43+00:00",
+  "last_seen": "2026-12-03T09:39:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEQzZWtrZG1pVTM0VHMzbUFWbE16bkd3ZWU4M0t2Ym45dXd4VlN5SlY3aDkyaklNNHpFcGJXT1JTa1NMSnNSbUZhUk1GUHV1UzJDemM2YlJjVUJBdko5WXZ5ODVTRUFkSTFIcWFyb2lxM2ZObW13NWdmUHJtOGM3VjJYVGFTS3o0MVdMbVc2SkNqSXVMZ0l3b0NXWHZLQ1l5elJoS05SMmk?oc=5",
-   "published": "2026-12-03T02:22:07+00:00",
-   "title": "10 sailors rescued after a ship ran aground in Istanbul"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzMEhNRDhhY3cyRkN6Nzlfa0JhdG5rcmRYQi1wdE1sNTFUMDRIb29vT3JvRDZ3b01wdEJES0VRcUxEMGI1blVMNkNUWXZ0VjdJU01EcA?oc=5",
+   "published": "2026-12-03T09:34:14+00:00",
+   "title": "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
   "names": [],
@@ -1665,6 +1665,11 @@
     "published": "2026-12-03T02:22:07+00:00",
     "source": "Hispanatolia",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T09:34:14+00:00",
+    "source": "AzerNews",
+    "trade": false
    }
   ],
   "score": 65,
@@ -1673,7 +1678,8 @@
    "Baku.ws",
    "Turkish Minute",
    "TradeWinds News",
-   "Hispanatolia"
+   "Hispanatolia",
+   "AzerNews"
   ],
   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
   "topic": "Cargo ship aground off Istanbul",
@@ -1892,12 +1898,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 44,
+    "hours": 45,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 145298
+    "views": 145585
    }
   ]
  },
@@ -2531,6 +2537,39 @@
   ],
   "title": "Restaurant in historic Cork landmark to close after 15 years",
   "topic": "Cork landmark restaurant closure",
+  "us": false
+ },
+ "cork-restaurant-closure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T09:39:45+00:00",
+  "headlines": [
+   "A Popular Cork Restaurant To Close After 15 Years In Business"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T09:39:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUI3U01pWU4yV0x1ZUZCdWVIWmRYc3lXZXZiUmZjaHctWUhUM2s1ckxCeENRYkl4aWlyd1FRdzI4NjluRm52a3RCbkNaMV8zSnpSXzN3UEg2XzFOay1KcmFKWnByVEZGN05GYlh5Vko5OTl5a1ZjblRXZmRFWHkwbnJObjRWYXcyb0E?oc=5",
+   "published": "2026-12-03T09:20:47+00:00",
+   "title": "A Popular Cork Restaurant To Close After 15 Years In Business"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUI3U01pWU4yV0x1ZUZCdWVIWmRYc3lXZXZiUmZjaHctWUhUM2s1ckxCeENRYkl4aWlyd1FRdzI4NjluRm52a3RCbkNaMV8zSnpSXzN3UEg2XzFOay1KcmFKWnByVEZGN05GYlh5Vko5OTl5a1ZjblRXZmRFWHkwbnJObjRWYXcyb0E?oc=5",
+  "names": [],
+  "one_line": "A popular restaurant in Cork is closing its doors after 15 years in business.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:20:47+00:00",
+    "source": "Ireland's Classic Hits Radio",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Ireland's Classic Hits Radio"
+  ],
+  "title": "A Popular Cork Restaurant To Close After 15 Years In Business",
+  "topic": "Popular Cork restaurant closing",
   "us": false
  },
  "corvus-energy-texelstroom-battery": {
@@ -3838,6 +3877,39 @@
   "topic": "Ferry Assalama wreck off Morocco",
   "us": false
  },
+ "ferry-workers-infant-urgent-care": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T09:39:45+00:00",
+  "headlines": [
+   "Ferry workers step in to bring infant to urgent care"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T09:39:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlZxdXB4ZUVVLWlOOHo3dnR2VjdQTW5tdDRlOTNoN1diTXhpR3JBQnBrWUw2TThSWkFjc2Zla1M0Qk5mMDJzcExPUlVxZzVjWXpZUnhjUzQxNVJHRHE2VWFQZHVvdU1wNVBBZjdES3V5NERJakJuajA1RnE3bXdPMzRhRFg5bFBSLTVrOTlwWjJrQ2JKMkRvRVNESQ?oc=5",
+   "published": "2026-12-03T09:31:58+00:00",
+   "title": "Ferry workers step in to bring infant to urgent care"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlZxdXB4ZUVVLWlOOHo3dnR2VjdQTW5tdDRlOTNoN1diTXhpR3JBQnBrWUw2TThSWkFjc2Zla1M0Qk5mMDJzcExPUlVxZzVjWXpZUnhjUzQxNVJHRHE2VWFQZHVvdU1wNVBBZjdES3V5NERJakJuajA1RnE3bXdPMzRhRFg5bFBSLTVrOTlwWjJrQ2JKMkRvRVNESQ?oc=5",
+  "names": [],
+  "one_line": "Ferry workers stepped in to transport an infant to urgent medical care.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:31:58+00:00",
+    "source": "Islands' Sounder",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Islands' Sounder"
+  ],
+  "title": "Ferry workers step in to bring infant to urgent care",
+  "topic": "Ferry workers help infant",
+  "us": true
+ },
  "fiery-tanker-collision-driver": {
   "alerted": null,
   "big_sent": false,
@@ -4224,21 +4296,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 155,
+    "hours": 156,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 242791
+    "views": 243000
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 109,
+    "hours": 110,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 35.1,
+    "ratio": 35.3,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 115816
+    "views": 116312
    }
   ]
  },
@@ -5323,12 +5395,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 186,
+    "hours": 187,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 88548
+    "views": 88888
    }
   ]
  },
@@ -5470,12 +5542,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 90,
+    "hours": 91,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 11.1,
+    "ratio": 11.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 207178
+    "views": 219630
    }
   ]
  },
@@ -6988,12 +7060,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 177,
+    "hours": 178,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.3,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1362364
+    "views": 1365985
    }
   ]
  },
@@ -8590,6 +8662,39 @@
   "topic": "Ponant changes winter cruise itineraries",
   "us": false
  },
+ "port-of-cork-ringaskiddy-dredging": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T09:39:45+00:00",
+  "headlines": [
+   "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T09:39:45+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/marine-projects/dredging/cork-ringaskiddy-berth-dredging-consent",
+   "published": "2026-12-03T09:06:19+00:00",
+   "title": "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres"
+  },
+  "link": "https://www.bairdmaritime.com/marine-projects/dredging/cork-ringaskiddy-berth-dredging-consent",
+  "names": [],
+  "one_line": "The Port of Cork has secured partial maritime consent to deepen the Ringaskiddy berth to 13 metres.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:06:19+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres",
+  "topic": "Port of Cork berth deepening",
+  "us": false
+ },
  "port-quebec-shore-power": {
   "alerted": null,
   "big_sent": false,
@@ -9296,12 +9401,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 36,
+    "hours": 37,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 1.9,
+    "ratio": 2.0,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 95616
+    "views": 96639
    }
   ]
  },
@@ -9803,12 +9908,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 141,
+    "hours": 142,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 273423
+    "views": 273850
    }
   ]
  },
