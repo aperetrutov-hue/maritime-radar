@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -115,6 +115,16 @@
    "conf": 100,
    "reason": "Drone attack on a ship linked to hybrid warfare fears involving Russia.",
    "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia"
+  },
+  {
+   "conf": 90,
+   "reason": "Red Sea routing changes due to regional armed conflict and security threats.",
+   "title": "QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing"
+  },
+  {
+   "conf": 95,
+   "reason": "Ship acquisitions directly driven by the Iran conflict and regional maritime squeeze.",
+   "title": "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze"
   }
  ],
  "items": [
@@ -942,6 +952,55 @@
    "score": 15,
    "story": "bfs-lounge-ship-review",
    "title": "VESSEL REVIEW | BFS Lounge Ship – Charter boat for bay and canal cruising in Tokyo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "obituary-hal-nathan-brandon",
+   "title": "Hal Nathan Brandon Obituary (2026) - Salisbury, NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ozata-shipyard-torghatten-nord-ferry",
+   "title": "Özata Shipyard completes sea trials for second Torghatten Nord ferry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "missing-child-actor-found-new-orleans",
+   "title": "Missing Child Actor Found Alive in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "toddler-trampled-horse-inquest",
+   "title": "Girl, two, died after being trampled by her mother's horse during North Yorkshire hunt meeting, inquest hears",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "msc-poesia-belize-visit",
+   "title": "MSC Poesia Makes Inaugural Visit to Belize With Over 2,300 Passengers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "leviathan-live-action-film-trailer",
+   "title": "Live-Action Leviathan Film's Trailer Previews King Gnu Theme Song",
    "us": false
   }
  ],
