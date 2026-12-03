@@ -1,4 +1,39 @@
 {
+ "adrean-capers-coroner-ruling": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "Coroner: Adrean Capers, woman reported missing in 2020, died of gunshot"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXZWU0tOQ3hlX1NOc3ROWEdZV29oTjd0aHpuOGFvbU9VNGlFWVQ1aU5XMkpIQ2RpSFRkUHJwdjNyY0RvX25iZjVJRkhVZEc4M0poMUYxQVp1bnZGNWdFeThWNmhlS0lWbVlOWFdWVHZmU2dCbGRDRTAwbFhjVXFla01mOHdNcDdyTVNDM3dyVWRxN1NBS3ZSV3JOdmdBOGRmdFZTMjZ3LUVQZHRvdUFv?oc=5",
+   "published": "2026-12-03T20:43:43+00:00",
+   "title": "Coroner: Adrean Capers, woman reported missing in 2020, died of gunshot"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXZWU0tOQ3hlX1NOc3ROWEdZV29oTjd0aHpuOGFvbU9VNGlFWVQ1aU5XMkpIQ2RpSFRkUHJwdjNyY0RvX25iZjVJRkhVZEc4M0poMUYxQVp1bnZGNWdFeThWNmhlS0lWbVlOWFdWVHZmU2dCbGRDRTAwbFhjVXFla01mOHdNcDdyTVNDM3dyVWRxN1NBS3ZSV3JOdmdBOGRmdFZTMjZ3LUVQZHRvdUFv?oc=5",
+  "names": [
+   "Adrean Capers"
+  ],
+  "one_line": "A coroner rules that a woman reported missing in 2020 died of a gunshot wound.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:43:43+00:00",
+    "source": "WCIV",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "WCIV"
+  ],
+  "title": "Coroner: Adrean Capers, woman reported missing in 2020, died of gunshot",
+  "topic": "Missing person coroner ruling",
+  "us": true
+ },
  "adrirep-adriatic-sea-reporting": {
   "alerted": null,
   "big_sent": false,
@@ -1589,6 +1624,33 @@
   "topic": "Bodrum cruise port traffic",
   "us": false
  },
+ "bonners-ferry-hometown-holidays": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "Hometown Holidays set for Dec. 4"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0tCc1RaQ01jS1JwNVBmZjJybnlHT2RWQjA3NW1TdzNRVzFFaGs0MGpEdmwyZVM0UlhTU2x5cE1aSHFzVG82QlZFM3hibDFQaWhhU0k3UVFDOFBWcmQza09QVF84eERzYzFqNUZWeUFESmVTRHFodHRIWTQ0SVBmLWZkaGZmc1U?oc=5",
+   "published": "2026-12-03T09:03:10+00:00",
+   "title": "Hometown Holidays set for Dec. 4"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0tCc1RaQ01jS1JwNVBmZjJybnlHT2RWQjA3NW1TdzNRVzFFaGs0MGpEdmwyZVM0UlhTU2x5cE1aSHFzVG82QlZFM3hibDFQaWhhU0k3UVFDOFBWcmQza09QVF84eERzYzFqNUZWeUFESmVTRHFodHRIWTQ0SVBmLWZkaGZmc1U?oc=5",
+  "names": [],
+  "one_line": "Hometown Holidays event is scheduled for December 4 in Bonners Ferry.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Bonners Ferry Herald"
+  ],
+  "title": "Hometown Holidays set for Dec. 4",
+  "topic": "Hometown Holidays event",
+  "us": true
+ },
  "braintree-care-home-titanic-model": {
   "alerted": null,
   "big_sent": false,
@@ -2817,12 +2879,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 56,
+    "hours": 57,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 147597
+    "views": 147791
    }
   ]
  },
@@ -4109,14 +4171,16 @@
   "headlines": [
    "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
    "Arup-SIBT Joint Venture Designs Key Bridge Rebuild",
-   "Arup-SYSTRA JV Tapped to Design New Key Bridge"
+   "Arup-SYSTRA JV Tapped to Design New Key Bridge",
+   "Arup-SIBT JV to lead cable-stayed design for new Key Bridge",
+   "Arup-SYSTRA Wins $95M Design Contract for Baltimore’s Francis Scott Key Bridge Rebuild"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-03T20:11:58+00:00",
+  "last_seen": "2026-12-03T21:19:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanV0RzRSSmIwQmlYVkgwVWwybmJDb3lLSTB5Q05lNzIwSi1GREFCSVBNSzI1R0VwR1RiMXc3YXlSbl95WWwyVjNTVHN0enJnVG5EUmhkTllubTJJaTRVWmF6R0FJMmFqM1VDLS05SGVLS0RJMUozU1gzcW5QOXpyYjJMY21ZVXFQ?oc=5",
-   "published": "2026-12-03T19:40:19+00:00",
-   "title": "Arup-SYSTRA JV Tapped to Design New Key Bridge"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkc2Y3NIbVprandGUnF5QlQ3RDRIRDBWQnVTQ01HZEhTZklNNmMxNE9oSXhHajFLSUJ4Y1k4UnVOclI1b2U4N0w3QlllRUVBSkhVUmh6ajhhWm5yamtSYy14UDFyTnRaTjJKblF5VVNqSHpiYkQ2cW5tbGluLV9OVFl6TmdtcHpqbkRrRk1HU3BDci0yLWpvTlJSb3lsRkR0cFY3NFRTUHFlYmhqTmg0X2dCWWpRQ1cxN0VIV0xlcw?oc=5",
+   "published": "2026-12-03T21:04:10+00:00",
+   "title": "Arup-SYSTRA Wins $95M Design Contract for Baltimore’s Francis Scott Key Bridge Rebuild"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
   "names": [
@@ -4133,13 +4197,25 @@
     "published": "2026-12-03T19:40:19+00:00",
     "source": "Engineering News-Record",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:12:55+00:00",
+    "source": "Arup",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T21:04:10+00:00",
+    "source": "Construction Review",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "WBFF",
    "Wisevoter",
-   "Engineering News-Record"
+   "Engineering News-Record",
+   "Arup",
+   "Construction Review"
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
@@ -4759,6 +4835,39 @@
   "title": "Driver assaulted by trio after crash",
   "topic": "Driver assaulted after crash",
   "us": false
+ },
+ "driver-escapes-burning-car-dobbs-ferry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "Driver Escapes Burning Car In Dobbs Ferry"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTV2h0V3JvRk1jTHJEOW9oQkYzZUFLa2lKTGgyX3M5cEhIQWhrczNic0h0djdvdU4xbXliaUVMbzBVZzVPRkVfR01fb0RYaTY0akVqenBJMy1aUWRxekVWLXh4MDBYeUZ3SDh4ZXVQeHVzY1oyNnRYZndNTV9QQQ?oc=5",
+   "published": "2026-12-03T20:50:00+00:00",
+   "title": "Driver Escapes Burning Car In Dobbs Ferry"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTV2h0V3JvRk1jTHJEOW9oQkYzZUFLa2lKTGgyX3M5cEhIQWhrczNic0h0djdvdU4xbXliaUVMbzBVZzVPRkVfR01fb0RYaTY0akVqenBJMy1aUWRxekVWLXh4MDBYeUZ3SDh4ZXVQeHVzY1oyNnRYZndNTV9QQQ?oc=5",
+  "names": [],
+  "one_line": "A driver successfully escaped a burning car in Dobbs Ferry.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:50:00+00:00",
+    "source": "DailyVoice.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "DailyVoice.com"
+  ],
+  "title": "Driver Escapes Burning Car In Dobbs Ferry",
+  "topic": "Car fire in Dobbs Ferry",
+  "us": true
  },
  "drone-rescue-technology": {
   "alerted": null,
@@ -5931,21 +6040,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 167,
+    "hours": 168,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 245536
+    "views": 245996
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 120,
+    "hours": 121,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 37.3,
+    "ratio": 37.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 122785
+    "views": 123536
    }
   ]
  },
@@ -7388,12 +7497,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 198,
+    "hours": 199,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
-    "ratio": 4.9,
+    "ratio": 5.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 92030
+    "views": 92318
    }
   ]
  },
@@ -7535,12 +7644,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 102,
+    "hours": 103,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 12.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 237312
+    "views": 237751
    }
   ]
  },
@@ -9741,12 +9850,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 188,
+    "hours": 189,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
-    "ratio": 3.4,
+    "ratio": 3.5,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1405834
+    "views": 1410714
    }
   ]
  },
@@ -13023,14 +13132,15 @@
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
    "Royal Caribbean passenger went overboard. Now his wife is fighting to see the footage",
-   "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony"
+   "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
+   "Royal Caribbean Refuses to Show Wife Footage of Husband Going Overboard"
   ],
   "hot": "royal-caribbean-passenger-overboard-footage",
-  "last_seen": "2026-12-03T17:54:58+00:00",
+  "last_seen": "2026-12-03T21:19:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXlNR1AzcEQtX1NLcG5SdW1kbFBJSDVsZVdWUkItdGFhVkQ3RVJxcVhfbW9kY1JIVFB3SXBUbVhKY2VPUVNaNEdGSlRUbFAtdWRfVGk4V1dKSFdtMG5ocTJtX0U2a2Flbk5ZX0pCNkNqS2s5Z2I4RERtRENlRThuMDAwajVnNkpYckJNM0ktX0dESFJLTk5rMFZLZkFyVDhSYnE1bXJ1YTg4T1ZRdlF3a0FLVzBaTVZiQWpzaTNB?oc=5",
-   "published": "2026-12-03T15:47:56+00:00",
-   "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVG9aMWFNeDFqcE8xQVFlZ2NkbE44SW1vQ3dtVXJ6S0ZzOHZ4eDgxdmJNUDFVcFEydTN1RVpNTERVZ0w0ZmNNbzBISmNCcHJ4WmI4Q0Njamp5cWp1UW9CS3lmd0p2X1NFQ21UNUxVWmMycnctR1FQWDBWSFkyZFF4Yk95UjBUSHk1YS1oa1pHX2NVVlh5VHBSbnVqYTJjbW9kd3dncWdKR1J1dzhweGROZC1RLWVjR01fZnFUazU5eFdNQ19GeENv?oc=5",
+   "published": "2026-12-03T21:08:18+00:00",
+   "title": "Royal Caribbean Refuses to Show Wife Footage of Husband Going Overboard"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXlNR1AzcEQtX1NLcG5SdW1kbFBJSDVsZVdWUkItdGFhVkQ3RVJxcVhfbW9kY1JIVFB3SXBUbVhKY2VPUVNaNEdGSlRUbFAtdWRfVGk4V1dKSFdtMG5ocTJtX0U2a2Flbk5ZX0pCNkNqS2s5Z2I4RERtRENlRThuMDAwajVnNkpYckJNM0ktX0dESFJLTk5rMFZLZkFyVDhSYnE1bXJ1YTg4T1ZRdlF3a0FLVzBaTVZiQWpzaTNB?oc=5",
   "names": [],
@@ -13045,12 +13155,18 @@
     "published": "2026-12-03T15:47:56+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T21:08:18+00:00",
+    "source": "Cruise Law News",
+    "trade": false
    }
   ],
   "score": 90,
   "sources": [
    "Royal Caribbean Blog",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Cruise Law News"
   ],
   "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
   "topic": "Cruise passenger overboard footage",
@@ -13115,12 +13231,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 48,
+    "hours": 49,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.1,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 102141
+    "views": 102903
    }
   ]
  },
@@ -13237,6 +13353,39 @@
   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
   "topic": "Sagamore Bridge tanker collision",
   "us": true
+ },
+ "saint-john-border-services-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "New Canada Border Services boat at work in Saint John Harbour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZHlFTV8weDB3MmRkNkZMVFA1dE5tSl9WNWJ5TnR0Ul9rdWRQT3BWYng3bThwc0pYUWRQeWI5ekFVdUZmbHF1SkFxMHFxa2wyczJrUlFGRHdKWGM3MjF3S3l2cEVjM3dTSGYxRXJfQkU0VWt0dDJneDU2ekU3T00?oc=5",
+   "published": "2026-12-03T20:35:00+00:00",
+   "title": "New Canada Border Services boat at work in Saint John Harbour"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZHlFTV8weDB3MmRkNkZMVFA1dE5tSl9WNWJ5TnR0Ul9rdWRQT3BWYng3bThwc0pYUWRQeWI5ekFVdUZmbHF1SkFxMHFxa2wyczJrUlFGRHdKWGM3MjF3S3l2cEVjM3dTSGYxRXJfQkU0VWt0dDJneDU2ekU3T00?oc=5",
+  "names": [],
+  "one_line": "A new Canada Border Services boat begins operations in Saint John Harbour.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:35:00+00:00",
+    "source": "Yahoo News Canada",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Yahoo News Canada"
+  ],
+  "title": "New Canada Border Services boat at work in Saint John Harbour",
+  "topic": "New Canada Border Services boat",
+  "us": false
  },
  "saipem-subsea7-deal": {
   "alerted": null,
@@ -13745,6 +13894,39 @@
   "topic": "Shakti Pumps product launch",
   "us": false
  },
+ "sheriffs-office-two-children-drowned": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXZDA0VGdsLVlxSEg4YmtPTGJlRHVxSWhOQS1hUFRnWEVnOVcxTHEyRVlDeUlLZVJ3aFJIM0dJeWh1WHBGYU5SMzFKbF9Na1c2MzVvb3dyeWgxQUpjNlV2NXJ0LUtaTXlxYU9xZHFsRmJmNXpBdGNvRnpiOHFzTWx6VmZFVGg5S1Z3UlpEVjRXQVdJOTJxaXdjNVgwVkt0cUluLUdNV0VfNTBkLWRNTldyS0dwYWtCQWViTXR5RjBiZ3hFRndfYndEMG5SVi1KTkRKdlZYUFBoM0Iy?oc=5",
+   "published": "2026-12-03T14:24:05+00:00",
+   "title": "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXZDA0VGdsLVlxSEg4YmtPTGJlRHVxSWhOQS1hUFRnWEVnOVcxTHEyRVlDeUlLZVJ3aFJIM0dJeWh1WHBGYU5SMzFKbF9Na1c2MzVvb3dyeWgxQUpjNlV2NXJ0LUtaTXlxYU9xZHFsRmJmNXpBdGNvRnpiOHFzTWx6VmZFVGg5S1Z3UlpEVjRXQVdJOTJxaXdjNVgwVkt0cUluLUdNV0VfNTBkLWRNTldyS0dwYWtCQWViTXR5RjBiZ3hFRndfYndEMG5SVi1KTkRKdlZYUFBoM0Iy?oc=5",
+  "names": [],
+  "one_line": "Two children died of drowning with no suspicious activity found by the sheriff's office.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:24:05+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths",
+  "topic": "Children drowning investigation",
+  "us": true
+ },
  "ship-collisions-rocks-compilation": {
   "alerted": null,
   "big_sent": false,
@@ -13767,12 +13949,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 152,
+    "hours": 153,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 279071
+    "views": 279576
    }
   ]
  },
@@ -14716,6 +14898,39 @@
   "title": "Storm Argos disrupts Aegean ferry services in Greece and Cyprus as winds reach 120 km/h",
   "topic": "Storm Argos disrupts Aegean ferries",
   "us": false
+ },
+ "storms-wreck-phoenix-christmas-lights": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:19:43+00:00",
+  "headlines": [
+   "Storms wreck popular Phoenix Christmas light displays"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:19:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkJpRERlZm53WFdxQmJGbndjM1M5N0Y4WHF0QnFGQm9STnp1Qk9GMzdtakJ1a2RUWmg3b1dCaVhaT3VFR3pUbk5nUGZibjBFRU1UM3F5RDBxVGd0eHdfWnlJRE1HdUo4dHZISk5pS3MwT25BWlBXanBUNnVFVWV1eGY2aDlfbTNMY2lGLWJrRkZBYXloUnRV?oc=5",
+   "published": "2026-12-03T19:18:14+00:00",
+   "title": "Storms wreck popular Phoenix Christmas light displays"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkJpRERlZm53WFdxQmJGbndjM1M5N0Y4WHF0QnFGQm9STnp1Qk9GMzdtakJ1a2RUWmg3b1dCaVhaT3VFR3pUbk5nUGZibjBFRU1UM3F5RDBxVGd0eHdfWnlJRE1HdUo4dHZISk5pS3MwT25BWlBXanBUNnVFVWV1eGY2aDlfbTNMY2lGLWJrRkZBYXloUnRV?oc=5",
+  "names": [],
+  "one_line": "Severe storms wrecked popular Christmas light displays in Phoenix.",
+  "recent": [
+   {
+    "published": "2026-12-03T19:18:14+00:00",
+    "source": "Phoenix New Times",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Phoenix New Times"
+  ],
+  "title": "Storms wreck popular Phoenix Christmas light displays",
+  "topic": "Storms wreck Christmas displays",
+  "us": true
  },
  "storonsky-nixie-broker-lawsuit": {
   "alerted": null,
