@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 46,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1646,6 +1646,69 @@
    "score": 50,
    "story": "quang-tri-fishermen-boat-rescue",
    "title": "Rescue of fishermen's boat sinking at night in Quang Tri",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "baltic-klipper-container-loss",
+   "title": "Containers lost after crew loosened lashings at sea to save time",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "ss-united-states-reef",
+   "title": "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Sailor thought to have died on Titanic missed ship while drinking in pub",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "kyrenia-ferry-bodies-mix-up",
+   "title": "Officials, families at odds over ‘mix-up’ of bodies of Kyrenia ferry dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "nc-deq-emergency-shoreline-permits",
+   "title": "NC DEQ issues emergency permits for battered shoreline",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "hollywood-house-fire-fatality",
+   "title": "1 killed in Hollywood house fire, firefighters remain on scene",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "anzali-port-ship-sinks",
+   "title": "Russian corn vessel sinks at Iran's Anzali port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "teen-bike-explosion-crash",
+   "title": "Teenager’s bike explodes after jumping red and crashing into car",
    "us": false
   }
  ],

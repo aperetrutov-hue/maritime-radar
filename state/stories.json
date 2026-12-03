@@ -651,15 +651,15 @@
   "eff": 68,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo Ship Carrying Russian Corn Sinks Off Iran",
    "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing",
    "Ship With Russian Corn Sinks Near Iran Port",
    "Iran cargo ship carrying 2,800 tonnes of Russian corn sinks at Anzali port",
    "Two dead after cargo ship sinks off Iran, search for missing continues",
-   "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed"
+   "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
+   "Russian corn vessel sinks at Iran's Anzali port"
   ],
-  "hot": null,
-  "last_seen": "2026-12-03T12:35:20+00:00",
+  "hot": "anzali-port-ship-sinks",
+  "last_seen": "2026-12-03T13:33:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
    "published": "2026-12-03T11:29:01+00:00",
@@ -721,7 +721,8 @@
    "SuaraGarut.ID",
    "Data Portuaria",
    "Mid-Day",
-   "NewsCord"
+   "NewsCord",
+   "Bol News"
   ],
   "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
   "topic": "Corn ship sinks at Iranian port",
@@ -1041,23 +1042,25 @@
  "baltic-klipper-container-loss": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T13:33:18+00:00",
+  "brk_score": 45,
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
    "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight",
    "MAIB links Solent container loss to pre-arrival unlashing",
    "Containers partly unsecured before 16 lost at sea",
    "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
-   "Baltic Klipper Loses 16 Containers After Cargo Securing Failure"
+   "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
+   "Containers lost after crew loosened lashings at sea to save time"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
+  "last_seen": "2026-12-03T13:33:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pcWdldW5IOGh6bHJ3SzNWNHNDMElNbFdzRXR6TFJ5MElhb1ZDUVEwSkh4b2ZfY3Y4MUhYOVM3b3loeTFpZDZ0bU1hYlNseTNWYngtcEw0Zjl0eTFnWHcyRVRGQlE?oc=5",
-   "published": "2026-12-03T12:31:15+00:00",
-   "title": "Baltic Klipper Loses 16 Containers After Cargo Securing Failure"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVng5azJLMjZTdlZDc3duSTRXYUE4aE1UcC1NS1ZacnFtRExtcHNYczhobndUSVVLZjVGTW1xNVQ0QUVJb3dETnZ3VDJOREgxMFRPS0RUYkp4WVpibkczN1FYLWphN3o3VFh2SG5ZYmZoYWk4dGNZUjg0T2NySGVnT0RqSW15S3E1MlY1R3lyN3lzckJUbElIUFVQX3hlX1BVSi1vRkJTQUhkUjVHemZTb0t5bFBqSV8xSEE?oc=5",
+   "published": "2026-12-03T13:11:07+00:00",
+   "title": "Containers lost after crew loosened lashings at sea to save time"
   },
   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
   "names": [
@@ -1084,6 +1087,11 @@
     "published": "2026-12-03T12:31:15+00:00",
     "source": "SuaraGarut.ID",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:11:07+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1093,7 +1101,8 @@
    "Marine Industry News",
    "Yahoo News New Zealand",
    "cwibc.co.id",
-   "SuaraGarut.ID"
+   "SuaraGarut.ID",
+   "TradeWinds News"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -2252,12 +2261,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 48,
+    "hours": 49,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 146087
+    "views": 146194
    }
   ]
  },
@@ -4884,21 +4893,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 159,
+    "hours": 160,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 243658
+    "views": 243843
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 113,
+    "hours": 114,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 35.9,
+    "ratio": 36.1,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 118473
+    "views": 119148
    }
   ]
  },
@@ -5906,6 +5915,41 @@
   "topic": "Holland America land excursions",
   "us": false
  },
+ "hollywood-house-fire-fatality": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T13:33:18+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T13:33:18+00:00",
+  "headlines": [
+   "1 killed in Hollywood house fire, firefighters remain on scene"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:33:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNldwY1IxYW0ta3h3a3ZOeDdzdmd1ZE1SY08yRzZvaDB1QjBIYlhyLUR4a0RrUDZoZGJDOTZ0eXphdldDbUFydlRRUldEVERvTnk1ak9VUUlULTBna2xQZnh5N3dtenlBNWNXT3Nick5tVmRjOFZxQUVidkJYQ0VGZnBRMUlLNlVBR2J3WGN6MmtPaTFKSTNEVlg2V1V2aWs?oc=5",
+   "published": "2026-12-03T13:21:00+00:00",
+   "title": "1 killed in Hollywood house fire, firefighters remain on scene"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNldwY1IxYW0ta3h3a3ZOeDdzdmd1ZE1SY08yRzZvaDB1QjBIYlhyLUR4a0RrUDZoZGJDOTZ0eXphdldDbUFydlRRUldEVERvTnk1ak9VUUlULTBna2xQZnh5N3dtenlBNWNXT3Nick5tVmRjOFZxQUVidkJYQ0VGZnBRMUlLNlVBR2J3WGN6MmtPaTFKSTNEVlg2V1V2aWs?oc=5",
+  "names": [],
+  "one_line": "One person is killed in a Hollywood house fire as firefighters remain on the scene.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:21:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "1 killed in Hollywood house fire, firefighters remain on scene",
+  "topic": "Hollywood house fire",
+  "us": true
+ },
  "hong-kong-ferry-drydock-collision": {
   "alerted": "2026-12-02T13:45:16+00:00",
   "big_sent": false,
@@ -6024,12 +6068,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 190,
+    "hours": 191,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 89917
+    "views": 90165
    }
   ]
  },
@@ -6171,12 +6215,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 94,
+    "hours": 95,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 12.6,
+    "ratio": 12.7,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 235348
+    "views": 235960
    }
   ]
  },
@@ -6801,6 +6845,39 @@
   ],
   "title": "KR Unveils New AI-Powered Search Engine for Class Rules",
   "topic": "KR AI-powered search engine",
+  "us": false
+ },
+ "kyrenia-ferry-bodies-mix-up": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T13:33:18+00:00",
+  "headlines": [
+   "Officials, families at odds over ‘mix-up’ of bodies of Kyrenia ferry dead"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:33:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0NTMUY5UXVTMG9aQ2Q3NXVlcmFiRm5XT0R3dXo1MWdBRGtBV2w4V29JQzI0SGpheEh0ZGszWGdzRzNCNXR4cHRxTHpaTHpWMnAzN3VMSXVET3dKR1ROcm5jVDNfTEFadTFUWE1uYV9zS3VLTV8xSllvTlVSWm9kcVFLN1Q0eFpJa0Q5UHdvLWpQV2hwaF8tODVzZXpaQ2ZDcVFuYi1NOU4?oc=5",
+   "published": "2026-12-03T13:17:58+00:00",
+   "title": "Officials, families at odds over ‘mix-up’ of bodies of Kyrenia ferry dead"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0NTMUY5UXVTMG9aQ2Q3NXVlcmFiRm5XT0R3dXo1MWdBRGtBV2w4V29JQzI0SGpheEh0ZGszWGdzRzNCNXR4cHRxTHpaTHpWMnAzN3VMSXVET3dKR1ROcm5jVDNfTEFadTFUWE1uYV9zS3VLTV8xSllvTlVSWm9kcVFLN1Q0eFpJa0Q5UHdvLWpQV2hwaF8tODVzZXpaQ2ZDcVFuYi1NOU4?oc=5",
+  "names": [],
+  "one_line": "Officials and families are at odds over a mix-up regarding the bodies of Kyrenia ferry victims.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:17:58+00:00",
+    "source": "Cyprus Mail",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cyprus Mail"
+  ],
+  "title": "Officials, families at odds over ‘mix-up’ of bodies of Kyrenia ferry dead",
+  "topic": "Kyrenia ferry bodies mix-up",
   "us": false
  },
  "kyrenia-ferry-victims-exhumation": {
@@ -7909,12 +7986,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 181,
+    "hours": 182,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.4,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1378526
+    "views": 1382878
    }
   ]
  },
@@ -8429,6 +8506,39 @@
   ],
   "title": "How to watch Grizzlies vs 76ers: Live stream NBA, TV channel",
   "topic": "Grizzlies vs 76ers live stream",
+  "us": true
+ },
+ "nc-deq-emergency-shoreline-permits": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T13:33:18+00:00",
+  "headlines": [
+   "NC DEQ issues emergency permits for battered shoreline"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:33:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXlEZXNHeGxsS0cwYW5OSFgtM2ptT09nMm5raktuTElXUnFfMTN6ZVlLZHlXZUVkVGs1SW5RbzZrclpuYjY2Rzh1cG1nQnFDcXVGSndlQ0hIT3NSYVVDVDNtSE1GNjhXeDNWQ2VDMDZnbHVQTXNzRWcyeTQ5Qk9WY1JHMGV5UXRxaHJhajc2NTc1UzNlYU5FYlM1NzZPekM5dFlKOEhvdHhpbmZTTHNR0gGvAUFVX3lxTFBleURlc0d4bGxLRzBhbk5IWC0zam1PT2cybmtqS25MSVdScV8xM3plWUtkeVdlRWRUazVJblFvNmtyWm5iNjZHOHVwbWdCcUNxdUZKd2VDSEhPc1JhVUNUM21ITUY2OFd4M1ZDZUMwNmdsdVBNc3NFZzJ5NDlCT1ZjUkcwZXlRdHFocmFqNzY1NzVTM2VhTkViUzU3Nk96Qzl0WUo4SG90eGluZlNMc1E?oc=5",
+   "published": "2026-12-03T07:26:47+00:00",
+   "title": "NC DEQ issues emergency permits for battered shoreline"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXlEZXNHeGxsS0cwYW5OSFgtM2ptT09nMm5raktuTElXUnFfMTN6ZVlLZHlXZUVkVGs1SW5RbzZrclpuYjY2Rzh1cG1nQnFDcXVGSndlQ0hIT3NSYVVDVDNtSE1GNjhXeDNWQ2VDMDZnbHVQTXNzRWcyeTQ5Qk9WY1JHMGV5UXRxaHJhajc2NTc1UzNlYU5FYlM1NzZPekM5dFlKOEhvdHhpbmZTTHNR0gGvAUFVX3lxTFBleURlc0d4bGxLRzBhbk5IWC0zam1PT2cybmtqS25MSVdScV8xM3plWUtkeVdlRWRUazVJblFvNmtyWm5iNjZHOHVwbWdCcUNxdUZKd2VDSEhPc1JhVUNUM21ITUY2OFd4M1ZDZUMwNmdsdVBNc3NFZzJ5NDlCT1ZjUkcwZXlRdHFocmFqNzY1NzVTM2VhTkViUzU3Nk96Qzl0WUo4SG90eGluZlNMc1E?oc=5",
+  "names": [],
+  "one_line": "North Carolina DEQ issues emergency permits for a battered shoreline.",
+  "recent": [
+   {
+    "published": "2026-12-03T07:26:47+00:00",
+    "source": "FOX8 WGHP",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "FOX8 WGHP"
+  ],
+  "title": "NC DEQ issues emergency permits for battered shoreline",
+  "topic": "Emergency shoreline permits",
   "us": true
  },
  "netherlands-us-caribbean-counterdrug-agreement": {
@@ -10415,12 +10525,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 40,
+    "hours": 41,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.0,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 98564
+    "views": 98889
    }
   ]
  },
@@ -10495,14 +10605,15 @@
   "headlines": [
    "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
    "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
-   "Fuel tanker, car collide head-on on Sagamore Bridge"
+   "Fuel tanker, car collide head-on on Sagamore Bridge",
+   "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker"
   ],
   "hot": "sagamore-bridge-tanker-crash",
-  "last_seen": "2026-12-03T12:35:20+00:00",
+  "last_seen": "2026-12-03T13:33:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
-   "published": "2026-12-03T10:25:00+00:00",
-   "title": "Fuel tanker, car collide head-on on Sagamore Bridge"
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDYzVmpXaG8tWXNiWXdFaEh5MkFNc0ZsWE5tVUNPankyS2JCWlRwMDFwNjBLc0VuS21aZUlxUHFIeklHVzZxZG9RazJUb0hSaTdfbURDam8wM1ZoMWlVZmhHSmtmSjlEMkV1VE52ZlNEc0tvM3c2ZUU4Sm8yYzZWck5GdkdkMnA1VFNqVGVOakxGWUd3SjJUNDZicWVscl9FemtncVQ5dTJQSDdLcHRqeW9hTEZ4UEZtU1MxR2hYR2U4a0tNYVp2bW5YMUoxRm14WWNNeUFZczdTclRxVm5FdlhKb9IB9wFBVV95cUxOWHVWY3ZjNFIwS3VvM0xVQURJTy1fcU05SERCS0dZY2pncTVNUVVqWklzbUdta2syZVo2WHR6VDdJcV9HWm9ObVdtVmJVZ3o3bGhvQnNGdjdpbHptejlEaE5fX2ZQakdRQ1JBa0ZzSW84VWlwLW5Cd2NTMFZydnRXVkJ2ZkxPQlZPbkM0cFNKZ2xzd0tSZk1UQlBEd05oZ1l1M0ZxOGZIRlRNOW1ZNWs1ckJzTy1ZTVlfTGhXeUxBMS1nclVVdDdnZHYtS0lMb25la0NaTUk4UEt6SXdiNDFNZnFVb2ZvckF6SHE5Wlp1YWZ4eWR0elhr?oc=5",
+   "published": "2026-12-03T13:00:36+00:00",
+   "title": "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
   "names": [],
@@ -10522,12 +10633,18 @@
     "published": "2026-12-03T10:25:00+00:00",
     "source": "WCVB",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:00:36+00:00",
+    "source": "Boston 25 News",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "WCVB",
-   "NBC Boston"
+   "NBC Boston",
+   "Boston 25 News"
   ],
   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
   "topic": "Sagamore Bridge tanker collision",
@@ -10961,12 +11078,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 145,
+    "hours": 146,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 275426
+    "views": 275926
    }
   ]
  },
@@ -11535,10 +11652,11 @@
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
    "Record-holder SS United States goes underwater on Florida's Gulf Coast",
-   "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef"
+   "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef",
+   "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-03T07:43:01+00:00",
+  "last_seen": "2026-12-03T13:33:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZ9IByAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZw?oc=5",
    "published": "2026-12-03T04:42:05+00:00",
@@ -11550,11 +11668,6 @@
   ],
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
-   {
-    "published": "2026-12-02T23:57:51+00:00",
-    "source": "KEYE",
-    "trade": false
-   },
    {
     "published": "2026-12-03T04:42:05+00:00",
     "source": "uPolitics",
@@ -12003,6 +12116,41 @@
   "topic": "Tanker overturns on autorickshaw",
   "us": false
  },
+ "teen-bike-explosion-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T13:33:18+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-03T13:33:18+00:00",
+  "headlines": [
+   "Teenager’s bike explodes after jumping red and crashing into car"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:33:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGZCLWNfaE5CVl9LcHlsS2xyd25yWjNrc2NER3NRNFZhT3AzWVFBbF91ZTRvaWlQU0RCU0hONWZuak9hYm1WM2hrNHZUd1pmaW9HWWZtYVFUd3RCQmlOcjVlRWJNTF9xNVpRY0szZGw1azJ3U1U4ZFpQemVHbVExeFdEaFhMa2pGalVQaFItZThtOFVzMk5qNDhLUVVzcnJl?oc=5",
+   "published": "2026-12-03T13:16:00+00:00",
+   "title": "Teenager’s bike explodes after jumping red and crashing into car"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGZCLWNfaE5CVl9LcHlsS2xyd25yWjNrc2NER3NRNFZhT3AzWVFBbF91ZTRvaWlQU0RCU0hONWZuak9hYm1WM2hrNHZUd1pmaW9HWWZtYVFUd3RCQmlOcjVlRWJNTF9xNVpRY0szZGw1azJ3U1U4ZFpQemVHbVExeFdEaFhMa2pGalVQaFItZThtOFVzMk5qNDhLUVVzcnJl?oc=5",
+  "names": [],
+  "one_line": "A teenager's bike explodes after running a red light and crashing into a car.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:16:00+00:00",
+    "source": "The Telegraph",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "The Telegraph"
+  ],
+  "title": "Teenager’s bike explodes after jumping red and crashing into car",
+  "topic": "Bike explosion traffic collision",
+  "us": false
+ },
  "tennessee-jail-kitchen-explosion": {
   "alerted": null,
   "big_sent": false,
@@ -12270,14 +12418,15 @@
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
    "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
-   "Sailor thought to have died on Titanic is discovered to have survived"
+   "Sailor thought to have died on Titanic is discovered to have survived",
+   "Sailor thought to have died on Titanic missed ship while drinking in pub"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
+  "last_seen": "2026-12-03T13:33:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
-   "published": "2026-12-03T09:14:28+00:00",
-   "title": "Sailor thought to have died on Titanic is discovered to have survived"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUoxc0F1ODNDRFBTdE1fdFcxZmtYdGtLQjMtRXRVTV80eFhDWWhreEhCeUpNRnozN1pITDdFMko0YnZDaV9wd2V5dVByNGpCVGdDakVtUWsxY082NjJqMUJIZHE5Qi1WUVhDeUx4c2p3bkxfVXM3YmZpWmtHX3c5YlJabw?oc=5",
+   "published": "2026-12-03T13:09:00+00:00",
+   "title": "Sailor thought to have died on Titanic missed ship while drinking in pub"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
@@ -12292,11 +12441,17 @@
     "published": "2026-12-03T09:14:28+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:09:00+00:00",
+    "source": "The Telegraph",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Daily Mail"
+   "Daily Mail",
+   "The Telegraph"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
