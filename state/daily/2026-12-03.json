@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -130,6 +130,16 @@
    "conf": 90,
    "reason": "Geopolitical military collaboration on ICBM development",
    "title": "Russia is helping Iran build an ICBM that will put US and all of Europe within Tehran's range, Western spies reveal"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to Iran war impact on Middle East energy overseas push",
+   "title": "OPINION | Middle East energy giants accelerate overseas push as Iran war drags on"
+  },
+  {
+   "conf": 85,
+   "reason": "Landmark international defense and nuclear deterrence declaration",
+   "title": "Denmark and France to sign landmark declaration on nuclear deterrence"
   }
  ],
  "items": [
@@ -1286,6 +1296,125 @@
    "score": 65,
    "story": "cargo-ship-aground-istanbul",
    "title": "Cargo ship runs aground off Istanbul amid severe weather",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "calmac-new-ferry-delivery-scotland",
+   "title": "New CalMac ferry departs on delivery voyage to Scotland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ferretti-group-atelier-fronte-mare",
+   "title": "Ferretti Group opens private yacht club at Ancona yard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "‘Tragedy’: Firefighter falls from cruise ship on anniversary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "skiing-squirrel-photograph",
+   "title": "Is that... a skiing squirrel? Photographer snaps shot 'on a bluebird day'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "britain-torrential-floods-dec-2026",
+   "title": "Torrential downpours dump one foot of rain as flooding hits Britain with homes evacuated and trains axed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "jamestown-holiday-tree-arrival",
+   "title": "A TREE ARRIVES IN JAMESTOWN",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kisumu-built-ferry-lake-victoria",
+   "title": "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "trinidad-coasties-rock-climber-rescue",
+   "title": "Coasties rescue rock climbers in Trinidad",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ancient-shipwreck-turkey-coast",
+   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "west-africa-migrant-boat-sinkings-2026",
+   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "More than 200 feared dead as migrant boat from Senegal reaches Mauritania",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sea-lng-liquefied-biomethane-facts",
+   "title": "SEA-LNG debunks eight misconceptions about liquefied biomethane",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "k-line-lng-carriers-qatar-energy",
+   "title": "K Line joint venture names final two LNG carriers in 12-ship series for QatarEnergy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "frying-pan-guide-brian-mark-hansen",
+   "title": "What is a good frying pan? With Brian Mark Hansen and “Gastrotools”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "adrirep-adriatic-sea-reporting",
+   "title": "ADRIREP: Updated Adriatic Sea Reporting Requirements Effective 1 December 2026",
    "us": false
   }
  ],

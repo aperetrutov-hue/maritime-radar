@@ -1,4 +1,37 @@
 {
+ "adrirep-adriatic-sea-reporting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "ADRIREP: Updated Adriatic Sea Reporting Requirements Effective 1 December 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1RKX1dLVkNQd1Nlck1mZl83bFZORTg3bFBPbnBJY0tIUFhKQ0NrcHBOVTdiaThfcmQtM3I4eURKSVZLOVNwbHE5YlhjRzhad182SGdwU0dkVVpxQS1xVGE5YjdCZkdNSW9vWHlkaEg2RUcxWWxnZWI5LXlaZlhyZWlCaEgwUHhodS1oanBBSkNuNVJTMDBOdlRMNUZESTlhUUNMZms0eU9VN00?oc=5",
+   "published": "2026-12-03T09:40:01+00:00",
+   "title": "ADRIREP: Updated Adriatic Sea Reporting Requirements Effective 1 December 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1RKX1dLVkNQd1Nlck1mZl83bFZORTg3bFBPbnBJY0tIUFhKQ0NrcHBOVTdiaThfcmQtM3I4eURKSVZLOVNwbHE5YlhjRzhad182SGdwU0dkVVpxQS1xVGE5YjdCZkdNSW9vWHlkaEg2RUcxWWxnZWI5LXlaZlhyZWlCaEgwUHhodS1oanBBSkNuNVJTMDBOdlRMNUZESTlhUUNMZms0eU9VN00?oc=5",
+  "names": [],
+  "one_line": "Updated Adriatic Sea Reporting Requirements take effect under ADRIREP.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:40:01+00:00",
+    "source": "Inchcape Shipping Services",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Inchcape Shipping Services"
+  ],
+  "title": "ADRIREP: Updated Adriatic Sea Reporting Requirements Effective 1 December 2026",
+  "topic": "Adriatic Sea reporting requirements",
+  "us": false
+ },
  "aesen-hybrid-crew-boat": {
   "alerted": null,
   "big_sent": false,
@@ -494,6 +527,41 @@
   ],
   "title": "Two Ancient Egyptian Artefacts Recovered From the UK",
   "topic": "Ancient Egyptian artefacts recovered",
+  "us": false
+ },
+ "ancient-shipwreck-turkey-coast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T11:26:17+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Shipwreck believed to be the world's oldest discovered off the coast of Turkey"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
+   "published": "2026-12-03T09:25:59+00:00",
+   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
+  "names": [],
+  "one_line": "An ancient shipwreck believed to be the world's oldest is discovered off the coast of Turkey.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:25:59+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
+  "topic": "Oldest shipwreck discovered Turkey",
   "us": false
  },
  "animal-abuse-investigation": {
@@ -1343,6 +1411,41 @@
   "topic": "Brisbane commercial marina opens",
   "us": false
  },
+ "britain-torrential-floods-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T11:26:17+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Torrential downpours dump one foot of rain as flooding hits Britain with homes evacuated and trains axed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkk0Z19DZVZaUUwtMVlBVDVXWV9Ba1R1a1Rya29BbGo0X0xaN0RrU055ajdNRHd3VGl4cWQzQjJpNFk1TnZjOTZJcjBnSnpDOUVMc1gxaWpsUmJXcWdYR1pBbDVrLXVOUDBKeXBkZXpOcWJSdWJpVENST0E5UTh0NXVidFdEcS0tc3FqRDNXUmk4aE00My1aY1B2STVuRjJldzh1Uk9hRdIBrAFBVV95cUxPTmczRGtKUXR6ZnZNMFJjSlhjcGh6dmdnVkJ4QmhxdDR5WnJKcmpnN2kzY0VBcmlnQWxsSDUzRERPQjRzTXhrVlJpMTRtMDhBbWZNbkVQUWUyMGF6Vno5OHZpcHhDSVZaWDJkLU9NcXZuV1hELXk3ajVYa2dFV3hnT05RVjA3VHFCU2RSRm4wV3Atd2JxdE9RZDc4MHBUYzh6WHpaRjdFTXExNHFh?oc=5",
+   "published": "2026-12-03T10:54:21+00:00",
+   "title": "Torrential downpours dump one foot of rain as flooding hits Britain with homes evacuated and trains axed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkk0Z19DZVZaUUwtMVlBVDVXWV9Ba1R1a1Rya29BbGo0X0xaN0RrU055ajdNRHd3VGl4cWQzQjJpNFk1TnZjOTZJcjBnSnpDOUVMc1gxaWpsUmJXcWdYR1pBbDVrLXVOUDBKeXBkZXpOcWJSdWJpVENST0E5UTh0NXVidFdEcS0tc3FqRDNXUmk4aE00My1aY1B2STVuRjJldzh1Uk9hRdIBrAFBVV95cUxPTmczRGtKUXR6ZnZNMFJjSlhjcGh6dmdnVkJ4QmhxdDR5WnJKcmpnN2kzY0VBcmlnQWxsSDUzRERPQjRzTXhrVlJpMTRtMDhBbWZNbkVQUWUyMGF6Vno5OHZpcHhDSVZaWDJkLU9NcXZuV1hELXk3ajVYa2dFV3hnT05RVjA3VHFCU2RSRm4wV3Atd2JxdE9RZDc4MHBUYzh6WHpaRjdFTXExNHFh?oc=5",
+  "names": [],
+  "one_line": "Torrential downpours and flooding hit Britain, leading to evacuations and train cancellations.",
+  "recent": [
+   {
+    "published": "2026-12-03T10:54:21+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Torrential downpours dump one foot of rain as flooding hits Britain with homes evacuated and trains axed",
+  "topic": "Britain torrential floods",
+  "us": false
+ },
  "british-sub-tanker-collision-gibraltar": {
   "alerted": null,
   "big_sent": false,
@@ -1604,6 +1707,39 @@
   ],
   "title": "Heavily delayed CalMac ferry meets speed requirements in sea trials",
   "topic": "CalMac ferry meets speed requirements",
+  "us": false
+ },
+ "calmac-new-ferry-delivery-scotland": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "New CalMac ferry departs on delivery voyage to Scotland"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/ferry/loch-indaal-ferry-leaves-turkiye",
+   "published": "2026-12-03T10:35:06+00:00",
+   "title": "New CalMac ferry departs on delivery voyage to Scotland"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/ferry/loch-indaal-ferry-leaves-turkiye",
+  "names": [],
+  "one_line": "A new 450-passenger CalMac ferry departs on its delivery voyage to Scotland.",
+  "recent": [
+   {
+    "published": "2026-12-03T10:35:06+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "New CalMac ferry departs on delivery voyage to Scotland",
+  "topic": "CalMac new ferry delivery",
   "us": false
  },
  "canada-arctic-offshore-patrol-ship": {
@@ -4094,6 +4230,39 @@
   "topic": "Fatal tanker crash tribute",
   "us": false
  },
+ "ferretti-group-atelier-fronte-mare": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Ferretti Group opens private yacht club at Ancona yard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://marineindustrynews.co.uk/ferretti-group-opens-private-yacht-club-at-ancona-yard/",
+   "published": "2026-12-03T09:00:00+00:00",
+   "title": "Ferretti Group opens private yacht club at Ancona yard"
+  },
+  "link": "https://marineindustrynews.co.uk/ferretti-group-opens-private-yacht-club-at-ancona-yard/",
+  "names": [],
+  "one_line": "Ferretti Group opens a private yacht club at its Ancona superyacht yard.",
+  "recent": [
+   {
+    "published": "2026-12-03T09:00:00+00:00",
+    "source": "Marine Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Marine Industry News"
+  ],
+  "title": "Ferretti Group opens private yacht club at Ancona yard",
+  "topic": "Ferretti Group yacht club opening",
+  "us": false
+ },
  "ferry-assalama-morocco-aground": {
   "alerted": null,
   "big_sent": false,
@@ -4209,7 +4378,7 @@
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T07:43:01+00:00",
+  "brk_at": "2026-12-03T11:26:17+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
@@ -4217,14 +4386,15 @@
    "Final hours of firefighter dad who went overboard as wife begs to see footage",
    "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
    "Georgia firefighter Leo Conlon falls overboard from Royal Caribbean cruise ship balcony during family trip",
-   "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence"
+   "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence",
+   "‘Tragedy’: Firefighter falls from cruise ship on anniversary"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T07:43:01+00:00",
+  "last_seen": "2026-12-03T11:26:17+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/03/world-news/georgia-firefighter-leo-conlon-falls-overboard-from-royal-caribbean-cruise-ship-balcony-during-family-trip/",
-   "published": "2026-12-03T06:30:24+00:00",
-   "title": "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence"
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdFVKckFvSFl1NnBNakRWTC1mNWhXMVhqNnZpVnF5V1V5U1JLaUlFZ2JKUWFhZW5nSjZJUmJxS2JhbFl5cm41WWRPLVZiSkVzeHhOcFJSVUJ4OGJ2alNmdWdELXJldDdzZHRaZzFLdUlCS0Z2a2s3cWpBT3IxZmJKRm5Vd0UyeVFOY0lBd3FhOS1NM2JEalpkd1Vzc0haWWVtc2FaVXhOSkNnQ0JoZ1cyOTRBSjlSdXZLRXR5QXFveERrekxyV205NUVrWUVPMklVNzBZekdFTXNzVTdYVFRXVnFQakFqQQ?oc=5",
+   "published": "2026-12-03T10:39:29+00:00",
+   "title": "‘Tragedy’: Firefighter falls from cruise ship on anniversary"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9yZENBRlVSbVcxVVdFejJ3WUZFWGVTTUVQZ001TU4yZGhGLVJpaVVValpaaVdBTk1YTW5ULU5fXzFyWEt0Y2JyWVdTbmhFMW1iYnpZUVY2MzlBSUx1a0NkdW5Fei14TEVtTlRSZ0RlNG5sdF9WTDh6MEdFa2xGNnMyaUhWSFpoSlVnSlY1RmxMczZWWUZCaVJ5aw?oc=5",
   "names": [
@@ -4232,16 +4402,6 @@
   ],
   "one_line": "The wife of a firefighter who vanished from a cruise ship is pleading to see balcony video evidence.",
   "recent": [
-   {
-    "published": "2026-12-02T20:41:50+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T20:41:50+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
    {
     "published": "2026-12-03T06:30:00+00:00",
     "source": "New York Post",
@@ -4251,13 +4411,19 @@
     "published": "2026-12-03T06:30:24+00:00",
     "source": "NY Post tag cruises",
     "trade": true
+   },
+   {
+    "published": "2026-12-03T10:39:29+00:00",
+    "source": "The Nightly",
+    "trade": false
    }
   ],
   "score": 85,
   "sources": [
    "The Sun",
    "New York Post",
-   "NY Post tag cruises"
+   "NY Post tag cruises",
+   "The Nightly"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
@@ -4560,6 +4726,35 @@
     "views": 117343
    }
   ]
+ },
+ "frying-pan-guide-brian-mark-hansen": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "What is a good frying pan? With Brian Mark Hansen and “Gastrotools”"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGJrRTNSLVg5NTRPMFlWS3hiYngyZkxrQnVCVllNRUJqSjh4ZFlLV01qRTV1QTQ0WDU5clptb3VaMEh3dElnVThtS3l0ZnVDYWZXYy02RkhTNGdGV19OSFVGdk5Dai1IVW56cWU5ZTM2S0ZWVmlseTBWR0RDdVpWejFRbjVDZ1k3N3BEaFBLd0JnZHc3WlliMlNLMU9kMFFka0FlUA?oc=5",
+   "published": "2026-12-02T23:00:46+00:00",
+   "title": "What is a good frying pan? With Brian Mark Hansen and “Gastrotools”"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGJrRTNSLVg5NTRPMFlWS3hiYngyZkxrQnVCVllNRUJqSjh4ZFlLV01qRTV1QTQ0WDU5clptb3VaMEh3dElnVThtS3l0ZnVDYWZXYy02RkhTNGdGV19OSFVGdk5Dai1IVW56cWU5ZTM2S0ZWVmlseTBWR0RDdVpWejFRbjVDZ1k3N3BEaFBLd0JnZHc3WlliMlNLMU9kMFFka0FlUA?oc=5",
+  "names": [
+   "Brian Mark Hansen"
+  ],
+  "one_line": "A culinary feature explores how to choose a good frying pan with chef Brian Mark Hansen.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Falstaff"
+  ],
+  "title": "What is a good frying pan? With Brian Mark Hansen and “Gastrotools”",
+  "topic": "Frying pan cooking guide",
+  "us": false
  },
  "gabe-newell-counter-strike-knife": {
   "alerted": null,
@@ -6046,6 +6241,39 @@
   "topic": "Titanic sports edition feature",
   "us": true
  },
+ "jamestown-holiday-tree-arrival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "A TREE ARRIVES IN JAMESTOWN"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93VmI0WGJBVFh5cVhBYU5vUWFQNUs4cW1sMU1Hdlh5N3RNTV9CMkZaUmFSWDdpTDg1NEZTUEhReFVmbkRBeTlvNklmbGxhc2IwV2RzeHRON2h5SDdaNk9YX3pydERZeV8xTHZrRFpFTXRweWJ5Skg0?oc=5",
+   "published": "2026-12-03T05:05:34+00:00",
+   "title": "A TREE ARRIVES IN JAMESTOWN"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93VmI0WGJBVFh5cVhBYU5vUWFQNUs4cW1sMU1Hdlh5N3RNTV9CMkZaUmFSWDdpTDg1NEZTUEhReFVmbkRBeTlvNklmbGxhc2IwV2RzeHRON2h5SDdaNk9YX3pydERZeV8xTHZrRFpFTXRweWJ5Skg0?oc=5",
+  "names": [],
+  "one_line": "A holiday tree arrives in Jamestown.",
+  "recent": [
+   {
+    "published": "2026-12-03T05:05:34+00:00",
+    "source": "The Jamestown Press",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Jamestown Press"
+  ],
+  "title": "A TREE ARRIVES IN JAMESTOWN",
+  "topic": "Jamestown tree arrival",
+  "us": true
+ },
  "jan-de-nul-cable-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -6115,6 +6343,42 @@
   "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer",
   "topic": "Fatal highway vehicle crash",
   "us": true
+ },
+ "k-line-lng-carriers-qatar-energy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "K Line joint venture names final two LNG carriers in 12-ship series for QatarEnergy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/qatarenergy-final-lng-carriers-named",
+   "published": "2026-12-03T10:55:21+00:00",
+   "title": "K Line joint venture names final two LNG carriers in 12-ship series for QatarEnergy"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/qatarenergy-final-lng-carriers-named",
+  "names": [
+   "Al Mazrooah",
+   "Qaffal"
+  ],
+  "one_line": "K Line joint venture names the final two LNG carriers in a 12-ship series built for QatarEnergy.",
+  "recent": [
+   {
+    "published": "2026-12-03T10:55:21+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "K Line joint venture names final two LNG carriers in 12-ship series for QatarEnergy",
+  "topic": "LNG carriers for QatarEnergy",
+  "us": false
  },
  "kairos-sailors-evacuation": {
   "alerted": null,
@@ -6209,6 +6473,39 @@
   ],
   "title": "Karnataka Accident: Bengaluru-Mangaluru Bus Collides With Lorry In Vitla, Police Outpost Damaged (WATCH)",
   "topic": "Bus and lorry collision in Vitla",
+  "us": false
+ },
+ "kisumu-built-ferry-lake-victoria": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdG51TVAzSVhDLUVfcDQ4aFplQW5LcFBiSlE0MEg5eVljWFVZeG5ER0MzaUZhSndqQWI5OGlubXhTbDViU1Z2ZFR3OTlibjMtT0lKOTZBbzR5Zy1kdE12TVpnYXhhWHJVTk9YNzMzYUlwV0lxNXBjT3ItaU5SY2tLcFQ5VXpIY1VwYlhnRHl5eDRGQ2dNa245ZHVnUkxoUy1saklkZA?oc=5",
+   "published": "2026-12-03T11:06:39+00:00",
+   "title": "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdG51TVAzSVhDLUVfcDQ4aFplQW5LcFBiSlE0MEg5eVljWFVZeG5ER0MzaUZhSndqQWI5OGlubXhTbDViU1Z2ZFR3OTlibjMtT0lKOTZBbzR5Zy1kdE12TVpnYXhhWHJVTk9YNzMzYUlwV0lxNXBjT3ItaU5SY2tLcFQ5VXpIY1VwYlhnRHl5eDRGQ2dNa245ZHVnUkxoUy1saklkZA?oc=5",
+  "names": [],
+  "one_line": "A newly built ferry near Kisumu approaches delivery amid safety overhauls on Lake Victoria.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:06:39+00:00",
+    "source": "https://streamlinefeed.co.ke/",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "https://streamlinefeed.co.ke/"
+  ],
+  "title": "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul",
+  "topic": "Lake Victoria Kisumu ferry delivery",
   "us": false
  },
  "kochi-fishing-boat-collision": {
@@ -7008,24 +7305,24 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T07:43:01+00:00",
+  "brk_at": "2026-12-03T11:26:17+00:00",
   "brk_score": 60,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Mauritania boat tragedy: Over 100 migrants feared dead after vessel runs out of food and water",
    "More than 220 migrants die off Mauritania in latest Fortress Europe atrocity",
    "At least 224 migrants killed after boat capsizes off Mauritania, Senegal official says",
    "Confusion as hundreds feared dead in boat incident off Mauritania",
    "Over 100 dead in migrant boat capsize off Mauritania",
-   "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania"
+   "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania",
+   "More than 200 feared dead as migrant boat from Senegal reaches Mauritania"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T11:26:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemZRNUFBc0dnOGZzQWZ5M284c21zMXhHelpCTU9vMExJRUV1aVlFTHI0TmF6RDV6R05XWnU1aWtLeXJRX1FqalJLZHcyZnBiMXJ1aXE3VEdwbC1FbG5uMXd1d0xKV1ZNejRHdW1uTTJaT0NmRHlwVUExaUpLYVA4WlZmbHlNNW84Y2xpSW50eDlwQUpVeEt2bi0zR2xycDhlWVQwWktSR2o?oc=5",
-   "published": "2026-12-03T10:09:42+00:00",
-   "title": "Over 100 Senegalese Migrants Feared Dead After Boat Runs Aground Off Mauritania"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3k0UVdxQ1c3djBDTU1mbXZEbkM0eG1GMTZQV20yYUtsNHloSDRDQnJaTzBJT2Vnd0VZZ28xR2tmMXMxN0hpLTVoUUZSY2dlTEQ0LXo3elBSRldXQlJCYlg1Z3RGanp3aHUxZmg3Wk1xRTY3VUNGV0c0TzdtcnliMDBuS3RqVWF2QXZhWGduLW93NVJIWEpJRjFIMDRFd1BiT2VPcXlSbw?oc=5",
+   "published": "2026-12-03T10:53:42+00:00",
+   "title": "More than 200 feared dead as migrant boat from Senegal reaches Mauritania"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2Q5WTg3bTlQVkt2Tk1pYV8tOWVKRm5NRUtuRThGSTRTUDQteDZpd2xlVzdMZjVRRm5pOWFUcEN5T2FKVzBRekZaWnJmUU9jekljUlhVVDlCZ3piZENrVWxUc3g4czZjR3ZjZGJGREZDSUMwOHktYW0ybExKcTJNQWJITDlsT3lLMHU2MkdVdmU5dDNrX1NoUEh6QzBweDcwQWcwcHVlazJ1aE1NOHpZRFFob0xGdVBneFo2STJBUDBrajdkLVlWVWxGUUNfbFVZ0gHQAUFVX3lxTE0zZDlZODdtOVBWS3ZOTWlhXy05ZUpGbk1FS25FOEZJNFNQNC14Nml3bGVXN0xmNVFGbmk5YVRwQ3lPYUpXMFF6RlpacmZRT2N6SWNSWFVUOUJnemJkQ2tVbFRzeDhzNmNHdmNkYkZERkNJQzA4eS1hbTJsTEpxMk1BYkhMOWxPeUswdTYyR1V2ZTl0M2tfU2hQSHpDMHB4NzBBZzBwdWVrMnVoTU04ellEUWhvTEZ1UGd4WjZJMkFQMGtqN2QtWVZVbEZRQ19sVVk?oc=5",
   "names": [],
@@ -7039,6 +7336,11 @@
    {
     "published": "2026-12-03T10:09:42+00:00",
     "source": "Legit News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T10:53:42+00:00",
+    "source": "Daily Voice Of Asia",
     "trade": false
    }
   ],
@@ -7063,7 +7365,8 @@
    "İlke Haber Ajansı",
    "BBC",
    "Ghanaian Times",
-   "Legit News"
+   "Legit News",
+   "Daily Voice Of Asia"
   ],
   "title": "Over 100 Migrants Feared Dead As Boat Carrying 300 From Senegal Capsizes Off Mauritania Coast",
   "topic": "Migrant boat capsizes off Mauritania",
@@ -7590,28 +7893,30 @@
   "eff": 84,
   "first_seen": "2026-12-02T17:51:31+00:00",
   "headlines": [
-   "Firefighter went overboard during romantic cruise with surgeon wife"
+   "Firefighter went overboard during romantic cruise with surgeon wife",
+   "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-02T17:51:31+00:00",
+  "last_seen": "2026-12-03T11:26:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
-   "published": "2026-12-02T15:55:14+00:00",
-   "title": "Firefighter went overboard during romantic cruise with surgeon wife"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGVmSEtHOFYxTXowUVVMNHI0MXdFQzVWRVhBTmx6MWJoTGxJWFhNZDQ2ZUk5bExzZ3NuY3JYSThaYlptcTNJSjItOHM3SktQVzBmNXVUMUtDMXZTemhEQlhBbUE4ZU5qOU9Td1I4bnEySUgxM1hibk5sUm1FbGhEME1aUHN4NnNMNmU4QVYwV08xMjZEZDZabkExeGHSAaIBQVVfeXFMT21yelFLLXhQVE9LRTg5a3pyZUktT2pwbTQtZm8tUDRqaWpndHFiQnRvRk9Mc01HYmdqSlprYVFoaEsxR3Z3LW5MZUFsVGU1LTJVQUxwdF83STJkSmxFXzZOV1B4ZmMxeG01cjJIN1paSWhuZUdSaldrTHQ0V1U0NW9ZLXhVcjFkTXlrN1pSMV9qLWVUOXVNMndhREg2dHM1bjh3?oc=5",
+   "published": "2026-12-03T10:22:47+00:00",
+   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
   "names": [],
   "one_line": "A firefighter went overboard during a cruise while traveling with his surgeon wife, sparking an investigation.",
   "recent": [
    {
-    "published": "2026-12-02T15:55:14+00:00",
-    "source": "Daily Mail",
+    "published": "2026-12-03T10:22:47+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
     "trade": false
    }
   ],
   "score": 85,
   "sources": [
-   "Daily Mail"
+   "Daily Mail",
+   "ABC News - Breaking News, Latest News and Videos"
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
@@ -8702,6 +9007,39 @@
   ],
   "title": "Made at the Library: Archival Secrets, Caribbean Workers, and the Panama Canal with Julie Greene",
   "topic": "Panama Canal archival history lecture",
+  "us": true
+ },
+ "panama-canal-neopanamax-draft": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Panama Canal sets 49-foot draft limit following record-low rainfall"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
+   "published": "2026-12-03T11:00:34+00:00",
+   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
+  "names": [],
+  "one_line": "The Panama Canal sets a 49-foot draft limit following record-low rainfall.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:00:34+00:00",
+    "source": "Container News",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Container News"
+  ],
+  "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
+  "topic": "Panama Canal draft limit",
   "us": true
  },
  "panama-canal-transit-caps": {
@@ -10036,6 +10374,39 @@
   "topic": "School teacher heritage music feature",
   "us": true
  },
+ "sea-lng-liquefied-biomethane-facts": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "SEA-LNG debunks eight misconceptions about liquefied biomethane"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnlJZmFqbUQyczdJenRuMHM4WDJwVEZZWk9oUTd5Zzc0Nlg1WWVURDFFYkY5ZE9jY2h3c3lGT25ESUlucGhMMzZPRm5xMGFyY1NpMi1VcHJwbTg3ckRldlM5YkpXN25CSmszN0JESlo2dmxFRWZyUkhoVklTUXp0MkxhTDByaVZBdTVBYlRweHM?oc=5",
+   "published": "2026-12-03T11:12:28+00:00",
+   "title": "SEA-LNG debunks eight misconceptions about liquefied biomethane"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnlJZmFqbUQyczdJenRuMHM4WDJwVEZZWk9oUTd5Zzc0Nlg1WWVURDFFYkY5ZE9jY2h3c3lGT25ESUlucGhMMzZPRm5xMGFyY1NpMi1VcHJwbTg3ckRldlM5YkpXN25CSmszN0JESlo2dmxFRWZyUkhoVklTUXp0MkxhTDByaVZBdTVBYlRweHM?oc=5",
+  "names": [],
+  "one_line": "SEA-LNG debunks eight common misconceptions regarding liquefied biomethane in shipping.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:12:28+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "SEA-LNG debunks eight misconceptions about liquefied biomethane",
+  "topic": "Liquefied biomethane marine fuel",
+  "us": false
+ },
  "seaspan-ontario-shipyards": {
   "alerted": null,
   "big_sent": false,
@@ -10383,6 +10754,39 @@
   ],
   "title": "Hit & Run on Sea: Ship rams fishing boat off Kerala coast, speeds off; 4 fishermen injured",
   "topic": "Ship rams fishing boat",
+  "us": false
+ },
+ "skiing-squirrel-photograph": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Is that... a skiing squirrel? Photographer snaps shot 'on a bluebird day'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pqXzBmRDFlMTNmMWlhRl9pOUNCQWlocVpzY0oxemYwaXdxcC1VeTNISzQ3UXpkT0YwM1lWQzdFRFNWcmVmd0VaQndlLVVydXhBVlRINnh0TWlpTnZ6cVRCYmNLVEhsT1JOOE1GUk1RZUpmNWdKWkdTdExEeGNXdjFPdnFxa0otVmJhbzZtV0EyeUMxUW5xbDk1Z0VTYmMwdUpvcGtsNURiMVU30gGyAUFVX3lxTE41QnU2MXJvZml3N0Z6SVNoNXdWRHBoSmdsYmUxUHZMS3dGVGdOV1lrNWdxdHZkQUhaRHJITlY3ZWFUQlU3aHlJdDd3RDFOUjJvakRkNDdhZk5IUWpCX0tLa1dEdWhZeE1jdlRrTVBKcTdqaW1wc1NfalI1Z0NaaEROUFBHeF8zcXVDOGFPWVd2Vk55UDI1U05xZWtLVGlkYWNXNXNyRHBmVld5dEpnNUJFbmc?oc=5",
+   "published": "2026-12-03T00:43:00+00:00",
+   "title": "Is that... a skiing squirrel? Photographer snaps shot 'on a bluebird day'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pqXzBmRDFlMTNmMWlhRl9pOUNCQWlocVpzY0oxemYwaXdxcC1VeTNISzQ3UXpkT0YwM1lWQzdFRFNWcmVmd0VaQndlLVVydXhBVlRINnh0TWlpTnZ6cVRCYmNLVEhsT1JOOE1GUk1RZUpmNWdKWkdTdExEeGNXdjFPdnFxa0otVmJhbzZtV0EyeUMxUW5xbDk1Z0VTYmMwdUpvcGtsNURiMVU30gGyAUFVX3lxTE41QnU2MXJvZml3N0Z6SVNoNXdWRHBoSmdsYmUxUHZMS3dGVGdOV1lrNWdxdHZkQUhaRHJITlY3ZWFUQlU3aHlJdDd3RDFOUjJvakRkNDdhZk5IUWpCX0tLa1dEdWhZeE1jdlRrTVBKcTdqaW1wc1NfalI1Z0NaaEROUFBHeF8zcXVDOGFPWVd2Vk55UDI1U05xZWtLVGlkYWNXNXNyRHBmVld5dEpnNUJFbmc?oc=5",
+  "names": [],
+  "one_line": "A photographer snaps a picture of a squirrel skiing.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:43:00+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Is that... a skiing squirrel? Photographer snaps shot 'on a bluebird day'",
+  "topic": "Skiing squirrel photo",
   "us": false
  },
  "slades-ferry-grille-opening": {
@@ -11656,6 +12060,41 @@
   "topic": "Frigate concept design",
   "us": true
  },
+ "trinidad-coasties-rock-climber-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T11:26:17+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-03T11:26:17+00:00",
+  "headlines": [
+   "Coasties rescue rock climbers in Trinidad"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T11:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU1TLU91WDdmem1GWTRJanM4TjBROUkxUEt0S1o0Y0htNnBxYjVIeXpzeWtwWmFFN1ptXzRlS19fWGJpSm1tOXZONUhMc1pIc1JIa1dMTGZQSG8wYnVOYl9CMjlsQndtWEVpN3BJZXdLVXNpbE9SLWROdlB5WmRqS3hOZHRIQ3VM?oc=5",
+   "published": "2026-12-03T11:10:29+00:00",
+   "title": "Coasties rescue rock climbers in Trinidad"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU1TLU91WDdmem1GWTRJanM4TjBROUkxUEt0S1o0Y0htNnBxYjVIeXpzeWtwWmFFN1ptXzRlS19fWGJpSm1tOXZONUhMc1pIc1JIa1dMTGZQSG8wYnVOYl9CMjlsQndtWEVpN3BJZXdLVXNpbE9SLWROdlB5WmRqS3hOZHRIQ3VM?oc=5",
+  "names": [],
+  "one_line": "Coast Guard personnel rescue stranded rock climbers in Trinidad.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:10:29+00:00",
+    "source": "Mad River Union",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Mad River Union"
+  ],
+  "title": "Coasties rescue rock climbers in Trinidad",
+  "topic": "Coast Guard rock climber rescue",
+  "us": true
+ },
  "trinity-greenlawn-basketball": {
   "alerted": null,
   "big_sent": false,
@@ -12910,31 +13349,38 @@
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
    "This year, while going from West Africa to Europe 13 migrant boat has sunk",
-   "Senegal presses TikTok to scrub posts promoting illegal migration"
+   "Senegal presses TikTok to scrub posts promoting illegal migration",
+   "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T11:26:17+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/piracy/senegal-presses-tiktok-to-scrub-posts-promoting-illegal-migration",
    "published": "2026-12-03T10:12:22+00:00",
    "title": "Senegal presses TikTok to scrub posts promoting illegal migration"
   },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG5kcWNGQzExWFRLbzhfSFEyTlF1NGF2NUQzcG9Mb21pTXQ5Ti1jdFhHUG90XzFGSXJWZXE0V180WHNUZXNQd3BjTnZQWmFWLTRvc0g1dDJFckxSRXZ3UlRXRUh2NzV6ZjhFNG5MYldSSFAtR0tkdTE0ajJsdTNpdm11LUZGWnVQbEpzMG9xWU0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4QzZrU1NqVUFWQVVwaS1oZFQ1N1ZHYTh3T3dWdTZUQm1CSk5OSGhiV3lxcFdBZk4xY0lDcVVONjMwdFlfTjhhYTZ0ZHNsQXZKUzZsM3ZMWWdaUEE?oc=5",
   "names": [],
-  "one_line": "Thirteen migrant boats have sunk this year while traveling from West Africa to Europe.",
+  "one_line": "A survivor recounts the tragic loss of relatives who secretly left Senegal on a migrant boat for Europe.",
   "recent": [
    {
     "published": "2026-12-03T10:12:22+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-03T07:16:28+00:00",
+    "source": "BBC",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
    "Medianews.az",
-   "Baird Maritime"
+   "Baird Maritime",
+   "BBC"
   ],
-  "title": "This year, while going from West Africa to Europe 13 migrant boat has sunk",
+  "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
   "topic": "West Africa migrant boat sinkings",
   "us": false
  },
