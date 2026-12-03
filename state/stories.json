@@ -2265,6 +2265,41 @@
   "topic": "Carnival cruise ships size ranking",
   "us": true
  },
+ "carnival-cruise-terminal-arrests-florida": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T14:50:49+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUtzeU1fcjUyQkxHcm43OVQ0ZU5tQ3ltVi1pa3dRYS0tVFNjOUNJQUk4bDJyd0h3bEQ0c1RmdExDVkFkbXFHTzVlVFNVOHhueWl0cHYwR25rdFdsU1JKdEpwUXNFRzd3eEV4UW1lazJNUjUyX01ISnpPSENWT1Y2ZFhQR1hOSGUyd0FOSXAwak9iYmtXYUNyVg?oc=5",
+   "published": "2026-12-03T14:21:02+00:00",
+   "title": "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUtzeU1fcjUyQkxHcm43OVQ0ZU5tQ3ltVi1pa3dRYS0tVFNjOUNJQUk4bDJyd0h3bEQ0c1RmdExDVkFkbXFHTzVlVFNVOHhueWl0cHYwR25rdFdsU1JKdEpwUXNFRzd3eEV4UW1lazJNUjUyX01ISnpPSENWT1Y2ZFhQR1hOSGUyd0FOSXAwak9iYmtXYUNyVg?oc=5",
+  "names": [],
+  "one_line": "Two passengers were arrested at Carnival cruise ship terminals in Florida.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:21:02+00:00",
+    "source": "Cruise Fever",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Cruise Fever"
+  ],
+  "title": "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida",
+  "topic": "Passengers arrested at cruise terminal",
+  "us": true
+ },
  "carnival-grinchmas-cancellation": {
   "alerted": null,
   "big_sent": false,
@@ -2735,6 +2770,39 @@
   ],
   "title": "Il cantiere cinese CIMC Raffles ha varato la prima piattaforma semisommergibile al mondo per la produzione di H2 da energia eolica",
   "topic": "CIMC Raffles hydrogen wind platform",
+  "us": false
+ },
+ "cma-cgm-wartsila-hybrid-lng": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/cma-cgm-picks-wrtsil-hybrid-systems-544774",
+   "published": "2026-12-03T14:28:54+00:00",
+   "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels"
+  },
+  "link": "https://www.marinelink.com/news/cma-cgm-picks-wrtsil-hybrid-systems-544774",
+  "names": [],
+  "one_line": "Wärtsilä has secured an order to supply hybrid propulsion systems for 10 new LNG-fueled container ships for CMA CGM.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:28:54+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
+  "topic": "Wärtsilä hybrid systems for CMA CGM",
   "us": false
  },
  "coast-guard-swimmers-kauai": {
@@ -3385,6 +3453,41 @@
   "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter",
   "topic": "Crystal ships meet off Tortola",
   "us": true
+ },
+ "cs-genesis-launch-vietnam": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/oms-groups-tonnecapacity-cable-layer-hits-544773",
+   "published": "2026-12-03T14:22:55+00:00",
+   "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam"
+  },
+  "link": "https://www.marinelink.com/news/oms-groups-tonnecapacity-cable-layer-hits-544773",
+  "names": [
+   "CS Genesis"
+  ],
+  "one_line": "OMS Group has launched its new fibre-optic cable laying vessel CS Genesis in Haiphong, Vietnam.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:22:55+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam",
+  "topic": "Cable layer launch in Vietnam",
+  "us": false
  },
  "dali-aldi-deal": {
   "alerted": null,
@@ -5472,6 +5575,39 @@
   "topic": "Go Anytime UK superyacht platform",
   "us": false
  },
+ "good-homes-needed-pet-adoption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Video: Good Homes Needed 12/3/26"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFZjdnJKYjd5RXZhREd6NFhYNGxEcFVYUGJPcEFBSDBqRTc2aWVXZGRXMmgwZXRLd2hqTmJnMDg4cXF3cU1RMjl5SjFFMWJuYlhBTWxud1VwMnVweGgwSHZ5T05xZFJvckJEa2dOTWMwR0Z5d3dUcy1heVJKbFJhdw?oc=5",
+   "published": "2026-12-03T14:18:48+00:00",
+   "title": "Video: Good Homes Needed 12/3/26"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFZjdnJKYjd5RXZhREd6NFhYNGxEcFVYUGJPcEFBSDBqRTc2aWVXZGRXMmgwZXRLd2hqTmJnMDg4cXF3cU1RMjl5SjFFMWJuYlhBTWxud1VwMnVweGgwSHZ5T05xZFJvckJEa2dOTWMwR0Z5d3dUcy1heVJKbFJhdw?oc=5",
+  "names": [],
+  "one_line": "A local media feature highlights animals needing good homes.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:18:48+00:00",
+    "source": "The Standard-Speaker",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Standard-Speaker"
+  ],
+  "title": "Video: Good Homes Needed 12/3/26",
+  "topic": "Animal adoption feature",
+  "us": true
+ },
  "grandeur-of-the-seas-dry-dock": {
   "alerted": null,
   "big_sent": false,
@@ -5792,6 +5928,41 @@
   "topic": "Heat pumps in older homes",
   "us": false
  },
+ "hendersonville-dog-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T14:50:49+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Hendersonville police, fire team in dog rescue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFVoNVUxQ2xKMHQ4MUV1WEVLUWd6WExWNlFscGNxc1psVXlRTHhxc1FPT01pYktRMndPeUktNVh3SEtYQ09aalprVk1GNGtpczJPRGZTa3ZDLUtUbkg0dHZWRzNNU2Noa01kUG9jRXFIeVhoRjBtZXN0SjJHN2h2RF82VFpmZVdvcEVVcW1Oc1l6ZzNNdHBPbjN2YzBOZTZQbXlRS3pPSkJyUlpm?oc=5",
+   "published": "2026-12-03T14:34:27+00:00",
+   "title": "Hendersonville police, fire team in dog rescue"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFVoNVUxQ2xKMHQ4MUV1WEVLUWd6WExWNlFscGNxc1psVXlRTHhxc1FPT01pYktRMndPeUktNVh3SEtYQ09aalprVk1GNGtpczJPRGZTa3ZDLUtUbkg0dHZWRzNNU2Noa01kUG9jRXFIeVhoRjBtZXN0SjJHN2h2RF82VFpmZVdvcEVVcW1Oc1l6ZzNNdHBPbjN2YzBOZTZQbXlRS3pPSkJyUlpm?oc=5",
+  "names": [],
+  "one_line": "Hendersonville police and fire teams performed a dog rescue.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:34:27+00:00",
+    "source": "Main Street Media of Tennessee",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Main Street Media of Tennessee"
+  ],
+  "title": "Hendersonville police, fire team in dog rescue",
+  "topic": "Dog rescue by police and fire",
+  "us": true
+ },
  "hercules-rig-newfoundland": {
   "alerted": null,
   "big_sent": false,
@@ -6098,18 +6269,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T13:33:18+00:00",
+  "brk_at": "2026-12-03T14:50:49+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-03T13:33:18+00:00",
   "headlines": [
-   "1 killed in Hollywood house fire, firefighters remain on scene"
+   "1 killed in Hollywood house fire, firefighters remain on scene",
+   "4-year-old boy dies in Hollywood house fire, family says"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T13:33:18+00:00",
+  "last_seen": "2026-12-03T14:50:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNldwY1IxYW0ta3h3a3ZOeDdzdmd1ZE1SY08yRzZvaDB1QjBIYlhyLUR4a0RrUDZoZGJDOTZ0eXphdldDbUFydlRRUldEVERvTnk1ak9VUUlULTBna2xQZnh5N3dtenlBNWNXT3Nick5tVmRjOFZxQUVidkJYQ0VGZnBRMUlLNlVBR2J3WGN6MmtPaTFKSTNEVlg2V1V2aWs?oc=5",
-   "published": "2026-12-03T13:21:00+00:00",
-   "title": "1 killed in Hollywood house fire, firefighters remain on scene"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0dEMU9Sa3F5VVo4VGdTWkN0NUdTWFZKSTNGbjUyM1lOZGtzNE1QUFhZUG9rR2hEZGd0eEpKUUtLQ2RfaFRzTGZBZkxQekhJOG0tVWduZHA2V3BDbXQwYWFyeEV4TVNPMUxqNTVJb0hVNUs3TVNXX210Qk81OEtYS0lCelpLNVdnSHJmdHo3QVg0YlFid2lJ?oc=5",
+   "published": "2026-12-03T14:14:00+00:00",
+   "title": "4-year-old boy dies in Hollywood house fire, family says"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNldwY1IxYW0ta3h3a3ZOeDdzdmd1ZE1SY08yRzZvaDB1QjBIYlhyLUR4a0RrUDZoZGJDOTZ0eXphdldDbUFydlRRUldEVERvTnk1ak9VUUlULTBna2xQZnh5N3dtenlBNWNXT3Nick5tVmRjOFZxQUVidkJYQ0VGZnBRMUlLNlVBR2J3WGN6MmtPaTFKSTNEVlg2V1V2aWs?oc=5",
   "names": [],
@@ -6117,6 +6289,11 @@
   "recent": [
    {
     "published": "2026-12-03T13:21:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T14:14:00+00:00",
     "source": "CBS News",
     "trade": false
    }
@@ -6676,32 +6853,39 @@
   "breaking": false,
   "first_seen": "2026-12-03T11:36:05+00:00",
   "headlines": [
-   "James Lightbourn and Ocean Atomics announce pact for US Navy work"
+   "James Lightbourn and Ocean Atomics announce pact for US Navy work",
+   "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T11:36:05+00:00",
+  "last_seen": "2026-12-03T14:50:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmFQYmt5UklpNXJWZVk2ZE9TUERqbDlKTkRFTEc3b1RYOTdNQUxGWEdXeGIxcWM0MEhTRW9YamFfd180VDdkWXB3OUprUmlhY2pNUTZyUjFsc19NbEVxQzQ1aTBFTnp4eVFvU1ptSlJPaXhJZXhUS1JvZjFVcnFWUHhfaWJpQnFnWWl2LWJHUDFLUF9rdUNyTW1sbVhtcmJwbjJ1ejJKLW5QN0M1N3d6NWIxcmVXV3M?oc=5",
-   "published": "2026-12-03T09:31:06+00:00",
-   "title": "James Lightbourn and Ocean Atomics announce pact for US Navy work"
+   "link": "https://www.marinelink.com/news/ocean-atomics-us-navy-join-forces-advance-544771",
+   "published": "2026-12-03T14:09:41+00:00",
+   "title": "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power"
   },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmFQYmt5UklpNXJWZVk2ZE9TUERqbDlKTkRFTEc3b1RYOTdNQUxGWEdXeGIxcWM0MEhTRW9YamFfd180VDdkWXB3OUprUmlhY2pNUTZyUjFsc19NbEVxQzQ1aTBFTnp4eVFvU1ptSlJPaXhJZXhUS1JvZjFVcnFWUHhfaWJpQnFnWWl2LWJHUDFLUF9rdUNyTW1sbVhtcmJwbjJ1ejJKLW5QN0M1N3d6NWIxcmVXV3M?oc=5",
+  "link": "https://www.marinelink.com/news/ocean-atomics-us-navy-join-forces-advance-544771",
   "names": [
    "James Lightbourn"
   ],
-  "one_line": "James Lightbourn and Ocean Atomics have announced a partnership agreement for upcoming US Navy work.",
+  "one_line": "Ocean Atomics has secured funding and signed an agreement with U.S. naval organizations to study floating nuclear power plants.",
   "recent": [
    {
     "published": "2026-12-03T09:31:06+00:00",
     "source": "TradeWinds News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T14:09:41+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 45,
   "sources": [
-   "TradeWinds News"
+   "TradeWinds News",
+   "MarineLink"
   ],
-  "title": "James Lightbourn and Ocean Atomics announce pact for US Navy work",
+  "title": "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power",
   "topic": "Ocean Atomics US Navy pact",
   "us": true
  },
@@ -9040,6 +9224,43 @@
   "topic": "Norwegian Bliss New York",
   "us": true
  },
+ "norwegian-escape-uscg-inspection-delay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T14:50:49+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUluM3lQcjVBNHYxNW1YdWMwQVZUaDFhUkgxWDJmcnp2ZXE1NnU5QzRmOEJrWXViTzhlNE1wcnRrcGxZMnVkWm15dmoxWFpkZ3RmdkxPcDJ5S3hySDFWTFVBUUw0YTY1anVTbVhKcF9yV0gxamxlMkk1d0NQcTNPQjZtMDlkSDVNOUJUd1FzeWxWMTUyanJRamp6dHdmQWExblBv?oc=5",
+   "published": "2026-12-03T14:47:17+00:00",
+   "title": "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUluM3lQcjVBNHYxNW1YdWMwQVZUaDFhUkgxWDJmcnp2ZXE1NnU5QzRmOEJrWXViTzhlNE1wcnRrcGxZMnVkWm15dmoxWFpkZ3RmdkxPcDJ5S3hySDFWTFVBUUw0YTY1anVTbVhKcF9yV0gxamxlMkk1d0NQcTNPQjZtMDlkSDVNOUJUd1FzeWxWMTUyanJRamp6dHdmQWExblBv?oc=5",
+  "names": [
+   "Norwegian Escape"
+  ],
+  "one_line": "The embarkation of the cruise ship Norwegian Escape was delayed for a Coast Guard inspection.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:47:17+00:00",
+    "source": "Cruise Hive",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection",
+  "topic": "Norwegian Escape Coast Guard delay",
+  "us": true
+ },
  "norwegian-navy-frigate-near-miss": {
   "alerted": null,
   "big_sent": false,
@@ -9954,6 +10175,39 @@
   "topic": "Permanent on-site pipe repairs",
   "us": false
  },
+ "petredec-ethylene-carriers-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Petredec Expands Fortitude Fleet with Ethylene Carriers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/petredec-expands-fortitude-fleet-ethylene-544775",
+   "published": "2026-12-03T14:34:17+00:00",
+   "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers"
+  },
+  "link": "https://www.marinelink.com/news/petredec-expands-fortitude-fleet-ethylene-544775",
+  "names": [],
+  "one_line": "Petredec has completed its newbuild programme with the delivery of two liquefied ethylene gas carriers.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:34:17+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers",
+  "topic": "Ethylene carrier fleet delivery",
+  "us": false
+ },
  "polar-star-antarctic-mission": {
   "alerted": null,
   "big_sent": false,
@@ -10153,6 +10407,39 @@
   "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?",
   "topic": "Christmas cruises to Progreso",
   "us": true
+ },
+ "propspeed-coating-trial-jumbo": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:50:49+00:00",
+  "headlines": [
+   "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:50:49+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/jumbo-vessel-trial-confirms-efficiency-544772",
+   "published": "2026-12-03T14:17:24+00:00",
+   "title": "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds"
+  },
+  "link": "https://www.marinelink.com/news/jumbo-vessel-trial-confirms-efficiency-544772",
+  "names": [],
+  "one_line": "Lloyd's Register found that Propspeed's propeller coating reduced performance deterioration during a trial aboard a Jumbo vessel.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:17:24+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds",
+  "topic": "Propspeed coating efficiency trial",
+  "us": false
  },
  "psa-mol-roro-terminal-singapore": {
   "alerted": null,
@@ -11454,15 +11741,15 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
    "Cubans brave the sea and the authorities to scavenge goods from a sunken cargo ship",
    "Cubans brave the sea to scavenge goods from a sunken cargo ship",
    "Cuba's economic crisis drives residents to scavenge goods from shipwreck",
    "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents",
-   "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast"
+   "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast",
+   "Shipwreck provides unexpected windfall for Cubans"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T14:50:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDg4TnZPeTVPQTFPRU9pZG05YjlRWHVrUEJqbXhYbG1nU3YtYlhvWXFkNmlra01OVUs0OWdYRVBkMUJFcjV0SzZYUFdLZlZzcUM0Z3pnWW1SZHVTSUlSQU1YMy1SenlNNXdxeHRObXpqa3Y0bFFocmltYi12TDgwRGpiTk0?oc=5",
    "published": "2026-12-03T10:09:37+00:00",
@@ -11472,11 +11759,6 @@
   "names": [],
   "one_line": "Cuban residents brave the sea to scavenge goods and cargo from a sunken ship.",
   "recent": [
-   {
-    "published": "2026-12-02T22:43:22+00:00",
-    "source": "France 24",
-    "trade": false
-   },
    {
     "published": "2026-12-03T03:42:00+00:00",
     "source": "Yahoo News Canada",
@@ -11528,7 +11810,8 @@
    "WHQR",
    "Latest news from Azerbaijan",
    "Peradaban.id",
-   "Yahoo News New Zealand"
+   "Yahoo News New Zealand",
+   "RTE.ie"
   ],
   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
   "topic": "Shipwreck provides windfall in Cuba",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -195,6 +195,11 @@
    "conf": 90,
    "reason": "Tanker carrying Russian diesel affected by sanctions and legal uncertainty tied to the Ukraine war.",
    "title": "Tanker carrying Russian diesel turns away from US amid legal uncertainty"
+  },
+  {
+   "conf": 90,
+   "reason": "Maritime transport costs increased by conflicts and climate factors.",
+   "title": "Financial Times: Kostot e transportit detar janë rritur në nivele rekord për shkak të konflikteve dhe faktorëve klimatikë"
   }
  ],
  "items": [
@@ -1883,6 +1888,83 @@
    "score": 20,
    "story": "uk-pi-club-loading-in-rain",
    "title": "UK P&I Club highlights risks beyond cargo damage when loading in rain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cs-genesis-launch-vietnam",
+   "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "propspeed-coating-trial-jumbo",
+   "title": "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "james-lightbourn-ocean-atomics-navy",
+   "title": "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "hendersonville-dog-rescue",
+   "title": "Hendersonville police, fire team in dog rescue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "carnival-cruise-terminal-arrests-florida",
+   "title": "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "norwegian-escape-uscg-inspection-delay",
+   "title": "Norwegian Escape Embarkation Pushed Back for Coast Guard Inspection",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "good-homes-needed-pet-adoption",
+   "title": "Video: Good Homes Needed 12/3/26",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck provides unexpected windfall for Cubans",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "hollywood-house-fire-fatality",
+   "title": "4-year-old boy dies in Hollywood house fire, family says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "petredec-ethylene-carriers-delivery",
+   "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cma-cgm-wartsila-hybrid-lng",
+   "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
    "us": false
   }
  ],
