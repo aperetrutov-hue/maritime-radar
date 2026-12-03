@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1231,6 +1231,62 @@
    "story": "benetti-boat-builder-award-dagger",
    "title": "US composite manufacturers build on America’s Cup expertise",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "amazon-cargo-plane-crash",
+   "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "mayor-wife-ebike-assault",
+   "title": "Mayor's wife tried to run child on e-bike off road, then got out of her SUV and slapped youngster, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ancient-egyptian-artefacts-uk",
+   "title": "Two Ancient Egyptian Artefacts Recovered From the UK",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "canary-islands-migrant-boat-tragedy",
+   "title": "Senegalese town of Bargny mourns as more than 100 feared dead on migrant boat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "collision-avoidance-safety-lesson",
+   "title": "Lessons learned: Collision avoidance requires early and decisive action",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "watertight-doors-safety-advisory",
+   "title": "American Club: Never take shortcuts when operating watertight doors",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Cargo ship runs aground off Istanbul amid severe weather",
+   "us": false
   }
  ],
  "morning_sent": true,
