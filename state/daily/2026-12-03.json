@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -397,6 +397,41 @@
    "score": 25,
    "story": "fleetzero-aet-hybrid-vessel",
    "title": "AET and Fleetzero claim record range on plug-in hybrid offshore vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dating-gossip-column",
+   "title": "Exclusive | Leonardo DiCaprio spotted with mystery injury at Art Basel Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "northern-liberties-tree-lighting",
+   "title": "Large crowds gather for annual tree lighting in Northern Liberties",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "uc-berkeley-campus-death",
+   "title": "Man found dead on UC Berkeley campus",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "corvus-energy-texelstroom-battery",
+   "title": "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cavitation-damage-ship-rudder",
+   "title": "Cavitation Damage Solved",
    "us": false
   }
  ],
