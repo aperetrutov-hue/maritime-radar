@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 64,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -217,6 +217,16 @@
    "conf": 90,
    "reason": "Accusations regarding Ukrainian military operations against Russian vessels",
    "title": "Russia links Albania to Ukrainian operation against Russian ships off Libya"
+  },
+  {
+   "conf": 50,
+   "reason": "Diplomatic ties and regional relations involving Iran and Taliban",
+   "title": "Iran's Pezeshkian thanks Taliban for war stance, seeks deeper Afghan ties"
+  },
+  {
+   "conf": 80,
+   "reason": "Black Sea grain transit risk premiums tied to regional conflict",
+   "title": "Barley Prices Black Sea, 3 Dec 2026: Risk Premium on Transit"
   }
  ],
  "items": [
@@ -2326,6 +2336,153 @@
    "story": "sanlorenzo-sl80a-launch",
    "title": "First Sanlorenzo SL80A Yacht Launches, With 10 Already Sold",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kennedy-space-center-spacex-bus",
+   "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "caribbean-cruise-medevac-helicopter",
+   "title": "They rescue, by helicopter, a 73-year-old Spaniard who was traveling on a cruise in the Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "braintree-care-home-titanic-model",
+   "title": "Childhood friends complete Titanic model after four years at Braintree care home",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "mississippi-river-tanker-allision",
+   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "flock-cameras-fence-crash-suspect",
+   "title": "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "chi-mcbride-obituary",
+   "title": "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "first-international-cricket-match",
+   "title": "What Nations Played the First International Cricket Match?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-ocean-2027-trailer",
+   "title": "Titanic Ocean 2027. Trailer",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "Opinion | The Great SS United States Lies in Davy Jones’s Locker",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Ten Seafarers stuck on grounded Ukrainian grain ship off Turkey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "ALYA BEREN cargo ship grounded off Istanbul in storm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Storm Hampers Rescue as Ship Grounds off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "A ship carrying 2,800 tons of wheat bound for Oristano runs aground in Türkiye.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Rescue operations continue for ship carrying Azerbaijani citizens in Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Cargo ship runs aground in Turkey due to severe storm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "royal-caribbean-luggage-tag-issue",
+   "title": "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "baltic-klipper-container-loss",
+   "title": "Why did the Baltic Klipper lose 16 containers off the Isle of Wight? Lashings were partly removed early",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "dali-key-bridge",
+   "title": "Arup-SIBT Joint Venture Designs Key Bridge Rebuild",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "villa-vie-odyssey",
+   "title": "This 78-year-old Retiree Sold Most of Her Belongings to Live at Sea—But Her $200,000 Cruise Dream Didn’t Last",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "villa-vie-odyssey",
+   "title": "Former central Illinois resident among hundreds kicked off ill-fated 'forever cruise'",
+   "us": true
   }
  ],
  "morning_sent": true,

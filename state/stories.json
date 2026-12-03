@@ -1053,15 +1053,15 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
    "Containers lost after crew loosened lashings at sea to save time",
    "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
    "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?",
    "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured",
-   "Investigators solve mystery of why cargo ship lost 16 containers full of bananas"
+   "Investigators solve mystery of why cargo ship lost 16 containers full of bananas",
+   "Why did the Baltic Klipper lose 16 containers off the Isle of Wight? Lashings were partly removed early"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:39:20+00:00",
+  "last_seen": "2026-12-03T17:21:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzZfVy13NWNISE1qbXhYcnpfRTRIZ3YwMERNWEhhWmROdDhHRXR6M1dtR1phZm9pbEM4VVloT2l4TFhDQTRDOHFaS1hSYmtqUUdTUzIybnJvNFlIckstRGx1a015VFdnT0NldTRjTmJqVjNndDBWWDFxUEg3cExZVzJQQWdhTnhyMVpz?oc=5",
    "published": "2026-12-03T15:26:34+00:00",
@@ -1117,6 +1117,11 @@
     "published": "2026-12-03T15:26:34+00:00",
     "source": "AOL.co.uk",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:45:53+00:00",
+    "source": "Nacionale",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1131,7 +1136,8 @@
    "BBC",
    "Diplomacy and Law",
    "Demokratis.co.id",
-   "AOL.co.uk"
+   "AOL.co.uk",
+   "Nacionale"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -1445,6 +1451,39 @@
   ],
   "title": "Bodrum Cruise Port records 125 cruise ship calls and 128,005 passengers in 2026",
   "topic": "Bodrum cruise port traffic",
+  "us": false
+ },
+ "braintree-care-home-titanic-model": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Childhood friends complete Titanic model after four years at Braintree care home"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDBKdE9wRzd5UDkwSnA5clk0WERJekVmQjB0dFVtZ1hnSTR0SlZRcU5sRFI1N3FJMVByVHFtb09INzMzNk1iNXRodzNTZHVmRGNTRkJyLWh0cjNOMUtrWGdWOXdZMHM4OUxYem9lX0o1cmsyMmtTclpxbTFBVzBPRGZCeTIwblRHTGFVdmxRSUZrZy1fS01jQjU0TUw1aTZiYVBOR3hwektVOEs1YU9VVHZiVGpxYlQz?oc=5",
+   "published": "2026-12-03T17:00:00+00:00",
+   "title": "Childhood friends complete Titanic model after four years at Braintree care home"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDBKdE9wRzd5UDkwSnA5clk0WERJekVmQjB0dFVtZ1hnSTR0SlZRcU5sRFI1N3FJMVByVHFtb09INzMzNk1iNXRodzNTZHVmRGNTRkJyLWh0cjNOMUtrWGdWOXdZMHM4OUxYem9lX0o1cmsyMmtTclpxbTFBVzBPRGZCeTIwblRHTGFVdmxRSUZrZy1fS01jQjU0TUw1aTZiYVBOR3hwektVOEs1YU9VVHZiVGpxYlQz?oc=5",
+  "names": [],
+  "one_line": "Childhood friends completed a Titanic model after four years at a care home.",
+  "recent": [
+   {
+    "published": "2026-12-03T17:00:00+00:00",
+    "source": "Braintree & Witham Times",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Braintree & Witham Times"
+  ],
+  "title": "Childhood friends complete Titanic model after four years at Braintree care home",
+  "topic": "Titanic model completion",
   "us": false
  },
  "breast-cancer-no-lump": {
@@ -2148,20 +2187,20 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T16:18:06+00:00",
+  "brk_at": "2026-12-03T17:21:20+00:00",
   "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul",
-   "Cargo ship runs aground off Istanbul amid severe weather",
-   "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
-   "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm",
-   "7 Azerbaijani citizens rescued from cargo ship that ran aground in Türkiye",
-   "St Kitts and Nevis‑Flagged Bulk Carrier Runs Aground off Istanbul; 10 Crew Stranded Under Capsizing Risk"
+   "ALYA BEREN cargo ship grounded off Istanbul in storm",
+   "Storm Hampers Rescue as Ship Grounds off Istanbul",
+   "A ship carrying 2,800 tons of wheat bound for Oristano runs aground in Türkiye.",
+   "Rescue operations continue for ship carrying Azerbaijani citizens in Istanbul",
+   "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
+   "Cargo ship runs aground in Turkey due to severe storm"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-03T16:37:25+00:00",
+  "last_seen": "2026-12-03T17:21:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmpUcG51S2tlbllsRHROQjdtY0pCc3haYjZkT1VnYzRORWJWbnA0NVJPNWhSWWx6czhCOTQ2SkYxN0xLZTJJSFBuMmdyUXdLdXk2dklmZGprTnBVVk5rYi1VZ2lBRkdvV1dKYjJlS3FobXJLeGNqUVZ2WF9WdU1sYXl6WXI3TE4xLWNDUTV0SGxfbGYyaVJRRHk4RFl0NzBucVh1NV80WQ?oc=5",
    "published": "2026-12-03T16:12:00+00:00",
@@ -2197,6 +2236,36 @@
     "published": "2026-12-03T16:12:00+00:00",
     "source": "Apa.az",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:11:00+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T06:46:11+00:00",
+    "source": "KarloBag.eu",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T09:28:03+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T09:27:00+00:00",
+    "source": "Apa.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T14:52:24+00:00",
+    "source": "Türkiye Today",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T15:36:00+00:00",
+    "source": "Zamin.uz",
+    "trade": false
    }
   ],
   "score": 80,
@@ -2211,7 +2280,11 @@
    "Marine Insight",
    "Data Portuaria",
    "Apa.az",
-   "Xinde Marine News"
+   "Xinde Marine News",
+   "KarloBag.eu",
+   "ASHARQ AL-AWSAT English",
+   "L'Unione Sarda",
+   "Zamin.uz"
   ],
   "title": "St Kitts and Nevis‑Flagged Bulk Carrier Runs Aground off Istanbul; 10 Crew Stranded Under Capsizing Risk",
   "topic": "Cargo ship aground off Istanbul",
@@ -2263,6 +2336,41 @@
   "title": "Cargo Ship Carrying Russian Corn Sinks off Iran’s Anzali Port",
   "topic": "Cargo ship sinks off Iran port",
   "us": false
+ },
+ "caribbean-cruise-medevac-helicopter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T17:21:20+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "They rescue, by helicopter, a 73-year-old Spaniard who was traveling on a cruise in the Caribbean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTmNmMndCVGN4Mmt6R3I1TWhyOE1Cc2o1NnMzTVBxVjdIT045OTVIR1ZseW9RWHVFVjRaMlZoZk0tVDUtZUpfV1ZIcWY1cjJjTzNGZTR2RER5YUFzbHJTMHZ1aC13bkVyVzFmYVVGSjRLWmdxcGhWWFo3VmlWN1BzZzVMck5YbXdGSVkwU2lOM2VweXRHalFEeGNMbjdtTlVoQTExQ1Z5VVdtYzRPb2E5ZDVFMGVuVGpHczFqOGFvR1A4bjJzWDBzZkt5cWJrNVNsNWfSAdIBQVVfeXFMTk5jZjJ3QlRjeDJrekdyNU1ocjhNQnNqNTZzM01QcVY3SE9OOTk1SEdWbHlvUVh1RVY0WjJWaGZNLVQ1LWVKX1dWSHFmNXIyY08zRmU0dkREeWFBc2xyUzB2dWgtd25FclcxZmFVRko0S1pncXBoVlhaN1ZpVjdQc2c1THJOWG13RklZMFNpTjNlcHl0R2pRRHhjTG43bU5VaEExMUNWeVVXbWM0T29hOWQ1RTBlblRqR3Mxajhhb0dQOG4yc1gwc2ZLeXFiazVTbDVn?oc=5",
+   "published": "2026-12-03T15:29:15+00:00",
+   "title": "They rescue, by helicopter, a 73-year-old Spaniard who was traveling on a cruise in the Caribbean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTmNmMndCVGN4Mmt6R3I1TWhyOE1Cc2o1NnMzTVBxVjdIT045OTVIR1ZseW9RWHVFVjRaMlZoZk0tVDUtZUpfV1ZIcWY1cjJjTzNGZTR2RER5YUFzbHJTMHZ1aC13bkVyVzFmYVVGSjRLWmdxcGhWWFo3VmlWN1BzZzVMck5YbXdGSVkwU2lOM2VweXRHalFEeGNMbjdtTlVoQTExQ1Z5VVdtYzRPb2E5ZDVFMGVuVGpHczFqOGFvR1A4bjJzWDBzZkt5cWJrNVNsNWfSAdIBQVVfeXFMTk5jZjJ3QlRjeDJrekdyNU1ocjhNQnNqNTZzM01QcVY3SE9OOTk1SEdWbHlvUVh1RVY0WjJWaGZNLVQ1LWVKX1dWSHFmNXIyY08zRmU0dkREeWFBc2xyUzB2dWgtd25FclcxZmFVRko0S1pncXBoVlhaN1ZpVjdQc2c1THJOWG13RklZMFNpTjNlcHl0R2pRRHhjTG43bU5VaEExMUNWeVVXbWM0T29hOWQ1RTBlblRqR3Mxajhhb0dQOG4yc1gwc2ZLeXFiazVTbDVn?oc=5",
+  "names": [],
+  "one_line": "A 73-year-old passenger was evacuated by helicopter from a cruise ship in the Caribbean.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:29:15+00:00",
+    "source": "Demócrata",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Demócrata"
+  ],
+  "title": "They rescue, by helicopter, a 73-year-old Spaniard who was traveling on a cruise in the Caribbean",
+  "topic": "Helicopter rescue on cruise ship",
+  "us": true
  },
  "caribbean-princess-norovirus-outbreak": {
   "alerted": null,
@@ -2779,6 +2887,43 @@
   ],
   "title": "Family Of Reporter Killed In LA Helicopter Crash Sues Over Alleged Aircraft Defects",
   "topic": "Helicopter crash wrongful-death lawsuit",
+  "us": true
+ },
+ "chi-mcbride-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T17:21:20+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzJGSVNmVHRiN2l6a1JmZmFPc2FvZWtLVkxwNEVBT08xQmtBUUVqN3hHRjM2dnd5SFBQcGhSbldJUndJNUlSWTNpdmdDVWwxa2k2VTlmeEcwZGVRNVZMOEVLS2dfZnhVUFNTenh5RmNzZkE4SGZmNi1xQlAyQzFVZ1pSbm5pb1luYjJvS1JLTFVnS2xxQWt2ak9tVTJIQQ?oc=5",
+   "published": "2026-12-03T12:51:00+00:00",
+   "title": "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzJGSVNmVHRiN2l6a1JmZmFPc2FvZWtLVkxwNEVBT08xQmtBUUVqN3hHRjM2dnd5SFBQcGhSbldJUndJNUlSWTNpdmdDVWwxa2k2VTlmeEcwZGVRNVZMOEVLS2dfZnhVUFNTenh5RmNzZkE4SGZmNi1xQlAyQzFVZ1pSbm5pb1luYjJvS1JLTFVnS2xxQWt2ak9tVTJIQQ?oc=5",
+  "names": [
+   "Chi McBride"
+  ],
+  "one_line": "Actor Chi McBride known for Hawaii Five-0 has died at 65.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:51:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65",
+  "topic": "Actor Chi McBride passes away",
   "us": true
  },
  "child-pool-accident": {
@@ -3672,24 +3817,32 @@
   "eff": 70,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore"
+   "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
+   "Arup-SIBT Joint Venture Designs Key Bridge Rebuild"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-02T22:48:31+00:00",
+  "last_seen": "2026-12-03T17:21:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
-   "published": "2026-12-02T07:36:30+00:00",
-   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5lWFBNb1VGQ3ZsVm4xd2d6SDV3QjVGMm1Ib05xaGpGaVlPOFdhSVU0QVpxRURaZGplV1ZrcHlVVWRPZVY5U3FhV21KajJUWmNUSEQ3dDZKOGhKOEZkbTMwQ1M3RGhpS2dZbk50YUlCV3JoODZzVzJDWkN2OVVLUUNUaEVGQ1ZUNVhldlY0a2JidmdPOUZnMnljeGR1Smlfc1RZ?oc=5",
+   "published": "2026-12-03T16:23:51+00:00",
+   "title": "Arup-SIBT Joint Venture Designs Key Bridge Rebuild"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
   "names": [
    "Dali"
   ],
   "one_line": "A judge has set the trial date for 2027 in Baltimore regarding the Key Bridge collapse.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-03T16:23:51+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
   "score": 70,
   "sources": [
-   "WBFF"
+   "WBFF",
+   "Wisevoter"
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
@@ -5053,6 +5206,39 @@
   "topic": "Firefighter man overboard investigation",
   "us": true
  },
+ "first-international-cricket-match": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "What Nations Played the First International Cricket Match?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2VsUWd6Um5ndEh2UTc5MjdiV1R4VlI0Y1BqcFBaRzdPUTh3X2pwUjVaWVZkbjBuNk9JYmpnM3JIYmZsQkx3RG9Oa3dRaE1uTnNKbTRPSDcxUzZpVWx0M3J3WGdaTWJrLTJFSnNhYkxETy1BSVZoNmZ4QWlBak13YkFSaUJKaWhzSEMw?oc=5",
+   "published": "2026-12-03T17:04:29+00:00",
+   "title": "What Nations Played the First International Cricket Match?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2VsUWd6Um5ndEh2UTc5MjdiV1R4VlI0Y1BqcFBaRzdPUTh3X2pwUjVaWVZkbjBuNk9JYmpnM3JIYmZsQkx3RG9Oa3dRaE1uTnNKbTRPSDcxUzZpVWx0M3J3WGdaTWJrLTJFSnNhYkxETy1BSVZoNmZ4QWlBak13YkFSaUJKaWhzSEMw?oc=5",
+  "names": [],
+  "one_line": "An article explores the history of the first international cricket match.",
+  "recent": [
+   {
+    "published": "2026-12-03T17:04:29+00:00",
+    "source": "TheCollector",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "TheCollector"
+  ],
+  "title": "What Nations Played the First International Cricket Match?",
+  "topic": "Cricket history feature",
+  "us": false
+ },
  "first-responders-quick-action": {
   "alerted": null,
   "big_sent": false,
@@ -5192,6 +5378,39 @@
   ],
   "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
   "topic": "Hybrid-electric offshore vessel",
+  "us": true
+ },
+ "flock-cameras-fence-crash-suspect": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3VERnp3QVBQeHU0dGdZeGZ6SUhvV0J2QjdlVHVHV25EM0NNSWZOa0VrM2dpcm5wYU5FdFo4Z3UyTThsNTM5OWhJVG1XVURUczNhM1RWNkxlTHpaa3dsYlJMTGhDWTBsSjBSaHAtWkVtUVgwNDhtdGlURUU0cTVfT1NDUW9xUXJPeG9Vdm1qV2ZWMjN3cWVKYmVLak1MbHJYMzlBSGF3c05CQmp0TFpTdTZvUmlseFhkM2FGaVJ0ZGgwai1yUUpqYnRSckhNckpRMGVPZzlCRDJOeVBLbjB3S9IB9AFBVV95cUxOLU1JSnlFN0c1c00wekdIX0JhWGJDSnJaeDY1b0kxSXlpMXBWd19TMXNoaHhNcm8yWDNCVzNRRFNIZmdRODl0ckxvcFM0emR0Nk9aMVJ6bGQ2ZjhrOElZVFIwZmppbTk0VVd1Wlk4SFg5NlAyQmpVOElKR01ibF9ONDlsNkI3MVU1OUZab2pHaUw4RnREeGlub1h1UTJzM0Z5dUxPX0N5M2xBV2hwazBjeG83ZFRPS19iZFFhdnp0djEzVVY3ZGd0MWE4cXhiSnFrTVJEU3RKRzEwSGx3R2h5a0hXUm14bWNKM01STkQ0b21qU3RE?oc=5",
+   "published": "2026-12-03T16:59:38+00:00",
+   "title": "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3VERnp3QVBQeHU0dGdZeGZ6SUhvV0J2QjdlVHVHV25EM0NNSWZOa0VrM2dpcm5wYU5FdFo4Z3UyTThsNTM5OWhJVG1XVURUczNhM1RWNkxlTHpaa3dsYlJMTGhDWTBsSjBSaHAtWkVtUVgwNDhtdGlURUU0cTVfT1NDUW9xUXJPeG9Vdm1qV2ZWMjN3cWVKYmVLak1MbHJYMzlBSGF3c05CQmp0TFpTdTZvUmlseFhkM2FGaVJ0ZGgwai1yUUpqYnRSckhNckpRMGVPZzlCRDJOeVBLbjB3S9IB9AFBVV95cUxOLU1JSnlFN0c1c00wekdIX0JhWGJDSnJaeDY1b0kxSXlpMXBWd19TMXNoaHhNcm8yWDNCVzNRRFNIZmdRODl0ckxvcFM0emR0Nk9aMVJ6bGQ2ZjhrOElZVFIwZmppbTk0VVd1Wlk4SFg5NlAyQmpVOElKR01ibF9ONDlsNkI3MVU1OUZab2pHaUw4RnREeGlub1h1UTJzM0Z5dUxPX0N5M2xBV2hwazBjeG83ZFRPS19iZFFhdnp0djEzVVY3ZGd0MWE4cXhiSnFrTVJEU3RKRzEwSGx3R2h5a0hXUm14bWNKM01STkQ0b21qU3RE?oc=5",
+  "names": [],
+  "one_line": "Flock cameras helped find a suspect in a vehicle wreck that damaged a fence.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:59:38+00:00",
+    "source": "WSB-TV",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WSB-TV"
+  ],
+  "title": "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says",
+  "topic": "Hit and run fence crash",
   "us": true
  },
  "florida-coast-guard-sea-turtle-rescue": {
@@ -7570,6 +7789,39 @@
   "topic": "Bus and lorry collision in Vitla",
   "us": false
  },
+ "kennedy-space-center-spacex-bus": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUJCWUlSSVJwS19SNjZYR0NpTFNWVk9hU05FMVpXdE1qbnZWV3psckJBdjBLZDhtdzNFQnkzZXpBcVoyT3AyUUlZSDJqdnUzNjlGSWN5dEp3elFkY21TaWprenNXclp5b1dCSVZmbkhYdkVsRmExT1pSNXFPd2R4YVBJdmsyNm5XeGw2X1dveXlmNXhGblBN?oc=5",
+   "published": "2026-12-03T13:38:40+00:00",
+   "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUJCWUlSSVJwS19SNjZYR0NpTFNWVk9hU05FMVpXdE1qbnZWV3psckJBdjBLZDhtdzNFQnkzZXpBcVoyT3AyUUlZSDJqdnUzNjlGSWN5dEp3elFkY21TaWprenNXclp5b1dCSVZmbkhYdkVsRmExT1pSNXFPd2R4YVBJdmsyNm5XeGw2X1dveXlmNXhGblBN?oc=5",
+  "names": [],
+  "one_line": "Kennedy Space Center lists a bus for a SpaceX launch.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:38:40+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch",
+  "topic": "SpaceX launch bus tour",
+  "us": true
+ },
  "kisumu-built-ferry-lake-victoria": {
   "alerted": null,
   "big_sent": false,
@@ -8842,34 +9094,34 @@
  },
  "mississippi-river-tanker-allision": {
   "alerted": "2026-12-03T15:20:15+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T10:37:47+00:00",
-  "brk_score": 98,
+  "brk_at": "2026-12-03T17:21:20+00:00",
+  "brk_score": 100,
   "eff": 94,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "US Honours First Responders Who Saved Nearly 200 People After Tanker Sank River Cruise Ship",
    "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
    "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
    "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship",
    "32 hurt after tanker hits river cruise ship on Mississippi River",
-   "Mississippi River Collision Highlights Maritime Safety Concerns"
+   "Mississippi River Collision Highlights Maritime Safety Concerns",
+   "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T17:21:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnhwQVJnYm1RbFlYMWZ6cERmOU4wd1hDUFhBOUpGVW1yQWhFQTl3YVBKZlNyc1A0YzV0TGZ2NVJqU3V6dWZaOVBxNHBQaVVPb2VLNm10VkdzSllSUUpxQUw3NXhHTnJFblZ3c2NyeU1xOEhqMU5CQXNnWkVpOV91dkZ3ekdhell5dHZj?oc=5",
-   "published": "2026-12-03T14:00:57+00:00",
-   "title": "Mississippi River Collision Highlights Maritime Safety Concerns"
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
+   "published": "2026-12-03T15:08:59+00:00",
+   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River"
   },
-  "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdmQwZFZTSzJYcTVSRDVBYTFqUVAzRFd2VHMzX2hFLWJ0elduSDBXc2JibC1XcnRIQnZMV3Z3b3BiVXY3SnVlQW5NS2dOMHJlMV9kQUtOaVZRT19ranQxcVNFYXJRSVFHSWJ1OElrUHdLTjRNN3E1bm93WG1RTXdLUjA2RWlyU3Bfdy1wUVUxY1pVZDM5RGo3S3J1Wi1wSGlHS3pwaWEtRUxfREh2Qk5nd29xZ2xzTEsyVU5Ed0tDb0VJaUZyZlgxVXRoODdNXzgxb2NycUhIWGNlQ1o3dnRMUmVvWmVHTmFJaWZrV3owSGc3VnhjLUVUOFlDWFF3b0l4MXJzdmhKWm5zT19lbzFJcnJiZ0ZYd2MyeTN0eVVReWRnRE9XcnV0UVdhNlk0ZTF4Zml4dEZ0MWY3WUZmNGczckxEVklHV3VIWjJfNlNGVmE1aTBv?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
    "Atlantic Asphalt",
    "American Heritage"
   ],
-  "one_line": "Thirty-two people were injured after a tanker collided with a river cruise ship on the Mississippi River.",
+  "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
     "published": "2026-12-03T08:00:32+00:00",
@@ -8880,18 +9132,24 @@
     "published": "2026-12-03T14:00:57+00:00",
     "source": "The Log Newspaper",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:08:59+00:00",
+    "source": "KRCR",
+    "trade": false
    }
   ],
-  "score": 98,
+  "score": 100,
   "sources": [
    "Marine Insight",
    "NTD News",
    "Speaks Media",
    "WXLV",
-   "The Log Newspaper"
+   "The Log Newspaper",
+   "KRCR"
   ],
   "started": "2026-11-13T08:00:00+00:00",
-  "title": "32 hurt after tanker hits river cruise ship on Mississippi River",
+  "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
   "topic": "Tanker allision with river cruise ship",
   "us": true,
   "yt": [
@@ -11771,6 +12029,41 @@
   "topic": "Royal Caribbean China international guests",
   "us": false
  },
+ "royal-caribbean-luggage-tag-issue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWpzaEt2VmlGWEV5Sm1IanQ2NFpYZGg0YjVmRTVMaFBsSlJFVlczaldYb2VBcjA3aG42MkItVFpyQXJzZnRsSUpGT29TWHJqRXRQSjVIMGlrUVhmSDhITXpHbWpHSEN5RDRaTVhWTHBIVmNDS0ZLVk8zVjVkbHQ2WVEyNkdaRmVNU0hOOXZNUndoV2RrQmktbzZEc1BJaTJUS3NKV0s4SWxHNE9laDY0MVV4RXk?oc=5",
+   "published": "2026-12-03T16:15:26+00:00",
+   "title": "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWpzaEt2VmlGWEV5Sm1IanQ2NFpYZGg0YjVmRTVMaFBsSlJFVlczaldYb2VBcjA3aG42MkItVFpyQXJzZnRsSUpGT29TWHJqRXRQSjVIMGlrUVhmSDhITXpHbWpHSEN5RDRaTVhWTHBIVmNDS0ZLVk8zVjVkbHQ2WVEyNkdaRmVNU0hOOXZNUndoV2RrQmktbzZEc1BJaTJUS3NKV0s4SWxHNE9laDY0MVV4RXk?oc=5",
+  "names": [
+   "Royal Caribbean"
+  ],
+  "one_line": "Royal Caribbean warns guests of a technical issue causing incorrect luggage tags ahead of US sailings.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:15:26+00:00",
+    "source": "TheTravel",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "TheTravel"
+  ],
+  "title": "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings",
+  "topic": "Royal Caribbean luggage tag warning",
+  "us": true
+ },
  "royal-caribbean-passenger-overboard-footage": {
   "alerted": null,
   "big_sent": false,
@@ -13163,14 +13456,15 @@
    "Record-holder SS United States goes underwater on Florida's Gulf Coast",
    "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef",
    "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait",
-   "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef"
+   "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef",
+   "Opinion | The Great SS United States Lies in Davy Jones’s Locker"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-03T14:21:43+00:00",
+  "last_seen": "2026-12-03T17:21:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnI4WFpLXzdvbHZKamk1MV90UG5zWDJGYXJPUmhCQUZGTThjanhfWkhDbnJYZHJOWkFkc2otX3FxYms4SG5pMkE3WHR4QWY1ZXJjbHFDVlNaZW5lQVhmcGt1OFI5ZENjdTBlOW1FSVFWdHotWF8wVlNVTDlaVlp3c1p2UjgwdGw5VnRLNGttTXZ4NHZRQnVMTWpnODZLeFBQ?oc=5",
-   "published": "2026-12-03T14:05:57+00:00",
-   "title": "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW5Wd21HbExJc19HWjBJVTlKaFFxTTBwc0M2b04zM3lWdU1INHZrVnpNVDBLU0FBTTYzNWt2d0NwQWpLeVZpXzQwRE9VN25KS1Q5MklOYWJBWXFmQVljWlhqd2hSWFpJQnhFcXNyNUlyMC1wU1hUbVdUaTk0LXlrLXlfc0RmYUlzaUZ4dnJUNDVHSG1V?oc=5",
+   "published": "2026-12-03T16:09:00+00:00",
+   "title": "Opinion | The Great SS United States Lies in Davy Jones’s Locker"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -13179,13 +13473,13 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-03T04:42:05+00:00",
-    "source": "uPolitics",
+    "published": "2026-12-03T14:05:57+00:00",
+    "source": "The Log Newspaper",
     "trade": false
    },
    {
-    "published": "2026-12-03T14:05:57+00:00",
-    "source": "The Log Newspaper",
+    "published": "2026-12-03T16:09:00+00:00",
+    "source": "WSJ",
     "trade": false
    }
   ],
@@ -13193,7 +13487,8 @@
   "sources": [
    "KEYE",
    "uPolitics",
-   "The Log Newspaper"
+   "The Log Newspaper",
+   "WSJ"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -13992,6 +14287,39 @@
   "title": "Experience the Titanic’s secrets in Houston until January 2027",
   "topic": "Titanic immersive experience Houston",
   "us": true
+ },
+ "titanic-ocean-2027-trailer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T17:21:20+00:00",
+  "headlines": [
+   "Titanic Ocean 2027. Trailer"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtMWtWZjVocU1NNURkR2NFbm5OeEd2dkJlbVY0b19ic09QUUZJdzhmanQyUXVSdkRCTDM4bHBvd29XTnlWWGU3VDIyZ05zeVlkTGl2MXhpYnQwQnVtSE9KaVpaRnJHZ3ZzUGd1MkpIdEZXWkItenA2LUdyX3d2UQ?oc=5",
+   "published": "2026-12-03T11:59:14+00:00",
+   "title": "Titanic Ocean 2027. Trailer"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtMWtWZjVocU1NNURkR2NFbm5OeEd2dkJlbVY0b19ic09QUUZJdzhmanQyUXVSdkRCTDM4bHBvd29XTnlWWGU3VDIyZ05zeVlkTGl2MXhpYnQwQnVtSE9KaVpaRnJHZ3ZzUGd1MkpIdEZXWkItenA2LUdyX3d2UQ?oc=5",
+  "names": [],
+  "one_line": "A trailer has been released for a new cinematic project titled Titanic Ocean 2027.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:59:14+00:00",
+    "source": "www.kinoafisha.info",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "www.kinoafisha.info"
+  ],
+  "title": "Titanic Ocean 2027. Trailer",
+  "topic": "Titanic film trailer release",
+  "us": false
  },
  "titanic-sailor-missed-ship-pub": {
   "alerted": null,
@@ -15435,26 +15763,42 @@
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
    "Ultra-Luxury Cruise Gets Canceled Just Days Before Departure",
-   "Many crew members still stuck on the Villa Vie Odyssey"
+   "Many crew members still stuck on the Villa Vie Odyssey",
+   "This 78-year-old Retiree Sold Most of Her Belongings to Live at Sea—But Her $200,000 Cruise Dream Didn’t Last",
+   "Former central Illinois resident among hundreds kicked off ill-fated 'forever cruise'"
   ],
   "hot": "villa-vie-odyssey",
-  "last_seen": "2026-12-02T13:45:16+00:00",
-  "link": "https://insurancemarinenews.com/insurance-marine-news/many-crew-members-still-stuck-on-the-villa-vie-odyssey/",
-  "names": [],
-  "one_line": "Many crew members remain stuck aboard the residential cruise ship Villa Vie Odyssey.",
+  "last_seen": "2026-12-03T17:21:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPalRBR1RrMElGWnZSdHdXVlBCNy1waFU5TE1JR091T1VvYkJVMzMtVnFHRHBocVU1VlExQzl5dU1XQ1lMUUpiY1Ywck5objcyTU43MXA0OXo0UWRlejVlbU15ZEZ5WTlVM1VucjdJZVhOS2NCWkNJR19HeUNCQUc2aXNzTTJlekhEUEJYUU9kVVh6VXpPWHRpRWhTOTZMcXJ4dnBfUjBjenQ0TzdTZGR0Nk5JdDZjTTExREJYdkVxeUlrcnJaQkozUFNRN29tQUZHeUE?oc=5",
+   "published": "2026-12-03T15:34:21+00:00",
+   "title": "Former central Illinois resident among hundreds kicked off ill-fated 'forever cruise'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGoyWWZFaE9fOVJTUUFQNFV2M2wtREhPbFJxcDdFeDlZU0Vqb19vUzdiMHBmb0E3TFJWb1IxNU03T2ZSR0xjZFJGb3NIV0dzalJyTXRZbUZpVEM1a1lITWVhZDBQLVpoQkZpUy1QVTh1ejJ3ZExLZTQ3MkRoVzM5Q3hXX0FURkhXNV9tU3hwMmhnUWlmaWRlUWdkZE53VXJqV3JkUGhR?oc=5",
+  "names": [
+   "Villa Vie Odyssey"
+  ],
+  "one_line": "A retiree shares her experience after selling her belongings to live on a residential cruise ship that encountered major delays.",
   "recent": [
    {
-    "published": "2026-12-02T07:27:09+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
+    "published": "2026-12-03T13:28:00+00:00",
+    "source": "Travel + Leisure",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T15:34:21+00:00",
+    "source": "NPR Illinois",
+    "trade": false
    }
   ],
-  "score": 50,
+  "score": 70,
   "sources": [
    "AOL.com",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "Travel + Leisure",
+   "NPR Illinois"
   ],
-  "title": "Many crew members still stuck on the Villa Vie Odyssey",
+  "title": "This 78-year-old Retiree Sold Most of Her Belongings to Live at Sea—But Her $200,000 Cruise Dream Didn’t Last",
   "topic": "Ultra-luxury cruise cancelled",
   "us": true
  },
