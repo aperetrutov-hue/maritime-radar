@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 85,
    "reason": "Connected to naval defense surveillance and military contracting for the Royal Navy.",
    "title": "UK unveils plan to outsource Royal Navy submarine surveillance"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Turkey Responds as Russian Tanker and Ukrainian Grain Ship Ground"
   }
  ],
  "items": [
@@ -310,6 +315,41 @@
    "score": 20,
    "story": "carnival-grinchmas-cancellation",
    "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "washington-wildfires-disaster-declaration",
+   "title": "FEMA Aid Approved For Central And Eastern Washington Wildfire Survivors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hatteras-ocracoke-ferry-suspension",
+   "title": "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "amtrak-airo-trains-upgrade",
+   "title": "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "jack-and-rose-titanic-sports",
+   "title": "Jack and Rose: Titanic Sports Edition",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ghost-ship-memorial-altar-grace-cathedral",
+   "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar",
    "us": true
   }
  ],

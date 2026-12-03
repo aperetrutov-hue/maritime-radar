@@ -359,6 +359,39 @@
   "topic": "American Heritage Basketball",
   "us": true
  },
+ "amtrak-airo-trains-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T00:59:39+00:00",
+  "headlines": [
+   "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:59:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xeDRRdkVaaVJIVG85cDBETHVCTlNDcnNWWTNjR3VRNG4wQUlxdzE5RGZSNU9OLVpVOUxzdEtjSGJNbDNLeWpCNXR2alJSYkVmRXRuTVJsNC1lVkw30gFiQVVfeXFMTm0yVlBaQ240UnlLTGxYdVlhZDhKV1p6UmY1ZER4WHo4QzF4Q3k3T2VHQ1kwS0dRRGFTTkVfSHpGTkFzMUlFLVRidkVUZlBDQTZWRWU1bUNMbjYyOTNIY1J0Qmc?oc=5",
+   "published": "2026-12-02T22:56:33+00:00",
+   "title": "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xeDRRdkVaaVJIVG85cDBETHVCTlNDcnNWWTNjR3VRNG4wQUlxdzE5RGZSNU9OLVpVOUxzdEtjSGJNbDNLeWpCNXR2alJSYkVmRXRuTVJsNC1lVkw30gFiQVVfeXFMTm0yVlBaQ240UnlLTGxYdVlhZDhKV1p6UmY1ZER4WHo4QzF4Q3k3T2VHQ1kwS0dRRGFTTkVfSHpGTkFzMUlFLVRidkVUZlBDQTZWRWU1bUNMbjYyOTNIY1J0Qmc?oc=5",
+  "names": [],
+  "one_line": "New Amtrak Airo trains are set to introduce upgraded passenger seats, outlets, and Wi-Fi.",
+  "recent": [
+   {
+    "published": "2026-12-02T22:56:33+00:00",
+    "source": "FOX 29 Philadelphia",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi",
+  "topic": "Amtrak Airo trains upgrade",
+  "us": true
+ },
  "animal-abuse-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -3987,6 +4020,39 @@
   "topic": "Poker tournament win",
   "us": false
  },
+ "ghost-ship-memorial-altar-grace-cathedral": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T00:59:39+00:00",
+  "headlines": [
+   "Grace Cathedral Unveils Ghost Ship Memorial Altar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:59:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUpuSERHMzNfc3ZwU2JkNTNnODFoZk1vSUVUVGw2UTA1Wnp5R2pPeTJodWd3NmpUMVIwQ1FEMXpJUnJnSlNBeDQ0VFNJSGNyYlFTY2pCZ1ZzVmRnT3lwd2J6S2c5SElWcVBlQ1ZmMzNFMWx4NlhRNDRQVy0teWtvTHVEVmZ1SWFJRDdXdHdiSFE0Mlh3VzZsa1JRdXZXZjRxcDFlMDNiRVg?oc=5",
+   "published": "2026-12-03T00:53:46+00:00",
+   "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUpuSERHMzNfc3ZwU2JkNTNnODFoZk1vSUVUVGw2UTA1Wnp5R2pPeTJodWd3NmpUMVIwQ1FEMXpJUnJnSlNBeDQ0VFNJSGNyYlFTY2pCZ1ZzVmRnT3lwd2J6S2c5SElWcVBlQ1ZmMzNFMWx4NlhRNDRQVy0teWtvTHVEVmZ1SWFJRDdXdHdiSFE0Mlh3VzZsa1JRdXZXZjRxcDFlMDNiRVg?oc=5",
+  "names": [],
+  "one_line": "Grace Cathedral has unveiled a Ghost Ship memorial altar to honor victims of past tragedies.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:53:46+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar",
+  "topic": "Ghost Ship memorial altar",
+  "us": true
+ },
  "global-cruise-orderbook-update": {
   "alerted": null,
   "big_sent": false,
@@ -4237,14 +4303,15 @@
   "first_seen": "2026-12-02T22:18:18+00:00",
   "headlines": [
    "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
-   "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed"
+   "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed",
+   "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T22:48:31+00:00",
+  "last_seen": "2026-12-03T00:59:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
-   "published": "2026-12-02T21:25:52+00:00",
-   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling"
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVRXRXpNdm5qSnNfLTdKajU5U3AwWElqcjFzYjZ3VEgwenk4elo0dENZT2dBQUVfVGtRZTl2emN6X0dzckstZjVqaXg2VVZzclY0U2dTQmRtWXhFTHMxc1dUby1oUl9iemVQMXpoaFo3cWQzMUszR29aV0tGWnhCenN0ckpTVzFqVU9qZUFoVThEb0FDMnZUNWFRbUJKeGZxRjNwZFd3ZGE0cXdYQ1ZwbDNKVXdtdVA5V2s5WlVtMFFxamxsRG5JRzB2QXh6UTJrUHJCNjVUcXlFRHc?oc=5",
+   "published": "2026-12-02T23:25:39+00:00",
+   "title": "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
   "names": [],
@@ -4259,12 +4326,18 @@
     "published": "2026-12-02T16:26:12+00:00",
     "source": "WNCT",
     "trade": false
+   },
+   {
+    "published": "2026-12-02T23:25:39+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "WAVY.com",
-   "WNCT"
+   "WNCT",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
   "topic": "Hatteras Ocracoke ferry suspension",
@@ -4995,6 +5068,39 @@
   "title": "Italy Fines Netflix 420000 Euros Over Michelangelo David Scene",
   "topic": "Italy fines Netflix over David scene",
   "us": false
+ },
+ "jack-and-rose-titanic-sports": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T00:59:39+00:00",
+  "headlines": [
+   "Jack and Rose: Titanic Sports Edition"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:59:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEX2hJYVNIaHJ0WG9hdl95eFA4dUQxVHNyejZjbGMtNDJMZXBsekw1ZzNhNkJTMFBhdVAyMFU0dmVsYXRHdzBFSXB1Z19Vc3I2R3BRMTVOcEpmc0hwdlFtaGhHTXBQOGVPSHI5SUZuNjMwTDU1SUdKZmFQNjExdw?oc=5",
+   "published": "2026-12-03T00:37:00+00:00",
+   "title": "Jack and Rose: Titanic Sports Edition"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEX2hJYVNIaHJ0WG9hdl95eFA4dUQxVHNyejZjbGMtNDJMZXBsekw1ZzNhNkJTMFBhdVAyMFU0dmVsYXRHdzBFSXB1Z19Vc3I2R3BRMTVOcEpmc0hwdlFtaGhHTXBQOGVPSHI5SUZuNjMwTDU1SUdKZmFQNjExdw?oc=5",
+  "names": [],
+  "one_line": "A sports media feature humorously reimagines Titanic characters Jack and Rose in a sports edition.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:37:00+00:00",
+    "source": "TSN",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "TSN"
+  ],
+  "title": "Jack and Rose: Titanic Sports Edition",
+  "topic": "Titanic sports edition feature",
+  "us": true
  },
  "jan-de-nul-cable-vessel": {
   "alerted": null,
@@ -10444,14 +10550,15 @@
   "breaking": false,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "Trump approves disaster declaration for devastating WA wildfires"
+   "Trump approves disaster declaration for devastating WA wildfires",
+   "FEMA Aid Approved For Central And Eastern Washington Wildfire Survivors"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T22:48:31+00:00",
+  "last_seen": "2026-12-03T00:59:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR0Z4Z1ZxX3RnRlRFcGFXYXNkV21NelIwSTB4RDVGYXVESGdydlRBTVFmdG10emtwRXQzdk04QUd5ZUFhWlBGYmhnTWowWEpYc29uRk5IRjdnSktNbm53clpOWEhWY2l0MUE5eHZIQ21QY1hnMGc?oc=5",
-   "published": "2026-12-02T22:15:36+00:00",
-   "title": "Trump approves disaster declaration for devastating WA wildfires"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfSkcweGlwcURIdTVuRjIzSXF4YVdyaEROdFpHUW5YNjhEbzNYbk1hNmhvcXBMYm5DZEFkcGNhQkN1eVdEY19Dc2czYlJrdDRFV1NXYlFoTHI2eE1VTERVQ2JpNzNjYnktRFU5VnZGZjBkR1d4?oc=5",
+   "published": "2026-12-03T00:10:31+00:00",
+   "title": "FEMA Aid Approved For Central And Eastern Washington Wildfire Survivors"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR0Z4Z1ZxX3RnRlRFcGFXYXNkV21NelIwSTB4RDVGYXVESGdydlRBTVFmdG10emtwRXQzdk04QUd5ZUFhWlBGYmhnTWowWEpYc29uRk5IRjdnSktNbm53clpOWEhWY2l0MUE5eHZIQ21QY1hnMGc?oc=5",
   "names": [],
@@ -10461,11 +10568,17 @@
     "published": "2026-12-02T22:15:36+00:00",
     "source": "MyNorthwest.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T00:10:31+00:00",
+    "source": "NewsRadio 560 KPQ",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "MyNorthwest.com"
+   "MyNorthwest.com",
+   "NewsRadio 560 KPQ"
   ],
   "title": "Trump approves disaster declaration for devastating WA wildfires",
   "topic": "Washington wildfires disaster declaration",
