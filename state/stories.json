@@ -1053,19 +1053,19 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "MAIB links Solent container loss to pre-arrival unlashing",
    "Containers partly unsecured before 16 lost at sea",
    "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
    "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
    "Containers lost after crew loosened lashings at sea to save time",
-   "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report"
+   "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
+   "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:12:16+00:00",
+  "last_seen": "2026-12-03T15:20:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVng5azJLMjZTdlZDc3duSTRXYUE4aE1UcC1NS1ZacnFtRExtcHNYczhobndUSVVLZjVGTW1xNVQ0QUVJb3dETnZ3VDJOREgxMFRPS0RUYkp4WVpibkczN1FYLWphN3o3VFh2SG5ZYmZoYWk4dGNZUjg0T2NySGVnT0RqSW15S3E1MlY1R3lyN3lzckJUbElIUFVQX3hlX1BVSi1vRkJTQUhkUjVHemZTb0t5bFBqSV8xSEE?oc=5",
-   "published": "2026-12-03T13:11:07+00:00",
-   "title": "Containers lost after crew loosened lashings at sea to save time"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1BQUkNYU2s3ZjJqTklEZmYtYlA3eDZiWkFXZ19xXzdWWUZGZllqSlREa3RQQTRLUE9wMjdHNDl5OGFlUEtzRWRXTUl4bUNvbnlVSENMWVcxUUFYSzBFRm83TElrVHA1dHVBWU1heVNySTliaDNmNS1Ud2FWSk54eVFB?oc=5",
+   "published": "2026-12-03T15:05:15+00:00",
+   "title": "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?"
   },
   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
   "names": [
@@ -1102,6 +1102,11 @@
     "published": "2026-12-03T09:53:32+00:00",
     "source": "BBC",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:05:15+00:00",
+    "source": "Diplomacy and Law",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1113,7 +1118,8 @@
    "cwibc.co.id",
    "SuaraGarut.ID",
    "TradeWinds News",
-   "BBC"
+   "BBC",
+   "Diplomacy and Law"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -1599,6 +1605,39 @@
   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
   "topic": "Nuclear submarine collides with tanker",
   "us": false
+ },
+ "broward-animal-cruelty-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "Broward couple arrested after 6 dogs found starving, deputies say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZmR2ZKMWNtTGJQVWVaNGw1WGhKSi1PQmViaFJZVGtTVzhyWGpkOElMSWRBLWxuMlc1TFVET24wLXR3cVR5VTU3cXZjVWZDV0xFM1dZNHBIT21UTHZFMDlZMFpNWGxZVWNMN3IxalF4ZVJ2SHRWcVBOckpac1RzNlNhSGNnV281U1lxUTM2aFRPajA3ZlgtYWF5THJlNGhaZ1Fn?oc=5",
+   "published": "2026-12-03T14:59:00+00:00",
+   "title": "Broward couple arrested after 6 dogs found starving, deputies say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZmR2ZKMWNtTGJQVWVaNGw1WGhKSi1PQmViaFJZVGtTVzhyWGpkOElMSWRBLWxuMlc1TFVET24wLXR3cVR5VTU3cXZjVWZDV0xFM1dZNHBIT21UTHZFMDlZMFpNWGxZVWNMN3IxalF4ZVJ2SHRWcVBOckpac1RzNlNhSGNnV281U1lxUTM2aFRPajA3ZlgtYWF5THJlNGhaZ1Fn?oc=5",
+  "names": [],
+  "one_line": "A Florida couple has been arrested after deputies discovered several starving dogs.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:59:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Broward couple arrested after 6 dogs found starving, deputies say",
+  "topic": "Animal cruelty arrest in Broward",
+  "us": true
  },
  "buenavista-judicial-release": {
   "alerted": null,
@@ -5795,6 +5834,41 @@
   "topic": "Hambantota port RoRo market growth",
   "us": false
  },
+ "hapag-lloyd-europa-2-atrium": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-unveils-redesigned-atrium-for-europa-2/",
+   "published": "2026-12-03T15:05:45+00:00",
+   "title": "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-unveils-redesigned-atrium-for-europa-2/",
+  "names": [
+   "Europa 2"
+  ],
+  "one_line": "Hapag-Lloyd Cruises announced a redesigned atrium for the luxury cruise ship Europa 2 ahead of its Singapore drydock.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:05:45+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2",
+  "topic": "Europa 2 atrium redesign",
+  "us": false
+ },
  "harare-mutare-road-crash": {
   "alerted": null,
   "big_sent": false,
@@ -6995,6 +7069,41 @@
   ],
   "title": "Off-duty NYPD Det. Jason Schreckenstein, of Long Island, killed in crash with tractor trailer",
   "topic": "Fatal highway vehicle crash",
+  "us": true
+ },
+ "jersey-shore-uscg-helicopter-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T15:20:15+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSW5UWGhQZDRxTkxER3Q0QmxaaEg1bjhtbTlKLXpFRXh1eU9JRHlOblgwVF9XTzFUV0pTeHdOMG1jTmlyRVVkZ29hX21nN3hGcndEbE9FQ2VnZGdUUHpzWnIwMjJXYXlkdmZQaTRRZGZackxGWGlLWlpKTmpmN3IxLTZUVTBORzRVdXRweWdveEZXbHhPb05EWFNnMzZmTHpnMmFGa1lUNUdnbzN6UkJPWg?oc=5",
+   "published": "2026-12-03T15:09:00+00:00",
+   "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSW5UWGhQZDRxTkxER3Q0QmxaaEg1bjhtbTlKLXpFRXh1eU9JRHlOblgwVF9XTzFUV0pTeHdOMG1jTmlyRVVkZ29hX21nN3hGcndEbE9FQ2VnZGdUUHpzWnIwMjJXYXlkdmZQaTRRZGZackxGWGlLWlpKTmpmN3IxLTZUVTBORzRVdXRweWdveEZXbHhPb05EWFNnMzZmTHpnMmFGa1lUNUdnbzN6UkJPWg?oc=5",
+  "names": [],
+  "one_line": "A 4 a.m. mayday call triggered a Coast Guard helicopter rescue operation off the Jersey Shore.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:09:00+00:00",
+    "source": "NJ.com",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "NJ.com"
+  ],
+  "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
+  "topic": "Coast Guard helicopter rescue",
   "us": true
  },
  "jiaolong-deep-sea-dive-cook-islands": {
@@ -8377,7 +8486,7 @@
   "us": true
  },
  "mississippi-river-tanker-allision": {
-  "alerted": null,
+  "alerted": "2026-12-03T15:20:15+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-03T10:37:47+00:00",
@@ -8389,15 +8498,16 @@
    "New Orleans Honors First Responders Who Saved Passengers After Tanker Hit River Cruise Boat",
    "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
    "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship",
-   "32 hurt after tanker hits river cruise ship on Mississippi River"
+   "32 hurt after tanker hits river cruise ship on Mississippi River",
+   "Mississippi River Collision Highlights Maritime Safety Concerns"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T15:20:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdmQwZFZTSzJYcTVSRDVBYTFqUVAzRFd2VHMzX2hFLWJ0elduSDBXc2JibC1XcnRIQnZMV3Z3b3BiVXY3SnVlQW5NS2dOMHJlMV9kQUtOaVZRT19ranQxcVNFYXJRSVFHSWJ1OElrUHdLTjRNN3E1bm93WG1RTXdLUjA2RWlyU3Bfdy1wUVUxY1pVZDM5RGo3S3J1Wi1wSGlHS3pwaWEtRUxfREh2Qk5nd29xZ2xzTEsyVU5Ed0tDb0VJaUZyZlgxVXRoODdNXzgxb2NycUhIWGNlQ1o3dnRMUmVvWmVHTmFJaWZrV3owSGc3VnhjLUVUOFlDWFF3b0l4MXJzdmhKWm5zT19lbzFJcnJiZ0ZYd2MyeTN0eVVReWRnRE9XcnV0UVdhNlk0ZTF4Zml4dEZ0MWY3WUZmNGczckxEVklHV3VIWjJfNlNGVmE1aTBv?oc=5",
-   "published": "2026-12-03T08:00:32+00:00",
-   "title": "32 hurt after tanker hits river cruise ship on Mississippi River"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnhwQVJnYm1RbFlYMWZ6cERmOU4wd1hDUFhBOUpGVW1yQWhFQTl3YVBKZlNyc1A0YzV0TGZ2NVJqU3V6dWZaOVBxNHBQaVVPb2VLNm10VkdzSllSUUpxQUw3NXhHTnJFblZ3c2NyeU1xOEhqMU5CQXNnWkVpOV91dkZ3ekdhell5dHZj?oc=5",
+   "published": "2026-12-03T14:00:57+00:00",
+   "title": "Mississippi River Collision Highlights Maritime Safety Concerns"
   },
   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdmQwZFZTSzJYcTVSRDVBYTFqUVAzRFd2VHMzX2hFLWJ0elduSDBXc2JibC1XcnRIQnZMV3Z3b3BiVXY3SnVlQW5NS2dOMHJlMV9kQUtOaVZRT19ranQxcVNFYXJRSVFHSWJ1OElrUHdLTjRNN3E1bm93WG1RTXdLUjA2RWlyU3Bfdy1wUVUxY1pVZDM5RGo3S3J1Wi1wSGlHS3pwaWEtRUxfREh2Qk5nd29xZ2xzTEsyVU5Ed0tDb0VJaUZyZlgxVXRoODdNXzgxb2NycUhIWGNlQ1o3dnRMUmVvWmVHTmFJaWZrV3owSGc3VnhjLUVUOFlDWFF3b0l4MXJzdmhKWm5zT19lbzFJcnJiZ0ZYd2MyeTN0eVVReWRnRE9XcnV0UVdhNlk0ZTF4Zml4dEZ0MWY3WUZmNGczckxEVklHV3VIWjJfNlNGVmE1aTBv?oc=5",
   "names": [
@@ -8410,6 +8520,11 @@
     "published": "2026-12-03T08:00:32+00:00",
     "source": "WXLV",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T14:00:57+00:00",
+    "source": "The Log Newspaper",
+    "trade": false
    }
   ],
   "score": 98,
@@ -8417,7 +8532,8 @@
    "Marine Insight",
    "NTD News",
    "Speaks Media",
-   "WXLV"
+   "WXLV",
+   "The Log Newspaper"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "32 hurt after tanker hits river cruise ship on Mississippi River",
@@ -9989,14 +10105,15 @@
   "first_seen": "2026-12-03T11:26:17+00:00",
   "headlines": [
    "Panama Canal sets 49-foot draft limit following record-low rainfall",
-   "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November"
+   "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
+   "Panama Canal cuts max draft for Neopanamaxes to 49 ft"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:12:16+00:00",
+  "last_seen": "2026-12-03T15:20:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTZYQm1PdmdjVGh2VlJZS1NaUGt6VXFoWjUxLTIyaFlDT19RaU1RTW5RTjAtekZVVUdNTFJndlZ3NXloVVpLMGJEQ3JHMlJBZFgwTDNlUGp0Vm14QjBoX0Y5dVlEY0I2NndzVlBHeTFxSHFDRWVLZk1RUTJGWmlBMXpNc0g5ekxzS3FQZzlzdW15dUh0TVFvQ2V5Q2k3YnljR04tQjln?oc=5",
-   "published": "2026-12-03T12:29:32+00:00",
-   "title": "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWxQQkZlTTFTbzAyUmFseVdtNWhDcHlrQTYxUlJiTmlKbVoxZXkta01nZVlJRG03dGlHX2FwRE1NNmdYcHdrM2pWSGlUTERCTFdBeE5fX3lFem9qc2ZHRDN2VXBfQXhaYW5zYi1QZE5CYjdQbHhUWTdadGN2ZXJDSHdJZGsxREJlYkEzeGtTZWtxSmJNWXl3TUVWSXQ?oc=5",
+   "published": "2026-12-03T15:05:36+00:00",
+   "title": "Panama Canal cuts max draft for Neopanamaxes to 49 ft"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
   "names": [],
@@ -10011,12 +10128,18 @@
     "published": "2026-12-03T12:29:32+00:00",
     "source": "Container Management",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:05:36+00:00",
+    "source": "Quantum Commodity Intelligence",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Container News",
-   "Container Management"
+   "Container Management",
+   "Quantum Commodity Intelligence"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -11458,6 +11581,39 @@
   ],
   "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
   "topic": "Coast Guard aircraft rescue",
+  "us": true
+ },
+ "saronic-port-alpha-pemamek": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/saronic-turns-pemamek-m-automation-job-544777",
+   "published": "2026-12-03T14:40:22+00:00",
+   "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha"
+  },
+  "link": "https://www.marinelink.com/news/saronic-turns-pemamek-m-automation-job-544777",
+  "names": [],
+  "one_line": "Saronic has awarded a $60 million automation contract for its new shipyard in Brownsville, Texas.",
+  "recent": [
+   {
+    "published": "2026-12-03T14:40:22+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha",
+  "topic": "Port Alpha shipyard automation",
   "us": true
  },
  "scenic-emerald-rhine-danube-resume": {
@@ -13665,6 +13821,39 @@
   "topic": "Turkish CMAL ferries delivery",
   "us": false
  },
+ "tv-news-helicopter-crash-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "Family Files Lawsuit in Fatal TV News Helicopter Crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhIbmRxZnA0b2FfMVRPLURUckhxb0xWcjN2S3dJRWJ2UnFncW9sbkFrZE5KWkVPb0phY1ZyVUJyalFlVnVHSmpPakEycmlreGEyZmxVMk5FZmZyWmFuNWxqOXpFSm1hTmEzOGlDaVJqaldxdmZIMXdmRW5ZenBtYXNYTHJxRDRs?oc=5",
+   "published": "2026-12-03T15:00:00+00:00",
+   "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhIbmRxZnA0b2FfMVRPLURUckhxb0xWcjN2S3dJRWJ2UnFncW9sbkFrZE5KWkVPb0phY1ZyVUJyalFlVnVHSmpPakEycmlreGEyZmxVMk5FZmZyWmFuNWxqOXpFSm1hTmEzOGlDaVJqaldxdmZIMXdmRW5ZenBtYXNYTHJxRDRs?oc=5",
+  "names": [],
+  "one_line": "A family has filed a lawsuit following a fatal television news helicopter crash.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:00:00+00:00",
+    "source": "FLYING Magazine",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "FLYING Magazine"
+  ],
+  "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash",
+  "topic": "TV news helicopter crash lawsuit",
+  "us": true
+ },
  "uc-berkeley-campus-death": {
   "alerted": null,
   "big_sent": false,
@@ -14830,6 +15019,39 @@
   "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
   "topic": "Containers wash up on beach",
   "us": false
+ },
+ "western-states-storm-cleanup": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T15:20:15+00:00",
+  "headlines": [
+   "Western states clean up from deadly storms"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T15:20:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFQmdwel9WXy1URmxBMTlYTEtwR1NQcGo2SmhKanBDMzhfZmNrMWhRUEQwTmpVanRpRWhSTE5pTmJ2RnNNRXp1UFRxOWpxeUxlQWQwYkQwVVhhWUdfWFRjTVIwM2pacUhiVjFzdkgxLTIxekE0SEFWV0VvM2VpZw?oc=5",
+   "published": "2026-12-03T12:06:00+00:00",
+   "title": "Western states clean up from deadly storms"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFQmdwel9WXy1URmxBMTlYTEtwR1NQcGo2SmhKanBDMzhfZmNrMWhRUEQwTmpVanRpRWhSTE5pTmJ2RnNNRXp1UFRxOWpxeUxlQWQwYkQwVVhhWUdfWFRjTVIwM2pacUhiVjFzdkgxLTIxekE0SEFWV0VvM2VpZw?oc=5",
+  "names": [],
+  "one_line": "Western US states are cleaning up from a series of deadly storms.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:06:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Western states clean up from deadly storms",
+  "topic": "Western states storm cleanup",
+  "us": true
  },
  "wexford-river-car-rescue": {
   "alerted": null,

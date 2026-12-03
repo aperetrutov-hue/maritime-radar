@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -28,6 +28,13 @@
    "time": "2026-12-03T07:43:01+00:00",
    "title": "Russian vessel hits bridge in Dardanelles",
    "topic": "Tanker hits bridge and grounds"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnhwQVJnYm1RbFlYMWZ6cERmOU4wd1hDUFhBOUpGVW1yQWhFQTl3YVBKZlNyc1A0YzV0TGZ2NVJqU3V6dWZaOVBxNHBQaVVPb2VLNm10VkdzSllSUUpxQUw3NXhHTnJFblZ3c2NyeU1xOEhqMU5CQXNnWkVpOV91dkZ3ekdhell5dHZj?oc=5",
+   "story": "mississippi-river-tanker-allision",
+   "time": "2026-12-03T15:20:15+00:00",
+   "title": "Mississippi River Collision Highlights Maritime Safety Concerns",
+   "topic": "Mississippi River collision safety"
   }
  ],
  "blocked": [
@@ -1987,6 +1994,69 @@
    "story": "kairos-tanker-sailor-rescue-sozopol",
    "title": "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-klipper-container-loss",
+   "title": "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tv-news-helicopter-crash-lawsuit",
+   "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "western-states-storm-cleanup",
+   "title": "Western states clean up from deadly storms",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal cuts max draft for Neopanamaxes to 49 ft",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "broward-animal-cruelty-arrest",
+   "title": "Broward couple arrested after 6 dogs found starving, deputies say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hapag-lloyd-europa-2-atrium",
+   "title": "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "saronic-port-alpha-pemamek",
+   "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Mississippi River Collision Highlights Maritime Safety Concerns",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "jersey-shore-uscg-helicopter-rescue",
+   "title": "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
+   "us": true
   }
  ],
  "morning_sent": true,
