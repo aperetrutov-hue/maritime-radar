@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 65,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2482,6 +2482,34 @@
    "score": 65,
    "story": "villa-vie-odyssey",
    "title": "Former central Illinois resident among hundreds kicked off ill-fated 'forever cruise'",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kansas-city-minivan-suv-crash",
+   "title": "Driver dies after minivan collides head-on with SUV in Kansas City Northland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane crashes into home in Kaufman County and bursts into flames, killing 2 on board",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
    "us": true
   }
  ],
