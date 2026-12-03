@@ -5636,15 +5636,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
    "Royal Caribbean Refused to Show Wife Footage of Husband Going Overboard",
    "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard",
    "Savannah firefighter dies after falling overboard on Royal Caribbean cruise",
    "Savannah firefighter dies after reportedly falling from cruise ship",
-   "Georgia Firefighter Disappears Overboard From Cruise Ship"
+   "Georgia Firefighter Disappears Overboard From Cruise Ship",
+   "A Georgia Firefighter Mysteriously Went Overboard on a Thanksgiving Cruise. Now His Wife Is Demanding Answers"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T22:46:56+00:00",
+  "last_seen": "2026-12-03T23:25:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DMzAwYUFDRzJkUmZIYXVqenRLZnpRQm51YU1Zd1VZd2N4anFzc25PYWFxQkhXZWtzdmE3ZnA0dWlIbmZUUy1mVlI4VjhIYXpoRUt4R09aQk1iUnJBaVJ6ZFdQNHU5dmFtanlrMGZlYkR5c3JCcVlITW5n?oc=5",
    "published": "2026-12-03T22:08:00+00:00",
@@ -5732,13 +5732,13 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T11:24:25+00:00",
-    "source": "WSAV-TV",
+    "published": "2026-12-03T22:08:00+00:00",
+    "source": "SuaraGarut.ID",
     "trade": false
    },
    {
-    "published": "2026-12-03T22:08:00+00:00",
-    "source": "SuaraGarut.ID",
+    "published": "2026-12-03T21:34:16+00:00",
+    "source": "People.com",
     "trade": false
    }
   ],
@@ -6348,6 +6348,39 @@
   "title": "Gale-force winds disrupt ferry services across Greece",
   "topic": "Gale-force winds disrupt Greek ferries",
   "us": false
+ },
+ "gales-of-november-1905-storm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T23:25:39+00:00",
+  "headlines": [
+   "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:25:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzZWWFpvQ1hLNUdvQlJNQWFaYVI0UzJwNkQ1ekprMWlFU3dzYUpSZDhrTDhkZDJ3a2hDN18wdkJmWDNCekk1b252WS00Nms3c2Q2ZG93SFdhd0JHaFMxMTE1MTNUZEpCYlN3aU9JWUQ5c01OMDlxS0lvQ2VoTk93Y00zNEROMURBQjRhN1VGNHVxZDljbXfSAZYBQVVfeXFMT1c2Vlhab0NYSzVHb0JSTUFhWmFSNFMycDZENXpKazFpRVN3c2FKUmQ4a0w4ZGQyd2toQzdfMHZCZlgzQnpJNW9udlktNDZrN3NkNmRvd0hXYXdCR2hTMTExNTEzVGRKQmJTd2lPSVlEOXNNTjA5cUtJb0NlaE5Pd2NNMzRETjFEQUI0YTdVRjR1cWQ5Y213?oc=5",
+   "published": "2026-12-03T15:58:43+00:00",
+   "title": "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzZWWFpvQ1hLNUdvQlJNQWFaYVI0UzJwNkQ1ekprMWlFU3dzYUpSZDhrTDhkZDJ3a2hDN18wdkJmWDNCekk1b252WS00Nms3c2Q2ZG93SFdhd0JHaFMxMTE1MTNUZEpCYlN3aU9JWUQ5c01OMDlxS0lvQ2VoTk93Y00zNEROMURBQjRhN1VGNHVxZDljbXfSAZYBQVVfeXFMT1c2Vlhab0NYSzVHb0JSTUFhWmFSNFMycDZENXpKazFpRVN3c2FKUmQ4a0w4ZGQyd2toQzdfMHZCZlgzQnpJNW9udlktNDZrN3NkNmRvd0hXYXdCR2hTMTExNTEzVGRKQmJTd2lPSVlEOXNNTjA5cUtJb0NlaE5Pd2NNMzRETjFEQUI0YTdVRjR1cWQ5Y213?oc=5",
+  "names": [],
+  "one_line": "A look back at the historic November 1905 storm that destroyed 29 ships and claimed 36 sailors.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:58:43+00:00",
+    "source": "NewsNation",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "NewsNation"
+  ],
+  "title": "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors",
+  "topic": "1905 storm shipwrecks retrospective",
+  "us": true
  },
  "galveston-wharves-terminal": {
   "alerted": null,
@@ -7933,6 +7966,39 @@
   "topic": "Invictus Yachts owner enters maxi RIBs",
   "us": false
  },
+ "inwood-gasoline-spill-cleanup": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T23:25:39+00:00",
+  "headlines": [
+   "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:25:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMy1aaVBhX3NMUzk3NE9YNkRCMDNXY3BESXY4X2VPTHAzZDJtZDR4emhYRDIxb0JmTGZzUFRxaVBCTmMweDIzVTN6Mi03ZnNITFVVdUU3WHJFSWR2SGVBUXQ5ZUlmR09QNFFqWXNYREp1XzV6ZG05SGYzWUlZcjVrZlNnWmtQVDNnVXdvNGlYY2ZHaHVyZEVxa29kakI0YUNiakNkdEYwaXktcWFadEdF?oc=5",
+   "published": "2026-12-03T22:13:18+00:00",
+   "title": "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMy1aaVBhX3NMUzk3NE9YNkRCMDNXY3BESXY4X2VPTHAzZDJtZDR4emhYRDIxb0JmTGZzUFRxaVBCTmMweDIzVTN6Mi03ZnNITFVVdUU3WHJFSWR2SGVBUXQ5ZUlmR09QNFFqWXNYREp1XzV6ZG05SGYzWUlZcjVrZlNnWmtQVDNnVXdvNGlYY2ZHaHVyZEVxa29kakI0YUNiakNkdEYwaXktcWFadEdF?oc=5",
+  "names": [],
+  "one_line": "The DEC completed emergency cleanup of an Inwood gasoline spill from an overturned tanker truck.",
+  "recent": [
+   {
+    "published": "2026-12-03T22:13:18+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains",
+  "topic": "Inwood gasoline spill cleanup",
+  "us": true
+ },
  "inwood-gasoline-tanker-rollover": {
   "alerted": null,
   "big_sent": false,
@@ -9381,6 +9447,33 @@
   "title": "Man charged with vehicular homicide for I-80 crash",
   "topic": "Vehicular homicide highway crash charge",
   "us": true
+ },
+ "man-in-intensive-care-van-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T23:25:39+00:00",
+  "headlines": [
+   "Man 18 in intensive care after van crash weeks before Christmas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:25:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXJ3TUdrZU5YRV9UZXprWGNHTmF2UFBmbklaTXVIZl9zZkJTanVTMFQwSnA0clJzMVpzSDR2UjVFYzNoUFpVbHE0VVZHQ0xkLVdSM2dyV05rN19weUhOeVVXdW9JWW9kYWQ5cUt1Y1V3bnFUN2F4SjNpSDNSTzNsdVROVQ?oc=5",
+   "published": "2026-12-03T10:42:20+00:00",
+   "title": "Man 18 in intensive care after van crash weeks before Christmas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXJ3TUdrZU5YRV9UZXprWGNHTmF2UFBmbklaTXVIZl9zZkJTanVTMFQwSnA0clJzMVpzSDR2UjVFYzNoUFpVbHE0VVZHQ0xkLVdSM2dyV05rN19weUhOeVVXdW9JWW9kYWQ5cUt1Y1V3bnFUN2F4SjNpSDNSTzNsdVROVQ?oc=5",
+  "names": [],
+  "one_line": "An 18-year-old man is in intensive care following a van crash weeks before Christmas.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NeedToKnow.co.uk"
+  ],
+  "title": "Man 18 in intensive care after van crash weeks before Christmas",
+  "topic": "Van crash injury",
+  "us": false
  },
  "man-pleads-for-boat-fire": {
   "alerted": null,
@@ -11864,10 +11957,11 @@
    "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
    "Panama Canal cuts max draft for Neopanamaxes to 49 ft",
    "Panama Canal to adjust Neopanamax draft limit following record low November rainfall",
-   "Panama Canal to lower draft limits on 27 December after dryest November on record"
+   "Panama Canal to lower draft limits on 27 December after dryest November on record",
+   "Panama Canal sets 49-foot Neopanamax draft limit after record low rainfall"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T21:48:54+00:00",
+  "last_seen": "2026-12-03T23:25:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJkcVozM2ZLTEwxLVAtcXhRRG1WOThvako0aDBuVS12MG5sVFEwcUVaSWFVR2NLbXgxdkkxaGl6QktDX2RQVV9jSWRXZ3FFQmhqb1NqQUJQQW4xZHh3VE5EZkw3ZUVneTVQaVlTTER0Uk93YjZfcV9kX0lSdmxmTmhmMW51cWFJMjVDUDlLOWozczFfajRwRVB2MGlxeWZVNm5VZ2JBSlE2WkxkdklIS2Y1RHR1ZFJJaDFwekh0eF8zMFl1TnVpYzEtTm5DWmVHdktfUEtVdVVqSEUtMEE?oc=5",
    "published": "2026-12-03T21:39:58+00:00",
@@ -11877,11 +11971,6 @@
   "names": [],
   "one_line": "The Panama Canal sets a 49-foot draft limit following record-low rainfall.",
   "recent": [
-   {
-    "published": "2026-12-03T11:00:34+00:00",
-    "source": "Container News",
-    "trade": false
-   },
    {
     "published": "2026-12-03T12:29:32+00:00",
     "source": "Container Management",
@@ -11901,6 +11990,11 @@
     "published": "2026-12-03T21:39:58+00:00",
     "source": "ICIS",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:13:00+00:00",
+    "source": "Portnews",
+    "trade": false
    }
   ],
   "score": 45,
@@ -11909,7 +12003,8 @@
    "Container Management",
    "Quantum Commodity Intelligence",
    "ship.energy",
-   "ICIS"
+   "ICIS",
+   "Portnews"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -14185,10 +14280,11 @@
   "breaking": false,
   "first_seen": "2026-12-03T21:19:43+00:00",
   "headlines": [
-   "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths"
+   "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths",
+   "Community mourns Barnegat officer, 2 children killed in Ocean County shooting rampage"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T21:19:43+00:00",
+  "last_seen": "2026-12-03T23:25:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXZDA0VGdsLVlxSEg4YmtPTGJlRHVxSWhOQS1hUFRnWEVnOVcxTHEyRVlDeUlLZVJ3aFJIM0dJeWh1WHBGYU5SMzFKbF9Na1c2MzVvb3dyeWgxQUpjNlV2NXJ0LUtaTXlxYU9xZHFsRmJmNXpBdGNvRnpiOHFzTWx6VmZFVGg5S1Z3UlpEVjRXQVdJOTJxaXdjNVgwVkt0cUluLUdNV0VfNTBkLWRNTldyS0dwYWtCQWViTXR5RjBiZ3hFRndfYndEMG5SVi1KTkRKdlZYUFBoM0Iy?oc=5",
    "published": "2026-12-03T14:24:05+00:00",
@@ -14206,7 +14302,8 @@
   ],
   "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "FOX 29 Philadelphia"
   ],
   "title": "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths",
   "topic": "Children drowning investigation",
@@ -14275,29 +14372,24 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship",
    "Cubans scramble to recover goods from sunken container ship",
    "Shipwreck off Cuba brings beach scavenging amid deep economic crisis",
    "Cubans Travel Up to 90 Miles to Recover Goods From Sunken Cargo Ship Amid Economic Crisis: Report",
    "Cubans collect food and goods from sunken cargo ship",
-   "Cubans Scour Beaches After Containership Sinks"
+   "Cubans Scour Beaches After Containership Sinks",
+   "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T21:29:23+00:00",
+  "last_seen": "2026-12-03T23:25:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
-   "published": "2026-12-03T21:17:46+00:00",
-   "title": "Cubans Scour Beaches After Containership Sinks"
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdFFrYlJkU2JQcEFaczQ3c3B5WVRDNVRrV0hSLURUa0ZMb2R1YUNhdmI3N2VJN01CUVF0LUZQWk9mUnFkNVNteFhKWTBxQ3hSUHJNelhIaVJycWc1LWlwa0tRMnhHcGdPYm1yV0pSX0w5Q25rRlZBREtIZ2VUcWZzZmdneGpCanhsOGFCaFFlalp0cklyTGNYS1FqcFFWdU1zWXQ4bHBMTUdyV1lUSGgtQnRMa1dFV3ZKVHJYWkYwVFpKcDBnbkptNVNGYXU2d1V1Tk9MLUxOUjQwcVN0MFRMZnNQY1EzM083dDdnQ015T3EwUTZsZk1MOVUwLTRvbFU?oc=5",
+   "published": "2026-12-03T22:55:20+00:00",
+   "title": "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
   "one_line": "Cuban residents scour local beaches after a containership sinks and washes cargo ashore.",
   "recent": [
-   {
-    "published": "2026-12-03T10:09:37+00:00",
-    "source": "Yahoo News New Zealand",
-    "trade": false
-   },
    {
     "published": "2026-12-03T16:07:01+00:00",
     "source": "Dosya Haber",
@@ -14314,11 +14406,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T10:09:00+00:00",
-    "source": "The Independent",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T18:19:16+00:00",
     "source": "Latin Times",
     "trade": false
@@ -14331,6 +14418,16 @@
    {
     "published": "2026-12-03T21:17:46+00:00",
     "source": "The Maritime Executive",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T22:55:20+00:00",
+    "source": "Star Beacon",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T22:55:20+00:00",
+    "source": "dailyadvance.com",
     "trade": false
    }
   ],
@@ -14351,7 +14448,9 @@
    "CBS News",
    "The Independent",
    "upi",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Star Beacon",
+   "dailyadvance.com"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -15108,6 +15207,39 @@
   ],
   "title": "St. Pete-to-Tampa ferry service returning in January as SunShine Ferry",
   "topic": "St. Pete to Tampa ferry",
+  "us": true
+ },
+ "st-petersburg-wrong-way-crash-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T23:25:39+00:00",
+  "headlines": [
+   "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T23:25:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcDdBNXNMa1VJazhremIzU0lYNFNYZjZMMkFTQmVlSC1Ec19kbld5d3JrY2ZqN1p5Tlc2Qkd6UW9INnNKUzFzUkpBaTVTTldMOGotQzlTUUhPcUZ1Z3hGQlBveGx5TGlmYTRqVW9fZ0p0NGRHZHBocVhCYnhFRHMxdWFESU9kMncxdEI4T2p3RjFZNFQwVUZMT2piZWF5VU1CUHFPdmo4VHRCRHJaM3lEcGZFZ2FLQXBBdTFvVGNBMFplQmVXc0hSR3VWX1ZhZVlQMDlQZ1ktNkR4anFxY2c?oc=5",
+   "published": "2026-12-03T18:49:58+00:00",
+   "title": "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcDdBNXNMa1VJazhremIzU0lYNFNYZjZMMkFTQmVlSC1Ec19kbld5d3JrY2ZqN1p5Tlc2Qkd6UW9INnNKUzFzUkpBaTVTTldMOGotQzlTUUhPcUZ1Z3hGQlBveGx5TGlmYTRqVW9fZ0p0NGRHZHBocVhCYnhFRHMxdWFESU9kMncxdEI4T2p3RjFZNFQwVUZMT2piZWF5VU1CUHFPdmo4VHRCRHJaM3lEcGZFZ2FLQXBBdTFvVGNBMFplQmVXc0hSR3VWX1ZhZVlQMDlQZ1ktNkR4anFxY2c?oc=5",
+  "names": [],
+  "one_line": "A driver was arrested months after a fatal wrong-way crash in St. Petersburg.",
+  "recent": [
+   {
+    "published": "2026-12-03T18:49:58+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say",
+  "topic": "Wrong-way crash arrest",
   "us": true
  },
  "stamford-bicyclist-car-collision": {

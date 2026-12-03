@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [
   {
@@ -97,6 +97,62 @@
    "story": "philly-pickpocket-ring",
    "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "man-in-intensive-care-van-crash",
+   "title": "Man 18 in intensive care after van crash weeks before Christmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "A Georgia Firefighter Mysteriously Went Overboard on a Thanksgiving Cruise. Now His Wife Is Demanding Answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal sets 49-foot Neopanamax draft limit after record low rainfall",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "gales-of-november-1905-storm",
+   "title": "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sheriffs-office-two-children-drowned",
+   "title": "Community mourns Barnegat officer, 2 children killed in Ocean County shooting rampage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "inwood-gasoline-spill-cleanup",
+   "title": "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "st-petersburg-wrong-way-crash-arrest",
+   "title": "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean",
+   "us": false
   }
  ],
  "morning_sent": false,
