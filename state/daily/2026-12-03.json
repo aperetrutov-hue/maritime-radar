@@ -1,6 +1,14 @@
 {
- "ai_calls": 14,
- "alerts": [],
+ "ai_calls": 15,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
+   "story": "sagamore-bridge-tanker-crash",
+   "time": "2026-12-03T03:30:43+00:00",
+   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
+   "topic": "Sagamore Bridge tanker collision"
+  }
+ ],
  "blocked": [
   {
    "conf": 100,
@@ -522,6 +530,34 @@
    "story": "hatteras-ocracoke-ferry-suspension",
    "title": "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "ss-united-states-reef",
+   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "10 sailors rescued after a ship ran aground in Istanbul",
+   "us": false
   }
  ],
  "morning_sent": false,

@@ -1459,9 +1459,9 @@
  },
  "cargo-ship-aground-istanbul": {
   "alerted": "2026-12-02T15:16:12+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-02T17:51:31+00:00",
+  "brk_at": "2026-12-03T03:30:43+00:00",
   "brk_score": 65,
   "eff": 60,
   "first_seen": "2026-12-02T12:20:38+00:00",
@@ -1470,32 +1470,23 @@
    "A dry cargo ship sank off the coast of Istanbul - there may be Azerbaijanis on board",
    "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
    "39 ships await passage through Istanbul's Bosphorus amid severe weather",
-   "Zim restarts Black Sea service suspended by the Contship Jet sinking"
+   "Zim restarts Black Sea service suspended by the Contship Jet sinking",
+   "10 sailors rescued after a ship ran aground in Istanbul"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:51:31+00:00",
+  "last_seen": "2026-12-03T03:30:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
-   "published": "2026-12-02T12:54:02+00:00",
-   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEQzZWtrZG1pVTM0VHMzbUFWbE16bkd3ZWU4M0t2Ym45dXd4VlN5SlY3aDkyaklNNHpFcGJXT1JTa1NMSnNSbUZhUk1GUHV1UzJDemM2YlJjVUJBdko5WXZ5ODVTRUFkSTFIcWFyb2lxM2ZObW13NWdmUHJtOGM3VjJYVGFTS3o0MVdMbVc2SkNqSXVMZ0l3b0NXWHZLQ1l5elJoS05SMmk?oc=5",
+   "published": "2026-12-03T02:22:07+00:00",
+   "title": "10 sailors rescued after a ship ran aground in Istanbul"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
   "names": [],
   "one_line": "A cargo ship ran aground off Istanbul during a severe storm, leaving ten crew members stranded.",
   "recent": [
    {
-    "published": "2026-12-02T11:42:00+00:00",
-    "source": "Baku.ws",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T12:54:02+00:00",
-    "source": "Turkish Minute",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T10:56:29+00:00",
-    "source": "Türkiye Today",
+    "published": "2026-12-03T02:22:07+00:00",
+    "source": "Hispanatolia",
     "trade": false
    }
   ],
@@ -1504,7 +1495,8 @@
    "Türkiye Today",
    "Baku.ws",
    "Turkish Minute",
-   "TradeWinds News"
+   "TradeWinds News",
+   "Hispanatolia"
   ],
   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
   "topic": "Cargo ship aground off Istanbul",
@@ -1721,12 +1713,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 38,
+    "hours": 39,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.3,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 143219
+    "views": 143787
    }
   ]
  },
@@ -3955,21 +3947,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 149,
+    "hours": 150,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 241170
+    "views": 241684
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 103,
+    "hours": 104,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 34.7,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 114215
+    "views": 114482
    }
   ]
  },
@@ -5010,12 +5002,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 180,
+    "hours": 181,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 86946
+    "views": 87227
    }
   ]
  },
@@ -5156,12 +5148,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 84,
+    "hours": 85,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 8.2,
+    "ratio": 8.6,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 152957
+    "views": 160296
    }
   ]
  },
@@ -6518,12 +6510,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 171,
+    "hours": 172,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.3,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1343330
+    "views": 1347624
    }
   ]
  },
@@ -8465,12 +8457,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 30,
+    "hours": 31,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 1.8,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 87449
+    "views": 90023
    }
   ]
  },
@@ -8534,37 +8526,44 @@
   "us": false
  },
  "sagamore-bridge-tanker-crash": {
-  "alerted": null,
+  "alerted": "2026-12-03T03:30:43+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T03:00:40+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-03T03:30:43+00:00",
+  "brk_score": 75,
   "first_seen": "2026-12-03T03:00:40+00:00",
   "headlines": [
-   "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge"
+   "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
+   "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
+  "last_seen": "2026-12-03T03:30:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
-   "published": "2026-12-03T02:49:00+00:00",
-   "title": "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
+   "published": "2026-12-03T02:56:28+00:00",
+   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say"
   },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
   "names": [],
-  "one_line": "Traffic is diverted after a fuel tanker and car collide head-on on the Sagamore Bridge.",
+  "one_line": "A head-on crash involving a fuel tanker closed Cape Cod's Sagamore Bridge.",
   "recent": [
    {
     "published": "2026-12-03T02:49:00+00:00",
     "source": "WCVB",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T02:56:28+00:00",
+    "source": "NBC Boston",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 75,
   "sources": [
-   "WCVB"
+   "WCVB",
+   "NBC Boston"
   ],
-  "title": "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
+  "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
   "topic": "Sagamore Bridge tanker collision",
   "us": true
  },
@@ -8958,12 +8957,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 135,
+    "hours": 136,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 272076
+    "views": 272297
    }
   ]
  },
@@ -9329,6 +9328,43 @@
   "title": "SS Delphine: A century under steam",
   "topic": "SS Delphine century under steam",
   "us": false
+ },
+ "ss-united-states-reef": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T03:30:43+00:00",
+  "brk_score": 100,
+  "first_seen": "2026-12-03T03:30:43+00:00",
+  "headlines": [
+   "Record-holder SS United States goes underwater on Florida's Gulf Coast"
+  ],
+  "hot": "ss-united-states-reef",
+  "last_seen": "2026-12-03T03:30:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
+   "published": "2026-12-02T23:57:51+00:00",
+   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
+  "names": [
+   "SS United States"
+  ],
+  "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
+  "recent": [
+   {
+    "published": "2026-12-02T23:57:51+00:00",
+    "source": "KEYE",
+    "trade": false
+   }
+  ],
+  "score": 100,
+  "sources": [
+   "KEYE"
+  ],
+  "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
+  "topic": "SS United States reefing",
+  "us": true
  },
  "st-pete-tampa-ferry-return": {
   "alerted": null,
@@ -9737,6 +9773,41 @@
   ],
   "title": "16 injured, including inmates, in Tennessee jail kitchen explosion",
   "topic": "Tennessee jail kitchen explosion",
+  "us": true
+ },
+ "texas-home-plane-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T03:30:43+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-03T03:30:43+00:00",
+  "headlines": [
+   "Small plane crashes into home and bursts into flames in small town southeast of Dallas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T03:30:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZV9ZOHp4RnlqTVFaWUhYVDlOd3JIOGpTX05YaHRBZ2sxbkZZT0YxNnB6SlF2ZjRuSV9lMTNYcHdicGxiVzFjQmEybXg1a182ckhoMXVfUk5ncUxEQ1FxaGVzVzFYazFnOHVMQnp5MDFVbkdMMGlHTlo0ZlF1eXZHXzJjMUQ4RFcwSWc?oc=5",
+   "published": "2026-12-03T02:55:42+00:00",
+   "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZV9ZOHp4RnlqTVFaWUhYVDlOd3JIOGpTX05YaHRBZ2sxbkZZT0YxNnB6SlF2ZjRuSV9lMTNYcHdicGxiVzFjQmEybXg1a182ckhoMXVfUk5ncUxEQ1FxaGVzVzFYazFnOHVMQnp5MDFVbkdMMGlHTlo0ZlF1eXZHXzJjMUQ4RFcwSWc?oc=5",
+  "names": [],
+  "one_line": "A small plane crashed into a home and burst into flames southeast of Dallas.",
+  "recent": [
+   {
+    "published": "2026-12-03T02:55:42+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
+  "topic": "Plane crashes into Texas home",
   "us": true
  },
  "texas-mosque-fires-investigation": {
