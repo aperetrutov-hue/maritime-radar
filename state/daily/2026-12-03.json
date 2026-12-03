@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1555,6 +1555,97 @@
    "score": 75,
    "story": "anzali-port-ship-sinks",
    "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "baltic-klipper-container-loss",
+   "title": "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "suburban-street-shooting-murder-probe",
+   "title": "First photo of 'killer' who fled country after dad-of-two killed in street",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "baltic-klipper-container-loss",
+   "title": "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "aussie-teen-formal-tragedy",
+   "title": "Aussie teen tragically dies during his year 12 formal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "new-york-heating-bills",
+   "title": "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oregon-trail-1959-retrospective",
+   "title": "Retracing the Oregon Trail in 1959",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "vietnam-stranded-cargo-ship-fuel",
+   "title": "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "gumla-tanker-accident",
+   "title": "Jharkhand: 10 killed as tanker overturns onto auto-rickshaw in Gumla",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "gumla-tanker-accident",
+   "title": "Jharkhand Horror: Cement Tanker Overturns On Auto, 10 Killed In Gumla; JCB Called For Rescue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Sailor thought to have died on Titanic is discovered to have survived",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "submerged-vehicle-florida-cold-case",
+   "title": "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "quang-tri-fishermen-boat-rescue",
+   "title": "Rescue of fishermen's boat sinking at night in Quang Tri",
    "us": false
   }
  ],

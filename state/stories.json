@@ -898,6 +898,33 @@
   "topic": "Astronaut shares space food secrets",
   "us": false
  },
+ "aussie-teen-formal-tragedy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "Aussie teen tragically dies during his year 12 formal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmN5TmdLd0FQTWpXLUIzcl9YLUhIYldfMk54ejR6aHpLNmkxTF9KdFROTmxxLVdjTjk5ZEw2d0F6YkhHcVVDeVg0RG82V193UG15Q0F5cG1sUThudVNnZUxJZ0ZmcjBQMlRsbmJwRnpseUZFS1JrbEY5NURUTHJvMmNCbGpKeVllS1VYQkJ5eU9ydi1IZDFlNmpfRXpId9IBowFBVV95cUxNQk9qejZwRHJFbGRiUlk2OWVoTnU5T3l5VnVRaEtSS0N5YURScVhyMWVDT1JnaWtpRlRoRmtuZFI4MlpnLThCSXZNdlYydDdCWjFsek5XS3FuMVpjcUotMDVwZzBrVk9uNkg5Tkp6eV9sOXcwVWtkeHNMU2RCeGQ5RWphSWFMMWZRNXhha2NyZFJmMU5sWnVJTGl4VnVqMGR4S1Zj?oc=5",
+   "published": "2026-12-02T20:46:42+00:00",
+   "title": "Aussie teen tragically dies during his year 12 formal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmN5TmdLd0FQTWpXLUIzcl9YLUhIYldfMk54ejR6aHpLNmkxTF9KdFROTmxxLVdjTjk5ZEw2d0F6YkhHcVVDeVg0RG82V193UG15Q0F5cG1sUThudVNnZUxJZ0ZmcjBQMlRsbmJwRnpseUZFS1JrbEY5NURUTHJvMmNCbGpKeVllS1VYQkJ5eU9ydi1IZDFlNmpfRXpId9IBowFBVV95cUxNQk9qejZwRHJFbGRiUlk2OWVoTnU5T3l5VnVRaEtSS0N5YURScVhyMWVDT1JnaWtpRlRoRmtuZFI4MlpnLThCSXZNdlYydDdCWjFsek5XS3FuMVpjcUotMDVwZzBrVk9uNkg5Tkp6eV9sOXcwVWtkeHNMU2RCeGQ5RWphSWFMMWZRNXhha2NyZFJmMU5sWnVJTGl4VnVqMGR4S1Zj?oc=5",
+  "names": [],
+  "one_line": "An Australian teenager tragically passes away during his year 12 formal event.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Aussie teen tragically dies during his year 12 formal",
+  "topic": "Teenager dies at school formal",
+  "us": false
+ },
  "australia-china-antarctic-pact": {
   "alerted": null,
   "big_sent": false,
@@ -1018,18 +1045,19 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Baltic Klipper report published",
    "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
    "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight",
    "MAIB links Solent container loss to pre-arrival unlashing",
-   "Containers partly unsecured before 16 lost at sea"
+   "Containers partly unsecured before 16 lost at sea",
+   "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
+   "Baltic Klipper Loses 16 Containers After Cargo Securing Failure"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T13:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0V1cnJINUdmZ243LWdPRWRCTTRqbjV4T2xzbnZXNTBFNExLaXYtWFBBa0c3UnBlZlFIZ3FYLVBqWU5ycFhlWmV3akdvZHJxWUd6Qnd1eVYwNjRYanpCbDdoSGl5WE44T3BIUW1CLVhoenh2MFA5MUpIaHBieTJsRXFR?oc=5",
-   "published": "2026-12-03T09:53:37+00:00",
-   "title": "Containers partly unsecured before 16 lost at sea"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pcWdldW5IOGh6bHJ3SzNWNHNDMElNbFdzRXR6TFJ5MElhb1ZDUVEwSkh4b2ZfY3Y4MUhYOVM3b3loeTFpZDZ0bU1hYlNseTNWYngtcEw0Zjl0eTFnWHcyRVRGQlE?oc=5",
+   "published": "2026-12-03T12:31:15+00:00",
+   "title": "Baltic Klipper Loses 16 Containers After Cargo Securing Failure"
   },
   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
   "names": [
@@ -1037,21 +1065,6 @@
   ],
   "one_line": "The UK MAIB publishes its report on the loss of 16 containers from the cargo ship Baltic Klipper.",
   "recent": [
-   {
-    "published": "2026-12-03T00:01:07+00:00",
-    "source": "UK MAIB",
-    "trade": true
-   },
-   {
-    "published": "2026-12-02T23:59:20+00:00",
-    "source": "UK MAIB",
-    "trade": true
-   },
-   {
-    "published": "2026-12-03T00:01:00+00:00",
-    "source": "Isle of Wight County Press",
-    "trade": false
-   },
    {
     "published": "2026-12-03T08:30:58+00:00",
     "source": "Marine Industry News",
@@ -1061,6 +1074,16 @@
     "published": "2026-12-03T09:53:37+00:00",
     "source": "Yahoo News New Zealand",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:27:17+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T12:31:15+00:00",
+    "source": "SuaraGarut.ID",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1068,7 +1091,9 @@
    "UK MAIB",
    "Isle of Wight County Press",
    "Marine Industry News",
-   "Yahoo News New Zealand"
+   "Yahoo News New Zealand",
+   "cwibc.co.id",
+   "SuaraGarut.ID"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -1953,27 +1978,29 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T10:47:34+00:00",
+  "brk_at": "2026-12-03T13:04:18+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
    "39 ships await passage through Istanbul's Bosphorus amid severe weather",
    "Zim restarts Black Sea service suspended by the Contship Jet sinking",
    "10 sailors rescued after a ship ran aground in Istanbul",
    "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul",
-   "Cargo ship runs aground off Istanbul amid severe weather"
+   "Cargo ship runs aground off Istanbul amid severe weather",
+   "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:47:34+00:00",
+  "last_seen": "2026-12-03T13:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2JGWXhkdi1hNjMxajA5QVJSb0JhY1VDUE5OMUliX0Rfblk4Yk9Ta0R0cmpnU3lmMUtJTE5TcWxLRmdOdVgwd1lYRWFIbjVLbjYyRmF4V0wyY09kRHpUeHQzbzBCbGJLUlBVRjdFVHFSZnpuY3luR2xoSWdZZkJGNkZfVmtQX00?oc=5",
-   "published": "2026-12-03T10:46:46+00:00",
-   "title": "Cargo ship runs aground off Istanbul amid severe weather"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSElWTFBqYUZpQk5abi1PQW1EMndsbkM3LVlVOEl4NXBIOXpUQTJQLV9sZVpkdXVIZm9yYnZEclRRQ0pyV2ljd1V6MnVtUzM3M2tzQnA4ZU9UMEdKN2E3QXlWXzlCbDRRcTZRREh6aWhub095T3U5RkYzdjNNSFNaX0hNN3JCb1FMelJzWVBxRDZiNFRyT0lSZlp1VWkzZ2ZTdmN1U0FDNzFVUnhtaUR4Tg?oc=5",
+   "published": "2026-12-03T12:05:55+00:00",
+   "title": "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmlRaUp6d3JmeV9ZSjNWY1FZTnVYSVlJUmJDVTdUY0JENUVyaXA1S2FLZ09wOFRmQ3pXa0FoUmVwek1PZjg1S295XzJZSE5LSEJRZV8yNWVtRWRlcnNJVjRJMjVlWVc3MWV6ZjRsWF92OUhGXzMxWl9RVHJqM2JjdC1WckFVOTRFRG52czJzRDFKc3hjM296d3Y3c1VfUkFscy1xMk52ZXBSa2VPbWg5ZjdR0gG3AUFVX3lxTE9RNmNPdUs5N19TeHJDZXpSRVdKN3lNYkNtcS10M3M4VkxtVGMwbmN5ZGg3Zy1JRTUzX05ncTB2ZG1YellpWG1TUEJ2XzBnbnFBVC1tY1NybDRkUC1mOXRMU3FrMHBqR0RGS2V2WGp4bzJOYi1mcGdYLUdnajBPWGU5NkFwTHY3RDM1cmVvU0oxZEt3Y2hUaFRVUUs0VEJVby16N3NiSFlFZWE5UjF6dGFoUEFGUjlFYw?oc=5",
-  "names": [],
+  "names": [
+   "Alya Beren"
+  ],
   "one_line": "A cargo ship ran aground off Istanbul during a severe storm, leaving ten crew members stranded.",
   "recent": [
    {
@@ -1990,6 +2017,11 @@
     "published": "2026-12-03T10:46:46+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:05:55+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 65,
@@ -2000,7 +2032,8 @@
    "TradeWinds News",
    "Hispanatolia",
    "AzerNews",
-   "safety4sea"
+   "safety4sea",
+   "Marine Insight"
   ],
   "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
   "topic": "Cargo ship aground off Istanbul",
@@ -5379,35 +5412,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T03:00:40+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-03T13:04:18+00:00",
+  "brk_score": 40,
   "eff": 10,
   "first_seen": "2026-12-03T03:00:40+00:00",
   "headlines": [
-   "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance"
+   "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance",
+   "Jharkhand: 10 killed as tanker overturns onto auto-rickshaw in Gumla",
+   "Jharkhand Horror: Cement Tanker Overturns On Auto, 10 Killed In Gumla; JCB Called For Rescue"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
+  "last_seen": "2026-12-03T13:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NIQldnT0FES2hxNmxUM0plYktXRTdBVm4yVmtEUFktS1RWaUpRTkdqQkZGLW5JdDR3ZnhteEZiU2RpQkU1ZGFRdmV0MGJQMk85T2lKVjE5WXdMeXF5cGp3LS0zdjdjZVVKZzRfWndJdXRVRmJLZFhKSjJHemNyazVlRjJtQ0RuRXYxNEJzT1EzVzVUbDJheVVaOUozWjBSeXhDb0ZpOC1weDdQRnY0MnpXcklvU1U2N3dhTjJpTjdRVTV1TUZmb3B3eTRtNXk0U2J3QmpiTUnSAd4BQVVfeXFMT19FQ2VISkRSbjdhMW9aZlkxVXg1MjB1dTBvZ2lJZ1o4WTNOcXlhb3BCUUNfb0FIUGtzaVRIZXM3amlIendEWjN3RkNnbWliVnZoVy1WRklQc3p2OTBBY3NOeXpWZFlJX0pORWZpbzJoTndPdmJUWEdlbTdlb3NTaWJoRnczWGd0S0V0SmJRU1JTSUVJa01DSXYxRHFpWWlLbXBKcWgxNFRCcWVSTmtzektkc05zYUN2RDhXYkx2aTJmamJTVm44amxzMHd5TGdGVW9lT1NCdS00QnVVcFBB?oc=5",
-   "published": "2026-12-03T00:00:11+00:00",
-   "title": "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance"
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSmxTVXlVdWNsYTdFTzdJVGdrQ3lzMTdhZTZ2ZVpMa2c0X0tWTWt6UFFTX1UtWkg3bzZKNGtyYnF6Xy1ubEF4MlhxZW5nOTBMekoxenhDWVRzM1J5MFNHRzR5UFNRQnNBMnJZVEJWaGVPb1RacFRwXzZiQUJrbU5Vb3RqdmEwcW1TUEdLdXhSTnRfUUc3M21OMkhrQmhMMjl3NUdEalZCNkpKUTd4eVRqN1g5WE04QjY2Q2w3N25ZUmVJV2t0XzBWTDdCcTU0ZzVOUzZtSlU3U0JLMTJRZzM1cnJVY0lTSG1URWExa0FRS3U3R25vWndoQ2530gH_AUFVX3lxTE1RRVNYSHNZV0U3ZHprT25vSFI1LVNpZkF3akF0XzR2QVROVHRJOWRxVGxISzRBY0dONm85NDBHQTFHc0dOT1A4eExVQTZEaGkzaVRabWptd0Q0cmtxeGhYVV9fcWtyb3FpUzZCMTMwcnNGazlHYjkzM1lST1JOSmJWQm1yNnp2OHJpbVVDcVZnZTFRV09IXy1WbG5XaF9nclgwTG9xT00zNGN1U1FsYWlFTnZDUzNUSlBSc19yZTA5VVY3WHlvRTh0X0pyVzNWTjVpdS1fV0t4YVpuRE5nY3ZDMmJDRjlkd1dUZ2xFaklWMzFGZi1nN1lSM0t2UVdHOA?oc=5",
+   "published": "2026-12-03T12:57:46+00:00",
+   "title": "Jharkhand Horror: Cement Tanker Overturns On Auto, 10 Killed In Gumla; JCB Called For Rescue"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NIQldnT0FES2hxNmxUM0plYktXRTdBVm4yVmtEUFktS1RWaUpRTkdqQkZGLW5JdDR3ZnhteEZiU2RpQkU1ZGFRdmV0MGJQMk85T2lKVjE5WXdMeXF5cGp3LS0zdjdjZVVKZzRfWndJdXRVRmJLZFhKSjJHemNyazVlRjJtQ0RuRXYxNEJzT1EzVzVUbDJheVVaOUozWjBSeXhDb0ZpOC1weDdQRnY0MnpXcklvU1U2N3dhTjJpTjdRVTV1TUZmb3B3eTRtNXk0U2J3QmpiTUnSAd4BQVVfeXFMT19FQ2VISkRSbjdhMW9aZlkxVXg1MjB1dTBvZ2lJZ1o4WTNOcXlhb3BCUUNfb0FIUGtzaVRIZXM3amlIendEWjN3RkNnbWliVnZoVy1WRklQc3p2OTBBY3NOeXpWZFlJX0pORWZpbzJoTndPdmJUWEdlbTdlb3NTaWJoRnczWGd0S0V0SmJRU1JTSUVJa01DSXYxRHFpWWlLbXBKcWgxNFRCcWVSTmtzektkc05zYUN2RDhXYkx2aTJmamJTVm44amxzMHd5TGdGVW9lT1NCdS00QnVVcFBB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2N2bDhTRFktc1BDd3hJa2Z0NFcwMFZ0Rlp5MW5yMXpia3JTOE4zektqUE5EUDhCRkZma1RYel9YbEZ0cWdJOHhlSVFHQ2ZHS25sU0hDZGwzZlh5Y0FyQUxGRklCOGtnOGxodEpKTVQwZkJNVlJodEpfbzFVWnVud2xuUE01OWQtaEdoaXhaall6SDBBOERxVzVyWEJ1UXdxcnM4TklJQ3o2T3UySks0TGotUQ?oc=5",
   "names": [],
-  "one_line": "The Jharkhand Chief Minister expresses grief over a tanker accident in Gumla and directs officials to provide assistance.",
+  "one_line": "Ten people are killed in Jharkhand after a cement tanker overturns onto an auto-rickshaw in Gumla.",
   "recent": [
    {
-    "published": "2026-12-03T00:00:11+00:00",
-    "source": "Lokmat Times",
+    "published": "2026-12-03T12:57:46+00:00",
+    "source": "Asianet Newsable",
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 40,
   "sources": [
-   "Lokmat Times"
+   "Lokmat Times",
+   "Big News Network.com",
+   "Asianet Newsable"
   ],
-  "title": "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance",
+  "title": "Jharkhand: 10 killed as tanker overturns onto auto-rickshaw in Gumla",
   "topic": "Gumla tanker road accident",
   "us": false
  },
@@ -8486,6 +8523,33 @@
   "topic": "New York Harbor boat capsizing",
   "us": true
  },
+ "new-york-heating-bills": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYSjd6R2o2UFlLa0MydHZZVHZsel9PY2FPNDZZVTUwa1Q2SEhCakwxRDcyV2ZwSzV3bEZVd3BCS25qNUZSVDk2aC1WM2VnQk82V3NfaHpteEdkbU02UWdkdkVjbnhqdDJPckVYaGI0SGhUMHA3amNPVFJTVFA?oc=5",
+   "published": "2026-12-03T00:10:00+00:00",
+   "title": "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYSjd6R2o2UFlLa0MydHZZVHZsel9PY2FPNDZZVTUwa1Q2SEhCakwxRDcyV2ZwSzV3bEZVd3BCS25qNUZSVDk2aC1WM2VnQk82V3NfaHpteEdkbU02UWdkdkVjbnhqdDJPckVYaGI0SGhUMHA3amNPVFJTVFA?oc=5",
+  "names": [],
+  "one_line": "A New York homeowner faces high heating bills and is urged to reconsider a costly switch to gas.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas",
+  "topic": "Home heating costs",
+  "us": true
+ },
  "newark-police-activity": {
   "alerted": null,
   "big_sent": false,
@@ -9101,6 +9165,39 @@
   ],
   "title": "Scientists Are Using a Drone and a Poop-Sniffing Dog to Check on Endangered Orcas",
   "topic": "Orca health checks with drones",
+  "us": true
+ },
+ "oregon-trail-1959-retrospective": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "Retracing the Oregon Trail in 1959"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFh6aFh3SVdEclo2SXg1SlVCSHgyNmVzMmQxWWgzc3puVVQ1UVA5cGtRSDAxbGlRQUdDcWZYbnY1bUw1cXNvSUFQQWw3bkhFLW9WY2sxUTh1dDZCel90TXFyVXNwUDZyOWZLMmtyekExZ1dfLTRlTEpHUC1lM0lhempMVG5abzIwV1kyTjFn?oc=5",
+   "published": "2026-12-03T03:20:43+00:00",
+   "title": "Retracing the Oregon Trail in 1959"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFh6aFh3SVdEclo2SXg1SlVCSHgyNmVzMmQxWWgzc3puVVQ1UVA5cGtRSDAxbGlRQUdDcWZYbnY1bUw1cXNvSUFQQWw3bkhFLW9WY2sxUTh1dDZCel90TXFyVXNwUDZyOWZLMmtyekExZ1dfLTRlTEpHUC1lM0lhempMVG5abzIwV1kyTjFn?oc=5",
+  "names": [],
+  "one_line": "A historical retrospective looks back at a journey along the Oregon Trail in 1959.",
+  "recent": [
+   {
+    "published": "2026-12-03T03:20:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Retracing the Oregon Trail in 1959",
+  "topic": "Retracing the Oregon Trail",
   "us": true
  },
  "orma-60-pierre-1er": {
@@ -9783,6 +9880,41 @@
   ],
   "title": "VESSEL REVIEW | Purus Vortex – CSOV with 120-person accommodation for North Sea windfarm work",
   "topic": "Purus Vortex CSOV review",
+  "us": false
+ },
+ "quang-tri-fishermen-boat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T13:04:18+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "Rescue of fishermen's boat sinking at night in Quang Tri"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDE5NmpQT05YLW1XUzZMdUpva1dkN0lPQTZrbDVLRU1CZUdjVnlkSF9SbTUyRGZVZjMyeWxIcDE5SG9aeHRTZTdpSkE3NmwtM2JKUWNGM1BwWXVsd0gwZ3lNbW9LMHRJVWFwNkl6Y3BSbjZqQ0J6Q0RrS2ZBQkhFdEFoVHVsMHU0c0tIWHdxc0k4R3Q5TDkzaGVR?oc=5",
+   "published": "2026-12-03T05:18:59+00:00",
+   "title": "Rescue of fishermen's boat sinking at night in Quang Tri"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDE5NmpQT05YLW1XUzZMdUpva1dkN0lPQTZrbDVLRU1CZUdjVnlkSF9SbTUyRGZVZjMyeWxIcDE5SG9aeHRTZTdpSkE3NmwtM2JKUWNGM1BwWXVsd0gwZ3lNbW9LMHRJVWFwNkl6Y3BSbjZqQ0J6Q0RrS2ZBQkhFdEFoVHVsMHU0c0tIWHdxc0k4R3Q5TDkzaGVR?oc=5",
+  "names": [],
+  "one_line": "Fishermen are successfully rescued as their boat sinks during the night off Quang Tri.",
+  "recent": [
+   {
+    "published": "2026-12-03T05:18:59+00:00",
+    "source": "Laodong.vn",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Laodong.vn"
+  ],
+  "title": "Rescue of fishermen's boat sinking at night in Quang Tri",
+  "topic": "Nighttime rescue of sinking fishing boat",
   "us": false
  },
  "quark-expeditions-conservation": {
@@ -11684,6 +11816,33 @@
   "topic": "Free streaming movies in December",
   "us": true
  },
+ "submerged-vehicle-florida-cold-case": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1o1STY0N2tOSzY1Z2JzSjVMTXJ5YzJIUVhVTVFRZ0RTUk83Ti04RHlINHRweFhoWTVVSHYtTEhnTmlERWVrQjRzd1RhSHVEeTVHTzRoZklILU9pb0JEeS1USTVpVE1SSE9uUFNKZUtkZzZfSV9aZjlTRk1qRkRYbWFTWHo0OVlGRmwzQkdueVZ2Qm1vdFhJNGxOTGpkWUJEd2c?oc=5",
+   "published": "2026-12-02T18:20:00+00:00",
+   "title": "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1o1STY0N2tOSzY1Z2JzSjVMTXJ5YzJIUVhVTVFRZ0RTUk83Ti04RHlINHRweFhoWTVVSHYtTEhnTmlERWVrQjRzd1RhSHVEeTVHTzRoZklILU9pb0JEeS1USTVpVE1SSE9uUFNKZUtkZzZfSV9aZjlTRk1qRkRYbWFTWHo0OVlGRmwzQkdueVZ2Qm1vdFhJNGxOTGpkWUJEd2c?oc=5",
+  "names": [],
+  "one_line": "A submerged vehicle discovered in Florida waters may help solve a 1993 missing person case.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "Newsweek"
+  ],
+  "title": "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case",
+  "topic": "Submerged vehicle found in Florida",
+  "us": true
+ },
  "suburban-street-shooting-murder-probe": {
   "alerted": null,
   "big_sent": false,
@@ -11691,14 +11850,15 @@
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
    "Man shot and killed in suburban street in rush hour as police launch murder probe",
-   "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'"
+   "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'",
+   "First photo of 'killer' who fled country after dad-of-two killed in street"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T13:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTFBOHRWWkdqN3c2a19YUGwybXk2aTNyS1pFYXB5Ty1NQkg0LWNDNVFOdTlVbElveTZtMTZZdHFQb2pWb0E4ZTN3aWJlTHNhVHhQMFZZQVpEdG1jVUx0akZ0YlowMjJUYnRLSHNuZWVmZmpOazFkcEdiY1pQaTdTRkQ5WVBfZFVaT2VTazB2ZGFlWlRaQ1dMS0p2RW5md3pKcl9xMmFva1Y2OE1VLWtHYzFDSTFvdDRSbWs2c9IBwgFBVV95cUxQSVdGbC1jSjhVRzI5ZlBWM3NxZDNKaFpYV2xJd2pHQlBtN2RWSUwwMTByYlVHVEVyQ1ZvV1pGS1hyWVlFZ0hZVGVSc21CQl9HSDl1NlFwR2VpRy1oYndVQ1RLUWRLOENLckN0OTYxcVFUSzNvYUdobW5pTVV3YmVFeHl1VmFlbTE5NDdQY19ydkt0YXMyaDBycVVqckk3eWNfNnBENmNITUJDNkVmd1dtMVN3d2FOcC1TS243UmJRWnJQdw?oc=5",
-   "published": "2026-12-03T10:06:25+00:00",
-   "title": "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlNyWncyUHN5UzFHLXBiazVXX3luTUN3aGFHZFNmVXdQdFp1NVJvdE41Q05FOXBVT3BqbXVGM2l3WmMwZlA0ZVFFTl96aTI4V2ljVm1lckhIeGJOdDNGRDZXMENCZjc2aVNWeWtnSUZiMFpwRGFTaWtFQ09LOWxiNzI0TFNZMWtp0gGOAUFVX3lxTE1WR0RBVEpzZHNpMGd5RUFWTEpnNUtSTC00NGpZRlo4UU90X21HX1diVDhoSkdBQ2hCM1pETWNxSU50ZWJ4NGxvVDhyb25jMXJvc0dOUGwtbzdYVEs3SDVYSk1LT2U4bkZOSWVlWVU5UjVkQnhsMVNubTVmc3BKbkJNZWVvWVBLRzZSSi1tSmc?oc=5",
+   "published": "2026-12-03T12:18:34+00:00",
+   "title": "First photo of 'killer' who fled country after dad-of-two killed in street"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHNWWnJ5TGNuRkFncEp6LUlGTXhVSzNfT2pLTVNQZVlxeHhOMEg5cjlJaWFrSmt1VXJpMy1xeHRqbWFhTHdtTU1iaUlTeVlibnpnQkFBZXlKMmV4U2pKandOY3Nnb2RXN3U1N2hmd01GRHJNOHJjRW9PR2I3QjdzMjB6enpCMmRrRmszRmE1bmpvRkxOTzJTVTlSa3VnYWZvMDVuLVJyd1pHVWJkdW55OWVBYmluXzVJLXE0c25n0gHDAUFVX3lxTE9YenJJckp6bmlJTFVnbExDbTZScDdwMlhqRlFJUUx2LVg3bDlkWENQZGlTVHk3ejhhYmloU0V2cGlHckJmWU5FYlFhYmxEZ1haN05NWmNDS0FUQkIzcFNWXzdTQjVTMGF1a3praC1RcFU0ekdZSk1LbUt5aWE2S2toS1RfcjNRWDR4d3pKQkxMRE9wZVFhSG1Qckxnd1djTGY2RnpDSlB5ckM4UjM4V3Q5c01EcC1wcWF2enBrTUxtVlZRQQ?oc=5",
   "names": [],
@@ -11713,11 +11873,17 @@
     "published": "2026-12-03T10:06:25+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:18:34+00:00",
+    "source": "My London",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Daily Mail"
+   "Daily Mail",
+   "My London"
   ],
   "title": "Man shot and killed in suburban street in rush hour as police launch murder probe",
   "topic": "Suburban street murder probe",
@@ -12103,30 +12269,36 @@
   "breaking": false,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'"
+   "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
+   "Sailor thought to have died on Titanic is discovered to have survived"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T09:20:27+00:00",
+  "last_seen": "2026-12-03T13:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUdIBrwFBVV95cUxPaXgyWHphdzVKTUVzX3dMWXBzbVVHMG1RLXI4NWg2SkNsaXhnWUUtdWtSc0M1aTNSNkYxTDZBRHBTUm1ROFFNSlM0RkdidFVYR2VKRjdFQ0hvSFMtQngzcjhlUVFDNHo4R1VDN1BpNmhWVXUwenl0QWVaQnNpTG5DeEo0NzFiQ2xiX1ZfOWlzZjhRNFQ5SEVvTEZKUGpMSXlmQm1Xd292ZEhZOEpPTUhz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
    "published": "2026-12-03T09:14:28+00:00",
-   "title": "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'"
+   "title": "Sailor thought to have died on Titanic is discovered to have survived"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUdIBrwFBVV95cUxPaXgyWHphdzVKTUVzX3dMWXBzbVVHMG1RLXI4NWg2SkNsaXhnWUUtdWtSc0M1aTNSNkYxTDZBRHBTUm1ROFFNSlM0RkdidFVYR2VKRjdFQ0hvSFMtQngzcjhlUVFDNHo4R1VDN1BpNmhWVXUwenl0QWVaQnNpTG5DeEo0NzFiQ2xiX1ZfOWlzZjhRNFQ5SEVvTEZKUGpMSXlmQm1Xd292ZEhZOEpPTUhz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
-  "one_line": "A British sailor thought to have died on the Titanic actually survived because he went to the pub and the ship left without him.",
+  "one_line": "Historical records reveal a sailor thought to have perished on the Titanic actually survived by visiting a pub and missing the voyage.",
   "recent": [
+   {
+    "published": "2026-12-03T09:14:28+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   },
    {
     "published": "2026-12-03T09:14:28+00:00",
     "source": "Daily Mail",
     "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "Daily Mail"
   ],
-  "title": "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
+  "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
   "us": false
  },
@@ -13380,6 +13552,41 @@
   ],
   "title": "New drop-in kit permits conversion of existing vessels into USVs",
   "topic": "Vessel USV conversion kit",
+  "us": false
+ },
+ "vietnam-stranded-cargo-ship-fuel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T13:04:18+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-03T13:04:18+00:00",
+  "headlines": [
+   "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T13:04:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczdLZzFaTk9FNDlabTBpS1J0Rk4wQU9zWkJ0Tkx6VGtURVQtU29HTzZEZldSM3RDWE1CZTlaY084TGl0MXZudFhxekR1UkItUnozNGlueXNhejJ3NFlCblVpdTlSdkNWQm9aNzQ0aHFkaVc4OW93bmNIRnFMemxqOHBja1EzbE9abC00N1lHdUlwU3Vqc2Q2eWdoLWFDZmpqdGxhZjRUeUt2enZxaFlNNQ?oc=5",
+   "published": "2026-12-03T12:04:56+00:00",
+   "title": "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczdLZzFaTk9FNDlabTBpS1J0Rk4wQU9zWkJ0Tkx6VGtURVQtU29HTzZEZldSM3RDWE1CZTlaY084TGl0MXZudFhxekR1UkItUnozNGlueXNhejJ3NFlCblVpdTlSdkNWQm9aNzQ0aHFkaVc4OW93bmNIRnFMemxqOHBja1EzbE9abC00N1lHdUlwU3Vqc2Q2eWdoLWFDZmpqdGxhZjRUeUt2enZxaFlNNQ?oc=5",
+  "names": [],
+  "one_line": "Vietnamese authorities order the owner of a stranded cargo ship carrying 81 tonnes of fuel to prepare an oil spill response.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:04:56+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response",
+  "topic": "Stranded cargo ship oil spill response",
   "us": false
  },
  "villa-vie-odyssey": {
