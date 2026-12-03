@@ -2510,36 +2510,31 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T19:22:16+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-03T21:58:34+00:00",
+  "brk_score": 85,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Storm Hampers Rescue as Ship Grounds off Istanbul",
    "A ship carrying 2,800 tons of wheat bound for Oristano runs aground in Türkiye.",
    "Rescue operations continue for ship carrying Azerbaijani citizens in Istanbul",
    "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
    "Cargo ship runs aground in Turkey due to severe storm",
-   "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul"
+   "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul",
+   "Crew rescued by rope from storm-hit ship off Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-03T19:22:16+00:00",
+  "last_seen": "2026-12-03T21:58:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUdGdDZ2aThiT0liM2ZhbmZyM3h3M0VzcnNmQkE2cE8wQV9EZnZERlZ5MG1zVUdXclBqNnMyMDM2Q2ZwaTltT0hGZzNnSzczQmVhTy01Z0lUeFFINmQweEZfNkk3SGxfa2N3bTZvYmt0OUxDdVk4UVVJdjJoWUp2TlZTLU82cTZOSW5VN0NSTi1JUnJnZDFncWhoVnZXMGp4ZFZj?oc=5",
-   "published": "2026-12-03T17:21:38+00:00",
-   "title": "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
+   "published": "2026-12-03T21:52:02+00:00",
+   "title": "Crew rescued by rope from storm-hit ship off Istanbul"
   },
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wZ0hlYkRrNDAxalFsQWhFYUwyWGZuYUZCZUpxcnMzbjdJN3Nxbk5Sa3YyTzA0MGh6MGx5enM0WjNYWjItWjFObVhzWVNrZThIcjFOME5iZ0taNF9RVUsyNkRnRjhzZGM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
   "names": [
    "Alya Beren"
   ],
-  "one_line": "A St Kitts and Nevis-flagged bulk carrier ran aground off Istanbul, stranding ten crew members.",
+  "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
   "recent": [
-   {
-    "published": "2026-12-03T09:34:14+00:00",
-    "source": "AzerNews",
-    "trade": false
-   },
    {
     "published": "2026-12-03T10:46:46+00:00",
     "source": "safety4sea",
@@ -2566,16 +2561,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T09:28:03+00:00",
-    "source": "L'Unione Sarda",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T09:27:00+00:00",
-    "source": "Apa.az",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T14:52:24+00:00",
     "source": "Türkiye Today",
     "trade": false
@@ -2589,9 +2574,14 @@
     "published": "2026-12-03T17:21:38+00:00",
     "source": "blue News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T21:52:02+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
-  "score": 80,
+  "score": 85,
   "sources": [
    "Türkiye Today",
    "Baku.ws",
@@ -2608,11 +2598,12 @@
    "ASHARQ AL-AWSAT English",
    "L'Unione Sarda",
    "Zamin.uz",
-   "blue News"
+   "blue News",
+   "Facebook"
   ],
-  "title": "St Kitts and Nevis‑Flagged Bulk Carrier Runs Aground off Istanbul; 10 Crew Stranded Under Capsizing Risk",
+  "title": "Crew rescued by rope from storm-hit ship off Istanbul",
   "topic": "Cargo ship aground off Istanbul",
-  "us": false
+  "us": true
  },
  "cargo-ship-sinks-anzali-port": {
   "alerted": "2026-12-02T12:20:38+00:00",
@@ -5600,15 +5591,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Savannah Firefighter Disappears Overboard During Family Cruise",
    "Wife of Georgia firefighter who fell overboard on Royal Caribbean cruise set to finally get some answers",
    "Georgia Firefighter Disappears Overboard During Family Cruise",
    "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
    "Royal Caribbean Refused to Show Wife Footage of Husband Going Overboard",
-   "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard"
+   "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard",
+   "Savannah firefighter dies after falling overboard on Royal Caribbean cruise"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T21:48:54+00:00",
+  "last_seen": "2026-12-03T21:58:34+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOek9ocDZxMGk5UGZIU2ZmSjdSdjFmQVFxcmJEZEhJbHYwanQtZFpSc05laXpRUTc0dFVvTi1Xc3gyRDlraktPczdETGtLM24ycWlmU1lwY3Q2YWRtaklkN1puMkctUzV6RnpkZk9TRXdTb2p5WVNpN19jU2FEQVMwUHBtSjh6YmFXcVJJYU43SFhmVHdERGJHcHR5U3BZM0lkNHZ3dDNVRG9HcEdkc25uZHNR?oc=5",
    "published": "2026-12-03T21:34:16+00:00",
@@ -5694,6 +5685,11 @@
     "published": "2026-12-03T21:05:34+00:00",
     "source": "Cruise Law News",
     "trade": true
+   },
+   {
+    "published": "2026-12-03T19:46:00+00:00",
+    "source": "WTOC",
+    "trade": false
    }
   ],
   "score": 95,
@@ -14266,6 +14262,41 @@
   ],
   "title": "Chemical Tanker and Bulker Arrested in Singapore",
   "topic": "Chemical Tanker and Bulker Arrested",
+  "us": false
+ },
+ "singapore-strait-bulk-carrier-robbery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T21:58:34+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-03T21:58:34+00:00",
+  "headlines": [
+   "Bulk carrier boarded by armed robbers in Singapore Strait"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:58:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDJqSzRSRW5JT0VtbElCaWRrY2o3cHRNTGZtaExCM01CUXFlRER4OWdxQU13dVRzSXhEMVZZRWg2VmhjblVnQVFDM09VZTA2MktoUm54cXh3YW5vYUpGV0x4TmRoUHRfTzVfVFNJVnpsZWtKSm5fZV9HNDd5M1pOTDNRalJhQ1Vt?oc=5",
+   "published": "2026-12-03T15:16:24+00:00",
+   "title": "Bulk carrier boarded by armed robbers in Singapore Strait"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDJqSzRSRW5JT0VtbElCaWRrY2o3cHRNTGZtaExCM01CUXFlRER4OWdxQU13dVRzSXhEMVZZRWg2VmhjblVnQVFDM09VZTA2MktoUm54cXh3YW5vYUpGV0x4TmRoUHRfTzVfVFNJVnpsZWtKSm5fZV9HNDd5M1pOTDNRalJhQ1Vt?oc=5",
+  "names": [],
+  "one_line": "A bulk carrier is boarded by armed robbers while transiting the Singapore Strait.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:16:24+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Bulk carrier boarded by armed robbers in Singapore Strait",
+  "topic": "Bulk carrier boarded by armed robbers",
   "us": false
  },
  "singapore-strait-ship-hits-fishing-boat": {
