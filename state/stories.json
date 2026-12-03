@@ -6,10 +6,16 @@
   "eff": 25,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet"
+   "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
+   "Renovation Project Converts Crew Transfer Vessel to Electric Propulsion"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T13:45:16+00:00",
+  "last_seen": "2026-12-03T00:29:20+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/renovation-project-converts-crew-transfer-vessel-to-electric-propulsion",
+   "published": "2026-12-03T00:02:13+00:00",
+   "title": "Renovation Project Converts Crew Transfer Vessel to Electric Propulsion"
+  },
   "link": "https://www.marinelink.com/news/aesen-adds-fuelsaving-hybrid-vessel-544719",
   "names": [],
   "one_line": "Aesen Group has added a new fuel-saving hybrid propulsion crew boat to its offshore fleet.",
@@ -18,11 +24,17 @@
     "published": "2026-12-02T12:33:01+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-03T00:02:13+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "The Maritime Executive"
   ],
   "title": "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
   "topic": "Hybrid crew boat addition",
@@ -725,6 +737,54 @@
   "topic": "Baltic dry bulk index gains",
   "us": false
  },
+ "baltic-klipper-container-loss": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T00:29:20+00:00",
+  "headlines": [
+   "Baltic Klipper report published",
+   "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
+   "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:29:20+00:00",
+  "latest": {
+   "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
+   "published": "2026-12-03T00:01:07+00:00",
+   "title": "Baltic Klipper report published"
+  },
+  "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
+  "names": [
+   "Baltic Klipper"
+  ],
+  "one_line": "The UK MAIB publishes its report on the loss of 16 containers from the cargo ship Baltic Klipper.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:01:07+00:00",
+    "source": "UK MAIB",
+    "trade": true
+   },
+   {
+    "published": "2026-12-02T23:59:20+00:00",
+    "source": "UK MAIB",
+    "trade": true
+   },
+   {
+    "published": "2026-12-03T00:01:00+00:00",
+    "source": "Isle of Wight County Press",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "UK MAIB",
+   "Isle of Wight County Press"
+  ],
+  "title": "Baltic Klipper report published",
+  "topic": "Baltic Klipper container loss",
+  "us": false
+ },
  "baltic-leader-egypt-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -1088,36 +1148,26 @@
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
    "Eye Opener: Floods rip through California",
-   "First responders rescue residents trapped by California flooding"
+   "First responders rescue residents trapped by California flooding",
+   "Chopper rescues and stricken cars towed as flash floods smash CA"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
+  "last_seen": "2026-12-03T00:29:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblRmRnZEeGpZUXRkb3MySlM2a21QNV84OUNPZ1ZjQXV1ekpZQXI5NkJUWGhRcVVyMnN3Tl9KSzhZSDNnN2h0LWM2SXBHN3Nfa2FkTDl2WVpueTE3UmZtY20wR0VWU3MzMV9xQ3duZEZoYmE1ekk5Z2NJN0RCUE1CZkIxbnQ0TUo1X2NLM0wyaXM4dHQxUkZJLS1TUlRkUU5oRGkyZUdlVklHMnRLWXdSb2EtcTJ3RDg?oc=5",
    "published": "2026-12-02T04:19:29+00:00",
    "title": "First responders rescue residents trapped by California flooding"
   },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnFvUlAxcmFmTFNEdFV0X2hoaEZ2eWxwM2U3WWlxZmdFU25hUnNCVjVQb01KMVpoZWJWUlJPZkRFeFFMX2Vhck0wdTh2NGlXTnRsM1FqN1dGaDFMR25nT2ljNlN6cExlZzFYdVhRNFNydkJFcVZnd19EM0lSTDF0eVBhc19CRkRLei1B?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXF1alZRU1hlZHpoWHNXaTlLVDI5YmlIV2VpU0JaQ2YzdzZVQjJBSkNCZjdYSmZCeG1mUWhhNUFkTWVtUk9KYUozTnNfQWdIMW04RVAxbzU4a1JUMHE3Qm1YTUlCc1llZi14ZlMxczJ2STlhczVjckl6NzF1VWtUZV84MF9JV0tvazNuTWdQdTRFOUZUWDg5UWVmSW5PcDkwRDUtNTd5Y1JpQjBfbC00STREa3VsT0FCUGdtTXNfTQ?oc=5",
   "names": [],
-  "one_line": "Severe floods ripped through parts of California.",
-  "recent": [
-   {
-    "published": "2026-12-02T12:00:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T04:19:29+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 30,
+  "one_line": "Chopper rescues and stranded cars are reported as flash floods hit California.",
+  "recent": [],
+  "score": 45,
   "sources": [
    "CBS News",
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Eye Opener: Floods rip through California",
+  "title": "Chopper rescues and stricken cars towed as flash floods smash CA",
   "topic": "Floods rip through California",
   "us": true
  },
@@ -1454,6 +1504,39 @@
   "topic": "Carnival cruise ships size ranking",
   "us": true
  },
+ "carnival-grinchmas-cancellation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T00:29:20+00:00",
+  "headlines": [
+   "Carnival Cancels Popular Grinchmas Celebrations for July 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:29:20+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/carnival-cancels-popular-grinchmas-celebrations-for-july-2027/226873",
+   "published": "2026-12-03T00:24:11+00:00",
+   "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027"
+  },
+  "link": "https://www.cruisehive.com/carnival-cancels-popular-grinchmas-celebrations-for-july-2027/226873",
+  "names": [],
+  "one_line": "Carnival Cruise Line cancels Grinchmas celebrations planned for its Australia-based ships in July 2027.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:24:11+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027",
+  "topic": "Carnival cancels Grinchmas events",
+  "us": true
+ },
  "carnival-itinerary-change": {
   "alerted": null,
   "big_sent": false,
@@ -1521,12 +1604,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 35,
+    "hours": 36,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.3,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 141228
+    "views": 141949
    }
   ]
  },
@@ -3675,21 +3758,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 146,
+    "hours": 147,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 239711
+    "views": 240221
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 99,
+    "hours": 100,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 34.2,
+    "ratio": 34.4,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 112641
+    "views": 113390
    }
   ]
  },
@@ -4570,12 +4653,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 177,
+    "hours": 178,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 85725
+    "views": 86070
    }
   ]
  },
@@ -4716,12 +4799,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 81,
+    "hours": 82,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 7.5,
+    "ratio": 7.7,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 140488
+    "views": 143450
    }
   ]
  },
@@ -6045,12 +6128,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 168,
+    "hours": 169,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.3,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1331041
+    "views": 1335322
    }
   ]
  },
@@ -7897,12 +7980,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 27,
+    "hours": 28,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 77398
+    "views": 80683
    }
   ]
  },
@@ -8322,12 +8405,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 131,
+    "hours": 132,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.7,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 271407
+    "views": 271679
    }
   ]
  },
@@ -9067,6 +9150,41 @@
   "title": "Tanker overturns on auto in Jharkhand’s Gumla, six killed; schoolchildren among victims",
   "topic": "Tanker overturns on autorickshaw",
   "us": false
+ },
+ "texas-mosque-fires-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T00:29:20+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-03T00:29:20+00:00",
+  "headlines": [
+   "Fires at 2 Texas mosques prompt investigation and $20,000 reward"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T00:29:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0IyUHlJQkZuQTJ4X2phZDVLRkRNTjRxUkplYWVoU3NYbHJoSC1RS005STJIQmFNUWhGOWJSU2VuNFBVU3NDWFlUVWs1RnVxZnp0ajJmekJ5bGZhekxFM2s0TmVSOE1pSnRkY2NrdTRRQ1pvOUx0eC1wV2t4OU1Jek1BYTFsSXBBVW11R2lyN0hjVFcweHROdTd2NXJNSFBuTUkwYXJIeVlTcHZZZ05na0xFTExMSlUxUjI1UFBsam14ZTQ?oc=5",
+   "published": "2026-12-03T00:08:00+00:00",
+   "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0IyUHlJQkZuQTJ4X2phZDVLRkRNTjRxUkplYWVoU3NYbHJoSC1RS005STJIQmFNUWhGOWJSU2VuNFBVU3NDWFlUVWs1RnVxZnp0ajJmekJ5bGZhekxFM2s0TmVSOE1pSnRkY2NrdTRRQ1pvOUx0eC1wV2t4OU1Jek1BYTFsSXBBVW11R2lyN0hjVFcweHROdTd2NXJNSFBuTUkwYXJIeVlTcHZZZ05na0xFTExMSlUxUjI1UFBsam14ZTQ?oc=5",
+  "names": [],
+  "one_line": "Fires at two Texas mosques prompt a police investigation and a reward offer.",
+  "recent": [
+   {
+    "published": "2026-12-03T00:08:00+00:00",
+    "source": "Spectrum News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Spectrum News"
+  ],
+  "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
+  "topic": "Texas mosque fires investigation",
+  "us": true
  },
  "thunderbird-casino-charity": {
   "alerted": null,

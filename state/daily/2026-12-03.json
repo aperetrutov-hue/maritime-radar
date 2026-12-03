@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 95,
    "reason": "Connected to Ukraine-Russia armed conflict and naval actions",
    "title": "Russia demands clarification regarding Ukraine's sinking of a warship in Libya."
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to naval defense surveillance and military contracting for the Royal Navy.",
+   "title": "UK unveils plan to outsource Royal Navy submarine surveillance"
   }
  ],
  "items": [
@@ -256,6 +261,55 @@
    "score": 5,
    "story": "death-row-inmate-update",
    "title": "Tennessee agrees to move Christa Pike out of isolation after botched execution",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "baltic-klipper-container-loss",
+   "title": "Baltic Klipper report published",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "baltic-klipper-container-loss",
+   "title": "Loss of 16 containers from the refrigerated cargo ship Baltic Klipper",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "california-floods",
+   "title": "Chopper rescues and stricken cars towed as flash floods smash CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "baltic-klipper-container-loss",
+   "title": "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "texas-mosque-fires-investigation",
+   "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "aesen-hybrid-crew-boat",
+   "title": "Renovation Project Converts Crew Transfer Vessel to Electric Propulsion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "carnival-grinchmas-cancellation",
+   "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027",
    "us": true
   }
  ],
