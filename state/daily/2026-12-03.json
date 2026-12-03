@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 26,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -110,6 +110,11 @@
    "conf": 80,
    "reason": "Pearl Harbor telegram from WWII historical attack",
    "title": "'Hostilities with Japan commenced,' National Archives recovers lost Pearl Harbor telegram from 1941"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attack on a ship linked to hybrid warfare fears involving Russia.",
+   "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia"
   }
  ],
  "items": [
@@ -916,6 +921,27 @@
    "score": 5,
    "story": "pba-semis-fire-off",
    "title": "PBA semis fire off as TNT tangles with Ginebra, NLEX faces Converge",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "road-tanker-accident-india",
+   "title": "Mangaluru Cash Carpet: Rs 500 Notes Scatter Across Highway After Bike-Tanker Collision, Crowd Rushes In",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "purus-vortex-csov-review",
+   "title": "VESSEL REVIEW | Purus Vortex – CSOV with 120-person accommodation for North Sea windfarm work",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "bfs-lounge-ship-review",
+   "title": "VESSEL REVIEW | BFS Lounge Ship – Charter boat for bay and canal cruising in Tokyo",
    "us": false
   }
  ],
