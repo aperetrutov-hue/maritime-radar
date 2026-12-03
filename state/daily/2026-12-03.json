@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 73,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2886,6 +2886,27 @@
    "story": "moroccan-navy-cannabis-seizure",
    "title": "Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain, arrests two suspects",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ntsb-septa-fire-investigation",
+   "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah firefighter missing after falling overboard on Royal Caribbean cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "caribbean-cruise-medevac-helicopter",
+   "title": "Cruise passenger’s vacation unexpectedly cut short by a helicopter rescue",
+   "us": true
   }
  ],
  "morning_sent": true,
