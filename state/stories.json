@@ -2510,20 +2510,20 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T21:58:34+00:00",
+  "brk_at": "2026-12-03T22:08:15+00:00",
   "brk_score": 85,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "A ship carrying 2,800 tons of wheat bound for Oristano runs aground in Türkiye.",
-   "Rescue operations continue for ship carrying Azerbaijani citizens in Istanbul",
    "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
    "Cargo ship runs aground in Turkey due to severe storm",
    "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul",
-   "Crew rescued by rope from storm-hit ship off Istanbul"
+   "Crew rescued by rope from storm-hit ship off Istanbul",
+   "Seven Azerbaijanis among 10 rescued from grounded ship off Istanbul",
+   "Search and rescue efforts continue for 10 crew members of stranded vessel off Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-03T21:58:34+00:00",
+  "last_seen": "2026-12-03T22:08:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
    "published": "2026-12-03T21:52:02+00:00",
@@ -2579,6 +2579,16 @@
     "published": "2026-12-03T21:52:02+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T17:33:43+00:00",
+    "source": "Report.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T20:09:09+00:00",
+    "source": "İlke Haber Ajansı",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2599,7 +2609,9 @@
    "L'Unione Sarda",
    "Zamin.uz",
    "blue News",
-   "Facebook"
+   "Facebook",
+   "Report.az",
+   "İlke Haber Ajansı"
   ],
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
   "topic": "Cargo ship aground off Istanbul",
@@ -5591,15 +5603,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Wife of Georgia firefighter who fell overboard on Royal Caribbean cruise set to finally get some answers",
    "Georgia Firefighter Disappears Overboard During Family Cruise",
    "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
    "Royal Caribbean Refused to Show Wife Footage of Husband Going Overboard",
    "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard",
-   "Savannah firefighter dies after falling overboard on Royal Caribbean cruise"
+   "Savannah firefighter dies after falling overboard on Royal Caribbean cruise",
+   "Savannah firefighter dies after reportedly falling from cruise ship"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T21:58:34+00:00",
+  "last_seen": "2026-12-03T22:08:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOek9ocDZxMGk5UGZIU2ZmSjdSdjFmQVFxcmJEZEhJbHYwanQtZFpSc05laXpRUTc0dFVvTi1Xc3gyRDlraktPczdETGtLM24ycWlmU1lwY3Q2YWRtaklkN1puMkctUzV6RnpkZk9TRXdTb2p5WVNpN19jU2FEQVMwUHBtSjh6YmFXcVJJYU43SFhmVHdERGJHcHR5U3BZM0lkNHZ3dDNVRG9HcEdkc25uZHNR?oc=5",
    "published": "2026-12-03T21:34:16+00:00",
@@ -5690,6 +5702,11 @@
     "published": "2026-12-03T19:46:00+00:00",
     "source": "WTOC",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T11:24:25+00:00",
+    "source": "WSAV-TV",
+    "trade": false
    }
   ],
   "score": 95,
@@ -5706,7 +5723,8 @@
    "SuaraGarut.ID",
    "cwibc.co.id",
    "People.com",
-   "Cruise Law News"
+   "Cruise Law News",
+   "WSAV-TV"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -7564,6 +7582,33 @@
   ],
   "title": "Three new calves offer hope for critically endangered Iberian orcas",
   "topic": "Endangered Iberian orca calves born",
+  "us": false
+ },
+ "ibiza-voyage-recorder-beacon": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T22:08:15+00:00",
+  "headlines": [
+   "Voyage recorder beacon recovered off Ibiza"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T22:08:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWm9TaUNWNmFSbGNLMEY4QXk2by1xZXdjVHRkbzI3dFQxR0s2ZlNjYjFKWTdqY2ROb1FyQVhKM1NOWHJOQXg0b2xoTnRjTnBPWDgxN0FCNzhNYXRBTHctTmR2aHZZZi1lMFBNRm83dlNEbjBqblAwdVJEZ1VDOVo3dXhB?oc=5",
+   "published": "2026-12-03T03:14:01+00:00",
+   "title": "Voyage recorder beacon recovered off Ibiza"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWm9TaUNWNmFSbGNLMEY4QXk2by1xZXdjVHRkbzI3dFQxR0s2ZlNjYjFKWTdqY2ROb1FyQVhKM1NOWHJOQXg0b2xoTnRjTnBPWDgxN0FCNzhNYXRBTHctTmR2aHZZZi1lMFBNRm83dlNEbjBqblAwdVJEZ1VDOVo3dXhB?oc=5",
+  "names": [],
+  "one_line": "A voyage recorder beacon has been recovered off the coast of Ibiza.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "RUSSPAIN.com"
+  ],
+  "title": "Voyage recorder beacon recovered off Ibiza",
+  "topic": "Voyage recorder beacon recovered",
   "us": false
  },
  "idiots-in-boats-compilation": {
@@ -16029,6 +16074,39 @@
   "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
   "topic": "Transocean Valaris acquisition",
   "us": true
+ },
+ "traumschiff-cruise-cancelled": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T22:08:15+00:00",
+  "headlines": [
+   "Germany’s Famous Traumschiff Cancels Cruise After €20 Million Refurbishment"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T22:08:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnM0bV9nS2RJM1FtMG80am9fWmpVREZJRGY5UTBIOVFJeFZrTnBlRnk1dUlwTHV2Yl9DMkVZZ1hvYUhfSXBkM1RYNGQzWDFjSGxweUp1b3RwVXFhTG1SQWNUMGVITDhIMENxVFJXbndEdzJ5WnoyLVFzTUxYYkttNmRTVDZFM0lmTDV3UVFYZ1MyNjlGN1gwenBWM0VzZHRCMzNWelBoalU3QkVZdGwwcmhtMC1SSWJt?oc=5",
+   "published": "2026-12-03T21:35:54+00:00",
+   "title": "Germany’s Famous Traumschiff Cancels Cruise After €20 Million Refurbishment"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnM0bV9nS2RJM1FtMG80am9fWmpVREZJRGY5UTBIOVFJeFZrTnBlRnk1dUlwTHV2Yl9DMkVZZ1hvYUhfSXBkM1RYNGQzWDFjSGxweUp1b3RwVXFhTG1SQWNUMGVITDhIMENxVFJXbndEdzJ5WnoyLVFzTUxYYkttNmRTVDZFM0lmTDV3UVFYZ1MyNjlGN1gwenBWM0VzZHRCMzNWelBoalU3QkVZdGwwcmhtMC1SSWJt?oc=5",
+  "names": [],
+  "one_line": "Germany's famous cruise ship cancels its voyage following an expensive refurbishment.",
+  "recent": [
+   {
+    "published": "2026-12-03T21:35:54+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Rus Tourism News"
+  ],
+  "title": "Germany’s Famous Traumschiff Cancels Cruise After €20 Million Refurbishment",
+  "topic": "Traumschiff cruise cancellation",
+  "us": false
  },
  "tridentis-frigate-concept": {
   "alerted": null,

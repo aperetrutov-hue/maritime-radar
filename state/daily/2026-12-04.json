@@ -1,0 +1,44 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "traumschiff-cruise-cancelled",
+   "title": "Germany’s Famous Traumschiff Cancels Cruise After €20 Million Refurbishment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah firefighter dies after reportedly falling from cruise ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Seven Azerbaijanis among 10 rescued from grounded ship off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Search and rescue efforts continue for 10 crew members of stranded vessel off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ibiza-voyage-recorder-beacon",
+   "title": "Voyage recorder beacon recovered off Ibiza",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
