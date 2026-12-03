@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -557,6 +557,27 @@
    "score": 65,
    "story": "cargo-ship-aground-istanbul",
    "title": "10 sailors rescued after a ship ran aground in Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "permanent-on-site-pipe-repairs",
+   "title": "Permanent on-site pipe repairs around the world",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ferry-assalama-morocco-aground",
+   "title": "The Slow Agony of the Ferry “Assalama” on the Atlantic Coast of Morocco",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
    "us": false
   }
  ],
