@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -175,6 +175,11 @@
    "conf": 95,
    "reason": "NATO military exercises involving Arctic forces and troops in Finland.",
    "title": "NATO Arctic Force Begins First Joint Exercise With Finnish Troops in Finland"
+  },
+  {
+   "conf": 100,
+   "reason": "Military attack causing casualties in Kuwait",
+   "title": "Army defends effort to prevent \"loss of life\" in Kuwait attack that killed 6 service members"
   }
  ],
  "items": [
@@ -1710,6 +1715,104 @@
    "story": "teen-bike-explosion-crash",
    "title": "Teenager’s bike explodes after jumping red and crashing into car",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "breast-cancer-no-lump",
+   "title": "Why some breast cancers don't cause a lump — and what to look for instead",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "Royal Caribbean passenger went overboard. Now his wife is fighting to see the footage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "uk-police-chase-car-crash",
+   "title": "Pictured: Mother, 21, killed when Seat Ibiza she was passenger in crashed after being chased by police",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "california-police-animals-in-car",
+   "title": "California Police Find Injured Foxes and Tortoise in Car",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rms-titanic-book-documentary",
+   "title": "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "bremenports-methanol-diesel-dredger",
+   "title": "Bremenports Tests Methanol-Diesel Blend on Dredging Barge in Germany",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "norwegian-bliss-nyc-repositioning",
+   "title": "Norwegian Bliss Repositions to New York City for the Winter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "texas-home-plane-crash",
+   "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "west-sussex-shipping-containers-investigation",
+   "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah firefighter dies after falling from cruise ship balcony during family trip",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "heat-pumps-older-homes-expert",
+   "title": "Heating expert challenges misconception that older homes aren't suitable for heat pumps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "baltic-klipper-container-loss",
+   "title": "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Sagamore Bridge reopens after head-on crash involving fuel tanker",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -1048,15 +1048,15 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Cause revealed after 16 containers fell from cargo ship off the Isle of Wight",
    "MAIB links Solent container loss to pre-arrival unlashing",
    "Containers partly unsecured before 16 lost at sea",
    "MAIB Finds Unsecured Cargo Caused Baltic Klipper Container Loss",
    "Baltic Klipper Loses 16 Containers After Cargo Securing Failure",
-   "Containers lost after crew loosened lashings at sea to save time"
+   "Containers lost after crew loosened lashings at sea to save time",
+   "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T13:33:18+00:00",
+  "last_seen": "2026-12-03T14:12:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVng5azJLMjZTdlZDc3duSTRXYUE4aE1UcC1NS1ZacnFtRExtcHNYczhobndUSVVLZjVGTW1xNVQ0QUVJb3dETnZ3VDJOREgxMFRPS0RUYkp4WVpibkczN1FYLWphN3o3VFh2SG5ZYmZoYWk4dGNZUjg0T2NySGVnT0RqSW15S3E1MlY1R3lyN3lzckJUbElIUFVQX3hlX1BVSi1vRkJTQUhkUjVHemZTb0t5bFBqSV8xSEE?oc=5",
    "published": "2026-12-03T13:11:07+00:00",
@@ -1092,6 +1092,11 @@
     "published": "2026-12-03T13:11:07+00:00",
     "source": "TradeWinds News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T09:53:32+00:00",
+    "source": "BBC",
+    "trade": false
    }
   ],
   "score": 55,
@@ -1102,7 +1107,8 @@
    "Yahoo News New Zealand",
    "cwibc.co.id",
    "SuaraGarut.ID",
-   "TradeWinds News"
+   "TradeWinds News",
+   "BBC"
   ],
   "title": "Baltic Klipper report published",
   "topic": "Baltic Klipper container loss",
@@ -1418,6 +1424,72 @@
   "topic": "Bodrum cruise port traffic",
   "us": false
  },
+ "breast-cancer-no-lump": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Why some breast cancers don't cause a lump — and what to look for instead"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IM0pVb2wyU2RuX1A1cDQxVHdTYUJWSXBKV1p6THNjVnFvRFlxaWtfMlB3WGUxTkRxYnpjV3A0VlQ0QTBmZGswT0ZpeDZkRGhENHBmWHpWMTJJZHM20gFiQVVfeXFMTUMzTjlZRDJSY3RkU1BnbC1DemtaTThQc1Jzelp5Vi1oZFJwbTBoX0sxZjdqOXdMSXFXV0xGb2l5cE5kQlBXeGtsNThGdHcwOWVaV29RVWY5czd2MlpjVzRmUHc?oc=5",
+   "published": "2026-12-03T12:55:43+00:00",
+   "title": "Why some breast cancers don't cause a lump — and what to look for instead"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IM0pVb2wyU2RuX1A1cDQxVHdTYUJWSXBKV1p6THNjVnFvRFlxaWtfMlB3WGUxTkRxYnpjV3A0VlQ0QTBmZGswT0ZpeDZkRGhENHBmWHpWMTJJZHM20gFiQVVfeXFMTUMzTjlZRDJSY3RkU1BnbC1DemtaTThQc1Jzelp5Vi1oZFJwbTBoX0sxZjdqOXdMSXFXV0xGb2l5cE5kQlBXeGtsNThGdHcwOWVaV29RVWY5czd2MlpjVzRmUHc?oc=5",
+  "names": [],
+  "one_line": "An article discusses why certain breast cancers do not form a lump and what symptoms to watch for instead.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:55:43+00:00",
+    "source": "FOX 29 Philadelphia",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "FOX 29 Philadelphia"
+  ],
+  "title": "Why some breast cancers don't cause a lump — and what to look for instead",
+  "topic": "Breast cancer symptoms",
+  "us": true
+ },
+ "bremenports-methanol-diesel-dredger": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Bremenports Tests Methanol-Diesel Blend on Dredging Barge in Germany"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelNIUF91X2JYUjVDS0Y2dEFvZnFIM0FhUFBCbjJza2YxWnRrNnpYMldBS2tuYV9PMXB0ZGRVSGc2VHRvMUhyTWh4UmZSOTBNTXgwNVFoUjlQM1NCal96SXF6dWhRdWRyZFBWdklvajF3VDlPZ2YtaFlVRUhsZW9hamNYbDF6U3ZVRFBjTGR6UWhtOGRfUnl1VlJkdmtIMldNT21hVlNOSDhybEl6SkhES29YRkd0UQ?oc=5",
+   "published": "2026-12-03T13:35:24+00:00",
+   "title": "Bremenports Tests Methanol-Diesel Blend on Dredging Barge in Germany"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelNIUF91X2JYUjVDS0Y2dEFvZnFIM0FhUFBCbjJza2YxWnRrNnpYMldBS2tuYV9PMXB0ZGRVSGc2VHRvMUhyTWh4UmZSOTBNTXgwNVFoUjlQM1NCal96SXF6dWhRdWRyZFBWdklvajF3VDlPZ2YtaFlVRUhsZW9hamNYbDF6U3ZVRFBjTGR6UWhtOGRfUnl1VlJkdmtIMldNT21hVlNOSDhybEl6SkhES29YRkd0UQ?oc=5",
+  "names": [],
+  "one_line": "Bremenports conducts tests using a methanol-diesel fuel blend on a dredging barge in Germany.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:35:24+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Bremenports Tests Methanol-Diesel Blend on Dredging Barge in Germany",
+  "topic": "Methanol fuel dredging barge",
+  "us": false
+ },
  "brisbane-commercial-marina-opens": {
   "alerted": null,
   "big_sent": false,
@@ -1719,6 +1791,39 @@
   ],
   "title": "Chopper rescues and stricken cars towed as flash floods smash CA",
   "topic": "Floods rip through California",
+  "us": true
+ },
+ "california-police-animals-in-car": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "California Police Find Injured Foxes and Tortoise in Car"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVHltdE1NWDRMNUwzUzlBUWRheUxkSVItSDNXUzVrTWhSRUM5YXpHbGN3dEY2b1BNODBieldwTlpHdGFhaTdmWHNGaHlzcjZDaWlRTmxzelVEQko2cmZBUmpEUDdGbndi?oc=5",
+   "published": "2026-12-03T13:38:52+00:00",
+   "title": "California Police Find Injured Foxes and Tortoise in Car"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVHltdE1NWDRMNUwzUzlBUWRheUxkSVItSDNXUzVrTWhSRUM5YXpHbGN3dEY2b1BNODBieldwTlpHdGFhaTdmWHNGaHlzcjZDaWlRTmxzelVEQko2cmZBUmpEUDdGbndi?oc=5",
+  "names": [],
+  "one_line": "California police discover injured foxes and a tortoise inside a vehicle.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:38:52+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "cwibc.co.id"
+  ],
+  "title": "California Police Find Injured Foxes and Tortoise in Car",
+  "topic": "Animals found in car",
   "us": true
  },
  "calmac-ferry-meets-speed-requirements": {
@@ -4527,7 +4632,7 @@
  },
  "firefighter-man-overboard-footage-quest": {
   "alerted": "2026-12-03T07:43:01+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-03T11:26:17+00:00",
   "brk_score": 85,
@@ -4538,14 +4643,15 @@
    "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
    "Georgia firefighter Leo Conlon falls overboard from Royal Caribbean cruise ship balcony during family trip",
    "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence",
-   "‘Tragedy’: Firefighter falls from cruise ship on anniversary"
+   "‘Tragedy’: Firefighter falls from cruise ship on anniversary",
+   "Savannah firefighter dies after falling from cruise ship balcony during family trip"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T11:26:17+00:00",
+  "last_seen": "2026-12-03T14:12:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdFVKckFvSFl1NnBNakRWTC1mNWhXMVhqNnZpVnF5V1V5U1JLaUlFZ2JKUWFhZW5nSjZJUmJxS2JhbFl5cm41WWRPLVZiSkVzeHhOcFJSVUJ4OGJ2alNmdWdELXJldDdzZHRaZzFLdUlCS0Z2a2s3cWpBT3IxZmJKRm5Vd0UyeVFOY0lBd3FhOS1NM2JEalpkd1Vzc0haWWVtc2FaVXhOSkNnQ0JoZ1cyOTRBSjlSdXZLRXR5QXFveERrekxyV205NUVrWUVPMklVNzBZekdFTXNzVTdYVFRXVnFQakFqQQ?oc=5",
-   "published": "2026-12-03T10:39:29+00:00",
-   "title": "‘Tragedy’: Firefighter falls from cruise ship on anniversary"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3YUdEOXc4emJBTlJZNEZxMlJLNDhfTGIyNDdlOVIyZkVGZS1tbFo0cWZ3bGRfTnpkNmNodEtYWmttclJmVS05ZXNxRUZqUThTN2lQT2RXY3ZIMTFkV1prTkl2TERRY3BVbU50MFZNSE03V25GZ3JLMDlvUWMxYWpFaUpBQldwMmx1SElB?oc=5",
+   "published": "2026-12-03T13:49:00+00:00",
+   "title": "Savannah firefighter dies after falling from cruise ship balcony during family trip"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9yZENBRlVSbVcxVVdFejJ3WUZFWGVTTUVQZ001TU4yZGhGLVJpaVVValpaaVdBTk1YTW5ULU5fXzFyWEt0Y2JyWVdTbmhFMW1iYnpZUVY2MzlBSUx1a0NkdW5Fei14TEVtTlRSZ0RlNG5sdF9WTDh6MEdFa2xGNnMyaUhWSFpoSlVnSlY1RmxMczZWWUZCaVJ5aw?oc=5",
   "names": [
@@ -4567,6 +4673,11 @@
     "published": "2026-12-03T10:39:29+00:00",
     "source": "The Nightly",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:49:00+00:00",
+    "source": "WJCL",
+    "trade": false
    }
   ],
   "score": 85,
@@ -4574,7 +4685,8 @@
    "The Sun",
    "New York Post",
    "NY Post tag cruises",
-   "The Nightly"
+   "The Nightly",
+   "WJCL"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
@@ -5612,6 +5724,39 @@
   "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
   "topic": "Hatteras Ocracoke ferry suspension",
   "us": true
+ },
+ "heat-pumps-older-homes-expert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Heating expert challenges misconception that older homes aren't suitable for heat pumps"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejRCal9JZ2Y5aGVmQ2twUlZMOXJpcDNYRDFsWkV5MElTZHR1UmZWektscnIyRDhKZ0xLNFJUN0JMUS1RaUR4bERUUU5MZlpFVWkweVRaVG8yNWNNUnR3eDc0Q0hOTEl3TG00X3VJLWstaERWZFRVR1c4Y2FHd0VyU0s5SF9zVC1wWjBReGNpNl8?oc=5",
+   "published": "2026-12-03T05:25:00+00:00",
+   "title": "Heating expert challenges misconception that older homes aren't suitable for heat pumps"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejRCal9JZ2Y5aGVmQ2twUlZMOXJpcDNYRDFsWkV5MElTZHR1UmZWektscnIyRDhKZ0xLNFJUN0JMUS1RaUR4bERUUU5MZlpFVWkweVRaVG8yNWNNUnR3eDc0Q0hOTEl3TG00X3VJLWstaERWZFRVR1c4Y2FHd0VyU0s5SF9zVC1wWjBReGNpNl8?oc=5",
+  "names": [],
+  "one_line": "A heating expert addresses common misconceptions regarding the suitability of heat pumps for older residences.",
+  "recent": [
+   {
+    "published": "2026-12-03T05:25:00+00:00",
+    "source": "The Cool Down",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "Heating expert challenges misconception that older homes aren't suitable for heat pumps",
+  "topic": "Heat pumps in older homes",
+  "us": false
  },
  "hercules-rig-newfoundland": {
   "alerted": null,
@@ -8791,6 +8936,41 @@
   "topic": "Northern Liberties tree lighting",
   "us": true
  },
+ "norwegian-bliss-nyc-repositioning": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Norwegian Bliss Repositions to New York City for the Winter"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/norwegian-bliss-repositions-to-new-york-city-for-the-winter/",
+   "published": "2026-12-03T13:45:42+00:00",
+   "title": "Norwegian Bliss Repositions to New York City for the Winter"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/norwegian-bliss-repositions-to-new-york-city-for-the-winter/",
+  "names": [
+   "Norwegian Bliss"
+  ],
+  "one_line": "The cruise ship Norwegian Bliss repositions to New York City for its winter season deployment.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:45:42+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Norwegian Bliss Repositions to New York City for the Winter",
+  "topic": "Norwegian Bliss New York",
+  "us": true
+ },
  "norwegian-navy-frigate-near-miss": {
   "alerted": null,
   "big_sent": false,
@@ -9476,14 +9656,15 @@
   "breaking": false,
   "first_seen": "2026-12-03T11:26:17+00:00",
   "headlines": [
-   "Panama Canal sets 49-foot draft limit following record-low rainfall"
+   "Panama Canal sets 49-foot draft limit following record-low rainfall",
+   "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T11:26:17+00:00",
+  "last_seen": "2026-12-03T14:12:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
-   "published": "2026-12-03T11:00:34+00:00",
-   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTZYQm1PdmdjVGh2VlJZS1NaUGt6VXFoWjUxLTIyaFlDT19RaU1RTW5RTjAtekZVVUdNTFJndlZ3NXloVVpLMGJEQ3JHMlJBZFgwTDNlUGp0Vm14QjBoX0Y5dVlEY0I2NndzVlBHeTFxSHFDRWVLZk1RUTJGWmlBMXpNc0g5ekxzS3FQZzlzdW15dUh0TVFvQ2V5Q2k3YnljR04tQjln?oc=5",
+   "published": "2026-12-03T12:29:32+00:00",
+   "title": "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
   "names": [],
@@ -9493,11 +9674,17 @@
     "published": "2026-12-03T11:00:34+00:00",
     "source": "Container News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T12:29:32+00:00",
+    "source": "Container Management",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Container News"
+   "Container News",
+   "Container Management"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -10276,6 +10463,39 @@
   "topic": "Vehicle break-ins police investigation",
   "us": true
  },
+ "rms-titanic-book-documentary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0FuQ1VvVmQtZ09PUU9YMktUOUJneC1nTWxpNVNNSF9Ta3QxYVdBcmdWTG91azhqc0ppUEZZYldjaGM1QlBvYlo5cUFwOUw2ZnYyWnFmQm1FVGM3Mjl2OHNHdHEwd2RYRzNLTDRSZ29vclU5R0F3MmJWWEdDY0tCcTM1dG5nSEk5N3pXN0dHQ2h6a3RWMXNWa2F4SDhrejRJZXBOTnE2SWR4anJYUlhoenloWWtqdw?oc=5",
+   "published": "2026-12-03T13:38:00+00:00",
+   "title": "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0FuQ1VvVmQtZ09PUU9YMktUOUJneC1nTWxpNVNNSF9Ta3QxYVdBcmdWTG91azhqc0ppUEZZYldjaGM1QlBvYlo5cUFwOUw2ZnYyWnFmQm1FVGM3Mjl2OHNHdHEwd2RYRzNLTDRSZ29vclU5R0F3MmJWWEdDY0tCcTM1dG5nSEk5N3pXN0dHQ2h6a3RWMXNWa2F4SDhrejRJZXBOTnE2SWR4anJYUlhoenloWWtqdw?oc=5",
+  "names": [],
+  "one_line": "A new release explores the historical legacy and forgotten figures of the RMS Titanic disaster.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:38:00+00:00",
+    "source": "Belfast News Letter",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Belfast News Letter"
+  ],
+  "title": "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
+  "topic": "Titanic history and legacy",
+  "us": true
+ },
  "road-rage-human-remains": {
   "alerted": null,
   "big_sent": false,
@@ -10466,6 +10686,39 @@
   "topic": "Royal Caribbean China international guests",
   "us": false
  },
+ "royal-caribbean-passenger-overboard-footage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Royal Caribbean passenger went overboard. Now his wife is fighting to see the footage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHo3cGtZOGZpRGVqcU9SRkczeTF1UWVOWmxPMlphN19naUV6YnpfYUc1bl9JVWN3VUtIYVIzMko0MnowOEFZUFpxSEpwMjN2YllaLVJ3LUVmX0QtbjFsX2Y2VE1EUnVfdW5BWjNUSVJiVkhFa3hlV3FEV3RkQWNLcVRGbGpoLXNrc0h6dWVLZElyNm9QaGJlWlVtR29XZFFTZVBQeUVvaFVCN185cUNuR01ReG5OLUNNZ0tieG8yOFFndw?oc=5",
+   "published": "2026-12-03T13:50:13+00:00",
+   "title": "Royal Caribbean passenger went overboard. Now his wife is fighting to see the footage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHo3cGtZOGZpRGVqcU9SRkczeTF1UWVOWmxPMlphN19naUV6YnpfYUc1bl9JVWN3VUtIYVIzMko0MnowOEFZUFpxSEpwMjN2YllaLVJ3LUVmX0QtbjFsX2Y2VE1EUnVfdW5BWjNUSVJiVkhFa3hlV3FEV3RkQWNLcVRGbGpoLXNrc0h6dWVLZElyNm9QaGJlWlVtR29XZFFTZVBQeUVvaFVCN185cUNuR01ReG5OLUNNZ0tieG8yOFFndw?oc=5",
+  "names": [],
+  "one_line": "The wife of a Royal Caribbean passenger who went overboard is fighting to view surveillance footage of the incident.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:50:13+00:00",
+    "source": "Royal Caribbean Blog",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Royal Caribbean Blog"
+  ],
+  "title": "Royal Caribbean passenger went overboard. Now his wife is fighting to see the footage",
+  "topic": "Cruise passenger overboard footage",
+  "us": true
+ },
  "royal-caribbean-towel-rule": {
   "alerted": null,
   "big_sent": false,
@@ -10606,10 +10859,11 @@
    "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
    "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
    "Fuel tanker, car collide head-on on Sagamore Bridge",
-   "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker"
+   "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker",
+   "Sagamore Bridge reopens after head-on crash involving fuel tanker"
   ],
   "hot": "sagamore-bridge-tanker-crash",
-  "last_seen": "2026-12-03T13:33:18+00:00",
+  "last_seen": "2026-12-03T14:12:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDYzVmpXaG8tWXNiWXdFaEh5MkFNc0ZsWE5tVUNPankyS2JCWlRwMDFwNjBLc0VuS21aZUlxUHFIeklHVzZxZG9RazJUb0hSaTdfbURDam8wM1ZoMWlVZmhHSmtmSjlEMkV1VE52ZlNEc0tvM3c2ZUU4Sm8yYzZWck5GdkdkMnA1VFNqVGVOakxGWUd3SjJUNDZicWVscl9FemtncVQ5dTJQSDdLcHRqeW9hTEZ4UEZtU1MxR2hYR2U4a0tNYVp2bW5YMUoxRm14WWNNeUFZczdTclRxVm5FdlhKb9IB9wFBVV95cUxOWHVWY3ZjNFIwS3VvM0xVQURJTy1fcU05SERCS0dZY2pncTVNUVVqWklzbUdta2syZVo2WHR6VDdJcV9HWm9ObVdtVmJVZ3o3bGhvQnNGdjdpbHptejlEaE5fX2ZQakdRQ1JBa0ZzSW84VWlwLW5Cd2NTMFZydnRXVkJ2ZkxPQlZPbkM0cFNKZ2xzd0tSZk1UQlBEd05oZ1l1M0ZxOGZIRlRNOW1ZNWs1ckJzTy1ZTVlfTGhXeUxBMS1nclVVdDdnZHYtS0lMb25la0NaTUk4UEt6SXdiNDFNZnFVb2ZvckF6SHE5Wlp1YWZ4eWR0elhr?oc=5",
    "published": "2026-12-03T13:00:36+00:00",
@@ -10637,6 +10891,11 @@
    {
     "published": "2026-12-03T13:00:36+00:00",
     "source": "Boston 25 News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T02:56:28+00:00",
+    "source": "NBC Boston",
     "trade": false
    }
   ],
@@ -12191,25 +12450,26 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T10:47:34+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-03T14:12:16+00:00",
+  "brk_score": 50,
   "eff": 30,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
    "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
    "Small plane crashes into home and bursts into flames southeast of Dallas",
-   "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion"
+   "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion",
+   "2 dead after small plane crashes into home and bursts into flames southeast of Dallas"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:47:34+00:00",
+  "last_seen": "2026-12-03T14:12:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTkyQjljSDN3OWJObW5fczB5amc2aEF0NW9nUlFTLWdsblRhemVTc0dxcU1JOVdSV1c1VWRqUldVbE1EYUJhVDd5d1ZSNXFLZEhxZUpZX1NDaGhkd2EydnpBUkw4M1JSOWdiQ2pxVHFsQXlja2tOdUt5enNSRUR0RldHem1Gc242enY0cldyMkh4bzVKWDlTSNIBngFBVV95cUxOSGliSnk3NzR6YldCREZqM3R0NnUzRnhoV1F6US1DOGNzOGU0Rm9qcEkzQUNsU29tTnFNdmRpTGJSTzlmYy1vUVVwTGwxbjZfMW00Vk1iLU1qQ281cnF3d0Y5aTJLNHEzU3FlRVp0bklWckxnS3c3R19uTUVscjBkUWJvWXJ3U1IyZVFKSzNBUXdNVm1QM0tGVUhOR0NMdw?oc=5",
-   "published": "2026-12-03T06:06:25+00:00",
-   "title": "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXNBQi1nYXVKSmxRVWxnR2JDOWdzUmtHNVZtQTVrUk1ReWNkZm9oRnk1bG5IUE1Eb3V4WEJWdmZGSXhvM1Rhb3owNVk2Nnc3TzhTX21FYXN6OWh6T2t0Rnd1YzdFNEwxRWNGeE1mZUFsWmFnZGFrMFprLTdSSi0ycG5nbm5EM043MXc?oc=5",
+   "published": "2026-12-03T13:50:59+00:00",
+   "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas"
   },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZV9ZOHp4RnlqTVFaWUhYVDlOd3JIOGpTX05YaHRBZ2sxbkZZT0YxNnB6SlF2ZjRuSV9lMTNYcHdicGxiVzFjQmEybXg1a182ckhoMXVfUk5ncUxEQ1FxaGVzVzFYazFnOHVMQnp5MDFVbkdMMGlHTlo0ZlF1eXZHXzJjMUQ4RFcwSWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXNBQi1nYXVKSmxRVWxnR2JDOWdzUmtHNVZtQTVrUk1ReWNkZm9oRnk1bG5IUE1Eb3V4WEJWdmZGSXhvM1Rhb3owNVk2Nnc3TzhTX21FYXN6OWh6T2t0Rnd1YzdFNEwxRWNGeE1mZUFsWmFnZGFrMFprLTdSSi0ycG5nbm5EM043MXc?oc=5",
   "names": [],
-  "one_line": "A small plane crashed into a home and burst into flames southeast of Dallas.",
+  "one_line": "Two people die when a small plane crashes into a residential home southeast of Dallas and bursts into flames.",
   "recent": [
    {
     "published": "2026-12-03T02:55:42+00:00",
@@ -12225,14 +12485,19 @@
     "published": "2026-12-03T06:06:25+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T13:50:59+00:00",
+    "source": "Newsday",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 50,
   "sources": [
    "Newsday",
    "Daily Mail"
   ],
-  "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
+  "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
   "topic": "Plane crashes into Texas home",
   "us": true
  },
@@ -13038,6 +13303,39 @@
   ],
   "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
   "topic": "UK P&I Club merger",
+  "us": false
+ },
+ "uk-police-chase-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Pictured: Mother, 21, killed when Seat Ibiza she was passenger in crashed after being chased by police"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkpuTjBtaG5Ja1ZHV0pDYVlpRGhyVmdxVnZ1dU9iUldlTk5rSG00NEdvVnNTYzJEaElfRUVIR1UwdXVJb1JHZ1BxekZpdWVSbEwyZ1RuOWpRVjNjWU1tT1lrM25tNUpwZXVwTEJaWV9ZOHlLOEZIWG5HWkVXUFBMTHpOeE1kWFJEcUVrZjZLRzJFOS05R042RUJzTkVHVzZWTjRLSG42OVRhUW9NZ09YdE43Z1RDZ9IBogFBVV95cUxNeEZ2blJsM2QwYmlNLUI3THBieS1MUi1WbVd6YUM1S1JiRlVPYVQ2WU02bUFWTjVlMXVHcXFrVm1NQXk5NFZidVRwQUZJenB2LU9iZ2d3a2stc253MlR0aGpZVXFkRmJXQlpoOEFZU0p0VU1HNXQzMEwtVlBIVi15cHd2V21OSjhRTzVhUVplU2tjWWtjbG9ES1VldC1teWFTMlE?oc=5",
+   "published": "2026-12-03T12:05:28+00:00",
+   "title": "Pictured: Mother, 21, killed when Seat Ibiza she was passenger in crashed after being chased by police"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkpuTjBtaG5Ja1ZHV0pDYVlpRGhyVmdxVnZ1dU9iUldlTk5rSG00NEdvVnNTYzJEaElfRUVIR1UwdXVJb1JHZ1BxekZpdWVSbEwyZ1RuOWpRVjNjWU1tT1lrM25tNUpwZXVwTEJaWV9ZOHlLOEZIWG5HWkVXUFBMTHpOeE1kWFJEcUVrZjZLRzJFOS05R042RUJzTkVHVzZWTjRLSG42OVRhUW9NZ09YdE43Z1RDZ9IBogFBVV95cUxNeEZ2blJsM2QwYmlNLUI3THBieS1MUi1WbVd6YUM1S1JiRlVPYVQ2WU02bUFWTjVlMXVHcXFrVm1NQXk5NFZidVRwQUZJenB2LU9iZ2d3a2stc253MlR0aGpZVXFkRmJXQlpoOEFZU0p0VU1HNXQzMEwtVlBIVi15cHd2V21OSjhRTzVhUVplU2tjWWtjbG9ES1VldC1teWFTMlE?oc=5",
+  "names": [],
+  "one_line": "A 21-year-old mother was killed when the car she was riding in crashed following a police chase.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:05:28+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Pictured: Mother, 21, killed when Seat Ibiza she was passenger in crashed after being chased by police",
+  "topic": "Fatal police pursuit crash",
   "us": false
  },
  "unctad-sea-trade-forecast": {
@@ -14013,6 +14311,39 @@
   ],
   "title": "More Than 100 Feared Dead in West Africa Sea Tragedy",
   "topic": "West Africa migrant boat sinkings",
+  "us": false
+ },
+ "west-sussex-shipping-containers-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T14:12:16+00:00",
+  "headlines": [
+   "Investigation reveals why 13 shipping containers washed up on West Sussex beaches"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T14:12:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnI0alJCYVlBbFhiSW9leEJtVnR2aFUtY2U3S2hMdWdfUTBOTzdXQURRdWVLQWhhWkVqZjNkQ2pGdGRaYktWbmVrZ3hpdXpoYzh2bFJCMXEzYXVCLUx0YWsxYlVUVmc5OXFrdEc1RmNNTWllMzRJT2QteUk4QjlVUGlKS1M1Q1dlMW0zVm42X2ktUlhMRTdOZE5peXFrdGppeWdhNEVxeTRhcy1ObUg4YWxwcEsyMXZjQTRHd2drMGVOYTBpZXFPVFd1b2k0OUQwcjFCaGh3N2hySHZTblE?oc=5",
+   "published": "2026-12-03T13:46:00+00:00",
+   "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnI0alJCYVlBbFhiSW9leEJtVnR2aFUtY2U3S2hMdWdfUTBOTzdXQURRdWVLQWhhWkVqZjNkQ2pGdGRaYktWbmVrZ3hpdXpoYzh2bFJCMXEzYXVCLUx0YWsxYlVUVmc5OXFrdEc1RmNNTWllMzRJT2QteUk4QjlVUGlKS1M1Q1dlMW0zVm42X2ktUlhMRTdOZE5peXFrdGppeWdhNEVxeTRhcy1ObUg4YWxwcEsyMXZjQTRHd2drMGVOYTBpZXFPVFd1b2k0OUQwcjFCaGh3N2hySHZTblE?oc=5",
+  "names": [],
+  "one_line": "An investigation reveals the cause behind thirteen shipping containers washing up on West Sussex beaches.",
+  "recent": [
+   {
+    "published": "2026-12-03T13:46:00+00:00",
+    "source": "SussexWorld",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "SussexWorld"
+  ],
+  "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
+  "topic": "Containers wash up on beach",
   "us": false
  },
  "wexford-river-car-rescue": {
