@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 59,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2104,6 +2104,97 @@
    "story": "lifeboat-davit-safety-guidelines",
    "title": "The Missing Link in Lifeboat Safety",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "disney-treasure-europe-2028",
+   "title": "Is Disney Cruise Line’s Treasure Headed to Europe in 2028?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "carnival-cruise-terminal-arrests-florida",
+   "title": "Cruise passengers arrested after warrants flagged during embarkation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "genting-dream-outdoor-skating-rink",
+   "title": "Dream Cruises introduces outdoor Christmas skating rink aboard Genting Dream",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "melbourne-cruise-schedule-december",
+   "title": "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "harpers-ferry-holiday-light-show",
+   "title": "Glow Up Your Holidays at the Harpers Ferry Holiday Light Show",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "west-sussex-shipping-containers-investigation",
+   "title": "Containers wash up in Sussex after cargo ship incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal to adjust Neopanamax draft limit following record low November rainfall",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "swan-hellenic-antarctic-cruises",
+   "title": "Swan Hellenic schedules 30 Antarctic expedition cruises for 2028-2029",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "7 Azerbaijani citizens rescued from cargo ship that ran aground in Türkiye",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "perth-single-vehicle-crash",
+   "title": "Woman dies in single-vehicle crash south of Perth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife of Firefighter Who Fell Overboard Says Cruise Officials Wouldn’t Show Her the Footage",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "smiths-falls-fatal-crash",
+   "title": "OPP investigating fatal crash west of Smiths Falls",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "cunard-queen-elizabeth-technical-issue",
+   "title": "Cunard’s Queen Elizabeth Resumes Cruise After Technical Issue",
+   "us": true
   }
  ],
  "morning_sent": true,

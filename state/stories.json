@@ -2148,24 +2148,24 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T15:29:42+00:00",
+  "brk_at": "2026-12-03T16:18:06+00:00",
   "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Zim restarts Black Sea service suspended by the Contship Jet sinking",
    "10 sailors rescued after a ship ran aground in Istanbul",
    "Seven Azerbaijani sailors among 10 crew members on cargo ship aground off Istanbul",
    "Cargo ship runs aground off Istanbul amid severe weather",
    "Grain Ship Alya Beren Runs Aground Off Istanbul As 39 Vessels Wait To Cross Bosphorus",
-   "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm"
+   "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm",
+   "7 Azerbaijani citizens rescued from cargo ship that ran aground in Türkiye"
   ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:29:42+00:00",
+  "hot": "cargo-ship-aground-istanbul",
+  "last_seen": "2026-12-03T16:18:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDNWMnZwYS01VWZFWVJuNENiVmdlUnhtTjVGNWE3bjktWU83OVdoWXdxLUFLSTNDNnB3V01DMkZ1RVpOVVgtVllxa1FqQlNRNTFOZ2xkZ3YyanlxelpXX2hlc21uN3NFYXdlSE8tdkVDYkdIMHRvbkszR3ZSUDdzT241dldWM29MNUFnenFSc0NUTUZRY0s2c2hWOTR0NE9JSVFmVFRJcw?oc=5",
-   "published": "2026-12-03T13:45:20+00:00",
-   "title": "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmpUcG51S2tlbllsRHROQjdtY0pCc3haYjZkT1VnYzRORWJWbnA0NVJPNWhSWWx6czhCOTQ2SkYxN0xLZTJJSFBuMmdyUXdLdXk2dklmZGprTnBVVk5rYi1VZ2lBRkdvV1dKYjJlS3FobXJLeGNqUVZ2WF9WdU1sYXl6WXI3TE4xLWNDUTV0SGxfbGYyaVJRRHk4RFl0NzBucVh1NV80WQ?oc=5",
+   "published": "2026-12-03T16:12:00+00:00",
+   "title": "7 Azerbaijani citizens rescued from cargo ship that ran aground in Türkiye"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDNWMnZwYS01VWZFWVJuNENiVmdlUnhtTjVGNWE3bjktWU83OVdoWXdxLUFLSTNDNnB3V01DMkZ1RVpOVVgtVllxa1FqQlNRNTFOZ2xkZ3YyanlxelpXX2hlc21uN3NFYXdlSE8tdkVDYkdIMHRvbkszR3ZSUDdzT241dldWM29MNUFnenFSc0NUTUZRY0s2c2hWOTR0NE9JSVFmVFRJcw?oc=5",
   "names": [
@@ -2192,6 +2192,11 @@
     "published": "2026-12-03T13:45:20+00:00",
     "source": "Data Portuaria",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:12:00+00:00",
+    "source": "Apa.az",
+    "trade": false
    }
   ],
   "score": 75,
@@ -2204,7 +2209,8 @@
    "AzerNews",
    "safety4sea",
    "Marine Insight",
-   "Data Portuaria"
+   "Data Portuaria",
+   "Apa.az"
   ],
   "title": "Alya Beren Runs Aground Off Istanbul Amid Black Sea Storm",
   "topic": "Cargo ship aground off Istanbul",
@@ -2326,34 +2332,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T14:50:49+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-03T16:18:06+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-03T14:50:49+00:00",
   "headlines": [
-   "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida"
+   "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida",
+   "Cruise passengers arrested after warrants flagged during embarkation"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
+  "last_seen": "2026-12-03T16:18:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUtzeU1fcjUyQkxHcm43OVQ0ZU5tQ3ltVi1pa3dRYS0tVFNjOUNJQUk4bDJyd0h3bEQ0c1RmdExDVkFkbXFHTzVlVFNVOHhueWl0cHYwR25rdFdsU1JKdEpwUXNFRzd3eEV4UW1lazJNUjUyX01ISnpPSENWT1Y2ZFhQR1hOSGUyd0FOSXAwak9iYmtXYUNyVg?oc=5",
-   "published": "2026-12-03T14:21:02+00:00",
-   "title": "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnpNN045NExfbmR5VXF2ckpVY3N6cnd3Q3VCeF92REtya1VvZzRFaWtrQkhnWnRNc0RhcFpHa3c1WkwtbmhZTmt6alI0T0t3Z2JlVHZyX1E5Zm5sMVpyS005RUNNdDhhNjZRekViVkRDMTdQWERGdHRILVpaUnRaZU5rVWlRb2xVNnZnVGdIQkdfRU5a?oc=5",
+   "published": "2026-12-03T15:43:00+00:00",
+   "title": "Cruise passengers arrested after warrants flagged during embarkation"
   },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUtzeU1fcjUyQkxHcm43OVQ0ZU5tQ3ltVi1pa3dRYS0tVFNjOUNJQUk4bDJyd0h3bEQ0c1RmdExDVkFkbXFHTzVlVFNVOHhueWl0cHYwR25rdFdsU1JKdEpwUXNFRzd3eEV4UW1lazJNUjUyX01ISnpPSENWT1Y2ZFhQR1hOSGUyd0FOSXAwak9iYmtXYUNyVg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnpNN045NExfbmR5VXF2ckpVY3N6cnd3Q3VCeF92REtya1VvZzRFaWtrQkhnWnRNc0RhcFpHa3c1WkwtbmhZTmt6alI0T0t3Z2JlVHZyX1E5Zm5sMVpyS005RUNNdDhhNjZRekViVkRDMTdQWERGdHRILVpaUnRaZU5rVWlRb2xVNnZnVGdIQkdfRU5a?oc=5",
   "names": [],
-  "one_line": "Two passengers were arrested at Carnival cruise ship terminals in Florida.",
+  "one_line": "Cruise passengers were arrested at a terminal after active warrants were flagged during embarkation.",
   "recent": [
    {
     "published": "2026-12-03T14:21:02+00:00",
     "source": "Cruise Fever",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:43:00+00:00",
+    "source": "Cruise.Blog",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
-   "Cruise Fever"
+   "Cruise Fever",
+   "Cruise.Blog"
   ],
-  "title": "Two Passengers Arrested at Carnival Cruise Ship Terminals in Florida",
+  "title": "Cruise passengers arrested after warrants flagged during embarkation",
   "topic": "Passengers arrested at cruise terminal",
   "us": true
  },
@@ -3581,6 +3594,41 @@
   "topic": "Cable layer launch in Vietnam",
   "us": false
  },
+ "cunard-queen-elizabeth-technical-issue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Cunard’s Queen Elizabeth Resumes Cruise After Technical Issue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/cunards-queen-elizabeth-resumes-cruise-after-technical-issue/",
+   "published": "2026-12-03T16:15:23+00:00",
+   "title": "Cunard’s Queen Elizabeth Resumes Cruise After Technical Issue"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/cunards-queen-elizabeth-resumes-cruise-after-technical-issue/",
+  "names": [
+   "Queen Elizabeth"
+  ],
+  "one_line": "Cunard's Queen Elizabeth resumes its Caribbean cruise after spending three days in Puerto Rico due to a technical issue.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:15:23+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Cunard’s Queen Elizabeth Resumes Cruise After Technical Issue",
+  "topic": "Queen Elizabeth cruise technical delay",
+  "us": true
+ },
  "dali-aldi-deal": {
   "alerted": null,
   "big_sent": false,
@@ -4019,6 +4067,41 @@
   "title": "World's First Diesel-To-Electric Retrofit Crew Transfer Vessel Ready For Offshore Wind Work In UK",
   "topic": "Diesel-to-electric crew transfer vessel",
   "us": false
+ },
+ "disney-treasure-europe-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Is Disney Cruise Line’s Treasure Headed to Europe in 2028?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDJydGhteUR2V0d3c3V3elpRakc5c2UyZWxxMWwwaHcxeHAwdFFpbTUyY0dIc185WVAyZ3JTMWNQUlBGUXlQUm1paWlUTnl2a2VjMlkwelh5Vy0zeHBoUk9RMGR3Wlc2TEdmQk45b01SVl9aeUhJTGEwM3E1MldUbkw0U3o5dEN4YU1wNnllVXBjUQ?oc=5",
+   "published": "2026-12-03T15:38:22+00:00",
+   "title": "Is Disney Cruise Line’s Treasure Headed to Europe in 2028?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDJydGhteUR2V0d3c3V3elpRakc5c2UyZWxxMWwwaHcxeHAwdFFpbTUyY0dIc185WVAyZ3JTMWNQUlBGUXlQUm1paWlUTnl2a2VjMlkwelh5Vy0zeHBoUk9RMGR3Wlc2TEdmQk45b01SVl9aeUhJTGEwM3E1MldUbkw0U3o5dEN4YU1wNnllVXBjUQ?oc=5",
+  "names": [
+   "Disney Treasure"
+  ],
+  "one_line": "Reports speculate on potential future European deployments for Disney Cruise Line's Disney Treasure.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:38:22+00:00",
+    "source": "BlogMickey.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "BlogMickey.com"
+  ],
+  "title": "Is Disney Cruise Line’s Treasure Headed to Europe in 2028?",
+  "topic": "Disney Treasure Europe deployment",
+  "us": true
  },
  "dlrg-lifeboat-sinks-stade": {
   "alerted": null,
@@ -4861,19 +4944,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Final hours of firefighter dad who went overboard as wife begs to see footage",
    "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
    "Georgia firefighter Leo Conlon falls overboard from Royal Caribbean cruise ship balcony during family trip",
    "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence",
    "‘Tragedy’: Firefighter falls from cruise ship on anniversary",
-   "Savannah firefighter dies after falling from cruise ship balcony during family trip"
+   "Savannah firefighter dies after falling from cruise ship balcony during family trip",
+   "Wife of Firefighter Who Fell Overboard Says Cruise Officials Wouldn’t Show Her the Footage"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T14:12:16+00:00",
+  "last_seen": "2026-12-03T16:18:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3YUdEOXc4emJBTlJZNEZxMlJLNDhfTGIyNDdlOVIyZkVGZS1tbFo0cWZ3bGRfTnpkNmNodEtYWmttclJmVS05ZXNxRUZqUThTN2lQT2RXY3ZIMTFkV1prTkl2TERRY3BVbU50MFZNSE03V25GZ3JLMDlvUWMxYWpFaUpBQldwMmx1SElB?oc=5",
-   "published": "2026-12-03T13:49:00+00:00",
-   "title": "Savannah firefighter dies after falling from cruise ship balcony during family trip"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wRndSTHZ3eUJIbE5rZ1J2TGtnT3NYLS1jeHd4Q09KNVVxYWcxX0RySmp1OXpWaEpRVnl0TkZYa3BmSWtNeWtDSTBWenJyTW1mOV90a1ZBMENvVWZmZGdLVGhFNG05eGFXYWVhemhEUEkxYnNYQV9aeGtn?oc=5",
+   "published": "2026-12-03T16:12:12+00:00",
+   "title": "Wife of Firefighter Who Fell Overboard Says Cruise Officials Wouldn’t Show Her the Footage"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9yZENBRlVSbVcxVVdFejJ3WUZFWGVTTUVQZ001TU4yZGhGLVJpaVVValpaaVdBTk1YTW5ULU5fXzFyWEt0Y2JyWVdTbmhFMW1iYnpZUVY2MzlBSUx1a0NkdW5Fei14TEVtTlRSZ0RlNG5sdF9WTDh6MEdFa2xGNnMyaUhWSFpoSlVnSlY1RmxMczZWWUZCaVJ5aw?oc=5",
   "names": [
@@ -4900,6 +4983,11 @@
     "published": "2026-12-03T13:49:00+00:00",
     "source": "WJCL",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:12:12+00:00",
+    "source": "Wide Open Country",
+    "trade": false
    }
   ],
   "score": 85,
@@ -4908,7 +4996,8 @@
    "New York Post",
    "NY Post tag cruises",
    "The Nightly",
-   "WJCL"
+   "WJCL",
+   "Wide Open Country"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Final hours of firefighter dad of 2 who vanished from cruise ship as wife begs to see video evidence from room balcony",
@@ -5449,6 +5538,41 @@
   "topic": "Genting Dream outdoor ice rink",
   "us": false
  },
+ "genting-dream-outdoor-skating-rink": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Dream Cruises introduces outdoor Christmas skating rink aboard Genting Dream"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17010-dream-cruises-introduces-outdoor-christmas-skating-rink-aboard-genting-dream",
+   "published": "2026-12-03T16:18:06+00:00",
+   "title": "Dream Cruises introduces outdoor Christmas skating rink aboard Genting Dream"
+  },
+  "link": "https://www.cruisemapper.com/news/17010-dream-cruises-introduces-outdoor-christmas-skating-rink-aboard-genting-dream",
+  "names": [
+   "Genting Dream"
+  ],
+  "one_line": "Dream Cruises introduces an outdoor holiday skating rink aboard the Genting Dream.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:18:06+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Dream Cruises introduces outdoor Christmas skating rink aboard Genting Dream",
+  "topic": "Ice skating rink on Genting Dream",
+  "us": false
+ },
  "geonex1-usv-launch": {
   "alerted": null,
   "big_sent": false,
@@ -5952,6 +6076,39 @@
   "title": "Three Die in Harare-Mutare Road crash",
   "topic": "Harare Mutare highway crash",
   "us": false
+ },
+ "harpers-ferry-holiday-light-show": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Glow Up Your Holidays at the Harpers Ferry Holiday Light Show"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXUzRUxJOWxEY1JoZ2FTb2xvVVphcnJCREpNb2FSbVlJU213TzNSNGNnN05Ud0NPTUtmaklBTTR6X1RlS2pJQnV6ckVIdC05M2RjTzlaejA1d1A1M01SVEJYREgtWlBJWmtpMnFwZVBDRV9wSjZSLUZsNEEwZzlGZ1dKRVlGdGE5ai1XeG1qTW9NYXNJd3JYdU1FX0loYm9JUnZHWg?oc=5",
+   "published": "2026-12-03T15:57:42+00:00",
+   "title": "Glow Up Your Holidays at the Harpers Ferry Holiday Light Show"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXUzRUxJOWxEY1JoZ2FTb2xvVVphcnJCREpNb2FSbVlJU213TzNSNGNnN05Ud0NPTUtmaklBTTR6X1RlS2pJQnV6ckVIdC05M2RjTzlaejA1d1A1M01SVEJYREgtWlBJWmtpMnFwZVBDRV9wSjZSLUZsNEEwZzlGZ1dKRVlGdGE5ai1XeG1qTW9NYXNJd3JYdU1FX0loYm9JUnZHWg?oc=5",
+  "names": [],
+  "one_line": "The Harpers Ferry Holiday Light Show opens for the holiday season.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:57:42+00:00",
+    "source": "WJLA",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WJLA"
+  ],
+  "title": "Glow Up Your Holidays at the Harpers Ferry Holiday Light Show",
+  "topic": "Harpers Ferry holiday light show",
+  "us": true
  },
  "hatteras-ocracoke-ferry-suspension": {
   "alerted": null,
@@ -8479,6 +8636,39 @@
   "topic": "Mein Schiff 6 Colombo visit",
   "us": false
  },
+ "melbourne-cruise-schedule-december": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVFFVThCb3AtNVhXdG55cVBCbmlPX2t0aTlrR3J4dlcxQ1VLTmR1bnlHS1paUjBvNHJ5NnJxUGhpQmtmUDFxbjZBVkxGa1hzOWRMamZvSHgxMjk2Y3lkd2pJeGhMU3FySXQ0WUZGcjE0ME1YbFl4cHl5RloybEdsZjBOSlBxOW9BWU9qTE9XckVBTmt4b01yYWNHQ25YWm5ta1hRRnBn?oc=5",
+   "published": "2026-12-03T15:32:53+00:00",
+   "title": "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVFFVThCb3AtNVhXdG55cVBCbmlPX2t0aTlrR3J4dlcxQ1VLTmR1bnlHS1paUjBvNHJ5NnJxUGhpQmtmUDFxbjZBVkxGa1hzOWRMamZvSHgxMjk2Y3lkd2pJeGhMU3FySXQ0WUZGcjE0ME1YbFl4cHl5RloybEdsZjBOSlBxOW9BWU9qTE9XckVBTmt4b01yYWNHQ25YWm5ta1hRRnBn?oc=5",
+  "names": [],
+  "one_line": "A schedule lists the cruise ships scheduled to dock in Melbourne for the upcoming holidays.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:32:53+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?",
+  "topic": "Cruise ships docking in Melbourne",
+  "us": false
+ },
  "michigan-f16-crash-body-cam": {
   "alerted": null,
   "big_sent": false,
@@ -10189,14 +10379,15 @@
   "headlines": [
    "Panama Canal sets 49-foot draft limit following record-low rainfall",
    "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
-   "Panama Canal cuts max draft for Neopanamaxes to 49 ft"
+   "Panama Canal cuts max draft for Neopanamaxes to 49 ft",
+   "Panama Canal to adjust Neopanamax draft limit following record low November rainfall"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T16:18:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWxQQkZlTTFTbzAyUmFseVdtNWhDcHlrQTYxUlJiTmlKbVoxZXkta01nZVlJRG03dGlHX2FwRE1NNmdYcHdrM2pWSGlUTERCTFdBeE5fX3lFem9qc2ZHRDN2VXBfQXhaYW5zYi1QZE5CYjdQbHhUWTdadGN2ZXJDSHdJZGsxREJlYkEzeGtTZWtxSmJNWXl3TUVWSXQ?oc=5",
-   "published": "2026-12-03T15:05:36+00:00",
-   "title": "Panama Canal cuts max draft for Neopanamaxes to 49 ft"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkzTU9NRkhYbFFhaUg4dnQtdmdkNm1kS3RoSU0xVzVMb2ZIbHNDTFpHaUd0TF9ueG45MHRzRldYMkZBWXdXR0dIMWtyRmZNb3BzM1NaczAzd2FsamhXOFo0cGxrXzlPdVF6OGctNXpZd3Y5UlZUNzBablB2ZHdEcmZyN20xZnJkdUpSNmNoRU52RlMzLWJHS2UzM0N5aXZUU0dMdWZyeElSUTdhM3BjX3A4R2tDM1kt?oc=5",
+   "published": "2026-12-03T16:00:10+00:00",
+   "title": "Panama Canal to adjust Neopanamax draft limit following record low November rainfall"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
   "names": [],
@@ -10216,13 +10407,19 @@
     "published": "2026-12-03T15:05:36+00:00",
     "source": "Quantum Commodity Intelligence",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:00:10+00:00",
+    "source": "ship.energy",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Container News",
    "Container Management",
-   "Quantum Commodity Intelligence"
+   "Quantum Commodity Intelligence",
+   "ship.energy"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -10456,6 +10653,41 @@
   ],
   "title": "Permanent on-site pipe repairs around the world",
   "topic": "Permanent on-site pipe repairs",
+  "us": false
+ },
+ "perth-single-vehicle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T16:18:06+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Woman dies in single-vehicle crash south of Perth"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWU5yRVhocEhuTzVCWGN5VEdXMlJRRUQ4akI2VDc5V1dOWThZVkZ5ZFk5SC1LYU8yY01TLTN6VGVIemVNTm13eFF4Zm83eVpGdUlRRWpvOVVRWnZVeElxbGpYbGZVSDN4X0FHNDFKZW82amViYy1pakZkVjFQQ1VVWjdod2lKalhQWGlIRVhoS1puY1U?oc=5",
+   "published": "2026-12-03T16:09:07+00:00",
+   "title": "Woman dies in single-vehicle crash south of Perth"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWU5yRVhocEhuTzVCWGN5VEdXMlJRRUQ4akI2VDc5V1dOWThZVkZ5ZFk5SC1LYU8yY01TLTN6VGVIemVNTm13eFF4Zm83eVpGdUlRRWpvOVVRWnZVeElxbGpYbGZVSDN4X0FHNDFKZW82amViYy1pakZkVjFQQ1VVWjdod2lKalhQWGlIRVhoS1puY1U?oc=5",
+  "names": [],
+  "one_line": "A woman dies following a single-vehicle traffic crash south of Perth.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:09:07+00:00",
+    "source": "Lanarkleedstoday.ca",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Lanarkleedstoday.ca"
+  ],
+  "title": "Woman dies in single-vehicle crash south of Perth",
+  "topic": "Fatal single-vehicle crash south of Perth",
   "us": false
  },
  "petredec-ethylene-carriers-delivery": {
@@ -12368,6 +12600,41 @@
   "topic": "Small island community change",
   "us": true
  },
+ "smiths-falls-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T16:18:06+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "OPP investigating fatal crash west of Smiths Falls"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
+   "published": "2026-12-03T16:08:06+00:00",
+   "title": "OPP investigating fatal crash west of Smiths Falls"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
+  "names": [],
+  "one_line": "Ontario Provincial Police investigate a fatal vehicle collision west of Smiths Falls.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:08:06+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "OPP investigating fatal crash west of Smiths Falls",
+  "topic": "Fatal crash west of Smiths Falls",
+  "us": false
+ },
  "south-africa-flood-damage": {
   "alerted": null,
   "big_sent": false,
@@ -13022,6 +13289,39 @@
   ],
   "title": "Swan Hellenic to Sail 30 Antarctic Expedition Voyages in 2028–29",
   "topic": "Swan Hellenic Antarctic voyages",
+  "us": false
+ },
+ "swan-hellenic-antarctic-cruises": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T16:18:06+00:00",
+  "headlines": [
+   "Swan Hellenic schedules 30 Antarctic expedition cruises for 2028-2029"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T16:18:06+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17011-swan-hellenic-announces-30-antarctic-expedition-voyages",
+   "published": "2026-12-03T16:18:06+00:00",
+   "title": "Swan Hellenic schedules 30 Antarctic expedition cruises for 2028-2029"
+  },
+  "link": "https://www.cruisemapper.com/news/17011-swan-hellenic-announces-30-antarctic-expedition-voyages",
+  "names": [],
+  "one_line": "Swan Hellenic schedules 30 Antarctic expedition cruises for the 2028-2029 season.",
+  "recent": [
+   {
+    "published": "2026-12-03T16:18:06+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Swan Hellenic schedules 30 Antarctic expedition cruises for 2028-2029",
+  "topic": "Swan Hellenic Antarctic expedition schedule",
   "us": false
  },
  "tanker-autorickshaw-crash": {
@@ -15101,22 +15401,25 @@
  "west-sussex-shipping-containers-investigation": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T16:18:06+00:00",
+  "brk_score": 50,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
    "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
-   "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard"
+   "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard",
+   "Containers wash up in Sussex after cargo ship incident"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:21:43+00:00",
+  "last_seen": "2026-12-03T16:18:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHZtaDhjd3ZLZTNEbk1CMGpLUGlKTV80NWxzZ19BbFVLaVlHTVFmQkQwSnVrSVFhaTNRaURmdkxFQk4tYVJ5NUxmcWtDX3c5eTlTczJtemNVM2tfa1VNQ1dTeTBTUEtESnpZdDVwVUVWTGE5R2hJS3R1VVNoODVoTC1rY2JIcV9BbDBvaTVmaG15dW1MNkRVU2VOZVF2d1ByLVg0TUp0ZHZZdw?oc=5",
-   "published": "2026-12-03T14:16:17+00:00",
-   "title": "UK MAIB Investigation: Premature unlashing leads to loss of 16 containers overboard"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03Nkk5a0FucFhtbjZJaDBOYzJwdmlhLUxVM3gyMmphUngxZnFBYTJNLS0zVWxDRm8zMzRIUnZFZEh3OVlqTW5tYnBsTW5yNDRVY1ZlUUtPY05rZXAyNG0yTWZ6MkxKZXZUeGdSQzE0dHBQbkp5OW1PeXRubENmUQ?oc=5",
+   "published": "2026-12-03T15:58:54+00:00",
+   "title": "Containers wash up in Sussex after cargo ship incident"
   },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnI0alJCYVlBbFhiSW9leEJtVnR2aFUtY2U3S2hMdWdfUTBOTzdXQURRdWVLQWhhWkVqZjNkQ2pGdGRaYktWbmVrZ3hpdXpoYzh2bFJCMXEzYXVCLUx0YWsxYlVUVmc5OXFrdEc1RmNNTWllMzRJT2QteUk4QjlVUGlKS1M1Q1dlMW0zVm42X2ktUlhMRTdOZE5peXFrdGppeWdhNEVxeTRhcy1ObUg4YWxwcEsyMXZjQTRHd2drMGVOYTBpZXFPVFd1b2k0OUQwcjFCaGh3N2hySHZTblE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03Nkk5a0FucFhtbjZJaDBOYzJwdmlhLUxVM3gyMmphUngxZnFBYTJNLS0zVWxDRm8zMzRIUnZFZEh3OVlqTW5tYnBsTW5yNDRVY1ZlUUtPY05rZXAyNG0yTWZ6MkxKZXZUeGdSQzE0dHBQbkp5OW1PeXRubENmUQ?oc=5",
   "names": [],
-  "one_line": "An investigation reveals the cause behind thirteen shipping containers washing up on West Sussex beaches.",
+  "one_line": "Shipping containers wash ashore on the Sussex coast following a cargo ship incident.",
   "recent": [
    {
     "published": "2026-12-03T13:46:00+00:00",
@@ -15127,14 +15430,20 @@
     "published": "2026-12-03T14:16:17+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:58:54+00:00",
+    "source": "Sussex.News - Sussex.News",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 50,
   "sources": [
    "SussexWorld",
-   "safety4sea"
+   "safety4sea",
+   "Sussex.News - Sussex.News"
   ],
-  "title": "Investigation reveals why 13 shipping containers washed up on West Sussex beaches",
+  "title": "Containers wash up in Sussex after cargo ship incident",
   "topic": "Containers wash up on beach",
   "us": false
  },
