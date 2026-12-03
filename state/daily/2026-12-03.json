@@ -1,5 +1,5 @@
 {
- "ai_calls": 49,
+ "ai_calls": 50,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -1965,6 +1965,27 @@
    "score": 15,
    "story": "cma-cgm-wartsila-hybrid-lng",
    "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "south-portland-tanker-truck-crash",
+   "title": "Worker hospitalized after oil tanker crashes into utility truck in South Portland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 72,
+   "story": "anzali-port-ship-sinks",
+   "title": "General Cargo Ship Darya-ye Morvarid Sinks Off Anzali With Russian Corn Aboard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
    "us": false
   }
  ],
