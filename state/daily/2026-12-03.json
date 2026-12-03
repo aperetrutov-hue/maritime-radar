@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 44,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -150,6 +150,31 @@
    "conf": 90,
    "reason": "Directly concerns US foreign policy and military strikes involving Iran and regional conflicts.",
    "title": "Rubio Says Trump ‘Sees No Need’ to Resume Iran Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Who owns the ship? President Putin approves tougher identification rules for Russian vessel registration"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG Tanker MT Glasgow With 2 Indian Seafarers Struck By Projectile In Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "UK Royal Navy uncrewed vessel trials, military naval operations.",
+   "title": "UK Royal Navy Completes First Shipborne Launch and Recovery of Kraken K3 Uncrewed Vessel"
+  },
+  {
+   "conf": 85,
+   "reason": "US Navy shipyard construction contracts award.",
+   "title": "US Navy Awards Nine Firms Up To $4 Billion In Shipyard Construction Work"
+  },
+  {
+   "conf": 95,
+   "reason": "NATO military exercises involving Arctic forces and troops in Finland.",
+   "title": "NATO Arctic Force Begins First Joint Exercise With Finnish Troops in Finland"
   }
  ],
  "items": [
@@ -1495,6 +1520,41 @@
    "score": 25,
    "story": "e-ginny-electric-ctv-retrofit",
    "title": "‘World's First’ E-CTV Retrofit Set for Offshore Wind Duty (Video)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "sagamore-bridge-tanker-crash",
+   "title": "Fuel tanker, car collide head-on on Sagamore Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "interstate-71-semi-collision",
+   "title": "Semi collision and fire closes part of Interstate 71 in Caroll County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "florida-coast-guard-sea-turtle-rescue",
+   "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "anzali-port-ship-sinks",
+   "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
    "us": false
   }
  ],

@@ -646,30 +646,31 @@
   "alerted": "2026-12-02T17:01:06+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T10:37:47+00:00",
-  "brk_score": 68,
+  "brk_at": "2026-12-03T12:35:20+00:00",
+  "brk_score": 75,
   "eff": 68,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Iranian cargo ship carrying Russian grain sinks in Caspian Sea, bodies of crew member and rescuer found",
    "Cargo Ship Carrying Russian Corn Sinks Off Iran",
    "Sinking of cargo ship Tufan off Bandar Anzali leaves crew members missing",
    "Ship With Russian Corn Sinks Near Iran Port",
    "Iran cargo ship carrying 2,800 tonnes of Russian corn sinks at Anzali port",
-   "Two dead after cargo ship sinks off Iran, search for missing continues"
+   "Two dead after cargo ship sinks off Iran, search for missing continues",
+   "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T10:37:47+00:00",
+  "last_seen": "2026-12-03T12:35:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VSXFfQkNBTXNkdEkwRndteXFPTThjSHdxLUNhUTJ5OS1weENOVzI5ZVY4XzhHNDgxSWtFbW9lc2MyQXhudHh1OVJEbEFwMkFSTEE?oc=5",
-   "published": "2026-12-03T09:59:23+00:00",
-   "title": "Two dead after cargo ship sinks off Iran, search for missing continues"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
+   "published": "2026-12-03T11:29:01+00:00",
+   "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed"
   },
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGFpc2Zzd3RtVEd3TFB5a2k3YkdDSnZPcXM0TlpwV0E4VnlmY2xQdlVRelliRnBqclVDcFN2Y2xnUkRLc21EZGN0ZkRSWnBRLVYyeFpUb05UQmtrNmVzR3VhNTZ2NkJqS1dmeXZBQzc4YzhPa0NzRmxoNlk5eElqWGxzSnR1OW9yNzVTSjBwU3gwZDdOR2NjeFJ5VnYxOE5YeW9DTzc4SVI2RC1fSndDRHlOUHVKRVdFdmNkNzVnOVltX2JrYlpIeFJPS1VEcDVrcGRTLWQtQm9pbjFraGRR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
   "names": [
-   "Tufan"
+   "Tufan",
+   "Darya-ye Morvarid"
   ],
-  "one_line": "One person died and nine were missing after an Iranian cargo ship sank in the Caspian Sea.",
+  "one_line": "The cargo ship Darya-ye Morvarid sank off Iran’s Anzali Port after capsizing in a storm.",
   "recent": [
    {
     "published": "2026-12-03T04:06:00+00:00",
@@ -680,9 +681,14 @@
     "published": "2026-12-03T09:59:23+00:00",
     "source": "Iran International",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T11:29:01+00:00",
+    "source": "NewsCord",
+    "trade": false
    }
   ],
-  "score": 68,
+  "score": 75,
   "sources": [
    "GünAz TV",
    "صوت الإمارات",
@@ -714,9 +720,10 @@
    "Apa.az",
    "SuaraGarut.ID",
    "Data Portuaria",
-   "Mid-Day"
+   "Mid-Day",
+   "NewsCord"
   ],
-  "title": "One dead, nine missing as Iranian cargo ship sinks in Caspian Sea",
+  "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
   "topic": "Corn ship sinks at Iranian port",
   "us": false
  },
@@ -2212,12 +2219,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 47,
+    "hours": 48,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 146060
+    "views": 146087
    }
   ]
  },
@@ -2296,30 +2303,30 @@
   "alerted": "2026-12-02T17:41:33+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T11:36:05+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-03T12:35:20+00:00",
+  "brk_score": 85,
   "eff": 75,
   "first_seen": "2026-12-02T17:41:33+00:00",
   "headlines": [
-   "Iranian bulk carrier sinks in Caspian Sea, 15 missing",
    "Ship sinks in Caspian Sea off Iran: 15 people missing — media",
    "Cargo ship sinks off Iran’s Anzali port in Caspian storm, nine crew missing",
    "Cargo ship sank in the Caspian: THERE ARE DEAD PEOPLE",
    "Iranian President mobilizes relevant authorities following a ship sinking in the north of the country; Pezeshkian issues urgent instructions to follow up on the incident",
-   "Iranian cargo ship travelling from Makhachkala sinks in Caspian Sea"
+   "Iranian cargo ship travelling from Makhachkala sinks in Caspian Sea",
+   "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing"
   ],
   "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
-  "last_seen": "2026-12-03T11:36:05+00:00",
+  "last_seen": "2026-12-03T12:35:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzhWMUFESWZtZGNqWTVIMkp0XzFkSHN6NS1KU0VYbXNrSzVIVm1EVkJsby1raHBZcDRFZ09yVWQ0Yk5lbC1PQm4xdEpiSS1zY1o0VUp3cHFBVHluUWZUc3ZuX19KNmVwZlhUWDZmZm44dFR2azVDT3l3dzJSaVZtUVAxYU9OSHhTeEhNRzFFc2FqY1k?oc=5",
-   "published": "2026-12-03T07:25:02+00:00",
-   "title": "Iranian cargo ship travelling from Makhachkala sinks in Caspian Sea"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1UwS1BJVkthejdjLWVmRGthNGpuQ0U2aV9RbnlpazlvQ3FPa2NnajM1VVNrdTFQeUxTdHVqeW1OOGE0eGNtOTVfWDU1SnFPZHR2TmM0bU1SUnhMRXVDZDNmSktKZ0p3SHJqd1JaX2NKak9VemdhUVQ1Tm5la1JaTW1FZEJNNWMzSnlWNzFuWi1tVGpNc1Qybi0zVzlWNVByRFRXc2RxbzlobmM3V0czWQ?oc=5",
+   "published": "2026-12-03T11:54:42+00:00",
+   "title": "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing"
   },
-  "link": "https://maritime-executive.com/article/iranian-cargo-vessel-sinks-in-the-caspian-sea-with-10-crewmembers-missing",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1UwS1BJVkthejdjLWVmRGthNGpuQ0U2aV9RbnlpazlvQ3FPa2NnajM1VVNrdTFQeUxTdHVqeW1OOGE0eGNtOTVfWDU1SnFPZHR2TmM0bU1SUnhMRXVDZDNmSktKZ0p3SHJqd1JaX2NKak9VemdhUVQ1Tm5la1JaTW1FZEJNNWMzSnlWNzFuWi1tVGpNc1Qybi0zVzlWNVByRFRXc2RxbzlobmM3V0czWQ?oc=5",
   "names": [
    "Pezeshkian"
   ],
-  "one_line": "An Iranian cargo ship sank in the Caspian Sea with ten crew members missing.",
+  "one_line": "An Iranian cargo ship carrying Russian corn sank in the Caspian Sea with crew members missing.",
   "recent": [
    {
     "published": "2026-12-03T06:26:21+00:00",
@@ -2330,9 +2337,14 @@
     "published": "2026-12-03T07:25:02+00:00",
     "source": "OC Media",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T11:54:42+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 85,
   "sources": [
    "The Maritime Executive",
    "NDTV",
@@ -2341,9 +2353,10 @@
    "The Insight International",
    "Medianews.az",
    "صوت الإمارات",
-   "OC Media"
+   "OC Media",
+   "Marine Insight"
   ],
-  "title": "Iranian Cargo Vessel Sinks in the Caspian Sea With 10 Crewmembers Missing",
+  "title": "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing",
   "topic": "Iranian cargo ship sinks in Caspian Sea",
   "us": false
  },
@@ -4667,6 +4680,39 @@
   "topic": "Hybrid-electric offshore vessel",
   "us": true
  },
+ "florida-coast-guard-sea-turtle-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T12:35:20+00:00",
+  "headlines": [
+   "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T12:35:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGQ1Y01CRm1kS1dONHkyTngtR3F0RVhOX243MDFUZzdVZlc3QjBVU3RaVzJoeEhSN3FEX2xLOFRoTFhYWFNUSVRaMjlySkZtc0FackRaUmdrckZ6Szdlem1ueDNPbkdBRjZGTm5OR3U3Mzk2ZFdwTnd4WXV1YThlVw?oc=5",
+   "published": "2026-12-03T12:07:00+00:00",
+   "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGQ1Y01CRm1kS1dONHkyTngtR3F0RVhOX243MDFUZzdVZlc3QjBVU3RaVzJoeEhSN3FEX2xLOFRoTFhYWFNUSVRaMjlySkZtc0FackRaUmdrckZ6Szdlem1ueDNPbkdBRjZGTm5OR3U3Mzk2ZFdwTnd4WXV1YThlVw?oc=5",
+  "names": [],
+  "one_line": "A Florida Coast Guard crew returning to base spotted and assisted a sea turtle entangled in crab pot lines.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:07:00+00:00",
+    "source": "The Cool Down",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck",
+  "topic": "Coast Guard sea turtle rescue",
+  "us": true
+ },
  "former-hockey-player-mega-yacht": {
   "alerted": null,
   "big_sent": false,
@@ -4805,21 +4851,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 158,
+    "hours": 159,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 243637
+    "views": 243658
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 112,
+    "hours": 113,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 35.9,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 118383
+    "views": 118473
    }
   ]
  },
@@ -5941,12 +5987,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 189,
+    "hours": 190,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 89886
+    "views": 89917
    }
   ]
  },
@@ -6088,7 +6134,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 93,
+    "hours": 94,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 12.6,
@@ -6157,6 +6203,33 @@
   "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
   "topic": "Indonesian ferry capsizes",
   "us": false
+ },
+ "interstate-71-semi-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-03T12:35:20+00:00",
+  "headlines": [
+   "Semi collision and fire closes part of Interstate 71 in Caroll County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T12:35:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0p6bjA4SmtfSkZmVEgxdkpMX09nWUhNcU1qbF9kbzhScnlUUnZnWXJQdl9GaWp2RUF4YmNxTllkRzZDZG11QTlNUWEwX0xBODN4WXdjZHZRclBveTRkX3VWYmJWQnp5Nm5YMmxQaXFVYjdkRHZ6SzNZTnVLaW96azlDT1E0WGhpQmRxbVVraDkyZWdmWkdHcm91dVBmeENOSVNDMGlIUXF2LVdURmlMRnBYaTJ1ZWJDZjhvVVNqYXRMQzNjVmlwRDVadFctbEU?oc=5",
+   "published": "2026-12-02T22:19:38+00:00",
+   "title": "Semi collision and fire closes part of Interstate 71 in Caroll County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0p6bjA4SmtfSkZmVEgxdkpMX09nWUhNcU1qbF9kbzhScnlUUnZnWXJQdl9GaWp2RUF4YmNxTllkRzZDZG11QTlNUWEwX0xBODN4WXdjZHZRclBveTRkX3VWYmJWQnp5Nm5YMmxQaXFVYjdkRHZ6SzNZTnVLaW96azlDT1E0WGhpQmRxbVVraDkyZWdmWkdHcm91dVBmeENOSVNDMGlIUXF2LVdURmlMRnBYaTJ1ZWJDZjhvVVNqYXRMQzNjVmlwRDVadFctbEU?oc=5",
+  "names": [],
+  "one_line": "A semi collision and fire closed part of Interstate 71 in Carroll County.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Semi collision and fire closes part of Interstate 71 in Caroll County",
+  "topic": "Interstate 71 semi collision",
+  "us": true
  },
  "invictus-maxi-rib-sector": {
   "alerted": null,
@@ -7799,12 +7872,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 180,
+    "hours": 181,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.4,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1378066
+    "views": 1378526
    }
   ]
  },
@@ -10210,12 +10283,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 39,
+    "hours": 40,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.0,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 98545
+    "views": 98564
    }
   ]
  },
@@ -10283,20 +10356,21 @@
   "alerted": "2026-12-03T03:30:43+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T03:30:43+00:00",
+  "brk_at": "2026-12-03T12:35:20+00:00",
   "brk_score": 75,
   "eff": 75,
   "first_seen": "2026-12-03T03:00:40+00:00",
   "headlines": [
    "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
-   "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say"
+   "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
+   "Fuel tanker, car collide head-on on Sagamore Bridge"
   ],
-  "hot": null,
-  "last_seen": "2026-12-03T03:30:43+00:00",
+  "hot": "sagamore-bridge-tanker-crash",
+  "last_seen": "2026-12-03T12:35:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
-   "published": "2026-12-03T02:56:28+00:00",
-   "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1qcVVqdlM2ZzJnbjFGUGM1SGhyRmtvWmNnMnZLbzF2QWItaUllNFc5TVZ2a0k2RHpRRktVenB2d182SVI2UHU0MkdLeDVEZnNsYWNvTkRaNlo3ZWZBNzlUZmUxa09OdG51M0lGMU1pYWFiZWhkd0M1X3AxSlRWZ1NZTEdUOG1FWUs1cklCWHEyT1F4SThhb2UzME1qbDYtOGNmUWhSbXRaT1lWNXZVSg?oc=5",
+   "published": "2026-12-03T10:25:00+00:00",
+   "title": "Fuel tanker, car collide head-on on Sagamore Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
   "names": [],
@@ -10310,6 +10384,11 @@
    {
     "published": "2026-12-03T02:56:28+00:00",
     "source": "NBC Boston",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T10:25:00+00:00",
+    "source": "WCVB",
     "trade": false
    }
   ],
@@ -10750,12 +10829,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 144,
+    "hours": 145,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 275361
+    "views": 275426
    }
   ]
  },
