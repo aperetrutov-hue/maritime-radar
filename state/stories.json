@@ -3947,6 +3947,41 @@
   "topic": "American heritage cooking feature",
   "us": true
  },
+ "e-ginny-electric-ctv-retrofit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T12:04:58+00:00",
+  "headlines": [
+   "‘World's First’ E-CTV Retrofit Set for Offshore Wind Duty (Video)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T12:04:58+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/worlds-first-ectv-retrofit-set-offshore-544763",
+   "published": "2026-12-03T11:48:31+00:00",
+   "title": "‘World's First’ E-CTV Retrofit Set for Offshore Wind Duty (Video)"
+  },
+  "link": "https://www.marinelink.com/news/worlds-first-ectv-retrofit-set-offshore-544763",
+  "names": [
+   "e-Ginny"
+  ],
+  "one_line": "Tidal Transit completes the world's first diesel-to-electric crew transfer vessel retrofit on the e-Ginny for offshore wind operations.",
+  "recent": [
+   {
+    "published": "2026-12-03T11:48:31+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "‘World's First’ E-CTV Retrofit Set for Offshore Wind Duty (Video)",
+  "topic": "World first electric CTV retrofit",
+  "us": false
+ },
  "edgefield-tanker-inferno": {
   "alerted": null,
   "big_sent": false,
@@ -6865,30 +6900,38 @@
   "eff": 40,
   "first_seen": "2026-12-03T04:51:20+00:00",
   "headlines": [
-   "A local team of volunteer divers is sharing details about a months-long effort to reach the wreckage of the Lily Jean, the fishing vessel that sank roughly 10 months ago off Gloucester, killing seven crew members on board."
+   "A local team of volunteer divers is sharing details about a months-long effort to reach the wreckage of the Lily Jean, the fishing vessel that sank roughly 10 months ago off Gloucester, killing seven crew members on board.",
+   "Boston 25 News. . A team of volunteer divers, with the help of Mass. State Police, spoke exclusively with Boston 25 about their 320-foot descent to the wreck of the Lily Jean.\n\nWhile their findings are confidential amidst the ongoing investigation by the Coast Guard into how it sank, local leaders say they recovered crucial information from the boat last month.  \n\n#fyp #boston25 #LilyJean #Gloucester"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T04:51:20+00:00",
+  "last_seen": "2026-12-03T12:04:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaktkTmdYVkFVM1c0RDFIdkpZVUlfZDBoeXQxV0R0Yjl6TVl5bldyb2Jwa3BNODVPcnJ4bE9UUXo3dHpBVHp6SVhvUkZ6cXlKNU9sOEpaSmpLcEtOdzRIcTdpckhPWVJCUHhxN194SnVrejZQaDNFOUZ2Y1F3MjQ0cUlqSXAzS0xDdy1rcGt3MDFtTmM4NkZTcXdIaks1YmNpTTNzQndabWxJMllsYW1CcEN3M2VvZGVQWWpXLWxlanNZeXFFQ0tOTE50eENOQXd3NFY1QjhZOU5IUQ?oc=5",
-   "published": "2026-12-03T04:37:20+00:00",
-   "title": "A local team of volunteer divers is sharing details about a months-long effort to reach the wreckage of the Lily Jean, the fishing vessel that sank roughly 10 months ago off Gloucester, killing seven crew members on board."
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbHBQc1Jnd2Vrbjdya3hOOVdXRmpjWDRTTWlZV3cwNklDRDBhVDBYYl9RSEkyVy1BdWRyRUUySWZUT0tRdXl3cGJ4dHRfTWhESjctQ1NsZi04UE5TTDJMM19VY3c5dHdhcTVJeWNrZTNBblRuaFZ5Mk5jcU5zMXFWVW8tdllvdEY4ekI0MUtQS2xqaVFRWlZ2bHNMOHhXdjZ6TF9xODhEZTFtZkQwUDU5S1pacFhQY2M5ejV1bUhoR2J2QTdEV3lxc2tnY0hTQVVGb0w0TnVhbEkyZHM?oc=5",
+   "published": "2026-12-03T11:42:00+00:00",
+   "title": "Boston 25 News. . A team of volunteer divers, with the help of Mass. State Police, spoke exclusively with Boston 25 about their 320-foot descent to the wreck of the Lily Jean.\n\nWhile their findings are confidential amidst the ongoing investigation by the Coast Guard into how it sank, local leaders say they recovered crucial information from the boat last month.  \n\n#fyp #boston25 #LilyJean #Gloucester"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaktkTmdYVkFVM1c0RDFIdkpZVUlfZDBoeXQxV0R0Yjl6TVl5bldyb2Jwa3BNODVPcnJ4bE9UUXo3dHpBVHp6SVhvUkZ6cXlKNU9sOEpaSmpLcEtOdzRIcTdpckhPWVJCUHhxN194SnVrejZQaDNFOUZ2Y1F3MjQ0cUlqSXAzS0xDdy1rcGt3MDFtTmM4NkZTcXdIaks1YmNpTTNzQndabWxJMllsYW1CcEN3M2VvZGVQWWpXLWxlanNZeXFFQ0tOTE50eENOQXd3NFY1QjhZOU5IUQ?oc=5",
-  "names": [],
-  "one_line": "Volunteer divers share details on reaching the wreckage of the fishing vessel Lily Jean that sank off Gloucester.",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbHBQc1Jnd2Vrbjdya3hOOVdXRmpjWDRTTWlZV3cwNklDRDBhVDBYYl9RSEkyVy1BdWRyRUUySWZUT0tRdXl3cGJ4dHRfTWhESjctQ1NsZi04UE5TTDJMM19VY3c5dHdhcTVJeWNrZTNBblRuaFZ5Mk5jcU5zMXFWVW8tdllvdEY4ekI0MUtQS2xqaVFRWlZ2bHNMOHhXdjZ6TF9xODhEZTFtZkQwUDU5S1pacFhQY2M5ejV1bUhoR2J2QTdEV3lxc2tnY0hTQVVGb0w0TnVhbEkyZHM?oc=5",
+  "names": [
+   "Lily Jean"
+  ],
+  "one_line": "Volunteer divers and police investigate the 320-foot deep wreckage of the fishing boat Lily Jean off Massachusetts.",
   "recent": [
    {
     "published": "2026-12-03T04:37:20+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T11:42:00+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 52,
   "sources": [
    "Facebook"
   ],
-  "title": "A local team of volunteer divers is sharing details about a months-long effort to reach the wreckage of the Lily Jean, the fishing vessel that sank roughly 10 months ago off Gloucester, killing seven crew members on board.",
+  "title": "Boston 25 News. . A team of volunteer divers, with the help of Mass. State Police, spoke exclusively with Boston 25 about their 320-foot descent to the wreck of the Lily Jean.\n\nWhile their findings are confidential amidst the ongoing investigation by the Coast Guard into how it sank, local leaders say they recovered crucial information from the boat last month.  \n\n#fyp #boston25 #LilyJean #Gloucester",
   "topic": "Lily Jean wreckage investigation",
   "us": true
  },
@@ -8024,6 +8067,41 @@
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
   "us": true
+ },
+ "msc-world-asia-magic-ocean": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T12:04:58+00:00",
+  "headlines": [
+   "MSC Foundation Launches The Magic Ocean on World Asia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T12:04:58+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-foundation-launches-the-magic-ocean-on-world-asia/",
+   "published": "2026-12-03T12:00:48+00:00",
+   "title": "MSC Foundation Launches The Magic Ocean on World Asia"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-foundation-launches-the-magic-ocean-on-world-asia/",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "The MSC Foundation launches an interactive experience called The Magic Ocean aboard the new cruise ship MSC World Asia.",
+  "recent": [
+   {
+    "published": "2026-12-03T12:00:48+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "MSC Foundation Launches The Magic Ocean on World Asia",
+  "topic": "MSC World Asia launch",
+  "us": false
  },
  "msc-world-asia-naming": {
   "alerted": null,
