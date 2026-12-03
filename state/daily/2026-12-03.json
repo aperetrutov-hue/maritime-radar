@@ -1,5 +1,5 @@
 {
- "ai_calls": 66,
+ "ai_calls": 67,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -274,6 +274,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Putin cites \"unfriendly actions\" in decree simplifying Russian-flagged ship registration"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia Assets Ukraine Launched Drone Attack on Libyan Port from Albania"
   }
  ],
  "items": [
@@ -2656,6 +2661,83 @@
    "story": "gulf-of-finland-wreck-survey",
    "title": "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "edgefield-tanker-inferno",
+   "title": "Tanker crash shuts down both directions of I-20 in Gregg County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "jane-austen-filming-location",
+   "title": "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 52,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans scramble to recover goods from sunken container ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane crashes into home in Texas and bursts into flames, killing 2 on board",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "texelstroom-battery-upgrade",
+   "title": "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "A sailor was counted among Titanic’s victims for 114 years. There was a problem",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "rms-titanic-book-documentary",
+   "title": "TITANIC LOST and FOUND | Popular Mechanics US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "london-hotel-titanic-ties",
+   "title": "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "oscar-winner-mysterious-injury",
+   "title": "They broke up making ‘La Bola Negra.’ Now, they might win an Oscar.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "royal-caribbean-luggage-tag-issue",
+   "title": "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags",
+   "us": true
   }
  ],
  "morning_sent": true,

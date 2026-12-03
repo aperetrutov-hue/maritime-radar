@@ -4687,19 +4687,22 @@
  "edgefield-tanker-inferno": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T18:33:46+00:00",
+  "brk_score": 15,
   "eff": 20,
   "first_seen": "2026-12-03T07:43:01+00:00",
   "headlines": [
    "Augusta Woman, 32, Identified as Driver Killed in Edgefield Tanker Inferno",
-   "I-20 Wreck Involving Tanker Truck in Gregg County"
+   "I-20 Wreck Involving Tanker Truck in Gregg County",
+   "Tanker crash shuts down both directions of I-20 in Gregg County"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T16:37:25+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1RYVXN3UjVNLU1kOUNEU3ZlNWFxMW11VGxzU3JyZEU0UGluUVc5cmdqSXU1NWs1cFNJWkxSY0o3NkFfWWZZbTRJUlpDZ05rMTRQSTlLTXRzRk9jcGhxRVNEbnNRZ2tweUV0amhZYVl6eHp2ajB2dUktbGFiSXdiLWtZTHFueDdHQ0NDOE5FMUlYdHM?oc=5",
-   "published": "2026-12-03T14:51:35+00:00",
-   "title": "I-20 Wreck Involving Tanker Truck in Gregg County"
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
+   "published": "2026-12-03T14:56:06+00:00",
+   "title": "Tanker crash shuts down both directions of I-20 in Gregg County"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmotUmhKQUZ4WnVGOVlwRWN5clM2a1RxQ2ZTeXp0VWU1cTRlMzliNEZwU1A1VVh5MHBLc0tSaWJFSHJybkdQVzBJZnlxc0VNajd6Vm9haTMzU2VPS0hRT3BVU01HMzFkbGxHTGRFWDB4WXRqZlhucWpzSDBYZkJsdkRyRC1aa0xXcmc0RE5iRFlWMkd3Wl80OGE0NXpfS1JxUmRTRA?oc=5",
   "names": [],
@@ -4709,12 +4712,18 @@
     "published": "2026-12-03T14:51:35+00:00",
     "source": "The Wooley Law Firm",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T14:56:06+00:00",
+    "source": "cbs19.tv",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
    "Hoodline",
-   "The Wooley Law Firm"
+   "The Wooley Law Firm",
+   "cbs19.tv"
   ],
   "title": "Augusta Woman, 32, Identified as Driver Killed in Edgefield Tanker Inferno",
   "topic": "Tanker highway crash",
@@ -7629,6 +7638,39 @@
   "topic": "Jan De Nul cable vessel",
   "us": false
  },
+ "jane-austen-filming-location": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T18:33:46+00:00",
+  "headlines": [
+   "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T18:33:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGQ0YXYzM1VXdENHbDJKUUozeHNYZ3E5NWFiVHNJVkdpb2ZnTTN6Wms0MUhDb1FHLTRSWHZ4QTlTeE5od0pxaXo4ZUp2aW5jWFJEM1dYUU5TTnBGUnZUcG0wTk4yODJLUm5vYjZQa0t3MGZYTy1BODg0UnJfSHJUSHFWRy1JM2JybUJFb0hnZWdjZVZDVWh4OVpCbXozQnBVSTBaNjVwX1p0TXlPaGd4aUt0NXdDUWJYWFFDelk0dTR3ZGNHQVk3QXNKMkhJSHFpRHc?oc=5",
+   "published": "2026-12-03T15:07:20+00:00",
+   "title": "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGQ0YXYzM1VXdENHbDJKUUozeHNYZ3E5NWFiVHNJVkdpb2ZnTTN6Wms0MUhDb1FHLTRSWHZ4QTlTeE5od0pxaXo4ZUp2aW5jWFJEM1dYUU5TTnBGUnZUcG0wTk4yODJLUm5vYjZQa0t3MGZYTy1BODg0UnJfSHJUSHFWRy1JM2JybUJFb0hnZWdjZVZDVWh4OVpCbXozQnBVSTBaNjVwX1p0TXlPaGd4aUt0NXdDUWJYWFFDelk0dTR3ZGNHQVk3QXNKMkhJSHFpRHc?oc=5",
+  "names": [],
+  "one_line": "Stay at the Pride and Prejudice filming location for a low price.",
+  "recent": [
+   {
+    "published": "2026-12-03T15:07:20+00:00",
+    "source": "Falstaff",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Falstaff"
+  ],
+  "title": "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds",
+  "topic": "Jane Austen filming location",
+  "us": false
+ },
  "jason-schreckenstein-crash": {
   "alerted": null,
   "big_sent": false,
@@ -8463,6 +8505,39 @@
   "title": "Abandoned $50M superyacht left to rot in London for five years is called a 'ticking time bomb' and this is why",
   "topic": "Abandoned superyacht in London",
   "us": true
+ },
+ "london-hotel-titanic-ties": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T18:33:46+00:00",
+  "headlines": [
+   "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T18:33:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0I2cFVfZ29wclpKRVhyVUt6ZU9weUt1VThpR1ZJUzdxNVRZdno1dktkX1N0a1Uzb3B3aTZ4Y0FNVVlQRERtQXBUSHk3Ylp0TXpoOHU2WjFKSlc5a28wSUFNekwzY0VJVkhSSm1Bdm9XQ0Fad0RfOGtrWnZvaDFGRTZB?oc=5",
+   "published": "2026-12-03T17:40:01+00:00",
+   "title": "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0I2cFVfZ29wclpKRVhyVUt6ZU9weUt1VThpR1ZJUzdxNVRZdno1dktkX1N0a1Uzb3B3aTZ4Y0FNVVlQRERtQXBUSHk3Ylp0TXpoOHU2WjFKSlc5a28wSUFNekwzY0VJVkhSSm1Bdm9XQ0Fad0RfOGtrWnZvaDFGRTZB?oc=5",
+  "names": [],
+  "one_line": "A travel writer shares a gothic-whimsy vacation experience at a London hotel with Titanic ties.",
+  "recent": [
+   {
+    "published": "2026-12-03T17:40:01+00:00",
+    "source": "Popsugar",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Popsugar"
+  ],
+  "title": "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties",
+  "topic": "Titanic themed hotel stay",
+  "us": false
  },
  "louisville-crane-barge-ntsb": {
   "alerted": null,
@@ -10849,14 +10924,15 @@
   "breaking": false,
   "first_seen": "2026-12-03T17:54:58+00:00",
   "headlines": [
-   "Oscar Winner, 52, Spotted With Mysterious Injury"
+   "Oscar Winner, 52, Spotted With Mysterious Injury",
+   "They broke up making ‘La Bola Negra.’ Now, they might win an Oscar."
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzZ5eW4tdlF1cFREMUJ6THZYVmE2NnRhQ1N2bG1tMkJNNDhJMkZkSDRZcWdJVG9QYktzaGw4R1NkTWZuWXFlRFhQMmNZV0J1SkhiczRaeDNfU2ZBd1ljWk5sel9fZ2dpOERyMTlfM0paYzhTYktBN191czFKTXRmZ0toUWY4dnY5VmJORVNod20?oc=5",
-   "published": "2026-12-03T17:48:38+00:00",
-   "title": "Oscar Winner, 52, Spotted With Mysterious Injury"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnlEZ2YtdGZpb21lQmgwNzVHS2RDSkZZOU5DaWpRYkVWd2Y5Mlp0TWotUVY1V2Y1emc1UFJBbWxDQjdXLUtBekY4aVNTSEFNeWRTVTdtU0o1SjNCLUlYRU16TXFmNndMOWxsanNkZFBoZUM5ZWJaaW81Zm1nM3c2Qi10WTc4dkpYdTlqYjczQkJfRVZLejNMYUNrR3Z1M1g2NDdURUVWb1M4c2tibkJDRXVlOFM4NzA?oc=5",
+   "published": "2026-12-03T18:30:00+00:00",
+   "title": "They broke up making ‘La Bola Negra.’ Now, they might win an Oscar."
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzZ5eW4tdlF1cFREMUJ6THZYVmE2NnRhQ1N2bG1tMkJNNDhJMkZkSDRZcWdJVG9QYktzaGw4R1NkTWZuWXFlRFhQMmNZV0J1SkhiczRaeDNfU2ZBd1ljWk5sel9fZ2dpOERyMTlfM0paYzhTYktBN191czFKTXRmZ0toUWY4dnY5VmJORVNod20?oc=5",
   "names": [],
@@ -10866,11 +10942,17 @@
     "published": "2026-12-03T17:48:38+00:00",
     "source": "The Daily Beast",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T18:30:00+00:00",
+    "source": "Detroit Free Press",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "The Daily Beast"
+   "The Daily Beast",
+   "Detroit Free Press"
   ],
   "title": "Oscar Winner, 52, Spotted With Mysterious Injury",
   "topic": "Celebrity spotted with injury",
@@ -11990,10 +12072,11 @@
   "headlines": [
    "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
    "About 10 Mistakes That Sank the Titanic",
-   "A Plan to RAISE THE TITANIC | Popular Mechanics US"
+   "A Plan to RAISE THE TITANIC | Popular Mechanics US",
+   "TITANIC LOST and FOUND | Popular Mechanics US"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1IwM0lBTEFtV05RUWQxQTdkeWdjMEJVaW5lcGVqSWFNazdaQzN2MjdLUDMwREVaYzl1MFYxbmtHdTNOVlBGNnFHQllNQWN1V0FvMmJiREVwZFUzU0hVX3dpQ1hrSUxNWExxNWg5c3Nta0tCb2pvdUV0SjdnZXEyNkdVVnl5T01ibGpobEdUQldCQQ?oc=5",
    "published": "2026-12-03T16:41:40+00:00",
@@ -12015,6 +12098,11 @@
    },
    {
     "published": "2026-12-03T16:41:40+00:00",
+    "source": "Magzter",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T16:41:39+00:00",
     "source": "Magzter",
     "trade": false
    }
@@ -12258,32 +12346,39 @@
   "breaking": false,
   "first_seen": "2026-12-03T17:21:20+00:00",
   "headlines": [
-   "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings"
+   "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings",
+   "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWpzaEt2VmlGWEV5Sm1IanQ2NFpYZGg0YjVmRTVMaFBsSlJFVlczaldYb2VBcjA3aG42MkItVFpyQXJzZnRsSUpGT29TWHJqRXRQSjVIMGlrUVhmSDhITXpHbWpHSEN5RDRaTVhWTHBIVmNDS0ZLVk8zVjVkbHQ2WVEyNkdaRmVNU0hOOXZNUndoV2RrQmktbzZEc1BJaTJUS3NKV0s4SWxHNE9laDY0MVV4RXk?oc=5",
-   "published": "2026-12-03T16:15:26+00:00",
-   "title": "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings"
+   "link": "https://www.cruisehive.com/royal-caribbean-technical-glitch-causes-errors-on-luggage-tags/227069",
+   "published": "2026-12-03T18:31:37+00:00",
+   "title": "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags"
   },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWpzaEt2VmlGWEV5Sm1IanQ2NFpYZGg0YjVmRTVMaFBsSlJFVlczaldYb2VBcjA3aG42MkItVFpyQXJzZnRsSUpGT29TWHJqRXRQSjVIMGlrUVhmSDhITXpHbWpHSEN5RDRaTVhWTHBIVmNDS0ZLVk8zVjVkbHQ2WVEyNkdaRmVNU0hOOXZNUndoV2RrQmktbzZEc1BJaTJUS3NKV0s4SWxHNE9laDY0MVV4RXk?oc=5",
+  "link": "https://www.cruisehive.com/royal-caribbean-technical-glitch-causes-errors-on-luggage-tags/227069",
   "names": [
    "Royal Caribbean"
   ],
-  "one_line": "Royal Caribbean warns guests of a technical issue causing incorrect luggage tags ahead of US sailings.",
+  "one_line": "Royal Caribbean alerted guests to a technical glitch causing errors on digital luggage tags.",
   "recent": [
    {
     "published": "2026-12-03T16:15:26+00:00",
     "source": "TheTravel",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T18:31:37+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 30,
   "sources": [
-   "TheTravel"
+   "TheTravel",
+   "Cruise Hive"
   ],
-  "title": "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings",
+  "title": "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags",
   "topic": "Royal Caribbean luggage tag warning",
   "us": true
  },
@@ -13048,29 +13143,24 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-   "Cuba's economic crisis drives residents to scavenge goods from shipwreck",
    "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents",
    "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast",
    "Shipwreck provides unexpected windfall for Cubans",
-   "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel"
+   "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel",
+   "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship",
+   "Cubans scramble to recover goods from sunken container ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T16:47:09+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDNCZXNBbWUtUDhwRlN3TllrekVvOHVjdDZnQXV3WVYzM0tkUGtPOW1ubjh4YzMwbC1YM2JtdzFhcDhiZTY2RGk2dHdNeHUzUFlvNzU4SHhicHEyS1pvTHR2Tk1KMUlGbWdFNk1YbmlSOEZQcW5kcjNpeVZBZ3IwZ2NBUUNjeWRQR0E0S3NaSEFSLWdFZ0w5eXlzZUpxVk8zQmcyV2lB?oc=5",
-   "published": "2026-12-03T16:07:01+00:00",
-   "title": "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUVnTWdvYlJyLUw1NkdhRUdreW1za0dGcG1HeloyeTZHdGVsTzREQXV5VjdUbktRSUZaQ3ZEcWthZUd3OExFNVFwSkdvMENPbTB0WHh0VlU4MjRtcXhNVlYxTG5zRUlWTmZkR0dqNnVlSmRiNFFqV0dKYmtweFdQR2ZPR1RfQQ?oc=5",
+   "published": "2026-12-03T18:19:16+00:00",
+   "title": "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVNYldVMkkzbmswVzJ3RjZJTFJEc21aOEdUSktneTJaOVdMUWo3REVYX09GMDl2NzBpN0hicnZRSWFPSzBoVW5HTDBqQlltOGI4Y2szNUJwd09DeTBHR3FIOHhJc1E1VHl0TDF1eTk4TmVxR01LMUNvYWVkT05TdS00Qm5HQVQ0V2MwSnFQWDV3MzRDdzlyR1pRdw?oc=5",
   "names": [],
   "one_line": "Cuban residents brave the sea to scavenge goods and cargo from a sunken ship.",
   "recent": [
-   {
-    "published": "2026-12-03T04:47:23+00:00",
-    "source": "WKMG",
-    "trade": false
-   },
    {
     "published": "2026-12-03T06:42:00+00:00",
     "source": "WHQR",
@@ -13095,6 +13185,16 @@
     "published": "2026-12-03T16:07:01+00:00",
     "source": "Dosya Haber",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T18:19:16+00:00",
+    "source": "Latin Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T11:56:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
   "score": 60,
@@ -13109,7 +13209,9 @@
    "Peradaban.id",
    "Yahoo News New Zealand",
    "RTE.ie",
-   "Dosya Haber"
+   "Dosya Haber",
+   "Latin Times",
+   "CBS News"
   ],
   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -14319,7 +14421,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T17:25:51+00:00",
+  "brk_at": "2026-12-03T18:33:46+00:00",
   "brk_score": 50,
   "eff": 30,
   "first_seen": "2026-12-03T03:30:43+00:00",
@@ -14328,10 +14430,11 @@
    "Small plane crashes into home and bursts into flames southeast of Dallas",
    "Small plane on 'instructional flight' crashes into garage of rural Texas home and causes explosion",
    "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
-   "Small plane crashes into home in Kaufman County and bursts into flames, killing 2 on board"
+   "Small plane crashes into home in Kaufman County and bursts into flames, killing 2 on board",
+   "Small plane crashes into home in Texas and bursts into flames, killing 2 on board"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:25:51+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVlWam00eVgtSmwzZFpFWU9tcVBPcFl4SHRsUTVqRkNmR1BZSDRvZjZxdjVJcnVjYU5GVW1kV1JwV1FxMzhpSDZoU0lmd05TMTVWTDBsRnROQUtQX21oYzRzaElVSWQ2OWxCa0psb3VhRHFRcUVUSS1FLXlQTjVMUkQ1Y0cwcjhvWEhRQTlQWnlrclJWem90NnczTnhQcW16UjhwQV9vakdFR2ltX2w0dWVjQk1sYTV5eHJ0UnJzN01EdV9sRmfSAcYBQVVfeXFMTlVZVmptNHlYLUpsM2RaRVlPbXFQT3BZeEh0bFE1akZDZkdQWUg0b2Y2cXY1SXJ1Y2FORlVtZFdScFdRcTM4aUg2aFNJZndOUzE1VkwwbEZ0TkFLUF9taGM0c2hJVUlkNjlsQmtKbG91YURxUXFFVEktRS15UE41TFJENWNHMHI4b1hIUUE5UFp5a3JSVnpvdDZ3M054UHFtelI4cEFfb2pHRUdpbV9sNHVlY0JNbGE1eXhydFJyczdNRHVfbEZn?oc=5",
    "published": "2026-12-03T16:18:37+00:00",
@@ -14342,11 +14445,6 @@
   "one_line": "Two people die when a small plane crashes into a residential home southeast of Dallas and bursts into flames.",
   "recent": [
    {
-    "published": "2026-12-03T06:06:25+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T13:50:59+00:00",
     "source": "Newsday",
     "trade": false
@@ -14355,13 +14453,19 @@
     "published": "2026-12-03T16:18:37+00:00",
     "source": "KLTV.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T16:07:46+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "Newsday",
    "Daily Mail",
-   "KLTV.com"
+   "KLTV.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
   "topic": "Plane crashes into Texas home",
@@ -14402,6 +14506,33 @@
   "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
   "topic": "Texas mosque fires investigation",
   "us": true
+ },
+ "texelstroom-battery-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T18:33:46+00:00",
+  "headlines": [
+   "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T18:33:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0U5S2I1cDgxNHg4WHNhVEhhOFNCRUs0eFdnUUxmNjdoR3JidXpxVE80eExjOGoyeXBPM0o4eVJicWhKelpOZEEwaGs5Tm94UFJuak1zaTcyUHl3SVNWMFBEc1gxd1NkeVpZb2wzWnhwNEJ4cTc0a0tveEVGdjFEVGVwT01pUEl5TjQ0dzRxcVRjZ0tyaWxVNnIwTW1EVUtZZnpNZzFvRUZic1ZCb1N2eHJR?oc=5",
+   "published": "2026-12-03T05:35:22+00:00",
+   "title": "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0U5S2I1cDgxNHg4WHNhVEhhOFNCRUs0eFdnUUxmNjdoR3JidXpxVE80eExjOGoyeXBPM0o4eVJicWhKelpOZEEwaGs5Tm94UFJuak1zaTcyUHl3SVNWMFBEc1gxd1NkeVpZb2wzWnhwNEJ4cTc0a0tveEVGdjFEVGVwT01pUEl5TjQ0dzRxcVRjZ0tyaWxVNnIwTW1EVUtZZnpNZzFvRUZic1ZCb1N2eHJR?oc=5",
+  "names": [],
+  "one_line": "Corvus Energy upgrades the battery system on the hybrid ferry Texelstroom.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom",
+  "topic": "Ferry battery system upgrade",
+  "us": false
  },
  "thunderbird-casino-charity": {
   "alerted": null,
@@ -14591,14 +14722,15 @@
    "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
    "Sailor thought to have died on Titanic is discovered to have survived",
    "Sailor thought to have died on Titanic missed ship while drinking in pub",
-   "Brit presumed dead on Titanic 'actually survived because he missed departure after going to the pub'"
+   "Brit presumed dead on Titanic 'actually survived because he missed departure after going to the pub'",
+   "A sailor was counted among Titanic’s victims for 114 years. There was a problem"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
+  "last_seen": "2026-12-03T18:33:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUoxc0F1ODNDRFBTdE1fdFcxZmtYdGtLQjMtRXRVTV80eFhDWWhreEhCeUpNRnozN1pITDdFMko0YnZDaV9wd2V5dVByNGpCVGdDakVtUWsxY082NjJqMUJIZHE5Qi1WUVhDeUx4c2p3bkxfVXM3YmZpWmtHX3c5YlJabw?oc=5",
-   "published": "2026-12-03T13:09:00+00:00",
-   "title": "Sailor thought to have died on Titanic missed ship while drinking in pub"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeHNLaDJrZVF5VjV0eUFuSVVuVTF2MHRWRFVVdEhyanJGU2xDTmRvUDlBVVVHYnRFLVNSbGFQRHJzVEVFeXVub3R3NGRQVEtDSFcwaG1QdWNtSGNnRzJod3BVelBaNFIxNGItRnpWLXI1VllQa01iRGJCbEJDeDZlMURMZW1FMGFNYlF2bXd3bUNBWS10OTV1MzdvU2I1cEdMU2RWZWh0dEl4QWxlc2NzckpjRU5JUQ?oc=5",
+   "published": "2026-12-03T18:30:00+00:00",
+   "title": "A sailor was counted among Titanic’s victims for 114 years. There was a problem"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
@@ -14623,17 +14755,23 @@
     "published": "2026-12-03T09:43:50+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T18:30:00+00:00",
+    "source": "MLive.com",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Daily Mail",
    "The Telegraph",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "MLive.com"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
-  "us": false
+  "us": true
  },
  "titanic-titan": {
   "alerted": null,
