@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2284,6 +2284,34 @@
    "story": "msc-world-asia-magic-ocean",
    "title": "MSC World Asia Sets Sail with New Way to Experience Europe This Winter",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "egypt-two-car-collision",
+   "title": "Four killed, seven injured in fiery two-car collision in Egypt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "snow-riders-snow-tubing-slope",
+   "title": "Snow Riders Makes Snow at Above Freezing on Longest Snow Tubing Slope on East Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 52,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nypd-detective-family-donations",
+   "title": "Donations pour in for family of NYPD detective after North Lindenhurst tragedy",
+   "us": true
   }
  ],
  "morning_sent": true,
