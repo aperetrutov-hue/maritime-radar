@@ -1729,18 +1729,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-03T17:54:58+00:00",
+  "brk_at": "2026-12-03T19:22:16+00:00",
   "brk_score": 15,
   "first_seen": "2026-12-03T17:54:58+00:00",
   "headlines": [
-   "Woman shot in Brownsville, shooter remains at large"
+   "Woman shot in Brownsville, shooter remains at large",
+   "Miami-Dade deputies investigate shooting at Brownsville apartment complex"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
+  "last_seen": "2026-12-03T19:22:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcV81UktjMTBlYWdfN3l2STljZ3lLb01nSzNwblQ1RVJiS3RuTUg0cVVEay12OTdEZnpfWXltQ0NFYk1STVQzdGFFb3VkWXN3bW9rUVFNTGNUMVY0MTJXVVNXTDMtX2xpSFdFR3VDZkl5U3NnVUZ0cHNORTJneFlOTG5mamZVUmp0cVkwSlZrQ3A?oc=5",
-   "published": "2026-12-03T11:23:00+00:00",
-   "title": "Woman shot in Brownsville, shooter remains at large"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEFCZVZ5aEh0djZ0NWFaMlllRlJZR0QtQVVNZnIyWmI0c1NoOWZpUGE1QjVWUlhGWmJ3NWp1Z3RKbzZhM21Ibi1ma2RjQVJ5MDFSLXlwWmpZc0ZkRTB5Zlh3LTM3eVhSeWxzbFZmSlFOWkJ6X1BBTGlRTEVXdVFoWUJyMENoTDE2cGgwTC1zOFkyYUM4SGgxNHdmSEpjUlo4QUs5NEFhbTVnd2xpektZ?oc=5",
+   "published": "2026-12-03T12:46:00+00:00",
+   "title": "Miami-Dade deputies investigate shooting at Brownsville apartment complex"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcV81UktjMTBlYWdfN3l2STljZ3lLb01nSzNwblQ1RVJiS3RuTUg0cVVEay12OTdEZnpfWXltQ0NFYk1STVQzdGFFb3VkWXN3bW9rUVFNTGNUMVY0MTJXVVNXTDMtX2xpSFdFR3VDZkl5U3NnVUZ0cHNORTJneFlOTG5mamZVUmp0cVkwSlZrQ3A?oc=5",
   "names": [],
@@ -1748,6 +1749,11 @@
   "recent": [
    {
     "published": "2026-12-03T11:23:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T12:46:00+00:00",
     "source": "CBS News",
     "trade": false
    }
@@ -2137,20 +2143,20 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T17:25:51+00:00",
+  "brk_at": "2026-12-03T19:22:16+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
    "Med Emre enters Cartagena waters under Guardia Civil escort",
    "Cause of Med Emre accident closer to being known after Maritime Rescue recovers black box 20 miles off Ibiza",
    "A ship carrying 7,000 tons of diesel fuel capsized in the Mediterranean Sea; the cause is unclear.",
    "Med Emre: Everything We Know About the Oil Tanker That Capsized in Ibiza and Was Towed to Cartagena (Story Being Updated)",
-   "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port"
+   "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
+   "Stricken freighter reaches Cartagena – major operation involving 150 personnel!"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-03T17:25:51+00:00",
+  "last_seen": "2026-12-03T19:22:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlJZWHdvem9QcHczNW9xT01lMmJEVk5fa1RiWlBDMmliOUtTSHRUS1J6Wk5wNEg5R0hoem9hTmlOTmdNbWwzbjRhQjI1em83NFFCMkFjNnRuRDhyUXgtMkt2MWd2bXMxcmhPQnFEOFJsZC16TUp5ZEVMV3B0bGxiemR6VXJ4cU5rN2E2bXJ3U29Dd2RpTkNFbWQ5T3MyRzRyUHR4bQ?oc=5",
    "published": "2026-12-03T17:00:59+00:00",
@@ -2171,6 +2177,11 @@
     "published": "2026-12-03T17:00:59+00:00",
     "source": "gCaptain",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:43:28+00:00",
+    "source": "Spanien Press",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2180,7 +2191,8 @@
    "RUSSPAIN.com",
    "Diario de Ibiza",
    "Vietnam.vn",
-   "Forbes España"
+   "Forbes España",
+   "Spanien Press"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -2257,24 +2269,24 @@
   "alerted": "2026-12-02T15:16:12+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T17:21:20+00:00",
+  "brk_at": "2026-12-03T19:22:16+00:00",
   "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "ALYA BEREN cargo ship grounded off Istanbul in storm",
    "Storm Hampers Rescue as Ship Grounds off Istanbul",
    "A ship carrying 2,800 tons of wheat bound for Oristano runs aground in Türkiye.",
    "Rescue operations continue for ship carrying Azerbaijani citizens in Istanbul",
    "Rescue teams begin evacuating 10 crew members from stranded ship off Istanbul",
-   "Cargo ship runs aground in Turkey due to severe storm"
+   "Cargo ship runs aground in Turkey due to severe storm",
+   "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-03T17:21:20+00:00",
+  "last_seen": "2026-12-03T19:22:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmpUcG51S2tlbllsRHROQjdtY0pCc3haYjZkT1VnYzRORWJWbnA0NVJPNWhSWWx6czhCOTQ2SkYxN0xLZTJJSFBuMmdyUXdLdXk2dklmZGprTnBVVk5rYi1VZ2lBRkdvV1dKYjJlS3FobXJLeGNqUVZ2WF9WdU1sYXl6WXI3TE4xLWNDUTV0SGxfbGYyaVJRRHk4RFl0NzBucVh1NV80WQ?oc=5",
-   "published": "2026-12-03T16:12:00+00:00",
-   "title": "7 Azerbaijani citizens rescued from cargo ship that ran aground in Türkiye"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUdGdDZ2aThiT0liM2ZhbmZyM3h3M0VzcnNmQkE2cE8wQV9EZnZERlZ5MG1zVUdXclBqNnMyMDM2Q2ZwaTltT0hGZzNnSzczQmVhTy01Z0lUeFFINmQweEZfNkk3SGxfa2N3bTZvYmt0OUxDdVk4UVVJdjJoWUp2TlZTLU82cTZOSW5VN0NSTi1JUnJnZDFncWhoVnZXMGp4ZFZj?oc=5",
+   "published": "2026-12-03T17:21:38+00:00",
+   "title": "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul"
   },
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wZ0hlYkRrNDAxalFsQWhFYUwyWGZuYUZCZUpxcnMzbjdJN3Nxbk5Sa3YyTzA0MGh6MGx5enM0WjNYWjItWjFObVhzWVNrZThIcjFOME5iZ0taNF9RVUsyNkRnRjhzZGM?oc=5",
   "names": [
@@ -2313,11 +2325,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T06:46:11+00:00",
-    "source": "KarloBag.eu",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T09:28:03+00:00",
     "source": "L'Unione Sarda",
     "trade": false
@@ -2335,6 +2342,11 @@
    {
     "published": "2026-12-03T15:36:00+00:00",
     "source": "Zamin.uz",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T17:21:38+00:00",
+    "source": "blue News",
     "trade": false
    }
   ],
@@ -2354,7 +2366,8 @@
    "KarloBag.eu",
    "ASHARQ AL-AWSAT English",
    "L'Unione Sarda",
-   "Zamin.uz"
+   "Zamin.uz",
+   "blue News"
   ],
   "title": "St Kitts and Nevis‑Flagged Bulk Carrier Runs Aground off Istanbul; 10 Crew Stranded Under Capsizing Risk",
   "topic": "Cargo ship aground off Istanbul",
@@ -2657,12 +2670,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 54,
+    "hours": 55,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 147071
+    "views": 147377
    }
   ]
  },
@@ -2837,6 +2850,41 @@
   "title": "Cavitation Damage Solved",
   "topic": "Solving ship rudder cavitation damage",
   "us": false
+ },
+ "cayman-drug-bust-at-sea": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T19:22:16+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-03T19:22:16+00:00",
+  "headlines": [
+   "Ganja, cocaine seized after drug bust at sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T19:22:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXE4UEFtMXo2azZKRkNJWUkzMkJnU3YtNFY5OEtra3NSWW93Q1RXLWdjeVVDQU5NdkJ0U3Q4d2RyWFZpYjJjbElOMXFwSkFRZmtEZjUwRzNiMVRyUFZRQ2lMZHI2OG01RjZrOEQ2Tm9lX2lKRElIWUxNNV9CV0xzUkVrdEV3V3ZhSFE?oc=5",
+   "published": "2026-12-03T18:57:21+00:00",
+   "title": "Ganja, cocaine seized after drug bust at sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXE4UEFtMXo2azZKRkNJWUkzMkJnU3YtNFY5OEtra3NSWW93Q1RXLWdjeVVDQU5NdkJ0U3Q4d2RyWFZpYjJjbElOMXFwSkFRZmtEZjUwRzNiMVRyUFZRQ2lMZHI2OG01RjZrOEQ2Tm9lX2lKRElIWUxNNV9CV0xzUkVrdEV3V3ZhSFE?oc=5",
+  "names": [],
+  "one_line": "Ganja and cocaine are seized following a major drug bust at sea near the Cayman Islands.",
+  "recent": [
+   {
+    "published": "2026-12-03T18:57:21+00:00",
+    "source": "Cayman News Service",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cayman News Service"
+  ],
+  "title": "Ganja, cocaine seized after drug bust at sea",
+  "topic": "ganja and cocaine seized in sea drug bust",
+  "us": true
  },
  "cedar-rapids-road-crash": {
   "alerted": null,
@@ -5682,21 +5730,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 165,
+    "hours": 166,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.7,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 244874
+    "views": 245207
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 118,
+    "hours": 119,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 36.9,
+    "ratio": 37.1,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 121586
+    "views": 122169
    }
   ]
  },
@@ -7106,12 +7154,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 196,
+    "hours": 197,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 4.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 91444
+    "views": 91773
    }
   ]
  },
@@ -7253,12 +7301,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 100,
+    "hours": 101,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 12.9,
+    "ratio": 12.7,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 239431
+    "views": 236852
    }
   ]
  },
@@ -9386,12 +9434,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 186,
+    "hours": 187,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.4,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1397453
+    "views": 1401586
    }
   ]
  },
@@ -12490,12 +12538,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 46,
+    "hours": 47,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 2.0,
+    "ratio": 2.1,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 101263
+    "views": 101417
    }
   ]
  },
@@ -13109,12 +13157,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 150,
+    "hours": 151,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.8,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 278053
+    "views": 278499
    }
   ]
  },
@@ -13150,15 +13198,15 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck Brings Unexpected Goods to Cuba's Struggling Residents",
    "Cubans scavenge washed-up fridges and snacks after cargo ship sinks as troops patrol the coast",
    "Shipwreck provides unexpected windfall for Cubans",
    "Cubans Scavenge Washed-Up Cargo After Ship Sinks Near Mariel",
    "Amid shortages, Cubans travel up to 90 miles to recover food and supplies from a sunken ship",
-   "Cubans scramble to recover goods from sunken container ship"
+   "Cubans scramble to recover goods from sunken container ship",
+   "Shipwreck off Cuba brings beach scavenging amid deep economic crisis"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
+  "last_seen": "2026-12-03T19:22:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUVnTWdvYlJyLUw1NkdhRUdreW1za0dGcG1HeloyeTZHdGVsTzREQXV5VjdUbktRSUZaQ3ZEcWthZUd3OExFNVFwSkdvMENPbTB0WHh0VlU4MjRtcXhNVlYxTG5zRUlWTmZkR0dqNnVlSmRiNFFqV0dKYmtweFdQR2ZPR1RfQQ?oc=5",
    "published": "2026-12-03T18:19:16+00:00",
@@ -13168,21 +13216,6 @@
   "names": [],
   "one_line": "Cuban residents brave the sea to scavenge goods and cargo from a sunken ship.",
   "recent": [
-   {
-    "published": "2026-12-03T06:42:00+00:00",
-    "source": "WHQR",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T06:37:21+00:00",
-    "source": "Latest news from Azerbaijan",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T06:58:20+00:00",
-    "source": "Peradaban.id",
-    "trade": false
-   },
    {
     "published": "2026-12-03T10:09:37+00:00",
     "source": "Yahoo News New Zealand",
@@ -13202,6 +13235,11 @@
     "published": "2026-12-03T11:56:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T10:09:00+00:00",
+    "source": "The Independent",
+    "trade": false
    }
   ],
   "score": 60,
@@ -13218,7 +13256,8 @@
    "RTE.ie",
    "Dosya Haber",
    "Latin Times",
-   "CBS News"
+   "CBS News",
+   "The Independent"
   ],
   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -14726,19 +14765,19 @@
   "breaking": false,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
    "Sailor thought to have died on Titanic is discovered to have survived",
    "Sailor thought to have died on Titanic missed ship while drinking in pub",
    "Brit presumed dead on Titanic 'actually survived because he missed departure after going to the pub'",
    "A sailor was counted among Titanic’s victims for 114 years. There was a problem",
-   "Sailor listed among Titanic’s dead actually missed the ship, researchers find"
+   "Sailor listed among Titanic’s dead actually missed the ship, researchers find",
+   "Records Error Keeps Sailor on Titanic Victims List"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T18:43:32+00:00",
+  "last_seen": "2026-12-03T19:22:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjFBODVPZnRPMUxiNkRpTjZUMF91S0hwTFlYRmlud09SMUpVWndremdnTUkzZ0pjT3pCRlVORWtBZldQclRFUFRJMjMyZmxuZFFnekVHYm1ObXByNE83WE9NNXZadFRxdDFsV0xPc0pNczdDSzVTbDE1Q2lpbF9zMFZKdlMzUTlWN0lKaDZQaXFhb1JGLU9ORHN4UW95bVJaSWxJN01yckNpejFreUdsSWV30gHGAUFVX3lxTE9ZbzBSYWpFR3BmY2JaUDQ5T01Yc296REc5QUVtT3lCeEJyNktjS09LMFUyNU9CWDgyamF6NDRkMXhCeVFxY2NMazU2NlBET21HRUJpZlo4NlFnT1ZScGROdVppZnV1dG1SUE5hNlg3aGRlZXJVWkR1aHcxRHFneXBpSnRENUtiT0RxbE1yemNNclQ1d09EVEw1TmJzZHpER2V1eXp0dXB5MDlqcEdJU1NLclhaeTc5b1VCUU5oWlQyLTZTXy11UQ?oc=5",
-   "published": "2026-12-03T18:30:00+00:00",
-   "title": "Sailor listed among Titanic’s dead actually missed the ship, researchers find"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTRIckpRR1BudWJNSXpRc3dVTENfcHlOM1dQTWY0SjVJLWluTzFvcXpRVTkwYWdpYUZwdDlDM0lVc3I2ZEd2VnlhMks0eUZFNE5iT3VVT3ZicFBSSXUxaUVnTjY1RnMzZkY5Y0VUOWVaaHpwNGMtMUJPZFVwcWYxcnpUMjRDOTNt?oc=5",
+   "published": "2026-12-03T19:20:23+00:00",
+   "title": "Records Error Keeps Sailor on Titanic Victims List"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
@@ -14773,6 +14812,11 @@
     "published": "2026-12-03T18:30:00+00:00",
     "source": "AL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:20:23+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 45,
@@ -14781,7 +14825,8 @@
    "The Telegraph",
    "NewsBreak: Local News & Alerts",
    "MLive.com",
-   "AL.com"
+   "AL.com",
+   "Wisevoter"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
@@ -16576,6 +16621,39 @@
   ],
   "title": "Two men saved in ‘near impossible’ rescue in Wexford after car entered fast flowing river",
   "topic": "Car rescue from fast-flowing river",
+  "us": false
+ },
+ "whale-population-triple-protections": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T19:22:16+00:00",
+  "headlines": [
+   "Population of one of the world's most elusive whales triple following protections"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T19:22:16+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/work-boat-world/research-environment-training/population-of-one-of-the-worlds-most-elusive-whales-triple-following-protections",
+   "published": "2026-12-03T18:18:13+00:00",
+   "title": "Population of one of the world's most elusive whales triple following protections"
+  },
+  "link": "https://www.bairdmaritime.com/work-boat-world/research-environment-training/population-of-one-of-the-worlds-most-elusive-whales-triple-following-protections",
+  "names": [],
+  "one_line": "The population of one of the world's most elusive whales triples following new protections.",
+  "recent": [
+   {
+    "published": "2026-12-03T18:18:13+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Population of one of the world's most elusive whales triple following protections",
+  "topic": "whale population triples following protections",
   "us": false
  },
  "whale-saves-biologist": {

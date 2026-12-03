@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 71,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -2761,6 +2761,55 @@
    "score": 45,
    "story": "titanic-sailor-missed-ship-pub",
    "title": "Sailor listed among Titanic’s dead actually missed the ship, researchers find",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "whale-population-triple-protections",
+   "title": "Population of one of the world's most elusive whales triple following protections",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "cayman-drug-bust-at-sea",
+   "title": "Ganja, cocaine seized after drug bust at sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "brownsville-woman-shot",
+   "title": "Miami-Dade deputies investigate shooting at Brownsville apartment complex",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck off Cuba brings beach scavenging amid deep economic crisis",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Spectacular Rescue of Ship's Crew Off the Coast of Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Stricken freighter reaches Cartagena – major operation involving 150 personnel!",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Records Error Keeps Sailor on Titanic Victims List",
    "us": false
   }
  ],
