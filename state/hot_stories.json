@@ -64,8 +64,10 @@
  },
  "caspian-sea-cargo-ship-sinks-dec-2026": {
   "added": "2026-12-02T17:41:33+00:00",
-  "last_seen": "2026-12-02T23:38:54+00:00",
-  "names": [],
+  "last_seen": "2026-12-03T07:43:01+00:00",
+  "names": [
+   "Pezeshkian"
+  ],
   "topic": "Iranian cargo ship sinks in Caspian Sea"
  },
  "cheeki-rafiki-keel-loss": {
@@ -105,8 +107,11 @@
  },
  "firefighter-man-overboard-footage-quest": {
   "added": "2026-12-02T20:57:22+00:00",
-  "last_seen": "2026-12-03T02:30:17+00:00",
-  "names": [],
+  "last_seen": "2026-12-03T07:43:01+00:00",
+  "names": [
+   "Leo Conlon"
+  ],
+  "started": "2026-12-02T15:55:14+00:00",
   "topic": "Firefighter man overboard investigation"
  },
  "french-navy-narco-sub": {
@@ -152,6 +157,7 @@
   "added": "2026-12-02T13:45:16+00:00",
   "last_seen": "2026-12-03T04:00:57+00:00",
   "names": [],
+  "started": "2026-09-12T07:00:00+00:00",
   "topic": "Indonesian ferry capsizes"
  },
  "mein-schiff-3-bremerhaven-collision": {
@@ -171,6 +177,7 @@
    "Atlantic Asphalt",
    "American Heritage"
   ],
+  "started": "2026-11-13T08:00:00+00:00",
   "topic": "Tanker allision with river cruise ship"
  },
  "msc-poesia": {
@@ -228,6 +235,12 @@
   "names": [],
   "topic": "Sagamore Bridge tanker collision"
  },
+ "senator-dardanelles-grounding": {
+  "added": "2026-12-03T07:43:01+00:00",
+  "last_seen": "2026-12-03T07:43:01+00:00",
+  "names": [],
+  "topic": "Tanker hits bridge and grounds"
+ },
  "singapore-strait-ship-hits-fishing-boat": {
   "added": "2026-12-02T00:00:00+00:00",
   "last_seen": "2026-12-02T00:00:00+00:00",
@@ -247,10 +260,11 @@
  },
  "ss-united-states-reef": {
   "added": "2026-12-02T00:00:00+00:00",
-  "last_seen": "2026-12-03T03:30:43+00:00",
+  "last_seen": "2026-12-03T07:43:01+00:00",
   "names": [
    "SS United States"
   ],
+  "started": "2026-11-06T08:00:00+00:00",
   "topic": "SS United States reef"
  },
  "storonsky-nixie-broker-lawsuit": {

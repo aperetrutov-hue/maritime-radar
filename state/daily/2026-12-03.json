@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -7,6 +7,27 @@
    "time": "2026-12-03T03:30:43+00:00",
    "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
    "topic": "Sagamore Bridge tanker collision"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaHptbzZiTjNjRWo1d2Y0Q1RNX0t6ZS1QRmVUUmg3MW5qYTBzZDd0UTV2UncxSUNwajRlS1NrWlZDaE1VLVowWVNvSVBXQ2VYX3hMZ05BcGtZcWktMThnbVdXNG1XemQ1dUZJSF9VbEtRaC05UW1NcDJNdWhpMmFDazdKVlNnUHFFTTNUX1I3LXJXeExMRnYyTHNGT0U0YnZvdWFscG5JMlRjUDFmbWFRS0RLTmRNWnZPaV9OMVpSLTNDZi1LbHgwbjZ1RVo4Rmw5S3o0OUtnRWNtTnRYZGFEcmNn?oc=5",
+   "story": "firefighter-man-overboard-footage-quest",
+   "time": "2026-12-03T07:43:01+00:00",
+   "title": "Georgia firefighter Leo Conlon falls overboard from Royal Caribbean cruise ship balcony during family trip",
+   "topic": "Cruise ship man overboard"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZ9IByAFBVV95cUxOeThTajE0RmtDYk8tcXYzNUhMcklDejZFdmlYWDduejdjc3d5cVNkb3o3Y2ZtU2k4aFpiVjhxSFdpLXVCUEZsRDJpa1NkVWpMb1FuRHBWcHRTM2hZcDZLR2RUR0VyeXdiaFZnWlpkTGpaZmFzUXNDdFVoaEM3UGY0amdfV1V1Q3FqOEpkMEk3R1hnQjkzSVFnRW8zUElQa3d6bzBTSVVlRDBORUdKakROTnR1TFkzLUJjeV9QYUN5NFlUQUZCRGkyZw?oc=5",
+   "story": "ss-united-states-reef",
+   "time": "2026-12-03T07:43:01+00:00",
+   "title": "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef",
+   "topic": "SS United States reefing"
+  },
+  {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/russian-vessel-hits-bridge-in-dardanelles/",
+   "story": "senator-dardanelles-grounding",
+   "time": "2026-12-03T07:43:01+00:00",
+   "title": "Russian vessel hits bridge in Dardanelles",
+   "topic": "Tanker hits bridge and grounds"
   }
  ],
  "blocked": [
@@ -69,6 +90,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "West Weighs More Boardings to Rein In Russia's Shadow Fleet"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "More ship boardings planned by EU and allies to disrupt Russia’s shadow fleet"
+  },
+  {
+   "conf": 85,
+   "reason": "Red Sea conflict shipping route adjustments",
+   "title": "Hapag-Lloyd will make full return to Suez Canal in early 2027"
   }
  ],
  "items": [
@@ -680,8 +711,134 @@
    "story": "yacht-nausicaa-feature",
    "title": "Inside the Yacht Nausicaä: A Skydome, Japanese Onsen, & Art Gallery",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "tridentis-frigate-concept",
+   "title": "Design firm introduces 9,000-tonne frigate concept for US domestic manufacture",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritania-migrant-boat-capsizing",
+   "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "edgefield-tanker-inferno",
+   "title": "Augusta Woman, 32, Identified as Driver Killed in Edgefield Tanker Inferno",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "martins-ferry-demolition",
+   "title": "Four crumbling Pearl Street buildings in Martins Ferry eyed for demolition",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane crashes into home and bursts into flames southeast of Dallas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "inwood-gasoline-tanker-rollover",
+   "title": "Inwood fuel spill one of thousands on Long Island in recent decades, with some causing major destruction",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "road-tanker-accident-india",
+   "title": "Mangaluru Cash Carpet: Rs 500 Notes Scatter on Highway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia firefighter Leo Conlon falls overboard from Royal Caribbean cruise ship balcony during family trip",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "Oakland Marks Ghost Ship Fire Anniversary as Artists Face Housing Crisis",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "Oakland Marks Ghost Ship Fire Anniversary With Memorial Plans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 100,
+   "story": "ss-united-states-reef",
+   "title": "VIDEO: Amazing Moment Ocean Liner USS United States Sinks To Become World’s Largest Artificial Reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "historic-caerphilly-mill-titanic",
+   "title": "Historic Caerphilly mill with links to Titanic sold",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iranian President mobilizes relevant authorities following a ship sinking in the north of the country; Pezeshkian issues urgent instructions to follow up on the incident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "senator-dardanelles-grounding",
+   "title": "Russian vessel hits bridge in Dardanelles",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oceania-arietta-steel-cutting",
+   "title": "Construction begins on second ship in series for Oceania Cruises",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "netherlands-us-caribbean-counterdrug-agreement",
+   "title": "Netherlands renews Caribbean counterdrug agreement with US for five years",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
