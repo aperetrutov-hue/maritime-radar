@@ -21,7 +21,12 @@ if [ "$n" != "0" ]; then
   exit 0
 fi
 echo 0 > "$D/gh_ok"
-if /opt/homebrew/bin/gh workflow run alerts.yml -R $REPO >/dev/null 2>&1; then echo 0 > "$D/start_fail"; echo "$(date -u +%FT%TZ) started"
+# 2026-12-03: the repo now has its own timer (chain.yml restarts itself every 10 min). The Mac is only the watchdog:
+# if any run started in the last 25 min the chain is alive; otherwise restart the chain (it starts the alerts run).
+since2=$(date -u -v-25M +%Y-%m-%dT%H:%M:%SZ)
+alive=$(/opt/homebrew/bin/gh run list -R $REPO -L 20 --json createdAt -q "[.[]|select(.createdAt>\"$since2\")]|length" 2>/dev/null)
+if [ -n "$alive" ] && [ "$alive" != "0" ]; then echo 0 > "$D/start_fail"; echo "$(date -u +%FT%TZ) chain alive ($alive runs in 25 min)"; exit 0; fi
+if /opt/homebrew/bin/gh workflow run chain.yml -R $REPO >/dev/null 2>&1; then echo 0 > "$D/start_fail"; echo "$(date -u +%FT%TZ) chain restarted"
 else f=$(( $(num start_fail) + 1 )); echo $f > "$D/start_fail"; echo "$(date -u +%FT%TZ) could not start ($f)"
   [ $f -eq 3 ] && say "the Mac could not start 3 runs in a row (GitHub login or network). Tell Claude."
 fi

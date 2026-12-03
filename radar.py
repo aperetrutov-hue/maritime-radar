@@ -464,7 +464,8 @@ def maybe_morning_fallback():
     loc = NOW.astimezone(TZ)
     hh, mm = map(int, CFG["morning_time"].split(":"))
     start = loc.replace(hour=hh, minute=mm, second=0, microsecond=0)
-    if start + timedelta(minutes=20) <= loc < start + timedelta(hours=3) and not daily()["morning_sent"]:
+    # no 20-minute wait (2026-12-03): GitHub's timer does not run here, so the first alerts run after 08:45 sends it
+    if start <= loc < start + timedelta(hours=3) and not daily()["morning_sent"]:
         run_morning()
 
 # ---------- YouTube ----------

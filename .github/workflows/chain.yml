@@ -1,0 +1,31 @@
+name: Chain (own 10-minute timer)
+# GitHub's `schedule` timer never started on this repo (2026-12-02/03; a known open GitHub problem with no fix).
+# This workflow is the timer instead: it starts the alerts run, waits 10 minutes, then starts itself again.
+# It needs no Mac and no outside service. One chain at a time (the "radar-chain" group).
+# If the chain ever breaks, the Mac trigger (tools/mac_trigger.sh) or a manual "Run workflow" here restarts it.
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: radar-chain
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Start the alerts run
+        run: gh workflow run alerts.yml -R "$GITHUB_REPOSITORY" || (sleep 20; gh workflow run alerts.yml -R "$GITHUB_REPOSITORY") || true
+      - name: Wait 10 minutes
+        run: sleep 570
+      - name: Start the next link
+        if: always()
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run chain.yml -R "$GITHUB_REPOSITORY" && exit 0
+            sleep 30
+          done
+          echo "::error::could not start the next link"; exit 1
