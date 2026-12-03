@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
@@ -105,6 +105,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "What was behind the incident where dozens of ships struck mines in the Hormuz?"
+  },
+  {
+   "conf": 80,
+   "reason": "Pearl Harbor telegram from WWII historical attack",
+   "title": "'Hostilities with Japan commenced,' National Archives recovers lost Pearl Harbor telegram from 1941"
   }
  ],
  "items": [
@@ -841,6 +846,62 @@
    "score": 85,
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Georgia firefighter falls overboard from cruise ship balcony — as wife claims officials denied letting her see video evidence",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "belmont-county-cares-program",
+   "title": "Belmont County ‘CARES Program’ gains full-time nurse thanks to grant",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "turkish-cmal-ferry-delivery",
+   "title": "Second of four new Turkish CMAL ferries has stated its delivery voyage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pretoria-flooded-building-draining",
+   "title": "Macpherson deploys heavy-duty pumps to drain 80 million litres of water from flooded Pretoria building",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "antipolo-water-treatment-plant-inauguration",
+   "title": "President Ferdinand R. Marcos Jr. on Thursday inaugurated a 220-million-liters-per-day  water treatment plant in Antipolo City, Rizal to strengthen water supply in the East Zone amid the looming threat of a strong El Niño in 2027.\n\n \n\nMarcos led the inauguration of the Kaysakat Water Treatment Plant in Sitio Kaysakat, Barangay San Jose, which is expected to benefit more than one million residents in Antipolo City and the municipalities of Teresa and Baras.\n\nFULL STORY:https://www.pna.gov.ph/article/pbbm-opens-antipolo-water-plant-to-boost-supply-amid-el-nino-threat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cuba's economic crisis drives residents to scavenge goods from shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "canary-islands-migrant-boat-tragedy",
+   "title": "'My seven siblings secretly left for Canary Islands, they all died'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sri-lanka-arrests-indian-fishermen",
+   "title": "17 Indian fishermen arrested by Sri Lankan Navy for illegal fishing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "What happened after the Ghost Ship fire? Ten years on: one conviction, settlements, housing planned",
    "us": true
   }
  ],
