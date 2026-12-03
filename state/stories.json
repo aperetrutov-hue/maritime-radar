@@ -1590,6 +1590,39 @@
   "topic": "Mysterious capsized ship in Black Sea",
   "us": false
  },
+ "boat-rage-vessel-hopping-conviction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:48:54+00:00",
+  "headlines": [
+   "‘Boat Rage’ Could Put Army Vet in Prison for Up to 15 Years (Yes, That Video)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:48:54+00:00",
+  "latest": {
+   "link": "https://loosecannon.substack.com/p/boat-rage-could-put-army-vet-in-prison",
+   "published": "2026-12-03T20:59:58+00:00",
+   "title": "‘Boat Rage’ Could Put Army Vet in Prison for Up to 15 Years (Yes, That Video)"
+  },
+  "link": "https://loosecannon.substack.com/p/boat-rage-could-put-army-vet-in-prison",
+  "names": [],
+  "one_line": "A veteran faces up to 15 years in prison following a viral vessel-hopping and assault incident.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:59:58+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "‘Boat Rage’ Could Put Army Vet in Prison for Up to 15 Years (Yes, That Video)",
+  "topic": "Boat rage vessel-hopping incident",
+  "us": true
+ },
  "bodrum-cruise-port-2026-stats": {
   "alerted": null,
   "big_sent": false,
@@ -1861,30 +1894,36 @@
   "breaking": false,
   "first_seen": "2026-12-03T15:20:15+00:00",
   "headlines": [
-   "Broward couple arrested after 6 dogs found starving, deputies say"
+   "Broward couple arrested after 6 dogs found starving, deputies say",
+   "Mother arrested in Broward crash that killed her 4-month-old baby"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
+  "last_seen": "2026-12-03T21:48:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZmR2ZKMWNtTGJQVWVaNGw1WGhKSi1PQmViaFJZVGtTVzhyWGpkOElMSWRBLWxuMlc1TFVET24wLXR3cVR5VTU3cXZjVWZDV0xFM1dZNHBIT21UTHZFMDlZMFpNWGxZVWNMN3IxalF4ZVJ2SHRWcVBOckpac1RzNlNhSGNnV281U1lxUTM2aFRPajA3ZlgtYWF5THJlNGhaZ1Fn?oc=5",
-   "published": "2026-12-03T14:59:00+00:00",
-   "title": "Broward couple arrested after 6 dogs found starving, deputies say"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkNZR3F0YXcxdENfSGgzbHFtVWhWOTI3a0RjVE5wcWtsNXlBMnlDZG1NbWR1TTc5SjlOWjRJcWZWbU5QaXFOclk4alV4X3lhQVVubU1vN01NWmhqUnFSaWRmeVY1Ny1GdEtRZVZwN1Ezc1pSRDE5VlRKQl9xX3IxYnUtR3hkWUpVVTN2bThKVXpDWlJvY0psV1duV2V6LXdHelRjZg?oc=5",
+   "published": "2026-12-03T15:03:00+00:00",
+   "title": "Mother arrested in Broward crash that killed her 4-month-old baby"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZmR2ZKMWNtTGJQVWVaNGw1WGhKSi1PQmViaFJZVGtTVzhyWGpkOElMSWRBLWxuMlc1TFVET24wLXR3cVR5VTU3cXZjVWZDV0xFM1dZNHBIT21UTHZFMDlZMFpNWGxZVWNMN3IxalF4ZVJ2SHRWcVBOckpac1RzNlNhSGNnV281U1lxUTM2aFRPajA3ZlgtYWF5THJlNGhaZ1Fn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkNZR3F0YXcxdENfSGgzbHFtVWhWOTI3a0RjVE5wcWtsNXlBMnlDZG1NbWR1TTc5SjlOWjRJcWZWbU5QaXFOclk4alV4X3lhQVVubU1vN01NWmhqUnFSaWRmeVY1Ny1GdEtRZVZwN1Ezc1pSRDE5VlRKQl9xX3IxYnUtR3hkWUpVVTN2bThKVXpDWlJvY0psV1duV2V6LXdHelRjZg?oc=5",
   "names": [],
-  "one_line": "A Florida couple has been arrested after deputies discovered several starving dogs.",
+  "one_line": "A mother was arrested in Broward following a fatal car crash that killed her infant.",
   "recent": [
    {
     "published": "2026-12-03T14:59:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T15:03:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
    "CBS News"
   ],
-  "title": "Broward couple arrested after 6 dogs found starving, deputies say",
+  "title": "Mother arrested in Broward crash that killed her 4-month-old baby",
   "topic": "Animal cruelty arrest in Broward",
   "us": true
  },
@@ -5561,19 +5600,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Savannah firefighter missing after falling overboard on Royal Caribbean cruise",
-   "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip",
-   "Tributes pour in for beloved firefighter who died in tragic 8-story fall from cruise ship: ‘Forever missed’",
    "Savannah Firefighter Disappears Overboard During Family Cruise",
    "Wife of Georgia firefighter who fell overboard on Royal Caribbean cruise set to finally get some answers",
-   "Georgia Firefighter Disappears Overboard During Family Cruise"
+   "Georgia Firefighter Disappears Overboard During Family Cruise",
+   "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
+   "Royal Caribbean Refused to Show Wife Footage of Husband Going Overboard",
+   "Wife says Royal Caribbean Refused to Show Footage of Husband Going Overboard"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-03T21:29:23+00:00",
+  "last_seen": "2026-12-03T21:48:54+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/03/us-news/wife-of-georgia-firefighter-who-fell-overboard-on-royal-caribbean-cruise-set-to-finally-get-some-answers/",
-   "published": "2026-12-03T20:38:08+00:00",
-   "title": "Wife of Georgia firefighter who fell overboard on Royal Caribbean cruise set to finally get some answers"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOek9ocDZxMGk5UGZIU2ZmSjdSdjFmQVFxcmJEZEhJbHYwanQtZFpSc05laXpRUTc0dFVvTi1Xc3gyRDlraktPczdETGtLM24ycWlmU1lwY3Q2YWRtaklkN1puMkctUzV6RnpkZk9TRXdTb2p5WVNpN19jU2FEQVMwUHBtSjh6YmFXcVJJYU43SFhmVHdERGJHcHR5U3BZM0lkNHZ3dDNVRG9HcEdkc25uZHNR?oc=5",
+   "published": "2026-12-03T21:34:16+00:00",
+   "title": "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -5640,6 +5679,21 @@
     "published": "2026-12-03T20:24:00+00:00",
     "source": "cwibc.co.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T21:34:16+00:00",
+    "source": "People.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T21:07:55+00:00",
+    "source": "Cruise Law News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T21:05:34+00:00",
+    "source": "Cruise Law News",
+    "trade": true
    }
   ],
   "score": 95,
@@ -5654,7 +5708,9 @@
    "Fox News",
    "WTOC",
    "SuaraGarut.ID",
-   "cwibc.co.id"
+   "cwibc.co.id",
+   "People.com",
+   "Cruise Law News"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -11733,14 +11789,15 @@
    "Panama Canal sets 49-foot draft limit following record-low rainfall",
    "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November",
    "Panama Canal cuts max draft for Neopanamaxes to 49 ft",
-   "Panama Canal to adjust Neopanamax draft limit following record low November rainfall"
+   "Panama Canal to adjust Neopanamax draft limit following record low November rainfall",
+   "Panama Canal to lower draft limits on 27 December after dryest November on record"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T16:18:06+00:00",
+  "last_seen": "2026-12-03T21:48:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkzTU9NRkhYbFFhaUg4dnQtdmdkNm1kS3RoSU0xVzVMb2ZIbHNDTFpHaUd0TF9ueG45MHRzRldYMkZBWXdXR0dIMWtyRmZNb3BzM1NaczAzd2FsamhXOFo0cGxrXzlPdVF6OGctNXpZd3Y5UlZUNzBablB2ZHdEcmZyN20xZnJkdUpSNmNoRU52RlMzLWJHS2UzM0N5aXZUU0dMdWZyeElSUTdhM3BjX3A4R2tDM1kt?oc=5",
-   "published": "2026-12-03T16:00:10+00:00",
-   "title": "Panama Canal to adjust Neopanamax draft limit following record low November rainfall"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJkcVozM2ZLTEwxLVAtcXhRRG1WOThvako0aDBuVS12MG5sVFEwcUVaSWFVR2NLbXgxdkkxaGl6QktDX2RQVV9jSWRXZ3FFQmhqb1NqQUJQQW4xZHh3VE5EZkw3ZUVneTVQaVlTTER0Uk93YjZfcV9kX0lSdmxmTmhmMW51cWFJMjVDUDlLOWozczFfajRwRVB2MGlxeWZVNm5VZ2JBSlE2WkxkdklIS2Y1RHR1ZFJJaDFwekh0eF8zMFl1TnVpYzEtTm5DWmVHdktfUEtVdVVqSEUtMEE?oc=5",
+   "published": "2026-12-03T21:39:58+00:00",
+   "title": "Panama Canal to lower draft limits on 27 December after dryest November on record"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
   "names": [],
@@ -11765,6 +11822,11 @@
     "published": "2026-12-03T16:00:10+00:00",
     "source": "ship.energy",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T21:39:58+00:00",
+    "source": "ICIS",
+    "trade": false
    }
   ],
   "score": 45,
@@ -11772,7 +11834,8 @@
    "Container News",
    "Container Management",
    "Quantum Commodity Intelligence",
-   "ship.energy"
+   "ship.energy",
+   "ICIS"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -14142,6 +14205,39 @@
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
+  "us": true
+ },
+ "simpsons-viral-predictions-truth": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:48:54+00:00",
+  "headlines": [
+   "Here is the Truth Behind ‘The Simpsons’ Most Viral Predictions"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:48:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVhZZjdnUHRsSFBrLVpxczFSSnlQRloyYm5QOXFPVHNTYUF1d3JpWno4R3ktNi1xN3Boa015a1ZhdzZMUllCeWpQVEdfc1FYejBWOWtrTWc1R0lEZlFZaFpqNHlsVmNsZy11Q09EYVJWWVhxMENnVEJnYUpXWjlhaDI4d2oxamFBYTl5M01QZlNGbWJT?oc=5",
+   "published": "2026-12-03T18:24:56+00:00",
+   "title": "Here is the Truth Behind ‘The Simpsons’ Most Viral Predictions"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVhZZjdnUHRsSFBrLVpxczFSSnlQRloyYm5QOXFPVHNTYUF1d3JpWno4R3ktNi1xN3Boa015a1ZhdzZMUllCeWpQVEdfc1FYejBWOWtrTWc1R0lEZlFZaFpqNHlsVmNsZy11Q09EYVJWWVhxMENnVEJnYUpXWjlhaDI4d2oxamFBYTl5M01QZlNGbWJT?oc=5",
+  "names": [],
+  "one_line": "An investigative look examines the truth behind the most viral predictions from the animated show The Simpsons.",
+  "recent": [
+   {
+    "published": "2026-12-03T18:24:56+00:00",
+    "source": "The Root",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Root"
+  ],
+  "title": "Here is the Truth Behind ‘The Simpsons’ Most Viral Predictions",
+  "topic": "The Simpsons viral predictions",
   "us": true
  },
  "singapore-ship-arrests": {
@@ -16734,6 +16830,39 @@
   "topic": "USCG rescues stranded mariners near Bahamas",
   "us": true
  },
+ "uscg-domestic-icebreakers-acquisition": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-03T21:48:54+00:00",
+  "headlines": [
+   "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:48:54+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
+   "published": "2026-12-03T20:06:05+00:00",
+   "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers"
+  },
+  "link": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
+  "names": [],
+  "one_line": "The U.S. Coast Guard plans to use a commercial shipbuilding model to acquire 11 new domestic icebreakers.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:06:05+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+  "topic": "Coast Guard domestic icebreakers",
+  "us": true
+ },
  "uscg-mariner-credentials": {
   "alerted": null,
   "big_sent": false,
@@ -16804,6 +16933,41 @@
   ],
   "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
   "topic": "US Coast Guard Puerto Rico drug patrols",
+  "us": true
+ },
+ "uscg-rescues-sinking-fishing-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-03T21:48:54+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-03T21:48:54+00:00",
+  "headlines": [
+   "Coast Guard Rescues Three From Sinking Fishing Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-03T21:48:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDRVc24tcmgyeHRIS1p0TWZNZUlLWU84N2xKbVVpaVhNSzhPNkpCNXhNSnlheFZvTHFWYnZpeTB2cmNoNm5PLWYyNDlvYTZwRDFuUTBNeTA1MGxaS2Z6WUhmbjJfVDd4dHc1bl94Q0pXUnJ4aEI4dzRCbGxMZDk3ZmhaNkthVmFVWDFpSmZ2dFVhZU1VT0lFZ1lvWXRhS29Jb0NqOWd5Y0JqcXM?oc=5",
+   "published": "2026-12-03T20:59:32+00:00",
+   "title": "Coast Guard Rescues Three From Sinking Fishing Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDRVc24tcmgyeHRIS1p0TWZNZUlLWU84N2xKbVVpaVhNSzhPNkpCNXhNSnlheFZvTHFWYnZpeTB2cmNoNm5PLWYyNDlvYTZwRDFuUTBNeTA1MGxaS2Z6WUhmbjJfVDd4dHc1bl94Q0pXUnJ4aEI4dzRCbGxMZDk3ZmhaNkthVmFVWDFpSmZ2dFVhZU1VT0lFZ1lvWXRhS29Jb0NqOWd5Y0JqcXM?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard successfully rescued three people from a sinking fishing vessel.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:59:32+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Coast Guard Rescues Three From Sinking Fishing Vessel",
+  "topic": "Coast Guard fishing vessel rescue",
   "us": true
  },
  "uscg-rescues-two-mariners": {
