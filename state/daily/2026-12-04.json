@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -568,6 +568,20 @@
    "story": "tanker-news-roundup-december-2026",
    "title": "Tanker News Roundup | December 4 – Focus on Asian yards: ethane and LNG carrier deliveries, bunker ship launch and more",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Leo Conlon Dies After Falling Overboard on Family Cruise; Wife Seeks Answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oakland-warehouse-fire-anniversary",
+   "title": "Oakland Marks Ghost Ship Fire's 10th Anniversary",
+   "us": true
   }
  ],
  "morning_sent": false,
