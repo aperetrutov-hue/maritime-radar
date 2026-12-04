@@ -1,5 +1,5 @@
 {
- "ai_calls": 102,
+ "ai_calls": 103,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -310,6 +310,31 @@
    "conf": 75,
    "reason": "Geopolitical tensions and self-defense statements involving Iran and the US.",
    "title": "Pezeshkian says Iran is ready for dialogue with US, asserts right to self-defence | World News"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "More Than 20 Nations Agree to Step Up Boardings of Russia’s Shadow Fleet"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone This Week"
+  },
+  {
+   "conf": 85,
+   "reason": "US military strikes on alleged drug boats fall under the broad definition of armed kinetic operations against vessels.",
+   "title": "Coast Guard helicopter fires on suspected drug-smuggling boat"
+  },
+  {
+   "conf": 90,
+   "reason": "HMHS Britannic sank during World War I after hitting a mine.",
+   "title": "Britannic: The Titanic's Sister Ship That Sank in World War I"
   }
  ],
  "items": [
@@ -2461,6 +2486,34 @@
    "story": "billionaire-superyacht-delivery-220m",
    "title": "Bilgin NB91 Is Her Owner’s 6th Yacht, & Most Customized Bilgin 170",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon: what is known about the firefighter lost off a cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard seizes 19K pounds of suspected cocaine in Operation Pacific Viper",
+   "us": true
   }
  ],
  "morning_sent": true,

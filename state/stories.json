@@ -3250,12 +3250,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 78,
+    "hours": 79,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 149648
+    "views": 149734
    }
   ]
  },
@@ -3849,20 +3849,21 @@
   "alerted": "2026-12-04T14:48:25+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T14:48:25+00:00",
+  "brk_at": "2026-12-04T19:40:36+00:00",
   "brk_score": 70,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
    "Coast Guard Seizes 19,195 Pounds of Cocaine",
    "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
-   "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours"
+   "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours",
+   "U.S. Coast Guard seizes 19K pounds of suspected cocaine in Operation Pacific Viper"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:48:25+00:00",
+  "last_seen": "2026-12-04T19:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9ueUcwNTg2b2RRZ0ZfcnVaNENzLUFCbHJqb19MT0s5bjJBNHVjY1dOWWVfRGozMXZISEdyV2xIeFQyWjFabGdJalBHeldpYTNZQ0x3ZUNaREtSUkFaNGlETTRlOVNFQ21xQTR3eEt3N3VqXzhVcmYwNUV4dm9vUEd1Mm4yRjdpZmo5bzBiekE1dk1FUWowMDFlY19RRzR3blp3YXUwd3RDSTlRbjY1ZGQzVmxQSDJRM3VoZUdqTGRaaFFCRzM0ZGxfSTR1VTFWNTg4?oc=5",
-   "published": "2026-12-04T14:34:30+00:00",
-   "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CaExEMDg5c0RnZ2dwdVh3S1pJMmJSdVNqT0EwdXRmVVBrQVJWaF9maE5CQXhMZXo4S1hEemNkek5TN3piUzUyYmVodFA1R2pENkRUM1J2UnB1Y2pLWkZIX1Z5OFNwLThKUjllSTh2WUdvUdIBd0FVX3lxTE9kS3RISXBPUEo2QkFmRDZBSzRsUzJKV09jY3JST1RxU0RuM2tPVmdmT1JCejRiT1B6cVA3ZDJsRWNycW4yLXpGMmFPQi1ET1ZUVkdCTkdGSVFlTEFXeHZJN1BlT1B4U2lrUWtKRFBJRlExSkF4c2p3?oc=5",
+   "published": "2026-12-04T19:14:18+00:00",
+   "title": "U.S. Coast Guard seizes 19K pounds of suspected cocaine in Operation Pacific Viper"
   },
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9ueUcwNTg2b2RRZ0ZfcnVaNENzLUFCbHJqb19MT0s5bjJBNHVjY1dOWWVfRGozMXZISEdyV2xIeFQyWjFabGdJalBHeldpYTNZQ0x3ZUNaREtSUkFaNGlETTRlOVNFQ21xQTR3eEt3N3VqXzhVcmYwNUV4dm9vUEd1Mm4yRjdpZmo5bzBiekE1dk1FUWowMDFlY19RRzR3blp3YXUwd3RDSTlRbjY1ZGQzVmxQSDJRM3VoZUdqTGRaaFFCRzM0ZGxfSTR1VTFWNTg4?oc=5",
   "names": [],
@@ -3882,13 +3883,19 @@
     "published": "2026-12-04T14:34:30+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T19:14:18+00:00",
+    "source": "FOX 5 San Diego & KUSI News",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "Wisevoter",
    "Tippah News",
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "FOX 5 San Diego & KUSI News"
   ],
   "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours",
   "topic": "Coast Guard drug seizure",
@@ -6744,19 +6751,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Family of Georgia firefighter who went overboard on cruise demands answers",
    "Savannah Firefighter Disappears Overboard During Caribbean Cruise",
    "Family Seeks Answers After Firefighter Goes Overboard in Bahamas",
    "Family of Georgia firefighter who fell overboard on Royal Caribbean cruise issues heart-wrenching statement",
    "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
-   "Why did Royal Caribbean tell Leo Conlon's wife to get a subpoena?"
+   "Why did Royal Caribbean tell Leo Conlon's wife to get a subpoena?",
+   "Leo Conlon: what is known about the firefighter lost off a cruise ship"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T19:11:45+00:00",
+  "last_seen": "2026-12-04T19:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaUdQM2E0bkJZeUQ3MzJCWTZ5aDZ4T2VTUDBCOC1GRlBKZHJLczV3TWpHdzFESzBrVXFmSjZrNkhFdnZWRXJ4SW1SUjF4ZDhPYndlMmtscEN4Ulp0ZzJkZ0kwcVI2Y3g0dlRqN0FaWldFV2liNHhHbW1WYS1GLWs5NVRLbmZlMWtXY0MwR3ZLVUo4OXNCbXlfcjhGYkNoWEFLUDloYk1BYWpuTEN6dmx6TU42dWUzYUQ3cktZRG5pMWZRaUFQRjNyU09QTlRHS3htR1VHcUFMQ0RRR1RFMjdv?oc=5",
-   "published": "2026-12-04T19:01:00+00:00",
-   "title": "Family of Georgia firefighter who fell overboard on Royal Caribbean cruise issues heart-wrenching statement"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDA3aFlJNFpOYTZBaGV2MGpPRDl4X0YxM3diQ3hNcVM5X2JQQmJqR0dOWDZDMUVRSzZJamdhSEpJZHpId20zLU0wUjE1akRTcHB4dVAzZDYwMTZ3Mm9kaFd1aG5CeVA1cXV5bEh1aHdCblpBX0NiRkNJQUthR3U1cEpFMEwtaDRsVE1Pem5uUVBsRlRU?oc=5",
+   "published": "2026-12-04T19:06:59+00:00",
+   "title": "Leo Conlon: what is known about the firefighter lost off a cruise ship"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -6833,6 +6840,11 @@
     "published": "2026-12-04T18:45:00+00:00",
     "source": "Attack of the Fanboy",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T19:06:59+00:00",
+    "source": "MLQ.ai",
+    "trade": false
    }
   ],
   "score": 95,
@@ -6869,7 +6881,8 @@
    "We Got This Covered",
    "WSB-TV",
    "bsinews.id",
-   "Attack of the Fanboy"
+   "Attack of the Fanboy",
+   "MLQ.ai"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -7477,21 +7490,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 189,
+    "hours": 190,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 251408
+    "views": 251793
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 143,
+    "hours": 144,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 40.4,
+    "ratio": 40.7,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 133121
+    "views": 134103
    }
   ]
  },
@@ -7806,29 +7819,20 @@
    "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
    "TRAFFIC ADVISORY - WEST HIGHWAY 501 Please avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian. Critical injuries are reported.",
    "Critical injuries reported in Galivants Ferry crash involving pedestrian",
-   "Pedestrian dies after hit by car while walking on highway in Horry County"
+   "Pedestrian dies after hit by car while walking on highway in Horry County",
+   "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T17:34:40+00:00",
+  "last_seen": "2026-12-04T19:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wanFXVDFTOS1yMXhRRU1LRGR5SUZRMlJCLTZKdnV6SlpwX0N4aUw1TXluYU43Sk1KQVdaWHJFaXVBUGNxbGc1SGNRTDlsbENOdEZLZjhIcjVLcnhzNEFjYWFuOGRxNkdUUng2eGRLOW9hblpQ0gF0QVVfeXFMTlJEaG9aNFJfSmhyYURVajNlTHJ6V2hqYXpuaVFGUGwzSDFSLW85MWtnWUtNNVJjei1Kc1Y0V2p6VEM1SDdKMmVOZDJfbEVkdEhKOU5QRkhlRWJjUkc3aEw4U3hoRDJYYktjbUh6cVg4cFVQMXk?oc=5",
-   "published": "2026-12-04T17:03:03+00:00",
-   "title": "Pedestrian dies after hit by car while walking on highway in Horry County"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTlNCbTFpSTE5Ujl2NmlKN2ZobjVObS1rOEZmX0p0VnBvQ09TZU14clRxYjhDaDgwVXJyV1g2bm9GeXhDRGEzZkxkQ040bGZNZlkycUtRRE9JZkNYRDZpMDhQUGVQTWRZb3BfdkR3Tk90M2xFenVueWk5dTFVRW5HRkx4WVZ2bUhzbnl0cVh1aV9FR2ktdWZybWpHTHFoNDhuSGVIMzdocHV5ZlJ4MUtlcG1kblZzS1JUVmE1OEJjX21hN1RJaGNzQTF1dUlTWEZzdzlfMnU1OE5oQXB5cUdBeg?oc=5",
+   "published": "2026-12-04T18:14:00+00:00",
+   "title": "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry"
   },
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU2Z6d09hUjk5RjJIdEdTNHlkdmZjbkhoVTNiZWlzV0s3bjkxeDdRQnlkQ3RMT0V6dW5lM1p2XzQ2MnVTOGtzRHpjbUxGZHJkU1JPWWdaOTUwVHZGOGtNZjQ5SGdCdVZPb1VBWUdyZC1vczdzQXZvX1NIZzE2d2Z1dlVyNmNYMll3OEVrVnBESzJfaEhQTnNNUTNVdmdlODRseXZKRkRJMTB6a091bmdBOTIzdENoSWdzcmJQTGluWk9LbDlyTVVlR3dzRzRtbk9zdmZMSzZ0Z2tFYVRabUVFOWNJdEdiNGM?oc=5",
   "names": [],
   "one_line": "A serious pedestrian crash has blocked lanes on West Highway 501 in Galivants Ferry, South Carolina.",
   "recent": [
-   {
-    "published": "2026-12-04T06:10:02+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T06:10:02+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
    {
     "published": "2026-12-04T11:08:51+00:00",
     "source": "WPDE",
@@ -7838,13 +7842,19 @@
     "published": "2026-12-04T17:03:03+00:00",
     "source": "Myrtle Beach Sun News",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T18:14:00+00:00",
+    "source": "MyHorryNews.com",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
    "Facebook",
    "WPDE",
-   "Myrtle Beach Sun News"
+   "Myrtle Beach Sun News",
+   "MyHorryNews.com"
   ],
   "title": "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
   "topic": "Pedestrian crash in South Carolina",
@@ -9648,12 +9658,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 220,
+    "hours": 221,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 98165
+    "views": 98739
    }
   ]
  },
@@ -9831,12 +9841,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 124,
+    "hours": 125,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 13.6,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 252408
+    "views": 253031
    }
   ]
  },
@@ -12540,12 +12550,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 211,
+    "hours": 212,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.6,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1472417
+    "views": 1474511
    }
   ]
  },
@@ -12955,26 +12965,34 @@
   "headlines": [
    "Firefighter went overboard during romantic cruise with surgeon wife",
    "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
-   "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder"
+   "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder",
+   "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-04T18:52:06+00:00",
+  "last_seen": "2026-12-04T19:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUhKSFpQdUhHQXZTMmVtYWtDMDIyT0tBbnQyblVPRF8ydmZVaWFrZDlWTmxJWVg1QlY2OGdjN1Q4dVhMSko5VGVEV1p4alR6VnhtTE5CUFM3S2EwLW9oeWFWa2YteU53WmdMOW1DdWZ0aTBOcVJ3WlJyekQ2d1pocWFDLVNOX0xXblRBbWxNekVjQ21sYUxr?oc=5",
-   "published": "2026-12-03T22:19:22+00:00",
-   "title": "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3p0Ym1hVF9NellrYnRWRWI2Zk1KcGV0b2ZxTXRNUk02TnJSWHhERVJCNUkxVnUwRF84NW9oeGJrSjVXRDVfUEQxMWpiZUlqQjhVV251Q0Ztb21leUFSeGVmeDNsd2FOZEtaQjNCTnpDMnBsb1BfTTh5U1AteW92UlN2cnVkMnZJbk5ESjBWQkd6eHBscWpYM2FVb0tXeTUybXJYUnh0TVhaQ1c4OFNKelRuX1BkVUFySlQ2b3pjSXQ2aDVKWmxJbW9yc0EzX1RhOEFtNFBjUGhZUHQ0SHdR?oc=5",
+   "published": "2026-12-04T19:14:00+00:00",
+   "title": "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
   "names": [
    "Jason Leon Watford"
   ],
   "one_line": "A firefighter went overboard during a cruise while traveling with his surgeon wife, sparking an investigation.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-04T19:14:00+00:00",
+    "source": "Click2Houston",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "Daily Mail",
    "ABC News - Breaking News, Latest News and Videos",
-   "Department of Justice (.gov)"
+   "Department of Justice (.gov)",
+   "Click2Houston"
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
@@ -16759,12 +16777,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 70,
+    "hours": 71,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 118947
+    "views": 119839
    }
   ]
  },
@@ -17661,12 +17679,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 175,
+    "hours": 176,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 286410
+    "views": 287162
    }
   ]
  },
@@ -22452,12 +22470,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 28,
+    "hours": 29,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
-    "ratio": 2.0,
+    "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 38020
+    "views": 39807
    }
   ]
  },
@@ -22482,12 +22500,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 199,
+    "hours": 200,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 71205
+    "views": 71302
    }
   ]
  },
