@@ -5613,6 +5613,43 @@
   "topic": "Deep-sea sharks research",
   "us": false
  },
+ "express-skopelitis-anchor-loss": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T08:49:58+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-04T08:49:58+00:00",
+  "headlines": [
+   "Express Skopelitis returns to Amorgos after losing anchor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T08:49:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGRkRElhTUJCa3dLQnc3bGs1RXBQQ012akVXOE9sTFB5ZENMNW9IS1hGTk83dUZnSUhWV2Nyekw4dU4zNGpyWmNrVWVXaTluTjFXWXlhZTVaVTFCUnA4SUpaQnBfVlpVN0lnUjM2QmtZdjhNQ0JCT3N3dTJxZktRaHVvaGR6bHFUWHA0VXFUWFFPbjF4TUNhS051YTZtWTlpM1E?oc=5",
+   "published": "2026-12-04T08:46:47+00:00",
+   "title": "Express Skopelitis returns to Amorgos after losing anchor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGRkRElhTUJCa3dLQnc3bGs1RXBQQ012akVXOE9sTFB5ZENMNW9IS1hGTk83dUZnSUhWV2Nyekw4dU4zNGpyWmNrVWVXaTluTjFXWXlhZTVaVTFCUnA4SUpaQnBfVlpVN0lnUjM2QmtZdjhNQ0JCT3N3dTJxZktRaHVvaGR6bHFUWHA0VXFUWFFPbjF4TUNhS051YTZtWTlpM1E?oc=5",
+  "names": [
+   "Express Skopelitis"
+  ],
+  "one_line": "The ferry Express Skopelitis safely returned to Amorgos after losing its anchor.",
+  "recent": [
+   {
+    "published": "2026-12-04T08:46:47+00:00",
+    "source": "eKathimerini.com",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "eKathimerini.com"
+  ],
+  "title": "Express Skopelitis returns to Amorgos after losing anchor",
+  "topic": "Express Skopelitis anchor loss",
+  "us": false
+ },
  "falcon-tenders-southampton": {
   "alerted": null,
   "big_sent": false,
@@ -7288,34 +7325,43 @@
  "gregg-county-i20-crash": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T08:49:58+00:00",
+  "brk_score": 15,
   "eff": 10,
   "first_seen": "2026-12-04T03:01:39+00:00",
   "headlines": [
-   "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash"
+   "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
+   "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T03:01:39+00:00",
+  "last_seen": "2026-12-04T08:49:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
-   "published": "2026-12-03T23:04:06+00:00",
-   "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash"
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZ1gyUlA1c2lCNUJIT015Y2UzLXNsSlFvelNtdUVvd2NZTEV4Sk56YmxPS1JNNU5ETkF1TlYwSHJZNlU5bmd1Ylo1MUZ6TjhaUFM3YTBhZmp4ZFRibWJwc1B0eERrWFpqNlVVd1VFOXJPNWRuaVhLQVN0VGtrWFNOa0tjZnppazFYQ2paNHhUdXZDa0JWSTBiYkVUZUpJMFBGV0JyVy0xVXF2SU1VWlp6Xzc0d25ZSEU0aDdtb1dxeUQyV3pSc1prM3d1bmU2ZjVZQnV3RktLWnAyRXNkNmMtVS00Wk9jdmplcURhS3MyT1hjU1ZNd2Q1dEx5S3p3aHBvSHp1V1FHX2dDT0xaTG1Zc2V5d0Rydw?oc=5",
+   "published": "2026-12-04T06:41:38+00:00",
+   "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue"
   },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZ1gyUlA1c2lCNUJIT015Y2UzLXNsSlFvelNtdUVvd2NZTEV4Sk56YmxPS1JNNU5ETkF1TlYwSHJZNlU5bmd1Ylo1MUZ6TjhaUFM3YTBhZmp4ZFRibWJwc1B0eERrWFpqNlVVd1VFOXJPNWRuaVhLQVN0VGtrWFNOa0tjZnppazFYQ2paNHhUdXZDa0JWSTBiYkVUZUpJMFBGV0JyVy0xVXF2SU1VWlp6Xzc0d25ZSEU0aDdtb1dxeUQyV3pSc1prM3d1bmU2ZjVZQnV3RktLWnAyRXNkNmMtVS00Wk9jdmplcURhS3MyT1hjU1ZNd2Q1dEx5S3p3aHBvSHp1V1FHX2dDT0xaTG1Zc2V5d0Rydw?oc=5",
   "names": [],
-  "one_line": "All lanes of traffic reopen on I-20 in Gregg County following an 18-wheeler crash.",
+  "one_line": "Viral video captures a man suspected of stealing a truck accident victim's phone on a busy Jakarta flyover.",
   "recent": [
    {
     "published": "2026-12-03T23:04:06+00:00",
     "source": "cbs19.tv",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T06:41:38+00:00",
+    "source": "The Sunday Guardian",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
-   "cbs19.tv"
+   "cbs19.tv",
+   "The Sunday Guardian"
   ],
-  "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
+  "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
   "topic": "Highway 18-wheeler crash in Gregg County",
   "us": true
  },
@@ -10304,14 +10350,15 @@
   "eff": 10,
   "first_seen": "2026-12-03T23:25:39+00:00",
   "headlines": [
-   "Man 18 in intensive care after van crash weeks before Christmas"
+   "Man 18 in intensive care after van crash weeks before Christmas",
+   "Former Bus Éireann driver charged with cannabis possession and pensioner’s death in Dublin crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
+  "last_seen": "2026-12-04T08:49:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXJ3TUdrZU5YRV9UZXprWGNHTmF2UFBmbklaTXVIZl9zZkJTanVTMFQwSnA0clJzMVpzSDR2UjVFYzNoUFpVbHE0VVZHQ0xkLVdSM2dyV05rN19weUhOeVVXdW9JWW9kYWQ5cUt1Y1V3bnFUN2F4SjNpSDNSTzNsdVROVQ?oc=5",
-   "published": "2026-12-03T10:42:20+00:00",
-   "title": "Man 18 in intensive care after van crash weeks before Christmas"
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY3hKbDhNSzJxckNhczdIMGN2bFVJdTZXbXp6WGxfbm9lZzVocWw5a1JKZERnZDdtSGdpUlJ2RnZ0cmNtbDlXV3ZSSzltdnpNdnY2azVraUlVdkxqQjNtMTg5bTdMTEgtY0ZDQ2VOekNMWFotYUxaZExxMlRZNlY1WHF6aUJkcEtDNkF2dUNScmVCRTBRQU9aNmZ1ZUsxeUprYWhUa1R3X092UlFhTTIwdTk0UWxyRndOZk1zNmV0UWc1bGhJZFZJUkZFZzlpUm1JZXQtb1JEdUNRUFNKRHcxNm0xZzRQVHRxMVhFQnZB?oc=5",
+   "published": "2026-12-03T18:00:00+00:00",
+   "title": "Former Bus Éireann driver charged with cannabis possession and pensioner’s death in Dublin crash"
   },
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXJ3TUdrZU5YRV9UZXprWGNHTmF2UFBmbklaTXVIZl9zZkJTanVTMFQwSnA0clJzMVpzSDR2UjVFYzNoUFpVbHE0VVZHQ0xkLVdSM2dyV05rN19weUhOeVVXdW9JWW9kYWQ5cUt1Y1V3bnFUN2F4SjNpSDNSTzNsdVROVQ?oc=5",
   "names": [],
@@ -10319,7 +10366,8 @@
   "recent": [],
   "score": 10,
   "sources": [
-   "NeedToKnow.co.uk"
+   "NeedToKnow.co.uk",
+   "Irish Independent"
   ],
   "title": "Man 18 in intensive care after van crash weeks before Christmas",
   "topic": "Van crash injury",
@@ -14145,29 +14193,22 @@
    "About 10 Mistakes That Sank the Titanic",
    "A Plan to RAISE THE TITANIC | Popular Mechanics US",
    "TITANIC LOST and FOUND | Popular Mechanics US",
-   "10 Mistakes That Sank the Titanic"
+   "10 Mistakes That Sank the Titanic",
+   "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T04:38:21+00:00",
+  "last_seen": "2026-12-04T08:49:58+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WQkdBQ09JbDl2b0hicl82OHZMVC05VU1pTzBLaG04Z0pNZUh5cmF3Z1JSQ3l2czZUWXdjWnI5WjlCdERrcEd0b1BBa2xXcTBpLVdPSXR2SUtPQm5HSi1pZkFodWJlOGxuLW1IX3lRX1hvcURtUnNv?oc=5",
    "published": "2026-12-04T04:29:22+00:00",
    "title": "10 Mistakes That Sank the Titanic"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
-  "names": [],
+  "names": [
+   "Kowloon Bridge"
+  ],
   "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
-   {
-    "published": "2026-12-03T16:41:40+00:00",
-    "source": "Magzter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T16:41:39+00:00",
-    "source": "Magzter",
-    "trade": false
-   },
    {
     "published": "2026-12-04T04:29:22+00:00",
     "source": "THIRTEEN - New York Public Media",
@@ -14179,7 +14220,8 @@
    "Belfast News Letter",
    "WQED",
    "Magzter",
-   "THIRTEEN - New York Public Media"
+   "THIRTEEN - New York Public Media",
+   "The Southern Star"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,11 @@
    "conf": 90,
    "reason": "AUKUS nuclear submarine partnership connects directly to strategic military posture.",
    "title": "OPINION | Can Australia's dysfunctional AUKUS delivery agency be an effective nuclear steward?"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly discusses Red Sea security risks and shipping disruptions tied to armed conflict.",
+   "title": "Tariff deadlines and Red Sea risks loom over shipping in early 2027"
   }
  ],
  "items": [
@@ -946,6 +951,34 @@
    "score": 25,
    "story": "floytind-electric-ferry-trials",
    "title": "Torghatten Nord's new electric ferry Floytind passes final sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "rms-titanic-book-documentary",
+   "title": "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "man-in-intensive-care-van-crash",
+   "title": "Former Bus Éireann driver charged with cannabis possession and pensioner’s death in Dublin crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "express-skopelitis-anchor-loss",
+   "title": "Express Skopelitis returns to Amorgos after losing anchor",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "gregg-county-i20-crash",
+   "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
    "us": false
   }
  ],
