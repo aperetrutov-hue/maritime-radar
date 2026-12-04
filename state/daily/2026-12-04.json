@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 60,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -1479,6 +1479,48 @@
    "score": 40,
    "story": "coast-guard-detains-tanker-koyra",
    "title": "Coast Guard seized illegal oil, scrap from oil tanker; 18 detained",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chetumal-ferry-fence-replacement",
+   "title": "Fixed fence at Chetumal ferry crossing replaced with mobile version",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "anzali-port-ship-sinks",
+   "title": "Sailor’s body recovered after cargo ship sinks near Bandar Anzali",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "guy-bosmans-obituary",
+   "title": "In Memoriam: Ibiza Yachting Founder Guy Bosmans passes away",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "rms-titanic-book-documentary",
+   "title": "Review, Titanic Exhibition London",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cheese-barge-london-reopening",
+   "title": "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking",
    "us": false
   }
  ],
