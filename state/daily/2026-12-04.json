@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 80,
    "reason": "US military and Coast Guard involvement in interdicting drug boats and cartels treated as armed security operations.",
    "title": "WATCH: Six Colombian nationals detained as Coast Guard intercepts drug boats and over 7 million lethal doses of cocaine"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Explosion and fire on a tanker in the Strait of Hormuz What does the escalation mean for oil prices"
   }
  ],
  "items": [
@@ -250,6 +255,41 @@
    "score": 45,
    "story": "shipwreck-windfall-cubans",
    "title": "International press gathers testimonies from Cubans searching for goods from the sunken ship near Artemisa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Cargo ship runs aground in Istanbul; seven Azerbaijanis aboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Bulgaria Evacuates Last Two Chinese Sailors from Stranded Tanker Kairos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia Firefighter Dies After Going Overboard on Royal Caribbean Cruise as Wife Seeks Answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Georgia Un bombero cae por la borda de un barco de Royal Caribbean cerca de las Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "libya-boat-incident-fia",
+   "title": "Libya Boat Incident | FIA Action | 35 Pakistanis Identified | Bajaur",
    "us": false
   }
  ],
