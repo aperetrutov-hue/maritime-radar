@@ -1,5 +1,5 @@
 {
- "ai_calls": 94,
+ "ai_calls": 96,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -285,6 +285,11 @@
    "conf": 90,
    "reason": "North Korean military nuclear submarine construction.",
    "title": "North Korean Nuclear Submarine Nears Completion"
+  },
+  {
+   "conf": 70,
+   "reason": "Diplomatic and economic pressure involving Iran and US sanctions related to regional conflicts.",
+   "title": "Iran presses Iraq to maintain economic ties despite US pressure"
   }
  ],
  "items": [
@@ -2247,6 +2252,62 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Family of Georgia firefighter who went overboard on cruise demands answers",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "prince-rupert-port-strike-ceos",
+   "title": "Effects of strike at Prince Rupert port rippling across energy sector: CEOs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-world-europa-tenerife",
+   "title": "Santa Cruz de Tenerife Marks Inaugural Call of MSC World Europa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "Officials trace New Orleans tanker crash to steering failure",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized diesel ship to be towed to Spanish port of Cartagena",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "The tanker \"Med Emre\" arrives in Cartagena to begin a complex emptying and refloating operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Video shows 10 sailors pulled to safety by rope off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "costa-concordia",
+   "title": "Former Captain Schettino returns to work, nearly 15 years after the tragic shipwreck.",
+   "us": false
   }
  ],
  "morning_sent": true,
