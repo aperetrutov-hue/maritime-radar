@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 45,
  "alerts": [],
  "blocked": [
   {
@@ -1015,6 +1015,27 @@
    "story": "pil-b-class-newbuild-christening",
    "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "oregon-helicopter-midair-collision",
+   "title": "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "boat-rage-vessel-hopping-conviction",
+   "title": "Raging Florida charter captain could face Coast Guard’s wrath after he’s convicted of berating young boater",
+   "us": true
   }
  ],
  "morning_sent": true,
