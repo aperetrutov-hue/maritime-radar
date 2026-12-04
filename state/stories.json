@@ -1977,6 +1977,41 @@
   "topic": "Hometown Holidays event",
   "us": true
  },
+ "box-truck-state-patrol-car-seattle": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T23:03:44+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-04T23:03:44+00:00",
+  "headlines": [
+   "Box Truck Strikes State Patrol Car on Seattle Bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T23:03:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p6ZG1NVjVKbVBFQXl6OGRLeUttYTZaSEVZTGk5bzhHQWxvNEZ2NXBFWDVmV2lZS0hPMVZvS2tyd01hdm84VGMzdXlta2FZLWhzaGhRUUQwMlg1Qlhfc3RZX2ZaT3AyaVVHX3Z5SHFBMkZEV1hXZzFyY0JCRTl6LUVlaUFxSkdGWkJqalpaYXhLZTFuTDVrdlROcW1NcG5FdUpYRg?oc=5",
+   "published": "2026-12-04T22:54:00+00:00",
+   "title": "Box Truck Strikes State Patrol Car on Seattle Bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p6ZG1NVjVKbVBFQXl6OGRLeUttYTZaSEVZTGk5bzhHQWxvNEZ2NXBFWDVmV2lZS0hPMVZvS2tyd01hdm84VGMzdXlta2FZLWhzaGhRUUQwMlg1Qlhfc3RZX2ZaT3AyaVVHX3Z5SHFBMkZEV1hXZzFyY0JCRTl6LUVlaUFxSkdGWkJqalpaYXhLZTFuTDVrdlROcW1NcG5FdUpYRg?oc=5",
+  "names": [],
+  "one_line": "A box truck struck a State Patrol car on a Seattle bridge.",
+  "recent": [
+   {
+    "published": "2026-12-04T22:54:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Box Truck Strikes State Patrol Car on Seattle Bridge",
+  "topic": "Box truck state patrol car crash",
+  "us": true
+ },
  "braintree-care-home-titanic-model": {
   "alerted": null,
   "big_sent": false,
@@ -2710,19 +2745,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
    "Capsized Tanker Med Emre Enters Spanish Port",
    "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
    "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow",
    "Capsized diesel ship arrives in Spanish port",
-   "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port"
+   "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
+   "Spain Completes Complex Tow and Mooring of Capsized Tanker"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T22:05:46+00:00",
+  "last_seen": "2026-12-04T23:03:44+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/tugs-tow-capsized-tanker-to-mainland-spain-ahead-of-fuel-removal-operation",
-   "published": "2026-12-04T19:33:13+00:00",
-   "title": "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVZINlV4bVJtV0prZEVwR20yNl9EdHd2WWwxOEZvYmt5cXhIN0xFUWo5dHFFdzluYzNiM19IWk5YRUFsamdPRW1BSF9Ibks5emZaaVVodEhZdm96bldQZzEtR1djVmgzZjNhck5hbC1jWl85aVdueVY1X0ppbFRUTTV4MktmQTFYV0FhRXRER3FVZVQtTy1fRFNNYk9NZw?oc=5",
+   "published": "2026-12-04T22:53:44+00:00",
+   "title": "Spain Completes Complex Tow and Mooring of Capsized Tanker"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -2730,11 +2765,6 @@
   ],
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
-   {
-    "published": "2026-12-04T10:07:00+00:00",
-    "source": "Olive Press News Spain",
-    "trade": false
-   },
    {
     "published": "2026-12-04T11:59:38+00:00",
     "source": "Wisevoter",
@@ -2809,6 +2839,11 @@
     "published": "2026-12-04T12:56:23+00:00",
     "source": "AFP.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T22:53:44+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2832,7 +2867,8 @@
    "AFP.com",
    "Baird Maritime",
    "Ibiza Daily News",
-   "Arab News"
+   "Arab News",
+   "The Maritime Executive"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -6970,19 +7006,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
-   "Why did Royal Caribbean tell Leo Conlon's wife to get a subpoena?",
    "Leo Conlon: what is known about the firefighter lost off a cruise ship",
    "Leo Conlon goes missing from Royal Caribbean cruise, wife Kristy Conlon seeks answers | Hindustan Times",
    "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers",
-   "Savannah Firefighter Dies After Falling Overboard on Cruise"
+   "Savannah Firefighter Dies After Falling Overboard on Cruise",
+   "‘Is there a killer on the ship?’: Passenger recalls crew search for Savannah firefighter who went overboard",
+   "Leo Conlon Cruise Ship Disappearance Takes New Turn as Royal Caribbean Agrees to Show Family CCTV Footage"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T22:44:38+00:00",
+  "last_seen": "2026-12-04T23:03:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVl9HdllCc0dPanlzeEczOVM4TXRuRnkwNWVIVHVaQkFtZFA5THRWOHlpRWNDZk1qeWc5S1ZsQ1JZdFBwYTIyR2plQlJuTjFVUlE4cWRSWGFyNFJFa2FIb0xJX1NpT1pDOFFZbTdRSVpPdTBQNk1RWDhLOUI5bHBkekdscXBPZ1RsU19XTktIYXhtZm9VNFU0bjdFTkpEOC1rNHlZdmhDMzA0V1VaN0I5TC1qSUtBYlE?oc=5",
-   "published": "2026-12-04T20:58:00+00:00",
-   "title": "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNERoV2Q2TVdHWUJpeFA3NkQ3OUJYWmRYTEdqbHNzVUNxMVdoLUdlV2V1TTJjZW1SN2FfWkhxdHhlR0FmVXFWWEg5ekpDd2IxTUQ2TEh4X29XSlZObG1ySklkVTJYaEFmV0djTG1zaWs4SU5xUlRDZTRTck5BQkJ5UlVxTkpmS1lRVVI3MGVnSWpEOFZMVjRhMWpn?oc=5",
+   "published": "2026-12-04T22:50:00+00:00",
+   "title": "‘Is there a killer on the ship?’: Passenger recalls crew search for Savannah firefighter who went overboard"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -7070,6 +7106,16 @@
     "published": "2026-12-04T20:58:00+00:00",
     "source": "Geo News",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T22:50:00+00:00",
+    "source": "WTOC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T21:11:54+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
    }
   ],
   "score": 95,
@@ -7110,7 +7156,8 @@
    "MLQ.ai",
    "Hindustan Times",
    "Geo News",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "Rus Tourism News"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -9136,31 +9183,38 @@
   "first_seen": "2026-12-04T05:36:31+00:00",
   "headlines": [
    "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
-   "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule"
+   "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule",
+   "Dredging to begin as Hatteras-Ocracoke ferry remains suspended"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T21:07:40+00:00",
+  "last_seen": "2026-12-04T23:03:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWFOeVpyME03MGxCaWFSNGZnU3REOWRRamhWdHE2NHQ1X3FKVEFLSkZRUzNnandQSXNkYXYzX1g5UWtOSzlUWTBMaFk1Y19PcGlkaVVwelhIb3NyZno5RDF5VTFUaExHeHliUEU0NTBOT0I1TzN6X0NLOTFHMWN5WERyaWlCTG5rMTRRMVpHZ3pEb0VXaUE?oc=5",
-   "published": "2026-12-04T20:55:45+00:00",
-   "title": "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE50UnB4bklGbGo3NnFEOV9UQXl3V0dEZ2NSQzEzeTVNdS1wRndoOUV4c2VKNlJxQUJFTjlzX1EtMTBVTFY3MXgwbjkxMklmanpVUXZXdV9TVUxqaU5Vb1dqZ1BNTjEyUzVFMWNLMmlkR3lJWm1BQ01uY2pVUEV3TXViOWtTY05zNmZiVEFyYU8wQ3lORFNJQ3VMUkpBTmU4OHJzT2I2SdIBrAFBVV95cUxOVXVRQVIzWjlCYXdqekNfQ1FZT0Q4Q0p3Snk2X01WUy1uUlhiNG5RLWRqdG1zOUJ5WFdRZDM2SlBPS2VWZTFUZXFmRHdLU0NYcUVMUkVHRk9sMUhQUHdHeUI0aUQtaHU3RTV3Qmw4TWRtNzd3cmtLLUxYdTExMDUtZ2pXcFhiSGtJNWVESW5fV2dVLTBxX0t3ODdXeUh4N3R5V2NFSGZlZEtnSExS?oc=5",
+   "published": "2026-12-04T22:40:18+00:00",
+   "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended"
   },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3Z0SXFuaGt4UXd0eVF2d0wwVnBHYUlKY3ZlUlFyMC1LNFJWQlhDZXRjSXplX1RNNW1QR0lGdmNNQ0xzMFNUVU5fcEM2dVdXbmgxWjg2am5CTzM1eGZsYUdCYTlLV19mRVFHQ21ya1NvWlR2a1ZQQzBsQ1d0Vm0wbDNpa2kzUl9Tb3hmdmVtdjRvRDhRMTFaNXM3MkFwYXI2X3NJNQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE50UnB4bklGbGo3NnFEOV9UQXl3V0dEZ2NSQzEzeTVNdS1wRndoOUV4c2VKNlJxQUJFTjlzX1EtMTBVTFY3MXgwbjkxMklmanpVUXZXdV9TVUxqaU5Vb1dqZ1BNTjEyUzVFMWNLMmlkR3lJWm1BQ01uY2pVUEV3TXViOWtTY05zNmZiVEFyYU8wQ3lORFNJQ3VMUkpBTmU4OHJzT2I2SdIBrAFBVV95cUxOVXVRQVIzWjlCYXdqekNfQ1FZT0Q4Q0p3Snk2X01WUy1uUlhiNG5RLWRqdG1zOUJ5WFdRZDM2SlBPS2VWZTFUZXFmRHdLU0NYcUVMUkVHRk9sMUhQUHdHeUI0aUQtaHU3RTV3Qmw4TWRtNzd3cmtLLUxYdTExMDUtZ2pXcFhiSGtJNWVESW5fV2dVLTBxX0t3ODdXeUh4N3R5V2NFSGZlZEtnSExS?oc=5",
   "names": [],
-  "one_line": "The Hatteras-Ocracoke ferry service suspended operations as channel dredging is required.",
+  "one_line": "Dredging is set to begin as the Hatteras-Ocracoke ferry service remains suspended.",
   "recent": [
    {
     "published": "2026-12-04T20:55:45+00:00",
     "source": "Coastal Review",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T22:40:18+00:00",
+    "source": "WAVY.com",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "DredgeWire",
-   "Coastal Review"
+   "Coastal Review",
+   "WAVY.com"
   ],
-  "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
+  "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended",
   "topic": "Hatteras Ocracoke ferry suspended",
   "us": true
  },
@@ -12091,6 +12145,39 @@
   "topic": "Vehicular homicide highway crash charge",
   "us": true
  },
+ "man-ejected-killed-southwest-side-building": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T23:03:44+00:00",
+  "headlines": [
+   "Man ejected, killed when speeding car crashes into Southwest Side building"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T23:03:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM25Rdkg5cm5uRnFScDE1a0FTQ09IQTdaQWhuOTVhVlJEczZMR2tHbVNGRjZWX1ItazRKWnJfclJRU1Y3dmJBZXAyVmRXY3I4cFRvWEFzMlNxN3ljUmh5MnJiN2thdlNtdEthSmNpRU5ERGlpRWduZjJqWVhTMUp6Y0JheE96Y0M3VzRoR0pKelk4ZlBxeC0tZFBEbURmR3BhNWVTUGFLa1Z2d2ZfS3NPYWlTSUlDZm5ySm15Tm5CeUFHV25NRURjU2pCWWl6MVhMNDVtMA?oc=5",
+   "published": "2026-12-04T17:50:04+00:00",
+   "title": "Man ejected, killed when speeding car crashes into Southwest Side building"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM25Rdkg5cm5uRnFScDE1a0FTQ09IQTdaQWhuOTVhVlJEczZMR2tHbVNGRjZWX1ItazRKWnJfclJRU1Y3dmJBZXAyVmRXY3I4cFRvWEFzMlNxN3ljUmh5MnJiN2thdlNtdEthSmNpRU5ERGlpRWduZjJqWVhTMUp6Y0JheE96Y0M3VzRoR0pKelk4ZlBxeC0tZFBEbURmR3BhNWVTUGFLa1Z2d2ZfS3NPYWlTSUlDZm5ySm15Tm5CeUFHV25NRURjU2pCWWl6MVhMNDVtMA?oc=5",
+  "names": [],
+  "one_line": "A speeding car crashed into a Southwest Side building, resulting in a fatality.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:50:04+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man ejected, killed when speeding car crashes into Southwest Side building",
+  "topic": "Southwest Side building car crash",
+  "us": true
+ },
  "man-in-intensive-care-van-crash": {
   "alerted": null,
   "big_sent": false,
@@ -13322,19 +13409,19 @@
   "eff": 82,
   "first_seen": "2026-12-02T17:51:31+00:00",
   "headlines": [
-   "Firefighter went overboard during romantic cruise with surgeon wife",
-   "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
-   "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder",
    "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife",
    "Galveston cruise ship death: Tyler man indicted on murder charge in wife's death aboard MSC Seascape",
-   "Texas cruise ship suspect indicted for murder, domestic violence"
+   "Texas cruise ship suspect indicted for murder, domestic violence",
+   "Galveston cruise ship murder: Grand jury returns indictment against man accused of killing his wife while on board MSC Seascape",
+   "Texas Man Indicted for Cruise Ship Homicide",
+   "Cruise ship murder: Husband indicted on federal charges"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-04T21:07:40+00:00",
+  "last_seen": "2026-12-04T23:03:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcWcyMWstcDNiSURiUWN0U0dkWW9hTE1DYkdFRDlScmxZRUxOVEI1a0Uxby1TbGI3LVBqM0VDZlhjMTBtOW1oMjBacWhkX1RtVkpyaGZRWHhLUmItZENWenFjRWhValcxX3RERDFUOGp4NldiVUJzaG44cnlwYV9oTjhyMjFnOXVVNVJDTnJmX2lMRkRyMEhFUw?oc=5",
-   "published": "2026-12-04T20:00:47+00:00",
-   "title": "Texas cruise ship suspect indicted for murder, domestic violence"
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDFhdFFDOGtHcGlaMVRZTFlyMVhZSjBDYTRXUkJ4emJPOXRheWxjakh6Y3Ewel8xTGFWVXU1TWpEV2lUVVdtczdQUndRRWFucUNZUUtWVHdUTmFLb3lVRmRHSGM5eTBXMFZXTDFKRFh1OHFEOXFBcGRRdGFtNUdRbk9iQktkXzBxb2tJZVdJdmlNU3RhOEQzbFkwTDNTQ0pYT3ZEOU5WVWV6bHBhMUpOTlJEVUo1WGV1dG1ZcmpLb3BNN2JTdjlEM05IbXR0dw?oc=5",
+   "published": "2026-12-04T22:44:49+00:00",
+   "title": "Cruise ship murder: Husband indicted on federal charges"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
   "names": [
@@ -13356,6 +13443,21 @@
     "published": "2026-12-04T20:00:47+00:00",
     "source": "Chron",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T21:08:19+00:00",
+    "source": "ABC13 Houston",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T22:05:54+00:00",
+    "source": "Texas Scorecard",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T22:44:49+00:00",
+    "source": "KHOU",
+    "trade": false
    }
   ],
   "score": 85,
@@ -13365,7 +13467,9 @@
    "Department of Justice (.gov)",
    "Click2Houston",
    "KHOU",
-   "Chron"
+   "Chron",
+   "ABC13 Houston",
+   "Texas Scorecard"
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",

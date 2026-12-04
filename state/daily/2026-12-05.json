@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -100,6 +100,69 @@
    "story": "red-sea-royal-evolution-fire",
    "title": "Red Sea liveaboard Royal Evolution blazes and sinks",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "man-ejected-killed-southwest-side-building",
+   "title": "Man ejected, killed when speeding car crashes into Southwest Side building",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Spain Completes Complex Tow and Mooring of Capsized Tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hatteras-ocracoke-ferry-dredging",
+   "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "‘Is there a killer on the ship?’: Passenger recalls crew search for Savannah firefighter who went overboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 90,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon Cruise Ship Disappearance Takes New Turn as Royal Caribbean Agrees to Show Family CCTV Footage",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "box-truck-state-patrol-car-seattle",
+   "title": "Box Truck Strikes State Patrol Car on Seattle Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Galveston cruise ship murder: Grand jury returns indictment against man accused of killing his wife while on board MSC Seascape",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Texas Man Indicted for Cruise Ship Homicide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Cruise ship murder: Husband indicted on federal charges",
+   "us": true
   }
  ],
  "morning_sent": false,
