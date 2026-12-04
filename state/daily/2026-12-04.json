@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -176,6 +176,11 @@
    "conf": 90,
    "reason": "Deals with Iran seeking relief from US sanctions and blockade.",
    "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes on alleged drug boats fall under armed conflict/interdiction criteria.",
+   "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine"
   }
  ],
  "items": [
@@ -1521,6 +1526,62 @@
    "score": 15,
    "story": "cheese-barge-london-reopening",
    "title": "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-world-asia-debut",
+   "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lindsay-clancy-appeal",
+   "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "emerge-belfast-titanic-slipways",
+   "title": "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "dobbs-ferry-car-fire",
+   "title": "Fire Destroys Car At Dobbs Ferry Intersection",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "titanic-fashion-reinterpretation",
+   "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "michael-yo-houston-comedy",
+   "title": "Michael Yo bringing his stand-up comedy to Houston this weekend",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "emerge-belfast-titanic-slipways",
+   "title": "Saturday headliner for EMERGE 2027 announced",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa",
    "us": false
   }
  ],

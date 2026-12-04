@@ -5094,6 +5094,41 @@
   "topic": "Lifeboat sinks in Stade",
   "us": false
  },
+ "dobbs-ferry-car-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T13:21:13+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Fire Destroys Car At Dobbs Ferry Intersection"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMkpsejhsQ3pzcEZZc25jNHBXeWRPZ1ZQZnB6Z2Jsc2pFV20xSnQ5T0U3TjUxeG5xTmtWVjFrdmg1aXgzZ01TSzM3NVhZNUVpYmZvS2pUV3dFa0YzTU5XaEp2Q1NodDdqaWhpQTFkeTNDcEM2TjVLYVJR?oc=5",
+   "published": "2026-12-04T13:17:29+00:00",
+   "title": "Fire Destroys Car At Dobbs Ferry Intersection"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMkpsejhsQ3pzcEZZc25jNHBXeWRPZ1ZQZnB6Z2Jsc2pFV20xSnQ5T0U3TjUxeG5xTmtWVjFrdmg1aXgzZ01TSzM3NVhZNUVpYmZvS2pUV3dFa0YzTU5XaEp2Q1NodDdqaWhpQTFkeTNDcEM2TjVLYVJR?oc=5",
+  "names": [],
+  "one_line": "A fire completely destroys a car at a Dobbs Ferry intersection.",
+  "recent": [
+   {
+    "published": "2026-12-04T13:17:29+00:00",
+    "source": "News12 | Bronx",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "News12 | Bronx"
+  ],
+  "title": "Fire Destroys Car At Dobbs Ferry Intersection",
+  "topic": "Car fire in Dobbs Ferry",
+  "us": true
+ },
  "domestic-tragedy-child": {
   "alerted": null,
   "big_sent": false,
@@ -5628,6 +5663,48 @@
   ],
   "title": "Brabo Takes Delivery of World's First Fully Electric Hydrofoil Pilot Boat",
   "topic": "Electric hydrofoil pilot boat",
+  "us": false
+ },
+ "emerge-belfast-titanic-slipways": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
+   "Saturday headliner for EMERGE 2027 announced"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGJVR19qUnptc1RhaWEtXzdHX1FLa19WS3ppdVR6ZnBJbGlEZ1lYdVdUVkNjcnlrdGFDc2VqWDFib20tcUhWcWVBaDR1cUthUHBreS1TbUZ2eWtpNUZYSXdYVExseFpBTVFwWDRNRWJaZlVQalFNUVR2NzB6SHBScVl3?oc=5",
+   "published": "2026-12-04T12:55:22+00:00",
+   "title": "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGJVR19qUnptc1RhaWEtXzdHX1FLa19WS3ppdVR6ZnBJbGlEZ1lYdVdUVkNjcnlrdGFDc2VqWDFib20tcUhWcWVBaDR1cUthUHBreS1TbUZ2eWtpNUZYSXdYVExseFpBTVFwWDRNRWJaZlVQalFNUVR2NzB6SHBScVl3?oc=5",
+  "names": [
+   "Chris Stassy"
+  ],
+  "one_line": "Chris Stassy is announced to headline Emerge Belfast 2027 at Titanic Slipways.",
+  "recent": [
+   {
+    "published": "2026-12-04T12:55:22+00:00",
+    "source": "LoveBelfast",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T12:46:38+00:00",
+    "source": "Rayo",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "LoveBelfast",
+   "Rayo"
+  ],
+  "title": "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
+  "topic": "Emerge Belfast at Titanic Slipways",
   "us": false
  },
  "eni-gas-discovery-indonesia": {
@@ -10565,6 +10642,35 @@
   "topic": "Lindblad Expeditions acquisition",
   "us": true
  },
+ "lindsay-clancy-appeal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1RFYV9CbHFnb2ZWNHpxUkVaT0lBY2RtNkZhSEs1YWw4R3JNUlZIM2FTR01QYkE5SThreV9ySVAwWXc4bW1QU3JSN2NCYk5iaWF3dE83UGswR3pCRGVweUtnSjlVT3NzWFByRkNVemNfQU44cVc2bk1oczJtalBmOTJqbjItTVF1dHlnRkhDVDc2MS1wQlNvYnZhTVktRnMza3FoZUFwUWRlSXpSU1VtSHpnV2VJN1BoTHFPaWJVVF81Ml9zS1gwaEEza09nTHJtYWxEcTlR?oc=5",
+   "published": "2026-12-04T01:20:03+00:00",
+   "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1RFYV9CbHFnb2ZWNHpxUkVaT0lBY2RtNkZhSEs1YWw4R3JNUlZIM2FTR01QYkE5SThreV9ySVAwWXc4bW1QU3JSN2NCYk5iaWF3dE83UGswR3pCRGVweUtnSjlVT3NzWFByRkNVemNfQU44cVc2bk1oczJtalBmOTJqbjItTVF1dHlnRkhDVDc2MS1wQlNvYnZhTVktRnMza3FoZUFwUWRlSXpSU1VtSHpnV2VJN1BoTHFPaWJVVF81Ml9zS1gwaEEza09nTHJtYWxEcTlR?oc=5",
+  "names": [
+   "Lindsay Clancy"
+  ],
+  "one_line": "Lawyers for Lindsay Clancy claim a holdout juror hijacked deliberations in an appeal brief.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief",
+  "topic": "Lindsay Clancy appeal brief",
+  "us": true
+ },
  "london-abandoned-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -11395,6 +11501,35 @@
   "topic": "Cruise ships docking in Melbourne",
   "us": false
  },
+ "michael-yo-houston-comedy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Michael Yo bringing his stand-up comedy to Houston this weekend"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWRtcUd2Tk5zN013Uk84eGVXcjNyWnVOVEloOVdKZXNiVWVzRFlmVlBObGNIUnlxdm5vWHdZQlF4a3IxM2ZBTUdsV29TMDY1enhMYmFGenk0Ri1nNmJuekZaanJBUjR3S0hvRzU1NmprR2RjRFJiS0RKdk5oNUttTzdzU2w3Y3R2djdZRURVSjVmR0ZWTlBTbDNMREhDcUpteFQ4dktuY3Z6LWtvXzRyeFY1M09XV3JEY2c?oc=5",
+   "published": "2026-12-03T23:01:42+00:00",
+   "title": "Michael Yo bringing his stand-up comedy to Houston this weekend"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWRtcUd2Tk5zN013Uk84eGVXcjNyWnVOVEloOVdKZXNiVWVzRFlmVlBObGNIUnlxdm5vWHdZQlF4a3IxM2ZBTUdsV29TMDY1enhMYmFGenk0Ri1nNmJuekZaanJBUjR3S0hvRzU1NmprR2RjRFJiS0RKdk5oNUttTzdzU2w3Y3R2djdZRURVSjVmR0ZWTlBTbDNMREhDcUpteFQ4dktuY3Z6LWtvXzRyeFY1M09XV3JEY2c?oc=5",
+  "names": [
+   "Michael Yo"
+  ],
+  "one_line": "Comedian Michael Yo brings his stand-up comedy performance to Houston.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Click2Houston"
+  ],
+  "title": "Michael Yo bringing his stand-up comedy to Houston this weekend",
+  "topic": "Michael Yo stand-up in Houston",
+  "us": true
+ },
  "michigan-f16-crash-body-cam": {
   "alerted": null,
   "big_sent": false,
@@ -11948,6 +12083,41 @@
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
+  "us": true
+ },
+ "msc-world-asia-debut": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZSeElRN0NNYndpZE1jWVVEd1RHYTFsZVltVUhiM3FDMGlfbWFERGdRVVVvZ1BvMDlndlpEUkpuVDB5cUJ1aGFBN29sRmVDLW9lOHJUZVBtbDEtNE9MMk1IZzJ3UjZNUWI1RGt2ZDRWOW9iR25jcEtxMXJGM3dleFdDRE5IUUoxQl9NOWtkR29hV3FZdjFNVkRQZUNWaEhMdnFr?oc=5",
+   "published": "2026-12-04T12:31:00+00:00",
+   "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZSeElRN0NNYndpZE1jWVVEd1RHYTFsZVltVUhiM3FDMGlfbWFERGdRVVVvZ1BvMDlndlpEUkpuVDB5cUJ1aGFBN29sRmVDLW9lOHJUZVBtbDEtNE9MMk1IZzJ3UjZNUWI1RGt2ZDRWOW9iR25jcEtxMXJGM3dleFdDRE5IUUoxQl9NOWtkR29hV3FZdjFNVkRQZUNWaEhMdnFr?oc=5",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "A first look is provided at MSC Cruises newest ship, MSC World Asia.",
+  "recent": [
+   {
+    "published": "2026-12-04T12:31:00+00:00",
+    "source": "Travel Pulse",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Travel Pulse"
+  ],
+  "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship",
+  "topic": "MSC World Asia preview",
   "us": true
  },
  "msc-world-asia-magic-ocean": {
@@ -16438,29 +16608,24 @@
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "International press gathers testimonies from Cubans seeking goods from the shipwreck near Artemisa",
    "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
    "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg",
    "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
    "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa",
-   "Halima Ship Wreck: Cubans Scavenge Goods on Beaches"
+   "Halima Ship Wreck: Cubans Scavenge Goods on Beaches",
+   "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T10:56:06+00:00",
+  "last_seen": "2026-12-04T13:21:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PNGZBTlVrVjVqWUlPMU9hRmNRa3VLOExYN2FuZF9Cdnk5WWo3LUZuVm8ydDZIODFJRDctbGxXZmtxYWRfMUtkOHY1WTZCdnlQbDlXZVh6dkc?oc=5",
-   "published": "2026-12-04T05:02:30+00:00",
-   "title": "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXVfYVZKYW8xbTN5VkdiTnBzNzgyQl96cmZQdm16MmVqLVc5bUxCRGRRc29ZWm1oYXZGQWFnT3FqSDBtbXVrcTJ2ZTkzTFpTWXlzSUNEVGhVTEx6aWo0VHE5UDFBOW9KR1JZNWprZFRPcjd3cHhNRm9PdldweWlZV21jUWg3X3pNdzRSWTFNbGxHdVJWQ1h2aG54S3RGeDgyVVBqREdBd3NEdUk3RXJsWHJTQWtoR1ZjbXc?oc=5",
+   "published": "2026-12-04T13:07:34+00:00",
+   "title": "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
   "one_line": "Cuban residents scour local beaches after a containership sinks and washes cargo ashore.",
   "recent": [
-   {
-    "published": "2026-12-04T01:06:32+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
    {
     "published": "2026-12-04T02:54:00+00:00",
     "source": "Fakti.bg",
@@ -16469,6 +16634,11 @@
    {
     "published": "2026-12-04T05:02:30+00:00",
     "source": "CubaHeadlines",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T13:07:34+00:00",
+    "source": "CiberCuba",
     "trade": false
    }
   ],
@@ -18411,6 +18581,39 @@
   "title": "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750",
   "topic": "Titanic movie prop door auction",
   "us": true
+ },
+ "titanic-fashion-reinterpretation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:21:13+00:00",
+  "headlines": [
+   "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:21:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VU1VPMGhYNkhOS1lMb196dENENG1pMktNUGVxVTR1aWNVZXNVdS0tWmc0SUZoM0p1ckhVQVJzTzEzRTJoenBwOVFQZC04TFVxeXVz?oc=5",
+   "published": "2026-12-04T11:20:02+00:00",
+   "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VU1VPMGhYNkhOS1lMb196dENENG1pMktNUGVxVTR1aWNVZXNVdS0tWmc0SUZoM0p1ckhVQVJzTzEzRTJoenBwOVFQZC04TFVxeXVz?oc=5",
+  "names": [],
+  "one_line": "A brand reinterprets the movie Titanic from a vintage perspective with apparel.",
+  "recent": [
+   {
+    "published": "2026-12-04T11:20:02+00:00",
+    "source": "HOUYHNHNM（フイナム）",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "HOUYHNHNM（フイナム）"
+  ],
+  "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)",
+  "topic": "Titanic movie fashion reinterpretation",
+  "us": false
  },
  "titanic-immersive-experience-houston": {
   "alerted": null,
