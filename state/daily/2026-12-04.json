@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [],
  "blocked": [
   {
@@ -595,6 +595,13 @@
    "score": 72,
    "story": "cargo-ship-aground-istanbul",
    "title": "Seven Azerbaijani citizens rescued in Turkey from cargo ship that ran aground",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cairo-ring-road-tanker-fire",
+   "title": "Footage of Cairo fuel tanker fire misrepresented as military unrest in China's capital",
    "us": false
   }
  ],
