@@ -1,5 +1,5 @@
 {
- "ai_calls": 103,
+ "ai_calls": 104,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -335,6 +335,16 @@
    "conf": 90,
    "reason": "HMHS Britannic sank during World War I after hitting a mine.",
    "title": "Britannic: The Titanic's Sister Ship That Sank in World War I"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker catches fire off Fujairah as Iran’s Guards claim three more mine strikes in Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "Discusses Russian crude prices and oil trade tied to Western sanctions and the Ukraine war context.",
+   "title": "Russia slashes Urals crude prices, yet India keeps buying Saudi oil"
   }
  ],
  "items": [
@@ -2513,6 +2523,27 @@
    "score": 70,
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "U.S. Coast Guard seizes 19K pounds of suspected cocaine in Operation Pacific Viper",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Floating restaurant sinks during lunch as staff play iconic Titanic movie tune before evacuating diners",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "usace-virginia-beach-dredging",
+   "title": "USACE deploys dredger to Virginia Beach after storm shoaling",
    "us": true
   }
  ],
