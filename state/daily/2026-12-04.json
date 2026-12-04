@@ -1,5 +1,5 @@
 {
- "ai_calls": 108,
+ "ai_calls": 109,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -360,6 +360,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia Expedites Vessel Registrations as EU Cracks Down on Shadow Fleet"
+  },
+  {
+   "conf": 95,
+   "reason": "US military involvement in anti-drug maritime operations / drug boat interdictions.",
+   "title": "U.S. Aircraft Spotted the Boat, Then Dominican Forces Seized 227 Kilograms of Suspected Cocaine"
+  },
+  {
+   "conf": 95,
+   "reason": "Coast Guard armed strikes and interdiction on drug smuggling boats.",
+   "title": "Incredible Video: Coast Guard Opens Fire on Drug Runners Before Seizing Boatloads of Cocaine"
   }
  ],
  "items": [
@@ -2622,6 +2632,27 @@
    "score": 75,
    "story": "cargo-ship-aground-istanbul",
    "title": "10 sailors rescued from grounded ship off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "block-island-thanksgiving",
+   "title": "Island has plenty to be thankful for",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "onslow-county-toy-giveaway",
+   "title": "Onslow County hosts toy giveaway at fire station on Dec. 5",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck off northern Cuba turns into a \"treasure hunt\" for locals",
    "us": false
   }
  ],
