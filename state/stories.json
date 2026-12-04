@@ -1,4 +1,39 @@
 {
+ "adirondac-tour-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T17:54:00+00:00",
+  "headlines": [
+   "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T17:54:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpodHZPSVJpYlJ4d29pNzUtSnVxZ0ZxN092b3BSeFh1aFlTWm9IZ3RNMVJPU0tsNmh6dWRNbk1XcnRpWXdwNURJRFFXeTRSZzZ3dDFnTDZNbzBkWDUyTkY1MXM3dU50RlVhREJxTHJRck1PcHN1V1pEZ3RRU3ZhNnhuVFNERnVYYUVtUkNydnljRXBJclE2YW1lQUpES0E?oc=5",
+   "published": "2026-12-04T17:46:50+00:00",
+   "title": "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpodHZPSVJpYlJ4d29pNzUtSnVxZ0ZxN092b3BSeFh1aFlTWm9IZ3RNMVJPU0tsNmh6dWRNbk1XcnRpWXdwNURJRFFXeTRSZzZ3dDFnTDZNbzBkWDUyTkY1MXM3dU50RlVhREJxTHJRck1PcHN1V1pEZ3RRU3ZhNnhuVFNERnVYYUVtUkNydnljRXBJclE2YW1lQUpES0E?oc=5",
+  "names": [
+   "Adirondac"
+  ],
+  "one_line": "The NTSB reports that a tour boat fire on Lake George was likely electrical in origin.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:46:50+00:00",
+    "source": "Times Union",
+    "trade": false
+   }
+  ],
+  "score": 62,
+  "sources": [
+   "Times Union"
+  ],
+  "title": "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'",
+  "topic": "Adirondac tour boat fire NTSB report",
+  "us": true
+ },
  "adrean-capers-coroner-ruling": {
   "alerted": null,
   "big_sent": false,
@@ -6662,19 +6697,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Family demands answers after firefighter dad disappears during cruise",
    "Wife of firefighter who went overboard on Caribbean cruise says she wants details about his final hours",
    "The disappearance of Leo Conlon: Here's what we know about missing Savannah firefighter",
    "CRUISE TRAGEDY Wife demands answers after firefighter goes overboard on Royal Caribbean anniversary cruise",
    "Wife seeks details after husband went overboard on cruise",
-   "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage"
+   "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage",
+   "Family of Georgia firefighter who went overboard on cruise demands answers"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T16:55:54+00:00",
+  "last_seen": "2026-12-04T17:54:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQc0tBUHZnWlJ2dUR1WVlFMVpITkZxZmhaTEpnYURGa3VmRko3eUxGWHpsdTdiQ1Z5V1ZwaWVJbHdqNjZNaGFmNURBb0xfN1J3bjVDYlVnMERHaHRPUjczVkNwQXItWGJ2LVhMRWNEOVViQXFYNTkzZE1ELWtEbWZ6c1U1NU5mTWxwZld2d3NvYVQ0bGhuUDR6VU1YaVZDSk5tcWItY1FfZDg3TlR5eFl6cDQwLV92N1lrbjFnazd4RUg3d0FUaTR0aUNDYkhyR05hZlduTkMtdnJ0bllFNHJNME8yU2k3YWZ5VTFUeW9BTG1aaUl5QzBDWl9zTmhFVkVlWHpCWHBjajlOYUE?oc=5",
-   "published": "2026-12-04T16:45:00+00:00",
-   "title": "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTW9wMWNISXVEQmtKRlhuSFhYZ3M4X2RodUQyOEEweUliSVhCYWpnUDVfYWlITmJ5eHR6ZWppZDN5S1dTT0hFVU53XzFENnNTaFowb0NyZWo3VHlMVFlpZ1hybm1uaW52VnZwU0Y0ZTNuc1dyZ2c1ZWkzaHlVcDRvWmE4NVVtY3RmS3R0eExYLThId2hjTl8wTDhWQ19mVnBJYVFfaWdNSWstUk11VWRJMGZpLVdaajVDd3FlMGhNR3M3eDZVNjNvTdIB3AFBVV95cUxQOGVST0hvMmFSYmRXVjFNNkVlSS10ZHlpZlByMDMtajFZenBvbDlWYkd2VFpFOWJsTzlVY1lNdmhLdllobWVNRURkYWZMMXRyZGluWWdnekwzVHRiMWEwMDZMTDAzMzFEOXlnRGJwbXNWTWtVa3NZbkY4TTBGcXRjTXFlOFhIOXRYeHdrb0RiNEJQLVJPbm5VUzI1cDhlYkhrSWt1ZUt4bTlIUHZPR2tvTlZSeERtdERvcXZIb3ZkZzNTSE1KRFVScUJPa0pOaU5EQjQzSlFwWTBGbEQ2?oc=5",
+   "published": "2026-12-04T17:38:15+00:00",
+   "title": "Family of Georgia firefighter who went overboard on cruise demands answers"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -6708,11 +6743,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-04T05:18:40+00:00",
-    "source": "UKNIP",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T16:30:39+00:00",
     "source": "AOL.com",
     "trade": false
@@ -6720,6 +6750,11 @@
    {
     "published": "2026-12-04T16:45:00+00:00",
     "source": "We Got This Covered",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T17:38:15+00:00",
+    "source": "WSB-TV",
     "trade": false
    }
   ],
@@ -6754,7 +6789,8 @@
    "Daily Record",
    "CBS News",
    "AOL.com",
-   "We Got This Covered"
+   "We Got This Covered",
+   "WSB-TV"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -17512,29 +17548,24 @@
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
    "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa",
    "Halima Ship Wreck: Cubans Scavenge Goods on Beaches",
    "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa",
    "Cuban Government Details Handling of Recovered Cargo and Provides Updates on Artemisa Shipwreck",
-   "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt"
+   "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt",
+   "\"Gift from the Sea\": Cubans search for \"treasure\" from sunken ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T16:55:54+00:00",
+  "last_seen": "2026-12-04T17:54:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzM0Rll2NTQ2eUNCWllybno4N2RCVlRJcDkwUFdhMHZfZHJFNDZ6ZEVqb3dLS2JhdUh3QU45bVVqNi04Yko3dHd0UHFmcmRJbmF5czdVNm9RUU0yQXpqSDU0LVBSRDZON3BTSVF2YnpOMHF5ck9hT0ZBMHVXQnN5eXFwQWV2ZEtBaW9VU1EwWQ?oc=5",
-   "published": "2026-12-04T16:30:54+00:00",
-   "title": "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQm1fRUZZRGlJUG02al9jOW9SNTJwWTZDc1BHdmttUjhtenB5dk1FQVg0OW1qTjFsc2lPOEJBeFBYWHVYcHpiYUpUck5uTy1FdGJDNm9jak96R3poQ05iV0FrcVhKZ3ZLMnpkU0xNWHRYMTluWklpbzYzVjhWZ2txUWFLclF2djdGR1RDTEFQWlZXRzFsOERQeWtQSk1EdlhVRkpjdGJyVTZaeGVsRnU40gGgAUFVX3lxTFB2M2NiY05xUW5pZXkyR3pIb2VZY01rWHhLNTY5S05aMnpYVDBpdVZmUEtrdWNUTjh3M21NLUJMUzFuRHJ2ZVZIdFZjcDBSSi10aFBZX051elY5NTVlRjlGS1FOWXo3aTdCS2dUYk9ybE9NVDFBU2x5TzZtTTg1MS03YTA2TzJiZVJ0YUk3ekZNY19IcnBIU3ZZNEpVbTNYWDk?oc=5",
+   "published": "2026-12-04T16:34:03+00:00",
+   "title": "\"Gift from the Sea\": Cubans search for \"treasure\" from sunken ship"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
   "one_line": "Cuban residents scour local beaches after a containership sinks and washes cargo ashore.",
   "recent": [
-   {
-    "published": "2026-12-04T05:02:30+00:00",
-    "source": "CubaHeadlines",
-    "trade": false
-   },
    {
     "published": "2026-12-04T13:07:34+00:00",
     "source": "CiberCuba",
@@ -17553,6 +17584,11 @@
    {
     "published": "2026-12-04T16:27:18+00:00",
     "source": "WHTC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T16:34:03+00:00",
+    "source": "vijesti.me",
     "trade": false
    }
   ],
@@ -17583,7 +17619,8 @@
    "CubaHeadlines",
    "Daily Beirut",
    "WTVB",
-   "WHTC"
+   "WHTC",
+   "vijesti.me"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
