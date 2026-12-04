@@ -6921,6 +6921,41 @@
   "topic": "Coast Guard rescues capsized catamaran",
   "us": true
  },
+ "florida-pilot-puerto-rico-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T15:38:24+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-04T15:38:24+00:00",
+  "headlines": [
+   "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T15:38:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGJQQW51NkxqY3dtQ21fQUUxemlfdmd1UWZuUGlhdjJUdER2ZlIzRnl0SjNsdXdGYjV4aHJsWlhpbUVvX2cwd2Zua1pjUUZwQk1rbVgwUjNiWWQ2cXIzMW1GQk90OTdsZUNtVEd5NWhMd1hsb2gxSFp2Uk9FRWl5TWdpLUhRMl83elUzN0VvVzNyY2pu?oc=5",
+   "published": "2026-12-04T14:45:40+00:00",
+   "title": "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGJQQW51NkxqY3dtQ21fQUUxemlfdmd1UWZuUGlhdjJUdER2ZlIzRnl0SjNsdXdGYjV4aHJsWlhpbUVvX2cwd2Zua1pjUUZwQk1rbVgwUjNiWWQ2cXIzMW1GQk90OTdsZUNtVEd5NWhMd1hsb2gxSFp2Uk9FRWl5TWdpLUhRMl83elUzN0VvVzNyY2pu?oc=5",
+  "names": [],
+  "one_line": "A Florida pilot was rescued after crashing an aircraft into a Puerto Rico harbor.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:45:40+00:00",
+    "source": "nationalenquirer.com",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "nationalenquirer.com"
+  ],
+  "title": "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor",
+  "topic": "Plane crashes into harbor",
+  "us": true
+ },
  "floytind-electric-ferry-trials": {
   "alerted": null,
   "big_sent": false,
@@ -8703,19 +8738,25 @@
   "breaking": false,
   "first_seen": "2026-12-04T13:50:13+00:00",
   "headlines": [
-   "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond"
+   "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
+   "Bond denied for man charged in woman's hit-and-run death"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T13:50:13+00:00",
+  "last_seen": "2026-12-04T15:38:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
    "published": "2026-12-04T04:07:22+00:00",
-   "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond"
+   "title": "Bond denied for man charged in woman's hit-and-run death"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
   "names": [],
   "one_line": "A man was charged in a fatal highway hit-and-run and denied bond.",
   "recent": [
+   {
+    "published": "2026-12-04T04:07:22+00:00",
+    "source": "WPDE",
+    "trade": false
+   },
    {
     "published": "2026-12-04T04:07:22+00:00",
     "source": "WPDE",

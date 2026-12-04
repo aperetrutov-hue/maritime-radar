@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 74,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -245,6 +245,11 @@
    "conf": 95,
    "reason": "Targeted killing of active military/naval commander linked to an ongoing regional conflict",
    "title": "Syrian Naval Commander Killed in Saudi Arabia"
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses potential wartime blockade and naval strategy regarding Russian oil tankers.",
+   "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time"
   }
  ],
  "items": [
@@ -1899,6 +1904,20 @@
    "story": "guyana-ferry-engineer-inquiry",
    "title": "Former MV Barima engineer says vessel operated with one functioning steering pump",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "florida-pilot-puerto-rico-crash",
+   "title": "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-17-hit-and-run-arrest",
+   "title": "Bond denied for man charged in woman's hit-and-run death",
+   "us": true
   }
  ],
  "morning_sent": true,
