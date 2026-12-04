@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -424,6 +424,41 @@
    "score": 40,
    "story": "shipwreck-windfall-cubans",
    "title": "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 42,
+   "story": "stranded-cruise-ship-singapore",
+   "title": "Bored crew on stranded cruise ship play waiting game off Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon: Wife seeks answers after cruise ship disappearance",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "perth-single-vehicle-crash",
+   "title": "Lombardy woman killed in single-vehicle crash near Perth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Sailor Listed Dead For 114 Years After Titanic Sinking Was Actually In Pub Drinking Beer",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "legend-of-the-seas-cabo-rojo",
+   "title": "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call",
    "us": false
   }
  ],
