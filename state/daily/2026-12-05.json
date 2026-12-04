@@ -1,7 +1,13 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Rescues F-16 Pilot After Jet Crashes Near Hormuz"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -204,6 +210,13 @@
    "score": 40,
    "story": "shipwreck-windfall-cubans",
    "title": "What Happens When a Ship Wrecks in Cuba?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "russia-nuclear-center-emergency",
+   "title": "Russia says no nuclear danger after submersible fire",
    "us": false
   }
  ],
