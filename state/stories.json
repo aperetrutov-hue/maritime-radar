@@ -2704,20 +2704,20 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T14:48:25+00:00",
+  "brk_at": "2026-12-04T22:05:46+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "The tanker \"Med Emre\" arrives in Cartagena to begin a complex emptying and refloating operation",
    "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
    "Capsized Tanker Med Emre Enters Spanish Port",
    "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
    "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow",
-   "Capsized diesel ship arrives in Spanish port"
+   "Capsized diesel ship arrives in Spanish port",
+   "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T21:07:40+00:00",
+  "last_seen": "2026-12-04T22:05:46+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/tugs-tow-capsized-tanker-to-mainland-spain-ahead-of-fuel-removal-operation",
    "published": "2026-12-04T19:33:13+00:00",
@@ -2732,11 +2732,6 @@
    {
     "published": "2026-12-04T10:07:00+00:00",
     "source": "Olive Press News Spain",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T09:55:49+00:00",
-    "source": "Sur in English",
     "trade": false
    },
    {
@@ -2766,11 +2761,6 @@
    },
    {
     "published": "2026-12-04T11:44:08+00:00",
-    "source": "Forbes España",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T09:45:48+00:00",
     "source": "Forbes España",
     "trade": false
    },
@@ -2812,6 +2802,11 @@
    {
     "published": "2026-12-04T15:10:09+00:00",
     "source": "Arab News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T12:56:23+00:00",
+    "source": "AFP.com",
     "trade": false
    }
   ],
@@ -3967,14 +3962,15 @@
    "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
    "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours",
    "U.S. Coast Guard seizes 19K pounds of suspected cocaine in Operation Pacific Viper",
-   "Incredible Video: Coast Guard Confront Drug Runners with Guns Blazing, Seize Boatloads of Cocaine"
+   "Incredible Video: Coast Guard Confront Drug Runners with Guns Blazing, Seize Boatloads of Cocaine",
+   "Navy Seizes 227 Kilograms of Cocaine in Caribbean"
   ],
-  "hot": null,
-  "last_seen": "2026-12-04T20:29:01+00:00",
+  "hot": "coast-guard-cocaine-seizure-19000",
+  "last_seen": "2026-12-04T22:05:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWRvS0hxVkRQTVNYSUNWc0VlamR0eXdNRTVJZTdhemVZWVF4Z2dpQ0tNV29uZVpULWtIX01zRjZzcGRIS2JQcEwyU3NaTWtSVF90Z2N3ZHN0OWFRZ21CNnVuWTB1aUU5Z1I0akRlOU1PckFKbnc1aEpzU1ZaY2JNZWN5OGFXNUloVWpvNV9MVmt3UWlHQ2VaQ1Z5NkJvUGZFdlhiSVZycnZmN19jd3Zn?oc=5",
-   "published": "2026-12-04T19:35:00+00:00",
-   "title": "Incredible Video: Coast Guard Confront Drug Runners with Guns Blazing, Seize Boatloads of Cocaine"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUpsc1RmUkRHTk0xeFJTeW9aWHpZNk40NnB5TVBKNGFVcGFRUjRwcTNtLTdkN1NRWDRKdWtfcHVPbW0yQ1JEaDZxQ1dCLUVpaDk5VUVSZk0yVlUtaFVnNHVrUUh4VUwtaXY3Q0dNZ1U4T19CMklSYkU4NzM2UnhnYjEyS3Iza05Zay0wR2NR?oc=5",
+   "published": "2026-12-04T21:52:57+00:00",
+   "title": "Navy Seizes 227 Kilograms of Cocaine in Caribbean"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWRvS0hxVkRQTVNYSUNWc0VlamR0eXdNRTVJZTdhemVZWVF4Z2dpQ0tNV29uZVpULWtIX01zRjZzcGRIS2JQcEwyU3NaTWtSVF90Z2N3ZHN0OWFRZ21CNnVuWTB1aUU5Z1I0akRlOU1PckFKbnc1aEpzU1ZaY2JNZWN5OGFXNUloVWpvNV9MVmt3UWlHQ2VaQ1Z5NkJvUGZFdlhiSVZycnZmN19jd3Zn?oc=5",
   "names": [],
@@ -4003,6 +3999,11 @@
    {
     "published": "2026-12-04T19:35:00+00:00",
     "source": "The Western Journal",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T21:52:57+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
@@ -9266,6 +9267,39 @@
   "topic": "Head-on crash between gasoline tankers",
   "us": true
  },
+ "heat-basketball-season-update": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T22:05:46+00:00",
+  "headlines": [
+   "Heat have recovered from a slow start and are playing like title contenders"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T22:05:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjhQS0k1YVVublJDQ0RvaVRTWm85VDZnM3ZPRl8wOFJ1ME5pOWhmQXRjMm5CY0VzN2lUaS1pbGhsMG96M2NoNUZSd2NzT1ptLWpsZUxHdWRpNWVFb2o2cl84ZTZZcFg2czhCTmFabTR5VUpCSDdfUGNadGRfNjNIVnd1dnFxYl9aLVpmSHE3ZkhTWkJSRGxNNlBQV0hFdkJVOGc?oc=5",
+   "published": "2026-12-04T21:50:56+00:00",
+   "title": "Heat have recovered from a slow start and are playing like title contenders"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjhQS0k1YVVublJDQ0RvaVRTWm85VDZnM3ZPRl8wOFJ1ME5pOWhmQXRjMm5CY0VzN2lUaS1pbGhsMG96M2NoNUZSd2NzT1ptLWpsZUxHdWRpNWVFb2o2cl84ZTZZcFg2czhCTmFabTR5VUpCSDdfUGNadGRfNjNIVnd1dnFxYl9aLVpmSHE3ZkhTWkJSRGxNNlBQV0hFdkJVOGc?oc=5",
+  "names": [],
+  "one_line": "The Miami Heat have recovered from a slow start and are playing like title contenders.",
+  "recent": [
+   {
+    "published": "2026-12-04T21:50:56+00:00",
+    "source": "FanSided",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "FanSided"
+  ],
+  "title": "Heat have recovered from a slow start and are playing like title contenders",
+  "topic": "Miami Heat basketball season update",
+  "us": true
+ },
  "heat-pumps-older-homes-expert": {
   "alerted": null,
   "big_sent": false,
@@ -12629,6 +12663,33 @@
   "title": "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?",
   "topic": "Cruise ships docking in Melbourne",
   "us": false
+ },
+ "miami-store-clerk-assault": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T22:05:46+00:00",
+  "headlines": [
+   "Miami man accused of beating two store clerks over stolen beer, breaking one woman’s nose before threatening to kill police"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T22:05:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVGE1ZzBud0RzeVpSZjZZZmZhRWVPSmNyT2MwalMtd2k3Z05xc0h5aTRWWHpuMkE1eUgyci1mdjdNQ2JfOUR2dmhIekQwU3dqbEhXR2NDNmVlWWZmRmxPSjdRVURrcTVUVDYtbFRJVkxudjVoV3NKV0I1cUpqS0wwMmZLbHBTQ0dkSnJ3UlpleUVLQU1BS2dTZVJuTDM2Y3M0N2RJRDBKTnNvWG4tMmZ0UC1obEdORk9hbTdQR01TYU1WbkZ0X3FPU0NKR2hNX1pzSGp0bFFHQVVGYzlzUzJ4OG9tY05jY0FKZlNSS0tNcjQtRzdTNDVobzRhbnNacXFwT1pQV3hvSzNUNllVeEwzcFdqc2Fib0F0b25NQzRIZw?oc=5",
+   "published": "2026-12-03T22:43:23+00:00",
+   "title": "Miami man accused of beating two store clerks over stolen beer, breaking one woman’s nose before threatening to kill police"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVGE1ZzBud0RzeVpSZjZZZmZhRWVPSmNyT2MwalMtd2k3Z05xc0h5aTRWWHpuMkE1eUgyci1mdjdNQ2JfOUR2dmhIekQwU3dqbEhXR2NDNmVlWWZmRmxPSjdRVURrcTVUVDYtbFRJVkxudjVoV3NKV0I1cUpqS0wwMmZLbHBTQ0dkSnJ3UlpleUVLQU1BS2dTZVJuTDM2Y3M0N2RJRDBKTnNvWG4tMmZ0UC1obEdORk9hbTdQR01TYU1WbkZ0X3FPU0NKR2hNX1pzSGp0bFFHQVVGYzlzUzJ4OG9tY05jY0FKZlNSS0tNcjQtRzdTNDVobzRhbnNacXFwT1pQV3hvSzNUNllVeEwzcFdqc2Fib0F0b25NQzRIZw?oc=5",
+  "names": [],
+  "one_line": "A Miami man was accused of beating two store clerks over stolen beer and threatening police.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Miami man accused of beating two store clerks over stolen beer, breaking one woman’s nose before threatening to kill police",
+  "topic": "Miami assault arrest",
+  "us": true
  },
  "michael-yo-houston-comedy": {
   "alerted": null,
@@ -20351,44 +20412,24 @@
   "eff": 45,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "The Titanic 'victim' who was not on board",
    "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage",
    "Survived Titanic because he was at a pub...",
    "Titanic victim list may need revision after 114 years: stoker never boarded ship",
    "Alleged Titanic Victim Had Date With a Different Fate—the Pub",
-   "Pub visit may have saved British sailor from Titanic tragedy"
+   "Pub visit may have saved British sailor from Titanic tragedy",
+   "He was listed among the dead on the Titanic, but he survived: how drinking at a pub could have saved the stoker's life"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:48:25+00:00",
+  "last_seen": "2026-12-04T22:05:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQmNad1ZtYVJLY3B5b1RHTE0yTFp1ajVHcFBpRzByN0psbUhzeU5ackVzRTdaU3hpaERKYXh5dTQ5MGVOVWdGbFQzZkdzMjhVdHAzTEpoNDZ3TnpiZTlCWi1WblNHbWNySnEwM3JWVHRyRE91Q0FCN05OYmxZY1NMSzM3ZF9tb0VyVDRQZ1F2amZ4Z3JMTlVBdmdSTXVpQms1SkkzLQ?oc=5",
-   "published": "2026-12-04T13:54:00+00:00",
-   "title": "Alleged Titanic Victim Had Date With a Different Fate—the Pub"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWFqR21jc2NlN1drRzE0UUlqcmE0bUJDNU83RHFEbTF3VWtnLXdLR0lMdHNQb2ZkaUM2NkdLWXlhRC1WRmI3STdkUHhHX21DbXMzQ096cElMOExlS2RGOU55NktNaTQ3RXFNdWZkY1NnZDE0NmF3c1hPR0JXOFg4TUJUekxQYm15anRhYVFyNFplRFR4SGtIMlcwWG52X2hXN21sZEdLUXpweDlFeDZvZTBIY3oydzdSdHJaLUotTXdWOGtqenp5R0dvcjYya05lbG55RTBETHdTSGt5dEE?oc=5",
+   "published": "2026-12-04T21:30:00+00:00",
+   "title": "He was listed among the dead on the Titanic, but he survived: how drinking at a pub could have saved the stoker's life"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
   "one_line": "Historical records reveal a sailor thought to have perished on the Titanic actually survived by visiting a pub and missing the voyage.",
   "recent": [
-   {
-    "published": "2026-12-04T03:09:00+00:00",
-    "source": "WION",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T06:07:13+00:00",
-    "source": "BBC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T06:07:00+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T06:51:51+00:00",
-    "source": "Asianet Newsable",
-    "trade": false
-   },
    {
     "published": "2026-12-04T11:40:03+00:00",
     "source": "Rediff.com",
@@ -20405,8 +20446,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-04T06:54:14+00:00",
-    "source": "Inshorts",
+    "published": "2026-12-04T21:30:00+00:00",
+    "source": "Судово-юридична газета",
     "trade": false
    }
   ],
@@ -20426,7 +20467,8 @@
    "Rediff.com",
    "Hromadske",
    "Newser",
-   "Inshorts"
+   "Inshorts",
+   "Судово-юридична газета"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",

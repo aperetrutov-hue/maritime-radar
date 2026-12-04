@@ -1,0 +1,44 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "He was listed among the dead on the Titanic, but he survived: how drinking at a pub could have saved the stoker's life",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "heat-basketball-season-update",
+   "title": "Heat have recovered from a slow start and are playing like title contenders",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Navy Seizes 227 Kilograms of Cocaine in Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "miami-store-clerk-assault",
+   "title": "Miami man accused of beating two store clerks over stolen beer, breaking one woman’s nose before threatening to kill police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
