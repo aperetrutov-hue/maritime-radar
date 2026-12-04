@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -758,6 +758,55 @@
    "story": "titanic-sailor-missed-ship-pub",
    "title": "The Titanic 'victim' from Southampton who was not on board",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "TRAFFIC ADVISORY - WEST HIGHWAY 501 Please avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian. Critical injuries are reported.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "The Titanic 'victim' who was not on board",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "Former Barima engineer tells inquiry vessel operated with one steering pump",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 48,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "stranded-ship-rope-pulley-rescue",
+   "title": "Crew from stranded ship pulled to safety using rope-and-pulley",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "hatt-mill-emily-in-paris",
+   "title": "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tampa-bay-holiday-boat-parades",
+   "title": "LIST: Holiday boat parades happening in Tampa Bay",
+   "us": true
   }
  ],
  "morning_sent": false,
