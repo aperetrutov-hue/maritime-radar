@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -156,6 +156,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Strait of Hormuz traffic remains at a third of pre-war levels as shipping costs rise"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Western allies consider more ship boardings to counter Russia’s shadow fleet"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military destruction of a Ukrainian military cargo ship in the Black Sea.",
+   "title": "Russia Announces Destruction of Ukrainian Military Cargo Ship in Black Sea"
   }
  ],
  "items": [
@@ -1403,6 +1418,20 @@
    "score": 30,
    "story": "titanic-sailor-missed-ship-pub",
    "title": "Titanic victim list may need revision after 114 years: stoker never boarded ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lagos-gas-tanker-explosion-misinformation",
+   "title": "A video of a gas tanker explosion in Lagos, Nigeria, is falsely shared as an explosion outside the Pakistan Navy's training centre in Karachi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "swedish-club-grounding-lessons",
+   "title": "The Swedish Club: Lessons learned from a grounding during port departure",
    "us": false
   }
  ],
