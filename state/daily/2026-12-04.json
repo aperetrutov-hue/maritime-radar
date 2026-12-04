@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 88,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -260,6 +260,11 @@
    "conf": 90,
    "reason": "US military/Coast Guard kinetic strike and interdiction against drug smugglers",
    "title": "Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical tension and detention of state media journalist tied to Russia-related conflicts",
+   "title": "Kremlin Issues Warning as ICE Detains State TV Journalist"
   }
  ],
  "items": [
@@ -2046,6 +2051,48 @@
    "score": 5,
    "story": "lumberton-robbery-arrest",
    "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "russia-nuclear-center-emergency",
+   "title": "What we know about deadly accident at Russian nuclear centre",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife seeks details after husband went overboard on cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "romania-cargo-tanker-collision",
+   "title": "Cargo vessel suffers hull breach following collision with tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mississippi-towboats-night-operations",
+   "title": "How Mississippi Towboats Run All Night",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 92,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage",
    "us": true
   }
  ],
