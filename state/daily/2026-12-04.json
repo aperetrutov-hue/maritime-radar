@@ -1,5 +1,5 @@
 {
- "ai_calls": 100,
+ "ai_calls": 102,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -295,6 +295,21 @@
    "conf": 100,
    "reason": "Directly connected to sanctions and shipping supplies related to the war in Ukraine.",
    "title": "Ukraine Allies Weigh Sanctions on Oil Shipments to Russia"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker hit by Ukrainian Armed Forces.",
+   "title": "The tanker hit by the Ukrainian Armed Forces costs Bulgaria dearly: Ran aground again"
+  },
+  {
+   "conf": 75,
+   "reason": "Geopolitical tensions and self-defense statements involving Iran and the US.",
+   "title": "Pezeshkian says Iran is ready for dialogue with US, asserts right to self-defence | World News"
   }
  ],
  "items": [
@@ -2382,6 +2397,69 @@
    "score": 40,
    "story": "msc-world-europa-tenerife",
    "title": "MSC Grandiosa Crew Suit Up to Vacuum Bees Off Outer Decks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family of Georgia firefighter who fell overboard on Royal Caribbean cruise issues heart-wrenching statement",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "MV Barima COI learns of non-existence of preventative maintenance for state-owned ferries",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "emerge-belfast-titanic-slipways",
+   "title": "Emerge Belfast 2027 is moving to Titanic Slipways, with Chris Stassy to headline",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-windfall-cubans",
+   "title": "International press reports testimonies from Cubans searching for goods from the sunken ship near Artemisa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Why did Royal Caribbean tell Leo Conlon's wife to get a subpoena?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mein-schiff-3-bremerhaven-collision",
+   "title": "The \"Mein Schiff 3\" makes its maiden call at the port of Ferrol with over 2,000 passengers, closing the cruise season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "billionaire-superyacht-delivery-220m",
+   "title": "Bilgin NB91 Is Her Owner’s 6th Yacht, & Most Customized Bilgin 170",
    "us": false
   }
  ],
