@@ -7153,9 +7153,9 @@
  },
  "floating-restaurant-kitchen-sinks": {
   "alerted": "2026-12-04T15:28:44+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T19:50:16+00:00",
+  "brk_at": "2026-12-04T20:48:34+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
@@ -7163,10 +7163,11 @@
    "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
    "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated",
    "Diners forced to abandon ship after floating restaurant sinks",
-   "Floating restaurant sinks during lunch as staff play iconic Titanic movie tune before evacuating diners"
+   "Floating restaurant sinks during lunch as staff play iconic Titanic movie tune before evacuating diners",
+   "Diners evacuated as floating restaurant sinks"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T19:50:16+00:00",
+  "last_seen": "2026-12-04T20:48:34+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXppOU1xSnFIbGNzUTlGVEdzYnBfUTJvX3Q2Rzg0UmtIeDUyWXQycUFNaUM0SDFvSjRqWWQxcjFyWUNkekNzZGpXVkJWUEtpOGZIUXROSkh2YjhQU2lpUlU3bTRDUGVGYk1CU2puNWwzOWNkd1VqTW9OYWNMVTVYVHJLd005OVU3cmFNSmpn?oc=5",
    "published": "2026-12-04T19:46:00+00:00",
@@ -7200,6 +7201,11 @@
     "published": "2026-12-04T19:46:00+00:00",
     "source": "The Sun",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T15:43:28+00:00",
+    "source": "BBC",
+    "trade": false
    }
   ],
   "score": 65,
@@ -7207,7 +7213,8 @@
    "Wisbech Standard",
    "The Independent",
    "Daily Mail",
-   "The Sun"
+   "The Sun",
+   "BBC"
   ],
   "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
   "topic": "Floating restaurant kitchen sinks",
@@ -7525,6 +7532,39 @@
   ],
   "title": "Fred. Olsen Hosts Three-Ship Meetup in Las Palmas",
   "topic": "Fred. Olsen three-ship meetup",
+  "us": false
+ },
+ "fred-olsen-fleet-las-palmas": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T20:48:34+00:00",
+  "headlines": [
+   "Fred. Olsen Cruise Lines brings entire fleet together in Las Palmas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T20:48:34+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17015-fred-olsen-cruise-lines-brings-entire-fleet-together",
+   "published": "2026-12-04T20:48:34+00:00",
+   "title": "Fred. Olsen Cruise Lines brings entire fleet together in Las Palmas"
+  },
+  "link": "https://www.cruisemapper.com/news/17015-fred-olsen-cruise-lines-brings-entire-fleet-together",
+  "names": [],
+  "one_line": "Fred. Olsen Cruise Lines brought its entire fleet together in Las Palmas.",
+  "recent": [
+   {
+    "published": "2026-12-04T20:48:34+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Fred. Olsen Cruise Lines brings entire fleet together in Las Palmas",
+  "topic": "Fred Olsen fleet gathering",
   "us": false
  },
  "freighters-annapolis-anchorage": {
