@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -658,6 +658,20 @@
    "score": 15,
    "story": "gabe-newell-leviathan-superyacht",
    "title": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam according to ex-Valve dev",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Bulgarian military evacuates last two sailors from tanker aground near Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
    "us": false
   }
  ],
