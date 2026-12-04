@@ -7286,33 +7286,42 @@
  "head-on-tanker-crash-explosion": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T04:38:21+00:00",
+  "brk_score": 60,
   "first_seen": "2026-12-03T20:40:59+00:00",
   "headlines": [
-   "Woman Dies in Head-On Crash Between Gasoline Tankers That Caused Huge Explosion"
+   "Woman Dies in Head-On Crash Between Gasoline Tankers That Caused Huge Explosion",
+   "Woman Dead After Head-On Collision Between 2 Gasoline Tankers, Igniting Massive Explosion"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T20:40:59+00:00",
+  "last_seen": "2026-12-04T04:38:21+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUdyVGdqSnVqTktjNkdJMVFjQ3RoejEzUlZoQk5iN181OXF5dWxQUlFieVdwNHdFWGlnZFNBUTY2RFZZalR4dEVra2gySVlXTmU2WjJJT0d3dnZhT09NMWRfdVF4c0ZsQUNLTk1FQnU1MG0zaUtkQVBpNkVKV3RGZ1A3TEZKYlB5RW91UjIxc29jZnpIY1JnVVpnZFc2MnF3Qld1MUVpZmxBOV9iU21JWVJ3?oc=5",
    "published": "2026-12-03T20:31:36+00:00",
    "title": "Woman Dies in Head-On Crash Between Gasoline Tankers That Caused Huge Explosion"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUdyVGdqSnVqTktjNkdJMVFjQ3RoejEzUlZoQk5iN181OXF5dWxQUlFieVdwNHdFWGlnZFNBUTY2RFZZalR4dEVra2gySVlXTmU2WjJJT0d3dnZhT09NMWRfdVF4c0ZsQUNLTk1FQnU1MG0zaUtkQVBpNkVKV3RGZ1A3TEZKYlB5RW91UjIxc29jZnpIY1JnVVpnZFc2MnF3Qld1MUVpZmxBOV9iU21JWVJ3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVMxazhKeUJLbW0xaFhDMGtuSzJ0VElfbW9fcWh6TDNSZXdnRXh5U25PQUtha2sxVHhzZGdTdFNZWDZVWTNhZzByaU43b1RPOGdOeXZZaXNseEUzTFZBM2k4SGpWTl9icG1oOXN1UEs4M0ZxRHFHMlZJYzZyb0xidS1yVXpLX0F0MTVBenp3dUlUWmJhLVpXbVRLT09kQVJZbWlOalEyUDNsRUxMWU9tUjVZUzBxX28?oc=5",
   "names": [],
-  "one_line": "A woman died in a head-on crash between gasoline tankers that caused a massive explosion.",
+  "one_line": "A head-on collision between two gasoline tankers caused a massive explosion and left one person dead.",
   "recent": [
    {
     "published": "2026-12-03T20:31:36+00:00",
     "source": "Wide Open Country",
     "trade": false
+   },
+   {
+    "published": "2026-12-03T19:02:25+00:00",
+    "source": "People.com",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 60,
   "sources": [
-   "Wide Open Country"
+   "Wide Open Country",
+   "People.com"
   ],
-  "title": "Woman Dies in Head-On Crash Between Gasoline Tankers That Caused Huge Explosion",
+  "title": "Woman Dead After Head-On Collision Between 2 Gasoline Tankers, Igniting Massive Explosion",
   "topic": "Head-on crash between gasoline tankers",
   "us": true
  },
@@ -13477,29 +13486,20 @@
    "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
    "About 10 Mistakes That Sank the Titanic",
    "A Plan to RAISE THE TITANIC | Popular Mechanics US",
-   "TITANIC LOST and FOUND | Popular Mechanics US"
+   "TITANIC LOST and FOUND | Popular Mechanics US",
+   "10 Mistakes That Sank the Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
+  "last_seen": "2026-12-04T04:38:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1IwM0lBTEFtV05RUWQxQTdkeWdjMEJVaW5lcGVqSWFNazdaQzN2MjdLUDMwREVaYzl1MFYxbmtHdTNOVlBGNnFHQllNQWN1V0FvMmJiREVwZFUzU0hVX3dpQ1hrSUxNWExxNWg5c3Nta0tCb2pvdUV0SjdnZXEyNkdVVnl5T01ibGpobEdUQldCQQ?oc=5",
-   "published": "2026-12-03T16:41:40+00:00",
-   "title": "A Plan to RAISE THE TITANIC | Popular Mechanics US"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WQkdBQ09JbDl2b0hicl82OHZMVC05VU1pTzBLaG04Z0pNZUh5cmF3Z1JSQ3l2czZUWXdjWnI5WjlCdERrcEd0b1BBa2xXcTBpLVdPSXR2SUtPQm5HSi1pZkFodWJlOGxuLW1IX3lRX1hvcURtUnNv?oc=5",
+   "published": "2026-12-04T04:29:22+00:00",
+   "title": "10 Mistakes That Sank the Titanic"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [],
   "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
-   {
-    "published": "2026-12-03T13:38:00+00:00",
-    "source": "Belfast News Letter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T09:35:35+00:00",
-    "source": "WQED",
-    "trade": false
-   },
    {
     "published": "2026-12-03T16:41:40+00:00",
     "source": "Magzter",
@@ -13509,13 +13509,19 @@
     "published": "2026-12-03T16:41:39+00:00",
     "source": "Magzter",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T04:29:22+00:00",
+    "source": "THIRTEEN - New York Public Media",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "Belfast News Letter",
    "WQED",
-   "Magzter"
+   "Magzter",
+   "THIRTEEN - New York Public Media"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
@@ -14773,33 +14779,30 @@
  "shipwreck-windfall-cubans": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T04:38:21+00:00",
+  "brk_score": 40,
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Cubans collect food and goods from sunken cargo ship",
    "Cubans Scour Beaches After Containership Sinks",
    "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean",
    "International press gathers testimonies from Cubans searching for goods from the sunken ship near Artemisa",
    "International press gathers testimonies from Cubans seeking goods from the shipwreck near Artemisa",
-   "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans"
+   "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
+   "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T01:15:18+00:00",
+  "last_seen": "2026-12-04T04:38:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFNMTHZkMzV0TFE5Q2ZKRDZUdGtTdFROemF1WUhnY3ZDNnJXZ1ZwcHlHR19xVGVpNi1LRFZ5Z0pJRnlkb0VPeXotdjV2dkVULWdWamYyMUdEN0xETXhGSlF3bVhDYjhBc2VuSTBjTmZKeFluTFJLYTJ6R29uMFN1cmNCY09jWnlm?oc=5",
-   "published": "2026-12-04T01:06:32+00:00",
-   "title": "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTBuMW5CS1ZPcVRRQ09vX1ZOWGhsNE9KdlE0WFU5OHVlQzZOdTYwZjZnWm1pTUdOOFFXVnhoVGFYd1hfSXFYNE1rODhTZ3lzY1loeUJzTWN0X2UyUG14M1FfQ2lIZ295QUVSMm9RQjJOdVpaZTNtNjB4RkM2YnoyMFFkY0hxSFFabE84Vi1RUQ?oc=5",
+   "published": "2026-12-04T02:54:00+00:00",
+   "title": "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
   "one_line": "Cuban residents scour local beaches after a containership sinks and washes cargo ashore.",
   "recent": [
-   {
-    "published": "2026-12-03T16:07:01+00:00",
-    "source": "Dosya Haber",
-    "trade": false
-   },
    {
     "published": "2026-12-03T18:19:16+00:00",
     "source": "Latin Times",
@@ -14844,6 +14847,11 @@
     "published": "2026-12-04T01:06:32+00:00",
     "source": "SuaraGarut.ID",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T02:54:00+00:00",
+    "source": "Fakti.bg",
+    "trade": false
    }
   ],
   "score": 62,
@@ -14867,7 +14875,8 @@
    "Star Beacon",
    "dailyadvance.com",
    "CiberCuba",
-   "SuaraGarut.ID"
+   "SuaraGarut.ID",
+   "Fakti.bg"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",

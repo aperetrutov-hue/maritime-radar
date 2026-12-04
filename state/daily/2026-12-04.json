@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -602,6 +602,27 @@
    "score": 10,
    "story": "cairo-ring-road-tanker-fire",
    "title": "Footage of Cairo fuel tanker fire misrepresented as military unrest in China's capital",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "head-on-tanker-crash-explosion",
+   "title": "Woman Dead After Head-On Collision Between 2 Gasoline Tankers, Igniting Massive Explosion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rms-titanic-book-documentary",
+   "title": "10 Mistakes That Sank the Titanic",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg",
    "us": false
   }
  ],
