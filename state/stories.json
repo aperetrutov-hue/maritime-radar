@@ -1274,19 +1274,19 @@
   "eff": 60,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Investigators solve mystery of why cargo ship lost 16 containers full of bananas",
    "Why did the Baltic Klipper lose 16 containers off the Isle of Wight? Lashings were partly removed early",
    "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering",
    "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
    "Investigation reveals why shipping containers washed up on West Sussex beaches",
-   "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing"
+   "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing",
+   "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T11:34:47+00:00",
+  "last_seen": "2026-12-04T13:30:55+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/baltic-klipper-container-loss-unlashing",
-   "published": "2026-12-04T11:06:26+00:00",
-   "title": "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55VzJHWFJkMFpvVnh5X21WdGtEUGdybVVxUTFSWnZUUVEyTGo5YndGVW8ySGxhb094MXhJSjJxWXgtX09hbXVUUFU1aW9xbFhWUFBGQU5NV3ZQdmtscXo0MHBaN0hoQTZkNE9fcTFFSGdJR2gzUlpCdTN3?oc=5",
+   "published": "2026-12-04T12:29:05+00:00",
+   "title": "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight"
   },
   "link": "https://maritime-executive.com/article/maib-crew-removed-container-locks-causing-lose-of-boxes-while-maneuvering",
   "names": [
@@ -1295,19 +1295,14 @@
   "one_line": "UK marine investigators blame the crew of the Baltic Klipper for the loss of 16 containers in the Solent.",
   "recent": [
    {
-    "published": "2026-12-04T00:36:32+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T00:36:32+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
     "published": "2026-12-04T11:06:26+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T12:29:05+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 60,
@@ -1326,7 +1321,8 @@
    "Nacionale",
    "The Maritime Executive",
    "V2 Radio",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Marine Insight"
   ],
   "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
   "topic": "Baltic Klipper container loss",
@@ -2519,15 +2515,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "The Civil Guard Joins the Escort of the Tugboat for the Tanker \"Med Emre\" to Cartagena",
    "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza",
    "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock",
    "Capsized fuel vessel Med Emre reaches Cartagena port",
    "Coast Guard Completes Lightering of Capsized Vessel",
-   "Capsized diesel tanker towed to mainland Spain for fuel extraction"
+   "Capsized diesel tanker towed to mainland Spain for fuel extraction",
+   "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T12:52:14+00:00",
+  "last_seen": "2026-12-04T13:30:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcktDLXlNWmlZZDhUZjIxZDRXSkNUcy1oZlV4QnlaWlJxRklZQ0RUb21hMXB1VWpva2FiSmVLNWk0Mml0NzUtRFZJa2NvdmlRU2FHTXQxR183a3FFY1R1NTdlSXVmNHBLWFdvdGJqV1JUd3R6OHpzVjNXLVNVSzk3eGN3LV80TmV2T1dzMWJpWDdxYlRJcVVGcTlvV0lESDVvdy10VmRFVHFSSUFiN09XaTdnbVVyTE9wTmc?oc=5",
    "published": "2026-12-04T12:48:09+00:00",
@@ -2563,6 +2559,11 @@
     "published": "2026-12-04T12:48:09+00:00",
     "source": "StreetInsider",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:33:19+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2579,7 +2580,8 @@
    "Olive Press News Spain",
    "Sur in English",
    "Wisevoter",
-   "StreetInsider"
+   "StreetInsider",
+   "Marine Insight"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -9805,14 +9807,15 @@
    "Bulgaria Evacuates Last Two Chinese Sailors from Stranded Tanker Kairos",
    "Bulgarian military evacuates last two sailors from tanker aground near Sozopol",
    "Final two seafarers on grounded Kairos want to go home",
-   "Maritime Administration surveys the seabed around Kairos off Sozopol"
+   "Maritime Administration surveys the seabed around Kairos off Sozopol",
+   "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T10:56:06+00:00",
+  "last_seen": "2026-12-04T13:30:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVRWVXhwNmpTZmFzcFVZclVINk9tSWdnQTdRR1BVLVA4Z3dLTm16clFGa0lFVC1oSUEtQkZyYlloR0FsQWl5UW9NQm1zdXNxYjhaRTRaQWRZdHpaaHplVGlsTVZ4aGdrWHJpTWthLTJjRU12R2RKbV9ncVlhNkJKMnpzUF9abllEX2lDRGlUMGpTSFQ2QzNPSkZnUnRocXFKWGxUN2VYWdIBpwFBVV95cUxPdVRWVXhwNmpTZmFzcFVZclVINk9tSWdnQTdRR1BVLVA4Z3dLTm16clFGa0lFVC1oSUEtQkZyYlloR0FsQWl5UW9NQm1zdXNxYjhaRTRaQWRZdHpaaHplVGlsTVZ4aGdrWHJpTWthLTJjRU12R2RKbV9ncVlhNkJKMnpzUF9abllEX2lDRGlUMGpTSFQ2QzNPSkZnUnRocXFKWGxUN2VYWQ?oc=5",
-   "published": "2026-12-04T08:36:14+00:00",
-   "title": "Maritime Administration surveys the seabed around Kairos off Sozopol"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHNSYldjUzdyLTRtSUVoT3hlOFRabXJhbUd1VTFUYk9uUVJMVVlzSGU5blV5U3RYdTBoMnBQN1hMVjhnSWJCWnNNWWFEaENxaU9NcF9RWGlUbDlET3RNenMzRVVTOUt5dkVxTHRXcEJlNllvSUdmemVfaFNfSUNqaFg0dUM?oc=5",
+   "published": "2026-12-04T12:25:11+00:00",
+   "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbi11QTZrSFZpeEN0RUFDTWlaSGtyOWlXUElMSWhldGhJWDM3WDBsdG1ObnJzZHpZQk1JckJocmlKbUpHNjNYRmtabzFocnkxUkhvU3JGUEo1bXpBVGRkUWdobllWRTNINU4tLW9hU19lclVtXzc2bWZZYWhBVUJXbmRtMHNhS1JoOGRmZzhlZ3poX21DM0l5bGllczNjS0RWZ3ZRRzdlUHVoT0RoZmFjLXdicExqejEzM2FJ0gG7AUFVX3lxTFBuLXVBNmtIVml4Q3RFQUNNaVpIa3I5aVdQSUxJaGV0aElYMzdYMGx0bU5ucnNkellCTUlyQmhyaUptSkc2M1hGa1pvMWhyeTFSSG9TckZQSjVtekFUZGRRZ2huWVZFM0g1Ti0tb2FTX2VyVW1fNzZtZllhaEFVQlduZG0wc2FLUmg4ZGZnOGVnemhfbUMzSXlsaWVzM2NLRFZndlFHN2VQdWhPRGhmYWMtd2JwTGp6MTMzYUk?oc=5",
   "names": [
@@ -9829,6 +9832,11 @@
     "published": "2026-12-04T08:36:14+00:00",
     "source": "BurgasMedia",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:25:11+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 58,
@@ -9836,7 +9844,8 @@
    "BurgasMedia",
    "Novinite.com",
    "The Sofia Globe",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "Marine Insight"
   ],
   "title": "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
   "topic": "Sailor rescue from tanker Kairos",

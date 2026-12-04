@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 62,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -181,6 +181,36 @@
    "conf": 90,
    "reason": "US military strikes on alleged drug boats fall under armed conflict/interdiction criteria.",
    "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "French Navy Launches First Naval Drone Flotilla At Brest To Counter Sea Mines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "8,900-Ton SUPER FRIGATE Concept With 6 Hypersonic Missiles Unveiled By US Firm For Navy Frigate Program"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Brazil’s MANSUP-ER Anti-Ship Missile Completes First Launch With Range Beyond 200 km"
+  },
+  {
+   "conf": 85,
+   "reason": "Russia simplifying ship registration and opening it to foreign companies is a direct maneuver related to shadow fleet operations and sanctions evasion due to the Ukraine war",
+   "title": "Russia Simplifies Russian-Flag Registration For Ships Above 6,000 Gross Tonnage And Allows Foreign Companies To Apply"
+  },
+  {
+   "conf": 90,
+   "reason": "speech directly addresses civilian seafarers affected by armed conflict and maritime security threats",
+   "title": "Merchant Navy Captain Becomes First Indian Seafarer To Address UN Security Council On Maritime Security"
+  },
+  {
+   "conf": 95,
+   "reason": "IMO chief addressing UN Security Council about seafarers hit by active armed conflicts and shipping lane closures",
+   "title": "IMO Chief Asks UN Security Council To Keep Shipping Lanes Open And Protect Civilian Seafarers"
   }
  ],
  "items": [
@@ -1582,6 +1612,27 @@
    "score": 40,
    "story": "shipwreck-windfall-cubans",
    "title": "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 58,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "baltic-klipper-container-loss",
+   "title": "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight",
    "us": false
   }
  ],
