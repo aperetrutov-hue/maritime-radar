@@ -429,19 +429,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage",
    "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
    "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
    "Officials trace New Orleans tanker crash to steering failure",
    "Recovery Crews Remove More Than 29,000 Gallons of Waste From Capsized American Heritage",
-   "Sunken American Heritage Cruise Ship Recovery Enters New Phase in New Orleans"
+   "Sunken American Heritage Cruise Ship Recovery Enters New Phase in New Orleans",
+   "‘Miracle on the Mississippi’: All Passengers Rescued After Tanker Slams Into New Orleans Cruise Ship"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-04T22:44:38+00:00",
+  "last_seen": "2026-12-04T23:32:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDVidGFUbFV4eENvdWdIT18wdURseGJsMXA0aE1zeENaaUZNaDRiT3pkcmc4dVA3SENsaXNRT19aNGdJMFlhYW11QWJORTc5YXZHbnoxQWhVWU5fN3lkM0pJX3Azc2I3UFZGeW95VmFFVWRKWDZKSUtZdXc4Q2tsa19RS3BtZjhLM1NnbEJlSGpONTJsWU5sSzZhNEVBYlJ2SG1LcDB5d3FCd0I3bS1WYTZOa1NfY0JOTFB4Sw?oc=5",
-   "published": "2026-12-04T21:09:50+00:00",
-   "title": "Sunken American Heritage Cruise Ship Recovery Enters New Phase in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc0I5TDB5c3FMdDdvR3BJYkJ1eXRpRlNiVTVaczlrNEljZEdSZzkxS2MxbElLRTV3MmluNW1iN1RCSzhtVjYtdlBISTJadkd5d3Y2V2x5ZHZlc3JFQUt3SXVFdkc4UVc4UFZJcldyN0ZjMy1sVE5SblVMbXVzempPRGVMcWtSVWNNalBnZlhnOTVJTHhYNm1BT2NxSFlBNzZ4ZFdUSmlWVVd0eWc2UUhsVFlHMHdUVklWUEZpUUYyODBBaWI1endjVXoxdGlXSW5ITkN1dU1vRllTR1lUQlkwbmpzRExieWl6QngxVDlvRDBBYjJtWm1FRA?oc=5",
+   "published": "2026-12-04T22:45:52+00:00",
+   "title": "‘Miracle on the Mississippi’: All Passengers Rescued After Tanker Slams Into New Orleans Cruise Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -452,11 +452,6 @@
   ],
   "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
   "recent": [
-   {
-    "published": "2026-12-04T11:13:03+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
    {
     "published": "2026-12-04T17:17:53+00:00",
     "source": "gCaptain",
@@ -470,6 +465,11 @@
    {
     "published": "2026-12-04T21:09:50+00:00",
     "source": "Rus Tourism News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T22:45:52+00:00",
+    "source": "Beliefnet",
     "trade": false
    }
   ],
@@ -489,7 +489,8 @@
    "gCaptain",
    "KUTV",
    "Cruise Addicts",
-   "Rus Tourism News"
+   "Rus Tourism News",
+   "Beliefnet"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -3359,12 +3360,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 82,
+    "hours": 83,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 149918
+    "views": 149968
    }
   ]
  },
@@ -6847,6 +6848,39 @@
   "topic": "Ferry Assalama wreck off Morocco",
   "us": false
  },
+ "ferry-clever-vandalism-repair": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T23:32:43+00:00",
+  "headlines": [
+   "Ferry Clever owner says vandalism could cost 'a fortune' to repair"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T23:32:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTVES3NEZXlMUFluOUs1ZE1RMEhxTU9ibnNRTnJNQUhzeS1oYkNoZTM3dVdPbnlkQTdUR01EUDM3MWYxd1VJZFVUYlpiSXVPcEE5UEpvYlZJZDgwLV9YZHNjVU9GcWt2TWJYZno1OGpfazBUc01SWEs3WEd4eVZPTEo1dW9HRXlBYUNiV1Y5bllyRklLRGVfQ0FCcHJncUZ1Y29jZmFScVRhSGdHNld6UkpQMA?oc=5",
+   "published": "2026-12-04T17:08:00+00:00",
+   "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTVES3NEZXlMUFluOUs1ZE1RMEhxTU9ibnNRTnJNQUhzeS1oYkNoZTM3dVdPbnlkQTdUR01EUDM3MWYxd1VJZFVUYlpiSXVPcEE5UEpvYlZJZDgwLV9YZHNjVU9GcWt2TWJYZno1OGpfazBUc01SWEs3WEd4eVZPTEo1dW9HRXlBYUNiV1Y5bllyRklLRGVfQ0FCcHJncUZ1Y29jZmFScVRhSGdHNld6UkpQMA?oc=5",
+  "names": [],
+  "one_line": "The owner of Ferry Clever reports that recent vandalism could cost a fortune to repair.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:08:00+00:00",
+    "source": "Derry Journal",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Derry Journal"
+  ],
+  "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair",
+  "topic": "Ferry vandalism repair cost",
+  "us": false
+ },
  "ferry-workers-infant-urgent-care": {
   "alerted": null,
   "big_sent": false,
@@ -7824,21 +7858,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 193,
+    "hours": 194,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 253195
+    "views": 253625
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 147,
+    "hours": 148,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 41.5,
+    "ratio": 41.6,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 136720
+    "views": 137271
    }
   ]
  },
@@ -8154,24 +8188,20 @@
    "TRAFFIC ADVISORY - WEST HIGHWAY 501 Please avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian. Critical injuries are reported.",
    "Critical injuries reported in Galivants Ferry crash involving pedestrian",
    "Pedestrian dies after hit by car while walking on highway in Horry County",
-   "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry"
+   "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry",
+   "Pedestrian dies in Highway 501 crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T19:40:36+00:00",
+  "last_seen": "2026-12-04T23:32:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTlNCbTFpSTE5Ujl2NmlKN2ZobjVObS1rOEZmX0p0VnBvQ09TZU14clRxYjhDaDgwVXJyV1g2bm9GeXhDRGEzZkxkQ040bGZNZlkycUtRRE9JZkNYRDZpMDhQUGVQTWRZb3BfdkR3Tk90M2xFenVueWk5dTFVRW5HRkx4WVZ2bUhzbnl0cVh1aV9FR2ktdWZybWpHTHFoNDhuSGVIMzdocHV5ZlJ4MUtlcG1kblZzS1JUVmE1OEJjX21hN1RJaGNzQTF1dUlTWEZzdzlfMnU1OE5oQXB5cUdBeg?oc=5",
-   "published": "2026-12-04T18:14:00+00:00",
-   "title": "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcERFanBEQnkyWlZlOWZxMjZEZWFzbUVES0ZCRkJRUWdvX2hPaExEcWhxQXpjR1doWFFDQnZWSVRtMmIwMVJ5d1BvR25SeWlCV1dGblZVRHVWWGlOVXF6TU9lMzMwb0swN0ItVDNPR0lBNV9QQUEyakcyaTFaOGlaNjdyZlVfSzhNUVhaRVBXQ2xEdEQzVC1xbnJlS0JvdndyVlE?oc=5",
+   "published": "2026-12-04T22:48:05+00:00",
+   "title": "Pedestrian dies in Highway 501 crash"
   },
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU2Z6d09hUjk5RjJIdEdTNHlkdmZjbkhoVTNiZWlzV0s3bjkxeDdRQnlkQ3RMT0V6dW5lM1p2XzQ2MnVTOGtzRHpjbUxGZHJkU1JPWWdaOTUwVHZGOGtNZjQ5SGdCdVZPb1VBWUdyZC1vczdzQXZvX1NIZzE2d2Z1dlVyNmNYMll3OEVrVnBESzJfaEhQTnNNUTNVdmdlODRseXZKRkRJMTB6a091bmdBOTIzdENoSWdzcmJQTGluWk9LbDlyTVVlR3dzRzRtbk9zdmZMSzZ0Z2tFYVRabUVFOWNJdEdiNGM?oc=5",
   "names": [],
   "one_line": "A serious pedestrian crash has blocked lanes on West Highway 501 in Galivants Ferry, South Carolina.",
   "recent": [
-   {
-    "published": "2026-12-04T11:08:51+00:00",
-    "source": "WPDE",
-    "trade": false
-   },
    {
     "published": "2026-12-04T17:03:03+00:00",
     "source": "Myrtle Beach Sun News",
@@ -8180,6 +8210,11 @@
    {
     "published": "2026-12-04T18:14:00+00:00",
     "source": "MyHorryNews.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T22:48:05+00:00",
+    "source": "WPDE",
     "trade": false
    }
   ],
@@ -10044,12 +10079,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 224,
+    "hours": 225,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 100524
+    "views": 100982
    }
   ]
  },
@@ -10227,12 +10262,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 128,
+    "hours": 129,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 13.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 256043
+    "views": 257192
    }
   ]
  },
@@ -11410,6 +11445,39 @@
   "topic": "Cargo ship towed for scrap",
   "us": true
  },
+ "lakeland-woman-washing-machine-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T23:32:43+00:00",
+  "headlines": [
+   "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T23:32:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEUtQzlMS3l4Q2V4VEVIX3hTZWhBeFl5Qy1Ld0pFYlBuWTNjNGQtN3l4cXFleTQ2cDNidnRNeWp5bzY2TGI4WGpIdDVNeGpNR3F0TDBNLVFyUENTU0dDTVlFSTNuTnQtbzh1Mk5GMWZUZmNKSER0bDgxMkZtT2t4akZzRDh4NUd5THZHemxRcmxkZHFnOGxtSGV0UXNUb0c2bjB2NWxRQTZZc0Vya1dqZlk4cHgtY2l4V25uYWM4ZGFYeWdpbUxZaGFhV0JMaUY3ZEZSdXM3YktvMjhDa2t0Qmxn?oc=5",
+   "published": "2026-12-04T18:00:33+00:00",
+   "title": "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEUtQzlMS3l4Q2V4VEVIX3hTZWhBeFl5Qy1Ld0pFYlBuWTNjNGQtN3l4cXFleTQ2cDNidnRNeWp5bzY2TGI4WGpIdDVNeGpNR3F0TDBNLVFyUENTU0dDTVlFSTNuTnQtbzh1Mk5GMWZUZmNKSER0bDgxMkZtT2t4akZzRDh4NUd5THZHemxRcmxkZHFnOGxtSGV0UXNUb0c2bjB2NWxRQTZZc0Vya1dqZlk4cHgtY2l4V25uYWM4ZGFYeWdpbUxZaGFhV0JMaUY3ZEZSdXM3YktvMjhDa2t0Qmxn?oc=5",
+  "names": [],
+  "one_line": "A wanted Lakeland woman attempted to hide from police inside a washing machine.",
+  "recent": [
+   {
+    "published": "2026-12-04T18:00:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine",
+  "topic": "Wanted woman hiding in washing machine",
+  "us": true
+ },
  "latam-perishables-shipping": {
   "alerted": null,
   "big_sent": false,
@@ -11995,6 +12063,33 @@
   "title": "Watch Lummi Island Ferry crew help put out boat fire (Video)",
   "topic": "Lummi Island ferry boat fire rescue",
   "us": true
+ },
+ "luxury-cruise-ship-southampton-return": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T23:32:43+00:00",
+  "headlines": [
+   "Luxury cruise ship with 28-year Southampton history returns to city"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T23:32:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnJqUTA5dkRpQUJ1MkduX2ZhTjdZZXQxNFVYbnlSWXJmMVFKeEhsV25BdnBOYk84M0phdlFjeUdZS20yeFlJWHVGYkVSNXNjSm4wempBRlM0QlFlYWwzSHVSMjhyZ2VaUzkzVVJ4MlVjOXoxX1RfcGRrSHo4c3lYWjRsdVFDNFFoMzRMLWp2a08wV2JrWXItM2pUb3NPQQ?oc=5",
+   "published": "2026-12-04T03:30:00+00:00",
+   "title": "Luxury cruise ship with 28-year Southampton history returns to city"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnJqUTA5dkRpQUJ1MkduX2ZhTjdZZXQxNFVYbnlSWXJmMVFKeEhsV25BdnBOYk84M0phdlFjeUdZS20yeFlJWHVGYkVSNXNjSm4wempBRlM0QlFlYWwzSHVSMjhyZ2VaUzkzVVJ4MlVjOXoxX1RfcGRrSHo4c3lYWjRsdVFDNFFoMzRMLWp2a08wV2JrWXItM2pUb3NPQQ?oc=5",
+  "names": [],
+  "one_line": "A luxury cruise ship with a long history in Southampton returns to the port city.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Daily Echo"
+  ],
+  "title": "Luxury cruise ship with 28-year Southampton history returns to city",
+  "topic": "Cruise ship Southampton return",
+  "us": false
  },
  "maersk-apm-nansha-port": {
   "alerted": null,
@@ -12996,12 +13091,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 215,
+    "hours": 216,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.6,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1480492
+    "views": 1481843
    }
   ]
  },
@@ -17370,12 +17465,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 74,
+    "hours": 75,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.5,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 122300
+    "views": 122719
    }
   ]
  },
@@ -18272,12 +18367,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 179,
+    "hours": 180,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 288844
+    "views": 289075
    }
   ]
  },
@@ -18315,19 +18410,19 @@
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "International press reports testimonies from Cubans searching for goods from the sunken ship near Artemisa",
    "Cubans brave sea and authorities to scavenge goods from sunken ship – video",
    "The Cuban regime explains what has happened with the recovered goods and provides new details about the shipwreck in Artemisa",
    "Shipwreck off northern Cuba turns into a \"treasure hunt\" for locals",
    "What ship sank off Cuba? The Halima, whose washed-up cargo has crowds scavenging near Mariel",
-   "Cubans rush to beach for goods from a sunken container ship"
+   "Cubans rush to beach for goods from a sunken container ship",
+   "What Happens When a Ship Wrecks in Cuba?"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T21:36:54+00:00",
+  "last_seen": "2026-12-04T23:32:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2dFZXN1ZFhZekpySkpIZjlnbndDcGhvbmZEQU5ub0ZRcVo5MnBCOHNLdFNFakRpTjJHbktLdVFweElRdVF0LV9qcEVrSGIxZjZiaXBhS2g5ODQtazBGOGxkY0ZiN2U2VkxrSmlOMHg3Tm50aUhId1BqTkZJRzRIZXpEeDQ5cHlBaW16aFRncmd3MlE3VnhPNUx5ejlnLU5sQWgtZFZuNUYyelNxQmUwMkhRNkk?oc=5",
-   "published": "2026-12-04T21:29:45+00:00",
-   "title": "What ship sank off Cuba? The Halima, whose washed-up cargo has crowds scavenging near Mariel"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUtLY2RZT0JpTXBsOUR1NFFYejFDZHdmSXE2WlBvOXJMQzdmTEJtaktJbllPeG5OM1BtNzJfTVlOZmtERUY3a3NhNmFlMDNWN2xaWEp0MExRdDRiUXNaSXVrZFRUYkZlS3ROMk90NlZYdlcySVBPZXhxUkJxOEhyclVxN0R2aG04NUxGNlBTYk9WOU44NU9femdrOUdyN1h2Ny12MGY4TXBPd3cwTmNPaQ?oc=5",
+   "published": "2026-12-04T23:20:00+00:00",
+   "title": "What Happens When a Ship Wrecks in Cuba?"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [
@@ -18394,6 +18489,11 @@
     "published": "2026-12-04T21:28:52+00:00",
     "source": "MLQ.ai",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T23:20:00+00:00",
+    "source": "PJ Media",
+    "trade": false
    }
   ],
   "score": 62,
@@ -18428,7 +18528,8 @@
    "The Guardian",
    "Baird Maritime",
    "Nacionale",
-   "MLQ.ai"
+   "MLQ.ai",
+   "PJ Media"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -23153,21 +23254,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 80,
+    "hours": 81,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 2.7,
+    "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 50015
+    "views": 52350
    },
    {
     "channel": "Unreal Zone",
-    "hours": 32,
+    "hours": 33,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 44371
+    "views": 44513
    }
   ]
  },
@@ -23192,7 +23293,7 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 202,
+    "hours": 203,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,

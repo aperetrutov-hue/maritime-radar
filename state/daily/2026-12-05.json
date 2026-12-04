@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -163,6 +163,48 @@
    "story": "msc-seascape-homicide-galveston",
    "title": "Cruise ship murder: Husband indicted on federal charges",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "Pedestrian dies in Highway 501 crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "luxury-cruise-ship-southampton-return",
+   "title": "Luxury cruise ship with 28-year Southampton history returns to city",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ferry-clever-vandalism-repair",
+   "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "american-heritage-new-orleans",
+   "title": "‘Miracle on the Mississippi’: All Passengers Rescued After Tanker Slams Into New Orleans Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "lakeland-woman-washing-machine-arrest",
+   "title": "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "What Happens When a Ship Wrecks in Cuba?",
+   "us": false
   }
  ],
  "morning_sent": false,
