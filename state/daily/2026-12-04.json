@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -730,6 +730,34 @@
    "story": "hatteras-ocracoke-ferry-dredging",
    "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kelly-slater-documentary-review",
+   "title": "The Not Actually A Kelly Slater Documentary, Reviewed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "10 crew members rescued from storm-hit cargo ship stranded off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "The Titanic 'victim' from Southampton who was not on board",
+   "us": false
   }
  ],
  "morning_sent": false,
