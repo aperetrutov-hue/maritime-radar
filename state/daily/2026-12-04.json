@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 59,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -1459,6 +1459,27 @@
    "story": "houston-fog-and-storms",
    "title": "Thick fog for Houston’s morning commute, another round of storms for Sunday",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "romania-cargo-tanker-collision",
+   "title": "Video: Two cargo ships collided in Romania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "russia-nuclear-center-emergency",
+   "title": "Russia says civilian rescued from deep submersible fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-detains-tanker-koyra",
+   "title": "Coast Guard seized illegal oil, scrap from oil tanker; 18 detained",
+   "us": false
   }
  ],
  "morning_sent": true,

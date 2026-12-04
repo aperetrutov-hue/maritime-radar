@@ -3553,18 +3553,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T10:17:14+00:00",
+  "brk_at": "2026-12-04T12:32:51+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-04T10:17:14+00:00",
   "headlines": [
-   "Coast Guard detains 18 with oil, scrap from tanker off Koyra"
+   "Coast Guard detains 18 with oil, scrap from tanker off Koyra",
+   "Coast Guard seized illegal oil, scrap from oil tanker; 18 detained"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T10:17:14+00:00",
+  "last_seen": "2026-12-04T12:32:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNlJnR0dRVUFrdkY0M2hsWDN4Z3hGWXk5UWlRNVhxU1I3QUd1a1Y5TnFFdzVuTDhXcThEaVprdmdLX3BNeGM0YUlR?oc=5",
-   "published": "2026-12-04T10:06:28+00:00",
-   "title": "Coast Guard detains 18 with oil, scrap from tanker off Koyra"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnlQQW40Qk5DLVp3b2VjRnQ3QWx2eDV5cmlFbHA3UHhvV0F2Ny1hS0R4VE9pSkJtWnBJOFN0c2drMTd3d0U0cXY2Wm9QWWdlR2RhYlVhMjRsbzBDUmpWdHRxZENfY09TWU1kTGZqWkxWUXJJSFFzZmVZTnVqdTMtX3VSZm5DU2pyWkVYVE5nMjhNMTRWeUtHbElXODN6Ymloc2dlSkpuNA?oc=5",
+   "published": "2026-12-04T12:25:32+00:00",
+   "title": "Coast Guard seized illegal oil, scrap from oil tanker; 18 detained"
   },
   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNlJnR0dRVUFrdkY0M2hsWDN4Z3hGWXk5UWlRNVhxU1I3QUd1a1Y5TnFFdzVuTDhXcThEaVprdmdLX3BNeGM0YUlR?oc=5",
   "names": [],
@@ -3574,11 +3575,17 @@
     "published": "2026-12-04T10:06:28+00:00",
     "source": "Daily Observer",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:25:32+00:00",
+    "source": "dailycountrytodaybd.com",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Daily Observer"
+   "Daily Observer",
+   "dailycountrytodaybd.com"
   ],
   "title": "Coast Guard detains 18 with oil, scrap from tanker off Koyra",
   "topic": "Coast Guard detains tanker off Koyra",
@@ -15075,20 +15082,21 @@
   "alerted": "2026-12-04T11:54:10+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T11:54:10+00:00",
+  "brk_at": "2026-12-04T12:32:51+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-04T11:54:10+00:00",
   "headlines": [
    "Maize ship, sunflower oil tanker collide off Romania",
    "Romania says two ships carrying maize, sunflower oil collided off its coast",
-   "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea"
+   "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea",
+   "Video: Two cargo ships collided in Romania"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T11:54:10+00:00",
+  "last_seen": "2026-12-04T12:32:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
-   "published": "2026-12-04T11:48:34+00:00",
-   "title": "Maize ship, sunflower oil tanker collide off Romania"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdFlMS3lsektIdG9LRGZUYkNTdHFVOUJtWlExZENUdnd0ak85Y1dkbHg0bzR4S2hzOWpxZ0w4VEo5Z21kRVRaWTliM1Vnb1JKajRPSnVtY3VsN0wyV1R1UlcyNFd5RDBaV0tXTFJnQVZENjkwb1QzaGVSY3NIUQ?oc=5",
+   "published": "2026-12-04T12:25:55+00:00",
+   "title": "Video: Two cargo ships collided in Romania"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
   "names": [],
@@ -15108,13 +15116,19 @@
     "published": "2026-12-04T11:34:15+00:00",
     "source": "Informat.ro",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:25:55+00:00",
+    "source": "UA.NEWS",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "Egyptian Gazette",
    "Internazionale",
-   "Informat.ro"
+   "Informat.ro",
+   "UA.NEWS"
   ],
   "title": "Maize ship, sunflower oil tanker collide off Romania",
   "topic": "Maize ship and tanker collision off Romania",
@@ -15408,34 +15422,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T10:17:14+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-04T12:32:51+00:00",
+  "brk_score": 50,
   "first_seen": "2026-12-04T10:17:14+00:00",
   "headlines": [
-   "An emergency at Russia’s main nuclear research center leaves 5 dead"
+   "An emergency at Russia’s main nuclear research center leaves 5 dead",
+   "Russia says civilian rescued from deep submersible fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T10:17:14+00:00",
+  "last_seen": "2026-12-04T12:32:51+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGlWN2F6bVJmbHZRZmkwLWhqRlRiay1sc1RvUGM1Zm5fTTJ6b1Jyd0g3TmRxcXpiUmxHWTNCMGxxbEMwWUJ0ZXJuWmtvSEgwamRDNDZvQ2hSTER0d2M5aFJQNWZaWF9JVzlycmpLQ2RfUkcwQl94RjZ1WmY5ZzJuQTdHbUYxSnFfSURzekd0cWtkUFdmWTFIaWpVZVh1OS1xdFdGLUdoZ1pKQ01oQklHaUExTUtxZHFENmlj?oc=5",
    "published": "2026-12-04T08:57:11+00:00",
    "title": "An emergency at Russia’s main nuclear research center leaves 5 dead"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGlWN2F6bVJmbHZRZmkwLWhqRlRiay1sc1RvUGM1Zm5fTTJ6b1Jyd0g3TmRxcXpiUmxHWTNCMGxxbEMwWUJ0ZXJuWmtvSEgwamRDNDZvQ2hSTER0d2M5aFJQNWZaWF9JVzlycmpLQ2RfUkcwQl94RjZ1WmY5ZzJuQTdHbUYxSnFfSURzekd0cWtkUFdmWTFIaWpVZVh1OS1xdFdGLUdoZ1pKQ01oQklHaUExTUtxZHFENmlj?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1JmOGE4TDhlNnJxZjRHZ0ZLb2N0Z1lFa1h2dEJHb0M0RG5OQ0laT3NWSlZOWnVXYmF0TFpoMlJpOHhjdUtXb3U0SUptUVdtYjd2UXBXTG13Sk5na2pYdkhIa2czLTFmWF9OTDM5NVNScFA5YU5TTENtTXpIS0ZyQzdyVGV5eXlPSFU4NkRvNFFsT1R1SmQ3SXNn?oc=5",
   "names": [],
-  "one_line": "An emergency at a Russian nuclear research center has left five people dead.",
+  "one_line": "Russia reports a civilian was rescued following a fire on a deep submersible.",
   "recent": [
    {
     "published": "2026-12-04T08:57:11+00:00",
     "source": "Click2Houston",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T04:33:53+00:00",
+    "source": "Yeni Şafak English",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 50,
   "sources": [
-   "Click2Houston"
+   "Click2Houston",
+   "Yeni Şafak English"
   ],
-  "title": "An emergency at Russia’s main nuclear research center leaves 5 dead",
+  "title": "Russia says civilian rescued from deep submersible fire",
   "topic": "Nuclear research center emergency",
   "us": false
  },
