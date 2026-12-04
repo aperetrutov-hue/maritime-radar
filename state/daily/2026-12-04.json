@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,16 @@
    "conf": 60,
    "reason": "Relates to U.S. Army protection claims and port strike accounts in a strategic region.",
    "title": "Kuwait port strike accounts challenge U.S. Army protection claims"
+  },
+  {
+   "conf": 85,
+   "reason": "Gulf maritime security incidents relate to regional conflicts and attacks on shipping.",
+   "title": "Gulf maritime security incidents hit 150"
+  },
+  {
+   "conf": 90,
+   "reason": "AUKUS nuclear submarine partnership connects directly to strategic military posture.",
+   "title": "OPINION | Can Australia's dysfunctional AUKUS delivery agency be an effective nuclear steward?"
   }
  ],
  "items": [
@@ -902,6 +912,41 @@
    "story": "ss-united-states-reef",
    "title": "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal to Set Maximum Draft of 49 Feet Following Driest November on Record",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal to Cut Neopanamax Draft Limit Later This Month Amid Low Rainfall",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "costa-rica-coast-guard-boats",
+   "title": "VESSEL REVIEW | Costa Rica's new coast guard boats for interception and offshore patrols",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "utility-tender-icebreaker",
+   "title": "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "floytind-electric-ferry-trials",
+   "title": "Torghatten Nord's new electric ferry Floytind passes final sea trials",
+   "us": false
   }
  ],
  "morning_sent": true,
