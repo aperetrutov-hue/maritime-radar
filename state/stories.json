@@ -16610,6 +16610,43 @@
   "topic": "ReCAAP weekly robbery report",
   "us": false
  },
+ "red-sea-royal-evolution-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T22:54:04+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-04T22:54:04+00:00",
+  "headlines": [
+   "Red Sea liveaboard Royal Evolution blazes and sinks"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T22:54:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQm83b0JZLTBnOGtnVjhKOUVQS3V1amgwMlB5cllJM3BNOWtMUndBYzFmMmpFXzVUTDNiODI2QUhmakRKaUkwcFhTMUxzLXJUNHdkM0VDY2FMZVJ1ZEREY3pUSGxiTnZpVG13UkZXQVRoMEwya3NvNW9pcDlJNXBYYmpDeXRRMUQwbDJELV9Wb203TUV6UjZvZ2RGQmtraGtqbC1KNU5EcENRWms2?oc=5",
+   "published": "2026-12-04T18:42:01+00:00",
+   "title": "Red Sea liveaboard Royal Evolution blazes and sinks"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQm83b0JZLTBnOGtnVjhKOUVQS3V1amgwMlB5cllJM3BNOWtMUndBYzFmMmpFXzVUTDNiODI2QUhmakRKaUkwcFhTMUxzLXJUNHdkM0VDY2FMZVJ1ZEREY3pUSGxiTnZpVG13UkZXQVRoMEwya3NvNW9pcDlJNXBYYmpDeXRRMUQwbDJELV9Wb203TUV6UjZvZ2RGQmtraGtqbC1KNU5EcENRWms2?oc=5",
+  "names": [
+   "Royal Evolution"
+  ],
+  "one_line": "Red Sea liveaboard Royal Evolution caught fire and sank.",
+  "recent": [
+   {
+    "published": "2026-12-04T18:42:01+00:00",
+    "source": "Divernet",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "Divernet"
+  ],
+  "title": "Red Sea liveaboard Royal Evolution blazes and sinks",
+  "topic": "Royal Evolution liveaboard fire",
+  "us": false
+ },
  "rem-offshore-csov-delivery": {
   "alerted": null,
   "big_sent": false,

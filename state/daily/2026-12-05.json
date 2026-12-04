@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -92,6 +92,13 @@
    "score": 55,
    "story": "floating-restaurant-kitchen-sinks",
    "title": "Floating cheese barge restaurant sinks during lunch as staff play Titanic theme",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "red-sea-royal-evolution-fire",
+   "title": "Red Sea liveaboard Royal Evolution blazes and sinks",
    "us": false
   }
  ],
