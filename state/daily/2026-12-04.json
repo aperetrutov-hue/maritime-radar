@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,16 @@
    "conf": 95,
    "reason": "New sanctions push targeting ships supplying fuel to Russia linked to the ongoing war in Ukraine",
    "title": "New sanctions push takes aim at ships supplying fuel to Russia"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "Black Sea grain shipping is directly tied to the Russia-Ukraine war context and maritime risk.",
+   "title": "Wheat Price Black Sea, 4 Dec 2026: Risk from Grounded Ship"
   }
  ],
  "items": [
@@ -1254,6 +1264,69 @@
    "score": 30,
    "story": "oceania-arietta-construction",
    "title": "Fincantieri begins construction of Oceania Cruises’ second Sonata-class ship, Oceania Arietta",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "baltic-klipper-container-loss",
+   "title": "Investigation reveals why shipping containers washed up on West Sussex beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "baltic-klipper-container-loss",
+   "title": "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Storm disrupts ship traffic in the Bosphorus",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Turkish Rescue Teams Evacuate All 10 Crew Members From Grounded Ship off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Crew member evacuated from cargo ship stranded off Istanbul | Photos | GMA News Online",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Rescue Teams Evacuate Crew From Grounded Ship Off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Moment cargo ship crew are pulled to safety by rope-and-pulley after vessel runs aground during storm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "norwegian-escape-uscg-inspection-delay",
+   "title": "Norwegian Escape delays Dec. 4 boarding for a Coast Guard check",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mol-twin-sail-lng-carrier",
+   "title": "AET Unveils Hybrid-Electric Lightering Vessel Innovator",
    "us": false
   }
  ],
