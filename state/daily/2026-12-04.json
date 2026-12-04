@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -392,6 +392,20 @@
    "story": "whale-population-triple-protections",
    "title": "Population of one of the world's most elusive whales triples following protections",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "crystal-river-man-remains-identified",
+   "title": "Remains identified as those of Crystal River man missing since 2023: CCSO",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "super-el-nino-climate-warning",
+   "title": "UN chief Antonio Guterres said that the upcoming Super El Niño will turn an overheated world into a planetary pressure cooker. Meanwhile, the World Meteorological Organization said it is running out of superlatives to describe the upcoming phenomenon.",
+   "us": true
   }
  ],
  "morning_sent": false,
