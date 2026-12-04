@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -275,6 +275,16 @@
    "conf": 100,
    "reason": "Military strikes on cargo vessels in the Black Sea conflict zone",
    "title": "Russia claims strikes on two cargo vessels in Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Hides Attack Boats Among Smugglers as Strikes Surge on Hormuz Shipping Route"
+  },
+  {
+   "conf": 90,
+   "reason": "North Korean military nuclear submarine construction.",
+   "title": "North Korean Nuclear Submarine Nears Completion"
   }
  ],
  "items": [
@@ -2174,6 +2184,48 @@
    "story": "american-west-retirement",
    "title": "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "chor-nikal-ke-bhaga-2-trailer",
+   "title": "Chor Nikal Ke Bhaga 2 Trailer: Yami Gautam Heist December 17, 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "Pedestrian dies after hit by car while walking on highway in Horry County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "india-sinks-us-submarine-netflix",
+   "title": "India sinks US submarine in Netflix's 'Trinity'; The real INS Guldar was a landing ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cunard-queen-elizabeth-2027",
+   "title": "Cunard adds 12 new cruises to Queen Elizabeth’s 2027 Mediterranean schedule",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oceania-arietta-construction",
+   "title": "Fincantieri begins construction of second SONATA-class cruise ship, Oceania Arietta",
+   "us": false
   }
  ],
  "morning_sent": true,
