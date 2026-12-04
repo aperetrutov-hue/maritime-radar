@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -582,6 +582,20 @@
    "story": "oakland-warehouse-fire-anniversary",
    "title": "Oakland Marks Ghost Ship Fire's 10th Anniversary",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Chilling 'Final Destination' parallel: 114 years later, truth emerges about Titanic 'victim' who missed the ship, only to die 14 months later",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 72,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Seven Azerbaijani citizens rescued in Turkey from cargo ship that ran aground",
+   "us": false
   }
  ],
  "morning_sent": false,
