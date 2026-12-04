@@ -558,14 +558,15 @@
   "breaking": false,
   "first_seen": "2026-12-04T11:54:10+00:00",
   "headlines": [
-   "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service"
+   "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
+   "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T11:54:10+00:00",
+  "last_seen": "2026-12-04T17:24:58+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
-   "published": "2026-12-04T11:54:10+00:00",
-   "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service"
+   "published": "2026-12-04T17:24:58+00:00",
+   "title": "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027"
   },
   "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
   "names": [
@@ -575,6 +576,11 @@
   "recent": [
    {
     "published": "2026-12-04T11:54:10+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   },
+   {
+    "published": "2026-12-04T17:24:58+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
    }
@@ -3832,6 +3838,41 @@
   "topic": "Coast Guard detains tanker off Koyra",
   "us": false
  },
+ "coast-guard-medevac-msc-opera": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T17:24:58+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-04T17:24:58+00:00",
+  "headlines": [
+   "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T17:24:58+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/coast-guard-airlifts-73-year-old-passenger-from-msc-opera-off-puerto-rico/227267",
+   "published": "2026-12-04T17:23:41+00:00",
+   "title": "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico"
+  },
+  "link": "https://www.cruisehive.com/coast-guard-airlifts-73-year-old-passenger-from-msc-opera-off-puerto-rico/227267",
+  "names": [],
+  "one_line": "The U.S. Coast Guard airlifted a 73-year-old cruise passenger suffering from abdominal pain off Puerto Rico.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:23:41+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico",
+  "topic": "Coast Guard medical evacuation from MSC Opera",
+  "us": true
+ },
  "coast-guard-swimmers-kauai": {
   "alerted": null,
   "big_sent": false,
@@ -6829,20 +6870,21 @@
   "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T16:17:14+00:00",
+  "brk_at": "2026-12-04T17:24:58+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
    "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks",
    "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
-   "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated"
+   "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated",
+   "Diners forced to abandon ship after floating restaurant sinks"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T16:17:14+00:00",
+  "last_seen": "2026-12-04T17:24:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTlmNERwX1h5QTgyZ3hpbTFrY2gtSnZrQTlmdklhenZqMlFNSkpQaVNhTl9ER3VzeTNsTWdwdjJNUkdPLWJYMXNtMTZQcENZWFEteDhFMWVKMjQyY2RUSnFIZlBDR0U0RndmRDd3OWJRLS1fTklQSHF5VHpoWDRDY2J0SFlTLU9GUkstemNWbXMtQV9LUVZvM21tMG41WlM3ZnZDQ1plZkswQQ?oc=5",
-   "published": "2026-12-04T15:35:00+00:00",
-   "title": "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNJZlZ5WF9SYUZfVnV3YWxSNkVDX2hFTTJpNG9QVlZpMGRVRE5uZzRUelhaWWVrVEdIMTE1eUhQRVN1T0NkeXFkZllRYXY2ci12TVpYRFZrbG9mOE5ldFI1RzNvRy0yNWViMlV6Znk3MG81WVk4SlZKMGp5NXJLN1dWcWZLNjRtSU10Z0YzRzB6SmFXeDhVTHJoZl9CTndISkpWSE5pZjVOT1ZNaGRZWlplM0hRYWc?oc=5",
+   "published": "2026-12-04T16:13:48+00:00",
+   "title": "Diners forced to abandon ship after floating restaurant sinks"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy10LVdsSHZLQXdDZjgtWW4tMS1xbGM1SUt5amlYbDZ0LVRycGNRUS1qRXVhSVk3LVNPSHNQQ2xpUkIzVjN6RWUxV3FVZk9fa1dxeHg5U0RvcWZRQ0xsTVhEdG9HV1NVaENWN18yUUFKZnlrTC01QVFQNnJjc0o5UkhlUHFwekVEampkd1FpSEgyUFVWNmdDY21JUHp6azVHZVZTTEZhUzZWaDM1OXZz?oc=5",
   "names": [],
@@ -6862,12 +6904,18 @@
     "published": "2026-12-04T15:35:00+00:00",
     "source": "The Independent",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T16:13:48+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "Wisbech Standard",
-   "The Independent"
+   "The Independent",
+   "Daily Mail"
   ],
   "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
   "topic": "Floating restaurant kitchen sinks",
@@ -8262,14 +8310,15 @@
    "Former Barima engineer tells inquiry vessel operated with one steering pump",
    "Guyana ferry engineer warned of generator fault before MV Barima sank",
    "Guyana ferry operated with faulty steering pump, former engineer tells inquiry",
-   "Former MV Barima engineer says vessel operated with one functioning steering pump"
+   "Former MV Barima engineer says vessel operated with one functioning steering pump",
+   "Former Barima Engineer Admits Vessel Operated With One Steering Pump"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T15:28:44+00:00",
+  "last_seen": "2026-12-04T17:24:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamtONXN6Rlk4UktudWpscHR5ZXkxZUV4LTB1UFZKRlRRczYxVTNDNUFiRjRJSDQ2LVFSV0JybmFoSm5DcUJFalBGc0ctbVl5VGtaRm83c0ZWNXU0aldBYTRiMm1sY2xNZEJXVTlSOXIzTzFaYno4UVl2ZkRkWGxkTWlJMGV4MF9rVExPaVpOTHQ5OTZSaHBXWjZqLXRqeURnTllaay1zUm9XWGdfLXc?oc=5",
-   "published": "2026-12-04T15:22:28+00:00",
-   "title": "Former MV Barima engineer says vessel operated with one functioning steering pump"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWh3YW9UVzI5cE1tNEJaMmdoWmVFSGtLTF9VZUVMLThSZVFNVVJpamtkOWRYM2NSOS0tcTh4OFIyQTBZRjlMbG1DRGphdWZPVk1ETUhzRjB1b2R0Q2N1SHlHQjJrQ2xOT3hDXzk1R2l2Z0dnRUk2QnM0RWlNVFlDWlpyNXprdkV1T1diWHVINEhWMGduZ0V5NmlUWHowQWlTSFlyT2lGNktrV1ZqNkpIZXhrRWs0QQ?oc=5",
+   "published": "2026-12-04T16:48:05+00:00",
+   "title": "Former Barima Engineer Admits Vessel Operated With One Steering Pump"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmRTWXpSLXRFakVXanpfaDJJWWxUaU9meHQwMDg1dklwUWhpV2xSUFo5Y2RDb1J0cnh4M3hFS1VOV3VIR0ZFaEsyNVplUVJmaER4LTB1ei11REVyb0hTdDBXTnFZU3UtV2t6eVl0d3FIVVdieGl3aDEwUk9BRi1XVFptYXlBQnBzSERn?oc=5",
   "names": [],
@@ -8294,6 +8343,11 @@
     "published": "2026-12-04T15:22:28+00:00",
     "source": "Writeups 24",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T16:48:05+00:00",
+    "source": "Caribbean Today",
+    "trade": false
    }
   ],
   "score": 48,
@@ -8301,7 +8355,8 @@
    "Jamaica Gleaner",
    "Antigua News",
    "Caribbean National Weekly",
-   "Writeups 24"
+   "Writeups 24",
+   "Caribbean Today"
   ],
   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
   "topic": "Barima ferry inquiry testimony",
@@ -11775,6 +11830,39 @@
   ],
   "title": "Maryland's Most Accurate: Unseasonably mild & dry today",
   "topic": "Maryland weather forecast",
+  "us": true
+ },
+ "massachusetts-celebrity-sinkhole": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T17:24:58+00:00",
+  "headlines": [
+   "This Mass. town has a 30-foot-deep celebrity sinkhole"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T17:24:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmtMeFY2TlZYRlNvS0VuYWlfZTY5UnVLUFB6UW9hQk1MRkcxNUlXZHQ3dkROYXVyTDRRalBmSGZfWTRsazVQUW1sTjhRVnVwbFdXQ1llaFhoUFRtSjU2Q25uczU2U3VaaW4zbmtVX1pjUENsaTFmaWphSkJsVFNkMTBVbEZWWHJEWW1pWHlPMUI0NVUzLVJwTl81UFBCZUNJRWRDRzN4bUhhZw?oc=5",
+   "published": "2026-12-04T16:48:33+00:00",
+   "title": "This Mass. town has a 30-foot-deep celebrity sinkhole"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmtMeFY2TlZYRlNvS0VuYWlfZTY5UnVLUFB6UW9hQk1MRkcxNUlXZHQ3dkROYXVyTDRRalBmSGZfWTRsazVQUW1sTjhRVnVwbFdXQ1llaFhoUFRtSjU2Q25uczU2U3VaaW4zbmtVX1pjUENsaTFmaWphSkJsVFNkMTBVbEZWWHJEWW1pWHlPMUI0NVUzLVJwTl81UFBCZUNJRWRDRzN4bUhhZw?oc=5",
+  "names": [],
+  "one_line": "A 30-foot-deep sinkhole in a Massachusetts town is featured in a local report.",
+  "recent": [
+   {
+    "published": "2026-12-04T16:48:33+00:00",
+    "source": "The Boston Globe",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Boston Globe"
+  ],
+  "title": "This Mass. town has a 30-foot-deep celebrity sinkhole",
+  "topic": "Mass. celebrity sinkhole",
   "us": true
  },
  "mauritania-migrant-boat-capsizing": {
@@ -15835,19 +15923,19 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "A Plan to RAISE THE TITANIC | Popular Mechanics US",
    "TITANIC LOST and FOUND | Popular Mechanics US",
    "10 Mistakes That Sank the Titanic",
    "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill",
    "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
-   "Review, Titanic Exhibition London"
+   "Review, Titanic Exhibition London",
+   "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T12:52:14+00:00",
+  "last_seen": "2026-12-04T17:24:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2JZcVZNUGwyUE1LVnpmOUotSEV6WllNVkwtYmR6SzZwT1FoNmhxbDJodHFpYzJkN29haEJMZFc1Nm9uWjZ6NE1oMW1wQ3Y5eFlIX083VGNrWWV2RHE3Mkp6Nzd6ZUdQWDZ6NDU0aUJsVlhFdXpLVGI1d0xGNTRIRTVobnNOV3gwSHo0TDk4M0R2NmEyQUpRVEZsYUc2MmVEZU1uaHdOZmpEVU53bl93S2ZDMVpJRVpVSVllc3RjRW94cEt4enJJakdrZXlIaDQzNFNSQy13V0YxUFltRHM4?oc=5",
-   "published": "2026-12-04T10:13:16+00:00",
-   "title": "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdE5xcy1rQ29fc3dGTkdJNzZ5ZkRhNDZ0N3k1dHRULVBfQ1dMQWEtQ1ZjenVqd2QtZmV2bTYweV9kcW9PN1BaYVdWMDd2al9GMlZSUV9SM2l0Sm1PdUEzdHRkdm54Ull0TTdBamZCT3ptejdvdTcxZXZ2V0RxZjFDWXJUOTIwWHZUQUE?oc=5",
+   "published": "2026-12-04T17:00:00+00:00",
+   "title": "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [
@@ -15856,11 +15944,6 @@
   "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
    {
-    "published": "2026-12-04T04:29:22+00:00",
-    "source": "THIRTEEN - New York Public Media",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T10:13:16+00:00",
     "source": "Click2Houston",
     "trade": false
@@ -15868,6 +15951,11 @@
    {
     "published": "2026-12-04T09:01:49+00:00",
     "source": "Time & Leisure",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T17:00:00+00:00",
+    "source": "AOL.com",
     "trade": false
    }
   ],
@@ -15879,7 +15967,8 @@
    "THIRTEEN - New York Public Media",
    "The Southern Star",
    "Click2Houston",
-   "Time & Leisure"
+   "Time & Leisure",
+   "AOL.com"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
@@ -16055,7 +16144,7 @@
   "alerted": "2026-12-04T11:54:10+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T16:55:54+00:00",
+  "brk_at": "2026-12-04T17:24:58+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-04T11:54:10+00:00",
   "headlines": [
@@ -16063,14 +16152,15 @@
    "Romania says two ships carrying maize, sunflower oil collided off its coast",
    "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea",
    "Video: Two cargo ships collided in Romania",
-   "Cargo vessel suffers hull breach following collision with tanker"
+   "Cargo vessel suffers hull breach following collision with tanker",
+   "Video: Maneuvering Cargo Ship Hits Anchored Tanker"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T16:55:54+00:00",
+  "last_seen": "2026-12-04T17:24:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1dkWlkzWG5sUzNjaUViRnhQdVllTFpUc25ZV0stWFdEajY0NVBYVXRFVmJ3Z3U1T18tWjNsZnQwYm1yYl85NDBGZFp0OThIT05wMjJQM0t2Ty1aV3F4dlMwU0tSbC1FVk5LOEJaMDZLa3Z6S1VrR1FncUVRNlpocEpxLTZXdkwxTnNSMU9fQ19pZw?oc=5",
-   "published": "2026-12-04T15:59:08+00:00",
-   "title": "Cargo vessel suffers hull breach following collision with tanker"
+   "link": "https://maritime-executive.com/article/video-maneuvering-cargo-ship-hits-anchored-tanker",
+   "published": "2026-12-04T17:07:36+00:00",
+   "title": "Video: Maneuvering Cargo Ship Hits Anchored Tanker"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
   "names": [],
@@ -16100,6 +16190,11 @@
     "published": "2026-12-04T15:59:08+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T17:07:36+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 65,
@@ -16108,7 +16203,8 @@
    "Internazionale",
    "Informat.ro",
    "UA.NEWS",
-   "safety4sea"
+   "safety4sea",
+   "The Maritime Executive"
   ],
   "title": "Maize ship, sunflower oil tanker collide off Romania",
   "topic": "Maize ship and tanker collision off Romania",

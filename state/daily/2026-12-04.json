@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 92,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -2125,6 +2125,55 @@
    "story": "st-vincent-moored-boat-bullet-hit",
    "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "Former Barima Engineer Admits Vessel Operated With One Steering Pump",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "massachusetts-celebrity-sinkhole",
+   "title": "This Mass. town has a 30-foot-deep celebrity sinkhole",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rms-titanic-book-documentary",
+   "title": "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Diners forced to abandon ship after floating restaurant sinks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "romania-cargo-tanker-collision",
+   "title": "Video: Maneuvering Cargo Ship Hits Anchored Tanker",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-medevac-msc-opera",
+   "title": "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "american-west-retirement",
+   "title": "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027",
+   "us": true
   }
  ],
  "morning_sent": true,
