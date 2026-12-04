@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -623,6 +623,41 @@
    "score": 40,
    "story": "shipwreck-windfall-cubans",
    "title": "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "seven-seas-prestige-maiden-season",
+   "title": "Maiden season: Seven Seas Prestige",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hollywood-house-fire-fatality",
+   "title": "Hollywood house fire kills 3-year-old boy with autism, injures older brother",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ss-united-states-reef",
+   "title": "Video shows what could be oil rising from SS United States",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Royal Caribbean Cruise: Wife Demands Answers Over Leo Conlon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam according to ex-Valve dev",
    "us": false
   }
  ],
