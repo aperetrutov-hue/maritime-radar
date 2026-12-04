@@ -1,5 +1,5 @@
 {
- "ai_calls": 96,
+ "ai_calls": 100,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -290,6 +290,11 @@
    "conf": 70,
    "reason": "Diplomatic and economic pressure involving Iran and US sanctions related to regional conflicts.",
    "title": "Iran presses Iraq to maintain economic ties despite US pressure"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to sanctions and shipping supplies related to the war in Ukraine.",
+   "title": "Ukraine Allies Weigh Sanctions on Oil Shipments to Russia"
   }
  ],
  "items": [
@@ -2307,6 +2312,76 @@
    "score": 50,
    "story": "costa-concordia",
    "title": "Former Captain Schettino returns to work, nearly 15 years after the tragic shipwreck.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "rms-titanic-book-documentary",
+   "title": "The German Atomic Bomb: Why Hitler Never Got It",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Thousands flock to shipwreck off Cuban coast in search of washed-up goods",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "romania-cargo-tanker-collision",
+   "title": "A new tank container has washed ashore near Sinemorets ᐉ News from Fakti.bg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized Tanker Med Emre Enters Spanish Port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "westchester-metal-bat-assault",
+   "title": "18-year-old recovering after D train stabbing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Recovery Crews Remove More Than 29,000 Gallons of Waste From Capsized American Heritage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Disappears Overboard During Caribbean Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family Seeks Answers After Firefighter Goes Overboard in Bahamas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "msc-world-europa-tenerife",
+   "title": "MSC Grandiosa Crew Suit Up to Vacuum Bees Off Outer Decks",
    "us": false
   }
  ],

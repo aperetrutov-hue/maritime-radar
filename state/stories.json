@@ -429,15 +429,15 @@
   "eff": 95,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says",
    "American Heritage captain receives service medal from Marad's Carmel",
    "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage",
    "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
    "MARAD Honors Riverboat Captain for Heroism in Mississippi River Disaster",
-   "Officials trace New Orleans tanker crash to steering failure"
+   "Officials trace New Orleans tanker crash to steering failure",
+   "Recovery Crews Remove More Than 29,000 Gallons of Waste From Capsized American Heritage"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-04T18:13:27+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
    "link": "https://gcaptain.com/marad-honors-riverboat-captain-for-heroism-in-mississippi-river-disaster/",
    "published": "2026-12-04T17:17:53+00:00",
@@ -466,6 +466,11 @@
     "published": "2026-12-04T17:17:53+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T16:50:59+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
    }
   ],
   "score": 100,
@@ -482,7 +487,8 @@
    "Cruise Industry News",
    "ABC News - Breaking News, Latest News and Videos",
    "gCaptain",
-   "KUTV"
+   "KUTV",
+   "Cruise Addicts"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -2627,19 +2633,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Here's how the complicated maneuver to moor the Med Emre is unfolding: Vice President Cuerpo is already in Cartagena",
    "The Med Emre arrives at the port of Cartagena and begins the mooring operation.",
    "Overturned Med Emre reaches Cartagena waters for fuel removal",
    "Capsized diesel ship to be towed to Spanish port of Cartagena",
    "The tanker \"Med Emre\" arrives in Cartagena to begin a complex emptying and refloating operation",
-   "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!"
+   "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
+   "Capsized Tanker Med Emre Enters Spanish Port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T18:13:27+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUtXTUJTb0N1WWc5Q2VlT1lyTGZhOGM2eTNvSExBenE3aVBxUkFTTzUyMXJUQ3VvdVFjOFJfbVo5NFJxdzQ2S2JsU2lMazZWTTJnNWRGd0U3U0lRNFBUYVdyOGpRaDFvYnBWbllpR1UzYUYyVHFxUEpFMV9KSWNqdk50R3BybDV1dDFNdWtjLURfbkhzRlZIZUFEMA?oc=5",
-   "published": "2026-12-04T15:42:01+00:00",
-   "title": "Overturned Med Emre reaches Cartagena waters for fuel removal"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLUjNPQWRCLWhoNHgzdHF1OXVWdjRNQ1E3TWRMZnF0S056OGRFYzR1LTZ0Vm9JU3YtMWpHZWRtVVRjOEdSMmhzQkF4bmZkb1hReS1Ea2dxYXZtbEFVYVFmMFhRYzBIYUdRV29SWVM0elp1Y1I3?oc=5",
+   "published": "2026-12-04T18:26:32+00:00",
+   "title": "Capsized Tanker Med Emre Enters Spanish Port"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -2715,6 +2721,11 @@
    {
     "published": "2026-12-04T15:39:51+00:00",
     "source": "Spanien Press",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T18:26:32+00:00",
+    "source": "gCaptain",
     "trade": false
    }
   ],
@@ -6715,24 +6726,24 @@
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T09:28:48+00:00",
+  "brk_at": "2026-12-04T18:52:06+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Wife of firefighter who went overboard on Caribbean cruise says she wants details about his final hours",
-   "The disappearance of Leo Conlon: Here's what we know about missing Savannah firefighter",
    "CRUISE TRAGEDY Wife demands answers after firefighter goes overboard on Royal Caribbean anniversary cruise",
    "Wife seeks details after husband went overboard on cruise",
    "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage",
-   "Family of Georgia firefighter who went overboard on cruise demands answers"
+   "Family of Georgia firefighter who went overboard on cruise demands answers",
+   "Savannah Firefighter Disappears Overboard During Caribbean Cruise",
+   "Family Seeks Answers After Firefighter Goes Overboard in Bahamas"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T17:54:00+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTW9wMWNISXVEQmtKRlhuSFhYZ3M4X2RodUQyOEEweUliSVhCYWpnUDVfYWlITmJ5eHR6ZWppZDN5S1dTT0hFVU53XzFENnNTaFowb0NyZWo3VHlMVFlpZ1hybm1uaW52VnZwU0Y0ZTNuc1dyZ2c1ZWkzaHlVcDRvWmE4NVVtY3RmS3R0eExYLThId2hjTl8wTDhWQ19mVnBJYVFfaWdNSWstUk11VWRJMGZpLVdaajVDd3FlMGhNR3M3eDZVNjNvTdIB3AFBVV95cUxQOGVST0hvMmFSYmRXVjFNNkVlSS10ZHlpZlByMDMtajFZenBvbDlWYkd2VFpFOWJsTzlVY1lNdmhLdllobWVNRURkYWZMMXRyZGluWWdnekwzVHRiMWEwMDZMTDAzMzFEOXlnRGJwbXNWTWtVa3NZbkY4TTBGcXRjTXFlOFhIOXRYeHdrb0RiNEJQLVJPbm5VUzI1cDhlYkhrSWt1ZUt4bTlIUHZPR2tvTlZSeERtdERvcXZIb3ZkZzNTSE1KRFVScUJPa0pOaU5EQjQzSlFwWTBGbEQ2?oc=5",
-   "published": "2026-12-04T17:38:15+00:00",
-   "title": "Family of Georgia firefighter who went overboard on cruise demands answers"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nendCaEdCMDdOUUV3aXpOejNYeHNxcUlFUFF0R3J2TnBEVldVLXVOZmZWODVzYm1xYnFVRWNpMmZfdDg0MTZXU0lHdk9pTEoxVU1pRHA3eGpIdUpwOUZPWnI1UjY?oc=5",
+   "published": "2026-12-04T18:44:00+00:00",
+   "title": "Family Seeks Answers After Firefighter Goes Overboard in Bahamas"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -6779,6 +6790,16 @@
     "published": "2026-12-04T17:38:15+00:00",
     "source": "WSB-TV",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T18:43:00+00:00",
+    "source": "bsinews.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T18:44:00+00:00",
+    "source": "Limapagi",
+    "trade": false
    }
   ],
   "score": 95,
@@ -6813,7 +6834,8 @@
    "CBS News",
    "AOL.com",
    "We Got This Covered",
-   "WSB-TV"
+   "WSB-TV",
+   "bsinews.id"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -12904,29 +12926,27 @@
   "first_seen": "2026-12-02T17:51:31+00:00",
   "headlines": [
    "Firefighter went overboard during romantic cruise with surgeon wife",
-   "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ"
+   "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
+   "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-03T11:26:17+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGVmSEtHOFYxTXowUVVMNHI0MXdFQzVWRVhBTmx6MWJoTGxJWFhNZDQ2ZUk5bExzZ3NuY3JYSThaYlptcTNJSjItOHM3SktQVzBmNXVUMUtDMXZTemhEQlhBbUE4ZU5qOU9Td1I4bnEySUgxM1hibk5sUm1FbGhEME1aUHN4NnNMNmU4QVYwV08xMjZEZDZabkExeGHSAaIBQVVfeXFMT21yelFLLXhQVE9LRTg5a3pyZUktT2pwbTQtZm8tUDRqaWpndHFiQnRvRk9Mc01HYmdqSlprYVFoaEsxR3Z3LW5MZUFsVGU1LTJVQUxwdF83STJkSmxFXzZOV1B4ZmMxeG01cjJIN1paSWhuZUdSaldrTHQ0V1U0NW9ZLXhVcjFkTXlrN1pSMV9qLWVUOXVNMndhREg2dHM1bjh3?oc=5",
-   "published": "2026-12-03T10:22:47+00:00",
-   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUhKSFpQdUhHQXZTMmVtYWtDMDIyT0tBbnQyblVPRF8ydmZVaWFrZDlWTmxJWVg1QlY2OGdjN1Q4dVhMSko5VGVEV1p4alR6VnhtTE5CUFM3S2EwLW9oeWFWa2YteU53WmdMOW1DdWZ0aTBOcVJ3WlJyekQ2d1pocWFDLVNOX0xXblRBbWxNekVjQ21sYUxr?oc=5",
+   "published": "2026-12-03T22:19:22+00:00",
+   "title": "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
-  "names": [],
-  "one_line": "A firefighter went overboard during a cruise while traveling with his surgeon wife, sparking an investigation.",
-  "recent": [
-   {
-    "published": "2026-12-03T10:22:47+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   }
+  "names": [
+   "Jason Leon Watford"
   ],
+  "one_line": "A firefighter went overboard during a cruise while traveling with his surgeon wife, sparking an investigation.",
+  "recent": [],
   "score": 85,
   "sources": [
    "Daily Mail",
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "Department of Justice (.gov)"
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
@@ -13061,30 +13081,37 @@
   "breaking": false,
   "first_seen": "2026-12-04T18:13:27+00:00",
   "headlines": [
-   "Santa Cruz de Tenerife Marks Inaugural Call of MSC World Europa"
+   "Santa Cruz de Tenerife Marks Inaugural Call of MSC World Europa",
+   "MSC Grandiosa Crew Suit Up to Vacuum Bees Off Outer Decks"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T18:13:27+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/santa-cruz-de-tenerife-marks-inaugural-call-of-msc-world-europa/",
-   "published": "2026-12-04T18:00:26+00:00",
-   "title": "Santa Cruz de Tenerife Marks Inaugural Call of MSC World Europa"
+   "link": "https://www.cruisehive.com/msc-grandiosa-crew-suit-up-to-vacuum-bees-off-outer-decks/227269",
+   "published": "2026-12-04T18:52:06+00:00",
+   "title": "MSC Grandiosa Crew Suit Up to Vacuum Bees Off Outer Decks"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/santa-cruz-de-tenerife-marks-inaugural-call-of-msc-world-europa/",
+  "link": "https://www.cruisehive.com/msc-grandiosa-crew-suit-up-to-vacuum-bees-off-outer-decks/227269",
   "names": [],
-  "one_line": "The Port of Santa Cruz de Tenerife marked the inaugural call of the cruise ship MSC World Europa.",
+  "one_line": "Crew members on the MSC Grandiosa suit up to vacuum swarms of bees off the outer decks.",
   "recent": [
    {
     "published": "2026-12-04T18:00:26+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T18:52:06+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 40,
   "sources": [
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "Cruise Hive"
   ],
-  "title": "Santa Cruz de Tenerife Marks Inaugural Call of MSC World Europa",
+  "title": "MSC Grandiosa Crew Suit Up to Vacuum Bees Off Outer Decks",
   "topic": "MSC World Europa inaugural call",
   "us": false
  },
@@ -16164,15 +16191,15 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "TITANIC LOST and FOUND | Popular Mechanics US",
    "10 Mistakes That Sank the Titanic",
    "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill",
    "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
    "Review, Titanic Exhibition London",
-   "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account"
+   "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account",
+   "The German Atomic Bomb: Why Hitler Never Got It"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T17:24:58+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdE5xcy1rQ29fc3dGTkdJNzZ5ZkRhNDZ0N3k1dHRULVBfQ1dMQWEtQ1ZjenVqd2QtZmV2bTYweV9kcW9PN1BaYVdWMDd2al9GMlZSUV9SM2l0Sm1PdUEzdHRkdm54Ull0TTdBamZCT3ptejdvdTcxZXZ2V0RxZjFDWXJUOTIwWHZUQUE?oc=5",
    "published": "2026-12-04T17:00:00+00:00",
@@ -16198,6 +16225,11 @@
     "published": "2026-12-04T17:00:00+00:00",
     "source": "AOL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T16:28:06+00:00",
+    "source": "MiGFlug",
+    "trade": false
    }
   ],
   "score": 40,
@@ -16209,7 +16241,8 @@
    "The Southern Star",
    "Click2Houston",
    "Time & Leisure",
-   "AOL.com"
+   "AOL.com",
+   "MiGFlug"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
@@ -16389,15 +16422,15 @@
   "brk_score": 65,
   "first_seen": "2026-12-04T11:54:10+00:00",
   "headlines": [
-   "Maize ship, sunflower oil tanker collide off Romania",
    "Romania says two ships carrying maize, sunflower oil collided off its coast",
    "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea",
    "Video: Two cargo ships collided in Romania",
    "Cargo vessel suffers hull breach following collision with tanker",
-   "Video: Maneuvering Cargo Ship Hits Anchored Tanker"
+   "Video: Maneuvering Cargo Ship Hits Anchored Tanker",
+   "A new tank container has washed ashore near Sinemorets ᐉ News from Fakti.bg"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T17:24:58+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/video-maneuvering-cargo-ship-hits-anchored-tanker",
    "published": "2026-12-04T17:07:36+00:00",
@@ -16436,6 +16469,11 @@
     "published": "2026-12-04T17:07:36+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T12:33:00+00:00",
+    "source": "Fakti.bg",
+    "trade": false
    }
   ],
   "score": 65,
@@ -16445,7 +16483,8 @@
    "Informat.ro",
    "UA.NEWS",
    "safety4sea",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Fakti.bg"
   ],
   "title": "Maize ship, sunflower oil tanker collide off Romania",
   "topic": "Maize ship and tanker collision off Romania",
@@ -17637,19 +17676,19 @@
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa",
    "Halima Ship Wreck: Cubans Scavenge Goods on Beaches",
    "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa",
    "Cuban Government Details Handling of Recovered Cargo and Provides Updates on Artemisa Shipwreck",
    "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt",
-   "\"Gift from the Sea\": Cubans search for \"treasure\" from sunken ship"
+   "\"Gift from the Sea\": Cubans search for \"treasure\" from sunken ship",
+   "Thousands flock to shipwreck off Cuban coast in search of washed-up goods"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T17:54:00+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQm1fRUZZRGlJUG02al9jOW9SNTJwWTZDc1BHdmttUjhtenB5dk1FQVg0OW1qTjFsc2lPOEJBeFBYWHVYcHpiYUpUck5uTy1FdGJDNm9jak96R3poQ05iV0FrcVhKZ3ZLMnpkU0xNWHRYMTluWklpbzYzVjhWZ2txUWFLclF2djdGR1RDTEFQWlZXRzFsOERQeWtQSk1EdlhVRkpjdGJyVTZaeGVsRnU40gGgAUFVX3lxTFB2M2NiY05xUW5pZXkyR3pIb2VZY01rWHhLNTY5S05aMnpYVDBpdVZmUEtrdWNUTjh3M21NLUJMUzFuRHJ2ZVZIdFZjcDBSSi10aFBZX051elY5NTVlRjlGS1FOWXo3aTdCS2dUYk9ybE9NVDFBU2x5TzZtTTg1MS03YTA2TzJiZVJ0YUk3ekZNY19IcnBIU3ZZNEpVbTNYWDk?oc=5",
-   "published": "2026-12-04T16:34:03+00:00",
-   "title": "\"Gift from the Sea\": Cubans search for \"treasure\" from sunken ship"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPWUR4U051d1AxSXdmZS02MWt5SDVHd3F4c3FkMGppU3pfcS1UQnlzSk1VVnNmdmJjNWxMaF9LUXp6d2tDdnQycGcwQmZWWEJGUmNzN2MyTGV6VU56QzBveGZpODR5cUZEaWduV3J3LXdRRXVsdlpQQXpuN2s1Sjg?oc=5",
+   "published": "2026-12-04T18:38:00+00:00",
+   "title": "Thousands flock to shipwreck off Cuban coast in search of washed-up goods"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
@@ -17678,6 +17717,11 @@
    {
     "published": "2026-12-04T16:34:03+00:00",
     "source": "vijesti.me",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T18:38:00+00:00",
+    "source": "The Guardian",
     "trade": false
    }
   ],
@@ -17709,7 +17753,8 @@
    "Daily Beirut",
    "WTVB",
    "WHTC",
-   "vijesti.me"
+   "vijesti.me",
+   "The Guardian"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -21840,21 +21885,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-04T18:52:06+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-04T16:17:14+00:00",
   "headlines": [
-   "Man arrested for allegedly beating woman with metal bat"
+   "Man arrested for allegedly beating woman with metal bat",
+   "18-year-old recovering after D train stabbing"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T16:17:14+00:00",
+  "last_seen": "2026-12-04T18:52:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHktSzVKanRfc0tBWUVHTHpnVzBZemwzSVFRT2sxM1VFUEs2dmJVTURvSTYyU1BEQmdJTHVUS01MMFo4TzJNdzJVSWZ2VU1aVm01S0RtcnZrRXp1MDBQem9SbDlTYlJ2TG1nMDZ3SlEzcUdMTU85VXdZbjNTdTcyMFhlcmV5T2U0UHVSWXF0c0lPc1FjcEs4dEMyNVdDOWMzYWl3RjJhMk9JSndGUmd1dUZFVmZTbEtDaHNkUQ?oc=5",
-   "published": "2026-12-04T02:02:35+00:00",
-   "title": "Man arrested for allegedly beating woman with metal bat"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaXZoWXMwUDJaRXg2MWhMSTBFVnpNV1p2aVVOV1ZXNkN2SWV3SDFyckZiai16Z2NHanV1MUktZ082WkJPSUlZdTJobHFZcFYxLVlTVG01R0VxSTdMMkU3dkI5OWJDQVdUQkd1RGZpaHBPbjZKZlpnRW8wQUZSNGEtU29B?oc=5",
+   "published": "2026-12-04T11:20:51+00:00",
+   "title": "18-year-old recovering after D train stabbing"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHktSzVKanRfc0tBWUVHTHpnVzBZemwzSVFRT2sxM1VFUEs2dmJVTURvSTYyU1BEQmdJTHVUS01MMFo4TzJNdzJVSWZ2VU1aVm01S0RtcnZrRXp1MDBQem9SbDlTYlJ2TG1nMDZ3SlEzcUdMTU85VXdZbjNTdTcyMFhlcmV5T2U0UHVSWXF0c0lPc1FjcEs4dEMyNVdDOWMzYWl3RjJhMk9JSndGUmd1dUZFVmZTbEtDaHNkUQ?oc=5",
   "names": [],
   "one_line": "A man was arrested in Westchester for allegedly beating a woman with a metal bat.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-04T11:20:51+00:00",
+    "source": "News12 | Westchester",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
    "News12 | Westchester"
