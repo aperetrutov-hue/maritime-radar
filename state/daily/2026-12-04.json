@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -1226,6 +1226,34 @@
    "score": 10,
    "story": "pilbara-ports-dampier-facility",
    "title": "Australia's Pilbara Ports completes Dampier bulk handling facility",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "galivants-ferry-pedestrian-crash",
+   "title": "Critical injuries reported in Galivants Ferry crash involving pedestrian",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "anzali-port-ship-sinks",
+   "title": "Nine Sailors Missing After Iranian Morvarid Darya Ship Sinks in Caspian Storm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oceania-arietta-construction",
+   "title": "Fincantieri begins construction of Oceania Cruises’ second Sonata-class ship, Oceania Arietta",
    "us": false
   }
  ],
