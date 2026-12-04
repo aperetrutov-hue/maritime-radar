@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -688,6 +688,48 @@
    "story": "shipwreck-windfall-cubans",
    "title": "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "geoxyz-safeen-subsea-mou",
+   "title": "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "idun-r-ebro-delta-dredging",
+   "title": "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipwreck-windfall-cubans",
+   "title": "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "klaveness-banastar-upgrade",
+   "title": "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "smiths-falls-fatal-crash",
+   "title": "Woman, 53, killed in single-vehicle crash near Smith Falls",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "hatteras-ocracoke-ferry-dredging",
+   "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
+   "us": true
   }
  ],
  "morning_sent": false,

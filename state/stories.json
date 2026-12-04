@@ -6677,6 +6677,39 @@
   "topic": "GEOnex1 USV offshore survey",
   "us": false
  },
+ "geoxyz-safeen-subsea-mou": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T05:36:31+00:00",
+  "headlines": [
+   "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T05:36:31+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/unmanned/unmanned-offshore/geoxyz-safeen-subsea-offshore-mou",
+   "published": "2026-12-04T04:56:03+00:00",
+   "title": "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination"
+  },
+  "link": "https://www.bairdmaritime.com/unmanned/unmanned-offshore/geoxyz-safeen-subsea-offshore-mou",
+  "names": [],
+  "one_line": "GEOxyz and Safeen Subsea have signed an MOU covering offshore surveys, UXO clearance, and subsea projects.",
+  "recent": [
+   {
+    "published": "2026-12-04T04:56:03+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination",
+  "topic": "GEOxyz Safeen Subsea MOU",
+  "us": false
+ },
  "german-offshore-wind-hub": {
   "alerted": null,
   "big_sent": false,
@@ -7247,6 +7280,41 @@
   ],
   "title": "Glow Up Your Holidays at the Harpers Ferry Holiday Light Show",
   "topic": "Harpers Ferry holiday light show",
+  "us": true
+ },
+ "hatteras-ocracoke-ferry-dredging": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T05:36:31+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-04T05:36:31+00:00",
+  "headlines": [
+   "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T05:36:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3Z0SXFuaGt4UXd0eVF2d0wwVnBHYUlKY3ZlUlFyMC1LNFJWQlhDZXRjSXplX1RNNW1QR0lGdmNNQ0xzMFNUVU5fcEM2dVdXbmgxWjg2am5CTzM1eGZsYUdCYTlLV19mRVFHQ21ya1NvWlR2a1ZQQzBsQ1d0Vm0wbDNpa2kzUl9Tb3hmdmVtdjRvRDhRMTFaNXM3MkFwYXI2X3NJNQ?oc=5",
+   "published": "2026-12-04T05:31:05+00:00",
+   "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3Z0SXFuaGt4UXd0eVF2d0wwVnBHYUlKY3ZlUlFyMC1LNFJWQlhDZXRjSXplX1RNNW1QR0lGdmNNQ0xzMFNUVU5fcEM2dVdXbmgxWjg2am5CTzM1eGZsYUdCYTlLV19mRVFHQ21ya1NvWlR2a1ZQQzBsQ1d0Vm0wbDNpa2kzUl9Tb3hmdmVtdjRvRDhRMTFaNXM3MkFwYXI2X3NJNQ?oc=5",
+  "names": [],
+  "one_line": "The Hatteras-Ocracoke ferry service suspended operations as channel dredging is required.",
+  "recent": [
+   {
+    "published": "2026-12-04T05:31:05+00:00",
+    "source": "DredgeWire",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "DredgeWire"
+  ],
+  "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
+  "topic": "Hatteras Ocracoke ferry suspended",
   "us": true
  },
  "hatteras-ocracoke-ferry-suspension": {
@@ -7934,6 +8002,41 @@
     "views": 94955
    }
   ]
+ },
+ "idun-r-ebro-delta-dredging": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T05:36:31+00:00",
+  "headlines": [
+   "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T05:36:31+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/marine-projects/dredging/rohde-nielsen-ebro-delta-repairs",
+   "published": "2026-12-04T04:45:04+00:00",
+   "title": "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta"
+  },
+  "link": "https://www.bairdmaritime.com/marine-projects/dredging/rohde-nielsen-ebro-delta-repairs",
+  "names": [
+   "Idun R"
+  ],
+  "one_line": "The hopper dredger Idun R completed emergency coastal protection works in Spain's Ebro Delta.",
+  "recent": [
+   {
+    "published": "2026-12-04T04:45:04+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta",
+  "topic": "Idun R Ebro Delta dredging",
+  "us": false
  },
  "ilhan-omar-doj-challenge": {
   "alerted": null,
@@ -8943,6 +9046,42 @@
   "title": "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul",
   "topic": "Lake Victoria Kisumu ferry delivery",
   "us": false
+ },
+ "klaveness-banastar-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T05:36:31+00:00",
+  "headlines": [
+   "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T05:36:31+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/klaveness-banastar-upgrade-alunorte-contract",
+   "published": "2026-12-04T05:10:09+00:00",
+   "title": "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/klaveness-banastar-upgrade-alunorte-contract",
+  "names": [
+   "Banastar",
+   "Barcarena"
+  ],
+  "one_line": "Klaveness is upgrading the caustic soda carrier Banastar for operations in Brazil.",
+  "recent": [
+   {
+    "published": "2026-12-04T05:10:09+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil",
+  "topic": "Klaveness carrier upgrade for Brazil",
+  "us": true
  },
  "kochi-fishing-boat-collision": {
   "alerted": null,
@@ -14857,19 +14996,19 @@
   "eff": 60,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean",
    "International press gathers testimonies from Cubans searching for goods from the sunken ship near Artemisa",
    "International press gathers testimonies from Cubans seeking goods from the shipwreck near Artemisa",
    "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
    "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg",
-   "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans"
+   "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
+   "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T04:57:41+00:00",
+  "last_seen": "2026-12-04T05:36:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTBuMW5CS1ZPcVRRQ09vX1ZOWGhsNE9KdlE0WFU5OHVlQzZOdTYwZjZnWm1pTUdOOFFXVnhoVGFYd1hfSXFYNE1rODhTZ3lzY1loeUJzTWN0X2UyUG14M1FfQ2lIZ295QUVSMm9RQjJOdVpaZTNtNjB4RkM2YnoyMFFkY0hxSFFabE84Vi1RUQ?oc=5",
-   "published": "2026-12-04T02:54:00+00:00",
-   "title": "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PNGZBTlVrVjVqWUlPMU9hRmNRa3VLOExYN2FuZF9Cdnk5WWo3LUZuVm8ydDZIODFJRDctbGxXZmtxYWRfMUtkOHY1WTZCdnlQbDlXZVh6dkc?oc=5",
+   "published": "2026-12-04T05:02:30+00:00",
+   "title": "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
@@ -14924,6 +15063,11 @@
     "published": "2026-12-04T02:54:00+00:00",
     "source": "Fakti.bg",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T05:02:30+00:00",
+    "source": "CubaHeadlines",
+    "trade": false
    }
   ],
   "score": 62,
@@ -14949,7 +15093,8 @@
    "CiberCuba",
    "SuaraGarut.ID",
    "Fakti.bg",
-   "bsinews.id"
+   "bsinews.id",
+   "CubaHeadlines"
   ],
   "title": "Cubans Scour Beaches After Containership Sinks",
   "topic": "Shipwreck provides windfall in Cuba",
@@ -15301,32 +15446,28 @@
   "headlines": [
    "OPP investigating fatal crash west of Smiths Falls",
    "UPDATE: Fatal collision shuts down Rideau Ferry Road near Perth",
-   "Fatal collision in Drummond-North Elmsley kills woman, 53"
+   "Fatal collision in Drummond-North Elmsley kills woman, 53",
+   "Woman, 53, killed in single-vehicle crash near Smith Falls"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T20:11:58+00:00",
+  "last_seen": "2026-12-04T05:36:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT21JT1lJTFYxR29BVEdXME5mSXIxTXZ6R3ZHMHU0QWZ3R3V0aU1ycUtWcG9SWVdhUlFxaEFEd3gxakxoeU4xUVhCdkhaZUhjTWdaUzBWeGtCbjN5LTEzYWpyLWJLbDJIc1owVUNmd2pSVFE0bGpjMzRSVzRfVmRzWg?oc=5",
-   "published": "2026-12-03T19:24:47+00:00",
-   "title": "Fatal collision in Drummond-North Elmsley kills woman, 53"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUV0Y3g1enAtTWJRME5uM3pKZjVMZTVyNjM2ZGx1S2FITlN6TzFqTGVNSjhzUnRDbnVCbXc0T1ZxUW9uR2d6S3BhczFYazdsV2dZRjAzazUyT1hQUktlQ200cUFCcjdFY1huaUNaVDJ2dmxoOWhpekJaRXh5YWFMRFlLalNBZ2c4SV9jWUE0czE?oc=5",
+   "published": "2026-12-04T04:34:57+00:00",
+   "title": "Woman, 53, killed in single-vehicle crash near Smith Falls"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VGcmUtck5NNXVQZi1IeHZsaDF2Y1Y3dVVpdzRnZ2VacjRzSVBjSS15aF96RGMzSklWckxWeHFnV1dXbEJNWnNmOXoxeVkxc3JFSHRpLUJtQ08wUmtoTGhLYVdhRDdwdHZfZEtJeHl6aE15TjVIWl80MDJYTnJVNlB6T1BBYjQ3WXpNVGloN0p0ZFk?oc=5",
   "names": [],
   "one_line": "Ontario Provincial Police investigate a fatal vehicle collision west of Smiths Falls.",
   "recent": [
    {
-    "published": "2026-12-03T16:08:06+00:00",
-    "source": "CTV News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T16:00:01+00:00",
-    "source": "Inside Ottawa Valley",
-    "trade": false
-   },
-   {
     "published": "2026-12-03T19:24:47+00:00",
     "source": "hometownnews.ca",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T04:34:57+00:00",
+    "source": "edge injury law",
     "trade": false
    }
   ],
@@ -15334,7 +15475,8 @@
   "sources": [
    "CTV News",
    "Inside Ottawa Valley",
-   "hometownnews.ca"
+   "hometownnews.ca",
+   "edge injury law"
   ],
   "title": "OPP investigating fatal crash west of Smiths Falls",
   "topic": "Fatal crash west of Smiths Falls",
