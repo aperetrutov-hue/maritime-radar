@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -406,6 +406,20 @@
    "story": "super-el-nino-climate-warning",
    "title": "UN chief Antonio Guterres said that the upcoming Super El Niño will turn an overheated world into a planetary pressure cooker. Meanwhile, the World Meteorological Organization said it is running out of superlatives to describe the upcoming phenomenon.",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Storm drives grain ship aground off Istanbul, 39 vessels wait to cross Bosphorus",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
+   "us": false
   }
  ],
  "morning_sent": false,
