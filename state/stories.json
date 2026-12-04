@@ -2485,19 +2485,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "A ship carrying 7,000 tons of diesel fuel capsized in the Mediterranean Sea; the cause is unclear.",
-   "Med Emre: Everything We Know About the Oil Tanker That Capsized in Ibiza and Was Towed to Cartagena (Story Being Updated)",
    "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
    "Stricken freighter reaches Cartagena – major operation involving 150 personnel!",
    "The Civil Guard Joins the Escort of the Tugboat for the Tanker \"Med Emre\" to Cartagena",
-   "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza"
+   "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza",
+   "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock",
+   "Capsized fuel vessel Med Emre reaches Cartagena port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T09:48:09+00:00",
+  "last_seen": "2026-12-04T10:17:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS3V5U1E1UXhEVFhISy0zOVQtQ0FFMGNKa2tXSnFWTkF4SnRVWWpBUWt5QmJYdEtDaXpHR3RVbnIzMjlQNzFKRllfNldrM1ZYVU5lV0hnaXJWdWlHZFVfcEd0OFZkVEdaVlFMLXZfU0t5ZFZhS3EzRE1Wa013TG82by1CNTF2aHlrTFhYdWRDNS1jSkRiN0E1LXdBR05oX2doR2M5UGZBR2tMWXI0a0N1enRiYldrWGYxNjFyTzUtTDhuVWZUX0FyVmVOSTBUMlNQNzkzVzYyYTJORkpKWVZEdTVUbWJ6VFplRWZUeE8wbG5BZHNNMElpbEtn?oc=5",
-   "published": "2026-12-04T09:07:20+00:00",
-   "title": "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRVB6cmEtU21ndXBoaDd4OHJGamVYT2s0MnZxaDFrZmQ3VDBMNS02cERHb2NBYUhWaDJ3ZjZiUkhyMk9NSEhHVnZHQlh3T0JjYlU4LUpHa2VldGJkbWc0ei1HMndyMWd3M0JFZDVTcGpKS3R5NFlEWnV0Rlo3X2VIYzhManBfM1o1Ung2VXlRQ3dGSXRpSDBEUEpwSk11Y25qQXd3SnZqX3o2MTlVbHcwMERGSFBFYTFPVTZGaWdQcFFKX3NNTFVnYVV4T3AtVVh3by1haXhlMTNJaTY1WWc?oc=5",
+   "published": "2026-12-04T10:07:00+00:00",
+   "title": "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -2508,6 +2508,16 @@
    {
     "published": "2026-12-04T09:07:20+00:00",
     "source": "El Constitucional",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T10:07:00+00:00",
+    "source": "Olive Press News Spain",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T09:55:49+00:00",
+    "source": "Sur in English",
     "trade": false
    }
   ],
@@ -2521,7 +2531,9 @@
    "Forbes España",
    "Spanien Press",
    "Puente de Mando",
-   "El Constitucional"
+   "El Constitucional",
+   "Olive Press News Spain",
+   "Sur in English"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -3487,6 +3499,41 @@
   ],
   "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
   "topic": "Wärtsilä hybrid systems for CMA CGM",
+  "us": false
+ },
+ "coast-guard-detains-tanker-koyra": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T10:17:14+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-04T10:17:14+00:00",
+  "headlines": [
+   "Coast Guard detains 18 with oil, scrap from tanker off Koyra"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T10:17:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNlJnR0dRVUFrdkY0M2hsWDN4Z3hGWXk5UWlRNVhxU1I3QUd1a1Y5TnFFdzVuTDhXcThEaVprdmdLX3BNeGM0YUlR?oc=5",
+   "published": "2026-12-04T10:06:28+00:00",
+   "title": "Coast Guard detains 18 with oil, scrap from tanker off Koyra"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNlJnR0dRVUFrdkY0M2hsWDN4Z3hGWXk5UWlRNVhxU1I3QUd1a1Y5TnFFdzVuTDhXcThEaVprdmdLX3BNeGM0YUlR?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard has detained 18 people and seized oil and scrap from a tanker off Koyra.",
+  "recent": [
+   {
+    "published": "2026-12-04T10:06:28+00:00",
+    "source": "Daily Observer",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Daily Observer"
+  ],
+  "title": "Coast Guard detains 18 with oil, scrap from tanker off Koyra",
+  "topic": "Coast Guard detains tanker off Koyra",
   "us": false
  },
  "coast-guard-swimmers-kauai": {
@@ -7754,6 +7801,35 @@
   "topic": "Harpers Ferry holiday light show",
   "us": true
  },
+ "harris-county-deputy-motorcycle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-04T10:17:14+00:00",
+  "headlines": [
+   "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T10:17:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVEJFOWxNbTVKZ21NSmhPRXRDaGVWWlZuUElZX1FVUnlENWt2NmR2Z0pXcEZ0ZF95bG9ZajlleWpvcnJRajhoQlhrYlo4T0tOOXo1Y3NGeWdTUDlvRXB5TnpiRUs0WXlXM203OFNPZHBaQjVfSGR1bndITFg3eEtDNWxaVzR3VkYzZE9vTzVMUlB3WmNrREZ3ejFRNllrWFR2Ynd0ZUstZEFOU05MR3BIMm0wcWxzLTZPYjlPWTJNTzBHLWJMenlFeVdZS3BOLTRyZTNpb1N0NTZvempQN1F1ZERkOHNCeFBsMWRKN21YUzY?oc=5",
+   "published": "2026-12-03T22:14:31+00:00",
+   "title": "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVEJFOWxNbTVKZ21NSmhPRXRDaGVWWlZuUElZX1FVUnlENWt2NmR2Z0pXcEZ0ZF95bG9ZajlleWpvcnJRajhoQlhrYlo4T0tOOXo1Y3NGeWdTUDlvRXB5TnpiRUs0WXlXM203OFNPZHBaQjVfSGR1bndITFg3eEtDNWxaVzR3VkYzZE9vTzVMUlB3WmNrREZ3ejFRNllrWFR2Ynd0ZUstZEFOU05MR3BIMm0wcWxzLTZPYjlPWTJNTzBHLWJMenlFeVdZS3BOLTRyZTNpb1N0NTZvempQN1F1ZERkOHNCeFBsMWRKN21YUzY?oc=5",
+  "names": [
+   "Tommy Wilks Jr."
+  ],
+  "one_line": "A Harris County deputy has died following a motorcycle crash.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "Click2Houston"
+  ],
+  "title": "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash",
+  "topic": "Fatal motorcycle crash",
+  "us": true
+ },
  "hatt-mill-emily-in-paris": {
   "alerted": null,
   "big_sent": false,
@@ -11263,6 +11339,41 @@
   "topic": "Oil smuggler arrest",
   "us": false
  },
+ "mol-twin-sail-lng-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T10:17:14+00:00",
+  "headlines": [
+   "MOL Unveils Twin-Sail LNG Carrier for Tokyo Gas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T10:17:14+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797",
+   "published": "2026-12-04T10:04:46+00:00",
+   "title": "MOL Unveils Twin-Sail LNG Carrier for Tokyo Gas"
+  },
+  "link": "https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797",
+  "names": [
+   "Energy Bloom"
+  ],
+  "one_line": "Mitsui O.S.K. Lines has named its new wind-assisted LNG carrier equipped with Wind Challenger hard sails.",
+  "recent": [
+   {
+    "published": "2026-12-04T10:04:46+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "MOL Unveils Twin-Sail LNG Carrier for Tokyo Gas",
+  "topic": "Twin-sail LNG carrier unveiled",
+  "us": false
+ },
  "mongolian-invasion-shipwreck-1281": {
   "alerted": null,
   "big_sent": false,
@@ -14435,19 +14546,19 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "RMS Titanic: 'Wreck: The Ship that History Remembers. The Man it Forgot'",
    "About 10 Mistakes That Sank the Titanic",
    "A Plan to RAISE THE TITANIC | Popular Mechanics US",
    "TITANIC LOST and FOUND | Popular Mechanics US",
    "10 Mistakes That Sank the Titanic",
-   "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill"
+   "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill",
+   "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T08:49:58+00:00",
+  "last_seen": "2026-12-04T10:17:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WQkdBQ09JbDl2b0hicl82OHZMVC05VU1pTzBLaG04Z0pNZUh5cmF3Z1JSQ3l2czZUWXdjWnI5WjlCdERrcEd0b1BBa2xXcTBpLVdPSXR2SUtPQm5HSi1pZkFodWJlOGxuLW1IX3lRX1hvcURtUnNv?oc=5",
-   "published": "2026-12-04T04:29:22+00:00",
-   "title": "10 Mistakes That Sank the Titanic"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2JZcVZNUGwyUE1LVnpmOUotSEV6WllNVkwtYmR6SzZwT1FoNmhxbDJodHFpYzJkN29haEJMZFc1Nm9uWjZ6NE1oMW1wQ3Y5eFlIX083VGNrWWV2RHE3Mkp6Nzd6ZUdQWDZ6NDU0aUJsVlhFdXpLVGI1d0xGNTRIRTVobnNOV3gwSHo0TDk4M0R2NmEyQUpRVEZsYUc2MmVEZU1uaHdOZmpEVU53bl93S2ZDMVpJRVpVSVllc3RjRW94cEt4enJJakdrZXlIaDQzNFNSQy13V0YxUFltRHM4?oc=5",
+   "published": "2026-12-04T10:13:16+00:00",
+   "title": "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [
@@ -14459,6 +14570,11 @@
     "published": "2026-12-04T04:29:22+00:00",
     "source": "THIRTEEN - New York Public Media",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T10:13:16+00:00",
+    "source": "Click2Houston",
+    "trade": false
    }
   ],
   "score": 40,
@@ -14467,7 +14583,8 @@
    "WQED",
    "Magzter",
    "THIRTEEN - New York Public Media",
-   "The Southern Star"
+   "The Southern Star",
+   "Click2Houston"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
@@ -14921,6 +15038,41 @@
   ],
   "title": "Multiple 175D Engines Bound for Royal Danish Navy",
   "topic": "Royal Danish Navy engine order",
+  "us": false
+ },
+ "russia-nuclear-center-emergency": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T10:17:14+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-04T10:17:14+00:00",
+  "headlines": [
+   "An emergency at Russia’s main nuclear research center leaves 5 dead"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T10:17:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGlWN2F6bVJmbHZRZmkwLWhqRlRiay1sc1RvUGM1Zm5fTTJ6b1Jyd0g3TmRxcXpiUmxHWTNCMGxxbEMwWUJ0ZXJuWmtvSEgwamRDNDZvQ2hSTER0d2M5aFJQNWZaWF9JVzlycmpLQ2RfUkcwQl94RjZ1WmY5ZzJuQTdHbUYxSnFfSURzekd0cWtkUFdmWTFIaWpVZVh1OS1xdFdGLUdoZ1pKQ01oQklHaUExTUtxZHFENmlj?oc=5",
+   "published": "2026-12-04T08:57:11+00:00",
+   "title": "An emergency at Russia’s main nuclear research center leaves 5 dead"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGlWN2F6bVJmbHZRZmkwLWhqRlRiay1sc1RvUGM1Zm5fTTJ6b1Jyd0g3TmRxcXpiUmxHWTNCMGxxbEMwWUJ0ZXJuWmtvSEgwamRDNDZvQ2hSTER0d2M5aFJQNWZaWF9JVzlycmpLQ2RfUkcwQl94RjZ1WmY5ZzJuQTdHbUYxSnFfSURzekd0cWtkUFdmWTFIaWpVZVh1OS1xdFdGLUdoZ1pKQ01oQklHaUExTUtxZHFENmlj?oc=5",
+  "names": [],
+  "one_line": "An emergency at a Russian nuclear research center has left five people dead.",
+  "recent": [
+   {
+    "published": "2026-12-04T08:57:11+00:00",
+    "source": "Click2Houston",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Click2Houston"
+  ],
+  "title": "An emergency at Russia’s main nuclear research center leaves 5 dead",
+  "topic": "Nuclear research center emergency",
   "us": false
  },
  "russian-tanker-dardanelles": {

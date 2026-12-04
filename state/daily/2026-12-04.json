@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [],
  "blocked": [
   {
@@ -1070,6 +1070,55 @@
    "score": 15,
    "story": "aiata-wayfinder-32-launch",
    "title": "Aiata targets 45 knots with new Wayfinder 32",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized fuel vessel Med Emre reaches Cartagena port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "rms-titanic-book-documentary",
+   "title": "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "russia-nuclear-center-emergency",
+   "title": "An emergency at Russia’s main nuclear research center leaves 5 dead",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "harris-county-deputy-motorcycle-crash",
+   "title": "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-detains-tanker-koyra",
+   "title": "Coast Guard detains 18 with oil, scrap from tanker off Koyra",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mol-twin-sail-lng-carrier",
+   "title": "MOL Unveils Twin-Sail LNG Carrier for Tokyo Gas",
    "us": false
   }
  ],
