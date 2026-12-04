@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "France, UK co-host talks to combat Russia's 'shadow fleet'"
+  },
+  {
+   "conf": 75,
+   "reason": "Discusses Russian shipping as a lifeline for the Kaliningrad exclave in the context of Baltic Sea geopolitical security.",
+   "title": "Russia's Kaliningrad Exclave Survives Through Shipping"
   }
  ],
  "items": [
@@ -487,6 +492,55 @@
    "score": 80,
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Can a family see cruise ship security footage? What the law says after Leo Conlon went overboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cs-genesis-launch-vietnam",
+   "title": "OMS Group's new 6,500-tonne-capacity cable layer launched in Vietnam",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "petredec-ethylene-carriers-delivery",
+   "title": "Purus takes delivery of first of very large ethane carrier in series",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "sheldon-milk-tanker-crash",
+   "title": "Milk tanker crash spills over 4,000 gallons in Sheldon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "deep-rock-galactic-gravity-recovery",
+   "title": "Gravity Recovery: Recover Memory Cores in Deep Rock Galactic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "baltic-klipper-container-loss",
+   "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "canada-arctic-offshore-patrol-ship",
+   "title": "Canada Strengthens Arctic Presence with New Arctic Offshore Patrol Ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "gregg-county-i20-crash",
+   "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
    "us": true
   }
  ],

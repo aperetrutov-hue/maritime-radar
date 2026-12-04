@@ -1191,31 +1191,26 @@
   "eff": 55,
   "first_seen": "2026-12-03T00:29:20+00:00",
   "headlines": [
-   "Containers partly unsecured on Baltic Klipper before 16 lost at sea, report",
    "Baltic Klipper Isle of Wight Containers: Who Is Liable for the Loss at Sea?",
    "Baltic Klipper Lost 16 Containers After Cargo Was Unsecured",
    "Investigators solve mystery of why cargo ship lost 16 containers full of bananas",
    "Why did the Baltic Klipper lose 16 containers off the Isle of Wight? Lashings were partly removed early",
-   "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering"
+   "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering",
+   "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T00:55:29+00:00",
+  "last_seen": "2026-12-04T03:01:39+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/maib-crew-removed-container-locks-causing-lose-of-boxes-while-maneuvering",
    "published": "2026-12-04T00:36:32+00:00",
-   "title": "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering"
+   "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering"
   },
-  "link": "https://www.gov.uk/government/news/baltic-klipper-report-published",
+  "link": "https://maritime-executive.com/article/maib-crew-removed-container-locks-causing-lose-of-boxes-while-maneuvering",
   "names": [
    "Baltic Klipper"
   ],
-  "one_line": "The UK MAIB publishes its report on the loss of 16 containers from the cargo ship Baltic Klipper.",
+  "one_line": "UK marine investigators blame the crew of the Baltic Klipper for the loss of 16 containers in the Solent.",
   "recent": [
-   {
-    "published": "2026-12-03T13:11:07+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   },
    {
     "published": "2026-12-03T15:05:15+00:00",
     "source": "Diplomacy and Law",
@@ -1227,9 +1222,9 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T13:45:53+00:00",
-    "source": "Nacionale",
-    "trade": false
+    "published": "2026-12-04T00:36:32+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    },
    {
     "published": "2026-12-04T00:36:32+00:00",
@@ -1237,7 +1232,7 @@
     "trade": true
    }
   ],
-  "score": 55,
+  "score": 60,
   "sources": [
    "UK MAIB",
    "Isle of Wight County Press",
@@ -1253,7 +1248,7 @@
    "Nacionale",
    "The Maritime Executive"
   ],
-  "title": "Baltic Klipper report published",
+  "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
   "topic": "Baltic Klipper container loss",
   "us": false
  },
@@ -2346,25 +2341,20 @@
   "eff": 30,
   "first_seen": "2026-12-02T23:48:58+00:00",
   "headlines": [
-   "Canada Strengthens Arctic Presence with New Arctic-Offshore Patrol Ship"
+   "Canada Strengthens Arctic Presence with New Arctic-Offshore Patrol Ship",
+   "Canada Strengthens Arctic Presence with New Arctic Offshore Patrol Ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T23:48:58+00:00",
+  "last_seen": "2026-12-04T03:01:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXNVZkItQVdIcDY4OXNPX3Y2bm9lTEdsZ0JSRy1JdEJLUS1zMUdSOXJuLXFFVVdTYm1GOWJTZ3ByeXBJbmJhTWxFNV8ycFpsRS1MQjh4bDVkQmN5V0IxQXpjSEZ3eC1EZk5ET3c4UWpaQkpsMXR5NVRHS1c1TGNMN1JEZDk4dmwwaEdWcWgxd1JPNUR2bTVYaXNMTHJBanJJUlRtUkw1VU9sZUhLaDNz?oc=5",
+   "link": "https://maritime-executive.com/article/canada-strengthens-arctic-presence-with-new-arctic-offshore-patrol-ship",
    "published": "2026-12-02T23:41:45+00:00",
-   "title": "Canada Strengthens Arctic Presence with New Arctic-Offshore Patrol Ship"
+   "title": "Canada Strengthens Arctic Presence with New Arctic Offshore Patrol Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXNVZkItQVdIcDY4OXNPX3Y2bm9lTEdsZ0JSRy1JdEJLUS1zMUdSOXJuLXFFVVdTYm1GOWJTZ3ByeXBJbmJhTWxFNV8ycFpsRS1MQjh4bDVkQmN5V0IxQXpjSEZ3eC1EZk5ET3c4UWpaQkpsMXR5NVRHS1c1TGNMN1JEZDk4dmwwaEdWcWgxd1JPNUR2bTVYaXNMTHJBanJJUlRtUkw1VU9sZUhLaDNz?oc=5",
   "names": [],
   "one_line": "Canada strengthens its Arctic presence with the addition of a new patrol ship.",
-  "recent": [
-   {
-    "published": "2026-12-02T23:41:45+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
    "The Maritime Executive"
@@ -4189,32 +4179,34 @@
   "breaking": false,
   "first_seen": "2026-12-03T14:50:49+00:00",
   "headlines": [
-   "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam"
+   "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam",
+   "OMS Group's new 6,500-tonne-capacity cable layer launched in Vietnam"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
+  "last_seen": "2026-12-04T03:01:39+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/oms-groups-tonnecapacity-cable-layer-hits-544773",
-   "published": "2026-12-03T14:22:55+00:00",
-   "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam"
+   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/cs-genesis-cable-layer-launch",
+   "published": "2026-12-04T02:08:26+00:00",
+   "title": "OMS Group's new 6,500-tonne-capacity cable layer launched in Vietnam"
   },
-  "link": "https://www.marinelink.com/news/oms-groups-tonnecapacity-cable-layer-hits-544773",
+  "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/cs-genesis-cable-layer-launch",
   "names": [
    "CS Genesis"
   ],
-  "one_line": "OMS Group has launched its new fibre-optic cable laying vessel CS Genesis in Haiphong, Vietnam.",
+  "one_line": "The first of four new OMS Group cable layers is launched at Pacific Shipbuilding in Vietnam.",
   "recent": [
    {
-    "published": "2026-12-03T14:22:55+00:00",
-    "source": "MarineLink",
+    "published": "2026-12-04T02:08:26+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
-  "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam",
+  "title": "OMS Group's new 6,500-tonne-capacity cable layer launched in Vietnam",
   "topic": "Cable layer launch in Vietnam",
   "us": false
  },
@@ -4560,6 +4552,39 @@
   "title": "California shuts down route through Death Valley National Park",
   "topic": "Death Valley route shutdown",
   "us": true
+ },
+ "deep-rock-galactic-gravity-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T03:01:39+00:00",
+  "headlines": [
+   "Gravity Recovery: Recover Memory Cores in Deep Rock Galactic"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T03:01:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckxJWjlaS3l3bWVIa3lYcUJVWFhkZVNZZGhJaThYV3FWeXotdUo3OVppRjQwdllkTkNrY2N5NWhNeVBfbTZIN3M2ZUZQaDVmR1ZpbTBWckE3dkNTWk14S0xvWWtrUndfR0hhbHhJZWYzRFcyTVlOa1A3X21XZ18zYTNjYmVQVXlZSmZMQzI0Z2thTFFxdzBJNjRhX3RiVUFKZ3lPUlI3RVVuWEU?oc=5",
+   "published": "2026-12-04T00:20:10+00:00",
+   "title": "Gravity Recovery: Recover Memory Cores in Deep Rock Galactic"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckxJWjlaS3l3bWVIa3lYcUJVWFhkZVNZZGhJaThYV3FWeXotdUo3OVppRjQwdllkTkNrY2N5NWhNeVBfbTZIN3M2ZUZQaDVmR1ZpbTBWckE3dkNTWk14S0xvWWtrUndfR0hhbHhJZWYzRFcyTVlOa1A3X21XZ18zYTNjYmVQVXlZSmZMQzI0Z2thTFFxdzBJNjRhX3RiVUFKZ3lPUlI3RVVuWEU?oc=5",
+  "names": [],
+  "one_line": "A video game guide explains memory core recovery in Deep Rock Galactic.",
+  "recent": [
+   {
+    "published": "2026-12-04T00:20:10+00:00",
+    "source": "games.gg",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "games.gg"
+  ],
+  "title": "Gravity Recovery: Recover Memory Cores in Deep Rock Galactic",
+  "topic": "Video game guide",
+  "us": false
  },
  "delaware-human-trafficking-arrest": {
   "alerted": null,
@@ -6937,6 +6962,39 @@
   ],
   "title": "Great New England Air Show returns to Chicopee in 2027",
   "topic": "Great New England Air Show",
+  "us": true
+ },
+ "gregg-county-i20-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T03:01:39+00:00",
+  "headlines": [
+   "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T03:01:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
+   "published": "2026-12-03T23:04:06+00:00",
+   "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
+  "names": [],
+  "one_line": "All lanes of traffic reopen on I-20 in Gregg County following an 18-wheeler crash.",
+  "recent": [
+   {
+    "published": "2026-12-03T23:04:06+00:00",
+    "source": "cbs19.tv",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "cbs19.tv"
+  ],
+  "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
+  "topic": "Highway 18-wheeler crash in Gregg County",
   "us": true
  },
  "gulf-of-finland-wreck-survey": {
@@ -12594,30 +12652,34 @@
   "breaking": false,
   "first_seen": "2026-12-03T14:50:49+00:00",
   "headlines": [
-   "Petredec Expands Fortitude Fleet with Ethylene Carriers"
+   "Petredec Expands Fortitude Fleet with Ethylene Carriers",
+   "Purus takes delivery of first of very large ethane carrier in series"
   ],
   "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
+  "last_seen": "2026-12-04T03:01:39+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/petredec-expands-fortitude-fleet-ethylene-544775",
-   "published": "2026-12-03T14:34:17+00:00",
-   "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers"
+   "link": "https://www.bairdmaritime.com/shipping/tankers/gas/purus-first-ethane-carrier-delivery",
+   "published": "2026-12-04T02:25:23+00:00",
+   "title": "Purus takes delivery of first of very large ethane carrier in series"
   },
-  "link": "https://www.marinelink.com/news/petredec-expands-fortitude-fleet-ethylene-544775",
-  "names": [],
-  "one_line": "Petredec has completed its newbuild programme with the delivery of two liquefied ethylene gas carriers.",
+  "link": "https://www.bairdmaritime.com/shipping/tankers/gas/purus-first-ethane-carrier-delivery",
+  "names": [
+   "Purus Ineos Bamble"
+  ],
+  "one_line": "Purus takes delivery of its first very large ethane carrier capable of running on ethane fuel.",
   "recent": [
    {
-    "published": "2026-12-03T14:34:17+00:00",
-    "source": "MarineLink",
+    "published": "2026-12-04T02:25:23+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
-  "score": 10,
+  "score": 25,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
-  "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers",
+  "title": "Purus takes delivery of first of very large ethane carrier in series",
   "topic": "Ethylene carrier fleet delivery",
   "us": false
  },
@@ -14621,6 +14683,39 @@
   "title": "Shakti Pumps Launches Liquid Ring Vacuum Pump At Plastpack 2026, Showcases Motors & Drives For Plastics",
   "topic": "Shakti Pumps product launch",
   "us": false
+ },
+ "sheldon-milk-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T03:01:39+00:00",
+  "headlines": [
+   "Milk tanker crash spills over 4,000 gallons in Sheldon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T03:01:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUlNSVBXZ1F1UUw0S2lwOUE4SkJETzFZU1Nqeng1cGlMTElxM2pKNW5nSm9PYkdtUXBLNzVrU0FEWTRUNVNHVVlOcWVWb2xvb2FuUHdlc3paQnFoTmV5elBKMlpzRDlidmNrZS1tOTBPUGFPZ1QycE9QZnNSTGFpQi1zYXdtVl82NmZB0gGfAUFVX3lxTE1JSnhkZVI2YVRPWFdkdnc2b1d4THRwWDdKaDNVQ1U0UXB0ZjRMQjhJSnZsdm5reDNvNHp1djNaLVZQVDhhT0FWWm4zN054YlZiMDhEdHNyZGNSMWpvbXF2SFFYNXVpQlQ1NzMxeVRUc09SWnJOMGwxTnJfMm1UOENYQ05QWGpESTM2YUZyeTB1N3pyYUJtUC1sYjJrYUxGTQ?oc=5",
+   "published": "2026-12-03T20:55:00+00:00",
+   "title": "Milk tanker crash spills over 4,000 gallons in Sheldon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUlNSVBXZ1F1UUw0S2lwOUE4SkJETzFZU1Nqeng1cGlMTElxM2pKNW5nSm9PYkdtUXBLNzVrU0FEWTRUNVNHVVlOcWVWb2xvb2FuUHdlc3paQnFoTmV5elBKMlpzRDlidmNrZS1tOTBPUGFPZ1QycE9QZnNSTGFpQi1zYXdtVl82NmZB0gGfAUFVX3lxTE1JSnhkZVI2YVRPWFdkdnc2b1d4THRwWDdKaDNVQ1U0UXB0ZjRMQjhJSnZsdm5reDNvNHp1djNaLVZQVDhhT0FWWm4zN054YlZiMDhEdHNyZGNSMWpvbXF2SFFYNXVpQlQ1NzMxeVRUc09SWnJOMGwxTnJfMm1UOENYQ05QWGpESTM2YUZyeTB1N3pyYUJtUC1sYjJrYUxGTQ?oc=5",
+  "names": [],
+  "one_line": "A milk tanker crash spills over 4,000 gallons in Sheldon.",
+  "recent": [
+   {
+    "published": "2026-12-03T20:55:00+00:00",
+    "source": "WCAX",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WCAX"
+  ],
+  "title": "Milk tanker crash spills over 4,000 gallons in Sheldon",
+  "topic": "Milk tanker truck crash in Sheldon",
+  "us": true
  },
  "sheriffs-office-two-children-drowned": {
   "alerted": null,
