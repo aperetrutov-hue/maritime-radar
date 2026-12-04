@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 112,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -375,6 +375,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Humiliated Putin’s Staggering Ukraine War Losses Revealed"
+  },
+  {
+   "conf": 40,
+   "reason": "Geopolitical diplomatic relations and talks involving Iran and the US.",
+   "title": "Live - Iran welcomes Pakistan's offer to resume US talks"
+  },
+  {
+   "conf": 40,
+   "reason": "Diplomatic efforts to resolve ongoing regional conflicts.",
+   "title": "Turkish VP stresses diplomacy to resolve conflict during Tehran meeting with Masoud Pezeshkian"
   }
  ],
  "items": [
@@ -2672,6 +2682,69 @@
    "score": 20,
    "story": "fred-olsen-fleet-las-palmas",
    "title": "Fred. Olsen Cruise Lines brings entire fleet together in Las Palmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hatteras-ocracoke-ferry-dredging",
+   "title": "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oregon-helicopter-midair-collision",
+   "title": "NBC Reporter’s Family Files Wrongful Death Lawsuit in Fatal LA Helicopter Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "polar-latitudes-antarctica-cruise-2028",
+   "title": "Polar Latitudes Opens 2028 Family Antarctica Christmas Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-cutter-vincent-danz-guam",
+   "title": "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Galveston cruise ship death: Tyler man indicted on murder charge in wife's death aboard MSC Seascape",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Texas cruise ship suspect indicted for murder, domestic violence",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "harbor-police-chief-riverboat-rescue-honor",
+   "title": "Trump’s Transportation Department Honors Captain Leonard Stewart with U.S. Merchant Marine Meritorious Service Medal for Riverboat Rescue | MARAD",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized diesel ship arrives in Spanish port",
    "us": false
   }
  ],

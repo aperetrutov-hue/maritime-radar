@@ -2673,15 +2673,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized diesel ship to be towed to Spanish port of Cartagena",
    "The tanker \"Med Emre\" arrives in Cartagena to begin a complex emptying and refloating operation",
    "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
    "Capsized Tanker Med Emre Enters Spanish Port",
    "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
-   "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow"
+   "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow",
+   "Capsized diesel ship arrives in Spanish port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T20:00:04+00:00",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/tugs-tow-capsized-tanker-to-mainland-spain-ahead-of-fuel-removal-operation",
    "published": "2026-12-04T19:33:13+00:00",
@@ -2693,11 +2693,6 @@
   ],
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
-   {
-    "published": "2026-12-04T09:07:20+00:00",
-    "source": "El Constitucional",
-    "trade": false
-   },
    {
     "published": "2026-12-04T10:07:00+00:00",
     "source": "Olive Press News Spain",
@@ -2777,6 +2772,11 @@
     "published": "2026-12-04T17:36:00+00:00",
     "source": "Ibiza Daily News",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T15:10:09+00:00",
+    "source": "Arab News",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2799,7 +2799,8 @@
    "TimesLIVE",
    "AFP.com",
    "Baird Maritime",
-   "Ibiza Daily News"
+   "Ibiza Daily News",
+   "Arab News"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -3979,6 +3980,39 @@
   ],
   "title": "Incredible Video: Coast Guard Confront Drug Runners with Guns Blazing, Seize Boatloads of Cocaine",
   "topic": "Coast Guard drug seizure",
+  "us": true
+ },
+ "coast-guard-cutter-vincent-danz-guam": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T21:07:40+00:00",
+  "headlines": [
+   "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T21:07:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFFIcmgzQmhUXzJ1V3hiXzBqd2RMenhQX0NsNUdRRmNFcVlTdGNnc0ZCd3haMmJxX0F6bDllRm44OXJhYUxSOVRuei1scVlaazE4bUFzdkIyODBuQXRWOGpWTUUxeWpjdVdQNE1jVmlaNFoxVXkyR0FXV3FCUzBzdlFVV0VfTkFHdFh6ajdQV2tiOV9TU1dOMlo4TFJEZ29uaGpWZkpsNERqMEJ2aDhGeXdlS25ucTBJcEVjamR0RTZKOGNETWJIcTl6NzhvcjViaUpv?oc=5",
+   "published": "2026-12-04T21:00:44+00:00",
+   "title": "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFFIcmgzQmhUXzJ1V3hiXzBqd2RMenhQX0NsNUdRRmNFcVlTdGNnc0ZCd3haMmJxX0F6bDllRm44OXJhYUxSOVRuei1scVlaazE4bUFzdkIyODBuQXRWOGpWTUUxeWpjdVdQNE1jVmlaNFoxVXkyR0FXV3FCUzBzdlFVV0VfTkFHdFh6ajdQV2tiOV9TU1dOMlo4TFJEZ29uaGpWZkpsNERqMEJ2aDhGeXdlS25ucTBJcEVjamR0RTZKOGNETWJIcTl6NzhvcjViaUpv?oc=5",
+  "names": [],
+  "one_line": "Coast Guard Cutter Vincent Danz returns home to Guam following a 31-day operation.",
+  "recent": [
+   {
+    "published": "2026-12-04T21:00:44+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa",
+  "topic": "Coast Guard cutter returns to Guam",
   "us": true
  },
  "coast-guard-detains-tanker-koyra": {
@@ -6831,19 +6865,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Family Seeks Answers After Firefighter Goes Overboard in Bahamas",
    "Family of Georgia firefighter who fell overboard on Royal Caribbean cruise issues heart-wrenching statement",
    "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
    "Why did Royal Caribbean tell Leo Conlon's wife to get a subpoena?",
    "Leo Conlon: what is known about the firefighter lost off a cruise ship",
-   "Leo Conlon goes missing from Royal Caribbean cruise, wife Kristy Conlon seeks answers | Hindustan Times"
+   "Leo Conlon goes missing from Royal Caribbean cruise, wife Kristy Conlon seeks answers | Hindustan Times",
+   "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T20:09:38+00:00",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONEtRel9jOFVGNGdRWmNtZmN6Q3FIZy1vX3BzZnJxa2pPMXVtWGMtMkJDenFWaFVKQzFzbmxuSDUzeTZwUW4wcm1JTjdJU1paZnJmcXhpZlppTDlJeTBWMEw5bFJwSXdRNFZOLTJRSjJ0VktlbjNqRmJJaF9SSEQydzBYdXZuYm9qa1N3UGhQX0NsaFhyaFdSTndvR3F3U0NhaU13QmZmUDNTWjlYdG15TTQzZktjWWplR25GSlQ4bnpBa1Z3R1hkbjg0RWhJVkFLOFFlYWsyUE94Zjl3MHByZzBjR0VOeXVWbWZv0gHwAUFVX3lxTE9NbGVfcEVXVGRtVUtRdnpQNy1naFB0T0RUTUdjc0psd0VXN0Y4UlVVZjgyZTVzVnB5UDVxbDlmZFhCVWtsN0dHQkZmaS11dVBENXlqYWhlcHFkMFZSOThFZkVCVWNPUHp1YjJMS3l1Wmg0eldtTEs5blQ0Vm42QVVtamdVallzMk0za2ViQVJBQXo1OTJhdHhiRHJJbVFJLUdmeEpNYXFpczZDcUVjbXAyZkJSQm1nejE1VzZVTmhZMkFYNHdCdVFYV1ZCQmhLYXVJeGZhY1ZoZEEwNjFrR1lwbVFjM0d2WnJLbnJ3T3NuQQ?oc=5",
-   "published": "2026-12-04T20:00:13+00:00",
-   "title": "Leo Conlon goes missing from Royal Caribbean cruise, wife Kristy Conlon seeks answers | Hindustan Times"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVl9HdllCc0dPanlzeEczOVM4TXRuRnkwNWVIVHVaQkFtZFA5THRWOHlpRWNDZk1qeWc5S1ZsQ1JZdFBwYTIyR2plQlJuTjFVUlE4cWRSWGFyNFJFa2FIb0xJX1NpT1pDOFFZbTdRSVpPdTBQNk1RWDhLOUI5bHBkekdscXBPZ1RsU19XTktIYXhtZm9VNFU0bjdFTkpEOC1rNHlZdmhDMzA0V1VaN0I5TC1qSUtBYlE?oc=5",
+   "published": "2026-12-04T20:58:00+00:00",
+   "title": "Leo Conlon disappearance: Firefighter vanishes from cruise ship, wife demands answers"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -6852,11 +6886,6 @@
   ],
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
-   {
-    "published": "2026-12-04T08:54:00+00:00",
-    "source": "Daily Record",
-    "trade": false
-   },
    {
     "published": "2026-12-04T12:32:00+00:00",
     "source": "CBS News",
@@ -6931,6 +6960,11 @@
     "published": "2026-12-04T20:00:13+00:00",
     "source": "Hindustan Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T20:58:00+00:00",
+    "source": "Geo News",
+    "trade": false
    }
   ],
   "score": 95,
@@ -6969,7 +7003,8 @@
    "bsinews.id",
    "Attack of the Fanboy",
    "MLQ.ai",
-   "Hindustan Times"
+   "Hindustan Times",
+   "Geo News"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -8825,20 +8860,22 @@
   "first_seen": "2026-12-04T13:50:13+00:00",
   "headlines": [
    "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue",
-   "Krewe of Oshun names Harbor Police Chief Melanie Montroll 2027 grand marshal"
+   "Krewe of Oshun names Harbor Police Chief Melanie Montroll 2027 grand marshal",
+   "Trump’s Transportation Department Honors Captain Leonard Stewart with U.S. Merchant Marine Meritorious Service Medal for Riverboat Rescue | MARAD"
   ],
-  "hot": null,
-  "last_seen": "2026-12-04T15:19:05+00:00",
+  "hot": "american-heritage-new-orleans",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbW02T3g0VUhtQU5JcENxYlp0d2F5d1RlOFZacFB3b2dDc24zcUlMaDVyVE1odVIzQmczN01IaVBHOXFxbU5uZ2NMa09QLXJwMGR5V05mS2N2MmdTal9Hbkp6dVZPNVhUMkJBTGdCWmRuU1NfN2YtVjRWUkZNaFFWbFBybEtvb3hVWEhvU2h2NFRKOW5xZDFMQ01MSHNWaWpfNDYydm5mVHhMcVJIaUFTS2xJUHFucnUwZ1pFaXZib2tINkc1WlZxZjJPZmtjbGxnNEszcmlLV3JTR2VoN1dka3F1VDUwaHZlanVUTzFmaDZ0Vmg4eVc4dEFNZWFmMjRtSVN5UUJ5ZXZkcGFVbndiN1lR?oc=5",
-   "published": "2026-12-04T13:37:50+00:00",
-   "title": "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDVVR0haTUhHTE92WC13MFB3aFFucUo3YzdqU2w5VzFSN280Q2pWWDU3RW12WFd0cWEzYy1jWHgxdVNLa3NlNV9wNjhMdjU5a2poWjVHRUVfUFJEb0szNHZKLXFGSGVadkI4ZkU5R195TmZ5V19GRlFzVkJheUxweEpHMGxQQ1hSYWVxWTNrTmo5Ti1QMjJ3RUl1RGJiaU4zcEIzTGk3V1E0ZWRjempZX2JVLVVaTFBRandxbDZIeHNNVkNkRU9R?oc=5",
+   "published": "2026-12-04T20:24:47+00:00",
+   "title": "Trump’s Transportation Department Honors Captain Leonard Stewart with U.S. Merchant Marine Meritorious Service Medal for Riverboat Rescue | MARAD"
   },
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbW02T3g0VUhtQU5JcENxYlp0d2F5d1RlOFZacFB3b2dDc24zcUlMaDVyVE1odVIzQmczN01IaVBHOXFxbU5uZ2NMa09QLXJwMGR5V05mS2N2MmdTal9Hbkp6dVZPNVhUMkJBTGdCWmRuU1NfN2YtVjRWUkZNaFFWbFBybEtvb3hVWEhvU2h2NFRKOW5xZDFMQ01MSHNWaWpfNDYydm5mVHhMcVJIaUFTS2xJUHFucnUwZ1pFaXZib2tINkc1WlZxZjJPZmtjbGxnNEszcmlLV3JTR2VoN1dka3F1VDUwaHZlanVUTzFmaDZ0Vmg4eVc4dEFNZWFmMjRtSVN5UUJ5ZXZkcGFVbndiN1lR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDVVR0haTUhHTE92WC13MFB3aFFucUo3YzdqU2w5VzFSN280Q2pWWDU3RW12WFd0cWEzYy1jWHgxdVNLa3NlNV9wNjhMdjU5a2poWjVHRUVfUFJEb0szNHZKLXFGSGVadkI4ZkU5R195TmZ5V19GRlFzVkJheUxweEpHMGxQQ1hSYWVxWTNrTmo5Ti1QMjJ3RUl1RGJiaU4zcEIzTGk3V1E0ZWRjempZX2JVLVVaTFBRandxbDZIeHNNVkNkRU9R?oc=5",
   "names": [
-   "Melanie Montroll"
+   "Melanie Montroll",
+   "Leonard Stewart"
   ],
-  "one_line": "A Harbor Police chief was honored as grand marshal following a riverboat rescue.",
+  "one_line": "The U.S. Department of Transportation honors Captain Leonard Stewart with a Meritorious Service Medal for a riverboat rescue.",
   "recent": [
    {
     "published": "2026-12-04T13:37:50+00:00",
@@ -8849,14 +8886,20 @@
     "published": "2026-12-04T13:27:00+00:00",
     "source": "FOX 8 Local First",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T20:24:47+00:00",
+    "source": "Maritime Administration (.gov)",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 60,
   "sources": [
    "WWLTV.com",
-   "FOX 8 Local First"
+   "FOX 8 Local First",
+   "Maritime Administration (.gov)"
   ],
-  "title": "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue",
+  "title": "Trump’s Transportation Department Honors Captain Leonard Stewart with U.S. Merchant Marine Meritorious Service Medal for Riverboat Rescue | MARAD",
   "topic": "Harbor police chief honored",
   "us": true
  },
@@ -8974,28 +9017,30 @@
   "eff": 25,
   "first_seen": "2026-12-04T05:36:31+00:00",
   "headlines": [
-   "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel"
+   "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
+   "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T05:36:31+00:00",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3Z0SXFuaGt4UXd0eVF2d0wwVnBHYUlKY3ZlUlFyMC1LNFJWQlhDZXRjSXplX1RNNW1QR0lGdmNNQ0xzMFNUVU5fcEM2dVdXbmgxWjg2am5CTzM1eGZsYUdCYTlLV19mRVFHQ21ya1NvWlR2a1ZQQzBsQ1d0Vm0wbDNpa2kzUl9Tb3hmdmVtdjRvRDhRMTFaNXM3MkFwYXI2X3NJNQ?oc=5",
-   "published": "2026-12-04T05:31:05+00:00",
-   "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWFOeVpyME03MGxCaWFSNGZnU3REOWRRamhWdHE2NHQ1X3FKVEFLSkZRUzNnandQSXNkYXYzX1g5UWtOSzlUWTBMaFk1Y19PcGlkaVVwelhIb3NyZno5RDF5VTFUaExHeHliUEU0NTBOT0I1TzN6X0NLOTFHMWN5WERyaWlCTG5rMTRRMVpHZ3pEb0VXaUE?oc=5",
+   "published": "2026-12-04T20:55:45+00:00",
+   "title": "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3Z0SXFuaGt4UXd0eVF2d0wwVnBHYUlKY3ZlUlFyMC1LNFJWQlhDZXRjSXplX1RNNW1QR0lGdmNNQ0xzMFNUVU5fcEM2dVdXbmgxWjg2am5CTzM1eGZsYUdCYTlLV19mRVFHQ21ya1NvWlR2a1ZQQzBsQ1d0Vm0wbDNpa2kzUl9Tb3hmdmVtdjRvRDhRMTFaNXM3MkFwYXI2X3NJNQ?oc=5",
   "names": [],
   "one_line": "The Hatteras-Ocracoke ferry service suspended operations as channel dredging is required.",
   "recent": [
    {
-    "published": "2026-12-04T05:31:05+00:00",
-    "source": "DredgeWire",
+    "published": "2026-12-04T20:55:45+00:00",
+    "source": "Coastal Review",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "DredgeWire"
+   "DredgeWire",
+   "Coastal Review"
   ],
   "title": "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
   "topic": "Hatteras Ocracoke ferry suspended",
@@ -13101,14 +13146,16 @@
    "Firefighter went overboard during romantic cruise with surgeon wife",
    "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
    "Southern District of Texas | Alleged cruise ship killer indicted for first-degree murder",
-   "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife"
+   "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife",
+   "Galveston cruise ship death: Tyler man indicted on murder charge in wife's death aboard MSC Seascape",
+   "Texas cruise ship suspect indicted for murder, domestic violence"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-04T19:40:36+00:00",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3p0Ym1hVF9NellrYnRWRWI2Zk1KcGV0b2ZxTXRNUk02TnJSWHhERVJCNUkxVnUwRF84NW9oeGJrSjVXRDVfUEQxMWpiZUlqQjhVV251Q0Ztb21leUFSeGVmeDNsd2FOZEtaQjNCTnpDMnBsb1BfTTh5U1AteW92UlN2cnVkMnZJbk5ESjBWQkd6eHBscWpYM2FVb0tXeTUybXJYUnh0TVhaQ1c4OFNKelRuX1BkVUFySlQ2b3pjSXQ2aDVKWmxJbW9yc0EzX1RhOEFtNFBjUGhZUHQ0SHdR?oc=5",
-   "published": "2026-12-04T19:14:00+00:00",
-   "title": "East Texas man could face death penalty after grand jury indicts him in Galveston cruise ship murder of wife"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcWcyMWstcDNiSURiUWN0U0dkWW9hTE1DYkdFRDlScmxZRUxOVEI1a0Uxby1TbGI3LVBqM0VDZlhjMTBtOW1oMjBacWhkX1RtVkpyaGZRWHhLUmItZENWenFjRWhValcxX3RERDFUOGp4NldiVUJzaG44cnlwYV9oTjhyMjFnOXVVNVJDTnJmX2lMRkRyMEhFUw?oc=5",
+   "published": "2026-12-04T20:00:47+00:00",
+   "title": "Texas cruise ship suspect indicted for murder, domestic violence"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGJYZzdxWHRwdm04V0E2eWJ3VmhfaTFOZjdrZFRMRjQzQ3Qza0xZQnBxcm1XQVZsSlJ3eFB1Y3QxMXowMXMxT1N0anAtUE1IRUtQRFNGaXh5QTNQUHBsakxmUkhBMWFhSm1CNkQyV20xRDFoNE9LLW9GNkpMNEtaSFhUX1ZXLUEtelZDUTdZUHZJeUM4RnZzemlyWXBTWGdFMFpaY1E3VngxLWFlYmhyaHdB?oc=5",
   "names": [
@@ -13120,6 +13167,16 @@
     "published": "2026-12-04T19:14:00+00:00",
     "source": "Click2Houston",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T18:48:01+00:00",
+    "source": "KHOU",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T20:00:47+00:00",
+    "source": "Chron",
+    "trade": false
    }
   ],
   "score": 85,
@@ -13127,7 +13184,9 @@
    "Daily Mail",
    "ABC News - Breaking News, Latest News and Videos",
    "Department of Justice (.gov)",
-   "Click2Houston"
+   "Click2Houston",
+   "KHOU",
+   "Chron"
   ],
   "title": "Firefighter went overboard during romantic cruise with surgeon wife",
   "topic": "Suspected murder on cruise ship",
@@ -14684,22 +14743,30 @@
   "breaking": false,
   "first_seen": "2026-12-04T09:48:09+00:00",
   "headlines": [
-   "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision"
+   "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision",
+   "NBC Reporter’s Family Files Wrongful Death Lawsuit in Fatal LA Helicopter Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T09:48:09+00:00",
+  "last_seen": "2026-12-04T21:07:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xZExLVHE2bnlGeWFyZG9rZ2o3T0t2YUtpeHcyYmpudzZqZXlUMHhXc1Bjd1hpck15YUVKSjl0cUZyZWd5cWtxRE9ZUWJrWEJBWmh4Vm9OeUJVeENMLXM5X0d5ZC1PTGtQRHkwd0hYTm4tdUFQOWhlLW5R?oc=5",
-   "published": "2026-12-03T21:30:00+00:00",
-   "title": "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision"
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWnpzd3ZpX0RrTnBvbkduMW52WC1wVXRQU3Zaa3UwTHQtX05TdG5BYXRRcEd1ZWs4NUpZZFUxR0o1Wk44OFI0b2N2YUtfYjFtR0FKSTRjZ3hhby1zaS1tanNHZzRFWlgtWEN2bEZOX1MzbGVYZzh4MUtaWEZta3ZJb0o1RmUxNVA3cjI0REVqLVlaaU5EY1Bnbk9QbXR0M2tTTG5iUF92WXV4bnRTVmZxUFZOdVV3M3IwVlNkc1dmLTlaTnJhWUNER0pLenY2ZnphWnJiNS1QeWJBSUFVaEIzNWFUQkVweHZBOTAzUU9Ba0NkdUp6ek5WckNTb3VZSmNBVjA0?oc=5",
+   "published": "2026-12-04T19:12:19+00:00",
+   "title": "NBC Reporter’s Family Files Wrongful Death Lawsuit in Fatal LA Helicopter Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xZExLVHE2bnlGeWFyZG9rZ2o3T0t2YUtpeHcyYmpudzZqZXlUMHhXc1Bjd1hpck15YUVKSjl0cUZyZWd5cWtxRE9ZUWJrWEJBWmh4Vm9OeUJVeENMLXM5X0d5ZC1PTGtQRHkwd0hYTm4tdUFQOWhlLW5R?oc=5",
   "names": [],
   "one_line": "The NTSB reports that helicopters were flying close before an Oregon midair collision.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-04T19:12:19+00:00",
+    "source": "Aviation Pros",
+    "trade": false
+   }
+  ],
   "score": 40,
   "sources": [
-   "FLYING Magazine"
+   "FLYING Magazine",
+   "Aviation Pros"
   ],
   "title": "NTSB: Helicopters Were Flying Close Before Oregon Midair Collision",
   "topic": "NTSB Oregon helicopter midair collision",
@@ -15607,6 +15674,39 @@
   "title": "Australia's Pilbara Ports completes Dampier bulk handling facility",
   "topic": "Pilbara Ports Dampier facility completion",
   "us": false
+ },
+ "polar-latitudes-antarctica-cruise-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T21:07:40+00:00",
+  "headlines": [
+   "Polar Latitudes Opens 2028 Family Antarctica Christmas Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T21:07:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFl4WUVVY3hnTkVvZ3Jod0FuZXJvZDM2VFdjdVprSkREWWw0bDNmOUNTX285alcybjV1TEdFSU5Gck9YY25oVjNaQUlIanFhWVc4T25IbjBEMjFodWc4TERJY1NhMjltZWpJaWpSeEVCMkNSMVVEUndqRkhubVdiLXpzanFfUy1nTFhnX2N4ODJGdw?oc=5",
+   "published": "2026-12-04T18:51:03+00:00",
+   "title": "Polar Latitudes Opens 2028 Family Antarctica Christmas Cruise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFl4WUVVY3hnTkVvZ3Jod0FuZXJvZDM2VFdjdVprSkREWWw0bDNmOUNTX285alcybjV1TEdFSU5Gck9YY25oVjNaQUlIanFhWVc4T25IbjBEMjFodWc4TERJY1NhMjltZWpJaWpSeEVCMkNSMVVEUndqRkhubVdiLXpzanFfUy1nTFhnX2N4ODJGdw?oc=5",
+  "names": [],
+  "one_line": "Polar Latitudes opens bookings for its 2028 family Antarctica Christmas cruise.",
+  "recent": [
+   {
+    "published": "2026-12-04T18:51:03+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Polar Latitudes Opens 2028 Family Antarctica Christmas Cruise",
+  "topic": "Antarctica Christmas cruise opening",
+  "us": true
  },
  "polar-star-antarctic-mission": {
   "alerted": null,
