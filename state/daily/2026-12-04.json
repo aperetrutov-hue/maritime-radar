@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 108,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -2581,6 +2581,48 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Leo Conlon goes missing from Royal Caribbean cruise, wife Kristy Conlon seeks answers | Hindustan Times",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "houston-area-fiery-crash",
+   "title": "Driver killed, two injured in fiery crash in Seattle's Central District",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cinema-history-boats",
+   "title": "The Stars of the Show: 3 Boats That Made Cinema History",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans brave sea and authorities to scavenge goods from sunken ship – video",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-windfall-cubans",
+   "title": "The Cuban regime explains what has happened with the recovered goods and provides new details about the shipwreck in Artemisa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Incredible Video: Coast Guard Confront Drug Runners with Guns Blazing, Seize Boatloads of Cocaine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "10 sailors rescued from grounded ship off Istanbul",
+   "us": false
   }
  ],
  "morning_sent": true,
