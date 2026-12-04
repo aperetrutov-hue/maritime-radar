@@ -1,5 +1,5 @@
 {
- "ai_calls": 88,
+ "ai_calls": 90,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -265,6 +265,16 @@
    "conf": 80,
    "reason": "Geopolitical tension and detention of state media journalist tied to Russia-related conflicts",
    "title": "Kremlin Issues Warning as ICE Detains State TV Journalist"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran claims tankers struck naval mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on cargo vessels in the Black Sea conflict zone",
+   "title": "Russia claims strikes on two cargo vessels in Black Sea"
   }
  ],
  "items": [
@@ -2094,6 +2104,27 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Wife says she left seasick firefighter husband in Royal Caribbean cabin. She never saw him again, claims cruise line won't release security footage",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "parker-county-propane-tanker-overturn",
+   "title": "Overturned propane tanker in Parker County forces evacuations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "swedish-club-grounding-lessons",
+   "title": "Lessons learned: Never assume a vehicle maneuver is complete",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "st-vincent-moored-boat-bullet-hit",
+   "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent",
+   "us": false
   }
  ],
  "morning_sent": true,

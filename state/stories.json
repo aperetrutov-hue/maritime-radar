@@ -14597,6 +14597,33 @@
   "topic": "US Marines training in Panama",
   "us": true
  },
+ "parker-county-propane-tanker-overturn": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-04T17:05:36+00:00",
+  "headlines": [
+   "Overturned propane tanker in Parker County forces evacuations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T17:05:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVZoaVIwQUd1dFY0a05VZzh6Q3VUQUd2cmgtcVp4NlFLc0RNcktHQjA3aXdMRDRhTU4xdkx2RWVuV1otRkRLYjVCdzNjU3ppWXZwQlduZ2o1Vnk3S19pQ05yQlM0NENCOE8zdlVDelpJQ1hoNGlJMHVvUVo4MHdaamxOUG5Yb3V6X1Z1QWdscjRMdw?oc=5",
+   "published": "2026-12-03T23:43:05+00:00",
+   "title": "Overturned propane tanker in Parker County forces evacuations"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVZoaVIwQUd1dFY0a05VZzh6Q3VUQUd2cmgtcVp4NlFLc0RNcktHQjA3aXdMRDRhTU4xdkx2RWVuV1otRkRLYjVCdzNjU3ppWXZwQlduZ2o1Vnk3S19pQ05yQlM0NENCOE8zdlVDelpJQ1hoNGlJMHVvUVo4MHdaamxOUG5Yb3V6X1Z1QWdscjRMdw?oc=5",
+  "names": [],
+  "one_line": "An overturned propane tanker in Parker County forced evacuations.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "FOX 4 News Dallas-Fort Worth"
+  ],
+  "title": "Overturned propane tanker in Parker County forces evacuations",
+  "topic": "Parker County propane tanker overturn",
+  "us": true
+ },
  "pba-semis-fire-off": {
   "alerted": null,
   "big_sent": false,
@@ -18238,6 +18265,41 @@
   "topic": "Wrong-way crash arrest",
   "us": true
  },
+ "st-vincent-moored-boat-bullet-hit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T17:05:36+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-04T17:05:36+00:00",
+  "headlines": [
+   "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T17:05:36+00:00",
+  "latest": {
+   "link": "https://loosecannon.substack.com/p/sniped-or-stray-bullet-hits-moored",
+   "published": "2026-12-04T16:24:08+00:00",
+   "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent"
+  },
+  "link": "https://loosecannon.substack.com/p/sniped-or-stray-bullet-hits-moored",
+  "names": [],
+  "one_line": "A bullet struck a moored boat in St. Vincent amid rising gun violence trends on the island.",
+  "recent": [
+   {
+    "published": "2026-12-04T16:24:08+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent",
+  "topic": "Bullet hits moored boat at St. Vincent",
+  "us": false
+ },
  "stamford-bicyclist-car-collision": {
   "alerted": null,
   "big_sent": false,
@@ -18781,14 +18843,15 @@
   "breaking": false,
   "first_seen": "2026-12-04T12:13:30+00:00",
   "headlines": [
-   "The Swedish Club: Lessons learned from a grounding during port departure"
+   "The Swedish Club: Lessons learned from a grounding during port departure",
+   "Lessons learned: Never assume a vehicle maneuver is complete"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T12:13:30+00:00",
+  "last_seen": "2026-12-04T17:05:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTJSVjU5WFF2bTZTLXFiQlFxVDl5bUFkVDlUWDlUcTJEaUJ3bFJzdmVFaUROLUhJY2lNVDJCdVkwRXM5UVVIOFRsbVBieHNneE8weFBfb1IwRVZrMWVxRnJjUFhTRlFSbUVqRU50VV90R0k3UjhVWGZtODkzRWJlLVJCdy01UnJ4OXd2azdCTnFMbDlFMm1YSGNiYw?oc=5",
-   "published": "2026-12-04T12:03:13+00:00",
-   "title": "The Swedish Club: Lessons learned from a grounding during port departure"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTA3QTlqOXFfMnJtZmtUUlgtZVV2cWNVUDNxOGh3eEYtZzhlQjZ5ZHhUSkR3eGozVU4xeGdBT25OMTdTc0txVEh5MzdUMDFfNklNT0ZDanU0NC12cWpoZmdoU0NkQXI5THVsTTVKc21pTTdJVHROcGxYZnBkME1Pb3RHV0psQzQycTBR?oc=5",
+   "published": "2026-12-04T15:59:09+00:00",
+   "title": "Lessons learned: Never assume a vehicle maneuver is complete"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTJSVjU5WFF2bTZTLXFiQlFxVDl5bUFkVDlUWDlUcTJEaUJ3bFJzdmVFaUROLUhJY2lNVDJCdVkwRXM5UVVIOFRsbVBieHNneE8weFBfb1IwRVZrMWVxRnJjUFhTRlFSbUVqRU50VV90R0k3UjhVWGZtODkzRWJlLVJCdy01UnJ4OXd2azdCTnFMbDlFMm1YSGNiYw?oc=5",
   "names": [],
@@ -18796,6 +18859,11 @@
   "recent": [
    {
     "published": "2026-12-04T12:03:13+00:00",
+    "source": "safety4sea",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T15:59:09+00:00",
     "source": "safety4sea",
     "trade": false
    }
