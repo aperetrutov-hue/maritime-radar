@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 56,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -151,6 +151,11 @@
    "conf": 75,
    "reason": "Black Sea grain shipping is directly tied to the Russia-Ukraine war context and maritime risk.",
    "title": "Wheat Price Black Sea, 4 Dec 2026: Risk from Grounded Ship"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’"
   }
  ],
  "items": [
@@ -1385,6 +1390,20 @@
    "story": "american-west-retirement",
    "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Coast Guard Completes Lightering of Capsized Vessel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Titanic victim list may need revision after 114 years: stoker never boarded ship",
+   "us": false
   }
  ],
  "morning_sent": true,
