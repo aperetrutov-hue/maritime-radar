@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,26 @@
    "conf": 90,
    "reason": "Connected to the Russo-Ukraine war spreading to Libya.",
    "title": "Italy unhappy at Russo-Ukraine war spreading to Libya"
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to sanctioned ships operating in shadow fleets related to conflict zones.",
+   "title": "Insurers not barred from third-party compensation for damage caused by sanctioned ships"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly covers Iran's ongoing asymmetric warfare and attacks on international shipping.",
+   "title": "How an Omani smugglers' cove became front line in Iran's war on shipping"
+  },
+  {
+   "conf": 70,
+   "reason": "Involves bilateral military cooperation and defense ministers.",
+   "title": "Defence minister welcomes Philippine military chief to strengthen military cooperation"
+  },
+  {
+   "conf": 60,
+   "reason": "Relates to U.S. Army protection claims and port strike accounts in a strategic region.",
+   "title": "Kuwait port strike accounts challenge U.S. Army protection claims"
   }
  ],
  "items": [
@@ -861,6 +881,27 @@
    "story": "kairos-tanker-sailor-rescue-sozopol",
    "title": "Final two seafarers on grounded Kairos want to go home",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Driest November on record forces Panama Canal to backtrack",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-united-states-reef",
+   "title": "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance",
+   "us": true
   }
  ],
  "morning_sent": true,
