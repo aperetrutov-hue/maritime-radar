@@ -1,5 +1,5 @@
 {
- "ai_calls": 77,
+ "ai_calls": 82,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -250,6 +250,16 @@
    "conf": 90,
    "reason": "Discusses potential wartime blockade and naval strategy regarding Russian oil tankers.",
    "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time"
+  },
+  {
+   "conf": 85,
+   "reason": "US military counter-narcotics strike/interdiction at sea",
+   "title": "Coast Guard Cutter Mohawk seizes 19,000 pounds of cocaine"
+  },
+  {
+   "conf": 90,
+   "reason": "US military/Coast Guard kinetic strike and interdiction against drug smugglers",
+   "title": "Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine"
   }
  ],
  "items": [
@@ -1918,6 +1928,90 @@
    "story": "highway-17-hit-and-run-arrest",
    "title": "Bond denied for man charged in woman's hit-and-run death",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Iran recovers another body from sunken cargo ship in Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family demands answers after firefighter dad disappears during cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Overturned Med Emre reaches Cartagena waters for fuel removal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife of firefighter who went overboard on Caribbean cruise says she wants details about his final hours",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia ferry death toll hits 66 as search enters 16th day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-armonia-pomene-bay-cancellation",
+   "title": "Water Shortage Forces MSC Armonia to Cancel Pomene Bay Call",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "westchester-metal-bat-assault",
+   "title": "Man arrested for allegedly beating woman with metal bat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "ss-united-states-reef",
+   "title": "Ship Sunk Off Florida Becomes Largest Artificial Reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "The disappearance of Leo Conlon: Here's what we know about missing Savannah firefighter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "CRUISE TRAGEDY Wife demands answers after firefighter goes overboard on Royal Caribbean anniversary cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "stranded-cruise-ship-singapore",
+   "title": "42 crew wait to return home as cruise ship Odyssey spends nearly a month detained in Singapore waters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated",
+   "us": false
   }
  ],
  "morning_sent": true,
