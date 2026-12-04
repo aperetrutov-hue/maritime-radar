@@ -6479,6 +6479,33 @@
   "topic": "Coast Guard sea turtle rescue",
   "us": true
  },
+ "florida-keys-catamaran-capsizes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-04T12:23:10+00:00",
+  "headlines": [
+   "Coast Guard rescues 4 after catamaran capsizes off Florida Keys"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T12:23:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeUhObmRRY1BSWGNpLVlZUGVyTUNrS1c5R192bEluVnd4c25uZHl0b050YUQyZjlKUGltVmdSWnZDRlNZYWI2TFBiRXZOeXo4dl9ET3RPdXFTOE9LWGJveTFHeFFrS3VacXVkTFZlYnJzNTBEcHNpYkdqdUE1eGZQVjNRVlllMzJkR0tGYno0Y0w3OGdhR3dzd3FUa2RWdktFaVhiWWpYU2tHckJNdXNiV2d2TGVTaUNuM2FxdjJkSlBlRXVVaWpnV214dzN5YmNoRmxMMF80dk9sOS1lU2RzMnVYSXlUQjFIVzZqd3JNZDQ1b3V2RjgzdlpINjE?oc=5",
+   "published": "2026-12-03T22:45:15+00:00",
+   "title": "Coast Guard rescues 4 after catamaran capsizes off Florida Keys"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeUhObmRRY1BSWGNpLVlZUGVyTUNrS1c5R192bEluVnd4c25uZHl0b050YUQyZjlKUGltVmdSWnZDRlNZYWI2TFBiRXZOeXo4dl9ET3RPdXFTOE9LWGJveTFHeFFrS3VacXVkTFZlYnJzNTBEcHNpYkdqdUE1eGZQVjNRVlllMzJkR0tGYno0Y0w3OGdhR3dzd3FUa2RWdktFaVhiWWpYU2tHckJNdXNiV2d2TGVTaUNuM2FxdjJkSlBlRXVVaWpnV214dzN5YmNoRmxMMF80dk9sOS1lU2RzMnVYSXlUQjFIVzZqd3JNZDQ1b3V2RjgzdlpINjE?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard rescued four people after a catamaran capsized off the Florida Keys.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "cw34.com"
+  ],
+  "title": "Coast Guard rescues 4 after catamaran capsizes off Florida Keys",
+  "topic": "Coast Guard rescues capsized catamaran",
+  "us": true
+ },
  "floytind-electric-ferry-trials": {
   "alerted": null,
   "big_sent": false,
@@ -7517,10 +7544,11 @@
   "first_seen": "2026-12-04T03:01:39+00:00",
   "headlines": [
    "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
-   "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue"
+   "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
+   "I-20 shut down in Gregg County after multi-vehicle wreck involving tanker truck"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T08:49:58+00:00",
+  "last_seen": "2026-12-04T12:23:10+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZ1gyUlA1c2lCNUJIT015Y2UzLXNsSlFvelNtdUVvd2NZTEV4Sk56YmxPS1JNNU5ETkF1TlYwSHJZNlU5bmd1Ylo1MUZ6TjhaUFM3YTBhZmp4ZFRibWJwc1B0eERrWFpqNlVVd1VFOXJPNWRuaVhLQVN0VGtrWFNOa0tjZnppazFYQ2paNHhUdXZDa0JWSTBiYkVUZUpJMFBGV0JyVy0xVXF2SU1VWlp6Xzc0d25ZSEU0aDdtb1dxeUQyV3pSc1prM3d1bmU2ZjVZQnV3RktLWnAyRXNkNmMtVS00Wk9jdmplcURhS3MyT1hjU1ZNd2Q1dEx5S3p3aHBvSHp1V1FHX2dDT0xaTG1Zc2V5d0Rydw?oc=5",
    "published": "2026-12-04T06:41:38+00:00",
@@ -7531,11 +7559,6 @@
   "one_line": "Viral video captures a man suspected of stealing a truck accident victim's phone on a busy Jakarta flyover.",
   "recent": [
    {
-    "published": "2026-12-03T23:04:06+00:00",
-    "source": "cbs19.tv",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T06:41:38+00:00",
     "source": "The Sunday Guardian",
     "trade": false
@@ -7544,7 +7567,8 @@
   "score": 15,
   "sources": [
    "cbs19.tv",
-   "The Sunday Guardian"
+   "The Sunday Guardian",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
   "topic": "Highway 18-wheeler crash in Gregg County",
@@ -8552,6 +8576,39 @@
   ],
   "title": "One dead, two hospitalized after fiery crash at Houston-area intersection",
   "topic": "Houston area fiery crash",
+  "us": true
+ },
+ "houston-fog-and-storms": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T12:23:10+00:00",
+  "headlines": [
+   "Thick fog for Houston’s morning commute, another round of storms for Sunday"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T12:23:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDNvb3NweG9qRnFYSFNWQmFDSmFTcVlldnRVSU1jaVVicWNYZ0JWdHNSWEpDV3duSnRVS2RGMEJlcmlCWUU2VUZ6UHNncVBvNjBMVDdta0FTZUtodU1XUERwMmZRYThlZ1QxNW91emdQZlMtanU3Z3Z1al9NdHljRTdDRkU5aFg2TV81X0J1ekhZbjlORXhCaGZfVVFlXzlpR2p1RWE1SnNyTDVpWUhkS2RXcnVSc2ZIaEp3UTlNano?oc=5",
+   "published": "2026-12-04T11:58:31+00:00",
+   "title": "Thick fog for Houston’s morning commute, another round of storms for Sunday"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDNvb3NweG9qRnFYSFNWQmFDSmFTcVlldnRVSU1jaVVicWNYZ0JWdHNSWEpDV3duSnRVS2RGMEJlcmlCWUU2VUZ6UHNncVBvNjBMVDdta0FTZUtodU1XUERwMmZRYThlZ1QxNW91emdQZlMtanU3Z3Z1al9NdHljRTdDRkU5aFg2TV81X0J1ekhZbjlORXhCaGZfVVFlXzlpR2p1RWE1SnNyTDVpWUhkS2RXcnVSc2ZIaEp3UTlNano?oc=5",
+  "names": [],
+  "one_line": "Thick fog affected Houston's morning commute with more storms expected.",
+  "recent": [
+   {
+    "published": "2026-12-04T11:58:31+00:00",
+    "source": "Click2Houston",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Click2Houston"
+  ],
+  "title": "Thick fog for Houston’s morning commute, another round of storms for Sunday",
+  "topic": "Houston fog and weekend storms",
   "us": true
  },
  "hurtigruten-culinary-ambassador": {

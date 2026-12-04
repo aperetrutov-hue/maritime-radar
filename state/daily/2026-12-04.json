@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -171,6 +171,11 @@
    "conf": 100,
    "reason": "Russian military destruction of a Ukrainian military cargo ship in the Black Sea.",
    "title": "Russia Announces Destruction of Ukrainian Military Cargo Ship in Black Sea"
+  },
+  {
+   "conf": 90,
+   "reason": "Deals with Iran seeking relief from US sanctions and blockade.",
+   "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions"
   }
  ],
  "items": [
@@ -1433,6 +1438,27 @@
    "story": "swedish-club-grounding-lessons",
    "title": "The Swedish Club: Lessons learned from a grounding during port departure",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "gregg-county-i20-crash",
+   "title": "I-20 shut down in Gregg County after multi-vehicle wreck involving tanker truck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "florida-keys-catamaran-capsizes",
+   "title": "Coast Guard rescues 4 after catamaran capsizes off Florida Keys",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "houston-fog-and-storms",
+   "title": "Thick fog for Houston’s morning commute, another round of storms for Sunday",
+   "us": true
   }
  ],
  "morning_sent": true,
