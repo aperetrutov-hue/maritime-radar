@@ -2640,15 +2640,15 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Overturned Med Emre reaches Cartagena waters for fuel removal",
    "Capsized diesel ship to be towed to Spanish port of Cartagena",
    "The tanker \"Med Emre\" arrives in Cartagena to begin a complex emptying and refloating operation",
    "Tanker \"Med Emre\" reaches Cartagena: No leaks detected as salvage operation continues!",
    "Capsized Tanker Med Emre Enters Spanish Port",
-   "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation"
+   "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
+   "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T19:50:16+00:00",
+  "last_seen": "2026-12-04T20:00:04+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/tugs-tow-capsized-tanker-to-mainland-spain-ahead-of-fuel-removal-operation",
    "published": "2026-12-04T19:33:13+00:00",
@@ -2739,6 +2739,11 @@
     "published": "2026-12-04T19:33:13+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T17:36:00+00:00",
+    "source": "Ibiza Daily News",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2760,7 +2765,8 @@
    "The Local Spain",
    "TimesLIVE",
    "AFP.com",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Ibiza Daily News"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
