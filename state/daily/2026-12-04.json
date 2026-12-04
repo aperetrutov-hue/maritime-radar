@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 83,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -2012,6 +2012,41 @@
    "story": "floating-restaurant-kitchen-sinks",
    "title": "Floating restaurant kitchen sinks to spark chaos as dozens of diners evacuated",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sr71-refueling-tanker-collision-1970",
+   "title": "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dallas-airport-ipad-thief-caught",
+   "title": "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "cheese-barge-london-reopening",
+   "title": "'Scene From Titanic': Cheese Barge Sinks During Lunch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "cheese-barge-london-reopening",
+   "title": "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "lumberton-robbery-arrest",
+   "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville",
+   "us": true
   }
  ],
  "morning_sent": true,

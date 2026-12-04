@@ -3520,30 +3520,44 @@
   "breaking": false,
   "first_seen": "2026-12-04T12:52:14+00:00",
   "headlines": [
-   "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking"
+   "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking",
+   "'Scene From Titanic': Cheese Barge Sinks During Lunch",
+   "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T12:52:14+00:00",
+  "last_seen": "2026-12-04T16:26:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmNHZDgtR2RIYy1oV2I4SFRfMUJQemRJMUpVckRTa3BkTjFnWFBqaVhGMmxvSUcwQldjNU1WUzd3NFBDOTFDRTI2UXY2QXVzMTAyb2FtSDFsUVhIamFITEhkR083WG5ZWXlDWUl4RTNnM3RLbmlDMllMM2diSTRHNTZwazdWdDJxWDd4MzdmOElBSmtUa19NUVg5TzZKOUtLZVE?oc=5",
-   "published": "2026-12-04T12:43:38+00:00",
-   "title": "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNJZlZ5WF9SYUZfVnV3YWxSNkVDX2hFTTJpNG9QVlZpMGRVRE5uZzRUelhaWWVrVEdIMTE1eUhQRVN1T0NkeXFkZllRYXY2ci12TVpYRFZrbG9mOE5ldFI1RzNvRy0yNWViMlV6Znk3MG81WVk4SlZKMGp5NXJLN1dWcWZLNjRtSU10Z0YzRzB6SmFXeDhVTHJoZl9CTndISkpWSE5pZjVOT1ZNaGRZWlplM0hRYWfSAbwBQVVfeXFMUElRa3JkWFE5MFowY1gweEQzcFREaEFGdl9Ta0FGNVRQN2tac0dlNFRrMVRUT0xxZ2d2Z0hMVDF2N0M1ZERlQ1BOakxGR0ZhSk9PNVNSOVZoYTVDUkY3cTJuQ0NvdWZkUVpqWVp6dklaUE5YVVlaUEhTczIwS3pVTzJ5UWFrMmYxa3RHSV9YdWkyNzdOY3VjTmxoU0dxM1BTNW9vdGw5WWVSYXJiU0N3UkhwTDZoZ3pudXp5Skc?oc=5",
+   "published": "2026-12-04T16:13:48+00:00",
+   "title": "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service"
   },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmNHZDgtR2RIYy1oV2I4SFRfMUJQemRJMUpVckRTa3BkTjFnWFBqaVhGMmxvSUcwQldjNU1WUzd3NFBDOTFDRTI2UXY2QXVzMTAyb2FtSDFsUVhIamFITEhkR083WG5ZWXlDWUl4RTNnM3RLbmlDMllMM2diSTRHNTZwazdWdDJxWDd4MzdmOElBSmtUa19NUVg5TzZKOUtLZVE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa0tKM0hwbGFsVkswTnV0dDRINDNzb3NjcV91NngtYWVzUjY5RHhTSVdXdUZ6RUdTaW1TNTNjaDNLRUFZNm9IVGo3RXp4SEUxVWdiYWRrTFVGbGZkTEdGTElQMnhKZTk2Zy00WlJsRGJBdWgtYy03LV9GQUpRYVVZWXZGTXJzRklGS1JlRU9sTngzbERnUXc?oc=5",
   "names": [],
-  "one_line": "The Cheese Barge in London's Paddington has reopened following a previous listing incident.",
+  "one_line": "The famous Cheese Barge in London's Paddington begins to sink during lunch service, prompting diners to evacuate.",
   "recent": [
    {
     "published": "2026-12-04T12:43:38+00:00",
     "source": "The Caterer",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T16:13:00+00:00",
+    "source": "Newser",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T16:13:48+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 50,
   "sources": [
-   "The Caterer"
+   "The Caterer",
+   "Newser",
+   "Daily Mail"
   ],
-  "title": "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking",
+  "title": "'Scene From Titanic': Cheese Barge Sinks During Lunch",
   "topic": "Cheese Barge London reopening",
   "us": false
  },
@@ -4792,6 +4806,39 @@
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
+  "us": true
+ },
+ "dallas-airport-ipad-thief-caught": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T16:26:48+00:00",
+  "headlines": [
+   "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T16:26:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVAwcWhyczYwajRkc19fcnhLT2R1N2FYRTg0NG1pQ1g4a0VTYnEtRGJJWEhPYk5ndk5UdkZSLUNzdFlIeFBnQTduT1VYdGt4Q3NwRlpDQnNmWTVKNmRla0I4SThweWl2SWgxVEF2Q3NIYnRqM1EzS3hwRVJxYlhCd1NjUEU4WjJqOVZKdDJGSTJDNk1XUi02cFpIX25LSS1MQUM1X0NlQU1XWDBOUHl6N2dTdk90VXVNM0ZSZ2VxTEQ?oc=5",
+   "published": "2026-12-04T15:36:58+00:00",
+   "title": "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVAwcWhyczYwajRkc19fcnhLT2R1N2FYRTg0NG1pQ1g4a0VTYnEtRGJJWEhPYk5ndk5UdkZSLUNzdFlIeFBnQTduT1VYdGt4Q3NwRlpDQnNmWTVKNmRla0I4SThweWl2SWgxVEF2Q3NIYnRqM1EzS3hwRVJxYlhCd1NjUEU4WjJqOVZKdDJGSTJDNk1XUi02cFpIX25LSS1MQUM1X0NlQU1XWDBOUHl6N2dTdk90VXVNM0ZSZ2VxTEQ?oc=5",
+  "names": [],
+  "one_line": "A passenger catches an alleged iPad thief at Dallas airport using tracking technology.",
+  "recent": [
+   {
+    "published": "2026-12-04T15:36:58+00:00",
+    "source": "De Último Minuto",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "De Último Minuto"
+  ],
+  "title": "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology",
+  "topic": "Airport iPad theft arrest",
   "us": true
  },
  "damen-colombian-frigate": {
@@ -11190,6 +11237,39 @@
   ],
   "title": "NTSB details cause behind 2025 crane barge collision with powerlines near Louisville",
   "topic": "NTSB report on Louisville crane barge collision",
+  "us": true
+ },
+ "lumberton-robbery-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T16:26:48+00:00",
+  "headlines": [
+   "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T16:26:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbDQxTHh2STB0eEFzSmd5TV9YTDZPUU05OHNSa2JsbTJmbHJyYmJOM0lOMVpGUFIwQWUzWG9vTUFXT2dUWU9SR2FCSG94M1VkaGt3UTFTWlduaWk0NjFvRjVUNTBNUm9ENkZNRHotdTZMX2hxRERIcmRkTXMzaEVaaG9adktKUWhFc2xfWnlWc1NyWXk4QjJLWHhOWl9INkstY3d1THYwUmF3cGN3OVRWaHJHb1dxYWRobDJEM0FoX1BpQjlkczVOMlpIajFidW5Mb0lrWVdXQTVQcVZ2YktEQXJNYldXbWJLODZkWjZDWUJoWXU1bE5uRXJNZG1hUzgxaUtlN21aMTV4OThUV09jbzU1TDNadUFhSHU4eF9aWFA?oc=5",
+   "published": "2026-12-04T16:20:24+00:00",
+   "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbDQxTHh2STB0eEFzSmd5TV9YTDZPUU05OHNSa2JsbTJmbHJyYmJOM0lOMVpGUFIwQWUzWG9vTUFXT2dUWU9SR2FCSG94M1VkaGt3UTFTWlduaWk0NjFvRjVUNTBNUm9ENkZNRHotdTZMX2hxRERIcmRkTXMzaEVaaG9adktKUWhFc2xfWnlWc1NyWXk4QjJLWHhOWl9INkstY3d1THYwUmF3cGN3OVRWaHJHb1dxYWRobDJEM0FoX1BpQjlkczVOMlpIajFidW5Mb0lrWVdXQTVQcVZ2YktEQXJNYldXbWJLODZkWjZDWUJoWXU1bE5uRXJNZG1hUzgxaUtlN21aMTV4OThUV09jbzU1TDNadUFhSHU4eF9aWFA?oc=5",
+  "names": [],
+  "one_line": "A robbery suspect from a Lumberton 7-Eleven is subsequently arrested in Whiteville.",
+  "recent": [
+   {
+    "published": "2026-12-04T16:20:24+00:00",
+    "source": "WPDE",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "WPDE"
+  ],
+  "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville",
+  "topic": "Robbery suspect arrest",
   "us": true
  },
  "lummi-island-ferry-boat-fire": {
@@ -17865,6 +17945,41 @@
   ],
   "title": "Springfield Homes Selling Faster Than Nearly Anywhere in Greater Philadelphia",
   "topic": "Springfield housing market",
+  "us": true
+ },
+ "sr71-refueling-tanker-collision-1970": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T16:26:48+00:00",
+  "headlines": [
+   "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T16:26:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelp1WDFHTUNBXy1abVhFZXNmeUpoc2lubGlXRjl4bmJfZ3Rwb1BUT3ZHVzlMLXRFYlJQdzczNHBBS210YVNtckFJZVRWdU1hS29KbXZGamhKeEpYY2dweUlEVktiamxaRzRpR1hQNmV2Uk92aU1TbnUzZzNZek5LSklNRVdrYW14b3NNTklQdUVtMlpwX1U0OG9jWEVYOUZMU2NNdW9BUFFWalUzTDBUdHBsT1NjN2RMaVY3b3ljN3M0VU1hUUc2Y3RIYTc0UmtVYUJmQWdSN1FDLV9GcXhlN3NnWQ?oc=5",
+   "published": "2026-12-04T16:15:59+00:00",
+   "title": "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelp1WDFHTUNBXy1abVhFZXNmeUpoc2lubGlXRjl4bmJfZ3Rwb1BUT3ZHVzlMLXRFYlJQdzczNHBBS210YVNtckFJZVRWdU1hS29KbXZGamhKeEpYY2dweUlEVktiamxaRzRpR1hQNmV2Uk92aU1TbnUzZzNZek5LSklNRVdrYW14b3NNTklQdUVtMlpwX1U0OG9jWEVYOUZMU2NNdW9BUFFWalUzTDBUdHBsT1NjN2RMaVY3b3ljN3M0VU1hUUc2Y3RIYTc0UmtVYUJmQWdSN1FDLV9GcXhlN3NnWQ?oc=5",
+  "names": [
+   "SR-71 Blackbird"
+  ],
+  "one_line": "A historical retrospective details a 1970 mid-air collision between an SR-71 Blackbird and a refueling tanker near El Paso.",
+  "recent": [
+   {
+    "published": "2026-12-04T16:15:59+00:00",
+    "source": "19FortyFive",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "19FortyFive"
+  ],
+  "title": "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed",
+  "topic": "SR-71 and tanker collision",
   "us": true
  },
  "sri-lanka-arrests-indian-fishermen": {
