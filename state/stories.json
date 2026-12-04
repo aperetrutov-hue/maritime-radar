@@ -5892,28 +5892,61 @@
   "topic": "Homicide alleged in Filo Jet sinking",
   "us": false
  },
+ "fincantieri-albania-naval-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T09:28:48+00:00",
+  "headlines": [
+   "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T09:28:48+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/fincantieri-strikes-m-deal-build-naval-544794",
+   "published": "2026-12-04T08:45:20+00:00",
+   "title": "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania"
+  },
+  "link": "https://www.marinelink.com/news/fincantieri-strikes-m-deal-build-naval-544794",
+  "names": [],
+  "one_line": "Fincantieri has signed a $130 million contract with Albania's Ministry of Defense to design and build a new naval vessel.",
+  "recent": [
+   {
+    "published": "2026-12-04T08:45:20+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania",
+  "topic": "Fincantieri builds Albanian naval vessel",
+  "us": false
+ },
  "firefighter-man-overboard-footage-quest": {
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T23:54:37+00:00",
+  "brk_at": "2026-12-04T09:28:48+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Who was Leo Conlon? The Savannah firefighter lost from Allure of the Seas, and why his wife wants the footage",
    "Leo Conlon: Wife seeks answers after cruise ship disappearance",
    "Who was Leo Conlon? Georgia firefighter dies after falling overboard on Royal Caribbean cruise to the Baha",
    "Can a family see cruise ship security footage? What the law says after Leo Conlon went overboard",
    "Savannah Firefighter Leo Conlon Dies After Falling Overboard on Family Cruise; Wife Seeks Answers",
-   "Royal Caribbean Cruise: Wife Demands Answers Over Leo Conlon"
+   "Royal Caribbean Cruise: Wife Demands Answers Over Leo Conlon",
+   "Firefighter dad dies after after plunging from cruise ship on family holiday"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T04:48:05+00:00",
+  "last_seen": "2026-12-04T09:28:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSU5rUzZuNHE2d0hiY3d4WnlpYUFZZjZ1XzdzVUlvbHNoaWdlUGhYeDFXb0w3TDJiblU0ZjFiY3NiVzBMWWl4bkEteEhZUUFrenlDUmVIXzBtZFpJeWQwd2Vka3ZLV3lsRGlsOXdKdG0ydlpqVG5FR0VIblJrQzhiWXJBTHdhd2M?oc=5",
-   "published": "2026-12-04T04:08:49+00:00",
-   "title": "Royal Caribbean Cruise: Wife Demands Answers Over Leo Conlon"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTVXWWx6clNEdGxwOVVXMjBXZVRWOUkyak5JN2FJU2k2a2N5RGdBTjJ0VjBZWEtpNTAtVFY3b3ZiX3c5WlhEcmZVQUVfVmtwdi1Jd1NLSWJaaGlYdE9aOVk2cEFQc0RlNGZKMzR1UGVidHF3d01zQVBiakctQmRRTVY4d0MxX1o2eXdRMVZSWEFhZ1Vx0gGaAUFVX3lxTFByZ2ZORzZPc3hBTU9zdFcyZ3prS1ZsXzRUM0NkcGZQUmp5WDhUMWc3Z2pqSF8ySlNEa0FjVGhmaE1qUWYtTXY2SGVKSjFCNDZTXzMyWV9zZVVaWUxqVDJvblNRSUE4YWoza0xZYWZxdnZQMk5UeWdIZUZxbV9zRWtOcTc3ZXNPMnF5Wm5GZm91Q0owUC0xS2sxaUE?oc=5",
+   "published": "2026-12-04T08:54:00+00:00",
+   "title": "Firefighter dad dies after after plunging from cruise ship on family holiday"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -5921,11 +5954,6 @@
   ],
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
-   {
-    "published": "2026-12-03T19:46:00+00:00",
-    "source": "WTOC",
-    "trade": false
-   },
    {
     "published": "2026-12-03T22:08:00+00:00",
     "source": "SuaraGarut.ID",
@@ -5962,11 +5990,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-03T17:23:01+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T00:31:00+00:00",
     "source": "WEAU",
     "trade": false
@@ -5979,11 +6002,6 @@
    {
     "published": "2026-12-04T00:31:00+00:00",
     "source": "WKYT",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T21:20:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
@@ -6020,6 +6038,11 @@
     "published": "2026-12-04T04:08:49+00:00",
     "source": "UKNIP",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T08:54:00+00:00",
+    "source": "Daily Record",
+    "trade": false
    }
   ],
   "score": 95,
@@ -6049,7 +6072,8 @@
    "Nacionale",
    "UKNIP",
    "The Economic Times",
-   "Yahoo News UK"
+   "Yahoo News UK",
+   "Daily Record"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -6572,14 +6596,15 @@
   "eff": 25,
   "first_seen": "2026-12-04T02:23:06+00:00",
   "headlines": [
-   "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary"
+   "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary",
+   "Piriou Books Order for Wind-Assisted Southern Ocean Fishing Vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T02:23:06+00:00",
+  "last_seen": "2026-12-04T09:28:48+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/fishing/catching/longlining/french-yard-to-build-longliner-with-wind-assist-propulsion-for-reunimer-subsidiary",
-   "published": "2026-12-04T01:48:59+00:00",
-   "title": "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary"
+   "link": "https://www.marinelink.com/news/piriou-books-order-windassisted-southern-544796",
+   "published": "2026-12-04T09:08:54+00:00",
+   "title": "Piriou Books Order for Wind-Assisted Southern Ocean Fishing Vessel"
   },
   "link": "https://www.bairdmaritime.com/fishing/catching/longlining/french-yard-to-build-longliner-with-wind-assist-propulsion-for-reunimer-subsidiary",
   "names": [],
@@ -6589,11 +6614,17 @@
     "published": "2026-12-04T01:48:59+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T09:08:54+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "MarineLink"
   ],
   "title": "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary",
   "topic": "Wind-assist longliner ship build",
@@ -7364,6 +7395,39 @@
   "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
   "topic": "Highway 18-wheeler crash in Gregg County",
   "us": true
+ },
+ "gulei-petrochemical-tug-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T09:28:48+00:00",
+  "headlines": [
+   "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T09:28:48+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/zhenjiang-delivers-gulei-firefighting-tug",
+   "published": "2026-12-04T08:53:03+00:00",
+   "title": "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal"
+  },
+  "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/zhenjiang-delivers-gulei-firefighting-tug",
+  "names": [],
+  "one_line": "A new firefighting and oil spill response tug has been delivered to operate at China's Gulei petrochemical terminal.",
+  "recent": [
+   {
+    "published": "2026-12-04T08:53:03+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal",
+  "topic": "New firefighting tug for Gulei",
+  "us": false
  },
  "gulf-of-finland-wreck-survey": {
   "alerted": null,
@@ -13457,6 +13521,39 @@
   "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more",
   "topic": "Philadelphia pickpocket ring suspects",
   "us": true
+ },
+ "pil-b-class-newbuild-christening": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T09:28:48+00:00",
+  "headlines": [
+   "Pacific International Lines christens 9,000TEU dual-fuel newbuild"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T09:28:48+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/boxships/pil-names-kota-berjaya-shanghai",
+   "published": "2026-12-04T09:22:21+00:00",
+   "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/boxships/pil-names-kota-berjaya-shanghai",
+  "names": [],
+  "one_line": "Pacific International Lines has christened its first 9,000TEU dual-fuel newbuild designed for the Asia-West Africa network.",
+  "recent": [
+   {
+    "published": "2026-12-04T09:22:21+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild",
+  "topic": "PIL dual-fuel newbuild christened",
+  "us": false
  },
  "polar-star-antarctic-mission": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 41,
  "alerts": [],
  "blocked": [
   {
@@ -979,6 +979,41 @@
    "score": 15,
    "story": "gregg-county-i20-crash",
    "title": "WATCH VIRAL VIDEO: Man in Green Jacket Suspected of Stealing Truck Accident Victim’s Phone on Busy Jakarta Flyover as Rescue Efforts Continue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gulei-petrochemical-tug-delivery",
+   "title": "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fincantieri-albania-naval-vessel",
+   "title": "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter dad dies after after plunging from cruise ship on family holiday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "french-yard-wind-assist-longliner",
+   "title": "Piriou Books Order for Wind-Assisted Southern Ocean Fishing Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pil-b-class-newbuild-christening",
+   "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild",
    "us": false
   }
  ],
