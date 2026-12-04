@@ -386,33 +386,35 @@
   "us": true
  },
  "american-heritage-new-orleans": {
-  "alerted": null,
+  "alerted": "2026-12-04T11:54:10+00:00",
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T11:54:10+00:00",
+  "brk_score": 100,
   "eff": 95,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "New Orleans Honors Rescuers After Mississippi River Collision",
    "Attorney representing Lackawanna County survivors of New Orleans riverboat crash discusses lawsuit",
    "Mobile riverboat captain recounts rescue of hundreds",
    "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says",
    "American Heritage captain receives service medal from Marad's Carmel",
-   "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage"
+   "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage",
+   "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-04T11:15:25+00:00",
+  "last_seen": "2026-12-04T11:54:10+00:00",
   "latest": {
    "link": "https://cruiseindustrynews.com/cruise-news/2026/12/coast-guard-has-removed-29000-gallons-from-the-capsized-american-heritage/",
    "published": "2026-12-04T11:13:03+00:00",
    "title": "Coast Guard Has Removed 29,000 Gallons From the Capsized American Heritage"
   },
-  "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNYVRFX1U0aWxOakNPQS11OWF5RHhwclhYUlc1NzN6WVZTdFhPUnlibURfY2NFT0IxN0k3VGwzeHN1NzBGdnpWUG9pMndiT3h1YjR0S2xFQkVkZzZTNXRxc0RnQjBRdFJHcHQycnJidnlRTG5vb3BTcEMwTjVJTGhkX1NoUTd0clBldDV2eWtJT200cWoyUFNFcklZLWF5Ql9oT2MtZHkzcUwtNHBHQ1NVRzRhR1EyZW9vQmZ5S0s0YVBiWTcwT1BXenBxTkdOdEc5WnRkUkdmZ2VkdkdBOXhESXdvdlFzT2ExQkk0M2lvRElwZEh0VEczVFVvUU1meDFLeXdZYXpMUkZQc3p4M2gtM3gxOU9xdlEwalFjTjVzczhna0RnMGpUbEYzTU9nMHdScGxwWFNsOFgwOFNnYzd0YnR5V1hXVFlyLXY0dWhrNFVMVHZTdUN3N2k2X2VsZjZNaWkxczdlM0wySFdTaTRPTkRQWWppa09STFM1TzFraVhQRXY1OWpSMUtzYm5ETzhyRWdaNEU0ZkNZN19T?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
    "American Heritage",
    "Atlantic Asphalt",
    "Carmel"
   ],
-  "one_line": "The NTSB revealed that a tanker's rudder became stuck just minutes before it collided with a riverboat in New Orleans.",
+  "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
   "recent": [
    {
     "published": "2026-12-04T00:16:54+00:00",
@@ -423,9 +425,14 @@
     "published": "2026-12-04T11:13:03+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-04T10:27:19+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
    }
   ],
-  "score": 95,
+  "score": 100,
   "sources": [
    "EMS1",
    "Indiana Gazette Online",
@@ -436,10 +443,11 @@
    "Lagniappe Daily",
    "KEYE",
    "WorkBoat",
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "ABC News - Breaking News, Latest News and Videos"
   ],
   "started": "2026-11-13T08:00:00+00:00",
-  "title": "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says",
+  "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
   "topic": "American Heritage collision, New Orleans",
   "us": true
  },
@@ -542,6 +550,41 @@
   ],
   "title": "American Cruise Lines retires American West paddlewheeler",
   "topic": "American West paddlewheeler retirement",
+  "us": true
+ },
+ "american-west-retirement": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T11:54:10+00:00",
+  "headlines": [
+   "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T11:54:10+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
+   "published": "2026-12-04T11:54:10+00:00",
+   "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service"
+  },
+  "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
+  "names": [
+   "American West"
+  ],
+  "one_line": "American Cruise Lines officially retires the paddlewheeler American West after more than three decades of service.",
+  "recent": [
+   {
+    "published": "2026-12-04T11:54:10+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
+  "topic": "American Cruise Lines retires paddlewheeler",
   "us": true
  },
  "amtrak-airo-trains-upgrade": {
@@ -3022,12 +3065,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 70,
+    "hours": 71,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 149354
+    "views": 149375
    }
   ]
  },
@@ -6631,21 +6674,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 181,
+    "hours": 182,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 250647
+    "views": 250681
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 135,
+    "hours": 136,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 39.6,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 130410
+    "views": 130470
    }
   ]
  },
@@ -8620,12 +8663,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 212,
+    "hours": 213,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 96924
+    "views": 97005
    }
   ]
  },
@@ -8803,12 +8846,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 116,
+    "hours": 117,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 13.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 249348
+    "views": 249541
    }
   ]
  },
@@ -11314,12 +11357,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 203,
+    "hours": 204,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.6,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1463743
+    "views": 1464328
    }
   ]
  },
@@ -14932,6 +14975,55 @@
   "topic": "Rodney Scott barbecue in Australia",
   "us": true
  },
+ "romania-cargo-tanker-collision": {
+  "alerted": "2026-12-04T11:54:10+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T11:54:10+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-04T11:54:10+00:00",
+  "headlines": [
+   "Maize ship, sunflower oil tanker collide off Romania",
+   "Romania says two ships carrying maize, sunflower oil collided off its coast",
+   "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T11:54:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
+   "published": "2026-12-04T11:48:34+00:00",
+   "title": "Maize ship, sunflower oil tanker collide off Romania"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
+  "names": [],
+  "one_line": "A ship carrying maize and a sunflower oil tanker collide off the coast of Romania.",
+  "recent": [
+   {
+    "published": "2026-12-04T11:48:34+00:00",
+    "source": "Egyptian Gazette",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T11:34:06+00:00",
+    "source": "Internazionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T11:34:15+00:00",
+    "source": "Informat.ro",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Egyptian Gazette",
+   "Internazionale",
+   "Informat.ro"
+  ],
+  "title": "Maize ship, sunflower oil tanker collide off Romania",
+  "topic": "Maize ship and tanker collision off Romania",
+  "us": false
+ },
  "rosatom-nuclear-icebreakers-winter-trials": {
   "alerted": null,
   "big_sent": false,
@@ -15173,12 +15265,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 62,
+    "hours": 63,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 117496
+    "views": 117596
    }
   ]
  },
@@ -16066,12 +16158,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 167,
+    "hours": 168,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 283496
+    "views": 283666
    }
   ]
  },
@@ -18145,19 +18237,19 @@
   "eff": 45,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "Records Error Keeps Sailor on Titanic Victims List",
    "Sailor Listed Dead For 114 Years After Titanic Sinking Was Actually In Pub Drinking Beer",
    "Chilling 'Final Destination' parallel: 114 years later, truth emerges about Titanic 'victim' who missed the ship, only to die 14 months later",
    "The Titanic 'victim' from Southampton who was not on board",
    "The Titanic 'victim' who was not on board",
-   "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage"
+   "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage",
+   "Survived Titanic because he was at a pub..."
   ],
   "hot": null,
-  "last_seen": "2026-12-04T07:32:32+00:00",
+  "last_seen": "2026-12-04T11:54:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWllZZ2V6RzhXR1lPRWVYNXlpMGdBejI4el9WVElDSEc2UlpJVnp3SHdmY0dJVU05MnRtcWh3cGhHUEJBU1FtYzhIYjhGSXlVVGF5RTltM0o0QVdXRG10R1NiejZpQ3ZQT21uTEdLZ3F3WHY1OVlsZUQxZFJwOGlFN1JmV0ZKRWRsNHp2aVo0T2hPdGVULW1ESHBtNnNrRWt3a3pIQWVIbWJGNW9HM29CZjVlVmJYcjRnb25aRUtZY2JkYnp4Y2liQm1sZXAxUXfSAdQBQVVfeXFMTzJ6dFJGZXlycWhXZmVVTEl2Q3d5LUN4TDRoM3k2NWlLdFVyamgzWUxnS3ctcVFxSV9vMExoTmFvZTJ0TFZBZExQRHVXU2FpQURmdzhFSnJwWUQ4dVcxU1Rfa1Nna2xUMjJRaG1RQkprTFFQSXJ2Tks4LUZId0cxMm85WU5UME1fYmQ0QmVIZEtZR2ZxVGVhQmdPRUlXVUZZVlFQRnE3dEhlUmJpamc2S3Fib2t6akN6bzBRd0tJWU9heDQxbk0xbzZlTzhKNHhrc2lJOXQ?oc=5",
-   "published": "2026-12-04T06:51:51+00:00",
-   "title": "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFFLUC1UazBWc3lpdjlvWlA2Z0hJMDQ3LXJvUVJHNTV4SkF3aDRIV0l3X2l0WlZ3VjByaTZ5NnJ2SVZqdHp2WHc2QUJQekkzVnVxVzU3OXM0UXYxbWduWEpaVVNFcXVwNTFpOWZyMmlMcFcxeXZoVEpyMDlfdFRORTlYdlFIQXg2aTFkaURKajNHeDYycUMtVHJJMEo4a3p3UVdIYTRSVmoxcGxRODVkMlg5X21YLXVHSXdWUWV2R3k3ZWtoNXc?oc=5",
+   "published": "2026-12-04T11:40:03+00:00",
+   "title": "Survived Titanic because he was at a pub..."
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
@@ -18187,6 +18279,11 @@
     "published": "2026-12-04T06:51:51+00:00",
     "source": "Asianet Newsable",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T11:40:03+00:00",
+    "source": "Rediff.com",
+    "trade": false
    }
   ],
   "score": 45,
@@ -18201,7 +18298,8 @@
    "WION",
    "BBC",
    "Yahoo",
-   "Asianet Newsable"
+   "Asianet Newsable",
+   "Rediff.com"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
@@ -20620,7 +20718,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 20,
+    "hours": 21,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.0,

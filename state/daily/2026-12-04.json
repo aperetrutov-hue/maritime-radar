@@ -1,6 +1,21 @@
 {
- "ai_calls": 53,
- "alerts": [],
+ "ai_calls": 54,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
+   "story": "american-heritage-new-orleans",
+   "time": "2026-12-04T11:54:10+00:00",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+   "topic": "American Heritage collision, New Orleans"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlNKSGZWRjVDaGxROGxMMDlRVHZFS1loWXBlR3MtQ3EzZFRISkFNeWh3S0hoV1hpSkg5TTVFeDFVeG02ZEhsYm5nbWhlRHpLSFYyS05KWmV1WW1WMm4tX0ZIOGY1ajNIaHlBN2lTaW5RM1hwX2dicVM2bGR0aDVncGg5Z0VIb0hpQnM5MUYxd25meUZSUTBtTjZydUJUbHdPaWowblpadVdzamNMREF6UmVSb0N4WnZGWTBpWTZRcnhPOWszWFllX0g0VWhIZzRzOW5Hdw?oc=5",
+   "story": "romania-cargo-tanker-collision",
+   "time": "2026-12-04T11:54:10+00:00",
+   "title": "Romania says two ships carrying maize, sunflower oil collided off its coast",
+   "topic": "Maize ship and tanker collision off Romania"
+  }
+ ],
  "blocked": [
   {
    "conf": 75,
@@ -1328,6 +1343,48 @@
    "story": "mol-twin-sail-lng-carrier",
    "title": "AET Unveils Hybrid-Electric Lightering Vessel Innovator",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "american-heritage-new-orleans",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "romania-cargo-tanker-collision",
+   "title": "Maize ship, sunflower oil tanker collide off Romania",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "romania-cargo-tanker-collision",
+   "title": "Romania says two ships carrying maize, sunflower oil collided off its coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "romania-cargo-tanker-collision",
+   "title": "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Survived Titanic because he was at a pub...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "american-west-retirement",
+   "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
+   "us": true
   }
  ],
  "morning_sent": true,
