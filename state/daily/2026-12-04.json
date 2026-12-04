@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 68,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -1662,6 +1662,69 @@
    "story": "highway-17-hit-and-run-arrest",
    "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Alleged Titanic Victim Had Date With a Different Fate—the Pub",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "corvus-energy-washington-ferry",
+   "title": "Corvus Energy to Supply Batteries for Washington State Ferries Hybrid-Electric Ferry",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard Seizes 19,195 Pounds of Cocaine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ss-united-states-reef",
+   "title": "Longtime Philly fixture, SS United States, becomes world's largest artificial reef",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "black-sea-ship-tanker-collision",
+   "title": "Ship holed after hitting tanker anchored in Black Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "WATCH | Capsized diesel tanker towed to mainland Spain for fuel extraction",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "emerge-belfast-titanic-slipways",
+   "title": "Emerge 2027 Moves To Belfast’s Titanic Slipways With Chris Stassy Announced As Saturday Headliner",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cuban Government Details Handling of Recovered Cargo and Provides Updates on Artemisa Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "eetha-film-review",
+   "title": "Eetha Review: Shraddha Kapoor Delivers An Honest Performance But She Can’t Save This Sinking Ship!",
+   "us": false
   }
  ],
  "morning_sent": true,

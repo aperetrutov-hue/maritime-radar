@@ -1677,6 +1677,41 @@
   "topic": "Mysterious capsized ship in Black Sea",
   "us": false
  },
+ "black-sea-ship-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T14:19:17+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-04T14:19:17+00:00",
+  "headlines": [
+   "Ship holed after hitting tanker anchored in Black Sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:19:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWdzZnBuLXpSNk1PeFFKZlZ1RUxtZVpGeUF3TlYzcXh1QWZVcE5lT1dpRjVtbnZaaFVKbTlRUHNEcUE5MGJWdmxUQnhqZzR5aWNVeXpVWXR1Ulh6Y0xtaGdHclJqSThhd3NEakZqd252MnlzX3JNZnVBNWt2N2dMcmlLYkFPNlZsaHU0UDV2V2t6LWxkakY2TWR5Sk5JbnJqeUtILXYtb2gxU1E?oc=5",
+   "published": "2026-12-04T14:10:28+00:00",
+   "title": "Ship holed after hitting tanker anchored in Black Sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWdzZnBuLXpSNk1PeFFKZlZ1RUxtZVpGeUF3TlYzcXh1QWZVcE5lT1dpRjVtbnZaaFVKbTlRUHNEcUE5MGJWdmxUQnhqZzR5aWNVeXpVWXR1Ulh6Y0xtaGdHclJqSThhd3NEakZqd252MnlzX3JNZnVBNWt2N2dMcmlLYkFPNlZsaHU0UDV2V2t6LWxkakY2TWR5Sk5JbnJqeUtILXYtb2gxU1E?oc=5",
+  "names": [],
+  "one_line": "A cargo ship was holed after hitting an anchored tanker in the Black Sea.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:10:28+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Ship holed after hitting tanker anchored in Black Sea",
+  "topic": "Ship and tanker collision in Black Sea",
+  "us": false
+ },
  "boat-rage-vessel-hopping-conviction": {
   "alerted": null,
   "big_sent": false,
@@ -2515,19 +2550,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock",
    "Capsized fuel vessel Med Emre reaches Cartagena port",
    "Coast Guard Completes Lightering of Capsized Vessel",
    "Capsized diesel tanker towed to mainland Spain for fuel extraction",
    "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port",
-   "Capsized oil tanker towed back to port in Spain"
+   "Capsized oil tanker towed back to port in Spain",
+   "WATCH | Capsized diesel tanker towed to mainland Spain for fuel extraction"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T13:50:13+00:00",
+  "last_seen": "2026-12-04T14:19:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWlRZkE0c3oyU1h5SVpXbUt3RTZGSFRyYXpsUjdVSjJaR3lZajVCTGFtWGhHQTBUZnl1TXNMdl9zR0pGMVpHRGxiQkV1MFZvelpvdW1BRDY4ZjdzcDZINkJCWUN6d3N0SU9JWE5rZ0lQQUNqYndPVnlxbUE0a1NFR0s0YjhnQnM?oc=5",
-   "published": "2026-12-04T13:29:20+00:00",
-   "title": "Capsized oil tanker towed back to port in Spain"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUVnY3BoQi1DOFMtSTIxMXVYN3YyZ1I0NUl1MzVvRXdhSGttNGlXUXpDNmJpdmMxWWZuSjdVbXZ3UUUxSnFCU3JiNjFKc242U1I0V0o2c242dWhhR2VZNDhTTklOVHd0OGNSSFlRel9DNU9UNzEyT0Njd1BFZHJOWUVoemthV1N2QU1rY09ycU1YSVlzWFRaOFVjT0JfVHhLMEhpZUpoazlmVXAwMHBwS3FzLWRMUTJ5MlZGVHdUcmY?oc=5",
+   "published": "2026-12-04T14:06:49+00:00",
+   "title": "WATCH | Capsized diesel tanker towed to mainland Spain for fuel extraction"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -2569,6 +2604,11 @@
     "published": "2026-12-04T13:29:20+00:00",
     "source": "The Local Spain",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T14:06:49+00:00",
+    "source": "TimesLIVE",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2587,7 +2627,8 @@
    "Wisevoter",
    "StreetInsider",
    "Marine Insight",
-   "The Local Spain"
+   "The Local Spain",
+   "TimesLIVE"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -3636,6 +3677,39 @@
   "topic": "Wärtsilä hybrid systems for CMA CGM",
   "us": false
  },
+ "coast-guard-cocaine-seizure-19000": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:19:17+00:00",
+  "headlines": [
+   "Coast Guard Seizes 19,195 Pounds of Cocaine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:19:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhoQTBZYnJSem11RWdubWd6MGUzRXZCYkF1bUxLTVZWSnQ1UEltNVdFYUtHLW0wR1J1Q19IV0NqY0xzdTZnbC1NdmVrN2RmVDZMdE5KRXQ3N3dKanN5VGIzUWdLcHlUMWJVZllMMy1SQnZFMUZmQVNveUpZT2ZsVy1hY0R4aFBJdmdPY2VWVmptSFU?oc=5",
+   "published": "2026-12-04T13:52:00+00:00",
+   "title": "Coast Guard Seizes 19,195 Pounds of Cocaine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhoQTBZYnJSem11RWdubWd6MGUzRXZCYkF1bUxLTVZWSnQ1UEltNVdFYUtHLW0wR1J1Q19IV0NqY0xzdTZnbC1NdmVrN2RmVDZMdE5KRXQ3N3dKanN5VGIzUWdLcHlUMWJVZllMMy1SQnZFMUZmQVNveUpZT2ZsVy1hY0R4aFBJdmdPY2VWVmptSFU?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard seized over 19,000 pounds of cocaine in a maritime operation.",
+  "recent": [
+   {
+    "published": "2026-12-04T13:52:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Coast Guard Seizes 19,195 Pounds of Cocaine",
+  "topic": "Coast Guard drug seizure",
+  "us": true
+ },
  "coast-guard-detains-tanker-koyra": {
   "alerted": null,
   "big_sent": false,
@@ -4122,6 +4196,39 @@
   "title": "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom",
   "topic": "Ferry Texelstroom battery upgrade",
   "us": false
+ },
+ "corvus-energy-washington-ferry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:19:17+00:00",
+  "headlines": [
+   "Corvus Energy to Supply Batteries for Washington State Ferries Hybrid-Electric Ferry"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:19:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEhPei1lR2Z5N053QnVDLXhQanJLQ0U4bWpTWVNCV3A4UTZMNzhQWW1WVHNpOF9xVHZDNE14SG8zUHFpY0lINXNSQnZJbVlYVHNvUHR5THIxY21ZdG5qSVdubVFoeTFZZk4wWTVheXZvdy1RYjNGcjhjNHpxZlhfemRSUUVaZXM5NlNUdlVDcU85czBUQmhfWW1zQ21PM3RrX1BPQ3BCaGgzUWNSVE5LM3gwMERRSGNGdkU3RHY2anBNU28?oc=5",
+   "published": "2026-12-04T10:23:21+00:00",
+   "title": "Corvus Energy to Supply Batteries for Washington State Ferries Hybrid-Electric Ferry"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEhPei1lR2Z5N053QnVDLXhQanJLQ0U4bWpTWVNCV3A4UTZMNzhQWW1WVHNpOF9xVHZDNE14SG8zUHFpY0lINXNSQnZJbVlYVHNvUHR5THIxY21ZdG5qSVdubVFoeTFZZk4wWTVheXZvdy1RYjNGcjhjNHpxZlhfemRSUUVaZXM5NlNUdlVDcU85czBUQmhfWW1zQ21PM3RrX1BPQ3BCaGgzUWNSVE5LM3gwMERRSGNGdkU3RHY2anBNU28?oc=5",
+  "names": [],
+  "one_line": "Corvus Energy will supply batteries for Washington State Ferries hybrid-electric vessel.",
+  "recent": [
+   {
+    "published": "2026-12-04T10:23:21+00:00",
+    "source": "Ship & Bunker",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Ship & Bunker"
+  ],
+  "title": "Corvus Energy to Supply Batteries for Washington State Ferries Hybrid-Electric Ferry",
+  "topic": "Washington state ferry battery order",
+  "us": true
  },
  "costa-concordia": {
   "alerted": null,
@@ -5592,6 +5699,41 @@
   "topic": "EDT Offshore subsea vessel order",
   "us": false
  },
+ "eetha-film-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:19:17+00:00",
+  "headlines": [
+   "Eetha Review: Shraddha Kapoor Delivers An Honest Performance But She Can’t Save This Sinking Ship!"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:19:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXJHMTZXbGdyRHI1REd1TVJfSDBHa045am40MmN0M3JuWlBxVVVHQ1NsdGZwcURlRkdSLWZJZDRLc2E5TG8tV0NWSHhuM3pYMmpqbGlLQ0M4YW5YWHF1SnY5eUVfSDBjaHR0N3lPejlMNXZkSGRocF9JeGNFWU5xMmNZQ1lDQ2FidTN4RHVKT0V0MEhLSURQczZmYmQ5U1JZMXRKeHNXMWVQMFJLejNxMnpjcjBpY3N0Uk9n0gHAAUFVX3lxTE5wcC1wNVBuZE43WGJjYVlGWVpGMnBIYmVBc1V1blF4Q3BaVFRKc1VFUlB2N2p0NVRidW1INnlfRDFxYkRBeF9qaDNsVE9kekxkWmlkajNSVGFLcW91bERFZGYyRGtGbUtVV3p5bWF5X1Y1Tk1KUlJ1OXY1cFdXV0JMa1VQTmhsZS1DNlc0bUI2ZThEVEljM2ZlOUFWQmZsWEVwQTJ0UFMzYzIwS0wyRGVnTGUxdVoxMnZ6enZ1ZURqcQ?oc=5",
+   "published": "2026-12-04T12:27:28+00:00",
+   "title": "Eetha Review: Shraddha Kapoor Delivers An Honest Performance But She Can’t Save This Sinking Ship!"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXJHMTZXbGdyRHI1REd1TVJfSDBHa045am40MmN0M3JuWlBxVVVHQ1NsdGZwcURlRkdSLWZJZDRLc2E5TG8tV0NWSHhuM3pYMmpqbGlLQ0M4YW5YWHF1SnY5eUVfSDBjaHR0N3lPejlMNXZkSGRocF9JeGNFWU5xMmNZQ1lDQ2FidTN4RHVKT0V0MEhLSURQczZmYmQ5U1JZMXRKeHNXMWVQMFJLejNxMnpjcjBpY3N0Uk9n0gHAAUFVX3lxTE5wcC1wNVBuZE43WGJjYVlGWVpGMnBIYmVBc1V1blF4Q3BaVFRKc1VFUlB2N2p0NVRidW1INnlfRDFxYkRBeF9qaDNsVE9kekxkWmlkajNSVGFLcW91bERFZGYyRGtGbUtVV3p5bWF5X1Y1Tk1KUlJ1OXY1cFdXV0JMa1VQTmhsZS1DNlc0bUI2ZThEVEljM2ZlOUFWQmZsWEVwQTJ0UFMzYzIwS0wyRGVnTGUxdVoxMnZ6enZ1ZURqcQ?oc=5",
+  "names": [
+   "Shraddha Kapoor"
+  ],
+  "one_line": "A film review uses a sinking ship metaphor for a movie performance.",
+  "recent": [
+   {
+    "published": "2026-12-04T12:27:28+00:00",
+    "source": "Hauterrfly",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Hauterrfly"
+  ],
+  "title": "Eetha Review: Shraddha Kapoor Delivers An Honest Performance But She Can’t Save This Sinking Ship!",
+  "topic": "Film review metaphor",
+  "us": false
+ },
  "egypt-two-car-collision": {
   "alerted": null,
   "big_sent": false,
@@ -5680,14 +5822,15 @@
   "first_seen": "2026-12-04T13:21:13+00:00",
   "headlines": [
    "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
-   "Saturday headliner for EMERGE 2027 announced"
+   "Saturday headliner for EMERGE 2027 announced",
+   "Emerge 2027 Moves To Belfast’s Titanic Slipways With Chris Stassy Announced As Saturday Headliner"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
+  "last_seen": "2026-12-04T14:19:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGJVR19qUnptc1RhaWEtXzdHX1FLa19WS3ppdVR6ZnBJbGlEZ1lYdVdUVkNjcnlrdGFDc2VqWDFib20tcUhWcWVBaDR1cUthUHBreS1TbUZ2eWtpNUZYSXdYVExseFpBTVFwWDRNRWJaZlVQalFNUVR2NzB6SHBScVl3?oc=5",
-   "published": "2026-12-04T12:55:22+00:00",
-   "title": "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNjBVdFk0a2p5QnJ6LTlMQ2U4NzRZZGJvR0hpS0RicU1BX1o0YWMybWlMUmFEdWJpTW1kZHNXN3Z0bEZTcXRURzFLR19fSDh5R185THRQZDF2VnJ2VHVvcndLWGFmVGZ5d2NfVWZR?oc=5",
+   "published": "2026-12-04T14:12:19+00:00",
+   "title": "Emerge 2027 Moves To Belfast’s Titanic Slipways With Chris Stassy Announced As Saturday Headliner"
   },
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGJVR19qUnptc1RhaWEtXzdHX1FLa19WS3ppdVR6ZnBJbGlEZ1lYdVdUVkNjcnlrdGFDc2VqWDFib20tcUhWcWVBaDR1cUthUHBreS1TbUZ2eWtpNUZYSXdYVExseFpBTVFwWDRNRWJaZlVQalFNUVR2NzB6SHBScVl3?oc=5",
   "names": [
@@ -5704,12 +5847,18 @@
     "published": "2026-12-04T12:46:38+00:00",
     "source": "Rayo",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T14:12:19+00:00",
+    "source": "XS Noize",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "LoveBelfast",
-   "Rayo"
+   "Rayo",
+   "XS Noize"
   ],
   "title": "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
   "topic": "Emerge Belfast at Titanic Slipways",
@@ -16722,19 +16871,19 @@
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck Delivers Unexpected Goods to Crisis-Hit Cubans",
    "One dead and three missing in shipwreck off Cuba ᐉ News from Fakti.bg",
    "Shipwreck Brings Unexpected Windfall to Crisis-Hit Cubans",
    "International Media Highlights Cubans Scavenging Wreckage from Sunken Ship Near Artemisa",
    "Halima Ship Wreck: Cubans Scavenge Goods on Beaches",
-   "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa"
+   "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa",
+   "Cuban Government Details Handling of Recovered Cargo and Provides Updates on Artemisa Shipwreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
+  "last_seen": "2026-12-04T14:19:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXVfYVZKYW8xbTN5VkdiTnBzNzgyQl96cmZQdm16MmVqLVc5bUxCRGRRc29ZWm1oYXZGQWFnT3FqSDBtbXVrcTJ2ZTkzTFpTWXlzSUNEVGhVTEx6aWo0VHE5UDFBOW9KR1JZNWprZFRPcjd3cHhNRm9PdldweWlZV21jUWg3X3pNdzRSWTFNbGxHdVJWQ1h2aG54S3RGeDgyVVBqREdBd3NEdUk3RXJsWHJTQWtoR1ZjbXc?oc=5",
-   "published": "2026-12-04T13:07:34+00:00",
-   "title": "The Cuban regime explains what has happened with the recovered goods and offers new details about the shipwreck in Artemisa"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QbjVKVkR0RFpGT3NHRWJLSGtGbEF0b2RqbTFiTm5tRFFSTGFMeXRzdXNyc3YzREJ2bWFjdlVFY2h3UnVwd2w1a0FZSzNhZGN3cGVPY0d1ekQ?oc=5",
+   "published": "2026-12-04T14:03:45+00:00",
+   "title": "Cuban Government Details Handling of Recovered Cargo and Provides Updates on Artemisa Shipwreck"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
   "names": [],
@@ -16753,6 +16902,11 @@
    {
     "published": "2026-12-04T13:07:34+00:00",
     "source": "CiberCuba",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T14:03:45+00:00",
+    "source": "CubaHeadlines",
     "trade": false
    }
   ],
@@ -17512,19 +17666,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Divers plan to access SS United States reef as soon as Friday after 24-hour safety wait",
    "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef",
    "Opinion | The Great SS United States Lies in Davy Jones’s Locker",
    "Ocean liner is put to new use under water",
    "Video shows what could be oil rising from SS United States",
-   "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance"
+   "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance",
+   "Longtime Philly fixture, SS United States, becomes world's largest artificial reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-04T07:32:32+00:00",
+  "last_seen": "2026-12-04T14:19:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02c2ZHdjBLblhhTzhaMzZWUlM2Qk5uMl9EY0h1bGVtRDJENnRSZ0dsQ0xaQzZpRmZYeXN3STJfX1R4V21pNDdfTG1EMURRdDZ6aWFNRzMtMzVWUzlwWGdheWwtMkNzS3E2U25JWW9XbVJZZ1dJLXh3?oc=5",
-   "published": "2026-12-03T22:30:00+00:00",
-   "title": "Ocean liner is put to new use under water"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2lnb2szb29kUTEyVUI3aXFEM0xoTmVrYnhyU2lHWF9RSjFqeUZYeUs3ejk3ZXk1NUM4LWFFdFhLZUF3cjduLWEtRmZmZ3N2X1JQZC10Yk5WQTk3Y0R6SDdWVl9zZ3pHdzAwbXJxMmFGY2RKdEUyXzc3TTNWVnRpZWFJSmk5cE8xc1pJUi1LTG1CWWFzVE51bnRTclM5SVEtRWx1MXBwVkZfM01ZNG8tYnk2MVNDblk?oc=5",
+   "published": "2026-12-04T14:01:08+00:00",
+   "title": "Longtime Philly fixture, SS United States, becomes world's largest artificial reef"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -17533,13 +17687,8 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-03T22:30:00+00:00",
-    "source": "ShareAmerica (.gov)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T22:17:29+00:00",
-    "source": "NPR",
+    "published": "2026-12-04T14:01:08+00:00",
+    "source": "Drexel Triangle",
     "trade": false
    }
   ],
@@ -17551,7 +17700,8 @@
    "WSJ",
    "ShareAmerica (.gov)",
    "NPR",
-   "DeeperBlue.com"
+   "DeeperBlue.com",
+   "Drexel Triangle"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -18824,29 +18974,24 @@
   "eff": 45,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "Chilling 'Final Destination' parallel: 114 years later, truth emerges about Titanic 'victim' who missed the ship, only to die 14 months later",
    "The Titanic 'victim' from Southampton who was not on board",
    "The Titanic 'victim' who was not on board",
    "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage",
    "Survived Titanic because he was at a pub...",
-   "Titanic victim list may need revision after 114 years: stoker never boarded ship"
+   "Titanic victim list may need revision after 114 years: stoker never boarded ship",
+   "Alleged Titanic Victim Had Date With a Different Fate—the Pub"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T12:03:51+00:00",
+  "last_seen": "2026-12-04T14:19:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMldsSDkxcVdobjkyLWxBaVQwNGRwU25rNVNUUU1aN1Y2enZBbHJLTzhWNTN0cHVDeXhDSWstWWVrS1VDWFY0c2VXNXVnUjloS191aWUxSzRPdVVaemFhRmtpYzlYbmJ6b0xOdVRHU0N6WFpVYWJ3REhGZjQxUGFCRzVMdzNKS0ZwM0hTZ2tCRlVUcHZmdm9HQy1KOTBpcVUtN2hwOTFTNnQ2RmlLOUJCSUxkMDhMdng3NXF1QtIBwgFBVV95cUxNVFhOdDZTYTB0WHR2MzEtbmNiOUdRWndidzcxTThrbFltZ052QV80RmhFQ1ZVblY4cVBBeGpoOWtlUUxqX3hpdUtjbnVGRWZWRmpJcExCWGlrQzI2QmlDQjBlcXo3NE5wdUw1M1dJVDA4RlJtMjhOZHl0dFpITHZtSXVBNjNGaUNoaU42UVZQYVBUSnZQTmI4dE5uTUhIczNyMHMzMzhLc0ZXN3ZkZHVVbmJuUmI4TjRNekd3bXMyNUFtQQ?oc=5",
-   "published": "2026-12-04T11:46:00+00:00",
-   "title": "Titanic victim list may need revision after 114 years: stoker never boarded ship"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQmNad1ZtYVJLY3B5b1RHTE0yTFp1ajVHcFBpRzByN0psbUhzeU5ackVzRTdaU3hpaERKYXh5dTQ5MGVOVWdGbFQzZkdzMjhVdHAzTEpoNDZ3TnpiZTlCWi1WblNHbWNySnEwM3JWVHRyRE91Q0FCN05OYmxZY1NMSzM3ZF9tb0VyVDRQZ1F2amZ4Z3JMTlVBdmdSTXVpQms1SkkzLQ?oc=5",
+   "published": "2026-12-04T13:54:00+00:00",
+   "title": "Alleged Titanic Victim Had Date With a Different Fate—the Pub"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVXVDRERHNBdkxXS2M0MFMxQkFyY19lYldYSWcwTzlfRW1KTmlQcE5aOXpHS0JVT01adGkwYWppVnVDWWZBd3FmNmROY1FXZ3Z0NnBFMl92Z2V6dUNnaDRkRXotZVhWTGhRdHNKRU9ITElzTFk1cGJ3ZVBOa3BDaWFSa2ZpcWVPcHJxQktzWXpZaWZHVzhJNGd4UFhXR2EtRUhueEtkT2FHUQ?oc=5",
   "names": [],
   "one_line": "Historical records reveal a sailor thought to have perished on the Titanic actually survived by visiting a pub and missing the voyage.",
   "recent": [
-   {
-    "published": "2026-12-04T01:30:00+00:00",
-    "source": "NDTV",
-    "trade": false
-   },
    {
     "published": "2026-12-04T03:09:00+00:00",
     "source": "WION",
@@ -18876,6 +19021,11 @@
     "published": "2026-12-04T11:46:00+00:00",
     "source": "Hromadske",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T13:54:00+00:00",
+    "source": "Newser",
+    "trade": false
    }
   ],
   "score": 45,
@@ -18892,7 +19042,8 @@
    "Yahoo",
    "Asianet Newsable",
    "Rediff.com",
-   "Hromadske"
+   "Hromadske",
+   "Newser"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
