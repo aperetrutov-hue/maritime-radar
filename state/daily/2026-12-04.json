@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -542,6 +542,27 @@
    "story": "gregg-county-i20-crash",
    "title": "All lanes of traffic reopen on I-20 in Gregg County after 18-wheeler crash",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tiktoker-stranded-cruise-ship-dating-horror",
+   "title": "Who is Asha Jabari? LA TikToker reveals how her date left her 'stranded' on a cruise ship, claims she was",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "hollywood-house-fire-fatality",
+   "title": "One dead, two hospitalized, in Hollywood house fire, Fire Rescue says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tanker-news-roundup-december-2026",
+   "title": "Tanker News Roundup | December 4 – Focus on Asian yards: ethane and LNG carrier deliveries, bunker ship launch and more",
+   "us": false
   }
  ],
  "morning_sent": false,
