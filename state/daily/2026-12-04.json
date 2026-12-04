@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 73,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-04T14:48:25+00:00",
    "title": "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
    "topic": "Coast Guard drug seizure"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy10LVdsSHZLQXdDZjgtWW4tMS1xbGM1SUt5amlYbDZ0LVRycGNRUS1qRXVhSVk3LVNPSHNQQ2xpUkIzVjN6RWUxV3FVZk9fa1dxeHg5U0RvcWZRQ0xsTVhEdG9HV1NVaENWN18yUUFKZnlrTC01QVFQNnJjc0o5UkhlUHFwekVEampkd1FpSEgyUFVWNmdDY21JUHp6azVHZVZTTEZhUzZWaDM1OXZz?oc=5",
+   "story": "floating-restaurant-kitchen-sinks",
+   "time": "2026-12-04T15:28:44+00:00",
+   "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
+   "topic": "Floating restaurant kitchen sinks"
   }
  ],
  "blocked": [
@@ -1878,6 +1885,20 @@
    "story": "houston-area-fiery-crash",
    "title": "Victims in fiery crash near Stonecrest Mall identified by police",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "Former MV Barima engineer says vessel operated with one functioning steering pump",
+   "us": false
   }
  ],
  "morning_sent": true,

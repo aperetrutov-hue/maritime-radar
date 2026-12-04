@@ -6745,37 +6745,44 @@
   "us": true
  },
  "floating-restaurant-kitchen-sinks": {
-  "alerted": null,
+  "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T14:48:25+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-04T15:28:44+00:00",
+  "brk_score": 65,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
-   "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks"
+   "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks",
+   "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:48:25+00:00",
+  "last_seen": "2026-12-04T15:28:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3JKdVpBejFyckVfbGNKclZ1WTBVX2l2OElXQWc2TEFwWlBTOURHMlA1aExMc2RDMWVhYkRhREFPR1lpa05IN2ZSM1ZiMVBObEFTWVRKa3NoaEpoWS1oUU1uSGg0QUZDUWs0aF9Ja1ZYRUVaQ1R5UDF6UEZaM0szakMwRUJsRFR5UFJRS2dYWTlsdVo4dlZBejVXS0M5QUJibHRnNWtzMXEzcGRjYWktc29ZQUIwb0hlYy1sckVJYk8wUQ?oc=5",
-   "published": "2026-12-04T14:41:56+00:00",
-   "title": "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy10LVdsSHZLQXdDZjgtWW4tMS1xbGM1SUt5amlYbDZ0LVRycGNRUS1qRXVhSVk3LVNPSHNQQ2xpUkIzVjN6RWUxV3FVZk9fa1dxeHg5U0RvcWZRQ0xsTVhEdG9HV1NVaENWN18yUUFKZnlrTC01QVFQNnJjc0o5UkhlUHFwekVEampkd1FpSEgyUFVWNmdDY21JUHp6azVHZVZTTEZhUzZWaDM1OXZz?oc=5",
+   "published": "2026-12-04T15:15:00+00:00",
+   "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks"
   },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3JKdVpBejFyckVfbGNKclZ1WTBVX2l2OElXQWc2TEFwWlBTOURHMlA1aExMc2RDMWVhYkRhREFPR1lpa05IN2ZSM1ZiMVBObEFTWVRKa3NoaEpoWS1oUU1uSGg0QUZDUWs0aF9Ja1ZYRUVaQ1R5UDF6UEZaM0szakMwRUJsRFR5UFJRS2dYWTlsdVo4dlZBejVXS0M5QUJibHRnNWtzMXEzcGRjYWktc29ZQUIwb0hlYy1sckVJYk8wUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy10LVdsSHZLQXdDZjgtWW4tMS1xbGM1SUt5amlYbDZ0LVRycGNRUS1qRXVhSVk3LVNPSHNQQ2xpUkIzVjN6RWUxV3FVZk9fa1dxeHg5U0RvcWZRQ0xsTVhEdG9HV1NVaENWN18yUUFKZnlrTC01QVFQNnJjc0o5UkhlUHFwekVEampkd1FpSEgyUFVWNmdDY21JUHp6azVHZVZTTEZhUzZWaDM1OXZz?oc=5",
   "names": [],
-  "one_line": "Diners were evacuated after the kitchen portion of a floating restaurant suddenly sank.",
+  "one_line": "Diners evacuated as the kitchen of a floating London restaurant sank in a Titanic-like incident.",
   "recent": [
    {
     "published": "2026-12-04T14:41:56+00:00",
     "source": "Wisbech Standard",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T15:15:00+00:00",
+    "source": "The Independent",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 65,
   "sources": [
-   "Wisbech Standard"
+   "Wisbech Standard",
+   "The Independent"
   ],
-  "title": "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks",
+  "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
   "topic": "Floating restaurant kitchen sinks",
   "us": false
  },
@@ -8132,14 +8139,15 @@
   "headlines": [
    "Former Barima engineer tells inquiry vessel operated with one steering pump",
    "Guyana ferry engineer warned of generator fault before MV Barima sank",
-   "Guyana ferry operated with faulty steering pump, former engineer tells inquiry"
+   "Guyana ferry operated with faulty steering pump, former engineer tells inquiry",
+   "Former MV Barima engineer says vessel operated with one functioning steering pump"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:48:25+00:00",
+  "last_seen": "2026-12-04T15:28:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSndZejJTWFdhUk1VanBuUklBTFZuR3p3M2k2cVFTSHY4dHpCQV9NWEZwS3J0bXNpWFlpQXFncjdtQUdQQ1V5UnVnS2s0d2tOa3lVNDh1dG8zVllYbDlWUEF2WEtvRGRFWXBhOGVKRnZlTEhTejdRN0szRXkwOEdYSHUwdzI3aEctdjFna2hSLVBfa0tUdjhxcUhNTU5GSWhtdzJpeHUwTHlfdFBhdlhVU3hDcDVXU2VtcnY4U1JuVEk?oc=5",
-   "published": "2026-12-04T14:43:42+00:00",
-   "title": "Guyana ferry operated with faulty steering pump, former engineer tells inquiry"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamtONXN6Rlk4UktudWpscHR5ZXkxZUV4LTB1UFZKRlRRczYxVTNDNUFiRjRJSDQ2LVFSV0JybmFoSm5DcUJFalBGc0ctbVl5VGtaRm83c0ZWNXU0aldBYTRiMm1sY2xNZEJXVTlSOXIzTzFaYno4UVl2ZkRkWGxkTWlJMGV4MF9rVExPaVpOTHQ5OTZSaHBXWjZqLXRqeURnTllaay1zUm9XWGdfLXc?oc=5",
+   "published": "2026-12-04T15:22:28+00:00",
+   "title": "Former MV Barima engineer says vessel operated with one functioning steering pump"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmRTWXpSLXRFakVXanpfaDJJWWxUaU9meHQwMDg1dklwUWhpV2xSUFo5Y2RDb1J0cnh4M3hFS1VOV3VIR0ZFaEsyNVplUVJmaER4LTB1ei11REVyb0hTdDBXTnFZU3UtV2t6eVl0d3FIVVdieGl3aDEwUk9BRi1XVFptYXlBQnBzSERn?oc=5",
   "names": [],
@@ -8159,13 +8167,19 @@
     "published": "2026-12-04T14:43:42+00:00",
     "source": "Caribbean National Weekly",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T15:22:28+00:00",
+    "source": "Writeups 24",
+    "trade": false
    }
   ],
   "score": 48,
   "sources": [
    "Jamaica Gleaner",
    "Antigua News",
-   "Caribbean National Weekly"
+   "Caribbean National Weekly",
+   "Writeups 24"
   ],
   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
   "topic": "Barima ferry inquiry testimony",
