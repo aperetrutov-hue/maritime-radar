@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,26 @@
    "conf": 90,
    "reason": "Directly discusses Red Sea security risks and shipping disruptions tied to armed conflict.",
    "title": "Tariff deadlines and Red Sea risks loom over shipping in early 2027"
+  },
+  {
+   "conf": 90,
+   "reason": "Involves a sanctioned shadow fleet tanker connected to war-linked trade restrictions",
+   "title": "Sanctioned tanker drifts into a Dardanelles bridge pier, halting strait traffic until after midnight"
+  },
+  {
+   "conf": 75,
+   "reason": "Diplomatic fallout and tensions tied to the war in Ukraine and Western leaders",
+   "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded fake"
+  },
+  {
+   "conf": 70,
+   "reason": "Geopolitical dispute and sanctions over Falklands oil project involving sovereignty claims",
+   "title": "Subsea 7 and three investment funds face Argentine sanctions over Falklands oil project"
+  },
+  {
+   "conf": 95,
+   "reason": "Military submarine construction program by an adversarial state",
+   "title": "North Korea closer to finishing its first nuclear submarine"
   }
  ],
  "items": [
@@ -1119,6 +1139,41 @@
    "score": 40,
    "story": "mol-twin-sail-lng-carrier",
    "title": "MOL Unveils Twin-Sail LNG Carrier for Tokyo Gas",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 98,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Tanker hits docked river cruise boat in New Orleans, but no fatalities",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Halima Ship Wreck: Cubans Scavenge Goods on Beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "Oceanco unveils crew-focused refit of Gabe Newell’s 72m Indratus",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Maritime Administration surveys the seabed around Kairos off Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "norwegian-frigate-near-miss-log",
+   "title": "Radio log reveals Norwegian frigate did not confirm passage with feed carrier before near miss",
    "us": false
   }
  ],
