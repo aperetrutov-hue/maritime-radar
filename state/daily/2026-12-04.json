@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-04T11:54:10+00:00",
    "title": "Romania says two ships carrying maize, sunflower oil collided off its coast",
    "topic": "Maize ship and tanker collision off Romania"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWZhRkMyX0laUnZwaUJqeU94d3lidHBRSldIVDBkMUxYYnF6RDhFc3E3RXdNV3I5a2pOR0ZkWDRXOXNGUk5SQTlIRV96WlBKR1I4b21Sek5fX3JGT2YyOUFhYng3dzRrZG04ZzZrTnQ5aWIwSjRLMUdlSEVRVmlJd0ZGQzduQndwLXo1dGxTV2RzejBhOFdfOE1NQUUtX2FUTzZmajZraVpKRG04S1piRlVuZElVZ0I0QXc?oc=5",
+   "story": "coast-guard-cocaine-seizure-19000",
+   "time": "2026-12-04T14:48:25+00:00",
+   "title": "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
+   "topic": "Coast Guard drug seizure"
   }
  ],
  "blocked": [
@@ -211,6 +218,26 @@
    "conf": 95,
    "reason": "IMO chief addressing UN Security Council about seafarers hit by active armed conflicts and shipping lane closures",
    "title": "IMO Chief Asks UN Security Council To Keep Shipping Lanes Open And Protect Civilian Seafarers"
+  },
+  {
+   "conf": 90,
+   "reason": "Iran-linked asymmetric naval threat against oil tankers",
+   "title": "Iran attack craft hiding among smuggling boats to target tankers"
+  },
+  {
+   "conf": 85,
+   "reason": "Sanctions-seized mega yacht maintenance tied to Russian oligarch sanctions and asset freezes",
+   "title": "Millionaires happily buy $50 million superyachts, but Italy has now spent $54 million just maintaining the seized 469-foot Sailing Yacht A, with up to 30 crew scrubbing and servicing the idle vessel every day"
+  },
+  {
+   "conf": 80,
+   "reason": "UN Security Council debate on global maritime security and conflict risks",
+   "title": "UN Security Council: Maritime insecurity could fuel further global conflict"
+  },
+  {
+   "conf": 95,
+   "reason": "Targeted killing of active military/naval commander linked to an ongoing regional conflict",
+   "title": "Syrian Naval Commander Killed in Saudi Arabia"
   }
  ],
  "items": [
@@ -1724,6 +1751,104 @@
    "score": 0,
    "story": "eetha-film-review",
    "title": "Eetha Review: Shraddha Kapoor Delivers An Honest Performance But She Can’t Save This Sinking Ship!",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "legend-of-the-seas-cabo-rojo",
+   "title": "Nagasaki Cruise Calls: Plan Around Spectrum of the Seas Dec. 24",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ss-united-states-reef",
+   "title": "Historic ocean liner SS United States reborn as artificial reef",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Here's how the complicated maneuver to moor the Med Emre is unfolding: Vice President Cuerpo is already in Cartagena",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "The Med Emre arrives at the port of Cartagena and begins the mooring operation.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "hatt-mill-emily-in-paris",
+   "title": "First look at 1989 43m Perini Navi yacht Duru Merve post-refit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "North Carolina firefighter's tragic death raises troubling questions",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-sailor-missed-ship-pub",
+   "title": "Pub visit may have saved British sailor from Titanic tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "petronas-floating-lng-delivery",
+   "title": "Petronas Prepares for Delivery of First Nearshore Floating LNG Facility",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "guyana-ferry-engineer-inquiry",
+   "title": "Guyana ferry operated with faulty steering pump, former engineer tells inquiry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "florida-daycare-worker-abuse-charges",
+   "title": "Former Pompano Beach Daycare Worker Faces Charges After Girl, 7, Reports Abuse. What to Know.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "europa-2-heiner-lauterbach",
+   "title": "Europa 2 to Welcome Actor Heiner Lauterbach for 2027 Pacific Cruise",
    "us": false
   }
  ],

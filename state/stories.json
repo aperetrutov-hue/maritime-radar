@@ -2545,20 +2545,20 @@
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-03T19:22:16+00:00",
+  "brk_at": "2026-12-04T14:48:25+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized fuel vessel Med Emre reaches Cartagena port",
-   "Coast Guard Completes Lightering of Capsized Vessel",
    "Capsized diesel tanker towed to mainland Spain for fuel extraction",
    "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port",
    "Capsized oil tanker towed back to port in Spain",
-   "WATCH | Capsized diesel tanker towed to mainland Spain for fuel extraction"
+   "WATCH | Capsized diesel tanker towed to mainland Spain for fuel extraction",
+   "Here's how the complicated maneuver to moor the Med Emre is unfolding: Vice President Cuerpo is already in Cartagena",
+   "The Med Emre arrives at the port of Cartagena and begins the mooring operation."
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T14:19:17+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUVnY3BoQi1DOFMtSTIxMXVYN3YyZ1I0NUl1MzVvRXdhSGttNGlXUXpDNmJpdmMxWWZuSjdVbXZ3UUUxSnFCU3JiNjFKc242U1I0V0o2c242dWhhR2VZNDhTTklOVHd0OGNSSFlRel9DNU9UNzEyT0Njd1BFZHJOWUVoemthV1N2QU1rY09ycU1YSVlzWFRaOFVjT0JfVHhLMEhpZUpoazlmVXAwMHBwS3FzLWRMUTJ5MlZGVHdUcmY?oc=5",
    "published": "2026-12-04T14:06:49+00:00",
@@ -2608,6 +2608,16 @@
    {
     "published": "2026-12-04T14:06:49+00:00",
     "source": "TimesLIVE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T11:44:08+00:00",
+    "source": "Forbes España",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T09:45:48+00:00",
+    "source": "Forbes España",
     "trade": false
    }
   ],
@@ -3133,12 +3143,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 73,
+    "hours": 74,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 149400
+    "views": 149447
    }
   ]
  },
@@ -3678,35 +3688,51 @@
   "us": false
  },
  "coast-guard-cocaine-seizure-19000": {
-  "alerted": null,
+  "alerted": "2026-12-04T14:48:25+00:00",
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T14:48:25+00:00",
+  "brk_score": 70,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "Coast Guard Seizes 19,195 Pounds of Cocaine"
+   "Coast Guard Seizes 19,195 Pounds of Cocaine",
+   "Coast Guard seizes about 19,195 pounds of cocaine in Eastern Pacific; six detained",
+   "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:19:17+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhoQTBZYnJSem11RWdubWd6MGUzRXZCYkF1bUxLTVZWSnQ1UEltNVdFYUtHLW0wR1J1Q19IV0NqY0xzdTZnbC1NdmVrN2RmVDZMdE5KRXQ3N3dKanN5VGIzUWdLcHlUMWJVZllMMy1SQnZFMUZmQVNveUpZT2ZsVy1hY0R4aFBJdmdPY2VWVmptSFU?oc=5",
-   "published": "2026-12-04T13:52:00+00:00",
-   "title": "Coast Guard Seizes 19,195 Pounds of Cocaine"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9ueUcwNTg2b2RRZ0ZfcnVaNENzLUFCbHJqb19MT0s5bjJBNHVjY1dOWWVfRGozMXZISEdyV2xIeFQyWjFabGdJalBHeldpYTNZQ0x3ZUNaREtSUkFaNGlETTRlOVNFQ21xQTR3eEt3N3VqXzhVcmYwNUV4dm9vUEd1Mm4yRjdpZmo5bzBiekE1dk1FUWowMDFlY19RRzR3blp3YXUwd3RDSTlRbjY1ZGQzVmxQSDJRM3VoZUdqTGRaaFFCRzM0ZGxfSTR1VTFWNTg4?oc=5",
+   "published": "2026-12-04T14:34:30+00:00",
+   "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours"
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzhoQTBZYnJSem11RWdubWd6MGUzRXZCYkF1bUxLTVZWSnQ1UEltNVdFYUtHLW0wR1J1Q19IV0NqY0xzdTZnbC1NdmVrN2RmVDZMdE5KRXQ3N3dKanN5VGIzUWdLcHlUMWJVZllMMy1SQnZFMUZmQVNveUpZT2ZsVy1hY0R4aFBJdmdPY2VWVmptSFU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9ueUcwNTg2b2RRZ0ZfcnVaNENzLUFCbHJqb19MT0s5bjJBNHVjY1dOWWVfRGozMXZISEdyV2xIeFQyWjFabGdJalBHeldpYTNZQ0x3ZUNaREtSUkFaNGlETTRlOVNFQ21xQTR3eEt3N3VqXzhVcmYwNUV4dm9vUEd1Mm4yRjdpZmo5bzBiekE1dk1FUWowMDFlY19RRzR3blp3YXUwd3RDSTlRbjY1ZGQzVmxQSDJRM3VoZUdqTGRaaFFCRzM0ZGxfSTR1VTFWNTg4?oc=5",
   "names": [],
-  "one_line": "The Coast Guard seized over 19,000 pounds of cocaine in a maritime operation.",
+  "one_line": "The US Coast Guard intercepted over 19,000 pounds of cocaine worth $144 million in a 72-hour operation.",
   "recent": [
    {
     "published": "2026-12-04T13:52:00+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T14:23:07+00:00",
+    "source": "Tippah News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T14:34:30+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 70,
   "sources": [
-   "Wisevoter"
+   "Wisevoter",
+   "Tippah News",
+   "United States Coast Guard News (.mil)"
   ],
-  "title": "Coast Guard Seizes 19,195 Pounds of Cocaine",
+  "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours",
   "topic": "Coast Guard drug seizure",
   "us": true
  },
@@ -5980,6 +6006,41 @@
   "topic": "Etermar concrete floater prototype",
   "us": false
  },
+ "europa-2-heiner-lauterbach": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:48:25+00:00",
+  "headlines": [
+   "Europa 2 to Welcome Actor Heiner Lauterbach for 2027 Pacific Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:48:25+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/europa-2-to-welcome-actor-heiner-lauterbach-for-2027-pacific-cruise/",
+   "published": "2026-12-04T14:45:40+00:00",
+   "title": "Europa 2 to Welcome Actor Heiner Lauterbach for 2027 Pacific Cruise"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/europa-2-to-welcome-actor-heiner-lauterbach-for-2027-pacific-cruise/",
+  "names": [
+   "Heiner Lauterbach"
+  ],
+  "one_line": "Actor Heiner Lauterbach is scheduled to host talk shows aboard the Europa 2 during a 2027 Pacific cruise.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:45:40+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Europa 2 to Welcome Actor Heiner Lauterbach for 2027 Pacific Cruise",
+  "topic": "Actor guest on Pacific cruise",
+  "us": false
+ },
  "evacuation-vessel-grounded-turkiye": {
   "alerted": null,
   "big_sent": false,
@@ -6403,19 +6464,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Leo Conlon: Wife seeks answers after cruise ship disappearance",
    "Who was Leo Conlon? Georgia firefighter dies after falling overboard on Royal Caribbean cruise to the Baha",
    "Can a family see cruise ship security footage? What the law says after Leo Conlon went overboard",
    "Savannah Firefighter Leo Conlon Dies After Falling Overboard on Family Cruise; Wife Seeks Answers",
    "Royal Caribbean Cruise: Wife Demands Answers Over Leo Conlon",
-   "Firefighter dad dies after after plunging from cruise ship on family holiday"
+   "Firefighter dad dies after after plunging from cruise ship on family holiday",
+   "North Carolina firefighter's tragic death raises troubling questions"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-04T09:28:48+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTVXWWx6clNEdGxwOVVXMjBXZVRWOUkyak5JN2FJU2k2a2N5RGdBTjJ0VjBZWEtpNTAtVFY3b3ZiX3c5WlhEcmZVQUVfVmtwdi1Jd1NLSWJaaGlYdE9aOVk2cEFQc0RlNGZKMzR1UGVidHF3d01zQVBiakctQmRRTVY4d0MxX1o2eXdRMVZSWEFhZ1Vx0gGaAUFVX3lxTFByZ2ZORzZPc3hBTU9zdFcyZ3prS1ZsXzRUM0NkcGZQUmp5WDhUMWc3Z2pqSF8ySlNEa0FjVGhmaE1qUWYtTXY2SGVKSjFCNDZTXzMyWV9zZVVaWUxqVDJvblNRSUE4YWoza0xZYWZxdnZQMk5UeWdIZUZxbV9zRWtOcTc3ZXNPMnF5Wm5GZm91Q0owUC0xS2sxaUE?oc=5",
-   "published": "2026-12-04T08:54:00+00:00",
-   "title": "Firefighter dad dies after after plunging from cruise ship on family holiday"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGMzRDZnbHVUTHVVc01iMHZaN29RM0tYSDJUSUZmcmhOdFdEa0VIa1lQTXIxc202VVNVaWx4RnBsQ20xZ3R1bzRnaThhNlRRVWhkNUM4VTd0WlIwVkhtQnU2ZXB6YnVsUVZ2enY4TWd6RllyOG83LTJtZEg2NllOampwVjlNV2xEUFFEWDVsMGpYYU9NTVJvWE9lbXJVQms?oc=5",
+   "published": "2026-12-04T12:32:00+00:00",
+   "title": "North Carolina firefighter's tragic death raises troubling questions"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -6424,86 +6485,6 @@
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
    {
-    "published": "2026-12-03T22:08:00+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T21:34:16+00:00",
-    "source": "People.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:24:00+00:00",
-    "source": "Limapagi",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:21:00+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:25:00+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:18:00+00:00",
-    "source": "The Mirror",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:58:52+00:00",
-    "source": "Parade Magazine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T00:31:00+00:00",
-    "source": "WEAU",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T00:31:00+00:00",
-    "source": "WBTV",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T00:31:00+00:00",
-    "source": "WKYT",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:39:37+00:00",
-    "source": "Mezha.net",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T00:45:35+00:00",
-    "source": "Nacionale",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T01:37:26+00:00",
-    "source": "UKNIP",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T01:29:00+00:00",
-    "source": "The Economic Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T02:08:23+00:00",
-    "source": "Nacionale",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T23:58:52+00:00",
-    "source": "Yahoo News UK",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T04:08:49+00:00",
     "source": "UKNIP",
     "trade": false
@@ -6511,6 +6492,11 @@
    {
     "published": "2026-12-04T08:54:00+00:00",
     "source": "Daily Record",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T12:32:00+00:00",
+    "source": "CBS News",
     "trade": false
    }
   ],
@@ -6542,7 +6528,8 @@
    "UKNIP",
    "The Economic Times",
    "Yahoo News UK",
-   "Daily Record"
+   "Daily Record",
+   "CBS News"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -6724,6 +6711,41 @@
   "topic": "Hybrid-electric offshore vessel",
   "us": true
  },
+ "floating-restaurant-kitchen-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T14:48:25+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-04T14:48:25+00:00",
+  "headlines": [
+   "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:48:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3JKdVpBejFyckVfbGNKclZ1WTBVX2l2OElXQWc2TEFwWlBTOURHMlA1aExMc2RDMWVhYkRhREFPR1lpa05IN2ZSM1ZiMVBObEFTWVRKa3NoaEpoWS1oUU1uSGg0QUZDUWs0aF9Ja1ZYRUVaQ1R5UDF6UEZaM0szakMwRUJsRFR5UFJRS2dYWTlsdVo4dlZBejVXS0M5QUJibHRnNWtzMXEzcGRjYWktc29ZQUIwb0hlYy1sckVJYk8wUQ?oc=5",
+   "published": "2026-12-04T14:41:56+00:00",
+   "title": "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3JKdVpBejFyckVfbGNKclZ1WTBVX2l2OElXQWc2TEFwWlBTOURHMlA1aExMc2RDMWVhYkRhREFPR1lpa05IN2ZSM1ZiMVBObEFTWVRKa3NoaEpoWS1oUU1uSGg0QUZDUWs0aF9Ja1ZYRUVaQ1R5UDF6UEZaM0szakMwRUJsRFR5UFJRS2dYWTlsdVo4dlZBejVXS0M5QUJibHRnNWtzMXEzcGRjYWktc29ZQUIwb0hlYy1sckVJYk8wUQ?oc=5",
+  "names": [],
+  "one_line": "Diners were evacuated after the kitchen portion of a floating restaurant suddenly sank.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:41:56+00:00",
+    "source": "Wisbech Standard",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Wisbech Standard"
+  ],
+  "title": "Abandon chips! – Diners evacuated as kitchen at floating restaurant sinks",
+  "topic": "Floating restaurant kitchen sinks",
+  "us": false
+ },
  "flock-cameras-fence-crash-suspect": {
   "alerted": null,
   "big_sent": false,
@@ -6797,6 +6819,39 @@
   ],
   "title": "Florida Coast Guard crew returning to base spots sea turtle with crab pot line around its neck",
   "topic": "Coast Guard sea turtle rescue",
+  "us": true
+ },
+ "florida-daycare-worker-abuse-charges": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:48:25+00:00",
+  "headlines": [
+   "Former Pompano Beach Daycare Worker Faces Charges After Girl, 7, Reports Abuse. What to Know."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:48:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTQ4UGpDQXAxUnZST0xyYldtenlCZjlQVHdINUZ0ZEp6bGpaS2Ewb0wxSk9fVkV3d09GYkU1Mm5aaWhQdlpqOHhzdGFraXpHZjhvaXRYazlaNjQxMTNFQUsxM1Z2T0pqaGVFeFZEcFVtMmdXbTktQ0IxQ19sNEtQdng0RmQxZkFobnNaSEFYQ0szOF85NE1pTzhlcEp4Mlh3cWoxaXRFSkZCd0diTTR4Z0VIQVJVa25XVEZRTVBXRG5mSWs0Z1A1WEZleGI?oc=5",
+   "published": "2026-12-04T14:29:59+00:00",
+   "title": "Former Pompano Beach Daycare Worker Faces Charges After Girl, 7, Reports Abuse. What to Know."
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTQ4UGpDQXAxUnZST0xyYldtenlCZjlQVHdINUZ0ZEp6bGpaS2Ewb0wxSk9fVkV3d09GYkU1Mm5aaWhQdlpqOHhzdGFraXpHZjhvaXRYazlaNjQxMTNFQUsxM1Z2T0pqaGVFeFZEcFVtMmdXbTktQ0IxQ19sNEtQdng0RmQxZkFobnNaSEFYQ0szOF85NE1pTzhlcEp4Mlh3cWoxaXRFSkZCd0diTTR4Z0VIQVJVa25XVEZRTVBXRG5mSWs0Z1A1WEZleGI?oc=5",
+  "names": [],
+  "one_line": "A former Pompano Beach daycare worker faces criminal charges following allegations of abuse.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:29:59+00:00",
+    "source": "www.floridainjurylawyer-blawg.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "www.floridainjurylawyer-blawg.com"
+  ],
+  "title": "Former Pompano Beach Daycare Worker Faces Charges After Girl, 7, Reports Abuse. What to Know.",
+  "topic": "Daycare worker abuse charges",
   "us": true
  },
  "florida-keys-catamaran-capsizes": {
@@ -7027,21 +7082,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 184,
+    "hours": 185,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 250823
+    "views": 250912
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 138,
+    "hours": 139,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 39.7,
+    "ratio": 39.8,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 130975
+    "views": 131341
    }
   ]
  },
@@ -8043,14 +8098,15 @@
   "first_seen": "2026-12-04T06:44:15+00:00",
   "headlines": [
    "Former Barima engineer tells inquiry vessel operated with one steering pump",
-   "Guyana ferry engineer warned of generator fault before MV Barima sank"
+   "Guyana ferry engineer warned of generator fault before MV Barima sank",
+   "Guyana ferry operated with faulty steering pump, former engineer tells inquiry"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T06:44:15+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmRTWXpSLXRFakVXanpfaDJJWWxUaU9meHQwMDg1dklwUWhpV2xSUFo5Y2RDb1J0cnh4M3hFS1VOV3VIR0ZFaEsyNVplUVJmaER4LTB1ei11REVyb0hTdDBXTnFZU3UtV2t6eVl0d3FIVVdieGl3aDEwUk9BRi1XVFptYXlBQnBzSERn?oc=5",
-   "published": "2026-12-04T06:30:49+00:00",
-   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSndZejJTWFdhUk1VanBuUklBTFZuR3p3M2k2cVFTSHY4dHpCQV9NWEZwS3J0bXNpWFlpQXFncjdtQUdQQ1V5UnVnS2s0d2tOa3lVNDh1dG8zVllYbDlWUEF2WEtvRGRFWXBhOGVKRnZlTEhTejdRN0szRXkwOEdYSHUwdzI3aEctdjFna2hSLVBfa0tUdjhxcUhNTU5GSWhtdzJpeHUwTHlfdFBhdlhVU3hDcDVXU2VtcnY4U1JuVEk?oc=5",
+   "published": "2026-12-04T14:43:42+00:00",
+   "title": "Guyana ferry operated with faulty steering pump, former engineer tells inquiry"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmRTWXpSLXRFakVXanpfaDJJWWxUaU9meHQwMDg1dklwUWhpV2xSUFo5Y2RDb1J0cnh4M3hFS1VOV3VIR0ZFaEsyNVplUVJmaER4LTB1ei11REVyb0hTdDBXTnFZU3UtV2t6eVl0d3FIVVdieGl3aDEwUk9BRi1XVFptYXlBQnBzSERn?oc=5",
   "names": [],
@@ -8065,12 +8121,18 @@
     "published": "2026-12-04T06:30:49+00:00",
     "source": "Antigua News",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T14:43:42+00:00",
+    "source": "Caribbean National Weekly",
+    "trade": false
    }
   ],
   "score": 48,
   "sources": [
    "Jamaica Gleaner",
-   "Antigua News"
+   "Antigua News",
+   "Caribbean National Weekly"
   ],
   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
   "topic": "Barima ferry inquiry testimony",
@@ -8301,28 +8363,37 @@
   "breaking": false,
   "first_seen": "2026-12-04T06:44:15+00:00",
   "headlines": [
-   "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her"
+   "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her",
+   "First look at 1989 43m Perini Navi yacht Duru Merve post-refit"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T06:44:15+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnRmZBTnhURl9fdG02VnRMUHc1d0g4TS1xV3FycjU2a0JueEh5M0YxdjRHRUtvbmlJNndyRXZRc19xOExnTXl0UWg1ek9GZGtGUXpaQ2NsOEVycnc4Y2E3WFZJOTZveXZkTGFKU29zbVpuMkE?oc=5",
-   "published": "2026-12-04T05:05:18+00:00",
-   "title": "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3ZMTzljTmt6aGRqSEN4VnJOcF9mTmZvbXNDNmdrZjFBUDFYVlBOTzRhLWxhc19wbzdhMlFUdnRJVlZwaEFkSmFsZTVZU3Vja1dUcXZpQm1Mblotem9qdlZ1eFZNZ3J2VGU4aW5fY1h0aVY5NG14aVgxMVB3ZFkwRFBfcnhfZTdJWGc?oc=5",
+   "published": "2026-12-04T12:42:54+00:00",
+   "title": "First look at 1989 43m Perini Navi yacht Duru Merve post-refit"
   },
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnRmZBTnhURl9fdG02VnRMUHc1d0g4TS1xV3FycjU2a0JueEh5M0YxdjRHRUtvbmlJNndyRXZRc19xOExnTXl0UWg1ek9GZGtGUXpaQ2NsOEVycnc4Y2E3WFZJOTZveXZkTGFKU29zbVpuMkE?oc=5",
-  "names": [],
+  "names": [
+   "Duru Merve"
+  ],
   "one_line": "The yacht Hatt Mill featured in Emily in Paris is available for charter.",
   "recent": [
    {
     "published": "2026-12-04T05:05:18+00:00",
     "source": "Megayacht News",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:42:54+00:00",
+    "source": "SuperYacht Times",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
-   "Megayacht News"
+   "Megayacht News",
+   "SuperYacht Times"
   ],
   "title": "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her",
   "topic": "Yacht Hatt Mill charter feature",
@@ -9147,12 +9218,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 215,
+    "hours": 216,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 97230
+    "views": 97384
    }
   ]
  },
@@ -9330,12 +9401,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 119,
+    "hours": 120,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 13.5,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 250404
+    "views": 251034
    }
   ]
  },
@@ -10535,34 +10606,37 @@
   "eff": 30,
   "first_seen": "2026-12-04T01:44:36+00:00",
   "headlines": [
-   "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call"
+   "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call",
+   "Nagasaki Cruise Calls: Plan Around Spectrum of the Seas Dec. 24"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T01:44:36+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/high-winds-force-legend-of-the-seas-to-skip-inaugural-cabo-rojo-call/227229",
-   "published": "2026-12-04T01:40:53+00:00",
-   "title": "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMmxWM1RfTjFwV3RGSV84UWpxTXhHaDBfdUZfeXhwcXU2ZmsyeHVFdXFUb1pNUjRybXR0dHVEcU43WFlRM3VFWWdGd2tTNFM5ek9hY1pmVV9wVEx3eDJacEVHcnBqaHFPRkpOalprczBuZTVXT1pPdTVBTk4xcjd4T0pxNGhveTFYTmRjSklR?oc=5",
+   "published": "2026-12-04T13:33:13+00:00",
+   "title": "Nagasaki Cruise Calls: Plan Around Spectrum of the Seas Dec. 24"
   },
   "link": "https://www.cruisehive.com/high-winds-force-legend-of-the-seas-to-skip-inaugural-cabo-rojo-call/227229",
   "names": [
-   "Legend of the Seas"
+   "Legend of the Seas",
+   "Spectrum of the Seas"
   ],
   "one_line": "High winds forced Legend of the Seas to skip its inaugural Cabo Rojo port call.",
   "recent": [
    {
-    "published": "2026-12-04T01:40:53+00:00",
-    "source": "Cruise Hive",
-    "trade": true
+    "published": "2026-12-04T13:33:13+00:00",
+    "source": "deeparrival.com",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "deeparrival.com"
   ],
   "title": "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call",
   "topic": "Legend of the Seas skips call",
-  "us": false
+  "us": true
  },
  "legend-of-the-seas-gift-shop-charge": {
   "alerted": null,
@@ -11939,12 +12013,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 206,
+    "hours": 207,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.6,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1467065
+    "views": 1468985
    }
   ]
  },
@@ -14475,6 +14549,39 @@
   "topic": "Ethylene carrier fleet delivery",
   "us": false
  },
+ "petronas-floating-lng-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T14:48:25+00:00",
+  "headlines": [
+   "Petronas Prepares for Delivery of First Nearshore Floating LNG Facility"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T14:48:25+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/petronas-prepares-for-delivery-of-first-nearshore-floating-lng-facility",
+   "published": "2026-12-04T14:13:39+00:00",
+   "title": "Petronas Prepares for Delivery of First Nearshore Floating LNG Facility"
+  },
+  "link": "https://maritime-executive.com/article/petronas-prepares-for-delivery-of-first-nearshore-floating-lng-facility",
+  "names": [],
+  "one_line": "Petronas prepares for the delivery of its first nearshore floating LNG facility in Malaysia.",
+  "recent": [
+   {
+    "published": "2026-12-04T14:13:39+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Petronas Prepares for Delivery of First Nearshore Floating LNG Facility",
+  "topic": "Petronas floating LNG facility",
+  "us": false
+ },
  "philadelphia-senior-center-art": {
   "alerted": null,
   "big_sent": false,
@@ -15928,12 +16035,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 65,
+    "hours": 66,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 117847
+    "views": 118036
    }
   ]
  },
@@ -16828,12 +16935,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 170,
+    "hours": 171,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 284190
+    "views": 284604
    }
   ]
  },
@@ -17666,15 +17773,15 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "SS United States Completes Final Voyage, Becoming World’s Largest Artificial Reef",
    "Opinion | The Great SS United States Lies in Davy Jones’s Locker",
    "Ocean liner is put to new use under water",
    "Video shows what could be oil rising from SS United States",
    "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance",
-   "Longtime Philly fixture, SS United States, becomes world's largest artificial reef"
+   "Longtime Philly fixture, SS United States, becomes world's largest artificial reef",
+   "Historic ocean liner SS United States reborn as artificial reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-04T14:19:17+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2lnb2szb29kUTEyVUI3aXFEM0xoTmVrYnhyU2lHWF9RSjFqeUZYeUs3ejk3ZXk1NUM4LWFFdFhLZUF3cjduLWEtRmZmZ3N2X1JQZC10Yk5WQTk3Y0R6SDdWVl9zZ3pHdzAwbXJxMmFGY2RKdEUyXzc3TTNWVnRpZWFJSmk5cE8xc1pJUi1LTG1CWWFzVE51bnRTclM5SVEtRWx1MXBwVkZfM01ZNG8tYnk2MVNDblk?oc=5",
    "published": "2026-12-04T14:01:08+00:00",
@@ -17690,6 +17797,11 @@
     "published": "2026-12-04T14:01:08+00:00",
     "source": "Drexel Triangle",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T12:57:32+00:00",
+    "source": "AFP.com",
+    "trade": false
    }
   ],
   "score": 100,
@@ -17701,7 +17813,8 @@
    "ShareAmerica (.gov)",
    "NPR",
    "DeeperBlue.com",
-   "Drexel Triangle"
+   "Drexel Triangle",
+   "AFP.com"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -18974,15 +19087,15 @@
   "eff": 45,
   "first_seen": "2026-12-03T09:20:27+00:00",
   "headlines": [
-   "The Titanic 'victim' from Southampton who was not on board",
    "The Titanic 'victim' who was not on board",
    "Pint Of Beer Saved Him? British Sailor May Have Missed Titanic's Fatal Voyage",
    "Survived Titanic because he was at a pub...",
    "Titanic victim list may need revision after 114 years: stoker never boarded ship",
-   "Alleged Titanic Victim Had Date With a Different Fate—the Pub"
+   "Alleged Titanic Victim Had Date With a Different Fate—the Pub",
+   "Pub visit may have saved British sailor from Titanic tragedy"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T14:19:17+00:00",
+  "last_seen": "2026-12-04T14:48:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQmNad1ZtYVJLY3B5b1RHTE0yTFp1ajVHcFBpRzByN0psbUhzeU5ackVzRTdaU3hpaERKYXh5dTQ5MGVOVWdGbFQzZkdzMjhVdHAzTEpoNDZ3TnpiZTlCWi1WblNHbWNySnEwM3JWVHRyRE91Q0FCN05OYmxZY1NMSzM3ZF9tb0VyVDRQZ1F2amZ4Z3JMTlVBdmdSTXVpQms1SkkzLQ?oc=5",
    "published": "2026-12-04T13:54:00+00:00",
@@ -19026,6 +19139,11 @@
     "published": "2026-12-04T13:54:00+00:00",
     "source": "Newser",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T06:54:14+00:00",
+    "source": "Inshorts",
+    "trade": false
    }
   ],
   "score": 45,
@@ -19043,7 +19161,8 @@
    "Asianet Newsable",
    "Rediff.com",
    "Hromadske",
-   "Newser"
+   "Newser",
+   "Inshorts"
   ],
   "title": "Sailor thought to have died on Titanic is discovered to have survived",
   "topic": "Titanic sailor survived by going to pub",
@@ -21462,12 +21581,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 23,
+    "hours": 24,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 36589
+    "views": 36797
    }
   ]
  },
