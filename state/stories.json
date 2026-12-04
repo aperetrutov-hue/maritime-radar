@@ -2649,6 +2649,41 @@
   "topic": "Cargo ship aground off Istanbul",
   "us": true
  },
+ "cargo-ship-boarded-off-sweden": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T06:53:55+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-04T06:53:55+00:00",
+  "headlines": [
+   "General cargo ship boarded off Sweden for investigations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T06:53:55+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/general-cargo-ship-boarded-off-sweden-for-investigations/",
+   "published": "2026-12-04T06:48:06+00:00",
+   "title": "General cargo ship boarded off Sweden for investigations"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/general-cargo-ship-boarded-off-sweden-for-investigations/",
+  "names": [],
+  "one_line": "A general cargo ship was boarded off the coast of Sweden for ongoing investigations.",
+  "recent": [
+   {
+    "published": "2026-12-04T06:48:06+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "General cargo ship boarded off Sweden for investigations",
+  "topic": "General cargo ship boarded off Sweden",
+  "us": false
+ },
  "cargo-ship-sinks-anzali-port": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -5476,6 +5511,41 @@
   "topic": "Etermar concrete floater prototype",
   "us": false
  },
+ "evacuation-vessel-grounded-turkiye": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-04T06:53:55+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-04T06:53:55+00:00",
+  "headlines": [
+   "Evacuation efforts continue for vessel grounded off Türkiye"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T06:53:55+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/evacuation-efforts-continue-for-vessel-grounded-off-turkiye/",
+   "published": "2026-12-04T06:49:01+00:00",
+   "title": "Evacuation efforts continue for vessel grounded off Türkiye"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/evacuation-efforts-continue-for-vessel-grounded-off-turkiye/",
+  "names": [],
+  "one_line": "Evacuation and salvage efforts continue for a ship grounded off the coast of Turkiye.",
+  "recent": [
+   {
+    "published": "2026-12-04T06:49:01+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Evacuation efforts continue for vessel grounded off Türkiye",
+  "topic": "Vessel grounded off Turkiye",
+  "us": false
+ },
  "exeter-deep-sea-sharks-study": {
   "alerted": null,
   "big_sent": false,
@@ -5716,6 +5786,41 @@
   "title": "'Andre is an Idiot' is the awards contender saving lives, no butts about it",
   "topic": "Film awards contender",
   "us": true
+ },
+ "filo-jet-sinking-homicide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T06:53:55+00:00",
+  "headlines": [
+   "Homicide alleged in case of Filo Jet sinking"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T06:53:55+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/homicide-alleged-in-case-of-filo-jet-sinking/",
+   "published": "2026-12-04T06:49:50+00:00",
+   "title": "Homicide alleged in case of Filo Jet sinking"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/homicide-alleged-in-case-of-filo-jet-sinking/",
+  "names": [
+   "Filo Jet"
+  ],
+  "one_line": "Authorities allege homicide in connection with the sinking of the vessel Filo Jet.",
+  "recent": [
+   {
+    "published": "2026-12-04T06:49:50+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Homicide alleged in case of Filo Jet sinking",
+  "topic": "Homicide alleged in Filo Jet sinking",
+  "us": false
  },
  "firefighter-man-overboard-footage-quest": {
   "alerted": "2026-12-03T07:43:01+00:00",
@@ -9049,26 +9154,34 @@
   "headlines": [
    "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
    "Bulgaria Evacuates Last Two Chinese Sailors from Stranded Tanker Kairos",
-   "Bulgarian military evacuates last two sailors from tanker aground near Sozopol"
+   "Bulgarian military evacuates last two sailors from tanker aground near Sozopol",
+   "Final two seafarers on grounded Kairos want to go home"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T04:57:41+00:00",
+  "last_seen": "2026-12-04T06:53:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXdOVDhrNVJmNkljMTZBYlhsNE04b2s2VkRfWG9neTdhSEE4S1dnRDEwZ3JpTWhaaFI1cXAwWERkaHJjRDN6T201VG45SUNBRlRFUzg4akpQSXJUckIxYm1UdUNOZ1RCZ3JVUGIteDBKdlZpMkZ3Z1pibzh4Y2lpX1p0c1NWZWhBaGZqQmpEMlRfcE9CMzBlQy1IWDZCX0RTYXBPbFNNU1gycFUtUzF2U1lB?oc=5",
-   "published": "2026-12-03T12:52:57+00:00",
-   "title": "Bulgaria Evacuates Last Two Chinese Sailors from Stranded Tanker Kairos"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/final-two-seafarers-on-grounded-kairos-want-to-go-home/",
+   "published": "2026-12-04T06:47:15+00:00",
+   "title": "Final two seafarers on grounded Kairos want to go home"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbi11QTZrSFZpeEN0RUFDTWlaSGtyOWlXUElMSWhldGhJWDM3WDBsdG1ObnJzZHpZQk1JckJocmlKbUpHNjNYRmtabzFocnkxUkhvU3JGUEo1bXpBVGRkUWdobllWRTNINU4tLW9hU19lclVtXzc2bWZZYWhBVUJXbmRtMHNhS1JoOGRmZzhlZ3poX21DM0l5bGllczNjS0RWZ3ZRRzdlUHVoT0RoZmFjLXdicExqejEzM2FJ0gG7AUFVX3lxTFBuLXVBNmtIVml4Q3RFQUNNaVpIa3I5aVdQSUxJaGV0aElYMzdYMGx0bU5ucnNkellCTUlyQmhyaUptSkc2M1hGa1pvMWhyeTFSSG9TckZQSjVtekFUZGRRZ2huWVZFM0g1Ti0tb2FTX2VyVW1fNzZtZllhaEFVQlduZG0wc2FLUmg4ZGZnOGVnemhfbUMzSXlsaWVzM2NLRFZndlFHN2VQdWhPRGhmYWMtd2JwTGp6MTMzYUk?oc=5",
   "names": [
    "Kairos"
   ],
   "one_line": "A military helicopter hoisted two Chinese sailors off the tanker Kairos near Sozopol.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-04T06:47:15+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
   "score": 58,
   "sources": [
    "BurgasMedia",
    "Novinite.com",
-   "The Sofia Globe"
+   "The Sofia Globe",
+   "Insurance Marine News"
   ],
   "title": "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
   "topic": "Sailor rescue from tanker Kairos",
@@ -10667,6 +10780,41 @@
   "title": "Body camera shows how crews responded to Michigan F-16 crash",
   "topic": "Michigan F-16 crash response",
   "us": true
+ },
+ "minister-wants-eventin-moved": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T06:53:55+00:00",
+  "headlines": [
+   "Minister wants tankship Eventin moved"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T06:53:55+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/minister-wants-tankship-eventin-moved/",
+   "published": "2026-12-04T06:51:27+00:00",
+   "title": "Minister wants tankship Eventin moved"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/minister-wants-tankship-eventin-moved/",
+  "names": [
+   "Eventin"
+  ],
+  "one_line": "A government minister has requested that the tankship Eventin be moved.",
+  "recent": [
+   {
+    "published": "2026-12-04T06:51:27+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Minister wants tankship Eventin moved",
+  "topic": "Minister wants tankship Eventin moved",
+  "us": false
  },
  "missing-child-actor-found-new-orleans": {
   "alerted": null,
@@ -15742,10 +15890,11 @@
    "OPP investigating fatal crash west of Smiths Falls",
    "UPDATE: Fatal collision shuts down Rideau Ferry Road near Perth",
    "Fatal collision in Drummond-North Elmsley kills woman, 53",
-   "Woman, 53, killed in single-vehicle crash near Smith Falls"
+   "Woman, 53, killed in single-vehicle crash near Smith Falls",
+   "Fatal collision in Drummond-North Elmsley Township"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T05:36:31+00:00",
+  "last_seen": "2026-12-04T06:53:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUV0Y3g1enAtTWJRME5uM3pKZjVMZTVyNjM2ZGx1S2FITlN6TzFqTGVNSjhzUnRDbnVCbXc0T1ZxUW9uR2d6S3BhczFYazdsV2dZRjAzazUyT1hQUktlQ200cUFCcjdFY1huaUNaVDJ2dmxoOWhpekJaRXh5YWFMRFlLalNBZ2c4SV9jWUE0czE?oc=5",
    "published": "2026-12-04T04:34:57+00:00",
@@ -15763,6 +15912,11 @@
    {
     "published": "2026-12-04T04:34:57+00:00",
     "source": "edge injury law",
+    "trade": false
+   },
+   {
+    "published": "2026-12-03T19:24:47+00:00",
+    "source": "hometownnews.ca",
     "trade": false
    }
   ],
@@ -15810,6 +15964,41 @@
   "title": "Snow Riders Makes Snow at Above Freezing on Longest Snow Tubing Slope on East Coast",
   "topic": "Snow tubing slope feature",
   "us": true
+ },
+ "soufia-1-continues-journey": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T06:53:55+00:00",
+  "headlines": [
+   "Soufia 1 is allowed to continue on its way"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T06:53:55+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/soufia-1-is-allowed-to-continue-on-its-way/",
+   "published": "2026-12-04T06:52:21+00:00",
+   "title": "Soufia 1 is allowed to continue on its way"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/soufia-1-is-allowed-to-continue-on-its-way/",
+  "names": [
+   "Soufia 1"
+  ],
+  "one_line": "The vessel Soufia 1 has been cleared to continue on its way.",
+  "recent": [
+   {
+    "published": "2026-12-04T06:52:21+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Soufia 1 is allowed to continue on its way",
+  "topic": "Soufia 1 continues journey",
+  "us": false
  },
  "south-africa-flood-damage": {
   "alerted": null,

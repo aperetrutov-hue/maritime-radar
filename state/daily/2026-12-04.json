@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia Eases Ship Registration Rules to Bolster Tanker Fleet Expansion"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to the Russo-Ukraine war spreading to Libya.",
+   "title": "Italy unhappy at Russo-Ukraine war spreading to Libya"
   }
  ],
  "items": [
@@ -807,6 +812,55 @@
    "story": "tampa-bay-holiday-boat-parades",
    "title": "LIST: Holiday boat parades happening in Tampa Bay",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "smiths-falls-fatal-crash",
+   "title": "Fatal collision in Drummond-North Elmsley Township",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "soufia-1-continues-journey",
+   "title": "Soufia 1 is allowed to continue on its way",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "minister-wants-eventin-moved",
+   "title": "Minister wants tankship Eventin moved",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "filo-jet-sinking-homicide",
+   "title": "Homicide alleged in case of Filo Jet sinking",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "evacuation-vessel-grounded-turkiye",
+   "title": "Evacuation efforts continue for vessel grounded off Türkiye",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "cargo-ship-boarded-off-sweden",
+   "title": "General cargo ship boarded off Sweden for investigations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kairos-tanker-sailor-rescue-sozopol",
+   "title": "Final two seafarers on grounded Kairos want to go home",
+   "us": false
   }
  ],
  "morning_sent": true,
