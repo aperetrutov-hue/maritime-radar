@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -36,6 +36,62 @@
    "score": 65,
    "story": "capsized-diesel-tanker-cartagena",
    "title": "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "houston-area-fiery-crash",
+   "title": "Ambulance flips after crash involving SUV on Gulf Freeway in southeast Houston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Sunken American Heritage Cruise Ship Recovery Enters New Phase in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fred-olsen-fleet-las-palmas",
+   "title": "Fred. Olsen Cruise Lines' fleet meets in Las Palmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Tyler man indicted for murder in alleged cruise ship killing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Tyler man indicted in cruise ship death of wife",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Dies After Falling Overboard on Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cinema-history-boats",
+   "title": "Boots from the Movies: Three Cult Classics—From the Boat in “Jaws” to the One in “Apocalypse Now”",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Floating cheese barge restaurant sinks during lunch as staff play Titanic theme",
    "us": false
   }
  ],
