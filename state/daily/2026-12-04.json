@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Explosion and fire on a tanker in the Strait of Hormuz What does the escalation mean for oil prices"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to US blockade and geopolitical tensions involving Iran.",
+   "title": "Iran Tells IMO US Blockade Raises Risk and Delays Pollution Response"
   }
  ],
  "items": [
@@ -291,6 +296,20 @@
    "story": "libya-boat-incident-fia",
    "title": "Libya Boat Incident | FIA Action | 35 Pakistanis Identified | Bajaur",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "national-christmas-tree-lighting-2026",
+   "title": "WATCH: President Trump speaks at National Christmas Tree Lighting 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tiktoker-stranded-cruise-ship-dating-horror",
+   "title": "LA TikToker details dating horror story after her new beau left her ‘stranded’ on cruise ship: ‘I feel humiliated’",
+   "us": true
   }
  ],
  "morning_sent": false,
