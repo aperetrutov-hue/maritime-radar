@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [],
  "blocked": [
   {
@@ -460,6 +460,34 @@
    "story": "legend-of-the-seas-cabo-rojo",
    "title": "High Winds Force Legend of the Seas to Skip Inaugural Cabo Rojo Call",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Who was Leo Conlon? Georgia firefighter dies after falling overboard on Royal Caribbean cruise to the Baha",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "boat-rage-vessel-hopping-conviction",
+   "title": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "french-yard-wind-assist-longliner",
+   "title": "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Can a family see cruise ship security footage? What the law says after Leo Conlon went overboard",
+   "us": true
   }
  ],
  "morning_sent": false,
