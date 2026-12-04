@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 63,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
@@ -1634,6 +1634,34 @@
    "story": "baltic-klipper-container-loss",
    "title": "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-cancels-final-voyage",
+   "title": "Norwegian Cancels Departing Ship’s Final Farewell Voyage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "harbor-police-chief-riverboat-rescue-honor",
+   "title": "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized oil tanker towed back to port in Spain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-17-hit-and-run-arrest",
+   "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
+   "us": true
   }
  ],
  "morning_sent": true,

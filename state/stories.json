@@ -2515,19 +2515,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "The entry and mooring operation of the ship Med Emre begins in Cartagena following its shipwreck near Ibiza",
    "Sunk oil tanker towed to port of Cartagena with safety checks taking place before it can dock",
    "Capsized fuel vessel Med Emre reaches Cartagena port",
    "Coast Guard Completes Lightering of Capsized Vessel",
    "Capsized diesel tanker towed to mainland Spain for fuel extraction",
-   "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port"
+   "Spain Tows Capsized Tanker Med Emre With 7,000 Tonnes Of Diesel To Cartagena Port",
+   "Capsized oil tanker towed back to port in Spain"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-04T13:30:55+00:00",
+  "last_seen": "2026-12-04T13:50:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcktDLXlNWmlZZDhUZjIxZDRXSkNUcy1oZlV4QnlaWlJxRklZQ0RUb21hMXB1VWpva2FiSmVLNWk0Mml0NzUtRFZJa2NvdmlRU2FHTXQxR183a3FFY1R1NTdlSXVmNHBLWFdvdGJqV1JUd3R6OHpzVjNXLVNVSzk3eGN3LV80TmV2T1dzMWJpWDdxYlRJcVVGcTlvV0lESDVvdy10VmRFVHFSSUFiN09XaTdnbVVyTE9wTmc?oc=5",
-   "published": "2026-12-04T12:48:09+00:00",
-   "title": "Capsized diesel tanker towed to mainland Spain for fuel extraction"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWlRZkE0c3oyU1h5SVpXbUt3RTZGSFRyYXpsUjdVSjJaR3lZajVCTGFtWGhHQTBUZnl1TXNMdl9zR0pGMVpHRGxiQkV1MFZvelpvdW1BRDY4ZjdzcDZINkJCWUN6d3N0SU9JWE5rZ0lQQUNqYndPVnlxbUE0a1NFR0s0YjhnQnM?oc=5",
+   "published": "2026-12-04T13:29:20+00:00",
+   "title": "Capsized oil tanker towed back to port in Spain"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -2564,6 +2564,11 @@
     "published": "2026-12-04T12:33:19+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T13:29:20+00:00",
+    "source": "The Local Spain",
+    "trade": false
    }
   ],
   "score": 85,
@@ -2581,7 +2586,8 @@
    "Sur in English",
    "Wisevoter",
    "StreetInsider",
-   "Marine Insight"
+   "Marine Insight",
+   "The Local Spain"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -3086,12 +3092,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 72,
+    "hours": 73,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 149389
+    "views": 149400
    }
   ]
  },
@@ -6872,21 +6878,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 183,
+    "hours": 184,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.8,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 250726
+    "views": 250823
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 137,
+    "hours": 138,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 39.6,
+    "ratio": 39.7,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 130604
+    "views": 130975
    }
   ]
  },
@@ -8044,6 +8050,39 @@
   "topic": "Harare Mutare highway crash",
   "us": false
  },
+ "harbor-police-chief-riverboat-rescue-honor": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:50:13+00:00",
+  "headlines": [
+   "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:50:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbW02T3g0VUhtQU5JcENxYlp0d2F5d1RlOFZacFB3b2dDc24zcUlMaDVyVE1odVIzQmczN01IaVBHOXFxbU5uZ2NMa09QLXJwMGR5V05mS2N2MmdTal9Hbkp6dVZPNVhUMkJBTGdCWmRuU1NfN2YtVjRWUkZNaFFWbFBybEtvb3hVWEhvU2h2NFRKOW5xZDFMQ01MSHNWaWpfNDYydm5mVHhMcVJIaUFTS2xJUHFucnUwZ1pFaXZib2tINkc1WlZxZjJPZmtjbGxnNEszcmlLV3JTR2VoN1dka3F1VDUwaHZlanVUTzFmaDZ0Vmg4eVc4dEFNZWFmMjRtSVN5UUJ5ZXZkcGFVbndiN1lR?oc=5",
+   "published": "2026-12-04T13:37:50+00:00",
+   "title": "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbW02T3g0VUhtQU5JcENxYlp0d2F5d1RlOFZacFB3b2dDc24zcUlMaDVyVE1odVIzQmczN01IaVBHOXFxbU5uZ2NMa09QLXJwMGR5V05mS2N2MmdTal9Hbkp6dVZPNVhUMkJBTGdCWmRuU1NfN2YtVjRWUkZNaFFWbFBybEtvb3hVWEhvU2h2NFRKOW5xZDFMQ01MSHNWaWpfNDYydm5mVHhMcVJIaUFTS2xJUHFucnUwZ1pFaXZib2tINkc1WlZxZjJPZmtjbGxnNEszcmlLV3JTR2VoN1dka3F1VDUwaHZlanVUTzFmaDZ0Vmg4eVc4dEFNZWFmMjRtSVN5UUJ5ZXZkcGFVbndiN1lR?oc=5",
+  "names": [],
+  "one_line": "A Harbor Police chief was honored as grand marshal following a riverboat rescue.",
+  "recent": [
+   {
+    "published": "2026-12-04T13:37:50+00:00",
+    "source": "WWLTV.com",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "WWLTV.com"
+  ],
+  "title": "Harbor Police chief honored as Krewe of Oshun grand marshal after riverboat rescue",
+  "topic": "Harbor police chief honored",
+  "us": true
+ },
  "harpers-ferry-holiday-light-show": {
   "alerted": null,
   "big_sent": false,
@@ -8381,6 +8420,39 @@
   "title": "Return of Hercules Rig Could Boost Offshore Oil Activity in Newfoundland and Labrador",
   "topic": "Hercules rig offshore Newfoundland",
   "us": false
+ },
+ "highway-17-hit-and-run-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:50:13+00:00",
+  "headlines": [
+   "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:50:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
+   "published": "2026-12-04T04:07:22+00:00",
+   "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
+  "names": [],
+  "one_line": "A man was charged in a fatal highway hit-and-run and denied bond.",
+  "recent": [
+   {
+    "published": "2026-12-04T04:07:22+00:00",
+    "source": "WPDE",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WPDE"
+  ],
+  "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
+  "topic": "Hit-and-run suspect denied bond",
+  "us": true
  },
  "highway-tanker-crash": {
   "alerted": null,
@@ -8926,12 +8998,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 214,
+    "hours": 215,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 97070
+    "views": 97230
    }
   ]
  },
@@ -9109,12 +9181,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 118,
+    "hours": 119,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 13.4,
+    "ratio": 13.5,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 249864
+    "views": 250404
    }
   ]
  },
@@ -11718,12 +11790,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 205,
+    "hours": 206,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.6,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1465314
+    "views": 1467065
    }
   ]
  },
@@ -12807,6 +12879,39 @@
   ],
   "title": "Norwegian Bliss Repositions to New York City for the Winter",
   "topic": "Norwegian Bliss New York",
+  "us": true
+ },
+ "norwegian-cancels-final-voyage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-04T13:50:13+00:00",
+  "headlines": [
+   "Norwegian Cancels Departing Ship’s Final Farewell Voyage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-04T13:50:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHB0bkVpcWpKU28weXgzSUdVVTJCcV9FTEpGLUpnTF82MV81TGoxMGNOWGQ5YmZYYm9qS3ZPUzUzMXZVU0hNdHNNUVk4VFlGSkFTUDA4Tm9NR1NzcXFSWVZiOVU2OUJXVVRaZmM2cGtNS1NfMlozQTNQM09UQXd5SzdlQjU3MW9hU2VZbHVkRDJDbUZhSHV2bXg4RVhFTHhxek5Z?oc=5",
+   "published": "2026-12-04T12:37:00+00:00",
+   "title": "Norwegian Cancels Departing Ship’s Final Farewell Voyage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHB0bkVpcWpKU28weXgzSUdVVTJCcV9FTEpGLUpnTF82MV81TGoxMGNOWGQ5YmZYYm9qS3ZPUzUzMXZVU0hNdHNNUVk4VFlGSkFTUDA4Tm9NR1NzcXFSWVZiOVU2OUJXVVRaZmM2cGtNS1NfMlozQTNQM09UQXd5SzdlQjU3MW9hU2VZbHVkRDJDbUZhSHV2bXg4RVhFTHhxek5Z?oc=5",
+  "names": [],
+  "one_line": "Norwegian Cruise Line canceled a departing ship's final farewell voyage.",
+  "recent": [
+   {
+    "published": "2026-12-04T12:37:00+00:00",
+    "source": "https://travelhost.com/",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "https://travelhost.com/"
+  ],
+  "title": "Norwegian Cancels Departing Ship’s Final Farewell Voyage",
+  "topic": "Norwegian cancels farewell voyage",
   "us": true
  },
  "norwegian-escape-uscg-inspection-delay": {
@@ -15674,12 +15779,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 64,
+    "hours": 65,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.4,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 117676
+    "views": 117847
    }
   ]
  },
@@ -16574,12 +16679,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 169,
+    "hours": 170,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 283838
+    "views": 284190
    }
   ]
  },
@@ -21206,12 +21311,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 22,
+    "hours": 23,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 36482
+    "views": 36589
    }
   ]
  },
