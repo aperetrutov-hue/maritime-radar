@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 90,
    "reason": "Connected to US blockade and geopolitical tensions involving Iran.",
    "title": "Iran Tells IMO US Blockade Raises Risk and Delays Pollution Response"
+  },
+  {
+   "conf": 80,
+   "reason": "South China Sea territorial dispute involving coast guard forces",
+   "title": "FACT CHECK: China Coast Guard did NOT recently collide with PH supply ship"
   }
  ],
  "items": [
@@ -310,6 +315,83 @@
    "story": "tiktoker-stranded-cruise-ship-dating-horror",
    "title": "LA TikToker details dating horror story after her new beau left her ‘stranded’ on cruise ship: ‘I feel humiliated’",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "american-heritage-new-orleans",
+   "title": "American Heritage captain receives service medal from Marad's Carmel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipwreck-windfall-cubans",
+   "title": "International press gathers testimonies from Cubans seeking goods from the shipwreck near Artemisa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "texas-home-plane-crash",
+   "title": "Small plane that crashed into a home in Texas killed both people on board",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "‘Incredibly difficult time’: Firefighter dies after falling overboard on Royal Caribbean cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 88,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Dad's fatal fall from cruise ship, widow barred from footage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife of Georgia firefighter who went overboard from cruise ship seeks answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 86,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Who was Leo Conlon? The Savannah firefighter lost from Allure of the Seas, and why his wife wants the footage",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "hollywood-house-fire-fatality",
+   "title": "3-year-old boy dies and his 9-year-old brother injured after house fire in Hollywood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "villa-vie-odyssey",
+   "title": "Bored Crew on Stranded Odyssey Play Waiting Game Off Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "baltic-klipper-container-loss",
+   "title": "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "whale-population-triple-protections",
+   "title": "Population of one of the world's most elusive whales triples following protections",
+   "us": false
   }
  ],
  "morning_sent": false,
