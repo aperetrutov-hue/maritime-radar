@@ -2002,6 +2002,33 @@
   "topic": "Mysterious capsized ship in Black Sea",
   "us": false
  },
+ "black-sea-ship-stranded-cable-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-05T12:35:35+00:00",
+  "headlines": [
+   "Turkey: ship stranded in the Black Sea for 36 hours – crew rescued using a cable system"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:35:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXg1aTEtR3VOODdpRENGblFzOUQzdklVVS1KV2ZZaElOOWI2LWRJbklJRldueHhXU0k5UV9WakJLdHNsSTduc1Frbm1GckVSRlh0c1Q0cTFjM2haV2d1LVp6X1Z6RHUwS0FQUEd4bDNqTTVma1EwcFYxd0MxazR5THFtaU1qWW83SmlGZjlzR09lR1VPSlhFbTRGeExINFR0NWswbHBwLXEwcTV2VHg4LUNhdFYzTHVFZ09rTDBxYUE5V1VtNEl2Q3YzSWJKNzA5bXpSNS1yVk5VZUNpcVZiWnJ3?oc=5",
+   "published": "2026-12-04T15:29:00+00:00",
+   "title": "Turkey: ship stranded in the Black Sea for 36 hours – crew rescued using a cable system"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXg1aTEtR3VOODdpRENGblFzOUQzdklVVS1KV2ZZaElOOWI2LWRJbklJRldueHhXU0k5UV9WakJLdHNsSTduc1Frbm1GckVSRlh0c1Q0cTFjM2haV2d1LVp6X1Z6RHUwS0FQUEd4bDNqTTVma1EwcFYxd0MxazR5THFtaU1qWW83SmlGZjlzR09lR1VPSlhFbTRGeExINFR0NWswbHBwLXEwcTV2VHg4LUNhdFYzTHVFZ09rTDBxYUE5V1VtNEl2Q3YzSWJKNzA5bXpSNS1yVk5VZUNpcVZiWnJ3?oc=5",
+  "names": [],
+  "one_line": "A ship is stranded in the Black Sea for 36 hours before the crew is rescued using a cable system.",
+  "recent": [],
+  "score": 65,
+  "sources": [
+   "la Repubblica"
+  ],
+  "title": "Turkey: ship stranded in the Black Sea for 36 hours – crew rescued using a cable system",
+  "topic": "Ship stranded in Black Sea",
+  "us": false
+ },
  "black-sea-ship-tanker-collision": {
   "alerted": null,
   "big_sent": false,
@@ -2811,6 +2838,33 @@
   ],
   "title": "California Police Find Injured Foxes and Tortoise in Car",
   "topic": "Animals found in car",
+  "us": true
+ },
+ "california-record-rainfall-flooding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-05T12:35:35+00:00",
+  "headlines": [
+   "Record rainfall in California triggers widespread flooding and mudslides"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:35:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNExIYkZuOUY4ZWJHVjJxX0FwWEhQWHlFekRMSVZfcmZfRXg2d0xVZUNrUE5uVzY3cGIwekZSMzVMekZCTVJvRG1yb3EtUDZlZlotbGFJMWlpclQ5a0lBYjZFOXpvXzFkWTYyUUp3aUlYekxJUkVTLXlGTnQ5ZWtYSmREcTlfZHY5SjJ1N2Y5NEN1dnEtbU1fWld5aFJHdw?oc=5",
+   "published": "2026-12-04T15:46:00+00:00",
+   "title": "Record rainfall in California triggers widespread flooding and mudslides"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNExIYkZuOUY4ZWJHVjJxX0FwWEhQWHlFekRMSVZfcmZfRXg2d0xVZUNrUE5uVzY3cGIwekZSMzVMekZCTVJvRG1yb3EtUDZlZlotbGFJMWlpclQ5a0lBYjZFOXpvXzFkWTYyUUp3aUlYekxJUkVTLXlGTnQ5ZWtYSmREcTlfZHY5SjJ1N2Y5NEN1dnEtbU1fWld5aFJHdw?oc=5",
+  "names": [],
+  "one_line": "Record rainfall in California triggers widespread flooding and mudslides.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "The Guardian"
+  ],
+  "title": "Record rainfall in California triggers widespread flooding and mudslides",
+  "topic": "California rainfall and flooding",
   "us": true
  },
  "calmac-ferry-meets-speed-requirements": {
@@ -18182,19 +18236,19 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "The German Atomic Bomb: Why Hitler Never Got It",
    "OSMaD: Titanic the Musical review",
    "Titanic fireman George Marett died in 1913, not in 1912 sinking, researchers find",
    "Watch Waking the Titanic",
    "Joe Southern: Experience the Titanic like never before",
-   "Titanic stoker George Marett 'missed sailing' and survived, researchers find"
+   "Titanic stoker George Marett 'missed sailing' and survived, researchers find",
+   "Titanic: A Dead Reckoning on MysteryX: full details and when it's on"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T11:56:48+00:00",
+  "last_seen": "2026-12-05T12:35:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1FkN01Kb2tfY2w0bkRLZjFiVjZIOHdqamVxSUgydGlwaWdGWmhuWFVFUDBZZDFPRHBDaTVJU0lOWDZ4Z2pRTWV1dHlvVjJOY0Y0Uk9Hc3JuU0t6R2VnOG5pTG9CN2tiM2Z3dE9ONHh6UjktT3BOTFJQVkQ5Q3JQMWRCWHo3UzMxSkRkZWJR?oc=5",
-   "published": "2026-12-05T03:00:00+00:00",
-   "title": "Joe Southern: Experience the Titanic like never before"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWZORV9makR4bWFnclU4OG1GWkZqN1lUaldaWDkxX0JqRHd5T3lEZU1hUGlaVjhwNzVpTkpLRUk0MzY5bm0zRk1QMU95cWtGZUktTnAwZDVqTHdIV2hKX0ZLcFpSZHVTcVRoMXBjUHZKc0JFczJJdzlhQzMtaGs0dnM2Tmp5UGprQkFyYmhRT2FpTEFYelJMbGJXX1U?oc=5",
+   "published": "2026-12-05T11:47:09+00:00",
+   "title": "Titanic: A Dead Reckoning on MysteryX: full details and when it's on"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [
@@ -18204,11 +18258,6 @@
   "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
    {
-    "published": "2026-12-05T00:05:42+00:00",
-    "source": "Man in Chair",
-    "trade": false
-   },
-   {
     "published": "2026-12-05T01:12:43+00:00",
     "source": "Disney Plus",
     "trade": false
@@ -18216,6 +18265,11 @@
    {
     "published": "2026-12-05T03:00:00+00:00",
     "source": "Bryan College Station Eagle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T11:47:09+00:00",
+    "source": "TVGuide.co.uk",
     "trade": false
    }
   ],
@@ -18233,7 +18287,8 @@
    "Man in Chair",
    "懂球帝",
    "Disney Plus",
-   "Bryan College Station Eagle"
+   "Bryan College Station Eagle",
+   "TVGuide.co.uk"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
