@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [
   {
@@ -270,6 +270,13 @@
    "story": "oosterdam-calls-at-valparaiso",
    "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tiktoker-stranded-cruise-ship-dating-horror",
+   "title": "TikToker Says Her Date Left Her Stranded on a Carnival Cruise",
+   "us": true
   }
  ],
  "morning_sent": false,
