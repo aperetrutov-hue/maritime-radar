@@ -6867,30 +6867,37 @@
   "breaking": false,
   "first_seen": "2026-12-05T12:54:43+00:00",
   "headlines": [
-   "11 Egyptian sailors rescued off Cuba to return home as two bodies are repatriated - Foreign Affairs"
+   "11 Egyptian sailors rescued off Cuba to return home as two bodies are repatriated - Foreign Affairs",
+   "Egypt Brings Home 11 Seafarers After Ship Sinks Off Cuba"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T12:54:43+00:00",
+  "last_seen": "2026-12-05T15:10:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2JaNThOTmlLZFh1Z2ZrUV9LMlFYTjZUajZQWHF1QXhOcENKOUlQbjFueG5YX1pVTnExUmVxTGQ3TDBxZnVfR3hXa3dMS204bzRFc1dsbGtRTkZOQ3kzby1HSnhaaDFBUTRtUVRBNzI5OWVCWkJVdDdQMVVXeEJnZlA1ZVhVOUVuSjM3LUpwMThtWjRMeFlSeWVIOXdTQXBmSWlpbnkyaXRLSU40OTJSdjNB?oc=5",
    "published": "2026-12-05T11:25:18+00:00",
    "title": "11 Egyptian sailors rescued off Cuba to return home as two bodies are repatriated - Foreign Affairs"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2JaNThOTmlLZFh1Z2ZrUV9LMlFYTjZUajZQWHF1QXhOcENKOUlQbjFueG5YX1pVTnExUmVxTGQ3TDBxZnVfR3hXa3dMS204bzRFc1dsbGtRTkZOQ3kzby1HSnhaaDFBUTRtUVRBNzI5OWVCWkJVdDdQMVVXeEJnZlA1ZVhVOUVuSjM3LUpwMThtWjRMeFlSeWVIOXdTQXBmSWlpbnkyaXRLSU40OTJSdjNB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBad1Fha3dmdEtkcnFhdmFpdGVNSHM5MUIwTGZFSFQzVEFyMXd1Rnc3QTV5R3BVZ1hTemdEbE1NcU5LT3RCUEtqMXNlSEFJQVp1QTZhMG1wWHNBMEMtRllQZzFCcmlELU94Qmw1d0FZN1lHUy1tZnR2cTZWNm1IQQ?oc=5",
   "names": [],
-  "one_line": "Rescued Egyptian sailors and the bodies of deceased crew members are being repatriated from Cuba.",
+  "one_line": "Egypt repatriates eleven seafarers following the sinking of their cargo ship off the coast of Cuba.",
   "recent": [
    {
     "published": "2026-12-05T11:25:18+00:00",
     "source": "Ahram Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T09:00:53+00:00",
+    "source": "Sada Elbalad English",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "Ahram Online"
+   "Ahram Online",
+   "Sada Elbalad English"
   ],
-  "title": "11 Egyptian sailors rescued off Cuba to return home as two bodies are repatriated - Foreign Affairs",
+  "title": "Egypt Brings Home 11 Seafarers After Ship Sinks Off Cuba",
   "topic": "Egyptian sailors repatriated from Cuba",
   "us": false
  },
@@ -10958,6 +10965,39 @@
   ],
   "title": "Voyage recorder beacon recovered off Ibiza",
   "topic": "Voyage recorder beacon recovered",
+  "us": false
+ },
+ "iceland-fishing-boat-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T15:10:06+00:00",
+  "headlines": [
+   "NY Times: How Iceland Raced To Save Sailors From Icy Waters"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T15:10:06+00:00",
+  "latest": {
+   "link": "https://loosecannon.substack.com/p/ny-times-how-iceland-raced-to-save",
+   "published": "2026-12-05T13:55:13+00:00",
+   "title": "NY Times: How Iceland Raced To Save Sailors From Icy Waters"
+  },
+  "link": "https://loosecannon.substack.com/p/ny-times-how-iceland-raced-to-save",
+  "names": [],
+  "one_line": "Three crew members die as a fishing boat sinks in Iceland's deadliest marine disaster in 15 years.",
+  "recent": [
+   {
+    "published": "2026-12-05T13:55:13+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "NY Times: How Iceland Raced To Save Sailors From Icy Waters",
+  "topic": "Fishing boat sinks in Iceland",
   "us": false
  },
  "idiots-in-boats-compilation": {
