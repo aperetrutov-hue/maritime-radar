@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,16 @@
    "conf": 90,
    "reason": "US military strike on alleged drug boat in armed counternarcotics operation",
    "title": "Dramatic moment Coast Guard fires on drug boat during Pacific Ocean busts that netted $144M in cocaine"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US F-16 jet crashes near Strait of Hormuz, pilot rescued by drone boat"
+  },
+  {
+   "conf": 70,
+   "reason": "Diplomatic efforts surrounding geopolitical tensions and potential conflict.",
+   "title": "Pakistan offers to host US-Iran talks as Pezeshkian says Tehran ready to negotiate"
   }
  ],
  "items": [
@@ -395,6 +405,41 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Savannah Firefighter Goes Overboard From Cruise Ship in Bahamas",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal Cuts Draught Limits After Record-Dry November",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "beaufort-boundary-street-crash",
+   "title": "Crash update: 4 injured as crash blocks traffic for an hour on Beaufort's Boundary Street",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "pasco-road-crash",
+   "title": "Three injured in high-speed crash on Pasco road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "Wife of Man Presumed Dead After Falling Overboard on Royal Caribbean Cruise Seeks Answers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rms-titanic-book-documentary",
+   "title": "Titanic fireman George Marett died in 1913, not in 1912 sinking, researchers find",
+   "us": false
   }
  ],
  "morning_sent": false,
