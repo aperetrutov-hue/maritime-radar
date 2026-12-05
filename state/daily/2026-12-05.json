@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -159,6 +159,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Saudi coalition intercepts Houthi drone after port strike"
+  },
+  {
+   "conf": 100,
+   "reason": "Ukrainian military strike on a Russian port oil terminal and patrol boat.",
+   "title": "Explosions Rock Russia's Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat"
+  },
+  {
+   "conf": 90,
+   "reason": "Targeted projectile attack on an oil tanker at an anchorage in the Middle East.",
+   "title": "Oil tanker carrying 33 Indian seafarers targeted in unknown projectile attack at UAE's Fujairah Anchorage"
   }
  ],
  "items": [
@@ -1113,6 +1123,48 @@
    "story": "black-sea-ship-stranded-cable-rescue",
    "title": "Turkey: ship stranded in the Black Sea for 36 hours – crew rescued using a cable system",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-stoker-never-boarded",
+   "title": "Titanic Stoker Listed Among The Dead For 114 Years Never Boarded The Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-cocaine-seizure-144m",
+   "title": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uss-doris-miller-keel-laying",
+   "title": "US Navy Confirms Future Aircraft Carrier Will Keep The Name USS Doris Miller",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ro-ro-ship-rotor-sails-airbus",
+   "title": "China Delivers World’s First Ro-Ro Ship With Six Rotor Sails To Carry Airbus Aircraft Parts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "egyptian-sailors-repatriation-cuba",
+   "title": "11 Egyptian sailors rescued off Cuba to return home as two bodies are repatriated - Foreign Affairs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "lapd-maserati-crash-panorama-city",
+   "title": "LAPD Arrests Driver After Maserati Crash in Panorama City",
+   "us": true
   }
  ],
  "morning_sent": true,
