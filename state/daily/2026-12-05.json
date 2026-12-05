@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued by drone boat: Report"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strike on alleged drug boat in armed counternarcotics operation",
+   "title": "Dramatic moment Coast Guard fires on drug boat during Pacific Ocean busts that netted $144M in cocaine"
   }
  ],
  "items": [
@@ -292,6 +297,90 @@
    "story": "tiktoker-stranded-cruise-ship-dating-horror",
    "title": "TikToker Says Her Date Left Her Stranded on a Carnival Cruise",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family seeks answers after firefighter goes overboard on cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "unrelated-podcast-episode",
+   "title": "Cleveland Clinic Tracks Man's Eight Year Balance Problems",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "unrelated-podcast-episode",
+   "title": "Virus outbreak reported in South Carolina",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Disappears During Caribbean Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Disappears During Family Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter group offers ways to help family of Savannah firefighter lost at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Federal grand jury charges Tyler man with murder in wife’s cruise ship death",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwrecks-gulf-of-finland-wwii",
+   "title": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "haiti-travel-advisory-cruise-impact",
+   "title": "U.S. Reaffirms Haiti Do Not Travel Status With Labadee Still Off Cruise Itineraries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Alleged cruise ship killer indicted for first-degree murder",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "unrelated-podcast-episode",
+   "title": "WATCH: Five orphaned bears released back into wild in Teller County by Colorado Parks and Wildlife",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "1971-karachi-port-attack-history",
+   "title": "Small boats, big blasts: How India set Karachi Port ablaze in 1971",
+   "us": false
   }
  ],
  "morning_sent": false,
