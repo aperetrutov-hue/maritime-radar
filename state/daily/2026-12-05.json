@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -721,6 +721,34 @@
    "score": 15,
    "story": "florida-muddy-trench-rescue",
    "title": "Workers Rescued After Being Trapped In Muddy Trench While Repairing Water Main In Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "freeman-bonners-ferry-basketball",
+   "title": "Freeman vs Bonners Ferry - Girls Varsity Basketball 12/18/2026 | Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon Cruise Ship Disappearance: Wife Demands Answers After Savannah Firefighter Goes Overboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "hokkaido-tour-boat-sinking-hull",
+   "title": "Relatives of Victims in Hokkaido Tour Boat Sinking Divided Over Whether to Preserve Vessel’s Hull",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-medevac-msc-opera",
+   "title": "Coast Guard airlifts 73-year-old from MSC Opera off Puerto Rico",
    "us": true
   }
  ],
