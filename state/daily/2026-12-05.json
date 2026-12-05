@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -777,6 +777,13 @@
    "score": 45,
    "story": "russian-billionaire-superyacht-london",
    "title": "Russian billionaire's confiscated £38 million superyacht left to rot in London",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hokkaido-tour-boat-sinking-hull",
+   "title": "Families divided over preserving hull of Hokkaido tour boat that sank in 2022",
    "us": false
   }
  ],
