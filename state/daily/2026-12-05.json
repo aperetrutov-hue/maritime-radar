@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -381,6 +381,20 @@
    "story": "1971-karachi-port-attack-history",
    "title": "Small boats, big blasts: How India set Karachi Port ablaze in 1971",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "papua-riots-toll-64",
+   "title": "Papua riots toll hits 64 as thousands flee",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Goes Overboard From Cruise Ship in Bahamas",
+   "us": true
   }
  ],
  "morning_sent": false,
