@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,16 @@
    "conf": 100,
    "reason": "Attack on a supertanker linked to regional Middle East conflict involving Iran.",
    "title": "Indian state-controlled VLCC struck as Iran takes aim at ships outside Fujairah"
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile attack on an oil tanker off the UAE coast",
+   "title": "Indian-Flagged Oil Tanker Carrying 33 Seafarers Targeted In Projectile Attack Off UAE Coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker struck by projectile off the UAE coast",
+   "title": "Tanker struck by unidentified projectile 15 nautical miles east of UAE's Dibba, UKMTO reports"
   }
  ],
  "items": [
@@ -926,6 +936,13 @@
    "score": 60,
    "story": "floating-restaurant-kitchen-sinks",
    "title": "Floating restaurant plays Titanic theme - then diners forced to evacuate as it sinks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks",
    "us": false
   }
  ],
