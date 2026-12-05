@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1760,6 +1760,20 @@
    "story": "pearl-of-the-sea-sinking",
    "title": "Pearl of the Sea Survivor Hassan Owazi Rostamkalaei Describes Sinking, Shouting for Help: 7 outlets compared",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aidastella-tv-chefs-mallorca",
+   "title": "AIDAstella Brings Two TV Chefs to Its June 10 Mallorca Cruise",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
+   "us": true
   }
  ],
  "learned": [
