@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1663,6 +1663,20 @@
    "story": "celine-dion-uk-concerts",
    "title": "‘Hello London!’ Celine Dion to stage two UK concerts next July, cementing her comeback after health battle",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pearl-jam-mike-mccready-farewell-to-seasons",
+   "title": "How Pearl Jam and the Seattle grunge scene inspired Mike McCready's \"Farewell to Seasons\"",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cutter-st-ignace-security",
+   "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Michigan",
+   "us": true
   }
  ],
  "learned": [

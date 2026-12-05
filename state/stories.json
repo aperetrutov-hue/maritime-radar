@@ -4420,19 +4420,25 @@
   "brk_score": 35,
   "first_seen": "2026-12-05T16:56:20+00:00",
   "headlines": [
-   "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich"
+   "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich",
+   "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Michigan"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T16:56:20+00:00",
+  "last_seen": "2026-12-05T17:15:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjR2ZnBOeDh1MV95bk1oUGRVRDZSS29ndjRHQWpfRXQ4WjRFX1VtUDF0RGlPaWxoVm05azJJeGdUMUY3WFlPMVZKRnFjQlhVUEpXMEVhNGdyOW5IZExzbzIxSktIZUJ0cUJGR0M0a0stU1hrVDUxcmdiSVhFd0Y5TGVuMWJyY0NMRGNSQkNJT213dWMwVnB6b3pEcjVWN1QtTnM4Szd5bG9uWWFrd2RGd1cxQ0JzTmdLTnFIQ2gwZkV0WExxLWhJUTdvRUxTaElVbU1n?oc=5",
    "published": "2026-12-05T16:50:38+00:00",
-   "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich"
+   "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Michigan"
   },
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjR2ZnBOeDh1MV95bk1oUGRVRDZSS29ndjRHQWpfRXQ4WjRFX1VtUDF0RGlPaWxoVm05azJJeGdUMUY3WFlPMVZKRnFjQlhVUEpXMEVhNGdyOW5IZExzbzIxSktIZUJ0cUJGR0M0a0stU1hrVDUxcmdiSVhFd0Y5TGVuMWJyY0NMRGNSQkNJT213dWMwVnB6b3pEcjVWN1QtTnM4Szd5bG9uWWFrd2RGd1cxQ0JzTmdLTnFIQ2gwZkV0WExxLWhJUTdvRUxTaElVbU1n?oc=5",
   "names": [],
   "one_line": "The US Coast Guard confirmed there was no fire aboard a cutter following a security incident in St. Ignace, Michigan.",
   "recent": [
+   {
+    "published": "2026-12-05T16:50:38+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
    {
     "published": "2026-12-05T16:50:38+00:00",
     "source": "United States Coast Guard News (.mil)",
@@ -17555,6 +17561,41 @@
   ],
   "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack",
   "topic": "Pearl Harbor telegram recovered",
+  "us": true
+ },
+ "pearl-jam-mike-mccready-farewell-to-seasons": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T17:15:46+00:00",
+  "headlines": [
+   "How Pearl Jam and the Seattle grunge scene inspired Mike McCready's \"Farewell to Seasons\""
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T17:15:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVgxSUpPTHJCVWtueEhGbGtUVnEwRVM2ajlndGlDV0tPbUtpZEFHMmFxZXFtQm1hU0NoRWdfbS04SXJhTVVheVpBWXJlV0d5RGh6ZXhlRTZ3dVFVUEgyaUVsVnZHOHhMU0RIeF85N3YzT0VrMkxfUlcyMWhLWER5Q1hZWTM0eHo3Q1FUcnh0QVVsS1MzYjdMTlFheXRUd0dGRlhlcVVKYWlXMDAxaEs1eVdKaHhJdEZP?oc=5",
+   "published": "2026-12-05T14:09:00+00:00",
+   "title": "How Pearl Jam and the Seattle grunge scene inspired Mike McCready's \"Farewell to Seasons\""
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVgxSUpPTHJCVWtueEhGbGtUVnEwRVM2ajlndGlDV0tPbUtpZEFHMmFxZXFtQm1hU0NoRWdfbS04SXJhTVVheVpBWXJlV0d5RGh6ZXhlRTZ3dVFVUEgyaUVsVnZHOHhMU0RIeF85N3YzT0VrMkxfUlcyMWhLWER5Q1hZWTM0eHo3Q1FUcnh0QVVsS1MzYjdMTlFheXRUd0dGRlhlcVVKYWlXMDAxaEs1eVdKaHhJdEZP?oc=5",
+  "names": [
+   "Mike McCready"
+  ],
+  "one_line": "An article discusses how Pearl Jam and the Seattle grunge scene inspired Mike McCready's Farewell to Seasons.",
+  "recent": [
+   {
+    "published": "2026-12-05T14:09:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "How Pearl Jam and the Seattle grunge scene inspired Mike McCready's \"Farewell to Seasons\"",
+  "topic": "Pearl Jam music inspiration",
   "us": true
  },
  "peng-chau-drowning-incident": {
