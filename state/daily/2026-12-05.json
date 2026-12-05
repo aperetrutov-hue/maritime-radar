@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -750,6 +750,34 @@
    "story": "coast-guard-medevac-msc-opera",
    "title": "Coast Guard airlifts 73-year-old from MSC Opera off Puerto Rico",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "torrance-lamppost-pizza-crash",
+   "title": "Lamppost Pizza Crash in Torrance Leaves 8 Injured After Pickup Truck Slams Into Restaurant",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "freeman-bonners-ferry-basketball",
+   "title": "Bonners Ferry vs Sandpoint - Girls Varsity Basketball 01/23/2027 | Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-the-musical-review",
+   "title": "Titanic: The Musical (OSMaD), at Geoffrey McComas Theatre, at Scotch College – musical theatre review",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "russian-billionaire-superyacht-london",
+   "title": "Russian billionaire's confiscated £38 million superyacht left to rot in London",
+   "us": false
   }
  ],
  "morning_sent": true,
