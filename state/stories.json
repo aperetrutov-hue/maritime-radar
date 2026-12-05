@@ -5051,6 +5051,41 @@
   "topic": "Colombian Navy intercepts drug boat",
   "us": false
  },
+ "columbia-apartment-fire-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T22:25:04+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-05T22:25:04+00:00",
+  "headlines": [
+   "Woman tossed baby to neighbors below, then jumped to escape Columbia apartment fire, officials say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T22:25:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalUxYnBJekxxOFRJMVBvNXpxUlJlLWVtQ2laLVo1UEFERWh0VERhNlZrZ25lNXFUXzlEcWZ5LWVaNVFURW1PWnNSY0x5d1pmZlNKWUE0Z0h0cHdsQjA3elRLQzRxWHBpQ3hhOTVPSUVwbkZfazFfUTEyZzcwc0U1YWtDMDcxTlRURkJwSDJWek9SdjBKZWJqMkJ5QUhTcGY4RFNHYjlGUGNoV3pQekJLa0ltcjRZNXZpWlYxUmp3b2dxdl9vNEY3MEFHX29RM2Z1MF9hUi00blptbUhRWFA5anpYS0M2ekhFU24yTXJPeDN1QQ?oc=5",
+   "published": "2026-12-05T18:31:48+00:00",
+   "title": "Woman tossed baby to neighbors below, then jumped to escape Columbia apartment fire, officials say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalUxYnBJekxxOFRJMVBvNXpxUlJlLWVtQ2laLVo1UEFERWh0VERhNlZrZ25lNXFUXzlEcWZ5LWVaNVFURW1PWnNSY0x5d1pmZlNKWUE0Z0h0cHdsQjA3elRLQzRxWHBpQ3hhOTVPSUVwbkZfazFfUTEyZzcwc0U1YWtDMDcxTlRURkJwSDJWek9SdjBKZWJqMkJ5QUhTcGY4RFNHYjlGUGNoV3pQekJLa0ltcjRZNXZpWlYxUmp3b2dxdl9vNEY3MEFHX29RM2Z1MF9hUi00blptbUhRWFA5anpYS0M2ekhFU24yTXJPeDN1QQ?oc=5",
+  "names": [],
+  "one_line": "A woman tossed her baby to neighbors and jumped to escape an apartment fire in Columbia.",
+  "recent": [
+   {
+    "published": "2026-12-05T18:31:48+00:00",
+    "source": "WLTX",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "WLTX"
+  ],
+  "title": "Woman tossed baby to neighbors below, then jumped to escape Columbia apartment fire, officials say",
+  "topic": "Apartment fire rescue",
+  "us": true
+ },
  "commanders-seahawks-football-game": {
   "alerted": null,
   "big_sent": false,
@@ -14744,6 +14779,41 @@
   "topic": "Methuen home gas explosion",
   "us": true
  },
+ "miami-dade-car-canal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T22:25:04+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-05T22:25:04+00:00",
+  "headlines": [
+   "1 dead after car crashes into canal in Southwest Miami-Dade"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T22:25:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGo4ZDVISWg5UDNUWkhDdWota1M5UXpkZlg1bFJUVEJ0aEw0UVZxVklxa2pFYlFMT2p0RGItRDZzLWZVQnRMQUx5UHNWVEpHMUJMa2JvNE8xRXdlRWNLU3dpdzQxM2R6bVNEYVQxR19sRE9lNU8zUmRjN1BtNmFSWEZkSWVEd0JGa1hFTXlkeUZVYUlRMlZMVHZYTl9DMEN1?oc=5",
+   "published": "2026-12-05T22:21:21+00:00",
+   "title": "1 dead after car crashes into canal in Southwest Miami-Dade"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGo4ZDVISWg5UDNUWkhDdWota1M5UXpkZlg1bFJUVEJ0aEw0UVZxVklxa2pFYlFMT2p0RGItRDZzLWZVQnRMQUx5UHNWVEpHMUJMa2JvNE8xRXdlRWNLU3dpdzQxM2R6bVNEYVQxR19sRE9lNU8zUmRjN1BtNmFSWEZkSWVEd0JGa1hFTXlkeUZVYUlRMlZMVHZYTl9DMEN1?oc=5",
+  "names": [],
+  "one_line": "One person is dead after a car crashes into a canal in Southwest Miami-Dade.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:21:21+00:00",
+    "source": "WSVN",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WSVN"
+  ],
+  "title": "1 dead after car crashes into canal in Southwest Miami-Dade",
+  "topic": "Car crashes into canal",
+  "us": true
+ },
  "miami-store-clerk-assault": {
   "alerted": null,
   "big_sent": false,
@@ -15410,6 +15480,41 @@
   "title": "Three crew rescued after motorboat breaks down off Antique",
   "topic": "Motorboat crew rescue off Antique",
   "us": false
+ },
+ "motorcyclist-saved-train-tracks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T22:25:04+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-05T22:25:04+00:00",
+  "headlines": [
+   "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T22:25:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTW9CMEhUcjUwdmFnd3RGOHBpOWZiUC02Q21kY20tMHp1TXRjSnpwcEgzdU9oZkZ3MTFETGtUNzdUNEd3NEZ6c1FySDU3TFNJVnZhRV9hSlM5RUhKMXhNQjF1b3VJSEJCc2N1dkRxQzlvdkphek0yQkhvSk1MUkVoX1I4aXlqeGR6SV9PeE5DbnBuQXRNdUYtV19uWWhwSF9iX2lZdlNDSnFyd0tqUnV6dzVSUnNBRmY3cWN3U3RBdEFJYkxPN3NTcjZFMldtdlJWZGhEVFBCRFVyVDBmRDl3ZE5R?oc=5",
+   "published": "2026-12-05T21:11:48+00:00",
+   "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTW9CMEhUcjUwdmFnd3RGOHBpOWZiUC02Q21kY20tMHp1TXRjSnpwcEgzdU9oZkZ3MTFETGtUNzdUNEd3NEZ6c1FySDU3TFNJVnZhRV9hSlM5RUhKMXhNQjF1b3VJSEJCc2N1dkRxQzlvdkphek0yQkhvSk1MUkVoX1I4aXlqeGR6SV9PeE5DbnBuQXRNdUYtV19uWWhwSF9iX2lZdlNDSnFyd0tqUnV6dzVSUnNBRmY3cWN3U3RBdEFJYkxPN3NTcjZFMldtdlJWZGhEVFBCRFVyVDBmRDl3ZE5R?oc=5",
+  "names": [],
+  "one_line": "A motorcyclist is rescued from train tracks just seconds before a speeding train passes.",
+  "recent": [
+   {
+    "published": "2026-12-05T21:11:48+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
+  "topic": "Motorcyclist saved near train tracks",
+  "us": true
  },
  "msc-armonia-pomene-bay-cancellation": {
   "alerted": null,
@@ -20574,6 +20679,39 @@
   "topic": "Man rescued from river",
   "us": true
  },
+ "san-francisco-1915-joy-zone-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T22:25:04+00:00",
+  "headlines": [
+   "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T22:25:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdVJuNG1maTNFeTl6aTlGQUpBbXpWR215VE5tSExRR1FNZnMyOWtHbHBIbl9tVmNqdWNJbFNYeVI3M3VldFZhZDBINVRLYUhzTEZXN1RpZ2RBZlIwOGt3cjBmVzdBSzFWTFM4UFliaVZ0Y3BCdVRudUUwV1RJNnFUWHNNdzFWb3RSVW9sUk9Zd3R3YlhwbnZRekRpVWh1SnJmT2l4d2FpV1hvNHJLb0JianNHcmhROTlHNEJKVERibDBYR3Y2Ul9WbC04Z1BmWHFMVi1CeTI5MFlFX01UOEhiMS1FMGpyQUVKbWRqeWFBNUJlRTNzT2lyMjlKNnhYNVJRelI4NHlyNWRVeDNBX1E3MFg1ZFdqR1IwVFhTTGtwdVhnblBZX2JfMEV4MHhWYzhYanpHTW5uNnpEbU9XZnAwYnRHUW5tNUdM0gHIAkFVX3lxTE11Um40bWZpM0V5OXppOUZBSkFtelZHbXlUTm1ITFFHUU1mczI5a0dscEhuX21WY2p1Y0lsU1h5UjczdWV0VmFkMEg1VEthSHNMRlc3VGlnZEFmUjA4a3dyMGZXN0FLMVZMUzhQWWJpVnRjcEJ1VG51RTBXVEk2cVRYc013MVZvdFJVb2xST1l3dHdiWHBudlF6RGlVaHVKcmZPaXh3YWlXWG80cktvQmJqc0dyaFE5OUc0QkpURGJsMFhHdjZSX1ZsLThnUGZYcUxWLUJ5MjkwWUVfTVQ4SGIxLUUwanJBRUptZGp5YUE1QmVFM3NPaXIyOUo2eFg1UlF6Ujg0eXI1ZFV4M0FfUTcwWDVkV2pHUjBUWFNMa3B1WGduUFlfYl8wRXgweFZjOFhqekdNbm42ekRtT1dmcDBidEdRbm01R0w?oc=5",
+   "published": "2026-12-05T20:30:00+00:00",
+   "title": "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdVJuNG1maTNFeTl6aTlGQUpBbXpWR215VE5tSExRR1FNZnMyOWtHbHBIbl9tVmNqdWNJbFNYeVI3M3VldFZhZDBINVRLYUhzTEZXN1RpZ2RBZlIwOGt3cjBmVzdBSzFWTFM4UFliaVZ0Y3BCdVRudUUwV1RJNnFUWHNNdzFWb3RSVW9sUk9Zd3R3YlhwbnZRekRpVWh1SnJmT2l4d2FpV1hvNHJLb0JianNHcmhROTlHNEJKVERibDBYR3Y2Ul9WbC04Z1BmWHFMVi1CeTI5MFlFX01UOEhiMS1FMGpyQUVKbWRqeWFBNUJlRTNzT2lyMjlKNnhYNVJRelI4NHlyNWRVeDNBX1E3MFg1ZFdqR1IwVFhTTGtwdVhnblBZX2JfMEV4MHhWYzhYanpHTW5uNnpEbU9XZnAwYnRHUW5tNUdM0gHIAkFVX3lxTE11Um40bWZpM0V5OXppOUZBSkFtelZHbXlUTm1ITFFHUU1mczI5a0dscEhuX21WY2p1Y0lsU1h5UjczdWV0VmFkMEg1VEthSHNMRlc3VGlnZEFmUjA4a3dyMGZXN0FLMVZMUzhQWWJpVnRjcEJ1VG51RTBXVEk2cVRYc013MVZvdFJVb2xST1l3dHdiWHBudlF6RGlVaHVKcmZPaXh3YWlXWG80cktvQmJqc0dyaFE5OUc0QkpURGJsMFhHdjZSX1ZsLThnUGZYcUxWLUJ5MjkwWUVfTVQ4SGIxLUUwanJBRUptZGp5YUE1QmVFM3NPaXIyOUo2eFg1UlF6Ujg0eXI1ZFV4M0FfUTcwWDVkV2pHUjBUWFNMa3B1WGduUFlfYl8wRXgweFZjOFhqekdNbm42ekRtT1dmcDBidEdRbm01R0w?oc=5",
+  "names": [],
+  "one_line": "An article looks back at the 1915 San Francisco World's Fair amusement park.",
+  "recent": [
+   {
+    "published": "2026-12-05T20:30:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor",
+  "topic": "San Francisco 1915 fair history",
+  "us": true
+ },
  "san-francisco-events-roundup-dec": {
   "alerted": null,
   "big_sent": false,
@@ -24019,6 +24157,39 @@
   ],
   "title": "8 injured, including 2 children, after vehicle crashes into Torrance restaurant",
   "topic": "Torrance restaurant truck crash",
+  "us": true
+ },
+ "toys-for-tots-seattle-fire-station": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T22:25:04+00:00",
+  "headlines": [
+   "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T22:25:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWM5WVR1cFk4bW55NHQ3dk56Q3lpdS1pNEN3NGpyVVBHYm00RWxDcV9JZkY2aTBMeWoyR001eGtrSkhJZXo0N3RMSGhvWFFiTUhKR19HVFpBUEpRd3NyU29Bdmxsa01tNHRvdzdDODVIb1VHSzhLSUxvYUxYOE9kcGludEhrUWhjb01NNFFHMlYxSHNqR19kcXY3RWQtSkxnWXdGZDd3WWlZTFRnYWVsaDhKaUowdDhvbTBISlZmUmJUTWc?oc=5",
+   "published": "2026-12-05T22:19:00+00:00",
+   "title": "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWM5WVR1cFk4bW55NHQ3dk56Q3lpdS1pNEN3NGpyVVBHYm00RWxDcV9JZkY2aTBMeWoyR001eGtrSkhJZXo0N3RMSGhvWFFiTUhKR19HVFpBUEpRd3NyU29Bdmxsa01tNHRvdzdDODVIb1VHSzhLSUxvYUxYOE9kcGludEhrUWhjb01NNFFHMlYxSHNqR19kcXY3RWQtSkxnWXdGZDd3WWlZTFRnYWVsaDhKaUowdDhvbTBISlZmUmJUTWc?oc=5",
+  "names": [],
+  "one_line": "Fire department collects Toys for Tots donations in West Seattle.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:19:00+00:00",
+    "source": "West Seattle Blog...",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "West Seattle Blog..."
+  ],
+  "title": "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral",
+  "topic": "Toys for Tots charity drive",
   "us": true
  },
  "transocean-valaris-acquisition": {

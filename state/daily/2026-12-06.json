@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -9,6 +9,41 @@
    "story": "egyptian-sailors-repatriation-cuba",
    "title": "11 Egyptian Seafarers Due Home After Rescue off Cuba",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "columbia-apartment-fire-rescue",
+   "title": "Woman tossed baby to neighbors below, then jumped to escape Columbia apartment fire, officials say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "toys-for-tots-seattle-fire-station",
+   "title": "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "motorcyclist-saved-train-tracks",
+   "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "san-francisco-1915-joy-zone-history",
+   "title": "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "miami-dade-car-canal-crash",
+   "title": "1 dead after car crashes into canal in Southwest Miami-Dade",
+   "us": true
   }
  ],
  "morning_sent": false,
