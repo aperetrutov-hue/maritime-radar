@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -43,6 +43,34 @@
    "score": 25,
    "story": "miami-dade-car-canal-crash",
    "title": "1 dead after car crashes into canal in Southwest Miami-Dade",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "houston-area-fiery-crash",
+   "title": "Driver charged with intoxication manslaughter after deadly, fiery FM 1960 crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "morbi-car-tanker-collision",
+   "title": "Runaway Freight Truck Crushes Pickup Into Tanker, Killing Two",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "luxury-cruise-ship-southampton-return",
+   "title": "PortMiami Sees First Ever Shore-to-Ship LNG Transfer as More Ships Use Cleaner Fuel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Bahamas Search Fails to Find Missing Savannah Firefighter",
    "us": true
   }
  ],
