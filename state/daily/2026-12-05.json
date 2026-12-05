@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 60,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -298,6 +298,11 @@
    "conf": 100,
    "reason": "Directly connected to Russian military attacks on Kyiv during the ongoing war in Ukraine.",
    "title": "Two killed, 17 injured in new Russian attacks on Kiev"
+  },
+  {
+   "conf": 100,
+   "reason": "Pearl Harbor attack during WWII",
+   "title": "Pearl Harbor survivor says Japan's surprise attack still \"burned in\" his memory"
   }
  ],
  "items": [
@@ -1629,6 +1634,34 @@
    "score": 40,
    "story": "shipwreck-lock-secret-code",
    "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "miles-davis-centenary-cagliari",
+   "title": "An exhibition in Cagliari to celebrate Miles Davis' centenary.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Diners evacuated as kitchen at floating Paddington restaurant sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "rousouli-musical-decline",
+   "title": "Rousouli Declines Another Dion-Inspired Musical",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "celine-dion-uk-concerts",
+   "title": "‘Hello London!’ Celine Dion to stage two UK concerts next July, cementing her comeback after health battle",
    "us": false
   }
  ],
