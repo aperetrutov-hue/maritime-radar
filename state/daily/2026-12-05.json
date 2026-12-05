@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 70,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1969,6 +1969,27 @@
    "score": 60,
    "story": "shipwreck-windfall-cubans",
    "title": "Cuba shipwreck: storm sinks cargo ship, goods wash ashore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "massachusetts-ferry-service-study",
+   "title": "A new water transportation study is laying out a long-term investment plan aimed at improving ferry service in Massachusetts.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "coast-guard-cutter-st-ignace-security",
+   "title": "An unauthorized person boarded a Coast Guard cutter in St. Ignace, triggering sprinklers and an emergency response. No fire was found. See link below ⬇️ 📸 Chalabala, Getty Images",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mein-schiff-3-itinerary-revision",
+   "title": "TUI's Mein Schiff 3 revises Christmas cruise itinerary, cancelling calls at Tenerife and Gran Canaria",
    "us": false
   }
  ],
