@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -383,6 +383,16 @@
    "conf": 90,
    "reason": "Statements by Iranian leadership regarding US economic pressure and conflict.",
    "title": "Pezeshkian: The U.S. is trying to force Iran to surrender through economic pressure"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker struck by an unidentified projectile off the coast of the UAE, indicating regional conflict or attack dynamics.",
+   "title": "Tanker Struck By Unidentified Projectile Off UAE"
+  },
+  {
+   "conf": 90,
+   "reason": "China Coast Guard used a water cannon against a Philippine vessel in the disputed South China Sea.",
+   "title": "China Fires Water Cannon At Philippine Vessel In South China Sea"
   }
  ],
  "items": [
@@ -1911,6 +1921,55 @@
    "story": "three-rescued-sinking-boat-new-orleans",
    "title": "Three rescued after boat begins sinking in foggy waterway near New Orleans, USCG says",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oosterdam-australia-new-zealand-2028",
+   "title": "HAL-Holland America deploys reimagined Oosterdam to Australia and New Zealand for 2028–2029 season",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "safford-acid-tanker-crash",
+   "title": "Vehicle rolls after striking acid tanker between Safford and Morenci",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "american-legion-donation",
+   "title": "American Legion Auxiliary Unit 360 donates cold weather accessories",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "explora-journeys-river-cruise",
+   "title": "Explora Journeys plans European river cruise debut in 2029",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "louisiana-man-nasa-wheel",
+   "title": "NASA Wheel Worth $40K Listed for $2K by Louisiana Man",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cuba shipwreck: storm sinks cargo ship, goods wash ashore",
+   "us": false
   }
  ],
  "learned": [

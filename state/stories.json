@@ -688,6 +688,39 @@
   "topic": "American Heritage Basketball",
   "us": true
  },
+ "american-legion-donation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T19:50:21+00:00",
+  "headlines": [
+   "American Legion Auxiliary Unit 360 donates cold weather accessories"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T19:50:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRy1LM25YRmxCOGpoN3puTkpTS1JpNmZub0ZRR1hQNnU5Z0tiU2JSMFhJZjlNM3NvNi01aHN5ZzJlaTl3S09IamZIdlVxYUpHdWlPQ2VkWUFmLVlsQXBjaUtIYzU5M1VLOU5XREhwVWRabEs5MWgxSElnMUFXSlZKY0JBSjJFRmhhWjYtekVFUG5hY0pBNy1OdjBxZ195WG5iSlFhQ3VXeDY4TlBuX2ZEbw?oc=5",
+   "published": "2026-12-05T19:31:20+00:00",
+   "title": "American Legion Auxiliary Unit 360 donates cold weather accessories"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRy1LM25YRmxCOGpoN3puTkpTS1JpNmZub0ZRR1hQNnU5Z0tiU2JSMFhJZjlNM3NvNi01aHN5ZzJlaTl3S09IamZIdlVxYUpHdWlPQ2VkWUFmLVlsQXBjaUtIYzU5M1VLOU5XREhwVWRabEs5MWgxSElnMUFXSlZKY0JBSjJFRmhhWjYtekVFUG5hY0pBNy1OdjBxZ195WG5iSlFhQ3VXeDY4TlBuX2ZEbw?oc=5",
+  "names": [],
+  "one_line": "American Legion Auxiliary Unit 360 donated cold weather accessories to the community.",
+  "recent": [
+   {
+    "published": "2026-12-05T19:31:20+00:00",
+    "source": "The Standard-Speaker",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Standard-Speaker"
+  ],
+  "title": "American Legion Auxiliary Unit 360 donates cold weather accessories",
+  "topic": "american-legion-donation",
+  "us": true
+ },
  "american-west-paddlewheeler-retirement": {
   "alerted": null,
   "big_sent": false,
@@ -3634,7 +3667,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 102,
+    "hours": 103,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
@@ -3643,12 +3676,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 29,
+    "hours": 30,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.3,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 47050
+    "views": 47558
    }
   ]
  },
@@ -5415,12 +5448,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 22,
+    "hours": 23,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.4,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 106429
+    "views": 108952
    }
   ]
  },
@@ -7535,6 +7568,39 @@
   "topic": "Exmar LNG carrier conversions",
   "us": false
  },
+ "explora-journeys-river-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T19:50:21+00:00",
+  "headlines": [
+   "Explora Journeys plans European river cruise debut in 2029"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T19:50:21+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17017-explora-journeys-plans-european-river-cruise-debut",
+   "published": "2026-12-05T19:50:21+00:00",
+   "title": "Explora Journeys plans European river cruise debut in 2029"
+  },
+  "link": "https://www.cruisemapper.com/news/17017-explora-journeys-plans-european-river-cruise-debut",
+  "names": [],
+  "one_line": "Explora Journeys announced plans for its European river cruise debut in 2029.",
+  "recent": [
+   {
+    "published": "2026-12-05T19:50:21+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Explora Journeys plans European river cruise debut in 2029",
+  "topic": "explora-journeys-river-cruise",
+  "us": true
+ },
  "express-skopelitis-anchor-loss": {
   "alerted": null,
   "big_sent": false,
@@ -8824,21 +8890,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 213,
+    "hours": 214,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 257273
+    "views": 257352
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 167,
+    "hours": 168,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 44.3,
+    "ratio": 44.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 146038
+    "views": 146717
    }
   ]
  },
@@ -11562,12 +11628,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 148,
+    "hours": 149,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.3,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 265810
+    "views": 266171
    }
   ]
  },
@@ -13471,6 +13537,33 @@
   "topic": "Louis Guy obituary",
   "us": true
  },
+ "louisiana-man-nasa-wheel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T19:50:21+00:00",
+  "headlines": [
+   "NASA Wheel Worth $40K Listed for $2K by Louisiana Man"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T19:50:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmRENEYycTJCM0xYWjlDeEdqMXhEY3hOblktakRULXI2Z2t0LVBtNWxYb2NxbFhMTXV2UWs2N1l0Z2VZNzczVnppU2lpb3g4a0ZOa3RxdnRZN05yRG9TeUlzTzZBMEphWlNiMjhCREh5VXE2VklTbTM1VjczZjhaZHpQRXNuX24tQ3BPYXBiMlM5QURiV19RS2l2aG1QX2dyYVZWdE1ib0pxcEtORXFsLXd6SXVTQQ?oc=5",
+   "published": "2026-12-05T02:49:29+00:00",
+   "title": "NASA Wheel Worth $40K Listed for $2K by Louisiana Man"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmRENEYycTJCM0xYWjlDeEdqMXhEY3hOblktakRULXI2Z2t0LVBtNWxYb2NxbFhMTXV2UWs2N1l0Z2VZNzczVnppU2lpb3g4a0ZOa3RxdnRZN05yRG9TeUlzTzZBMEphWlNiMjhCREh5VXE2VklTbTM1VjczZjhaZHpQRXNuX24tQ3BPYXBiMlM5QURiV19RS2l2aG1QX2dyYVZWdE1ib0pxcEtORXFsLXd6SXVTQQ?oc=5",
+  "names": [],
+  "one_line": "A Louisiana man listed a NASA wheel worth $40,000 for sale at $2,000.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "NASA Wheel Worth $40K Listed for $2K by Louisiana Man",
+  "topic": "louisiana-man-nasa-wheel",
+  "us": true
+ },
  "louisville-crane-barge-ntsb": {
   "alerted": null,
   "big_sent": false,
@@ -14788,12 +14881,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 235,
+    "hours": 236,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.7,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1501440
+    "views": 1502140
    }
   ]
  },
@@ -16947,6 +17040,41 @@
   "title": "OOCL Chancay Makes First Port Call at DP World San Antonio, Chile",
   "topic": "OOCL Chancay port call",
   "us": false
+ },
+ "oosterdam-australia-new-zealand-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T19:50:21+00:00",
+  "headlines": [
+   "HAL-Holland America deploys reimagined Oosterdam to Australia and New Zealand for 2028–2029 season"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T19:50:21+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17016-holland-america-deploys-reimagined-oosterdam-australia-new-zealand",
+   "published": "2026-12-05T19:50:21+00:00",
+   "title": "HAL-Holland America deploys reimagined Oosterdam to Australia and New Zealand for 2028–2029 season"
+  },
+  "link": "https://www.cruisemapper.com/news/17016-holland-america-deploys-reimagined-oosterdam-australia-new-zealand",
+  "names": [
+   "Oosterdam"
+  ],
+  "one_line": "Holland America Line announced the deployment of the Oosterdam to Australia and New Zealand for the 2028-2029 season.",
+  "recent": [
+   {
+    "published": "2026-12-05T19:50:21+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "HAL-Holland America deploys reimagined Oosterdam to Australia and New Zealand for 2028–2029 season",
+  "topic": "Oosterdam Australia cruise deployment",
+  "us": true
  },
  "oosterdam-calls-at-valparaiso": {
   "alerted": null,
@@ -19713,12 +19841,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 94,
+    "hours": 95,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.6,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 128727
+    "views": 129029
    }
   ]
  },
@@ -19894,6 +20022,41 @@
   "title": "Ship Happens... Quiz",
   "topic": "Maritime safety quiz",
   "us": false
+ },
+ "safford-acid-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T19:50:21+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-05T19:50:21+00:00",
+  "headlines": [
+   "Vehicle rolls after striking acid tanker between Safford and Morenci"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T19:50:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWlNoSjlMOUw4d0NuU2RPRmV0cjVMMHozQnhqR0h0ZGFEd1VpX21jRnpDektLVUpuUmlVN0tCOTV0R1FLdmlKcm0wM1YxbThZRWdGZDZUVkFadGhEeEQ0M2lGMGhMa0pSYnF0TldCdjBlNVVFdU9BdkktVVhMNGU0T0M1REpES2hxSlZyeHMydEJGdkF0Ym9aQVMtXzVSandEeEtiRmtPN1hBaUxpMlFjci0yVGNnLTB4QVdCTnpTRlJ2RmRub1VWWHF1NnJTQ0t0U0VsZ00zXzFuZUJKdm5SOV9B?oc=5",
+   "published": "2026-12-05T19:12:00+00:00",
+   "title": "Vehicle rolls after striking acid tanker between Safford and Morenci"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWlNoSjlMOUw4d0NuU2RPRmV0cjVMMHozQnhqR0h0ZGFEd1VpX21jRnpDektLVUpuUmlVN0tCOTV0R1FLdmlKcm0wM1YxbThZRWdGZDZUVkFadGhEeEQ0M2lGMGhMa0pSYnF0TldCdjBlNVVFdU9BdkktVVhMNGU0T0M1REpES2hxSlZyeHMydEJGdkF0Ym9aQVMtXzVSandEeEtiRmtPN1hBaUxpMlFjci0yVGNnLTB4QVdCTnpTRlJ2RmRub1VWWHF1NnJTQ0t0U0VsZ00zXzFuZUJKdm5SOV9B?oc=5",
+  "names": [],
+  "one_line": "A vehicle rolled over after striking an acid tanker on a roadway between Safford and Morenci.",
+  "recent": [
+   {
+    "published": "2026-12-05T19:12:00+00:00",
+    "source": "Eastern Arizona Courier",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Eastern Arizona Courier"
+  ],
+  "title": "Vehicle rolls after striking acid tanker between Safford and Morenci",
+  "topic": "safford-acid-tanker-crash",
+  "us": true
  },
  "sagamore-bridge-tanker-crash": {
   "alerted": "2026-12-03T03:30:43+00:00",
@@ -20785,12 +20948,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 199,
+    "hours": 200,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 294263
+    "views": 294446
    }
   ]
  },
@@ -20863,38 +21026,48 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T10:00:52+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-05T19:50:21+00:00",
+  "brk_score": 65,
   "eff": 62,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck off northern Cuba turns into a \"treasure hunt\" for locals",
-   "What ship sank off Cuba? The Halima, whose washed-up cargo has crowds scavenging near Mariel",
    "Cubans rush to beach for goods from a sunken container ship",
    "What Happens When a Ship Wrecks in Cuba?",
    "‘Treasure Hunt’ Begins After Cargo Ship Sinks Off Cuba, Thousands Head to Shore",
-   "Shipwreck kicks off ‘treasure hunt’ in Cuba"
+   "Shipwreck kicks off ‘treasure hunt’ in Cuba",
+   "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
+   "Cuba shipwreck: storm sinks cargo ship, goods wash ashore"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T14:12:02+00:00",
+  "last_seen": "2026-12-05T19:50:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUFBQ244QURSUmUxYXFGc1lxNGFkMUhMeUhEMDhJdjdBZ05vaGpXbEgzeDVtUjZLUUZyZThQMmFrbll5SE1aS2tqa1czTUJZTm5vbXE1WEhvRW9TQjBpUEQ0ZDc4N3FQMGI4eFh2OGdYUWNqeFRyVHpMWTc5TVc3Y0QxU0hqTXVyQnU4MFNfMGlMczdhMmIzRGJzaG1xNGc?oc=5",
-   "published": "2026-12-05T09:54:24+00:00",
-   "title": "‘Treasure Hunt’ Begins After Cargo Ship Sinks Off Cuba, Thousands Head to Shore"
+   "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
+   "published": "2026-12-05T17:55:08+00:00",
+   "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt"
   },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblRqSy1hWTEyN3lPVG54dmJsbnpoVDBZQThWUXVtT3JyUkVEeks5MVRrbjI0WnRjcUJTdVNwdFNyRWs1bkxPWEUwOVYzTm9sZmtKQlB0ZEJtZVNSUGp0X2FUWFcyUlhnYm9vNzBKNGRTWVlvVUZSSHdDTVBPNmtqN2pLc2ZlTXpzQmZ3V3JR?oc=5",
+  "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
   "names": [
    "Halima"
   ],
-  "one_line": "Cuban residents scour local beaches after a containership sinks and washes cargo ashore.",
+  "one_line": "Thousands of Cubans flocked to a beach west of Havana after goods from a shipwreck washed ashore.",
   "recent": [
    {
     "published": "2026-12-05T09:54:24+00:00",
     "source": "UrduPoint",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T17:55:08+00:00",
+    "source": "gCaptain",
+    "trade": true
+   },
+   {
+    "published": "2026-12-05T17:11:17+00:00",
+    "source": "The Weather Channel",
+    "trade": false
    }
   ],
-  "score": 62,
+  "score": 65,
   "sources": [
    "France 24",
    "Yahoo News Canada",
@@ -20929,9 +21102,11 @@
    "MLQ.ai",
    "PJ Media",
    "UrduPoint",
-   "Gulf Daily News (Bahrain)"
+   "Gulf Daily News (Bahrain)",
+   "gCaptain",
+   "The Weather Channel"
   ],
-  "title": "Cubans Scour Beaches After Containership Sinks",
+  "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
   "topic": "Shipwreck provides windfall in Cuba",
   "us": true
  },
@@ -26250,30 +26425,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 100,
+    "hours": 101,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 4.0,
+    "ratio": 4.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 74597
+    "views": 75804
    },
    {
     "channel": "Unreal Zone",
-    "hours": 52,
+    "hours": 53,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 47622
+    "views": 47925
    },
    {
     "channel": "Unreal Zone",
-    "hours": 28,
+    "hours": 29,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
-    "ratio": 1.3,
+    "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 24496
+    "views": 25303
    }
   ]
  },
@@ -26299,12 +26474,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 73,
+    "hours": 74,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 3.1,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 147726
+    "views": 149458
    }
   ]
  },
@@ -26330,7 +26505,7 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 223,
+    "hours": 224,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
