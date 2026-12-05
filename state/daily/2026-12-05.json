@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -363,6 +363,11 @@
    "conf": 50,
    "reason": "Political statements concerning regional cooperation and security declarations.",
    "title": "Pezeshkian: Adopting Tehran Declaration a major step toward strengthening effectiveness of regional cooperation"
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile attack on a commercial tanker off the UAE",
+   "title": "Indian tanker carrying 33 seafarers targeted in projectile attack off UAE, all crew safe"
   }
  ],
  "items": [
@@ -1835,6 +1840,41 @@
    "story": "commanders-seahawks-football-game",
    "title": "With three turnovers, Commanders defense stuns Seahawks",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "unrelated-podcast-episode",
+   "title": "Linfield host champions Larne in titanic Windsor Park clash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "unrelated-podcast-episode",
+   "title": "Woman tossed baby from balcony to neighbors below, then jumped to escape Columbia apartment fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "pasco-road-crash",
+   "title": "Motorcyclist dies in crash at Martin County intersection",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "florida-murder-investigation-arrest",
+   "title": "Assistant principal accused of killing Norland teacher heads to trial in January",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-lock-secret-code",
+   "title": "CT Scans Reveal 400-Year-Old Combination to Shipwreck Padlock: ANCE",
+   "us": false
   }
  ],
  "learned": [
