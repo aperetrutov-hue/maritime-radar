@@ -447,6 +447,10 @@ def handle_item(it, c, day):
     fresh_brk = s.get("brk_at") and NOW - parse(s["brk_at"]) < timedelta(hours=12) \
         and s.get("brk_score", 0) >= CFG["alert"]["min_score"]
     young = bool(hot_key) or NOW - parse(s["first_seen"]) < timedelta(hours=48)
+    if fresh_brk and young and not recently and confirmed and not hot_key and "checked_old" not in s:
+        s["checked_old"] = event_started(it, c)  # one Google News look-up per story, only when it would be alerted
+        if s["checked_old"]: s.setdefault("started", s["checked_old"]); print("old event, no alert:", it["title"][:90])
+    if s.get("checked_old") and not hot_key: young = False  # an old event dressed as news goes to the morning only
     if fresh_brk and young and not recently and confirmed:
         kind = "update" if hot_key else "us" if s["us"] else "world"
         if tg(alert_text(it, c, kind), preview=True):
@@ -512,6 +516,30 @@ def story_start(st):
     n = max(range(len(ds)), key=lambda i: sum(1 for x in ds[i:] if x - ds[i] <= timedelta(days=3)))
     while n > 0 and ds[n] - ds[n - 1] <= timedelta(days=4): n -= 1
     return iso(min(ds[n], NOW))
+
+def event_started(it, c):
+    """Old news dressed as new (2026-12-05: a woman lost in the Bahamas in April came back as "missing at sea" when the
+    search ended). Search the last 12 months for the same event: if it was reported more than 3 days ago, return that
+    first date; else None. Same event = a shared ship/person name, or most of the headline's distinctive words."""
+    names = str_names(c.get("names"))[:2]
+    tw = words(it["title"])
+    if not names and len(tw) < 3: return None
+    q = " ".join(f'"{n}"' for n in names) if names else " ".join(sorted(tw))
+    q += " after:" + (NOW - timedelta(days=365)).date().isoformat()
+    try:
+        r = requests.get("https://news.google.com/rss/search?q=" + urllib.parse.quote_plus(q) + "&hl=en-US&gl=US&ceid=US:en",
+                         headers=UA, timeout=25)
+        if r.status_code != 200: return None
+        rows = [(datetime(*x.published_parsed[:6], tzinfo=timezone.utc), x.get("title", ""))
+                for x in feedparser.parse(r.content).entries if x.get("published_parsed")]
+    except Exception as ex:
+        print("event_started fail", ex); return None
+    nw = words(" ".join(names))
+    def same(t):  # a name alone is not enough ("Pezeshkian", "Senator" are everywhere): it needs one more shared word
+        if names: return any(n.lower() in t.lower() for n in names) and len((words(t) & tw) - nw) >= 1
+        return len(words(t) & tw) >= 0.7 * len(tw)
+    old = sorted(d for d, t in rows if NOW - d > timedelta(days=3) and same(t))
+    return iso(old[0]) if len(old) >= 2 else None
 
 # ---------- morning ----------
 RANK = """You pick today's video topics for a US YouTube channel about maritime news. Today is {today}.
