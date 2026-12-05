@@ -3521,6 +3521,41 @@
   "topic": "Norovirus outbreak on Caribbean Princess",
   "us": true
  },
+ "carmel-high-school-cyberattack": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T23:03:39+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-05T23:03:39+00:00",
+  "headlines": [
+   "Carmel High School cancels classes Monday amid cyberattack probe"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T23:03:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
+   "published": "2026-12-05T19:53:04+00:00",
+   "title": "Carmel High School cancels classes Monday amid cyberattack probe"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
+  "names": [],
+  "one_line": "Carmel High School cancels classes amid a cyberattack probe.",
+  "recent": [
+   {
+    "published": "2026-12-05T19:53:04+00:00",
+    "source": "Chicago Tribune",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Chicago Tribune"
+  ],
+  "title": "Carmel High School cancels classes Monday amid cyberattack probe",
+  "topic": "School cyberattack investigation",
+  "us": true
+ },
  "carnival-cruise-ships-size-ranking": {
   "alerted": null,
   "big_sent": false,
@@ -15120,21 +15155,22 @@
   "us": true
  },
  "mississippi-river-ship-sinking-rescue": {
-  "alerted": null,
+  "alerted": "2026-12-05T23:03:39+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-05T17:54:24+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-05T17:54:24+00:00",
   "headlines": [
-   "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says"
+   "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
+   "NOPD first responders sue over Mississippi River crash"
   ],
-  "hot": null,
-  "last_seen": "2026-12-05T17:54:24+00:00",
+  "hot": "mississippi-river-ship-sinking-rescue",
+  "last_seen": "2026-12-05T23:03:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHdLTDR3d1k5QllQbkVXQmJacXdDV25OVncwUjZNa3pyLU9uQUQ3Y010RDY4b1RCbVJUV01VQmF4MUsxOTBnZ3FvRUtMN1owaWMtdVNDQ0NfM2Q0NFdEam03Q2ZxSmpna0RuTEIyMVA0c29nV3ZVRnRGSmNDMkxuRkxXbnpmYmlZZGU1SnpXZHFadm8zdWFTVVhXSFJVOXRpaGtZU0Mwd1hUYmYxVjZIb3FYSmNVZVJDYm01VG8yQnJFOXdtWFHSAdoBQVVfeXFMTUItbDItMVZOZ2p4MXdsTUFyTXZSUkdweTZEdUI0bmhmWGg0d1hwTzFfbExJZFJPQXJMSDdzckViZHMyVjF4TEIzTzFGaWY4Q0VwMEo0azgyZ0JZMjJuSXh0UDFZRnBQQU50MEJmRFFTblgzUGE4VnFscm1Ic2pUMGZGbTVxajVoRzJaamJwSy0zUEU2UWhCU0VFVEZlNW5VWEhQUGFjOXhpTlhacTZxWTluZ05xM1drM0JxR1RBbE13NEN6eFBVT3VqQ09fOHd4RjQyQ2VxMXdSQ3c?oc=5",
-   "published": "2026-12-05T17:40:00+00:00",
-   "title": "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
+   "published": "2026-12-05T21:46:53+00:00",
+   "title": "NOPD first responders sue over Mississippi River crash"
   },
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHdLTDR3d1k5QllQbkVXQmJacXdDV25OVncwUjZNa3pyLU9uQUQ3Y010RDY4b1RCbVJUV01VQmF4MUsxOTBnZ3FvRUtMN1owaWMtdVNDQ0NfM2Q0NFdEam03Q2ZxSmpna0RuTEIyMVA0c29nV3ZVRnRGSmNDMkxuRkxXbnpmYmlZZGU1SnpXZHFadm8zdWFTVVhXSFJVOXRpaGtZU0Mwd1hUYmYxVjZIb3FYSmNVZVJDYm01VG8yQnJFOXdtWFHSAdoBQVVfeXFMTUItbDItMVZOZ2p4MXdsTUFyTXZSUkdweTZEdUI0bmhmWGg0d1hwTzFfbExJZFJPQXJMSDdzckViZHMyVjF4TEIzTzFGaWY4Q0VwMEo0azgyZ0JZMjJuSXh0UDFZRnBQQU50MEJmRFFTblgzUGE4VnFscm1Ic2pUMGZGbTVxajVoRzJaamJwSy0zUEU2UWhCU0VFVEZlNW5VWEhQUGFjOXhpTlhacTZxWTluZ05xM1drM0JxR1RBbE13NEN6eFBVT3VqQ09fOHd4RjQyQ2VxMXdSQ3c?oc=5",
   "names": [],
@@ -15144,11 +15180,17 @@
     "published": "2026-12-05T17:40:00+00:00",
     "source": "FOX 8 Local First",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T21:46:53+00:00",
+    "source": "cedarnews.net",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "FOX 8 Local First"
+   "FOX 8 Local First",
+   "cedarnews.net"
   ],
   "title": "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
   "topic": "Ship sinks near Mississippi River",
@@ -15489,10 +15531,11 @@
   "brk_score": 15,
   "first_seen": "2026-12-05T22:25:04+00:00",
   "headlines": [
-   "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By"
+   "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
+   "VIDEO - Vietnam: He Saves a Man from Certain Death One Second Before a Train Passes"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T22:25:04+00:00",
+  "last_seen": "2026-12-05T23:03:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTW9CMEhUcjUwdmFnd3RGOHBpOWZiUC02Q21kY20tMHp1TXRjSnpwcEgzdU9oZkZ3MTFETGtUNzdUNEd3NEZ6c1FySDU3TFNJVnZhRV9hSlM5RUhKMXhNQjF1b3VJSEJCc2N1dkRxQzlvdkphek0yQkhvSk1MUkVoX1I4aXlqeGR6SV9PeE5DbnBuQXRNdUYtV19uWWhwSF9iX2lZdlNDSnFyd0tqUnV6dzVSUnNBRmY3cWN3U3RBdEFJYkxPN3NTcjZFMldtdlJWZGhEVFBCRFVyVDBmRDl3ZE5R?oc=5",
    "published": "2026-12-05T21:11:48+00:00",
@@ -15506,11 +15549,17 @@
     "published": "2026-12-05T21:11:48+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T12:14:00+00:00",
+    "source": "Entrevue.fr",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Entrevue.fr"
   ],
   "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
   "topic": "Motorcyclist saved near train tracks",
@@ -16998,6 +17047,39 @@
   ],
   "title": "Donations pour in for family of NYPD detective after North Lindenhurst tragedy",
   "topic": "Donations for NYPD detective family",
+  "us": true
+ },
+ "oakland-fire-memorial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T23:03:39+00:00",
+  "headlines": [
+   "Symphony Honors 36 Victims of Oakland Fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T23:03:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVRfNUw0YjJmaS1VWFM4bXFfRnl4a0F1UTlUelF3aUpKaTVtSmtVNHlQTGhEX1RLOGdpZ1ZiSVlwQnRtc0ZWV1RodFRONkxYS1pkMVFtTmZRMXpHWXpMM2lza3g3NVJuZkMxWFFJajRlZlowUHgyb3pGWHY1eTlUVHY1WGxTUUlZQWpyU1JQY0YtZzY0dWNyN1V6Q0hwYVBVZXc?oc=5",
+   "published": "2026-12-05T22:54:00+00:00",
+   "title": "Symphony Honors 36 Victims of Oakland Fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVRfNUw0YjJmaS1VWFM4bXFfRnl4a0F1UTlUelF3aUpKaTVtSmtVNHlQTGhEX1RLOGdpZ1ZiSVlwQnRtc0ZWV1RodFRONkxYS1pkMVFtTmZRMXpHWXpMM2lza3g3NVJuZkMxWFFJajRlZlowUHgyb3pGWHY1eTlUVHY1WGxTUUlZQWpyU1JQY0YtZzY0dWNyN1V6Q0hwYVBVZXc?oc=5",
+  "names": [],
+  "one_line": "A symphony honors the 36 victims of the Oakland warehouse fire.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:54:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Symphony Honors 36 Victims of Oakland Fire",
+  "topic": "Oakland fire victims memorial",
   "us": true
  },
  "oakland-warehouse-fire-anniversary": {
@@ -25771,6 +25853,39 @@
   "title": "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers",
   "topic": "Utility tender for icebreaker",
   "us": false
+ },
+ "vanguard-american-heritage-football": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T23:03:39+00:00",
+  "headlines": [
+   "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS"
+  ],
+  "hot": "american-heritage-new-orleans",
+  "last_seen": "2026-12-05T23:03:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQllLYkxuVEhXeVc0QTF5MDN1WlMxeU01TUs3LXVTd2xGS20yUFJyaHlSZlJMbW1yVWc0STgya0RzQUczaVIwdU9fUzljdGoxWXJlejlEeTZEaEJZdzdXTjdpeXJJRHp6MjRQaS1sT2djalVCWW5lWDdQQmUwdVh0dy1uSmwwT3QzaU5PcFJVMkVIejJ0dW1CcEZxNWIyUW0z?oc=5",
+   "published": "2026-12-05T20:00:34+00:00",
+   "title": "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQllLYkxuVEhXeVc0QTF5MDN1WlMxeU01TUs3LXVTd2xGS20yUFJyaHlSZlJMbW1yVWc0STgya0RzQUczaVIwdU9fUzljdGoxWXJlejlEeTZEaEJZdzdXTjdpeXJJRHp6MjRQaS1sT2djalVCWW5lWDdQQmUwdVh0dy1uSmwwT3QzaU5PcFJVMkVIejJ0dW1CcEZxNWIyUW0z?oc=5",
+  "names": [],
+  "one_line": "Vanguard defeats American Heritage in a high school football semifinal.",
+  "recent": [
+   {
+    "published": "2026-12-05T20:00:34+00:00",
+    "source": "Sun Sentinel",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Sun Sentinel"
+  ],
+  "title": "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS",
+  "topic": "High school football semifinal",
+  "us": true
  },
  "vermont-measles-outbreak": {
   "alerted": null,

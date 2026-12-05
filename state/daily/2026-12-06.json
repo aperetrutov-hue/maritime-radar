@@ -1,7 +1,31 @@
 {
- "ai_calls": 4,
- "alerts": [],
- "blocked": [],
+ "ai_calls": 5,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
+   "story": "mississippi-river-ship-sinking-rescue",
+   "time": "2026-12-05T23:03:39+00:00",
+   "title": "NOPD first responders sue over Mississippi River crash",
+   "topic": "Ship sinks near Mississippi River"
+  }
+ ],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Commander of IRGC Navy says Iran awaiting US fleet's approach to sink it"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pentagon believes Iran likely shot down US F-16 near Hormuz – Washington Post"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing ship attacks in the Middle East region.",
+   "title": "Seafarer dies on Navios tanker in barrage of ship attacks off Fujairah"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -71,6 +95,41 @@
    "score": 40,
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Bahamas Search Fails to Find Missing Savannah Firefighter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "motorcyclist-saved-train-tracks",
+   "title": "VIDEO - Vietnam: He Saves a Man from Certain Death One Second Before a Train Passes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "NOPD first responders sue over Mississippi River crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oakland-fire-memorial",
+   "title": "Symphony Honors 36 Victims of Oakland Fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "vanguard-american-heritage-football",
+   "title": "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "carmel-high-school-cyberattack",
+   "title": "Carmel High School cancels classes Monday amid cyberattack probe",
    "us": true
   }
  ],
