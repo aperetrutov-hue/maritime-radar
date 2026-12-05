@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -144,6 +144,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran-US war: Trump says US pilot rescued after F-16 crash near Hormuz; Pezeshkian says Tehran ready for dialogue with Washington"
+  },
+  {
+   "conf": 100,
+   "reason": "Fighter jet downed near Iran involving US military.",
+   "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says, World News"
+  },
+  {
+   "conf": 90,
+   "reason": "Diplomatic peace talks offer concerning US-Iran conflict.",
+   "title": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran"
   }
  ],
  "items": [
@@ -999,6 +1009,13 @@
    "score": 45,
    "story": "tunisia-migrant-boat-sinking",
    "title": "Tunisia recovers 23 bodies, including four children, after boat sinks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "winter-rain-ferry-cancellations-sbs",
+   "title": "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries",
    "us": false
   }
  ],

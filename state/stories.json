@@ -24494,6 +24494,41 @@
   "topic": "Wilmington tanker truck rollover",
   "us": true
  },
+ "winter-rain-ferry-cancellations-sbs": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T11:47:11+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-05T11:47:11+00:00",
+  "headlines": [
+   "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T11:47:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMHpMWXlMZWpIV3J3UEJ0VnJUVHZjWFNxSl9FeFdvcHVrSzZHYVRFNFQtYkNNc25rNS1rMUppWmhiUm1ldndkVDNUT0NrT050LXF6R1lPQWZpN1dGZGNvQnlvUXlQdzJBdV9DZlJ30gFmQVVfeXFMTl9HVTNfM2Q5UDZOVHBxWWJnZmxPMkk3bzdqWWJLZHV6RlBPWjhvRjBFcU5YaWVtR0NmTFNOemZsMGpMeUJ5SWx3djhwN3h1Q3VZNTJscldRR01EYURONXhMQmxmSjV3?oc=5",
+   "published": "2026-12-05T11:06:52+00:00",
+   "title": "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMHpMWXlMZWpIV3J3UEJ0VnJUVHZjWFNxSl9FeFdvcHVrSzZHYVRFNFQtYkNNc25rNS1rMUppWmhiUm1ldndkVDNUT0NrT050LXF6R1lPQWZpN1dGZGNvQnlvUXlQdzJBdV9DZlJ30gFmQVVfeXFMTl9HVTNfM2Q5UDZOVHBxWWJnZmxPMkk3bzdqWWJLZHV6RlBPWjhvRjBFcU5YaWVtR0NmTFNOemZsMGpMeUJ5SWx3djhwN3h1Q3VZNTJscldRR01EYURONXhMQmxmSjV3?oc=5",
+  "names": [],
+  "one_line": "Heavy winter rain and strong winds cause slip accidents and cancel flights and ferry services.",
+  "recent": [
+   {
+    "published": "2026-12-05T11:06:52+00:00",
+    "source": "SBS 뉴스",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "SBS 뉴스"
+  ],
+  "title": "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries",
+  "topic": "Winter rain cancels ferries",
+  "us": false
+ },
  "wintersville-house-fire-crawford-avenue": {
   "alerted": null,
   "big_sent": false,
