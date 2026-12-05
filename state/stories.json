@@ -2354,6 +2354,41 @@
   "topic": "Titanic model completion",
   "us": false
  },
+ "branch-county-airport-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T23:51:55+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-05T23:51:55+00:00",
+  "headlines": [
+   "Fire breaks out at hanger in Branch County airport"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T23:51:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGdaREMtNXBDWklvZkFqX2FLZWJaejBnUWFaWTNfOHFsUTFIa19OOUVxdURKWmVMOU9ma1dLRzFXd0FraURTWFB6ZW92eFR3YXhOWVRpb2djUVM2TVBPd3FlUHhqVU1waGMxakRWX0NZS3JPTWFlSDdUb1lwc19SRXNPcTNJcmxwRXpaZDZrUlVlSmpjdUh3VVl6NVdtRVh5OHlTanFTY2trNkhtcW14ZUF5amNLYUtL?oc=5",
+   "published": "2026-12-05T20:28:11+00:00",
+   "title": "Fire breaks out at hanger in Branch County airport"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGdaREMtNXBDWklvZkFqX2FLZWJaejBnUWFaWTNfOHFsUTFIa19OOUVxdURKWmVMOU9ma1dLRzFXd0FraURTWFB6ZW92eFR3YXhOWVRpb2djUVM2TVBPd3FlUHhqVU1waGMxakRWX0NZS3JPTWFlSDdUb1lwc19SRXNPcTNJcmxwRXpaZDZrUlVlSmpjdUh3VVl6NVdtRVh5OHlTanFTY2trNkhtcW14ZUF5amNLYUtL?oc=5",
+  "names": [],
+  "one_line": "A fire broke out at an airplane hangar in Branch County airport.",
+  "recent": [
+   {
+    "published": "2026-12-05T20:28:11+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Fire breaks out at hanger in Branch County airport",
+  "topic": "Airport hangar fire",
+  "us": true
+ },
  "breast-cancer-no-lump": {
   "alerted": null,
   "big_sent": false,
@@ -23327,28 +23362,30 @@
   "breaking": false,
   "first_seen": "2026-12-05T09:32:01+00:00",
   "headlines": [
-   "Balloon release to remember Swindon dad killed in tanker crash"
+   "Balloon release to remember Swindon dad killed in tanker crash",
+   "Memorial planned for Swindon father killed in A3102 tanker crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T09:32:01+00:00",
+  "last_seen": "2026-12-05T23:51:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zc2habDlaVjNZRzh2czMtTHppMHNtMDQ4SWg0YkI0ak01NkpyeFd0dUsxQmt5M0Nib0RSS1NSMDM0aG5vaVdIUWJpRHVnMm92Vnk5VTAtQlFOU1p0cWRSb1I1UF9yRnJ1ODRpNzBYOGJyZTF6TVE?oc=5",
-   "published": "2026-12-05T08:58:00+00:00",
-   "title": "Balloon release to remember Swindon dad killed in tanker crash"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2hHVjZBZEgzMmRyOWVTLXN2dGtxaWVFWDFnOWdaUkFGTEhyOHRpd21XVmxvN04xMk1WRXpWSUcyZzZWSThuelZwbVV6dkdHMkRZZXdBdXJub2lPdk56bi1KUVRVeXp2Q194aTBOVEhwOFNld3p3MlNlTWctakRCaGhGLXBKQzJ4OTdZOTMyNXc0VTZ6ZXRkRjFnREtjTGVi?oc=5",
+   "published": "2026-12-05T22:45:08+00:00",
+   "title": "Memorial planned for Swindon father killed in A3102 tanker crash"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zc2habDlaVjNZRzh2czMtTHppMHNtMDQ4SWg0YkI0ak01NkpyeFd0dUsxQmt5M0Nib0RSS1NSMDM0aG5vaVdIUWJpRHVnMm92Vnk5VTAtQlFOU1p0cWRSb1I1UF9yRnJ1ODRpNzBYOGJyZTF6TVE?oc=5",
   "names": [],
   "one_line": "A balloon release is held to remember a Swindon father killed in a tanker crash.",
   "recent": [
    {
-    "published": "2026-12-05T08:58:00+00:00",
-    "source": "Wiltshire 999s",
+    "published": "2026-12-05T22:45:08+00:00",
+    "source": "UKNIP",
     "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Wiltshire 999s"
+   "Wiltshire 999s",
+   "UKNIP"
   ],
   "title": "Balloon release to remember Swindon dad killed in tanker crash",
   "topic": "Tanker crash memorial",

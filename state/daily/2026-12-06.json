@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -151,6 +151,20 @@
    "score": 10,
    "story": "columbia-apartment-fire-rescue",
    "title": "Woman tossed baby to neighbors below, then jumped to escape South Carolina apartment fire, officials say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "swindon-dad-tanker-crash-memorial",
+   "title": "Memorial planned for Swindon father killed in A3102 tanker crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "branch-county-airport-fire",
+   "title": "Fire breaks out at hanger in Branch County airport",
    "us": true
   }
  ],
