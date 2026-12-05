@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -906,6 +906,27 @@
    "story": "capsized-cruise-ship-wreck-removal-nola",
    "title": "With sewage, fuel removed from capsized cruise ship, final wreck removal plan nears approval",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "capsized-cruise-ship-wreck-removal-nola",
+   "title": "Coast Guard Oversees Salvage of Capsized River Cruise Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "morbi-car-tanker-collision",
+   "title": "Two killed as trailer rams motorcycles, oil tanker on Second Hooghly Bridge; second accident in hours",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Floating restaurant plays Titanic theme - then diners forced to evacuate as it sinks",
+   "us": false
   }
  ],
  "morning_sent": true,
