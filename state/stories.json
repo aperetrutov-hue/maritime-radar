@@ -3861,48 +3861,42 @@
  "cheese-barge-london-reopening": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T08:53:14+00:00",
+  "brk_score": 75,
   "eff": 49,
   "first_seen": "2026-12-04T12:52:14+00:00",
   "headlines": [
    "The Cheese Barge in London’s Paddington reopens after ‘Titanic’ sinking",
    "'Scene From Titanic': Cheese Barge Sinks During Lunch",
-   "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service"
+   "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service",
+   "Cheese Barge chaos as floating restaurant sinks during lunch as Titanic theme rings out"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T16:26:48+00:00",
+  "last_seen": "2026-12-05T08:53:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNJZlZ5WF9SYUZfVnV3YWxSNkVDX2hFTTJpNG9QVlZpMGRVRE5uZzRUelhaWWVrVEdIMTE1eUhQRVN1T0NkeXFkZllRYXY2ci12TVpYRFZrbG9mOE5ldFI1RzNvRy0yNWViMlV6Znk3MG81WVk4SlZKMGp5NXJLN1dWcWZLNjRtSU10Z0YzRzB6SmFXeDhVTHJoZl9CTndISkpWSE5pZjVOT1ZNaGRZWlplM0hRYWfSAbwBQVVfeXFMUElRa3JkWFE5MFowY1gweEQzcFREaEFGdl9Ta0FGNVRQN2tac0dlNFRrMVRUT0xxZ2d2Z0hMVDF2N0M1ZERlQ1BOakxGR0ZhSk9PNVNSOVZoYTVDUkY3cTJuQ0NvdWZkUVpqWVp6dklaUE5YVVlaUEhTczIwS3pVTzJ5UWFrMmYxa3RHSV9YdWkyNzdOY3VjTmxoU0dxM1BTNW9vdGw5WWVSYXJiU0N3UkhwTDZoZ3pudXp5Skc?oc=5",
-   "published": "2026-12-04T16:13:48+00:00",
-   "title": "'Like Titanic, just with less Kate Winslet and knee-deep water...' Diners abandon ship from Paddington's Cheese Barge after it began to sink during lunch service"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHdtaXBCUEtOM2tPd3BMMUxJOC1EcHFsQXhIaENRSFhmcWcyOEViWHNoS0lydWV2U0lHc3M2emI4T21JcjZHMlR1S0JJNV9qWHFlZ3JnWkUyWWFtSGRjMm9WNXZNOG96NEdZOWpVVXh4MnpyREFQaGozWnVTNk94N3dYbkVMcXZyZXVPS0dlU2c5T2kwbUZSOXlSYlZEUdIBowFBVV95cUxQME9MTHZ4Q1NMcEd4dlI3a2xDQ1JfNFVROVdVaHFFWVZ2d3l5NHBjRlNwUXliQkUtb2ZJcnFSSTMyY3FIMDVTV0VJWE9CanJSMEdBR0p4dE1QNmR2OVdMQzV3V2oxUUNpaGZ3clFxZXRiSGQ3NDlZX0RzYnE5cWhFUG1jenJ3SGYwc1JtVjRvVVZhemFtV2xHOVUzU1VhMTc2ZDJj?oc=5",
+   "published": "2026-12-05T08:32:00+00:00",
+   "title": "Cheese Barge chaos as floating restaurant sinks during lunch as Titanic theme rings out"
   },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa0tKM0hwbGFsVkswTnV0dDRINDNzb3NjcV91NngtYWVzUjY5RHhTSVdXdUZ6RUdTaW1TNTNjaDNLRUFZNm9IVGo3RXp4SEUxVWdiYWRrTFVGbGZkTEdGTElQMnhKZTk2Zy00WlJsRGJBdWgtYy03LV9GQUpRYVVZWXZGTXJzRklGS1JlRU9sTngzbERnUXc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHdtaXBCUEtOM2tPd3BMMUxJOC1EcHFsQXhIaENRSFhmcWcyOEViWHNoS0lydWV2U0lHc3M2emI4T21JcjZHMlR1S0JJNV9qWHFlZ3JnWkUyWWFtSGRjMm9WNXZNOG96NEdZOWpVVXh4MnpyREFQaGozWnVTNk94N3dYbkVMcXZyZXVPS0dlU2c5T2kwbUZSOXlSYlZEUdIBowFBVV95cUxQME9MTHZ4Q1NMcEd4dlI3a2xDQ1JfNFVROVdVaHFFWVZ2d3l5NHBjRlNwUXliQkUtb2ZJcnFSSTMyY3FIMDVTV0VJWE9CanJSMEdBR0p4dE1QNmR2OVdMQzV3V2oxUUNpaGZ3clFxZXRiSGQ3NDlZX0RzYnE5cWhFUG1jenJ3SGYwc1JtVjRvVVZhemFtV2xHOVUzU1VhMTc2ZDJj?oc=5",
   "names": [],
-  "one_line": "The famous Cheese Barge in London's Paddington begins to sink during lunch service, prompting diners to evacuate.",
+  "one_line": "The floating Cheese Barge restaurant sank during lunch as the Titanic theme song played.",
   "recent": [
    {
-    "published": "2026-12-04T12:43:38+00:00",
-    "source": "The Caterer",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T16:13:00+00:00",
-    "source": "Newser",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T16:13:48+00:00",
-    "source": "Daily Mail",
+    "published": "2026-12-05T08:32:00+00:00",
+    "source": "Yorkshire Live",
     "trade": false
    }
   ],
-  "score": 50,
+  "score": 75,
   "sources": [
    "The Caterer",
    "Newser",
-   "Daily Mail"
+   "Daily Mail",
+   "Yorkshire Live"
   ],
-  "title": "'Scene From Titanic': Cheese Barge Sinks During Lunch",
+  "title": "Cheese Barge chaos as floating restaurant sinks during lunch as Titanic theme rings out",
   "topic": "Cheese Barge London reopening",
   "us": false
  },
@@ -14968,6 +14962,39 @@
   ],
   "title": "North Carolina officer investigated for dragging woman out of home",
   "topic": "Officer investigated for dragging woman",
+  "us": true
+ },
+ "nebraska-national-quarantine-unit-hantavirus": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T08:53:14+00:00",
+  "headlines": [
+   "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T08:53:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWc3WVBNVzVfc1h2ZlZJSV9USUlPZ2t3MnlOMGRZMGlpR3FETlUtaVVFX3V0bElQSkZ5Tk9oWGx4VTRRSXR0LXN4M1lRbWlZd2tLTW1acnlqMFMzV1FycjJid1RDcEs3VGpQQnZ3VWFVZ2h0anZRdmZ0X296VG11ZEN3TzhxeHR0TktNZVhMX3gyV2d4N2ZtRUZPRUc2aHlrZ0JjT29ieFAwTjJ2dEV2eWhUd9IBuAFBVV95cUxOaGRCd1VoR0pqSkptVUVsNjlUdDRaUkVvN3R3emFHOTNKSURILXg2QVhqMWtFbG5NZ0Rmc3ZRTjVPb3JJXzZ2UEgzV3pnTTFlRWE3Wlh1X3NVQVh1Wk56VDkwTWJlYzZuM3JLak9ibkZ6RHF4eE1xeXpCRE1tQm9zTEt6RFdVRGw5V1I0ZnJzcWtqd19BVERsamlKV1A1RUpIM1BRMmxIalRmNHJpVGUxZkJHeXQzMTJp?oc=5",
+   "published": "2026-12-05T08:07:53+00:00",
+   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWc3WVBNVzVfc1h2ZlZJSV9USUlPZ2t3MnlOMGRZMGlpR3FETlUtaVVFX3V0bElQSkZ5Tk9oWGx4VTRRSXR0LXN4M1lRbWlZd2tLTW1acnlqMFMzV1FycjJid1RDcEs3VGpQQnZ3VWFVZ2h0anZRdmZ0X296VG11ZEN3TzhxeHR0TktNZVhMX3gyV2d4N2ZtRUZPRUc2aHlrZ0JjT29ieFAwTjJ2dEV2eWhUd9IBuAFBVV95cUxOaGRCd1VoR0pqSkptVUVsNjlUdDRaUkVvN3R3emFHOTNKSURILXg2QVhqMWtFbG5NZ0Rmc3ZRTjVPb3JJXzZ2UEgzV3pnTTFlRWE3Wlh1X3NVQVh1Wk56VDkwTWJlYzZuM3JLak9ibkZ6RHF4eE1xeXpCRE1tQm9zTEt6RFdVRGw5V1I0ZnJzcWtqd19BVERsamlKV1A1RUpIM1BRMmxIalRmNHJpVGUxZkJHeXQzMTJp?oc=5",
+  "names": [],
+  "one_line": "Nebraska's National Quarantine Unit prepares to receive cruise ship passengers exposed to hantavirus.",
+  "recent": [
+   {
+    "published": "2026-12-05T08:07:53+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
+  "topic": "Nebraska quarantine unit hantavirus",
   "us": true
  },
  "neil-diamond-musical-miami": {

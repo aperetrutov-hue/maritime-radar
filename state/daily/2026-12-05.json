@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US F-16 pilot rescued less than an hour after crashing into Hormuz – NYT"
+  },
+  {
+   "conf": 85,
+   "reason": "Coast Guard confrontation and water cannon use between state vessels in a contested territorial zone.",
+   "title": "China Coast Guard uses water cannon against PCG ship off Ilocos Norte"
   }
  ],
  "items": [
@@ -828,6 +833,20 @@
    "story": "harpers-ferry-light-show",
    "title": "Harpers Ferry Light Show Doubles Its Trail for 2026-27 Season",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "nebraska-national-quarantine-unit-hantavirus",
+   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cheese-barge-london-reopening",
+   "title": "Cheese Barge chaos as floating restaurant sinks during lunch as Titanic theme rings out",
+   "us": false
   }
  ],
  "morning_sent": true,
