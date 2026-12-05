@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 70,
    "reason": "Militant attack seizing hostages in a mine region in Pakistan.",
    "title": "Foreigners among hostages seized in Pakistan mine militant attack"
+  },
+  {
+   "conf": 90,
+   "reason": "Militant attack and hostage-taking at a mine project in Balochistan.",
+   "title": "Pakistan mine attack: Australians among hostages at Balochistan's major copper-gold project"
   }
  ],
  "items": [
@@ -622,6 +627,20 @@
    "score": 10,
    "story": "safety4sea-quiz",
    "title": "Ship Happens... Quiz",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "flysafair-economy-bid-space",
+   "title": "FlySafair Lets Economy Passengers Bid for Extra Space Without Buying Another Ticket",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "exmar-lng-carrier-conversions",
+   "title": "Exmar pulls in secondhand LNG carriers for conversion jobs",
    "us": false
   }
  ],

@@ -3440,12 +3440,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 88,
+    "hours": 89,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 150073
+    "views": 150127
    }
   ]
  },
@@ -6902,6 +6902,33 @@
   "topic": "Deep-sea sharks research",
   "us": false
  },
+ "exmar-lng-carrier-conversions": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T05:20:40+00:00",
+  "headlines": [
+   "Exmar pulls in secondhand LNG carriers for conversion jobs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T05:20:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHItbmNXOS1QeGpjTW1PRWp0eFM3bnl5OXdXTHJYZUJSLVRkRWV2SnZ3dF8wMDBtd1QzTW5TSVEtbHc0YXBxMHQ5VDFiWTVYSzQzbFRpOUdVd3NxTi1DZlhWS25SdzVFX1NEdTNCRGdkU251UlkxT1d2UHg3VXBNX1dsUUI4dE8zS1RFOUl5bnBGTm1PanVULVM1aXBKU3VVVFk2ZjJJelU?oc=5",
+   "published": "2026-12-04T16:22:06+00:00",
+   "title": "Exmar pulls in secondhand LNG carriers for conversion jobs"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHItbmNXOS1QeGpjTW1PRWp0eFM3bnl5OXdXTHJYZUJSLVRkRWV2SnZ3dF8wMDBtd1QzTW5TSVEtbHc0YXBxMHQ5VDFiWTVYSzQzbFRpOUdVd3NxTi1DZlhWS25SdzVFX1NEdTNCRGdkU251UlkxT1d2UHg3VXBNX1dsUUI4dE8zS1RFOUl5bnBGTm1PanVULVM1aXBKU3VVVFk2ZjJJelU?oc=5",
+  "names": [],
+  "one_line": "Exmar acquires secondhand LNG carriers for conversion projects.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Exmar pulls in secondhand LNG carriers for conversion jobs",
+  "topic": "Exmar LNG carrier conversions",
+  "us": false
+ },
  "express-skopelitis-anchor-loss": {
   "alerted": null,
   "big_sent": false,
@@ -7913,6 +7940,39 @@
   "topic": "Floytind electric ferry trials",
   "us": false
  },
+ "flysafair-economy-bid-space": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T05:20:40+00:00",
+  "headlines": [
+   "FlySafair Lets Economy Passengers Bid for Extra Space Without Buying Another Ticket"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T05:20:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3VNcjdDc01XVER0Z3M5QWg4NGUtbU41V3EtT2ZNa3FuWWhrMlR6R21nUVBPV1ZrZ2NwRGc5a1lsMkh5Y281c2pZelVkcW1ndE5fNjhiSF83NkdNTHlvZXp3N05lQktTQmxJSmo4WlkyVElZZENuRkEyZVBBWXNMYVBvMjJaYTVOYVI3bkNqZ2U5SGozQUpST1h0a0REQmVDemoxcnhUWXY5TC1kSGx4N1VYLXk1aG5KZGhZMEtiR1FwZ25y?oc=5",
+   "published": "2026-12-04T20:52:50+00:00",
+   "title": "FlySafair Lets Economy Passengers Bid for Extra Space Without Buying Another Ticket"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3VNcjdDc01XVER0Z3M5QWg4NGUtbU41V3EtT2ZNa3FuWWhrMlR6R21nUVBPV1ZrZ2NwRGc5a1lsMkh5Y281c2pZelVkcW1ndE5fNjhiSF83NkdNTHlvZXp3N05lQktTQmxJSmo4WlkyVElZZENuRkEyZVBBWXNMYVBvMjJaYTVOYVI3bkNqZ2U5SGozQUpST1h0a0REQmVDemoxcnhUWXY5TC1kSGx4N1VYLXk1aG5KZGhZMEtiR1FwZ25y?oc=5",
+  "names": [],
+  "one_line": "FlySafair introduces a bidding system for economy passengers seeking extra space.",
+  "recent": [
+   {
+    "published": "2026-12-04T20:52:50+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Rus Tourism News"
+  ],
+  "title": "FlySafair Lets Economy Passengers Bid for Extra Space Without Buying Another Ticket",
+  "topic": "FlySafair economy space bidding",
+  "us": false
+ },
  "former-hockey-player-mega-yacht": {
   "alerted": null,
   "big_sent": false,
@@ -8120,21 +8180,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 199,
+    "hours": 200,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 255829
+    "views": 256096
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 152,
+    "hours": 153,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 42.3,
+    "ratio": 42.4,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 139424
+    "views": 139878
    }
   ]
  },
@@ -10408,12 +10468,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 230,
+    "hours": 231,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
-    "ratio": 5.5,
+    "ratio": 5.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 103284
+    "views": 103656
    }
   ]
  },
@@ -10624,12 +10684,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 134,
+    "hours": 135,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.0,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 260764
+    "views": 261233
    }
   ]
  },
@@ -13618,12 +13678,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 220,
+    "hours": 221,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.7,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1489506
+    "views": 1490805
    }
   ]
  },
@@ -18196,12 +18256,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 80,
+    "hours": 81,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.5,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 125621
+    "views": 126015
    }
   ]
  },
@@ -19132,12 +19192,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 184,
+    "hours": 185,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 289945
+    "views": 290242
    }
   ]
  },
@@ -24126,21 +24186,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 86,
+    "hours": 87,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 3.4,
+    "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 63526
+    "views": 65146
    },
    {
     "channel": "Unreal Zone",
-    "hours": 38,
+    "hours": 39,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 44836
+    "views": 44971
    }
   ]
  },
@@ -24165,12 +24225,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 208,
+    "hours": 209,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 72086
+    "views": 72289
    }
   ]
  },
