@@ -990,6 +990,41 @@
   "topic": "Apple TV adds free classic movies",
   "us": true
  },
+ "arizona-flood-rescue-camera": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T08:14:31+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-05T08:14:31+00:00",
+  "headlines": [
+   "First Alert Weather Extra: Flood rescue in Arizona caught on camera"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T08:14:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjRtTHZNaVhHLVFkM05BZzZlR3FXTFE0SFA4bUJZM2ZXRV82bGsyaEhCc2pvSWE3Q2xQczE0bjJBbVBWMkJveXFMQXpDa2dlM0MzYkluSEh1YXduZjQ0UDJKY05PNm5wNGl3NTVLbFkyYjFnajNFdTlhbEJ5YkM3TGs3WTFmcjB4QjdCWTU0bVlld2p0OXNnQi1GQWRWSlZ6T2FneGQtQ3ZVSTlxYmU1RVc0N3FoSUpteWV3?oc=5",
+   "published": "2026-12-04T22:55:00+00:00",
+   "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjRtTHZNaVhHLVFkM05BZzZlR3FXTFE0SFA4bUJZM2ZXRV82bGsyaEhCc2pvSWE3Q2xQczE0bjJBbVBWMkJveXFMQXpDa2dlM0MzYkluSEh1YXduZjQ0UDJKY05PNm5wNGl3NTVLbFkyYjFnajNFdTlhbEJ5YkM3TGs3WTFmcjB4QjdCWTU0bVlld2p0OXNnQi1GQWRWSlZ6T2FneGQtQ3ZVSTlxYmU1RVc0N3FoSUpteWV3?oc=5",
+  "names": [],
+  "one_line": "A flood rescue in Arizona was captured on camera during severe weather.",
+  "recent": [
+   {
+    "published": "2026-12-04T22:55:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera",
+  "topic": "Arizona flood rescue caught on camera",
+  "us": true
+ },
  "arizona-winter-storms": {
   "alerted": null,
   "big_sent": false,
@@ -3454,7 +3489,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 91,
+    "hours": 92,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
@@ -8282,21 +8317,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 202,
+    "hours": 203,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 256507
+    "views": 256635
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 155,
+    "hours": 156,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 42.7,
+    "ratio": 42.8,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 140676
+    "views": 141032
    }
   ]
  },
@@ -10622,12 +10657,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 233,
+    "hours": 234,
     "id": "M9OkC7pcwYw",
     "published": "2026-11-25T14:00:02+00:00",
     "ratio": 5.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 19 (Best of 2026)",
-    "views": 104205
+    "views": 104443
    }
   ]
  },
@@ -10839,12 +10874,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 137,
+    "hours": 138,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 262166
+    "views": 262545
    }
   ]
  },
@@ -13885,12 +13920,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 223,
+    "hours": 224,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.7,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1493477
+    "views": 1494537
    }
   ]
  },
@@ -18525,12 +18560,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 83,
+    "hours": 84,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.6,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 126589
+    "views": 126777
    }
   ]
  },
@@ -19404,6 +19439,39 @@
   "topic": "Shakti Pumps product launch",
   "us": false
  },
+ "sharks-stormers-durban-rematch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T08:14:31+00:00",
+  "headlines": [
+   "Sharks and Stormers meet in titanic Durban rematch"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T08:14:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkJrLWdybGdlSmtrQmdFLXdwTFRuQUZjZE1xelA5dnI2U3pqTHhENjVEWWRpSjNFLTd4V1BhcEludHRUUTlFMENMZjFPNUVOcjNKN21kaTdBeXZEMFRCNlBaZklCZmdOcFIxOC1mY2FxOVF6OW1LXzRpbmZnWGtzNnl6anByX0V0WHFPTzhoN29vVUp1TEp3SQ?oc=5",
+   "published": "2026-12-05T08:04:51+00:00",
+   "title": "Sharks and Stormers meet in titanic Durban rematch"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkJrLWdybGdlSmtrQmdFLXdwTFRuQUZjZE1xelA5dnI2U3pqTHhENjVEWWRpSjNFLTd4V1BhcEludHRUUTlFMENMZjFPNUVOcjNKN21kaTdBeXZEMFRCNlBaZklCZmdOcFIxOC1mY2FxOVF6OW1LXzRpbmZnWGtzNnl6anByX0V0WHFPTzhoN29vVUp1TEp3SQ?oc=5",
+  "names": [],
+  "one_line": "The Sharks and Stormers rugby teams meet in a high-stakes Durban rematch.",
+  "recent": [
+   {
+    "published": "2026-12-05T08:04:51+00:00",
+    "source": "The Citizen",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Citizen"
+  ],
+  "title": "Sharks and Stormers meet in titanic Durban rematch",
+  "topic": "Sharks and Stormers rugby match",
+  "us": false
+ },
  "sheldon-milk-tanker-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19496,12 +19564,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 187,
+    "hours": 188,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 2.9,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 290841
+    "views": 291181
    }
   ]
  },
@@ -24642,21 +24710,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 89,
+    "hours": 90,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 3.7,
+    "ratio": 3.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 69108
+    "views": 70833
    },
    {
     "channel": "Unreal Zone",
-    "hours": 41,
+    "hours": 42,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 45139
+    "views": 45193
    }
   ]
  },
@@ -24682,12 +24750,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 61,
+    "hours": 62,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 2.5,
+    "ratio": 2.6,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 121930
+    "views": 125129
    }
   ]
  },
@@ -24713,12 +24781,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 211,
+    "hours": 212,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 72734
+    "views": 72960
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,16 @@
    "conf": 95,
    "reason": "Military pilot rescue and warnings of military strikes involving Iran and US forces.",
    "title": "Live - US rescues F-16 pilot off Oman, Trump warns Iran of strikes without lasting deal"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US F-16 Goes Down Near Strait of Hormuz, Pilot Rescued"
+  },
+  {
+   "conf": 75,
+   "reason": "Involves an Iranian navy ship incident in the Gulf of Oman, carrying potential geopolitical or military tensions.",
+   "title": "Iranian navy ship catches fire, sinks in Gulf of Oman"
   }
  ],
  "items": [
@@ -784,6 +794,20 @@
    "score": 15,
    "story": "hokkaido-tour-boat-sinking-hull",
    "title": "Families divided over preserving hull of Hokkaido tour boat that sank in 2022",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "arizona-flood-rescue-camera",
+   "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sharks-stormers-durban-rematch",
+   "title": "Sharks and Stormers meet in titanic Durban rematch",
    "us": false
   }
  ],
