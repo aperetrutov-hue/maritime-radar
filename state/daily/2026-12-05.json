@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 65,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -323,6 +323,46 @@
    "conf": 85,
    "reason": "Iran military maritime enforcement and seizure of US unmanned surface craft",
    "title": "Iran steps up maritime enforcement, seizes smuggling vessels and US unmanned craft"
+  },
+  {
+   "conf": 40,
+   "reason": "Geopolitical commentary on regional powers and Muslim states.",
+   "title": "Powers sowing discord among Muslim states for own interests"
+  },
+  {
+   "conf": 90,
+   "reason": "Military aircraft shot down near Iran, connected to armed conflict context.",
+   "title": "US F-16 likely downed by friendly fire near Iran"
+  },
+  {
+   "conf": 60,
+   "reason": "Statements by Iranian President regarding regional security and conflict context.",
+   "title": "President Pezeshkian says regional solidarity key to lasting security"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military threats and warnings of strikes involving Iran.",
+   "title": "\"We can finish them off whenever we want\": Trump warns Iran of further military action"
+  },
+  {
+   "conf": 75,
+   "reason": "Diplomatic statements regarding dialogue between Iran and the US amid ongoing tensions.",
+   "title": "Iranian president says Iran is ready for dialogue with US, World News"
+  },
+  {
+   "conf": 75,
+   "reason": "Statements regarding resuming bilateral or regional dialogue amid US-Iran tensions.",
+   "title": "Iranian President Masoud Pezeshkian says Iran is ready to resume dialogue with the US"
+  },
+  {
+   "conf": 60,
+   "reason": "Statements on regional geopolitics and security by the Iranian president.",
+   "title": "Pezeshkian: future of the region must be shaped by the countries of region"
+  },
+  {
+   "conf": 50,
+   "reason": "Political statements concerning regional cooperation and security declarations.",
+   "title": "Pezeshkian: Adopting Tehran Declaration a major step toward strengthening effectiveness of regional cooperation"
   }
  ],
  "items": [
@@ -1773,6 +1813,27 @@
    "score": 75,
    "story": "mississippi-river-ship-sinking-rescue",
    "title": "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "vidyasagar-setu-trailer-tanker-crash",
+   "title": "Trailer rams bikes, civic volunteer before hitting tanker; 3 killed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter’s Family Speaks Out After He’s Declared Dead Days After He Went Overboard on Thanksgiving Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "commanders-seahawks-football-game",
+   "title": "With three turnovers, Commanders defense stuns Seahawks",
    "us": true
   }
  ],
