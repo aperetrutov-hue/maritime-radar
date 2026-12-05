@@ -1,6 +1,14 @@
 {
- "ai_calls": 40,
- "alerts": [],
+ "ai_calls": 41,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
+   "story": "missing-cruise-passenger-presumed-dead",
+   "time": "2026-12-05T11:08:29+00:00",
+   "title": "American woman missing at sea after going overboard on dinghy in the Bahamas: Police",
+   "topic": "American woman missing in Bahamas"
+  }
+ ],
  "blocked": [
   {
    "conf": 100,
@@ -116,6 +124,11 @@
    "conf": 90,
    "reason": "Tanker struck by projectile off the UAE coast",
    "title": "Tanker struck by unidentified projectile 15 nautical miles east of UAE's Dibba, UKMTO reports"
+  },
+  {
+   "conf": 85,
+   "reason": "Oil tanker struck by an unknown projectile in UAE waters near the Strait of Hormuz context.",
+   "title": "UAE waters: Oil tanker hit by unknown projectile near Dibba, UKMTO reports"
   }
  ],
  "items": [
@@ -943,6 +956,34 @@
    "score": 45,
    "story": "floating-restaurant-kitchen-sinks",
    "title": "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Leo Conlon Cruise Ship Death: What Happened and Who Controls the Footage",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "missing-cruise-passenger-presumed-dead",
+   "title": "American woman missing at sea after going overboard on dinghy in the Bahamas: Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "methuen-home-gas-explosion",
+   "title": "Firefighters Battle Metairie House Fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "Tunisia recovers 23 bodies, including four children, after boat sinks",
    "us": false
   }
  ],
