@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 72,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -2004,6 +2004,69 @@
    "score": 32,
    "story": "capsized-racing-yacht-cork",
    "title": "Capsized racing yacht recovered off Cork coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Coast Guard Searches for Savannah Firefighter Lost at Sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Bahamas Search Finds No Trace of Savannah Firefighter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cdc-measles-health-alert",
+   "title": "CDC alert warns of measles risk in pregnancy after Indiana, Wisconsin baby deaths",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 88,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "‘Devoted’ Firefighter’s Family Speaks Out After He’s Declared Dead Days After Going Overboard on Thanksgiving Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "christmas-in-stintino-tiromancino",
+   "title": "Christmas in Stintino: Tiromancino on stage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "pike-county-scooter-crash",
+   "title": "9-year-old riding electric scooter dead after vehicle collision in Pike County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "wind-turbine-ship-allision-england",
+   "title": "A 529-foot wind turbine installation ship pulling away from its berth scraped down the side of a moored container ship, knocked an 827-ton quayside crane onto its deck and sliced open containers that spilled 19 tons of plastic pellets into an English river in five",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-december-heat-fog",
+   "title": "Florida faces record December heat, dense fog and severe storm risk",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "medieval-chainmail-royal-shipwreck",
+   "title": "Archaeologists discover medieval chainmail in royal ship that sank 500 years ago ᐉ News from Fakti.bg",
    "us": false
   }
  ],
