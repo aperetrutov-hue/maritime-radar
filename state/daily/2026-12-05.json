@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US-Iran war: F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; Iran threatens regional oil exports"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a supertanker linked to regional Middle East conflict involving Iran.",
+   "title": "Indian state-controlled VLCC struck as Iran takes aim at ships outside Fujairah"
   }
  ],
  "items": [
@@ -865,6 +870,34 @@
    "score": 65,
    "story": "tyler-man-indicted-cruise-ship-death",
    "title": "Federal grand jury indicts Galveston cruise ship suspect for murder",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "VIDEO: Diners abandon ship after it began to sink 'like Titanic'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "san-antonio-ice-shooting",
+   "title": "ICE Officer Shoots Person During San Antonio Incident as Authorities Investigate What Happened",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "shipwreck-windfall-cubans",
+   "title": "‘Treasure Hunt’ Begins After Cargo Ship Sinks Off Cuba, Thousands Head to Shore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "missing-cruise-passenger-presumed-dead",
+   "title": "Upstate couple recalls man disappearing overboard on cruise ship",
    "us": true
   }
  ],
