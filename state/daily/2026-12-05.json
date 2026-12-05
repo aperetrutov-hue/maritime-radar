@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -543,6 +543,20 @@
    "story": "mtg-nautic-god-packs",
    "title": "MTG Nauctis God Packs: Everything You Need to Know",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "houston-area-fiery-crash",
+   "title": "One person transported in Interstate 5 semi-truck collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-murder-investigation-arrest",
+   "title": "5th murder suspect in Bradenton bar shooting arrested in Jamaica, deputies say",
+   "us": true
   }
  ],
  "morning_sent": false,
