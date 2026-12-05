@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 63,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -313,6 +313,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Shot Down Or Fault? Mystery Deepens Over US F-16 Crash Near Hormuz As Fireball Video Goes Viral"
+  },
+  {
+   "conf": 90,
+   "reason": "Seized Russian shadow fleet tanker tied to Western sanctions and the conflict in Ukraine",
+   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast"
+  },
+  {
+   "conf": 85,
+   "reason": "Iran military maritime enforcement and seizure of US unmanned surface craft",
+   "title": "Iran steps up maritime enforcement, seizes smuggling vessels and US unmanned craft"
   }
  ],
  "items": [
@@ -1715,6 +1725,41 @@
    "story": "villa-vie-odyssey",
    "title": "Fuel spike forces residential cruise ship to suspend world voyage in Cambodia",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "iceland-fishing-boat-sinks",
+   "title": "The Ship Went Down. A Rescue Meant Breaking the Rules",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "unalaska-military-medevac",
+   "title": "With storms grounding medevac planes, Unalaska’s clinic called in the military to fly 3 critical patients to Anchorage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mein-schiff-3-bremerhaven-collision",
+   "title": "Mein Schiff 3 Christmas Cruise Loses Two Canary Islands Calls",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pasco-road-crash",
+   "title": "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "pearl-of-the-sea-sinking",
+   "title": "Pearl of the Sea Survivor Hassan Owazi Rostamkalaei Describes Sinking, Shouting for Help: 7 outlets compared",
+   "us": false
   }
  ],
  "learned": [
