@@ -3046,7 +3046,7 @@
   "us": true
  },
  "capsized-diesel-tanker-cartagena": {
-  "alerted": "2026-12-02T12:20:38+00:00",
+  "alerted": "2026-12-05T16:56:20+00:00",
   "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-05T05:40:08+00:00",
@@ -3054,19 +3054,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Tugs tow capsized tanker to mainland Spain ahead of fuel removal operation",
    "Capsized Tanker That Sank off Ibiza Cleared to Enter Cartagena Port After 306km Tow",
    "Capsized diesel ship arrives in Spanish port",
    "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
    "Spain Completes Complex Tow and Mooring of Capsized Tanker",
-   "Spain Docks Capsized Tanker in Cartagena as Crews Race to Pump Out 7,000 Tonnes of Diesel"
+   "Spain Docks Capsized Tanker in Cartagena as Crews Race to Pump Out 7,000 Tonnes of Diesel",
+   "Murcia furious as Cartagena faces tanker fuel removal race"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-05T05:40:08+00:00",
+  "last_seen": "2026-12-05T16:56:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm5TYWQxTTRzVWlUOVEyN1ViM2pYSi1td1hyTVFIb1dFUTRYZ0JGRXE2MGtxM2FIVFJveEZhRVNzeUF2ZDBGWmk4VFhmS3pFdHhOVFd6UW5nX1RFQWttZ2xUcGlDYy14M3hnSVJNU2JtQkNLQ004a1dsQ1QzMVU1MDFR?oc=5",
-   "published": "2026-12-05T05:30:23+00:00",
-   "title": "Spain Docks Capsized Tanker in Cartagena as Crews Race to Pump Out 7,000 Tonnes of Diesel"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTENDUWNzMVpsczlEeXFJQzI5cWdmV1FweEFyaUtXWHhQUDVnZmNqYXZMam50UHFSN1pMVnNtZjNScDFMdU9HUFlmUUNreXdxblJYX3o5blRrLW9RN3JDMm55cjd6cFd5NWZPQ3VvTmVwakRQVzIyYXl2TTIybW8zM0JaUTIxUlZFbmZURXV3UFhPQm1reFd0WGUycDBFZw?oc=5",
+   "published": "2026-12-05T08:11:45+00:00",
+   "title": "Murcia furious as Cartagena faces tanker fuel removal race"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -3075,23 +3075,13 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-04T18:26:32+00:00",
-    "source": "gCaptain",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T19:33:13+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T22:53:44+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   },
-   {
     "published": "2026-12-05T05:30:23+00:00",
     "source": "Latin Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T08:11:45+00:00",
+    "source": "Euro Weekly News",
     "trade": false
    }
   ],
@@ -3118,7 +3108,8 @@
    "Ibiza Daily News",
    "Arab News",
    "The Maritime Executive",
-   "Latin Times"
+   "Latin Times",
+   "Euro Weekly News"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -3610,7 +3601,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 99,
+    "hours": 100,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
@@ -4392,6 +4383,41 @@
   ],
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
   "topic": "Coast Guard drug seizure",
+  "us": true
+ },
+ "coast-guard-cutter-st-ignace-security": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T16:56:20+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-05T16:56:20+00:00",
+  "headlines": [
+   "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T16:56:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjR2ZnBOeDh1MV95bk1oUGRVRDZSS29ndjRHQWpfRXQ4WjRFX1VtUDF0RGlPaWxoVm05azJJeGdUMUY3WFlPMVZKRnFjQlhVUEpXMEVhNGdyOW5IZExzbzIxSktIZUJ0cUJGR0M0a0stU1hrVDUxcmdiSVhFd0Y5TGVuMWJyY0NMRGNSQkNJT213dWMwVnB6b3pEcjVWN1QtTnM4Szd5bG9uWWFrd2RGd1cxQ0JzTmdLTnFIQ2gwZkV0WExxLWhJUTdvRUxTaElVbU1n?oc=5",
+   "published": "2026-12-05T16:50:38+00:00",
+   "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWjR2ZnBOeDh1MV95bk1oUGRVRDZSS29ndjRHQWpfRXQ4WjRFX1VtUDF0RGlPaWxoVm05azJJeGdUMUY3WFlPMVZKRnFjQlhVUEpXMEVhNGdyOW5IZExzbzIxSktIZUJ0cUJGR0M0a0stU1hrVDUxcmdiSVhFd0Y5TGVuMWJyY0NMRGNSQkNJT213dWMwVnB6b3pEcjVWN1QtTnM4Szd5bG9uWWFrd2RGd1cxQ0JzTmdLTnFIQ2gwZkV0WExxLWhJUTdvRUxTaElVbU1n?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard confirmed there was no fire aboard a cutter following a security incident in St. Ignace, Michigan.",
+  "recent": [
+   {
+    "published": "2026-12-05T16:50:38+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich",
+  "topic": "Coast Guard cutter security incident",
   "us": true
  },
  "coast-guard-cutter-vincent-danz-guam": {
@@ -5230,7 +5256,8 @@
    "Bystanders Pull Canadian Tourist to Safety During Crocodile Attack in Mexico"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T11:56:48+00:00",
+  "kind": "fresh_news",
+  "last_seen": "2026-12-05T16:56:50+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSWlicTRQX3FEX1J4SkNZdmpndTNoTEJ1UXFWMEpoOG8tMlNLQ1AzRUh0LWZJckZYWkMwNTREdU5UckZtVm9HM2FEWXp3Z3J0UzVCSThyRTNhWDhyQko5R0d4S3BMNkVJUERMS2V6UExFRXM4el9lb254WUo3cjF2ZlowNjltcFJSOTd4YjdWVTBHeGhya0NBR3NkckVGcTN3Tnd0XzJBbGlUTi1sWHc3cjZkTGZ5QjVHd1hISHpFQjNhYlU4U181cjFiT3VKazBNTXdIQ3VrNHR0YUlEajlfaw?oc=5",
    "published": "2026-12-04T21:10:13+00:00",
@@ -5240,14 +5267,25 @@
   "names": [],
   "one_line": "A tourist was attacked by a crocodile in Cozumel, Mexico, and rescued by bystanders.",
   "recent": [],
-  "score": 45,
+  "score": 74,
   "sources": [
    "Facebook",
    "NewsBreak: Local News & Alerts"
   ],
   "title": "A TERRIFYING crocodile attack caught on camera!\n\nA Canadian tourist was attacked by a crocodile while in the water at a popular resort destination in Cozumel, Mexico.\n\nThe shocking video captured as a group of people fighting the crocodile trying to save a man.\n\n#crocodile #attack #mexico #caughtoncamera",
   "topic": "Cozumel crocodile attack",
-  "us": true
+  "us": true,
+  "yt": [
+   {
+    "channel": "La Lido Loca",
+    "hours": 20,
+    "id": "axdO4PBCg4M",
+    "published": "2026-12-04T20:00:11+00:00",
+    "ratio": 1.3,
+    "title": "Shocking Crocodile Attack at Popular Cruise Port",
+    "views": 97463
+   }
+  ]
  },
  "cozumel-pier-cruise-schedule-december": {
   "alerted": null,
@@ -6928,6 +6966,39 @@
   "topic": "El Niño global weather effects",
   "us": false
  },
+ "el-nino-winter-rains-floods": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T16:56:20+00:00",
+  "headlines": [
+   "El Niño effect shifts to winter rains, floods"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T16:56:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQXgtTjBqTUt0LTZUSE5JdmFxVkRlVFNrMFpCV3FSckdDZEt2d0RRdVRIM213WHFQRjNSVUFUWnUzUlQzY1YxUWNPRkZWdmwyaHlVRl90NkowbTdObmdjOU5oVzhZYlk2d1RWMjBSaXh1TThqVTNxVVRkOHVVMnRnN3NZeFZkUVU2NDE4UzA1ZHR1MzhQcWY2MGpFMDFYV3VJamZIYkxCZFdvZw?oc=5",
+   "published": "2026-12-05T10:42:43+00:00",
+   "title": "El Niño effect shifts to winter rains, floods"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQXgtTjBqTUt0LTZUSE5JdmFxVkRlVFNrMFpCV3FSckdDZEt2d0RRdVRIM213WHFQRjNSVUFUWnUzUlQzY1YxUWNPRkZWdmwyaHlVRl90NkowbTdObmdjOU5oVzhZYlk2d1RWMjBSaXh1TThqVTNxVVRkOHVVMnRnN3NZeFZkUVU2NDE4UzA1ZHR1MzhQcWY2MGpFMDFYV3VJamZIYkxCZFdvZw?oc=5",
+  "names": [],
+  "one_line": "The El Nino effect shifts weather patterns to bring winter rains and potential flooding.",
+  "recent": [
+   {
+    "published": "2026-12-05T10:42:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "El Niño effect shifts to winter rains, floods",
+  "topic": "El Nino winter rains and floods",
+  "us": true
+ },
  "electric-hydrofoil-pilot-boat": {
   "alerted": null,
   "big_sent": false,
@@ -8575,21 +8646,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 210,
+    "hours": 211,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 257069
+    "views": 257101
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 164,
+    "hours": 165,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 43.7,
+    "ratio": 43.8,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 144104
+    "views": 144391
    }
   ]
  },
@@ -11306,12 +11377,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 145,
+    "hours": 146,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 264627
+    "views": 264766
    }
   ]
  },
@@ -14435,12 +14506,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 232,
+    "hours": 233,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.7,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1499555
+    "views": 1499289
    }
   ]
  },
@@ -19250,12 +19321,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 91,
+    "hours": 92,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.6,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 127660
+    "views": 127777
    }
   ]
  },
@@ -20322,12 +20393,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 196,
+    "hours": 197,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 293344
+    "views": 293472
    }
   ]
  },
@@ -20354,6 +20425,39 @@
   ],
   "title": "PortXchange Warns of Patchwork of Shipping Rules After COP31 Collapse",
   "topic": "Shipping rules after COP31",
+  "us": false
+ },
+ "shipwreck-lock-secret-code": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T16:56:20+00:00",
+  "headlines": [
+   "Scientists finally crack the secret code of a 400-year-old shipwreck lock"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T16:56:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdTU0UDlFWGRvM2s5ek9neGJVOS0wZHNQTmdBZDBuamRqa1RQWkhLbEtFb2wtcUswdUZkdmJrUDg2Ry1ZN3JwZHJJY0liTGlPTkZDRVg1NWNUZ0N1bGtWNGlRQmczNnltSEUzT2tn?oc=5",
+   "published": "2026-12-05T16:50:41+00:00",
+   "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdTU0UDlFWGRvM2s5ek9neGJVOS0wZHNQTmdBZDBuamRqa1RQWkhLbEtFb2wtcUswdUZkdmJrUDg2Ry1ZN3JwZHJJY0liTGlPTkZDRVg1NWNUZ0N1bGtWNGlRQmczNnltSEUzT2tn?oc=5",
+  "names": [],
+  "one_line": "Scientists successfully crack the secret locking mechanism of a 400-year-old shipwreck.",
+  "recent": [
+   {
+    "published": "2026-12-05T16:50:41+00:00",
+    "source": "Science Daily",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Science Daily"
+  ],
+  "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+  "topic": "400-year-old shipwreck lock decoded",
   "us": false
  },
  "shipwreck-windfall-cubans": {
@@ -22923,33 +23027,42 @@
  "torrance-lamppost-pizza-crash": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T16:56:20+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-05T07:45:35+00:00",
   "headlines": [
-   "Lamppost Pizza Crash in Torrance Leaves 8 Injured After Pickup Truck Slams Into Restaurant"
+   "Lamppost Pizza Crash in Torrance Leaves 8 Injured After Pickup Truck Slams Into Restaurant",
+   "8 injured, including 2 children, after vehicle crashes into Torrance restaurant"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T07:45:35+00:00",
+  "last_seen": "2026-12-05T16:56:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nU0dJOUJzdHZPcHB2TVdvOW9VUzVwbHA5cllvWm5uS3RlWTJnVmUyOGtQTjN4VzNWZWFvVkZ5M29Nd3lHTGxtU2dvYUVkRHFFNnFsb2hDSFAtMTNQWTJaOUMwcWZabUNmUlFaNUhlVjRrOGQtaEtBNVpR?oc=5",
    "published": "2026-12-05T07:00:34+00:00",
    "title": "Lamppost Pizza Crash in Torrance Leaves 8 Injured After Pickup Truck Slams Into Restaurant"
   },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nU0dJOUJzdHZPcHB2TVdvOW9VUzVwbHA5cllvWm5uS3RlWTJnVmUyOGtQTjN4VzNWZWFvVkZ5M29Nd3lHTGxtU2dvYUVkRHFFNnFsb2hDSFAtMTNQWTJaOUMwcWZabUNmUlFaNUhlVjRrOGQtaEtBNVpR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEhLdFFHVWdDUS10WXhVREJxWm5oTmtnRUk4ZzhfTnFMRkpwZndwQ3RQc2xCSlZOVXJDVHU4YjFMU1g2emo1YnVQVGVFWUJ2bXBhTjJwQnpCME5uR256MmtRVExZSGVOY3Bic0NxZEkzVDhjTUxmak5NOFp1Z192TDhqSVlGMGE0XzIyTkJNajdHcHZSU09yUEtzbjdUbFZzVWxWMm1LWEphUU1FTjdXMGZLcFdESlk4bFBxcEg5VQ?oc=5",
   "names": [],
-  "one_line": "A pickup truck crashed into a Lamppost Pizza restaurant in Torrance, leaving eight people injured.",
+  "one_line": "A vehicle crash into a Torrance restaurant injured 8 people, including two children.",
   "recent": [
    {
     "published": "2026-12-05T07:00:34+00:00",
     "source": "Speaks Media",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T05:30:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
-   "Speaks Media"
+   "Speaks Media",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "Lamppost Pizza Crash in Torrance Leaves 8 Injured After Pickup Truck Slams Into Restaurant",
+  "title": "8 injured, including 2 children, after vehicle crashes into Torrance restaurant",
   "topic": "Torrance restaurant truck crash",
   "us": true
  },
@@ -23306,18 +23419,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T11:08:29+00:00",
+  "brk_at": "2026-12-05T16:56:20+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-05T11:08:29+00:00",
   "headlines": [
-   "Tunisia recovers 23 bodies, including four children, after boat sinks"
+   "Tunisia recovers 23 bodies, including four children, after boat sinks",
+   "23 migrants, including four children, die after boat sinks off Tunisia"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T11:08:29+00:00",
+  "last_seen": "2026-12-05T16:56:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXRORVBtYkFTaFRXeDJlempobkh6Z05OcXRZcGY1VjlVLTF6R001TlRPR25DSnQzU20zYnFtMnFUUWFQX0NzWGE4MXdmdUl4aEFyVDVQa1pJRWRpajYxTG51T1ExLTZiQXVvS2pUZzRGUU8xZHBRNl8yUDBXOWxEdDNjbzhBVUNxNGc2OGZUYXRSSHFzejl2SUlYenNRb0E?oc=5",
-   "published": "2026-12-05T10:55:30+00:00",
-   "title": "Tunisia recovers 23 bodies, including four children, after boat sinks"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUs4bFVSVVZRZjNQSU1DWVJyS2dfV25SOWdfYnhFcEt1c0M5SXJsUk91VUdVaDdlSkhDeF9XWDBIQ0Z0UWliVjlMejVwZzIxZEVtNDJzUXZ3T0w4OHlzWEk3Y0FhbmFXQUdpaEs5aldoMVVoZjhub2kxbElKNG1iSGdKRExUWDNjR0I2VjFYUEpTYTdORjNIYjRtTEo0Rk5aYW9mX3UyY1o3bjNJNWc?oc=5",
+   "published": "2026-12-05T11:36:55+00:00",
+   "title": "23 migrants, including four children, die after boat sinks off Tunisia"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXRORVBtYkFTaFRXeDJlempobkh6Z05OcXRZcGY1VjlVLTF6R001TlRPR25DSnQzU20zYnFtMnFUUWFQX0NzWGE4MXdmdUl4aEFyVDVQa1pJRWRpajYxTG51T1ExLTZiQXVvS2pUZzRGUU8xZHBRNl8yUDBXOWxEdDNjbzhBVUNxNGc2OGZUYXRSSHFzejl2SUlYenNRb0E?oc=5",
   "names": [],
@@ -23327,11 +23441,17 @@
     "published": "2026-12-05T10:55:30+00:00",
     "source": "Daily Voice Of Asia",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T11:36:55+00:00",
+    "source": "News of Bahrain",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Daily Voice Of Asia"
+   "Daily Voice Of Asia",
+   "News of Bahrain"
   ],
   "title": "Tunisia recovers 23 bodies, including four children, after boat sinks",
   "topic": "Migrant boat sinks off Tunisia",
@@ -24555,6 +24675,41 @@
   "topic": "Vessel USV conversion kit",
   "us": false
  },
+ "vidyasagar-setu-trailer-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T16:56:20+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-05T16:56:20+00:00",
+  "headlines": [
+   "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T16:56:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkZTNi1YTjc0WkZzLW9jX1FZRmZYU0s0Q3k5Ni1EREtoUUJ6SDRveTFKZWlKU2VGZXlIeHJiRTJwYWhPcHJrQnE4ZnlTSVVwazJ4RXRZT1YwdWRpOUgtRVdaY1ctbEE1RXVMV2V2ZHRFUFJLdTRzLXdnYUJkQUpiREtSV0NTOTFwT2tSY1FGcDlIYjN0MHdpUVJXdFdwMWNIVXFPM2V4RUtWcFBXYW1INXB6czgwTkFhZHpOYlQ5UTNieVNUWVNxOUVhWkhsUERxSnQ2MFpjdVVyNm_SAeABQVVfeXFMTW1vc1kzbWJPM2Y1Y0ktUkVHR19ySWFkTEI1RlAxZkNFYzg3RmoxWjVDYlBwV0RlWEliMDlNcmZreDA0b2M5VFRhU3JPZ1VyY1M5bnBvcnc4aFdDVWN3WldodlRXQzM3bGlESGZjOXhiNU1XMXNib0hWSk5JSkxTb3VLR2NUdW04R1lwUVRFLXhzTkVZbHE1aHN0Z1BqeFl2WVpvMkZsb3U3X0ktdUZJaG1JdXBqZ09iTVlPOXpaVXB0dDZ2aE1HY0pob2FwTlN0MXV2T0lmLVVCZzRxUmNScV8?oc=5",
+   "published": "2026-12-05T16:38:00+00:00",
+   "title": "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkZTNi1YTjc0WkZzLW9jX1FZRmZYU0s0Q3k5Ni1EREtoUUJ6SDRveTFKZWlKU2VGZXlIeHJiRTJwYWhPcHJrQnE4ZnlTSVVwazJ4RXRZT1YwdWRpOUgtRVdaY1ctbEE1RXVMV2V2ZHRFUFJLdTRzLXdnYUJkQUpiREtSV0NTOTFwT2tSY1FGcDlIYjN0MHdpUVJXdFdwMWNIVXFPM2V4RUtWcFBXYW1INXB6czgwTkFhZHpOYlQ5UTNieVNUWVNxOUVhWkhsUERxSnQ2MFpjdVVyNm_SAeABQVVfeXFMTW1vc1kzbWJPM2Y1Y0ktUkVHR19ySWFkTEI1RlAxZkNFYzg3RmoxWjVDYlBwV0RlWEliMDlNcmZreDA0b2M5VFRhU3JPZ1VyY1M5bnBvcnc4aFdDVWN3WldodlRXQzM3bGlESGZjOXhiNU1XMXNib0hWSk5JSkxTb3VLR2NUdW04R1lwUVRFLXhzTkVZbHE1aHN0Z1BqeFl2WVpvMkZsb3U3X0ktdUZJaG1JdXBqZ09iTVlPOXpaVXB0dDZ2aE1HY0pob2FwTlN0MXV2T0lmLVVCZzRxUmNScV8?oc=5",
+  "names": [],
+  "one_line": "A trailer jumped the divider and rammed an oil tanker on Vidyasagar Setu, killing three people.",
+  "recent": [
+   {
+    "published": "2026-12-05T16:38:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu",
+  "topic": "Trailer rams oil tanker on bridge",
+  "us": false
+ },
  "vietnam-naval-training": {
   "alerted": null,
   "big_sent": false,
@@ -25627,21 +25782,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 97,
+    "hours": 98,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 72996
+    "views": 73116
    },
    {
     "channel": "Unreal Zone",
-    "hours": 49,
+    "hours": 50,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 45800
+    "views": 45998
    }
   ]
  },
@@ -25667,12 +25822,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 70,
+    "hours": 71,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 2.9,
+    "ratio": 3.0,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 140958
+    "views": 141851
    }
   ]
  },
@@ -25698,12 +25853,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 220,
+    "hours": 221,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 73577
+    "views": 73596
    }
   ]
  },

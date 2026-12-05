@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 59,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-05T15:29:25+00:00",
    "title": "An 86-year-old Oregon sailor and his one-eyed dog were rescued after their Pacific voyage left them stran",
    "topic": "Coast Guard rescues Oregon sailor"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTENDUWNzMVpsczlEeXFJQzI5cWdmV1FweEFyaUtXWHhQUDVnZmNqYXZMam50UHFSN1pMVnNtZjNScDFMdU9HUFlmUUNreXdxblJYX3o5blRrLW9RN3JDMm55cjd6cFd5NWZPQ3VvTmVwakRQVzIyYXl2TTIybW8zM0JaUTIxUlZFbmZURXV3UFhPQm1reFd0WGUycDBFZw?oc=5",
+   "story": "capsized-diesel-tanker-cartagena",
+   "time": "2026-12-05T16:56:20+00:00",
+   "title": "Murcia furious as Cartagena faces tanker fuel removal race",
+   "topic": "Cartagena tanker fuel removal race"
   }
  ],
  "blocked": [
@@ -286,6 +293,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US launches more strikes on Iran as standoff over Strait of Hormuz escalates"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to Russian military attacks on Kyiv during the ongoing war in Ukraine.",
+   "title": "Two killed, 17 injured in new Russian attacks on Kiev"
   }
  ],
  "items": [
@@ -1569,6 +1581,68 @@
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "Coast Guard seized cement, essentials bound for Myanmar in Hatiya",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "torrance-lamppost-pizza-crash",
+   "title": "8 injured, including 2 children, after vehicle crashes into Torrance restaurant",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "vidyasagar-setu-trailer-tanker-crash",
+   "title": "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "23 migrants, including four children, die after boat sinks off Tunisia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Murcia furious as Cartagena faces tanker fuel removal race",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "el-nino-winter-rains-floods",
+   "title": "El Niño effect shifts to winter rains, floods",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-cutter-st-ignace-security",
+   "title": "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-lock-secret-code",
+   "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+   "us": false
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [
+    "Daily Mail",
+    "NeedToKnow.co.uk",
+    "The Sun"
+   ],
+   "known_before_video": true,
+   "news_lead_hours": 34,
+   "story": "cozumel-crocodile-attack",
+   "video": "Shocking Crocodile Attack at Popular Cruise Port"
   }
  ],
  "morning_sent": true,
