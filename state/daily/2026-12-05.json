@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 70,
    "reason": "Diplomatic efforts surrounding geopolitical tensions and potential conflict.",
    "title": "Pakistan offers to host US-Iran talks as Pezeshkian says Tehran ready to negotiate"
+  },
+  {
+   "conf": 100,
+   "reason": "Article discusses the sinking of the Russian cruiser Moskva by Ukraine in the ongoing Russo-Ukrainian War.",
+   "title": "Russia’s costliest loss: how Ukraine sank the Moskva and rewrote the rules of naval warfare"
   }
  ],
  "items": [
@@ -524,6 +529,20 @@
    "story": "yt-idiots-in-boats-compilation-2026",
    "title": "Accidents of the Week",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "louis-guy-obituary",
+   "title": "Louis GUY Obituary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "mtg-nautic-god-packs",
+   "title": "MTG Nauctis God Packs: Everything You Need to Know",
+   "us": false
   }
  ],
  "morning_sent": false,
