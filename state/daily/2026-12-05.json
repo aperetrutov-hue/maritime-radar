@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -199,6 +199,16 @@
    "conf": 100,
    "reason": "Russian military strikes on river crossings in active war zone in Ukraine.",
    "title": "Russian strikes on Dnipro River crossings threaten front supplies"
+  },
+  {
+   "conf": 90,
+   "reason": "Estonia warning to close Baltic Sea to Russian ships in response to potential Russian attacks on NATO or EU.",
+   "title": "Estonia Warns It Would Close Baltic Sea To Russian Ships If Russia Attacks NATO Or EU State"
+  },
+  {
+   "conf": 85,
+   "reason": "US Coast Guard military-style strike and interdiction on alleged drug smuggling boats.",
+   "title": "🇺🇸 Coast Guard helicopter UNLOADS on an alleged drug boat after smugglers ignore warning shots and start dumping packages overboard. In just 3 days they stopped TWO vessels, arrested 6 Colombians, and seized $144.5 MILLION in cocaine…enough fo"
   }
  ],
  "items": [
@@ -1229,6 +1239,13 @@
    "score": 40,
    "story": "palawan-boat-capsized-rescue",
    "title": "PCG rescues 4 crew members from sinking motor banca off Mindoro",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck kicks off ‘treasure hunt’ in Cuba",
    "us": false
   }
  ],
