@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -495,6 +495,20 @@
    "score": 15,
    "story": "orcas-behavior-documentary",
    "title": "Orcas' complex world of grieving mothers, playful pods",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "rms-titanic-book-documentary",
+   "title": "Joe Southern: Experience the Titanic like never before",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "classnk-aip-bulk-carrier",
+   "title": "ClassNK Grants AiP for Ice Class IC 40,000 DWT Bulk Carrier",
    "us": false
   }
  ],
