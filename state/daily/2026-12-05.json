@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -439,6 +439,62 @@
    "score": 30,
    "story": "rms-titanic-book-documentary",
    "title": "Titanic fireman George Marett died in 1913, not in 1912 sinking, researchers find",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-murder-investigation-arrest",
+   "title": "Detectives identify people involved in deadly Winter Haven bar shooting, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "emmy-winning-actress-dui",
+   "title": "Emmy-Winning Actress Arrested for DUI",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal Reduces Maximum Draft to 14.94 Meters Starting December 27",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-neopanamax-draft",
+   "title": "Panama Canal Lowers Neopanamax Draft Limit to 49 Feet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "imo-bravery-award-2024",
+   "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "danube-cargo-tanker-collision",
+   "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "rms-titanic-book-documentary",
+   "title": "Watch Waking the Titanic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "orcas-behavior-documentary",
+   "title": "Orcas' complex world of grieving mothers, playful pods",
    "us": false
   }
  ],

@@ -5421,6 +5421,41 @@
   "topic": "Damen workboats enter US market",
   "us": true
  },
+ "danube-cargo-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T02:36:31+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-05T02:36:31+00:00",
+  "headlines": [
+   "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T02:36:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazg5SjdTTkg5X2pmNG1lVms4NkJJSXVzc2JfTXpyOHo5b01QTTQzc2NPclNmLVotQTIyUHNncUpBUTE2YmtwRnFGN19wdVVRa19tV2plckZ3ZnJMbDZ0VUZDeS02cmZSbU8tT3dMNktRUGF2RnRoQ203LWlDMmw0ck5QUlh5NFB0aEtaY2J3Q01KeHhfcWhjaENTRVVnU0sxMkt0ZVdvMUgtZ3pHTUdmWXhGZDV3X2VBc3E3NQ?oc=5",
+   "published": "2026-12-04T17:55:22+00:00",
+   "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazg5SjdTTkg5X2pmNG1lVms4NkJJSXVzc2JfTXpyOHo5b01QTTQzc2NPclNmLVotQTIyUHNncUpBUTE2YmtwRnFGN19wdVVRa19tV2plckZ3ZnJMbDZ0VUZDeS02cmZSbU8tT3dMNktRUGF2RnRoQ203LWlDMmw0ck5QUlh5NFB0aEtaY2J3Q01KeHhfcWhjaENTRVVnU0sxMkt0ZVdvMUgtZ3pHTUdmWXhGZDV3X2VBc3E3NQ?oc=5",
+  "names": [],
+  "one_line": "A collision between a cargo ship and a tanker on the Danube leaves hull damage.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:55:22+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged",
+  "topic": "Danube cargo tanker collision",
+  "us": false
+ },
  "dar-heritage-month": {
   "alerted": null,
   "big_sent": false,
@@ -6512,6 +6547,39 @@
   "title": "Emerge Belfast 2027 is moving to Titanic Slipways, with Chris Stassy to headline",
   "topic": "Emerge Belfast at Titanic Slipways",
   "us": false
+ },
+ "emmy-winning-actress-dui": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T02:36:31+00:00",
+  "headlines": [
+   "Emmy-Winning Actress Arrested for DUI"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T02:36:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME5nUmNuWmdsMGppVER0Q2tvOFIyTkNZaWZ5bWZ0TklXbmVjVk9hX0R3MEFUYnBmNThyWm51aEoxOVNsNUt6U2F0UXoxTEpfV1RlekdlWjZtUFB4RnU2T01jQ3U2ZS0xckkzcnpsSl9xS2ZSM1FrR2Z4NURQWEJBbWxnbXJTRmxldnRtUFRkR2U5ZE5TNGtXeDBpTWlxNE0?oc=5",
+   "published": "2026-12-04T22:45:31+00:00",
+   "title": "Emmy-Winning Actress Arrested for DUI"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME5nUmNuWmdsMGppVER0Q2tvOFIyTkNZaWZ5bWZ0TklXbmVjVk9hX0R3MEFUYnBmNThyWm51aEoxOVNsNUt6U2F0UXoxTEpfV1RlekdlWjZtUFB4RnU2T01jQ3U2ZS0xckkzcnpsSl9xS2ZSM1FrR2Z4NURQWEJBbWxnbXJTRmxldnRtUFRkR2U5ZE5TNGtXeDBpTWlxNE0?oc=5",
+  "names": [],
+  "one_line": "An Emmy-winning actress was arrested for driving under the influence.",
+  "recent": [
+   {
+    "published": "2026-12-04T22:45:31+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Emmy-Winning Actress Arrested for DUI",
+  "topic": "Emmy-winning actress arrested",
+  "us": true
  },
  "eni-gas-discovery-indonesia": {
   "alerted": null,
@@ -7680,10 +7748,11 @@
   "breaking": false,
   "first_seen": "2026-12-05T00:21:11+00:00",
   "headlines": [
-   "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face"
+   "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face",
+   "Detectives identify people involved in deadly Winter Haven bar shooting, police say"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T00:21:11+00:00",
+  "last_seen": "2026-12-05T02:36:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSGgtNmI5UEdoU05HZnIzOUFTSloyLTRkbnl2RzFMVWxZU1NvcFNUdjNjYW90WGxnUjhtdC1SZUVodTJ6Sy1vMUJKVGlDclpWekhoeWlGNzlDcVdLaDF5TTFOd3lTOTZQSlBlcXdhZWpyVGlnYldBUnRZNFByaWxIemxYelJxSGJxelZ1eElxQUt2Q3BKS1J0SDViR182dVlBUVFYQ2ZpSmJWTEd0QXl4djZWcnNrSDJyVjlmY0lyVFBzdy1GMmk2TkhWWFdmN2JHUTlDUDY3bXJIbHRjV1ZvOUtjOTZvSG1TaFAyZ0pYejktcU83TXR6cDRYT3dDaDdmWllhVU81dnpLdktKcHlkdnhuNXFFWWMzWUVyVUREcURLTzZCWklaSzNZQ19yZXVaNWc?oc=5",
    "published": "2026-12-04T11:22:00+00:00",
@@ -10299,6 +10368,39 @@
   "title": "Ilhan Omar DOJ Challenges Judge Boasberg Over Decision to Unseal Search Warrant Records",
   "topic": "Ilhan Omar DOJ search warrant records",
   "us": true
+ },
+ "imo-bravery-award-2024": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T02:36:31+00:00",
+  "headlines": [
+   "Tanker and tugboat crews receive 2024 IMO Bravery Award"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T02:36:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVC1XYklLRDQzZUZ6a0RsWHZidUh4MGNsY2VZVUVST0dJM0JMU3NGcmZJT1NUOXN6TFRCZkQ2NzJwYlFEekJXZEZXVTQxSnF4UGFrYWwybUU0dVhudldlVmpfWXhyenFkdUE2cGFGQmoyLXhETWs1R1U0OWVJRmVxSHZwVjV5bDhhLS1SMGwxczdIbG4xVVd5dUt5Yw?oc=5",
+   "published": "2026-12-05T02:03:31+00:00",
+   "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVC1XYklLRDQzZUZ6a0RsWHZidUh4MGNsY2VZVUVST0dJM0JMU3NGcmZJT1NUOXN6TFRCZkQ2NzJwYlFEekJXZEZXVTQxSnF4UGFrYWwybUU0dVhudldlVmpfWXhyenFkdUE2cGFGQmoyLXhETWs1R1U0OWVJRmVxSHZwVjV5bDhhLS1SMGwxczdIbG4xVVd5dUt5Yw?oc=5",
+  "names": [],
+  "one_line": "Tanker and tugboat crews receive the 2024 IMO Bravery Award for maritime rescue efforts.",
+  "recent": [
+   {
+    "published": "2026-12-05T02:03:31+00:00",
+    "source": "India Shipping News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "India Shipping News"
+  ],
+  "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award",
+  "topic": "IMO Bravery Award",
+  "us": false
  },
  "imo-carbon-pricing-delay": {
   "alerted": null,
@@ -15332,6 +15434,39 @@
   "topic": "Orca health checks with drones",
   "us": true
  },
+ "orcas-behavior-documentary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T02:36:31+00:00",
+  "headlines": [
+   "Orcas' complex world of grieving mothers, playful pods"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T02:36:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDh6N01BNXZtV2l3VWI0TG9nWnBjWWZWNGFWZjFjRzlENl9DS2pwV2VCcjJXcTNlVnVzbW5YdkoyYjJUZGExZHFaWUtvUU5KdGplVE1Hb0VhQ0RVVEkxLVdYNlBEYjRLaTlIeEFzSXFCU3lzNXdwMUZjQ19vbTljblpLaWZERzd5SlUtZ0Zn?oc=5",
+   "published": "2026-12-05T00:10:30+00:00",
+   "title": "Orcas' complex world of grieving mothers, playful pods"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDh6N01BNXZtV2l3VWI0TG9nWnBjWWZWNGFWZjFjRzlENl9DS2pwV2VCcjJXcTNlVnVzbW5YdkoyYjJUZGExZHFaWUtvUU5KdGplVE1Hb0VhQ0RVVEkxLVdYNlBEYjRLaTlIeEFzSXFCU3lzNXdwMUZjQ19vbTljblpLaWZERzd5SlUtZ0Zn?oc=5",
+  "names": [],
+  "one_line": "A report explores the complex social lives and grieving behaviors of wild orcas.",
+  "recent": [
+   {
+    "published": "2026-12-05T00:10:30+00:00",
+    "source": "DW.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "DW.com"
+  ],
+  "title": "Orcas' complex world of grieving mothers, playful pods",
+  "topic": "Orcas complex world",
+  "us": false
+ },
  "oregon-helicopter-midair-collision": {
   "alerted": null,
   "big_sent": false,
@@ -15644,24 +15779,35 @@
   "eff": 45,
   "first_seen": "2026-12-03T11:26:17+00:00",
   "headlines": [
-   "Panama Canal to lower draft limits on 27 December after dryest November on record",
-   "Panama Canal sets 49-foot Neopanamax draft limit after record low rainfall",
    "Driest November on record forces Panama Canal to backtrack",
    "Panama Canal to Set Maximum Draft of 49 Feet Following Driest November on Record",
    "Panama Canal to Cut Neopanamax Draft Limit Later This Month Amid Low Rainfall",
-   "Panama Canal Cuts Draught Limits After Record-Dry November"
+   "Panama Canal Cuts Draught Limits After Record-Dry November",
+   "Panama Canal Reduces Maximum Draft to 14.94 Meters Starting December 27",
+   "Panama Canal Lowers Neopanamax Draft Limit to 49 Feet"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T01:57:50+00:00",
+  "last_seen": "2026-12-05T02:36:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd3VPNjBRVnFoa1I5UHl6b0t2Z2FacWY4YllEQ2pBdkNjTGVQU1RRTXRPNWlwQzlqS3R2NUZWSWpwYUJsZGdnODB4RXdRRExGd1NWbFlzUkxCc0IwOVh4bndKOUpqRnpETzc4NkJLdDdQMmVHTWFacW5obkdGajJZbEktbkpscmp3bEktSXBHVm50MFJjQzFF?oc=5",
-   "published": "2026-12-04T11:00:48+00:00",
-   "title": "Panama Canal Cuts Draught Limits After Record-Dry November"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSUo1V2cxSWlxZzVNbkNneE5CV1lpMm8wcDVJWGM0Z0V1Z2lDSDBXZjVkYWNLYW4wR0tPdUd2TkNxYlZBcXNoWk9LdGkzb2U1NnBhUmgzNmxWM0RTTmxHWlJhWko2Z3ZoZXc3bHZTbW90VHljQ21xczZoSmxsejRzV18ySnhLUTk3Unc?oc=5",
+   "published": "2026-12-04T23:14:00+00:00",
+   "title": "Panama Canal Lowers Neopanamax Draft Limit to 49 Feet"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
   "names": [],
   "one_line": "The Panama Canal sets a 49-foot draft limit following record-low rainfall.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-04T21:50:19+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T23:14:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
    "Container News",
@@ -15673,7 +15819,8 @@
    "Splash247",
    "Data Portuaria",
    "Ship & Bunker",
-   "IndexBox"
+   "IndexBox",
+   "Wisevoter"
   ],
   "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
   "topic": "Panama Canal draft limit",
@@ -17188,19 +17335,19 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
    "Review, Titanic Exhibition London",
    "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account",
    "The German Atomic Bomb: Why Hitler Never Got It",
    "OSMaD: Titanic the Musical review",
-   "Titanic fireman George Marett died in 1913, not in 1912 sinking, researchers find"
+   "Titanic fireman George Marett died in 1913, not in 1912 sinking, researchers find",
+   "Watch Waking the Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T01:57:50+00:00",
+  "last_seen": "2026-12-05T02:36:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVZSNnRzUk5YNVlIeUIyTGpSUGlZSnVKWVlja1IzN20wT2dOT3FTV2Q4YlNOWUVkaFlucl9EREhEQmZ2SlRZLWpheV9NaGxwbUM1Z2J1QW5YcVhVWkN6SDBpUUhyM2tRU3BNUUd4TmRkdm1ON3RIUE1sT3IyWGNtUWdOQWw?oc=5",
-   "published": "2026-12-05T00:05:42+00:00",
-   "title": "OSMaD: Titanic the Musical review"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3R0aDhPc0NYeVc2NmJNQ0lBcGhjUXFEbHBTMjJVX2NFUmFGeTRzM2plaUlyTzlEdnZHeE56S1pKWnh2WEU5OXJkMWFRNGZacDZlN0pKLVJTZkNSQWx0NHYwdnhJZnNwcWZEVUFrRHpQWGRhQWZMS2ZwTkI3VS1VZVlscWVTeTFfVjBn?oc=5",
+   "published": "2026-12-05T01:12:43+00:00",
+   "title": "Watch Waking the Titanic"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [
@@ -17228,6 +17375,11 @@
     "published": "2026-12-04T20:48:00+00:00",
     "source": "懂球帝",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T01:12:43+00:00",
+    "source": "Disney Plus",
+    "trade": false
    }
   ],
   "score": 40,
@@ -17242,7 +17394,8 @@
    "AOL.com",
    "MiGFlug",
    "Man in Chair",
-   "懂球帝"
+   "懂球帝",
+   "Disney Plus"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
