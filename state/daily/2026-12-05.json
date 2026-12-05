@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -169,6 +169,16 @@
    "conf": 90,
    "reason": "Targeted projectile attack on an oil tanker at an anchorage in the Middle East.",
    "title": "Oil tanker carrying 33 Indian seafarers targeted in unknown projectile attack at UAE's Fujairah Anchorage"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker hit by projectile and engine room fire off UAE Fujairah in regional conflict context",
+   "title": "Tanker Hit By Unknown Projectile Off UAE’s Fujairah As Engine Room Fire Injures Crew"
+  },
+  {
+   "conf": 95,
+   "reason": "Iran Revolutionary Guards Navy seizing US military unmanned vessel",
+   "title": "Iran claims Revolutionary Guards Navy seized US unmanned vessel in overnight operation"
   }
  ],
  "items": [
