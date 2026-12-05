@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 75,
    "reason": "Involves an Iranian navy ship incident in the Gulf of Oman, carrying potential geopolitical or military tensions.",
    "title": "Iranian navy ship catches fire, sinks in Gulf of Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US F-16 pilot rescued less than an hour after crashing into Hormuz – NYT"
   }
  ],
  "items": [
@@ -809,6 +814,20 @@
    "story": "sharks-stormers-durban-rematch",
    "title": "Sharks and Stormers meet in titanic Durban rematch",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "morbi-car-tanker-collision",
+   "title": "3 killed as car collides with tanker near Morbi's Kharchiya: 2 of the 5 youths travelling in car injured & ...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "harpers-ferry-light-show",
+   "title": "Harpers Ferry Light Show Doubles Its Trail for 2026-27 Season",
+   "us": true
   }
  ],
  "morning_sent": true,
