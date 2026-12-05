@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 26,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat"
+  },
+  {
+   "conf": 95,
+   "reason": "Military pilot rescue and warnings of military strikes involving Iran and US forces.",
+   "title": "Live - US rescues F-16 pilot off Oman, Trump warns Iran of strikes without lasting deal"
   }
  ],
  "items": [
@@ -682,8 +687,43 @@
    "story": "below-deck-superyacht-texan-billionaire",
    "title": "Southern sojourn for Below Deck super yacht owned by Texan billionaire",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "delhi-firearms-arrest",
+   "title": "Two minors apprehended with two illegal pistols, nine live cartridges in Central Delhi; action follows viral Instagram firing video",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "abudhabi-racket-club-medals",
+   "title": "Abu Dhabi Racket Club wins four medals at South Africa International",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "missing-cruise-passenger-presumed-dead",
+   "title": "Missing Cruise Ship Passenger Presumed Dead",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "palawan-boat-capsized-rescue",
+   "title": "Coast Guard rescues six crew members from capsized boat in Palawan town",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "florida-muddy-trench-rescue",
+   "title": "Workers Rescued After Being Trapped In Muddy Trench While Repairing Water Main In Florida",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
