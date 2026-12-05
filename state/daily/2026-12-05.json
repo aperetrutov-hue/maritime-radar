@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 38,
  "alerts": [],
  "blocked": [
   {
@@ -898,6 +898,13 @@
    "score": 45,
    "story": "missing-cruise-passenger-presumed-dead",
    "title": "Upstate couple recalls man disappearing overboard on cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "capsized-cruise-ship-wreck-removal-nola",
+   "title": "With sewage, fuel removed from capsized cruise ship, final wreck removal plan nears approval",
    "us": true
   }
  ],
