@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -661,6 +661,27 @@
    "story": "issf-world-cup-air-pistol",
    "title": "(SP)ITALY-ROME-SHOOTING-ISSF WORLD CUP FINAL-10M AIR RIFLE-MEN",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "vietnam-naval-training",
+   "title": "Excellent training, maintaining peace in the northeastern sea and islands.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "yacht-indratus-inkfish-fleet",
+   "title": "Yacht Indratus Embarks on a New Mission With the Inkfish Fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "below-deck-superyacht-texan-billionaire",
+   "title": "Southern sojourn for Below Deck super yacht owned by Texan billionaire",
+   "us": true
   }
  ],
  "morning_sent": false,
