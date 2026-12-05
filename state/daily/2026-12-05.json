@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [],
  "blocked": [
   {
@@ -594,6 +594,34 @@
    "score": 40,
    "story": "motorboat-rescue-off-antique",
    "title": "Three crew rescued after motorboat breaks down off Antique",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipwrecks-mena-shores",
+   "title": "Where the Sea Left Its Ships Along MENA's Shores",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "georgia-bus-city-employee-incident",
+   "title": "Bodycam shows moment charter bus hits Georgia city employee after parking argument",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "issf-world-cup-air-pistol",
+   "title": "(SP)ITALY-ROME-SHOOTING-ISSF WORLD CUP FINAL-10M AIR PISTOL-WOMEN",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "safety4sea-quiz",
+   "title": "Ship Happens... Quiz",
    "us": false
   }
  ],
