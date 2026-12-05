@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -144,6 +144,13 @@
    "score": 20,
    "story": "chicago-med-star-death",
    "title": "'Chicago Med' Star Dead at 48, Tributes Pour In",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "columbia-apartment-fire-rescue",
+   "title": "Woman tossed baby to neighbors below, then jumped to escape South Carolina apartment fire, officials say",
    "us": true
   }
  ],
