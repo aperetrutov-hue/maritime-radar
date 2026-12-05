@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 71,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1990,6 +1990,20 @@
    "score": 35,
    "story": "mein-schiff-3-itinerary-revision",
    "title": "TUI's Mein Schiff 3 revises Christmas cruise itinerary, cancelling calls at Tenerife and Gran Canaria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "msc-world-asia-inauguration",
+   "title": "MSC World Asia welcomes first passengers following Guinness World Record achievement",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 32,
+   "story": "capsized-racing-yacht-cork",
+   "title": "Capsized racing yacht recovered off Cork coast",
    "us": false
   }
  ],

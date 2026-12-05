@@ -3182,6 +3182,39 @@
   "topic": "Capsized diesel tanker tow",
   "us": true
  },
+ "capsized-racing-yacht-cork": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T20:29:04+00:00",
+  "headlines": [
+   "Capsized racing yacht recovered off Cork coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T20:29:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2hWX0xXNmJqblVVaVhqX0UzNTNpVDluVjM0UXprVEhZa3Q5RkMwQ3ZGZTI3dFE4YUdhN3hKckVlZGItbjFVSEZQOHhXcWt0emNXTW15MVZnbTlSdEUxVGlrMk12R3NaMzhxbDcwd20tTzBRcGlZMVVPeks3ZjBRVEhZZGU?oc=5",
+   "published": "2026-12-05T20:15:00+00:00",
+   "title": "Capsized racing yacht recovered off Cork coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2hWX0xXNmJqblVVaVhqX0UzNTNpVDluVjM0UXprVEhZa3Q5RkMwQ3ZGZTI3dFE4YUdhN3hKckVlZGItbjFVSEZQOHhXcWt0emNXTW15MVZnbTlSdEUxVGlrMk12R3NaMzhxbDcwd20tTzBRcGlZMVVPeks3ZjBRVEhZZGU?oc=5",
+  "names": [],
+  "one_line": "A capsized racing yacht has been successfully recovered off the coast of Cork.",
+  "recent": [
+   {
+    "published": "2026-12-05T20:15:00+00:00",
+    "source": "RTE.ie",
+    "trade": false
+   }
+  ],
+  "score": 32,
+  "sources": [
+   "RTE.ie"
+  ],
+  "title": "Capsized racing yacht recovered off Cork coast",
+  "topic": "Capsized racing yacht recovered off Cork",
+  "us": false
+ },
  "car-carrier-rescues-refugees-crete": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -15537,6 +15570,41 @@
   ],
   "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship",
   "topic": "MSC World Asia preview",
+  "us": true
+ },
+ "msc-world-asia-inauguration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T20:29:04+00:00",
+  "headlines": [
+   "MSC World Asia welcomes first passengers following Guinness World Record achievement"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T20:29:04+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17019-msc-world-asia-welcomes-first-passengers",
+   "published": "2026-12-05T20:29:04+00:00",
+   "title": "MSC World Asia welcomes first passengers following Guinness World Record achievement"
+  },
+  "link": "https://www.cruisemapper.com/news/17019-msc-world-asia-welcomes-first-passengers",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "MSC World Asia welcomes its first passengers after achieving a Guinness World Record.",
+  "recent": [
+   {
+    "published": "2026-12-05T20:29:04+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 38,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "MSC World Asia welcomes first passengers following Guinness World Record achievement",
+  "topic": "MSC World Asia maiden voyage",
   "us": true
  },
  "msc-world-asia-magic-ocean": {
