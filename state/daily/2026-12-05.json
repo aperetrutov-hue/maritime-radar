@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Day 281 | Trump backs Iran strikes as Houthis target Saudi Arabia"
+  },
+  {
+   "conf": 70,
+   "reason": "Militant attack seizing hostages in a mine region in Pakistan.",
+   "title": "Foreigners among hostages seized in Pakistan mine militant attack"
   }
  ],
  "items": [
@@ -562,6 +567,34 @@
    "story": "florida-murder-investigation-arrest",
    "title": "5th murder suspect in Bradenton bar shooting arrested in Jamaica, deputies say",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Wife demands footage after Georgia firefighter goes overboard on cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cdc-measles-health-alert",
+   "title": "CDC issues first measles health alert in more than a year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "indiana-new-york-measles-deaths",
+   "title": "Indiana reports 1st measles death this year; New York sees 2nd fatality in outbreak",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "motorboat-rescue-off-antique",
+   "title": "Three crew rescued after motorboat breaks down off Antique",
+   "us": false
   }
  ],
  "morning_sent": false,

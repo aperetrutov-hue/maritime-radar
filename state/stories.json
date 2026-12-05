@@ -3651,6 +3651,41 @@
   "topic": "ganja and cocaine seized in sea drug bust",
   "us": true
  },
+ "cdc-measles-health-alert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T04:03:31+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-05T04:03:31+00:00",
+  "headlines": [
+   "CDC issues first measles health alert in more than a year"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T04:03:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeEx2MDNnUThGSG04TGQ5N0xiSXBnY2RFZnFPMWNEejgzNndFRjdZdDYwUm5QeERtUnNlRk51ZDZjWVpwel9UVjVRZ1pfUThEVjZvRmhSNTJfdU8zSnVncjAyYW1wSnd2QWRzWGMyYzdpQjBVcmpRZHlpY3dUWVFtNm1uWnE1cXo2T1RKX0ZnMGF6TFRjQTAxc0IzZl9aMnNXLU5XMlljWGxveDlaQ1F6OXRiYw?oc=5",
+   "published": "2026-12-05T03:38:08+00:00",
+   "title": "CDC issues first measles health alert in more than a year"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeEx2MDNnUThGSG04TGQ5N0xiSXBnY2RFZnFPMWNEejgzNndFRjdZdDYwUm5QeERtUnNlRk51ZDZjWVpwel9UVjVRZ1pfUThEVjZvRmhSNTJfdU8zSnVncjAyYW1wSnd2QWRzWGMyYzdpQjBVcmpRZHlpY3dUWVFtNm1uWnE1cXo2T1RKX0ZnMGF6TFRjQTAxc0IzZl9aMnNXLU5XMlljWGxveDlaQ1F6OXRiYw?oc=5",
+  "names": [],
+  "one_line": "The CDC has issued its first measles health alert in more than a year.",
+  "recent": [
+   {
+    "published": "2026-12-05T03:38:08+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "CDC issues first measles health alert in more than a year",
+  "topic": "CDC measles health alert",
+  "us": true
+ },
  "cedar-rapids-road-crash": {
   "alerted": null,
   "big_sent": false,
@@ -7221,15 +7256,15 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Leo Conlon Cruise Ship Disappearance Takes New Turn as Royal Caribbean Agrees to Show Family CCTV Footage",
    "Family seeks answers after firefighter goes overboard on cruise ship",
    "Savannah Firefighter Disappears During Caribbean Cruise",
    "Savannah Firefighter Disappears During Family Cruise",
    "Firefighter group offers ways to help family of Savannah firefighter lost at sea",
-   "Savannah Firefighter Goes Overboard From Cruise Ship in Bahamas"
+   "Savannah Firefighter Goes Overboard From Cruise Ship in Bahamas",
+   "Wife demands footage after Georgia firefighter goes overboard on cruise"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-05T01:28:53+00:00",
+  "last_seen": "2026-12-05T04:03:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoTUJZNzJjT1ZwREZyM0RvN01sbWZSVEZ0NnUxMVdRRGQxc3d3cUZ3NE5aTzF5Z1BveDdMN181NVhyeW10UlVBLTJzQVBGb1ZCbEk0ak1ibml3ZmZGY1dyaEh1RWVOSE53?oc=5",
    "published": "2026-12-05T01:06:38+00:00",
@@ -7242,11 +7277,6 @@
   ],
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
-   {
-    "published": "2026-12-04T14:57:00+00:00",
-    "source": "WJCL",
-    "trade": false
-   },
    {
     "published": "2026-12-04T16:30:39+00:00",
     "source": "AOL.com",
@@ -7340,6 +7370,11 @@
    {
     "published": "2026-12-05T01:06:38+00:00",
     "source": "SuaraGarut.ID",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T00:13:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -10620,6 +10655,39 @@
   "topic": "India weapon exports",
   "us": false
  },
+ "indiana-new-york-measles-deaths": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T04:03:31+00:00",
+  "headlines": [
+   "Indiana reports 1st measles death this year; New York sees 2nd fatality in outbreak"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T04:03:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRkJVeHFqb2ZtQ2xUOThUWmd2MHJuLWU4QzZ2VHBSMVh5bUNIQ0Y4X2M4NEFxMnd4eTRkU1hadHBpYm1wck9BczQwd3ZGVGRERGVJVktqZnh5QWFTNTRlVkxtUUpiMmgtUU1KcGxaaFAtSFZ4YUxFOFBRZjRqWVdqbmtKQUZLWmNrNm1jZHJoTG1BR1N6U2hTN0h6RjQzMXo2QWRBNFk0NmE1X2FIWFNRNm45ZXYzMTNZbFhIeFhHTGdvWEFBZDRWWVp6Wmc0S1B2ZFBkRg?oc=5",
+   "published": "2026-12-04T17:57:07+00:00",
+   "title": "Indiana reports 1st measles death this year; New York sees 2nd fatality in outbreak"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRkJVeHFqb2ZtQ2xUOThUWmd2MHJuLWU4QzZ2VHBSMVh5bUNIQ0Y4X2M4NEFxMnd4eTRkU1hadHBpYm1wck9BczQwd3ZGVGRERGVJVktqZnh5QWFTNTRlVkxtUUpiMmgtUU1KcGxaaFAtSFZ4YUxFOFBRZjRqWVdqbmtKQUZLWmNrNm1jZHJoTG1BR1N6U2hTN0h6RjQzMXo2QWRBNFk0NmE1X2FIWFNRNm45ZXYzMTNZbFhIeFhHTGdvWEFBZDRWWVp6Wmc0S1B2ZFBkRg?oc=5",
+  "names": [],
+  "one_line": "Indiana reports its first measles death of the year while New York sees a second fatality.",
+  "recent": [
+   {
+    "published": "2026-12-04T17:57:07+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Indiana reports 1st measles death this year; New York sees 2nd fatality in outbreak",
+  "topic": "Measles fatalities update",
+  "us": true
+ },
  "indonesia-ferry-capsizes": {
   "alerted": null,
   "big_sent": false,
@@ -13676,6 +13744,41 @@
   ],
   "title": "Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain, arrests two suspects",
   "topic": "Moroccan navy seizes cannabis",
+  "us": false
+ },
+ "motorboat-rescue-off-antique": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T04:03:31+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-05T04:03:31+00:00",
+  "headlines": [
+   "Three crew rescued after motorboat breaks down off Antique"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T04:03:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHFkRGhVZWlsN3NGdy1SdE1VVHVvTWhMNW1hTGp0WkZiZl9YZF9XUm5tcVg3OFhHY3ctYmM2OU9fZkZ1RWlYck04MlE0VUtSMkxhMjNtbGlUUmE2VWt0UUZqd2tfX1hfd3otdFlFMU41dURvckUzc1NxdXpESHVWNGtpU0V4MW1xMWdmVkYzOA?oc=5",
+   "published": "2026-12-05T03:58:20+00:00",
+   "title": "Three crew rescued after motorboat breaks down off Antique"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHFkRGhVZWlsN3NGdy1SdE1VVHVvTWhMNW1hTGp0WkZiZl9YZF9XUm5tcVg3OFhHY3ctYmM2OU9fZkZ1RWlYck04MlE0VUtSMkxhMjNtbGlUUmE2VWt0UUZqd2tfX1hfd3otdFlFMU41dURvckUzc1NxdXpESHVWNGtpU0V4MW1xMWdmVkYzOA?oc=5",
+  "names": [],
+  "one_line": "Three crew members were rescued after their motorboat broke down off Antique.",
+  "recent": [
+   {
+    "published": "2026-12-05T03:58:20+00:00",
+    "source": "brigadanews.ph",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "brigadanews.ph"
+  ],
+  "title": "Three crew rescued after motorboat breaks down off Antique",
+  "topic": "Motorboat crew rescue off Antique",
   "us": false
  },
  "msc-armonia-pomene-bay-cancellation": {
