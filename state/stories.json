@@ -3610,12 +3610,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 98,
+    "hours": 99,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 150266
+    "views": 150286
    }
   ]
  },
@@ -4309,26 +4309,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-05T15:00:15+00:00",
+  "brk_score": 70,
   "first_seen": "2026-12-05T12:54:43+00:00",
   "headlines": [
-   "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea"
+   "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
+   "Watch: Coast Guard seizes $144 million worth of cocaine in Eastern Pacific"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T12:54:43+00:00",
+  "last_seen": "2026-12-05T15:00:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEZqelZzbVlpaVNXSngxRU5WZGVoYW5kU3VWRFdMR3UzSExtR2tqVktfdUdIbXNyQmxlVHlnWjRDd1VhVFR6ay1PYVczTHcyRUVTbFJxamdaQjBOOXh4cWlUdUtBa1MyZDJETlhJRk5XZ0lleU9Gd3k2YVp1cmdJZnlQRE5udm1wMml6d28wS3lkV2FmQkMtVHZ1djZ2bVNRZEFoSm9iZGdFajRXdXN3OQ?oc=5",
-   "published": "2026-12-04T18:15:43+00:00",
-   "title": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHVMRE9VZXJ3cnRTaDlUd2twVzhhbHlQaHpFaXhYTWo5RHNmcloxdy1zX1hKeFVXeGxqNHhRZnJJWmg1aThGbi1OZktibVI0MUgtZ3RQUERWQkdJT1lNdUwtWC1DQ0RwQnh3Y3kxNzViRFhyYjFrYnFoNFpPSHhZLWZHSXNVSUZhczJiZl96QnNRd2FycDh0QzhSMjl4ZXc?oc=5",
+   "published": "2026-12-05T14:34:10+00:00",
+   "title": "Watch: Coast Guard seizes $144 million worth of cocaine in Eastern Pacific"
   },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEZqelZzbVlpaVNXSngxRU5WZGVoYW5kU3VWRFdMR3UzSExtR2tqVktfdUdIbXNyQmxlVHlnWjRDd1VhVFR6ay1PYVczTHcyRUVTbFJxamdaQjBOOXh4cWlUdUtBa1MyZDJETlhJRk5XZ0lleU9Gd3k2YVp1cmdJZnlQRE5udm1wMml6d28wS3lkV2FmQkMtVHZ1djZ2bVNRZEFoSm9iZGdFajRXdXN3OQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHVMRE9VZXJ3cnRTaDlUd2twVzhhbHlQaHpFaXhYTWo5RHNmcloxdy1zX1hKeFVXeGxqNHhRZnJJWmg1aThGbi1OZktibVI0MUgtZ3RQUERWQkdJT1lNdUwtWC1DQ0RwQnh3Y3kxNzViRFhyYjFrYnFoNFpPSHhZLWZHSXNVSUZhczJiZl96QnNRd2FycDh0QzhSMjl4ZXc?oc=5",
   "names": [],
-  "one_line": "The Coast Guard intercepted and seized $144 million worth of cocaine from smugglers at sea.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "Washington Examiner"
+  "one_line": "The Coast Guard seized 144 million dollars worth of cocaine in the Eastern Pacific.",
+  "recent": [
+   {
+    "published": "2026-12-05T14:34:10+00:00",
+    "source": "LiveNOW from FOX",
+    "trade": false
+   }
   ],
-  "title": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
+  "score": 70,
+  "sources": [
+   "Washington Examiner",
+   "LiveNOW from FOX"
+  ],
+  "title": "Watch: Coast Guard seizes $144 million worth of cocaine in Eastern Pacific",
   "topic": "Coast Guard cocaine drug seizure",
   "us": true
  },
@@ -7932,24 +7942,24 @@
   "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-05T12:25:55+00:00",
+  "brk_at": "2026-12-05T15:00:15+00:00",
   "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
-   "Diners evacuated as floating restaurant sinks",
    "Floating cheese barge restaurant sinks during lunch as staff play Titanic theme",
    "VIDEO: Diners abandon ship after it began to sink 'like Titanic'",
    "Floating restaurant plays Titanic theme - then diners forced to evacuate as it sinks",
    "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks",
-   "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune"
+   "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune",
+   "Floating cheese restaurant sinks during lunch service while staff play Titanic theme tune"
   ],
-  "hot": null,
-  "last_seen": "2026-12-05T12:25:55+00:00",
+  "hot": "floating-restaurant-kitchen-sinks",
+  "last_seen": "2026-12-05T15:00:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY21SczRNN1Jhb1lBaC1NNDhOQ1FBNzJpbV8xSDNPY2xPc21feWNfS2YxbG5hb196V3ZDenU0cVc4aWJfM29jMkdId2d1TF92RGVyVElSanZnaXdRbFRBal9rNjNPWXhLXzlabm9UUTl1NElVcUNjQy02cGh0MktCY3V6QmxmYnI2ZVVFSFJvUQ?oc=5",
    "published": "2026-12-05T12:15:22+00:00",
-   "title": "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune"
+   "title": "Floating cheese restaurant sinks during lunch service while staff play Titanic theme tune"
   },
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY21SczRNN1Jhb1lBaC1NNDhOQ1FBNzJpbV8xSDNPY2xPc21feWNfS2YxbG5hb196V3ZDenU0cVc4aWJfM29jMkdId2d1TF92RGVyVElSanZnaXdRbFRBal9rNjNPWXhLXzlabm9UUTl1NElVcUNjQy02cGh0MktCY3V6QmxmYnI2ZVVFSFJvUQ?oc=5",
   "names": [],
@@ -7963,6 +7973,11 @@
    {
     "published": "2026-12-05T09:40:00+00:00",
     "source": "The Mirror",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T12:15:22+00:00",
+    "source": "LBC",
     "trade": false
    },
    {
@@ -8538,21 +8553,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 208,
+    "hours": 209,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 257020
+    "views": 257068
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 162,
+    "hours": 163,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 43.5,
+    "ratio": 43.6,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 143423
+    "views": 143843
    }
   ]
  },
@@ -11217,12 +11232,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 144,
+    "hours": 145,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 264454
+    "views": 264631
    }
   ]
  },
@@ -14338,12 +14353,12 @@
   "yt": [
    {
     "channel": "What's Going on With Shipping?",
-    "hours": 230,
+    "hours": 231,
     "id": "HVX-1LjcyAk",
     "published": "2026-11-25T23:28:13+00:00",
     "ratio": 3.7,
     "title": "How a Steering Failure Caused a Mississippi River Disaster",
-    "views": 1498740
+    "views": 1499206
    }
   ]
  },
@@ -17113,22 +17128,30 @@
   "eff": 14,
   "first_seen": "2026-12-04T17:05:36+00:00",
   "headlines": [
-   "Overturned propane tanker in Parker County forces evacuations"
+   "Overturned propane tanker in Parker County forces evacuations",
+   "Fuel tanker overturns, closes state road overnight"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T17:05:36+00:00",
+  "last_seen": "2026-12-05T15:00:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVZoaVIwQUd1dFY0a05VZzh6Q3VUQUd2cmgtcVp4NlFLc0RNcktHQjA3aXdMRDRhTU4xdkx2RWVuV1otRkRLYjVCdzNjU3ppWXZwQlduZ2o1Vnk3S19pQ05yQlM0NENCOE8zdlVDelpJQ1hoNGlJMHVvUVo4MHdaamxOUG5Yb3V6X1Z1QWdscjRMdw?oc=5",
-   "published": "2026-12-03T23:43:05+00:00",
-   "title": "Overturned propane tanker in Parker County forces evacuations"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTnZUU2VTZWx4eDFXUk90VjhPTV9JTi1BbExGbHoxTk1ZMnNTaXFheEVBbmNfR3BqbEV5T1ZVZVhIVzlKWnRZUHN4ZElIM3RQczE1ZFg0M0J6Q19EbVlNOVR3c0tSalpvZEdUVS1aMDluSUZHdGVfV2VlSXZ4azMzQi1vN1ctSnprZ216T3V6eDNqckNWN1F2dkpfenRLTGJxRFJaMjh2S0tlMVg5bFJFaHJISWt0MDRBdGpYMW4zNVZfOWdHczBXN0xxNS1teFRCNDRmbU9OYmxWMU5CUUxR?oc=5",
+   "published": "2026-12-05T14:50:49+00:00",
+   "title": "Fuel tanker overturns, closes state road overnight"
   },
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVZoaVIwQUd1dFY0a05VZzh6Q3VUQUd2cmgtcVp4NlFLc0RNcktHQjA3aXdMRDRhTU4xdkx2RWVuV1otRkRLYjVCdzNjU3ppWXZwQlduZ2o1Vnk3S19pQ05yQlM0NENCOE8zdlVDelpJQ1hoNGlJMHVvUVo4MHdaamxOUG5Yb3V6X1Z1QWdscjRMdw?oc=5",
   "names": [],
   "one_line": "An overturned propane tanker in Parker County forced evacuations.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-05T14:50:49+00:00",
+    "source": "WHP Harrisburg",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
-   "FOX 4 News Dallas-Fort Worth"
+   "FOX 4 News Dallas-Fort Worth",
+   "WHP Harrisburg"
   ],
   "title": "Overturned propane tanker in Parker County forces evacuations",
   "topic": "Parker County propane tanker overturn",
@@ -19061,12 +19084,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 89,
+    "hours": 90,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.6,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 127579
+    "views": 127719
    }
   ]
  },
@@ -20133,12 +20156,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 194,
+    "hours": 195,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 292967
+    "views": 293188
    }
   ]
  },
@@ -25409,21 +25432,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 73008
+    "views": 72881
    },
    {
     "channel": "Unreal Zone",
-    "hours": 48,
+    "hours": 49,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
-    "ratio": 2.4,
+    "ratio": 2.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 45543
+    "views": 45666
    }
   ]
  },
@@ -25449,12 +25472,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 68,
+    "hours": 69,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 2.9,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 138942
+    "views": 140569
    }
   ]
  },
@@ -25480,12 +25503,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 218,
+    "hours": 219,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.5,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 73495
+    "views": 73554
    }
   ]
  },
