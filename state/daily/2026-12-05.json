@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -510,6 +510,20 @@
    "story": "classnk-aip-bulk-carrier",
    "title": "ClassNK Grants AiP for Ice Class IC 40,000 DWT Bulk Carrier",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "methuen-home-gas-explosion",
+   "title": "Dramatic drone video shows aftermath of gas explosion that ripped apart Methuen home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "yt-idiots-in-boats-compilation-2026",
+   "title": "Accidents of the Week",
+   "us": true
   }
  ],
  "morning_sent": false,
