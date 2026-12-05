@@ -4547,6 +4547,41 @@
   "topic": "Coast Guard medical evacuation from MSC Opera",
   "us": true
  },
+ "coast-guard-rescues-kids-cam-sur": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-05T13:33:20+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-05T13:33:20+00:00",
+  "headlines": [
+   "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T13:33:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVByeGZqN3RSRG1WcnpEZUN4MUtJY3ZHYUIySmxIX0tXMjN2MGlUR0hmSjJjbzVTNGdEdnllNjU0U08wYW5zSnZoYThJLWRhYkF3MnNEZ2lFak5ZbkdaODFMTk1YNE12SmZfWHVXeTZ2MzlTZWkwMkZzN2lIZEhpaGwzeVpzeUFBN21wQ09ZYm5yanlUWFNzdjEtX083MTlP?oc=5",
+   "published": "2026-12-05T12:30:52+00:00",
+   "title": "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVByeGZqN3RSRG1WcnpEZUN4MUtJY3ZHYUIySmxIX0tXMjN2MGlUR0hmSjJjbzVTNGdEdnllNjU0U08wYW5zSnZoYThJLWRhYkF3MnNEZ2lFak5ZbkdaODFMTk1YNE12SmZfWHVXeTZ2MzlTZWkwMkZzN2lIZEhpaGwzeVpzeUFBN21wQ09ZYm5yanlUWFNzdjEtX083MTlP?oc=5",
+  "names": [],
+  "one_line": "Coast Guard personnel rescued two children from nearly drowning in Camarines Sur.",
+  "recent": [
+   {
+    "published": "2026-12-05T12:30:52+00:00",
+    "source": "Daily Tribune",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Daily Tribune"
+  ],
+  "title": "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur",
+  "topic": "Coast Guard rescues drowning kids",
+  "us": false
+ },
  "coast-guard-swimmers-kauai": {
   "alerted": null,
   "big_sent": false,
@@ -16726,19 +16761,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T06:47:38+00:00",
+  "brk_at": "2026-12-05T13:33:20+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-05T06:47:38+00:00",
   "headlines": [
-   "Coast Guard rescues six crew members from capsized boat in Palawan town"
+   "Coast Guard rescues six crew members from capsized boat in Palawan town",
+   "PCG rescues 4 crew members from sinking motor banca off Mindoro"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T06:47:38+00:00",
+  "last_seen": "2026-12-05T13:33:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXc3VHM1NjNCelUzajQ2MlFVdnJ0UmhuTVBXV3FlaU11SDlXRWFuT2JZeE1FSDQzTmpfVzdNenVpVHU2LURXNFB4U2FTd3FfTUl1bTNVQmpEalJZaW4yVXlfVW1ZRlI0eml5Yi1BYTFyQ3RaaFpfUk9kOVVJaEliVWdFZFFWZ0JDNlVMRjdWcmZoYUwwa25fTHVOeVhYYkZLSmozVzJlSVc2Z1o5WGfSAbMBQVVfeXFMTXhVR1ZPN1ZteGhhLUlxLWZ2M0wwYnhBcVpRV1V4OWM2RzlDWGlEQWVOaGJOc21vQjBCM2ZKeElwa0pSTGZtSVZRZHdIQ1J3V0hPTXBUN01ZS2UydVUwMTkwckRZMjY5Yl9Ua1hGUXpfVUJTRklObldzTG0zbE5mWnJINC1XVnhVRU5uRk5kYldIUnhnY3kwcGRqOUxWaDZoNGcxRE5pT18xeFRiSXNzWVcxOGc?oc=5",
-   "published": "2026-12-05T06:35:00+00:00",
-   "title": "Coast Guard rescues six crew members from capsized boat in Palawan town"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTI1c1IxWnFKZndzMjgwZVNfMFNtRDlWWTMzS3lPV0RQTjlXZWlTT1Y4Zzc4V2lnUS16aXkzX0pqeHUzVmo2aUdUZl8yd0pwaEc5QmxpcTZaQkVqbFN0Vk9TTnZUNWZsRUJJRW1VNURRZVUwNEQydnl1YUtQUzdMb3FTbWNTU1dibzg4NlFrS3RwR3FDTXRKME1qb180WHgwZDJv0gGoAUFVX3lxTE1NdW5aOXRGdXdEellDV3N6WWlZOU1nUDktZWVpczBBcDdHUzVUNWZoRG1hUzVPQzRjeXg3SFFQWnBsQUtCS1BiR1FSLUlyODlLbHVhaHV3WE5YSmZVbm1jVkhleUdkYWpnX0JVOFVDSThRTWVLWnNOdDVqWnRFNnAzYTFtUFNoM1N1bmY0X2paUUR4OFByQ3o1Z2JnWm8tOEtjRHNadmQzXw?oc=5",
+   "published": "2026-12-05T13:26:00+00:00",
+   "title": "PCG rescues 4 crew members from sinking motor banca off Mindoro"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXc3VHM1NjNCelUzajQ2MlFVdnJ0UmhuTVBXV3FlaU11SDlXRWFuT2JZeE1FSDQzTmpfVzdNenVpVHU2LURXNFB4U2FTd3FfTUl1bTNVQmpEalJZaW4yVXlfVW1ZRlI0eml5Yi1BYTFyQ3RaaFpfUk9kOVVJaEliVWdFZFFWZ0JDNlVMRjdWcmZoYUwwa25fTHVOeVhYYkZLSmozVzJlSVc2Z1o5WGfSAbMBQVVfeXFMTXhVR1ZPN1ZteGhhLUlxLWZ2M0wwYnhBcVpRV1V4OWM2RzlDWGlEQWVOaGJOc21vQjBCM2ZKeElwa0pSTGZtSVZRZHdIQ1J3V0hPTXBUN01ZS2UydVUwMTkwckRZMjY5Yl9Ua1hGUXpfVUJTRklObldzTG0zbE5mWnJINC1XVnhVRU5uRk5kYldIUnhnY3kwcGRqOUxWaDZoNGcxRE5pT18xeFRiSXNzWVcxOGc?oc=5",
   "names": [],
@@ -16746,6 +16782,11 @@
   "recent": [
    {
     "published": "2026-12-05T06:35:00+00:00",
+    "source": "Inquirer.net",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T13:26:00+00:00",
     "source": "Inquirer.net",
     "trade": false
    }
@@ -24840,6 +24881,39 @@
   ],
   "title": "Wilderness Explorer to Return to UnCruise Adventures Fleet in 2027",
   "topic": "Wilderness Explorer returns to UnCruise",
+  "us": true
+ },
+ "williamsburg-deck-collapse-bodycam": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T13:33:20+00:00",
+  "headlines": [
+   "Body camera video shows aftermath of October Williamsburg deck collapse"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T13:33:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmVNdjY3T2M5MUhDbDE2a3VRdXA4U0x2aTgtdkVhN29SS1JwWG03OHNrRW92b2tQWTNoTlVpZXFQX05lVWNKMUFQXzlQUTlJdHJadFNHQ0VERjZ5eFFjYTRNWWtLenpCUnkwTXlydGd1V2Nfb0hwY1cxUHVtdUNfV3Jrb1VQTTRiRlozZGdtX0M0WV9FR1NTMXpqWWJTSGMwUEFxTmk4VTY4RkpIdjVhSmJVWUdUNmluTHJjUkdlenRVM0czbGlzUlV2NDI?oc=5",
+   "published": "2026-12-05T03:25:30+00:00",
+   "title": "Body camera video shows aftermath of October Williamsburg deck collapse"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmVNdjY3T2M5MUhDbDE2a3VRdXA4U0x2aTgtdkVhN29SS1JwWG03OHNrRW92b2tQWTNoTlVpZXFQX05lVWNKMUFQXzlQUTlJdHJadFNHQ0VERjZ5eFFjYTRNWWtLenpCUnkwTXlydGd1V2Nfb0hwY1cxUHVtdUNfV3Jrb1VQTTRiRlozZGdtX0M0WV9FR1NTMXpqWWJTSGMwUEFxTmk4VTY4RkpIdjVhSmJVWUdUNmluTHJjUkdlenRVM0czbGlzUlV2NDI?oc=5",
+  "names": [],
+  "one_line": "Body camera footage shows the aftermath of a deck collapse in Williamsburg.",
+  "recent": [
+   {
+    "published": "2026-12-05T03:25:30+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Body camera video shows aftermath of October Williamsburg deck collapse",
+  "topic": "Williamsburg deck collapse bodycam",
   "us": true
  },
  "wilmington-tanker-rollover": {
