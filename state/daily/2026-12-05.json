@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -847,6 +847,20 @@
    "story": "cheese-barge-london-reopening",
    "title": "Cheese Barge chaos as floating restaurant sinks during lunch as Titanic theme rings out",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "swindon-dad-tanker-crash-memorial",
+   "title": "Balloon release to remember Swindon dad killed in tanker crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Federal grand jury indicts Galveston cruise ship suspect for murder",
+   "us": true
   }
  ],
  "morning_sent": true,
