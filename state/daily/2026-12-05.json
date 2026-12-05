@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1049,6 +1049,48 @@
    "score": 30,
    "story": "rms-titanic-book-documentary",
    "title": "Titanic stoker George Marett 'missed sailing' and survived, researchers find",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "What Happened to Leo Conlon? Cruise Ship Death Explained",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "senegal-migrant-boat-intercepted",
+   "title": "Senegal: 22 minors among 200 migrants intercepted, three men charged",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ai-generated-sci-fi-film",
+   "title": "This futuristic sci-fi film is AI-generated",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "george-jackson-counties-arrests",
+   "title": "Two men arrested following search warrants in George and Jackson Counties",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ilocos-sur-wanted-arrest",
+   "title": "No. 2 most wanted man in Ilocos Sur town arrested for robbery with homicide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune",
    "us": false
   }
  ],

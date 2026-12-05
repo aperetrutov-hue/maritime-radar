@@ -208,6 +208,33 @@
   "topic": "Hybrid crew boat addition",
   "us": false
  },
+ "ai-generated-sci-fi-film": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T12:25:55+00:00",
+  "headlines": [
+   "This futuristic sci-fi film is AI-generated"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:25:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzQ3empISGRhT0d6d05RUlZpSHZXM2pPbkQyc1BkWnFSWVVoY25BUUJZWWlaWmh4WE5UV1hoNF9JSjh6SFBFNTRKZmhmbEI4dTFWMW9EVmxuYlpGUWotMWJPcTNNRXktQkhaeUR6OGlLR1VPZUtTM05lTUtvekhkSHJNQ2VsVE9FcmNJ?oc=5",
+   "published": "2026-12-04T16:14:00+00:00",
+   "title": "This futuristic sci-fi film is AI-generated"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzQ3empISGRhT0d6d05RUlZpSHZXM2pPbkQyc1BkWnFSWVVoY25BUUJZWWlaWmh4WE5UV1hoNF9JSjh6SFBFNTRKZmhmbEI4dTFWMW9EVmxuYlpGUWotMWJPcTNNRXktQkhaeUR6OGlLR1VPZUtTM05lTUtvekhkSHJNQ2VsVE9FcmNJ?oc=5",
+  "names": [],
+  "one_line": "A news report showcases a futuristic sci-fi film created entirely using artificial intelligence.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "This futuristic sci-fi film is AI-generated",
+  "topic": "AI-generated sci-fi film",
+  "us": true
+ },
  "aiata-wayfinder-32-launch": {
   "alerted": null,
   "big_sent": false,
@@ -7424,19 +7451,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Savannah Firefighter Disappears During Family Cruise",
    "Firefighter group offers ways to help family of Savannah firefighter lost at sea",
    "Savannah Firefighter Goes Overboard From Cruise Ship in Bahamas",
    "Wife demands footage after Georgia firefighter goes overboard on cruise",
    "Leo Conlon Cruise Ship Disappearance: Wife Demands Answers After Savannah Firefighter Goes Overboard",
-   "Leo Conlon Cruise Ship Death: What Happened and Who Controls the Footage"
+   "Leo Conlon Cruise Ship Death: What Happened and Who Controls the Footage",
+   "What Happened to Leo Conlon? Cruise Ship Death Explained"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-05T11:08:29+00:00",
+  "last_seen": "2026-12-05T12:25:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xSGd0eTdOLVljWm1SdHZSX2RZWXVDS0luTXZFbHROU0RkNVo1SUtiaDkzRVBkNlhkN21ldTZGUjEwTzVpLU9wVXNsVXloT2h3aF9jNWNWOUJuelhtVm1xQ0pqcmxOQmZYZTFn?oc=5",
-   "published": "2026-12-05T10:52:01+00:00",
-   "title": "Leo Conlon Cruise Ship Death: What Happened and Who Controls the Footage"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ETXNGUWlwbVhwaEs3NDdnVy1tel9najA0LVFxUWVEdmZFdWNoSVpOeXg0YTViRHZyTDBYWTRUYWV1WHZCVk9zTzhTYlRYNzJMby11V2F5T3BaaFRIMWlSM09hWXZfbTU3RmRoQmphY1IxX3FSZS1QOURwdUk2S3c?oc=5",
+   "published": "2026-12-05T11:57:46+00:00",
+   "title": "What Happened to Leo Conlon? Cruise Ship Death Explained"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -7446,18 +7473,8 @@
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
    {
-    "published": "2026-12-05T00:24:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
     "published": "2026-12-05T01:06:38+00:00",
     "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T00:13:56+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
@@ -7469,11 +7486,15 @@
     "published": "2026-12-05T10:52:01+00:00",
     "source": "Diplomacy and Law",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T11:57:46+00:00",
+    "source": "PopTV Culture",
+    "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "New York Post",
    "NY Post tag cruises",
    "The Nightly",
    "WJCL",
@@ -7512,7 +7533,8 @@
    "Rus Tourism News",
    "Peradaban.id",
    "Speaks Media",
-   "Diplomacy and Law"
+   "Diplomacy and Law",
+   "PopTV Culture"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -7698,28 +7720,28 @@
   "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-05T10:39:32+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-05T12:25:55+00:00",
+  "brk_score": 75,
   "eff": 65,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
-   "Floating restaurant sinks during lunch as staff play iconic Titanic movie tune before evacuating diners",
    "Diners evacuated as floating restaurant sinks",
    "Floating cheese barge restaurant sinks during lunch as staff play Titanic theme",
    "VIDEO: Diners abandon ship after it began to sink 'like Titanic'",
    "Floating restaurant plays Titanic theme - then diners forced to evacuate as it sinks",
-   "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks"
+   "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks",
+   "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T10:58:47+00:00",
+  "last_seen": "2026-12-05T12:25:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemZCRXdNMWxXdGxMSjRCRi1MZVZmMGV0TmlGaURvZXJNWmxBaEI4N20wTWxQTG5PQ3ptY0UzY0dQWWQta2NYYVJNUnF5N0dQN1BTVHNxOXNWelo2M0xLQTlKc09GWkE1ZmlKNmlSSDFycm9MZ3JNQkJfSFVhbEhodUxGTWY1ejY1QmlkYk9NNk14Nm9o0gGUAUFVX3lxTE96ZkJFd00xbFd0bExKNEJGLUxlVmYwZXROaUZpRG9lck1abEFoQjg3bTBNbFBMbk9Dem1jRTNjR1BZZC1rY1hhUk1ScXk3R1A3UFNUc3E5c1Z6WjYzTEtBOUpzT0ZaQTVmaUo2aVJIMXJyb0xnck1CQl9IVWFsSGh1TEZNZjV6NjVCaWRiT002TXg2b2g?oc=5",
-   "published": "2026-12-05T09:40:00+00:00",
-   "title": "Floating restaurant plays Titanic theme - then diners forced to evacuate as it sinks"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY21SczRNN1Jhb1lBaC1NNDhOQ1FBNzJpbV8xSDNPY2xPc21feWNfS2YxbG5hb196V3ZDenU0cVc4aWJfM29jMkdId2d1TF92RGVyVElSanZnaXdRbFRBal9rNjNPWXhLXzlabm9UUTl1NElVcUNjQy02cGh0MktCY3V6QmxmYnI2ZVVFSFJvUQ?oc=5",
+   "published": "2026-12-05T12:15:22+00:00",
+   "title": "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy10LVdsSHZLQXdDZjgtWW4tMS1xbGM1SUt5amlYbDZ0LVRycGNRUS1qRXVhSVk3LVNPSHNQQ2xpUkIzVjN6RWUxV3FVZk9fa1dxeHg5U0RvcWZRQ0xsTVhEdG9HV1NVaENWN18yUUFKZnlrTC01QVFQNnJjc0o5UkhlUHFwekVEampkd1FpSEgyUFVWNmdDY21JUHp6azVHZVZTTEZhUzZWaDM1OXZz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY21SczRNN1Jhb1lBaC1NNDhOQ1FBNzJpbV8xSDNPY2xPc21feWNfS2YxbG5hb196V3ZDenU0cVc4aWJfM29jMkdId2d1TF92RGVyVElSanZnaXdRbFRBal9rNjNPWXhLXzlabm9UUTl1NElVcUNjQy02cGh0MktCY3V6QmxmYnI2ZVVFSFJvUQ?oc=5",
   "names": [],
-  "one_line": "Diners evacuated as the kitchen of a floating London restaurant sank in a Titanic-like incident.",
+  "one_line": "A floating restaurant in Paddington sank during lunch service while staff played the Titanic theme.",
   "recent": [
    {
     "published": "2026-12-05T09:00:18+00:00",
@@ -7730,9 +7752,14 @@
     "published": "2026-12-05T09:40:00+00:00",
     "source": "The Mirror",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T12:15:22+00:00",
+    "source": "LBC",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
    "Wisbech Standard",
    "The Independent",
@@ -7740,9 +7767,10 @@
    "The Sun",
    "BBC",
    "Daily Star",
-   "The Mirror"
+   "The Mirror",
+   "LBC"
   ],
-  "title": "Diners ‘abandon ship’ in Titanic-like scenes as kitchen at floating London restaurant sinks",
+  "title": "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune",
   "topic": "Floating restaurant kitchen sinks",
   "us": false
  },
@@ -8783,6 +8811,33 @@
   "title": "VESSEL REVIEW | GEOnex1 – Belgian operator's USV for offshore survey and inspection",
   "topic": "GEOnex1 USV offshore survey",
   "us": false
+ },
+ "george-jackson-counties-arrests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T12:25:55+00:00",
+  "headlines": [
+   "Two men arrested following search warrants in George and Jackson Counties"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:25:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVlaQW9mbEE3ZEM5dnRuOWhhVER5c1RISTNkV0psMVRPVWJTU0VZWE9ZX1F3dExrcFpGdU5uZF9zS3JEMEVNRk9VbVNxWUF3b2RhVlBvX1VtVXZTR2ZWYnV1ck85T19NTnhSSlFpU290N0xlY3dfQzdFbWFxd0pOLVBMNEFRRWhpR0xaVUpsTTFiTUVqLWlWaWptN3A5MUVCS2ZMV0pvUXZLMmx3NUtxSGd1WWE4S1JHTHc?oc=5",
+   "published": "2026-12-04T22:58:16+00:00",
+   "title": "Two men arrested following search warrants in George and Jackson Counties"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVlaQW9mbEE3ZEM5dnRuOWhhVER5c1RISTNkV0psMVRPVWJTU0VZWE9ZX1F3dExrcFpGdU5uZF9zS3JEMEVNRk9VbVNxWUF3b2RhVlBvX1VtVXZTR2ZWYnV1ck85T19NTnhSSlFpU290N0xlY3dfQzdFbWFxd0pOLVBMNEFRRWhpR0xaVUpsTTFiTUVqLWlWaWptN3A5MUVCS2ZMV0pvUXZLMmx3NUtxSGd1WWE4S1JHTHc?oc=5",
+  "names": [],
+  "one_line": "Two men were arrested following local search warrant operations in George and Jackson counties.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Two men arrested following search warrants in George and Jackson Counties",
+  "topic": "Local search warrant arrests",
+  "us": true
  },
  "georgia-bus-city-employee-incident": {
   "alerted": null,
@@ -10734,6 +10789,39 @@
   "title": "Ilhan Omar DOJ Challenges Judge Boasberg Over Decision to Unseal Search Warrant Records",
   "topic": "Ilhan Omar DOJ search warrant records",
   "us": true
+ },
+ "ilocos-sur-wanted-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T12:25:55+00:00",
+  "headlines": [
+   "No. 2 most wanted man in Ilocos Sur town arrested for robbery with homicide"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:25:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0J4dkR5elppOHZYTDVJOTY0T2tOUU9Na3cxUzZQdnpMVXVnRm95MjRfQlU0TE5KZW9PZ0szNEJObUIzS0pqY3NjUF81aFBXVUQzbW1ZNjRDQTNReHpkcVpkZWtMLXE3MDU2SUVldV9jd0ZxMnFCNk1oYXRjM2ItdFpSR3BzbXBjSzBrcmNBQWlJbUgyRnlIR3ZWTXRvY05BLWNKX1lrUHNJQlJoWF9YWWpIRFFGeVnSAbcBQVVfeXFMTW9CeHZEeXpaaTh2WEw1STk2NE9rTlFPTWt3MVM2UHZ6TFV1Z0ZveTI0X0JVNExOSmVvT2dLMzRCTm1CM0tKamNzY1BfNWhQV1VEM21tWTY0Q0EzUXh6ZHFaZGVrTC1xNzA1NklFZXVfY3dGcTJxQjZNaGF0YzNiLXRaUkdwc21wY0swa3JjQUFpSW1IMkZ5SEd2Vk10b2NOQS1jSl9Za1BzSUJSaFhfWFlqSERRRnlZ?oc=5",
+   "published": "2026-12-05T07:14:12+00:00",
+   "title": "No. 2 most wanted man in Ilocos Sur town arrested for robbery with homicide"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb0J4dkR5elppOHZYTDVJOTY0T2tOUU9Na3cxUzZQdnpMVXVnRm95MjRfQlU0TE5KZW9PZ0szNEJObUIzS0pqY3NjUF81aFBXVUQzbW1ZNjRDQTNReHpkcVpkZWtMLXE3MDU2SUVldV9jd0ZxMnFCNk1oYXRjM2ItdFpSR3BzbXBjSzBrcmNBQWlJbUgyRnlIR3ZWTXRvY05BLWNKX1lrUHNJQlJoWF9YWWpIRFFGeVnSAbcBQVVfeXFMTW9CeHZEeXpaaTh2WEw1STk2NE9rTlFPTWt3MVM2UHZ6TFV1Z0ZveTI0X0JVNExOSmVvT2dLMzRCTm1CM0tKamNzY1BfNWhQV1VEM21tWTY0Q0EzUXh6ZHFaZGVrTC1xNzA1NklFZXVfY3dGcTJxQjZNaGF0YzNiLXRaUkdwc21wY0swa3JjQUFpSW1IMkZ5SEd2Vk10b2NOQS1jSl9Za1BzSUJSaFhfWFlqSERRRnlZ?oc=5",
+  "names": [],
+  "one_line": "A high-profile wanted suspect was arrested in Ilocos Sur for robbery with homicide.",
+  "recent": [
+   {
+    "published": "2026-12-05T07:14:12+00:00",
+    "source": "Inquirer.net",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Inquirer.net"
+  ],
+  "title": "No. 2 most wanted man in Ilocos Sur town arrested for robbery with homicide",
+  "topic": "Wanted robbery suspect arrested",
+  "us": false
  },
  "imo-bravery-award-2024": {
   "alerted": null,
@@ -19455,6 +19543,39 @@
   ],
   "title": "Russian vessel hits bridge in Dardanelles",
   "topic": "Tanker hits bridge and grounds",
+  "us": false
+ },
+ "senegal-migrant-boat-intercepted": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T12:25:55+00:00",
+  "headlines": [
+   "Senegal: 22 minors among 200 migrants intercepted, three men charged"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T12:25:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXVsRUplV0VNZUJPR09EMVdTeEtDQTBUNlE3SXlUM09KUmp1aGp5QlRtS2hLWGhpYjZrQ2RrdlJCb1J1WE13cXkyVVNfN1dSUUhqWnJrcWR5bXk0dzhxWGpGWV9JOHZHYWlaRGpTYWZBS2JQM19fLWt0Z3Nya3dxQnFXT0VHb1RrdElxb01zVVpkOXRJUFdZ?oc=5",
+   "published": "2026-12-05T02:29:03+00:00",
+   "title": "Senegal: 22 minors among 200 migrants intercepted, three men charged"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXVsRUplV0VNZUJPR09EMVdTeEtDQTBUNlE3SXlUM09KUmp1aGp5QlRtS2hLWGhpYjZrQ2RrdlJCb1J1WE13cXkyVVNfN1dSUUhqWnJrcWR5bXk0dzhxWGpGWV9JOHZHYWlaRGpTYWZBS2JQM19fLWt0Z3Nya3dxQnFXT0VHb1RrdElxb01zVVpkOXRJUFdZ?oc=5",
+  "names": [],
+  "one_line": "Authorities in Senegal intercepted 200 migrants at sea, including 22 minors, and charged three men.",
+  "recent": [
+   {
+    "published": "2026-12-05T02:29:03+00:00",
+    "source": "Bénin Web TV",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Bénin Web TV"
+  ],
+  "title": "Senegal: 22 minors among 200 migrants intercepted, three men charged",
+  "topic": "Senegal migrant boat interception",
   "us": false
  },
  "seven-seas-prestige-maiden-season": {
