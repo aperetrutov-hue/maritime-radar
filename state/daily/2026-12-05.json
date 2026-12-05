@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -1175,6 +1175,20 @@
    "story": "lapd-maserati-crash-panorama-city",
    "title": "LAPD Arrests Driver After Maserati Crash in Panorama City",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "egyptian-sailors-cargo-ship-capsizes-cuba",
+   "title": "Two Egyptian sailors killed, 11 rescued after cargo ship capsizes off Cuban coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "drifting-wood-supply-boat-maldives",
+   "title": "Caution advised against drifting wood fallen off supply boat",
+   "us": false
   }
  ],
  "morning_sent": true,
