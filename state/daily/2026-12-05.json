@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0sxYWVzZ0ptTmFuWENScWhJZUVrNndZTVh4Y1pGcDlFR1RHUkpoUlNrSzdmOVRkSC1rT0hkaVBDdVhFM0JnNFBkeVFsVWRhRVJXMk5LVDFjbmhmZURjaUlWWU10UjhmZVRvSFhYSldZTDlzamtPbTZhWVhNZ08xc0xwVVNrNlBpbXVCUGFGTG5zazZkNFVicWpsWnpmcEJ00gGmAUFVX3lxTE1Xdm5jWjBLZkZHbFZwaXNwR2Y4Y1hRVHllcWpDT1MxeElXX3c3QlAxYjJYcUhPOUwtYUNLVWhoT2UzRmlHWXlwZTBZZDRkMkZnR0RtWk41NUxKSGFHOWNuS3ZNSTJPSXcwMjQ2VWlGU2xrM0VxYi1vYnJHVk5lbFIwX2JIT3p5NXBXM0dqR0R5aFN1Q0l0TTV6ZWFfSmRUd2JCWGpXQmc?oc=5",
@@ -281,6 +281,11 @@
    "conf": 90,
    "reason": "Armed conflict and territorial dispute involving military-style vessels in the South China Sea.",
    "title": "Philippines says China fired water cannon at ship in latest row"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US launches more strikes on Iran as standoff over Strait of Hormuz escalates"
   }
  ],
  "items": [
@@ -1493,6 +1498,76 @@
    "score": 45,
    "story": "hooghly-bridge-truck-crash",
    "title": "Three killed as trailer rams into bikes on Second Hooghly Bridge; two accidents reported within hours",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "hooghly-bridge-truck-crash",
+   "title": "Two accidents on 2nd Hooghly Bridge in a day; ‘driverless’ trailer kills three",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-murder-investigation-arrest",
+   "title": "Hong Kong Influencer's Ex, In-Laws Guilty of Murder",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "westchester-metal-bat-assault",
+   "title": "Man Pleads Not Guilty to Killing British Pol With a Hammer",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "georgia-bus-city-employee-incident",
+   "title": "Britannia Hotels pleads guilty to safety breaches after guest death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mississippi-drugs-stolen-boat",
+   "title": "Navy foils 7 smuggling attempts in WMindanao",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "hooghly-bridge-truck-crash",
+   "title": "Three die in accident involving truck, motorcycles, oil tanker near second Hooghly bridge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cdc-measles-health-alert",
+   "title": "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest E. coli O145 Outbreak on the American Record",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nebraska-national-quarantine-unit-hantavirus",
+   "title": "A virus is circulating in South Carolina",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-murder-investigation-arrest",
+   "title": "Police responded to 2 domestic abuse calls in 2026 between Swanton woman later found dead and man arrested in connection to case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard seized cement, essentials bound for Myanmar in Hatiya",
    "us": false
   }
  ],
