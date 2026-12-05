@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -130,6 +130,20 @@
    "score": 0,
    "story": "carmel-high-school-cyberattack",
    "title": "Carmel High School cancels classes Monday amid cyberattack probe",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-boston-police-cruiser-crash",
+   "title": "Trooper injured after driver crashes into state police cruiser in South Boston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "chicago-med-star-death",
+   "title": "'Chicago Med' Star Dead at 48, Tributes Pour In",
    "us": true
   }
  ],

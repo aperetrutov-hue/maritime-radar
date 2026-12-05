@@ -4308,6 +4308,39 @@
   "topic": "Man damages Coast Guard vessel",
   "us": true
  },
+ "chicago-med-star-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T23:13:22+00:00",
+  "headlines": [
+   "'Chicago Med' Star Dead at 48, Tributes Pour In"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T23:13:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVJTeF9kVkU1TzVkM1FCdC1kTmREZFJoODVTYkgwU2F5V293cWE2WmFIa3ZKVzZ0ZHVZSHV6VTI3STZzanNnTGNyM3d4Zk5RSDJZR284SUtJNlpCSkUyOWpJYzhTdjJTci04U0JLT1NYTGxCaUtuODN1Q1dpQUJsZE5mR3J2S25BN1FFNS1JdzhkRGtaNDdVV0ZGRURnQ1owYXlzQ1U4c19INXE1NWc?oc=5",
+   "published": "2026-12-05T22:10:29+00:00",
+   "title": "'Chicago Med' Star Dead at 48, Tributes Pour In"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVJTeF9kVkU1TzVkM1FCdC1kTmREZFJoODVTYkgwU2F5V293cWE2WmFIa3ZKVzZ0ZHVZSHV6VTI3STZzanNnTGNyM3d4Zk5RSDJZR284SUtJNlpCSkUyOWpJYzhTdjJTci04U0JLT1NYTGxCaUtuODN1Q1dpQUJsZE5mR3J2S25BN1FFNS1JdzhkRGtaNDdVV0ZGRURnQ1owYXlzQ1U4c19INXE1NWc?oc=5",
+  "names": [],
+  "one_line": "Tributes pour in following the death of a Chicago Med star at age 48.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:10:29+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "'Chicago Med' Star Dead at 48, Tributes Pour In",
+  "topic": "Chicago Med star passes away",
+  "us": true
+ },
  "child-pool-accident": {
   "alerted": null,
   "big_sent": false,
@@ -22230,6 +22263,39 @@
   "title": "Macpherson assesses flood damage at Public Works House",
   "topic": "Public Works House flood damage",
   "us": false
+ },
+ "south-boston-police-cruiser-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T23:13:22+00:00",
+  "headlines": [
+   "Trooper injured after driver crashes into state police cruiser in South Boston"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T23:13:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnI3SW9fZnpEM2dXa3RnNlB1dVFtOGxZeWNSbEw4clF5RlYySGVabWNYTDJLZ1IxajNoTFZWTHNxdG9Pei1SN05SQ2d6OG5YcmhEN0poUlBodnA1NHVxazdWLW9uNTJyd1MxSkN5VnozTlJQVk5LRWtyTE9xU1RRNVBXeGRQZnVYcFBJR1NsQmJjR0U1Q2VnN2E1VXNCS3FNbVplelhGMzNKLWZJR3o1ckdCNVVIQlBVUFNDZmFwbmU?oc=5",
+   "published": "2026-12-05T18:12:01+00:00",
+   "title": "Trooper injured after driver crashes into state police cruiser in South Boston"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnI3SW9fZnpEM2dXa3RnNlB1dVFtOGxZeWNSbEw4clF5RlYySGVabWNYTDJLZ1IxajNoTFZWTHNxdG9Pei1SN05SQ2d6OG5YcmhEN0poUlBodnA1NHVxazdWLW9uNTJyd1MxSkN5VnozTlJQVk5LRWtyTE9xU1RRNVBXeGRQZnVYcFBJR1NsQmJjR0U1Q2VnN2E1VXNCS3FNbVplelhGMzNKLWZJR3o1ckdCNVVIQlBVUFNDZmFwbmU?oc=5",
+  "names": [],
+  "one_line": "A state trooper was injured after a driver crashed into a police cruiser in South Boston.",
+  "recent": [
+   {
+    "published": "2026-12-05T18:12:01+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Trooper injured after driver crashes into state police cruiser in South Boston",
+  "topic": "Trooper injured in car crash",
+  "us": true
  },
  "south-portland-tanker-truck-crash": {
   "alerted": null,
