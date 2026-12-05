@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Fighter Jet Crashes Near Strait Of Hormuz; Pilot Rescued"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to sanctions and seizures involving the oil tanker shadow fleet related to Venezuela.",
+   "title": "Court Dismisses US Forfeiture Claim for Oil Tanker Seized off Venezuela"
   }
  ],
  "items": [
@@ -222,6 +227,48 @@
    "score": 15,
    "story": "russia-nuclear-center-emergency",
    "title": "Russia says no nuclear danger after submersible fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "box-truck-state-patrol-car-seattle",
+   "title": "An LAPD Chase of a Maserati Ended in a Crash and a Run on Foot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "klamath-river-salmon-rebound",
+   "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "box-truck-state-patrol-car-seattle",
+   "title": "Ship Canal Bridge I-5 lanes reopen after WSP sergeant hurt in rear-end crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-murder-investigation-arrest",
+   "title": "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "rms-titanic-book-documentary",
+   "title": "OSMaD: Titanic the Musical review",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oosterdam-calls-at-valparaiso",
+   "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam",
    "us": false
   }
  ],

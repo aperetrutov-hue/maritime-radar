@@ -1982,34 +1982,48 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-04T23:03:44+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-05T00:21:11+00:00",
+  "brk_score": 20,
   "first_seen": "2026-12-04T23:03:44+00:00",
   "headlines": [
-   "Box Truck Strikes State Patrol Car on Seattle Bridge"
+   "Box Truck Strikes State Patrol Car on Seattle Bridge",
+   "An LAPD Chase of a Maserati Ended in a Crash and a Run on Foot",
+   "Ship Canal Bridge I-5 lanes reopen after WSP sergeant hurt in rear-end crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T23:03:44+00:00",
+  "last_seen": "2026-12-05T00:21:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p6ZG1NVjVKbVBFQXl6OGRLeUttYTZaSEVZTGk5bzhHQWxvNEZ2NXBFWDVmV2lZS0hPMVZvS2tyd01hdm84VGMzdXlta2FZLWhzaGhRUUQwMlg1Qlhfc3RZX2ZaT3AyaVVHX3Z5SHFBMkZEV1hXZzFyY0JCRTl6LUVlaUFxSkdGWkJqalpaYXhLZTFuTDVrdlROcW1NcG5FdUpYRg?oc=5",
-   "published": "2026-12-04T22:54:00+00:00",
-   "title": "Box Truck Strikes State Patrol Car on Seattle Bridge"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEpqR3c4c0gtZThPQXd1dmJKSXozV2o1akoyMDJyR25vdlNXR0xkb1NtZE9SMU9FMHNVQ0RGTURIV2N4UkRDRzc2cWNoRk5xOGpfZi1JTlFQbWlyT1RaTUZEbjhnNllXalJUQWZDWm9aRXBuQ0s5NzJwVi1tWUZNZUd4dFVDenNYSUI1R05xTFlOOGRFM044?oc=5",
+   "published": "2026-12-04T23:48:41+00:00",
+   "title": "An LAPD Chase of a Maserati Ended in a Crash and a Run on Foot"
   },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p6ZG1NVjVKbVBFQXl6OGRLeUttYTZaSEVZTGk5bzhHQWxvNEZ2NXBFWDVmV2lZS0hPMVZvS2tyd01hdm84VGMzdXlta2FZLWhzaGhRUUQwMlg1Qlhfc3RZX2ZaT3AyaVVHX3Z5SHFBMkZEV1hXZzFyY0JCRTl6LUVlaUFxSkdGWkJqalpaYXhLZTFuTDVrdlROcW1NcG5FdUpYRg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN003LWwyOW1jZFZ4MXQ1eVhheVhTX0VJMGYxaEVFM0F3QlBtRDVtUVI5STRqYnQtU2pBSzUwN2pIei1pQmowMkdBUHUxZDNXRXRSQUViWEFQc2R6MUhSSUUxRjlYUFpON1V4RUxvVVo4SUhySXByVlZCZmZpeTU1QzJ0WVlRb0RrSFYtbFhqUTQ5YlVSdG92ZGcxTXVSbHRXVUY4cW0tbzd2WGJ3RTNCQVQ0UWdXS3U2R2dqNlZHbmVFdHBT?oc=5",
   "names": [],
-  "one_line": "A box truck struck a State Patrol car on a Seattle bridge.",
+  "one_line": "I-5 lanes on the Ship Canal Bridge reopened after a state patrol sergeant was injured in a rear-end collision.",
   "recent": [
    {
     "published": "2026-12-04T22:54:00+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-04T23:48:41+00:00",
+    "source": "MotorBiscuit",
+    "trade": false
+   },
+   {
+    "published": "2026-12-04T23:48:36+00:00",
+    "source": "KOMO",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "Wisevoter"
+   "Wisevoter",
+   "MotorBiscuit",
+   "KOMO"
   ],
-  "title": "Box Truck Strikes State Patrol Car on Seattle Bridge",
+  "title": "Ship Canal Bridge I-5 lanes reopen after WSP sergeant hurt in rear-end crash",
   "topic": "Box truck state patrol car crash",
   "us": true
  },
@@ -7583,6 +7597,33 @@
   "topic": "Coast Guard rescues capsized catamaran",
   "us": true
  },
+ "florida-murder-investigation-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T00:21:11+00:00",
+  "headlines": [
+   "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T00:21:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSGgtNmI5UEdoU05HZnIzOUFTSloyLTRkbnl2RzFMVWxZU1NvcFNUdjNjYW90WGxnUjhtdC1SZUVodTJ6Sy1vMUJKVGlDclpWekhoeWlGNzlDcVdLaDF5TTFOd3lTOTZQSlBlcXdhZWpyVGlnYldBUnRZNFByaWxIemxYelJxSGJxelZ1eElxQUt2Q3BKS1J0SDViR182dVlBUVFYQ2ZpSmJWTEd0QXl4djZWcnNrSDJyVjlmY0lyVFBzdy1GMmk2TkhWWFdmN2JHUTlDUDY3bXJIbHRjV1ZvOUtjOTZvSG1TaFAyZ0pYejktcU83TXR6cDRYT3dDaDdmWllhVU81dnpLdktKcHlkdnhuNXFFWWMzWUVyVUREcURLTzZCWklaSzNZQ19yZXVaNWc?oc=5",
+   "published": "2026-12-04T11:22:00+00:00",
+   "title": "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSGgtNmI5UEdoU05HZnIzOUFTSloyLTRkbnl2RzFMVWxZU1NvcFNUdjNjYW90WGxnUjhtdC1SZUVodTJ6Sy1vMUJKVGlDclpWekhoeWlGNzlDcVdLaDF5TTFOd3lTOTZQSlBlcXdhZWpyVGlnYldBUnRZNFByaWxIemxYelJxSGJxelZ1eElxQUt2Q3BKS1J0SDViR182dVlBUVFYQ2ZpSmJWTEd0QXl4djZWcnNrSDJyVjlmY0lyVFBzdy1GMmk2TkhWWFdmN2JHUTlDUDY3bXJIbHRjV1ZvOUtjOTZvSG1TaFAyZ0pYejktcU83TXR6cDRYT3dDaDdmWllhVU81dnpLdktKcHlkdnhuNXFFWWMzWUVyVUREcURLTzZCWklaSzNZQ19yZXVaNWc?oc=5",
+  "names": [],
+  "one_line": "A Florida woman was arrested after police found her with blood on her face following her boyfriend's murder.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face",
+  "topic": "Florida murder investigation arrest",
+  "us": true
+ },
  "florida-pilot-puerto-rico-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11236,6 +11277,39 @@
   "title": "Kisumu-built ferry nears delivery amid Lake Victoria safety overhaul",
   "topic": "Lake Victoria Kisumu ferry delivery",
   "us": false
+ },
+ "klamath-river-salmon-rebound": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T00:21:11+00:00",
+  "headlines": [
+   "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T00:21:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUtTdWh3R3RxRXpMbGhIX01lUDVrUkVuUVp5WTNxYVRhMFNRdzUwaFVDWWc3bC0zdHRyN1JyNEtOeFR2cm5OM0V5TjVvSUtZOUNwU3IyXzlBdjhXOTVlWVhJd3dWNGxkWUxFQ3pGZ0lLS29WZHZsT1ptdEZTNGhhMkNXelgyaFJiUVFKMUxNNlF3aFQ2bXlEWk8wSVpNN2F2WUVEdG1Vc1drVTBRRzlVYXhrWmxFYzZ3U0QyQ3dRVFBhTHdBZUctZUd0cUI3NFQ1NTN6dg?oc=5",
+   "published": "2026-12-04T23:42:53+00:00",
+   "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUtTdWh3R3RxRXpMbGhIX01lUDVrUkVuUVp5WTNxYVRhMFNRdzUwaFVDWWc3bC0zdHRyN1JyNEtOeFR2cm5OM0V5TjVvSUtZOUNwU3IyXzlBdjhXOTVlWVhJd3dWNGxkWUxFQ3pGZ0lLS29WZHZsT1ptdEZTNGhhMkNXelgyaFJiUVFKMUxNNlF3aFQ2bXlEWk8wSVpNN2F2WUVEdG1Vc1drVTBRRzlVYXhrWmxFYzZ3U0QyQ3dRVFBhTHdBZUctZUd0cUI3NFQ1NTN6dg?oc=5",
+  "names": [],
+  "one_line": "A new study shows a significant rebound of native chinook salmon in the Klamath River following the largest dam removal project in US history.",
+  "recent": [
+   {
+    "published": "2026-12-04T23:42:53+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY",
+  "topic": "Klamath River salmon rebound",
+  "us": true
  },
  "klaveness-banastar-upgrade": {
   "alerted": null,
@@ -15072,6 +15146,39 @@
   "topic": "OOCL Chancay port call",
   "us": false
  },
+ "oosterdam-calls-at-valparaiso": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-05T00:21:11+00:00",
+  "headlines": [
+   "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-05T00:21:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9KNjc2cUF1M0EwUG9FT2dMcThRcFNwVDk2b09HcHRDaEtIWEZiVXhidUNlNFJUcDhGN3FqaXQ0NGZfRXJyOE10YTJYRzlyS1VSeGZLeHVqbERQSndsdnFlTGU5UWc3UzBtcGh4OEluak9MRW5yNV9feFNNbDJSbVhGY3djR2JHVm9v?oc=5",
+   "published": "2026-12-04T23:52:54+00:00",
+   "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9KNjc2cUF1M0EwUG9FT2dMcThRcFNwVDk2b09HcHRDaEtIWEZiVXhidUNlNFJUcDhGN3FqaXQ0NGZfRXJyOE10YTJYRzlyS1VSeGZLeHVqbERQSndsdnFlTGU5UWc3UzBtcGh4OEluak9MRW5yNV9feFNNbDJSbVhGY3djR2JHVm9v?oc=5",
+  "names": [],
+  "one_line": "Valparaiso opens Berth 8 to accommodate the 285-meter cruise ship Oosterdam.",
+  "recent": [
+   {
+    "published": "2026-12-04T23:52:54+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam",
+  "topic": "Oosterdam calls at Valparaiso",
+  "us": false
+ },
  "orca-health-checks-drone-dog": {
   "alerted": null,
   "big_sent": false,
@@ -16920,19 +17027,19 @@
   "eff": 40,
   "first_seen": "2026-12-03T14:12:16+00:00",
   "headlines": [
-   "10 Mistakes That Sank the Titanic",
    "Forty years on: West Cork locals remember the 1986 MV Kowloon Bridge shipwreck and oil spill",
    "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
    "Review, Titanic Exhibition London",
    "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account",
-   "The German Atomic Bomb: Why Hitler Never Got It"
+   "The German Atomic Bomb: Why Hitler Never Got It",
+   "OSMaD: Titanic the Musical review"
   ],
   "hot": null,
-  "last_seen": "2026-12-04T18:52:06+00:00",
+  "last_seen": "2026-12-05T00:21:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdE5xcy1rQ29fc3dGTkdJNzZ5ZkRhNDZ0N3k1dHRULVBfQ1dMQWEtQ1ZjenVqd2QtZmV2bTYweV9kcW9PN1BaYVdWMDd2al9GMlZSUV9SM2l0Sm1PdUEzdHRkdm54Ull0TTdBamZCT3ptejdvdTcxZXZ2V0RxZjFDWXJUOTIwWHZUQUE?oc=5",
-   "published": "2026-12-04T17:00:00+00:00",
-   "title": "10 Valuable Titanic Wreckage Artifacts That Could Sink a Bank Account"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVZSNnRzUk5YNVlIeUIyTGpSUGlZSnVKWVlja1IzN20wT2dOT3FTV2Q4YlNOWUVkaFlucl9EREhEQmZ2SlRZLWpheV9NaGxwbUM1Z2J1QW5YcVhVWkN6SDBpUUhyM2tRU3BNUUd4TmRkdm1ON3RIUE1sT3IyWGNtUWdOQWw?oc=5",
+   "published": "2026-12-05T00:05:42+00:00",
+   "title": "OSMaD: Titanic the Musical review"
   },
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUEZOcFRaeVUyYUUtWXVZclRmMFFCN3MtZ3ZnV21UbHR6TG5va1lJMDExS1VaVFo4WVU1QnIxNUptZzBNZmEzUkF0ZlRCMVBJS2pBTVFEUXZDcGJGMmtkTVBPZFRrRTd5UzdoQlVR?oc=5",
   "names": [
@@ -16941,16 +17048,6 @@
   "one_line": "A retrospective feature examines the key mistakes that contributed to the sinking of the Titanic.",
   "recent": [
    {
-    "published": "2026-12-04T10:13:16+00:00",
-    "source": "Click2Houston",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T09:01:49+00:00",
-    "source": "Time & Leisure",
-    "trade": false
-   },
-   {
     "published": "2026-12-04T17:00:00+00:00",
     "source": "AOL.com",
     "trade": false
@@ -16958,6 +17055,11 @@
    {
     "published": "2026-12-04T16:28:06+00:00",
     "source": "MiGFlug",
+    "trade": false
+   },
+   {
+    "published": "2026-12-05T00:05:42+00:00",
+    "source": "Man in Chair",
     "trade": false
    }
   ],
@@ -16971,7 +17073,8 @@
    "Click2Houston",
    "Time & Leisure",
    "AOL.com",
-   "MiGFlug"
+   "MiGFlug",
+   "Man in Chair"
   ],
   "title": "About 10 Mistakes That Sank the Titanic",
   "topic": "Titanic history and legacy",
