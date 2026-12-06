@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1002,6 +1002,34 @@
    "score": 40,
    "story": "delta-queen-inspection-funding",
    "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "morbi-car-tanker-collision",
+   "title": "Huge fire erupts after devastating fuel tanker crash on Cairo highway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-rescues-swimmers-camarines-sur",
+   "title": "Four people and dog stranded on rocks at sea rescued by brave RNLI crew in Co Down",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-star-hilary-duff-concert",
+   "title": "New novel tells story of Birmingham workplace pioneer who perished on Titanic",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "east-loop-ship-channel-crash",
+   "title": "One Dead as Three-Vehicle Crash Shuts Down East Loop at Ship Channel",
    "us": true
   }
  ],
