@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -450,6 +450,27 @@
    "score": 40,
    "story": "savannah-firefighter-missing-at-sea",
    "title": "Leo Conlon Family Honors His Legacy as Savannah Firefighter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "vanguard-american-heritage-football",
+   "title": "Linfield Host Champions Larne in League Leaders’ Showdown at Windsor Park",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "toys-for-tots-seattle-fire-station",
+   "title": "HOLIDAY SCENE: SFD collects Toys for Tots donations at Fire Station 29 in North Admiral",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "three-rescued-sinking-boat-new-orleans",
+   "title": "Coast Guard Responds to Sinking Vessel in New Orleans",
    "us": true
   }
  ],

@@ -24376,14 +24376,15 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T19:11:42+00:00",
+  "brk_at": "2026-12-06T04:22:22+00:00",
   "brk_score": 60,
   "first_seen": "2026-12-05T19:11:42+00:00",
   "headlines": [
-   "Three rescued after boat begins sinking in foggy waterway near New Orleans, USCG says"
+   "Three rescued after boat begins sinking in foggy waterway near New Orleans, USCG says",
+   "Coast Guard Responds to Sinking Vessel in New Orleans"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T19:11:42+00:00",
+  "last_seen": "2026-12-06T04:22:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmlDczNjdVNFMHRrM3lXaUNmemlfdzJfSzZ6bklUYUw2eTlqa2ZVeFZYbUVTejR0UkZ5Mk8xSFB1eDhFYTBvN0p2WUdsT09SeEM4RFFKdEl5M2N4VFA1Sk4zSktCZFRhM2RBU1dQRm95X2h0a1VUR3hLUHpoQjlqdVowV09jZW42RHZTd09CVzhNeUV1NnlrbFBwQUVacU9hY0ZLMVd1SWh6LTBYdW5WSEh1bkpKT0pGZ0HSAc4BQVVfeXFMUEJKSUJmWEF4UVhaLWJlZ2MyRzRnRnZQTGJ2aHo3QWFmbV95cFF4aUx1RVU5R2loam85YU5ZdDViZno5d3hUaVdpTUp0NkNmYXFuY1pTS0hNZzFPQVJPdnZ4YWc5dGRjZk9lV280Nk44Y2xPb3ZTSTN0NTRkbXN0eTJELXdVUm9lMVJTUFpRanhYakJBRGVBckZ6U1dhdmUxUmtCbGZvcGsxTVA4RHVTODhYRi00b2dDeFY2Z3hWQUZWSW9NZHRvMTh4Zl9xWWc?oc=5",
    "published": "2026-12-05T17:40:00+00:00",
@@ -24397,11 +24398,17 @@
     "published": "2026-12-05T17:40:00+00:00",
     "source": "FOX 8 Local First",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T16:59:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
-   "FOX 8 Local First"
+   "FOX 8 Local First",
+   "Wisevoter"
   ],
   "title": "Three rescued after boat begins sinking in foggy waterway near New Orleans, USCG says",
   "topic": "Three rescued from sinking boat",
@@ -24968,30 +24975,36 @@
   "breaking": false,
   "first_seen": "2026-12-05T22:25:04+00:00",
   "headlines": [
-   "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral"
+   "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral",
+   "HOLIDAY SCENE: SFD collects Toys for Tots donations at Fire Station 29 in North Admiral"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T22:25:04+00:00",
+  "last_seen": "2026-12-06T04:22:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWM5WVR1cFk4bW55NHQ3dk56Q3lpdS1pNEN3NGpyVVBHYm00RWxDcV9JZkY2aTBMeWoyR001eGtrSkhJZXo0N3RMSGhvWFFiTUhKR19HVFpBUEpRd3NyU29Bdmxsa01tNHRvdzdDODVIb1VHSzhLSUxvYUxYOE9kcGludEhrUWhjb01NNFFHMlYxSHNqR19kcXY3RWQtSkxnWXdGZDd3WWlZTFRnYWVsaDhKaUowdDhvbTBISlZmUmJUTWc?oc=5",
    "published": "2026-12-05T22:19:00+00:00",
-   "title": "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral"
+   "title": "HOLIDAY SCENE: SFD collects Toys for Tots donations at Fire Station 29 in North Admiral"
   },
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWM5WVR1cFk4bW55NHQ3dk56Q3lpdS1pNEN3NGpyVVBHYm00RWxDcV9JZkY2aTBMeWoyR001eGtrSkhJZXo0N3RMSGhvWFFiTUhKR19HVFpBUEpRd3NyU29Bdmxsa01tNHRvdzdDODVIb1VHSzhLSUxvYUxYOE9kcGludEhrUWhjb01NNFFHMlYxSHNqR19kcXY3RWQtSkxnWXdGZDd3WWlZTFRnYWVsaDhKaUowdDhvbTBISlZmUmJUTWc?oc=5",
   "names": [],
-  "one_line": "Fire department collects Toys for Tots donations in West Seattle.",
+  "one_line": "Seattle Fire Department collects Toys for Tots donations at Fire Station 29 in North Admiral.",
   "recent": [
+   {
+    "published": "2026-12-05T22:19:00+00:00",
+    "source": "West Seattle Blog...",
+    "trade": false
+   },
    {
     "published": "2026-12-05T22:19:00+00:00",
     "source": "West Seattle Blog...",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
    "West Seattle Blog..."
   ],
-  "title": "HAPPENING NOW: SFD collecting Toys for Tots donations at Fire Station 29 in North Admiral",
+  "title": "HOLIDAY SCENE: SFD collects Toys for Tots donations at Fire Station 29 in North Admiral",
   "topic": "Toys for Tots charity drive",
   "us": true
  },
@@ -26610,10 +26623,11 @@
   "first_seen": "2026-12-05T23:03:39+00:00",
   "headlines": [
    "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS",
-   "Columbus rallies past Chaminade-Madonna, ending two historic Broward football streaks"
+   "Columbus rallies past Chaminade-Madonna, ending two historic Broward football streaks",
+   "Linfield Host Champions Larne in League Leaders’ Showdown at Windsor Park"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T01:09:21+00:00",
+  "last_seen": "2026-12-06T04:22:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGpTLWFCREk4ZkxLVnZqN0NZRk1zX1VMQlBVd2pSQVh0ejhwaGZpNlVUY2hPcjFscnVxVDhBYVFCSnpmRXJ3czBlLWNvbHNTUm5rUDM3TUpBeFhqc0ZKUzMxVHlSbTRveVQ2Qk9rclNoQWxRVUs2ZWMyM2lsaG5kWlV6Wll5RXBXWThFYzVPWklPMVdWdTNnc2pPNlJVLVlfUHByYVctNlRMSjNtZEFnRFk4UjlscU5JUDNFMzZyS2ppaFE?oc=5",
    "published": "2026-12-06T00:28:08+00:00",
@@ -26632,11 +26646,17 @@
     "published": "2026-12-06T00:28:08+00:00",
     "source": "Sun Sentinel",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T21:58:10+00:00",
+    "source": "SSBCrack",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Sun Sentinel"
+   "Sun Sentinel",
+   "SSBCrack"
   ],
   "title": "Gallery: Vanguard stuns American Heritage 21-17 in semifinal | PHOTOS",
   "topic": "High school football semifinal",
