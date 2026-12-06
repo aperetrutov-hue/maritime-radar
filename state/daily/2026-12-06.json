@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -394,6 +394,41 @@
    "score": 30,
    "story": "palawan-boat-capsized-rescue",
    "title": "Coast Guard rescues stranded boat passengers off Occidental Mindoro",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "forbes-vehicle-flips-guardrail",
+   "title": "Man injured after vehicle flips, hits bridge guardrail in Forbes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "atmore-i65-tractor-trailer-crash",
+   "title": "32-year-old man killed in crash with tractor trailer on I-65 in Atmore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "oakland-fire-memorial",
+   "title": "Families, friends of Ghost Ship victims introduce dandelion sculpture memorial",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "msc-splendida-copacabana-new-year",
+   "title": "MSC Splendida Plans a 9 P.M. Copacabana Stop for New Year’s",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
    "us": false
   }
  ],
