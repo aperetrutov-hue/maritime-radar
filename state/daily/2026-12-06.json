@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1206,6 +1206,20 @@
    "score": 75,
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "west-hollywood-cybertruck-crash",
+   "title": "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "burnley-preston-football-match",
+   "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes",
    "us": false
   }
  ],

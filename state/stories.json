@@ -3136,6 +3136,41 @@
   "topic": "Letters about a burglar",
   "us": false
  },
+ "burnley-preston-football-match": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T19:31:09+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-06T19:31:09+00:00",
+  "headlines": [
+   "Reo Hatate gives Burnley the lead against Preston at 17 minutes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T19:31:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEVoS0VDNlA2UjZWU3dGRmxoVVNxampYOXpPVkdkdzRlREdpSURfNFVPQ2pqaTBZSS14NW9oUF84ZTMtR0E3YXZGXzUtdWVSVGVtZ25SOW92d000bHpkV1RmdDhzUVNkLTBVUENjVzFuUjdxelF4UVhFQ3VaN1VVYnhsQ1pHX3VaaVB6ZkpSc1Zva3g2?oc=5",
+   "published": "2026-12-06T12:34:14+00:00",
+   "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEVoS0VDNlA2UjZWU3dGRmxoVVNxampYOXpPVkdkdzRlREdpSURfNFVPQ2pqaTBZSS14NW9oUF84ZTMtR0E3YXZGXzUtdWVSVGVtZ25SOW92d000bHpkV1RmdDhzUVNkLTBVUENjVzFuUjdxelF4UVhFQ3VaN1VVYnhsQ1pHX3VaaVB6ZkpSc1Zva3g2?oc=5",
+  "names": [],
+  "one_line": "Reo Hatate scored to give Burnley the lead against Preston in a football match.",
+  "recent": [
+   {
+    "published": "2026-12-06T12:34:14+00:00",
+    "source": "SSBCrack",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SSBCrack"
+  ],
+  "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes",
+  "topic": "Burnley football match score",
+  "us": false
+ },
  "cabo-rojo-cruise-arrival": {
   "alerted": null,
   "big_sent": false,
@@ -28952,6 +28987,41 @@
   "title": "More Than 100 Feared Dead in West Africa Sea Tragedy",
   "topic": "West Africa migrant boat sinkings",
   "us": false
+ },
+ "west-hollywood-cybertruck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T19:31:09+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-06T19:31:09+00:00",
+  "headlines": [
+   "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T19:31:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTcxNzlmVmh3WUlqNDhYUHVlMmxaZjZaVGtlZXZwNVFHeDlUNTZreC1PM1VFcjc2Q3VUeTI2dGdmTWQydWNQN0VjQ3E1d1d5UlVvaFBEcGN3dTAzWWx5RV92Nng2SGUwaHVmMkp4SV9sOHdoTDAtSjdvblNPcVgwZVdKLTNFVkxMQTdKX19UMzhnek91THE4TG85VHVkbDFvd3hzZllvWTR0aElDTG90cEU3TmhxMUhKNXVBMmVJTFBNRVBRVGFWcDNzdldhR2pM?oc=5",
+   "published": "2026-12-06T09:21:34+00:00",
+   "title": "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTcxNzlmVmh3WUlqNDhYUHVlMmxaZjZaVGtlZXZwNVFHeDlUNTZreC1PM1VFcjc2Q3VUeTI2dGdmTWQydWNQN0VjQ3E1d1d5UlVvaFBEcGN3dTAzWWx5RV92Nng2SGUwaHVmMkp4SV9sOHdoTDAtSjdvblNPcVgwZVdKLTNFVkxMQTdKX19UMzhnek91THE4TG85VHVkbDFvd3hzZllvWTR0aElDTG90cEU3TmhxMUhKNXVBMmVJTFBNRVBRVGFWcDNzdldhR2pM?oc=5",
+  "names": [],
+  "one_line": "A Tesla Cybertruck was involved in a fiery crash at a West Hollywood gas station.",
+  "recent": [
+   {
+    "published": "2026-12-06T09:21:34+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck",
+  "topic": "Tesla Cybertruck gas station crash",
+  "us": true
  },
  "west-palm-beach-tri-rail-fatality": {
   "alerted": null,
