@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -34,6 +34,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran claims it seized US unmanned vessel during mission in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "discusses economic pressure and military strike against Iran",
+   "title": "Trump shares interview advocating weakening Iran economically before strike"
   }
  ],
  "items": [
@@ -224,6 +229,41 @@
    "score": 0,
    "story": "npfl-remo-stars-plateau-united-preview",
    "title": "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-cruise-ship-wreck-removal-nola",
+   "title": "Riverboat cruise ship wreckage removal plan near final approval",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "vanguard-american-heritage-football",
+   "title": "Columbus rallies past Chaminade-Madonna, ending two historic Broward football streaks",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ho-chi-minh-city-fishing-boat-sinks",
+   "title": "Fishing boat sinks in waters off Ho Chi Minh City; 16 crew members rescued by another vessel.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "youths-car-crash-injuries",
+   "title": "2 of the 5 youths travelling in car injured & shifted to hospital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hong-kong-ferry-birth-reunion",
+   "title": "33 years on, woman born on Hong Kong ferry finally meets paramedic who brought her aboard",
    "us": false
   }
  ],
