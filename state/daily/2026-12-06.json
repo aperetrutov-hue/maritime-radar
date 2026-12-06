@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1061,6 +1061,55 @@
    "score": 45,
    "story": "newfoundland-container-ship-salvage",
    "title": "On a Newfoundland beach, the last section of a 679-foot container ship that couldn't be refloated has been dragged out of the water nearly 22 months after it ran aground in a winter storm, with 88% of the ship already cut apart and hauled away",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "makis-tselios-obituary",
+   "title": "Prominent Greek fashion designer Makis Tselios dies at 80 from grave heart condition",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-medevac-withlacoochee-river",
+   "title": "U.S. Coast Guard And Citrus County Crews Medevac Woman From Disabled Boat Near Withlacoochee River",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "staten-island-richmond-road-crash",
+   "title": "Woman hospitalized after car overturns on Richmond Road in Staten Island",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "cruise-line-cancels-sailing-security",
+   "title": "Major cruise line abruptly cancels upcoming sailing due to security concerns",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "offshore-turbine-hull-jiangmen",
+   "title": "Off Jiangmen a hull built for one turbine slid into the water in October carrying its own electrolyzer, and the design skips the subsea cable entirely",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "anakapalle-tanker-bus-collision",
+   "title": "Three killed, seven injured as tanker truck rams into a stationary bus in Anakapalle district",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "best-dive-watches-2026",
+   "title": "Best Dive Watches 2026: Grand Seiko, Blancpain, AP",
    "us": false
   }
  ],

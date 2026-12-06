@@ -842,6 +842,41 @@
   "topic": "Amtrak Airo trains upgrade",
   "us": true
  },
+ "anakapalle-tanker-bus-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T17:25:32+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Three killed, seven injured as tanker truck rams into a stationary bus in Anakapalle district"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVWhPNmJWUFhCYVg3VnViS3FGTGpFaDAzTmNlZTlic3YzVUJORzY0VGJjWHpzam5DaG9fcUlXR3g5N0ZWbzd1VDF3S1FobVA2b3NxV3ZtUGZvZHpacWhyTDA0cDdzNVVtWmQweXpLajR5WF9HTTJJNVNWeVdaWll6ZkJkMndqd2VocF9YQ3ZORFlNWXJxYzc5R2EyY2wtYWhxdWZJZUJrMWZTOUhsTUVDdzVqeVdDSzhwVEZKSVpIVG9OT19yUWcwUDZCdUN0UnIyY2FwS2RFckhqbU50S19RNFZpZ1Vad1ZhQW5CbURYNEs2d0NqVC05ZlRRSi1BMUFTbXhraGZFMk4wSjlfN0dxdnlTT2o4ZmZxUTFqRHNNYW1sMl84SWhpOG5JdTl0UkdGWDJYYnZtZlBNV292WllBc1VDTi05dEU3MkZZNXBVd9IBhAJBVV95cUxQS2NjS3hKVWIyakc5UklRWWNuUVNkSWpZYS1qZnU2TUlWc29lanBzNUkwTmYzOFRFalRmOFBvVk9TX3ZIWEVJMTFTZ0xGS0dRZ1lTdVNHV3lTeU9VZDFKRG5DYXMtM3NNd05lRGRSRFNENm90QTRwWWhMZE9uQVdMQ2tBRGJXd0E2a3pDek1XZnctX2VMQmxzMVhKLWRIenZ3d240cEJZa0lrcGRVdEtsUFRvcGl5YWtuaWkzMjNiV0xJRXVsNUJGWTI1cWpKUGFScWVVYXhhTXNGS19MelZTNldQaEwzNVgwWU9RT2lCeU9rdHg1YXR5SEU1MUh5MWpraS1nTQ?oc=5",
+   "published": "2026-12-06T17:13:00+00:00",
+   "title": "Three killed, seven injured as tanker truck rams into a stationary bus in Anakapalle district"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVWhPNmJWUFhCYVg3VnViS3FGTGpFaDAzTmNlZTlic3YzVUJORzY0VGJjWHpzam5DaG9fcUlXR3g5N0ZWbzd1VDF3S1FobVA2b3NxV3ZtUGZvZHpacWhyTDA0cDdzNVVtWmQweXpLajR5WF9HTTJJNVNWeVdaWll6ZkJkMndqd2VocF9YQ3ZORFlNWXJxYzc5R2EyY2wtYWhxdWZJZUJrMWZTOUhsTUVDdzVqeVdDSzhwVEZKSVpIVG9OT19yUWcwUDZCdUN0UnIyY2FwS2RFckhqbU50S19RNFZpZ1Vad1ZhQW5CbURYNEs2d0NqVC05ZlRRSi1BMUFTbXhraGZFMk4wSjlfN0dxdnlTT2o4ZmZxUTFqRHNNYW1sMl84SWhpOG5JdTl0UkdGWDJYYnZtZlBNV292WllBc1VDTi05dEU3MkZZNXBVd9IBhAJBVV95cUxQS2NjS3hKVWIyakc5UklRWWNuUVNkSWpZYS1qZnU2TUlWc29lanBzNUkwTmYzOFRFalRmOFBvVk9TX3ZIWEVJMTFTZ0xGS0dRZ1lTdVNHV3lTeU9VZDFKRG5DYXMtM3NNd05lRGRSRFNENm90QTRwWWhMZE9uQVdMQ2tBRGJXd0E2a3pDek1XZnctX2VMQmxzMVhKLWRIenZ3d240cEJZa0lrcGRVdEtsUFRvcGl5YWtuaWkzMjNiV0xJRXVsNUJGWTI1cWpKUGFScWVVYXhhTXNGS19MelZTNldQaEwzNVgwWU9RT2lCeU9rdHg1YXR5SEU1MUh5MWpraS1nTQ?oc=5",
+  "names": [],
+  "one_line": "Three people are killed and seven injured when a tanker truck rams into a stationary bus in the Anakapalle district.",
+  "recent": [
+   {
+    "published": "2026-12-06T17:13:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "Three killed, seven injured as tanker truck rams into a stationary bus in Anakapalle district",
+  "topic": "Tanker truck rams stationary bus in Anakapalle",
+  "us": false
+ },
  "ancient-egyptian-artefacts-uk": {
   "alerted": null,
   "big_sent": false,
@@ -2089,6 +2124,39 @@
   "title": "US composite manufacturers build on America’s Cup expertise",
   "topic": "Benetti wins boat builder award",
   "us": true
+ },
+ "best-dive-watches-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Best Dive Watches 2026: Grand Seiko, Blancpain, AP"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KZ3VDQTJrMzBIQXJHTkJJMHN1V1pkWDZ1WTAwZ0gzbDEwYXdFQ1lBdDZ4RTcxbE4tZG5BYVlNQWJFUEdHbmJfZXE2X2VmZ2w1QS1jb3hFR0d2Mnk4ZkE?oc=5",
+   "published": "2026-12-06T17:20:15+00:00",
+   "title": "Best Dive Watches 2026: Grand Seiko, Blancpain, AP"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KZ3VDQTJrMzBIQXJHTkJJMHN1V1pkWDZ1WTAwZ0gzbDEwYXdFQ1lBdDZ4RTcxbE4tZG5BYVlNQWJFUEdHbmJfZXE2X2VmZ2w1QS1jb3hFR0d2Mnk4ZkE?oc=5",
+  "names": [],
+  "one_line": "A luxury watch publication highlights the top dive watches of 2026 from brands like Grand Seiko and Blancpain.",
+  "recent": [
+   {
+    "published": "2026-12-06T17:20:15+00:00",
+    "source": "Haute Time",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Haute Time"
+  ],
+  "title": "Best Dive Watches 2026: Grand Seiko, Blancpain, AP",
+  "topic": "Best dive watches roundup",
+  "us": false
  },
  "best-places-watch-whales": {
   "alerted": null,
@@ -5235,6 +5303,33 @@
   "topic": "Coast Guard medical evacuation from MSC Opera",
   "us": true
  },
+ "coast-guard-medevac-withlacoochee-river": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "U.S. Coast Guard And Citrus County Crews Medevac Woman From Disabled Boat Near Withlacoochee River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQUxiVFlTUFNacDZOZkZFN29ld2tvcGczQ3paOC04TF9YSi1YZGhXanlVWE1wMTJwWm5MUGd3eVQ5NWJ3RmNLMU9GbVQ4Rll4bGd1YlFqRk1GaFR4VGY5LV9aSTlfMTFlak1IMjZ3bzY2V0xJdllsWXZJODNCb09MTGFwd2xfZUxqZ1YwSkJiNUVacjZObndzNUpxVVEtMXZUNXdrYkVBMEg1TGhMYzlKUzRFb3BNUzN6U3Bfb2YtbnowSnNzTzc5bXQ2SGRHa0dNNGZuZlFlYlNHMTFOUVRHZFE2cjZDQzdpZTMwdG0weTdXM2JnTGJkdw?oc=5",
+   "published": "2026-12-06T01:11:47+00:00",
+   "title": "U.S. Coast Guard And Citrus County Crews Medevac Woman From Disabled Boat Near Withlacoochee River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQUxiVFlTUFNacDZOZkZFN29ld2tvcGczQ3paOC04TF9YSi1YZGhXanlVWE1wMTJwWm5MUGd3eVQ5NWJ3RmNLMU9GbVQ4Rll4bGd1YlFqRk1GaFR4VGY5LV9aSTlfMTFlak1IMjZ3bzY2V0xJdllsWXZJODNCb09MTGFwd2xfZUxqZ1YwSkJiNUVacjZObndzNUpxVVEtMXZUNXdrYkVBMEg1TGhMYzlKUzRFb3BNUzN6U3Bfb2YtbnowSnNzTzc5bXQ2SGRHa0dNNGZuZlFlYlNHMTFOUVRHZFE2cjZDQzdpZTMwdG0weTdXM2JnTGJkdw?oc=5",
+  "names": [],
+  "one_line": "U.S. Coast Guard and local crews medevac a woman from a disabled boat near the Withlacoochee River.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "U.S. Coast Guard And Citrus County Crews Medevac Woman From Disabled Boat Near Withlacoochee River",
+  "topic": "Coast Guard medevac near Withlacoochee River",
+  "us": true
+ },
  "coast-guard-rescues-kids-cam-sur": {
   "alerted": null,
   "big_sent": false,
@@ -6140,6 +6235,41 @@
   ],
   "title": "Which Cozumel Pier Is Your Cruise Ship Using Dec. 3 to 6?",
   "topic": "Cozumel cruise pier schedule",
+  "us": true
+ },
+ "cruise-line-cancels-sailing-security": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T17:25:32+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Major cruise line abruptly cancels upcoming sailing due to security concerns"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm5yRUNYYWFtS01QZEdFbW1ObWRzZ1QxVW9DN3pwOEFQZGRiTENFdE42Z19mSU95YUxWdGJzSmQ3TS1NTnRyejRrTDFxdmVLbWRKZnRCTnRtNXZ1akNjM2E0d3RCYmd4QWs2T3YtVW9mX1BGUXJKRllRNTB0b3BrQWs4RXFEeFZzNVN1aVlkZDdPLTduUXVxQXVuN1Jzd1p6WjlGYlV2Z9IBrAFBVV95cUxQcVphMkU5WDNjazZidXpGNWtqZU1MS1hZQ3hvQUctUkhfZlBEQzdsbXRqSlU2ZDFOOXB2c1NHUEw2ZldPTDhuOHdweC00NVM4OWVTWHkwbWFIZU9fV0tEVzUyVDhtM2NhTmtoZDJYaDNQNUNxaDhRSmVTSlJWZ3VoZE10SkctblFiMUFuZTgySXZyQUUxejlpdWYxVjdGTVZTYnZod3NWc252ZllM?oc=5",
+   "published": "2026-12-06T16:58:40+00:00",
+   "title": "Major cruise line abruptly cancels upcoming sailing due to security concerns"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm5yRUNYYWFtS01QZEdFbW1ObWRzZ1QxVW9DN3pwOEFQZGRiTENFdE42Z19mSU95YUxWdGJzSmQ3TS1NTnRyejRrTDFxdmVLbWRKZnRCTnRtNXZ1akNjM2E0d3RCYmd4QWs2T3YtVW9mX1BGUXJKRllRNTB0b3BrQWs4RXFEeFZzNVN1aVlkZDdPLTduUXVxQXVuN1Jzd1p6WjlGYlV2Z9IBrAFBVV95cUxQcVphMkU5WDNjazZidXpGNWtqZU1MS1hZQ3hvQUctUkhfZlBEQzdsbXRqSlU2ZDFOOXB2c1NHUEw2ZldPTDhuOHdweC00NVM4OWVTWHkwbWFIZU9fV0tEVzUyVDhtM2NhTmtoZDJYaDNQNUNxaDhRSmVTSlJWZ3VoZE10SkctblFiMUFuZTgySXZyQUUxejlpdWYxVjdGTVZTYnZod3NWc252ZllM?oc=5",
+  "names": [],
+  "one_line": "A major cruise line abruptly cancels an upcoming sailing due to security concerns.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:58:40+00:00",
+    "source": "Fox News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Fox News"
+  ],
+  "title": "Major cruise line abruptly cancels upcoming sailing due to security concerns",
+  "topic": "Cruise line cancels upcoming sailing",
   "us": true
  },
  "cruise-passenger-confined-brazil": {
@@ -15156,6 +15286,41 @@
   "topic": "Maersk cargo reliability study",
   "us": false
  },
+ "makis-tselios-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Prominent Greek fashion designer Makis Tselios dies at 80 from grave heart condition"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVozWWd2UWtwSUpxOXVXQk9xMUVzeWc1dEhUVEZGZEM1aHJpV1F4d2JodEprSkFtcjNVeVZkb3VqZ01YeDBwN2MxYkVWTHZ6MGFTNjdOTGZYRFhQQ01SWkMzQjB4bHVVM0d2djZkV0FxR1RaYjZMNEdnWU1nb0NYZmlWOVNfNjJwOTZuMHo3UGZzZWNTRnB6cEpjTThhNV9QUXFldmFwYnlwZmxrbVUzbDdzZV85MkI2SlhORzRn?oc=5",
+   "published": "2026-12-06T16:37:22+00:00",
+   "title": "Prominent Greek fashion designer Makis Tselios dies at 80 from grave heart condition"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVozWWd2UWtwSUpxOXVXQk9xMUVzeWc1dEhUVEZGZEM1aHJpV1F4d2JodEprSkFtcjNVeVZkb3VqZ01YeDBwN2MxYkVWTHZ6MGFTNjdOTGZYRFhQQ01SWkMzQjB4bHVVM0d2djZkV0FxR1RaYjZMNEdnWU1nb0NYZmlWOVNfNjJwOTZuMHo3UGZzZWNTRnB6cEpjTThhNV9QUXFldmFwYnlwZmxrbVUzbDdzZV85MkI2SlhORzRn?oc=5",
+  "names": [
+   "Makis Tselios"
+  ],
+  "one_line": "Prominent Greek fashion designer Makis Tselios dies at the age of 80.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:37:22+00:00",
+    "source": "ProtoThema English",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "ProtoThema English"
+  ],
+  "title": "Prominent Greek fashion designer Makis Tselios dies at 80 from grave heart condition",
+  "topic": "Greek designer Makis Tselios passes away",
+  "us": false
+ },
  "malaysia-setia-alam-floods": {
   "alerted": null,
   "big_sent": false,
@@ -18849,6 +19014,39 @@
   ],
   "title": "OceanLED makes room for colour on smaller boats",
   "topic": "OceanLED underwater light launch",
+  "us": false
+ },
+ "offshore-turbine-hull-jiangmen": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Off Jiangmen a hull built for one turbine slid into the water in October carrying its own electrolyzer, and the design skips the subsea cable entirely"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zamlMdFNtRzUtYXZYcUJiTXFROGFLRVFRZ0xLQVJnU2ZMUFpYUVJhbERFaGNrdU5pSFNSNkRiSWNSSUV4d3YwaGZIUnFKRFdZZnpsRTBfOEZXTVlhem9La1ZMN2YwT3pZTWxxYk5B?oc=5",
+   "published": "2026-12-06T16:50:00+00:00",
+   "title": "Off Jiangmen a hull built for one turbine slid into the water in October carrying its own electrolyzer, and the design skips the subsea cable entirely"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zamlMdFNtRzUtYXZYcUJiTXFROGFLRVFRZ0xLQVJnU2ZMUFpYUVJhbERFaGNrdU5pSFNSNkRiSWNSSUV4d3YwaGZIUnFKRFdZZnpsRTBfOEZXTVlhem9La1ZMN2YwT3pZTWxxYk5B?oc=5",
+  "names": [],
+  "one_line": "A novel hull built for a wind turbine slides into the water off Jiangmen with an integrated electrolyzer.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:50:00+00:00",
+    "source": "Energies Media",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Energies Media"
+  ],
+  "title": "Off Jiangmen a hull built for one turbine slid into the water in October carrying its own electrolyzer, and the design skips the subsea cable entirely",
+  "topic": "Offshore turbine hull launch off Jiangmen",
   "us": false
  },
  "olc-cruise-engineer-jobs": {
@@ -24587,6 +24785,33 @@
   ],
   "title": "Stantec Acquires Triton Environmental Consultants to Bolster Marine and Aquatic Expertise",
   "topic": "Stantec acquires Triton Environmental",
+  "us": true
+ },
+ "staten-island-richmond-road-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-06T17:25:32+00:00",
+  "headlines": [
+   "Woman hospitalized after car overturns on Richmond Road in Staten Island"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T17:25:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUNPLVZIWG9Va3FwRjhyUUlNeEdFVWV2bFpWUEh2X0MwUzNkSFNtSjZtOVVyWGsyOG1kMkdBam9MZTVac2xZUmJ0ZGpVNFJ6OHcwcEpqNTVxSWxnSXN4YlpNRW5faHVNMHpHUUVwSWtMTHAtdGMzWkxhZGtTelJYOHB3ZHNXNF8wZTcxNzlKbWdBQUFTdFV5N0p6M3gtck9YaHRERmJnSTA?oc=5",
+   "published": "2026-12-06T00:35:00+00:00",
+   "title": "Woman hospitalized after car overturns on Richmond Road in Staten Island"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUNPLVZIWG9Va3FwRjhyUUlNeEdFVWV2bFpWUEh2X0MwUzNkSFNtSjZtOVVyWGsyOG1kMkdBam9MZTVac2xZUmJ0ZGpVNFJ6OHcwcEpqNTVxSWxnSXN4YlpNRW5faHVNMHpHUUVwSWtMTHAtdGMzWkxhZGtTelJYOHB3ZHNXNF8wZTcxNzlKbWdBQUFTdFV5N0p6M3gtck9YaHRERmJnSTA?oc=5",
+  "names": [],
+  "one_line": "A woman is hospitalized after a car overturns on Richmond Road in Staten Island.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "SILive.com"
+  ],
+  "title": "Woman hospitalized after car overturns on Richmond Road in Staten Island",
+  "topic": "Car overturns on Richmond Road in Staten Island",
   "us": true
  },
  "steilacoom-speeding-boat-crash": {
