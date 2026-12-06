@@ -6978,6 +6978,41 @@
   "topic": "Delhi illegal firearms arrest",
   "us": false
  },
+ "delta-queen-inspection-funding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T15:29:27+00:00",
+  "headlines": [
+   "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T15:29:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnNFdHBxbVM4THk1SjJtb3JzMUJlQTEwNnRmc3BpWktuRWFkdVcwaU15ZHBCNG8tR01yY0FVWVdzMWstX2ZPdzQ4dGlrekNFYkJZakxZN3hqbGxveG5ldldmT3pjTXlfd0o4UFR4XzhxSERlOElhOXFHcURFOXZfb2tCbTNRa2VvMkw5WXpWYnhRZ1FwdjFhWVdWY3ZpSVdvSzVubXNzMDZIZlZtSDVCWlAzZGNWSU9sM0VXRGlCNnkwaF9WUTBFbw?oc=5",
+   "published": "2026-12-06T05:50:49+00:00",
+   "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnNFdHBxbVM4THk1SjJtb3JzMUJlQTEwNnRmc3BpWktuRWFkdVcwaU15ZHBCNG8tR01yY0FVWVdzMWstX2ZPdzQ4dGlrekNFYkJZakxZN3hqbGxveG5ldldmT3pjTXlfd0o4UFR4XzhxSERlOElhOXFHcURFOXZfb2tCbTNRa2VvMkw5WXpWYnhRZ1FwdjFhWVdWY3ZpSVdvSzVubXNzMDZIZlZtSDVCWlAzZGNWSU9sM0VXRGlCNnkwaF9WUTBFbw?oc=5",
+  "names": [
+   "Delta Queen"
+  ],
+  "one_line": "Funding for the historic Delta Queen's initial inspection survey reaches the halfway mark.",
+  "recent": [
+   {
+    "published": "2026-12-06T05:50:49+00:00",
+    "source": "Northern Kentucky Tribune",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Northern Kentucky Tribune"
+  ],
+  "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark",
+  "topic": "Delta Queen inspection funding",
+  "us": true
+ },
  "deme-oranjewind-cable-laying": {
   "alerted": null,
   "big_sent": false,
@@ -7657,6 +7692,41 @@
   "title": "‘World's First’ E-CTV Retrofit Set for Offshore Wind Duty (Video)",
   "topic": "World first electric CTV retrofit",
   "us": false
+ },
+ "east-loop-ship-channel-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T15:29:27+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-06T15:29:27+00:00",
+  "headlines": [
+   "East Loop Ship Channel Crash: One Dead, Lanes Closed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T15:29:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm1BRm9XMGJLZ3FKaWVZWU5IY1M3SWtidXhNRXpLRjZScjh6UW94bHE1X1BHcVVaLXN4RC04T2c5YlBnTDU0cWdNUV9fc1VyVUZFR3Z5dzU2VTFNamNXNUhjY0pHVnkzSXpfMnZ4ZWExOWRaamxtclI5MDNmdVlpTmRqNTZrT010RmtYODhQenlLRUVJUTRWTzY0bGVkeUE?oc=5",
+   "published": "2026-12-06T15:14:02+00:00",
+   "title": "East Loop Ship Channel Crash: One Dead, Lanes Closed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm1BRm9XMGJLZ3FKaWVZWU5IY1M3SWtidXhNRXpLRjZScjh6UW94bHE1X1BHcVVaLXN4RC04T2c5YlBnTDU0cWdNUV9fc1VyVUZFR3Z5dzU2VTFNamNXNUhjY0pHVnkzSXpfMnZ4ZWExOWRaamxtclI5MDNmdVlpTmRqNTZrT010RmtYODhQenlLRUVJUTRWTzY0bGVkeUE?oc=5",
+  "names": [],
+  "one_line": "A fatal crash along the East Loop Ship Channel resulted in one death and lane closures.",
+  "recent": [
+   {
+    "published": "2026-12-06T15:14:02+00:00",
+    "source": "Hoodline",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "East Loop Ship Channel Crash: One Dead, Lanes Closed",
+  "topic": "East Loop Ship Channel crash",
+  "us": true
  },
  "edgefield-tanker-inferno": {
   "alerted": null,

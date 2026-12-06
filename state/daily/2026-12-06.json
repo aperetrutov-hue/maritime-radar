@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 50,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -163,6 +163,11 @@
    "conf": 100,
    "reason": "Tanker rates spiked due to shipping attacks involving Iran and the US.",
    "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks"
+  },
+  {
+   "conf": 85,
+   "reason": "A tanker sank in waters near the Emirates following a mysterious strike.",
+   "title": "Alarm in waters near the Emirates, a tanker sinks after a mysterious strike, the entire crew is rescued"
   }
  ],
  "items": [
@@ -983,6 +988,20 @@
    "score": 85,
    "story": "cargo-ship-aground-istanbul",
    "title": "Cuban Freighter Aground and Crushing a Coral Reef in the D.R.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "east-loop-ship-channel-crash",
+   "title": "East Loop Ship Channel Crash: One Dead, Lanes Closed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "delta-queen-inspection-funding",
+   "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark",
    "us": true
   }
  ],
