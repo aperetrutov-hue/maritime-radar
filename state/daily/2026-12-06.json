@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -199,6 +199,27 @@
    "story": "coast-guard-cutter-st-ignace-security",
    "title": "No fire, one arrest: Late-night security incident breaches St. Ignace Coast Guard cutter",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "savannah-firefighter-missing-at-sea",
+   "title": "Coast Guard Searches for Missing Savannah Firefighter at Sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "florida-body-in-trunk-arrest",
+   "title": "Men Arrested after Body Found in Trunk of Vehicle in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "npfl-remo-stars-plateau-united-preview",
+   "title": "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash",
+   "us": false
   }
  ],
  "morning_sent": false,

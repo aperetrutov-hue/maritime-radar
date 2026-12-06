@@ -8660,6 +8660,41 @@
   "topic": "Hit and run fence crash",
   "us": true
  },
+ "florida-body-in-trunk-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T00:49:58+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-06T00:49:58+00:00",
+  "headlines": [
+   "Men Arrested after Body Found in Trunk of Vehicle in Florida"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:49:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3duT0ljV0xXQ1FnOTNuTXJQOUt6Uk95MS1Xc1VSOFRtR0lVcnRLYTF1LVBqeEV6YW85Y1hiYnVPR2lNZ29GVFdxSzRfMWlBZmpVNHpSS3JXMVNmZ1g1VHk1S25ya0lpazVzMzlvOVlUYTgwODFTTTYwTDFtbmhCTGhJcXZTNnpFeTlfZ0haLUpLTkZHUktmZ2Q0bko1Q3JnRU11Z0U4cThqNkZvYmNXM2hnTTNsaUxkbjU5Q0JxYlpnSDMyaHlj?oc=5",
+   "published": "2026-12-05T22:08:43+00:00",
+   "title": "Men Arrested after Body Found in Trunk of Vehicle in Florida"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3duT0ljV0xXQ1FnOTNuTXJQOUt6Uk95MS1Xc1VSOFRtR0lVcnRLYTF1LVBqeEV6YW85Y1hiYnVPR2lNZ29GVFdxSzRfMWlBZmpVNHpSS3JXMVNmZ1g1VHk1S25ya0lpazVzMzlvOVlUYTgwODFTTTYwTDFtbmhCTGhJcXZTNnpFeTlfZ0haLUpLTkZHUktmZ2Q0bko1Q3JnRU11Z0U4cThqNkZvYmNXM2hnTTNsaUxkbjU5Q0JxYlpnSDMyaHlj?oc=5",
+  "names": [],
+  "one_line": "Men have been arrested in Florida after a body was discovered in the trunk of a vehicle.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:08:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Men Arrested after Body Found in Trunk of Vehicle in Florida",
+  "topic": "Florida murder arrest after body found",
+  "us": true
+ },
  "florida-coast-guard-sea-turtle-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -17109,6 +17144,33 @@
   "topic": "Norwegian Sun voyage cancelled",
   "us": true
  },
+ "npfl-remo-stars-plateau-united-preview": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T00:49:58+00:00",
+  "headlines": [
+   "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:49:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnNjWnpOci0zbnBleW5VNnQta2xRYlpxSFRrV08tejRaTjJhWXBScVEtVUZ2WVJRVURXNmlFS2hyS19aRUZscDJid3ktdzV6Y1Z1TkpXbGVxcGNiUTFqdmFEN0VBZE1sUkRTa3dxakJUSTBQMlRmMzB4RF9VUlZyRExQSVV5TEVQX18yS2ZrRmtuSHJ5S2ZMVGEwa201TjdwQzNraGRXb25pbVJPTElXSTdONzQ1dFNYOV9VNGZDUXFpSUN1SEJCdkpobERuQQ?oc=5",
+   "published": "2026-12-05T00:57:00+00:00",
+   "title": "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnNjWnpOci0zbnBleW5VNnQta2xRYlpxSFRrV08tejRaTjJhWXBScVEtVUZ2WVJRVURXNmlFS2hyS19aRUZscDJid3ktdzV6Y1Z1TkpXbGVxcGNiUTFqdmFEN0VBZE1sUkRTa3dxakJUSTBQMlRmMzB4RF9VUlZyRExQSVV5TEVQX18yS2ZrRmtuSHJ5S2ZMVGEwa201TjdwQzNraGRXb25pbVJPTElXSTdONzQ1dFNYOV9VNGZDUXFpSUN1SEJCdkpobERuQQ?oc=5",
+  "names": [],
+  "one_line": "A preview of the upcoming NPFL football clash between Remo Stars and Plateau United.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Pulse Nigeria"
+  ],
+  "title": "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash",
+  "topic": "NPFL football match preview",
+  "us": false
+ },
  "ntsb-engineering-document": {
   "alerted": null,
   "big_sent": false,
@@ -21198,6 +21260,41 @@
   ],
   "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha",
   "topic": "Port Alpha shipyard automation",
+  "us": true
+ },
+ "savannah-firefighter-missing-at-sea": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T00:49:58+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-06T00:49:58+00:00",
+  "headlines": [
+   "Coast Guard Searches for Missing Savannah Firefighter at Sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:49:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZEVqbHBzWUFqRmZTZWtaTlM4REJvRXozNjhmdHRNYXgyejJ4NGVsVWdwLWM2WEJJUHlaS0RLMGNDemhoZGhaTzdRcEJYVkd4aFFibkNGUXpXMkhTcEFHRDBOLVd2NFNuclpv?oc=5",
+   "published": "2026-12-06T00:47:59+00:00",
+   "title": "Coast Guard Searches for Missing Savannah Firefighter at Sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZEVqbHBzWUFqRmZTZWtaTlM4REJvRXozNjhmdHRNYXgyejJ4NGVsVWdwLWM2WEJJUHlaS0RLMGNDemhoZGhaTzdRcEJYVkd4aFFibkNGUXpXMkhTcEFHRDBOLVd2NFNuclpv?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard is actively searching at sea for a missing Savannah firefighter.",
+  "recent": [
+   {
+    "published": "2026-12-06T00:47:59+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "Demokratis.co.id"
+  ],
+  "title": "Coast Guard Searches for Missing Savannah Firefighter at Sea",
+  "topic": "Search for missing Savannah firefighter",
   "us": true
  },
  "scenic-emerald-rhine-danube-resume": {
