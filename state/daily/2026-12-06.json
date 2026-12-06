@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -79,6 +79,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran claims five tanker explosions in Hormuz as US probes F-16 crash"
+  },
+  {
+   "conf": 90,
+   "reason": "Statements by Iran's president regarding the ongoing armed conflict and geopolitical posture.",
+   "title": "Iran's president: Time to end war in 'position of strength'"
+  },
+  {
+   "conf": 85,
+   "reason": "Statements regarding US sanctions and regional conflict tensions involving Iran.",
+   "title": "Iran seeking peace, never bows to US sanctions and bullying"
   }
  ],
  "items": [
@@ -550,6 +560,27 @@
    "story": "chicago-man-damages-uscg-vessel",
    "title": "Chicago man accused of wreaking havoc on state property before breaching Coast Guard ship",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "yacht-hadar-new-flex",
+   "title": "Yacht Hadar and Her New Literal Flex",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-cruise-ship-wreck-removal-nola",
+   "title": "Crews Remove Fuel and Sewage From Sunken Cruise Ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "nakkapalli-road-accident",
+   "title": "Three killed, seven injured in a road accident at Nakkapalli",
+   "us": false
   }
  ],
  "morning_sent": true,
