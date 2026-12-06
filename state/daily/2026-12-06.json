@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -136,6 +136,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says tanker caught fire after mine collision in Hormuz — Anadolu"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says oil tanker catches fire after striking mine in Strait of Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Involves a military jet downed near Iran and an active military friendly fire probe.",
+   "title": "US military probes friendly fire in jet downed near Iran, media reports say"
   }
  ],
  "items": [
@@ -803,6 +813,20 @@
    "story": "pet-simulator-99-guide",
    "title": "Pet Simulator 99 Gumball Rush Mode & Giant Rainbow Event Guide",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "egyptian-sailors-repatriation-cuba",
+   "title": "Foreign Ministry repatriates 11 Egyptian sailors whose ship sank in Cuba",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "eureka-santa-boat-arrival",
+   "title": "Santa Came to Eureka by Boat, and So Did the Grinch",
+   "us": true
   }
  ],
  "learned": [
