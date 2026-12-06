@@ -908,24 +908,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T05:59:11+00:00",
+  "brk_at": "2026-12-06T08:04:53+00:00",
   "brk_score": 15,
   "eff": 15,
   "first_seen": "2026-12-06T02:55:32+00:00",
   "headlines": [
-   "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus in Anakapalli",
    "Petroleum tanker collides with bus in Andhra Pradesh, three dead",
    "Three Killed Seven Injured in Petroleum Tanker Bus Collision Accident",
    "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
    "Three killed in bus-tanker collision in Anakapalli",
-   "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times"
+   "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times",
+   "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T07:45:33+00:00",
+  "last_seen": "2026-12-06T08:04:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlp5cDZUVWhoZHJDemRfcDFocE9ITlljSFZkQVJ2QjNaYzlRc0tudjduUDFBTU52dXpQMjd1aGlHSWRINWQ4NWJtdThWdE9WSVpZZHJvSGtFeFQ0RXZ6eU5pbkJ0TkNWM1dXUFhIdWYxS2lWeUdBa29sRTc4UXBwQVdKV3VCa0wyeVpPQm8zOXQ1VGE0M3lMdko1QmRzaVB1M1pjdXZObmtSWDlMTkRKUnNzanVqSUhSVlpFM2FRNV9TOWg1QzhMdEkyNk9PNHk0SW5lOEhHQVhmd9IB3wFBVV95cUxOdlliVkJoNm90RjFmTzlySHE2TkpRakxhelAxcllma3BaQWVFTWd4Mk03MVJRQmNXSzhQMG5rQzJsX0JfU2JubE9sWkdTU0xsdFd2U1hwbHFfbU9FQ19RcVV3Y056aUQxNWEwVmxkaHNoeHZoOGZCeXJNcERBZ2FLQmNDaHF0V05Pdkk1MGtTb1lzRUFESlNnaEFsSzUzSnU4VTFlTkMtMXg1N0FUS3RrWlMtMjNVQVJmaTAzTElaVTJlRmU0dXVjT3VhNjNFQ0hGV1JYQlJscHA1ZFROR2Mw?oc=5",
-   "published": "2026-12-06T07:36:57+00:00",
-   "title": "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnVYM1NqbzFuS2h1V056UXp0SnFRNVZmTUtQeG1MekJaR0Z5S05GeFM2Q3BjdzdGTS05bzJ4VmZFYnBnSVVsMzNxdG5ubW0tQVpDekVMU1RzZUxqcUh3UDVTZFF1Z1VuX21TNWNIRFpTQlAxOXdLSmE1aDg0SjI2aUlnN1hkbXF4cC11TG9JTGFwclplSVVLMDJ1NEI0bTlmcmVOSlU0c1lEeTFUOWdqOGJVSHJES3FQU2NIemJ3?oc=5",
+   "published": "2026-12-06T08:02:09+00:00",
+   "title": "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli"
   },
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZFIwTFpfbTNWcDBQNUFrekltNWYtLTNtbnRtdU0xdFNLNE5VQjdYdnNDRU1ad1FhZjZnLWZjdEdjalhXUmdzQ3BGVU84YzQ3QjVDUlJmbzMyWnV1YVo5WFRiTEttdklXR0hVX1JyeVFIVk8wbGVmdU1FNEhnWWs1amktRFlKVnB2NlJWMmV6ZHcyeEFZR0R0VEhocFQ0b25qdlZ0QnNPRzY4WG5VZzhoTUk1N0xDcVdKb3NyRWNsYzVFVTVmWkdKY3JhR01MckRBQlp6ZEgzM3JqUU5BM0c1MG1FVXBsMTI1?oc=5",
   "names": [],
@@ -960,6 +960,11 @@
     "published": "2026-12-06T07:36:57+00:00",
     "source": "Hindustan Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T08:02:09+00:00",
+    "source": "Udayavani",
+    "trade": false
    }
   ],
   "score": 15,
@@ -969,7 +974,8 @@
    "Asianet Newsable",
    "Rediff.com",
    "The Hans India",
-   "Hindustan Times"
+   "Hindustan Times",
+   "Udayavani"
   ],
   "title": "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
   "topic": "Andhra Pradesh tanker bus collision",
@@ -4280,16 +4286,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T04:41:45+00:00",
+  "brk_at": "2026-12-06T08:04:53+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-06T04:41:45+00:00",
   "headlines": [
    "Two killed, six rescued after charter boat capsizes",
-   "Who is investigating the Barwon Heads boat capsize, and what happens next?"
+   "Who is investigating the Barwon Heads boat capsize, and what happens next?",
+   "What happened at Barwon Heads? Two dead after a charter boat with eight aboard capsized off Thirteenth Beach"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T07:45:33+00:00",
+  "last_seen": "2026-12-06T08:04:53+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNW1wbWNxMDNQWFUyaWRhekRhaG14RmluV1pqTXdCWkxkNzNBRC1ETlFZUTRVUTAzQzdkazQ4ZDFHeFFXYVREOVd5UkQ4eDdoZEZlTjE4bk5jY3Z2N2hsSjBVOE9vQkM5bVZDMnY5S3VXS0YzVVlYRFhZbE9rRU9ZeGZyWnRTcDRiajhGVmNLSmIwNzlsWkNxYXBRbXFMdUtURWE1MTBvcDhqc1BRX3lBaw?oc=5",
    "published": "2026-12-06T05:33:08+00:00",
@@ -4306,6 +4313,11 @@
    },
    {
     "published": "2026-12-06T05:33:08+00:00",
+    "source": "Nacionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-06T04:26:12+00:00",
     "source": "Nacionale",
     "trade": false
    }
@@ -28243,19 +28255,34 @@
   "breaking": false,
   "eff": 49,
   "first_seen": "2026-12-05T22:44:50+00:00",
-  "headlines": [],
+  "headlines": [
+   "Disasters Accidents"
+  ],
   "hot": null,
   "kind": "evergreen",
-  "last_seen": "2026-12-05T22:44:50+00:00",
+  "last_seen": "2026-12-06T08:04:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mcHV5UTV5SnNyRk9sOVotYXVrY1lpd3ZCd1Q0anRRY2psRWZ0ZWFTMGs5NW01ZzdRTzFmRTVURE1RQm1WR2JzSC1mX1gyc09PcWc5bkZMbmpiS1k?oc=5",
+   "published": "2026-12-06T05:49:54+00:00",
+   "title": "Disasters Accidents"
+  },
   "link": "https://youtu.be/_GN58xXf2EY",
   "names": [],
   "one_line": "A compilation of incredible cruise ship videos and boat incidents caught on camera.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-06T05:49:54+00:00",
+    "source": "ABC7 Bay Area",
+    "trade": false
+   }
+  ],
   "score": 49,
-  "sources": [],
+  "sources": [
+   "ABC7 Bay Area"
+  ],
   "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
   "topic": "Cruise ship and boat incidents compilation",
-  "us": false,
+  "us": true,
   "yt": [
    {
     "channel": "Unreal Zone",

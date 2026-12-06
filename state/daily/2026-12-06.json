@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -604,6 +604,27 @@
    "score": 25,
    "story": "charter-boat-capsizes-south-coast",
    "title": "Who is investigating the Barwon Heads boat capsize, and what happens next?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "yt-cruise-ship-and-boat-incidents-compilation",
+   "title": "Disasters Accidents",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "charter-boat-capsizes-south-coast",
+   "title": "What happened at Barwon Heads? Two dead after a charter boat with eight aboard capsized off Thirteenth Beach",
    "us": false
   }
  ],
