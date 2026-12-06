@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1200,6 +1200,13 @@
    "story": "county-road-dui-crash",
    "title": "DUI suspect jailed after crashing into guardrail on County Road 462",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
+   "us": false
   }
  ],
  "learned": [

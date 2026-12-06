@@ -14145,6 +14145,43 @@
   "topic": "Sailors evacuation from vessel Kairos",
   "us": false
  },
+ "kairos-tanker-grounding-sozopol": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T18:52:30+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-06T18:52:30+00:00",
+  "headlines": [
+   "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:52:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
+   "published": "2026-12-06T16:33:21+00:00",
+   "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
+  "names": [
+   "Kairos"
+  ],
+  "one_line": "A military helicopter rescues the final two crew members from the grounded tanker Kairos near Sozopol.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:33:21+00:00",
+    "source": "BurgasMedia",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "BurgasMedia"
+  ],
+  "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
+  "topic": "Kairos tanker grounding Sozopol",
+  "us": false
+ },
  "kairos-tanker-sailor-rescue-sozopol": {
   "alerted": null,
   "big_sent": false,
