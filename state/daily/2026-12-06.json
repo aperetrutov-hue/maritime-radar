@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 60,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1319,6 +1319,13 @@
    "score": 10,
    "story": "former-alabama-qb-michigan-commentary",
    "title": "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pedestrian-truck-collision-investigation",
+   "title": "Friday night collision between truck and pedestrians determined to have been accidental",
    "us": true
   }
  ],
