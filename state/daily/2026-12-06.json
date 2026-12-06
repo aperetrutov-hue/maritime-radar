@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 39,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -789,6 +789,20 @@
    "story": "uss-doris-miller-keel-laying",
    "title": "Future USS Doris Miller reaches major construction milestone in Newport News",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pune-tanker-stadium-collision",
+   "title": "Breaking: One Killed In Tanker Collision Opposite Balewadi Stadium In Pune",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pet-simulator-99-guide",
+   "title": "Pet Simulator 99 Gumball Rush Mode & Giant Rainbow Event Guide",
+   "us": false
   }
  ],
  "learned": [
