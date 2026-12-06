@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -178,6 +178,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "IRGC Navy Commander Threatens to Sink US Fleet"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. military magazine says Hormuz F-16 crash likely caused by friendly fire"
   }
  ],
  "items": [
@@ -1111,6 +1116,55 @@
    "story": "best-dive-watches-2026",
    "title": "Best Dive Watches 2026: Grand Seiko, Blancpain, AP",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "smith-haven-mall-car-crash",
+   "title": "Car crashes into Dick’s Sporting Goods at Smith Haven Mall",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hackney-restaurant-drumming-complaint",
+   "title": "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton tanker called the Med Emre is tied up upside down in Cartagena, but it draws about 115 feet and the water beside its quay is only about 82 feet, so salvors have to cut off a 26-foot mast and level the hull before any diesel comes out",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "wolverhampton-wanderers-championship-standings",
+   "title": "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "miros-technology-rev-ocean",
+   "title": "Miros Technology Selected for REV Ocean Research Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cuba-endangered-sea-turtles",
+   "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "boston-cruise-port-parking-guide",
+   "title": "Boston Cruise Port Parking: Official Lot, Prices and Options",
+   "us": true
   }
  ],
  "learned": [

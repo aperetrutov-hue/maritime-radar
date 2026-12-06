@@ -2578,6 +2578,39 @@
   "topic": "Hometown Holidays event",
   "us": true
  },
+ "boston-cruise-port-parking-guide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "Boston Cruise Port Parking: Official Lot, Prices and Options"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/boston-cruise-port-parking/95298",
+   "published": "2026-12-06T18:01:12+00:00",
+   "title": "Boston Cruise Port Parking: Official Lot, Prices and Options"
+  },
+  "link": "https://www.cruisehive.com/boston-cruise-port-parking/95298",
+  "names": [],
+  "one_line": "A parking guide breaks down official lots, prices, and alternatives for the Boston cruise port.",
+  "recent": [
+   {
+    "published": "2026-12-06T18:01:12+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Boston Cruise Port Parking: Official Lot, Prices and Options",
+  "topic": "Boston cruise port parking guide",
+  "us": true
+ },
  "box-truck-state-patrol-car-seattle": {
   "alerted": null,
   "big_sent": false,
@@ -3470,19 +3503,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized diesel ship arrives in Spanish port",
    "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
    "Spain Completes Complex Tow and Mooring of Capsized Tanker",
    "Spain Docks Capsized Tanker in Cartagena as Crews Race to Pump Out 7,000 Tonnes of Diesel",
    "Murcia furious as Cartagena faces tanker fuel removal race",
-   "An 8,267-ton tanker towed upside down for 190 miles across the Mediterranean is now tied up in a Spanish port with only its keel showing and its superstructure hanging about 100 feet down, and 150 technicians have until Christmas to pull 2.1 million gallons"
+   "An 8,267-ton tanker towed upside down for 190 miles across the Mediterranean is now tied up in a Spanish port with only its keel showing and its superstructure hanging about 100 feet down, and 150 technicians have until Christmas to pull 2.1 million gallons",
+   "An 8,267-ton tanker called the Med Emre is tied up upside down in Cartagena, but it draws about 115 feet and the water beside its quay is only about 82 feet, so salvors have to cut off a 26-foot mast and level the hull before any diesel comes out"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-06T02:26:34+00:00",
+  "last_seen": "2026-12-06T18:04:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwOHB6Ykw3akNFTkt3TmQtNVhFZWpRWHhqTTJKY1oxSVFZWS1tM3JKaGlIMndLR2d0eE1RN1F0ek1FTzdtcHlLeFhndmRTRmRJd2FnUzZuVWE1dGhvWXl5UlpWbFZVa052R1oyTFQ4OXVCMUp3b2Vib3BLSQ?oc=5",
-   "published": "2026-12-05T19:00:00+00:00",
-   "title": "An 8,267-ton tanker towed upside down for 190 miles across the Mediterranean is now tied up in a Spanish port with only its keel showing and its superstructure hanging about 100 feet down, and 150 technicians have until Christmas to pull 2.1 million gallons"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SSy1LOHAzQV80NHktb05ZTmRKUk1xNS1zbDRVdGJkYjh3S2hQcERsTm5LQ3lTT0ZiWUZIeTVpOVlqXzctYTk5ODFCQkVzRmtNUTlydWZjOU5aOHlPQ3N4WTZWQXpZV1NCN3ZwMVRBSjJFdjZiZ1E?oc=5",
+   "published": "2026-12-06T16:29:39+00:00",
+   "title": "An 8,267-ton tanker called the Med Emre is tied up upside down in Cartagena, but it draws about 115 feet and the water beside its quay is only about 82 feet, so salvors have to cut off a 26-foot mast and level the hull before any diesel comes out"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -3491,7 +3524,7 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-05T19:00:00+00:00",
+    "published": "2026-12-06T16:29:39+00:00",
     "source": "Autonocion.com",
     "trade": false
    }
@@ -4085,21 +4118,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 125,
+    "hours": 126,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 150846
+    "views": 150890
    },
    {
     "channel": "Embrace Today",
-    "hours": 52,
+    "hours": 53,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.5,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 54002
+    "views": 54143
    }
   ]
  },
@@ -6194,12 +6227,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 45,
+    "hours": 46,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
-    "ratio": 1.7,
+    "ratio": 1.8,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 134193
+    "views": 135205
    }
   ]
  },
@@ -6567,6 +6600,41 @@
   ],
   "title": "OMS Group's new 6,500-tonne-capacity cable layer launched in Vietnam",
   "topic": "Cable layer launch in Vietnam",
+  "us": false
+ },
+ "cuba-endangered-sea-turtles": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
+   "published": "2026-12-06T16:32:43+00:00",
+   "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves"
+  },
+  "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
+  "names": [
+   "Guillermo Quintana"
+  ],
+  "one_line": "Cuban inspection officers are working to protect endangered sea turtles from poaching amidst economic crisis.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:32:43+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+  "topic": "Cuba sea turtles conservation",
   "us": false
  },
  "cunard-queen-elizabeth-2027": {
@@ -10138,7 +10206,7 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 235,
+    "hours": 236,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
@@ -10147,12 +10215,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 189,
+    "hours": 190,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 48.0,
+    "ratio": 48.2,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 158274
+    "views": 158860
    }
   ]
  },
@@ -11364,6 +11432,39 @@
   ],
   "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
   "topic": "Barima ferry inquiry testimony",
+  "us": false
+ },
+ "hackney-restaurant-drumming-complaint": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYS1JRXFyRlFMTjd6ZHFUMGZqalNONDJHR3h2aXBnR2tpc3RQVzRnckR1VnZ5a0M1SXp6UWtOMVlfVEVaZWltSjdyeW80QldaZlZadFR3S2dyVUZqMDloZGw5Nlk5WU55SVdzVUZwemJidVNwc0k5ckxwczlsRXZVd2l6bk1LR2xmWnNqeGRmazAzclE2Z25iNmIxTl9RTlJF0gGmAUFVX3lxTE9aT1dRWXdXT2xUYTE4Y2RTYS1TLXZWSHltMjdzT1Y5M1NINFdQc3hzWGNLTGhTVTQ5NmYyclhpSTFIbWFfYXA5Q3ZqUUZoWi0tR05rd3VSYzZfb0dQeElXbkthWjhKalNBWU5US09kUExrTzJNM1dxalZSQXJtZTcxRGxFTl9SWkQzVFZncURmR2NBVTJDVHpTQTk0ZkFlMUlyc2w0TUE?oc=5",
+   "published": "2026-12-06T15:49:35+00:00",
+   "title": "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYS1JRXFyRlFMTjd6ZHFUMGZqalNONDJHR3h2aXBnR2tpc3RQVzRnckR1VnZ5a0M1SXp6UWtOMVlfVEVaZWltSjdyeW80QldaZlZadFR3S2dyVUZqMDloZGw5Nlk5WU55SVdzVUZwemJidVNwc0k5ckxwczlsRXZVd2l6bk1LR2xmWnNqeGRmazAzclE2Z25iNmIxTl9RTlJF0gGmAUFVX3lxTE9aT1dRWXdXT2xUYTE4Y2RTYS1TLXZWSHltMjdzT1Y5M1NINFdQc3hzWGNLTGhTVTQ5NmYyclhpSTFIbWFfYXA5Q3ZqUUZoWi0tR05rd3VSYzZfb0dQeElXbkthWjhKalNBWU5US09kUExrTzJNM1dxalZSQXJtZTcxRGxFTl9SWkQzVFZncURmR2NBVTJDVHpTQTk0ZkFlMUlyc2w0TUE?oc=5",
+  "names": [],
+  "one_line": "A Caribbean restaurant in Hackney faced complaints for loud drumming that disrupted nearby therapy sessions.",
+  "recent": [
+   {
+    "published": "2026-12-06T15:49:35+00:00",
+    "source": "My London",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "My London"
+  ],
+  "title": "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'",
+  "topic": "Restaurant noise complaint",
   "us": false
  },
  "haegwangho-sinking": {
@@ -13110,12 +13211,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 171,
+    "hours": 172,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.9,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 277155
+    "views": 277523
    }
   ]
  },
@@ -16448,6 +16549,39 @@
   ],
   "title": "Minister wants tankship Eventin moved",
   "topic": "Minister wants tankship Eventin moved",
+  "us": false
+ },
+ "miros-technology-rev-ocean": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "Miros Technology Selected for REV Ocean Research Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnFYVDNFRFIxRk5EczJNS3VJMktoS0xNdHFnTEhWOUNuOHJ0ZWZleGFrX3BGNkxpODE3N295RGdJcEZDLUVnY3pDX0N5VHlVT2Z3QkhxN3RERElLY0l0U1lRRjVlOVNCUS1hM0E3UmtCa1JPd2JjSVM3cEF4RkR5MXNWMjVMeFI1VjBTMVB1dw?oc=5",
+   "published": "2026-12-06T17:06:50+00:00",
+   "title": "Miros Technology Selected for REV Ocean Research Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnFYVDNFRFIxRk5EczJNS3VJMktoS0xNdHFnTEhWOUNuOHJ0ZWZleGFrX3BGNkxpODE3N295RGdJcEZDLUVnY3pDX0N5VHlVT2Z3QkhxN3RERElLY0l0U1lRRjVlOVNCUS1hM0E3UmtCa1JPd2JjSVM3cEF4RkR5MXNWMjVMeFI1VjBTMVB1dw?oc=5",
+  "names": [],
+  "one_line": "Miros Technology was selected to provide equipment for the REV Ocean research vessel.",
+  "recent": [
+   {
+    "published": "2026-12-06T17:06:50+00:00",
+    "source": "Ships Monthly",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Ships Monthly"
+  ],
+  "title": "Miros Technology Selected for REV Ocean Research Vessel",
+  "topic": "Miros technology on research vessel",
   "us": false
  },
  "missing-child-actor-found-new-orleans": {
@@ -22159,12 +22293,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 117,
+    "hours": 118,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.7,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 133955
+    "views": 134182
    }
   ]
  },
@@ -23429,12 +23563,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 221,
+    "hours": 222,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 299026
+    "views": 299199
    }
   ]
  },
@@ -24036,6 +24170,39 @@
   ],
   "title": "A Fish That Hatched Just Two Years After Montana Became a State Has Been Found to Be Around 130 Years Old",
   "topic": "Small island community change",
+  "us": true
+ },
+ "smith-haven-mall-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "Car crashes into Dick’s Sporting Goods at Smith Haven Mall"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODVQR2J0Z3FuN0pmTHFXMmFmVEZaeTZHalJfV2RPZFNDUngzOHd3dS1FSFVNaURDYzBDTnJXbl9FS0JxSkpUR2djamJ0eGtZb29Md3FxZFlOUXA5V1RNeE5nMHBpeXN3QnVfQVBYWTVkUDVWcW1mbkpSLWx5QmhnYWVVcGQyRl8yR041VjN5S3ZfSTVTSFd6djZZRVR2bnVablhrQ0tB?oc=5",
+   "published": "2026-12-06T16:21:43+00:00",
+   "title": "Car crashes into Dick’s Sporting Goods at Smith Haven Mall"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODVQR2J0Z3FuN0pmTHFXMmFmVEZaeTZHalJfV2RPZFNDUngzOHd3dS1FSFVNaURDYzBDTnJXbl9FS0JxSkpUR2djamJ0eGtZb29Md3FxZFlOUXA5V1RNeE5nMHBpeXN3QnVfQVBYWTVkUDVWcW1mbkpSLWx5QmhnYWVVcGQyRl8yR041VjN5S3ZfSTVTSFd6djZZRVR2bnVablhrQ0tB?oc=5",
+  "names": [],
+  "one_line": "A car crashed into a Dick's Sporting Goods store at the Smith Haven Mall.",
+  "recent": [
+   {
+    "published": "2026-12-06T16:21:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Car crashes into Dick’s Sporting Goods at Smith Haven Mall",
+  "topic": "Car crashes into mall",
   "us": true
  },
  "smiths-falls-fatal-crash": {
@@ -29154,6 +29321,39 @@
   "topic": "Wintersville house fire",
   "us": true
  },
+ "wolverhampton-wanderers-championship-standings": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T18:04:23+00:00",
+  "headlines": [
+   "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T18:04:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVRfSWFJYl9oMjZod2VBbExfMDBJeXlxWEN1YWIyQVdfSU14N1dCWkdKS0VreTJqNVJTdFhDVjJWcFF2ZURBRERHdkZ4Mm9kQmwtUXByY2pIdUFqNkZQUlhQcmxDZXFwdE0yUHNycXVTQ1ZvZlZRbDZYZ05iYldYZzBYbUQ5OFpQdFROeGM3cUhDcnhwNW9IZ0h5cmdNaHBY?oc=5",
+   "published": "2026-12-06T11:28:20+00:00",
+   "title": "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVRfSWFJYl9oMjZod2VBbExfMDBJeXlxWEN1YWIyQVdfSU14N1dCWkdKS0VreTJqNVJTdFhDVjJWcFF2ZURBRERHdkZ4Mm9kQmwtUXByY2pIdUFqNkZQUlhQcmxDZXFwdE0yUHNycXVTQ1ZvZlZRbDZYZ05iYldYZzBYbUQ5OFpQdFROeGM3cUhDcnhwNW9IZ0h5cmdNaHBY?oc=5",
+  "names": [],
+  "one_line": "Wolverhampton Wanderers took the lead in the championship standings after 19 matches.",
+  "recent": [
+   {
+    "published": "2026-12-06T11:28:20+00:00",
+    "source": "SSBCrack",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SSBCrack"
+  ],
+  "title": "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches",
+  "topic": "Football championship standings",
+  "us": false
+ },
  "woodlands-veteran-power-outage-preparedness": {
   "alerted": null,
   "big_sent": false,
@@ -29543,12 +29743,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 27,
+    "hours": 28,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
-    "ratio": 3.5,
+    "ratio": 3.6,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 65430
+    "views": 66955
    }
   ]
  },
@@ -29576,12 +29776,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 28,
+    "hours": 29,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 8.1,
+    "ratio": 8.3,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 26836
+    "views": 27496
    }
   ]
  },
@@ -29622,30 +29822,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 123,
+    "hours": 124,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 5.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 95213
+    "views": 95687
    },
    {
     "channel": "Unreal Zone",
-    "hours": 75,
+    "hours": 76,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
-    "ratio": 2.9,
+    "ratio": 3.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 54396
+    "views": 55142
    },
    {
     "channel": "Unreal Zone",
-    "hours": 50,
+    "hours": 51,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 29582
+    "views": 29807
    }
   ]
  },
@@ -29671,12 +29871,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 95,
+    "hours": 96,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 3.8,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 181869
+    "views": 182917
    }
   ]
  },
