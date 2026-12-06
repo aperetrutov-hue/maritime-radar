@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -39,6 +39,11 @@
    "conf": 90,
    "reason": "discusses economic pressure and military strike against Iran",
    "title": "Trump shares interview advocating weakening Iran economically before strike"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes and armed operations against alleged drug boats in maritime zones are classified as war-related per instructions.",
+   "title": "$144 Million Cocaine Bust Caught on Camera as U.S. Coast Guard Opens Fire on Drug Traffickers (Video)"
   }
  ],
  "items": [
