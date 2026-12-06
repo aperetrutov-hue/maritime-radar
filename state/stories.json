@@ -24770,6 +24770,39 @@
   "topic": "Titanic sailor survived by going to pub",
   "us": true
  },
+ "titanic-star-hilary-duff-concert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T05:01:05+00:00",
+  "headlines": [
+   "Fans Spot ‘Titanic’ Star Sweetly Enjoying Hilary Duff’s Holiday Show"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T05:01:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwcHE2N1dOSnFiUk50T2xkRE1KODE1eUpxQ3g3YWtPbmhEbk5UeHNKN3MtTTE3ZEFTVkhnUnFub3prRVcwbndxX1Q0NFFVR25DVjd5V1lpUS1NR3Z1VXczajVLNzZWb19qMlBUZ3I2bVA3Z3MtaGhWVXliVG1FMXc?oc=5",
+   "published": "2026-12-05T21:05:48+00:00",
+   "title": "Fans Spot ‘Titanic’ Star Sweetly Enjoying Hilary Duff’s Holiday Show"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwcHE2N1dOSnFiUk50T2xkRE1KODE1eUpxQ3g3YWtPbmhEbk5UeHNKN3MtTTE3ZEFTVkhnUnFub3prRVcwbndxX1Q0NFFVR25DVjd5V1lpUS1NR3Z1VXczajVLNzZWb19qMlBUZ3I2bVA3Z3MtaGhWVXliVG1FMXc?oc=5",
+  "names": [],
+  "one_line": "Fans spot a Titanic star enjoying Hilary Duff's holiday show.",
+  "recent": [
+   {
+    "published": "2026-12-05T21:05:48+00:00",
+    "source": "EntertainmentNow",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "EntertainmentNow"
+  ],
+  "title": "Fans Spot ‘Titanic’ Star Sweetly Enjoying Hilary Duff’s Holiday Show",
+  "topic": "Titanic star at concert",
+  "us": true
+ },
  "titanic-stoker-never-boarded": {
   "alerted": null,
   "big_sent": false,
@@ -27312,6 +27345,41 @@
   ],
   "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations",
   "topic": "Western states storm cleanup",
+  "us": true
+ },
+ "weston-missing-girl-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T05:01:05+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-06T05:01:05+00:00",
+  "headlines": [
+   "Search underway for 14-year-old girl reported missing out of Weston"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T05:01:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR20xbmNBLVRweFotdFlPdmRnWklNa2dkcUdZS2xmMkRiZy1XVmtEV183LXRwdnNNbFdtbGwzeU1zN1QxTWdhQTZVZkJMMzNtVkpaVDRzeWR3ZjM4dUlRZXB6cmdGRHZNc0RrZjEtZW5pRzJ4czlwOFVaMmNldXVIaWpGRDVOOUo1cEI3XzVXMXlqR0lBUmpzbWpBeTIxM1lTNXpaNm5pQnpyMkx6RzJHY3Zn?oc=5",
+   "published": "2026-12-05T21:59:07+00:00",
+   "title": "Search underway for 14-year-old girl reported missing out of Weston"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR20xbmNBLVRweFotdFlPdmRnWklNa2dkcUdZS2xmMkRiZy1XVmtEV183LXRwdnNNbFdtbGwzeU1zN1QxTWdhQTZVZkJMMzNtVkpaVDRzeWR3ZjM4dUlRZXB6cmdGRHZNc0RrZjEtZW5pRzJ4czlwOFVaMmNldXVIaWpGRDVOOUo1cEI3XzVXMXlqR0lBUmpzbWpBeTIxM1lTNXpaNm5pQnpyMkx6RzJHY3Zn?oc=5",
+  "names": [],
+  "one_line": "A search is underway for a 14-year-old girl reported missing out of Weston.",
+  "recent": [
+   {
+    "published": "2026-12-05T21:59:07+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Search underway for 14-year-old girl reported missing out of Weston",
+  "topic": "Search for missing girl",
   "us": true
  },
  "wexford-river-car-rescue": {

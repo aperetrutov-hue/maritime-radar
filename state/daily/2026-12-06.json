@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -69,6 +69,11 @@
    "conf": 90,
    "reason": "The ship is a seized Russian tanker part of the shadow fleet evading international sanctions related to the war in Ukraine.",
    "title": "Seized Russian tanker carrying 700,000 barrels of oil sparks council 'environmental disaster' warning"
+  },
+  {
+   "conf": 90,
+   "reason": "US-Iran geopolitical conflict and tensions",
+   "title": "US-Iran war: Iranian prez says Tehran open to talks but won't submit to coercion"
   }
  ],
  "items": [
@@ -484,6 +489,20 @@
    "story": "charter-boat-capsizes-south-coast",
    "title": "Two killed, six rescued after charter boat capsizes",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "weston-missing-girl-search",
+   "title": "Search underway for 14-year-old girl reported missing out of Weston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-star-hilary-duff-concert",
+   "title": "Fans Spot ‘Titanic’ Star Sweetly Enjoying Hilary Duff’s Holiday Show",
+   "us": true
   }
  ],
  "morning_sent": false,
