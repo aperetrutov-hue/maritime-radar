@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -581,6 +581,19 @@
    "story": "nakkapalli-road-accident",
    "title": "Three killed, seven injured in a road accident at Nakkapalli",
    "us": false
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [
+    "autoevolution",
+    "LOOSE CANNON | Peter Swanson",
+    "The Sun"
+   ],
+   "known_before_video": false,
+   "news_lead_hours": 509,
+   "story": "yt-final-maib-report-on-bayesian-superyacht",
+   "video": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News"
   }
  ],
  "morning_sent": true,
