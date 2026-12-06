@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 62,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -210,6 +210,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?"
+  },
+  {
+   "conf": 85,
+   "reason": "Cancellation of a cruise trip to Dubai due to the Middle East armed conflict situation.",
+   "title": "Major cruise line cancels 2027 trip to Dubai over ‘situation in the Middle East’"
   }
  ],
  "items": [
@@ -1360,6 +1365,13 @@
    "story": "royal-caribbean-passenger-overboard-footage",
    "title": "CCTV mystery as cruise passenger vanishes",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "chinese-submersible-kuril-trench",
+   "title": "In 2024, a Chinese submersible dived more than 30,000 feet into the Kuril Trench in the Pacific. Its crew found thousands of tube worms living on methane instead of sunlight",
+   "us": false
   }
  ],
  "learned": [
