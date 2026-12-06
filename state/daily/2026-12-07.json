@@ -1,6 +1,14 @@
 {
- "ai_calls": 1,
- "alerts": [],
+ "ai_calls": 2,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "time": "2026-12-06T23:13:14+00:00",
+   "title": "Man goes to cruise room, never seen again",
+   "topic": "Cruise passenger missing"
+  }
+ ],
  "blocked": [
   {
    "conf": 100,
@@ -11,6 +19,16 @@
    "conf": 100,
    "reason": "U.S. forces disable Iran-linked tanker attempting to run naval blockade.",
    "title": "U.S. Forces Disable Iran-Linked Tanker in Gulf of Oman"
+  },
+  {
+   "conf": 75,
+   "reason": "Russian shadow fleet tanker risk in British waters linked to sanctions and Ukraine war context",
+   "title": "Fears grow that Russian tanker could leak oil in British waters"
+  },
+  {
+   "conf": 95,
+   "reason": "Armed coast guard vessel attack and confrontation in contested territorial waters",
+   "title": "China Coast Guard Water-Cannons a Philippine Cutter off Luzon"
   }
  ],
  "items": [
@@ -41,6 +59,55 @@
    "story": "north-texas-tornado-december-2026",
    "title": "Viewer video captures tornado near Wichita Falls, Texas",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "Man goes to cruise room, never seen again",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "bayesian-superyacht",
+   "title": "How air pockets may offer a fighting chance to those on board sunken Bayesian yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "former-alabama-qb-michigan-commentary",
+   "title": "Early Week 13 fantasy fallout: Titanic effort for Carnell Tate; Rome keeps burning defenses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "southern-england-fossil-discovery",
+   "title": "A fossil hunter walking a beach in southern England picked up the tip of a giant snout. The rest of the skull, about 6.5 feet long and 150 million years old, was in the cliff above",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pedestrian-killed-chicago-collision",
+   "title": "Pedestrian Killed in Early Morning Chicago (IL) Collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "vietnam-fishing-boat-sinks-crew-saved",
+   "title": "Fishing boat sinks at sea, 16 crew members brought ashore safely.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Preparatory work resumed on overturned Med Emre",
+   "us": false
   }
  ],
  "morning_sent": false,
