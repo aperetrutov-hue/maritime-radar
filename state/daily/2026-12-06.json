@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 55,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1164,6 +1164,41 @@
    "score": 20,
    "story": "boston-cruise-port-parking-guide",
    "title": "Boston Cruise Port Parking: Official Lot, Prices and Options",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cozumel-crocodile-attack",
+   "title": "Crocodile attacks tourist near popular Mexican resort as crowd hurls chairs",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "jajpur-tanker-motorcycle-collision",
+   "title": "Couple killed as oil tanker hit motorcycle in Jajpur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Med Emre secured in Cartagena after tow from Ibiza",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "savannah-firefighter-missing-at-sea",
+   "title": "Family Mourns Savannah Firefighter Lost on Thanksgiving Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "county-road-dui-crash",
+   "title": "DUI suspect jailed after crashing into guardrail on County Road 462",
    "us": true
   }
  ],
