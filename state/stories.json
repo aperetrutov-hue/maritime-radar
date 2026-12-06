@@ -908,24 +908,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T09:32:05+00:00",
+  "brk_at": "2026-12-06T12:16:09+00:00",
   "brk_score": 20,
   "eff": 15,
   "first_seen": "2026-12-06T02:55:32+00:00",
   "headlines": [
-   "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times",
-   "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli",
-   "Three killed, seven injured as petrol tanker crashes into parked bus in Andhra Pradesh",
-   "3 killed, 7 injured as petrol tanker rams parked bus in Andhra Pradesh",
    "3 killed, 7 injured as tanker rams into bus in Andhra’s Anakapalli",
-   "Three killed as petrol tanker hits parked bus in AP"
+   "Three killed as petrol tanker hits parked bus in AP",
+   "Three killed, seven injured as petrol tanker rams into stationary bus in Andhra Pradesh",
+   "Nakkapalli highway accident: why the bus was stopped when the tanker hit",
+   "Three killed, seven injured as tanker rams’ stationary bus in Anakapalli",
+   "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T09:32:05+00:00",
+  "last_seen": "2026-12-06T12:16:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclNSc0ltaGMzMnR3NGNxeGZhYTF0ZHNoMTlnd1QxYVJpX0JHdFRTbW9kVFZvNXY2bFp3eUlDTk9RN21Za1p1SHhuWVZYLUs2ajlELW1rTHB4V2g0cDE3dzkta0g3YU1IWFRjaGhBSlpCbmQ0Wnkwb0lvRk1SSjIxZjNUb1dSN2djS25Rd05SQjdnc2VXaFhpcA?oc=5",
-   "published": "2026-12-06T09:21:57+00:00",
-   "title": "Three killed as petrol tanker hits parked bus in AP"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IQzNSUWduVTlDVkd4THdteS05OWpBaW4wdFplbFVuX2tuUE40N2NrMDhmMWctWjA5SWNSSDZwalA5Y0duT1FnZjZ0TmI3dWswaV9ESENjM19pcmhWX0UxZDBrOE1NQWhCbk1LU3JNQkFxVXY4bVo4?oc=5",
+   "published": "2026-12-06T12:11:26+00:00",
+   "title": "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh"
   },
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkV6dFBGQi1rdUJXUEVlUnpfMmVlVVJRMVRGOVVTUndnQnduZUlBWjJ5WFI0R0JtQ1ZLN3FobU1SbEU5S0Vic0ZCLWZERG10ZUo5NXZFdnBwaUhmYVJxbTZOUDEzVl9DNG1PR2VnSEJEREdyUUJfRUV5QXlXR3RkVHBMUXZhcmkyMTUwYWxhdlAteVVzT0xaTmxVNmxYT2NYZHU3enI1ZE96VmpWMHVzSm5LMWpBMUUyUzFvcUlvc1dWQjJsR2ZsbVI4bjVxenNjRTV3VEV5SGhPWU000gHiAUFVX3lxTE5FN0VmTVRFYldzTFVEeklmTmJobzQtQl9fV3k2Mk11bHNBRTcwR1pySzBrcDJyS3VVbFMzS0RpR1U4SDRDWmZtX1FoZTA0S2lSY0tEOHhxenZER29zWDFXeURfVm51TzF6YlV0N25sSE9vOWJncEdTVHhsbEppNXFQN1RrVmFzbjcxQjA3MGZRdmRzMU1JMjlhNkFkYUZrcUV6UTJ5OEZfOWxDd0pxeXNDZHBEc2lBSHVkSHUxekZKYmNYdnZlZWF1Z3ZJaXV4U1REdUN1V1RCZ3owUXF3WDdBNXc?oc=5",
   "names": [],
@@ -985,6 +985,26 @@
     "published": "2026-12-06T09:21:57+00:00",
     "source": "News Karnataka",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T11:29:38+00:00",
+    "source": "Lokmat Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-06T10:14:00+00:00",
+    "source": "DNP India",
+    "trade": false
+   },
+   {
+    "published": "2026-12-06T09:41:44+00:00",
+    "source": "Munsif News 24x7",
+    "trade": false
+   },
+   {
+    "published": "2026-12-06T12:11:26+00:00",
+    "source": "Daijiworld",
+    "trade": false
    }
   ],
   "score": 20,
@@ -999,7 +1019,11 @@
    "Vartha Bharati",
    "India Today",
    "Deccan Herald",
-   "News Karnataka"
+   "News Karnataka",
+   "Lokmat Times",
+   "DNP India",
+   "Munsif News 24x7",
+   "Daijiworld"
   ],
   "title": "3 killed, 7 injured as petrol tanker rams parked bus in Andhra Pradesh",
   "topic": "Andhra Pradesh tanker bus collision",
@@ -3955,21 +3979,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 119,
+    "hours": 120,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 150782
+    "views": 150793
    },
    {
     "channel": "Embrace Today",
-    "hours": 46,
+    "hours": 47,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.5,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 52999
+    "views": 53141
    }
   ]
  },
@@ -6030,12 +6054,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 39,
+    "hours": 40,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.7,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 130367
+    "views": 130587
    }
   ]
  },
@@ -7048,6 +7072,39 @@
   "title": "World's First Diesel-To-Electric Retrofit Crew Transfer Vessel Ready For Offshore Wind Work In UK",
   "topic": "Diesel-to-electric crew transfer vessel",
   "us": false
+ },
+ "disney-jonas-brothers-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T12:16:09+00:00",
+  "headlines": [
+   "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T12:16:09+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/disney-welcomes-jonas-brothers-for-two-jonascon-at-sea-sailings/",
+   "published": "2026-12-06T12:00:59+00:00",
+   "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/disney-welcomes-jonas-brothers-for-two-jonascon-at-sea-sailings/",
+  "names": [],
+  "one_line": "Disney Cruise Line announced themed Bahamian sailings featuring the Jonas Brothers for summer 2027.",
+  "recent": [
+   {
+    "published": "2026-12-06T12:00:59+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings",
+  "topic": "Disney Jonas Brothers sailings",
+  "us": true
  },
  "disney-treasure-europe-2028": {
   "alerted": null,
@@ -9816,21 +9873,21 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 230,
+    "hours": 231,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
     "title": "French Navy Catches Narco Sub — Then Makes a Discovery Nobody Expected | Marine News Ep671",
-    "views": 257792
+    "views": 257795
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 183,
+    "hours": 184,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 47.1,
+    "ratio": 47.2,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 155184
+    "views": 155657
    }
   ]
  },
@@ -12725,12 +12782,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 165,
+    "hours": 166,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 275223
+    "views": 275487
    }
   ]
  },
@@ -21630,12 +21687,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 111,
+    "hours": 112,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.7,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 133156
+    "views": 133216
    }
   ]
  },
@@ -22900,12 +22957,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 215,
+    "hours": 216,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 297725
+    "views": 297966
    }
   ]
  },
@@ -24982,6 +25039,39 @@
   "topic": "Tennessee jail kitchen explosion",
   "us": true
  },
+ "terra-nova-antarctic-season": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T12:16:09+00:00",
+  "headlines": [
+   "Terra Nova Expeditions Opens Antarctic Season"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T12:16:09+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-expeditions-opens-antarctic-season/",
+   "published": "2026-12-06T11:58:07+00:00",
+   "title": "Terra Nova Expeditions Opens Antarctic Season"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-expeditions-opens-antarctic-season/",
+  "names": [],
+  "one_line": "Terra Nova Expeditions has kicked off its inaugural Antarctic season with guests boarding in Ushuaia.",
+  "recent": [
+   {
+    "published": "2026-12-06T11:58:07+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Terra Nova Expeditions Opens Antarctic Season",
+  "topic": "Antarctic cruise season opening",
+  "us": false
+ },
  "texas-home-plane-crash": {
   "alerted": null,
   "big_sent": false,
@@ -26385,6 +26475,39 @@
   "title": "Federal grand jury charges Tyler man with murder in wife’s cruise ship death",
   "topic": "Cruise ship death indictment",
   "us": true
+ },
+ "tyson-fury-anthony-joshua-prediction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T12:16:09+00:00",
+  "headlines": [
+   "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T12:16:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5wbFliY20wVVEtSHNfTmtvazEyc2ZuVE9tOVpzckxhZ3d0dk9Tb1hUQWRaVWszN185eVYtSUFBT1JpNURDdHpnUjEzQ3lVNWMtUVcyZE02bURiSXViSThXWmhrenVVb2tzU0pwMXdmTU01a29nS2x4MWxWX1FXTlQtM3pWM01hZGFMUw?oc=5",
+   "published": "2026-12-06T11:22:30+00:00",
+   "title": "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5wbFliY20wVVEtSHNfTmtvazEyc2ZuVE9tOVpzckxhZ3d0dk9Tb1hUQWRaVWszN185eVYtSUFBT1JpNURDdHpnUjEzQ3lVNWMtUVcyZE02bURiSXViSThXWmhrenVVb2tzU0pwMXdmTU01a29nS2x4MWxWX1FXTlQtM3pWM01hZGFMUw?oc=5",
+  "names": [],
+  "one_line": "Carl Frampton provides his knockout prediction for the boxing match between Tyson Fury and Anthony Joshua.",
+  "recent": [
+   {
+    "published": "2026-12-06T11:22:30+00:00",
+    "source": "Yahoo Sports",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Yahoo Sports"
+  ],
+  "title": "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction",
+  "topic": "boxing match prediction",
+  "us": false
  },
  "uber-driver-murder-vigil": {
   "alerted": null,
@@ -28814,12 +28937,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 21,
+    "hours": 22,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 3.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 57824
+    "views": 58610
    }
   ]
  },
@@ -28847,12 +28970,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 22,
+    "hours": 23,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 6.9,
+    "ratio": 7.1,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 22708
+    "views": 23406
    }
   ]
  },
@@ -28893,30 +29016,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 117,
+    "hours": 118,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 5.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 93006
+    "views": 93239
    },
    {
     "channel": "Unreal Zone",
-    "hours": 69,
+    "hours": 70,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
-    "ratio": 2.7,
+    "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 51143
+    "views": 51191
    },
    {
     "channel": "Unreal Zone",
-    "hours": 44,
+    "hours": 45,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 28598
+    "views": 28726
    }
   ]
  },
@@ -28942,12 +29065,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 89,
+    "hours": 90,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 3.6,
+    "ratio": 3.7,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 174444
+    "views": 175980
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 41,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -827,6 +827,55 @@
    "story": "eureka-santa-boat-arrival",
    "title": "Santa Came to Eureka by Boat, and So Did the Grinch",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed, seven injured as petrol tanker rams into stationary bus in Andhra Pradesh",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Nakkapalli highway accident: why the bus was stopped when the tanker hit",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed, seven injured as tanker rams’ stationary bus in Anakapalli",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tyson-fury-anthony-joshua-prediction",
+   "title": "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "disney-jonas-brothers-cruise",
+   "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "terra-nova-antarctic-season",
+   "title": "Terra Nova Expeditions Opens Antarctic Season",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh",
+   "us": false
   }
  ],
  "learned": [
