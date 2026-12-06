@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 38,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -131,6 +131,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says tanker caught fire after mine collision in Hormuz — Anadolu"
   }
  ],
  "items": [
@@ -770,6 +775,20 @@
    "story": "godzilla-megamullion-geological-site",
    "title": "Godzilla Megamullion Named Geological Heritage Site",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "beed-tanker-oil-theft",
+   "title": "Beed: Tanker Accident Staged To Steal Oil Worth ₹30 Lakh",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-doris-miller-keel-laying",
+   "title": "Future USS Doris Miller reaches major construction milestone in Newport News",
+   "us": true
   }
  ],
  "learned": [
