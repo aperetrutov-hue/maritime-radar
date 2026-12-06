@@ -18349,6 +18349,41 @@
   "topic": "Torghatten Nord ferry sea trials",
   "us": false
  },
+ "pahoa-road-traffic-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T02:45:51+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-06T02:45:51+00:00",
+  "headlines": [
+   "Pāhoa man found unresponsive lying on roadway following traffic collision in Puna"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T02:45:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm9CX0t1aGl6MkNmVW5JQlU5Y1NMMWdaR0JBS2c2SWVyQnktOW1BMGY1blFVekJQWHJ2dkpTaGVaYnVyZlVnYWppa0pNb2kxSVhpQjNJSVcwZjY0Smt3Q3JJQTdZN2tHUk8zczdPZjVVNWNCejRzTlgzTTdmYjFHU3JxczEtRS1vSUtEaW5vSkw1V3RwQV9nNlJXY1J5WmNQeXdrZVNqaE5SemFsQkxPT2xIQWdWdS03S18tdGhlYV9RaURs?oc=5",
+   "published": "2026-12-05T21:16:56+00:00",
+   "title": "Pāhoa man found unresponsive lying on roadway following traffic collision in Puna"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm9CX0t1aGl6MkNmVW5JQlU5Y1NMMWdaR0JBS2c2SWVyQnktOW1BMGY1blFVekJQWHJ2dkpTaGVaYnVyZlVnYWppa0pNb2kxSVhpQjNJSVcwZjY0Smt3Q3JJQTdZN2tHUk8zczdPZjVVNWNCejRzTlgzTTdmYjFHU3JxczEtRS1vSUtEaW5vSkw1V3RwQV9nNlJXY1J5WmNQeXdrZVNqaE5SemFsQkxPT2xIQWdWdS03S18tdGhlYV9RaURs?oc=5",
+  "names": [],
+  "one_line": "A Pāhoa man was found unresponsive on a roadway following a traffic collision in Puna.",
+  "recent": [
+   {
+    "published": "2026-12-05T21:16:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Pāhoa man found unresponsive lying on roadway following traffic collision in Puna",
+  "topic": "Puna road traffic collision",
+  "us": true
+ },
  "palawan-boat-capsized-rescue": {
   "alerted": null,
   "big_sent": false,

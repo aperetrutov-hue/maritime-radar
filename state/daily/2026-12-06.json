@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -44,6 +44,11 @@
    "conf": 90,
    "reason": "US military strikes and armed operations against alleged drug boats in maritime zones are classified as war-related per instructions.",
    "title": "$144 Million Cocaine Bust Caught on Camera as U.S. Coast Guard Opens Fire on Drug Traffickers (Video)"
+  },
+  {
+   "conf": 85,
+   "reason": "Satellite imagery reveals a new Chinese military warship design, tied to regional naval buildup and tensions.",
+   "title": "Satellite images reveal China's new triple-hulled warship."
   }
  ],
  "items": [
@@ -326,6 +331,13 @@
    "story": "morbi-car-tanker-collision",
    "title": "Couple killed, son injured as tanker rams bike",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pahoa-road-traffic-collision",
+   "title": "Pāhoa man found unresponsive lying on roadway following traffic collision in Puna",
+   "us": true
   }
  ],
  "morning_sent": false,
