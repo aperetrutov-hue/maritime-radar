@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -304,6 +304,27 @@
    "score": 45,
    "story": "lam-dong-fishing-boat-sinks",
    "title": "Six crew members were rescued in time after a vessel sank off the coast of Lam Dong province.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton tanker towed upside down for 190 miles across the Mediterranean is now tied up in a Spanish port with only its keel showing and its superstructure hanging about 100 feet down, and 150 technicians have until Christmas to pull 2.1 million gallons",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 92,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "morbi-car-tanker-collision",
+   "title": "Couple killed, son injured as tanker rams bike",
    "us": false
   }
  ],
