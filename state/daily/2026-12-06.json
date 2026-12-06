@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -523,6 +523,13 @@
    "score": 25,
    "story": "hong-kong-ferry-birth-reunion",
    "title": "‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed in bus-tanker collision in Anakapalli",
    "us": false
   }
  ],
