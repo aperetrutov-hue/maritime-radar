@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -188,6 +188,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Claims to Have Captured a Saronic Corsair Sea Drone"
+  },
+  {
+   "conf": 95,
+   "reason": "Sabotage of a Russian ship linked to North Korea nuclear technology transport.",
+   "title": "NATO member sabotaged Russian ship carrying nuclear technology to North Korea"
   }
  ],
  "items": [
@@ -1226,6 +1231,55 @@
    "story": "burnley-preston-football-match",
    "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "australian-open-tennis",
+   "title": "Australian Open Final Round Highlights",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 48,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iranian Fishermen Blame Port Authorities for Shipwreck Deaths",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-lock-secret-code",
+   "title": "Padlock from 16th-Century Shipwreck Unlocked Using CT Scans",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Upside-Down Med Emre Tanker Must Be Cut and Stabilized to Reach Cartagena Quay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "return-of-titanic-akiss",
+   "title": "The Return of Titanic: Ten years later, Adjeley-Bi Darku returns home to AKISSS",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sheffield-united-west-ham-draw",
+   "title": "Ten-Man Sheffield United Hold West Ham to Dramatic Draw Amid Controversy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "hauppauge-two-vehicle-crash",
+   "title": "Driver Killed in Two-Vehicle Crash in Hauppauge",
+   "us": true
   }
  ],
  "learned": [
