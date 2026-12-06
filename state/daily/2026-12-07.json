@@ -1,14 +1,48 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US hits gas carrier to enforce Iran blockade in tit-for-tat strikes east of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "U.S. forces disable Iran-linked tanker attempting to run naval blockade.",
+   "title": "U.S. Forces Disable Iran-Linked Tanker in Gulf of Oman"
   }
  ],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "celebrity-cruise-ships-by-size",
+   "title": "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "multiple-tornadoes-sweep-south",
+   "title": "Multiple tornadoes sweep across the south damaging homes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "phoenix-firefighters-rescue-truck-wash",
+   "title": "Driver ticketed after Phoenix firefighters rescue 4 from truck stuck in rapidly flowing wash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "north-texas-tornado-december-2026",
+   "title": "Viewer video captures tornado near Wichita Falls, Texas",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }

@@ -4486,6 +4486,39 @@
   "topic": "Cedar Rapids road crash",
   "us": true
  },
+ "celebrity-cruise-ships-by-size": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T22:34:36+00:00",
+  "headlines": [
+   "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T22:34:36+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/celebrity-cruise-ships-by-size/145035",
+   "published": "2026-12-06T22:24:24+00:00",
+   "title": "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest"
+  },
+  "link": "https://www.cruisehive.com/celebrity-cruise-ships-by-size/145035",
+  "names": [],
+  "one_line": "A size and capacity ranking of all 15 Celebrity cruise ships from largest to smallest.",
+  "recent": [
+   {
+    "published": "2026-12-06T22:24:24+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest",
+  "topic": "Celebrity cruise ships size ranking",
+  "us": true
+ },
  "celestyal-discovery-tarragona-cruises": {
   "alerted": null,
   "big_sent": false,
@@ -17978,6 +18011,33 @@
   "topic": "MTG card game guide",
   "us": false
  },
+ "multiple-tornadoes-sweep-south": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-06T22:34:36+00:00",
+  "headlines": [
+   "Multiple tornadoes sweep across the south damaging homes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T22:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3duVU5JTnhmaFFLN3Y5bkRNYm9LWERpZkRNbHd4U1EzNTFuTHJ6Ujc4d3l2cDRWbmhiTDhzVWFRRWJTSmVtYnJPRjRNYXdBSGVJZ2NsajhBRGpNUzhmZklmQTBtdjNibTBnQmpDRW5BQ0RhMWxrQVh6VFFITnE4S2VsX1hsRkJGOHBZYk5RcGlLbzl4dEljMHdGOUNXdHJqd2ZnTnFTUEdZbjFwWnYtWlR6NnE?oc=5",
+   "published": "2026-12-06T05:41:16+00:00",
+   "title": "Multiple tornadoes sweep across the south damaging homes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3duVU5JTnhmaFFLN3Y5bkRNYm9LWERpZkRNbHd4U1EzNTFuTHJ6Ujc4d3l2cDRWbmhiTDhzVWFRRWJTSmVtYnJPRjRNYXdBSGVJZ2NsajhBRGpNUzhmZklmQTBtdjNibTBnQmpDRW5BQ0RhMWxrQVh6VFFITnE4S2VsX1hsRkJGOHBZYk5RcGlLbzl4dEljMHdGOUNXdHJqd2ZnTnFTUEdZbjFwWnYtWlR6NnE?oc=5",
+  "names": [],
+  "one_line": "Multiple tornadoes sweep across the southern US damaging homes.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Multiple tornadoes sweep across the south damaging homes",
+  "topic": "Multiple tornadoes sweep the south",
+  "us": true
+ },
  "mumbai-electric-flying-ferry": {
   "alerted": null,
   "big_sent": false,
@@ -18658,18 +18718,19 @@
   "brk_score": 15,
   "first_seen": "2026-12-06T20:29:04+00:00",
   "headlines": [
-   "Multiple Homes Damaged by Tornado in North Texas"
+   "Multiple Homes Damaged by Tornado in North Texas",
+   "Viewer video captures tornado near Wichita Falls, Texas"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T20:29:04+00:00",
+  "last_seen": "2026-12-06T22:34:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVndVZzdWZ1dmdFhRVWpoNEVEQTRBUHJCZmdESTZMb3dKTkZFalNja2tPLXVJUkQ4MmhydFh5XzhlWGxKN2dFV3Qtall3RmhEd1FfSW9NcTdXSldDR192aHBOZC1pWW0xWkNGQVFqYTFLcnBiS0VKTTRnZGFUR2tOaUpqVzd1bjZWeGRMNWdBVzRRSVM3ZDdQWHc0OF84Slp2b2hOWGIwaF8xLWVtR01peUd2TnlOLUNEZUhaaFpGZw?oc=5",
    "published": "2026-12-06T19:03:57+00:00",
    "title": "Multiple Homes Damaged by Tornado in North Texas"
   },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVndVZzdWZ1dmdFhRVWpoNEVEQTRBUHJCZmdESTZMb3dKTkZFalNja2tPLXVJUkQ4MmhydFh5XzhlWGxKN2dFV3Qtall3RmhEd1FfSW9NcTdXSldDR192aHBOZC1pWW0xWkNGQVFqYTFLcnBiS0VKTTRnZGFUR2tOaUpqVzd1bjZWeGRMNWdBVzRRSVM3ZDdQWHc0OF84Slp2b2hOWGIwaF8xLWVtR01peUd2TnlOLUNEZUhaaFpGZw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1Z3cmNfcTJ6eWZOLWJNVkcyT3RraU5BR0VFVDhwSVpRUmlWbXF4bXFNb2c0TmVNeXlRNWVsYmVEZFlTZGo1VlVoQ3NJYXgtVXFTRktkdC1BUE9MeDBrM3Q2dl9rUnRlcV9MZUxqNUpod050NHNoZnRCMHhLUG13OTQ5VEtFc1NzM1N0ZFFFYTRZRmY0WXNLMkdVdHNKTWpWU0xOaHl4b0E1UQ?oc=5",
   "names": [],
-  "one_line": "Multiple homes are damaged following a tornado strike in North Texas.",
+  "one_line": "Viewer video captures a tornado near Wichita Falls, Texas.",
   "recent": [
    {
     "published": "2026-12-06T19:03:57+00:00",
@@ -18677,11 +18738,11 @@
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Multiple Homes Damaged by Tornado in North Texas",
+  "title": "Viewer video captures tornado near Wichita Falls, Texas",
   "topic": "North Texas tornado damage",
   "us": true
  },
@@ -21084,6 +21145,33 @@
   ],
   "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more",
   "topic": "Philadelphia pickpocket ring suspects",
+  "us": true
+ },
+ "phoenix-firefighters-rescue-truck-wash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-06T22:34:36+00:00",
+  "headlines": [
+   "Driver ticketed after Phoenix firefighters rescue 4 from truck stuck in rapidly flowing wash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T22:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDdPMEVvWmNMcFE5aVVYSTJXdnVsbEtDeURWWVh4MmV6WGQ3V1AtdFlSTUdiekxHUjg0X255SVdnRF9BMnRDWkN6SklnanlYOGtzb2RGMll5U3lvejQ3TlktbmpsdW93X3NSV2d0azZvVmNKTWQ1TXJQU2ZidGlPUFYwbnU5RC1mTnVrTVIyWk4zdzQ2eEV6U3hMWUlkbTVxeEFIVS14Z3htYWdONXh5a2FSUmk2OWJsOEtjYlVrR1BDajZTcEkxNXYzZ2poNksyTmtEc3hma0ZabWZhOGdDZg?oc=5",
+   "published": "2026-12-06T02:49:45+00:00",
+   "title": "Driver ticketed after Phoenix firefighters rescue 4 from truck stuck in rapidly flowing wash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDdPMEVvWmNMcFE5aVVYSTJXdnVsbEtDeURWWVh4MmV6WGQ3V1AtdFlSTUdiekxHUjg0X255SVdnRF9BMnRDWkN6SklnanlYOGtzb2RGMll5U3lvejQ3TlktbmpsdW93X3NSV2d0azZvVmNKTWQ1TXJQU2ZidGlPUFYwbnU5RC1mTnVrTVIyWk4zdzQ2eEV6U3hMWUlkbTVxeEFIVS14Z3htYWdONXh5a2FSUmk2OWJsOEtjYlVrR1BDajZTcEkxNXYzZ2poNksyTmtEc3hma0ZabWZhOGdDZg?oc=5",
+  "names": [],
+  "one_line": "Phoenix firefighters rescue four people from a truck stuck in a rapidly flowing wash.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver ticketed after Phoenix firefighters rescue 4 from truck stuck in rapidly flowing wash",
+  "topic": "Phoenix firefighters rescue truck from wash",
   "us": true
  },
  "pike-county-scooter-crash": {
