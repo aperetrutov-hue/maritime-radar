@@ -1481,6 +1481,39 @@
   "topic": "Australia-China Antarctic logistics pact",
   "us": false
  },
+ "australian-electric-ferry-rio-de-la-plata": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T13:33:41+00:00",
+  "headlines": [
+   "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T13:33:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZnlCWEJqa2xLV1FDZWVsNlFHMEkxdjRVU3RnLXB2RU1GNFExVzUwN2hhNFBPWVRhN2hOQ2ZJQ2tXNlB0LWtuTUtfOVlBaG1NQ3Q5c2dQeDlwSGN0?oc=5",
+   "published": "2026-12-06T09:00:15+00:00",
+   "title": "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZnlCWEJqa2xLV1FDZWVsNlFHMEkxdjRVU3RnLXB2RU1GNFExVzUwN2hhNFBPWVRhN2hOQ2ZJQ2tXNlB0LWtuTUtfOVlBaG1NQ3Q5c2dQeDlwSGN0?oc=5",
+  "names": [],
+  "one_line": "A large electric ferry designed in Australia has arrived in the Río de la Plata.",
+  "recent": [
+   {
+    "published": "2026-12-06T09:00:15+00:00",
+    "source": "YouTube",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "YouTube"
+  ],
+  "title": "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship",
+  "topic": "Large electric ferry delivery",
+  "us": false
+ },
  "autadewadi-lake-tanker-dumping": {
   "alerted": null,
   "big_sent": false,
@@ -9149,52 +9182,32 @@
   "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-05T15:29:25+00:00",
+  "brk_at": "2026-12-06T13:33:41+00:00",
   "brk_score": 78,
   "eff": 77,
   "first_seen": "2026-12-04T14:48:25+00:00",
   "headlines": [
-   "Diners ‘abandon ship’ as kitchen at floating London restaurant sinks",
    "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune",
    "Floating cheese restaurant sinks during lunch service while staff play Titanic theme tune",
    "Diners ‘abandon ship’ after popular floating restaurant begins to sink",
    "Diners abandon ship after it began to sink 'like Titanic'",
-   "Diners evacuated as kitchen at floating Paddington restaurant sinks"
+   "Diners evacuated as kitchen at floating Paddington restaurant sinks",
+   "Paddington floating restaurant goes 'down like Titanic' as chef plays Celine Dion soundtrack"
   ],
   "hot": "floating-restaurant-kitchen-sinks",
-  "last_seen": "2026-12-05T17:06:00+00:00",
+  "last_seen": "2026-12-06T13:33:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY21SczRNN1Jhb1lBaC1NNDhOQ1FBNzJpbV8xSDNPY2xPc21feWNfS2YxbG5hb196V3ZDenU0cVc4aWJfM29jMkdId2d1TF92RGVyVElSanZnaXdRbFRBal9rNjNPWXhLXzlabm9UUTl1NElVcUNjQy02cGh0MktCY3V6QmxmYnI2ZVVFSFJvUQ?oc=5",
-   "published": "2026-12-05T12:15:22+00:00",
-   "title": "Floating cheese restaurant sinks during lunch service while staff play Titanic theme tune"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1VUcFFPOU9Qb2NnSEJVTkJWY3Q5cUJ0WTNleFpnUXkzT1QtR24tcm12YkFRM3F2bElIM1NTMF80NjVUdjJsSjBFM1hDbVQ4clF5MlJIeEZnRHVBVmdaQ1AwSG1rdlg3cnRfNmpsWHdRMXhLMVA5cjBZQnBTM3pyV21xTmpRSDFm?oc=5",
+   "published": "2026-12-06T12:54:06+00:00",
+   "title": "Paddington floating restaurant goes 'down like Titanic' as chef plays Celine Dion soundtrack"
   },
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXRkamZxbG5jR1oyWmVpVkhQZjJrbllXd0dhbEdOVEw0RElGUC1BQlIzcEwzWUtYREF6bXZjZm1Fcjh5dUtwZ01GamNwMnpVMWo4SHJYcXBrYk4ydUJ4MGZ1RE5nc05yUm5CNkk0ZlNjMG1VTXpVTFJOZzJDSktiS1hUa0x1X25QRzZOR0VidFE3aXhWdUI4aTJjT1lVNGJzcm9pREhXQUHSAbwBQVVfeXFMTVhtcHhfR0syYWpFUzc3ZHB1aWxQNWdwUjNJMzJMYmx5djdPXzRGSTBhS0xWOWRPZVdkTmU5SVE5UF90blQzamZKMDNhSGJjX1oyajc0RUlWUUZxeGl0d0VFZDVreVJ3akpKRHowUmpQak5jTmRPeGpwX1J1MnZMTEFreWxOc1l1SDc3M2RyUlpfMk5VdjU4M3VMTmxWb0pZNG5UUk1CRWhXbnlmeEVHY1BWUDFQSGMxaHItRXE?oc=5",
   "names": [],
   "one_line": "Diners had to evacuate as a popular floating restaurant began to sink.",
   "recent": [
    {
-    "published": "2026-12-05T09:00:18+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T09:40:00+00:00",
-    "source": "The Mirror",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T12:15:22+00:00",
-    "source": "LBC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T12:15:22+00:00",
-    "source": "LBC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T09:00:18+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-06T12:54:06+00:00",
+    "source": "Yahoo News UK",
     "trade": false
    }
   ],
@@ -9210,7 +9223,8 @@
    "LBC",
    "AL.com",
    "NewsBreak: Local News & Alerts",
-   "London Evening Standard"
+   "London Evening Standard",
+   "Yahoo News UK"
   ],
   "title": "Diners ‘abandon ship’ after popular floating restaurant begins to sink",
   "topic": "Floating restaurant kitchen sinks",
@@ -22989,6 +23003,39 @@
   ],
   "title": "PortXchange Warns of Patchwork of Shipping Rules After COP31 Collapse",
   "topic": "Shipping rules after COP31",
+  "us": false
+ },
+ "shipwreck-artifact-recovery-expedition": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T13:33:41+00:00",
+  "headlines": [
+   "Divers Recovered 70 Artifacts From One of the World's Best-Preserved Shipwrecks in Just Five Dives, but Over 100,000 Objects Are Still Down There"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T13:33:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGFHZWNybXZBZUN0NTRNOGZlbUJXT3haUVhGVDFWU2RBcHVLZ2psc0I0OXVhSmtRaVdsNjB6UHotLXUwbWEyQW9mV1U4TUpoN01fNjFoVHBOMVB0aXZ2YlM1VmU2MWxVamlaTWpPaGJGSXhKN1I2Y3V2WFJya2ZfclhfWGI4cTlmNV9MdXVhSQ?oc=5",
+   "published": "2026-12-06T12:45:00+00:00",
+   "title": "Divers Recovered 70 Artifacts From One of the World's Best-Preserved Shipwrecks in Just Five Dives, but Over 100,000 Objects Are Still Down There"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGFHZWNybXZBZUN0NTRNOGZlbUJXT3haUVhGVDFWU2RBcHVLZ2psc0I0OXVhSmtRaVdsNjB6UHotLXUwbWEyQW9mV1U4TUpoN01fNjFoVHBOMVB0aXZ2YlM1VmU2MWxVamlaTWpPaGJGSXhKN1I2Y3V2WFJya2ZfclhfWGI4cTlmNV9MdXVhSQ?oc=5",
+  "names": [],
+  "one_line": "Divers recovered dozens of artifacts from a well-preserved ancient shipwreck.",
+  "recent": [
+   {
+    "published": "2026-12-06T12:45:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The Daily Galaxy"
+  ],
+  "title": "Divers Recovered 70 Artifacts From One of the World's Best-Preserved Shipwrecks in Just Five Dives, but Over 100,000 Objects Are Still Down There",
+  "topic": "Divers recover shipwreck artifacts",
   "us": false
  },
  "shipwreck-lock-secret-code": {

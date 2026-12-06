@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -885,6 +885,27 @@
    "score": 15,
    "story": "andhra-pradesh-tanker-bus-collision",
    "title": "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "australian-electric-ferry-rio-de-la-plata",
+   "title": "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "floating-restaurant-kitchen-sinks",
+   "title": "Paddington floating restaurant goes 'down like Titanic' as chef plays Celine Dion soundtrack",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-artifact-recovery-expedition",
+   "title": "Divers Recovered 70 Artifacts From One of the World's Best-Preserved Shipwrecks in Just Five Dives, but Over 100,000 Objects Are Still Down There",
    "us": false
   }
  ],
