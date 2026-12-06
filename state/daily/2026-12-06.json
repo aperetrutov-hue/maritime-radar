@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -921,6 +921,27 @@
    "story": "medieval-chainmail-royal-shipwreck",
    "title": "Divers recover 500-year-old armor linked to elite medieval 'SEAL team' from doomed warship",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "peoria-tornado-december-2026",
+   "title": "Tornado confirmed in Peoria with wind speed 80 mph during Wed🌟 #peoria #peoriaaz #arizona #omg #nationalweatherservice #usa",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hong-kong-squash-open-2026",
+   "title": "El Sherbini hits back to win Hong Kong squash thriller, as Asal extends reign",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fujian-highway-tunnel-truck-fire",
+   "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+   "us": false
   }
  ],
  "learned": [
