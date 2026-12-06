@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1331,6 +1331,34 @@
    "score": 10,
    "story": "pedestrian-truck-collision-investigation",
    "title": "Friday night collision between truck and pedestrians determined to have been accidental",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "chicago-man-damages-uscg-vessel",
+   "title": "A Chicago man was detained after breaking into a Coast Guard cutter in St. Ignace.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "olympia-woman-u-turn-school-bus-crash",
+   "title": "Olympia woman, 81, makes U-turn on NB I-5 and crashes into school bus, WSP says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Cartagena teams inspected Med Emre ahead of planned fuel transfer",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "CCTV mystery as cruise passenger vanishes",
    "us": true
   }
  ],
