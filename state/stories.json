@@ -2764,6 +2764,33 @@
   "topic": "Airport hangar fire",
   "us": true
  },
+ "brazilian-jet-plane-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T23:32:32+00:00",
+  "headlines": [
+   "Bumpy reunion: Brazilian star's jet crashes into ex-wife's plane"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T23:32:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0tpUnctTlEzOTBjYUt0VWhTbTdiQ215WldOZTNpSl9XRVNjUVlqRVVpVFRLR2d1cXBnVUtGMnpDVTdmTkF3dnFLc1JaWWhhT1MxRHZMU3pVd002Ql93RWxNZF8wbWFlMkE5dWNwYkxZclgxekxNYjY5UDFTM1ZDcXp0c2lMRWN2UVAzaEUwRndiczlNZ2NqTmFBRllpNU93YVc2RlBqd2RUWTNZNEpwRWwxYVM1Zw?oc=5",
+   "published": "2026-12-06T01:12:45+00:00",
+   "title": "Bumpy reunion: Brazilian star's jet crashes into ex-wife's plane"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0tpUnctTlEzOTBjYUt0VWhTbTdiQ215WldOZTNpSl9XRVNjUVlqRVVpVFRLR2d1cXBnVUtGMnpDVTdmTkF3dnFLc1JaWWhhT1MxRHZMU3pVd002Ql93RWxNZF8wbWFlMkE5dWNwYkxZclgxekxNYjY5UDFTM1ZDcXp0c2lMRWN2UVAzaEUwRndiczlNZ2NqTmFBRllpNU93YVc2RlBqd2RUWTNZNEpwRWwxYVM1Zw?oc=5",
+  "names": [],
+  "one_line": "An aircraft belonging to a Brazilian star collided with an ex-wife's plane.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Bumpy reunion: Brazilian star's jet crashes into ex-wife's plane",
+  "topic": "Private jet and plane collision",
+  "us": false
+ },
  "breast-cancer-no-lump": {
   "alerted": null,
   "big_sent": false,
@@ -2965,6 +2992,41 @@
   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
   "topic": "Nuclear submarine collides with tanker",
   "us": false
+ },
+ "broadway-bridge-body-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T23:32:32+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-06T23:32:32+00:00",
+  "headlines": [
+   "Second body pulled from water beneath Broadway Bridge in one month"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T23:32:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWx2NmtpOTZGYmd2ck81TTVEX2pPU0pHTnJIQkFWRlhXdFlQeUlNU3VWTzBCdWhTUHloRTZxWVhsR0l1dTRBZktNWTBPU0UzQ3pSYVZvdXhsZlk4Wm9PRnBSakNIa1BhZUVEUEtRUEVyU1VYVHRtT05talFMSGlDVGpkcm9uNW9FVEJUV0pZNllubllRRlNDZU1SVVNrdWVBS3RzMm5PZEUwaUF0ZHVFU3dXYlYzekMtY2dYdlVHSQ?oc=5",
+   "published": "2026-12-06T12:21:00+00:00",
+   "title": "Second body pulled from water beneath Broadway Bridge in one month"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWx2NmtpOTZGYmd2ck81TTVEX2pPU0pHTnJIQkFWRlhXdFlQeUlNU3VWTzBCdWhTUHloRTZxWVhsR0l1dTRBZktNWTBPU0UzQ3pSYVZvdXhsZlk4Wm9PRnBSakNIa1BhZUVEUEtRUEVyU1VYVHRtT05talFMSGlDVGpkcm9uNW9FVEJUV0pZNllubllRRlNDZU1SVVNrdWVBS3RzMm5PZEUwaUF0ZHVFU3dXYlYzekMtY2dYdlVHSQ?oc=5",
+  "names": [],
+  "one_line": "A second body was pulled from the water beneath the Broadway Bridge within one month.",
+  "recent": [
+   {
+    "published": "2026-12-06T12:21:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Second body pulled from water beneath Broadway Bridge in one month",
+  "topic": "Body recovered from water",
+  "us": true
  },
  "broward-animal-cruelty-arrest": {
   "alerted": null,
@@ -7223,6 +7285,41 @@
   "topic": "Dating review and opinions",
   "us": true
  },
+ "dave-pettigrew-christmas-concert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T23:32:32+00:00",
+  "headlines": [
+   "An evening of Christmas worship, stories & songs with Dave Pettigrew"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T23:32:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTDZod0sxMTVadGJESlkwOXE5T3Exc2hMb2U2QXlFRDhrc2tMZGFvbzBRYUxOdjNuN1J0UFJHV3hreHh0bVhPWE1QNXY1WXFTdGwwOXc3SllFc0tWanZWSEV4NGNNc3MwS3g1WGs1ZDVNNHEtZ1FudGQ5RWZaQ0pEOE91OG44RzNzbG11c0JhQkFIZFowa25oa08zWmJBLVRPMTd2YjlhbVhIYW1uc1lMVS05Rkl6UmNwdGRyeUEtckViTDlJdnBfR290UFA2RlIwUWdPdUpnMVNycnFZeVE?oc=5",
+   "published": "2026-12-06T18:13:35+00:00",
+   "title": "An evening of Christmas worship, stories & songs with Dave Pettigrew"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTDZod0sxMTVadGJESlkwOXE5T3Exc2hMb2U2QXlFRDhrc2tMZGFvbzBRYUxOdjNuN1J0UFJHV3hreHh0bVhPWE1QNXY1WXFTdGwwOXc3SllFc0tWanZWSEV4NGNNc3MwS3g1WGs1ZDVNNHEtZ1FudGQ5RWZaQ0pEOE91OG44RzNzbG11c0JhQkFIZFowa25oa08zWmJBLVRPMTd2YjlhbVhIYW1uc1lMVS05Rkl6UmNwdGRyeUEtckViTDlJdnBfR290UFA2RlIwUWdPdUpnMVNycnFZeVE?oc=5",
+  "names": [
+   "Dave Pettigrew"
+  ],
+  "one_line": "An evening of Christmas worship and songs featuring Dave Pettigrew was held.",
+  "recent": [
+   {
+    "published": "2026-12-06T18:13:35+00:00",
+    "source": "Times Union",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Times Union"
+  ],
+  "title": "An evening of Christmas worship, stories & songs with Dave Pettigrew",
+  "topic": "Christmas worship and concert",
+  "us": true
+ },
  "death-row-inmate-update": {
   "alerted": null,
   "big_sent": false,
@@ -10131,19 +10228,21 @@
   "first_seen": "2026-12-06T20:29:04+00:00",
   "headlines": [
    "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’",
-   "Early Week 13 fantasy fallout: Titanic effort for Carnell Tate; Rome keeps burning defenses"
+   "Early Week 13 fantasy fallout: Titanic effort for Carnell Tate; Rome keeps burning defenses",
+   "Alabama Legend A.J. McCarron Calls Out Kalen DeBoer Rumors, Says Michigan Is a 'Sinking Ship'"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T23:13:14+00:00",
+  "last_seen": "2026-12-06T23:32:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkRKaldkZWRlOS14ZnR3UnBoWGY1bm40RlFsRDhROE5JaEJkcjJ3Y1B0N3dwWE1Rc0l0Tkl2MG5SMEZYNXJtQnFRdU9oQ3RVMlotOEtrZ1k0MGJQbEZTa2UzUXVUTVV1d2tiODhfWXNqWVU5M2JGVWVZUGt1M3JMLWpJVDY1aHpSN3k1eUVXRnJxQ0VCTVJISUk3VQ?oc=5",
-   "published": "2026-12-06T22:45:11+00:00",
-   "title": "Early Week 13 fantasy fallout: Titanic effort for Carnell Tate; Rome keeps burning defenses"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEctTC1LbmRIdjJfTHZUWnE0Z3lhbUR6NGZHZG5uOC12SlhGOWk3XzZ1NnU5MTZMUDIyZWJobG5nMTI2OXVDdndoRGhad1d3VmkzdUNmaGp1RmdoMG51YUx2aDF3UThBNHJKSnpwN0djRkdWeEY3N2tzcTlQdzkxN3UySTEzMzhveF9oejloQTR2d3lpT2NQLS1QaTFhd2RJRUNYN0dLUlh0TFBTRGVmeFl2UXBvTVg0MDJGbFRlbnFLM21uVlh3?oc=5",
+   "published": "2026-12-06T23:24:35+00:00",
+   "title": "Alabama Legend A.J. McCarron Calls Out Kalen DeBoer Rumors, Says Michigan Is a 'Sinking Ship'"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWQ2blU0SzhKdWY5cEtkSF9IejhEczY1dVlqaHFKUk5qQjNqaWhvQlFzOEdZdlpuWlpKaWlpX3VvUzFGeDJzSkxob1NwaEdLTnBGbHVDTENmdXFiS1hLSHRBQjNDZVV3UnV1dE1ReGVqdnVaUXhJcjdlM1VPNkgwellLOEdwYnhMMXNnUmlZcjFXWlU0REhxakJn?oc=5",
   "names": [
    "Kalen DeBoer",
-   "Carnell Tate"
+   "Carnell Tate",
+   "A.J. McCarron"
   ],
   "one_line": "A former Alabama quarterback makes critical comments about Kalen DeBoer and the Michigan football program.",
   "recent": [
@@ -10156,12 +10255,18 @@
     "published": "2026-12-06T22:45:11+00:00",
     "source": "The New York Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T23:24:35+00:00",
+    "source": "Bleacher Report",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "Yahoo Sports",
-   "The New York Times"
+   "The New York Times",
+   "Bleacher Report"
   ],
   "title": "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’",
   "topic": "College football commentary",
@@ -13010,6 +13115,33 @@
   "title": "Three killed as trailer rams into bikes on Second Hooghly Bridge; two accidents reported within hours",
   "topic": "Container truck hits vehicles",
   "us": false
+ },
+ "hope-valley-santa-parade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T23:32:32+00:00",
+  "headlines": [
+   "Hope Valley firefighters get festive with annual Santa Parade"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T23:32:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTlONnFqQXdVME9BQjFxRFkzNld4S1hKandtRkowSXQ5aFRsbDl3ak1iU2JacDM0UUpjcXZveWZvZGVIZEhmemJFOTJZdEZ1amUzckRSQUVpT0taTVhxQWd4aDV3VzZobWU0dWJkbDVCTTNrSHVNd0VsdXZZazFSRTNVcjQtMG1DSjN5YzIwcHZfVjJBd1d2OVJpYmprLU5NZmRUOGJ5WFBsRm5nWE8zMmFyMmVqMVRaMXk1YXhwYw?oc=5",
+   "published": "2026-12-06T01:41:39+00:00",
+   "title": "Hope Valley firefighters get festive with annual Santa Parade"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTlONnFqQXdVME9BQjFxRFkzNld4S1hKandtRkowSXQ5aFRsbDl3ak1iU2JacDM0UUpjcXZveWZvZGVIZEhmemJFOTJZdEZ1amUzckRSQUVpT0taTVhxQWd4aDV3VzZobWU0dWJkbDVCTTNrSHVNd0VsdXZZazFSRTNVcjQtMG1DSjN5YzIwcHZfVjJBd1d2OVJpYmprLU5NZmRUOGJ5WFBsRm5nWE8zMmFyMmVqMVRaMXk1YXhwYw?oc=5",
+  "names": [],
+  "one_line": "Hope Valley firefighters hosted their annual festive Santa Parade for the community.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Hope Valley firefighters get festive with annual Santa Parade",
+  "topic": "Firefighters annual Santa parade",
+  "us": true
  },
  "houston-area-fiery-crash": {
   "alerted": null,
@@ -16708,6 +16840,41 @@
   "title": "Firefighters Battle Metairie House Fire",
   "topic": "Methuen home gas explosion",
   "us": true
+ },
+ "mh370-search-resumes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T23:32:32+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-06T23:32:32+00:00",
+  "headlines": [
+   "Search for long-missing flight MH370 resumes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T23:32:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenhYWGp6TjZ4VGhJenhjajg1VmJUcFlJZVZqWnpVZGpveXROUFZ1VzNNSDlPOW5uaWZVd3lvY1NwSXlSbW1RZWlYZERreGpubThXMmliRnd0YWk3N1haVG5KLURZSlFvdjVWaXR0TnVPbEZVaFl2WUdGbThEZzMzSU05RjQ?oc=5",
+   "published": "2026-12-06T21:53:21+00:00",
+   "title": "Search for long-missing flight MH370 resumes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenhYWGp6TjZ4VGhJenhjajg1VmJUcFlJZVZqWnpVZGpveXROUFZ1VzNNSDlPOW5uaWZVd3lvY1NwSXlSbW1RZWlYZERreGpubThXMmliRnd0YWk3N1haVG5KLURZSlFvdjVWaXR0TnVPbEZVaFl2WUdGbThEZzMzSU05RjQ?oc=5",
+  "names": [],
+  "one_line": "The search operations for long-missing flight MH370 have officially resumed.",
+  "recent": [
+   {
+    "published": "2026-12-06T21:53:21+00:00",
+    "source": "Daily Tribune",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Daily Tribune"
+  ],
+  "title": "Search for long-missing flight MH370 resumes",
+  "topic": "Search for flight MH370",
+  "us": false
  },
  "miami-dade-car-canal-crash": {
   "alerted": null,
