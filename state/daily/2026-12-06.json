@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -625,6 +625,27 @@
    "score": 45,
    "story": "charter-boat-capsizes-south-coast",
    "title": "What happened at Barwon Heads? Two dead after a charter boat with eight aboard capsized off Thirteenth Beach",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "st-kitts-cruise-passengers-port-zante",
+   "title": "St. Kitts records 8,250 cruise passengers as three ships arrive at Port Zante",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "medford-bicyclist-car-collision",
+   "title": "Bicyclist Seriously Injured In Late-Night Collision With Infiniti In Medford: Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed, seven injured as petrol tanker crashes into parked bus in Andhra Pradesh",
    "us": false
   }
  ],

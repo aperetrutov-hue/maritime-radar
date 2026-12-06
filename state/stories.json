@@ -908,20 +908,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T08:04:53+00:00",
+  "brk_at": "2026-12-06T08:24:15+00:00",
   "brk_score": 15,
   "eff": 15,
   "first_seen": "2026-12-06T02:55:32+00:00",
   "headlines": [
-   "Petroleum tanker collides with bus in Andhra Pradesh, three dead",
    "Three Killed Seven Injured in Petroleum Tanker Bus Collision Accident",
    "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
    "Three killed in bus-tanker collision in Anakapalli",
    "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times",
-   "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli"
+   "3 killed, 7 injured as tanker rams into stationary bus in Andhra's Anakapalli",
+   "Three killed, seven injured as petrol tanker crashes into parked bus in Andhra Pradesh"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T08:04:53+00:00",
+  "last_seen": "2026-12-06T08:24:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnVYM1NqbzFuS2h1V056UXp0SnFRNVZmTUtQeG1MekJaR0Z5S05GeFM2Q3BjdzdGTS05bzJ4VmZFYnBnSVVsMzNxdG5ubW0tQVpDekVMU1RzZUxqcUh3UDVTZFF1Z1VuX21TNWNIRFpTQlAxOXdLSmE1aDg0SjI2aUlnN1hkbXF4cC11TG9JTGFwclplSVVLMDJ1NEI0bTlmcmVOSlU0c1lEeTFUOWdqOGJVSHJES3FQU2NIemJ3?oc=5",
    "published": "2026-12-06T08:02:09+00:00",
@@ -965,6 +965,11 @@
     "published": "2026-12-06T08:02:09+00:00",
     "source": "Udayavani",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T07:50:54+00:00",
+    "source": "Vartha Bharati",
+    "trade": false
    }
   ],
   "score": 15,
@@ -975,7 +980,8 @@
    "Rediff.com",
    "The Hans India",
    "Hindustan Times",
-   "Udayavani"
+   "Udayavani",
+   "Vartha Bharati"
   ],
   "title": "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
   "topic": "Andhra Pradesh tanker bus collision",
@@ -3898,21 +3904,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 115,
+    "hours": 116,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 150705
+    "views": 150734
    },
    {
     "channel": "Embrace Today",
-    "hours": 42,
+    "hours": 43,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.4,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 52268
+    "views": 52533
    }
   ]
  },
@@ -5938,12 +5944,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 35,
+    "hours": 36,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.7,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 128741
+    "views": 129434
    }
   ]
  },
@@ -9568,7 +9574,7 @@
   "yt": [
    {
     "channel": "The Yacht Report",
-    "hours": 226,
+    "hours": 227,
     "id": "ter81RF87Ys",
     "published": "2026-11-26T21:13:19+00:00",
     "ratio": 2.9,
@@ -9577,12 +9583,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 179,
+    "hours": 180,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 46.6,
+    "ratio": 46.7,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 153599
+    "views": 154015
    }
   ]
  },
@@ -12411,12 +12417,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 161,
+    "hours": 162,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 14.7,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 274096
+    "views": 274459
    }
   ]
  },
@@ -15213,6 +15219,41 @@
   ],
   "title": "Mayor's wife tried to run child on e-bike off road, then got out of her SUV and slapped youngster, police say",
   "topic": "Mayor wife e-bike assault",
+  "us": true
+ },
+ "medford-bicyclist-car-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T08:24:15+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-06T08:24:15+00:00",
+  "headlines": [
+   "Bicyclist Seriously Injured In Late-Night Collision With Infiniti In Medford: Police"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T08:24:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2RFQTlQaWNQRVhrTnJiUTZWZ1NXejRlMXVicEJpQ2tSemdCRnJvYzJOQ09pNGY3TEhERzRqS2VRaW9Bd0ZxNVFQUnBnNHJXY2lIdG1Rb2hjek03SG9sOVVmS0l3YnVlSXFrWHRFZGxBZm1vTFlzbTFpS2lOR2ZQQXB6S3pfdkpaZUdTSm9yYm9EeWo0elB5XzZwNzRMeWJxODZTXzF4OHZGTWRrLVR4a0lCSHRHc1BPMXp2TjFHT0QzTjk1cVpmcVR3dmpzb3BhTEljOVV6eE9xdw?oc=5",
+   "published": "2026-12-06T07:14:29+00:00",
+   "title": "Bicyclist Seriously Injured In Late-Night Collision With Infiniti In Medford: Police"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2RFQTlQaWNQRVhrTnJiUTZWZ1NXejRlMXVicEJpQ2tSemdCRnJvYzJOQ09pNGY3TEhERzRqS2VRaW9Bd0ZxNVFQUnBnNHJXY2lIdG1Rb2hjek03SG9sOVVmS0l3YnVlSXFrWHRFZGxBZm1vTFlzbTFpS2lOR2ZQQXB6S3pfdkpaZUdTSm9yYm9EeWo0elB5XzZwNzRMeWJxODZTXzF4OHZGTWRrLVR4a0lCSHRHc1BPMXp2TjFHT0QzTjk1cVpmcVR3dmpzb3BhTEljOVV6eE9xdw?oc=5",
+  "names": [],
+  "one_line": "A bicyclist was seriously injured in a late-night collision with a car in Medford.",
+  "recent": [
+   {
+    "published": "2026-12-06T07:14:29+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Bicyclist Seriously Injured In Late-Night Collision With Infiniti In Medford: Police",
+  "topic": "Medford bicycle collision",
   "us": true
  },
  "medieval-chainmail-royal-shipwreck": {
@@ -21178,12 +21219,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 107,
+    "hours": 108,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.7,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 132785
+    "views": 132884
    }
   ]
  },
@@ -22440,12 +22481,12 @@
   "yt": [
    {
     "channel": "Boating Nomad",
-    "hours": 211,
+    "hours": 212,
     "id": "uMzDMpBbquk",
     "published": "2026-11-27T11:30:15+00:00",
     "ratio": 3.0,
     "title": "24 Most Unbelievable Moments of Boats and Ships Crash Into Rocks Caught On Camera, Ep 4",
-    "views": 296645
+    "views": 296966
    }
   ]
  },
@@ -23521,6 +23562,39 @@
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
   "topic": "SS United States reefing",
+  "us": true
+ },
+ "st-kitts-cruise-passengers-port-zante": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T08:24:15+00:00",
+  "headlines": [
+   "St. Kitts records 8,250 cruise passengers as three ships arrive at Port Zante"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T08:24:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHdUT2xXZ2YwZ3RrXzRtOWdtUVh6cHRxN3JvcG56T0ppRXRLQUFBYXR0YmpFVEpiX0V2WGwzaS1XSUhJYlZ0NW5YS3hJUXFNRVhpbjZRWC1OcDNWdTFXWVpWb19acWxUV3lpNFR4T0FyQ3RkNF9zUEVGaGpRZ21wMW92T1oxdGRjNUtsdU1TWFpYR0tvNUVieEpXTEpna3ZMM1FHRzBFSVNwTzAw?oc=5",
+   "published": "2026-12-06T08:04:19+00:00",
+   "title": "St. Kitts records 8,250 cruise passengers as three ships arrive at Port Zante"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHdUT2xXZ2YwZ3RrXzRtOWdtUVh6cHRxN3JvcG56T0ppRXRLQUFBYXR0YmpFVEpiX0V2WGwzaS1XSUhJYlZ0NW5YS3hJUXFNRVhpbjZRWC1OcDNWdTFXWVpWb19acWxUV3lpNFR4T0FyQ3RkNF9zUEVGaGpRZ21wMW92T1oxdGRjNUtsdU1TWFpYR0tvNUVieEpXTEpna3ZMM1FHRzBFSVNwTzAw?oc=5",
+  "names": [],
+  "one_line": "St. Kitts welcomed 8,250 cruise passengers as three ships docked at Port Zante.",
+  "recent": [
+   {
+    "published": "2026-12-06T08:04:19+00:00",
+    "source": "Associates Times",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Associates Times"
+  ],
+  "title": "St. Kitts records 8,250 cruise passengers as three ships arrive at Port Zante",
+  "topic": "St. Kitts cruise arrivals",
   "us": true
  },
  "st-pete-tampa-ferry-return": {
@@ -28286,12 +28360,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 17,
+    "hours": 18,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
-    "ratio": 2.9,
+    "ratio": 3.0,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 53707
+    "views": 55220
    }
   ]
  },
@@ -28319,12 +28393,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 18,
+    "hours": 19,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 6.1,
+    "ratio": 6.3,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 20223
+    "views": 20790
    }
   ]
  },
@@ -28365,30 +28439,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 113,
+    "hours": 114,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 4.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 91356
+    "views": 91945
    },
    {
     "channel": "Unreal Zone",
-    "hours": 65,
+    "hours": 66,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 50799
+    "views": 50925
    },
    {
     "channel": "Unreal Zone",
-    "hours": 40,
+    "hours": 41,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 28013
+    "views": 28187
    }
   ]
  },
@@ -28414,12 +28488,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 85,
+    "hours": 86,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 3.5,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 167545
+    "views": 169394
    }
   ]
  },
@@ -28445,12 +28519,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 235,
+    "hours": 236,
     "id": "VH-xlGcnMS4",
     "published": "2026-11-26T11:41:02+00:00",
     "ratio": 2.6,
     "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 74526
+    "views": 74556
    }
   ]
  },
