@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -736,6 +736,34 @@
    "score": 0,
    "story": "gta-6-underwater-discoveries",
    "title": "GTA 6: Underwater Discoveries Locations & Kenton's Treasures (WIP)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "norwegian-getaway-terminal-move",
+   "title": "Norwegian Getaway Boards at Terminal 6 and Returns to Terminal 5",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "toronto-first-electric-ferry",
+   "title": "Toronto's First Electric Ferry Arrives to Replace a Boat From 1963",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-rescues-swimmers-camarines-sur",
+   "title": "Coast Guard District Bicol (CGDBCL) rescued two individuals who were reportedly in distress in the waters at the vicinity waters off Nato Port, Sagñay, Camarines Sur on Saturday, Dec. 5. According to CGDBCL’s social media post, the two were swimming with",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "godzilla-megamullion-geological-site",
+   "title": "Godzilla Megamullion Named Geological Heritage Site",
    "us": false
   }
  ],
