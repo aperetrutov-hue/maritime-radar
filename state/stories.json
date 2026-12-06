@@ -4242,6 +4242,41 @@
   "topic": "Charleston port crane accident",
   "us": true
  },
+ "charter-boat-capsizes-south-coast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T04:41:45+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-06T04:41:45+00:00",
+  "headlines": [
+   "Two killed, six rescued after charter boat capsizes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T04:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnppN0tDUFpWN05ERWtENFR1RG05YVo5SzRQZEFzRUFzTnU4d2FuR0ZKRTFCY285WmVkN0lHUTYwYVRnSTR6Tk1xVFlSaXJDcVFWZXE1Tm0zTF9RbDZ0SEw3bmhYSmdLeTB6b0d3RUY3OV82VmE3Z1JiNm5UX05uYlNtN2VEYkJlRTh1SVNsYmcxTTAtM0FEZzd1eUg3ME5telkyMUZn?oc=5",
+   "published": "2026-12-06T03:21:10+00:00",
+   "title": "Two killed, six rescued after charter boat capsizes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnppN0tDUFpWN05ERWtENFR1RG05YVo5SzRQZEFzRUFzTnU4d2FuR0ZKRTFCY285WmVkN0lHUTYwYVRnSTR6Tk1xVFlSaXJDcVFWZXE1Tm0zTF9RbDZ0SEw3bmhYSmdLeTB6b0d3RUY3OV82VmE3Z1JiNm5UX05uYlNtN2VEYkJlRTh1SVNsYmcxTTAtM0FEZzd1eUg3ME5telkyMUZn?oc=5",
+  "names": [],
+  "one_line": "Two people are killed and six others are rescued after a charter boat capsizes off the South Coast.",
+  "recent": [
+   {
+    "published": "2026-12-06T03:21:10+00:00",
+    "source": "South Coast Register",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "South Coast Register"
+  ],
+  "title": "Two killed, six rescued after charter boat capsizes",
+  "topic": "Charter boat capsizes",
+  "us": false
+ },
  "chatsworth-helicopter-crash-lawsuit": {
   "alerted": null,
   "big_sent": false,

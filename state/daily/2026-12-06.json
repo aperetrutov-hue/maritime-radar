@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -64,6 +64,11 @@
    "conf": 85,
    "reason": "Geopolitical maritime dispute and aggressive actions by foreign coast guard in territorial waters.",
    "title": "Philippines Condemns Unauthorized Chinese Research Ship and Aggressive Coast Guard Actions in Ilocos Waters"
+  },
+  {
+   "conf": 90,
+   "reason": "The ship is a seized Russian tanker part of the shadow fleet evading international sanctions related to the war in Ukraine.",
+   "title": "Seized Russian tanker carrying 700,000 barrels of oil sparks council 'environmental disaster' warning"
   }
  ],
  "items": [
@@ -472,6 +477,13 @@
    "story": "three-rescued-sinking-boat-new-orleans",
    "title": "Coast Guard Responds to Sinking Vessel in New Orleans",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "charter-boat-capsizes-south-coast",
+   "title": "Two killed, six rescued after charter boat capsizes",
+   "us": false
   }
  ],
  "morning_sent": false,
