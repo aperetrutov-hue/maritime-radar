@@ -4707,16 +4707,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T20:09:47+00:00",
+  "brk_at": "2026-12-06T00:20:55+00:00",
   "brk_score": 62,
   "first_seen": "2026-12-05T16:56:20+00:00",
   "headlines": [
    "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Mich",
    "Coast Guard confirms no fire aboard cutter following security incident in St. Ignace, Michigan",
-   "An unauthorized person boarded a Coast Guard cutter in St. Ignace, triggering sprinklers and an emergency response. No fire was found. See link below ⬇️ 📸 Chalabala, Getty Images"
+   "An unauthorized person boarded a Coast Guard cutter in St. Ignace, triggering sprinklers and an emergency response. No fire was found. See link below ⬇️ 📸 Chalabala, Getty Images",
+   "No fire, one arrest: Late-night security incident breaches St. Ignace Coast Guard cutter"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T20:09:47+00:00",
+  "last_seen": "2026-12-06T00:20:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZERVUkJnb3poeWdJa3JHYmI1ZV90NUMyZGxCM1J4cFFOM1dQNVdzVXdVcHYza3J5alZOU0NET1NoSkRTMVppV3d2eWo5NWY4ZVAwb3ZRUzJ1eHdJU2I3YVAwa3ZzMkhZR0RsYUNKX05jTEtTSlRrVzA1bURVZlc3Q2xrVzhtTV9LR2ZmaFFtRzlpT0hvLVVTb3E5UXRlR3N6WjJBNUhkQ1BSbTNkWjUwWUVHTGVSZWlYVWNZUnNYZnhPV1pUeENVbERGTVhsTkkyaDBwRzlQQ1k3d2xVSy04?oc=5",
    "published": "2026-12-05T20:00:29+00:00",
@@ -4740,12 +4741,18 @@
     "published": "2026-12-05T20:00:29+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-05T18:42:35+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 62,
   "sources": [
    "United States Coast Guard News (.mil)",
-   "Facebook"
+   "Facebook",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "An unauthorized person boarded a Coast Guard cutter in St. Ignace, triggering sprinklers and an emergency response. No fire was found. See link below ⬇️ 📸 Chalabala, Getty Images",
   "topic": "Coast Guard cutter security incident",
@@ -7606,6 +7613,39 @@
   "title": "New discovery for Equinor and partners offshore Norway",
   "topic": "Equinor offshore Norway discovery",
   "us": false
+ },
+ "escambia-county-murder-sentencing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T00:20:55+00:00",
+  "headlines": [
+   "27-year-old man sentenced to life in prison for murder during drug deal in Escambia County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:20:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFJNTkJaVFpTa2E0S3U3RnBtUDNNSWhGOGxZV2RmWEZqMkpOd0lUdE96MGZxMXY3OFo3bE14T2lVSVFKVzFUanJjOHp6YU5mVFhVdHBteGpCZmJqRHpFQ3N1S0xFYmVSQlhBM0pTVmpoU3A1SzF2RkF2S2hoR1RsUVRxUzcyNkIxWlUwZEdSWmZKaXJyakdlbEJyWVVpTU1pWm9ZelFlM0FqS1dhejhuaXI1TFpTUGxKYU1fYWtVMTAzbnd2Qlk0SThvRnZ6WmNK?oc=5",
+   "published": "2026-12-05T17:30:45+00:00",
+   "title": "27-year-old man sentenced to life in prison for murder during drug deal in Escambia County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFJNTkJaVFpTa2E0S3U3RnBtUDNNSWhGOGxZV2RmWEZqMkpOd0lUdE96MGZxMXY3OFo3bE14T2lVSVFKVzFUanJjOHp6YU5mVFhVdHBteGpCZmJqRHpFQ3N1S0xFYmVSQlhBM0pTVmpoU3A1SzF2RkF2S2hoR1RsUVRxUzcyNkIxWlUwZEdSWmZKaXJyakdlbEJyWVVpTU1pWm9ZelFlM0FqS1dhejhuaXI1TFpTUGxKYU1fYWtVMTAzbnd2Qlk0SThvRnZ6WmNK?oc=5",
+  "names": [],
+  "one_line": "A 27-year-old man was sentenced to life in prison for a murder during a drug deal in Escambia County.",
+  "recent": [
+   {
+    "published": "2026-12-05T17:30:45+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "27-year-old man sentenced to life in prison for murder during drug deal in Escambia County",
+  "topic": "Escambia County murder sentencing",
+  "us": true
  },
  "etermar-floater-prototype": {
   "alerted": null,
@@ -12635,6 +12675,33 @@
   "topic": "Coast Guard helicopter rescue",
   "us": true
  },
+ "jhalari-jatoi-road-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-06T00:20:55+00:00",
+  "headlines": [
+   "Four Injured in Collision Near Jhalari Jatoi Road"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:20:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanFsRGdzU2ZtbHVPeFpsT2JYZm9ycU9OSFo5d0l1STl4dVZRT0JGYURadFdfRGxWREZkbXdPMVBEbFdKVmx2YUliSVZ6Z1k0NXlyZWNuMjFSNjlZNXNJMGpuaENUc0EzajBwRG1kVWl1ZFdpd2JrMFNsQTJtSmpjWEkwNWdsaW8?oc=5",
+   "published": "2026-12-05T06:50:12+00:00",
+   "title": "Four Injured in Collision Near Jhalari Jatoi Road"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanFsRGdzU2ZtbHVPeFpsT2JYZm9ycU9OSFo5d0l1STl4dVZRT0JGYURadFdfRGxWREZkbXdPMVBEbFdKVmx2YUliSVZ6Z1k0NXlyZWNuMjFSNjlZNXNJMGpuaENUc0EzajBwRG1kVWl1ZFdpd2JrMFNsQTJtSmpjWEkwNWdsaW8?oc=5",
+  "names": [],
+  "one_line": "Four people were injured in a collision near Jhalari Jatoi Road.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "UrduPoint"
+  ],
+  "title": "Four Injured in Collision Near Jhalari Jatoi Road",
+  "topic": "Road collision near Jhalari Jatoi",
+  "us": false
+ },
  "jiaolong-deep-sea-dive-cook-islands": {
   "alerted": null,
   "big_sent": false,
@@ -14858,6 +14925,39 @@
   "title": "Which Cruise Ships Dock in Melbourne Dec. 25 and Dec. 31, 2026?",
   "topic": "Cruise ships docking in Melbourne",
   "us": false
+ },
+ "mendelssohn-club-albany-concert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T00:20:55+00:00",
+  "headlines": [
+   "The Mendelssohn Club of Albany Annual Winter Concert"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T00:20:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUZEbjI3LVdON0pLeW8wSC1JMk5ySHkzbEFVTHcwM2RHRUdXenB0SndmLU5kTk5TSVNmeS1yN3gySVNlVGtId1lfcjEzMi1MZUdKWU5nSUtBVGJSQXBaZ2NYbHJaNW5GRU1ocHptYXdpaWxZcy1tcThZRjI2UzJZaXVKV3pPVjBkckFwTktzTFJtZ3RSaDU0S1RvRlNvaEctajVvbWVEUmZXdVlONy1Ga1BDSlFXUl9Oek9qblFOaXVTUDFYNkNlaQ?oc=5",
+   "published": "2026-12-05T22:52:23+00:00",
+   "title": "The Mendelssohn Club of Albany Annual Winter Concert"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUZEbjI3LVdON0pLeW8wSC1JMk5ySHkzbEFVTHcwM2RHRUdXenB0SndmLU5kTk5TSVNmeS1yN3gySVNlVGtId1lfcjEzMi1MZUdKWU5nSUtBVGJSQXBaZ2NYbHJaNW5GRU1ocHptYXdpaWxZcy1tcThZRjI2UzJZaXVKV3pPVjBkckFwTktzTFJtZ3RSaDU0S1RvRlNvaEctajVvbWVEUmZXdVlONy1Ga1BDSlFXUl9Oek9qblFOaXVTUDFYNkNlaQ?oc=5",
+  "names": [],
+  "one_line": "The Mendelssohn Club of Albany hosted its annual winter concert.",
+  "recent": [
+   {
+    "published": "2026-12-05T22:52:23+00:00",
+    "source": "Times Union",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Times Union"
+  ],
+  "title": "The Mendelssohn Club of Albany Annual Winter Concert",
+  "topic": "Albany winter concert",
+  "us": true
  },
  "methuen-home-gas-explosion": {
   "alerted": null,

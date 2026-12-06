@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -24,6 +24,11 @@
    "conf": 95,
    "reason": "Connected to ongoing ship attacks in the Middle East region.",
    "title": "Seafarer dies on Navios tanker in barrage of ship attacks off Fujairah"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing armed conflict involving Iran",
+   "title": "Iran War: Latest News, Live Coverage and Video"
   }
  ],
  "items": [
@@ -165,6 +170,34 @@
    "score": 5,
    "story": "branch-county-airport-fire",
    "title": "Fire breaks out at hanger in Branch County airport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "jhalari-jatoi-road-collision",
+   "title": "Four Injured in Collision Near Jhalari Jatoi Road",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "mendelssohn-club-albany-concert",
+   "title": "The Mendelssohn Club of Albany Annual Winter Concert",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "escambia-county-murder-sentencing",
+   "title": "27-year-old man sentenced to life in prison for murder during drug deal in Escambia County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-cutter-st-ignace-security",
+   "title": "No fire, one arrest: Late-night security incident breaches St. Ignace Coast Guard cutter",
    "us": true
   }
  ],
