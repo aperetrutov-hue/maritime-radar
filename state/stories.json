@@ -18600,6 +18600,39 @@
   "topic": "Panama Canal water levels",
   "us": true
  },
+ "panama-canal-drought-freight-rates": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T03:59:40+00:00",
+  "headlines": [
+   "Panama Canal Drought Raises Risk of Sharp Freight Rate Rise Next Year"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T03:59:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpekpqSFd3ODBJR1JpNTNERnZzNXQ0dGtHQjNlb0lBU2R0bklubnNiV0ZiTEVlSFRZcjFreGVvVmRWMmdTWnRqeDBQS0tRRUF6WkFJ?oc=5",
+   "published": "2026-12-06T02:16:01+00:00",
+   "title": "Panama Canal Drought Raises Risk of Sharp Freight Rate Rise Next Year"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpekpqSFd3ODBJR1JpNTNERnZzNXQ0dGtHQjNlb0lBU2R0bklubnNiV0ZiTEVlSFRZcjFreGVvVmRWMmdTWnRqeDBQS0tRRUF6WkFJ?oc=5",
+  "names": [],
+  "one_line": "Ongoing drought conditions in the Panama Canal threaten to drive up freight rates for international shipping.",
+  "recent": [
+   {
+    "published": "2026-12-06T02:16:01+00:00",
+    "source": "매일경제",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "매일경제"
+  ],
+  "title": "Panama Canal Drought Raises Risk of Sharp Freight Rate Rise Next Year",
+  "topic": "Panama Canal drought freight rates",
+  "us": true
+ },
  "panama-canal-history-archive": {
   "alerted": null,
   "big_sent": false,
@@ -21608,21 +21641,29 @@
   "brk_score": 68,
   "first_seen": "2026-12-06T00:49:58+00:00",
   "headlines": [
-   "Coast Guard Searches for Missing Savannah Firefighter at Sea"
+   "Coast Guard Searches for Missing Savannah Firefighter at Sea",
+   "Leo Conlon Family Honors His Legacy as Savannah Firefighter"
   ],
-  "hot": null,
-  "last_seen": "2026-12-06T00:49:58+00:00",
+  "hot": "firefighter-man-overboard-footage-quest",
+  "last_seen": "2026-12-06T03:59:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZEVqbHBzWUFqRmZTZWtaTlM4REJvRXozNjhmdHRNYXgyejJ4NGVsVWdwLWM2WEJJUHlaS0RLMGNDemhoZGhaTzdRcEJYVkd4aFFibkNGUXpXMkhTcEFHRDBOLVd2NFNuclpv?oc=5",
-   "published": "2026-12-06T00:47:59+00:00",
-   "title": "Coast Guard Searches for Missing Savannah Firefighter at Sea"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ZHp6Tm9OeVlxaWtYQUJLcUxzaFk3WUtoOW82akhaM29RbGZUR0pXSExmUFlweEpRanpYZlhtR1g0ZGhtQzVodDNfbnBlUmY1MF80RzBQdHlZb1R5cm9LQ2RmUVdmUXJ5ck9RdUJPVUhFT2RrSHc?oc=5",
+   "published": "2026-12-06T02:35:37+00:00",
+   "title": "Leo Conlon Family Honors His Legacy as Savannah Firefighter"
   },
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZEVqbHBzWUFqRmZTZWtaTlM4REJvRXozNjhmdHRNYXgyejJ4NGVsVWdwLWM2WEJJUHlaS0RLMGNDemhoZGhaTzdRcEJYVkd4aFFibkNGUXpXMkhTcEFHRDBOLVd2NFNuclpv?oc=5",
-  "names": [],
+  "names": [
+   "Leo Conlon"
+  ],
   "one_line": "The Coast Guard is actively searching at sea for a missing Savannah firefighter.",
   "recent": [
    {
     "published": "2026-12-06T00:47:59+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-06T02:35:37+00:00",
     "source": "Demokratis.co.id",
     "trade": false
    }
@@ -27064,6 +27105,33 @@
   "title": "More Than 100 Feared Dead in West Africa Sea Tragedy",
   "topic": "West Africa migrant boat sinkings",
   "us": false
+ },
+ "west-palm-beach-tri-rail-fatality": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T03:59:40+00:00",
+  "headlines": [
+   "Man fatally struck by Tri-Rail train in West Palm Beach"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T03:59:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1Fid0RJb2xTdnp5UjlaVGx6Q2NPLVh6ZGszU1lTeUFuaEtUQjNqa001S2NfUE1JNlVHa2hMLUxwQ2JLOXpURDQwUWpZTmxOMktIdU9RVGJzR0M5WWRXQUFFMkFpc1JxR08tVHBTV1ZmZk8xUko5aHg3ZUFPNDhiLUlCZnM2YTNHOXpuU2owOW5LdHRjazdWVHdvZ2swTWFaMjlpbFplS284eTduZ01relpxM2pGQW5KaDhiSUlrSmg?oc=5",
+   "published": "2026-12-05T06:53:34+00:00",
+   "title": "Man fatally struck by Tri-Rail train in West Palm Beach"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1Fid0RJb2xTdnp5UjlaVGx6Q2NPLVh6ZGszU1lTeUFuaEtUQjNqa001S2NfUE1JNlVHa2hMLUxwQ2JLOXpURDQwUWpZTmxOMktIdU9RVGJzR0M5WWRXQUFFMkFpc1JxR08tVHBTV1ZmZk8xUko5aHg3ZUFPNDhiLUlCZnM2YTNHOXpuU2owOW5LdHRjazdWVHdvZ2swTWFaMjlpbFplS284eTduZ01relpxM2pGQW5KaDhiSUlrSmg?oc=5",
+  "names": [],
+  "one_line": "A pedestrian was fatally struck by a Tri-Rail train in West Palm Beach.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man fatally struck by Tri-Rail train in West Palm Beach",
+  "topic": "Tri-Rail train fatality",
+  "us": true
  },
  "west-sussex-shipping-containers-investigation": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -430,6 +430,27 @@
    "story": "andhra-pradesh-tanker-bus-collision",
    "title": "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-drought-freight-rates",
+   "title": "Panama Canal Drought Raises Risk of Sharp Freight Rate Rise Next Year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "west-palm-beach-tri-rail-fatality",
+   "title": "Man fatally struck by Tri-Rail train in West Palm Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "savannah-firefighter-missing-at-sea",
+   "title": "Leo Conlon Family Honors His Legacy as Savannah Firefighter",
+   "us": true
   }
  ],
  "morning_sent": false,
