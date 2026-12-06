@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -89,6 +89,16 @@
    "conf": 85,
    "reason": "Statements regarding US sanctions and regional conflict tensions involving Iran.",
    "title": "Iran seeking peace, never bows to US sanctions and bullying"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s $1.5 Million Catch in the Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Investigation into the downing of a military fighter jet (F-16) near Iran during an active regional conflict situation.",
+   "title": "US investigating whether friendly fire brought down F-16 near Iran – WSJ"
   }
  ],
  "items": [
@@ -580,6 +590,20 @@
    "score": 5,
    "story": "nakkapalli-road-accident",
    "title": "Three killed, seven injured in a road accident at Nakkapalli",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "3 killed, 7 injured as tanker rams into stationary bus in Andhra’s Anakapalli | Hindustan Times",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "charter-boat-capsizes-south-coast",
+   "title": "Who is investigating the Barwon Heads boat capsize, and what happens next?",
    "us": false
   }
  ],
