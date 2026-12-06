@@ -10042,6 +10042,41 @@
   "topic": "Vehicle flips into bridge guardrail",
   "us": false
  },
+ "former-alabama-qb-michigan-commentary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T20:29:04+00:00",
+  "headlines": [
+   "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T20:29:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWQ2blU0SzhKdWY5cEtkSF9IejhEczY1dVlqaHFKUk5qQjNqaWhvQlFzOEdZdlpuWlpKaWlpX3VvUzFGeDJzSkxob1NwaEdLTnBGbHVDTENmdXFiS1hLSHRBQjNDZVV3UnV1dE1ReGVqdnVaUXhJcjdlM1VPNkgwellLOEdwYnhMMXNnUmlZcjFXWlU0REhxakJn?oc=5",
+   "published": "2026-12-06T18:59:11+00:00",
+   "title": "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWQ2blU0SzhKdWY5cEtkSF9IejhEczY1dVlqaHFKUk5qQjNqaWhvQlFzOEdZdlpuWlpKaWlpX3VvUzFGeDJzSkxob1NwaEdLTnBGbHVDTENmdXFiS1hLSHRBQjNDZVV3UnV1dE1ReGVqdnVaUXhJcjdlM1VPNkgwellLOEdwYnhMMXNnUmlZcjFXWlU0REhxakJn?oc=5",
+  "names": [
+   "Kalen DeBoer"
+  ],
+  "one_line": "A former Alabama quarterback makes critical comments about Kalen DeBoer and the Michigan football program.",
+  "recent": [
+   {
+    "published": "2026-12-06T18:59:11+00:00",
+    "source": "Yahoo Sports",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Yahoo Sports"
+  ],
+  "title": "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’",
+  "topic": "College football commentary",
+  "us": true
+ },
  "former-hockey-player-mega-yacht": {
   "alerted": null,
   "big_sent": false,
@@ -14250,17 +14285,18 @@
   "us": false
  },
  "kairos-tanker-grounding-sozopol": {
-  "alerted": null,
+  "alerted": "2026-12-06T20:29:04+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-06T18:52:30+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol"
+   "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
+   "The “Kairos” tanker off Sozopol: a complex operation lies ahead ᐉ News from Fakti.bg"
   ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:52:30+00:00",
+  "hot": "kairos-tanker-grounding-sozopol",
+  "last_seen": "2026-12-06T20:29:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
    "published": "2026-12-06T16:33:21+00:00",
@@ -14276,11 +14312,17 @@
     "published": "2026-12-06T16:33:21+00:00",
     "source": "BurgasMedia",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T16:09:00+00:00",
+    "source": "Fakti.bg",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "BurgasMedia"
+   "BurgasMedia",
+   "Fakti.bg"
   ],
   "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
   "topic": "Kairos tanker grounding Sozopol",
@@ -18567,6 +18609,41 @@
   ],
   "title": "North Cascades Highway closes for winter",
   "topic": "North Cascades Highway winter closure",
+  "us": true
+ },
+ "north-texas-tornado-december-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-06T20:29:04+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-06T20:29:04+00:00",
+  "headlines": [
+   "Multiple Homes Damaged by Tornado in North Texas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T20:29:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVndVZzdWZ1dmdFhRVWpoNEVEQTRBUHJCZmdESTZMb3dKTkZFalNja2tPLXVJUkQ4MmhydFh5XzhlWGxKN2dFV3Qtall3RmhEd1FfSW9NcTdXSldDR192aHBOZC1pWW0xWkNGQVFqYTFLcnBiS0VKTTRnZGFUR2tOaUpqVzd1bjZWeGRMNWdBVzRRSVM3ZDdQWHc0OF84Slp2b2hOWGIwaF8xLWVtR01peUd2TnlOLUNEZUhaaFpGZw?oc=5",
+   "published": "2026-12-06T19:03:57+00:00",
+   "title": "Multiple Homes Damaged by Tornado in North Texas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVndVZzdWZ1dmdFhRVWpoNEVEQTRBUHJCZmdESTZMb3dKTkZFalNja2tPLXVJUkQ4MmhydFh5XzhlWGxKN2dFV3Qtall3RmhEd1FfSW9NcTdXSldDR192aHBOZC1pWW0xWkNGQVFqYTFLcnBiS0VKTTRnZGFUR2tOaUpqVzd1bjZWeGRMNWdBVzRRSVM3ZDdQWHc0OF84Slp2b2hOWGIwaF8xLWVtR01peUd2TnlOLUNEZUhaaFpGZw?oc=5",
+  "names": [],
+  "one_line": "Multiple homes are damaged following a tornado strike in North Texas.",
+  "recent": [
+   {
+    "published": "2026-12-06T19:03:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Multiple Homes Damaged by Tornado in North Texas",
+  "topic": "North Texas tornado damage",
   "us": true
  },
  "northern-liberties-tree-lighting": {
@@ -25288,6 +25365,33 @@
   ],
   "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom",
   "topic": "Speeding boat crashes in Steilacoom",
+  "us": true
+ },
+ "stevenson-carmel-freshman-basketball": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T20:29:04+00:00",
+  "headlines": [
+   "Stevenson vs Carmel - Boys Freshman Basketball 12/05/2026 | Watch Live & On Demand"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T20:29:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFZPeHoySElhdmU5VnNnZmJBMG1LUjJYTzNnMzhuZ1pOdG5HVXFqVHJZWEFmRFZEM3pSWVRETTdjRU5PUzVBRElwT0dXZzUtMFVZcTM3ZFNnQ1F0S2hteGtBVERaTS1rOUUyMHBYR0oxY2Utb0lWUl82cDBNb05XTUhEUnFfSW82?oc=5",
+   "published": "2026-12-05T21:07:00+00:00",
+   "title": "Stevenson vs Carmel - Boys Freshman Basketball 12/05/2026 | Watch Live & On Demand"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFZPeHoySElhdmU5VnNnZmJBMG1LUjJYTzNnMzhuZ1pOdG5HVXFqVHJZWEFmRFZEM3pSWVRETTdjRU5PUzVBRElwT0dXZzUtMFVZcTM3ZFNnQ1F0S2hteGtBVERaTS1rOUUyMHBYR0oxY2Utb0lWUl82cDBNb05XTUhEUnFfSW82?oc=5",
+  "names": [],
+  "one_line": "Live and on-demand coverage of the Stevenson vs Carmel boys freshman basketball game.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NFHS Network"
+  ],
+  "title": "Stevenson vs Carmel - Boys Freshman Basketball 12/05/2026 | Watch Live & On Demand",
+  "topic": "Boys freshman basketball game",
   "us": true
  },
  "storm-argos-aegean-ferry-disruption": {

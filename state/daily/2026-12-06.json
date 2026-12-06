@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 59,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-06T15:00:42+00:00",
    "title": "Cuban Freighter Aground and Crushing a Coral Reef in the D.R.",
    "topic": "freighter aground coral reef"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT01CX0xzYy1CZTFHVHRldUptSF9QQTJvTlNUaFBPVmpHMWp3SWpFZE5qdlNpaTNaTTE3cVhRUlljcU42aGc5UGFTWTVqUU52UU5TMHNXZV9RbndIdDNpeGNxVFNjVk16UXZKcFNhQXpzeXQ5bk9HUFlBa1ZDM0RadmIzWXdlXzRHM0N3MmlCRi1sME8tR3l3R1RCdVJGUnZSVlc4?oc=5",
+   "story": "kairos-tanker-grounding-sozopol",
+   "time": "2026-12-06T20:29:04+00:00",
+   "title": "The “Kairos” tanker off Sozopol: a complex operation lies ahead ᐉ News from Fakti.bg",
+   "topic": "Kairos tanker grounding Sozopol"
   }
  ],
  "blocked": [
@@ -1284,6 +1291,34 @@
    "score": 15,
    "story": "hauppauge-two-vehicle-crash",
    "title": "Driver Killed in Two-Vehicle Crash in Hauppauge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 52,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "The “Kairos” tanker off Sozopol: a complex operation lies ahead ᐉ News from Fakti.bg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "stevenson-carmel-freshman-basketball",
+   "title": "Stevenson vs Carmel - Boys Freshman Basketball 12/05/2026 | Watch Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "north-texas-tornado-december-2026",
+   "title": "Multiple Homes Damaged by Tornado in North Texas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "former-alabama-qb-michigan-commentary",
+   "title": "Former Alabama QB takes shot at Kalen DeBoer and ‘sinking ship’ Michigan: ‘Let him go’",
    "us": true
   }
  ],
