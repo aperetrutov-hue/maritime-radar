@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-06T09:02:56+00:00",
    "title": "Bahamas Search Finds No Trace of Missing Savannah Firefighter",
    "topic": "Search for missing Savannah firefighter"
+  },
+  {
+   "link": "https://loosecannon.substack.com/p/cuban-freighter-aground-and-crushing",
+   "story": "cargo-ship-aground-istanbul",
+   "time": "2026-12-06T15:00:42+00:00",
+   "title": "Cuban Freighter Aground and Crushing a Coral Reef in the D.R.",
+   "topic": "freighter aground coral reef"
   }
  ],
  "blocked": [
@@ -962,6 +969,20 @@
    "score": 20,
    "story": "freighter-final-voyage-lake-superior",
    "title": "Freighter that nearly sank on Lake Superior in 2024 takes final voyage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ai-generated-sci-fi-film",
+   "title": "This Sci-Fi Anthology Series Debuted The Same Year As The Twilight Zone And Ran For Nearly 100 Episodes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Cuban Freighter Aground and Crushing a Coral Reef in the D.R.",
    "us": true
   }
  ],

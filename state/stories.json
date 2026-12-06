@@ -215,22 +215,30 @@
   "eff": 2,
   "first_seen": "2026-12-05T12:25:55+00:00",
   "headlines": [
-   "This futuristic sci-fi film is AI-generated"
+   "This futuristic sci-fi film is AI-generated",
+   "This Sci-Fi Anthology Series Debuted The Same Year As The Twilight Zone And Ran For Nearly 100 Episodes"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T12:25:55+00:00",
+  "last_seen": "2026-12-06T15:00:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzQ3empISGRhT0d6d05RUlZpSHZXM2pPbkQyc1BkWnFSWVVoY25BUUJZWWlaWmh4WE5UV1hoNF9JSjh6SFBFNTRKZmhmbEI4dTFWMW9EVmxuYlpGUWotMWJPcTNNRXktQkhaeUR6OGlLR1VPZUtTM05lTUtvekhkSHJNQ2VsVE9FcmNJ?oc=5",
-   "published": "2026-12-04T16:14:00+00:00",
-   "title": "This futuristic sci-fi film is AI-generated"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEg2WjBvaWhEYzhPb0JGcXkwTlN2RV8tdERDRWNsb0paak5IMEF4b2J2SGQ2MXJfMzM1djJvNFJKeU9JWVY3MGItdlZhLVd1c2NkR3A3VnN5MHkyX05DZmhKNzZ4b1A1bTZPNUMybktEVjBMSXc3ZS0zYWVCcFZvYWtuRGtwZldUcjgzNk5JQ3Nyejg2dzlRbmM1OXh1VmlheFVhSVc3V2Q?oc=5",
+   "published": "2026-12-06T14:52:00+00:00",
+   "title": "This Sci-Fi Anthology Series Debuted The Same Year As The Twilight Zone And Ran For Nearly 100 Episodes"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzQ3empISGRhT0d6d05RUlZpSHZXM2pPbkQyc1BkWnFSWVVoY25BUUJZWWlaWmh4WE5UV1hoNF9JSjh6SFBFNTRKZmhmbEI4dTFWMW9EVmxuYlpGUWotMWJPcTNNRXktQkhaeUR6OGlLR1VPZUtTM05lTUtvekhkSHJNQ2VsVE9FcmNJ?oc=5",
   "names": [],
   "one_line": "A news report showcases a futuristic sci-fi film created entirely using artificial intelligence.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-06T14:52:00+00:00",
+    "source": "TVLine",
+    "trade": false
+   }
+  ],
   "score": 5,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "TVLine"
   ],
   "title": "This futuristic sci-fi film is AI-generated",
   "topic": "AI-generated sci-fi film",
@@ -3558,43 +3566,39 @@
   "us": true
  },
  "cargo-ship-aground-istanbul": {
-  "alerted": "2026-12-02T15:16:12+00:00",
+  "alerted": "2026-12-06T15:00:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T18:13:27+00:00",
+  "brk_at": "2026-12-06T15:00:42+00:00",
   "brk_score": 85,
   "eff": 76,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Turkish Rescue Teams Evacuate All 10 Crew Members From Grounded Ship off Istanbul",
    "Crew member evacuated from cargo ship stranded off Istanbul | Photos | GMA News Online",
    "Rescue Teams Evacuate Crew From Grounded Ship Off Istanbul",
    "Moment cargo ship crew are pulled to safety by rope-and-pulley after vessel runs aground during storm",
    "Video shows 10 sailors pulled to safety by rope off Istanbul",
-   "10 sailors rescued from grounded ship off Istanbul"
+   "10 sailors rescued from grounded ship off Istanbul",
+   "Cuban Freighter Aground and Crushing a Coral Reef in the D.R."
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-04T20:29:01+00:00",
+  "last_seen": "2026-12-06T15:00:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aNzBqZHc5WC1YZjl5X0dYWDlfQXpZclNINDlTWWRrOE4yQ01jdzhLUVNJZnNSbG5jSWdQYkpUNlJwV2F1ckR1T1JJZ0lEa2ZBVzlGM2Q5dW9QbmJVa0xsczRvd2NSd1N6Y1ZsTlhRRkdqMjZTUnduM2VhYnk3ZUk?oc=5",
-   "published": "2026-12-04T16:00:58+00:00",
-   "title": "Video shows 10 sailors pulled to safety by rope off Istanbul"
+   "link": "https://loosecannon.substack.com/p/cuban-freighter-aground-and-crushing",
+   "published": "2026-12-06T13:35:30+00:00",
+   "title": "Cuban Freighter Aground and Crushing a Coral Reef in the D.R."
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
   "names": [
-   "Alya Beren"
+   "Alya Beren",
+   "Nova Orion"
   ],
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
   "recent": [
    {
-    "published": "2026-12-04T11:04:06+00:00",
-    "source": "www.suaralandak.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T16:00:58+00:00",
-    "source": "Al-Bawaba",
-    "trade": false
+    "published": "2026-12-06T13:35:30+00:00",
+    "source": "Loose Cannon",
+    "trade": true
    }
   ],
   "score": 85,
@@ -3628,7 +3632,8 @@
    "GMA Network",
    "www.suaralandak.co.id",
    "Daily Mail",
-   "Al-Bawaba"
+   "Al-Bawaba",
+   "Loose Cannon"
   ],
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
   "topic": "Cargo ship aground off Istanbul",
