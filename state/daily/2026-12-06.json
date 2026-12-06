@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -264,6 +264,41 @@
    "score": 30,
    "story": "hong-kong-ferry-birth-reunion",
    "title": "33 years on, woman born on Hong Kong ferry finally meets paramedic who brought her aboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "coast-guard-dallas-cowboys-salute",
+   "title": "Coast Guard members participate in Dallas Cowboys salute to service game",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 68,
+   "story": "tyler-man-indicted-cruise-ship-death",
+   "title": "Texas man indicted in wife’s killing aboard cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "uber-driver-murder-vigil",
+   "title": "Vigil planned for Uber driver shot, killed; passenger faces murder charge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dorothy-sawyer-obituary",
+   "title": "Dorothy Sawyer Obituary",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lam-dong-fishing-boat-sinks",
+   "title": "Six crew members were rescued in time after a vessel sank off the coast of Lam Dong province.",
    "us": false
   }
  ],
