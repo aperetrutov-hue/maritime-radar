@@ -1,7 +1,13 @@
 {
  "ai_calls": 0,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US hits gas carrier to enforce Iran blockade in tit-for-tat strikes east of Hormuz"
+  }
+ ],
  "items": [],
  "morning_sent": false,
  "yt_searches": 0
