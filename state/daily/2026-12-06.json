@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 44,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -907,6 +907,20 @@
    "story": "shipwreck-artifact-recovery-expedition",
    "title": "Divers Recovered 70 Artifacts From One of the World's Best-Preserved Shipwrecks in Just Five Dives, but Over 100,000 Objects Are Still Down There",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "shipwreck-artifact-recovery-expedition",
+   "title": "Divers zero in on Vasa warship’s missing 2%",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "medieval-chainmail-royal-shipwreck",
+   "title": "Divers recover 500-year-old armor linked to elite medieval 'SEAL team' from doomed warship",
+   "us": true
   }
  ],
  "learned": [
