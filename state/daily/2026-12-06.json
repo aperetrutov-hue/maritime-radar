@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -49,6 +49,21 @@
    "conf": 85,
    "reason": "Satellite imagery reveals a new Chinese military warship design, tied to regional naval buildup and tensions.",
    "title": "Satellite images reveal China's new triple-hulled warship."
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian state-owned VLCC hit as Iran intensifies strikes beyond Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Geopolitical maritime dispute and aggressive actions by foreign coast guard in territorial waters.",
+   "title": "Philippines Condemns Unauthorized Chinese Research Ship and Aggressive Coast Guard Actions in Ilocos Waters"
   }
  ],
  "items": [
@@ -337,6 +352,27 @@
    "score": 10,
    "story": "pahoa-road-traffic-collision",
    "title": "Pāhoa man found unresponsive lying on roadway following traffic collision in Puna",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Andhra Pradesh: 3 killed, seven injured as tanker van collides with bus in Anakapalli",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "senegal-mauritania-migrant-boat-missing",
+   "title": "Local Officials Report 224 Missing After Boat From Senegal Carrying 395 Reaches Mauritania",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy",
    "us": true
   }
  ],
