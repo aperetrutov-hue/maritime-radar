@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -7,6 +7,13 @@
    "time": "2026-12-05T23:03:39+00:00",
    "title": "NOPD first responders sue over Mississippi River crash",
    "topic": "Ship sinks near Mississippi River"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNU0R1d0lleDN1M0UyaUF1S04yakU5cDZKNnFFXzcyTkZnT3lCUWpjd3gzenNFNXhjZklUelZtbEt1WGFIOEJYeWhLQ1BUSkNkNlFGVFRIejh0WmlXRVoxRkZaV1hzUQ?oc=5",
+   "story": "savannah-firefighter-missing-at-sea",
+   "time": "2026-12-06T09:02:56+00:00",
+   "title": "Bahamas Search Finds No Trace of Missing Savannah Firefighter",
+   "topic": "Search for missing Savannah firefighter"
   }
  ],
  "blocked": [
@@ -99,6 +106,11 @@
    "conf": 90,
    "reason": "Investigation into the downing of a military fighter jet (F-16) near Iran during an active regional conflict situation.",
    "title": "US investigating whether friendly fire brought down F-16 near Iran – WSJ"
+  },
+  {
+   "conf": 85,
+   "reason": "Geopolitical maritime confrontation between China and the Philippines Coast Guard.",
+   "title": "US Embassy slams China's 'irresponsible, dangerous' actions vs PCG ship off Ilocos Norte"
   }
  ],
  "items": [
@@ -647,6 +659,34 @@
    "story": "andhra-pradesh-tanker-bus-collision",
    "title": "Three killed, seven injured as petrol tanker crashes into parked bus in Andhra Pradesh",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cruise-ship-canary-islands-port-skip",
+   "title": "Cruise Ship Drops Two Canary Islands Ports From Christmas Voyage Over Safety Requirements",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "3 killed, 7 injured as petrol tanker rams parked bus in Andhra Pradesh",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "3 killed, 7 injured as tanker rams into bus in Andhra’s Anakapalli",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "savannah-firefighter-missing-at-sea",
+   "title": "Bahamas Search Finds No Trace of Missing Savannah Firefighter",
+   "us": true
   }
  ],
  "learned": [
