@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -116,6 +116,16 @@
    "conf": 100,
    "reason": "Foreign workers in Russia being recruited for the war in Ukraine.",
    "title": "Foreigners who went to Russia seeking work reportedly recruited for the war in Ukraine"
+  },
+  {
+   "conf": 85,
+   "reason": "Trade flows redirected due to the Iran crisis and Middle East conflict.",
+   "title": "US Crude Heads to Asia via Panama Canal as Iran Crisis Redraws Trade Flows"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military attack by Ukraine on a Russian merchant ship off Egypt.",
+   "title": "Russian Merchant Ship Sunk off Coast of Egypt in Ukrainian Attack"
   }
  ],
  "items": [
@@ -712,6 +722,20 @@
    "score": 10,
    "story": "edmonton-teen-fatal-pedestrian-collision",
    "title": "Edmonton teen, 16, charged in fatal pedestrian collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cruise-ship-stopping-distance",
+   "title": "How Long It Takes A Cruise Ship To Stop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gta-6-underwater-discoveries",
+   "title": "GTA 6: Underwater Discoveries Locations & Kenton's Treasures (WIP)",
    "us": false
   }
  ],
