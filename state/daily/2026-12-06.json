@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -1036,6 +1036,27 @@
    "story": "east-loop-ship-channel-crash",
    "title": "One Dead as Three-Vehicle Crash Shuts Down East Loop at Ship Channel",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "taean-oil-spill-anniversary",
+   "title": "On this day in Korea - Dec. 7, 2007 : Taean oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "towboat-barges-steering-guide",
+   "title": "How A Towboat Steers Forty Barges Around A Bend",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "newfoundland-container-ship-salvage",
+   "title": "On a Newfoundland beach, the last section of a 679-foot container ship that couldn't be refloated has been dragged out of the water nearly 22 months after it ran aground in a winter storm, with 88% of the ship already cut apart and hauled away",
+   "us": false
   }
  ],
  "learned": [
