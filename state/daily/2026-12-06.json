@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -111,6 +111,11 @@
    "conf": 85,
    "reason": "Geopolitical maritime confrontation between China and the Philippines Coast Guard.",
    "title": "US Embassy slams China's 'irresponsible, dangerous' actions vs PCG ship off Ilocos Norte"
+  },
+  {
+   "conf": 100,
+   "reason": "Foreign workers in Russia being recruited for the war in Ukraine.",
+   "title": "Foreigners who went to Russia seeking work reportedly recruited for the war in Ukraine"
   }
  ],
  "items": [
@@ -687,6 +692,27 @@
    "story": "savannah-firefighter-missing-at-sea",
    "title": "Bahamas Search Finds No Trace of Missing Savannah Firefighter",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "exeter-deep-sea-shark-expedition",
+   "title": "Exeter Joins Expedition Mapping Deep-Sea Sharks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three killed as petrol tanker hits parked bus in AP",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "edmonton-teen-fatal-pedestrian-collision",
+   "title": "Edmonton teen, 16, charged in fatal pedestrian collision",
+   "us": false
   }
  ],
  "learned": [
