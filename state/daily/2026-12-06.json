@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -503,6 +503,27 @@
    "story": "titanic-star-hilary-duff-concert",
    "title": "Fans Spot ‘Titanic’ Star Sweetly Enjoying Hilary Duff’s Holiday Show",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Sunken Halima Ship Spreads Cargo Along Cuba Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "coast-guard-rescues-pilot-plane-harbor",
+   "title": "Coast Guard Rescues Pilot After Plane Down In Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hong-kong-ferry-birth-reunion",
+   "title": "‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her",
+   "us": false
   }
  ],
  "morning_sent": false,
