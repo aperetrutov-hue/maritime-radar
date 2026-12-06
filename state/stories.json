@@ -9830,6 +9830,39 @@
   "topic": "High school basketball game",
   "us": true
  },
+ "freighter-final-voyage-lake-superior": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-06T14:50:50+00:00",
+  "headlines": [
+   "Freighter that nearly sank on Lake Superior in 2024 takes final voyage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-06T14:50:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUZweHlHMk5ybkU4RnYxNXRsV2R4NzBvUWc0WGFyVl9YcTNqM0dWdHExZm5nNVhWdUlYSzh0WGcxS3hVNDJreHlrOXhheGZ4SmZYMGlhZG0tVldMQ1pic2ttN3Z2V2c5b0FXV2RqTTNLYzhZcUUtNlBaOGhjME9TU1FLbjJhVWN0dUFaMXg0cE5TakFidzlPVWw5V2ZCV0RoSjg3T3NhWmV4VmRZbnI00gGvAUFVX3lxTE15RnB4eUcyTnJuRThGdjE1dGxXZHg3MG9RZzRYYXJWX1hxM2ozR1Z0cTFmbmc1WFZ1SVhLOHRYZzFLeFU0Mmt4eWs5eGF4ZnhKZlgwaWFkbS1WV0xDWmJza203dnZXZzlvQVdXZGpNM0tjOFlxRS02UFo4aGMwT1NTUUtuMmFVY3R1QVoxeDRwTlNqQWJ3OU9VbDlXZkJXRGhKODdPc2FaZXhWZFlucjQ?oc=5",
+   "published": "2026-12-06T08:00:00+00:00",
+   "title": "Freighter that nearly sank on Lake Superior in 2024 takes final voyage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUZweHlHMk5ybkU4RnYxNXRsV2R4NzBvUWc0WGFyVl9YcTNqM0dWdHExZm5nNVhWdUlYSzh0WGcxS3hVNDJreHlrOXhheGZ4SmZYMGlhZG0tVldMQ1pic2ttN3Z2V2c5b0FXV2RqTTNLYzhZcUUtNlBaOGhjME9TU1FLbjJhVWN0dUFaMXg0cE5TakFidzlPVWw5V2ZCV0RoSjg3T3NhWmV4VmRZbnI00gGvAUFVX3lxTE15RnB4eUcyTnJuRThGdjE1dGxXZHg3MG9RZzRYYXJWX1hxM2ozR1Z0cTFmbmc1WFZ1SVhLOHRYZzFLeFU0Mmt4eWs5eGF4ZnhKZlgwaWFkbS1WV0xDWmJza203dnZXZzlvQVdXZGpNM0tjOFlxRS02UFo4aGMwT1NTUUtuMmFVY3R1QVoxeDRwTlNqQWJ3OU9VbDlXZkJXRGhKODdPc2FaZXhWZFlucjQ?oc=5",
+  "names": [],
+  "one_line": "A freighter that nearly sank on Lake Superior in 2024 is now taking its final voyage.",
+  "recent": [
+   {
+    "published": "2026-12-06T08:00:00+00:00",
+    "source": "WLNS 6 News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "WLNS 6 News"
+  ],
+  "title": "Freighter that nearly sank on Lake Superior in 2024 takes final voyage",
+  "topic": "Lake Superior freighter final voyage",
+  "us": true
+ },
  "freighters-annapolis-anchorage": {
   "alerted": null,
   "big_sent": false,
@@ -17372,34 +17405,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T07:16:32+00:00",
-  "brk_score": 5,
+  "brk_at": "2026-12-06T14:50:50+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-06T07:16:32+00:00",
   "headlines": [
-   "Three killed, seven injured in a road accident at Nakkapalli"
+   "Three killed, seven injured in a road accident at Nakkapalli",
+   "Three killed, seven injured as tanker crashes into bus on NH-16 in Anakapalli district"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T07:16:32+00:00",
+  "last_seen": "2026-12-06T14:50:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWUcyS3VoeGFtVHptNGRPZXhVaUZPeEdQX1dfaWpvTlZlcGo0bnVreVc5NEZlLUdvWW5WekRpZ0R3RFBvM2ZydjdwWkNITUFndFhwWk1ib3QzOU5jN1ZWMFRSZDE4WFdLSkplSEF0LW1SMHVFZ1U5YThNWm1hM3JYR0Y1SDlzUXVMY0lTRDNzcWd3Zk9GTFZxU21qT0pUdVFFd2RVT2MwX3FTM1dZYU55WS14dnNTS3VTRXl1VTQ1TmpLOXNQVzVxUUJleHROeGdmdDc0S0xKX01xVTFuWWoybDV30gHiAUFVX3lxTE9ZRzJLdWh4YW1Uem00ZE9leFVpRk94R1BfV19pam9OVmVwajRudWt5Vzk0RmUtR29ZblZ6RGlnRHdEUG8zZnJ2N3BaQ0hNQWd0WHBaTWJvdDM5TmM3VlYwVFJkMThYV0tKSmVIQXQtbVIwdUVnVTlhOE1abWEzclhHRjVIOXNRdUxjSVNEM3NxZ3dmT0ZMVnFTbWpPSlR1UUV3ZFVPYzBfcVMzV1lhTnlZLXh2c1NLdVNFeXVVNDVOaks5c1BXNXFRQmV4dE54Z2Z0NzRLTEpfTXFVMW5ZajJsNXc?oc=5",
-   "published": "2026-12-06T05:37:08+00:00",
-   "title": "Three killed, seven injured in a road accident at Nakkapalli"
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRYa2FGN2dmbEdVaEliR0FYRThNWXRMV2xjS3lhMGFob0Y1MGp3WTI3ZGNtX1NpNHNxdTNOemREdXdCaVd0MDFQZkY5UDN1NWFURXNJZWdUM29rODlFY2NrejlQSjV5TVVWVkhwMHB3aktBVnVHRDV2QlBNc0wzRzNRY21MMktSazhyUWJVbkhCWVdUZVNrdUtVMVZ5TXc4NS14WG12OHZxaUFZMUhvd2s1QUl1ZEx3NTZFR3pLaklkSFVwZS0zMEtvSG03dEVnY3lKZnNiMTZrdllvTDhYcS1Ec1N1NkVnUGk4RNIB8wFBVV95cUxQY1BCUHBnNW1lM0w3dzZlQnJNY2VGMW5WV1QwQ1F3TUNQNXRhdzhGUkRYM2dJLVVUU1NhdkUwSkhkYWpjc0NMX2lmNEcyMDFYQ0tweUtTb19WRzBYV3l0bHRvcGVaU2drbXhqbG00NmtRM3hYUFNYZ3JBUzk5NEZwbUJNSFNzOXdNVE0xVVVxZldHeFFaMWFQaFV2emhhcUZ3ODVWVVdiaVJDWHUwN1U5QTFwU2wyYkhWQjEzNk81cFJkR3ZUOVo2Z3d4RUw1azNFNU8xVVNXeVU0akdSZWl1NUo4YnRSNGZFWk1hQThvUEI4QTA?oc=5",
+   "published": "2026-12-06T14:22:44+00:00",
+   "title": "Three killed, seven injured as tanker crashes into bus on NH-16 in Anakapalli district"
   },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWUcyS3VoeGFtVHptNGRPZXhVaUZPeEdQX1dfaWpvTlZlcGo0bnVreVc5NEZlLUdvWW5WekRpZ0R3RFBvM2ZydjdwWkNITUFndFhwWk1ib3QzOU5jN1ZWMFRSZDE4WFdLSkplSEF0LW1SMHVFZ1U5YThNWm1hM3JYR0Y1SDlzUXVMY0lTRDNzcWd3Zk9GTFZxU21qT0pUdVFFd2RVT2MwX3FTM1dZYU55WS14dnNTS3VTRXl1VTQ1TmpLOXNQVzVxUUJleHROeGdmdDc0S0xKX01xVTFuWWoybDV30gHiAUFVX3lxTE9ZRzJLdWh4YW1Uem00ZE9leFVpRk94R1BfV19pam9OVmVwajRudWt5Vzk0RmUtR29ZblZ6RGlnRHdEUG8zZnJ2N3BaQ0hNQWd0WHBaTWJvdDM5TmM3VlYwVFJkMThYV0tKSmVIQXQtbVIwdUVnVTlhOE1abWEzclhHRjVIOXNRdUxjSVNEM3NxZ3dmT0ZMVnFTbWpPSlR1UUV3ZFVPYzBfcVMzV1lhTnlZLXh2c1NLdVNFeXVVNDVOaks5c1BXNXFRQmV4dE54Z2Z0NzRLTEpfTXFVMW5ZajJsNXc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRYa2FGN2dmbEdVaEliR0FYRThNWXRMV2xjS3lhMGFob0Y1MGp3WTI3ZGNtX1NpNHNxdTNOemREdXdCaVd0MDFQZkY5UDN1NWFURXNJZWdUM29rODlFY2NrejlQSjV5TVVWVkhwMHB3aktBVnVHRDV2QlBNc0wzRzNRY21MMktSazhyUWJVbkhCWVdUZVNrdUtVMVZ5TXc4NS14WG12OHZxaUFZMUhvd2s1QUl1ZEx3NTZFR3pLaklkSFVwZS0zMEtvSG03dEVnY3lKZnNiMTZrdllvTDhYcS1Ec1N1NkVnUGk4RNIB8wFBVV95cUxQY1BCUHBnNW1lM0w3dzZlQnJNY2VGMW5WV1QwQ1F3TUNQNXRhdzhGUkRYM2dJLVVUU1NhdkUwSkhkYWpjc0NMX2lmNEcyMDFYQ0tweUtTb19WRzBYV3l0bHRvcGVaU2drbXhqbG00NmtRM3hYUFNYZ3JBUzk5NEZwbUJNSFNzOXdNVE0xVVVxZldHeFFaMWFQaFV2emhhcUZ3ODVWVVdiaVJDWHUwN1U5QTFwU2wyYkhWQjEzNk81cFJkR3ZUOVo2Z3d4RUw1azNFNU8xVVNXeVU0akdSZWl1NUo4YnRSNGZFWk1hQThvUEI4QTA?oc=5",
   "names": [],
-  "one_line": "Three people were killed and seven injured in a highway traffic collision at Nakkapalli.",
+  "one_line": "Three people were killed and seven injured when a tanker crashed into a bus on NH-16 in the Anakapalli district.",
   "recent": [
    {
     "published": "2026-12-06T05:37:08+00:00",
     "source": "The Hindu",
     "trade": false
+   },
+   {
+    "published": "2026-12-06T14:22:44+00:00",
+    "source": "The Hindu",
+    "trade": false
    }
   ],
-  "score": 5,
+  "score": 15,
   "sources": [
    "The Hindu"
   ],
-  "title": "Three killed, seven injured in a road accident at Nakkapalli",
+  "title": "Three killed, seven injured as tanker crashes into bus on NH-16 in Anakapalli district",
   "topic": "Nakkapalli road accident",
   "us": false
  },
@@ -26415,40 +26454,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T16:56:20+00:00",
+  "brk_at": "2026-12-06T14:50:50+00:00",
   "brk_score": 45,
   "eff": 44,
   "first_seen": "2026-12-05T11:08:29+00:00",
   "headlines": [
    "Tunisia recovers 23 bodies, including four children, after boat sinks",
-   "23 migrants, including four children, die after boat sinks off Tunisia"
+   "23 migrants, including four children, die after boat sinks off Tunisia",
+   "Tunisian Coast Guard Rescues 14 Survivors And Recovers 23 Bodies, Including Four Children, After Migrant Boat Sinks Near Mahdia"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T16:56:20+00:00",
+  "last_seen": "2026-12-06T14:50:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUs4bFVSVVZRZjNQSU1DWVJyS2dfV25SOWdfYnhFcEt1c0M5SXJsUk91VUdVaDdlSkhDeF9XWDBIQ0Z0UWliVjlMejVwZzIxZEVtNDJzUXZ3T0w4OHlzWEk3Y0FhbmFXQUdpaEs5aldoMVVoZjhub2kxbElKNG1iSGdKRExUWDNjR0I2VjFYUEpTYTdORjNIYjRtTEo0Rk5aYW9mX3UyY1o3bjNJNWc?oc=5",
-   "published": "2026-12-05T11:36:55+00:00",
-   "title": "23 migrants, including four children, die after boat sinks off Tunisia"
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSXBlMFA0SFVNLUVKdWhudlVlVGdVd09zMkIyS2JJSjZ1WXZ5RnJnZi1YTUFwTG14WnB5d21qdDRvR0FPMDNrR00xRG1TR2p0T3hUVDVzLS1vel9QcjZWY01PZy1abW05dGFwR1djMkhINjBjT3VSQjBBZk8yNk9hLWthN2hObHQtUkstYTdpYm1CcGJtYWNUeWtQMzdveTVNVWtWZUl6UERLaU1xOXZUT0RmLUhDdkdEZlFfY3ZDRHRhN1lESHdCMGZ1QnpUR0NkdEV6bi1ud1hFaU55VWtBcjBJb3hETTR2bTRXeFZ2R290MDFPUjdiMVVadlJEWC00V0doTW9DU19PUVg2Um14VEZFcTNUcFUzSXc?oc=5",
+   "published": "2026-12-06T09:26:39+00:00",
+   "title": "Tunisian Coast Guard Rescues 14 Survivors And Recovers 23 Bodies, Including Four Children, After Migrant Boat Sinks Near Mahdia"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXRORVBtYkFTaFRXeDJlempobkh6Z05OcXRZcGY1VjlVLTF6R001TlRPR25DSnQzU20zYnFtMnFUUWFQX0NzWGE4MXdmdUl4aEFyVDVQa1pJRWRpajYxTG51T1ExLTZiQXVvS2pUZzRGUU8xZHBRNl8yUDBXOWxEdDNjbzhBVUNxNGc2OGZUYXRSSHFzejl2SUlYenNRb0E?oc=5",
   "names": [],
   "one_line": "Tunisia recovers 23 bodies after a migrant boat sinks off its coast.",
   "recent": [
    {
-    "published": "2026-12-05T10:55:30+00:00",
-    "source": "Daily Voice Of Asia",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T11:36:55+00:00",
-    "source": "News of Bahrain",
+    "published": "2026-12-06T09:26:39+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Daily Voice Of Asia",
-   "News of Bahrain"
+   "News of Bahrain",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Tunisia recovers 23 bodies, including four children, after boat sinks",
   "topic": "Migrant boat sinks off Tunisia",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 46,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -942,6 +942,27 @@
    "story": "fujian-highway-tunnel-truck-fire",
    "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nakkapalli-road-accident",
+   "title": "Three killed, seven injured as tanker crashes into bus on NH-16 in Anakapalli district",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "Tunisian Coast Guard Rescues 14 Survivors And Recovers 23 Bodies, Including Four Children, After Migrant Boat Sinks Near Mahdia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "freighter-final-voyage-lake-superior",
+   "title": "Freighter that nearly sank on Lake Superior in 2024 takes final voyage",
+   "us": true
   }
  ],
  "learned": [
