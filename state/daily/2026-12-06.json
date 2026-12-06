@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Fire on a tanker after colliding with a naval mine in the Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker rates spiked due to shipping attacks involving Iran and the US.",
+   "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks"
   }
  ],
  "items": [
