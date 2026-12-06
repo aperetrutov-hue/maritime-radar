@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMTA5Wk9NNXdfRnRzNFltNzVqNnpGWWlMWW5UWExDRWFnOXRTcHZZZGVYSVUzdC1fdG1qUDVybDdZRENyM1djX1lNWDNHNnZFWjlIQ3Z3RW5LaEIzWGpHTTFaVTNMMDBud1dHRS1GWW9uOEhHTnRiVDYxUkxERFhsR1MtaWtpTU4tWFNHWlpIblYycG5G?oc=5",
@@ -374,6 +374,27 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Petroleum tanker collides with bus in Andhra Pradesh, three dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "andhra-pradesh-tanker-bus-collision",
+   "title": "Three Killed Seven Injured in Petroleum Tanker Bus Collision Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "palawan-boat-capsized-rescue",
+   "title": "Coast Guard rescues stranded boat passengers off Occidental Mindoro",
+   "us": false
   }
  ],
  "morning_sent": false,
