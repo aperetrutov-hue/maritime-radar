@@ -1,5 +1,5 @@
 {
- "ai_calls": 114,
+ "ai_calls": 115,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -2354,6 +2354,27 @@
    "score": 55,
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Man Overboard: Leo Conlon vanished on an Allure of the Seas cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "transnet-tos-cyber-incident",
+   "title": "South Africa’s Transnet Reports Quick Recovery After Cyberattack",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "dow-chemical-mississippi-river",
+   "title": "Dow Released 40 Tons of Toxic Chemical Into Mississippi River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dc-aircraft-crash-investigation",
+   "title": "US Lawmakers Agree to Require Anti-Collision Tech on Planes After Washington Crash",
    "us": true
   }
  ],
