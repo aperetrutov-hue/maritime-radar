@@ -1,5 +1,5 @@
 {
- "ai_calls": 101,
+ "ai_calls": 107,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -35,6 +35,13 @@
    "time": "2026-12-07T15:59:31+00:00",
    "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
    "topic": "Carnival Luminosa power loss"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1Y2RjNiazNGenVhUzZWWUJQcHRXNnp5eTgxOUhOXzlHRHpaQnhLY2d6M0EtS0dmNHFRWWRBR1pVT2R1RGVoNEhXMVBxYzZkdW1BbGtZQU5Xczc1Q3gwQVlvQmtmVlV5SjhydU1jVk5PRE9pUHllOUJzTHRXdGRGdzBZN0RSN3Z6MjdlZnRPeTVKME5rMkFwaDh3?oc=5",
+   "story": "ms-volendam-amazon-sandbar",
+   "time": "2026-12-07T18:35:10+00:00",
+   "title": "Dutch cruise ship sailing after 24 hours stuck in the Amazon",
+   "topic": "Dutch cruise ship sails after Amazon grounding"
   }
  ],
  "blocked": [
@@ -342,6 +349,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Greece and Bahrain Chair UN Group Devoted to Navigational Freedom"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on tankers in the Middle East affecting oil shipping",
+   "title": "Oil Prices Slip as Middle East Tanker Attacks Continue"
+  },
+  {
+   "conf": 85,
+   "reason": "International coalition formed to defend vital sea lanes from conflict threats",
+   "title": "Over 20 countries form UN \"group of friends\" to defend vital sea lanes"
+  },
+  {
+   "conf": 70,
+   "reason": "Cruise cancellation due to security concerns in a conflict-adjacent region",
+   "title": "Major cruise line cancels 21-night final voyage over security concerns"
   }
  ],
  "items": [
@@ -1933,6 +1955,132 @@
    "story": "transnet-tos-cyber-incident",
    "title": "South Africa's Transnet scrambles to restore five container terminals after cyberattack",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dow-chemical-mississippi-river",
+   "title": "Dow Released More Than 40 Tons of Toxic Chemical Into Mississippi River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-4-old-river-bridge-crash",
+   "title": "Fatal Semi-Truck Crash on Highway 4, Old River Bridge in Contra Costa County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "manly-ferry-graveyard",
+   "title": "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dc-aircraft-crash-investigation",
+   "title": "Investigating the 2025 aircraft crash in DC: A Q&A with National Academies study chair Jim Bagian",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "spirit-of-toulouse-delivery",
+   "title": "China Delivers First Airbus RoRo Fitted with Six Wind Rotors",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Leo Conlon Went Overboard, Passengers Claim",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dion-uk-concerts-july",
+   "title": "‘Hello London!’ Dion to stage two UK concerts next July",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "carnival-bahamas-festive-decor",
+   "title": "Carnival’s Bahamas Destinations Get into Festive Mood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Pilot linked to plane that flew over Cuba makes new claims",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Dutch cruise ship sailing after 24 hours stuck in the Amazon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "smr-fuel-testing-dutch-reactor",
+   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "funchal-new-years-eve-cruise",
+   "title": "Funchal New Year’s Eve Cruise Plans: 2 Ships Docked at Midnight",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "dali-key-bridge",
+   "title": "The Shadow Math Behind the Key Bridge Split:",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "arleigh-burke-flight-iii",
+   "title": "Arleigh Burke-Class Flight III",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -1508,6 +1508,39 @@
   "topic": "Arizona storms bring rain and snow",
   "us": true
  },
+ "arleigh-burke-flight-iii": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Arleigh Burke-Class Flight III"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1NrLWxGdXM1bzRRVzkyX3hLa25VRDVfNXhzcTg4cVFSc3JFbFN5aDZmNE82eVhOb1V1cldJMkg2d2l5am0tY3RLLWoyaUhKWTBOTzZUd0RUV2NJYnBTVWEzRTFQdms3M2NiblZCWWgtVHNJRmViV3VjeEY0YWFZanROcEF3RFVwUnVpUVY1XzJVeXZkR0ZtNkNsZ0lQWXA0Vi1UTkg4ZFE?oc=5",
+   "published": "2026-12-07T18:33:53+00:00",
+   "title": "Arleigh Burke-Class Flight III"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1NrLWxGdXM1bzRRVzkyX3hLa25VRDVfNXhzcTg4cVFSc3JFbFN5aDZmNE82eVhOb1V1cldJMkg2d2l5am0tY3RLLWoyaUhKWTBOTzZUd0RUV2NJYnBTVWEzRTFQdms3M2NiblZCWWgtVHNJRmViV3VjeEY0YWFZanROcEF3RFVwUnVpUVY1XzJVeXZkR0ZtNkNsZ0lQWXA0Vi1UTkg4ZFE?oc=5",
+  "names": [],
+  "one_line": "An overview details the capabilities of the US Navy Arleigh Burke-class Flight III destroyers.",
+  "recent": [
+   {
+    "published": "2026-12-07T18:33:53+00:00",
+    "source": "Army Recognition",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Army Recognition"
+  ],
+  "title": "Arleigh Burke-Class Flight III",
+  "topic": "Arleigh Burke-Class Flight III destroyer",
+  "us": true
+ },
  "arsenal-top-premier-league": {
   "alerted": null,
   "big_sent": false,
@@ -4726,6 +4759,39 @@
   "topic": "School cyberattack investigation",
   "us": true
  },
+ "carnival-bahamas-festive-decor": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Carnival’s Bahamas Destinations Get into Festive Mood"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnivals-bahamas-destinations-get-into-festive-mood/",
+   "published": "2026-12-07T18:19:24+00:00",
+   "title": "Carnival’s Bahamas Destinations Get into Festive Mood"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnivals-bahamas-destinations-get-into-festive-mood/",
+  "names": [],
+  "one_line": "Carnival Cruise Line decorated its private Bahamas destinations with festive holiday themes.",
+  "recent": [
+   {
+    "published": "2026-12-07T18:19:24+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Carnival’s Bahamas Destinations Get into Festive Mood",
+  "topic": "Carnival Bahamas destinations festive mood",
+  "us": true
+ },
  "carnival-cruise-ships-size-ranking": {
   "alerted": null,
   "big_sent": false,
@@ -6406,7 +6472,7 @@
  },
  "coast-guard-medevac-cruise-ship": {
   "alerted": "2026-12-07T14:42:03+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-07T14:42:03+00:00",
   "brk_score": 85,
@@ -6414,15 +6480,15 @@
   "eff": 30,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard evacuates man from cruise ship",
    "Coast Guard airlifts cruise ship passenger off Miami coast",
    "A video captured the U.S. Coast Guard (USCG) response to an emergency on a cruise ship in the waters off of Miami.",
    "Video shows medical evacuation of cruise ship passenger near Miami",
    "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
-   "Video shows air rescue of cruise ship passenger near Miami"
+   "Video shows air rescue of cruise ship passenger near Miami",
+   "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-07T14:42:03+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONFFXWGMxUFB2ejRhUjdxN3dNRWRQUHI4STNsaEk4bERMZmQtbFozbkR2SkdqX0JxWDF3SFNUZWxtMkNwRXRuNERhUkx3UUtoMVF5UmRNLWlFZ0hKN0hQREp0MElsMF8tQy1oNFFfM1JhMk83c0pQMkxVUEp1SThvZTJzalMzdW5jX0h0R2paMXlwd1pWZmJNd1dYWmNTWS1lWFlSTUlPak55TDFYQVpCWXg3LVQ5eDRkNUc5WGhEaXFkNjlweUZINVlIRWtnbDluLXJqZmI0dlotdTkxVmtCNzZRb0VIVy1BNVhwMG1NSldJZzA?oc=5",
    "published": "2026-12-07T13:30:01+00:00",
@@ -6458,6 +6524,11 @@
     "published": "2026-12-07T13:17:43+00:00",
     "source": "NBC 6 South Florida",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T12:16:16+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
    }
   ],
   "score": 85,
@@ -6465,7 +6536,8 @@
    "CBS News",
    "Facebook",
    "NBC 6 South Florida",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Cruise Addicts"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -8198,19 +8270,19 @@
   "eff": 41,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
    "Arup-SIBT Joint Venture Designs Key Bridge Rebuild",
    "Arup-SYSTRA JV Tapped to Design New Key Bridge",
    "Arup-SIBT JV to lead cable-stayed design for new Key Bridge",
    "Arup-SYSTRA Wins $95M Design Contract for Baltimore’s Francis Scott Key Bridge Rebuild",
-   "New Key Bridge design to restore Baltimore freight link"
+   "New Key Bridge design to restore Baltimore freight link",
+   "The Shadow Math Behind the Key Bridge Split:"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-07T10:01:25+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSlc0OVRsUWowNUZ2blUzOG5VbjU0VzUxS2ZGa2hUaWFXZHU5X04wLVlqQ3QzZmdwZ1ZtdWR5LUg4MkFzWWRWLTN0emQtQ0hEelNXNFYtWDZqTDdxcnFxM0dNY3ZiWXByYjhCemZVNXNveHlJZ3gtNEJ3M21FVWhuQW1ZOU1vQXVObWc?oc=5",
-   "published": "2026-12-07T09:20:59+00:00",
-   "title": "New Key Bridge design to restore Baltimore freight link"
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWGFMZHhJQzZVaWZnZUhFVEFybHdYeEJvOFpfd1lOMnJXcDM3NTV0MlJ2WTRFWXllZ29YSkhJSkY2S3JISm5tLXgxMjJPVEU4YkNjQVhJSE9mSzRvb1ZweDJFY21XOE1BbGlfaWFoR2IzRk1MTzA4Zk5pTQ?oc=5",
+   "published": "2026-12-07T11:02:11+00:00",
+   "title": "The Shadow Math Behind the Key Bridge Split:"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
   "names": [
@@ -8222,6 +8294,11 @@
     "published": "2026-12-07T09:20:59+00:00",
     "source": "Port Technology",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T11:02:11+00:00",
+    "source": "The Maryland Wire",
+    "trade": false
    }
   ],
   "score": 70,
@@ -8231,7 +8308,8 @@
    "Engineering News-Record",
    "Arup",
    "Construction Review",
-   "Port Technology"
+   "Port Technology",
+   "The Maryland Wire"
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
@@ -8507,6 +8585,41 @@
   ],
   "title": "An evening of Christmas worship, stories & songs with Dave Pettigrew",
   "topic": "Christmas worship and concert",
+  "us": true
+ },
+ "dc-aircraft-crash-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Investigating the 2025 aircraft crash in DC: A Q&A with National Academies study chair Jim Bagian"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSEpUcGczalJ4UGZqMTNUczdlek1HUVVjTkpjbTBfY3kzamt2bHYyY3VOTDVUd3dDbjlfbFo0RWgyNkc1bWZYUlNWTjNTNmlOcE93ZWtjVWs4ZlFuQzZxb3ZvMHdYRDZqUG9ZM0FQQmFJTjNvcElVRTVOYXRwOV9WUnRoOF9sbmp4ZnVPOXJlR045V3ZvVUQ1R2FpRmlhOUNmOVJYNjdWRXdobXVFWHZjY2FpYm56YWVjVXdUdXNqa1B1UTBJRjBDbTkzNzk1dw?oc=5",
+   "published": "2026-12-07T17:59:25+00:00",
+   "title": "Investigating the 2025 aircraft crash in DC: A Q&A with National Academies study chair Jim Bagian"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSEpUcGczalJ4UGZqMTNUczdlek1HUVVjTkpjbTBfY3kzamt2bHYyY3VOTDVUd3dDbjlfbFo0RWgyNkc1bWZYUlNWTjNTNmlOcE93ZWtjVWs4ZlFuQzZxb3ZvMHdYRDZqUG9ZM0FQQmFJTjNvcElVRTVOYXRwOV9WUnRoOF9sbmp4ZnVPOXJlR045V3ZvVUQ1R2FpRmlhOUNmOVJYNjdWRXdobXVFWHZjY2FpYm56YWVjVXdUdXNqa1B1UTBJRjBDbTkzNzk1dw?oc=5",
+  "names": [
+   "Jim Bagian"
+  ],
+  "one_line": "An interview discusses the investigation into a past aircraft crash in DC.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:59:25+00:00",
+    "source": "Michigan Engineering News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Michigan Engineering News"
+  ],
+  "title": "Investigating the 2025 aircraft crash in DC: A Q&A with National Academies study chair Jim Bagian",
+  "topic": "DC aircraft crash study Q&A",
   "us": true
  },
  "death-row-inmate-update": {
@@ -8837,6 +8950,39 @@
   "topic": "Diesel-to-electric crew transfer vessel",
   "us": false
  },
+ "dion-uk-concerts-july": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "‘Hello London!’ Dion to stage two UK concerts next July"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFhuNkpnVFM3bWpScW9jSm8wRjN5UHVhdGdiY09tcjFyUllOcGFOMlhjVTJXX0pmR3E3YVJpNWZkZjYtcnZXQ0tuQ0o1M0xwX1NhRUctNjBsODN1bWVYWU9oZmZqbHBhTzNjZ21waFNiUDNYU2h0VVRscGh2TXNwajVLUzBlMTk3SHRIVkxWMDV2V0dpMTRlUDRLcVhWWmR2VFJaWjdwNXFwVGVUNFJkVVhWU0TSAbgBQVVfeXFMT1FkMl9VcmQxQWI2VmpnZGFneG5tUldyM0pOU3VKWlp2SDNXVWxhTkZ3TG85R0ZiOTUxTHJoV0dpaUVnd3JFc3RGMXNrTm5Ea0VONnd6NjQ1NDM4UWdkaFdIekktd0NPN0lhOGFwRDdidlBKdWpZQS1FVWRwVFdVWEQ3elZjLTA2MlBfd1Y0ZHAzSnZlQ2pTMHBhQkZWLVFLdGY1ZEZvMEE2dEYzT1BfazRGWjdFeDA5cg?oc=5",
+   "published": "2026-12-07T18:11:59+00:00",
+   "title": "‘Hello London!’ Dion to stage two UK concerts next July"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFhuNkpnVFM3bWpScW9jSm8wRjN5UHVhdGdiY09tcjFyUllOcGFOMlhjVTJXX0pmR3E3YVJpNWZkZjYtcnZXQ0tuQ0o1M0xwX1NhRUctNjBsODN1bWVYWU9oZmZqbHBhTzNjZ21waFNiUDNYU2h0VVRscGh2TXNwajVLUzBlMTk3SHRIVkxWMDV2V0dpMTRlUDRLcVhWWmR2VFJaWjdwNXFwVGVUNFJkVVhWU0TSAbgBQVVfeXFMT1FkMl9VcmQxQWI2VmpnZGFneG5tUldyM0pOU3VKWlp2SDNXVWxhTkZ3TG85R0ZiOTUxTHJoV0dpaUVnd3JFc3RGMXNrTm5Ea0VONnd6NjQ1NDM4UWdkaFdIekktd0NPN0lhOGFwRDdidlBKdWpZQS1FVWRwVFdVWEQ3elZjLTA2MlBfd1Y0ZHAzSnZlQ2pTMHBhQkZWLVFLdGY1ZEZvMEE2dEYzT1BfazRGWjdFeDA5cg?oc=5",
+  "names": [],
+  "one_line": "Dion announced plans to stage two UK concerts next July.",
+  "recent": [
+   {
+    "published": "2026-12-07T18:11:59+00:00",
+    "source": "Kuwait Times",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Kuwait Times"
+  ],
+  "title": "‘Hello London!’ Dion to stage two UK concerts next July",
+  "topic": "Celine Dion UK concerts",
+  "us": false
+ },
  "discovery-bay-fatal-crash-old-river-bridge": {
   "alerted": null,
   "big_sent": false,
@@ -9155,6 +9301,39 @@
   ],
   "title": "Dorothy Sawyer Obituary",
   "topic": "Dorothy Sawyer obituary",
+  "us": true
+ },
+ "dow-chemical-mississippi-river": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Dow Released More Than 40 Tons of Toxic Chemical Into Mississippi River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sU1VOVTVucjFVTEN5QUNsbHNheUNxenRISE5IYnNIa29ITkxpYlJ4bUNGQ1lFRFR5N0ttdjN5SlhGWGJWRHRCc3J0c0RjREZaNlp6Z2d0b0NfZGF3SzFwUEl4RHNGdVRMSUpKb012aVZ1RHZP?oc=5",
+   "published": "2026-12-07T17:55:00+00:00",
+   "title": "Dow Released More Than 40 Tons of Toxic Chemical Into Mississippi River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sU1VOVTVucjFVTEN5QUNsbHNheUNxenRISE5IYnNIa29ITkxpYlJ4bUNGQ1lFRFR5N0ttdjN5SlhGWGJWRHRCc3J0c0RjREZaNlp6Z2d0b0NfZGF3SzFwUEl4RHNGdVRMSUpKb012aVZ1RHZP?oc=5",
+  "names": [],
+  "one_line": "Dow released toxic chemicals into the Mississippi River.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:55:00+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Demokratis.co.id"
+  ],
+  "title": "Dow Released More Than 40 Tons of Toxic Chemical Into Mississippi River",
+  "topic": "Dow chemical spill Mississippi River",
   "us": true
  },
  "drifting-collision-risk": {
@@ -10837,19 +11016,19 @@
   "eff": 88,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Bahamas Search Finds No Trace of Savannah Firefighter",
    "‘Devoted’ Firefighter’s Family Speaks Out After He’s Declared Dead Days After Going Overboard on Thanksgiving Cruise",
    "Bahamas Search Fails to Find Missing Savannah Firefighter",
    "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy",
    "‘They waited like eight hours’: Wife questions cruise line after Georgia firefighter goes overboard",
-   "Beloved firefighter's family speaks out as he's declared dead after going overboard on holiday cruise"
+   "Beloved firefighter's family speaks out as he's declared dead after going overboard on holiday cruise",
+   "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Leo Conlon Went Overboard, Passengers Claim"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-07T17:27:25+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYVExd0U5VWxheUtTb2FsOHV4cWVKOTJ3LTBoSGxYMS02YTMyMEUtRjJycFYxTC1WTktEdlIwR25obmo0eG9fUUwyZXhqRVF5UEF1OGZ3aUtHazQ4OXRfR095VzB5M1BtbEZKUHRybFlzZlhidDV1WldFSTRucGNPck5fZmhaMWdndmlCOG82THpTbmxJYTFraVc5MDc3eXRuNzg5aURwSFRZY0ZfTC1WYVhDem0yb0tIZFNPdzVaSElDUWk5TkhZWE9YSGVFbU9fclExWG5acE1ZS1lPd2NrOVRzYjBnQV9TNklodGJR0gGCAkFVX3lxTE5hTU1qSzI1T1lkXzVWOG10MlpHazhoV0VON2k4RVpiRVI4ay1zbnB3NElKcmhTVDlaUVZtdWN1VU1sSlFINzJjMnlyUDF2WXNFT25zZ1V1TUpLMUloZi0wOE4yRmZzSlNydjY2NlBzaURIQ01URjItYTljZWphZW9RNjdWZEdCekZnaDZvZ25qZHNTNHp0Mmk4dmoxYnJwSEpVSDRXalNXemZDUmV1dmxuWnpiVmZ6c2l1U2lybnB5SWdJN2Z2UHRRdF9PSGVCZnZSSXMxNTVVcnN5c3pHNGtFckR4VEU5dHZGTXh6ckZ2UkVmbnVIN3Z6aGQ2Mmo5OGFZUQ?oc=5",
-   "published": "2026-12-07T17:19:33+00:00",
-   "title": "‘They waited like eight hours’: Wife questions cruise line after Georgia firefighter goes overboard"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdk94ZDlHUWdQUURHaENDcnZ3V3c2Z0p5NXlBOU4zNEJQbVhvZ1RCNzdvd1FKU0ZDTjE5MlJuT0F5bkJncUJiSEtpVHZTQWh1eDVLOHBzRTJrRnZ1bnJEM2s2bk5SNll4Z0QwN3pSTFBrMkJLN3h3LWdGaTN2VEJzbjEtQnRhYlR4ZHlRRmFvSFVsblRHcDE5Y1NmdmlHTjdTWXVRRkV4eHFVaTZONzEtcXdObHhrZ3pZQjBvV3pUdEY?oc=5",
+   "published": "2026-12-07T18:18:16+00:00",
+   "title": "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Leo Conlon Went Overboard, Passengers Claim"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -10866,6 +11045,11 @@
    {
     "published": "2026-12-07T16:28:09+00:00",
     "source": "UNILAD",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T18:18:16+00:00",
+    "source": "People.com",
     "trade": false
    }
   ],
@@ -12174,6 +12358,39 @@
   ],
   "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
   "topic": "Fujian highway tunnel fire",
+  "us": false
+ },
+ "funchal-new-years-eve-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Funchal New Year’s Eve Cruise Plans: 2 Ships Docked at Midnight"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HOGVNenJHSmZ6SHFMMkw3MkJYZmZtNGpGLWJaOThxcHlpMUtNQlYzdzFGVFV5SVFZa0V6anI3dHJjTkpVQVNqSmJCa0ZrandVWGlQNkJBNDJlR09XZ2otLWpBUzhXeVU4MzdZLUFDRmd0V2VMRmltag?oc=5",
+   "published": "2026-12-07T17:35:55+00:00",
+   "title": "Funchal New Year’s Eve Cruise Plans: 2 Ships Docked at Midnight"
+  },
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HOGVNenJHSmZ6SHFMMkw3MkJYZmZtNGpGLWJaOThxcHlpMUtNQlYzdzFGVFV5SVFZa0V6anI3dHJjTkpVQVNqSmJCa0ZrandVWGlQNkJBNDJlR09XZ2otLWpBUzhXeVU4MzdZLUFDRmd0V2VMRmltag?oc=5",
+  "names": [],
+  "one_line": "Funchal announced its New Year's Eve cruise plans featuring two ships docked at midnight.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:35:55+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Funchal New Year’s Eve Cruise Plans: 2 Ships Docked at Midnight",
+  "topic": "Funchal New Year's Eve cruise plans",
   "us": false
  },
  "gabe-newell-counter-strike-knife": {
@@ -14201,6 +14418,39 @@
   ],
   "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
   "topic": "Hit-and-run suspect denied bond",
+  "us": true
+ },
+ "highway-4-old-river-bridge-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Fatal Semi-Truck Crash on Highway 4, Old River Bridge in Contra Costa County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjdaQkxrRUt4blZGZVE5cHhwYnlUVVp2MEdnV3R5dWVQNHBVVWtNT1VaOFlGT2Z4dXhueHpOdmU5cDM3aUtDTmF4U0d6cTFTU013VGh6NlNlWlJjaWFsdVM2czRDZV9zWjdEYXZxVHRQeTJVd19BdDJUeXIyTW5YYjdmaHI2SFlyd1JydDVGejY3emhra0RUTTB1T29sNUVQdi15TXdaXzRxN1NIdXpBYlVpVWhVU0Fmbl9Z?oc=5",
+   "published": "2026-12-07T17:58:08+00:00",
+   "title": "Fatal Semi-Truck Crash on Highway 4, Old River Bridge in Contra Costa County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjdaQkxrRUt4blZGZVE5cHhwYnlUVVp2MEdnV3R5dWVQNHBVVWtNT1VaOFlGT2Z4dXhueHpOdmU5cDM3aUtDTmF4U0d6cTFTU013VGh6NlNlWlJjaWFsdVM2czRDZV9zWjdEYXZxVHRQeTJVd19BdDJUeXIyTW5YYjdmaHI2SFlyd1JydDVGejY3emhra0RUTTB1T29sNUVQdi15TXdaXzRxN1NIdXpBYlVpVWhVU0Fmbl9Z?oc=5",
+  "names": [],
+  "one_line": "A fatal semi-truck crash occurred on Highway 4 at the Old River Bridge in Contra Costa County.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:58:08+00:00",
+    "source": "californiainjuryaccidentlawyer.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "californiainjuryaccidentlawyer.com"
+  ],
+  "title": "Fatal Semi-Truck Crash on Highway 4, Old River Bridge in Contra Costa County",
+  "topic": "Fatal truck crash Old River Bridge",
   "us": true
  },
  "highway-501-fatal-pedestrian-crash": {
@@ -18466,6 +18716,39 @@
   "topic": "Silver Muse arrives in Mangaluru",
   "us": false
  },
+ "manly-ferry-graveyard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5cWRlTnNYck9lQ2x0WmYwQmtaUHRJSW5ldWdVRVgtRHNyMUhVQVBqWDQxSlpsNVEzQ1NLdjdiTE9sQUlTYWhVanZzSTBubnQtN09v?oc=5",
+   "published": "2026-12-07T18:02:45+00:00",
+   "title": "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5cWRlTnNYck9lQ2x0WmYwQmtaUHRJSW5ldWdVRVgtRHNyMUhVQVBqWDQxSlpsNVEzQ1NLdjdiTE9sQUlTYWhVanZzSTBubnQtN09v?oc=5",
+  "names": [],
+  "one_line": "A beloved Manly ferry was towed to its final resting place under the cover of darkness.",
+  "recent": [
+   {
+    "published": "2026-12-07T18:02:45+00:00",
+    "source": "شبكة تواصل الإخبارية",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "شبكة تواصل الإخبارية"
+  ],
+  "title": "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness",
+  "topic": "Manly ferry taken to graveyard",
+  "us": false
+ },
  "maputo-cruise-season-start": {
   "alerted": null,
   "big_sent": false,
@@ -19802,20 +20085,20 @@
   "eff": 77,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "New Orleans Boat Crash: Tanker Hits River Cruise Ship, 32 Hospitalized as All Passengers Are Accounted For",
    "New Orleans Harbor Police Chief's Risky Rescue Decision Helps Save 190 People From Capsizing Cruise Ship",
    "32 hurt after tanker hits river cruise ship on Mississippi River",
    "Mississippi River Collision Highlights Maritime Safety Concerns",
    "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
-   "Tanker hits docked river cruise boat in New Orleans, but no fatalities"
+   "Tanker hits docked river cruise boat in New Orleans, but no fatalities",
+   "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one case"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-04T10:56:06+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Bd003bkc1OW5leUhvd0tWV0hrTW9fTmhqMG4zekM5QjFnRnFUQmoyaHlrajRTZlBSdm9jN0JwakNETDg2Yi05cWoxMA?oc=5",
-   "published": "2026-12-04T06:02:02+00:00",
-   "title": "Tanker hits docked river cruise boat in New Orleans, but no fatalities"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlJ6WDNydFR1a2FFWmxxZGF5WHpZcmxhNnJMbHNzamhhMHh5LXJxVFZUdmpsQkg2d203V1RoMENSWFhFSnppWmFaYVdjM0hEQkFuTlFqbW1NcS1aTmpPUWltdjd4RDlVNk1UOEx1ZEkwYTVCUV96QldEcE1fT1ByYk1nbkZFVUZnSlpHMHZmU0tjTC1aZ3RwSEJ1RQ?oc=5",
+   "published": "2026-12-07T18:09:00+00:00",
+   "title": "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one case"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -19825,8 +20108,8 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-04T06:02:02+00:00",
-    "source": "AFP.com",
+    "published": "2026-12-07T18:09:00+00:00",
+    "source": "WDSU",
     "trade": false
    }
   ],
@@ -19838,7 +20121,8 @@
    "WXLV",
    "The Log Newspaper",
    "KRCR",
-   "AFP.com"
+   "AFP.com",
+   "WDSU"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -20235,7 +20519,7 @@
   "us": false
  },
  "ms-volendam-amazon-sandbar": {
-  "alerted": null,
+  "alerted": "2026-12-07T18:35:10+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-07T17:46:49+00:00",
@@ -20247,10 +20531,11 @@
    "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
    "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River",
    "Holland America's Volendam Freed From Amazon Sandbank",
-   "Holland America Cruise Ship Grounds Transiting Brazilian Amazon"
+   "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
+   "Dutch cruise ship sailing after 24 hours stuck in the Amazon"
   ],
-  "hot": null,
-  "last_seen": "2026-12-07T17:46:49+00:00",
+  "hot": "ms-volendam-amazon-sandbar",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/holland-america-cruise-ship-grounds-transiting-brazilian-amazon",
    "published": "2026-12-07T17:23:31+00:00",
@@ -20286,6 +20571,11 @@
     "published": "2026-12-07T17:23:31+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T11:09:25+00:00",
+    "source": "DutchNews.nl",
+    "trade": false
    }
   ],
   "score": 82,
@@ -20293,7 +20583,8 @@
    "Crew Center",
    "CruiseMapper cruise news",
    "Wisevoter",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "DutchNews.nl"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
@@ -24445,10 +24736,11 @@
   "headlines": [
    "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
    "Pilot flies again after dropping leaflets over Cuba",
-   "Pilot who dropped leaflets over Cuba may be planning another mission"
+   "Pilot who dropped leaflets over Cuba may be planning another mission",
+   "Pilot linked to plane that flew over Cuba makes new claims"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T17:56:28+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFJWQTFULXdwQW84YjJ0MVhUZjJxQ2hDclZ1STJrQlF1ZDg2eGRXLVoyWEl0ZGJwRGp2SkZILWRjdndwa25aM1I3ZFp4ME41YklzUHluM09TclFGZm1EdnlzMnVZVm9KemQxNlFkSkVHWDRXdnEwYkxvd1J6d0N1ZFE5eTBZamdmcWdlVXdXc1lENGVZVFF0T3h1M0FFaldtZjNhclZnNmM?oc=5",
    "published": "2026-12-07T17:30:00+00:00",
@@ -24467,11 +24759,17 @@
     "published": "2026-12-07T17:30:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T17:12:20+00:00",
+    "source": "NBC 6 South Florida",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "NBC 6 South Florida"
   ],
   "title": "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
   "topic": "Pilot safe amid Everglades search",
@@ -26197,14 +26495,15 @@
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
    "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
-   "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland"
+   "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland",
+   "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T17:27:25+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/royal-caribbean-starts-building-its-sixth-icon-class-mega-ship-in-finland/227758",
-   "published": "2026-12-07T17:20:03+00:00",
-   "title": "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXJKS2R2dmU2NDlHOXFUOXVlSGJBQWFsZlBFbG9SZW9HSUQxZWRwMFJNNVdmUlUxaklNajZTLU5VZ2FTVzY0aGx3S0J3Z2dfS1FCMnNzbjZ2WFBVRDkxdS12QU1ITXcydHZlQUNZNUZYWjNDXzRoRDVNUGl0WEJOLThDeGgwaW1iUXBBbmlhaEktMUZfTFRDNjk4YmxOaWxGTEM1UnY4bl9Oamc?oc=5",
+   "published": "2026-12-07T18:09:00+00:00",
+   "title": "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/royal-caribbean-marks-sixth-icons-construction-start-at-meyer-turku/",
   "names": [],
@@ -26219,12 +26518,18 @@
     "published": "2026-12-07T17:20:03+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T18:09:00+00:00",
+    "source": "Travel Pulse",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Cruise Industry News",
-   "Cruise Hive"
+   "Cruise Hive",
+   "Travel Pulse"
   ],
   "title": "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -28449,6 +28754,39 @@
   "topic": "Fatal crash west of Smiths Falls",
   "us": false
  },
+ "smr-fuel-testing-dutch-reactor": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "Fuel and materials for US SMR designs to be tested in Dutch reactor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXREUktSeEpIbExyYVlXVWJ3di1Fczg3Rlp1cGtpTnpvNklhcEVkYU9ndGZFVTZ3NElLNXhneW1Gb2hWUGthaktBeENPbkhBY3JZWmtJbzMxOVRMWmhxa2RyUU1Xb1V1RHVnbEF4VlNheDNUR2N5T3MtM0FKZkpCTFhZeWNLb09kS242VUdLcG1INUo2R1BEd2JnV044cGpfRzFIN1pjVGgwR28?oc=5",
+   "published": "2026-12-07T17:32:57+00:00",
+   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXREUktSeEpIbExyYVlXVWJ3di1Fczg3Rlp1cGtpTnpvNklhcEVkYU9ndGZFVTZ3NElLNXhneW1Gb2hWUGthaktBeENPbkhBY3JZWmtJbzMxOVRMWmhxa2RyUU1Xb1V1RHVnbEF4VlNheDNUR2N5T3MtM0FKZkpCTFhZeWNLb09kS242VUdLcG1INUo2R1BEd2JnV044cGpfRzFIN1pjVGgwR28?oc=5",
+  "names": [],
+  "one_line": "Fuel and materials for US Small Modular Reactor designs are scheduled for testing in a Dutch reactor.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:32:57+00:00",
+    "source": "World Nuclear News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "World Nuclear News"
+  ],
+  "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+  "topic": "US SMR fuel testing in Dutch reactor",
+  "us": true
+ },
  "snow-riders-snow-tubing-slope": {
   "alerted": null,
   "big_sent": false,
@@ -28894,6 +29232,41 @@
   "title": "Carnival horror as family watch their child, six, get sucked into popular spinning ride enjoyed across America",
   "topic": "Child injured on amusement ride",
   "us": true
+ },
+ "spirit-of-toulouse-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T18:35:10+00:00",
+  "headlines": [
+   "China Delivers First Airbus RoRo Fitted with Six Wind Rotors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T18:35:10+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/china-delivers-first-airbus-roro-fitted-with-six-wind-rotors",
+   "published": "2026-12-07T17:53:04+00:00",
+   "title": "China Delivers First Airbus RoRo Fitted with Six Wind Rotors"
+  },
+  "link": "https://maritime-executive.com/article/china-delivers-first-airbus-roro-fitted-with-six-wind-rotors",
+  "names": [
+   "Spirit of Toulouse"
+  ],
+  "one_line": "China delivered the first Airbus RoRo ship fitted with six wind rotors.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:53:04+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "China Delivers First Airbus RoRo Fitted with Six Wind Rotors",
+  "topic": "Airbus wind-rotor RoRo delivery",
+  "us": false
  },
  "springfield-homes-market": {
   "alerted": null,
@@ -29636,25 +30009,25 @@
  },
  "stranded-sailor-help-sign-key-west": {
   "alerted": "2026-12-07T08:05:27+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-07T15:20:50+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
-   "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
    "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign",
    "Stranded Sailor Saved by Desperate Last-Ditch Move",
    "Stranded mariner rescued after drifting for 2 days: Coast Guard",
    "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard",
-   "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days"
+   "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
+   "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-07T17:27:25+00:00",
+  "last_seen": "2026-12-07T18:35:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFVESURRN3JSVHpfcG4wYU54UTJ0SjdudlBsMVZIZ1lYNDNta2h0V1hWMnEyS1hRWEN6WmQ1X1BCTGxUMWJUN0ZvMV9kWEZYUVdvT1ZxSmFjcVJVaEczY2Q0bGgxXzE3NTM5V3ozUjFmeTdsc2NMNEdwTFpiREVIdmNULXhOTDlleDA2ZmwyeEcyY0JkWVRneHZyNWpmME9QT0Y3dW9RMUMtRTBYdkdfTXB1Y1oxX2l0TUJ0RllDMFQwaUpFdnRkOA?oc=5",
-   "published": "2026-12-07T17:22:01+00:00",
-   "title": "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHdnWDg5Mkd6OTJBVUhMalRXbVR6MWhoRDlLSy04Zm1HaHo1ankxTHFLNlJRUVlsbWVOYkY1bnNYMjg2aUlvQ2xfWkhabVBDdUJhbThveE5VSEJLVGtRQ1lPS2FFcExYLXFvdV9pUnN6UTJfWnFWZ0t4QXhXa0MzemFsbjRVU3d3TzJlV1dfTEl0SkQ4NHF6TnBqSUxrbkxRc1ZIZ2xrbjlHR3Nla29BYmZMRQ?oc=5",
+   "published": "2026-12-07T18:14:15+00:00",
+   "title": "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West"
   },
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFVESURRN3JSVHpfcG4wYU54UTJ0SjdudlBsMVZIZ1lYNDNta2h0V1hWMnEyS1hRWEN6WmQ1X1BCTGxUMWJUN0ZvMV9kWEZYUVdvT1ZxSmFjcVJVaEczY2Q0bGgxXzE3NTM5V3ozUjFmeTdsc2NMNEdwTFpiREVIdmNULXhOTDlleDA2ZmwyeEcyY0JkWVRneHZyNWpmME9QT0Y3dW9RMUMtRTBYdkdfTXB1Y1oxX2l0TUJ0RllDMFQwaUpFdnRkOA?oc=5",
   "names": [],
@@ -29694,6 +30067,11 @@
     "published": "2026-12-07T17:22:01+00:00",
     "source": "Breitbart",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T18:14:15+00:00",
+    "source": "Wide Open Country",
+    "trade": false
    }
   ],
   "score": 80,
@@ -29701,7 +30079,8 @@
    "Daily Mail",
    "NewsBreak: Local News & Alerts",
    "ABC News - Breaking News, Latest News and Videos",
-   "Breitbart"
+   "Breitbart",
+   "Wide Open Country"
   ],
   "title": "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
   "topic": "Stranded sailor rescued off Key West",
