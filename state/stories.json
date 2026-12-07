@@ -2225,6 +2225,41 @@
   "topic": "Benetti wins boat builder award",
   "us": true
  },
+ "benguet-taxi-dump-truck-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T05:20:41+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-07T05:20:41+00:00",
+  "headlines": [
+   "Taxi, dump truck collision sparks grassfire in Benguet"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T05:20:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFJvYUh5bGVteDNUMjFxRE9tYWtubzJGQ1g2eUpCNkRnRU1GOXhUT3BYRjRMeldtaGlZdWZsa2ptV1FvcUI2WUU0eWpoalAzQmtxV09jekV1VkxCdkJ5UWdKOVBJZm55OHhEU1pmbVhZRlppSkVoVDl2b0dKU25zLURLR25SdXlYajloQms2aXc0YjFubVY0UFBTbUFrXzVCV0d0OU1PbGE3aXNueE5N?oc=5",
+   "published": "2026-12-07T04:27:45+00:00",
+   "title": "Taxi, dump truck collision sparks grassfire in Benguet"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFJvYUh5bGVteDNUMjFxRE9tYWtubzJGQ1g2eUpCNkRnRU1GOXhUT3BYRjRMeldtaGlZdWZsa2ptV1FvcUI2WUU0eWpoalAzQmtxV09jekV1VkxCdkJ5UWdKOVBJZm55OHhEU1pmbVhZRlppSkVoVDl2b0dKU25zLURLR25SdXlYajloQms2aXc0YjFubVY0UFBTbUFrXzVCV0d0OU1PbGE3aXNueE5N?oc=5",
+  "names": [],
+  "one_line": "A collision between a taxi and a dump truck sparked a grassfire in Benguet.",
+  "recent": [
+   {
+    "published": "2026-12-07T04:27:45+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "Taxi, dump truck collision sparks grassfire in Benguet",
+  "topic": "Taxi and dump truck collision",
+  "us": false
+ },
  "best-dive-watches-2026": {
   "alerted": null,
   "big_sent": false,
@@ -15054,6 +15089,39 @@
   "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch",
   "topic": "SpaceX launch bus tour",
   "us": true
+ },
+ "khulna-district-jubodal-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T05:20:41+00:00",
+  "headlines": [
+   "Khulna district Jubodal general secretary shot dead, 3 others injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T05:20:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54Z3dLSkdDNHhGel9xSHRXUEhrOFNuakFuM1gzS1IwOVNlU0NkZDRreVYtQmd3V3N4cGdHOENkNE5iLUhzNUgyblhtRHk5dw?oc=5",
+   "published": "2026-12-07T05:05:51+00:00",
+   "title": "Khulna district Jubodal general secretary shot dead, 3 others injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54Z3dLSkdDNHhGel9xSHRXUEhrOFNuakFuM1gzS1IwOVNlU0NkZDRreVYtQmd3V3N4cGdHOENkNE5iLUhzNUgyblhtRHk5dw?oc=5",
+  "names": [],
+  "one_line": "A local political leader was shot dead and three others were injured in the Khulna district.",
+  "recent": [
+   {
+    "published": "2026-12-07T05:05:51+00:00",
+    "source": "Bangladesh Sangbad Sangstha (BSS)",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Bangladesh Sangbad Sangstha (BSS)"
+  ],
+  "title": "Khulna district Jubodal general secretary shot dead, 3 others injured",
+  "topic": "Political shooting in Khulna",
+  "us": false
  },
  "killer-whales-attack-blue-whales": {
   "alerted": null,
