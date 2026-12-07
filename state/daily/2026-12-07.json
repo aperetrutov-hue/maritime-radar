@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 78,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -297,6 +297,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "HMS Prince of Wales Sailed Through Houthi Drone Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Forces Kill 2 in Strike on Alleged Drug Boat in the Caribbean"
   }
  ],
  "items": [
@@ -1635,6 +1640,55 @@
    "score": 75,
    "story": "carnival-luminosa-loses-power-darwin",
    "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "penang-cruise-passenger-surge",
+   "title": "Penang cruise ship calls surge 222.99% to 595,404 visitors",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Cruise Ship Passenger From Texas Indicted In Fatal Room Attack After Dinner Argument",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Harding+ Credits Teams Behind Carnival Luminosa’s Retail Makeover",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Carnival Luminosa Loses Power Off Western Australia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "billionaire-yacht-refurbishment",
+   "title": "Oceanco Refits Indratus as Support Vessel for the Inkfish Fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hanwha-philly-jones-act-tanker",
+   "title": "Hanwha Philly Shipyard begins construction of four-ship Jones Act tanker series",
    "us": true
   }
  ],
