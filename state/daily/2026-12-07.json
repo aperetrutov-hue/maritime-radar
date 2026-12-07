@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-07T02:28:33+00:00",
    "title": "Stranded sailor rescued off Key West after 2 days adrift",
    "topic": "Stranded sailor rescued Key West"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkRxZTE1YUd4R0NyMWo1dmFMVkNyaldScjI4dkF1NTV1XzVsRkNvQVdPY3ZWVGFFcWlWSkVrU1VFTUVKSGNNRXZJVGpYZ2ZaS1E3al83cnNqNnZ1ZjRrMU1iSXB4dEUtZUREenhFck5DTElTU1NVLXI2Tm9HT2VudUZlMEV3TUFzZjIybUVHTk1jZzJqY29JbTJwRi1tT3lzV1hzUlVlSHA4d2ZrazI5WUd4LXVOX2lXeUNqUXZHTmFldjZGckdKdG5YbDZNcG04eVZJTlFlbWdTd2tsMW5RWXB0SUg?oc=5",
+   "story": "stranded-sailor-help-sign-key-west",
+   "time": "2026-12-07T08:05:27+00:00",
+   "title": "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
+   "topic": "Stranded sailor rescued off Key West"
   }
  ],
  "blocked": [
@@ -665,6 +672,48 @@
    "score": 15,
    "story": "volunteer-dies-northern-nsw-fire-truck-crash",
    "title": "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "montenegro-shipping-ev-ban-lift",
+   "title": "Montenegro Shipping lifts ban on EVs, hybrids aboard vessels",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "grand-bahama-shipyard-lucayan-dry-dock",
+   "title": "VESSEL REVIEW | Lucayan – Grand Bahama Shipyard acquires floating dry dock with 130,000-tonne lifting capacity",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "hydrogen-fire-maasvlakte-apmt",
+   "title": "Hydrogen fire closes Maasvlakte, suspends APMT MVII operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "fleeming-jenkin-cable-layer-review",
+   "title": "VESSEL REVIEW | Fleeming Jenkin – Jan De Nul's 28,000-tonne-capacity cable layer for deep-water HVDC installation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "poseidon-icebreaking-tug-review",
+   "title": "VESSEL REVIEW | Poseidon – Icebreaking and escort tug for year-round operation in Baltic Sea",
    "us": false
   }
  ],
