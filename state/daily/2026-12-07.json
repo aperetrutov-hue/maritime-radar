@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -1259,6 +1259,69 @@
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "Hydrogen pipeline fire brings operations at Rotterdam’s Maasvlakte to a standstill",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "playa-blanca-cruise-stops",
+   "title": "New plans for cruise ships to stop in Playa Blanca",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard airlifts cruise ship passenger off Miami coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Shipwreck off Cuba sparks ‘treasure’ hunt",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "siloam-springs-tornado-damage",
+   "title": "Crews respond to Siloam Springs tornado damage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "amplitude-energy-gas-reservoir-australia",
+   "title": "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "oceanwide-expeditions-arctic-2028",
+   "title": "Oceanwide Expeditions Aims for New Farthest-North Arctic Record in 2028",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "allseas-deme-prgt-pipeline",
+   "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "A video captured the U.S. Coast Guard (USCG) response to an emergency on a cruise ship in the waters off of Miami.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "adirondac-fire-investigation",
+   "title": "NTSB Finds Electrical Source Likely Caused Adirondac Fire",
+   "us": true
   }
  ],
  "morning_sent": true,
