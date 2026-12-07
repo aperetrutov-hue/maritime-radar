@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -193,6 +193,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Another US aircraft mistakenly targeted downed F-16 near Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Turkish vessel hit by drones in the Black Sea, connected to the ongoing Russia-Ukraine conflict.",
+   "title": "Turkish vessel reportedly hit by multiple drones in Black Sea"
+  },
+  {
+   "conf": 90,
+   "reason": "China fires water cannon at a Philippine ship, part of ongoing territorial tensions in the South China Sea.",
+   "title": "VIDEO | Tensions flare again as China fires water cannon at Philippine ship near research vessel"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker attacks off the UAE coast connected to regional Middle East conflicts and maritime security threats.",
+   "title": "Six Possible Tanker Attacks Off UAE Raise Maritime Security Concerns"
   }
  ],
  "items": [
@@ -950,6 +965,90 @@
    "score": 30,
    "story": "cuba-endangered-sea-turtles",
    "title": "FEATURE | Stranded without fuel, Cuban authorities struggle to protect endangered sea turtles",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cheese-barge-london-reopening",
+   "title": "The Cheese Barge reopens in Paddington after kitchen floods",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sailgp-impact-league-title",
+   "title": "New Zealand’s Black Foils reclaim SailGP’s Impact League title",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "palnadu-car-crash",
+   "title": "Andhra Pradesh Horror: 6 Killed As Speeding Innova Crashes Into Hill On Ghat Road",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "highfield-honda-partnership",
+   "title": "Highfield Boats and Honda Marine launch North American partnership",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "state-trooper-cruiser-collision",
+   "title": "State trooper hurt when cruiser collides with tractor-trailer",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mississippi-river-rescue-packers-saints",
+   "title": "MARAD Honors Captain Leonard Stewart for Leadership During Mississippi Riverboat Emergency",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "toccoa-river-rising-mccaysville",
+   "title": "Toccoa River rising below bridge in McCaysville following storms",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ss-bannockburn-disappearance-1902",
+   "title": "In 1912, a Ship Carrying Christmas Trees Sank on Lake Michigan; Its Crew’s Story Became Part of Great Lakes History",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "spain-arrests-drug-lord-sito-minanco",
+   "title": "Spain Arrests High-Profile Drug Lord ‘Sito Miñanco,’ Tons of Cocaine Seized",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "hydrogen-fire-maasvlakte-apmt",
+   "title": "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sanlorenzo-launches-first-sl80a",
+   "title": "Sanlorenzo launches the first SL80A in Ameglia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "neversoft-caps-rib-industry",
+   "title": "Could NeverSoft caps solve one of the RIB industry’s biggest problems?",
    "us": false
   }
  ],
