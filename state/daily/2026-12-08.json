@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -154,6 +154,41 @@
    "score": 45,
    "story": "american-heritage-new-orleans",
    "title": "Attorneys meet with judge after tanker crash; bond set for Northshore murder suspect; major violent gang takedown",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-501-fatal-pedestrian-crash",
+   "title": "Pedestrian Suddenly Drops In Front Of Approaching Truck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "panerai-submersible-ice-dive",
+   "title": "Arthur Guérin-Boeri Tests the Panerai Submersible PAM01595 Beneath the Ice of Canadian Lakes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cobb-county-pedestrian-crash",
+   "title": "Police did not say whether charges are expected in the incident, which happened on Saturday. COBB COUNTY, Ga. - A 56-year-old pedestrian died in a crash Saturday, Cobb County Police say. The Cobb County Police Department announced the incident in",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Pilot who flew over Cuba dropping leaflets crash landed in the Everglades",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "ss-united-states-reef",
+   "title": "The SS United States sinking was not a funeral. It was the start of something bigger.",
    "us": true
   }
  ],
