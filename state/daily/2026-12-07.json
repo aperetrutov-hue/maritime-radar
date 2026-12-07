@@ -1,5 +1,5 @@
 {
- "ai_calls": 111,
+ "ai_calls": 114,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -49,6 +49,13 @@
    "time": "2026-12-07T19:54:35+00:00",
    "title": "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
    "topic": "Cruise passenger missing after ship departs St. Kitts"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOanRwV1Qta3RSMFdUeUhZQVBBMTVleVljNTJndjVuNlNuSFk4NlVEdTZfME5XTVllT1o3UmNfUWVkRENGYWloZ3lGQUhVUTNaYm5FN2FvT1JsSVNvbWM4azlkLXBMbG9pLXREazlGVmUyRm1BUGhjN3lOeHBqOEVGRE5yUUtDQQ?oc=5",
+   "story": "hatch-cover-accident-charleston",
+   "time": "2026-12-07T20:33:25+00:00",
+   "title": "A 160,000-ton container ship in Charleston had a hatch cover fall back onto it after a crane cable reportedly snapped mid-lift, damaging containers aboard, and the 1,200-foot vessel was moved to an idle former Navy terminal for repairs",
+   "topic": "Charleston container ship hatch cover accident"
   }
  ],
  "blocked": [
@@ -2249,6 +2256,104 @@
    "score": 65,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "american-cruise-lines-second-great-lakes-ship",
+   "title": "Demand fuels a second Great Lakes ship for American",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "phoenix-reisen-zdf-christmas-show",
+   "title": "Phoenix Reisen Supports ZDF Christmas Show",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "azamara-donates-pianos-heraklion",
+   "title": "Azamara Donates 2 Grand Pianos to Heraklion Music School",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "discovery-bay-fatal-crash-old-river-bridge",
+   "title": "1 dead, another injured in tanker truck overturn crash in eastern Contra Costa County near Discovery Bay: CHP",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mourners-remember-crash-victim",
+   "title": "Kailyn Gorga sentenced to 6 years for impaired crash that killed passenger",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-rescues-fishermen-karaikal",
+   "title": "Indian Coast Guard ship rescues eight fishermen in distress off the Karaikal coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-gem-deck-chair-fence",
+   "title": "Cruise Guest Fences Off Pool Space With Sideways Deck Chairs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "newport-arctic-security-cutters-homeport",
+   "title": "Newport, RI Identified as Homeport for Two Future Arctic Security Cutters",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "discovery-bay-fatal-crash-old-river-bridge",
+   "title": "1 dead, another injured after tanker truck, car crash in eastern Contra Costa Co.: CHP",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "discovery-bay-fatal-crash-old-river-bridge",
+   "title": "1 Killed in Contra Costa Crash on Old River Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "katt-williams-tour-mobile",
+   "title": "Katt Williams live tour coming to Regions Arena in Mobile April 2, 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hatch-cover-accident-charleston",
+   "title": "A 160,000-ton container ship in Charleston had a hatch cover fall back onto it after a crane cable reportedly snapped mid-lift, damaging containers aboard, and the 1,200-foot vessel was moved to an idle former Navy terminal for repairs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bruce-bochy-hall-of-fame",
+   "title": "'Class act' Bruce Bochy earns Baseball Hall of Fame spot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Man Overboard: Leo Conlon vanished on an Allure of the Seas cruise",
    "us": true
   }
  ],
