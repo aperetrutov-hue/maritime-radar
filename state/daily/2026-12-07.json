@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 74,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -280,6 +280,11 @@
    "conf": 90,
    "reason": "Directly connected to the spillover effects and proxy dynamics of the Ukraine war in Libya.",
    "title": "Libya Drawn Into Ukraine’s War: Benghazi Attack Deepens the Country’s Divisions"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on oil tanker by sea mine in Middle East conflict waters.",
+   "title": "Iran Navy: Fire Erupts on Oil Tanker After Sea Mine Hit"
   }
  ],
  "items": [
@@ -1542,6 +1547,41 @@
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "APMT MVII restores operations after hydrogen fire closes Maasvlakte",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "riviera-maya-cyclist-motorcycle-collision",
+   "title": "Cyclist killed and motorcycle driver serious in early morning collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "discovery-bay-fatal-crash-old-river-bridge",
+   "title": "Discovery Bay: CHP Investigating Fatal Crash Near Old River Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "kazakhstan-house-fire-gas-cylinder",
+   "title": "Risk of explosion arose during a house fire in Kazakhstan: rescuers removed a gas cylinder",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cancun-murder-sentencing",
+   "title": "Cancun judge hands down three 25-year sentences for beating and strangulation murder",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
+   "us": true
   }
  ],
  "morning_sent": true,
