@@ -1888,6 +1888,39 @@
   "topic": "Ammonia fuel bunkering barges",
   "us": false
  },
+ "b9d54db975de": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:59:31+00:00",
+  "headlines": [
+   "25 foot great white shark?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:59:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZVFKUWlZbExPR3UzTlF4c3NSUHNOVEl2TkE4RDliSkNaS24wZ1E2Rmd5M2l4dEw3SW5NSXNVZWI3ZU8yYjhSYmdoN2Nwd2dQTkV6b0YzajRyWjdMX0JEYVF0OE1zbHlsVFB1RUZkUTRwTkIzLVl2ZU03bm5JbzFoS0JTd3VfZGU1bGNj?oc=5",
+   "published": "2026-12-07T14:06:01+00:00",
+   "title": "25 foot great white shark?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZVFKUWlZbExPR3UzTlF4c3NSUHNOVEl2TkE4RDliSkNaS24wZ1E2Rmd5M2l4dEw3SW5NSXNVZWI3ZU8yYjhSYmdoN2Nwd2dQTkV6b0YzajRyWjdMX0JEYVF0OE1zbHlsVFB1RUZkUTRwTkIzLVl2ZU03bm5JbzFoS0JTd3VfZGU1bGNj?oc=5",
+  "names": [],
+  "one_line": "Local news report discusses a large shark sighting.",
+  "recent": [
+   {
+    "published": "2026-12-07T14:06:01+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "25 foot great white shark?",
+  "topic": "Great white shark sighting",
+  "us": true
+ },
  "baa-indonesia-earthquake": {
   "alerted": null,
   "big_sent": false,
@@ -4267,6 +4300,41 @@
   "topic": "Car crash human remains",
   "us": true
  },
+ "cargo-barge-sinks-ems-river": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T15:59:31+00:00",
+  "brk_score": 58,
+  "first_seen": "2026-12-07T15:59:31+00:00",
+  "headlines": [
+   "Cargo barge sinks after fog collision on Germany's Ems river"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:59:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTZiZTVuY3duMlV1RjNjeThOUVBmS1hUYk11eHBIc1d6bVB5dWg4RFNyNmJMQ2NHc0NGZ1Q0Z09fbTFUbUdNci10RW1VYXdIV0c1UC1ROUowTmU5aklKUmc3U2xPQUNoZmZtXzdGd3VZdFFmNGQyUUtpcS1NOEhlV3RtWnRjSHZMdktyTERZY3JhUVpMUjZlbTBZV0JJM1VPMFVuTEZsM2s5RknSAasBQVVfeXFMTnk2YmU1bmN3bjJVdUYzY3k4TlFQZktYVGJNdXhwSHNXem1QeXVoOERTcjZiTENjR3NDRmdUNGdPX20xVG1HTXItdEVtVWF3SFdHNVAtUTlKME5lOWpJSlJnN1NsT0FDaGZmbV83Rnd1WXRRZjRkMlFLaXEtTThIZVd0bVp0Y0h2THZLckxEWWNyYVFaTFI2ZW0wWVdCSTNVTzBVbkxGbDNrOUZJ?oc=5",
+   "published": "2026-12-07T13:12:15+00:00",
+   "title": "Cargo barge sinks after fog collision on Germany's Ems river"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTZiZTVuY3duMlV1RjNjeThOUVBmS1hUYk11eHBIc1d6bVB5dWg4RFNyNmJMQ2NHc0NGZ1Q0Z09fbTFUbUdNci10RW1VYXdIV0c1UC1ROUowTmU5aklKUmc3U2xPQUNoZmZtXzdGd3VZdFFmNGQyUUtpcS1NOEhlV3RtWnRjSHZMdktyTERZY3JhUVpMUjZlbTBZV0JJM1VPMFVuTEZsM2s5RknSAasBQVVfeXFMTnk2YmU1bmN3bjJVdUYzY3k4TlFQZktYVGJNdXhwSHNXem1QeXVoOERTcjZiTENjR3NDRmdUNGdPX20xVG1HTXItdEVtVWF3SFdHNVAtUTlKME5lOWpJSlJnN1NsT0FDaGZmbV83Rnd1WXRRZjRkMlFLaXEtTThIZVd0bVp0Y0h2THZLckxEWWNyYVFaTFI2ZW0wWVdCSTNVTzBVbkxGbDNrOUZJ?oc=5",
+  "names": [],
+  "one_line": "A cargo barge sank following a collision in heavy fog on Germany's Ems river.",
+  "recent": [
+   {
+    "published": "2026-12-07T13:12:15+00:00",
+    "source": "BurgasMedia",
+    "trade": false
+   }
+  ],
+  "score": 58,
+  "sources": [
+   "BurgasMedia"
+  ],
+  "title": "Cargo barge sinks after fog collision on Germany's Ems river",
+  "topic": "Cargo barge sinks on Ems river",
+  "us": false
+ },
  "cargo-ship-aground-istanbul": {
   "alerted": "2026-12-06T15:00:42+00:00",
   "big_sent": true,
@@ -4391,6 +4459,41 @@
   ],
   "title": "General cargo ship boarded off Sweden for investigations",
   "topic": "General cargo ship boarded off Sweden",
+  "us": false
+ },
+ "cargo-ship-fire-persian-gulf-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T15:59:31+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-07T15:59:31+00:00",
+  "headlines": [
+   "Cargo Ship Sinks After Fire in Persian Gulf; 5 Crew Members Rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:59:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkpXRkRXdmVCODhZbGtOUmZVX1JTNWlReHZpQkVIT003elJ0bXFVaXhSZUJPcG1rSm82Ti1HMmFldXF4MTl6M2xySU5YemcxczYzNjN0WC02dGpkVEV0NDVwRlNFdHViWHlOdW1FY1JtSll4Q0ZvVDRwSkVmdUhvUXVjM3Q5eVgx?oc=5",
+   "published": "2026-12-07T05:45:00+00:00",
+   "title": "Cargo Ship Sinks After Fire in Persian Gulf; 5 Crew Members Rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkpXRkRXdmVCODhZbGtOUmZVX1JTNWlReHZpQkVIT003elJ0bXFVaXhSZUJPcG1rSm82Ti1HMmFldXF4MTl6M2xySU5YemcxczYzNjN0WC02dGpkVEV0NDVwRlNFdHViWHlOdW1FY1JtSll4Q0ZvVDRwSkVmdUhvUXVjM3Q5eVgx?oc=5",
+  "names": [],
+  "one_line": "A cargo ship sank after catching fire in the Persian Gulf, with five crew members rescued.",
+  "recent": [
+   {
+    "published": "2026-12-07T05:45:00+00:00",
+    "source": "گروه رسانه ای صبح ساحل",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "گروه رسانه ای صبح ساحل"
+  ],
+  "title": "Cargo Ship Sinks After Fire in Persian Gulf; 5 Crew Members Rescued",
+  "topic": "Cargo ship fire in Persian Gulf",
   "us": false
  },
  "cargo-ship-sinks-anzali-port": {
@@ -4752,6 +4855,44 @@
     "views": 58510
    }
   ]
+ },
+ "carnival-luminosa-loses-power-darwin": {
+  "alerted": "2026-12-07T15:59:31+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T15:59:31+00:00",
+  "brk_score": 75,
+  "checked_old": null,
+  "first_seen": "2026-12-07T15:59:31+00:00",
+  "headlines": [
+   "Carnival Luminosa Loses Power Less Than a Month After Dry Dock"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:59:31+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/carnival-luminosa-loses-power-less-than-a-month-after-dry-dock/227748",
+   "published": "2026-12-07T15:57:58+00:00",
+   "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock"
+  },
+  "link": "https://www.cruisehive.com/carnival-luminosa-loses-power-less-than-a-month-after-dry-dock/227748",
+  "names": [
+   "Carnival Luminosa"
+  ],
+  "one_line": "The cruise ship Carnival Luminosa suffered a temporary power loss near Darwin, Australia, shortly after completing dry dock.",
+  "recent": [
+   {
+    "published": "2026-12-07T15:57:58+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
+  "topic": "Carnival Luminosa power loss",
+  "us": true
  },
  "carnival-stoli-partnership": {
   "alerted": null,
@@ -19719,14 +19860,16 @@
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
    "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
-   "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River"
+   "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
+   "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River",
+   "Holland America's Volendam Freed From Amazon Sandbank"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T15:40:10+00:00",
+  "last_seen": "2026-12-07T15:59:31+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17026-volendam-refloated-after-aground-amazon-river",
-   "published": "2026-12-07T15:40:10+00:00",
-   "title": "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River"
+   "published": "2026-12-07T15:59:31+00:00",
+   "title": "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFQ2VExKMVJwbWJBemtoTUVYU0tQazRsa0lqU1FMTEx4UzFNSUR0RXlncFAzR0U3UXhaS2RHQjhKMHRiVEdXc2huNFJxUkVPRWxITndwYkpNY0tUWUhlSUM1MHFVTThlV0I5V3cwVjFDazJDWmxRanNQTjM1emE0d3ZKRlg?oc=5",
   "names": [
@@ -19743,12 +19886,23 @@
     "published": "2026-12-07T15:40:10+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T15:59:31+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   },
+   {
+    "published": "2026-12-07T15:48:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "Crew Center",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Wisevoter"
   ],
   "title": "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
   "topic": "MS Volendam sandbar grounding",

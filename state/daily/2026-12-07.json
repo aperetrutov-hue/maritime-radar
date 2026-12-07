@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 75,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -28,6 +28,13 @@
    "time": "2026-12-07T14:42:03+00:00",
    "title": "Video shows air rescue of cruise ship passenger near Miami",
    "topic": "Coast Guard cruise ship medevac"
+  },
+  {
+   "link": "https://www.cruisehive.com/carnival-luminosa-loses-power-less-than-a-month-after-dry-dock/227748",
+   "story": "carnival-luminosa-loses-power-darwin",
+   "time": "2026-12-07T15:59:31+00:00",
+   "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
+   "topic": "Carnival Luminosa power loss"
   }
  ],
  "blocked": [
@@ -1581,6 +1588,48 @@
    "score": 65,
    "story": "ms-volendam-amazon-sandbar",
    "title": "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America's Volendam Freed From Amazon Sandbank",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-fire-persian-gulf-dec-2026",
+   "title": "Cargo Ship Sinks After Fire in Persian Gulf; 5 Crew Members Rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "b9d54db975de",
+   "title": "25 foot great white shark?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "cargo-barge-sinks-ems-river",
+   "title": "Cargo barge sinks after fog collision on Germany's Ems river",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
    "us": true
   }
  ],
