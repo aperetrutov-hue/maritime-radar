@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -228,6 +228,41 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. military kills 2 in strike on suspected drug boat in Caribbean"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatar Loses Billions As Strait Of Hormuz Disruption Delays North Field LNG Expansion"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Navy Reports Tanker Hit Naval Mine And Caught Fire After Ignoring Hormuz Warnings"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker hit by unknown projectile at UAE Fujairah anchorage, suggesting regional conflict escalation",
+   "title": "Indian Tanker With 33 Seafarers On Board Hit By Unknown Projectile At UAE's Fujairah Anchorage"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker hit by projectile in the UAE amid regional conflict tensions",
+   "title": "Tanker At Anchor Hit By Unknown Projectile Off UAE’s Khor Fakkan Days After Fujairah Attacks"
+  },
+  {
+   "conf": 80,
+   "reason": "Coast guard confrontation involving water cannons in a disputed territorial zone",
+   "title": "China Coast Guard Fires Water Cannon Twice At Philippine Ship Challenging Chinese Research Vessel"
+  },
+  {
+   "conf": 95,
+   "reason": "US military intervention against a tanker trying to break an Iran naval blockade",
+   "title": "US Disables Angola-Flagged Tanker Trying To Break Iran Naval Blockade In Gulf Of Oman"
   }
  ],
  "items": [
@@ -1139,6 +1174,69 @@
    "score": 10,
    "story": "marella-cruises-2026-festive-celebrations",
    "title": "Marella Reveals New Festive Celebrations for 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uss-john-warner-overhaul-return",
+   "title": "US Navy Submarine USS John Warner Returns To Fleet After 46-Month Overhaul",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-destroyer-zhuhai-public-opening",
+   "title": "China's 10,000-Tonne-Class Type 055 Destroyer Zhuhai Becomes First Of Its Class To Open To Public",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "villa-vie-odyssey",
+   "title": "42 Seafarers Stuck On Detained Cruise Ship Villa Vie Odyssey Off Singapore Over $4.6 Million Debt",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "biscayne-bay-holiday-boat-parade",
+   "title": "Holiday boat parade lights up Biscayne Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "cobb-county-parking-lot-collapse",
+   "title": "Viewer video captures the moment a parking lot in Cobb County collapses following severe storms in the area. Severe Weather Team 2 has been tracking weather in the North Georgia area today, bringing you the latest on WSB Tonight at 11 p.m.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "belfast-titanic-drone-show",
+   "title": "950 drones created a silhouette of the «Titanic» in Belfast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "baa-indonesia-earthquake",
+   "title": "5.3-magnitude quake hits 71 km NW of Baa, Indonesia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Stranded Sailor Saved by Desperate Last-Ditch Move",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-type-076-sichuan-service",
+   "title": "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon",
    "us": false
   }
  ],
