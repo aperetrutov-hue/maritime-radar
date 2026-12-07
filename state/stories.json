@@ -3748,19 +3748,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "An 8,267-ton tanker called the Med Emre is tied up upside down in Cartagena, but it draws about 115 feet and the water beside its quay is only about 82 feet, so salvors have to cut off a 26-foot mast and level the hull before any diesel comes out",
    "Med Emre secured in Cartagena after tow from Ibiza",
    "Upside-Down Med Emre Tanker Must Be Cut and Stabilized to Reach Cartagena Quay",
    "Cartagena teams inspected Med Emre ahead of planned fuel transfer",
    "Preparatory work resumed on overturned Med Emre",
-   "Capsized Med Emre is towed into Spanish port"
+   "Capsized Med Emre is towed into Spanish port",
+   "Capsized tanker towed into port for fuel removal"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-07T06:18:50+00:00",
+  "last_seen": "2026-12-07T07:46:07+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/capsized-med-emre-is-towed-into-spanish-port/",
-   "published": "2026-12-07T06:16:34+00:00",
-   "title": "Capsized Med Emre is towed into Spanish port"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGtLbmJ2RjQ0NDhUNm1sMGpMY3NXM2VVdV9NLU9fbVduVlktUmpESkRLSVp3MEg4YzVMaF9lek8tbUFGSVpaSk1iOFVYcWVpNV9uZVpnLURsaXJMZG5xcHpQWkE0bjNkNmxwTXZUZEpiaWJIb3NYc0ZPSGZlaVA0eEozVEN1b3dVTkc3UDlPZ2pzV1JVSmJLQTNmYVdjNE9U?oc=5",
+   "published": "2026-12-07T07:35:32+00:00",
+   "title": "Capsized tanker towed into port for fuel removal"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -3787,6 +3787,11 @@
     "published": "2026-12-07T06:16:34+00:00",
     "source": "Insurance Marine News",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T07:35:32+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
   "score": 85,
@@ -3815,7 +3820,8 @@
    "Latin Times",
    "Euro Weekly News",
    "SSBCrack",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "TradeWinds News"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -14531,6 +14537,39 @@
   ],
   "title": "Couple killed as oil tanker hit motorcycle in Jajpur",
   "topic": "Oil tanker motorcycle collision",
+  "us": false
+ },
+ "james-fisher-lng-dual-fuel-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T07:46:07+00:00",
+  "headlines": [
+   "James Fisher Takes Delivery of Fourth LNG Dual-Fuel Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T07:46:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQy12emFRM29GR2hTNDBkOUhRZ1JnSktjYTdYNGZXYlNWVmVRV0Nkb09qWURrNzhSdWtnV2YxUmp5NVVPZ2xXeHJ0dlQ4dDQyQ2thWmhhdVNPSGVfYUxWd2lacTRrVG03U2NzVlp1Z3hqc2ppcUhvMTNlMk81bG9KV21hcGZwY1NXNG53cjNMaHp2YmFFUTRieHMteGtmWlJrTkNGUA?oc=5",
+   "published": "2026-12-07T07:31:08+00:00",
+   "title": "James Fisher Takes Delivery of Fourth LNG Dual-Fuel Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQy12emFRM29GR2hTNDBkOUhRZ1JnSktjYTdYNGZXYlNWVmVRV0Nkb09qWURrNzhSdWtnV2YxUmp5NVVPZ2xXeHJ0dlQ4dDQyQ2thWmhhdVNPSGVfYUxWd2lacTRrVG03U2NzVlp1Z3hqc2ppcUhvMTNlMk81bG9KV21hcGZwY1NXNG53cjNMaHp2YmFFUTRieHMteGtmWlJrTkNGUA?oc=5",
+  "names": [],
+  "one_line": "James Fisher takes delivery of its fourth LNG dual-fuel vessel.",
+  "recent": [
+   {
+    "published": "2026-12-07T07:31:08+00:00",
+    "source": "Ship & Bunker",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Ship & Bunker"
+  ],
+  "title": "James Fisher Takes Delivery of Fourth LNG Dual-Fuel Vessel",
+  "topic": "James Fisher LNG vessel",
   "us": false
  },
  "james-lightbourn-ocean-atomics-navy": {
@@ -30149,6 +30188,41 @@
   "topic": "US Navy ship repairs in India",
   "us": true
  },
+ "uss-arkansas-sea-trials": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T07:46:07+00:00",
+  "headlines": [
+   "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T07:46:07+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/submarine-arkansas-initial-sea-trials",
+   "published": "2026-12-07T07:13:01+00:00",
+   "title": "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/submarine-arkansas-initial-sea-trials",
+  "names": [
+   "Arkansas"
+  ],
+  "one_line": "The US Navy submarine Arkansas completes initial sea trials ahead of its planned delivery.",
+  "recent": [
+   {
+    "published": "2026-12-07T07:13:01+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery",
+  "topic": "USS Arkansas sea trials",
+  "us": true
+ },
  "uss-doris-miller-keel-laying": {
   "alerted": null,
   "big_sent": false,
@@ -30675,30 +30749,38 @@
   "eff": 10,
   "first_seen": "2026-12-07T04:51:40+00:00",
   "headlines": [
-   "Volunteer dies in northern NSW fire truck crash"
+   "Volunteer dies in northern NSW fire truck crash",
+   "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T04:51:40+00:00",
+  "last_seen": "2026-12-07T07:46:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW51SHZoS2t0ZTJFaFN6S3Jqbkc0T2RIOFltQkh4YUpTenhnUFFqMkZsS01OcU9aS1R3bk1NSDJFZVh6S0lSWUI2UWxqX3dwelFhSURpRXIwWjRKNWRXYllDLUpXMllRejhQV0kwbENlQTVLbnJLV1BTV0pvd2YzX0NZb01TNDFud1JTMmVZWm8xSFhkQ2c?oc=5",
    "published": "2026-12-06T22:33:50+00:00",
-   "title": "Volunteer dies in northern NSW fire truck crash"
+   "title": "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash"
   },
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW51SHZoS2t0ZTJFaFN6S3Jqbkc0T2RIOFltQkh4YUpTenhnUFFqMkZsS01OcU9aS1R3bk1NSDJFZVh6S0lSWUI2UWxqX3dwelFhSURpRXIwWjRKNWRXYllDLUpXMllRejhQV0kwbENlQTVLbnJLV1BTV0pvd2YzX0NZb01TNDFud1JTMmVZWm8xSFhkQ2c?oc=5",
-  "names": [],
-  "one_line": "A volunteer firefighter died in a vehicle crash in northern New South Wales.",
+  "names": [
+   "James Edward Kelly"
+  ],
+  "one_line": "An RFS volunteer dies following a fire truck crash in northern New South Wales.",
   "recent": [
+   {
+    "published": "2026-12-06T22:33:50+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
+   },
    {
     "published": "2026-12-06T22:33:50+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
    "ABC News & Headlines – Australian Broadcasting Corporation"
   ],
-  "title": "Volunteer dies in northern NSW fire truck crash",
+  "title": "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash",
   "topic": "Volunteer firefighter truck crash",
   "us": false
  },
