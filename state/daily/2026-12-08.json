@@ -1,8 +1,51 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "newport-arctic-security-cutters-homeport",
+   "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "paul-zukunft-death",
+   "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "piper-comanche-crash-grand-canyon",
+   "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-water-scarcity",
+   "title": "Panama Canal navigates water scarcity amid climate change and El Niño",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cota-driver-red-light-crash",
+   "title": "COTA driver ran red light before crash that killed 2: report",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pitt-meadows-serious-collision",
+   "title": "Serious collision in Pitt Meadows under investigation",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }

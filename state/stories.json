@@ -7816,6 +7816,39 @@
   "topic": "Costa Victoria scrapping in Turkey",
   "us": false
  },
+ "cota-driver-red-light-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T22:10:09+00:00",
+  "headlines": [
+   "COTA driver ran red light before crash that killed 2: report"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T22:10:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1ndlNBMmhkZFltcU9HWkhoNzdJdGoycTQyY2xQR18zaWZGWng1YkFuQUNQcWtNaENnZ1ZfejVXazhwQW9LRnJLNkx5SWJUUnNXNWRZTUlGRXR1Z3g4bDdiUFp6VmhSUjlWa19pRFk3QUFlQjJQay16QnZQSHZ0WnBwaDZfbE0tNGRQWjVfQ1M2azN0T0MxMlNrZmhYeEh0bkEwVWc5ZXNLV3paVkZTRE1wZmxXX1d3UFdISG43QjMyNWVNTkVoZEotYjhQeTRydmtvRWl0djZvdXBXdTB5Qg?oc=5",
+   "published": "2026-12-07T22:05:19+00:00",
+   "title": "COTA driver ran red light before crash that killed 2: report"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1ndlNBMmhkZFltcU9HWkhoNzdJdGoycTQyY2xQR18zaWZGWng1YkFuQUNQcWtNaENnZ1ZfejVXazhwQW9LRnJLNkx5SWJUUnNXNWRZTUlGRXR1Z3g4bDdiUFp6VmhSUjlWa19pRFk3QUFlQjJQay16QnZQSHZ0WnBwaDZfbE0tNGRQWjVfQ1M2azN0T0MxMlNrZmhYeEh0bkEwVWc5ZXNLV3paVkZTRE1wZmxXX1d3UFdISG43QjMyNWVNTkVoZEotYjhQeTRydmtvRWl0djZvdXBXdTB5Qg?oc=5",
+  "names": [],
+  "one_line": "A report revealed a COTA driver ran a red light prior to a fatal traffic collision.",
+  "recent": [
+   {
+    "published": "2026-12-07T22:05:19+00:00",
+    "source": "WPDE",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WPDE"
+  ],
+  "title": "COTA driver ran red light before crash that killed 2: report",
+  "topic": "COTA bus fatal crash report",
+  "us": true
+ },
  "cotter-triton-basketball": {
   "alerted": null,
   "big_sent": false,
@@ -22508,30 +22541,37 @@
   "breaking": false,
   "first_seen": "2026-12-07T20:33:25+00:00",
   "headlines": [
-   "Newport, RI Identified as Homeport for Two Future Arctic Security Cutters"
+   "Newport, RI Identified as Homeport for Two Future Arctic Security Cutters",
+   "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T20:33:25+00:00",
+  "last_seen": "2026-12-07T22:10:09+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/newport-ri-identified-homeport-two-future-544854",
-   "published": "2026-12-07T19:43:50+00:00",
-   "title": "Newport, RI Identified as Homeport for Two Future Arctic Security Cutters"
+   "link": "https://gcaptain.com/u-s-coast-guard-selects-east-coast-homeport-for-two-new-arctic-icebreakers/",
+   "published": "2026-12-07T20:17:51+00:00",
+   "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers"
   },
-  "link": "https://www.marinelink.com/news/newport-ri-identified-homeport-two-future-544854",
+  "link": "https://gcaptain.com/u-s-coast-guard-selects-east-coast-homeport-for-two-new-arctic-icebreakers/",
   "names": [],
-  "one_line": "The U.S. Coast Guard announced Newport, Rhode Island as the homeport for two future Arctic Security Cutters.",
+  "one_line": "The U.S. Coast Guard selected Newport, Rhode Island, as the homeport for two future Arctic Security Cutters.",
   "recent": [
    {
     "published": "2026-12-07T19:43:50+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T20:17:51+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 45,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "gCaptain"
   ],
-  "title": "Newport, RI Identified as Homeport for Two Future Arctic Security Cutters",
+  "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
   "topic": "Newport Arctic Security Cutters homeport",
   "us": true
  },
@@ -24437,6 +24477,39 @@
   "topic": "Panama Canal transit restrictions",
   "us": true
  },
+ "panama-canal-water-scarcity": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T22:10:09+00:00",
+  "headlines": [
+   "Panama Canal navigates water scarcity amid climate change and El Niño"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T22:10:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcG9DOTRjN1BuNUNLUW5qSTV1cU1TVnYxWm1ydHFNRDhQcTllalN5SGtjTnV6OW8zQ0hMWDVvbG5XbDVjQmIwdTdodnRkckJmMGNzUjN2eWRQUWtka2lreGE2QWh5Z0FrUDR3YjN6TUd5VXR3QTk2TFhQcndpbzdfbDQ0c1Y1bk9JZnp3RFBxUWQtSVoybExjY09TSnhSME14amV6TjltOVk4dTAxSnc?oc=5",
+   "published": "2026-12-07T21:52:14+00:00",
+   "title": "Panama Canal navigates water scarcity amid climate change and El Niño"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcG9DOTRjN1BuNUNLUW5qSTV1cU1TVnYxWm1ydHFNRDhQcTllalN5SGtjTnV6OW8zQ0hMWDVvbG5XbDVjQmIwdTdodnRkckJmMGNzUjN2eWRQUWtka2lreGE2QWh5Z0FrUDR3YjN6TUd5VXR3QTk2TFhQcndpbzdfbDQ0c1Y1bk9JZnp3RFBxUWQtSVoybExjY09TSnhSME14amV6TjltOVk4dTAxSnc?oc=5",
+  "names": [],
+  "one_line": "The Panama Canal continues to navigate water scarcity challenges driven by climate change and El Niño.",
+  "recent": [
+   {
+    "published": "2026-12-07T21:52:14+00:00",
+    "source": "The World from PRX",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The World from PRX"
+  ],
+  "title": "Panama Canal navigates water scarcity amid climate change and El Niño",
+  "topic": "Panama Canal water scarcity",
+  "us": false
+ },
  "panama-city-travel": {
   "alerted": null,
   "big_sent": false,
@@ -24626,6 +24699,41 @@
   ],
   "title": "Three injured in high-speed crash on Pasco road",
   "topic": "Pasco road crash",
+  "us": true
+ },
+ "paul-zukunft-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T22:10:09+00:00",
+  "headlines": [
+   "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T22:10:09+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident",
+   "published": "2026-12-07T21:43:00+00:00",
+   "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident"
+  },
+  "link": "https://maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident",
+  "names": [
+   "Paul Zukunft"
+  ],
+  "one_line": "Former U.S. Coast Guard Commandant Admiral Paul Zukunft died at age 71 following an accidental fall at his church.",
+  "recent": [
+   {
+    "published": "2026-12-07T21:43:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
+  "topic": "Former USCG Commandant death",
   "us": true
  },
  "pba-semis-fire-off": {
@@ -25480,6 +25588,74 @@
   "title": "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
   "topic": "Pilot safe amid Everglades search",
   "us": true
+ },
+ "piper-comanche-crash-grand-canyon": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T22:10:09+00:00",
+  "headlines": [
+   "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T22:10:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWpBbnJ6MnJ5MVRNMGltM3dTZXpTb0ZMODNVWE0tQ1pPVFVqT3RaUFQ4V0htc1B0cG5PUjExRE9CV3FGejVQdGxEc2kwb2dZa1pvS0dhNExZdnBCZHRHamxsNkY0NTRPWU5rVGk4STh6ZzUzSlI0V3F3YU5BUjdmei10RkNzTkZXNzkxWEZzYTI1S0JDeGJCUmZ0eUZMRDdhUVpUSllWZkNqSms?oc=5",
+   "published": "2026-12-07T21:15:00+00:00",
+   "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWpBbnJ6MnJ5MVRNMGltM3dTZXpTb0ZMODNVWE0tQ1pPVFVqT3RaUFQ4V0htc1B0cG5PUjExRE9CV3FGejVQdGxEc2kwb2dZa1pvS0dhNExZdnBCZHRHamxsNkY0NTRPWU5rVGk4STh6ZzUzSlI0V3F3YU5BUjdmei10RkNzTkZXNzkxWEZzYTI1S0JDeGJCUmZ0eUZMRDdhUVpUSllWZkNqSms?oc=5",
+  "names": [],
+  "one_line": "The NTSB released a preliminary report on a fatal Piper Comanche airplane crash near the Grand Canyon.",
+  "recent": [
+   {
+    "published": "2026-12-07T21:15:00+00:00",
+    "source": "FLYING Magazine",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "FLYING Magazine"
+  ],
+  "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon",
+  "topic": "Piper Comanche crash report",
+  "us": true
+ },
+ "pitt-meadows-serious-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T22:10:09+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-07T22:10:09+00:00",
+  "headlines": [
+   "Serious collision in Pitt Meadows under investigation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T22:10:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXA2OERNVDJSTk1QWFk2NmNZU0dKa1hWNE05OGRLVVNYeVRhN3cwTkhSYkx6aXhWamNyQmNCaFlMVXRRa1pHUmpEN0k1X2ZPc3JFcWtOVDd5TTVqejBfVlJpSU9nSF9LYURkZ3E2ak1XTGV3cVl3TkRjS0Zmdlg3Qy0wNDUwWi01MXBGVFVnQkp6UXRHVUN6OEtSaw?oc=5",
+   "published": "2026-12-07T22:02:42+00:00",
+   "title": "Serious collision in Pitt Meadows under investigation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXA2OERNVDJSTk1QWFk2NmNZU0dKa1hWNE05OGRLVVNYeVRhN3cwTkhSYkx6aXhWamNyQmNCaFlMVXRRa1pHUmpEN0k1X2ZPc3JFcWtOVDd5TTVqejBfVlJpSU9nSF9LYURkZ3E2ak1XTGV3cVl3TkRjS0Zmdlg3Qy0wNDUwWi01MXBGVFVnQkp6UXRHVUN6OEtSaw?oc=5",
+  "names": [],
+  "one_line": "Police launched an investigation into a serious vehicle collision in Pitt Meadows.",
+  "recent": [
+   {
+    "published": "2026-12-07T22:02:42+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Serious collision in Pitt Meadows under investigation",
+  "topic": "Pitt Meadows serious collision",
+  "us": false
  },
  "playa-blanca-cruise-stops": {
   "alerted": null,
