@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -148,6 +148,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "‘Violating’ Oil Tanker Explodes After Hitting Mines East Of Hormuz Strait: IRGC"
+  },
+  {
+   "conf": 60,
+   "reason": "Geopolitical tensions and relations involving Iran, the US, and regional security.",
+   "title": "Pezeshkian: Neighbors’ participation in ECO Summit foiled US calculations; comprehensive cooperation plan with Belarus essential"
+  },
+  {
+   "conf": 65,
+   "reason": "Geopolitical dispute regarding Iran's nuclear enrichment and international sanctions/conflict context.",
+   "title": "Iran seeks nothing beyond its rights: Pezeshkian responds to Guterres remarks on uranium enrichment"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on tankers in the Middle East tied to regional armed conflict and security threats.",
+   "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade"
   }
  ],
  "items": [
@@ -836,6 +851,20 @@
    "story": "shipwreck-windfall-cubans",
    "title": "Cubans flock to beach strewn with cargo after fatal container ship sinking",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "viking-libra-delivery",
+   "title": "Viking Takes Delivery of Hydrogen-Powered Viking Libra",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "dali-key-bridge",
+   "title": "New Key Bridge design to restore Baltimore freight link",
+   "us": true
   }
  ],
  "morning_sent": true,
