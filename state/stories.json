@@ -5342,14 +5342,15 @@
   "breaking": false,
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur"
+   "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur",
+   "Coast Guard detained smuggler with 56,816-kg smuggled betel nuts in Chandpur"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
+  "last_seen": "2026-12-07T17:56:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IVkF1RExyZWFseDNGWjFIbHkwY2xybkt6Z1c5Wmk4cEhWTENvaWcyQmRwNndvTEZHckx6WTRobVNqRy1rNGtfUTR1Uk9BT21B?oc=5",
-   "published": "2026-12-07T14:27:04+00:00",
-   "title": "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjlCX2F4anUxSVMzZW1rUEdrWTRfanpJazBxMENPdGM4X0lNMzhEcWd4cjljSmRGWTE0ZS10MHlQSzVHTWphdHpGa3NCRzRoNVhneXdvV3hnR3pjQmtJT1lMbmRxelQ5NjZBRDdHN0JIWFRHRTFsZGtJM3lDeGVWOGkwbFlwZlRFZzFPZTRIU3hzTDBoa1VWb0FKZWJMcWxrNktWNmd2ZUwwbGpMVjlucUR4V1Q?oc=5",
+   "published": "2026-12-07T16:16:57+00:00",
+   "title": "Coast Guard detained smuggler with 56,816-kg smuggled betel nuts in Chandpur"
   },
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IVkF1RExyZWFseDNGWjFIbHkwY2xybkt6Z1c5Wmk4cEhWTENvaWcyQmRwNndvTEZHckx6WTRobVNqRy1rNGtfUTR1Uk9BT21B?oc=5",
   "names": [],
@@ -5359,11 +5360,17 @@
     "published": "2026-12-07T14:27:04+00:00",
     "source": "Bangladesh Sangbad Sangstha (BSS)",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T16:16:57+00:00",
+    "source": "The Country Today",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Bangladesh Sangbad Sangstha (BSS)"
+   "Bangladesh Sangbad Sangstha (BSS)",
+   "The Country Today"
   ],
   "title": "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur",
   "topic": "Smuggled betel nuts seized in Chandpur",
@@ -19242,24 +19249,20 @@
   "headlines": [
    "Search for long-missing flight MH370 resumes",
    "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families",
-   "MH370 major update as search resumes nearly 13 years after plane's disappearance"
+   "MH370 major update as search resumes nearly 13 years after plane's disappearance",
+   "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T09:13:06+00:00",
+  "last_seen": "2026-12-07T17:56:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1ZwR2hWcnptbVZ0YlV2eVBnbzdZT1JQVFJaRjJ4RE1Bek5lZFpIOU9OZlFjd3g1ZG56cDNULWZSckQ1ZmtPQmNIb2hLc3J3TmFkcTdjRGFhWVFjc1VqSExIUDZTMllnZGY5dFVzZFBnQUJubUw1MmQ2S1d5UTFzTERrbDhIQQ?oc=5",
-   "published": "2026-12-07T08:56:50+00:00",
-   "title": "MH370 major update as search resumes nearly 13 years after plane's disappearance"
+   "link": "https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/",
+   "published": "2026-12-07T16:45:45+00:00",
+   "title": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370"
   },
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1ZwR2hWcnptbVZ0YlV2eVBnbzdZT1JQVFJaRjJ4RE1Bek5lZFpIOU9OZlFjd3g1ZG56cDNULWZSckQ1ZmtPQmNIb2hLc3J3TmFkcTdjRGFhWVFjc1VqSExIUDZTMllnZGY5dFVzZFBnQUJubUw1MmQ2S1d5UTFzTERrbDhIQQ?oc=5",
   "names": [],
   "one_line": "The search for flight MH370 resumes nearly 13 years after its mysterious disappearance.",
   "recent": [
-   {
-    "published": "2026-12-06T21:53:21+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   },
    {
     "published": "2026-12-07T06:27:00+00:00",
     "source": "AOL.co.uk",
@@ -19269,12 +19272,18 @@
     "published": "2026-12-07T08:56:50+00:00",
     "source": "AOL.co.uk",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T16:45:45+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
   "score": 50,
   "sources": [
    "Daily Tribune",
-   "AOL.co.uk"
+   "AOL.co.uk",
+   "gCaptain"
   ],
   "title": "MH370 major update as search resumes nearly 13 years after plane's disappearance",
   "topic": "Search for flight MH370",
@@ -24435,14 +24444,15 @@
   "first_seen": "2026-12-07T12:07:15+00:00",
   "headlines": [
    "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
-   "Pilot flies again after dropping leaflets over Cuba"
+   "Pilot flies again after dropping leaflets over Cuba",
+   "Pilot who dropped leaflets over Cuba may be planning another mission"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T17:17:44+00:00",
+  "last_seen": "2026-12-07T17:56:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhmdmRjYW9vWi1lZTlyX1dXNWlGUUtacVNubUluY1ZmSUQwNXZXXy0xWXNWTUNnOG9KNkJVeW1ycU9MQkc5MTBocGJwZ05MZWZJbUdyWlNxaWVQNmhEQWhHTHhLWFVOR3Y5UlIwNWVqUTB0WW9ydzg0QU5MNF8xd2RtRk04eVMzRklIcDRGT1pnUmJjUHNVUVY2aXR1aUt3TGFqNUxxZXZwVENNaGJN?oc=5",
-   "published": "2026-12-07T11:53:00+00:00",
-   "title": "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFJWQTFULXdwQW84YjJ0MVhUZjJxQ2hDclZ1STJrQlF1ZDg2eGRXLVoyWEl0ZGJwRGp2SkZILWRjdndwa25aM1I3ZFp4ME41YklzUHluM09TclFGZm1EdnlzMnVZVm9KemQxNlFkSkVHWDRXdnEwYkxvd1J6d0N1ZFE5eTBZamdmcWdlVXdXc1lENGVZVFF0T3h1M0FFaldtZjNhclZnNmM?oc=5",
+   "published": "2026-12-07T17:30:00+00:00",
+   "title": "Pilot who dropped leaflets over Cuba may be planning another mission"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhmdmRjYW9vWi1lZTlyX1dXNWlGUUtacVNubUluY1ZmSUQwNXZXXy0xWXNWTUNnOG9KNkJVeW1ycU9MQkc5MTBocGJwZ05MZWZJbUdyWlNxaWVQNmhEQWhHTHhLWFVOR3Y5UlIwNWVqUTB0WW9ydzg0QU5MNF8xd2RtRk04eVMzRklIcDRGT1pnUmJjUHNVUVY2aXR1aUt3TGFqNUxxZXZwVENNaGJN?oc=5",
   "names": [],
@@ -24450,6 +24460,11 @@
   "recent": [
    {
     "published": "2026-12-07T11:53:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T17:30:00+00:00",
     "source": "CBS News",
     "trade": false
    }
@@ -31465,14 +31480,15 @@
   "breaking": false,
   "first_seen": "2026-12-07T15:11:06+00:00",
   "headlines": [
-   "Transnet begins restoring TOS after cyber incident"
+   "Transnet begins restoring TOS after cyber incident",
+   "South Africa's Transnet scrambles to restore five container terminals after cyberattack"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T15:11:06+00:00",
+  "last_seen": "2026-12-07T17:56:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVObG1KbWFwY2tiWHFfVGhwQmRsMEdYck9VZ3NNZ2F0ZXNRQ2FSMHlSUDdHOE1ycHpldnUzUmJLTzdBVDdUREVEWDZJd2xEc0lFcUtjT1NJU2JvQU5RZ3h5Q3EyRkFDTXZwWXI1N19WeTlUajIzU3FBRTFRTGpZYlhsZFpQM2J2SndRTUFkcWlNVms2bENPSkN6Zw?oc=5",
-   "published": "2026-12-07T08:49:52+00:00",
-   "title": "Transnet begins restoring TOS after cyber incident"
+   "link": "https://www.bairdmaritime.com/shipping/ports/south-africas-transnet-scrambles-to-restore-five-container-terminals-after-cyberattack",
+   "published": "2026-12-07T17:46:58+00:00",
+   "title": "South Africa's Transnet scrambles to restore five container terminals after cyberattack"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVObG1KbWFwY2tiWHFfVGhwQmRsMEdYck9VZ3NNZ2F0ZXNRQ2FSMHlSUDdHOE1ycHpldnUzUmJLTzdBVDdUREVEWDZJd2xEc0lFcUtjT1NJU2JvQU5RZ3h5Q3EyRkFDTXZwWXI1N19WeTlUajIzU3FBRTFRTGpZYlhsZFpQM2J2SndRTUFkcWlNVms2bENPSkN6Zw?oc=5",
   "names": [],
@@ -31482,11 +31498,17 @@
     "published": "2026-12-07T08:49:52+00:00",
     "source": "WorldCargo News",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T17:46:58+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 20,
   "sources": [
-   "WorldCargo News"
+   "WorldCargo News",
+   "Baird Maritime"
   ],
   "title": "Transnet begins restoring TOS after cyber incident",
   "topic": "Transnet cyber incident recovery",
@@ -32669,6 +32691,39 @@
   ],
   "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
   "topic": "Two US Navy ships collide",
+  "us": true
+ },
+ "us-navy-supply-ship-india-repair": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T17:56:28+00:00",
+  "headlines": [
+   "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T17:56:28+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/u-s-navy-supply-ship-completes-repairs-in-india-as-maritime-partnership-deepens/",
+   "published": "2026-12-07T17:28:47+00:00",
+   "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens"
+  },
+  "link": "https://gcaptain.com/u-s-navy-supply-ship-completes-repairs-in-india-as-maritime-partnership-deepens/",
+  "names": [],
+  "one_line": "A U.S. Navy Military Sealift Command vessel completed repairs at an Indian shipyard.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:28:47+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
+  "topic": "US Navy supply ship repair in India",
   "us": true
  },
  "usace-virginia-beach-dredging": {

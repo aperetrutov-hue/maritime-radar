@@ -1,5 +1,5 @@
 {
- "ai_calls": 100,
+ "ai_calls": 101,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -317,6 +317,16 @@
    "conf": 95,
    "reason": "Projectile strike on an oil tanker off the UAE is directly connected to regional armed conflict and attacks on shipping.",
    "title": "Projectile strikes Indian-flagged tanker off UAE, 33 crew safe"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Sanctions removal for tankers linked to Iranian shipping and oil trading networks tied to geopolitical conflicts and sanctions regimes.",
+   "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review"
   }
  ],
  "items": [
@@ -1873,6 +1883,41 @@
    "story": "ms-volendam-amazon-sandbar",
    "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Pilot who dropped leaflets over Cuba may be planning another mission",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chandpur-betel-nut-smuggling",
+   "title": "Coast Guard detained smuggler with 56,816-kg smuggled betel nuts in Chandpur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "us-navy-supply-ship-india-repair",
+   "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mh370-search-resumes",
+   "title": "Ocean Infinity Resumes Search for Missing Malaysia Airlines Flight MH370",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "transnet-tos-cyber-incident",
+   "title": "South Africa's Transnet scrambles to restore five container terminals after cyberattack",
+   "us": false
   }
  ],
  "morning_sent": true,
