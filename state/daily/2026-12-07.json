@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -277,6 +277,48 @@
    "story": "arsenal-top-premier-league",
    "title": "Arsenal Top the Premier League Table After 14 Matches as Manchester City and Liverpool Trail",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "anakapalle-tanker-bus-collision",
+   "title": "Three killed, seven injured as oil tanker rams private bus in Anakapalli",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "alabama-tornado-shelters",
+   "title": "Refugios contra tormentas y tornados en el centro de Alabama",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "malaria-human-settlements-study",
+   "title": "For 74,000 years, malaria shaped where early humans could live in Africa. A study in Science Advances mapped how their settlements shifted around it",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "leviathan-film-screen-slate",
+   "title": "Leviathan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-carolina-fire-rescue",
+   "title": "'Throw me the baby': South Carolina man saves neighbor's child during same fire that destroyed his home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "south-florida-weather",
+   "title": "No severe weather in the cards for South Florida on Sunday",
+   "us": true
   }
  ],
  "morning_sent": false,
