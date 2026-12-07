@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 118,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -393,6 +393,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Cruise line scraps farewell voyage amid Houthi threat"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to the sinking of a Russian warship by Ukrainians and retaliatory tribal demands.",
+   "title": "Libyan Tribes Demand Ukrainians’ Expulsion Over Sinking of Russian Warship"
   }
  ],
  "items": [
@@ -2382,6 +2387,41 @@
    "score": 10,
    "story": "dc-aircraft-crash-investigation",
    "title": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "contra-costa-tanker-car-crash",
+   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 58,
+   "story": "american-heritage-new-orleans",
+   "title": "Judge setting ground rules in legal fight over New Orleans tanker crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mv-barima-crew-testimony",
+   "title": "Doctor testifies one surviving crew member from MV Barima was concerned about drug and alcohol tests",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Did Allure of the Seas wait hours to turn around for Leo Conlon? What the timeline shows",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "amazon-driver-package-theft",
+   "title": "Amazon driver arrested for stealing over 1,300 packages worth over $35k",
    "us": true
   }
  ],
