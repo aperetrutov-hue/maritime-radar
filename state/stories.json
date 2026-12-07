@@ -2659,6 +2659,41 @@
   "topic": "Boat rage vessel-hopping incident",
   "us": true
  },
+ "bob-giles-inace-superyacht": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T08:53:47+00:00",
+  "headlines": [
+   "Bob Giles Chooses Inace Superyachts for His Next Yacht, VivieRae III"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T08:53:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekF6eWJmUXJzRG1tQmczUVlQQmFYMXhQZDhROWNNMkVuSkJ6TThRM0ttYUhsYWZiZFQzYlc2ZHRKMEFBUFN0WXY2cE5XTDJ4RzZRbDl6REkzUXh5SE5FNWJzTXdjajBlZHNHcUd1THpseE9PMVN4azZZaDlsT2U3dQ?oc=5",
+   "published": "2026-12-07T05:45:35+00:00",
+   "title": "Bob Giles Chooses Inace Superyachts for His Next Yacht, VivieRae III"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekF6eWJmUXJzRG1tQmczUVlQQmFYMXhQZDhROWNNMkVuSkJ6TThRM0ttYUhsYWZiZFQzYlc2ZHRKMEFBUFN0WXY2cE5XTDJ4RzZRbDl6REkzUXh5SE5FNWJzTXdjajBlZHNHcUd1THpseE9PMVN4azZZaDlsT2U3dQ?oc=5",
+  "names": [
+   "VivieRae III"
+  ],
+  "one_line": "Bob Giles selects Inace Superyachts to build his next custom yacht, VivieRae III.",
+  "recent": [
+   {
+    "published": "2026-12-07T05:45:35+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Megayacht News"
+  ],
+  "title": "Bob Giles Chooses Inace Superyachts for His Next Yacht, VivieRae III",
+  "topic": "Bob Giles Inace superyacht",
+  "us": true
+ },
  "bodrum-cruise-port-2026-stats": {
   "alerted": null,
   "big_sent": false,
@@ -4616,33 +4651,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T04:03:31+00:00",
+  "brk_at": "2026-12-07T08:53:47+00:00",
   "brk_score": 10,
   "eff": 1,
   "first_seen": "2026-12-05T04:03:31+00:00",
   "headlines": [
    "CDC issues first measles health alert in more than a year",
    "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest E. coli O145 Outbreak on the American Record",
-   "CDC alert warns of measles risk in pregnancy after Indiana, Wisconsin baby deaths"
+   "CDC alert warns of measles risk in pregnancy after Indiana, Wisconsin baby deaths",
+   "CDC issues first measles health alert in more than a year as US cases hit 35-year high"
   ],
   "hot": null,
-  "last_seen": "2026-12-05T20:58:03+00:00",
+  "last_seen": "2026-12-07T08:53:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVjRxaEJoV2hqbHdJOWszMVJ1XzhZdUYySTJhVTEySElMZXRpUExhU1dPb3haVEtkVDFYd2ZCNGoxNjVNQ3J4M29zODNheXU5LTRsMDZfWjBSZWVMOVB3a0hramdhcWpnRzhfSklJa00tdDFJVkVsWVdJZHZ4dWhjRkhrOF8xSUx3Z05fOGdYU214N1lGTGE1ZnZuaW1PTmh1YUJDXzJ0SjBoWlBqYTh6SU1QTlJ0RXB0SlJnbDdhTjVZSWdVUXZFTGlMODN2cXRkdE43dXA4VE50QQ?oc=5",
-   "published": "2026-12-05T18:43:03+00:00",
-   "title": "CDC alert warns of measles risk in pregnancy after Indiana, Wisconsin baby deaths"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaG11MXYyNDdHSFQ5dGhLWU9FV0t5YTlFaks4WFBlVFp0S19JN2pxZVlaWHhKLWJnX2NsQk1SaTFOaTRMNFdYeXRIV294Ykh0S01UbmQ2aGJYYVBIRFktUm83NlhETnZkSl83YV9GRWlOVjlIQ2I4c0hwcWFnQkxkenN5ajA1aWZEbUdYVVhzUmhCbDZ0M2VDa21UdkF5RWFFd3U4bHdZcWMtNl9wRGc0ZGF0TjQ1VGhHVHl4SDVXSmxNNDZqNWRIQW1QOA?oc=5",
+   "published": "2026-12-07T08:46:00+00:00",
+   "title": "CDC issues first measles health alert in more than a year as US cases hit 35-year high"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeEx2MDNnUThGSG04TGQ5N0xiSXBnY2RFZnFPMWNEejgzNndFRjdZdDYwUm5QeERtUnNlRk51ZDZjWVpwel9UVjVRZ1pfUThEVjZvRmhSNTJfdU8zSnVncjAyYW1wSnd2QWRzWGMyYzdpQjBVcmpRZHlpY3dUWVFtNm1uWnE1cXo2T1RKX0ZnMGF6TFRjQTAxc0IzZl9aMnNXLU5XMlljWGxveDlaQ1F6OXRiYw?oc=5",
   "names": [],
   "one_line": "The CDC has issued its first measles health alert in more than a year.",
   "recent": [
    {
-    "published": "2026-12-05T16:24:49+00:00",
-    "source": "Marler Blog",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T18:43:03+00:00",
+    "published": "2026-12-07T08:46:00+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -6368,6 +6399,39 @@
   "title": "Conroe artist to unveil Titanic survivor portrait at Dec. 10 event",
   "topic": "Titanic survivor portrait unveiling",
   "us": true
+ },
+ "corazul-brazilian-cruise-season-cancelled": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T08:53:47+00:00",
+  "headlines": [
+   "Corazul cancels entire 2026–2027 Brazilian cruise season after just 2 voyages"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T08:53:47+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17024-corazul-cancels-entire-brazilian-cruise-season",
+   "published": "2026-12-07T08:53:47+00:00",
+   "title": "Corazul cancels entire 2026–2027 Brazilian cruise season after just 2 voyages"
+  },
+  "link": "https://www.cruisemapper.com/news/17024-corazul-cancels-entire-brazilian-cruise-season",
+  "names": [],
+  "one_line": "Corazul cancels its entire 2026–2027 Brazilian cruise season after completing just two voyages.",
+  "recent": [
+   {
+    "published": "2026-12-07T08:53:47+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Corazul cancels entire 2026–2027 Brazilian cruise season after just 2 voyages",
+  "topic": "Corazul Brazilian cruise season cancelled",
+  "us": false
  },
  "corazul-cruise-restart": {
   "alerted": null,
@@ -10114,6 +10178,39 @@
   "topic": "Hybrid-electric offshore vessel",
   "us": true
  },
+ "floating-resort-cruise-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T08:53:47+00:00",
+  "headlines": [
+   "My cruise on the world’s newest floating resort with F1 cars and an overwater swing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T08:53:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPak5UTlBmZU5Nb3VxSnVtNWVmNU9WRUdzaVZQNEFkNF9pUFRTRHk5WkRKaEhBV092YlJ6a0hCOVhTa3V2aFVQNmpNcHU1S09aSG8teUNlYVpTQkhFZkpZWHBpVFczT3JiQ1cyalNIdERzaUdoSzl1Q1p0RXh5cE9sUEM5eFZvT1o3S0JtNDNib2I?oc=5",
+   "published": "2026-12-07T06:00:00+00:00",
+   "title": "My cruise on the world’s newest floating resort with F1 cars and an overwater swing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPak5UTlBmZU5Nb3VxSnVtNWVmNU9WRUdzaVZQNEFkNF9pUFRTRHk5WkRKaEhBV092YlJ6a0hCOVhTa3V2aFVQNmpNcHU1S09aSG8teUNlYVpTQkhFZkpZWHBpVFczT3JiQ1cyalNIdERzaUdoSzl1Q1p0RXh5cE9sUEM5eFZvT1o3S0JtNDNib2I?oc=5",
+  "names": [],
+  "one_line": "A travel writer shares their cruise experience on a new floating resort featuring onboard attractions.",
+  "recent": [
+   {
+    "published": "2026-12-07T06:00:00+00:00",
+    "source": "The i Paper",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The i Paper"
+  ],
+  "title": "My cruise on the world’s newest floating resort with F1 cars and an overwater swing",
+  "topic": "Floating resort cruise review",
+  "us": false
+ },
  "floating-restaurant-kitchen-sinks": {
   "alerted": "2026-12-04T15:28:44+00:00",
   "big_sent": true,
@@ -11032,6 +11129,39 @@
   ],
   "title": "What is a good frying pan? With Brian Mark Hansen and “Gastrotools”",
   "topic": "Frying pan cooking guide",
+  "us": false
+ },
+ "fuel-efficient-norwegian-owner-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T08:53:47+00:00",
+  "headlines": [
+   "Inside Norwegian owner's new ship that slashes fuel consumption in half"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T08:53:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDl2a0kybG5JV3hvb0VxN0xQNGF5alJGc0d6b0ZBMnpweENPa1Q5ZDlpamlqVVhfcmI2ZXNZazFKeXA2M3F1X2MtSU9qekc5QmVlcU1tUkFtQTNpWXVQM1V3dGEyZlA4Q3NxSmpxZWs2eHl1a0xtNWpCNzk0d2lGS3ExczVmRHpjalhhcmhDSDY4aDRvSDNUMXEzY29XM0o1YzIwLTZSa0g5SGJ0a2pFdzRhd2VOZEZxX3h1dlZ3?oc=5",
+   "published": "2026-12-07T08:26:47+00:00",
+   "title": "Inside Norwegian owner's new ship that slashes fuel consumption in half"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDl2a0kybG5JV3hvb0VxN0xQNGF5alJGc0d6b0ZBMnpweENPa1Q5ZDlpamlqVVhfcmI2ZXNZazFKeXA2M3F1X2MtSU9qekc5QmVlcU1tUkFtQTNpWXVQM1V3dGEyZlA4Q3NxSmpxZWs2eHl1a0xtNWpCNzk0d2lGS3ExczVmRHpjalhhcmhDSDY4aDRvSDNUMXEzY29XM0o1YzIwLTZSa0g5SGJ0a2pFdzRhd2VOZEZxX3h1dlZ3?oc=5",
+  "names": [],
+  "one_line": "A Norwegian owner introduces a new ship designed to slash fuel consumption in half.",
+  "recent": [
+   {
+    "published": "2026-12-07T08:26:47+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Inside Norwegian owner's new ship that slashes fuel consumption in half",
+  "topic": "Fuel-efficient ship design",
   "us": false
  },
  "fujian-highway-tunnel-truck-fire": {
@@ -15835,6 +15965,41 @@
   ],
   "title": "News Tradelanes: The ill wind that blows LatAm perishables shippers no good",
   "topic": "Latin America perishables shipping",
+  "us": true
+ },
+ "lawrence-county-flood-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T08:53:47+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-07T08:53:47+00:00",
+  "headlines": [
+   "Lawrence County, TN authorities perform water rescues after flooding brought by severe storms"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T08:53:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTEJwbFJ5SnhkdkJ0ZFNRek8zSDlxN29zNUwyOF9OZ1NKSndGWjh3YURLVXJqeUdIRGcxYnlDTEVWVjdVV3M4VFF6ZWRuQUtySVk0UkNoWV81cWM0MlV6NmtsUDZaODgydHdZRWE4SXhMc3lsbHhnTm5ZY3lLNUhkemJyRkRTV2VNMDBaTjlhZGpQSERMNnExaG4yMlVMX3FXUUZBcFRGVWV1ZWo5MFoxRldIOS1jUW9hMDV5cWFCOGw4MGVHVnk4dk5Ra052cDF6NHdwMTFnOVhFcjJUa2h1Q3dSTzk0Mmc?oc=5",
+   "published": "2026-12-07T04:17:07+00:00",
+   "title": "Lawrence County, TN authorities perform water rescues after flooding brought by severe storms"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTEJwbFJ5SnhkdkJ0ZFNRek8zSDlxN29zNUwyOF9OZ1NKSndGWjh3YURLVXJqeUdIRGcxYnlDTEVWVjdVV3M4VFF6ZWRuQUtySVk0UkNoWV81cWM0MlV6NmtsUDZaODgydHdZRWE4SXhMc3lsbHhnTm5ZY3lLNUhkemJyRkRTV2VNMDBaTjlhZGpQSERMNnExaG4yMlVMX3FXUUZBcFRGVWV1ZWo5MFoxRldIOS1jUW9hMDV5cWFCOGw4MGVHVnk4dk5Ra052cDF6NHdwMTFnOVhFcjJUa2h1Q3dSTzk0Mmc?oc=5",
+  "names": [],
+  "one_line": "Authorities perform water rescues in Lawrence County, Tennessee, following severe flooding.",
+  "recent": [
+   {
+    "published": "2026-12-07T04:17:07+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Lawrence County, TN authorities perform water rescues after flooding brought by severe storms",
+  "topic": "Lawrence County flood rescue",
   "us": true
  },
  "legend-of-the-seas-cabins": {
@@ -26598,19 +26763,19 @@
   "eff": 79,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Video shows what could be oil rising from SS United States",
    "SS United States Draws Fresh Environmental Scrutiny After Divers Report Oil-Like Substance",
    "Longtime Philly fixture, SS United States, becomes world's largest artificial reef",
    "Historic ocean liner SS United States reborn as artificial reef",
    "DAN urges divers to exercise caution when diving SS United States",
-   "Ship Sunk Off Florida Becomes Largest Artificial Reef"
+   "Ship Sunk Off Florida Becomes Largest Artificial Reef",
+   "This ocean liner was the world's fastest. It's being sunk to make the largest artificial reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-04T16:17:14+00:00",
+  "last_seen": "2026-12-07T08:53:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0JiWXJ5TkZfRkNhQkxyOHdlb0JkR2R0OFFkVFhuMEY2VHh5bjI4X2xoNWVTaFptZGUzWW12ZEZqRjJST2RBU0ZHRjZHTklyaHVLQWJsZHA1QUdyX2xSVlFEMVV1VVBPSkZsS0U3eWlDVE42MG5yWTg4RkJQdXJWeHVJX1pkdXNfWEhvcUU2UUNWNk1n?oc=5",
-   "published": "2026-12-04T14:54:40+00:00",
-   "title": "Ship Sunk Off Florida Becomes Largest Artificial Reef"
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdlktZnZBbG5xNTRTVE1XaVBFZ1gwSTYtbGluT2ZFUTBadThoc3ZYMEdJbmV1ajBacV9sQnpnZmlFSGc4NTRiczc0b1dxSUZFbGZZaC1nWW5qSnVYTEREcUtSUWtueHY0OThldGxaazlyYktENHVqV25FQzZGaW1QeTl3OUhibU51WnBrbDRSalhwdVZaRVB1RWJHZndVeFBiX3JmTHZadWoxYzc1eUxqeGoyNHV3cEY3UUtBN2hZMi1KZ19SQnVNc1IzY0lQQlVnWlN5TTh4YkpvLU1sUFlMb19rTy10M0hQNjBQR2xkNVpCazljV0JCbjg2QkMydw?oc=5",
+   "published": "2026-12-07T01:55:00+00:00",
+   "title": "This ocean liner was the world's fastest. It's being sunk to make the largest artificial reef"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -26619,23 +26784,8 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-04T14:01:08+00:00",
-    "source": "Drexel Triangle",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T12:57:32+00:00",
-    "source": "AFP.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T14:49:18+00:00",
-    "source": "DIVE Magazine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T14:54:40+00:00",
-    "source": "Wisevoter",
+    "published": "2026-12-07T01:55:00+00:00",
+    "source": "WBOC TV",
     "trade": false
    }
   ],
@@ -26651,7 +26801,8 @@
    "Drexel Triangle",
    "AFP.com",
    "DIVE Magazine",
-   "Wisevoter"
+   "Wisevoter",
+   "WBOC TV"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
