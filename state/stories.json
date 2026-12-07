@@ -25731,24 +25731,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-05T19:50:21+00:00",
+  "brk_at": "2026-12-07T09:22:46+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "Shipwreck kicks off ‘treasure hunt’ in Cuba",
    "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
    "Cuba shipwreck: storm sinks cargo ship, goods wash ashore",
    "Sunken Halima Ship Spreads Cargo Along Cuba Coast",
    "Owners Demand Answers After Halima Cargo Shipwreck: \"No One Tells Us If We'll Be Paid\"",
-   "Cubans in Artemisa are hoping for worsening weather to recover more goods from the shipwrecked vessel"
+   "Cubans in Artemisa are hoping for worsening weather to recover more goods from the shipwrecked vessel",
+   "Cubans flock to beach strewn with cargo after fatal container ship sinking"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T03:24:37+00:00",
+  "last_seen": "2026-12-07T09:22:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sRUtHUXoyY05ZV3ZPQkwzX3k2Q0ZMcUVfdnIxOXd4TG9nbnp1V1dIdGVLMVAxd3FHVTBjSkJ0dlVONmdYVEhqTWxjTnRjb0gtUzZXNF9udjk?oc=5",
-   "published": "2026-12-07T00:04:42+00:00",
-   "title": "Owners Demand Answers After Halima Cargo Shipwreck: \"No One Tells Us If We'll Be Paid\""
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmhLTTNHbWQ4bXNON2xmSFdMOExfcFVNZXlhQkFUOEZ6WjhNdXVCWHFOaUhLU0UwX1NyX1Mzd0txb1JQMlEzT29xeG5oSWRRUlkwSVBJQzRyR3FhbVQ4eF9SNHlwT3pOeEZYNncxLXc4QU9zMnh2NXJsa09KNXo0MGlON1prOEF1TjZEWFRRVWRiWlpxQndhWUJEM2IxZWEyaUd5d211bUJkRFp5Ql9lVUcyWVF1QVFBVHRCQ29Ycm5aMk1wMk44?oc=5",
+   "published": "2026-12-07T09:16:13+00:00",
+   "title": "Cubans flock to beach strewn with cargo after fatal container ship sinking"
   },
   "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
   "names": [
@@ -25764,6 +25764,11 @@
    {
     "published": "2026-12-06T23:58:29+00:00",
     "source": "CiberCuba",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T09:16:13+00:00",
+    "source": "TradeWinds News",
     "trade": false
    }
   ],
@@ -25805,7 +25810,8 @@
    "Gulf Daily News (Bahrain)",
    "gCaptain",
    "The Weather Channel",
-   "www.suaralandak.co.id"
+   "www.suaralandak.co.id",
+   "TradeWinds News"
   ],
   "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
   "topic": "Shipwreck provides windfall in Cuba",
