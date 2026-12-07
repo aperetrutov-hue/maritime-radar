@@ -5135,6 +5135,39 @@
   "topic": "CIMC Raffles hydrogen wind platform",
   "us": false
  },
+ "cincinnati-bridge-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGp0WTdHWmEwLThLSGYyTFFHQ0ZQeC02dmxINVVtMHlWTTZZazN0akJYa01ucWdQMjZsSEVJdVhneXBxeVJaQ3A4bjl0SUhoUy1JWWNZM0xiZWY3YXlpdEZHSWhWek1DNVMtNWp2RFhKY0lIOTBTLTNNZnJXZzZMU2piZUxzXzRBNWNVb3pMUXM1SEtsa3YtOHpzZWQ4djNIaUFxaFdydjlncmZTbXFUcGYybVlpZkxrTzBoUG5nMWVvNkY0eHZleHpSRzBpcVNKRFdRbElSNA?oc=5",
+   "published": "2026-12-06T20:41:15+00:00",
+   "title": "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGp0WTdHWmEwLThLSGYyTFFHQ0ZQeC02dmxINVVtMHlWTTZZazN0akJYa01ucWdQMjZsSEVJdVhneXBxeVJaQ3A4bjl0SUhoUy1JWWNZM0xiZWY3YXlpdEZHSWhWek1DNVMtNWp2RFhKY0lIOTBTLTNNZnJXZzZMU2piZUxzXzRBNWNVb3pMUXM1SEtsa3YtOHpzZWQ4djNIaUFxaFdydjlncmZTbXFUcGYybVlpZkxrTzBoUG5nMWVvNkY0eHZleHpSRzBpcVNKRFdRbElSNA?oc=5",
+  "names": [],
+  "one_line": "A car crash into a bridge support in Cincinnati left one person dead and another seriously injured.",
+  "recent": [
+   {
+    "published": "2026-12-06T20:41:15+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati",
+  "topic": "Cincinnati car crash bridge support",
+  "us": true
+ },
  "cinema-history-boats": {
   "alerted": null,
   "big_sent": false,
@@ -5511,6 +5544,41 @@
   "topic": "Coast Guard rescue off Jersey Shore",
   "us": true
  },
+ "coast-guard-medevac-cruise-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T00:30:47+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Coast Guard evacuates man from cruise ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkh6RjNORThlN3RsZjdxQzdLY1NTZTlwaC1wTjdCOC1NZVRQdjZITEJ4UEJpVVBCRG5kNElLUHRoVmhiZzM3UU1FbDdUR1RGRkNnLW16SEJrX2tWZkQ2bkFsQ3JtLUdCQmM0SDkyNUktV00tYkFPRW5SaGJTLUtIcG9USVpTZw?oc=5",
+   "published": "2026-12-06T23:51:00+00:00",
+   "title": "Coast Guard evacuates man from cruise ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkh6RjNORThlN3RsZjdxQzdLY1NTZTlwaC1wTjdCOC1NZVRQdjZITEJ4UEJpVVBCRG5kNElLUHRoVmhiZzM3UU1FbDdUR1RGRkNnLW16SEJrX2tWZkQ2bkFsQ3JtLUdCQmM0SDkyNUktV00tYkFPRW5SaGJTLUtIcG9USVpTZw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard evacuated a man from a cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-06T23:51:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Coast Guard evacuates man from cruise ship",
+  "topic": "Coast Guard cruise ship medevac",
+  "us": true
+ },
  "coast-guard-medevac-msc-opera": {
   "alerted": null,
   "big_sent": false,
@@ -5646,6 +5714,41 @@
   ],
   "title": "Coast Guard Rescues Pilot After Plane Down In Harbor",
   "topic": "Coast Guard rescues plane pilot",
+  "us": true
+ },
+ "coast-guard-rescues-stranded-boater": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T00:30:47+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Coast Guard rescues boater stranded for 2 days"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVhzdlJRMFlGalB3QVpMN2ZPb1htNFptUHBqVm83aEV1SU5FNDJLenc0VFpLX0E1bFJ6UU9mT1NNUjRCT0Fod0Q0RDZXeEFZRVVwNmRwNlpGUkdTMGlXZE55ZVU1WVZMbUNsN2d3bFVfWXZCVnYtdHZPcGRib05KbnJMTXcyMnhVRWlJ?oc=5",
+   "published": "2026-12-06T23:44:00+00:00",
+   "title": "Coast Guard rescues boater stranded for 2 days"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVhzdlJRMFlGalB3QVpMN2ZPb1htNFptUHBqVm83aEV1SU5FNDJLenc0VFpLX0E1bFJ6UU9mT1NNUjRCT0Fod0Q0RDZXeEFZRVVwNmRwNlpGUkdTMGlXZE55ZVU1WVZMbUNsN2d3bFVfWXZCVnYtdHZPcGRib05KbnJMTXcyMnhVRWlJ?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard rescued a boater who had been stranded for two days.",
+  "recent": [
+   {
+    "published": "2026-12-06T23:44:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Coast Guard rescues boater stranded for 2 days",
+  "topic": "Coast Guard rescues stranded boater",
   "us": true
  },
  "coast-guard-rescues-swimmers-camarines-sur": {
@@ -14767,6 +14870,39 @@
   "topic": "SpaceX launch bus tour",
   "us": true
  },
+ "killer-whales-attack-blue-whales": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3g3N2lzUGZNMjI4TWFPaDFlWVRUUEFWUHpscEpnRDN6M0VyQnFvbzR0TERDVDFKQUJvXzhWQVlZRVJUelozbFJDRFBCX3luZXJCZ0h1cXBnRDdvZTE3dVBqcGpZMXU4Q2VVaXk0S29ya0Z3RFppcVh5WkR0bFIxWE4yQQ?oc=5",
+   "published": "2026-12-07T00:17:00+00:00",
+   "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3g3N2lzUGZNMjI4TWFPaDFlWVRUUEFWUHpscEpnRDN6M0VyQnFvbzR0TERDVDFKQUJvXzhWQVlZRVJUelozbFJDRFBCX3luZXJCZ0h1cXBnRDdvZTE3dVBqcGpZMXU4Q2VVaXk0S29ya0Z3RFppcVh5WkR0bFIxWE4yQQ?oc=5",
+  "names": [],
+  "one_line": "Documented cases show killer whales off Western Australia have hunted and killed giant blue whales.",
+  "recent": [
+   {
+    "published": "2026-12-07T00:17:00+00:00",
+    "source": "A-Z Animals",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "A-Z Animals"
+  ],
+  "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019",
+  "topic": "Killer whales hunt blue whales",
+  "us": false
+ },
  "kisumu-built-ferry-lake-victoria": {
   "alerted": null,
   "big_sent": false,
@@ -17237,6 +17373,39 @@
   ],
   "title": "Navy foils 7 smuggling attempts in WMindanao",
   "topic": "Stolen boat and drugs seized",
+  "us": true
+ },
+ "mississippi-river-rescue-packers-saints": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Miracle on the Mississippi first responders recognized at Packers-Saints game"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0RreVBPblZpd3E2RUszbmgyUEdjcm9ra0w5SE92d281Q2o0WHlzc0VSd09hR3psckM3d1NTZ3otWDVza29WOG1OdVJ5UFVrckcxUmV1SWNRUmJRRXpWMTlLbkJ5VXVIdkJqaUloS0dtay1qUW5yZ21QWDFxRW1iVUllVThpRm90VVFZeGxvbkRXN3ZFN2tycWdxMXVZUEdIc1RSRHRKOE1BSkZTX0o2QlBR?oc=5",
+   "published": "2026-12-06T23:59:00+00:00",
+   "title": "Miracle on the Mississippi first responders recognized at Packers-Saints game"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0RreVBPblZpd3E2RUszbmgyUEdjcm9ra0w5SE92d281Q2o0WHlzc0VSd09hR3psckM3d1NTZ3otWDVza29WOG1OdVJ5UFVrckcxUmV1SWNRUmJRRXpWMTlLbkJ5VXVIdkJqaUloS0dtay1qUW5yZ21QWDFxRW1iVUllVThpRm90VVFZeGxvbkRXN3ZFN2tycWdxMXVZUEdIc1RSRHRKOE1BSkZTX0o2QlBR?oc=5",
+  "names": [],
+  "one_line": "First responders from the Mississippi River rescue were recognized at a Packers-Saints game.",
+  "recent": [
+   {
+    "published": "2026-12-06T23:59:00+00:00",
+    "source": "WDSU",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WDSU"
+  ],
+  "title": "Miracle on the Mississippi first responders recognized at Packers-Saints game",
+  "topic": "Miracle on the Mississippi recognition",
   "us": true
  },
  "mississippi-river-ship-sinking-rescue": {
@@ -22419,6 +22588,33 @@
   "topic": "Vehicle break-ins police investigation",
   "us": true
  },
+ "richmond-county-rollover-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T00:30:47+00:00",
+  "headlines": [
+   "Richmond County Coroner’s Office identifies man killed in rollover car crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T00:30:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2xTMFhXUkQ3ZXNZTVMtZzhOZldwd2x0R25ueVM0U3RkOURab3hISUY1cjFBNVlVUHd1NG1OelFOdlZGSTBvaGZtbVRUT1Eydy01UFVXMFloaXRaR29DV3hfNU5FT29EMnA5Y1EtMTdfSHlKeU9ONEtfcFVMRThhVnRnX0N2WXkzcjVWY3ExeHltV3EyZEtQWXo2OU8tQkhUYmJ4Sm9WZThjUElvbXVmd3FpWWM5TVBZUEZrYmln?oc=5",
+   "published": "2026-12-06T05:11:31+00:00",
+   "title": "Richmond County Coroner’s Office identifies man killed in rollover car crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2xTMFhXUkQ3ZXNZTVMtZzhOZldwd2x0R25ueVM0U3RkOURab3hISUY1cjFBNVlVUHd1NG1OelFOdlZGSTBvaGZtbVRUT1Eydy01UFVXMFloaXRaR29DV3hfNU5FT29EMnA5Y1EtMTdfSHlKeU9ONEtfcFVMRThhVnRnX0N2WXkzcjVWY3ExeHltV3EyZEtQWXo2OU8tQkhUYmJ4Sm9WZThjUElvbXVmd3FpWWM5TVBZUEZrYmln?oc=5",
+  "names": [],
+  "one_line": "A man was killed in a rollover car crash in Richmond County.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Richmond County Coroner’s Office identifies man killed in rollover car crash",
+  "topic": "Richmond County rollover crash",
+  "us": true
+ },
  "rms-titanic-book-documentary": {
   "alerted": null,
   "big_sent": false,
@@ -24460,19 +24656,19 @@
   "eff": 65,
   "first_seen": "2026-12-02T23:28:50+00:00",
   "headlines": [
-   "What Happens When a Ship Wrecks in Cuba?",
    "‘Treasure Hunt’ Begins After Cargo Ship Sinks Off Cuba, Thousands Head to Shore",
    "Shipwreck kicks off ‘treasure hunt’ in Cuba",
    "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
    "Cuba shipwreck: storm sinks cargo ship, goods wash ashore",
-   "Sunken Halima Ship Spreads Cargo Along Cuba Coast"
+   "Sunken Halima Ship Spreads Cargo Along Cuba Coast",
+   "Owners Demand Answers After Halima Cargo Shipwreck: \"No One Tells Us If We'll Be Paid\""
   ],
   "hot": null,
-  "last_seen": "2026-12-06T05:39:45+00:00",
+  "last_seen": "2026-12-07T00:30:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZy1GS04wMl90TkZib2RWVEEydWFTeDdZUFFpZjM4SDFnd3VPbkROSEs4VDJHMzQwQzVuX1BNRHNZdFhDQ3p6Z0ZCUm9FLWQ1MVhLNkoxa1Y3YUhEQlhXc0FBN3lOcC14eHk3TQ?oc=5",
-   "published": "2026-12-06T05:04:38+00:00",
-   "title": "Sunken Halima Ship Spreads Cargo Along Cuba Coast"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sRUtHUXoyY05ZV3ZPQkwzX3k2Q0ZMcUVfdnIxOXd4TG9nbnp1V1dIdGVLMVAxd3FHVTBjSkJ0dlVONmdYVEhqTWxjTnRjb0gtUzZXNF9udjk?oc=5",
+   "published": "2026-12-07T00:04:42+00:00",
+   "title": "Owners Demand Answers After Halima Cargo Shipwreck: \"No One Tells Us If We'll Be Paid\""
   },
   "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
   "names": [
@@ -24481,13 +24677,8 @@
   "one_line": "Thousands of Cubans flocked to a beach west of Havana after goods from a shipwreck washed ashore.",
   "recent": [
    {
-    "published": "2026-12-05T17:55:08+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
-   {
-    "published": "2026-12-06T05:04:38+00:00",
-    "source": "www.suaralandak.co.id",
+    "published": "2026-12-07T00:04:42+00:00",
+    "source": "CubaHeadlines",
     "trade": false
    }
   ],
