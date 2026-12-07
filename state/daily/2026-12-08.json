@@ -1,11 +1,24 @@
 {
- "ai_calls": 5,
- "alerts": [],
+ "ai_calls": 6,
+ "alerts": [
+  {
+   "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
+   "story": "turkey-breeches-buoy-ship-rescue",
+   "time": "2026-12-07T23:37:12+00:00",
+   "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm",
+   "topic": "Turkey breeches buoy ship rescue"
+  }
+ ],
  "blocked": [
   {
    "conf": 85,
    "reason": "Connected to US sanctions on shadow fleets and tanker attacks tied to geopolitical conflict.",
    "title": "Tanker attack exposes Dubai shipmanager’s fight to overturn US sanctions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Turkish Ro/Ro Hit by Three Drones Off the Coast of Tuapse"
   }
  ],
  "items": [
@@ -190,6 +203,13 @@
    "story": "ss-united-states-reef",
    "title": "The SS United States sinking was not a funeral. It was the start of something bigger.",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "turkey-breeches-buoy-ship-rescue",
+   "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm",
+   "us": false
   }
  ],
  "morning_sent": false,

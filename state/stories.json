@@ -33510,6 +33510,42 @@
   "topic": "Migrant boat sinks off Tunisia",
   "us": false
  },
+ "turkey-breeches-buoy-ship-rescue": {
+  "alerted": "2026-12-07T23:37:12+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T23:37:12+00:00",
+  "brk_score": 75,
+  "checked_old": null,
+  "first_seen": "2026-12-07T23:37:12+00:00",
+  "headlines": [
+   "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T23:37:12+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
+   "published": "2026-12-07T23:20:03+00:00",
+   "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm"
+  },
+  "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
+  "names": [],
+  "one_line": "Turkish coastal safety used a breeches buoy to rescue a stranded ship crew during a severe storm.",
+  "recent": [
+   {
+    "published": "2026-12-07T23:20:03+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm",
+  "topic": "Turkey breeches buoy ship rescue",
+  "us": false
+ },
  "turkey-cocaine-ship-seizure": {
   "alerted": null,
   "big_sent": false,
