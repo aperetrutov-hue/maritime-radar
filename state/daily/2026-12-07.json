@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 111,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -42,6 +42,13 @@
    "time": "2026-12-07T18:35:10+00:00",
    "title": "Dutch cruise ship sailing after 24 hours stuck in the Amazon",
    "topic": "Dutch cruise ship sails after Amazon grounding"
+  },
+  {
+   "link": "https://www.cruisehive.com/cruise-passenger-missing-after-ship-departs-st-kitts-without-him/227768",
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "time": "2026-12-07T19:54:35+00:00",
+   "title": "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
+   "topic": "Cruise passenger missing after ship departs St. Kitts"
   }
  ],
  "blocked": [
@@ -2203,6 +2210,41 @@
    "story": "onassis-yacht-history",
    "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "countdown-to-disaster-history-canada",
+   "title": "HISTORY Canada Premieres Countdown to Disaster January 7",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-crash-bay-area-central-valley",
+   "title": "Deadly crash shuts down highway between Bay Area and Central Valley",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "mccaysville-river-flooding",
+   "title": "McCaysville businesses hit again by flooding",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "merky-bay-switch-2-announced",
+   "title": "Cosy Merfolk Ecology Sim Merky Bay Announced For Switch 2 And Switch",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
+   "us": true
   }
  ],
  "morning_sent": true,
