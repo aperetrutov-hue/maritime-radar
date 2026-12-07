@@ -4984,21 +4984,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 150,
+    "hours": 151,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 151468
+    "views": 151499
    },
    {
     "channel": "Embrace Today",
-    "hours": 77,
+    "hours": 78,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
-    "ratio": 1.6,
+    "ratio": 1.7,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 59707
+    "views": 60331
    }
   ]
  },
@@ -6063,25 +6063,28 @@
  "cincinnati-bridge-car-crash": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T19:35:26+00:00",
+  "brk_score": 15,
   "eff": 15,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati"
+   "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati",
+   "Man Dies, Woman Badly Hurt as Car Strikes Bridge Support in Cincinnati"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T00:30:47+00:00",
+  "last_seen": "2026-12-07T19:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGp0WTdHWmEwLThLSGYyTFFHQ0ZQeC02dmxINVVtMHlWTTZZazN0akJYa01ucWdQMjZsSEVJdVhneXBxeVJaQ3A4bjl0SUhoUy1JWWNZM0xiZWY3YXlpdEZHSWhWek1DNVMtNWp2RFhKY0lIOTBTLTNNZnJXZzZMU2piZUxzXzRBNWNVb3pMUXM1SEtsa3YtOHpzZWQ4djNIaUFxaFdydjlncmZTbXFUcGYybVlpZkxrTzBoUG5nMWVvNkY0eHZleHpSRzBpcVNKRFdRbElSNA?oc=5",
-   "published": "2026-12-06T20:41:15+00:00",
-   "title": "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWh4d0tHZkRPcGw2bDdHMEVGQUZQRHBZaERwNUlGT0Nld1kyTXFNNXVGeklSSlkyNmZxZ19Wb2Nad0MyNFRueEZ3UzFhMWkyYnZDZWhFcGRYSU8xamhFa1hHWmlTNWlvQmVVOFFCVDJrTDZDN3ZYTXY0bHhaTHo0cWhaMDRqSHdHMXd4a3liZ09veFRUcmQxVDdwbmoyVkVWQ19DM1V4M29iWG5hS01RaDBjRGJTZW1CX0g5N0xUOGFTLWlxNDB5U2lhMllBM00?oc=5",
+   "published": "2026-12-07T12:13:47+00:00",
+   "title": "Man Dies, Woman Badly Hurt as Car Strikes Bridge Support in Cincinnati"
   },
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGp0WTdHWmEwLThLSGYyTFFHQ0ZQeC02dmxINVVtMHlWTTZZazN0akJYa01ucWdQMjZsSEVJdVhneXBxeVJaQ3A4bjl0SUhoUy1JWWNZM0xiZWY3YXlpdEZHSWhWek1DNVMtNWp2RFhKY0lIOTBTLTNNZnJXZzZMU2piZUxzXzRBNWNVb3pMUXM1SEtsa3YtOHpzZWQ4djNIaUFxaFdydjlncmZTbXFUcGYybVlpZkxrTzBoUG5nMWVvNkY0eHZleHpSRzBpcVNKRFdRbElSNA?oc=5",
   "names": [],
   "one_line": "A car crash into a bridge support in Cincinnati left one person dead and another seriously injured.",
   "recent": [
    {
-    "published": "2026-12-06T20:41:15+00:00",
+    "published": "2026-12-07T12:13:47+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -6481,25 +6484,25 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-07T14:42:03+00:00",
+  "brk_at": "2026-12-07T19:35:26+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 30,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard airlifts cruise ship passenger off Miami coast",
    "A video captured the U.S. Coast Guard (USCG) response to an emergency on a cruise ship in the waters off of Miami.",
    "Video shows medical evacuation of cruise ship passenger near Miami",
    "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
    "Video shows air rescue of cruise ship passenger near Miami",
-   "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida"
+   "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida",
+   "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-07T18:35:10+00:00",
+  "last_seen": "2026-12-07T19:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONFFXWGMxUFB2ejRhUjdxN3dNRWRQUHI4STNsaEk4bERMZmQtbFozbkR2SkdqX0JxWDF3SFNUZWxtMkNwRXRuNERhUkx3UUtoMVF5UmRNLWlFZ0hKN0hQREp0MElsMF8tQy1oNFFfM1JhMk83c0pQMkxVUEp1SThvZTJzalMzdW5jX0h0R2paMXlwd1pWZmJNd1dYWmNTWS1lWFlSTUlPak55TDFYQVpCWXg3LVQ5eDRkNUc5WGhEaXFkNjlweUZINVlIRWtnbDluLXJqZmI0dlotdTkxVmtCNzZRb0VIVy1BNVhwMG1NSldJZzA?oc=5",
-   "published": "2026-12-07T13:30:01+00:00",
-   "title": "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkszcXZndy1ObHpvUldManFhblRqYzVhal9ES0N3UThwNVY4V0d5U2MzYzdXNHVkNjE4U3p3ZXBWT2s1eU1oNVRVSUNYNEFhbHZ0cmltN0VzZTJNcTdWaXp1OHEtOU03MlVEQTF3OWVNMzl0Yk85WjBBSmRiTG5lZVhLYWNVWS1tclZrcFlhTTFad3lWZ01pQXIzZjJTNE05X2JFQVN3SmFnVUhra2w0anA5NHNSeE11WUFXM094cHJGZFpuTFlmdHQ0bW9QTU5K?oc=5",
+   "published": "2026-12-07T19:30:35+00:00",
+   "title": "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -6536,6 +6539,11 @@
     "published": "2026-12-07T12:16:16+00:00",
     "source": "Cruise Addicts",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T19:30:35+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
    }
   ],
   "score": 85,
@@ -6544,7 +6552,8 @@
    "Facebook",
    "NBC 6 South Florida",
    "NewsBreak: Local News & Alerts",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "United States Coast Guard News (.mil)"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -7729,12 +7738,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 70,
+    "hours": 71,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 154476
+    "views": 155229
    }
   ]
  },
@@ -8993,17 +9002,20 @@
  "discovery-bay-fatal-crash-old-river-bridge": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T19:35:26+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-07T15:40:10+00:00",
   "headlines": [
-   "Discovery Bay: CHP Investigating Fatal Crash Near Old River Bridge"
+   "Discovery Bay: CHP Investigating Fatal Crash Near Old River Bridge",
+   "Deadly crash shuts down Highway 4 near Discovery Bay"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T15:40:10+00:00",
+  "last_seen": "2026-12-07T19:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlRFV3M1dGtRYmpwVmVBcVdHSHF1bHc3RFRPRnppQ0pPSmdZdEJhb1Q3bXp0dzVUQmFRdzRMWDhnN2Ytam92VlBjbUdZbExrODBTbXhQeHBJdWlxa2RRb1prUUQ0aVZyU19jNEFLQk1IVjI0RGs1WkIxcU5CeEUwa2d0YWJUcndHZ1VSQ3NIanZ2UHZSLVB0MlhQcmhTbFAtUlYteXM3VGMwUQ?oc=5",
-   "published": "2026-12-07T12:39:47+00:00",
-   "title": "Discovery Bay: CHP Investigating Fatal Crash Near Old River Bridge"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd29zZm81MWs0M01aQkw3bkVYX3B4S2Nkam9yRk5aRUx6MVdhZktSRUotSEFSUlI1U0RGWnRGUTNoUWtMZms2emJFYm1MRFZJbnhnS3RpSHVVc3ZQQW5XYkdjWW9DU1JNSDFNS2JxdGx5RnlKX3ZkMUVDNWpQLV84bkJxdnlicUgwN3YzUUZqeVFmZ9IBmgFBVV95cUxPcGUzMUJBaUJMODdhMFhVT1lXaU5oYWFreVlpTXdtdi1tclp5emZQOURCRFpZRkctaTBTcGFneWVjN0htNlJ1eUlYZjBPbFBMWDQxU0tzbzNIYkdodlFQWTFjSGl1OEFyREFUWXBmcWdaUDdqRHpIdHpNelh2T3hoUnBMNWt6RVZUbWdyNmJUanU0NEUyck1pby1R?oc=5",
+   "published": "2026-12-07T19:28:48+00:00",
+   "title": "Deadly crash shuts down Highway 4 near Discovery Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlRFV3M1dGtRYmpwVmVBcVdHSHF1bHc3RFRPRnppQ0pPSmdZdEJhb1Q3bXp0dzVUQmFRdzRMWDhnN2Ytam92VlBjbUdZbExrODBTbXhQeHBJdWlxa2RRb1prUUQ0aVZyU19jNEFLQk1IVjI0RGs1WkIxcU5CeEUwa2d0YWJUcndHZ1VSQ3NIanZ2UHZSLVB0MlhQcmhTbFAtUlYteXM3VGMwUQ?oc=5",
   "names": [],
@@ -9013,11 +9025,17 @@
     "published": "2026-12-07T12:39:47+00:00",
     "source": "Contra Costa News",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T19:28:48+00:00",
+    "source": "NBC Bay Area",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
-   "Contra Costa News"
+   "Contra Costa News",
+   "NBC Bay Area"
   ],
   "title": "Discovery Bay: CHP Investigating Fatal Crash Near Old River Bridge",
   "topic": "Fatal crash near Old River Bridge",
@@ -11587,6 +11605,41 @@
   "topic": "Florida December heat and fog",
   "us": true
  },
+ "florida-domestic-assault-video": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T19:35:26+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-07T19:35:26+00:00",
+  "headlines": [
+   "Man accused of beating woman in disturbing Florida video turns himself in"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T19:35:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1d6Z1JpaDRTbmljREs0Q2Vwa3REeGZFbjJGTHFJblRMTFhkNGF6Tk40VHJiWHJ5dEZBendLX0FmakVINUQ2ckt1ZURTMnIyY1RTWV9YdVpidzZFZzNLaktJRmdlSjBpZ3VBbmMtaThmcGw5cHFBUEpFS0FrZ3c4NWc2Zlh3ODgwOC1NTk1Mc2JaQ3NUcHBvS2ZxeF9uZ01JNmpXMlJqaVI5Slp2Rkw0?oc=5",
+   "published": "2026-12-07T13:47:00+00:00",
+   "title": "Man accused of beating woman in disturbing Florida video turns himself in"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1d6Z1JpaDRTbmljREs0Q2Vwa3REeGZFbjJGTHFJblRMTFhkNGF6Tk40VHJiWHJ5dEZBendLX0FmakVINUQ2ckt1ZURTMnIyY1RTWV9YdVpidzZFZzNLaktJRmdlSjBpZ3VBbmMtaThmcGw5cHFBUEpFS0FrZ3c4NWc2Zlh3ODgwOC1NTk1Mc2JaQ3NUcHBvS2ZxeF9uZ01JNmpXMlJqaVI5Slp2Rkw0?oc=5",
+  "names": [],
+  "one_line": "A man accused of beating a woman in a Florida video turned himself in to authorities.",
+  "recent": [
+   {
+    "published": "2026-12-07T13:47:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Man accused of beating woman in disturbing Florida video turns himself in",
+  "topic": "Florida assault video surrender",
+  "us": true
+ },
  "florida-keys-catamaran-capsizes": {
   "alerted": null,
   "big_sent": false,
@@ -12195,12 +12248,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 214,
+    "hours": 216,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 51.2,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 168621
+    "views": 168651
    }
   ]
  },
@@ -15698,12 +15751,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 196,
+    "hours": 197,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 15.4,
+    "ratio": 15.5,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 287277
+    "views": 287832
    }
   ]
  },
@@ -20097,20 +20150,20 @@
   "eff": 77,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
    "Tanker hits docked river cruise boat in New Orleans, but no fatalities",
    "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one case",
    "Major violent gang takedown; attorneys meet with judge after riverboat collision",
    "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one court",
-   "Attorneys meet with judge after riverboat collision"
+   "Attorneys meet with judge after riverboat collision",
+   "Judge Consolidates Riverboat Crash Lawsuits"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-07T18:54:32+00:00",
+  "last_seen": "2026-12-07T19:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWHZ0MEVXZFM1d1puQTEyWnB0NUdHRWlMY0dERVVxVVpkMFhqbTY2ckxhSzB3SFJqcG5kSHFpSHR1WGYyV0tLM3BFeUpPdUpfclFGS3hSUXNjZXl4TGFNUEJCbUp2NU10Nm9uTVRKa1Z3QW1ZblpXUUhmNmg0UTZzQVo2V1RUYjhzUVZYMUo3M1ZtbXhHMkNTdWhEckd4WVZGRnkwNE9ZRUNvR1lXTFlJSlk2VnZSbEhNelVIdUp1ckpKeDZsWm4zZFdIWHN6RWRrWWk5WmFuNnEyQXVDNGNBQWdCSVJmVFE?oc=5",
-   "published": "2026-12-07T18:44:39+00:00",
-   "title": "Attorneys meet with judge after riverboat collision"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnhBVXM3NW5BcDd5TThtZVdLZExhTUV3U1N2amtaRXRQeEdNLXNSbVAzMU5zQnlZcTY4aFpkcFIzOG8zNVprb2NOTWhRZW5ZREI4endhcU96WUdmVFY3TlE3UnREdlU2LXhHTGVXRjdlMHZveU9yMEY1UGhSRnFsQWU1c2twOVZ0MFlSRDJTWXdxLXhhbnRxQUlrWHlwdjE5UlRxSWpiTC11QmJVbUpoeHBR?oc=5",
+   "published": "2026-12-07T19:26:00+00:00",
+   "title": "Judge Consolidates Riverboat Crash Lawsuits"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -20139,6 +20192,11 @@
     "published": "2026-12-07T18:44:39+00:00",
     "source": "WWLTV.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T19:26:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 100,
@@ -20151,7 +20209,8 @@
    "KRCR",
    "AFP.com",
    "WDSU",
-   "WWLTV.com"
+   "WWLTV.com",
+   "Wisevoter"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -23005,6 +23064,39 @@
   "title": "Olympia woman, 81, makes U-turn on NB I-5 and crashes into school bus, WSP says",
   "topic": "U-turn crash with school bus",
   "us": true
+ },
+ "onassis-yacht-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T19:35:26+00:00",
+  "headlines": [
+   "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T19:35:26+00:00",
+  "latest": {
+   "link": "https://loosecannon.substack.com/p/onassis-yacht-just-sold-again-read",
+   "published": "2026-12-07T15:52:26+00:00",
+   "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title"
+  },
+  "link": "https://loosecannon.substack.com/p/onassis-yacht-just-sold-again-read",
+  "names": [],
+  "one_line": "An article looks back at the history and sales of the famous Onassis yacht.",
+  "recent": [
+   {
+    "published": "2026-12-07T15:52:26+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title",
+  "topic": "Onassis yacht history and sale",
+  "us": false
  },
  "onslow-county-toy-giveaway": {
   "alerted": null,
@@ -26525,10 +26617,11 @@
   "headlines": [
    "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
    "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland",
-   "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship"
+   "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship",
+   "Royal Caribbean Just Started Construction on Another Massive Cruise Ship, Set To Debut In 2029"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T18:35:10+00:00",
+  "last_seen": "2026-12-07T19:35:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXJKS2R2dmU2NDlHOXFUOXVlSGJBQWFsZlBFbG9SZW9HSUQxZWRwMFJNNVdmUlUxaklNajZTLU5VZ2FTVzY0aGx3S0J3Z2dfS1FCMnNzbjZ2WFBVRDkxdS12QU1ITXcydHZlQUNZNUZYWjNDXzRoRDVNUGl0WEJOLThDeGgwaW1iUXBBbmlhaEktMUZfTFRDNjk4YmxOaWxGTEM1UnY4bl9Oamc?oc=5",
    "published": "2026-12-07T18:09:00+00:00",
@@ -26552,13 +26645,19 @@
     "published": "2026-12-07T18:09:00+00:00",
     "source": "Travel Pulse",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T16:17:25+00:00",
+    "source": "Yahoo",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Cruise Industry News",
    "Cruise Hive",
-   "Travel Pulse"
+   "Travel Pulse",
+   "Yahoo"
   ],
   "title": "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -26623,12 +26722,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 142,
+    "hours": 143,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.8,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 139740
+    "views": 140011
    }
   ]
  },
@@ -32421,6 +32520,39 @@
   "topic": "Turkish Straits tanker delays",
   "us": false
  },
+ "tv-anchor-husband-boat-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T19:35:26+00:00",
+  "headlines": [
+   "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T19:35:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX0pHQlhDTnY3aDFnMkQyRzA0NVUtX0RhS0drR0F1Z3o0M2hxNzBaRE1PWVE0R0V2QUtYUzBTMXVFTHZIRjZwZDI4YW9nV05sQUdvZXR1SWEzYlpBMzkxUlBSVHFZTTdVWjZuTXk5ZmZOX2pGRUljVUlDVmYzZGNiUmVoRmNzOGtLN2lEUENqRENNUUo1OHdfUFBWQ21vOVVFVEFxUHhFWXgzYzh4WUxjZ3N0anBlR2lpRXRORXNPWkF4b2ZhRnJycnZsdFY3akszbE5zSTlJSHNPb05hdGdTaTNWM0JUOFR2YldoWkx4Q29UNlVKcnpsNXhzTWk3Sjlta1VxcFJB?oc=5",
+   "published": "2026-12-07T19:26:00+00:00",
+   "title": "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX0pHQlhDTnY3aDFnMkQyRzA0NVUtX0RhS0drR0F1Z3o0M2hxNzBaRE1PWVE0R0V2QUtYUzBTMXVFTHZIRjZwZDI4YW9nV05sQUdvZXR1SWEzYlpBMzkxUlBSVHFZTTdVWjZuTXk5ZmZOX2pGRUljVUlDVmYzZGNiUmVoRmNzOGtLN2lEUENqRENNUUo1OHdfUFBWQ21vOVVFVEFxUHhFWXgzYzh4WUxjZ3N0anBlR2lpRXRORXNPWkF4b2ZhRnJycnZsdFY3akszbE5zSTlJSHNPb05hdGdTaTNWM0JUOFR2YldoWkx4Q29UNlVKcnpsNXhzTWk3Sjlta1VxcFJB?oc=5",
+  "names": [],
+  "one_line": "The husband of a TV anchor has been charged in connection with a drunken boating crash.",
+  "recent": [
+   {
+    "published": "2026-12-07T19:26:00+00:00",
+    "source": "Page Six",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Page Six"
+  ],
+  "title": "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles",
+  "topic": "TV anchor husband boat crash",
+  "us": true
+ },
  "tv-news-helicopter-crash-lawsuit": {
   "alerted": null,
   "big_sent": false,
@@ -33308,6 +33440,41 @@
   "topic": "Coast Guard domestic icebreakers",
   "us": true
  },
+ "uscg-icebreaker-intruder-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T19:35:26+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-07T19:35:26+00:00",
+  "headlines": [
+   "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T19:35:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa05raWlXZGZGTDJSdlRDYnd5SWJ4OUlEWHV6ang5ZEx3a19oZkU4dkx0R2ROV1VRUVZPNG4zemx5c2o0YUtHU2xjZ3IwVE0wOFd6RWUtQk51YzlYV0t6MWJGWTducWUwZDhJa0tXZDNaWGJVa3BnVFJxUnQySENfVXV6NGEteVpHMi1ERGtpS0dKRi0zZ0xld3BTbEhXRnB3THVv?oc=5",
+   "published": "2026-12-07T19:16:00+00:00",
+   "title": "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa05raWlXZGZGTDJSdlRDYnd5SWJ4OUlEWHV6ang5ZEx3a19oZkU4dkx0R2ROV1VRUVZPNG4zemx5c2o0YUtHU2xjZ3IwVE0wOFd6RWUtQk51YzlYV0t6MWJGWTducWUwZDhJa0tXZDNaWGJVa3BnVFJxUnQySENfVXV6NGEteVpHMi1ERGtpS0dKRi0zZ0xld3BTbEhXRnB3THVv?oc=5",
+  "names": [],
+  "one_line": "An intruder triggered the sprinkler system aboard a US Coast Guard icebreaking tug.",
+  "recent": [
+   {
+    "published": "2026-12-07T19:16:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug",
+  "topic": "Intruder on USCG icebreaker",
+  "us": true
+ },
  "uscg-mariner-credentials": {
   "alerted": null,
   "big_sent": false,
@@ -33785,12 +33952,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 43,
+    "hours": 44,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
-    "ratio": 5.1,
+    "ratio": 5.2,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 22656
+    "views": 22959
    }
   ]
  },
@@ -35508,12 +35675,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 52,
+    "hours": 53,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 4.3,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 80274
+    "views": 80134
    }
   ]
  },
@@ -35542,12 +35709,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 53,
+    "hours": 54,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 11.0,
+    "ratio": 11.2,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 36373
+    "views": 36842
    }
   ]
  },
@@ -35573,12 +35740,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 28,
+    "hours": 29,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 25753
+    "views": 26555
    }
   ]
  },
@@ -35619,30 +35786,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 148,
+    "hours": 149,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 6.4,
+    "ratio": 6.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 118546
+    "views": 120217
    },
    {
     "channel": "Unreal Zone",
-    "hours": 100,
+    "hours": 101,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 61175
+    "views": 61425
    },
    {
     "channel": "Unreal Zone",
-    "hours": 75,
+    "hours": 77,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 31174
+    "views": 31712
    }
   ]
  },
@@ -35668,12 +35835,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 120,
+    "hours": 122,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.5,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 214931
+    "views": 216914
    }
   ]
  },
