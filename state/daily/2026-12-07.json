@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -168,6 +168,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Strait of Hormuz shipping issues delay Qatar gas expansion work"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to US-Iran armed conflict and blockade enforcement.",
+   "title": "Commercial tanker disabled as US continues Iran blockade enforcement"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on merchant shipping in the Gulf of Oman tied to regional armed conflict.",
+   "title": "Seafarer reportedly killed amid renewed tanker attacks in Gulf of Oman"
+  },
+  {
+   "conf": 95,
+   "reason": "Military budget and defense policy directly linked to the ongoing war involving Iran.",
+   "title": "Amid war in Iran, Hegseth urges Congress to fund $1.5 trillion military buildup"
+  },
+  {
+   "conf": 95,
+   "reason": "Oil price spikes driven directly by armed attacks on oil tankers in the Middle East.",
+   "title": "Oil Climbs Nearly 2% as Tanker Attacks Fuel Supply Fears"
   }
  ],
  "items": [
@@ -884,6 +904,48 @@
    "story": "stranded-sailor-help-sign-key-west",
    "title": "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "temerloh-crash-victims",
+   "title": "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "chicago-man-damages-uscg-vessel",
+   "title": "Chicago man detained after breaking into Coast Guard cutter in St. Ignace",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "who-hantavirus-cluster-alert",
+   "title": "WHO says suspected hantavirus cluster 'is not the start of a COVID pandemic'",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "hatch-cover-accident-charleston",
+   "title": "Hatch cover accident damages containers aboard Hapag-Lloyd vessel in Charleston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cuba-endangered-sea-turtles",
+   "title": "FEATURE | Stranded without fuel, Cuban authorities struggle to protect endangered sea turtles",
+   "us": false
   }
  ],
  "morning_sent": true,
