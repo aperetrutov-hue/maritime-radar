@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
  "blocked": [
   {
@@ -134,6 +134,27 @@
    "story": "pertamina-east-natuna-wildcat",
    "title": "Pertamina lines up rig for East Natuna 2027 wildcat",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mark-zuckerberg-launchpad-divorce-trial",
+   "title": "Of all things, Mark Zuckerberg's $300 million superyacht Launchpad has become Exhibit A in Britain's biggest divorce trial, as a Russian billionaire's ex-wife cites it to justify her nearly $800 million payout",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "newport-arctic-security-cutters-homeport",
+   "title": "USCG to Homeport Two New Arctic Security Cutters in Rhode Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "american-heritage-new-orleans",
+   "title": "Attorneys meet with judge after tanker crash; bond set for Northshore murder suspect; major violent gang takedown",
+   "us": true
   }
  ],
  "morning_sent": false,
