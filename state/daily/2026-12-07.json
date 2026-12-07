@@ -1,5 +1,5 @@
 {
- "ai_calls": 49,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -213,6 +213,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to ongoing Russia-Ukraine war and threats against warships.",
+   "title": "Zelenskyy vows to strike Russian warships if Moscow attacks Ukrainian vessels"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attack on commercial ship in the Black Sea conflict zone.",
+   "title": "Multiple drones strike Turkish ship in the Black Sea"
   }
  ],
  "items": [
@@ -1054,6 +1064,76 @@
    "score": 15,
    "story": "neversoft-caps-rib-industry",
    "title": "Could NeverSoft caps solve one of the RIB industry’s biggest problems?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gaithersburg-car-crash",
+   "title": "Multi-vehicle crash shuts down westbound I-395 near Downtown Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "uci-titanic-the-musical",
+   "title": "EMERGE 2027 MOVES TO TITANIC SLIPWAYS BELFAST | ONE GIGANTIC TENT | SATURDAY ANNOUNCED",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "types-of-sea-waves-guide",
+   "title": "Types of Sea Waves And How Their Cause Period And Speed Differ",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ferrari-hypersail-development",
+   "title": "“Building Hypersail is like building a rocket to go to the moon,” says CTO on Ferrari’s extraordinary ambition",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "tanzania-agape-gospel-band-crash",
+   "title": "Tanzania Mourns Eight Agape Gospel Band Members Killed in Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "msc-buys-belle-aries-newnew-polar-bear",
+   "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aida-cruises-2027-artists-lineup",
+   "title": "AIDA Announces Featured Artists Line-Up for 2027 Voyages",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "margaritaville-teeling-whiskey-partnership",
+   "title": "Margaritaville and Teeling Whiskey Launch Curaçao-Inspired Irish Whiskey",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "marella-cruises-2026-festive-celebrations",
+   "title": "Marella Reveals New Festive Celebrations for 2026",
    "us": false
   }
  ],
