@@ -1,7 +1,13 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 85,
+   "reason": "Connected to US sanctions on shadow fleets and tanker attacks tied to geopolitical conflict.",
+   "title": "Tanker attack exposes Dubai shipmanager’s fight to overturn US sanctions"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -43,6 +49,90 @@
    "score": 10,
    "story": "pitt-meadows-serious-collision",
    "title": "Serious collision in Pitt Meadows under investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-4-old-river-bridge-crash",
+   "title": "1 person confirmed dead in Highway 4 vehicle crash near Old River Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "accordia-shipping-port-everglades",
+   "title": "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hyundai-glovis-world-largest-car-carrier",
+   "title": "Hyundai Glovis Introduces World’s Largest Car Carrier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mv-barima-crew-testimony",
+   "title": "MV Barima Canteen operator's wife tells Commission of persistent flooding and overloading of vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "washington-county-ems-transport",
+   "title": "Fairplay and Rohrersville residents, prepare for faster emergency medical responses as new services roll out, but what is the exact timeline?\n\nRead More at https://radiofreehubcity.com/2026/12/07/washington-county-bolsters-ems-response-with-new-transport-services-in-fairplay-and-rohrersville/",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "superyachts-spotted-london",
+   "title": "Superyachts spotted in London",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "texas-am-sea-aggies-courses",
+   "title": "Ports, Cargo, Cruises: Interdisciplinary Courses Prepare Sea Aggies to Lead",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Federal grand jury indicts man accused of killing wife aboard MSC cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Fuel, sewage removed from riverboat-tanker crash site",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "new-cruise-ship-suites-2027",
+   "title": "The coolest new cruise ship suites, amenities and attractions launching in 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "mississippi-river-rescue-packers-saints",
+   "title": "Mobile captain receives Merchant Marine medal after New Orleans riverboat sinking",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pertamina-east-natuna-wildcat",
+   "title": "Pertamina lines up rig for East Natuna 2027 wildcat",
    "us": false
   }
  ],
