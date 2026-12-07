@@ -28195,6 +28195,39 @@
   "topic": "Toys for Tots charity drive",
   "us": true
  },
+ "train-truck-collision-biloxi": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T05:30:23+00:00",
+  "headlines": [
+   "Train Collides With Truck in Biloxi Crossing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T05:30:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVkzM2pwUzEwQ3ozRE00MlhJc3lrQTExQ0x5V2FsenhxbkxweDBfZ0JuT2ltQV9KWDM0YVpyU19vUFg5NkZnSk5NNUV4YzVrTGdlUWJxSGktc3p4am9BNlNMWDNFV3A1U2lHMXRYS1Jkc1pNWEd1QjA3V0V4MlVuS3kzbFg4SnpOdlh3VHNUdnZxTnZ4dkJ5S3k2OWE?oc=5",
+   "published": "2026-12-07T00:54:00+00:00",
+   "title": "Train Collides With Truck in Biloxi Crossing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVkzM2pwUzEwQ3ozRE00MlhJc3lrQTExQ0x5V2FsenhxbkxweDBfZ0JuT2ltQV9KWDM0YVpyU19vUFg5NkZnSk5NNUV4YzVrTGdlUWJxSGktc3p4am9BNlNMWDNFV3A1U2lHMXRYS1Jkc1pNWEd1QjA3V0V4MlVuS3kzbFg4SnpOdlh3VHNUdnZxTnZ4dkJ5S3k2OWE?oc=5",
+  "names": [],
+  "one_line": "A train and a truck collided at a crossing in Biloxi.",
+  "recent": [
+   {
+    "published": "2026-12-07T00:54:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Train Collides With Truck in Biloxi Crossing",
+  "topic": "Train truck collision Biloxi",
+  "us": true
+ },
  "transocean-valaris-acquisition": {
   "alerted": null,
   "big_sent": false,
