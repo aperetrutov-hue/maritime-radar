@@ -6140,7 +6140,7 @@
   "alerted": "2026-12-07T02:28:33+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T06:57:48+00:00",
+  "brk_at": "2026-12-07T12:55:35+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -6149,24 +6149,20 @@
    "Coast Guard rescues boater stranded for 2 days",
    "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
    "Stranded sailor rescued off Key West after 2 days adrift",
-   "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign"
+   "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign",
+   "Coast Guard rescues boater stranded at sea for 2 days near Florida after Good Samaritan's alert"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T06:57:48+00:00",
+  "last_seen": "2026-12-07T12:55:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHFDWWsyR0htV3ZieFdwUF9LSS0tcDFuSGlvVm1CTlRxZ2xmUjh2XzhCZkZFUkNhZEdLU0JpNWsxeG1TNEZEZldhUlYzeC1BQnE1aVkxY1F5em5Rel9yMXpKMTJKX0pXc0FnSHBScjFjVnJrZ0c4LWQzM2dQU0IwYjVlMWNOXzctQ3liZG14bDVJSGhFbDRua2tkeFBLaUd2WTJFUUh1a0N6bjQ?oc=5",
-   "published": "2026-12-07T06:48:18+00:00",
-   "title": "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2Vma0hzY1lUX0xvSFFtX0YzU1NYem56RUNaejdZLTl3VDVnSnVicHAxUE12Y1VKd0hLUHpzN3JiX1IzanhXanVBVzZsNVM3Sms2N3dzcjhoVzVMQ3AwaWxuRWc4alRlR2doQURzMUdPVkNZQUJMbGhqNE1faFYwQ2Z0T1BGMndWYWJzVXRBTjQ5QQ?oc=5",
+   "published": "2026-12-07T12:49:00+00:00",
+   "title": "Coast Guard rescues boater stranded at sea for 2 days near Florida after Good Samaritan's alert"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
   "names": [],
   "one_line": "A stranded sailor was rescued off Key West after being adrift for two days.",
   "recent": [
-   {
-    "published": "2026-12-06T23:44:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
    {
     "published": "2026-12-07T01:55:35+00:00",
     "source": "Fox News",
@@ -6180,6 +6176,11 @@
    {
     "published": "2026-12-07T06:48:18+00:00",
     "source": "Daily Mail",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T12:49:00+00:00",
+    "source": "CBS News",
     "trade": false
    }
   ],
@@ -14136,15 +14137,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T11:28:34+00:00",
+  "brk_at": "2026-12-07T12:55:35+00:00",
   "brk_score": 40,
   "first_seen": "2026-12-07T08:05:27+00:00",
   "headlines": [
    "Hydrogen fire closes Maasvlakte, suspends APMT MVII operations",
-   "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte"
+   "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
+   "Hydrogen pipeline fire brings operations at Rotterdam’s Maasvlakte to a standstill"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
+  "last_seen": "2026-12-07T12:55:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tMW03WXBlS1NxLXRjOG9TLVdaTXVXVzJtUnZTbFd5djV2MjhoejlXWXFXNTJvcl8tMkszZFc0dlBpSVpTNXB0MF9oZzlDTTZHTnRDU3ZucU4tSXdkMmV3RGk3LVY4V0ptYmJFVGFNVmE?oc=5",
    "published": "2026-12-07T10:18:00+00:00",
@@ -14163,12 +14165,18 @@
     "published": "2026-12-07T10:18:00+00:00",
     "source": "Flexport",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T08:40:00+00:00",
+    "source": "Kuehne+Nagel",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "WorldCargo News",
-   "Flexport"
+   "Flexport",
+   "Kuehne+Nagel"
   ],
   "title": "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
   "topic": "Hydrogen fire closes Maasvlakte",
@@ -22017,14 +22025,15 @@
   "first_seen": "2026-12-07T10:20:51+00:00",
   "headlines": [
    "Six die after car loses control and hits hill in Palnadu district",
-   "Andhra Pradesh Horror: 6 Killed As Speeding Innova Crashes Into Hill On Ghat Road"
+   "Andhra Pradesh Horror: 6 Killed As Speeding Innova Crashes Into Hill On Ghat Road",
+   "Andhra Pradesh Horror: Six killed as speeding car crashes into hill"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
+  "last_seen": "2026-12-07T12:55:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbVpJdXh4OFNkWWg1RGJjZ1dlQ1pfNUJOZHQ3b0NSeU5Hc3Yxeng5QjN6WWdZNnpIOWJqTXQ5TEhOeEx5eVJmSl9OT21tMU9zSzRzUmZzS1BCOWZDVFN6M3RXaE1SdHRzNXFPRzRlRUpZQl9MdktoNTlEU3ZKeXR6Mm1wbmx1MWhoT2FUcmZBaFhXMGNRRFl5OW91RWd6dzR0Mng1UlZJSkZ4dnhQbjRCdEgzOS1xYTZoc3JabHhQSVozVGNyQm1iMndrTGlsdE3SAdQBQVVfeXFMT1VPQmVzS1o0ekctNnA0bURiZmUwdVZDLXFEV1liNEt1Y3RKR240SjQ3ZnRSdkVteDNsd01tb0wtT2ZzM2JLekZ1SzBDVzRQbEdSeXBwd0Q3X2R4cmJnR3pMbF85UERjc0hOZXVrR3p1TlJZZE9LUW1tSlJtaFlSM3d1eFVmY3lzd0JrWWFqQkpwTFkxYld4ajktQnM1M0QxT05tUGFyVE9vNVMtdGg2MXpMNERDcjUzZGR4ZmJRY1FvZHE1WGliODJnSzFVYUg3TFpLcW8?oc=5",
-   "published": "2026-12-07T11:10:21+00:00",
-   "title": "Andhra Pradesh Horror: 6 Killed As Speeding Innova Crashes Into Hill On Ghat Road"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDRZNjBGLXl4ZzVNNUVsb3FCUVVNbnFaR3dRbXVMcnpkNzM1QTJVUzZINmxDdEdBNjhlYXphMkJ0c25aRXV0N2gzYmRtRXp3MW1Uc0Q1Mnd4akhiWTN1dXNQRWI1VlZKblBsbGpIZGU3TnllVTR6c3ZnWXY1b1ZZRXpCNjBJZ1FNVDR3V0hmOEd5UWM0X1l1ZVVnak1oNzNtdjUtR2pHQnBlUFBuNm1UTTN30gG3AUFVX3lxTE91MFh6ajN6UE51d3AwRG5YaWhvaXBST2NFN0tYaU9faWFrdTJwdXBHOEZBVk9wWmlIQ21QdXJvRVdtMWJVX25ReDRTdThzS1NMWTBEelFHMVFtaUNzRWdpSTU3WWZPM084UldZOWs2Q04yZTZ6b3N3MUIwQkY5Ym5FZ2dhZjFZbjlEUWV5MGNySnQybHIxNnZQX0puaGtpU0MtUnV0aEJpRGNkMkxDUzVUdUhqb0pEOA?oc=5",
+   "published": "2026-12-07T12:41:00+00:00",
+   "title": "Andhra Pradesh Horror: Six killed as speeding car crashes into hill"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklJZWIzUmJ2aHRyNjg5T21jeV9MOWk5WENZalgzYTlFMXVSX3R3dDREdExVSVZpeVQ4a1dFUWpDYlpGU01vWXhQLVhyQm11NVd5NEs4c2l2eWEzLUZEcmNhYVNFNWpGQ0wzZTdDZGRlaXpzRmJXSm9VelBTWTZwcnBmWVRtcW4wbG5aZ3JDdDl2dlhUTlJIQlNfUEVGQVk?oc=5",
   "names": [],
@@ -22039,12 +22048,18 @@
     "published": "2026-12-07T11:10:21+00:00",
     "source": "Republic World",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T12:41:00+00:00",
+    "source": "DNA India",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "The News Mill",
-   "Republic World"
+   "Republic World",
+   "DNA India"
   ],
   "title": "Six die after car loses control and hits hill in Palnadu district",
   "topic": "Palnadu car crash",
