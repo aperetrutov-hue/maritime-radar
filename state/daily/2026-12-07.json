@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -81,6 +81,16 @@
    "conf": 90,
    "reason": "Tanker hit by a mine in the Sea of Oman during regional tensions",
    "title": "Iran says tanker hit a mine in the Sea of Oman — Anadolu"
+  },
+  {
+   "conf": 85,
+   "reason": "Attacks on anchorage linked to Middle East conflict tactics.",
+   "title": "Fujairah anchorage suffers multiple hits as Iran changes tactics"
+  },
+  {
+   "conf": 80,
+   "reason": "Discussion of war-linked sanctions and shadow fleet tankers.",
+   "title": "Can sanctioned tankers find their way back into legal trading?"
   }
  ],
  "items": [
@@ -516,6 +526,41 @@
    "score": 75,
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Final two seafarers on the Kairos are taken off board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-star-hilary-duff-concert",
+   "title": "The Major Actors Who Almost Played Jack in 'Titanic' Instead of DiCaprio",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "uci-titanic-the-musical",
+   "title": "The Musical’ brings creativity to the tragedy — UCI’s ‘Titanic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "temerloh-crash-victims",
+   "title": "Temerloh crash: Police identify four victims, including family of three [WATCH]",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pearl-harbor-anniversary-uss-arizona",
+   "title": "Pearl Harbor marks 85 years as families seek to identify USS Arizona crew",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "charter-boat-capsizes-south-coast",
+   "title": "Two dead after fishing charter boat capsizes off Victoria, Australia",
    "us": false
   }
  ],
