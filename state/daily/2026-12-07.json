@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -34,6 +34,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire"
+  },
+  {
+   "conf": 100,
+   "reason": "Downing of a military fighter jet involving friendly fire.",
+   "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire"
   }
  ],
  "items": [
@@ -210,6 +215,13 @@
    "score": 40,
    "story": "killer-whales-attack-blue-whales",
    "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "nakkas-denizcilik-chemical-tanker-letia",
+   "title": "Nakkas Denizcilik's newest 6,043DWT chemical tanker hits the water",
    "us": false
   }
  ],
