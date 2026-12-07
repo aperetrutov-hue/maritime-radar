@@ -1,5 +1,5 @@
 {
- "ai_calls": 66,
+ "ai_calls": 67,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -1483,6 +1483,27 @@
    "story": "msc-world-asia-guinness-record",
    "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lake-george-boat-fire-investigation",
+   "title": "Investigation finds last year's boat fire in Lake George 'likely electrical'",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Stranded mariner rescued after drifting for 2 days: Coast Guard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -4702,7 +4702,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 146,
+    "hours": 147,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
@@ -4711,12 +4711,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 73,
+    "hours": 74,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.6,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 58135
+    "views": 58510
    }
   ]
  },
@@ -7338,12 +7338,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 66,
+    "hours": 67,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 152751
+    "views": 153140
    }
   ]
  },
@@ -11584,12 +11584,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 210,
+    "hours": 211,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
-    "ratio": 51.0,
+    "ratio": 51.1,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 168241
+    "views": 168352
    }
   ]
  },
@@ -14905,12 +14905,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 192,
+    "hours": 193,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 15.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 286289
+    "views": 286653
    }
   ]
  },
@@ -16542,6 +16542,39 @@
   "title": "A video of a gas tanker explosion in Lagos, Nigeria, is falsely shared as an explosion outside the Pakistan Navy's training centre in Karachi",
   "topic": "Tanker explosion video misidentified",
   "us": false
+ },
+ "lake-george-boat-fire-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:20:50+00:00",
+  "headlines": [
+   "Investigation finds last year's boat fire in Lake George 'likely electrical'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:20:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVk2MWNybEliZ21jMEdjVENSOHNqN0JaMFNXVkZOZ29QWDk4WWtZVWNkbkFRd3JSZEw2Yl9wVlh1MmVkV3FBQWkzMVhXbVUzblNIOFlsamZRNnNCdGUtNDJ1aENTWEFDMDBCNlhydklQVjJDUmFqU2RKTDZyRzRHNk8tM2hkVzNFT0x4eTk1V1BhSnE3?oc=5",
+   "published": "2026-12-07T10:30:00+00:00",
+   "title": "Investigation finds last year's boat fire in Lake George 'likely electrical'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVk2MWNybEliZ21jMEdjVENSOHNqN0JaMFNXVkZOZ29QWDk4WWtZVWNkbkFRd3JSZEw2Yl9wVlh1MmVkV3FBQWkzMVhXbVUzblNIOFlsamZRNnNCdGUtNDJ1aENTWEFDMDBCNlhydklQVjJDUmFqU2RKTDZyRzRHNk8tM2hkVzNFT0x4eTk1V1BhSnE3?oc=5",
+  "names": [],
+  "one_line": "An investigation concluded that a boat fire on Lake George last year was likely electrical in origin.",
+  "recent": [
+   {
+    "published": "2026-12-07T10:30:00+00:00",
+    "source": "The Post Star",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Post Star"
+  ],
+  "title": "Investigation finds last year's boat fire in Lake George 'likely electrical'",
+  "topic": "Lake George boat fire investigation",
+  "us": true
  },
  "lake-superior-cargo-ship-scrapped": {
   "alerted": null,
@@ -25411,7 +25444,7 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 138,
+    "hours": 139,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.8,
@@ -28684,21 +28717,23 @@
   "alerted": "2026-12-07T08:05:27+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T12:45:54+00:00",
+  "brk_at": "2026-12-07T15:20:50+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
    "Stranded sailor's desperate bid for survival as giant 'HELP' sign scrawled across deck leads to his rescue after two days adrift off Key West",
    "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
    "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign",
-   "Stranded Sailor Saved by Desperate Last-Ditch Move"
+   "Stranded Sailor Saved by Desperate Last-Ditch Move",
+   "Stranded mariner rescued after drifting for 2 days: Coast Guard",
+   "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-07T12:45:54+00:00",
+  "last_seen": "2026-12-07T15:20:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFFNS1NaTXNLWUExbkxyUGx4LXp2eEFqc2xFb3pmaHlrS0lVYk9uT1V3M1U1WXBMUlh1b2pObWZJN0w0SkRxRmNmakdfLTdaU1d0SmlybWhybXJtbENqaEttRkRPUWlvaXdGM1ZTRVB6M3dCM0NyWmpqWEZVNExTdTY5dGxVVVprcVp5b0xPQXlycHJFQkxGV05pbGY5bTM3ZmpVQzZ1Uk5qUzV5ZjJRSw?oc=5",
-   "published": "2026-12-07T11:33:32+00:00",
-   "title": "Stranded Sailor Saved by Desperate Last-Ditch Move"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmhyLWZ6RERMUEpVY3Z3TW9hUkNOTGxlSXhkdzN1Vk9jbzJodlpXX0RHOUxrMWY4T1VuR2t5OWhVdldMWS1rZlpaaHpOVWNlaXdiME5WTDRjd2lGWDRhbmZGWnNyWW5ZRmZUOEVwcjhhdWNCMW1BRlc2WFk3c2tXb3NWZUVSNkQwcGNuZHViWTZIbV8tUmfSAZsBQVVfeXFMTm1wTXdGeEZ4UlY0NDJaZEZlUlFfV25JRVdUTFlhSjVoTXZ1NFE4Z201c204NWNLSTdwMHhMZzN4enpmN0V1Ri0xSkJzSk8tVWF0amF1Y3dHdFhSTXJZTHhDZFFNbXdmOGFnUkRTaFlEVE5pTExtWXRBaDRTaG0zTzZiVzRnXy1zR1dNejRoY05lS0E4eHZ2YnNfYzA?oc=5",
+   "published": "2026-12-07T14:54:57+00:00",
+   "title": "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHFDWWsyR0htV3ZieFdwUF9LSS0tcDFuSGlvVm1CTlRxZ2xmUjh2XzhCZkZFUkNhZEdLU0JpNWsxeG1TNEZEZldhUlYzeC1BQnE1aVkxY1F5em5Rel9yMXpKMTJKX0pXc0FnSHBScjFjVnJrZ0c4LWQzM2dQU0IwYjVlMWNOXzctQ3liZG14bDVJSGhFbDRua2tkeFBLaUd2WTJFUUh1a0N6bjTSAbABQVVfeXFMTkVNTlFYVl93YTVkMVhvTGh2MVM4SVMyUk9jSXBZdDdTWGpJM1BmRzhmYzltc3FZUEIwQ2dqc1JTZ2l5bkNXUXgydDBsYVp0bTJ4YVdFVE50ZVZrdGpleFJSM0hiU2Q2ck9CaElNMk9lVmFBZDllQWw1ZEVzbHdDS0JrOGtvZjJRNWFscFBSWTg3cmV0b2s0RzYxNENzNFA4RG1Vam9JSzNPU3lwUDFMZ3A?oc=5",
   "names": [],
@@ -28723,12 +28758,23 @@
     "published": "2026-12-07T11:33:32+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T14:52:12+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T14:54:57+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "Daily Mail",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "ABC News - Breaking News, Latest News and Videos"
   ],
   "title": "Stranded sailor's desperate bid for survival as giant 'HELP' sign scrawled across deck leads to his rescue after two days adrift off Key West",
   "topic": "Stranded sailor rescued off Key West",
@@ -32350,12 +32396,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 39,
+    "hours": 40,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
-    "ratio": 4.9,
+    "ratio": 5.0,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 22036
+    "views": 22175
    }
   ]
  },
@@ -34037,12 +34083,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 48,
+    "hours": 49,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 4.3,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 79263
+    "views": 79462
    }
   ]
  },
@@ -34071,12 +34117,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 49,
+    "hours": 50,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 10.7,
+    "ratio": 10.8,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 35320
+    "views": 35633
    }
   ]
  },
@@ -34102,12 +34148,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 24,
+    "hours": 25,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 24421
+    "views": 24745
    }
   ]
  },
@@ -34148,25 +34194,25 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 144,
+    "hours": 145,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 6.2,
+    "ratio": 6.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 115971
+    "views": 116564
    },
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 59609
+    "views": 59865
    },
    {
     "channel": "Unreal Zone",
-    "hours": 71,
+    "hours": 72,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.7,
@@ -34197,12 +34243,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 116,
+    "hours": 117,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.4,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 209718
+    "views": 211134
    }
   ]
  },
