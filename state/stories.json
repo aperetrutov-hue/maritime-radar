@@ -10337,6 +10337,41 @@
   "topic": "Express Skopelitis anchor loss",
   "us": false
  },
+ "fairhaven-boat-explosion-storm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T17:27:25+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-07T17:27:25+00:00",
+  "headlines": [
+   "Boston 25 News. . #WATCH: A boat exploded Monday morning after breaking free from its mooring during a storm and running aground in Fairhaven."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T17:27:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUQ0NlM5eFplMm51V1J4Slg3M0wtZmVmUjBxaDl6SXA4c09yUHVuNGJWUkVLcWQ1SlRKckEzaDMxTm5LNWFOejRmUHVsUm1yZV9OMkhUYW1Wb2hVRUJzby1iTnZqRHpCNkdlYW5PNG5TdWZkNWQ2U1BwQjdqTGxXdFhRd0stUTA2YVUwM0I4MkpFZFpIa0pac0ctbXFrdFFFclNSU2ZYN2NaYWpsZWtEVXJKQ2VsTU1Y?oc=5",
+   "published": "2026-12-07T17:17:37+00:00",
+   "title": "Boston 25 News. . #WATCH: A boat exploded Monday morning after breaking free from its mooring during a storm and running aground in Fairhaven."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUQ0NlM5eFplMm51V1J4Slg3M0wtZmVmUjBxaDl6SXA4c09yUHVuNGJWUkVLcWQ1SlRKckEzaDMxTm5LNWFOejRmUHVsUm1yZV9OMkhUYW1Wb2hVRUJzby1iTnZqRHpCNkdlYW5PNG5TdWZkNWQ2U1BwQjdqTGxXdFhRd0stUTA2YVUwM0I4MkpFZFpIa0pac0ctbXFrdFFFclNSU2ZYN2NaYWpsZWtEVXJKQ2VsTU1Y?oc=5",
+  "names": [],
+  "one_line": "A boat exploded after breaking free from its mooring during a storm and running aground in Fairhaven.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:17:37+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "Boston 25 News. . #WATCH: A boat exploded Monday morning after breaking free from its mooring during a storm and running aground in Fairhaven.",
+  "topic": "Boat explodes after breaking mooring in Fairhaven",
+  "us": true
+ },
  "falcon-tenders-southampton": {
   "alerted": null,
   "big_sent": false,
@@ -10728,19 +10763,19 @@
   "eff": 88,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Firefighter’s Family Speaks Out After He’s Declared Dead Days After He Went Overboard on Thanksgiving Cruise",
-   "Coast Guard Searches for Savannah Firefighter Lost at Sea",
    "Bahamas Search Finds No Trace of Savannah Firefighter",
    "‘Devoted’ Firefighter’s Family Speaks Out After He’s Declared Dead Days After Going Overboard on Thanksgiving Cruise",
    "Bahamas Search Fails to Find Missing Savannah Firefighter",
-   "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy"
+   "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy",
+   "‘They waited like eight hours’: Wife questions cruise line after Georgia firefighter goes overboard",
+   "Beloved firefighter's family speaks out as he's declared dead after going overboard on holiday cruise"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-06T02:55:32+00:00",
+  "last_seen": "2026-12-07T17:27:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVBzWVkyblRnOGFiM1g5b1hUSlhfa1NzTm5kOGE2RjE5MlV6a2pxRERFWGtrTkhULVdzT0tSMThkSVNwakpWQndXcFZIZ0JtUHdvUk5qdnVYWnZhcVBlaDhoQ3NuT3JPYVdPY0wtckUtQ3lXdlQ4LUlCd3Jmd2ZjdDdfeVBzSTh4djh0WXMyVmozLWdZV19pa2VDLVV3dmcyVXRtVGlGNzZBd3lkcHlBWlZMR3FNV3VKNnNz?oc=5",
-   "published": "2026-12-06T02:44:05+00:00",
-   "title": "Family of Savannah Firefighter Leo Conlon Shares Statement After Thanksgiving Cruise Tragedy"
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYVExd0U5VWxheUtTb2FsOHV4cWVKOTJ3LTBoSGxYMS02YTMyMEUtRjJycFYxTC1WTktEdlIwR25obmo0eG9fUUwyZXhqRVF5UEF1OGZ3aUtHazQ4OXRfR095VzB5M1BtbEZKUHRybFlzZlhidDV1WldFSTRucGNPck5fZmhaMWdndmlCOG82THpTbmxJYTFraVc5MDc3eXRuNzg5aURwSFRZY0ZfTC1WYVhDem0yb0tIZFNPdzVaSElDUWk5TkhZWE9YSGVFbU9fclExWG5acE1ZS1lPd2NrOVRzYjBnQV9TNklodGJR0gGCAkFVX3lxTE5hTU1qSzI1T1lkXzVWOG10MlpHazhoV0VON2k4RVpiRVI4ay1zbnB3NElKcmhTVDlaUVZtdWN1VU1sSlFINzJjMnlyUDF2WXNFT25zZ1V1TUpLMUloZi0wOE4yRmZzSlNydjY2NlBzaURIQ01URjItYTljZWphZW9RNjdWZEdCekZnaDZvZ25qZHNTNHp0Mmk4dmoxYnJwSEpVSDRXalNXemZDUmV1dmxuWnpiVmZ6c2l1U2lybnB5SWdJN2Z2UHRRdF9PSGVCZnZSSXMxNTVVcnN5c3pHNGtFckR4VEU5dHZGTXh6ckZ2UkVmbnVIN3Z6aGQ2Mmo5OGFZUQ?oc=5",
+   "published": "2026-12-07T17:19:33+00:00",
+   "title": "‘They waited like eight hours’: Wife questions cruise line after Georgia firefighter goes overboard"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -10750,44 +10785,18 @@
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
    {
-    "published": "2026-12-05T16:12:54+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-07T17:19:33+00:00",
+    "source": "WSB-TV",
     "trade": false
    },
    {
-    "published": "2026-12-05T17:46:21+00:00",
-    "source": "People.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T20:28:00+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T20:28:00+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T17:46:21+00:00",
-    "source": "People.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T22:33:00+00:00",
-    "source": "www.suaralandak.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T02:44:05+00:00",
-    "source": "SSBCrack",
+    "published": "2026-12-07T16:28:09+00:00",
+    "source": "UNILAD",
     "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "WJCL",
    "Wide Open Country",
    "Cruise Fever",
    "Fox News",
@@ -10826,7 +10835,8 @@
    "Diplomacy and Law",
    "PopTV Culture",
    "www.suaralandak.co.id",
-   "SSBCrack"
+   "SSBCrack",
+   "UNILAD"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -26058,14 +26068,15 @@
   "breaking": false,
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
-   "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku"
+   "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
+   "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T16:39:00+00:00",
+  "last_seen": "2026-12-07T17:27:25+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/royal-caribbean-marks-sixth-icons-construction-start-at-meyer-turku/",
-   "published": "2026-12-07T16:08:51+00:00",
-   "title": "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku"
+   "link": "https://www.cruisehive.com/royal-caribbean-starts-building-its-sixth-icon-class-mega-ship-in-finland/227758",
+   "published": "2026-12-07T17:20:03+00:00",
+   "title": "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/royal-caribbean-marks-sixth-icons-construction-start-at-meyer-turku/",
   "names": [],
@@ -26075,11 +26086,17 @@
     "published": "2026-12-07T16:08:51+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-07T17:20:03+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 45,
   "sources": [
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "Cruise Hive"
   ],
   "title": "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -29497,23 +29514,23 @@
   "brk_score": 75,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
-   "Stranded sailor's desperate bid for survival as giant 'HELP' sign scrawled across deck leads to his rescue after two days adrift off Key West",
    "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
    "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign",
    "Stranded Sailor Saved by Desperate Last-Ditch Move",
    "Stranded mariner rescued after drifting for 2 days: Coast Guard",
-   "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard"
+   "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard",
+   "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-07T15:20:50+00:00",
+  "last_seen": "2026-12-07T17:27:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmhyLWZ6RERMUEpVY3Z3TW9hUkNOTGxlSXhkdzN1Vk9jbzJodlpXX0RHOUxrMWY4T1VuR2t5OWhVdldMWS1rZlpaaHpOVWNlaXdiME5WTDRjd2lGWDRhbmZGWnNyWW5ZRmZUOEVwcjhhdWNCMW1BRlc2WFk3c2tXb3NWZUVSNkQwcGNuZHViWTZIbV8tUmfSAZsBQVVfeXFMTm1wTXdGeEZ4UlY0NDJaZEZlUlFfV25JRVdUTFlhSjVoTXZ1NFE4Z201c204NWNLSTdwMHhMZzN4enpmN0V1Ri0xSkJzSk8tVWF0amF1Y3dHdFhSTXJZTHhDZFFNbXdmOGFnUkRTaFlEVE5pTExtWXRBaDRTaG0zTzZiVzRnXy1zR1dNejRoY05lS0E4eHZ2YnNfYzA?oc=5",
-   "published": "2026-12-07T14:54:57+00:00",
-   "title": "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFVESURRN3JSVHpfcG4wYU54UTJ0SjdudlBsMVZIZ1lYNDNta2h0V1hWMnEyS1hRWEN6WmQ1X1BCTGxUMWJUN0ZvMV9kWEZYUVdvT1ZxSmFjcVJVaEczY2Q0bGgxXzE3NTM5V3ozUjFmeTdsc2NMNEdwTFpiREVIdmNULXhOTDlleDA2ZmwyeEcyY0JkWVRneHZyNWpmME9QT0Y3dW9RMUMtRTBYdkdfTXB1Y1oxX2l0TUJ0RllDMFQwaUpFdnRkOA?oc=5",
+   "published": "2026-12-07T17:22:01+00:00",
+   "title": "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHFDWWsyR0htV3ZieFdwUF9LSS0tcDFuSGlvVm1CTlRxZ2xmUjh2XzhCZkZFUkNhZEdLU0JpNWsxeG1TNEZEZldhUlYzeC1BQnE1aVkxY1F5em5Rel9yMXpKMTJKX0pXc0FnSHBScjFjVnJrZ0c4LWQzM2dQU0IwYjVlMWNOXzctQ3liZG14bDVJSGhFbDRua2tkeFBLaUd2WTJFUUh1a0N6bjTSAbABQVVfeXFMTkVNTlFYVl93YTVkMVhvTGh2MVM4SVMyUk9jSXBZdDdTWGpJM1BmRzhmYzltc3FZUEIwQ2dqc1JTZ2l5bkNXUXgydDBsYVp0bTJ4YVdFVE50ZVZrdGpleFJSM0hiU2Q2ck9CaElNMk9lVmFBZDllQWw1ZEVzbHdDS0JrOGtvZjJRNWFscFBSWTg3cmV0b2s0RzYxNENzNFA4RG1Vam9JSzNPU3lwUDFMZ3A?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFVESURRN3JSVHpfcG4wYU54UTJ0SjdudlBsMVZIZ1lYNDNta2h0V1hWMnEyS1hRWEN6WmQ1X1BCTGxUMWJUN0ZvMV9kWEZYUVdvT1ZxSmFjcVJVaEczY2Q0bGgxXzE3NTM5V3ozUjFmeTdsc2NMNEdwTFpiREVIdmNULXhOTDlleDA2ZmwyeEcyY0JkWVRneHZyNWpmME9QT0Y3dW9RMUMtRTBYdkdfTXB1Y1oxX2l0TUJ0RllDMFQwaUpFdnRkOA?oc=5",
   "names": [],
-  "one_line": "A stranded sailor was rescued off Key West after scrawling a giant 'HELP' sign across the deck of his boat.",
+  "one_line": "The U.S. Coast Guard rescued a sailor who drifted for two days with a 'HELP' sign.",
   "recent": [
    {
     "published": "2026-12-07T06:48:18+00:00",
@@ -29544,15 +29561,21 @@
     "published": "2026-12-07T14:54:57+00:00",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T17:22:01+00:00",
+    "source": "Breitbart",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 80,
   "sources": [
    "Daily Mail",
    "NewsBreak: Local News & Alerts",
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "Breitbart"
   ],
-  "title": "Stranded sailor's desperate bid for survival as giant 'HELP' sign scrawled across deck leads to his rescue after two days adrift off Key West",
+  "title": "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
   "topic": "Stranded sailor rescued off Key West",
   "us": true
  },
