@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 95,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -1690,6 +1690,104 @@
    "story": "hanwha-philly-jones-act-tanker",
    "title": "Hanwha Philly Shipyard begins construction of four-ship Jones Act tanker series",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "broadway-cruise-mexico-bahamas-2027",
+   "title": "Cruise ship with Broadway stars to steam off to Mexico and Bahamas in 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cobb-county-pedestrian-crash",
+   "title": "56-year-old pedestrian killed in Cobb County crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-501-fatal-pedestrian-crash",
+   "title": "74-year-old man killed while walking on Highway 501, coroner’s office says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gaithersburg-car-crash",
+   "title": "The Brief A 56-year-old Kennesaw woman died after a southbound car struck her on Bells Ferry Road in Kennesaw on Saturday night. Investigators say Maria Covington was crossing the road outside of a crosswalk north of Hawkins Store Road when the cras",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Pilot flies again after dropping leaflets over Cuba",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "siloam-springs-tornado-damage",
+   "title": "Maumelle surveys tornado damage after tornadoes hit Arkansas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "me-lgip-engine-orders-milestone",
+   "title": "ME-LGIP Passes 100 Orders in 2026 Alone as LPG Propulsion Gains Momentum",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "curtin-maritime-battery-electric-tug",
+   "title": "Curtin Maritime’s first battery-electric tug cleared for commercial service",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "mourners-remember-crash-victim",
+   "title": "Sky lights up as 100 mourners remember dad killed in horror crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "watco-warehouse-collapse",
+   "title": "Springdale Fire says no injuries reported in WATCO warehouse collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ss-united-states-reef",
+   "title": "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "smartphone-sos-features-guide",
+   "title": "SOS on your phone? What iPhone and Android users need to know",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "yellowjackets-season-4-episode-3",
+   "title": "'Yellowjackets' Season 4 Episode 3 Ending Explained: What Attacked the Girls?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "saltash-titanic-murder-mystery-cancelled",
+   "title": "Saltash’s Titanic Murder Mystery Night on 11 December is cancelled",
+   "us": false
   }
  ],
  "morning_sent": true,
