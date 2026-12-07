@@ -5868,7 +5868,7 @@
   "alerted": "2026-12-07T02:28:33+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T02:28:33+00:00",
+  "brk_at": "2026-12-07T06:57:48+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -5876,14 +5876,15 @@
   "headlines": [
    "Coast Guard rescues boater stranded for 2 days",
    "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
-   "Stranded sailor rescued off Key West after 2 days adrift"
+   "Stranded sailor rescued off Key West after 2 days adrift",
+   "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T02:28:33+00:00",
+  "last_seen": "2026-12-07T06:57:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
-   "published": "2026-12-07T02:24:11+00:00",
-   "title": "Stranded sailor rescued off Key West after 2 days adrift"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHFDWWsyR0htV3ZieFdwUF9LSS0tcDFuSGlvVm1CTlRxZ2xmUjh2XzhCZkZFUkNhZEdLU0JpNWsxeG1TNEZEZldhUlYzeC1BQnE1aVkxY1F5em5Rel9yMXpKMTJKX0pXc0FnSHBScjFjVnJrZ0c4LWQzM2dQU0IwYjVlMWNOXzctQ3liZG14bDVJSGhFbDRua2tkeFBLaUd2WTJFUUh1a0N6bjQ?oc=5",
+   "published": "2026-12-07T06:48:18+00:00",
+   "title": "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
   "names": [],
@@ -5903,12 +5904,18 @@
     "published": "2026-12-07T02:24:11+00:00",
     "source": "Fox News",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T06:48:18+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "CBS News",
-   "Fox News"
+   "Fox News",
+   "Daily Mail"
   ],
   "title": "Stranded sailor rescued off Key West after 2 days adrift",
   "topic": "Coast Guard rescues stranded boater",
@@ -17377,14 +17384,15 @@
   "eff": 45,
   "first_seen": "2026-12-06T23:32:32+00:00",
   "headlines": [
-   "Search for long-missing flight MH370 resumes"
+   "Search for long-missing flight MH370 resumes",
+   "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T23:32:32+00:00",
+  "last_seen": "2026-12-07T06:57:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenhYWGp6TjZ4VGhJenhjajg1VmJUcFlJZVZqWnpVZGpveXROUFZ1VzNNSDlPOW5uaWZVd3lvY1NwSXlSbW1RZWlYZERreGpubThXMmliRnd0YWk3N1haVG5KLURZSlFvdjVWaXR0TnVPbEZVaFl2WUdGbThEZzMzSU05RjQ?oc=5",
-   "published": "2026-12-06T21:53:21+00:00",
-   "title": "Search for long-missing flight MH370 resumes"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3IwMjhBaExiY3BVQ1hhcDRtU1NxMFhwWjM1QUdNX19vS1hPdFhRQlF4ZU9kMlhEVXVJcktPMHBEeldWRVRhWDMwRGVwa1RZQmxwRzVGRVJRODVTYzl1eXZ5VmVHdDZtNDFwaWZkVXQ5TjYtLWZocWUwdk1nbXlSQWhTd01LRU9pMkpZUw?oc=5",
+   "published": "2026-12-07T06:27:00+00:00",
+   "title": "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenhYWGp6TjZ4VGhJenhjajg1VmJUcFlJZVZqWnpVZGpveXROUFZ1VzNNSDlPOW5uaWZVd3lvY1NwSXlSbW1RZWlYZERreGpubThXMmliRnd0YWk3N1haVG5KLURZSlFvdjVWaXR0TnVPbEZVaFl2WUdGbThEZzMzSU05RjQ?oc=5",
   "names": [],
@@ -17394,15 +17402,21 @@
     "published": "2026-12-06T21:53:21+00:00",
     "source": "Daily Tribune",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T06:27:00+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Daily Tribune"
+   "Daily Tribune",
+   "AOL.co.uk"
   ],
   "title": "Search for long-missing flight MH370 resumes",
   "topic": "Search for flight MH370",
-  "us": false
+  "us": true
  },
  "miami-dade-car-canal-crash": {
   "alerted": null,
