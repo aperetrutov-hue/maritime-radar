@@ -21521,6 +21521,41 @@
   "topic": "Coast Guard rescues capsized boat",
   "us": false
  },
+ "palnadu-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T10:20:51+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-07T10:20:51+00:00",
+  "headlines": [
+   "Six die after car loses control and hits hill in Palnadu district"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T10:20:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklJZWIzUmJ2aHRyNjg5T21jeV9MOWk5WENZalgzYTlFMXVSX3R3dDREdExVSVZpeVQ4a1dFUWpDYlpGU01vWXhQLVhyQm11NVd5NEs4c2l2eWEzLUZEcmNhYVNFNWpGQ0wzZTdDZGRlaXpzRmJXSm9VelBTWTZwcnBmWVRtcW4wbG5aZ3JDdDl2dlhUTlJIQlNfUEVGQVk?oc=5",
+   "published": "2026-12-07T10:07:18+00:00",
+   "title": "Six die after car loses control and hits hill in Palnadu district"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklJZWIzUmJ2aHRyNjg5T21jeV9MOWk5WENZalgzYTlFMXVSX3R3dDREdExVSVZpeVQ4a1dFUWpDYlpGU01vWXhQLVhyQm11NVd5NEs4c2l2eWEzLUZEcmNhYVNFNWpGQ0wzZTdDZGRlaXpzRmJXSm9VelBTWTZwcnBmWVRtcW4wbG5aZ3JDdDl2dlhUTlJIQlNfUEVGQVk?oc=5",
+  "names": [],
+  "one_line": "Six people died after a car lost control and hit a hill in the Palnadu district.",
+  "recent": [
+   {
+    "published": "2026-12-07T10:07:18+00:00",
+    "source": "The News Mill",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The News Mill"
+  ],
+  "title": "Six die after car loses control and hits hill in Palnadu district",
+  "topic": "Palnadu car crash",
+  "us": false
+ },
  "panama-canal-drought": {
   "alerted": null,
   "big_sent": false,
@@ -27349,19 +27384,20 @@
   "alerted": "2026-12-07T08:05:27+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T08:05:27+00:00",
+  "brk_at": "2026-12-07T10:20:51+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
    "Stranded sailor's desperate bid for survival as giant 'HELP' sign scrawled across deck leads to his rescue after two days adrift off Key West",
-   "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck"
+   "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
+   "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-07T08:05:27+00:00",
+  "last_seen": "2026-12-07T10:20:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkRxZTE1YUd4R0NyMWo1dmFMVkNyaldScjI4dkF1NTV1XzVsRkNvQVdPY3ZWVGFFcWlWSkVrU1VFTUVKSGNNRXZJVGpYZ2ZaS1E3al83cnNqNnZ1ZjRrMU1iSXB4dEUtZUREenhFck5DTElTU1NVLXI2Tm9HT2VudUZlMEV3TUFzZjIybUVHTk1jZzJqY29JbTJwRi1tT3lzV1hzUlVlSHA4d2ZrazI5WUd4LXVOX2lXeUNqUXZHTmFldjZGckdKdG5YbDZNcG04eVZJTlFlbWdTd2tsMW5RWXB0SUg?oc=5",
-   "published": "2026-12-07T06:51:48+00:00",
-   "title": "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQk1fa1FmU21DbmR6R3lMMW0xMG9lSGZCOW9iSEdaTUs0Q20wd1F2V19ScVljb0ZTelc0Vkl0cTg0eTlMdVF5LThfYjZRdFViV1ZSWE9nZUVacWZHamRLbk9ta1hvNW1fYWRfc256ZzBBNXRmanpXcWduSkhua2N5WWZMOXhWUkN3ZENFRGlRRnJoZ3RMRmpwcEpMUGRBOGh3N01UWV81a0NvZkhSSm1GcA?oc=5",
+   "published": "2026-12-07T07:50:03+00:00",
+   "title": "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHFDWWsyR0htV3ZieFdwUF9LSS0tcDFuSGlvVm1CTlRxZ2xmUjh2XzhCZkZFUkNhZEdLU0JpNWsxeG1TNEZEZldhUlYzeC1BQnE1aVkxY1F5em5Rel9yMXpKMTJKX0pXc0FnSHBScjFjVnJrZ0c4LWQzM2dQU0IwYjVlMWNOXzctQ3liZG14bDVJSGhFbDRua2tkeFBLaUd2WTJFUUh1a0N6bjTSAbABQVVfeXFMTkVNTlFYVl93YTVkMVhvTGh2MVM4SVMyUk9jSXBZdDdTWGpJM1BmRzhmYzltc3FZUEIwQ2dqc1JTZ2l5bkNXUXgydDBsYVp0bTJ4YVdFVE50ZVZrdGpleFJSM0hiU2Q2ck9CaElNMk9lVmFBZDllQWw1ZEVzbHdDS0JrOGtvZjJRNWFscFBSWTg3cmV0b2s0RzYxNENzNFA4RG1Vam9JSzNPU3lwUDFMZ3A?oc=5",
   "names": [],
@@ -27374,6 +27410,11 @@
    },
    {
     "published": "2026-12-07T06:51:48+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T07:50:03+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
