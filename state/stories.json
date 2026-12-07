@@ -5777,26 +5777,28 @@
   "us": true
  },
  "coast-guard-rescues-stranded-boater": {
-  "alerted": null,
+  "alerted": "2026-12-07T02:28:33+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T02:26:38+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-07T02:28:33+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
    "Coast Guard rescues boater stranded for 2 days",
-   "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck"
+   "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
+   "Stranded sailor rescued off Key West after 2 days adrift"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T02:26:38+00:00",
+  "last_seen": "2026-12-07T02:28:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVFYQVNuNjdieW1tMXpBMHJWM09mbVJVZHlBOFI3YV9qZHgtaG5jVDlBRk80cjRfZXlJaERXNEtHd3lTUkp0TUhnOGxDZmVSZWQ2QzBjb0xWNFROWVNsb01WelduNE9oS1p2aEZxb1Vub0V0NXl5Ymt1ZGhCWVpZMm1nRlBWS1lwRnBWandPT3pZNzNCM00yem5QTFJJdUpmajFiaGU5MNIBrAFBVV95cUxNNzE3RFNvdkJNa2swRFg1YU9ral9KQ1c0bFhGeWExSkNycU5Zc0k0NzVoMWxFZXRDVnVWandoMnhfZUw5Y29pZWdUZ2E2WVJDeU1ibmtJRkhGUHBWLXVLVEY3dG0xQmJ6cUxxUlVzNEJRMF9kbk1ROFhqZzJZTHBYMDRCZHRGbUluVm1LTkFrQzFaRFZoS2c2d2dleTkycnZiTmRCRGRBbWsyRHhU?oc=5",
-   "published": "2026-12-07T01:55:35+00:00",
-   "title": "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
+   "published": "2026-12-07T02:24:11+00:00",
+   "title": "Stranded sailor rescued off Key West after 2 days adrift"
   },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVFYQVNuNjdieW1tMXpBMHJWM09mbVJVZHlBOFI3YV9qZHgtaG5jVDlBRk80cjRfZXlJaERXNEtHd3lTUkp0TUhnOGxDZmVSZWQ2QzBjb0xWNFROWVNsb01WelduNE9oS1p2aEZxb1Vub0V0NXl5Ymt1ZGhCWVpZMm1nRlBWS1lwRnBWandPT3pZNzNCM00yem5QTFJJdUpmajFiaGU5MNIBrAFBVV95cUxNNzE3RFNvdkJNa2swRFg1YU9ral9KQ1c0bFhGeWExSkNycU5Zc0k0NzVoMWxFZXRDVnVWandoMnhfZUw5Y29pZWdUZ2E2WVJDeU1ibmtJRkhGUHBWLXVLVEY3dG0xQmJ6cUxxUlVzNEJRMF9kbk1ROFhqZzJZTHBYMDRCZHRGbUluVm1LTkFrQzFaRFZoS2c2d2dleTkycnZiTmRCRGRBbWsyRHhU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
   "names": [],
-  "one_line": "A stranded sailor adrift for two days with a giant 'HELP' sign was rescued off Key West.",
+  "one_line": "A stranded sailor was rescued off Key West after being adrift for two days.",
   "recent": [
    {
     "published": "2026-12-06T23:44:00+00:00",
@@ -5807,14 +5809,19 @@
     "published": "2026-12-07T01:55:35+00:00",
     "source": "Fox News",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T02:24:11+00:00",
+    "source": "Fox News",
+    "trade": false
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "CBS News",
    "Fox News"
   ],
-  "title": "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
+  "title": "Stranded sailor rescued off Key West after 2 days adrift",
   "topic": "Coast Guard rescues stranded boater",
   "us": true
  },
