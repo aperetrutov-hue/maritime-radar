@@ -9411,6 +9411,33 @@
   "topic": "World first electric CTV retrofit",
   "us": false
  },
+ "eagle-peak-hiker-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-07T17:46:49+00:00",
+  "headlines": [
+   "Hiker dies in fall on Eagle Peak in Custer County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T17:46:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWFKTGdvczh3YngxbEd0Y0htMlpiMjVsVGQxRUl3UFNSOUtZMGpVejI2RndhYTFaZEJ2b0J0N2hYcUhLV1F1MjhLYXJwdU5jZ0kwU2ZUdUI5ckNVdFRkOWw2WDh4dUo3NEtmWGwtV0lCM0dfT2pBYm9tcXkxWEh6ZVdQVFBKOXNqWnhkVWRjVmZ1TWloMzY2TVZ3NG9hdjRZeTAzcQ?oc=5",
+   "published": "2026-12-07T02:22:36+00:00",
+   "title": "Hiker dies in fall on Eagle Peak in Custer County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWFKTGdvczh3YngxbEd0Y0htMlpiMjVsVGQxRUl3UFNSOUtZMGpVejI2RndhYTFaZEJ2b0J0N2hYcUhLV1F1MjhLYXJwdU5jZ0kwU2ZUdUI5ckNVdFRkOWw2WDh4dUo3NEtmWGwtV0lCM0dfT2pBYm9tcXkxWEh6ZVdQVFBKOXNqWnhkVWRjVmZ1TWloMzY2TVZ3NG9hdjRZeTAzcQ?oc=5",
+  "names": [],
+  "one_line": "A hiker dies following a fall on Eagle Peak in Custer County.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Hiker dies in fall on Eagle Peak in Custer County",
+  "topic": "Hiker dies on Eagle Peak",
+  "us": true
+ },
  "east-loop-ship-channel-crash": {
   "alerted": null,
   "big_sent": false,
@@ -15891,6 +15918,41 @@
   "topic": "ISSF World Cup shooting",
   "us": false
  },
+ "istanbul-ship-aground-snow": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T17:46:49+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-07T17:46:49+00:00",
+  "headlines": [
+   "Snowfall in Istanbul: ship runs aground amid bad weather"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T17:46:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXJhV3Mtd1VMTl9rMnJjZENyUUZ3bzRkMmZ2ZmZwZ2p2YUlLYUE4by15eWVIeVNtMlY5QXh6QkZTWDFWY3VPTjQ4NFNDam9VRnVialVzZXJyZDhuVEllVnlsc21NT3d6cEhiQ2RmSEdPTXBBLXpHQnpscWlRcE5pS1lmTW5OOTRhazdwZXM5UQ?oc=5",
+   "published": "2026-12-07T17:37:09+00:00",
+   "title": "Snowfall in Istanbul: ship runs aground amid bad weather"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXJhV3Mtd1VMTl9rMnJjZENyUUZ3bzRkMmZ2ZmZwZ2p2YUlLYUE4by15eWVIeVNtMlY5QXh6QkZTWDFWY3VPTjQ4NFNDam9VRnVialVzZXJyZDhuVEllVnlsc21NT3d6cEhiQ2RmSEdPTXBBLXpHQnpscWlRcE5pS1lmTW5OOTRhazdwZXM5UQ?oc=5",
+  "names": [],
+  "one_line": "A ship ran aground near Istanbul amid heavy snowfall and bad weather.",
+  "recent": [
+   {
+    "published": "2026-12-07T17:37:09+00:00",
+    "source": "Hispanatolia",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Hispanatolia"
+  ],
+  "title": "Snowfall in Istanbul: ship runs aground amid bad weather",
+  "topic": "Ship runs aground in Istanbul snow",
+  "us": false
+ },
  "italy-netflix-fine": {
   "alerted": null,
   "big_sent": false,
@@ -20166,26 +20228,30 @@
  "ms-volendam-amazon-sandbar": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T17:46:49+00:00",
+  "brk_score": 82,
+  "checked_old": "2026-02-20T08:00:00+00:00",
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
    "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
    "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
    "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River",
-   "Holland America's Volendam Freed From Amazon Sandbank"
+   "Holland America's Volendam Freed From Amazon Sandbank",
+   "Holland America Cruise Ship Grounds Transiting Brazilian Amazon"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T15:59:31+00:00",
+  "last_seen": "2026-12-07T17:46:49+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17026-volendam-refloated-after-aground-amazon-river",
-   "published": "2026-12-07T15:59:31+00:00",
-   "title": "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River"
+   "link": "https://maritime-executive.com/article/holland-america-cruise-ship-grounds-transiting-brazilian-amazon",
+   "published": "2026-12-07T17:23:31+00:00",
+   "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon"
   },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFQ2VExKMVJwbWJBemtoTUVYU0tQazRsa0lqU1FMTEx4UzFNSUR0RXlncFAzR0U3UXhaS2RHQjhKMHRiVEdXc2huNFJxUkVPRWxITndwYkpNY0tUWUhlSUM1MHFVTThlV0I5V3cwVjFDazJDWmxRanNQTjM1emE0d3ZKRlg?oc=5",
+  "link": "https://maritime-executive.com/article/holland-america-cruise-ship-grounds-transiting-brazilian-amazon",
   "names": [
    "Volendam"
   ],
-  "one_line": "Cruise ship MS Volendam was freed after spending nearly 24 hours stuck on an Amazon sandbar.",
+  "one_line": "The Holland America cruise ship Volendam ran aground while transiting the Brazilian Amazon.",
   "recent": [
    {
     "published": "2026-12-07T11:58:30+00:00",
@@ -20206,15 +20272,22 @@
     "published": "2026-12-07T15:48:00+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T17:23:31+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 65,
+  "score": 82,
   "sources": [
    "Crew Center",
    "CruiseMapper cruise news",
-   "Wisevoter"
+   "Wisevoter",
+   "The Maritime Executive"
   ],
-  "title": "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
+  "started": "2026-02-20T08:00:00+00:00",
+  "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
   "topic": "MS Volendam sandbar grounding",
   "us": true
  },
