@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 65,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-07T08:05:27+00:00",
    "title": "Stranded sailor rescued after two days adrift off Key West thanks to giant 'HELP' sign on deck",
    "topic": "Stranded sailor rescued off Key West"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
+   "story": "coast-guard-medevac-cruise-ship",
+   "time": "2026-12-07T14:42:03+00:00",
+   "title": "Video shows air rescue of cruise ship passenger near Miami",
+   "topic": "Coast Guard cruise ship medevac"
   }
  ],
  "blocked": [
@@ -1364,6 +1371,83 @@
    "story": "coast-guard-medevac-cruise-ship",
    "title": "Video shows medical evacuation of cruise ship passenger near Miami",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "etermar-energia-floating-wind",
+   "title": "Etermar Energia completes Portuguese floating wind foundation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Cubans in Artemisa hope the weather worsens to recover more goods from the shipwrecked vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "multiple-tornadoes-sweep-south",
+   "title": "Eye Opener: Storms tear through the South",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Video shows air rescue of cruise ship passenger near Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uscg-cutter-active-patrol",
+   "title": "Coast Guard cutter Active returns to Port Angeles following 45-day patrol",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chandpur-betel-nut-smuggling",
+   "title": "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-yacht-refurbishment",
+   "title": "A billionaire listened to his crew and spent eight months refurbishing his 72-meter yacht so that his workers would have a cinema, game room, gym, and hospital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "joe-lewis-aviva-yacht-repairs",
+   "title": "89-year-old billionaire Joe Lewis loves his $250 million superyacht so much he's lived on it for nearly a decade, but repairs are finally forcing him off the 322-foot Aviva built around a padel court",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "hurtigruten-uk-charter-expansion",
+   "title": "Hurtigruten expands UK charter programme for 2027–2028 with new Glasgow departures",
+   "us": false
   }
  ],
  "morning_sent": true,
