@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbkptci1nZUp0aDRrV1pjeHVOWDRkbXNTdE1DcDliVzJXV2h6RVEtSThWT1N5UE5BVjNzbnhqWVg4X1RwcEp6S05UV0FVelZYVWhvWHFuZUdQSFE4enBSYUtuN1BJTkE1OElpdVZ3TEFFQ0g3SkxCUVpxNktiM0dNNnRNWVc4eHFYZ0RVdGMzeFI1WFBYRWV4VVlub3BYTWhfU0R5OVk5OXE3OUNkeE9lVU5paVRtR2JkV2d2OHdWSnhmRF9IcHhNTkF6VEVMaTJWU0RNYjdDMXl0enFXNmIwclpMNlFlZl9OVnp3b1RoU1pQVy1IV29qVk9aQWQ1cUd0c2fSAYcCQVVfeXFMTUNHWDZiTVV0NWF4bWNBN0J6VTBibXJsWnRWbXBZQVdERlhHWGxnTHd3ZWZFdTh3Y1lkTXhJS1JhQzdiNlZaOFNVZDNleE1uYzBVTUFjX0JqMWkwaWx2ZTZjMk03elROcnl5NXRRMFpZMlJHa2FaUWFGeWdUSmJ4TnQ1RW53UDlNTkFlWDgxSVRHX0NyMnNxWEk3MXZ4cmYxZGFMWkZWM2VRS2d0ZzFwYnByckxHU1dCYXloUzJ1VzBnREowbDZ6cHdBYVI3NUVuNXoySndCa2tLUFRaZ25LemxmRDFPbjdIRHdSMmJNSWJiZklQZVItUVN0U3djVmpRUHVaSUs5UUU?oc=5",
@@ -1447,6 +1447,41 @@
    "score": 20,
    "story": "hurtigruten-uk-charter-expansion",
    "title": "Hurtigruten expands UK charter programme for 2027–2028 with new Glasgow departures",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "fort-hood-shooting-execution",
+   "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "south-korea-norovirus-cases",
+   "title": "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "transnet-tos-cyber-incident",
+   "title": "Transnet begins restoring TOS after cyber incident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "rainham-industrial-vehicles-blaze",
+   "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-world-asia-guinness-record",
+   "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise",
    "us": false
   }
  ],

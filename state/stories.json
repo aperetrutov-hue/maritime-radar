@@ -11311,6 +11311,41 @@
   "topic": "NASA lunar rover wheel theft",
   "us": true
  },
+ "fort-hood-shooting-execution": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:11:06+00:00",
+  "headlines": [
+   "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:11:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk5oWlNWUVpvSUk5cjV2WDRNejhNbk40T3AyMmRRakYxR1l1T2tvNTA3YkNxYmN5MWFyNzFpN3k2dC1XWXhFVE1VQWR3VzFUQkVNTjZicU1xNjRTNDVRa2JZZ3lzZktnbVlaaGgwcWpvV0I5N0VadDZRTElsZHhuNnp5eWVieUs5LXVrTnlIaUJSM1lKX0FzN1Vza3VEYzZLWmdqUHc1dFdKNXdLZUt5Y1BBUjI?oc=5",
+   "published": "2026-12-07T12:11:00+00:00",
+   "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk5oWlNWUVpvSUk5cjV2WDRNejhNbk40T3AyMmRRakYxR1l1T2tvNTA3YkNxYmN5MWFyNzFpN3k2dC1XWXhFVE1VQWR3VzFUQkVNTjZicU1xNjRTNDVRa2JZZ3lzZktnbVlaaGgwcWpvV0I5N0VadDZRTElsZHhuNnp5eWVieUs5LXVrTnlIaUJSM1lKX0FzN1Vza3VEYzZLWmdqUHc1dFdKNXdLZUt5Y1BBUjI?oc=5",
+  "names": [
+   "Nidal Hasan"
+  ],
+  "one_line": "Survivors of the Fort Hood shooting speak out following the execution of Nidal Hasan.",
+  "recent": [
+   {
+    "published": "2026-12-07T12:11:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad",
+  "topic": "Fort Hood shooting execution",
+  "us": true
+ },
  "fpso-campos-basin-named-china": {
   "alerted": null,
   "big_sent": false,
@@ -19869,6 +19904,41 @@
   "topic": "MSC World Asia preview",
   "us": true
  },
+ "msc-world-asia-guinness-record": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:11:06+00:00",
+  "headlines": [
+   "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:11:06+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-world-asia-earns-guinness-world-record-ahead-of-inaugural-cruise/",
+   "published": "2026-12-07T15:06:49+00:00",
+   "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-world-asia-earns-guinness-world-record-ahead-of-inaugural-cruise/",
+  "names": [
+   "Paolo Benini"
+  ],
+  "one_line": "Crew members aboard the newly delivered MSC World Asia set a Guinness World Record ahead of its inaugural cruise.",
+  "recent": [
+   {
+    "published": "2026-12-07T15:06:49+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise",
+  "topic": "MSC World Asia Guinness record",
+  "us": false
+ },
  "msc-world-asia-inauguration": {
   "alerted": null,
   "big_sent": false,
@@ -24418,33 +24488,42 @@
  "rainham-industrial-vehicles-blaze": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-07T15:11:06+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-07T09:03:36+00:00",
   "headlines": [
-   "Eight Fire Engines Rush To Rainham Blaze As Six Industrial Vehicles Destroyed"
+   "Eight Fire Engines Rush To Rainham Blaze As Six Industrial Vehicles Destroyed",
+   "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T09:03:36+00:00",
+  "last_seen": "2026-12-07T15:11:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalI1Smt0QU9TM1loZmpzaHVhb1A3VEJYYWRSRGw2NUFtSVBTUUdhcmdyVTg1Y1czTmszWktEVEIzQWh4eFlEQUMzcXliOWlLazZySUFxSEl0Ulh1Y2czWUlZT00zTHZ2dkd1Y2VYbkowOHNGNnhmbVJ2OGE1TVdCVUZRZEV2Qnh1MUNza1dBU1R0N28zTndRbFRRVktYVGFlaHRWZEJuM2FvTjd3d0VzdzZNam1RMDV0d211Vw?oc=5",
-   "published": "2026-12-07T08:57:31+00:00",
-   "title": "Eight Fire Engines Rush To Rainham Blaze As Six Industrial Vehicles Destroyed"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHh1Yy10R3ZNRU93TFZoVGxkZnhNejhCVHpldDdpYkpVSGRIaWJFUTJ5TXBudGdRNlZENWhHTnN4S0NCTjBFN2Vfd2pTMmNweHVsZldWNEpHQkhvQmI2a1BJeXpQMUtBTEJ2Nm9UZGRwaGs2SmdoS0VaeUNRZDZqVkFlT0ZZNTB1SG1NZ3pCeS1jbmNUTkF1MTh3RnI?oc=5",
+   "published": "2026-12-07T14:44:07+00:00",
+   "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham"
   },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalI1Smt0QU9TM1loZmpzaHVhb1A3VEJYYWRSRGw2NUFtSVBTUUdhcmdyVTg1Y1czTmszWktEVEIzQWh4eFlEQUMzcXliOWlLazZySUFxSEl0Ulh1Y2czWUlZT00zTHZ2dkd1Y2VYbkowOHNGNnhmbVJ2OGE1TVdCVUZRZEV2Qnh1MUNza1dBU1R0N28zTndRbFRRVktYVGFlaHRWZEJuM2FvTjd3d0VzdzZNam1RMDV0d211Vw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHh1Yy10R3ZNRU93TFZoVGxkZnhNejhCVHpldDdpYkpVSGRIaWJFUTJ5TXBudGdRNlZENWhHTnN4S0NCTjBFN2Vfd2pTMmNweHVsZldWNEpHQkhvQmI2a1BJeXpQMUtBTEJ2Nm9UZGRwaGs2SmdoS0VaeUNRZDZqVkFlT0ZZNTB1SG1NZ3pCeS1jbmNUTkF1MTh3RnI?oc=5",
   "names": [],
-  "one_line": "Eight fire engines responded to a blaze in Rainham that destroyed six industrial vehicles.",
+  "one_line": "Thick plumes of smoke fill the sky as a fire breaks out in Rainham.",
   "recent": [
    {
     "published": "2026-12-07T08:57:31+00:00",
     "source": "The Havering Daily",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T14:44:07+00:00",
+    "source": "Romford Recorder",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
-   "The Havering Daily"
+   "The Havering Daily",
+   "Romford Recorder"
   ],
-  "title": "Eight Fire Engines Rush To Rainham Blaze As Six Industrial Vehicles Destroyed",
+  "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham",
   "topic": "Rainham industrial vehicles fire",
   "us": false
  },
@@ -27609,6 +27688,39 @@
   "topic": "South Florida weather forecast",
   "us": true
  },
+ "south-korea-norovirus-cases": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:11:06+00:00",
+  "headlines": [
+   "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:11:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcTNjVmVJOE54MUp0OHp4MldUWjlMWU5FMklBdWNSZnpDdXFzZkJvTVlpR0lrYmRUemYzZU9SMnk0ZkRBQkI1WlRRTC1WWWNuR3pLY2pHQjlLTUtpOGoyUVgwc0tVVENObFdZ?oc=5",
+   "published": "2026-12-07T13:34:32+00:00",
+   "title": "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits"
+  },
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcTNjVmVJOE54MUp0OHp4MldUWjlMWU5FMklBdWNSZnpDdXFzZkJvTVlpR0lrYmRUemYzZU9SMnk0ZkRBQkI1WlRRTC1WWWNuR3pLY2pHQjlLTUtpOGoyUVgwc0tVVENObFdZ?oc=5",
+  "names": [],
+  "one_line": "South Korea reports a rise in norovirus cases leading to hospital visit restrictions.",
+  "recent": [
+   {
+    "published": "2026-12-07T13:34:32+00:00",
+    "source": "Limapagi",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Limapagi"
+  ],
+  "title": "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits",
+  "topic": "South Korea norovirus surge",
+  "us": false
+ },
  "south-portland-tanker-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -30388,6 +30500,39 @@
   "title": "Train Collides With Truck in Biloxi Crossing",
   "topic": "Train truck collision Biloxi",
   "us": true
+ },
+ "transnet-tos-cyber-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-07T15:11:06+00:00",
+  "headlines": [
+   "Transnet begins restoring TOS after cyber incident"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-07T15:11:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVObG1KbWFwY2tiWHFfVGhwQmRsMEdYck9VZ3NNZ2F0ZXNRQ2FSMHlSUDdHOE1ycHpldnUzUmJLTzdBVDdUREVEWDZJd2xEc0lFcUtjT1NJU2JvQU5RZ3h5Q3EyRkFDTXZwWXI1N19WeTlUajIzU3FBRTFRTGpZYlhsZFpQM2J2SndRTUFkcWlNVms2bENPSkN6Zw?oc=5",
+   "published": "2026-12-07T08:49:52+00:00",
+   "title": "Transnet begins restoring TOS after cyber incident"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVObG1KbWFwY2tiWHFfVGhwQmRsMEdYck9VZ3NNZ2F0ZXNRQ2FSMHlSUDdHOE1ycHpldnUzUmJLTzdBVDdUREVEWDZJd2xEc0lFcUtjT1NJU2JvQU5RZ3h5Q3EyRkFDTXZwWXI1N19WeTlUajIzU3FBRTFRTGpZYlhsZFpQM2J2SndRTUFkcWlNVms2bENPSkN6Zw?oc=5",
+  "names": [],
+  "one_line": "Transnet begins restoring its terminal operating system following a cyber incident.",
+  "recent": [
+   {
+    "published": "2026-12-07T08:49:52+00:00",
+    "source": "WorldCargo News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "WorldCargo News"
+  ],
+  "title": "Transnet begins restoring TOS after cyber incident",
+  "topic": "Transnet cyber incident recovery",
+  "us": false
  },
  "transocean-valaris-acquisition": {
   "alerted": null,
