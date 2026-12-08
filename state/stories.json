@@ -1692,6 +1692,39 @@
   "topic": "Apple TV adds free classic movies",
   "us": true
  },
+ "argentina-deep-sea-new-species": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T16:24:47+00:00",
+  "headlines": [
+   "Deep-Sea Expedition Describes 57 New Species Off Argentina"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T16:24:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGQ0VzNXcGRmWHU5NE4tSnk1bzFjT0ZXY2tWZGdQbDhoak9POXY1ZjIzcnA3OWdLWFlOdmtRRnFYV3pLNEdxTEx3TmVfSHV2cm9mZ29QQjJVX1ZXYjV4aExLYVhPZmlEUXZpSzJyWHF4Q0JtbF94Tk5MUU9qVGVvTjQzTzJRWEtnNGdn?oc=5",
+   "published": "2026-12-08T16:02:00+00:00",
+   "title": "Deep-Sea Expedition Describes 57 New Species Off Argentina"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGQ0VzNXcGRmWHU5NE4tSnk1bzFjT0ZXY2tWZGdQbDhoak9POXY1ZjIzcnA3OWdLWFlOdmtRRnFYV3pLNEdxTEx3TmVfSHV2cm9mZ29QQjJVX1ZXYjV4aExLYVhPZmlEUXZpSzJyWHF4Q0JtbF94Tk5MUU9qVGVvTjQzTzJRWEtnNGdn?oc=5",
+  "names": [],
+  "one_line": "A deep-sea expedition describes 57 new species discovered off the coast of Argentina.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:02:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Deep-Sea Expedition Describes 57 New Species Off Argentina",
+  "topic": "Deep-sea new species discovery",
+  "us": false
+ },
  "arizona-flood-rescue-camera": {
   "alerted": null,
   "big_sent": false,
@@ -4765,6 +4798,41 @@
   "title": "Senegalese town of Bargny mourns as more than 100 feared dead on migrant boat",
   "topic": "Senegalese town mourns migrant tragedy",
   "us": false
+ },
+ "cancun-federal-search-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T16:24:47+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-08T16:24:47+00:00",
+  "headlines": [
+   "Man arrested during federal search of his Cancun home formally charged"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T16:24:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmxnQzlWY2pSWHBmME5DWEI1V0hNeUFJVnZiOE9MS2tFaVpKUFFpZE15QUVVWHJhOHNSYXNCd3RCUFRiUkJlZ2NNYldTXzJPRlczRjNnSTdTSTM1V1NadzNUV3NMNktSbHd5bzNEeEZ6SXMxUl9ldHN3YTJQSEhQTU1VRWk3YVNKV3hQa3VuaEtIWTFXNGlhcllRa1dNWWZQRjNzTExaZl9oczFCRTV3?oc=5",
+   "published": "2026-12-08T15:55:26+00:00",
+   "title": "Man arrested during federal search of his Cancun home formally charged"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmxnQzlWY2pSWHBmME5DWEI1V0hNeUFJVnZiOE9MS2tFaVpKUFFpZE15QUVVWHJhOHNSYXNCd3RCUFRiUkJlZ2NNYldTXzJPRlczRjNnSTdTSTM1V1NadzNUV3NMNktSbHd5bzNEeEZ6SXMxUl9ldHN3YTJQSEhQTU1VRWk3YVNKV3hQa3VuaEtIWTFXNGlhcllRa1dNWWZQRjNzTExaZl9oczFCRTV3?oc=5",
+  "names": [],
+  "one_line": "A man arrested during a federal search of his Cancun home has been formally charged.",
+  "recent": [
+   {
+    "published": "2026-12-08T15:55:26+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Man arrested during federal search of his Cancun home formally charged",
+  "topic": "Man arrested after federal search",
+  "us": true
  },
  "cancun-murder-sentencing": {
   "alerted": null,
@@ -23783,25 +23851,25 @@
   "alerted": "2026-12-07T18:35:10+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-08T00:06:11+00:00",
+  "brk_at": "2026-12-08T16:24:47+00:00",
   "brk_score": 82,
   "checked_old": "2026-02-20T08:00:00+00:00",
   "eff": 82,
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "Holland America's Volendam Freed From Amazon Sandbank",
-   "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
-   "Dutch cruise ship sailing after 24 hours stuck in the Amazon",
    "Holland America cruise ship gets stuck on sandbank in Amazon River",
    "Cruise Ship Volendam Runs Aground and Is Refloated After 24 Hours in the Amazon",
-   "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River"
+   "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
+   "Cruise Ship Runs Aground on Bucket-List Voyage, Forcing Port Cancellations",
+   "Popular cruise ship gets STUCK on Amazon River sandbar, spends full day aground",
+   "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats"
   ],
   "hot": "ms-volendam-amazon-sandbar",
-  "last_seen": "2026-12-08T13:49:39+00:00",
+  "last_seen": "2026-12-08T16:24:47+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/holland-america-volendam-aground-amazon-river/?utm_source=rss&utm_medium=rss&utm_campaign=holland-america-volendam-aground-amazon-river",
-   "published": "2026-12-08T13:32:22+00:00",
-   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkxfd3R3UEg5MGlVS2NqdDV5LTBsS2dOZ01Kb3BSVFZpWDVkd2UtY0RjVl9wR1d6amtxN0lWQTFFOFpIakpIbU1faThqQ1U2RjlRVEtEVWwwRW43elFOclJfNjFyYzdVRGw4N0h4ZWV0TVFjcnpxRDJaNk55SG8zaktaMk1FSTZIdlE?oc=5",
+   "published": "2026-12-08T16:17:12+00:00",
+   "title": "Popular cruise ship gets STUCK on Amazon River sandbar, spends full day aground"
   },
   "link": "https://www.marineinsight.com/holland-america-volendam-aground-amazon-river/?utm_source=rss&utm_medium=rss&utm_campaign=holland-america-volendam-aground-amazon-river",
   "names": [
@@ -23812,6 +23880,21 @@
    {
     "published": "2026-12-08T13:32:22+00:00",
     "source": "Marine Insight",
+    "trade": true
+   },
+   {
+    "published": "2026-12-08T16:05:56+00:00",
+    "source": "https://travelhost.com/",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T16:17:12+00:00",
+    "source": "The Sun",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T15:59:54+00:00",
+    "source": "MarineLink",
     "trade": true
    }
   ],
@@ -23825,7 +23908,10 @@
    "Yahoo",
    "AOL.com",
    "Data Portuaria",
-   "Marine Insight"
+   "Marine Insight",
+   "https://travelhost.com/",
+   "The Sun",
+   "MarineLink"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
@@ -26809,6 +26895,41 @@
   ],
   "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title",
   "topic": "Onassis yacht history and sale",
+  "us": false
+ },
+ "ondo-road-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T16:24:47+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T16:24:47+00:00",
+  "headlines": [
+   "Tanker crushes two to death, injures three in Ondo road crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T16:24:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1U3TWFNVGxKZGNwTm50S3pnQmFicXM5OGNoZDZtdEMtTUhZekQ1ZXZhNTE3MHdrUTI3eXRiWktDckVtRXpabGxHcE5HOHBPYWJHOGlrYmlXRHpDWkVkOE5XUjk2eVFielRZbkFlNHlHOVR6SXo4S284TlVwNTNFN0hDZk5wUFVFRWQ2eWI2cnBsMTjSAecCQVVfeXFMTkZqVDBpTUU2cVpFa19YOWtDUjVLdkNMZ3dCRFJzbkVvOG9qaklsTHg0YkZqcjBHVlNWdV84N0ZYSEZrX0w2SmN4WVlBOGJUejZwNDBfNHFYQmxsYnlvakYxbnhoSFA4b3ZzNEVvZVNmQXlXSml4UDFaX2dMTmU2TzRiSV9JVjJQWWExQl9FSDR3YWpvT1RTOXo0UVBDLWR3UldEOFkxN1E1bC1TcjlpT3hnTHMzdzVNRU9zVDNUUm1BbGZWVk5BRmlaMHVVcUFOb1dYS0xTTm9aMk1VSDA5d1g0UmdhT0lGcEVvQmFVU2hWWm4wUEtidUhBVUktQVF6N1BXRFBubDBIWW5XZFYwU2dmaVFOdk5ld3ptMm5iYUtfTlhWY0pFS2dvOFE3eGJ5dHJsZHo4MUN3OThaTVRqRzhfT2xRRzlQVEJGN2tUOUI0SGo3eGEwcFlaMGZjRDEtaE5FaGs5amc?oc=5",
+   "published": "2026-12-08T15:56:31+00:00",
+   "title": "Tanker crushes two to death, injures three in Ondo road crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1U3TWFNVGxKZGNwTm50S3pnQmFicXM5OGNoZDZtdEMtTUhZekQ1ZXZhNTE3MHdrUTI3eXRiWktDckVtRXpabGxHcE5HOHBPYWJHOGlrYmlXRHpDWkVkOE5XUjk2eVFielRZbkFlNHlHOVR6SXo4S284TlVwNTNFN0hDZk5wUFVFRWQ2eWI2cnBsMTjSAecCQVVfeXFMTkZqVDBpTUU2cVpFa19YOWtDUjVLdkNMZ3dCRFJzbkVvOG9qaklsTHg0YkZqcjBHVlNWdV84N0ZYSEZrX0w2SmN4WVlBOGJUejZwNDBfNHFYQmxsYnlvakYxbnhoSFA4b3ZzNEVvZVNmQXlXSml4UDFaX2dMTmU2TzRiSV9JVjJQWWExQl9FSDR3YWpvT1RTOXo0UVBDLWR3UldEOFkxN1E1bC1TcjlpT3hnTHMzdzVNRU9zVDNUUm1BbGZWVk5BRmlaMHVVcUFOb1dYS0xTTm9aMk1VSDA5d1g0UmdhT0lGcEVvQmFVU2hWWm4wUEtidUhBVUktQVF6N1BXRFBubDBIWW5XZFYwU2dmaVFOdk5ld3ptMm5iYUtfTlhWY0pFS2dvOFE3eGJ5dHJsZHo4MUN3OThaTVRqRzhfT2xRRzlQVEJGN2tUOUI0SGo3eGEwcFlaMGZjRDEtaE5FaGs5amc?oc=5",
+  "names": [],
+  "one_line": "A tanker truck crash in Ondo road leaves two dead and three injured.",
+  "recent": [
+   {
+    "published": "2026-12-08T15:56:31+00:00",
+    "source": "Tribune Online",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Tribune Online"
+  ],
+  "title": "Tanker crushes two to death, injures three in Ondo road crash",
+  "topic": "Tanker truck road crash",
   "us": false
  },
  "onslow-county-toy-giveaway": {
@@ -32711,6 +32832,41 @@
   "title": "Where the Sea Left Its Ships Along MENA's Shores",
   "topic": "Shipwrecks along MENA shores",
   "us": false
+ },
+ "siloam-springs-tornado": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T16:24:47+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T16:24:47+00:00",
+  "headlines": [
+   "84 residents displaced after Siloam Springs tornado"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T16:24:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3Jjb3NoZ1VoNVIwOFlqRDNkZDlrSEZIbVcwZTVqZG43RTdsOFlleUNwMUdPUjZWeWxNTDkzNl9yUEpvSDBKT1NnTkE1ZTIyV2tRS3VPMTVxaW5mQjAtRDQ0UjlMangtN2RLNHRnM2JVNUN4RmxkcHhwd0tLQ3JKU2JwdXNJNmtOS1Y3LUpjcDVjUXVhdHVJRXBEbkRPQkRrc3ZRSng1aw?oc=5",
+   "published": "2026-12-08T13:43:06+00:00",
+   "title": "84 residents displaced after Siloam Springs tornado"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3Jjb3NoZ1VoNVIwOFlqRDNkZDlrSEZIbVcwZTVqZG43RTdsOFlleUNwMUdPUjZWeWxNTDkzNl9yUEpvSDBKT1NnTkE1ZTIyV2tRS3VPMTVxaW5mQjAtRDQ0UjlMangtN2RLNHRnM2JVNUN4RmxkcHhwd0tLQ3JKU2JwdXNJNmtOS1Y3LUpjcDVjUXVhdHVJRXBEbkRPQkRrc3ZRSng1aw?oc=5",
+  "names": [],
+  "one_line": "Eighty-four residents are displaced following a tornado in Siloam Springs.",
+  "recent": [
+   {
+    "published": "2026-12-08T13:43:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "84 residents displaced after Siloam Springs tornado",
+  "topic": "Siloam Springs tornado",
+  "us": true
  },
  "siloam-springs-tornado-damage": {
   "alerted": null,
@@ -39809,10 +39965,11 @@
   "first_seen": "2026-12-08T05:55:24+00:00",
   "headlines": [
    "Person suffers serious injuries after being struck by two vehicles in Waterford",
-   "Pedestrian struck by two vehicles in Waterford seriously injured"
+   "Pedestrian struck by two vehicles in Waterford seriously injured",
+   "Pedestrian dies after being struck by 2 vehicles in Waterford"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
+  "last_seen": "2026-12-08T16:24:47+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
    "published": "2026-12-08T15:25:07+00:00",
@@ -39831,7 +39988,8 @@
   "score": 15,
   "sources": [
    "WFSB",
-   "Hartford Courant"
+   "Hartford Courant",
+   "WTNH.com"
   ],
   "title": "Pedestrian struck by two vehicles in Waterford seriously injured",
   "topic": "Waterford pedestrian crash",
