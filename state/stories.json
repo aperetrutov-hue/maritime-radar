@@ -518,6 +518,39 @@
   "topic": "AIDAstella Mallorca cruise",
   "us": false
  },
+ "airbus-training-centre-belfast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Airbus opens new on-site training centre in Belfast as it marks first anniversary"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUGVfTkI2ekM4UWNMOGU1X2ptZHNTd1BHSTFzRy1zN0xDNW1ENWEtcnY5VWFmZXFLUG1uVTJyNXVXckZZbTFUcVJ5ajFRSks4SkZuM0ZJS1lkSDFLcl9XUEQyRDE0OEJ1UnRIRGxVRWdHSWZ0MDBtX0RXbFNELUtkLVdwLXkxcTdUMEptMVJicVJtWmZSbks2X0luRzlYSXlfR0w0dTlMQ0t6UWFoemVrLVV3YjRMTDlkeEI5OU5BZTQ1eFc1SEpHdzRkdmRkTU5QRllTVHB4YzNHY19lazFxTllHMA?oc=5",
+   "published": "2026-12-08T16:05:59+00:00",
+   "title": "Airbus opens new on-site training centre in Belfast as it marks first anniversary"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUGVfTkI2ekM4UWNMOGU1X2ptZHNTd1BHSTFzRy1zN0xDNW1ENWEtcnY5VWFmZXFLUG1uVTJyNXVXckZZbTFUcVJ5ajFRSks4SkZuM0ZJS1lkSDFLcl9XUEQyRDE0OEJ1UnRIRGxVRWdHSWZ0MDBtX0RXbFNELUtkLVdwLXkxcTdUMEptMVJicVJtWmZSbks2X0luRzlYSXlfR0w0dTlMQ0t6UWFoemVrLVV3YjRMTDlkeEI5OU5BZTQ1eFc1SEpHdzRkdmRkTU5QRllTVHB4YzNHY19lazFxTllHMA?oc=5",
+  "names": [],
+  "one_line": "Airbus opened a new on-site training centre in Belfast while marking its first anniversary.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:05:59+00:00",
+    "source": "The Irish News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Irish News"
+  ],
+  "title": "Airbus opens new on-site training centre in Belfast as it marks first anniversary",
+  "topic": "Airbus training centre Belfast",
+  "us": false
+ },
  "alabama-tornado-shelters": {
   "alerted": null,
   "big_sent": false,
@@ -799,6 +832,39 @@
   "topic": "Amazon driver package theft arrest",
   "us": true
  },
+ "ambassador-cruise-line-heathrow-flights": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQURvZ3V4ZWM3M0lQTnpqdndhVkVYRGR1V05za2Z0VGpOc3doTHR6UjVxRmhHNFBLZlNxMWJfM3R6TFNuSVZ5V3ROdU1yV3ZuQVIzR1VZaUpCTTBPOWxKNXd0VUhveTRaakUxNFQyLUFUYVRUQWZsMENzaUZMZ1BPMGRBR1NGR252ZndN?oc=5",
+   "published": "2026-12-08T20:46:07+00:00",
+   "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQURvZ3V4ZWM3M0lQTnpqdndhVkVYRGR1V05za2Z0VGpOc3doTHR6UjVxRmhHNFBLZlNxMWJfM3R6TFNuSVZ5V3ROdU1yV3ZuQVIzR1VZaUpCTTBPOWxKNXd0VUhveTRaakUxNFQyLUFUYVRUQWZsMENzaUZMZ1BPMGRBR1NGR252ZndN?oc=5",
+  "names": [],
+  "one_line": "Ambassador Cruise Line added Monday Heathrow flights to Barbados.",
+  "recent": [
+   {
+    "published": "2026-12-08T20:46:07+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados",
+  "topic": "Ambassador Cruise Line flights",
+  "us": false
+ },
  "ambience-ferrol-maiden-call": {
   "alerted": null,
   "big_sent": false,
@@ -832,14 +898,15 @@
   "headlines": [
    "Demand fuels a second Great Lakes ship for American",
    "American Cruise Lines assigns a second ship to the Great Lakes",
-   "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028"
+   "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
+   "American Cruise Lines Adds Four Great Lakes Routes for 2028"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17031-american-cruise-lines-deploy-second-ship-great-lakes",
-   "published": "2026-12-08T17:13:11+00:00",
-   "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTZzbXlOeEctN0Itb0UwbGs4Mm93R1hQWEZYWXM2VWNzZjQwTzlDN2tGVU8zblpGaXpuNWFDblRZQW52R3NzVDJfcXFVbmxZX1Y4V2h4Ym9GMF9OUGFOZGNfeG12aTd5cEFFQXZsU2dFNDdlOThULWF4MFRuQWZsTmVKTGQzLWZoYXVHbA?oc=5",
+   "published": "2026-12-08T21:03:17+00:00",
+   "title": "American Cruise Lines Adds Four Great Lakes Routes for 2028"
   },
   "link": "https://www.cruisemapper.com/news/17031-american-cruise-lines-deploy-second-ship-great-lakes",
   "names": [],
@@ -849,13 +916,19 @@
     "published": "2026-12-08T17:13:11+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T21:03:17+00:00",
+    "source": "deeparrival.com",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "Seatrade Cruise News",
    "Travel Weekly",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "deeparrival.com"
   ],
   "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
   "topic": "Great Lakes ship demand",
@@ -2104,6 +2177,33 @@
   "title": "Aussie teen tragically dies during his year 12 formal",
   "topic": "Teenager dies at school formal",
   "us": false
+ },
+ "austin-wildfire-protection-plan": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTMtOW5scjlLTWxKNWdrdmVfSEVKYkJwQjRSX1Q0SlZ6VmYwWkpuakNLTmhsdl9oYnNlek14bXpncXkyUDJhVWV0Yjd4Tk5wYnBUSFg3SHByWXZUS2xjaEYtLU5fNkhOZ2prLXZyaFVwSGFWak5ob2lIcE1NbC1wanM2bUVKTHRjc1llOW50VUlNdjhoLUhrMElCeHRoZnpwUE8yd3h2dHZ2LWstWWd0TUJ4eF8tdl8zbURzeFl4TU10eXhXejNaT2F1VW43MzA?oc=5",
+   "published": "2026-12-07T22:10:30+00:00",
+   "title": "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTMtOW5scjlLTWxKNWdrdmVfSEVKYkJwQjRSX1Q0SlZ6VmYwWkpuakNLTmhsdl9oYnNlek14bXpncXkyUDJhVWV0Yjd4Tk5wYnBUSFg3SHByWXZUS2xjaEYtLU5fNkhOZ2prLXZyaFVwSGFWak5ob2lIcE1NbC1wanM2bUVKTHRjc1llOW50VUlNdjhoLUhrMElCeHRoZnpwUE8yd3h2dHZ2LWstWWd0TUJ4eF8tdl8zbURzeFl4TU10eXhXejNaT2F1VW43MzA?oc=5",
+  "names": [],
+  "one_line": "Leaders in Austin and Travis County signed a new plan to protect Central Texas from wildfires.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires",
+  "topic": "Austin wildfire plan",
+  "us": true
  },
  "australia-china-antarctic-pact": {
   "alerted": null,
@@ -5033,6 +5133,39 @@
   "topic": "Cancun murder sentencing",
   "us": false
  },
+ "candela-electric-ferry-mumbai": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Candela’s electric ferry takes off in Mumbai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDFBY1AxbWJPejZmR2Mwc29jQVlXY25MY3dwQ1JlNEZRVGlxRks0NnVFUlE1TUVBNko0eHpvbkxIaGR1NDVlR2lKLXU3MEh5NXh4RVF6RmYxWlY3S2xCQVFjQ29NblN2d2drdGxWTUlYYWFPSVlZMFlNZDNoTE94SDZVN2FaT0pTRmJ6TUh3?oc=5",
+   "published": "2026-12-08T15:52:51+00:00",
+   "title": "Candela’s electric ferry takes off in Mumbai"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDFBY1AxbWJPejZmR2Mwc29jQVlXY25MY3dwQ1JlNEZRVGlxRks0NnVFUlE1TUVBNko0eHpvbkxIaGR1NDVlR2lKLXU3MEh5NXh4RVF6RmYxWlY3S2xCQVFjQ29NblN2d2drdGxWTUlYYWFPSVlZMFlNZDNoTE94SDZVN2FaT0pTRmJ6TUh3?oc=5",
+  "names": [],
+  "one_line": "Candela's electric ferry officially launched operations in Mumbai.",
+  "recent": [
+   {
+    "published": "2026-12-08T15:52:51+00:00",
+    "source": "Interesting Engineering",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Interesting Engineering"
+  ],
+  "title": "Candela’s electric ferry takes off in Mumbai",
+  "topic": "Electric ferry launch in Mumbai",
+  "us": false
+ },
  "capsized-cruise-ship-wreck-removal-nola": {
   "alerted": null,
   "big_sent": false,
@@ -7462,18 +7595,20 @@
   "first_seen": "2026-12-08T19:38:30+00:00",
   "headlines": [
    "Coast Guard Completes More Than 10 Cruise Ship Rescues",
-   "Coast Guard Conducts More Than 10 Cruise Ship Rescues"
+   "Coast Guard Conducts More Than 10 Cruise Ship Rescues",
+   "12 Months of U.S. Coast Guard Rescues",
+   "Coast Guard conducts over 10 cruise ship medevacs in past 60 days"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T20:55:54+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWms3R0p2Z1Z4bldxSjRQdzhISGRWVjJ1Ry1FYkdpTjJMelpaRW1BQ3ZMcVNpX0NfM2NCQUpxdkU4WnlzYjdraHJBb0J1aGlsWTRlSnB0ZDZkbmk4WGJTUkk0YmRuUQ?oc=5",
-   "published": "2026-12-08T19:12:00+00:00",
-   "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeG5TRUNyNEFHaTdNUC1IczdpMHNPaHRxXzlndW1zdHhCdlVVTzhZSUg5VlF1cmo5OVZJalIyeUNOQzNueFIzcFFuZXlwd0ZuYXp2X1VQWDNpMkxNSjRnTGUwZi1Wekx4TkppTWhzSTkwZw?oc=5",
+   "published": "2026-12-08T21:03:03+00:00",
+   "title": "12 Months of U.S. Coast Guard Rescues"
   },
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NRVlYV0N4c1oyc2NHV0VDOVpwOWtJYVdDMlVmRlZfWkRNNUktb0tFRWZINkNvVWdTMXNlSVZoYnZQS2R6LTRoZHY2eW1QVUZrWXZFMi1JQThwMEVPeV92bHpacVM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeG5TRUNyNEFHaTdNUC1IczdpMHNPaHRxXzlndW1zdHhCdlVVTzhZSUg5VlF1cmo5OVZJalIyeUNOQzNueFIzcFFuZXlwd0ZuYXp2X1VQWDNpMkxNSjRnTGUwZi1Wekx4TkppTWhzSTkwZw?oc=5",
   "names": [],
-  "one_line": "The Coast Guard conducts multiple rescue operations involving cruise ships.",
+  "one_line": "A foundation published a retrospective overview highlighting 12 months of U.S. Coast Guard rescues.",
   "recent": [
    {
     "published": "2026-12-08T19:12:00+00:00",
@@ -7484,14 +7619,26 @@
     "published": "2026-12-08T19:11:00+00:00",
     "source": "cwibc.co.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T21:03:03+00:00",
+    "source": "Coast Guard Foundation",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T15:13:37+00:00",
+    "source": "Yahoo",
+    "trade": false
    }
   ],
-  "score": 35,
+  "score": 40,
   "sources": [
    "Peradaban.id",
-   "cwibc.co.id"
+   "cwibc.co.id",
+   "Coast Guard Foundation",
+   "Yahoo"
   ],
-  "title": "Coast Guard Conducts More Than 10 Cruise Ship Rescues",
+  "title": "12 Months of U.S. Coast Guard Rescues",
   "topic": "Coast Guard cruise ship rescues",
   "us": true
  },
@@ -8669,6 +8816,33 @@
   ],
   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.",
   "topic": "Tanker truck car crash Contra Costa",
+  "us": true
+ },
+ "contra-costa-tanker-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNU1fdmFOcGpBc3ZERjNCZ0tObno1TjUyTGNBYXlBdFlBQWNrWmlPRWl5OWlrQ3A1eG1qNG5RQ09UVHJCakdzbTU2ZWtOb1o4aVo3N2l2akY5b0w5d3l4aEpROXhGYXBBc19PRkd0ZnhFZlJoelFBaGVPcmYzYkpPYTk2ZWVuT3pqckVnWUtjZnFHTm12NENNRjFiUkRaZw?oc=5",
+   "published": "2026-12-08T02:04:39+00:00",
+   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNU1fdmFOcGpBc3ZERjNCZ0tObno1TjUyTGNBYXlBdFlBQWNrWmlPRWl5OWlrQ3A1eG1qNG5RQ09UVHJCakdzbTU2ZWtOb1o4aVo3N2l2akY5b0w5d3l4aEpROXhGYXBBc19PRkd0ZnhFZlJoelFBaGVPcmYzYkpPYTk2ZWVuT3pqckVnWUtjZnFHTm12NENNRjFiUkRaZw?oc=5",
+  "names": [],
+  "one_line": "One person died following a collision involving a tanker truck and a car in Contra Costa County.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "ABC7 Bay Area"
+  ],
+  "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP",
+  "topic": "Tanker truck highway crash",
   "us": true
  },
  "cook-islands-deep-seabed": {
@@ -11234,6 +11408,39 @@
   ],
   "title": "Dominica expects 10 cruise ship calls carrying 21,028 passengers this week",
   "topic": "Dominica cruise calls",
+  "us": false
+ },
+ "dominica-cruise-ships-pier-listing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0t6S3JrWjJjaVkzd25INmtOUlBKSHdYQ0F3ODRYU3NsNkx4Q29xajU4RS1DOXgtRzRwc2pxcURwblBVY0JXallFRWlEYmFxMTRGcFhIeW9OU3luX0ZJNjQwUWh6amhiekFUNzhna2FMLWt4ejlWZzU0dWhleW8tVkFKdkxJNnJiT3VfMnprdjlwUQ?oc=5",
+   "published": "2026-12-08T21:08:50+00:00",
+   "title": "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0t6S3JrWjJjaVkzd25INmtOUlBKSHdYQ0F3ODRYU3NsNkx4Q29xajU4RS1DOXgtRzRwc2pxcURwblBVY0JXallFRWlEYmFxMTRGcFhIeW9OU3luX0ZJNjQwUWh6amhiekFUNzhna2FMLWt4ejlWZzU0dWhleW8tVkFKdkxJNnJiT3VfMnprdjlwUQ?oc=5",
+  "names": [],
+  "one_line": "Dominica published its cruise ship pier listings for December 11.",
+  "recent": [
+   {
+    "published": "2026-12-08T21:08:50+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier",
+  "topic": "Dominica cruise ships pier list",
   "us": false
  },
  "dominican-republic-cruise-arrivals": {
@@ -20630,10 +20837,11 @@
   "brk_score": 20,
   "first_seen": "2026-12-08T19:19:24+00:00",
   "headlines": [
-   "Tanker Truck Crash Closes Westland Drive in Knoxville"
+   "Tanker Truck Crash Closes Westland Drive in Knoxville",
+   "Lane closures to be in place for days after crash causes 3,000 gallon diesel spill in West Knox County"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T19:19:24+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkk2R3hXVllSTDNFQkE1aWswdnJUTk5ZLXFyNE1iN0pHNHlVcEhEeXpYZ01SODBxSUFMYU9HaVNOczkwVkdCSW51RlBwT2ZaZHRXWmVlbVBwWXRuUjRCNHRvdUN3S3J6Zmx0RWtLYXV1VkxBOTZUVWhQaW9wTVFmY0J6cGZDcXEwcW5lUDZmRkVkLUl5aXFlMGYtUzFZU21qVzJnb0JFeEdYcDQ0bXBocmdhekVKYzQ?oc=5",
    "published": "2026-12-08T19:02:17+00:00",
@@ -20647,11 +20855,17 @@
     "published": "2026-12-08T19:02:17+00:00",
     "source": "Hoodline",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T14:09:55+00:00",
+    "source": "WATE 6 On Your Side",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
-   "Hoodline"
+   "Hoodline",
+   "WATE 6 On Your Side"
   ],
   "title": "Tanker Truck Crash Closes Westland Drive in Knoxville",
   "topic": "Tanker truck crash",
@@ -30179,21 +30393,24 @@
   "us": true
  },
  "portland-harbor-fishing-vessel-sinks": {
-  "alerted": null,
+  "alerted": "2026-12-08T21:34:36+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T19:38:30+00:00",
+  "brk_at": "2026-12-08T21:34:36+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-08T19:38:30+00:00",
   "headlines": [
-   "Fishing vessel sinks in Portland Harbor, causing diesel spill"
+   "Fishing vessel sinks in Portland Harbor, causing diesel spill",
+   "Sunken fishing boat spills diesel into Portland Harbor",
+   "Sunken fishing vessel leaks diesel into Portland Harbor"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T19:38:30+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNHVnoybFdWbVkxOFBWeVhlZWMwS1JRUjhmdU9yeFhGMjhkRU5QTTRHdlpWR2NpbnBNWjB0Rkx5N2Y2c2gwbnhiU0RmR2NfYlJtZW9VbmQ0RDdZVFRpVTkzQ1dUVXdNMzhJcXkxWVFKOWNDaTNDdWk3Wnc4SlIxQUNnTjA?oc=5",
-   "published": "2026-12-08T19:29:00+00:00",
-   "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGF0LXZWWjhuRzZTeDdpV1hiNFBrU3NDZWsyMVhqa3B1RlJBTUtFNUtMaU1ZczNMWmM2MExaOW5pWTdCV0todlJaQ0QwcmtocGZqVzQtNXlBczFFQjZoY1hOOTJuV3J0bE9yaU5rMEZRQWdWNU9FZGNzZFpfQURJVWNiNnVyTEdHZzVua2ZR?oc=5",
+   "published": "2026-12-08T21:20:54+00:00",
+   "title": "Sunken fishing vessel leaks diesel into Portland Harbor"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNHVnoybFdWbVkxOFBWeVhlZWMwS1JRUjhmdU9yeFhGMjhkRU5QTTRHdlpWR2NpbnBNWjB0Rkx5N2Y2c2gwbnhiU0RmR2NfYlJtZW9VbmQ0RDdZVFRpVTkzQ1dUVXdNMzhJcXkxWVFKOWNDaTNDdWk3Wnc4SlIxQUNnTjA?oc=5",
   "names": [],
@@ -30203,11 +30420,23 @@
     "published": "2026-12-08T19:29:00+00:00",
     "source": "WMTW",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T21:01:00+00:00",
+    "source": "newscentermaine.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T21:20:54+00:00",
+    "source": "Newsradio WGAN |",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "WMTW"
+   "WMTW",
+   "newscentermaine.com",
+   "Newsradio WGAN |"
   ],
   "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
   "topic": "Fishing vessel sinks in Portland Harbor",
@@ -31777,19 +32006,19 @@
   "eff": 45,
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
-   "Royal Caribbean begins construction of sixth Icon-class cruise ship at Meyer Turku",
    "Royal Caribbean Shows No Sign of Slowing Down on New Cruise Ships",
    "Royal Caribbean’s Sixth Icon Class Ship Officially Underway After Steel-Cutting Ceremony",
    "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
    "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
-   "Royal Caribbean Begins Construction of Sixth Icon Class Cruise Ship"
+   "Royal Caribbean Begins Construction of Sixth Icon Class Cruise Ship",
+   "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T20:55:54+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17029-royal-caribbean-begins-construction-sixth-icon-class-ship",
-   "published": "2026-12-08T15:55:41+00:00",
-   "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUNWMjlZaC16VzZDbmVOTUF6VndaaEhlbFNKTHRHU0Z6bi10QmxBVGFDOFpMcmtoUzJaVWhKVWRaZGJQaEhxWVpTZXNYTFJuVjNlaWFVOTVjSTRoa1FEX2t5ckxCdlhCMm05eHVfQV91ZjdwVTNPdzhxdzZpWjB4V3Zxenh5TG9aZFVaUkxSTnMwbV9yQld3QkhsRmgtTTVIM1lLT1Z3Qk1pUjdsWnp4aHpwOFd5NV8xMXE3VVpJVFh2UQ?oc=5",
+   "published": "2026-12-08T21:06:05+00:00",
+   "title": "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World"
   },
   "link": "https://www.cruisemapper.com/news/17029-royal-caribbean-begins-construction-sixth-icon-class-ship",
   "names": [],
@@ -31809,6 +32038,11 @@
     "published": "2026-12-08T10:54:56+00:00",
     "source": "Rus Tourism News",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T21:06:05+00:00",
+    "source": "People.com",
+    "trade": false
    }
   ],
   "score": 55,
@@ -31819,7 +32053,8 @@
    "Yahoo",
    "Data Portuaria",
    "CruiseMapper cruise news",
-   "Rus Tourism News"
+   "Rus Tourism News",
+   "People.com"
   ],
   "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -33495,6 +33730,33 @@
     "views": 301645
    }
   ]
+ },
+ "ship-sinks-off-ibiza-diesel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmNSY2Q2c3BDeVVUOUVzVmkycU1OTVQ3a0hMX01FS1hjeFoyS3BWVXliQnRqVzM3UDg3a2hBOXFaeUdsNjZFZ2YxNU5MTmhYVll5TzBmUnNhVVFhWVR5NmVfV1JoZU12SmN4WFVNMjVJNHpEV0d0R09XOWdMbG1ZLVh1ak5PZ3JUMEE2VHVGSTN4dk9weHF5NDFBU3lYM0ZrVnpWaWw5alpyN0xHYzVaNnp2ck44REVoYnk0M2xtT3Q5TDI3aDY3aWFvV1lUQQ?oc=5",
+   "published": "2026-12-07T22:20:37+00:00",
+   "title": "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmNSY2Q2c3BDeVVUOUVzVmkycU1OTVQ3a0hMX01FS1hjeFoyS3BWVXliQnRqVzM3UDg3a2hBOXFaeUdsNjZFZ2YxNU5MTmhYVll5TzBmUnNhVVFhWVR5NmVfV1JoZU12SmN4WFVNMjVJNHpEV0d0R09XOWdMbG1ZLVh1ak5PZ3JUMEE2VHVGSTN4dk9weHF5NDFBU3lYM0ZrVnpWaWw5alpyN0xHYzVaNnp2ck44REVoYnk0M2xtT3Q5TDI3aDY3aWFvV1lUQQ?oc=5",
+  "names": [],
+  "one_line": "A ship carrying 7,000 tons of diesel sank off Ibiza, triggering environmental alerts to protect marine fauna.",
+  "recent": [],
+  "score": 60,
+  "sources": [
+   "Evidence Network"
+  ],
+  "title": "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna",
+  "topic": "Ship sinks off Ibiza with diesel",
+  "us": false
  },
  "shipping-rules-cop31": {
   "alerted": null,
@@ -38799,6 +39061,39 @@
   "topic": "boxing match prediction",
   "us": false
  },
+ "tyson-fury-anthony-joshua-weigh-in": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T21:34:36+00:00",
+  "headlines": [
+   "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T21:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm9paXFnaFZsVUJkeG9QTkE1UFRRcXJQeFliQVVUa29NUFYtQ2xBbVh3dmktVHpiY2V6aUpSNDV3LXVla3BJS2psRUNETFVCbEJkYWZ4RUJfZzJiOGFyaDdDS1BuaHQ0Z3Q2V0QyX09tMWxUbEJqQnlJNDNqRm9LVndmN1JwNUtjams4TEZqUUlXVUVyMHZVT0dZNWtVYk1qZ1E?oc=5",
+   "published": "2026-12-08T20:00:00+00:00",
+   "title": "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm9paXFnaFZsVUJkeG9QTkE1UFRRcXJQeFliQVVUa29NUFYtQ2xBbVh3dmktVHpiY2V6aUpSNDV3LXVla3BJS2psRUNETFVCbEJkYWZ4RUJfZzJiOGFyaDdDS1BuaHQ0Z3Q2V0QyX09tMWxUbEJqQnlJNDNqRm9LVndmN1JwNUtjams4TEZqUUlXVUVyMHZVT0dZNWtVYk1qZ1E?oc=5",
+  "names": [],
+  "one_line": "Details were released for the weigh-in and broadcast schedule for the upcoming Tyson Fury versus Anthony Joshua fight.",
+  "recent": [
+   {
+    "published": "2026-12-08T20:00:00+00:00",
+    "source": "The Sun",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Sun"
+  ],
+  "title": "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE",
+  "topic": "Tyson Fury vs Anthony Joshua weigh-in",
+  "us": false
+ },
  "uber-driver-murder-vigil": {
   "alerted": null,
   "big_sent": false,
@@ -41040,7 +41335,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T19:19:24+00:00",
+  "brk_at": "2026-12-08T21:34:36+00:00",
   "brk_score": 15,
   "eff": 5,
   "first_seen": "2026-12-08T05:55:24+00:00",
@@ -41048,14 +41343,16 @@
    "Person suffers serious injuries after being struck by two vehicles in Waterford",
    "Pedestrian struck by two vehicles in Waterford seriously injured",
    "Pedestrian dies after being struck by 2 vehicles in Waterford",
-   "Waterford Pedestrian Hit by Two Vehicles on Rope Ferry Road, Rushed to Hospital"
+   "Waterford Pedestrian Hit by Two Vehicles on Rope Ferry Road, Rushed to Hospital",
+   "Pedestrian struck by two vehicles in Waterford dies",
+   "Man dies from being struck by two vehicles in Waterford, police confirm"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T19:19:24+00:00",
+  "last_seen": "2026-12-08T21:34:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEpyYWt4VUZXSmVzdkp6X3JVLWZrUlg5ZExSQ09CWXJGajBGZkRFOGRyQ1p0b2dVeU9EMmswMFlxQmVpclhMSnJ0NXNpVjI2UmVvdWZLLTJnZGMzN3FfVVJsYk1RS19oNFlRdjZGRFJ5dE14UDhlQlY3Znh5VWJzVmlSeFBWQThFZ3hST1NDRVNSaGlERmVXWTUzUXFPdFFZSTdhU3pZYnVYd1lj?oc=5",
-   "published": "2026-12-08T19:02:17+00:00",
-   "title": "Waterford Pedestrian Hit by Two Vehicles on Rope Ferry Road, Rushed to Hospital"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
+   "published": "2026-12-08T21:20:08+00:00",
+   "title": "Pedestrian struck by two vehicles in Waterford dies"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
   "names": [],
@@ -41069,6 +41366,11 @@
    {
     "published": "2026-12-08T19:02:17+00:00",
     "source": "Hoodline",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T21:20:08+00:00",
+    "source": "Hartford Courant",
     "trade": false
    }
   ],

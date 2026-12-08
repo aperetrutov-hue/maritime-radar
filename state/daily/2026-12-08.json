@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 129,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -28,6 +28,13 @@
    "time": "2026-12-08T11:05:02+00:00",
    "title": "Nakilat's LNG Carrier Suffers Damage in Arabian Gulf Incident",
    "topic": "LNG carrier damaged in Gulf"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU05iMG5CSmtIUy12M2xVMnlMU1p0R1FsaS1PRDdmVGpmUjRHR2FJb1lwdUlkQ09PNUdZeWJrNDhmWFBMVU52d2VwYUtIaFU3YkpwZ2RLX1RNR0ViRkFwUXN0aVA0QXpacUh5QlN2bW1RX1ZiUXA2MjVscjUybzhNTE5lcl9hQ2xFV1g5dS1wYmp3dW5xd2RCZ0tSdnJXVi1UOXViNGxBX01SN0h2U2Zkc01GeldLWFNQZm9sNnV3eURqMGllUHNORXh1a2Ywbm5mSmdWODFfRUhHWG9qT2N4TW9WYUpFdVgzQWFZRmhPQQ?oc=5",
+   "story": "portland-harbor-fishing-vessel-sinks",
+   "time": "2026-12-08T21:34:36+00:00",
+   "title": "Sunken fishing boat spills diesel into Portland Harbor",
+   "topic": "Fishing vessel sinks in Portland Harbor"
   }
  ],
  "blocked": [
@@ -2519,6 +2526,125 @@
    "score": 10,
    "story": "tempe-house-fire-rescue",
    "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "knoxville-tanker-truck-crash",
+   "title": "Lane closures to be in place for days after crash causes 3,000 gallon diesel spill in West Knox County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "austin-wildfire-protection-plan",
+   "title": "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-cruise-ship-rescues-multiple",
+   "title": "12 Months of U.S. Coast Guard Rescues",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "portland-harbor-fishing-vessel-sinks",
+   "title": "Sunken fishing boat spills diesel into Portland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ambassador-cruise-line-heathrow-flights",
+   "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "airbus-training-centre-belfast",
+   "title": "Airbus opens new on-site training centre in Belfast as it marks first anniversary",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dominica-cruise-ships-pier-listing",
+   "title": "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "american-cruise-lines-second-great-lakes-ship",
+   "title": "American Cruise Lines Adds Four Great Lakes Routes for 2028",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "contra-costa-tanker-truck-crash",
+   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "portland-harbor-fishing-vessel-sinks",
+   "title": "Sunken fishing vessel leaks diesel into Portland Harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "ship-sinks-off-ibiza-diesel",
+   "title": "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "waterford-pedestrian-struck-two-vehicles",
+   "title": "Pedestrian struck by two vehicles in Waterford dies",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-cruise-ship-rescues-multiple",
+   "title": "Coast Guard conducts over 10 cruise ship medevacs in past 60 days",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "candela-electric-ferry-mumbai",
+   "title": "Candela’s electric ferry takes off in Mumbai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "tyson-fury-anthony-joshua-weigh-in",
+   "title": "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "waterford-pedestrian-struck-two-vehicles",
+   "title": "Man dies from being struck by two vehicles in Waterford, police confirm",
    "us": true
   }
  ],
