@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 67,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -170,6 +170,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "LNG tanker catches fire following attack in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Lifting of sanctions on tankers linked to Iran, directly tied to geopolitical conflicts and Iran sanctions.",
+   "title": "US lifts sanctions on eight tankers linked to Iran"
+  },
+  {
+   "conf": 95,
+   "reason": "Seafarers refusing Red Sea voyages due to ongoing armed conflict and missile attacks in the region.",
+   "title": "Six Filipino seafarers to be repatriated after refusing Red Sea voyage"
   }
  ],
  "items": [
@@ -1523,6 +1533,48 @@
    "story": "turkey-cargo-ship-grounded-storm",
    "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pakistan-vehicle-ravine-crash",
+   "title": "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "kittery-dolphin-stranding",
+   "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "toronto-cop-charged-collision",
+   "title": "Toronto cop charged after man seriously injured in collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "rotterdam-port-hydrogen-fire-resumption",
+   "title": "Rotterdam port operations resume following hydrogen pipeline fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "lifeboat-safety-standards",
+   "title": "Raising the standard for lifeboat safety",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "smoky-mountains-cabin-getaway",
+   "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway",
+   "us": true
   }
  ],
  "morning_sent": true,

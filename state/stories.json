@@ -5616,7 +5616,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 168,
+    "hours": 169,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
@@ -5625,12 +5625,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 95,
+    "hours": 96,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.8,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 64150
+    "views": 64259
    }
   ]
  },
@@ -8758,12 +8758,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 88,
+    "hours": 89,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.1,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 162074
+    "views": 162121
    }
   ]
  },
@@ -13806,12 +13806,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 232,
+    "hours": 233,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 51.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 169654
+    "views": 169650
    }
   ]
  },
@@ -17804,12 +17804,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 214,
+    "hours": 215,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
-    "ratio": 15.8,
+    "ratio": 15.9,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 294884
+    "views": 295009
    }
   ]
  },
@@ -19542,6 +19542,41 @@
   "topic": "Lake Victoria Kisumu ferry delivery",
   "us": false
  },
+ "kittery-dolphin-stranding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T13:01:19+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "Dolphin dies after washing ashore in Kittery despite rescue efforts"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT21xODhuUFRTMXludmZnd29sby15OEZHWVp4SldKbmJadnl0Wm1sdDFGaWdMWkVqdlRUZ1l3dmtFU0FYNVJMek1ucUZ4QnI0V1pMRzJ5Mm50V1JYdUFXTng3TnFnejZja3BHRnZjdm1TWFRXVHhscFFWbDlSdVZHQXF2N2txbmk5cE5mZURRYk5qajBiOTlXaEZfOEp2TmMxZGc0ZXdNejdid0Voc3REUWlUa1Z2YzdZNGNWS2FpUmczaUhzR3dTSmg2REJ4dV9TVVBsZ3VlZ25zaHZPdWxCUmI0WWd0dG8?oc=5",
+   "published": "2026-12-08T12:33:45+00:00",
+   "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT21xODhuUFRTMXludmZnd29sby15OEZHWVp4SldKbmJadnl0Wm1sdDFGaWdMWkVqdlRUZ1l3dmtFU0FYNVJMek1ucUZ4QnI0V1pMRzJ5Mm50V1JYdUFXTng3TnFnejZja3BHRnZjdm1TWFRXVHhscFFWbDlSdVZHQXF2N2txbmk5cE5mZURRYk5qajBiOTlXaEZfOEp2TmMxZGc0ZXdNejdid0Voc3REUWlUa1Z2YzdZNGNWS2FpUmczaUhzR3dTSmg2REJ4dV9TVVBsZ3VlZ25zaHZPdWxCUmI0WWd0dG8?oc=5",
+  "names": [],
+  "one_line": "A dolphin died after washing ashore in Kittery, Maine, despite rescue efforts.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:33:45+00:00",
+    "source": "WGME",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WGME"
+  ],
+  "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts",
+  "topic": "Dolphin strands in Kittery",
+  "us": true
+ },
  "klamath-river-salmon-rebound": {
   "alerted": null,
   "big_sent": false,
@@ -20329,6 +20364,39 @@
   ],
   "title": "The Missing Link in Lifeboat Safety",
   "topic": "Lifeboat safety standards and davit parts",
+  "us": false
+ },
+ "lifeboat-safety-standards": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "Raising the standard for lifeboat safety"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwUlA3UG9ESUY0Vl9FTjR3TEhtTkFMeDhVXzk1a1ZOWFExck1MSHdjd2MtQzBXN3FmVTFQeUk3MmFmSG9IcXFOLWt4SG5maWlfcTVsQlNsc1I3ZTJodzlBQnNILTZMTXY5RW95ZzFKUDA3UQ?oc=5",
+   "published": "2026-12-08T11:03:37+00:00",
+   "title": "Raising the standard for lifeboat safety"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwUlA3UG9ESUY0Vl9FTjR3TEhtTkFMeDhVXzk1a1ZOWFExck1MSHdjd2MtQzBXN3FmVTFQeUk3MmFmSG9IcXFOLWt4SG5maWlfcTVsQlNsc1I3ZTJodzlBQnNILTZMTXY5RW95ZzFKUDA3UQ?oc=5",
+  "names": [],
+  "one_line": "An overview of initiatives and standards aimed at improving marine lifeboat safety.",
+  "recent": [
+   {
+    "published": "2026-12-08T11:03:37+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Raising the standard for lifeboat safety",
+  "topic": "Raising lifeboat safety standards",
   "us": false
  },
  "lily-jean-wreckage-divers": {
@@ -26859,6 +26927,41 @@
   "topic": "Puna road traffic collision",
   "us": true
  },
+ "pakistan-vehicle-ravine-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T13:01:19+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVFiUThnUlNtNURvbGRMbjJkTnhyWXQyT21yR2k3QVo3aVlIX19yc1o4QWRjUFNNcXRBbTBYZFJRWC1qenNoekZ3eWxqOEFhR3k0d1VWVmxjRU1keWdzQzFhTHFNZnlTN1h5RERRVW5lcUV1M3dtT2NXUXEtYWRJZlRTSk1sdVpNZWROenEyeUtodmlpek5reTJUanc4aU1xTWJTU1pkR3RvNE9RUUJsR29EeVJKNmxLMlNLR0pVRU1Cb3U0M2M4?oc=5",
+   "published": "2026-12-08T07:46:00+00:00",
+   "title": "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVFiUThnUlNtNURvbGRMbjJkTnhyWXQyT21yR2k3QVo3aVlIX19yc1o4QWRjUFNNcXRBbTBYZFJRWC1qenNoekZ3eWxqOEFhR3k0d1VWVmxjRU1keWdzQzFhTHFNZnlTN1h5RERRVW5lcUV1M3dtT2NXUXEtYWRJZlRTSk1sdVpNZWROenEyeUtodmlpek5reTJUanc4aU1xTWJTU1pkR3RvNE9RUUJsR29EeVJKNmxLMlNLR0pVRU1Cb3U0M2M4?oc=5",
+  "names": [],
+  "one_line": "At least nine people were killed when a vehicle plunged into a ravine in Khyber Pakhtunkhwa, Pakistan.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:46:00+00:00",
+    "source": "IANS LIVE",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "IANS LIVE"
+  ],
+  "title": "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa",
+  "topic": "Pakistan vehicle ravine crash",
+  "us": false
+ },
  "palawan-boat-capsized-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -30011,6 +30114,39 @@
   "topic": "Oil spill criminal investigation in Rostock",
   "us": false
  },
+ "rotterdam-port-hydrogen-fire-resumption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "Rotterdam port operations resume following hydrogen pipeline fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1RFcGhyT0lwREllNGVsSzhjcU9XeVBndDlzNHN5T3Y5em9WbVRQelNYMHozbHhWaUljWEUzbk1lNWgwM29WOVhKY0R5dWlhbmtEN0Y3cWpjNnBSc2EtUWc3aE5wZFBSd1VQeTNMN2swMTY3RWNEbE9BaUtod2ttaXkzc191R1Nhd0l6aklFX1hwMlE?oc=5",
+   "published": "2026-12-08T12:27:09+00:00",
+   "title": "Rotterdam port operations resume following hydrogen pipeline fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1RFcGhyT0lwREllNGVsSzhjcU9XeVBndDlzNHN5T3Y5em9WbVRQelNYMHozbHhWaUljWEUzbk1lNWgwM29WOVhKY0R5dWlhbmtEN0Y3cWpjNnBSc2EtUWc3aE5wZFBSd1VQeTNMN2swMTY3RWNEbE9BaUtod2ttaXkzc191R1Nhd0l6aklFX1hwMlE?oc=5",
+  "names": [],
+  "one_line": "Port operations have resumed in Rotterdam following a hydrogen pipeline fire.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:27:09+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Rotterdam port operations resume following hydrogen pipeline fire",
+  "topic": "Rotterdam port hydrogen fire",
+  "us": false
+ },
  "rousouli-musical-decline": {
   "alerted": null,
   "big_sent": false,
@@ -30260,12 +30396,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 159,
+    "hours": 160,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.9,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 142462
+    "views": 142498
    }
   ]
  },
@@ -32522,6 +32658,39 @@
   "title": "OPP investigating fatal crash west of Smiths Falls",
   "topic": "Fatal crash west of Smiths Falls",
   "us": false
+ },
+ "smoky-mountains-cabin-getaway": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://cruiseradio.net/smoky-mountains-cabin-getaway/",
+   "published": "2026-12-08T12:58:28+00:00",
+   "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway"
+  },
+  "link": "https://cruiseradio.net/smoky-mountains-cabin-getaway/",
+  "names": [],
+  "one_line": "A guide on how to choose a cabin and plan a calmer getaway in the Smoky Mountains.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:58:28+00:00",
+    "source": "Cruise Radio",
+    "trade": true
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Cruise Radio"
+  ],
+  "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway",
+  "topic": "Smoky Mountains cabin getaway",
+  "us": true
  },
  "smr-fuel-testing-dutch-reactor": {
   "alerted": null,
@@ -35729,6 +35898,41 @@
   "topic": "Tofino missing diver search called off",
   "us": false
  },
+ "toronto-cop-charged-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T13:01:19+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-08T13:01:19+00:00",
+  "headlines": [
+   "Toronto cop charged after man seriously injured in collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:01:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOENicmlxcmVaYi1WMm1PU2JDZ2x4ZDBVTDY5aExjdS15SlgxeVNWS1FyUG9oNGh6YmhWREtyR3pqNTJ2RlFabGxwR0d3SkNkWEdRdGtzMzEyTE91Qms1ODljclF1aVJJTWFOVXFsZkE2cWdER1JFNzRway0wajhwS21kUGNDT09uU19CTTRhVmY4aDZ2cjZHR0N0N3hfSFlVaVBuTEt6ME1fSjBFdWhmOHZ2TGxYc2hjNjRYVmxnbnd1dGxLYmJz?oc=5",
+   "published": "2026-12-08T12:04:14+00:00",
+   "title": "Toronto cop charged after man seriously injured in collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOENicmlxcmVaYi1WMm1PU2JDZ2x4ZDBVTDY5aExjdS15SlgxeVNWS1FyUG9oNGh6YmhWREtyR3pqNTJ2RlFabGxwR0d3SkNkWEdRdGtzMzEyTE91Qms1ODljclF1aVJJTWFOVXFsZkE2cWdER1JFNzRway0wajhwS21kUGNDT09uU19CTTRhVmY4aDZ2cjZHR0N0N3hfSFlVaVBuTEt6ME1fSjBFdWhmOHZ2TGxYc2hjNjRYVmxnbnd1dGxLYmJz?oc=5",
+  "names": [],
+  "one_line": "A Toronto police officer has been charged after a man was seriously injured in a traffic collision.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:04:14+00:00",
+    "source": "TorontoToday.ca",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "TorontoToday.ca"
+  ],
+  "title": "Toronto cop charged after man seriously injured in collision",
+  "topic": "Toronto officer charged collision",
+  "us": false
+ },
  "toronto-first-electric-ferry": {
   "alerted": null,
   "big_sent": false,
@@ -38114,12 +38318,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 61,
+    "hours": 62,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 5.8,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 25881
+    "views": 25930
    }
   ]
  },
@@ -40143,12 +40347,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 70,
+    "hours": 71,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 4.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 81973
+    "views": 82146
    }
   ]
  },
@@ -40177,12 +40381,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 71,
+    "hours": 72,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 12.1,
+    "ratio": 12.2,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 39965
+    "views": 40168
    }
   ]
  },
@@ -40208,16 +40412,16 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 22,
+    "hours": 23,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 72069
+    "views": 73254
    },
    {
     "channel": "Unreal Zone",
-    "hours": 46,
+    "hours": 47,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.6,
@@ -40263,30 +40467,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 166,
+    "hours": 167,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 7.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 130231
+    "views": 130481
    },
    {
     "channel": "Unreal Zone",
-    "hours": 118,
+    "hours": 119,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 63303
+    "views": 63378
    },
    {
     "channel": "Unreal Zone",
-    "hours": 93,
+    "hours": 94,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 36739
+    "views": 36876
    }
   ]
  },
@@ -40312,12 +40516,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 138,
+    "hours": 139,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 5.0,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 239697
+    "views": 240745
    }
   ]
  },
