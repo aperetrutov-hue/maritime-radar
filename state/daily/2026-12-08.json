@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -521,6 +521,27 @@
    "score": 0,
    "story": "varthur-gunjur-road-accidents",
    "title": "Varthur-Gunjur road turns into highway to hell with accidents on the rise",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lofoten-orca-encounter",
+   "title": "TURN UP THE VOLUME! 🔊 This might just be the most insane orca encounter I’ve ever had in Lofoten. No edits, no cuts, no music, just pure, wild magic. #UnpopularOpinion #FirstVideoChallenge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Cruise Ship Volendam Runs Aground and Is Refloated After 24 Hours in the Amazon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-maa-vizag-museum",
+   "title": "Abandoned cargo ship in Vizag set for new lease of life as maritime museum; MV Maa may open to visitors d",
    "us": false
   }
  ],
