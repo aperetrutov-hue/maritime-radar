@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -155,6 +155,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Strait of Hormuz disruptions delay Qatar’s LNG expansion plans"
+  },
+  {
+   "conf": 70,
+   "reason": "Nuclear aircraft carrier powering naval base involves military operations.",
+   "title": "Nuclear Aircraft Carrier Powers U.S. Naval Base ᐉ News from Fakti.bg"
+  },
+  {
+   "conf": 85,
+   "reason": "Freedom of navigation initiatives are directly tied to ongoing security conflicts in the Middle East region.",
+   "title": "Greece and Bahrain launch UN group to safeguard freedom of navigation"
   }
  ],
  "items": [
@@ -1445,6 +1455,62 @@
    "story": "palm-desert-fire-station",
    "title": "Palm Desert opens new fire station",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "miami-hot-car-infant-death",
+   "title": "Experts discuss prevention after baby girl found dead in hot car in North Miami Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "northern-ireland-whiskey-revival",
+   "title": "In Belfast, whiskey lovers can sip modern spirits and a ‘life-changing’ cocktail that costs 1,000 pounds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dolphin-fisher-lng-tanker-delivery",
+   "title": "James Fisher takes delivery of final LNG dual-fuel tanker in series",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "hydraulic-suspension-boat",
+   "title": "Hydraulic Suspension Boat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "corazul-cancels-brazil-cruise-season",
+   "title": "Corazul Cancels Remainder of Cruise Season in Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "jharkhand-road-safety-measures",
+   "title": "Over 30 killed in 10 days, Jharkhand steps up measures for road safety",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "britannia-pi-onboard-electrical-safety",
+   "title": "Britannia P&I Club: Fatal electrocution exposes gaps in onboard electrical safety",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "island-evolution-sea-trials",
+   "title": "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
+   "us": false
   }
  ],
  "morning_sent": true,
