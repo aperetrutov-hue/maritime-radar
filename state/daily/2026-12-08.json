@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -634,6 +634,13 @@
    "story": "south-florida-heat-weather",
    "title": "South Florida has seen record high heat for this time of year, but could some cool air be coming in?",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "four-crew-members-rescued-mindoro",
+   "title": "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast",
+   "us": false
   }
  ],
  "morning_sent": false,
