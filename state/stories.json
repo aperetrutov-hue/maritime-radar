@@ -6743,19 +6743,19 @@
   "eff": 30,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "A video captured the U.S. Coast Guard (USCG) response to an emergency on a cruise ship in the waters off of Miami.",
-   "Video shows medical evacuation of cruise ship passenger near Miami",
    "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
    "Video shows air rescue of cruise ship passenger near Miami",
    "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida",
-   "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico"
+   "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico",
+   "57-Year-Old Crew Member Airlifted From Cunard Ship Near Puerto Rico",
+   "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-07T19:35:26+00:00",
+  "last_seen": "2026-12-08T01:33:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkszcXZndy1ObHpvUldManFhblRqYzVhal9ES0N3UThwNVY4V0d5U2MzYzdXNHVkNjE4U3p3ZXBWT2s1eU1oNVRVSUNYNEFhbHZ0cmltN0VzZTJNcTdWaXp1OHEtOU03MlVEQTF3OWVNMzl0Yk85WjBBSmRiTG5lZVhLYWNVWS1tclZrcFlhTTFad3lWZ01pQXIzZjJTNE05X2JFQVN3SmFnVUhra2w0anA5NHNSeE11WUFXM094cHJGZFpuTFlmdHQ0bW9QTU5K?oc=5",
-   "published": "2026-12-07T19:30:35+00:00",
-   "title": "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmNIc1haTlJnUjZfdi1sd1RZRU9pVlNUUnJtLXpTV2hMVGpONU5HMDdBdmlFSEo1NHRJLXgwbDI5MVNGX2ZnY285SkRoS2Y4MDlrNlNKOGNCMW44bzRJdDJ1U1lMcXYzdWY2VHhVNngyUWJHR2J5NXhSbFl0cEF4VGZZOEFfaTBzWnlXckFyd2U?oc=5",
+   "published": "2026-12-08T01:16:00+00:00",
+   "title": "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -6764,38 +6764,18 @@
   "one_line": "Video shows the air rescue of a cruise ship passenger near Miami by the Coast Guard.",
   "recent": [
    {
-    "published": "2026-12-07T12:23:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T13:28:32+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T13:17:43+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T13:30:01+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T13:17:43+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T12:16:16+00:00",
-    "source": "Cruise Addicts",
-    "trade": false
-   },
-   {
     "published": "2026-12-07T19:30:35+00:00",
     "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T01:03:21+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   },
+   {
+    "published": "2026-12-08T01:16:00+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
@@ -6806,7 +6786,9 @@
    "NBC 6 South Florida",
    "NewsBreak: Local News & Alerts",
    "Cruise Addicts",
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "Cruise Hive",
+   "Wisevoter"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -20481,6 +20463,39 @@
   "topic": "Car crashes into canal",
   "us": true
  },
+ "miami-hot-car-infant-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T01:33:06+00:00",
+  "headlines": [
+   "3-month-old girl found dead in a hot car in North Miami Beach, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T01:33:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEwwSl9IQ2VYcXU3QVIwYk5Ed3pGbTNReXVlUG1hazFvWTB0YXNQSmhMQzB4ZVBCeGdoUWdwS2FrdnpVMURrZFpTLTFIZzFRTHBaLUg3RThZdGtsQU5zMkxQSF92QncybEhsRlZ0clhQaDRkbVdmZzRYX1NOOGJWMVI3Z0JTYWVuWmU5UVNGQWI5ZVRjV1dUV1RhbmpKeS1neHdtc1hUdVFXM2NpM3c?oc=5",
+   "published": "2026-12-08T00:50:00+00:00",
+   "title": "3-month-old girl found dead in a hot car in North Miami Beach, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEwwSl9IQ2VYcXU3QVIwYk5Ed3pGbTNReXVlUG1hazFvWTB0YXNQSmhMQzB4ZVBCeGdoUWdwS2FrdnpVMURrZFpTLTFIZzFRTHBaLUg3RThZdGtsQU5zMkxQSF92QncybEhsRlZ0clhQaDRkbVdmZzRYX1NOOGJWMVI3Z0JTYWVuWmU5UVNGQWI5ZVRjV1dUV1RhbmpKeS1neHdtc1hUdVFXM2NpM3c?oc=5",
+  "names": [],
+  "one_line": "A three-month-old girl was found dead in a hot car in North Miami Beach.",
+  "recent": [
+   {
+    "published": "2026-12-08T00:50:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "3-month-old girl found dead in a hot car in North Miami Beach, police say",
+  "topic": "Infant hot car death",
+  "us": true
+ },
  "miami-store-clerk-assault": {
   "alerted": null,
   "big_sent": false,
@@ -20950,20 +20965,20 @@
   "eff": 77,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one case",
-   "Major violent gang takedown; attorneys meet with judge after riverboat collision",
    "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one court",
    "Attorneys meet with judge after riverboat collision",
    "Judge Consolidates Riverboat Crash Lawsuits",
-   "Fuel, sewage removed from riverboat-tanker crash site"
+   "Fuel, sewage removed from riverboat-tanker crash site",
+   "Lawsuits in Mississippi River tanker crash consolidated under one court",
+   "Fuel removed from American Heritage riverboat following Mississippi River crash"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-07T22:39:18+00:00",
+  "last_seen": "2026-12-08T01:33:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREROdTBGOXpaaEo3anNzMzdZYzljVXZkNHdDNjNoSXctOTdXQnVWNXdfb1BCQkIwRWlaazhKLW8wLUJiaWdscDlheFF6OWZDVk83ZC1xU25DZEZxcThRS0poanNpVld0eWJYajZidXFpSTZJN18zMHI3dmpCMzZCSWRsRnhkMmhPN0JuZkZQMzlwNW1tZ0xGSG5uVzJrRkVYZXJrWXVpZGJ6RWtoQUc2c1BoQ0NPdEZBWXhIeVlBTlF3NHVPWE5pX0Y2LVZBdC00aW9heEstdjVmSVJ2LThONTN2TXZEWF8xSkdreVBSU2dYclh5?oc=5",
-   "published": "2026-12-07T22:03:22+00:00",
-   "title": "Fuel, sewage removed from riverboat-tanker crash site"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWC1TeVBhVzJmdzRPVlM0YlBQRVFjZ3l6ZC1WNVY0QjdPWEVTcXExbjBrLS12ZjcyckRDNVAxaDVwN0ZWV1Znem5jbEJwRGFGYUhwZkNBc1NELTNZX1hySjZzeUNQdWpsSHlCdzU4c2RGT1k0MklqdDJVN2RldEppbDYwcHkzUGh5RVZlUWZEdzYzaG9QbjBqZg?oc=5",
+   "published": "2026-12-08T00:06:00+00:00",
+   "title": "Lawsuits in Mississippi River tanker crash consolidated under one court"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -21002,6 +21017,16 @@
     "published": "2026-12-07T22:03:22+00:00",
     "source": "WWLTV.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T00:06:00+00:00",
+    "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T21:51:50+00:00",
+    "source": "WGNO",
+    "trade": false
    }
   ],
   "score": 100,
@@ -21015,7 +21040,9 @@
    "AFP.com",
    "WDSU",
    "WWLTV.com",
-   "Wisevoter"
+   "Wisevoter",
+   "Yahoo",
+   "WGNO"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -22062,6 +22089,39 @@
   ],
   "title": "MSC World Asia named in Le Havre ahead of Mediterranean debut",
   "topic": "MSC World Asia named in Le Havre",
+  "us": false
+ },
+ "msc-world-europa-antigua-route": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T01:33:06+00:00",
+  "headlines": [
+   "MSC World Europa to Return to Antigua Every Two Weeks After Inaugural Call"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T01:33:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk9EV3dGenlkeG9CcU85bVhPMWFkSjIxS1pqamgtbTJLaVRQTk4xbUtFLWd2el9rY2hya05ISjhkOS1mbE9rcXNrNXlPZ2dzSVNjSS10TUo5ZHdIS2N4WVA3Q1JCUks4WFlNaTluY3FUR1RCRUZZVzhjT2ZpM3Y1eU4waTFKdmplNDRWdnQtQVFxcm5Oa0tkelFETm43d0ZiODZvVHloRFVsQQ?oc=5",
+   "published": "2026-12-08T01:14:13+00:00",
+   "title": "MSC World Europa to Return to Antigua Every Two Weeks After Inaugural Call"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk9EV3dGenlkeG9CcU85bVhPMWFkSjIxS1pqamgtbTJLaVRQTk4xbUtFLWd2el9rY2hya05ISjhkOS1mbE9rcXNrNXlPZ2dzSVNjSS10TUo5ZHdIS2N4WVA3Q1JCUks4WFlNaTluY3FUR1RCRUZZVzhjT2ZpM3Y1eU4waTFKdmplNDRWdnQtQVFxcm5Oa0tkelFETm43d0ZiODZvVHloRFVsQQ?oc=5",
+  "names": [],
+  "one_line": "The MSC World Europa is scheduled to return to Antigua every two weeks following its inaugural call.",
+  "recent": [
+   {
+    "published": "2026-12-08T01:14:13+00:00",
+    "source": "Antigua News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Antigua News"
+  ],
+  "title": "MSC World Europa to Return to Antigua Every Two Weeks After Inaugural Call",
+  "topic": "MSC World Europa Antigua calls",
   "us": false
  },
  "msc-world-europa-tenerife": {
@@ -35418,21 +35478,36 @@
   "breaking": false,
   "eff": 82,
   "first_seen": "2026-12-07T06:38:29+00:00",
-  "headlines": [],
-  "hot": null,
+  "headlines": [
+   "USS Lexington Museum Names 10 Millionth Visitor"
+  ],
+  "hot": "uss-lexington-corpus-christi-museum",
   "kind": "past_story",
-  "last_seen": "2026-12-07T06:38:29+00:00",
+  "last_seen": "2026-12-08T01:33:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnRhdVdQdGZRU2UzSk1kSWQ1eUdhVkNtSFMzdFl1UlJPLVVWell1UmdxVVY0V3VBazh6ZHlkallRYzNQMlFhSFBFLXhaQzdQaXRMR3FNZDBoQXFGWkt4dXVrMTRzRy14UnFScVZVODdfZnhCS3I1Y052YVJuekViOFFfMWE0QVNBWmIyblVfTDlYVkNjMXhhY2dHS2FCZFVUdG44?oc=5",
+   "published": "2026-12-08T00:24:00+00:00",
+   "title": "USS Lexington Museum Names 10 Millionth Visitor"
+  },
   "link": "https://youtu.be/lMaCNSktG90",
   "names": [
    "USS Lexington"
   ],
   "one_line": "USS Lexington was intentionally grounded in Corpus Christi Bay to become a museum ship.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-08T00:24:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
   "score": 82,
-  "sources": [],
+  "sources": [
+   "Wisevoter"
+  ],
   "title": "Why Is USS Lexington Sitting on the Seabed?",
   "topic": "USS Lexington aircraft carrier museum",
-  "us": false,
+  "us": true,
   "yt": [
    {
     "channel": "Final Berth",
