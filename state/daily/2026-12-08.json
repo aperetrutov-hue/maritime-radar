@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 71,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -185,6 +185,26 @@
    "conf": 85,
    "reason": "Attack on an LNG tanker off the coast of Oman in a high-risk security zone",
    "title": "Fire Reported Aboard LNG Tanker After Being Hit Off Oman’s Coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG Tanker Catches Fire After Projectile Strike In Strait Of Hormuz As Second Tanker Is Hit"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Malaysia’s First Littoral Combat Ship May Join Navy Without Missiles After Norway Cancels Export Licence"
+  },
+  {
+   "conf": 90,
+   "reason": "Cruise voyage cancelled due to geopolitical tensions and conflict risks in the Middle East.",
+   "title": "Cruise line cancels voyage due to tensions in Middle East"
+  },
+  {
+   "conf": 95,
+   "reason": "International naval group formed in response to attacks on commercial ships in conflict zones.",
+   "title": "India Joins Bahrain And Greece-Led UN Group For Freedom Of Navigation Amid Attacks On Ships"
   }
  ],
  "items": [
@@ -1586,6 +1606,34 @@
    "score": 65,
    "story": "kilyos-second-cargo-ship-grounded",
    "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-arkansas-sea-trials",
+   "title": "US Navy’s 7,900-Ton Nuclear Attack Submarine USS Arkansas Completes Initial Sea Trials",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "hydrogen-fire-maasvlakte-apmt",
+   "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
    "us": false
   }
  ],
