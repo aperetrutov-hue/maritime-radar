@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 86,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -1795,6 +1795,34 @@
    "story": "transnet-port-operations-cyberattack",
    "title": "Transnet moves to restore port operations following cyberattack",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter’s widow questions cruise ship’s response to disappearance",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "gilbert-seaplane-emergency-landing",
+   "title": "Pilot behind emergency landing in Gilbert speaks with 12News",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
+   "us": true
   }
  ],
  "morning_sent": true,
