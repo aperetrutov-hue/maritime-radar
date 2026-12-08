@@ -1,5 +1,5 @@
 {
- "ai_calls": 121,
+ "ai_calls": 122,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -2449,6 +2449,13 @@
    "score": 50,
    "story": "ransomware-attacks-shipping-ports-surge",
    "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "buchanan-county-head-on-collision",
+   "title": "Jesup man killed, three injured in Buchanan County head-on collision",
    "us": true
   }
  ],
