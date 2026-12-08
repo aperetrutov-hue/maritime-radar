@@ -4104,6 +4104,41 @@
   "topic": "Broward man accused of killing father",
   "us": true
  },
+ "broward-pompano-beach-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T15:26:32+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T15:26:32+00:00",
+  "headlines": [
+   "Man killed in Pompano Beach shooting, Broward Sheriff's Office says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T15:26:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVRZQ1RKWlNMODg2VUR5UDNpakdPanl5QTdZMFdaZU1mRmVGMUpZNHJ3S2MzcVQ4ZndMM1V4Tkpob3BIWkJmQy03Q2dBZzEwcXBQeHBBZkFQc2pqb2NUVTl0ZExYVVZWZjhLd0s4VVUxM1k2Q3RnT3dQdVVZQzctMkFxWEhkempmanR1Y1Rna1ZmZFZFWTRaaWJ5UFZRRnZRN0Y3OA?oc=5",
+   "published": "2026-12-08T12:42:00+00:00",
+   "title": "Man killed in Pompano Beach shooting, Broward Sheriff's Office says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVRZQ1RKWlNMODg2VUR5UDNpakdPanl5QTdZMFdaZU1mRmVGMUpZNHJ3S2MzcVQ4ZndMM1V4Tkpob3BIWkJmQy03Q2dBZzEwcXBQeHBBZkFQc2pqb2NUVTl0ZExYVVZWZjhLd0s4VVUxM1k2Q3RnT3dQdVVZQzctMkFxWEhkempmanR1Y1Rna1ZmZFZFWTRaaWJ5UFZRRnZRN0Y3OA?oc=5",
+  "names": [],
+  "one_line": "A man was killed in a shooting in Pompano Beach, according to the Broward Sheriff's Office.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:42:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Man killed in Pompano Beach shooting, Broward Sheriff's Office says",
+  "topic": "Pompano Beach fatal shooting",
+  "us": true
+ },
  "brownsville-woman-shot": {
   "alerted": null,
   "big_sent": false,
@@ -5870,6 +5905,33 @@
   ],
   "title": "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing",
   "topic": "Iranian cargo ship sinks in Caspian Sea",
+  "us": false
+ },
+ "castillo-de-bellver-tanker-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T15:26:32+00:00",
+  "headlines": [
+   "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T15:26:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0JiUDltMGRCdU5zWEJ1UzhieGpPLWRhYWsyTmxtTF9IdEVOTl8tUDJndTRWdGVaUWo4SlY2aUs2N0JuV0VDRlplSFBGbGtMTjcyQ2tIS0dlN296RUxKMVotRUY0WlhGZ2liMUdZQVd2X2lUeGdaZmhVYVdZMXZfNWRzSUw1YmJISG9VWEoxVGpnOWNMN1Fac2NuQQ?oc=5",
+   "published": "2026-12-07T17:39:27+00:00",
+   "title": "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0JiUDltMGRCdU5zWEJ1UzhieGpPLWRhYWsyTmxtTF9IdEVOTl8tUDJndTRWdGVaUWo4SlY2aUs2N0JuV0VDRlplSFBGbGtMTjcyQ2tIS0dlN296RUxKMVotRUY0WlhGZ2liMUdZQVd2X2lUeGdaZmhVYVdZMXZfNWRzSUw1YmJISG9VWEoxVGpnOWNMN1Fac2NuQQ?oc=5",
+  "names": [],
+  "one_line": "An article looks back at the disaster of the oil tanker Castillo de Bellver 35 years later.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later",
+  "topic": "Castillo de Bellver oil tanker disaster",
   "us": false
  },
  "cavitation-damage-ship-rudder": {
@@ -19887,18 +19949,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T14:18:40+00:00",
+  "brk_at": "2026-12-08T15:26:32+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-08T14:18:40+00:00",
   "headlines": [
-   "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says"
+   "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
+   "Emergency crews respond after West Knox County crash leaves tanker overturned"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
+  "last_seen": "2026-12-08T15:26:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajhkTGJKVTZFN2xobHIxdkxaakNKaTh6d1hqeklmZ2xBNUd3TFZfRG1xZk1EWVNKZ013eERUTlVwRGtzZmQydmJ5RE1fai0xaWZuZVh6U21yYWRTX3NvQTJ1TGRMLWZNQjZVek1rZ2F5UFRFdDMwcGNPT21tcW83NE9OQ2dfZEZXUXE2WGlONHg4OVpvWTA0NnNfMXBoOTd0WUxLVzh6b1BxYVNi?oc=5",
-   "published": "2026-12-08T14:04:00+00:00",
-   "title": "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1VPSmdJSzFPYVlKRTVyTzJGel93Y0lEazFDZDY5bDVIQUVwYXJySmw5NnhXa0ZDMXF5RzM0ZVZXYjdRN3M2TmppOWV3WFo1aEZkaTdVTExNdGNPR1lXb29JYVE3NjJFVEhFT3dGTUcxMEQ1U3pYcWxmanM5M0JoYUNseUF6ekpYSG55MdIBkgFBVV95cUxOZ05QMVM2LUtrd0tHOU5RcFdlVDZ3YnhkSjdDbHVDbTYzaHZ2N29FaGFMRFdxMjNVWTZDbllRUlNfSUhuU0p4S0I5ZUprbnhrZkd3WkJQbUVJY1VsMjRLclJQRFNiOEd3ZmN1TGhEdXU2Q3ItVE5pXzY4eDdtWHA3cGc3c2F0bU11bXhiVC1mamxRQQ?oc=5",
+   "published": "2026-12-08T14:09:55+00:00",
+   "title": "Emergency crews respond after West Knox County crash leaves tanker overturned"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajhkTGJKVTZFN2xobHIxdkxaakNKaTh6d1hqeklmZ2xBNUd3TFZfRG1xZk1EWVNKZ013eERUTlVwRGtzZmQydmJ5RE1fai0xaWZuZVh6U21yYWRTX3NvQTJ1TGRMLWZNQjZVek1rZ2F5UFRFdDMwcGNPT21tcW83NE9OQ2dfZEZXUXE2WGlONHg4OVpvWTA0NnNfMXBoOTd0WUxLVzh6b1BxYVNi?oc=5",
   "names": [],
@@ -19908,11 +19971,17 @@
     "published": "2026-12-08T14:04:00+00:00",
     "source": "WVLT",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T14:09:55+00:00",
+    "source": "WATE 6 On Your Side",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "WVLT"
+   "WVLT",
+   "WATE 6 On Your Side"
   ],
   "title": "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
   "topic": "Car and tanker truck crash",
@@ -31694,36 +31763,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T14:57:24+00:00",
-  "brk_score": 35,
+  "brk_at": "2026-12-08T15:26:32+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-08T14:57:24+00:00",
   "headlines": [
-   "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs"
+   "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs",
+   "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T14:57:24+00:00",
+  "last_seen": "2026-12-08T15:26:32+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
-   "published": "2026-12-08T14:57:24+00:00",
-   "title": "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs"
+   "published": "2026-12-08T15:26:32+00:00",
+   "title": "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs"
   },
   "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
   "names": [
    "Scenic Eclipse"
   ],
-  "one_line": "The luxury yacht Scenic Eclipse canceled an Antarctic voyage due to necessary Azipod propulsion unit repairs.",
+  "one_line": "Scenic Eclipse canceled an Antarctic cruise due to propulsion repairs.",
   "recent": [
    {
     "published": "2026-12-08T14:57:24+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T15:26:32+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 45,
   "sources": [
    "CruiseMapper cruise news"
   ],
-  "title": "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs",
+  "title": "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs",
   "topic": "Scenic Eclipse propulsion repair",
   "us": true
  },
@@ -32154,6 +32229,39 @@
   ],
   "title": "Shakti Pumps Launches Liquid Ring Vacuum Pump At Plastpack 2026, Showcases Motors & Drives For Plastics",
   "topic": "Shakti Pumps product launch",
+  "us": false
+ },
+ "sharjah-police-al-seeb-submersible": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T15:26:32+00:00",
+  "headlines": [
+   "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T15:26:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnNFMlVKUndPNjZkMVNNMEExNTNhX0RsVTdoalNBRlpLS3M0aHVyNE9scnlZQVpSQ3RMNlJnTzdmWG4yV2U5djVjMXNFMDBZSFRXNndBVFhsSVF1cjh5MU9wY0c0MXFBc0RhLTc5dWRvZXhLYjNtOTZkcmkzMTZQSnliT2Y2VzdNUG1OaWw3b1hCT21ZR09ISm1RWXBUNUVH?oc=5",
+   "published": "2026-12-08T15:19:49+00:00",
+   "title": "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnNFMlVKUndPNjZkMVNNMEExNTNhX0RsVTdoalNBRlpLS3M0aHVyNE9scnlZQVpSQ3RMNlJnTzdmWG4yV2U5djVjMXNFMDBZSFRXNndBVFhsSVF1cjh5MU9wY0c0MXFBc0RhLTc5dWRvZXhLYjNtOTZkcmkzMTZQSnliT2Y2VzdNUG1OaWw3b1hCT21ZR09ISm1RWXBUNUVH?oc=5",
+  "names": [],
+  "one_line": "Sharjah Police unveiled the 'Al Seeb' robotic submersible at GITEX.",
+  "recent": [
+   {
+    "published": "2026-12-08T15:19:49+00:00",
+    "source": "Gulf Today",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Gulf Today"
+  ],
+  "title": "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX",
+  "topic": "Sharjah Police robotic submersible",
   "us": false
  },
  "sharks-stormers-durban-rematch": {
@@ -39611,35 +39719,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T05:55:24+00:00",
-  "brk_score": 5,
+  "brk_at": "2026-12-08T15:26:32+00:00",
+  "brk_score": 15,
   "eff": 5,
   "first_seen": "2026-12-08T05:55:24+00:00",
   "headlines": [
-   "Person suffers serious injuries after being struck by two vehicles in Waterford"
+   "Person suffers serious injuries after being struck by two vehicles in Waterford",
+   "Pedestrian struck by two vehicles in Waterford seriously injured"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T05:55:24+00:00",
+  "last_seen": "2026-12-08T15:26:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzBjUnk0bGdnVjFlUC1yajY5M09wNnNvajg2cklaVEhvQ1NzejJwZHlfd2VLalBTUXpUdlpmU0VWWW90dlNOdkZsUDBtajBuY3BfS25tT0RwaHNSTEJBSGlhcTgyeU9PRGFYZ3BmOElXLWNBZFR0NHkzR050MGxyLU1pMFFWdXhiX2pFR29OdnBwMThRdFBN?oc=5",
-   "published": "2026-12-07T23:26:00+00:00",
-   "title": "Person suffers serious injuries after being struck by two vehicles in Waterford"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
+   "published": "2026-12-08T15:25:07+00:00",
+   "title": "Pedestrian struck by two vehicles in Waterford seriously injured"
   },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzBjUnk0bGdnVjFlUC1yajY5M09wNnNvajg2cklaVEhvQ1NzejJwZHlfd2VLalBTUXpUdlpmU0VWWW90dlNOdkZsUDBtajBuY3BfS25tT0RwaHNSTEJBSGlhcTgyeU9PRGFYZ3BmOElXLWNBZFR0NHkzR050MGxyLU1pMFFWdXhiX2pFR29OdnBwMThRdFBN?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
   "names": [],
-  "one_line": "A person suffered serious injuries after being struck by two vehicles in Waterford.",
+  "one_line": "A pedestrian was seriously injured after being struck by two vehicles in Waterford.",
   "recent": [
    {
-    "published": "2026-12-07T23:26:00+00:00",
-    "source": "WFSB",
+    "published": "2026-12-08T15:25:07+00:00",
+    "source": "Hartford Courant",
     "trade": false
    }
   ],
-  "score": 5,
+  "score": 15,
   "sources": [
-   "WFSB"
+   "WFSB",
+   "Hartford Courant"
   ],
-  "title": "Person suffers serious injuries after being struck by two vehicles in Waterford",
+  "title": "Pedestrian struck by two vehicles in Waterford seriously injured",
   "topic": "Waterford pedestrian crash",
   "us": true
  },
