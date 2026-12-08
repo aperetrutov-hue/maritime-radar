@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -994,6 +994,27 @@
    "story": "norwich-transfer-station-fire",
    "title": "Crews respond to fire at Norwich transfer station",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "uniworld-ss-antoinette-bonn",
+   "title": "Uniworld Moves S.S. Antoinette’s Dec. 9 Start to Bonn",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "greenvenergy-superyacht-battery-safety",
+   "title": "GreenVenergy presenta un self safety case certificato per le batterie dei toys",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hydrogen-fire-maasvlakte-apmt",
+   "title": "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
+   "us": false
   }
  ],
  "morning_sent": true,
