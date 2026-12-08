@@ -1,5 +1,5 @@
 {
- "ai_calls": 130,
+ "ai_calls": 131,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -302,6 +302,11 @@
    "conf": 95,
    "reason": "Crew members refusing to sail through a designated war/conflict danger zone due to security threats.",
    "title": "Philippines to Repatriate Crew That Refuses to Sail Through Danger Zone"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery"
   }
  ],
  "items": [
@@ -2677,6 +2682,13 @@
    "story": "enniskillen-portora-head-of-shannon",
    "title": "Enniskillen and Portora Close 2026 at Head of the Shannon",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bells-ferry-road-pedestrian-collision",
+   "title": "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com",
+   "us": true
   }
  ],
  "morning_sent": true,
