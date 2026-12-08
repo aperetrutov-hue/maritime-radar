@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -433,6 +433,76 @@
    "story": "stranded-sailor-rescue-four-letters",
    "title": "Sailor Drifts at Sea for Two Days—Four Letters Bring Rescue",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "biscayne-bay-holiday-boat-parade",
+   "title": "Fiona the Flamingo returns to holiday boat parade",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uss-arizona-sailor-accounted-for",
+   "title": "USS Arizona Sailor Accounted For From World War II (Johann, P.)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Thousands of Carnival Luminosa passengers unable to flush toilets or use AC during onboard power outage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "'Trapped For 18 Minutes': Carnival Cruise Line Ship Power Failure Sparks Guest Concerns Over Toilets",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aida-cruises-2027-artists-lineup",
+   "title": "AIDA Cruises Reveals Expanded Entertainment Lineup For 2027 Theme Cruises",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "best-sci-fi-ship-ranking",
+   "title": "The Best Sci-Fi Ship, Better Than Anything In Star Trek Or Star Wars",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-4-old-river-bridge-crash",
+   "title": "Driver Killed in Discovery Bay Tanker Crash on Highway 4 at Old River Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "disney-cruise-ships-size-ranking",
+   "title": "Disney Cruise Ships by Size: Ranked Largest to Smallest",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "french-navy-drone-carrier-design",
+   "title": "French naval shipbuilder unveils 70-metre drone carrier design",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "doris-miller-keel-laying",
+   "title": "Keel laid for future US Navy aircraft carrier Doris Miller",
+   "us": true
   }
  ],
  "morning_sent": false,
