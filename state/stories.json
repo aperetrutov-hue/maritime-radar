@@ -3723,22 +3723,25 @@
  "broward-man-accused-killing-father": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T00:06:11+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-07T17:37:07+00:00",
   "headlines": [
    "Broward man accused of killing father after strip club dispute",
-   "Father, son argued over women at strip club before deadly shooting, BSO says"
+   "Father, son argued over women at strip club before deadly shooting, BSO says",
+   "Broward man shoots and kills his father over dispute over women at strip club, report says"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T18:44:49+00:00",
+  "last_seen": "2026-12-08T00:06:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjZ3U013MHA3ZU1FUjNMX2RuRnlBb0pBUDBXV3ZXdC0wanl3ZWRVdTMzbTBCWTJEOEdZUHZYWk1NU2E0b2F6cjEtSTEzRDgxR3BKQnA0dlp6cVV2ZG82ZVpnMnBaTmdrSTFINWxybkJWQjMycUNwRnlxVUVaMGpTc3VOLUp3SVFPMXpSaWlyWkt3WDVuNjNhczVoWXE1dWx1?oc=5",
-   "published": "2026-12-07T17:20:00+00:00",
-   "title": "Broward man accused of killing father after strip club dispute"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGxRcUFKU1NQRVZBb3F6cmU5VWRERE8wNE9va20wUHJPRFNtNTE4cVRoT0ZVakU1N1dmVGlZVGFXTGNIam0yMWEzV3ZQRWpmcUtxcjAyX1B4ZXVneHVBWUxwT3U4SFRyT21jODE5REtteEp2eHpqcEIxLUtYYXdaXy1XU0ppaTh1STY3Y0x1LWktTlE0b0owdFJsNGYwTllibGRKaGcxQmJha2JiU3NZQVpWTTJzYnlXR2xCaG9ROGpqS3Rt?oc=5",
+   "published": "2026-12-07T23:43:00+00:00",
+   "title": "Broward man shoots and kills his father over dispute over women at strip club, report says"
   },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT05ud3pCYmRLcGRWOUJpLWpyRFdMT3p1TXFJcmgxRWt0XzIwUEFBSGFFSGZNQUVfcHV4WTduU2EzZ1NjbXVhcWpYVXFvSF9oR3NJTHQ1dVB0OHM2UW9iY2VRREk0ZXZ2ZmxWZzd5a2VKN2NpWTdRN042OU16WW1uTmpCSTBoOWE2eDRvNWtxYkVYZk1QZ2sxelRudXRybEtXWjNrczJlMDY1Nm1IZTJsR1hhYjd1ZWVyd3ducVhwSUJudlY3SlBSQmR5a9IBywFBVV95cUxOT05ud3pCYmRLcGRWOUJpLWpyRFdMT3p1TXFJcmgxRWt0XzIwUEFBSGFFSGZNQUVfcHV4WTduU2EzZ1NjbXVhcWpYVXFvSF9oR3NJTHQ1dVB0OHM2UW9iY2VRREk0ZXZ2ZmxWZzd5a2VKN2NpWTdRN042OU16WW1uTmpCSTBoOWE2eDRvNWtxYkVYZk1QZ2sxelRudXRybEtXWjNrczJlMDY1Nm1IZTJsR1hhYjd1ZWVyd3ducVhwSUJudlY3SlBSQmR5aw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGxRcUFKU1NQRVZBb3F6cmU5VWRERE8wNE9va20wUHJPRFNtNTE4cVRoT0ZVakU1N1dmVGlZVGFXTGNIam0yMWEzV3ZQRWpmcUtxcjAyX1B4ZXVneHVBWUxwT3U4SFRyT21jODE5REtteEp2eHpqcEIxLUtYYXdaXy1XU0ppaTh1STY3Y0x1LWktTlE0b0owdFJsNGYwTllibGRKaGcxQmJha2JiU3NZQVpWTTJzYnlXR2xCaG9ROGpqS3Rt?oc=5",
   "names": [],
-  "one_line": "A father and son argued over women at a strip club prior to a deadly shooting, according to the Broward Sheriff's Office.",
+  "one_line": "A Broward man was arrested for shooting and killing his father following a dispute over women at a strip club.",
   "recent": [
    {
     "published": "2026-12-07T17:20:00+00:00",
@@ -3749,14 +3752,19 @@
     "published": "2026-12-07T17:07:18+00:00",
     "source": "NBC 6 South Florida",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T23:43:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
    "CBS News",
    "NBC 6 South Florida"
   ],
-  "title": "Father, son argued over women at strip club before deadly shooting, BSO says",
+  "title": "Broward man shoots and kills his father over dispute over women at strip club, report says",
   "topic": "Broward man accused of killing father",
   "us": true
  },
@@ -9651,6 +9659,41 @@
   "title": "More than 105 thousand cruise passengers arrived in the DR in the last week of November",
   "topic": "Dominican Republic cruise passenger arrivals",
   "us": false
+ },
+ "doral-pedestrian-hit-run": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T00:06:11+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "Driver hits woman in Doral, flees without stopping to help"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9rR0VjaGZJcDZscklmM3kzQXdlVWc3VUV1SHJ2cFRKS2ZUUjVyV3NfcjkzT1p1S19kS0lhMkNvLWg3bDVBaVpMSzVscms5ZGJ2b3RyTFlwVzBmdEo3RGRuRHl3QmVYVVdpQU9kMm9GY2gyWUxwTlhmejRobW94a1RrMndkUDNzdVVsb01Ec2U3TVNSQWkzbnViOTZpZDc3QmdITFY3VDh4Q0g5ck5UbUNEWjnSAbQBQVVfeXFMT0Zva0dFY2hmSXA2bHJJZjN5M0F3ZVVnN1VFdUhydnBUSktmVFI1cldzX3I5M09adUtfZEtJYTJDby1oN2w1QWlaTEs1bHJrOWRidm90ckxZcFcwZnRKN0RkbkR5d0JlWFVXaUFPZDJvRmNoMllMcE5YZno0aG1veGtUazJ3ZFAzc3VVbG9NRHNlN01TUkFpM251Yjk2aWQ3N0JnSExWN1Q4eENIOXJOVG1DRFo5?oc=5",
+   "published": "2026-12-07T22:05:19+00:00",
+   "title": "Driver hits woman in Doral, flees without stopping to help"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9rR0VjaGZJcDZscklmM3kzQXdlVWc3VUV1SHJ2cFRKS2ZUUjVyV3NfcjkzT1p1S19kS0lhMkNvLWg3bDVBaVpMSzVscms5ZGJ2b3RyTFlwVzBmdEo3RGRuRHl3QmVYVVdpQU9kMm9GY2gyWUxwTlhmejRobW94a1RrMndkUDNzdVVsb01Ec2U3TVNSQWkzbnViOTZpZDc3QmdITFY3VDh4Q0g5ck5UbUNEWjnSAbQBQVVfeXFMT0Zva0dFY2hmSXA2bHJJZjN5M0F3ZVVnN1VFdUhydnBUSktmVFI1cldzX3I5M09adUtfZEtJYTJDby1oN2w1QWlaTEs1bHJrOWRidm90ckxZcFcwZnRKN0RkbkR5d0JlWFVXaUFPZDJvRmNoMllMcE5YZno0aG1veGtUazJ3ZFAzc3VVbG9NRHNlN01TUkFpM251Yjk2aWQ3N0JnSExWN1Q4eENIOXJOVG1DRFo5?oc=5",
+  "names": [],
+  "one_line": "A driver struck a woman in Doral and fled the scene without stopping to help.",
+  "recent": [
+   {
+    "published": "2026-12-07T22:05:19+00:00",
+    "source": "NBC 6 South Florida",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NBC 6 South Florida"
+  ],
+  "title": "Driver hits woman in Doral, flees without stopping to help",
+  "topic": "Doral hit and run",
+  "us": true
  },
  "dorothy-sawyer-obituary": {
   "alerted": null,
@@ -15830,6 +15873,41 @@
   "topic": "Hyundai Glovis car carriers",
   "us": false
  },
+ "i-55-semitrailer-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T00:06:11+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "Another semitrailer incident on I-55"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Qb3ktUWRsYUlMTU04RFB3RXFITEhpLTAxYndmdHdJZmRXVW9WOFNlejFoWFFIYy11RlZYOHNsTXF3dWF3ekJQdEwxWXNvREpHZm9yR1lCLVhFS09YQUt2MzE4Nm1QV1hGZG5YOXU1RQ?oc=5",
+   "published": "2026-12-07T23:42:30+00:00",
+   "title": "Another semitrailer incident on I-55"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Qb3ktUWRsYUlMTU04RFB3RXFITEhpLTAxYndmdHdJZmRXVW9WOFNlejFoWFFIYy11RlZYOHNsTXF3dWF3ekJQdEwxWXNvREpHZm9yR1lCLVhFS09YQUt2MzE4Nm1QV1hGZG5YOXU1RQ?oc=5",
+  "names": [],
+  "one_line": "Another semitrailer incident caused disruption on I-55.",
+  "recent": [
+   {
+    "published": "2026-12-07T23:42:30+00:00",
+    "source": "Ste. Genevieve Herald",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Ste. Genevieve Herald"
+  ],
+  "title": "Another semitrailer incident on I-55",
+  "topic": "I-55 semitrailer crash",
+  "us": true
+ },
  "iberian-orcas-new-calves": {
   "alerted": null,
   "big_sent": false,
@@ -20884,6 +20962,41 @@
   "topic": "Mitsubishi Triton review",
   "us": false
  },
+ "mobile-motorcyclist-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T00:06:11+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "Mobile PD identifies motorcyclist killed in crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTBaZ3JRWUFvb2hvdnJlTE5JbjZ3NUFnSVd3OGc4M2JzZVY5aEdrd2l5LWNPZkxOQ3FnbnI5ajZDTzZqUEFqNEpqNTFSMUJ5eU9Nd2V1Wmo1OVdWdF9tMFJaTi13bFFZbEVfWXp5R3preG44cC1GblZ0S3ZIZEZ2Y3lPVVVhbDQ?oc=5",
+   "published": "2026-12-07T16:20:24+00:00",
+   "title": "Mobile PD identifies motorcyclist killed in crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTBaZ3JRWUFvb2hvdnJlTE5JbjZ3NUFnSVd3OGc4M2JzZVY5aEdrd2l5LWNPZkxOQ3FnbnI5ajZDTzZqUEFqNEpqNTFSMUJ5eU9Nd2V1Wmo1OVdWdF9tMFJaTi13bFFZbEVfWXp5R3preG44cC1GblZ0S3ZIZEZ2Y3lPVVVhbDQ?oc=5",
+  "names": [],
+  "one_line": "Mobile police identified the motorcyclist killed in a recent traffic crash.",
+  "recent": [
+   {
+    "published": "2026-12-07T16:20:24+00:00",
+    "source": "NBC 15 WPMI",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NBC 15 WPMI"
+  ],
+  "title": "Mobile PD identifies motorcyclist killed in crash",
+  "topic": "Mobile fatal motorcycle crash",
+  "us": true
+ },
  "mohammad-ali-smuggling-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -21215,26 +21328,26 @@
  },
  "ms-volendam-amazon-sandbar": {
   "alerted": "2026-12-07T18:35:10+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-07T17:46:49+00:00",
+  "brk_at": "2026-12-08T00:06:11+00:00",
   "brk_score": 82,
   "checked_old": "2026-02-20T08:00:00+00:00",
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "MS Volendam Freed After Nearly 24 Hours on Amazon Sandbar",
    "HAL-Holland America’s Volendam refloated after ~24h aground on Amazon River",
    "HAL-Holland America’s ship MS Volendam refloated after ~24h grounding on Amazon River",
    "Holland America's Volendam Freed From Amazon Sandbank",
    "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
-   "Dutch cruise ship sailing after 24 hours stuck in the Amazon"
+   "Dutch cruise ship sailing after 24 hours stuck in the Amazon",
+   "Holland America cruise ship gets stuck on sandbank in Amazon River"
   ],
   "hot": "ms-volendam-amazon-sandbar",
-  "last_seen": "2026-12-07T18:35:10+00:00",
+  "last_seen": "2026-12-08T00:06:11+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/holland-america-cruise-ship-grounds-transiting-brazilian-amazon",
-   "published": "2026-12-07T17:23:31+00:00",
-   "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakt4V1VCSDhNLW43aEZ2U2doaWlxSUxnQXFHYmNUUGRLZjJzX0p5UEdOb2h1RkpjWnFHdUdIMUVZSXRsZFNnT0FiRU5BSGZ0UjUyMGxhcExEM2ZzSTBZVEVYVmxNNUlkWWY5ME5yOTNoZzVyVXppdjlPTTBmdFVHdm0wX0pXRnJTNnR5Y1BOSVFpcmc?oc=5",
+   "published": "2026-12-07T23:43:25+00:00",
+   "title": "Holland America cruise ship gets stuck on sandbank in Amazon River"
   },
   "link": "https://maritime-executive.com/article/holland-america-cruise-ship-grounds-transiting-brazilian-amazon",
   "names": [
@@ -21242,11 +21355,6 @@
   ],
   "one_line": "The Holland America cruise ship Volendam ran aground while transiting the Brazilian Amazon.",
   "recent": [
-   {
-    "published": "2026-12-07T11:58:30+00:00",
-    "source": "Crew Center",
-    "trade": false
-   },
    {
     "published": "2026-12-07T15:40:10+00:00",
     "source": "CruiseMapper cruise news",
@@ -21268,8 +21376,13 @@
     "trade": true
    },
    {
-    "published": "2026-12-07T11:09:25+00:00",
-    "source": "DutchNews.nl",
+    "published": "2026-12-07T23:43:25+00:00",
+    "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T23:43:25+00:00",
+    "source": "AOL.com",
     "trade": false
    }
   ],
@@ -21279,7 +21392,9 @@
    "CruiseMapper cruise news",
    "Wisevoter",
    "The Maritime Executive",
-   "DutchNews.nl"
+   "DutchNews.nl",
+   "Yahoo",
+   "AOL.com"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Holland America Cruise Ship Grounds Transiting Brazilian Amazon",
@@ -22932,6 +23047,39 @@
   "topic": "Norwegian cancels farewell voyage",
   "us": true
  },
+ "norwegian-cruise-line-hallway-dishes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "Norwegian Cruise Line Warns Against Hallway Dishes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEpqRHhzWWNPanpMUElYLVVwOHZvNkFXczA1MV9seUh1RTd2ajgzREJMVmFVWEtveTBmSWEyRjlpeGxPbXgtTTRSMlFnSXVubnFEbjNPZ25zdWNURkhma1NYQVRVYVRHV21nWXlmWGIyNkFfZkpqWVdUdjRrbUNNT2NwQlp3MEpSbURN?oc=5",
+   "published": "2026-12-07T21:46:00+00:00",
+   "title": "Norwegian Cruise Line Warns Against Hallway Dishes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEpqRHhzWWNPanpMUElYLVVwOHZvNkFXczA1MV9seUh1RTd2ajgzREJMVmFVWEtveTBmSWEyRjlpeGxPbXgtTTRSMlFnSXVubnFEbjNPZ25zdWNURkhma1NYQVRVYVRHV21nWXlmWGIyNkFfZkpqWVdUdjRrbUNNT2NwQlp3MEpSbURN?oc=5",
+  "names": [],
+  "one_line": "Norwegian Cruise Line issued warnings against leaving room service dishes in hallways.",
+  "recent": [
+   {
+    "published": "2026-12-07T21:46:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Norwegian Cruise Line Warns Against Hallway Dishes",
+  "topic": "Norwegian Cruise Line hallway dishes warning",
+  "us": true
+ },
  "norwegian-escape-uscg-inspection-delay": {
   "alerted": null,
   "big_sent": false,
@@ -23201,6 +23349,39 @@
   "title": "NPFL Preview: The numbers that matter as Group A giants Remo Stars, Plateau United clash",
   "topic": "NPFL football match preview",
   "us": false
+ },
+ "ntsb-case-file-dca89mh002": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "DCA89MH002.aspx"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CMTA3dnZ5WWEwQmZLSldwV0s5cGRxdU52S3FEcFBwZFEzS0NabFRMRFQ3MHNPSHlRXzM0X1JnQmFjTnJQUlpTZHpreEtGamlCOUM4ajFwTjUza18yRmRkbmpMUmV2WmJB?oc=5",
+   "published": "2026-12-07T21:51:12+00:00",
+   "title": "DCA89MH002.aspx"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CMTA3dnZ5WWEwQmZLSldwV0s5cGRxdU52S3FEcFBwZFEzS0NabFRMRFQ3MHNPSHlRXzM0X1JnQmFjTnJQUlpTZHpreEtGamlCOUM4ajFwTjUza18yRmRkbmpMUmV2WmJB?oc=5",
+  "names": [],
+  "one_line": "An NTSB docket file has been updated.",
+  "recent": [
+   {
+    "published": "2026-12-07T21:51:12+00:00",
+    "source": "NTSB (.gov)",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NTSB (.gov)"
+  ],
+  "title": "DCA89MH002.aspx",
+  "topic": "NTSB case report",
+  "us": true
  },
  "ntsb-engineering-document": {
   "alerted": null,
@@ -27777,6 +27958,39 @@
   "topic": "Royal Danish Navy engine order",
   "us": false
  },
+ "royal-navy-autonomous-mine-neutralising-system": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
+   "published": "2026-12-08T00:01:00+00:00",
+   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
+  "names": [],
+  "one_line": "The Royal Navy prepares to deploy its first autonomous mine neutralising system to keep personnel safe.",
+  "recent": [
+   {
+    "published": "2026-12-08T00:01:00+00:00",
+    "source": "Portsmouth News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Portsmouth News"
+  ],
+  "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
+  "topic": "Royal Navy autonomous mine system",
+  "us": false
+ },
  "russia-nuclear-center-emergency": {
   "alerted": null,
   "big_sent": false,
@@ -30091,6 +30305,33 @@
   "topic": "South Carolina fire rescue",
   "us": true
  },
+ "south-florida-traffic-crashes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-08T00:06:11+00:00",
+  "headlines": [
+   "Crashes cause major morning traffic delays across South Florida"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T00:06:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmlwUEtXQk1Bck5kV0M0ME1na1ozbldCNGR3a3ZQeG9zNGNxMFJGUWhFR01aSkF1VlZfdFZ2UlJJTVdMRG04WWg2VFoyT2k4blMwOEx5Tk9jSklwQ2s1LU5tWGlTZGdGM0J6ekFsSWJ1M3FUekp3N0lONXVRamVCTDJkWTVSYlRLUnBIaTB5Sk80OGdnMzlfSUhZSVR5ZE5oTVV2X1hzUV9SdnJEcHFrZFBRRHFhT0xfT3hFUw?oc=5",
+   "published": "2026-12-07T11:24:00+00:00",
+   "title": "Crashes cause major morning traffic delays across South Florida"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmlwUEtXQk1Bck5kV0M0ME1na1ozbldCNGR3a3ZQeG9zNGNxMFJGUWhFR01aSkF1VlZfdFZ2UlJJTVdMRG04WWg2VFoyT2k4blMwOEx5Tk9jSklwQ2s1LU5tWGlTZGdGM0J6ekFsSWJ1M3FUekp3N0lONXVRamVCTDJkWTVSYlRLUnBIaTB5Sk80OGdnMzlfSUhZSVR5ZE5oTVV2X1hzUV9SdnJEcHFrZFBRRHFhT0xfT3hFUw?oc=5",
+  "names": [],
+  "one_line": "Multiple crashes caused major morning traffic delays across South Florida.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Crashes cause major morning traffic delays across South Florida",
+  "topic": "South Florida traffic delays",
+  "us": true
+ },
  "south-florida-weather": {
   "alerted": null,
   "big_sent": false,
@@ -30566,19 +30807,19 @@
   "eff": 79,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Historic ocean liner SS United States reborn as artificial reef",
    "DAN urges divers to exercise caution when diving SS United States",
    "Ship Sunk Off Florida Becomes Largest Artificial Reef",
    "This ocean liner was the world's fastest. It's being sunk to make the largest artificial reef",
    "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef",
-   "The SS United States sinking was not a funeral. It was the start of something bigger."
+   "The SS United States sinking was not a funeral. It was the start of something bigger.",
+   "New chapter for famous Great Lakes freighter"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-07T23:27:33+00:00",
+  "last_seen": "2026-12-08T00:06:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0MwWXdJUFhIbzBUQjF6ZnNNenJVSG5udVhRdU9xd0o5THRva2w5b0prN0E5cGdPMEhBWjZkY21SVlk1TW1WRllNQzBoWkVXU0hpa2VnN1lIY2cwakxIWnV5OUpLZ25uLXBsZmZYRlhKUHJKSktWYm1JNE1BUnIxRUFlUHk3RjNJeGQwRk1GNy1GT1lCTmVMVzl4d3BVejg3YUxQeXpGdDBLQjdvQ1JB?oc=5",
-   "published": "2026-12-07T17:13:15+00:00",
-   "title": "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fLUxGaURBMkpPaHRnNG9hM2RxV2wzT2gwYkphQjkxNkVkcnAybl9xamo0d3k5bXdaVGdyZlVCMTVGbXg4aUxITFhuOVhLX1QwdGpuMHhoVEoySFoyUEZHMFA5VEZ5bVRxSkNnb0xhbDJDSU9VX2hhVmhDaUctV2PSAZMBQVVfeXFMTUJqQXA5UER3SnZkM3JoZDhFWGN0Z3BsWmc2c2FqcUtGYkxYdWdUb2lvUnpmcllfaWpWWl9fcGU0TmRTN3luSER0X20xejlDNFItX1FlUHMzdU9vWi1fSjdLRkgxSkF3NEttSlNuVFFwSDhvQzNNaEg3UjYwS1czTnJoWjA3M0FDcXZTcDlqTTM0OHA0?oc=5",
+   "published": "2026-12-07T23:22:00+00:00",
+   "title": "New chapter for famous Great Lakes freighter"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -30594,6 +30835,11 @@
    {
     "published": "2026-12-07T12:32:00+00:00",
     "source": "Woods Hole Oceanographic Institution",
+    "trade": false
+   },
+   {
+    "published": "2026-12-07T23:22:00+00:00",
+    "source": "WTVG",
     "trade": false
    }
   ],
@@ -30612,7 +30858,8 @@
    "Wisevoter",
    "WBOC TV",
    "WPMI Local 15 News",
-   "Woods Hole Oceanographic Institution"
+   "Woods Hole Oceanographic Institution",
+   "WTVG"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -31164,48 +31411,28 @@
   "alerted": "2026-12-07T08:05:27+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-07T15:20:50+00:00",
+  "brk_at": "2026-12-08T00:06:11+00:00",
   "brk_score": 75,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
-   "Sailor Rescued After 2 Days Adrift Thanks to 'HELP' Sign",
    "Stranded Sailor Saved by Desperate Last-Ditch Move",
    "Stranded mariner rescued after drifting for 2 days: Coast Guard",
    "Stranded mariner rescued off Key West coast after drifting for 2 days: Coast Guard",
    "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
-   "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West"
+   "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West",
+   "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-07T18:35:10+00:00",
+  "last_seen": "2026-12-08T00:06:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHdnWDg5Mkd6OTJBVUhMalRXbVR6MWhoRDlLSy04Zm1HaHo1ankxTHFLNlJRUVlsbWVOYkY1bnNYMjg2aUlvQ2xfWkhabVBDdUJhbThveE5VSEJLVGtRQ1lPS2FFcExYLXFvdV9pUnN6UTJfWnFWZ0t4QXhXa0MzemFsbjRVU3d3TzJlV1dfTEl0SkQ4NHF6TnBqSUxrbkxRc1ZIZ2xrbjlHR3Nla29BYmZMRQ?oc=5",
-   "published": "2026-12-07T18:14:15+00:00",
-   "title": "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2FPMmMwYlJndVJOM2QySDBWaktfVHU2bFc1Ry1qZlRQSzV0V0llak54TV92UjVCZXNKcm5UT0xQa1RUX21WRmVIX3FhVDhtNkZHU0owU2VITUtJZHdLcGQ0SU1mYkJCLWwtR3c2UEZQaWMxQVd4Y2JqeDFfREQ4UGUxWTdIVkh6NFlVcnNIaGdxOUFKOHBETEZDSU1wSm9mdEhNN3BVWGstRkRiTjJ5SV8yNnBUOUtSWUZwbzV2YS1SZTlHTzJObG5fYktMQWdpbnlEdU1PUWxtdFhhZEE?oc=5",
+   "published": "2026-12-07T22:15:00+00:00",
+   "title": "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West"
   },
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFVESURRN3JSVHpfcG4wYU54UTJ0SjdudlBsMVZIZ1lYNDNta2h0V1hWMnEyS1hRWEN6WmQ1X1BCTGxUMWJUN0ZvMV9kWEZYUVdvT1ZxSmFjcVJVaEczY2Q0bGgxXzE3NTM5V3ozUjFmeTdsc2NMNEdwTFpiREVIdmNULXhOTDlleDA2ZmwyeEcyY0JkWVRneHZyNWpmME9QT0Y3dW9RMUMtRTBYdkdfTXB1Y1oxX2l0TUJ0RllDMFQwaUpFdnRkOA?oc=5",
   "names": [],
   "one_line": "The U.S. Coast Guard rescued a sailor who drifted for two days with a 'HELP' sign.",
   "recent": [
-   {
-    "published": "2026-12-07T06:48:18+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T06:51:48+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T07:50:03+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T11:33:32+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-07T14:52:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -31225,6 +31452,11 @@
     "published": "2026-12-07T18:14:15+00:00",
     "source": "Wide Open Country",
     "trade": false
+   },
+   {
+    "published": "2026-12-07T22:15:00+00:00",
+    "source": "DVIDS",
+    "trade": false
    }
   ],
   "score": 80,
@@ -31233,7 +31465,8 @@
    "NewsBreak: Local News & Alerts",
    "ABC News - Breaking News, Latest News and Videos",
    "Breitbart",
-   "Wide Open Country"
+   "Wide Open Country",
+   "DVIDS"
   ],
   "title": "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
   "topic": "Stranded sailor rescued off Key West",

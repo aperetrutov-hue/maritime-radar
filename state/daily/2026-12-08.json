@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -29,6 +29,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly discusses foreign aid to Ukraine and troop withdrawals tied to government funding.",
+   "title": "Trump threatens troop withdrawals, ending Ukraine aid under shutdown"
   }
  ],
  "items": [
@@ -219,6 +224,83 @@
    "score": 75,
    "story": "turkey-breeches-buoy-ship-rescue",
    "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "doral-pedestrian-hit-run",
+   "title": "Driver hits woman in Doral, flees without stopping to help",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-55-semitrailer-incident",
+   "title": "Another semitrailer incident on I-55",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America cruise ship gets stuck on sandbank in Amazon River",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-florida-traffic-crashes",
+   "title": "Crashes cause major morning traffic delays across South Florida",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "broward-man-accused-killing-father",
+   "title": "Broward man shoots and kills his father over dispute over women at strip club, report says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-cruise-line-hallway-dishes",
+   "title": "Norwegian Cruise Line Warns Against Hallway Dishes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "mobile-motorcyclist-fatal-crash",
+   "title": "Mobile PD identifies motorcyclist killed in crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ntsb-case-file-dca89mh002",
+   "title": "DCA89MH002.aspx",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ss-united-states-reef",
+   "title": "New chapter for famous Great Lakes freighter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "royal-navy-autonomous-mine-neutralising-system",
+   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
    "us": false
   }
  ],
