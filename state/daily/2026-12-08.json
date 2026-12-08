@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 87,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -1822,6 +1822,27 @@
    "score": 50,
    "story": "royal-caribbean-sixth-icon-class",
    "title": "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "Sinking of SS United States could spell danger for divers | Letters",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "scenic-eclipse-cancels-antarctic-voyage",
+   "title": "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs",
    "us": true
   }
  ],

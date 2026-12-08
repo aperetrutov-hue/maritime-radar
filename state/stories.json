@@ -5662,7 +5662,7 @@
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152103
+    "views": 152105
    },
    {
     "channel": "Embrace Today",
@@ -5671,7 +5671,7 @@
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.8,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 64398
+    "views": 64649
    }
   ]
  },
@@ -7312,15 +7312,15 @@
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
    "Video shows air rescue of cruise ship passenger near Miami",
    "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida",
    "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico",
    "57-Year-Old Crew Member Airlifted From Cunard Ship Near Puerto Rico",
-   "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico"
+   "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico",
+   "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-08T01:33:06+00:00",
+  "last_seen": "2026-12-08T14:57:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmNIc1haTlJnUjZfdi1sd1RZRU9pVlNUUnJtLXpTV2hMVGpONU5HMDdBdmlFSEo1NHRJLXgwbDI5MVNGX2ZnY285SkRoS2Y4MDlrNlNKOGNCMW44bzRJdDJ1U1lMcXYzdWY2VHhVNngyUWJHR2J5NXhSbFl0cEF4VGZZOEFfaTBzWnlXckFyd2U?oc=5",
    "published": "2026-12-08T01:16:00+00:00",
@@ -7331,23 +7331,7 @@
    "Star Princess"
   ],
   "one_line": "Video shows the air rescue of a cruise ship passenger near Miami by the Coast Guard.",
-  "recent": [
-   {
-    "published": "2026-12-07T19:30:35+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T01:03:21+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T01:16:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "CBS News",
@@ -7357,7 +7341,8 @@
    "Cruise Addicts",
    "United States Coast Guard News (.mil)",
    "Cruise Hive",
-   "Wisevoter"
+   "Wisevoter",
+   "Cruise Fever"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -8883,7 +8868,7 @@
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.1,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 162213
+    "views": 162411
    }
   ]
  },
@@ -13974,12 +13959,12 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 234,
+    "hours": 235,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 51.5,
     "title": "French Navy Stop Mystery SUBMARINE But They Were Shocked What They Found Onboard! | Marine News",
-    "views": 169654
+    "views": 169765
    }
   ]
  },
@@ -30799,12 +30784,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 161,
+    "hours": 162,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.9,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 142547
+    "views": 142618
    }
   ]
  },
@@ -31703,6 +31688,43 @@
   ],
   "title": "Family Mourns Savannah Firefighter Lost on Thanksgiving Cruise",
   "topic": "Search for missing Savannah firefighter",
+  "us": true
+ },
+ "scenic-eclipse-cancels-antarctic-voyage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T14:57:24+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-08T14:57:24+00:00",
+  "headlines": [
+   "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:57:24+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
+   "published": "2026-12-08T14:57:24+00:00",
+   "title": "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs"
+  },
+  "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
+  "names": [
+   "Scenic Eclipse"
+  ],
+  "one_line": "The luxury yacht Scenic Eclipse canceled an Antarctic voyage due to necessary Azipod propulsion unit repairs.",
+  "recent": [
+   {
+    "published": "2026-12-08T14:57:24+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs",
+  "topic": "Scenic Eclipse propulsion repair",
   "us": true
  },
  "scenic-emerald-rhine-danube-resume": {
@@ -34002,19 +34024,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Ship Sunk Off Florida Becomes Largest Artificial Reef",
    "This ocean liner was the world's fastest. It's being sunk to make the largest artificial reef",
    "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef",
    "The SS United States sinking was not a funeral. It was the start of something bigger.",
    "New chapter for famous Great Lakes freighter",
-   "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef"
+   "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef",
+   "Sinking of SS United States could spell danger for divers | Letters"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-08T08:20:27+00:00",
+  "last_seen": "2026-12-08T14:57:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWVVzM1d2SlBFTDQtVG9DVmtYWXlRbXUxQlZ6djhkTklVU2hmenBwaFpCUEJZTmdIQzVNSTEyRjlQck11SllpRGxpZmgtaVExYzhVS0NMZDl6Nk43N0o4RjlYbnF1d2NUQlpJcnc5Mkc3d19lZTRpeENzcWNINVlra1ZiZi1wTGRWN2t4TlNsWWxzbVU3aWJDU2lxeUsydjhZUVp0LWc0UEdxV0ZSUGFkUlVvMGFSVkNQMjBpb0N5Z3VTRk9rZk5lZEdqUnY0cTJJSVFBWWR5QV9KMmY2WURRQnJRSk1ucU1RanU3cmFTOA?oc=5",
-   "published": "2026-12-08T04:30:49+00:00",
-   "title": "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkhLTl9wNmdSLS1hc0FFM0xJTW5nYWdDQ3RWdmhMXzZNQWVVNXQzZFJOX3VSS3E2dmlDa1FDTVo4b2MwR3FXMUtYODFtY2RLNFFSbkxBUGFiUWxQR0xYY0Nxa0N0OU1fQ2tRa3F0T3E0eVBKY1RCY1p4a1B1WjlBRE5KUVhJTk5TRkpzbzQzTV9jc09ORVFtZEhDSzhGLWtkT3UwYjBSd0xEek5tWHk3Qk5PQkVlLW5SQlpZOVhGcGQ1UFRqRnVvQmt0TQ?oc=5",
+   "published": "2026-12-08T10:03:00+00:00",
+   "title": "Sinking of SS United States could spell danger for divers | Letters"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -34023,13 +34045,13 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-07T23:22:00+00:00",
-    "source": "WTVG",
+    "published": "2026-12-08T04:30:49+00:00",
+    "source": "CleanTechnica",
     "trade": false
    },
    {
-    "published": "2026-12-08T04:30:49+00:00",
-    "source": "CleanTechnica",
+    "published": "2026-12-08T10:03:00+00:00",
+    "source": "Pensacola News Journal",
     "trade": false
    }
   ],
@@ -34050,7 +34072,8 @@
    "WPMI Local 15 News",
    "Woods Hole Oceanographic Institution",
    "WTVG",
-   "CleanTechnica"
+   "CleanTechnica",
+   "Pensacola News Journal"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -38814,7 +38837,7 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 63,
+    "hours": 64,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 5.8,
@@ -40848,7 +40871,7 @@
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 4.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 82044
+    "views": 82220
    }
   ]
  },
@@ -40880,9 +40903,9 @@
     "hours": 73,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 12.2,
+    "ratio": 12.3,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 40350
+    "views": 40539
    }
   ]
  },
@@ -40911,9 +40934,9 @@
     "hours": 24,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
-    "ratio": 4.0,
+    "ratio": 4.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 74285
+    "views": 75737
    },
    {
     "channel": "Unreal Zone",
@@ -40922,7 +40945,7 @@
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 29177
+    "views": 29269
    }
   ]
  },
@@ -40968,7 +40991,7 @@
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 7.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 130736
+    "views": 131076
    },
    {
     "channel": "Unreal Zone",
@@ -40977,11 +41000,11 @@
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 63388
+    "views": 63556
    },
    {
     "channel": "Unreal Zone",
-    "hours": 95,
+    "hours": 96,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 2.0,
@@ -41012,12 +41035,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 140,
+    "hours": 141,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 5.0,
+    "ratio": 5.1,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 241711
+    "views": 243138
    }
   ]
  },
