@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -9,6 +9,20 @@
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uscg-usv-maritime-surveillance",
+   "title": "Robotics firm to supply USVs to US Coast Guard",
+   "us": true
   }
  ],
  "morning_sent": false,

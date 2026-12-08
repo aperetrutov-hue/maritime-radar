@@ -20684,14 +20684,15 @@
   "brk_score": 65,
   "first_seen": "2026-12-08T13:20:40+00:00",
   "headlines": [
-   "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors."
+   "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
+   "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued."
   ],
   "hot": null,
-  "last_seen": "2026-12-08T13:20:40+00:00",
+  "last_seen": "2026-12-08T22:13:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
-   "published": "2026-12-08T13:14:08+00:00",
-   "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors."
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTU00bXh5UkxDeVJJV0VrbWg0ZHY5WmY5ODU2U2c4amdzNkE5RHdlVERnY2dWRDQ3Um5vbUdvcF9tMFhDcWtLUlVhbl8zQTFoYVoyMzZuaWVTNEZCbTVRQVN0ZGxLYzRqaUJwQW4wWTBBVVpWUUpNdlFCeThURWtQbWVNeE84cUtK?oc=5",
+   "published": "2026-12-08T14:04:14+00:00",
+   "title": "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued."
   },
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
   "names": [],
@@ -20699,6 +20700,11 @@
   "recent": [
    {
     "published": "2026-12-08T13:14:08+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T14:04:14+00:00",
     "source": "Haberler.com",
     "trade": false
    }
@@ -40334,6 +40340,39 @@
   ],
   "title": "32 Suspected Migrants Apprehended Offshore Southern California In 2 Weeks",
   "topic": "Coast Guard transfers migrants",
+  "us": true
+ },
+ "uscg-usv-maritime-surveillance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T22:13:26+00:00",
+  "headlines": [
+   "Robotics firm to supply USVs to US Coast Guard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T22:13:26+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/aevex-chaser-coast-guard-contract",
+   "published": "2026-12-08T21:56:46+00:00",
+   "title": "Robotics firm to supply USVs to US Coast Guard"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/aevex-chaser-coast-guard-contract",
+  "names": [],
+  "one_line": "The US Coast Guard awarded a contract for uncrewed surface vessels for maritime surveillance.",
+  "recent": [
+   {
+    "published": "2026-12-08T21:56:46+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Robotics firm to supply USVs to US Coast Guard",
+  "topic": "US Coast Guard USVs",
   "us": true
  },
  "uscgc-active-patrol": {
