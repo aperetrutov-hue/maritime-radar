@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 77,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -205,6 +205,16 @@
    "conf": 95,
    "reason": "International naval group formed in response to attacks on commercial ships in conflict zones.",
    "title": "India Joins Bahrain And Greece-Led UN Group For Freedom Of Navigation Amid Attacks On Ships"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG carrier crew battles fire after strike in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports"
   }
  ],
  "items": [
