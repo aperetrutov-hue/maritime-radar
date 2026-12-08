@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 69,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -180,6 +180,11 @@
    "conf": 95,
    "reason": "Seafarers refusing Red Sea voyages due to ongoing armed conflict and missile attacks in the region.",
    "title": "Six Filipino seafarers to be repatriated after refusing Red Sea voyage"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on an LNG tanker off the coast of Oman in a high-risk security zone",
+   "title": "Fire Reported Aboard LNG Tanker After Being Hit Off Oman’s Coast"
   }
  ],
  "items": [
@@ -1575,6 +1580,13 @@
    "story": "smoky-mountains-cabin-getaway",
    "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
+   "us": false
   }
  ],
  "morning_sent": true,

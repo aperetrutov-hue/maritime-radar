@@ -19508,6 +19508,41 @@
   "topic": "Killer whales hunt blue whales",
   "us": false
  },
+ "kilyos-second-cargo-ship-grounded": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T13:20:40+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-08T13:20:40+00:00",
+  "headlines": [
+   "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T13:20:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
+   "published": "2026-12-08T13:14:08+00:00",
+   "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors."
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
+  "names": [],
+  "one_line": "A second cargo ship runs aground off Kilyos within four days, prompting a rescue operation for 15 sailors.",
+  "recent": [
+   {
+    "published": "2026-12-08T13:14:08+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Haberler.com"
+  ],
+  "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
+  "topic": "Cargo ship grounds in Kilyos",
+  "us": false
+ },
  "kisumu-built-ferry-lake-victoria": {
   "alerted": null,
   "big_sent": false,
