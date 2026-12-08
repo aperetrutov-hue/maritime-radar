@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -1049,6 +1049,27 @@
    "score": 65,
    "story": "cargo-ships-trapped-northern-sea-route",
    "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized tanker arrives in Spanish port for fuel removal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "abby-choi-murder-investigation",
+   "title": "Three men, three stories: the murder of Abby Choi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "northern-ireland-whiskey-revival",
+   "title": "Inside Northern Ireland's whiskey revival and a ‘life-changing’ cocktail that costs 1,000 pounds",
    "us": false
   }
  ],

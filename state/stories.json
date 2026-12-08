@@ -33,6 +33,41 @@
   "topic": "1971 Karachi Port attack history",
   "us": false
  },
+ "abby-choi-murder-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T10:06:56+00:00",
+  "headlines": [
+   "Three men, three stories: the murder of Abby Choi"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T10:06:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjZXRktNR2VYSzNqV3lrNlNMdDQ5OTh2aHFkcjdjRS1ENS03U2c0aGM1MWNtbk5QRkZscEVLVkhDWW1IUEZhTGlNdlJobFdPMWhlSllGLUF5QjRnbzVlOEphT0FJZ182WmVoTmNhblhCcTE3SHN2M1c0T2p0TVhZeFowYWc0Wk9zaWItdV9B?oc=5",
+   "published": "2026-12-08T10:00:22+00:00",
+   "title": "Three men, three stories: the murder of Abby Choi"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjZXRktNR2VYSzNqV3lrNlNMdDQ5OTh2aHFkcjdjRS1ENS03U2c0aGM1MWNtbk5QRkZscEVLVkhDWW1IUEZhTGlNdlJobFdPMWhlSllGLUF5QjRnbzVlOEphT0FJZ182WmVoTmNhblhCcTE3SHN2M1c0T2p0TVhZeFowYWc0Wk9zaWItdV9B?oc=5",
+  "names": [
+   "Abby Choi"
+  ],
+  "one_line": "An investigative report examines the murder of Abby Choi through three different perspectives.",
+  "recent": [
+   {
+    "published": "2026-12-08T10:00:22+00:00",
+    "source": "South China Morning Post",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "South China Morning Post"
+  ],
+  "title": "Three men, three stories: the murder of Abby Choi",
+  "topic": "Abby Choi murder investigation",
+  "us": false
+ },
  "abc7-news-bay-area": {
   "alerted": null,
   "big_sent": false,
@@ -4669,19 +4704,19 @@
   "eff": 80,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Med Emre secured in Cartagena after tow from Ibiza",
    "Upside-Down Med Emre Tanker Must Be Cut and Stabilized to Reach Cartagena Quay",
    "Cartagena teams inspected Med Emre ahead of planned fuel transfer",
    "Preparatory work resumed on overturned Med Emre",
    "Capsized Med Emre is towed into Spanish port",
-   "Capsized tanker towed into port for fuel removal"
+   "Capsized tanker towed into port for fuel removal",
+   "Capsized tanker arrives in Spanish port for fuel removal"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-07T07:46:07+00:00",
+  "last_seen": "2026-12-08T10:06:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGtLbmJ2RjQ0NDhUNm1sMGpMY3NXM2VVdV9NLU9fbVduVlktUmpESkRLSVp3MEg4YzVMaF9lek8tbUFGSVpaSk1iOFVYcWVpNV9uZVpnLURsaXJMZG5xcHpQWkE0bjNkNmxwTXZUZEpiaWJIb3NYc0ZPSGZlaVA0eEozVEN1b3dVTkc3UDlPZ2pzV1JVSmJLQTNmYVdjNE9U?oc=5",
-   "published": "2026-12-07T07:35:32+00:00",
-   "title": "Capsized tanker towed into port for fuel removal"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzZHaEhNWDc0d1RVSmZkUV9mNmh1Xzg0cE91dk9hUWppWXZHNXRYdURiZlFKeENiM2U5SzQxQmdXWm5vUFRqOFdEZjJSUlNyd1RMczBSMTdUUXZPd0pjNEZmLW9kX01kRWpYM3h3M0Q5a2t1WEtrWlh4MG5YN0hLM0E2cGJkNzg?oc=5",
+   "published": "2026-12-08T09:56:15+00:00",
+   "title": "Capsized tanker arrives in Spanish port for fuel removal"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -4690,28 +4725,8 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-06T19:48:58+00:00",
-    "source": "SSBCrack",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T20:39:01+00:00",
-    "source": "RUSSPAIN.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T22:25:01+00:00",
-    "source": "RUSSPAIN.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T06:16:34+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-07T07:35:32+00:00",
-    "source": "TradeWinds News",
+    "published": "2026-12-08T09:56:15+00:00",
+    "source": "safety4sea",
     "trade": false
    }
   ],
@@ -4742,7 +4757,8 @@
    "Euro Weekly News",
    "SSBCrack",
    "Insurance Marine News",
-   "TradeWinds News"
+   "TradeWinds News",
+   "safety4sea"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -5491,21 +5507,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 165,
+    "hours": 166,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.5,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152061
+    "views": 152066
    },
    {
     "channel": "Embrace Today",
-    "hours": 92,
+    "hours": 93,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.8,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 63902
+    "views": 64000
    }
   ]
  },
@@ -8556,12 +8572,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 85,
+    "hours": 86,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.1,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 161850
+    "views": 161958
    }
   ]
  },
@@ -13459,7 +13475,7 @@
    },
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 229,
+    "hours": 230,
     "id": "HxHK01JbKpM",
     "published": "2026-11-28T19:30:17+00:00",
     "ratio": 51.5,
@@ -17199,12 +17215,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 211,
+    "hours": 212,
     "id": "Q3NszsFlLVQ",
     "published": "2026-11-29T13:59:55+00:00",
     "ratio": 15.8,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 9",
-    "views": 294448
+    "views": 294605
    }
   ]
  },
@@ -24230,6 +24246,39 @@
   "topic": "North Texas tornado damage",
   "us": true
  },
+ "northern-ireland-whiskey-revival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T10:06:56+00:00",
+  "headlines": [
+   "Inside Northern Ireland's whiskey revival and a ‘life-changing’ cocktail that costs 1,000 pounds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T10:06:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZUVyVTE4UUpJZ2xHLVZIaTQyM1dGN0x4WjZsVmRHS213LWd3X2xGb1VnWjF6TG5UZUlkRmZaWmNFVDNCemRsdVBXSmg5YldiR3NnbjE2d2FkbGdnT040V0ZiVzJ5R0M3VkZaYWppellEaFdGbzRtaEw4MTBLNUtpaE5MSFdmM3RjbDZwZEIzN3ZoUXItbUM5NUpvNVA4M3FSRDVrYTJxNXZqdllNUnFIMnhZWUF2TXdob2Fya0pqYk1vX2QyNzAxNlFfQkpIbEtMa2pBaEx0MVB4UE0zdHF1TTR4Ml9QZ0ZhX05wUnZpN25HT1Etd0ItSERVM1NVUXR1ckJ3OEZNb0xRSnNuMlNiSmo4NGhRcG94ZnBHTmRJMGo2eV9rN0pB?oc=5",
+   "published": "2026-12-08T10:00:00+00:00",
+   "title": "Inside Northern Ireland's whiskey revival and a ‘life-changing’ cocktail that costs 1,000 pounds"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZUVyVTE4UUpJZ2xHLVZIaTQyM1dGN0x4WjZsVmRHS213LWd3X2xGb1VnWjF6TG5UZUlkRmZaWmNFVDNCemRsdVBXSmg5YldiR3NnbjE2d2FkbGdnT040V0ZiVzJ5R0M3VkZaYWppellEaFdGbzRtaEw4MTBLNUtpaE5MSFdmM3RjbDZwZEIzN3ZoUXItbUM5NUpvNVA4M3FSRDVrYTJxNXZqdllNUnFIMnhZWUF2TXdob2Fya0pqYk1vX2QyNzAxNlFfQkpIbEtMa2pBaEx0MVB4UE0zdHF1TTR4Ml9QZ0ZhX05wUnZpN25HT1Etd0ItSERVM1NVUXR1ckJ3OEZNb0xRSnNuMlNiSmo4NGhRcG94ZnBHTmRJMGo2eV9rN0pB?oc=5",
+  "names": [],
+  "one_line": "Northern Ireland experiences a whiskey revival featuring a luxury cocktail priced at 1,000 pounds.",
+  "recent": [
+   {
+    "published": "2026-12-08T10:00:00+00:00",
+    "source": "Inside Halton",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Inside Halton"
+  ],
+  "title": "Inside Northern Ireland's whiskey revival and a ‘life-changing’ cocktail that costs 1,000 pounds",
+  "topic": "Northern Ireland whiskey revival",
+  "us": false
+ },
  "northern-liberties-tree-lighting": {
   "alerted": null,
   "big_sent": false,
@@ -29296,12 +29345,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 157,
+    "hours": 158,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
     "ratio": 2.9,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 142344
+    "views": 142407
    }
   ]
  },
@@ -37059,12 +37108,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 58,
+    "hours": 59,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 5.8,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 25707
+    "views": 25815
    }
   ]
  },
@@ -38925,12 +38974,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 67,
+    "hours": 68,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 4.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 81946
+    "views": 81976
    }
   ]
  },
@@ -38959,12 +39008,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 68,
+    "hours": 69,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 12.0,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 39421
+    "views": 39590
    }
   ]
  },
@@ -38990,21 +39039,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 19,
+    "hours": 20,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 68226
+    "views": 69689
    },
    {
     "channel": "Unreal Zone",
-    "hours": 43,
+    "hours": 44,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 28963
+    "views": 29032
    }
   ]
  },
@@ -39045,30 +39094,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 163,
+    "hours": 164,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 7.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 129441
+    "views": 129722
    },
    {
     "channel": "Unreal Zone",
-    "hours": 115,
+    "hours": 116,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 62955
+    "views": 63063
    },
    {
     "channel": "Unreal Zone",
-    "hours": 90,
+    "hours": 91,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 36292
+    "views": 36452
    }
   ]
  },
@@ -39094,12 +39143,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 135,
+    "hours": 136,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 4.9,
+    "ratio": 5.0,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 236621
+    "views": 237879
    }
   ]
  },
