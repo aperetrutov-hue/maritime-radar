@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -640,6 +640,20 @@
    "score": 30,
    "story": "four-crew-members-rescued-mindoro",
    "title": "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "panama-canal-water-scarcity",
+   "title": "El Niño's low rainfall in Panama Canal affecting local port traffic",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
    "us": false
   }
  ],
