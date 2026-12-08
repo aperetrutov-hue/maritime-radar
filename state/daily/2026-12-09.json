@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -54,6 +54,20 @@
    "score": 25,
    "story": "carmel-coast-illegal-fishing",
    "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "johns-creek-home-fire",
+   "title": "Johns Creek Home Damaged by Gas-Fed Fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "launceston-food-court-crash",
+   "title": "Driver charged over fatal crash into Launceston food court",
    "us": false
   }
  ],
