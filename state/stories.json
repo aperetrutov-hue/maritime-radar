@@ -1465,6 +1465,41 @@
   "topic": "Greyhound facility abuse investigation",
   "us": false
  },
+ "anthem-of-the-seas-nz-weather": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T09:28:11+00:00",
+  "headlines": [
+   "Anthem Of The Seas Cancels New Zealand Port Visit Due To Weather"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T09:28:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0ZVB3VTJ5cGhIWW1nTjVqb1NMYUszSHhJSE45bF9aOFRralBKRU1BT3FmZ0Z0QXRpdDZtS3NJNkYzZXNHbV9SdXA5dUhNZFJ6VHNtTmpaVUg2NExLX05pNk93N0lhTmhUUndnOQ?oc=5",
+   "published": "2026-12-08T06:11:37+00:00",
+   "title": "Anthem Of The Seas Cancels New Zealand Port Visit Due To Weather"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0ZVB3VTJ5cGhIWW1nTjVqb1NMYUszSHhJSE45bF9aOFRralBKRU1BT3FmZ0Z0QXRpdDZtS3NJNkYzZXNHbV9SdXA5dUhNZFJ6VHNtTmpaVUg2NExLX05pNk93N0lhTmhUUndnOQ?oc=5",
+  "names": [
+   "Anthem of the Seas"
+  ],
+  "one_line": "Anthem of the Seas cancelled a New Zealand port visit due to adverse weather conditions.",
+  "recent": [
+   {
+    "published": "2026-12-08T06:11:37+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Addicts"
+  ],
+  "title": "Anthem Of The Seas Cancels New Zealand Port Visit Due To Weather",
+  "topic": "Anthem of the Seas New Zealand weather cancellation",
+  "us": true
+ },
  "antipolo-water-treatment-plant-inauguration": {
   "alerted": null,
   "big_sent": false,
@@ -24457,6 +24492,39 @@
   ],
   "title": "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
   "topic": "Norwegian Sun voyage cancelled",
+  "us": true
+ },
+ "norwich-transfer-station-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T09:28:11+00:00",
+  "headlines": [
+   "Crews respond to fire at Norwich transfer station"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T09:28:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
+   "published": "2026-12-08T09:19:00+00:00",
+   "title": "Crews respond to fire at Norwich transfer station"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
+  "names": [],
+  "one_line": "Emergency crews responded to a fire at a transfer station in Norwich.",
+  "recent": [
+   {
+    "published": "2026-12-08T09:19:00+00:00",
+    "source": "WFSB",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WFSB"
+  ],
+  "title": "Crews respond to fire at Norwich transfer station",
+  "topic": "Norwich transfer station fire",
   "us": true
  },
  "npfl-remo-stars-plateau-united-preview": {
