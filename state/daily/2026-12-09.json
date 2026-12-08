@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -133,6 +133,20 @@
    "story": "sabine-river-boat-adrift-search",
    "title": "Orange man missing after going fishing in Sabine River",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "el-nino-record-heat",
+   "title": "Will El Niño slow your holiday packages?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "Serious allegation about the crew stranded on the ship that ran aground in Kilyos",
+   "us": false
   }
  ],
  "morning_sent": false,
