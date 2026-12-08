@@ -1,5 +1,5 @@
 {
- "ai_calls": 111,
+ "ai_calls": 112,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -260,6 +260,11 @@
    "conf": 95,
    "reason": "Economic pressure and sanctions from the US targeting Iranian oil shipping networks in an ongoing geopolitical conflict",
    "title": "Iranian Economy Suffers Further Under US Oil Sanctions"
+  },
+  {
+   "conf": 85,
+   "reason": "Russian naval strategy and military presence in the Mediterranean Sea",
+   "title": "Can the Russians Remain Eyeless in the Mediterranean?"
   }
  ],
  "items": [
@@ -2208,6 +2213,48 @@
    "story": "eymard-marine-mv-steel-city",
    "title": "Eymard Marine Construction and Repair Builds M/V Steel City",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Makeshift ‘SOS’ sign and orange flag save sailor adrift 2 days near Key West",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "sabine-river-boat-adrift-search",
+   "title": "Search underway for missing Orange man after boat found adrift in Sabine River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "remembering-the-edmund-fitzgerald",
+   "title": "Remembering the Edmund Fitzgerald",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-water-scarcity",
+   "title": "After Driest November on Record, Panama Canal Expects More Daily Transit Cuts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "el-nino-record-heat",
+   "title": "How El Niño could affect your holiday gift shopping and delivery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-navy-autonomous-mine-neutralising-system",
+   "title": "Royal Navy says autonomous mine neutralisation system ready to deploy",
+   "us": false
   }
  ],
  "morning_sent": true,
