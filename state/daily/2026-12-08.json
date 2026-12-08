@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -44,6 +44,31 @@
    "conf": 90,
    "reason": "Discusses military security vessels, naval drone carriers, and submarine proposals for naval defense.",
    "title": "Security Vessel News Roundup | December 8 – French drone carrier, Korean submarine proposal for Chile and more"
+  },
+  {
+   "conf": 75,
+   "reason": "Seizure of oil tanker connected to US sanctions and Venezuela policy",
+   "title": "Court rejects forfeiture claim by White House for oil tanker seized off Venezuela"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical tensions and attacks in Middle East anchorage zones",
+   "title": "Fujairah anchorage is the new Iranian target"
+  },
+  {
+   "conf": 90,
+   "reason": "European sanctions on Russian oil shipments and shadow fleet",
+   "title": "Sanctions considered in Europe on oil product shipments to Russia"
+  },
+  {
+   "conf": 85,
+   "reason": "Seized tanker linked to international sanctions enforcement",
+   "title": "Seized tanker Smyrtos remains anchored of south of England coast"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctions evasion tactics and shadow fleet operations tied to the war in Ukraine",
+   "title": "Russia shifts shadow-fleet to Russian flag after EU crackdown"
   }
  ],
  "items": [
@@ -703,6 +728,48 @@
    "score": 25,
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "adirondac-fire-investigation",
+   "title": "NTSB investigation finds that Adirondac Steamboat fire was \"Likely electrical\"",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "waymo-cars-miami-dade",
+   "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-florida-heat-weather",
+   "title": "Warm temperatures continue across South Florida, but a short breezy reprieve could be coming our way",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "royal-navy-autonomous-mine-neutralising-system",
+   "title": "Royal Navy turns North Sea tech into mine hunting robots",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Dominican Republic on Alert as Cuban Ship Drifts Toward Tourist Beach",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "shipwreck-windfall-cubans",
+   "title": "Containers wash ashore after sinking of vessel off Cuba",
    "us": false
   }
  ],
