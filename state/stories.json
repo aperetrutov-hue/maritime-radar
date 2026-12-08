@@ -6090,24 +6090,32 @@
   "breaking": false,
   "first_seen": "2026-12-08T15:26:32+00:00",
   "headlines": [
-   "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later"
+   "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later",
+   "The Oil Spill Nobody Owned"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
+  "last_seen": "2026-12-08T18:21:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0JiUDltMGRCdU5zWEJ1UzhieGpPLWRhYWsyTmxtTF9IdEVOTl8tUDJndTRWdGVaUWo4SlY2aUs2N0JuV0VDRlplSFBGbGtMTjcyQ2tIS0dlN296RUxKMVotRUY0WlhGZ2liMUdZQVd2X2lUeGdaZmhVYVdZMXZfNWRzSUw1YmJISG9VWEoxVGpnOWNMN1Fac2NuQQ?oc=5",
-   "published": "2026-12-07T17:39:27+00:00",
-   "title": "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later"
+   "link": "https://maritime-executive.com/article/the-oil-spill-nobody-owned",
+   "published": "2026-12-08T18:15:00+00:00",
+   "title": "The Oil Spill Nobody Owned"
   },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0JiUDltMGRCdU5zWEJ1UzhieGpPLWRhYWsyTmxtTF9IdEVOTl8tUDJndTRWdGVaUWo4SlY2aUs2N0JuV0VDRlplSFBGbGtMTjcyQ2tIS0dlN296RUxKMVotRUY0WlhGZ2liMUdZQVd2X2lUeGdaZmhVYVdZMXZfNWRzSUw1YmJISG9VWEoxVGpnOWNMN1Fac2NuQQ?oc=5",
+  "link": "https://maritime-executive.com/article/the-oil-spill-nobody-owned",
   "names": [],
-  "one_line": "An article looks back at the disaster of the oil tanker Castillo de Bellver 35 years later.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Puente de Mando"
+  "one_line": "An oil pollution disaster stemming from a grounded tanker at Al Qibliyyah has gone unclaimed and unowned for five months.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:15:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
   ],
-  "title": "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later",
+  "score": 50,
+  "sources": [
+   "Puente de Mando",
+   "The Maritime Executive"
+  ],
+  "title": "The Oil Spill Nobody Owned",
   "topic": "Castillo de Bellver oil tanker disaster",
   "us": false
  },
@@ -12493,6 +12501,41 @@
   "topic": "Express Skopelitis anchor loss",
   "us": false
  },
+ "eymard-marine-mv-steel-city": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:21:03+00:00",
+  "headlines": [
+   "Eymard Marine Construction and Repair Builds M/V Steel City"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:21:03+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/eymard-marine-construction-repair-builds-544893",
+   "published": "2026-12-08T17:55:51+00:00",
+   "title": "Eymard Marine Construction and Repair Builds M/V Steel City"
+  },
+  "link": "https://www.marinelink.com/news/eymard-marine-construction-repair-builds-544893",
+  "names": [
+   "Steel City"
+  ],
+  "one_line": "Eymard Marine Construction & Repair completed the new vessel M/V Steel City for Hines Furlong Line at its Harvey, Louisiana shipyard.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:55:51+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Eymard Marine Construction and Repair Builds M/V Steel City",
+  "topic": "Eymard Marine builds M/V Steel City",
+  "us": true
+ },
  "fairhaven-boat-explosion-storm": {
   "alerted": "2026-12-08T11:05:02+00:00",
   "big_sent": false,
@@ -18817,18 +18860,20 @@
   "breaking": false,
   "first_seen": "2026-12-08T12:22:42+00:00",
   "headlines": [
-   "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)"
+   "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
+   "Island Offshore’s first hybrid construction vessel begins sea trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T12:22:42+00:00",
+  "last_seen": "2026-12-08T18:21:03+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/island-offshores-hybrid-construction-544878",
-   "published": "2026-12-08T12:07:22+00:00",
-   "title": "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)"
+   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/island-evolution-hybrid-sea-trials",
+   "published": "2026-12-08T18:01:18+00:00",
+   "title": "Island Offshore’s first hybrid construction vessel begins sea trials"
   },
   "link": "https://www.marinelink.com/news/island-offshores-hybrid-construction-544878",
   "names": [
-   "Island Evolution"
+   "Island Evolution",
+   "Island Explorer"
   ],
   "one_line": "Island Offshore's new hybrid construction vessel Island Evolution begins sea trials ahead of delivery.",
   "recent": [
@@ -18836,11 +18881,17 @@
     "published": "2026-12-08T12:07:22+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T18:01:18+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 35,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
   "title": "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
   "topic": "hybrid construction vessel sea trials",
@@ -22701,14 +22752,15 @@
   "brk_score": 45,
   "first_seen": "2026-12-08T11:49:36+00:00",
   "headlines": [
-   "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean"
+   "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
+   "Ships have become frontline rescue service for migrants trying to reach Europe"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
+  "last_seen": "2026-12-08T18:21:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1HbDVuVy1jWGhVYWpyWUttU0ctVl9GaDFNd3RSOXFUR2IxdlVZcF9yamZuNkUwalRXSGpVXzFRQjl0M0ozTVlfcXI5ZUpWM0FHRXRUV3FXMGdLZWhFcjdGU0JTQnRZd1VFM0VjVy1DSGI5NkRUaUUwclVwT0diTGl6OXk2bnVPcTdRTlo2WndxTFBlT0p5WHJjYzlkNXJ0cEVuVmw1UndLbWkzWnRHdk1kTlNTcmEzM3VqUFFfYV9HbGPSAcgBQVVfeXFMUE5UTlVqMXNfY25uOVdSSk1BNW1aQmZ2Nkplb1NsUDVmQXFHUWFBTEtaOXFBbmxnR2Y0eUQ2OTJRWUotbDFRdVBVaTVtM1BqNVVBXzZlNG5zcWR2aktfbEJNeHRHUUduWGZMQ1Uwb21Nc0Q4bFE5V1hEWHZiVkpDVm96RlBidU1Bb1FTMnZvTTF6ZmNtWXEwTEFXa2R1Y3ZmQ1hiNWxhU3dJbDZYdTZfMkQza3NPTHNRRGtmN0VSSWc4WlhiT0JJaHc?oc=5",
-   "published": "2026-12-08T11:13:22+00:00",
-   "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean"
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSllSWDNFblBnZHlBWkxQcndvVUMzeUdtQjViYjhYRGpnbWpJeEludjBfS1JpZEdpYjF4UF92Z0FEUF9YX3l4UENZWExPZ2lIQ0N0eDJoeTd5T2RidnVQMkFFNTBWaGV3TjhHR2VOZHcyQlFDZzFiUVdRNE9CTlBrYXc5NHNtYmFsRjQtVUZfWlFhU2VfU2JKMUpxbHRxVEVFNHVlU2RpcEtQUjVxcThrQVhKZFdKa3F5NV8wel9WOGw5WDVOWGRodktrMTU?oc=5",
+   "published": "2026-12-08T14:18:39+00:00",
+   "title": "Ships have become frontline rescue service for migrants trying to reach Europe"
   },
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1HbDVuVy1jWGhVYWpyWUttU0ctVl9GaDFNd3RSOXFUR2IxdlVZcF9yamZuNkUwalRXSGpVXzFRQjl0M0ozTVlfcXI5ZUpWM0FHRXRUV3FXMGdLZWhFcjdGU0JTQnRZd1VFM0VjVy1DSGI5NkRUaUUwclVwT0diTGl6OXk2bnVPcTdRTlo2WndxTFBlT0p5WHJjYzlkNXJ0cEVuVmw1UndLbWkzWnRHdk1kTlNTcmEzM3VqUFFfYV9HbGPSAcgBQVVfeXFMUE5UTlVqMXNfY25uOVdSSk1BNW1aQmZ2Nkplb1NsUDVmQXFHUWFBTEtaOXFBbmxnR2Y0eUQ2OTJRWUotbDFRdVBVaTVtM1BqNVVBXzZlNG5zcWR2aktfbEJNeHRHUUduWGZMQ1Uwb21Nc0Q4bFE5V1hEWHZiVkpDVm96RlBidU1Bb1FTMnZvTTF6ZmNtWXEwTEFXa2R1Y3ZmQ1hiNWxhU3dJbDZYdTZfMkQza3NPTHNRRGtmN0VSSWc4WlhiT0JJaHc?oc=5",
   "names": [],
@@ -22718,11 +22770,17 @@
     "published": "2026-12-08T11:13:22+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T14:18:39+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Daily Mail"
+   "Daily Mail",
+   "TradeWinds News"
   ],
   "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
   "topic": "Migrant boat rammed in Mediterranean",
@@ -24147,19 +24205,19 @@
   "eff": 82,
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "Holland America cruise ship gets stuck on sandbank in Amazon River",
    "Cruise Ship Volendam Runs Aground and Is Refloated After 24 Hours in the Amazon",
    "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
    "Cruise Ship Runs Aground on Bucket-List Voyage, Forcing Port Cancellations",
    "Popular cruise ship gets STUCK on Amazon River sandbar, spends full day aground",
-   "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats"
+   "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats",
+   "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report"
   ],
   "hot": "ms-volendam-amazon-sandbar",
-  "last_seen": "2026-12-08T16:24:47+00:00",
+  "last_seen": "2026-12-08T18:21:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkxfd3R3UEg5MGlVS2NqdDV5LTBsS2dOZ01Kb3BSVFZpWDVkd2UtY0RjVl9wR1d6amtxN0lWQTFFOFpIakpIbU1faThqQ1U2RjlRVEtEVWwwRW43elFOclJfNjFyYzdVRGw4N0h4ZWV0TVFjcnpxRDJaNk55SG8zaktaMk1FSTZIdlE?oc=5",
-   "published": "2026-12-08T16:17:12+00:00",
-   "title": "Popular cruise ship gets STUCK on Amazon River sandbar, spends full day aground"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVpvNXFlNlV2OHpxejlCTmhwMXl3c2JNcVNzdS01RFVEU05MR3JPaU1pTUVZaUhkbmdsaXBhN1FSdERzWXFRaGxDc0ZCcmlOdndnbS16cVlfek5xcUgwNUhMRlpydlNIcmtRRTVOZVdkOVg4UUp3XzQ4T1haR0xnY0VDS0J2anFRU1FpOHJn?oc=5",
+   "published": "2026-12-08T18:10:12+00:00",
+   "title": "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report"
   },
   "link": "https://www.marineinsight.com/holland-america-volendam-aground-amazon-river/?utm_source=rss&utm_medium=rss&utm_campaign=holland-america-volendam-aground-amazon-river",
   "names": [
@@ -24186,6 +24244,11 @@
     "published": "2026-12-08T15:59:54+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T18:10:12+00:00",
+    "source": "People.com",
+    "trade": false
    }
   ],
   "score": 85,
@@ -24201,7 +24264,8 @@
    "Marine Insight",
    "https://travelhost.com/",
    "The Sun",
-   "MarineLink"
+   "MarineLink",
+   "People.com"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",

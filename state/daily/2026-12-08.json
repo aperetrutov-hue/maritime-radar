@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 111,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -250,6 +250,16 @@
    "conf": 95,
    "reason": "Connected to refinery attacks in the ongoing war involving Russia.",
    "title": "Refinery attacks leave Russia with more crude for December export"
+  },
+  {
+   "conf": 90,
+   "reason": "US sanctions targeting an Iran-linked oil shipping network connected to geopolitical conflict",
+   "title": "US hits Iran-linked oil shipping network with fresh sanctions"
+  },
+  {
+   "conf": 95,
+   "reason": "Economic pressure and sanctions from the US targeting Iranian oil shipping networks in an ongoing geopolitical conflict",
+   "title": "Iranian Economy Suffers Further Under US Oil Sanctions"
   }
  ],
  "items": [
@@ -2162,6 +2172,41 @@
    "score": 45,
    "story": "pilot-leaflets-cuba-everglades-search",
    "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mediterranean-migrant-boat-rammed",
+   "title": "Ships have become frontline rescue service for migrants trying to reach Europe",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "castillo-de-bellver-tanker-anniversary",
+   "title": "The Oil Spill Nobody Owned",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "island-evolution-sea-trials",
+   "title": "Island Offshore’s first hybrid construction vessel begins sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "eymard-marine-mv-steel-city",
+   "title": "Eymard Marine Construction and Repair Builds M/V Steel City",
    "us": true
   }
  ],
