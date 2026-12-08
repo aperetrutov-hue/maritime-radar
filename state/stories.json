@@ -33,6 +33,33 @@
   "topic": "1971 Karachi Port attack history",
   "us": false
  },
+ "abc7-news-bay-area": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T05:55:24+00:00",
+  "headlines": [
+   "ABC7 News at 11:35pm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T05:55:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ablZlQ3VTWnNhNVRsUzZkWW5pY2Etc1dLM3Fma1J0cVJCV2NnS3dHNlFZR0Q4SlAyV2FwZlFHN0NzQmt5ZTN0OVRYeWtqS1ZxRWfSAVdBVV95cUxPb0RHeEVVQmZnLUQ4amJiQXljcERqVkRsbHpzUTJCTmpwY3pTeTJ6bWdaZWZaM1NHQURwTGpwdkJHbVRaVlpDNzFnSVZwTU9KZVl3bk5zM3c?oc=5",
+   "published": "2026-12-07T08:14:40+00:00",
+   "title": "ABC7 News at 11:35pm"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ablZlQ3VTWnNhNVRsUzZkWW5pY2Etc1dLM3Fma1J0cVJCV2NnS3dHNlFZR0Q4SlAyV2FwZlFHN0NzQmt5ZTN0OVRYeWtqS1ZxRWfSAVdBVV95cUxPb0RHeEVVQmZnLUQ4amJiQXljcERqVkRsbHpzUTJCTmpwY3pTeTJ6bWdaZWZaM1NHQURwTGpwdkJHbVRaVlpDNzFnSVZwTU9KZVl3bk5zM3c?oc=5",
+  "names": [],
+  "one_line": "A late-night local news broadcast covers San Francisco Bay Area headlines.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "ABC7 Bay Area"
+  ],
+  "title": "ABC7 News at 11:35pm",
+  "topic": "ABC7 Bay Area news",
+  "us": true
+ },
  "abudhabi-racket-club-medals": {
   "alerted": null,
   "big_sent": false,
@@ -7670,6 +7697,39 @@
   "topic": "Tanker truck car crash Contra Costa",
   "us": true
  },
+ "cook-islands-deep-seabed": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T05:55:24+00:00",
+  "headlines": [
+   "Scientist becomes first Cook Islander to see her country's deep seabed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T05:55:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS002M292dmRwY2NxZndFVFBkWmk0YW1vSTJnNFdGdUVhekZkN1JiczFUclhKRFRpclBxbTJORWYyMUl5WGdLQWJ5dUkweDdGZGxvRFY0LTdBN3UtQ0doaDd4T2lrYkZJMUFQazNoVV8tRHRGOUlHUDdnZ25XTkZRaFdWYVk?oc=5",
+   "published": "2026-12-07T20:00:00+00:00",
+   "title": "Scientist becomes first Cook Islander to see her country's deep seabed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS002M292dmRwY2NxZndFVFBkWmk0YW1vSTJnNFdGdUVhekZkN1JiczFUclhKRFRpclBxbTJORWYyMUl5WGdLQWJ5dUkweDdGZGxvRFY0LTdBN3UtQ0doaDd4T2lrYkZJMUFQazNoVV8tRHRGOUlHUDdnZ25XTkZRaFdWYVk?oc=5",
+  "names": [],
+  "one_line": "A scientist has become the first Cook Islander to observe her country's deep seabed.",
+  "recent": [
+   {
+    "published": "2026-12-07T20:00:00+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "ABC News & Headlines – Australian Broadcasting Corporation"
+  ],
+  "title": "Scientist becomes first Cook Islander to see her country's deep seabed",
+  "topic": "Cook Islands seabed exploration",
+  "us": false
+ },
  "cook-islands-whale-shark-encounter": {
   "alerted": null,
   "big_sent": false,
@@ -10668,6 +10728,39 @@
   ],
   "title": "Egypt Brings Home 11 Seafarers After Ship Sinks Off Cuba",
   "topic": "Egyptian sailors repatriated from Cuba",
+  "us": false
+ },
+ "el-nino-record-heat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T05:55:24+00:00",
+  "headlines": [
+   "El Nino watch: strongest on record pushes world into uncharted heat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T05:55:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0g2dFp1d0dIMzEzem84Mm1sbHYybHFoam9zdXhLN0NWd0JjZ3dOb0Rva0VlUFVZMkRPZzdzSlZiQ3JWSGlCcTBXUEoxMElPLWYxc2R6X3J1QWZidFE1UW1DclF5MllxZXdvODltcVN0UFZWTTgxVC04ZEFkbzVkV0ZiaXpYRktpcjVfNV81Z0RvY1dYV1htSUxOZGpiQ3pfNU85U2FVakYwQ1l1VmRTU9IBtAFBVV95cUxNWUY2Q1dONkRDVkxtM1Z3MUJOdlFrUGNSelFIdXR2VjZxaU9QbzZFTHU1MnZFcVp5NWdtaWFTdUM4MkhFQm9nTlNJMmNXN09tc2xiMkxaR2pGa1JLUGVKSkdzU3F3RVhfR2xGNGhhc2otZkF0Z2RvWkVraUNMbmRMN29ScVZQY0p0MmppQXBQMWpRak5QUGExWURHSkJvbDAzZVdEZVE1dGNCS3cyZXE3OW4zQWQ?oc=5",
+   "published": "2026-12-08T05:37:11+00:00",
+   "title": "El Nino watch: strongest on record pushes world into uncharted heat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0g2dFp1d0dIMzEzem84Mm1sbHYybHFoam9zdXhLN0NWd0JjZ3dOb0Rva0VlUFVZMkRPZzdzSlZiQ3JWSGlCcTBXUEoxMElPLWYxc2R6X3J1QWZidFE1UW1DclF5MllxZXdvODltcVN0UFZWTTgxVC04ZEFkbzVkV0ZiaXpYRktpcjVfNV81Z0RvY1dYV1htSUxOZGpiQ3pfNU85U2FVakYwQ1l1VmRTU9IBtAFBVV95cUxNWUY2Q1dONkRDVkxtM1Z3MUJOdlFrUGNSelFIdXR2VjZxaU9QbzZFTHU1MnZFcVp5NWdtaWFTdUM4MkhFQm9nTlNJMmNXN09tc2xiMkxaR2pGa1JLUGVKSkdzU3F3RVhfR2xGNGhhc2otZkF0Z2RvWkVraUNMbmRMN29ScVZQY0p0MmppQXBQMWpRak5QUGExWURHSkJvbDAzZVdEZVE1dGNCS3cyZXE3OW4zQWQ?oc=5",
+  "names": [],
+  "one_line": "A record-strong El Nino watch has pushed global temperatures into uncharted heat levels.",
+  "recent": [
+   {
+    "published": "2026-12-08T05:37:11+00:00",
+    "source": "Kuwait Times",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Kuwait Times"
+  ],
+  "title": "El Nino watch: strongest on record pushes world into uncharted heat",
+  "topic": "El Nino record heat",
   "us": false
  },
  "el-nino-weather-pattern": {
@@ -16186,37 +16279,23 @@
    "Hydrogen fire closes Maasvlakte, suspends APMT MVII operations",
    "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
    "Hydrogen pipeline fire brings operations at Rotterdam’s Maasvlakte to a standstill",
-   "APMT MVII restores operations after hydrogen fire closes Maasvlakte"
+   "APMT MVII restores operations after hydrogen fire closes Maasvlakte",
+   "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T15:30:28+00:00",
+  "last_seen": "2026-12-08T05:55:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVxQ1JfWFpqVFRpNHBUYzBONkt0ME9yOWdNUTFSbXdXd0NhXzc1cjF2Z3g4U3haYTUzMUtIcWQtSEFvZHhaSGZhZ195TjN0bnUtcTZqR1I1NUpCLXBDcEJYSHhsYktrT2p4a3dLVXZjaUswNHNuUDIwTWo1b1pHaldyQ0ZNQjhCU1kwREJhTW03cy1aaHdkREJBNEZkRG1SQ3djRkN0VkVyZw?oc=5",
-   "published": "2026-12-07T14:22:35+00:00",
-   "title": "APMT MVII restores operations after hydrogen fire closes Maasvlakte"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbFQ1LXZsX0JSUVpVMEFZemQ5WnQ1d2V2b2lNR011NS1KdFNjcjd6WWxWRnBjSTdORXdUQ2NscXNPRVNoNEs3SjZxY01nemFQMDVReXdUZlh2U1dGeGpDY2EzMkFQM29oaTc1R0xQcDJoZmhQUi13a0k3enVtcDdpb0drNURrbGhlOWs4M3NxZkhKMlpQakRaZDhoMEU4QVRiSXVuczVPZXBxejZxTjlva3FhZzJxcTJleDI3VA?oc=5",
+   "published": "2026-12-08T04:51:27+00:00",
+   "title": "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire"
   },
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tMW03WXBlS1NxLXRjOG9TLVdaTXVXVzJtUnZTbFd5djV2MjhoejlXWXFXNTJvcl8tMkszZFc0dlBpSVpTNXB0MF9oZzlDTTZHTnRDU3ZucU4tSXdkMmV3RGk3LVY4V0ptYmJFVGFNVmE?oc=5",
   "names": [],
   "one_line": "A hydrogen pipeline fire halted operations at Rotterdam’s Maasvlakte.",
   "recent": [
    {
-    "published": "2026-12-07T07:50:07+00:00",
-    "source": "WorldCargo News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T10:18:00+00:00",
-    "source": "Flexport",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T08:40:00+00:00",
-    "source": "Kuehne+Nagel",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T14:22:35+00:00",
-    "source": "WorldCargo News",
+    "published": "2026-12-08T04:51:27+00:00",
+    "source": "Ship & Bunker",
     "trade": false
    }
   ],
@@ -16224,7 +16303,8 @@
   "sources": [
    "WorldCargo News",
    "Flexport",
-   "Kuehne+Nagel"
+   "Kuehne+Nagel",
+   "Ship & Bunker"
   ],
   "title": "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
   "topic": "Hydrogen fire closes Maasvlakte",
@@ -18157,28 +18237,24 @@
   "eff": 10,
   "first_seen": "2026-12-07T06:18:50+00:00",
   "headlines": [
-   "Eight die in Kilimanjaro road crash"
+   "Eight die in Kilimanjaro road crash",
+   "Tanzania: Eight Die in Kilimanjaro Road Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-07T06:18:50+00:00",
+  "last_seen": "2026-12-08T05:55:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zYlYtU0ZJcEVIV1NOLWpZN2VMdS1jb0lXNzdwNU5ZYlVXeUYtN2NaSkZvTngySWFweER3c3k0Qm1qZjJydjV1aHliSWVRUng4ZXkxbjQ3U3llQWx5WVZOdF93MFg4dFZiUTdWVQ?oc=5",
-   "published": "2026-12-07T05:47:31+00:00",
-   "title": "Eight die in Kilimanjaro road crash"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvREVxcHc5WXBjRzhiRXFVSEVSWHppc2NwazFFNmZRc050YWJiQVBBNEwydDZieEViaE0wR2tCQW9pbTFvMnA5NEdqZjJWOTdqU0FCRHZacnFlVzg?oc=5",
+   "published": "2026-12-07T10:24:48+00:00",
+   "title": "Tanzania: Eight Die in Kilimanjaro Road Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zYlYtU0ZJcEVIV1NOLWpZN2VMdS1jb0lXNzdwNU5ZYlVXeUYtN2NaSkZvTngySWFweER3c3k0Qm1qZjJydjV1aHliSWVRUng4ZXkxbjQ3U3llQWx5WVZOdF93MFg4dFZiUTdWVQ?oc=5",
   "names": [],
   "one_line": "Eight people died in a road crash in Kilimanjaro.",
-  "recent": [
-   {
-    "published": "2026-12-07T05:47:31+00:00",
-    "source": "Daily News",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 10,
   "sources": [
-   "Daily News"
+   "Daily News",
+   "allAfrica.com"
   ],
   "title": "Eight die in Kilimanjaro road crash",
   "topic": "Kilimanjaro road crash",
@@ -31366,6 +31442,38 @@
   "topic": "Airbus wind-rotor RoRo delivery",
   "us": false
  },
+ "sports-achievements-commentary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T05:55:24+00:00",
+  "headlines": [
+   "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil..."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T05:55:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRvRko2eUc2VjdNUm8yd05UakVweDlLWTNTT2VzaEZsaDF0bTIyTUY0VUJGNEVTb2VxTTk0VVpmNHJGMWZZc2VWRU9GdXVLTmdnMklNWVdTRHFpUTcxMzJjNXJmOFRzNmlscVFLR2pCZnhILWd1aUF5Z1piWVkyVm5YMG54QlhsM28yYm05Y2NoY3daa085YTJzbkpLbG5KaXBtZnU5dlRKWngwR3FTcENZNWhGMzVJVGVBeS1nM0RHTVkwREItZ0c4MVBDZUlKbERqaXhR?oc=5",
+   "published": "2026-12-07T12:06:13+00:00",
+   "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil..."
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRvRko2eUc2VjdNUm8yd05UakVweDlLWTNTT2VzaEZsaDF0bTIyTUY0VUJGNEVTb2VxTTk0VVpmNHJGMWZZc2VWRU9GdXVLTmdnMklNWVdTRHFpUTcxMzJjNXJmOFRzNmlscVFLR2pCZnhILWd1aUF5Z1piWVkyVm5YMG54QlhsM28yYm05Y2NoY3daa085YTJzbkpLbG5KaXBtZnU5dlRKWngwR3FTcENZNWhGMzVJVGVBeS1nM0RHTVkwREItZ0c4MVBDZUlKbERqaXhR?oc=5",
+  "names": [
+   "Majlinda",
+   "Nora",
+   "Loriana",
+   "Akil"
+  ],
+  "one_line": "A sports commentary piece highlights notable athletic performances and returns.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Bota Sot"
+  ],
+  "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil...",
+  "topic": "Sports achievements commentary",
+  "us": false
+ },
  "springfield-homes-market": {
   "alerted": null,
   "big_sent": false,
@@ -36811,6 +36919,41 @@
   ],
   "title": "Springdale Fire says no injuries reported in WATCO warehouse collapse",
   "topic": "WATCO warehouse collapse in Springdale",
+  "us": true
+ },
+ "waterford-pedestrian-struck-two-vehicles": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T05:55:24+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-08T05:55:24+00:00",
+  "headlines": [
+   "Person suffers serious injuries after being struck by two vehicles in Waterford"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T05:55:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzBjUnk0bGdnVjFlUC1yajY5M09wNnNvajg2cklaVEhvQ1NzejJwZHlfd2VLalBTUXpUdlpmU0VWWW90dlNOdkZsUDBtajBuY3BfS25tT0RwaHNSTEJBSGlhcTgyeU9PRGFYZ3BmOElXLWNBZFR0NHkzR050MGxyLU1pMFFWdXhiX2pFR29OdnBwMThRdFBN?oc=5",
+   "published": "2026-12-07T23:26:00+00:00",
+   "title": "Person suffers serious injuries after being struck by two vehicles in Waterford"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzBjUnk0bGdnVjFlUC1yajY5M09wNnNvajg2cklaVEhvQ1NzejJwZHlfd2VLalBTUXpUdlpmU0VWWW90dlNOdkZsUDBtajBuY3BfS25tT0RwaHNSTEJBSGlhcTgyeU9PRGFYZ3BmOElXLWNBZFR0NHkzR050MGxyLU1pMFFWdXhiX2pFR29OdnBwMThRdFBN?oc=5",
+  "names": [],
+  "one_line": "A person suffered serious injuries after being struck by two vehicles in Waterford.",
+  "recent": [
+   {
+    "published": "2026-12-07T23:26:00+00:00",
+    "source": "WFSB",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "WFSB"
+  ],
+  "title": "Person suffers serious injuries after being struck by two vehicles in Waterford",
+  "topic": "Waterford pedestrian crash",
   "us": true
  },
  "watertight-doors-safety-advisory": {

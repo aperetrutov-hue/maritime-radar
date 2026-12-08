@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -654,6 +654,55 @@
    "score": 75,
    "story": "cargo-ship-aground-turkish-black-sea",
    "title": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "el-nino-record-heat",
+   "title": "El Nino watch: strongest on record pushes world into uncharted heat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "waterford-pedestrian-struck-two-vehicles",
+   "title": "Person suffers serious injuries after being struck by two vehicles in Waterford",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "kilimanjaro-road-crash",
+   "title": "Tanzania: Eight Die in Kilimanjaro Road Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "abc7-news-bay-area",
+   "title": "ABC7 News at 11:35pm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cook-islands-deep-seabed",
+   "title": "Scientist becomes first Cook Islander to see her country's deep seabed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sports-achievements-commentary",
+   "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hydrogen-fire-maasvlakte-apmt",
+   "title": "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire",
    "us": false
   }
  ],
