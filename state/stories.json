@@ -2479,6 +2479,39 @@
   "topic": "Baltic dry bulk index gains",
   "us": false
  },
+ "baltic-dry-bulk-index-rises": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:11:32+00:00",
+  "headlines": [
+   "Baltic dry bulk index rises to two-month high across all segments"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:11:32+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-rises-to-two-month-high-across-all-segments",
+   "published": "2026-12-08T17:40:43+00:00",
+   "title": "Baltic dry bulk index rises to two-month high across all segments"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-rises-to-two-month-high-across-all-segments",
+  "names": [],
+  "one_line": "The Baltic dry bulk index rose to a two-month high across all segments.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:40:43+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Baltic dry bulk index rises to two-month high across all segments",
+  "topic": "Baltic dry bulk index rises",
+  "us": false
+ },
  "baltic-klipper-container-loss": {
   "alerted": null,
   "big_sent": false,
@@ -6888,18 +6921,19 @@
   "headlines": [
    "Chinese builder launches car carrier and containership on same day",
    "Chinese yard lays keel of new 3,100TEU container vessel for Israel's XT Shipping",
-   "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid"
+   "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid",
+   "New 24,000TEU CMA CGM boxship begins maiden voyage from China"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
+  "last_seen": "2026-12-08T18:11:32+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/dalian-cosco-product-tanker-construction",
-   "published": "2026-12-08T11:28:32+00:00",
-   "title": "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid"
+   "link": "https://www.bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
+   "published": "2026-12-08T17:29:58+00:00",
+   "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China"
   },
-  "link": "https://www.bairdmaritime.com/shipping/boxships/xt-shipping-weihai-keel-laying",
+  "link": "https://www.bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
   "names": [],
-  "one_line": "A Chinese shipyard lays the keel for a new 3,100TEU container vessel ordered by XT Shipping.",
+  "one_line": "The fourth of 10 dual-fuel container ships in the Yangzijiang series has begun its maiden voyage from China.",
   "recent": [
    {
     "published": "2026-12-08T07:25:35+00:00",
@@ -6915,13 +6949,18 @@
     "published": "2026-12-08T11:28:32+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T17:29:58+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
    "Baird Maritime"
   ],
-  "title": "Chinese yard lays keel of new 3,100TEU container vessel for Israel's XT Shipping",
+  "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China",
   "topic": "Chinese shipyard launches dual-fuel vessels",
   "us": false
  },
@@ -8794,38 +8833,40 @@
   "alerted": "2026-12-07T19:54:35+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T11:05:02+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-08T18:11:32+00:00",
+  "brk_score": 75,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
    "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
-   "Police Seek Missing Costa Favolosa Passenger After St. Kitts Port Visit"
+   "Police Seek Missing Costa Favolosa Passenger After St. Kitts Port Visit",
+   "Cruise passenger missing after Caribbean stop"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T18:11:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tcklRcFNJLU1DYzJ3VEhTbkFWbmZwV3pyU0lEZEt4bGF5T0J3WXhXZ0FoLXVBdGhOV2hhSDd0Q0lzcFdndDNkNHJiM19hZ1hBSnpIbmt0SnZ4RkMxMkFSUTVkVDRDc2V5dlJF?oc=5",
-   "published": "2026-12-08T05:20:40+00:00",
-   "title": "Police Seek Missing Costa Favolosa Passenger After St. Kitts Port Visit"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3VHTGlBOHVSYWpkUnQteFhvejQ2dkJ1cGtkVDdtOTNCUWJoeXh4b1dOUXR4dXVjTmVSZHZJaXF0MEFxQ3ZTZ1RHc3lObGRhWFFwU21HaHNqWEhZeFpodHRlRkx3RjAwbWZuLTRHc1B0anZabmtPanBCcFdhcndDZjhNRzE2X0NDVkNB?oc=5",
+   "published": "2026-12-08T15:35:18+00:00",
+   "title": "Cruise passenger missing after Caribbean stop"
   },
-  "link": "https://www.cruisehive.com/cruise-passenger-missing-after-ship-departs-st-kitts-without-him/227768",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3VHTGlBOHVSYWpkUnQteFhvejQ2dkJ1cGtkVDdtOTNCUWJoeXh4b1dOUXR4dXVjTmVSZHZJaXF0MEFxQ3ZTZ1RHc3lObGRhWFFwU21HaHNqWEhZeFpodHRlRkx3RjAwbWZuLTRHc1B0anZabmtPanBCcFdhcndDZjhNRzE2X0NDVkNB?oc=5",
   "names": [],
-  "one_line": "A 35-year-old cruise passenger goes missing after the Costa Favolosa departs St. Kitts without him.",
+  "one_line": "A cruise passenger was reported missing after the ship departed from a Caribbean port stop.",
   "recent": [
    {
-    "published": "2026-12-08T05:20:40+00:00",
-    "source": "Cruise Addicts",
+    "published": "2026-12-08T15:35:18+00:00",
+    "source": "AOL.com",
     "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
    "Cruise Hive",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "AOL.com"
   ],
-  "title": "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
+  "title": "Cruise passenger missing after Caribbean stop",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
   "us": true
  },
@@ -10424,6 +10465,39 @@
   "topic": "Derecktor USACE survey vessel",
   "us": true
  },
+ "dht-acquires-vlcc-newbuildings": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:11:32+00:00",
+  "headlines": [
+   "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:11:32+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/dht-hengli-vlcc-share-deal",
+   "published": "2026-12-08T17:43:32+00:00",
+   "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/dht-hengli-vlcc-share-deal",
+  "names": [],
+  "one_line": "Tanker owner DHT acquired 10 VLCC newbuildings from an Eastern Pacific unit.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:43:32+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
+  "topic": "DHT acquires VLCC newbuildings",
+  "us": false
+ },
  "diane-rehm-health-update": {
   "alerted": null,
   "big_sent": false,
@@ -10683,6 +10757,39 @@
   ],
   "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings",
   "topic": "Disney Jonas Brothers sailings",
+  "us": true
+ },
+ "disney-magic-panama-canal-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:11:32+00:00",
+  "headlines": [
+   "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:11:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWVXMTQxMjRieUJyRVk3OE5LWkJUdEFBQm1fVTdEMjlZdnA1QTM1NzdvZnlCV203VVNjLWgwOWRIRmdSTl90Ukh5YWZwekc1cUEweE1TTk9VMTZQazJCTVMzVm9CaklHYUpwdEptclROVnJRMjEtSEhETEZyNTA4WUVtMWU3bnJ0Q3ZONE1ubFBXa1MxbmZORGxRQVUwMG16Y2FrT1dST25PM2RILTUzMm1FcExySU1mQ1hMOWw1ZS1nMHRENDU2SldJcGdnaU5RY09peUpieWNHaFUzbUVhS3NNVQ?oc=5",
+   "published": "2026-12-08T17:58:31+00:00",
+   "title": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWVXMTQxMjRieUJyRVk3OE5LWkJUdEFBQm1fVTdEMjlZdnA1QTM1NzdvZnlCV203VVNjLWgwOWRIRmdSTl90Ukh5YWZwekc1cUEweE1TTk9VMTZQazJCTVMzVm9CaklHYUpwdEptclROVnJRMjEtSEhETEZyNTA4WUVtMWU3bnJ0Q3ZONE1ubFBXa1MxbmZORGxRQVUwMG16Y2FrT1dST25PM2RILTUzMm1FcExySU1mQ1hMOWw1ZS1nMHRENDU2SldJcGdnaU5RY09peUpieWNHaFUzbUVhS3NNVQ?oc=5",
+  "names": [],
+  "one_line": "A trip log details the first day of a 14-night Panama Canal cruise aboard the Disney Magic.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:58:31+00:00",
+    "source": "The Disney Cruise Line Blog",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Disney Cruise Line Blog"
+  ],
+  "title": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026",
+  "topic": "Disney Magic Panama Canal cruise trip log",
   "us": true
  },
  "disney-treasure-europe-2028": {
@@ -20167,18 +20274,19 @@
   "headlines": [
    "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
    "Emergency crews respond after West Knox County crash leaves tanker overturned",
-   "Road closed after tanker carrying fuel overturns, spills during West Knox County crash"
+   "Road closed after tanker carrying fuel overturns, spills during West Knox County crash",
+   "Knox County diesel tanker crash prompts response from Tennessee conservation department"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
+  "last_seen": "2026-12-08T18:11:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1VPSmdJSzFPYVlKRTVyTzJGel93Y0lEazFDZDY5bDVIQUVwYXJySmw5NnhXa0ZDMXF5RzM0ZVZXYjdRN3M2TmppOWV3WFo1aEZkaTdVTExNdGNPR1lXb29JYVE3NjJFVEhFT3dGTUcxMEQ1U3pYcWxmanM5M0JoYUNseUF6ekpYSG55MdIBkgFBVV95cUxOZ05QMVM2LUtrd0tHOU5RcFdlVDZ3YnhkSjdDbHVDbTYzaHZ2N29FaGFMRFdxMjNVWTZDbllRUlNfSUhuU0p4S0I5ZUprbnhrZkd3WkJQbUVJY1VsMjRLclJQRFNiOEd3ZmN1TGhEdXU2Q3ItVE5pXzY4eDdtWHA3cGc3c2F0bU11bXhiVC1mamxRQQ?oc=5",
-   "published": "2026-12-08T14:09:55+00:00",
-   "title": "Road closed after tanker carrying fuel overturns, spills during West Knox County crash"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXRadUN2dlZ5RS0tWnJQbGNHVlozZVNqS011VVh3b1ZWc1JleVFGRnZqQ3dua0VCVXJiamxnUkJYZV9kN3NIZzAwUjJVOGhSRXBKQzNpaWduaDJCZ3RUVWxidGpuQ2NucmVlejJBbFQxQWxIOEZiRllOZDVmSVF1R3IzRzdHelFUdld3T2JzUDhiNDRYYWt4VVc4QlN2YW45ZS1sRk9XMlVHUkJlN19HdktRMUo?oc=5",
+   "published": "2026-12-08T16:45:00+00:00",
+   "title": "Knox County diesel tanker crash prompts response from Tennessee conservation department"
   },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajhkTGJKVTZFN2xobHIxdkxaakNKaTh6d1hqeklmZ2xBNUd3TFZfRG1xZk1EWVNKZ013eERUTlVwRGtzZmQydmJ5RE1fai0xaWZuZVh6U21yYWRTX3NvQTJ1TGRMLWZNQjZVek1rZ2F5UFRFdDMwcGNPT21tcW83NE9OQ2dfZEZXUXE2WGlONHg4OVpvWTA0NnNfMXBoOTd0WUxLVzh6b1BxYVNi?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXRadUN2dlZ5RS0tWnJQbGNHVlozZVNqS011VVh3b1ZWc1JleVFGRnZqQ3dua0VCVXJiamxnUkJYZV9kN3NIZzAwUjJVOGhSRXBKQzNpaWduaDJCZ3RUVWxidGpuQ2NucmVlejJBbFQxQWxIOEZiRllOZDVmSVF1R3IzRzdHelFUdld3T2JzUDhiNDRYYWt4VVc4QlN2YW45ZS1sRk9XMlVHUkJlN19HdktRMUo?oc=5",
   "names": [],
-  "one_line": "A crash between a car and a tanker truck causes a spill in Knox County.",
+  "one_line": "A diesel tanker crash in Knox County prompted a response from the Tennessee conservation department.",
   "recent": [
    {
     "published": "2026-12-08T14:04:00+00:00",
@@ -20194,14 +20302,19 @@
     "published": "2026-12-08T14:09:55+00:00",
     "source": "WATE 6 On Your Side",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T16:45:00+00:00",
+    "source": "WVLT",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
    "WVLT",
    "WATE 6 On Your Side"
   ],
-  "title": "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
+  "title": "Knox County diesel tanker crash prompts response from Tennessee conservation department",
   "topic": "Car and tanker truck crash",
   "us": true
  },
@@ -24973,6 +25086,33 @@
   "topic": "MV Maa Vizag maritime museum",
   "us": false
  },
+ "n1-kroonstad-weighbridge-plate-stolen": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:11:32+00:00",
+  "headlines": [
+   "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:11:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTelRRXzUxVWIwcTFrUEtVZENUMTI4SDNJOTRNcFFXdy02a09NMzZDdjZKWnN5Z25ZYkUwVXk3Q2VXbUpKaVk5NDZnOEF0elZYdVlRZWxqQVJiMl9GVU1ScV9pNXg4MnRjdFRBX1FYNNIBdEFVX3lxTE5zdmZwSTVLRk5naFJzYUN1b0dzY3dRUExTTmZwaXc5bjhoMmQzWDdPcUdPVTRmNnBXTVhIX21qaXZ2TTN1al90Y0hlT3VJVzZvLTVXMkJvVjVsWGVOX3dCS0NLSUYxS2VEb3VXazVUdFpwazRU?oc=5",
+   "published": "2026-12-08T04:17:00+00:00",
+   "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTelRRXzUxVWIwcTFrUEtVZENUMTI4SDNJOTRNcFFXdy02a09NMzZDdjZKWnN5Z25ZYkUwVXk3Q2VXbUpKaVk5NDZnOEF0elZYdVlRZWxqQVJiMl9GVU1ScV9pNXg4MnRjdFRBX1FYNNIBdEFVX3lxTE5zdmZwSTVLRk5naFJzYUN1b0dzY3dRUExTTmZwaXc5bjhoMmQzWDdPcUdPVTRmNnBXTVhIX21qaXZ2TTN1al90Y0hlT3VJVzZvLTVXMkJvVjVsWGVOX3dCS0NLSUYxS2VEb3VXazVUdFpwazRU?oc=5",
+  "names": [],
+  "one_line": "A stolen weighbridge plate created a dangerous hazard on the N1 near Kroonstad.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "SA Trucker"
+  ],
+  "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad",
+  "topic": "stolen weighbridge plate hazard",
+  "us": false
+ },
  "nakilat-lng-carrier-damage-arabian-gulf": {
   "alerted": "2026-12-08T11:05:02+00:00",
   "big_sent": false,
@@ -29127,31 +29267,38 @@
   "eff": 30,
   "first_seen": "2026-12-07T12:07:15+00:00",
   "headlines": [
-   "Pilot who dropped leaflets over Cuba says he’s safe amid Everglades search",
    "Pilot flies again after dropping leaflets over Cuba",
    "Pilot who dropped leaflets over Cuba may be planning another mission",
    "Pilot linked to plane that flew over Cuba makes new claims",
    "Pilot who flew over Cuba dropping leaflets crash landed in the Everglades",
-   "Canadian pilot who dropped leaflets over Havana declared missing in Everglades"
+   "Canadian pilot who dropped leaflets over Havana declared missing in Everglades",
+   "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T18:11:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnhnVzdibE1LOWRqR1FlajVQczNpZk5HV28xUkZOMmdIaGtnYktESUdCd1BLQXB4ZFNXNVlKWjk3Yzg1eWtlTGNPMmdLYVNjWXpFTXNNTmxjS01WWTRfSTdoQXZ4RGhYUXdwTVZPRG5YU0JCTzF1TkJydkpGdlFWR3ZRZDdMa0NCTjd5MWVtRkFWNkxWUWhzRzVBVktpTlI4UXVUWXNnckNQdEhNcEk0?oc=5",
-   "published": "2026-12-07T23:04:00+00:00",
-   "title": "Pilot who flew over Cuba dropping leaflets crash landed in the Everglades"
+   "link": "https://loosecannon.substack.com/p/havana-leaflet-dude-previously-wanted",
+   "published": "2026-12-08T17:35:23+00:00",
+   "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)"
   },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObzdXVDRVbkt5YmdqT2V5ZmtuOEpiZGI5ZElTVnAxLVFOUGhmTkFtVUNvME9DTnhXaUxYb2lSQnY4Z0lEOGNSQUxva01ZNGZxeFYtaFBxSnJjZVNRdXBjOTVJa0VXakp3X3hGZ1JmMWFjeHpyMUxZMXlLVHlSTFRCMGNwUl8yWUhFMTYyWDdnVjA2dDdwaFducE40bk5nOC1ZYWVkaUs0WmlsREI0OGNFYWhQbHo2cEFQenRYOS1KdV90TU95QmhJMFd1NHdjQnk3ZzRJ?oc=5",
+  "link": "https://loosecannon.substack.com/p/havana-leaflet-dude-previously-wanted",
   "names": [],
-  "one_line": "A Canadian pilot who dropped leaflets over Havana has been declared missing in the Everglades.",
-  "recent": [],
-  "score": 35,
+  "one_line": "A Canadian pilot previously known for leaflet drops previously attempted to sail to Cuba in a houseboat.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:35:23+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 45,
   "sources": [
    "CBS News",
    "NBC 6 South Florida",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Loose Cannon"
   ],
-  "title": "Canadian pilot who dropped leaflets over Havana declared missing in Everglades",
+  "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)",
   "topic": "Pilot safe amid Everglades search",
   "us": true
  },
@@ -38875,6 +39022,39 @@
   ],
   "title": "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug",
   "topic": "Intruder on USCG icebreaker",
+  "us": true
+ },
+ "uscg-marine-incident-reporting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:11:32+00:00",
+  "headlines": [
+   "You are involved in a “minor” Marine Incident…So you think!"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:11:32+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
+   "published": "2026-12-08T16:14:35+00:00",
+   "title": "You are involved in a “minor” Marine Incident…So you think!"
+  },
+  "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
+  "names": [],
+  "one_line": "An advisory highlights when mariners should report minor marine incidents to the U.S. Coast Guard.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:14:35+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "You are involved in a “minor” Marine Incident…So you think!",
+  "topic": "reporting minor marine incidents to USCG",
   "us": true
  },
  "uscg-mariner-credentials": {

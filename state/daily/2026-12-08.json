@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 110,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -245,6 +245,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to refinery attacks in the ongoing war involving Russia.",
+   "title": "Refinery attacks leave Russia with more crude for December export"
   }
  ],
  "items": [
@@ -2095,6 +2100,69 @@
    "story": "adriatic-timber-structure-discovery",
    "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "n1-kroonstad-weighbridge-plate-stolen",
+   "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "chinese-builder-launches-ships",
+   "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uscg-marine-incident-reporting",
+   "title": "You are involved in a “minor” Marine Incident…So you think!",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dht-acquires-vlcc-newbuildings",
+   "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "baltic-dry-bulk-index-rises",
+   "title": "Baltic dry bulk index rises to two-month high across all segments",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Knox County diesel tanker crash prompts response from Tennessee conservation department",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise passenger missing after Caribbean stop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "disney-magic-panama-canal-cruise",
+   "title": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "pilot-leaflets-cuba-everglades-search",
+   "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)",
+   "us": true
   }
  ],
  "morning_sent": true,
