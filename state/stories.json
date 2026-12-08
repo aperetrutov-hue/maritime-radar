@@ -5136,6 +5136,41 @@
   "topic": "Cargo ship fire in Persian Gulf",
   "us": false
  },
+ "cargo-ship-grounded-sa-huynh": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T11:49:36+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-08T11:49:36+00:00",
+  "headlines": [
+   "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T11:49:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1lGODdJUEZtWEx1R0VWaUlrbENReWhQQ2NlbFh6Z1RtbFdKVTcwLTRWOUhmNDNFTDN1dkNxUWdaZ0hJajZ3WlZrN0pGMDJ6ZGVQQ1NkNlFsVG9wcEtIMzlxLVRjM1NaOENEUlRjdEtXMjg1Sjg1ZC0xY0l1LWd6YU1fX2FFWlo4aXJ6a09XN0NWaHBpYXc?oc=5",
+   "published": "2026-12-08T10:04:24+00:00",
+   "title": "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil."
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1lGODdJUEZtWEx1R0VWaUlrbENReWhQQ2NlbFh6Z1RtbFdKVTcwLTRWOUhmNDNFTDN1dkNxUWdaZ0hJajZ3WlZrN0pGMDJ6ZGVQQ1NkNlFsVG9wcEtIMzlxLVRjM1NaOENEUlRjdEtXMjg1Sjg1ZC0xY0l1LWd6YU1fX2FFWlo4aXJ6a09XN0NWaHBpYXc?oc=5",
+  "names": [],
+  "one_line": "Emergency teams work urgently to pump out thousands of liters of oil from a cargo ship grounded off Sa Huynh.",
+  "recent": [
+   {
+    "published": "2026-12-08T10:04:24+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "title": "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil.",
+  "topic": "Cargo ship grounded in Sa Huynh",
+  "us": false
+ },
  "cargo-ship-sinks-anzali-port": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -6494,30 +6529,42 @@
   "breaking": false,
   "first_seen": "2026-12-08T08:20:27+00:00",
   "headlines": [
-   "Chinese builder launches car carrier and containership on same day"
+   "Chinese builder launches car carrier and containership on same day",
+   "Chinese yard lays keel of new 3,100TEU container vessel for Israel's XT Shipping",
+   "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T08:20:27+00:00",
+  "last_seen": "2026-12-08T11:49:36+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/shanghai-waigaoqiao-dual-fuel-floatout",
-   "published": "2026-12-08T07:25:35+00:00",
-   "title": "Chinese builder launches car carrier and containership on same day"
+   "link": "https://www.bairdmaritime.com/shipping/tankers/dalian-cosco-product-tanker-construction",
+   "published": "2026-12-08T11:28:32+00:00",
+   "title": "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid"
   },
-  "link": "https://www.bairdmaritime.com/shipping/shanghai-waigaoqiao-dual-fuel-floatout",
+  "link": "https://www.bairdmaritime.com/shipping/boxships/xt-shipping-weihai-keel-laying",
   "names": [],
-  "one_line": "A Chinese shipbuilder simultaneously launched a car carrier and a containership after completing dockside generator and ramp tests.",
+  "one_line": "A Chinese shipyard lays the keel for a new 3,100TEU container vessel ordered by XT Shipping.",
   "recent": [
    {
     "published": "2026-12-08T07:25:35+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T11:14:09+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-08T11:28:32+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "Baird Maritime"
   ],
-  "title": "Chinese builder launches car carrier and containership on same day",
+  "title": "Chinese yard lays keel of new 3,100TEU container vessel for Israel's XT Shipping",
   "topic": "Chinese shipyard launches dual-fuel vessels",
   "us": false
  },
@@ -8808,22 +8855,32 @@
   "breaking": false,
   "first_seen": "2026-12-08T11:05:02+00:00",
   "headlines": [
-   "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details"
+   "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details",
+   "Italian cruise liner MS AIDAstella arrives in Maldives with 2,810 passengers"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T11:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHVWeUM0QVVuRFpVVkYyNmFWTTJHSE1DQW1GQjVsM1RsdWhrRVIxQ19yTXlQSHc0S3VWaFBtNC1yYVlfd3g2TkZBRTNxV2VZSjdSd3RCSk05eXhKcWtURVVLRHF4Rk9CLWZremI4SWFXSS1HTG91VjRuQURqS1pKeVhVQndSd2FfcFEzODNsal8zLUtsYUpXSy0yeEluLWw1Um5r?oc=5",
-   "published": "2026-12-07T16:07:01+00:00",
-   "title": "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details"
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5WU09lTWhodFpIWUhESmlrQlBBYzlIb3NMQURoRGRjVFVvazRkdG5zMVo5bFp4eEhLd3FXcHB3dVFBVHM?oc=5",
+   "published": "2026-12-08T10:00:59+00:00",
+   "title": "Italian cruise liner MS AIDAstella arrives in Maldives with 2,810 passengers"
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHVWeUM0QVVuRFpVVkYyNmFWTTJHSE1DQW1GQjVsM1RsdWhrRVIxQ19yTXlQSHc0S3VWaFBtNC1yYVlfd3g2TkZBRTNxV2VZSjdSd3RCSk05eXhKcWtURVVLRHF4Rk9CLWZremI4SWFXSS1HTG91VjRuQURqS1pKeVhVQndSd2FfcFEzODNsal8zLUtsYUpXSy0yeEluLWw1Um5r?oc=5",
-  "names": [],
+  "names": [
+   "AIDAstella"
+  ],
   "one_line": "New cruise sailings have been announced for multiple ships for the 2027 season.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-08T10:00:59+00:00",
+    "source": "SunOnline International",
+    "trade": false
+   }
+  ],
   "score": 25,
   "sources": [
-   "Yahoo"
+   "Yahoo",
+   "SunOnline International"
   ],
   "title": "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details",
   "topic": "Cruise sailings announcements 2027",
@@ -14542,6 +14599,33 @@
   "topic": "Seaplane emergency landing in Gilbert",
   "us": true
  },
+ "gilded-age-tv-hint": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T11:49:36+00:00",
+  "headlines": [
+   "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T11:49:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQazZuYjk4NUV3MUxGbUpIUGU4UWRlWXk3VU5YNnFaYXpBOGpCeVEzV0NrVTlQdDRuV2hkeXVqTWlhX05EM2d6QzNqcFFNb0VOSE04THEyLU5YMWNreTRjRnJSbEJ6eU9aV2hxUjlaT19wcVI4NGsxbGtUSGtKY2YzbmdoVjNaRElPUklpTzRBaHVxankwN3NkR0MzcnVGclpINlo4Q0NqUFZGVUVYM2hBdXpzeHY4N2xyZURtSDBPRllNWnRoakpDeDE3TG5aZHNkc2luNW9iLTFJTWttLVR0emItYw?oc=5",
+   "published": "2026-12-07T22:32:35+00:00",
+   "title": "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQazZuYjk4NUV3MUxGbUpIUGU4UWRlWXk3VU5YNnFaYXpBOGpCeVEzV0NrVTlQdDRuV2hkeXVqTWlhX05EM2d6QzNqcFFNb0VOSE04THEyLU5YMWNreTRjRnJSbEJ6eU9aV2hxUjlaT19wcVI4NGsxbGtUSGtKY2YzbmdoVjNaRElPUklpTzRBaHVxankwN3NkR0MzcnVGclpINlo4Q0NqUFZGVUVYM2hBdXpzeHY4N2xyZURtSDBPRllNWnRoakpDeDE3TG5aZHNkc2luNW9iLTFJTWttLVR0emItYw?oc=5",
+  "names": [],
+  "one_line": "Actress Carrie Coon drops hints about character storylines in the television series 'The Gilded Age'.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’",
+  "topic": "The Gilded Age television show hint",
+  "us": true
+ },
  "global-cruise-orderbook-update": {
   "alerted": null,
   "big_sent": false,
@@ -14874,30 +14958,39 @@
   "breaking": false,
   "first_seen": "2026-12-08T09:37:50+00:00",
   "headlines": [
-   "GreenVenergy presenta un self safety case certificato per le batterie dei toys"
+   "GreenVenergy presenta un self safety case certificato per le batterie dei toys",
+   "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T09:37:50+00:00",
+  "last_seen": "2026-12-08T11:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnNXdXVta1VxbWxlMnBhVXlHa2V2UWU5bUZYNHJkaTdJckdmRjVyRXZPWHdWQkRPYUNGUmV6bU1mZ2o4SkgxYnVicjRVN0RZR0FKLW9nVTBGVWhEM3dQaktRbVltUFZxU1l0NEtGVS1iWFRpMjlSd04xUEtjbWJqMFJOSmx0VjJicmQybVh5VHY4bGsycl9vMndfTUM1T3B4eXVCRFhLdlAxSmVVZFF4WNIBxgFBVV95cUxNWGt0RHA1b2pPUXVISUR1TzNuOG1CX3FkNHF3cU9KaU9NZkJ5OUZBY2wwV2o0LXhSX1ZrT21qODRJekNoZDZrMFVuMDd3NnQ5TFdEZkh6WUR1VVpjaWh4TXJ5aVFHeHpLY25hUk94TG1VdURlWTk5cFN4el9kcTBMR0hLQTI4TTM2bTI2WGM3ek9pY2JmSU9abHNvU3pJdmVaYUR6YTJ4bmowZ205VWY3RlRBSF9IZ3Q2QUxoSFl2d3dnZE9YblE?oc=5",
-   "published": "2026-12-08T00:53:53+00:00",
-   "title": "GreenVenergy presenta un self safety case certificato per le batterie dei toys"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX1pEWllrV1Iwa0gwQ3ZJNExkNWwxZEpwRzMtN0FSeFIwMmM5NjNjSlhYM0JJczI4a2VKZHg0R0l6X1RNbndSVHpmSnBEakpTTWZDSG1zUE5lWmRtcWljMFIwVW5Lb0otWFJDS2o3YmdNZGs5NE1wQVkycmg?oc=5",
+   "published": "2026-12-08T10:30:00+00:00",
+   "title": "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra"
   },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnNXdXVta1VxbWxlMnBhVXlHa2V2UWU5bUZYNHJkaTdJckdmRjVyRXZPWHdWQkRPYUNGUmV6bU1mZ2o4SkgxYnVicjRVN0RZR0FKLW9nVTBGVWhEM3dQaktRbVltUFZxU1l0NEtGVS1iWFRpMjlSd04xUEtjbWJqMFJOSmx0VjJicmQybVh5VHY4bGsycl9vMndfTUM1T3B4eXVCRFhLdlAxSmVVZFF4WNIBxgFBVV95cUxNWGt0RHA1b2pPUXVISUR1TzNuOG1CX3FkNHF3cU9KaU9NZkJ5OUZBY2wwV2o0LXhSX1ZrT21qODRJekNoZDZrMFVuMDd3NnQ5TFdEZkh6WUR1VVpjaWh4TXJ5aVFHeHpLY25hUk94TG1VdURlWTk5cFN4el9kcTBMR0hLQTI4TTM2bTI2WGM3ek9pY2JmSU9abHNvU3pJdmVaYUR6YTJ4bmowZ205VWY3RlRBSF9IZ3Q2QUxoSFl2d3dnZE9YblE?oc=5",
-  "names": [],
-  "one_line": "GreenVenergy presents a certified self-safety case for lithium batteries used in superyacht water toys.",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX1pEWllrV1Iwa0gwQ3ZJNExkNWwxZEpwRzMtN0FSeFIwMmM5NjNjSlhYM0JJczI4a2VKZHg0R0l6X1RNbndSVHpmSnBEakpTTWZDSG1zUE5lWmRtcWljMFIwVW5Lb0otWFJDS2o3YmdNZGs5NE1wQVkycmg?oc=5",
+  "names": [
+   "Zembra"
+  ],
+  "one_line": "Delta Marine has delivered its newest 46-meter superyacht named Zembra.",
   "recent": [
    {
     "published": "2026-12-08T00:53:53+00:00",
     "source": "SuperYacht24",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T10:30:00+00:00",
+    "source": "SuperYacht Times",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 25,
   "sources": [
-   "SuperYacht24"
+   "SuperYacht24",
+   "SuperYacht Times"
   ],
-  "title": "GreenVenergy presenta un self safety case certificato per le batterie dei toys",
+  "title": "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra",
   "topic": "Superyacht toy battery safety",
   "us": false
  },
@@ -21560,6 +21653,41 @@
   "topic": "Medieval ship preservation budget",
   "us": false
  },
+ "mediterranean-migrant-boat-rammed": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T11:49:36+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-08T11:49:36+00:00",
+  "headlines": [
+   "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T11:49:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1HbDVuVy1jWGhVYWpyWUttU0ctVl9GaDFNd3RSOXFUR2IxdlVZcF9yamZuNkUwalRXSGpVXzFRQjl0M0ozTVlfcXI5ZUpWM0FHRXRUV3FXMGdLZWhFcjdGU0JTQnRZd1VFM0VjVy1DSGI5NkRUaUUwclVwT0diTGl6OXk2bnVPcTdRTlo2WndxTFBlT0p5WHJjYzlkNXJ0cEVuVmw1UndLbWkzWnRHdk1kTlNTcmEzM3VqUFFfYV9HbGPSAcgBQVVfeXFMUE5UTlVqMXNfY25uOVdSSk1BNW1aQmZ2Nkplb1NsUDVmQXFHUWFBTEtaOXFBbmxnR2Y0eUQ2OTJRWUotbDFRdVBVaTVtM1BqNVVBXzZlNG5zcWR2aktfbEJNeHRHUUduWGZMQ1Uwb21Nc0Q4bFE5V1hEWHZiVkpDVm96RlBidU1Bb1FTMnZvTTF6ZmNtWXEwTEFXa2R1Y3ZmQ1hiNWxhU3dJbDZYdTZfMkQza3NPTHNRRGtmN0VSSWc4WlhiT0JJaHc?oc=5",
+   "published": "2026-12-08T11:13:22+00:00",
+   "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1HbDVuVy1jWGhVYWpyWUttU0ctVl9GaDFNd3RSOXFUR2IxdlVZcF9yamZuNkUwalRXSGpVXzFRQjl0M0ozTVlfcXI5ZUpWM0FHRXRUV3FXMGdLZWhFcjdGU0JTQnRZd1VFM0VjVy1DSGI5NkRUaUUwclVwT0diTGl6OXk2bnVPcTdRTlo2WndxTFBlT0p5WHJjYzlkNXJ0cEVuVmw1UndLbWkzWnRHdk1kTlNTcmEzM3VqUFFfYV9HbGPSAcgBQVVfeXFMUE5UTlVqMXNfY25uOVdSSk1BNW1aQmZ2Nkplb1NsUDVmQXFHUWFBTEtaOXFBbmxnR2Y0eUQ2OTJRWUotbDFRdVBVaTVtM1BqNVVBXzZlNG5zcWR2aktfbEJNeHRHUUduWGZMQ1Uwb21Nc0Q4bFE5V1hEWHZiVkpDVm96RlBidU1Bb1FTMnZvTTF6ZmNtWXEwTEFXa2R1Y3ZmQ1hiNWxhU3dJbDZYdTZfMkQza3NPTHNRRGtmN0VSSWc4WlhiT0JJaHc?oc=5",
+  "names": [],
+  "one_line": "A patrol boat rams a dinghy carrying 60 migrants after an interception in the Mediterranean Sea.",
+  "recent": [
+   {
+    "published": "2026-12-08T11:13:22+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
+  "topic": "Migrant boat rammed in Mediterranean",
+  "us": false
+ },
  "mein-schiff-3-bremerhaven-collision": {
   "alerted": null,
   "big_sent": false,
@@ -26562,6 +26690,39 @@
   "topic": "Coast Guard rescues capsized boat",
   "us": false
  },
+ "palm-desert-fire-station": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T11:49:36+00:00",
+  "headlines": [
+   "Palm Desert opens new fire station"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T11:49:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEdIa0NRS1g3dlZzaGFFWDVIRXh2Smt4RXF1YUVyYnkyNG9LYmE4UzFpZ2RQQTVQUUFxVW90T1V0eFlsUVI4Zmk2U3BMSEFFQ3g3LWJvRmVBYXVybVdYSkh0dEpBclAxSHVaTXljQXJLc0NSVVQyMVlsUS1kYU5LSUktSV9KUFo5TEtDWGs2LV9sdGt2SEQzZ0V1bTB0b3FuNkVIcw?oc=5",
+   "published": "2026-12-08T05:16:55+00:00",
+   "title": "Palm Desert opens new fire station"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEdIa0NRS1g3dlZzaGFFWDVIRXh2Smt4RXF1YUVyYnkyNG9LYmE4UzFpZ2RQQTVQUUFxVW90T1V0eFlsUVI4Zmk2U3BMSEFFQ3g3LWJvRmVBYXVybVdYSkh0dEpBclAxSHVaTXljQXJLc0NSVVQyMVlsUS1kYU5LSUktSV9KUFo5TEtDWGs2LV9sdGt2SEQzZ0V1bTB0b3FuNkVIcw?oc=5",
+  "names": [],
+  "one_line": "The city of Palm Desert officially opens a brand new municipal fire station.",
+  "recent": [
+   {
+    "published": "2026-12-08T05:16:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Palm Desert opens new fire station",
+  "topic": "Palm Desert new fire station",
+  "us": true
+ },
  "palnadu-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -29803,15 +29964,15 @@
   "eff": 45,
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
-   "Royal Caribbean Marks Sixth Icon’s Construction Start at Meyer Turku",
    "Royal Caribbean Starts Building Its Sixth Icon Class Mega-Ship in Finland",
    "Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship",
    "Royal Caribbean Just Started Construction on Another Massive Cruise Ship, Set To Debut In 2029",
    "Royal Caribbean begins construction of sixth Icon-class cruise ship at Meyer Turku",
-   "Royal Caribbean Shows No Sign of Slowing Down on New Cruise Ships"
+   "Royal Caribbean Shows No Sign of Slowing Down on New Cruise Ships",
+   "Royal Caribbean’s Sixth Icon Class Ship Officially Underway After Steel-Cutting Ceremony"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T11:49:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2pqc2NVNmNJdWNJak9NOEVGaUxvX3I4QUdReVFsZnVweTU5OFJaQVpNTThTT2FtQk0xcUtEekVVdVNlSlB5TmJ6clQ5b0YtWVlJdVh2MzFFblhtaFVnM1JYal9NRTNMQ3dJSDEyQl84MERTYnlsQWliV1pvUFlwVVRJajJBRnZqX1ctcnRrRQ?oc=5",
    "published": "2026-12-07T19:39:49+00:00",
@@ -29945,14 +30106,16 @@
    "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
    "Royal Navy Project MAKO Autonomous System",
    "Royal Navy turns North Sea tech into mine hunting robots",
-   "Royal Navy ready to send robot submersibles after sea mines, keeping sailors out of the minefield"
+   "Royal Navy ready to send robot submersibles after sea mines, keeping sailors out of the minefield",
+   "Royal Navy ready to deploy its first autonomous mine neutralising system",
+   "From North Sea oil rigs to sea mines: Drones repurposed so Navy can make seas safe"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T11:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWFdHTmtKZkUyMDJRaDVVNERaTnM2SjNBTTd0MHZ6UUpEd19EQnltZUxPM1E2Y3I4UFNadW1QSUF5bC1IN0hBQmZ0TW9hUnNGNUxlbVVWdDVwVGQtamRHOVlLdGVDSERxMjZ6TzhPUkJnMHVvOUFsMXlSdGJSRTlsLTJFMUE0OVItbmwwYXduZllzMU9tV3NhckM4Q2huVm1jVWJqckVQaVNaMURnT1BRM0ZNOUM0SnlpUE8tNTE0QjZrTGs?oc=5",
-   "published": "2026-12-08T10:55:22+00:00",
-   "title": "Royal Navy ready to send robot submersibles after sea mines, keeping sailors out of the minefield"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTRaYmVGYVN2MVpIbnJrYmg3MVJJWnB4R09IOFZjaXEybjlmWm9nZEpRODJrSzJteXVPaU8zT3VwdHNBRVZhMy14U3BFT3NpUS11TU1raTdJWkgyYzZWeUpsYlhSUEpzUk5HbFBrU2JoQ19SZlRXM25YT29TMEdzWmt3SEE5ZkFLTFBqVWY2SmxSRnVCNTgtRHJSclhBZC0zTlNtRUxTX1UtSy1zX3N2ZENocHI?oc=5",
+   "published": "2026-12-08T11:29:02+00:00",
+   "title": "From North Sea oil rigs to sea mines: Drones repurposed so Navy can make seas safe"
   },
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
   "names": [],
@@ -29977,6 +30140,16 @@
     "published": "2026-12-08T10:55:22+00:00",
     "source": "Defence Industry Europe",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T09:43:53+00:00",
+    "source": "Royal Navy",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T11:29:02+00:00",
+    "source": "Forces News",
+    "trade": false
    }
   ],
   "score": 35,
@@ -29984,7 +30157,9 @@
    "Portsmouth News",
    "Joint Forces News",
    "The Scotsman",
-   "Defence Industry Europe"
+   "Defence Industry Europe",
+   "Royal Navy",
+   "Forces News"
   ],
   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
   "topic": "Royal Navy autonomous mine system",
