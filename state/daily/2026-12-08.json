@@ -1,5 +1,5 @@
 {
- "ai_calls": 120,
+ "ai_calls": 121,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -275,6 +275,16 @@
    "conf": 90,
    "reason": "Armed guards on bulker exchange gunfire with pirates off Yemen in the Gulf of Aden",
    "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen"
+  },
+  {
+   "conf": 95,
+   "reason": "US Treasury sanctions targeting Iranian oil exports and shipping networks.",
+   "title": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions"
+  },
+  {
+   "conf": 70,
+   "reason": "Sanctions-related shipping rules for Persian Gulf oil and Chinese tankers.",
+   "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports"
   }
  ],
  "items": [
@@ -2390,6 +2400,55 @@
    "score": 65,
    "story": "portland-harbor-fishing-vessel-sinks",
    "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Crash between car and tanker truck causes diesel spill, Knox County Sheriff’s Office says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "damen-multicat-protunus-naming",
+   "title": "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "baltic-klipper-cargo-loss-maib",
+   "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "siloam-springs-tornado",
+   "title": "Community rallies after EF3 tornado strikes Siloam Springs",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coast-guard-medevac-resilient-lady",
+   "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uscg-towing-vessel-crew-fatigue-alert",
+   "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ransomware-attacks-shipping-ports-surge",
+   "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
    "us": true
   }
  ],

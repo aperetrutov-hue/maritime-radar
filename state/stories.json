@@ -2512,6 +2512,41 @@
   "topic": "Baltic dry bulk index rises",
   "us": false
  },
+ "baltic-klipper-cargo-loss-maib": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T20:17:11+00:00",
+  "headlines": [
+   "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:17:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVBWOGNnQ3FpemZING1ZajBxMWNpczgwNWpRci1fLTd4WmZZbTZ6aWZvX2pZZEhDMEFDcWRlTWQ1TGYzbUpRWWxZT01zTmJubFBmSlpna2J1emFoQW1acVNVRkNCTkVxdnU0bFg4RERITHE2c0lRVGRidUlRalpHT1Q3cG1SRXNCeGdTUGtyd09JcGl0a1hueTI4ZWFlSGVlNmlfOVRpSQ?oc=5",
+   "published": "2026-12-08T18:21:26+00:00",
+   "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVBWOGNnQ3FpemZING1ZajBxMWNpczgwNWpRci1fLTd4WmZZbTZ6aWZvX2pZZEhDMEFDcWRlTWQ1TGYzbUpRWWxZT01zTmJubFBmSlpna2J1emFoQW1acVNVRkNCTkVxdnU0bFg4RERITHE2c0lRVGRidUlRalpHT1Q3cG1SRXNCeGdTUGtyd09JcGl0a1hueTI4ZWFlSGVlNmlfOVRpSQ?oc=5",
+  "names": [
+   "Baltic Klipper"
+  ],
+  "one_line": "The MAIB finds that routine unlashing of containers at sea led to cargo loss aboard the Baltic Klipper.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:21:26+00:00",
+    "source": "gCaptain",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+  "topic": "MAIB report on cargo loss",
+  "us": false
+ },
  "baltic-klipper-container-loss": {
   "alerted": null,
   "big_sent": false,
@@ -7717,36 +7752,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T18:40:27+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-08T20:17:11+00:00",
+  "brk_score": 50,
   "first_seen": "2026-12-08T18:40:27+00:00",
   "headlines": [
-   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of"
+   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
+   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T18:40:27+00:00",
+  "last_seen": "2026-12-08T20:17:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
    "published": "2026-12-08T18:30:37+00:00",
-   "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of"
+   "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
   "names": [
    "Resilient Lady"
   ],
-  "one_line": "The Coast Guard medevaced a passenger from the Resilient Lady cruise ship 123 nautical miles northwest.",
+  "one_line": "The U.S. Coast Guard medevaced a passenger from the Resilient Lady cruise ship northwest of Puerto Rico.",
   "recent": [
+   {
+    "published": "2026-12-08T18:30:37+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
    {
     "published": "2026-12-08T18:30:37+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 50,
   "sources": [
    "United States Coast Guard News (.mil)"
   ],
-  "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
+  "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico",
   "topic": "Coast Guard medevac Resilient Lady cruise ship",
   "us": true
  },
@@ -10000,32 +10041,39 @@
   "breaking": false,
   "first_seen": "2026-12-08T14:08:59+00:00",
   "headlines": [
-   "Damen MultiCat 2712 named Protunus in Rotterdam ceremony"
+   "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
+   "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
+  "last_seen": "2026-12-08T20:17:11+00:00",
   "latest": {
-   "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
-   "published": "2026-12-08T12:52:47+00:00",
-   "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony"
+   "link": "https://maritime-executive.com/article/damen-multicat-2712-named-protunus-in-rotterdam-ceremony",
+   "published": "2026-12-08T19:26:12+00:00",
+   "title": "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony"
   },
-  "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
+  "link": "https://maritime-executive.com/article/damen-multicat-2712-named-protunus-in-rotterdam-ceremony",
   "names": [
    "Protunus"
   ],
-  "one_line": "Damen Shipyards delivered a MultiCat 2712 named Protunus to Protunus B.V. during a ceremony in Rotterdam.",
+  "one_line": "Damen Shipyards delivered and named the MultiCat 2712 vessel Protunus in Rotterdam.",
   "recent": [
    {
     "published": "2026-12-08T12:52:47+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T19:26:12+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "The Maritime Executive"
   ],
-  "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
+  "title": "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony",
   "topic": "Damen MultiCat Protunus named in Rotterdam",
   "us": false
  },
@@ -20444,17 +20492,18 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T17:13:11+00:00",
+  "brk_at": "2026-12-08T20:17:11+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-08T14:18:40+00:00",
   "headlines": [
    "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
    "Emergency crews respond after West Knox County crash leaves tanker overturned",
    "Road closed after tanker carrying fuel overturns, spills during West Knox County crash",
-   "Knox County diesel tanker crash prompts response from Tennessee conservation department"
+   "Knox County diesel tanker crash prompts response from Tennessee conservation department",
+   "Crash between car and tanker truck causes diesel spill, Knox County Sheriff’s Office says"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
+  "last_seen": "2026-12-08T20:17:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXRadUN2dlZ5RS0tWnJQbGNHVlozZVNqS011VVh3b1ZWc1JleVFGRnZqQ3dua0VCVXJiamxnUkJYZV9kN3NIZzAwUjJVOGhSRXBKQzNpaWduaDJCZ3RUVWxidGpuQ2NucmVlejJBbFQxQWxIOEZiRllOZDVmSVF1R3IzRzdHelFUdld3T2JzUDhiNDRYYWt4VVc4QlN2YW45ZS1sRk9XMlVHUkJlN19HdktRMUo?oc=5",
    "published": "2026-12-08T16:45:00+00:00",
@@ -20481,6 +20530,11 @@
    },
    {
     "published": "2026-12-08T16:45:00+00:00",
+    "source": "WVLT",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T14:04:00+00:00",
     "source": "WVLT",
     "trade": false
    }
@@ -30682,6 +30736,39 @@
   "topic": "Vehicle crashes into hotel",
   "us": true
  },
+ "ransomware-attacks-shipping-ports-surge": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T20:17:11+00:00",
+  "headlines": [
+   "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:17:11+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+   "published": "2026-12-08T18:05:10+00:00",
+   "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea"
+  },
+  "link": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+  "names": [],
+  "one_line": "Ransomware attacks targeting shipping companies, ports, and shipyards surged significantly in 2026.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:05:10+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
+  "topic": "Ransomware attacks surge on shipping and ports",
+  "us": true
+ },
  "ravenel-trawler-wreck-found": {
   "alerted": null,
   "big_sent": false,
@@ -33593,10 +33680,11 @@
   "brk_score": 10,
   "first_seen": "2026-12-08T16:24:47+00:00",
   "headlines": [
-   "84 residents displaced after Siloam Springs tornado"
+   "84 residents displaced after Siloam Springs tornado",
+   "Community rallies after EF3 tornado strikes Siloam Springs"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T16:24:47+00:00",
+  "last_seen": "2026-12-08T20:17:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3Jjb3NoZ1VoNVIwOFlqRDNkZDlrSEZIbVcwZTVqZG43RTdsOFlleUNwMUdPUjZWeWxNTDkzNl9yUEpvSDBKT1NnTkE1ZTIyV2tRS3VPMTVxaW5mQjAtRDQ0UjlMangtN2RLNHRnM2JVNUN4RmxkcHhwd0tLQ3JKU2JwdXNJNmtOS1Y3LUpjcDVjUXVhdHVJRXBEbkRPQkRrc3ZRSng1aw?oc=5",
    "published": "2026-12-08T13:43:06+00:00",
@@ -39653,6 +39741,39 @@
   ],
   "title": "Coast Guard interdicts 32 aliens near San Diego",
   "topic": "Coast Guard alien interdiction San Diego",
+  "us": true
+ },
+ "uscg-towing-vessel-crew-fatigue-alert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T20:17:11+00:00",
+  "headlines": [
+   "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:17:11+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+   "published": "2026-12-08T18:13:03+00:00",
+   "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties"
+  },
+  "link": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+  "names": [],
+  "one_line": "The U.S. Coast Guard issued a marine safety alert warning towing vessel operators about crew fatigue.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:13:03+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+  "topic": "Coast Guard warns towing operators on crew fatigue",
   "us": true
  },
  "uscg-transfers-aliens-bahamas": {
