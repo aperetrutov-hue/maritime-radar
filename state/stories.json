@@ -270,6 +270,39 @@
   "topic": "Missing person coroner ruling",
   "us": true
  },
+ "adriatic-timber-structure-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T17:42:17+00:00",
+  "headlines": [
+   "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:42:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IS2tFbG9NWk5NZjZuYThpZUtCcENpQ0VIeWk4Q2F0S3NMUXdQakNjczEtbXFmX1VZT2U5VWkyUndoTjlId2ZwV3VXdDJJWV8xcEpjR1pTNjJLT2tFcC1Ba1VqRWp1aExUWm42UzRSenhhV3BOVjlhYTBha0ZOQ0k?oc=5",
+   "published": "2026-12-08T17:00:00+00:00",
+   "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IS2tFbG9NWk5NZjZuYThpZUtCcENpQ0VIeWk4Q2F0S3NMUXdQakNjczEtbXFmX1VZT2U5VWkyUndoTjlId2ZwV3VXdDJJWV8xcEpjR1pTNjJLT2tFcC1Ba1VqRWp1aExUWm42UzRSenhhV3BOVjlhYTBha0ZOQ0k?oc=5",
+  "names": [],
+  "one_line": "Divers have discovered a 150-meter timber structure under the Adriatic Sea off the coast of Croatia.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:00:00+00:00",
+    "source": "Curiosmos",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Curiosmos"
+  ],
+  "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia",
+  "topic": "Adriatic timber structure discovery",
+  "us": false
+ },
  "adrirep-adriatic-sea-reporting": {
   "alerted": null,
   "big_sent": false,
@@ -19546,6 +19579,41 @@
   "topic": "Sailor rescue from tanker Kairos",
   "us": false
  },
+ "kalymnos-landfill-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T17:42:17+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T17:42:17+00:00",
+  "headlines": [
+   "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:42:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaW05ay1SbnNkOHdjbV8yYW9Ea2M4eExWQnVLZ2hmWlhLYS10Y2VYVUl5SHRRanZ5S1lZVExKV0wyS2xNSWlpWlRRRWQ1djdtLUxBdUlGTFpQbEdnSmFuR1NGUG5fdWhycnFHS3plOWJaTlo0M09lWEcxdXU3TG82Nk4zcV9vbENyTm5oVHYxakIyRVRlZXdpemw1WjJfQlNrdml3aTFlVkVMVFdWODZuX3JLMnItd0pVNl96TTJFNjhaUlpwSndZRHlB?oc=5",
+   "published": "2026-12-08T16:20:07+00:00",
+   "title": "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaW05ay1SbnNkOHdjbV8yYW9Ea2M4eExWQnVLZ2hmWlhLYS10Y2VYVUl5SHRRanZ5S1lZVExKV0wyS2xNSWlpWlRRRWQ1djdtLUxBdUlGTFpQbEdnSmFuR1NGUG5fdWhycnFHS3plOWJaTlo0M09lWEcxdXU3TG82Nk4zcV9vbENyTm5oVHYxakIyRVRlZXdpemw1WjJfQlNrdml3aTFlVkVMVFdWODZuX3JLMnItd0pVNl96TTJFNjhaUlpwSndZRHlB?oc=5",
+  "names": [],
+  "one_line": "A fire at the Kalymnos landfill in Giannochorafa has blanketed the area in thick black smoke.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:20:07+00:00",
+    "source": "Δημοκρατική της Ρόδου",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Δημοκρατική της Ρόδου"
+  ],
+  "title": "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area",
+  "topic": "Kalymnos landfill fire",
+  "us": false
+ },
  "kansas-city-highway-closures": {
   "alerted": null,
   "big_sent": false,
@@ -21832,6 +21900,39 @@
   ],
   "title": "Maputo welcomes first cruise ship of the 2026-2027 Summer season",
   "topic": "Maputo welcomes first cruise ship",
+  "us": false
+ },
+ "mar-adentro-superyacht-concept": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T17:42:17+00:00",
+  "headlines": [
+   "Mar Adentro: A sea-inspired 70m superyacht interior concept"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:42:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVROeG80SkRKWXhQTXZ3bHU1N0xaZ2gweWJ6R2NmTE9KU1hmVUlRZHNSaTFiNm94WlZBUmk5VFpQS0M5RUg2cU8wWmxvUnpfaTdzMzVYUDRVYlQtSE1IY0RrMXdrWTQ1akpHWDJEVXgtM0dYYkY1U3JwOFg4OVdDbHdmazhSaXVDTGN4OTRveUQ?oc=5",
+   "published": "2026-12-08T16:15:00+00:00",
+   "title": "Mar Adentro: A sea-inspired 70m superyacht interior concept"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVROeG80SkRKWXhQTXZ3bHU1N0xaZ2gweWJ6R2NmTE9KU1hmVUlRZHNSaTFiNm94WlZBUmk5VFpQS0M5RUg2cU8wWmxvUnpfaTdzMzVYUDRVYlQtSE1IY0RrMXdrWTQ1akpHWDJEVXgtM0dYYkY1U3JwOFg4OVdDbHdmazhSaXVDTGN4OTRveUQ?oc=5",
+  "names": [],
+  "one_line": "A sea-inspired 70m superyacht interior concept called Mar Adentro has been unveiled.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:15:00+00:00",
+    "source": "SuperYacht Times",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "SuperYacht Times"
+  ],
+  "title": "Mar Adentro: A sea-inspired 70m superyacht interior concept",
+  "topic": "Mar Adentro superyacht interior concept",
   "us": false
  },
  "marathon-runner-collapsed-help": {
@@ -34246,6 +34347,41 @@
   ],
   "title": "Springfield Homes Selling Faster Than Nearly Anywhere in Greater Philadelphia",
   "topic": "Springfield housing market",
+  "us": true
+ },
+ "sr-21-curlew-vehicle-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T17:42:17+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T17:42:17+00:00",
+  "headlines": [
+   "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:42:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YMWlHUWJlRHhRbDlEbFhkenAySXdoQ2hhaFk1bHh1WHlIc0Y5WHR2aDFwNWhMYkRZTlBlVzVjNVd3Q2dDQ05vMzVqVTNpYXg5akg5clRGWUNydTUxWkxDTlZiQQ?oc=5",
+   "published": "2026-12-08T17:39:30+00:00",
+   "title": "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YMWlHUWJlRHhRbDlEbFhkenAySXdoQ2hhaFk1bHh1WHlIc0Y5WHR2aDFwNWhMYkRZTlBlVzVjNVd3Q2dDQ05vMzVqVTNpYXg5akg5clRGWUNydTUxWkxDTlZiQQ?oc=5",
+  "names": [],
+  "one_line": "Two people were injured in a two-vehicle accident on SR-21 near Curlew.",
+  "recent": [
+   {
+    "published": "2026-12-08T17:39:30+00:00",
+    "source": "NewsRadio 560 KPQ",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsRadio 560 KPQ"
+  ],
+  "title": "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew",
+  "topic": "SR-21 Curlew vehicle accident",
   "us": true
  },
  "sr71-refueling-tanker-collision-1970": {

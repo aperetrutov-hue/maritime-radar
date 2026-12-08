@@ -1,5 +1,5 @@
 {
- "ai_calls": 105,
+ "ai_calls": 107,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -230,6 +230,16 @@
    "conf": 80,
    "reason": "Connected to Iran's military capabilities and regional conflict implications.",
    "title": "China’s role in Iran’s military recovery raises questions for Washington"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Q-Max LNG Carrier Burns in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions against Russian-linked oil smuggling network tied to ongoing conflict shadow fleet.",
+   "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties"
   }
  ],
  "items": [
@@ -2052,6 +2062,34 @@
    "story": "american-cruise-lines-second-great-lakes-ship",
    "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mar-adentro-superyacht-concept",
+   "title": "Mar Adentro: A sea-inspired 70m superyacht interior concept",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kalymnos-landfill-fire",
+   "title": "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sr-21-curlew-vehicle-accident",
+   "title": "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "adriatic-timber-structure-discovery",
+   "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia",
+   "us": false
   }
  ],
  "morning_sent": true,
