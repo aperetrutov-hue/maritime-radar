@@ -1,5 +1,5 @@
 {
- "ai_calls": 88,
+ "ai_calls": 90,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -225,6 +225,11 @@
    "conf": 95,
    "reason": "Historical military invasion of Panama",
    "title": "He led assaults during the invasion of Panama. 37 years later the Army honored his valor"
+  },
+  {
+   "conf": 80,
+   "reason": "Connected to Iran's military capabilities and regional conflict implications.",
+   "title": "China’s role in Iran’s military recovery raises questions for Washington"
   }
  ],
  "items": [
@@ -1885,6 +1890,41 @@
    "score": 20,
    "story": "castillo-de-bellver-tanker-anniversary",
    "title": "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "trinidadian-woman-curacao-quad-bike-crash",
+   "title": "Trinidadian Woman Dies in Curaçao Quad Bike Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Carnival Luminosa suffered power outage during repositioning cruise from Singapore to Australia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bihar-son-river-boat-capsizing",
+   "title": "9 people including 4 children killed after boat capsizes in Bihar's Son river, rescue ops underway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "man-city-vs-barcelona-lineup",
+   "title": "Real Madrid XI vs Arsenal: Confirmed team news, predicted lineup and injury latest for Champions League",
    "us": false
   }
  ],
