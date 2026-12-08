@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 79,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -220,6 +220,11 @@
    "conf": 100,
    "reason": "Military strike on a ship in the Ukraine conflict zone.",
    "title": "‘No red lines’: Ukraine hits another ship in Black Sea as Zelenskyy vows to defend country"
+  },
+  {
+   "conf": 95,
+   "reason": "Historical military invasion of Panama",
+   "title": "He led assaults during the invasion of Panama. 37 years later the Army honored his valor"
   }
  ],
  "items": [
@@ -1727,6 +1732,69 @@
    "story": "carnival-luminosa-loses-power-darwin",
    "title": "Carnival Luminosa suffers power outage, disrupting essential onboard services",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "disc-dispatch-death-ship",
+   "title": "Disc Dispatch: DEATH SHIP from Kino Lorber",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-4-discovery-bay-crash",
+   "title": "Reported deadly crash closes Highway 4 near Discovery Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "bihar-son-river-boat-capsizing",
+   "title": "9 people killed after boat capsizes in Bihar's Son river, rescue ops underway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "loop-202-red-mountain-crash",
+   "title": "Today in AZ FAST START: Deadly crash closes Loop 202 Red Mountain, deadly Phx house party shooting",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "man-city-vs-barcelona-lineup",
+   "title": "Man City predicted line-up vs Barcelona after Enzo Maresca handed late injury blow",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "containership-sinking-cuba-containers",
+   "title": "Containers wash ashore following containership sinking off Cuba",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "recaap-armed-robbery-incidents-dec",
+   "title": "ReCAAP ISC: Two incidents of armed robbery 1 to 7 December",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "transnet-port-operations-cyberattack",
+   "title": "Transnet moves to restore port operations following cyberattack",
+   "us": false
   }
  ],
  "morning_sent": true,
