@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -7,6 +7,13 @@
    "time": "2026-12-07T23:37:12+00:00",
    "title": "Turkey Uses Breeches Buoy to Rescue Crew from Ship Stranded in Storm",
    "topic": "Turkey breeches buoy ship rescue"
+  },
+  {
+   "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
+   "story": "cargo-ships-trapped-northern-sea-route",
+   "time": "2026-12-08T09:57:14+00:00",
+   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+   "topic": "Cargo ships trapped in Arctic ice"
   }
  ],
  "blocked": [
@@ -1014,6 +1021,34 @@
    "score": 30,
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-florida-traffic-crashes",
+   "title": "Watch: High-Speed Gqeberha Chase As Fleeing Bakkie Crashes Into Car And Spills Diesel | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "portuguese-police-cocaine-ambulances",
+   "title": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "james-taylor-property-fire",
+   "title": "Fire Destroys James Taylor Property in Massachusetts",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ships-trapped-northern-sea-route",
+   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
    "us": false
   }
  ],

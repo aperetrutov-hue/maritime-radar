@@ -5126,6 +5126,42 @@
   "topic": "Cargo ship sinks off Iran port",
   "us": false
  },
+ "cargo-ships-trapped-northern-sea-route": {
+  "alerted": "2026-12-08T09:57:14+00:00",
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T09:57:14+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-08T09:57:14+00:00",
+  "headlines": [
+   "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T09:57:14+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
+   "published": "2026-12-08T09:10:28+00:00",
+   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route"
+  },
+  "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
+  "names": [],
+  "one_line": "Four cargo ships are trapped and drifting in ice in the East Siberian Sea after their icebreaker escort departed.",
+  "recent": [
+   {
+    "published": "2026-12-08T09:10:28+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+  "topic": "Cargo ships trapped in Arctic ice",
+  "us": false
+ },
  "caribbean-cruise-medevac-helicopter": {
   "alerted": null,
   "big_sent": false,
@@ -17905,6 +17941,41 @@
   "topic": "Ocean Atomics US Navy pact",
   "us": true
  },
+ "james-taylor-property-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T09:57:14+00:00",
+  "headlines": [
+   "Fire Destroys James Taylor Property in Massachusetts"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T09:57:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oZk9Vc1YxdEFWUTFQSW1EajQxeDZTSk56NlBZZmJvZGhIOHEyNXd2NzBvbGVTb3VGWXRGYjd2YUpQYWdHZE9paGZSZVFzeTRCRW9SV19ESHA1emFIYThEQ2RwZUxMbmtzVTJKWkdNVEViZzRsdmlN?oc=5",
+   "published": "2026-12-08T09:44:22+00:00",
+   "title": "Fire Destroys James Taylor Property in Massachusetts"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oZk9Vc1YxdEFWUTFQSW1EajQxeDZTSk56NlBZZmJvZGhIOHEyNXd2NzBvbGVTb3VGWXRGYjd2YUpQYWdHZE9paGZSZVFzeTRCRW9SV19ESHA1emFIYThEQ2RwZUxMbmtzVTJKWkdNVEViZzRsdmlN?oc=5",
+  "names": [
+   "James Taylor"
+  ],
+  "one_line": "A fire destroys property belonging to James Taylor in Massachusetts.",
+  "recent": [
+   {
+    "published": "2026-12-08T09:44:22+00:00",
+    "source": "Limapagi",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Limapagi"
+  ],
+  "title": "Fire Destroys James Taylor Property in Massachusetts",
+  "topic": "James Taylor property fire",
+  "us": true
+ },
  "jamestown-holiday-tree-arrival": {
   "alerted": null,
   "big_sent": false,
@@ -27679,6 +27750,39 @@
   "topic": "Port Richey murder-suicide investigation",
   "us": true
  },
+ "portuguese-police-cocaine-ambulances": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T09:57:14+00:00",
+  "headlines": [
+   "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T09:57:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVklfWXpRemNsTnNLeTYtcl8zdnFhRFVPUGlNaDlPN0dPN0hlR3dTQ0EwUVNRLUhZcEJXOF9IbnFaczZDbmp3NTFKRXdSLUdjd0taWnJJUk8tMHhYSXhwdzlTUmNJX0U0ODRLbmVUc1BCWUd2ZXRseGk5ZkIyUWEwRVFJTFpjNHl0?oc=5",
+   "published": "2026-12-08T09:01:59+00:00",
+   "title": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVklfWXpRemNsTnNLeTYtcl8zdnFhRFVPUGlNaDlPN0dPN0hlR3dTQ0EwUVNRLUhZcEJXOF9IbnFaczZDbmp3NTFKRXdSLUdjd0taWnJJUk8tMHhYSXhwdzlTUmNJX0U0ODRLbmVUc1BCWUd2ZXRseGk5ZkIyUWEwRVFJTFpjNHl0?oc=5",
+  "names": [],
+  "one_line": "Portuguese police foil a plot to smuggle three tonnes of cocaine hidden in ambulances.",
+  "recent": [
+   {
+    "published": "2026-12-08T09:01:59+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "AOL.co.uk"
+  ],
+  "title": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances",
+  "topic": "Portuguese police cocaine seizure",
+  "us": false
+ },
  "poseidon-icebreaking-tug-review": {
   "alerted": null,
   "big_sent": false,
@@ -31688,14 +31792,15 @@
   "headlines": [
    "Crashes cause major morning traffic delays across South Florida",
    "Pedestrian struck by 2 vehicles in Waterford: Police",
-   "Dashcam Captures Wrong-Way Container Truck Nearly Causing N3 Head-On Crash"
+   "Dashcam Captures Wrong-Way Container Truck Nearly Causing N3 Head-On Crash",
+   "Watch: High-Speed Gqeberha Chase As Fleeing Bakkie Crashes Into Car And Spills Diesel | SA Trucker"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
+  "last_seen": "2026-12-08T09:57:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51enc1SU0yOWpJV0N2c3pmSEdVOVNnek5mSWVuV2FBblhVemtIVVdHVFdaVGUwdkk2NVVPSVlCUFV1Ym5ZenJTUVhWTnJRZF8wa0I2VDA2V21jdFBuSlJZM19tSHNreFZ3VkFkZjdjbzhKSEJreXfSAXtBVV95cUxPMWNLRXBtU0E4RVV5clpXWTlFVWFabXdESVFnaFZBM2I5Rm1LalNNVkFSRm9TV2hUVS03NXQ2aFN6S2N0SHpwWVBiR3lmSGliYVlGcEp3N2hYMzBvZkN1a0trOWZXSjQ0MV9qby1QQlR5anVxVzNnS21mTFE?oc=5",
-   "published": "2026-12-08T06:17:56+00:00",
-   "title": "Dashcam Captures Wrong-Way Container Truck Nearly Causing N3 Head-On Crash"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFhISjVlRHlCUjNpalRNSmttWElvV0ZrSW5sRzB3R3N1ak1pYjU0OTlRdmh6RWU4T1dRTTVDTm52TUpFSkw1NUg1X2UtSlNmQXRCZldONHVXME9sLVBWb3FScHhGa2d4aW1Nck1tQlMyeWNOcjRicWl2dGZCOTU1X0VZRHdsQdIBiwFBVV95cUxQTE05dkxJejFZTXg3bjFDOUpfel9ZblRYZFlaN1duSk1CeFpiZkxzVlpXenVPMmNVeWdoa3o5Q3lOdERXQXFWWjVCM1lDRTVRbmJNLU44bGVhWmhwRlFRVkhHbXFLUjROWlJGWVhBV2lxSDlnMk1YQnBVOGdYaC1xWVhjbFNJaVpKX1pJ?oc=5",
+   "published": "2026-12-08T09:28:39+00:00",
+   "title": "Watch: High-Speed Gqeberha Chase As Fleeing Bakkie Crashes Into Car And Spills Diesel | SA Trucker"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmlwUEtXQk1Bck5kV0M0ME1na1ozbldCNGR3a3ZQeG9zNGNxMFJGUWhFR01aSkF1VlZfdFZ2UlJJTVdMRG04WWg2VFoyT2k4blMwOEx5Tk9jSklwQ2s1LU5tWGlTZGdGM0J6ekFsSWJ1M3FUekp3N0lONXVRamVCTDJkWTVSYlRLUnBIaTB5Sk80OGdnMzlfSUhZSVR5ZE5oTVV2X1hzUV9SdnJEcHFrZFBRRHFhT0xfT3hFUw?oc=5",
   "names": [],
@@ -31708,6 +31813,11 @@
    },
    {
     "published": "2026-12-08T06:17:56+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T09:28:39+00:00",
     "source": "SA Trucker",
     "trade": false
    }
