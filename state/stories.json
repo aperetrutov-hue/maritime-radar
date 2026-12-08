@@ -36413,6 +36413,41 @@
   "topic": "Turkey breeches buoy ship rescue",
   "us": false
  },
+ "turkey-cargo-ship-grounded-storm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T12:32:18+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-08T12:32:18+00:00",
+  "headlines": [
+   "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T12:32:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWtjQ2pNaWZCMFVzQjVZaTJuZmk5WVBhY1dlLVdTakRFU0ZmYU16Rk0wUUd3eXNLYmtJRU5nMS1MT09aQ1VOQzA0NGY4TE1STDl1WWdfekRvTDA2enQwc3dmejZjaDhUT1lydlRpUENsRWwzbWlVUkFvbWhDdU03T1RGTlJ2dC1ycUFmOGRZSUZlOTgzbHJpdW5fa2w5Zw?oc=5",
+   "published": "2026-12-08T12:27:10+00:00",
+   "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWtjQ2pNaWZCMFVzQjVZaTJuZmk5WVBhY1dlLVdTakRFU0ZmYU16Rk0wUUd3eXNLYmtJRU5nMS1MT09aQ1VOQzA0NGY4TE1STDl1WWdfekRvTDA2enQwc3dmejZjaDhUT1lydlRpUENsRWwzbWlVUkFvbWhDdU03T1RGTlJ2dC1ycUFmOGRZSUZlOTgzbHJpdW5fa2w5Zw?oc=5",
+  "names": [],
+  "one_line": "Turkey rescues 15 seafarers from a grounded cargo ship amid severe weather.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:27:10+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
+  "topic": "cargo ship grounded storm Turkey",
+  "us": false
+ },
  "turkey-cocaine-ship-seizure": {
   "alerted": null,
   "big_sent": false,
