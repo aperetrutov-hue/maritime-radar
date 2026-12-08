@@ -7673,6 +7673,43 @@
   "topic": "Coast Guard medical evacuation from MSC Opera",
   "us": true
  },
+ "coast-guard-medevac-resilient-lady": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T18:40:27+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-08T18:40:27+00:00",
+  "headlines": [
+   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:40:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
+   "published": "2026-12-08T18:30:37+00:00",
+   "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
+  "names": [
+   "Resilient Lady"
+  ],
+  "one_line": "The Coast Guard medevaced a passenger from the Resilient Lady cruise ship 123 nautical miles northwest.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:30:37+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
+  "topic": "Coast Guard medevac Resilient Lady cruise ship",
+  "us": true
+ },
  "coast-guard-medevac-withlacoochee-river": {
   "alerted": null,
   "big_sent": false,
@@ -41315,6 +41352,39 @@
   "title": "Crews respond to Wintersville house fire on Crawford Avenue Wednesday night",
   "topic": "Wintersville house fire",
   "us": true
+ },
+ "wirral-man-bmw-fire-court": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T18:40:27+00:00",
+  "headlines": [
+   "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T18:40:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNFWHA0anBKQVB5QTF2SU1kVmhIM2EyVzdXdmlSbzZ4Sk1lS3pwdGN6cEk5c2tPeDJNQXFSRkpDUWVuRFp4X1dVU0kxVDI4aDUySldvM2M4cFFhNTJkMjdCVmIwanFQLUhXQWNSaS1VeEdfZzJEbGxDR0p1R3BmYUQ4NVNtXzE4U3Zzb3BFQ3FkR2s?oc=5",
+   "published": "2026-12-08T11:06:58+00:00",
+   "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNFWHA0anBKQVB5QTF2SU1kVmhIM2EyVzdXdmlSbzZ4Sk1lS3pwdGN6cEk5c2tPeDJNQXFSRkpDUWVuRFp4X1dVU0kxVDI4aDUySldvM2M4cFFhNTJkMjdCVmIwanFQLUhXQWNSaS1VeEdfZzJEbGxDR0p1R3BmYUQ4NVNtXzE4U3Zzb3BFQ3FkR2s?oc=5",
+  "names": [],
+  "one_line": "A Wirral man accused of setting fire to a BMW has been sent to Crown Court.",
+  "recent": [
+   {
+    "published": "2026-12-08T11:06:58+00:00",
+    "source": "Wirral Globe",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wirral Globe"
+  ],
+  "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court",
+  "topic": "Wirral man BMW fire court",
+  "us": false
  },
  "wolverhampton-wanderers-championship-standings": {
   "alerted": null,
