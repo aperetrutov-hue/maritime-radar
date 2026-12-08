@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -39,6 +39,11 @@
    "conf": 80,
    "reason": "World War II casualty identification (USS Arizona at Pearl Harbor).",
    "title": "USS Arizona Sailor Accounted For From World War II (McGuire, F.)"
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses military security vessels, naval drone carriers, and submarine proposals for naval defense.",
+   "title": "Security Vessel News Roundup | December 8 – French drone carrier, Korean submarine proposal for Chile and more"
   }
  ],
  "items": [
@@ -503,6 +508,20 @@
    "story": "doris-miller-keel-laying",
    "title": "Keel laid for future US Navy aircraft carrier Doris Miller",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "Royal Caribbean begins construction of sixth Icon-class cruise ship at Meyer Turku",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "varthur-gunjur-road-accidents",
+   "title": "Varthur-Gunjur road turns into highway to hell with accidents on the rise",
+   "us": false
   }
  ],
  "morning_sent": false,
