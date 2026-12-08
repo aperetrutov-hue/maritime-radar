@@ -16721,19 +16721,19 @@
   "eff": 40,
   "first_seen": "2026-12-07T08:05:27+00:00",
   "headlines": [
-   "Hydrogen fire closes Maasvlakte, suspends APMT MVII operations",
    "Hydrogen Pipeline Fire Halts Operations at Rotterdam’s Maasvlakte",
    "Hydrogen pipeline fire brings operations at Rotterdam’s Maasvlakte to a standstill",
    "APMT MVII restores operations after hydrogen fire closes Maasvlakte",
    "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire",
-   "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours"
+   "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
+   "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T09:37:50+00:00",
+  "last_seen": "2026-12-08T10:26:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1Z5ckhLcE9UeDZPY2pucDMzd1prbXdaTDRQR2EyMkFSRGRiNmpNZHVLRzBMUm1kZU5yNzlJb0tiRTlqNHlGVzIySFQtV2lNXzB3MGVMU0s0a3VCMkZPX2tBc2p3ajF4VzVFS1R4SF81QUJ0ZEpkTGZjekgzTE5pNFNRRnJEQzc1QnB3U0dB?oc=5",
-   "published": "2026-12-08T09:00:00+00:00",
-   "title": "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWFMd3ViVWw4Z240ZVl6clRFeGFVRXNrb3NsZ1QtQ2tzM0FqdHZHMkdURU5nTGQ3RmhWSGpXRnlTMGR0UkZTNjZFOGFmV2RacDVOWkp3U2tzV3c3Skh2cXZzSjhNWURFRWpQSGtMb1Q4SXh5YTZPU3R4Y0hFWDR0cUxDN0dMUmtkaER0OFhsbjZtMnlmd1JMTHc0SnppYy1HRUU4WWlhbERPOWlwTlBBMQ?oc=5",
+   "published": "2026-12-08T09:58:26+00:00",
+   "title": "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte"
   },
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tMW03WXBlS1NxLXRjOG9TLVdaTXVXVzJtUnZTbFd5djV2MjhoejlXWXFXNTJvcl8tMkszZFc0dlBpSVpTNXB0MF9oZzlDTTZHTnRDU3ZucU4tSXdkMmV3RGk3LVY4V0ptYmJFVGFNVmE?oc=5",
   "names": [],
@@ -16747,6 +16747,11 @@
    {
     "published": "2026-12-08T09:00:00+00:00",
     "source": "NL Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T09:58:26+00:00",
+    "source": "WorldCargo News",
     "trade": false
    }
   ],
@@ -16795,6 +16800,41 @@
   "title": "Hyundai Glovis Introduces World’s Largest Car Carrier",
   "topic": "Hyundai Glovis car carriers",
   "us": false
+ },
+ "i-10-car-fire-new-orleans": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T10:26:18+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T10:26:18+00:00",
+  "headlines": [
+   "Video captures intense car fire along I-10 in New Orleans"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T10:26:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVhxYXpRZHNhelhzVDVuaEp6dWUtWlNvOWVpZlIwVTBHWk5yeE81NVlPeHJWY1ZjeWZaYlNxQm9SeWZUd01STkNHaThHYkpvdTEyX0hHcDhtNk9oY3lSMFZMNzBrbXp6b2RjeklnbmMyVmZxdkVpNGVzTFVqQ0lCQzVnSjJUNmRoMmNWSjBqY1FPV0xmdmR0bnAyZVdjOV90cm9MclVLNzM0MnJB?oc=5",
+   "published": "2026-12-08T04:17:58+00:00",
+   "title": "Video captures intense car fire along I-10 in New Orleans"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVhxYXpRZHNhelhzVDVuaEp6dWUtWlNvOWVpZlIwVTBHWk5yeE81NVlPeHJWY1ZjeWZaYlNxQm9SeWZUd01STkNHaThHYkpvdTEyX0hHcDhtNk9oY3lSMFZMNzBrbXp6b2RjeklnbmMyVmZxdkVpNGVzTFVqQ0lCQzVnSjJUNmRoMmNWSjBqY1FPV0xmdmR0bnAyZVdjOV90cm9MclVLNzM0MnJB?oc=5",
+  "names": [],
+  "one_line": "A video captures an intense car fire along the I-10 in New Orleans.",
+  "recent": [
+   {
+    "published": "2026-12-08T04:17:58+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Video captures intense car fire along I-10 in New Orleans",
+  "topic": "I-10 car fire New Orleans",
+  "us": true
  },
  "i-55-semitrailer-incident": {
   "alerted": null,
@@ -33474,6 +33514,39 @@
   ],
   "title": "The Swedish Club: Lessons learned from a grounding during port departure",
   "topic": "Ship grounding safety lessons",
+  "us": false
+ },
+ "swedish-club-rescue-boat-drill-injuries": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T10:26:18+00:00",
+  "headlines": [
+   "The Swedish Club: Lessons learned from a rescue boat drill that ended in injuries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T10:26:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanQxNkVpMlRxSVVTbFVXY0pFbzByTmVaZFpPZUNmMXp0VjA2SHdETUJqMEx1Q1ZiamZVSU1sRzZ0a0pVYW51REhTRm83cFRSMXNLODAtSmJELXk4LUFkdkMxcG1HT3kzd0M3U2lrMmNLSGhNV3RYUVZDaEtJVHY5TFktU2s1M2ZRUV9Na1praFdZM1ctcHV2T3VTMVhRUHZlRmlVTHNvWQ?oc=5",
+   "published": "2026-12-08T09:56:15+00:00",
+   "title": "The Swedish Club: Lessons learned from a rescue boat drill that ended in injuries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanQxNkVpMlRxSVVTbFVXY0pFbzByTmVaZFpPZUNmMXp0VjA2SHdETUJqMEx1Q1ZiamZVSU1sRzZ0a0pVYW51REhTRm83cFRSMXNLODAtSmJELXk4LUFkdkMxcG1HT3kzd0M3U2lrMmNLSGhNV3RYUVZDaEtJVHY5TFktU2s1M2ZRUV9Na1praFdZM1ctcHV2T3VTMVhRUHZlRmlVTHNvWQ?oc=5",
+  "names": [],
+  "one_line": "The Swedish Club shared lessons learned from a rescue boat drill accident that resulted in injuries.",
+  "recent": [
+   {
+    "published": "2026-12-08T09:56:15+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "The Swedish Club: Lessons learned from a rescue boat drill that ended in injuries",
+  "topic": "Rescue boat drill injuries",
   "us": false
  },
  "swindon-dad-tanker-crash-memorial": {
