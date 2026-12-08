@@ -1,5 +1,5 @@
 {
- "ai_calls": 119,
+ "ai_calls": 120,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -2376,6 +2376,20 @@
    "score": 10,
    "story": "james-taylor-property-fire",
    "title": "Fire destroys Massachusetts home owned by singer James Taylor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cruise-ship-rescues-multiple",
+   "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "portland-harbor-fishing-vessel-sinks",
+   "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
    "us": true
   }
  ],

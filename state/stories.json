@@ -7392,6 +7392,39 @@
   "topic": "Coast Guard drug seizure",
   "us": true
  },
+ "coast-guard-cruise-ship-rescues-multiple": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T19:38:30+00:00",
+  "headlines": [
+   "Coast Guard Completes More Than 10 Cruise Ship Rescues"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T19:38:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWms3R0p2Z1Z4bldxSjRQdzhISGRWVjJ1Ry1FYkdpTjJMelpaRW1BQ3ZMcVNpX0NfM2NCQUpxdkU4WnlzYjdraHJBb0J1aGlsWTRlSnB0ZDZkbmk4WGJTUkk0YmRuUQ?oc=5",
+   "published": "2026-12-08T19:12:00+00:00",
+   "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWms3R0p2Z1Z4bldxSjRQdzhISGRWVjJ1Ry1FYkdpTjJMelpaRW1BQ3ZMcVNpX0NfM2NCQUpxdkU4WnlzYjdraHJBb0J1aGlsWTRlSnB0ZDZkbmk4WGJTUkk0YmRuUQ?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard completed multiple medevacs and rescues involving cruise ships.",
+  "recent": [
+   {
+    "published": "2026-12-08T19:12:00+00:00",
+    "source": "Peradaban.id",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Peradaban.id"
+  ],
+  "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues",
+  "topic": "Coast Guard cruise ship rescues",
+  "us": true
+ },
  "coast-guard-cutter-st-ignace-security": {
   "alerted": null,
   "big_sent": false,
@@ -30010,6 +30043,41 @@
   ],
   "title": "Fire destroys home in Portage Lake last week",
   "topic": "Portage Lake home fire destruction",
+  "us": true
+ },
+ "portland-harbor-fishing-vessel-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T19:38:30+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-08T19:38:30+00:00",
+  "headlines": [
+   "Fishing vessel sinks in Portland Harbor, causing diesel spill"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T19:38:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNHVnoybFdWbVkxOFBWeVhlZWMwS1JRUjhmdU9yeFhGMjhkRU5QTTRHdlpWR2NpbnBNWjB0Rkx5N2Y2c2gwbnhiU0RmR2NfYlJtZW9VbmQ0RDdZVFRpVTkzQ1dUVXdNMzhJcXkxWVFKOWNDaTNDdWk3Wnc4SlIxQUNnTjA?oc=5",
+   "published": "2026-12-08T19:29:00+00:00",
+   "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNHVnoybFdWbVkxOFBWeVhlZWMwS1JRUjhmdU9yeFhGMjhkRU5QTTRHdlpWR2NpbnBNWjB0Rkx5N2Y2c2gwbnhiU0RmR2NfYlJtZW9VbmQ0RDdZVFRpVTkzQ1dUVXdNMzhJcXkxWVFKOWNDaTNDdWk3Wnc4SlIxQUNnTjA?oc=5",
+  "names": [],
+  "one_line": "A fishing vessel sank in Portland Harbor, resulting in a diesel fuel spill.",
+  "recent": [
+   {
+    "published": "2026-12-08T19:29:00+00:00",
+    "source": "WMTW",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "WMTW"
+  ],
+  "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
+  "topic": "Fishing vessel sinks in Portland Harbor",
   "us": true
  },
  "portuguese-police-cocaine-ambulances": {
