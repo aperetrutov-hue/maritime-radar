@@ -1,5 +1,5 @@
 {
- "ai_calls": 77,
+ "ai_calls": 78,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -215,6 +215,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a ship in the Ukraine conflict zone.",
+   "title": "‘No red lines’: Ukraine hits another ship in Black Sea as Zelenskyy vows to defend country"
   }
  ],
  "items": [
@@ -1645,6 +1650,83 @@
    "story": "hydrogen-fire-maasvlakte-apmt",
    "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "norwich-transfer-station-fire",
+   "title": "Fire at Norwich Transfer Station prompts response from multiple departments",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ntsb-sweden-plane-crash-report",
+   "title": "NTSB releases report on deadly plane crash in Sweden",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-phoenix-rv-fire",
+   "title": "RV Fire in south Phoenix",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-arkansas-sea-trials",
+   "title": "US Navy's 27th Virginia-Class Submarine USS Arkansas Completes Initial Sea Trials Ahead Of Delivery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "spanish-beach-cannons-lost-ship",
+   "title": "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Carnival Luminosa Experiences Power Outage Off Northern Australia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah firefighters rally for family of Leo Conlon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Savannah Firefighter Leo Conlon Killed in Cruise Ship Accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-submarine-hunting-helicopter",
+   "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "damen-multicat-protunus-naming",
+   "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "carnival-luminosa-loses-power-darwin",
+   "title": "Carnival Luminosa suffers power outage, disrupting essential onboard services",
+   "us": true
   }
  ],
  "morning_sent": true,

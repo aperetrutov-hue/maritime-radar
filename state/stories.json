@@ -5644,25 +5644,25 @@
   "alerted": "2026-12-07T15:59:31+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-08T11:05:02+00:00",
+  "brk_at": "2026-12-08T14:08:59+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 75,
   "first_seen": "2026-12-07T15:59:31+00:00",
   "headlines": [
-   "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
-   "Harding+ Credits Teams Behind Carnival Luminosa’s Retail Makeover",
    "Carnival Luminosa Loses Power Off Western Australia",
    "Thousands of Carnival Luminosa passengers unable to flush toilets or use AC during onboard power outage",
    "'Trapped For 18 Minutes': Carnival Cruise Line Ship Power Failure Sparks Guest Concerns Over Toilets",
-   "Carnival Luminosa loses power at sea weeks after its dry dock"
+   "Carnival Luminosa loses power at sea weeks after its dry dock",
+   "Carnival Luminosa Experiences Power Outage Off Northern Australia",
+   "Carnival Luminosa suffers power outage, disrupting essential onboard services"
   ],
   "hot": "carnival-luminosa-loses-power-darwin",
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T14:08:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV25sejVkU2Rtd3NNS0t0M1BHZ1Z3b3ByWGlUN1VMSW9mdXZBcUN5X0tjTWM3T0VnVnRqLXE5YkROeU4yUllVZXJBd3k5MU5PSHpVSExMU2Y0UzNheXdxVTdLM0ptMllQejFCVEY0MjdrcDI5aGt0dTl6TXhycnlPXy11TTl3clo1YzBwQkJ1R1NNWUtSZlVnZW9FQQ?oc=5",
-   "published": "2026-12-08T10:08:19+00:00",
-   "title": "Carnival Luminosa loses power at sea weeks after its dry dock"
+   "link": "https://www.cruisemapper.com/news/17028-carnival-luminosa-suffers-power-outage",
+   "published": "2026-12-08T14:08:59+00:00",
+   "title": "Carnival Luminosa suffers power outage, disrupting essential onboard services"
   },
   "link": "https://www.cruisehive.com/carnival-luminosa-loses-power-less-than-a-month-after-dry-dock/227748",
   "names": [
@@ -5679,6 +5679,16 @@
     "published": "2026-12-08T10:08:19+00:00",
     "source": "Pirates and Princesses",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T09:48:05+00:00",
+    "source": "Crew Center",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T14:08:59+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
   "score": 75,
@@ -5688,7 +5698,8 @@
    "Wisevoter",
    "Cruise Passenger",
    "TheTravel",
-   "Pirates and Princesses"
+   "Pirates and Princesses",
+   "CruiseMapper cruise news"
   ],
   "title": "Carnival Luminosa Loses Power Less Than a Month After Dry Dock",
   "topic": "Carnival Luminosa power loss",
@@ -6525,6 +6536,39 @@
   "title": "China Issues Its First Mandatory National Safety Standard For Ship-To-Ship Methanol Bunkering",
   "topic": "China methanol bunkering standard",
   "us": false
+ },
+ "china-submarine-hunting-helicopter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T14:08:59+00:00",
+  "headlines": [
+   "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:08:59+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+   "published": "2026-12-08T13:17:58+00:00",
+   "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers"
+  },
+  "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+  "names": [],
+  "one_line": "China unveiled a new shipborne anti-submarine helicopter at the Zhuhai air show.",
+  "recent": [
+   {
+    "published": "2026-12-08T13:17:58+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
+  "topic": "China unveils anti-submarine helicopter",
+  "us": true
  },
  "china-type-076-sichuan-service": {
   "alerted": null,
@@ -9523,6 +9567,41 @@
   "topic": "Damen naval frigate contract",
   "us": false
  },
+ "damen-multicat-protunus-naming": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T14:08:59+00:00",
+  "headlines": [
+   "Damen MultiCat 2712 named Protunus in Rotterdam ceremony"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:08:59+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
+   "published": "2026-12-08T12:52:47+00:00",
+   "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony"
+  },
+  "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
+  "names": [
+   "Protunus"
+  ],
+  "one_line": "Damen Shipyards delivered a MultiCat 2712 named Protunus to Protunus B.V. during a ceremony in Rotterdam.",
+  "recent": [
+   {
+    "published": "2026-12-08T12:52:47+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
+  "topic": "Damen MultiCat Protunus named in Rotterdam",
+  "us": false
+ },
  "damen-tuffsea-us-market": {
   "alerted": null,
   "big_sent": false,
@@ -12483,19 +12562,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Beloved firefighter's family speaks out as he's declared dead after going overboard on holiday cruise",
-   "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Leo Conlon Went Overboard, Passengers Claim",
    "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Went Overboard on Thanksgiving Trip, Passengers Claim",
    "Man Overboard: Leo Conlon vanished on an Allure of the Seas cruise",
    "Did Allure of the Seas wait hours to turn around for Leo Conlon? What the timeline shows",
-   "'Circled For 18 Hours': Passengers Reveal Cruise Ship's Movements After Georgia Firefighter Leo Conlon Went Overboard"
+   "'Circled For 18 Hours': Passengers Reveal Cruise Ship's Movements After Georgia Firefighter Leo Conlon Went Overboard",
+   "Savannah firefighters rally for family of Leo Conlon",
+   "Savannah Firefighter Leo Conlon Killed in Cruise Ship Accident"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-08T00:44:50+00:00",
+  "last_seen": "2026-12-08T14:08:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNTG5RWU5RTU42ZlExX0kwdHk5V1B5Y0JzeEpDNFA1U3FSbjFYUWlGSElBOGFHX2VCazlpSGlqZ1pHakdGN0l2N0t1UVctMXdwZjFraWtzMXJ0RnF2VjdrQTRTMTlxV095VDFNcTdObk1pVWthY05NUGVPdlgxMEZhTGFJOVBCVXZDemt6R1JiaHBEQV9Qa1Y4eEVocVZGYkFVOTNoNlNmWDNKNE5XZ1hvOTlKaEVXM2drUTkycGhCYzFHSW84RWZfUWhCSzhESW9hMTFaUzNvQXFvZ2lEdkJweFAzeHRxMko1U1BkdlZ1WGJxUDBYcFRnd2dJNFlKeDBRZDZIc1ItLXllb2FBa01WWWQ0NVZXRTNSMzhnclpQeHVHVkViVmNoSHI3SG9FSU9Xb2NV?oc=5",
-   "published": "2026-12-08T00:38:03+00:00",
-   "title": "'Circled For 18 Hours': Passengers Reveal Cruise Ship's Movements After Georgia Firefighter Leo Conlon Went Overboard"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaHRJNHlBbDBRX05ZeTF1ZjFPRTQwdVJyVjQyZkxVTHNXdWFrQ2tDdkd0ZWRka04xQkk0d0tZcUlnTnp1ZGZrd212Y0lncEllV3h2OUlYNFFJNTJPTVNxZW96c3FhaEt2Ti1KZXdtOVJmelZZUjNLRkRrMFg1UFE0ZTQzR2NFSkx1anBieERUZ3NFMThKaFg3QjJYQll1WkZtNkhj?oc=5",
+   "published": "2026-12-08T13:47:00+00:00",
+   "title": "Savannah Firefighter Leo Conlon Killed in Cruise Ship Accident"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -12505,45 +12584,18 @@
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
    {
-    "published": "2026-12-07T17:19:33+00:00",
-    "source": "WSB-TV",
+    "published": "2026-12-08T12:54:00+00:00",
+    "source": "Savannah Morning News",
     "trade": false
    },
    {
-    "published": "2026-12-07T16:28:09+00:00",
-    "source": "UNILAD",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T18:18:16+00:00",
-    "source": "People.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T18:18:16+00:00",
-    "source": "Yahoo News Canada",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T20:04:01+00:00",
-    "source": "El-Balad.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T21:21:06+00:00",
-    "source": "Nacionale",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T00:38:03+00:00",
-    "source": "Dailyhunt",
+    "published": "2026-12-08T13:47:00+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "WTOC",
-   "SuaraGarut.ID",
    "cwibc.co.id",
    "People.com",
    "Cruise Law News",
@@ -12581,7 +12633,9 @@
    "UNILAD",
    "Yahoo News Canada",
    "El-Balad.com",
-   "Dailyhunt"
+   "Dailyhunt",
+   "Savannah Morning News",
+   "Wisevoter"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -25576,19 +25630,25 @@
   "breaking": false,
   "first_seen": "2026-12-08T09:28:11+00:00",
   "headlines": [
-   "Crews respond to fire at Norwich transfer station"
+   "Crews respond to fire at Norwich transfer station",
+   "Fire at Norwich Transfer Station prompts response from multiple departments"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T09:28:11+00:00",
+  "last_seen": "2026-12-08T14:08:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
    "published": "2026-12-08T09:19:00+00:00",
-   "title": "Crews respond to fire at Norwich transfer station"
+   "title": "Fire at Norwich Transfer Station prompts response from multiple departments"
   },
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
   "names": [],
   "one_line": "Emergency crews responded to a fire at a transfer station in Norwich.",
   "recent": [
+   {
+    "published": "2026-12-08T09:19:00+00:00",
+    "source": "WFSB",
+    "trade": false
+   },
    {
     "published": "2026-12-08T09:19:00+00:00",
     "source": "WFSB",
@@ -25719,6 +25779,39 @@
   ],
   "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation",
   "topic": "NTSB SEPTA fire investigation",
+  "us": true
+ },
+ "ntsb-sweden-plane-crash-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T14:08:59+00:00",
+  "headlines": [
+   "NTSB releases report on deadly plane crash in Sweden"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:08:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2tURTlpZ2FKVmhWMzNCMjVRYXI1U1Bma3RwTVRWVV92dWszM1VCOVJUNVJJWW9jMXI1SG13N01lZ0NpVkhWRTdMamEzZWw3WnpBQmhxVmlYQ09EN0VlcmVPM3k1WnVIbU16Smd3VlBIbFNqVzh5T0IxZjVrS0FiNWZCNHJvdEpBSGpmNVVRbHpycDJY?oc=5",
+   "published": "2026-12-08T13:28:00+00:00",
+   "title": "NTSB releases report on deadly plane crash in Sweden"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2tURTlpZ2FKVmhWMzNCMjVRYXI1U1Bma3RwTVRWVV92dWszM1VCOVJUNVJJWW9jMXI1SG13N01lZ0NpVkhWRTdMamEzZWw3WnpBQmhxVmlYQ09EN0VlcmVPM3k1WnVIbU16Smd3VlBIbFNqVzh5T0IxZjVrS0FiNWZCNHJvdEpBSGpmNVVRbHpycDJY?oc=5",
+  "names": [],
+  "one_line": "The NTSB released a report regarding a deadly plane crash in Sweden.",
+  "recent": [
+   {
+    "published": "2026-12-08T13:28:00+00:00",
+    "source": "WMTW",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WMTW"
+  ],
+  "title": "NTSB releases report on deadly plane crash in Sweden",
+  "topic": "NTSB Sweden plane crash report",
   "us": true
  },
  "nyk-ns-united-acquisition": {
@@ -33066,6 +33159,41 @@
   "topic": "South Korea norovirus surge",
   "us": false
  },
+ "south-phoenix-rv-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T14:08:59+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-08T14:08:59+00:00",
+  "headlines": [
+   "RV Fire in south Phoenix"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:08:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGZOT1V6ek5pQU45YnpIOE5zb1pNMWI0dlZlRkxfNWg4aW9PenJ0VDU5Y3ZLVzdwZXJqWXFNUnd6ZnVTLVE0T1VmN2pWQzJlbDZERURHYTBnSklLMnpHdV9mRmg0blFadWRrZEFnZU1lVlRXc0Z2bTQ0RDlGR2txY3NIS0Vndw?oc=5",
+   "published": "2026-12-08T11:57:30+00:00",
+   "title": "RV Fire in south Phoenix"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGZOT1V6ek5pQU45YnpIOE5zb1pNMWI0dlZlRkxfNWg4aW9PenJ0VDU5Y3ZLVzdwZXJqWXFNUnd6ZnVTLVE0T1VmN2pWQzJlbDZERURHYTBnSklLMnpHdV9mRmg0blFadWRrZEFnZU1lVlRXc0Z2bTQ0RDlGR2txY3NIS0Vndw?oc=5",
+  "names": [],
+  "one_line": "An RV fire occurred in south Phoenix.",
+  "recent": [
+   {
+    "published": "2026-12-08T11:57:30+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "RV Fire in south Phoenix",
+  "topic": "RV Fire in south Phoenix",
+  "us": true
+ },
  "south-portland-tanker-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -33201,6 +33329,39 @@
   ],
   "title": "Spain Arrests High-Profile Drug Lord ‘Sito Miñanco,’ Tons of Cocaine Seized",
   "topic": "Spain arrests drug lord Sito Miñanco",
+  "us": false
+ },
+ "spanish-beach-cannons-lost-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T14:08:59+00:00",
+  "headlines": [
+   "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T14:08:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEpDN2xib25WTFA5LUliODVHNGRabC1pamhmTHk0WC1wV0dXQ2ZOY0NJaXdoSnpwVU5zWXZLMGRoZ29DOVVmcDVOZ205aFJ1d1dqdTFBTHA4U2hycWcyOV82bWlqR2Q4X0tYN0VEM3haTXlaWGlJbHlQZUEwZUZXOGE4ZEQ?oc=5",
+   "published": "2026-12-08T13:15:00+00:00",
+   "title": "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEpDN2xib25WTFA5LUliODVHNGRabC1pamhmTHk0WC1wV0dXQ2ZOY0NJaXdoSnpwVU5zWXZLMGRoZ29DOVVmcDVOZ205aFJ1d1dqdTFBTHA4U2hycWcyOV82bWlqR2Q4X0tYN0VEM3haTXlaWGlJbHlQZUEwZUZXOGE4ZEQ?oc=5",
+  "names": [],
+  "one_line": "Police divers discovered five cannons and a lost ship off a Spanish beach after strange shapes were reported.",
+  "recent": [
+   {
+    "published": "2026-12-08T13:15:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Daily Galaxy"
+  ],
+  "title": "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship",
+  "topic": "Cannons and lost ship found off Spanish beach",
   "us": false
  },
  "spanish-shipwreck-lock-wales": {
@@ -38126,10 +38287,11 @@
   "first_seen": "2026-12-07T07:46:07+00:00",
   "headlines": [
    "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery",
-   "US Navy’s 7,900-Ton Nuclear Attack Submarine USS Arkansas Completes Initial Sea Trials"
+   "US Navy’s 7,900-Ton Nuclear Attack Submarine USS Arkansas Completes Initial Sea Trials",
+   "US Navy's 27th Virginia-Class Submarine USS Arkansas Completes Initial Sea Trials Ahead Of Delivery"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T13:49:39+00:00",
+  "last_seen": "2026-12-08T14:08:59+00:00",
   "latest": {
    "link": "https://www.marineinsight.com/uss-arkansas-virginia-class-submarine-sea-trials/?utm_source=rss&utm_medium=rss&utm_campaign=uss-arkansas-virginia-class-submarine-sea-trials",
    "published": "2026-12-08T13:35:28+00:00",
@@ -38146,6 +38308,11 @@
     "published": "2026-12-08T13:35:28+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T13:05:28+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 45,
