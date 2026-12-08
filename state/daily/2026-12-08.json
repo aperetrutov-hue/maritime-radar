@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 64,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -165,6 +165,11 @@
    "conf": 85,
    "reason": "Freedom of navigation initiatives are directly tied to ongoing security conflicts in the Middle East region.",
    "title": "Greece and Bahrain launch UN group to safeguard freedom of navigation"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG tanker catches fire following attack in Strait of Hormuz"
   }
  ],
  "items": [
