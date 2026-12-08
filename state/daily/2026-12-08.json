@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -140,6 +140,11 @@
    "conf": 95,
    "reason": "Iran-linked tankers and US sanctions management",
    "title": "Eight Iran-linked tankers dropped from US sanctions list for likely recycling"
+  },
+  {
+   "conf": 85,
+   "reason": "Military aircraft development designed for naval aircraft carrier defense and anti-submarine warfare.",
+   "title": "China Unveils Submarine-Hunting Helicopter to Bolster Carrier Defenses"
   }
  ],
  "items": [
@@ -1331,6 +1336,27 @@
    "score": 65,
    "story": "nakilat-lng-carrier-damage-arabian-gulf",
    "title": "Nakilat's LNG Carrier Suffers Damage in Arabian Gulf Incident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gaithersburg-morning-crash",
+   "title": "Three Children Hospitalized After Deadly Monday Morning Crash In Gaithersburg (DEVELOPING)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "fifa-u17-world-cup-semi-finals",
+   "title": "France, Italy, Senegal and Spain reach semi-finals of the FIFA U-17 World Cup",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "colombia-narco-submersibles-crackdown",
+   "title": "Narco-Submersibles: Colombia Targets the Criminal Infrastructure Behind Cocaine Trafficking Routes",
    "us": false
   }
  ],
