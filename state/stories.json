@@ -4120,6 +4120,39 @@
   "topic": "Burnley football match score",
   "us": false
  },
+ "c3-submarine-malaga-wreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T07:41:54+00:00",
+  "headlines": [
+   "90 years since C-3 submarine sank off Malaga: call to raise wreck"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T07:41:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXR2dnRsU1FzRDhJdk1QaWJTWmF1eFp0NnNmZ1lidEFkR0NoZ3ZmNXV4WFRIRl9EZEtLN1NzVEFuNFN3cjZFbFpTVVg1VXRHdjRLSWQtWUZPR1l0Z2N0dWx3QjBzMXFseDFCeW13X3hmVFJyT3RLc2p0bHJJV1hEXzRqT3c2V2hjTzBLR1RUSDdJTU05?oc=5",
+   "published": "2026-12-08T07:34:15+00:00",
+   "title": "90 years since C-3 submarine sank off Malaga: call to raise wreck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXR2dnRsU1FzRDhJdk1QaWJTWmF1eFp0NnNmZ1lidEFkR0NoZ3ZmNXV4WFRIRl9EZEtLN1NzVEFuNFN3cjZFbFpTVVg1VXRHdjRLSWQtWUZPR1l0Z2N0dWx3QjBzMXFseDFCeW13X3hmVFJyT3RLc2p0bHJJV1hEXzRqT3c2V2hjTzBLR1RUSDdJTU05?oc=5",
+  "names": [],
+  "one_line": "Marking 90 years since the C-3 submarine sank off Malaga with calls to raise the historical wreck.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:34:15+00:00",
+    "source": "Sur in English",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Sur in English"
+  ],
+  "title": "90 years since C-3 submarine sank off Malaga: call to raise wreck",
+  "topic": "C-3 submarine wreck anniversary",
+  "us": false
+ },
  "cabo-rojo-cruise-arrival": {
   "alerted": null,
   "big_sent": false,
@@ -21145,10 +21178,11 @@
   "first_seen": "2026-12-08T01:33:06+00:00",
   "headlines": [
    "3-month-old girl found dead in a hot car in North Miami Beach, police say",
-   "3-month-old baby found dead inside of hot car amid record hot temperatures in North Miami Beach"
+   "3-month-old baby found dead inside of hot car amid record hot temperatures in North Miami Beach",
+   "‘It is painful': Baby found dead inside hot vehicle in North Miami Beach"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T04:57:21+00:00",
+  "last_seen": "2026-12-08T07:41:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRlhnR2tMZlE1SWNORUZnNHpXcVdkcjlQZGEyTWxxNW9GUWJsVGU2TFRidDJ4bXVITVo4bk96YXhoNWJGOXh5bEplT3RkcHBpQlVxTTFMMEllemJLMXM0QTlROXhkaWYtREhOZElZbjFHeWw2RU5RWFJmNWYxUllNNlQyMzhKU1JLX1k1bWx2VG0yVkRlOUk2U0x2ZXYwZmViUjlwZ3BQMG45UlJxcURhZE9iS1g5b2dvVHhxeEY2cnZwa29ZRWo3S0tWTjk?oc=5",
    "published": "2026-12-08T04:16:00+00:00",
@@ -21167,11 +21201,17 @@
     "published": "2026-12-08T04:16:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T04:07:05+00:00",
+    "source": "NBC 6 South Florida",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "NBC 6 South Florida"
   ],
   "title": "3-month-old girl found dead in a hot car in North Miami Beach, police say",
   "topic": "Infant hot car death",

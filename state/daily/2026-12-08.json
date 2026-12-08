@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -850,6 +850,20 @@
    "score": 0,
    "story": "footie-central-rats-leaving-sinking-ship",
    "title": "The rats prepare to leave the sinking ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "miami-hot-car-infant-death",
+   "title": "‘It is painful': Baby found dead inside hot vehicle in North Miami Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "c3-submarine-malaga-wreck",
+   "title": "90 years since C-3 submarine sank off Malaga: call to raise wreck",
    "us": false
   }
  ],
