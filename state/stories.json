@@ -5299,15 +5299,15 @@
   "eff": 82,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Türkiye launches rescue operation after cargo ship runs aground",
    "Cargo ship carrying 6,200 tons of grain runs aground off Istanbul",
    "Cargo ship runs aground off Istanbul; rescue operation underway",
    "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul",
    "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
-   "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs"
+   "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs",
+   "Egypt confirms safety of 10 sailors after ship runs aground off Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-08T13:49:39+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdERjcTNLX1VQYjEydmdtZEVodV9IV1EzTGxrVEwxcElSQXR5UWNRTUVXU1JwekdKRW92cjBkdEhBOURXZEJUeC13T3FKemxxV2pqR19KMU82NUI4U192MW1zRzJiNFJpNzU3V0JCYUZqUU9iNnRkR0xhQlZwTW9fRDhiUHpPWkpBLVZxMzR5cjhvLU1Jc0ROZFpRQlctMC1nYjZCenJ5aE9pd3lodnpnaFVwXzZYb2g2UGZHZmRSWVBlOG1NdUZvSW52UVY?oc=5",
    "published": "2026-12-08T13:36:15+00:00",
@@ -5321,13 +5321,13 @@
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
   "recent": [
    {
-    "published": "2026-12-08T06:52:45+00:00",
-    "source": "Gulf News",
+    "published": "2026-12-08T13:36:15+00:00",
+    "source": "Ahram Online",
     "trade": false
    },
    {
-    "published": "2026-12-08T13:36:15+00:00",
-    "source": "Ahram Online",
+    "published": "2026-12-08T13:25:28+00:00",
+    "source": "وكالة سوا الإخبارية",
     "trade": false
    }
   ],
@@ -5365,7 +5365,8 @@
    "Al-Bawaba",
    "Loose Cannon",
    "Gulf News",
-   "Ahram Online"
+   "Ahram Online",
+   "وكالة سوا الإخبارية"
   ],
   "started": null,
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
@@ -7460,30 +7461,37 @@
   "breaking": false,
   "first_seen": "2026-12-08T19:38:30+00:00",
   "headlines": [
-   "Coast Guard Completes More Than 10 Cruise Ship Rescues"
+   "Coast Guard Completes More Than 10 Cruise Ship Rescues",
+   "Coast Guard Conducts More Than 10 Cruise Ship Rescues"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T19:38:30+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWms3R0p2Z1Z4bldxSjRQdzhISGRWVjJ1Ry1FYkdpTjJMelpaRW1BQ3ZMcVNpX0NfM2NCQUpxdkU4WnlzYjdraHJBb0J1aGlsWTRlSnB0ZDZkbmk4WGJTUkk0YmRuUQ?oc=5",
    "published": "2026-12-08T19:12:00+00:00",
    "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues"
   },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWms3R0p2Z1Z4bldxSjRQdzhISGRWVjJ1Ry1FYkdpTjJMelpaRW1BQ3ZMcVNpX0NfM2NCQUpxdkU4WnlzYjdraHJBb0J1aGlsWTRlSnB0ZDZkbmk4WGJTUkk0YmRuUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NRVlYV0N4c1oyc2NHV0VDOVpwOWtJYVdDMlVmRlZfWkRNNUktb0tFRWZINkNvVWdTMXNlSVZoYnZQS2R6LTRoZHY2eW1QVUZrWXZFMi1JQThwMEVPeV92bHpacVM?oc=5",
   "names": [],
-  "one_line": "The Coast Guard completed multiple medevacs and rescues involving cruise ships.",
+  "one_line": "The Coast Guard conducts multiple rescue operations involving cruise ships.",
   "recent": [
    {
     "published": "2026-12-08T19:12:00+00:00",
     "source": "Peradaban.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T19:11:00+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 35,
   "sources": [
-   "Peradaban.id"
+   "Peradaban.id",
+   "cwibc.co.id"
   ],
-  "title": "Coast Guard Completes More Than 10 Cruise Ship Rescues",
+  "title": "Coast Guard Conducts More Than 10 Cruise Ship Rescues",
   "topic": "Coast Guard cruise ship rescues",
   "us": true
  },
@@ -7687,25 +7695,25 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-08T19:19:24+00:00",
+  "brk_at": "2026-12-08T20:55:54+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard Releases Footage Of Cruise Passenger Rescue Off Florida",
    "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico",
    "57-Year-Old Crew Member Airlifted From Cunard Ship Near Puerto Rico",
    "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico",
    "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico",
-   "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico"
+   "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico",
+   "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-08T19:19:24+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84UDB4MWM2bHdoamxhaUhMTFVxM01CeDFacEllVE9pSFI3NlNMU2FoMGNCV3IxbVgwQ1NKajViLUZHTFJ0QlpKMGtKcWhoRjNjdG5JLXNPcUtSWEFVazBNQkJIWnkxZnBZdE42c2F0QQ?oc=5",
-   "published": "2026-12-08T19:13:00+00:00",
-   "title": "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDN24xaTVrNnhCY0lNQmxRNFhYWkMtMmlhOGVPZlhwTjRaa3NWWVJSM2RsWS1fRTNCUXE4cVlrREZsUWJRYmlPUzk1U1JSekhiMExndHBxdGJDWGZrY2xoLUFIbDlBeDEz?oc=5",
+   "published": "2026-12-08T19:14:00+00:00",
+   "title": "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7716,6 +7724,11 @@
    {
     "published": "2026-12-08T19:13:00+00:00",
     "source": "Demokratis.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T19:14:00+00:00",
+    "source": "bsinews.id",
     "trade": false
    }
   ],
@@ -7730,7 +7743,8 @@
    "Cruise Hive",
    "Wisevoter",
    "Cruise Fever",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "bsinews.id"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -8404,6 +8418,39 @@
   "title": "Colombian Navy Intercepts Drug Smuggling Boat in the Pacific",
   "topic": "Colombian Navy intercepts drug boat",
   "us": false
+ },
+ "colorado-snowcat-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T20:55:54+00:00",
+  "headlines": [
+   "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:55:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYU9HN2otZnRrNlFCQ2xRS1dQQ0dyWXdwQkJCNWhHV1JFb3dwS25RNkdsWU5yaERzbTFzUXBRRFZkU042SmJJZEVfdGlSZnlZaUszUVIza2VKMm03Ul9fMjAta1BHREh3dnRjSUVkRlA1VXI2T0pFZzZPT1h2akxGMW5Lc1VjeHJoMGxTQjhQaw?oc=5",
+   "published": "2026-12-08T20:16:05+00:00",
+   "title": "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat."
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYU9HN2otZnRrNlFCQ2xRS1dQQ0dyWXdwQkJCNWhHV1JFb3dwS25RNkdsWU5yaERzbTFzUXBRRFZkU042SmJJZEVfdGlSZnlZaUszUVIza2VKMm03Ul9fMjAta1BHREh3dnRjSUVkRlA1VXI2T0pFZzZPT1h2akxGMW5Lc1VjeHJoMGxTQjhQaw?oc=5",
+  "names": [],
+  "one_line": "A multi-day effort successfully recovers a sunken snowcat in Colorado.",
+  "recent": [
+   {
+    "published": "2026-12-08T20:16:05+00:00",
+    "source": "Outside Magazine",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Outside Magazine"
+  ],
+  "title": "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat.",
+  "topic": "Sunken Colorado snowcat recovery",
+  "us": true
  },
  "columbia-apartment-fire-rescue": {
   "alerted": null,
@@ -23937,20 +23984,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Lawsuits tied to 'Miracle on the Mississippi' cruise ship crash consolidated into one court",
    "Attorneys meet with judge after riverboat collision",
    "Judge Consolidates Riverboat Crash Lawsuits",
    "Fuel, sewage removed from riverboat-tanker crash site",
    "Lawsuits in Mississippi River tanker crash consolidated under one court",
-   "Fuel removed from American Heritage riverboat following Mississippi River crash"
+   "Fuel removed from American Heritage riverboat following Mississippi River crash",
+   "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-08T01:33:06+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWC1TeVBhVzJmdzRPVlM0YlBQRVFjZ3l6ZC1WNVY0QjdPWEVTcXExbjBrLS12ZjcyckRDNVAxaDVwN0ZWV1Znem5jbEJwRGFGYUhwZkNBc1NELTNZX1hySjZzeUNQdWpsSHlCdzU4c2RGT1k0MklqdDJVN2RldEppbDYwcHkzUGh5RVZlUWZEdzYzaG9QbjBqZg?oc=5",
-   "published": "2026-12-08T00:06:00+00:00",
-   "title": "Lawsuits in Mississippi River tanker crash consolidated under one court"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmJ1V3hDY1BNcmhVeFYxcXQ3cjZtdTNMcHhEanZRMTYzMEl5V3l6d0U1T0xPamxSVW9ienh3TmJDdk1BTk9OU1NKNkIxSzJickhUaHNZdWxyUzB6YTAyZXRXY3Uxb3hZQW1TRy1rNHRUTVhLTTBmZlFPSnlkcnVMd3hNdlVqVktMYnB3V1JqVTE3dUxIa0ZHMWhQS08tTkl1eXlzdlVUMjlrV19rbWc?oc=5",
+   "published": "2026-12-08T20:31:50+00:00",
+   "title": "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -23961,43 +24008,8 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-07T18:09:00+00:00",
-    "source": "WDSU",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T18:40:54+00:00",
-    "source": "WWLTV.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T18:28:00+00:00",
-    "source": "WDSU",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T18:44:39+00:00",
-    "source": "WWLTV.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T19:26:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T22:03:22+00:00",
-    "source": "WWLTV.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T00:06:00+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T21:51:50+00:00",
-    "source": "WGNO",
+    "published": "2026-12-08T20:31:50+00:00",
+    "source": "The Maritime Executive",
     "trade": false
    }
   ],
@@ -24014,7 +24026,8 @@
    "WWLTV.com",
    "Wisevoter",
    "Yahoo",
-   "WGNO"
+   "WGNO",
+   "The Maritime Executive"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24533,19 +24546,19 @@
   "eff": 82,
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
    "Cruise Ship Runs Aground on Bucket-List Voyage, Forcing Port Cancellations",
    "Popular cruise ship gets STUCK on Amazon River sandbar, spends full day aground",
    "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats",
    "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report",
-   "Holland America’s Volendam Freed After 24 Hours Aground in Amazon"
+   "Holland America’s Volendam Freed After 24 Hours Aground in Amazon",
+   "Holland America Cruise Ship Cancels Three Amazon Ports After Sandbar Grounding"
   ],
   "hot": "ms-volendam-amazon-sandbar",
-  "last_seen": "2026-12-08T18:50:07+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVpvNXFlNlV2OHpxejlCTmhwMXl3c2JNcVNzdS01RFVEU05MR3JPaU1pTUVZaUhkbmdsaXBhN1FSdERzWXFRaGxDc0ZCcmlOdndnbS16cVlfek5xcUgwNUhMRlpydlNIcmtRRTVOZVdkOVg4UUp3XzQ4T1haR0xnY0VDS0J2anFRU1FpOHJn?oc=5",
-   "published": "2026-12-08T18:10:12+00:00",
-   "title": "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report"
+   "link": "https://www.cruisehive.com/holland-america-cruise-ship-cancels-three-amazon-ports-after-sandbar-grounding/227853",
+   "published": "2026-12-08T20:37:01+00:00",
+   "title": "Holland America Cruise Ship Cancels Three Amazon Ports After Sandbar Grounding"
   },
   "link": "https://www.marineinsight.com/holland-america-volendam-aground-amazon-river/?utm_source=rss&utm_medium=rss&utm_campaign=holland-america-volendam-aground-amazon-river",
   "names": [
@@ -24582,6 +24595,11 @@
     "published": "2026-12-08T17:02:03+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T20:37:01+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 85,
@@ -24599,7 +24617,8 @@
    "The Sun",
    "MarineLink",
    "People.com",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Cruise Hive"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
@@ -26992,6 +27011,39 @@
   "title": "Donations pour in for family of NYPD detective after North Lindenhurst tragedy",
   "topic": "Donations for NYPD detective family",
   "us": true
+ },
+ "nz-maritime-surveillance-operation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T20:55:54+00:00",
+  "headlines": [
+   "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:55:54+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/royal-new-zealand-navy-nz-customs-conduct-joint-maritime-surveillance-operation",
+   "published": "2026-12-08T20:38:12+00:00",
+   "title": "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation"
+  },
+  "link": "https://www.bairdmaritime.com/security/royal-new-zealand-navy-nz-customs-conduct-joint-maritime-surveillance-operation",
+  "names": [],
+  "one_line": "The Royal New Zealand Navy and NZ Customs conduct a joint maritime surveillance operation.",
+  "recent": [
+   {
+    "published": "2026-12-08T20:38:12+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation",
+  "topic": "Joint maritime surveillance operation",
+  "us": false
  },
  "oakland-fire-memorial": {
   "alerted": null,
@@ -31725,15 +31777,15 @@
   "eff": 45,
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
-   "Royal Caribbean Just Started Construction on Another Massive Cruise Ship, Set To Debut In 2029",
    "Royal Caribbean begins construction of sixth Icon-class cruise ship at Meyer Turku",
    "Royal Caribbean Shows No Sign of Slowing Down on New Cruise Ships",
    "Royal Caribbean’s Sixth Icon Class Ship Officially Underway After Steel-Cutting Ceremony",
    "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
-   "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku"
+   "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
+   "Royal Caribbean Begins Construction of Sixth Icon Class Cruise Ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T15:55:41+00:00",
+  "last_seen": "2026-12-08T20:55:54+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17029-royal-caribbean-begins-construction-sixth-icon-class-ship",
    "published": "2026-12-08T15:55:41+00:00",
@@ -31752,6 +31804,11 @@
     "published": "2026-12-08T15:55:41+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T10:54:56+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
    }
   ],
   "score": 55,
@@ -31761,7 +31818,8 @@
    "Travel Pulse",
    "Yahoo",
    "Data Portuaria",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Rus Tourism News"
   ],
   "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -36735,6 +36793,33 @@
   "title": "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
   "topic": "Temerloh road traffic crash",
   "us": false
+ },
+ "tempe-house-fire-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-08T20:55:54+00:00",
+  "headlines": [
+   "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T20:55:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbkl4NFJpeEI1a0pZZlJIbnFIQVA0UDlRcWJMTGxLcWtOdHJlbTJpR1k4aXhRU25tdmU4aTZtTmt6OWIzWnQtSS0zUWFWWGk0OUZ2OG5NZUVDLXBRWW0ySEtnMGM4QmVPWmwtNnhOdWJ4ek9kcl81cXM4MXVrRV9rTU5tcTBOREMtcGlscmpTWW1WbnNZUTJ6VUJaTVBlTHg0YVphVFlMdko5VWU0aVQ1SzUyNEpYSHZRLW9wbmp1TEpvdVBlMnFQZ3o5blpQWU4zUHlMWVpiTHo0Y2haZEdWQg?oc=5",
+   "published": "2026-12-08T04:14:01+00:00",
+   "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbkl4NFJpeEI1a0pZZlJIbnFIQVA0UDlRcWJMTGxLcWtOdHJlbTJpR1k4aXhRU25tdmU4aTZtTmt6OWIzWnQtSS0zUWFWWGk0OUZ2OG5NZUVDLXBRWW0ySEtnMGM4QmVPWmwtNnhOdWJ4ek9kcl81cXM4MXVrRV9rTU5tcTBOREMtcGlscmpTWW1WbnNZUTJ6VUJaTVBlTHg0YVphVFlMdko5VWU0aVQ1SzUyNEpYSHZRLW9wbmp1TEpvdVBlMnFQZ3o5blpQWU4zUHlMWVpiTHo0Y2haZEdWQg?oc=5",
+  "names": [],
+  "one_line": "Students save an elderly man from a house fire in Tempe.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
+  "topic": "Tempe house fire rescue",
+  "us": true
  },
  "tennessee-jail-kitchen-explosion": {
   "alerted": null,
