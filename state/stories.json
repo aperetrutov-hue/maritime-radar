@@ -18386,47 +18386,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T12:55:35+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-08T22:03:49+00:00",
+  "brk_score": 45,
   "eff": 40,
   "first_seen": "2026-12-07T08:05:27+00:00",
   "headlines": [
-   "Hydrogen pipeline fire brings operations at Rotterdam’s Maasvlakte to a standstill",
    "APMT MVII restores operations after hydrogen fire closes Maasvlakte",
    "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire",
    "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
    "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte",
-   "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals"
+   "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
+   "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T13:49:39+00:00",
+  "last_seen": "2026-12-08T22:03:49+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte/?utm_source=rss&utm_medium=rss&utm_campaign=hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte",
-   "published": "2026-12-08T13:30:30+00:00",
-   "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals"
+   "link": "https://maritime-executive.com/article/hydrogen-pipeline-fire-shuts-down-maasvlakte-container-terminals",
+   "published": "2026-12-08T21:52:00+00:00",
+   "title": "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals"
   },
   "link": "https://www.marineinsight.com/hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte/?utm_source=rss&utm_medium=rss&utm_campaign=hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte",
   "names": [],
   "one_line": "A hydrogen pipeline fire shut down part of the Dutch Port of Rotterdam before terminal operations resumed.",
   "recent": [
    {
-    "published": "2026-12-08T04:51:27+00:00",
-    "source": "Ship & Bunker",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T09:00:00+00:00",
-    "source": "NL Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T09:58:26+00:00",
-    "source": "WorldCargo News",
-    "trade": false
-   },
-   {
     "published": "2026-12-08T13:30:30+00:00",
     "source": "Marine Insight",
+    "trade": true
+   },
+   {
+    "published": "2026-12-08T21:52:00+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
@@ -18437,7 +18427,8 @@
    "Kuehne+Nagel",
    "Ship & Bunker",
    "NL Times",
-   "Marine Insight"
+   "Marine Insight",
+   "The Maritime Executive"
   ],
   "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
   "topic": "Hydrogen fire closes Maasvlakte",
