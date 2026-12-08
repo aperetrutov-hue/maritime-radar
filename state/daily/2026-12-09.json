@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -68,6 +68,20 @@
    "score": 5,
    "story": "launceston-food-court-crash",
    "title": "Driver charged over fatal crash into Launceston food court",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "39-hour struggle on the ship stranded in Kilyos! The crew was rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "teen-charged-fatal-crash-stv",
+   "title": "Teen charged over crash which left man dead and woman injured",
    "us": false
   }
  ],

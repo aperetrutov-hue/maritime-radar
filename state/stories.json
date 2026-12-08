@@ -20791,14 +20791,15 @@
   "first_seen": "2026-12-08T13:20:40+00:00",
   "headlines": [
    "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
-   "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued."
+   "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued.",
+   "39-hour struggle on the ship stranded in Kilyos! The crew was rescued"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T22:13:26+00:00",
+  "last_seen": "2026-12-08T22:52:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTU00bXh5UkxDeVJJV0VrbWg0ZHY5WmY5ODU2U2c4amdzNkE5RHdlVERnY2dWRDQ3Um5vbUdvcF9tMFhDcWtLUlVhbl8zQTFoYVoyMzZuaWVTNEZCbTVRQVN0ZGxLYzRqaUJwQW4wWTBBVVpWUUpNdlFCeThURWtQbWVNeE84cUtK?oc=5",
-   "published": "2026-12-08T14:04:14+00:00",
-   "title": "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued."
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSV9abG1iY1B6X1lZbms4ekthUmF5VUktakkzMUJjNFJRaWRNUGVRd196ZVlpcmszVjhzMjNZNjNBZ1NCdFJtOTdiLUN0MTRRWDlsMEs4VHRvTzVnOWtTNFlaRXBscU5hQ2JoWE9BTTRtWm5LWS1IcHp4cUJXS1dESFdBNll6dWM?oc=5",
+   "published": "2026-12-08T22:49:23+00:00",
+   "title": "39-hour struggle on the ship stranded in Kilyos! The crew was rescued"
   },
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
   "names": [],
@@ -20811,6 +20812,11 @@
    },
    {
     "published": "2026-12-08T14:04:14+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T22:49:23+00:00",
     "source": "Haberler.com",
     "trade": false
    }
@@ -37237,6 +37243,39 @@
   ],
   "title": "Teenager’s bike explodes after jumping red and crashing into car",
   "topic": "Bike explosion traffic collision",
+  "us": false
+ },
+ "teen-charged-fatal-crash-stv": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T22:52:09+00:00",
+  "headlines": [
+   "Teen charged over crash which left man dead and woman injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T22:52:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM0Rxb1B6YmtRWEJRSjdScEF5eHU1NVBISHFLV2lXQkd6QjJGWjRJdi1FVmp0TWxZU2IyMkxhRl82X0t1RjZzLU1LWEp0SnV1Z05jeFpqeTZoRTRyR0ZjNmMtbUpuSURsTjJqclh0YUVJTFpSN3ZiWGVYdjF0bXpBQUtuVG1Lb0kzLWpMZE1yZS1fZUpraWVvd0NTcnM?oc=5",
+   "published": "2026-12-08T16:08:18+00:00",
+   "title": "Teen charged over crash which left man dead and woman injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM0Rxb1B6YmtRWEJRSjdScEF5eHU1NVBISHFLV2lXQkd6QjJGWjRJdi1FVmp0TWxZU2IyMkxhRl82X0t1RjZzLU1LWEp0SnV1Z05jeFpqeTZoRTRyR0ZjNmMtbUpuSURsTjJqclh0YUVJTFpSN3ZiWGVYdjF0bXpBQUtuVG1Lb0kzLWpMZE1yZS1fZUpraWVvd0NTcnM?oc=5",
+  "names": [],
+  "one_line": "A teenager has been charged over a crash that left a man dead and a woman injured.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:08:18+00:00",
+    "source": "STV News",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "STV News"
+  ],
+  "title": "Teen charged over crash which left man dead and woman injured",
+  "topic": "Fatal vehicle crash charges",
   "us": false
  },
  "telangana-bus-overturns-medchal": {
