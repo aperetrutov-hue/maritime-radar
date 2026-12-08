@@ -1,5 +1,5 @@
 {
- "ai_calls": 113,
+ "ai_calls": 115,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -2268,6 +2268,20 @@
    "score": 30,
    "story": "coast-guard-medevac-resilient-lady",
    "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America’s Volendam Freed After 24 Hours Aground in Amazon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "Jacksonville diving company relocating to Destin for access to SS United States",
    "us": true
   }
  ],
