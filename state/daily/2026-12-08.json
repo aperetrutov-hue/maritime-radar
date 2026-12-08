@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -563,6 +563,34 @@
    "score": 68,
    "story": "american-heritage-new-orleans",
    "title": "Fuel, sewage removed from riverboat collision crash site",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "south-florida-traffic-crashes",
+   "title": "Pedestrian struck by 2 vehicles in Waterford: Police",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "stranded-sailor-rescue-four-letters",
+   "title": "Inside stranded sailor's desperate bid for survival",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lake-taupo-new-boat-tour",
+   "title": "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 52,
+   "story": "american-heritage-new-orleans",
+   "title": "New Orleans summit focuses on abandoned boats as American Heritage remains in river",
    "us": true
   }
  ],
