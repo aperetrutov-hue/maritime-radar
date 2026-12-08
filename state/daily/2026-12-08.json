@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -302,6 +302,55 @@
    "story": "royal-navy-autonomous-mine-neutralising-system",
    "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cdc-superbugs-warning",
+   "title": "CDC Issues Urgent Threat Warning For These 4 Potentially Fatal Superbugs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "chicago-man-damages-uscg-vessel",
+   "title": "Chicago man arraigned for damaging St. Ignace municipal building and Coast Guard Cutter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "boston-to-europe-cruise-alternative",
+   "title": "Skip Logan Airport: You Can Go From Boston to Europe & Back Without Stepping on a Plane",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "marathon-runner-collapsed-help",
+   "title": "Two runners stop to help marathoner who collapsed near finish line",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "doral-pedestrian-hit-run",
+   "title": "Woman hospitalized after hit-and-run crash in Doral, police said",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "istanbul-ship-aground-snow",
+   "title": "10 crew members rescued after cargo ship runs aground amid storm in Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "'Circled For 18 Hours': Passengers Reveal Cruise Ship's Movements After Georgia Firefighter Leo Conlon Went Overboard",
+   "us": true
   }
  ],
  "morning_sent": false,
