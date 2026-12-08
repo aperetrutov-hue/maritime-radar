@@ -1,5 +1,5 @@
 {
- "ai_calls": 129,
+ "ai_calls": 130,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -292,6 +292,16 @@
    "conf": 70,
    "reason": "Sanctions-related shipping rules for Persian Gulf oil and Chinese tankers.",
    "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports"
+  },
+  {
+   "conf": 80,
+   "reason": "Relates to Iran sanctions related to international geopolitical tensions and shipping restrictions.",
+   "title": "US drops eight scrapped ships from Iran sanctions list"
+  },
+  {
+   "conf": 95,
+   "reason": "Crew members refusing to sail through a designated war/conflict danger zone due to security threats.",
+   "title": "Philippines to Repatriate Crew That Refuses to Sail Through Danger Zone"
   }
  ],
  "items": [
@@ -2646,6 +2656,27 @@
    "story": "waterford-pedestrian-struck-two-vehicles",
    "title": "Man dies from being struck by two vehicles in Waterford, police confirm",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "central-nigeria-truck-collision",
+   "title": "Truck collision kills 7, injures 6 in central Nigeria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "godzilla-x-kong-supernova-teaser",
+   "title": "Godzilla x Kong: Supernova Teaser Trailer Revealed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "enniskillen-portora-head-of-shannon",
+   "title": "Enniskillen and Portora Close 2026 at Head of the Shannon",
+   "us": false
   }
  ],
  "morning_sent": true,
