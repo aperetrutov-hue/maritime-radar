@@ -8037,28 +8037,30 @@
   "us": true
  },
  "coast-guard-medevac-resilient-lady": {
-  "alerted": null,
+  "alerted": "2026-12-08T23:30:49+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T20:17:11+00:00",
-  "brk_score": 50,
+  "brk_at": "2026-12-08T23:30:49+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-08T18:40:27+00:00",
   "headlines": [
    "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
-   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico"
+   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico",
+   "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T20:17:11+00:00",
+  "last_seen": "2026-12-08T23:30:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
-   "published": "2026-12-08T18:30:37+00:00",
-   "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico"
+   "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
+   "published": "2026-12-08T23:04:29+00:00",
+   "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico"
   },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnlsOWd2WFZDMkQ1bktNUWhVMTBQSk10eG9SSm5sZkFBRVNXbk8zcG1oV3M3MlEzRGZMX2lpbWZFWVdNa1dJUUxwcEh4VnZ6ZTMxVmFuMHlmd2FOcXZTQksxUnFBLUhwYnhhUHIzZmF4Y1BLQjZUX0JsemNncU5EUEgzSkFHOXpHeWkyT0NxU1VWdl9jUHk3ZFh0NHJwUF9rd0F1a1l0WWdJa25NTzRtUmJoN0dZdWRDLUFuRG96ajBoX1RyYzV0VFJuSVdhOFVGdGI4?oc=5",
+  "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
   "names": [
    "Resilient Lady"
   ],
-  "one_line": "The U.S. Coast Guard medevaced a passenger from the Resilient Lady cruise ship northwest of Puerto Rico.",
+  "one_line": "The U.S. Coast Guard airlifted a 60-year-old female passenger from the cruise ship Resilient Lady off Puerto Rico.",
   "recent": [
    {
     "published": "2026-12-08T18:30:37+00:00",
@@ -8069,13 +8071,19 @@
     "published": "2026-12-08T18:30:37+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T23:04:29+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
-  "score": 50,
+  "score": 65,
   "sources": [
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "Cruise Hive"
   ],
-  "title": "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico",
+  "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico",
   "topic": "Coast Guard medevac Resilient Lady cruise ship",
   "us": true
  },
@@ -23947,36 +23955,22 @@
    "3-month-old girl found dead in a hot car in North Miami Beach, police say",
    "3-month-old baby found dead inside of hot car amid record hot temperatures in North Miami Beach",
    "‘It is painful': Baby found dead inside hot vehicle in North Miami Beach",
-   "Experts discuss prevention after baby girl found dead in hot car in North Miami Beach"
+   "Experts discuss prevention after baby girl found dead in hot car in North Miami Beach",
+   "What happened? Questions remain after baby found dead in hot car"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T12:22:42+00:00",
+  "last_seen": "2026-12-08T23:30:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFA0TmRMYnZqaUd5T0FzRnlnOE15S2NQejk4dVlUdmtOc1JxZzhvZElDanI3dFNmOEs1S2h0LWUxY3VqQmcyN2otZTJ6RjBQQ0ptaGpsY2thRWZmYkxCWlV4MXM1VkkyQkVNOGJydEZkR2NHWVd6NzRMV28xbzZuLWFkU2RTYUtneTF1NkZYSE5lM1kzR3BoRTVuTDJxV1dER1c1Zzg1MkxlOTVoMXBMUFo4aDFGQdIBvgFBVV95cUxQQ1hCUWE2NnVfQzh3MVdXTVhSNG5ldUp4RHZnSG5Ja053U0lvejliU1A2cjJuM3RhTV91SDAzaE82OU8zYnVqRVRoR2NQVEVNNVZGdjk3N3dXT0RrLThTc2ZzdkpPaGZnOWZsT1ZUWHRqMnhuZHJXak9oUmJ0MUtoUXZ1Zkc3dkNqMjZ6alFvYlpUZWszdFJFdzdIcWo3S2VWU3p5dHNveU5YOGJ1YWtMQU9LUTZab3BIVnMtM1l3?oc=5",
-   "published": "2026-12-08T11:15:21+00:00",
-   "title": "Experts discuss prevention after baby girl found dead in hot car in North Miami Beach"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3FLLXhhazJLeWZuXzVQOS1aSmEwYzdZT3Q1aWhQQjZyQ19haUk5Z0tJNzJDazJ4VzlkZmk3S00zM0tfX1k0SWlTNjVvRGhpOXlYM05BektxMko5TjlzZlZ2WW9ocExhUHhpQy1pVEhqTENycXoySFlicVRrWTFHaDl1Vno3TXIyVzJySjJJck1aTndBbEJueGlzWmhnd0F1YkI3dFJ4VzV6SDRWSUZObWU1T3fSAbwBQVVfeXFMT2pqY2dqYkJzeG5ObTdJWjZNdnNENUlhU0R0XzNnRWhLVFRQRV9wRVVURjlaOWxQZ1RYVHQ1cDc4NlJLQVB6NXNtOWNyWXJyQ1VFVDc4RGFWLUdpZUNDTmJtRS1nbFdZYUZQQXhzS2h2ME5ZcEo5cVowMHhMMUFUSEFKNGR3MC1UVllKOWhLV3V2UnlYeC02MlNXbVE3M1phaHRnQzNSd1U1WUxGcE54MGFVUDI1TjU2STlITjE?oc=5",
+   "published": "2026-12-08T22:47:37+00:00",
+   "title": "What happened? Questions remain after baby found dead in hot car"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEwwSl9IQ2VYcXU3QVIwYk5Ed3pGbTNReXVlUG1hazFvWTB0YXNQSmhMQzB4ZVBCeGdoUWdwS2FrdnpVMURrZFpTLTFIZzFRTHBaLUg3RThZdGtsQU5zMkxQSF92QncybEhsRlZ0clhQaDRkbVdmZzRYX1NOOGJWMVI3Z0JTYWVuWmU5UVNGQWI5ZVRjV1dUV1RhbmpKeS1neHdtc1hUdVFXM2NpM3c?oc=5",
   "names": [],
   "one_line": "A three-month-old girl was found dead in a hot car in North Miami Beach.",
   "recent": [
    {
-    "published": "2026-12-08T00:50:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T04:16:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T04:07:05+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T11:15:21+00:00",
+    "published": "2026-12-08T22:47:37+00:00",
     "source": "NBC 6 South Florida",
     "trade": false
    }
@@ -32268,15 +32262,15 @@
   "eff": 45,
   "first_seen": "2026-12-07T16:39:00+00:00",
   "headlines": [
-   "Royal Caribbean Shows No Sign of Slowing Down on New Cruise Ships",
    "Royal Caribbean’s Sixth Icon Class Ship Officially Underway After Steel-Cutting Ceremony",
    "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
    "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
    "Royal Caribbean Begins Construction of Sixth Icon Class Cruise Ship",
-   "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World"
+   "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World",
+   "Meyer Turku cuts steel for Royal Caribbean’s sixth Icon-class cruise ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
+  "last_seen": "2026-12-08T23:30:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUNWMjlZaC16VzZDbmVOTUF6VndaaEhlbFNKTHRHU0Z6bi10QmxBVGFDOFpMcmtoUzJaVWhKVWRaZGJQaEhxWVpTZXNYTFJuVjNlaWFVOTVjSTRoa1FEX2t5ckxCdlhCMm05eHVfQV91ZjdwVTNPdzhxdzZpWjB4V3Zxenh5TG9aZFVaUkxSTnMwbV9yQld3QkhsRmgtTTVIM1lLT1Z3Qk1pUjdsWnp4aHpwOFd5NV8xMXE3VVpJVFh2UQ?oc=5",
    "published": "2026-12-08T21:06:05+00:00",
@@ -32297,11 +32291,6 @@
     "trade": true
    },
    {
-    "published": "2026-12-08T10:54:56+00:00",
-    "source": "Rus Tourism News",
-    "trade": false
-   },
-   {
     "published": "2026-12-08T21:06:05+00:00",
     "source": "People.com",
     "trade": false
@@ -32316,7 +32305,8 @@
    "Data Portuaria",
    "CruiseMapper cruise news",
    "Rus Tourism News",
-   "People.com"
+   "People.com",
+   "Portnews"
   ],
   "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
   "topic": "Sixth Icon-class ship construction",
@@ -32600,18 +32590,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T18:30:42+00:00",
+  "brk_at": "2026-12-08T23:30:49+00:00",
   "brk_score": 50,
   "first_seen": "2026-12-08T18:30:42+00:00",
   "headlines": [
-   "Search underway for missing Orange man after boat found adrift in Sabine River"
+   "Search underway for missing Orange man after boat found adrift in Sabine River",
+   "Orange man missing after going fishing in Sabine River"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T18:30:42+00:00",
+  "last_seen": "2026-12-08T23:30:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeldjWC1wYmhObm84ZTY2dmEtaE1kazg4UUYxRXI5RDdvazUxbHhKem1FWTBVSXFmaThMYkdXMW4wSzZPTXotRVQ5N1N1dmxPX29mV21NNFdWRkYyb1hyZ2NmRE5xQXdvX1RGSWxOR2Z1SzhFNldLR3RJdFZPYmVxT3hSOGpId005WGl3T0YxVVF2TlRMZVo0aDVvVVluendya3Vyemx1ZjJKS3ppVFpIVm02emwzMWhseDE2aDhmWjh3YUtEbXFqcV9wRjlVRUc3NXRIT21Ud3UwZThnY0lUeHc2ckN5OWhYNnZFamhmbTQ4RkkzdWJRcHRBZkY4dFprRGxnRQ?oc=5",
-   "published": "2026-12-08T18:08:00+00:00",
-   "title": "Search underway for missing Orange man after boat found adrift in Sabine River"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGJtZGxpNDBqN2xHX2JrNFZ6bzlLMEFYQ2drQ1N5VVZmRmNaM2pLX2RKMnNReXVMNXNRaGxjdFd1aTRFdHpDSHFHa0tDdzZfVVhNdWlUbEIyem1sUWhqankyQWRXTFhvdkNnejE1NzJtTXI1N2VCUmhudWxobHVtLUZyUzd0YnlRMFVwa0pObDJsSE9SNGJPTGp2b3ZfMnZxWGVaWTRLVW0xTUk?oc=5",
+   "published": "2026-12-08T18:13:18+00:00",
+   "title": "Orange man missing after going fishing in Sabine River"
   },
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeldjWC1wYmhObm84ZTY2dmEtaE1kazg4UUYxRXI5RDdvazUxbHhKem1FWTBVSXFmaThMYkdXMW4wSzZPTXotRVQ5N1N1dmxPX29mV21NNFdWRkYyb1hyZ2NmRE5xQXdvX1RGSWxOR2Z1SzhFNldLR3RJdFZPYmVxT3hSOGpId005WGl3T0YxVVF2TlRMZVo0aDVvVVluendya3Vyemx1ZjJKS3ppVFpIVm02emwzMWhseDE2aDhmWjh3YUtEbXFqcV9wRjlVRUc3NXRIT21Ud3UwZThnY0lUeHc2ckN5OWhYNnZFamhmbTQ4RkkzdWJRcHRBZkY4dFprRGxnRQ?oc=5",
   "names": [],
@@ -32621,11 +32612,17 @@
     "published": "2026-12-08T18:08:00+00:00",
     "source": "easttexasbanner.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T18:13:18+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
-   "easttexasbanner.com"
+   "easttexasbanner.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Search underway for missing Orange man after boat found adrift in Sabine River",
   "topic": "Search for missing man in Sabine River",
@@ -39050,21 +39047,23 @@
   "us": false
  },
  "turkey-cargo-ship-grounded-storm": {
-  "alerted": null,
+  "alerted": "2026-12-08T23:30:49+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T12:32:18+00:00",
+  "brk_at": "2026-12-08T23:30:49+00:00",
   "brk_score": 68,
+  "checked_old": null,
   "first_seen": "2026-12-08T12:32:18+00:00",
   "headlines": [
-   "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather"
+   "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
+   "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T12:32:18+00:00",
+  "last_seen": "2026-12-08T23:30:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWtjQ2pNaWZCMFVzQjVZaTJuZmk5WVBhY1dlLVdTakRFU0ZmYU16Rk0wUUd3eXNLYmtJRU5nMS1MT09aQ1VOQzA0NGY4TE1STDl1WWdfekRvTDA2enQwc3dmejZjaDhUT1lydlRpUENsRWwzbWlVUkFvbWhDdU03T1RGTlJ2dC1ycUFmOGRZSUZlOTgzbHJpdW5fa2w5Zw?oc=5",
-   "published": "2026-12-08T12:27:10+00:00",
-   "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDJ1MXhNNHE5cFlOZmV5RTdVZk5EUU52STlYZU84OU9UMzFHbENOeF90R21KS1J3YzNZcnhEeHl4UXJSb2FCMldidXhOY0pKZlBZeFV1dl9pMnFTcUNhck1tdTBKcTRLWHg2SkQ1MWkxVkVpNXJuWDR5TzZyVGNiMFQwc2VSSWIy?oc=5",
+   "published": "2026-12-08T23:25:08+00:00",
+   "title": "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWtjQ2pNaWZCMFVzQjVZaTJuZmk5WVBhY1dlLVdTakRFU0ZmYU16Rk0wUUd3eXNLYmtJRU5nMS1MT09aQ1VOQzA0NGY4TE1STDl1WWdfekRvTDA2enQwc3dmejZjaDhUT1lydlRpUENsRWwzbWlVUkFvbWhDdU03T1RGTlJ2dC1ycUFmOGRZSUZlOTgzbHJpdW5fa2w5Zw?oc=5",
   "names": [],
@@ -39074,11 +39073,17 @@
     "published": "2026-12-08T12:27:10+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T23:25:08+00:00",
+    "source": "Haberler.com",
+    "trade": false
    }
   ],
   "score": 68,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "Haberler.com"
   ],
   "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
   "topic": "cargo ship grounded storm Turkey",

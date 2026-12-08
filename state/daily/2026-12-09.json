@@ -1,6 +1,21 @@
 {
- "ai_calls": 8,
- "alerts": [],
+ "ai_calls": 9,
+ "alerts": [
+  {
+   "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
+   "story": "coast-guard-medevac-resilient-lady",
+   "time": "2026-12-08T23:30:49+00:00",
+   "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico",
+   "topic": "Coast Guard medevac Resilient Lady cruise ship"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDJ1MXhNNHE5cFlOZmV5RTdVZk5EUU52STlYZU84OU9UMzFHbENOeF90R21KS1J3YzNZcnhEeHl4UXJSb2FCMldidXhOY0pKZlBZeFV1dl9pMnFTcUNhck1tdTBKcTRLWHg2SkQ1MWkxVkVpNXJuWDR5TzZyVGNiMFQwc2VSSWIy?oc=5",
+   "story": "turkey-cargo-ship-grounded-storm",
+   "time": "2026-12-08T23:30:49+00:00",
+   "title": "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued",
+   "topic": "Cargo ship grounded in Sarıyer"
+  }
+ ],
  "blocked": [
   {
    "conf": 85,
@@ -83,6 +98,41 @@
    "story": "teen-charged-fatal-crash-stv",
    "title": "Teen charged over crash which left man dead and woman injured",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "royal-caribbean-sixth-icon-class",
+   "title": "Meyer Turku cuts steel for Royal Caribbean’s sixth Icon-class cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "miami-hot-car-infant-death",
+   "title": "What happened? Questions remain after baby found dead in hot car",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-medevac-resilient-lady",
+   "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "turkey-cargo-ship-grounded-storm",
+   "title": "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "sabine-river-boat-adrift-search",
+   "title": "Orange man missing after going fishing in Sabine River",
+   "us": true
   }
  ],
  "morning_sent": false,
