@@ -798,31 +798,33 @@
   "first_seen": "2026-12-07T20:33:25+00:00",
   "headlines": [
    "Demand fuels a second Great Lakes ship for American",
-   "American Cruise Lines assigns a second ship to the Great Lakes"
+   "American Cruise Lines assigns a second ship to the Great Lakes",
+   "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T07:22:28+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzJ0a3lDWEJoVF9SbDFzLTJHSHd5ems1UnhnVjRIa3VNbE9xR3B2bFVINUx2ZF81OVQtenpKUnBWS2ptbXlNWHlBcWZkTWx2OXdDUDFmTGpaakdLQXMyd251S1VOXzgxeGhoeFJRSnBKMUY5Ylh0X1liTWpsdHdYenJhbmh2Wk94V040d0lxWE8xaUY2alFlNTFoUFpwWFJpS0FMNg?oc=5",
-   "published": "2026-12-07T19:58:47+00:00",
-   "title": "Demand fuels a second Great Lakes ship for American"
+   "link": "https://www.cruisemapper.com/news/17031-american-cruise-lines-deploy-second-ship-great-lakes",
+   "published": "2026-12-08T17:13:11+00:00",
+   "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemRyYmF5bVJSSWc1QVVEU2ZyWFFPQXFBLW00TFVsekhWeTd4MExOS2Y1cVNFTW53a042VkxwY0pjZ2dHQ0R1aDBRZVZ5OVd4R2YydlJlOVlnaEZob2pFR0JjTE1hMEM0dTdiVG1QYzRIU1h6TDJ0TV9uLV9WdUl5dG5qclc2ZHRoUDhYbHQ5M05IMFZjOVVHUXI5ZmN2eHYxYXVR?oc=5",
+  "link": "https://www.cruisemapper.com/news/17031-american-cruise-lines-deploy-second-ship-great-lakes",
   "names": [],
-  "one_line": "American Cruise Lines is assigning a second ship to the Great Lakes.",
+  "one_line": "American Cruise Lines announced plans to deploy a second ship on the Great Lakes in 2028.",
   "recent": [
    {
-    "published": "2026-12-07T19:58:47+00:00",
-    "source": "Seatrade Cruise News",
-    "trade": false
+    "published": "2026-12-08T17:13:11+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "Seatrade Cruise News",
-   "Travel Weekly"
+   "Travel Weekly",
+   "CruiseMapper cruise news"
   ],
-  "title": "American Cruise Lines assigns a second ship to the Great Lakes",
+  "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
   "topic": "Great Lakes ship demand",
   "us": true
  },
@@ -1690,6 +1692,41 @@
   ],
   "title": "Apple TV just added lots of free classic movies, here’s everything new",
   "topic": "Apple TV adds free classic movies",
+  "us": true
+ },
+ "appling-lakes-apartment-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T17:13:11+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-08T17:13:11+00:00",
+  "headlines": [
+   "Fire damage of Appling lakes apartment"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:13:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmJoZUFFLUhMZU5wX0UyamFfelN5V2FhVUQ0VDROV25vajZwZy02ZTlMaDFJaHYxeERGWDBNU2pRNm9lUm0tU20taXR3ZnYwQTFELUFjTnotaTR0Uk9aUll5OXNUUHEzdVpjaDdQdGVkWlBSOE9ocU5UenByMlRzbV9CTXZyTjdNZy0wbHg3RXkzbkhyNGFxV1VsLVR5aWlfTjNtOFZFOA?oc=5",
+   "published": "2026-12-08T14:18:15+00:00",
+   "title": "Fire damage of Appling lakes apartment"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmJoZUFFLUhMZU5wX0UyamFfelN5V2FhVUQ0VDROV25vajZwZy02ZTlMaDFJaHYxeERGWDBNU2pRNm9lUm0tU20taXR3ZnYwQTFELUFjTnotaTR0Uk9aUll5OXNUUHEzdVpjaDdQdGVkWlBSOE9ocU5UenByMlRzbV9CTXZyTjdNZy0wbHg3RXkzbkhyNGFxV1VsLVR5aWlfTjNtOFZFOA?oc=5",
+  "names": [],
+  "one_line": "Fire damage reported at an Appling lakes apartment.",
+  "recent": [
+   {
+    "published": "2026-12-08T14:18:15+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Fire damage of Appling lakes apartment",
+  "topic": "Appling lakes apartment fire",
   "us": true
  },
  "argentina-deep-sea-new-species": {
@@ -6209,6 +6246,39 @@
   ],
   "title": "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest",
   "topic": "Celebrity cruise ships size ranking",
+  "us": true
+ },
+ "celebrity-river-cruises-onboard-experiences": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T17:13:11+00:00",
+  "headlines": [
+   "Celebrity Compass and Seeker Onboard Experiences Revealed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:13:11+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/celebrity-compass-and-seeker-onboard-experiences-revealed/227810",
+   "published": "2026-12-08T16:35:36+00:00",
+   "title": "Celebrity Compass and Seeker Onboard Experiences Revealed"
+  },
+  "link": "https://www.cruisehive.com/celebrity-compass-and-seeker-onboard-experiences-revealed/227810",
+  "names": [],
+  "one_line": "Celebrity River Cruises revealed new locally-focused onboard experiences and dining options for its river ships.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:35:36+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Celebrity Compass and Seeker Onboard Experiences Revealed",
+  "topic": "Celebrity river cruises onboard experiences",
   "us": true
  },
  "celestyal-discovery-tarragona-cruises": {
@@ -20023,19 +20093,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T15:26:32+00:00",
+  "brk_at": "2026-12-08T17:13:11+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-08T14:18:40+00:00",
   "headlines": [
    "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
-   "Emergency crews respond after West Knox County crash leaves tanker overturned"
+   "Emergency crews respond after West Knox County crash leaves tanker overturned",
+   "Road closed after tanker carrying fuel overturns, spills during West Knox County crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1VPSmdJSzFPYVlKRTVyTzJGel93Y0lEazFDZDY5bDVIQUVwYXJySmw5NnhXa0ZDMXF5RzM0ZVZXYjdRN3M2TmppOWV3WFo1aEZkaTdVTExNdGNPR1lXb29JYVE3NjJFVEhFT3dGTUcxMEQ1U3pYcWxmanM5M0JoYUNseUF6ekpYSG55MdIBkgFBVV95cUxOZ05QMVM2LUtrd0tHOU5RcFdlVDZ3YnhkSjdDbHVDbTYzaHZ2N29FaGFMRFdxMjNVWTZDbllRUlNfSUhuU0p4S0I5ZUprbnhrZkd3WkJQbUVJY1VsMjRLclJQRFNiOEd3ZmN1TGhEdXU2Q3ItVE5pXzY4eDdtWHA3cGc3c2F0bU11bXhiVC1mamxRQQ?oc=5",
    "published": "2026-12-08T14:09:55+00:00",
-   "title": "Emergency crews respond after West Knox County crash leaves tanker overturned"
+   "title": "Road closed after tanker carrying fuel overturns, spills during West Knox County crash"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajhkTGJKVTZFN2xobHIxdkxaakNKaTh6d1hqeklmZ2xBNUd3TFZfRG1xZk1EWVNKZ013eERUTlVwRGtzZmQydmJ5RE1fai0xaWZuZVh6U21yYWRTX3NvQTJ1TGRMLWZNQjZVek1rZ2F5UFRFdDMwcGNPT21tcW83NE9OQ2dfZEZXUXE2WGlONHg4OVpvWTA0NnNfMXBoOTd0WUxLVzh6b1BxYVNi?oc=5",
   "names": [],
@@ -20044,6 +20115,11 @@
    {
     "published": "2026-12-08T14:04:00+00:00",
     "source": "WVLT",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T14:09:55+00:00",
+    "source": "WATE 6 On Your Side",
     "trade": false
    },
    {
@@ -26901,34 +26977,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T16:24:47+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-08T17:13:11+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-08T16:24:47+00:00",
   "headlines": [
-   "Tanker crushes two to death, injures three in Ondo road crash"
+   "Tanker crushes two to death, injures three in Ondo road crash",
+   "Petrol tanker crushes motorcycle in Ondo, kills two, injures three"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T16:24:47+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1U3TWFNVGxKZGNwTm50S3pnQmFicXM5OGNoZDZtdEMtTUhZekQ1ZXZhNTE3MHdrUTI3eXRiWktDckVtRXpabGxHcE5HOHBPYWJHOGlrYmlXRHpDWkVkOE5XUjk2eVFielRZbkFlNHlHOVR6SXo4S284TlVwNTNFN0hDZk5wUFVFRWQ2eWI2cnBsMTjSAecCQVVfeXFMTkZqVDBpTUU2cVpFa19YOWtDUjVLdkNMZ3dCRFJzbkVvOG9qaklsTHg0YkZqcjBHVlNWdV84N0ZYSEZrX0w2SmN4WVlBOGJUejZwNDBfNHFYQmxsYnlvakYxbnhoSFA4b3ZzNEVvZVNmQXlXSml4UDFaX2dMTmU2TzRiSV9JVjJQWWExQl9FSDR3YWpvT1RTOXo0UVBDLWR3UldEOFkxN1E1bC1TcjlpT3hnTHMzdzVNRU9zVDNUUm1BbGZWVk5BRmlaMHVVcUFOb1dYS0xTTm9aMk1VSDA5d1g0UmdhT0lGcEVvQmFVU2hWWm4wUEtidUhBVUktQVF6N1BXRFBubDBIWW5XZFYwU2dmaVFOdk5ld3ptMm5iYUtfTlhWY0pFS2dvOFE3eGJ5dHJsZHo4MUN3OThaTVRqRzhfT2xRRzlQVEJGN2tUOUI0SGo3eGEwcFlaMGZjRDEtaE5FaGs5amc?oc=5",
-   "published": "2026-12-08T15:56:31+00:00",
-   "title": "Tanker crushes two to death, injures three in Ondo road crash"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1NBUVYySUNrS214RjI1WW9tVHQweVlqaThDOUQ4RlhCRGVMNURZNzlPQXl6c1BPYXlmYUxSaThPVGdiUDROV1l3UjFoSEdNT3B3MldfZ2FtOVRsYTBZei14SzB1aVZLY2JxcmRNbDRqT1JrMHJfd1JRdFRjU0VkWTdIc1BnaWJSMGpwcWRWNl85OXdl?oc=5",
+   "published": "2026-12-08T16:30:55+00:00",
+   "title": "Petrol tanker crushes motorcycle in Ondo, kills two, injures three"
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1U3TWFNVGxKZGNwTm50S3pnQmFicXM5OGNoZDZtdEMtTUhZekQ1ZXZhNTE3MHdrUTI3eXRiWktDckVtRXpabGxHcE5HOHBPYWJHOGlrYmlXRHpDWkVkOE5XUjk2eVFielRZbkFlNHlHOVR6SXo4S284TlVwNTNFN0hDZk5wUFVFRWQ2eWI2cnBsMTjSAecCQVVfeXFMTkZqVDBpTUU2cVpFa19YOWtDUjVLdkNMZ3dCRFJzbkVvOG9qaklsTHg0YkZqcjBHVlNWdV84N0ZYSEZrX0w2SmN4WVlBOGJUejZwNDBfNHFYQmxsYnlvakYxbnhoSFA4b3ZzNEVvZVNmQXlXSml4UDFaX2dMTmU2TzRiSV9JVjJQWWExQl9FSDR3YWpvT1RTOXo0UVBDLWR3UldEOFkxN1E1bC1TcjlpT3hnTHMzdzVNRU9zVDNUUm1BbGZWVk5BRmlaMHVVcUFOb1dYS0xTTm9aMk1VSDA5d1g0UmdhT0lGcEVvQmFVU2hWWm4wUEtidUhBVUktQVF6N1BXRFBubDBIWW5XZFYwU2dmaVFOdk5ld3ptMm5iYUtfTlhWY0pFS2dvOFE3eGJ5dHJsZHo4MUN3OThaTVRqRzhfT2xRRzlQVEJGN2tUOUI0SGo3eGEwcFlaMGZjRDEtaE5FaGs5amc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1NBUVYySUNrS214RjI1WW9tVHQweVlqaThDOUQ4RlhCRGVMNURZNzlPQXl6c1BPYXlmYUxSaThPVGdiUDROV1l3UjFoSEdNT3B3MldfZ2FtOVRsYTBZei14SzB1aVZLY2JxcmRNbDRqT1JrMHJfd1JRdFRjU0VkWTdIc1BnaWJSMGpwcWRWNl85OXdl?oc=5",
   "names": [],
-  "one_line": "A tanker truck crash in Ondo road leaves two dead and three injured.",
+  "one_line": "A petrol tanker crushed a motorcycle in Ondo, killing two people and injuring three.",
   "recent": [
    {
     "published": "2026-12-08T15:56:31+00:00",
     "source": "Tribune Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T16:30:55+00:00",
+    "source": "The Guardian Nigeria News",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
-   "Tribune Online"
+   "Tribune Online",
+   "The Guardian Nigeria News"
   ],
-  "title": "Tanker crushes two to death, injures three in Ondo road crash",
+  "title": "Petrol tanker crushes motorcycle in Ondo, kills two, injures three",
   "topic": "Tanker truck road crash",
   "us": false
  },
@@ -31042,15 +31125,15 @@
   "eff": 35,
   "first_seen": "2026-12-08T00:06:11+00:00",
   "headlines": [
-   "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
    "Royal Navy Project MAKO Autonomous System",
    "Royal Navy turns North Sea tech into mine hunting robots",
    "Royal Navy ready to send robot submersibles after sea mines, keeping sailors out of the minefield",
    "Royal Navy ready to deploy its first autonomous mine neutralising system",
-   "From North Sea oil rigs to sea mines: Drones repurposed so Navy can make seas safe"
+   "From North Sea oil rigs to sea mines: Drones repurposed so Navy can make seas safe",
+   "British Navy to Deploy its First Autonomous Mine Neutralizing System"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTRaYmVGYVN2MVpIbnJrYmg3MVJJWnB4R09IOFZjaXEybjlmWm9nZEpRODJrSzJteXVPaU8zT3VwdHNBRVZhMy14U3BFT3NpUS11TU1raTdJWkgyYzZWeUpsYlhSUEpzUk5HbFBrU2JoQ19SZlRXM25YT29TMEdzWmt3SEE5ZkFLTFBqVWY2SmxSRnVCNTgtRHJSclhBZC0zTlNtRUxTX1UtSy1zX3N2ZENocHI?oc=5",
    "published": "2026-12-08T11:29:02+00:00",
@@ -31060,16 +31143,6 @@
   "names": [],
   "one_line": "The Royal Navy prepares to deploy its first autonomous mine neutralising system to keep personnel safe.",
   "recent": [
-   {
-    "published": "2026-12-08T00:01:00+00:00",
-    "source": "Portsmouth News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T03:01:33+00:00",
-    "source": "Joint Forces News",
-    "trade": false
-   },
    {
     "published": "2026-12-08T06:00:00+00:00",
     "source": "The Scotsman",
@@ -31089,6 +31162,11 @@
     "published": "2026-12-08T11:29:02+00:00",
     "source": "Forces News",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T10:33:52+00:00",
+    "source": "Defense Mirror",
+    "trade": false
    }
   ],
   "score": 35,
@@ -31098,7 +31176,8 @@
    "The Scotsman",
    "Defence Industry Europe",
    "Royal Navy",
-   "Forces News"
+   "Forces News",
+   "Defense Mirror"
   ],
   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
   "topic": "Royal Navy autonomous mine system",
@@ -34935,6 +35014,33 @@
   ],
   "title": "42 crew wait to return home as cruise ship Odyssey spends nearly a month detained in Singapore waters",
   "topic": "Stranded cruise ship off Singapore",
+  "us": false
+ },
+ "stranded-cuban-boat-dominican-republic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-08T17:13:11+00:00",
+  "headlines": [
+   "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T17:13:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTdjdjh5cjVwZjE2dzhhOFdQY0kzZ3hOYmd6NVNZclE1ME9yUFBGcjJuaFlxaUh5VkN5emtxZWhPZzJHUDQ0YXFZdUVVWjV2ckNwc1g3VEZYMFpJY1RrRW1LeC1WcEh1b0JmNjlrMGZLQWFCOGhiY0pLajBOVGFsQW5XdV9RaXdYWW1EQnhmVDJZNjlDYzJQVGZ3d1RyVGN6akI3QUtlTkg4dFd5ZGh2QjRWYnRIY3NNSUZqZjR3d1Y?oc=5",
+   "published": "2026-12-07T23:42:57+00:00",
+   "title": "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTdjdjh5cjVwZjE2dzhhOFdQY0kzZ3hOYmd6NVNZclE1ME9yUFBGcjJuaFlxaUh5VkN5emtxZWhPZzJHUDQ0YXFZdUVVWjV2ckNwc1g3VEZYMFpJY1RrRW1LeC1WcEh1b0JmNjlrMGZLQWFCOGhiY0pLajBOVGFsQW5XdV9RaXdYWW1EQnhmVDJZNjlDYzJQVGZ3d1RyVGN6akI3QUtlTkg4dFd5ZGh2QjRWYnRIY3NNSUZqZjR3d1Y?oc=5",
+  "names": [],
+  "one_line": "Alarm was raised in the Dominican Republic over a stranded Cuban boat approaching a tourist beach.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "CiberCuba"
+  ],
+  "title": "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach",
+  "topic": "Stranded Cuban boat Dominican Republic",
   "us": false
  },
  "stranded-sailor-help-sign-key-west": {
@@ -39152,32 +39258,30 @@
   "first_seen": "2026-12-07T06:38:29+00:00",
   "headlines": [
    "USS Lexington Museum Names 10 Millionth Visitor",
-   "Missing Man Flyover from USS Midway Museum"
+   "Missing Man Flyover from USS Midway Museum",
+   "USS Lexington welcomes 10 millionth guest during Pearl Harbor remembrance ceremony",
+   "USS Lexington welcomes 10 millionth visitor on Pearl Harbor Day"
   ],
   "hot": "uss-lexington-corpus-christi-museum",
   "kind": "past_story",
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnRhdVdQdGZRU2UzSk1kSWQ1eUdhVkNtSFMzdFl1UlJPLVVWell1UmdxVVY0V3VBazh6ZHlkallRYzNQMlFhSFBFLXhaQzdQaXRMR3FNZDBoQXFGWkt4dXVrMTRzRy14UnFScVZVODdfZnhCS3I1Y052YVJuekViOFFfMWE0QVNBWmIyblVfTDlYVkNjMXhhY2dHS2FCZFVUdG44?oc=5",
-   "published": "2026-12-08T00:24:00+00:00",
-   "title": "USS Lexington Museum Names 10 Millionth Visitor"
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWdEZkt0MkYycThPQWdxal9TNmZ4N2M2c3hMTTZQZWoxcjlMakZVS19vdnYzUEpyT3lBZ3d2SVlITzdOVF93dWVXd3ZxUnU1UGJQNkEyaGZqakN2UzRDaVJfZWQwT3ZfcGQ4d1J3M1RjeFR4bkVWTk5TWmtCVUZPM2ZycXFZbWZSTTJ4RlhJMnVudEVEWW9Nak9oWVBmVkRZdzQySXhiYjNEckJwZGNFUlEwaDJkMHdNbGtuZnA1TVJadnNEbzlCNWM1Q05zZ2gwU0h5S2pXRnRpQVNIR0Nqa0VESEJTVENHdGV3OGpwZw?oc=5",
+   "published": "2026-12-08T02:28:57+00:00",
+   "title": "USS Lexington welcomes 10 millionth guest during Pearl Harbor remembrance ceremony"
   },
   "link": "https://youtu.be/lMaCNSktG90",
   "names": [
    "USS Lexington"
   ],
   "one_line": "USS Lexington was intentionally grounded in Corpus Christi Bay to become a museum ship.",
-  "recent": [
-   {
-    "published": "2026-12-08T00:24:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 82,
   "sources": [
    "Wisevoter",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "kiiitv.com",
+   "KRIS 6 News Corpus Christi"
   ],
   "title": "Why Is USS Lexington Sitting on the Seabed?",
   "topic": "USS Lexington aircraft carrier museum",
@@ -40800,21 +40904,22 @@
   "brk_score": 40,
   "first_seen": "2026-12-08T11:05:02+00:00",
   "headlines": [
-   "Woman swept into Lake Michigan by waves"
+   "Woman swept into Lake Michigan by waves",
+   "Illinois woman dies after being swept into Lake Michigan"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-08T17:13:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2hnMXB3Mm9xNGdMWUxRd0puaDZ5XzBJTXl4bGFkQkdQQS1TaTEtYmlRSHhhSFY3Ni14Wm15bXM2VEZSODRGQk5OeUkwekxYSllRSWlSdHd5UlRDbTRmVG94T2RqUzR5YjQ2QlJnWFZwWTB2RnVmZkFsSEs1aVNQcWtjQXRvNDRoYlRlWW14dnpmUzVfXzhTajBSWGZsckg1Mzd4Rg?oc=5",
-   "published": "2026-12-08T03:57:45+00:00",
-   "title": "Woman swept into Lake Michigan by waves"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTJXOVhJblMyUUFKYkVUbjQ1cWZlS2ViYmJ6NHpqWUx5YWZVUTQ2WlppQnNoQi1iblhLeEdYYy1XMEw4NGJWQ2lzVVRzREU0bmlqUlFlVDd5U3VRNWUyWmhYVl81UGtkZF90blh4UXB6Szc4LW9hNWtMU2lkV0JkUTdIRmNMVjhLZVo3WXZRNC1GQVhfM0NSTV9QUjFYTDNyTldheEN1eFlMUnktZVNRVnAzeDZkYXZ0N293?oc=5",
+   "published": "2026-12-08T14:02:05+00:00",
+   "title": "Illinois woman dies after being swept into Lake Michigan"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2hnMXB3Mm9xNGdMWUxRd0puaDZ5XzBJTXl4bGFkQkdQQS1TaTEtYmlRSHhhSFY3Ni14Wm15bXM2VEZSODRGQk5OeUkwekxYSllRSWlSdHd5UlRDbTRmVG94T2RqUzR5YjQ2QlJnWFZwWTB2RnVmZkFsSEs1aVNQcWtjQXRvNDRoYlRlWW14dnpmUzVfXzhTajBSWGZsckg1Mzd4Rg?oc=5",
   "names": [],
   "one_line": "A woman was swept into Lake Michigan by rough waves.",
   "recent": [
    {
-    "published": "2026-12-08T03:57:45+00:00",
+    "published": "2026-12-08T14:02:05+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }

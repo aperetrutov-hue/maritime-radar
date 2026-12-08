@@ -1,5 +1,5 @@
 {
- "ai_calls": 103,
+ "ai_calls": 105,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -1981,6 +1981,76 @@
    "score": 70,
    "story": "ms-volendam-amazon-sandbar",
    "title": "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "woman-swept-into-lake-michigan",
+   "title": "Illinois woman dies after being swept into Lake Michigan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "ondo-road-tanker-crash",
+   "title": "Petrol tanker crushes motorcycle in Ondo, kills two, injures three",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "royal-navy-autonomous-mine-neutralising-system",
+   "title": "British Navy to Deploy its First Autonomous Mine Neutralizing System",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "celebrity-river-cruises-onboard-experiences",
+   "title": "Celebrity Compass and Seeker Onboard Experiences Revealed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "uss-lexington-corpus-christi-museum",
+   "title": "USS Lexington welcomes 10 millionth guest during Pearl Harbor remembrance ceremony",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "uss-lexington-corpus-christi-museum",
+   "title": "USS Lexington welcomes 10 millionth visitor on Pearl Harbor Day",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "stranded-cuban-boat-dominican-republic",
+   "title": "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Road closed after tanker carrying fuel overturns, spills during West Knox County crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "appling-lakes-apartment-fire",
+   "title": "Fire damage of Appling lakes apartment",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "american-cruise-lines-second-great-lakes-ship",
+   "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
    "us": true
   }
  ],
