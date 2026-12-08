@@ -532,6 +532,39 @@
   "topic": "Albany cruise ship calls",
   "us": true
  },
+ "algerian-migrants-capo-teulada": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T08:20:27+00:00",
+  "headlines": [
+   "A small boat intercepted at Capo Teulada: 10 Algerian migrants arrive at the port of Cagliari."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T08:20:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSFFRRGU5TVA0Y3hZY2lnZEVxZHFkVElvZVBjbWI0Q2xRbHB1V09RMjQ1Nkx1REFvUmxDMnRDVXIwTWxleXBpam05ZElZNlAzSTlNblJSWEFUN3NmOF9PdWphVnY1cjA1TUdHdW1WVHdNQnJJdUFMVGlYSlNCa2J0dFcwUm5LYkRzVi1NTC1fUkMxOGFSRS12MkswOG05M0tGYlhLZUJTeGZjdWpKaW9qbVFBLTdQaGVIcWxfUGlpUGVXSE94VkFjaHNyakJUM2FQY1loYjNn0gHeAUFVX3lxTE5oWGMzSGRDaUY3ekVDaTUtdEZoX01jNVhOMkJ1NWtNRW4wSy1WTnl0VFB2VlVWZzRCeTVwV1VMcHQxNnNWU1NQQ2k2blJiaTRYNDRzZkFaT0RrTURuZVo3Q20yM0VBQ0x3NnFwV3VaWnpUV0o5Zl9TSHpwMkYwR1BOeV9YZnJCOEdqdjhTMk9kNVZTUmp4a1FzWGRscnJfX1dhZGhuUmNiUlVrX0d2TGJNaFFMZ3dWVTBVSW9TcTRzYzJrVzFKSGhrb0lORnVWT01EdGd0b2w2VU9iV21WQQ?oc=5",
+   "published": "2026-12-08T06:26:47+00:00",
+   "title": "A small boat intercepted at Capo Teulada: 10 Algerian migrants arrive at the port of Cagliari."
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSFFRRGU5TVA0Y3hZY2lnZEVxZHFkVElvZVBjbWI0Q2xRbHB1V09RMjQ1Nkx1REFvUmxDMnRDVXIwTWxleXBpam05ZElZNlAzSTlNblJSWEFUN3NmOF9PdWphVnY1cjA1TUdHdW1WVHdNQnJJdUFMVGlYSlNCa2J0dFcwUm5LYkRzVi1NTC1fUkMxOGFSRS12MkswOG05M0tGYlhLZUJTeGZjdWpKaW9qbVFBLTdQaGVIcWxfUGlpUGVXSE94VkFjaHNyakJUM2FQY1loYjNn0gHeAUFVX3lxTE5oWGMzSGRDaUY3ekVDaTUtdEZoX01jNVhOMkJ1NWtNRW4wSy1WTnl0VFB2VlVWZzRCeTVwV1VMcHQxNnNWU1NQQ2k2blJiaTRYNDRzZkFaT0RrTURuZVo3Q20yM0VBQ0x3NnFwV3VaWnpUV0o5Zl9TSHpwMkYwR1BOeV9YZnJCOEdqdjhTMk9kNVZTUmp4a1FzWGRscnJfX1dhZGhuUmNiUlVrX0d2TGJNaFFMZ3dWVTBVSW9TcTRzYzJrVzFKSGhrb0lORnVWT01EdGd0b2w2VU9iV21WQQ?oc=5",
+  "names": [],
+  "one_line": "Ten Algerian migrants arrived at the port of Cagliari after their small boat was intercepted at Capo Teulada.",
+  "recent": [
+   {
+    "published": "2026-12-08T06:26:47+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "L'Unione Sarda"
+  ],
+  "title": "A small boat intercepted at Capo Teulada: 10 Algerian migrants arrive at the port of Cagliari.",
+  "topic": "Algerian migrants arrive in Sardinia",
+  "us": false
+ },
  "allseas-deme-prgt-pipeline": {
   "alerted": null,
   "big_sent": false,
@@ -4813,24 +4846,24 @@
   "alerted": "2026-12-06T15:00:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-07T10:49:53+00:00",
+  "brk_at": "2026-12-08T08:20:27+00:00",
   "brk_score": 85,
   "eff": 82,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "10 sailors rescued from grounded ship off Istanbul",
    "Cuban Freighter Aground and Crushing a Coral Reef in the D.R.",
    "Türkiye launches rescue operation after cargo ship runs aground",
    "Cargo ship carrying 6,200 tons of grain runs aground off Istanbul",
    "Cargo ship runs aground off Istanbul; rescue operation underway",
-   "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul"
+   "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul",
+   "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-07T10:49:53+00:00",
+  "last_seen": "2026-12-08T08:20:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2tndTVlWWttV3lQdThMTVhkV0MyUWZqWjJEcVYycFdkMEZ6Z2ZjX2UzWlNJbGtFalZBdUl6QXlxTHRxN1ExcVNUMU5kUXVPeTJENXdNZzY1TWkxbWVZZFg5M2xsWDdpR2c5UDJxSUxFNnhIRzRzbzQ1azBGU2o5UzdtcDM4SllXRFhCczRnOTZxYmdxOFhfUUtWbVJDM2s?oc=5",
-   "published": "2026-12-07T07:33:00+00:00",
-   "title": "Cargo ship runs aground off Istanbul; rescue operation underway"
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObU55aVlaYURIZ0NWTzdxQjBzM2kycVV6ZmRrQjdJMXJ6cFZtWXlSeG5ZU1ZDRmVnWFhTQVp1Z01zSkpnV3JsQkNwbURWUFYxYTBaZnpaYWlLTTM1Sm9BVHdEb2JLYU5LNm5aNDZNNnhfYmNBQjlaYTNad0JZd2lzTTNBUVlsYXdETG50czhVUDNubTdoNnJqUDZpVkdwdG5JX0l0bTVyaDAyMlVhNzVvZmdGMXNEdFk4NkRzbG85anZVcmRMTE1TamN0VmkxX0RHLXp3UjBPclc1Z9IB2gFBVV95cUxObU55aVlaYURIZ0NWTzdxQjBzM2kycVV6ZmRrQjdJMXJ6cFZtWXlSeG5ZU1ZDRmVnWFhTQVp1Z01zSkpnV3JsQkNwbURWUFYxYTBaZnpaYWlLTTM1Sm9BVHdEb2JLYU5LNm5aNDZNNnhfYmNBQjlaYTNad0JZd2lzTTNBUVlsYXdETG50czhVUDNubTdoNnJqUDZpVkdwdG5JX0l0bTVyaDAyMlVhNzVvZmdGMXNEdFk4NkRzbG85anZVcmRMTE1TamN0VmkxX0RHLXp3UjBPclc1Zw?oc=5",
+   "published": "2026-12-08T06:52:45+00:00",
+   "title": "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
   "names": [
@@ -4840,23 +4873,8 @@
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
   "recent": [
    {
-    "published": "2026-12-07T06:38:00+00:00",
-    "source": "Apa.az",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T06:31:48+00:00",
-    "source": "Türkiye Today",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T07:33:00+00:00",
-    "source": "Operativ Məlumat Mərkəzi",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T06:33:00+00:00",
-    "source": "Hürriyet Daily News",
+    "published": "2026-12-08T06:52:45+00:00",
+    "source": "Gulf News",
     "trade": false
    }
   ],
@@ -4892,7 +4910,8 @@
    "www.suaralandak.co.id",
    "Daily Mail",
    "Al-Bawaba",
-   "Loose Cannon"
+   "Loose Cannon",
+   "Gulf News"
   ],
   "started": null,
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
@@ -6327,6 +6346,39 @@
   ],
   "title": "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon",
   "topic": "Type 076 amphibious assault ship enters service",
+  "us": false
+ },
+ "chinese-builder-launches-ships": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T08:20:27+00:00",
+  "headlines": [
+   "Chinese builder launches car carrier and containership on same day"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T08:20:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/shanghai-waigaoqiao-dual-fuel-floatout",
+   "published": "2026-12-08T07:25:35+00:00",
+   "title": "Chinese builder launches car carrier and containership on same day"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/shanghai-waigaoqiao-dual-fuel-floatout",
+  "names": [],
+  "one_line": "A Chinese shipbuilder simultaneously launched a car carrier and a containership after completing dockside generator and ramp tests.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:25:35+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Chinese builder launches car carrier and containership on same day",
+  "topic": "Chinese shipyard launches dual-fuel vessels",
   "us": false
  },
  "chinese-submersible-kuril-trench": {
@@ -11565,6 +11617,39 @@
   "topic": "Boat explodes after breaking mooring in Fairhaven",
   "us": true
  },
+ "falcon-inland-chemical-tanker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T08:20:27+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Falcon – Graven Barges Services adds inland chemical bunker tanker to fleet"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T08:20:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/graven-barges-falcon-chemical-tanker",
+   "published": "2026-12-08T07:56:00+00:00",
+   "title": "VESSEL REVIEW | Falcon – Graven Barges Services adds inland chemical bunker tanker to fleet"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/graven-barges-falcon-chemical-tanker",
+  "names": [],
+  "one_line": "Graven Barges Services added the inland chemical bunker tanker Falcon to its fleet for operations in the ARA region.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:56:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Falcon – Graven Barges Services adds inland chemical bunker tanker to fleet",
+  "topic": "Falcon inland chemical bunker tanker",
+  "us": false
+ },
  "falcon-tenders-southampton": {
   "alerted": null,
   "big_sent": false,
@@ -15434,6 +15519,39 @@
   ],
   "title": "Heating expert challenges misconception that older homes aren't suitable for heat pumps",
   "topic": "Heat pumps in older homes",
+  "us": false
+ },
+ "helgoy-electric-ferry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T08:20:27+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Helgoy – Torghatten Nord's new electric ferry for exposed routes in northern Norway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T08:20:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/ro-pax/helgoy-battery-electric-ferry-review",
+   "published": "2026-12-08T07:55:00+00:00",
+   "title": "VESSEL REVIEW | Helgoy – Torghatten Nord's new electric ferry for exposed routes in northern Norway"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/ro-pax/helgoy-battery-electric-ferry-review",
+  "names": [],
+  "one_line": "Torghatten Nord took delivery of the electric double-ender ferry Helgoy for exposed routes in northern Norway.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:55:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Helgoy – Torghatten Nord's new electric ferry for exposed routes in northern Norway",
+  "topic": "Helgoy electric ferry in Norway",
   "us": false
  },
  "hendersonville-dog-rescue": {
@@ -31823,6 +31941,39 @@
   "topic": "Sports achievements commentary",
   "us": false
  },
+ "spring-of-the-fjords-catamaran": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T08:20:27+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Spring of The Fjords –  Norwegian operator's 300-pax electric sightseeing catamaran"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T08:20:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/maritime-tourism/spring-of-the-fjords-review",
+   "published": "2026-12-08T07:54:00+00:00",
+   "title": "VESSEL REVIEW | Spring of The Fjords –  Norwegian operator's 300-pax electric sightseeing catamaran"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/maritime-tourism/spring-of-the-fjords-review",
+  "names": [],
+  "one_line": "A new electric-drive sightseeing catamaran entered service on Norway's Nærøyfjord.",
+  "recent": [
+   {
+    "published": "2026-12-08T07:54:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Spring of The Fjords –  Norwegian operator's 300-pax electric sightseeing catamaran",
+  "topic": "Spring of The Fjords electric catamaran",
+  "us": false
+ },
  "springfield-homes-market": {
   "alerted": null,
   "big_sent": false,
@@ -31982,19 +32133,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "DAN urges divers to exercise caution when diving SS United States",
    "Ship Sunk Off Florida Becomes Largest Artificial Reef",
    "This ocean liner was the world's fastest. It's being sunk to make the largest artificial reef",
    "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef",
    "The SS United States sinking was not a funeral. It was the start of something bigger.",
-   "New chapter for famous Great Lakes freighter"
+   "New chapter for famous Great Lakes freighter",
+   "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-08T00:06:11+00:00",
+  "last_seen": "2026-12-08T08:20:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fLUxGaURBMkpPaHRnNG9hM2RxV2wzT2gwYkphQjkxNkVkcnAybl9xamo0d3k5bXdaVGdyZlVCMTVGbXg4aUxITFhuOVhLX1QwdGpuMHhoVEoySFoyUEZHMFA5VEZ5bVRxSkNnb0xhbDJDSU9VX2hhVmhDaUctV2PSAZMBQVVfeXFMTUJqQXA5UER3SnZkM3JoZDhFWGN0Z3BsWmc2c2FqcUtGYkxYdWdUb2lvUnpmcllfaWpWWl9fcGU0TmRTN3luSER0X20xejlDNFItX1FlUHMzdU9vWi1fSjdLRkgxSkF3NEttSlNuVFFwSDhvQzNNaEg3UjYwS1czTnJoWjA3M0FDcXZTcDlqTTM0OHA0?oc=5",
-   "published": "2026-12-07T23:22:00+00:00",
-   "title": "New chapter for famous Great Lakes freighter"
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWVVzM1d2SlBFTDQtVG9DVmtYWXlRbXUxQlZ6djhkTklVU2hmenBwaFpCUEJZTmdIQzVNSTEyRjlQck11SllpRGxpZmgtaVExYzhVS0NMZDl6Nk43N0o4RjlYbnF1d2NUQlpJcnc5Mkc3d19lZTRpeENzcWNINVlra1ZiZi1wTGRWN2t4TlNsWWxzbVU3aWJDU2lxeUsydjhZUVp0LWc0UEdxV0ZSUGFkUlVvMGFSVkNQMjBpb0N5Z3VTRk9rZk5lZEdqUnY0cTJJSVFBWWR5QV9KMmY2WURRQnJRSk1ucU1RanU3cmFTOA?oc=5",
+   "published": "2026-12-08T04:30:49+00:00",
+   "title": "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -32003,18 +32154,13 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-07T17:13:15+00:00",
-    "source": "WPMI Local 15 News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T12:32:00+00:00",
-    "source": "Woods Hole Oceanographic Institution",
-    "trade": false
-   },
-   {
     "published": "2026-12-07T23:22:00+00:00",
     "source": "WTVG",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T04:30:49+00:00",
+    "source": "CleanTechnica",
     "trade": false
    }
   ],
@@ -32034,7 +32180,8 @@
    "WBOC TV",
    "WPMI Local 15 News",
    "Woods Hole Oceanographic Institution",
-   "WTVG"
+   "WTVG",
+   "CleanTechnica"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -33291,14 +33438,15 @@
   "headlines": [
    "Tanzania Mourns Eight Agape Gospel Band Members Killed in Crash",
    "Tanzanian Gospel Band Members Killed in Road Crash",
-   "\"Uzembe wa dereva\": New video reenacts how Agape Band’s car crashed into truck"
+   "\"Uzembe wa dereva\": New video reenacts how Agape Band’s car crashed into truck",
+   "Video Recreates Fatal Overtaking Attempt Before Agape Gospel Band Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
+  "last_seen": "2026-12-08T08:20:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzQ4UUdsQ1NNNVU5Tzhpc3hxSkhya0phbHdLdnBCSllhNlRKOHpnamQ0TEhNY3hCQkZoMVNnNDhpeFBRMmRwa1FJNjRrTktubmdDc1EtT2QyRzZEVXdqT1EwdGpZQzU0RFFjZENXUDBfVHU3c2phUEFkY1VBV3FmRWZMbkpYSzlBaVRvM3NmX3pmeHpUX0g4dl9vUlR5Wnk3S0ZkU3RqRTlHU05zRE5yRkFIR2djWVFS?oc=5",
-   "published": "2026-12-08T06:34:36+00:00",
-   "title": "\"Uzembe wa dereva\": New video reenacts how Agape Band’s car crashed into truck"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnQ1QWZKNXl0R2x3WWxybjl6ZlhRcXIwbEU3cHpVMTRUWW9RUlRnRUt6UmhoSVNseWRGTjlsSnZQM2FLakRCYVpBT2d4TzJacjhLby0wZ014aHVyRmx2empjemF2eUUwVURpV1Fld2JueDVjbEpDSDNaTnBCT3pONEdrMl92UDF6dHpRdTloc0JsRkxrdnhyOENIQ3BYUQ?oc=5",
+   "published": "2026-12-08T08:02:57+00:00",
+   "title": "Video Recreates Fatal Overtaking Attempt Before Agape Gospel Band Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzQ4UUdsQ1NNNVU5Tzhpc3hxSkhya0phbHdLdnBCSllhNlRKOHpnamQ0TEhNY3hCQkZoMVNnNDhpeFBRMmRwa1FJNjRrTktubmdDc1EtT2QyRzZEVXdqT1EwdGpZQzU0RFFjZENXUDBfVHU3c2phUEFkY1VBV3FmRWZMbkpYSzlBaVRvM3NmX3pmeHpUX0g4dl9vUlR5Wnk3S0ZkU3RqRTlHU05zRE5yRkFIR2djWVFS?oc=5",
   "names": [],
@@ -33308,13 +33456,19 @@
     "published": "2026-12-08T06:34:36+00:00",
     "source": "Tuko News",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T08:02:57+00:00",
+    "source": "Pulse Kenya",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
    "bsinews.id",
    "allAfrica.com",
-   "Tuko News"
+   "Tuko News",
+   "Pulse Kenya"
   ],
   "title": "\"Uzembe wa dereva\": New video reenacts how Agape Band’s car crashed into truck",
   "topic": "Tanzania gospel band fatal crash",
@@ -36373,33 +36527,40 @@
   "first_seen": "2026-12-08T02:42:04+00:00",
   "headlines": [
    "USS Arizona Sailor Accounted For From World War II (Johann, P.)",
-   "Their ship was sunk at Pearl Harbor. They lived 16 days underwater, calling for help."
+   "Their ship was sunk at Pearl Harbor. They lived 16 days underwater, calling for help.",
+   "Pearl Harbor: U.S. Navy Identifies Two Unknown Sailors From USS Arizona"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
+  "last_seen": "2026-12-08T08:20:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONXNhYTlISHBoUmRMQms1WDdpX01wS3BCWDYzRVk1VjJGME1qeDFpWXNqaE9Jc1lDWS04Y0k0dFdiOTI0MTUxSGtuLUFrQUpqMUlrMHB2V2NnZF9lSWFtcnhHLU1fWXdPUVJmWXlIdFBUWGJHQkdiNWpWSDJUQ3JxeldPcWkwZzJvMjlzNi1MWFl6Um90OGlmcVVySjNqQS1UMGJiYnpSeWtOQjFySF8zUlpFZjhEWmJXeWM5ZWctYXA4cktyR3c?oc=5",
-   "published": "2026-12-08T01:23:13+00:00",
-   "title": "USS Arizona Sailor Accounted For From World War II (Johann, P.)"
+   "link": "https://maritime-executive.com/article/pearl-harbor-85th-commemorations-include-plans-to-identify-86-unknowns",
+   "published": "2026-12-08T03:35:00+00:00",
+   "title": "Pearl Harbor: U.S. Navy Identifies Two Unknown Sailors From USS Arizona"
   },
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96OE5abzdWQ01sd25qczNEbmxLaWFoclJ1MUF5Rm5JaFhuUWNmUGVYMk1HWjVOeVZPRDRV?oc=5",
+  "link": "https://maritime-executive.com/article/pearl-harbor-85th-commemorations-include-plans-to-identify-86-unknowns",
   "names": [
    "Johann"
   ],
-  "one_line": "An account details the harrowing survival of sailors trapped underwater for 16 days after their ship was sunk at Pearl Harbor.",
+  "one_line": "The U.S. Navy identified two unknown sailors from the USS Arizona as events marked the 85th anniversary of Pearl Harbor.",
   "recent": [
    {
     "published": "2026-12-08T01:23:13+00:00",
     "source": "Defense POW/MIA Accounting Agency (DPAA) (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T03:35:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 35,
   "sources": [
    "Defense POW/MIA Accounting Agency (DPAA) (.mil)",
-   "Howl.Link"
+   "Howl.Link",
+   "The Maritime Executive"
   ],
-  "title": "Their ship was sunk at Pearl Harbor. They lived 16 days underwater, calling for help.",
+  "title": "Pearl Harbor: U.S. Navy Identifies Two Unknown Sailors From USS Arizona",
   "topic": "USS Arizona sailor accounted for",
   "us": true
  },

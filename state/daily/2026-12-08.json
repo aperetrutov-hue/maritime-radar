@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -79,6 +79,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "LNG Carrier Burns in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Royal Navy mine countermeasures deployment for military defense capabilities.",
+   "title": "Royal Navy Deploys First Autonomous Mine Neutralization System Using Rovtech ROV Technology"
+  },
+  {
+   "conf": 90,
+   "reason": "Military mine countermeasures robot submarines for the Royal Navy.",
+   "title": "Aberdeen-built robot subs to join Royal Navy in fight against sea mines"
   }
  ],
  "items": [
@@ -864,6 +874,69 @@
    "score": 15,
    "story": "c3-submarine-malaga-wreck",
    "title": "90 years since C-3 submarine sank off Malaga: call to raise wreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "algerian-migrants-capo-teulada",
+   "title": "A small boat intercepted at Capo Teulada: 10 Algerian migrants arrive at the port of Cagliari.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uss-arizona-sailor-accounted-for",
+   "title": "Pearl Harbor: U.S. Navy Identifies Two Unknown Sailors From USS Arizona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chinese-builder-launches-ships",
+   "title": "Chinese builder launches car carrier and containership on same day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "falcon-inland-chemical-tanker",
+   "title": "VESSEL REVIEW | Falcon – Graven Barges Services adds inland chemical bunker tanker to fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "helgoy-electric-ferry",
+   "title": "VESSEL REVIEW | Helgoy – Torghatten Nord's new electric ferry for exposed routes in northern Norway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "spring-of-the-fjords-catamaran",
+   "title": "VESSEL REVIEW | Spring of The Fjords –  Norwegian operator's 300-pax electric sightseeing catamaran",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tanzania-agape-gospel-band-crash",
+   "title": "Video Recreates Fatal Overtaking Attempt Before Agape Gospel Band Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "ss-united-states-reef",
+   "title": "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
    "us": false
   }
  ],
