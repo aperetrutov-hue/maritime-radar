@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 17,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -542,6 +542,20 @@
    "score": 40,
    "story": "mv-maa-vizag-museum",
    "title": "Abandoned cargo ship in Vizag set for new lease of life as maritime museum; MV Maa may open to visitors d",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "royal-navy-autonomous-mine-neutralising-system",
+   "title": "Royal Navy Project MAKO Autonomous System",
    "us": false
   }
  ],

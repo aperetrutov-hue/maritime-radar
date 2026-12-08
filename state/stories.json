@@ -4788,6 +4788,43 @@
   "topic": "Cargo ship aground off Istanbul",
   "us": true
  },
+ "cargo-ship-aground-turkish-black-sea": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-08T03:59:27+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-08T03:59:27+00:00",
+  "headlines": [
+   "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T03:59:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclZvV2ZpQ3pFNlQ5M2NybzZXejZPZ1JYWW1NSHBSRFFHa1ltWGJzSEJ6SEMzT1RNSG5hTEZTT0xxc2w3N1hwcE8wcXlHalB1TDlyVmlLZlM2NVJiU19wOEMyNjlLSUpnV3BTSkRaOVdVTnNfelR6X2E0MUxrbndUWkljSGtEcDZydFF0RjAteXdFYWVncWszd0NfekM0OGNxSXJnWG5qZjk2dExVNHR3bHFSdmlTNEJ5LUpybGxZZXllczA?oc=5",
+   "published": "2026-12-08T01:05:25+00:00",
+   "title": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclZvV2ZpQ3pFNlQ5M2NybzZXejZPZ1JYWW1NSHBSRFFHa1ltWGJzSEJ6SEMzT1RNSG5hTEZTT0xxc2w3N1hwcE8wcXlHalB1TDlyVmlLZlM2NVJiU19wOEMyNjlLSUpnV3BTSkRaOVdVTnNfelR6X2E0MUxrbndUWkljSGtEcDZydFF0RjAteXdFYWVncWszd0NfekM0OGNxSXJnWG5qZjk2dExVNHR3bHFSdmlTNEJ5LUpybGxZZXllczA?oc=5",
+  "names": [
+   "Omaya"
+  ],
+  "one_line": "The cargo ship Omaya ran aground in the Turkish Black Sea, prompting a successful rescue of all 15 crew members.",
+  "recent": [
+   {
+    "published": "2026-12-08T01:05:25+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
+  "topic": "Cargo ship aground Black Sea",
+  "us": false
+ },
  "cargo-ship-boarded-off-sweden": {
   "alerted": null,
   "big_sent": false,
@@ -28428,14 +28465,15 @@
   "breaking": false,
   "first_seen": "2026-12-08T00:06:11+00:00",
   "headlines": [
-   "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system"
+   "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
+   "Royal Navy Project MAKO Autonomous System"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T00:06:11+00:00",
+  "last_seen": "2026-12-08T03:59:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
-   "published": "2026-12-08T00:01:00+00:00",
-   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG1CbTRSNncxQWt0ODhsVDV3ZTd6aU1ibGRtQW9KbkN3V2V5UWQydkhzLWhlbGVVWGJMZzhvTXNZRTh3cjVDZVE4OVgwOHNXeXdxR0ZrZEM5MU12RERTWjNvbk5GTGhwcUNrM21OdWJYbF93ZDVmaU9Makp5Qm1oTTdRVFF0Vm1xSHRqQw?oc=5",
+   "published": "2026-12-08T03:01:33+00:00",
+   "title": "Royal Navy Project MAKO Autonomous System"
   },
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
   "names": [],
@@ -28445,11 +28483,17 @@
     "published": "2026-12-08T00:01:00+00:00",
     "source": "Portsmouth News",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T03:01:33+00:00",
+    "source": "Joint Forces News",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "Portsmouth News"
+   "Portsmouth News",
+   "Joint Forces News"
   ],
   "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
   "topic": "Royal Navy autonomous mine system",
