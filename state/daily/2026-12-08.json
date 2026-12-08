@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -937,6 +937,48 @@
    "score": 55,
    "story": "cargo-ship-aground-istanbul",
    "title": "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "south-florida-heat-weather",
+   "title": "GAM mobilizes 6,000 employees, 200 vehicles to handle rainy weather",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "best-sci-fi-ship-ranking",
+   "title": "GTA 6: All Underwater Discoveries Locations & Kenton's Treasures",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "c3-submarine-malaga-wreck",
+   "title": "60 Years Since Greece’s Deadly Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "fairhaven-boat-explosion-storm",
+   "title": "Battery-Electric Boat Explodes After Grounding off Fairhaven",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cheese-barge-london-reopening",
+   "title": "Restaurant back afloat after kitchen sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "me-lgip-engine-orders-milestone",
+   "title": "CMB Tech takes delivery of second ammonia dual-fuel bulker in series",
    "us": false
   }
  ],
