@@ -1,7 +1,18 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 85,
+   "reason": "Sanctions targeting old tankers connected to shadow fleet operations and conflict-related trade restrictions",
+   "title": "US Treasury Removes Old Tankers in Sanctions Modernization Effort"
+  },
+  {
+   "conf": 90,
+   "reason": "New US sanctions target Iranian oil smuggling networks linked to regional conflicts and state financing",
+   "title": "New U.S. Sanctions Target Network Tied to Iranian Oil Smuggling"
+  }
+ ],
  "items": [
   {
    "breaking": true,
@@ -23,6 +34,27 @@
    "story": "uscg-usv-maritime-surveillance",
    "title": "Robotics firm to supply USVs to US Coast Guard",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hines-furlong-line-pusher-tug",
+   "title": "New pusher tug delivered to Hines Furlong Line",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bells-ferry-road-pedestrian-collision",
+   "title": "Marietta man killed in Bells Ferry Road pedestrian collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carmel-coast-illegal-fishing",
+   "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated",
+   "us": false
   }
  ],
  "morning_sent": false,

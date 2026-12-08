@@ -2989,14 +2989,15 @@
   "breaking": false,
   "first_seen": "2026-12-08T21:54:05+00:00",
   "headlines": [
-   "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com"
+   "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com",
+   "Marietta man killed in Bells Ferry Road pedestrian collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T21:54:05+00:00",
+  "last_seen": "2026-12-08T22:39:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkZmUEtfcm5UQUhOcUxrUjJXTE9SckRnak83My1FWU9xTWdLWnpDaFYzZkVUTS0zN2otMWluWldUVVdNVDV6d0FXaC1ON0FMZVVrRUZpSlkyNmczRFA2TnpzR0dQZ0Z6VVVjSXcycTVzYURvR0l3ZjljVUJtRFRXVEZJRDRqakVUZC1TVzFHWnEzdjVZcWU2a3RCZzM0dmM4STA0YnJ1N1BPNTBpX2YwMm9mZW4tQzZkOUFISVJvQzBoV2doUlNiQXA4dGU4X2ZDZVl4T3dFbDR3QTNNT0pwcF91a3hmYmJW?oc=5",
-   "published": "2026-12-08T21:40:00+00:00",
-   "title": "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0JYbTlYdnB6aWlYTVJHUnJDU0tlQTZoZHhPU29CVjNYa25DX1BiZlplRE1qNXRBVzlvRUQwN1hmbGV2azkwbzR6eUl4QVpDSVdfWERKa3JnaFlxSGxFd2M4eHRFWllkZy1DTWxQVlRUckhzdk8wajc1Qy16cUhCUFBCQ0lJdC1jSlN0aV9QMHlsbHFMT0VPVDlkdUFoSGd4bGpwRGE3WDdlemR2TnRHbFEyeWZQcURmM1hneGQzUEhqeUxEUVJWNXVB?oc=5",
+   "published": "2026-12-08T21:40:29+00:00",
+   "title": "Marietta man killed in Bells Ferry Road pedestrian collision"
   },
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkZmUEtfcm5UQUhOcUxrUjJXTE9SckRnak83My1FWU9xTWdLWnpDaFYzZkVUTS0zN2otMWluWldUVVdNVDV6d0FXaC1ON0FMZVVrRUZpSlkyNmczRFA2TnpzR0dQZ0Z6VVVjSXcycTVzYURvR0l3ZjljVUJtRFRXVEZJRDRqakVUZC1TVzFHWnEzdjVZcWU2a3RCZzM0dmM4STA0YnJ1N1BPNTBpX2YwMm9mZW4tQzZkOUFISVJvQzBoV2doUlNiQXA4dGU4X2ZDZVl4T3dFbDR3QTNNT0pwcF91a3hmYmJW?oc=5",
   "names": [],
@@ -3006,11 +3007,17 @@
     "published": "2026-12-08T21:40:00+00:00",
     "source": "Marietta Daily Journal",
     "trade": false
+   },
+   {
+    "published": "2026-12-08T21:40:29+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Marietta Daily Journal"
+   "Marietta Daily Journal",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com",
   "topic": "Pedestrian vehicle collision",
@@ -5842,6 +5849,39 @@
   "title": "CDC confirmed Norovirus as the cause of GI illness outbreak on Caribbean Princess",
   "topic": "Norovirus outbreak on Caribbean Princess",
   "us": true
+ },
+ "carmel-coast-illegal-fishing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T22:39:15+00:00",
+  "headlines": [
+   "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T22:39:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQYWFIeTlDaElyeElmRFNGRENXdW5tTzdiOWZaZncyRjZ2UV9Ra253cE1fd20xTWJpS1hNdGlnZXl5LUFxV0t1X21R?oc=5",
+   "published": "2026-12-08T15:05:59+00:00",
+   "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQYWFIeTlDaElyeElmRFNGRENXdW5tTzdiOWZaZncyRjZ2UV9Ra253cE1fd20xTWJpS1hNdGlnZXl5LUFxV0t1X21R?oc=5",
+  "names": [],
+  "one_line": "A fisherman from the Carmel Coast was fined and his boat confiscated for illegal fishing.",
+  "recent": [
+   {
+    "published": "2026-12-08T15:05:59+00:00",
+    "source": "haipo.co.il",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "haipo.co.il"
+  ],
+  "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated",
+  "topic": "Illegal fishing boat confiscated",
+  "us": false
  },
  "carmel-high-school-cyberattack": {
   "alerted": null,
@@ -17670,6 +17710,39 @@
   ],
   "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
   "topic": "Fatal tractor-trailer highway crash",
+  "us": true
+ },
+ "hines-furlong-line-pusher-tug": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-08T22:39:15+00:00",
+  "headlines": [
+   "New pusher tug delivered to Hines Furlong Line"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-08T22:39:15+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/eymard-delivers-steel-city-towboat",
+   "published": "2026-12-08T22:21:09+00:00",
+   "title": "New pusher tug delivered to Hines Furlong Line"
+  },
+  "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/eymard-delivers-steel-city-towboat",
+  "names": [],
+  "one_line": "A new pusher tug with Mitsubishi engines has been delivered to Hines Furlong Line.",
+  "recent": [
+   {
+    "published": "2026-12-08T22:21:09+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "New pusher tug delivered to Hines Furlong Line",
+  "topic": "New pusher tug delivery",
   "us": true
  },
  "historic-caerphilly-mill-titanic": {
