@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://maritime-executive.com/article/turkey-uses-breeches-buoy-to-rescue-crew-from-ship-stranded-in-storm",
@@ -74,6 +74,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russian yard launches Rosatom's newest nuclear-powered icebreaker"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG Carrier Burns in Strait of Hormuz"
   }
  ],
  "items": [
@@ -776,8 +781,50 @@
    "story": "shipwreck-windfall-cubans",
    "title": "Containers wash ashore after sinking of vessel off Cuba",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-florida-traffic-crashes",
+   "title": "Dashcam Captures Wrong-Way Container Truck Nearly Causing N3 Head-On Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "broward-man-accused-killing-father",
+   "title": "Man arrested in father's murder after argument in Pompano Beach, BSO says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uss-arizona-sailor-accounted-for",
+   "title": "Their ship was sunk at Pearl Harbor. They lived 16 days underwater, calling for help.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tanzania-agape-gospel-band-crash",
+   "title": "\"Uzembe wa dereva\": New video reenacts how Agape Band’s car crashed into truck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "indonesian-air-force-evacuation",
+   "title": "Indonesian Air Force Evacuates 3,489 People from Wamena Using C-130 Hercules",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sea-shanties-explained",
+   "title": "Sea Shanties Explained And How Sailors Used Them To Coordinate Work Aboard Ships",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
