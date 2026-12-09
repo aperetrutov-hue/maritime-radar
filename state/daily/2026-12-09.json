@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -145,6 +145,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "ITF urges fair treatment of seafarers in shadow fleet crackdown"
+  },
+  {
+   "conf": 85,
+   "reason": "Directly connected to Russian fuel shortages and infrastructure adjustments resulting from sanctions and war.",
+   "title": "Facing oil product shortages, Russia considers repurposing fuel export facilities for imports"
+  },
+  {
+   "conf": 100,
+   "reason": "Concerns ongoing armed conflict and ship attacks in the Persian Gulf / Red Sea region.",
+   "title": "Persian Gulf oil exports stay resilient despite continued ship attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly concerns ongoing armed conflict and military strikes on warships.",
+   "title": "“We’ll Do Everything to Make Them Burn.” Zelenskyy States Ukraine’s Readiness to Attack Russian Warships in Neutral Waters"
+  },
+  {
+   "conf": 100,
+   "reason": "Involves armed attacks on cargo ships off Yemen, tied to regional conflict.",
+   "title": "Armed security team repels attack on cargo ship off Yemen"
+  },
+  {
+   "conf": 75,
+   "reason": "Discusses global maritime security risks including conflict zones.",
+   "title": "Windward: Global maritime security risks set to persist in 2027"
   }
  ],
  "items": [
@@ -909,6 +934,104 @@
    "score": 25,
    "story": "chinese-yard-shallow-water-salvage-vessel",
    "title": "Chinese yard secures tender for shallow-water salvage vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "louisiana-mystery-virus",
+   "title": "That 'Mystery Virus' Going Around Louisiana Has A Name, And It's Not COVID",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nipah-virus-telangana",
+   "title": "Nipah Virus in Telangana: Symptoms, Transmission, Prevention and Pune Risk Explained",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "airbus-training-centre-belfast",
+   "title": "Airbus opens Belfast in-house aerospace training centre",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "singapore-maritime-safety-approach",
+   "title": "Three pillars for safer seas: Lessons from Singapore’s approach to maritime safety",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uscg-towing-vessel-crew-fatigue-alert",
+   "title": "USCG highlights work and rest hour requirements on towing vessels",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seafarer-routine-work-injuries",
+   "title": "Routine work, real risks: Why experienced seafarers still get injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "royal-danish-navy-usvs-delivery",
+   "title": "New locally-built USVs to be delivered to Royal Danish Navy by year-end",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "shenhai-hydrogen-energy-1-trials",
+   "title": "World's first semi-submersible offshore wind power hydrogen production platform completes mooring operations in China’s Hainan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "unsecured-fishing-equipment-crew-injury",
+   "title": "Lessons learned: Unsecured fishing equipment results in crew injury",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "delta-marine-zembra-yacht",
+   "title": "Inside ZEMBRA: Delta Marine’s Technically Ambitious New Charter Yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "montauk-yacht-mystery-lawsuit",
+   "title": "Family of glam designer who died in Montauk yacht mystery get thrown for legal loop in $50M lawsuit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chesapeake-bay-shipping-statistics",
+   "title": "How Many Ships Cross Chesapeake Bay In A Year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "sellafield-floating-platform-retrievals",
+   "title": "New floating platform keeps legacy pond retrievals moving at Sellafield",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "sellafield-floating-platform-retrievals",
+   "title": "Sellafield Deploys Floating Platform to Keep Waste Retrievals Going at Magnox Storage Pond",
    "us": false
   }
  ],
