@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -244,6 +244,16 @@
    "conf": 90,
    "reason": "Discusses potential NATO military closure of Russia's Baltic route and naval strategy in conflict.",
    "title": "‘Big ships are big targets’. A former Ukrainian Navy captain on what it would look like if NATO closed off Russia's only route out of the Baltic"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Shafaq News..Mine ignited oil tanker near Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Nationwide energy crisis and shutdown directly linked to US sanctions and blockade against Iran.",
+   "title": "Iran orders nationwide shutdown to save gas and fuel as US blockade deepens energy crisis"
   }
  ],
  "items": [
@@ -1527,6 +1537,20 @@
    "story": "circassian-shipwreck-150-years",
    "title": "Commemorating 150 Years Since the Circassian Shipwreck",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Costa Favolosa Cruise Passenger Goes Missing After Port Call in St. Kitts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "How 10 Egyptian Sailors Survived A Storm-Driven Ship Grounding Off Istanbul",
+   "us": false
   }
  ],
  "morning_sent": true,
