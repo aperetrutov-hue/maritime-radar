@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -818,6 +818,34 @@
    "score": 25,
    "story": "macys-titanic-exhibition-herald-square",
    "title": "US' Macy's to debut Titanic exhibition at Herald Square in 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "north-topsail-beach-storm-debris",
+   "title": "North Topsail Beach urges residents to set storm debris at curb for pickup",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "macon-road-fatal-halloween-motorcycle-crash",
+   "title": "Woman arrested for fatal Halloween motorcycle crash on Macon Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "harrogate-chef-queen-elizabeth-memories",
+   "title": "Harrogate chef recalls Queen Elizabeth II’s sense of humour and life in the royal kitchens",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-water-scarcity",
+   "title": "So far, so good for Panama Canal but 2027 drought risk remains",
    "us": true
   }
  ],
