@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -456,6 +456,27 @@
    "score": 10,
    "story": "teen-charged-fatal-crash-stv",
    "title": "New Accident Video Reconstruction Disputes Claims Agape Gospel Band Driver Caused Fatal Crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "nakilat-lng-carrier-arabian-gulf-damage",
+   "title": "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-type-055-destroyer-zhuhai",
+   "title": "China names Type 055 destroyer Zhuhai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deep-sea-creature-filmmakers-discovery",
+   "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing",
    "us": false
   }
  ],

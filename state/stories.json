@@ -7258,6 +7258,39 @@
   "topic": "China unveils anti-submarine helicopter",
   "us": true
  },
+ "china-type-055-destroyer-zhuhai": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T04:40:30+00:00",
+  "headlines": [
+   "China names Type 055 destroyer Zhuhai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T04:40:30+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/type-055-destroyer-zhuhai",
+   "published": "2026-12-09T03:57:51+00:00",
+   "title": "China names Type 055 destroyer Zhuhai"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-ships/type-055-destroyer-zhuhai",
+  "names": [],
+  "one_line": "China named its Type 055 destroyer Zhuhai as naval vessels opened to visitors at Gaolan Port.",
+  "recent": [
+   {
+    "published": "2026-12-09T03:57:51+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "China names Type 055 destroyer Zhuhai",
+  "topic": "China names destroyer Zhuhai",
+  "us": false
+ },
  "china-type-076-sichuan-service": {
   "alerted": null,
   "big_sent": false,
@@ -10934,6 +10967,39 @@
   ],
   "title": "Gravity Recovery: Recover Memory Cores in Deep Rock Galactic",
   "topic": "Video game guide",
+  "us": false
+ },
+ "deep-sea-creature-filmmakers-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T04:40:30+00:00",
+  "headlines": [
+   "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T04:40:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWxYV2dMVF9COWZkTXo5X0ZpUFJhUnd0YUNodE1ESHB6S0NnNlhmMlBJVHlyTjdnTFdFZE1vWC1SR1E5aE1ESEtiMW45ai1lYjF2aFcyREVIU2twdFdhdk9nQlRyUDdyZmx3UmJQNHFoRjBEWlBKZlZNMVJ0N09YcQ?oc=5",
+   "published": "2026-12-08T23:40:51+00:00",
+   "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWxYV2dMVF9COWZkTXo5X0ZpUFJhUnd0YUNodE1ESHB6S0NnNlhmMlBJVHlyTjdnTFdFZE1vWC1SR1E5aE1ESEtiMW45ai1lYjF2aFcyREVIU2twdFdhdk9nQlRyUDdyZmx3UmJQNHFoRjBEWlBKZlZNMVJ0N09YcQ?oc=5",
+  "names": [],
+  "one_line": "Filmmakers captured rare footage of an elusive deep-sea creature leading to an astonishing discovery.",
+  "recent": [
+   {
+    "published": "2026-12-08T23:40:51+00:00",
+    "source": "BBC Wildlife Magazine",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "BBC Wildlife Magazine"
+  ],
+  "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing",
+  "topic": "Rare deep sea creature",
   "us": false
  },
  "deep-sea-snails-shell-decorations": {
@@ -26394,6 +26460,41 @@
   ],
   "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad",
   "topic": "stolen weighbridge plate hazard",
+  "us": false
+ },
+ "nakilat-lng-carrier-arabian-gulf-damage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T04:40:30+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-09T04:40:30+00:00",
+  "headlines": [
+   "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T04:40:30+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/umm-slal-lng-carrier-struck",
+   "published": "2026-12-09T03:44:10+00:00",
+   "title": "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/umm-slal-lng-carrier-struck",
+  "names": [],
+  "one_line": "A Nakilat LNG carrier sustained damage from an unidentified object and experienced a fire in the Arabian Gulf.",
+  "recent": [
+   {
+    "published": "2026-12-09T03:44:10+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf",
+  "topic": "LNG carrier damaged",
   "us": false
  },
  "nakilat-lng-carrier-damage-arabian-gulf": {
