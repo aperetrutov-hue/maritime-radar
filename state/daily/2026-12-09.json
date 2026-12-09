@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -353,6 +353,34 @@
    "score": 10,
    "story": "hatteras-inlet-ferry-suspension",
    "title": "NCDOT will begin clearing sand that clogs Hatteras-Ocracoke ferry route",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 42,
+   "story": "spain-light-aircraft-crash-drone-search",
+   "title": "Search resumes with underwater drone after light aircraft carrying three Portuguese people crashes off Spain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "deep-sea-snails-shell-decorations",
+   "title": "Deep-Sea Snails Pick Their Shell Decorations, and Wear Them for Life",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 38,
+   "story": "disney-fantasy-medical-evacuation-delay",
+   "title": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 28,
+   "story": "panama-canal-water-scarcity",
+   "title": "Panama Canal to further cut Neo-Panamax locks draught",
    "us": true
   }
  ],
