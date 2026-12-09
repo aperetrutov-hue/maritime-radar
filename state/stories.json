@@ -16517,7 +16517,7 @@
   "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T07:06:31+00:00",
+  "brk_at": "2026-12-09T07:34:29+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
@@ -16525,14 +16525,15 @@
    "3 boaters missing after vessel capsizes west of Golden Gate Bridge",
    "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
    "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
-   "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located"
+   "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
+   "Search launched for three missing boaters west of Golden Gate Bridge"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-09T07:06:31+00:00",
+  "last_seen": "2026-12-09T07:34:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMi16NkVuVC12enk4cjM3eUVrZWgyM2VQcW9mTTdWcVh6T3ByUjU5b1JDRkFyRFBWSmJGTV9kVXpFVlhhZDlrV0I4ZkxQcGxNVVI0WldEYlR0LWV5V0hsN2k4UTVDXzFNSlFHNFpyVVQ0aGk1TGxWbDd1VVY4R013WHJrSnBSODFjejdXcWFsdWJWT2xyRmxIV2NuWWFBdw?oc=5",
-   "published": "2026-12-09T07:03:20+00:00",
-   "title": "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVkzV2FabnVILXdIMG5mczZpb1NMMHFpNGFuSUNuV2FsejluLTQ3MUZaQ2RROERIWDQ3dmxUQkNHdW1jbjhicEh0bXNXZ2oweXJEYlJac2tjR1VMUmdyLVFKbmJ5NWNmU0VqbG5FMTlqMHowbXFXNU9RbXBwUFFXMDJWNFFEV0NWXzFIdGxvTXlnekHSAZgBQVVfeXFMTUVORXpJeW9tSmQ2TVdudXUwZ2toRTM1LXNmak8xWXRxa3FCU01tUWRfR3phOHRMclIzTEcyM0pyblhGMXNobUNvdWQzUVE1ck5kclM0d2puRC00Y0pYa2FPaEozZ0FEbVFVa0Y4ajBGX2ZaOS1ySFV0aTR4UE5uTENsWUdTWU1HNW9Yc0hKWnhzN2lGcFEwSzA?oc=5",
+   "published": "2026-12-09T07:21:57+00:00",
+   "title": "Search launched for three missing boaters west of Golden Gate Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
@@ -16557,13 +16558,19 @@
     "published": "2026-12-09T07:03:20+00:00",
     "source": "SFGATE",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T07:21:57+00:00",
+    "source": "upi",
+    "trade": false
    }
   ],
   "score": 95,
   "sources": [
    "CBS News",
    "ABC7 Bay Area",
-   "SFGATE"
+   "SFGATE",
+   "upi"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -21457,37 +21464,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T13:20:40+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-09T07:34:29+00:00",
+  "brk_score": 85,
   "eff": 65,
   "first_seen": "2026-12-08T13:20:40+00:00",
   "headlines": [
    "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
    "Breathtaking rescue on the ship that ran aground in Kilyos! All 15 crew members were rescued.",
    "39-hour struggle on the ship stranded in Kilyos! The crew was rescued",
-   "Serious allegation about the crew stranded on the ship that ran aground in Kilyos"
+   "Serious allegation about the crew stranded on the ship that ran aground in Kilyos",
+   "Cargo ship ran aground in Sarıyer! 10 people are stranded on the ship taking on water",
+   "The cargo ship caught in the storm in Kilyos ran aground! 10 crew members requested evacuation"
   ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:50:11+00:00",
+  "hot": "kilyos-second-cargo-ship-grounded",
+  "last_seen": "2026-12-09T07:34:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFRxY1kyQWZfNVRpLWNKR3dnVUZtS21QX3hqSWFRTTZEWmxKUlRRZW9PQk8td2JiaWFyRkpJbmVLRmdISkhjRDk2dVRGQ2JKOGg1Q0FwWVhHVTkyU1VIdEFCZHdfbERRYUlwX3UwN1F2blRVVFpxMXVpb1otQ1FtWGV3cTRNakFjWVE?oc=5",
-   "published": "2026-12-08T23:44:32+00:00",
-   "title": "Serious allegation about the crew stranded on the ship that ran aground in Kilyos"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemM4WklHSFhDMlVYSGZ2YnZxa2dPWVRpUjhuYUtpM1JZRDMzNWNEMXJuWkpSb2xYbm5GUUxUUlVoVnRBSlBGSEE0YkFMVlF1a3NTV0tHTFZ4NHRPeVJmNm5vNUVkZkpEVnFQX0IzNXY2VHRWV190TUh6Q1RnamhmVnpMV0N6eEU?oc=5",
+   "published": "2026-12-09T07:30:08+00:00",
+   "title": "The cargo ship caught in the storm in Kilyos ran aground! 10 crew members requested evacuation"
   },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUlzM0FUOWN3bmQwamVIRVRDYUdvTUI0WllfM1RheVpQU3dqZjRqRWgtOHcyUXREckIxVkp5d18zTDJKVEZrYmo4djVIdlAwUDZfcFVnX0FTVDVsdXgyd0x2dVd0LVVzaF9IM2JSRnJpTkMxNG92V29PUXQ5UDNfd1pkeTdHSnM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemM4WklHSFhDMlVYSGZ2YnZxa2dPWVRpUjhuYUtpM1JZRDMzNWNEMXJuWkpSb2xYbm5GUUxUUlVoVnRBSlBGSEE0YkFMVlF1a3NTV0tHTFZ4NHRPeVJmNm5vNUVkZkpEVnFQX0IzNXY2VHRWV190TUh6Q1RnamhmVnpMV0N6eEU?oc=5",
   "names": [],
-  "one_line": "A second cargo ship runs aground off Kilyos within four days, prompting a rescue operation for 15 sailors.",
+  "one_line": "A cargo ship caught in a storm in Kilyos ran aground, and the 10 crew members requested evacuation.",
   "recent": [
-   {
-    "published": "2026-12-08T13:14:08+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T14:04:14+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   },
    {
     "published": "2026-12-08T22:49:23+00:00",
     "source": "Haberler.com",
@@ -21497,13 +21496,23 @@
     "published": "2026-12-08T23:44:32+00:00",
     "source": "Haberler.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T07:25:42+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T07:30:08+00:00",
+    "source": "Haberler.com",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 85,
   "sources": [
    "Haberler.com"
   ],
-  "title": "Second ship runs aground in Kilyos 4 days apart! Rescue operation launched for 15 sailors.",
+  "title": "The cargo ship caught in the storm in Kilyos ran aground! 10 crew members requested evacuation",
   "topic": "Cargo ship grounds in Kilyos",
   "us": false
  },

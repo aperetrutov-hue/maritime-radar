@@ -225,7 +225,7 @@
  },
  "golden-gate-bridge-vessel-capsizes": {
   "added": "2026-12-09T06:26:45+00:00",
-  "last_seen": "2026-12-09T07:06:31+00:00",
+  "last_seen": "2026-12-09T07:34:29+00:00",
   "names": [],
   "started": "2026-07-14T07:00:00+00:00",
   "topic": "Boat capsizes near Golden Gate Bridge"
@@ -257,6 +257,12 @@
    "Kairos"
   ],
   "topic": "Kairos tanker grounding Sozopol"
+ },
+ "kilyos-second-cargo-ship-grounded": {
+  "added": "2026-12-09T07:34:29+00:00",
+  "last_seen": "2026-12-09T07:34:29+00:00",
+  "names": [],
+  "topic": "Cargo ship grounds in Kilyos"
  },
  "mein-schiff-3-bremerhaven-collision": {
   "added": "2026-12-02T00:00:00+00:00",

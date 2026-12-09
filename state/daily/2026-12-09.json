@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -682,6 +682,27 @@
    "score": 15,
    "story": "knox-county-car-tanker-crash",
    "title": "Westland Drive closed after tanker truck crash near I‑40",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "Cargo ship ran aground in Sarıyer! 10 people are stranded on the ship taking on water",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "The cargo ship caught in the storm in Kilyos ran aground! 10 crew members requested evacuation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Search launched for three missing boaters west of Golden Gate Bridge",
    "us": true
   }
  ],
