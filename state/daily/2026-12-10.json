@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -63,6 +63,62 @@
    "score": 40,
    "story": "shinnecock-canal-car-remains-found",
    "title": "Remains of Missing Man Likely Found in Car Submerged in Shinnecock Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-scene-movie-analysis",
+   "title": "The Titanic Scene Fans Agree Makes No Sense",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB issues preliminary findings on tanker's crash into riverboat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dune-part-three-movie-review",
+   "title": "‘Dune: Part Three’: All-Star Franchise Crashes and Burns in Epic Finale",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "venezuela-cocaine-seizure-caribbean",
+   "title": "Venezuela Seizes Nearly 3.9 Tons of Cocaine in Caribbean Operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "long-beach-electric-hydrofoil-pilot-boat",
+   "title": "Long Beach to deploy first US electric hydrofoil pilot boat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "new-orleans-police-stolen-purse-suspect",
+   "title": "New Orleans Police Seek Public Help Identifying Suspect in Stolen Purse and Debit Card Case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "holland-america-zuiderdam-drydock-expansion",
+   "title": "Holland America Line Set to Expand Popular Venue",
    "us": true
   }
  ],
