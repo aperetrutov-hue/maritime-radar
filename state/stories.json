@@ -25511,23 +25511,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T14:31:33+00:00",
+  "brk_at": "2026-12-09T18:24:45+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-09T14:31:33+00:00",
   "headlines": [
-   "1 taken to hospital after NYC Ferry collision off Staten Island"
+   "1 taken to hospital after NYC Ferry collision off Staten Island",
+   "NYC ferry carrying Staten Island commuters collides with tug boat near St. George"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T14:31:33+00:00",
+  "last_seen": "2026-12-09T18:24:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGhSXzA3UDJWVDdNNE9aeC1PdlU4MmQ3LUdsb1Fydjg5RDZQSXVmemI1dnFGZ1FTWUVDOVBlb2JoVDdTQ05WQTYwb2dPek0tT09uWUVYT29TSnJqX1AtLUFSaDJibktaQklUVkpSMzhKQjNTcTc1b1BtWFM0bHdMZGRwc3hOVEhYQkpCWFozVnZteVZaTlQtYUhPOGo3YUMtWkxEaUJYVQ?oc=5",
    "published": "2026-12-09T14:17:00+00:00",
-   "title": "1 taken to hospital after NYC Ferry collision off Staten Island"
+   "title": "NYC ferry carrying Staten Island commuters collides with tug boat near St. George"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGhSXzA3UDJWVDdNNE9aeC1PdlU4MmQ3LUdsb1Fydjg5RDZQSXVmemI1dnFGZ1FTWUVDOVBlb2JoVDdTQ05WQTYwb2dPek0tT09uWUVYT29TSnJqX1AtLUFSaDJibktaQklUVkpSMzhKQjNTcTc1b1BtWFM0bHdMZGRwc3hOVEhYQkpCWFozVnZteVZaTlQtYUhPOGo3YUMtWkxEaUJYVQ?oc=5",
   "names": [],
   "one_line": "One person taken to hospital following an NYC Ferry collision off Staten Island.",
   "recent": [
+   {
+    "published": "2026-12-09T14:17:00+00:00",
+    "source": "SILive.com",
+    "trade": false
+   },
    {
     "published": "2026-12-09T14:17:00+00:00",
     "source": "SILive.com",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 113,
+ "ai_calls": 114,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -296,6 +296,11 @@
    "conf": 70,
    "reason": "Release of a product tanker detained due to sanctions or conflict-related checks.",
    "title": "Sweden Releases Chinese Product Tanker Detained Since May"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Swedish authorities release suspected \"shadow fleet\" tanker seized in May"
   }
  ],
  "items": [
@@ -2034,6 +2039,13 @@
    "story": "halima-shipwreck-cuban-waters",
    "title": "Thousands of People Search for Goods Among the Wreckage of the \"Halima\" Ship, Sunken in Cuban Waters",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "NYC ferry carrying Staten Island commuters collides with tug boat near St. George",
+   "us": true
   }
  ],
  "morning_sent": true,
