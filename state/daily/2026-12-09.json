@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -222,6 +222,11 @@
    "conf": 75,
    "reason": "Crisis-related shipping adjustments for Middle East energy transport.",
    "title": "India Allows State Refiners To Charter Chinese Ships For Middle East Oil And Gas Imports"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Zelensky: Ukraine to Continue Striking Russian Military Targets in Coordination with Partners"
   }
  ],
  "items": [
@@ -1288,6 +1293,20 @@
    "story": "stranded-sailor-help-sign-key-west",
    "title": "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 People Missing, 1 Hospitalized After Boat Capsizes 7 Miles from San Francisco’s Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "cargo-ship-grounded-turkey-rescue",
+   "title": "This is how those stranded on the ship in Sarıyer were rescued.",
+   "us": false
   }
  ],
  "morning_sent": true,
