@@ -1,5 +1,5 @@
 {
- "ai_calls": 122,
+ "ai_calls": 124,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2158,6 +2158,13 @@
    "score": 95,
    "story": "mississippi-river-tanker-allision",
    "title": "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ssa-marine-mit-3-million-teus",
+   "title": "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026",
    "us": true
   }
  ],
