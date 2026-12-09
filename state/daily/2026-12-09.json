@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 125,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -49,6 +49,13 @@
    "time": "2026-12-09T15:10:24+00:00",
    "title": "An 8,267-ton tanker upside down in a Spanish port still holds about 2.1 million gallons of diesel, and salvors have to pump every drop out with the hull still capsized before tugboats and winches can try to roll it back onto its keel",
    "topic": "Capsized tanker diesel salvage"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2lrUGZRMjN4TTRHQzZDQndPMTZYd3dJeUptc0tHbG5EZ1JKZ1lFTTR3ZEVIMXQxX1FtV0tGdk94TVQtS09FZlMyZndnRDBaR0swR3FERFd2RE13ZGlMU0hId3FVRWtfR2I5dlFwSEpQbkpINnRneGxSR1NfNnBnLW8yMnNySFNQRWN5RGxZc3VhYmsxSXNWc1FQWUhhcEcybkc1emdKU21ibEZlV3c?oc=5",
+   "story": "cargo-ship-marino-papenburg-collision",
+   "time": "2026-12-09T20:11:10+00:00",
+   "title": "Collision Between Velox and Barge Marino Blocks Papenburg Lock",
+   "topic": "Cargo ship Marino Papenburg collision"
   }
  ],
  "blocked": [
@@ -2166,6 +2173,62 @@
    "story": "ssa-marine-mit-3-million-teus",
    "title": "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "montauk-yacht-mystery-lawsuit",
+   "title": "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ssa-marine-mit-3-million-teus",
+   "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "cargo-ship-marino-papenburg-collision",
+   "title": "Collision Between Velox and Barge Marino Blocks Papenburg Lock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 82,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "1 rescued, 3 missing after boat capsizes off San Francisco",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 82,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 boaters missing after boat capsizes near Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 22,
+   "story": "cimc-enric-lng-bunkering-vessel",
+   "title": "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "fish-byproducts-marine-oil-technology",
+   "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil",
+   "us": false
   }
  ],
  "morning_sent": true,

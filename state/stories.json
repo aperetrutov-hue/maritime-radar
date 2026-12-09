@@ -5505,39 +5505,48 @@
   "us": false
  },
  "cargo-ship-marino-papenburg-collision": {
-  "alerted": null,
+  "alerted": "2026-12-09T20:11:10+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T12:44:51+00:00",
-  "brk_score": 62,
+  "brk_at": "2026-12-09T20:11:10+00:00",
+  "brk_score": 68,
+  "checked_old": null,
   "first_seen": "2026-12-09T12:44:51+00:00",
   "headlines": [
-   "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision"
+   "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision",
+   "Collision Between Velox and Barge Marino Blocks Papenburg Lock"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T12:44:51+00:00",
+  "last_seen": "2026-12-09T20:11:10+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/cargo-ship-marino-partly-sinks-papenburg-sea-lock/?utm_source=rss&utm_medium=rss&utm_campaign=cargo-ship-marino-partly-sinks-papenburg-sea-lock",
-   "published": "2026-12-09T12:36:09+00:00",
-   "title": "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2lrUGZRMjN4TTRHQzZDQndPMTZYd3dJeUptc0tHbG5EZ1JKZ1lFTTR3ZEVIMXQxX1FtV0tGdk94TVQtS09FZlMyZndnRDBaR0swR3FERFd2RE13ZGlMU0hId3FVRWtfR2I5dlFwSEpQbkpINnRneGxSR1NfNnBnLW8yMnNySFNQRWN5RGxZc3VhYmsxSXNWc1FQWUhhcEcybkc1emdKU21ibEZlV3c?oc=5",
+   "published": "2026-12-09T14:55:27+00:00",
+   "title": "Collision Between Velox and Barge Marino Blocks Papenburg Lock"
   },
-  "link": "https://www.marineinsight.com/cargo-ship-marino-partly-sinks-papenburg-sea-lock/?utm_source=rss&utm_medium=rss&utm_campaign=cargo-ship-marino-partly-sinks-papenburg-sea-lock",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2lrUGZRMjN4TTRHQzZDQndPMTZYd3dJeUptc0tHbG5EZ1JKZ1lFTTR3ZEVIMXQxX1FtV0tGdk94TVQtS09FZlMyZndnRDBaR0swR3FERFd2RE13ZGlMU0hId3FVRWtfR2I5dlFwSEpQbkpINnRneGxSR1NfNnBnLW8yMnNySFNQRWN5RGxZc3VhYmsxSXNWc1FQWUhhcEcybkc1emdKU21ibEZlV3c?oc=5",
   "names": [
-   "Marino"
+   "Marino",
+   "Velox"
   ],
-  "one_line": "The inland cargo ship Marino partly sank in a German sea lock after colliding with another vessel in dense fog.",
+  "one_line": "A collision between the vessel Velox and the barge Marino blocks the Papenburg lock.",
   "recent": [
    {
     "published": "2026-12-09T12:36:09+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-09T14:55:27+00:00",
+    "source": "Data Portuaria",
+    "trade": false
    }
   ],
-  "score": 62,
+  "score": 68,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "Data Portuaria"
   ],
-  "title": "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision",
+  "title": "Collision Between Velox and Barge Marino Blocks Papenburg Lock",
   "topic": "Cargo ship Marino sinks in lock",
   "us": false
  },
@@ -7172,6 +7181,39 @@
   ],
   "title": "Christmas in Stintino: Tiromancino on stage",
   "topic": "Christmas concert in Stintino",
+  "us": false
+ },
+ "cimc-enric-lng-bunkering-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T20:11:10+00:00",
+  "headlines": [
+   "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T20:11:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakt0ZmlNX0ZrLW9aMlRPRjAwSVNzaU9kY0l5b2pGc2VKNVRJeTVIRHRCM3hJSWtpRGQwaUhxczMxbndDM0xVTVpEVVJjZVhQU3RHMzllQjQ3a0RCZ2ItSDgtdVppU21XNkVhRnY2X1EzVkdycFVPMWVGMUx5cnRiQjNsOGxXbF8xVThmZkxCcTBBVUI1eTU5dENCZlI2X3FvYk5WTUpNcTh3RmIxYWhXc01KTnFxcHhsWER4dFVn?oc=5",
+   "published": "2026-12-09T18:27:21+00:00",
+   "title": "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakt0ZmlNX0ZrLW9aMlRPRjAwSVNzaU9kY0l5b2pGc2VKNVRJeTVIRHRCM3hJSWtpRGQwaUhxczMxbndDM0xVTVpEVVJjZVhQU3RHMzllQjQ3a0RCZ2ItSDgtdVppU21XNkVhRnY2X1EzVkdycFVPMWVGMUx5cnRiQjNsOGxXbF8xVThmZkxCcTBBVUI1eTU5dENCZlI2X3FvYk5WTUpNcTh3RmIxYWhXc01KTnFxcHhsWER4dFVn?oc=5",
+  "names": [],
+  "one_line": "A CIMC Enric subsidiary completes the conversion of a second LNG carrier into a bunkering vessel in China.",
+  "recent": [
+   {
+    "published": "2026-12-09T18:27:21+00:00",
+    "source": "Ship & Bunker",
+    "trade": false
+   }
+  ],
+  "score": 22,
+  "sources": [
+   "Ship & Bunker"
+  ],
+  "title": "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China",
+  "topic": "LNG carrier conversion in China",
   "us": false
  },
  "cincinnati-bridge-car-crash": {
@@ -12830,6 +12872,39 @@
   ],
   "title": "What Nations Played the First International Cricket Match?",
   "topic": "Cricket history feature",
+  "us": false
+ },
+ "fish-byproducts-marine-oil-technology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T20:11:10+00:00",
+  "headlines": [
+   "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T20:11:10+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
+   "published": "2026-12-09T17:04:00+00:00",
+   "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil"
+  },
+  "link": "https://maritime-executive.com/article/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
+  "names": [],
+  "one_line": "A new method utilizes waste heat to turn fish by-products into valuable marine oil amid low fishing quotas.",
+  "recent": [
+   {
+    "published": "2026-12-09T17:04:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil",
+  "topic": "Marine oil from fish waste",
   "us": false
  },
  "fleeming-jenkin-cable-layer-review": {
@@ -22558,20 +22633,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Electric equipment triggered steering malfunction that caused New Orleans tanker crash, feds say",
    "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
    "Atlantic Asphalt had no apparent issues before crash into docked cruise ship",
    "NTSB report: Faulty electrical equipment cause behind tanker, cruise ship collision",
    "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship",
-   "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans"
+   "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans",
+   "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T19:32:16+00:00",
+  "last_seen": "2026-12-09T20:11:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0lEYl8xWkYtSTMyT0stckdTR19nUFJGclV6TDVtcDQzT1pMUFFBZ2RXREpDR3Jlc2dMc01RMTV2YWdNZ1cwMkdnbnpnLWFVOUZIVGg5Qm44M1ZudXBTdEhtd3RwR3l6V19mMDI4cG1GTmdwMTRPcHRCSmI5M2RGbjVCR2tBd2VpWUluVTRUbllzNWcyYUthTlVnSUtYOTlrbzdzcFF6Vk11eEdESC16T2lhbw?oc=5",
-   "published": "2026-12-09T19:09:49+00:00",
-   "title": "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVAxb3MzXzVCWjB4TWs1dmlmOUpXRzZjU0NNZGFENmRuNTV3NVBNYXBhVTQ1M1dxSVpnMVB1V21JYUI2b19ELTNmV0M5R1ZONmZoMGN2VDFmUW81ZktSc0xTNzdnZnRYaFQ2NFo0SUg1QXhPMUVRV0JNUkNlc19wMTQxOWlpdGR5OTZwall0N29mTzBWZjJMT1RGUDVGQjB0ZVdSZV9WZlh2QjB6QTdXaHBIUm1XdlNj?oc=5",
+   "published": "2026-12-09T19:49:48+00:00",
+   "title": "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22645,6 +22720,11 @@
     "published": "2026-12-09T18:38:46+00:00",
     "source": "cedarnews.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T19:49:48+00:00",
+    "source": "Baltimore Sun",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22671,7 +22751,8 @@
    "KTUL",
    "NOLA.com",
    "gCaptain",
-   "cedarnews.net"
+   "cedarnews.net",
+   "Baltimore Sun"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -22905,18 +22986,19 @@
   "first_seen": "2026-12-09T11:08:00+00:00",
   "headlines": [
    "Family of glam designer who died in Montauk yacht mystery get thrown for legal loop in $50M lawsuit",
-   "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole"
+   "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole",
+   "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T16:08:40+00:00",
+  "last_seen": "2026-12-09T20:11:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDloNlloX3BaUXloTUpXbVNBVDlmRUJFUVFQZmpoLVZ5WjJpeUNrQkRjeE1yenJuR2tJWGNhZzlkNmxhT0xLejUtSXJibTNKWi05aEpKblpubDZLUC1lbDdXSjJYYlIzR1l2Tk43NHppaUh5VkVHUTlxYS1OWVhPNmx4MEbSAYoBQVVfeXFMTTRoLVBOOGJqc1VmeHhaeVpBNzgxdzZCMUk3aHVib2REY1lHV3JPWi16Tks5cDc4UG5WYWt4eWljR0RMaVhheklrb1Q5eVZHOEhyenh6dlN0S1FudU5GQmpiX2xRTVZHTDUzREg5MXo1ZmtfbTJvZE41NjBzOHpnMFZrdVlFZkhMUEJn?oc=5",
-   "published": "2026-12-09T13:32:00+00:00",
-   "title": "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole"
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1gwaFVWdkJ1akxFRlNadFFUcEhJZERpRlpGd0llSHZKX0F6bkVodkZGSUZXay1RRkFtRm81SlZMN3ZjRGlfRHBFREZPZVpjelhhRXJIdEltSUwyYllKVlpXT3VmY0dpOWM1dlpIN1FVXzNsZnVURUtsOEVaejhKUVFqOVpQdXFfdjI2dGdlbWlldzdxbC04a05UZnBMeWxHcjBUR1E5bkZyQWdUdUxha3U4S2RQN3ZPdXFVcmpxWndQb01SSEVvUGJ1dUJhQjNIUXJ5Q1JzTjRXZw?oc=5",
+   "published": "2026-12-09T19:17:38+00:00",
+   "title": "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist"
   },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcDloNlloX3BaUXloTUpXbVNBVDlmRUJFUVFQZmpoLVZ5WjJpeUNrQkRjeE1yenJuR2tJWGNhZzlkNmxhT0xLejUtSXJibTNKWi05aEpKblpubDZLUC1lbDdXSjJYYlIzR1l2Tk43NHppaUh5VkVHUTlxYS1OWVhPNmx4MEbSAYoBQVVfeXFMTTRoLVBOOGJqc1VmeHhaeVpBNzgxdzZCMUk3aHVib2REY1lHV3JPWi16Tks5cDc4UG5WYWt4eWljR0RMaVhheklrb1Q5eVZHOEhyenh6dlN0S1FudU5GQmpiX2xRTVZHTDUzREg5MXo1ZmtfbTJvZE41NjBzOHpnMFZrdVlFZkhMUEJn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1gwaFVWdkJ1akxFRlNadFFUcEhJZERpRlpGd0llSHZKX0F6bkVodkZGSUZXay1RRkFtRm81SlZMN3ZjRGlfRHBFREZPZVpjelhhRXJIdEltSUwyYllKVlpXT3VmY0dpOWM1dlpIN1FVXzNsZnVURUtsOEVaejhKUVFqOVpQdXFfdjI2dGdlbWlldzdxbC04a05UZnBMeWxHcjBUR1E5bkZyQWdUdUxha3U4S2RQN3ZPdXFVcmpxWndQb01SSEVvUGJ1dUJhQjNIUXJ5Q1JzTjRXZw?oc=5",
   "names": [],
-  "one_line": "A yacht owner attempts to use a legal loophole in a mystery death lawsuit.",
+  "one_line": "The family seeking $50 million over a mysterious designer's death on a Montauk yacht faces a new legal twist.",
   "recent": [
    {
     "published": "2026-12-09T11:00:00+00:00",
@@ -22927,14 +23009,20 @@
     "published": "2026-12-09T13:32:00+00:00",
     "source": "Irish Star",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T19:17:38+00:00",
+    "source": "BizPac Review",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 62,
   "sources": [
    "New York Post",
-   "Irish Star"
+   "Irish Star",
+   "BizPac Review"
   ],
-  "title": "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole",
+  "title": "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist",
   "topic": "Montauk yacht mystery lawsuit",
   "us": true
  },
@@ -30798,23 +30886,23 @@
   "alerted": "2026-12-09T13:52:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T19:22:36+00:00",
+  "brk_at": "2026-12-09T20:11:10+00:00",
   "brk_score": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "3 People Missing, 1 Hospitalized After Boat Capsizes 7 Miles from San Francisco’s Golden Gate Bridge",
-   "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says",
    "3 boaters missing after vessel capsizes off San Francisco coast",
    "One rescued, 3 still missing after boat capsizes off SF coast",
    "3 missing after boat capsizes off San Francisco coast",
-   "Coast Guard searches for 3 missing boaters after San Francisco capsizing"
+   "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
+   "1 rescued, 3 missing after boat capsizes off San Francisco",
+   "3 boaters missing after boat capsizes near Golden Gate Bridge"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-09T19:22:36+00:00",
+  "last_seen": "2026-12-09T20:11:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMUQ2b2pfcTZ4dThuenRKQ21qZmtOTjlFTEJucDd5QmkwVmVHMUVxektrRmxlMTRFbDR6WlBqOWtaNDBVa0lyUDhlTEdZeTc2bnJ0dGJkZDU2Z1E0Qmd5VV9zT1RZLUdWZTZZMXpnMlhnbWFYRnZDUXBqc180azRMVDdRTUVTTUtQMHlxNkk2dHlDMzdTcUU0T1l6bkxMemR2V0d0SE1VODJLQTUyUzFkeWktN1dCcy1sd1R0aElmdWkzc2NjbDBCTXQ1TlNOWVBock1DNExhU0x6SlJFQWM5M2dKX1NNeWI0M21MdUNGU3JManlyV3phbFZOaldsZG8?oc=5",
-   "published": "2026-12-09T19:14:00+00:00",
-   "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXJ4WUVnZTBrRXVqazZRemplMXVYU291VEt2Q21GNjlDSXpWYmVGNmkwVjhsU0dSSEtMU2lFQnR1Wk5ieGZxMXlzOTc4bVExbm11MUFFVEJiTG01b2FuU1ZpSzU1SGZYTmdHdTI1RS1KSVdqRkE3Y2VFd3JIOWJOR1JnTjHSAYwBQVVfeXFMUFJZa1V1WXBjak1JZDJPd0x6Z0dHYVVYQ1BsMkhiSHp1ZWZOWlE2WTgtS3U2UWE4RDAtYmZXb0Z6dlk0ZGd3Wi15aDExc0x5TDdwcnFtaExLWUpBSC0tbFRsOHJWTGU4OUVEckVhcXJPQWkzUFRlaEo1WUtiNlBxWFpoVGw3STRmQlVpVHU?oc=5",
+   "published": "2026-12-09T19:44:43+00:00",
+   "title": "1 rescued, 3 missing after boat capsizes off San Francisco"
   },
   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMUQ2b2pfcTZ4dThuenRKQ21qZmtOTjlFTEJucDd5QmkwVmVHMUVxektrRmxlMTRFbDR6WlBqOWtaNDBVa0lyUDhlTEdZeTc2bnJ0dGJkZDU2Z1E0Qmd5VV9zT1RZLUdWZTZZMXpnMlhnbWFYRnZDUXBqc180azRMVDdRTUVTTUtQMHlxNkk2dHlDMzdTcUU0T1l6bkxMemR2V0d0SE1VODJLQTUyUzFkeWktN1dCcy1sd1R0aElmdWkzc2NjbDBCTXQ1TlNOWVBock1DNExhU0x6SlJFQWM5M2dKX1NNeWI0M21MdUNGU3JManlyV3phbFZOaldsZG8?oc=5",
   "names": [],
@@ -30849,6 +30937,11 @@
     "published": "2026-12-09T19:14:00+00:00",
     "source": "ABC10",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T19:44:43+00:00",
+    "source": "NBC Bay Area",
+    "trade": false
    }
   ],
   "score": 90,
@@ -30858,7 +30951,9 @@
    "NewsNation",
    "SFGATE",
    "KTVU",
-   "ABC10"
+   "ABC10",
+   "NBC Bay Area",
+   "upi"
   ],
   "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
   "topic": "San Francisco boat capsizes",
@@ -33548,18 +33643,19 @@
   "breaking": false,
   "first_seen": "2026-12-09T19:42:02+00:00",
   "headlines": [
-   "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026"
+   "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026",
+   "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T19:42:02+00:00",
+  "last_seen": "2026-12-09T20:11:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iR1UybU05V3JQRHhDZ3V5MElXc2xiNFhHVFhyUEJnYWFzSXB1RzFReEFCRlZyVURySXFqUXBYOUZxOGltNU1pTTdqeUdMVTdOOGlVRFB0a1cyOXdERFBSbUhnY2JzMWctaHlPNkttV0VGc0JpeG1yUzN3SWtLb1U?oc=5",
-   "published": "2026-12-09T19:26:29+00:00",
-   "title": "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026"
+   "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
+   "published": "2026-12-09T19:36:23+00:00",
+   "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port"
   },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iR1UybU05V3JQRHhDZ3V5MElXc2xiNFhHVFhyUEJnYWFzSXB1RzFReEFCRlZyVURySXFqUXBYOUZxOGltNU1pTTdqeUdMVTdOOGlVRFB0a1cyOXdERFBSbUhnY2JzMWctaHlPNkttV0VGc0JpeG1yUzN3SWtLb1U?oc=5",
+  "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
   "names": [],
-  "one_line": "SSA Marine's terminal sets a personal record handling 3 million TEUs in 2026.",
+  "one_line": "SSA Marine sets a container throughput record by surpassing 3 million TEUs at the Manzanillo International Terminal in Panama.",
   "recent": [
    {
     "published": "2026-12-09T19:26:29+00:00",
@@ -33570,14 +33666,20 @@
     "published": "2026-12-09T19:21:19+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-09T19:36:23+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 40,
   "sources": [
    "Marine News Magazine",
-   "MarineLink"
+   "MarineLink",
+   "gCaptain"
   ],
-  "title": "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026",
+  "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
   "topic": "SSA Marine cargo record",
   "us": true
  },
