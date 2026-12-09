@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 39,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -120,6 +120,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Persian Gulf diesel exports return to prewar levels as loadings east of Hormuz hit record"
+  },
+  {
+   "conf": 80,
+   "reason": "Yamal LNG deliveries to the EU under sanctions and impending import ban context",
+   "title": "Yamal LNG Delivers 200th Cargo to EU as Import Ban Approaches"
+  },
+  {
+   "conf": 75,
+   "reason": "Container shipping market shifts away from war-related disruption and Red Sea crisis impacts",
+   "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to the ongoing war on Iran",
+   "title": "U.S. Navy Data Shows Higher Rate of Suicide Attempts in Some CSGs"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly targets Iranian oil shipping network in ongoing conflict",
+   "title": "US says Iran's economic collapse is accelerating as it targets oil shipping network"
   }
  ],
  "items": [
@@ -863,6 +883,27 @@
    "score": 15,
    "story": "guwahati-brahmaputra-tourism-potential",
    "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "oceanco-refit-indratus",
+   "title": "Oceanco completes refit of Indratus, a 72-metre support vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 28,
+   "story": "petronas-misc-fsru-deal-lumut",
+   "title": "Petronas, MISC Seal 20-Year FSRU Deal for LNG Terminal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "chinese-yard-shallow-water-salvage-vessel",
+   "title": "Chinese yard secures tender for shallow-water salvage vessel",
    "us": false
   }
  ],
