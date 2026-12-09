@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 120,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2066,6 +2066,34 @@
    "score": 35,
    "story": "uscg-usv-surveillance-demo",
    "title": "Defence firm to demo USVs for US Coast Guard surveillance",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB report: Faulty electrical equipment cause behind tanker, cruise ship collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "columbus-mother-charged-shooting",
+   "title": "Woman accused of abducting her 6 children, fleeing to Mexico facing charges in the U.S.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hertfordshire-historical-stories",
+   "title": "Jonbon and Douvan's half-brother smashes National Hunt foal sales record",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "transcend-cruises-culinary-partner",
+   "title": "Transcend Cruises Adds LAMH Experiences as Culinary Partner for 2027",
    "us": true
   }
  ],
