@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -175,6 +175,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Countries consider targeting Russian petroleum imports in shadow fleet crackdown"
+  },
+  {
+   "conf": 75,
+   "reason": "Mention of the Iran war impacting cruise segment costs.",
+   "title": "TUI Cruise Segment Posts Record €520 Million Despite Headwinds"
   }
  ],
  "items": [
@@ -1094,6 +1099,62 @@
    "story": "reconcraft-shipbuilding-expansion-oregon",
    "title": "Major Shipbuilding Expansion Launched in the Pacific Northwest",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "seafarer-routine-work-injuries",
+   "title": "Crew Welfare Maturity Report 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "us-recreational-boating-deaths-2025",
+   "title": "US recreational boating deaths rise as Coast Guard highlights safety concerns",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "abeokuta-lagos-truck-crash",
+   "title": "Lagos truck crash: Five killed, three injured as truck hits minibus, pedestrians",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "teen-charged-fatal-crash-stv",
+   "title": "Driver arrested after deadly Virginia Beach crash; it's not his first DUI charge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "airbus-training-centre-belfast",
+   "title": "Airbus opens a training centre in Belfast and doubles its apprentices on the A220",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "villa-vie-odyssey",
+   "title": "What’s left of Villa Vie Odyssey, the stranded residential cruise ship?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Stern Mast Removed from Tanker \"Med Emre\" During Stabilization Work in Cartagena",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "fleetzero-aet-hybrid-osv",
+   "title": "Fleetzero and AET unveil world's longest-range plug-in hybrid-electric offshore support vessel",
+   "us": false
   }
  ],
  "morning_sent": true,
