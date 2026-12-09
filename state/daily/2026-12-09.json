@@ -1,5 +1,5 @@
 {
- "ai_calls": 128,
+ "ai_calls": 130,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -323,6 +323,11 @@
    "conf": 85,
    "reason": "Profits generated during the Iran conflict",
    "title": "Tanker Owners Invest Profits From Iran Conflict Into Conventional Fossil Fuel Vessels"
+  },
+  {
+   "conf": 85,
+   "reason": "Sanctioned vessel linked to shadow fleet and evasion of international conflict sanctions",
+   "title": "Owner of Sanctioned Tanker DF Peak Pleads Guilty in France and Is Fined $1 Million"
   }
  ],
  "items": [
@@ -2291,6 +2296,41 @@
    "score": 20,
    "story": "master-boat-builders-suderman-young-tug",
    "title": "Master Boat Builders delivers second escort tug to Suderman & Young",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Electrical failure with tanker’s steering may have caused New Orleans ship crash, feds say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-breaking-news-1912",
+   "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bengals-overtime-victory",
+   "title": "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "maryland-route-97-school-bus-crash",
+   "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 82,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Steering system failure led to CT-based cruise crash in Louisiana, report says",
    "us": true
   }
  ],

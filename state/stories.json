@@ -2947,6 +2947,39 @@
   "topic": "Benetti wins boat builder award",
   "us": true
  },
+ "bengals-overtime-victory": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T21:47:52+00:00",
+  "headlines": [
+   "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T21:47:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVF0dEN1NklVbU1PNTQySFdtM29UQ196WGxaLU9iTFQxSkxJQUpOTk52ZVJMa0JiY0M2c2txT2JjaVl6akNfcVZTWURTTEVTdXYwMEttQ3NKY09Vc3Z1TUtpb2t3M0g1N2N3RHJkZkM3d1cxc2NYQjAzSmlFaHJIY2lOT29JandScHJKU3VBN1hBWmZMSEVDNS1hdGhwcE1XaXdJNmZleVJ2U01uOWtacTd3dzNPWG91dmtLaGtLaFMzVDBLU09iUnVOMnhJUDRWZUpCWHduc3JSSE04bkE?oc=5",
+   "published": "2026-12-09T14:15:12+00:00",
+   "title": "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVF0dEN1NklVbU1PNTQySFdtM29UQ196WGxaLU9iTFQxSkxJQUpOTk52ZVJMa0JiY0M2c2txT2JjaVl6akNfcVZTWURTTEVTdXYwMEttQ3NKY09Vc3Z1TUtpb2t3M0g1N2N3RHJkZkM3d1cxc2NYQjAzSmlFaHJIY2lOT29JandScHJKU3VBN1hBWmZMSEVDNS1hdGhwcE1XaXdJNmZleVJ2U01uOWtacTd3dzNPWG91dmtLaGtLaFMzVDBLU09iUnVOMnhJUDRWZUpCWHduc3JSSE04bkE?oc=5",
+  "names": [],
+  "one_line": "An NFL game recap uses the word Titanic in a headline pun for a football victory.",
+  "recent": [
+   {
+    "published": "2026-12-09T14:15:12+00:00",
+    "source": "WKRC",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WKRC"
+  ],
+  "title": "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime",
+  "topic": "NFL football game recap",
+  "us": true
+ },
  "benguet-taxi-dump-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -21141,6 +21174,41 @@
   "topic": "Building demolition",
   "us": true
  },
+ "maryland-route-97-school-bus-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T21:47:52+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-09T21:47:52+00:00",
+  "headlines": [
+   "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T21:47:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2RoNXhZb0RiTDEwc0c4Zm02LXF4Z3ZvTE5RcDBIc1lVd0wyNnY0anRaRWlqLTdTOXRBc00tWjNTZVNWQkhHNm5tMl8wN2RrS3ZqbHhVc2dvNVJQYTZQOWg1MTMwbGxaQ2otQkN4Ymp0RFNJbk1RcnBtODZMblUxSm04X3NGcWp6UGZOaUJsY05nTmYxMnVtc3pGS3dlTVVOZHNsNQ?oc=5",
+   "published": "2026-12-09T21:36:44+00:00",
+   "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2RoNXhZb0RiTDEwc0c4Zm02LXF4Z3ZvTE5RcDBIc1lVd0wyNnY0anRaRWlqLTdTOXRBc00tWjNTZVNWQkhHNm5tMl8wN2RrS3ZqbHhVc2dvNVJQYTZQOWg1MTMwbGxaQ2otQkN4Ymp0RFNJbk1RcnBtODZMblUxSm04X3NGcWp6UGZOaUJsY05nTmYxMnVtc3pGS3dlTVVOZHNsNQ?oc=5",
+  "names": [],
+  "one_line": "A school bus was involved in a multi-vehicle crash on Maryland Route 97.",
+  "recent": [
+   {
+    "published": "2026-12-09T21:36:44+00:00",
+    "source": "WBAL News Radio",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WBAL News Radio"
+  ],
+  "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County",
+  "topic": "School bus highway crash",
+  "us": true
+ },
  "maryland-weather-forecast-mild": {
   "alerted": null,
   "big_sent": false,
@@ -22453,16 +22521,16 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Atlantic Asphalt had no apparent issues before crash into docked cruise ship",
-   "NTSB report: Faulty electrical equipment cause behind tanker, cruise ship collision",
    "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship",
    "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans",
    "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat",
-   "Electrical failure in tanker’s steering system caused New Orleans ship crash, feds say"
+   "Electrical failure in tanker’s steering system caused New Orleans ship crash, feds say",
+   "Electrical failure with tanker’s steering may have caused New Orleans ship crash, feds say",
+   "Steering system failure led to CT-based cruise crash in Louisiana, report says"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T21:09:09+00:00",
+  "last_seen": "2026-12-09T21:47:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVAxb3MzXzVCWjB4TWs1dmlmOUpXRzZjU0NNZGFENmRuNTV3NVBNYXBhVTQ1M1dxSVpnMVB1V21JYUI2b19ELTNmV0M5R1ZONmZoMGN2VDFmUW81ZktSc0xTNzdnZnRYaFQ2NFo0SUg1QXhPMUVRV0JNUkNlc19wMTQxOWlpdGR5OTZwall0N29mTzBWZjJMT1RGUDVGQjB0ZVdSZV9WZlh2QjB6QTdXaHBIUm1XdlNj?oc=5",
    "published": "2026-12-09T19:49:48+00:00",
@@ -22549,6 +22617,16 @@
    {
     "published": "2026-12-09T17:21:00+00:00",
     "source": "NOLA.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:21:00+00:00",
+    "source": "NOLA.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T18:50:51+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
@@ -30855,40 +30933,6 @@
   "topic": "San Francisco holiday events roundup",
   "us": false
  },
- "san-jose-fatal-car-crash-teen": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-02T21:17:40+00:00",
-  "headlines": [
-   "Teen driver dies weeks after San Jose crash that left young girl dead"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:17:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eNIBjAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eA?oc=5",
-   "published": "2026-12-02T20:23:00+00:00",
-   "title": "Teen driver dies weeks after San Jose crash that left young girl dead"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eNIBjAFBVV95cUxNNlJEX2hIN1Ztd2JOQmwzVjB0VDlhdDcyejJpRUZXV2MwZ1FWQWlPWm5yalh4N2N0djZ3MnNPR0ZxNVM0Z1RyNFlhY1QxYzdpU1pWbzQ2NGxUU3BDcHAzbmRNdFBuWnR1SDZxMXpjRS1NWmxkV2VDelpSLUxRWGlJRHhWdEpVd2JFdld5eA?oc=5",
-  "names": [],
-  "one_line": "A teen driver died weeks following a fatal car crash in San Jose.",
-  "recent": [
-   {
-    "published": "2026-12-02T20:23:00+00:00",
-    "source": "NBC Bay Area",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NBC Bay Area"
-  ],
-  "title": "Teen driver dies weeks after San Jose crash that left young girl dead",
-  "topic": "San Jose fatal car crash",
-  "us": true
- },
  "sanlorenzo-launches-first-sl80a": {
   "alerted": null,
   "big_sent": false,
@@ -35510,6 +35554,39 @@
   ],
   "title": "LA TikToker details dating horror story after her new beau left her ‘stranded’ on cruise ship: ‘I feel humiliated’",
   "topic": "Cruise ship dating horror story",
+  "us": true
+ },
+ "titanic-breaking-news-1912": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T21:47:52+00:00",
+  "headlines": [
+   "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T21:47:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
+   "published": "2026-12-09T21:18:38+00:00",
+   "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
+  "names": [],
+  "one_line": "An article looks back at how breaking news was reported during the Titanic disaster in 1912.",
+  "recent": [
+   {
+    "published": "2026-12-09T21:18:38+00:00",
+    "source": "The New York Times",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The New York Times"
+  ],
+  "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
+  "topic": "Titanic 1912 breaking news history",
   "us": true
  },
  "titanic-casting-james-cameron": {
