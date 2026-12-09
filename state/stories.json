@@ -5850,6 +5850,48 @@
   "topic": "Norovirus outbreak on Caribbean Princess",
   "us": true
  },
+ "carmel-beach-shark-attack": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T00:28:48+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "‘Yesterday was a big deal’: Shark bites board off Carmel Beach",
+   "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3F6SzNFS0hCNFg0M1lENHkwMWY0Wkh4VEpaLXhwdWNxVXdwMjVMV204T2d6Nk91bU5kWkt6MXpUUk5LZTVBLTI2SDItQlNhU1FNYkRfZ0VIZURrRlZwOEx2VEdNYUZydmZaQlp0cWdkM2RLR2xlMFpKeUo5ck9idTlhUVhRNjV4X0xaLXBveWc2ZmFnSUZRcHFzRE5WbWhHc1oyTHBreXI?oc=5",
+   "published": "2026-12-08T23:31:05+00:00",
+   "title": "‘Yesterday was a big deal’: Shark bites board off Carmel Beach"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jRzRMaEVtOV8zV0hmbzBrTmp5bDRVWHJoMnhBZi04UmRzQlQ3cFUxcVhUVzlRdDNZUXBOYVlzajNWNXVWTUV4U0l1VF8xQXlQWXpiY0NwYVE2U1FXVzlyck9tcEtEb2w1bldxM1FaN0JiNUhJT1llYTdn?oc=5",
+  "names": [],
+  "one_line": "A 15-foot great white shark attacked a California bodyboarder in an incident captured on camera.",
+  "recent": [
+   {
+    "published": "2026-12-08T23:31:05+00:00",
+    "source": "Santa Cruz Sentinel",
+    "trade": false
+   },
+   {
+    "published": "2026-12-08T16:34:52+00:00",
+    "source": "SURFER Magazine",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Santa Cruz Sentinel",
+   "SURFER Magazine"
+  ],
+  "title": "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
+  "topic": "Carmel Beach shark attack",
+  "us": true
+ },
  "carmel-coast-illegal-fishing": {
   "alerted": null,
   "big_sent": false,
@@ -10967,14 +11009,15 @@
   "breaking": false,
   "first_seen": "2026-12-08T18:11:32+00:00",
   "headlines": [
-   "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit"
+   "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
+   "DHT Bets Big on Supertankers With 10 VLCC Newbuilds"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
+  "last_seen": "2026-12-09T00:28:48+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/dht-hengli-vlcc-share-deal",
-   "published": "2026-12-08T17:43:32+00:00",
-   "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit"
+   "link": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
+   "published": "2026-12-08T23:02:28+00:00",
+   "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds"
   },
   "link": "https://www.bairdmaritime.com/shipping/tankers/dht-hengli-vlcc-share-deal",
   "names": [],
@@ -10984,15 +11027,21 @@
     "published": "2026-12-08T17:43:32+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-08T23:02:28+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
   "score": 20,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "gCaptain"
   ],
   "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
   "topic": "DHT acquires VLCC newbuildings",
-  "us": false
+  "us": true
  },
  "diane-rehm-health-update": {
   "alerted": null,
@@ -11572,6 +11621,41 @@
   "title": "More than 105 thousand cruise passengers arrived in the DR in the last week of November",
   "topic": "Dominican Republic cruise passenger arrivals",
   "us": false
+ },
+ "doral-landscaping-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T00:28:48+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "Man arrested after hitting woman with landscaping truck in Doral, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMm8wVHJzQ19hX1RYektIUGRqTUZNeWNFdTRlSFBPVDNUeklMUnoxcWdRam9YWWlJX190N0lyWVk0dkZiUlNOSG5WTGpmMUxBeWo5Mi1Vb1pSUWgyZEdvTmRxZ1RQaEtWSjFZMVZhcFJMcU05MGFCVDFJdjM1WWdlUlluWWtlZll1UEtoWEZXTDNpeV8wZElNQm1aTDRYS3gwQVpoVjZkeWZacTBhM0JJNWlGdEtJc2NMa183VmpJbXJaWXpR0gHMAUFVX3lxTE5EWThuWE1RR2ZoZG0ySHVpSm93Q0E5NS11cXN4MkJRaWlaMlZ2bTdrdkxUOU5xc1l0UmQ3dktYYnVQSjlLaV9BaVdfdS1YMFBGTjV3WFhqVUpoczZicFhRazhBOTNFYVBHMjlydWhyVmRGNFZvZUpsLUk5amVhOFBRcUYwa0tHUWtlZlJHVEp4ZDZuM1NLUXA5cnhjaEI5V3ZvRlNhWlNMeERKZWR4SUo3d2pqOFRxa0tCeFc2QXBxSUhHREVfaWc5RUJjeg?oc=5",
+   "published": "2026-12-08T23:32:46+00:00",
+   "title": "Man arrested after hitting woman with landscaping truck in Doral, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMm8wVHJzQ19hX1RYektIUGRqTUZNeWNFdTRlSFBPVDNUeklMUnoxcWdRam9YWWlJX190N0lyWVk0dkZiUlNOSG5WTGpmMUxBeWo5Mi1Vb1pSUWgyZEdvTmRxZ1RQaEtWSjFZMVZhcFJMcU05MGFCVDFJdjM1WWdlUlluWWtlZll1UEtoWEZXTDNpeV8wZElNQm1aTDRYS3gwQVpoVjZkeWZacTBhM0JJNWlGdEtJc2NMa183VmpJbXJaWXpR0gHMAUFVX3lxTE5EWThuWE1RR2ZoZG0ySHVpSm93Q0E5NS11cXN4MkJRaWlaMlZ2bTdrdkxUOU5xc1l0UmQ3dktYYnVQSjlLaV9BaVdfdS1YMFBGTjV3WFhqVUpoczZicFhRazhBOTNFYVBHMjlydWhyVmRGNFZvZUpsLUk5amVhOFBRcUYwa0tHUWtlZlJHVEp4ZDZuM1NLUXA5cnhjaEI5V3ZvRlNhWlNMeERKZWR4SUo3d2pqOFRxa0tCeFc2QXBxSUhHREVfaWc5RUJjeg?oc=5",
+  "names": [],
+  "one_line": "A man was arrested after hitting a woman with a landscaping truck in Doral.",
+  "recent": [
+   {
+    "published": "2026-12-08T23:32:46+00:00",
+    "source": "NBC 6 South Florida",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NBC 6 South Florida"
+  ],
+  "title": "Man arrested after hitting woman with landscaping truck in Doral, police say",
+  "topic": "Landscaping truck pedestrian strike",
+  "us": true
  },
  "doral-pedestrian-hit-run": {
   "alerted": null,
@@ -16960,6 +17044,39 @@
   "title": "Yacht Hatt Mill Is in Netflix’s Emily in Paris—And You Can Charter Her",
   "topic": "Yacht Hatt Mill charter feature",
   "us": false
+ },
+ "hatteras-inlet-ferry-suspension": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUwxTVcxYW1wdC1ma2xPeGtIbDIwVnFadm5sOHlOaHJ5alF2LUE5LWVqZzJETjhOQUhrc2M1Zl9VUmxiYVR2blE2T1J2UGZ3V3lSOENMV29JbE9WRkRfZnY1aUsyYUFMbjZTbjNvVlM3ejhNb3FQTVJkQjhmZHV1aTd3VXRwbmVCdjdLQnVpR2xweER0aDlxenc4Vm9aYTlpSzg3UEkyTWVOdFpzT0FMWFRneVZ1ZlRNbENxVWQzWUFpdkM4QzY2aXk0Um8?oc=5",
+   "published": "2026-12-08T21:20:15+00:00",
+   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUwxTVcxYW1wdC1ma2xPeGtIbDIwVnFadm5sOHlOaHJ5alF2LUE5LWVqZzJETjhOQUhrc2M1Zl9VUmxiYVR2blE2T1J2UGZ3V3lSOENMV29JbE9WRkRfZnY1aUsyYUFMbjZTbjNvVlM3ejhNb3FQTVJkQjhmZHV1aTd3VXRwbmVCdjdLQnVpR2xweER0aDlxenc4Vm9aYTlpSzg3UEkyTWVOdFpzT0FMWFRneVZ1ZlRNbENxVWQzWUFpdkM4QzY2aXk0Um8?oc=5",
+  "names": [],
+  "one_line": "Hyde County EMS is organizing patient needs assessments during the Hatteras Inlet ferry suspension.",
+  "recent": [
+   {
+    "published": "2026-12-08T21:20:15+00:00",
+    "source": "Ocracoke Observer",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Ocracoke Observer"
+  ],
+  "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
+  "topic": "Hatteras Inlet ferry suspension",
+  "us": true
  },
  "hatteras-ocracoke-ferry-dredging": {
   "alerted": null,
@@ -35915,6 +36032,41 @@
    }
   ]
  },
+ "st-marys-mike-lynch-honor": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement"
+  ],
+  "hot": "bayesian-superyacht",
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXcwTTlXNHo1aFlUMFE2VG5zd19nQ3M1Z1d0eTZvNlBpbTk2U01aNk9QZFYxbjBERV91dl9odzJQQWIwczg4R3FHa2JBVS1MdmRZQ1g3aWtxM3kwdDVVS193VGcwUXhqRC1rckllSHBPU3BMc3RVT0tJeW4wdExQOGExV0tIUy0wMEo1cmwwdm1vcldwcHU3cVE5d2hzdHdMRmdmVEd5MVU0aFJhVGJSLXVLSmnSAc8BQVVfeXFMTWVwTkx4c0c4TmNCdkVmVzh4OHUtSDV1TGd0MmdNcV9pc3RuRXpRYVpORkFkdjU5TDNqNzlVZWFuSFJ0b1hTaEZmbE9qVEV3WEczLVZ2enVmOFI2YU1iVnMxR29HOHhBQVVheDRKU0t4Nm02SlNubkFiazktRGhLVms1WWwtQXlpUkl5Tkl1aWFjR2Vpb1FuSTNlNXcyNS1IXzJoT1ZubVFxYlF1Z2NIQ0hTS0dxVnVwM0w1YnpneDFZV1hlZ092ZTg0WTY3RnFB?oc=5",
+   "published": "2026-12-08T16:12:37+00:00",
+   "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXcwTTlXNHo1aFlUMFE2VG5zd19nQ3M1Z1d0eTZvNlBpbTk2U01aNk9QZFYxbjBERV91dl9odzJQQWIwczg4R3FHa2JBVS1MdmRZQ1g3aWtxM3kwdDVVS193VGcwUXhqRC1rckllSHBPU3BMc3RVT0tJeW4wdExQOGExV0tIUy0wMEo1cmwwdm1vcldwcHU3cVE5d2hzdHdMRmdmVEd5MVU0aFJhVGJSLXVLSmnSAc8BQVVfeXFMTWVwTkx4c0c4TmNCdkVmVzh4OHUtSDV1TGd0MmdNcV9pc3RuRXpRYVpORkFkdjU5TDNqNzlVZWFuSFJ0b1hTaEZmbE9qVEV3WEczLVZ2enVmOFI2YU1iVnMxR29HOHhBQVVheDRKU0t4Nm02SlNubkFiazktRGhLVms1WWwtQXlpUkl5Tkl1aWFjR2Vpb1FuSTNlNXcyNS1IXzJoT1ZubVFxYlF1Z2NIQ0hTS0dxVnVwM0w1YnpneDFZV1hlZ092ZTg0WTY3RnFB?oc=5",
+  "names": [
+   "Mike Lynch"
+  ],
+  "one_line": "St. Mary's is honoring sports anchor Mike Lynch for lifetime achievement.",
+  "recent": [
+   {
+    "published": "2026-12-08T16:12:37+00:00",
+    "source": "Patch",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Patch"
+  ],
+  "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement",
+  "topic": "Lifetime achievement award for sports anchor",
+  "us": true
+ },
  "st-pete-tampa-ferry-return": {
   "alerted": null,
   "big_sent": false,
@@ -39903,6 +40055,41 @@
   "topic": "UPS worker Pokémon card theft",
   "us": true
  },
+ "us-191-rollover-dui": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T00:28:48+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "Driver identified in US 191 rollover, booked on DUI charge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWlNiSFNvSDJiRFhUUUdIbmtaVU1LXzdmWHQ3dElxTGxOZjhCNTFaZllnaWdzdm5SUDZJZ0ZqWlNyM0NCT1U3elhfVllfdzZ3T1lTdEFaaEtGZGE5RjJyZVpSSzNzM1gwRXRNQy1vM3h6MmpIMDNQRnBQWWFtcFBvazdrcjdXLTJzYzVrYU1wU2NES2p3VHJtalJtMG5EWjB4ekNVSUgtUEVZR2huWk02M1JHUmNVeFJnTEtRTHltTldLMnhZNEVNU3lPOFdKVk1rQllGbw?oc=5",
+   "published": "2026-12-08T18:27:00+00:00",
+   "title": "Driver identified in US 191 rollover, booked on DUI charge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWlNiSFNvSDJiRFhUUUdIbmtaVU1LXzdmWHQ3dElxTGxOZjhCNTFaZllnaWdzdm5SUDZJZ0ZqWlNyM0NCT1U3elhfVllfdzZ3T1lTdEFaaEtGZGE5RjJyZVpSSzNzM1gwRXRNQy1vM3h6MmpIMDNQRnBQWWFtcFBvazdrcjdXLTJzYzVrYU1wU2NES2p3VHJtalJtMG5EWjB4ekNVSUgtUEVZR2huWk02M1JHUmNVeFJnTEtRTHltTldLMnhZNEVNU3lPOFdKVk1rQllGbw?oc=5",
+  "names": [],
+  "one_line": "A driver was identified and booked on DUI charges following a vehicle rollover on US 191.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:27:00+00:00",
+    "source": "Eastern Arizona Courier",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Eastern Arizona Courier"
+  ],
+  "title": "Driver identified in US 191 rollover, booked on DUI charge",
+  "topic": "US 191 vehicle rollover",
+  "us": true
+ },
  "us-cargo-robot-uss-midway": {
   "alerted": null,
   "big_sent": false,
@@ -41147,6 +41334,41 @@
   ],
   "title": "New drop-in kit permits conversion of existing vessels into USVs",
   "topic": "Vessel USV conversion kit",
+  "us": false
+ },
+ "vestas-wind-turbine-blade-break": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T00:28:48+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-09T00:28:48+00:00",
+  "headlines": [
+   "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T00:28:48+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/second-vesta-15mw-wind-turbine-blade-breaks-causing-investor-concern",
+   "published": "2026-12-09T00:06:38+00:00",
+   "title": "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern"
+  },
+  "link": "https://maritime-executive.com/article/second-vesta-15mw-wind-turbine-blade-breaks-causing-investor-concern",
+  "names": [],
+  "one_line": "Vestas confirmed a second wind turbine blade broke at an offshore wind farm, causing investor concern.",
+  "recent": [
+   {
+    "published": "2026-12-09T00:06:38+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern",
+  "topic": "Offshore wind turbine blade failure",
   "us": false
  },
  "vidyasagar-setu-trailer-tanker-crash": {

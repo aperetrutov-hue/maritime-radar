@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -31,6 +31,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Zelensky: NATO Won't Take Action on Black Sea Shipping Attacks"
+  },
+  {
+   "conf": 95,
+   "reason": "An LNG carrier was struck in an attack in the Arabian Gulf region.",
+   "title": "Nakilat LNG carrier struck in Gulf attack, owner reveals"
   }
  ],
  "items": [
@@ -151,6 +161,62 @@
    "score": 45,
    "story": "kilyos-second-cargo-ship-grounded",
    "title": "Serious allegation about the crew stranded on the ship that ran aground in Kilyos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dht-acquires-vlcc-newbuildings",
+   "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "us-191-rollover-dui",
+   "title": "Driver identified in US 191 rollover, booked on DUI charge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "doral-landscaping-truck-crash",
+   "title": "Man arrested after hitting woman with landscaping truck in Doral, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hatteras-inlet-ferry-suspension",
+   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "carmel-beach-shark-attack",
+   "title": "‘Yesterday was a big deal’: Shark bites board off Carmel Beach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "carmel-beach-shark-attack",
+   "title": "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "st-marys-mike-lynch-honor",
+   "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "vestas-wind-turbine-blade-break",
+   "title": "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern",
    "us": false
   }
  ],
