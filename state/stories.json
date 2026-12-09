@@ -20330,28 +20330,30 @@
   "breaking": false,
   "first_seen": "2026-12-08T22:42:23+00:00",
   "headlines": [
-   "Johns Creek Home Damaged by Gas-Fed Fire"
+   "Johns Creek Home Damaged by Gas-Fed Fire",
+   "Cobb Schools Community rallies around teacher after devastating house fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T22:42:23+00:00",
+  "last_seen": "2026-12-09T01:26:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1ZxLXFxSFJHdm5uLTdMOFd0M2JBeFlMNEd4LTd6VVRxb2loRG9SbXlIM0xwTlI5czBmczhqQU1fem5tSXVsXzBmM1hJc093RHZmZmNkeVpHMklJRmEzaWFqMTJKN2VnVzl2UHAxNmJZRkp2THV3eFFNdThJcm5lVTNwN3Jtc25aVXRDQ2d6dmlodWM4QjZtT0xna2Q?oc=5",
-   "published": "2026-12-08T10:46:00+00:00",
-   "title": "Johns Creek Home Damaged by Gas-Fed Fire"
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS3JDMWZTUERLc1cwa19iSXFqaG5yRlZ0UnVMOEZDYmI1R3lNNF9sOVRFNzNUUWl3bjhGTHpKWmtEb3BielBMcWtIZmY0Q2p5NGdQcm9fbnBnQ0tDYTRVb0ItaUdrSVcyT1B6MTNReENKa0lHUlZ6dGVZZ3Y5cnVKbl9obHVtaVdIeXlfNjZvSG41aTlPSWNLU0IyUHFtdUV2Ml9RTzZKNFQwR2tUcTRLVnhNUnBDVmd2SlV2a0hRTDRpazVrYy11ZkRLOFhJT1ZYUEUyX1pPelZGaEpZVW45Qk4wZjByZnpNZTVFcFZ6LUhUWXQ5ZVVMRQ?oc=5",
+   "published": "2026-12-08T20:26:00+00:00",
+   "title": "Cobb Schools Community rallies around teacher after devastating house fire"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1ZxLXFxSFJHdm5uLTdMOFd0M2JBeFlMNEd4LTd6VVRxb2loRG9SbXlIM0xwTlI5czBmczhqQU1fem5tSXVsXzBmM1hJc093RHZmZmNkeVpHMklJRmEzaWFqMTJKN2VnVzl2UHAxNmJZRkp2THV3eFFNdThJcm5lVTNwN3Jtc25aVXRDQ2d6dmlodWM4QjZtT0xna2Q?oc=5",
   "names": [],
   "one_line": "A home in Johns Creek suffered significant damage from a gas-fed fire.",
   "recent": [
    {
-    "published": "2026-12-08T10:46:00+00:00",
-    "source": "Wisevoter",
+    "published": "2026-12-08T20:26:00+00:00",
+    "source": "Marietta Daily Journal",
     "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Wisevoter"
+   "Wisevoter",
+   "Marietta Daily Journal"
   ],
   "title": "Johns Creek Home Damaged by Gas-Fed Fire",
   "topic": "Home fire in Johns Creek",
@@ -27038,6 +27040,33 @@
   "topic": "North Cascades Highway winter closure",
   "us": true
  },
+ "north-lubbock-structure-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-09T01:26:53+00:00",
+  "headlines": [
+   "North Lubbock Morning Structure Fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:26:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUdZV3ZWRDRqRTJUNFhRelRRR0otVkpFSTJGZ2lJYnJxOEtUYm45UzZYX2dyUmV5ckhEb3VlWjVTRzRjeEdhWnQ4Z3ozdHZZSWdJbHk0a0t0MzdTMUU2bzJobkw2Y0tsamd4cEZCTXphT3oyYlRzQXNGRkdodmstS09FWTNtbXROME8yS2p1Y2F5YTZMeWlpUks1aVlDaUFoSnBmMUowR1JqTjMwM0dsSHZ1aUszamc?oc=5",
+   "published": "2026-12-08T13:05:08+00:00",
+   "title": "North Lubbock Morning Structure Fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUdZV3ZWRDRqRTJUNFhRelRRR0otVkpFSTJGZ2lJYnJxOEtUYm45UzZYX2dyUmV5ckhEb3VlWjVTRzRjeEdhWnQ4Z3ozdHZZSWdJbHk0a0t0MzdTMUU2bzJobkw2Y0tsamd4cEZCTXphT3oyYlRzQXNGRkdodmstS09FWTNtbXROME8yS2p1Y2F5YTZMeWlpUks1aVlDaUFoSnBmMUowR1JqTjMwM0dsSHZ1aUszamc?oc=5",
+  "names": [],
+  "one_line": "A structure fire occurred in North Lubbock during the morning.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "North Lubbock Morning Structure Fire",
+  "topic": "North Lubbock structure fire",
+  "us": true
+ },
  "north-texas-tornado-december-2026": {
   "alerted": null,
   "big_sent": false,
@@ -33079,6 +33108,33 @@
   "topic": "Sagamore Bridge tanker collision",
   "us": true
  },
+ "saginaw-texas-train-derailment": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-09T01:26:53+00:00",
+  "headlines": [
+   "Saginaw, Texas train derailment"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:26:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjREWngwc3RkU01EUkpDa2JIUUVBQ3BwX0ZxWjFDREUzSlJqWVdNWFFlb2ZUT01tVUJQWFlsSnNubnZXNE1tODVzVXNHM2NMb0l2WFpkY01kaDljYVVlVHVQNDFaR2hMMy1HMGFiREI4U1YtcWxJWkc2VVFpeFZKM3UtLVM5ZUxVQVE?oc=5",
+   "published": "2026-12-08T12:01:05+00:00",
+   "title": "Saginaw, Texas train derailment"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjREWngwc3RkU01EUkpDa2JIUUVBQ3BwX0ZxWjFDREUzSlJqWVdNWFFlb2ZUT01tVUJQWFlsSnNubnZXNE1tODVzVXNHM2NMb0l2WFpkY01kaDljYVVlVHVQNDFaR2hMMy1HMGFiREI4U1YtcWxJWkc2VVFpeFZKM3UtLVM5ZUxVQVE?oc=5",
+  "names": [],
+  "one_line": "A train derailed in Saginaw, Texas.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Saginaw, Texas train derailment",
+  "topic": "Saginaw train derailment",
+  "us": true
+ },
  "sailgp-impact-league-title": {
   "alerted": null,
   "big_sent": false,
@@ -36110,19 +36166,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Gulf Coast Mermaid becomes first mermaid to dive Historic SS United States reef",
    "The SS United States sinking was not a funeral. It was the start of something bigger.",
    "New chapter for famous Great Lakes freighter",
    "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef",
    "Sinking of SS United States could spell danger for divers | Letters",
-   "Jacksonville diving company relocating to Destin for access to SS United States"
+   "Jacksonville diving company relocating to Destin for access to SS United States",
+   "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-08T18:50:07+00:00",
+  "last_seen": "2026-12-09T01:26:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMTZ1VElyaDRDbjZSWHM1MWlpc3E4SDJTWFB6VE1fMmJDeV9PN2pOT0ZXNHNJRURxZG9lMlk5akQ2S0JSZGs2bmc5TUU5aXBPclgydFlZdXgyNlB0SVBDNHZCQXlxMHllY21yd3hXbHJIeVBzdWNyREp2YnN1bk1GTGRiUnBFLVZUQXRPX0hsaml2eHdCakxHWE1DSDhiTEV2T1NCYVVtV3BuNzE0eFE?oc=5",
-   "published": "2026-12-08T18:39:50+00:00",
-   "title": "Jacksonville diving company relocating to Destin for access to SS United States"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1ZwaXpMa0YxZEhqM2IxeWtjT1ZoRW5GTFEwUDQtOTNTY183dmlSQ1BPYjl3RnlBQm94T2hwd0NLbDZQSzJvaHpOT0c0N3FQcnpqWk5QbkdQZHFGQU12NkNBVTlyRk1fM25xMXFZZk14WDVaUEQxYTNkaFFGQlZuVjFzdzVwTkFBb3NEWEFR?oc=5",
+   "published": "2026-12-09T00:17:00+00:00",
+   "title": "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -36131,13 +36187,13 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-08T10:03:00+00:00",
-    "source": "Pensacola News Journal",
+    "published": "2026-12-08T18:39:50+00:00",
+    "source": "WEAR-TV",
     "trade": false
    },
    {
-    "published": "2026-12-08T18:39:50+00:00",
-    "source": "WEAR-TV",
+    "published": "2026-12-09T00:17:00+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
@@ -36160,7 +36216,8 @@
    "WTVG",
    "CleanTechnica",
    "Pensacola News Journal",
-   "WEAR-TV"
+   "WEAR-TV",
+   "Yahoo"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -41333,6 +41390,39 @@
   "title": "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers",
   "topic": "Utility tender for icebreaker",
   "us": false
+ },
+ "valentina-calantropo-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T01:26:53+00:00",
+  "headlines": [
+   "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:26:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0F6aHNxVmNuQk1jWUZtTW1fTFQ0bG1lN3Y2ZWRLOThYdDAtRURCN2dHNUFPVFYzMTRNSHBUMDVTeXRMSWwwdGJXOWlHY29OLVdGSm9XcG5RX3o5bUhlOWlyS21JOHlka0FWTG1aWHFEME9nMTBYU1JHLS1sTW9kVnVueUduanFFYlp4emJWV19hT0taNUJDYWp3WQ?oc=5",
+   "published": "2026-12-08T18:38:54+00:00",
+   "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0F6aHNxVmNuQk1jWUZtTW1fTFQ0bG1lN3Y2ZWRLOThYdDAtRURCN2dHNUFPVFYzMTRNSHBUMDVTeXRMSWwwdGJXOWlHY29OLVdGSm9XcG5RX3o5bUhlOWlyS21JOHlka0FWTG1aWHFEME9nMTBYU1JHLS1sTW9kVnVueUduanFFYlp4emJWV19hT0taNUJDYWp3WQ?oc=5",
+  "names": [],
+  "one_line": "An obituary notice for Valentina Calantropo of Hampton, New Hampshire.",
+  "recent": [
+   {
+    "published": "2026-12-08T18:38:54+00:00",
+    "source": "Legacy | Obituary",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Legacy | Obituary"
+  ],
+  "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH",
+  "topic": "Obituary notice",
+  "us": true
  },
  "van-oord-turkish-dredging": {
   "alerted": null,

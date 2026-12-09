@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -48,6 +48,11 @@
    "conf": 95,
    "reason": "An LNG carrier was struck in an attack in the Arabian Gulf region.",
    "title": "Nakilat LNG carrier struck in Gulf attack, owner reveals"
+  },
+  {
+   "conf": 75,
+   "reason": "Involves Iranian aerospace firms under US sanctions connected to military supply chains.",
+   "title": "Chinese experts installed machinery at Iranian factory run by U.S.-sanctioned aerospace firm, sources say"
   }
  ],
  "items": [
@@ -280,6 +285,41 @@
    "score": 10,
    "story": "massachusetts-pedestrian-collisions",
    "title": "Two women killed in separate pedestrian collisions in Massachusetts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "johns-creek-home-fire",
+   "title": "Cobb Schools Community rallies around teacher after devastating house fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "north-lubbock-structure-fire",
+   "title": "North Lubbock Morning Structure Fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "saginaw-texas-train-derailment",
+   "title": "Saginaw, Texas train derailment",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ss-united-states-reef",
+   "title": "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "valentina-calantropo-obituary",
+   "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH",
    "us": true
   }
  ],
