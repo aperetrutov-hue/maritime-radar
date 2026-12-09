@@ -1,5 +1,5 @@
 {
- "ai_calls": 121,
+ "ai_calls": 122,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2151,6 +2151,13 @@
    "score": 90,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans",
    "us": true
   }
  ],
