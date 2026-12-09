@@ -1471,38 +1471,41 @@
   "topic": "Andhra Pradesh tanker bus collision",
   "us": false
  },
- "animal-abuse-investigation": {
+ "andrew-tate-charges": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T17:01:06+00:00",
+  "breaking": true,
+  "brk_at": "2026-12-09T17:06:58+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-09T17:06:58+00:00",
   "headlines": [
-   "Footage of animal abuse allegedly in Irish greyhound facility being investigated"
+   "UK prosecutors charge Andrew Tate over alleged sexual activity with 15-year-old"
   ],
   "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
+  "last_seen": "2026-12-09T17:06:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFVCMHhvVWJLS3ZMSWoyMFZqOFRTUnFwNHFWZ09keEdRYXNCZjJxdDZEUjRxY25HaVVBSFBJWUZPbmhGeEtmbUprLWpSM0ZpeHFCdXVFRTNTZ0N2eDVZZTdETlJaenVZRE00ZW1FM0hLalB4Ty1YR016Z044eHhNd182VjlhVWNoLUlmdXo4N0pmTkZYN0J6dnlNcXBOTnZrN09EVDRBWTl2OE1uVDczZ2xFUFJxRndJR3RQWTZuVDZCT3BwTnhwNlhzaw?oc=5",
-   "published": "2026-12-02T15:48:09+00:00",
-   "title": "Footage of animal abuse allegedly in Irish greyhound facility being investigated"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUFYXzRrZllrYmpjR1VCbDlQSDVVdUhUZElac3lacmFoRkNLM1FYZVJILUxWQjRWck5zZkhKaUtaMklvRHpTT01SbXVsYm5SZ0JpejBESlFCSnBMamhtTTdDd1RrUUhvel9CN0Vma2hTRjNfTTloZEhMem96VktwV0xtRzdfZ3hjX3NGSmxXcVI4bmFfUlAtdkxnTTg4aTVWYjRScDVHT29JeDRpXzllTUlSd1o?oc=5",
+   "published": "2026-12-09T16:19:31+00:00",
+   "title": "UK prosecutors charge Andrew Tate over alleged sexual activity with 15-year-old"
   },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFVCMHhvVWJLS3ZMSWoyMFZqOFRTUnFwNHFWZ09keEdRYXNCZjJxdDZEUjRxY25HaVVBSFBJWUZPbmhGeEtmbUprLWpSM0ZpeHFCdXVFRTNTZ0N2eDVZZTdETlJaenVZRE00ZW1FM0hLalB4Ty1YR016Z044eHhNd182VjlhVWNoLUlmdXo4N0pmTkZYN0J6dnlNcXBOTnZrN09EVDRBWTl2OE1uVDczZ2xFUFJxRndJR3RQWTZuVDZCT3BwTnhwNlhzaw?oc=5",
-  "names": [],
-  "one_line": "Footage alleging animal abuse at an Irish greyhound facility is under investigation.",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUFYXzRrZllrYmpjR1VCbDlQSDVVdUhUZElac3lacmFoRkNLM1FYZVJILUxWQjRWck5zZkhKaUtaMklvRHpTT01SbXVsYm5SZ0JpejBESlFCSnBMamhtTTdDd1RrUUhvel9CN0Vma2hTRjNfTTloZEhMem96VktwV0xtRzdfZ3hjX3NGSmxXcVI4bmFfUlAtdkxnTTg4aTVWYjRScDVHT29JeDRpXzllTUlSd1o?oc=5",
+  "names": [
+   "Andrew Tate"
+  ],
+  "one_line": "UK prosecutors charge Andrew Tate over alleged sexual activity with a minor.",
   "recent": [
    {
-    "published": "2026-12-02T15:48:09+00:00",
-    "source": "Irish Independent",
+    "published": "2026-12-09T16:19:31+00:00",
+    "source": "WGME",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "Irish Independent"
+   "WGME"
   ],
-  "title": "Footage of animal abuse allegedly in Irish greyhound facility being investigated",
-  "topic": "Greyhound facility abuse investigation",
+  "title": "UK prosecutors charge Andrew Tate over alleged sexual activity with 15-year-old",
+  "topic": "Andrew Tate criminal charges",
   "us": false
  },
  "anthem-of-the-seas-nz-weather": {
@@ -4537,40 +4540,6 @@
   "topic": "C-3 submarine wreck anniversary",
   "us": false
  },
- "cabo-rojo-cruise-arrival": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "The largest cruise ship in the world arrives this Thursday in Cabo Rojo"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3ZuampCa0tSNkZKcU13eHJnRjhBc2NLcDY3RTlXVkU3YW8xVDhFY1h3clF4U3lMUUt2OVNoQzg4UnA2MWQ4NjRRUVZ5QXVkMDlxSE9fVm9JYUt1OTRaZ2hVY2RhZ0Q5ZTNZbWVRSTlwYVl4NzRoc2l3RW1jWkZscTM1ZjVYaFBSNmlkdEdub292aVJqZTJzcVFYOXpHd2VUOTVDWXZOMVgwN3Z3UXdJ?oc=5",
-   "published": "2026-12-02T14:41:42+00:00",
-   "title": "The largest cruise ship in the world arrives this Thursday in Cabo Rojo"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3ZuampCa0tSNkZKcU13eHJnRjhBc2NLcDY3RTlXVkU3YW8xVDhFY1h3clF4U3lMUUt2OVNoQzg4UnA2MWQ4NjRRUVZ5QXVkMDlxSE9fVm9JYUt1OTRaZ2hVY2RhZ0Q5ZTNZbWVRSTlwYVl4NzRoc2l3RW1jWkZscTM1ZjVYaFBSNmlkdEdub292aVJqZTJzcVFYOXpHd2VUOTVDWXZOMVgwN3Z3UXdJ?oc=5",
-  "names": [],
-  "one_line": "The world's largest cruise ship arrived in Cabo Rojo.",
-  "recent": [
-   {
-    "published": "2026-12-02T14:41:42+00:00",
-    "source": "De Último Minuto",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "De Último Minuto"
-  ],
-  "title": "The largest cruise ship in the world arrives this Thursday in Cabo Rojo",
-  "topic": "Largest cruise ship arrives in Cabo Rojo",
-  "us": true
- },
  "cairo-ring-road-tanker-fire": {
   "alerted": null,
   "big_sent": false,
@@ -5959,21 +5928,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 196,
+    "hours": 197,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152214
+    "views": 152230
    },
    {
     "channel": "Embrace Today",
-    "hours": 123,
+    "hours": 124,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.8,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 67932
+    "views": 68201
    }
   ]
  },
@@ -6423,6 +6392,41 @@
   ],
   "title": "Celebrity Cruise Ships By Size: Ranked Biggest to Smallest",
   "topic": "Celebrity cruise ships size ranking",
+  "us": true
+ },
+ "celebrity-eclipse-passenger-death-dominica": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T17:06:58+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-09T17:06:58+00:00",
+  "headlines": [
+   "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T17:06:58+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/police-investigating-death-of-celebrity-eclipse-passenger-on-dominica-tubing-tour/227898",
+   "published": "2026-12-09T17:02:45+00:00",
+   "title": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour"
+  },
+  "link": "https://www.cruisehive.com/police-investigating-death-of-celebrity-eclipse-passenger-on-dominica-tubing-tour/227898",
+  "names": [],
+  "one_line": "Police are investigating the death of a 74-year-old Celebrity Eclipse cruise passenger during a river tubing excursion in Dominica.",
+  "recent": [
+   {
+    "published": "2026-12-09T17:02:45+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour",
+  "topic": "Celebrity Eclipse passenger death in Dominica",
   "us": true
  },
  "celebrity-river-cruises-onboard-experiences": {
@@ -9436,12 +9440,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 116,
+    "hours": 117,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 168300
+    "views": 168386
    }
   ]
  },
@@ -9755,49 +9759,6 @@
   ],
   "title": "Remains identified as those of Crystal River man missing since 2023: CCSO",
   "topic": "Crystal River remains identified",
-  "us": true
- },
- "crystal-symphony-serenity-meeting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Crystal Symphony and Crystal Serenity meet off Tortola in rare ship-to-ship encounter",
-   "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17004-crystal-symphony-crystal-serenity-meet-off-tortola",
-   "published": "2026-12-02T17:01:06+00:00",
-   "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter"
-  },
-  "link": "https://www.cruisemapper.com/news/17004-crystal-symphony-crystal-serenity-meet-off-tortola",
-  "names": [
-   "Crystal Symphony",
-   "Crystal Serenity"
-  ],
-  "one_line": "The luxury cruise ships Crystal Symphony and Crystal Serenity held a rare ship-to-ship encounter off Tortola in the British Virgin Islands.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:11:41+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-02T17:01:06+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Crystal Symphony and Crystal Serenity meet off Tortola (BVI) in rare ship-to-ship encounter",
-  "topic": "Crystal ships meet off Tortola",
   "us": true
  },
  "cs-genesis-launch-vietnam": {
@@ -11124,40 +11085,6 @@
   "title": "4-year-old starves to death at home after father dies more than a week earlier, police say",
   "topic": "Child welfare tragedy",
   "us": true
- },
- "domestic-tragedy-sydney": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNkaXFQYThXb2FvTDRnczJaalYxTWtkT0pvZEEwa1pWN3R4X3ZGOVJMbE5GcHNvNllaU3RQd1J4WW5ocFB4Y2dISFlrcWFJYVlCMDJON0QwS0pNMGZVSUNKU18zQkw1UlNEbHlHMWZIVnR2aUYxU0MtQVRkOFdMakN4X2ZMcjTSAYwBQVVfeXFMT0ptNDFPLThWM3kxdDF5TUlzQXlZX05YSTRTUjlZU2xIZEhBQmdhR214V0lNR0V3andacUl1NzhBR2M3ZmM1dWtZMGdINFFMeFdkN3NSdnQ5NF82bUJzaWJIOEVBYlp0QWNkTjN6dVBPT1BGR2ZIbmxISnotOGtjV3Z4ZjlOOWlTNTBRbWk?oc=5",
-   "published": "2026-12-02T10:09:34+00:00",
-   "title": "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNkaXFQYThXb2FvTDRnczJaalYxTWtkT0pvZEEwa1pWN3R4X3ZGOVJMbE5GcHNvNllaU3RQd1J4WW5ocFB4Y2dISFlrcWFJYVlCMDJON0QwS0pNMGZVSUNKU18zQkw1UlNEbHlHMWZIVnR2aUYxU0MtQVRkOFdMakN4X2ZMcjTSAYwBQVVfeXFMT0ptNDFPLThWM3kxdDF5TUlzQXlZX05YSTRTUjlZU2xIZEhBQmdhR214V0lNR0V3andacUl1NzhBR2M3ZmM1dWtZMGdINFFMeFdkN3NSdnQ5NF82bUJzaWJIOEVBYlp0QWNkTjN6dVBPT1BGR2ZIbmxISnotOGtjV3Z4ZjlOOWlTNTBRbWk?oc=5",
-  "names": [],
-  "one_line": "A final photograph emerged of a family central to a tragic murder-suicide in Sydney.",
-  "recent": [
-   {
-    "published": "2026-12-02T10:09:34+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Daily Mail"
-  ],
-  "title": "Haunting final photo emerges of family at the centre of horrific murder suicide that shocked Sydney",
-  "topic": "Final photo emerges in Sydney murder-suicide",
-  "us": false
  },
  "dominica-cruise-ships-pier-listing": {
   "alerted": null,
@@ -13046,40 +12973,6 @@
   "title": "Landry, Moreno Honor Mississippi River Rescue Heroes",
   "topic": "First responders rescue action",
   "us": true
- },
- "flatbush-collapse-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Flatbush collapse investigation triggers citywide construction crackdown"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRMalNSdkhFOTNYMEgtLVlMdW1iNml4VkZyeFA1Wm9rbTRIWTVHN3V0X2t1UmFZV1IycDBtMVZlLWJjRTU1YXQ4S2c0cFk2dTNWWEdkSmFyZjItNE5jd2tPNFdkNEUwbDQxNHhyWWxNaExsWkp4dEhlRDVYUjc4U1NZRC1YRm5ibFh6VFlDdjZUTGcycmJPd2lxck1wRlRDTHVsMGVyRHpuaEdvVTIwTmRfaWxYMTczbFNuNUhyUXY1NzM5aGRV?oc=5",
-   "published": "2026-12-02T13:14:51+00:00",
-   "title": "Flatbush collapse investigation triggers citywide construction crackdown"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRMalNSdkhFOTNYMEgtLVlMdW1iNml4VkZyeFA1Wm9rbTRIWTVHN3V0X2t1UmFZV1IycDBtMVZlLWJjRTU1YXQ4S2c0cFk2dTNWWEdkSmFyZjItNE5jd2tPNFdkNEUwbDQxNHhyWWxNaExsWkp4dEhlRDVYUjc4U1NZRC1YRm5ibFh6VFlDdjZUTGcycmJPd2lxck1wRlRDTHVsMGVyRHpuaEdvVTIwTmRfaWxYMTczbFNuNUhyUXY1NzM5aGRV?oc=5",
-  "names": [],
-  "one_line": "A building collapse investigation in Flatbush triggered a citywide construction crackdown.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:14:51+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Flatbush collapse investigation triggers citywide construction crackdown",
-  "topic": "Flatbush building collapse crackdown",
-  "us": false
  },
  "fleeming-jenkin-cable-layer-review": {
   "alerted": null,
@@ -23012,20 +22905,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Attorneys meet with judge after riverboat collision",
    "Judge Consolidates Riverboat Crash Lawsuits",
    "Fuel, sewage removed from riverboat-tanker crash site",
    "Lawsuits in Mississippi River tanker crash consolidated under one court",
    "Fuel removed from American Heritage riverboat following Mississippi River crash",
-   "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases"
+   "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases",
+   "Tanker crew tried anchors, full reverse before crash that sank New Orleans riverboat: NTSB"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-08T20:55:54+00:00",
+  "last_seen": "2026-12-09T17:06:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmJ1V3hDY1BNcmhVeFYxcXQ3cjZtdTNMcHhEanZRMTYzMEl5V3l6d0U1T0xPamxSVW9ienh3TmJDdk1BTk9OU1NKNkIxSzJickhUaHNZdWxyUzB6YTAyZXRXY3Uxb3hZQW1TRy1rNHRUTVhLTTBmZlFPSnlkcnVMd3hNdlVqVktMYnB3V1JqVTE3dUxIa0ZHMWhQS08tTkl1eXlzdlVUMjlrV19rbWc?oc=5",
-   "published": "2026-12-08T20:31:50+00:00",
-   "title": "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases"
+   "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxQTEZwa0IwcUVmYjV1RHJLOUdXS2hqMGRGcWhRU0Z5Mno0QWNBdC1rc2Vla1VKald0QlJFNnlWMndiYWMzV0VScVBEaXF0b0FjYmEyS1pCVWREeDFKcDk3WWdXbjdKUWlUYWtqekZIeV9fUENKeEVTbjVVZGEwUEI0eUE1SFV3Q2xJb0lTNkRvUnVIQV9sSTB2WDhCN2ZIRDhsUHRBXzJRTEtLQmxkbTVUbkI3WXN2S2g5alFwekhHUkdPRzlzSENrZUxDWjVoTmljMTc2bkpNVV9yWGFNQkNWOXY1YWZnLXB6UHI2d3RiVGRrRDdoTk1IN3hRQzZXMWlhcUNoenpSUF9ORFlNWlBSSFRmOEhXMTFGMTNDMUQ4OHRsc0dla2lmTkZuclF6STI3eFlldGtYUkZxc0szQW5nTkp2c1ZaLXNTNURmMWowRHNDZWtQNXJUTTB1by05REJLNWRBTUE1QkM1RWZ5ZzBYRjZnNW43MFNmbU1oT01Gc1A2MktWVnlEN2VxQk5Yci12a1dDeVhmV1FhVGh1bTBFeQ?oc=5",
+   "published": "2026-12-09T17:05:13+00:00",
+   "title": "Tanker crew tried anchors, full reverse before crash that sank New Orleans riverboat: NTSB"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -23036,8 +22929,38 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-08T20:31:50+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-09T17:05:13+00:00",
+    "source": "WTOV",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:00:39+00:00",
+    "source": "WPDE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:05:17+00:00",
+    "source": "WSET",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:01:41+00:00",
+    "source": "WCTI",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:01:50+00:00",
+    "source": "WOAI",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:01:07+00:00",
+    "source": "KATU",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T17:04:05+00:00",
+    "source": "KTUL",
     "trade": false
    }
   ],
@@ -23055,7 +22978,14 @@
    "Wisevoter",
    "Yahoo",
    "WGNO",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "WTOV",
+   "WPDE",
+   "WSET",
+   "WCTI",
+   "WOAI",
+   "KATU",
+   "KTUL"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -26537,40 +26467,6 @@
   "topic": "Offshore turbine hull launch off Jiangmen",
   "us": false
  },
- "olc-cruise-engineer-jobs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdqWEc0Q1BIbi1IRGZOakFUUDdIc3FGcUVIZGxRT0UwamJvY25ZdjduZGZjOFNlMFJRQzdBLU1FdFRZdUZZSjVfOHIwZS14QlBScF9PdFpsZ1Z6MWlZOUNiSjZiRFN0c0o0alJRaDRab2owRWlVUW42TmFJeUVaZzQ0VG1MZ013NVY4aTVpRUpwOW8?oc=5",
-   "published": "2026-12-02T16:41:19+00:00",
-   "title": "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdqWEc0Q1BIbi1IRGZOakFUUDdIc3FGcUVIZGxRT0UwamJvY25ZdjduZGZjOFNlMFJRQzdBLU1FdFRZdUZZSjVfOHIwZS14QlBScF9PdFpsZ1Z6MWlZOUNiSjZiRFN0c0o0alJRaDRab2owRWlVUW42TmFJeUVaZzQ0VG1MZ013NVY4aTVpRUpwOW8?oc=5",
-  "names": [],
-  "one_line": "OLC opened cruise engineer job applications with new hires starting in April 2027.",
-  "recent": [
-   {
-    "published": "2026-12-02T16:41:19+00:00",
-    "source": "BlogMickey.com",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "BlogMickey.com"
-  ],
-  "title": "OLC Opens Cruise Engineer Jobs, New Hires Start April 2027",
-  "topic": "Cruise engineer jobs opening",
-  "us": true
- },
  "olympia-woman-u-turn-school-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -29371,40 +29267,6 @@
   "topic": "Princess Royal South Georgia expedition",
   "us": false
  },
- "progreso-christmas-cruises-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Which Cruise Ships Visit Progreso Over Christmas 2026?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpvUFRaTGtrNjh2WmRRcGdXb19taUhLWm5MdUZCY2FNc182V1BPa3daNWtJWDVZSDZDMVlaZUhCbHJBYTFoWnRaNm45UXpibEFKcXJsLUt4ck5GcGx6MWpDTGQ4YXdPV243cTNXQlI4RWZ4czF0Z0FudVZmd202cl9rVFVBUnM2?oc=5",
-   "published": "2026-12-02T16:20:25+00:00",
-   "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpvUFRaTGtrNjh2WmRRcGdXb19taUhLWm5MdUZCY2FNc182V1BPa3daNWtJWDVZSDZDMVlaZUhCbHJBYTFoWnRaNm45UXpibEFKcXJsLUt4ck5GcGx6MWpDTGQ4YXdPV243cTNXQlI4RWZ4czF0Z0FudVZmd202cl9rVFVBUnM2?oc=5",
-  "names": [],
-  "one_line": "An overview details which cruise ships are scheduled to visit Progreso over Christmas 2026.",
-  "recent": [
-   {
-    "published": "2026-12-02T16:20:25+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Which Cruise Ships Visit Progreso Over Christmas 2026?",
-  "topic": "Christmas cruises to Progreso",
-  "us": true
- },
  "propspeed-coating-trial-jumbo": {
   "alerted": null,
   "big_sent": false,
@@ -30268,34 +30130,6 @@
   "topic": "Rockettes new tap routine",
   "us": true
  },
- "rocky-statue-winter-gear": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Local textile artists dress Philadelphia’s Rocky statue in winter gear"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T17:01:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TlZoR01QZDNIYjJRUFpmdFVHU01MZ3JER21ZRTZyUld3eVE2TkZITHhtSVhmNE9UXzdHM2tDSmJwdFVrVDdhMVlteHRFd3g4cENOdTlLNWZwVjRT0gFiQVVfeXFMUHFxNC1wd0ZfZDl0VEtSV083VWtkR3FjaW1ndWRWSGlyMml1eTBpeGVncEN6ZEN1RnQzZjFaOFVXS3hfSkU3THpyRFBWWHRqYjZhZ3NINUtsTmhVVG1OLXh1SWc?oc=5",
-   "published": "2026-12-02T03:22:44+00:00",
-   "title": "Local textile artists dress Philadelphia’s Rocky statue in winter gear"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TlZoR01QZDNIYjJRUFpmdFVHU01MZ3JER21ZRTZyUld3eVE2TkZITHhtSVhmNE9UXzdHM2tDSmJwdFVrVDdhMVlteHRFd3g4cENOdTlLNWZwVjRT0gFiQVVfeXFMUHFxNC1wd0ZfZDl0VEtSV083VWtkR3FjaW1ndWRWSGlyMml1eTBpeGVncEN6ZEN1RnQzZjFaOFVXS3hfSkU3THpyRFBWWHRqYjZhZ3NINUtsTmhVVG1OLXh1SWc?oc=5",
-  "names": [],
-  "one_line": "Local textile artists dressed Philadelphia's Rocky statue in winter gear.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Local textile artists dress Philadelphia’s Rocky statue in winter gear",
-  "topic": "Philadelphia Rocky statue dressed",
-  "us": true
- },
  "rodney-scott-bbq-australia": {
   "alerted": null,
   "big_sent": false,
@@ -30695,40 +30529,6 @@
   "title": "Royal Caribbean quietly introduces towel rule that has passengers paying $25 extra",
   "topic": "Royal Caribbean towel fee",
   "us": true
- },
- "royal-caribbean-worker-rage-quit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 13,
-  "first_seen": "2026-12-02T17:01:36+00:00",
-  "headlines": [],
-  "hot": null,
-  "kind": "fresh_news",
-  "last_seen": "2026-12-02T17:01:36+00:00",
-  "link": "https://youtu.be/eWvKLcIE1FY",
-  "names": [
-   "Jo’Siah Shon",
-   "Mariner of the Seas"
-  ],
-  "one_line": "A Royal Caribbean entertainer speaks out about unpaid wages and living conditions aboard Mariner of the Seas after quitting.",
-  "recent": [],
-  "score": 74,
-  "sources": [],
-  "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-  "topic": "Royal Caribbean worker rage quits",
-  "us": false,
-  "yt": [
-   {
-    "channel": "The Shiplife ",
-    "hours": 188,
-    "id": "eWvKLcIE1FY",
-    "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 2.8,
-    "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 144643
-   }
-  ]
  },
  "royal-danish-navy-engines": {
   "alerted": null,
@@ -34350,12 +34150,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 42,
+    "hours": 43,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 2.5,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 87371
+    "views": 88129
    }
   ]
  },
@@ -36372,14 +36172,15 @@
   "breaking": false,
   "first_seen": "2026-12-09T16:47:16+00:00",
   "headlines": [
-   "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death"
+   "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
+   "Could a Titanic-Era Maritime Law Cap Damages in Irish Designer's Yacht Death?"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T16:47:16+00:00",
+  "last_seen": "2026-12-09T17:06:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzFVOUZGbDA0b0RTakZnX0xmWU9lZzBTT3M4VzBDbkQxcDBIeGtPVWhKVFdQbDJ1cExrY0RDRHV1REhHdmJ0aWN6V1V1ZGZoUG12T3pkNDlXVnFwTG9VeHlvSDBzYjUtRHlsdm5tUlQ3d3FoaWwwS2lOQUJDeHFJNEdOT3VJVWpMS1HSAY8BQVVfeXFMTmVxMFQ1aFRzYkVqNnZza1pDWU5LOHNvNmhLV1ZWbURTbkdua1UyMnIyaHlHX2VtUmVNbDN2eF8xNkdrQ0xLY3UzQ19tcVJQdzRVMFRMSXB0V0FheFI2SkptaFFFeEpzYnZJV0NYcFNfVVZPZmV0VjFWd1NkYjdlOGVKSl90OXJyamV5WFF5d1k?oc=5",
-   "published": "2026-12-09T16:18:45+00:00",
-   "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmFhazROUm5qS2l6TUdNb2UtYWkwbzFJc1k3eFRoZ1YxZ3RwdEozTzZhc1gzTmVRQW12YjVCdFowQ1RpcHhPZ1pPSU9QWjVSbFlQMTU2cjJQa3RBTV9iTF9sdG1va3l6OEd6Q3NaSFdrUlNCV1BpRmdGV3RGWHY5a1VtZWxWeUI0bjNOcXAyUXg4ZlBlbXE3MVJNTW5HZkFrcGdmM0VnaEhnSVl2MVRORQ?oc=5",
+   "published": "2026-12-09T16:59:26+00:00",
+   "title": "Could a Titanic-Era Maritime Law Cap Damages in Irish Designer's Yacht Death?"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzFVOUZGbDA0b0RTakZnX0xmWU9lZzBTT3M4VzBDbkQxcDBIeGtPVWhKVFdQbDJ1cExrY0RDRHV1REhHdmJ0aWN6V1V1ZGZoUG12T3pkNDlXVnFwTG9VeHlvSDBzYjUtRHlsdm5tUlQ3d3FoaWwwS2lOQUJDeHFJNEdOT3VJVWpMS1HSAY8BQVVfeXFMTmVxMFQ1aFRzYkVqNnZza1pDWU5LOHNvNmhLV1ZWbURTbkdua1UyMnIyaHlHX2VtUmVNbDN2eF8xNkdrQ0xLY3UzQ19tcVJQdzRVMFRMSXB0V0FheFI2SkptaFFFeEpzYnZJV0NYcFNfVVZPZmV0VjFWd1NkYjdlOGVKSl90OXJyamV5WFF5d1k?oc=5",
   "names": [],
@@ -36389,11 +36190,17 @@
     "published": "2026-12-09T16:18:45+00:00",
     "source": "Irish Mirror",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T16:59:26+00:00",
+    "source": "The Daily Dazzling Dawn",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Irish Mirror"
+   "Irish Mirror",
+   "The Daily Dazzling Dawn"
   ],
   "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
   "topic": "Titanic-era law yacht lawsuit",
@@ -36759,12 +36566,12 @@
   "yt": [
    {
     "channel": "Waterline Stories",
-    "hours": 193,
+    "hours": 194,
     "id": "qbm_7tXwpf4",
     "published": "2026-12-01T15:00:16+00:00",
     "ratio": 2.8,
     "title": "Grave Robbing Titanic's $4.7 Billion Corpse",
-    "views": 197160
+    "views": 197465
    }
   ]
  },
@@ -39051,12 +38858,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 89,
+    "hours": 90,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.1,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 29719
+    "views": 29857
    }
   ]
  },
@@ -41144,7 +40951,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 98,
+    "hours": 99,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.0,
@@ -41178,12 +40985,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 99,
+    "hours": 100,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 7.9,
+    "ratio": 8.0,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 43819
+    "views": 43923
    }
   ]
  },
@@ -41209,21 +41016,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 50,
+    "hours": 51,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 111321
+    "views": 112225
    },
    {
     "channel": "Unreal Zone",
-    "hours": 74,
+    "hours": 75,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 31011
+    "views": 31063
    }
   ]
  },
@@ -41264,16 +41071,16 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 194,
+    "hours": 195,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 138935
+    "views": 139217
    },
    {
     "channel": "Unreal Zone",
-    "hours": 146,
+    "hours": 147,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.6,
@@ -41282,12 +41089,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 121,
+    "hours": 122,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 41443
+    "views": 41682
    }
   ]
  },
@@ -41313,12 +41120,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 166,
+    "hours": 167,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.3,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 264556
+    "views": 265264
    }
   ]
  },
@@ -41343,12 +41150,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 226,
+    "hours": 227,
     "id": "sOy-tL_yB18",
     "published": "2026-11-30T05:30:14+00:00",
     "ratio": 2.8,
     "title": "How Singapore Became The ONLY Developed Country In South East Asia",
-    "views": 31766
+    "views": 31769
    }
   ]
  },

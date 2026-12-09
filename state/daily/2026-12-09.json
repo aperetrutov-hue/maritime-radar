@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 96,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1782,6 +1782,34 @@
    "story": "princess-royal-south-georgia-voyage-vega",
    "title": "Princess Royal Joins South Georgia Heritage Trust Voyage on Vega",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Tanker crew tried anchors, full reverse before crash that sank New Orleans riverboat: NTSB",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "andrew-tate-charges",
+   "title": "UK prosecutors charge Andrew Tate over alleged sexual activity with 15-year-old",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-era-law-yacht-death-lawsuit",
+   "title": "Could a Titanic-Era Maritime Law Cap Damages in Irish Designer's Yacht Death?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "celebrity-eclipse-passenger-death-dominica",
+   "title": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour",
+   "us": true
   }
  ],
  "morning_sent": true,
