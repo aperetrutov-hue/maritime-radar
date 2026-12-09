@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -506,6 +506,13 @@
    "story": "literary-guild-library-donation",
    "title": "Literary guild donates $20,000 to library",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesian ferry from Bali catches fire, leaving one dead, 172 rescued",
+   "us": false
   }
  ],
  "morning_sent": false,
