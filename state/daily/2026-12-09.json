@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 104,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -266,6 +266,16 @@
    "conf": 90,
    "reason": "Directly discusses geopolitical strategy and troop movements related to the ongoing war in Ukraine.",
    "title": "Zelenskyy says Russia benefits if Trump pulls troops from Europe during shutdown"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection"
   }
  ],
  "items": [
