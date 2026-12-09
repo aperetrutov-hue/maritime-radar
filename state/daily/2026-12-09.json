@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -170,6 +170,11 @@
    "conf": 75,
    "reason": "Discusses global maritime security risks including conflict zones.",
    "title": "Windward: Global maritime security risks set to persist in 2027"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Countries consider targeting Russian petroleum imports in shadow fleet crackdown"
   }
  ],
  "items": [
@@ -1039,6 +1044,55 @@
    "score": 82,
    "story": "monterey-boat-capsizes-missing",
    "title": "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "tikhrybkom-new-crab-boat-delivery",
+   "title": "Russia's Tikhrybkom takes delivery of new crab boat one year ahead of schedule",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mv-maa-maritime-museum-vizag",
+   "title": "MV Maa Maritime Museum Planned at Tenneti Park",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "riverhurst-ferry-season-extended",
+   "title": "Riverhurst Ferry's season extended due to warm weather",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "antigua-welcomes-msc-world-europa",
+   "title": "Antigua welcomes its largest-ever cruise ship, MSC World Europa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bradenton-shooting-suspect-arrested-jamaica",
+   "title": "Fatal Bradenton shooting suspect caught in Jamaica, deputies say. What to know",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "inland-vessel-sinks-germany-collision",
+   "title": "Inland vessel sinks following collision in Germany",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "reconcraft-shipbuilding-expansion-oregon",
+   "title": "Major Shipbuilding Expansion Launched in the Pacific Northwest",
    "us": true
   }
  ],
