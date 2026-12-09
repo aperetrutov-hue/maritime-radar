@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -657,6 +657,20 @@
    "story": "uscg-icebreaker-healy-engine-assessment",
    "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ai-platform-underwater-communication",
+   "title": "AI platform to advance underwater communication",
+   "us": false
   }
  ],
  "morning_sent": true,

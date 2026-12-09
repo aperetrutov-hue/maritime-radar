@@ -458,6 +458,39 @@
   "topic": "AI-generated sci-fi film",
   "us": true
  },
+ "ai-platform-underwater-communication": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T07:06:31+00:00",
+  "headlines": [
+   "AI platform to advance underwater communication"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T07:06:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Tzd5NnVocG03WUpTVzhaV3FNUkZBOUpSd2wzalp4VFZhdHJka1Y1VGttdklPUDlCRUVmUGZWd3gydzF0SVZYS2doOE5zaHVocmR6NWJLdjBLTWtOVnBPR1FZNS1VRVpEdFZ2ZFRoVEFYYVVqTXVHUVUyQmU3Zw?oc=5",
+   "published": "2026-12-09T02:20:50+00:00",
+   "title": "AI platform to advance underwater communication"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Tzd5NnVocG03WUpTVzhaV3FNUkZBOUpSd2wzalp4VFZhdHJka1Y1VGttdklPUDlCRUVmUGZWd3gydzF0SVZYS2doOE5zaHVocmR6NWJLdjBLTWtOVnBPR1FZNS1VRVpEdFZ2ZFRoVEFYYVVqTXVHUVUyQmU3Zw?oc=5",
+  "names": [],
+  "one_line": "A new AI platform has been developed to advance underwater communication technologies.",
+  "recent": [
+   {
+    "published": "2026-12-09T02:20:50+00:00",
+    "source": "China Daily",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "China Daily"
+  ],
+  "title": "AI platform to advance underwater communication",
+  "topic": "AI platform underwater communication",
+  "us": false
+ },
  "aiata-wayfinder-32-launch": {
   "alerted": null,
   "big_sent": false,
@@ -16484,21 +16517,22 @@
   "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T06:46:22+00:00",
+  "brk_at": "2026-12-09T07:06:31+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
    "3 boaters missing after vessel capsizes west of Golden Gate Bridge",
    "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
-   "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday"
+   "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
+   "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-09T06:46:22+00:00",
+  "last_seen": "2026-12-09T07:06:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3BXbktjbnBUU2l6T3JWWWllYXRHV3lUbmgtbzh1UDhvaVJMM0Fwd0U1d29zaEZJVm95WndEZkhYZ2tOSTBldHZEWVB1blFCZkhNRUVUSHcyNVpRVjBJZTA2SWJiUzhXU2M1cUV2YlR6dGtCUl9LWHRqdjBUcUlYZU96RllJdW1rX09IRHpqRzYzWUhVa0NySHluc0U?oc=5",
-   "published": "2026-12-09T06:39:59+00:00",
-   "title": "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMi16NkVuVC12enk4cjM3eUVrZWgyM2VQcW9mTTdWcVh6T3ByUjU5b1JDRkFyRFBWSmJGTV9kVXpFVlhhZDlrV0I4ZkxQcGxNVVI0WldEYlR0LWV5V0hsN2k4UTVDXzFNSlFHNFpyVVQ0aGk1TGxWbDd1VVY4R013WHJrSnBSODFjejdXcWFsdWJWT2xyRmxIV2NuWWFBdw?oc=5",
+   "published": "2026-12-09T07:03:20+00:00",
+   "title": "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
@@ -16516,6 +16550,11 @@
    },
    {
     "published": "2026-12-09T06:39:59+00:00",
+    "source": "SFGATE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T07:03:20+00:00",
     "source": "SFGATE",
     "trade": false
    }
