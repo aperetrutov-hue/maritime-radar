@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -424,6 +424,13 @@
    "story": "west-knox-county-diesel-spill",
    "title": "Lane closures to be in place for days after crash causes 3,000-gallon diesel spill in West Knox County",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "turkey-cargo-ship-grounded-storm",
+   "title": "Latest situation on the grounded ship! The governorship announced: Intervention is not possible due to the storm.",
+   "us": false
   }
  ],
  "morning_sent": false,
