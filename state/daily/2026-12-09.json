@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 79,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1592,6 +1592,48 @@
    "score": 20,
    "story": "isa-gto-100-yacht-launch",
    "title": "ISA GTO 100 Yacht Combines Speed & Waterline Living",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "richmond-police-shooting",
+   "title": "Woman shot, man barricades himself inside Austell home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 boaters missing after vessel capsizes off San Francisco coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-united-states-reef",
+   "title": "Saying goodbye to the “Big U”",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-united-states-reef",
+   "title": "Freediver becomes first mermaid to dive the SS United States artificial reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-casting-james-cameron",
+   "title": "In 1998, *Titanic* was a box-office hit in Mexico: 28 years later, Mexico City tells its story in two very different ways in Juárez and Satélite",
    "us": false
   }
  ],

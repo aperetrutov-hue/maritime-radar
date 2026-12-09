@@ -7723,19 +7723,19 @@
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico",
    "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico",
    "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico",
    "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico",
    "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
-   "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico"
+   "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
+   "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-09T15:20:01+00:00",
+  "last_seen": "2026-12-09T15:49:07+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17032-uscg-medevacs-queen-elizabeth-crew-near-puerto-rico",
-   "published": "2026-12-09T15:20:01+00:00",
-   "title": "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXdiUVF5VUpfbzBhU0lsSWQ1TzhENXZ2TzhXSmdPZmJPbUc0X3hSVmQ5ekJUY05DWFctY0tCQU5GOHhVb19yUHB6SklEcW45Zms3YkY1ZmVTLWswQ1NzOXZydm5XQUVVdnVhcENWSFIxSmc1bWJNbkpHNTdfZjgzbHNFTWhLcVBUT0tuNV9Vbw?oc=5",
+   "published": "2026-12-09T15:30:15+00:00",
+   "title": "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7753,6 +7753,16 @@
     "published": "2026-12-09T15:20:01+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-09T15:30:15+00:00",
+    "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T15:30:15+00:00",
+    "source": "nationalenquirer.com",
+    "trade": false
    }
   ],
   "score": 85,
@@ -7769,7 +7779,9 @@
    "Demokratis.co.id",
    "bsinews.id",
    "Crew Center",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Yahoo",
+   "nationalenquirer.com"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -29702,32 +29714,36 @@
  "richmond-police-shooting": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T15:49:07+00:00",
+  "brk_score": 0,
   "eff": 0,
   "first_seen": "2026-12-09T01:56:03+00:00",
   "headlines": [
-   "Police officer shoots, wounds man near Richmond City Center"
+   "Police officer shoots, wounds man near Richmond City Center",
+   "Woman shot, man barricades himself inside Austell home"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T01:56:03+00:00",
+  "last_seen": "2026-12-09T15:49:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVHJRM2MwWUg5MVNrR1FmdjY5dnNVbGNPVlR0UHJ3V09EZy1fTUJZZ1M3SkdQUElVQzgxZjlDTnNnbTFLRUNndnl0UE5fUUc0MUtlNk52Z0V4RGZnX09uN01qX1lkbnI0Y19rdnY5c1hvaHk0ekt0R0RzMmNiaDFRMVlSVGNKYmxu?oc=5",
-   "published": "2026-12-09T01:31:43+00:00",
-   "title": "Police officer shoots, wounds man near Richmond City Center"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFZyZzBhcmpmT0UwbktLbEFfbTN5VjdRT3JEcUlnQXh0Tm8tSE9lcElpUlZ5UUtUQVRaSXZpcWZGdVpUdnNvSG9aWXBweWJhemtPQ2FvdWowcUFrQ0EwRmtDNUUySXlZeFptdnp0a0ZJaVFuSE5rZmVzcUpZV3FlZ2U4bjdhU2YxQk54NFk3T3NCYmV4Wnc0MkphMi1WR3RtLVBMZWo5dDd0OFNzdlZNalJzdllKcXpNY29zbXFRSDFkaFZKVC0yT1VvWlBXWmdFVXFYRDJZTmdkYzFobDVv?oc=5",
+   "published": "2026-12-09T15:26:00+00:00",
+   "title": "Woman shot, man barricades himself inside Austell home"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVHJRM2MwWUg5MVNrR1FmdjY5dnNVbGNPVlR0UHJ3V09EZy1fTUJZZ1M3SkdQUElVQzgxZjlDTnNnbTFLRUNndnl0UE5fUUc0MUtlNk52Z0V4RGZnX09uN01qX1lkbnI0Y19rdnY5c1hvaHk0ekt0R0RzMmNiaDFRMVlSVGNKYmxu?oc=5",
   "names": [],
   "one_line": "A police officer shot and wounded a man near Richmond City Center.",
   "recent": [
    {
-    "published": "2026-12-09T01:31:43+00:00",
-    "source": "San Francisco Chronicle",
+    "published": "2026-12-09T15:26:00+00:00",
+    "source": "Marietta Daily Journal",
     "trade": false
    }
   ],
   "score": 0,
   "sources": [
-   "San Francisco Chronicle"
+   "San Francisco Chronicle",
+   "Marietta Daily Journal"
   ],
   "title": "Police officer shoots, wounds man near Richmond City Center",
   "topic": "Police officer shoots man",
@@ -31165,20 +31181,21 @@
   "alerted": "2026-12-09T13:52:42+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T13:52:42+00:00",
+  "brk_at": "2026-12-09T15:49:07+00:00",
   "brk_score": 85,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
    "3 Missing, 1 Hospitalized After Boat Capsizes Off San Francisco Coast",
    "3 People Missing, 1 Hospitalized After Boat Capsizes 7 Miles from San Francisco’s Golden Gate Bridge",
-   "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says"
+   "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says",
+   "3 boaters missing after vessel capsizes off San Francisco coast"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-09T13:52:42+00:00",
+  "last_seen": "2026-12-09T15:49:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2FzNzFOaEJ5X2Ftb25ZS2ctdXc3ZTRsTV9CVl9IdFduaWl4ZkhER25BZ1ctZEd0OVBlRXNwZ3o5bGFXV19EZTdmWmQtMUQ2NUdPUU1hMk9CQkFLVjFUUFI1WnBiR2JfcnVjcnc3MWI3c0EwUHZkZDJnNkZ4TDNPVVE1VTVkZno1QVd3NlpMM2pJLTBPUWpSd2ZkeVpEdU5KUGp2LVlBcGQ?oc=5",
-   "published": "2026-12-09T12:41:45+00:00",
-   "title": "3 People Missing, 1 Hospitalized After Boat Capsizes 7 Miles from San Francisco’s Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hPQ1QxWVRYMk9ZYUtnUHJpTXJlYm92RDFCdlc5RU8wREJ2NjVsbmdCR2RKYVlkMENtaVMtaWI2NkRONkh3c01NeFZ2RjUxWGlJbzZ2Snp1Vkl6SmM2X3V0aE9uM2F3Z24tdTItbnZrV2R1aXp5N2RLMUh3OG5EUlc5cXBNZ3poT0xPdNIBkgFBVV95cUxNUVhveENMbzdFVzkxekduRmE2ZEh3alJPQy1TdWRiYkIzbzEzX0xoeXludjBoUzJHRXJKckhuNms2SktuNEFJTV84dkFhbkdOTk50SXYtekJTOW1yWXBoM3V3ay1CbVRlZE1TU3dzOThGZ2dJTWhZdzg0VnNwd1llNzh6bHpxZDN3NmVocG9oNGRoUQ?oc=5",
+   "published": "2026-12-09T14:56:01+00:00",
+   "title": "3 boaters missing after vessel capsizes off San Francisco coast"
   },
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2FzNzFOaEJ5X2Ftb25ZS2ctdXc3ZTRsTV9CVl9IdFduaWl4ZkhER25BZ1ctZEd0OVBlRXNwZ3o5bGFXV19EZTdmWmQtMUQ2NUdPUU1hMk9CQkFLVjFUUFI1WnBiR2JfcnVjcnc3MWI3c0EwUHZkZDJnNkZ4TDNPVVE1VTVkZno1QVd3NlpMM2pJLTBPUWpSd2ZkeVpEdU5KUGp2LVlBcGQ?oc=5",
   "names": [],
@@ -31198,12 +31215,18 @@
     "published": "2026-12-09T10:55:36+00:00",
     "source": "ABC7 Bay Area",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T14:56:01+00:00",
+    "source": "NewsNation",
+    "trade": false
    }
   ],
   "score": 85,
   "sources": [
    "People.com",
-   "ABC7 Bay Area"
+   "ABC7 Bay Area",
+   "NewsNation"
   ],
   "title": "3 People Missing, 1 Hospitalized After Boat Capsizes 7 Miles from San Francisco’s Golden Gate Bridge",
   "topic": "San Francisco boat capsizes",
@@ -33908,19 +33931,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "The SS United States sinking was not a funeral. It was the start of something bigger.",
-   "New chapter for famous Great Lakes freighter",
    "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef",
    "Sinking of SS United States could spell danger for divers | Letters",
    "Jacksonville diving company relocating to Destin for access to SS United States",
-   "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle"
+   "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle",
+   "Saying goodbye to the “Big U”",
+   "Freediver becomes first mermaid to dive the SS United States artificial reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-09T01:26:53+00:00",
+  "last_seen": "2026-12-09T15:49:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1ZwaXpMa0YxZEhqM2IxeWtjT1ZoRW5GTFEwUDQtOTNTY183dmlSQ1BPYjl3RnlBQm94T2hwd0NLbDZQSzJvaHpOT0c0N3FQcnpqWk5QbkdQZHFGQU12NkNBVTlyRk1fM25xMXFZZk14WDVaUEQxYTNkaFFGQlZuVjFzdzVwTkFBb3NEWEFR?oc=5",
-   "published": "2026-12-09T00:17:00+00:00",
-   "title": "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBLVHhWSzVySWFzR2duLWlaRnREM0drVVhXX2FtTThDYWxzRXVNd21faG56NzVOSVJib1AzNFVnZTBEU1A5R3RkcG5nQjVNaW1JQlR3R01wZW1IMThhXzhrQ0Q2QjJqb3BXUG9yVTk0bXltazRIYUhrWVhKNVg1TQ?oc=5",
+   "published": "2026-12-09T15:44:52+00:00",
+   "title": "Saying goodbye to the “Big U”"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -33929,13 +33952,13 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-08T18:39:50+00:00",
-    "source": "WEAR-TV",
+    "published": "2026-12-09T15:44:52+00:00",
+    "source": "United States Coast Guard (.mil)",
     "trade": false
    },
    {
-    "published": "2026-12-09T00:17:00+00:00",
-    "source": "Yahoo",
+    "published": "2026-12-09T11:57:33+00:00",
+    "source": "Get The Coast",
     "trade": false
    }
   ],
@@ -33959,7 +33982,9 @@
    "CleanTechnica",
    "Pensacola News Journal",
    "WEAR-TV",
-   "Yahoo"
+   "Yahoo",
+   "United States Coast Guard (.mil)",
+   "Get The Coast"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -35940,14 +35965,15 @@
   "eff": 25,
   "first_seen": "2026-12-09T03:13:31+00:00",
   "headlines": [
-   "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over"
+   "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over",
+   "In 1998, *Titanic* was a box-office hit in Mexico: 28 years later, Mexico City tells its story in two very different ways in Juárez and Satélite"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T03:13:31+00:00",
+  "last_seen": "2026-12-09T15:49:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qYUNOdmF4MGZfbGdSNVpoTGN0THlZa2NVd3ZRaENmVDJRdFRyOGRSUGlwZ2JESndHYTZtTjNYaXNGNnRnSnQtQm4tQUdWT2tlUnpHekRsdDk3QjJQdkx6V0Z1cEVaQUMtQjR4bXFnb0NKMV8x?oc=5",
-   "published": "2026-12-09T02:30:00+00:00",
-   "title": "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTBzUlpyNnczdG1RbWpjU0NGXy1DWGw0NGQ3Wk51bXNsSzZsQmlWQzRJYUxneWE0bmpOWWxheG9US3RUNnc3eDZlQkphMVFRNUt3M3BhckVYUTVfWDVSb19NcTdLd1FLbktLR2tpNjRIWmEtTUs5TGk0cmZKRTlhWWdnN09wbUtBNm1IN0RSNXZDaDVlbkdmOFpPYw?oc=5",
+   "published": "2026-12-09T15:30:00+00:00",
+   "title": "In 1998, *Titanic* was a box-office hit in Mexico: 28 years later, Mexico City tells its story in two very different ways in Juárez and Satélite"
   },
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qYUNOdmF4MGZfbGdSNVpoTGN0THlZa2NVd3ZRaENmVDJRdFRyOGRSUGlwZ2JESndHYTZtTjNYaXNGNnRnSnQtQm4tQUdWT2tlUnpHekRsdDk3QjJQdkx6V0Z1cEVaQUMtQjR4bXFnb0NKMV8x?oc=5",
   "names": [
@@ -35957,14 +35983,15 @@
   "one_line": "An article discusses why James Cameron almost passed on casting Kate Winslet in Titanic.",
   "recent": [
    {
-    "published": "2026-12-09T02:30:00+00:00",
-    "source": "Parade Magazine",
+    "published": "2026-12-09T15:30:00+00:00",
+    "source": "Ciudad de México Secreta",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "Parade Magazine"
+   "Parade Magazine",
+   "Ciudad de México Secreta"
   ],
   "title": "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over",
   "topic": "Titanic casting history",
