@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 60,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1368,6 +1368,41 @@
    "story": "san-francisco-boat-capsizes-missing",
    "title": "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "thatcher-middle-school-ebike-accident",
+   "title": "Thatcher Middle School student taken to hospital following e-bike accident",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "preston-smoky-fire-displacement",
+   "title": "Two residents displaced after smoky Preston fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "aviation-midair-collision-report",
+   "title": "Failure to See and Avoid Causes Midair Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "isle-of-wight-boat-driver-alcohol-tragedy",
+   "title": "Boat driver drank 22 units of alcohol during Isle of Wight trip that ended in tragedy",
+   "us": false
   }
  ],
  "morning_sent": true,

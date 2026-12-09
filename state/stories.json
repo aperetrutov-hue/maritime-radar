@@ -2157,6 +2157,39 @@
   "topic": "Toxic tanker dumping threatens lake",
   "us": false
  },
+ "aviation-midair-collision-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T14:12:08+00:00",
+  "headlines": [
+   "Failure to See and Avoid Causes Midair Collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T14:12:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGxiTURNNEFOeEEyUFM4SkJEa0hMNmFWcEFnXzNSa2ppaUJzNE4xUGtDaXFXUVJSMVhqaFF6MWZGN2NzY0xEOFBPSWVCS3pSbzV2RDUwNV91VzNoM3EyQVJSMDgzN2VmX080RGxsVmVmSEtMZzVoSVAzV2tDVkwyZ3E0VmFiTGEyOHFqVURLS1hWamx1bHFN?oc=5",
+   "published": "2026-12-09T14:09:00+00:00",
+   "title": "Failure to See and Avoid Causes Midair Collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGxiTURNNEFOeEEyUFM4SkJEa0hMNmFWcEFnXzNSa2ppaUJzNE4xUGtDaXFXUVJSMVhqaFF6MWZGN2NzY0xEOFBPSWVCS3pSbzV2RDUwNV91VzNoM3EyQVJSMDgzN2VmX080RGxsVmVmSEtMZzVoSVAzV2tDVkwyZ3E0VmFiTGEyOHFqVURLS1hWamx1bHFN?oc=5",
+  "names": [],
+  "one_line": "An aviation safety report details the causes of a midair collision resulting from failure to see and avoid.",
+  "recent": [
+   {
+    "published": "2026-12-09T14:09:00+00:00",
+    "source": "General Aviation News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "General Aviation News"
+  ],
+  "title": "Failure to See and Avoid Causes Midair Collision",
+  "topic": "Midair collision aviation report",
+  "us": true
+ },
  "ayk-energy-danish-ferry-battery": {
   "alerted": null,
   "big_sent": false,
@@ -5167,19 +5200,19 @@
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Cargo ship carrying 6,200 tons of grain runs aground off Istanbul",
    "Cargo ship runs aground off Istanbul; rescue operation underway",
    "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul",
    "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
    "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs",
-   "Egypt confirms safety of 10 sailors after ship runs aground off Istanbul"
+   "Egypt confirms safety of 10 sailors after ship runs aground off Istanbul",
+   "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-08T20:55:54+00:00",
+  "last_seen": "2026-12-09T14:12:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdERjcTNLX1VQYjEydmdtZEVodV9IV1EzTGxrVEwxcElSQXR5UWNRTUVXU1JwekdKRW92cjBkdEhBOURXZEJUeC13T3FKemxxV2pqR19KMU82NUI4U192MW1zRzJiNFJpNzU3V0JCYUZqUU9iNnRkR0xhQlZwTW9fRDhiUHpPWkpBLVZxMzR5cjhvLU1Jc0ROZFpRQlctMC1nYjZCenJ5aE9pd3lodnpnaFVwXzZYb2g2UGZHZmRSWVBlOG1NdUZvSW52UVY?oc=5",
-   "published": "2026-12-08T13:36:15+00:00",
-   "title": "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFHalJ0TUhGQnNNZkROUjVPS0Z3WDE1c2twZEV0Wnk5YVhiUk9CeTR2ZmU0TjdLUGM3cldJWDFNeVRtSHRmN1FubWMwNktDWHNXZmpTWkFLSk4xRE5RVy1VeDR4THpORUNJOVhIMzNtcG5vTEJ1VUlZOC1iOXlMelhFaW90Q0tzbW1vdGp4eEhyWHdIVlpLRFlZUktvd1F2ZjRUODFkWVRTdVAtYUE?oc=5",
+   "published": "2026-12-08T18:43:40+00:00",
+   "title": "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
   "names": [
@@ -5187,18 +5220,7 @@
    "Nova Orion"
   ],
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:36:15+00:00",
-    "source": "Ahram Online",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T13:25:28+00:00",
-    "source": "وكالة سوا الإخبارية",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "Türkiye Today",
@@ -5234,7 +5256,8 @@
    "Loose Cannon",
    "Gulf News",
    "Ahram Online",
-   "وكالة سوا الإخبارية"
+   "وكالة سوا الإخبارية",
+   "الهيئة العامة للاستعلامات"
   ],
   "started": null,
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
@@ -5875,21 +5898,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 193,
+    "hours": 194,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
-    "ratio": 3.5,
+    "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152211
+    "views": 152212
    },
    {
     "channel": "Embrace Today",
-    "hours": 120,
+    "hours": 121,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
-    "ratio": 1.8,
+    "ratio": 1.7,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 67391
+    "views": 67524
    }
   ]
  },
@@ -9180,12 +9203,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 113,
+    "hours": 114,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
-    "ratio": 2.2,
+    "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 168033
+    "views": 168110
    }
   ]
  },
@@ -18160,6 +18183,39 @@
   ],
   "title": "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
   "topic": "hybrid construction vessel sea trials",
+  "us": false
+ },
+ "isle-of-wight-boat-driver-alcohol-tragedy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T14:12:08+00:00",
+  "headlines": [
+   "Boat driver drank 22 units of alcohol during Isle of Wight trip that ended in tragedy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T14:12:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1VIZWZSMzRGR1ZTbHV3M2JHNHY4cFltZE0zTHlhNV9tTHVKdVc0Mm9hcXRJWVcwN2lwMmQ5cnJtYjZpY3d0UG5IMHY5Z2RIV1NTQS05a2dvWW5uRG54UVRrNDdWeVp2YmNBSWFuUkxkblUwNXZnYzEyYVNkSXdHcDd6SzBMdVBvb2ZkdFZyRlhVZHlTMkhaYkE1WDVZQQ?oc=5",
+   "published": "2026-12-09T13:49:25+00:00",
+   "title": "Boat driver drank 22 units of alcohol during Isle of Wight trip that ended in tragedy"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1VIZWZSMzRGR1ZTbHV3M2JHNHY4cFltZE0zTHlhNV9tTHVKdVc0Mm9hcXRJWVcwN2lwMmQ5cnJtYjZpY3d0UG5IMHY5Z2RIV1NTQS05a2dvWW5uRG54UVRrNDdWeVp2YmNBSWFuUkxkblUwNXZnYzEyYVNkSXdHcDd6SzBMdVBvb2ZkdFZyRlhVZHlTMkhaYkE1WDVZQQ?oc=5",
+  "names": [],
+  "one_line": "A boat driver consumed excessive alcohol during an Isle of Wight trip that ended in a fatal tragedy.",
+  "recent": [
+   {
+    "published": "2026-12-09T13:49:25+00:00",
+    "source": "Isle of Wight County Press",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Isle of Wight County Press"
+  ],
+  "title": "Boat driver drank 22 units of alcohol during Isle of Wight trip that ended in tragedy",
+  "topic": "Isle of Wight boat tragedy",
   "us": false
  },
  "issf-world-cup-air-pistol": {
@@ -29035,6 +29091,41 @@
   "topic": "Poseidon icebreaking tug review",
   "us": false
  },
+ "preston-smoky-fire-displacement": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T14:12:08+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-09T14:12:08+00:00",
+  "headlines": [
+   "Two residents displaced after smoky Preston fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T14:12:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTndncHpjSGN3LVhRWVJZcUY1ZWswOC1LUEpGbFBXMXdUa1pzLTR5dDlmYmNYWkJVQUpsTDl5NENCbnJZT3BZY0NTaUNCeUdtaV9ZcTN3SW4yczlXX3lGb3FsWXRzZVdjUWk4dzNhdUZRSmZma2xjNGR5dWJscW1oX2pXbXRkcDA?oc=5",
+   "published": "2026-12-09T14:09:45+00:00",
+   "title": "Two residents displaced after smoky Preston fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTndncHpjSGN3LVhRWVJZcUY1ZWswOC1LUEpGbFBXMXdUa1pzLTR5dDlmYmNYWkJVQUpsTDl5NENCbnJZT3BZY0NTaUNCeUdtaV9ZcTN3SW4yczlXX3lGb3FsWXRzZVdjUWk4dzNhdUZRSmZma2xjNGR5dWJscW1oX2pXbXRkcDA?oc=5",
+  "names": [],
+  "one_line": "Two residents were displaced following a smoky residential fire in Preston.",
+  "recent": [
+   {
+    "published": "2026-12-09T14:09:45+00:00",
+    "source": "The Day",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Day"
+  ],
+  "title": "Two residents displaced after smoky Preston fire",
+  "topic": "Preston residential fire",
+  "us": true
+ },
  "pretoria-flooded-building-draining": {
   "alerted": null,
   "big_sent": false,
@@ -30477,12 +30568,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 185,
+    "hours": 186,
     "id": "eWvKLcIE1FY",
     "published": "2026-12-01T20:04:01+00:00",
-    "ratio": 2.9,
+    "ratio": 2.8,
     "title": "Royal Caribbean Worker Rage-Quits Over Living Conditions On Cruise Ship",
-    "views": 144543
+    "views": 144581
    }
   ]
  },
@@ -34029,12 +34120,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 39,
+    "hours": 40,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
-    "ratio": 2.3,
+    "ratio": 2.4,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 84619
+    "views": 85490
    }
   ]
  },
@@ -35762,6 +35853,33 @@
   "topic": "Ferry battery system upgrade",
   "us": false
  },
+ "thatcher-middle-school-ebike-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T14:12:08+00:00",
+  "headlines": [
+   "Thatcher Middle School student taken to hospital following e-bike accident"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T14:12:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHBJN0YtQWllVGNwUmlRaEJ2NlhCTW02SkxpR29NeWhjUWlnUldEQS1EcVNOLWpMQXA1Y2JYNno1ZmdUbWM3Nm91b3JuY0FTVU9tLTQ1cURPVEF3NkJDeFlNUjlGMmJ1bWc3TWNKRklZb3k0WHJhSDNaUDVmdWFNZzFZeXVqZi12MVFNRjBIVlZORzFUWDh0aHVEYUtXTTFQNUFHaEVSNGJBTGhOdEpzM3NIWi1VVVNQSXJWa3lUbkd3TmVKMlZteEVMbnF2M3l0cXdIYVlJM2dycFBjRDV2X0hhVkRqRF9NWnpZ?oc=5",
+   "published": "2026-12-08T17:53:00+00:00",
+   "title": "Thatcher Middle School student taken to hospital following e-bike accident"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHBJN0YtQWllVGNwUmlRaEJ2NlhCTW02SkxpR29NeWhjUWlnUldEQS1EcVNOLWpMQXA1Y2JYNno1ZmdUbWM3Nm91b3JuY0FTVU9tLTQ1cURPVEF3NkJDeFlNUjlGMmJ1bWc3TWNKRklZb3k0WHJhSDNaUDVmdWFNZzFZeXVqZi12MVFNRjBIVlZORzFUWDh0aHVEYUtXTTFQNUFHaEVSNGJBTGhOdEpzM3NIWi1VVVNQSXJWa3lUbkd3TmVKMlZteEVMbnF2M3l0cXdIYVlJM2dycFBjRDV2X0hhVkRqRF9NWnpZ?oc=5",
+  "names": [],
+  "one_line": "A Thatcher Middle School student was taken to the hospital following an e-bike accident.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Eastern Arizona Courier"
+  ],
+  "title": "Thatcher Middle School student taken to hospital following e-bike accident",
+  "topic": "E-bike school accident",
+  "us": true
+ },
  "three-rescued-sinking-boat-new-orleans": {
   "alerted": null,
   "big_sent": false,
@@ -36377,12 +36495,12 @@
   "yt": [
    {
     "channel": "Waterline Stories",
-    "hours": 190,
+    "hours": 191,
     "id": "qbm_7tXwpf4",
     "published": "2026-12-01T15:00:16+00:00",
-    "ratio": 2.5,
+    "ratio": 2.8,
     "title": "Grave Robbing Titanic's $4.7 Billion Corpse",
-    "views": 196261
+    "views": 196637
    }
   ]
  },
@@ -38607,12 +38725,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 86,
+    "hours": 87,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
-    "ratio": 6.6,
+    "ratio": 2.1,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 29353
+    "views": 29356
    }
   ]
  },
@@ -40700,12 +40818,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 95,
+    "hours": 96,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
-    "ratio": 4.5,
+    "ratio": 2.0,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 82930
+    "views": 82960
    }
   ]
  },
@@ -40734,12 +40852,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 96,
+    "hours": 97,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 13.2,
+    "ratio": 7.9,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 43462
+    "views": 43607
    }
   ]
  },
@@ -40765,19 +40883,19 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 47,
+    "hours": 48,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
-    "ratio": 5.9,
+    "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 108971
+    "views": 109721
    },
    {
     "channel": "Unreal Zone",
-    "hours": 71,
+    "hours": 72,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
-    "ratio": 1.7,
+    "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
     "views": 30925
    }
@@ -40820,30 +40938,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 191,
+    "hours": 192,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 7.4,
+    "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 138328
+    "views": 138526
    },
    {
     "channel": "Unreal Zone",
-    "hours": 143,
+    "hours": 144,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
-    "ratio": 3.5,
+    "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 65304
+    "views": 65308
    },
    {
     "channel": "Unreal Zone",
-    "hours": 118,
+    "hours": 119,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
-    "ratio": 2.2,
+    "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 40885
+    "views": 41048
    }
   ]
  },
@@ -40869,12 +40987,42 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 163,
+    "hours": 164,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
-    "ratio": 5.5,
+    "ratio": 4.3,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 262514
+    "views": 263265
+   }
+  ]
+ },
+ "yt-singapore-economic-and-maritime-growth": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T14:12:54+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-09T14:12:54+00:00",
+  "link": "https://youtu.be/sOy-tL_yB18",
+  "names": [],
+  "one_line": "An analysis of how Singapore developed into a major maritime and economic hub.",
+  "recent": [],
+  "score": 49,
+  "sources": [],
+  "title": "How Singapore Became The ONLY Developed Country In South East Asia",
+  "topic": "Singapore economic and maritime growth",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Maritime Ledger",
+    "hours": 224,
+    "id": "sOy-tL_yB18",
+    "published": "2026-11-30T05:30:14+00:00",
+    "ratio": 2.8,
+    "title": "How Singapore Became The ONLY Developed Country In South East Asia",
+    "views": 31757
    }
   ]
  },
