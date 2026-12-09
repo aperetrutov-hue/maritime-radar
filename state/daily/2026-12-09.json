@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -35,6 +35,13 @@
    "time": "2026-12-09T12:35:11+00:00",
    "title": "NYC Ferry Collision Near Staten Island Sends Passenger to Hospital",
    "topic": "NYC Ferry collision Staten Island"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
+   "story": "san-francisco-boat-capsizes-missing",
+   "time": "2026-12-09T13:52:42+00:00",
+   "title": "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says",
+   "topic": "San Francisco boat capsizes"
   }
  ],
  "blocked": [
@@ -227,6 +234,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Zelensky: Ukraine to Continue Striking Russian Military Targets in Coordination with Partners"
+  },
+  {
+   "conf": 65,
+   "reason": "Geopolitical dispute involving tankers in the Near East with potential conflict-zone security implications.",
+   "title": "Iran reacts to Qatar's tanker accusations · Near East News"
   }
  ],
  "items": [
@@ -1335,6 +1347,27 @@
    "story": "kilyos-second-cargo-ship-grounded",
    "title": "The sailors on the grounded ship were rescued, and the headman of Kilyos burst into tears.",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bloemfontein-truck-collision",
+   "title": "BREAKING: N1 Northbound Closed After Two Trucks Collide Outside Bloemfontein | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "south-uist-vehicle-fire",
+   "title": "South Uist temporary road closure following vehicle fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 missing after boat reportedly capsizes off coast of San Francisco; 1 rescued near Golden Gate Bridge, Coast Guard says",
+   "us": true
   }
  ],
  "morning_sent": true,
