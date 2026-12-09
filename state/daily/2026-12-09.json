@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -218,6 +218,20 @@
    "story": "vestas-wind-turbine-blade-break",
    "title": "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "gold-coast-unit-fire",
+   "title": "Gold Coast Streets Locked Down After Unit Fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oregon-zoo-entrance-fire",
+   "title": "Fire breaks out at Oregon Zoo entrance during ZooLights",
+   "us": true
   }
  ],
  "morning_sent": false,
