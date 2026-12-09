@@ -1,11 +1,16 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "Traffic collapse caused by ongoing Ukrainian military strikes in the Sea of Azov conflict zone.",
    "title": "Traffic at Sea of Azov Ports Has Collapsed Due to Ukrainian Strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "Ukraine conflict drone attacks and security risks to shipping",
+   "title": "Ambrey Warns of Hazard from Drifting USVs and More Ukrainian Attacks"
   }
  ],
  "items": [
@@ -119,6 +124,34 @@
    "score": 25,
    "story": "holland-america-zuiderdam-drydock-expansion",
    "title": "Holland America Line Set to Expand Popular Venue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "millionaire-hot-seat",
+   "title": "Millionaire Hot Seat | Watch + Stream for free on 10",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cityboat-electric-ferry-floated",
+   "title": "Norwegian operator Cityboat's new 50-passenger electric ferry floated out",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Stranded sailor’s simple message helps save him after 2 days off Florida coast",
    "us": true
   }
  ],

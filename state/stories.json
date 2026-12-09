@@ -7277,6 +7277,39 @@
   "topic": "Circassian shipwreck anniversary",
   "us": true
  },
+ "cityboat-electric-ferry-floated": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T23:15:20+00:00",
+  "headlines": [
+   "Norwegian operator Cityboat's new 50-passenger electric ferry floated out"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T23:15:20+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/ferry/cityboat-haugesund-electric-ferry-launch",
+   "published": "2026-12-09T22:27:50+00:00",
+   "title": "Norwegian operator Cityboat's new 50-passenger electric ferry floated out"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/ferry/cityboat-haugesund-electric-ferry-launch",
+  "names": [],
+  "one_line": "Cityboat's new 50-passenger electric ferry has been floated out in Norway.",
+  "recent": [
+   {
+    "published": "2026-12-09T22:27:50+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Norwegian operator Cityboat's new 50-passenger electric ferry floated out",
+  "topic": "Electric passenger ferry floated",
+  "us": false
+ },
  "classnk-aip-bulk-carrier": {
   "alerted": null,
   "big_sent": false,
@@ -22126,6 +22159,39 @@
   "topic": "Miles Davis centenary exhibition",
   "us": false
  },
+ "millionaire-hot-seat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T23:15:20+00:00",
+  "headlines": [
+   "Millionaire Hot Seat | Watch + Stream for free on 10"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T23:15:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0weDdWdFZVN1ZFOTd1ME8wbGpnb0p4NE9OUUs4dmVqb2pHeEFJWjktTUo2X09wa0o5RUwwYTF2eDdqVmFCc05sT3phMV84UllUbzVTdXVEd3NSSV9TZ0otNENrajJxSmlp?oc=5",
+   "published": "2026-12-09T20:38:00+00:00",
+   "title": "Millionaire Hot Seat | Watch + Stream for free on 10"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0weDdWdFZVN1ZFOTd1ME8wbGpnb0p4NE9OUUs4dmVqb2pHeEFJWjktTUo2X09wa0o5RUwwYTF2eDdqVmFCc05sT3phMV84UllUbzVTdXVEd3NSSV9TZ0otNENrajJxSmlp?oc=5",
+  "names": [],
+  "one_line": "Television show streaming update.",
+  "recent": [
+   {
+    "published": "2026-12-09T20:38:00+00:00",
+    "source": "10.com.au",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "10.com.au"
+  ],
+  "title": "Millionaire Hot Seat | Watch + Stream for free on 10",
+  "topic": "Television game show",
+  "us": false
+ },
  "minister-wants-eventin-moved": {
   "alerted": null,
   "big_sent": false,
@@ -22448,20 +22514,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Steering system failure led to CT-based cruise crash in Louisiana, report says",
    "Cause of astonishing Mississippi River riverboat crash revealed",
    "Faulty Steering Component Caused Tanker's Collision With New Orleans Paddlewheeler, Federal Report Finds",
    "Electrical issue led to New Orleans riverboat disaster, NTSB report says",
    "NTSB report cites equipment issues as cause of tanker, riverboat crash on Mississippi River",
-   "NTSB issues preliminary findings on tanker's crash into riverboat"
+   "NTSB issues preliminary findings on tanker's crash into riverboat",
+   "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T22:55:54+00:00",
+  "last_seen": "2026-12-09T23:15:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlZEX00tZlUwZDczZ05JOEp6bTFiTWM2YlZ1UUVEeDNUb2FJZ3ZaeFBONWQ1bi1hZk9IMmtiOHBSYkVnZENPQnJrODlCTnZHWHdEZUdIeWYzM2RLR1JKYkdMTzBSTV9ZMDRTMFc5b2RIbE11WDZPaHlaQ0RiMk9XYzNseFN4N0VhbWlNOXVoZUpydmNMbndKZjlidFYzQVFhalhVUXJ3QTlEWGRDZ0dScUNxSQ?oc=5",
-   "published": "2026-12-09T22:30:37+00:00",
-   "title": "NTSB issues preliminary findings on tanker's crash into riverboat"
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNR0xWQ1J2a3EtcjkxV2VuQnZNSkhEeDNES3lXWXQtSUJ0Y2JrYTNjRThWVUtnU3VVcG9mSXlpanotWVFqdkl4S1cwVlRnb25GQ3FTa1VENldDSG9zb2NMT0Q5WGczRnBoYlJjRDNidUpIRE8yZGRrNW9Ic3lBZEppMUVhSXpkdm9NZll3RmtJX3owYWFBOVE4RVRpakV3ZmZlekJrZnJnZ3hYU05rYkVXVFhqTUFadHI4MWJvc2lJVkxfU0Q4MXBvYnYwV2FXSkI0NWZNWElWZmFieFpab1VFM0ZsZGwteUVWRWxnSGpkRFpJb2V1dl9ZQW9IS2YtTzgyd2RkWDFLVm1vc3RXSzk0cUdjRnhjeHhpNGN5a1RmTXF6bzh3ajQ0QVQ1RHJhejRqel9yOUQ0RG5wa2R6Uy1KS0JJdw?oc=5",
+   "published": "2026-12-09T23:04:15+00:00",
+   "title": "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22471,11 +22537,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T17:01:41+00:00",
-    "source": "WCTI",
-    "trade": false
-   },
    {
     "published": "2026-12-09T17:01:50+00:00",
     "source": "WOAI",
@@ -22570,6 +22631,11 @@
     "published": "2026-12-09T22:30:37+00:00",
     "source": "Seatrade Cruise News",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T23:04:15+00:00",
+    "source": "wwltv.com",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22601,7 +22667,8 @@
    "Chron",
    "FOX 13 Tampa Bay",
    "LiveNOW from FOX",
-   "Seatrade Cruise News"
+   "Seatrade Cruise News",
+   "wwltv.com"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -33895,19 +33962,19 @@
   "eff": 85,
   "first_seen": "2026-12-07T07:26:59+00:00",
   "headlines": [
-   "PHOTO — Florida: U.S. Coast Guard Rescues Sailor with ‘HELP’ Sign Who Drifted for Two Days",
    "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West",
    "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West",
    "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
    "Makeshift ‘SOS’ sign and orange flag save sailor adrift 2 days near Key West",
-   "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message"
+   "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message",
+   "Stranded sailor’s simple message helps save him after 2 days off Florida coast"
   ],
   "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-09T13:04:09+00:00",
+  "last_seen": "2026-12-09T23:15:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0FrYXBid0U3aEgzbkRsaTRtMVN1NWRmUXIzYnpPdTA4ejgwSEU3MHdNUDJFYVdEWEFrM1U2UFZhVmF4SFczUU5WQTdBdFluVXJfZ1JmcjkxN09pVmQ0cVQxaFpNZUlPNmRNV1FtVnV1MENIcEtndjd1TlgzY1dUZEREU3h6RE1VY1M5SVNTcXNzSWJQWFdMT1RXd0RGb01Dak85TGIyOGVPbFdaTUtYQU9PR0PSAcgBQVVfeXFMUENZaG94OHJxLUdnUkd2VnR3Mkp6M256SENoQTE3X0hUMzZTWkx1LXA2Zk1RemdheHEwOHpLUlVicC05SkJQdXVSR0lyemtpdHBURDZPUmZhbk80M1BLX0NHX3pRMzFXbE9ORzRld0MxdVhpYjYwbVZZVTA0bkd3YnJOOUlJdTFmMGZ0VFIwYW1fNlRwQjBTMm8xMlBTOXowYmJVT3NfRU9YdDB0Zjl4SzlRNHFyX2JzdGlDdUgxZC1PU18xRnFITmg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYk5pa0hnWXpYTGhMZjROYVdzSGJ2dk1pRkw3dU5vQ2pTckZoeEZUV2pBeEs4Y1l4eWRvT1ZJb0kzNzZVN3l0T2tiTjc4NmFwOF91emZNYnVDNjhTdkRyWEQ2dGRCOXNUX2dTdVRqcTJiekJaV0tIRzZLa2t5Ul9xQnRHMVNQd2o1OW9xSFVuV3NTTVNxSTJiQmlUTzA4LUpoOXJlQ2hCVlBLNmd0MVdjb2VGeGltNzVVOHJSQXdfMFFQUQ?oc=5",
    "published": "2026-12-09T13:00:00+00:00",
-   "title": "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message"
+   "title": "Stranded sailor’s simple message helps save him after 2 days off Florida coast"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlNTN0d2X1N1c2xfYUpGV0U5Wnc2ZG1ueUk0aThDT1lwMTJtNUNDczYtZEJrTnlrSlYwWGFwellIT1RlNmtnRFNOa0dWRXN2TDFMT3V6ZmFHOWxGM0tjWEVYRFMyc1FhMGRMOUxZSkR4UkFOVWltVUgzNDVIT285UXp1aVcyeUdzSmRYbnVZWG80eHhMaHFCdWxqQi1QY2N2MmE0eHFCdGxiNXdSeHfSAbYBQVVfeXFMT0p6RE0yYXd5M0JJczBzNVMxR3FWUWI3U05oYWJYSE1icHU4aTFiTk5yZk5kMklCS3dLN1BENEFxSlNqejBuWXYtNUpXckRjWjJlT0xVa2Z4ckdNalpKUHQ3a3pSY2N4Um02SGNiNVdyV241eFpCejNUVTRrZGdIQWZoOFRXRjA2VVVJVE5scTlhVF9jVlZudkhFemZfSnNJSEFEOUpHeFVoZjk4Q21yNU80UlBCS1E?oc=5",
   "names": [],
@@ -33916,6 +33983,11 @@
    {
     "published": "2026-12-09T13:00:00+00:00",
     "source": "AL.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T13:00:00+00:00",
+    "source": "OregonLive.com",
     "trade": false
    }
   ],
@@ -33929,7 +34001,8 @@
    "DVIDS",
    "NDTV",
    "AccuWeather",
-   "AL.com"
+   "AL.com",
+   "OregonLive.com"
   ],
   "title": "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
   "topic": "Stranded sailor rescued off Key West",
@@ -37423,40 +37496,6 @@
   "title": "Lessons learned: Unsecured fishing equipment results in crew injury",
   "topic": "Unsecured fishing equipment injury",
   "us": false
- },
- "ups-pokemon-card-theft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-02T22:58:36+00:00",
-  "headlines": [
-   "UPS worker charged for Pokémon card theft"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T22:58:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM05Zb0Q1NHNjT1NLOFl1UUJIRm1BOUJFVWotbnBEVzFZOVl5QWpfejJUVFEtc2d6M0JBeFJfS0hkRUdNMFVrX2VmblFqaUkzYnhzcFlUVE5jQUVRLVlxSy1JU29xb2lfNG1VZS1uMlR2WWtNOGhXSjVxWEcxYlZwYU54RWl1My1wWjhLZkRkTXJ1cE9S?oc=5",
-   "published": "2026-12-02T20:40:34+00:00",
-   "title": "UPS worker charged for Pokémon card theft"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM05Zb0Q1NHNjT1NLOFl1UUJIRm1BOUJFVWotbnBEVzFZOVl5QWpfejJUVFEtc2d6M0JBeFJfS0hkRUdNMFVrX2VmblFqaUkzYnhzcFlUVE5jQUVRLVlxSy1JU29xb2lfNG1VZS1uMlR2WWtNOGhXSjVxWEcxYlZwYU54RWl1My1wWjhLZkRkTXJ1cE9S?oc=5",
-  "names": [],
-  "one_line": "A UPS worker was charged with stealing Pokémon cards.",
-  "recent": [
-   {
-    "published": "2026-12-02T20:40:34+00:00",
-    "source": "WSAW",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WSAW"
-  ],
-  "title": "UPS worker charged for Pokémon card theft",
-  "topic": "UPS worker Pokémon card theft",
-  "us": true
  },
  "us-191-rollover-dui": {
   "alerted": null,
