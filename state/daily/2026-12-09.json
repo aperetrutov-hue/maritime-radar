@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -105,6 +105,11 @@
    "conf": 95,
    "reason": "U.S. Treasury sanctions targeting a Russian-led network evading sanctions on Iranian oil sales, tied to geopolitical conflict and shadow fleet activities.",
    "title": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on an LNG tanker linked to regional geopolitical conflict involving Iran.",
+   "title": "Qatar urges UN to act over Iran's attack on LNG tanker off Oman"
   }
  ],
  "items": [
@@ -729,6 +734,48 @@
    "score": 5,
    "story": "bc-dog-sanctuary-fire",
    "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "floodwaters-car-rescue",
+   "title": "2 people and dog rescued from car swept away by floodwaters",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tempe-house-fire-rescue",
+   "title": "ASU students run into burning Tempe home to save neighbors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard seizes more than $144M worth of cocaine in drug operation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "vessel-review-equinox-fisheries",
+   "title": "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "vessel-review-fortuna-felicitas-tankers",
+   "title": "VESSEL REVIEW | Fortuna & Felicitas – Dutch operator deploys new bunker tankers on inland waters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "vessel-review-castor-german-navy",
+   "title": "VESSEL REVIEW | Castor – German Navy commissions SWATH personnel transfer boat",
    "us": false
   }
  ],
