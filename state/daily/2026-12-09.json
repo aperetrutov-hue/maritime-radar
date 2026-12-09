@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1327,6 +1327,13 @@
    "score": 30,
    "story": "tanker-jin-hui-leaves-sweden",
    "title": "The tanker Jin Hui is allowed to leave Sweden",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "kilyos-second-cargo-ship-grounded",
+   "title": "The sailors on the grounded ship were rescued, and the headman of Kilyos burst into tears.",
    "us": false
   }
  ],
