@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -75,6 +75,26 @@
    "conf": 90,
    "reason": "Sanctions linked to Iranian oil shadow network",
    "title": "US sanctions four Greek brokers ‘linked to Iranian oil network’"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Another Sinokor vessel hit in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "attack on an LNG tanker in a Middle East conflict zone",
+   "title": "Q-Max LNG tanker hit in Arabian Gulf"
+  },
+  {
+   "conf": 95,
+   "reason": "military attack on a cargo ship in an active conflict zone",
+   "title": "Cargo RoRo attacked in Black Sea"
+  },
+  {
+   "conf": 85,
+   "reason": "modification of war-linked economic sanctions",
+   "title": "US lifts sanctions on eight Iran-linked tankers"
   }
  ],
  "items": [
@@ -616,8 +636,29 @@
    "story": "mein-schiff-repairs",
    "title": "Mein Schiff will return for further repairs in March 2027",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "russian-vessels-drifting-sea-ice",
+   "title": "Russian vessels drifting in sea ice north of Russia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "uscg-icebreaker-healy-engine-assessment",
+   "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
