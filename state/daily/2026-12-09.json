@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -110,6 +110,11 @@
    "conf": 90,
    "reason": "Attack on an LNG tanker linked to regional geopolitical conflict involving Iran.",
    "title": "Qatar urges UN to act over Iran's attack on LNG tanker off Oman"
+  },
+  {
+   "conf": 90,
+   "reason": "An oil tanker was struck by a mine off the coast of Iran, claimed by the Iranian Revolutionary Guard amidst regional conflict.",
+   "title": "Oil tanker struck mine and caught fire off Khasab, Iran's Revolutionary Guard claims"
   }
  ],
  "items": [
@@ -847,6 +852,13 @@
    "story": "panama-canal-water-scarcity",
    "title": "So far, so good for Panama Canal but 2027 drought risk remains",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "guwahati-brahmaputra-tourism-potential",
+   "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?",
+   "us": false
   }
  ],
  "morning_sent": true,
