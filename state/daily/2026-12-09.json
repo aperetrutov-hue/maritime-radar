@@ -1,5 +1,5 @@
 {
- "ai_calls": 114,
+ "ai_calls": 116,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2045,6 +2045,27 @@
    "score": 65,
    "story": "nyc-ferry-staten-island-collision",
    "title": "NYC ferry carrying Staten Island commuters collides with tug boat near St. George",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "palm-harbor-tanker-crash",
+   "title": "Man killed in crash with fuel tanker on northbound U.S. 19 in Palm Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "The state prepares to salvage the stranded tanker «Kairos» near Sozopol by itself",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uscg-usv-surveillance-demo",
+   "title": "Defence firm to demo USVs for US Coast Guard surveillance",
    "us": true
   }
  ],
