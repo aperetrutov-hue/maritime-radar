@@ -1,5 +1,5 @@
 {
- "ai_calls": 120,
+ "ai_calls": 121,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -306,6 +306,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Gulf Markets Fall After Continued Houthi Attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker seized for violating Western sanctions lists",
+   "title": "Sweden Releases Suspicious Tanker Seized in May"
+  },
+  {
+   "conf": 85,
+   "reason": "Profits generated during the Iran conflict",
+   "title": "Tanker Owners Invest Profits From Iran Conflict Into Conventional Fossil Fuel Vessels"
   }
  ],
  "items": [
@@ -2099,6 +2109,48 @@
    "score": 20,
    "story": "transcend-cruises-culinary-partner",
    "title": "Transcend Cruises Adds LAMH Experiences as Culinary Partner for 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "airbus-training-centre-belfast",
+   "title": "Airbus opens a new training center at its Belfast plant for the wings of the A220",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "antigua-welcomes-msc-world-europa",
+   "title": "Antigua and Barbuda welcomes MSC World Europa for inaugural visit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uluburun-shipwreck-cargo",
+   "title": "Uluburun Shipwreck Cargo: Ten Tons of Copper, One of Tin, and a Route Still in Debate",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "brooklyn-subway-attack-death",
+   "title": "Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
    "us": true
   }
  ],
