@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 86,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1634,6 +1634,90 @@
    "score": 20,
    "story": "titanic-casting-james-cameron",
    "title": "In 1998, *Titanic* was a box-office hit in Mexico: 28 years later, Mexico City tells its story in two very different ways in Juárez and Satélite",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "superyachts-st-barts-new-year",
+   "title": "Billionaires Bring Superyacht Fleet to St. Barts for New Year's, With Rentals Reaching $3 Million a Week",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "3 boaters missing after capsizing west of Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "cobb-county-fatal-crashes",
+   "title": "Two fatal crashes claim lives in Cobb County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "captain-cigarette-smuggling-charges",
+   "title": "Captain Faces Charges in NIS 8M Cigarette Smuggling Case",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Passenger Vanishes After Leaving Ship At Caribbean Port, Police Say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise passenger missing after stop at Caribbean port, police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 90,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "35-Year-Old Cruise Passenger Now Missing for 4 Days as Police Continue to Ask for Help",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "montauk-yacht-mystery-lawsuit",
+   "title": "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America Cancels Multiple Stops On U.S. Cruise After Ship Gets Stuck On An Amazon Sandbar For 24 Hours",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "carmel-beach-shark-attack",
+   "title": "Video shows bodyboarder attacked by possible great white shark at Carmel Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "plane-crash-investigation",
+   "title": "Report finds issues in Mötley Crüe singer’s jet went undetected before death crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "sea-watch-libya-med-rescue",
+   "title": "Sea-Watch accuses Libyan authorities of violence amid multiple rescue operations in Mediterranean",
    "us": false
   }
  ],
