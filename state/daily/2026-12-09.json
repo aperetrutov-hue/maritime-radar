@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 26,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -566,6 +566,27 @@
    "score": 35,
    "story": "vasa-warship-divers-discovery",
    "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lonavala-land-dispute-homicide",
+   "title": "Grandfather Accused of Killing Grandson in Lonavala Over Land Dispute Dies at Sassoon Hospital",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "3 boaters missing after vessel capsizes west of Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "capo-teulada-migrant-boat-intercepted",
+   "title": "A small boat intercepted at Capo Teulada, with 10 Algerian migrants disembarking in Cagliari.",
    "us": false
   }
  ],
