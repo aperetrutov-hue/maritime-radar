@@ -104,6 +104,33 @@
   "topic": "ABC7 Bay Area news",
   "us": true
  },
+ "abeokuta-lagos-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-09T05:19:08+00:00",
+  "headlines": [
+   "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T05:19:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlNGaTdyb1gwSTZZeVJoMXl0N0pCN3BhT0tmRF9wRlBFVXBaVjBCYUxCRmpWV0J3WWE5SEsydk1wUWlnTUE3dDljTFM0NTBMTTBOVDAzT01lSklDVnFwV1FTOGd5UjZSRFRfSlhBLXptYzN2bWxvRlN0bXRsMmgybFl3czJSZjhwcEc3TFJR?oc=5",
+   "published": "2026-12-08T11:11:00+00:00",
+   "title": "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlNGaTdyb1gwSTZZeVJoMXl0N0pCN3BhT0tmRF9wRlBFVXBaVjBCYUxCRmpWV0J3WWE5SEsydk1wUWlnTUE3dDljTFM0NTBMTTBOVDAzT01lSklDVnFwV1FTOGd5UjZSRFRfSlhBLXptYzN2bWxvRlN0bXRsMmgybFl3czJSZjhwcEc3TFJR?oc=5",
+  "names": [],
+  "one_line": "Five people were killed and three injured in a brake failure truck crash on the Abeokuta-Lagos Expressway.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "Head Topics"
+  ],
+  "title": "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway",
+  "topic": "Truck brake failure crash",
+  "us": false
+ },
  "abudhabi-racket-club-medals": {
   "alerted": null,
   "big_sent": false,
@@ -13421,7 +13448,7 @@
   "alerted": "2026-12-08T11:05:02+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-08T19:19:24+00:00",
+  "brk_at": "2026-12-09T05:19:08+00:00",
   "brk_score": 78,
   "eff": 74,
   "first_seen": "2026-12-07T17:27:25+00:00",
@@ -13429,22 +13456,23 @@
    "Boston 25 News. . #WATCH: A boat exploded Monday morning after breaking free from its mooring during a storm and running aground in Fairhaven.",
    "Battery-Electric Boat Explodes After Grounding off Fairhaven",
    "Storm winds send Fairhaven boat ashore before explosion",
-   "WATCH: Boat explodes in Massachusetts after breaking free from mooring"
+   "WATCH: Boat explodes in Massachusetts after breaking free from mooring",
+   "Beached boat explodes twice in Massachusetts after saltwater reaches batteries"
   ],
   "hot": "fairhaven-boat-explosion-storm",
-  "last_seen": "2026-12-08T19:19:24+00:00",
+  "last_seen": "2026-12-09T05:19:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJd9IBpwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJdw?oc=5",
-   "published": "2026-12-08T11:50:33+00:00",
-   "title": "WATCH: Boat explodes in Massachusetts after breaking free from mooring"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1hmblVEa2NydlUwamh0S2dGQ1lyNHJiVVlaN2FrSTVnTHBsclg0RnFXUGhlY2w2SHRtamUyYlV6ZG5sQ2VSMTUwV0xJRnY0N3NnbkxLTGJmd2d0RWFka1FYc25xazJveGYyUlM4eFdUOVRMUHM2cGNseTZoNU1FdzVCUi1oV05PX211QXg4ZWYyb3ZXOUt6cWVsQlZ6LWFMN2I3M1FNS0FSMndEa19mdlZHMXF6RlRoTnc2MlNvczFXMmlvQ0owcnEzOA?oc=5",
+   "published": "2026-12-09T02:37:40+00:00",
+   "title": "Beached boat explodes twice in Massachusetts after saltwater reaches batteries"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJd9IBpwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJdw?oc=5",
   "names": [],
   "one_line": "A boat exploded in Massachusetts after breaking free from its mooring.",
   "recent": [
    {
-    "published": "2026-12-08T11:50:33+00:00",
-    "source": "KLFY.com",
+    "published": "2026-12-09T02:37:40+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -22454,6 +22482,39 @@
   ],
   "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief",
   "topic": "Lindsay Clancy appeal brief",
+  "us": true
+ },
+ "literary-guild-library-donation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T05:19:08+00:00",
+  "headlines": [
+   "Literary guild donates $20,000 to library"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T05:19:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHlISzAySG5mSUZQUzlRLVJ1Vm0yeGlUcElDQTl3MFhCUUNDM0YyV1pTSEFEVUh1VE9STkZ5bmtLclBwUWE0RTFoZXNGVjBiWUlxZFFJbUN3NDg5OGpSQk9lelpLcVJ0OGZsX2FKQWNLeGNhQVpUYjZBWUU0U0J2MFJ3Y2tVMndDVl9SNnJlYjJyY2NDLVVtd2taQjBVTnlGOERZVy01V2lXcVBneDFkRkN4SFN0MVluVjRfUllWel9fMS1kTVFOcllyeVZMM0E?oc=5",
+   "published": "2026-12-09T05:00:00+00:00",
+   "title": "Literary guild donates $20,000 to library"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHlISzAySG5mSUZQUzlRLVJ1Vm0yeGlUcElDQTl3MFhCUUNDM0YyV1pTSEFEVUh1VE9STkZ5bmtLclBwUWE0RTFoZXNGVjBiWUlxZFFJbUN3NDg5OGpSQk9lelpLcVJ0OGZsX2FKQWNLeGNhQVpUYjZBWUU0U0J2MFJ3Y2tVMndDVl9SNnJlYjJyY2NDLVVtd2taQjBVTnlGOERZVy01V2lXcVBneDFkRkN4SFN0MVluVjRfUllWel9fMS1kTVFOcllyeVZMM0E?oc=5",
+  "names": [],
+  "one_line": "A literary guild donated $20,000 to a local library.",
+  "recent": [
+   {
+    "published": "2026-12-09T05:00:00+00:00",
+    "source": "The Brunswick News",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Brunswick News"
+  ],
+  "title": "Literary guild donates $20,000 to library",
+  "topic": "Library donation",
   "us": true
  },
  "live-oak-solo-plane-crash": {
@@ -31654,6 +31715,39 @@
   ],
   "title": "PSA Singapore and MOL Commence Operations at Joint Venture Ro-Ro Terminal",
   "topic": "Singapore Ro-Ro terminal operations",
+  "us": false
+ },
+ "pune-station-expansion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T05:19:08+00:00",
+  "headlines": [
+   "Pune Station Expansion: Platforms 11, 12 in Final Stage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T05:19:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGI0UUxnaUMzNElid1BwRDBfRFhpUkRxWnpOOWlKTXNVaC1Pc3MwRGEzZFJIS0FNdU1JZkNxLV8tWHFacm85cG1mTlQ0QXdyWjRac3pUR2lFMTFqb2lDaXFEN0hIdV9yazBwSEZxMmE3OHItUXd3OFdpNENpakJaVHJzLUN0eUZHSGc?oc=5",
+   "published": "2026-12-09T05:02:38+00:00",
+   "title": "Pune Station Expansion: Platforms 11, 12 in Final Stage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGI0UUxnaUMzNElid1BwRDBfRFhpUkRxWnpOOWlKTXNVaC1Pc3MwRGEzZFJIS0FNdU1JZkNxLV8tWHFacm85cG1mTlQ0QXdyWjRac3pUR2lFMTFqb2lDaXFEN0hIdV9yazBwSEZxMmE3OHItUXd3OFdpNENpakJaVHJzLUN0eUZHSGc?oc=5",
+  "names": [],
+  "one_line": "Pune station expansion enters its final stage.",
+  "recent": [
+   {
+    "published": "2026-12-09T05:02:38+00:00",
+    "source": "Pune Mirror",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Pune Mirror"
+  ],
+  "title": "Pune Station Expansion: Platforms 11, 12 in Final Stage",
+  "topic": "Pune Station Expansion",
   "us": false
  },
  "pune-tanker-stadium-collision": {

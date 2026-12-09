@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -478,6 +478,34 @@
    "story": "deep-sea-creature-filmmakers-discovery",
    "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pune-station-expansion",
+   "title": "Pune Station Expansion: Platforms 11, 12 in Final Stage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "abeokuta-lagos-truck-crash",
+   "title": "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "fairhaven-boat-explosion-storm",
+   "title": "Beached boat explodes twice in Massachusetts after saltwater reaches batteries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "literary-guild-library-donation",
+   "title": "Literary guild donates $20,000 to library",
+   "us": true
   }
  ],
  "morning_sent": false,
