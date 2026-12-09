@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 77,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1564,6 +1564,20 @@
    "score": 85,
    "story": "capsized-diesel-tanker-cartagena",
    "title": "An 8,267-ton tanker upside down in a Spanish port still holds about 2.1 million gallons of diesel, and salvors have to pump every drop out with the hull still capsized before tugboats and winches can try to roll it back onto its keel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Three boaters missing after vessel capsizes off SF coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "us": true
   }
  ],

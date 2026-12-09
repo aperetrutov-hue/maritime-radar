@@ -3576,40 +3576,6 @@
   "topic": "Bob Giles Inace superyacht",
   "us": true
  },
- "bodrum-cruise-port-2026-stats": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Bodrum Cruise Port records 125 cruise ship calls and 128,005 passengers in 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17006-bodrum-cruise-port-records-125-cruise-ship-calls",
-   "published": "2026-12-02T15:11:41+00:00",
-   "title": "Bodrum Cruise Port records 125 cruise ship calls and 128,005 passengers in 2026"
-  },
-  "link": "https://www.cruisemapper.com/news/17006-bodrum-cruise-port-records-125-cruise-ship-calls",
-  "names": [],
-  "one_line": "Bodrum Cruise Port reports its total cruise calls and passenger numbers for the year 2026.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:11:41+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Bodrum Cruise Port records 125 cruise ship calls and 128,005 passengers in 2026",
-  "topic": "Bodrum cruise port traffic",
-  "us": false
- },
  "bonners-ferry-hometown-holidays": {
   "alerted": null,
   "big_sent": false,
@@ -4120,42 +4086,6 @@
   ],
   "title": "Britannia P&I Club: Fatal electrocution exposes gaps in onboard electrical safety",
   "topic": "fatal onboard electrical safety",
-  "us": false
- },
- "british-sub-tanker-collision-gibraltar": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T15:16:12+00:00",
-  "brk_score": 75,
-  "eff": 14,
-  "first_seen": "2026-12-02T15:16:12+00:00",
-  "headlines": [
-   "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:16:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
-   "published": "2026-12-02T05:15:17+00:00",
-   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
-  "names": [],
-  "one_line": "A British nuclear submarine collided with a tanker near Gibraltar.",
-  "recent": [
-   {
-    "published": "2026-12-02T05:15:17+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
-  "topic": "Nuclear submarine collides with tanker",
   "us": false
  },
  "broadway-bridge-body-recovery": {
@@ -7787,25 +7717,25 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-08T20:55:54+00:00",
+  "brk_at": "2026-12-09T15:20:01+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "57-Year-Old Crew Member Airlifted From Cunard Ship Near Puerto Rico",
    "Coast Guard Airlifts Cruise Crew Member Near Puerto Rico",
    "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico",
    "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico",
    "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico",
-   "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico"
+   "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
+   "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-09T12:35:11+00:00",
+  "last_seen": "2026-12-09T15:20:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlRIcmd1emN2M056NElsQ2RuMkZMYXo0T2FnMWdLRkQxcHEwaklwcU5qZkYxVmhmZ29PbENqU3RuWmZlRVg5MzBQS18zMGdpbGpCeFlyLWczaV9PalBkNktOLTBVU0VvYmd4c1F1cHZzenZKX1BkWFZHTkdFZVlXQTJuajZGQm9PTDJkR0hTX285ZkE?oc=5",
-   "published": "2026-12-09T10:49:00+00:00",
-   "title": "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico"
+   "link": "https://www.cruisemapper.com/news/17032-uscg-medevacs-queen-elizabeth-crew-near-puerto-rico",
+   "published": "2026-12-09T15:20:01+00:00",
+   "title": "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7818,6 +7748,11 @@
     "published": "2026-12-09T10:49:00+00:00",
     "source": "Crew Center",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T15:20:01+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
   "score": 85,
@@ -7833,7 +7768,8 @@
    "Cruise Fever",
    "Demokratis.co.id",
    "bsinews.id",
-   "Crew Center"
+   "Crew Center",
+   "CruiseMapper cruise news"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -9601,44 +9537,6 @@
   "topic": "Cruise ship Oscar meaning",
   "us": true
  },
- "cruise-ship-outdoor-skating-rink": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Cruise Line Introduces Outdoor Christmas Skating Rink on 3,400-Passenger Ship",
-   "AIDA Adds Ice Rink to Two Ships for Winter"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/aida-adds-ice-rink-to-two-ships-for-winter/",
-   "published": "2026-12-02T14:13:50+00:00",
-   "title": "AIDA Adds Ice Rink to Two Ships for Winter"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2NxWlItMDRuVTA5anZNYnNoZXV5MndQOEt6Y3BvSGI1SEdxMzFlSk95OFZLbUxRTFduSnprR2ZkbmJhVEQ4eFJFRHJLekRHaXZiYWY4ODRKX1V0WVRodVFnN19tZC1WVGdMUXBIbGN0b2J2ZklrTnEybEpZSUN6bDNQMDItZEZPVHBuT1dqY1VqMTNuTjkyOEptbndUenAwQnpF?oc=5",
-  "names": [
-   "AIDAnova"
-  ],
-  "one_line": "A cruise line has introduced an outdoor Christmas skating rink on one of its large passenger ships.",
-  "recent": [
-   {
-    "published": "2026-12-02T14:13:50+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Fever",
-   "Cruise Industry News"
-  ],
-  "title": "Cruise Line Introduces Outdoor Christmas Skating Rink on 3,400-Passenger Ship",
-  "topic": "Cruise ship Christmas skating rink",
-  "us": true
- },
  "cruise-ship-stopping-distance": {
   "alerted": null,
   "big_sent": false,
@@ -10542,45 +10440,6 @@
   ],
   "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark",
   "topic": "Delta Queen inspection funding",
-  "us": true
- },
- "derecktor-usace-survey-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Derecktor Begins Construction of Chartwell-Designed USACE Survey Vessel",
-   "Derecktor begins construction of 75-foot survey vessel for Army Corps"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://professionalmariner.com/derecktor-begins-construction-of-75-foot-survey-vessel-for-army-corps/",
-   "published": "2026-12-02T14:52:49+00:00",
-   "title": "Derecktor begins construction of 75-foot survey vessel for Army Corps"
-  },
-  "link": "https://professionalmariner.com/derecktor-begins-construction-of-75-foot-survey-vessel-for-army-corps/",
-  "names": [
-   "Derecktor Shipyards",
-   "USACE"
-  ],
-  "one_line": "Derecktor Shipyards begins construction on a new hydrographic survey vessel for the US Army Corps of Engineers.",
-  "recent": [
-   {
-    "published": "2026-12-02T14:52:49+00:00",
-    "source": "Professional Mariner",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "The Maritime Executive",
-   "Professional Mariner"
-  ],
-  "title": "Derecktor begins construction of 75-foot survey vessel for Army Corps",
-  "topic": "Derecktor USACE survey vessel",
   "us": true
  },
  "dht-acquires-vlcc-newbuildings": {
@@ -11652,34 +11511,6 @@
   "topic": "Tanker highway crash",
   "us": true
  },
- "edinburgh-flat-block-demolition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Edinburgh flat block completely demolished months after roof 'consumed' by flames"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXFNZ0hydlVXa2F0SXZBejAzbmhJQnphYVNrc3ZNcHM4d2FGS1VrRjlDeUR5UGltSEpVaENkY1BSangxbGV3ZHc4cnVmVkFXR3hwOHlmVzlwRUJIWjFpUUJJYUZJcXFVYVhNcy1mVnJ2YmNDcXZtQUlRY2lJcC1JQ09KNFV4LWpmWVo4N0hUdWxleUFtNkdkYm1GN3pSaEhiNmlOYnhB?oc=5",
-   "published": "2026-12-01T14:43:00+00:00",
-   "title": "Edinburgh flat block completely demolished months after roof 'consumed' by flames"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXFNZ0hydlVXa2F0SXZBejAzbmhJQnphYVNrc3ZNcHM4d2FGS1VrRjlDeUR5UGltSEpVaENkY1BSangxbGV3ZHc4cnVmVkFXR3hwOHlmVzlwRUJIWjFpUUJJYUZJcXFVYVhNcy1mVnJ2YmNDcXZtQUlRY2lJcC1JQ09KNFV4LWpmWVo4N0hUdWxleUFtNkdkYm1GN3pSaEhiNmlOYnhB?oc=5",
-  "names": [],
-  "one_line": "An Edinburgh apartment block is demolished months after a devastating fire.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Edinburgh Live"
-  ],
-  "title": "Edinburgh flat block completely demolished months after roof 'consumed' by flames",
-  "topic": "Edinburgh fire damaged building demolition",
-  "us": false
- },
  "edmonton-teen-fatal-pedestrian-collision": {
   "alerted": null,
   "big_sent": false,
@@ -12596,45 +12427,6 @@
   ],
   "title": "VESSEL REVIEW | Falcon – Graven Barges Services adds inland chemical bunker tanker to fleet",
   "topic": "Falcon inland chemical bunker tanker",
-  "us": false
- },
- "fatal-tanker-crash-uk": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "FAMILY TRIBUTES Tributes to Swindon father Callum Woodward, 33, following fatal A3102 tanker crash",
-   "Parents pay heartbreaking tribute to dad killed in horror fuel tanker crash",
-   "Fundraiser launched after dad with 'heart of gold' killed in fuel-tanker crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkJoNFM5NmtWN2Z1bXhfOE9oMEpJSjlfcDNhcWZJZEFtOHktcGJ0S0RmMXBJVDZidGhiQU80ZjRSaTJvVm9RbmpCZkpxU3BEMFc3Und4NUpxR3VIaklWaTdTQmx1cFhRTE9ndHJFV2wtUlc1ZzYtTnRFRk9SMGhlTnA1b3dpeUNUSDRySkhabkR5V1psNGVEWGxoZUZLVjQzVlowTg?oc=5",
-   "published": "2026-12-02T13:59:00+00:00",
-   "title": "Fundraiser launched after dad with 'heart of gold' killed in fuel-tanker crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkJoNFM5NmtWN2Z1bXhfOE9oMEpJSjlfcDNhcWZJZEFtOHktcGJ0S0RmMXBJVDZidGhiQU80ZjRSaTJvVm9RbmpCZkpxU3BEMFc3Und4NUpxR3VIaklWaTdTQmx1cFhRTE9ndHJFV2wtUlc1ZzYtTnRFRk9SMGhlTnA1b3dpeUNUSDRySkhabkR5V1psNGVEWGxoZUZLVjQzVlowTg?oc=5",
-  "names": [
-   "Callum Woodward"
-  ],
-  "one_line": "A fundraiser is launched following a fatal road crash involving a fuel tanker.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:59:00+00:00",
-    "source": "Swindon Advertiser",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "UKNIP",
-   "Swindon Advertiser"
-  ],
-  "title": "Fundraiser launched after dad with 'heart of gold' killed in fuel-tanker crash",
-  "topic": "Fatal tanker crash tribute",
   "us": false
  },
  "ferrari-hypersail-development": {
@@ -15906,42 +15698,6 @@
   "topic": "Europa 2 atrium redesign",
   "us": false
  },
- "harare-mutare-road-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Three Die in Harare-Mutare Road crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OVWxxV1lDdUNVcnljdVVzWDM0cnBsZGtRZkRHWjMtcFpyQnAxQ1E0RXJ4elRORV9BOHY1OTdQVGwxNXVHVG90QkEwZ0xuZlZmczQ0Y3VRMjM4bkpYZUtSTG80bE5pc0szTUd4MExsYw?oc=5",
-   "published": "2026-12-02T12:58:33+00:00",
-   "title": "Three Die in Harare-Mutare Road crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OVWxxV1lDdUNVcnljdVVzWDM0cnBsZGtRZkRHWjMtcFpyQnAxQ1E0RXJ4elRORV9BOHY1OTdQVGwxNXVHVG90QkEwZ0xuZlZmczQ0Y3VRMjM4bkpYZUtSTG80bE5pc0szTUd4MExsYw?oc=5",
-  "names": [],
-  "one_line": "Three people die in a severe road traffic crash along the Harare-Mutare route.",
-  "recent": [
-   {
-    "published": "2026-12-02T12:58:33+00:00",
-    "source": "263Chat",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "263Chat"
-  ],
-  "title": "Three Die in Harare-Mutare Road crash",
-  "topic": "Harare Mutare highway crash",
-  "us": false
- },
  "harbor-police-chief-riverboat-rescue-honor": {
   "alerted": null,
   "big_sent": false,
@@ -17723,47 +17479,6 @@
   "topic": "I-55 semitrailer crash",
   "us": true
  },
- "iberian-orcas-new-calves": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Three new calves offer hope for critically endangered Iberian orcas",
-   "Three new orca calves born in the Strait of Gibraltar this year"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHVyeG5UY2J4OHVYemkyRUdYeGtGa01VVjN0WUFQS0JsTElVNHlidkFKdVF6WU90S0h5eDc4YTFDYmoycVBJcEZnMEI0cnlqWm1zOW9xVmZVQXJTSDRGZkFYM3c4OVlJcXNpVHpzSl82NGsyRlh4NkhoNmItazFRRE5ZY2hSNm55OHdSSGx0WHMxbEVMM0hRMzdUeFQyRTIx?oc=5",
-   "published": "2026-12-02T15:01:46+00:00",
-   "title": "Three new calves offer hope for critically endangered Iberian orcas"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHVyeG5UY2J4OHVYemkyRUdYeGtGa01VVjN0WUFQS0JsTElVNHlidkFKdVF6WU90S0h5eDc4YTFDYmoycVBJcEZnMEI0cnlqWm1zOW9xVmZVQXJTSDRGZkFYM3c4OVlJcXNpVHpzSl82NGsyRlh4NkhoNmItazFRRE5ZY2hSNm55OHdSSGx0WHMxbEVMM0hRMzdUeFQyRTIx?oc=5",
-  "names": [],
-  "one_line": "The birth of three new orca calves offers fresh hope for the critically endangered Iberian population.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:01:46+00:00",
-    "source": "DIVE Magazine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T14:41:00+00:00",
-    "source": "Olive Press News Spain",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "DIVE Magazine",
-   "Olive Press News Spain"
-  ],
-  "title": "Three new calves offer hope for critically endangered Iberian orcas",
-  "topic": "Endangered Iberian orca calves born",
-  "us": false
- },
  "ibiza-voyage-recorder-beacon": {
   "alerted": null,
   "big_sent": false,
@@ -19166,42 +18881,6 @@
   ],
   "title": "K Line joint venture names final two LNG carriers in 12-ship series for QatarEnergy",
   "topic": "LNG carriers for QatarEnergy",
-  "us": false
- },
- "kairos-sailors-evacuation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T15:16:12+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-02T15:16:12+00:00",
-  "headlines": [
-   "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:16:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3JldGppS3lGRWhuVTVzVG43dDhORmd2YXBTOWVBTElwMFZncFVjT2QzbzNuVEg2YUlXY0JQQUt6VkZTSzdZQ3RyZ0dTQU1JQkZIZ3AwYkxURDUxNUxZQ3p4WHYwWGhNWVQ2SEtqOEpjTWpPY2pfWG03OFRjTkxXZTB3VWlYTFFYWWgxNUdaZkl3WjVQc2R6SGN1dDlzTUVDSHhwdEtmbTlnQVgxQ0wzVg?oc=5",
-   "published": "2026-12-02T13:26:00+00:00",
-   "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3JldGppS3lGRWhuVTVzVG43dDhORmd2YXBTOWVBTElwMFZncFVjT2QzbzNuVEg2YUlXY0JQQUt6VkZTSzdZQ3RyZ0dTQU1JQkZIZ3AwYkxURDUxNUxZQ3p4WHYwWGhNWVQ2SEtqOEpjTWpPY2pfWG03OFRjTkxXZTB3VWlYTFFYWWgxNUdaZkl3WjVQc2R6SGN1dDlzTUVDSHhwdEtmbTlnQVgxQ0wzVg?oc=5",
-  "names": [],
-  "one_line": "Preparations are underway to evacuate two sailors from the vessel Kairos.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:26:00+00:00",
-    "source": "Fakti.bg",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Fakti.bg"
-  ],
-  "title": "Preparations Underway to Evacuate Two Sailors from the Kairos – OVERVIEW ᐉ News from Fakti.bg",
-  "topic": "Sailors evacuation from vessel Kairos",
   "us": false
  },
  "kairos-tanker-grounding-sozopol": {
@@ -21104,45 +20783,6 @@
   "topic": "Robbery suspect arrest",
   "us": true
  },
- "lummi-island-ferry-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
-  "brk_score": 55,
-  "eff": -6,
-  "first_seen": "2026-12-02T13:45:16+00:00",
-  "headlines": [
-   "Watch Lummi Island Ferry crew help put out boat fire (Video)",
-   "Ferry crew helps fight boat fire, rescue crew",
-   "More than just a ride: Lummi Island Ferry responds to boat fire near Lane Spit"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zaHRTRjVjejhiQmJQQS1fd2RrREswRlZ1ajNkQjNpQTJPNXBfcDcwNlM3OVF5dUcxS1g0TWhOdnkzdk9jUG52bkY0YWRCbW1WYjUtQlNUcXlmcG5RQVpnYkxxX1owUXdqYzdzTFFTTG9VSjTSAXNBVV95cUxQYVd1X2RwbEVNekNjaUZYdTlSRFRYYV9FQTRxdldZZklFeHZXLU9oVUlRdGVrWTVNSHBYQXlXblN3bWRqUndtSnNlQ293T0ZlQUxXRi1JbDc4WHR0Um5kdnJzd2NvbGhHallIaVBtMWhQQzJz?oc=5",
-   "published": "2026-12-02T13:35:00+00:00",
-   "title": "More than just a ride: Lummi Island Ferry responds to boat fire near Lane Spit"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xYjE0cTNpZjZaTDVrRGRqUElyUlI1ZHU4T0tNVU9HY0h6Z2NVQzE0S2VEdnFxX3U4TTZwaVZRUUdyakhxN0M3RnlTdmpEUTAyb3RsYzdLX21MMG1WcjAwcndRaVB2VEZpVXV0OA?oc=5",
-  "names": [],
-  "one_line": "The Lummi Island Ferry crew helped put out a boat fire and participated in a rescue.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:35:00+00:00",
-    "source": "Bellingham Herald",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Bellingham Herald",
-   "KING5.com"
-  ],
-  "title": "Watch Lummi Island Ferry crew help put out boat fire (Video)",
-  "topic": "Lummi Island ferry boat fire rescue",
-  "us": true
- },
  "luxury-cruise-ship-southampton-return": {
   "alerted": null,
   "big_sent": false,
@@ -21414,34 +21054,6 @@
   "topic": "Crew members rescued at sea",
   "us": false
  },
- "man-charged-vehicular-homicide-i80": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Man charged with vehicular homicide for I-80 crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzEtZ2s5akxRZjIyUzdBMEFfUnN3c1AyOC1rR3BjcEFVUzBPck5aM3NXVzI2LV9KMjJ5OUJMZHIyU3MxZElsaFM1ZDRLb0RQVG84akVQY1lHTHFkVFVMZWtLc2FvWm5oU3o4RE5tQ2dOWWhqZ05yUW5UTTBlTXo0U3M4bWx0ZWNRLWVoOGdzYlp1Tm9Lb013dGk3d18yUXY1WjlVdWxB?oc=5",
-   "published": "2026-12-01T22:17:19+00:00",
-   "title": "Man charged with vehicular homicide for I-80 crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzEtZ2s5akxRZjIyUzdBMEFfUnN3c1AyOC1rR3BjcEFVUzBPck5aM3NXVzI2LV9KMjJ5OUJMZHIyU3MxZElsaFM1ZDRLb0RQVG84akVQY1lHTHFkVFVMZWtLc2FvWm5oU3o4RE5tQ2dOWWhqZ05yUW5UTTBlTXo0U3M4bWx0ZWNRLWVoOGdzYlp1Tm9Lb013dGk3d18yUXY1WjlVdWxB?oc=5",
-  "names": [],
-  "one_line": "A man is charged with vehicular homicide following a crash on Interstate 80.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man charged with vehicular homicide for I-80 crash",
-  "topic": "Vehicular homicide highway crash charge",
-  "us": true
- },
  "man-city-vs-barcelona-lineup": {
   "alerted": null,
   "big_sent": false,
@@ -21545,78 +21157,6 @@
   ],
   "title": "Man 18 in intensive care after van crash weeks before Christmas",
   "topic": "Van crash injury",
-  "us": false
- },
- "man-pleads-for-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T15:11:41+00:00",
-  "brk_score": 50,
-  "eff": -11,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "‘Hurry, save my boat!’: Man pleads for help as flames engulf vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQlZKRnhNanZUc1NVV2k4WU9VMkdJNjhQWmdqclBPR1JSeUVBUzBUU2taazZxNUk0QXRBbGhiejdyLWdYN191ajRHV0pQTlVKbVp4QXpoWm0zdmRmSVM4STUzRXRIdVdHQnZFbmFoQkUxMnZIa2R6cXVpTng5bmJiX1pVZklaUFJMa2RfaUp3TXZXaEhaV1hhODFpd0pjY3VVWFd3djgxTzd1VktmSTdmQWRHMUNqWDFPRm5yRndOR1k1alNwU01tU3J1cXNtRW90?oc=5",
-   "published": "2026-12-02T09:07:01+00:00",
-   "title": "‘Hurry, save my boat!’: Man pleads for help as flames engulf vessel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQlZKRnhNanZUc1NVV2k4WU9VMkdJNjhQWmdqclBPR1JSeUVBUzBUU2taazZxNUk0QXRBbGhiejdyLWdYN191ajRHV0pQTlVKbVp4QXpoWm0zdmRmSVM4STUzRXRIdVdHQnZFbmFoQkUxMnZIa2R6cXVpTng5bmJiX1pVZklaUFJMa2RfaUp3TXZXaEhaV1hhODFpd0pjY3VVWFd3djgxTzd1VktmSTdmQWRHMUNqWDFPRm5yRndOR1k1alNwU01tU3J1cXNtRW90?oc=5",
-  "names": [],
-  "one_line": "A boat owner pleads for help as flames engulf and destroy his vessel.",
-  "recent": [
-   {
-    "published": "2026-12-02T09:07:01+00:00",
-    "source": "NZ Herald",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "NZ Herald"
-  ],
-  "title": "‘Hurry, save my boat!’: Man pleads for help as flames engulf vessel",
-  "topic": "Boat fire engulfs vessel",
-  "us": false
- },
- "mangaluru-cruise-season-start": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Mangaluru Welcomes First Cruise Ship Of 2026-27 Season, Silver Muse Arrives With 375 Passengers (WATCH)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLTRwV2RWcmxCNjczVlpoRkZSYkVXR0tUckk0Tl8zWE51SHNEUHE3WXpYNWRCSXNsMkcxNzZKd1k3TjIxZnZqemFlWTh5RU1oYlY4Tmp4bzZVdldMOHItREozOGpnQVItQnlNUVlaYkFRd0xaTjcySnk4RFNGQUtudXNjVEVvcWVVNHBncGZON1YyMmdRQ0ZWTF90cTlxSWJaYjBRVnhEOVhhR2JhcHhwMEp2dnRMOFVQZ2lValJZby01bTJuOHR5N0R0QkxPTVdpTWRpQnJSSUdoTUhY0gHiAUFVX3lxTE8zbkRDdjZyNUlYVUNJM1ZHY1JkM0p3Q3ZmZkdNeHJvaWFMVG9BNF96YU5zTm5zOGwwbm54STUyXzBSWExnR0gzS2M1TFdYcVFRVEJacnpyeGlUTFp5QktCbnFtQnJJMzFMRnNXUHJzc0VGRmJCbTdrMXpOSTc2NWVHSV81YVVmaS1oSGdIX2YtcUlCMkRSS25VekhqaVhpaHNoakdGTm5qZmVNTmp1RVBqaDBBYzFkY3dMd2FIOGNvTy15MW0zM3FtSlNaalZPMFQ2eFN1Z1M1eFVVcU9LdWtYQVE?oc=5",
-   "published": "2026-12-02T15:01:20+00:00",
-   "title": "Mangaluru Welcomes First Cruise Ship Of 2026-27 Season, Silver Muse Arrives With 375 Passengers (WATCH)"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLTRwV2RWcmxCNjczVlpoRkZSYkVXR0tUckk0Tl8zWE51SHNEUHE3WXpYNWRCSXNsMkcxNzZKd1k3TjIxZnZqemFlWTh5RU1oYlY4Tmp4bzZVdldMOHItREozOGpnQVItQnlNUVlaYkFRd0xaTjcySnk4RFNGQUtudXNjVEVvcWVVNHBncGZON1YyMmdRQ0ZWTF90cTlxSWJaYjBRVnhEOVhhR2JhcHhwMEp2dnRMOFVQZ2lValJZby01bTJuOHR5N0R0QkxPTVdpTWRpQnJSSUdoTUhY0gHiAUFVX3lxTE8zbkRDdjZyNUlYVUNJM1ZHY1JkM0p3Q3ZmZkdNeHJvaWFMVG9BNF96YU5zTm5zOGwwbm54STUyXzBSWExnR0gzS2M1TFdYcVFRVEJacnpyeGlUTFp5QktCbnFtQnJJMzFMRnNXUHJzc0VGRmJCbTdrMXpOSTc2NWVHSV81YVVmaS1oSGdIX2YtcUlCMkRSS25VekhqaVhpaHNoakdGTm5qZmVNTmp1RVBqaDBBYzFkY3dMd2FIOGNvTy15MW0zM3FtSlNaalZPMFQ2eFN1Z1M1eFVVcU9LdWtYQVE?oc=5",
-  "names": [
-   "Silver Muse"
-  ],
-  "one_line": "Mangaluru welcomes the first cruise ship of the 2026-27 season as Silver Muse arrives with hundreds of passengers.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:01:20+00:00",
-    "source": "Asianet Newsable",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Asianet Newsable"
-  ],
-  "title": "Mangaluru Welcomes First Cruise Ship Of 2026-27 Season, Silver Muse Arrives With 375 Passengers (WATCH)",
-  "topic": "Silver Muse arrives in Mangaluru",
   "us": false
  },
  "manly-ferry-graveyard": {
@@ -25878,46 +25418,6 @@
   "topic": "Norwegian Getaway terminal change",
   "us": true
  },
- "norwegian-sun-voyage-cancelled": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -11,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
-   "NCL cancels the Norwegian Sun's final voyage",
-   "NCL-Norwegian Cruise Line cancels Norwegian Sun’s farewell voyage to Dubai"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17005-norwegian-cruise-line-cancels-norwegian-sun-farewell-voyage",
-   "published": "2026-12-02T15:11:41+00:00",
-   "title": "NCL-Norwegian Cruise Line cancels Norwegian Sun’s farewell voyage to Dubai"
-  },
-  "link": "https://www.cruisehive.com/norwegian-sun-farewell-voyage-cancelled-over-safety-concerns/225686",
-  "names": [
-   "Norwegian Sun"
-  ],
-  "one_line": "Norwegian Cruise Line cancelled the final farewell voyage of the Norwegian Sun due to safety concerns.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:11:41+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Cruise Hive",
-   "Travel Weekly",
-   "CruiseMapper cruise news"
-  ],
-  "title": "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
-  "topic": "Norwegian Sun voyage cancelled",
-  "us": true
- },
  "norwegian-yacht-tragedy-diver-death": {
   "alerted": null,
   "big_sent": false,
@@ -29952,40 +29452,6 @@
   "topic": "ReCAAP reports armed robbery incidents",
   "us": false
  },
- "recaap-armed-robbery-report-nov-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "ReCAAP ISC: One incident of armed robbery 24-30 November"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0pxSnAwVzVSYTZWMW9vVDhDSllLSmRQNjlxZzhhaUNYUXpMcHdTdGdTU3ZhZnBISEt3eFVXRy1aS05WUDRkX0Y4MlpNU3RXSEFNYkdKTVNaMzJkRm1lR2YyX0VrMEY4QlBtS3JNZkc4Rl9Mb0Q2ZnhMS3F0MHBKcXBPOXYydw?oc=5",
-   "published": "2026-12-02T08:33:04+00:00",
-   "title": "ReCAAP ISC: One incident of armed robbery 24-30 November"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0pxSnAwVzVSYTZWMW9vVDhDSllLSmRQNjlxZzhhaUNYUXpMcHdTdGdTU3ZhZnBISEt3eFVXRy1aS05WUDRkX0Y4MlpNU3RXSEFNYkdKTVNaMzJkRm1lR2YyX0VrMEY4QlBtS3JNZkc4Rl9Mb0Q2ZnhMS3F0MHBKcXBPOXYydw?oc=5",
-  "names": [],
-  "one_line": "ReCAAP ISC reports one incident of armed robbery against ships between November 24 and 30.",
-  "recent": [
-   {
-    "published": "2026-12-02T08:33:04+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "ReCAAP ISC: One incident of armed robbery 24-30 November",
-  "topic": "ReCAAP weekly robbery report",
-  "us": false
- },
  "reconcraft-shipbuilding-expansion-oregon": {
   "alerted": null,
   "big_sent": false,
@@ -31618,6 +31084,41 @@
   ],
   "title": "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor",
   "topic": "San Francisco 1915 fair history",
+  "us": true
+ },
+ "san-francisco-boat-capsizes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T15:20:01+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-09T15:20:01+00:00",
+  "headlines": [
+   "Three boaters missing after vessel capsizes off SF coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T15:20:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQdIBngFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQQ?oc=5",
+   "published": "2026-12-09T05:52:46+00:00",
+   "title": "Three boaters missing after vessel capsizes off SF coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQdIBngFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQQ?oc=5",
+  "names": [],
+  "one_line": "Three boaters are missing after a vessel capsized off the San Francisco coast.",
+  "recent": [
+   {
+    "published": "2026-12-09T05:52:46+00:00",
+    "source": "KRON4",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "KRON4"
+  ],
+  "title": "Three boaters missing after vessel capsizes off SF coast",
+  "topic": "San Francisco boat capsizes",
   "us": true
  },
  "san-francisco-boat-capsizes-missing": {
@@ -36427,40 +35928,6 @@
   ],
   "title": "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over",
   "topic": "Titanic casting history",
-  "us": true
- },
- "titanic-crew-lobster-chowder-pcp": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-02T15:11:41+00:00",
-  "headlines": [
-   "Someone Spiked the Titanic Crew’s Lobster Chowder with PCP in 1996, and Police Never Found Out Who"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T15:11:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVNzRHBfR1N5V05DOW9KWS1aUFhTVU03OEVjU1cwOVdiTUtJUERrNTVfTTZTWHB0SjhaaktwbUYxcDhOcFhFR25WSTJaYnFYaTNfenQ3YVota3FDT1pWRmlZeFV4OWZMQldYOW9memdIQjBxYlRpQ3Q1aUhEQ2FyYllCeHplN2s5dWFZYk5Sa2hvX19QM0tCbHRaZ1Yyck85d25HSDM0UVY3enVZRDNPSGJOb0FwOE5OS3ZxR19oMzE?oc=5",
-   "published": "2026-12-02T13:45:50+00:00",
-   "title": "Someone Spiked the Titanic Crew’s Lobster Chowder with PCP in 1996, and Police Never Found Out Who"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVNzRHBfR1N5V05DOW9KWS1aUFhTVU03OEVjU1cwOVdiTUtJUERrNTVfTTZTWHB0SjhaaktwbUYxcDhOcFhFR25WSTJaYnFYaTNfenQ3YVota3FDT1pWRmlZeFV4OWZMQldYOW9memdIQjBxYlRpQ3Q1aUhEQ2FyYllCeHplN2s5dWFZYk5Sa2hvX19QM0tCbHRaZ1Yyck85d25HSDM0UVY3enVZRDNPSGJOb0FwOE5OS3ZxR19oMzE?oc=5",
-  "names": [],
-  "one_line": "An unsolved 1996 mystery reveals how Titanic exhibition crew members had their lobster chowder spiked with PCP.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:45:50+00:00",
-    "source": "Creepy Catalog",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Creepy Catalog"
-  ],
-  "title": "Someone Spiked the Titanic Crew’s Lobster Chowder with PCP in 1996, and Police Never Found Out Who",
-  "topic": "Titanic exhibition crew chowder spiking",
   "us": true
  },
  "titanic-door-prop-auction": {
