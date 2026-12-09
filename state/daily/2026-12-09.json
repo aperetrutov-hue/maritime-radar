@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 18,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -381,6 +381,48 @@
    "score": 28,
    "story": "panama-canal-water-scarcity",
    "title": "Panama Canal to further cut Neo-Panamax locks draught",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "plane-crash-investigation",
+   "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-casting-james-cameron",
+   "title": "Why James Cameron Almost Passed on Kate Winslet for 'Titanic'—And the Bold Move That Won Him Over",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "tanker-news-roundup-december",
+   "title": "Tanker News Roundup | December 9 – UK dual-fuel newbuild, Turkish chemical carrier launch and more",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "orcas-island-lighted-boat-parade",
+   "title": "December 13: Lighted Boat Parade – Orcas Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "santa-ship-sails-orcas",
+   "title": "December 12: Santa Ship sails to Orcas, Lopez and outer islands",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "west-knox-county-diesel-spill",
+   "title": "Lane closures to be in place for days after crash causes 3,000-gallon diesel spill in West Knox County",
    "us": true
   }
  ],
