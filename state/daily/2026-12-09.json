@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -777,6 +777,48 @@
    "story": "vessel-review-castor-german-navy",
    "title": "VESSEL REVIEW | Castor – German Navy commissions SWATH personnel transfer boat",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sunderland-star-performance",
+   "title": "Unsung Sunderland star needs 'special mention' after best moment of his difficult spell",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ocracoke-south-dock-dredging",
+   "title": "Final permit in hand, dredging set for Wednesday at Ocracoke-South Dock channel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "osha-down-east-wreathmaker-investigation",
+   "title": "OSHA investigates Down East wreathmaker after three workers die of respiratory illnesses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "shenhai-hydrogen-energy-1-trials",
+   "title": "\"Shenhai Hydrogen Energy 1\" Towed into Position Semi-Submersible Offshore Hydrogen Production Platform Enters Sea Trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aroya-cruises-new-year-option",
+   "title": "AROYA Cruises Offers 4-Night New Year Option From Alexandria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "macys-titanic-exhibition-herald-square",
+   "title": "US' Macy's to debut Titanic exhibition at Herald Square in 2027",
+   "us": true
   }
  ],
  "morning_sent": true,
