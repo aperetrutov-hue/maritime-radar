@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -430,6 +430,27 @@
    "score": 45,
    "story": "turkey-cargo-ship-grounded-storm",
    "title": "Latest situation on the grounded ship! The governorship announced: Intervention is not possible due to the storm.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "plane-crash-investigation",
+   "title": "NTSB reveals what caused fatal crash of Mötley Crüe singer Vince Neil’s jet in Scottsdale",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Firefighter father of two dies after falling from Royal Caribbean ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "teen-charged-fatal-crash-stv",
+   "title": "New Accident Video Reconstruction Disputes Claims Agape Gospel Band Driver Caused Fatal Crash",
    "us": false
   }
  ],
