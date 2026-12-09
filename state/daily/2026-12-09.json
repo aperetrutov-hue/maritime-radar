@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 50,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1306,6 +1306,27 @@
    "score": 62,
    "story": "cargo-ship-grounded-turkey-rescue",
    "title": "This is how those stranded on the ship in Sarıyer were rescued.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sailing-eastern-seaboard-backgammon",
+   "title": "Sailing up the Eastern Seaboard with a Backgammon Whiz Kid",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "plane-crash-investigation",
+   "title": "NTSB Identifies Cause of Vince Neil Jet Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tanker-jin-hui-leaves-sweden",
+   "title": "The tanker Jin Hui is allowed to leave Sweden",
    "us": false
   }
  ],
