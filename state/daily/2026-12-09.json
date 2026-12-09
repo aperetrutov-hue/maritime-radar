@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1274,6 +1274,20 @@
    "story": "duke-dumont-titanic-slipways-concert",
    "title": "Duke Dumont to headline Emerge 2027 Friday at Titanic Slipways, Belfast",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "macon-road-fatal-halloween-motorcycle-crash",
+   "title": "Motorcycle Crash Stalls Traffic on Avent Ferry Road Near Athens Drive High School in Raleigh",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "stranded-sailor-help-sign-key-west",
+   "title": "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message",
+   "us": true
   }
  ],
  "morning_sent": true,
