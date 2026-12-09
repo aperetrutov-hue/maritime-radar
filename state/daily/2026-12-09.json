@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -95,6 +95,11 @@
    "conf": 85,
    "reason": "modification of war-linked economic sanctions",
    "title": "US lifts sanctions on eight Iran-linked tankers"
+  },
+  {
+   "conf": 100,
+   "reason": "Involves a veteran of the 1965 India-Pakistan war",
+   "title": "CRPF steps in to aid 91-year-old hero, who braved enemy fire in 1965 India-Pak war | India News"
   }
  ],
  "items": [
@@ -671,6 +676,13 @@
    "story": "ai-platform-underwater-communication",
    "title": "AI platform to advance underwater communication",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Westland Drive closed after tanker truck crash near I‑40",
+   "us": true
   }
  ],
  "morning_sent": true,
