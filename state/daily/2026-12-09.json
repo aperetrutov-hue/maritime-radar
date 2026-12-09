@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -14,6 +14,13 @@
    "time": "2026-12-08T23:30:49+00:00",
    "title": "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued",
    "topic": "Cargo ship grounded in Sarıyer"
+  },
+  {
+   "link": "https://maritime-executive.com/article/bridge-over-paraguay-river-seriously-damaged-in-barge-strike",
+   "story": "paraguay-river-bridge-barge-strike",
+   "time": "2026-12-09T01:17:15+00:00",
+   "title": "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
+   "topic": "Paraguay River bridge barge strike"
   }
  ],
  "blocked": [
@@ -231,6 +238,48 @@
    "score": 15,
    "story": "oregon-zoo-entrance-fire",
    "title": "Fire breaks out at Oregon Zoo entrance during ZooLights",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wamena-unrest-evacuation",
+   "title": "More than 3,600 evacuated from Wamena after unrest in Indonesia's Papua",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lake-powell-water-levels",
+   "title": "Lake Powell Gains 23 Feet but Remains Far From Recovery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cruise-ship-oscar-meaning",
+   "title": "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ransomware-attacks-shipping-ports-surge",
+   "title": "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "paraguay-river-bridge-barge-strike",
+   "title": "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "massachusetts-pedestrian-collisions",
+   "title": "Two women killed in separate pedestrian collisions in Massachusetts",
    "us": true
   }
  ],
