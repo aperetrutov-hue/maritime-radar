@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 41,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1033,6 +1033,13 @@
    "story": "sellafield-floating-platform-retrievals",
    "title": "Sellafield Deploys Floating Platform to Keep Waste Retrievals Going at Magnox Storage Pond",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 82,
+   "story": "monterey-boat-capsizes-missing",
+   "title": "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
+   "us": true
   }
  ],
  "morning_sent": true,
