@@ -15011,9 +15011,9 @@
  },
  "golden-gate-bridge-vessel-capsizes": {
   "alerted": "2026-12-09T06:36:32+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T07:34:29+00:00",
+  "brk_at": "2026-12-09T15:29:42+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
@@ -15022,14 +15022,15 @@
    "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
    "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
    "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
-   "Search launched for three missing boaters west of Golden Gate Bridge"
+   "Search launched for three missing boaters west of Golden Gate Bridge",
+   "3 boaters missing after capsizing near Golden Gate"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-09T07:34:29+00:00",
+  "last_seen": "2026-12-09T15:29:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVkzV2FabnVILXdIMG5mczZpb1NMMHFpNGFuSUNuV2FsejluLTQ3MUZaQ2RROERIWDQ3dmxUQkNHdW1jbjhicEh0bXNXZ2oweXJEYlJac2tjR1VMUmdyLVFKbmJ5NWNmU0VqbG5FMTlqMHowbXFXNU9RbXBwUFFXMDJWNFFEV0NWXzFIdGxvTXlnekHSAZgBQVVfeXFMTUVORXpJeW9tSmQ2TVdudXUwZ2toRTM1LXNmak8xWXRxa3FCU01tUWRfR3phOHRMclIzTEcyM0pyblhGMXNobUNvdWQzUVE1ck5kclM0d2puRC00Y0pYa2FPaEozZ0FEbVFVa0Y4ajBGX2ZaOS1ySFV0aTR4UE5uTENsWUdTWU1HNW9Yc0hKWnhzN2lGcFEwSzA?oc=5",
-   "published": "2026-12-09T07:21:57+00:00",
-   "title": "Search launched for three missing boaters west of Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORVpNdmlJVm9OdUdkVzBHemlSM2FOcmptOWxKSDRNbkxRYUxxRmN1SkExeWJDX1RYVVZyaEhBV2ZRN2VKaW8zT0xiNnhLV1h5TXFCQ01zSUNRT184UVNCZngzcnVfb3pwTGM1YmZOcWYxQ2puaGtydGwyM1BxMXFSZkVn?oc=5",
+   "published": "2026-12-09T15:18:13+00:00",
+   "title": "3 boaters missing after capsizing near Golden Gate"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
@@ -15059,6 +15060,11 @@
     "published": "2026-12-09T07:21:57+00:00",
     "source": "upi",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T15:18:13+00:00",
+    "source": "The San Francisco Standard",
+    "trade": false
    }
   ],
   "score": 95,
@@ -15066,7 +15072,8 @@
    "CBS News",
    "ABC7 Bay Area",
    "SFGATE",
-   "upi"
+   "upi",
+   "The San Francisco Standard"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -18098,6 +18105,39 @@
   ],
   "title": "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes",
   "topic": "Evening news briefing",
+  "us": false
+ },
+ "isa-gto-100-yacht-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T15:29:42+00:00",
+  "headlines": [
+   "ISA GTO 100 Yacht Combines Speed & Waterline Living"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T15:29:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5scTVMV1N2X3QybEJ5MWlFeV9hTnlxSFdtV2swaEprbFd2VnpJbWFadG9ET2dHMk0wZUhfZ1kzT2ZEcGk4anEwTzN5SmJLVHJmTDhTUHdET3RQSzJldjBTNndR?oc=5",
+   "published": "2026-12-09T15:05:52+00:00",
+   "title": "ISA GTO 100 Yacht Combines Speed & Waterline Living"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5scTVMV1N2X3QybEJ5MWlFeV9hTnlxSFdtV2swaEprbFd2VnpJbWFadG9ET2dHMk0wZUhfZ1kzT2ZEcGk4anEwTzN5SmJLVHJmTDhTUHdET3RQSzJldjBTNndR?oc=5",
+  "names": [],
+  "one_line": "A new luxury yacht design combining speed and waterline living has been revealed.",
+  "recent": [
+   {
+    "published": "2026-12-09T15:05:52+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Megayacht News"
+  ],
+  "title": "ISA GTO 100 Yacht Combines Speed & Waterline Living",
+  "topic": "ISA GTO 100 yacht",
   "us": false
  },
  "island-evolution-sea-trials": {

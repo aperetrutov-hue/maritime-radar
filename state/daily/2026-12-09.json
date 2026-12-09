@@ -1,5 +1,5 @@
 {
- "ai_calls": 77,
+ "ai_calls": 78,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1579,6 +1579,20 @@
    "story": "coast-guard-medevac-cruise-ship",
    "title": "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "3 boaters missing after capsizing near Golden Gate",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "isa-gto-100-yacht-launch",
+   "title": "ISA GTO 100 Yacht Combines Speed & Waterline Living",
+   "us": false
   }
  ],
  "morning_sent": true,
