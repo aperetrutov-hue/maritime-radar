@@ -725,40 +725,6 @@
   "topic": "Storm shelters in Alabama",
   "us": true
  },
- "albany-cruise-calls-december": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "Albany Cruise Calls: Noordam Dec. 8, Azamara Pursuit Cancelled"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXk2aERRMGkwQk1lMjJHOGZJTng0cGN0TjlRNzc5bmFQQlZ5VzZnSDJKOFJoRk0xd05pYnhQYXZHZjZCaEl2R3FiWC1NQ2RSWnZka29DMVpYdkR6UWF3ZUhKMTdocUhVZ3gwa0diYWw1VEltVDRkVVFpOVRoa29GM0lXTUZrbjNqVENkZw?oc=5",
-   "published": "2026-12-02T21:10:06+00:00",
-   "title": "Albany Cruise Calls: Noordam Dec. 8, Azamara Pursuit Cancelled"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXk2aERRMGkwQk1lMjJHOGZJTng0cGN0TjlRNzc5bmFQQlZ5VzZnSDJKOFJoRk0xd05pYnhQYXZHZjZCaEl2R3FiWC1NQ2RSWnZka29DMVpYdkR6UWF3ZUhKMTdocUhVZ3gwa0diYWw1VEltVDRkVVFpOVRoa29GM0lXTUZrbjNqVENkZw?oc=5",
-  "names": [],
-  "one_line": "Noordam schedules a December port call while Azamara Pursuit cancels.",
-  "recent": [
-   {
-    "published": "2026-12-02T21:10:06+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Albany Cruise Calls: Noordam Dec. 8, Azamara Pursuit Cancelled",
-  "topic": "Albany cruise ship calls",
-  "us": true
- },
  "algerian-migrants-capo-teulada": {
   "alerted": null,
   "big_sent": false,
@@ -8506,40 +8472,6 @@
   "topic": "Connor Barwin team dinner",
   "us": true
  },
- "conroe-titanic-survivor-portrait": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "Conroe artist to unveil Titanic survivor portrait at Dec. 10 event"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aS1tMEgzektjaFN1M1VTRDA5QWwtWWV6Q1J2MlpNRXhuRHZGTk5jU0RNUXMteTBWNHVKckw5ZzJ1TVlMZjVaalRYVkZKNnB2LVlXVU41dk5HS0RwdEhpQllrQUZibGJUSXA2ckx30gFzQVVfeXFMTzBvSmpVN1l6OGx2SUhWZV83VXB4Q2FYN2p6Q3oyeVBIdERpQmJlWnczTXFTYm12SFdOTGVZcUk3R25XeUp2RkxZSlR5dHFLTnZBZkJnd1B4VnZaOVNwdWF5WF9hVlhqQVhhSjdsM25UWkFnUQ?oc=5",
-   "published": "2026-12-02T21:00:18+00:00",
-   "title": "Conroe artist to unveil Titanic survivor portrait at Dec. 10 event"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aS1tMEgzektjaFN1M1VTRDA5QWwtWWV6Q1J2MlpNRXhuRHZGTk5jU0RNUXMteTBWNHVKckw5ZzJ1TVlMZjVaalRYVkZKNnB2LVlXVU41dk5HS0RwdEhpQllrQUZibGJUSXA2ckx30gFzQVVfeXFMTzBvSmpVN1l6OGx2SUhWZV83VXB4Q2FYN2p6Q3oyeVBIdERpQmJlWnczTXFTYm12SFdOTGVZcUk3R25XeUp2RkxZSlR5dHFLTnZBZkJnd1B4VnZaOVNwdWF5WF9hVlhqQVhhSjdsM25UWkFnUQ?oc=5",
-  "names": [],
-  "one_line": "A Conroe artist is set to unveil a Titanic survivor portrait at an upcoming event.",
-  "recent": [
-   {
-    "published": "2026-12-02T21:00:18+00:00",
-    "source": "CW39 Houston",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "CW39 Houston"
-  ],
-  "title": "Conroe artist to unveil Titanic survivor portrait at Dec. 10 event",
-  "topic": "Titanic survivor portrait unveiling",
-  "us": true
- },
  "containership-sinking-cuba-containers": {
   "alerted": null,
   "big_sent": false,
@@ -13915,6 +13847,39 @@
   ],
   "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
   "topic": "French tugboat strike",
+  "us": false
+ },
+ "french-tugboat-strike-suspended": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T22:07:24+00:00",
+  "headlines": [
+   "French Unions Suspend Tugboat Strike for Further EU Discussions"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T22:07:24+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/french-unions-suspend-tugboat-strike-for-further-eu-discussions",
+   "published": "2026-12-09T21:50:55+00:00",
+   "title": "French Unions Suspend Tugboat Strike for Further EU Discussions"
+  },
+  "link": "https://maritime-executive.com/article/french-unions-suspend-tugboat-strike-for-further-eu-discussions",
+  "names": [],
+  "one_line": "French unions have suspended a nationwide tugboat strike to allow for further EU discussions.",
+  "recent": [
+   {
+    "published": "2026-12-09T21:50:55+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "French Unions Suspend Tugboat Strike for Further EU Discussions",
+  "topic": "French tugboat strike suspended",
   "us": false
  },
  "french-yard-wind-assist-longliner": {
@@ -22521,20 +22486,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship",
    "NTSB finds faulty electrical equipment as cause behind cruise ship, tanker collision in New Orleans",
    "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat",
    "Electrical failure in tanker’s steering system caused New Orleans ship crash, feds say",
    "Electrical failure with tanker’s steering may have caused New Orleans ship crash, feds say",
-   "Steering system failure led to CT-based cruise crash in Louisiana, report says"
+   "Steering system failure led to CT-based cruise crash in Louisiana, report says",
+   "Cause of astonishing Mississippi River riverboat crash revealed"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T21:47:52+00:00",
+  "last_seen": "2026-12-09T22:07:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVAxb3MzXzVCWjB4TWs1dmlmOUpXRzZjU0NNZGFENmRuNTV3NVBNYXBhVTQ1M1dxSVpnMVB1V21JYUI2b19ELTNmV0M5R1ZONmZoMGN2VDFmUW81ZktSc0xTNzdnZnRYaFQ2NFo0SUg1QXhPMUVRV0JNUkNlc19wMTQxOWlpdGR5OTZwall0N29mTzBWZjJMT1RGUDVGQjB0ZVdSZV9WZlh2QjB6QTdXaHBIUm1XdlNj?oc=5",
-   "published": "2026-12-09T19:49:48+00:00",
-   "title": "NTSB: Tanker crew tried anchors, full reverse before crash that sank riverboat"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmItdzhZRWhHdWsxU0tDcG0xRmpoSTJnVEQzdXhFUkFMSWlpTHpDQjJheWlMeFcyM1lXdGxIR21XdWRXTDlrSGNEZUdGSlRCbmNJNlpYUjg4b09MVktSMGpiazhpZEJLVjFKalR2aWpzMjl4clFvSEFsMjlHT3RzV2x6blRCc3BvVDFHNFo3UGtUS0plNTFnSlRKVk0?oc=5",
+   "published": "2026-12-09T21:58:53+00:00",
+   "title": "Cause of astonishing Mississippi River riverboat crash revealed"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22628,6 +22593,11 @@
     "published": "2026-12-09T18:50:51+00:00",
     "source": "Yahoo",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T21:58:53+00:00",
+    "source": "Chron",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22655,7 +22625,8 @@
    "NOLA.com",
    "gCaptain",
    "cedarnews.net",
-   "Baltimore Sun"
+   "Baltimore Sun",
+   "Chron"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24485,40 +24456,6 @@
   "topic": "New cruise ship suites 2027",
   "us": true
  },
- "new-jersey-police-shooting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "New Jersey police officer killed in shooting rampage: Everything we know"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Umg0UUxmVWdoaHBVVEJJVFFLNTI0TXJTOS14dm9lS1lLT1F1bU5aOUhmSDd6SDJObXNyQmwyY1EzcXdocXZKQW16UWRURVZxR0dDTDJnTTdfQk940gFiQVVfeXFMTlpIaGdQVEFsRHVTU1g0TjViWnVJQWJEazY3S2ZIVTNBX1BydkRudFBtQ3ZZZ1UtY0pBQ2g5b0JNeHVlUFhWSXJWbjBTYmFaT0wxa3h2ZUlJSVZlWkZGYzk3dmc?oc=5",
-   "published": "2026-12-02T17:21:10+00:00",
-   "title": "New Jersey police officer killed in shooting rampage: Everything we know"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Umg0UUxmVWdoaHBVVEJJVFFLNTI0TXJTOS14dm9lS1lLT1F1bU5aOUhmSDd6SDJObXNyQmwyY1EzcXdocXZKQW16UWRURVZxR0dDTDJnTTdfQk940gFiQVVfeXFMTlpIaGdQVEFsRHVTU1g0TjViWnVJQWJEazY3S2ZIVTNBX1BydkRudFBtQ3ZZZ1UtY0pBQ2g5b0JNeHVlUFhWSXJWbjBTYmFaT0wxa3h2ZUlJSVZlWkZGYzk3dmc?oc=5",
-  "names": [],
-  "one_line": "A New Jersey police officer was killed in a shooting rampage.",
-  "recent": [
-   {
-    "published": "2026-12-02T17:21:10+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "New Jersey police officer killed in shooting rampage: Everything we know",
-  "topic": "New Jersey police officer killed",
-  "us": true
- },
  "new-york-heating-bills": {
   "alerted": null,
   "big_sent": false,
@@ -25633,40 +25570,6 @@
   ],
   "title": "Hal Nathan Brandon Obituary (2026) - Salisbury, NC",
   "topic": "Hal Nathan Brandon obituary",
-  "us": true
- },
- "obituary-james-wilhelm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "James (Jim) Alphonsus Wilhelm Obituary"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XXzRlamZJdUVRb05od0g1Um9PZElmWU9EMHFpODdVLUlRNXNvRlhMb3l0SFdISDlfeTZaVkM4ZE12bThod05IOWpsTEl4QlMxQTB4RWJra3J4a2N0Wkcw?oc=5",
-   "published": "2026-12-02T20:38:21+00:00",
-   "title": "James (Jim) Alphonsus Wilhelm Obituary"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XXzRlamZJdUVRb05od0g1Um9PZElmWU9EMHFpODdVLUlRNXNvRlhMb3l0SFdISDlfeTZaVkM4ZE12bThod05IOWpsTEl4QlMxQTB4RWJra3J4a2N0Wkcw?oc=5",
-  "names": [],
-  "one_line": "An obituary was published for James Alphonsus Wilhelm.",
-  "recent": [
-   {
-    "published": "2026-12-02T20:38:21+00:00",
-    "source": "Gainesville Sun",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Gainesville Sun"
-  ],
-  "title": "James (Jim) Alphonsus Wilhelm Obituary",
-  "topic": "James Alphonsus Wilhelm obituary",
   "us": true
  },
  "ocean-group-maldives-dealership": {
@@ -28714,6 +28617,39 @@
   "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
   "topic": "Fishing vessel sinks in Portland Harbor",
   "us": true
+ },
+ "portuguese-navy-drone-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T22:07:24+00:00",
+  "headlines": [
+   "Commissioning phase completed for future Portuguese Navy drone carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T22:07:24+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/nrp-d-joao-ii-commissioning",
+   "published": "2026-12-09T21:54:11+00:00",
+   "title": "Commissioning phase completed for future Portuguese Navy drone carrier"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-ships/nrp-d-joao-ii-commissioning",
+  "names": [],
+  "one_line": "The commissioning phase has been completed for the future Portuguese Navy drone carrier built by Damen.",
+  "recent": [
+   {
+    "published": "2026-12-09T21:54:11+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Commissioning phase completed for future Portuguese Navy drone carrier",
+  "topic": "Portuguese Navy drone carrier commissioning",
+  "us": false
  },
  "portuguese-police-cocaine-ambulances": {
   "alerted": null,
@@ -31763,6 +31699,41 @@
   "topic": "Children drowning investigation",
   "us": true
  },
+ "shinnecock-canal-car-remains-found": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T22:07:24+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-09T22:07:24+00:00",
+  "headlines": [
+   "Missing Man’s Car & Remains Likely Found in Shinnecock Canal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T22:07:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2xPcm1jRnlVQXBoVHBFVkRXMkhCb3hpUXRrYTdBbFBXQVRsN08waFBCdFNiYThLOGJTWm5HTDBrbVlaMF9KQ0dtdTVVaUJlRVRod2V2N1VBTzNJSHI2RENJbjFzTFVqcThuclMta2hfWlB4ZUlDRHZxV0djclhvdw?oc=5",
+   "published": "2026-12-09T22:03:35+00:00",
+   "title": "Missing Man’s Car & Remains Likely Found in Shinnecock Canal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2xPcm1jRnlVQXBoVHBFVkRXMkhCb3hpUXRrYTdBbFBXQVRsN08waFBCdFNiYThLOGJTWm5HTDBrbVlaMF9KQ0dtdTVVaUJlRVRod2V2N1VBTzNJSHI2RENJbjFzTFVqcThuclMta2hfWlB4ZUlDRHZxV0djclhvdw?oc=5",
+  "names": [],
+  "one_line": "The car and remains of a missing man were likely found inside the Shinnecock Canal.",
+  "recent": [
+   {
+    "published": "2026-12-09T22:03:35+00:00",
+    "source": "Dan’s Papers",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Dan’s Papers"
+  ],
+  "title": "Missing Man’s Car & Remains Likely Found in Shinnecock Canal",
+  "topic": "Car and remains found in Shinnecock Canal",
+  "us": true
+ },
  "ship-sinks-off-ibiza-diesel": {
   "alerted": null,
   "big_sent": false,
@@ -33690,40 +33661,6 @@
   "topic": "Lifetime achievement award for sports anchor",
   "us": true
  },
- "st-pete-tampa-ferry-return": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "St. Pete-to-Tampa ferry service returning in January as SunShine Ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMm9TamROSG9zRXoyTWFjcjBVSDh5Q3VydnZXdUZBY3I3aFJNaGpka21qV2JmMUJkUmJlTlJ0SHVqR25feEZZSUlqWlBTMmNZRS1PcEhwVF9qWUQ2ZXJhSmd3MEctM3VpQzRUZ2IzWWx0NnJCdTJyUThOTFZjWERna1JYMzVGOFpZdmtxeVNzOGhhS1A1RTZBMGJYVXhmVW5PeWxRMkdVcjI5SHNvZkxFSXJFb3BJcV9DVFhpQW53?oc=5",
-   "published": "2026-12-02T20:21:00+00:00",
-   "title": "St. Pete-to-Tampa ferry service returning in January as SunShine Ferry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMm9TamROSG9zRXoyTWFjcjBVSDh5Q3VydnZXdUZBY3I3aFJNaGpka21qV2JmMUJkUmJlTlJ0SHVqR25feEZZSUlqWlBTMmNZRS1PcEhwVF9qWUQ2ZXJhSmd3MEctM3VpQzRUZ2IzWWx0NnJCdTJyUThOTFZjWERna1JYMzVGOFpZdmtxeVNzOGhhS1A1RTZBMGJYVXhmVW5PeWxRMkdVcjI5SHNvZkxFSXJFb3BJcV9DVFhpQW53?oc=5",
-  "names": [],
-  "one_line": "The St. Pete-to-Tampa ferry service is returning in January as the SunShine Ferry.",
-  "recent": [
-   {
-    "published": "2026-12-02T20:21:00+00:00",
-    "source": "St Pete Rising",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "St Pete Rising"
-  ],
-  "title": "St. Pete-to-Tampa ferry service returning in January as SunShine Ferry",
-  "topic": "St. Pete to Tampa ferry",
-  "us": true
- },
  "st-petersburg-wrong-way-crash-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -33897,34 +33834,6 @@
   ],
   "title": "Details Emerge On Incident That Sidelined Steamship Authority Ferry",
   "topic": "Steamship Authority ferry incident",
-  "us": true
- },
- "steilacoom-speeding-boat-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": 6,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNQzZmNEtnN290Q1lsVTNURmNqYlpOUXc0N1ZQamdkTkFGcVlYRGs3Ul9KWkg0WGxBRlk5Rjc0OHRPZzM4anVFQ3BSR0V1aDFrTlNOSUNva2FqLVRxN0FnbGFuZUdyUlpPeW1MTWZJaV8zMFdEaUpFdU5NOHhIUGs1RnVPOVB2emFUMlRtRnF4TWw3NXI5NFUxZEZYZG5xSE5KRDlHSjBMd1FaeGxndFB1dXdSZndlZ2c2MzRkX2FrZHREWWlQYVVMVEtNUmNnc25zMkVkZklienpOVS1sVGYzVTVWVGpMZ21HOEhmc1VQUlVWbVp6RUN5OXpCSXNUMjdVcDBFVkM1eThSVGdadVRhQzZSWk8zRWpHcEgwSjV1RGtBSDZ6dl90Tk5tWWlYajZUS1ptRDZXUVFnemp5dExBX3NuVWxoS1JnRHhOdkZCeVhDVjdHeHpPb04xZ0xpbEdkT2lDUVVDS3RMc25RSlE?oc=5",
-   "published": "2026-12-02T08:40:57+00:00",
-   "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNQzZmNEtnN290Q1lsVTNURmNqYlpOUXc0N1ZQamdkTkFGcVlYRGs3Ul9KWkg0WGxBRlk5Rjc0OHRPZzM4anVFQ3BSR0V1aDFrTlNOSUNva2FqLVRxN0FnbGFuZUdyUlpPeW1MTWZJaV8zMFdEaUpFdU5NOHhIUGs1RnVPOVB2emFUMlRtRnF4TWw3NXI5NFUxZEZYZG5xSE5KRDlHSjBMd1FaeGxndFB1dXdSZndlZ2c2MzRkX2FrZHREWWlQYVVMVEtNUmNnc25zMkVkZklienpOVS1sVGYzVTVWVGpMZ21HOEhmc1VQUlVWbVp6RUN5OXpCSXNUMjdVcDBFVkM1eThSVGdadVRhQzZSWk8zRWpHcEgwSjV1RGtBSDZ6dl90Tk5tWWlYajZUS1ptRDZXUVFnemp5dExBX3NuVWxoS1JnRHhOdkZCeVhDVjdHeHpPb04xZ0xpbEdkT2lDUVVDS3RMc25RSlE?oc=5",
-  "names": [],
-  "one_line": "A speeding boat with an unconscious driver nearly hit a ferry before crashing onto rocks in Steilacoom.",
-  "recent": [],
-  "score": 65,
-  "sources": [
-   "KOMO"
-  ],
-  "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom",
-  "topic": "Speeding boat crashes in Steilacoom",
   "us": true
  },
  "stevenson-carmel-freshman-basketball": {
@@ -40207,34 +40116,6 @@
   ],
   "title": "If the power went out tonight, how long could you get by? The Woodlands veteran wants you to find out",
   "topic": "Power outage emergency preparedness",
-  "us": true
- },
- "wwii-pow-ship-taiwan-identified": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-02T21:47:58+00:00",
-  "headlines": [
-   "US Identifies WWII POW Killed Aboard Ship Sunk in Taiwan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T21:47:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nSU9Za1VYRzVvVFRma0gxX3JGU1lyaDZzSGtPNF9VX3dkNk4talpsTV9vcXlwT2FxYWpsLVZmU0ZMOG9hNGF5TDlnTVJ1bXJycmE4Qng5azgyNjF0Q19zbXpQNF85UEU1Ymc?oc=5",
-   "published": "2026-12-01T22:16:00+00:00",
-   "title": "US Identifies WWII POW Killed Aboard Ship Sunk in Taiwan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nSU9Za1VYRzVvVFRma0gxX3JGU1lyaDZzSGtPNF9VX3dkNk4talpsTV9vcXlwT2FxYWpsLVZmU0ZMOG9hNGF5TDlnTVJ1bXJycmE4Qng5azgyNjF0Q19zbXpQNF85UEU1Ymc?oc=5",
-  "names": [],
-  "one_line": "The US has identified a World War II POW killed aboard a ship sunk near Taiwan decades ago.",
-  "recent": [],
-  "score": 30,
-  "sources": [
-   "Peradaban.id"
-  ],
-  "title": "US Identifies WWII POW Killed Aboard Ship Sunk in Taiwan",
-  "topic": "WWII POW ship casualty identified",
   "us": true
  },
  "yacht-hadar-new-flex": {

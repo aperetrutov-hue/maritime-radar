@@ -1,0 +1,37 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "french-tugboat-strike-suspended",
+   "title": "French Unions Suspend Tugboat Strike for Further EU Discussions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Cause of astonishing Mississippi River riverboat crash revealed",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "shinnecock-canal-car-remains-found",
+   "title": "Missing Man’s Car & Remains Likely Found in Shinnecock Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "portuguese-navy-drone-carrier",
+   "title": "Commissioning phase completed for future Portuguese Navy drone carrier",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
