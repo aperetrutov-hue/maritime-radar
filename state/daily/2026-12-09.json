@@ -1,5 +1,5 @@
 {
- "ai_calls": 127,
+ "ai_calls": 128,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2256,6 +2256,41 @@
    "score": 85,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Electrical failure in tanker’s steering system caused New Orleans ship crash, feds say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "agape-band-crash-video",
+   "title": "Overtaking or hit-and-run? 3D animation videos offer different accounts of how Agape Gospel Band crash happened",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "nyc-ferry-tugboat-collision",
+   "title": "Staten Island Ferry Owl Head Gashed in Tugboat Collision Near St. George",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "uss-zumwalt-hypersonic-upgrade",
+   "title": "USS Zumwalt Completes Modernization and Sails With First Hypersonic System",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "master-boat-builders-suderman-young-tug",
+   "title": "Master Boat Builders delivers second escort tug to Suderman & Young",
    "us": true
   }
  ],
