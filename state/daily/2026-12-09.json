@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -320,6 +320,34 @@
    "score": 0,
    "story": "valentina-calantropo-obituary",
    "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "richmond-police-shooting",
+   "title": "Police officer shoots, wounds man near Richmond City Center",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "costa-rica-drug-seizure",
+   "title": "Costa Rica Seizes 14.5 Tonnes of Drugs in Largest Single Operation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-grounded-turkey-rescue",
+   "title": "Critical wait on the grounded ship! Governor Gül gave a time for the rescue.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hatteras-inlet-ferry-suspension",
+   "title": "NCDOT will begin clearing sand that clogs Hatteras-Ocracoke ferry route",
    "us": true
   }
  ],

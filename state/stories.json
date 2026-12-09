@@ -5693,6 +5693,41 @@
   "topic": "Cargo ship grounded in Sa Huynh",
   "us": false
  },
+ "cargo-ship-grounded-turkey-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T01:56:03+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-09T01:56:03+00:00",
+  "headlines": [
+   "Critical wait on the grounded ship! Governor Gül gave a time for the rescue."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:56:03+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFRqVXQyUm4wVlBCZ0lRMjA2VFFyNFlSRWZ3d1R0MHVuRTB0Ym1pZU1MWW9ZalRVVFhOUW8tV1RSTVVnYkFtVk5PZFotNW9lV0VhQ3dJWmdyNUhNRldzRWRIUmQyTVlOQjQ3dGRyd1J6dmRPcjdkaU5mYVVZUGxueHNEdXV6YW8?oc=5",
+   "published": "2026-12-09T01:48:22+00:00",
+   "title": "Critical wait on the grounded ship! Governor Gül gave a time for the rescue."
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFRqVXQyUm4wVlBCZ0lRMjA2VFFyNFlSRWZ3d1R0MHVuRTB0Ym1pZU1MWW9ZalRVVFhOUW8tV1RSTVVnYkFtVk5PZFotNW9lV0VhQ3dJWmdyNUhNRldzRWRIUmQyTVlOQjQ3dGRyd1J6dmRPcjdkaU5mYVVZUGxueHNEdXV6YW8?oc=5",
+  "names": [],
+  "one_line": "The governor provided a timeline for the rescue operations of a grounded cargo ship.",
+  "recent": [
+   {
+    "published": "2026-12-09T01:48:22+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Haberler.com"
+  ],
+  "title": "Critical wait on the grounded ship! Governor Gül gave a time for the rescue.",
+  "topic": "Cargo ship grounding rescue",
+  "us": false
+ },
  "cargo-ship-sinks-anzali-port": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -9433,6 +9468,41 @@
   ],
   "title": "VESSEL REVIEW | Costa Rica's new coast guard boats for interception and offshore patrols",
   "topic": "Costa Rica coast guard boats",
+  "us": true
+ },
+ "costa-rica-drug-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T01:56:03+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-09T01:56:03+00:00",
+  "headlines": [
+   "Costa Rica Seizes 14.5 Tonnes of Drugs in Largest Single Operation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:56:03+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZENGVVMyU0Y5cEd5QzI1S2k3UWtRUzVqbU5LdEdydXJUOVV0bjg3ZUM3Q1pzdGVDZmRfc25KTzBBejhxdU5tSTM5T0ZTWXJkVzFEV1VzQnoteGRoaWVOcklXUWRwajFrZGRyVF95cHBZdUpUNEQ2eGh1OEVSSjU1VTczQy0zTTUw?oc=5",
+   "published": "2026-12-09T01:00:00+00:00",
+   "title": "Costa Rica Seizes 14.5 Tonnes of Drugs in Largest Single Operation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZENGVVMyU0Y5cEd5QzI1S2k3UWtRUzVqbU5LdEdydXJUOVV0bjg3ZUM3Q1pzdGVDZmRfc25KTzBBejhxdU5tSTM5T0ZTWXJkVzFEV1VzQnoteGRoaWVOcklXUWRwajFrZGRyVF95cHBZdUpUNEQ2eGh1OEVSSjU1VTczQy0zTTUw?oc=5",
+  "names": [],
+  "one_line": "Costa Rica authorities seized 14.5 tonnes of drugs in their largest single operation.",
+  "recent": [
+   {
+    "published": "2026-12-09T01:00:00+00:00",
+    "source": "The Tico Times",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Tico Times"
+  ],
+  "title": "Costa Rica Seizes 14.5 Tonnes of Drugs in Largest Single Operation",
+  "topic": "Costa Rica drug seizure",
   "us": true
  },
  "costa-victoria-scrapping-turkey": {
@@ -17117,14 +17187,15 @@
   "breaking": false,
   "first_seen": "2026-12-09T00:28:48+00:00",
   "headlines": [
-   "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension"
+   "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
+   "NCDOT will begin clearing sand that clogs Hatteras-Ocracoke ferry route"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T00:28:48+00:00",
+  "last_seen": "2026-12-09T01:56:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUwxTVcxYW1wdC1ma2xPeGtIbDIwVnFadm5sOHlOaHJ5alF2LUE5LWVqZzJETjhOQUhrc2M1Zl9VUmxiYVR2blE2T1J2UGZ3V3lSOENMV29JbE9WRkRfZnY1aUsyYUFMbjZTbjNvVlM3ejhNb3FQTVJkQjhmZHV1aTd3VXRwbmVCdjdLQnVpR2xweER0aDlxenc4Vm9aYTlpSzg3UEkyTWVOdFpzT0FMWFRneVZ1ZlRNbENxVWQzWUFpdkM4QzY2aXk0Um8?oc=5",
-   "published": "2026-12-08T21:20:15+00:00",
-   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObmRUNElIOTQ0NFlBX0hOemdnRUxOVzczR1BkVWFCa1c3U21SSktXN1FBeF9naUtEWXZmdUtCQjEyR183bVpkbW5YVWhIRGNsMGlSOUJUQjNkanBqekh6UEJtQ3dGZnFFY25xYUFEbjBoQVR4aVNlVlpvN1RXY0JaN9IBgAFBVV95cUxOTlBKRnJDQWdISkN0S0hfSGh0cV85b003eXFOZ1NUUmdvSnJCUzRTS05vd2pPb0EyVlFweFZKcFliclNZZ1E5T25GSzB6S1Y0N2MxNlNGcVJvS0RUSm1DN1NCazNlTzdZMzhzdFZjMXd5UFd0Wnl5ZE9JeFFfbkZVOA?oc=5",
+   "published": "2026-12-09T01:38:28+00:00",
+   "title": "NCDOT will begin clearing sand that clogs Hatteras-Ocracoke ferry route"
   },
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUwxTVcxYW1wdC1ma2xPeGtIbDIwVnFadm5sOHlOaHJ5alF2LUE5LWVqZzJETjhOQUhrc2M1Zl9VUmxiYVR2blE2T1J2UGZ3V3lSOENMV29JbE9WRkRfZnY1aUsyYUFMbjZTbjNvVlM3ejhNb3FQTVJkQjhmZHV1aTd3VXRwbmVCdjdLQnVpR2xweER0aDlxenc4Vm9aYTlpSzg3UEkyTWVOdFpzT0FMWFRneVZ1ZlRNbENxVWQzWUFpdkM4QzY2aXk0Um8?oc=5",
   "names": [],
@@ -17134,11 +17205,17 @@
     "published": "2026-12-08T21:20:15+00:00",
     "source": "Ocracoke Observer",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T01:38:28+00:00",
+    "source": "Raleigh News & Observer",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "Ocracoke Observer"
+   "Ocracoke Observer",
+   "Raleigh News & Observer"
   ],
   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
   "topic": "Hatteras Inlet ferry suspension",
@@ -31978,6 +32055,39 @@
   ],
   "title": "Richmond County Coroner’s Office identifies man killed in rollover car crash",
   "topic": "Richmond County rollover crash",
+  "us": true
+ },
+ "richmond-police-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T01:56:03+00:00",
+  "headlines": [
+   "Police officer shoots, wounds man near Richmond City Center"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T01:56:03+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVHJRM2MwWUg5MVNrR1FmdjY5dnNVbGNPVlR0UHJ3V09EZy1fTUJZZ1M3SkdQUElVQzgxZjlDTnNnbTFLRUNndnl0UE5fUUc0MUtlNk52Z0V4RGZnX09uN01qX1lkbnI0Y19rdnY5c1hvaHk0ekt0R0RzMmNiaDFRMVlSVGNKYmxu?oc=5",
+   "published": "2026-12-09T01:31:43+00:00",
+   "title": "Police officer shoots, wounds man near Richmond City Center"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVHJRM2MwWUg5MVNrR1FmdjY5dnNVbGNPVlR0UHJ3V09EZy1fTUJZZ1M3SkdQUElVQzgxZjlDTnNnbTFLRUNndnl0UE5fUUc0MUtlNk52Z0V4RGZnX09uN01qX1lkbnI0Y19rdnY5c1hvaHk0ekt0R0RzMmNiaDFRMVlSVGNKYmxu?oc=5",
+  "names": [],
+  "one_line": "A police officer shot and wounded a man near Richmond City Center.",
+  "recent": [
+   {
+    "published": "2026-12-09T01:31:43+00:00",
+    "source": "San Francisco Chronicle",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "San Francisco Chronicle"
+  ],
+  "title": "Police officer shoots, wounds man near Richmond City Center",
+  "topic": "Police officer shoots man",
   "us": true
  },
  "riviera-maya-cyclist-motorcycle-collision": {
