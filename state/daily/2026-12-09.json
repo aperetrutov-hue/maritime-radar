@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -21,6 +21,13 @@
    "time": "2026-12-09T01:17:15+00:00",
    "title": "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
    "topic": "Paraguay River bridge barge strike"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "time": "2026-12-09T06:36:32+00:00",
+   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
+   "topic": "boat capsizes near golden gate bridge"
   }
  ],
  "blocked": [
@@ -587,6 +594,27 @@
    "score": 25,
    "story": "capo-teulada-migrant-boat-intercepted",
    "title": "A small boat intercepted at Capo Teulada, with 10 Algerian migrants disembarking in Cagliari.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "norwegian-yacht-tragedy-diver-death",
+   "title": "Death of rescue diver compounded Norwegian yacht tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mein-schiff-repairs",
+   "title": "Mein Schiff will return for further repairs in March 2027",
    "us": false
   }
  ],

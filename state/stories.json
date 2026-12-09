@@ -16415,37 +16415,44 @@
   "us": false
  },
  "golden-gate-bridge-vessel-capsizes": {
-  "alerted": null,
+  "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T06:26:45+00:00",
-  "brk_score": 85,
+  "brk_at": "2026-12-09T06:36:32+00:00",
+  "brk_score": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "3 boaters missing after vessel capsizes west of Golden Gate Bridge"
+   "3 boaters missing after vessel capsizes west of Golden Gate Bridge",
+   "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says"
   ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:26:45+00:00",
+  "hot": "golden-gate-bridge-vessel-capsizes",
+  "last_seen": "2026-12-09T06:36:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDlFU0c4LXhUOUNfNzFmZzN2S2ZhcjFoOFdHZXJBR2xiUmp2UjY1ZDNPbWhGY0s4ZE9fR0FjN2xWb2xDSDhlTng5UlJ3SW9nN2ZMOTdxa01mZWdrWnV1WnRWQ180MGNSWmdnR2ZYdEdlbENTMWRaMHQ1OEpkRS1fRDllN3BXWkxJRmxqUnMzN3YxS3M5a3JUemNwQWhDY0tLTENLcy1IMDc?oc=5",
-   "published": "2026-12-09T06:21:44+00:00",
-   "title": "3 boaters missing after vessel capsizes west of Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
+   "published": "2026-12-09T06:29:57+00:00",
+   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDlFU0c4LXhUOUNfNzFmZzN2S2ZhcjFoOFdHZXJBR2xiUmp2UjY1ZDNPbWhGY0s4ZE9fR0FjN2xWb2xDSDhlTng5UlJ3SW9nN2ZMOTdxa01mZWdrWnV1WnRWQ180MGNSWmdnR2ZYdEdlbENTMWRaMHQ1OEpkRS1fRDllN3BXWkxJRmxqUnMzN3YxS3M5a3JUemNwQWhDY0tLTENLcy1IMDc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
-  "one_line": "Three boaters are missing after a vessel capsized west of the Golden Gate Bridge.",
+  "one_line": "Three people are missing after a boat capsized off the San Francisco coast near the Golden Gate Bridge.",
   "recent": [
    {
     "published": "2026-12-09T06:21:44+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T06:29:57+00:00",
+    "source": "ABC7 Bay Area",
+    "trade": false
    }
   ],
-  "score": 85,
+  "score": 95,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "ABC7 Bay Area"
   ],
-  "title": "3 boaters missing after vessel capsizes west of Golden Gate Bridge",
+  "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
   "topic": "Boat capsizes near Golden Gate Bridge",
   "us": true
  },
@@ -24379,6 +24386,39 @@
   "topic": "Mein Schiff 6 Colombo visit",
   "us": false
  },
+ "mein-schiff-repairs": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T06:36:32+00:00",
+  "headlines": [
+   "Mein Schiff will return for further repairs in March 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:36:32+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/mein-schiff-will-return-for-further-repairs-in-march-2027/",
+   "published": "2026-12-09T06:35:11+00:00",
+   "title": "Mein Schiff will return for further repairs in March 2027"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/mein-schiff-will-return-for-further-repairs-in-march-2027/",
+  "names": [],
+  "one_line": "Mein Schiff will return for further repairs in March 2027.",
+  "recent": [
+   {
+    "published": "2026-12-09T06:35:11+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Mein Schiff will return for further repairs in March 2027",
+  "topic": "Mein Schiff return for repairs",
+  "us": false
+ },
  "melbourne-cruise-schedule-december": {
   "alerted": null,
   "big_sent": false,
@@ -27957,6 +27997,39 @@
   "title": "Norwegian Sun Farewell Voyage Cancelled Over Safety Concerns",
   "topic": "Norwegian Sun voyage cancelled",
   "us": true
+ },
+ "norwegian-yacht-tragedy-diver-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T06:36:32+00:00",
+  "headlines": [
+   "Death of rescue diver compounded Norwegian yacht tragedy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:36:32+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/death-of-rescue-diver-compounded-norwegian-yacht-tragedy/",
+   "published": "2026-12-09T06:36:02+00:00",
+   "title": "Death of rescue diver compounded Norwegian yacht tragedy"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/death-of-rescue-diver-compounded-norwegian-yacht-tragedy/",
+  "names": [],
+  "one_line": "The death of a rescue diver compounded a Norwegian yacht tragedy.",
+  "recent": [
+   {
+    "published": "2026-12-09T06:36:02+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Death of rescue diver compounded Norwegian yacht tragedy",
+  "topic": "Norwegian yacht tragedy diver death",
+  "us": false
  },
  "norwich-transfer-station-fire": {
   "alerted": null,
