@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1464,6 +1464,20 @@
    "story": "mumbai-flying-electric-ferry",
    "title": "Mumbai Unveils Flying Electric Ferry That Could Cut Airport Travel to 30 Minutes",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tribeca-apartment-fire",
+   "title": "Fire Injures Three in 38th-Floor Apartment at 40 Harrison St. in TriBeCa",
+   "us": true
   }
  ],
  "morning_sent": true,
