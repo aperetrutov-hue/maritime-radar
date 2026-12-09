@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [
   {
@@ -208,6 +208,20 @@
    "score": 70,
    "story": "dali-key-bridge",
    "title": "Key Bridge collapse: Criminal defense could be disqualified before trial",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "NYC Ferry Damaged in Tug Collision off Staten Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 88,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family of missing Savannah firefighter still awaiting cruise ship surveillance footage",
    "us": true
   }
  ],
