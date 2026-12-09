@@ -2968,6 +2968,41 @@
   "topic": "Bayonne Dry Dock capacity expansion",
   "us": true
  },
+ "bc-dog-sanctuary-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T08:03:30+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-09T08:03:30+00:00",
+  "headlines": [
+   "Woman and 8 dogs dead in fire at B.C. dog sanctuary"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T08:03:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVkVLclEwNlBEX3p6Z21FUVhTeFY5Sk5ab005dmplLVhKVldTdGsyMlJmZ1VmN2tvMEdLWDBDRXNnM2UwVktfaUFGcUVkU09M?oc=5",
+   "published": "2026-12-08T20:50:40+00:00",
+   "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVkVLclEwNlBEX3p6Z21FUVhTeFY5Sk5ab005dmplLVhKVldTdGsyMlJmZ1VmN2tvMEdLWDBDRXNnM2UwVktfaUFGcUVkU09M?oc=5",
+  "names": [],
+  "one_line": "A tragic fire at a British Columbia dog sanctuary has resulted in the deaths of a woman and eight dogs.",
+  "recent": [
+   {
+    "published": "2026-12-08T20:50:40+00:00",
+    "source": "CBC",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "CBC"
+  ],
+  "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
+  "topic": "British Columbia dog sanctuary fire",
+  "us": false
+ },
  "beaufort-boundary-street-crash": {
   "alerted": null,
   "big_sent": false,
@@ -15935,6 +15970,39 @@
   "topic": "Galveston new cruise terminal",
   "us": true
  },
+ "general-jackson-showboat-final-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T08:03:30+00:00",
+  "headlines": [
+   "General Jackson Showboat preparing for final cruise in Nashville"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T08:03:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDR0THdiY1gzT1hkdHBRNVVzbUUwS2E2c3VWakhTcDREU2xxbjFERDNndW42RWwyZGw4WnliY2VCVVlhT0F1dF83TFItSl9MeVVHdkowcXo3dmJrYWpkZHZ3aVEzVTVNRV9pLVZBLUhjcjBHLTd3eEE4dHRCdldfTFE4NUtwOF9sbnc2aUdnelVXcWV2WjcwX3hLeURObVUyS2d2N3ZPZ0pfSVF6NjhYN205SGRVZjRMMkFGOEtrRmFCQQ?oc=5",
+   "published": "2026-12-08T23:46:14+00:00",
+   "title": "General Jackson Showboat preparing for final cruise in Nashville"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDR0THdiY1gzT1hkdHBRNVVzbUUwS2E2c3VWakhTcDREU2xxbjFERDNndW42RWwyZGw4WnliY2VCVVlhT0F1dF83TFItSl9MeVVHdkowcXo3dmJrYWpkZHZ3aVEzVTVNRV9pLVZBLUhjcjBHLTd3eEE4dHRCdldfTFE4NUtwOF9sbnc2aUdnelVXcWV2WjcwX3hLeURObVUyS2d2N3ZPZ0pfSVF6NjhYN205SGRVZjRMMkFGOEtrRmFCQQ?oc=5",
+  "names": [],
+  "one_line": "The General Jackson Showboat is preparing for its final cruise in Nashville, Tennessee.",
+  "recent": [
+   {
+    "published": "2026-12-08T23:46:14+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "General Jackson Showboat preparing for final cruise in Nashville",
+  "topic": "General Jackson Showboat final cruise",
+  "us": true
+ },
  "genting-dream-ice-rink": {
   "alerted": null,
   "big_sent": false,
@@ -26427,6 +26495,33 @@
   "title": "MSC World Asia Sets Sail with New Way to Experience Europe This Winter",
   "topic": "MSC World Asia launch",
   "us": false
+ },
+ "msc-world-asia-mediterranean-cruises": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T08:03:30+00:00",
+  "headlines": [
+   "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T08:03:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0JvN3VYUWgybFo5cWxSNl95UXktV1RlRWZZR3BtQzM2Q3FOTnhTT19YSFcwMVJLNDVfb1hOaWhCamx6QVB0alVRRnZ6Zi1rUElyM0Y1ZjJOYXB2Vm9jNy1tQVp2UHFoeng5SFNpanJ3VWNMOFJXMjBjWDN1b3VEMEkxdzVRZkJFVnlrd2RkVUFQTGkxRjRoek85TG4yeU1EdExoMkxuZ3NLdW03Zzlqd1otczlVTTA?oc=5",
+   "published": "2026-12-08T15:15:15+00:00",
+   "title": "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0JvN3VYUWgybFo5cWxSNl95UXktV1RlRWZZR3BtQzM2Q3FOTnhTT19YSFcwMVJLNDVfb1hOaWhCamx6QVB0alVRRnZ6Zi1rUElyM0Y1ZjJOYXB2Vm9jNy1tQVp2UHFoeng5SFNpanJ3VWNMOFJXMjBjWDN1b3VEMEkxdzVRZkJFVnlrd2RkVUFQTGkxRjRoek85TG4yeU1EdExoMkxuZ3NLdW03Zzlqd1otczlVTTA?oc=5",
+  "names": [],
+  "one_line": "The new €1 billion cruise ship MSC World Asia has begun its Mediterranean cruises from Barcelona.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Newswav"
+  ],
+  "title": "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona",
+  "topic": "MSC World Asia maiden cruises",
+  "us": true
  },
  "msc-world-asia-naming": {
   "alerted": null,

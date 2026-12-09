@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -100,6 +100,11 @@
    "conf": 100,
    "reason": "Involves a veteran of the 1965 India-Pakistan war",
    "title": "CRPF steps in to aid 91-year-old hero, who braved enemy fire in 1965 India-Pak war | India News"
+  },
+  {
+   "conf": 95,
+   "reason": "U.S. Treasury sanctions targeting a Russian-led network evading sanctions on Iranian oil sales, tied to geopolitical conflict and shadow fleet activities.",
+   "title": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales"
   }
  ],
  "items": [
@@ -704,6 +709,27 @@
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "Search launched for three missing boaters west of Golden Gate Bridge",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "msc-world-asia-mediterranean-cruises",
+   "title": "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "general-jackson-showboat-final-cruise",
+   "title": "General Jackson Showboat preparing for final cruise in Nashville",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "bc-dog-sanctuary-fire",
+   "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
+   "us": false
   }
  ],
  "morning_sent": true,
