@@ -3827,6 +3827,41 @@
   "topic": "Airport hangar fire",
   "us": true
  },
+ "brazen-drive-by-shooting-n2": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T16:47:16+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-09T16:47:16+00:00",
+  "headlines": [
+   "Dashcam Captures Biker Fire At Truck In Brazen Drive-By Shooting On N2 | SA Trucker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:47:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUdSNUxqbEF3TG9fZUJldWlPaV94MXpGM3NOZVR3ckpDM2tGcG9icnd4blB5cDV1VjNzQ1BaN2xWcVlRWkFDVENHRldKdWpIUm9ZX0VoYkJSTTZpSTFNcjNrVWRnYThnc1g0azY4M0Z1bnJLN0VKV3RNajlwSkJMYm9SZ1ZtSTJiN1RPbTl0NFhjM0VJeFk1dTh2Y9IBoAFBVV95cUxQU0doOHIwZVRtbFI2VTdzSmEwRXEzMlBWV3dVdllRajRmbmlvVWlPYzdidmpfZG9sbjh6b2x0S3hEX0UzSnQ4cDhFV1pkSUtMVEhtc3VMVDd5eXp2TkdfV1dPLTBhcHVCT0pFQm1NeVk1NGRrOXVpRlZ2VWpudkQyNjlxTzJsTjFsNXJCTGlOWmlONjJWWHY4R0ZFNDdzdm0z?oc=5",
+   "published": "2026-12-09T14:15:52+00:00",
+   "title": "Dashcam Captures Biker Fire At Truck In Brazen Drive-By Shooting On N2 | SA Trucker"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUdSNUxqbEF3TG9fZUJldWlPaV94MXpGM3NOZVR3ckpDM2tGcG9icnd4blB5cDV1VjNzQ1BaN2xWcVlRWkFDVENHRldKdWpIUm9ZX0VoYkJSTTZpSTFNcjNrVWRnYThnc1g0azY4M0Z1bnJLN0VKV3RNajlwSkJMYm9SZ1ZtSTJiN1RPbTl0NFhjM0VJeFk1dTh2Y9IBoAFBVV95cUxQU0doOHIwZVRtbFI2VTdzSmEwRXEzMlBWV3dVdllRajRmbmlvVWlPYzdidmpfZG9sbjh6b2x0S3hEX0UzSnQ4cDhFV1pkSUtMVEhtc3VMVDd5eXp2TkdfV1dPLTBhcHVCT0pFQm1NeVk1NGRrOXVpRlZ2VWpudkQyNjlxTzJsTjFsNXJCTGlOWmlONjJWWHY4R0ZFNDdzdm0z?oc=5",
+  "names": [],
+  "one_line": "Dashcam footage captures a brazen drive-by shooting and truck fire on the N2 highway.",
+  "recent": [
+   {
+    "published": "2026-12-09T14:15:52+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "SA Trucker"
+  ],
+  "title": "Dashcam Captures Biker Fire At Truck In Brazen Drive-By Shooting On N2 | SA Trucker",
+  "topic": "Drive-by shooting on N2 highway",
+  "us": false
+ },
  "brazilian-jet-plane-collision": {
   "alerted": null,
   "big_sent": false,
@@ -6146,6 +6181,39 @@
   "topic": "Castillo de Bellver oil tanker disaster",
   "us": false
  },
+ "caudwell-marine-ax300-diesel-outboard-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T16:47:16+00:00",
+  "headlines": [
+   "AX300 Diesel Outboard Launched in Europe, the Middle East"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:47:16+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/ax-diesel-outboard-launched-europe-middle-544931",
+   "published": "2026-12-09T16:31:45+00:00",
+   "title": "AX300 Diesel Outboard Launched in Europe, the Middle East"
+  },
+  "link": "https://www.marinelink.com/news/ax-diesel-outboard-launched-europe-middle-544931",
+  "names": [],
+  "one_line": "Caudwell Marine has launched its 290 hp AX300 diesel outboard in the Middle East following its European debut.",
+  "recent": [
+   {
+    "published": "2026-12-09T16:31:45+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "AX300 Diesel Outboard Launched in Europe, the Middle East",
+  "topic": "AX300 diesel outboard Middle East launch",
+  "us": false
+ },
  "caudwell-marine-ax300-us-launch": {
   "alerted": null,
   "big_sent": false,
@@ -7741,25 +7809,25 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T15:20:01+00:00",
+  "brk_at": "2026-12-09T16:47:16+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Over 10 Cruise Ship Medevacs in 60 Days: Crew Member Airlifted Near Puerto Rico",
    "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico",
    "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico",
    "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
    "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
-   "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues"
+   "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
+   "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-09T15:49:07+00:00",
+  "last_seen": "2026-12-09T16:47:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXdiUVF5VUpfbzBhU0lsSWQ1TzhENXZ2TzhXSmdPZmJPbUc0X3hSVmQ5ekJUY05DWFctY0tCQU5GOHhVb19yUHB6SklEcW45Zms3YkY1ZmVTLWswQ1NzOXZydm5XQUVVdnVhcENWSFIxSmc1bWJNbkpHNTdfZjgzbHNFTWhLcVBUT0tuNV9Vbw?oc=5",
-   "published": "2026-12-09T15:30:15+00:00",
-   "title": "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues"
+   "link": "https://www.cruisemapper.com/news/17032-uscg-medevacs-queen-elizabeth-crew-near-puerto-rico",
+   "published": "2026-12-09T16:47:16+00:00",
+   "title": "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7787,6 +7855,11 @@
     "published": "2026-12-09T15:30:15+00:00",
     "source": "nationalenquirer.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T16:47:16+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
   "score": 85,
@@ -20179,6 +20252,39 @@
   "topic": "Lawrence County flood rescue",
   "us": true
  },
+ "learjet-crash-maintenance-records-gap": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T16:47:16+00:00",
+  "headlines": [
+   "Learjet Crash: Maintenance Records Gap Exposed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:47:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFAxcC0ya0tLTmtrNGpObXlieVBFX29adUVmcTBzTDZ4Um5oMVI4ZENUdVJYaXRKcmdJMmVDTTVIOHBZbkRNdzQ2NmYwcmZ0MGxzamJSbi10Ynp1amxPNl8yeFJYYWtFMjFkaTJYV056MmRoVV9SOUNmQ1BwNWFVM2xUZXdyU2FHbUZVOWdoV19NYURoZzUwYWduRmFYc0hT?oc=5",
+   "published": "2026-12-09T16:28:07+00:00",
+   "title": "Learjet Crash: Maintenance Records Gap Exposed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFAxcC0ya0tLTmtrNGpObXlieVBFX29adUVmcTBzTDZ4Um5oMVI4ZENUdVJYaXRKcmdJMmVDTTVIOHBZbkRNdzQ2NmYwcmZ0MGxzamJSbi10Ynp1amxPNl8yeFJYYWtFMjFkaTJYV056MmRoVV9SOUNmQ1BwNWFVM2xUZXdyU2FHbUZVOWdoV19NYURoZzUwYWduRmFYc0hT?oc=5",
+  "names": [],
+  "one_line": "An investigation into a Learjet crash exposes a significant gap in maintenance records.",
+  "recent": [
+   {
+    "published": "2026-12-09T16:28:07+00:00",
+    "source": "Manufacturing.net",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Manufacturing.net"
+  ],
+  "title": "Learjet Crash: Maintenance Records Gap Exposed",
+  "topic": "Learjet crash maintenance records gap",
+  "us": false
+ },
  "legend-of-the-seas-cabo-rojo": {
   "alerted": null,
   "big_sent": false,
@@ -26248,6 +26354,39 @@
   ],
   "title": "Construction begins on second ship in series for Oceania Cruises",
   "topic": "Oceania Arietta steel cutting",
+  "us": true
+ },
+ "oceania-cruises-around-the-world-voyage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T16:47:16+00:00",
+  "headlines": [
+   "Oceania Cruises Announces 180-Day Around the World Voyage: From Miami to New York"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:47:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2MyaUlwY2JHSXJlTkJaTWYwZG54WW5wQWlzYXRoN3hNS3YybGdkOS03cVhxY01hVmhaZHVpNm03RnVhWDRvY2NVcFdYNnhxQjVCNzdvbW9QTWdJVUZkRGNKNXJxVmtJSTktVWtjTnN3aGIxdXkyTGl2TzEzb0ZFU3dDamNPWHNERlkza2FlVWRTajE1Y1hObVF6X0E0RUJyR1FTamJ0MmE?oc=5",
+   "published": "2026-12-09T16:25:32+00:00",
+   "title": "Oceania Cruises Announces 180-Day Around the World Voyage: From Miami to New York"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2MyaUlwY2JHSXJlTkJaTWYwZG54WW5wQWlzYXRoN3hNS3YybGdkOS03cVhxY01hVmhaZHVpNm03RnVhWDRvY2NVcFdYNnhxQjVCNzdvbW9QTWdJVUZkRGNKNXJxVmtJSTktVWtjTnN3aGIxdXkyTGl2TzEzb0ZFU3dDamNPWHNERlkza2FlVWRTajE1Y1hObVF6X0E0RUJyR1FTamJ0MmE?oc=5",
+  "names": [],
+  "one_line": "Oceania Cruises has announced a 180-day around the world voyage from Miami to New York.",
+  "recent": [
+   {
+    "published": "2026-12-09T16:25:32+00:00",
+    "source": "Cruise Fever",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Fever"
+  ],
+  "title": "Oceania Cruises Announces 180-Day Around the World Voyage: From Miami to New York",
+  "topic": "Oceania Cruises around the world voyage",
   "us": true
  },
  "oceanled-sport-mini-rgbw-light": {
@@ -36184,6 +36323,39 @@
   ],
   "title": "The ‘Titanic’ Door That Saved Rose Spent Nearly 20 Years in Storage. Then It Sold for $718,750",
   "topic": "Titanic movie prop door auction",
+  "us": true
+ },
+ "titanic-era-law-yacht-death-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T16:47:16+00:00",
+  "headlines": [
+   "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:47:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzFVOUZGbDA0b0RTakZnX0xmWU9lZzBTT3M4VzBDbkQxcDBIeGtPVWhKVFdQbDJ1cExrY0RDRHV1REhHdmJ0aWN6V1V1ZGZoUG12T3pkNDlXVnFwTG9VeHlvSDBzYjUtRHlsdm5tUlQ3d3FoaWwwS2lOQUJDeHFJNEdOT3VJVWpMS1HSAY8BQVVfeXFMTmVxMFQ1aFRzYkVqNnZza1pDWU5LOHNvNmhLV1ZWbURTbkdua1UyMnIyaHlHX2VtUmVNbDN2eF8xNkdrQ0xLY3UzQ19tcVJQdzRVMFRMSXB0V0FheFI2SkptaFFFeEpzYnZJV0NYcFNfVVZPZmV0VjFWd1NkYjdlOGVKSl90OXJyamV5WFF5d1k?oc=5",
+   "published": "2026-12-09T16:18:45+00:00",
+   "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzFVOUZGbDA0b0RTakZnX0xmWU9lZzBTT3M4VzBDbkQxcDBIeGtPVWhKVFdQbDJ1cExrY0RDRHV1REhHdmJ0aWN6V1V1ZGZoUG12T3pkNDlXVnFwTG9VeHlvSDBzYjUtRHlsdm5tUlQ3d3FoaWwwS2lOQUJDeHFJNEdOT3VJVWpMS1HSAY8BQVVfeXFMTmVxMFQ1aFRzYkVqNnZza1pDWU5LOHNvNmhLV1ZWbURTbkdua1UyMnIyaHlHX2VtUmVNbDN2eF8xNkdrQ0xLY3UzQ19tcVJQdzRVMFRMSXB0V0FheFI2SkptaFFFeEpzYnZJV0NYcFNfVVZPZmV0VjFWd1NkYjdlOGVKSl90OXJyamV5WFF5d1k?oc=5",
+  "names": [],
+  "one_line": "A Titanic-era law is being used to challenge a $50 million lawsuit over an Irishwoman's death on a yacht in New York.",
+  "recent": [
+   {
+    "published": "2026-12-09T16:18:45+00:00",
+    "source": "Irish Mirror",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Irish Mirror"
+  ],
+  "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
+  "topic": "Titanic-era law yacht lawsuit",
   "us": true
  },
  "titanic-fashion-reinterpretation": {

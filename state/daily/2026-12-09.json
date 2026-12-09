@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 90,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1726,6 +1726,48 @@
    "story": "piscataway-condo-fire",
    "title": "Heavy fire rips through multiple condos in Piscataway",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-era-law-yacht-death-lawsuit",
+   "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "oceania-cruises-around-the-world-voyage",
+   "title": "Oceania Cruises Announces 180-Day Around the World Voyage: From Miami to New York",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "caudwell-marine-ax300-diesel-outboard-launch",
+   "title": "AX300 Diesel Outboard Launched in Europe, the Middle East",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "brazen-drive-by-shooting-n2",
+   "title": "Dashcam Captures Biker Fire At Truck In Brazen Drive-By Shooting On N2 | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "learjet-crash-maintenance-records-gap",
+   "title": "Learjet Crash: Maintenance Records Gap Exposed",
+   "us": false
   }
  ],
  "morning_sent": true,
