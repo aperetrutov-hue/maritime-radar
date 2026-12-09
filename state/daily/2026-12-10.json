@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -152,6 +152,13 @@
    "score": 60,
    "story": "stranded-sailor-help-sign-key-west",
    "title": "Stranded sailor’s simple message helps save him after 2 days off Florida coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 missing after boat capsizes off San Francisco coast: Coast Guard",
    "us": true
   }
  ],
