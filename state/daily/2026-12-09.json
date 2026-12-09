@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 127,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -2229,6 +2229,34 @@
    "story": "fish-byproducts-marine-oil-technology",
    "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "danube-ancient-iron-cargo",
+   "title": "A Sunken Cargo of 2,200-Year-Old Iron Is Discovered in the Danube, Changing Perceptions of Prehistoric Trading",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uscg-towing-vessel-crew-fatigue-alert",
+   "title": "Coast Guard Warns Workboat Operators of Fatigue Risks From Reduced Manning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "pickles-reef-boat-rescue",
+   "title": "Coast Guard rescues 2 people after boat takes on water near Pickles Reef",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
+   "us": true
   }
  ],
  "morning_sent": true,
