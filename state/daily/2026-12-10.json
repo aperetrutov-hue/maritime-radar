@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [
   {
@@ -42,6 +42,27 @@
    "score": 92,
    "story": "mississippi-river-tanker-allision",
    "title": "Faulty Steering Component Caused Tanker's Collision With New Orleans Paddlewheeler, Federal Report Finds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Electrical issue led to New Orleans riverboat disaster, NTSB report says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB report cites equipment issues as cause of tanker, riverboat crash on Mississippi River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shinnecock-canal-car-remains-found",
+   "title": "Remains of Missing Man Likely Found in Car Submerged in Shinnecock Canal",
    "us": true
   }
  ],
