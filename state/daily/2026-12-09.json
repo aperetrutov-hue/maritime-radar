@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 91,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1767,6 +1767,20 @@
    "score": 15,
    "story": "learjet-crash-maintenance-records-gap",
    "title": "Learjet Crash: Maintenance Records Gap Exposed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Flipped truck crash on I-75 leaves one injured, fire department says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "princess-royal-south-georgia-voyage-vega",
+   "title": "Princess Royal Joins South Georgia Heritage Trust Voyage on Vega",
    "us": false
   }
  ],

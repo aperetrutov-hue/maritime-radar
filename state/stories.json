@@ -19795,24 +19795,30 @@
   "eff": 35,
   "first_seen": "2026-12-08T14:18:40+00:00",
   "headlines": [
-   "Crash between car and tanker truck causes spill, Knox County Sheriff’s Office says",
    "Emergency crews respond after West Knox County crash leaves tanker overturned",
    "Road closed after tanker carrying fuel overturns, spills during West Knox County crash",
    "Knox County diesel tanker crash prompts response from Tennessee conservation department",
    "Crash between car and tanker truck causes diesel spill, Knox County Sheriff’s Office says",
-   "Westland Drive closed after tanker truck crash near I‑40"
+   "Westland Drive closed after tanker truck crash near I‑40",
+   "Flipped truck crash on I-75 leaves one injured, fire department says"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T07:24:48+00:00",
+  "last_seen": "2026-12-09T16:57:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3RkdWhSLVRVNEtOb3hVQkRvaXZmUV9pVVMwLVEteWlVeVc2Y2NlZklfMm43Q0d0NjlZckRxWmppaWtFZ1hleXBwcEVublN1VmNQdHhkcEdaRkRWclVZUHRYZDJuRFp3UndVMFAxQ2R1MUI5WnBjYy1NV0hhS2NxU3hhbFpCSFplcUNTNjNfal9IemFOMGEzbldVNVQyRV9CVzFSWlhuS3dRc0ExQWJvZXRoMjV3TUZGMVBkV2FsZmY0V1VvbXlvb1NB?oc=5",
-   "published": "2026-12-08T19:04:00+00:00",
-   "title": "Westland Drive closed after tanker truck crash near I‑40"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFNYQVZ2RlRKU21tRDR6MldjOF9RU0J6MVRFX0FSMXJ4Tl9oRERTcVlHWUphTWRMclJ1YlpXQktnRFlJNGlaSEhzZmZibVBrb0JtOUVkMUQtSkZNVkY1OFBfY25Wdk5yVl84eXhCX1BwcWlVSWZPM0RUZVBITjl2dTNUT00tR0JSdVIzdVR2amp6b3R4SzBfaUJ6a09ZdjRkbmdB?oc=5",
+   "published": "2026-12-09T15:43:00+00:00",
+   "title": "Flipped truck crash on I-75 leaves one injured, fire department says"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXRadUN2dlZ5RS0tWnJQbGNHVlozZVNqS011VVh3b1ZWc1JleVFGRnZqQ3dua0VCVXJiamxnUkJYZV9kN3NIZzAwUjJVOGhSRXBKQzNpaWduaDJCZ3RUVWxidGpuQ2NucmVlejJBbFQxQWxIOEZiRllOZDVmSVF1R3IzRzdHelFUdld3T2JzUDhiNDRYYWt4VVc4QlN2YW45ZS1sRk9XMlVHUkJlN19HdktRMUo?oc=5",
   "names": [],
   "one_line": "A diesel tanker crash in Knox County prompted a response from the Tennessee conservation department.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-09T15:43:00+00:00",
+    "source": "WVLT",
+    "trade": false
+   }
+  ],
   "score": 35,
   "sources": [
    "WVLT",
@@ -29329,6 +29335,41 @@
   "title": "Effects of strike at Prince Rupert port rippling across energy sector: CEOs",
   "topic": "Prince Rupert port strike impact",
   "us": true
+ },
+ "princess-royal-south-georgia-voyage-vega": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T16:57:12+00:00",
+  "headlines": [
+   "Princess Royal Joins South Georgia Heritage Trust Voyage on Vega"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:57:12+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/princess-royal-joins-south-georgia-heritage-trust-voyage-on-vega/",
+   "published": "2026-12-09T16:55:15+00:00",
+   "title": "Princess Royal Joins South Georgia Heritage Trust Voyage on Vega"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/princess-royal-joins-south-georgia-heritage-trust-voyage-on-vega/",
+  "names": [
+   "Princess Royal"
+  ],
+  "one_line": "The Princess Royal joined an expedition voyage aboard the vessel Vega to South Georgia to unveil conservation milestones for the South Georgia Heritage Trust.",
+  "recent": [
+   {
+    "published": "2026-12-09T16:55:15+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Princess Royal Joins South Georgia Heritage Trust Voyage on Vega",
+  "topic": "Princess Royal South Georgia expedition",
+  "us": false
  },
  "progreso-christmas-cruises-2026": {
   "alerted": null,
