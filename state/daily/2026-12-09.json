@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -192,6 +192,36 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Maritime security: Four lessons from the Strait of Hormuz crisis"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatar Blames Iran For Attack On LNG Carrier Umm Slal In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Destroyer USS Zumwalt Returns After Upgrade With New Missile Launch Modules"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan Prepares To Build Submarines With Vertical Launch Systems For Long-Range Missiles By 2031"
+  },
+  {
+   "conf": 90,
+   "reason": "Lifting of sanctions on tankers linked to Iran.",
+   "title": "US Lifts Sanctions On Eight Tankers Linked To Iran Or Iran-Affiliated Groups"
+  },
+  {
+   "conf": 100,
+   "reason": "Filipino seafarers refuse to sail through the Red Sea due to armed conflict threat.",
+   "title": "Six Filipino Seafarers Refuse To Sail Through Red Sea Over Armed Conflict Threat"
+  },
+  {
+   "conf": 75,
+   "reason": "Crisis-related shipping adjustments for Middle East energy transport.",
+   "title": "India Allows State Refiners To Charter Chinese Ships For Middle East Oil And Gas Imports"
   }
  ],
  "items": [
@@ -1187,6 +1217,34 @@
    "score": 75,
    "story": "nyc-ferry-tugboat-collision",
    "title": "NYC Ferry Collision Near Staten Island Sends Passenger to Hospital",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "cargo-ship-marino-papenburg-collision",
+   "title": "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ransomware-attacks-shipping-ports-surge",
+   "title": "Ransomware Attacks On Shipping Lines, Ports And Shipyards Surge 224% In 2026, New Report Finds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-royal-navy-autonomous-mine-system",
+   "title": "UK Royal Navy’s First Autonomous Mine Neutralising System Is Ready For Deployment Around The World",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uscg-arctic-security-cutters-newport",
+   "title": "US Coast Guard Announces 2 Arctic Security Cutters To Be Based In Newport In Rhode Island",
    "us": true
   }
  ],

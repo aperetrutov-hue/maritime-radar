@@ -5574,6 +5574,43 @@
   "topic": "Cargo ship grounding rescue",
   "us": false
  },
+ "cargo-ship-marino-papenburg-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T12:44:51+00:00",
+  "brk_score": 62,
+  "first_seen": "2026-12-09T12:44:51+00:00",
+  "headlines": [
+   "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:44:51+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/cargo-ship-marino-partly-sinks-papenburg-sea-lock/?utm_source=rss&utm_medium=rss&utm_campaign=cargo-ship-marino-partly-sinks-papenburg-sea-lock",
+   "published": "2026-12-09T12:36:09+00:00",
+   "title": "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision"
+  },
+  "link": "https://www.marineinsight.com/cargo-ship-marino-partly-sinks-papenburg-sea-lock/?utm_source=rss&utm_medium=rss&utm_campaign=cargo-ship-marino-partly-sinks-papenburg-sea-lock",
+  "names": [
+   "Marino"
+  ],
+  "one_line": "The inland cargo ship Marino partly sank in a German sea lock after colliding with another vessel in dense fog.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:36:09+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 62,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision",
+  "topic": "Cargo ship Marino sinks in lock",
+  "us": false
+ },
  "cargo-ship-sinks-anzali-port": {
   "alerted": "2026-12-02T12:20:38+00:00",
   "big_sent": false,
@@ -16203,33 +16240,6 @@
   "topic": "Restaurant noise complaint",
   "us": false
  },
- "haegwangho-sinking": {
-  "alerted": "2026-12-02T12:42:03+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "eff": 22,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Coast Guard Finds Apparent Fire Damage on Sunk Fishing Boat Haegwangho, No Missing Persons Located Yet",
-   "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say - ABC News - Breaking News, Latest News and Videos"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVBWU084MGg1YTQzaUZNaW9hb0hEaTlBOXczMTBSeVhWRVV4Mm04c3pZZFYxUG9CVGZZQk5iazhKVjdMVW9tYjlFS0E3ZnlabG9jNmM3UURaNUFBQVdWZXZKT21IVHJ6ektyTEhBcXQ0NE5aenJFSlJHTUFGNHc4Q1BQcWdCYnZaaUZjdnEtYW4tbEItOER5UFJKRk1XbXluektfaFlR0gGrAUFVX3lxTFBsZV93VDNHRkV5WGU4dzZJek5CaVFmZTlZaHQya3ZqTDhfQ0lIWWJwTTZGaUVYUFJkcHViTXNYRWhVTlU0NGloZGhQOFMxNVBVbFBRanoxaVRHWkhCYmZsbzdXRVU5UVZKNjJ0cEY3bkxucjF2eWxRYmFMSVVmR0d2emk4UG40TmFmbzRJanBEMGpwTFVYMUJxeTM0RUZRb0hGQWFwU2pITkpSMA?oc=5",
-  "names": [
-   "Haegwangho"
-  ],
-  "one_line": "At least six people are dead and over 100 missing after a ferry capsized in Indonesia.",
-  "score": 85,
-  "sources": [
-   "news.sbs.co.kr",
-   "ABC News - Breaking News, Latest News and Videos"
-  ],
-  "started": "2026-11-19T08:00:00+00:00",
-  "title": "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say - ABC News - Breaking News, Latest News and Videos",
-  "topic": "Fishing boat Haegwangho fire and sinking",
-  "us": false
- },
  "haiti-travel-advisory-cruise-impact": {
   "alerted": null,
   "big_sent": false,
@@ -17597,30 +17607,6 @@
   "title": "Relatives of Victims in Hokkaido Tour Boat Sinking Divided Over Whether to Preserve Vessel’s Hull",
   "topic": "Hokkaido tour boat sinking debate",
   "us": false
- },
- "holiday-gifts-guide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "We found the 25 best last-minute gifts that’ll arrive in time for the holidays",
-   "Disneyland Tickets 2027: New $249 Deal Offers Southern California Residents 3 Park Days"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5USF84SERNQjZaZS16XzdNT3Vwb2RQX0JOcUJBVGtyVUZfTi1vNXhTcWJaUVdYZ1haOXdnenh5UFIwV3YwUWRnell2VzE0ZWhGNS1XVHJrZGdGWFNmQ2pPVm1LcWhpQ20tS3M5bXVCbkZQUQ?oc=5",
-  "names": [],
-  "one_line": "A list of best last-minute gifts for the holidays.",
-  "score": 0,
-  "sources": [
-   "CNN",
-   "Speaks Media"
-  ],
-  "title": "We found the 25 best last-minute gifts that’ll arrive in time for the holidays",
-  "topic": "Holiday gift ideas",
-  "us": true
  },
  "holland-america-asia-ports": {
   "alerted": null,
@@ -19004,30 +18990,6 @@
   ],
   "title": "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes",
   "topic": "Evening news briefing",
-  "us": false
- },
- "irish-road-deaths": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "168 people have died on Irish roads so far this year",
-   "Restaurant in historic Cork landmark to close after almost 15 years"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTgzNDlqVy1kdzBwLXBQak1OTjlWck5VSGFmOWhpcHZQQ3V4Zl9wbldvaDhiakFWV3ROemc2Ty1DaUp0YnlvUnpYdDUxcU5KVkI3QUJYejVQUVhnYjNsaTlFcW9BRjFFSFpmQnI0SXREcGdkQkEzMWlISm9PbWF4Z0JGS1J5UHpad05DaFY5RnBKZ0VReFNRODBYZHU5a3BDZHNkLUtR?oc=5",
-  "names": [],
-  "one_line": "Road accident statistics show that 168 people have died on Irish roads so far this year.",
-  "score": 5,
-  "sources": [
-   "Irish Independent",
-   "Extra.ie"
-  ],
-  "title": "168 people have died on Irish roads so far this year",
-  "topic": "Irish road traffic fatalities",
   "us": false
  },
  "island-evolution-sea-trials": {
@@ -30776,34 +30738,36 @@
   "first_seen": "2026-12-08T20:17:11+00:00",
   "headlines": [
    "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
-   "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops"
+   "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops",
+   "Ransomware Attacks On Shipping Lines, Ports And Shipyards Surge 224% In 2026, New Report Finds"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T01:17:15+00:00",
+  "last_seen": "2026-12-09T12:44:51+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/ransomware-attacks-on-ships-soar-as-cyber-threat-goes-from-it-to-ops",
-   "published": "2026-12-09T00:49:49+00:00",
-   "title": "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops"
+   "link": "https://www.marineinsight.com/ransomware-attacks-shipping-ports-shipyards-surge/?utm_source=rss&utm_medium=rss&utm_campaign=ransomware-attacks-shipping-ports-shipyards-surge",
+   "published": "2026-12-09T12:31:02+00:00",
+   "title": "Ransomware Attacks On Shipping Lines, Ports And Shipyards Surge 224% In 2026, New Report Finds"
   },
   "link": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
   "names": [],
   "one_line": "Ransomware attacks targeting shipping companies, ports, and shipyards surged significantly in 2026.",
   "recent": [
    {
-    "published": "2026-12-08T18:05:10+00:00",
-    "source": "gCaptain",
+    "published": "2026-12-09T00:49:49+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    },
    {
-    "published": "2026-12-09T00:49:49+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-09T12:31:02+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
   "score": 50,
   "sources": [
    "gCaptain",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Insight"
   ],
   "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
   "topic": "Ransomware attacks surge on shipping and ports",
@@ -33292,30 +33256,6 @@
   ],
   "title": "Maiden season: Seven Seas Prestige",
   "topic": "Seven Seas Prestige maiden season",
-  "us": true
- },
- "shakopee-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -58,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Charges: Speeding driver tried to lane split before causing deadly Shakopee crash",
-   "Teen killed in Russell County crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM25KSVRZa2xRdlRtd0ZlRk9OVzgzN3BhTDdtZG9lbDF5Vm0zTjlMTnZiVXRMd0xxcGk1ZU90NkcybkZsd1BuV3o0VkVTVnM2dEtMUUFUMmlzLXB3TUVXbjByWi1ibmdlR1Bpc29wYlZkYVkyeEdWc0ZJVGV5VWYtdWxXdlRIb29rSXJYdFBaVzRtc2twZzZaVjdDUE9MLXNSV2U5dkg5dUQ0QjM4NVpQeUZiZjY0ZVZyZElpakxQMA?oc=5",
-  "names": [],
-  "one_line": "A speeding driver caused a deadly crash in Shakopee after trying to lane split.",
-  "score": 5,
-  "sources": [
-   "Bring Me The News",
-   "WKYT"
-  ],
-  "title": "Charges: Speeding driver tried to lane split before causing deadly Shakopee crash",
-  "topic": "Deadly Shakopee car crash",
   "us": true
  },
  "shakti-pumps-launch": {
@@ -38328,30 +38268,6 @@
   "topic": "Curacao quad bike crash",
   "us": false
  },
- "triton-central-basketball": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Triton Central boys take control in overtime to defeat Waldron",
-   "Indian Creek Boys JV Basketball @ Triton Central"
-  ],
-  "hot": "titanic-titan",
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa0N0c2pxcXRvM1hPczZXX01PazROcXBXanRFeU1pZXREZFVoZV9XaDZ6bS05Z1ZxdXhYWEs5dU1TaWh5MDdDZ0lhTFJRaFBKNGlCc0tDdUpMdEFHNzVyY2ZhUHFCODVhbkdRSUt6SjQ5M3RfXzNiWkxldTlXdnhQcUhEZ0xiLWduclNDNGhTNEh2ZzR5QkRDNUFEMVY0Y21PXzloQjEwVDhBa1hVYkJ2YWg1SGJrbmZ0UzVQQmFFZThBTUpwdE1mc085R3h2RWpMLXNKUHlfQU84MmpHYnV3?oc=5",
-  "names": [],
-  "one_line": "Triton Central defeated Waldron in overtime.",
-  "score": 10,
-  "sources": [
-   "Shelby News",
-   "MaxPreps"
-  ],
-  "title": "Triton Central boys take control in overtime to defeat Waldron",
-  "topic": "High school basketball",
-  "us": true
- },
  "tui-passenger-jailed-diversion": {
   "alerted": null,
   "big_sent": false,
@@ -38983,6 +38899,39 @@
   "topic": "Fatal police pursuit crash",
   "us": false
  },
+ "uk-royal-navy-autonomous-mine-system": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T12:44:51+00:00",
+  "headlines": [
+   "UK Royal Navy’s First Autonomous Mine Neutralising System Is Ready For Deployment Around The World"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:44:51+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/project-mako-royal-navy-mine-neutralising-system/?utm_source=rss&utm_medium=rss&utm_campaign=project-mako-royal-navy-mine-neutralising-system",
+   "published": "2026-12-09T12:25:37+00:00",
+   "title": "UK Royal Navy’s First Autonomous Mine Neutralising System Is Ready For Deployment Around The World"
+  },
+  "link": "https://www.marineinsight.com/project-mako-royal-navy-mine-neutralising-system/?utm_source=rss&utm_medium=rss&utm_campaign=project-mako-royal-navy-mine-neutralising-system",
+  "names": [],
+  "one_line": "The UK Royal Navy has prepared Project Mako, its first autonomous mine neutralising system, for global deployment.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:25:37+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "UK Royal Navy’s First Autonomous Mine Neutralising System Is Ready For Deployment Around The World",
+  "topic": "UK Royal Navy autonomous mine system",
+  "us": false
+ },
  "un-food-insecurity-warning": {
   "alerted": null,
   "big_sent": false,
@@ -39469,6 +39418,39 @@
   ],
   "title": "Coast Guard Apprehends 32 Off Southern California",
   "topic": "Coast Guard southern California interception",
+  "us": true
+ },
+ "uscg-arctic-security-cutters-newport": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T12:44:51+00:00",
+  "headlines": [
+   "US Coast Guard Announces 2 Arctic Security Cutters To Be Based In Newport In Rhode Island"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:44:51+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/us-coast-guard-arctic-security-cutters-newport/?utm_source=rss&utm_medium=rss&utm_campaign=us-coast-guard-arctic-security-cutters-newport",
+   "published": "2026-12-09T12:23:21+00:00",
+   "title": "US Coast Guard Announces 2 Arctic Security Cutters To Be Based In Newport In Rhode Island"
+  },
+  "link": "https://www.marineinsight.com/us-coast-guard-arctic-security-cutters-newport/?utm_source=rss&utm_medium=rss&utm_campaign=us-coast-guard-arctic-security-cutters-newport",
+  "names": [],
+  "one_line": "The US Coast Guard selected Newport, Rhode Island, as the homeport for two new Arctic Security Cutters.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:23:21+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Coast Guard Announces 2 Arctic Security Cutters To Be Based In Newport In Rhode Island",
+  "topic": "US Coast Guard Arctic cutters base",
   "us": true
  },
  "uscg-bahamas-rescue": {
@@ -42484,31 +42466,6 @@
     "views": 74937
    }
   ]
- },
- "zaev-titanic-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Zaev sot dëshmon në rastin “Titanik”",
-   "Woman sings the soundtrack of the movie \"Titanic\", her dog \"joins\" her in a captivating duet"
-  ],
-  "hot": "titanic-titan",
-  "last_seen": "2026-12-02T12:42:03+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWkhQSUtrbGZfLWF6N2NnWDhGQ19ydzhESmEyZWFBS29CR05EYU1yM2UxNDctQUpzVTduTFpSNnphN3lWMnhySlh4MFZ4dHhGOXprTF91WHcxa0Y0eGVoeVVUTm9WSXBTX2FUb1Q5aUtPSHBuSWxDYjl1Rmg1eWFYZ3Q3blBLSE03ZG5UeW5sRmJSXy14LWxCalFlVGpoM3Z6Ym90ZE12VFhJZmh3R3ljTUZ3ajJlcHRqX2dSN19tVW51cVpqQUdZRGVqOUl6WnEwTlc0REptZkZnNDNxSHo5ag?oc=5",
-  "names": [
-   "Zaev"
-  ],
-  "one_line": "A woman sings the Titanic movie soundtrack in a viral video accompanied by her dog.",
-  "score": 15,
-  "sources": [
-   "Bota Sot"
-  ],
-  "title": "Woman sings the soundtrack of the movie \"Titanic\", her dog \"joins\" her in a captivating duet",
-  "topic": "Zaev testifies in Titanic case",
-  "us": true
  },
  "zeus-cat-train-travels": {
   "alerted": null,
