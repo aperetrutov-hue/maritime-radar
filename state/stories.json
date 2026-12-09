@@ -9220,7 +9220,7 @@
  },
  "costa-favolosa-passenger-missing-st-kitts": {
   "alerted": "2026-12-07T19:54:35+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-08T18:11:32+00:00",
   "brk_score": 75,
@@ -9231,27 +9231,25 @@
    "Cruise Passenger Missing After Ship Departs St. Kitts Without Him",
    "Police Seek Missing Costa Favolosa Passenger After St. Kitts Port Visit",
    "Cruise passenger missing after Caribbean stop",
-   "Police Appeal For Cruise Passenger Missing After Costa Favolosa Leaves St. Kitts"
+   "Police Appeal For Cruise Passenger Missing After Costa Favolosa Leaves St. Kitts",
+   "Hungarian Passenger Zoltan Ignacz Missing After Leaving Costa Favolosa in St. Kitts"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-08T19:19:24+00:00",
+  "last_seen": "2026-12-09T12:54:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3VHTGlBOHVSYWpkUnQteFhvejQ2dkJ1cGtkVDdtOTNCUWJoeXh4b1dOUXR4dXVjTmVSZHZJaXF0MEFxQ3ZTZ1RHc3lObGRhWFFwU21HaHNqWEhZeFpodHRlRkx3RjAwbWZuLTRHc1B0anZabmtPanBCcFdhcndDZjhNRzE2X0NDVkNB?oc=5",
-   "published": "2026-12-08T15:35:18+00:00",
-   "title": "Cruise passenger missing after Caribbean stop"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalVvRHZWWWZUQzA4ZU1oSlFDUEVqYzIwR2dzRW5UbS1LaHQxbDJoOGZSLWhSS296R3E0VzZFVzdiYklEZEozNWM2NEJHWkZZYnpLOHVHU05IZ0daTmN4a2lNcHBXajR3MzAtaGtPelJlTkFnM1B0bkRVbnBfZ0kzcVg2Qk1pUmNnd3NCOE5MRlE4bWtz?oc=5",
+   "published": "2026-12-09T05:16:00+00:00",
+   "title": "Hungarian Passenger Zoltan Ignacz Missing After Leaving Costa Favolosa in St. Kitts"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3VHTGlBOHVSYWpkUnQteFhvejQ2dkJ1cGtkVDdtOTNCUWJoeXh4b1dOUXR4dXVjTmVSZHZJaXF0MEFxQ3ZTZ1RHc3lObGRhWFFwU21HaHNqWEhZeFpodHRlRkx3RjAwbWZuLTRHc1B0anZabmtPanBCcFdhcndDZjhNRzE2X0NDVkNB?oc=5",
-  "names": [],
+  "names": [
+   "Zoltan Ignacz"
+  ],
   "one_line": "A cruise passenger was reported missing after the ship departed from a Caribbean port stop.",
   "recent": [
    {
-    "published": "2026-12-08T15:35:18+00:00",
-    "source": "AOL.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T15:20:16+00:00",
-    "source": "Cruise Mummy",
+    "published": "2026-12-09T05:16:00+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
@@ -9260,7 +9258,8 @@
    "Cruise Hive",
    "Cruise Addicts",
    "AOL.com",
-   "Cruise Mummy"
+   "Cruise Mummy",
+   "Wisevoter"
   ],
   "title": "Cruise passenger missing after Caribbean stop",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -11830,6 +11829,41 @@
   ],
   "title": "Last seconds of terror for duck hunter, 18, revealed in footage before death",
   "topic": "Duck hunter final footage investigation",
+  "us": false
+ },
+ "duke-dumont-titanic-slipways-concert": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T12:54:30+00:00",
+  "headlines": [
+   "Duke Dumont to headline Emerge 2027 Friday at Titanic Slipways, Belfast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:54:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUNlU1RIdE5JOHo3ZS00UXhfRTVONFU0SnZ1M2FrRjczcXFuQ3FyU01wWVpyakxOY2tYNmpVZHo5OFQ4OWNYOGhUNXUxanJKc2JGWTduWloxNUpVZ3ZvWXJZZFlaWmIxZGtZM0dWMXIyNVB1Ymc4bWRyRGlhSWswNw?oc=5",
+   "published": "2026-12-09T12:49:24+00:00",
+   "title": "Duke Dumont to headline Emerge 2027 Friday at Titanic Slipways, Belfast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUNlU1RIdE5JOHo3ZS00UXhfRTVONFU0SnZ1M2FrRjczcXFuQ3FyU01wWVpyakxOY2tYNmpVZHo5OFQ4OWNYOGhUNXUxanJKc2JGWTduWloxNUpVZ3ZvWXJZZFlaWmIxZGtZM0dWMXIyNVB1Ymc4bWRyRGlhSWswNw?oc=5",
+  "names": [
+   "Duke Dumont"
+  ],
+  "one_line": "Duke Dumont is scheduled to headline Emerge 2027 at Titanic Slipways in Belfast.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:49:24+00:00",
+    "source": "LoveBelfast",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "LoveBelfast"
+  ],
+  "title": "Duke Dumont to headline Emerge 2027 Friday at Titanic Slipways, Belfast",
+  "topic": "Duke Dumont at Titanic Slipways",
   "us": false
  },
  "dunfermline-football-match": {
@@ -22864,6 +22898,39 @@
   "topic": "Mayor wife e-bike assault",
   "us": true
  },
+ "mbuya-nehanda-ferry-disaster-inquiry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T12:54:30+00:00",
+  "headlines": [
+   "Inquiry into Mbuya Nehanda ferry disaster that claimed 97 lives delayed by funding"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:54:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazd2V0o4Y2pJVTJUUlU3aGJXUEJlXzc3UVRONVYtWU1GLURWN2laWGxUZ21EME5TYjFXc3ZfY2JOaFZzd0RQZlFUQXc0anV4QmxiYUh1WWVndmFocnVqb1BhQ0JIdWxOZGFISHhhVTFRdFhDblR4b0dXdXFpajBubHM0NDdTX3RKalYwVXkxbFNJaGhlRHBjRG9pOXVfVDdnX1ZNdDJyY0E1TVVoWmFxMTNkajRBbXFJc2JwNmtR?oc=5",
+   "published": "2026-12-09T12:49:11+00:00",
+   "title": "Inquiry into Mbuya Nehanda ferry disaster that claimed 97 lives delayed by funding"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazd2V0o4Y2pJVTJUUlU3aGJXUEJlXzc3UVRONVYtWU1GLURWN2laWGxUZ21EME5TYjFXc3ZfY2JOaFZzd0RQZlFUQXc0anV4QmxiYUh1WWVndmFocnVqb1BhQ0JIdWxOZGFISHhhVTFRdFhDblR4b0dXdXFpajBubHM0NDdTX3RKalYwVXkxbFNJaGhlRHBjRG9pOXVfVDdnX1ZNdDJyY0E1TVVoWmFxMTNkajRBbXFJc2JwNmtR?oc=5",
+  "names": [],
+  "one_line": "The inquiry into the Mbuya Nehanda ferry disaster has been delayed due to funding issues.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:49:11+00:00",
+    "source": "Pindula News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Pindula News"
+  ],
+  "title": "Inquiry into Mbuya Nehanda ferry disaster that claimed 97 lives delayed by funding",
+  "topic": "Mbuya Nehanda ferry disaster inquiry",
+  "us": false
+ },
  "mccaysville-river-flooding": {
   "alerted": null,
   "big_sent": false,
@@ -32528,6 +32595,41 @@
   ],
   "title": "In 1915, San Francisco opened the 65-acre Joy Zone at its World’s Fair; the amusement park featured a wor",
   "topic": "San Francisco 1915 fair history",
+  "us": true
+ },
+ "san-francisco-boat-capsizes-missing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T12:54:30+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-09T12:54:30+00:00",
+  "headlines": [
+   "3 Missing, 1 Hospitalized After Boat Capsizes Off San Francisco Coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T12:54:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2FzNzFOaEJ5X2Ftb25ZS2ctdXc3ZTRsTV9CVl9IdFduaWl4ZkhER25BZ1ctZEd0OVBlRXNwZ3o5bGFXV19EZTdmWmQtMUQ2NUdPUU1hMk9CQkFLVjFUUFI1WnBiR2JfcnVjcnc3MWI3c0EwUHZkZDJnNkZ4TDNPVVE1VTVkZno1QVd3NlpMM2pJLTBPUWpSd2ZkeVpEdU5KUGp2LVlBcGQ?oc=5",
+   "published": "2026-12-09T12:41:45+00:00",
+   "title": "3 Missing, 1 Hospitalized After Boat Capsizes Off San Francisco Coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2FzNzFOaEJ5X2Ftb25ZS2ctdXc3ZTRsTV9CVl9IdFduaWl4ZkhER25BZ1ctZEd0OVBlRXNwZ3o5bGFXV19EZTdmWmQtMUQ2NUdPUU1hMk9CQkFLVjFUUFI1WnBiR2JfcnVjcnc3MWI3c0EwUHZkZDJnNkZ4TDNPVVE1VTVkZno1QVd3NlpMM2pJLTBPUWpSd2ZkeVpEdU5KUGp2LVlBcGQ?oc=5",
+  "names": [],
+  "one_line": "Three people are missing and one is hospitalized after a boat capsized off the San Francisco coast.",
+  "recent": [
+   {
+    "published": "2026-12-09T12:41:45+00:00",
+    "source": "People.com",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "People.com"
+  ],
+  "title": "3 Missing, 1 Hospitalized After Boat Capsizes Off San Francisco Coast",
+  "topic": "San Francisco boat capsizes",
   "us": true
  },
  "san-francisco-events-roundup-dec": {

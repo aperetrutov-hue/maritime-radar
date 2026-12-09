@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 46,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1246,6 +1246,34 @@
    "story": "uscg-arctic-security-cutters-newport",
    "title": "US Coast Guard Announces 2 Arctic Security Cutters To Be Based In Newport In Rhode Island",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 Missing, 1 Hospitalized After Boat Capsizes Off San Francisco Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mbuya-nehanda-ferry-disaster-inquiry",
+   "title": "Inquiry into Mbuya Nehanda ferry disaster that claimed 97 lives delayed by funding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Hungarian Passenger Zoltan Ignacz Missing After Leaving Costa Favolosa in St. Kitts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "duke-dumont-titanic-slipways-concert",
+   "title": "Duke Dumont to headline Emerge 2027 Friday at Titanic Slipways, Belfast",
+   "us": false
   }
  ],
  "morning_sent": true,
