@@ -1,5 +1,5 @@
 {
- "ai_calls": 96,
+ "ai_calls": 98,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -261,6 +261,11 @@
    "conf": 95,
    "reason": "Nationwide energy crisis and shutdown directly linked to US sanctions and blockade against Iran.",
    "title": "Iran orders nationwide shutdown to save gas and fuel as US blockade deepens energy crisis"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly discusses geopolitical strategy and troop movements related to the ongoing war in Ukraine.",
+   "title": "Zelenskyy says Russia benefits if Trump pulls troops from Europe during shutdown"
   }
  ],
  "items": [
@@ -1810,6 +1815,48 @@
    "story": "celebrity-eclipse-passenger-death-dominica",
    "title": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Electric equipment triggered steering malfunction that caused New Orleans tanker crash, feds say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "knox-county-car-tanker-crash",
+   "title": "Holiday Woman Uninjured in Deadly Five-Vehicle Crash Involving Fuel Tanker on U.S. 19",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "ohio-school-shooting",
+   "title": "2 die at hospital following shooting outside Ohio elementary school",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bond-set-accused-killer",
+   "title": "Bond set at $2M for accused killer, who says girls were 'savagely beating' her daughter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "trump-nyc-attack-punishment",
+   "title": "'This kid is an animal' | Trump wants harsher punishment for boy in deadly NYC attack",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "vestas-wind-turbine-blade-break",
+   "title": "Second Vestas 15MW Wind Turbine Blade Breaks Causing Investor Concern",
+   "us": false
   }
  ],
  "morning_sent": true,
