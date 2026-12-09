@@ -1,7 +1,13 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "Traffic collapse caused by ongoing Ukrainian military strikes in the Sea of Azov conflict zone.",
+   "title": "Traffic at Sea of Azov Ports Has Collapsed Due to Ukrainian Strikes"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -30,6 +36,13 @@
    "story": "portuguese-navy-drone-carrier",
    "title": "Commissioning phase completed for future Portuguese Navy drone carrier",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 92,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Faulty Steering Component Caused Tanker's Collision With New Orleans Paddlewheeler, Federal Report Finds",
+   "us": true
   }
  ],
  "morning_sent": false,
