@@ -9205,40 +9205,6 @@
   "topic": "DUI suspect crashes into guardrail",
   "us": true
  },
- "covid-variant-pj-2-1": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-02T23:28:50+00:00",
-  "headlines": [
-   "New PJ.2.1 Covid Variant Drives Cases Higher Across US"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T23:28:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MWTBGTW9Fc2ZjcWhjd2NWUWp2TUUyVG5kZkJFUEFMRDlGRnBwTUxiakVRYUxIRVdmVWdKQ2VjRmVITWRxVWdTcUVBN3dldUwtZG1BbG43djF4MDdWNk13?oc=5",
-   "published": "2026-12-02T23:16:00+00:00",
-   "title": "New PJ.2.1 Covid Variant Drives Cases Higher Across US"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MWTBGTW9Fc2ZjcWhjd2NWUWp2TUUyVG5kZkJFUEFMRDlGRnBwTUxiakVRYUxIRVdmVWdKQ2VjRmVITWRxVWdTcUVBN3dldUwtZG1BbG43djF4MDdWNk13?oc=5",
-  "names": [],
-  "one_line": "A new Covid variant is driving up case numbers across the United States.",
-  "recent": [
-   {
-    "published": "2026-12-02T23:16:00+00:00",
-    "source": "bsinews.id",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "bsinews.id"
-  ],
-  "title": "New PJ.2.1 Covid Variant Drives Cases Higher Across US",
-  "topic": "New Covid variant cases",
-  "us": true
- },
  "cozumel-crocodile-attack": {
   "alerted": null,
   "big_sent": false,
@@ -9296,14 +9262,15 @@
   "breaking": false,
   "first_seen": "2026-12-09T18:14:49+00:00",
   "headlines": [
-   "CPT Towage orders ASD tug for Chilean port operations"
+   "CPT Towage orders ASD tug for Chilean port operations",
+   "Damen Signs Contract with CPT Towage for ASD Tug 2312"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T18:14:49+00:00",
+  "last_seen": "2026-12-09T23:44:14+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/cpt-towage-damen-tug-order",
-   "published": "2026-12-09T17:39:02+00:00",
-   "title": "CPT Towage orders ASD tug for Chilean port operations"
+   "link": "https://maritime-executive.com/article/damen-signs-contract-with-cpt-towage-for-asd-tug-2312",
+   "published": "2026-12-09T23:28:01+00:00",
+   "title": "Damen Signs Contract with CPT Towage for ASD Tug 2312"
   },
   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/cpt-towage-damen-tug-order",
   "names": [],
@@ -9313,11 +9280,17 @@
     "published": "2026-12-09T17:39:02+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-09T23:28:01+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 20,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "The Maritime Executive"
   ],
   "title": "CPT Towage orders ASD tug for Chilean port operations",
   "topic": "Harbour tug order for Chile",
@@ -9857,19 +9830,19 @@
   "eff": 60,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "Arup-SYSTRA JV Tapped to Design New Key Bridge",
    "Arup-SIBT JV to lead cable-stayed design for new Key Bridge",
    "Arup-SYSTRA Wins $95M Design Contract for Baltimore’s Francis Scott Key Bridge Rebuild",
    "New Key Bridge design to restore Baltimore freight link",
    "The Shadow Math Behind the Key Bridge Split:",
-   "Maryland advances Key bridge replacement with design, demo contracts"
+   "Maryland advances Key bridge replacement with design, demo contracts",
+   "Key Bridge collapse: Criminal defense could be disqualified before trial"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-09T18:14:49+00:00",
+  "last_seen": "2026-12-09T23:44:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVRHXzdDU2pUMG9WUUpCdmVxaXNPZGQwaWJMT2h0ZU9UcFRjV2xleEU2UGF3aXFVYy05c2lUbjRObWpDVnVZN3VDaFBmckcxUU84YzhOeVNQdUFlZy02SjhfWjJkVW0tWDNUQk96SzZ1N3FGLXZQTnB4UHh1WU80eHhrRTJOaV9lUUdSMXp2TWs0MUw1OXgw?oc=5",
-   "published": "2026-12-09T16:34:09+00:00",
-   "title": "Maryland advances Key bridge replacement with design, demo contracts"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVBlWDVSLWJlRkhNa1kzVm5YUXpCU1R0NmNSc3RERWhEVUFkeEQtOTFsTGN4bVpvNWNRYVMxSEVqWWVQcXppV0xnRkZRdUxoVVJSeVlPdmtqMGxCMDEwclNEVkhMTC1tb1d0MXV6YWFNcnB6bXBmb1JrX3czZjRuYVBLbw?oc=5",
+   "published": "2026-12-09T22:24:12+00:00",
+   "title": "Key Bridge collapse: Criminal defense could be disqualified before trial"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
   "names": [
@@ -9882,6 +9855,11 @@
     "published": "2026-12-09T16:34:09+00:00",
     "source": "WorkBoat",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T22:24:12+00:00",
+    "source": "Baltimore Sun",
+    "trade": false
    }
   ],
   "score": 70,
@@ -9893,7 +9871,8 @@
    "Construction Review",
    "Port Technology",
    "The Maryland Wire",
-   "WorkBoat"
+   "WorkBoat",
+   "Baltimore Sun"
   ],
   "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
   "topic": "Key Bridge collapse trial date",
@@ -12020,6 +11999,39 @@
   "topic": "Vessel grounded off Turkiye",
   "us": false
  },
+ "everllence-ethanol-engines-bulk-carriers": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T23:44:14+00:00",
+  "headlines": [
+   "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T23:44:14+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
+   "published": "2026-12-09T23:31:45+00:00",
+   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers"
+  },
+  "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
+  "names": [],
+  "one_line": "Everllence secures orders for ethanol-capable two-stroke engines for 12 new bulk carriers.",
+  "recent": [
+   {
+    "published": "2026-12-09T23:31:45+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
+  "topic": "Ethanol engines for bulk carriers",
+  "us": false
+ },
  "everllence-tt-line-propulsion-order": {
   "alerted": null,
   "big_sent": false,
@@ -12256,6 +12268,39 @@
   ],
   "title": "Eymard Marine Construction and Repair Builds M/V Steel City",
   "topic": "Eymard Marine builds M/V Steel City",
+  "us": true
+ },
+ "eymard-marine-steel-city-tug": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T23:44:14+00:00",
+  "headlines": [
+   "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T23:44:14+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/eymard-marine-construction-repair-builds-vessel-for-hines-furlong-line",
+   "published": "2026-12-09T23:24:48+00:00",
+   "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line"
+  },
+  "link": "https://maritime-executive.com/article/eymard-marine-construction-repair-builds-vessel-for-hines-furlong-line",
+  "names": [],
+  "one_line": "Eymard Marine Construction builds the new vessel M/V Steel City for Hines Furlong Line.",
+  "recent": [
+   {
+    "published": "2026-12-09T23:24:48+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 22,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line",
+  "topic": "New towboat construction",
   "us": true
  },
  "fairhaven-boat-explosion-storm": {
@@ -14764,50 +14809,25 @@
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
    "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
    "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
    "Search launched for three missing boaters west of Golden Gate Bridge",
    "3 boaters missing after capsizing near Golden Gate",
-   "3 boaters missing after capsizing west of Golden Gate Bridge"
+   "3 boaters missing after capsizing west of Golden Gate Bridge",
+   "3 people still missing as capsized boat is recovered under Golden Gate Bridge"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-09T16:08:40+00:00",
+  "last_seen": "2026-12-09T23:44:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORVpNdmlJVm9OdUdkVzBHemlSM2FOcmptOWxKSDRNbkxRYUxxRmN1SkExeWJDX1RYVVZyaEhBV2ZRN2VKaW8zT0xiNnhLV1h5TXFCQ01zSUNRT184UVNCZngzcnVfb3pwTGM1YmZOcWYxQ2puaGtydGwyM1BxMXFSZkVn?oc=5",
-   "published": "2026-12-09T15:18:13+00:00",
-   "title": "3 boaters missing after capsizing west of Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2hmbUZYMFBUb3VlX2ZOY0FmQy15bTlGWEZ2X0tsZUt4elIzQkcxSHdjbDdlRThmMG52a1hXb0FLdzNWcUYza0F5ei1wd09INFAtOXphWU5uVGgxbHdjbExvakVfSGZhTjdoalhHYXB6dVJaR29ZZk9SMjVFV25PSTYxcFFwWlE?oc=5",
+   "published": "2026-12-09T23:14:06+00:00",
+   "title": "3 people still missing as capsized boat is recovered under Golden Gate Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
   "one_line": "Three people are missing after a boat capsized off the San Francisco coast near the Golden Gate Bridge.",
   "recent": [
    {
-    "published": "2026-12-09T06:21:44+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T06:29:57+00:00",
-    "source": "ABC7 Bay Area",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T06:39:59+00:00",
-    "source": "SFGATE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T07:03:20+00:00",
-    "source": "SFGATE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T07:21:57+00:00",
-    "source": "upi",
-    "trade": false
-   },
-   {
     "published": "2026-12-09T15:18:13+00:00",
     "source": "The San Francisco Standard",
     "trade": false
@@ -14815,6 +14835,11 @@
    {
     "published": "2026-12-09T15:18:13+00:00",
     "source": "The San Francisco Standard",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T23:14:06+00:00",
+    "source": "San Francisco Chronicle",
     "trade": false
    }
   ],
@@ -14824,7 +14849,8 @@
    "ABC7 Bay Area",
    "SFGATE",
    "upi",
-   "The San Francisco Standard"
+   "The San Francisco Standard",
+   "San Francisco Chronicle"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -16489,69 +16515,6 @@
   ],
   "title": "Deadly crash shuts down highway between Bay Area and Central Valley",
   "topic": "Highway crash shuts down road",
-  "us": true
- },
- "highway-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-02T17:51:31+00:00",
-  "brk_score": 15,
-  "eff": -43,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "1 dead; driver in custody after tractor-trailer crash on Route 109 in North Lindenhurst",
-   "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
-   "One-eyed driver who hit and killed pensioner almost exactly a year after ploughing into another elderly woman is spared jail",
-   "Odalis Fernandez Rodriguez charged with driving while ability impaired in fatal North Lindenhurst crash",
-   "Off-duty NYPD detective killed in crash with tractor trailer"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T23:28:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanJfd2NJR2V4NVNaSUFyeEUtYUxUVlR1bHNIRXVnbDlHUXRzbklXTm05YXZTNHVfWjNXcXk4UmlSM1dUOGFfLUd3S3U2V0drU0lwWVg0ak9saHFkMGNjNi1WRGJMOWNLa2c4dXQyQVRmU0RZUmQwdUloWE1vU0xHUkx3S24yUWdEWkdRdFZXRzV4eFU?oc=5",
-   "published": "2026-12-02T22:54:03+00:00",
-   "title": "Off-duty NYPD detective killed in crash with tractor trailer"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVzlva1h2UDU4aUZRTnhicW1tdXBFV21iUjFQa0FwN0VkdTlxMnVvbHJoYUJZb3N2ZEduU0hRQ0JMSmlBMWxYX3NhU2Z3bUMwaGQzMUNQc3NpYnRHanVRR0dQbGQtUWpnT0tfVnNlby1wZm44eFVNdTZQQ0ZBLVE?oc=5",
-  "names": [
-   "Odalis Fernandez Rodriguez"
-  ],
-  "one_line": "One person died and a driver is in custody following a tractor-trailer crash on Route 109 in North Lindenhurst.",
-  "recent": [
-   {
-    "published": "2026-12-02T15:47:32+00:00",
-    "source": "Newsday",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T17:35:47+00:00",
-    "source": "Newsday",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T13:54:17+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T19:04:57+00:00",
-    "source": "Newsday",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T22:54:03+00:00",
-    "source": "Newsday",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Newsday",
-   "Daily Mail"
-  ],
-  "title": "1 dead, 1 driver in custody after tractor trailer crash on Route 109 in North Lindenhurst",
-  "topic": "Fatal tractor-trailer highway crash",
   "us": true
  },
  "hines-furlong-line-pusher-tug": {
@@ -22514,16 +22477,16 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Cause of astonishing Mississippi River riverboat crash revealed",
    "Faulty Steering Component Caused Tanker's Collision With New Orleans Paddlewheeler, Federal Report Finds",
    "Electrical issue led to New Orleans riverboat disaster, NTSB report says",
    "NTSB report cites equipment issues as cause of tanker, riverboat crash on Mississippi River",
    "NTSB issues preliminary findings on tanker's crash into riverboat",
-   "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting"
+   "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting",
+   "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T23:15:20+00:00",
+  "last_seen": "2026-12-09T23:44:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNR0xWQ1J2a3EtcjkxV2VuQnZNSkhEeDNES3lXWXQtSUJ0Y2JrYTNjRThWVUtnU3VVcG9mSXlpanotWVFqdkl4S1cwVlRnb25GQ3FTa1VENldDSG9zb2NMT0Q5WGczRnBoYlJjRDNidUpIRE8yZGRrNW9Ic3lBZEppMUVhSXpkdm9NZll3RmtJX3owYWFBOVE4RVRpakV3ZmZlekJrZnJnZ3hYU05rYkVXVFhqTUFadHI4MWJvc2lJVkxfU0Q4MXBvYnYwV2FXSkI0NWZNWElWZmFieFpab1VFM0ZsZGwteUVWRWxnSGpkRFpJb2V1dl9ZQW9IS2YtTzgyd2RkWDFLVm1vc3RXSzk0cUdjRnhjeHhpNGN5a1RmTXF6bzh3ajQ0QVQ1RHJhejRqel9yOUQ0RG5wa2R6Uy1KS0JJdw?oc=5",
    "published": "2026-12-09T23:04:15+00:00",
@@ -22537,11 +22500,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T17:01:50+00:00",
-    "source": "WOAI",
-    "trade": false
-   },
    {
     "published": "2026-12-09T17:01:07+00:00",
     "source": "KATU",
@@ -22636,6 +22594,11 @@
     "published": "2026-12-09T23:04:15+00:00",
     "source": "wwltv.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T17:39:07+00:00",
+    "source": "The Shreveport-Bossier City Advocate",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22668,7 +22631,8 @@
    "FOX 13 Tampa Bay",
    "LiveNOW from FOX",
    "Seatrade Cruise News",
-   "wwltv.com"
+   "wwltv.com",
+   "The Shreveport-Bossier City Advocate"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -30632,6 +30596,39 @@
   "topic": "Saltash Titanic murder mystery cancelled",
   "us": false
  },
+ "samawat-ht-italy-libya-logistics": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T23:44:14+00:00",
+  "headlines": [
+   "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T23:44:14+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/samawat-ht-partner-to-offer-full-logistics-services-between-italy-libya",
+   "published": "2026-12-09T23:11:35+00:00",
+   "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya"
+  },
+  "link": "https://maritime-executive.com/article/samawat-ht-partner-to-offer-full-logistics-services-between-italy-libya",
+  "names": [],
+  "one_line": "Samawat Maritime and H.T. Agenzia Marittima partner to provide logistics services between Italy and Libya.",
+  "recent": [
+   {
+    "published": "2026-12-09T23:11:35+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya",
+  "topic": "Italy-Libya logistics partnership",
+  "us": false
+ },
  "san-antonio-ice-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -36648,34 +36645,6 @@
   ],
   "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
   "topic": "cargo ship grounded storm Turkey",
-  "us": false
- },
- "turkey-cocaine-ship-seizure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -18,
-  "first_seen": "2026-12-02T23:28:50+00:00",
-  "headlines": [
-   "Turkey Seizes 136 kg of Cocaine From Cameroon-Flagged Ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T23:28:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1pSemQ1aVo5RHhsd1JCZmU4ZVItakhqaExuZzdJeGdRN0I0a0UyRFRPWHUtZGFlSWdJTm1LNmRRbmF4enlweHA5V0lNdmlqRTVxS0F5a2ZSVmthRXlsQmFDWWZpTFF1VElKTjNCYUhleTN3bHFTT2FtRFEtZ1BKaldoUkdBeFQtX2t4YmNpNDJRTkduMVFmWXlrcmlDTmJYaC1wRUZTb0tsQlhNTnN0S3RoZDZ5WVRnWTVrWjRwWQ?oc=5",
-   "published": "2026-12-02T09:27:05+00:00",
-   "title": "Turkey Seizes 136 kg of Cocaine From Cameroon-Flagged Ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1pSemQ1aVo5RHhsd1JCZmU4ZVItakhqaExuZzdJeGdRN0I0a0UyRFRPWHUtZGFlSWdJTm1LNmRRbmF4enlweHA5V0lNdmlqRTVxS0F5a2ZSVmthRXlsQmFDWWZpTFF1VElKTjNCYUhleTN3bHFTT2FtRFEtZ1BKaldoUkdBeFQtX2t4YmNpNDJRTkduMVFmWXlrcmlDTmJYaC1wRUZTb0tsQlhNTnN0S3RoZDZ5WVRnWTVrWjRwWQ?oc=5",
-  "names": [],
-  "one_line": "Turkish authorities seized 136 kilograms of cocaine from a Cameroon-flagged cargo ship.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "Business in Cameroon"
-  ],
-  "title": "Turkey Seizes 136 kg of Cocaine From Cameroon-Flagged Ship",
-  "topic": "Cocaine seized on cargo ship",
   "us": false
  },
  "turkish-cmal-ferry-delivery": {

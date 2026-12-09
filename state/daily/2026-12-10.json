@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -159,6 +159,55 @@
    "score": 85,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "3 missing after boat capsizes off San Francisco coast: Coast Guard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "everllence-ethanol-engines-bulk-carriers",
+   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cpt-towage-asd-tug-chile",
+   "title": "Damen Signs Contract with CPT Towage for ASD Tug 2312",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 22,
+   "story": "eymard-marine-steel-city-tug",
+   "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "samawat-ht-italy-libya-logistics",
+   "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "3 people still missing as capsized boat is recovered under Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "dali-key-bridge",
+   "title": "Key Bridge collapse: Criminal defense could be disqualified before trial",
    "us": true
   }
  ],
