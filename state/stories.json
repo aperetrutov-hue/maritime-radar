@@ -28577,6 +28577,41 @@
   "topic": "Piper Comanche crash report",
   "us": true
  },
+ "piscataway-condo-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T16:18:15+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-09T16:18:15+00:00",
+  "headlines": [
+   "Heavy fire rips through multiple condos in Piscataway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T16:18:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlFkU3R0QzFybGs4eUc2RjZ0bmtHUU5TRGR4UkZmaWlzTEFrV1pncU5SZm9pbzg3NU95Z25XUEExNUx6M0cwRW9hOGRRRjZ0UmM4dEd5bHAybFJxTm55MUFTbFc3UlctQ092R0Jlc2oyQTFjT0NxeWdPejVJcWphVHRzSFRfSERuNjRGX3hjN1ZfcDFaRnhHQnhzMGlLa1dFbzAzSnF5aThoOHVMS3c?oc=5",
+   "published": "2026-12-09T13:51:00+00:00",
+   "title": "Heavy fire rips through multiple condos in Piscataway"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlFkU3R0QzFybGs4eUc2RjZ0bmtHUU5TRGR4UkZmaWlzTEFrV1pncU5SZm9pbzg3NU95Z25XUEExNUx6M0cwRW9hOGRRRjZ0UmM4dEd5bHAybFJxTm55MUFTbFc3UlctQ092R0Jlc2oyQTFjT0NxeWdPejVJcWphVHRzSFRfSERuNjRGX3hjN1ZfcDFaRnhHQnhzMGlLa1dFbzAzSnF5aThoOHVMS3c?oc=5",
+  "names": [],
+  "one_line": "A heavy fire tore through multiple condominiums in Piscataway.",
+  "recent": [
+   {
+    "published": "2026-12-09T13:51:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Heavy fire rips through multiple condos in Piscataway",
+  "topic": "Piscataway condo fire",
+  "us": true
+ },
  "pitt-meadows-serious-collision": {
   "alerted": null,
   "big_sent": false,

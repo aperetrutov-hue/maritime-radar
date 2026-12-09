@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 89,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1719,6 +1719,13 @@
    "story": "sea-watch-libya-med-rescue",
    "title": "Sea-Watch accuses Libyan authorities of violence amid multiple rescue operations in Mediterranean",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "piscataway-condo-fire",
+   "title": "Heavy fire rips through multiple condos in Piscataway",
+   "us": true
   }
  ],
  "morning_sent": true,
