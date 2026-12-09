@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 65,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -1477,6 +1477,55 @@
    "score": 10,
    "story": "tribeca-apartment-fire",
    "title": "Fire Injures Three in 38th-Floor Apartment at 40 Harrison St. in TriBeCa",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "glasgow-central-station-collapse",
+   "title": "'Glasgow Central Station remains shut': historic building collapses further after",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "turkish-coal-mine-explosion",
+   "title": "Blackened miners evacuate a Turkish coal mine after an explosion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "brazilian-mafia-execution-portugal",
+   "title": "Execution of young man by Brazilian mafia shows how much crime is changing in Portugal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "macys-titanic-exhibition-herald-square",
+   "title": "Macy's Turns Santaland Into The Titanic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hertfordshire-historical-stories",
+   "title": "Hertfordshire's most bizarre historical newspaper stories",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "macys-titanic-exhibition-herald-square",
+   "title": "Macy's Herald Square Flagship Opens Titanic Exhibition in February 2027, Tickets From $30",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "circassian-shipwreck-150-years",
+   "title": "Commemorating 150 Years Since the Circassian Shipwreck",
    "us": true
   }
  ],
