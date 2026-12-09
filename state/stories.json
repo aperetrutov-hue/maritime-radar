@@ -110,22 +110,36 @@
   "breaking": true,
   "first_seen": "2026-12-09T05:19:08+00:00",
   "headlines": [
-   "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway"
+   "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway",
+   "Lagos truck crash: Five killed, three injured as truck rams minibus, pedestrians",
+   "Five Die, Three Injured as Truck Rams Into BRT Queue in Lagos"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T05:19:08+00:00",
+  "last_seen": "2026-12-09T06:07:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlNGaTdyb1gwSTZZeVJoMXl0N0pCN3BhT0tmRF9wRlBFVXBaVjBCYUxCRmpWV0J3WWE5SEsydk1wUWlnTUE3dDljTFM0NTBMTTBOVDAzT01lSklDVnFwV1FTOGd5UjZSRFRfSlhBLXptYzN2bWxvRlN0bXRsMmgybFl3czJSZjhwcEc3TFJR?oc=5",
-   "published": "2026-12-08T11:11:00+00:00",
-   "title": "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1JZT1RqLXN6eUh3ZGlRN1RfbTkxNkJzQjJmUmFPaGV1RUVMNmdMY3E4TWk5NDJBdmpyZk5wcDhpMnVRcTE4YnRnbUVPci1rTG9xdEk0OGFMeWtUZFlNbjI0M25SU250aU5XTDBTeXhkOUhKTUpKVUJkZ2kwNzUwV2Nvd3V4WVdENUJxdkRn?oc=5",
+   "published": "2026-12-09T05:55:04+00:00",
+   "title": "Five Die, Three Injured as Truck Rams Into BRT Queue in Lagos"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlNGaTdyb1gwSTZZeVJoMXl0N0pCN3BhT0tmRF9wRlBFVXBaVjBCYUxCRmpWV0J3WWE5SEsydk1wUWlnTUE3dDljTFM0NTBMTTBOVDAzT01lSklDVnFwV1FTOGd5UjZSRFRfSlhBLXptYzN2bWxvRlN0bXRsMmgybFl3czJSZjhwcEc3TFJR?oc=5",
   "names": [],
   "one_line": "Five people were killed and three injured in a brake failure truck crash on the Abeokuta-Lagos Expressway.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-09T05:55:04+00:00",
+    "source": "Legit.ng",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T05:55:04+00:00",
+    "source": "Legit.ng",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
-   "Head Topics"
+   "Head Topics",
+   "Legit.ng"
   ],
   "title": "Five Killed, Three Injured in Brake Failure Truck Crash on Abeokuta-Lagos Expressway",
   "topic": "Truck brake failure crash",
@@ -16880,6 +16894,41 @@
   "topic": "Barima ferry inquiry testimony",
   "us": false
  },
+ "guyana-ferry-inquiry-mv-barima": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T06:07:28+00:00",
+  "headlines": [
+   "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:07:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVBISWxkM3BNcFVHTEhWYnVQWW1jT3BTc1h0UnhHSTQzZUI5anFsTGZXWS1BUl96Slc0ZVd5V3VCTHJwdV9jVDBBQXdabDFHNDNrbjNuS19jeER5aU85dnYxYWZHMV9icjRscUpTQjRyeU9hbDdrdWVmVk9PNkMxV3pjRE9nbWVsTHZGMzBtaE1ncWZsdEZv?oc=5",
+   "published": "2026-12-09T05:25:12+00:00",
+   "title": "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVBISWxkM3BNcFVHTEhWYnVQWW1jT3BTc1h0UnhHSTQzZUI5anFsTGZXWS1BUl96Slc0ZVd5V3VCTHJwdV9jVDBBQXdabDFHNDNrbjNuS19jeER5aU85dnYxYWZHMV9icjRscUpTQjRyeU9hbDdrdWVmVk9PNkMxV3pjRE9nbWVsTHZGMzBtaE1ncWZsdEZv?oc=5",
+  "names": [
+   "MV Barima"
+  ],
+  "one_line": "An inquiry into the MV Barima ferry incident in Guyana hears testimony regarding hospital identification of victims.",
+  "recent": [
+   {
+    "published": "2026-12-09T05:25:12+00:00",
+    "source": "Antigua News",
+    "trade": false
+   }
+  ],
+  "score": 42,
+  "sources": [
+   "Antigua News"
+  ],
+  "title": "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims",
+  "topic": "MV Barima ferry inquiry",
+  "us": false
+ },
  "hackney-restaurant-drumming-complaint": {
   "alerted": null,
   "big_sent": false,
@@ -28004,6 +28053,41 @@
   "topic": "NTSB Sweden plane crash report",
   "us": true
  },
+ "nyc-ferry-tugboat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-09T06:07:28+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-09T06:07:28+00:00",
+  "headlines": [
+   "NYC ferry collides with tugboat near Staten Island"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:07:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEYxeVVpZTF0d2Q0SWNvaVUzRF91YmRlcnd3XzNFQ1g2d2VUUy1wWEFseldTTDNQWHRYTFhzWERKOG5feWdUUnlQMHRTcERpNGVWOHFKUFQ1di1NY09QNnNaOG9UUDBtNlpKaWtSNGFUOHFaTUJSUktydExNX19vT2c3dVVKX0pITEp3bk8yT1l3d1k?oc=5",
+   "published": "2026-12-09T06:03:00+00:00",
+   "title": "NYC ferry collides with tugboat near Staten Island"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEYxeVVpZTF0d2Q0SWNvaVUzRF91YmRlcnd3XzNFQ1g2d2VUUy1wWEFseldTTDNQWHRYTFhzWERKOG5feWdUUnlQMHRTcERpNGVWOHFKUFQ1di1NY09QNnNaOG9UUDBtNlpKaWtSNGFUOHFaTUJSUktydExNX19vT2c3dVVKX0pITEp3bk8yT1l3d1k?oc=5",
+  "names": [],
+  "one_line": "An NYC ferry collides with a tugboat near Staten Island.",
+  "recent": [
+   {
+    "published": "2026-12-09T06:03:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "New York Post"
+  ],
+  "title": "NYC ferry collides with tugboat near Staten Island",
+  "topic": "NYC ferry and tugboat collision",
+  "us": true
+ },
  "nyk-ns-united-acquisition": {
   "alerted": null,
   "big_sent": false,
@@ -37879,6 +37963,39 @@
   "topic": "Tanker crash memorial",
   "us": false
  },
+ "sydney-ferry-scrapped-outrage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T06:07:28+00:00",
+  "headlines": [
+   "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:07:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSU9Ld29FUE8wS3gzb2dKYWxra3lyaW0xdGFsYkYwX1hENGVNbDIxeVVnV0QySDVVeHhTdjBFRjVSWlp1NXJWd0liNllDQUhpS1EyejlSSjhrRGJkaFZQWnR2TEhENXVRdE5KV0RBaHRGX3Q3Z01zZ0ZmU1BpZm5PV2N6Rk1NcXZnUDZld3NZRGNkZWFwQ091WlA1Z3hmZjVpbFVRTVV3M1gxWU5BS0U0UkN0ck9lcGlCb2p1eTNNRzlwOGNLejl3cHhNVFdSRXZ0cFowRUJDVmRPdXpOUThGOWxIN3NveGVZa1VndnMzU1BDOGlvYndPWktCVk85Z1l2cDllQjQ0UlNjLTJY0gGSAkFVX3lxTE1INzlmZzdDUEFJVGI1QnJMLS1WNWNJcUdJYU5fWWhHNFJyLXJGQjNEVVNaYzVQM051d1d0dUU2ZWZBaDUyUkxqX2JlQWJQSEpRZE0tWGhOZFNJM05TOG1IVk00M2Jsa1U2OHphTlRrRHpobjZFSl9xX2M5Rk8zWUVtWTNXZXNTeVJ6eVBZd01ROEx3a0JPS2YyaFJkNEdVQTkyTXg4MG9TSlByRHhLOWpwYXpucWlGX0xLc3ZvSnQ5T21SMXgwRGZhbDhrUVRnN2pyNkpKV09OUDJaNE92TFp3MXN1aGJ3Y0NEeUNrYTBxZGJxeW5zTG5NaEY2bmY4OU5UMEotSktPcVc2U21meC11cnc?oc=5",
+   "published": "2026-12-09T06:02:52+00:00",
+   "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSU9Ld29FUE8wS3gzb2dKYWxra3lyaW0xdGFsYkYwX1hENGVNbDIxeVVnV0QySDVVeHhTdjBFRjVSWlp1NXJWd0liNllDQUhpS1EyejlSSjhrRGJkaFZQWnR2TEhENXVRdE5KV0RBaHRGX3Q3Z01zZ0ZmU1BpZm5PV2N6Rk1NcXZnUDZld3NZRGNkZWFwQ091WlA1Z3hmZjVpbFVRTVV3M1gxWU5BS0U0UkN0ck9lcGlCb2p1eTNNRzlwOGNLejl3cHhNVFdSRXZ0cFowRUJDVmRPdXpOUThGOWxIN3NveGVZa1VndnMzU1BDOGlvYndPWktCVk85Z1l2cDllQjQ0UlNjLTJY0gGSAkFVX3lxTE1INzlmZzdDUEFJVGI1QnJMLS1WNWNJcUdJYU5fWWhHNFJyLXJGQjNEVVNaYzVQM051d1d0dUU2ZWZBaDUyUkxqX2JlQWJQSEpRZE0tWGhOZFNJM05TOG1IVk00M2Jsa1U2OHphTlRrRHpobjZFSl9xX2M5Rk8zWUVtWTNXZXNTeVJ6eVBZd01ROEx3a0JPS2YyaFJkNEdVQTkyTXg4MG9TSlByRHhLOWpwYXpucWlGX0xLc3ZvSnQ5T21SMXgwRGZhbDhrUVRnN2pyNkpKV09OUDJaNE92TFp3MXN1aGJ3Y0NEeUNrYTBxZGJxeW5zTG5NaEY2bmY4OU5UMEotSktPcVc2U21meC11cnc?oc=5",
+  "names": [],
+  "one_line": "Outrage erupts in Sydney after an iconic local ferry is covertly towed away to be scrapped.",
+  "recent": [
+   {
+    "published": "2026-12-09T06:02:52+00:00",
+    "source": "News24",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "News24"
+  ],
+  "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap",
+  "topic": "Sydney ferry towed for scrap",
+  "us": false
+ },
  "taean-oil-spill-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -42118,6 +42235,39 @@
   "topic": "Varthur-Gunjur road traffic accidents",
   "us": false
  },
+ "vasa-warship-divers-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-09T06:07:28+00:00",
+  "headlines": [
+   "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-09T06:07:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVVnaWFhQXUtMEJQZ0huejdBdDVPNlMtd3gxOEowSkdHejF3MHhWS1hXUW9NNmI2aGhkTkF1OGJjSTQ1dUJOaklycVdOWWxGX2J6VDVidEpKbmhzOUZzaUVCSHlqb3c5T09ydjlsa2Fsa1dsYkFxRWVJelNyVTVIbF9LamNfaGU3SHpZenY3Zlo0SGhxUmVvOA?oc=5",
+   "published": "2026-12-09T06:00:00+00:00",
+   "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVVnaWFhQXUtMEJQZ0huejdBdDVPNlMtd3gxOEowSkdHejF3MHhWS1hXUW9NNmI2aGhkTkF1OGJjSTQ1dUJOaklycVdOWWxGX2J6VDVidEpKbmhzOUZzaUVCSHlqb3c5T09ydjlsa2Fsa1dsYkFxRWVJelNyVTVIbF9LamNfaGU3SHpZenY3Zlo0SGhxUmVvOA?oc=5",
+  "names": [],
+  "one_line": "Divers explore potential new pieces related to the historic sunken warship Vasa.",
+  "recent": [
+   {
+    "published": "2026-12-09T06:00:00+00:00",
+    "source": "DeeperBlue.com",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "DeeperBlue.com"
+  ],
+  "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?",
+  "topic": "Sunken warship Vasa divers",
+  "us": false
+ },
  "vermont-measles-outbreak": {
   "alerted": null,
   "big_sent": false,
@@ -43033,10 +43183,11 @@
   "breaking": true,
   "first_seen": "2026-12-09T03:13:31+00:00",
   "headlines": [
-   "Lane closures to be in place for days after crash causes 3,000-gallon diesel spill in West Knox County"
+   "Lane closures to be in place for days after crash causes 3,000-gallon diesel spill in West Knox County",
+   "Road, lane closures on Westland expected for the next several days as crews continue fuel spill clean-up"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T03:13:31+00:00",
+  "last_seen": "2026-12-09T06:07:28+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1VPSmdJSzFPYVlKRTVyTzJGel93Y0lEazFDZDY5bDVIQUVwYXJySmw5NnhXa0ZDMXF5RzM0ZVZXYjdRN3M2TmppOWV3WFo1aEZkaTdVTExNdGNPR1lXb29JYVE3NjJFVEhFT3dGTUcxMEQ1U3pYcWxmanM5M0JoYUNseUF6ekpYSG55MdIBkgFBVV95cUxOZ05QMVM2LUtrd0tHOU5RcFdlVDZ3YnhkSjdDbHVDbTYzaHZ2N29FaGFMRFdxMjNVWTZDbllRUlNfSUhuU0p4S0I5ZUprbnhrZkd3WkJQbUVJY1VsMjRLclJQRFNiOEd3ZmN1TGhEdXU2Q3ItVE5pXzY4eDdtWHA3cGc3c2F0bU11bXhiVC1mamxRQQ?oc=5",
    "published": "2026-12-08T14:09:55+00:00",
@@ -43048,7 +43199,8 @@
   "recent": [],
   "score": 20,
   "sources": [
-   "WATE 6 On Your Side"
+   "WATE 6 On Your Side",
+   "WBIR"
   ],
   "title": "Lane closures to be in place for days after crash causes 3,000-gallon diesel spill in West Knox County",
   "topic": "Diesel spill highway crash",

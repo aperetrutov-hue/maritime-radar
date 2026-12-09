@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -63,6 +63,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russian Navy chief expects Borei-class submarines to serve for another 30–40 years"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions linked to Iranian oil shadow network",
+   "title": "US sanctions four Greek brokers ‘linked to Iranian oil network’"
   }
  ],
  "items": [
@@ -512,6 +517,55 @@
    "score": 75,
    "story": "indonesia-ferry-capsizes",
    "title": "Indonesian ferry from Bali catches fire, leaving one dead, 172 rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "guyana-ferry-inquiry-mv-barima",
+   "title": "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "abeokuta-lagos-truck-crash",
+   "title": "Lagos truck crash: Five killed, three injured as truck rams minibus, pedestrians",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "west-knox-county-diesel-spill",
+   "title": "Road, lane closures on Westland expected for the next several days as crews continue fuel spill clean-up",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "abeokuta-lagos-truck-crash",
+   "title": "Five Die, Three Injured as Truck Rams Into BRT Queue in Lagos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "nyc-ferry-tugboat-collision",
+   "title": "NYC ferry collides with tugboat near Staten Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sydney-ferry-scrapped-outrage",
+   "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "vasa-warship-divers-discovery",
+   "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?",
    "us": false
   }
  ],
