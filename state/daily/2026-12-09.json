@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 63,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -239,6 +239,11 @@
    "conf": 65,
    "reason": "Geopolitical dispute involving tankers in the Near East with potential conflict-zone security implications.",
    "title": "Iran reacts to Qatar's tanker accusations · Near East News"
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses potential NATO military closure of Russia's Baltic route and naval strategy in conflict.",
+   "title": "‘Big ships are big targets’. A former Ukrainian Navy captain on what it would look like if NATO closed off Russia's only route out of the Baltic"
   }
  ],
  "items": [
@@ -1402,6 +1407,62 @@
    "score": 50,
    "story": "isle-of-wight-boat-driver-alcohol-tragedy",
    "title": "Boat driver drank 22 units of alcohol during Isle of Wight trip that ended in tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "agape-band-crash-video",
+   "title": "New video challenges earlier account of how Agape Band crash happened",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "macys-titanic-exhibition-herald-square",
+   "title": "Macy's Turns Santaland Into The Titanic 12/10/2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-water-scarcity",
+   "title": "Panama Canal to reduce vessel draft limit after record-low rainfall",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "disney-cruise-holiday-community-events",
+   "title": "Disney Cruise Line Spreads Holiday Cheer in Port Communities",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "caudwell-marine-ax300-us-launch",
+   "title": "AX300 Diesel Outboard Launched in US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "marina-team-quick-response-sunken-boat",
+   "title": "Marina team 'acted quickly' after boat sunk",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "1 taken to hospital after NYC Ferry collision off Staten Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mumbai-flying-electric-ferry",
+   "title": "Mumbai Unveils Flying Electric Ferry That Could Cut Airport Travel to 30 Minutes",
    "us": false
   }
  ],
