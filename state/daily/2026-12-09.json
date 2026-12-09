@@ -1,5 +1,5 @@
 {
- "ai_calls": 111,
+ "ai_calls": 113,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
@@ -276,6 +276,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike on an LNG carrier in a conflict context.",
+   "title": "Qatar Blames Iran for Strike on Its LNG Carrier Umm Slal"
+  },
+  {
+   "conf": 80,
+   "reason": "Abandoned ships and targeting connected to armed conflict zones.",
+   "title": "Abandoned ships litter Black Sea with deadly targeting on the rise"
+  },
+  {
+   "conf": 75,
+   "reason": "Sanctions-busting oil trader linked to state sanctions evasion networks.",
+   "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London"
+  },
+  {
+   "conf": 70,
+   "reason": "Release of a product tanker detained due to sanctions or conflict-related checks.",
+   "title": "Sweden Releases Chinese Product Tanker Detained Since May"
   }
  ],
  "items": [
@@ -1866,6 +1886,153 @@
    "score": 30,
    "story": "vestas-wind-turbine-blade-break",
    "title": "Second Vestas 15MW Wind Turbine Blade Breaks Causing Investor Concern",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "west-knox-county-diesel-spill",
+   "title": "Clearwater Man Killed in Five-Vehicle Crash Involving Fuel Tanker on US-19",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Passenger Missing After He Disembarked Ship at Caribbean Port and Never Returned",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "One rescued, 3 still missing after boat capsizes off SF coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dnv-ntua-nuclear-commercial-shipping",
+   "title": "DNV and NTUA explore potential for nuclear-powered commercial shipping",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Has the missing Costa Favolosa passenger been found? Not yet; St. Kitts police still appealing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-ship-end-of-lifespan",
+   "title": "What Happens To Massive Cruise Ships At The End Of Their Lifespan?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tesser-atomics-nuclear-ship-reactor",
+   "title": "Tesser Atomics Raises $5 Million Seed Round Led by DCVC to Bring Nuclear Power to Commercial Shipping",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tesser-atomics-nuclear-ship-reactor",
+   "title": "Tesser Atomics Raises $5 Million Seed Round for Nuclear-Powered Ship Reactor Triton",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "dali-key-bridge",
+   "title": "Maryland advances Key bridge replacement with design, demo contracts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cosco-shipping-methanol-containership",
+   "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uk-clean-shipping-funding",
+   "title": "UK Awards £121 Million to Advance Nearly 100 Clean Shipping Projects",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cpt-towage-asd-tug-chile",
+   "title": "CPT Towage orders ASD tug for Chilean port operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "octopuses-using-trash-homes-brazil",
+   "title": "Rare tiny octopuses off Brazil use trash as homes as shells vanish",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "japan-combat-support-usv-prototype",
+   "title": "Japan launches combat support USV prototype",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Atlantic Asphalt had no apparent issues before crash into docked cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "columbus-mother-charged-shooting",
+   "title": "Columbus mother charged in shooting deaths of 12- and 14-year-old girls",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "st-kitts-cruise-passenger-arrivals",
+   "title": "St. Kitts and Nevis welcomes 10,689 cruise passengers across four ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 missing after boat capsizes off San Francisco coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-royal-navy-autonomous-mine-system",
+   "title": "Royal Navy ‘ready’ to deploy first remotely operated mine-disposal system",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "halima-shipwreck-cuban-waters",
+   "title": "Thousands of People Search for Goods Among the Wreckage of the \"Halima\" Ship, Sunken in Cuban Waters",
    "us": false
   }
  ],
