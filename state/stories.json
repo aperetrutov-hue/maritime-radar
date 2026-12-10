@@ -4821,49 +4821,6 @@
   "topic": "Cargo ships trapped in Arctic ice",
   "us": false
  },
- "caribbean-cruise-medevac-helicopter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T17:21:20+00:00",
-  "brk_score": 30,
-  "eff": -15,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "They rescue, by helicopter, a 73-year-old Spaniard who was traveling on a cruise in the Caribbean",
-   "Cruise passenger’s vacation unexpectedly cut short by a helicopter rescue"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:51:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJHckg5cDJJNzdaOFJvWFhwV09IZWxNSlpDRHNiaDgzMElROUxSbW9sbndvLXJzQ1pLcVBwUEF1LXlyOHg2clVYOUJhbDRHdlFFVzNlNkRPcThzcXRmdVlvRFFGOEtCbmhkQWp3akYzam5mSURiRnhtSXVDSUhBdEJ4LVBNdXZRT2xjN1A1WHFxSWdMdWdB?oc=5",
-   "published": "2026-12-03T19:49:00+00:00",
-   "title": "Cruise passenger’s vacation unexpectedly cut short by a helicopter rescue"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkJHckg5cDJJNzdaOFJvWFhwV09IZWxNSlpDRHNiaDgzMElROUxSbW9sbndvLXJzQ1pLcVBwUEF1LXlyOHg2clVYOUJhbDRHdlFFVzNlNkRPcThzcXRmdVlvRFFGOEtCbmhkQWp3akYzam5mSURiRnhtSXVDSUhBdEJ4LVBNdXZRT2xjN1A1WHFxSWdMdWdB?oc=5",
-  "names": [],
-  "one_line": "A cruise passenger's vacation was cut short when they required a dramatic helicopter rescue.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:29:15+00:00",
-    "source": "Demócrata",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T19:49:00+00:00",
-    "source": "latination.com",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Demócrata",
-   "latination.com"
-  ],
-  "title": "Cruise passenger’s vacation unexpectedly cut short by a helicopter rescue",
-  "topic": "Helicopter rescue on cruise ship",
-  "us": true
- },
  "carmel-beach-shark-attack": {
   "alerted": null,
   "big_sent": false,
@@ -23689,40 +23646,6 @@
   "topic": "NTSB case report",
   "us": true
  },
- "ntsb-septa-fire-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-03T19:51:16+00:00",
-  "headlines": [
-   "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:51:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keXFnUThPSF9zc2dNS0RjTHhzYU1LTUw1d0RmVVBnbjlKUXg0UHV6YlhoWWpyMVhhQi1GZFVHOFMyWUpUSkJ0R0tzb0tsWkFVYkRLYjZ1RzdBQnBoZTJJZTdiQXJJZUZUcURSQk50a18?oc=5",
-   "published": "2026-12-03T19:46:44+00:00",
-   "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keXFnUThPSF9zc2dNS0RjTHhzYU1LTUw1d0RmVVBnbjlKUXg0UHV6YlhoWWpyMVhhQi1GZFVHOFMyWUpUSkJ0R0tzb0tsWkFVYkRLYjZ1RzdBQnBoZTJJZTdiQXJJZUZUcURSQk50a18?oc=5",
-  "names": [],
-  "one_line": "The NTSB will hold a news conference regarding the SEPTA fire investigation.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:46:44+00:00",
-    "source": "NTSB (.gov)",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NTSB (.gov)"
-  ],
-  "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation",
-  "topic": "NTSB SEPTA fire investigation",
-  "us": true
- },
  "ntsb-sweden-plane-crash-report": {
   "alerted": null,
   "big_sent": false,
@@ -23767,14 +23690,15 @@
    "NTSB Details Frantic Efforts to Stop Tanker From Hitting River Cruise Ship",
    "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
    "NTSB examines steering gear failure following New Orleans vessel collision",
-   "New report sheds light on New Orleans tanker, riverboat crash"
+   "New report sheds light on New Orleans tanker, riverboat crash",
+   "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-10T17:00:48+00:00",
+  "last_seen": "2026-12-10T19:55:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWhkRlcyUTVyaEp6Rm5CQk9nRzlhejA1bFc5UkRDMGR4NHgxdnJzTkw0dmxMU25uN2VLTDh4VlNQYS1yQjNtX0JCTmhTd0lreXZzSDhpa1U1SkdTQ19jbnVJdG1HUDc2a09RRWtMdkRuaTBJSk9VVEdRQlotaEZGVm9aVU5IUzlyeHV6eHQ5MDhJaklHTVFFMmJka2pHZVE?oc=5",
-   "published": "2026-12-10T15:51:40+00:00",
-   "title": "NTSB examines steering gear failure following New Orleans vessel collision"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BTFZoOF84TTFXR08yRTY1cTh1a1FfcVQ3ZnlvZXZFZTRzbm10RHdLZ19naDQ3dGRuQ3N0U0oxQ2NlT0Vnb21GQzFJVFBUN29pcHNBbE53emVBY21rRmNhMjI0eUFUalBpYXdiRHV1SGxadDBDdEM1dVNXSVV5b0U?oc=5",
+   "published": "2026-12-10T19:45:46+00:00",
+   "title": "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDVoeW1fUjYxSGVzZWE0WWlidlJqMUloRm5uVjBVMk9OYl9ycWl5V2c4UGt0Z3JRV2t6SWlGMHJHN0FNLXZDTkN1WEFxQ3B6c25ja3RmdFdxYU9jN2hPVmhTYnhXbWprQzhVMUxPVG5OSkhGcGZSazFxdklpV3pKaV9tcXlOQ1hscmNMNlJhck9raHZEcXFwZU5CZlQ5dE9XOW5fdXZ0QmxnX0ZCX2c?oc=5",
   "names": [
@@ -23784,11 +23708,6 @@
   ],
   "one_line": "The NTSB has revealed new findings regarding the American Heritage cruise ship incident.",
   "recent": [
-   {
-    "published": "2026-12-10T07:42:15+00:00",
-    "source": "bsinews.id",
-    "trade": false
-   },
    {
     "published": "2026-12-10T12:51:47+00:00",
     "source": "Rus Tourism News",
@@ -23803,6 +23722,11 @@
     "published": "2026-12-10T11:19:29+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T19:45:46+00:00",
+    "source": "CNN",
+    "trade": false
    }
   ],
   "score": 85,
@@ -23811,7 +23735,8 @@
    "The Maritime Executive",
    "Rus Tourism News",
    "safety4sea",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "CNN"
   ],
   "title": "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
   "topic": "NTSB tanker steering failure report",
@@ -25663,6 +25588,35 @@
   "title": "Three injured in high-speed crash on Pasco road",
   "topic": "Pasco road crash",
   "us": true
+ },
+ "pascuales-classic-surf-tournament": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:55:26+00:00",
+  "headlines": [
+   "ISA World Champ Alan Cleland Jr Wins Pascuales Classic Surf Tournament"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:55:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmRvTTFaSEdNZy01SUlZMGMya1pwZWs2eHNZOTV4YTlKcjU3MHlXWXFabnBQUTlTcTNueVFadkZaX1RZZnc2THZzX0RWNVVGdjJvajBiZkR3T3RXMTVoRmtPM2w0Zk10YVFiZy1PQ1J2TG1NTnFaYVJQLUxFRUNzUFlaWExQTGtWT3Z4eHAzV1h2eDNTa2IwaDBWTVhTVEY1VGpZ?oc=5",
+   "published": "2026-12-10T00:38:52+00:00",
+   "title": "ISA World Champ Alan Cleland Jr Wins Pascuales Classic Surf Tournament"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmRvTTFaSEdNZy01SUlZMGMya1pwZWs2eHNZOTV4YTlKcjU3MHlXWXFabnBQUTlTcTNueVFadkZaX1RZZnc2THZzX0RWNVVGdjJvajBiZkR3T3RXMTVoRmtPM2w0Zk10YVFiZy1PQ1J2TG1NTnFaYVJQLUxFRUNzUFlaWExQTGtWT3Z4eHAzV1h2eDNTa2IwaDBWTVhTVEY1VGpZ?oc=5",
+  "names": [
+   "Alan Cleland Jr"
+  ],
+  "one_line": "Surfer Alan Cleland Jr won the Pascuales Classic surf tournament.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "BeachGrit.com"
+  ],
+  "title": "ISA World Champ Alan Cleland Jr Wins Pascuales Classic Surf Tournament",
+  "topic": "Surfing tournament victory",
+  "us": false
  },
  "paul-zukunft-death": {
   "alerted": null,

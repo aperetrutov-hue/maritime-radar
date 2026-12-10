@@ -1,5 +1,5 @@
 {
- "ai_calls": 84,
+ "ai_calls": 86,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -235,6 +235,11 @@
    "conf": 85,
    "reason": "Russian oil export shifts affected by wartime sanctions and international trade rerouting.",
    "title": "Russian Oil Exports to Türkiye Fall by 51%"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to the Middle East conflict and Gulf disruptions impacting oil supply routes and windfall profits.",
+   "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink"
   }
  ],
  "items": [
@@ -1959,6 +1964,20 @@
    "story": "greer-fire-investigation",
    "title": "Cause of Greer Fire revealed",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pascuales-classic-surf-tournament",
+   "title": "ISA World Champ Alan Cleland Jr Wins Pascuales Classic Surf Tournament",
+   "us": false
   }
  ],
  "morning_sent": true,
