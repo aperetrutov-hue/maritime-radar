@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -530,6 +530,41 @@
    "score": 85,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cosco-shipping-methanol-containership",
+   "title": "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "isa-gto-100-yacht-launch",
+   "title": "How Technology Turns Into Comfort Aboard the Yacht Dagger",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "reconcraft-shipbuilding-expansion-oregon",
+   "title": "Shipbuilder ReconCraft expands Oregon facilities, expects to double capacity",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "master-boat-builders-suderman-young-tug",
+   "title": "Suderman and Young welcomes second escort tug in series",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "new-orleans-harbor-boat-capsizing",
+   "title": "U.S. Coast Guard responds to capsizing of passenger vessel in New Orleans [Image 10 of 10]",
    "us": true
   }
  ],
