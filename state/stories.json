@@ -9077,6 +9077,41 @@
   "topic": "Harbour tug order for Chile",
   "us": false
  },
+ "crescent-city-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T03:07:24+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-10T03:07:24+00:00",
+  "headlines": [
+   "NTSB releases preliminary report on Crescent City tanker collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T03:07:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXR6R2RIcHNjUnFCOXBqUnVrSjhhN25WY1ZURnJ5X3ZHUXFxV0F3cEpLMVUybHNIZllJQkRGZGVOTmwwTUR3RmpHYVBKaVI1Vm83aFY4TS1LYkpBcXhDd2lPdDVjelVKOUlxcWd1X3NqVnR1aEFjSHVrX1YzandxUmc4QXJMbGY5MVVabHNObWxmZ3c0Y0IyTEhWN1ZPcXVCZG9tTk5mTWR2d0F1d1lHYnVqbDdaOGFh?oc=5",
+   "published": "2026-12-10T00:44:11+00:00",
+   "title": "NTSB releases preliminary report on Crescent City tanker collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXR6R2RIcHNjUnFCOXBqUnVrSjhhN25WY1ZURnJ5X3ZHUXFxV0F3cEpLMVUybHNIZllJQkRGZGVOTmwwTUR3RmpHYVBKaVI1Vm83aFY4TS1LYkpBcXhDd2lPdDVjelVKOUlxcWd1X3NqVnR1aEFjSHVrX1YzandxUmc4QXJMbGY5MVVabHNObWxmZ3c0Y0IyTEhWN1ZPcXVCZG9tTk5mTWR2d0F1d1lHYnVqbDdaOGFh?oc=5",
+  "names": [],
+  "one_line": "The NTSB has released its preliminary report regarding a tanker collision in Crescent City.",
+  "recent": [
+   {
+    "published": "2026-12-10T00:44:11+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "NTSB releases preliminary report on Crescent City tanker collision",
+  "topic": "Crescent City tanker collision",
+  "us": true
+ },
  "cruise-line-cancels-sailing-security": {
   "alerted": null,
   "big_sent": false,
@@ -15527,75 +15562,6 @@
   ],
   "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended",
   "topic": "Hatteras Ocracoke ferry suspended",
-  "us": true
- },
- "hatteras-ocracoke-ferry-suspension": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-02T22:18:18+00:00",
-  "headlines": [
-   "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
-   "NCDOT: shoaling causes Hatteras-Ocracoke ferry to remain closed",
-   "NC's busiest OBX ferry is suspended indefinitely after Thanksgiving storm",
-   "Hatteras-Ocracoke ferry still shut down due to shoaling conditions after nor'easter",
-   "Hatteras-Ocracoke ferry service suspended; dredging needed to clear channel",
-   "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXY0ZVkyT0pUYktzYTEzR0hHODVzOFV3MzJlWHFpcWNBUFdBNVhrYi1MZWdVOEkyOWZhRlZUQTNQUVJEcS1lN1V5YXEtQ2ZUZWdFRmdXWU15SlpsRWkyT1JVYTFacWJnYXRUdzlBSFhIa19KcldDbG1nVU5qaXFaUGZsRDNUbzV6Uk5haWIxcXRsTzg1akxMQ3hLNXBETE5uUGdpWV9PTzE4b2VWNlRVQUl3?oc=5",
-   "published": "2026-12-03T02:52:33+00:00",
-   "title": "NCDOT: Hatteras-Ocracoke ferry suspension continues; channel survey set for Thursday"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNic1RIN2phMTVXLXFqbGhoQi1DVEJKal9LTmhZbmRZaVZITnJFb2lZNkJYNnBLWGVpYWdYRXV5Y1o3MUtKUHItcm1HaFB5MmVMaENudEZhQXVQaE03ak1ubnFkYjBITFoxV1VYOXVINEd1VjlUQWFwMy1xTXhwZERydDV3R0ZsVTV0OWNKM25JTjJIS0tNR0phVDdhTGFJRXfSAacBQVVfeXFMT3llVG93NUYxYTk2dHRxUThRNm0xN2sxdkVaUkpuX2hJN0JOM1djX2dxN3NRWDdoSXJMT2ZFTkc4ZzFqQmp4WGtvRWxobXBNd2dMM3hJRW1Nejg4U1U4S05PRUJPbEFCbUt5LWVxN2d6NmZvV0k5U2Z2Y1pJYS1ITFRwTlN0YmpONlBvQktHWDMxaFRaNG9SY2JVWXB2aFdnN3Jsd1lWOHM?oc=5",
-  "names": [],
-  "one_line": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling.",
-  "recent": [
-   {
-    "published": "2026-12-02T21:25:52+00:00",
-    "source": "WAVY.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T16:26:12+00:00",
-    "source": "WNCT",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T23:25:39+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T02:08:00+00:00",
-    "source": "13newsnow.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T23:19:30+00:00",
-    "source": "Ocracoke Observer",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T02:52:33+00:00",
-    "source": "WCTI",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WAVY.com",
-   "WNCT",
-   "NewsBreak: Local News & Alerts",
-   "13newsnow.com",
-   "Ocracoke Observer",
-   "WCTI"
-  ],
-  "title": "Hatteras-Ocracoke ferry service remains suspended due to channel shoaling",
-  "topic": "Hatteras Ocracoke ferry suspension",
   "us": true
  },
  "hauppauge-two-vehicle-crash": {
@@ -24160,42 +24126,6 @@
   "topic": "Home heating costs",
   "us": true
  },
- "newark-police-activity": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T03:00:40+00:00",
-  "brk_score": 0,
-  "eff": -57,
-  "first_seen": "2026-12-03T03:00:40+00:00",
-  "headlines": [
-   "Police activity shuts down street in Newark"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUNIBjAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUA?oc=5",
-   "published": "2026-12-02T17:50:14+00:00",
-   "title": "Police activity shuts down street in Newark"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUNIBjAFBVV95cUxPUUpoZHRQaTBpQUFUaVlqUTI4akI3US1QTW5QeWk3UHE2cVllVlVMcENzYTVDdk5rWG9CZmFkc184X1MyMDFFQkJja3BWRlFVaEpvcEp4a2h3cVJJSTVYbkZtaFd0YUZoUk1Gc1FsSWZmZEhmc2tyQWJiWmk1VEMyNmI4MDNicWxESVluUA?oc=5",
-  "names": [],
-  "one_line": "Police activity shuts down a street in Newark.",
-  "recent": [
-   {
-    "published": "2026-12-02T17:50:14+00:00",
-    "source": "KRON4",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "KRON4"
-  ],
-  "title": "Police activity shuts down street in Newark",
-  "topic": "Newark street police shutdown",
-  "us": true
- },
  "newfoundland-container-ship-salvage": {
   "alerted": null,
   "big_sent": false,
@@ -26948,40 +26878,6 @@
   ],
   "title": "Pearl Harbor marks 85 years as families seek to identify USS Arizona crew",
   "topic": "Pearl Harbor anniversary identification",
-  "us": true
- },
- "pearl-harbor-telegram-recovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-03T03:00:40+00:00",
-  "headlines": [
-   "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T03:00:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzg3MW1WcE56NjY5STJReWZxOGdYU1hXMVlYamVBVVZweVBFM09Lazl1QjltcXg5WjU3YldoUmFkYXJub0JQaUQ0Unk0QTlHelhyX3VWRVFGUExlWVcyMWFBVVRwOUdIMzczTXRPVVFmNFlSX2piTUx5YmJTLTdlRy1ISjFwVHNoVXBVcmNTMVVVZlNlRlBIRVJsNA?oc=5",
-   "published": "2026-12-03T00:56:15+00:00",
-   "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzg3MW1WcE56NjY5STJReWZxOGdYU1hXMVlYamVBVVZweVBFM09Lazl1QjltcXg5WjU3YldoUmFkYXJub0JQaUQ0Unk0QTlHelhyX3VWRVFGUExlWVcyMWFBVVRwOUdIMzczTXRPVVFmNFlSX2piTUx5YmJTLTdlRy1ISjFwVHNoVXBVcmNTMVVVZlNlRlBIRVJsNA?oc=5",
-  "names": [],
-  "one_line": "An original Pearl Harbor telegram has been recovered nearly 85 years after the attack.",
-  "recent": [
-   {
-    "published": "2026-12-03T00:56:15+00:00",
-    "source": "WJLA",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WJLA"
-  ],
-  "title": "'URGENT' Pearl Harbor telegram recovered nearly 85 years after attack",
-  "topic": "Pearl Harbor telegram recovered",
   "us": true
  },
  "pearl-jam-mike-mccready-farewell-to-seasons": {

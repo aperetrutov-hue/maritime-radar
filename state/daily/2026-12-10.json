@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -424,6 +424,13 @@
    "score": 30,
    "story": "uscg-usv-surveillance-demo",
    "title": "Unmanned Craft News Roundup | December 10 – US and Danish surveillance drones, Chinese pentamaran USV and more",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "crescent-city-tanker-collision",
+   "title": "NTSB releases preliminary report on Crescent City tanker collision",
    "us": true
   }
  ],
