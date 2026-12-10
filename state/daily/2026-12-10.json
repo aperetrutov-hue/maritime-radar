@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -138,6 +138,16 @@
    "conf": 90,
    "reason": "Filipino seafarer rescued from a Russian military recruitment scheme tied to the war in Ukraine.",
    "title": "Filipino seafarer rescued from Russian military recruitment scheme"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "New economic sanctions and front targeting Iran",
+   "title": "US to target anyone, anywhere in new economic front against Iran"
   }
  ],
  "items": [
@@ -1281,6 +1291,41 @@
    "story": "montauk-yacht-mystery-lawsuit",
    "title": "Lawyers for family of Irish designer who died in Montauk yacht mystery vow to go to trial",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "clearwater-us19-fatal-crash",
+   "title": "Clearwater man killed in five-vehicle crash on U.S. 19: FHP",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "deep-sea-carrier-snails-shells",
+   "title": "Deep-sea carrier snails choose the decorations they attach to their shells",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oceanside-woman-fatal-dwi-crash",
+   "title": "Oceanside Woman Pleads Guilty to Fatal DWI Crash on Southern State",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "crew-member-fell-asleep-grounding",
+   "title": "Crew member fell asleep on watch before ship ran aground, report finds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "northern-sea-route-cargo-doubles",
+   "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
+   "us": false
   }
  ],
  "morning_sent": true,
