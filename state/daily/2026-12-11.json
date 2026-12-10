@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -259,6 +259,48 @@
    "story": "india-us-navy-eod-exercise-kochi",
    "title": "Eighth India-US Navy Explosive Ordnance Disposal Exercise concludes in Kochi",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "meat-drive-bonners-ferry",
+   "title": "Third annual meat drive raises $3,820 for local seniors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "spirit-of-tasmania-old-ferry-sold",
+   "title": "Old Spirit of Tasmania ferry sold to overseas operator",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bengaluru-bus-pedestrian-accident",
+   "title": "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "NTSB confirms bird strike led to deadly NYC helicopter crash, killing all passengers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "breathless-horror-tugboat-review",
+   "title": "Breathless Turns a Sunken Tugboat Into a Death Trap",
+   "us": false
   }
  ],
  "morning_sent": false,

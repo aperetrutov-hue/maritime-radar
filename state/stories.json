@@ -2496,6 +2496,39 @@
   "topic": "NFL football game recap",
   "us": true
  },
+ "bengaluru-bus-pedestrian-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:28:22+00:00",
+  "headlines": [
+   "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:28:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGctXzA4ZkZ1SlpFZG00Sk1qMEtOZl94QzZ5dGpoUVNMTmxqcnF1NFhBQ3FtYVNGcVJVR0h1Q2ozT1ZyMW0wMzlMUWZmam03UHdaUllsc2tJQ0F4U0tBc1lBMFRIVzFPWkpsbjR5a2pCMWVlWE1lODVUMUsxY2JvRWFiZUd2ZWxXclBzM2tCM0dhZ2JpbXVFdjBDVHJ2Mk0xR1lSOFI4RWpPWURqTWhsZFM1d2R5WDVESzJrYlkzVXFLdXRabU5oRUV5Z2FIUFdyVVA5WmRTUHExMDVYR2c?oc=5",
+   "published": "2026-12-10T13:03:46+00:00",
+   "title": "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGctXzA4ZkZ1SlpFZG00Sk1qMEtOZl94QzZ5dGpoUVNMTmxqcnF1NFhBQ3FtYVNGcVJVR0h1Q2ozT1ZyMW0wMzlMUWZmam03UHdaUllsc2tJQ0F4U0tBc1lBMFRIVzFPWkpsbjR5a2pCMWVlWE1lODVUMUsxY2JvRWFiZUd2ZWxXclBzM2tCM0dhZ2JpbXVFdjBDVHJ2Mk0xR1lSOFI4RWpPWURqTWhsZFM1d2R5WDVESzJrYlkzVXFLdXRabU5oRUV5Z2FIUFdyVVA5WmRTUHExMDVYR2c?oc=5",
+  "names": [],
+  "one_line": "A pedestrian was killed by an employee bus near Bengaluru, prompting an angry mob to set the vehicle on fire.",
+  "recent": [
+   {
+    "published": "2026-12-10T13:03:46+00:00",
+    "source": "Udayavani",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Udayavani"
+  ],
+  "title": "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire",
+  "topic": "Pedestrian killed by bus near Bengaluru",
+  "us": false
+ },
  "benguet-taxi-dump-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -3394,6 +3427,39 @@
   ],
   "title": "Execution of young man by Brazilian mafia shows how much crime is changing in Portugal",
   "topic": "Mafia execution in Portugal",
+  "us": false
+ },
+ "breathless-horror-tugboat-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:28:22+00:00",
+  "headlines": [
+   "Breathless Turns a Sunken Tugboat Into a Death Trap"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:28:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVNRdlpxbUNFVzdwbHBKdkJyNXViWVpXTHVNLVMzUWZ6SFY2bzNkSy1vdTBCVDA5dThZSG43Z3U1bWhTRHlQR1FyZE9NUGNzd1hVNVhwVW5VY2lBRXRmemstdXZKc0NYVUU2SzlodVpxQi15MmJQQVIyeEtFbzBpUUJBS2V1WlRxWWR3?oc=5",
+   "published": "2026-12-10T23:00:42+00:00",
+   "title": "Breathless Turns a Sunken Tugboat Into a Death Trap"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVNRdlpxbUNFVzdwbHBKdkJyNXViWVpXTHVNLVMzUWZ6SFY2bzNkSy1vdTBCVDA5dThZSG43Z3U1bWhTRHlQR1FyZE9NUGNzd1hVNVhwVW5VY2lBRXRmemstdXZKc0NYVUU2SzlodVpxQi15MmJQQVIyeEtFbzBpUUJBS2V1WlRxWWR3?oc=5",
+  "names": [],
+  "one_line": "A horror media review examines a sunken tugboat featured in the work Breathless.",
+  "recent": [
+   {
+    "published": "2026-12-10T23:00:42+00:00",
+    "source": "Horror Obsessive",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Horror Obsessive"
+  ],
+  "title": "Breathless Turns a Sunken Tugboat Into a Death Trap",
+  "topic": "Breathless movie review sunken tugboat",
   "us": false
  },
  "brightline-train-fatal-strike-florida": {
@@ -5382,14 +5448,15 @@
    "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
    "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
    "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island",
-   "Caribbean cruise excursion turns deadly after Florida woman falls into river"
+   "Caribbean cruise excursion turns deadly after Florida woman falls into river",
+   "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T22:20:42+00:00",
+  "last_seen": "2026-12-10T23:28:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnBUMU0wYmR4bUlyRTMtWmhmai01V2tGc2xRQ1hkOUFJYlJ1VW5RWDI2SW56endKc2lINlRWNG1TeE5lcHp6SVY2aHJOM2M4bjVmOHd2eEg3YXVGSUJibGlfQVRvR2ZKZlhDclRxZ0h4cUJpN2RPbWl3clZHZVNFYzZjRFd3bnczRVRV?oc=5",
-   "published": "2026-12-10T19:36:06+00:00",
-   "title": "Caribbean cruise excursion turns deadly after Florida woman falls into river"
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSDRubEhycUhBWFVPLUJNUDRIMmJyNHpyX09JWFU0eGEwa2laNDN4aHB4bVo0VmNHWElEWlZIU1R6X2E2QUE4cFk0bVQwQWgyajhyNDNXUFM2aDBfcVVvVkxGazZNaXJKU3hqMmUzenBDazQ4Y0d0TGlIRWw3SjZzRGh5dWVzMDJuTDVxN3J6Yl9qaGR2aG5oUjl3S1hTREFUU3daRGlCbUpLamYtb1pzQ3dzeDBhYU4td1lHV2l3S0xEZTFUTVBDeDlwMEVGQQ?oc=5",
+   "published": "2026-12-10T21:38:21+00:00",
+   "title": "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean"
   },
   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
   "names": [],
@@ -5404,13 +5471,19 @@
     "published": "2026-12-10T19:36:06+00:00",
     "source": "AOL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T21:38:21+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 58,
   "sources": [
    "NY Post tag cruises",
    "People.com",
-   "AOL.com"
+   "AOL.com",
+   "Daily Mail"
   ],
   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
   "topic": "Celebrity Cruises excursion fatality",
@@ -13331,40 +13404,6 @@
   "topic": "Gaithersburg morning vehicle crash",
   "us": true
  },
- "gales-of-november-1905-storm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-03T23:25:39+00:00",
-  "headlines": [
-   "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzZWWFpvQ1hLNUdvQlJNQWFaYVI0UzJwNkQ1ekprMWlFU3dzYUpSZDhrTDhkZDJ3a2hDN18wdkJmWDNCekk1b252WS00Nms3c2Q2ZG93SFdhd0JHaFMxMTE1MTNUZEpCYlN3aU9JWUQ5c01OMDlxS0lvQ2VoTk93Y00zNEROMURBQjRhN1VGNHVxZDljbXfSAZYBQVVfeXFMT1c2Vlhab0NYSzVHb0JSTUFhWmFSNFMycDZENXpKazFpRVN3c2FKUmQ4a0w4ZGQyd2toQzdfMHZCZlgzQnpJNW9udlktNDZrN3NkNmRvd0hXYXdCR2hTMTExNTEzVGRKQmJTd2lPSVlEOXNNTjA5cUtJb0NlaE5Pd2NNMzRETjFEQUI0YTdVRjR1cWQ5Y213?oc=5",
-   "published": "2026-12-03T15:58:43+00:00",
-   "title": "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzZWWFpvQ1hLNUdvQlJNQWFaYVI0UzJwNkQ1ekprMWlFU3dzYUpSZDhrTDhkZDJ3a2hDN18wdkJmWDNCekk1b252WS00Nms3c2Q2ZG93SFdhd0JHaFMxMTE1MTNUZEpCYlN3aU9JWUQ5c01OMDlxS0lvQ2VoTk93Y00zNEROMURBQjRhN1VGNHVxZDljbXfSAZYBQVVfeXFMT1c2Vlhab0NYSzVHb0JSTUFhWmFSNFMycDZENXpKazFpRVN3c2FKUmQ4a0w4ZGQyd2toQzdfMHZCZlgzQnpJNW9udlktNDZrN3NkNmRvd0hXYXdCR2hTMTExNTEzVGRKQmJTd2lPSVlEOXNNTjA5cUtJb0NlaE5Pd2NNMzRETjFEQUI0YTdVRjR1cWQ5Y213?oc=5",
-  "names": [],
-  "one_line": "A look back at the historic November 1905 storm that destroyed 29 ships and claimed 36 sailors.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:58:43+00:00",
-    "source": "NewsNation",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "NewsNation"
-  ],
-  "title": "Gales of November: Revisiting a 1905 storm that took down 29 ships, 36 sailors",
-  "topic": "1905 storm shipwrecks retrospective",
-  "us": true
- },
  "galivants-ferry-pedestrian-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16705,40 +16744,6 @@
   "title": "Inland vessel sinks following collision in Germany",
   "topic": "Inland vessel sinks in Germany",
   "us": false
- },
- "inwood-gasoline-spill-cleanup": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-03T23:25:39+00:00",
-  "headlines": [
-   "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMy1aaVBhX3NMUzk3NE9YNkRCMDNXY3BESXY4X2VPTHAzZDJtZDR4emhYRDIxb0JmTGZzUFRxaVBCTmMweDIzVTN6Mi03ZnNITFVVdUU3WHJFSWR2SGVBUXQ5ZUlmR09QNFFqWXNYREp1XzV6ZG05SGYzWUlZcjVrZlNnWmtQVDNnVXdvNGlYY2ZHaHVyZEVxa29kakI0YUNiakNkdEYwaXktcWFadEdF?oc=5",
-   "published": "2026-12-03T22:13:18+00:00",
-   "title": "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMy1aaVBhX3NMUzk3NE9YNkRCMDNXY3BESXY4X2VPTHAzZDJtZDR4emhYRDIxb0JmTGZzUFRxaVBCTmMweDIzVTN6Mi03ZnNITFVVdUU3WHJFSWR2SGVBUXQ5ZUlmR09QNFFqWXNYREp1XzV6ZG05SGYzWUlZcjVrZlNnWmtQVDNnVXdvNGlYY2ZHaHVyZEVxa29kakI0YUNiakNkdEYwaXktcWFadEdF?oc=5",
-  "names": [],
-  "one_line": "The DEC completed emergency cleanup of an Inwood gasoline spill from an overturned tanker truck.",
-  "recent": [
-   {
-    "published": "2026-12-03T22:13:18+00:00",
-    "source": "Newsday",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Newsday"
-  ],
-  "title": "DEC completes emergency cleanup of Inwood gasoline spill from overturned tanker truck, but tainted soil, water remains",
-  "topic": "Inwood gasoline spill cleanup",
-  "us": true
  },
  "iraqi-navy-diesel-smuggling-arrests": {
   "alerted": null,
@@ -20089,6 +20094,33 @@
   "title": "ME-LGIP Passes 100 Orders in 2026 Alone as LPG Propulsion Gains Momentum",
   "topic": "ME-LGIP engine orders milestone",
   "us": false
+ },
+ "meat-drive-bonners-ferry": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:28:22+00:00",
+  "headlines": [
+   "Third annual meat drive raises $3,820 for local seniors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:28:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdE1SOElLa3VHV2lCVGlvU1AtUnlteHBZWkxNV3owLS1ta0xrS2tXWWUzdHFXLUlRMzMxcmFwek5jSEVTcGlieGpvUU1QRmFTNi1zOFhSd29FLWl1b1M2SEpqWmZHeXo1dVhPQUx4X2hMWFhBTE9lbkpOaHlKc1hhXzlSWjVmVHUyd0VkRHhySHJ3X0ZIekhZaWN6TXJXRUNOc2cteQ?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "title": "Third annual meat drive raises $3,820 for local seniors"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdE1SOElLa3VHV2lCVGlvU1AtUnlteHBZWkxNV3owLS1ta0xrS2tXWWUzdHFXLUlRMzMxcmFwek5jSEVTcGlieGpvUU1QRmFTNi1zOFhSd29FLWl1b1M2SEpqWmZHeXo1dVhPQUx4X2hMWFhBTE9lbkpOaHlKc1hhXzlSWjVmVHUyd0VkRHhySHJ3X0ZIekhZaWN6TXJXRUNOc2cteQ?oc=5",
+  "names": [],
+  "one_line": "A local meat drive in Bonners Ferry raised funds for seniors.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "Bonners Ferry Herald"
+  ],
+  "title": "Third annual meat drive raises $3,820 for local seniors",
+  "topic": "Bonners Ferry meat drive",
+  "us": true
  },
  "medford-bicyclist-car-collision": {
   "alerted": null,
@@ -23772,14 +23804,15 @@
    "NTSB Calls for Stronger Bird-Strike Standards Following Hudson River Helicopter Crash",
    "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
    "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
-   "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds"
+   "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
+   "NTSB confirms bird strike led to deadly NYC helicopter crash, killing all passengers"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T22:59:23+00:00",
+  "last_seen": "2026-12-10T23:28:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2ZSUTQ2N3Z1b1o0aVJpZFpIcldfTlVRNmJ3MEx2NzZTU283cmdJbm5HdHRVblZFWUoybWo2YldrUnFON05fU0V0bHg1anhmUW9SWUJFQnVhT3IzOVQxS1lYeUtIVVhCWTQ0RnFvaUxSeXZRak52RTFHNXFoTnpmS0VpMkxxQi0tbmZIdjR2eGptckhiMzVSONIBngFBVV95cUxNd1ZSdmtNODhsV1MyZVBDbmZEam1ja01hem1xTVJfaHl5STluOU1iY25OU0dLQ0ZqOTdRbldXT19IdGZJYV9Xa2RKWUdLVjk2dUM5RnBmeVpOaGhPel9zak92R0l3UFMwYjJkSVJRVDlCODRoWmtKal95Nk9BdTROUkFJYmQ2MTdnSEtjOV81MWU0dkp2TFZzSVhKR182UQ?oc=5",
-   "published": "2026-12-10T21:12:58+00:00",
-   "title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds"
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcTRZZzdWNWNWOEhJUUozTVl6UXl2ZzVwWGNqZFJBT3RGRloxQlp5M0VTN2tmQkpicDZ2NEZUQjVQcVhMcGlVNnlPSFJRbjI1MGVfRk1WMHdDYmk5QmQtMHJmSVlIdmtPNDFIQ1FLRnBXUVhES0VJX1ZDY0RKME1Md3d4NTc2dEtZVDZhSWxLOFRkb1hXMlM1aHRvX2JLR21XM1FFT21HaUxaQTBrMGhQMjA4eThTV19maDFFbDZBbUpCcGFmVmxuV1lmLVNzcEVlNUhlREFWSFJoT21feUpTdDZIcU5sbjcxVjB3Y0JJUEJUWWh5bmtySzFGX0xqUEJ3MC1MU2hTbHYyUTh4S24yamN3?oc=5",
+   "published": "2026-12-10T23:21:47+00:00",
+   "title": "NTSB confirms bird strike led to deadly NYC helicopter crash, killing all passengers"
   },
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDlRMmk2bDRnRjhOdDVRcFFTS1hhSmxsU3pkVnRzcEtDWEt4SmRnVFZzZGNLVFI5REk2Nno0TFJVUnZqY284ZFZkcFZ2bENjMWc4S2xlcTNWSTF6bms3Ym01dWRNSlVCOE1GdkN5cU82cUI2ZjFCbUwyekF1Q1dvUE1PQkhuODdUTVVCX1JpeWdWYWFpZDJYMUI0YjJGVWdyTlE4LV9XTDNpZ0kzX2g2dE1tYWM4aVhyeDBpTTdvWWl4Vl9xU0pz?oc=5",
   "names": [],
@@ -23804,6 +23837,16 @@
     "published": "2026-12-10T21:12:58+00:00",
     "source": "FOX 5 New York",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T23:21:47+00:00",
+    "source": "KTUL",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T23:21:31+00:00",
+    "source": "KSNV",
+    "trade": false
    }
   ],
   "score": 35,
@@ -23811,7 +23854,9 @@
    "NTSB (.gov)",
    "ABC11 News",
    "WFTV",
-   "FOX 5 New York"
+   "FOX 5 New York",
+   "KTUL",
+   "KSNV"
   ],
   "title": "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
   "topic": "NTSB helicopter bird-strike standards",
@@ -29916,42 +29961,6 @@
   "topic": "Shenhai Hydrogen Energy 1 trials",
   "us": false
  },
- "sheriffs-office-two-children-drowned": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-03T21:19:43+00:00",
-  "headlines": [
-   "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths",
-   "Community mourns Barnegat officer, 2 children killed in Ocean County shooting rampage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXZDA0VGdsLVlxSEg4YmtPTGJlRHVxSWhOQS1hUFRnWEVnOVcxTHEyRVlDeUlLZVJ3aFJIM0dJeWh1WHBGYU5SMzFKbF9Na1c2MzVvb3dyeWgxQUpjNlV2NXJ0LUtaTXlxYU9xZHFsRmJmNXpBdGNvRnpiOHFzTWx6VmZFVGg5S1Z3UlpEVjRXQVdJOTJxaXdjNVgwVkt0cUluLUdNV0VfNTBkLWRNTldyS0dwYWtCQWViTXR5RjBiZ3hFRndfYndEMG5SVi1KTkRKdlZYUFBoM0Iy?oc=5",
-   "published": "2026-12-03T14:24:05+00:00",
-   "title": "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXZDA0VGdsLVlxSEg4YmtPTGJlRHVxSWhOQS1hUFRnWEVnOVcxTHEyRVlDeUlLZVJ3aFJIM0dJeWh1WHBGYU5SMzFKbF9Na1c2MzVvb3dyeWgxQUpjNlV2NXJ0LUtaTXlxYU9xZHFsRmJmNXpBdGNvRnpiOHFzTWx6VmZFVGg5S1Z3UlpEVjRXQVdJOTJxaXdjNVgwVkt0cUluLUdNV0VfNTBkLWRNTldyS0dwYWtCQWViTXR5RjBiZ3hFRndfYndEMG5SVi1KTkRKdlZYUFBoM0Iy?oc=5",
-  "names": [],
-  "one_line": "Two children died of drowning with no suspicious activity found by the sheriff's office.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:24:05+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Sheriff's office: Two children died of drowning, no 'suspicious activity' in deaths",
-  "topic": "Children drowning investigation",
-  "us": true
- },
  "shinnecock-canal-car-remains-found": {
   "alerted": null,
   "big_sent": false,
@@ -31182,6 +31191,33 @@
   "topic": "Spirit II ferry Red Sea sale",
   "us": false
  },
+ "spirit-of-tasmania-old-ferry-sold": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:28:22+00:00",
+  "headlines": [
+   "Old Spirit of Tasmania ferry sold to overseas operator"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:28:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcHlCM1pEc1VMRC1pOTBrcmxSZHIwemNCQVVCbnVsc1BHTFlKbzJnOFplaXhWMFV5Ri1iNWhPZ0swRUF1djJpdE10blJCRnpGNnZsRjBwbEtuQkdaSkthQmRUN1hEMF9ZRjhZY1RQd2tWcHZXWE9NX1Vyblp2VVU4S2huUDAxSHZYZTRXenBKcw?oc=5",
+   "published": "2026-12-10T00:44:33+00:00",
+   "title": "Old Spirit of Tasmania ferry sold to overseas operator"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcHlCM1pEc1VMRC1pOTBrcmxSZHIwemNCQVVCbnVsc1BHTFlKbzJnOFplaXhWMFV5Ri1iNWhPZ0swRUF1djJpdE10blJCRnpGNnZsRjBwbEtuQkdaSkthQmRUN1hEMF9ZRjhZY1RQd2tWcHZXWE9NX1Vyblp2VVU4S2huUDAxSHZYZTRXenBKcw?oc=5",
+  "names": [],
+  "one_line": "The former Spirit of Tasmania ferry has been sold to an overseas operator.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "https://aapnews.aap.com.au/"
+  ],
+  "title": "Old Spirit of Tasmania ferry sold to overseas operator",
+  "topic": "Old Spirit of Tasmania ferry sold",
+  "us": false
+ },
  "spirit-of-toulouse-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -31708,40 +31744,6 @@
   ],
   "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement",
   "topic": "Lifetime achievement award for sports anchor",
-  "us": true
- },
- "st-petersburg-wrong-way-crash-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-03T23:25:39+00:00",
-  "headlines": [
-   "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:25:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcDdBNXNMa1VJazhremIzU0lYNFNYZjZMMkFTQmVlSC1Ec19kbld5d3JrY2ZqN1p5Tlc2Qkd6UW9INnNKUzFzUkpBaTVTTldMOGotQzlTUUhPcUZ1Z3hGQlBveGx5TGlmYTRqVW9fZ0p0NGRHZHBocVhCYnhFRHMxdWFESU9kMncxdEI4T2p3RjFZNFQwVUZMT2piZWF5VU1CUHFPdmo4VHRCRHJaM3lEcGZFZ2FLQXBBdTFvVGNBMFplQmVXc0hSR3VWX1ZhZVlQMDlQZ1ktNkR4anFxY2c?oc=5",
-   "published": "2026-12-03T18:49:58+00:00",
-   "title": "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcDdBNXNMa1VJazhremIzU0lYNFNYZjZMMkFTQmVlSC1Ec19kbld5d3JrY2ZqN1p5Tlc2Qkd6UW9INnNKUzFzUkpBaTVTTldMOGotQzlTUUhPcUZ1Z3hGQlBveGx5TGlmYTRqVW9fZ0p0NGRHZHBocVhCYnhFRHMxdWFESU9kMncxdEI4T2p3RjFZNFQwVUZMT2piZWF5VU1CUHFPdmo4VHRCRHJaM3lEcGZFZ2FLQXBBdTFvVGNBMFplQmVXc0hSR3VWX1ZhZVlQMDlQZ1ktNkR4anFxY2c?oc=5",
-  "names": [],
-  "one_line": "A driver was arrested months after a fatal wrong-way crash in St. Petersburg.",
-  "recent": [
-   {
-    "published": "2026-12-03T18:49:58+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver arrested months after fatal wrong-way crash in St. Petersburg, police say",
-  "topic": "Wrong-way crash arrest",
   "us": true
  },
  "st-vincent-moored-boat-bullet-hit": {
