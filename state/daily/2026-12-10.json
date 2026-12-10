@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -19,6 +19,11 @@
    "conf": 100,
    "reason": "Ukraine conflict drone attacks and security risks to shipping",
    "title": "Ambrey Warns of Hazard from Drifting USVs and More Ukrainian Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Drifting sea drones put Mediterranean shipping at risk, security firm warns"
   }
  ],
  "items": [
@@ -259,6 +264,20 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB report reveals steering issues before riverboat collision in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge",
+   "us": true
   }
  ],
  "morning_sent": false,

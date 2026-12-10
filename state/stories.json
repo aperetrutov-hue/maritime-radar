@@ -14766,24 +14766,24 @@
   "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T16:08:40+00:00",
+  "brk_at": "2026-12-10T00:22:52+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "Regional: 1 Rescued, 3 Missing After Boat Capsizes 7 Miles West Of Golden Gate Bridge Tuesday",
    "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
    "Search launched for three missing boaters west of Golden Gate Bridge",
    "3 boaters missing after capsizing near Golden Gate",
    "3 boaters missing after capsizing west of Golden Gate Bridge",
-   "3 people still missing as capsized boat is recovered under Golden Gate Bridge"
+   "3 people still missing as capsized boat is recovered under Golden Gate Bridge",
+   "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-09T23:44:14+00:00",
+  "last_seen": "2026-12-10T00:22:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2hmbUZYMFBUb3VlX2ZOY0FmQy15bTlGWEZ2X0tsZUt4elIzQkcxSHdjbDdlRThmMG52a1hXb0FLdzNWcUYza0F5ei1wd09INFAtOXphWU5uVGgxbHdjbExvakVfSGZhTjdoalhHYXB6dVJaR29ZZk9SMjVFV25PSTYxcFFwWlE?oc=5",
-   "published": "2026-12-09T23:14:06+00:00",
-   "title": "3 people still missing as capsized boat is recovered under Golden Gate Bridge"
+   "published": "2026-12-10T00:08:56+00:00",
+   "title": "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
@@ -14801,6 +14801,11 @@
    },
    {
     "published": "2026-12-09T23:14:06+00:00",
+    "source": "San Francisco Chronicle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T00:08:56+00:00",
     "source": "San Francisco Chronicle",
     "trade": false
    }
@@ -22443,20 +22448,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Faulty Steering Component Caused Tanker's Collision With New Orleans Paddlewheeler, Federal Report Finds",
    "Electrical issue led to New Orleans riverboat disaster, NTSB report says",
    "NTSB report cites equipment issues as cause of tanker, riverboat crash on Mississippi River",
    "NTSB issues preliminary findings on tanker's crash into riverboat",
    "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting",
-   "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say"
+   "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say",
+   "NTSB report reveals steering issues before riverboat collision in New Orleans"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-09T23:44:14+00:00",
+  "last_seen": "2026-12-10T00:22:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNR0xWQ1J2a3EtcjkxV2VuQnZNSkhEeDNES3lXWXQtSUJ0Y2JrYTNjRThWVUtnU3VVcG9mSXlpanotWVFqdkl4S1cwVlRnb25GQ3FTa1VENldDSG9zb2NMT0Q5WGczRnBoYlJjRDNidUpIRE8yZGRrNW9Ic3lBZEppMUVhSXpkdm9NZll3RmtJX3owYWFBOVE4RVRpakV3ZmZlekJrZnJnZ3hYU05rYkVXVFhqTUFadHI4MWJvc2lJVkxfU0Q4MXBvYnYwV2FXSkI0NWZNWElWZmFieFpab1VFM0ZsZGwteUVWRWxnSGpkRFpJb2V1dl9ZQW9IS2YtTzgyd2RkWDFLVm1vc3RXSzk0cUdjRnhjeHhpNGN5a1RmTXF6bzh3ajQ0QVQ1RHJhejRqel9yOUQ0RG5wa2R6Uy1KS0JJdw?oc=5",
-   "published": "2026-12-09T23:04:15+00:00",
-   "title": "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting"
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa1pzZ1k4SUk3OGs5dmNNNVhDamNTZWxTaDBDNnNRR2pIRHd3QUtOMDA0cWxnLUFCMHE5dkpwdWNUbTd5em11Vk91Nko4eHhwZlU2YkJWaVBtX3cwNkdPN0tvUVNMM2I5eXhnZmNLaHNqeFBMSXlqWHlKdlZTcnRoSi1NSXVpQURxNUxIeHBzWm9WODdwOEQ1OHUtWUdiek8zTHowZEVUZUdWRGs5VXRjU1hDQ0ExeFM1czA4SExoczV3YVROS0w4MjQwdXhKX3I4bGhhLU9oRlh1Z1MwUUlLY2JDRFN4WTF1MkY4TjR6QV9oSUVJdHVKdEhlUnJLenBCUnBTUjM1YUdkdw?oc=5",
+   "published": "2026-12-10T00:14:15+00:00",
+   "title": "NTSB report reveals steering issues before riverboat collision in New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22466,11 +22471,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T17:01:07+00:00",
-    "source": "KATU",
-    "trade": false
-   },
    {
     "published": "2026-12-09T17:04:05+00:00",
     "source": "KTUL",
@@ -22564,6 +22564,11 @@
    {
     "published": "2026-12-09T17:39:07+00:00",
     "source": "The Shreveport-Bossier City Advocate",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T00:14:15+00:00",
+    "source": "wwltv.com",
     "trade": false
    }
   ],
