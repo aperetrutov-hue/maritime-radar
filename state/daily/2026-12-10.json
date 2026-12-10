@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 28,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -7,6 +7,13 @@
    "time": "2026-12-10T00:13:15+00:00",
    "title": "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline",
    "topic": "NYC Ferry collision off Staten Island"
+  },
+  {
+   "link": "https://maritime-executive.com/article/turkish-freighter-runs-aground-off-russian-beach-resort",
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "time": "2026-12-10T06:49:59+00:00",
+   "title": "Turkish Freighter Runs Aground Off Russian Beach Resort",
+   "topic": "Freighter runs aground in storm"
   }
  ],
  "blocked": [
@@ -39,6 +46,11 @@
    "conf": 90,
    "reason": "Pirate attack on bulk carrier off Yemen in the Red Sea / Gulf of Aden conflict zone",
    "title": "Pirates Open Fire on Bulk Carrier Manta Merve off Yemen"
+  },
+  {
+   "conf": 80,
+   "reason": "OFAC sanctions on vessels are typically linked to shadow fleet operations and conflict-related trade restrictions (such as Russian oil sanctions).",
+   "title": "Two new vessels sanctioned by OFAC"
   }
  ],
  "items": [
@@ -636,8 +648,43 @@
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "3 People Missing After Boat Capsizes Near San Francisco's Golden Gate Bridge",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "Turkish Freighter Runs Aground Off Russian Beach Resort",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "american-heritage-new-orleans",
+   "title": "Judge consolidates legal actions after American Heritage sinking",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-marino-papenburg-collision",
+   "title": "Partial sinking at Papenburg Port after collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uscg-towing-vessel-crew-fatigue-alert",
+   "title": "US Coast Guard warns towing vessel operators about crew fatigue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "paraguay-river-bridge-barge-strike",
+   "title": "Bridge over Paraguay River damaged by barge strike",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
