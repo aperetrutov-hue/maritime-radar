@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -695,6 +695,34 @@
    "story": "new-orleans-harbor-boat-capsizing",
    "title": "Electrical component under scrutiny in New Orleans cruise ship sinking",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "millionaire-hot-seat",
+   "title": "'Kick a Goal' Unveils Silhouettes of New Team and Coaching Staff Ahead of January 13 Return",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 92,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "1 rescued, 1 missing, 2 bodies recovered after boat capsizes off San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America ship cancels Amazon ports after sandbar grounding",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gta-6-leviathan-location",
+   "title": "GTA 6 Leviathan Location: Where to Find the Sea Monster Skeleton",
+   "us": false
   }
  ],
  "morning_sent": true,
