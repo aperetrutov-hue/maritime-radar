@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 72,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -1625,6 +1625,27 @@
    "score": 30,
    "story": "venezuela-cocaine-seizure-caribbean",
    "title": "Venezuela Credits U.S. and France for a 3.9-Ton Cocaine Haul, but Neither Has Detailed Its Role",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "New report sheds light on New Orleans tanker, riverboat crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "french-father-sons-jetski-rescue",
+   "title": "Moment French father and his two sons were rescued after being stranded at sea for 16 hours when their jetski capsized.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-river-teen-seizure-rescue",
+   "title": "Teen Experiencing Seizure Rescued From Disabled Boat On Florida River",
    "us": true
   }
  ],
