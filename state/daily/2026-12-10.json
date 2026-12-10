@@ -1,5 +1,5 @@
 {
- "ai_calls": 49,
+ "ai_calls": 50,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -103,6 +103,31 @@
    "conf": 100,
    "reason": "Connected to military strikes and security concerns in the Black Sea during the ongoing Russia-Ukraine war.",
    "title": "Russia claims strikes on 82 ships as Black Sea security concerns mount"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sweden Releases Suspected Shadow Fleet Tanker Jin Hui After More Than Seven Months"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval military helicopter unveiling",
+   "title": "China Unveils Z-20F Anti-Submarine Helicopter At Its Biggest Air Show In Zhuhai"
+  },
+  {
+   "conf": 95,
+   "reason": "State-level warship construction fundraising campaign",
+   "title": "North Korea Collects Donations For Warship Construction Through Smartphone App Baekok"
+  },
+  {
+   "conf": 100,
+   "reason": "Armed attack on a bulk carrier off the coast of Yemen",
+   "title": "Armed Guards On Turkish-Owned Bulk Carrier Return Fire After Small Craft Attacks It Off Yemen"
+  },
+  {
+   "conf": 80,
+   "reason": "National security policy regarding nuclear-armed naval vessels",
+   "title": "Japan May Allow Nuclear-Armed Ships To Make Emergency Port Calls Under New Security Strategy"
   }
  ],
  "items": [
@@ -1183,6 +1208,41 @@
    "story": "mol-osaka-gas-bio-lng-trial",
    "title": "MOL, Osaka Gas Complete Bio-LNG Bunkering Trial in Japan",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "candela-p12-mumbai-launch",
+   "title": "India’s First High-Speed Electric Ferry Candela P-12 Launched In Mumbai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uscg-towing-vessel-crew-fatigue-alert",
+   "title": "US Coast Guard Warns Towing Vessel Operators Over Crew Rest Hour Limits After 2 Serious Accidents",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cosco-shipping-methanol-containership",
+   "title": "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uscg-usv-surveillance-demo",
+   "title": "US Coast Guard To Get Chaser Unmanned Surface Vessels Under $24.7 Million DHS Contract",
+   "us": true
   }
  ],
  "morning_sent": true,

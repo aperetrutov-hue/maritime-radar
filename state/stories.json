@@ -1646,34 +1646,6 @@
   "topic": "Fatal crash on I-65",
   "us": true
  },
- "aussie-teen-formal-tragedy": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "Aussie teen tragically dies during his year 12 formal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmN5TmdLd0FQTWpXLUIzcl9YLUhIYldfMk54ejR6aHpLNmkxTF9KdFROTmxxLVdjTjk5ZEw2d0F6YkhHcVVDeVg0RG82V193UG15Q0F5cG1sUThudVNnZUxJZ0ZmcjBQMlRsbmJwRnpseUZFS1JrbEY5NURUTHJvMmNCbGpKeVllS1VYQkJ5eU9ydi1IZDFlNmpfRXpId9IBowFBVV95cUxNQk9qejZwRHJFbGRiUlk2OWVoTnU5T3l5VnVRaEtSS0N5YURScVhyMWVDT1JnaWtpRlRoRmtuZFI4MlpnLThCSXZNdlYydDdCWjFsek5XS3FuMVpjcUotMDVwZzBrVk9uNkg5Tkp6eV9sOXcwVWtkeHNMU2RCeGQ5RWphSWFMMWZRNXhha2NyZFJmMU5sWnVJTGl4VnVqMGR4S1Zj?oc=5",
-   "published": "2026-12-02T20:46:42+00:00",
-   "title": "Aussie teen tragically dies during his year 12 formal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmN5TmdLd0FQTWpXLUIzcl9YLUhIYldfMk54ejR6aHpLNmkxTF9KdFROTmxxLVdjTjk5ZEw2d0F6YkhHcVVDeVg0RG82V193UG15Q0F5cG1sUThudVNnZUxJZ0ZmcjBQMlRsbmJwRnpseUZFS1JrbEY5NURUTHJvMmNCbGpKeVllS1VYQkJ5eU9ydi1IZDFlNmpfRXpId9IBowFBVV95cUxNQk9qejZwRHJFbGRiUlk2OWVoTnU5T3l5VnVRaEtSS0N5YURScVhyMWVDT1JnaWtpRlRoRmtuZFI4MlpnLThCSXZNdlYydDdCWjFsek5XS3FuMVpjcUotMDVwZzBrVk9uNkg5Tkp6eV9sOXcwVWtkeHNMU2RCeGQ5RWphSWFMMWZRNXhha2NyZFJmMU5sWnVJTGl4VnVqMGR4S1Zj?oc=5",
-  "names": [],
-  "one_line": "An Australian teenager tragically passes away during his year 12 formal event.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Daily Mail"
-  ],
-  "title": "Aussie teen tragically dies during his year 12 formal",
-  "topic": "Teenager dies at school formal",
-  "us": false
- },
  "austin-wildfire-protection-plan": {
   "alerted": null,
   "big_sent": false,
@@ -4315,6 +4287,43 @@
   ],
   "title": "Candela’s electric ferry takes off in Mumbai",
   "topic": "Electric ferry launch in Mumbai",
+  "us": false
+ },
+ "candela-p12-mumbai-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T13:07:39+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-10T13:07:39+00:00",
+  "headlines": [
+   "India’s First High-Speed Electric Ferry Candela P-12 Launched In Mumbai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T13:07:39+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/candela-p-12-mumbai-electric-hydrofoil-ferry/?utm_source=rss&utm_medium=rss&utm_campaign=candela-p-12-mumbai-electric-hydrofoil-ferry",
+   "published": "2026-12-10T12:22:56+00:00",
+   "title": "India’s First High-Speed Electric Ferry Candela P-12 Launched In Mumbai"
+  },
+  "link": "https://www.marineinsight.com/candela-p-12-mumbai-electric-hydrofoil-ferry/?utm_source=rss&utm_medium=rss&utm_campaign=candela-p-12-mumbai-electric-hydrofoil-ferry",
+  "names": [
+   "Candela P-12"
+  ],
+  "one_line": "India's first high-speed electric hydrofoil passenger ferry, the Candela P-12, has been launched in Mumbai.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:22:56+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "India’s First High-Speed Electric Ferry Candela P-12 Launched In Mumbai",
+  "topic": "Candela electric ferry Mumbai",
   "us": false
  },
  "candida-auris-surge-us": {
@@ -8238,34 +8247,38 @@
   "first_seen": "2026-12-09T18:14:49+00:00",
   "headlines": [
    "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-   "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China"
+   "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China",
+   "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T05:32:35+00:00",
+  "last_seen": "2026-12-10T13:07:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDZ4TmxmWXBab19zY2N1bjhwUV9QOTlvcHA5UzRfMzJCYmZLdkYzZmh3T2lkV1ZVUGx4RUFGZnR5R2ZJWTgwd2V3MGJoN3E1NU1TRjFXRThPQksxN3M0OTNKUU5aYVRNSXNnUU1PcEpWaEVtcW5Oc1FWQmsybkJoNV9VY1F5WHVCellXY3lKN0NWVy1xOUNyQ0pSbWQ1S3pieTc2djZCcUh5cjdQS2c?oc=5",
-   "published": "2026-12-10T05:01:28+00:00",
-   "title": "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China"
+   "link": "https://www.marineinsight.com/cosco-shipping-pride-named-dalian/?utm_source=rss&utm_medium=rss&utm_campaign=cosco-shipping-pride-named-dalian",
+   "published": "2026-12-10T12:18:26+00:00",
+   "title": "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian"
   },
   "link": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
-  "names": [],
+  "names": [
+   "COSCO Shipping Pride"
+  ],
   "one_line": "COSCO Shipping names its first ultra-large methanol dual-fuel containership.",
   "recent": [
-   {
-    "published": "2026-12-09T17:35:47+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
    {
     "published": "2026-12-10T05:01:28+00:00",
     "source": "Ship & Bunker",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T12:18:26+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
    "gCaptain",
-   "Ship & Bunker"
+   "Ship & Bunker",
+   "Marine Insight"
   ],
   "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
   "topic": "Giant methanol containership naming",
@@ -14340,46 +14353,6 @@
   ],
   "title": "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage",
   "topic": "Gulf of Finland wreck survey",
-  "us": false
- },
- "gumla-tanker-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T13:04:18+00:00",
-  "brk_score": 40,
-  "eff": -22,
-  "first_seen": "2026-12-03T03:00:40+00:00",
-  "headlines": [
-   "Jharkhand CM expresses grief over Gumla tanker accident, directs officials to ensure assistance",
-   "Jharkhand: 10 killed as tanker overturns onto auto-rickshaw in Gumla",
-   "Jharkhand Horror: Cement Tanker Overturns On Auto, 10 Killed In Gumla; JCB Called For Rescue"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSmxTVXlVdWNsYTdFTzdJVGdrQ3lzMTdhZTZ2ZVpMa2c0X0tWTWt6UFFTX1UtWkg3bzZKNGtyYnF6Xy1ubEF4MlhxZW5nOTBMekoxenhDWVRzM1J5MFNHRzR5UFNRQnNBMnJZVEJWaGVPb1RacFRwXzZiQUJrbU5Vb3RqdmEwcW1TUEdLdXhSTnRfUUc3M21OMkhrQmhMMjl3NUdEalZCNkpKUTd4eVRqN1g5WE04QjY2Q2w3N25ZUmVJV2t0XzBWTDdCcTU0ZzVOUzZtSlU3U0JLMTJRZzM1cnJVY0lTSG1URWExa0FRS3U3R25vWndoQ2530gH_AUFVX3lxTE1RRVNYSHNZV0U3ZHprT25vSFI1LVNpZkF3akF0XzR2QVROVHRJOWRxVGxISzRBY0dONm85NDBHQTFHc0dOT1A4eExVQTZEaGkzaVRabWptd0Q0cmtxeGhYVV9fcWtyb3FpUzZCMTMwcnNGazlHYjkzM1lST1JOSmJWQm1yNnp2OHJpbVVDcVZnZTFRV09IXy1WbG5XaF9nclgwTG9xT00zNGN1U1FsYWlFTnZDUzNUSlBSc19yZTA5VVY3WHlvRTh0X0pyVzNWTjVpdS1fV0t4YVpuRE5nY3ZDMmJDRjlkd1dUZ2xFaklWMzFGZi1nN1lSM0t2UVdHOA?oc=5",
-   "published": "2026-12-03T12:57:46+00:00",
-   "title": "Jharkhand Horror: Cement Tanker Overturns On Auto, 10 Killed In Gumla; JCB Called For Rescue"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2N2bDhTRFktc1BDd3hJa2Z0NFcwMFZ0Rlp5MW5yMXpia3JTOE4zektqUE5EUDhCRkZma1RYel9YbEZ0cWdJOHhlSVFHQ2ZHS25sU0hDZGwzZlh5Y0FyQUxGRklCOGtnOGxodEpKTVQwZkJNVlJodEpfbzFVWnVud2xuUE01OWQtaEdoaXhaall6SDBBOERxVzVyWEJ1UXdxcnM4TklJQ3o2T3UySks0TGotUQ?oc=5",
-  "names": [],
-  "one_line": "Ten people are killed in Jharkhand after a cement tanker overturns onto an auto-rickshaw in Gumla.",
-  "recent": [
-   {
-    "published": "2026-12-03T12:57:46+00:00",
-    "source": "Asianet Newsable",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Lokmat Times",
-   "Big News Network.com",
-   "Asianet Newsable"
-  ],
-  "title": "Jharkhand: 10 killed as tanker overturns onto auto-rickshaw in Gumla",
-  "topic": "Gumla tanker road accident",
   "us": false
  },
  "guwahati-brahmaputra-tourism-potential": {
@@ -23538,34 +23511,6 @@
   "topic": "New Orleans police suspect search",
   "us": true
  },
- "new-york-heating-bills": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYSjd6R2o2UFlLa0MydHZZVHZsel9PY2FPNDZZVTUwa1Q2SEhCakwxRDcyV2ZwSzV3bEZVd3BCS25qNUZSVDk2aC1WM2VnQk82V3NfaHpteEdkbU02UWdkdkVjbnhqdDJPckVYaGI0SGhUMHA3amNPVFJTVFA?oc=5",
-   "published": "2026-12-03T00:10:00+00:00",
-   "title": "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYSjd6R2o2UFlLa0MydHZZVHZsel9PY2FPNDZZVTUwa1Q2SEhCakwxRDcyV2ZwSzV3bEZVd3BCS25qNUZSVDk2aC1WM2VnQk82V3NfaHpteEdkbU02UWdkdkVjbnhqdDJPckVYaGI0SGhUMHA3amNPVFJTVFA?oc=5",
-  "names": [],
-  "one_line": "A New York homeowner faces high heating bills and is urged to reconsider a costly switch to gas.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "The Cool Down"
-  ],
-  "title": "New York homeowner facing $650 monthly heating bills urged to reconsider $19,000 switch to gas",
-  "topic": "Home heating costs",
-  "us": true
- },
  "newfoundland-container-ship-salvage": {
   "alerted": null,
   "big_sent": false,
@@ -25445,40 +25390,6 @@
   ],
   "title": "An 86-year-old Oregon sailor and his one-eyed dog were rescued after their Pacific voyage left them stran",
   "topic": "Coast Guard rescues Oregon sailor",
-  "us": true
- },
- "oregon-trail-1959-retrospective": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "Retracing the Oregon Trail in 1959"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFh6aFh3SVdEclo2SXg1SlVCSHgyNmVzMmQxWWgzc3puVVQ1UVA5cGtRSDAxbGlRQUdDcWZYbnY1bUw1cXNvSUFQQWw3bkhFLW9WY2sxUTh1dDZCel90TXFyVXNwUDZyOWZLMmtyekExZ1dfLTRlTEpHUC1lM0lhempMVG5abzIwV1kyTjFn?oc=5",
-   "published": "2026-12-03T03:20:43+00:00",
-   "title": "Retracing the Oregon Trail in 1959"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFh6aFh3SVdEclo2SXg1SlVCSHgyNmVzMmQxWWgzc3puVVQ1UVA5cGtRSDAxbGlRQUdDcWZYbnY1bUw1cXNvSUFQQWw3bkhFLW9WY2sxUTh1dDZCel90TXFyVXNwUDZyOWZLMmtyekExZ1dfLTRlTEpHUC1lM0lhempMVG5abzIwV1kyTjFn?oc=5",
-  "names": [],
-  "one_line": "A historical retrospective looks back at a journey along the Oregon Trail in 1959.",
-  "recent": [
-   {
-    "published": "2026-12-03T03:20:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Retracing the Oregon Trail in 1959",
-  "topic": "Retracing the Oregon Trail",
   "us": true
  },
  "oregon-zoo-entrance-fire": {
@@ -28093,42 +28004,6 @@
   "topic": "Highway crash in Putnam County",
   "us": true
  },
- "quang-tri-fishermen-boat-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T13:04:18+00:00",
-  "brk_score": 50,
-  "eff": -12,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "Rescue of fishermen's boat sinking at night in Quang Tri"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDE5NmpQT05YLW1XUzZMdUpva1dkN0lPQTZrbDVLRU1CZUdjVnlkSF9SbTUyRGZVZjMyeWxIcDE5SG9aeHRTZTdpSkE3NmwtM2JKUWNGM1BwWXVsd0gwZ3lNbW9LMHRJVWFwNkl6Y3BSbjZqQ0J6Q0RrS2ZBQkhFdEFoVHVsMHU0c0tIWHdxc0k4R3Q5TDkzaGVR?oc=5",
-   "published": "2026-12-03T05:18:59+00:00",
-   "title": "Rescue of fishermen's boat sinking at night in Quang Tri"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDE5NmpQT05YLW1XUzZMdUpva1dkN0lPQTZrbDVLRU1CZUdjVnlkSF9SbTUyRGZVZjMyeWxIcDE5SG9aeHRTZTdpSkE3NmwtM2JKUWNGM1BwWXVsd0gwZ3lNbW9LMHRJVWFwNkl6Y3BSbjZqQ0J6Q0RrS2ZBQkhFdEFoVHVsMHU0c0tIWHdxc0k4R3Q5TDkzaGVR?oc=5",
-  "names": [],
-  "one_line": "Fishermen are successfully rescued as their boat sinks during the night off Quang Tri.",
-  "recent": [
-   {
-    "published": "2026-12-03T05:18:59+00:00",
-    "source": "Laodong.vn",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Laodong.vn"
-  ],
-  "title": "Rescue of fishermen's boat sinking at night in Quang Tri",
-  "topic": "Nighttime rescue of sinking fishing boat",
-  "us": false
- },
  "radiologist-bleach-iv-warrant": {
   "alerted": null,
   "big_sent": false,
@@ -28467,14 +28342,15 @@
   "first_seen": "2026-12-10T10:13:09+00:00",
   "headlines": [
    "Resolute report published",
-   "Grounding and subsequent loss of the guard vessel Resolute"
+   "Grounding and subsequent loss of the guard vessel Resolute",
+   "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T10:13:09+00:00",
+  "last_seen": "2026-12-10T13:07:39+00:00",
   "latest": {
-   "link": "https://www.gov.uk/government/news/resolute-report-published",
-   "published": "2026-12-10T10:00:01+00:00",
-   "title": "Resolute report published"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTZvMlZmeHU4ay10aEt0SktLbHNpNUhVem00Mlk2TXluRjQwQk4tOU5qdHMxR2hMSUpFa3VLQXVPSTdfLXA3ZDMxMTVIeEQ2M2ZMWFhYcGlUMmlZWmRIeG8wcC00R2hoTkprVkMwZWM0TF9TLWh5c1lUdnBLR19JNll4Sk9oaURsVUM4VHo4M21XclNMZXZ4LQ?oc=5",
+   "published": "2026-12-10T12:44:00+00:00",
+   "title": "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds"
   },
   "link": "https://www.gov.uk/government/news/resolute-report-published",
   "names": [
@@ -28491,11 +28367,17 @@
     "published": "2026-12-10T09:59:45+00:00",
     "source": "UK MAIB",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T12:44:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "UK MAIB"
+   "UK MAIB",
+   "Wisevoter"
   ],
   "title": "Resolute report published",
   "topic": "Resolute guard vessel grounding report",
@@ -33034,81 +32916,6 @@
   "topic": "Podcast episodes roundup",
   "us": false
  },
- "submerged-vehicle-florida-cold-case": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -12,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1o1STY0N2tOSzY1Z2JzSjVMTXJ5YzJIUVhVTVFRZ0RTUk83Ti04RHlINHRweFhoWTVVSHYtTEhnTmlERWVrQjRzd1RhSHVEeTVHTzRoZklILU9pb0JEeS1USTVpVE1SSE9uUFNKZUtkZzZfSV9aZjlTRk1qRkRYbWFTWHo0OVlGRmwzQkdueVZ2Qm1vdFhJNGxOTGpkWUJEd2c?oc=5",
-   "published": "2026-12-02T18:20:00+00:00",
-   "title": "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1o1STY0N2tOSzY1Z2JzSjVMTXJ5YzJIUVhVTVFRZ0RTUk83Ti04RHlINHRweFhoWTVVSHYtTEhnTmlERWVrQjRzd1RhSHVEeTVHTzRoZklILU9pb0JEeS1USTVpVE1SSE9uUFNKZUtkZzZfSV9aZjlTRk1qRkRYbWFTWHo0OVlGRmwzQkdueVZ2Qm1vdFhJNGxOTGpkWUJEd2c?oc=5",
-  "names": [],
-  "one_line": "A submerged vehicle discovered in Florida waters may help solve a 1993 missing person case.",
-  "recent": [],
-  "score": 50,
-  "sources": [
-   "Newsweek"
-  ],
-  "title": "Submerged Vehicle Found In Florida May Solve 1993 Missing Person Case",
-  "topic": "Submerged vehicle found in Florida",
-  "us": true
- },
- "suburban-street-shooting-murder-probe": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-03T09:20:27+00:00",
-  "headlines": [
-   "Man shot and killed in suburban street in rush hour as police launch murder probe",
-   "Man, 44, charged with attempted rape after 14-year-old girl is 'dragged into car and attacked'",
-   "First photo of 'killer' who fled country after dad-of-two killed in street"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlNyWncyUHN5UzFHLXBiazVXX3luTUN3aGFHZFNmVXdQdFp1NVJvdE41Q05FOXBVT3BqbXVGM2l3WmMwZlA0ZVFFTl96aTI4V2ljVm1lckhIeGJOdDNGRDZXMENCZjc2aVNWeWtnSUZiMFpwRGFTaWtFQ09LOWxiNzI0TFNZMWtp0gGOAUFVX3lxTE1WR0RBVEpzZHNpMGd5RUFWTEpnNUtSTC00NGpZRlo4UU90X21HX1diVDhoSkdBQ2hCM1pETWNxSU50ZWJ4NGxvVDhyb25jMXJvc0dOUGwtbzdYVEs3SDVYSk1LT2U4bkZOSWVlWVU5UjVkQnhsMVNubTVmc3BKbkJNZWVvWVBLRzZSSi1tSmc?oc=5",
-   "published": "2026-12-03T12:18:34+00:00",
-   "title": "First photo of 'killer' who fled country after dad-of-two killed in street"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHNWWnJ5TGNuRkFncEp6LUlGTXhVSzNfT2pLTVNQZVlxeHhOMEg5cjlJaWFrSmt1VXJpMy1xeHRqbWFhTHdtTU1iaUlTeVlibnpnQkFBZXlKMmV4U2pKandOY3Nnb2RXN3U1N2hmd01GRHJNOHJjRW9PR2I3QjdzMjB6enpCMmRrRmszRmE1bmpvRkxOTzJTVTlSa3VnYWZvMDVuLVJyd1pHVWJkdW55OWVBYmluXzVJLXE0c25n0gHDAUFVX3lxTE9YenJJckp6bmlJTFVnbExDbTZScDdwMlhqRlFJUUx2LVg3bDlkWENQZGlTVHk3ejhhYmloU0V2cGlHckJmWU5FYlFhYmxEZ1haN05NWmNDS0FUQkIzcFNWXzdTQjVTMGF1a3praC1RcFU0ekdZSk1LbUt5aWE2S2toS1RfcjNRWDR4d3pKQkxMRE9wZVFhSG1Qckxnd1djTGY2RnpDSlB5ckM4UjM4V3Q5c01EcC1wcWF2enBrTUxtVlZRQQ?oc=5",
-  "names": [],
-  "one_line": "A man was shot and killed in a suburban street during rush hour, prompting a police murder investigation.",
-  "recent": [
-   {
-    "published": "2026-12-03T07:42:22+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T10:06:25+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T12:18:34+00:00",
-    "source": "My London",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Daily Mail",
-   "My London"
-  ],
-  "title": "Man shot and killed in suburban street in rush hour as police launch murder probe",
-  "topic": "Suburban street murder probe",
-  "us": false
- },
  "sunderland-star-performance": {
   "alerted": null,
   "big_sent": false,
@@ -36542,27 +36349,28 @@
    "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
    "USCG highlights work and rest hour requirements on towing vessels",
    "Coast Guard Warns Workboat Operators of Fatigue Risks From Reduced Manning",
-   "US Coast Guard warns towing vessel operators about crew fatigue"
+   "US Coast Guard warns towing vessel operators about crew fatigue",
+   "US Coast Guard Warns Towing Vessel Operators Over Crew Rest Hour Limits After 2 Serious Accidents"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T06:49:59+00:00",
+  "last_seen": "2026-12-10T13:07:39+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/us-coast-guard-warns-towing-vessel-operators-about-crew-fatigue/",
-   "published": "2026-12-10T06:43:46+00:00",
-   "title": "US Coast Guard warns towing vessel operators about crew fatigue"
+   "link": "https://www.marineinsight.com/us-coast-guard-towing-vessel-rest-hours/?utm_source=rss&utm_medium=rss&utm_campaign=us-coast-guard-towing-vessel-rest-hours",
+   "published": "2026-12-10T12:20:11+00:00",
+   "title": "US Coast Guard Warns Towing Vessel Operators Over Crew Rest Hour Limits After 2 Serious Accidents"
   },
   "link": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
   "names": [],
   "one_line": "The U.S. Coast Guard issued a marine safety alert warning towing vessel operators about crew fatigue.",
   "recent": [
    {
-    "published": "2026-12-09T20:49:49+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-10T06:43:46+00:00",
+    "source": "Insurance Marine News",
     "trade": true
    },
    {
-    "published": "2026-12-10T06:43:46+00:00",
-    "source": "Insurance Marine News",
+    "published": "2026-12-10T12:20:11+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
@@ -36571,7 +36379,8 @@
    "gCaptain",
    "safety4sea",
    "The Maritime Executive",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "Marine Insight"
   ],
   "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
   "topic": "Coast Guard warns towing operators on crew fatigue",
@@ -36655,35 +36464,37 @@
   "first_seen": "2026-12-09T18:34:14+00:00",
   "headlines": [
    "Defence firm to demo USVs for US Coast Guard surveillance",
-   "Unmanned Craft News Roundup | December 10 – US and Danish surveillance drones, Chinese pentamaran USV and more"
+   "Unmanned Craft News Roundup | December 10 – US and Danish surveillance drones, Chinese pentamaran USV and more",
+   "US Coast Guard To Get Chaser Unmanned Surface Vessels Under $24.7 Million DHS Contract"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T02:57:44+00:00",
+  "last_seen": "2026-12-10T13:07:39+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/unmanned/unmanned-craft-news-roundup-december-10-us-and-danish-surveillance-drones-chinese-pentamaran-usv-and-more",
-   "published": "2026-12-10T02:08:32+00:00",
-   "title": "Unmanned Craft News Roundup | December 10 – US and Danish surveillance drones, Chinese pentamaran USV and more"
+   "link": "https://www.marineinsight.com/us-coast-guard-chaser-unmanned-surface-vessels/?utm_source=rss&utm_medium=rss&utm_campaign=us-coast-guard-chaser-unmanned-surface-vessels",
+   "published": "2026-12-10T12:17:43+00:00",
+   "title": "US Coast Guard To Get Chaser Unmanned Surface Vessels Under $24.7 Million DHS Contract"
   },
-  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/tsunami-usv-coast-guard-demo",
+  "link": "https://www.marineinsight.com/us-coast-guard-chaser-unmanned-surface-vessels/?utm_source=rss&utm_medium=rss&utm_campaign=us-coast-guard-chaser-unmanned-surface-vessels",
   "names": [],
-  "one_line": "A defense firm will demonstrate USVs for US Coast Guard surveillance in San Diego.",
+  "one_line": "The US Coast Guard awards a $24.7 million contract to deploy AEVEX crewless Chaser vessels for surveillance.",
   "recent": [
-   {
-    "published": "2026-12-09T18:14:16+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
    {
     "published": "2026-12-10T02:08:32+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T12:17:43+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 40,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "Marine Insight"
   ],
-  "title": "Defence firm to demo USVs for US Coast Guard surveillance",
+  "title": "US Coast Guard To Get Chaser Unmanned Surface Vessels Under $24.7 Million DHS Contract",
   "topic": "USCG USV surveillance demonstration",
   "us": true
  },
@@ -37526,42 +37337,6 @@
   ],
   "title": "Excellent training, maintaining peace in the northeastern sea and islands.",
   "topic": "Naval training in Vietnam",
-  "us": false
- },
- "vietnam-stranded-cargo-ship-fuel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T13:04:18+00:00",
-  "brk_score": 55,
-  "eff": -7,
-  "first_seen": "2026-12-03T13:04:18+00:00",
-  "headlines": [
-   "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T13:04:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczdLZzFaTk9FNDlabTBpS1J0Rk4wQU9zWkJ0Tkx6VGtURVQtU29HTzZEZldSM3RDWE1CZTlaY084TGl0MXZudFhxekR1UkItUnozNGlueXNhejJ3NFlCblVpdTlSdkNWQm9aNzQ0aHFkaVc4OW93bmNIRnFMemxqOHBja1EzbE9abC00N1lHdUlwU3Vqc2Q2eWdoLWFDZmpqdGxhZjRUeUt2enZxaFlNNQ?oc=5",
-   "published": "2026-12-03T12:04:56+00:00",
-   "title": "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczdLZzFaTk9FNDlabTBpS1J0Rk4wQU9zWkJ0Tkx6VGtURVQtU29HTzZEZldSM3RDWE1CZTlaY084TGl0MXZudFhxekR1UkItUnozNGlueXNhejJ3NFlCblVpdTlSdkNWQm9aNzQ0aHFkaVc4OW93bmNIRnFMemxqOHBja1EzbE9abC00N1lHdUlwU3Vqc2Q2eWdoLWFDZmpqdGxhZjRUeUt2enZxaFlNNQ?oc=5",
-  "names": [],
-  "one_line": "Vietnamese authorities order the owner of a stranded cargo ship carrying 81 tonnes of fuel to prepare an oil spill response.",
-  "recent": [
-   {
-    "published": "2026-12-03T12:04:56+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Vietnam Orders Owner of Stranded Cargo Ship With 81 Tonnes of Fuel to Prepare Oil Spill Response",
-  "topic": "Stranded cargo ship oil spill response",
   "us": false
  },
  "viking-libra-delivery": {
