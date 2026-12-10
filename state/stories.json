@@ -387,47 +387,6 @@
   "topic": "Adriatic Sea reporting requirements",
   "us": false
  },
- "aesen-hybrid-crew-boat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-02T13:45:16+00:00",
-  "headlines": [
-   "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
-   "Renovation Project Converts Crew Transfer Vessel to Electric Propulsion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:29:20+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/renovation-project-converts-crew-transfer-vessel-to-electric-propulsion",
-   "published": "2026-12-03T00:02:13+00:00",
-   "title": "Renovation Project Converts Crew Transfer Vessel to Electric Propulsion"
-  },
-  "link": "https://www.marinelink.com/news/aesen-adds-fuelsaving-hybrid-vessel-544719",
-  "names": [],
-  "one_line": "Aesen Group has added a new fuel-saving hybrid propulsion crew boat to its offshore fleet.",
-  "recent": [
-   {
-    "published": "2026-12-02T12:33:01+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-03T00:02:13+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink",
-   "The Maritime Executive"
-  ],
-  "title": "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
-  "topic": "Hybrid crew boat addition",
-  "us": false
- },
  "agape-band-crash-video": {
   "alerted": null,
   "big_sent": false,
@@ -1164,40 +1123,6 @@
   "title": "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia",
   "topic": "Amplitude Energy gas reservoir discovery",
   "us": false
- },
- "amtrak-airo-trains-upgrade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-03T00:59:39+00:00",
-  "headlines": [
-   "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:59:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xeDRRdkVaaVJIVG85cDBETHVCTlNDcnNWWTNjR3VRNG4wQUlxdzE5RGZSNU9OLVpVOUxzdEtjSGJNbDNLeWpCNXR2alJSYkVmRXRuTVJsNC1lVkw30gFiQVVfeXFMTm0yVlBaQ240UnlLTGxYdVlhZDhKV1p6UmY1ZER4WHo4QzF4Q3k3T2VHQ1kwS0dRRGFTTkVfSHpGTkFzMUlFLVRidkVUZlBDQTZWRWU1bUNMbjYyOTNIY1J0Qmc?oc=5",
-   "published": "2026-12-02T22:56:33+00:00",
-   "title": "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xeDRRdkVaaVJIVG85cDBETHVCTlNDcnNWWTNjR3VRNG4wQUlxdzE5RGZSNU9OLVpVOUxzdEtjSGJNbDNLeWpCNXR2alJSYkVmRXRuTVJsNC1lVkw30gFiQVVfeXFMTm0yVlBaQ240UnlLTGxYdVlhZDhKV1p6UmY1ZER4WHo4QzF4Q3k3T2VHQ1kwS0dRRGFTTkVfSHpGTkFzMUlFLVRidkVUZlBDQTZWRWU1bUNMbjYyOTNIY1J0Qmc?oc=5",
-  "names": [],
-  "one_line": "New Amtrak Airo trains are set to introduce upgraded passenger seats, outlets, and Wi-Fi.",
-  "recent": [
-   {
-    "published": "2026-12-02T22:56:33+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Amtrak Airo trains to bring upgraded seats, outlets and Wi-Fi",
-  "topic": "Amtrak Airo trains upgrade",
-  "us": true
  },
  "anakapalle-tanker-bus-collision": {
   "alerted": null,
@@ -5780,40 +5705,6 @@
   "topic": "Passengers arrested at cruise terminal",
   "us": true
  },
- "carnival-grinchmas-cancellation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-03T00:29:20+00:00",
-  "headlines": [
-   "Carnival Cancels Popular Grinchmas Celebrations for July 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:29:20+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/carnival-cancels-popular-grinchmas-celebrations-for-july-2027/226873",
-   "published": "2026-12-03T00:24:11+00:00",
-   "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027"
-  },
-  "link": "https://www.cruisehive.com/carnival-cancels-popular-grinchmas-celebrations-for-july-2027/226873",
-  "names": [],
-  "one_line": "Carnival Cruise Line cancels Grinchmas celebrations planned for its Australia-based ships in July 2027.",
-  "recent": [
-   {
-    "published": "2026-12-03T00:24:11+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Carnival Cancels Popular Grinchmas Celebrations for July 2027",
-  "topic": "Carnival cancels Grinchmas events",
-  "us": true
- },
  "carnival-luggage-policy": {
   "alerted": null,
   "big_sent": false,
@@ -9830,26 +9721,26 @@
   "eff": 60,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "Arup-SIBT JV to lead cable-stayed design for new Key Bridge",
-   "Arup-SYSTRA Wins $95M Design Contract for Baltimore’s Francis Scott Key Bridge Rebuild",
    "New Key Bridge design to restore Baltimore freight link",
    "The Shadow Math Behind the Key Bridge Split:",
    "Maryland advances Key bridge replacement with design, demo contracts",
-   "Key Bridge collapse: Criminal defense could be disqualified before trial"
+   "Key Bridge collapse: Criminal defense could be disqualified before trial",
+   "DOJ seeks to remove Dali operator's lawyers, potentially delaying Key Bridge criminal trial",
+   "Key Bridge criminal case: prosecutors seek defense lawyer swap"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-09T23:44:14+00:00",
+  "last_seen": "2026-12-10T01:01:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVBlWDVSLWJlRkhNa1kzVm5YUXpCU1R0NmNSc3RERWhEVUFkeEQtOTFsTGN4bVpvNWNRYVMxSEVqWWVQcXppV0xnRkZRdUxoVVJSeVlPdmtqMGxCMDEwclNEVkhMTC1tb1d0MXV6YWFNcnB6bXBmb1JrX3czZjRuYVBLbw?oc=5",
-   "published": "2026-12-09T22:24:12+00:00",
-   "title": "Key Bridge collapse: Criminal defense could be disqualified before trial"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWRHcUpwU19CRGpya2ZaRmJqbHBxTTg4c18teUVSYWhvemwwamdMWlRya3ltLXpyY1RRWVNGOFVUQk1xOGx1cXZ0cUhEZGczOERudjVzbmhLWk9fa0xqLXpMblR0Q0ppSzlTYzNzQjhjSDZXQnV2c2xjc3VXNThfbm5WRGp4bXl2QkxpYzRJNXF0V0k?oc=5",
+   "published": "2026-12-10T00:28:15+00:00",
+   "title": "Key Bridge criminal case: prosecutors seek defense lawyer swap"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGJUTzNoLUtvQm1qcnZDYi1FUEhtaDh3YkFHNjJia3ZELVZDUFU4ZVkyTU5VZlZwMzZTdjRHNUlCazBueDNxN2dxWXNQMEpsU25JQXhmUzZJUWk2SE9uMExDcDNnOFd3eWxBRG9hQ3NUTS1Vcm5iNVBZZDVheTItNmRIeEpzdVhzTXYtTkZIbFYxMV9MbkRYbnFDUEs2X1F3VUFaRGJxUTYtUWRFcTNV?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzR1VEN0cm1STzh1em14VXA2YXZfUktYNEtzQk9xbzBuNkVwUFhmdG1LQXRGUHVjU085WV9FNTFGOUZJTTlWWUs5U1I3UFhRWFhtUjVFWmdLMGN6RHBNbVMyV1A5aDU2NjUtTE5BOXJUOC1EYnk1bUQxNlMtT3F3dHZiSklxRUQ3dlF2ZkdMSnlVR2tGTEdlZ0tvcVJkRUNRRXRWQzJhNnpLbGdxN1JwcVhrRlM0cnlHNDhfSEFmeXhmLWU1U1FFQW1kNDNIb2s?oc=5",
   "names": [
    "Dali",
    "Key Bridge"
   ],
-  "one_line": "A judge has set the trial date for 2027 in Baltimore regarding the Key Bridge collapse.",
+  "one_line": "The DOJ is seeking to remove the Dali operator's lawyers, potentially delaying the Key Bridge criminal trial.",
   "recent": [
    {
     "published": "2026-12-09T16:34:09+00:00",
@@ -9860,9 +9751,19 @@
     "published": "2026-12-09T22:24:12+00:00",
     "source": "Baltimore Sun",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T00:13:50+00:00",
+    "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T00:28:15+00:00",
+    "source": "WBAL-TV",
+    "trade": false
    }
   ],
-  "score": 70,
+  "score": 80,
   "sources": [
    "WBFF",
    "Wisevoter",
@@ -9872,9 +9773,11 @@
    "Port Technology",
    "The Maryland Wire",
    "WorkBoat",
-   "Baltimore Sun"
+   "Baltimore Sun",
+   "CBS News",
+   "WBAL-TV"
   ],
-  "title": "SUN | Key Bridge collapse: Judge sets 2027 trial in Baltimore",
+  "title": "DOJ seeks to remove Dali operator's lawyers, potentially delaying Key Bridge criminal trial",
   "topic": "Key Bridge collapse trial date",
   "us": true
  },
@@ -14484,40 +14387,6 @@
   "title": "Portrait of burglar with large, popping eyes goes viral, German police hope to catch her riding on the attention",
   "topic": "viral burglar police portrait",
   "us": false
- },
- "ghost-ship-memorial-altar-grace-cathedral": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-03T00:59:39+00:00",
-  "headlines": [
-   "Grace Cathedral Unveils Ghost Ship Memorial Altar"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:59:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUpuSERHMzNfc3ZwU2JkNTNnODFoZk1vSUVUVGw2UTA1Wnp5R2pPeTJodWd3NmpUMVIwQ1FEMXpJUnJnSlNBeDQ0VFNJSGNyYlFTY2pCZ1ZzVmRnT3lwd2J6S2c5SElWcVBlQ1ZmMzNFMWx4NlhRNDRQVy0teWtvTHVEVmZ1SWFJRDdXdHdiSFE0Mlh3VzZsa1JRdXZXZjRxcDFlMDNiRVg?oc=5",
-   "published": "2026-12-03T00:53:46+00:00",
-   "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUpuSERHMzNfc3ZwU2JkNTNnODFoZk1vSUVUVGw2UTA1Wnp5R2pPeTJodWd3NmpUMVIwQ1FEMXpJUnJnSlNBeDQ0VFNJSGNyYlFTY2pCZ1ZzVmRnT3lwd2J6S2c5SElWcVBlQ1ZmMzNFMWx4NlhRNDRQVy0teWtvTHVEVmZ1SWFJRDdXdHdiSFE0Mlh3VzZsa1JRdXZXZjRxcDFlMDNiRVg?oc=5",
-  "names": [],
-  "one_line": "Grace Cathedral has unveiled a Ghost Ship memorial altar to honor victims of past tragedies.",
-  "recent": [
-   {
-    "published": "2026-12-03T00:53:46+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar",
-  "topic": "Ghost Ship memorial altar",
-  "us": true
  },
  "gilbert-seaplane-emergency-landing": {
   "alerted": null,
@@ -22448,20 +22317,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Electrical issue led to New Orleans riverboat disaster, NTSB report says",
-   "NTSB report cites equipment issues as cause of tanker, riverboat crash on Mississippi River",
-   "NTSB issues preliminary findings on tanker's crash into riverboat",
    "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting",
    "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say",
-   "NTSB report reveals steering issues before riverboat collision in New Orleans"
+   "NTSB report reveals steering issues before riverboat collision in New Orleans",
+   "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
+   "NTSB releases report on tanker's collision with cruise ship in New Orleans",
+   "NTSB examines electrical component in Mississippi River tanker, riverboat collision"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T00:22:52+00:00",
+  "last_seen": "2026-12-10T01:01:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa1pzZ1k4SUk3OGs5dmNNNVhDamNTZWxTaDBDNnNRR2pIRHd3QUtOMDA0cWxnLUFCMHE5dkpwdWNUbTd5em11Vk91Nko4eHhwZlU2YkJWaVBtX3cwNkdPN0tvUVNMM2I5eXhnZmNLaHNqeFBMSXlqWHlKdlZTcnRoSi1NSXVpQURxNUxIeHBzWm9WODdwOEQ1OHUtWUdiek8zTHowZEVUZUdWRGs5VXRjU1hDQ0ExeFM1czA4SExoczV3YVROS0w4MjQwdXhKX3I4bGhhLU9oRlh1Z1MwUUlLY2JDRFN4WTF1MkY4TjR6QV9oSUVJdHVKdEhlUnJLenBCUnBTUjM1YUdkdw?oc=5",
-   "published": "2026-12-10T00:14:15+00:00",
-   "title": "NTSB report reveals steering issues before riverboat collision in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KeTBiTXhwNGo5bkQ3TDVWdUVtYVhnX0dtUUZwR2hoSUEyZHN2UnR2OUdKYnhMZlRIOVMyRmdGZHV3VmJtN0UtZWVRU0w?oc=5",
+   "published": "2026-12-10T00:55:24+00:00",
+   "title": "Video NTSB releases report on tanker's collision with cruise ship in New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22471,21 +22340,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T17:04:05+00:00",
-    "source": "KTUL",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T17:21:00+00:00",
-    "source": "NOLA.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T16:25:09+00:00",
-    "source": "gCaptain",
-    "trade": false
-   },
    {
     "published": "2026-12-09T17:58:24+00:00",
     "source": "WWLTV.com",
@@ -22570,6 +22424,21 @@
     "published": "2026-12-10T00:14:15+00:00",
     "source": "wwltv.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T00:55:24+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T19:36:48+00:00",
+    "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T00:48:00+00:00",
+    "source": "KTBS 3",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22603,7 +22472,9 @@
    "LiveNOW from FOX",
    "Seatrade Cruise News",
    "wwltv.com",
-   "The Shreveport-Bossier City Advocate"
+   "The Shreveport-Bossier City Advocate",
+   "ABC News - Breaking News, Latest News and Videos",
+   "KTBS 3"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24576,6 +24447,39 @@
   ],
   "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
   "topic": "Newport Arctic Security Cutters homeport",
+  "us": true
+ },
+ "newport-coast-guard-helicopter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T01:01:32+00:00",
+  "headlines": [
+   "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:01:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamhsTUFqa2NHdEFYY3pTWlFmX2lwaTBuM2daWEQ3a2l5UmowMUs1NEk5R3dGSWNOTktsZkFNNGVCSGNlNTRyRkdCYm5EVHg4ZkM5bmRBZWprUVJ3SXZqQ3doeWI3cG1nT2p1SkctMnFFSk8wZUxTVktETTZXTWl5RHNFQUs2dzhhWU5WRmtjdVJGTXd5LW1kdjlibkNIMGhvQ2d1a2hDdjdRLVpPRVpZdlRHcw?oc=5",
+   "published": "2026-12-09T19:25:09+00:00",
+   "title": "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamhsTUFqa2NHdEFYY3pTWlFmX2lwaTBuM2daWEQ3a2l5UmowMUs1NEk5R3dGSWNOTktsZkFNNGVCSGNlNTRyRkdCYm5EVHg4ZkM5bmRBZWprUVJ3SXZqQ3doeWI3cG1nT2p1SkctMnFFSk8wZUxTVktETTZXTWl5RHNFQUs2dzhhWU5WRmtjdVJGTXd5LW1kdjlibkNIMGhvQ2d1a2hDdjdRLVpPRVpZdlRHcw?oc=5",
+  "names": [],
+  "one_line": "A Coast Guard helicopter will remain stationed in Newport following an Oregon lawsuit.",
+  "recent": [
+   {
+    "published": "2026-12-09T19:25:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit",
+  "topic": "Coast Guard helicopter to remain in Newport",
   "us": true
  },
  "nipah-virus-telangana": {
@@ -28985,6 +28889,41 @@
   "topic": "Purus Vortex CSOV review",
   "us": false
  },
+ "putnam-county-i40-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T01:01:32+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-10T01:01:32+00:00",
+  "headlines": [
+   "Charges pending after crash closes I-40 in Putnam County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:01:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUFlMVRqeTJyV0VaTm1NM0d4TFNVR3V6dDZ6LUJtZ3dUQ0ZVZjF4bjZBNjZ5VW9SX0hkaXpNVmstVTlud1FOSVl2YTI1ZU5OdUpwa3k5b05VaXNlUkIwYmRleXVpXzhJTy1nX0MydVc2Wjhucm8tRDEyMkdWY016NHpqM1A2aVJhaW1Kb3dOdTdqTzdvMFFONEZRSnliX29JWFAxeW15bDhkZjIxQnZ3dzVwMjBfaGs?oc=5",
+   "published": "2026-12-09T17:15:55+00:00",
+   "title": "Charges pending after crash closes I-40 in Putnam County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUFlMVRqeTJyV0VaTm1NM0d4TFNVR3V6dDZ6LUJtZ3dUQ0ZVZjF4bjZBNjZ5VW9SX0hkaXpNVmstVTlud1FOSVl2YTI1ZU5OdUpwa3k5b05VaXNlUkIwYmRleXVpXzhJTy1nX0MydVc2Wjhucm8tRDEyMkdWY016NHpqM1A2aVJhaW1Kb3dOdTdqTzdvMFFONEZRSnliX29JWFAxeW15bDhkZjIxQnZ3dzVwMjBfaGs?oc=5",
+  "names": [],
+  "one_line": "A highway crash closes Interstate 40 in Putnam County with charges pending.",
+  "recent": [
+   {
+    "published": "2026-12-09T17:15:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Charges pending after crash closes I-40 in Putnam County",
+  "topic": "Highway crash in Putnam County",
+  "us": true
+ },
  "quang-tri-fishermen-boat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -33319,19 +33258,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "The SS United States Has Been Deliberately Sunk — This Is How Marine Life Will Colonise The World’s Largest Artificial Reef",
    "Sinking of SS United States could spell danger for divers | Letters",
    "Jacksonville diving company relocating to Destin for access to SS United States",
    "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle",
    "Saying goodbye to the “Big U”",
-   "Freediver becomes first mermaid to dive the SS United States artificial reef"
+   "Freediver becomes first mermaid to dive the SS United States artificial reef",
+   "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-09T15:49:07+00:00",
+  "last_seen": "2026-12-10T01:01:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBLVHhWSzVySWFzR2duLWlaRnREM0drVVhXX2FtTThDYWxzRXVNd21faG56NzVOSVJib1AzNFVnZTBEU1A5R3RkcG5nQjVNaW1JQlR3R01wZW1IMThhXzhrQ0Q2QjJqb3BXUG9yVTk0bXltazRIYUhrWVhKNVg1TQ?oc=5",
-   "published": "2026-12-09T15:44:52+00:00",
-   "title": "Saying goodbye to the “Big U”"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oR3h3TDBfWmhWVnF4MmFxbFVFdXR0akNwUkRrNXJjbUt2cnZocVdkMGZLWnhQZFBvR2cwbnFid1NJYldHME9LZnNqTzlBTkkyWGNheFVBT05NUkFMaGVSWVd3aks2WDd1Wnp6Q1N4UmVMUGNxTnc0bg?oc=5",
+   "published": "2026-12-10T00:29:31+00:00",
+   "title": "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -33345,8 +33284,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-09T11:57:33+00:00",
-    "source": "Get The Coast",
+    "published": "2026-12-10T00:29:31+00:00",
+    "source": "CBS News",
     "trade": false
    }
   ],
@@ -33372,7 +33311,8 @@
    "WEAR-TV",
    "Yahoo",
    "United States Coast Guard (.mil)",
-   "Get The Coast"
+   "Get The Coast",
+   "CBS News"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -35131,42 +35071,6 @@
   ],
   "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
   "topic": "Plane crashes into Texas home",
-  "us": true
- },
- "texas-mosque-fires-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T00:29:20+00:00",
-  "brk_score": 15,
-  "eff": -43,
-  "first_seen": "2026-12-03T00:29:20+00:00",
-  "headlines": [
-   "Fires at 2 Texas mosques prompt investigation and $20,000 reward"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:29:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0IyUHlJQkZuQTJ4X2phZDVLRkRNTjRxUkplYWVoU3NYbHJoSC1RS005STJIQmFNUWhGOWJSU2VuNFBVU3NDWFlUVWs1RnVxZnp0ajJmekJ5bGZhekxFM2s0TmVSOE1pSnRkY2NrdTRRQ1pvOUx0eC1wV2t4OU1Jek1BYTFsSXBBVW11R2lyN0hjVFcweHROdTd2NXJNSFBuTUkwYXJIeVlTcHZZZ05na0xFTExMSlUxUjI1UFBsam14ZTQ?oc=5",
-   "published": "2026-12-03T00:08:00+00:00",
-   "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0IyUHlJQkZuQTJ4X2phZDVLRkRNTjRxUkplYWVoU3NYbHJoSC1RS005STJIQmFNUWhGOWJSU2VuNFBVU3NDWFlUVWs1RnVxZnp0ajJmekJ5bGZhekxFM2s0TmVSOE1pSnRkY2NrdTRRQ1pvOUx0eC1wV2t4OU1Jek1BYTFsSXBBVW11R2lyN0hjVFcweHROdTd2NXJNSFBuTUkwYXJIeVlTcHZZZ05na0xFTExMSlUxUjI1UFBsam14ZTQ?oc=5",
-  "names": [],
-  "one_line": "Fires at two Texas mosques prompt a police investigation and a reward offer.",
-  "recent": [
-   {
-    "published": "2026-12-03T00:08:00+00:00",
-    "source": "Spectrum News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Spectrum News"
-  ],
-  "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
-  "topic": "Texas mosque fires investigation",
   "us": true
  },
  "texelstroom-battery-upgrade": {
@@ -38090,6 +37994,41 @@
   "topic": "USS John Warner returns to fleet",
   "us": true
  },
+ "uss-john-warner-pipe-repair": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T01:01:32+00:00",
+  "headlines": [
+   "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:01:32+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/phoenix-completes-pipe-repair-aboard-uss-544942",
+   "published": "2026-12-10T00:23:14+00:00",
+   "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER"
+  },
+  "link": "https://www.marinelink.com/news/phoenix-completes-pipe-repair-aboard-uss-544942",
+  "names": [
+   "USS John Warner"
+  ],
+  "one_line": "Phoenix International successfully completed an emergent SUBSAFE pipe repair aboard the nuclear attack submarine USS John Warner.",
+  "recent": [
+   {
+    "published": "2026-12-10T00:23:14+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER",
+  "topic": "USS John Warner ballast tank repair",
+  "us": true
+ },
  "uss-lexington-corpus-christi-museum": {
   "alerted": null,
   "big_sent": false,
@@ -38987,47 +38926,6 @@
   ],
   "title": "Fairplay and Rohrersville residents, prepare for faster emergency medical responses as new services roll out, but what is the exact timeline?\n\nRead More at https://radiofreehubcity.com/2026/12/07/washington-county-bolsters-ems-response-with-new-transport-services-in-fairplay-and-rohrersville/",
   "topic": "Washington County EMS services",
-  "us": true
- },
- "washington-wildfires-disaster-declaration": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-02T22:48:31+00:00",
-  "headlines": [
-   "Trump approves disaster declaration for devastating WA wildfires",
-   "FEMA Aid Approved For Central And Eastern Washington Wildfire Survivors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T00:59:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfSkcweGlwcURIdTVuRjIzSXF4YVdyaEROdFpHUW5YNjhEbzNYbk1hNmhvcXBMYm5DZEFkcGNhQkN1eVdEY19Dc2czYlJrdDRFV1NXYlFoTHI2eE1VTERVQ2JpNzNjYnktRFU5VnZGZjBkR1d4?oc=5",
-   "published": "2026-12-03T00:10:31+00:00",
-   "title": "FEMA Aid Approved For Central And Eastern Washington Wildfire Survivors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aR0Z4Z1ZxX3RnRlRFcGFXYXNkV21NelIwSTB4RDVGYXVESGdydlRBTVFmdG10emtwRXQzdk04QUd5ZUFhWlBGYmhnTWowWEpYc29uRk5IRjdnSktNbm53clpOWEhWY2l0MUE5eHZIQ21QY1hnMGc?oc=5",
-  "names": [],
-  "one_line": "President Trump approved a disaster declaration for devastating wildfires in Washington.",
-  "recent": [
-   {
-    "published": "2026-12-02T22:15:36+00:00",
-    "source": "MyNorthwest.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T00:10:31+00:00",
-    "source": "NewsRadio 560 KPQ",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "MyNorthwest.com",
-   "NewsRadio 560 KPQ"
-  ],
-  "title": "Trump approves disaster declaration for devastating WA wildfires",
-  "topic": "Washington wildfires disaster declaration",
   "us": true
  },
  "watco-warehouse-collapse": {

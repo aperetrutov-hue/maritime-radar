@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -277,6 +277,69 @@
    "score": 80,
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "putnam-county-i40-crash",
+   "title": "Charges pending after crash closes I-40 in Putnam County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ss-united-states-reef",
+   "title": "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "dali-key-bridge",
+   "title": "DOJ seeks to remove Dali operator's lawyers, potentially delaying Key Bridge criminal trial",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "dali-key-bridge",
+   "title": "Key Bridge criminal case: prosecutors seek defense lawyer swap",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB releases report on tanker's collision with cruise ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "newport-coast-guard-helicopter",
+   "title": "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-john-warner-pipe-repair",
+   "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER",
    "us": true
   }
  ],
