@@ -31043,6 +31043,41 @@
   "topic": "Cannons and lost ship found off Spanish beach",
   "us": false
  },
+ "spanish-police-valencia-drug-arrests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T20:24:28+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-10T20:24:28+00:00",
+  "headlines": [
+   "Spanish Police Arrest Top Union Leader in Valencia Drug-Smuggling Case"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T20:24:28+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/spanish-police-arrest-top-union-leader-in-valencia-drug-smuggling-case",
+   "published": "2026-12-10T19:51:00+00:00",
+   "title": "Spanish Police Arrest Top Union Leader in Valencia Drug-Smuggling Case"
+  },
+  "link": "https://maritime-executive.com/article/spanish-police-arrest-top-union-leader-in-valencia-drug-smuggling-case",
+  "names": [],
+  "one_line": "Spanish police arrested dozens of suspects including a senior union leader in a Port of Valencia drug-smuggling corruption bust.",
+  "recent": [
+   {
+    "published": "2026-12-10T19:51:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Spanish Police Arrest Top Union Leader in Valencia Drug-Smuggling Case",
+  "topic": "Valencia port drug-smuggling arrests",
+  "us": false
+ },
  "spirit-of-toulouse-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -34266,14 +34301,15 @@
   "brk_score": 68,
   "first_seen": "2026-12-10T14:45:04+00:00",
   "headlines": [
-   "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain"
+   "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
+   "The grounded cargo ship has raised concerns about pollution along the coast near Kabardinka."
   ],
   "hot": null,
-  "last_seen": "2026-12-10T14:45:04+00:00",
+  "last_seen": "2026-12-10T20:24:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJzbUZScVMwSGhVaXdqR0hUaEo1dWpQUk9BRldBeUdwRFduMWNmMVRUX194NmVVdGQ1bjBKbktDY2p5cmhUMDR6WHhrNGV1Y2p1RDA1M1pYSkVHekNBbjkzUVpzNUFhVnhBUU02c2JZMnhsaWY2czRtOFRQVGZ5eXUtRzdmYVFhNUZyaQ?oc=5",
-   "published": "2026-12-10T07:07:00+00:00",
-   "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3d0JnbTRJa2k4VEZ6eW1GbzY0SHFZZTJfYlNRNlpnTEhIbURiZk50R2pEZk5hd2VPVFhRWmprVzhxU1AwRFVpUWJMUDVMVmtEOGotQTJWOEM?oc=5",
+   "published": "2026-12-10T14:47:00+00:00",
+   "title": "The grounded cargo ship has raised concerns about pollution along the coast near Kabardinka."
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJzbUZScVMwSGhVaXdqR0hUaEo1dWpQUk9BRldBeUdwRFduMWNmMVRUX194NmVVdGQ1bjBKbktDY2p5cmhUMDR6WHhrNGV1Y2p1RDA1M1pYSkVHekNBbjkzUVpzNUFhVnhBUU02c2JZMnhsaWY2czRtOFRQVGZ5eXUtRzdmYVFhNUZyaQ?oc=5",
   "names": [
@@ -34282,14 +34318,15 @@
   "one_line": "The Turkish freighter Shelekhov ran aground off Russia's Kabardinka coast after a storm broke its anchor chain.",
   "recent": [
    {
-    "published": "2026-12-10T07:07:00+00:00",
-    "source": "Wisevoter",
+    "published": "2026-12-10T14:47:00+00:00",
+    "source": "Caucasian Knot",
     "trade": false
    }
   ],
   "score": 68,
   "sources": [
-   "Wisevoter"
+   "Wisevoter",
+   "Caucasian Knot"
   ],
   "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
   "topic": "Freighter runs aground in Russia",
