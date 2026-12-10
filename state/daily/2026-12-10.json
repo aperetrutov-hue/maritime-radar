@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 92,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -28,6 +28,13 @@
    "time": "2026-12-10T19:16:42+00:00",
    "title": "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
    "topic": "San Francisco boat capsizes"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "time": "2026-12-10T21:03:13+00:00",
+   "title": "Search for 35-year-old cruise passenger missing after port call",
+   "topic": "Cruise passenger missing after port call"
   }
  ],
  "blocked": [
@@ -245,6 +252,11 @@
    "conf": 90,
    "reason": "Geopolitical military confrontation involving Iran seizing US naval drones.",
    "title": "Iran seizes third US unmanned underwater vehicle in latest operation"
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to US economic sanctions and trade blockades against Iran.",
+   "title": "Iran Has To Expand Non-Oil Exports as U.S. Blockade Persists, President Says: 'Strategic Necessity'"
   }
  ],
  "items": [
@@ -2073,6 +2085,34 @@
    "score": 45,
    "story": "thalia-street-recovery-briefing",
    "title": "MEDIA AVAILABILITY: Thalia Street Recovery Unified Command to hold press briefing for Amer",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "‘Shock’ on Staten Island as authorities probe NYC fast ferry crash that injured 2",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Family of Georgia Firefighter Who Went Overboard on Cruise Allegedly Still Haven’t Seen Footage of His Fall: Report",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "crew-member-arrested-contraband",
+   "title": "Israel Arrests Captain and Seizes Cargo Ship Caught Smuggling Cigarettes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 92,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Search for 35-year-old cruise passenger missing after port call",
    "us": true
   }
  ],

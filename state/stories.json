@@ -8102,35 +8102,35 @@
   "us": true
  },
  "costa-favolosa-passenger-missing-st-kitts": {
-  "alerted": "2026-12-07T19:54:35+00:00",
+  "alerted": "2026-12-10T21:03:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T18:37:48+00:00",
-  "brk_score": 90,
+  "brk_at": "2026-12-10T21:03:13+00:00",
+  "brk_score": 92,
   "checked_old": null,
   "eff": 90,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Has the missing Costa Favolosa passenger been found? Not yet; St. Kitts police still appealing",
    "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
    "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
    "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
    "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
-   "Cruise ship passenger goes missing on Caribbean island port call"
+   "Cruise ship passenger goes missing on Caribbean island port call",
+   "Search for 35-year-old cruise passenger missing after port call"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-10T18:37:48+00:00",
+  "last_seen": "2026-12-10T21:03:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGpfbEFVeHJTM1VnZkZPVzdMcmpoczZZb3NXTVpMc1lIMmFJZEFKZGlETHBGX1ZHcV9hY0xFNmtNT1ZrZVVzN2JXMzdfWWZZZkQwQXhVNEdLSkRTV3BBdHdNdl9McWtjclN5MVlRN0hvRmtzNXdjRzZhUElRam1PRHdTQmVLTHhCeXVLTDFJT0M?oc=5",
-   "published": "2026-12-10T18:25:13+00:00",
-   "title": "Cruise ship passenger goes missing on Caribbean island port call"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
+   "published": "2026-12-10T18:50:22+00:00",
+   "title": "Search for 35-year-old cruise passenger missing after port call"
   },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2tLRlhCN1Nyc3g4YzZsNk55WkRkVG42SnhpQUIwbmtzRDFFd2NmM2Fva0FJUU9TWVhsMXpMNHRPWi1RTzlrS3VybWRqZE90VG1lQ0dqUkdPZjRWS3N3NEZvRGR3MUZSRVRPaDRnVHVyZG4tdXFyUEJONDBnRVZPUzgzUjlpdkpzRWdCcHdoUWhlQVJS?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
    "Zoltan Ignacz",
    "Zoltan Ignácz"
   ],
-  "one_line": "A cruise passenger is reported missing after leaving their ship at a Caribbean port.",
+  "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
    {
     "published": "2026-12-10T11:08:47+00:00",
@@ -8151,9 +8151,14 @@
     "published": "2026-12-10T18:25:13+00:00",
     "source": "Fox News",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T18:50:22+00:00",
+    "source": "Fox News",
+    "trade": false
    }
   ],
-  "score": 90,
+  "score": 92,
   "sources": [
    "Cruise Hive",
    "Cruise Addicts",
@@ -8173,7 +8178,7 @@
    "LiveNOW from FOX",
    "Fox News"
   ],
-  "title": "Cruise Passenger Vanishes After Leaving Ship At Caribbean Port, Police Say",
+  "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
   "us": true
  },
@@ -8483,23 +8488,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T16:12:22+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-10T21:03:13+00:00",
+  "brk_score": 50,
   "first_seen": "2026-12-10T15:23:49+00:00",
   "headlines": [
    "Crew Member Arrested After Contraband Found in Cabin",
-   "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search"
+   "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search",
+   "Israel Arrests Captain and Seizes Cargo Ship Caught Smuggling Cigarettes"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T16:12:22+00:00",
+  "last_seen": "2026-12-10T21:03:13+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/cruise-ship-crew-member-removed-at-port-everglades-after-cabin-search/227950",
-   "published": "2026-12-10T16:01:42+00:00",
-   "title": "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1U4b0dhYXpvUVQ2VkpZaHdFTEI2NGRJb1RYYUZ1OGxqX0ZmcXdsTzZBLXl0d0VFXzlNYzdYOUJCa2RLUzJxZUtTRjNkNUVIUTVMcHdJT0ZQZVRxcER2Q21WZVdDa0U3S1V2WDRMVnJ3Z2pkdmJ2Mk5ZY2VCYml0VXFES3AxUE1CVG0wckR4SXdzcl9XN19TWm5YdW0zTW1vYUhJLWRZS0JCcFowdFpwVA?oc=5",
+   "published": "2026-12-10T20:58:17+00:00",
+   "title": "Israel Arrests Captain and Seizes Cargo Ship Caught Smuggling Cigarettes"
   },
-  "link": "https://www.cruisehive.com/cruise-ship-crew-member-removed-at-port-everglades-after-cabin-search/227950",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1U4b0dhYXpvUVQ2VkpZaHdFTEI2NGRJb1RYYUZ1OGxqX0ZmcXdsTzZBLXl0d0VFXzlNYzdYOUJCa2RLUzJxZUtTRjNkNUVIUTVMcHdJT0ZQZVRxcER2Q21WZVdDa0U3S1V2WDRMVnJ3Z2pkdmJ2Mk5ZY2VCYml0VXFES3AxUE1CVG0wckR4SXdzcl9XN19TWm5YdW0zTW1vYUhJLWRZS0JCcFowdFpwVA?oc=5",
   "names": [],
-  "one_line": "Customs and Border Protection officers removed a cruise ship crew member at Port Everglades after finding contraband.",
+  "one_line": "Israeli authorities arrest a ship captain and seize a cargo vessel caught smuggling cigarettes.",
   "recent": [
    {
     "published": "2026-12-10T09:58:49+00:00",
@@ -8510,14 +8516,20 @@
     "published": "2026-12-10T16:01:42+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T20:58:17+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 50,
   "sources": [
    "Crew Center",
-   "Cruise Hive"
+   "Cruise Hive",
+   "The Maritime Executive"
   ],
-  "title": "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search",
+  "title": "Israel Arrests Captain and Seizes Cargo Ship Caught Smuggling Cigarettes",
   "topic": "Crew member arrested for contraband",
   "us": true
  },
@@ -11824,19 +11836,19 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Savannah firefighters rally for family of Leo Conlon",
    "Savannah Firefighter Leo Conlon Killed in Cruise Ship Accident",
    "Firefighter’s widow questions cruise ship’s response to disappearance",
    "Firefighter father of two dies after falling from Royal Caribbean ship",
    "Family of missing Savannah firefighter still awaiting cruise ship surveillance footage",
-   "Family still waiting for cruise ship video weeks after Georgia firefighter disappeared"
+   "Family still waiting for cruise ship video weeks after Georgia firefighter disappeared",
+   "Family of Georgia Firefighter Who Went Overboard on Cruise Allegedly Still Haven’t Seen Footage of His Fall: Report"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-10T20:05:06+00:00",
+  "last_seen": "2026-12-10T21:03:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3NES0J1WFliNV9YMDJ1YzVpRkdRcVR3S2Q5ZVZDOXpodjVrelpvbTVsMDFfWjhkZ3V1cmV4RUpHWnAtT3BwLUk4MFJDYUFETnVRS0plbUhIWWd4X3JrV0ZkbGdtZG9nOHVfT2ZhTHhJR194ZkdSN05WblFyMTBOdnBNZGVGNjNpQ1N6Wk5nTXZQX2Q3YUV3MTJkLUJCM0QtcTVKN1dXMVBMejRHNFBCM2VQUlQteHFULW13UXUzTi1ieFp5d2ZMcHp0ZkhPWllzQUt5dXNrYlNQZFXSAe8BQVVfeXFMT1UyTkN5V29MWXhXUVNjRTdHaVF0MEV4Y3BBN2w2bzhzMGhUb252a0xDb3h0UGNoY2g1R1E5by1sa3BlWndKRXNzVmJKUlRkSG5sUmdHOFJxZkVZX20zUTNMSUNJZFNzTldRejhmTWd0b01XZXVqd2I4MUxrRzM2dk8xOW44VVhDNGhLQUttYTV0OEh0ZDNQdmRlRm9aOFluSFhRcnliOXdleEhrZEZJREt4UTNndmpLcm5rZEwtQzBNSWdkWERTc3Y5SDQ2UzFNcUhock5rLVBNZ1Rib3JHcjFYR05xbHdKZUUtaHUzbEk?oc=5",
-   "published": "2026-12-10T18:40:27+00:00",
-   "title": "Family still waiting for cruise ship video weeks after Georgia firefighter disappeared"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFBWWHN0RktNWUVyblNjMUM5d3pYT1ZpMVdVVkx1UkFnYVEyWVFWOW5BZGR0eW9pTS1Lbno4ZWJuLVV1YU5FWFpPQnJBbzBOeU5HWDVnaFN4NlNWbDFhcWxIVElUSGgxSXFTOVJiYVJ6dnd4SWF1dHlEQXVBM2ZWcWFpSjhlSVB5elJ3ZzBZOHRIMEhxMnIxUXMzVmJtUjNZNl9hVHhmVGxDOEs3Y2ZxT3FmQTlyX1drT0VqbUxNbDNNZ0NURnN6WA?oc=5",
+   "published": "2026-12-10T20:54:56+00:00",
+   "title": "Family of Georgia Firefighter Who Went Overboard on Cruise Allegedly Still Haven’t Seen Footage of His Fall: Report"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -11849,12 +11861,20 @@
     "published": "2026-12-10T18:40:27+00:00",
     "source": "WSB-TV",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T20:54:56+00:00",
+    "source": "People.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T20:56:39+00:00",
+    "source": "شبكة تواصل الإخبارية",
+    "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "WSAV-TV",
-   "Limapagi",
    "The Mirror",
    "Parade Magazine",
    "WEAU",
@@ -11892,7 +11912,9 @@
    "Wisevoter",
    "The Tribune 242",
    "Daily Echo",
-   "WJCL"
+   "WJCL",
+   "People.com",
+   "شبكة تواصل الإخبارية"
   ],
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
@@ -23699,25 +23721,25 @@
   "alerted": "2026-12-10T00:13:15+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T16:41:22+00:00",
+  "brk_at": "2026-12-10T21:03:13+00:00",
   "brk_score": 95,
   "checked_old": "2026-01-02T08:00:00+00:00",
   "eff": 95,
   "first_seen": "2026-12-09T14:31:33+00:00",
   "headlines": [
-   "1 taken to hospital after NYC Ferry collision off Staten Island",
    "NYC ferry carrying Staten Island commuters collides with tug boat near St. George",
    "NYC Ferry Damaged in Tug Collision off Staten Island",
    "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline",
    "Ferry damaged in collision with tug and barge off Staten Island, New York",
-   "Commuters ‘shocked’ after NYC Ferry carrying Staten Islanders crashes; investigation underway"
+   "Commuters ‘shocked’ after NYC Ferry carrying Staten Islanders crashes; investigation underway",
+   "‘Shock’ on Staten Island as authorities probe NYC fast ferry crash that injured 2"
   ],
   "hot": "nyc-ferry-staten-island-collision",
-  "last_seen": "2026-12-10T16:41:22+00:00",
+  "last_seen": "2026-12-10T21:03:13+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQlFFeXo3eTdCQk9sZTNxaUNQNmF1ZXpzSzEtZ1JnMmZuYWNuREprYllLTjhhTjRpdGI2YkE1TVpNbExzVGJETW1xYUE0a0NXWnFhVnllQ2NPREthM2drRVMzLVlmR1Q3OUdhUG9oajhqajFmNzZNXy1JdlcwbWhaVV9wZ25ZbndTTFdjUnpiZFBqWUhXZHJ5Y0VQa0JpdElUX1VtVmhkWEZpQ1l2T3JhbzhodVRBNkhCczgxUk9lRHBlT2pCXy0xODU5WQ?oc=5",
    "published": "2026-12-10T16:35:00+00:00",
-   "title": "Commuters ‘shocked’ after NYC Ferry carrying Staten Islanders crashes; investigation underway"
+   "title": "‘Shock’ on Staten Island as authorities probe NYC fast ferry crash that injured 2"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
   "names": [],
@@ -23727,6 +23749,11 @@
     "published": "2026-12-10T09:03:59+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T16:35:00+00:00",
+    "source": "SILive.com",
+    "trade": false
    },
    {
     "published": "2026-12-10T16:35:00+00:00",
