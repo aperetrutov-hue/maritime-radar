@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 70,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -1542,6 +1542,55 @@
    "story": "greer-fire-investigation",
    "title": "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "genbu-autonomous-containership",
+   "title": "Inside GENBU, Japan's Autonomous Commercial Containership",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "master-boat-builders-suderman-young-tug",
+   "title": "RApport 3000 Escort Tug Delivered to Suderman & Young Towing Company",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "Fuel Tanker Overturns In Dix Hills Crash, Shutting Down LIE Exit, Commack Road: Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "assam-bus-tanker-crash",
+   "title": "Night bus rams into oil tanker in Assam's Kaliabor, several passengers injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "Commuters ‘shocked’ after NYC Ferry carrying Staten Islanders crashes; investigation underway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 22,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "More than 1,000 gallons of fuel spill after tanker overturns in Dix Hills",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB examines steering gear failure following New Orleans vessel collision",
+   "us": true
   }
  ],
  "morning_sent": true,
