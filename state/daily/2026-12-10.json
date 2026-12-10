@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -751,6 +751,62 @@
    "story": "san-francisco-boat-capsizes",
    "title": "Two dead after boat capsizes off US coast with one person still missing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "modot-route-30-speed-limit",
+   "title": "MoDOT to lower speed limit on part of Route 30 in Jefferson County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "north-texas-roller-coaster-record",
+   "title": "North Texas man rides 'Tormenta' roller coaster 1K times, breaking record",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "colma-bay-area-earthquake",
+   "title": "Earthquake in Colma rattles the Bay Area Wednesday morning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "handy-tug-training-guide-digital",
+   "title": "COLUMN | Handy tug training guide goes digital for greater impact [Tug Times]",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "arab-potash-company-workboat-review",
+   "title": "VESSEL REVIEW | Arab Potash Company's compact workboat for brine pond operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "varig-001-fish-farming-cage",
+   "title": "PLATFORM REVIEW | Varig 001 – Enclosed steel fish farming cage for Norwegian post-smolt production",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bourbon-surfer-341-crewboat",
+   "title": "VESSEL REVIEW | Surfer 341 – Bourbon's new 60-passenger crewboat enters service off Angola",
+   "us": false
   }
  ],
  "morning_sent": true,
