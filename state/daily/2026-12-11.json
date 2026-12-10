@@ -1,8 +1,183 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "Seafarers facing attacks in ongoing conflict zones such as the Red Sea.",
+   "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "james-cameron-skydance",
+   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-constanta-ocean-aero-drones",
+   "title": "Port of Constanta Buys Four Patrol Drones From Ocean Aero",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "anduril-path-robotics-shipyard-ai",
+   "title": "Anduril taps Path Robotics’ Physical AI",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB details what happened as an asphalt tanker slammed into cruise ship full of passengers in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "margaritaville-liner-belfast-refit",
+   "title": "Belfast fit-out praised as new cruise liner prepares to set sail",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lancaster-building-collapse",
+   "title": "Sidewalk restrictions impact Lancaster business, officials give update on partial building collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "st-kitts-cruise-ship-arrivals",
+   "title": "MSC Meraviglia makes inaugural call as five cruise ships bring 13,726 passengers to St. Kitts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB: Tanker's steering system caused 'miracle' Mississippi River crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ocracoke-hatteras-dredging",
+   "title": "NCDOT to begin dredging to resume Ocracoke-Hatteras ferry service",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "spirit-ii-red-sea-sale",
+   "title": "Spirit II sold, set to sail Red Sea between Egypt and Saudi Arabia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "vancouver-wind-storm-ferries-cancelled",
+   "title": "Wind causes ferry cancellations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Caribbean cruise excursion turns deadly after Florida woman falls into river",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "south-korea-coast-guard-awards",
+   "title": "S-Oil awards 90 million won to nine coast guard officers honored for bravery",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "dali-key-bridge",
+   "title": "Legal Wrangling Continues Before Dali Criminal Trial Begins",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "usps-holiday-shipping-deadline",
+   "title": "US Postal Service holiday shipping deadline is Dec. 17",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "caldwell-roads-highway-development",
+   "title": "Can Caldwell roads keep up with thousands of new homes planned along Highway 20/26?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "Fuel Tanker Upended In Collision With 18-Wheeler In Dix Hills, Spilling Hundreds Of Gallons",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "chelsea-boston-ferry-study",
+   "title": "Chelsea Eyes Ferry Link to Boston Under MassDOT Water Transportation Study",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "james-cameron-skydance",
+   "title": "James Cameron shifts film, TV production to Ellison's Skydance as his exclusive home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "james-cameron-skydance",
+   "title": "James Cameron Sets Massive New Movie & TV Deal With Skydance After WB Merger",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "schp-tractor-trailer-school-bus-collision",
+   "title": "SCHP: Tractor-trailer driver charged in connection with school bus collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-us-lpg-imports-growth",
+   "title": "India's US LPG imports more than quadruple as Middle East share falls to 61 per cent",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greece-submarine-shipyard-partnership",
+   "title": "Three firms to collaborate on submarine work in Greece",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }
