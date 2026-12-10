@@ -12290,36 +12290,6 @@
   "topic": "Ferries collide off Salamis",
   "us": false
  },
- "ferry-assalama-morocco-aground": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-03T04:00:57+00:00",
-  "headlines": [
-   "The Slow Agony of the Ferry “Assalama” on the Atlantic Coast of Morocco"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T04:00:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84SmN2NDBQTFdscUM5dUVPX0JaVFhFcENZZlRWN2ROVlJlRFBtcGVTUDI4dFg4dUtTTGpsX0NGSEJPU2xMNGJtMUN1NDZUMU9IdXo3RVRLdUNidnpVTWxTeFJGdXJxUnA0WlBXVWs1Zjg0ZFZTN3c?oc=5",
-   "published": "2026-12-02T04:40:45+00:00",
-   "title": "The Slow Agony of the Ferry “Assalama” on the Atlantic Coast of Morocco"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84SmN2NDBQTFdscUM5dUVPX0JaVFhFcENZZlRWN2ROVlJlRFBtcGVTUDI4dFg4dUtTTGpsX0NGSEJPU2xMNGJtMUN1NDZUMU9IdXo3RVRLdUNidnpVTWxTeFJGdXJxUnA0WlBXVWs1Zjg0ZFZTN3c?oc=5",
-  "names": [
-   "Assalama"
-  ],
-  "one_line": "A retrospective look examines the long-abandoned ferry wreck of the Assalama on the Moroccan coast.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "The Slow Agony of the Ferry “Assalama” on the Atlantic Coast of Morocco",
-  "topic": "Ferry Assalama wreck off Morocco",
-  "us": false
- },
  "ferry-clever-vandalism-repair": {
   "alerted": null,
   "big_sent": false,
@@ -22139,20 +22109,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB report reveals steering issues before riverboat collision in New Orleans",
    "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
    "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
-   "NTSB examines electrical component in investigation of Mississippi River tanker crash"
+   "NTSB examines electrical component in investigation of Mississippi River tanker crash",
+   "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T01:40:18+00:00",
+  "last_seen": "2026-12-10T04:05:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KeTBiTXhwNGo5bkQ3TDVWdUVtYVhnX0dtUUZwR2hoSUEyZHN2UnR2OUdKYnhMZlRIOVMyRmdGZHV3VmJtN0UtZWVRU0w?oc=5",
-   "published": "2026-12-10T00:55:24+00:00",
-   "title": "Video NTSB releases report on tanker's collision with cruise ship in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWk4b1ZOUm5aQ0F1V2ZJVlU4dFRrZjhwNEdWbWFrV3AtcFlTSEhVYzVnVGRsQ01kemoyZ2ctZHJINDVJZGFERkJxMi1VWmw0Y3d6dUlrZ01TRFJGM0V0ZXpsWkp3dDZtTTJYaXM1MUxSa2pacEdCdzNLRWdLTDYzTGpGNU9WTmlSUkRkTmk1b0xETU1hN3V2OE1oeDl2MmFCaG5fY0FaYVp3MnVMWUJjU0hqZ2fSAcgBQVVfeXFMUHR2T0JQQ0FGNmtBSDZwNTlnR0hqR0JpQTR5c05QTGN4T25JQzlqVGVGM0Ywa3htcUJ1LVFRZDM0Z2J0NG9sSWd3T2VxdGtyNzRBaDVwRVp5RlRiUjRWX1Bqd1U4UExnbm1TMGo3UHJBLUJWTHJGNXFjZXVlS1ROWUR6YXRYWmZZNnVmbUNBNEJVRXBfNzE2WnJ1bVRwd1Uza3Q4Tm0tN1lQbncxSU9KT2s4R0ZJRXd2UzZVWVFmNnZDV0hNQ0Q5d3I?oc=5",
+   "published": "2026-12-10T03:35:00+00:00",
+   "title": "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22162,11 +22132,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T19:09:49+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   },
    {
     "published": "2026-12-09T18:38:46+00:00",
     "source": "cedarnews.net",
@@ -22261,6 +22226,11 @@
     "published": "2026-12-09T22:00:00+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T03:35:00+00:00",
+    "source": "Fox 10 News",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22298,7 +22268,8 @@
    "ABC News - Breaking News, Latest News and Videos",
    "KTBS 3",
    "CBS News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Fox 10 News"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -27141,40 +27112,6 @@
   "topic": "Peoria tornado weather",
   "us": true
  },
- "permanent-on-site-pipe-repairs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-03T04:00:57+00:00",
-  "headlines": [
-   "Permanent on-site pipe repairs around the world"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T04:00:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlVMSVg3Q1JpZ2hTNnhUTlNHbU1OTnQ1WENrOTg1eVJwVkNkdXdyYm91M0ZZVHlFdlZ4dk9kdXdTTkU5SEFmTUFMVWdSUkh3VjZIeVVCRlp5bWU5RVdvNnI0OEVQbXlOUlRxZy11ZWp6LVVMWV9vV2NIR25reHZCNEhYTEhOWi1ndWlTWUZ6a2FoOWVP?oc=5",
-   "published": "2026-12-03T03:35:10+00:00",
-   "title": "Permanent on-site pipe repairs around the world"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlVMSVg3Q1JpZ2hTNnhUTlNHbU1OTnQ1WENrOTg1eVJwVkNkdXdyYm91M0ZZVHlFdlZ4dk9kdXdTTkU5SEFmTUFMVWdSUkh3VjZIeVVCRlp5bWU5RVdvNnI0OEVQbXlOUlRxZy11ZWp6LVVMWV9vV2NIR25reHZCNEhYTEhOWi1ndWlTWUZ6a2FoOWVP?oc=5",
-  "names": [],
-  "one_line": "An industry feature discusses permanent on-site pipe repair methods for ships.",
-  "recent": [
-   {
-    "published": "2026-12-03T03:35:10+00:00",
-    "source": "Cyprus Shipping News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Cyprus Shipping News"
-  ],
-  "title": "Permanent on-site pipe repairs around the world",
-  "topic": "Permanent on-site pipe repairs",
-  "us": false
- },
  "pertamina-east-natuna-wildcat": {
   "alerted": null,
   "big_sent": false,
@@ -30423,19 +30360,19 @@
   "alerted": "2026-12-09T13:52:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T01:20:56+00:00",
+  "brk_at": "2026-12-10T04:05:26+00:00",
   "brk_score": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
    "1 rescued, 3 missing after boat capsizes off San Francisco",
    "3 boaters missing after boat capsizes near Golden Gate Bridge",
    "3 missing after boat capsizes off San Francisco coast: Coast Guard",
    "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast",
-   "1 person still missing, 2 others dead after boat capsized near SF's Lands End: Coast Guard"
+   "1 person still missing, 2 others dead after boat capsized near SF's Lands End: Coast Guard",
+   "1 rescued, 2 bodies recovered after boat capsizes off San Francisco"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-10T03:26:48+00:00",
+  "last_seen": "2026-12-10T04:05:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMURUTjFVNmZSV0lRVlJJTGVIYjNCMndYamRqSHZpSDZpMm0wMDR6aEJ3US1UT0djS0xPYUxMb3FGV2txY2E2TU9lQ1N1WTNENDNOVVE1V1RXUzdQblBMMm5YaTVkTDQtOGFkV1pFWnJMVE1LNk5jRlhBR055Vk1YZW1QelBPaG9SNkVmUnptcjFxSU1nU3NPd1NGM0tDSUVTWFpWMlgzMEVGeHZKRVV6X3BJVmlLdEE?oc=5",
    "published": "2026-12-09T22:57:04+00:00",
@@ -30458,6 +30395,11 @@
    {
     "published": "2026-12-09T22:57:04+00:00",
     "source": "KQED",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T19:44:43+00:00",
+    "source": "NBC Bay Area",
     "trade": false
    }
   ],
