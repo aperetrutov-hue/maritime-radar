@@ -1844,40 +1844,6 @@
   "topic": "Midair collision aviation report",
   "us": true
  },
- "ayk-energy-danish-ferry-battery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-03T22:46:56+00:00",
-  "headlines": [
-   "AYK Energy Secures Record Marine Battery Order for Danish Electric Ferries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T22:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWo0dS1oN3RXN05HYmJ3QWt4ZF9lb2p0a2ZzMUhfZ1B3RF8zbXFQbkJlQVE4amRyaVoxaGpBeHhkMjFRb3N0UC0tbWJuM2xUdnBTejd6Z0sxQWp4R0ZnVklzbHhIUUdZYjVqUDBLSk9pSUZFQ2w3R0w2bkg2QzdpU2ZhbTJ3VjRzYUdUMEtPUTNFRUtFT09VVUtCcVRsUGlrbGRQWXo5NE0?oc=5",
-   "published": "2026-12-03T17:22:42+00:00",
-   "title": "AYK Energy Secures Record Marine Battery Order for Danish Electric Ferries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWo0dS1oN3RXN05HYmJ3QWt4ZF9lb2p0a2ZzMUhfZ1B3RF8zbXFQbkJlQVE4amRyaVoxaGpBeHhkMjFRb3N0UC0tbWJuM2xUdnBTejd6Z0sxQWp4R0ZnVklzbHhIUUdZYjVqUDBLSk9pSUZFQ2w3R0w2bkg2QzdpU2ZhbTJ3VjRzYUdUMEtPUTNFRUtFT09VVUtCcVRsUGlrbGRQWXo5NE0?oc=5",
-  "names": [],
-  "one_line": "AYK Energy secures a record marine battery order for Danish electric ferries.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:22:42+00:00",
-    "source": "Ships Monthly",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Ships Monthly"
-  ],
-  "title": "AYK Energy Secures Record Marine Battery Order for Danish Electric Ferries",
-  "topic": "Danish electric ferries battery order",
-  "us": false
- },
  "azamara-cruises-river-cruising": {
   "alerted": null,
   "big_sent": false,
@@ -8691,6 +8657,39 @@
   "topic": "AirTag found on birthday cruise",
   "us": true
  },
+ "cruise-passenger-conduct-warning": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T22:59:23+00:00",
+  "headlines": [
+   "Cruise Passenger Seeks Explanation for Formal Conduct Warning"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T22:59:23+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/cruise-passenger-seeks-explanation-for-formal-conduct-warning/227972",
+   "published": "2026-12-10T22:53:14+00:00",
+   "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning"
+  },
+  "link": "https://www.cruisehive.com/cruise-passenger-seeks-explanation-for-formal-conduct-warning/227972",
+  "names": [],
+  "one_line": "A passenger aboard the MSC Seashore seeks an explanation after receiving a formal conduct warning.",
+  "recent": [
+   {
+    "published": "2026-12-10T22:53:14+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning",
+  "topic": "MSC Seashore conduct warning",
+  "us": true
+ },
  "cruise-passenger-confined-brazil": {
   "alerted": null,
   "big_sent": false,
@@ -10684,6 +10683,41 @@
   ],
   "title": "East Loop Ship Channel Crash: One Dead, Lanes Closed",
   "topic": "East Loop Ship Channel crash",
+  "us": true
+ },
+ "east-providence-scooter-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T22:59:23+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-10T22:59:23+00:00",
+  "headlines": [
+   "Battery fire damages East Providence scooter warehouse, prompting environmental response"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T22:59:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGt4UHlGbmlrUlpHLU1jZ1JYbld3dXFJZmh4ZXlMcGJ4ZW1XdkpnbnpZb0t1WjlCMzBKZ3VQZXVYOGJIdm1nMzBpaElfOFU0UmtxUjdld0R1dWt4VzkwNVN1eFloeFVYRzIxTUtHQlVLVjl2eWpMWUF2T3ROVVJrODA0MWRmZ3pLdHRPYTZCNmpON1ZGcmVMNVd3SXhsQjdIcWJtc2xDUzd2V0duazJZdW5SRVJrM1Y2TF9kSXd6X0F5REo1bGQtNWlza25VWGpwellDVjVPdU50WDVsUXFqOURB?oc=5",
+   "published": "2026-12-10T17:23:35+00:00",
+   "title": "Battery fire damages East Providence scooter warehouse, prompting environmental response"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGt4UHlGbmlrUlpHLU1jZ1JYbld3dXFJZmh4ZXlMcGJ4ZW1XdkpnbnpZb0t1WjlCMzBKZ3VQZXVYOGJIdm1nMzBpaElfOFU0UmtxUjdld0R1dWt4VzkwNVN1eFloeFVYRzIxTUtHQlVLVjl2eWpMWUF2T3ROVVJrODA0MWRmZ3pLdHRPYTZCNmpON1ZGcmVMNVd3SXhsQjdIcWJtc2xDUzd2V0duazJZdW5SRVJrM1Y2TF9kSXd6X0F5REo1bGQtNWlza25VWGpwellDVjVPdU50WDVsUXFqOURB?oc=5",
+  "names": [],
+  "one_line": "A battery fire damaged an East Providence scooter warehouse.",
+  "recent": [
+   {
+    "published": "2026-12-10T17:23:35+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Battery fire damages East Providence scooter warehouse, prompting environmental response",
+  "topic": "East Providence scooter warehouse fire",
   "us": true
  },
  "edmonton-teen-fatal-pedestrian-collision": {
@@ -12721,6 +12755,39 @@
   ],
   "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad",
   "topic": "Fort Hood shooting execution",
+  "us": true
+ },
+ "fort-lauderdale-scuba-reefs": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T22:59:23+00:00",
+  "headlines": [
+   "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T22:59:23+00:00",
+  "latest": {
+   "link": "https://nypost.com/2026/12/10/lifestyle/why-fort-lauderdale-is-one-of-floridas-best-scuba-scenes/",
+   "published": "2026-12-10T22:36:19+00:00",
+   "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot"
+  },
+  "link": "https://nypost.com/2026/12/10/lifestyle/why-fort-lauderdale-is-one-of-floridas-best-scuba-scenes/",
+  "names": [],
+  "one_line": "A feature highlights Fort Lauderdale's scuba diving scene and artificial wrecks.",
+  "recent": [
+   {
+    "published": "2026-12-10T22:36:19+00:00",
+    "source": "NY Post tag yachts",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "NY Post tag yachts"
+  ],
+  "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot",
+  "topic": "Fort Lauderdale scuba reefs",
   "us": true
  },
  "four-crew-members-rescued-mindoro": {
@@ -21903,19 +21970,19 @@
   "eff": 74,
   "first_seen": "2026-12-02T17:51:31+00:00",
   "headlines": [
-   "Cruise ship murder: Husband indicted on federal charges",
    "Tyler man indicted by federal grand jury on murder charge in wife’s death aboard cruise ship",
    "Midnight Murder on the Christmas Cruise of Death",
    "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
    "Cruise Ship Passenger From Texas Indicted In Fatal Room Attack After Dinner Argument",
-   "Federal grand jury indicts man accused of killing wife aboard MSC cruise ship"
+   "Federal grand jury indicts man accused of killing wife aboard MSC cruise ship",
+   "Galveston cruise ship death: Man accused of killing wife aboard MSC Seascape pleads not guilty"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-07T22:39:18+00:00",
+  "last_seen": "2026-12-10T22:59:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMG52Q3hxQ2N1cTdwbEVHWE9hd2FHR3QzZkJCbjJZQ1ozTURvUGhCMmttdG1FdlQ0NVM0NlA2NDJRcEJlOTlHZFozUFB0SjBlUjZXc2lZZ2dyNVJudmFJQ0I1dEljZlNGMnA4R3A1QldNMk1SOXk0M3hWeHBoMm5qaU55ekJwMUplc1RGYnZ4d3ZDNzZOR1FUakxXa1dKemRDbHlGa1JfeE1GTUdZTDhOM3pfZXVHbGt0UkpPMF9La3BXRC1SeTVyUWY0aEVGQdIB1gFBVV95cUxQYXBjYW1HQUVCcUNwYVBnelJ5bjhodmVzd0JfOUptWmNNNm1KaVFqa09rNmpxUkE5LTc0NlFMUnRIeTctQXZLR3A0akFkcmZHVm5CakxKTHZTR3VyS1lYVWxDd21tdV9odlNjMU9FbDZOMDhSV1V1YnQwS3NyZmF2amFFYkxFYmtTTVA3ZTR4RlNWRnU3eFIzOHN3YlphYkE2VnVnSmF1aE5sVWN3OTNtV3VkR2VreE10dndWUTE3Q2ZQQUFkMVV4eDhWVnlSRUdGWHZHcXZR?oc=5",
-   "published": "2026-12-07T21:06:41+00:00",
-   "title": "Federal grand jury indicts man accused of killing wife aboard MSC cruise ship"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkZ4cXBGS2w4VUxHQWhzc1BJV0cwdXlDcUhNSnBqZE80V1lMTlJTVFZQejJJYWxUNDRIdmJlU2sxd2RvUlN2VF9IbHo2S2lqY21LemlPbm42V3oweDdGYWhHbktMQkowc3h5RVRoWDdYaUNuamN2dUZ5aWJ6OXl3aFpUV2VPRHF6TzZ0U1pR?oc=5",
+   "published": "2026-12-10T21:23:15+00:00",
+   "title": "Galveston cruise ship death: Man accused of killing wife aboard MSC Seascape pleads not guilty"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEl1TGlVVWpUOWlxVzl0enA0Y3FTNld1aHFrZzVHQXd1czZBS0xlVHVVRUtQVVF2dDVBdTBCLXo5djdQTGFHekQ5VkU0WG9wQWl2MjJPTF9jX3AzeGpVcU5zdE5Cdkk0cWNnVDNNWDhjdk5odVJQbDdDY21CVzFCTm44d0Q0VkFNNk42bFNldG05UDhnbXM4c3diUzRrMlhybm14VzFVMHVIa21wOVNoOS13V0NSeTJYWHJ1aURlZ1Q0WnM0RTk4R0l4V1h5X0gw?oc=5",
   "names": [
@@ -21924,13 +21991,8 @@
   "one_line": "A man is taken into custody in connection with a woman's death aboard the cruise ship MSC Seascape.",
   "recent": [
    {
-    "published": "2026-12-07T16:20:18+00:00",
-    "source": "Tampa Free Press",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T21:06:41+00:00",
-    "source": "Houston Public Media",
+    "published": "2026-12-10T21:23:15+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
@@ -21948,7 +22010,8 @@
    "South Sydney Herald",
    "ABC7 New York",
    "Tampa Free Press",
-   "Houston Public Media"
+   "Houston Public Media",
+   "Yahoo"
   ],
   "started": "2026-11-09T08:00:00+00:00",
   "title": "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
@@ -23679,14 +23742,15 @@
   "headlines": [
    "NTSB Calls for Stronger Bird-Strike Standards Following Hudson River Helicopter Crash",
    "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
-   "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard"
+   "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
+   "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T21:41:59+00:00",
+  "last_seen": "2026-12-10T22:59:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDlRMmk2bDRnRjhOdDVRcFFTS1hhSmxsU3pkVnRzcEtDWEt4SmRnVFZzZGNLVFI5REk2Nno0TFJVUnZqY284ZFZkcFZ2bENjMWc4S2xlcTNWSTF6bms3Ym01dWRNSlVCOE1GdkN5cU82cUI2ZjFCbUwyekF1Q1dvUE1PQkhuODdUTVVCX1JpeWdWYWFpZDJYMUI0YjJGVWdyTlE4LV9XTDNpZ0kzX2g2dE1tYWM4aVhyeDBpTTdvWWl4Vl9xU0pz?oc=5",
-   "published": "2026-12-10T20:39:18+00:00",
-   "title": "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2ZSUTQ2N3Z1b1o0aVJpZFpIcldfTlVRNmJ3MEx2NzZTU283cmdJbm5HdHRVblZFWUoybWo2YldrUnFON05fU0V0bHg1anhmUW9SWUJFQnVhT3IzOVQxS1lYeUtIVVhCWTQ0RnFvaUxSeXZRak52RTFHNXFoTnpmS0VpMkxxQi0tbmZIdjR2eGptckhiMzVSONIBngFBVV95cUxNd1ZSdmtNODhsV1MyZVBDbmZEam1ja01hem1xTVJfaHl5STluOU1iY25OU0dLQ0ZqOTdRbldXT19IdGZJYV9Xa2RKWUdLVjk2dUM5RnBmeVpOaGhPel9zak92R0l3UFMwYjJkSVJRVDlCODRoWmtKal95Nk9BdTROUkFJYmQ2MTdnSEtjOV81MWU0dkp2TFZzSVhKR182UQ?oc=5",
+   "published": "2026-12-10T21:12:58+00:00",
+   "title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds"
   },
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDlRMmk2bDRnRjhOdDVRcFFTS1hhSmxsU3pkVnRzcEtDWEt4SmRnVFZzZGNLVFI5REk2Nno0TFJVUnZqY284ZFZkcFZ2bENjMWc4S2xlcTNWSTF6bms3Ym01dWRNSlVCOE1GdkN5cU82cUI2ZjFCbUwyekF1Q1dvUE1PQkhuODdUTVVCX1JpeWdWYWFpZDJYMUI0YjJGVWdyTlE4LV9XTDNpZ0kzX2g2dE1tYWM4aVhyeDBpTTdvWWl4Vl9xU0pz?oc=5",
   "names": [],
@@ -23706,13 +23770,19 @@
     "published": "2026-12-10T19:44:26+00:00",
     "source": "WFTV",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T21:12:58+00:00",
+    "source": "FOX 5 New York",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
    "NTSB (.gov)",
    "ABC11 News",
-   "WFTV"
+   "WFTV",
+   "FOX 5 New York"
   ],
   "title": "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
   "topic": "NTSB helicopter bird-strike standards",
@@ -26285,82 +26355,6 @@
   "topic": "Petronas and MISC FSRU deal",
   "us": false
  },
- "philly-marathon-rhabdomyolysis": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-03T20:40:59+00:00",
-  "headlines": [
-   "Philly Marathon runner shares his experience with life-threatening Rhabdomyolysis",
-   "Rhabdomyolysis survivor shares his story from Philadelphia Marathon collapse"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T22:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tRng1WDduaWhMVFhyY3FiazJMOGFJWWRjMlg5d1hvMG5tbDcwalRyYnl5aEhBampZTjN3MzRsSUFwS3hkc3RmS2RiT2ZxaUZfOWhqYk5IRW1pLVh50gFiQVVfeXFMT3oydHU1emk4MVRfNVNqa1FuUW1XdDRPQVZuS3dsMXg0M2pSZmF6U2Qzc3JLemVOT204ZmZQQ0VmdTNhTE9SRW84SVlubnZldHFqenhHblFiRmVCN0dhdEp4YVE?oc=5",
-   "published": "2026-12-03T21:40:17+00:00",
-   "title": "Rhabdomyolysis survivor shares his story from Philadelphia Marathon collapse"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DUFdQcTIxT21VVHo3Q2MzRWdjVlZBR3FmU3RsaDVwMkRtRnVRdHJvcHNXa01BT0hGM19mUWlJMFlNbjZ1bWRuLW5JdlBHYVRsX3pjTkZNcGF4Mk1F0gFiQVVfeXFMTTFBZkZHTE9icHNncXNjejVRVEZVYUJxeVMtODdWVWV3Z20tRzBDbzlyNjNsZkEzMThsazJBVzhFcW1lY3JiSlJiTDRiQ3NIQzB4dXRKcVhnWmxjamxSTi1qZlE?oc=5",
-  "names": [],
-  "one_line": "A Philly Marathon runner shares his experience with life-threatening rhabdomyolysis.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:15:05+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T21:40:17+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Philly Marathon runner shares his experience with life-threatening Rhabdomyolysis",
-  "topic": "Philly Marathon rhabdomyolysis case",
-  "us": true
- },
- "philly-pickpocket-ring": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T22:46:56+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-03T22:46:56+00:00",
-  "headlines": [
-   "Philly pickpocket ring: Police name 2 suspects, searching for 1 more"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T22:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMWDd1WmJqeFJyMEJ5czhuQUczRUFmcTlBdzJUeFJwa2RXWXpCRXdxX2RKUW1oNFE3N1V5YkFEbTVlNkVydG15eHozejZDMzE2c1hsazZkSTZFM2dC0gFiQVVfeXFMTlU0c2pGQlBUbHBjWHNpdTIzdDl4bFptaVZGVUxORzJiOW9iNnotSW5pd05uSVVkLTI2STlTU2NEVHU0TlJsbElFYVdNY2EyME5hUmd0Nkx1SVUwaGJnd3JLeVE?oc=5",
-   "published": "2026-12-03T20:45:29+00:00",
-   "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMWDd1WmJqeFJyMEJ5czhuQUczRUFmcTlBdzJUeFJwa2RXWXpCRXdxX2RKUW1oNFE3N1V5YkFEbTVlNkVydG15eHozejZDMzE2c1hsazZkSTZFM2dC0gFiQVVfeXFMTlU0c2pGQlBUbHBjWHNpdTIzdDl4bFptaVZGVUxORzJiOW9iNnotSW5pd05uSVVkLTI2STlTU2NEVHU0TlJsbElFYVdNY2EyME5hUmd0Nkx1SVUwaGJnd3JLeVE?oc=5",
-  "names": [],
-  "one_line": "Philadelphia police name two suspects and search for another in connection with a pickpocket ring.",
-  "recent": [
-   {
-    "published": "2026-12-03T20:45:29+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Philly pickpocket ring: Police name 2 suspects, searching for 1 more",
-  "topic": "Philadelphia pickpocket ring suspects",
-  "us": true
- },
  "phoenix-firefighters-rescue-truck-wash": {
   "alerted": null,
   "big_sent": false,
@@ -27092,42 +27086,6 @@
   "title": "More than seven tonnes of plastic nurdles now recovered after collision led to spill at Port of Tyne",
   "topic": "Port of Tyne plastic nurdle spill",
   "us": false
- },
- "port-richey-murder-suicide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T22:46:56+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-03T22:46:56+00:00",
-  "headlines": [
-   "Man, woman found dead in apparent murder-suicide at Port Richey home"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T22:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd09tVm5rZEw2QUZ5MHBQVXBMUmh4ZlAwT3drNHhOQ0NQRjNubXRvSDNERWJ1OWVzdEdDcW52SUNNc2RJMWtRdjZRZVNqdUtjWjRzeXZBWmxmZl9vOFBGU2tFYWZTU0FTdTE3c3FaSGRHMk1UbUFDc3dNbDJpQUwzU2ZzdUR0T1RGX3FDak0yTXFvalJ2SWVwbkVhLWVkNlRFdDZvZUpKQzNOREt0amdJSU9WZWpsRTB6QTE5dnRnUG1kZks0Y1E?oc=5",
-   "published": "2026-12-03T19:51:25+00:00",
-   "title": "Man, woman found dead in apparent murder-suicide at Port Richey home"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd09tVm5rZEw2QUZ5MHBQVXBMUmh4ZlAwT3drNHhOQ0NQRjNubXRvSDNERWJ1OWVzdEdDcW52SUNNc2RJMWtRdjZRZVNqdUtjWjRzeXZBWmxmZl9vOFBGU2tFYWZTU0FTdTE3c3FaSGRHMk1UbUFDc3dNbDJpQUwzU2ZzdUR0T1RGX3FDak0yTXFvalJ2SWVwbkVhLWVkNlRFdDZvZUpKQzNOREt0amdJSU9WZWpsRTB6QTE5dnRnUG1kZks0Y1E?oc=5",
-  "names": [],
-  "one_line": "A man and woman were found dead in an apparent murder-suicide at a Port Richey home.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:51:25+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man, woman found dead in apparent murder-suicide at Port Richey home",
-  "topic": "Port Richey murder-suicide investigation",
-  "us": true
  },
  "portage-lake-home-fire": {
   "alerted": null,
@@ -29079,7 +29037,7 @@
  },
  "san-francisco-boat-capsizes": {
   "alerted": "2026-12-10T19:16:42+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-10T19:16:42+00:00",
   "brk_score": 85,
@@ -29090,27 +29048,28 @@
    "Two dead after boat capsizes off US coast with one person still missing",
    "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
    "Three Missing as Boat Overturns Amid Heavy Surf in San Francisco",
-   "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued"
+   "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
+   "What Passengers Should Know About Boat Safety on the San Francisco Bay"
   ],
   "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-10T19:16:42+00:00",
+  "last_seen": "2026-12-10T22:59:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2h3WUkxdUFIcC1vSm80LU1yNFNaaG1uMl9VOGFvbnR1ZTFDSzlPVjQ3SU1TTGMzZ0xEVUtZNnJTMzFPQUo0dUFEMEFOQ1l2UFFtN3NSVnhzRVM0ZExQWFZyeEM1MWVMQ2FZTzBCeHVleHp2V1RvVVRlaDhfM2JORTNSdGc4dw?oc=5",
-   "published": "2026-12-10T18:03:30+00:00",
-   "title": "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFU3TmZFR0Q5b2k4SUdLajYycGc4bUdqVGk1VzBkZk01bWtzQ2JqRnFIUWJhNXJEVWZZeDdBbENlSVZpZ1J6WVJQcl80STVueGRLQ19jMU02VmdvcXhHU09UOUV5MmdBWE51YXBSeFN0X1U2R1c0c3ZnSzFpb1hnb0RLSEV4UG05aEhiS1ZTdklTdmtMU2ZXREgxdVNlMWxHZllKZjdYNnQ?oc=5",
+   "published": "2026-12-10T20:19:30+00:00",
+   "title": "What Passengers Should Know About Boat Safety on the San Francisco Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
   "names": [],
   "one_line": "Three boaters are missing and one is rescued after a boat capsizes off San Francisco.",
   "recent": [
    {
-    "published": "2026-12-10T07:43:00+00:00",
-    "source": "The Mirror",
+    "published": "2026-12-10T18:03:30+00:00",
+    "source": "AOL.com",
     "trade": false
    },
    {
-    "published": "2026-12-10T18:03:30+00:00",
-    "source": "AOL.com",
+    "published": "2026-12-10T20:19:30+00:00",
+    "source": "KQED",
     "trade": false
    }
   ],
@@ -29120,7 +29079,8 @@
    "The Mirror",
    "AccuWeather",
    "The Inertia",
-   "AOL.com"
+   "AOL.com",
+   "KQED"
   ],
   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
   "topic": "San Francisco boat capsizes",
@@ -32583,40 +32543,6 @@
   "topic": "Tampa Bay holiday boat parades",
   "us": true
  },
- "tampa-st-petersburg-ferry-service": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-03T22:46:56+00:00",
-  "headlines": [
-   "SunShine Ferry Will Link Downtown Tampa and St. Petersburg Starting Jan. 20"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T22:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVpxeGRJSHF4ajlEbzNxVFRQUmxoVE52STBoODU1QUgxNlhraHkwSVpKN19pU2g2SDA1QjdTWFNLeGRsa3EwaVllS3V4bnh6MG9PdDh2cWVYN0dQa1Z0eVp6Njc4NDAwVXdBSVgzZWVPRHQ4LVVTUFgyMWlYeVlwbW51dmx1Y25td2dOQ05PZFc5WGEyb3d1ZjJwX3JkbDltN1Q4SnZzQW9ESFU?oc=5",
-   "published": "2026-12-03T21:57:29+00:00",
-   "title": "SunShine Ferry Will Link Downtown Tampa and St. Petersburg Starting Jan. 20"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVpxeGRJSHF4ajlEbzNxVFRQUmxoVE52STBoODU1QUgxNlhraHkwSVpKN19pU2g2SDA1QjdTWFNLeGRsa3EwaVllS3V4bnh6MG9PdDh2cWVYN0dQa1Z0eVp6Njc4NDAwVXdBSVgzZWVPRHQ4LVVTUFgyMWlYeVlwbW51dmx1Y25td2dOQ05PZFc5WGEyb3d1ZjJwX3JkbDltN1Q4SnZzQW9ESFU?oc=5",
-  "names": [],
-  "one_line": "A new ferry service will connect downtown Tampa and St. Petersburg starting January 20.",
-  "recent": [
-   {
-    "published": "2026-12-03T21:57:29+00:00",
-    "source": "92.5 maxima",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "92.5 maxima"
-  ],
-  "title": "SunShine Ferry Will Link Downtown Tampa and St. Petersburg Starting Jan. 20",
-  "topic": "SunShine Ferry Tampa launch",
-  "us": true
- },
  "tanker-jin-hui-leaves-sweden": {
   "alerted": null,
   "big_sent": false,
@@ -35975,6 +35901,39 @@
   "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH",
   "topic": "Obituary notice",
   "us": true
+ },
+ "valletta-malta-walking-tour": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T22:59:23+00:00",
+  "headlines": [
+   "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T22:59:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rMFRFbUhJb3ZRazBObm90WWs0NGVBZTFXVkFteGxaNXdTaWdBbndJRmJmQzAxT2ZmTDh4WGVxSFI3UQ?oc=5",
+   "published": "2026-12-10T13:00:29+00:00",
+   "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rMFRFbUhJb3ZRazBObm90WWs0NGVBZTFXVkFteGxaNXdTaWdBbndJRmJmQzAxT2ZmTDh4WGVxSFI3UQ?oc=5",
+  "names": [],
+  "one_line": "A walking tour video explores Valletta, Malta.",
+  "recent": [
+   {
+    "published": "2026-12-10T13:00:29+00:00",
+    "source": "YouTube",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "YouTube"
+  ],
+  "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun",
+  "topic": "Valletta Malta walking tour",
+  "us": false
  },
  "van-oord-turkish-dredging": {
   "alerted": null,

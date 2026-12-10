@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,55 @@
    "story": "greece-submarine-shipyard-partnership",
    "title": "Three firms to collaborate on submarine work in Greece",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "san-francisco-boat-capsizes",
+   "title": "What Passengers Should Know About Boat Safety on the San Francisco Bay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fort-lauderdale-scuba-reefs",
+   "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "east-providence-scooter-fire",
+   "title": "Battery fire damages East Providence scooter warehouse, prompting environmental response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "valletta-malta-walking-tour",
+   "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Galveston cruise ship death: Man accused of killing wife aboard MSC Seascape pleads not guilty",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-passenger-conduct-warning",
+   "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning",
+   "us": true
   }
  ],
  "morning_sent": false,
