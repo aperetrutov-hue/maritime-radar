@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 73,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -168,6 +168,11 @@
    "conf": 85,
    "reason": "Speculation linking sunken historic Russian warship to modern North Korean military nuclear submarine program",
    "title": "A Sunken Russian Ghost Ship May Hold the Secret to North Korea’s New Nuclear Submarine"
+  },
+  {
+   "conf": 90,
+   "reason": "Calls for sanctions over attacks on ships in a conflict context.",
+   "title": "Marco Rubio urges countries to sanction Iran over ship attacks ahead of G20 gathering"
   }
  ],
  "items": [
@@ -1647,6 +1652,34 @@
    "story": "florida-river-teen-seizure-rescue",
    "title": "Teen Experiencing Seizure Rescued From Disabled Boat On Florida River",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lake-george-excursion-boat-fire",
+   "title": "Electrical fault suspected in Lake George excursion boat fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "2 dead, 1 rescued and 1 missing from capsized boat in San Francisco",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)",
+   "us": false
   }
  ],
  "morning_sent": true,

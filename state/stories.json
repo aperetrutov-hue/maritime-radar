@@ -5584,39 +5584,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T01:40:18+00:00",
+  "brk_at": "2026-12-10T17:10:28+00:00",
   "brk_score": 58,
   "eff": 58,
   "first_seen": "2026-12-10T01:40:18+00:00",
   "headlines": [
    "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
-   "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean"
+   "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
+   "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T01:40:18+00:00",
+  "last_seen": "2026-12-10T17:10:28+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
-   "published": "2026-12-10T01:27:08+00:00",
-   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUV9jbWk1bEJSZjIwRmRYeXlJeW81YWdUT2g4RGxhN3hWWVEtdzJ5MWY4TjRrakt3ZTVuazl1YnhaZFA3QWpXcEIxd2ZxNW1aLV9vMTN2Ry1kM1JrM2dwV0diSVZHUHlySHY2dHpqdm5vV3JRM0hBTzFNdXlhZEJyVmdQOWhYSTl2UWpranQyNkFoZmJMdXBSQ0Y4UEViVVE?oc=5",
+   "published": "2026-12-10T16:27:14+00:00",
+   "title": "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island"
   },
   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
   "names": [],
   "one_line": "An elderly Florida woman died after falling into a river during a Celebrity Cruises tubing excursion in the Caribbean.",
   "recent": [
    {
-    "published": "2026-12-10T01:27:08+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T01:27:08+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
+    "published": "2026-12-10T16:27:14+00:00",
+    "source": "People.com",
+    "trade": false
    }
   ],
   "score": 58,
   "sources": [
-   "NY Post tag cruises"
+   "NY Post tag cruises",
+   "People.com"
   ],
   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
   "topic": "Celebrity Cruises excursion fatality",
@@ -17514,15 +17511,15 @@
   "eff": 75,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond",
    "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond",
    "Empty tank from Kairos to be removed from shore near Sinemorets",
    "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
    "Specialists Board Stranded Kairos Tanker near Sozopol to Inspect Tanks for Damage",
-   "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol"
+   "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol",
+   "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-10T11:20:59+00:00",
+  "last_seen": "2026-12-10T17:10:28+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHdUMXBEcVljZGstREsxdUFWbjhkRUxSbTVtWW40eTdXeDQ0bXZ0MkxOWm5lamxNeURDSFFkUHFrSkhHM2VvUmMtQktiTVNCZ2N6SWFMZG1hUDVZaVotT2V1TnBVMW5IUFdDU0ViSWRtR2xZTW1CQ0hTLU5nX1FhQ0tPTVFxU2xqdTlad25jVERhc2N4LUtXT2dSQWJVaEoxRkUtMExGM1FYelR2TXBBYXdiZ2c4dmRDRzFWNlpfX0l6d3hjd0t4RmxuVHloZw?oc=5",
    "published": "2026-12-10T10:36:29+00:00",
@@ -17552,6 +17549,11 @@
    {
     "published": "2026-12-10T10:36:29+00:00",
     "source": "The Sofia Globe",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T10:04:01+00:00",
+    "source": "BurgasMedia",
     "trade": false
    }
   ],
@@ -18348,6 +18350,41 @@
   ],
   "title": "Investigation finds last year's boat fire in Lake George 'likely electrical'",
   "topic": "Lake George boat fire investigation",
+  "us": true
+ },
+ "lake-george-excursion-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T17:10:28+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-10T17:10:28+00:00",
+  "headlines": [
+   "Electrical fault suspected in Lake George excursion boat fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T17:10:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWJGOU9RUnJjNVVQVkEtSTU3b0FYUEFOZ1ZYSkw4b1lBQ0V3bHo1amRJUUdUZXFWaGRqcHdXMHkzQjh0bjVnTkdmQkdFanZxTXE5eEdEN0Z6YWw1TWRBa2MzcHlhTkkwUGpuSjI5ZEpnc0pwRmZQcFNfVHJBOGRpVHpqQnhDU0QyR3VHa0pVMA?oc=5",
+   "published": "2026-12-10T16:30:00+00:00",
+   "title": "Electrical fault suspected in Lake George excursion boat fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWJGOU9RUnJjNVVQVkEtSTU3b0FYUEFOZ1ZYSkw4b1lBQ0V3bHo1amRJUUdUZXFWaGRqcHdXMHkzQjh0bjVnTkdmQkdFanZxTXE5eEdEN0Z6YWw1TWRBa2MzcHlhTkkwUGpuSjI5ZEpnc0pwRmZQcFNfVHJBOGRpVHpqQnhDU0QyR3VHa0pVMA?oc=5",
+  "names": [],
+  "one_line": "An electrical fault is suspected in an excursion boat fire on Lake George.",
+  "recent": [
+   {
+    "published": "2026-12-10T16:30:00+00:00",
+    "source": "WorkBoat",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "WorkBoat"
+  ],
+  "title": "Electrical fault suspected in Lake George excursion boat fire",
+  "topic": "Lake George boat fire",
   "us": true
  },
  "lake-mead-water-levels-history": {
@@ -29387,34 +29424,29 @@
   "alerted": "2026-12-09T13:52:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T08:17:02+00:00",
+  "brk_at": "2026-12-10T17:10:28+00:00",
   "brk_score": 95,
   "eff": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
    "Coast Guard suspends search for missing boater after San Francisco boat capsize",
    "1 rescued, 1 missing, 2 bodies recovered after boat capsizes off San Francisco",
    "Berkeley fishing captain identified among 2 killed in San Francisco boat capsize",
    "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
-   "One rescued, three missing after boat capsizes off the San Francisco coast"
+   "One rescued, three missing after boat capsizes off the San Francisco coast",
+   "2 dead, 1 rescued and 1 missing from capsized boat in San Francisco"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T17:10:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdndHQ1FSZ21GMkRTYmE5ekdWNjZuQXp0ZzM1UnNTSjV2MUs2Y3U0R3lkU1VlNVhmdGpUR1AwS0VmTm1lNmhpaHlRZ3FoWmlYeUo1aExXMjNDdGVhcWlmLUhVdVdhNHFoTTBBRlBMTmp1WVNGVkphMzMzWDR2dVd2RkRqRTNJRmxXX3lFUnotVFk?oc=5",
-   "published": "2026-12-10T06:04:47+00:00",
-   "title": "Berkeley fishing captain identified among 2 killed in San Francisco boat capsize"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWdPT1Y4aWUtcklRbFNyb2p6WFpkRzJuR2hzMDBmTDdSWnVRNy1leGh3VWhDdmNtWU9NdjJnVC1SVERmZzgyTmY1T0psZUxtOGtxOU1zTHZfZmxJNkd2LTNBX1B0bnVFYWpCR01QTkZjTWpjOWpOM042WWlRTHZPMGJZbEJtMjYyMXc?oc=5",
+   "published": "2026-12-10T07:04:00+00:00",
+   "title": "2 dead, 1 rescued and 1 missing from capsized boat in San Francisco"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
   "one_line": "The Coast Guard suspends the search for a missing boater after a vessel carrying four people capsized off San Francisco.",
   "recent": [
-   {
-    "published": "2026-12-10T05:02:06+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-10T05:33:36+00:00",
     "source": "San Francisco Chronicle",
@@ -29428,6 +29460,11 @@
    {
     "published": "2026-12-10T05:16:01+00:00",
     "source": "ABC7 Bay Area",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T07:04:00+00:00",
+    "source": "KCRA",
     "trade": false
    }
   ],
@@ -29444,7 +29481,8 @@
    "KQED",
    "NewsBreak: Local News & Alerts",
    "San Francisco Chronicle",
-   "Yahoo"
+   "Yahoo",
+   "KCRA"
   ],
   "title": "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
   "topic": "San Francisco boat capsizes",
