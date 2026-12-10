@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -354,6 +354,48 @@
    "score": 75,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB examines electrical component in investigation of Mississippi River tanker crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "wilmington-vehicle-pedestrian-collision",
+   "title": "Vehicle-pedestrian collision in Wilmington under police investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-breaking-news-1912",
+   "title": "What Most People Get Wrong About Titanic News Coverage In 1912",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "galveston-shooting-indictment",
+   "title": "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
    "us": true
   }
  ],

@@ -6090,6 +6090,47 @@
   "topic": "Celebrity cruise ships size ranking",
   "us": true
  },
+ "celebrity-cruises-excursion-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T01:40:18+00:00",
+  "brk_score": 58,
+  "first_seen": "2026-12-10T01:40:18+00:00",
+  "headlines": [
+   "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
+   "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:40:18+00:00",
+  "latest": {
+   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
+   "published": "2026-12-10T01:27:08+00:00",
+   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean"
+  },
+  "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
+  "names": [],
+  "one_line": "An elderly Florida woman died after falling into a river during a Celebrity Cruises tubing excursion in the Caribbean.",
+  "recent": [
+   {
+    "published": "2026-12-10T01:27:08+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   },
+   {
+    "published": "2026-12-10T01:27:08+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   }
+  ],
+  "score": 58,
+  "sources": [
+   "NY Post tag cruises"
+  ],
+  "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
+  "topic": "Celebrity Cruises excursion fatality",
+  "us": true
+ },
  "celebrity-eclipse-passenger-death-dominica": {
   "alerted": null,
   "big_sent": false,
@@ -14042,6 +14083,41 @@
   ],
   "title": "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
   "topic": "Pedestrian crash in South Carolina",
+  "us": true
+ },
+ "galveston-shooting-indictment": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T01:40:18+00:00",
+  "headlines": [
+   "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:40:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQakJVNE5DZlptdVdUZk9CQ3J5X1Flb0o0Sld3YkgxN3VLSmNzcWNpWHRld2x6OW42dU91VlpfNTFRUmxUdmFuZUtsYWNnR0pETWI5SHM1RnV5aDNKTndUUVlpOHpYNG1EU0JDem9fdXpBN0FJeXI5amJDT3cwblZPUGxCWnBnOTliRXk2R2d3TnlYNDVuTm1jbFpzTjNjbUxpUFB4b29KcUNLQVBUUEF2cnlyQXFLcTRla0NEYmRNclhqOEU4dDZKYjlEQ1pUTldRWW5pcGFFMExsWjJBbmF4U3MxTU9RcUZYSTA5ajVyN3JfMGvSAfMBQVVfeXFMUGpCVTROQ2ZabXVXVGZPQkNyeV9RZW9KNEpXd2JIMTd1S0pjc3FjaVh0ZXdsejluNnVPdVZaXzUxUVJsVHZhbmVLbGFjZ0dKRE1iOUhzNUZ1eWgzSk53VFFZaTh6WDRtRFNCQ3pvX3V6QTdBSXlyOWpiQ093MG5WT1BsQlpwZzk5YkV5Nkdnd055WDQ1bk5tY2xac04zY21MaVBQeG9vSnFDS0FQVFBBdnJ5ckFxS3E0ZWtDRGJkTXJYajhFOHQ2SmI5RENaVE5XUVluaXBhRTBMbFoyQW5heFNzMU1PUXFGWEkwOWo1cjdyXzBr?oc=5",
+   "published": "2026-12-09T14:06:25+00:00",
+   "title": "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQakJVNE5DZlptdVdUZk9CQ3J5X1Flb0o0Sld3YkgxN3VLSmNzcWNpWHRld2x6OW42dU91VlpfNTFRUmxUdmFuZUtsYWNnR0pETWI5SHM1RnV5aDNKTndUUVlpOHpYNG1EU0JDem9fdXpBN0FJeXI5amJDT3cwblZPUGxCWnBnOTliRXk2R2d3TnlYNDVuTm1jbFpzTjNjbUxpUFB4b29KcUNLQVBUUEF2cnlyQXFLcTRla0NEYmRNclhqOEU4dDZKYjlEQ1pUTldRWW5pcGFFMExsWjJBbmF4U3MxTU9RcUZYSTA5ajVyN3JfMGvSAfMBQVVfeXFMUGpCVTROQ2ZabXVXVGZPQkNyeV9RZW9KNEpXd2JIMTd1S0pjc3FjaVh0ZXdsejluNnVPdVZaXzUxUVJsVHZhbmVLbGFjZ0dKRE1iOUhzNUZ1eWgzSk53VFFZaTh6WDRtRFNCQ3pvX3V6QTdBSXlyOWpiQ093MG5WT1BsQlpwZzk5YkV5Nkdnd055WDQ1bk5tY2xac04zY21MaVBQeG9vSnFDS0FQVFBBdnJ5ckFxS3E0ZWtDRGJkTXJYajhFOHQ2SmI5RENaVE5XUVluaXBhRTBMbFoyQW5heFNzMU1PUXFGWEkwOWo1cjdyXzBr?oc=5",
+  "names": [
+   "Connor Hilton"
+  ],
+  "one_line": "A Galveston County jury indicted a mother for a fatal 2023 shooting.",
+  "recent": [
+   {
+    "published": "2026-12-09T14:06:25+00:00",
+    "source": "Houston Public Media",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Houston Public Media"
+  ],
+  "title": "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting",
+  "topic": "Galveston County shooting indictment",
   "us": true
  },
  "general-jackson-showboat-final-cruise": {
@@ -22168,16 +22244,16 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say",
    "NTSB report reveals steering issues before riverboat collision in New Orleans",
    "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
-   "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says"
+   "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
+   "NTSB examines electrical component in investigation of Mississippi River tanker crash"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T01:20:56+00:00",
+  "last_seen": "2026-12-10T01:40:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KeTBiTXhwNGo5bkQ3TDVWdUVtYVhnX0dtUUZwR2hoSUEyZHN2UnR2OUdKYnhMZlRIOVMyRmdGZHV3VmJtN0UtZWVRU0w?oc=5",
    "published": "2026-12-10T00:55:24+00:00",
@@ -22191,11 +22267,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T18:30:00+00:00",
-    "source": "WDSU",
-    "trade": false
-   },
    {
     "published": "2026-12-09T19:09:49+00:00",
     "source": "The Maritime Executive",
@@ -22290,6 +22361,11 @@
     "published": "2026-12-10T00:09:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T22:00:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22326,7 +22402,8 @@
    "The Shreveport-Bossier City Advocate",
    "ABC News - Breaking News, Latest News and Videos",
    "KTBS 3",
-   "CBS News"
+   "CBS News",
+   "NewsBreak: Local News & Alerts"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -35061,14 +35138,15 @@
   "first_seen": "2026-12-09T21:47:52+00:00",
   "headlines": [
    "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
-   "What Most People Get Wrong About Titanic News Coverage In 19"
+   "What Most People Get Wrong About Titanic News Coverage In 19",
+   "What Most People Get Wrong About Titanic News Coverage In 1912"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T00:13:15+00:00",
+  "last_seen": "2026-12-10T01:40:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3aGNsSU5lcmhkbklZXzZvanhISFZVeW5HN1RZc055NExaSm8xSGxDdUlsZHZGbkxiY2hUY0hkZXFaU0JGMUJwNFFOaWt3NVJCWlEtMDRQVm83VUZJMlRQZE9jNHdYVTEtYnR3LUUwczdFUHRIMG5r?oc=5",
    "published": "2026-12-09T23:21:44+00:00",
-   "title": "What Most People Get Wrong About Titanic News Coverage In 19"
+   "title": "What Most People Get Wrong About Titanic News Coverage In 1912"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
   "names": [],
@@ -35077,6 +35155,11 @@
    {
     "published": "2026-12-09T21:18:38+00:00",
     "source": "The New York Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T23:21:44+00:00",
+    "source": "ИФЗ РАН",
     "trade": false
    },
    {
@@ -39324,6 +39407,41 @@
   ],
   "title": "Body camera video shows aftermath of October Williamsburg deck collapse",
   "topic": "Williamsburg deck collapse bodycam",
+  "us": true
+ },
+ "wilmington-vehicle-pedestrian-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T01:40:18+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-10T01:40:18+00:00",
+  "headlines": [
+   "Vehicle-pedestrian collision in Wilmington under police investigation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T01:40:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw5am1zOW83MmlnZ1V1eVRlWk5NVDRBSk1hXzRvMEpndlpWT1Vwc3p5U185NkdQb3VUS2thNWpVN3BsVFJyZjZneTZBUTJrMkZCZkI1cU11UG5qQ0ZjRHhDVlVMNG1Dem82bFllWm85dENFRFNXdE1Oa3p0S3VtT3RSX0FZUUpXR3BjRTVhd2lvRkVSZ0pvVzRnVkE2dUd0akpWTTBJSE9LZzdSNXc?oc=5",
+   "published": "2026-12-09T22:49:10+00:00",
+   "title": "Vehicle-pedestrian collision in Wilmington under police investigation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw5am1zOW83MmlnZ1V1eVRlWk5NVDRBSk1hXzRvMEpndlpWT1Vwc3p5U185NkdQb3VUS2thNWpVN3BsVFJyZjZneTZBUTJrMkZCZkI1cU11UG5qQ0ZjRHhDVlVMNG1Dem82bFllWm85dENFRFNXdE1Oa3p0S3VtT3RSX0FZUUpXR3BjRTVhd2lvRkVSZ0pvVzRnVkE2dUd0akpWTTBJSE9LZzdSNXc?oc=5",
+  "names": [],
+  "one_line": "Police in Wilmington are investigating a vehicle-pedestrian collision.",
+  "recent": [
+   {
+    "published": "2026-12-09T22:49:10+00:00",
+    "source": "McDowell News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "McDowell News"
+  ],
+  "title": "Vehicle-pedestrian collision in Wilmington under police investigation",
+  "topic": "Wilmington vehicle-pedestrian collision",
   "us": true
  },
  "wind-turbine-ship-allision-england": {
