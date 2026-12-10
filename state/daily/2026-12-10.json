@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -1358,6 +1358,34 @@
    "score": 85,
    "story": "ntsb-tanker-steering-failure-cruise-ship",
    "title": "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "turkish-freighter-shelekhov-aground-kabardinka",
+   "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bound4blue-model-1-esail",
+   "title": "bound4blue Introduces Model 1 eSAIL",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "master-boat-builders-suderman-young-tug",
+   "title": "Master Boat Builders Delivers Second Escort Tug to Suderman & Young Towing Company",
    "us": true
   }
  ],

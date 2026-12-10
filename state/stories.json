@@ -3205,6 +3205,39 @@
   "topic": "Boston to Europe travel by sea",
   "us": true
  },
+ "bound4blue-model-1-esail": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T14:45:04+00:00",
+  "headlines": [
+   "bound4blue Introduces Model 1 eSAIL"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T14:45:04+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/boundblue-introduces-model-esail-544965",
+   "published": "2026-12-10T14:37:22+00:00",
+   "title": "bound4blue Introduces Model 1 eSAIL"
+  },
+  "link": "https://www.marinelink.com/news/boundblue-introduces-model-esail-544965",
+  "names": [],
+  "one_line": "bound4blue has introduced the Model 1 eSAIL designed to provide commercial and environmental benefits to smaller vessels.",
+  "recent": [
+   {
+    "published": "2026-12-10T14:37:22+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "bound4blue Introduces Model 1 eSAIL",
+  "topic": "New eSAIL wind propulsion model",
+  "us": false
+ },
  "bourbon-surfer-341-crewboat": {
   "alerted": null,
   "big_sent": false,
@@ -20192,36 +20225,39 @@
   "first_seen": "2026-12-09T21:09:09+00:00",
   "headlines": [
    "Master Boat Builders delivers second escort tug to Suderman & Young",
-   "Suderman and Young welcomes second escort tug in series"
+   "Suderman and Young welcomes second escort tug in series",
+   "Master Boat Builders Delivers Second Escort Tug to Suderman & Young Towing Company"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T05:32:35+00:00",
+  "last_seen": "2026-12-10T14:45:04+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/titan-escort-tug-delivery",
-   "published": "2026-12-10T05:07:26+00:00",
-   "title": "Suderman and Young welcomes second escort tug in series"
+   "link": "https://www.marinelink.com/news/master-boat-builders-delivers-second-544964",
+   "published": "2026-12-10T14:32:27+00:00",
+   "title": "Master Boat Builders Delivers Second Escort Tug to Suderman & Young Towing Company"
   },
   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/titan-escort-tug-delivery",
   "names": [
-   "Saturn"
+   "Saturn",
+   "Titan"
   ],
   "one_line": "Suderman and Young has welcomed its second new high-bollard-pull escort tug for operations in Texas.",
   "recent": [
    {
-    "published": "2026-12-09T21:06:11+00:00",
-    "source": "Professional Mariner",
+    "published": "2026-12-10T05:07:26+00:00",
+    "source": "Baird Maritime",
     "trade": true
    },
    {
-    "published": "2026-12-10T05:07:26+00:00",
-    "source": "Baird Maritime",
+    "published": "2026-12-10T14:32:27+00:00",
+    "source": "MarineLink",
     "trade": true
    }
   ],
   "score": 25,
   "sources": [
    "Professional Mariner",
-   "Baird Maritime"
+   "Baird Maritime",
+   "MarineLink"
   ],
   "title": "Suderman and Young welcomes second escort tug in series",
   "topic": "New escort tug delivery",
@@ -28280,20 +28316,21 @@
   "headlines": [
    "Resolute report published",
    "Grounding and subsequent loss of the guard vessel Resolute",
-   "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds"
+   "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds",
+   "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T13:07:39+00:00",
+  "last_seen": "2026-12-10T14:45:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTZvMlZmeHU4ay10aEt0SktLbHNpNUhVem00Mlk2TXluRjQwQk4tOU5qdHMxR2hMSUpFa3VLQXVPSTdfLXA3ZDMxMTVIeEQ2M2ZMWFhYcGlUMmlZWmRIeG8wcC00R2hoTkprVkMwZWM0TF9TLWh5c1lUdnBLR19JNll4Sk9oaURsVUM4VHo4M21XclNMZXZ4LQ?oc=5",
-   "published": "2026-12-10T12:44:00+00:00",
-   "title": "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds"
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fMGQyY2J5VnRWd1FHcDlCM1FMM1VJUVZCd1dRS0V1dTNBc19JaFVoSWs2R3hTX0hMWTZYSXc2Tl9EcHBZcGtpSFhSUVJmVU9wYWdRRmJ0WEVwMVNHT1E?oc=5",
+   "published": "2026-12-10T13:29:28+00:00",
+   "title": "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds"
   },
-  "link": "https://www.gov.uk/government/news/resolute-report-published",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fMGQyY2J5VnRWd1FHcDlCM1FMM1VJUVZCd1dRS0V1dTNBc19JaFVoSWs2R3hTX0hMWTZYSXc2Tl9EcHBZcGtpSFhSUVJmVU9wYWdRRmJ0WEVwMVNHT1E?oc=5",
   "names": [
    "Resolute"
   ],
-  "one_line": "The UK MAIB published its investigation report on the grounding and subsequent loss of the guard vessel Resolute in Fishguard Bay, Wales.",
+  "one_line": "An official report finds that the watchkeeper on the guard vessel Resolute fell asleep before running aground off Pembrokeshire.",
   "recent": [
    {
     "published": "2026-12-10T10:00:01+00:00",
@@ -28309,14 +28346,20 @@
     "published": "2026-12-10T12:44:00+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T13:29:28+00:00",
+    "source": "BBC",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "UK MAIB",
-   "Wisevoter"
+   "Wisevoter",
+   "BBC"
   ],
-  "title": "Resolute report published",
+  "title": "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds",
   "topic": "Resolute guard vessel grounding report",
   "us": false
  },
@@ -35198,6 +35241,43 @@
   ],
   "title": "Blackened miners evacuate a Turkish coal mine after an explosion",
   "topic": "Turkish coal mine explosion",
+  "us": false
+ },
+ "turkish-freighter-shelekhov-aground-kabardinka": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T14:45:04+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-10T14:45:04+00:00",
+  "headlines": [
+   "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T14:45:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJzbUZScVMwSGhVaXdqR0hUaEo1dWpQUk9BRldBeUdwRFduMWNmMVRUX194NmVVdGQ1bjBKbktDY2p5cmhUMDR6WHhrNGV1Y2p1RDA1M1pYSkVHekNBbjkzUVpzNUFhVnhBUU02c2JZMnhsaWY2czRtOFRQVGZ5eXUtRzdmYVFhNUZyaQ?oc=5",
+   "published": "2026-12-10T07:07:00+00:00",
+   "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJzbUZScVMwSGhVaXdqR0hUaEo1dWpQUk9BRldBeUdwRFduMWNmMVRUX194NmVVdGQ1bjBKbktDY2p5cmhUMDR6WHhrNGV1Y2p1RDA1M1pYSkVHekNBbjkzUVpzNUFhVnhBUU02c2JZMnhsaWY2czRtOFRQVGZ5eXUtRzdmYVFhNUZyaQ?oc=5",
+  "names": [
+   "Shelekhov"
+  ],
+  "one_line": "The Turkish freighter Shelekhov ran aground off Russia's Kabardinka coast after a storm broke its anchor chain.",
+  "recent": [
+   {
+    "published": "2026-12-10T07:07:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
+  "topic": "Freighter runs aground in Russia",
   "us": false
  },
  "turkish-straits-tanker-delays": {
