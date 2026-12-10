@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 41,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -945,6 +945,34 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mein-schiff-3-norway-cancellation",
+   "title": "Tui Cruises cancels Norway cruise of Mein Schiff 3 in March 2027 and changes Canary Islands route",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Specialists Board Stranded Kairos Tanker near Sozopol to Inspect Tanks for Damage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "anzali-port-ship-sinks",
+   "title": "Body of Fourth Morvarid Darya Victim Found as Seven Sailors Remain Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Details Frantic Efforts to Stop Tanker From Hitting River Cruise Ship",
+   "us": true
   }
  ],
  "morning_sent": true,
