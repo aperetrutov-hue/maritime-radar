@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -98,6 +98,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Sweden releases suspected shadow fleet tanker after seven months"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to military strikes and security concerns in the Black Sea during the ongoing Russia-Ukraine war.",
+   "title": "Russia claims strikes on 82 ships as Black Sea security concerns mount"
   }
  ],
  "items": [
@@ -1135,6 +1140,48 @@
    "score": 25,
    "story": "phoenix-reisen-amadea-resumes-service",
    "title": "Phoenix Reisen’s Amadea Resumes Service After Drydock Delay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "miami-underwater-art-installation",
+   "title": "Miami’s coolest art installation is underwater",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "turkish-airlines-lax-bomb-threat",
+   "title": "Turkish Airlines flight returns to LAX after reported bomb threat",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "san-francisco-boat-capsizes",
+   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sports-metaphor-sinking-ship",
+   "title": "‘It Is Beyond The Point of Embarrassment’ — Former Cowboys QB Doesn’t Even Want to ‘Waste Time’ Talking About Dallas’ Sinking Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mol-osaka-gas-bio-lng-trial",
+   "title": "MOL, Osaka Gas Complete Bio-LNG Bunkering Trial in Japan",
    "us": false
   }
  ],

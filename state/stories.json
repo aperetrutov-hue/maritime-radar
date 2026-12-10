@@ -16858,34 +16858,6 @@
   "topic": "Inland vessel sinks in Germany",
   "us": false
  },
- "interstate-71-semi-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-03T12:35:20+00:00",
-  "headlines": [
-   "Semi collision and fire closes part of Interstate 71 in Caroll County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T12:35:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0p6bjA4SmtfSkZmVEgxdkpMX09nWUhNcU1qbF9kbzhScnlUUnZnWXJQdl9GaWp2RUF4YmNxTllkRzZDZG11QTlNUWEwX0xBODN4WXdjZHZRclBveTRkX3VWYmJWQnp5Nm5YMmxQaXFVYjdkRHZ6SzNZTnVLaW96azlDT1E0WGhpQmRxbVVraDkyZWdmWkdHcm91dVBmeENOSVNDMGlIUXF2LVdURmlMRnBYaTJ1ZWJDZjhvVVNqYXRMQzNjVmlwRDVadFctbEU?oc=5",
-   "published": "2026-12-02T22:19:38+00:00",
-   "title": "Semi collision and fire closes part of Interstate 71 in Caroll County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0p6bjA4SmtfSkZmVEgxdkpMX09nWUhNcU1qbF9kbzhScnlUUnZnWXJQdl9GaWp2RUF4YmNxTllkRzZDZG11QTlNUWEwX0xBODN4WXdjZHZRclBveTRkX3VWYmJWQnp5Nm5YMmxQaXFVYjdkRHZ6SzNZTnVLaW96azlDT1E0WGhpQmRxbVVraDkyZWdmWkdHcm91dVBmeENOSVNDMGlIUXF2LVdURmlMRnBYaTJ1ZWJDZjhvVVNqYXRMQzNjVmlwRDVadFctbEU?oc=5",
-  "names": [],
-  "one_line": "A semi collision and fire closed part of Interstate 71 in Carroll County.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Semi collision and fire closes part of Interstate 71 in Caroll County",
-  "topic": "Interstate 71 semi collision",
-  "us": true
- },
  "inwood-gasoline-spill-cleanup": {
   "alerted": null,
   "big_sent": false,
@@ -21071,6 +21043,39 @@
   "topic": "Miami assault arrest",
   "us": true
  },
+ "miami-underwater-art-installation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T12:48:06+00:00",
+  "headlines": [
+   "Miami’s coolest art installation is underwater"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T12:48:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUowMjBidEdDTXRqai05LXJQb01UYlJwNEU3SlY4NzE1M3hwX2lNOHAtcFFrc0RMUTc5SURfb0RzYmlldE4zLTV0VjMtV1daQ2JkMnF4ZEZncGJ4WjVpTk1LeG5ZVC00c2VwSnBYOUtMNV8yUHllWGJRZzd2TmtLenFmOGJqSEhRdkFNTW1JdGtiZnNRNkdCVHEzb2ZkYWo1MFNGd1pIT1ZBQjJITmhCUE9R?oc=5",
+   "published": "2026-12-10T12:09:00+00:00",
+   "title": "Miami’s coolest art installation is underwater"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUowMjBidEdDTXRqai05LXJQb01UYlJwNEU3SlY4NzE1M3hwX2lNOHAtcFFrc0RMUTc5SURfb0RzYmlldE4zLTV0VjMtV1daQ2JkMnF4ZEZncGJ4WjVpTk1LeG5ZVC00c2VwSnBYOUtMNV8yUHllWGJRZzd2TmtLenFmOGJqSEhRdkFNTW1JdGtiZnNRNkdCVHEzb2ZkYWo1MFNGd1pIT1ZBQjJITmhCUE9R?oc=5",
+  "names": [],
+  "one_line": "A new underwater art installation opens off the coast of Miami.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:09:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "New York Post"
+  ],
+  "title": "Miami’s coolest art installation is underwater",
+  "topic": "Miami underwater art installation",
+  "us": true
+ },
  "michael-yo-houston-comedy": {
   "alerted": null,
   "big_sent": false,
@@ -21753,6 +21758,39 @@
   ],
   "title": "Oil Mafia kingpin Mohammad Ali held over red sanders smuggling",
   "topic": "Oil smuggler arrest",
+  "us": false
+ },
+ "mol-osaka-gas-bio-lng-trial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T12:48:06+00:00",
+  "headlines": [
+   "MOL, Osaka Gas Complete Bio-LNG Bunkering Trial in Japan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T12:48:06+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/mol-osaka-gas-complete-biolng-bunkering-544961",
+   "published": "2026-12-10T12:35:34+00:00",
+   "title": "MOL, Osaka Gas Complete Bio-LNG Bunkering Trial in Japan"
+  },
+  "link": "https://www.marinelink.com/news/mol-osaka-gas-complete-biolng-bunkering-544961",
+  "names": [],
+  "one_line": "MOL and Osaka Gas complete a ship-to-ship bio-LNG bunkering trial in Japan.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:35:34+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "MOL, Osaka Gas Complete Bio-LNG Bunkering Trial in Japan",
+  "topic": "Bio-LNG bunkering trial in Japan",
   "us": false
  },
  "mol-twin-sail-lng-carrier": {
@@ -25872,6 +25910,39 @@
   "topic": "Panama Canal drought freight rates",
   "us": true
  },
+ "panama-canal-el-nino-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T12:48:06+00:00",
+  "headlines": [
+   "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T12:48:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHRqUHVwWDZHaFRIaGNRdW9KZkNhVEVoR2FZUDMtYjNRQmY4VFlvQjN1YVBuUnFFa09hUVVUSUNEZ09JczVNOTZnMkhFUDdwcEF5RGMwQlY1Zkw0UDFhdTFxRUtXd0JFSHMzR3VLTjZNUTlSVG1mTUQ0bjZWOXFXZGszcFB2c3VpWDBmMlhnUUVxQQ?oc=5",
+   "published": "2026-12-10T12:13:17+00:00",
+   "title": "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHRqUHVwWDZHaFRIaGNRdW9KZkNhVEVoR2FZUDMtYjNRQmY4VFlvQjN1YVBuUnFFa09hUVVUSUNEZ09JczVNOTZnMkhFUDdwcEF5RGMwQlY1Zkw0UDFhdTFxRUtXd0JFSHMzR3VLTjZNUTlSVG1mTUQ0bjZWOXFXZGszcFB2c3VpWDBmMlhnUUVxQQ?oc=5",
+  "names": [],
+  "one_line": "El Nino weather patterns cloud the Panama Canal shipping outlook for 2027.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:13:17+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
+  "topic": "Panama Canal shipping outlook",
+  "us": false
+ },
  "panama-canal-neopanamax-draft": {
   "alerted": null,
   "big_sent": false,
@@ -29756,18 +29827,19 @@
   "first_seen": "2026-12-09T15:20:01+00:00",
   "headlines": [
    "Three boaters missing after vessel capsizes off SF coast",
-   "Two dead after boat capsizes off US coast with one person still missing"
+   "Two dead after boat capsizes off US coast with one person still missing",
+   "3 boaters missing after boat capsizes off San Francisco; 1 rescued"
   ],
   "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-10T07:48:01+00:00",
+  "last_seen": "2026-12-10T12:48:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHpjR25PV3NEQ2pQU1o4TVFBN1JsdEZIUFFOTWxIOGNoZHRDQV9VbEpzUVFuZENZVHRUeDFCbGFSeGNINjBzM21pTEZxbjM0SHFmOVJ3QzhPN0Yzb3pYckJ6YkQ4THJMVnNyRXBTNHc5cGhHM3NQUi1fVHdQM2hReFBDamh6TTBQa01F?oc=5",
    "published": "2026-12-10T07:43:00+00:00",
    "title": "Two dead after boat capsizes off US coast with one person still missing"
   },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHpjR25PV3NEQ2pQU1o4TVFBN1JsdEZIUFFOTWxIOGNoZHRDQV9VbEpzUVFuZENZVHRUeDFCbGFSeGNINjBzM21pTEZxbjM0SHFmOVJ3QzhPN0Yzb3pYckJ6YkQ4THJMVnNyRXBTNHc5cGhHM3NQUi1fVHdQM2hReFBDamh6TTBQa01F?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
   "names": [],
-  "one_line": "Two people were found dead and one is still missing after a boat capsized off the US coast.",
+  "one_line": "Three boaters are missing and one is rescued after a boat capsizes off San Francisco.",
   "recent": [
    {
     "published": "2026-12-10T07:43:00+00:00",
@@ -29775,12 +29847,13 @@
     "trade": false
    }
   ],
-  "score": 78,
+  "score": 95,
   "sources": [
    "KRON4",
-   "The Mirror"
+   "The Mirror",
+   "AccuWeather"
   ],
-  "title": "Two dead after boat capsizes off US coast with one person still missing",
+  "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
   "topic": "San Francisco boat capsizes",
   "us": true
  },
@@ -32001,6 +32074,39 @@
   "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil...",
   "topic": "Sports achievements commentary",
   "us": false
+ },
+ "sports-metaphor-sinking-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T12:48:06+00:00",
+  "headlines": [
+   "‘It Is Beyond The Point of Embarrassment’ — Former Cowboys QB Doesn’t Even Want to ‘Waste Time’ Talking About Dallas’ Sinking Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T12:48:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPU3dLZU5qaHJHMWd0Ujh3SzlYMU1mWmtIeE9tOFllSk5GTjdrU3kweDdwTzdCeC1vVmNNd0Y0R19qRXc3Z0lMQ0l6WUg1MnVSSURCSVJ2QXlkS1Vxeks0cW5sRHNkZGRTTEZVbWNPRC1WcXBJVGJKdmdLSGtIRkdLbFFwZnhQYzRjMlJBSnBGVmVadTFEakFfWkZPUmpfMzFrX0tHY1dwNmZRMmE2Y1d6RjFObXIwQVVjWGNxU19JU2VZbGtmbkxXdmw1STZxMHNhRUlYWGFtOG9EQk5xTVZDMndUbHhRYmVuMm1Fc0tvOFhQTG9JQlN5NHBlNUxEbDhqdHNFbk5jRk5zR3pLWHd0UzdicDNzWEx2eVpQS0lNNzdqWWZHdmFzYg?oc=5",
+   "published": "2026-12-10T02:59:53+00:00",
+   "title": "‘It Is Beyond The Point of Embarrassment’ — Former Cowboys QB Doesn’t Even Want to ‘Waste Time’ Talking About Dallas’ Sinking Ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPU3dLZU5qaHJHMWd0Ujh3SzlYMU1mWmtIeE9tOFllSk5GTjdrU3kweDdwTzdCeC1vVmNNd0Y0R19qRXc3Z0lMQ0l6WUg1MnVSSURCSVJ2QXlkS1Vxeks0cW5sRHNkZGRTTEZVbWNPRC1WcXBJVGJKdmdLSGtIRkdLbFFwZnhQYzRjMlJBSnBGVmVadTFEakFfWkZPUmpfMzFrX0tHY1dwNmZRMmE2Y1d6RjFObXIwQVVjWGNxU19JU2VZbGtmbkxXdmw1STZxMHNhRUlYWGFtOG9EQk5xTVZDMndUbHhRYmVuMm1Fc0tvOFhQTG9JQlN5NHBlNUxEbDhqdHNFbk5jRk5zR3pLWHd0UzdicDNzWEx2eVpQS0lNNzdqWWZHdmFzYg?oc=5",
+  "names": [],
+  "one_line": "A sports commentator uses a sinking ship metaphor to discuss a football team's struggles.",
+  "recent": [
+   {
+    "published": "2026-12-10T02:59:53+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "‘It Is Beyond The Point of Embarrassment’ — Former Cowboys QB Doesn’t Even Want to ‘Waste Time’ Talking About Dallas’ Sinking Ship",
+  "topic": "Football team performance commentary",
+  "us": true
  },
  "spring-of-the-fjords-catamaran": {
   "alerted": null,
@@ -35293,6 +35399,41 @@
   "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
   "topic": "cargo ship grounded storm Turkey",
   "us": false
+ },
+ "turkish-airlines-lax-bomb-threat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T12:48:06+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-10T12:48:06+00:00",
+  "headlines": [
+   "Turkish Airlines flight returns to LAX after reported bomb threat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T12:48:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmp4WEpGaHlwVVQ4WXRQQTdlN1VhT3NCNWJrUXNQc3RPWEtvai1EcmpkLVdxVElBb2lqQnFReEFHUzRHa1d3d2pRV21lSW9VYkF3WUNhemRib3pMNnY3aVNVeHdheFdlZjhTakVSMGtheW5Hb0RUZnBCeG9hQW8xN2dNMDhwWTRtUUxMT2ZDTVpveXNOQjZlM01zMkxXOEtxQmlRLWxJdTVwVHZ1RnM3ZnBDNUlyaXJpbmc?oc=5",
+   "published": "2026-12-10T07:10:33+00:00",
+   "title": "Turkish Airlines flight returns to LAX after reported bomb threat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmp4WEpGaHlwVVQ4WXRQQTdlN1VhT3NCNWJrUXNQc3RPWEtvai1EcmpkLVdxVElBb2lqQnFReEFHUzRHa1d3d2pRV21lSW9VYkF3WUNhemRib3pMNnY3aVNVeHdheFdlZjhTakVSMGtheW5Hb0RUZnBCeG9hQW8xN2dNMDhwWTRtUUxMT2ZDTVpveXNOQjZlM01zMkxXOEtxQmlRLWxJdTVwVHZ1RnM3ZnBDNUlyaXJpbmc?oc=5",
+  "names": [],
+  "one_line": "A Turkish Airlines flight returns to LAX following a reported bomb threat.",
+  "recent": [
+   {
+    "published": "2026-12-10T07:10:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Turkish Airlines flight returns to LAX after reported bomb threat",
+  "topic": "Turkish Airlines flight bomb threat",
+  "us": true
  },
  "turkish-coal-mine-explosion": {
   "alerted": null,
