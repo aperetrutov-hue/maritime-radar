@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -88,6 +88,11 @@
    "conf": 85,
    "reason": "Tanker attacks off Fujairah are tied to regional maritime security threats and armed conflict context.",
    "title": "Tanker attacks off Fujairah threaten to disrupt STS operations"
+  },
+  {
+   "conf": 90,
+   "reason": "Opinion piece discussing how an Iran war impacts Saudi-Russian oil alliance.",
+   "title": "OPINION | Iran war exposes cracks in decade-long Saudi-Russia oil alliance"
   }
  ],
  "items": [
@@ -1070,6 +1075,20 @@
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "Crash involving tanker truck causes fuel spill in Dix Hills; drivers can expect delays",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "Turkish cargo ship grounded off Russia’s Black Sea coast amid rough weather",
+   "us": false
   }
  ],
  "morning_sent": true,
