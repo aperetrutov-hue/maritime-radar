@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -83,6 +83,11 @@
    "conf": 90,
    "reason": "US sanctions on shipping network over illicit Iranian oil trade linked to regional conflict financing.",
    "title": "US sanctions Greek shipping firm and global network over Iranian oil trade"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker attacks off Fujairah are tied to regional maritime security threats and armed conflict context.",
+   "title": "Tanker attacks off Fujairah threaten to disrupt STS operations"
   }
  ],
  "items": [
@@ -1022,6 +1027,34 @@
    "score": 35,
    "story": "lake-mead-water-levels-history",
    "title": "Falling Lake Mead Levels Expose Ghost Town of St. Thomas and Sunken B-29 Bomber",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "port-of-mombasa-container-accident",
+   "title": "Truck driver killed in container accident at Port of Mombasa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "carmel-beach-shark-attack",
+   "title": "A shark took a bodyboard after knocking a man off at Carmel Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "montauk-yacht-mystery-lawsuit",
+   "title": "Designer found dead aged 33 on Montauk yacht as family face major setback",
    "us": true
   }
  ],
