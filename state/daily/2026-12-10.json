@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -396,6 +396,27 @@
    "score": 58,
    "story": "celebrity-cruises-excursion-death",
    "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "candida-auris-surge-us",
+   "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "electric-mooring-boat-france-lamanage",
+   "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "stanislaus-county-knights-ferry-crash",
+   "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry",
    "us": true
   }
  ],

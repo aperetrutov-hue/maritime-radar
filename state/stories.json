@@ -4761,6 +4761,39 @@
   "topic": "Electric ferry launch in Mumbai",
   "us": false
  },
+ "candida-auris-surge-us": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T02:19:04+00:00",
+  "headlines": [
+   "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T02:19:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZXNoLXNhMjF4aVZlRDZqVUF2S2cxUkprSTB6ZlRrRGdqQjVLQk1Gbk5SdmxsY1I2YmQ5NnJTLVNvN3JseHA3Z2FLOU81WmFTdl8xV25oaHBuaXQtU0hTc2p0UVQyVjdLM091emtTaXNXR1phajMwWHJFdDZHVkY3MXNRV0pwQ2VLZUNkRGVkcGp1eXRrdzFtbHNTUHpXemlob2c4UFpqQ0pmcU9USVNqTGpBVWZoNThtSXpOd19DeElMa1hXWEZjc01lX0NwREVrdkRkWlctM1Q0X1NXSlMwU211Qm1icE8ybmxF?oc=5",
+   "published": "2026-12-09T17:29:28+00:00",
+   "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZXNoLXNhMjF4aVZlRDZqVUF2S2cxUkprSTB6ZlRrRGdqQjVLQk1Gbk5SdmxsY1I2YmQ5NnJTLVNvN3JseHA3Z2FLOU81WmFTdl8xV25oaHBuaXQtU0hTc2p0UVQyVjdLM091emtTaXNXR1phajMwWHJFdDZHVkY3MXNRV0pwQ2VLZUNkRGVkcGp1eXRrdzFtbHNTUHpXemlob2c4UFpqQ0pmcU9USVNqTGpBVWZoNThtSXpOd19DeElMa1hXWEZjc01lX0NwREVrdkRkWlctM1Q0X1NXSlMwU211Qm1icE8ybmxF?oc=5",
+  "names": [],
+  "one_line": "Cases of the drug-resistant fungus Candida auris are rising in the US, according to the CDC.",
+  "recent": [
+   {
+    "published": "2026-12-09T17:29:28+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat",
+  "topic": "Candida auris superbug rise",
+  "us": true
+ },
  "capo-teulada-migrant-boat-intercepted": {
   "alerted": null,
   "big_sent": false,
@@ -5911,40 +5944,6 @@
   "title": "AX300 Diesel Outboard Launched in US",
   "topic": "AX300 diesel outboard launch",
   "us": true
- },
- "cavitation-damage-ship-rudder": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-03T01:49:56+00:00",
-  "headlines": [
-   "Cavitation Damage Solved"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:49:56+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/cavitation-damage-solved",
-   "published": "2026-12-02T17:45:16+00:00",
-   "title": "Cavitation Damage Solved"
-  },
-  "link": "https://maritime-executive.com/article/cavitation-damage-solved",
-  "names": [],
-  "one_line": "An industry report outlines engineering solutions to prevent cavitation damage on ship rudders.",
-  "recent": [
-   {
-    "published": "2026-12-02T17:45:16+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Cavitation Damage Solved",
-  "topic": "Solving ship rudder cavitation damage",
-  "us": false
  },
  "cayman-drug-bust-at-sea": {
   "alerted": null,
@@ -8640,42 +8639,6 @@
   "topic": "Skydiving Santa in Coronado",
   "us": true
  },
- "corvus-energy-texelstroom-battery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-03T01:49:56+00:00",
-  "headlines": [
-   "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:49:56+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/corvus-energy-delivers-battery-upgrade-for-ferry-texelstroom",
-   "published": "2026-12-03T01:46:44+00:00",
-   "title": "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom"
-  },
-  "link": "https://maritime-executive.com/article/corvus-energy-delivers-battery-upgrade-for-ferry-texelstroom",
-  "names": [
-   "Texelstroom"
-  ],
-  "one_line": "Corvus Energy has delivered a new marine battery energy storage system upgrade for the hybrid ferry Texelstroom.",
-  "recent": [
-   {
-    "published": "2026-12-03T01:46:44+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom",
-  "topic": "Ferry Texelstroom battery upgrade",
-  "us": false
- },
  "corvus-energy-washington-ferry": {
   "alerted": null,
   "big_sent": false,
@@ -9897,58 +9860,6 @@
   "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged",
   "topic": "Danube cargo tanker collision",
   "us": false
- },
- "dating-gossip-column": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Claire was turned off by date Chris. Read her brutal opinions on him",
-   "Watch: Jungle first headliners announced for Latitude 2027",
-   "Ireland international in hot water after bizarre social media ‘scandal’",
-   "Exclusive | Leonardo DiCaprio spotted with mystery injury at Art Basel Miami"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:49:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUl6V3ZMQi1aSHFabk4ycHU1MW5DSlQwRzBNalY4VDdVRC1UTHBfZndiWGEwb0t4XzF6TmhrV0xHNzQtLU9rMzFYY1RUOFJsRWRXamY1NzVQdmp3aG9jU3hrMWU0dXpISkZMVHBJNmNQdTB3YmxPQlZRbjAwbFd4UnZVblZ3Z3M0bEJMdHVMcTZsUU9mVGl0STRSaG1WVWpUWVJCTXdoX28?oc=5",
-   "published": "2026-12-03T01:22:00+00:00",
-   "title": "Exclusive | Leonardo DiCaprio spotted with mystery injury at Art Basel Miami"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUl6V3ZMQi1aSHFabk4ycHU1MW5DSlQwRzBNalY4VDdVRC1UTHBfZndiWGEwb0t4XzF6TmhrV0xHNzQtLU9rMzFYY1RUOFJsRWRXamY1NzVQdmp3aG9jU3hrMWU0dXpISkZMVHBJNmNQdTB3YmxPQlZRbjAwbFd4UnZVblZ3Z3M0bEJMdHVMcTZsUU9mVGl0STRSaG1WVWpUWVJCTXdoX28?oc=5",
-  "names": [
-   "Leonardo DiCaprio"
-  ],
-  "one_line": "Leonardo DiCaprio was spotted with a mystery injury at Art Basel in Miami.",
-  "recent": [
-   {
-    "published": "2026-12-02T14:28:37+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T16:00:56+00:00",
-    "source": "BBC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T01:22:00+00:00",
-    "source": "Page Six",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Daily Mail",
-   "BBC",
-   "Extra.ie",
-   "Page Six"
-  ],
-  "title": "Exclusive | Leonardo DiCaprio spotted with mystery injury at Art Basel Miami",
-  "topic": "Dating review and opinions",
-  "us": true
  },
  "dave-pettigrew-christmas-concert": {
   "alerted": null,
@@ -11536,6 +11447,39 @@
   "title": "El Niño effect shifts to winter rains, floods",
   "topic": "El Nino winter rains and floods",
   "us": true
+ },
+ "electric-mooring-boat-france-lamanage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T02:19:04+00:00",
+  "headlines": [
+   "Electric mooring boat delivered to France's Lamanage Huchet Desmars"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T02:19:04+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/ocea-delivers-electric-mooring-boat",
+   "published": "2026-12-10T01:41:05+00:00",
+   "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars"
+  },
+  "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/ocea-delivers-electric-mooring-boat",
+  "names": [],
+  "one_line": "An electric mooring boat has been delivered to France to support tanker operations on the Loire.",
+  "recent": [
+   {
+    "published": "2026-12-10T01:41:05+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars",
+  "topic": "Electric mooring boat delivered to France",
+  "us": false
  },
  "emerge-belfast-titanic-slipways": {
   "alerted": null,
@@ -24583,34 +24527,6 @@
   "topic": "Northern Ireland whiskey revival",
   "us": false
  },
- "northern-liberties-tree-lighting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-03T01:49:56+00:00",
-  "headlines": [
-   "Large crowds gather for annual tree lighting in Northern Liberties"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:49:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sY1pkS0xpYVlmTnhocmZCWTdVSDVQOF9LRFRzUTJ1M2VQVXliTC1tM3JEdFFOQ2ZGaXZfWWhLTkl4aXFQMmNhMGZxSEwwT1JaY2xOM05SX2dpRzdx0gFiQVVfeXFMUDl2Yk1HTWxwN2tCMWp3V1lwc0JEQVBMNTh4Rm0ya0V6QklmZFVTSkhHZjdDekVseU1fNjNqU25FUzVxY0RGNUtxNUZaRHc3Vk84dmI5d2N6YUVmQnFid19SYUE?oc=5",
-   "published": "2026-12-02T03:37:03+00:00",
-   "title": "Large crowds gather for annual tree lighting in Northern Liberties"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sY1pkS0xpYVlmTnhocmZCWTdVSDVQOF9LRFRzUTJ1M2VQVXliTC1tM3JEdFFOQ2ZGaXZfWWhLTkl4aXFQMmNhMGZxSEwwT1JaY2xOM05SX2dpRzdx0gFiQVVfeXFMUDl2Yk1HTWxwN2tCMWp3V1lwc0JEQVBMNTh4Rm0ya0V6QklmZFVTSkhHZjdDekVseU1fNjNqU25FUzVxY0RGNUtxNUZaRHc3Vk84dmI5d2N6YUVmQnFid19SYUE?oc=5",
-  "names": [],
-  "one_line": "Large crowds gathered for the annual tree lighting event in Northern Liberties, Philadelphia.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Large crowds gather for annual tree lighting in Northern Liberties",
-  "topic": "Northern Liberties tree lighting",
-  "us": true
- },
  "norwegian-bliss-nyc-repositioning": {
   "alerted": null,
   "big_sent": false,
@@ -33463,6 +33379,39 @@
   "topic": "Bullet hits moored boat at St. Vincent",
   "us": false
  },
+ "stanislaus-county-knights-ferry-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T02:19:04+00:00",
+  "headlines": [
+   "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T02:19:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9Id0tNX1BCZnEyMFBrS0hyOUtJWi1WaENHaU1HajhzZkU2MFZ3aW9rTndUTmgtckdOYzk1azlCQlFid0hWeG1ySUhGN0ZuaEI4NUNWMFZudlJCdTNYLXJNSHFvQkg1Y0hoWmk1eHFqTVVtYjVjNFIxVElKY1BkaWwzb184TkpERnUtcm8yc0NTM0lyajZHTWtXell4MkF5WVE?oc=5",
+   "published": "2026-12-10T00:09:57+00:00",
+   "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9Id0tNX1BCZnEyMFBrS0hyOUtJWi1WaENHaU1HajhzZkU2MFZ3aW9rTndUTmgtckdOYzk1azlCQlFid0hWeG1ySUhGN0ZuaEI4NUNWMFZudlJCdTNYLXJNSHFvQkg1Y0hoWmk1eHFqTVVtYjVjNFIxVElKY1BkaWwzb184TkpERnUtcm8yc0NTM0lyajZHTWtXell4MkF5WVE?oc=5",
+  "names": [],
+  "one_line": "Three people were injured in a two-vehicle crash near Knights Ferry in Stanislaus County, California.",
+  "recent": [
+   {
+    "published": "2026-12-10T00:09:57+00:00",
+    "source": "Arash Law",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Arash Law"
+  ],
+  "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry",
+  "topic": "Vehicle crash near Knights Ferry",
+  "us": true
+ },
  "state-trooper-cruiser-collision": {
   "alerted": null,
   "big_sent": false,
@@ -36680,42 +36629,6 @@
   ],
   "title": "Vigil planned for Uber driver shot, killed; passenger faces murder charge",
   "topic": "Uber driver murder vigil",
-  "us": true
- },
- "uc-berkeley-campus-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T01:49:56+00:00",
-  "brk_score": 15,
-  "eff": -42,
-  "first_seen": "2026-12-03T01:49:56+00:00",
-  "headlines": [
-   "Man found dead on UC Berkeley campus"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:49:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNklPek14ai05RW1MbHgtSkxtVW5DZ2p3ZF9BaGxwRlVRT3dUTWhjMEQ0S3lBTngzcUR5dUNyWkxncldMR1BldmhmS1RFQVd0Ym85UGZlVTBmVFRpeWptT0ZzM2Q5ci1rYnVJM2N5ZUZOTWVNZmxwOFBBeHpCRnBCRHJB?oc=5",
-   "published": "2026-12-03T01:44:16+00:00",
-   "title": "Man found dead on UC Berkeley campus"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNklPek14ai05RW1MbHgtSkxtVW5DZ2p3ZF9BaGxwRlVRT3dUTWhjMEQ0S3lBTngzcUR5dUNyWkxncldMR1BldmhmS1RFQVd0Ym85UGZlVTBmVFRpeWptT0ZzM2Q5ci1rYnVJM2N5ZUZOTWVNZmxwOFBBeHpCRnBCRHJB?oc=5",
-  "names": [],
-  "one_line": "A man was found dead on the UC Berkeley campus, prompting a local police investigation.",
-  "recent": [
-   {
-    "published": "2026-12-03T01:44:16+00:00",
-    "source": "The Mercury News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "The Mercury News"
-  ],
-  "title": "Man found dead on UC Berkeley campus",
-  "topic": "Man found dead UC Berkeley",
   "us": true
  },
  "uci-titanic-the-musical": {
