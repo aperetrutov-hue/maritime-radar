@@ -822,19 +822,19 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Fallout from riverboat collision moves into federal court",
    "Fuel, sewage removed from riverboat collision crash site",
    "New Orleans summit focuses on abandoned boats as American Heritage remains in river",
    "Electrical failure suspected in New Orleans cargo ship crash",
    "Judge consolidates legal actions after American Heritage sinking",
-   "NTSB Details Tanker Collision That Sank American Heritage"
+   "NTSB Details Tanker Collision That Sank American Heritage",
+   "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-10T09:34:22+00:00",
+  "last_seen": "2026-12-10T17:39:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YMXJaa3BPTWt0TW9hQnVVbDcwOU1yaVFLdjZfY2FpWEJBSm8teUUtQzF4SjZfM2RBY2JJMmFOUmp0elZiOThEdFpUWkJLSEwxTEJ4Sl9sXzhjbF9tcGZUYkZrcVVZdHF4N3pwQ2szcnR1bGYt?oc=5",
-   "published": "2026-12-10T07:43:46+00:00",
-   "title": "NTSB Details Tanker Collision That Sank American Heritage"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQazNPR2NJWUFSZ3FDZkpoM3VrRmpkSFZVdXlFRy1WU3V1N1dEU1hXRjBNTjdMNEkwN3k0Q21GTUtsM21WelpjN0dSNkhtZ1JRRXVGcXlIcnFFcEsxa21QS1RQZndWTGV5OEtMbEZHVWRsd3ZOZTZrdWVaRlJyQ2k5ZmpnV1Z6QWlXQ1Ewd2R4cFZHVjlB?oc=5",
+   "published": "2026-12-10T16:30:00+00:00",
+   "title": "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -846,11 +846,6 @@
   "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
   "recent": [
    {
-    "published": "2026-12-10T04:21:20+00:00",
-    "source": "cbs19.tv",
-    "trade": false
-   },
-   {
     "published": "2026-12-10T06:49:13+00:00",
     "source": "Insurance Marine News",
     "trade": true
@@ -858,6 +853,11 @@
    {
     "published": "2026-12-10T07:43:46+00:00",
     "source": "Limapagi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T16:30:00+00:00",
+    "source": "Autonocion.com",
     "trade": false
    }
   ],
@@ -884,7 +884,8 @@
    "WDSU",
    "cbs19.tv",
    "Insurance Marine News",
-   "Limapagi"
+   "Limapagi",
+   "Autonocion.com"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -3363,40 +3364,6 @@
   "title": "Fatal Bradenton shooting suspect caught in Jamaica, deputies say. What to know",
   "topic": "Bradenton shooting suspect arrested",
   "us": true
- },
- "braintree-care-home-titanic-model": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Childhood friends complete Titanic model after four years at Braintree care home"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDBKdE9wRzd5UDkwSnA5clk0WERJekVmQjB0dFVtZ1hnSTR0SlZRcU5sRFI1N3FJMVByVHFtb09INzMzNk1iNXRodzNTZHVmRGNTRkJyLWh0cjNOMUtrWGdWOXdZMHM4OUxYem9lX0o1cmsyMmtTclpxbTFBVzBPRGZCeTIwblRHTGFVdmxRSUZrZy1fS01jQjU0TUw1aTZiYVBOR3hwektVOEs1YU9VVHZiVGpxYlQz?oc=5",
-   "published": "2026-12-03T17:00:00+00:00",
-   "title": "Childhood friends complete Titanic model after four years at Braintree care home"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDBKdE9wRzd5UDkwSnA5clk0WERJekVmQjB0dFVtZ1hnSTR0SlZRcU5sRFI1N3FJMVByVHFtb09INzMzNk1iNXRodzNTZHVmRGNTRkJyLWh0cjNOMUtrWGdWOXdZMHM4OUxYem9lX0o1cmsyMmtTclpxbTFBVzBPRGZCeTIwblRHTGFVdmxRSUZrZy1fS01jQjU0TUw1aTZiYVBOR3hwektVOEs1YU9VVHZiVGpxYlQz?oc=5",
-  "names": [],
-  "one_line": "Childhood friends completed a Titanic model after four years at a care home.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:00:00+00:00",
-    "source": "Braintree & Witham Times",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Braintree & Witham Times"
-  ],
-  "title": "Childhood friends complete Titanic model after four years at Braintree care home",
-  "topic": "Titanic model completion",
-  "us": false
  },
  "branch-county-airport-fire": {
   "alerted": null,
@@ -5943,44 +5910,6 @@
   "title": "Fixed fence at Chetumal ferry crossing replaced with mobile version",
   "topic": "Chetumal ferry fence replacement",
   "us": false
- },
- "chi-mcbride-obituary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T17:21:20+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzJGSVNmVHRiN2l6a1JmZmFPc2FvZWtLVkxwNEVBT08xQmtBUUVqN3hHRjM2dnd5SFBQcGhSbldJUndJNUlSWTNpdmdDVWwxa2k2VTlmeEcwZGVRNVZMOEVLS2dfZnhVUFNTenh5RmNzZkE4SGZmNi1xQlAyQzFVZ1pSbm5pb1luYjJvS1JLTFVnS2xxQWt2ak9tVTJIQQ?oc=5",
-   "published": "2026-12-03T12:51:00+00:00",
-   "title": "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzJGSVNmVHRiN2l6a1JmZmFPc2FvZWtLVkxwNEVBT08xQmtBUUVqN3hHRjM2dnd5SFBQcGhSbldJUndJNUlSWTNpdmdDVWwxa2k2VTlmeEcwZGVRNVZMOEVLS2dfZnhVUFNTenh5RmNzZkE4SGZmNi1xQlAyQzFVZ1pSbm5pb1luYjJvS1JLTFVnS2xxQWt2ak9tVTJIQQ?oc=5",
-  "names": [
-   "Chi McBride"
-  ],
-  "one_line": "Actor Chi McBride known for Hawaii Five-0 has died at 65.",
-  "recent": [
-   {
-    "published": "2026-12-03T12:51:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Chi McBride, “Hawaii Five-0” and “Boston Public” actor, dies at 65",
-  "topic": "Actor Chi McBride passes away",
-  "us": true
  },
  "chicago-man-damages-uscg-vessel": {
   "alerted": null,
@@ -12047,40 +11976,6 @@
   "topic": "Firefighter man overboard investigation",
   "us": true
  },
- "first-international-cricket-match": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "What Nations Played the First International Cricket Match?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2VsUWd6Um5ndEh2UTc5MjdiV1R4VlI0Y1BqcFBaRzdPUTh3X2pwUjVaWVZkbjBuNk9JYmpnM3JIYmZsQkx3RG9Oa3dRaE1uTnNKbTRPSDcxUzZpVWx0M3J3WGdaTWJrLTJFSnNhYkxETy1BSVZoNmZ4QWlBak13YkFSaUJKaWhzSEMw?oc=5",
-   "published": "2026-12-03T17:04:29+00:00",
-   "title": "What Nations Played the First International Cricket Match?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2VsUWd6Um5ndEh2UTc5MjdiV1R4VlI0Y1BqcFBaRzdPUTh3X2pwUjVaWVZkbjBuNk9JYmpnM3JIYmZsQkx3RG9Oa3dRaE1uTnNKbTRPSDcxUzZpVWx0M3J3WGdaTWJrLTJFSnNhYkxETy1BSVZoNmZ4QWlBak13YkFSaUJKaWhzSEMw?oc=5",
-  "names": [],
-  "one_line": "An article explores the history of the first international cricket match.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:04:29+00:00",
-    "source": "TheCollector",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "TheCollector"
-  ],
-  "title": "What Nations Played the First International Cricket Match?",
-  "topic": "Cricket history feature",
-  "us": false
- },
  "fish-byproducts-marine-oil-technology": {
   "alerted": null,
   "big_sent": false,
@@ -12269,40 +12164,6 @@
   ],
   "title": "Diners ‘abandon ship’ after popular floating restaurant begins to sink",
   "topic": "Floating restaurant kitchen sinks",
-  "us": true
- },
- "flock-cameras-fence-crash-suspect": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3VERnp3QVBQeHU0dGdZeGZ6SUhvV0J2QjdlVHVHV25EM0NNSWZOa0VrM2dpcm5wYU5FdFo4Z3UyTThsNTM5OWhJVG1XVURUczNhM1RWNkxlTHpaa3dsYlJMTGhDWTBsSjBSaHAtWkVtUVgwNDhtdGlURUU0cTVfT1NDUW9xUXJPeG9Vdm1qV2ZWMjN3cWVKYmVLak1MbHJYMzlBSGF3c05CQmp0TFpTdTZvUmlseFhkM2FGaVJ0ZGgwai1yUUpqYnRSckhNckpRMGVPZzlCRDJOeVBLbjB3S9IB9AFBVV95cUxOLU1JSnlFN0c1c00wekdIX0JhWGJDSnJaeDY1b0kxSXlpMXBWd19TMXNoaHhNcm8yWDNCVzNRRFNIZmdRODl0ckxvcFM0emR0Nk9aMVJ6bGQ2ZjhrOElZVFIwZmppbTk0VVd1Wlk4SFg5NlAyQmpVOElKR01ibF9ONDlsNkI3MVU1OUZab2pHaUw4RnREeGlub1h1UTJzM0Z5dUxPX0N5M2xBV2hwazBjeG83ZFRPS19iZFFhdnp0djEzVVY3ZGd0MWE4cXhiSnFrTVJEU3RKRzEwSGx3R2h5a0hXUm14bWNKM01STkQ0b21qU3RE?oc=5",
-   "published": "2026-12-03T16:59:38+00:00",
-   "title": "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3VERnp3QVBQeHU0dGdZeGZ6SUhvV0J2QjdlVHVHV25EM0NNSWZOa0VrM2dpcm5wYU5FdFo4Z3UyTThsNTM5OWhJVG1XVURUczNhM1RWNkxlTHpaa3dsYlJMTGhDWTBsSjBSaHAtWkVtUVgwNDhtdGlURUU0cTVfT1NDUW9xUXJPeG9Vdm1qV2ZWMjN3cWVKYmVLak1MbHJYMzlBSGF3c05CQmp0TFpTdTZvUmlseFhkM2FGaVJ0ZGgwai1yUUpqYnRSckhNckpRMGVPZzlCRDJOeVBLbjB3S9IB9AFBVV95cUxOLU1JSnlFN0c1c00wekdIX0JhWGJDSnJaeDY1b0kxSXlpMXBWd19TMXNoaHhNcm8yWDNCVzNRRFNIZmdRODl0ckxvcFM0emR0Nk9aMVJ6bGQ2ZjhrOElZVFIwZmppbTk0VVd1Wlk4SFg5NlAyQmpVOElKR01ibF9ONDlsNkI3MVU1OUZab2pHaUw4RnREeGlub1h1UTJzM0Z5dUxPX0N5M2xBV2hwazBjeG83ZFRPS19iZFFhdnp0djEzVVY3ZGd0MWE4cXhiSnFrTVJEU3RKRzEwSGx3R2h5a0hXUm14bWNKM01STkQ0b21qU3RE?oc=5",
-  "names": [],
-  "one_line": "Flock cameras helped find a suspect in a vehicle wreck that damaged a fence.",
-  "recent": [
-   {
-    "published": "2026-12-03T16:59:38+00:00",
-    "source": "WSB-TV",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WSB-TV"
-  ],
-  "title": "Flock cameras help find suspect in wreck that damaged 70 yards of fence, sheriff’s office says",
-  "topic": "Hit and run fence crash",
   "us": true
  },
  "floodwaters-car-rescue": {
@@ -13997,42 +13858,32 @@
   "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T03:36:27+00:00",
+  "brk_at": "2026-12-10T17:39:35+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "3 boaters missing after capsizing near Golden Gate",
    "3 boaters missing after capsizing west of Golden Gate Bridge",
    "3 people still missing as capsized boat is recovered under Golden Gate Bridge",
    "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge",
    "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
-   "3 People Missing After Boat Capsizes Near San Francisco's Golden Gate Bridge"
+   "3 People Missing After Boat Capsizes Near San Francisco's Golden Gate Bridge",
+   "Coast Guard Suspends Search for Missing Boater After Boat Capsizes Near Golden Gate"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-10T06:30:42+00:00",
+  "last_seen": "2026-12-10T17:39:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
-   "published": "2026-12-10T03:34:19+00:00",
-   "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG1wclBuVEJXR081SkZiZEVGSm54cmluT3RxazBDMno4YnVnQ0JMTzFKcmJRaXpoNnBOMUd0N1lJb2hCc0dGcl96djRmWFk0dTNoRzUwQl9PaFRMT2xqQ1JLVURiZnU1ZDhabUlFTy1pRElyVnZsbGJ4MndCMXFiaS02SE9hVzRVUlNfZ2hyR1FMa1d1TzBZRzdZM3ZKT0hDZF9oZmk4REdPQ19nSlNDdGs3QWx5ZGFQWkE?oc=5",
+   "published": "2026-12-10T17:30:05+00:00",
+   "title": "Coast Guard Suspends Search for Missing Boater After Boat Capsizes Near Golden Gate"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
   "one_line": "Three people are missing after a boat capsized off the San Francisco coast near the Golden Gate Bridge.",
   "recent": [
    {
-    "published": "2026-12-09T23:14:06+00:00",
-    "source": "San Francisco Chronicle",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T00:08:56+00:00",
-    "source": "San Francisco Chronicle",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T03:34:19+00:00",
-    "source": "United States Coast Guard News (.mil)",
+    "published": "2026-12-10T17:30:05+00:00",
+    "source": "KQED",
     "trade": false
    }
   ],
@@ -14045,7 +13896,8 @@
    "The San Francisco Standard",
    "San Francisco Chronicle",
    "United States Coast Guard News (.mil)",
-   "AOL.com"
+   "AOL.com",
+   "KQED"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -17663,42 +17515,6 @@
   "topic": "Kalymnos landfill fire",
   "us": false
  },
- "kansas-city-minivan-suv-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T17:25:51+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-03T17:25:51+00:00",
-  "headlines": [
-   "Driver dies after minivan collides head-on with SUV in Kansas City Northland"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:25:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQckhURGVsaE1HcXR1dHo2ODNrXzA1OUZvS1daQkExZllReGNPTXhXTklHbmdvZzFvdlgwSWY1bFNPUFhMbDFQaUFaLV9JNVpMZHl1WlB5eEFHdWZnS21hN3dmZjNDUHpYelhHM3Q0a2hvT2RtSGwzbXJ1c29hang5RkZacWlGVlhyLWVrRTdVN0JxRWxhandISnFzZHpxTzhkeFNKZkptYmRkeXNTOGNRREwzY3Rjd3lIaF82cnh0aVUzWHgzRWh3TmJWUUFoeVZwLWJKaEVFamdVUzZsX0E?oc=5",
-   "published": "2026-12-03T14:25:10+00:00",
-   "title": "Driver dies after minivan collides head-on with SUV in Kansas City Northland"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQckhURGVsaE1HcXR1dHo2ODNrXzA1OUZvS1daQkExZllReGNPTXhXTklHbmdvZzFvdlgwSWY1bFNPUFhMbDFQaUFaLV9JNVpMZHl1WlB5eEFHdWZnS21hN3dmZjNDUHpYelhHM3Q0a2hvT2RtSGwzbXJ1c29hang5RkZacWlGVlhyLWVrRTdVN0JxRWxhandISnFzZHpxTzhkeFNKZkptYmRkeXNTOGNRREwzY3Rjd3lIaF82cnh0aVUzWHgzRWh3TmJWUUFoeVZwLWJKaEVFamdVUzZsX0E?oc=5",
-  "names": [],
-  "one_line": "A driver died after a minivan collided head-on with an SUV in the Kansas City Northland.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:25:10+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver dies after minivan collides head-on with SUV in Kansas City Northland",
-  "topic": "Fatal head-on crash in Kansas City",
-  "us": true
- },
  "katt-williams-tour-mobile": {
   "alerted": null,
   "big_sent": false,
@@ -17833,40 +17649,6 @@
   "title": "The Not Actually A Kelly Slater Documentary, Reviewed",
   "topic": "Kelly Slater documentary review",
   "us": false
- },
- "kennedy-space-center-spacex-bus": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:21:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUJCWUlSSVJwS19SNjZYR0NpTFNWVk9hU05FMVpXdE1qbnZWV3psckJBdjBLZDhtdzNFQnkzZXpBcVoyT3AyUUlZSDJqdnUzNjlGSWN5dEp3elFkY21TaWprenNXclp5b1dCSVZmbkhYdkVsRmExT1pSNXFPd2R4YVBJdmsyNm5XeGw2X1dveXlmNXhGblBN?oc=5",
-   "published": "2026-12-03T13:38:40+00:00",
-   "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUJCWUlSSVJwS19SNjZYR0NpTFNWVk9hU05FMVpXdE1qbnZWV3psckJBdjBLZDhtdzNFQnkzZXpBcVoyT3AyUUlZSDJqdnUzNjlGSWN5dEp3elFkY21TaWprenNXclp5b1dCSVZmbkhYdkVsRmExT1pSNXFPd2R4YVBJdmsyNm5XeGw2X1dveXlmNXhGblBN?oc=5",
-  "names": [],
-  "one_line": "Kennedy Space Center lists a bus for a SpaceX launch.",
-  "recent": [
-   {
-    "published": "2026-12-03T13:38:40+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Kennedy Space Center Lists $99 Bus for Dec. 4 SpaceX Launch",
-  "topic": "SpaceX launch bus tour",
-  "us": true
  },
  "khulna-district-jubodal-shooting": {
   "alerted": null,
@@ -18247,6 +18029,33 @@
   ],
   "title": "Tanker Truck Crash Closes Westland Drive in Knoxville",
   "topic": "Tanker truck crash",
+  "us": true
+ },
+ "kwqc-festival-of-trees-parade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T17:39:35+00:00",
+  "headlines": [
+   "KWQC Festival of Trees Parade"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T17:39:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWxCOTBnTWVtVGNZZF9BOG9kbkFwaWZvNTJEdE14ZWtjNy1xdmJHVlU1YmV0OEd0RG8wUkhVQ3BqQ3U0cHpQc0JPeTFpUW9nU19iZkp2Tk9EWGFTcWtQNi10cUVJWlVkbFdLUHYxOWo5MUR0Z0U1cEZrcWZraldKQ3lFMERDMTR1eGc?oc=5",
+   "published": "2026-12-09T20:41:17+00:00",
+   "title": "KWQC Festival of Trees Parade"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWxCOTBnTWVtVGNZZF9BOG9kbkFwaWZvNTJEdE14ZWtjNy1xdmJHVlU1YmV0OEd0RG8wUkhVQ3BqQ3U0cHpQc0JPeTFpUW9nU19iZkp2Tk9EWGFTcWtQNi10cUVJWlVkbFdLUHYxOWo5MUR0Z0U1cEZrcWZraldKQ3lFMERDMTR1eGc?oc=5",
+  "names": [],
+  "one_line": "A local community news broadcast covers the Festival of Trees parade.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "KWQC Festival of Trees Parade",
+  "topic": "Festival of Trees parade",
   "us": true
  },
  "kzn-river-truck-rescue": {
@@ -23394,6 +23203,41 @@
   ],
   "title": "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit",
   "topic": "Coast Guard helicopter to remain in Newport",
+  "us": true
+ },
+ "nfl-ravens-zay-flowers-comments": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T17:39:35+00:00",
+  "headlines": [
+   "AFC North teams need to pay attention to Ravens’ WR Zay Flowers’ latest comments"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T17:39:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2k5eFNBRmVSUHBLNXQzLWJFTGxSeDF5Z2h0ZGk5d3AycFFOeC1feXBKZDhLOGZCWU1DYjFaOGM0bDJ3TkRLS2cwblVFS2psUFZTZ3YwV2NfVy12WlpQSkN6VUtZX0UyYzVxT1kzOHJfR1FBbXNIVXBwZkRZRVI1b2xyUFpZX1l3TGc?oc=5",
+   "published": "2026-12-10T17:07:25+00:00",
+   "title": "AFC North teams need to pay attention to Ravens’ WR Zay Flowers’ latest comments"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2k5eFNBRmVSUHBLNXQzLWJFTGxSeDF5Z2h0ZGk5d3AycFFOeC1feXBKZDhLOGZCWU1DYjFaOGM0bDJ3TkRLS2cwblVFS2psUFZTZ3YwV2NfVy12WlpQSkN6VUtZX0UyYzVxT1kzOHJfR1FBbXNIVXBwZkRZRVI1b2xyUFpZX1l3TGc?oc=5",
+  "names": [
+   "Zay Flowers"
+  ],
+  "one_line": "An NFL sports commentary article discusses comments made by Baltimore Ravens wide receiver Zay Flowers.",
+  "recent": [
+   {
+    "published": "2026-12-10T17:07:25+00:00",
+    "source": "Yahoo Sports",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Yahoo Sports"
+  ],
+  "title": "AFC North teams need to pay attention to Ravens’ WR Zay Flowers’ latest comments",
+  "topic": "NFL football commentary",
   "us": true
  },
  "nipah-virus-telangana": {
@@ -29669,6 +29513,39 @@
   "title": "Family Mourns Savannah Firefighter Lost on Thanksgiving Cruise",
   "topic": "Search for missing Savannah firefighter",
   "us": true
+ },
+ "scafffloat-ce-certification": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T17:39:35+00:00",
+  "headlines": [
+   "ScaffFloat  Receives CE Certification"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T17:39:35+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/scafffloat-receives-ce-certification-544976",
+   "published": "2026-12-10T17:04:17+00:00",
+   "title": "ScaffFloat  Receives CE Certification"
+  },
+  "link": "https://www.marinelink.com/news/scafffloat-receives-ce-certification-544976",
+  "names": [],
+  "one_line": "ScaffFloat Ltd has received CE certification for six of its pontoon and workboat sizes.",
+  "recent": [
+   {
+    "published": "2026-12-10T17:04:17+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "ScaffFloat  Receives CE Certification",
+  "topic": "ScaffFloat CE certification",
+  "us": false
  },
  "scenic-eclipse-cancels-antarctic-voyage": {
   "alerted": null,

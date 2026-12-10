@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 74,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -173,6 +173,11 @@
    "conf": 90,
    "reason": "Calls for sanctions over attacks on ships in a conflict context.",
    "title": "Marco Rubio urges countries to sanction Iran over ship attacks ahead of G20 gathering"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly references Middle East crude oil supply disruption caused by the Iran war.",
+   "title": "Despite Iran war disruption, Japan doubles down on Middle East crude"
   }
  ],
  "items": [
@@ -1680,6 +1685,41 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nfl-ravens-zay-flowers-comments",
+   "title": "AFC North teams need to pay attention to Ravens’ WR Zay Flowers’ latest comments",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "scafffloat-ce-certification",
+   "title": "ScaffFloat  Receives CE Certification",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "kwqc-festival-of-trees-parade",
+   "title": "KWQC Festival of Trees Parade",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Coast Guard Suspends Search for Missing Boater After Boat Capsizes Near Golden Gate",
+   "us": true
   }
  ],
  "morning_sent": true,
