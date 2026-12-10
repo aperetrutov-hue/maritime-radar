@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 55,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -148,6 +148,11 @@
    "conf": 90,
    "reason": "New economic sanctions and front targeting Iran",
    "title": "US to target anyone, anywhere in new economic front against Iran"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US urges shipowners to send more tankers through Hormuz despite attacks"
   }
  ],
  "items": [
@@ -1347,6 +1352,13 @@
    "story": "hofuku-maru-wreck-identified",
    "title": "Wreck of Japanese Prisoner-of-War Ship Hofuku Maru Identified Off the Philippines",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
+   "us": true
   }
  ],
  "morning_sent": true,
