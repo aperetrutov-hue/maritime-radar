@@ -1,11 +1,24 @@
 {
- "ai_calls": 2,
- "alerts": [],
+ "ai_calls": 3,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
+   "story": "turkish-freighter-shelekhov-aground-kabardinka",
+   "time": "2026-12-10T23:09:04+00:00",
+   "title": "Cargo Ship Shelekhov Runs Aground on Beach in Kabardinka, on Russia's Black Sea Coast",
+   "topic": "Cargo ship grounds in Russia"
+  }
+ ],
  "blocked": [
   {
    "conf": 90,
    "reason": "Seafarers facing attacks in ongoing conflict zones such as the Red Sea.",
    "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation"
+  },
+  {
+   "conf": 90,
+   "reason": "capture of US military naval equipment by Iran in a tense geopolitical region",
+   "title": "Iran Announces Capture of Third American Submersible Drone"
   }
  ],
  "items": [
@@ -224,6 +237,27 @@
    "score": 25,
    "story": "cruise-passenger-conduct-warning",
    "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "turkish-freighter-shelekhov-aground-kabardinka",
+   "title": "Cargo Ship Shelekhov Runs Aground on Beach in Kabardinka, on Russia's Black Sea Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "clearwater-us19-fatal-crash",
+   "title": "Clearwater Man, 59, Dies as Van Crosses US-19 Median Into Fuel Tanker",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "india-us-navy-eod-exercise-kochi",
+   "title": "Eighth India-US Navy Explosive Ordnance Disposal Exercise concludes in Kochi",
    "us": true
   }
  ],
