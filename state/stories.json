@@ -638,6 +638,33 @@
   "topic": "Storm shelters in Alabama",
   "us": true
  },
+ "albany-apartment-tower-utility-issue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:45:46+00:00",
+  "headlines": [
+   "Alarm at apartment tower linked to utility issue, Albany NY"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:45:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkRtLW84elZhdkVwQXI5bWVjWmM4QkJ2ZDBYczlUaWNYZC03dUlYRGh0SEZ2MEdmRmZlUWxhT3lvZDZrdC1jRG1iNldTdEZaQUdXVG85b0RKTEJManM5UGlNQ3RUWm14Wk5ISkJ0V3dpcnF4dUpudG5lM3ZxN3FfbFQtZm5mRWo3bWw3dFBWakQ2UFdRVkJhdE1nTzdiNmREZllDeE1uUUFSOVV4ci1OSlhkYjdTbjk5Wk50VzRB?oc=5",
+   "published": "2026-12-09T23:52:08+00:00",
+   "title": "Alarm at apartment tower linked to utility issue, Albany NY"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkRtLW84elZhdkVwQXI5bWVjWmM4QkJ2ZDBYczlUaWNYZC03dUlYRGh0SEZ2MEdmRmZlUWxhT3lvZDZrdC1jRG1iNldTdEZaQUdXVG85b0RKTEJManM5UGlNQ3RUWm14Wk5ISkJ0V3dpcnF4dUpudG5lM3ZxN3FfbFQtZm5mRWo3bWw3dFBWakQ2UFdRVkJhdE1nTzdiNmREZllDeE1uUUFSOVV4ci1OSlhkYjdTbjk5Wk50VzRB?oc=5",
+  "names": [],
+  "one_line": "An apartment tower in Albany, New York, faced alarms linked to a utility issue.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Alarm at apartment tower linked to utility issue, Albany NY",
+  "topic": "Albany apartment tower utility issue",
+  "us": true
+ },
  "algerian-migrants-capo-teulada": {
   "alerted": null,
   "big_sent": false,
@@ -1854,6 +1881,39 @@
   "topic": "Danish electric ferries battery order",
   "us": false
  },
+ "azamara-cruises-river-cruising": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:45:46+00:00",
+  "headlines": [
+   "Azamara Cruises Expands into River Cruising Ordering 4 + 2 Ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:45:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMG45NUxPWlZqSmRzWHl1TTdIY1RTRkZ1Wk4waDdPUGVBUWJsRWpOVVVuNWtTSXRidWxzRW1tUDR4dkNKSElPdG13SnhxMURUajlKZENiRmhDUE5xcWg4OWRUd3V4X3hZZDBQM0VZN1lESVE4YlpxMDl2X1pERUxiRWduMnozMjE1WFp5VEg2ZUp4bDVteXRJWU1qMExLWEJkUWY0?oc=5",
+   "published": "2026-12-10T19:27:36+00:00",
+   "title": "Azamara Cruises Expands into River Cruising Ordering 4 + 2 Ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMG45NUxPWlZqSmRzWHl1TTdIY1RTRkZ1Wk4waDdPUGVBUWJsRWpOVVVuNWtTSXRidWxzRW1tUDR4dkNKSElPdG13SnhxMURUajlKZENiRmhDUE5xcWg4OWRUd3V4X3hZZDBQM0VZN1lESVE4YlpxMDl2X1pERUxiRWduMnozMjE1WFp5VEg2ZUp4bDVteXRJWU1qMExLWEJkUWY0?oc=5",
+  "names": [],
+  "one_line": "Azamara Cruises is expanding into river cruising with an order for multiple new ships.",
+  "recent": [
+   {
+    "published": "2026-12-10T19:27:36+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Azamara Cruises Expands into River Cruising Ordering 4 + 2 Ships",
+  "topic": "Azamara Cruises river expansion",
+  "us": false
+ },
  "azamara-donates-pianos-heraklion": {
   "alerted": null,
   "big_sent": false,
@@ -1949,40 +2009,6 @@
   "title": "5.3-magnitude quake hits 71 km NW of Baa, Indonesia",
   "topic": "Earthquake hits near Baa Indonesia",
   "us": false
- },
- "bahamas-cargo-barge-reef-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -15,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "A 402-foot cargo barge lost its tow wire in high winds on the way to Puerto Rico, drifted onto a reef three miles off the Bahamas, and came back to Jacksonville with 181 of its 192 containers broken open by people who climbed aboard from small boats"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CczNoODFTRlFPcGIzUzFHdl9iRXROaFE5NlNTWnNrRHdhWUVfUTZYYWprSmtLTk5nMjl5cV9SX1pzRmFtOUdINkJ3SXpuUUxvX1VuNmdTMk5tNTNYa212alRwekVOdDJDUmlXRW56WkZQUkNNdEVwd2U1aVdQZw?oc=5",
-   "published": "2026-12-03T19:00:00+00:00",
-   "title": "A 402-foot cargo barge lost its tow wire in high winds on the way to Puerto Rico, drifted onto a reef three miles off the Bahamas, and came back to Jacksonville with 181 of its 192 containers broken open by people who climbed aboard from small boats"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CczNoODFTRlFPcGIzUzFHdl9iRXROaFE5NlNTWnNrRHdhWUVfUTZYYWprSmtLTk5nMjl5cV9SX1pzRmFtOUdINkJ3SXpuUUxvX1VuNmdTMk5tNTNYa212alRwekVOdDJDUmlXRW56WkZQUkNNdEVwd2U1aVdQZw?oc=5",
-  "names": [],
-  "one_line": "A cargo barge lost its tow in high winds, drifted onto a reef off the Bahamas, and had containers broken into.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:00:00+00:00",
-    "source": "Autonocion.com",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Autonocion.com"
-  ],
-  "title": "A 402-foot cargo barge lost its tow wire in high winds on the way to Puerto Rico, drifted onto a reef three miles off the Bahamas, and came back to Jacksonville with 181 of its 192 containers broken open by people who climbed aboard from small boats",
-  "topic": "Cargo barge drifts onto reef",
-  "us": true
  },
  "baltic-dry-bulk-index-rises": {
   "alerted": null,
@@ -2708,76 +2734,6 @@
   "title": "A billionaire listened to his crew and spent eight months refurbishing his 72-meter yacht so that his workers would have a cinema, game room, gym, and hospital",
   "topic": "Billionaire yacht crew amenities refit",
   "us": false
- },
- "billy-bishop-airport-tunnel-closure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "Pedestrian tunnel to Billy Bishop airport temporarily closed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHA5YThRVGRfY0xIMlBxeHMtTU5SOXhXeXJtYnFxNTdnVFVqdkhkVjRkX0g3YmxsQ2dEODVxbjl5YkJGSVhiWS1jTVVVeW1SSEZhOFdGbTVtSjg1d3B5c0hxQ2loMks4NU41b1lqY2pHUkFUbC05TC1UNTkyNjhGUnBWZnRvV0pXWTBXa1RGQVZoS1RaUUlVM2UxWUZ6RjFUZEE?oc=5",
-   "published": "2026-12-03T15:52:31+00:00",
-   "title": "Pedestrian tunnel to Billy Bishop airport temporarily closed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHA5YThRVGRfY0xIMlBxeHMtTU5SOXhXeXJtYnFxNTdnVFVqdkhkVjRkX0g3YmxsQ2dEODVxbjl5YkJGSVhiWS1jTVVVeW1SSEZhOFdGbTVtSjg1d3B5c0hxQ2loMks4NU41b1lqY2pHUkFUbC05TC1UNTkyNjhGUnBWZnRvV0pXWTBXa1RGQVZoS1RaUUlVM2UxWUZ6RjFUZEE?oc=5",
-  "names": [],
-  "one_line": "The pedestrian tunnel to Billy Bishop airport is temporarily closed.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:52:31+00:00",
-    "source": "CTV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CTV News"
-  ],
-  "title": "Pedestrian tunnel to Billy Bishop airport temporarily closed",
-  "topic": "Airport pedestrian tunnel closed",
-  "us": false
- },
- "billy-zane-red-carpet-daughter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "‘Titanic’ Villain Billy Zane Is So Proud Alongside His Adorable Teen Daughter on the Red Carpet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUdmaUlTZVMtWjdOekszTXI4aWt5a2cta3dvWUdad1A1VzVGZEJ3cDNhM043YTVRR2FpLUs0TTU4c2NVWEJFb2N3QU5xWDVwN3FUUlFTNTdrYnJHTEREUmxUczltLVNTY0RYV3J5c0NKYWV3R3hrNFoyb0JoeldyMG1MXzlzWk9aX3huX3hUb3EwVFdXbUd5ZXlrbTdaMzNwU1E?oc=5",
-   "published": "2026-12-03T19:24:31+00:00",
-   "title": "‘Titanic’ Villain Billy Zane Is So Proud Alongside His Adorable Teen Daughter on the Red Carpet"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUdmaUlTZVMtWjdOekszTXI4aWt5a2cta3dvWUdad1A1VzVGZEJ3cDNhM043YTVRR2FpLUs0TTU4c2NVWEJFb2N3QU5xWDVwN3FUUlFTNTdrYnJHTEREUmxUczltLVNTY0RYV3J5c0NKYWV3R3hrNFoyb0JoeldyMG1MXzlzWk9aX3huX3hUb3EwVFdXbUd5ZXlrbTdaMzNwU1E?oc=5",
-  "names": [
-   "Billy Zane"
-  ],
-  "one_line": "Actor Billy Zane appears on the red carpet alongside his teenage daughter.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:24:31+00:00",
-    "source": "Parade Magazine",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Parade Magazine"
-  ],
-  "title": "‘Titanic’ Villain Billy Zane Is So Proud Alongside His Adorable Teen Daughter on the Red Carpet",
-  "topic": "Billy Zane red carpet appearance",
-  "us": true
  },
  "biscayne-bay-holiday-boat-parade": {
   "alerted": null,
@@ -3780,48 +3736,6 @@
   ],
   "title": "Man killed in Pompano Beach shooting, Broward Sheriff's Office says",
   "topic": "Pompano Beach fatal shooting",
-  "us": true
- },
- "brownsville-woman-shot": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T19:22:16+00:00",
-  "brk_score": 15,
-  "eff": -45,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "Woman shot in Brownsville, shooter remains at large",
-   "Miami-Dade deputies investigate shooting at Brownsville apartment complex"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:22:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEFCZVZ5aEh0djZ0NWFaMlllRlJZR0QtQVVNZnIyWmI0c1NoOWZpUGE1QjVWUlhGWmJ3NWp1Z3RKbzZhM21Ibi1ma2RjQVJ5MDFSLXlwWmpZc0ZkRTB5Zlh3LTM3eVhSeWxzbFZmSlFOWkJ6X1BBTGlRTEVXdVFoWUJyMENoTDE2cGgwTC1zOFkyYUM4SGgxNHdmSEpjUlo4QUs5NEFhbTVnd2xpektZ?oc=5",
-   "published": "2026-12-03T12:46:00+00:00",
-   "title": "Miami-Dade deputies investigate shooting at Brownsville apartment complex"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcV81UktjMTBlYWdfN3l2STljZ3lLb01nSzNwblQ1RVJiS3RuTUg0cVVEay12OTdEZnpfWXltQ0NFYk1STVQzdGFFb3VkWXN3bW9rUVFNTGNUMVY0MTJXVVNXTDMtX2xpSFdFR3VDZkl5U3NnVUZ0cHNORTJneFlOTG5mamZVUmp0cVkwSlZrQ3A?oc=5",
-  "names": [],
-  "one_line": "A woman was shot in Brownsville and the suspect remains at large.",
-  "recent": [
-   {
-    "published": "2026-12-03T11:23:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T12:46:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Woman shot in Brownsville, shooter remains at large",
-  "topic": "Brownsville shooting",
   "us": true
  },
  "bruce-bochy-hall-of-fame": {
@@ -5401,42 +5315,6 @@
   ],
   "title": "AX300 Diesel Outboard Launched in US",
   "topic": "AX300 diesel outboard launch",
-  "us": true
- },
- "cayman-drug-bust-at-sea": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T19:22:16+00:00",
-  "brk_score": 30,
-  "eff": -30,
-  "first_seen": "2026-12-03T19:22:16+00:00",
-  "headlines": [
-   "Ganja, cocaine seized after drug bust at sea"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:22:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXE4UEFtMXo2azZKRkNJWUkzMkJnU3YtNFY5OEtra3NSWW93Q1RXLWdjeVVDQU5NdkJ0U3Q4d2RyWFZpYjJjbElOMXFwSkFRZmtEZjUwRzNiMVRyUFZRQ2lMZHI2OG01RjZrOEQ2Tm9lX2lKRElIWUxNNV9CV0xzUkVrdEV3V3ZhSFE?oc=5",
-   "published": "2026-12-03T18:57:21+00:00",
-   "title": "Ganja, cocaine seized after drug bust at sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXE4UEFtMXo2azZKRkNJWUkzMkJnU3YtNFY5OEtra3NSWW93Q1RXLWdjeVVDQU5NdkJ0U3Q4d2RyWFZpYjJjbElOMXFwSkFRZmtEZjUwRzNiMVRyUFZRQ2lMZHI2OG01RjZrOEQ2Tm9lX2lKRElIWUxNNV9CV0xzUkVrdEV3V3ZhSFE?oc=5",
-  "names": [],
-  "one_line": "Ganja and cocaine are seized following a major drug bust at sea near the Cayman Islands.",
-  "recent": [
-   {
-    "published": "2026-12-03T18:57:21+00:00",
-    "source": "Cayman News Service",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cayman News Service"
-  ],
-  "title": "Ganja, cocaine seized after drug bust at sea",
-  "topic": "ganja and cocaine seized in sea drug bust",
   "us": true
  },
  "cdc-measles-health-alert": {
@@ -14049,10 +13927,11 @@
   "first_seen": "2026-12-10T10:32:40+00:00",
   "headlines": [
    "What caused the Greer Fire? Investigators reveal the answer",
-   "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany"
+   "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany",
+   "Cause of Greer Fire revealed"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T16:12:22+00:00",
+  "last_seen": "2026-12-10T19:45:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmRpeW85cFVMWWV3WTVKeV9vMlNKRzJia2FyV1hlTnNEMmp0T3RwQWQzY1o4ZzlxclZQOWdFTGxlcmRUZ25DWGlCQ2N3UVF4WThsUnBqSzNJZmt3bjlVaTMyR1ZWZ21zOHkzbkhMTURnOFNtdzNtU1ZnTTFCeUR0SW9ycmRaWS1lQkZDVnFhMzdKSTJUblFpN3Fn?oc=5",
    "published": "2026-12-10T07:32:23+00:00",
@@ -14061,18 +13940,7 @@
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmRpeW85cFVMWWV3WTVKeV9vMlNKRzJia2FyV1hlTnNEMmp0T3RwQWQzY1o4ZzlxclZQOWdFTGxlcmRUZ25DWGlCQ2N3UVF4WThsUnBqSzNJZmt3bjlVaTMyR1ZWZ21zOHkzbkhMTURnOFNtdzNtU1ZnTTFCeUR0SW9ycmRaWS1lQkZDVnFhMzdKSTJUblFpN3Fn?oc=5",
   "names": [],
   "one_line": "A fire has flared up again at Adolf Hitler's Eagle's Nest mountain retreat in southern Germany.",
-  "recent": [
-   {
-    "published": "2026-12-10T04:26:23+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T07:32:23+00:00",
-    "source": "DW.com",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 25,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -16700,40 +16568,6 @@
   "topic": "Iraqi navy diesel smuggling arrests",
   "us": false
  },
- "irish-news-evening-briefing-dec-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxONmVyZGc2UDlNdllqTU9IbktyMGIwMC1ISkt3bzQtVTQ3VFYzV25IU0RMWVQ4SFBBVTJSalQ3T0NxMDdHS2x0SEswQWpFcFhibmNxcm9XLUJEaDdTYWwwbkZNSTlUN3RCQW9vaS02RXV0bTZZN0JlVGFJYWk0TXJadVJidDY2Vmk2QUZsU1laVTBOU2gxR3k4eGdBMkQtRHdZSGFTNHBhS1dBUW9nWTczUlVrdzlGWVdvS25BQU5FOC1KSUhjalNvSnE0RDFINjhtdWNYQjdmaF93Z1pTRzJhMHR2RE5zbHVnbmNObC1oeXMtSm9MYXBZWmFsWGpZM1lYSlFUeUlUc0F5eEpZbGJLdjFLRHc1YVZPWlJ1dkVvd3hsZndydGVHdTdEblBVWXcyZ0hiYUtDWFhaajkzWFNJbHRncFg?oc=5",
-   "published": "2026-12-03T19:00:21+00:00",
-   "title": "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxONmVyZGc2UDlNdllqTU9IbktyMGIwMC1ISkt3bzQtVTQ3VFYzV25IU0RMWVQ4SFBBVTJSalQ3T0NxMDdHS2x0SEswQWpFcFhibmNxcm9XLUJEaDdTYWwwbkZNSTlUN3RCQW9vaS02RXV0bTZZN0JlVGFJYWk0TXJadVJidDY2Vmk2QUZsU1laVTBOU2gxR3k4eGdBMkQtRHdZSGFTNHBhS1dBUW9nWTczUlVrdzlGWVdvS25BQU5FOC1KSUhjalNvSnE0RDFINjhtdWNYQjdmaF93Z1pTRzJhMHR2RE5zbHVnbmNObC1oeXMtSm9MYXBZWmFsWGpZM1lYSlFUeUlUc0F5eEpZbGJLdjFLRHc1YVZPWlJ1dkVvd3hsZndydGVHdTdEblBVWXcyZ0hiYUtDWFhaajkzWFNJbHRncFg?oc=5",
-  "names": [],
-  "one_line": "An evening news briefing covers local housing plans, a police crash appeal, and sports honors.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:00:21+00:00",
-    "source": "The Irish News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Irish News"
-  ],
-  "title": "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes",
-  "topic": "Evening news briefing",
-  "us": false
- },
  "isa-gto-100-yacht-launch": {
   "alerted": null,
   "big_sent": false,
@@ -16965,6 +16799,39 @@
   "title": "Couple killed as oil tanker hit motorcycle in Jajpur",
   "topic": "Oil tanker motorcycle collision",
   "us": false
+ },
+ "james-cameron-skydance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:45:46+00:00",
+  "headlines": [
+   "James Cameron Is Taking His Talents to Skydance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:45:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemxkVmJIOG5pR3FmTHRtblJ0SXp6SjBJN3ZhXzFRa3YwNHI1Wkd3dU12ZkNWYnVqcWp3TnpFdGhMRnNoSl9SZFV1NkRpc0dwZUJwRlBmVTNfWlNFNXNuRG5nWHZJY2RqMVQtUEdORjRYTlJSb1c2V3FBTzFoNFRRMlFsdE4?oc=5",
+   "published": "2026-12-10T19:02:27+00:00",
+   "title": "James Cameron Is Taking His Talents to Skydance"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemxkVmJIOG5pR3FmTHRtblJ0SXp6SjBJN3ZhXzFRa3YwNHI1Wkd3dU12ZkNWYnVqcWp3TnpFdGhMRnNoSl9SZFV1NkRpc0dwZUJwRlBmVTNfWlNFNXNuRG5nWHZJY2RqMVQtUEdORjRYTlJSb1c2V3FBTzFoNFRRMlFsdE4?oc=5",
+  "names": [],
+  "one_line": "Filmmaker James Cameron is moving his talents to Skydance.",
+  "recent": [
+   {
+    "published": "2026-12-10T19:02:27+00:00",
+    "source": "Gizmodo",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Gizmodo"
+  ],
+  "title": "James Cameron Is Taking His Talents to Skydance",
+  "topic": "James Cameron joins Skydance",
+  "us": true
  },
  "james-fisher-lng-dual-fuel-vessel": {
   "alerted": null,
@@ -17716,6 +17583,39 @@
   ],
   "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019",
   "topic": "Killer whales hunt blue whales",
+  "us": false
+ },
+ "killer-whales-khor-fakkan": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:45:46+00:00",
+  "headlines": [
+   "Watch: Emirati man spots five killer whales off Khor Fakkan coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:45:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmNUZUh1VWdOM05jdTJMUFlvaUJ2V1JUdTkwcDI4ZTlYeHllQVFJQ2lUV3ZueEg0RklkMVFUZlFlUDF4WktNSUdCREpXaTB4M29heEM4bnhqNEsyTEJWOUx4QUpXNVF1UUhjRWNqQU9pTUpXOURQcjFnakFYSUI3emFMYmU0MFN5MGJHS0tkS0FzYWN4bHVjbnpQRW9Cb2dfNW1IZVQtQXRRUGczSGfSAcABQVVfeXFMUHZOOEFRSnlhOHpfSHNod1BPZ0lJR25pa2RBUTYyOHlTSGtmd3FHdFBCWm9nZDVFajEyeDRBdDRnNDhJb2szUDNjWEw0OEN3eHQ4OTc2NVBoNjFXSzBSN3dRTklTQm1uanJJellGT3JzM0ZlVVdSS2swclprRjJwNnVkXzRRLU8yQ0YzeW4xc3QxTWVJcERzZXgwdmdhSmNqNTVlR201ZzlZRFY4eUxsNXZ2Qno5ZG01cjJ5SmZGcXZp?oc=5",
+   "published": "2026-12-10T19:18:00+00:00",
+   "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmNUZUh1VWdOM05jdTJMUFlvaUJ2V1JUdTkwcDI4ZTlYeHllQVFJQ2lUV3ZueEg0RklkMVFUZlFlUDF4WktNSUdCREpXaTB4M29heEM4bnhqNEsyTEJWOUx4QUpXNVF1UUhjRWNqQU9pTUpXOURQcjFnakFYSUI3emFMYmU0MFN5MGJHS0tkS0FzYWN4bHVjbnpQRW9Cb2dfNW1IZVQtQXRRUGczSGfSAcABQVVfeXFMUHZOOEFRSnlhOHpfSHNod1BPZ0lJR25pa2RBUTYyOHlTSGtmd3FHdFBCWm9nZDVFajEyeDRBdDRnNDhJb2szUDNjWEw0OEN3eHQ4OTc2NVBoNjFXSzBSN3dRTklTQm1uanJJellGT3JzM0ZlVVdSS2swclprRjJwNnVkXzRRLU8yQ0YzeW4xc3QxTWVJcERzZXgwdmdhSmNqNTVlR201ZzlZRFY4eUxsNXZ2Qno5ZG01cjJ5SmZGcXZp?oc=5",
+  "names": [],
+  "one_line": "An Emirati man spotted five killer whales off the coast of Khor Fakkan.",
+  "recent": [
+   {
+    "published": "2026-12-10T19:18:00+00:00",
+    "source": "Gulf News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Gulf News"
+  ],
+  "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
+  "topic": "Killer whales off Khor Fakkan",
   "us": false
  },
  "kilyos-second-cargo-ship-grounded": {
@@ -21588,42 +21488,6 @@
   "topic": "Car collides with road tanker",
   "us": false
  },
- "moroccan-navy-cannabis-seizure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T19:41:35+00:00",
-  "brk_score": 25,
-  "eff": -35,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain, arrests two suspects"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkN1b1RyQ212VnBIT3RSenlvYWVMYXNZc0ZmdlZybEgtcU9jSng0dFdxMTRNM1VOd1ZnczhIN1Rhcnh6YkxOaDVPZ2ZJWnBzY0xNRlVLeW9vT3hCZnMtREc2dnJBVXNpMk1sYzdhTmxtZV9sbklveW9RWjU1a2Y0SkdkT2gtT2JWNFlfVUs5NlUyU3B6LWFIdE1ucm04V0x0X3VjRW9GcjRWQ2ViVVBPQkhsQm9lTHJUZV9yZ3ZGQQ?oc=5",
-   "published": "2026-12-03T19:28:38+00:00",
-   "title": "Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain, arrests two suspects"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkN1b1RyQ212VnBIT3RSenlvYWVMYXNZc0ZmdlZybEgtcU9jSng0dFdxMTRNM1VOd1ZnczhIN1Rhcnh6YkxOaDVPZ2ZJWnBzY0xNRlVLeW9vT3hCZnMtREc2dnJBVXNpMk1sYzdhTmxtZV9sbklveW9RWjU1a2Y0SkdkT2gtT2JWNFlfVUs5NlUyU3B6LWFIdE1ucm04V0x0X3VjRW9GcjRWQ2ViVVBPQkhsQm9lTHJUZV9yZ3ZGQQ?oc=5",
-  "names": [],
-  "one_line": "The Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain and arrests two suspects.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:28:38+00:00",
-    "source": "HESPRESS English - Morocco News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "HESPRESS English - Morocco News"
-  ],
-  "title": "Moroccan navy seizes 2.5 tonnes of cannabis resin bound for Spain, arrests two suspects",
-  "topic": "Moroccan navy seizes cannabis",
-  "us": false
- },
  "motorboat-rescue-off-antique": {
   "alerted": null,
   "big_sent": false,
@@ -22392,6 +22256,39 @@
   "title": "Mumbai Unveils Flying Electric Ferry That Could Cut Airport Travel to 30 Minutes",
   "topic": "Mumbai flying electric ferry",
   "us": false
+ },
+ "murder-suspect-cruise-ship-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T19:45:46+00:00",
+  "headlines": [
+   "Murder suspect who fled the country was arrested getting off a cruise ship, Florida sheriff's office says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T19:45:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDNNNEhaMU5aSlI4cUItdUphMnM3YktFdzZNa2FNbmN3dXdHSDZIb1Z6NnpjaWVNSzFwV0Rxcllrb0hsZnB4cFg1TnFBMnJpN3NMWUZLTEt4LWh2dWF2NjJhN2xDNEhjX1NjZWpMcFVnVlRxdUVlZkp0U0J4Qk5WVXdZOXAySWhpeGUycGdCaTFWSVl0cEljUkVvMXY1ckxMS0lGNzN5V3VLRTNRcGxEZEdGQkRVakRCcUZIclVYQUxXWVpOTW9FbmtWSUNTU1g2M1V5SmI0U1NYQ19ieWVyU0syVTNwUTByQUY1ZDBoblZSVjZfRGMxTA?oc=5",
+   "published": "2026-12-10T18:37:35+00:00",
+   "title": "Murder suspect who fled the country was arrested getting off a cruise ship, Florida sheriff's office says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDNNNEhaMU5aSlI4cUItdUphMnM3YktFdzZNa2FNbmN3dXdHSDZIb1Z6NnpjaWVNSzFwV0Rxcllrb0hsZnB4cFg1TnFBMnJpN3NMWUZLTEt4LWh2dWF2NjJhN2xDNEhjX1NjZWpMcFVnVlRxdUVlZkp0U0J4Qk5WVXdZOXAySWhpeGUycGdCaTFWSVl0cEljUkVvMXY1ckxMS0lGNzN5V3VLRTNRcGxEZEdGQkRVakRCcUZIclVYQUxXWVpOTW9FbmtWSUNTU1g2M1V5SmI0U1NYQ19ieWVyU0syVTNwUTByQUY1ZDBoblZSVjZfRGMxTA?oc=5",
+  "names": [],
+  "one_line": "A fugitive murder suspect was arrested by a Florida sheriff's office while getting off a cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-10T18:37:35+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Murder suspect who fled the country was arrested getting off a cruise ship, Florida sheriff's office says",
+  "topic": "Murder suspect cruise ship arrest",
+  "us": true
  },
  "mv-barima-crew-testimony": {
   "alerted": null,
@@ -26321,40 +26218,6 @@
   "topic": "Petronas and MISC FSRU deal",
   "us": false
  },
- "philadelphia-senior-center-art": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "Good Day Uncut: Philadelphia Senior Center's Art Room"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQ042amJBUjZZaGtjSEgzSnlWM0N4b0ltaVU2SGxod1NNVG5VTHQ2Z1Q0UzlINUxndHE5QTJySVp1OVhYSmVpQk9jUXRWYkRUZlJ6NUFQLVlYWXBz0gFiQVVfeXFMTzdNTW9IaFU1aG5FRXdLeERpX25CdXZuY0VLVERlSXhjR25xU0J5cTY0SG5zdGhnVHhGSGx5QXZyN1BVSUZKWUY2dk1zUnZtWDNINHh6RVRxelczUk1EakZJN0E?oc=5",
-   "published": "2026-12-03T16:30:34+00:00",
-   "title": "Good Day Uncut: Philadelphia Senior Center's Art Room"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQ042amJBUjZZaGtjSEgzSnlWM0N4b0ltaVU2SGxod1NNVG5VTHQ2Z1Q0UzlINUxndHE5QTJySVp1OVhYSmVpQk9jUXRWYkRUZlJ6NUFQLVlYWXBz0gFiQVVfeXFMTzdNTW9IaFU1aG5FRXdLeERpX25CdXZuY0VLVERlSXhjR25xU0J5cTY0SG5zdGhnVHhGSGx5QXZyN1BVSUZKWUY2dk1zUnZtWDNINHh6RVRxelczUk1EakZJN0E?oc=5",
-  "names": [],
-  "one_line": "A local television segment highlights a Philadelphia senior center's art room.",
-  "recent": [
-   {
-    "published": "2026-12-03T16:30:34+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "Good Day Uncut: Philadelphia Senior Center's Art Room",
-  "topic": "Senior center art room feature",
-  "us": true
- },
  "philly-marathon-rhabdomyolysis": {
   "alerted": null,
   "big_sent": false,
@@ -27609,42 +27472,6 @@
   "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham",
   "topic": "Rainham industrial vehicles fire",
   "us": false
- },
- "raleigh-hotel-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T19:41:35+00:00",
-  "brk_score": 25,
-  "eff": -35,
-  "first_seen": "2026-12-03T19:41:35+00:00",
-  "headlines": [
-   "Vehicle crashes into hotel restaurant in downtown Raleigh early Thursday morning"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T19:41:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2NDV1RyQ0FBc2I1aUpSMXduUWtLUmlmeXptU1pOQlBlVmJ4M0htRzY0N3hMWHdGMGR3eDIyeWxLTHM1UVFqTDlackEycDVoMWFRM3ZWaTlSaXpiR1A0aVhtN0hPZF9SVDVvNHNTbEdMcldpSThUTW5VdXB3UjRTX1hJMmhZQzNiYzNYdngxcC1sakRNRFZmMDdtdGNGdUFROWVtMFExSWlHMUp6R3kxQzU0Y29nYldYb1RMNUdHRlZUSXVxcV9ROVlRREhaQ3lRR0JtVEctVmNsZ3RLZ01zV2V1Sm0?oc=5",
-   "published": "2026-12-03T18:04:16+00:00",
-   "title": "Vehicle crashes into hotel restaurant in downtown Raleigh early Thursday morning"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2NDV1RyQ0FBc2I1aUpSMXduUWtLUmlmeXptU1pOQlBlVmJ4M0htRzY0N3hMWHdGMGR3eDIyeWxLTHM1UVFqTDlackEycDVoMWFRM3ZWaTlSaXpiR1A0aVhtN0hPZF9SVDVvNHNTbEdMcldpSThUTW5VdXB3UjRTX1hJMmhZQzNiYzNYdngxcC1sakRNRFZmMDdtdGNGdUFROWVtMFExSWlHMUp6R3kxQzU0Y29nYldYb1RMNUdHRlZUSXVxcV9ROVlRREhaQ3lRR0JtVEctVmNsZ3RLZ01zV2V1Sm0?oc=5",
-  "names": [],
-  "one_line": "A vehicle crashed into a hotel restaurant in downtown Raleigh early Thursday morning.",
-  "recent": [
-   {
-    "published": "2026-12-03T18:04:16+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Vehicle crashes into hotel restaurant in downtown Raleigh early Thursday morning",
-  "topic": "Vehicle crashes into hotel",
-  "us": true
  },
  "ransomware-attacks-shipping-ports-surge": {
   "alerted": null,

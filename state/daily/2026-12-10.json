@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 84,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -215,6 +215,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Pushes to Increase Traffic Through Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "Russian petroleum export infrastructure upgrades linked to wartime sanctions and shifting trade routes.",
+   "title": "Russian Government to Improve Port Infrastructure to Meet Increase Petroleum Exports"
+  },
+  {
+   "conf": 80,
+   "reason": "Black Sea grain corridor and port surveillance drones tied to regional conflict security.",
+   "title": "Romanian Port Purchases Four Triton Drones for Black Sea Grain Surveillance"
+  },
+  {
+   "conf": 95,
+   "reason": "Geopolitical military drone capture by Iran.",
+   "title": "Iran captures another US underwater drone, obtains operational data"
+  },
+  {
+   "conf": 85,
+   "reason": "Russian oil export shifts affected by wartime sanctions and international trade rerouting.",
+   "title": "Russian Oil Exports to Türkiye Fall by 51%"
   }
  ],
  "items": [
@@ -1896,6 +1916,48 @@
    "score": 20,
    "story": "ntsb-bird-strike-standards-helicopter",
    "title": "NTSB Calls for Stronger Bird-Strike Standards Following Hudson River Helicopter Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "albany-apartment-tower-utility-issue",
+   "title": "Alarm at apartment tower linked to utility issue, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "james-cameron-skydance",
+   "title": "James Cameron Is Taking His Talents to Skydance",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "killer-whales-khor-fakkan",
+   "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "azamara-cruises-river-cruising",
+   "title": "Azamara Cruises Expands into River Cruising Ordering 4 + 2 Ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murder-suspect-cruise-ship-arrest",
+   "title": "Murder suspect who fled the country was arrested getting off a cruise ship, Florida sheriff's office says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "greer-fire-investigation",
+   "title": "Cause of Greer Fire revealed",
    "us": true
   }
  ],
