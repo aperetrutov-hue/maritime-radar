@@ -8271,25 +8271,25 @@
   "alerted": "2026-12-07T19:54:35+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T13:17:48+00:00",
+  "brk_at": "2026-12-10T18:37:48+00:00",
   "brk_score": 90,
   "checked_old": null,
   "eff": 90,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Cruise Passenger Missing After He Disembarked Ship at Caribbean Port and Never Returned",
    "Has the missing Costa Favolosa passenger been found? Not yet; St. Kitts police still appealing",
    "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
    "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
    "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
-   "Police searching for cruise passenger who never returned to ship after Caribbean port stop"
+   "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
+   "Cruise ship passenger goes missing on Caribbean island port call"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-10T13:17:48+00:00",
+  "last_seen": "2026-12-10T18:37:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlItSFVFY2VhbjBjamhMeHZTVXc2ZTlfYjVtZUltSElBWm1OY3pFSWttVmRZMGVoNlBWU2xxa3d0TWxOYnRiWDR1STZFR2x1clZjM1dyZk9nY3ctX19vN1Vxc19jTGRiVEYyLV9IVDVfWkZxd3JwTlN1UTlNMVlDU2d2U0t2TXZmbjh2MHJiSEluQTR3UFBYNDBHZzNYbHBxUTNoczh5RXg2WmxKekHSAbMBQVVfeXFMTXQzaWw3a3QxUUxaSG14UGdUZkVfX0F5MHVBaW5Va3FuUU9MMUNobUItaGFjV3BRM28tcWw0cmdUNnNiTmx1WUNsVmdHekxGaExRWVRiNFVmQ2VRNGFRRGFqX3p5ZmJVeDlSdUNHSktSQTRUTExuT3hzQnpsUHhjZ1VFWDV1eE5oS2tIel8tY01RUmRveHV6bXNCcTdmRmlDTzZiUHZyU0k4bklUckZtZmNHVm8?oc=5",
-   "published": "2026-12-10T12:26:18+00:00",
-   "title": "Police searching for cruise passenger who never returned to ship after Caribbean port stop"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGpfbEFVeHJTM1VnZkZPVzdMcmpoczZZb3NXTVpMc1lIMmFJZEFKZGlETHBGX1ZHcV9hY0xFNmtNT1ZrZVVzN2JXMzdfWWZZZkQwQXhVNEdLSkRTV3BBdHdNdl9McWtjclN5MVlRN0hvRmtzNXdjRzZhUElRam1PRHdTQmVLTHhCeXVLTDFJT0M?oc=5",
+   "published": "2026-12-10T18:25:13+00:00",
+   "title": "Cruise ship passenger goes missing on Caribbean island port call"
   },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2tLRlhCN1Nyc3g4YzZsNk55WkRkVG42SnhpQUIwbmtzRDFFd2NmM2Fva0FJUU9TWVhsMXpMNHRPWi1RTzlrS3VybWRqZE90VG1lQ0dqUkdPZjRWS3N3NEZvRGR3MUZSRVRPaDRnVHVyZG4tdXFyUEJONDBnRVZPUzgzUjlpdkpzRWdCcHdoUWhlQVJS?oc=5",
   "names": [
@@ -8298,11 +8298,6 @@
   ],
   "one_line": "A cruise passenger is reported missing after leaving their ship at a Caribbean port.",
   "recent": [
-   {
-    "published": "2026-12-10T04:15:41+00:00",
-    "source": "Antigua News",
-    "trade": false
-   },
    {
     "published": "2026-12-10T11:08:47+00:00",
     "source": "bsinews.id",
@@ -8316,6 +8311,11 @@
    {
     "published": "2026-12-10T12:26:18+00:00",
     "source": "LiveNOW from FOX",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T18:25:13+00:00",
+    "source": "Fox News",
     "trade": false
    }
   ],
@@ -8336,7 +8336,8 @@
    "Antigua News",
    "bsinews.id",
    "FOX 9 Minneapolis-St. Paul",
-   "LiveNOW from FOX"
+   "LiveNOW from FOX",
+   "Fox News"
   ],
   "title": "Cruise Passenger Vanishes After Leaving Ship At Caribbean Port, Police Say",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -10756,51 +10757,6 @@
   ],
   "title": "East Loop Ship Channel Crash: One Dead, Lanes Closed",
   "topic": "East Loop Ship Channel crash",
-  "us": true
- },
- "edgefield-tanker-inferno": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T18:33:46+00:00",
-  "brk_score": 15,
-  "eff": -40,
-  "first_seen": "2026-12-03T07:43:01+00:00",
-  "headlines": [
-   "Augusta Woman, 32, Identified as Driver Killed in Edgefield Tanker Inferno",
-   "I-20 Wreck Involving Tanker Truck in Gregg County",
-   "Tanker crash shuts down both directions of I-20 in Gregg County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONW14MUFicm4xZVVQMzRKa01kZU9HSHFyZXkyNW0wUWV3ejdJNTVXdFJhQ0FqRjVUdDJ2ajB6Ul8zaUZCVGRjZFQ2ZTA0VUpua0IzeVlNT2RyYzJ1c3haMW5KNnFLUmZkOEMyY0xZcThSdTBGdVdkVFplZUVVNW0zdWxmQWt6cDMxNVl5Z0MyWTNwM3M1em42YXh5SkFyOHJvLS1JMTBtMXc5WFBYemEzMktPQXFWN3JjMUVWUXM5N01iSF94QnZDa1hPYy0tdGlpNXBXenRBQi0zVlZjRmU5My1R?oc=5",
-   "published": "2026-12-03T14:56:06+00:00",
-   "title": "Tanker crash shuts down both directions of I-20 in Gregg County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmotUmhKQUZ4WnVGOVlwRWN5clM2a1RxQ2ZTeXp0VWU1cTRlMzliNEZwU1A1VVh5MHBLc0tSaWJFSHJybkdQVzBJZnlxc0VNajd6Vm9haTMzU2VPS0hRT3BVU01HMzFkbGxHTGRFWDB4WXRqZlhucWpzSDBYZkJsdkRyRC1aa0xXcmc0RE5iRFlWMkd3Wl80OGE0NXpfS1JxUmRTRA?oc=5",
-  "names": [],
-  "one_line": "An Augusta woman was identified as the driver killed in a tanker inferno in Edgefield.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:51:35+00:00",
-    "source": "The Wooley Law Firm",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T14:56:06+00:00",
-    "source": "cbs19.tv",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Hoodline",
-   "The Wooley Law Firm",
-   "cbs19.tv"
-  ],
-  "title": "Augusta Woman, 32, Identified as Driver Killed in Edgefield Tanker Inferno",
-  "topic": "Tanker highway crash",
   "us": true
  },
  "edmonton-teen-fatal-pedestrian-collision": {
@@ -17054,40 +17010,6 @@
   "topic": "James Taylor property fire",
   "us": true
  },
- "jane-austen-filming-location": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-03T18:33:46+00:00",
-  "headlines": [
-   "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGQ0YXYzM1VXdENHbDJKUUozeHNYZ3E5NWFiVHNJVkdpb2ZnTTN6Wms0MUhDb1FHLTRSWHZ4QTlTeE5od0pxaXo4ZUp2aW5jWFJEM1dYUU5TTnBGUnZUcG0wTk4yODJLUm5vYjZQa0t3MGZYTy1BODg0UnJfSHJUSHFWRy1JM2JybUJFb0hnZWdjZVZDVWh4OVpCbXozQnBVSTBaNjVwX1p0TXlPaGd4aUt0NXdDUWJYWFFDelk0dTR3ZGNHQVk3QXNKMkhJSHFpRHc?oc=5",
-   "published": "2026-12-03T15:07:20+00:00",
-   "title": "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGQ0YXYzM1VXdENHbDJKUUozeHNYZ3E5NWFiVHNJVkdpb2ZnTTN6Wms0MUhDb1FHLTRSWHZ4QTlTeE5od0pxaXo4ZUp2aW5jWFJEM1dYUU5TTnBGUnZUcG0wTk4yODJLUm5vYjZQa0t3MGZYTy1BODg0UnJfSHJUSHFWRy1JM2JybUJFb0hnZWdjZVZDVWh4OVpCbXozQnBVSTBaNjVwX1p0TXlPaGd4aUt0NXdDUWJYWFFDelk0dTR3ZGNHQVk3QXNKMkhJSHFpRHc?oc=5",
-  "names": [],
-  "one_line": "Stay at the Pride and Prejudice filming location for a low price.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:07:20+00:00",
-    "source": "Falstaff",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Falstaff"
-  ],
-  "title": "Step Into Jane Austen’s World: Stay at the »Pride and Prejudice« Filming Location for Just Five Pounds",
-  "topic": "Jane Austen filming location",
-  "us": false
- },
  "japan-combat-support-usv-prototype": {
   "alerted": null,
   "big_sent": false,
@@ -18890,40 +18812,6 @@
   ],
   "title": "Grandfather Accused of Killing Grandson in Lonavala Over Land Dispute Dies at Sassoon Hospital",
   "topic": "Land dispute homicide in India",
-  "us": false
- },
- "london-hotel-titanic-ties": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-03T18:33:46+00:00",
-  "headlines": [
-   "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0I2cFVfZ29wclpKRVhyVUt6ZU9weUt1VThpR1ZJUzdxNVRZdno1dktkX1N0a1Uzb3B3aTZ4Y0FNVVlQRERtQXBUSHk3Ylp0TXpoOHU2WjFKSlc5a28wSUFNekwzY0VJVkhSSm1Bdm9XQ0Fad0RfOGtrWnZvaDFGRTZB?oc=5",
-   "published": "2026-12-03T17:40:01+00:00",
-   "title": "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0I2cFVfZ29wclpKRVhyVUt6ZU9weUt1VThpR1ZJUzdxNVRZdno1dktkX1N0a1Uzb3B3aTZ4Y0FNVVlQRERtQXBUSHk3Ylp0TXpoOHU2WjFKSlc5a28wSUFNekwzY0VJVkhSSm1Bdm9XQ0Fad0RfOGtrWnZvaDFGRTZB?oc=5",
-  "names": [],
-  "one_line": "A travel writer shares a gothic-whimsy vacation experience at a London hotel with Titanic ties.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:40:01+00:00",
-    "source": "Popsugar",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Popsugar"
-  ],
-  "title": "I Went on a “Gothic-Whimsy” Vacation at a London Hotel With Titanic Ties",
-  "topic": "Titanic themed hotel stay",
   "us": false
  },
  "long-beach-electric-hydrofoil-pilot-boat": {
@@ -25016,47 +24904,6 @@
   "topic": "Oregon Zoo entrance fire",
   "us": true
  },
- "oscar-winner-mysterious-injury": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "Oscar Winner, 52, Spotted With Mysterious Injury",
-   "They broke up making ‘La Bola Negra.’ Now, they might win an Oscar."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnlEZ2YtdGZpb21lQmgwNzVHS2RDSkZZOU5DaWpRYkVWd2Y5Mlp0TWotUVY1V2Y1emc1UFJBbWxDQjdXLUtBekY4aVNTSEFNeWRTVTdtU0o1SjNCLUlYRU16TXFmNndMOWxsanNkZFBoZUM5ZWJaaW81Zm1nM3c2Qi10WTc4dkpYdTlqYjczQkJfRVZLejNMYUNrR3Z1M1g2NDdURUVWb1M4c2tibkJDRXVlOFM4NzA?oc=5",
-   "published": "2026-12-03T18:30:00+00:00",
-   "title": "They broke up making ‘La Bola Negra.’ Now, they might win an Oscar."
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzZ5eW4tdlF1cFREMUJ6THZYVmE2NnRhQ1N2bG1tMkJNNDhJMkZkSDRZcWdJVG9QYktzaGw4R1NkTWZuWXFlRFhQMmNZV0J1SkhiczRaeDNfU2ZBd1ljWk5sel9fZ2dpOERyMTlfM0paYzhTYktBN191czFKTXRmZ0toUWY4dnY5VmJORVNod20?oc=5",
-  "names": [],
-  "one_line": "An Oscar winner was spotted in public with a mysterious injury.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:48:38+00:00",
-    "source": "The Daily Beast",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T18:30:00+00:00",
-    "source": "Detroit Free Press",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Daily Beast",
-   "Detroit Free Press"
-  ],
-  "title": "Oscar Winner, 52, Spotted With Mysterious Injury",
-  "topic": "Celebrity spotted with injury",
-  "us": true
- },
  "osceola-county-fentanyl-arrests": {
   "alerted": null,
   "big_sent": false,
@@ -28442,49 +28289,6 @@
   "title": "Rousouli Declines Another Dion-Inspired Musical",
   "topic": "Rousouli musical decline",
   "us": false
- },
- "royal-caribbean-luggage-tag-issue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Royal Caribbean Warns Guests Of Technical Issue Causing Incorrect Luggage Tags Ahead Of Upcoming U.S. Sailings",
-   "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/royal-caribbean-technical-glitch-causes-errors-on-luggage-tags/227069",
-   "published": "2026-12-03T18:31:37+00:00",
-   "title": "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags"
-  },
-  "link": "https://www.cruisehive.com/royal-caribbean-technical-glitch-causes-errors-on-luggage-tags/227069",
-  "names": [
-   "Royal Caribbean"
-  ],
-  "one_line": "Royal Caribbean alerted guests to a technical glitch causing errors on digital luggage tags.",
-  "recent": [
-   {
-    "published": "2026-12-03T16:15:26+00:00",
-    "source": "TheTravel",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T18:31:37+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "TheTravel",
-   "Cruise Hive"
-  ],
-  "title": "Royal Caribbean Technical Glitch Causes Errors on Luggage Tags",
-  "topic": "Royal Caribbean luggage tag warning",
-  "us": true
  },
  "royal-caribbean-passenger-overboard-footage": {
   "alerted": "2026-12-06T23:13:14+00:00",
@@ -33225,34 +33029,6 @@
   "topic": "Plane crashes into Texas home",
   "us": true
  },
- "texelstroom-battery-upgrade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-03T18:33:46+00:00",
-  "headlines": [
-   "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T18:33:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0U5S2I1cDgxNHg4WHNhVEhhOFNCRUs0eFdnUUxmNjdoR3JidXpxVE80eExjOGoyeXBPM0o4eVJicWhKelpOZEEwaGs5Tm94UFJuak1zaTcyUHl3SVNWMFBEc1gxd1NkeVpZb2wzWnhwNEJ4cTc0a0tveEVGdjFEVGVwT01pUEl5TjQ0dzRxcVRjZ0tyaWxVNnIwTW1EVUtZZnpNZzFvRUZic1ZCb1N2eHJR?oc=5",
-   "published": "2026-12-03T05:35:22+00:00",
-   "title": "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0U5S2I1cDgxNHg4WHNhVEhhOFNCRUs0eFdnUUxmNjdoR3JidXpxVE80eExjOGoyeXBPM0o4eVJicWhKelpOZEEwaGs5Tm94UFJuak1zaTcyUHl3SVNWMFBEc1gxd1NkeVpZb2wzWnhwNEJ4cTc0a0tveEVGdjFEVGVwT01pUEl5TjQ0dzRxcVRjZ0tyaWxVNnIwTW1EVUtZZnpNZzFvRUZic1ZCb1N2eHJR?oc=5",
-  "names": [],
-  "one_line": "Corvus Energy upgrades the battery system on the hybrid ferry Texelstroom.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Data Portuaria"
-  ],
-  "title": "Corvus Energy Upgrades Battery System on Hybrid Ferry Texelstroom",
-  "topic": "Ferry battery system upgrade",
-  "us": false
- },
  "thatcher-middle-school-ebike-accident": {
   "alerted": null,
   "big_sent": false,
@@ -36158,6 +35934,41 @@
   "topic": "Van Oord Turkish dredging contracts",
   "us": false
  },
+ "vancouver-wind-storm-ferries-cancelled": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T18:37:48+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-10T18:37:48+00:00",
+  "headlines": [
+   "Downed tree closes highway in West Vancouver as wind cancels early morning ferries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:37:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUgxUndOaG1VSG9uV0dEVmF6ellnWUhkLXc0bGZqTDJZcDM2Wkc1QlZEb1pROEdFMy1VQkYtMU9hTnNUV1pKTWRMUXBWSjhwN1JQUVI2MTFGbkNjU1hhRnV1eG44OVNDcUlxRzV4UldFelRUUEo2YnF4NTluZVdrYmdWanI5dDh2RFZTTWk4WHhkU2d1OUx3OEp6ZEVkNnlJbDdwSVJJUzdwSGVmajdjOXR5ZGdqRG1SM1dCYjV3bnNtQQ?oc=5",
+   "published": "2026-12-10T14:04:34+00:00",
+   "title": "Downed tree closes highway in West Vancouver as wind cancels early morning ferries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUgxUndOaG1VSG9uV0dEVmF6ellnWUhkLXc0bGZqTDJZcDM2Wkc1QlZEb1pROEdFMy1VQkYtMU9hTnNUV1pKTWRMUXBWSjhwN1JQUVI2MTFGbkNjU1hhRnV1eG44OVNDcUlxRzV4UldFelRUUEo2YnF4NTluZVdrYmdWanI5dDh2RFZTTWk4WHhkU2d1OUx3OEp6ZEVkNnlJbDdwSVJJUzdwSGVmajdjOXR5ZGdqRG1SM1dCYjV3bnNtQQ?oc=5",
+  "names": [],
+  "one_line": "A downed tree and high winds close a highway and cancel morning ferries in West Vancouver.",
+  "recent": [
+   {
+    "published": "2026-12-10T14:04:34+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Downed tree closes highway in West Vancouver as wind cancels early morning ferries",
+  "topic": "Wind storm cancels ferries in Vancouver",
+  "us": false
+ },
  "vanguard-american-heritage-football": {
   "alerted": null,
   "big_sent": false,
@@ -36982,30 +36793,37 @@
   "breaking": false,
   "first_seen": "2026-12-10T15:23:49+00:00",
   "headlines": [
-   "The Weekend According to Mike December 11th through 13th"
+   "The Weekend According to Mike December 11th through 13th",
+   "Hometown Holidays brings community together for Christmas festivities"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T18:37:48+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEVnVERyVnItUDFVRVlfV1RiN09HMU5GNFloV0ZETU9jN29YbVlEbzd0UjNILU1ENURaZ0luNDg1NV8wVENrTFMwUmd4MXlYQ1dvODhnaXhJeHUzOUpqa0VfbmNiWDlKQjNQa3g2UjBjeTRzZFdaalUzZ2hraWxvM21ZcG9aU3RCTW9aSjk5WExqSTVMS3FKN0JXbUgyUQ?oc=5",
    "published": "2026-12-10T14:16:00+00:00",
    "title": "The Weekend According to Mike December 11th through 13th"
   },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEVnVERyVnItUDFVRVlfV1RiN09HMU5GNFloV0ZETU9jN29YbVlEbzd0UjNILU1ENURaZ0luNDg1NV8wVENrTFMwUmd4MXlYQ1dvODhnaXhJeHUzOUpqa0VfbmNiWDlKQjNQa3g2UjBjeTRzZFdaalUzZ2hraWxvM21ZcG9aU3RCTW9aSjk5WExqSTVMS3FKN0JXbUgyUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGg4RUtyejhSX2dDSXpXQVNfRGx3MVVDSEFkZU11TC1aOVN2ZU51YmpuNFc4R3dqaWVoN2tjdUNRdDBjLTZSckpYOFVmd3dQMW1nZFU3RGtNOU5YZ0hpMFE1TFNaczBUVExBT3ZnTl92WURLRW9wTnRiRE9NWmMwVlpIMm5ldEZDYzRMczUyZ0RDMV83cUJOY3lyNUFndHNfOVdDNjF2UGk3OGQwX1ZiTGxFQzU1aWhBZ2c?oc=5",
   "names": [],
-  "one_line": "A weekend events and entertainment guide.",
+  "one_line": "Local community gathers for Christmas holiday celebrations.",
   "recent": [
    {
     "published": "2026-12-10T14:16:00+00:00",
     "source": "Audacy",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T08:00:00+00:00",
+    "source": "Bonners Ferry Herald",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "Audacy"
+   "Audacy",
+   "Bonners Ferry Herald"
   ],
-  "title": "The Weekend According to Mike December 11th through 13th",
+  "title": "Hometown Holidays brings community together for Christmas festivities",
   "topic": "Weekend event guide",
   "us": true
  },

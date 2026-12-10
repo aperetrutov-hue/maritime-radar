@@ -1,5 +1,5 @@
 {
- "ai_calls": 79,
+ "ai_calls": 80,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -198,6 +198,11 @@
    "conf": 80,
    "reason": "Tanker traffic shifting due to recent military attacks on vessels near Fujairah.",
    "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount"
+  },
+  {
+   "conf": 70,
+   "reason": "Civil unrest and riots resulting in high casualties",
+   "title": "Riots in Indonesia leave 64 dead and thousands displaced."
   }
  ],
  "items": [
@@ -1824,6 +1829,27 @@
    "story": "resolute-grounding-fishguard-bay",
    "title": "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "weekend-roundup-generic",
+   "title": "Hometown Holidays brings community together for Christmas festivities",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise ship passenger goes missing on Caribbean island port call",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "vancouver-wind-storm-ferries-cancelled",
+   "title": "Downed tree closes highway in West Vancouver as wind cancels early morning ferries",
+   "us": false
   }
  ],
  "morning_sent": true,
