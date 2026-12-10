@@ -6779,27 +6779,37 @@
  "clearwater-us19-fatal-crash": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_score": 20,
   "first_seen": "2026-12-10T13:56:36+00:00",
   "headlines": [
-   "Clearwater man killed in five-vehicle crash on U.S. 19: FHP"
+   "Clearwater man killed in five-vehicle crash on U.S. 19: FHP",
+   "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T13:56:36+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa3lQZDFzWGg4akJwUEZ2R09UeFNWbk5tVm90Z0U3OEs3NWowOS16bzltRlo1YmJzNFhsNDEtVGc1Q19SLW5NRENyOTlpZUhNSThuclBHUDBocEhjRW52cnBMNmFaZEdmakQ2bDZwTFhBTW5DVzV6RjNQd2ZMb2tHYTJOMNIBiAFBVV95cUxOenY0QUllS1lSbE1PVkt0UWQxc0xNajMxNWp1WC1qcHlXLXp0dnl0ZXJrU1pmZjFQakNESktvTHBXSm9JbWYzRVJaMFZlUExSaWhjYmdiZ2NnRWRDbzM0M3dweUlIME5yUlZUMEhGV0dtVEZ3UXl1aTB6RENpY19HVFA3MEhJczFF?oc=5",
-   "published": "2026-12-09T18:51:07+00:00",
-   "title": "Clearwater man killed in five-vehicle crash on U.S. 19: FHP"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0FBT0pDeGw5dF9GWkVvMFRLaTNGTzVQaUt6U25DclQyWXJGcHRXSWdvcTh1a3hFQmxyOXgybGJObDNVRlR3a21CZ3cxSkRQNmRsa1ZoZHV3MmZ6MlJhNTdJQUg1NHZ5d0VLSDlvRFBZTlRyMjRJMS01Ulg0bnVscERZSkhRNnAxV0dWMFM3WjZuVVpKbEZDRnlhNWhadHJMUFN5Qk9fbDdDdHVTR0Iw?oc=5",
+   "published": "2026-12-10T12:58:00+00:00",
+   "title": "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush"
   },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa3lQZDFzWGg4akJwUEZ2R09UeFNWbk5tVm90Z0U3OEs3NWowOS16bzltRlo1YmJzNFhsNDEtVGc1Q19SLW5NRENyOTlpZUhNSThuclBHUDBocEhjRW52cnBMNmFaZEdmakQ2bDZwTFhBTW5DVzV6RjNQd2ZMb2tHYTJOMNIBiAFBVV95cUxOenY0QUllS1lSbE1PVkt0UWQxc0xNajMxNWp1WC1qcHlXLXp0dnl0ZXJrU1pmZjFQakNESktvTHBXSm9JbWYzRVJaMFZlUExSaWhjYmdiZ2NnRWRDbzM0M3dweUlIME5yUlZUMEhGV0dtVEZ3UXl1aTB6RENpY19HVFA3MEhJczFF?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0FBT0pDeGw5dF9GWkVvMFRLaTNGTzVQaUt6U25DclQyWXJGcHRXSWdvcTh1a3hFQmxyOXgybGJObDNVRlR3a21CZ3cxSkRQNmRsa1ZoZHV3MmZ6MlJhNTdJQUg1NHZ5d0VLSDlvRFBZTlRyMjRJMS01Ulg0bnVscERZSkhRNnAxV0dWMFM3WjZuVVpKbEZDRnlhNWhadHJMUFN5Qk9fbDdDdHVTR0Iw?oc=5",
   "names": [],
-  "one_line": "A Clearwater man was killed in a five-vehicle crash on U.S. 19.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "FOX 13 Tampa Bay"
+  "one_line": "A multivehicle crash in East Flatbush resulted in eight people being hospitalized with injuries.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:58:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
   ],
-  "title": "Clearwater man killed in five-vehicle crash on U.S. 19: FHP",
+  "score": 20,
+  "sources": [
+   "FOX 13 Tampa Bay",
+   "Wisevoter"
+  ],
+  "title": "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush",
   "topic": "Clearwater vehicle crash",
   "us": true
  },
@@ -6845,32 +6855,32 @@
   "alerted": "2026-12-04T14:48:25+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T20:29:01+00:00",
+  "brk_at": "2026-12-10T16:12:22+00:00",
   "brk_score": 75,
   "eff": 84,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
    "US Coast Guard Seizure VO Pacific Coast Guard Seizes Drug Boat",
    "Coast Guard seized cement, essentials bound for Myanmar in Hatiya",
    "Coast Guard rescues sea turtle entangled in $53M worth of cocaine",
    "Coast Guard Seizes 19,195 Pounds of Cocaine in 72-Hour Pacific Operation",
-   "Coast Guard seizes more than $144M worth of cocaine in drug operation"
+   "Coast Guard seizes more than $144M worth of cocaine in drug operation",
+   "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-09T08:13:09+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTkxeXN2Z21FUFJlclVVTkJCOFJ5Ul93Ql9jYUd0NmJKMURIVl9MZGJZYzZhZWJKYjBZWkpUam5UTm1vZTZpY0J0bHpQWXVxQ3dfMV9WRXJtaC1IOFpXRDgxMkdpY1RQMUZKaFVMVkFrdTMtVnhDakZsMTJOS0N1N29QVDRWZG1Ydk9KWGhaSTJ2bWhQRXlLMTBXMUxkQTZxMThuQ2JjdjZidVNKSXhUeERB?oc=5",
-   "published": "2026-12-09T08:10:22+00:00",
-   "title": "Coast Guard seizes more than $144M worth of cocaine in drug operation"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0QTVfOUg2OEVfQUFYeWoydkMxVEdBbkZFcVd0WEEwRmdpdHpvci1KYm5DY2FGQmY2ZlFlYlE2aThfWmJnUXVLTWdnUnB0RWtXTnZ3bTZLNGt2bzlzcm5iVkF1cWxmb21RMklxc1I4Z1dBYkFhVEJqMHF3NHQ?oc=5",
+   "published": "2026-12-10T11:16:36+00:00",
+   "title": "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [],
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
   "recent": [
    {
-    "published": "2026-12-09T08:10:22+00:00",
-    "source": "Homeland Preparedness News",
+    "published": "2026-12-10T11:16:36+00:00",
+    "source": "Puente de Mando",
     "trade": false
    }
   ],
@@ -6887,7 +6897,8 @@
    "dailycountrytodaybd.com",
    "WRGB",
    "nationalenquirer.com",
-   "Homeland Preparedness News"
+   "Homeland Preparedness News",
+   "Puente de Mando"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -8518,42 +8529,6 @@
   "topic": "Costa Rica drug seizure",
   "us": true
  },
- "costa-victoria-scrapping-turkey": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-03T15:39:20+00:00",
-  "headlines": [
-   "The Ship “Costa Victoria” Will Be Scrapped in Turkey"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:39:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVEk1OWU1c2hNMWtnbzVYQVRXR29iMnVNcU5Iek1HNEdwTUtLa25NeUpxNEJPVjZOMG5XVV9pZ0FMSzdZR3RveV9UYW9xbEJUMDhYdUNyNjhxSWhmeFA2T0lvVFZyNm94NFhqbjNxMXlBd2s?oc=5",
-   "published": "2026-12-03T05:40:25+00:00",
-   "title": "The Ship “Costa Victoria” Will Be Scrapped in Turkey"
-  },
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVEk1OWU1c2hNMWtnbzVYQVRXR29iMnVNcU5Iek1HNEdwTUtLa25NeUpxNEJPVjZOMG5XVV9pZ0FMSzdZR3RveV9UYW9xbEJUMDhYdUNyNjhxSWhmeFA2T0lvVFZyNm94NFhqbjNxMXlBd2s?oc=5",
-  "names": [
-   "Costa Victoria"
-  ],
-  "one_line": "The cruise ship Costa Victoria is scheduled to be scrapped in Turkey.",
-  "recent": [
-   {
-    "published": "2026-12-03T05:40:25+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "The Ship “Costa Victoria” Will Be Scrapped in Turkey",
-  "topic": "Costa Victoria scrapping in Turkey",
-  "us": false
- },
  "cota-driver-red-light-crash": {
   "alerted": null,
   "big_sent": false,
@@ -8790,36 +8765,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T15:23:49+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-10T15:23:49+00:00",
   "headlines": [
-   "Crew Member Arrested After Contraband Found in Cabin"
+   "Crew Member Arrested After Contraband Found in Cabin",
+   "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ja0hxNExRbFh1RTJIOWF1OXlpZlBUZy1WQlFYaWRUaWtIbHNvOWR6aTB5eXI5SVZhQTBtTWpUSE02NWF6TGRGSHpRTWpjNWRsZDhYdHZFUjVXRkFtcEcxVXI5SXlyaGNtTk56UTYxQ01lakUtRjlzTDVwUWNwdw?oc=5",
-   "published": "2026-12-10T09:58:49+00:00",
-   "title": "Crew Member Arrested After Contraband Found in Cabin"
+   "link": "https://www.cruisehive.com/cruise-ship-crew-member-removed-at-port-everglades-after-cabin-search/227950",
+   "published": "2026-12-10T16:01:42+00:00",
+   "title": "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search"
   },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ja0hxNExRbFh1RTJIOWF1OXlpZlBUZy1WQlFYaWRUaWtIbHNvOWR6aTB5eXI5SVZhQTBtTWpUSE02NWF6TGRGSHpRTWpjNWRsZDhYdHZFUjVXRkFtcEcxVXI5SXlyaGNtTk56UTYxQ01lakUtRjlzTDVwUWNwdw?oc=5",
+  "link": "https://www.cruisehive.com/cruise-ship-crew-member-removed-at-port-everglades-after-cabin-search/227950",
   "names": [],
-  "one_line": "A crew member was arrested after contraband was found in their cabin.",
+  "one_line": "Customs and Border Protection officers removed a cruise ship crew member at Port Everglades after finding contraband.",
   "recent": [
    {
     "published": "2026-12-10T09:58:49+00:00",
     "source": "Crew Center",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T16:01:42+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
-   "Crew Center"
+   "Crew Center",
+   "Cruise Hive"
   ],
-  "title": "Crew Member Arrested After Contraband Found in Cabin",
+  "title": "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search",
   "topic": "Crew member arrested for contraband",
-  "us": false
+  "us": true
  },
  "crew-member-fell-asleep-grounding": {
   "alerted": null,
@@ -14218,33 +14200,42 @@
  "greer-fire-investigation": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_score": 25,
   "first_seen": "2026-12-10T10:32:40+00:00",
   "headlines": [
-   "What caused the Greer Fire? Investigators reveal the answer"
+   "What caused the Greer Fire? Investigators reveal the answer",
+   "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T10:32:40+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0p6YTR3aEQ5WW5DWS1tQl9LQ0k1dUg2UE4yc2NFeEdFbkpYc1VPTE5udmd2OUxOazZUN0lCbTVOb3ZaS21GZzdXdkMxNUdHR2JaS01jZGJsTlFzdTI4MjNWN2RpT0tWaG1mQkJTWHZWX2lWN3BGNGJ6Q3lhbEZmSE54UGxlZklfakx1ZUZXOWlrci1oZGhNMUhod3F4YkdpQ0hleGxUaVg0RWhnNllxUjJqU3BDRnBMMHc4azdjaw?oc=5",
-   "published": "2026-12-10T04:26:23+00:00",
-   "title": "What caused the Greer Fire? Investigators reveal the answer"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmRpeW85cFVMWWV3WTVKeV9vMlNKRzJia2FyV1hlTnNEMmp0T3RwQWQzY1o4ZzlxclZQOWdFTGxlcmRUZ25DWGlCQ2N3UVF4WThsUnBqSzNJZmt3bjlVaTMyR1ZWZ21zOHkzbkhMTURnOFNtdzNtU1ZnTTFCeUR0SW9ycmRaWS1lQkZDVnFhMzdKSTJUblFpN3Fn?oc=5",
+   "published": "2026-12-10T07:32:23+00:00",
+   "title": "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany"
   },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0p6YTR3aEQ5WW5DWS1tQl9LQ0k1dUg2UE4yc2NFeEdFbkpYc1VPTE5udmd2OUxOazZUN0lCbTVOb3ZaS21GZzdXdkMxNUdHR2JaS01jZGJsTlFzdTI4MjNWN2RpT0tWaG1mQkJTWHZWX2lWN3BGNGJ6Q3lhbEZmSE54UGxlZklfakx1ZUZXOWlrci1oZGhNMUhod3F4YkdpQ0hleGxUaVg0RWhnNllxUjJqU3BDRnBMMHc4azdjaw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmRpeW85cFVMWWV3WTVKeV9vMlNKRzJia2FyV1hlTnNEMmp0T3RwQWQzY1o4ZzlxclZQOWdFTGxlcmRUZ25DWGlCQ2N3UVF4WThsUnBqSzNJZmt3bjlVaTMyR1ZWZ21zOHkzbkhMTURnOFNtdzNtU1ZnTTFCeUR0SW9ycmRaWS1lQkZDVnFhMzdKSTJUblFpN3Fn?oc=5",
   "names": [],
-  "one_line": "Investigators reveal the cause of the Greer fire.",
+  "one_line": "A fire has flared up again at Adolf Hitler's Eagle's Nest mountain retreat in southern Germany.",
   "recent": [
    {
     "published": "2026-12-10T04:26:23+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T07:32:23+00:00",
+    "source": "DW.com",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 25,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "DW.com"
   ],
-  "title": "What caused the Greer Fire? Investigators reveal the answer",
+  "title": "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany",
   "topic": "Greer fire investigation",
   "us": true
  },
@@ -18917,42 +18908,6 @@
   "topic": "Libya boat incident investigation",
   "us": false
  },
- "lifeboat-davit-safety-guidelines": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-03T15:39:20+00:00",
-  "headlines": [
-   "The Missing Link in Lifeboat Safety"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:39:20+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
-   "published": "2026-12-03T13:49:38+00:00",
-   "title": "The Missing Link in Lifeboat Safety"
-  },
-  "link": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
-  "names": [
-   "Paul Watkins"
-  ],
-  "one_line": "A lack of standardized terminology and guidelines for davit suspension parts creates safety risks for lifeboats.",
-  "recent": [
-   {
-    "published": "2026-12-03T13:49:38+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "The Missing Link in Lifeboat Safety",
-  "topic": "Lifeboat safety standards and davit parts",
-  "us": false
- },
  "lifeboat-safety-standards": {
   "alerted": null,
   "big_sent": false,
@@ -23531,10 +23486,11 @@
   "first_seen": "2026-12-10T01:01:32+00:00",
   "headlines": [
    "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit",
-   "Court action filed to maintain Coast Guard helicopter operation at Newport"
+   "Court action filed to maintain Coast Guard helicopter operation at Newport",
+   "Coast Guard rescue helicopter to stay in Newport under agreement"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T03:36:27+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSG45M1lIeXIzOTVteW1samU3T3ZoSVpqU3dDSThBb1RLRVRINklWbzRmQUhjR2s4MWhHTXR4SlNsZjl1ajZHTld5cG5LbkZJbF9HbF9ldVUtMVNBbTA1WnR1QTJVenljbkFualdmY3lZdmhfU0FNTTlHTUR0S2hZNk9RUVBIVWlWQnczU1RleWtGX1NOQVZkM0k1cUVqYUxES1d2bXRIREEzdy1GZlBoQkQtdTIycTNIbmJvWkZnc3hKOTRsR0Q2STFBakhZaXNQQU5xdGRJeld1WUt4WXdYM3RsaGt6SlZpc1JWNElYZWQ?oc=5",
    "published": "2026-12-09T20:35:11+00:00",
@@ -23543,18 +23499,7 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamhsTUFqa2NHdEFYY3pTWlFmX2lwaTBuM2daWEQ3a2l5UmowMUs1NEk5R3dGSWNOTktsZkFNNGVCSGNlNTRyRkdCYm5EVHg4ZkM5bmRBZWprUVJ3SXZqQ3doeWI3cG1nT2p1SkctMnFFSk8wZUxTVktETTZXTWl5RHNFQUs2dzhhWU5WRmtjdVJGTXd5LW1kdjlibkNIMGhvQ2d1a2hDdjdRLVpPRVpZdlRHcw?oc=5",
   "names": [],
   "one_line": "A Coast Guard helicopter will remain stationed in Newport following an Oregon lawsuit.",
-  "recent": [
-   {
-    "published": "2026-12-09T19:25:09+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T20:35:11+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 35,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -25924,42 +25869,6 @@
   "title": "El Niño's low rainfall in Panama Canal affecting local port traffic",
   "topic": "Panama Canal water scarcity",
   "us": true
- },
- "panama-earthquake-december-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T15:39:20+00:00",
-  "brk_score": 25,
-  "eff": -36,
-  "first_seen": "2026-12-03T15:39:20+00:00",
-  "headlines": [
-   "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:39:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFJVb3NQaFdBc2RTOGJfRFZ1azFyai1yaWJBQ2hnV1VyaXBsMzVoMzZ5TVJ1UEtvTldoX2g1V2d3MFByLUliWk9FeDlZYXNLN25lbW5kU2pRZko2WTJZYzJDaE1HRU4tMXlkdzFPd2gtRGVHZU43dTRmZ1ItR3BOTExQYWphS2twQ1RrOHJQTzNhMVk5bzQ2WEw1RUJsbmpNczZNOU5NYUpHT2N4T2xSbXJWYjRlUGpZWWlDZVRheEhnYjJXV2wxZ2NTQQ?oc=5",
-   "published": "2026-12-03T11:15:52+00:00",
-   "title": "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFJVb3NQaFdBc2RTOGJfRFZ1azFyai1yaWJBQ2hnV1VyaXBsMzVoMzZ5TVJ1UEtvTldoX2g1V2d3MFByLUliWk9FeDlZYXNLN25lbW5kU2pRZko2WTJZYzJDaE1HRU4tMXlkdzFPd2gtRGVHZU43dTRmZ1ItR3BOTExQYWphS2twQ1RrOHJQTzNhMVk5bzQ2WEw1RUJsbmpNczZNOU5NYUpHT2N4T2xSbXJWYjRlUGpZWWlDZVRheEhnYjJXV2wxZ2NTQQ?oc=5",
-  "names": [],
-  "one_line": "A magnitude 7.7 earthquake hit Panama near Herrera province and shook Panama City.",
-  "recent": [
-   {
-    "published": "2026-12-03T11:15:52+00:00",
-    "source": "WKEF",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WKEF"
-  ],
-  "title": "7.7 magnitude quake hits Panama near Herrera province, shaking Panama City",
-  "topic": "Magnitude 7.7 earthquake hits Panama",
-  "us": false
  },
  "panerai-submersible-ice-dive": {
   "alerted": null,
@@ -36829,35 +36738,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T22:55:54+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_score": 40,
   "eff": 30,
   "first_seen": "2026-12-09T22:55:54+00:00",
   "headlines": [
-   "Venezuela Seizes Nearly 3.9 Tons of Cocaine in Caribbean Operation"
+   "Venezuela Seizes Nearly 3.9 Tons of Cocaine in Caribbean Operation",
+   "Venezuela reports its second major cocaine seizure in four days, totaling more than 5.1 tonnes"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T22:55:54+00:00",
+  "last_seen": "2026-12-10T16:12:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94U2QySGRWWTVXSklQOXdpdzhGRW1xblFaaVpaYWRtQTFwM21Rb2xTQm5sQ2xvM1RUTldVUEJSaE9rVW8tMi1kRzRvb3hKOGwtaTFLcTJ0RmUzNHJXSGI4aDVZZlo2RXF0NW9BbkVOZU5UVmM3RDdR?oc=5",
-   "published": "2026-12-09T22:28:25+00:00",
-   "title": "Venezuela Seizes Nearly 3.9 Tons of Cocaine in Caribbean Operation"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTEtdmlLblNUUDFKaHFydDRUNDBVNGs3T2d2Rnk4bUZWdGhIRk51V1ZRQm1fZjg4S1VabXB0VnViU3NheHlwYXhQX19PSjRIbTNPR1F3SFBwX2dHc0k2T3I0azJTNFNuWHZ5LVFqdENiQmM0SDQxcTVpaFNyX0ZidmN6SWxlZVJUZWpxd2ZLUmk2elZyWE42Yy1wQnNtX09heWJkRDR4RmlnWGZjR0tvcQ?oc=5",
+   "published": "2026-12-10T16:02:11+00:00",
+   "title": "Venezuela reports its second major cocaine seizure in four days, totaling more than 5.1 tonnes"
   },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94U2QySGRWWTVXSklQOXdpdzhGRW1xblFaaVpaYWRtQTFwM21Rb2xTQm5sQ2xvM1RUTldVUEJSaE9rVW8tMi1kRzRvb3hKOGwtaTFLcTJ0RmUzNHJXSGI4aDVZZlo2RXF0NW9BbkVOZU5UVmM3RDdR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTEtdmlLblNUUDFKaHFydDRUNDBVNGs3T2d2Rnk4bUZWdGhIRk51V1ZRQm1fZjg4S1VabXB0VnViU3NheHlwYXhQX19PSjRIbTNPR1F3SFBwX2dHc0k2T3I0azJTNFNuWHZ5LVFqdENiQmM0SDQxcTVpaFNyX0ZidmN6SWxlZVJUZWpxd2ZLUmk2elZyWE42Yy1wQnNtX09heWJkRDR4RmlnWGZjR0tvcQ?oc=5",
   "names": [],
-  "one_line": "Venezuelan authorities seized nearly 3.9 tons of cocaine during a Caribbean operation.",
+  "one_line": "Venezuela reported its second major cocaine seizure in four days, confiscating over 5.1 tonnes of narcotics.",
   "recent": [
    {
-    "published": "2026-12-09T22:28:25+00:00",
-    "source": "teleSUR English",
+    "published": "2026-12-10T16:02:11+00:00",
+    "source": "Latin Times",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
-   "teleSUR English"
+   "teleSUR English",
+   "Latin Times"
   ],
-  "title": "Venezuela Seizes Nearly 3.9 Tons of Cocaine in Caribbean Operation",
+  "title": "Venezuela reports its second major cocaine seizure in four days, totaling more than 5.1 tonnes",
   "topic": "Venezuelan Caribbean cocaine seizure",
   "us": false
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -158,6 +158,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings"
+  },
+  {
+   "conf": 100,
+   "reason": "German naval frigate withdrawal from UNIFIL mission in Lebanon conflict zone",
+   "title": "German Navy Withdraws from Beirut and UNIFIL"
+  },
+  {
+   "conf": 85,
+   "reason": "Speculation linking sunken historic Russian warship to modern North Korean military nuclear submarine program",
+   "title": "A Sunken Russian Ghost Ship May Hold the Secret to North Korea’s New Nuclear Submarine"
   }
  ],
  "items": [
@@ -1490,6 +1500,48 @@
    "story": "coast-guard-medevac-cruise-ship",
    "title": "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "newport-coast-guard-helicopter",
+   "title": "Coast Guard rescue helicopter to stay in Newport under agreement",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "crew-member-arrested-contraband",
+   "title": "Cruise Ship Crew Member Removed at Port Everglades After Cabin Search",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "clearwater-us19-fatal-crash",
+   "title": "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "venezuela-cocaine-seizure-caribbean",
+   "title": "Venezuela reports its second major cocaine seizure in four days, totaling more than 5.1 tonnes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "greer-fire-investigation",
+   "title": "A fire has flared up again at Adolf Hitler's Eagle's Nest retreat in southern Germany",
+   "us": false
   }
  ],
  "morning_sent": true,
