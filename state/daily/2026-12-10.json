@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -480,6 +480,41 @@
    "score": 88,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "1 rescued, 2 bodies recovered after boat capsizes off San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-era-law-yacht-death-lawsuit",
+   "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Electrical failure suspected in New Orleans cargo ship crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "osceola-county-fentanyl-arrests",
+   "title": "35 Arrested in Major Fentanyl Trafficking Investigation in Osceola County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wvlt-suspect-lighting-flammable-liquid",
+   "title": "Suspect seen lighting flammable liquid trying to escape arrest in deputy bodycam video",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
    "us": true
   }
  ],
