@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -972,6 +972,13 @@
    "score": 75,
    "story": "ntsb-tanker-steering-failure-cruise-ship",
    "title": "NTSB Details Frantic Efforts to Stop Tanker From Hitting River Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "greer-fire-investigation",
+   "title": "What caused the Greer Fire? Investigators reveal the answer",
    "us": true
   }
  ],
