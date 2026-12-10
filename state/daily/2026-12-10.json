@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -24,6 +24,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Drifting sea drones put Mediterranean shipping at risk, security firm warns"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pentagon Estimates Cost of Iran War & Blockade at $47 Billion"
+  },
+  {
+   "conf": 100,
+   "reason": "Civil War ironclad warship sunk by a mine in 1862",
+   "title": "Mississippi’s Vicksburg Park Displays the USS Cairo, an Ironclad Sunk by a Mine in 1862 and Raised in 1964"
+  },
+  {
+   "conf": 90,
+   "reason": "Pirate attack on bulk carrier off Yemen in the Red Sea / Gulf of Aden conflict zone",
+   "title": "Pirates Open Fire on Bulk Carrier Manta Merve off Yemen"
   }
  ],
  "items": [
