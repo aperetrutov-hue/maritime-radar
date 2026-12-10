@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -835,6 +835,62 @@
    "story": "chinese-yard-ethane-ethylene-carrier",
    "title": "Chinese yard names 48,500cbm ethane and ethylene carrier",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "students-surprise-local-news",
+   "title": "Students get a big surprise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "canada-orca-distance-limit",
+   "title": "Distance limit between boats and endangered orcas is now permanent",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "jonbenet-ramsey-evidence-retest",
+   "title": "Boulder Police Retest Evidence in JonBenet Ramsey Case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "chinese-haiyan-wig-craft",
+   "title": "New unmanned WIG craft introduced in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "panerai-submersible-watch-test",
+   "title": "Panerai puts the Submersible PAM01595 to the test beneath the frozen lakes of Canada",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "radiologist-bleach-iv-warrant",
+   "title": "Radiologist Mixes Bleach Into Patient IVs, Weeps and Apologizes After Warrant Hearing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "maasvlakte-hydrogen-pipeline-fire",
+   "title": "Police investigate possible arson after Maasvlakte hydrogen pipeline fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "Ferry damaged in collision with tug and barge off Staten Island, New York",
+   "us": true
   }
  ],
  "morning_sent": true,
