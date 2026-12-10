@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -566,6 +566,55 @@
    "story": "new-orleans-harbor-boat-capsizing",
    "title": "U.S. Coast Guard responds to capsizing of passenger vessel in New Orleans [Image 10 of 10]",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "kaufman-county-plane-crash",
+   "title": "Family mourns victim killed in Kaufman County plane crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "metrolink-train-pedestrian-strike",
+   "title": "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shanghai-xingtong-wanbang-chemical-tanker",
+   "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Coast Guard suspends search for missing boater after San Francisco boat capsize",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "namyoung-ho-1970-sinking",
+   "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho",
+   "us": false
   }
  ],
  "morning_sent": false,

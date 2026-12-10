@@ -18453,25 +18453,20 @@
   "eff": 17,
   "first_seen": "2026-12-08T11:05:02+00:00",
   "headlines": [
-   "2 men identified as victims of Kaufman County plane crash"
+   "2 men identified as victims of Kaufman County plane crash",
+   "Family mourns victim killed in Kaufman County plane crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T11:05:02+00:00",
+  "last_seen": "2026-12-10T06:11:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQl9lN0hoUkJNUWNkcm1tT1g4Y3BOdTk3Vk5LRU0wdUR2TldkekpqTXBYZFdnckFfeHFqRFJmZkhpUjBTVmJQblNoa01QYkd6cGxJRHVPREttemlYTEx4aU1zanVZekppbnZKVVJ3N3dHVksySTl6dF85aVhRb1hCd2ZhTmxGZ19Ha3huVDAxbTBHeTZKZVNSaTdiX2ZOa2k1VENXdVR6QWI3WE1yR1dCZW1nZHNMTUhxVVBpbkhNbnQwV2tWcEVXdWZHRQ?oc=5",
-   "published": "2026-12-08T04:24:27+00:00",
-   "title": "2 men identified as victims of Kaufman County plane crash"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHBvTFNLR0FmY2VPQS16ZnpjNDVnX3VpVEJObXh2eWUzVVc0Q2pkZFFzWHNZYTZMaHVxMTBNYUw1bUQzVkhmRzZUYUxseHo4ektqRVY1ZVBESS1XRlJ5UG9sMFhoZmpmbVhyZU1LTHg0dlFlRXdSbmJMYlFKTmlISVcwX1pnelVnWnlGbklUMF8yekdUcjhkZ242dlFhaHZlRE5fRTdwZHRiVk05c3c?oc=5",
+   "published": "2026-12-09T07:32:39+00:00",
+   "title": "Family mourns victim killed in Kaufman County plane crash"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQl9lN0hoUkJNUWNkcm1tT1g4Y3BOdTk3Vk5LRU0wdUR2TldkekpqTXBYZFdnckFfeHFqRFJmZkhpUjBTVmJQblNoa01QYkd6cGxJRHVPREttemlYTEx4aU1zanVZekppbnZKVVJ3N3dHVksySTl6dF85aVhRb1hCd2ZhTmxGZ19Ha3huVDAxbTBHeTZKZVNSaTdiX2ZOa2k1VENXdVR6QWI3WE1yR1dCZW1nZHNMTUhxVVBpbkhNbnQwV2tWcEVXdWZHRQ?oc=5",
   "names": [],
   "one_line": "Two men were identified as victims of a plane crash in Kaufman County.",
-  "recent": [
-   {
-    "published": "2026-12-08T04:24:27+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -21490,6 +21485,33 @@
   "topic": "Methuen home gas explosion",
   "us": true
  },
+ "metrolink-train-pedestrian-strike": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-10T06:11:20+00:00",
+  "headlines": [
+   "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T06:11:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVBrbVVYS2kwbUVxOEU4Qmg3eVlvZkp5M1RFTEZRN3B4YnRWNnRTVzR4WU9saVctSFNXY1Z0UldJZVZwcEE3TzlrNTRWWlNrNEd3RjZWcTVIT0xsMW9aWVUwTVh3VGt0U1pQV0dvQ1V0VGt4YVljRWZQTV94QU96enBST0ZJWUxORHFScDM2M1dtUXN1ZVk4M3FpMzA3ekg0R3VkcWhaZUNEdkU?oc=5",
+   "published": "2026-12-09T16:36:00+00:00",
+   "title": "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVBrbVVYS2kwbUVxOEU4Qmg3eVlvZkp5M1RFTEZRN3B4YnRWNnRTVzR4WU9saVctSFNXY1Z0UldJZVZwcEE3TzlrNTRWWlNrNEd3RjZWcTVIT0xsMW9aWVUwTVh3VGt0U1pQV0dvQ1V0VGt4YVljRWZQTV94QU96enBST0ZJWUxORHFScDM2M1dtUXN1ZVk4M3FpMzA3ekg0R3VkcWhaZUNEdkU?oc=5",
+  "names": [],
+  "one_line": "A Metrolink train strikes and kills two pedestrians.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians",
+  "topic": "Metrolink train pedestrian strike",
+  "us": true
+ },
  "mh370-search-resumes": {
   "alerted": null,
   "big_sent": false,
@@ -22065,20 +22087,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
    "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
    "NTSB examines electrical component in investigation of Mississippi River tanker crash",
-   "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says"
+   "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says",
+   "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T04:05:26+00:00",
+  "last_seen": "2026-12-10T06:11:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWk4b1ZOUm5aQ0F1V2ZJVlU4dFRrZjhwNEdWbWFrV3AtcFlTSEhVYzVnVGRsQ01kemoyZ2ctZHJINDVJZGFERkJxMi1VWmw0Y3d6dUlrZ01TRFJGM0V0ZXpsWkp3dDZtTTJYaXM1MUxSa2pacEdCdzNLRWdLTDYzTGpGNU9WTmlSUkRkTmk1b0xETU1hN3V2OE1oeDl2MmFCaG5fY0FaYVp3MnVMWUJjU0hqZ2fSAcgBQVVfeXFMUHR2T0JQQ0FGNmtBSDZwNTlnR0hqR0JpQTR5c05QTGN4T25JQzlqVGVGM0Ywa3htcUJ1LVFRZDM0Z2J0NG9sSWd3T2VxdGtyNzRBaDVwRVp5RlRiUjRWX1Bqd1U4UExnbm1TMGo3UHJBLUJWTHJGNXFjZXVlS1ROWUR6YXRYWmZZNnVmbUNBNEJVRXBfNzE2WnJ1bVRwd1Uza3Q4Tm0tN1lQbncxSU9KT2s4R0ZJRXd2UzZVWVFmNnZDV0hNQ0Q5d3I?oc=5",
-   "published": "2026-12-10T03:35:00+00:00",
-   "title": "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWFvV1lzUnduN181aGZPWVJWQWNsa0hjNHh3R2V3VEt5SncxWEdTamNkUmR5VUgzQlhTS1VOOVVXOHF5bzJYMVBjT1kzbnBWOE1GdjQ4c2sta01rM0VtWDZDUGE4XzV0c2RkbERfQ05iU3FVdzRwTGhMZ0lWUWczWExWcndnVWlvMDRqS3dwSWhhZ9IBnwFBVV95cUxQRWI2NzVxVnR2bTVZMkdRZXdkSTlMR2VaaXFTVlM1SXk1MXRxZzBTWWRWejBacS1keW43ak5YWnh0eHpMMjZMUHpKQzlheWJ5VUJMam82U01Sa3FwTS10ZTJTczVHT2pQV0J4dWxaUS12eUwwWDJSSWJvSVVlZUtiMDB6N0w0NDFSdVJEMVU2TGhsUW45V0NiS1ZTNkd2TWs?oc=5",
+   "published": "2026-12-10T05:22:39+00:00",
+   "title": "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22096,16 +22118,6 @@
    {
     "published": "2026-12-09T19:49:48+00:00",
     "source": "Baltimore Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T17:21:00+00:00",
-    "source": "NOLA.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T17:21:00+00:00",
-    "source": "NOLA.com",
     "trade": false
    },
    {
@@ -22149,11 +22161,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-09T17:39:07+00:00",
-    "source": "The Shreveport-Bossier City Advocate",
-    "trade": false
-   },
-   {
     "published": "2026-12-10T00:14:15+00:00",
     "source": "wwltv.com",
     "trade": false
@@ -22186,6 +22193,11 @@
    {
     "published": "2026-12-10T03:35:00+00:00",
     "source": "Fox 10 News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T05:22:39+00:00",
+    "source": "Baird Maritime",
     "trade": false
    }
   ],
@@ -22225,7 +22237,8 @@
    "KTBS 3",
    "CBS News",
    "NewsBreak: Local News & Alerts",
-   "Fox 10 News"
+   "Fox 10 News",
+   "Baird Maritime"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -23749,6 +23762,39 @@
   ],
   "title": "Namo Yamuna cruise is northeast Delhi’s new hangout—Titanic poses, Punjabi beats, 400 AQI",
   "topic": "Namo Yamuna cruise hangout",
+  "us": false
+ },
+ "namyoung-ho-1970-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T06:11:20+00:00",
+  "headlines": [
+   "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T06:11:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkdBUTV3NFd6ZjNzSXRNYk1tMlRZM1ZOTjFBTzdoZHM3MDBnNThOZDk0WEl4akRuZzNIVzA0MW83aGhBbnRKS3NSWnRvMUNTbzRzYzhoRUJlY2x1MlhlZXJJR25VbTdIWE0wOE5kYnJ1OW50RGNvbmFfTHJYbERKd1FqaVpBWEt2YlZCZHUyLVBDX1dJWUV4ekJOYkxBN3RUV1NWLVBFOTNvYmd6bFFiUl9wWnp3dUc3M2RvLS02T3pOcGpZdWdqc0hmSko1eVlrb19hcXhtR0FVaXRtSGNCYkhXSWYtT1RmbTU4?oc=5",
+   "published": "2026-12-10T05:52:03+00:00",
+   "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkdBUTV3NFd6ZjNzSXRNYk1tMlRZM1ZOTjFBTzdoZHM3MDBnNThOZDk0WEl4akRuZzNIVzA0MW83aGhBbnRKS3NSWnRvMUNTbzRzYzhoRUJlY2x1MlhlZXJJR25VbTdIWE0wOE5kYnJ1OW50RGNvbmFfTHJYbERKd1FqaVpBWEt2YlZCZHUyLVBDX1dJWUV4ekJOYkxBN3RUV1NWLVBFOTNvYmd6bFFiUl9wWnp3dUc3M2RvLS02T3pOcGpZdWdqc0hmSko1eVlrb19hcXhtR0FVaXRtSGNCYkhXSWYtT1RmbTU4?oc=5",
+  "names": [],
+  "one_line": "A new documentary sheds light on the historical 1970 sinking of the ferry Namyoung-ho.",
+  "recent": [
+   {
+    "published": "2026-12-10T05:52:03+00:00",
+    "source": "SBS Star",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "SBS Star"
+  ],
+  "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho",
+  "topic": "Namyoung-ho 1970 sinking documentary",
   "us": false
  },
  "national-christmas-tree-lighting-2026": {
@@ -30328,19 +30374,19 @@
   "brk_score": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "1 rescued, 3 missing after boat capsizes off San Francisco",
-   "3 boaters missing after boat capsizes near Golden Gate Bridge",
    "3 missing after boat capsizes off San Francisco coast: Coast Guard",
    "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast",
    "1 person still missing, 2 others dead after boat capsized near SF's Lands End: Coast Guard",
-   "1 rescued, 2 bodies recovered after boat capsizes off San Francisco"
+   "1 rescued, 2 bodies recovered after boat capsizes off San Francisco",
+   "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
+   "Coast Guard suspends search for missing boater after San Francisco boat capsize"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-10T04:05:26+00:00",
+  "last_seen": "2026-12-10T06:11:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMURUTjFVNmZSV0lRVlJJTGVIYjNCMndYamRqSHZpSDZpMm0wMDR6aEJ3US1UT0djS0xPYUxMb3FGV2txY2E2TU9lQ1N1WTNENDNOVVE1V1RXUzdQblBMMm5YaTVkTDQtOGFkV1pFWnJMVE1LNk5jRlhBR055Vk1YZW1QelBPaG9SNkVmUnptcjFxSU1nU3NPd1NGM0tDSUVTWFpWMlgzMEVGeHZKRVV6X3BJVmlLdEE?oc=5",
-   "published": "2026-12-09T22:57:04+00:00",
-   "title": "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2hmbUZYMFBUb3VlX2ZOY0FmQy15bTlGWEZ2X0tsZUt4elIzQkcxSHdjbDdlRThmMG52a1hXb0FLdzNWcUYza0F5ei1wd09INFAtOXphWU5uVGgxbHdjbExvakVfSGZhTjdoalhHYXB6dVJaR29ZZk9SMjVFV25PSTYxcFFwWlE?oc=5",
+   "published": "2026-12-10T05:33:36+00:00",
+   "title": "Coast Guard suspends search for missing boater after San Francisco boat capsize"
   },
   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMUQ2b2pfcTZ4dThuenRKQ21qZmtOTjlFTEJucDd5QmkwVmVHMUVxektrRmxlMTRFbDR6WlBqOWtaNDBVa0lyUDhlTEdZeTc2bnJ0dGJkZDU2Z1E0Qmd5VV9zT1RZLUdWZTZZMXpnMlhnbWFYRnZDUXBqc180azRMVDdRTUVTTUtQMHlxNkk2dHlDMzdTcUU0T1l6bkxMemR2V0d0SE1VODJLQTUyUzFkeWktN1dCcy1sd1R0aElmdWkzc2NjbDBCTXQ1TlNOWVBock1DNExhU0x6SlJFQWM5M2dKX1NNeWI0M21MdUNGU3JManlyV3phbFZOaldsZG8?oc=5",
   "names": [],
@@ -30365,6 +30411,16 @@
     "published": "2026-12-09T19:44:43+00:00",
     "source": "NBC Bay Area",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T05:02:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T05:33:36+00:00",
+    "source": "San Francisco Chronicle",
+    "trade": false
    }
   ],
   "score": 90,
@@ -30377,7 +30433,9 @@
    "ABC10",
    "NBC Bay Area",
    "upi",
-   "KQED"
+   "KQED",
+   "NewsBreak: Local News & Alerts",
+   "San Francisco Chronicle"
   ],
   "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
   "topic": "San Francisco boat capsizes",
@@ -31032,6 +31090,39 @@
   "title": "Maiden season: Seven Seas Prestige",
   "topic": "Seven Seas Prestige maiden season",
   "us": true
+ },
+ "shanghai-xingtong-wanbang-chemical-tanker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T06:11:20+00:00",
+  "headlines": [
+   "Shanghai Xingtong Wanbang takes delivery of new chemical tanker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T06:11:20+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/long-da-07-bareboat-charter",
+   "published": "2026-12-10T05:51:53+00:00",
+   "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/long-da-07-bareboat-charter",
+  "names": [],
+  "one_line": "Shanghai Xingtong Wanbang takes delivery of a new chemical tanker adding cargo capacity.",
+  "recent": [
+   {
+    "published": "2026-12-10T05:51:53+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker",
+  "topic": "New chemical tanker delivery",
+  "us": false
  },
  "sharjah-police-al-seeb-submersible": {
   "alerted": null,
