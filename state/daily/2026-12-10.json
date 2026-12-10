@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 83,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-10T10:13:09+00:00",
    "title": "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
    "topic": "Kairos tanker grounding Sozopol"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2h3WUkxdUFIcC1vSm80LU1yNFNaaG1uMl9VOGFvbnR1ZTFDSzlPVjQ3SU1TTGMzZ0xEVUtZNnJTMzFPQUo0dUFEMEFOQ1l2UFFtN3NSVnhzRVM0ZExQWFZyeEM1MWVMQ2FZTzBCeHVleHp2V1RvVVRlaDhfM2JORTNSdGc4dw?oc=5",
+   "story": "san-francisco-boat-capsizes",
+   "time": "2026-12-10T19:16:42+00:00",
+   "title": "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
+   "topic": "San Francisco boat capsizes"
   }
  ],
  "blocked": [
@@ -1863,6 +1870,27 @@
    "score": 10,
    "story": "riverside-fire-water-rescue",
    "title": "Riverside Fire Department to Expand Water Rescue Capabilities with Help From WCRF",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "margaritaville-liner-belfast-refit",
+   "title": "Cheers to Margaritaville, the 103,000 tonne liner getting Belfast shipyard refit",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "NTSB Calls for Stronger Bird-Strike Standards Following Hudson River Helicopter Crash",
    "us": true
   }
  ],
