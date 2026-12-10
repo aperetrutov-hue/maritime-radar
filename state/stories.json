@@ -5026,21 +5026,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 223,
+    "hours": 224,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152324
+    "views": 152325
    },
    {
     "channel": "Embrace Today",
-    "hours": 150,
+    "hours": 151,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.9,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 72122
+    "views": 72287
    }
   ]
  },
@@ -8427,12 +8427,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 143,
+    "hours": 144,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 172198
+    "views": 172357
    }
   ]
  },
@@ -8684,6 +8684,39 @@
   "title": "\"Prisoner on a cruise ship in Brazil, freed after a month\"",
   "topic": "Passenger freed on cruise ship",
   "us": false
+ },
+ "cruise-passenger-missing-generic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T20:14:44+00:00",
+  "headlines": [
+   "Cruise Ship Passenger Goes Missing, Echoing Previous Cases"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T20:14:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUhDRkVqV01OVjZzVG1lRFk4M3lYWmRtMlBNNkZZM1gzXzJHUi1lZ3A5RE5JZ3pjRXY2X2hWU1FSa1NfRjhlcEQxQTJ1eDgxRHhrQTZWdW5NUDBMUmN5Q1l2c2xNdlhUaE9HcV94ZkFoYXZORWp5d1FkSlVPdGRrSHNiUnctWkNXZHRzWXBKdEF4Z0pGV0E?oc=5",
+   "published": "2026-12-10T20:08:00+00:00",
+   "title": "Cruise Ship Passenger Goes Missing, Echoing Previous Cases"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUhDRkVqV01OVjZzVG1lRFk4M3lYWmRtMlBNNkZZM1gzXzJHUi1lZ3A5RE5JZ3pjRXY2X2hWU1FSa1NfRjhlcEQxQTJ1eDgxRHhrQTZWdW5NUDBMUmN5Q1l2c2xNdlhUaE9HcV94ZkFoYXZORWp5d1FkSlVPdGRrSHNiUnctWkNXZHRzWXBKdEF4Z0pGV0E?oc=5",
+  "names": [],
+  "one_line": "A cruise ship passenger has gone missing at sea, drawing attention to ongoing safety concerns.",
+  "recent": [
+   {
+    "published": "2026-12-10T20:08:00+00:00",
+    "source": "Newsweek",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Newsweek"
+  ],
+  "title": "Cruise Ship Passenger Goes Missing, Echoing Previous Cases",
+  "topic": "Cruise passenger missing case",
+  "us": true
  },
  "cruise-sailings-announcements-2027": {
   "alerted": null,
@@ -16908,49 +16941,6 @@
   "topic": "Japan combat support USV launch",
   "us": false
  },
- "jersey-shore-uscg-helicopter-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T20:11:58+00:00",
-  "brk_score": 60,
-  "eff": 1,
-  "first_seen": "2026-12-03T15:20:15+00:00",
-  "headlines": [
-   "4 a.m. mayday call sparks Coast Guard helicopter rescue off Jersey Shore",
-   "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T20:11:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG1iT0RtRjZlb3FmbDZ0ZmstWDRUX2RiM1NVSGFsdDczZXh6SGFZUzk3X1VjWkw4cFdKekY3ZVVPV1ZrUlRISUpEQ3Eyc1oxMlBuaW84YjhlLWJ0V2pKMlVNSDg5WHRweDhMMmFXdl95cjVQbUpZYkRmb0lKMnhYWGRHa1BlcEdlOUpaRVhZa0tsUkl3dUZuMHhNOFkwN002Z01EblllWUJFcXBFMWxJbFRR?oc=5",
-   "published": "2026-12-03T19:59:31+00:00",
-   "title": "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG1iT0RtRjZlb3FmbDZ0ZmstWDRUX2RiM1NVSGFsdDczZXh6SGFZUzk3X1VjWkw4cFdKekY3ZVVPV1ZrUlRISUpEQ3Eyc1oxMlBuaW84YjhlLWJ0V2pKMlVNSDg5WHRweDhMMmFXdl95cjVQbUpZYkRmb0lKMnhYWGRHa1BlcEdlOUpaRVhZa0tsUkl3dUZuMHhNOFkwN002Z01EblllWUJFcXBFMWxJbFRR?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard rescues three people after a 40-foot fishing boat floods off the Charleston coast.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:09:00+00:00",
-    "source": "NJ.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T19:59:31+00:00",
-    "source": "WCIV",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "NJ.com",
-   "WCIV"
-  ],
-  "title": "Coast Guard rescues three after 40-foot fishing boat floods off Charleston coast",
-  "topic": "Coast Guard helicopter rescue",
-  "us": true
- },
  "jhalari-jatoi-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -22709,40 +22699,6 @@
   ],
   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
   "topic": "Nebraska quarantine unit hantavirus",
-  "us": true
- },
- "neil-diamond-musical-miami": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-03T20:11:58+00:00",
-  "headlines": [
-   "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T20:11:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWIyRzBpLVNJWENMdnpFYjF1amlTWk9ZWkdOeDNmVXFWcVpvM2lsaXBaSXF4VmRBeXZPTnJ6SUVxQmIyZ0p3TEhsY0RGSk5keG1wMXpqaG5FR1h5MUNRLWlxbF9abHcwT0NRdlF4TVFvSEtGcXpRenozOHRkQ3VodnR5VEg0dkFJRmV4NVZSdnJLR2dyUXpnSEVaYnVRTzJYeFFJTDYyWTFzQQ?oc=5",
-   "published": "2026-12-03T13:47:00+00:00",
-   "title": "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWIyRzBpLVNJWENMdnpFYjF1amlTWk9ZWkdOeDNmVXFWcVpvM2lsaXBaSXF4VmRBeXZPTnJ6SUVxQmIyZ0p3TEhsY0RGSk5keG1wMXpqaG5FR1h5MUNRLWlxbF9abHcwT0NRdlF4TVFvSEtGcXpRenozOHRkQ3VodnR5VEg0dkFJRmV4NVZSdnJLR2dyUXpnSEVaYnVRTzJYeFFJTDYyWTFzQQ?oc=5",
-  "names": [],
-  "one_line": "The Neil Diamond musical 'A Beautiful Noise' brings its production to Miami.",
-  "recent": [
-   {
-    "published": "2026-12-03T13:47:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Neil Diamond musical “A Beautiful Noise” brings legendary hits to Miami",
-  "topic": "Musical theatre performance",
   "us": true
  },
  "neversoft-caps-rib-industry": {
@@ -31535,12 +31491,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 69,
+    "hours": 70,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.2,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 111444
+    "views": 111809
    }
   ]
  },
@@ -33557,12 +33513,12 @@
   "yt": [
    {
     "channel": "Waterline Stories",
-    "hours": 220,
+    "hours": 221,
     "id": "qbm_7tXwpf4",
     "published": "2026-12-01T15:00:16+00:00",
     "ratio": 2.9,
     "title": "Grave Robbing Titanic's $4.7 Billion Corpse",
-    "views": 205339
+    "views": 205511
    }
   ]
  },
@@ -35705,12 +35661,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 116,
+    "hours": 117,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.4,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 33737
+    "views": 33944
    }
   ]
  },
@@ -37565,12 +37521,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 205,
+    "hours": 206,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 2.9,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 32827
+    "views": 32963
    }
   ]
  },
@@ -37611,12 +37567,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 125,
+    "hours": 126,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 84302
+    "views": 84319
    }
   ]
  },
@@ -37645,12 +37601,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 126,
+    "hours": 127,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 8.3,
+    "ratio": 8.4,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 45984
+    "views": 46085
    }
   ]
  },
@@ -37676,12 +37632,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 29,
+    "hours": 30,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 93243
+    "views": 94895
    }
   ]
  },
@@ -37707,21 +37663,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
-    "ratio": 3.0,
+    "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 124946
+    "views": 125594
    },
    {
     "channel": "Unreal Zone",
-    "hours": 101,
+    "hours": 102,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 33686
+    "views": 33770
    }
   ]
  },
@@ -37762,30 +37718,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 221,
+    "hours": 222,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 142247
+    "views": 142374
    },
    {
     "channel": "Unreal Zone",
-    "hours": 173,
+    "hours": 174,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 67079
+    "views": 67011
    },
    {
     "channel": "Unreal Zone",
-    "hours": 148,
+    "hours": 149,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 45877
+    "views": 46014
    }
   ]
  },
@@ -37811,12 +37767,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 193,
+    "hours": 194,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.5,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 276737
+    "views": 277057
    }
   ]
  },
