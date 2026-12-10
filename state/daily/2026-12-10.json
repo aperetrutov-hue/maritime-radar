@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -806,6 +806,34 @@
    "score": 20,
    "story": "bourbon-surfer-341-crewboat",
    "title": "VESSEL REVIEW | Surfer 341 – Bourbon's new 60-passenger crewboat enters service off Angola",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "airbus-training-centre-belfast",
+   "title": "Airbus opens in-house training centre at Belfast A220 wing site",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hyundai-glovis-10800ceu-pctc",
+   "title": "Construction begins on 10,800CEU dual-fuel PCTC for Hyundai Glovis",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Details Tanker Steering Failure Before Cruise Ship Sinking",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chinese-yard-ethane-ethylene-carrier",
+   "title": "Chinese yard names 48,500cbm ethane and ethylene carrier",
    "us": false
   }
  ],
