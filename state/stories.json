@@ -8005,6 +8005,39 @@
   "topic": "Whale and shark encounter",
   "us": false
  },
+ "copenhagen-lynetteholmen-breakwater": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T18:57:14+00:00",
+  "headlines": [
+   "Perimeter breakwater completed for Copenhagen's Lynetteholmen peninsula"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:57:14+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/lynetteholmen-perimeter-breakwater-completion",
+   "published": "2026-12-10T18:02:25+00:00",
+   "title": "Perimeter breakwater completed for Copenhagen's Lynetteholmen peninsula"
+  },
+  "link": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/lynetteholmen-perimeter-breakwater-completion",
+  "names": [],
+  "one_line": "The perimeter breakwater for Copenhagen's Lynetteholmen peninsula has been completed using extensive dredging and sand delivery.",
+  "recent": [
+   {
+    "published": "2026-12-10T18:02:25+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Perimeter breakwater completed for Copenhagen's Lynetteholmen peninsula",
+  "topic": "Copenhagen Lynetteholmen breakwater completed",
+  "us": false
+ },
  "corazul-brazilian-cruise-season-cancelled": {
   "alerted": null,
   "big_sent": false,
@@ -27976,6 +28009,39 @@
   "title": "Riverhurst Ferry's season extended due to warm weather",
   "topic": "Riverhurst Ferry season extension",
   "us": false
+ },
+ "riverside-fire-water-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T18:57:14+00:00",
+  "headlines": [
+   "Riverside Fire Department to Expand Water Rescue Capabilities with Help From WCRF"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:57:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcG96OWJiMjRadXN1UDhyVExQbEU1ZUZZdmJIUVIwUXFPMS01QzV0b2d1Zm0ySjlhZ09zUTY3ZG1ibjhNaVJVUW10SHNvS1ZmS1RFdld5cGJfOWtndkxMNko0YTRlbjRVN2NsM1VaeGFCdTQ1RnFvZS1HcGYxcEhvTmJqbE5vZHo4eWh2OERzaEFCV1VYMWdBV25QM1g4RHMzYmZPZUFudmQ2aDNHcFhrb1pZVFN0a0lyVDh3?oc=5",
+   "published": "2026-12-10T12:44:47+00:00",
+   "title": "Riverside Fire Department to Expand Water Rescue Capabilities with Help From WCRF"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcG96OWJiMjRadXN1UDhyVExQbEU1ZUZZdmJIUVIwUXFPMS01QzV0b2d1Zm0ySjlhZ09zUTY3ZG1ibjhNaVJVUW10SHNvS1ZmS1RFdld5cGJfOWtndkxMNko0YTRlbjRVN2NsM1VaeGFCdTQ1RnFvZS1HcGYxcEhvTmJqbE5vZHo4eWh2OERzaEFCV1VYMWdBV25QM1g4RHMzYmZPZUFudmQ2aDNHcFhrb1pZVFN0a0lyVDh3?oc=5",
+  "names": [],
+  "one_line": "The Riverside Fire Department is expanding its water rescue capabilities with assistance from WCRF.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:44:47+00:00",
+    "source": "KCII Radio Washington, Iowa",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "KCII Radio Washington, Iowa"
+  ],
+  "title": "Riverside Fire Department to Expand Water Rescue Capabilities with Help From WCRF",
+  "topic": "Riverside water rescue expansion",
+  "us": true
  },
  "riviera-maya-cyclist-motorcycle-collision": {
   "alerted": null,
