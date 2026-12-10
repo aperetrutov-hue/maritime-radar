@@ -14530,39 +14530,29 @@
   "alerted": "2026-12-09T06:36:32+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T00:22:52+00:00",
+  "brk_at": "2026-12-10T03:36:27+00:00",
   "brk_score": 95,
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "SF: Update: 1 Rescued, 3 Missing After Boat Capsizes, Boat Not Yet Located",
    "Search launched for three missing boaters west of Golden Gate Bridge",
    "3 boaters missing after capsizing near Golden Gate",
    "3 boaters missing after capsizing west of Golden Gate Bridge",
    "3 people still missing as capsized boat is recovered under Golden Gate Bridge",
-   "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge"
+   "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge",
+   "Coast Guard suspends search for missing boater west of Golden Gate Bridge"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-10T00:22:52+00:00",
+  "last_seen": "2026-12-10T03:36:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2hmbUZYMFBUb3VlX2ZOY0FmQy15bTlGWEZ2X0tsZUt4elIzQkcxSHdjbDdlRThmMG52a1hXb0FLdzNWcUYza0F5ei1wd09INFAtOXphWU5uVGgxbHdjbExvakVfSGZhTjdoalhHYXB6dVJaR29ZZk9SMjVFV25PSTYxcFFwWlE?oc=5",
-   "published": "2026-12-10T00:08:56+00:00",
-   "title": "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
+   "published": "2026-12-10T03:34:19+00:00",
+   "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
   "one_line": "Three people are missing after a boat capsized off the San Francisco coast near the Golden Gate Bridge.",
   "recent": [
-   {
-    "published": "2026-12-09T15:18:13+00:00",
-    "source": "The San Francisco Standard",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T15:18:13+00:00",
-    "source": "The San Francisco Standard",
-    "trade": false
-   },
    {
     "published": "2026-12-09T23:14:06+00:00",
     "source": "San Francisco Chronicle",
@@ -14571,6 +14561,11 @@
    {
     "published": "2026-12-10T00:08:56+00:00",
     "source": "San Francisco Chronicle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T03:34:19+00:00",
+    "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
   ],
@@ -14581,7 +14576,8 @@
    "SFGATE",
    "upi",
    "The San Francisco Standard",
-   "San Francisco Chronicle"
+   "San Francisco Chronicle",
+   "United States Coast Guard News (.mil)"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -24247,14 +24243,15 @@
   "breaking": false,
   "first_seen": "2026-12-10T01:01:32+00:00",
   "headlines": [
-   "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit"
+   "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit",
+   "Court action filed to maintain Coast Guard helicopter operation at Newport"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T01:01:32+00:00",
+  "last_seen": "2026-12-10T03:36:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamhsTUFqa2NHdEFYY3pTWlFmX2lwaTBuM2daWEQ3a2l5UmowMUs1NEk5R3dGSWNOTktsZkFNNGVCSGNlNTRyRkdCYm5EVHg4ZkM5bmRBZWprUVJ3SXZqQ3doeWI3cG1nT2p1SkctMnFFSk8wZUxTVktETTZXTWl5RHNFQUs2dzhhWU5WRmtjdVJGTXd5LW1kdjlibkNIMGhvQ2d1a2hDdjdRLVpPRVpZdlRHcw?oc=5",
-   "published": "2026-12-09T19:25:09+00:00",
-   "title": "Coast Guard Helicopter to Remain in Newport Following Oregon Lawsuit"
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSG45M1lIeXIzOTVteW1samU3T3ZoSVpqU3dDSThBb1RLRVRINklWbzRmQUhjR2s4MWhHTXR4SlNsZjl1ajZHTld5cG5LbkZJbF9HbF9ldVUtMVNBbTA1WnR1QTJVenljbkFualdmY3lZdmhfU0FNTTlHTUR0S2hZNk9RUVBIVWlWQnczU1RleWtGX1NOQVZkM0k1cUVqYUxES1d2bXRIREEzdy1GZlBoQkQtdTIycTNIbmJvWkZnc3hKOTRsR0Q2STFBakhZaXNQQU5xdGRJeld1WUt4WXdYM3RsaGt6SlZpc1JWNElYZWQ?oc=5",
+   "published": "2026-12-09T20:35:11+00:00",
+   "title": "Court action filed to maintain Coast Guard helicopter operation at Newport"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamhsTUFqa2NHdEFYY3pTWlFmX2lwaTBuM2daWEQ3a2l5UmowMUs1NEk5R3dGSWNOTktsZkFNNGVCSGNlNTRyRkdCYm5EVHg4ZkM5bmRBZWprUVJ3SXZqQ3doeWI3cG1nT2p1SkctMnFFSk8wZUxTVktETTZXTWl5RHNFQUs2dzhhWU5WRmtjdVJGTXd5LW1kdjlibkNIMGhvQ2d1a2hDdjdRLVpPRVpZdlRHcw?oc=5",
   "names": [],
@@ -24262,6 +24259,11 @@
   "recent": [
    {
     "published": "2026-12-09T19:25:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-09T20:35:11+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }

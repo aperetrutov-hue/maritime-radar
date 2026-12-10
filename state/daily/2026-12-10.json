@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -452,6 +452,20 @@
    "score": 25,
    "story": "rare-sea-predators-california-coast",
    "title": "Horde of rare sea predators spotted off California coast as El Niño brings unusual wildlife",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "newport-coast-guard-helicopter",
+   "title": "Court action filed to maintain Coast Guard helicopter operation at Newport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
    "us": true
   }
  ],
