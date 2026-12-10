@@ -8647,40 +8647,6 @@
   "topic": "Corazul cancels cruise season",
   "us": false
  },
- "cork-restaurant-closure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-03T09:39:45+00:00",
-  "headlines": [
-   "A Popular Cork Restaurant To Close After 15 Years In Business"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T09:39:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUI3U01pWU4yV0x1ZUZCdWVIWmRYc3lXZXZiUmZjaHctWUhUM2s1ckxCeENRYkl4aWlyd1FRdzI4NjluRm52a3RCbkNaMV8zSnpSXzN3UEg2XzFOay1KcmFKWnByVEZGN05GYlh5Vko5OTl5a1ZjblRXZmRFWHkwbnJObjRWYXcyb0E?oc=5",
-   "published": "2026-12-03T09:20:47+00:00",
-   "title": "A Popular Cork Restaurant To Close After 15 Years In Business"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUI3U01pWU4yV0x1ZUZCdWVIWmRYc3lXZXZiUmZjaHctWUhUM2s1ckxCeENRYkl4aWlyd1FRdzI4NjluRm52a3RCbkNaMV8zSnpSXzN3UEg2XzFOay1KcmFKWnByVEZGN05GYlh5Vko5OTl5a1ZjblRXZmRFWHkwbnJObjRWYXcyb0E?oc=5",
-  "names": [],
-  "one_line": "A popular restaurant in Cork is closing its doors after 15 years in business.",
-  "recent": [
-   {
-    "published": "2026-12-03T09:20:47+00:00",
-    "source": "Ireland's Classic Hits Radio",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Ireland's Classic Hits Radio"
-  ],
-  "title": "A Popular Cork Restaurant To Close After 15 Years In Business",
-  "topic": "Popular Cork restaurant closing",
-  "us": false
- },
  "coronado-skydiving-santa": {
   "alerted": null,
   "big_sent": false,
@@ -12422,40 +12388,6 @@
   "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair",
   "topic": "Ferry vandalism repair cost",
   "us": false
- },
- "ferry-workers-infant-urgent-care": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-03T09:39:45+00:00",
-  "headlines": [
-   "Ferry workers step in to bring infant to urgent care"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T09:39:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlZxdXB4ZUVVLWlOOHo3dnR2VjdQTW5tdDRlOTNoN1diTXhpR3JBQnBrWUw2TThSWkFjc2Zla1M0Qk5mMDJzcExPUlVxZzVjWXpZUnhjUzQxNVJHRHE2VWFQZHVvdU1wNVBBZjdES3V5NERJakJuajA1RnE3bXdPMzRhRFg5bFBSLTVrOTlwWjJrQ2JKMkRvRVNESQ?oc=5",
-   "published": "2026-12-03T09:31:58+00:00",
-   "title": "Ferry workers step in to bring infant to urgent care"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlZxdXB4ZUVVLWlOOHo3dnR2VjdQTW5tdDRlOTNoN1diTXhpR3JBQnBrWUw2TThSWkFjc2Zla1M0Qk5mMDJzcExPUlVxZzVjWXpZUnhjUzQxNVJHRHE2VWFQZHVvdU1wNVBBZjdES3V5NERJakJuajA1RnE3bXdPMzRhRFg5bFBSLTVrOTlwWjJrQ2JKMkRvRVNESQ?oc=5",
-  "names": [],
-  "one_line": "Ferry workers stepped in to transport an infant to urgent medical care.",
-  "recent": [
-   {
-    "published": "2026-12-03T09:31:58+00:00",
-    "source": "Islands' Sounder",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Islands' Sounder"
-  ],
-  "title": "Ferry workers step in to bring infant to urgent care",
-  "topic": "Ferry workers help infant",
-  "us": true
  },
  "fifa-u17-world-cup-semi-finals": {
   "alerted": null,
@@ -18444,27 +18376,27 @@
   "us": false
  },
  "kairos-tanker-grounding-sozopol": {
-  "alerted": "2026-12-06T20:29:04+00:00",
+  "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-07T06:18:50+00:00",
+  "brk_at": "2026-12-10T10:13:09+00:00",
   "brk_score": 75,
   "eff": 75,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Final two seafarers on the Kairos are taken off board",
    "Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
    "The state prepares to salvage the stranded tanker «Kairos» near Sozopol by itself",
    "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond",
    "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond",
-   "Empty tank from Kairos to be removed from shore near Sinemorets"
+   "Empty tank from Kairos to be removed from shore near Sinemorets",
+   "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-10T09:34:22+00:00",
+  "last_seen": "2026-12-10T10:13:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelMxaHpwQnRRSVB6OTRtM2dhazVFdjFnTE1kcWJWY3N2OWpLdDVzb1FFcjh5SXdXeTU4X0ZlQ3hkVEJLOGdMQ2t1MnNqSjBRN3Q5emhpNTJuVWtVbXdLLW9mV3FlWVczNkh5Tkllci03ODk4MlQ5bWphT2ZlTE5SeEM4M0pQVjV6Ymh2VjFFeFJ2VDNfQzVMX1luc1pPajJNQ2xVcnFaVjBNcm_SAbABQVVfeXFMTWt0akJvb3g5eV9BbXVBYVZzcTRzN3I4bmEwTnRLUjBDUjVaekJaWFBUc21rRXVrWF9FUXY3TlE4YTFiWlZwY1k5V2RnSUk3aGRKaHpyQU1VSVpiTUFla2NEYW5rQWJvYW4yM3NkaFpPRV9Ia21VX2x5YTZSbmFZT2xOLWpoTVlJSkg4R09SRV9RWTFVTGZvRTlVYk96aXFaUUtQME9OMXpkaGo0dzJXYmg?oc=5",
-   "published": "2026-12-10T06:22:33+00:00",
-   "title": "Empty tank from Kairos to be removed from shore near Sinemorets"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVpmZGY2WkFZQW1yU0ZoaUVmVTROT2xxQ3U1MTF4WFpTa3c5RkYzeFhaSURUeWlFNG00SFd4blRFUEJHRWdKb2xPclNGMHg5NndKRDEwdldWNHM2dGRuZUJIOFpYSXdGeDBSd29hM0tqRmtyOVhuQ2thVlhDajFiNGV6R284dFJ3eDNUVUxsZ016ZXprNXM3SDU3UG5WbmJmSlpTWHJVb1JDUE1yWTZkLTNYWG5PbU9X0gG-AUFVX3lxTE5yMHJlaVdEM09RYUNkbl84N3IxM3ZOdVgxejk2YkxFdk85bnNQVldWeGpoTzhYZjZ6dWk4b0F3VUlGbHJ1eVVmWmIwSThLV3FnNlJkc25XN2h3X0FBdkpyU3ctN0pKRWUxaDRxX3JEWjJ1akxFMnNSRWxkY1hzbC1sV25EOVdBblo5S0V2WEwyeW9kTU45eHdWZkdYZzBibTEwOFUyM1QxSkR0WjRSWXU3OGowMjJPZ1U1QmZWTHc?oc=5",
+   "published": "2026-12-10T09:22:35+00:00",
+   "title": "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
@@ -18484,6 +18416,11 @@
    },
    {
     "published": "2026-12-10T06:22:33+00:00",
+    "source": "BurgasMedia",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T09:22:35+00:00",
     "source": "BurgasMedia",
     "trade": false
    }
@@ -28177,40 +28114,6 @@
   "topic": "Port of Argentia dry dock facility",
   "us": false
  },
- "port-of-cork-ringaskiddy-dredging": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-03T09:39:45+00:00",
-  "headlines": [
-   "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T09:39:45+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/marine-projects/dredging/cork-ringaskiddy-berth-dredging-consent",
-   "published": "2026-12-03T09:06:19+00:00",
-   "title": "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres"
-  },
-  "link": "https://www.bairdmaritime.com/marine-projects/dredging/cork-ringaskiddy-berth-dredging-consent",
-  "names": [],
-  "one_line": "The Port of Cork has secured partial maritime consent to deepen the Ringaskiddy berth to 13 metres.",
-  "recent": [
-   {
-    "published": "2026-12-03T09:06:19+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Port of Cork secures partial maritime consent to deepen Ringaskiddy berth to 13 metres",
-  "topic": "Port of Cork berth deepening",
-  "us": false
- },
  "port-of-tyne-nurdle-spill-cleanup": {
   "alerted": null,
   "big_sent": false,
@@ -29076,6 +28979,47 @@
   "title": "Remembering the Edmund Fitzgerald",
   "topic": "Remembering the Edmund Fitzgerald",
   "us": true
+ },
+ "resolute-grounding-fishguard-bay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T10:13:09+00:00",
+  "headlines": [
+   "Resolute report published",
+   "Grounding and subsequent loss of the guard vessel Resolute"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T10:13:09+00:00",
+  "latest": {
+   "link": "https://www.gov.uk/government/news/resolute-report-published",
+   "published": "2026-12-10T10:00:01+00:00",
+   "title": "Resolute report published"
+  },
+  "link": "https://www.gov.uk/government/news/resolute-report-published",
+  "names": [
+   "Resolute"
+  ],
+  "one_line": "The UK MAIB published its investigation report on the grounding and subsequent loss of the guard vessel Resolute in Fishguard Bay, Wales.",
+  "recent": [
+   {
+    "published": "2026-12-10T10:00:01+00:00",
+    "source": "UK MAIB",
+    "trade": true
+   },
+   {
+    "published": "2026-12-10T09:59:45+00:00",
+    "source": "UK MAIB",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "UK MAIB"
+  ],
+  "title": "Resolute report published",
+  "topic": "Resolute guard vessel grounding report",
+  "us": false
  },
  "return-of-titanic-akiss": {
   "alerted": null,

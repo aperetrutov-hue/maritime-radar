@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 38,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-10T06:49:59+00:00",
    "title": "Turkish Freighter Runs Aground Off Russian Beach Resort",
    "topic": "Freighter runs aground in storm"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVpmZGY2WkFZQW1yU0ZoaUVmVTROT2xxQ3U1MTF4WFpTa3c5RkYzeFhaSURUeWlFNG00SFd4blRFUEJHRWdKb2xPclNGMHg5NndKRDEwdldWNHM2dGRuZUJIOFpYSXdGeDBSd29hM0tqRmtyOVhuQ2thVlhDajFiNGV6R284dFJ3eDNUVUxsZ016ZXprNXM3SDU3UG5WbmJmSlpTWHJVb1JDUE1yWTZkLTNYWG5PbU9X0gG-AUFVX3lxTE5yMHJlaVdEM09RYUNkbl84N3IxM3ZOdVgxejk2YkxFdk85bnNQVldWeGpoTzhYZjZ6dWk4b0F3VUlGbHJ1eVVmWmIwSThLV3FnNlJkc25XN2h3X0FBdkpyU3ctN0pKRWUxaDRxX3JEWjJ1akxFMnNSRWxkY1hzbC1sV25EOVdBblo5S0V2WEwyeW9kTU45eHdWZkdYZzBibTEwOFUyM1QxSkR0WjRSWXU3OGowMjJPZ1U1QmZWTHc?oc=5",
+   "story": "kairos-tanker-grounding-sozopol",
+   "time": "2026-12-10T10:13:09+00:00",
+   "title": "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
+   "topic": "Kairos tanker grounding Sozopol"
   }
  ],
  "blocked": [
@@ -56,6 +63,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Sweden frees shadow fleet tanker seized over suspected false flag"
+  },
+  {
+   "conf": 85,
+   "reason": "Article explicitly references record profits generated during the Iran war influencing tanker ordering decisions.",
+   "title": "Tanker Profit Boom Fails to Fuel Green Shipping Transition, Executive Says"
   }
  ],
  "items": [
@@ -912,6 +924,27 @@
    "story": "american-heritage-new-orleans",
    "title": "NTSB Details Tanker Collision That Sank American Heritage",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Resolute report published",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Grounding and subsequent loss of the guard vessel Resolute",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
+   "us": false
   }
  ],
  "morning_sent": true,
