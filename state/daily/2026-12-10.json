@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 95,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -257,6 +257,16 @@
    "conf": 85,
    "reason": "Connected to US economic sanctions and trade blockades against Iran.",
    "title": "Iran Has To Expand Non-Oil Exports as U.S. Blockade Persists, President Says: 'Strategic Necessity'"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's IRGC says captured 3rd US Army unmanned submersible"
+  },
+  {
+   "conf": 70,
+   "reason": "Article discusses military submarines and historical warships sunk during war.",
+   "title": "Trinity named its attack submarine after a warship India sank on purpose"
   }
  ],
  "items": [
@@ -2127,6 +2137,41 @@
    "score": 70,
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "New report flags factors that may have contributed to fatal Wind Walker capsizing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "azerbaijanis-bodies-mixed-up",
+   "title": "Tragedy over which three Azerbaijanis are charged: bodies of victims were mixed up",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "starling-murmuration-sky",
+   "title": "Woman Discovers Starling Murmuration Creating Shifting Patterns Across Pink And Grey Evening Sky",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uscg-boating-fatality-report",
+   "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
    "us": true
   }
  ],
