@@ -5231,7 +5231,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 218,
+    "hours": 219,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
@@ -5240,12 +5240,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 145,
+    "hours": 146,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.9,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 71509
+    "views": 71641
    }
   ]
  },
@@ -6803,40 +6803,6 @@
   "topic": "Clearwater vehicle crash",
   "us": true
  },
- "cma-cgm-wartsila-hybrid-lng": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-03T14:50:49+00:00",
-  "headlines": [
-   "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/cma-cgm-picks-wrtsil-hybrid-systems-544774",
-   "published": "2026-12-03T14:28:54+00:00",
-   "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels"
-  },
-  "link": "https://www.marinelink.com/news/cma-cgm-picks-wrtsil-hybrid-systems-544774",
-  "names": [],
-  "one_line": "Wärtsilä has secured an order to supply hybrid propulsion systems for 10 new LNG-fueled container ships for CMA CGM.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:28:54+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
-  "topic": "Wärtsilä hybrid systems for CMA CGM",
-  "us": false
- },
  "coast-guard-cocaine-seizure-144m": {
   "alerted": null,
   "big_sent": false,
@@ -7218,25 +7184,25 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T16:47:16+00:00",
+  "brk_at": "2026-12-10T15:23:49+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 84,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard Airlifts Cruise Ship Crew Member Near Puerto Rico",
    "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico",
    "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
    "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
-   "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico"
+   "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico",
+   "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-09T16:47:16+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17032-uscg-medevacs-queen-elizabeth-crew-near-puerto-rico",
-   "published": "2026-12-09T16:47:16+00:00",
-   "title": "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlVmdDZ2MW04dWpFTV9ZeE1OZlctRWwwdTBxalpLRnFlZVBfSm1FZ1NfNVFpS21tU1JQc1hJcnJ0bGxtQVh4Z3dxSERYaFdhQl96SWNxZ2REQ0pnRXpkLTB1WWw4UnIweDRtZE9UODZOd2R6NUJrQkprVWRSZ3BKUmtNTkxvek1SMzdiekZuM0JRQUJtQ3Q5R3d3?oc=5",
+   "published": "2026-12-10T05:03:02+00:00",
+   "title": "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7246,29 +7212,9 @@
   "one_line": "Video shows the air rescue of a cruise ship passenger near Miami by the Coast Guard.",
   "recent": [
    {
-    "published": "2026-12-09T10:49:00+00:00",
-    "source": "Crew Center",
+    "published": "2026-12-10T05:03:02+00:00",
+    "source": "Pirates and Princesses",
     "trade": false
-   },
-   {
-    "published": "2026-12-09T15:20:01+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-09T15:30:15+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T15:30:15+00:00",
-    "source": "nationalenquirer.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T16:47:16+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
    }
   ],
   "score": 85,
@@ -7287,7 +7233,8 @@
    "Crew Center",
    "CruiseMapper cruise news",
    "Yahoo",
-   "nationalenquirer.com"
+   "nationalenquirer.com",
+   "Pirates and Princesses"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -7957,6 +7904,39 @@
   "topic": "Commanders defense stuns Seahawks",
   "us": true
  },
+ "constellation-foresea-merger": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeEtNek5LbzJxbm9YTzhFQ1E4S0UyVHZ5bWhkUmdNQUlsWDJZUnlfVEdGeE1uMHlvektVR09OdnE4Ui0wVXhlVjJrMlZWMnpFenRPRHVqdFNKUjdBOThYR0lCQmRyMDkzeExNZkdubUZzTXZTY0dEUmQ2bjJpTFpoRm8waDV5QjlxWTlQTlN3SGpzdWZhZVZ0LS1jRW1DdDdyQjFlbjFFc3hfMDZhd3dvd3dUc1g2OUR5a0x6eFNYMFdkS0stN0xmeEkxRzI5WXUxQjJpRWR4TDdZeVpKS25XSlRzdFpRYy1rVXd1eTlPS05zLTlOb3FlMw?oc=5",
+   "published": "2026-12-10T09:13:34+00:00",
+   "title": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeEtNek5LbzJxbm9YTzhFQ1E4S0UyVHZ5bWhkUmdNQUlsWDJZUnlfVEdGeE1uMHlvektVR09OdnE4Ui0wVXhlVjJrMlZWMnpFenRPRHVqdFNKUjdBOThYR0lCQmRyMDkzeExNZkdubUZzTXZTY0dEUmQ2bjJpTFpoRm8waDV5QjlxWTlQTlN3SGpzdWZhZVZ0LS1jRW1DdDdyQjFlbjFFc3hfMDZhd3dvd3dUc1g2OUR5a0x6eFNYMFdkS0stN0xmeEkxRzI5WXUxQjJpRWR4TDdZeVpKS25XSlRzdFpRYy1rVXd1eTlPS05zLTlOb3FlMw?oc=5",
+  "names": [],
+  "one_line": "Constellation and Foresea merge to create a major offshore floater driller.",
+  "recent": [
+   {
+    "published": "2026-12-10T09:13:34+00:00",
+    "source": "Offshore Energy",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Offshore Energy"
+  ],
+  "title": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog",
+  "topic": "Offshore driller merger",
+  "us": false
+ },
  "containership-sinking-cuba-containers": {
   "alerted": null,
   "big_sent": false,
@@ -8276,14 +8256,15 @@
   "headlines": [
    "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
    "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China",
-   "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian"
+   "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian",
+   "Cosco Shipping Development signs $200m container ship order backed by 15-year charters"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T13:07:39+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/cosco-shipping-pride-named-dalian/?utm_source=rss&utm_medium=rss&utm_campaign=cosco-shipping-pride-named-dalian",
-   "published": "2026-12-10T12:18:26+00:00",
-   "title": "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian"
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVUhXY05UMUg0eUN2dmxveFFGQ1p1R3EtQTcyYkRZUUp4eTRFRUwtdjdOTWUxbkc3ZlBwRjUyYXNkcHJkeHFOOFFZNk1MTGU0Q18zWXdfU3dEd0xoejZxVWQxbmZ2ZWVOS1E2WWN3Qzl3NEdzVzh2a3dFYzJoRG9MVXBtVVVzbUo3b0ZFUjQtTHhUZUNTRzBQYm1WVG9fZjc5bDlOa1dmSHc1S1Q5RGtiUHVpTy1hSTIwZDNHRFRKdHBBYlBvQmFVMElFcEkwSjZVQV94YWlB?oc=5",
+   "published": "2026-12-10T14:53:45+00:00",
+   "title": "Cosco Shipping Development signs $200m container ship order backed by 15-year charters"
   },
   "link": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
   "names": [
@@ -8300,13 +8281,19 @@
     "published": "2026-12-10T12:18:26+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T14:53:45+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "gCaptain",
    "Ship & Bunker",
-   "Marine Insight"
+   "Marine Insight",
+   "TradeWinds News"
   ],
   "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
   "topic": "Giant methanol containership naming",
@@ -8350,6 +8337,41 @@
   "title": "Francesco Schettino Begins Anew After Prison",
   "topic": "Francesco Schettino post-prison life",
   "us": false
+ },
+ "costa-deliziosa-new-york": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk1MbVA2MlkwVlkzNG1SVG9QYWRJVEM5S19NRXcxTTl2c2FJQWVURXVnWk5XTHkzUy1RZExkQ29DZ2Z3MzNJa3pMc19DbkhOVTRiS2t1X0trWkQ4NE51UlBUcGxpRVI4Q2FjcDhtUjJxeVhLX0R5c050Q2xVWDdVRURaY3dFSFNUNTJhS3ZwMGZ1cWJwRU9PSEFVQ05la3pLT1BWZjFYZGJLZw?oc=5",
+   "published": "2026-12-10T12:50:04+00:00",
+   "title": "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk1MbVA2MlkwVlkzNG1SVG9QYWRJVEM5S19NRXcxTTl2c2FJQWVURXVnWk5XTHkzUy1RZExkQ29DZ2Z3MzNJa3pMc19DbkhOVTRiS2t1X0trWkQ4NE51UlBUcGxpRVI4Q2FjcDhtUjJxeVhLX0R5c050Q2xVWDdVRURaY3dFSFNUNTJhS3ZwMGZ1cWJwRU9PSEFVQ05la3pLT1BWZjFYZGJLZw?oc=5",
+  "names": [
+   "Costa Deliziosa"
+  ],
+  "one_line": "The Costa Deliziosa made an overnight stop in New York City during its world cruise.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:50:04+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise",
+  "topic": "Cruise ship visits New York",
+  "us": true
  },
  "costa-favolosa-passenger-missing-st-kitts": {
   "alerted": "2026-12-07T19:54:35+00:00",
@@ -8678,12 +8700,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 138,
+    "hours": 139,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 171668
+    "views": 171760
    }
   ]
  },
@@ -8763,6 +8785,41 @@
   "title": "NTSB releases preliminary report on Crescent City tanker collision",
   "topic": "Crescent City tanker collision",
   "us": true
+ },
+ "crew-member-arrested-contraband": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T15:23:49+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "Crew Member Arrested After Contraband Found in Cabin"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ja0hxNExRbFh1RTJIOWF1OXlpZlBUZy1WQlFYaWRUaWtIbHNvOWR6aTB5eXI5SVZhQTBtTWpUSE02NWF6TGRGSHpRTWpjNWRsZDhYdHZFUjVXRkFtcEcxVXI5SXlyaGNtTk56UTYxQ01lakUtRjlzTDVwUWNwdw?oc=5",
+   "published": "2026-12-10T09:58:49+00:00",
+   "title": "Crew Member Arrested After Contraband Found in Cabin"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ja0hxNExRbFh1RTJIOWF1OXlpZlBUZy1WQlFYaWRUaWtIbHNvOWR6aTB5eXI5SVZhQTBtTWpUSE02NWF6TGRGSHpRTWpjNWRsZDhYdHZFUjVXRkFtcEcxVXI5SXlyaGNtTk56UTYxQ01lakUtRjlzTDVwUWNwdw?oc=5",
+  "names": [],
+  "one_line": "A crew member was arrested after contraband was found in their cabin.",
+  "recent": [
+   {
+    "published": "2026-12-10T09:58:49+00:00",
+    "source": "Crew Center",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Crew Center"
+  ],
+  "title": "Crew Member Arrested After Contraband Found in Cabin",
+  "topic": "Crew member arrested for contraband",
+  "us": false
  },
  "crew-member-fell-asleep-grounding": {
   "alerted": null,
@@ -10281,18 +10338,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T11:49:59+00:00",
+  "brk_at": "2026-12-10T15:23:49+00:00",
   "brk_score": 15,
   "first_seen": "2026-12-10T11:49:59+00:00",
   "headlines": [
-   "Crash involving tanker truck causes fuel spill in Dix Hills; drivers can expect delays"
+   "Crash involving tanker truck causes fuel spill in Dix Hills; drivers can expect delays",
+   "Crash involving tanker truck causes fuel spill in Dix Hills"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T11:49:59+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndndG9iLTdzQU80UEQ4TVZpZnNaMjlQQkZNZEJYWDJLRnhYd19haURwaFJqVlBfTlNNd2JOODBCVTBHSjhyVTVDdlJfTGU1cVozWE5yWFJkQlhQZkhkNXpnQjBYNVozT1hrRzFMbDZXRTMtS3F6Q0pwZHFRNEtlR2h1LXRfSmIzX2JaRlBn?oc=5",
-   "published": "2026-12-10T11:42:49+00:00",
-   "title": "Crash involving tanker truck causes fuel spill in Dix Hills; drivers can expect delays"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFotcmZXcTIzdFNBeTdJakhPNG1BazVaLVlVbUNqU3F3amxYNm5GN0xETHRHS2wwTVNySnk4b1VFTy14NFRBU1BGXzA1akxHX3RjeDdtMTdBaUsxcTloQkNUQ25HQ3BKLWZuRW0xLUtSMW5rN194Wm9feDdnNzlXZkdXYw?oc=5",
+   "published": "2026-12-10T15:02:52+00:00",
+   "title": "Crash involving tanker truck causes fuel spill in Dix Hills"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndndG9iLTdzQU80UEQ4TVZpZnNaMjlQQkZNZEJYWDJLRnhYd19haURwaFJqVlBfTlNNd2JOODBCVTBHSjhyVTVDdlJfTGU1cVozWE5yWFJkQlhQZkhkNXpnQjBYNVozT1hrRzFMbDZXRTMtS3F6Q0pwZHFRNEtlR2h1LXRfSmIzX2JaRlBn?oc=5",
   "names": [],
@@ -10300,6 +10358,11 @@
   "recent": [
    {
     "published": "2026-12-10T11:42:49+00:00",
+    "source": "Newsday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T15:02:52+00:00",
     "source": "Newsday",
     "trade": false
    }
@@ -10319,28 +10382,30 @@
   "eff": 30,
   "first_seen": "2026-12-09T18:14:49+00:00",
   "headlines": [
-   "DNV and NTUA explore potential for nuclear-powered commercial shipping"
+   "DNV and NTUA explore potential for nuclear-powered commercial shipping",
+   "International Conference on Nuclear Propulsion for Shipping Tackles Deployment Barriers"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T18:14:49+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakU5UFIzeEpDSXIwRDJVcThLbHFLRTdaU3kzZkZBZFA3TFhrOXhnSnlXNTlpZXNHc19EM1oxb2FGUmR0ZWZoSTNoWUJiS0x0OEVsY1IzLVZ5YmJQSU53bFRWeG5nQlFnaDhRN2tTY2FYUWs5U1BGWE51NGcxMWZwZ2xuQ0ROaTlSU1F5bDNyclU3czJpdnZVTjJR?oc=5",
-   "published": "2026-12-09T16:47:19+00:00",
-   "title": "DNV and NTUA explore potential for nuclear-powered commercial shipping"
+   "link": "https://www.marinelink.com/news/international-conference-nuclear-544967",
+   "published": "2026-12-10T14:50:41+00:00",
+   "title": "International Conference on Nuclear Propulsion for Shipping Tackles Deployment Barriers"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakU5UFIzeEpDSXIwRDJVcThLbHFLRTdaU3kzZkZBZFA3TFhrOXhnSnlXNTlpZXNHc19EM1oxb2FGUmR0ZWZoSTNoWUJiS0x0OEVsY1IzLVZ5YmJQSU53bFRWeG5nQlFnaDhRN2tTY2FYUWs5U1BGWE51NGcxMWZwZ2xuQ0ROaTlSU1F5bDNyclU3czJpdnZVTjJR?oc=5",
   "names": [],
   "one_line": "DNV and NTUA are exploring the potential for nuclear-powered commercial shipping.",
   "recent": [
    {
-    "published": "2026-12-09T16:47:19+00:00",
-    "source": "safety4sea",
-    "trade": false
+    "published": "2026-12-10T14:50:41+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "MarineLink"
   ],
   "title": "DNV and NTUA explore potential for nuclear-powered commercial shipping",
   "topic": "Nuclear-powered commercial shipping",
@@ -14043,40 +14108,6 @@
   "topic": "Boat capsizes near Golden Gate Bridge",
   "us": true
  },
- "good-homes-needed-pet-adoption": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-03T14:50:49+00:00",
-  "headlines": [
-   "Video: Good Homes Needed 12/3/26"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFZjdnJKYjd5RXZhREd6NFhYNGxEcFVYUGJPcEFBSDBqRTc2aWVXZGRXMmgwZXRLd2hqTmJnMDg4cXF3cU1RMjl5SjFFMWJuYlhBTWxud1VwMnVweGgwSHZ5T05xZFJvckJEa2dOTWMwR0Z5d3dUcy1heVJKbFJhdw?oc=5",
-   "published": "2026-12-03T14:18:48+00:00",
-   "title": "Video: Good Homes Needed 12/3/26"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFZjdnJKYjd5RXZhREd6NFhYNGxEcFVYUGJPcEFBSDBqRTc2aWVXZGRXMmgwZXRLd2hqTmJnMDg4cXF3cU1RMjl5SjFFMWJuYlhBTWxud1VwMnVweGgwSHZ5T05xZFJvckJEa2dOTWMwR0Z5d3dUcy1heVJKbFJhdw?oc=5",
-  "names": [],
-  "one_line": "A local media feature highlights animals needing good homes.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:18:48+00:00",
-    "source": "The Standard-Speaker",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Standard-Speaker"
-  ],
-  "title": "Video: Good Homes Needed 12/3/26",
-  "topic": "Animal adoption feature",
-  "us": true
- },
  "granby-pickup-truck-tree-fall": {
   "alerted": null,
   "big_sent": false,
@@ -14728,42 +14759,6 @@
   "topic": "Hanwha Philly Shipyard tanker series",
   "us": true
  },
- "hapag-lloyd-europa-2-atrium": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-03T15:20:15+00:00",
-  "headlines": [
-   "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-unveils-redesigned-atrium-for-europa-2/",
-   "published": "2026-12-03T15:05:45+00:00",
-   "title": "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-unveils-redesigned-atrium-for-europa-2/",
-  "names": [
-   "Europa 2"
-  ],
-  "one_line": "Hapag-Lloyd Cruises announced a redesigned atrium for the luxury cruise ship Europa 2 ahead of its Singapore drydock.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:05:45+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Hapag-Lloyd Unveils Redesigned Atrium for Europa 2",
-  "topic": "Europa 2 atrium redesign",
-  "us": false
- },
  "harbor-police-chief-riverboat-rescue-honor": {
   "alerted": null,
   "big_sent": false,
@@ -15351,42 +15346,6 @@
   "topic": "Helicopter rescues hiker and dog",
   "us": true
  },
- "hendersonville-dog-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T14:50:49+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-03T14:50:49+00:00",
-  "headlines": [
-   "Hendersonville police, fire team in dog rescue"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFVoNVUxQ2xKMHQ4MUV1WEVLUWd6WExWNlFscGNxc1psVXlRTHhxc1FPT01pYktRMndPeUktNVh3SEtYQ09aalprVk1GNGtpczJPRGZTa3ZDLUtUbkg0dHZWRzNNU2Noa01kUG9jRXFIeVhoRjBtZXN0SjJHN2h2RF82VFpmZVdvcEVVcW1Oc1l6ZzNNdHBPbjN2YzBOZTZQbXlRS3pPSkJyUlpm?oc=5",
-   "published": "2026-12-03T14:34:27+00:00",
-   "title": "Hendersonville police, fire team in dog rescue"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFVoNVUxQ2xKMHQ4MUV1WEVLUWd6WExWNlFscGNxc1psVXlRTHhxc1FPT01pYktRMndPeUktNVh3SEtYQ09aalprVk1GNGtpczJPRGZTa3ZDLUtUbkg0dHZWRzNNU2Noa01kUG9jRXFIeVhoRjBtZXN0SjJHN2h2RF82VFpmZVdvcEVVcW1Oc1l6ZzNNdHBPbjN2YzBOZTZQbXlRS3pPSkJyUlpm?oc=5",
-  "names": [],
-  "one_line": "Hendersonville police and fire teams performed a dog rescue.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:34:27+00:00",
-    "source": "Main Street Media of Tennessee",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Main Street Media of Tennessee"
-  ],
-  "title": "Hendersonville police, fire team in dog rescue",
-  "topic": "Dog rescue by police and fire",
-  "us": true
- },
  "hertfordshire-historical-stories": {
   "alerted": null,
   "big_sent": false,
@@ -15695,6 +15654,39 @@
   ],
   "title": "New pusher tug delivered to Hines Furlong Line",
   "topic": "New pusher tug delivery",
+  "us": true
+ },
+ "historic-el-nino-forecast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "Historic El Niño to Peak Within Two Months, US Forecasters Say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0NuNkNWeF81YllYRE52cFJ0T05CMFJadllCMjE1ZnJQWktCeEgwRWV0VWdNMEJ4eTZyd01UOVZ4MUtvUGJadzJoV2lwMXRJZjNyUXVpUmp2ekUxakx6ZHdtQXhqeklSeGJMWjl3NUE1UWdGSksxSG1PMDRiR1ZyTWlISjdTbXA1TERKcDRHNFc1Qk11dUY0djVGZTN1blFqc1F3Z1RRUFUzczZUM2hoUlZR?oc=5",
+   "published": "2026-12-10T14:00:00+00:00",
+   "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0NuNkNWeF81YllYRE52cFJ0T05CMFJadllCMjE1ZnJQWktCeEgwRWV0VWdNMEJ4eTZyd01UOVZ4MUtvUGJadzJoV2lwMXRJZjNyUXVpUmp2ekUxakx6ZHdtQXhqeklSeGJMWjl3NUE1UWdGSksxSG1PMDRiR1ZyTWlISjdTbXA1TERKcDRHNFc1Qk11dUY0djVGZTN1blFqc1F3Z1RRUFUzczZUM2hoUlZR?oc=5",
+  "names": [],
+  "one_line": "US forecasters report that a historic El Nino is set to peak.",
+  "recent": [
+   {
+    "published": "2026-12-10T14:00:00+00:00",
+    "source": "Bloomberg.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Bloomberg.com"
+  ],
+  "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say",
+  "topic": "Historic El Nino forecast",
   "us": true
  },
  "ho-chi-minh-city-fishing-boat-sinks": {
@@ -17234,49 +17226,6 @@
   "title": "James Fisher Takes Delivery of Fourth LNG Dual-Fuel Vessel",
   "topic": "James Fisher LNG vessel",
   "us": false
- },
- "james-lightbourn-ocean-atomics-navy": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -17,
-  "first_seen": "2026-12-03T11:36:05+00:00",
-  "headlines": [
-   "James Lightbourn and Ocean Atomics announce pact for US Navy work",
-   "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/ocean-atomics-us-navy-join-forces-advance-544771",
-   "published": "2026-12-03T14:09:41+00:00",
-   "title": "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power"
-  },
-  "link": "https://www.marinelink.com/news/ocean-atomics-us-navy-join-forces-advance-544771",
-  "names": [
-   "James Lightbourn"
-  ],
-  "one_line": "Ocean Atomics has secured funding and signed an agreement with U.S. naval organizations to study floating nuclear power plants.",
-  "recent": [
-   {
-    "published": "2026-12-03T09:31:06+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T14:09:41+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "TradeWinds News",
-   "MarineLink"
-  ],
-  "title": "Ocean Atomics, US Navy Join Forces to Advance Maritime Nuclear Power",
-  "topic": "Ocean Atomics US Navy pact",
-  "us": true
  },
  "james-taylor-property-fire": {
   "alerted": null,
@@ -22177,19 +22126,19 @@
   "eff": 84,
   "first_seen": "2026-12-07T14:42:03+00:00",
   "headlines": [
-   "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats",
    "Cruise Ship on 27-Day Voyage Runs Aground in Amazon River, Gets Stuck in Sandbank for 24 Hours: Report",
    "Holland America’s Volendam Freed After 24 Hours Aground in Amazon",
    "Holland America Cruise Ship Cancels Three Amazon Ports After Sandbar Grounding",
    "Holland America Cancels Multiple Stops On U.S. Cruise After Ship Gets Stuck On An Amazon Sandbar For 24 Hours",
-   "Holland America ship cancels Amazon ports after sandbar grounding"
+   "Holland America ship cancels Amazon ports after sandbar grounding",
+   "Amazon cruise ship grounding a warning of super El Niño risk to navigation?"
   ],
   "hot": "ms-volendam-amazon-sandbar",
-  "last_seen": "2026-12-10T07:28:43+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMksxV1pYVVR0RmM2MHFwbXlLR3RwZDR2WmlaZ0J6Y1FkNXpuUWgxOWYzZ2tTdzhmdVVIcDFIUFRSRm54YldaZUEwWGtzQ05FT0MtZlFfQjBvbjA2cVdZTVhmZVQ2bExLVHRrLVNjQ0kxcmVIdkJGeWRBaS13b0UwSHd5MUh5dTg2QmJlS2k0eUkxeGR3RnYwa01fakNId2J4?oc=5",
-   "published": "2026-12-10T07:08:03+00:00",
-   "title": "Holland America ship cancels Amazon ports after sandbar grounding"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGFnWmxTLXItc1J2VUZJYnVOWmsyUGI0Nk0xaVYwYWRKQkZIZE1xUWlSSHllSGtIQXdTeS11dkhscVVON1g2U3d1b3E0bUhEdVRCdjJ3THZiWmRCNFBKcU5FdVhPTDVYX0ZFcW1zVGZBYjNZNGRackpBWTctY0RCTU0xeEhGUHczNjFySDg1ZmVVaFRZaHZDMUEzS0NfS25PbmxMamlNaHJ5Zw?oc=5",
+   "published": "2026-12-10T14:55:07+00:00",
+   "title": "Amazon cruise ship grounding a warning of super El Niño risk to navigation?"
   },
   "link": "https://www.marineinsight.com/holland-america-volendam-aground-amazon-river/?utm_source=rss&utm_medium=rss&utm_campaign=holland-america-volendam-aground-amazon-river",
   "names": [
@@ -22200,6 +22149,11 @@
    {
     "published": "2026-12-10T07:08:03+00:00",
     "source": "Pirates and Princesses",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T14:55:07+00:00",
+    "source": "Marine Log",
     "trade": false
    }
   ],
@@ -22221,7 +22175,8 @@
    "NewsBreak: Local News & Alerts",
    "Cruise Hive",
    "TheTravel",
-   "Pirates and Princesses"
+   "Pirates and Princesses",
+   "Marine Log"
   ],
   "started": "2026-02-20T08:00:00+00:00",
   "title": "Cruise Ship With 1,700 Passengers Refloated After 24 Hours Stuck On Sandbank In Brazil’s Amazon River",
@@ -22328,6 +22283,39 @@
   "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
   "topic": "MSC buys Belle Aries container ship",
   "us": false
+ },
+ "msc-cruises-caribbean-programme": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "MSC Cruises launches winter 2028-29 Caribbean programme"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR183WkYyRnY2LTdaMzVnTWNXUHZkV1BGTEQzcmsydFVvR3JUaFBxYTFfT1VUM2dtTnJhbG1udVRzb2c1MXNxd0g3ZDJCMnhIYldMdXpuWlNIb1VrRlV4dk9Odk9CS1Bmc29jLVppVU5VYjctckJfSnFlQkswZUJGUFpJNFhVUE9wZ00tbnIySHY?oc=5",
+   "published": "2026-12-10T13:56:00+00:00",
+   "title": "MSC Cruises launches winter 2028-29 Caribbean programme"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR183WkYyRnY2LTdaMzVnTWNXUHZkV1BGTEQzcmsydFVvR3JUaFBxYTFfT1VUM2dtTnJhbG1udVRzb2c1MXNxd0g3ZDJCMnhIYldMdXpuWlNIb1VrRlV4dk9Odk9CS1Bmc29jLVppVU5VYjctckJfSnFlQkswZUJGUFpJNFhVUE9wZ00tbnIySHY?oc=5",
+  "names": [],
+  "one_line": "MSC Cruises announced its upcoming winter Caribbean cruise programme.",
+  "recent": [
+   {
+    "published": "2026-12-10T13:56:00+00:00",
+    "source": "Travel Weekly - Home",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Travel Weekly - Home"
+  ],
+  "title": "MSC Cruises launches winter 2028-29 Caribbean programme",
+  "topic": "MSC Caribbean cruise schedule",
+  "us": true
  },
  "msc-seascape-homicide-galveston": {
   "alerted": null,
@@ -25800,30 +25788,37 @@
   "breaking": false,
   "first_seen": "2026-12-10T12:48:06+00:00",
   "headlines": [
-   "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027"
+   "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
+   "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T12:48:06+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHRqUHVwWDZHaFRIaGNRdW9KZkNhVEVoR2FZUDMtYjNRQmY4VFlvQjN1YVBuUnFFa09hUVVUSUNEZ09JczVNOTZnMkhFUDdwcEF5RGMwQlY1Zkw0UDFhdTFxRUtXd0JFSHMzR3VLTjZNUTlSVG1mTUQ0bjZWOXFXZGszcFB2c3VpWDBmMlhnUUVxQQ?oc=5",
-   "published": "2026-12-10T12:13:17+00:00",
-   "title": "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027"
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN3NOdEo3RUhzUkhZWXZhR2x0WmQ1YTdza093UV9MaEJEWGFhT2J0dGNfV3RuckNHWll4enJINjZLcTFPbnBuTmxHaU5PcTVmWWIxaUxLTDNsTFFMTEgwWVNXZUFpTVkxaW12bmlZakpXQnNsWS0tUGJkYmkxMW5odFpKT2RfV1ZQS3NqeE1NTVZxcU9nelBLekNUOVVIZWQxcDVpV0Z2c1dPN3FMU2RqcFY0NndmTjdIUUtMeGljbm5ELU9BMGk1dkRmZkJIVkowRXVscm5rSHVvTjNyVDFDdnRrVG5QSEtIbWFteVYxclY2Q3VtZnZhOTlUZXVpb2s?oc=5",
+   "published": "2026-12-10T15:00:00+00:00",
+   "title": "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November"
   },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHRqUHVwWDZHaFRIaGNRdW9KZkNhVEVoR2FZUDMtYjNRQmY4VFlvQjN1YVBuUnFFa09hUVVUSUNEZ09JczVNOTZnMkhFUDdwcEF5RGMwQlY1Zkw0UDFhdTFxRUtXd0JFSHMzR3VLTjZNUTlSVG1mTUQ0bjZWOXFXZGszcFB2c3VpWDBmMlhnUUVxQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN3NOdEo3RUhzUkhZWXZhR2x0WmQ1YTdza093UV9MaEJEWGFhT2J0dGNfV3RuckNHWll4enJINjZLcTFPbnBuTmxHaU5PcTVmWWIxaUxLTDNsTFFMTEgwWVNXZUFpTVkxaW12bmlZakpXQnNsWS0tUGJkYmkxMW5odFpKT2RfV1ZQS3NqeE1NTVZxcU9nelBLekNUOVVIZWQxcDVpV0Z2c1dPN3FMU2RqcFY0NndmTjdIUUtMeGljbm5ELU9BMGk1dkRmZkJIVkowRXVscm5rSHVvTjNyVDFDdnRrVG5QSEtIbWFteVYxclY2Q3VtZnZhOTlUZXVpb2s?oc=5",
   "names": [],
-  "one_line": "El Nino weather patterns cloud the Panama Canal shipping outlook for 2027.",
+  "one_line": "The Panama Canal is lowering draft limits following dry weather conditions.",
   "recent": [
    {
     "published": "2026-12-10T12:13:17+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T15:00:00+00:00",
+    "source": "Smart Water Magazine",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "Smart Water Magazine"
   ],
-  "title": "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
+  "title": "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
   "topic": "Panama Canal shipping outlook",
   "us": false
  },
@@ -27837,40 +27832,6 @@
   "topic": "Princess Royal South Georgia expedition",
   "us": false
  },
- "propspeed-coating-trial-jumbo": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-03T14:50:49+00:00",
-  "headlines": [
-   "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T14:50:49+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/jumbo-vessel-trial-confirms-efficiency-544772",
-   "published": "2026-12-03T14:17:24+00:00",
-   "title": "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds"
-  },
-  "link": "https://www.marinelink.com/news/jumbo-vessel-trial-confirms-efficiency-544772",
-  "names": [],
-  "one_line": "Lloyd's Register found that Propspeed's propeller coating reduced performance deterioration during a trial aboard a Jumbo vessel.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:17:24+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Jumbo Vessel Trial Confirms Efficiency Benefits of Propspeed Coating, LR Finds",
-  "topic": "Propspeed coating efficiency trial",
-  "us": false
- },
  "pune-station-expansion": {
   "alerted": null,
   "big_sent": false,
@@ -29730,15 +29691,15 @@
   "eff": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "1 rescued, 2 bodies recovered after boat capsizes off San Francisco",
    "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
    "Coast Guard suspends search for missing boater after San Francisco boat capsize",
    "1 rescued, 1 missing, 2 bodies recovered after boat capsizes off San Francisco",
    "Berkeley fishing captain identified among 2 killed in San Francisco boat capsize",
-   "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast"
+   "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
+   "One rescued, three missing after boat capsizes off the San Francisco coast"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-10T08:17:02+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdndHQ1FSZ21GMkRTYmE5ekdWNjZuQXp0ZzM1UnNTSjV2MUs2Y3U0R3lkU1VlNVhmdGpUR1AwS0VmTm1lNmhpaHlRZ3FoWmlYeUo1aExXMjNDdGVhcWlmLUhVdVdhNHFoTTBBRlBMTmp1WVNGVkphMzMzWDR2dVd2RkRqRTNJRmxXX3lFUnotVFk?oc=5",
    "published": "2026-12-10T06:04:47+00:00",
@@ -29748,11 +29709,6 @@
   "names": [],
   "one_line": "The Coast Guard suspends the search for a missing boater after a vessel carrying four people capsized off San Francisco.",
   "recent": [
-   {
-    "published": "2026-12-09T22:57:04+00:00",
-    "source": "KQED",
-    "trade": false
-   },
    {
     "published": "2026-12-10T05:02:06+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -29786,7 +29742,8 @@
    "upi",
    "KQED",
    "NewsBreak: Local News & Alerts",
-   "San Francisco Chronicle"
+   "San Francisco Chronicle",
+   "Yahoo"
   ],
   "title": "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
   "topic": "San Francisco boat capsizes",
@@ -29965,40 +29922,6 @@
   "title": "Migrants: 120 arrivals in two days in southern Sardinia",
   "topic": "Migrant arrivals in southern Sardinia",
   "us": false
- },
- "saronic-port-alpha-pemamek": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-03T15:20:15+00:00",
-  "headlines": [
-   "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/saronic-turns-pemamek-m-automation-job-544777",
-   "published": "2026-12-03T14:40:22+00:00",
-   "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha"
-  },
-  "link": "https://www.marinelink.com/news/saronic-turns-pemamek-m-automation-job-544777",
-  "names": [],
-  "one_line": "Saronic has awarded a $60 million automation contract for its new shipyard in Brownsville, Texas.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:40:22+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha",
-  "topic": "Port Alpha shipyard automation",
-  "us": true
  },
  "savannah-firefighter-missing-at-sea": {
   "alerted": "2026-12-06T09:02:56+00:00",
@@ -32148,19 +32071,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Jacksonville diving company relocating to Destin for access to SS United States",
    "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle",
    "Saying goodbye to the “Big U”",
    "Freediver becomes first mermaid to dive the SS United States artificial reef",
    "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef",
-   "Mermaid explores SS United States after sinking off Florida Panhandle"
+   "Mermaid explores SS United States after sinking off Florida Panhandle",
+   "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-10T11:11:21+00:00",
+  "last_seen": "2026-12-10T15:23:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oR3h3TDBfWmhWVnF4MmFxbFVFdXR0akNwUkRrNXJjbUt2cnZocVdkMGZLWnhQZFBvR2cwbnFid1NJYldHME9LZnNqTzlBTkkyWGNheFVBT05NUkFMaGVSWVd3aks2WDd1Wnp6Q1N4UmVMUGNxTnc0bg?oc=5",
-   "published": "2026-12-10T00:29:31+00:00",
-   "title": "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd1VKajNKOTdRTFQyT0ZROTB6aG1meldHQ1lZTzZ6R2lYb29Xa3lSOXRyTjJNWjZYd3VYcEVGX0o2eW9WNVB2UTBJMnZWTjZBRm1pNS1sQlI5RXFhSTlTZjIyWnpaRGEtYk9hTC1rM1U2QVM3b3VoaUlnVXBPVWFQdmFSeVRPYllCMFZtQ19GcHpMckJJQVE?oc=5",
+   "published": "2026-12-10T14:26:00+00:00",
+   "title": "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -32169,8 +32092,8 @@
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
   "recent": [
    {
-    "published": "2026-12-10T00:29:31+00:00",
-    "source": "CBS News",
+    "published": "2026-12-10T14:26:00+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
@@ -32345,12 +32268,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 64,
+    "hours": 65,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.1,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 108121
+    "views": 108795
    }
   ]
  },
@@ -34498,12 +34421,12 @@
   "yt": [
    {
     "channel": "Waterline Stories",
-    "hours": 215,
+    "hours": 216,
     "id": "qbm_7tXwpf4",
     "published": "2026-12-01T15:00:16+00:00",
     "ratio": 2.9,
     "title": "Grave Robbing Titanic's $4.7 Billion Corpse",
-    "views": 204287
+    "views": 204520
    }
   ]
  },
@@ -35346,40 +35269,6 @@
   ],
   "title": "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles",
   "topic": "TV anchor husband boat crash",
-  "us": true
- },
- "tv-news-helicopter-crash-lawsuit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-03T15:20:15+00:00",
-  "headlines": [
-   "Family Files Lawsuit in Fatal TV News Helicopter Crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T15:20:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhIbmRxZnA0b2FfMVRPLURUckhxb0xWcjN2S3dJRWJ2UnFncW9sbkFrZE5KWkVPb0phY1ZyVUJyalFlVnVHSmpPakEycmlreGEyZmxVMk5FZmZyWmFuNWxqOXpFSm1hTmEzOGlDaVJqaldxdmZIMXdmRW5ZenBtYXNYTHJxRDRs?oc=5",
-   "published": "2026-12-03T15:00:00+00:00",
-   "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhIbmRxZnA0b2FfMVRPLURUckhxb0xWcjN2S3dJRWJ2UnFncW9sbkFrZE5KWkVPb0phY1ZyVUJyalFlVnVHSmpPakEycmlreGEyZmxVMk5FZmZyWmFuNWxqOXpFSm1hTmEzOGlDaVJqaldxdmZIMXdmRW5ZenBtYXNYTHJxRDRs?oc=5",
-  "names": [],
-  "one_line": "A family has filed a lawsuit following a fatal television news helicopter crash.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:00:00+00:00",
-    "source": "FLYING Magazine",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "FLYING Magazine"
-  ],
-  "title": "Family Files Lawsuit in Fatal TV News Helicopter Crash",
-  "topic": "TV news helicopter crash lawsuit",
   "us": true
  },
  "tyler-man-indicted-cruise-ship-death": {
@@ -36643,12 +36532,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 111,
+    "hours": 112,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.3,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 32820
+    "views": 32938
    }
   ]
  },
@@ -37597,6 +37486,39 @@
   "topic": "Waymo autonomous cars lineup",
   "us": true
  },
+ "weekend-roundup-generic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T15:23:49+00:00",
+  "headlines": [
+   "The Weekend According to Mike December 11th through 13th"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T15:23:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEVnVERyVnItUDFVRVlfV1RiN09HMU5GNFloV0ZETU9jN29YbVlEbzd0UjNILU1ENURaZ0luNDg1NV8wVENrTFMwUmd4MXlYQ1dvODhnaXhJeHUzOUpqa0VfbmNiWDlKQjNQa3g2UjBjeTRzZFdaalUzZ2hraWxvM21ZcG9aU3RCTW9aSjk5WExqSTVMS3FKN0JXbUgyUQ?oc=5",
+   "published": "2026-12-10T14:16:00+00:00",
+   "title": "The Weekend According to Mike December 11th through 13th"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEVnVERyVnItUDFVRVlfV1RiN09HMU5GNFloV0ZETU9jN29YbVlEbzd0UjNILU1ENURaZ0luNDg1NV8wVENrTFMwUmd4MXlYQ1dvODhnaXhJeHUzOUpqa0VfbmNiWDlKQjNQa3g2UjBjeTRzZFdaalUzZ2hraWxvM21ZcG9aU3RCTW9aSjk5WExqSTVMS3FKN0JXbUgyUQ?oc=5",
+  "names": [],
+  "one_line": "A weekend events and entertainment guide.",
+  "recent": [
+   {
+    "published": "2026-12-10T14:16:00+00:00",
+    "source": "Audacy",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Audacy"
+  ],
+  "title": "The Weekend According to Mike December 11th through 13th",
+  "topic": "Weekend event guide",
+  "us": true
+ },
  "west-hollywood-cybertruck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -38469,12 +38391,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 200,
+    "hours": 201,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 2.8,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 31937
+    "views": 32085
    }
   ]
  },
@@ -38515,7 +38437,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 120,
+    "hours": 121,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
@@ -38549,12 +38471,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 121,
+    "hours": 122,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.3,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 45547
+    "views": 45645
    }
   ]
  },
@@ -38580,12 +38502,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 24,
+    "hours": 25,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 86828
+    "views": 88182
    }
   ]
  },
@@ -38611,21 +38533,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 72,
+    "hours": 73,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 122618
+    "views": 122992
    },
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 33430
+    "views": 33457
    }
   ]
  },
@@ -38666,16 +38588,16 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 216,
+    "hours": 217,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
-    "ratio": 3.4,
+    "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 141606
+    "views": 141750
    },
    {
     "channel": "Unreal Zone",
-    "hours": 168,
+    "hours": 169,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.6,
@@ -38684,12 +38606,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 143,
+    "hours": 144,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 44817
+    "views": 45295
    }
   ]
  },
@@ -38715,12 +38637,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 188,
+    "hours": 189,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.5,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 275295
+    "views": 275556
    }
   ]
  },

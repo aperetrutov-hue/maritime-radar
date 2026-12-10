@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 62,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -1386,6 +1386,104 @@
    "score": 25,
    "story": "master-boat-builders-suderman-young-tug",
    "title": "Master Boat Builders Delivers Second Escort Tug to Suderman & Young Towing Company",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "weekend-roundup-generic",
+   "title": "The Weekend According to Mike December 11th through 13th",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "Crash involving tanker truck causes fuel spill in Dix Hills",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "crew-member-arrested-contraband",
+   "title": "Crew Member Arrested After Contraband Found in Cabin",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "historic-el-nino-forecast",
+   "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cosco-shipping-methanol-containership",
+   "title": "Cosco Shipping Development signs $200m container ship order backed by 15-year charters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dnv-ntua-nuclear-commercial-shipping",
+   "title": "International Conference on Nuclear Propulsion for Shipping Tackles Deployment Barriers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "constellation-foresea-merger",
+   "title": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Amazon cruise ship grounding a warning of super El Niño risk to navigation?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "costa-deliziosa-new-york",
+   "title": "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "msc-cruises-caribbean-programme",
+   "title": "MSC Cruises launches winter 2028-29 Caribbean programme",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "One rescued, three missing after boat capsizes off the San Francisco coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
    "us": true
   }
  ],
