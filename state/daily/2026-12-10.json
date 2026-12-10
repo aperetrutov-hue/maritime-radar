@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 91,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -240,6 +240,11 @@
    "conf": 100,
    "reason": "Directly connected to the Middle East conflict and Gulf disruptions impacting oil supply routes and windfall profits.",
    "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical military confrontation involving Iran seizing US naval drones.",
+   "title": "Iran seizes third US unmanned underwater vehicle in latest operation"
   }
  ],
  "items": [
@@ -2040,6 +2045,34 @@
    "score": 65,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "Victims of San Francisco boat capsizing ID’d as two brothers — as search for third suspended",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seattle-parks-driftwood-relocation",
+   "title": "Seattle Parks Crew Relocates Driftwood at Don Armeni Boat Ramp as High Tides Reach 12 Feet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pipeline-masters-live-chat",
+   "title": "Live Chat real Day 1 of Pipeline Masters: “The difference between stupidity and genius is that genius has its limits”",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "east-brunswick-home-fire",
+   "title": "Fire leaves East Brunswick home under construction uninhabitable",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "thalia-street-recovery-briefing",
+   "title": "MEDIA AVAILABILITY: Thalia Street Recovery Unified Command to hold press briefing for Amer",
    "us": true
   }
  ],
