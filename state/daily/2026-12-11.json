@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -300,6 +300,34 @@
    "score": 10,
    "story": "breathless-horror-tugboat-review",
    "title": "Breathless Turns a Sunken Tugboat Into a Death Trap",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "north-wales-port-second-terminal",
+   "title": "'New chapter for North Wales port' as second terminal reopening confirmed",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Florida cruise ship passenger suddenly dies during Caribbean excursion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ss-united-states-reef",
+   "title": "Once the world's fastest ocean liner, the 990-foot SS United States was deliberately sunk off Florida in",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "namyeongho-disaster-documentary",
+   "title": "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic",
    "us": false
   }
  ],

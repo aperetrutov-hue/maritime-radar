@@ -3462,34 +3462,6 @@
   "topic": "Breathless movie review sunken tugboat",
   "us": false
  },
- "brightline-train-fatal-strike-florida": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -43,
-  "first_seen": "2026-12-03T23:54:37+00:00",
-  "headlines": [
-   "25-year-old killed after being struck by Brightline train"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDliVFhfR0ZFcVN5RlhjY3JSa2hObXFVY3Q1U3ptYXFEdDRwNjZMWklpZnpTaEZzbGVSNU5oWXFMSlZXaVVOdElXejZHUmFCMF9HbF9ZYWNZakMxS2k2Z19QeDhqVVk5Qm1pTkszRUc2SjlkbVVfWU5ibXRpOVpNQ2VxQ2NlT0xYTzZVdkpDdWJZQTBvT1VGSF9CM3c2VXdVdkpHbDF3UmIzUTEtLWlfODMxbG95VEpMM0JBMWUyeEJpYlU?oc=5",
-   "published": "2026-12-03T11:41:47+00:00",
-   "title": "25-year-old killed after being struck by Brightline train"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDliVFhfR0ZFcVN5RlhjY3JSa2hObXFVY3Q1U3ptYXFEdDRwNjZMWklpZnpTaEZzbGVSNU5oWXFMSlZXaVVOdElXejZHUmFCMF9HbF9ZYWNZakMxS2k2Z19QeDhqVVk5Qm1pTkszRUc2SjlkbVVfWU5ibXRpOVpNQ2VxQ2NlT0xYTzZVdkpDdWJZQTBvT1VGSF9CM3c2VXdVdkpHbDF3UmIzUTEtLWlfODMxbG95VEpMM0JBMWUyeEJpYlU?oc=5",
-  "names": [],
-  "one_line": "A 25-year-old was killed after being struck by a Brightline train.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "25-year-old killed after being struck by Brightline train",
-  "topic": "Fatal train strike",
-  "us": true
- },
  "britannia-pi-onboard-electrical-safety": {
   "alerted": null,
   "big_sent": false,
@@ -5440,7 +5412,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T17:10:28+00:00",
+  "brk_at": "2026-12-10T23:58:29+00:00",
   "brk_score": 58,
   "eff": 58,
   "first_seen": "2026-12-10T01:40:18+00:00",
@@ -5449,14 +5421,15 @@
    "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
    "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island",
    "Caribbean cruise excursion turns deadly after Florida woman falls into river",
-   "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean"
+   "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean",
+   "Florida cruise ship passenger suddenly dies during Caribbean excursion"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T23:28:22+00:00",
+  "last_seen": "2026-12-10T23:58:29+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSDRubEhycUhBWFVPLUJNUDRIMmJyNHpyX09JWFU0eGEwa2laNDN4aHB4bVo0VmNHWElEWlZIU1R6X2E2QUE4cFk0bVQwQWgyajhyNDNXUFM2aDBfcVVvVkxGazZNaXJKU3hqMmUzenBDazQ4Y0d0TGlIRWw3SjZzRGh5dWVzMDJuTDVxN3J6Yl9qaGR2aG5oUjl3S1hTREFUU3daRGlCbUpLamYtb1pzQ3dzeDBhYU4td1lHV2l3S0xEZTFUTVBDeDlwMEVGQQ?oc=5",
    "published": "2026-12-10T21:38:21+00:00",
-   "title": "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean"
+   "title": "Florida cruise ship passenger suddenly dies during Caribbean excursion"
   },
   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
   "names": [],
@@ -5470,6 +5443,11 @@
    {
     "published": "2026-12-10T19:36:06+00:00",
     "source": "AOL.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T21:38:21+00:00",
+    "source": "Daily Mail",
     "trade": false
    },
    {
@@ -13080,42 +13058,6 @@
   ],
   "title": "French naval shipbuilder unveils 70-metre drone carrier design",
   "topic": "French drone carrier design",
-  "us": false
- },
- "french-tugboat-strike-dec-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T23:54:37+00:00",
-  "brk_score": 25,
-  "eff": -33,
-  "first_seen": "2026-12-03T23:54:37+00:00",
-  "headlines": [
-   "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
-   "published": "2026-12-03T23:15:22+00:00",
-   "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation"
-  },
-  "link": "https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
-  "names": [],
-  "one_line": "Tugboat operators in 16 major French ports began an indefinite strike to defend cabotage regulations.",
-  "recent": [
-   {
-    "published": "2026-12-03T23:15:22+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
-  "topic": "French tugboat strike",
   "us": false
  },
  "french-tugboat-strike-suspended": {
@@ -22824,6 +22766,39 @@
   "topic": "Namo Yamuna cruise hangout",
   "us": false
  },
+ "namyeongho-disaster-documentary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:58:29+00:00",
+  "headlines": [
+   "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:58:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHJ4anhtSGRqaUpNV2VhUFF6VW5VQXEwTmRFRldlV3FDS0kwUXp6bXZXWGhuS3I5RHlucFBNR0s3TUNUdE1Ea0tUVG1OMUR1V0JiZDhNTUNoQmZrQUNyUkpUemVyRll4ZzdLUS1vZ1BINlh3QzhyTkZQT2F2dDNiOEttYXFJY2dqZURBMUZiLXpsTS0wZFZ2MWRaeERYcnJzdXpXZm1PWGR0NEVzM25vNkN6TFFleVpYaGhyUHRBU3NwblkxM21KbkwwMA?oc=5",
+   "published": "2026-12-10T23:49:51+00:00",
+   "title": "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHJ4anhtSGRqaUpNV2VhUFF6VW5VQXEwTmRFRldlV3FDS0kwUXp6bXZXWGhuS3I5RHlucFBNR0s3TUNUdE1Ea0tUVG1OMUR1V0JiZDhNTUNoQmZrQUNyUkpUemVyRll4ZzdLUS1vZ1BINlh3QzhyTkZQT2F2dDNiOEttYXFJY2dqZURBMUZiLXpsTS0wZFZ2MWRaeERYcnJzdXpXZm1PWGR0NEVzM25vNkN6TFFleVpYaGhyUHRBU3NwblkxM21KbkwwMA?oc=5",
+  "names": [],
+  "one_line": "A television program looks back at the historical 1970 Namyeongho ferry disaster and its low survival rate.",
+  "recent": [
+   {
+    "published": "2026-12-10T23:49:51+00:00",
+    "source": "SBS Star",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "SBS Star"
+  ],
+  "title": "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic",
+  "topic": "Namyeongho ferry disaster history",
+  "us": false
+ },
  "namyoung-ho-1970-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -22890,34 +22865,6 @@
   ],
   "title": "WATCH: President Trump speaks at National Christmas Tree Lighting 2026",
   "topic": "National Christmas Tree Lighting",
-  "us": true
- },
- "nc-officer-investigated-dragging-woman": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -48,
-  "first_seen": "2026-12-03T23:54:37+00:00",
-  "headlines": [
-   "North Carolina officer investigated for dragging woman out of home"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXRHZ0ViNTBZWXBRYVR5LXpneGJaTTN5RUpobHNTOWZUYTNvNDc0WjM5YUdlYWg5X1BOWllkUC1KY3RYd1Q1c25zNWFKdHYwM19XckpaSWJKWTBHS0UyM0ZWSkJFR0NaMnNiWWZZLThQcnc2R29fT2JVQ1RqWTNnazQ0SHlJeVJaSzY1VmJjbVN0cTI4dEUxZFpsQ2RzNEhoYTl4T2l3?oc=5",
-   "published": "2026-12-03T11:47:00+00:00",
-   "title": "North Carolina officer investigated for dragging woman out of home"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXRHZ0ViNTBZWXBRYVR5LXpneGJaTTN5RUpobHNTOWZUYTNvNDc0WjM5YUdlYWg5X1BOWllkUC1KY3RYd1Q1c25zNWFKdHYwM19XckpaSWJKWTBHS0UyM0ZWSkJFR0NaMnNiWWZZLThQcnc2R29fT2JVQ1RqWTNnazQ0SHlJeVJaSzY1VmJjbVN0cTI4dEUxZFpsQ2RzNEhoYTl4T2l3?oc=5",
-  "names": [],
-  "one_line": "A North Carolina officer is under investigation after being recorded dragging a woman out of her home.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "North Carolina officer investigated for dragging woman out of home",
-  "topic": "Officer investigated for dragging woman",
   "us": true
  },
  "nebraska-national-quarantine-unit-hantavirus": {
@@ -23402,6 +23349,39 @@
   "title": "North Topsail Beach urges residents to set storm debris at curb for pickup",
   "topic": "North Topsail Beach storm debris cleanup",
   "us": true
+ },
+ "north-wales-port-second-terminal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T23:58:29+00:00",
+  "headlines": [
+   "'New chapter for North Wales port' as second terminal reopening confirmed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T23:58:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGVWOHpxalpBb1BNTi1oOTdURDdUZkhzU0RVa1VQRFNxMGU2Tm9EWDFJVTlxMlhpZGk3UXd5LVA2SjJvRmtKdllIM2o0WVJuZkliTzdEX00yYmpwNDZpTWtZVEoyb2stS0NQaDh3clBLOTBGMF9fbU1fMnZYR1lJdzZZeUN0TnBSZGx0bHVxQlgwdFRjNVVFR2Zhd05mbXZ3bHc?oc=5",
+   "published": "2026-12-10T13:07:42+00:00",
+   "title": "'New chapter for North Wales port' as second terminal reopening confirmed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGVWOHpxalpBb1BNTi1oOTdURDdUZkhzU0RVa1VQRFNxMGU2Tm9EWDFJVTlxMlhpZGk3UXd5LVA2SjJvRmtKdllIM2o0WVJuZkliTzdEX00yYmpwNDZpTWtZVEoyb2stS0NQaDh3clBLOTBGMF9fbU1fMnZYR1lJdzZZeUN0TnBSZGx0bHVxQlgwdFRjNVVFR2Zhd05mbXZ3bHc?oc=5",
+  "names": [],
+  "one_line": "A second terminal reopening has been confirmed for a port in North Wales.",
+  "recent": [
+   {
+    "published": "2026-12-10T13:07:42+00:00",
+    "source": "Leader Live",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Leader Live"
+  ],
+  "title": "'New chapter for North Wales port' as second terminal reopening confirmed",
+  "topic": "North Wales port terminal reopening",
+  "us": false
  },
  "northern-ireland-whiskey-revival": {
   "alerted": null,
@@ -26948,42 +26928,6 @@
   "topic": "Antarctica Christmas cruise opening",
   "us": true
  },
- "polk-county-fake-cash-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T23:54:37+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-03T23:54:37+00:00",
-  "headlines": [
-   "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSE53WUVDclVFRzROb1hubGxfR2hUb2xZdEFYOVo2bEgtWEZLMFJOMWJfZWhIX0RJdXI0dGctelNaRnBnWC1nTnBXeWc3dldhNXF5Z0dQTldmYjYxNlp0anQ0WGpuVFJmWjE2VVVjdEtKem04ekl6WnVWeW1SeF8zWmVmTjJVYjJSODhXM0hZVDU4Z1pDcVprNWtFQjVDNkxxcEJDaFU1YkxtbThxM3RQOERydWlSRDAySTI5V2hMQjJYNnJtNmdwbHNfeHROTU9McC1HVUtQZDZ4aFZyU2U1UkJtc2RWM0phTmh0ckxMYS1OMlB5S0E?oc=5",
-   "published": "2026-12-03T19:01:38+00:00",
-   "title": "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSE53WUVDclVFRzROb1hubGxfR2hUb2xZdEFYOVo2bEgtWEZLMFJOMWJfZWhIX0RJdXI0dGctelNaRnBnWC1nTnBXeWc3dldhNXF5Z0dQTldmYjYxNlp0anQ0WGpuVFJmWjE2VVVjdEtKem04ekl6WnVWeW1SeF8zWmVmTjJVYjJSODhXM0hZVDU4Z1pDcVprNWtFQjVDNkxxcEJDaFU1YkxtbThxM3RQOERydWlSRDAySTI5V2hMQjJYNnJtNmdwbHNfeHROTU9McC1HVUtQZDZ4aFZyU2U1UkJtc2RWM0phTmh0ckxMYS1OMlB5S0E?oc=5",
-  "names": [],
-  "one_line": "A Polk County woman turned herself in after paying a rideshare driver with a fake $100 bill.",
-  "recent": [
-   {
-    "published": "2026-12-03T19:01:38+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Keep The Change: Polk County Woman Turns Herself In After Paying Ride-Share Driver With Fake $100",
-  "topic": "Woman turns herself in for fake cash",
-  "us": true
- },
  "pompano-beach-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -29047,34 +28991,6 @@
   "topic": "Rare sea snake washes ashore in San Diego",
   "us": true
  },
- "san-diego-river-man-rescued": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -28,
-  "first_seen": "2026-12-03T23:54:37+00:00",
-  "headlines": [
-   "Man rescued from San Diego River"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVUZGJVQ05UNTZydmxpOERJVVUtZXJzRUtLZ1E1Rm1LTkJZMzRwMHpqZG1wd0RFT2dTUTdCdmEwVFFkd3VFQjg5djNqd3pzVlVuNW1GLXZaclVWb0Z4NWhPaXBRVFRGMUhFc21hX3NSOXBPblMyTGlMR2k4ZkpVY05zVXFHNUh3bllVZg?oc=5",
-   "published": "2026-12-03T03:57:25+00:00",
-   "title": "Man rescued from San Diego River"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVUZGJVQ05UNTZydmxpOERJVVUtZXJzRUtLZ1E1Rm1LTkJZMzRwMHpqZG1wd0RFT2dTUTdCdmEwVFFkd3VFQjg5djNqd3pzVlVuNW1GLXZaclVWb0Z4NWhPaXBRVFRGMUhFc21hX3NSOXBPblMyTGlMR2k4ZkpVY05zVXFHNUh3bllVZg?oc=5",
-  "names": [],
-  "one_line": "A man was rescued from the San Diego River.",
-  "recent": [],
-  "score": 30,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man rescued from San Diego River",
-  "topic": "Man rescued from river",
-  "us": true
- },
  "san-francisco-1915-joy-zone-history": {
   "alerted": null,
   "big_sent": false,
@@ -30914,49 +30830,6 @@
   "topic": "RV Fire in south Phoenix",
   "us": true
  },
- "south-portland-tanker-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T23:54:37+00:00",
-  "brk_score": 45,
-  "eff": -13,
-  "first_seen": "2026-12-03T15:00:52+00:00",
-  "headlines": [
-   "Worker hospitalized after oil tanker crashes into utility truck in South Portland",
-   "Tanker truck crash shuts down both directions of I-20 in Gregg County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUdPQUNfbERrUlhFVVJ1SnJZbmxib1hsNTh1WndUdDVKVVpfeERGWGZvZ0dQdHRxT0ptM0M5RnJSZ1ZpaG80cGo1YUZDQU90dEs3MVVVMTdBUVAyTk9nZjhPX0RuSDR0eVN1R2U5a3BKYUVSMFZqUVM4My1BLVMtNkszb0dMUjVYQ2xYQ3ZzOXo3cno0ZnJZOUh1cHZ2aWlKQ2hMX3hpczBKSDB6VEp0eVVnWDFFcExYVW5maTJXTQ?oc=5",
-   "published": "2026-12-03T18:38:51+00:00",
-   "title": "Tanker truck crash shuts down both directions of I-20 in Gregg County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPN1ppcXgtZ01sZ094eEhDY2ttYTczamtxQkRWOG82dWR1TERfLWhSLWE3d2ZleG9Mb2xUQ1lsRC1nZDhlMGV4RG9aaG5WMl85bmQ4VUlxU0tGbm1aa1M1WnZ3T29KT3Z6Y1J3dHpmTGZCZWFGcDhvRXFnM3VEcGR0R2taa0h5UVpBUGVLUEtRWHZ2Z1VuNGdUVVRRZnFDMmswZjFmUkxLQTJtSGFvMVNEcmRuMzRQNzBTUURqdllUZXYyYm1SQWFVSTNCNzNzTHFNU3djeEI0THFRbF9JbEtXZ0NtQWdNcHRwNHpHWWZZZ0l0ck9aM0x4d2ZsWmFiQVJMeG9zQTN6M0pSQkVaR0JNazZzQWU?oc=5",
-  "names": [],
-  "one_line": "An oil tanker crashed into a utility truck in South Portland, sending a worker to the hospital.",
-  "recent": [
-   {
-    "published": "2026-12-03T14:52:00+00:00",
-    "source": "newscentermaine.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T18:38:51+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "newscentermaine.com",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Worker hospitalized after oil tanker crashes into utility truck in South Portland",
-  "topic": "Tanker truck crash South Portland",
-  "us": true
- },
  "south-uist-vehicle-fire": {
   "alerted": null,
   "big_sent": false,
@@ -31469,19 +31342,19 @@
   "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Baldwin County mermaid explores SS United States after sinking off Florida Panhandle",
    "Saying goodbye to the “Big U”",
    "Freediver becomes first mermaid to dive the SS United States artificial reef",
    "Massachusetts marine biologist to study life growing on SS United States, sunk to create artificial reef",
    "Mermaid explores SS United States after sinking off Florida Panhandle",
-   "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida"
+   "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida",
+   "Once the world's fastest ocean liner, the 990-foot SS United States was deliberately sunk off Florida in"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T23:58:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd1VKajNKOTdRTFQyT0ZROTB6aG1meldHQ1lZTzZ6R2lYb29Xa3lSOXRyTjJNWjZYd3VYcEVGX0o2eW9WNVB2UTBJMnZWTjZBRm1pNS1sQlI5RXFhSTlTZjIyWnpaRGEtYk9hTC1rM1U2QVM3b3VoaUlnVXBPVWFQdmFSeVRPYllCMFZtQ19GcHpMckJJQVE?oc=5",
-   "published": "2026-12-10T14:26:00+00:00",
-   "title": "Marine Biologist Launches Long-Term Study of Life on Sunken SS United States Wreck Off Florida"
+   "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQWEdKZ2NNanpXZ29OUFB0NGZUWHNuQnlXLTVaZS1KdGdTcWVrWkRPS1NEb3JacXZfdzhoajQ3MnI3U0ZVMGlVY1ZJRHk3MkxQTGN1dm1NSTdOTDY4dE9pV3Q2Q2Z5S216cDFQeUIxeVpISDNBY0Zvd3plQjh5LURvbWFtdEdOYnQxZmJfY3JFUXZXMjVqVm8wQVUtSFBFc3NEN2w1cTAycGJnOHBTTnBWNFVmQmpJNGsyR21Ib3R4d05iMXJTY0N4YWJVUGEzX3lzblB0QlVJeHNoR3NvN3d0NDN3N04tRmpMWTRvdXVqTjZaMHViTlR4dXR2Z3BVZWdUdnExV0U5dXIydXJTTzZrVnVZeldDMVNwbk9nb1M1akR4aUR1T205UVJrQUlvZW9fRXJlcGVLTkptclZwREZBSUF3cVFFaDVIbEtoUDA0dmNINnZjMklub01FakV4TWdxcDNobGtINmp3UnFkYVRkRnRMb3N0Y05sRHVkc1hsb1R3NTNwdkZ0NEFVeFpvLTBnOVY4Y2VGNVVjMmRDSVoxYl9Ual_SAaoDQVVfeXFMT2JyTW5ySlRpeHpsbVFPY1FDV014YzZoWmxqUlBtdlpFWVF6Tml5eGo0V29EbXotek4yVTJBcWZkY1hNSEJuV3ZmTVlpVkx4MlNPcU16QThMbnRrSm1LU1VQaG5PZ0JUZnlQUUIwNU1ZVHRWbVN5ZEJWNmVzdnpHSTBoVU1KOHBIZUdCWVFpSG9SN1JrcEZqaGFBWXJrQ3JQU215MjNHVmd6bDZoVW51QWRLa3p0eWNQLVd2d0I2d3lMRUZVRUVGQkt6bzZKUUVKQ0hGRVhHN2NMbXBmdnR1aXE3LTRlUnl6TUNodEtxaVNscUdRdGJNSlZUZGpUT3RHN1NoYnhWQ2phUVVIMkNmTWFlVTFQM1JhT0VXQkxmVEJBanM4VW5vMGRMVk1JbDlMdGdHa1JOV1I5OW11OVdISFh4U3kwZ1RQM3ZRczhmUjRJZWxnR0loYWtMZkFVSUxfek9LOFQzLVB0d0pZUTNMNjVWVTJ4eFNfZ3dzY1NHaFpvS0Q1ZTd1b2ZLcndleGpTSkFweEJCVnZ4VXVjc0dWenE5SV9NMlM1bUpB?oc=5",
+   "published": "2026-12-10T23:30:00+00:00",
+   "title": "Once the world's fastest ocean liner, the 990-foot SS United States was deliberately sunk off Florida in"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -31492,6 +31365,11 @@
    {
     "published": "2026-12-10T14:26:00+00:00",
     "source": "Wisevoter",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T23:30:00+00:00",
+    "source": "The Times of India",
     "trade": false
    }
   ],
@@ -31519,7 +31397,8 @@
    "United States Coast Guard (.mil)",
    "Get The Coast",
    "CBS News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "The Times of India"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -37040,49 +36919,6 @@
   ],
   "title": "Man arrested for allegedly beating woman with metal bat",
   "topic": "Man arrested for bat assault",
-  "us": true
- },
- "western-states-storm-cleanup": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T23:54:37+00:00",
-  "brk_score": 30,
-  "eff": -28,
-  "first_seen": "2026-12-03T15:20:15+00:00",
-  "headlines": [
-   "Western states clean up from deadly storms",
-   "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T23:54:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFIxb0RKMFN5bXI4Z3lTb3lNeVB3M25FamRmUnNmcHVtLTluRlRFbjB1dkpCU0xrVmxqVHkwU2U2S04zVk4zR2hJRkJWZXZXOGpheElFSmZ4OE1wTzdrZlQ1dVNiRTE2X0tuSTNzRE5SRmhBekM0TUdIeUI2ZWMyTVFKd0Q4S3JJVEFVT3JtNGlmOTJUaHpTOWxuNGRPekZOQWRmQWFGd01IY0dnZnBkbGdkSlJzaEZXQkRoS19lU05qMV9EbW1ZT3o1OWhLR1prNlFHRnV5Z1Q?oc=5",
-   "published": "2026-12-03T15:46:20+00:00",
-   "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFIxb0RKMFN5bXI4Z3lTb3lNeVB3M25FamRmUnNmcHVtLTluRlRFbjB1dkpCU0xrVmxqVHkwU2U2S04zVk4zR2hJRkJWZXZXOGpheElFSmZ4OE1wTzdrZlQ1dVNiRTE2X0tuSTNzRE5SRmhBekM0TUdIeUI2ZWMyTVFKd0Q4S3JJVEFVT3JtNGlmOTJUaHpTOWxuNGRPekZOQWRmQWFGd01IY0dnZnBkbGdkSlJzaEZXQkRoS19lU05qMV9EbW1ZT3o1OWhLR1prNlFHRnV5Z1Q?oc=5",
-  "names": [],
-  "one_line": "California firefighters carried out over 200 rescues and evacuations amid severe flooding.",
-  "recent": [
-   {
-    "published": "2026-12-03T12:06:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T15:46:20+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CBS News",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "California Flooding: Firefighters Carry Out More Than 200 Rescues and Evacuations",
-  "topic": "Western states storm cleanup",
   "us": true
  },
  "weston-missing-girl-search": {
