@@ -1014,40 +1014,6 @@
   "topic": "american-legion-donation",
   "us": true
  },
- "american-west-paddlewheeler-retirement": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-03T01:19:43+00:00",
-  "headlines": [
-   "American Cruise Lines retires American West paddlewheeler"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW84amZCS3pqM002RFAyZFp5QjM1THRuLXhnbUpreFFSMmJjZGdSVGxSTjhRa3BZQnE4OEFTRkxVb2tYdnFNYzludGZ2N2hJSVlxRlByT0xiczZ4VXZMMnd0S2RRYmx0aU11bXJRdHdrWEVmZ21oNHRfMGZYYkxKaVBCT0l6SVFTT2V3MWtvcHg0NjZvUnBRdkdZeDhCM0k?oc=5",
-   "published": "2026-12-03T01:16:33+00:00",
-   "title": "American Cruise Lines retires American West paddlewheeler"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW84amZCS3pqM002RFAyZFp5QjM1THRuLXhnbUpreFFSMmJjZGdSVGxSTjhRa3BZQnE4OEFTRkxVb2tYdnFNYzludGZ2N2hJSVlxRlByT0xiczZ4VXZMMnd0S2RRYmx0aU11bXJRdHdrWEVmZ21oNHRfMGZYYkxKaVBCT0l6SVFTT2V3MWtvcHg0NjZvUnBRdkdZeDhCM0k?oc=5",
-  "names": [],
-  "one_line": "American Cruise Lines has retired the American West paddlewheeler from its fleet.",
-  "recent": [
-   {
-    "published": "2026-12-03T01:16:33+00:00",
-    "source": "Travel Weekly",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Travel Weekly"
-  ],
-  "title": "American Cruise Lines retires American West paddlewheeler",
-  "topic": "American West paddlewheeler retirement",
-  "us": true
- },
  "american-west-retirement": {
   "alerted": null,
   "big_sent": false,
@@ -1718,42 +1684,6 @@
   ],
   "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera",
   "topic": "Arizona flood rescue caught on camera",
-  "us": true
- },
- "arizona-winter-storms": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T01:19:43+00:00",
-  "brk_score": 0,
-  "eff": -57,
-  "first_seen": "2026-12-03T01:19:43+00:00",
-  "headlines": [
-   "Arizona storms bring heavy rain and mountain snow"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2hiaGlaeTRLNWc5RDE2cXNsLWRjYkE4TzVXQTNsem5PbTYwNWFUdF92a1ViZlZGSjZ6Uk9ZTUdFaThmUVhvOHZwREs4S1hXWGVhRklsdk9fMGg5RGRFWlJFUktxZktkNnR3ODRDb2VMTGNTNV8tdUI4YmJKNFR0TDVEcHZ3RGFtNVFBVmZ6MS1OcFNPckVYNEtGbmVSTlFZdkJlV0NiOUZCN1N1VVV6ZEpmLXQ?oc=5",
-   "published": "2026-12-02T14:40:33+00:00",
-   "title": "Arizona storms bring heavy rain and mountain snow"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2hiaGlaeTRLNWc5RDE2cXNsLWRjYkE4TzVXQTNsem5PbTYwNWFUdF92a1ViZlZGSjZ6Uk9ZTUdFaThmUVhvOHZwREs4S1hXWGVhRklsdk9fMGg5RGRFWlJFUktxZktkNnR3ODRDb2VMTGNTNV8tdUI4YmJKNFR0TDVEcHZ3RGFtNVFBVmZ6MS1OcFNPckVYNEtGbmVSTlFZdkJlV0NiOUZCN1N1VVV6ZEpmLXQ?oc=5",
-  "names": [],
-  "one_line": "Winter storms brought heavy rain and mountain snow across parts of Arizona.",
-  "recent": [
-   {
-    "published": "2026-12-02T14:40:33+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Arizona storms bring heavy rain and mountain snow",
-  "topic": "Arizona storms bring rain and snow",
   "us": true
  },
  "arleigh-burke-flight-iii": {
@@ -12773,49 +12703,6 @@
   "topic": "Plug-in hybrid offshore support vessel",
   "us": false
  },
- "fleetzero-aet-hybrid-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-02T13:45:16+00:00",
-  "headlines": [
-   "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
-   "Fleetzero, AET Debut Plug-In Hybrid Vessel With About 10 MWh Battery",
-   "AET and Fleetzero claim record range on plug-in hybrid offshore vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGpWemUzMnFIQTktRV9TYkdLT0FvNU5rYUtjTmsyQ0VLZmJIU3ZGUXhXY2ppV3VzSXNYZHdjM0RVVmlzck8wak5ZRGxJNUIyY2lQb2dhWDF2UGtkNXd2MVN5djFSRXBfc0JLc1MyX3BmMzJGNlRRSVRhTEtMb3k3TTB1UXdiTjlqNEJPLXA0OGVNUU94dEtla2I1SnpRQVV1SWRUTnZDem1iZzVGVzFUN3ZPQ3hSU1FzSmxiSS1wM25OZw?oc=5",
-   "published": "2026-12-03T00:24:43+00:00",
-   "title": "AET and Fleetzero claim record range on plug-in hybrid offshore vessel"
-  },
-  "link": "https://www.marinelink.com/news/fleetzero-aet-unveil-recordrange-544722",
-  "names": [],
-  "one_line": "Fleetzero and AET have unveiled a retrofitted offshore support vessel with extended hybrid-electric range.",
-  "recent": [
-   {
-    "published": "2026-12-02T13:59:10+00:00",
-    "source": "The EV Report",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T00:24:43+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "MarineLink",
-   "The EV Report",
-   "TradeWinds News"
-  ],
-  "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
-  "topic": "Hybrid-electric offshore vessel",
-  "us": true
- },
  "floating-resort-cruise-review": {
   "alerted": null,
   "big_sent": false,
@@ -13953,42 +13840,6 @@
   "title": "Funchal New Year’s Eve Cruise Plans: 2 Ships Docked at Midnight",
   "topic": "Funchal New Year's Eve cruise plans",
   "us": false
- },
- "gabe-newell-counter-strike-knife": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-03T01:19:43+00:00",
-  "headlines": [
-   "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\""
-  ],
-  "hot": "gabe-newell-leviathan-superyacht",
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObHlmQUdXdHVuTUwyNkVhYmRTTENyaGZDWXhSWHc1NHJiemthQWt5QUtnRVdVcjk3ZUlzZ3lwdUNNTTVJSF9DZUZMNWNDR1lISDVjOHdCZDU5d2Vqd2ZsY1lZZXJ2YlE5LWdnc0RnV3hKVk1JdXprRzkyZmRoOXZmQk1MNGpnaUlMRW5CNWl0T1BaM0ZkMWRDNU0yUUFudWlUTWdXenNzRjFLOC13UFlCalJmWERXQzBHNXJvczZ3ck1QeVhXQklFcGpXa3J3d2RZVmFJYmtraTVJeV9KOEF5TC10R3ZrSDU3a3k2X01kVDd0TnhZUVQ5TF82OWVyMjE4?oc=5",
-   "published": "2026-12-03T00:49:44+00:00",
-   "title": "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\""
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObHlmQUdXdHVuTUwyNkVhYmRTTENyaGZDWXhSWHc1NHJiemthQWt5QUtnRVdVcjk3ZUlzZ3lwdUNNTTVJSF9DZUZMNWNDR1lISDVjOHdCZDU5d2Vqd2ZsY1lZZXJ2YlE5LWdnc0RnV3hKVk1JdXprRzkyZmRoOXZmQk1MNGpnaUlMRW5CNWl0T1BaM0ZkMWRDNU0yUUFudWlUTWdXenNzRjFLOC13UFlCalJmWERXQzBHNXJvczZ3ck1QeVhXQklFcGpXa3J3d2RZVmFJYmtraTVJeV9KOEF5TC10R3ZrSDU3a3k2X01kVDd0TnhZUVQ5TF82OWVyMjE4?oc=5",
-  "names": [
-   "Gabe Newell"
-  ],
-  "one_line": "Valve developers recalled having to talk Gabe Newell out of selling a real-life Counter-Strike knife.",
-  "recent": [
-   {
-    "published": "2026-12-03T00:49:44+00:00",
-    "source": "GamesRadar+",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "GamesRadar+"
-  ],
-  "title": "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife: What if \"someone got stabbed with that knife, Gabe?\"",
-  "topic": "Gabe Newell Counter-Strike knife anecdote",
-  "us": true
  },
  "gabe-newell-leviathan-superyacht": {
   "alerted": null,
@@ -22317,16 +22168,16 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Wednesday's headlines: NTSB releases findings on riverboat collision; ONYX Fest to replace Essence; woman killed in accidental shooting",
    "Electrical failure in tanker’s steering system likely caused New Orleans shipwreck, feds say",
    "NTSB report reveals steering issues before riverboat collision in New Orleans",
    "Video NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB releases report on tanker's collision with cruise ship in New Orleans",
-   "NTSB examines electrical component in Mississippi River tanker, riverboat collision"
+   "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
+   "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T01:01:32+00:00",
+  "last_seen": "2026-12-10T01:20:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KeTBiTXhwNGo5bkQ3TDVWdUVtYVhnX0dtUUZwR2hoSUEyZHN2UnR2OUdKYnhMZlRIOVMyRmdGZHV3VmJtN0UtZWVRU0w?oc=5",
    "published": "2026-12-10T00:55:24+00:00",
@@ -22340,11 +22191,6 @@
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
-   {
-    "published": "2026-12-09T17:58:24+00:00",
-    "source": "WWLTV.com",
-    "trade": false
-   },
    {
     "published": "2026-12-09T18:30:00+00:00",
     "source": "WDSU",
@@ -22439,6 +22285,11 @@
     "published": "2026-12-10T00:48:00+00:00",
     "source": "KTBS 3",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T00:09:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
   "score": 100,
@@ -22474,7 +22325,8 @@
    "wwltv.com",
    "The Shreveport-Bossier City Advocate",
    "ABC News - Breaking News, Latest News and Videos",
-   "KTBS 3"
+   "KTBS 3",
+   "CBS News"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -29941,40 +29793,6 @@
   "topic": "Sixth Icon-class ship construction",
   "us": true
  },
- "royal-danish-navy-engines": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-03T01:19:43+00:00",
-  "headlines": [
-   "Multiple 175D Engines Bound for Royal Danish Navy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/multiple-175d-engines-bound-for-royal-danish-navy",
-   "published": "2026-12-02T22:57:46+00:00",
-   "title": "Multiple 175D Engines Bound for Royal Danish Navy"
-  },
-  "link": "https://maritime-executive.com/article/multiple-175d-engines-bound-for-royal-danish-navy",
-  "names": [],
-  "one_line": "Everllence will supply 175D high-speed GenSets for four new support vessels for the Royal Danish Navy.",
-  "recent": [
-   {
-    "published": "2026-12-02T22:57:46+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Multiple 175D Engines Bound for Royal Danish Navy",
-  "topic": "Royal Danish Navy engine order",
-  "us": false
- },
  "royal-danish-navy-usvs-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -30692,38 +30510,28 @@
   "alerted": "2026-12-09T13:52:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T20:11:10+00:00",
+  "brk_at": "2026-12-10T01:20:56+00:00",
   "brk_score": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "One rescued, 3 still missing after boat capsizes off SF coast",
    "3 missing after boat capsizes off San Francisco coast",
    "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
    "1 rescued, 3 missing after boat capsizes off San Francisco",
    "3 boaters missing after boat capsizes near Golden Gate Bridge",
-   "3 missing after boat capsizes off San Francisco coast: Coast Guard"
+   "3 missing after boat capsizes off San Francisco coast: Coast Guard",
+   "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-09T23:24:58+00:00",
+  "last_seen": "2026-12-10T01:20:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXJ4WUVnZTBrRXVqazZRemplMXVYU291VEt2Q21GNjlDSXpWYmVGNmkwVjhsU0dSSEtMU2lFQnR1Wk5ieGZxMXlzOTc4bVExbm11MUFFVEJiTG01b2FuU1ZpSzU1SGZYTmdHdTI1RS1KSVdqRkE3Y2VFd3JIOWJOR1JnTjHSAYwBQVVfeXFMUFJZa1V1WXBjak1JZDJPd0x6Z0dHYVVYQ1BsMkhiSHp1ZWZOWlE2WTgtS3U2UWE4RDAtYmZXb0Z6dlk0ZGd3Wi15aDExc0x5TDdwcnFtaExLWUpBSC0tbFRsOHJWTGU4OUVEckVhcXJPQWkzUFRlaEo1WUtiNlBxWFpoVGw3STRmQlVpVHU?oc=5",
-   "published": "2026-12-09T19:44:43+00:00",
-   "title": "1 rescued, 3 missing after boat capsizes off San Francisco"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMURUTjFVNmZSV0lRVlJJTGVIYjNCMndYamRqSHZpSDZpMm0wMDR6aEJ3US1UT0djS0xPYUxMb3FGV2txY2E2TU9lQ1N1WTNENDNOVVE1V1RXUzdQblBMMm5YaTVkTDQtOGFkV1pFWnJMVE1LNk5jRlhBR055Vk1YZW1QelBPaG9SNkVmUnptcjFxSU1nU3NPd1NGM0tDSUVTWFpWMlgzMEVGeHZKRVV6X3BJVmlLdEE?oc=5",
+   "published": "2026-12-09T22:57:04+00:00",
+   "title": "2 Dead, 1 Missing After Boat Capsizes Off of the San Francisco Coast"
   },
   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMUQ2b2pfcTZ4dThuenRKQ21qZmtOTjlFTEJucDd5QmkwVmVHMUVxektrRmxlMTRFbDR6WlBqOWtaNDBVa0lyUDhlTEdZeTc2bnJ0dGJkZDU2Z1E0Qmd5VV9zT1RZLUdWZTZZMXpnMlhnbWFYRnZDUXBqc180azRMVDdRTUVTTUtQMHlxNkk2dHlDMzdTcUU0T1l6bkxMemR2V0d0SE1VODJLQTUyUzFkeWktN1dCcy1sd1R0aElmdWkzc2NjbDBCTXQ1TlNOWVBock1DNExhU0x6SlJFQWM5M2dKX1NNeWI0M21MdUNGU3JManlyV3phbFZOaldsZG8?oc=5",
   "names": [],
   "one_line": "The Coast Guard searches for three missing boaters after a vessel capsizes off San Francisco.",
   "recent": [
-   {
-    "published": "2026-12-09T12:41:45+00:00",
-    "source": "People.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T12:41:45+00:00",
-    "source": "People.com",
-    "trade": false
-   },
    {
     "published": "2026-12-09T14:56:01+00:00",
     "source": "NewsNation",
@@ -30743,6 +30551,11 @@
     "published": "2026-12-09T19:44:43+00:00",
     "source": "NBC Bay Area",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T22:57:04+00:00",
+    "source": "KQED",
+    "trade": false
    }
   ],
   "score": 90,
@@ -30754,7 +30567,8 @@
    "KTVU",
    "ABC10",
    "NBC Bay Area",
-   "upi"
+   "upi",
+   "KQED"
   ],
   "title": "Coast Guard searches for 3 missing boaters after San Francisco capsizing",
   "topic": "San Francisco boat capsizes",
@@ -34863,42 +34677,6 @@
   ],
   "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
   "topic": "Tempe house fire rescue",
-  "us": true
- },
- "tennessee-jail-kitchen-explosion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T01:19:43+00:00",
-  "brk_score": 0,
-  "eff": -57,
-  "first_seen": "2026-12-03T01:19:43+00:00",
-  "headlines": [
-   "16 injured, including inmates, in Tennessee jail kitchen explosion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T01:19:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmhFMlZJSmV2TmZNT2hJT2NGQUdoZW9hS3d6ZDJRamNCV0p1LUxZZDhvcE9TOHNQaWtQcDlvUkw4bVo0QzRBODB3V2tQalNYa0xXOW81N2NNZXlkMzdHVmgwQ1BuOEZHR3hGR3dDLW1FMXpsYWhFLWhmSUh0a08xYWZSVzVSajExRXNldk5hbm5rcnBZWlhHTzNqNFBwQU1VTldDR1IwTUJGc3Jjd0HSAa4BQVVfeXFMUFpoRTJWSUpldk5mTU9oSU9jRkFHaGVvYUt3emQyUWpjQldKdS1MWWQ4b3BPUzhzUGlrUHA5b1JMOG1aNEM0QTgwd1drUGpTWGtMVzlvNTdjTWV5ZDM3R1ZoMENQbjhGR0d4Rkd3Qy1tRTF6bGFoRS1oZklIdGtPMWFmUlc1UmoxMUVzZXZOYW5ua3JwWVpYR08zajRQcEFNVU5XQ0dSME1CRnNyY3dB?oc=5",
-   "published": "2026-12-02T23:41:00+00:00",
-   "title": "16 injured, including inmates, in Tennessee jail kitchen explosion"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmhFMlZJSmV2TmZNT2hJT2NGQUdoZW9hS3d6ZDJRamNCV0p1LUxZZDhvcE9TOHNQaWtQcDlvUkw4bVo0QzRBODB3V2tQalNYa0xXOW81N2NNZXlkMzdHVmgwQ1BuOEZHR3hGR3dDLW1FMXpsYWhFLWhmSUh0a08xYWZSVzVSajExRXNldk5hbm5rcnBZWlhHTzNqNFBwQU1VTldDR1IwTUJGc3Jjd0HSAa4BQVVfeXFMUFpoRTJWSUpldk5mTU9oSU9jRkFHaGVvYUt3emQyUWpjQldKdS1MWWQ4b3BPUzhzUGlrUHA5b1JMOG1aNEM0QTgwd1drUGpTWGtMVzlvNTdjTWV5ZDM3R1ZoMENQbjhGR0d4Rkd3Qy1tRTF6bGFoRS1oZklIdGtPMWFmUlc1UmoxMUVzZXZOYW5ua3JwWVpYR08zajRQcEFNVU5XQ0dSME1CRnNyY3dB?oc=5",
-  "names": [],
-  "one_line": "A kitchen explosion at a Tennessee jail injured 16 people, including inmates.",
-  "recent": [
-   {
-    "published": "2026-12-02T23:41:00+00:00",
-    "source": "WKYT",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WKYT"
-  ],
-  "title": "16 injured, including inmates, in Tennessee jail kitchen explosion",
-  "topic": "Tennessee jail kitchen explosion",
   "us": true
  },
  "terra-nova-antarctic-season": {
