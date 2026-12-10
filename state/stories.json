@@ -7046,6 +7046,41 @@
   "topic": "Coast Guard cutter security incident",
   "us": true
  },
+ "coast-guard-cutter-trespassing-mackinac": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T13:17:48+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-10T13:17:48+00:00",
+  "headlines": [
+   "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T13:17:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTzFQc20zWDU2ZVR5N3hzaFNrZnhTbHpYbkZYX04tOXJBUFpna3A3ZjN6c3JUY2h3UHFIa1d3ZXNWRUwwQVE4RmhfWnRZbE1hdXBSTVlObUpUS20waU9mdWtTX0dFOVVHYnE0em9OU2xjZy1qNmhHSGhmakVpQ1NUcFg2Z0oxQi1ZNXEzYVl3SDVrRW1pTmZWUlBNakVILVF1VzQ5UDR0Zm0wenNKLUU4Wkt3b0ZBRTVHbGdEUkdNLUo4QjZJS0Q5d2hzSWoxcWVIRE15LXQ0YTBOZVp1YVZsUmhQQzdxSE5MTDFF?oc=5",
+   "published": "2026-12-10T12:14:27+00:00",
+   "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTzFQc20zWDU2ZVR5N3hzaFNrZnhTbHpYbkZYX04tOXJBUFpna3A3ZjN6c3JUY2h3UHFIa1d3ZXNWRUwwQVE4RmhfWnRZbE1hdXBSTVlObUpUS20waU9mdWtTX0dFOVVHYnE0em9OU2xjZy1qNmhHSGhmakVpQ1NUcFg2Z0oxQi1ZNXEzYVl3SDVrRW1pTmZWUlBNakVILVF1VzQ5UDR0Zm0wenNKLUU4Wkt3b0ZBRTVHbGdEUkdNLUo4QjZJS0Q5d2hzSWoxcWVIRE15LXQ0YTBOZVp1YVZsUmhQQzdxSE5MTDFF?oc=5",
+  "names": [],
+  "one_line": "A man accused of illegally boarding a Coast Guard cutter was later arrested for trespassing on the Mackinac Bridge.",
+  "recent": [
+   {
+    "published": "2026-12-10T12:14:27+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge",
+  "topic": "Coast Guard cutter trespassing incident",
+  "us": true
+ },
  "coast-guard-cutter-vincent-danz-guam": {
   "alerted": null,
   "big_sent": false,
@@ -8327,25 +8362,25 @@
   "alerted": "2026-12-07T19:54:35+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T11:40:25+00:00",
+  "brk_at": "2026-12-10T13:17:48+00:00",
   "brk_score": 90,
   "checked_old": null,
   "eff": 90,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "35-Year-Old Cruise Passenger Now Missing for 4 Days as Police Continue to Ask for Help",
    "Cruise Passenger Missing After He Disembarked Ship at Caribbean Port and Never Returned",
    "Has the missing Costa Favolosa passenger been found? Not yet; St. Kitts police still appealing",
    "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
    "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
-   "Police Search for Missing Hungarian Cruise Passenger in St Kitts"
+   "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
+   "Police searching for cruise passenger who never returned to ship after Caribbean port stop"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-10T11:40:25+00:00",
+  "last_seen": "2026-12-10T13:17:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVmh6Sl9UUEoyOC15NlVkOHJSbGxJTWhXanpIVmhBTDU1VjZpZ19WS0dsQmY5c2p0YWdTZFVBNEo4RktkRlR6UlVPYUFWQ2xua2JpOUUwTUFkeGRlcVRVUUpEelBOS0U?oc=5",
-   "published": "2026-12-10T11:08:47+00:00",
-   "title": "Police Search for Missing Hungarian Cruise Passenger in St Kitts"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlItSFVFY2VhbjBjamhMeHZTVXc2ZTlfYjVtZUltSElBWm1OY3pFSWttVmRZMGVoNlBWU2xxa3d0TWxOYnRiWDR1STZFR2x1clZjM1dyZk9nY3ctX19vN1Vxc19jTGRiVEYyLV9IVDVfWkZxd3JwTlN1UTlNMVlDU2d2U0t2TXZmbjh2MHJiSEluQTR3UFBYNDBHZzNYbHBxUTNoczh5RXg2WmxKekHSAbMBQVVfeXFMTXQzaWw3a3QxUUxaSG14UGdUZkVfX0F5MHVBaW5Va3FuUU9MMUNobUItaGFjV3BRM28tcWw0cmdUNnNiTmx1WUNsVmdHekxGaExRWVRiNFVmQ2VRNGFRRGFqX3p5ZmJVeDlSdUNHSktSQTRUTExuT3hzQnpsUHhjZ1VFWDV1eE5oS2tIel8tY01RUmRveHV6bXNCcTdmRmlDTzZiUHZyU0k4bklUckZtZmNHVm8?oc=5",
+   "published": "2026-12-10T12:26:18+00:00",
+   "title": "Police searching for cruise passenger who never returned to ship after Caribbean port stop"
   },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2tLRlhCN1Nyc3g4YzZsNk55WkRkVG42SnhpQUIwbmtzRDFFd2NmM2Fva0FJUU9TWVhsMXpMNHRPWi1RTzlrS3VybWRqZE90VG1lQ0dqUkdPZjRWS3N3NEZvRGR3MUZSRVRPaDRnVHVyZG4tdXFyUEJONDBnRVZPUzgzUjlpdkpzRWdCcHdoUWhlQVJS?oc=5",
   "names": [
@@ -8362,6 +8397,16 @@
    {
     "published": "2026-12-10T11:08:47+00:00",
     "source": "bsinews.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T12:26:18+00:00",
+    "source": "FOX 9 Minneapolis-St. Paul",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T12:26:18+00:00",
+    "source": "LiveNOW from FOX",
     "trade": false
    }
   ],
@@ -8380,7 +8425,9 @@
    "Nacionale",
    "Clarin.com",
    "Antigua News",
-   "bsinews.id"
+   "bsinews.id",
+   "FOX 9 Minneapolis-St. Paul",
+   "LiveNOW from FOX"
   ],
   "title": "Cruise Passenger Vanishes After Leaving Ship At Caribbean Port, Police Say",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -21887,10 +21934,11 @@
    "Family of glam designer who died in Montauk yacht mystery get thrown for legal loop in $50M lawsuit",
    "Hamptons yacht owner sued over Irish fashion designer's mystery death attempts to use legal loophole",
    "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist",
-   "Designer found dead aged 33 on Montauk yacht as family face major setback"
+   "Designer found dead aged 33 on Montauk yacht as family face major setback",
+   "Lawyers for family of Irish designer who died in Montauk yacht mystery vow to go to trial"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T11:20:59+00:00",
+  "last_seen": "2026-12-10T13:17:48+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcGlFNjk4TFdQcUlkSjRkc3pqTWYtNzMzSlJZV2dqYzNYdmpKN09GUHA1V0ZPVlNOUW81V21BM2ZTUlBzeTJNRkpxcEtmMnVxWkVuWk14cmFkNXdTZjJkeVV2ZmhCbXpiNlRCa0NrSTZFTjhkX2ExNnFYTTB5Y2Y3MkJscWtxSzA?oc=5",
    "published": "2026-12-10T10:47:08+00:00",
@@ -21904,6 +21952,11 @@
     "published": "2026-12-10T10:47:08+00:00",
     "source": "VT",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T10:19:00+00:00",
+    "source": "Sunday World",
+    "trade": false
    }
   ],
   "score": 62,
@@ -21911,7 +21964,8 @@
    "New York Post",
    "Irish Star",
    "BizPac Review",
-   "VT"
+   "VT",
+   "Sunday World"
   ],
   "title": "Family seeking $50 million over designer’s mysterious Montauk yacht death faces new legal twist",
   "topic": "Montauk yacht mystery lawsuit",
@@ -30943,6 +30997,33 @@
   "title": "Where the Sea Left Its Ships Along MENA's Shores",
   "topic": "Shipwrecks along MENA shores",
   "us": false
+ },
+ "sikorsky-hh52a-seaguard-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T13:17:48+00:00",
+  "headlines": [
+   "Sikorsky HH-52A Seaguard — History, Specs & Stories"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T13:17:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aenFyM0ZBbDR6RWItc2FSX1IxQklCNk8wSElPYV9kcThqX0ItMUpQcmFFQXRISl9PNGkzb0s4S3MwYWpxTVo1amFnSmtiUkR3TXNfTnFzMA?oc=5",
+   "published": "2026-12-09T20:44:24+00:00",
+   "title": "Sikorsky HH-52A Seaguard — History, Specs & Stories"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aenFyM0ZBbDR6RWItc2FSX1IxQklCNk8wSElPYV9kcThqX0ItMUpQcmFFQXRISl9PNGkzb0s4S3MwYWpxTVo1amFnSmtiUkR3TXNfTnFzMA?oc=5",
+  "names": [],
+  "one_line": "An article details the history, specifications, and service stories of the Sikorsky HH-52A Seaguard helicopter.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "MiGFlug"
+  ],
+  "title": "Sikorsky HH-52A Seaguard — History, Specs & Stories",
+  "topic": "Sikorsky HH-52A Seaguard history",
+  "us": true
  },
  "siloam-springs-tornado": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 52,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -128,6 +128,16 @@
    "conf": 80,
    "reason": "National security policy regarding nuclear-armed naval vessels",
    "title": "Japan May Allow Nuclear-Armed Ships To Make Emergency Port Calls Under New Security Strategy"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Boxing robots and Putin phones it in: photos of the day – Thursday"
+  },
+  {
+   "conf": 90,
+   "reason": "Filipino seafarer rescued from a Russian military recruitment scheme tied to the war in Ukraine.",
+   "title": "Filipino seafarer rescued from Russian military recruitment scheme"
   }
  ],
  "items": [
@@ -1242,6 +1252,34 @@
    "score": 40,
    "story": "uscg-usv-surveillance-demo",
    "title": "US Coast Guard To Get Chaser Unmanned Surface Vessels Under $24.7 Million DHS Contract",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-cutter-trespassing-mackinac",
+   "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sikorsky-hh52a-seaguard-history",
+   "title": "Sikorsky HH-52A Seaguard — History, Specs & Stories",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "montauk-yacht-mystery-lawsuit",
+   "title": "Lawyers for family of Irish designer who died in Montauk yacht mystery vow to go to trial",
    "us": true
   }
  ],
