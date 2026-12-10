@@ -16245,40 +16245,6 @@
   "topic": "New pusher tug delivery",
   "us": true
  },
- "historic-caerphilly-mill-titanic": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-03T07:43:01+00:00",
-  "headlines": [
-   "Historic Caerphilly mill with links to Titanic sold"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNekFfeWVtSVNWLURPRGJoMTg5WllWcjBlQThIQnB3Y0F0NENBUS1ZRUdaRU1WTkthbDBsaGdBMEd2QXF0UjZIQXhfVkk4R0xtV0w5UWFoUzBPTFBuVy14SGJ0S2FjcHAwUWRfV05rbHNpR1BKaVRSU29yR1UzNGlYTk9NeU8?oc=5",
-   "published": "2026-12-03T07:07:01+00:00",
-   "title": "Historic Caerphilly mill with links to Titanic sold"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNekFfeWVtSVNWLURPRGJoMTg5WllWcjBlQThIQnB3Y0F0NENBUS1ZRUdaRU1WTkthbDBsaGdBMEd2QXF0UjZIQXhfVkk4R0xtV0w5UWFoUzBPTFBuVy14SGJ0S2FjcHAwUWRfV05rbHNpR1BKaVRSU29yR1UzNGlYTk9NeU8?oc=5",
-  "names": [],
-  "one_line": "A historic Caerphilly mill with historical links to the Titanic has been sold.",
-  "recent": [
-   {
-    "published": "2026-12-03T07:07:01+00:00",
-    "source": "Wales 247",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Wales 247"
-  ],
-  "title": "Historic Caerphilly mill with links to Titanic sold",
-  "topic": "Titanic linked mill sold",
-  "us": false
- },
  "ho-chi-minh-city-fishing-boat-sinks": {
   "alerted": null,
   "big_sent": false,
@@ -20769,40 +20735,6 @@
   "topic": "Martin Lynes profile series",
   "us": false
  },
- "martins-ferry-demolition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-03T07:43:01+00:00",
-  "headlines": [
-   "Four crumbling Pearl Street buildings in Martins Ferry eyed for demolition"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQXpJYXEyUFF1Z1FfZXRLM3lwXzMybkhSQ0NZMXczbFpZdlBWLThIMGIwT0NSa2ZhcmpSREpoenZnSjFDcEtkU1d4NW5MbGx0VnBJSGo1THc2dm45dC1BTDEwS2VVYXNTUXZlWTFMNUhBN0pQZjVNdkJ3VWtNTlJuRWNtTDEtaWltNm1OVDlkNnAydTdFVzZKd0pmYnlqVnZEQ1JVQ2NIazBTdnVzV1FhWl8zRW5HNGc1QldQSEkxd2xBeWViTkw2TXhlRGhkemRuN3YzRFlUQ3pYc001ckdERE03SGlieG52ZUxRN0JfV2lZQUQ5MVpMOEhxSlI3N3dUelFiekl0UzhrcFFwa1pUWHRTWkZqSzhFT2c?oc=5",
-   "published": "2026-12-03T03:51:43+00:00",
-   "title": "Four crumbling Pearl Street buildings in Martins Ferry eyed for demolition"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQXpJYXEyUFF1Z1FfZXRLM3lwXzMybkhSQ0NZMXczbFpZdlBWLThIMGIwT0NSa2ZhcmpSREpoenZnSjFDcEtkU1d4NW5MbGx0VnBJSGo1THc2dm45dC1BTDEwS2VVYXNTUXZlWTFMNUhBN0pQZjVNdkJ3VWtNTlJuRWNtTDEtaWltNm1OVDlkNnAydTdFVzZKd0pmYnlqVnZEQ1JVQ2NIazBTdnVzV1FhWl8zRW5HNGc1QldQSEkxd2xBeWViTkw2TXhlRGhkemRuN3YzRFlUQ3pYc001ckdERE03SGlieG52ZUxRN0JfV2lZQUQ5MVpMOEhxSlI3N3dUelFiekl0UzhrcFFwa1pUWHRTWkZqSzhFT2c?oc=5",
-  "names": [],
-  "one_line": "Four crumbling buildings in Martins Ferry are eyed for demolition.",
-  "recent": [
-   {
-    "published": "2026-12-03T03:51:43+00:00",
-    "source": "WTOV",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "WTOV"
-  ],
-  "title": "Four crumbling Pearl Street buildings in Martins Ferry eyed for demolition",
-  "topic": "Building demolition",
-  "us": true
- },
  "maryland-route-97-school-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -22231,20 +22163,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB releases report on tanker's collision with cruise ship in New Orleans",
    "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
    "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
    "NTSB examines electrical component in investigation of Mississippi River tanker crash",
    "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says",
-   "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans"
+   "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
+   "NTSB Details Tanker Failure Before River Cruise Ship Sank"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T06:11:20+00:00",
+  "last_seen": "2026-12-10T07:48:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWFvV1lzUnduN181aGZPWVJWQWNsa0hjNHh3R2V3VEt5SncxWEdTamNkUmR5VUgzQlhTS1VOOVVXOHF5bzJYMVBjT1kzbnBWOE1GdjQ4c2sta01rM0VtWDZDUGE4XzV0c2RkbERfQ05iU3FVdzRwTGhMZ0lWUWczWExWcndnVWlvMDRqS3dwSWhhZ9IBnwFBVV95cUxQRWI2NzVxVnR2bTVZMkdRZXdkSTlMR2VaaXFTVlM1SXk1MXRxZzBTWWRWejBacS1keW43ak5YWnh0eHpMMjZMUHpKQzlheWJ5VUJMam82U01Sa3FwTS10ZTJTczVHT2pQV0J4dWxaUS12eUwwWDJSSWJvSVVlZUtiMDB6N0w0NDFSdVJEMVU2TGhsUW45V0NiS1ZTNkd2TWs?oc=5",
-   "published": "2026-12-10T05:22:39+00:00",
-   "title": "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HYWVyY1d0UGNDcDhUbXZfdzU1RjNkYlNJbEgxN2xOS1dEa2dXMncyRGlGclFfX0VKU0FpYUlEbkFsOUdDNVo2YlFnVlZyZ0NMMF9qbjNzeEtQcHhVdmdEaDlXeW43cUkwVUxOMFU0a1k?oc=5",
+   "published": "2026-12-10T07:35:14+00:00",
+   "title": "NTSB Details Tanker Failure Before River Cruise Ship Sank"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22255,18 +22187,8 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-09T18:38:46+00:00",
-    "source": "cedarnews.net",
-    "trade": false
-   },
-   {
     "published": "2026-12-09T19:49:48+00:00",
     "source": "Baltimore Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T18:50:51+00:00",
-    "source": "Yahoo",
     "trade": false
    },
    {
@@ -22315,11 +22237,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-09T19:36:48+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
     "published": "2026-12-10T00:48:00+00:00",
     "source": "KTBS 3",
     "trade": false
@@ -22342,6 +22259,11 @@
    {
     "published": "2026-12-10T05:22:39+00:00",
     "source": "Baird Maritime",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T07:35:14+00:00",
+    "source": "cwibc.co.id",
     "trade": false
    }
   ],
@@ -22382,7 +22304,8 @@
    "CBS News",
    "NewsBreak: Local News & Alerts",
    "Fox 10 News",
-   "Baird Maritime"
+   "Baird Maritime",
+   "cwibc.co.id"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24114,42 +24037,6 @@
   "topic": "Musical theatre performance",
   "us": true
  },
- "netherlands-us-caribbean-counterdrug-agreement": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-03T07:43:01+00:00",
-  "headlines": [
-   "Netherlands renews Caribbean counterdrug agreement with US for five years"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/netherlands-us-caribbean-counterdrug-renewal",
-   "published": "2026-12-03T06:11:43+00:00",
-   "title": "Netherlands renews Caribbean counterdrug agreement with US for five years"
-  },
-  "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/netherlands-us-caribbean-counterdrug-renewal",
-  "names": [
-   "Friesland"
-  ],
-  "one_line": "The Netherlands and the US renewed a five-year Caribbean counterdrug agreement allowing unarmed surveillance flights.",
-  "recent": [
-   {
-    "published": "2026-12-03T06:11:43+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Netherlands renews Caribbean counterdrug agreement with US for five years",
-  "topic": "Netherlands US counterdrug agreement",
-  "us": true
- },
  "neversoft-caps-rib-industry": {
   "alerted": null,
   "big_sent": false,
@@ -25549,44 +25436,6 @@
   "title": "Fincantieri begins construction of Oceania Cruises’ second Sonata-class ship, Oceania Arietta",
   "topic": "Oceania Arietta construction",
   "us": false
- },
- "oceania-arietta-steel-cutting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Oceania Cruises Cuts Steel for Sonata-Class Arietta",
-   "Construction begins on second ship in series for Oceania Cruises"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/cruise/oceania-arietta-steel-cutting-genoa",
-   "published": "2026-12-03T06:25:53+00:00",
-   "title": "Construction begins on second ship in series for Oceania Cruises"
-  },
-  "link": "https://www.bairdmaritime.com/passenger/cruise/oceania-arietta-steel-cutting-genoa",
-  "names": [
-   "Gianluca Catalan"
-  ],
-  "one_line": "Construction has officially begun on the second Sonata-class cruise ship for Oceania Cruises.",
-  "recent": [
-   {
-    "published": "2026-12-03T06:25:53+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Industry News",
-   "Baird Maritime"
-  ],
-  "title": "Construction begins on second ship in series for Oceania Cruises",
-  "topic": "Oceania Arietta steel cutting",
-  "us": true
  },
  "oceania-cruises-around-the-world-voyage": {
   "alerted": null,
@@ -30519,35 +30368,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T15:20:01+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-10T07:48:01+00:00",
+  "brk_score": 78,
   "eff": 74,
   "first_seen": "2026-12-09T15:20:01+00:00",
   "headlines": [
-   "Three boaters missing after vessel capsizes off SF coast"
+   "Three boaters missing after vessel capsizes off SF coast",
+   "Two dead after boat capsizes off US coast with one person still missing"
   ],
-  "hot": null,
-  "last_seen": "2026-12-09T15:20:01+00:00",
+  "hot": "san-francisco-boat-capsizes",
+  "last_seen": "2026-12-10T07:48:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQdIBngFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQQ?oc=5",
-   "published": "2026-12-09T05:52:46+00:00",
-   "title": "Three boaters missing after vessel capsizes off SF coast"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHpjR25PV3NEQ2pQU1o4TVFBN1JsdEZIUFFOTWxIOGNoZHRDQV9VbEpzUVFuZENZVHRUeDFCbGFSeGNINjBzM21pTEZxbjM0SHFmOVJ3QzhPN0Yzb3pYckJ6YkQ4THJMVnNyRXBTNHc5cGhHM3NQUi1fVHdQM2hReFBDamh6TTBQa01F?oc=5",
+   "published": "2026-12-10T07:43:00+00:00",
+   "title": "Two dead after boat capsizes off US coast with one person still missing"
   },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQdIBngFBVV95cUxNcWdVbnpzc29lN0ZBVW9kdk45clFDbmR5cmdOTjAyaURYWTU4RzViSzR0SXBseERLMFRWNTBmR0c1SUhtUWc0R3FHeWxoNEVGUHd4bXFLYWQ5OU1RNUZZbC1hdDV2NW45Y3BGSkY3RnRvbFRvV3BLSDZtUEZ3MEs0RGpSajJXaUE1NVRxVDVPNTNiTEt2N0RJa1Qxbk9qQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHpjR25PV3NEQ2pQU1o4TVFBN1JsdEZIUFFOTWxIOGNoZHRDQV9VbEpzUVFuZENZVHRUeDFCbGFSeGNINjBzM21pTEZxbjM0SHFmOVJ3QzhPN0Yzb3pYckJ6YkQ4THJMVnNyRXBTNHc5cGhHM3NQUi1fVHdQM2hReFBDamh6TTBQa01F?oc=5",
   "names": [],
-  "one_line": "Three boaters are missing after a vessel capsized off the San Francisco coast.",
+  "one_line": "Two people were found dead and one is still missing after a boat capsized off the US coast.",
   "recent": [
    {
-    "published": "2026-12-09T05:52:46+00:00",
-    "source": "KRON4",
+    "published": "2026-12-10T07:43:00+00:00",
+    "source": "The Mirror",
     "trade": false
    }
   ],
-  "score": 75,
+  "score": 78,
   "sources": [
-   "KRON4"
+   "KRON4",
+   "The Mirror"
   ],
-  "title": "Three boaters missing after vessel capsizes off SF coast",
+  "title": "Two dead after boat capsizes off US coast with one person still missing",
   "topic": "San Francisco boat capsizes",
   "us": true
  },
@@ -31137,46 +30988,6 @@
   ],
   "title": "New floating platform keeps legacy pond retrievals moving at Sellafield",
   "topic": "Sellafield floating platform retrievals",
-  "us": false
- },
- "senator-dardanelles-grounding": {
-  "alerted": "2026-12-03T07:43:01+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T07:43:01+00:00",
-  "brk_score": 75,
-  "eff": 10,
-  "first_seen": "2026-12-02T20:27:10+00:00",
-  "headlines": [
-   "Russian-Flagged Tanker Senator Hits Bridge and Runs Aground in the Dardanelles",
-   "Russian vessel hits bridge in Dardanelles"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T07:43:01+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/russian-vessel-hits-bridge-in-dardanelles/",
-   "published": "2026-12-03T06:23:41+00:00",
-   "title": "Russian vessel hits bridge in Dardanelles"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/russian-vessel-hits-bridge-in-dardanelles/",
-  "names": [
-   "Senator"
-  ],
-  "one_line": "A Russian-flagged vessel collided with a bridge and grounded in the Dardanelles.",
-  "recent": [
-   {
-    "published": "2026-12-03T06:23:41+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "Data Portuaria",
-   "Insurance Marine News"
-  ],
-  "title": "Russian vessel hits bridge in Dardanelles",
-  "topic": "Tanker hits bridge and grounds",
   "us": false
  },
  "senegal-mauritania-migrant-boat-missing": {
