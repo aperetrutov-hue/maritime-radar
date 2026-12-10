@@ -10162,44 +10162,6 @@
   "topic": "DC aircraft crash study Q&A",
   "us": true
  },
- "death-row-inmate-update": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Death row inmate Christa Pike moved out of solitary confinement after surviving botched execution",
-   "Tennessee agrees to move Christa Pike out of isolation after botched execution"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T23:59:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXRwWE1nNUFDUXNXQi1zUHlBSTEzM180TnNYRWNyQkM2S1I5Z2JTWXdWTTkyeUcxeXZFMExMcXZQUEtzSC1ZNHVXSGliaVF2X3hNQl9HT0x1dXNaUXhvdkZRSXhKTW0xbmRSVE9sYVdpYXBRam9LWmFQSmYwOWxYOGllVHlocjFOR0ZHQWtUaS0zWUpXcXV2aHoxdFRsa3R5bXB0Wm9fanFrelQzYXlkY2E4NDM3UmJQZl93ckdxRQ?oc=5",
-   "published": "2026-12-02T20:35:03+00:00",
-   "title": "Tennessee agrees to move Christa Pike out of isolation after botched execution"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXRwWE1nNUFDUXNXQi1zUHlBSTEzM180TnNYRWNyQkM2S1I5Z2JTWXdWTTkyeUcxeXZFMExMcXZQUEtzSC1ZNHVXSGliaVF2X3hNQl9HT0x1dXNaUXhvdkZRSXhKTW0xbmRSVE9sYVdpYXBRam9LWmFQSmYwOWxYOGllVHlocjFOR0ZHQWtUaS0zWUpXcXV2aHoxdFRsa3R5bXB0Wm9fanFrelQzYXlkY2E4NDM3UmJQZl93ckdxRQ?oc=5",
-  "names": [
-   "Christa Pike"
-  ],
-  "one_line": "Tennessee agreed to move death row inmate Christa Pike out of isolation following a botched execution attempt.",
-  "recent": [
-   {
-    "published": "2026-12-02T20:35:03+00:00",
-    "source": "The Washington Post",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Daily Mail",
-   "The Washington Post"
-  ],
-  "title": "Tennessee agrees to move Christa Pike out of isolation after botched execution",
-  "topic": "Death row inmate removed from solitary",
-  "us": true
- },
  "deep-rock-galactic-gravity-recovery": {
   "alerted": null,
   "big_sent": false,
@@ -17582,6 +17544,41 @@
   "topic": "Silver Sincere oil spill lawsuit",
   "us": false
  },
+ "indonesia-warehouse-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-10T00:13:15+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-10T00:13:15+00:00",
+  "headlines": [
+   "Massive fire torches 21 warehouses in Indonesia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T00:13:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTE0X2ZJanE5R0dNZ18xeWNVbU55R3NNYjQzUk9NS0RWQWRMZTBuZFVIa2kwMnJFRmRqUGx1RUhnRVl3enBvMXpDek43RGhOX21UYXk2MkZ2RXFmNGlXOG45VzV2Nk50ZEZMdndzdy1aZFdSRHVHNHl4aWdQMWJwZU80NnlLd0FjUncwdDl5OWF5SWlsNU5oNFM3RzBwejJhQlR5Um12VmhhRXJr?oc=5",
+   "published": "2026-12-09T15:45:24+00:00",
+   "title": "Massive fire torches 21 warehouses in Indonesia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTE0X2ZJanE5R0dNZ18xeWNVbU55R3NNYjQzUk9NS0RWQWRMZTBuZFVIa2kwMnJFRmRqUGx1RUhnRVl3enBvMXpDek43RGhOX21UYXk2MkZ2RXFmNGlXOG45VzV2Nk50ZEZMdndzdy1aZFdSRHVHNHl4aWdQMWJwZU80NnlLd0FjUncwdDl5OWF5SWlsNU5oNFM3RzBwejJhQlR5Um12VmhhRXJr?oc=5",
+  "names": [],
+  "one_line": "A massive fire destroys 21 warehouses in Indonesia.",
+  "recent": [
+   {
+    "published": "2026-12-09T15:45:24+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Massive fire torches 21 warehouses in Indonesia",
+  "topic": "Massive warehouse fire Indonesia",
+  "us": false
+ },
  "indonesian-air-force-evacuation": {
   "alerted": null,
   "big_sent": false,
@@ -18618,19 +18615,19 @@
   "eff": 60,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
    "The “Kairos” tanker off Sozopol: a complex operation lies ahead ᐉ News from Fakti.bg",
    "Final two seafarers on the Kairos are taken off board",
    "Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
    "The state prepares to salvage the stranded tanker «Kairos» near Sozopol by itself",
-   "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond"
+   "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond",
+   "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-09T22:55:54+00:00",
+  "last_seen": "2026-12-10T00:13:15+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/bulgaria-proceeds-with-salvage-plan-after-tankers-owners-failed-to-respond",
    "published": "2026-12-09T22:39:07+00:00",
-   "title": "Bulgaria Proceeds with Salvage Plan After Tankers’ Owners Failed to Respond"
+   "title": "Bulgaria Proceeds with Salvage Plan After Tanker's Owner Failed to Respond"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
@@ -18647,6 +18644,11 @@
     "published": "2026-12-09T14:52:33+00:00",
     "source": "BurgasMedia",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T22:39:07+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    },
    {
     "published": "2026-12-09T22:39:07+00:00",
@@ -25228,28 +25230,29 @@
   "us": true
  },
  "nyc-ferry-staten-island-collision": {
-  "alerted": null,
+  "alerted": "2026-12-10T00:13:15+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-09T23:53:55+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-10T00:13:15+00:00",
+  "brk_score": 95,
   "checked_old": "2026-01-02T08:00:00+00:00",
   "first_seen": "2026-12-09T14:31:33+00:00",
   "headlines": [
    "1 taken to hospital after NYC Ferry collision off Staten Island",
    "NYC ferry carrying Staten Island commuters collides with tug boat near St. George",
-   "NYC Ferry Damaged in Tug Collision off Staten Island"
+   "NYC Ferry Damaged in Tug Collision off Staten Island",
+   "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline"
   ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:53:55+00:00",
+  "hot": "nyc-ferry-staten-island-collision",
+  "last_seen": "2026-12-10T00:13:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRaN2lsNnhWR0RjcUt5bUYyQ0ttVTcxQUltUUhucXFhZ2xJLWNYX0tqWHRtaVBnU09IX0FWaTU2M1VwRThFNi01WnVBR1BzWVFGWXM4bU90a280SnBQd0NHbXJYbE41MkRWOWczbWhTZm5rUXYxbGY0VHkzVnF6VG5Qbzc1UkwxMng3Sk9GYmlVMU1IU2c?oc=5",
-   "published": "2026-12-09T23:43:00+00:00",
-   "title": "NYC Ferry Damaged in Tug Collision off Staten Island"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
+   "published": "2026-12-10T00:05:57+00:00",
+   "title": "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline"
   },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRaN2lsNnhWR0RjcUt5bUYyQ0ttVTcxQUltUUhucXFhZ2xJLWNYX0tqWHRtaVBnU09IX0FWaTU2M1VwRThFNi01WnVBR1BzWVFGWXM4bU90a280SnBQd0NHbXJYbE41MkRWOWczbWhTZm5rUXYxbGY0VHkzVnF6VG5Qbzc1UkwxMng3Sk9GYmlVMU1IU2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
   "names": [],
-  "one_line": "An NYC Ferry sustained damage following a collision with a tugboat off Staten Island.",
+  "one_line": "An NYC Ferry sustained a gash in its side after striking a tugboat's towline near Staten Island.",
   "recent": [
    {
     "published": "2026-12-09T14:17:00+00:00",
@@ -25265,15 +25268,21 @@
     "published": "2026-12-09T23:43:00+00:00",
     "source": "The Maritime Executive",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T00:05:57+00:00",
+    "source": "Wide Open Country",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 95,
   "sources": [
    "SILive.com",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Wide Open Country"
   ],
   "started": "2026-01-02T08:00:00+00:00",
-  "title": "NYC Ferry Damaged in Tug Collision off Staten Island",
+  "title": "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline",
   "topic": "NYC Ferry collision off Staten Island",
   "us": true
  },
@@ -32259,63 +32268,6 @@
   "topic": "Modern cruise ship feature",
   "us": true
  },
- "small-business-feature": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-02T17:01:06+00:00",
-  "headlines": [
-   "Buying Black: Sugarlish Cookies",
-   "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
-   "Iraqi diplomat held in Texas on charge of soliciting a minor online",
-   "Belgian base jumper reveals terrifying footage of botched Auckland stunt",
-   "Orillia fire chief on the importance of CTV's Toy Mountain"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-02T23:59:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQk5zQ0V4STlwUWRLRWlQVkwtVzlCTlJQWXNGeS02QmJIT3hUS2ljbnJ4ZEFURU9SQnVuV3ZaOXhoZS1GTUc3UkFYblBCVU5JREZzMFFWaFBRanJLR3JhUWZPZXNCMjk5TUJwYl9iR0g5SFZXQjNRUWR5MDRsOWx3cm9mVmlTcHZIZW53a2VOdzZzVTRFbmlZeEFqQTNRX2RBTkNfekdpNzc?oc=5",
-   "published": "2026-12-02T23:41:41+00:00",
-   "title": "Orillia fire chief on the importance of CTV's Toy Mountain"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPenM4VW1jczgtbERSU25OQlh3VmRuQ1ZudnV2eTlQdTZYY3NQd1ZfMGNVZmVVaFhZQzUzem5YbERhVmkwWnF1bWpPZ3BGN1E1dW4zQWE3bVNfcVJWZFUzU0dOdEpPOFFvbjdBc2QyNHd2cVBNS0tqMWlfR2VJek5QZkdybjZ4SXJXS3NHOElhU3M2NHBqRTV3ajBHN2Flak9QMXYyRmdjR0VLa1g0SjJ1RUVJaEswcWJ4UHdtcFd6ZjFPV1ZlSmdnLUpiMGpaZlJnWVlObmhYaXdncFcwY2IyWnBFMmxzM0Y1OGNNWXpMdXAxRS1B?oc=5",
-  "names": [],
-  "one_line": "A new Irish theatrical production explores the dark history of the Magdalene laundries for the holiday season.",
-  "recent": [
-   {
-    "published": "2026-12-02T16:15:15+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T14:51:30+00:00",
-    "source": "Irish Independent",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T16:25:47+00:00",
-    "source": "The Insight International",
-    "trade": false
-   },
-   {
-    "published": "2026-12-02T23:41:41+00:00",
-    "source": "CTV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "FOX 29 Philadelphia",
-   "Irish Independent",
-   "The Insight International",
-   "Newstalk ZB",
-   "CTV News"
-  ],
-  "title": "Irish Magdalene story at the Abbey is the polar opposite of feel-good theatre for Christmas",
-  "topic": "Local cookie business spotlight",
-  "us": true
- },
  "smartphone-sos-features-guide": {
   "alerted": null,
   "big_sent": false,
@@ -35421,14 +35373,15 @@
   "breaking": false,
   "first_seen": "2026-12-09T21:47:52+00:00",
   "headlines": [
-   "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912"
+   "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
+   "What Most People Get Wrong About Titanic News Coverage In 19"
   ],
   "hot": null,
-  "last_seen": "2026-12-09T21:47:52+00:00",
+  "last_seen": "2026-12-10T00:13:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
-   "published": "2026-12-09T21:18:38+00:00",
-   "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3aGNsSU5lcmhkbklZXzZvanhISFZVeW5HN1RZc055NExaSm8xSGxDdUlsZHZGbkxiY2hUY0hkZXFaU0JGMUJwNFFOaWt3NVJCWlEtMDRQVm83VUZJMlRQZE9jNHdYVTEtYnR3LUUwczdFUHRIMG5r?oc=5",
+   "published": "2026-12-09T23:21:44+00:00",
+   "title": "What Most People Get Wrong About Titanic News Coverage In 19"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
   "names": [],
@@ -35438,11 +35391,17 @@
     "published": "2026-12-09T21:18:38+00:00",
     "source": "The New York Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-09T23:21:44+00:00",
+    "source": "ИФЗ РАН",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "The New York Times"
+   "The New York Times",
+   "ИФЗ РАН"
   ],
   "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
   "topic": "Titanic 1912 breaking news history",
