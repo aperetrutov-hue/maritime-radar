@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -723,6 +723,20 @@
    "story": "gta-6-leviathan-location",
    "title": "GTA 6 Leviathan Location: Where to Find the Sea Monster Skeleton",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Berkeley fishing captain identified among 2 killed in San Francisco boat capsize",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "oceania-cruises-around-the-world-voyage",
+   "title": "Oceania Cruises Reveals 2028 and 2029 World Voyages",
+   "us": true
   }
  ],
  "morning_sent": true,
