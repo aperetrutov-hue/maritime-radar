@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 79,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
@@ -193,6 +193,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US officials ask shipping companies and oil traders to ramp up Strait of Hormuz traffic"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker traffic shifting due to recent military attacks on vessels near Fujairah.",
+   "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount"
   }
  ],
  "items": [
@@ -1763,6 +1768,62 @@
    "story": "petrobras-p80-fpso-arrival",
    "title": "New Petrobras FPSO arrives in Brazil ahead of 2027 start-up",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "nyk-line-dual-fuel-car-carrier",
+   "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "broadway-actress-melaka-river-rescue",
+   "title": "Broadway actress jumps into Melaka River to rescue drowning puppy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "east-hampton-leviathan-end",
+   "title": "Another Leviathan Meets Its End",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "historic-el-nino-forecast",
+   "title": "Record El Niño Triggers Extreme Floods, Drought And Heat Worldwide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge",
+   "us": true
   }
  ],
  "morning_sent": true,

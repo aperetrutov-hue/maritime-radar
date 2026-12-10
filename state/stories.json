@@ -1984,40 +1984,6 @@
   "topic": "Cargo barge drifts onto reef",
   "us": true
  },
- "ballet-lubbock-nutcracker": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "Ballet Lubbock's The Nutcracker takes the stage next weekend"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEFYVVFpRkFEQkJrRHNEdkZoSHdhVmZFZU1XSHgycDZPTE9XcHFBcHdqYUJKTmhvd3JkUEZfamtQeFpZVTQwY0VCdkNlYVdQeW9XdTY5SEJzYklITGJiUS10N2NJb0xlQzJwUGpGd2hpMkNEY2xCc0dCWHV5TmZ0UENmMnZvOXhSNjFqTWprTXRKc0pNS2xtTFl4TnBjSWZIMTRIWDJ3ZFBkbE1mT2lKVFFDNFl6ZmlJcWpRNEVrYXN3UzM5QzFoeUpHM25YWDhIeVJZTVhWdw?oc=5",
-   "published": "2026-12-03T12:36:09+00:00",
-   "title": "Ballet Lubbock's The Nutcracker takes the stage next weekend"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEFYVVFpRkFEQkJrRHNEdkZoSHdhVmZFZU1XSHgycDZPTE9XcHFBcHdqYUJKTmhvd3JkUEZfamtQeFpZVTQwY0VCdkNlYVdQeW9XdTY5SEJzYklITGJiUS10N2NJb0xlQzJwUGpGd2hpMkNEY2xCc0dCWHV5TmZ0UENmMnZvOXhSNjFqTWprTXRKc0pNS2xtTFl4TnBjSWZIMTRIWDJ3ZFBkbE1mT2lKVFFDNFl6ZmlJcWpRNEVrYXN3UzM5QzFoeUpHM25YWDhIeVJZTVhWdw?oc=5",
-  "names": [],
-  "one_line": "Ballet Lubbock prepares to take the stage with The Nutcracker next weekend.",
-  "recent": [
-   {
-    "published": "2026-12-03T12:36:09+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Ballet Lubbock's The Nutcracker takes the stage next weekend",
-  "topic": "The Nutcracker ballet performance",
-  "us": true
- },
  "baltic-dry-bulk-index-rises": {
   "alerted": null,
   "big_sent": false,
@@ -3566,6 +3532,33 @@
   ],
   "title": "Britannia P&I Club: Fatal electrocution exposes gaps in onboard electrical safety",
   "topic": "fatal onboard electrical safety",
+  "us": false
+ },
+ "broadway-actress-melaka-river-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-10T18:28:17+00:00",
+  "headlines": [
+   "Broadway actress jumps into Melaka River to rescue drowning puppy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:28:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUJoeTBMc1RJbnExeEJrZkMtWDlKWkMyd0w1eFlTM0hYWEM5ZmJYRWRUUW95V2pqTUNFMi0wa2dOZGVpOWlOcld5WGV1dnM3YkprNmdFR1o2dk1rTEJKOHpVcGRSSnZXNzQ5NWhha0tJSXhoWFJzT2RMbGxCZTRibEtFQXVMZ1JWaTJsOVJfS1J3bVFCWHBIV0V5Wml0TVlTMG5vR1dEVVFtUQ?oc=5",
+   "published": "2026-12-10T02:34:47+00:00",
+   "title": "Broadway actress jumps into Melaka River to rescue drowning puppy"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUJoeTBMc1RJbnExeEJrZkMtWDlKWkMyd0w1eFlTM0hYWEM5ZmJYRWRUUW95V2pqTUNFMi0wa2dOZGVpOWlOcld5WGV1dnM3YkprNmdFR1o2dk1rTEJKOHpVcGRSSnZXNzQ5NWhha0tJSXhoWFJzT2RMbGxCZTRibEtFQXVMZ1JWaTJsOVJfS1J3bVFCWHBIV0V5Wml0TVlTMG5vR1dEVVFtUQ?oc=5",
+  "names": [],
+  "one_line": "A Broadway actress jumps into the Melaka River to rescue a drowning puppy.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "Newswav"
+  ],
+  "title": "Broadway actress jumps into Melaka River to rescue drowning puppy",
+  "topic": "Melaka River puppy rescue",
   "us": false
  },
  "broadway-bridge-body-recovery": {
@@ -10691,6 +10684,39 @@
   "topic": "Hiker dies on Eagle Peak",
   "us": true
  },
+ "east-hampton-leviathan-end": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T18:28:17+00:00",
+  "headlines": [
+   "Another Leviathan Meets Its End"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:28:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0p3UWFOLVVZM09OaDRFNE1JNUppb2FxcWw4MmstaEJYZ2pwOWFxUWFYaXY4dV9OV2lhMmlKTlRZaVpjTE1feHRhQTROTDlrTUtzZHFxUW41V2M5RzBuLTNuT2NwWmk2UmZTVmpLQ0hvRzVZU0NHYWJnX2hPTm1ncG5UVHVLcVgz?oc=5",
+   "published": "2026-12-10T17:32:53+00:00",
+   "title": "Another Leviathan Meets Its End"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0p3UWFOLVVZM09OaDRFNE1JNUppb2FxcWw4MmstaEJYZ2pwOWFxUWFYaXY4dV9OV2lhMmlKTlRZaVpjTE1feHRhQTROTDlrTUtzZHFxUW41V2M5RzBuLTNuT2NwWmk2UmZTVmpLQ0hvRzVZU0NHYWJnX2hPTm1ncG5UVHVLcVgz?oc=5",
+  "names": [],
+  "one_line": "An East Hampton local story reports on another large structure or vessel meeting its end.",
+  "recent": [
+   {
+    "published": "2026-12-10T17:32:53+00:00",
+    "source": "The East Hampton Star",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "The East Hampton Star"
+  ],
+  "title": "Another Leviathan Meets Its End",
+  "topic": "Leviathan structure end",
+  "us": true
+ },
  "east-loop-ship-channel-crash": {
   "alerted": null,
   "big_sent": false,
@@ -14208,40 +14234,6 @@
   "topic": "New firefighting tug for Gulei",
   "us": false
  },
- "gulf-of-finland-wreck-survey": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/exploration-development/subsea-surveying/estonia-juminda-minefield-wrecks",
-   "published": "2026-12-03T17:27:56+00:00",
-   "title": "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/exploration-development/subsea-surveying/estonia-juminda-minefield-wrecks",
-  "names": [],
-  "one_line": "An Estonian hydrographic survey located 10 wrecks in the Gulf of Finland despite GNSS navigation interference.",
-  "recent": [
-   {
-    "published": "2026-12-03T17:27:56+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Estonian survey finds 10 wrecks in Gulf of Finland minefield, GNSS interference cuts 2026 coverage",
-  "topic": "Gulf of Finland wreck survey",
-  "us": false
- },
  "guwahati-brahmaputra-tourism-potential": {
   "alerted": null,
   "big_sent": false,
@@ -15447,30 +15439,37 @@
   "breaking": false,
   "first_seen": "2026-12-10T15:23:49+00:00",
   "headlines": [
-   "Historic El Niño to Peak Within Two Months, US Forecasters Say"
+   "Historic El Niño to Peak Within Two Months, US Forecasters Say",
+   "Record El Niño Triggers Extreme Floods, Drought And Heat Worldwide"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T18:28:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0NuNkNWeF81YllYRE52cFJ0T05CMFJadllCMjE1ZnJQWktCeEgwRWV0VWdNMEJ4eTZyd01UOVZ4MUtvUGJadzJoV2lwMXRJZjNyUXVpUmp2ekUxakx6ZHdtQXhqeklSeGJMWjl3NUE1UWdGSksxSG1PMDRiR1ZyTWlISjdTbXA1TERKcDRHNFc1Qk11dUY0djVGZTN1blFqc1F3Z1RRUFUzczZUM2hoUlZR?oc=5",
-   "published": "2026-12-10T14:00:00+00:00",
-   "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhqdVFZbVA3bjBsWGxMM3ZvS3g3WkRGMzJZaXJiZmQ0ZjQyVEN6SnhuVC1qZFRQZ193R2tJRWQ1LTcxMV9pSVlqZXk1ZDF5cjlmdXZOLVlXQ3pURldRamZfN1JVY3VRbi1LVUZwOU54c1lOYlh2YnBGTnNlbDdaTVRFdzkwTERzLUFKa3hTTnlKcWdMZENBMU83aFFXX2NKdnMtZmhhbHlwU0N60gGyAUFVX3lxTE1XNG5ueUc5cXJXRGFtd1Q1R3Y3ellLVEJObVFOM2ZIMG5QWEFJUlhEZDFCVHpYSzV0SC12cVNQY2lLVkhGczRjY0pneHVOeTQ1TndfRUoxY195U3BVU3EtcndOejlnelBQQkFqODhCVlZJRW5HY3FRMzlYUEtmRERIS2VPd2ZRdHJfc21tZ2VXSnM0UzZzMUJFV3NiMVN3bDQ2Mk52TWMxTXplNDRsdEhrVXc?oc=5",
+   "published": "2026-12-10T18:05:07+00:00",
+   "title": "Record El Niño Triggers Extreme Floods, Drought And Heat Worldwide"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0NuNkNWeF81YllYRE52cFJ0T05CMFJadllCMjE1ZnJQWktCeEgwRWV0VWdNMEJ4eTZyd01UOVZ4MUtvUGJadzJoV2lwMXRJZjNyUXVpUmp2ekUxakx6ZHdtQXhqeklSeGJMWjl3NUE1UWdGSksxSG1PMDRiR1ZyTWlISjdTbXA1TERKcDRHNFc1Qk11dUY0djVGZTN1blFqc1F3Z1RRUFUzczZUM2hoUlZR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhqdVFZbVA3bjBsWGxMM3ZvS3g3WkRGMzJZaXJiZmQ0ZjQyVEN6SnhuVC1qZFRQZ193R2tJRWQ1LTcxMV9pSVlqZXk1ZDF5cjlmdXZOLVlXQ3pURldRamZfN1JVY3VRbi1LVUZwOU54c1lOYlh2YnBGTnNlbDdaTVRFdzkwTERzLUFKa3hTTnlKcWdMZENBMU83aFFXX2NKdnMtZmhhbHlwU0N60gGyAUFVX3lxTE1XNG5ueUc5cXJXRGFtd1Q1R3Y3ellLVEJObVFOM2ZIMG5QWEFJUlhEZDFCVHpYSzV0SC12cVNQY2lLVkhGczRjY0pneHVOeTQ1TndfRUoxY195U3BVU3EtcndOejlnelBQQkFqODhCVlZJRW5HY3FRMzlYUEtmRERIS2VPd2ZRdHJfc21tZ2VXSnM0UzZzMUJFV3NiMVN3bDQ2Mk52TWMxTXplNDRsdEhrVXc?oc=5",
   "names": [],
-  "one_line": "US forecasters report that a historic El Nino is set to peak.",
+  "one_line": "A record-breaking El Nino triggers extreme floods, droughts, and heat worldwide.",
   "recent": [
    {
     "published": "2026-12-10T14:00:00+00:00",
     "source": "Bloomberg.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T18:05:07+00:00",
+    "source": "ABP Live English",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 20,
   "sources": [
-   "Bloomberg.com"
+   "Bloomberg.com",
+   "ABP Live English"
   ],
-  "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say",
+  "title": "Record El Niño Triggers Extreme Floods, Drought And Heat Worldwide",
   "topic": "Historic El Nino forecast",
   "us": true
  },
@@ -21334,34 +21333,6 @@
   "topic": "MoDOT Route 30 speed limit",
   "us": true
  },
- "mohammad-ali-smuggling-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "Oil Mafia kingpin Mohammad Ali held over red sanders smuggling"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQei1DaG1MNUpLZi0tT3Z0TVVhNXFMdUlvVW1MbFEyY3BuYUUzWW5URVdaTWRZUDlRYV9ObnkxQWdzdl9LM2ZZTjRqcjE3bUdNdVVIdDVCUjRPc015X1Jtb21DbmtlT2oxaTRXZl9UVGc5STNpUEp6R2VRODVETGV2SGFqQXkxalRMSkhBSGxBRi1BZ3lMRjh3dTNpa0JLbEZlR0tiLWhXd3Y?oc=5",
-   "published": "2026-12-02T22:00:20+00:00",
-   "title": "Oil Mafia kingpin Mohammad Ali held over red sanders smuggling"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQei1DaG1MNUpLZi0tT3Z0TVVhNXFMdUlvVW1MbFEyY3BuYUUzWW5URVdaTWRZUDlRYV9ObnkxQWdzdl9LM2ZZTjRqcjE3bUdNdVVIdDVCUjRPc015X1Jtb21DbmtlT2oxaTRXZl9UVGc5STNpUEp6R2VRODVETGV2SGFqQXkxalRMSkhBSGxBRi1BZ3lMRjh3dTNpa0JLbEZlR0tiLWhXd3Y?oc=5",
-  "names": [],
-  "one_line": "An oil smuggling kingpin was arrested in Mumbai over red sanders smuggling.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Mumbai Mirror"
-  ],
-  "title": "Oil Mafia kingpin Mohammad Ali held over red sanders smuggling",
-  "topic": "Oil smuggler arrest",
-  "us": false
- },
  "mol-osaka-gas-bio-lng-trial": {
   "alerted": null,
   "big_sent": false,
@@ -24064,6 +24035,39 @@
   "topic": "NYC ferry and tugboat collision",
   "us": true
  },
+ "nyk-line-dual-fuel-car-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-10T18:28:17+00:00",
+  "headlines": [
+   "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-10T18:28:17+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/nyk-eustoma-leader-delivery",
+   "published": "2026-12-10T17:34:02+00:00",
+   "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/nyk-eustoma-leader-delivery",
+  "names": [],
+  "one_line": "NYK Line takes delivery of a new 6,901-CEU dual-fuel car carrier built by Shin Kurushima.",
+  "recent": [
+   {
+    "published": "2026-12-10T17:34:02+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier",
+  "topic": "Dual-fuel car carrier delivery",
+  "us": false
+ },
  "nz-maritime-surveillance-operation": {
   "alerted": null,
   "big_sent": false,
@@ -25420,18 +25424,20 @@
   "first_seen": "2026-12-10T12:48:06+00:00",
   "headlines": [
    "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
-   "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November"
+   "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
+   "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+   "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-10T18:28:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN3NOdEo3RUhzUkhZWXZhR2x0WmQ1YTdza093UV9MaEJEWGFhT2J0dGNfV3RuckNHWll4enJINjZLcTFPbnBuTmxHaU5PcTVmWWIxaUxLTDNsTFFMTEgwWVNXZUFpTVkxaW12bmlZakpXQnNsWS0tUGJkYmkxMW5odFpKT2RfV1ZQS3NqeE1NTVZxcU9nelBLekNUOVVIZWQxcDVpV0Z2c1dPN3FMU2RqcFY0NndmTjdIUUtMeGljbm5ELU9BMGk1dkRmZkJIVkowRXVscm5rSHVvTjNyVDFDdnRrVG5QSEtIbWFteVYxclY2Q3VtZnZhOTlUZXVpb2s?oc=5",
-   "published": "2026-12-10T15:00:00+00:00",
-   "title": "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November"
+   "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
+   "published": "2026-12-10T16:30:55+00:00",
+   "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027"
   },
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN3NOdEo3RUhzUkhZWXZhR2x0WmQ1YTdza093UV9MaEJEWGFhT2J0dGNfV3RuckNHWll4enJINjZLcTFPbnBuTmxHaU5PcTVmWWIxaUxLTDNsTFFMTEgwWVNXZUFpTVkxaW12bmlZakpXQnNsWS0tUGJkYmkxMW5odFpKT2RfV1ZQS3NqeE1NTVZxcU9nelBLekNUOVVIZWQxcDVpV0Z2c1dPN3FMU2RqcFY0NndmTjdIUUtMeGljbm5ELU9BMGk1dkRmZkJIVkowRXVscm5rSHVvTjNyVDFDdnRrVG5QSEtIbWFteVYxclY2Q3VtZnZhOTlUZXVpb2s?oc=5",
+  "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
   "names": [],
-  "one_line": "The Panama Canal is lowering draft limits following dry weather conditions.",
+  "one_line": "A record-breaking El Nino threatens Panama Canal capacity and shipping operations through 2027.",
   "recent": [
    {
     "published": "2026-12-10T12:13:17+00:00",
@@ -25442,16 +25448,27 @@
     "published": "2026-12-10T15:00:00+00:00",
     "source": "Smart Water Magazine",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T16:30:55+00:00",
+    "source": "gCaptain",
+    "trade": true
+   },
+   {
+    "published": "2026-12-10T16:30:31+00:00",
+    "source": "gCaptain",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
    "safety4sea",
-   "Smart Water Magazine"
+   "Smart Water Magazine",
+   "gCaptain"
   ],
-  "title": "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
+  "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
   "topic": "Panama Canal shipping outlook",
-  "us": false
+  "us": true
  },
  "panama-canal-neopanamax-draft": {
   "alerted": null,
@@ -27917,14 +27934,16 @@
    "Resolute report published",
    "Grounding and subsequent loss of the guard vessel Resolute",
    "Guard Vessel Resolute's Chief Officer Fell Asleep Before Fishguard Bay Grounding, Report Finds",
-   "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds"
+   "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds",
+   "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
+   "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T14:45:04+00:00",
+  "last_seen": "2026-12-10T18:28:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fMGQyY2J5VnRWd1FHcDlCM1FMM1VJUVZCd1dRS0V1dTNBc19JaFVoSWs2R3hTX0hMWTZYSXc2Tl9EcHBZcGtpSFhSUVJmVU9wYWdRRmJ0WEVwMVNHT1E?oc=5",
-   "published": "2026-12-10T13:29:28+00:00",
-   "title": "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds"
+   "link": "https://maritime-executive.com/article/uk-cites-fatigue-in-grounding-where-co-fell-asleep-on-bridge",
+   "published": "2026-12-10T18:11:36+00:00",
+   "title": "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge"
   },
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fMGQyY2J5VnRWd1FHcDlCM1FMM1VJUVZCd1dRS0V1dTNBc19JaFVoSWs2R3hTX0hMWTZYSXc2Tl9EcHBZcGtpSFhSUVJmVU9wYWdRRmJ0WEVwMVNHT1E?oc=5",
   "names": [
@@ -27951,17 +27970,29 @@
     "published": "2026-12-10T13:29:28+00:00",
     "source": "BBC",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T16:05:09+00:00",
+    "source": "gCaptain",
+    "trade": true
+   },
+   {
+    "published": "2026-12-10T18:11:36+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 45,
   "sources": [
    "UK MAIB",
    "Wisevoter",
-   "BBC"
+   "BBC",
+   "gCaptain",
+   "The Maritime Executive"
   ],
   "title": "Resolute watchkeeper fell asleep before ship ran aground off Pembrokeshire, report finds",
   "topic": "Resolute guard vessel grounding report",
-  "us": false
+  "us": true
  },
  "return-of-titanic-akiss": {
   "alerted": null,
@@ -28893,60 +28924,6 @@
   ],
   "title": "Vehicle rolls after striking acid tanker between Safford and Morenci",
   "topic": "safford-acid-tanker-crash",
-  "us": true
- },
- "sagamore-bridge-tanker-crash": {
-  "alerted": "2026-12-03T03:30:43+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T17:54:58+00:00",
-  "brk_score": 75,
-  "eff": 15,
-  "first_seen": "2026-12-03T03:00:40+00:00",
-  "headlines": [
-   "Traffic diverted after fuel tanker, car collide head-on on Sagamore Bridge",
-   "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
-   "Fuel tanker, car collide head-on on Sagamore Bridge",
-   "Cape Cod’s Sagamore Bridge reopens hours after head-on wreck involving fuel tanker",
-   "Sagamore Bridge reopens after head-on crash involving fuel tanker",
-   "Sagamore Bridge closed for 4 hours after fuel tanker, pickup crash"
-  ],
-  "hot": "sagamore-bridge-tanker-crash",
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWU56RU54Nl9ZRENtcHBFcXYyeTljWE5DUE5LcFlVY0k3c3gxUkZjUWJIb0wteHJ6THdKcExXRVNTT3ROTTN6V3BVYWVvUUxwZ05JVTdscm5PV0J3Zk1WczItR2g1VklvZDI3c1FIVFBGcTA0bUh2QlBjNG95clZFa3ZnMXJoV2R3WmtQblpyYW0wRk90azgzS1FaUkZIZ0RsMXpnU1QtZXo5SmloTFBmTUdPTm9qZG9LcmNoRll5VVI5cHBi?oc=5",
-   "published": "2026-12-03T17:37:00+00:00",
-   "title": "Sagamore Bridge closed for 4 hours after fuel tanker, pickup crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV92LUxRNV9qSnE4SWVidkRNTzltTElFN0NfOXVLRFdiaTRQT0Foa1lFZmE4Z0ZkaGF0emR4ZS05UE5CVmNRSWlrUXphWkRUT09RMzZEUTZiNFQ1eFM5UGtfQ0xwbGVYdVpHT3RsX3Z5X3pRYUZBRU15all5UjVYdTZYb3RqdFJOQmQ4U1VraTfSAZgBQVVfeXFMT25GMF84cDZDSE1Bd0NaejJ3cjVqNWpzS25SZU9SaFUtQnN5clRmaERMQ3VqcUl0dUYtTGZIZnluRDFQQ3ZDOHVLc1FXNmJfRG93VzBzUVFYNGhKYXNfV1lYTGRRQ1JqSHhqU1ltWTFHR01GUzVJSXRFVDU5NWdpX2x2QU5fVjlqNVdFcE1IaU5Bd3Q4VlNDeUw?oc=5",
-  "names": [],
-  "one_line": "A head-on crash involving a fuel tanker closed Cape Cod's Sagamore Bridge.",
-  "recent": [
-   {
-    "published": "2026-12-03T10:25:00+00:00",
-    "source": "WCVB",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T13:00:36+00:00",
-    "source": "Boston 25 News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T17:37:00+00:00",
-    "source": "Cape Cod Times",
-    "trade": false
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "WCVB",
-   "NBC Boston",
-   "Boston 25 News",
-   "Cape Cod Times"
-  ],
-  "title": "Head-on crash involving fuel tanker closes Cape Cod's Sagamore Bridge, police say",
-  "topic": "Sagamore Bridge tanker collision",
   "us": true
  },
  "saginaw-texas-train-derailment": {
@@ -30691,40 +30668,6 @@
   "title": "Bulk carrier boarded by armed robbers in Singapore Strait",
   "topic": "Bulk carrier boarded by armed robbers",
   "us": false
- },
- "skyscrapers-of-the-sea-feature": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-03T17:54:58+00:00",
-  "headlines": [
-   "SKYSCRAPERS OF THE SEA | Popular Mechanics US"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYkZJempMM21ITTJBM1JxVVY5LUJ0VDJySmlUSW9BNXdlUVVZcE8zaWxubmZXV1llWlVZNDFLdWEybExCaGFjdkNHQXhVSWZPYk9uU2FTQ19Iem9ZZUpBMlRkcTE1U1g1M2hqckdLOHJiU09ib2ZHR0RPallXQXd5WV9JUEFfSHNXSUw4?oc=5",
-   "published": "2026-12-03T16:41:41+00:00",
-   "title": "SKYSCRAPERS OF THE SEA | Popular Mechanics US"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYkZJempMM21ITTJBM1JxVVY5LUJ0VDJySmlUSW9BNXdlUVVZcE8zaWxubmZXV1llWlVZNDFLdWEybExCaGFjdkNHQXhVSWZPYk9uU2FTQ19Iem9ZZUpBMlRkcTE1U1g1M2hqckdLOHJiU09ib2ZHR0RPallXQXd5WV9JUEFfSHNXSUw4?oc=5",
-  "names": [],
-  "one_line": "A magazine feature explores the engineering and scale of modern mega cruise ships.",
-  "recent": [
-   {
-    "published": "2026-12-03T16:41:41+00:00",
-    "source": "Magzter",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Magzter"
-  ],
-  "title": "SKYSCRAPERS OF THE SEA | Popular Mechanics US",
-  "topic": "Modern cruise ship feature",
-  "us": true
  },
  "smartphone-sos-features-guide": {
   "alerted": null,
@@ -33649,47 +33592,6 @@
   "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)",
   "topic": "Titanic movie fashion reinterpretation",
   "us": false
- },
- "titanic-ocean-2027-trailer": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-03T17:21:20+00:00",
-  "headlines": [
-   "Titanic Ocean 2027. Trailer",
-   "Road Trip: Legend of the Titanic at Mohegan Sun offers an immersive experience"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-03T17:54:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzBmOXBrRnJpdUZYRlYzMjdlZGJFTktZdXU3MG92NmtqU3dQemhtY2x2RVhOcTU4LTI3ZG4zOG51S21NLV9GRFIycFJnbFhQbWVvMnZhV3lxNmxpQ3JySlM4Skc5M1ZfZGNJckVEUUxRQ1U0aVhUd1lZc1NicGI3cy1zbFctSjkyM1JIa2I4bUpsYlVlTFlzd3QybWpJcVZJaFg5YUc2WDkwdndj?oc=5",
-   "published": "2026-12-03T17:28:07+00:00",
-   "title": "Road Trip: Legend of the Titanic at Mohegan Sun offers an immersive experience"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzBmOXBrRnJpdUZYRlYzMjdlZGJFTktZdXU3MG92NmtqU3dQemhtY2x2RVhOcTU4LTI3ZG4zOG51S21NLV9GRFIycFJnbFhQbWVvMnZhV3lxNmxpQ3JySlM4Skc5M1ZfZGNJckVEUUxRQ1U0aVhUd1lZc1NicGI3cy1zbFctSjkyM1JIa2I4bUpsYlVlTFlzd3QybWpJcVZJaFg5YUc2WDkwdndj?oc=5",
-  "names": [],
-  "one_line": "An immersive Legend of the Titanic exhibition opens at Mohegan Sun.",
-  "recent": [
-   {
-    "published": "2026-12-03T11:59:14+00:00",
-    "source": "www.kinoafisha.info",
-    "trade": false
-   },
-   {
-    "published": "2026-12-03T17:28:07+00:00",
-    "source": "News12 | Connecticut",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "www.kinoafisha.info",
-   "News12 | Connecticut"
-  ],
-  "title": "Road Trip: Legend of the Titanic at Mohegan Sun offers an immersive experience",
-  "topic": "Titanic film trailer release",
-  "us": true
  },
  "titanic-sailor-missed-ship-pub": {
   "alerted": null,
