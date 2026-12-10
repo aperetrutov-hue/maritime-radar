@@ -5026,21 +5026,21 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 224,
+    "hours": 225,
     "id": "Cmm_ssIXDp8",
     "published": "2026-12-01T12:00:22+00:00",
     "ratio": 3.4,
     "title": "Carnival Cruise Line Bans Popular Type of Luggage",
-    "views": 152325
+    "views": 152326
    },
    {
     "channel": "Embrace Today",
-    "hours": 151,
+    "hours": 152,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.9,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 72287
+    "views": 72423
    }
   ]
  },
@@ -8398,12 +8398,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 144,
+    "hours": 145,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 172357
+    "views": 172547
    }
   ]
  },
@@ -13808,22 +13808,24 @@
   "eff": 95,
   "first_seen": "2026-12-09T06:26:45+00:00",
   "headlines": [
-   "3 people still missing as capsized boat is recovered under Golden Gate Bridge",
    "2 bodies recovered, 1 person still missing after boat capsizes in waters near the Golden Gate Bridge",
    "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
    "3 People Missing After Boat Capsizes Near San Francisco's Golden Gate Bridge",
    "Coast Guard Suspends Search for Missing Boater After Boat Capsizes Near Golden Gate",
-   "Coast Guard suspends search for missing boater near Golden Gate Bridge; capsized vessel left 2 others dead"
+   "Coast Guard suspends search for missing boater near Golden Gate Bridge; capsized vessel left 2 others dead",
+   "New report flags factors that may have contributed to fatal Wind Walker capsizing"
   ],
   "hot": "golden-gate-bridge-vessel-capsizes",
-  "last_seen": "2026-12-10T20:05:06+00:00",
+  "last_seen": "2026-12-10T21:12:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmVTMEpiVHVwWHNTcXA1bzcyRnhoYXZQM295N2p4cU9Dbm9RUmRPbWhqTEY2WDdETU1Iczlkams2NUo3NEZGUC1hNWZ4YkM5Rlh6NGtpdzhuUldpWk4zSmNQQXNOMWVranhyTG5wb0ZqbzQzSmQ4eFNLek1QSnVGYmZ0V3VudFBhVnI1UnFPeG9td1pwZ0FrTklEajd5VW9DN3FpOHE1a3lVRzd5RWxXclhOZFVXcUljamFKWWF6V08tcU0wU1FvOEVQRmdHQjROUURzOVRadU43bzFjaEVVc0NR?oc=5",
-   "published": "2026-12-10T19:59:29+00:00",
-   "title": "Coast Guard suspends search for missing boater near Golden Gate Bridge; capsized vessel left 2 others dead"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanlpbHRDclB1X0p3bnRuVWlGZVd1aVF1VWtDWnNCbjh1cWE2d2pUQnlYMGpSUlpOTEw5Y1BMNU1IMTM3VzlpbHkwMEVOc1lUN0UtekNFanE5eW1wWnJMTHBTakVlbG1uQ1JHcjBkUFlBQXVaT0dPdU0tY0VKOEx0Q1JFcDN2czBfOVNqcFNlNHctVmNXWVNxajVUYW1WVGZsLXI5WEMxbTVlM1I1RzY0eGItcTA?oc=5",
+   "published": "2026-12-10T21:02:00+00:00",
+   "title": "New report flags factors that may have contributed to fatal Wind Walker capsizing"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
-  "names": [],
+  "names": [
+   "Wind Walker"
+  ],
   "one_line": "Three people are missing after a boat capsized off the San Francisco coast near the Golden Gate Bridge.",
   "recent": [
    {
@@ -13834,6 +13836,11 @@
    {
     "published": "2026-12-10T19:59:29+00:00",
     "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T21:02:00+00:00",
+    "source": "KCAW",
     "trade": false
    }
   ],
@@ -13847,7 +13854,8 @@
    "San Francisco Chronicle",
    "United States Coast Guard News (.mil)",
    "AOL.com",
-   "KQED"
+   "KQED",
+   "KCAW"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 people missing after boat capsizes off San Francisco coast west of Golden Gate Bridge, Coast Guard says",
@@ -23661,27 +23669,27 @@
   "breaking": false,
   "first_seen": "2026-12-10T08:55:43+00:00",
   "headlines": [
-   "NTSB Details Tanker Steering Failure Before Cruise Ship Sinking",
    "NTSB Details Frantic Efforts to Stop Tanker From Hitting River Cruise Ship",
    "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
    "NTSB examines steering gear failure following New Orleans vessel collision",
    "New report sheds light on New Orleans tanker, riverboat crash",
-   "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans"
+   "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans",
+   "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-10T19:55:26+00:00",
+  "last_seen": "2026-12-10T21:12:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BTFZoOF84TTFXR08yRTY1cTh1a1FfcVQ3ZnlvZXZFZTRzbm10RHdLZ19naDQ3dGRuQ3N0U0oxQ2NlT0Vnb21GQzFJVFBUN29pcHNBbE53emVBY21rRmNhMjI0eUFUalBpYXdiRHV1SGxadDBDdEM1dVNXSVV5b0U?oc=5",
-   "published": "2026-12-10T19:45:46+00:00",
-   "title": "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
+   "published": "2026-12-10T20:36:29+00:00",
+   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans"
   },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDVoeW1fUjYxSGVzZWE0WWlidlJqMUloRm5uVjBVMk9OYl9ycWl5V2c4UGt0Z3JRV2t6SWlGMHJHN0FNLXZDTkN1WEFxQ3B6c25ja3RmdFdxYU9jN2hPVmhTYnhXbWprQzhVMUxPVG5OSkhGcGZSazFxdklpV3pKaV9tcXlOQ1hscmNMNlJhck9raHZEcXFwZU5CZlQ5dE9XOW5fdXZ0QmxnX0ZCX2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
   "names": [
    "American Heritage",
    "Atlantic Asphalt",
    "Carmel"
   ],
-  "one_line": "The NTSB has revealed new findings regarding the American Heritage cruise ship incident.",
+  "one_line": "Federal investigators suspect a steering part malfunction after a tanker sank a riverboat in New Orleans.",
   "recent": [
    {
     "published": "2026-12-10T12:51:47+00:00",
@@ -23702,18 +23710,24 @@
     "published": "2026-12-10T19:45:46+00:00",
     "source": "CNN",
     "trade": false
+   },
+   {
+    "published": "2026-12-10T20:36:29+00:00",
+    "source": "WBRZ",
+    "trade": false
    }
   ],
-  "score": 85,
+  "score": 95,
   "sources": [
    "bsinews.id",
    "The Maritime Executive",
    "Rus Tourism News",
    "safety4sea",
    "NewsBreak: Local News & Alerts",
-   "CNN"
+   "CNN",
+   "WBRZ"
   ],
-  "title": "NTSB Reveals New Findings in American Heritage Cruise Ship Sinking",
+  "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
   "topic": "NTSB tanker steering failure report",
   "us": true
  },
@@ -31493,12 +31507,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 70,
+    "hours": 71,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.2,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 111809
+    "views": 112260
    }
   ]
  },
@@ -33577,12 +33591,12 @@
   "yt": [
    {
     "channel": "Waterline Stories",
-    "hours": 221,
+    "hours": 222,
     "id": "qbm_7tXwpf4",
     "published": "2026-12-01T15:00:16+00:00",
     "ratio": 2.9,
     "title": "Grave Robbing Titanic's $4.7 Billion Corpse",
-    "views": 205511
+    "views": 205791
    }
   ]
  },
@@ -35727,12 +35741,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 117,
+    "hours": 118,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.4,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 33944
+    "views": 34143
    }
   ]
  },
@@ -37587,12 +37601,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 206,
+    "hours": 207,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 2.9,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 32963
+    "views": 33138
    }
   ]
  },
@@ -37633,12 +37647,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 126,
+    "hours": 127,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 84319
+    "views": 84358
    }
   ]
  },
@@ -37667,12 +37681,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 127,
+    "hours": 128,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.4,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 46085
+    "views": 46170
    }
   ]
  },
@@ -37698,12 +37712,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 30,
+    "hours": 31,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
-    "ratio": 2.3,
+    "ratio": 2.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 94895
+    "views": 96696
    }
   ]
  },
@@ -37729,21 +37743,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 78,
+    "hours": 79,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 125594
+    "views": 125984
    },
    {
     "channel": "Unreal Zone",
-    "hours": 102,
+    "hours": 103,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 33770
+    "views": 33878
    }
   ]
  },
@@ -37784,30 +37798,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 222,
+    "hours": 223,
     "id": "RU1wYBq5UpU",
     "published": "2026-12-01T14:00:02+00:00",
     "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 23 (Best of 2026)",
-    "views": 142374
+    "views": 142520
    },
    {
     "channel": "Unreal Zone",
-    "hours": 174,
+    "hours": 175,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 67011
+    "views": 67191
    },
    {
     "channel": "Unreal Zone",
-    "hours": 149,
+    "hours": 150,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 46014
+    "views": 46227
    }
   ]
  },
@@ -37833,12 +37847,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 194,
+    "hours": 195,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.5,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 277057
+    "views": 277471
    }
   ]
  },
