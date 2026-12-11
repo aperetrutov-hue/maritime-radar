@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -196,6 +196,21 @@
    "conf": 95,
    "reason": "Connected to ongoing armed conflict and attacks on commercial shipping.",
    "title": "Thousands Of Seafarers Stranded At Sea For Months As UN Agencies Demand Protection From Ship Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker Operators Halt Hormuz Transfers as Iran Attacks Persist"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Urges More Ships Through Strait Of Hormuz After 4,500 Crossed Under Its Protection"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub"
   }
  ],
  "items": [
@@ -1794,6 +1809,48 @@
    "story": "us-drone-gps-denied-ship-recovery",
    "title": "US Drone Built For GPS-Denied Landings Recovered On Ship Moving At 12 Knots",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
+   "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "guatemala-cocaine-seizure-narco-vessel",
+   "title": "Guatemalan Authorities Seize 636 Kilograms of Cocaine From Narco-Vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "mecca-two-vehicle-collision",
+   "title": "Motorist air lifted to hospital after two-vehicle collision in Mecca",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Chief Officer Fell Asleep On Watch Before UK Guard Vessel Ran Aground In Wales",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "godawaya-shipwreck-artefacts",
+   "title": "2,000-Year-Old Godawaya Shipwreck Artefacts Go On Display At Sri Lanka’s Galle Fort",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "rem-offshore-rem-pioneer-naming",
+   "title": "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony",
+   "us": false
   }
  ],
  "morning_sent": true,

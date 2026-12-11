@@ -1310,6 +1310,41 @@
   "topic": "Shipyard AI welding partnership",
   "us": true
  },
+ "anemoi-mol-dual-wind-propulsion-bulk-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T14:01:51+00:00",
+  "headlines": [
+   "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T14:01:51+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986",
+   "published": "2026-12-11T13:22:01+00:00",
+   "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier"
+  },
+  "link": "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986",
+  "names": [
+   "Harmony Winds"
+  ],
+  "one_line": "Anemoi and MOL equip bulk carrier Harmony Winds with dual wind rotor sails.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:22:01+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
+  "topic": "Dual wind propulsion bulk carrier",
+  "us": false
+ },
  "anthem-of-the-seas-nz-weather": {
   "alerted": null,
   "big_sent": false,
@@ -14352,28 +14387,30 @@
   "eff": 25,
   "first_seen": "2026-12-11T00:27:32+00:00",
   "headlines": [
-   "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition"
+   "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
+   "2,000-Year-Old Godawaya Shipwreck Artefacts Go On Display At Sri Lanka’s Galle Fort"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T00:27:32+00:00",
+  "last_seen": "2026-12-11T14:01:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWJVdG5sRUFseHFYb2ExdmpCdlk2SE1jZzZzZjNWaFA3YkdpcEJnSlNDRnZjd2YtZFVjR0FSZ01QS3VMMlhERDJFOEl5TV9NY2N3ZGlubEFvNUtDNFdSMW93N01FYXJUS0ZHLWVfX3BNbV9VWERqdklGMlpyTnhYN3A3d3pZMnpHSnBPZjI2MTFuQQ?oc=5",
-   "published": "2026-12-11T00:17:05+00:00",
-   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition"
+   "link": "https://www.marineinsight.com/godawaya-shipwreck-artefacts-display-galle-fort-2000-year-old-godawaya-shipwreck/?utm_source=rss&utm_medium=rss&utm_campaign=godawaya-shipwreck-artefacts-display-galle-fort-2000-year-old-godawaya-shipwreck",
+   "published": "2026-12-11T13:18:13+00:00",
+   "title": "2,000-Year-Old Godawaya Shipwreck Artefacts Go On Display At Sri Lanka’s Galle Fort"
   },
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWJVdG5sRUFseHFYb2ExdmpCdlk2SE1jZzZzZjNWaFA3YkdpcEJnSlNDRnZjd2YtZFVjR0FSZ01QS3VMMlhERDJFOEl5TV9NY2N3ZGlubEFvNUtDNFdSMW93N01FYXJUS0ZHLWVfX3BNbV9VWERqdklGMlpyTnhYN3A3d3pZMnpHSnBPZjI2MTFuQQ?oc=5",
   "names": [],
   "one_line": "Artefacts recovered from the 2000-year-old Godawaya shipwreck went on special exhibition.",
   "recent": [
    {
-    "published": "2026-12-11T00:17:05+00:00",
-    "source": "Island.lk",
-    "trade": false
+    "published": "2026-12-11T13:18:13+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Island.lk"
+   "Island.lk",
+   "Marine Insight"
   ],
   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
   "topic": "Godawaya shipwreck artefacts exhibition",
@@ -14844,6 +14881,41 @@
   ],
   "title": "GTA 6: Underwater Discoveries Locations & Kenton's Treasures (WIP)",
   "topic": "video game underwater locations",
+  "us": false
+ },
+ "guatemala-cocaine-seizure-narco-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T14:01:51+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-11T14:01:51+00:00",
+  "headlines": [
+   "Guatemalan Authorities Seize 636 Kilograms of Cocaine From Narco-Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T14:01:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkVfRzNtWUNoUXVkZzlaRUlTb2JuX1R0b0VHSVZkTE1xbHRoREI2eWlXV1drYnNrVVlvVlRUZGRidFZUOENJYVRqUmIwenRKT21EeWk2TW9RZW1pR0xxeWxwMF9SeEhLZlFFZUlfYWJ2dUphQmNmbGxSMUR5QVhzeENFcFAtZW5JRlNKc1VRcXZ5ckhk?oc=5",
+   "published": "2026-12-11T13:40:00+00:00",
+   "title": "Guatemalan Authorities Seize 636 Kilograms of Cocaine From Narco-Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkVfRzNtWUNoUXVkZzlaRUlTb2JuX1R0b0VHSVZkTE1xbHRoREI2eWlXV1drYnNrVVlvVlRUZGRidFZUOENJYVRqUmIwenRKT21EeWk2TW9RZW1pR0xxeWxwMF9SeEhLZlFFZUlfYWJ2dUphQmNmbGxSMUR5QVhzeENFcFAtZW5JRlNKc1VRcXZ5ckhk?oc=5",
+  "names": [],
+  "one_line": "Guatemalan authorities seize 636 kilograms of cocaine from a narco-vessel.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:40:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Guatemalan Authorities Seize 636 Kilograms of Cocaine From Narco-Vessel",
+  "topic": "Guatemala narco-vessel drug seizure",
   "us": false
  },
  "guwahati-brahmaputra-tourism-potential": {
@@ -20640,6 +20712,33 @@
   "topic": "Bonners Ferry meat drive",
   "us": true
  },
+ "mecca-two-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-11T14:01:51+00:00",
+  "headlines": [
+   "Motorist air lifted to hospital after two-vehicle collision in Mecca"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T14:01:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXlqcVk5bThmZjZXTEJPQ2FPQnlrWEl0eDJSWTE1RmFCQ3BNd1hBRmZQWHRDM25LSlNpZUpVdVdNVkNqRWVEZEl4cm1laFhycnBGTHNkWlVFeGpwWHhkQWVGVkd6YTFaaWtDeE5xQTRqaVhHbk9jTVFld1p2NW9nQXdmS0NEOXFHTERwRWo0OW53QThfWFBlY2w2Y2duLWRBQ1ZGd2hFUWVEZFpCLU1VV3lYY1RpdjhQd3o0RjRXQjZEemo2WWt5NXF6UFZFU1JmOUE?oc=5",
+   "published": "2026-12-10T23:03:05+00:00",
+   "title": "Motorist air lifted to hospital after two-vehicle collision in Mecca"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXlqcVk5bThmZjZXTEJPQ2FPQnlrWEl0eDJSWTE1RmFCQ3BNd1hBRmZQWHRDM25LSlNpZUpVdVdNVkNqRWVEZEl4cm1laFhycnBGTHNkWlVFeGpwWHhkQWVGVkd6YTFaaWtDeE5xQTRqaVhHbk9jTVFld1p2NW9nQXdmS0NEOXFHTERwRWo0OW53QThfWFBlY2w2Y2duLWRBQ1ZGd2hFUWVEZFpCLU1VV3lYY1RpdjhQd3o0RjRXQjZEemo2WWt5NXF6UFZFU1JmOUE?oc=5",
+  "names": [],
+  "one_line": "A motorist was airlifted to hospital after a two-vehicle collision in Mecca.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Motorist air lifted to hospital after two-vehicle collision in Mecca",
+  "topic": "Mecca vehicle collision",
+  "us": false
+ },
  "medford-bicyclist-car-collision": {
   "alerted": null,
   "big_sent": false,
@@ -24046,40 +24145,6 @@
   ],
   "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record",
   "topic": "Arctic Northern Sea Route shipping growth",
-  "us": true
- },
- "norwegian-cancels-final-voyage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-04T13:50:13+00:00",
-  "headlines": [
-   "Norwegian Cancels Departing Ship’s Final Farewell Voyage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:50:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHB0bkVpcWpKU28weXgzSUdVVTJCcV9FTEpGLUpnTF82MV81TGoxMGNOWGQ5YmZYYm9qS3ZPUzUzMXZVU0hNdHNNUVk4VFlGSkFTUDA4Tm9NR1NzcXFSWVZiOVU2OUJXVVRaZmM2cGtNS1NfMlozQTNQM09UQXd5SzdlQjU3MW9hU2VZbHVkRDJDbUZhSHV2bXg4RVhFTHhxek5Z?oc=5",
-   "published": "2026-12-04T12:37:00+00:00",
-   "title": "Norwegian Cancels Departing Ship’s Final Farewell Voyage"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHB0bkVpcWpKU28weXgzSUdVVTJCcV9FTEpGLUpnTF82MV81TGoxMGNOWGQ5YmZYYm9qS3ZPUzUzMXZVU0hNdHNNUVk4VFlGSkFTUDA4Tm9NR1NzcXFSWVZiOVU2OUJXVVRaZmM2cGtNS1NfMlozQTNQM09UQXd5SzdlQjU3MW9hU2VZbHVkRDJDbUZhSHV2bXg4RVhFTHhxek5Z?oc=5",
-  "names": [],
-  "one_line": "Norwegian Cruise Line canceled a departing ship's final farewell voyage.",
-  "recent": [
-   {
-    "published": "2026-12-04T12:37:00+00:00",
-    "source": "https://travelhost.com/",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "https://travelhost.com/"
-  ],
-  "title": "Norwegian Cancels Departing Ship’s Final Farewell Voyage",
-  "topic": "Norwegian cancels farewell voyage",
   "us": true
  },
  "norwegian-cruise-line-hallway-dishes": {
@@ -28377,6 +28442,41 @@
   "topic": "Royal Evolution liveaboard fire",
   "us": false
  },
+ "rem-offshore-rem-pioneer-naming": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T14:01:51+00:00",
+  "headlines": [
+   "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T14:01:51+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/rem-offshores-methanolready-subsea-vessel-544992",
+   "published": "2026-12-11T13:36:14+00:00",
+   "title": "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony"
+  },
+  "link": "https://www.marinelink.com/news/rem-offshores-methanolready-subsea-vessel-544992",
+  "names": [
+   "Rem Pioneer"
+  ],
+  "one_line": "Rem Offshore prepares for the naming ceremony of its methanol-ready subsea vessel Rem Pioneer.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:36:14+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony",
+  "topic": "Rem Pioneer subsea vessel naming",
+  "us": false
+ },
  "remembering-the-edmund-fitzgerald": {
   "alerted": null,
   "big_sent": false,
@@ -28418,19 +28518,19 @@
   "eff": 50,
   "first_seen": "2026-12-10T10:13:09+00:00",
   "headlines": [
-   "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
    "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay",
    "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
    "MAIB Report: Grounding and subsequent loss of the guard vessel Resolute in Fishguard Bay, Wales",
    "Fatigue and failed watch alarm contributed to vessel grounding, MAIB finds",
-   "UK MAIB Investigation: Guard vessel runs aground after watchkeeper falls asleep"
+   "UK MAIB Investigation: Guard vessel runs aground after watchkeeper falls asleep",
+   "Chief Officer Fell Asleep On Watch Before UK Guard Vessel Ran Aground In Wales"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
+  "last_seen": "2026-12-11T14:01:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVhETEh1WEU2N01mcDd1NGxpRWJhVTRMX1U5LV9TT1NrTWhsQ2JGTzNnV1VmdnE1OERMbllDXzd4cWJFOXZtTUFGelJvZ3JLTHlncjEwbjVxcXVYUC1ZQ1o1amdsT1U1WGFWVUF4akFvbWwtaDJ6NEZ4dGI5VnNQaWxKUHJVNGVZZ3Fqd3VJWlZXeTJ4TFd3d1duTjVjb0R4d2ZpcA?oc=5",
-   "published": "2026-12-11T11:26:15+00:00",
-   "title": "UK MAIB Investigation: Guard vessel runs aground after watchkeeper falls asleep"
+   "link": "https://www.marineinsight.com/guard-vessel-resolute-aground-chief-officer-asleep-chief-officer-asleep-guard-ve/?utm_source=rss&utm_medium=rss&utm_campaign=guard-vessel-resolute-aground-chief-officer-asleep-chief-officer-asleep-guard-ve",
+   "published": "2026-12-11T13:20:48+00:00",
+   "title": "Chief Officer Fell Asleep On Watch Before UK Guard Vessel Ran Aground In Wales"
   },
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OcGo1NThMWVhzem80R3JJUmpjS3NWR0Z0RU95UTJRbDlNeThzR1ZKbl9YU3FjMWR5MjN1TVk0WDQ2Z1dsUTJ6bloteDdMNjlqWWI1ekJ6STNjOWR2MmVlenFKVGJLclp2MGY0Q2VyeHRjTXZaMERiSl9n?oc=5",
   "names": [
@@ -28457,6 +28557,11 @@
     "published": "2026-12-11T11:26:15+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T13:20:48+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 60,
@@ -28473,7 +28578,8 @@
    "Yahoo News UK",
    "At Sea",
    "Marine Industry News",
-   "safety4sea"
+   "safety4sea",
+   "Marine Insight"
   ],
   "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
   "topic": "Resolute guard vessel grounding report",
