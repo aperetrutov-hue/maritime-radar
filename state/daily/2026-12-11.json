@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 41,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -111,6 +111,41 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Putin threatens retaliation over attacks on Russian shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "A Violating Oil Tanker Caught Fire in the Eastern Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin pledges to strengthen Russian Baltic exclave, respond to ship attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "Seizure of US unmanned underwater vehicles by Iran involves military hardware in a geopolitical flashpoint.",
+   "title": "Iran claims seizure of third US unmanned underwater vehicle"
+  },
+  {
+   "conf": 85,
+   "reason": "Black Sea grain transit is directly tied to wartime logistics and blockades stemming from the Russia-Ukraine war.",
+   "title": "UN-backed Black Sea grain transit plan stalled by lack of political will"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine talks between the US and South Korea relate to regional strategic military posture and defense.",
+   "title": "US, South Korea agree to \"swiftly\" resume nuclear submarine talks"
+  },
+  {
+   "conf": 80,
+   "reason": "The 'hellship' tragedy refers to historical World War II Japanese prisoner-of-war transport ships, linking it directly to wartime maritime history.",
+   "title": "Asia-Pacific Community: The lesson from hellship tragedy"
+  },
+  {
+   "conf": 95,
+   "reason": "Naval submarine contract amendment for military U212 NFS submarines.",
+   "title": "OCCAR signs ninth amendment to Italian U212 NFS submarine contract"
   }
  ],
  "items": [
@@ -1267,6 +1302,111 @@
    "score": 55,
    "story": "mozambique-fishing-vessel-sinks",
    "title": "Two dead and seven missing after fishing vessel sinks off Mozambique",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Passenger dies during excursion aboard Southampton cruise ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "khan-sir-road-accident",
+   "title": "Khan Sir Injured in Road Accident in Bihar; Family Plans to Airlift Him to Delhi for Treatment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India's Samudrayaan aces first uncrewed open-ocean trial with dive into Bay of Bengal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "french-navy-narco-sub",
+   "title": "French Navy seizes over 7 tonnes of cocaine in Atlantic raid",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Zoltan Ignácz: Hungarian Cruise Passenger Vanishes During Caribbean Port Stop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orsted-long-island-wind",
+   "title": "First power flows from Orsted's Long Island offshore wind project",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "henri-lloyd-apparel-care",
+   "title": "Henri-Lloyd targets longer life for technical sailing clothing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Fatigue and failed watch alarm contributed to vessel grounding, MAIB finds",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "albany-city-mission-medical-call",
+   "title": "Female reported sick at City Mission in Albany, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-mcconaughey-audition",
+   "title": "McConaughey walked out of his Titanic audition sure he was Jack, and he never got the call",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "deepest-explosive-volcano-found",
+   "title": "Marine Geologists Find Deepest-Known Explosive Volcanic Eruption on Earth, 4 Miles Below the Surface",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival to pay $10.1m penalty over scrubber wastewater violations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "shanghai-salvage-semi-submersible-keel",
+   "title": "Keel laid for Shanghai Salvage Bureau's 65,000-tonne semi-submersible",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "groton-residence-lift-assist",
+   "title": "Lift assist call at Gales Ferry Road residence, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "birch-road-truck-taxi-crash",
+   "title": "Six Killed In Head-On Crash Between Truck And Taxi On Birch Road",
    "us": false
   }
  ],
