@@ -3223,6 +3223,39 @@
   "topic": "Boa Barge 38 arrives in Vigo",
   "us": false
  },
+ "boatus-derelict-vessels-new-orleans": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T22:44:52+00:00",
+  "headlines": [
+   "BoatUS Foundation Convenes 150 Attendees in New Orleans to Address Derelict Vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T22:44:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW4zZU1ORC0wZmJ6R0RmdTdKSnZ0MC1wS1VvUTREX29sd0Q3V25icEE2Z01aa3pmOEtPNWU1Tkw0SGE1N1hZUWpvTkt2UERGZTYtX0JVOEp2SGJuUmhaYVA5RVlKS0Vab1pXTWNyY0YwMk9PUWRZemdHT25yZFRBQUpFUnJUYnVkbDNqTVZ5VnoyMjBKVm1jVlJQc1dQOWVNWG9NbTdSQjFXaWVQelE?oc=5",
+   "published": "2026-12-11T22:25:00+00:00",
+   "title": "BoatUS Foundation Convenes 150 Attendees in New Orleans to Address Derelict Vessels"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW4zZU1ORC0wZmJ6R0RmdTdKSnZ0MC1wS1VvUTREX29sd0Q3V25icEE2Z01aa3pmOEtPNWU1Tkw0SGE1N1hZUWpvTkt2UERGZTYtX0JVOEp2SGJuUmhaYVA5RVlKS0Vab1pXTWNyY0YwMk9PUWRZemdHT25yZFRBQUpFUnJUYnVkbDNqTVZ5VnoyMjBKVm1jVlJQc1dQOWVNWG9NbTdSQjFXaWVQelE?oc=5",
+  "names": [],
+  "one_line": "The BoatUS Foundation convened attendees in New Orleans to address derelict vessels.",
+  "recent": [
+   {
+    "published": "2026-12-11T22:25:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "BoatUS Foundation Convenes 150 Attendees in New Orleans to Address Derelict Vessels",
+  "topic": "BoatUS derelict vessels conference",
+  "us": true
+ },
  "bob-giles-inace-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -7082,35 +7115,6 @@
   "title": "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati",
   "topic": "Cincinnati car crash bridge support",
   "us": true
- },
- "cinema-history-boats": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-04T20:29:01+00:00",
-  "headlines": [
-   "The Stars of the Show: 3 Boats That Made Cinema History",
-   "Boots from the Movies: Three Cult Classics—From the Boat in “Jaws” to the One in “Apocalypse Now”"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T22:44:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeUpzOUNES3dnWGpra0FSNjM4dHZadGlBTzV5NENfcXdmY1VmNFpyWGZKZjVOYjEzM0MyTnl6d2piMlZoSmU0TnB5cVlaM2FRZXF4R3IyNWJoM2VfSEswMHNGVVhkZWFGWUZGOGVaN3RXTVFlWGMyTlFkY0pFTmxaUjdqQkxhZC1hX1JScHJLYlRCYnI5ell6RQ?oc=5",
-   "published": "2026-12-04T08:38:35+00:00",
-   "title": "Boots from the Movies: Three Cult Classics—From the Boat in “Jaws” to the One in “Apocalypse Now”"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeUpzOUNES3dnWGpra0FSNjM4dHZadGlBTzV5NENfcXdmY1VmNFpyWGZKZjVOYjEzM0MyTnl6d2piMlZoSmU0TnB5cVlaM2FRZXF4R3IyNWJoM2VfSEswMHNGVVhkZWFGWUZGOGVaN3RXTVFlWGMyTlFkY0pFTmxaUjdqQkxhZC1hX1JScHJLYlRCYnI5ell6RQ?oc=5",
-  "names": [],
-  "one_line": "An article looks back at three iconic boats that made cinema history.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Barche a Motore"
-  ],
-  "title": "The Stars of the Show: 3 Boats That Made Cinema History",
-  "topic": "Famous boats in cinema",
-  "us": false
  },
  "circassian-shipwreck-150-years": {
   "alerted": null,
@@ -13404,46 +13408,6 @@
   ],
   "title": "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast",
   "topic": "Boat sinks off Occidental Mindoro",
-  "us": false
- },
- "fred-olsen-fleet-las-palmas": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-04T20:48:34+00:00",
-  "headlines": [
-   "Fred. Olsen Cruise Lines brings entire fleet together in Las Palmas",
-   "Fred. Olsen Cruise Lines' fleet meets in Las Palmas"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T22:44:38+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17015-fred-olsen-cruise-lines-brings-entire-fleet-together",
-   "published": "2026-12-04T22:44:38+00:00",
-   "title": "Fred. Olsen Cruise Lines' fleet meets in Las Palmas"
-  },
-  "link": "https://www.cruisemapper.com/news/17015-fred-olsen-cruise-lines-brings-entire-fleet-together",
-  "names": [],
-  "one_line": "The Fred. Olsen Cruise Lines fleet gathered together in Las Palmas.",
-  "recent": [
-   {
-    "published": "2026-12-04T20:48:34+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T22:44:38+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Fred. Olsen Cruise Lines' fleet meets in Las Palmas",
-  "topic": "Fred Olsen fleet gathering",
   "us": false
  },
  "freeman-bonners-ferry-basketball": {
@@ -20464,19 +20428,19 @@
   "brk_score": 55,
   "first_seen": "2026-12-11T09:19:39+00:00",
   "headlines": [
-   "Matsya-6000 achieves milestone in deep-sea exploration, successfully completes 503-metre trial",
    "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials",
    "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials",
    "India's Samudrayaan aces first uncrewed open-ocean trial with dive into Bay of Bengal",
    "India's scientific submersible Matsya6000 completes ocean trials",
-   "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal"
+   "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
+   "Jammu-born Navy veteran helps test India’s deep-ocean submersible"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T16:27:03+00:00",
+  "last_seen": "2026-12-11T22:44:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0M4VTNDWVBmZXN5SGZFWk1IUndEeF9yZFRzdC1vOW1TOXBBbm9HY3ZobWNPZnEzMXl6dVBhZ2xJMks3clY4bHJueE81cHYtWWFCR1pHVURjSTBPU2tFV2l5R24xQUNhWllLWG9qdjJWWVhSWWhZcld1Um5UQ0FEbTlGWjRUS2E1blZLOVRxUGM4RlFxX2JRX2dQRVMwR1JHcUl4dUhiYUVDVWFSemNJWFgwZGlKWWlUcGJZZzd1aVBLWTNLaVQw0gHLAUFVX3lxTFBHbTdTYVdBTUtOWERMaWtjM1NId3FrOW4tUlpfTmQzY1pyUEREVllteEZqcUVHbXpCOUYxM1NBOEZ6NFFEYndLd3BIek1tLVFGb1RSQlk3WTAzM3NuRjU2cGh3LXFWZ21HWjRoWFBGWGduQ1lQelpqTDVvSDROYTRmSTAzd2QyNnlmMllBdW8yUjBHWXBIRkI2VDFXWEFWaWJyN1VYSHFkSUh3UXNBbkI0NkxLbXJlc21VbG53Mm1fYjdtZTZETEtyaGo4?oc=5",
-   "published": "2026-12-11T16:14:11+00:00",
-   "title": "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFVaaVRhNTljYlJUU0g2TzdyRHhjckx1SUxZcEpzUS1kekQ3ckJ4d3BSZ3dpSlVweVRaSkQwMjJ5UXZCblpiZEVXZEpyWHNrRTg0bWI0QThsOEd3ZDc0dHJJU2dUanJjZTlqLXRWU1BZT01HQTYyX2FsbkctZTJlMVZwb0RfX2h3SURUc00ydW9KRkU5UW1HcjBzTGjSAaABQVVfeXFMTXR3NG85YzF3OHlBbFpwRS1pSkl2Zk05RW1HNjUxYlZpTURSbWpaYU9zaHY4OE5KU2psYmVwLUlsNDV5ckNXNjI1Nzdacm1UUVpHSWpYb3VwQXFWTlE1ZnJoUGNzVUNfamJQTTVRMlV0MEYyUGpqQXVnWVljMEpGM1ptRmc5VlgxdHZHbXIxb3VteWVBeG1oUUJYbWdOQVRNdw?oc=5",
+   "published": "2026-12-11T22:30:54+00:00",
+   "title": "Jammu-born Navy veteran helps test India’s deep-ocean submersible"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
@@ -20486,41 +20450,6 @@
   "one_line": "India's deep-sea submersible Matsya6000 reached 503 metres in recent trials.",
   "recent": [
    {
-    "published": "2026-12-11T08:37:54+00:00",
-    "source": "The Economic Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T08:15:50+00:00",
-    "source": "ETV Bharat",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:18:25+00:00",
-    "source": "Mathrubhumi English",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:25:47+00:00",
-    "source": "India TV News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:45:27+00:00",
-    "source": "CNBC TV18",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T10:02:06+00:00",
-    "source": "Manorama Yearbook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T08:05:30+00:00",
-    "source": "India Today",
-    "trade": false
-   },
-   {
     "published": "2026-12-11T11:13:48+00:00",
     "source": "Moneycontrol.com",
     "trade": false
@@ -20528,6 +20457,11 @@
    {
     "published": "2026-12-11T16:14:11+00:00",
     "source": "The Tribune",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T22:30:54+00:00",
+    "source": "Daily Excelsior",
     "trade": false
    }
   ],
@@ -20541,7 +20475,8 @@
    "Manorama Yearbook",
    "India Today",
    "Moneycontrol.com",
-   "The Tribune"
+   "The Tribune",
+   "Daily Excelsior"
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
@@ -21751,20 +21686,20 @@
   "eff": 95,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says",
    "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
    "NTSB Details Tanker Failure Before River Cruise Ship Sank",
    "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
    "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
-   "Coast Guard provides update on American Heritage wreckage removal"
+   "Coast Guard provides update on American Heritage wreckage removal",
+   "USCG Details Removal Plan for River Cruise Ship American Heritage"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-11T20:38:41+00:00",
+  "last_seen": "2026-12-11T22:44:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXBJY1Y0ZnppalN5QU56ZjRiSEdfMkVNdDlWOEdLQlY4emFoVE1vSk9ZMER1cU9Yc1Z5V00zRktjMXppbWR5bXh2OWpwV1FjVW8zT2M4XzJZdjBJcFQzNDZ0NkYwY3JjNWFHaVpOUXhNRWhFTnZTZTNmVlpDd1JpUlVYRG5sMTdBQVNENUFCVm5hcXFYODZn?oc=5",
-   "published": "2026-12-11T17:51:00+00:00",
-   "title": "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTB0NnJ5czJCZE5jczBiU3dGZ0tpOG01c1pEUlRtalg3OFY1N0twdXdkVTJ6cWlWdU8zUDFRRTVKaFNUUEg2eGxzM1pZMFFmaXhLSnV0aWZhcnZxb0JiOGRtOUI0X2VRVW4zb0ZpVDlJTktPRHFyV2xQOEJWZmx2SVFpTnRGbHIyNjcxUEVyOVRHZjBlRlVVWXE0ME1GNEZlMks2MzZyRQ?oc=5",
+   "published": "2026-12-11T22:39:27+00:00",
+   "title": "USCG Details Removal Plan for River Cruise Ship American Heritage"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -21787,6 +21722,11 @@
    {
     "published": "2026-12-11T16:08:00+00:00",
     "source": "KPLC 7 News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T22:39:27+00:00",
+    "source": "The Maritime Executive",
     "trade": false
    }
   ],

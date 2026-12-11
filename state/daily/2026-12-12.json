@@ -1,11 +1,16 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
  "blocked": [
   {
    "conf": 90,
    "reason": "Replicating captured US military drone submarine involves geopolitical conflict and military technology",
    "title": "Iran looks to replicate captured US drone sub"
+  },
+  {
+   "conf": 85,
+   "reason": "military report links accident to distractions from war in Iran",
+   "title": "Military report finds distractions from war in Iran contributed to mid-air collision at Idaho air show"
   }
  ],
  "items": [
@@ -56,6 +61,27 @@
    "score": 85,
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Cruise video reveals final moments before Georgia firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "USCG Details Removal Plan for River Cruise Ship American Heritage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "Jammu-born Navy veteran helps test India’s deep-ocean submersible",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "boatus-derelict-vessels-new-orleans",
+   "title": "BoatUS Foundation Convenes 150 Attendees in New Orleans to Address Derelict Vessels",
    "us": true
   }
  ],
