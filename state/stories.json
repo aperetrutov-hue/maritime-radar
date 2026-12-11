@@ -2979,47 +2979,6 @@
   "topic": "Boat capsizes in Son river",
   "us": false
  },
- "billionaire-superyacht-delivery-220m": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-04T15:19:05+00:00",
-  "headlines": [
-   "A mystery billionaire just took delivery of a $220 million superyacht after a four-year build and immediately put it up for charter: over $2 million a week buys 12 suites, a glass-bottomed pool and 25 crew",
-   "Bilgin NB91 Is Her Owner’s 6th Yacht, & Most Customized Bilgin 170"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T19:11:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWG4tUG0wSTQ3ZE1uVkt6bjE2YVlGbDVXMzQ0UXVBSmxDRm80V2UzYzduRzRCRndCd0MwYnk4SWRFTEMxUjBnU3RvREJSWnJTNm1xajQ3UXpCVzJNajZIV3dXMlg4MHo5ZFBLbktMYThVQUhXX3JEbER0eG8xY3BQZk5WYw?oc=5",
-   "published": "2026-12-04T18:31:02+00:00",
-   "title": "Bilgin NB91 Is Her Owner’s 6th Yacht, & Most Customized Bilgin 170"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWG4tUG0wSTQ3ZE1uVkt6bjE2YVlGbDVXMzQ0UXVBSmxDRm80V2UzYzduRzRCRndCd0MwYnk4SWRFTEMxUjBnU3RvREJSWnJTNm1xajQ3UXpCVzJNajZIV3dXMlg4MHo5ZFBLbktMYThVQUhXX3JEbER0eG8xY3BQZk5WYw?oc=5",
-  "names": [],
-  "one_line": "A newly delivered Bilgin 170 yacht becomes its owner's sixth and most customized yacht.",
-  "recent": [
-   {
-    "published": "2026-12-04T14:53:21+00:00",
-    "source": "Luxurylaunches",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T18:31:02+00:00",
-    "source": "Megayacht News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Luxurylaunches",
-   "Megayacht News"
-  ],
-  "title": "Bilgin NB91 Is Her Owner’s 6th Yacht, & Most Customized Bilgin 170",
-  "topic": "Superyacht delivery and charter",
-  "us": false
- },
  "billionaire-yacht-refurbishment": {
   "alerted": null,
   "big_sent": false,
@@ -9849,6 +9808,41 @@
   "topic": "Cuba sea turtles conservation",
   "us": false
  },
+ "cuba-lifeboat-found-artemisa": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T19:21:15+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-11T19:21:15+00:00",
+  "headlines": [
+   "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:21:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHY2UzNCUXR6ck5EV1hQMjJpa09VVHlhWEk2NmNHYkl0cjEzek9aeTNqZVZ6aGNlSnhPTEVWcVB4VUd4SkQ4MkVYRlA2MUZ2dHVCcXFZdktyM1ZqTU1xR2Q4WUlWejdSdV9pa1lzdWlOSEVidmp6R3FMWmx3YUppYzJHdkRUVGFtdkJ1YWVOT0FlUUxpM3c2UnJhTVR0aEtzVVB2bHNoblV0cXZIT1E4OFd4SVo0U0xkeHc?oc=5",
+   "published": "2026-12-11T19:02:49+00:00",
+   "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHY2UzNCUXR6ck5EV1hQMjJpa09VVHlhWEk2NmNHYkl0cjEzek9aeTNqZVZ6aGNlSnhPTEVWcVB4VUd4SkQ4MkVYRlA2MUZ2dHVCcXFZdktyM1ZqTU1xR2Q4WUlWejdSdV9pa1lzdWlOSEVidmp6R3FMWmx3YUppYzJHdkRUVGFtdkJ1YWVOT0FlUUxpM3c2UnJhTVR0aEtzVVB2bHNoblV0cXZIT1E4OFd4SVo0U0xkeHc?oc=5",
+  "names": [],
+  "one_line": "A lifeboat from a ship that sank off the coast of Cuba has been discovered near Artemisa.",
+  "recent": [
+   {
+    "published": "2026-12-11T19:02:49+00:00",
+    "source": "CiberCuba",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "CiberCuba"
+  ],
+  "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa",
+  "topic": "Lifeboat found off Cuba",
+  "us": false
+ },
  "cuesta-grade-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11835,62 +11829,6 @@
   ],
   "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars",
   "topic": "Electric mooring boat delivered to France",
-  "us": false
- },
- "emerge-belfast-titanic-slipways": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Emerge Belfast 2027: Chris Stassy to headline under one giant tent at Titanic Slipways",
-   "Saturday headliner for EMERGE 2027 announced",
-   "Emerge 2027 Moves To Belfast’s Titanic Slipways With Chris Stassy Announced As Saturday Headliner",
-   "Emerge Belfast 2027 is moving to Titanic Slipways, with Chris Stassy to headline"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T19:11:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNjBVdFk0a2p5QnJ6LTlMQ2U4NzRZZGJvR0hpS0RicU1BX1o0YWMybWlMUmFEdWJpTW1kZHNXN3Z0bEZTcXRURzFLR19fSDh5R185THRQZDF2VnJ2VHVvcndLWGFmVGZ5d2NfVWZR?oc=5",
-   "published": "2026-12-04T14:12:19+00:00",
-   "title": "Emerge 2027 Moves To Belfast’s Titanic Slipways With Chris Stassy Announced As Saturday Headliner"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGJVR19qUnptc1RhaWEtXzdHX1FLa19WS3ppdVR6ZnBJbGlEZ1lYdVdUVkNjcnlrdGFDc2VqWDFib20tcUhWcWVBaDR1cUthUHBreS1TbUZ2eWtpNUZYSXdYVExseFpBTVFwWDRNRWJaZlVQalFNUVR2NzB6SHBScVl3?oc=5",
-  "names": [
-   "Chris Stassy"
-  ],
-  "one_line": "Emerge Belfast 2027 is moving to Titanic Slipways, featuring headliner Chris Stassy.",
-  "recent": [
-   {
-    "published": "2026-12-04T12:55:22+00:00",
-    "source": "LoveBelfast",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T12:46:38+00:00",
-    "source": "Rayo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T14:12:19+00:00",
-    "source": "XS Noize",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T12:55:22+00:00",
-    "source": "LoveBelfast",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "LoveBelfast",
-   "Rayo",
-   "XS Noize"
-  ],
-  "title": "Emerge Belfast 2027 is moving to Titanic Slipways, with Chris Stassy to headline",
-  "topic": "Emerge Belfast at Titanic Slipways",
   "us": false
  },
  "emmy-winning-actress-dui": {
@@ -14846,65 +14784,6 @@
   ],
   "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?",
   "topic": "Guwahati Brahmaputra tourism potential",
-  "us": false
- },
- "guyana-ferry-engineer-inquiry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -12,
-  "first_seen": "2026-12-04T06:44:15+00:00",
-  "headlines": [
-   "Former Barima engineer tells inquiry vessel operated with one steering pump",
-   "Guyana ferry engineer warned of generator fault before MV Barima sank",
-   "Guyana ferry operated with faulty steering pump, former engineer tells inquiry",
-   "Former MV Barima engineer says vessel operated with one functioning steering pump",
-   "Former Barima Engineer Admits Vessel Operated With One Steering Pump",
-   "MV Barima COI learns of non-existence of preventative maintenance for state-owned ferries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T19:11:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzlvQ3hPLWV5bHgzc0FUYzJldkdOSGlEMW9vQTUwQWxqOU9ROHQyQU4tZE01S0lTNmJTS0VnVE5SWnVfZTF4X1RZZ3lMbUFYcjVYOGVBYmxHbkYyU2djN1g5SDZpZEc1R2FySnVsRG1yczFTUXc3Z2ZDR1ZJdEhwS0RPY3IzWkdpOWN3bF9xX0otY3pGU3V4WG9xMFNtSGZZTmQ2WUFsSF9sVnNqUlR0TjRvbmZGckd0TUJPbw?oc=5",
-   "published": "2026-12-04T19:04:27+00:00",
-   "title": "MV Barima COI learns of non-existence of preventative maintenance for state-owned ferries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmRTWXpSLXRFakVXanpfaDJJWWxUaU9meHQwMDg1dklwUWhpV2xSUFo5Y2RDb1J0cnh4M3hFS1VOV3VIR0ZFaEsyNVplUVJmaER4LTB1ei11REVyb0hTdDBXTnFZU3UtV2t6eVl0d3FIVVdieGl3aDEwUk9BRi1XVFptYXlBQnBzSERn?oc=5",
-  "names": [],
-  "one_line": "An engineer testified in Guyana that he warned of generator faults prior to the sinking of the MV Barima.",
-  "recent": [
-   {
-    "published": "2026-12-04T14:43:42+00:00",
-    "source": "Caribbean National Weekly",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T15:22:28+00:00",
-    "source": "Writeups 24",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T16:48:05+00:00",
-    "source": "Caribbean Today",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T19:04:27+00:00",
-    "source": "News Source Guyana",
-    "trade": false
-   }
-  ],
-  "score": 48,
-  "sources": [
-   "Jamaica Gleaner",
-   "Antigua News",
-   "Caribbean National Weekly",
-   "Writeups 24",
-   "Caribbean Today",
-   "News Source Guyana"
-  ],
-  "title": "Guyana ferry engineer warned of generator fault before MV Barima sank",
-  "topic": "Barima ferry inquiry testimony",
   "us": false
  },
  "guyana-ferry-inquiry-mv-barima": {

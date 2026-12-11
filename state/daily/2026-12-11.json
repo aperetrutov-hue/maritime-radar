@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 90,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -295,6 +295,11 @@
    "conf": 100,
    "reason": "Tanker attacked in the Gulf of Aden, a known armed conflict and shipping attack zone.",
    "title": "Tanker attacked in Gulf of Aden: What is known about new maritime route strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports"
   }
  ],
  "items": [
@@ -2362,6 +2367,13 @@
    "story": "american-heritage-new-orleans",
    "title": "Coast Guard Plans to Salvage Sunken American Heritage Paddleboat in New Orleans Through February 2027",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cuba-lifeboat-found-artemisa",
+   "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa",
+   "us": false
   }
  ],
  "morning_sent": true,
