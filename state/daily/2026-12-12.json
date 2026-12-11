@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -189,6 +189,41 @@
    "story": "brazil-fishing-ship-sinks",
    "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "milwaukee-islamic-center-shooting",
+   "title": "1 Killed After Gunman, 19, Opens Fire at Milwaukee Islamic Center",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "ashland-train-car-collision",
+   "title": "WATCH: Video shows moment train hits car in Ashland; no injuries reported",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Third Victim From Fishing Boat That Capsized Off Muir Beach on Tuesday ID'd",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Man survives 2 hours in frigid ocean near SF without life jacket",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "seven-seas-prestige-delivery",
+   "title": "Regent Seven Seas Takes Delivery of Ultra-Luxury Cruise Ship in New Class",
+   "us": true
   }
  ],
  "morning_sent": false,
