@@ -3075,6 +3075,33 @@
   "topic": "Bond set in homicide case",
   "us": true
  },
+ "bonners-ferry-bowling-scores": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T00:46:56+00:00",
+  "headlines": [
+   "Area Bowling Scores"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T00:46:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmxIZHpWUXM1MXZBSnlJRm0yQ2o3eWdnM1hPb2VhSEczZ1JENmhjWnZYRHdtNVFIWl9NUW00VTZWQUVhOEtMaW14blB2VjZoRDdZenhUMEZZN0RqZ29kdldyVzY2aXA5eC1nRExLY3J6Vzk3YWdmNUt4ODhBT3FYNmpwRldCcWM?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "title": "Area Bowling Scores"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmxIZHpWUXM1MXZBSnlJRm0yQ2o3eWdnM1hPb2VhSEczZ1JENmhjWnZYRHdtNVFIWl9NUW00VTZWQUVhOEtMaW14blB2VjZoRDdZenhUMEZZN0RqZ29kdldyVzY2aXA5eC1nRExLY3J6Vzk3YWdmNUt4ODhBT3FYNmpwRldCcWM?oc=5",
+  "names": [],
+  "one_line": "Local bowling scores from Bonners Ferry were published.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Bonners Ferry Herald"
+  ],
+  "title": "Area Bowling Scores",
+  "topic": "Bonners Ferry bowling scores",
+  "us": true
+ },
  "boston-cruise-port-parking-guide": {
   "alerted": null,
   "big_sent": false,
@@ -18599,6 +18626,41 @@
   "topic": "Learjet crash maintenance records gap",
   "us": false
  },
+ "lee-seung-gi-hospital-performance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T00:46:56+00:00",
+  "headlines": [
+   "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\""
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T00:46:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQdIBZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQQ?oc=5",
+   "published": "2026-12-10T23:18:00+00:00",
+   "title": "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\""
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQdIBZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQQ?oc=5",
+  "names": [
+   "Lee Seung-gi"
+  ],
+  "one_line": "Singer Lee Seung-gi held a surprise performance at Seoul National University Children's Hospital.",
+  "recent": [
+   {
+    "published": "2026-12-10T23:18:00+00:00",
+    "source": "SBS 뉴스",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SBS 뉴스"
+  ],
+  "title": "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\"",
+  "topic": "Lee Seung-gi hospital performance",
+  "us": false
+ },
  "legend-of-the-seas-cabo-rojo": {
   "alerted": null,
   "big_sent": false,
@@ -22769,10 +22831,11 @@
   "breaking": false,
   "first_seen": "2026-12-10T23:58:29+00:00",
   "headlines": [
-   "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic"
+   "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic",
+   "'Tails of Tales' Examines the 1970 Namyoung-ho Sinking, a Tragedy with a Survival Rate Lower Than the Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T23:58:29+00:00",
+  "last_seen": "2026-12-11T00:46:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHJ4anhtSGRqaUpNV2VhUFF6VW5VQXEwTmRFRldlV3FDS0kwUXp6bXZXWGhuS3I5RHlucFBNR0s3TUNUdE1Ea0tUVG1OMUR1V0JiZDhNTUNoQmZrQUNyUkpUemVyRll4ZzdLUS1vZ1BINlh3QzhyTkZQT2F2dDNiOEttYXFJY2dqZURBMUZiLXpsTS0wZFZ2MWRaeERYcnJzdXpXZm1PWGR0NEVzM25vNkN6TFFleVpYaGhyUHRBU3NwblkxM21KbkwwMA?oc=5",
    "published": "2026-12-10T23:49:51+00:00",
@@ -22784,6 +22847,11 @@
   "recent": [
    {
     "published": "2026-12-10T23:49:51+00:00",
+    "source": "SBS Star",
+    "trade": false
+   },
+   {
+    "published": "2026-12-10T23:44:00+00:00",
     "source": "SBS Star",
     "trade": false
    }
@@ -29846,6 +29914,41 @@
   ],
   "title": "\"Shenhai Hydrogen Energy 1\" Towed into Position Semi-Submersible Offshore Hydrogen Production Platform Enters Sea Trials",
   "topic": "Shenhai Hydrogen Energy 1 trials",
+  "us": false
+ },
+ "shindong-tesla-modification-apology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T00:46:56+00:00",
+  "headlines": [
+   "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T00:46:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSd9IBZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSdw?oc=5",
+   "published": "2026-12-10T23:22:00+00:00",
+   "title": "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSd9IBZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSdw?oc=5",
+  "names": [
+   "Shindong"
+  ],
+  "one_line": "Super Junior member Shindong apologized over a video involving an illegally modified Tesla.",
+  "recent": [
+   {
+    "published": "2026-12-10T23:22:00+00:00",
+    "source": "SBS 뉴스",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SBS 뉴스"
+  ],
+  "title": "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy",
+  "topic": "Shindong Tesla modification apology",
   "us": false
  },
  "shinnecock-canal-car-remains-found": {
