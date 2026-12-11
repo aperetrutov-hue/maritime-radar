@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -29,6 +29,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's IRGC claims capture of third US Army unmanned submersible"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical tensions and terrorism allegations involving state actors.",
+   "title": "India calls for international action against Pakistan for aiding terrorists"
   }
  ],
  "items": [
@@ -514,6 +519,34 @@
    "story": "ntsb-tanker-steering-failure-cruise-ship",
    "title": "NTSB Reveals Preliminary Findings In American Heritage Collision",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "yoon-san-ha-cruise-ship-romance",
+   "title": "Yoon San-ha and Park Jung-yeon reunite for cruise ship romance",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "What Happened in the San Francisco Boat Accident",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "More than 750 gallons of diesel fuel spill after tanker overturns in Dix Hills",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "world-tour-finals-badminton",
+   "title": "World Tour Finals: Lakshya beats Antonsen in thriller, moves closer to SF berth",
+   "us": false
   }
  ],
  "morning_sent": false,
