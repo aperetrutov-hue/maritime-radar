@@ -1,5 +1,5 @@
 {
- "ai_calls": 94,
+ "ai_calls": 95,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -305,6 +305,21 @@
    "conf": 90,
    "reason": "Russian sanctioned military cargo fleet movement linked to ongoing conflict and shadow fleet context",
    "title": "Russian Cargo Fleet Exits the Mediterranean Through the Suez Canal"
+  },
+  {
+   "conf": 90,
+   "reason": "Container ship hit by a drone and sinks off the Black Sea coast amid the Russia-Ukraine war context.",
+   "title": "Drone-Hit Container Ship Sinks Off Bulgaria’s Black Sea Coast"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker shot at in the Gulf of Aden as part of Middle East conflict shipping attacks.",
+   "title": "Tanker shot at in Gulf of Aden, Eisenkot congratulated as new Israeli leader, and other Mideast news"
+  },
+  {
+   "conf": 85,
+   "reason": "Sanctioned Iranian cargo ship incident connected to shadow fleet and sanctions enforcement.",
+   "title": "Sanctioned Iranian Cargo Ship Loses Boxes Overboard in Kenyan Port"
   }
  ],
  "items": [
@@ -2512,6 +2527,69 @@
    "story": "syracuse-airport-drone-arrest",
    "title": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "american-heritage-new-orleans",
+   "title": "American Heritage cruise ship to be removed from Mississippi River by mid-February, U.S. Coast Guard says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lincoln-beach-construction-new-orleans",
+   "title": "Construction at Lincoln Beach in New Orleans Set to Start Monday, Dec. 14",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "wheelchair-suv-collision-fatality",
+   "title": "UPDATE: Man in wheelchair dies after collision with SUV",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "flanders-three-car-collision",
+   "title": "Driver Medevaced After Three-Car Collision In Flanders, Cops Say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kronenwetter-tornado-home-damage",
+   "title": "Kronenwetter couple whose house was damaged in tornado facing more challenges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-man-hamster-wheel-ocean",
+   "title": "Florida man wants to cross an ocean in a ‘hamster wheel’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "bradenton-beach-sailboat-fire",
+   "title": "State investigators rule Bradenton Beach sailboat fire accidental",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "whitfield-chapel-road-crash",
+   "title": "Man killed, woman hospitalized in two-vehicle crash on Whitfield Chapel Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "vietnam-submarine-dolphin-development",
+   "title": "Viettel's nearly two-year journey to create a 'submarine dolphin' capable of diving to a depth of 200 meters.",
+   "us": false
   }
  ],
  "morning_sent": true,
