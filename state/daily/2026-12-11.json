@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -34,6 +34,11 @@
    "conf": 90,
    "reason": "Geopolitical tensions and terrorism allegations involving state actors.",
    "title": "India calls for international action against Pakistan for aiding terrorists"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis Claim They Hit Jeddah Port And Vow ‘A Siege For A Siege’"
   }
  ],
  "items": [
@@ -561,6 +566,69 @@
    "story": "french-navy-narco-sub",
    "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gnv-spirit-renamed-cap-finistere",
+   "title": "\"GNV Spirit\", new name of the ferry \"Cap Finistére\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "MAIB Calls for Crew-Wide Alarms Following Resolute Grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Resolute vessel crashed into rocks off Welsh coast after chief officer fell asleep",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "vallejera-riofrio-car-crash",
+   "title": "One dead and two injured in A-66 crash near Vallejera de Riofrío",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ss-united-states-reef",
+   "title": "Alabama Freediver Dives to SS United States Wreck Off Florida Wearing Mermaid Tail",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bastrop-prescribed-burn",
+   "title": "Prescribed burn planned for Thursday near Bastrop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "world-chess-championship-2026",
+   "title": "World Chess Championship: Gukesh comes out fighting as Sindarov wins title with draw",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "progreso-half-million-cruisers",
+   "title": "Progreso hits half million cruisers in a year for the first time",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "brevard-county-road-rage-arrest",
+   "title": "WATCH: Brevard County Sheriff’s Office Arrests Suspect for Road Rage Near U.S. 1",
+   "us": true
   }
  ],
  "morning_sent": false,
