@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [
   {
@@ -28,6 +28,34 @@
    "score": 0,
    "story": "saints-coach-kellen-moore-workout",
    "title": "Saints Coach Kellen Moore Defends Workout of Quarterback Jalen Kitna After Backlash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sr-224-flipped-truck-collision",
+   "title": "Flipped delivery truck in 4 car collision closes SR 224 Thursday evening",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "manatee-county-boat-crash",
+   "title": "Video: Passenger hospitalized after boat crashes into Manatee County mangroves",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Video shows moments before Georgia firefighter went overboard, but Royal Caribbean won’t let widow see it: report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Cruise video reveals final moments before Georgia firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
    "us": true
   }
  ],
