@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2427,6 +2427,41 @@
    "score": 0,
    "story": "st-scholastica-hannan-soccer",
    "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival Agrees to $10.1M Clean Water Settlement",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "virgin-gorda-yacht-harbour-collision",
+   "title": "Marine Safety Investigation Underway into Virgin Gorda Yacht Harbour Collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sidi-kerir-oil-terminal-resumes",
+   "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 48,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
    "us": true
   }
  ],
