@@ -5470,19 +5470,19 @@
   "eff": 40,
   "first_seen": "2026-12-10T22:20:42+00:00",
   "headlines": [
-   "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
    "Carnival To Pay $10.1M Over Cruise Ship Water Pollution",
    "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges",
    "Carnival reaches deal with US prosecutors for $10m civil penalty over scrubber discharges",
    "Carnival to pay $10.1m penalty over scrubber wastewater violations",
-   "Carnival to pay more than $10M over environmental violations, including in Maine"
+   "Carnival to pay more than $10M over environmental violations, including in Maine",
+   "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
+  "last_seen": "2026-12-11T13:23:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamlLaFhXc09EeXluSzFacG9RZ0ppc2trQWduOFp1bm90cnA4OEhYX3pZVlR6SmQ0SktUSW5QZW45N0Q4ZTRwbWxRdWxsZllNbzdta2NRLU5Cb1FBQ005TUxneGxYM2hyWDJndnBGYVg2VEgxVVBZMDV0MDYxOUZyTFVvRDd6QUI3Z1lEUHZhTkI4YUV1QTJJek4xTVdkaEJ6cF9CTm5hOFE1Wk1nRWxYUml2RVk2QQ?oc=5",
-   "published": "2026-12-11T11:03:45+00:00",
-   "title": "Carnival to pay more than $10M over environmental violations, including in Maine"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGd4ZzltYk5WaXd4NWlLUS1LWmp5MzFacTdDZm5EOWNSc0ZnMHZnSWlfNXp2WVNNZTJyNHFnaFU2b1NSLTg5Z09EU1B1c0dIVC1wMFRheDBpUm1NVFd2ei1rMVZWOFptX1hfbldlNFpDODZicHBxbnIyeE9lZE9Ma3hiRXVSYnhRaFY1c3VQd1d4UHVlaEFjLTk2MWtnaGI1UG51a1Z1eV9FNmxDTVR3ZQ?oc=5",
+   "published": "2026-12-11T12:38:47+00:00",
+   "title": "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships"
   },
   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
   "names": [],
@@ -5512,6 +5512,11 @@
     "published": "2026-12-11T11:03:45+00:00",
     "source": "WGME",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T12:38:47+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 40,
@@ -5521,7 +5526,8 @@
    "fox23maine.com",
    "TradeWinds News",
    "Baird Maritime",
-   "WGME"
+   "WGME",
+   "Marine Insight"
   ],
   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
   "topic": "Carnival pollution settlement",
@@ -8856,6 +8862,39 @@
   "topic": "Giant methanol containership naming",
   "us": false
  },
+ "cosmoledo-explorer-yacht-design": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T13:23:15+00:00",
+  "headlines": [
+   "A first look at 66m Cosmoledo explorer yacht’s new design"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:23:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZlBjTEJVV2JuZlJFTG1NNHR1RnNsNGVhdzFaMUoyMlBfdWx1YVlyLTlYR28ta25PUXJfRm9icjdlRGNNdDM1NDhHRlVJa3RDOHY4RDhPd3JLbFZyX1Nya0NQSjRmVGQ3N2NwMm0tX0NOX2swczVzTVluY0NycDg?oc=5",
+   "published": "2026-12-11T11:30:00+00:00",
+   "title": "A first look at 66m Cosmoledo explorer yacht’s new design"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZlBjTEJVV2JuZlJFTG1NNHR1RnNsNGVhdzFaMUoyMlBfdWx1YVlyLTlYR28ta25PUXJfRm9icjdlRGNNdDM1NDhHRlVJa3RDOHY4RDhPd3JLbFZyX1Nya0NQSjRmVGQ3N2NwMm0tX0NOX2swczVzTVluY0NycDg?oc=5",
+  "names": [],
+  "one_line": "A first look has been revealed at the new design for the 66-meter Cosmoledo explorer yacht.",
+  "recent": [
+   {
+    "published": "2026-12-11T11:30:00+00:00",
+    "source": "SuperYacht Times",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "SuperYacht Times"
+  ],
+  "title": "A first look at 66m Cosmoledo explorer yacht’s new design",
+  "topic": "Cosmoledo explorer yacht design",
+  "us": false
+ },
  "costa-concordia": {
   "alerted": null,
   "big_sent": false,
@@ -10983,42 +11022,6 @@
   "title": "DNV and NTUA explore potential for nuclear-powered commercial shipping",
   "topic": "Nuclear-powered commercial shipping",
   "us": false
- },
- "dobbs-ferry-car-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T13:21:13+00:00",
-  "brk_score": 5,
-  "eff": -57,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Fire Destroys Car At Dobbs Ferry Intersection"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMkpsejhsQ3pzcEZZc25jNHBXeWRPZ1ZQZnB6Z2Jsc2pFV20xSnQ5T0U3TjUxeG5xTmtWVjFrdmg1aXgzZ01TSzM3NVhZNUVpYmZvS2pUV3dFa0YzTU5XaEp2Q1NodDdqaWhpQTFkeTNDcEM2TjVLYVJR?oc=5",
-   "published": "2026-12-04T13:17:29+00:00",
-   "title": "Fire Destroys Car At Dobbs Ferry Intersection"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMkpsejhsQ3pzcEZZc25jNHBXeWRPZ1ZQZnB6Z2Jsc2pFV20xSnQ5T0U3TjUxeG5xTmtWVjFrdmg1aXgzZ01TSzM3NVhZNUVpYmZvS2pUV3dFa0YzTU5XaEp2Q1NodDdqaWhpQTFkeTNDcEM2TjVLYVJR?oc=5",
-  "names": [],
-  "one_line": "A fire completely destroys a car at a Dobbs Ferry intersection.",
-  "recent": [
-   {
-    "published": "2026-12-04T13:17:29+00:00",
-    "source": "News12 | Bronx",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "News12 | Bronx"
-  ],
-  "title": "Fire Destroys Car At Dobbs Ferry Intersection",
-  "topic": "Car fire in Dobbs Ferry",
-  "us": true
  },
  "dolphin-fisher-lng-tanker-delivery": {
   "alerted": null,
@@ -17690,6 +17693,39 @@
   "topic": "Japan combat support USV launch",
   "us": false
  },
+ "japan-first-bio-lng-bunkering": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T13:23:15+00:00",
+  "headlines": [
+   "Japan's First Bio-LNG Bunkering To An Ocean-Going Vessel Completed By Osaka Gas And MOL"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:23:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1c4OFFoVGpGMUpGb2tZSDdZekk2LUx1MHJXS1h3YTJ2WGtaTlhmXzVIUm1KYjdiMnA3RUxqdDdWTkd4YzNNTGdUM0psQWZNaFNpZU5GUWpEbXo2WjhQMjF4MkRINXBmWldiSDBpOVBfRTc3eFRpNXhWZkc4NEdyU2ZkWEJDOTNuSm9sV3F2enZBM19Kc2dlajRlWGpnOWlQekxRc1phX3RweWU1YmlreQ?oc=5",
+   "published": "2026-12-11T12:45:00+00:00",
+   "title": "Japan's First Bio-LNG Bunkering To An Ocean-Going Vessel Completed By Osaka Gas And MOL"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1c4OFFoVGpGMUpGb2tZSDdZekk2LUx1MHJXS1h3YTJ2WGtaTlhmXzVIUm1KYjdiMnA3RUxqdDdWTkd4YzNNTGdUM0psQWZNaFNpZU5GUWpEbXo2WjhQMjF4MkRINXBmWldiSDBpOVBfRTc3eFRpNXhWZkc4NEdyU2ZkWEJDOTNuSm9sV3F2enZBM19Kc2dlajRlWGpnOWlQekxRc1phX3RweWU1YmlreQ?oc=5",
+  "names": [],
+  "one_line": "Japan has completed its first bio-LNG bunkering operation for an ocean-going vessel via Osaka Gas and MOL.",
+  "recent": [
+   {
+    "published": "2026-12-11T12:45:00+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Japan's First Bio-LNG Bunkering To An Ocean-Going Vessel Completed By Osaka Gas And MOL",
+  "topic": "Japan bio LNG bunkering",
+  "us": false
+ },
  "jhalari-jatoi-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -17902,19 +17938,19 @@
   "eff": 74,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Empty tank from Kairos to be removed from shore near Sinemorets",
    "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
    "Specialists Board Stranded Kairos Tanker near Sozopol to Inspect Tanks for Damage",
    "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol",
    "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)",
-   "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond"
+   "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond",
+   "Inspections of stranded Kairos continue, ahead of towing attempt"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-11T06:54:32+00:00",
+  "last_seen": "2026-12-11T13:23:15+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/bulgaria-proceeds-with-salvage-plan-tankers-owner-failed-to-respond/",
-   "published": "2026-12-11T06:27:11+00:00",
-   "title": "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRpRVZvRnNqaWc4dnIyRHpCMnZweUJvVGZIc3UwZ2Z3ODRRY1ZRcUdMZS1LblVyUGljTTZvSlkzdldTLUNlT2Q4UlJzMTBsV0dWaFBNcjNRSy01RjJRQjRiMllWRmFjRGxaamd3OFF3aEZyVWVEQ0t4NVVOc1ZtOUZST0hzcjNqbS0weUszeUJMcXg5QW45U19JOW1uLW8?oc=5",
+   "published": "2026-12-11T11:40:13+00:00",
+   "title": "Inspections of stranded Kairos continue, ahead of towing attempt"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
@@ -17926,6 +17962,11 @@
     "published": "2026-12-11T06:27:11+00:00",
     "source": "Insurance Marine News",
     "trade": true
+   },
+   {
+    "published": "2026-12-11T11:40:13+00:00",
+    "source": "The Sofia Globe",
+    "trade": false
    }
   ],
   "score": 75,
@@ -19341,36 +19382,6 @@
   "title": "Raising the standard for lifeboat safety",
   "topic": "Raising lifeboat safety standards",
   "us": false
- },
- "lindsay-clancy-appeal": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1RFYV9CbHFnb2ZWNHpxUkVaT0lBY2RtNkZhSEs1YWw4R3JNUlZIM2FTR01QYkE5SThreV9ySVAwWXc4bW1QU3JSN2NCYk5iaWF3dE83UGswR3pCRGVweUtnSjlVT3NzWFByRkNVemNfQU44cVc2bk1oczJtalBmOTJqbjItTVF1dHlnRkhDVDc2MS1wQlNvYnZhTVktRnMza3FoZUFwUWRlSXpSU1VtSHpnV2VJN1BoTHFPaWJVVF81Ml9zS1gwaEEza09nTHJtYWxEcTlR?oc=5",
-   "published": "2026-12-04T01:20:03+00:00",
-   "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1RFYV9CbHFnb2ZWNHpxUkVaT0lBY2RtNkZhSEs1YWw4R3JNUlZIM2FTR01QYkE5SThreV9ySVAwWXc4bW1QU3JSN2NCYk5iaWF3dE83UGswR3pCRGVweUtnSjlVT3NzWFByRkNVemNfQU44cVc2bk1oczJtalBmOTJqbjItTVF1dHlnRkhDVDc2MS1wQlNvYnZhTVktRnMza3FoZUFwUWRlSXpSU1VtSHpnV2VJN1BoTHFPaWJVVF81Ml9zS1gwaEEza09nTHJtYWxEcTlR?oc=5",
-  "names": [
-   "Lindsay Clancy"
-  ],
-  "one_line": "Lawyers for Lindsay Clancy claim a holdout juror hijacked deliberations in an appeal brief.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in appeal brief",
-  "topic": "Lindsay Clancy appeal brief",
-  "us": true
  },
  "literary-guild-library-donation": {
   "alerted": null,
@@ -21332,36 +21343,6 @@
   "topic": "Miami underwater art installation",
   "us": true
  },
- "michael-yo-houston-comedy": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Michael Yo bringing his stand-up comedy to Houston this weekend"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWRtcUd2Tk5zN013Uk84eGVXcjNyWnVOVEloOVdKZXNiVWVzRFlmVlBObGNIUnlxdm5vWHdZQlF4a3IxM2ZBTUdsV29TMDY1enhMYmFGenk0Ri1nNmJuekZaanJBUjR3S0hvRzU1NmprR2RjRFJiS0RKdk5oNUttTzdzU2w3Y3R2djdZRURVSjVmR0ZWTlBTbDNMREhDcUpteFQ4dktuY3Z6LWtvXzRyeFY1M09XV3JEY2c?oc=5",
-   "published": "2026-12-03T23:01:42+00:00",
-   "title": "Michael Yo bringing his stand-up comedy to Houston this weekend"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWRtcUd2Tk5zN013Uk84eGVXcjNyWnVOVEloOVdKZXNiVWVzRFlmVlBObGNIUnlxdm5vWHdZQlF4a3IxM2ZBTUdsV29TMDY1enhMYmFGenk0Ri1nNmJuekZaanJBUjR3S0hvRzU1NmprR2RjRFJiS0RKdk5oNUttTzdzU2w3Y3R2djdZRURVSjVmR0ZWTlBTbDNMREhDcUpteFQ4dktuY3Z6LWtvXzRyeFY1M09XV3JEY2c?oc=5",
-  "names": [
-   "Michael Yo"
-  ],
-  "one_line": "Comedian Michael Yo brings his stand-up comedy performance to Houston.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Click2Houston"
-  ],
-  "title": "Michael Yo bringing his stand-up comedy to Houston this weekend",
-  "topic": "Michael Yo stand-up in Houston",
-  "us": true
- },
  "miles-davis-centenary-cagliari": {
   "alerted": null,
   "big_sent": false,
@@ -21469,6 +21450,39 @@
   ],
   "title": "Miros Technology Selected for REV Ocean Research Vessel",
   "topic": "Miros technology on research vessel",
+  "us": false
+ },
+ "misc-ocean-fortune-ammonia-carriers": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T13:23:15+00:00",
+  "headlines": [
+   "MISC, Ocean Fortune Strike JV Deal for Two Ammonia Dual-Fuel Gas Carriers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:23:15+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/misc-ocean-fortune-strike-jv-deal-two-544982",
+   "published": "2026-12-11T13:13:54+00:00",
+   "title": "MISC, Ocean Fortune Strike JV Deal for Two Ammonia Dual-Fuel Gas Carriers"
+  },
+  "link": "https://www.marinelink.com/news/misc-ocean-fortune-strike-jv-deal-two-544982",
+  "names": [],
+  "one_line": "MISC Group and Ocean Fortune have established a joint venture to own and operate two ammonia dual-fuel gas carriers.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:13:54+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "MISC, Ocean Fortune Strike JV Deal for Two Ammonia Dual-Fuel Gas Carriers",
+  "topic": "Ammonia dual fuel gas carriers",
   "us": false
  },
  "missing-cruise-passenger-presumed-dead": {
@@ -22731,42 +22745,6 @@
   "title": "MSC Splendida Plans a 9 P.M. Copacabana Stop for New Year’s",
   "topic": "MSC Splendida New Year stop",
   "us": false
- },
- "msc-world-asia-debut": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZSeElRN0NNYndpZE1jWVVEd1RHYTFsZVltVUhiM3FDMGlfbWFERGdRVVVvZ1BvMDlndlpEUkpuVDB5cUJ1aGFBN29sRmVDLW9lOHJUZVBtbDEtNE9MMk1IZzJ3UjZNUWI1RGt2ZDRWOW9iR25jcEtxMXJGM3dleFdDRE5IUUoxQl9NOWtkR29hV3FZdjFNVkRQZUNWaEhMdnFr?oc=5",
-   "published": "2026-12-04T12:31:00+00:00",
-   "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZSeElRN0NNYndpZE1jWVVEd1RHYTFsZVltVUhiM3FDMGlfbWFERGdRVVVvZ1BvMDlndlpEUkpuVDB5cUJ1aGFBN29sRmVDLW9lOHJUZVBtbDEtNE9MMk1IZzJ3UjZNUWI1RGt2ZDRWOW9iR25jcEtxMXJGM3dleFdDRE5IUUoxQl9NOWtkR29hV3FZdjFNVkRQZUNWaEhMdnFr?oc=5",
-  "names": [
-   "MSC World Asia"
-  ],
-  "one_line": "A first look is provided at MSC Cruises newest ship, MSC World Asia.",
-  "recent": [
-   {
-    "published": "2026-12-04T12:31:00+00:00",
-    "source": "Travel Pulse",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Travel Pulse"
-  ],
-  "title": "Inside MSC World Asia: A First Look at MSC Cruises’ Newest Ship",
-  "topic": "MSC World Asia preview",
-  "us": true
  },
  "msc-world-asia-guinness-record": {
   "alerted": null,
@@ -30455,6 +30433,33 @@
   "topic": "Sellafield floating platform retrievals",
   "us": false
  },
+ "sellafield-floating-platform-waste": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T13:23:15+00:00",
+  "headlines": [
+   "Floating platform allows waste retrievals to continue at Sellafield pond"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:23:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9ZVnIwdlJld1Q3d2s4UmRHSjk5aUJ5VzVoSDE2ZVdJb3AwVURuNVl6MnZVdGZlQWMyWFAtdTRuR3RmMUtOOHVpeks4R3NrRXVEVk42Q0J4c05LYTJlWURrUWxWeElKMEJkNWtFZlNablEtb2VqTGFHUlRUQ2EzTTF6V2xDTkpxeXd0WkhNREZWWmVIWVY5VDBxczc2TjdENmtPQXg1QnJQQjR1NmNacGN6ZFZJV0lyQWhJWHpneGpuZw?oc=5",
+   "published": "2026-12-10T15:45:46+00:00",
+   "title": "Floating platform allows waste retrievals to continue at Sellafield pond"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9ZVnIwdlJld1Q3d2s4UmRHSjk5aUJ5VzVoSDE2ZVdJb3AwVURuNVl6MnZVdGZlQWMyWFAtdTRuR3RmMUtOOHVpeks4R3NrRXVEVk42Q0J4c05LYTJlWURrUWxWeElKMEJkNWtFZlNablEtb2VqTGFHUlRUQ2EzTTF6V2xDTkpxeXd0WkhNREZWWmVIWVY5VDBxczc2TjdENmtPQXg1QnJQQjR1NmNacGN6ZFZJV0lyQWhJWHpneGpuZw?oc=5",
+  "names": [],
+  "one_line": "A floating platform enables waste retrievals to continue at the Sellafield nuclear pond.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "New Civil Engineer"
+  ],
+  "title": "Floating platform allows waste retrievals to continue at Sellafield pond",
+  "topic": "Sellafield floating waste platform",
+  "us": false
+ },
  "senegal-mauritania-migrant-boat-missing": {
   "alerted": null,
   "big_sent": false,
@@ -34038,40 +34043,6 @@
   "topic": "Titanic-era law yacht lawsuit",
   "us": true
  },
- "titanic-fashion-reinterpretation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-04T13:21:13+00:00",
-  "headlines": [
-   "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:21:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VU1VPMGhYNkhOS1lMb196dENENG1pMktNUGVxVTR1aWNVZXNVdS0tWmc0SUZoM0p1ckhVQVJzTzEzRTJoenBwOVFQZC04TFVxeXVz?oc=5",
-   "published": "2026-12-04T11:20:02+00:00",
-   "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VU1VPMGhYNkhOS1lMb196dENENG1pMktNUGVxVTR1aWNVZXNVdS0tWmc0SUZoM0p1ckhVQVJzTzEzRTJoenBwOVFQZC04TFVxeXVz?oc=5",
-  "names": [],
-  "one_line": "A brand reinterprets the movie Titanic from a vintage perspective with apparel.",
-  "recent": [
-   {
-    "published": "2026-12-04T11:20:02+00:00",
-    "source": "HOUYHNHNM（フイナム）",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "HOUYHNHNM（フイナム）"
-  ],
-  "title": "Weber reinterprets the movie *Titanic* from a vintage perspective. Relive the magic of that classic film with T-shirts and sweatshirts. | news | HOUYHNHNM (HOUYHNHNM)",
-  "topic": "Titanic movie fashion reinterpretation",
-  "us": false
- },
  "titanic-india-box-office-record": {
   "alerted": null,
   "big_sent": false,
@@ -37481,19 +37452,19 @@
   "eff": 62,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "Fuel spike forces residential cruise ship to suspend world voyage in Cambodia",
    "‘Bored’ crew members still stuck on stranded residential cruise ship",
    "Stranded Odyssey Cruise Ship Keeps 42 Crew Members Aboard",
    "42 Seafarers Stuck On Detained Cruise Ship Villa Vie Odyssey Off Singapore Over $4.6 Million Debt",
    "What’s left of Villa Vie Odyssey, the stranded residential cruise ship?",
-   "42 sailors stranded on the multi-million dollar cruise ship Odyssey"
+   "42 sailors stranded on the multi-million dollar cruise ship Odyssey",
+   "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there"
   ],
   "hot": "villa-vie-odyssey",
-  "last_seen": "2026-12-11T07:33:25+00:00",
+  "last_seen": "2026-12-11T13:23:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2RYdGdxNld3cFpkSmVURHl6RlcySU9lV3VvMXpwemxLWlpHQTFaY1o2LXdkTTBhYWREam9DYmZPdWxjY2tMOXVkOXl5QTVDRnROZWpScVdaR2hsYmhJX3JSWmRVWjdtbmZSZ2p2OEZ5U1FyeU44R0s0SDZlZk1oeGhCY1g?oc=5",
-   "published": "2026-12-10T13:35:50+00:00",
-   "title": "42 sailors stranded on the multi-million dollar cruise ship Odyssey"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmSlZkZDBRcUVRd1A3bDVES1AxM1lpcFRnWWl5MUhjUVlQSEJZQk55SEhiendIeVFKejBVM1lvR3JOUkEtcFBuQnA5d2kwTURUZGRHUkVLcWk5bkl3M2hUa3VwTXlHWDctU3RoZ2FGOVdNX0w5TnFvNk13V3Jxdw?oc=5",
+   "published": "2026-12-11T11:52:00+00:00",
+   "title": "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there"
   },
   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSjlIUkQtdEdIRDB2aUQ4RGNlT2psTkVrNzMwMGFLLTJnWmZONUNFNU0xX1ZWeTExTjFDNVJHcDdjTU5lTTZDTldtV29wV29STkJWUjMyX2ZqSmNJdGJZQzZIbUhFbDQwRm11enNyMXEzblFTZkxRYUhuaVl3OVBOWVdmWHhwZ3B2RkNSbFA4ZE1kcGFBRzdMeUJqRlNOMm03SXVlU3Z6cjRNXzZqVVhjbExxZmFuXzJGa0Z6dUE2TmhvdFZKM043T0FUSWQzTG1OQVpRMWs0Q1lsMkl4RkJIQkN3V0hvV2FWYzcxbFRnbWZua01vTklYMFRrallZUjdWZHlaMHNMeFMyeERoanZfU003cDdmYjFQT2xJQklVQnB6eUxvd0ctMFJQaDBYZ0JpdllCbnp2ZXZkWGpaQTU4X1lQY0hRM3Z5VFI5SHdqaEE2bEhOU3c?oc=5",
   "names": [
@@ -37501,7 +37472,13 @@
    "Mikael Petterson"
   ],
   "one_line": "High fuel prices force a residential cruise ship to suspend its world voyage in Cambodia.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-11T11:52:00+00:00",
+    "source": "supercarblondie.com",
+    "trade": false
+   }
+  ],
   "score": 75,
   "sources": [
    "AOL.com",
@@ -37514,7 +37491,8 @@
    "www.suaralandak.co.id",
    "Marine Insight",
    "Travel Weekly Asia",
-   "Vietnam.vn"
+   "Vietnam.vn",
+   "supercarblondie.com"
   ],
   "title": "Fuel spike forces residential cruise ship to suspend world voyage in Cambodia",
   "topic": "Ultra-luxury cruise cancelled",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -176,6 +176,21 @@
    "conf": 100,
    "reason": "Military seizure of a US drone/submersible by Iran",
    "title": "Iran’s Military Claims Capture of Third U.S. Submersible"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker Operators Avoid Hormuz Transfer Zones as Attacks Escalate"
+  },
+  {
+   "conf": 75,
+   "reason": "Attacks and risks in the Gulf of Oman tied to regional conflict zones",
+   "title": "Indian Port Slashes Ship-To-Ship Transfer Charges By 80% As Attacks Make Gulf Of Oman Hubs Riskier"
+  },
+  {
+   "conf": 90,
+   "reason": "Direct geopolitical impact of the Iran war and political shift on oil prices",
+   "title": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted"
   }
  ],
  "items": [
@@ -1703,6 +1718,55 @@
    "score": 30,
    "story": "deep-sea-carrier-snails",
    "title": "Why Carrier Snails Act Like Picky Seafloor Collectors",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 32,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "japan-first-bio-lng-bunkering",
+   "title": "Japan's First Bio-LNG Bunkering To An Ocean-Going Vessel Completed By Osaka Gas And MOL",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "villa-vie-odyssey",
+   "title": "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Inspections of stranded Kairos continue, ahead of towing attempt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cosmoledo-explorer-yacht-design",
+   "title": "A first look at 66m Cosmoledo explorer yacht’s new design",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sellafield-floating-platform-waste",
+   "title": "Floating platform allows waste retrievals to continue at Sellafield pond",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "misc-ocean-fortune-ammonia-carriers",
+   "title": "MISC, Ocean Fortune Strike JV Deal for Two Ammonia Dual-Fuel Gas Carriers",
    "us": false
   }
  ],
