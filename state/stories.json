@@ -1706,6 +1706,39 @@
   "topic": "Bus rams oil tanker",
   "us": false
  },
+ "astronomers-spot-black-holes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T10:17:56+00:00",
+  "headlines": [
+   "Astronomers spot two supermassive black holes in close proximity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T10:17:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1ZlZHRrMy1EaWU0WXNSMkJ1NW1WWEpuNi1Kc2JXUE5ORXJlMUw5MTZCWmZYbTV4RlBpQkxTNFhRWEpJVC1NZmtIY0E1eHB1dk9uRFpYd2ZPNWZiT1czWFVFdTB6RXljcjgtZkFxamRrT3dEWENqU0tzUGRoOWo4OFMzQVlyeXpsNl9MSlJnZkxxUi01aGF5Y2FMZXJRVml1YVBCYTJfWTg?oc=5",
+   "published": "2026-12-11T10:04:47+00:00",
+   "title": "Astronomers spot two supermassive black holes in close proximity"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1ZlZHRrMy1EaWU0WXNSMkJ1NW1WWEpuNi1Kc2JXUE5ORXJlMUw5MTZCWmZYbTV4RlBpQkxTNFhRWEpJVC1NZmtIY0E1eHB1dk9uRFpYd2ZPNWZiT1czWFVFdTB6RXljcjgtZkFxamRrT3dEWENqU0tzUGRoOWo4OFMzQVlyeXpsNl9MSlJnZkxxUi01aGF5Y2FMZXJRVml1YVBCYTJfWTg?oc=5",
+  "names": [],
+  "one_line": "Astronomers spotted two supermassive black holes in close proximity.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:04:47+00:00",
+    "source": "Reuters",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Reuters"
+  ],
+  "title": "Astronomers spot two supermassive black holes in close proximity",
+  "topic": "Supermassive black holes spotted",
+  "us": false
+ },
  "atmore-i65-tractor-trailer-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11086,6 +11119,35 @@
   "topic": "Hiker dies on Eagle Peak",
   "us": true
  },
+ "eamonn-holmes-remembered": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T10:17:56+00:00",
+  "headlines": [
+   "'A Belfast man from the start to the end': Eamonn Holmes remembered by friend and fellow TV star Father Brian D'Arcy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T10:17:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDJHdXdqcTY5V0p3ejdXdnpXSFBXUmtocWE4TFk5SUlGalVSd29jU2ZHZzFsanRmc196UDBDU3E0Nl9XeEVWMVdBMWZPM3RKYU5hSlg1b2xDalpKT1ZMaFh5REVGRTN1OGotcnMzTmhGV1JGREo0NUJVamU3dVNfbW9mNEtUd2p6VXhMV3FQV2ptN0lyM0NCMV9sWXlPYjZISGZWUVZhaFVTOXVGNTUxNldaczI3dC1xcWJsU1FVU3BjbHJBaG9ITWk5NnRMU2FP?oc=5",
+   "published": "2026-12-10T18:52:00+00:00",
+   "title": "'A Belfast man from the start to the end': Eamonn Holmes remembered by friend and fellow TV star Father Brian D'Arcy"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDJHdXdqcTY5V0p3ejdXdnpXSFBXUmtocWE4TFk5SUlGalVSd29jU2ZHZzFsanRmc196UDBDU3E0Nl9XeEVWMVdBMWZPM3RKYU5hSlg1b2xDalpKT1ZMaFh5REVGRTN1OGotcnMzTmhGV1JGREo0NUJVamU3dVNfbW9mNEtUd2p6VXhMV3FQV2ptN0lyM0NCMV9sWXlPYjZISGZWUVZhaFVTOXVGNTUxNldaczI3dC1xcWJsU1FVU3BjbHJBaG9ITWk5NnRMU2FP?oc=5",
+  "names": [
+   "Eamonn Holmes"
+  ],
+  "one_line": "Broadcaster Eamonn Holmes was remembered by friend and fellow TV star Father Brian D'Arcy.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Belfast News Letter"
+  ],
+  "title": "'A Belfast man from the start to the end': Eamonn Holmes remembered by friend and fellow TV star Father Brian D'Arcy",
+  "topic": "Eamonn Holmes remembered",
+  "us": false
+ },
  "east-brunswick-home-fire": {
   "alerted": null,
   "big_sent": false,
@@ -15011,36 +15073,6 @@
   ],
   "title": "Harpers Ferry Light Show Doubles Its Trail for 2026-27 Season",
   "topic": "Harpers Ferry Light Show",
-  "us": true
- },
- "harris-county-deputy-motorcycle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -54,
-  "first_seen": "2026-12-04T10:17:14+00:00",
-  "headlines": [
-   "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T10:17:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVEJFOWxNbTVKZ21NSmhPRXRDaGVWWlZuUElZX1FVUnlENWt2NmR2Z0pXcEZ0ZF95bG9ZajlleWpvcnJRajhoQlhrYlo4T0tOOXo1Y3NGeWdTUDlvRXB5TnpiRUs0WXlXM203OFNPZHBaQjVfSGR1bndITFg3eEtDNWxaVzR3VkYzZE9vTzVMUlB3WmNrREZ3ejFRNllrWFR2Ynd0ZUstZEFOU05MR3BIMm0wcWxzLTZPYjlPWTJNTzBHLWJMenlFeVdZS3BOLTRyZTNpb1N0NTZvempQN1F1ZERkOHNCeFBsMWRKN21YUzY?oc=5",
-   "published": "2026-12-03T22:14:31+00:00",
-   "title": "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVEJFOWxNbTVKZ21NSmhPRXRDaGVWWlZuUElZX1FVUnlENWt2NmR2Z0pXcEZ0ZF95bG9ZajlleWpvcnJRajhoQlhrYlo4T0tOOXo1Y3NGeWdTUDlvRXB5TnpiRUs0WXlXM203OFNPZHBaQjVfSGR1bndITFg3eEtDNWxaVzR3VkYzZE9vTzVMUlB3WmNrREZ3ejFRNllrWFR2Ynd0ZUstZEFOU05MR3BIMm0wcWxzLTZPYjlPWTJNTzBHLWJMenlFeVdZS3BOLTRyZTNpb1N0NTZvempQN1F1ZERkOHNCeFBsMWRKN21YUzY?oc=5",
-  "names": [
-   "Tommy Wilks Jr."
-  ],
-  "one_line": "A Harris County deputy has died following a motorcycle crash.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Click2Houston"
-  ],
-  "title": "Harris County deputy Tommy Wilks Jr., a 35-year law enforcement veteran, dies in motorcycle crash",
-  "topic": "Fatal motorcycle crash",
   "us": true
  },
  "harrogate-chef-queen-elizabeth-memories": {
@@ -20200,14 +20232,15 @@
    "Matsya 6000 Reaches 503 Metres In Uncrewed Sea Trials, India Moves Closer To Human Deep-Sea Exploration",
    "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
    "Matsya-6000 achieves milestone in deep-sea exploration, successfully completes 503-metre trial",
-   "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials"
+   "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials",
+   "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T09:58:24+00:00",
+  "last_seen": "2026-12-11T10:17:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTVRM1VMNWoyNUlzbHZROHN4VVdUWkw2cTZuR1lSSW5ubi1Gb0dGb3lxQ2NsQXZEbGFtVTREaGdLT0RkV3Q5Z0VQY0twTmVRb0hwcWIwbnFrYWZWOUlKQXpwaE5mV1JnaDNKNDNxcDNnTmM4alBwd1kxSTAxUlI5WmdBQk1oUWFzclExaDFsTU9mRUJobGplVmJyeUs1NGJTU1lOMWRMRnhhdERBS0ZINjliY9IBuAFBVV95cUxNMHBSOE9nX1ZaYW9EaWdqVWIyUXhuU28tUUNlTDFwakN1VmhJLU9MbEVXVDNsVE9PandrdFl6SWJJTGVuN0UtTmNsS3N4TGIzVFNySjA1cTFRLUExT3RhX3ZMSHdsUlc1ajV1cEVJNGZGMjZfMjFPNF9WUndvby1lN3pGVWk2ZkhYMzAxeFpJcFEtTkZHQ1dMRUlpREdpWTJpMTcza0JjTXhLam5rS0xJUjVfd3BDYUhl?oc=5",
-   "published": "2026-12-11T09:45:27+00:00",
-   "title": "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONVRRTzhrTGRyWlZDSUM1S0dPc0ctZkNUNVpYVTJEVzRMXzJwV09pbllraXZoYjlMYjhfb3VJOXdQbnJZT3NmblZuMjJlZGljQmR1MnZ3aGlkb1E4eWZ6d1IyNlA4cHVFaDlwZWZmTkRlMEMyVkthcjdFYWVsOG1RbWtmZ09GQXRIT1haNkFHNk4wMzZ6YzZmODV5RzlNUlZqSUtvaDlkdUhDT2JQY0F1X09DOFlNUUV0dDVMdnpEYU56QQ?oc=5",
+   "published": "2026-12-11T10:02:06+00:00",
+   "title": "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
@@ -20239,6 +20272,11 @@
     "published": "2026-12-11T09:45:27+00:00",
     "source": "CNBC TV18",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T10:02:06+00:00",
+    "source": "Manorama Yearbook",
+    "trade": false
    }
   ],
   "score": 55,
@@ -20247,7 +20285,8 @@
    "ETV Bharat",
    "Mathrubhumi English",
    "India TV News",
-   "CNBC TV18"
+   "CNBC TV18",
+   "Manorama Yearbook"
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
@@ -22117,6 +22156,41 @@
   "title": "Kailyn Gorga sentenced to 6 years for impaired crash that killed passenger",
   "topic": "Mourners remember crash victim",
   "us": true
+ },
+ "mozambique-fishing-vessel-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T10:17:56+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-11T10:17:56+00:00",
+  "headlines": [
+   "Two dead and seven missing after fishing vessel sinks off Mozambique"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T10:17:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR21ZaFRBeGJobHpCS3U2MTBzTF84UmwxMGw3RS0wQ3RrRzlGWHFTTjZwRHRBdFU1ZEM2R0RvNnYzbzBiWERIRFZTeExoTzlyX3hNRjhxbGxTQ1RvTjNfdHFvS1BGY0E0WWg2UXlXTHZ0VE92M1BzMTBNZU1EZFo1SEprclUwZGJ6eGxnVTM4bUZMNU9tLUdz?oc=5",
+   "published": "2026-12-11T10:11:52+00:00",
+   "title": "Two dead and seven missing after fishing vessel sinks off Mozambique"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR21ZaFRBeGJobHpCS3U2MTBzTF84UmwxMGw3RS0wQ3RrRzlGWHFTTjZwRHRBdFU1ZEM2R0RvNnYzbzBiWERIRFZTeExoTzlyX3hNRjhxbGxTQ1RvTjNfdHFvS1BGY0E0WWg2UXlXTHZ0VE92M1BzMTBNZU1EZFo1SEprclUwZGJ6eGxnVTM4bUZMNU9tLUdz?oc=5",
+  "names": [],
+  "one_line": "Two people died and seven are missing after a fishing vessel sank off Mozambique.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:11:52+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Two dead and seven missing after fishing vessel sinks off Mozambique",
+  "topic": "Fishing vessel sinks off Mozambique",
+  "us": false
  },
  "ms-volendam-amazon-sandbar": {
   "alerted": "2026-12-07T18:35:10+00:00",
@@ -28173,15 +28247,15 @@
   "eff": 50,
   "first_seen": "2026-12-10T10:13:09+00:00",
   "headlines": [
-   "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge",
    "MAIB Calls for Crew-Wide Alarms Following Resolute Grounding",
    "Resolute vessel crashed into rocks off Welsh coast after chief officer fell asleep",
    "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
    "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay",
-   "Huge ship crashed into rocks at Welsh coast after crew member fell asleep"
+   "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
+   "MAIB Report: Grounding and subsequent loss of the guard vessel Resolute in Fishguard Bay, Wales"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T09:58:24+00:00",
+  "last_seen": "2026-12-11T10:17:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1kxZHhablY4MjAxZDE1dDF0b1pVY1NDRi1TU0RkUExTSW1PNDBseGdFT2pFUHlxS0ZJX2FmZmZHYkRFY3R3U19uUjU0bHFKUkFjemJ3UXptdVEwU2xhaDU4NjlDWW5vV0Y3bTJGQ3FRTzc5N250WW9sVHFsTDJLUURUNlVaRVh2SzlLMlJSZDd1WHNvVnlRX216SmNjeU9jTE5VOExqR2d2bmppNExTRzJqdDFmazNXWmc?oc=5",
    "published": "2026-12-11T07:35:44+00:00",
@@ -28215,7 +28289,8 @@
    "The Mirror",
    "Baird Maritime",
    "The Pembrokeshire Herald",
-   "Yahoo News UK"
+   "Yahoo News UK",
+   "At Sea"
   ],
   "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
   "topic": "Resolute guard vessel grounding report",

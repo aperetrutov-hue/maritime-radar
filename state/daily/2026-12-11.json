@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 38,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -96,6 +96,21 @@
    "conf": 90,
    "reason": "Discusses pollution and effects of maritime conflicts and flags of convenience.",
    "title": "COLUMN | Pollution and the irrelevance of flags: the less-publicised effects of maritime conflicts [Grey Power]"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran announces two-year Hormuz ban for ships calling at Israeli ports"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US urges ships to return to Hormuz as security risks persist"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin threatens retaliation over attacks on Russian shipping"
   }
  ],
  "items": [
@@ -1217,6 +1232,41 @@
    "score": 60,
    "story": "resolute-grounding-fishguard-bay",
    "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "MAIB Report: Grounding and subsequent loss of the guard vessel Resolute in Fishguard Bay, Wales",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "astronomers-spot-black-holes",
+   "title": "Astronomers spot two supermassive black holes in close proximity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "eamonn-holmes-remembered",
+   "title": "'A Belfast man from the start to the end': Eamonn Holmes remembered by friend and fellow TV star Father Brian D'Arcy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mozambique-fishing-vessel-sinks",
+   "title": "Two dead and seven missing after fishing vessel sinks off Mozambique",
    "us": false
   }
  ],
