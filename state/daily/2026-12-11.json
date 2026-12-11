@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -467,6 +467,27 @@
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "2 men identified after boat capsizes near Golden Gate Bridge; 1 missing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "eastern-iowans-favorite-photos-2026",
+   "title": "Eastern Iowans Share the Stories Behind Their Favorite Photos of 2026 [GALLERY]",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "okay-madam-production-briefing",
+   "title": "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ode-to-my-father-sequel",
+   "title": "Hit Film 'Ode to My Father' Returns for Sequel Starring Lee Sung-min & Kang Haneul, Set for January 2027 Release",
+   "us": false
   }
  ],
  "morning_sent": false,
