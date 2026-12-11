@@ -9879,14 +9879,15 @@
   "brk_score": 45,
   "first_seen": "2026-12-11T19:21:15+00:00",
   "headlines": [
-   "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa"
+   "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa",
+   "Lifeboat from Sunken Panama-Flagged Ship Washes Ashore in Artemisa"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T19:21:15+00:00",
+  "last_seen": "2026-12-11T23:04:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHY2UzNCUXR6ck5EV1hQMjJpa09VVHlhWEk2NmNHYkl0cjEzek9aeTNqZVZ6aGNlSnhPTEVWcVB4VUd4SkQ4MkVYRlA2MUZ2dHVCcXFZdktyM1ZqTU1xR2Q4WUlWejdSdV9pa1lzdWlOSEVidmp6R3FMWmx3YUppYzJHdkRUVGFtdkJ1YWVOT0FlUUxpM3c2UnJhTVR0aEtzVVB2bHNoblV0cXZIT1E4OFd4SVo0U0xkeHc?oc=5",
-   "published": "2026-12-11T19:02:49+00:00",
-   "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01VVpGb282T1dkZThpbWNKNVYzXzdfS3o0T1pKdWJISFdvUlc3XzRhSkpZTFhUS2ljRHpJcVUwaHg3ZjVlcXJGSTZTVUJfSGFZalFFVUo3emk?oc=5",
+   "published": "2026-12-11T23:01:54+00:00",
+   "title": "Lifeboat from Sunken Panama-Flagged Ship Washes Ashore in Artemisa"
   },
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHY2UzNCUXR6ck5EV1hQMjJpa09VVHlhWEk2NmNHYkl0cjEzek9aeTNqZVZ6aGNlSnhPTEVWcVB4VUd4SkQ4MkVYRlA2MUZ2dHVCcXFZdktyM1ZqTU1xR2Q4WUlWejdSdV9pa1lzdWlOSEVidmp6R3FMWmx3YUppYzJHdkRUVGFtdkJ1YWVOT0FlUUxpM3c2UnJhTVR0aEtzVVB2bHNoblV0cXZIT1E4OFd4SVo0U0xkeHc?oc=5",
   "names": [],
@@ -9896,11 +9897,17 @@
     "published": "2026-12-11T19:02:49+00:00",
     "source": "CiberCuba",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T23:01:54+00:00",
+    "source": "CubaHeadlines",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "CiberCuba"
+   "CiberCuba",
+   "CubaHeadlines"
   ],
   "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa",
   "topic": "Lifeboat found off Cuba",
@@ -12559,20 +12566,20 @@
   "eff": 95,
   "first_seen": "2026-12-02T20:57:22+00:00",
   "headlines": [
-   "Firefighter father of two dies after falling from Royal Caribbean ship",
    "Family of missing Savannah firefighter still awaiting cruise ship surveillance footage",
    "Family still waiting for cruise ship video weeks after Georgia firefighter disappeared",
    "Family of Georgia Firefighter Who Went Overboard on Cruise Allegedly Still Haven’t Seen Footage of His Fall: Report",
    "Video shows moments before Georgia firefighter went overboard, but Royal Caribbean won’t let widow see it: report",
-   "Cruise video reveals final moments before Georgia firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report"
+   "Cruise video reveals final moments before Georgia firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
+   "Cruise video reveals final moments before firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
   "kind": "past_story",
-  "last_seen": "2026-12-11T22:35:23+00:00",
+  "last_seen": "2026-12-11T23:04:07+00:00",
   "latest": {
    "link": "https://nypost.com/2026/12/11/us-news/video-shows-moments-before-georgia-firefighter-went-overboard-but-royal-caribbean-wont-let-widow-see-it-report/",
    "published": "2026-12-11T22:30:56+00:00",
-   "title": "Cruise video reveals final moments before Georgia firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report"
+   "title": "Cruise video reveals final moments before firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
@@ -12586,6 +12593,11 @@
     "published": "2026-12-11T22:30:00+00:00",
     "source": "New York Post",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T22:30:56+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
    },
    {
     "published": "2026-12-11T22:30:56+00:00",
@@ -15361,51 +15373,6 @@
   "topic": "Hatteras Inlet ferry suspension",
   "us": true
  },
- "hatteras-ocracoke-ferry-dredging": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T05:36:31+00:00",
-  "brk_score": 25,
-  "eff": -28,
-  "first_seen": "2026-12-04T05:36:31+00:00",
-  "headlines": [
-   "Hatteras-Ocracoke Suspends Ferry Service as Dredging Required to Clear Channel",
-   "NCDOT adds trips to Ocracoke-Swan Quarter ferry schedule",
-   "Dredging to begin as Hatteras-Ocracoke ferry remains suspended"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T23:03:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE50UnB4bklGbGo3NnFEOV9UQXl3V0dEZ2NSQzEzeTVNdS1wRndoOUV4c2VKNlJxQUJFTjlzX1EtMTBVTFY3MXgwbjkxMklmanpVUXZXdV9TVUxqaU5Vb1dqZ1BNTjEyUzVFMWNLMmlkR3lJWm1BQ01uY2pVUEV3TXViOWtTY05zNmZiVEFyYU8wQ3lORFNJQ3VMUkpBTmU4OHJzT2I2SdIBrAFBVV95cUxOVXVRQVIzWjlCYXdqekNfQ1FZT0Q4Q0p3Snk2X01WUy1uUlhiNG5RLWRqdG1zOUJ5WFdRZDM2SlBPS2VWZTFUZXFmRHdLU0NYcUVMUkVHRk9sMUhQUHdHeUI0aUQtaHU3RTV3Qmw4TWRtNzd3cmtLLUxYdTExMDUtZ2pXcFhiSGtJNWVESW5fV2dVLTBxX0t3ODdXeUh4N3R5V2NFSGZlZEtnSExS?oc=5",
-   "published": "2026-12-04T22:40:18+00:00",
-   "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE50UnB4bklGbGo3NnFEOV9UQXl3V0dEZ2NSQzEzeTVNdS1wRndoOUV4c2VKNlJxQUJFTjlzX1EtMTBVTFY3MXgwbjkxMklmanpVUXZXdV9TVUxqaU5Vb1dqZ1BNTjEyUzVFMWNLMmlkR3lJWm1BQ01uY2pVUEV3TXViOWtTY05zNmZiVEFyYU8wQ3lORFNJQ3VMUkpBTmU4OHJzT2I2SdIBrAFBVV95cUxOVXVRQVIzWjlCYXdqekNfQ1FZT0Q4Q0p3Snk2X01WUy1uUlhiNG5RLWRqdG1zOUJ5WFdRZDM2SlBPS2VWZTFUZXFmRHdLU0NYcUVMUkVHRk9sMUhQUHdHeUI0aUQtaHU3RTV3Qmw4TWRtNzd3cmtLLUxYdTExMDUtZ2pXcFhiSGtJNWVESW5fV2dVLTBxX0t3ODdXeUh4N3R5V2NFSGZlZEtnSExS?oc=5",
-  "names": [],
-  "one_line": "Dredging is set to begin as the Hatteras-Ocracoke ferry service remains suspended.",
-  "recent": [
-   {
-    "published": "2026-12-04T20:55:45+00:00",
-    "source": "Coastal Review",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T22:40:18+00:00",
-    "source": "WAVY.com",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "DredgeWire",
-   "Coastal Review",
-   "WAVY.com"
-  ],
-  "title": "Dredging to begin as Hatteras-Ocracoke ferry remains suspended",
-  "topic": "Hatteras Ocracoke ferry suspended",
-  "us": true
- },
  "hauppauge-two-vehicle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18069,6 +18036,41 @@
   "topic": "House fire gas cylinder removal",
   "us": false
  },
+ "key-west-missing-boater-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T23:04:07+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-11T23:04:07+00:00",
+  "headlines": [
+   "Coast Guard searches for missing 77-year-old boater near Key West"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:04:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjR4VTlfQnlCWEowQzZfNUF0OHZMallqZVI4QlpNOTlaQzlqRXhHelY0cGFmV293SzhSTE9qc1JvV0x1MlVWNVNxMlJXU1lmem5iVkFmQ1ZhZ0NobEo2bzVQLVUxaGQ4N25idERmZGNYcmRjekxXTS1la0tQTl9SMnFUelRaZHlFWjNrUzdPUDhzT21BMm9TRThpOUxma0JKMjdOVG5yZEducTBpSHBj?oc=5",
+   "published": "2026-12-11T13:51:41+00:00",
+   "title": "Coast Guard searches for missing 77-year-old boater near Key West"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjR4VTlfQnlCWEowQzZfNUF0OHZMallqZVI4QlpNOTlaQzlqRXhHelY0cGFmV293SzhSTE9qc1JvV0x1MlVWNVNxMlJXU1lmem5iVkFmQ1ZhZ0NobEo2bzVQLVUxaGQ4N25idERmZGNYcmRjekxXTS1la0tQTl9SMnFUelRaZHlFWjNrUzdPUDhzT21BMm9TRThpOUxma0JKMjdOVG5yZEducTBpSHBj?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard is actively searching for a missing 77-year-old boater near Key West.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:51:41+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Coast Guard searches for missing 77-year-old boater near Key West",
+  "topic": "Coast Guard search missing boater Key West",
+  "us": true
+ },
  "khan-sir-road-accident": {
   "alerted": null,
   "big_sent": false,
@@ -19964,40 +19966,6 @@
   "topic": "Man City predicted line-up",
   "us": false
  },
- "man-ejected-killed-southwest-side-building": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-04T23:03:44+00:00",
-  "headlines": [
-   "Man ejected, killed when speeding car crashes into Southwest Side building"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T23:03:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM25Rdkg5cm5uRnFScDE1a0FTQ09IQTdaQWhuOTVhVlJEczZMR2tHbVNGRjZWX1ItazRKWnJfclJRU1Y3dmJBZXAyVmRXY3I4cFRvWEFzMlNxN3ljUmh5MnJiN2thdlNtdEthSmNpRU5ERGlpRWduZjJqWVhTMUp6Y0JheE96Y0M3VzRoR0pKelk4ZlBxeC0tZFBEbURmR3BhNWVTUGFLa1Z2d2ZfS3NPYWlTSUlDZm5ySm15Tm5CeUFHV25NRURjU2pCWWl6MVhMNDVtMA?oc=5",
-   "published": "2026-12-04T17:50:04+00:00",
-   "title": "Man ejected, killed when speeding car crashes into Southwest Side building"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM25Rdkg5cm5uRnFScDE1a0FTQ09IQTdaQWhuOTVhVlJEczZMR2tHbVNGRjZWX1ItazRKWnJfclJRU1Y3dmJBZXAyVmRXY3I4cFRvWEFzMlNxN3ljUmh5MnJiN2thdlNtdEthSmNpRU5ERGlpRWduZjJqWVhTMUp6Y0JheE96Y0M3VzRoR0pKelk4ZlBxeC0tZFBEbURmR3BhNWVTUGFLa1Z2d2ZfS3NPYWlTSUlDZm5ySm15Tm5CeUFHV25NRURjU2pCWWl6MVhMNDVtMA?oc=5",
-  "names": [],
-  "one_line": "A speeding car crashed into a Southwest Side building, resulting in a fatality.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:50:04+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man ejected, killed when speeding car crashes into Southwest Side building",
-  "topic": "Southwest Side building car crash",
-  "us": true
- },
  "manatee-county-boat-crash": {
   "alerted": null,
   "big_sent": false,
@@ -21752,16 +21720,16 @@
   "eff": 95,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
    "NTSB Details Tanker Failure Before River Cruise Ship Sank",
    "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
    "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
    "Coast Guard provides update on American Heritage wreckage removal",
-   "USCG Details Removal Plan for River Cruise Ship American Heritage"
+   "USCG Details Removal Plan for River Cruise Ship American Heritage",
+   "American Heritage cruise ship to be removed from Mississippi River in sections, completed by mid-February"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-11T22:44:52+00:00",
+  "last_seen": "2026-12-11T23:04:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTB0NnJ5czJCZE5jczBiU3dGZ0tpOG01c1pEUlRtalg3OFY1N0twdXdkVTJ6cWlWdU8zUDFRRTVKaFNUUEg2eGxzM1pZMFFmaXhLSnV0aWZhcnZxb0JiOGRtOUI0X2VRVW4zb0ZpVDlJTktPRHFyV2xQOEJWZmx2SVFpTnRGbHIyNjcxUEVyOVRHZjBlRlVVWXE0ME1GNEZlMks2MzZyRQ?oc=5",
    "published": "2026-12-11T22:39:27+00:00",
@@ -21793,6 +21761,11 @@
    {
     "published": "2026-12-11T22:39:27+00:00",
     "source": "The Maritime Executive",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T22:37:43+00:00",
+    "source": "WGNO",
     "trade": false
    }
   ],
@@ -30693,6 +30666,39 @@
   "title": "Missing Man’s Car & Remains Likely Found in Shinnecock Canal",
   "topic": "Car and remains found in Shinnecock Canal",
   "us": true
+ },
+ "ship-simulator-trials-clearance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T23:04:07+00:00",
+  "headlines": [
+   "Ship Simulator Trials Find Third-Person Views Require Wider Safe Clearance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:04:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzFtU19vc19FMFk1U0RLRDd6WmExYzdsQWc4QVU1SzBUelJrYUFGUE5qbENHVFBSUmlzZTA1Yl9QamRQb0w3bGZLS2J5M2dBdzR5SzdKUGdxN1VvOWJjRFQ3NTN2Y1pPM1ZEUXJ1V2hzYUtIcWRkMXZhQ3dxX29haFJ4RE1rN1ZISUhQNlNUcFhHZzE0a1daQjdvcWd5N0Np?oc=5",
+   "published": "2026-12-11T23:04:02+00:00",
+   "title": "Ship Simulator Trials Find Third-Person Views Require Wider Safe Clearance"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzFtU19vc19FMFk1U0RLRDd6WmExYzdsQWc4QVU1SzBUelJrYUFGUE5qbENHVFBSUmlzZTA1Yl9QamRQb0w3bGZLS2J5M2dBdzR5SzdKUGdxN1VvOWJjRFQ3NTN2Y1pPM1ZEUXJ1V2hzYUtIcWRkMXZhQ3dxX29haFJ4RE1rN1ZISUhQNlNUcFhHZzE0a1daQjdvcWd5N0Np?oc=5",
+  "names": [],
+  "one_line": "Ship simulator trials indicate that third-person views require wider safe clearance margins.",
+  "recent": [
+   {
+    "published": "2026-12-11T23:04:02+00:00",
+    "source": "Bioengineer.org",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Bioengineer.org"
+  ],
+  "title": "Ship Simulator Trials Find Third-Person Views Require Wider Safe Clearance",
+  "topic": "Ship simulator safe clearance trials",
+  "us": false
  },
  "ship-sinks-off-ibiza-diesel": {
   "alerted": null,

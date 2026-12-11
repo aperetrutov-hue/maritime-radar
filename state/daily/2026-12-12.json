@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 90,
    "reason": "Article discusses Houthi/Iranian attacks on international shipping in the Red Sea and Gulf of Aden region.",
    "title": "How a smugglers’ cove became front line in Iran’s war on shipping | Gulf Times"
+  },
+  {
+   "conf": 90,
+   "reason": "Piracy and vessel targeting in the Gulf of Aden linked to regional conflict zones.",
+   "title": "Greek tanker targeted in third piracy attempt in Gulf of Aden in two weeks"
   }
  ],
  "items": [
@@ -116,6 +121,41 @@
    "story": "northrop-n-3pb-history",
    "title": "Northrop N-3PB — History, Specs & Stories",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "American Heritage cruise ship to be removed from Mississippi River in sections, completed by mid-February",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cuba-lifeboat-found-artemisa",
+   "title": "Lifeboat from Sunken Panama-Flagged Ship Washes Ashore in Artemisa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "key-west-missing-boater-search",
+   "title": "Coast Guard searches for missing 77-year-old boater near Key West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-simulator-trials-clearance",
+   "title": "Ship Simulator Trials Find Third-Person Views Require Wider Safe Clearance",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Cruise video reveals final moments before firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
+   "us": true
   }
  ],
  "morning_sent": false,
