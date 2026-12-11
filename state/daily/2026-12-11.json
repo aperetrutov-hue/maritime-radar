@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 86,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -280,6 +280,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis warn of attacks on Saudi port of Jeddah, urge immediate evacuation"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to war-linked grain transit involving Ukraine and Russia.",
+   "title": "Belarus could let Ukrainian grain transit to Baltic ports if Russia is unharmed"
   }
  ],
  "items": [
@@ -2270,6 +2275,48 @@
    "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
    "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "american-heritage-new-orleans",
+   "title": "River cruise ship is total loss, will be cut up on-site",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 92,
+   "story": "american-heritage-new-orleans",
+   "title": "Plan finalized to remove sunken cruise ship from Mississippi River in NOLA. See the timeline.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Examines Atlantic Asphalt Steering Gear",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 88,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard to dismantle American Heritage after tanker sinks riverboat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hybrid-electric-ferry-fabrication",
+   "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
+   "us": true
   }
  ],
  "morning_sent": true,

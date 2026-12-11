@@ -849,19 +849,19 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "NTSB Details Tanker Collision That Sank American Heritage",
-   "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies",
-   "American Heritage Hit by Tanker While Docked in New Orleans",
    "Coast Guard to provide update on American Heritage wreck removal plan",
    "Coast Guard expected to address removal plan for capsized American Heritage cruise ship",
-   "NTSB releases preliminary report on tanker strike that capsized American Heritage"
+   "NTSB releases preliminary report on tanker strike that capsized American Heritage",
+   "River cruise ship is total loss, will be cut up on-site",
+   "Plan finalized to remove sunken cruise ship from Mississippi River in NOLA. See the timeline.",
+   "Coast Guard to dismantle American Heritage after tanker sinks riverboat"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-11T16:46:26+00:00",
+  "last_seen": "2026-12-11T18:23:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1M5N3VraUxBbkx6NzY3X21OenVpcDRnaW1JdjZFQXpBZ1N2YVhTd2JnRTRsbmpwOHJ6c3EwUlNBYlRtbDE1ejQyRWx5cjhESmt3NUtQY19aREM4OFJqVkl1ZEQ3czBkaFk3ZlJMNFBULXdQRU1hRUxlTV9fRFVtZUU3WWJfX2Y1Sk5tckkwVUgwcF9xZXpXVEJUblM1V3o5Y19kcUJsYUlqTzVMQktTclpLT2I3Q2dEZ3poRlhDY3pqZUs3SnAwVUhHemlaMnM?oc=5",
-   "published": "2026-12-11T16:37:31+00:00",
-   "title": "NTSB releases preliminary report on tanker strike that capsized American Heritage"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWtmd3RHUHp1enhQOTVZMzRtWWZBTmtJdGlpczN2SGo1eUhQalZ1UGNhaklMNnBnRlVrcTRzQTZYbTcxREJ0MUhOaEpuZ19xYUdZTHdxcldaUDRZeEZ5dVhkWWJVenV2QjZwa3lFVXZwX01lMi1LSVhrQkdIZmIyYXF3SjM1QjlsNzhTSkZEMWEtNV9yc1k0SFEtQmR2MnM?oc=5",
+   "published": "2026-12-11T18:12:56+00:00",
+   "title": "Coast Guard to dismantle American Heritage after tanker sinks riverboat"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -885,6 +885,21 @@
    {
     "published": "2026-12-11T16:37:31+00:00",
     "source": "Marine Log",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T17:51:00+00:00",
+    "source": "Audacy",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T17:53:00+00:00",
+    "source": "NOLA.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T18:12:56+00:00",
+    "source": "WBRZ",
     "trade": false
    }
   ],
@@ -914,7 +929,10 @@
    "Limapagi",
    "Autonocion.com",
    "NewsBreak: Local News & Alerts",
-   "Marine Log"
+   "Marine Log",
+   "Audacy",
+   "NOLA.com",
+   "WBRZ"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -8776,45 +8794,6 @@
   "topic": "Cosmoledo explorer yacht design",
   "us": false
  },
- "costa-concordia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 10,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Francesco Schettino Begins Anew After Prison",
-   "Former Captain Schettino returns to work, nearly 15 years after the tragic shipwreck."
-  ],
-  "hot": "costa-concordia",
-  "last_seen": "2026-12-04T18:13:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaUgtdC1wZnRrb0E0X3EzRTdxV0VZVHgyOXNVN1hwaEdOX1ItbWVtVnhBMGZiSkJtazIxcTBYMmc3U2h3eG53MFZndzlDWklQdW52VGd0WHlieC1tcms5LUJzV1BwOGNqMFpFcWdvdkRCeWMxZU1fSGI0NV81UmJLTWY2YS1PNkJiTl9TMmRrQ0FpQV9pUnM1YVk3bEFSQnpyUGFFeThLX1dpcWRpLWRLdFpVQzZLaXZXV1h4UDdSSdIBxwFBVV95cUxPUkVpbE9La0hjeEtGVEw2MTViT2FnaTdHNUctNWk0Umx3TW4td0RKamo4YlF3Zy0yd2VKNUZXR2ZNdjFDRk9jNHpsOTBodmJpdWx0LXJjby1EclFueGE3eDhJWGo5RkJQaGRjalQ3SXBQb1k3QzJpX2NvSEp3eVRSbUE3STJxV2h3emZrSGF5YTdJZW0xLVlyaGhYZXdvSUlvWmFPQV9pb0hpcUtQcU1iajBrbkJuR00tRW4wUklsaXZQV0h2LTF3?oc=5",
-   "published": "2026-12-04T10:12:15+00:00",
-   "title": "Former Captain Schettino returns to work, nearly 15 years after the tragic shipwreck."
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcTBSZ1g3QTM4NTltQkZRdlFZVW5naUl1WEZLNGVzTjZiTHIzMHpNdFBCZlI5VUVfWElMSWdIWlg3Rl9meGo5emc2LTlQTzhYR0plVGpqZm5UMTh4V2t4YnRDZlBiZDFxdmotTWVzZk04R0treWJNME9tNXBtMTNZYzAzWk83UFIzRl9vM1Zn0gGTAUFVX3lxTE1CdE5NS3o0QWdSd3haOXZGa1AzR1ZSSkFqQkRmekxPcXRYaWt5dElrNVZGQzRZd3dJT0dEWVZmeDdkWUN3aEVFRy0zUV9Mc0dyMVRMc1NNZDVhRFMyZUNjOGlqMmlsQlN0bFVRMHZjMjNndTBLblhuYnhsZFQyOHlDSnVaUnA3U29XOTNwTUJuQUFSRQ?oc=5",
-  "names": [
-   "Francesco Schettino",
-   "Schettino"
-  ],
-  "one_line": "Former Costa Concordia captain Francesco Schettino is beginning anew following his prison sentence.",
-  "recent": [
-   {
-    "published": "2026-12-04T10:12:15+00:00",
-    "source": "L'Unione Sarda",
-    "trade": false
-   }
-  ],
-  "score": 70,
-  "sources": [
-   "Il Mattino",
-   "L'Unione Sarda"
-  ],
-  "title": "Francesco Schettino Begins Anew After Prison",
-  "topic": "Francesco Schettino post-prison life",
-  "us": false
- },
  "costa-deliziosa-new-york": {
   "alerted": null,
   "big_sent": false,
@@ -16385,6 +16364,39 @@
   "topic": "Hurtigruten expands UK charter program",
   "us": false
  },
+ "hybrid-electric-ferry-fabrication": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T18:23:12+00:00",
+  "headlines": [
+   "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T18:23:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMm9IQy1ZckVLdlduSEFUWEwwYnZ3Z21mS2p0bjZTaWNvUFhoSTRGUlFKZm53V1VxbVFlOXV1b3NWNDlZSU9KT0wtYUtsVng0QXQ2d2NrQzNmMXJMdWFSd21iR0JIS3ZNN0lKVUI1YTNZaVRiUi14ZC15eGlWejVkQWY2ZDFwcW1oUUNZRnNFbDA1eWJ4WXhOS2VDTHRXSVRmdmNB?oc=5",
+   "published": "2026-12-11T18:14:51+00:00",
+   "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMm9IQy1ZckVLdlduSEFUWEwwYnZ3Z21mS2p0bjZTaWNvUFhoSTRGUlFKZm53V1VxbVFlOXV1b3NWNDlZSU9KT0wtYUtsVng0QXQ2d2NrQzNmMXJMdWFSd21iR0JIS3ZNN0lKVUI1YTNZaVRiUi14ZC15eGlWejVkQWY2ZDFwcW1oUUNZRnNFbDA1eWJ4WXhOS2VDTHRXSVRmdmNB?oc=5",
+  "names": [],
+  "one_line": "Washington State Ferries provides an update on hybrid-electric ferry construction and onboard events.",
+  "recent": [
+   {
+    "published": "2026-12-11T18:14:51+00:00",
+    "source": "Orcasonian",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Orcasonian"
+  ],
+  "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard",
+  "topic": "Hybrid-electric ferry fabrication",
+  "us": true
+ },
  "hydraulic-suspension-boat": {
   "alerted": null,
   "big_sent": false,
@@ -21566,20 +21578,20 @@
   "eff": 95,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB examines electrical component in Mississippi River tanker, riverboat collision",
    "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
    "NTSB examines electrical component in investigation of Mississippi River tanker crash",
    "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says",
    "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
-   "NTSB Details Tanker Failure Before River Cruise Ship Sank"
+   "NTSB Details Tanker Failure Before River Cruise Ship Sank",
+   "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-10T07:48:01+00:00",
+  "last_seen": "2026-12-11T18:23:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HYWVyY1d0UGNDcDhUbXZfdzU1RjNkYlNJbEgxN2xOS1dEa2dXMncyRGlGclFfX0VKU0FpYUlEbkFsOUdDNVo2YlFnVlZyZ0NMMF9qbjNzeEtQcHhVdmdEaDlXeW43cUkwVUxOMFU0a1k?oc=5",
-   "published": "2026-12-10T07:35:14+00:00",
-   "title": "NTSB Details Tanker Failure Before River Cruise Ship Sank"
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnM0STVfV2dpVWVHLURQNE5LUVJHZ1RDdGRtTUpzbld2bEhvNzk4ZlNyT0dNNEFFajZ5bkpUOU9MZ2xlVDQwaVB0T1BsTW41X3VscUNSNnlHbkM1NlVYMkE2aWVNUWlnVW9QQ2tPTWY2aGFSUER0dkZXNGpMbncwazdqT3JqaVBMQnpxeGRYd1NCajRhWHdwakVBS2Z4QlVfSkd2TUpjazk2RDI0SENiWG5IcFNQbTFUTWYwLWxzbXZxVUlrcm84WkFGT290Z3BiS0pVbER3?oc=5",
+   "published": "2026-12-11T17:07:36+00:00",
+   "title": "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -21590,83 +21602,8 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-09T19:49:48+00:00",
-    "source": "Baltimore Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T21:58:53+00:00",
-    "source": "Chron",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T22:08:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T22:08:36+00:00",
-    "source": "FOX 13 Tampa Bay",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T22:08:36+00:00",
-    "source": "LiveNOW from FOX",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T21:50:46+00:00",
-    "source": "WGNO",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T22:30:37+00:00",
-    "source": "Seatrade Cruise News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T23:04:15+00:00",
-    "source": "wwltv.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T00:14:15+00:00",
-    "source": "wwltv.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T00:55:24+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T00:48:00+00:00",
-    "source": "KTBS 3",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T00:09:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T22:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T03:35:00+00:00",
-    "source": "Fox 10 News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T05:22:39+00:00",
-    "source": "Baird Maritime",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T07:35:14+00:00",
-    "source": "cwibc.co.id",
+    "published": "2026-12-11T17:07:36+00:00",
+    "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
   ],
@@ -21708,7 +21645,8 @@
    "NewsBreak: Local News & Alerts",
    "Fox 10 News",
    "Baird Maritime",
-   "cwibc.co.id"
+   "cwibc.co.id",
+   "United States Coast Guard News (.mil)"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24437,19 +24375,19 @@
   "eff": 95,
   "first_seen": "2026-12-10T08:55:43+00:00",
   "headlines": [
-   "NTSB details what happened as an asphalt tanker slammed into cruise ship full of passengers in New Orleans",
    "NTSB: Tanker's steering system caused 'miracle' Mississippi River crash",
    "NTSB preliminary report cites electrical issue as cause of riverboat allision",
    "NTSB Reveals Preliminary Findings In American Heritage Collision",
    "NTSB reviews steering controls in tanker-riverboat crash",
-   "National Transportation Safety Board Zeroes in on Steering Gear Component in Mississippi River Cruise Ship Collision"
+   "National Transportation Safety Board Zeroes in on Steering Gear Component in Mississippi River Cruise Ship Collision",
+   "NTSB Examines Atlantic Asphalt Steering Gear"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-11T15:00:00+00:00",
+  "last_seen": "2026-12-11T18:23:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV82NVRBaXRBTmR2N1k4VWxwbUUzSlEyTXJrdTdaZlVRRjZJaTNtWklWMl8xY3VSajRXTVNQblMtZ2VWcUdfMnhNbXozMHVDWWc1dWIxMUFTN19QQlZEYTR0dTQyYUtlNlVLR3hReVVUa0dGQTF1ZGpOdHg2dlBJWHBha0ZCU3VGMlA2TFRHUHJISkpVMWs3N3pjMHVNZ1c1RHkxZw?oc=5",
-   "published": "2026-12-11T09:04:51+00:00",
-   "title": "NTSB reviews steering controls in tanker-riverboat crash"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQV9zeTNLLXVHeENIR09LUW5rZ0ZqeUZ3RTlCb1JKaHBPUGF0WTJrSzg3Rms5Um5GSU1ycGJYRWljZld5QkVWYi1Cc25zU2NQTWxXU2RING9JSWh0Vkc5REZ0dU1JY19lN19qTmNXM19JWkpvYXctXzFZUkFsbE9WWTJ5OTYyeXVzQ3phb05mMzVqQ00?oc=5",
+   "published": "2026-12-11T18:03:11+00:00",
+   "title": "NTSB Examines Atlantic Asphalt Steering Gear"
   },
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
   "names": [
@@ -24468,6 +24406,11 @@
     "published": "2026-12-11T07:06:21+00:00",
     "source": "Homeland Security Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T18:03:11+00:00",
+    "source": "The Waterways Journal",
+    "trade": false
    }
   ],
   "score": 95,
@@ -24483,7 +24426,8 @@
    "WorkBoat",
    "Cruise Addicts",
    "Seatrade Maritime News",
-   "Homeland Security Today"
+   "Homeland Security Today",
+   "The Waterways Journal"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
@@ -27828,40 +27772,6 @@
   ],
   "title": "Two residents displaced after smoky Preston fire",
   "topic": "Preston residential fire",
-  "us": true
- },
- "prince-rupert-port-strike-ceos": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-04T18:13:27+00:00",
-  "headlines": [
-   "Effects of strike at Prince Rupert port rippling across energy sector: CEOs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T18:13:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjNXQWdFRmhFZ2JLMm4weXNoVFY4M3lKcGw5RjZlMEZzWVZKek81WV90X0ZrejBiNldOQUVrRmlkQURram1WWFpWZ1RvTGxLTmhoRnBYSDU4dGU2M3FqQWxTeDJaME04cFVadHhLc3ZtcWMxalp2UGVPckJ1UVkydTByc2I5UHFueEM2cFpsay1KeC1vRlFuWjZxc1U2dDdYeWQzZklmV0ptUXB4dmJCNFpYeU1fS0k?oc=5",
-   "published": "2026-12-04T18:01:01+00:00",
-   "title": "Effects of strike at Prince Rupert port rippling across energy sector: CEOs"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjNXQWdFRmhFZ2JLMm4weXNoVFY4M3lKcGw5RjZlMEZzWVZKek81WV90X0ZrejBiNldOQUVrRmlkQURram1WWFpWZ1RvTGxLTmhoRnBYSDU4dGU2M3FqQWxTeDJaME04cFVadHhLc3ZtcWMxalp2UGVPckJ1UVkydTByc2I5UHFueEM2cFpsay1KeC1vRlFuWjZxc1U2dDdYeWQzZklmV0ptUXB4dmJCNFpYeU1fS0k?oc=5",
-  "names": [],
-  "one_line": "Effects of a strike at Prince Rupert port are rippling across the energy sector.",
-  "recent": [
-   {
-    "published": "2026-12-04T18:01:01+00:00",
-    "source": "CTV News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "CTV News"
-  ],
-  "title": "Effects of strike at Prince Rupert port rippling across energy sector: CEOs",
-  "topic": "Prince Rupert port strike impact",
   "us": true
  },
  "princess-royal-south-georgia-voyage-vega": {
