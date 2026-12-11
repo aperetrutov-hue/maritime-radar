@@ -4854,6 +4854,41 @@
   "topic": "Cigarette smuggling charges",
   "us": false
  },
+ "captain-stewart-riverboat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T17:15:26+00:00",
+  "headlines": [
+   "Captain Stewart Honored For Riverboat Rescue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T17:15:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnRUN2UzcGdnSU9ZZDlhTFVFVjhXMGxpbWk0ckY3NUdWWDMyNlhDZ0dUZXhWaG5xUF9sU1lfUW9xWDZ3Nk9nS05pZ3FYODZNT1N6djlsOVNzOWJiRV83VG1wcDhyV2xiczhRbkhfQ2hDOGwxc0dmQ3JCRWkzM2tKVklGRWxFZ2JJRWtqdmdtTGdJQ28?oc=5",
+   "published": "2026-12-11T17:02:55+00:00",
+   "title": "Captain Stewart Honored For Riverboat Rescue"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnRUN2UzcGdnSU9ZZDlhTFVFVjhXMGxpbWk0ckY3NUdWWDMyNlhDZ0dUZXhWaG5xUF9sU1lfUW9xWDZ3Nk9nS05pZ3FYODZNT1N6djlsOVNzOWJiRV83VG1wcDhyV2xiczhRbkhfQ2hDOGwxc0dmQ3JCRWkzM2tKVklGRWxFZ2JJRWtqdmdtTGdJQ28?oc=5",
+  "names": [
+   "Stewart"
+  ],
+  "one_line": "Captain Stewart has been honored for a successful riverboat rescue.",
+  "recent": [
+   {
+    "published": "2026-12-11T17:02:55+00:00",
+    "source": "The Waterways Journal",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Waterways Journal"
+  ],
+  "title": "Captain Stewart Honored For Riverboat Rescue",
+  "topic": "Captain Stewart riverboat rescue",
+  "us": true
+ },
  "car-erupts-in-flames-trooper-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -9568,6 +9603,39 @@
   ],
   "title": "Cruise Ship Passenger Goes Missing, Echoing Previous Cases",
   "topic": "Cruise passenger missing case",
+  "us": true
+ },
+ "cruise-passenger-overboard-widow-dispute": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T17:15:26+00:00",
+  "headlines": [
+   "Cruise bosses won't show widow clue to why husband went overboard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T17:15:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdF9uZmtuMnJ2TWM5WUlJMUdFcEVIUW4ybjU1TVBVMzlLOWcyQ3htT25sTG9lWW1DSFIwcVhNUVozVGRMVFBxVHFMdVBvZ3pMcktvVGJfeG11RDZJYzlTUjJYM1JoblFJOTkwOC1fdXBEWHBjR3lZZGNIRXNkM3BVcW9lRlJuZ29nLS05eDloSnp6dGxuQUNwdHIyZkVJX2J0cXA1dw?oc=5",
+   "published": "2026-12-11T16:31:58+00:00",
+   "title": "Cruise bosses won't show widow clue to why husband went overboard"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdF9uZmtuMnJ2TWM5WUlJMUdFcEVIUW4ybjU1TVBVMzlLOWcyQ3htT25sTG9lWW1DSFIwcVhNUVozVGRMVFBxVHFMdVBvZ3pMcktvVGJfeG11RDZJYzlTUjJYM1JoblFJOTkwOC1fdXBEWHBjR3lZZGNIRXNkM3BVcW9lRlJuZ29nLS05eDloSnp6dGxuQUNwdHIyZkVJX2J0cXA1dw?oc=5",
+  "names": [],
+  "one_line": "A widow claims cruise bosses are withholding clues regarding how her husband went overboard.",
+  "recent": [
+   {
+    "published": "2026-12-11T16:31:58+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Cruise bosses won't show widow clue to why husband went overboard",
+  "topic": "Cruise passenger overboard investigation",
   "us": true
  },
  "cruise-sailings-announcements-2027": {
@@ -17826,15 +17894,15 @@
   "eff": 74,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Bulgaria begins preparing to tow tanker Kairos, aground off Sozopol",
-   "Specialists Board Stranded Kairos Tanker near Sozopol to Inspect Tanks for Damage",
    "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol",
    "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)",
    "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond",
-   "Inspections of stranded Kairos continue, ahead of towing attempt"
+   "Inspections of stranded Kairos continue, ahead of towing attempt",
+   "RIOSV-Burgas checks air around the ship „Kairos“ in Sozopol",
+   "Divers continue inspecting the grounded Kairos tanker near Sozopol"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-11T13:23:15+00:00",
+  "last_seen": "2026-12-11T17:15:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRpRVZvRnNqaWc4dnIyRHpCMnZweUJvVGZIc3UwZ2Z3ODRRY1ZRcUdMZS1LblVyUGljTTZvSlkzdldTLUNlT2Q4UlJzMTBsV0dWaFBNcjNRSy01RjJRQjRiMllWRmFjRGxaamd3OFF3aEZyVWVEQ0t4NVVOc1ZtOUZST0hzcjNqbS0weUszeUJMcXg5QW45U19JOW1uLW8?oc=5",
    "published": "2026-12-11T11:40:13+00:00",
@@ -17854,6 +17922,16 @@
    {
     "published": "2026-12-11T11:40:13+00:00",
     "source": "The Sofia Globe",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T10:18:11+00:00",
+    "source": "BurgasMedia",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T08:19:19+00:00",
+    "source": "BurgasMedia",
     "trade": false
    }
   ],
@@ -18771,15 +18849,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T09:58:24+00:00",
+  "brk_at": "2026-12-11T17:15:26+00:00",
   "brk_score": 50,
   "first_seen": "2026-12-11T09:58:24+00:00",
   "headlines": [
    "Emergency Teams Deployed After Cargo Ship Tilts at Lamu Port",
-   "KPA Stabilises Tilting Container Ship at Lamu Port"
+   "KPA Stabilises Tilting Container Ship at Lamu Port",
+   "KPA rescues listing container ship at Lamu Port after stability scare"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T09:58:24+00:00",
+  "last_seen": "2026-12-11T17:15:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPXzRqUUtfaE9zUnBMcjNBcmFoU3BIVHAtWUZlYVZsQkh5dkRrUzhwYkJtQnJvSVg5WGZNOHhYME0yRmtfT0ZfNzQ4bTdqVFNtYzg2NHhpc1BSdlhuMVJPN0M4dmlqRUtOUWdpbS1zbl90eW5QNEhuQzFRVEtwUkV1QnZXblNZTVhESUllSg?oc=5",
    "published": "2026-12-11T09:41:06+00:00",
@@ -18798,12 +18877,18 @@
     "published": "2026-12-11T09:41:06+00:00",
     "source": "streamlinefeed.co.ke",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T08:39:58+00:00",
+    "source": "Kahawatungu",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "Kenyans.co.ke",
-   "streamlinefeed.co.ke"
+   "streamlinefeed.co.ke",
+   "Kahawatungu"
   ],
   "title": "Emergency Teams Deployed After Cargo Ship Tilts at Lamu Port",
   "topic": "Cargo ship tilts at Lamu Port",
@@ -21834,40 +21919,6 @@
     "views": 1504375
    }
   ]
- },
- "mississippi-towboats-night-operations": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-04T16:55:54+00:00",
-  "headlines": [
-   "How Mississippi Towboats Run All Night"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:55:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2w0SDRjWnFIMlZIRFBxeWdHMWVxbEdLNUFLM2RYbWxoSHN4Z2pmZXBjZkVCVmx1czJhMVpHbXFHbFNkNGRsRlNxd2JEeDVuQnZaUmJpb0RmZkRxbE5fYXFBNVJLbW5xSUNUYjVaSHVObHQ2QzJyNXY3V2E1Q01ta0tzdw?oc=5",
-   "published": "2026-12-04T13:30:00+00:00",
-   "title": "How Mississippi Towboats Run All Night"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2w0SDRjWnFIMlZIRFBxeWdHMWVxbEdLNUFLM2RYbWxoSHN4Z2pmZXBjZkVCVmx1czJhMVpHbXFHbFNkNGRsRlNxd2JEeDVuQnZaUmJpb0RmZkRxbE5fYXFBNVJLbW5xSUNUYjVaSHVObHQ2QzJyNXY3V2E1Q01ta0tzdw?oc=5",
-  "names": [],
-  "one_line": "An informational look at how Mississippi towboats safely navigate and run through the night.",
-  "recent": [
-   {
-    "published": "2026-12-04T13:30:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "WorldAtlas"
-  ],
-  "title": "How Mississippi Towboats Run All Night",
-  "topic": "Mississippi towboats night operations",
-  "us": true
  },
  "mobile-motorcyclist-fatal-crash": {
   "alerted": null,
@@ -30644,6 +30695,41 @@
   "topic": "Senegal migrant boat interception",
   "us": false
  },
+ "seven-seas-prestige-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T17:15:26+00:00",
+  "headlines": [
+   "Fincantieri Delivers Seven Seas Prestige in Marghera"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T17:15:26+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/fincantieri-delivers-seven-seas-prestige-in-marghera/",
+   "published": "2026-12-11T16:54:23+00:00",
+   "title": "Fincantieri Delivers Seven Seas Prestige in Marghera"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/fincantieri-delivers-seven-seas-prestige-in-marghera/",
+  "names": [
+   "Seven Seas Prestige"
+  ],
+  "one_line": "Fincantieri has delivered the new cruise ship Seven Seas Prestige to Regent Seven Seas Cruises at its Marghera shipyard.",
+  "recent": [
+   {
+    "published": "2026-12-11T16:54:23+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Fincantieri Delivers Seven Seas Prestige in Marghera",
+  "topic": "Seven Seas Prestige delivery",
+  "us": true
+ },
  "shanghai-salvage-semi-submersible-keel": {
   "alerted": null,
   "big_sent": false,
@@ -31536,6 +31622,39 @@
   ],
   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
   "topic": "US SMR fuel testing in Dutch reactor",
+  "us": true
+ },
+ "socialite-missing-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T17:15:26+00:00",
+  "headlines": [
+   "Cops Reveal Disturbing Twist After Newlywed Socialite Vanished"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T17:15:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRVREF3QTdPZVNMTHp2OGpmYXI1ZnE4RmVHeUZCeUMtcWdSMFczTjhYaVRMWXR1Q2JiUlh1cER5UHg3Z3BPOTVqd21PQVN1UHROSTFQVlM1YlphR1R1a1dtWVFEYWtkN0c5ZlRWQXJEbHYtREsydVAtQ05ra1pwQ0ktUU40UjR5NEppNTRBa0hCOVdVNjhr?oc=5",
+   "published": "2026-12-11T17:11:10+00:00",
+   "title": "Cops Reveal Disturbing Twist After Newlywed Socialite Vanished"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRVREF3QTdPZVNMTHp2OGpmYXI1ZnE4RmVHeUZCeUMtcWdSMFczTjhYaVRMWXR1Q2JiUlh1cER5UHg3Z3BPOTVqd21PQVN1UHROSTFQVlM1YlphR1R1a1dtWVFEYWtkN0c5ZlRWQXJEbHYtREsydVAtQ05ra1pwQ0ktUU40UjR5NEppNTRBa0hCOVdVNjhr?oc=5",
+  "names": [],
+  "one_line": "Police have revealed disturbing twists in the investigation after a newlywed socialite vanished.",
+  "recent": [
+   {
+    "published": "2026-12-11T17:11:10+00:00",
+    "source": "The Daily Beast",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Daily Beast"
+  ],
+  "title": "Cops Reveal Disturbing Twist After Newlywed Socialite Vanished",
+  "topic": "Missing socialite criminal investigation",
   "us": true
  },
  "south-boston-police-cruiser-crash": {
@@ -32631,42 +32750,6 @@
   "topic": "Lifetime achievement award for sports anchor",
   "us": true
  },
- "st-vincent-moored-boat-bullet-hit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T17:05:36+00:00",
-  "brk_score": 35,
-  "eff": -26,
-  "first_seen": "2026-12-04T17:05:36+00:00",
-  "headlines": [
-   "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:05:36+00:00",
-  "latest": {
-   "link": "https://loosecannon.substack.com/p/sniped-or-stray-bullet-hits-moored",
-   "published": "2026-12-04T16:24:08+00:00",
-   "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent"
-  },
-  "link": "https://loosecannon.substack.com/p/sniped-or-stray-bullet-hits-moored",
-  "names": [],
-  "one_line": "A bullet struck a moored boat in St. Vincent amid rising gun violence trends on the island.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:24:08+00:00",
-    "source": "Loose Cannon",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Loose Cannon"
-  ],
-  "title": "Sniped or Stray? Bullet Hits Moored Boat at St. Vincent",
-  "topic": "Bullet hits moored boat at St. Vincent",
-  "us": false
- },
  "stanislaus-county-knights-ferry-crash": {
   "alerted": null,
   "big_sent": false,
@@ -33131,46 +33214,6 @@
   ],
   "title": "Billionaires Bring Superyacht Fleet to St. Barts for New Year's, With Rentals Reaching $3 Million a Week",
   "topic": "Superyachts in St Barts",
-  "us": false
- },
- "swedish-club-grounding-lessons": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-04T12:13:30+00:00",
-  "headlines": [
-   "The Swedish Club: Lessons learned from a grounding during port departure",
-   "Lessons learned: Never assume a vehicle maneuver is complete"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:05:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTA3QTlqOXFfMnJtZmtUUlgtZVV2cWNVUDNxOGh3eEYtZzhlQjZ5ZHhUSkR3eGozVU4xeGdBT25OMTdTc0txVEh5MzdUMDFfNklNT0ZDanU0NC12cWpoZmdoU0NkQXI5THVsTTVKc21pTTdJVHROcGxYZnBkME1Pb3RHV0psQzQycTBR?oc=5",
-   "published": "2026-12-04T15:59:09+00:00",
-   "title": "Lessons learned: Never assume a vehicle maneuver is complete"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTJSVjU5WFF2bTZTLXFiQlFxVDl5bUFkVDlUWDlUcTJEaUJ3bFJzdmVFaUROLUhJY2lNVDJCdVkwRXM5UVVIOFRsbVBieHNneE8weFBfb1IwRVZrMWVxRnJjUFhTRlFSbUVqRU50VV90R0k3UjhVWGZtODkzRWJlLVJCdy01UnJ4OXd2azdCTnFMbDlFMm1YSGNiYw?oc=5",
-  "names": [],
-  "one_line": "The Swedish Club publishes lessons learned from a ship grounding during port departure.",
-  "recent": [
-   {
-    "published": "2026-12-04T12:03:13+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T15:59:09+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "The Swedish Club: Lessons learned from a grounding during port departure",
-  "topic": "Ship grounding safety lessons",
   "us": false
  },
  "swedish-club-rescue-boat-drill-injuries": {
@@ -35910,6 +35953,39 @@
   "topic": "Wilderness Explorer Alaskan cruises",
   "us": true
  },
+ "united-passengers-trap-rogue-flyer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T17:15:26+00:00",
+  "headlines": [
+   "United Passengers Trap Rogue Flyer in Bathroom Mid-Flight"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T17:15:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUpncHhVeGw1ZTVkOF9Mdy02ZHc3cW9PWW5YMVF5bTZGWnFLQms1SzBLMnM5MUZSNGpUVGtiTUNySkdjTjFvdnFSUUVEN2tuRVRwcnJqUWZDYVN6NVQ3MF8wTnl0QXgzdUZOdzdxMHNhSTJSYUluRU5NQm9DTFkwSzBvTWtmVWdKLWlMSWlRWFo3bHlMdTNiT2Vwclo5RWVpTTRB?oc=5",
+   "published": "2026-12-11T16:51:18+00:00",
+   "title": "United Passengers Trap Rogue Flyer in Bathroom Mid-Flight"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUpncHhVeGw1ZTVkOF9Mdy02ZHc3cW9PWW5YMVF5bTZGWnFLQms1SzBLMnM5MUZSNGpUVGtiTUNySkdjTjFvdnFSUUVEN2tuRVRwcnJqUWZDYVN6NVQ3MF8wTnl0QXgzdUZOdzdxMHNhSTJSYUluRU5NQm9DTFkwSzBvTWtmVWdKLWlMSWlRWFo3bHlMdTNiT2Vwclo5RWVpTTRB?oc=5",
+  "names": [],
+  "one_line": "United Airlines passengers trapped a disruptive flyer in the bathroom mid-flight.",
+  "recent": [
+   {
+    "published": "2026-12-11T16:51:18+00:00",
+    "source": "The Daily Beast",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Daily Beast"
+  ],
+  "title": "United Passengers Trap Rogue Flyer in Bathroom Mid-Flight",
+  "topic": "United flight passenger disturbance",
+  "us": true
+ },
  "uniworld-ss-antoinette-bonn": {
   "alerted": null,
   "big_sent": false,
@@ -37679,19 +37755,19 @@
   "eff": 62,
   "first_seen": "2026-12-02T13:45:16+00:00",
   "headlines": [
-   "‘Bored’ crew members still stuck on stranded residential cruise ship",
    "Stranded Odyssey Cruise Ship Keeps 42 Crew Members Aboard",
    "42 Seafarers Stuck On Detained Cruise Ship Villa Vie Odyssey Off Singapore Over $4.6 Million Debt",
    "What’s left of Villa Vie Odyssey, the stranded residential cruise ship?",
    "42 sailors stranded on the multi-million dollar cruise ship Odyssey",
-   "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there"
+   "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there",
+   "The shocking fate of $75M cruise ship that kicked off 200 people who lived on it after residents sold everything to live there"
   ],
   "hot": "villa-vie-odyssey",
-  "last_seen": "2026-12-11T13:23:15+00:00",
+  "last_seen": "2026-12-11T17:15:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmSlZkZDBRcUVRd1A3bDVES1AxM1lpcFRnWWl5MUhjUVlQSEJZQk55SEhiendIeVFKejBVM1lvR3JOUkEtcFBuQnA5d2kwTURUZGRHUkVLcWk5bkl3M2hUa3VwTXlHWDctU3RoZ2FGOVdNX0w5TnFvNk13V3Jxdw?oc=5",
    "published": "2026-12-11T11:52:00+00:00",
-   "title": "The shocking fate of $75M cruise ship that kicked 200 people who lived on it after residents sold everything to live there"
+   "title": "The shocking fate of $75M cruise ship that kicked off 200 people who lived on it after residents sold everything to live there"
   },
   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSjlIUkQtdEdIRDB2aUQ4RGNlT2psTkVrNzMwMGFLLTJnWmZONUNFNU0xX1ZWeTExTjFDNVJHcDdjTU5lTTZDTldtV29wV29STkJWUjMyX2ZqSmNJdGJZQzZIbUhFbDQwRm11enNyMXEzblFTZkxRYUhuaVl3OVBOWVdmWHhwZ3B2RkNSbFA4ZE1kcGFBRzdMeUJqRlNOMm03SXVlU3Z6cjRNXzZqVVhjbExxZmFuXzJGa0Z6dUE2TmhvdFZKM043T0FUSWQzTG1OQVpRMWs0Q1lsMkl4RkJIQkN3V0hvV2FWYzcxbFRnbWZua01vTklYMFRrallZUjdWZHlaMHNMeFMyeERoanZfU003cDdmYjFQT2xJQklVQnB6eUxvd0ctMFJQaDBYZ0JpdllCbnp2ZXZkWGpaQTU4X1lQY0hRM3Z5VFI5SHdqaEE2bEhOU3c?oc=5",
   "names": [
@@ -37703,6 +37779,11 @@
    {
     "published": "2026-12-11T11:52:00+00:00",
     "source": "supercarblondie.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T11:52:00+00:00",
+    "source": "Supercar Blondie",
     "trade": false
    }
   ],
@@ -37719,7 +37800,8 @@
    "Marine Insight",
    "Travel Weekly Asia",
    "Vietnam.vn",
-   "supercarblondie.com"
+   "supercarblondie.com",
+   "Supercar Blondie"
   ],
   "title": "Fuel spike forces residential cruise ship to suspend world voyage in Cambodia",
   "topic": "Ultra-luxury cruise cancelled",

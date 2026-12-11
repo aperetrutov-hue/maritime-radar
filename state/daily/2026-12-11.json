@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 84,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -233,6 +233,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says ships that call at Israeli ports will be barred from Hormuz for two years"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukrainian general among four dead after car bombing in Kyiv"
   }
  ],
  "items": [
@@ -2139,6 +2144,69 @@
    "story": "american-heritage-new-orleans",
    "title": "NTSB releases preliminary report on tanker strike that capsized American Heritage",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seven-seas-prestige-delivery",
+   "title": "Fincantieri Delivers Seven Seas Prestige in Marghera",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "captain-stewart-riverboat-rescue",
+   "title": "Captain Stewart Honored For Riverboat Rescue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "united-passengers-trap-rogue-flyer",
+   "title": "United Passengers Trap Rogue Flyer in Bathroom Mid-Flight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-overboard-widow-dispute",
+   "title": "Cruise bosses won't show widow clue to why husband went overboard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lamu-port-cargo-ship-tilts",
+   "title": "KPA rescues listing container ship at Lamu Port after stability scare",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "socialite-missing-investigation",
+   "title": "Cops Reveal Disturbing Twist After Newlywed Socialite Vanished",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "villa-vie-odyssey",
+   "title": "The shocking fate of $75M cruise ship that kicked off 200 people who lived on it after residents sold everything to live there",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "RIOSV-Burgas checks air around the ship „Kairos“ in Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Divers continue inspecting the grounded Kairos tanker near Sozopol",
+   "us": false
   }
  ],
  "morning_sent": true,
