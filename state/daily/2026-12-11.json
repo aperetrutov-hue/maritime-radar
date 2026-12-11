@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -811,6 +811,13 @@
    "score": 85,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "groton-residence-lift-assist",
+   "title": "Fire department assists with lift at Groton residence, Groton CT",
    "us": true
   }
  ],
