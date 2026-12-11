@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 59,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-11T08:02:26+00:00",
    "title": "Vessel grounded off Leyte; 345 passengers evacuated",
    "topic": "Leyte vessel grounding evacuation"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkpJak80Tm1sSEY0WElXWlFqV0pHRkFETVRmeVdjTlplRm81UUR0X0RTa3JWOTdaSlFBS2ljSDRISVJNaGFWS294RXYwdUdWcV9May1hR2Joc0dpWEJYOVdfeGNYcHFlV2lhNXJ1STB6QjBPMVpKVm9xWTQxMTVBcDlNR3FvTGF4MWo2Uy03RXVPbXZCVGRMVnFQajZvRHVUcDBRT1lOOXQwU01ybk4ydUUtZ29Nb3RaSms4?oc=5",
+   "story": "french-navy-narco-sub",
+   "time": "2026-12-11T14:40:37+00:00",
+   "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
+   "topic": "French Navy cocaine seizure"
   }
  ],
  "blocked": [
@@ -211,6 +218,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Romania’s Constanta Port Buys 4 US Sea Drones For $13.95 Million To Protect Black Sea Grain Hub"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Guards say two oil tankers hit mines in Strait of Hormuz"
   }
  ],
  "items": [
@@ -1850,6 +1862,55 @@
    "score": 25,
    "story": "rem-offshore-rem-pioneer-naming",
    "title": "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "north-lauderdale-car-crash-shooting",
+   "title": "Driver crashes into North Lauderdale home after reported shooting",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "bayesian-superyacht",
+   "title": "Counterpoint: Prosecutor in Bayesian Case Seeks To Scapegoat Captain and Crew",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "spirit-of-tasmania-old-ferry-sold",
+   "title": "Spirit of Tasmania II, Born as Greece’s Superfast III, Sold to Egyptian Ferry Operator",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "titanic-turnaround-cam-ward",
+   "title": "Titanic Turnaround: Cam Ward Goes From Spectacular Franchise Flameout To Possible Franchise Quarterback In 2026",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "french-navy-narco-sub",
+   "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
    "us": false
   }
  ],
