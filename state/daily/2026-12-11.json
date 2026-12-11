@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -921,6 +921,20 @@
    "story": "villa-vie-odyssey",
    "title": "42 sailors stranded on the multi-million dollar cruise ship Odyssey",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cokaliong-ro-ro-marina-probes",
+   "title": "Two Cokaliong ro-ro vessels face separate Marina probes over consecutive sea mishaps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay",
+   "us": false
   }
  ],
  "morning_sent": true,
