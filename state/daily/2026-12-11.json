@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1626,6 +1626,55 @@
    "score": 25,
    "story": "sierra-leone-fuel-tanker-explosion",
    "title": "92 people die in Sierra Leone after fuel tanker explosion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-terminals-bids",
+   "title": "European firms to bid for Panama Canal terminals: operator",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "croatia-ancient-shipwreck-pottery",
+   "title": "Divers Uncover 350 Ancient Jars on a 1,600-Year-Old Roman Shipwreck off Croatia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-terminals-bids",
+   "title": "News Carriers in line to develop new Panama Canal transhipment terminals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "belfast-shopfront-crash",
+   "title": "'Extensive' damage caused to Belfast shopfront after crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cargo-ship-grounding-norway",
+   "title": "Cargo ship sustains bow damage after grounding off Norway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-fire-unye-port",
+   "title": "Fire breaks out aboard cargo ship at Ünye Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "orca-ai-gps-spoofing-report",
+   "title": "Orca AI: GPS spoofing affected 53% of monitored vessels in 2026",
    "us": false
   }
  ],
