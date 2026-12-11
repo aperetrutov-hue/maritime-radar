@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 62,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1911,6 +1911,27 @@
    "score": 78,
    "story": "french-navy-narco-sub",
    "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "istanbul-shore-mucilage-phenomenon",
+   "title": "It covered the shore in Istanbul, extending for exactly 2 kilometers.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "semi-truck-car-crash-rescue",
+   "title": "6-Month-Old Rescued From Burning Car Crushed Between Two Semis",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gando-shoal-wreck-dive",
+   "title": "Golden wreck-dive on Gando Shoal",
    "us": false
   }
  ],
