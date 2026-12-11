@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 92,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -300,6 +300,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports"
+  },
+  {
+   "conf": 90,
+   "reason": "Russian sanctioned military cargo fleet movement linked to ongoing conflict and shadow fleet context",
+   "title": "Russian Cargo Fleet Exits the Mediterranean Through the Suez Canal"
   }
  ],
  "items": [
@@ -2374,6 +2379,55 @@
    "story": "cuba-lifeboat-found-artemisa",
    "title": "The lifeboat from the ship that sank off the coast of Cuba has been found near Artemisa",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "wilmington-pedestrian-crash",
+   "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "bonners-ferry-park-fire",
+   "title": "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "florida-dengue-outbreak",
+   "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ss-mount-temple-search",
+   "title": "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lhsaa-football-championship",
+   "title": "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tenerife-beach-choking-rescue",
+   "title": "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "st-scholastica-hannan-soccer",
+   "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
+   "us": true
   }
  ],
  "morning_sent": true,

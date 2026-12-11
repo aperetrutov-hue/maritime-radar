@@ -3351,6 +3351,41 @@
   "topic": "Bonners Ferry bowling scores",
   "us": true
  },
+ "bonners-ferry-park-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T19:40:36+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS29uSi1JakFkZDY0REJPaXdhR0tTUzQxS2NLZTJhUXpVeVJfX25wYnRfckxnM195TC0yY1BRVjZfRnlaUWp0OXAyaFZPcC1zRHZFbE5pVEVOTG5GUm4xcXBlbUQ1TlVoTEJmZVNSRWJ4WXZ2eF9pT2ZWZUhKTkdDRnl2T28wZUFzamZSRFVuWERYZjEzaHJ2cDFNdDJMQkdvcEIwbXUwZXNBbHlRS1FKUC1Oa1J6a0xlTmFWRkZTZEplTFlPNEtPVw?oc=5",
+   "published": "2026-12-11T08:00:00+00:00",
+   "title": "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS29uSi1JakFkZDY0REJPaXdhR0tTUzQxS2NLZTJhUXpVeVJfX25wYnRfckxnM195TC0yY1BRVjZfRnlaUWp0OXAyaFZPcC1zRHZFbE5pVEVOTG5GUm4xcXBlbUQ1TlVoTEJmZVNSRWJ4WXZ2eF9pT2ZWZUhKTkdDRnl2T28wZUFzamZSRFVuWERYZjEzaHJ2cDFNdDJMQkdvcEIwbXUwZXNBbHlRS1FKUC1Oa1J6a0xlTmFWRkZTZEplTFlPNEtPVw?oc=5",
+  "names": [],
+  "one_line": "A fire at Riverside Park in Bonners Ferry caused an unexpected display.",
+  "recent": [
+   {
+    "published": "2026-12-11T08:00:00+00:00",
+    "source": "Bonners Ferry Herald",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Bonners Ferry Herald"
+  ],
+  "title": "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display",
+  "topic": "Bonners Ferry park fire",
+  "us": true
+ },
  "boston-cruise-port-parking-guide": {
   "alerted": null,
   "big_sent": false,
@@ -12857,6 +12892,39 @@
   "topic": "Florida December heat and fog",
   "us": true
  },
+ "florida-dengue-outbreak": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "Florida's dengue outbreak is waning, but experts worry the disease could be taking root"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObVdRdkRfeF9hUHNMeXdLbkN1UWd3VDNiZklQb1pEamhHczN5eVRPdzZCZE41UXpPb0xIRGVIV2RpcUhJUlBrb2ltdzdtZFV2aW1EOWJ0STRqMzVOOGJtdDBnWWlPcHZnQnVQOFBveVVPV3VETU1zTWNOM0RWOTlBa2RISjZ4V0stZ3FTdUNyZGJwTFRsZHFTbjRxSE5KejlGSDdmclcteENqLS12cEtwcS1xa3FxcWsyVG9VcTdWWkRuVHRjV0R6cGdNeVR3WWlGSXhxSmFRMFhrR251UVE5REJNYlpFVDBvOFRyVQ?oc=5",
+   "published": "2026-12-11T18:22:56+00:00",
+   "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObVdRdkRfeF9hUHNMeXdLbkN1UWd3VDNiZklQb1pEamhHczN5eVRPdzZCZE41UXpPb0xIRGVIV2RpcUhJUlBrb2ltdzdtZFV2aW1EOWJ0STRqMzVOOGJtdDBnWWlPcHZnQnVQOFBveVVPV3VETU1zTWNOM0RWOTlBa2RISjZ4V0stZ3FTdUNyZGJwTFRsZHFTbjRxSE5KejlGSDdmclcteENqLS12cEtwcS1xa3FxcWsyVG9VcTdWWkRuVHRjV0R6cGdNeVR3WWlGSXhxSmFRMFhrR251UVE5REJNYlpFVDBvOFRyVQ?oc=5",
+  "names": [],
+  "one_line": "Florida's dengue outbreak is waning, but experts remain concerned about the disease taking root.",
+  "recent": [
+   {
+    "published": "2026-12-11T18:22:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+  "topic": "Florida dengue outbreak",
+  "us": true
+ },
  "florida-domestic-assault-video": {
   "alerted": null,
   "big_sent": false,
@@ -19039,6 +19107,39 @@
   "title": "345 passengers evacuated from grounded vessel off Leyte reef",
   "topic": "Vessel runs aground off Leyte",
   "us": false
+ },
+ "lhsaa-football-championship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmI2S0RfdXF5QTFPS1ZLMlRLV0RCSkJjQXVIR09PUEJpOVdOUXpPXzRLYmRzQUNHZ3RDTFN0c0tzUDlZQkthZTQwRVhPeURYZ2VnbER0U0ctSHcwdS1FSU9fMzluS1FNMGlnMDg4UUVnb1ZrNDlmOXhNZ2RKTm40UFhJd1NDcXlPNFhGd2hsRWpjb3J4aFl0eVdmWkJoTHp5?oc=5",
+   "published": "2026-12-11T17:30:00+00:00",
+   "title": "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmI2S0RfdXF5QTFPS1ZLMlRLV0RCSkJjQXVIR09PUEJpOVdOUXpPXzRLYmRzQUNHZ3RDTFN0c0tzUDlZQkthZTQwRVhPeURYZ2VnbER0U0ctSHcwdS1FSU9fMzluS1FNMGlnMDg4UUVnb1ZrNDlmOXhNZ2RKTm40UFhJd1NDcXlPNFhGd2hsRWpjb3J4aFl0eVdmWkJoTHp5?oc=5",
+  "names": [],
+  "one_line": "University Lab is set to face Calvary Baptist for the LHSAA Division III Select Title at Caesars Superdome.",
+  "recent": [
+   {
+    "published": "2026-12-11T17:30:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome",
+  "topic": "LHSAA football championship",
+  "us": true
  },
  "lifeboat-safety-standards": {
   "alerted": null,
@@ -32054,6 +32155,41 @@
   "topic": "1912 Christmas tree ship history",
   "us": true
  },
+ "ss-mount-temple-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSFQtSVRSaUFrbjJYdXBTbG9ieFc3RFlaanY3MnFXN21oWUhwbUNyUkxyRVJVaXMyVl9CMFhhSU5oazhXMUJjYm1aVGZPT1NuemRtbEhkUzR3V3hkT2I3NmZvb1A1aGM1QmpuV2MwQm5veVVscUd4M3Nsd1ZfZkNMVEtRVVc1RnRDdVNsdjAzSmhHaDFKX05BckZXZHBOQ2xHNGw5QWlqWjNHTU5sclJBT19wcXFtbkdyYlQtWEl5UU9kMjNqdGVXMlV2SHZod0RkdDJIQTNBRFFVWU9lMXhQUDQ4UV9KVUI3cDNCcm55Z0ltLU5iT2F1S0I1cThGTkR0QldTX2dIcUxLZWhTakZlUnN2NzFRX2s3TzV1ZU9HWERtaGp3enJ0M1hwMXlTYWFtd0FuMUtGck83YkpUWEpIUEt1NTBkeE9rQWtoMDdGWk5NTTkyWFpNaW9hOFNaV1BPaDEwWjMybzZqbmRHcDdUNlFGV1RVRHhVbHc1SGVraWRlT0VEdWpZ0gGMA0FVX3lxTE5tUE9Xc0VoZkh1VWV3MDVQX2dyN1dRR1pmdEIzcjhZZ2R1cmFzblFyTkJSaWRSMW1RektDcU0xRkxaejA0eTJ5NkFQb3daNEViRElXWDFsOW5JR0sxWlQwNU9jcnpmc3JURXpySDAycTU1bUxEZWtfcE4zdDhSMHZCSVpEZE8yNzZ0eUZsSUJmNHh1U20td2w1NWotT2ZXRWhCV2lXX0M1X0tLVF9fbGp5ZDhrTVZoVWFjTGx3VnJKZ1BvRDVLNEEtSUQwbjJ3d254TXBfMWJ6MGdNVm9UVkJtWWd3NVoyQjdsSGxWTkxXWEFKcm5NOVJtaURCMUtyckM1dlFBenpCOEFnQlZLNTJxeFpmamh0Szd3WTVsTlI4Y0FVWXdVclptMlViVnlqeF9YTGYxTl9FN1JsWVVsVmFiRU5LUWRVRkNjMEVvYThULWs3VXlORV9NZ2dOS0UxTVlqVEY1bzdXTmRvTVpwb1lrQ2F0UWFBazhOZHlsaTdMLWgzekdOTXZKTk1wWA?oc=5",
+   "published": "2026-12-11T19:08:00+00:00",
+   "title": "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSFQtSVRSaUFrbjJYdXBTbG9ieFc3RFlaanY3MnFXN21oWUhwbUNyUkxyRVJVaXMyVl9CMFhhSU5oazhXMUJjYm1aVGZPT1NuemRtbEhkUzR3V3hkT2I3NmZvb1A1aGM1QmpuV2MwQm5veVVscUd4M3Nsd1ZfZkNMVEtRVVc1RnRDdVNsdjAzSmhHaDFKX05BckZXZHBOQ2xHNGw5QWlqWjNHTU5sclJBT19wcXFtbkdyYlQtWEl5UU9kMjNqdGVXMlV2SHZod0RkdDJIQTNBRFFVWU9lMXhQUDQ4UV9KVUI3cDNCcm55Z0ltLU5iT2F1S0I1cThGTkR0QldTX2dIcUxLZWhTakZlUnN2NzFRX2s3TzV1ZU9HWERtaGp3enJ0M1hwMXlTYWFtd0FuMUtGck83YkpUWEpIUEt1NTBkeE9rQWtoMDdGWk5NTTkyWFpNaW9hOFNaV1BPaDEwWjMybzZqbmRHcDdUNlFGV1RVRHhVbHc1SGVraWRlT0VEdWpZ0gGMA0FVX3lxTE5tUE9Xc0VoZkh1VWV3MDVQX2dyN1dRR1pmdEIzcjhZZ2R1cmFzblFyTkJSaWRSMW1RektDcU0xRkxaejA0eTJ5NkFQb3daNEViRElXWDFsOW5JR0sxWlQwNU9jcnpmc3JURXpySDAycTU1bUxEZWtfcE4zdDhSMHZCSVpEZE8yNzZ0eUZsSUJmNHh1U20td2w1NWotT2ZXRWhCV2lXX0M1X0tLVF9fbGp5ZDhrTVZoVWFjTGx3VnJKZ1BvRDVLNEEtSUQwbjJ3d254TXBfMWJ6MGdNVm9UVkJtWWd3NVoyQjdsSGxWTkxXWEFKcm5NOVJtaURCMUtyckM1dlFBenpCOEFnQlZLNTJxeFpmamh0Szd3WTVsTlI4Y0FVWXdVclptMlViVnlqeF9YTGYxTl9FN1JsWVVsVmFiRU5LUWRVRkNjMEVvYThULWs3VXlORV9NZ2dOS0UxTVlqVEY1bzdXTmRvTVpwb1lrQ2F0UWFBazhOZHlsaTdMLWgzekdOTXZKTk1wWA?oc=5",
+  "names": [
+   "SS Mount Temple"
+  ],
+  "one_line": "A Canadian fossil expert hopes to locate the 1916 WWI shipwreck SS Mount Temple.",
+  "recent": [
+   {
+    "published": "2026-12-11T19:08:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d",
+  "topic": "SS Mount Temple fossil search",
+  "us": false
+ },
  "ss-united-states-reef": {
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
@@ -32345,6 +32481,41 @@
   ],
   "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement",
   "topic": "Lifetime achievement award for sports anchor",
+  "us": true
+ },
+ "st-scholastica-hannan-soccer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhEcEdwVEQ1V2dHbHl1WTd3QUJteFlpN25La3hoUU5jZ21yaF9SNE1nN0dLbjBkMmdKVTM5SW82SXlMSzZwc2FDekVUTzhpRFpFcmFESTA5S0Z2M3hTc0VQeXY2ZkxVZ3MxUGVQRmhBWFJxMXVKVzBQZGxxZ3o3Tl9oMHRHY2pvY2RLaV9YOXVIOXlIVVhZeHdRd1NyUQ?oc=5",
+   "published": "2026-12-11T11:24:00+00:00",
+   "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhEcEdwVEQ1V2dHbHl1WTd3QUJteFlpN25La3hoUU5jZ21yaF9SNE1nN0dLbjBkMmdKVTM5SW82SXlMSzZwc2FDekVUTzhpRFpFcmFESTA5S0Z2M3hTc0VQeXY2ZkxVZ3MxUGVQRmhBWFJxMXVKVzBQZGxxZ3o3Tl9oMHRHY2pvY2RLaV9YOXVIOXlIVVhZeHdRd1NyUQ?oc=5",
+  "names": [
+   "Lola Koenig"
+  ],
+  "one_line": "St. Scholastica edges defending champion Hannan 1-0 on Lola Koenig's stoppage-time goal.",
+  "recent": [
+   {
+    "published": "2026-12-11T11:24:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
+  "topic": "St. Scholastica soccer win",
   "us": true
  },
  "stanislaus-county-knights-ferry-crash": {
@@ -33245,6 +33416,39 @@
   "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
   "topic": "Tempe house fire rescue",
   "us": true
+ },
+ "tenerife-beach-choking-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFFsN0NtM3J4Y3Z0anVYLVlVdUdnR1lpc20tY1hUaXZYQzZhSmQtYWJpQjRyZ3pRS2w0MVpkc0c5bEhOalUtMFoxWEZaNDNja2xsVlpYd3VhU1BNcFFwVHB6c3hBd0RzbVBlYlQwelhhSkxWNmRnVm8zbVE1Y1BYNXdBV2JEd3RR?oc=5",
+   "published": "2026-12-11T10:12:00+00:00",
+   "title": "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFFsN0NtM3J4Y3Z0anVYLVlVdUdnR1lpc20tY1hUaXZYQzZhSmQtYWJpQjRyZ3pRS2w0MVpkc0c5bEhOalUtMFoxWEZaNDNja2xsVlpYd3VhU1BNcFFwVHB6c3hBd0RzbVBlYlQwelhhSkxWNmRnVm8zbVE1Y1BYNXdBV2JEd3RR?oc=5",
+  "names": [],
+  "one_line": "Remote emergency help saved a choking one-year-old British girl at a Tenerife beach restaurant.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:12:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant",
+  "topic": "Tenerife beach choking rescue",
+  "us": false
  },
  "tennessee-nurse-killed-inmate": {
   "alerted": null,
@@ -38016,6 +38220,39 @@
   ],
   "title": "Body camera video shows aftermath of October Williamsburg deck collapse",
   "topic": "Williamsburg deck collapse bodycam",
+  "us": true
+ },
+ "wilmington-pedestrian-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T19:40:36+00:00",
+  "headlines": [
+   "Pedestrian dies after downtown Wilmington crash; 18-year-old charged"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T19:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWdteVRURjNLWEpVNVR3dlg5WEQybHBxLXpQVzhRVUJVbVc4MzdjSjVhc2JibnRlTWhobVU0b3Vfd0lfU3pocWZwLUItN1VKX0VsV0hBUDJZU19pd3hJWVo0OVdXWU9nWEhvektCdTBJYmRGUXAtZHBMeHpOZHQtQ3g2VVVPRURVYVZzVXpPSXVNZlNRbFg4?oc=5",
+   "published": "2026-12-11T18:51:50+00:00",
+   "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWdteVRURjNLWEpVNVR3dlg5WEQybHBxLXpQVzhRVUJVbVc4MzdjSjVhc2JibnRlTWhobVU0b3Vfd0lfU3pocWZwLUItN1VKX0VsV0hBUDJZU19pd3hJWVo0OVdXWU9nWEhvektCdTBJYmRGUXAtZHBMeHpOZHQtQ3g2VVVPRURVYVZzVXpPSXVNZlNRbFg4?oc=5",
+  "names": [],
+  "one_line": "A pedestrian died following a downtown Wilmington crash and an 18-year-old was charged.",
+  "recent": [
+   {
+    "published": "2026-12-11T18:51:50+00:00",
+    "source": "WWAYTV3",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WWAYTV3"
+  ],
+  "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged",
+  "topic": "Wilmington pedestrian crash",
   "us": true
  },
  "wilmington-vehicle-pedestrian-collision": {
