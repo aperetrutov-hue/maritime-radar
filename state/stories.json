@@ -1976,6 +1976,39 @@
   "topic": "Bodies of victims mixed up",
   "us": false
  },
+ "b18-reconnaissance-usv-sea-trials": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:02:26+00:00",
+  "headlines": [
+   "VESSEL REVIEW | B-18 – Ship-launched, long-endurance USV for reconnaissance missions"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:02:26+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/blue-ops-b18-midrate-production",
+   "published": "2026-12-11T07:54:00+00:00",
+   "title": "VESSEL REVIEW | B-18 – Ship-launched, long-endurance USV for reconnaissance missions"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/blue-ops-b18-midrate-production",
+  "names": [],
+  "one_line": "An 18-foot ship-launched reconnaissance USV completed sea trials for potential US Navy use.",
+  "recent": [
+   {
+    "published": "2026-12-11T07:54:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | B-18 – Ship-launched, long-endurance USV for reconnaissance missions",
+  "topic": "B-18 reconnaissance USV trials",
+  "us": true
+ },
  "b9d54db975de": {
   "alerted": null,
   "big_sent": false,
@@ -6884,27 +6917,27 @@
   "eff": 87,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "US Coast Guard Seizure VO Pacific Coast Guard Seizes Drug Boat",
    "Coast Guard seized cement, essentials bound for Myanmar in Hatiya",
    "Coast Guard rescues sea turtle entangled in $53M worth of cocaine",
    "Coast Guard Seizes 19,195 Pounds of Cocaine in 72-Hour Pacific Operation",
    "Coast Guard seizes more than $144M worth of cocaine in drug operation",
-   "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales"
+   "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales",
+   "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-10T16:12:22+00:00",
+  "last_seen": "2026-12-11T08:02:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0QTVfOUg2OEVfQUFYeWoydkMxVEdBbkZFcVd0WEEwRmdpdHpvci1KYm5DY2FGQmY2ZlFlYlE2aThfWmJnUXVLTWdnUnB0RWtXTnZ3bTZLNGt2bzlzcm5iVkF1cWxmb21RMklxc1I4Z1dBYkFhVEJqMHF3NHQ?oc=5",
-   "published": "2026-12-10T11:16:36+00:00",
-   "title": "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXdIUDl0bEFxTnpJQmdmTDdtNGoxbTFaelFqeTIyci11bzQtNng5MElUMVRPbnBJU01zTGZTcUlra2ZKTmVrRE5PZHF3bVlSRkJlYjcyVk1HUkNkOUV1ZXR3SHVBMFNmU0pnb0NIMXZuTVJ2TjB2STQ0SGVxVkVER0xhY181ZFha?oc=5",
+   "published": "2026-12-11T07:31:00+00:00",
+   "title": "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [],
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
   "recent": [
    {
-    "published": "2026-12-10T11:16:36+00:00",
-    "source": "Puente de Mando",
+    "published": "2026-12-11T07:31:00+00:00",
+    "source": "Wisevoter",
     "trade": false
    }
   ],
@@ -8496,19 +8529,19 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
    "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
    "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
    "Cruise ship passenger goes missing on Caribbean island port call",
    "Search for 35-year-old cruise passenger missing after port call",
-   "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean"
+   "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean",
+   "Police Search for Missing Cruise Passenger in St Kitts"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-11T06:06:15+00:00",
+  "last_seen": "2026-12-11T08:02:26+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/11/world-news/cruise-ship-passenger-mysteriously-vanishes-from-smallest-country-in-caribbean/",
-   "published": "2026-12-11T06:02:22+00:00",
-   "title": "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ES3hhQzJYdm5JRlZkOFZ6VzRqTUF6bWZIVFRQbXE1RkRTSEZnTGV3VjZEaTNjXy1RcS1ESTE2Z09HelNuNWNwNkhUWnRVZzEzMTBMOV93MzdmdnhpQmRUQW4yZFlPMUpCaWlueEhn?oc=5",
+   "published": "2026-12-11T07:47:04+00:00",
+   "title": "Police Search for Missing Cruise Passenger in St Kitts"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8518,19 +8551,14 @@
   "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
    {
-    "published": "2026-12-10T18:25:13+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T18:50:22+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
     "published": "2026-12-11T06:02:22+00:00",
     "source": "NY Post tag cruises",
     "trade": true
+   },
+   {
+    "published": "2026-12-11T07:47:04+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
    }
   ],
   "score": 92,
@@ -8552,7 +8580,8 @@
    "FOX 9 Minneapolis-St. Paul",
    "LiveNOW from FOX",
    "Fox News",
-   "NY Post tag cruises"
+   "NY Post tag cruises",
+   "cwibc.co.id"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -18924,22 +18953,25 @@
   "us": true
  },
  "leyte-vessel-grounding-evacuation": {
-  "alerted": null,
+  "alerted": "2026-12-11T08:02:26+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-11T04:58:33+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-11T04:58:33+00:00",
   "headlines": [
-   "345 passengers evacuated from grounded vessel off Leyte reef"
+   "345 passengers evacuated from grounded vessel off Leyte reef",
+   "Marina orders shipping line to explain Leyte vessel grounding",
+   "Vessel grounded off Leyte; 345 passengers evacuated"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T04:58:33+00:00",
+  "last_seen": "2026-12-11T08:02:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVI4Zmw2QWJqajNuejRRd0hjdEdiamYwLWRHdkRBYWhjb002TmxMbE40RFp3X0poWjVCSVlrMkhWLV9VdnlNOEJSaWY2UkFXcHpPOHRIXzQwdXVmeFEtVmo5eW5QN1RyU1NLWk5PdkFuRmwxOFB5SUNCMGU5Nm1NcG9VZE12LURSeDI3OHZEYTRlclJISzh2VHZJbkNPcWPSAaQBQVVfeXFMTnc0MlJoY3FWYnBseVBhczFPbENpTEhRa21zbmx5OFBsdllfaHljcFNlbzljSlVldk0wTmtTZ01UTVZVN0dpNGlKelBWeEZHeHdWcEpnNVZsTG9zVVRHWTlZT3h2QTZLaFB5UlNYSWViZTZDRlY2NTdvbHBUc0tDVXhULVJ1WTNYUGpyTjJaUG9ON3NQRkd6cmZZaVQzZFExNzUxYk0?oc=5",
-   "published": "2026-12-11T04:49:00+00:00",
-   "title": "345 passengers evacuated from grounded vessel off Leyte reef"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW92dGlVZ1Z0X25hVVlxbDY0cnBiM25zM293RGxCQTlIaW4wazRpSnJwQk1TaTlLdFVWbG1fN255bUNfenp5Q1BsTG9mbDRQM3NsdWJmZUxBTmQxZ29CZ3BxZ2lGSkE0S2IwTmswWnVmZnhYVm5pLWltT2xaR281TlJqSFJyVWRaME50czBaX3JXa0xJSDJxVXEyMlM5aE9IUEdnMmtn0gGmAUFVX3lxTE9Nb3Z0aVVnVnRfbmFVWXFsNjRycGIzbnMzb3dEbEJBOUhpbjBrNGlKcnBCTVNpOUt0VVZsbV83bnltQ196enlDUGxMb2ZsNFAzc2x1YmZlTEFOZDFnb0JncHFnaUZKQTRLYjBOazBadWZmeFhWbmktaW1PbFpHbzVOUmpIUnJVZFowTnRzMFpfcldrTElIMnFVcTIyUzloT0hQR2cya2c?oc=5",
+   "published": "2026-12-11T07:52:28+00:00",
+   "title": "Marina orders shipping line to explain Leyte vessel grounding"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVI4Zmw2QWJqajNuejRRd0hjdEdiamYwLWRHdkRBYWhjb002TmxMbE40RFp3X0poWjVCSVlrMkhWLV9VdnlNOEJSaWY2UkFXcHpPOHRIXzQwdXVmeFEtVmo5eW5QN1RyU1NLWk5PdkFuRmwxOFB5SUNCMGU5Nm1NcG9VZE12LURSeDI3OHZEYTRlclJISzh2VHZJbkNPcWPSAaQBQVVfeXFMTnc0MlJoY3FWYnBseVBhczFPbENpTEhRa21zbmx5OFBsdllfaHljcFNlbzljSlVldk0wTmtTZ01UTVZVN0dpNGlKelBWeEZHeHdWcEpnNVZsTG9zVVRHWTlZT3h2QTZLaFB5UlNYSWViZTZDRlY2NTdvbHBUc0tDVXhULVJ1WTNYUGpyTjJaUG9ON3NQRkd6cmZZaVQzZFExNzUxYk0?oc=5",
   "names": [],
@@ -18949,11 +18981,22 @@
     "published": "2026-12-11T04:49:00+00:00",
     "source": "Inquirer.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T07:52:28+00:00",
+    "source": "Inquirer.net",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T07:45:00+00:00",
+    "source": "Cebu Daily News",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "Inquirer.net"
+   "Inquirer.net",
+   "Cebu Daily News"
   ],
   "title": "345 passengers evacuated from grounded vessel off Leyte reef",
   "topic": "Vessel runs aground off Leyte",
@@ -23102,6 +23145,33 @@
   ],
   "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho",
   "topic": "Namyoung-ho 1970 sinking documentary",
+  "us": false
+ },
+ "napoleon-marengo-saber-auction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:02:26+00:00",
+  "headlines": [
+   "Napoleon's Marengo Saber Heads to Auction in Paris"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:02:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZjlfelU1aTZvVEVjaDNyS3pyQ25fOEx0X19HSl9mOUhiUHBKNVBVVHU2WjBTWllYQW82aFVMQzZOSDViOHZEQl9VblJYbTRGTFFrYkU2X3NiT2lWTExCMG9YR0tvemgzeG56cEgtQUw?oc=5",
+   "published": "2026-12-10T11:05:44+00:00",
+   "title": "Napoleon's Marengo Saber Heads to Auction in Paris"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZjlfelU1aTZvVEVjaDNyS3pyQ25fOEx0X19HSl9mOUhiUHBKNVBVVHU2WjBTWllYQW82aFVMQzZOSDViOHZEQl9VblJYbTRGTFFrYkU2X3NiT2lWTExCMG9YR0tvemgzeG56cEgtQUw?oc=5",
+  "names": [],
+  "one_line": "Napoleon's Marengo saber is heading to auction in Paris.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "Limapagi"
+  ],
+  "title": "Napoleon's Marengo Saber Heads to Auction in Paris",
+  "topic": "Napoleon Marengo Saber Auction",
   "us": false
  },
  "nebraska-national-quarantine-unit-hantavirus": {
@@ -36760,6 +36830,39 @@
   ],
   "title": "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash",
   "topic": "Volunteer firefighter truck crash",
+  "us": false
+ },
+ "wales-otters-rivers-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:02:26+00:00",
+  "headlines": [
+   "Otters reclaim rivers in Wales, with signs of the animal at 93% of surveyed sites"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:02:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG9za0JFMDJCLVZTcmZDaWExUXBLM1lLNlJnOWdHRExHSzlMdnk2cFBlUnhhT3dfSmJUdDdMYzBhQXRFNnBXSkdWd19nYjVsemYwTzM1VUZXZkFMTU5CVEZyaHhlQ2RfdXRGWHJJOXg0RF9RMlZrbWQ5TkV1bmJBcEo2NA?oc=5",
+   "published": "2026-12-11T05:09:00+00:00",
+   "title": "Otters reclaim rivers in Wales, with signs of the animal at 93% of surveyed sites"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG9za0JFMDJCLVZTcmZDaWExUXBLM1lLNlJnOWdHRExHSzlMdnk2cFBlUnhhT3dfSmJUdDdMYzBhQXRFNnBXSkdWd19nYjVsemYwTzM1VUZXZkFMTU5CVEZyaHhlQ2RfdXRGWHJJOXg0RF9RMlZrbWQ5TkV1bmJBcEo2NA?oc=5",
+  "names": [],
+  "one_line": "Otters are reclaiming rivers across Wales with signs found at most surveyed sites.",
+  "recent": [
+   {
+    "published": "2026-12-11T05:09:00+00:00",
+    "source": "The Cool Down",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "Otters reclaim rivers in Wales, with signs of the animal at 93% of surveyed sites",
+  "topic": "Otters return to Welsh rivers",
   "us": false
  },
  "wamena-unrest-evacuation": {

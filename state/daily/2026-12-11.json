@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -7,6 +7,13 @@
    "time": "2026-12-10T23:09:04+00:00",
    "title": "Cargo Ship Shelekhov Runs Aground on Beach in Kabardinka, on Russia's Black Sea Coast",
    "topic": "Cargo ship grounds in Russia"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0hmRmdpckg4cGV4Vmg0QVFiRlloLXc2bllFUVV4WkNIWEFveE1yOWZCS0Z3aGhyWmtiME92Tkd5cF9ZazU0RjNROXZ1eC1TREgwN0Vkdlc2bUQwNFc1bG8yWXlfVzN3eXpaSzVBZFhoUi1sZ2ZDcmVwZk1fNl96cWt3N1lXdktmSGR2SkYwUlNHZEIwVVBB?oc=5",
+   "story": "leyte-vessel-grounding-evacuation",
+   "time": "2026-12-11T08:02:26+00:00",
+   "title": "Vessel grounded off Leyte; 345 passengers evacuated",
+   "topic": "Leyte vessel grounding evacuation"
   }
  ],
  "blocked": [
@@ -79,6 +86,11 @@
    "conf": 90,
    "reason": "Connected to active military conflict zones and blockades in the Sea of Azov.",
    "title": "Sea traffic collapses in Sea of Azov"
+  },
+  {
+   "conf": 75,
+   "reason": "Discussion of nuclear submarine defense procurement and budget impact.",
+   "title": "OPINION | Australia's nuclear submarine project has become the apex predator of its defence budget"
   }
  ],
  "items": [
@@ -935,6 +947,55 @@
    "story": "resolute-grounding-fishguard-bay",
    "title": "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "napoleon-marengo-saber-auction",
+   "title": "Napoleon's Marengo Saber Heads to Auction in Paris",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wales-otters-rivers-recovery",
+   "title": "Otters reclaim rivers in Wales, with signs of the animal at 93% of surveyed sites",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "leyte-vessel-grounding-evacuation",
+   "title": "Marina orders shipping line to explain Leyte vessel grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "leyte-vessel-grounding-evacuation",
+   "title": "Vessel grounded off Leyte; 345 passengers evacuated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Police Search for Missing Cruise Passenger in St Kitts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "b18-reconnaissance-usv-sea-trials",
+   "title": "VESSEL REVIEW | B-18 – Ship-launched, long-endurance USV for reconnaissance missions",
+   "us": true
   }
  ],
  "morning_sent": true,
