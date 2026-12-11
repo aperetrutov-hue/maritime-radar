@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -174,6 +174,20 @@
    "score": 10,
    "story": "limpopo-n1-vehicle-overturn",
    "title": "Truck Driver Dies After Being Ejected In Horror N1 Tyre Blowout Crash | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "drunk-driver-fatal-wreck-conviction",
+   "title": "‘Never Had A Chance’: Drunk Driver Admits Killing Passenger In Southern State Wreck: DA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
    "us": false
   }
  ],

@@ -3715,6 +3715,41 @@
   "topic": "Drive-by shooting on N2 highway",
   "us": false
  },
+ "brazil-fishing-ship-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T23:33:12+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-11T23:33:12+00:00",
+  "headlines": [
+   "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:33:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNmbll2eklUV3JKVGc5MHNPNllSZWs0X3B0NEZyZF93YVBvR1BGTVdNTjJyOUZhTFdnZHdLUUxqbjJRX2Jpd2gxa3NtckE1azhYQ2Nacktra1VYRjNnMmduWlFfcUg2eUJaUFlWZVdfLXRxei1FLXNlYW9hellfTlE0Z0l3eEdES3B5dTU5Y1IwRFFyNkx2dDFWb2dUa0s4dS1JWWtPcmVyNWpZcnlIU21fUUN0ZGJqWlIzWTYxcVptdXFjMWJXSQ?oc=5",
+   "published": "2026-12-11T23:24:34+00:00",
+   "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNmbll2eklUV3JKVGc5MHNPNllSZWs0X3B0NEZyZF93YVBvR1BGTVdNTjJyOUZhTFdnZHdLUUxqbjJRX2Jpd2gxa3NtckE1azhYQ2Nacktra1VYRjNnMmduWlFfcUg2eUJaUFlWZVdfLXRxei1FLXNlYW9hellfTlE0Z0l3eEdES3B5dTU5Y1IwRFFyNkx2dDFWb2dUa0s4dS1JWWtPcmVyNWpZcnlIU21fUUN0ZGJqWlIzWTYxcVptdXFjMWJXSQ?oc=5",
+  "names": [],
+  "one_line": "Ten people are rescued and fifteen are missing after a fishing ship sinks off Brazil's southern coast.",
+  "recent": [
+   {
+    "published": "2026-12-11T23:24:34+00:00",
+    "source": "StreetInsider",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "StreetInsider"
+  ],
+  "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
+  "topic": "Fishing ship sinks off Brazil",
+  "us": false
+ },
  "brazilian-jet-plane-collision": {
   "alerted": null,
   "big_sent": false,
@@ -11371,6 +11406,39 @@
   "topic": "Drifting wood hazard warning",
   "us": false
  },
+ "drunk-driver-fatal-wreck-conviction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T23:33:12+00:00",
+  "headlines": [
+   "‘Never Had A Chance’: Drunk Driver Admits Killing Passenger In Southern State Wreck: DA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:33:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGRDWU4yYzlJNm5jRXkwc0pWUm5GZHJpYUc4RHNuYUF5RXFLSlB3TkJfaUVxbWpRb1lEc2UxSTVrRW9fb28wb2lOR1R5MmlzekhjaW9OQ1NJX29KUXBVNWtSSXhHSWplVXpxbGNGQ29Qdlh5NUs1VS1ZcFNtNURqNlg1akhGSm1ZTVBvYWtFYnNjUlJxcE9Ra0Z1aldHaTQwVHNQTXFoalF0RmRvSVN3VHkzek1GOUFJYzZtQjF0S3RUMV9rd1JNMUtXTFdJVDBHVE9PX3lPUFRuUQ?oc=5",
+   "published": "2026-12-11T22:23:08+00:00",
+   "title": "‘Never Had A Chance’: Drunk Driver Admits Killing Passenger In Southern State Wreck: DA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGRDWU4yYzlJNm5jRXkwc0pWUm5GZHJpYUc4RHNuYUF5RXFLSlB3TkJfaUVxbWpRb1lEc2UxSTVrRW9fb28wb2lOR1R5MmlzekhjaW9OQ1NJX29KUXBVNWtSSXhHSWplVXpxbGNGQ29Qdlh5NUs1VS1ZcFNtNURqNlg1akhGSm1ZTVBvYWtFYnNjUlJxcE9Ra0Z1aldHaTQwVHNQTXFoalF0RmRvSVN3VHkzek1GOUFJYzZtQjF0S3RUMV9rd1JNMUtXTFdJVDBHVE9PX3lPUFRuUQ?oc=5",
+  "names": [],
+  "one_line": "A drunk driver admits to killing a passenger in a southern state wreck.",
+  "recent": [
+   {
+    "published": "2026-12-11T22:23:08+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "‘Never Had A Chance’: Drunk Driver Admits Killing Passenger In Southern State Wreck: DA",
+  "topic": "Drunk driver fatal wreck",
+  "us": true
+ },
  "duke-dumont-titanic-slipways-concert": {
   "alerted": null,
   "big_sent": false,
@@ -12456,40 +12524,6 @@
   ],
   "title": "Two Ferries Collide Off Salamis, No Injuries Reported",
   "topic": "Ferries collide off Salamis",
-  "us": false
- },
- "ferry-clever-vandalism-repair": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-04T23:32:43+00:00",
-  "headlines": [
-   "Ferry Clever owner says vandalism could cost 'a fortune' to repair"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T23:32:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTVES3NEZXlMUFluOUs1ZE1RMEhxTU9ibnNRTnJNQUhzeS1oYkNoZTM3dVdPbnlkQTdUR01EUDM3MWYxd1VJZFVUYlpiSXVPcEE5UEpvYlZJZDgwLV9YZHNjVU9GcWt2TWJYZno1OGpfazBUc01SWEs3WEd4eVZPTEo1dW9HRXlBYUNiV1Y5bllyRklLRGVfQ0FCcHJncUZ1Y29jZmFScVRhSGdHNld6UkpQMA?oc=5",
-   "published": "2026-12-04T17:08:00+00:00",
-   "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTVES3NEZXlMUFluOUs1ZE1RMEhxTU9ibnNRTnJNQUhzeS1oYkNoZTM3dVdPbnlkQTdUR01EUDM3MWYxd1VJZFVUYlpiSXVPcEE5UEpvYlZJZDgwLV9YZHNjVU9GcWt2TWJYZno1OGpfazBUc01SWEs3WEd4eVZPTEo1dW9HRXlBYUNiV1Y5bllyRklLRGVfQ0FCcHJncUZ1Y29jZmFScVRhSGdHNld6UkpQMA?oc=5",
-  "names": [],
-  "one_line": "The owner of Ferry Clever reports that recent vandalism could cost a fortune to repair.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:08:00+00:00",
-    "source": "Derry Journal",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Derry Journal"
-  ],
-  "title": "Ferry Clever owner says vandalism could cost 'a fortune' to repair",
-  "topic": "Ferry vandalism repair cost",
   "us": false
  },
  "ferry-collision-boat-breaks-apart": {
@@ -13960,60 +13994,6 @@
   ],
   "title": "Three Children Hospitalized After Deadly Monday Morning Crash In Gaithersburg (DEVELOPING)",
   "topic": "Gaithersburg morning vehicle crash",
-  "us": true
- },
- "galivants-ferry-pedestrian-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T06:44:15+00:00",
-  "brk_score": 20,
-  "eff": -38,
-  "first_seen": "2026-12-04T06:15:29+00:00",
-  "headlines": [
-   "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
-   "TRAFFIC ADVISORY - WEST HIGHWAY 501 Please avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian. Critical injuries are reported.",
-   "Critical injuries reported in Galivants Ferry crash involving pedestrian",
-   "Pedestrian dies after hit by car while walking on highway in Horry County",
-   "Pedestrian killed in crash on U.S. Highway 501 in Galivants Ferry",
-   "Pedestrian dies in Highway 501 crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T23:32:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcERFanBEQnkyWlZlOWZxMjZEZWFzbUVES0ZCRkJRUWdvX2hPaExEcWhxQXpjR1doWFFDQnZWSVRtMmIwMVJ5d1BvR25SeWlCV1dGblZVRHVWWGlOVXF6TU9lMzMwb0swN0ItVDNPR0lBNV9QQUEyakcyaTFaOGlaNjdyZlVfSzhNUVhaRVBXQ2xEdEQzVC1xbnJlS0JvdndyVlE?oc=5",
-   "published": "2026-12-04T22:48:05+00:00",
-   "title": "Pedestrian dies in Highway 501 crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU2Z6d09hUjk5RjJIdEdTNHlkdmZjbkhoVTNiZWlzV0s3bjkxeDdRQnlkQ3RMT0V6dW5lM1p2XzQ2MnVTOGtzRHpjbUxGZHJkU1JPWWdaOTUwVHZGOGtNZjQ5SGdCdVZPb1VBWUdyZC1vczdzQXZvX1NIZzE2d2Z1dlVyNmNYMll3OEVrVnBESzJfaEhQTnNNUTNVdmdlODRseXZKRkRJMTB6a091bmdBOTIzdENoSWdzcmJQTGluWk9LbDlyTVVlR3dzRzRtbk9zdmZMSzZ0Z2tFYVRabUVFOWNJdEdiNGM?oc=5",
-  "names": [],
-  "one_line": "A serious pedestrian crash has blocked lanes on West Highway 501 in Galivants Ferry, South Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:03:03+00:00",
-    "source": "Myrtle Beach Sun News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T18:14:00+00:00",
-    "source": "MyHorryNews.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T22:48:05+00:00",
-    "source": "WPDE",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Facebook",
-   "WPDE",
-   "Myrtle Beach Sun News",
-   "MyHorryNews.com"
-  ],
-  "title": "TRAFFIC ADVISORY - WEST HIGHWAY 501\n\nPlease avoid the area of West Highway 501 and Floyd Page Road in Galivants Ferry, as lanes of traffic are currently blocked due to response to a crash incident involving a pedestrian.\n\nCritical injuries are reported.\n\nHorry County Fire Rescue was dispatched at 11:52 p.m.\n \nSouth Carolina Highway Patrol is investigating. Horry County Police Department and Aynor Police Department are assisting.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
-  "topic": "Pedestrian crash in South Carolina",
   "us": true
  },
  "galveston-shooting-indictment": {
@@ -18767,40 +18747,6 @@
   "title": "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour",
   "topic": "new boat tour on Lake Taupo",
   "us": false
- },
- "lakeland-woman-washing-machine-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-04T23:32:43+00:00",
-  "headlines": [
-   "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T23:32:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEUtQzlMS3l4Q2V4VEVIX3hTZWhBeFl5Qy1Ld0pFYlBuWTNjNGQtN3l4cXFleTQ2cDNidnRNeWp5bzY2TGI4WGpIdDVNeGpNR3F0TDBNLVFyUENTU0dDTVlFSTNuTnQtbzh1Mk5GMWZUZmNKSER0bDgxMkZtT2t4akZzRDh4NUd5THZHemxRcmxkZHFnOGxtSGV0UXNUb0c2bjB2NWxRQTZZc0Vya1dqZlk4cHgtY2l4V25uYWM4ZGFYeWdpbUxZaGFhV0JMaUY3ZEZSdXM3YktvMjhDa2t0Qmxn?oc=5",
-   "published": "2026-12-04T18:00:33+00:00",
-   "title": "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEUtQzlMS3l4Q2V4VEVIX3hTZWhBeFl5Qy1Ld0pFYlBuWTNjNGQtN3l4cXFleTQ2cDNidnRNeWp5bzY2TGI4WGpIdDVNeGpNR3F0TDBNLVFyUENTU0dDTVlFSTNuTnQtbzh1Mk5GMWZUZmNKSER0bDgxMkZtT2t4akZzRDh4NUd5THZHemxRcmxkZHFnOGxtSGV0UXNUb0c2bjB2NWxRQTZZc0Vya1dqZlk4cHgtY2l4V25uYWM4ZGFYeWdpbUxZaGFhV0JMaUY3ZEZSdXM3YktvMjhDa2t0Qmxn?oc=5",
-  "names": [],
-  "one_line": "A wanted Lakeland woman attempted to hide from police inside a washing machine.",
-  "recent": [
-   {
-    "published": "2026-12-04T18:00:33+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Wanted Lakeland Woman Attempts Spin Cycle Escape, Found Hiding In Washing Machine",
-  "topic": "Wanted woman hiding in washing machine",
-  "us": true
  },
  "lam-dong-fishing-boat-sinks": {
   "alerted": null,
