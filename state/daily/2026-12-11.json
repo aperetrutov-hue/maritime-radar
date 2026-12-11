@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 46,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1612,6 +1612,20 @@
    "score": 25,
    "story": "bhola-coast-guard-fertilizer-seizure",
    "title": "Coast Guard Seizes 14,250 kg Myanmar-Bound Fertilizer in Bhola",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "southampton-cruise-ship-docked",
+   "title": "This is why a popular cruise ship has been docked in Southampton for days",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "sierra-leone-fuel-tanker-explosion",
+   "title": "92 people die in Sierra Leone after fuel tanker explosion",
    "us": false
   }
  ],
