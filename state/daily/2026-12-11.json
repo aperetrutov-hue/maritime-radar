@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 18,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -663,6 +663,27 @@
    "score": 30,
    "story": "uss-wasp-contractor-sea-trials",
    "title": "US Navy amphibious ship Wasp completes contractor sea trials following 18-month maintenance period",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival To Pay $10.1M Over Cruise Ship Water Pollution",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "azamara-cruises-river-cruising",
+   "title": "Azamara plans four river cruise ships for 2029 Rhine and Danube debut",
    "us": true
   }
  ],
