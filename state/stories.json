@@ -3925,6 +3925,41 @@
   "topic": "Broadway cruise to Mexico",
   "us": true
  },
+ "brooklyn-fire-trucks-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T15:00:00+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-11T15:00:00+00:00",
+  "headlines": [
+   "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:00:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QdWxXbmV0UWQ3d2o2U3FtWndYUFlwZDBaanhQZ25MSUwxV1pEY05Zc2Q4SHBTOXRjY1B1dHlqUWhHaXgyUENhY29CdXZFWkdGLWZQc0kyN1A4OFY5ZEdhbXBxUVNmZnhERHhHSGpkMy1KbzhSSE00Q3ZQZw?oc=5",
+   "published": "2026-12-11T14:50:44+00:00",
+   "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QdWxXbmV0UWQ3d2o2U3FtWndYUFlwZDBaanhQZ25MSUwxV1pEY05Zc2Q4SHBTOXRjY1B1dHlqUWhHaXgyUENhY29CdXZFWkdGLWZQc0kyN1A4OFY5ZEdhbXBxUVNmZnhERHhHSGpkMy1KbzhSSE00Q3ZQZw?oc=5",
+  "names": [],
+  "one_line": "Eleven firefighters were injured after two FDNY fire trucks collided in Brooklyn.",
+  "recent": [
+   {
+    "published": "2026-12-11T14:50:44+00:00",
+    "source": "Wide Open Country",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Wide Open Country"
+  ],
+  "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn",
+  "topic": "FDNY fire trucks collide in Brooklyn",
+  "us": true
+ },
  "brooklyn-subway-attack-death": {
   "alerted": null,
   "big_sent": false,
@@ -19464,6 +19499,39 @@
   "topic": "Louisiana virus illness",
   "us": true
  },
+ "lowest-astronomical-tide-explained": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:00:00+00:00",
+  "headlines": [
+   "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:00:00+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/what-is-lowest-astronomical-tide/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-lowest-astronomical-tide",
+   "published": "2026-12-11T10:15:08+00:00",
+   "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It"
+  },
+  "link": "https://www.marineinsight.com/what-is-lowest-astronomical-tide/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-lowest-astronomical-tide",
+  "names": [],
+  "one_line": "An explanatory article details how the lowest astronomical tide sets chart datum for maritime navigation.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:15:08+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
+  "topic": "Lowest astronomical tide and chart datum",
+  "us": false
+ },
  "lumberton-robbery-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -24413,15 +24481,15 @@
   "eff": 95,
   "first_seen": "2026-12-10T08:55:43+00:00",
   "headlines": [
-   "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
    "NTSB details what happened as an asphalt tanker slammed into cruise ship full of passengers in New Orleans",
    "NTSB: Tanker's steering system caused 'miracle' Mississippi River crash",
    "NTSB preliminary report cites electrical issue as cause of riverboat allision",
    "NTSB Reveals Preliminary Findings In American Heritage Collision",
-   "NTSB reviews steering controls in tanker-riverboat crash"
+   "NTSB reviews steering controls in tanker-riverboat crash",
+   "National Transportation Safety Board Zeroes in on Steering Gear Component in Mississippi River Cruise Ship Collision"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-11T09:19:39+00:00",
+  "last_seen": "2026-12-11T15:00:00+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV82NVRBaXRBTmR2N1k4VWxwbUUzSlEyTXJrdTdaZlVRRjZJaTNtWklWMl8xY3VSajRXTVNQblMtZ2VWcUdfMnhNbXozMHVDWWc1dWIxMUFTN19QQlZEYTR0dTQyYUtlNlVLR3hReVVUa0dGQTF1ZGpOdHg2dlBJWHBha0ZCU3VGMlA2TFRHUHJISkpVMWs3N3pjMHVNZ1c1RHkxZw?oc=5",
    "published": "2026-12-11T09:04:51+00:00",
@@ -24436,13 +24504,13 @@
   "one_line": "Federal investigators suspect a steering part malfunction after a tanker sank a riverboat in New Orleans.",
   "recent": [
    {
-    "published": "2026-12-11T00:01:49+00:00",
-    "source": "WorkBoat",
+    "published": "2026-12-11T09:04:51+00:00",
+    "source": "Seatrade Maritime News",
     "trade": false
    },
    {
-    "published": "2026-12-11T09:04:51+00:00",
-    "source": "Seatrade Maritime News",
+    "published": "2026-12-11T07:06:21+00:00",
+    "source": "Homeland Security Today",
     "trade": false
    }
   ],
@@ -24458,7 +24526,8 @@
    "Yahoo",
    "WorkBoat",
    "Cruise Addicts",
-   "Seatrade Maritime News"
+   "Seatrade Maritime News",
+   "Homeland Security Today"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
@@ -34850,6 +34919,41 @@
   "title": "'This kid is an animal' | Trump wants harsher punishment for boy in deadly NYC attack",
   "topic": "Trump comments on NYC attack",
   "us": true
+ },
+ "tulcea-cargo-ship-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T15:00:00+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-11T15:00:00+00:00",
+  "headlines": [
+   "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:00:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05aXhpUDZFMnBEZDI2NVNsbDd3cVFOdTVVZkllX21LRnhSQ1NUbkxMQ3lraFNEU0RlWVV5U25IY3QwR3pLa282LTNRdXNUTUtxX241SVNVWXJLZlg2S0Z1VXlPdktTNUlqb0owOEZrZ0ljN1hjTFZyeEc1QQ?oc=5",
+   "published": "2026-12-11T14:50:00+00:00",
+   "title": "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05aXhpUDZFMnBEZDI2NVNsbDd3cVFOdTVVZkllX21LRnhSQ1NUbkxMQ3lraFNEU0RlWVV5U25IY3QwR3pLa282LTNRdXNUTUtxX241SVNVWXJLZlg2S0Z1VXlPdktTNUlqb0owOEZrZ0ljN1hjTFZyeEc1QQ?oc=5",
+  "names": [],
+  "one_line": "A cargo ship carrying corn struck an anchored tanker near Tulcea, sustaining a hull breach.",
+  "recent": [
+   {
+    "published": "2026-12-11T14:50:00+00:00",
+    "source": "EcoPortal.net",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "EcoPortal.net"
+  ],
+  "title": "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull",
+  "topic": "Cargo ship strikes anchored tanker near Tulcea",
+  "us": false
  },
  "tunisia-migrant-boat-sinking": {
   "alerted": null,

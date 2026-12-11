@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1932,6 +1932,34 @@
    "score": 20,
    "story": "gando-shoal-wreck-dive",
    "title": "Golden wreck-dive on Gando Shoal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "National Transportation Safety Board Zeroes in on Steering Gear Component in Mississippi River Cruise Ship Collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "brooklyn-fire-trucks-collision",
+   "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "tulcea-cargo-ship-tanker-collision",
+   "title": "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lowest-astronomical-tide-explained",
+   "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
    "us": false
   }
  ],
