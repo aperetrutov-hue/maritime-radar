@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 90,
    "reason": "Piracy and vessel targeting in the Gulf of Aden linked to regional conflict zones.",
    "title": "Greek tanker targeted in third piracy attempt in Gulf of Aden in two weeks"
+  },
+  {
+   "conf": 85,
+   "reason": "The military report explicitly attributes the crash partly to war distractions and ongoing conflict operations.",
+   "title": "Military Report Finds Iran War Distractions Contributed to Idaho Air Show Jet Collision"
   }
  ],
  "items": [
@@ -156,6 +161,20 @@
    "story": "firefighter-man-overboard-footage-quest",
    "title": "Cruise video reveals final moments before firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard reveals plan to remove American Heritage wreckage after New Orleans riverboat collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "Truck Driver Dies After Being Ejected In Horror N1 Tyre Blowout Crash | SA Trucker",
+   "us": false
   }
  ],
  "morning_sent": false,
