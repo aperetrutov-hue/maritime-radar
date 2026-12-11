@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 89,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -290,6 +290,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Third Turkish Navy Reis-class submarine completes provisional acceptance"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker attacked in the Gulf of Aden, a known armed conflict and shipping attack zone.",
+   "title": "Tanker attacked in Gulf of Aden: What is known about new maritime route strike"
   }
  ],
  "items": [
@@ -2342,6 +2347,20 @@
    "score": 25,
    "story": "celebrity-river-cruises-onboard",
    "title": "Celebrity River Cruises reveals onboard experiences for its 2 new ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Here's the plan to remove the crashed riverboat cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Plans to Salvage Sunken American Heritage Paddleboat in New Orleans Through February 2027",
    "us": true
   }
  ],
