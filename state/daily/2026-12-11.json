@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 78,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2111,6 +2111,34 @@
    "story": "matsya6000-deep-sea-trials",
    "title": "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mumbai-port-silver-muse",
+   "title": "Mumbai Port Authority Welcomes Season’s First Foreign Cruise Ship; MV Silver Muse Facilitates Turnaround of 928 Passengers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dunedin-double-cruise-visits",
+   "title": "‘Double, double’ cruise ship visits put Dunedin in ‘overdrive’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "manatee-county-boat-crash",
+   "title": "Passenger hospitalized after boat crashes into Manatee County mangroves",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "NTSB releases preliminary report on tanker strike that capsized American Heritage",
+   "us": true
   }
  ],
  "morning_sent": true,
