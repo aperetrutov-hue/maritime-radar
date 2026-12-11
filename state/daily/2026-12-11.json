@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1112,6 +1112,111 @@
    "score": 25,
    "story": "classnk-indonesia-ship-recycling",
    "title": "ClassNK Certifies Its First HKC Ship Recycling Facility in Indonesia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "az-school-bus-dui",
+   "title": "Video Arizona school bus driver facing DUI charges",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise passenger vanishes without a trace during island stop sparking search",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "scadta-airline-history",
+   "title": "SCADTA: The German-Colombian Airline That Landed on a River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lamu-port-cargo-ship-tilts",
+   "title": "Emergency Teams Deployed After Cargo Ship Tilts at Lamu Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "citizen-pictures-dec-11-2026",
+   "title": "24 hours in pictures: Constitution marks 30 years, deadly storm hits Paraguay and more",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "Matsya-6000 achieves milestone in deep-sea exploration, successfully completes 503-metre trial",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lamu-port-cargo-ship-tilts",
+   "title": "KPA Stabilises Tilting Container Ship at Lamu Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "don-mclean-legacy",
+   "title": "Video Remembering the legacy of American singer-songwriter Don McLean",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "clearwater-us19-fatal-crash",
+   "title": "Clearwater man dies in US 19 crash in Palm Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ntsb-scottsdale-learjet-crash",
+   "title": "NTSB: Learjet Crash in Scottsdale Caused by Improper Landing Gear Maintenance",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "wwe-wrestler-vehicular-homicide",
+   "title": "Former WWE wrestler accused of vehicular homicide, FHP says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uae-marine-wildlife-sightings",
+   "title": "From killer whales to hundreds of stingrays: 8 remarkable marine wildlife sightings in the UAE",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
    "us": false
   }
  ],

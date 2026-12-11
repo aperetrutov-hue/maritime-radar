@@ -498,40 +498,6 @@
   "topic": "AI platform underwater communication",
   "us": false
  },
- "aiata-wayfinder-32-launch": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-04T09:57:49+00:00",
-  "headlines": [
-   "Aiata targets 45 knots with new Wayfinder 32"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:57:49+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/aiata-targets-45-knots-with-new-wayfinder-32/",
-   "published": "2026-12-04T07:15:06+00:00",
-   "title": "Aiata targets 45 knots with new Wayfinder 32"
-  },
-  "link": "https://marineindustrynews.co.uk/aiata-targets-45-knots-with-new-wayfinder-32/",
-  "names": [],
-  "one_line": "Aiata announces plans to introduce its 9.9-metre Wayfinder 32 boat at boot Düsseldorf 2027.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:15:06+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Aiata targets 45 knots with new Wayfinder 32",
-  "topic": "Aiata Wayfinder 32 boat launch",
-  "us": false
- },
  "aida-cruises-2027-artists-lineup": {
   "alerted": null,
   "big_sent": false,
@@ -1900,6 +1866,41 @@
   "topic": "Midair collision aviation report",
   "us": true
  },
+ "az-school-bus-dui": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T09:58:24+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "Video Arizona school bus driver facing DUI charges"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm1ZejFaV3ljVnlRc0pZSTVzRE94WTlHeDhfN0ZZT0NYZFNOODlGRk14NWtZZ1U5RWlDWDFpb1NlbnNVbV9oSXl4YTdoNWZNUkljWHBCMExtLWtBUmJsSXlsMGVJOGE5ZmlHVHlOT2FCMjRQbk1hU1A5c0NMWF9ubHJxNzFkUU9UZlgzQg?oc=5",
+   "published": "2026-12-11T00:59:25+00:00",
+   "title": "Video Arizona school bus driver facing DUI charges"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm1ZejFaV3ljVnlRc0pZSTVzRE94WTlHeDhfN0ZZT0NYZFNOODlGRk14NWtZZ1U5RWlDWDFpb1NlbnNVbV9oSXl4YTdoNWZNUkljWHBCMExtLWtBUmJsSXlsMGVJOGE5ZmlHVHlOT2FCMjRQbk1hU1A5c0NMWF9ubHJxNzFkUU9UZlgzQg?oc=5",
+  "names": [],
+  "one_line": "An Arizona school bus driver is facing DUI charges.",
+  "recent": [
+   {
+    "published": "2026-12-11T00:59:25+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "Video Arizona school bus driver facing DUI charges",
+  "topic": "School bus driver DUI",
+  "us": true
+ },
  "azamara-cruises-river-cruising": {
   "alerted": null,
   "big_sent": false,
@@ -3120,49 +3121,6 @@
   ],
   "title": "Blue Angels returning to Smyrna in 2028",
   "topic": "Blue Angels return to Smyrna",
-  "us": true
- },
- "boat-rage-vessel-hopping-conviction": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -4,
-  "first_seen": "2026-12-03T21:48:54+00:00",
-  "headlines": [
-   "‘Boat Rage’ Could Put Army Vet in Prison for Up to 15 Years (Yes, That Video)",
-   "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
-   "Raging Florida charter captain could face Coast Guard’s wrath after he’s convicted of berating young boater"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:48:09+00:00",
-  "latest": {
-   "link": "https://nypost.com/2026/12/04/us-news/raging-florida-charter-boat-captain-brock-horner-faces-losing-license-for-viral-teen-berating/",
-   "published": "2026-12-04T09:41:46+00:00",
-   "title": "Raging Florida charter captain could face Coast Guard’s wrath after he’s convicted of berating young boater"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTg0a0ZIQm0wcTlHM2NNeklpcEV6MGwzSGNCSUFlRzM3YVFyRjItZ09RQWdVUXBUSXVaaEVGbTZyM0NFTHpDdTB4Q3JjOXh5LXNLaDVGc2NDMnFPRGpkZE1qWmtkbHBvUlRfd2EwVm1WVnRoQVVTdi12SEtfNFBYVHR3MU9zMml0TGdOUDUwRmRNRXM0RU5uMGlLTVN5OFhxVlBuMGVxZV9GSWdsV0JMMElDZHlKZU5aNnlGR1Fkc1FJUGVST2ZnadIBzgFBVV95cUxOYjB1XzNqT3hpNE1ueTlGN3VnTUtaeTVoQU81WElhTWpPbk1tb3BaWVRNU2R0Um9rc21xOHcxWW5qOHpoLXdLeGY4TU9wR2tzWWZmazRVR25YQmRCRVdINm1IMnR2NkZ6U3l2dVdtYmF0Z2s3aEhFdGlLd0w3MGQzVGlDaDVjcGhlSUZVc2VjdEdJZ0praHZHc3ZVT2xDNXRkTWJfMGlnd3FlMVdwaEhlN09jdlptRGR5UmVTZ01wN0tiTHpkdldBRkN2anBOdw?oc=5",
-  "names": [],
-  "one_line": "A Florida charter captain faces Coast Guard license fallout following a viral boat confrontation felony verdict.",
-  "recent": [
-   {
-    "published": "2026-12-04T00:59:42+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T09:41:46+00:00",
-    "source": "NY Post tag coast-guard",
-    "trade": true
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Loose Cannon",
-   "Fox News",
-   "NY Post tag coast-guard"
-  ],
-  "title": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
-  "topic": "Boat rage vessel-hopping incident",
   "us": true
  },
  "bob-giles-inace-superyacht": {
@@ -6866,6 +6824,33 @@
   "topic": "Circassian shipwreck anniversary",
   "us": true
  },
+ "citizen-pictures-dec-11-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "24 hours in pictures: Constitution marks 30 years, deadly storm hits Paraguay and more"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDc0QWQtdFhPcXFfTTZlalRhME1NQ3QyVFkyU0JVLWt5TkpISExkRldKWmNQMEduZUgyeVNnRjl2RmJmYzhOTlBfQ0lXMWZqS3lDN20tTk0wT3hxQXpERG5QUzBRTHU5c3ltbnhsRU56LWNsUFBoRlluMmdTVU5DWmgzOUJIUUN5Qi1DSDdoSVVFbmNmak5zN21uZTlFbzRJVlVKWUhJSldIcWtzTjA3SkVlSS0wUy1mM19BMzFxZw?oc=5",
+   "published": "2026-12-10T16:42:32+00:00",
+   "title": "24 hours in pictures: Constitution marks 30 years, deadly storm hits Paraguay and more"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDc0QWQtdFhPcXFfTTZlalRhME1NQ3QyVFkyU0JVLWt5TkpISExkRldKWmNQMEduZUgyeVNnRjl2RmJmYzhOTlBfQ0lXMWZqS3lDN20tTk0wT3hxQXpERG5QUzBRTHU5c3ltbnhsRU56LWNsUFBoRlluMmdTVU5DWmgzOUJIUUN5Qi1DSDdoSVVFbmNmak5zN21uZTlFbzRJVlVKWUhJSldIcWtzTjA3SkVlSS0wUy1mM19BMzFxZw?oc=5",
+  "names": [],
+  "one_line": "A news photo roundup featuring anniversary and storm images.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Citizen"
+  ],
+  "title": "24 hours in pictures: Constitution marks 30 years, deadly storm hits Paraguay and more",
+  "topic": "Daily news pictures",
+  "us": false
+ },
  "cityboat-electric-ferry-floated": {
   "alerted": null,
   "big_sent": false,
@@ -6965,7 +6950,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_at": "2026-12-11T09:58:24+00:00",
   "brk_score": 20,
   "eff": 20,
   "first_seen": "2026-12-10T13:56:36+00:00",
@@ -6973,22 +6958,23 @@
    "Clearwater man killed in five-vehicle crash on U.S. 19: FHP",
    "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush",
    "Clearwater Man, 59, Dies as Van Crosses US-19 Median Into Fuel Tanker",
-   "Clearwater Man Killed In 5-Vehicle Crash On U.S. 19: FL Troopers"
+   "Clearwater Man Killed In 5-Vehicle Crash On U.S. 19: FL Troopers",
+   "Clearwater man dies in US 19 crash in Palm Harbor"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T01:35:23+00:00",
+  "last_seen": "2026-12-11T09:58:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmxpcmpjXzR0RVFPWHlYM1lZd1Uyd0hrd1lITmxSc0V1cnZ5RUhybnQtbFBwcW5QRTBwX0VtNkxTeUdHRnBaYWpRd1VBTVZySDlrb3pFeTBhUUcydzdTX3lzb0hvcXJsR21PX1k3Uk5waGNMZFc0ak12WHR4QWdmTDhUbmx4OEVpZnFMRW9IaWxBbDRRendqcjAteFnSAbYBQVVfeXFMTVhVaXNDZlBJWTZZT3Y2Q2JKaWw3a3ZuT0ZnVF9RSUxGM19JeXJyY0lLbXExWnlibndpcU11MXlDNGFZSTRDLWQ0MWplTW90N3BIcGxKNVpHdXd2SExVZTJtOWRic1UteUh1UUh4aFNoanJOTVMtb1BVRzIzLVY4Q0RqZDRMbVZGZTVSay1VYnFQYjZaSndpVGVleHBSSGN3bGV2WGh2czhnbDZaMElMTThaeG9icFE?oc=5",
-   "published": "2026-12-10T15:38:48+00:00",
-   "title": "Clearwater Man Killed In 5-Vehicle Crash On U.S. 19: FL Troopers"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSl9aTjVIY2FTR0RJaVJwV0FZdWRybml2ZEdieFk2T3ViNE0zeXBPSjJaa3REdC0zWWdxQmt3LW1YNGozbGtuLUtnSjd6MDlNbVFtbUZYTGxmbVp2VF82NW9KY0lqb0FuelVlM2ktb3Vib25HdURNQVFHTHNhVG5tYTFFYXBRTTVRTDJpYQ?oc=5",
+   "published": "2026-12-10T23:43:17+00:00",
+   "title": "Clearwater man dies in US 19 crash in Palm Harbor"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0FBT0pDeGw5dF9GWkVvMFRLaTNGTzVQaUt6U25DclQyWXJGcHRXSWdvcTh1a3hFQmxyOXgybGJObDNVRlR3a21CZ3cxSkRQNmRsa1ZoZHV3MmZ6MlJhNTdJQUg1NHZ5d0VLSDlvRFBZTlRyMjRJMS01Ulg0bnVscERZSkhRNnAxV0dWMFM3WjZuVVpKbEZDRnlhNWhadHJMUFN5Qk9fbDdDdHVTR0Iw?oc=5",
   "names": [],
   "one_line": "A multivehicle crash in East Flatbush resulted in eight people being hospitalized with injuries.",
   "recent": [
    {
-    "published": "2026-12-10T15:38:48+00:00",
-    "source": "Patch",
+    "published": "2026-12-10T23:43:17+00:00",
+    "source": "Tampa Bay Times",
     "trade": false
    }
   ],
@@ -6997,7 +6983,8 @@
    "FOX 13 Tampa Bay",
    "Wisevoter",
    "Hoodline",
-   "Patch"
+   "Patch",
+   "Tampa Bay Times"
   ],
   "title": "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush",
   "topic": "Clearwater vehicle crash",
@@ -8663,25 +8650,25 @@
   "alerted": "2026-12-10T21:03:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-11T06:06:15+00:00",
+  "brk_at": "2026-12-11T09:58:24+00:00",
   "brk_score": 92,
   "checked_old": null,
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
    "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
    "Cruise ship passenger goes missing on Caribbean island port call",
    "Search for 35-year-old cruise passenger missing after port call",
    "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean",
-   "Police Search for Missing Cruise Passenger in St Kitts"
+   "Police Search for Missing Cruise Passenger in St Kitts",
+   "Cruise passenger vanishes without a trace during island stop sparking search"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-11T08:02:26+00:00",
+  "last_seen": "2026-12-11T09:58:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ES3hhQzJYdm5JRlZkOFZ6VzRqTUF6bWZIVFRQbXE1RkRTSEZnTGV3VjZEaTNjXy1RcS1ESTE2Z09HelNuNWNwNkhUWnRVZzEzMTBMOV93MzdmdnhpQmRUQW4yZFlPMUpCaWlueEhn?oc=5",
-   "published": "2026-12-11T07:47:04+00:00",
-   "title": "Police Search for Missing Cruise Passenger in St Kitts"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHhYZXJ6OHVkbEhSZGVIMDJSX250NTRmc2hlcTBvNWtmNl9MT1l6eU0wWUtCODJnb3VySmFFdzc5U1dnVlUwM09VbEhYQ1VYdXdhU3FFSEM5MWQtVFlvRk04TW4tb3otQkpwMUs1Z2VRVXpwT3dlSkxVbHEwV29TdFpTZ21sWXVs?oc=5",
+   "published": "2026-12-11T09:29:35+00:00",
+   "title": "Cruise passenger vanishes without a trace during island stop sparking search"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8698,6 +8685,11 @@
    {
     "published": "2026-12-11T07:47:04+00:00",
     "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T09:29:35+00:00",
+    "source": "The Sun",
     "trade": false
    }
   ],
@@ -8721,7 +8713,8 @@
    "LiveNOW from FOX",
    "Fox News",
    "NY Post tag cruises",
-   "cwibc.co.id"
+   "cwibc.co.id",
+   "The Sun"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -10739,6 +10732,39 @@
   "topic": "Dominica cruise ships pier list",
   "us": false
  },
+ "don-mclean-legacy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "Video Remembering the legacy of American singer-songwriter Don McLean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkJSUjh4NEFNZXVPSl95aEVsS21qZ1pzZ3NxUnN1LUFKTi1TWnJwWi1FbXcyTDZhOW1zajlsQUh1S2prcUUwTndxTGZ0WGpQOGZXaFA3VnRfQzhJNGFndFFQNGRuOUhJbjlSeVZScnAyem81N1R0NmRhMXNEUmV0WUp3dk1rUTlmdk8zTE9SbnYxTmpiVzRib05aeUU?oc=5",
+   "published": "2026-12-11T00:59:25+00:00",
+   "title": "Video Remembering the legacy of American singer-songwriter Don McLean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkJSUjh4NEFNZXVPSl95aEVsS21qZ1pzZ3NxUnN1LUFKTi1TWnJwWi1FbXcyTDZhOW1zajlsQUh1S2prcUUwTndxTGZ0WGpQOGZXaFA3VnRfQzhJNGFndFFQNGRuOUhJbjlSeVZScnAyem81N1R0NmRhMXNEUmV0WUp3dk1rUTlmdk8zTE9SbnYxTmpiVzRib05aeUU?oc=5",
+  "names": [],
+  "one_line": "A video remembering the musical legacy of American singer-songwriter Don McLean.",
+  "recent": [
+   {
+    "published": "2026-12-11T00:59:25+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "Video Remembering the legacy of American singer-songwriter Don McLean",
+  "topic": "Don McLean legacy feature",
+  "us": true
+ },
  "doral-landscaping-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11800,40 +11826,6 @@
   "topic": "Ethanol engines for bulk carriers",
   "us": false
  },
- "everllence-tt-line-propulsion-order": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-04T09:57:49+00:00",
-  "headlines": [
-   "Everllence Wins Propulsion Order for TT-Line's Two LNG-Fuelled RoPax Ferries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:57:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVV9OazNtZDV1VFZQWEI2eEdaUkEyMThpUjFNZDJ1QXFSR3dLTGFvN0Vpa2ZoemkyTTRiTFFYOGh6T0dDNU1TSEtfZDZ0RmNqT3o4YktjSWFNaTNBUm5XTUFEakp2aTE1Ty1uSlNqYTZRc0E1UjBBRnhLOXFJa3NWNFRodVVlTUdfaTdxdDlKRTVUYjBwaFo4MHVISVoxUFNrcFlhVzYwaEdSdnpDTDZ3c2NONURDSkNuaGlV?oc=5",
-   "published": "2026-12-04T09:48:36+00:00",
-   "title": "Everllence Wins Propulsion Order for TT-Line's Two LNG-Fuelled RoPax Ferries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVV9OazNtZDV1VFZQWEI2eEdaUkEyMThpUjFNZDJ1QXFSR3dLTGFvN0Vpa2ZoemkyTTRiTFFYOGh6T0dDNU1TSEtfZDZ0RmNqT3o4YktjSWFNaTNBUm5XTUFEakp2aTE1Ty1uSlNqYTZRc0E1UjBBRnhLOXFJa3NWNFRodVVlTUdfaTdxdDlKRTVUYjBwaFo4MHVISVoxUFNrcFlhVzYwaEdSdnpDTDZ3c2NONURDSkNuaGlV?oc=5",
-  "names": [],
-  "one_line": "Everllence secures a propulsion system order for two LNG-fuelled TT-Line RoPax ferries.",
-  "recent": [
-   {
-    "published": "2026-12-04T09:48:36+00:00",
-    "source": "Ship & Bunker",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Ship & Bunker"
-  ],
-  "title": "Everllence Wins Propulsion Order for TT-Line's Two LNG-Fuelled RoPax Ferries",
-  "topic": "TT-Line LNG ferries propulsion",
-  "us": false
- },
  "exeter-deep-sea-shark-expedition": {
   "alerted": null,
   "big_sent": false,
@@ -12251,40 +12243,6 @@
   ],
   "title": "France, Italy, Senegal and Spain reach semi-finals of the FIFA U-17 World Cup",
   "topic": "FIFA U-17 World Cup semi-finals",
-  "us": false
- },
- "fincantieri-albania-naval-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-04T09:28:48+00:00",
-  "headlines": [
-   "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:28:48+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/fincantieri-strikes-m-deal-build-naval-544794",
-   "published": "2026-12-04T08:45:20+00:00",
-   "title": "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania"
-  },
-  "link": "https://www.marinelink.com/news/fincantieri-strikes-m-deal-build-naval-544794",
-  "names": [],
-  "one_line": "Fincantieri has signed a $130 million contract with Albania's Ministry of Defense to design and build a new naval vessel.",
-  "recent": [
-   {
-    "published": "2026-12-04T08:45:20+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Fincantieri Strikes $130M Deal to Build Naval Vessel in Albania",
-  "topic": "Fincantieri builds Albanian naval vessel",
   "us": false
  },
  "firefighter-man-overboard-footage-quest": {
@@ -13472,47 +13430,6 @@
   "topic": "French tugboat strike suspended",
   "us": false
  },
- "french-yard-wind-assist-longliner": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-04T02:23:06+00:00",
-  "headlines": [
-   "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary",
-   "Piriou Books Order for Wind-Assisted Southern Ocean Fishing Vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:28:48+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/piriou-books-order-windassisted-southern-544796",
-   "published": "2026-12-04T09:08:54+00:00",
-   "title": "Piriou Books Order for Wind-Assisted Southern Ocean Fishing Vessel"
-  },
-  "link": "https://www.bairdmaritime.com/fishing/catching/longlining/french-yard-to-build-longliner-with-wind-assist-propulsion-for-reunimer-subsidiary",
-  "names": [],
-  "one_line": "A French shipyard is set to build a new longliner with wind-assist propulsion.",
-  "recent": [
-   {
-    "published": "2026-12-04T01:48:59+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T09:08:54+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime",
-   "MarineLink"
-  ],
-  "title": "French yard to build longliner with wind-assist propulsion for Reunimer subsidiary",
-  "topic": "Wind-assist longliner ship build",
-  "us": false
- },
  "fuel-efficient-norwegian-owner-ship": {
   "alerted": null,
   "big_sent": false,
@@ -14678,40 +14595,6 @@
   ],
   "title": "GTA 6: Underwater Discoveries Locations & Kenton's Treasures (WIP)",
   "topic": "video game underwater locations",
-  "us": false
- },
- "gulei-petrochemical-tug-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-04T09:28:48+00:00",
-  "headlines": [
-   "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:28:48+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/zhenjiang-delivers-gulei-firefighting-tug",
-   "published": "2026-12-04T08:53:03+00:00",
-   "title": "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal"
-  },
-  "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/zhenjiang-delivers-gulei-firefighting-tug",
-  "names": [],
-  "one_line": "A new firefighting and oil spill response tug has been delivered to operate at China's Gulei petrochemical terminal.",
-  "recent": [
-   {
-    "published": "2026-12-04T08:53:03+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "New firefighting and spill response tug to be operated at China's Gulei petrochemical terminal",
-  "topic": "New firefighting tug for Gulei",
   "us": false
  },
  "guwahati-brahmaputra-tourism-potential": {
@@ -18739,6 +18622,48 @@
   "topic": "Fishing boat sinks off Lam Dong",
   "us": false
  },
+ "lamu-port-cargo-ship-tilts": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T09:58:24+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "Emergency Teams Deployed After Cargo Ship Tilts at Lamu Port",
+   "KPA Stabilises Tilting Container Ship at Lamu Port"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPXzRqUUtfaE9zUnBMcjNBcmFoU3BIVHAtWUZlYVZsQkh5dkRrUzhwYkJtQnJvSVg5WGZNOHhYME0yRmtfT0ZfNzQ4bTdqVFNtYzg2NHhpc1BSdlhuMVJPN0M4dmlqRUtOUWdpbS1zbl90eW5QNEhuQzFRVEtwUkV1QnZXblNZTVhESUllSg?oc=5",
+   "published": "2026-12-11T09:41:06+00:00",
+   "title": "KPA Stabilises Tilting Container Ship at Lamu Port"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3REWllhYjhuU0dhdDl0YzlQYUFaeWxOS0RSZGJJc2oxNGRkQ25JVU4yMVJucC1uek56RVhQdXdHZ3ZYaFFKTHFmbS1PT0w3WndpWEZudklFN29OU1YzQVdIbmdSNzdKZ0ZOanB0bjlJVlVLV1lWZGhDNHZzSjNfa01nVXRVakZQSlNCTUt3NnJNejg?oc=5",
+  "names": [],
+  "one_line": "Emergency teams were deployed after a cargo ship tilted at Lamu Port.",
+  "recent": [
+   {
+    "published": "2026-12-11T08:28:33+00:00",
+    "source": "Kenyans.co.ke",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T09:41:06+00:00",
+    "source": "streamlinefeed.co.ke",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Kenyans.co.ke",
+   "streamlinefeed.co.ke"
+  ],
+  "title": "Emergency Teams Deployed After Cargo Ship Tilts at Lamu Port",
+  "topic": "Cargo ship tilts at Lamu Port",
+  "us": false
+ },
  "lancaster-building-collapse": {
   "alerted": null,
   "big_sent": false,
@@ -20082,42 +20007,6 @@
   "topic": "Mark Zuckerberg superyacht in divorce trial",
   "us": true
  },
- "martin-lynes-profile-series": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-04T09:57:49+00:00",
-  "headlines": [
-   "Set On Fire At Nine, Paid A Million, Jailed For Blowing Up Trees: Martin Lynes, Part 5 Of 23"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:57:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEVsWkhxS2QzOW5wUl85ZjM1c2pSSjVTOVc3OXVQRlNsMVkySlRSNkg5OVhtZVF3dWY0TUE1U2ZMRWZ3N3pzNFVjb2p3R1JPa1FYT05YNlloMFBLeEpySWdkN0NoWHBGY0o0N1Z6X3I2dGJOUzZlcHJUWU1UNUtwMHQxVGpPSGk1ZEFmWjEtOEtmRGpfUkxJNHUzd0NpVnJqLTY4aHQtWHpycEUzRXhSZUd0TmpPNUVsRlc0?oc=5",
-   "published": "2026-12-04T03:15:46+00:00",
-   "title": "Set On Fire At Nine, Paid A Million, Jailed For Blowing Up Trees: Martin Lynes, Part 5 Of 23"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEVsWkhxS2QzOW5wUl85ZjM1c2pSSjVTOVc3OXVQRlNsMVkySlRSNkg5OVhtZVF3dWY0TUE1U2ZMRWZ3N3pzNFVjb2p3R1JPa1FYT05YNlloMFBLeEpySWdkN0NoWHBGY0o0N1Z6X3I2dGJOUzZlcHJUWU1UNUtwMHQxVGpPSGk1ZEFmWjEtOEtmRGpfUkxJNHUzd0NpVnJqLTY4aHQtWHpycEUzRXhSZUd0TmpPNUVsRlc0?oc=5",
-  "names": [
-   "Martin Lynes"
-  ],
-  "one_line": "Surf website publishes part five of a profile series on Martin Lynes.",
-  "recent": [
-   {
-    "published": "2026-12-04T03:15:46+00:00",
-    "source": "BeachGrit.com",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "BeachGrit.com"
-  ],
-  "title": "Set On Fire At Nine, Paid A Million, Jailed For Blowing Up Trees: Martin Lynes, Part 5 Of 23",
-  "topic": "Martin Lynes profile series",
-  "us": false
- },
  "maryland-route-97-school-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -20303,25 +20192,28 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T09:19:39+00:00",
-  "brk_score": 42,
+  "brk_at": "2026-12-11T09:58:24+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-11T09:19:39+00:00",
   "headlines": [
    "India achieves major milestone in deep-sea exploration: Made-in-India Matsya6000 reaches 503m depth in Bay",
-   "Matsya 6000 Reaches 503 Metres In Uncrewed Sea Trials, India Moves Closer To Human Deep-Sea Exploration"
+   "Matsya 6000 Reaches 503 Metres In Uncrewed Sea Trials, India Moves Closer To Human Deep-Sea Exploration",
+   "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
+   "Matsya-6000 achieves milestone in deep-sea exploration, successfully completes 503-metre trial",
+   "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T09:19:39+00:00",
+  "last_seen": "2026-12-11T09:58:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVWtmenh3U1hHVUZhb0VUaTU0QVJNSk5CN2dFN1pFT3BkTWNMZGg3VWVWVkU5NW1CMDlJU0dJcWZRZHplcDdrTHIzMWdTSWd2VVdRWm4xNGUyM045Y1lMdHFTaE03ZXdOQzBmS04yUldmVWFvZG1PN2tveUotWlREYjl2NEkwRjZTY3I3dWtSZkJtWi1PWnBjdkhtaUhxd3dJcll5TzVqc1RibGNUZTNGVkZUeldvcXliTGRHbEt5X0Q1RUZWV2xwWlc5cTc5QWRIc1FvMVl4SFBBM3JEV2tkU0NOTkVWWDhreXY4MlZ1VGZSREJBSXZKbExEZkJQdjI5bUM0Q093ZHlxd0VDV0wxRlpNOW5FLWVYVXF4cWlB0gGjAkFVX3lxTE5KOGdkQ2hnS0ZmSDk2VjZGaXlLT2llMncydXJzMWtQOUNxaVM3UWd5OG0wRkw3ckpNTEdrR3E1QkJxaW9naWJ1WlFXX3g1RGhsRVByQ0NITjMwY3NKeTktWnA0VXl1bkV1WXd1R0QyWUFrVFp1Nl92Z1pZWDktb04wbVZ3T2VRQ1YwX2MyNzlWbVI1UnNKN3dFNXA3emJuWllqZnRqR2h2UzVKUW9taTNVMS1MLWstQ1puanpQWGc5RnZUUFBMQXdTLTRsZ1lBWlp6Ukw4a1kwQ19lUkxPS0RSZXFsOWQ4QzhZVFA0bXZwX3NpazkwSDFVMDFLN3FHdjVoSTJuRDJVMC1XT1FzeEN3eExVSkp3bXRaSnRxNU5OeC1hUQ?oc=5",
-   "published": "2026-12-11T08:37:54+00:00",
-   "title": "India achieves major milestone in deep-sea exploration: Made-in-India Matsya6000 reaches 503m depth in Bay"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTVRM1VMNWoyNUlzbHZROHN4VVdUWkw2cTZuR1lSSW5ubi1Gb0dGb3lxQ2NsQXZEbGFtVTREaGdLT0RkV3Q5Z0VQY0twTmVRb0hwcWIwbnFrYWZWOUlKQXpwaE5mV1JnaDNKNDNxcDNnTmM4alBwd1kxSTAxUlI5WmdBQk1oUWFzclExaDFsTU9mRUJobGplVmJyeUs1NGJTU1lOMWRMRnhhdERBS0ZINjliY9IBuAFBVV95cUxNMHBSOE9nX1ZaYW9EaWdqVWIyUXhuU28tUUNlTDFwakN1VmhJLU9MbEVXVDNsVE9PandrdFl6SWJJTGVuN0UtTmNsS3N4TGIzVFNySjA1cTFRLUExT3RhX3ZMSHdsUlc1ajV1cEVJNGZGMjZfMjFPNF9WUndvby1lN3pGVWk2ZkhYMzAxeFpJcFEtTkZHQ1dMRUlpREdpWTJpMTcza0JjTXhLam5rS0xJUjVfd3BDYUhl?oc=5",
+   "published": "2026-12-11T09:45:27+00:00",
+   "title": "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials"
   },
-  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVWtmenh3U1hHVUZhb0VUaTU0QVJNSk5CN2dFN1pFT3BkTWNMZGg3VWVWVkU5NW1CMDlJU0dJcWZRZHplcDdrTHIzMWdTSWd2VVdRWm4xNGUyM045Y1lMdHFTaE03ZXdOQzBmS04yUldmVWFvZG1PN2tveUotWlREYjl2NEkwRjZTY3I3dWtSZkJtWi1PWnBjdkhtaUhxd3dJcll5TzVqc1RibGNUZTNGVkZUeldvcXliTGRHbEt5X0Q1RUZWV2xwWlc5cTc5QWRIc1FvMVl4SFBBM3JEV2tkU0NOTkVWWDhreXY4MlZ1VGZSREJBSXZKbExEZkJQdjI5bUM0Q093ZHlxd0VDV0wxRlpNOW5FLWVYVXF4cWlB0gGjAkFVX3lxTE5KOGdkQ2hnS0ZmSDk2VjZGaXlLT2llMncydXJzMWtQOUNxaVM3UWd5OG0wRkw3ckpNTEdrR3E1QkJxaW9naWJ1WlFXX3g1RGhsRVByQ0NITjMwY3NKeTktWnA0VXl1bkV1WXd1R0QyWUFrVFp1Nl92Z1pZWDktb04wbVZ3T2VRQ1YwX2MyNzlWbVI1UnNKN3dFNXA3emJuWllqZnRqR2h2UzVKUW9taTNVMS1MLWstQ1puanpQWGc5RnZUUFBMQXdTLTRsZ1lBWlp6Ukw4a1kwQ19lUkxPS0RSZXFsOWQ4QzhZVFA0bXZwX3NpazkwSDFVMDFLN3FHdjVoSTJuRDJVMC1XT1FzeEN3eExVSkp3bXRaSnRxNU5OeC1hUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
    "Matsya6000"
   ],
-  "one_line": "India's uncrewed submersible Matsya6000 reached a depth of 503 meters in the Bay of Bengal during sea trials.",
+  "one_line": "India's deep-sea submersible Matsya6000 reached 503 metres in recent trials.",
   "recent": [
    {
     "published": "2026-12-11T08:37:54+00:00",
@@ -20332,14 +20224,32 @@
     "published": "2026-12-11T08:15:50+00:00",
     "source": "ETV Bharat",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T09:18:25+00:00",
+    "source": "Mathrubhumi English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T09:25:47+00:00",
+    "source": "India TV News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T09:45:27+00:00",
+    "source": "CNBC TV18",
+    "trade": false
    }
   ],
-  "score": 42,
+  "score": 55,
   "sources": [
    "The Economic Times",
-   "ETV Bharat"
+   "ETV Bharat",
+   "Mathrubhumi English",
+   "India TV News",
+   "CNBC TV18"
   ],
-  "title": "India achieves major milestone in deep-sea exploration: Made-in-India Matsya6000 reaches 503m depth in Bay",
+  "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
   "us": false
  },
@@ -24375,6 +24285,33 @@
   "topic": "Hawkins Field plane crash",
   "us": true
  },
+ "ntsb-scottsdale-learjet-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "NTSB: Learjet Crash in Scottsdale Caused by Improper Landing Gear Maintenance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1d6NUJlUktmdEhsdzZUMmd5bC1IajAtNm4yRnk4SUdEWnJNczR1cTQxZ2hTYmxkNGh0dGJBQzZkdWdYX3lPVEc0S0ViVjRfTDl0SnNBTHhUWnF0dmJJQ3JyTG9JRU5NTGotdWdaUk1tSVZ0ZUFXdk1qczRTLU5QMmRzVUxsUFRDMGh6M244a212eko4eWdocF91c0ptalJBR0k4cWRR?oc=5",
+   "published": "2026-12-10T17:00:00+00:00",
+   "title": "NTSB: Learjet Crash in Scottsdale Caused by Improper Landing Gear Maintenance"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1d6NUJlUktmdEhsdzZUMmd5bC1IajAtNm4yRnk4SUdEWnJNczR1cTQxZ2hTYmxkNGh0dGJBQzZkdWdYX3lPVEc0S0ViVjRfTDl0SnNBTHhUWnF0dmJJQ3JyTG9JRU5NTGotdWdaUk1tSVZ0ZUFXdk1qczRTLU5QMmRzVUxsUFRDMGh6M244a212eko4eWdocF91c0ptalJBR0k4cWRR?oc=5",
+  "names": [],
+  "one_line": "The NTSB reported that a Learjet crash in Scottsdale was caused by improper landing gear maintenance.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "FLYING Magazine"
+  ],
+  "title": "NTSB: Learjet Crash in Scottsdale Caused by Improper Landing Gear Maintenance",
+  "topic": "NTSB Scottsdale Learjet crash report",
+  "us": true
+ },
  "ntsb-sweden-plane-crash-report": {
   "alerted": null,
   "big_sent": false,
@@ -24900,40 +24837,6 @@
   "title": "Costa Deliziosa Stays in New York Overnight During World Cruise",
   "topic": "Oceania Cruises around the world voyage",
   "us": true
- },
- "oceanled-sport-mini-rgbw-light": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-04T09:57:49+00:00",
-  "headlines": [
-   "OceanLED makes room for colour on smaller boats"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:57:49+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/oceanled-makes-room-for-colour-on-smaller-boats/",
-   "published": "2026-12-04T07:30:43+00:00",
-   "title": "OceanLED makes room for colour on smaller boats"
-  },
-  "link": "https://marineindustrynews.co.uk/oceanled-makes-room-for-colour-on-smaller-boats/",
-  "names": [],
-  "one_line": "OceanLED launches a full-colour RGBW version of its Sport Mini underwater light for smaller boats.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:30:43+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "OceanLED makes room for colour on smaller boats",
-  "topic": "OceanLED underwater light launch",
-  "us": false
  },
  "oceanside-woman-fatal-dwi-crash": {
   "alerted": null,
@@ -27000,40 +26903,6 @@
   "topic": "Fatal electric scooter crash",
   "us": true
  },
- "pil-b-class-newbuild-christening": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-04T09:28:48+00:00",
-  "headlines": [
-   "Pacific International Lines christens 9,000TEU dual-fuel newbuild"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T09:28:48+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/boxships/pil-names-kota-berjaya-shanghai",
-   "published": "2026-12-04T09:22:21+00:00",
-   "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/boxships/pil-names-kota-berjaya-shanghai",
-  "names": [],
-  "one_line": "Pacific International Lines has christened its first 9,000TEU dual-fuel newbuild designed for the Asia-West Africa network.",
-  "recent": [
-   {
-    "published": "2026-12-04T09:22:21+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Pacific International Lines christens 9,000TEU dual-fuel newbuild",
-  "topic": "PIL dual-fuel newbuild christened",
-  "us": false
- },
  "pilbara-ports-dampier-facility": {
   "alerted": null,
   "big_sent": false,
@@ -28304,31 +28173,26 @@
   "eff": 50,
   "first_seen": "2026-12-10T10:13:09+00:00",
   "headlines": [
-   "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
    "UK Cites Fatigue in Grounding Where CO Fell Asleep on Bridge",
    "MAIB Calls for Crew-Wide Alarms Following Resolute Grounding",
    "Resolute vessel crashed into rocks off Welsh coast after chief officer fell asleep",
    "UK MAIB urges workboat watch alarm changes after grounding in Fishguard Bay",
-   "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay"
+   "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay",
+   "Huge ship crashed into rocks at Welsh coast after crew member fell asleep"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T07:42:55+00:00",
+  "last_seen": "2026-12-11T09:58:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1kxZHhablY4MjAxZDE1dDF0b1pVY1NDRi1TU0RkUExTSW1PNDBseGdFT2pFUHlxS0ZJX2FmZmZHYkRFY3R3U19uUjU0bHFKUkFjemJ3UXptdVEwU2xhaDU4NjlDWW5vV0Y3bTJGQ3FRTzc5N250WW9sVHFsTDJLUURUNlVaRVh2SzlLMlJSZDd1WHNvVnlRX216SmNjeU9jTE5VOExqR2d2bmppNExTRzJqdDFmazNXWmc?oc=5",
    "published": "2026-12-11T07:35:44+00:00",
    "title": "Alarm likely sounded for 15 minutes before Resolute grounded in Fishguard Bay"
   },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0t4V29wSGVGS0ZOck8xQmxkSnhIM1FEcDIyY0pldTg4ek9ROEE4aHpQSDhwZDlPQkhfTEpfYVk5VHNRZ0YtYkJKREdYczhfZTUzbDRyQ1ljcktCM1I2eElzcGJQWkplWFlwa0RxRE52bktJVGtsWXNjdDNtYm1leFRpMnhCNGd4Z0lRNA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OcGo1NThMWVhzem80R3JJUmpjS3NWR0Z0RU95UTJRbDlNeThzR1ZKbl9YU3FjMWR5MjN1TVk0WDQ2Z1dsUTJ6bloteDdMNjlqWWI1ekJ6STNjOWR2MmVlenFKVGJLclp2MGY0Q2VyeHRjTXZaMERiSl9n?oc=5",
   "names": [
    "Resolute"
   ],
-  "one_line": "The guard vessel Resolute crashed into rocks off the Welsh coast after the chief officer fell asleep.",
+  "one_line": "An investigation found a ship crashed into rocks off the Welsh coast after a crew member fell asleep.",
   "recent": [
-   {
-    "published": "2026-12-10T21:55:36+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
    {
     "published": "2026-12-11T04:13:46+00:00",
     "source": "Baird Maritime",
@@ -28340,7 +28204,7 @@
     "trade": false
    }
   ],
-  "score": 50,
+  "score": 60,
   "sources": [
    "UK MAIB",
    "Wisevoter",
@@ -28350,9 +28214,10 @@
    "Data Portuaria",
    "The Mirror",
    "Baird Maritime",
-   "The Pembrokeshire Herald"
+   "The Pembrokeshire Herald",
+   "Yahoo News UK"
   ],
-  "title": "Resolute vessel crashed into rocks off Welsh coast after chief officer fell asleep",
+  "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
   "topic": "Resolute guard vessel grounding report",
   "us": true
  },
@@ -29811,6 +29676,39 @@
   "title": "Family Mourns Savannah Firefighter Lost on Thanksgiving Cruise",
   "topic": "Search for missing Savannah firefighter",
   "us": true
+ },
+ "scadta-airline-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "SCADTA: The German-Colombian Airline That Landed on a River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9NSkRYVk83Q0hkV3hweWgtZHlNQnc2X1RkdU85TmlSN1Y1VXZuVlMxNVVZTllqQ2xEUW9ray1RdWRmMlVVNy1HQVJSbm84d0dyazJ2ZWduRUZpbEN4anVYbmxzM1BNSTVLdkFoVGtVQUFDdmxvM0lObk5fR1RCa003VzE3UTlMSXlFWllnenl5VHNHZ3ZhLWZsM1RKaUNTR1UxZVZn?oc=5",
+   "published": "2026-12-11T09:21:40+00:00",
+   "title": "SCADTA: The German-Colombian Airline That Landed on a River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9NSkRYVk83Q0hkV3hweWgtZHlNQnc2X1RkdU85TmlSN1Y1VXZuVlMxNVVZTllqQ2xEUW9ray1RdWRmMlVVNy1HQVJSbm84d0dyazJ2ZWduRUZpbEN4anVYbmxzM1BNSTVLdkFoVGtVQUFDdmxvM0lObk5fR1RCa003VzE3UTlMSXlFWllnenl5VHNHZ3ZhLWZsM1RKaUNTR1UxZVZn?oc=5",
+  "names": [],
+  "one_line": "A historical look at the German-Colombian airline SCADTA that landed seaplanes on rivers.",
+  "recent": [
+   {
+    "published": "2026-12-11T09:21:40+00:00",
+    "source": "MiGFlug",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MiGFlug"
+  ],
+  "title": "SCADTA: The German-Colombian Airline That Landed on a River",
+  "topic": "SCADTA airline history",
+  "us": false
  },
  "scafffloat-ce-certification": {
   "alerted": null,
@@ -34959,6 +34857,39 @@
   "topic": "Tyson Fury vs Anthony Joshua weigh-in",
   "us": false
  },
+ "uae-marine-wildlife-sightings": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "From killer whales to hundreds of stingrays: 8 remarkable marine wildlife sightings in the UAE"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRThxNUVyTl9EYVFUU1h2bGpoVzRsVzBaNVRTd25PcHJaVXJrVVB3dEo4Y21JRFBaai12dUN6QjJFWGFQbEhWNVlLQzVfRXJmUWFZXy1kWXh4dktfRThJSEQyankxSjRwTzNLZ3VVUzBwRElnR1Q5RTlwNU0zVEFXUW1sTV9zNnlGMUZvVHl0cmRObldaRkI4QlhHSDNKMkZ3cDVCWmxPeDFaSmdKSFZoT0xjUHdPMWhKQmJBMHJNSldlSVZYX1ZfYXdacVpULXdVU0FwcjgxTE5WUdIB7AFBVV95cUxPS2lVLUtBcEZlVjZNMzRTbEM1Smx0VWd1VHdtMGFlUDhwcXdCbjM2dzJnYXBvWk04TDR4cE9BVFpjMWgxbXVRcE5OZkgzc1A3U0JiSHRvVnR4WDhONkxmNmFXSXpWWTUwU1pUWUN1cy14SC01dUNsMzRZbU1SN2kwYjhrMU1RNWVCRjliREJuSkt6Um1UT0dKcTJwOHpNOUdfdlg4TS03amJubTZDbzQ4NlBlM184MzBWWmFQWFRQN1NLWFJIeV8zRkhjMFNiZXRCbF96LU96UTYtNWR4eWNDeFdMbndLQ3VGX1lGUw?oc=5",
+   "published": "2026-12-11T09:37:39+00:00",
+   "title": "From killer whales to hundreds of stingrays: 8 remarkable marine wildlife sightings in the UAE"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRThxNUVyTl9EYVFUU1h2bGpoVzRsVzBaNVRTd25PcHJaVXJrVVB3dEo4Y21JRFBaai12dUN6QjJFWGFQbEhWNVlLQzVfRXJmUWFZXy1kWXh4dktfRThJSEQyankxSjRwTzNLZ3VVUzBwRElnR1Q5RTlwNU0zVEFXUW1sTV9zNnlGMUZvVHl0cmRObldaRkI4QlhHSDNKMkZ3cDVCWmxPeDFaSmdKSFZoT0xjUHdPMWhKQmJBMHJNSldlSVZYX1ZfYXdacVpULXdVU0FwcjgxTE5WUdIB7AFBVV95cUxPS2lVLUtBcEZlVjZNMzRTbEM1Smx0VWd1VHdtMGFlUDhwcXdCbjM2dzJnYXBvWk04TDR4cE9BVFpjMWgxbXVRcE5OZkgzc1A3U0JiSHRvVnR4WDhONkxmNmFXSXpWWTUwU1pUWUN1cy14SC01dUNsMzRZbU1SN2kwYjhrMU1RNWVCRjliREJuSkt6Um1UT0dKcTJwOHpNOUdfdlg4TS03amJubTZDbzQ4NlBlM184MzBWWmFQWFRQN1NLWFJIeV8zRkhjMFNiZXRCbF96LU96UTYtNWR4eWNDeFdMbndLQ3VGX1lGUw?oc=5",
+  "names": [],
+  "one_line": "A roundup of remarkable marine wildlife sightings off the coast of the UAE.",
+  "recent": [
+   {
+    "published": "2026-12-11T09:37:39+00:00",
+    "source": "Gulf News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Gulf News"
+  ],
+  "title": "From killer whales to hundreds of stingrays: 8 remarkable marine wildlife sightings in the UAE",
+  "topic": "Marine wildlife sightings in UAE",
+  "us": false
+ },
  "uber-driver-murder-vigil": {
   "alerted": null,
   "big_sent": false,
@@ -37897,6 +37828,41 @@
   ],
   "title": "Suspect seen lighting flammable liquid trying to escape arrest in deputy bodycam video",
   "topic": "Suspect lighting flammable liquid bodycam",
+  "us": true
+ },
+ "wwe-wrestler-vehicular-homicide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T09:58:24+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-11T09:58:24+00:00",
+  "headlines": [
+   "Former WWE wrestler accused of vehicular homicide, FHP says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T09:58:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNDOVl0aHhPaXZwV3JYdEdHTzNyZERpTjZNczFwQzh1R1pONlg1SXhUaGd0RFFtRnl6OUdfZkZfUTROQW1kNlpfVDBfU21tS0g3SXkzSWJLdFhWU0dBeHU0a2M1UUl4VFgyM2o0WHhzY0R2X1dPNFZTS0x4QjVKMldLSzltN05XcGZIa1VTN1VrSlIwZFJHQ3p5LXIxYmVGVnFBT0RhQ3N1SDdEaHlfeXpjbVJaTXlYeWZVamJzWHk?oc=5",
+   "published": "2026-12-11T01:33:49+00:00",
+   "title": "Former WWE wrestler accused of vehicular homicide, FHP says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNDOVl0aHhPaXZwV3JYdEdHTzNyZERpTjZNczFwQzh1R1pONlg1SXhUaGd0RFFtRnl6OUdfZkZfUTROQW1kNlpfVDBfU21tS0g3SXkzSWJLdFhWU0dBeHU0a2M1UUl4VFgyM2o0WHhzY0R2X1dPNFZTS0x4QjVKMldLSzltN05XcGZIa1VTN1VrSlIwZFJHQ3p5LXIxYmVGVnFBT0RhQ3N1SDdEaHlfeXpjbVJaTXlYeWZVamJzWHk?oc=5",
+  "names": [],
+  "one_line": "A former WWE wrestler has been accused of vehicular homicide according to the FHP.",
+  "recent": [
+   {
+    "published": "2026-12-11T01:33:49+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Former WWE wrestler accused of vehicular homicide, FHP says",
+  "topic": "Vehicular homicide arrest",
   "us": true
  },
  "yacht-hadar-new-flex": {
