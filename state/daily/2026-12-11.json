@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1675,6 +1675,34 @@
    "score": 40,
    "story": "orca-ai-gps-spoofing-report",
    "title": "Orca AI: GPS spoofing affected 53% of monitored vessels in 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "uae-coast-oil-spill-2026",
+   "title": "Oil Spill Off UAE Coast Prompts Beach Closures, Cleanup Effort",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard to provide update on American Heritage wreck removal plan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "palawan-motorbanca-sinks-rescue",
+   "title": "Boat operator rescued after motorbanca sinks off Palawan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deep-sea-carrier-snails",
+   "title": "Why Carrier Snails Act Like Picky Seafloor Collectors",
    "us": false
   }
  ],
