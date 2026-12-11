@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -59,6 +59,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Sweden clears another shadow fleet tanker to leave"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing Ukrainian military strikes and drone threats in the Mediterranean.",
+   "title": "Drifting USVs and continuing Ukrainian attacks remain a Mediterranean threat"
+  },
+  {
+   "conf": 80,
+   "reason": "Involves shadow fleet and tanker operations adapting to wartime sanctions and geopolitical shifts.",
+   "title": "India turns to Chinese tankers"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to Iranian shipping attacks in the Gulf region.",
+   "title": "Gulf oil exports are adapting to the Iranian shipping attacks, says Goldman Sachs"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to active military conflict zones and blockades in the Sea of Azov.",
+   "title": "Sea traffic collapses in Sea of Azov"
   }
  ],
  "items": [
@@ -824,6 +844,62 @@
    "story": "groton-residence-lift-assist",
    "title": "Fire department assists with lift at Groton residence, Groton CT",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "designer-james-howe-commentary",
+   "title": "“The foreshore is the natural habitat of the human being” Viral designer James Howe nukes shark apologists",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "croatia-ancient-shipwreck-pottery",
+   "title": "Underwater archaeologists explored a wreck off Croatia; pottery and wood emerged from the 2,300-year-old ship; the finds reveal Hellenistic trade | World News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "groton-residence-lift-assist",
+   "title": "Woman, 47, suffers chest pain at High Rock Landing, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "groton-residence-lift-assist",
+   "title": "Lift assist call at residence resolved with neighbor's key, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "french-navy-narco-sub",
+   "title": "French Navy Seizes Seven Tonnes of Cocaine at Sea in the Antilles",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "french-navy-narco-sub",
+   "title": "French navy finds seven tonnes of cocaine on a fishing boat in the Atlantic",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "venezuela-cocaine-seizure-caribbean",
+   "title": "Venezuela says it seized 3.9 tonnes of suspected cocaine off La Tortuga",
+   "us": false
   }
  ],
  "morning_sent": true,
