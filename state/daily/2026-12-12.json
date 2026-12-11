@@ -1,8 +1,36 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "Replicating captured US military drone submarine involves geopolitical conflict and military technology",
+   "title": "Iran looks to replicate captured US drone sub"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "partick-arbroath-football",
+   "title": "Partick eight points clear after big win at Arbroath",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cuban-boat-smuggling-florida-bond",
+   "title": "Judge Orders Cuban Boat Operator Held Without Bond in Florida Smuggling Case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "saints-coach-kellen-moore-workout",
+   "title": "Saints Coach Kellen Moore Defends Workout of Quarterback Jalen Kitna After Backlash",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }
