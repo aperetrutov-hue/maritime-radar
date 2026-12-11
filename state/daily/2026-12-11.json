@@ -1,5 +1,5 @@
 {
- "ai_calls": 84,
+ "ai_calls": 85,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-11T14:40:37+00:00",
    "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
    "topic": "French Navy cocaine seizure"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaX0lMSWNNSkxxekFIYy14d25JZkZvUXRrVHZINjZPT2t2SWZ2bjRJMzRnTWpnX3JIZTZrNS1BN2Z2aXdWWUtYaEJoajdDdw?oc=5",
+   "story": "coast-guard-cocaine-seizure-19000",
+   "time": "2026-12-11T17:54:13+00:00",
+   "title": "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
+   "topic": "Naval cocaine seizure"
   }
  ],
  "blocked": [
@@ -238,6 +245,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ukrainian general among four dead after car bombing in Kyiv"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. military strikes alleged \"narco sub\" in Pacific Ocean, killing 2 people"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "France orders new naval cruise missile for delivery from 2030"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to the ongoing war in Ukraine, with attacks affecting Russian oil output and refining.",
+   "title": "Russia's oil output falls sharply in November, attacks push refining to post-Soviet lows"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly mentions the Iran war and Ukraine conflict impacting global oil market forecasts.",
+   "title": "World Oil Market to See Smaller Surplus in 2027"
+  },
+  {
+   "conf": 95,
+   "reason": "Supply strains directly tied to ongoing armed conflicts.",
+   "title": "IEA cuts 2027 oil market surplus projection by over a third on supply strains"
   }
  ],
  "items": [
@@ -2206,6 +2238,27 @@
    "score": 40,
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Divers continue inspecting the grounded Kairos tanker near Sozopol",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "Jeff Bezos' $500 million Koru needed three massive fuel trucks and over 26,000 gallons of diesel to leave New Zealand, a $150,000 fill-up that covers barely a day of the sailing yacht's upkeep",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
+   "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
    "us": false
   }
  ],

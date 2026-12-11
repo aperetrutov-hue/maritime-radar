@@ -317,42 +317,6 @@
   "topic": "Adirondac fire electrical source",
   "us": true
  },
- "adirondac-tour-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 2,
-  "first_seen": "2026-12-04T17:54:00+00:00",
-  "headlines": [
-   "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:54:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpodHZPSVJpYlJ4d29pNzUtSnVxZ0ZxN092b3BSeFh1aFlTWm9IZ3RNMVJPU0tsNmh6dWRNbk1XcnRpWXdwNURJRFFXeTRSZzZ3dDFnTDZNbzBkWDUyTkY1MXM3dU50RlVhREJxTHJRck1PcHN1V1pEZ3RRU3ZhNnhuVFNERnVYYUVtUkNydnljRXBJclE2YW1lQUpES0E?oc=5",
-   "published": "2026-12-04T17:46:50+00:00",
-   "title": "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmpodHZPSVJpYlJ4d29pNzUtSnVxZ0ZxN092b3BSeFh1aFlTWm9IZ3RNMVJPU0tsNmh6dWRNbk1XcnRpWXdwNURJRFFXeTRSZzZ3dDFnTDZNbzBkWDUyTkY1MXM3dU50RlVhREJxTHJRck1PcHN1V1pEZ3RRU3ZhNnhuVFNERnVYYUVtUkNydnljRXBJclE2YW1lQUpES0E?oc=5",
-  "names": [
-   "Adirondac"
-  ],
-  "one_line": "The NTSB reports that a tour boat fire on Lake George was likely electrical in origin.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:46:50+00:00",
-    "source": "Times Union",
-    "trade": false
-   }
-  ],
-  "score": 62,
-  "sources": [
-   "Times Union"
-  ],
-  "title": "NTSB: Adirondac tour boat fire on Lake George was 'likely electrical'",
-  "topic": "Adirondac tour boat fire NTSB report",
-  "us": true
- },
  "adriatic-timber-structure-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -991,48 +955,6 @@
   "topic": "american-legion-donation",
   "us": true
  },
- "american-west-retirement": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-04T11:54:10+00:00",
-  "headlines": [
-   "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
-   "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:24:58+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
-   "published": "2026-12-04T17:24:58+00:00",
-   "title": "ACL-American Cruise Lines retires American West, the ship will be scrapped in 2027"
-  },
-  "link": "https://www.cruisemapper.com/news/17014-american-cruise-lines-retires-paddlewheeler-american-west",
-  "names": [
-   "American West"
-  ],
-  "one_line": "American Cruise Lines officially retires the paddlewheeler American West after more than three decades of service.",
-  "recent": [
-   {
-    "published": "2026-12-04T11:54:10+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T17:24:58+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "ACL-American Cruise Lines retires paddlewheeler American West after 30+ years of service",
-  "topic": "American Cruise Lines retires paddlewheeler",
-  "us": true
- },
  "amplitude-energy-gas-reservoir-australia": {
   "alerted": null,
   "big_sent": false,
@@ -1328,20 +1250,21 @@
   "first_seen": "2026-12-11T14:01:51+00:00",
   "headlines": [
    "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
-   "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first"
+   "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first",
+   "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T15:48:21+00:00",
+  "last_seen": "2026-12-11T17:54:13+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986",
-   "published": "2026-12-11T13:22:01+00:00",
-   "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier"
+   "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
+   "published": "2026-12-11T16:15:52+00:00",
+   "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails"
   },
-  "link": "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986",
+  "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
   "names": [
    "Harmony Winds"
   ],
-  "one_line": "Anemoi and MOL equip bulk carrier Harmony Winds with dual wind rotor sails.",
+  "one_line": "Mitsui O.S.K. Lines took delivery of the Harmony Winds, the world's first bulk carrier combining hard sails and rotor sails.",
   "recent": [
    {
     "published": "2026-12-11T13:22:01+00:00",
@@ -1352,14 +1275,20 @@
     "published": "2026-12-11T09:41:39+00:00",
     "source": "Dry Bulk",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T16:15:52+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "MarineLink",
-   "Dry Bulk"
+   "Dry Bulk",
+   "gCaptain"
   ],
-  "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
+  "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
   "topic": "Dual wind propulsion bulk carrier",
   "us": false
  },
@@ -6928,42 +6857,6 @@
   "topic": "Chinese yard secures salvage vessel tender",
   "us": false
  },
- "chor-nikal-ke-bhaga-2-trailer": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-04T17:34:40+00:00",
-  "headlines": [
-   "Chor Nikal Ke Bhaga 2 Trailer: Yami Gautam Heist December 17, 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:34:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2dlaUhrVURvTzNxSXVpSG9LQ1RFRDRwQXNSM2xfYi1SN3UwYzNoQTdYZmk4NUpyME1Jc3pUbXBNODZnWm1SSEhSZUhPb3ZYNzZBVVRRUXZDS2tzOG1uSWo0dVlXLVpwYXc1SGt0aUJDeWRGT0tEYzhaektjWXp5U25HRlRzMUJQR0kxZjN0SGJBYVJwNU9xVUljVl9NR2w3QjB3VGdoLXRDWkhjOWc?oc=5",
-   "published": "2026-12-04T16:31:13+00:00",
-   "title": "Chor Nikal Ke Bhaga 2 Trailer: Yami Gautam Heist December 17, 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2dlaUhrVURvTzNxSXVpSG9LQ1RFRDRwQXNSM2xfYi1SN3UwYzNoQTdYZmk4NUpyME1Jc3pUbXBNODZnWm1SSEhSZUhPb3ZYNzZBVVRRUXZDS2tzOG1uSWo0dVlXLVpwYXc1SGt0aUJDeWRGT0tEYzhaektjWXp5U25HRlRzMUJQR0kxZjN0SGJBYVJwNU9xVUljVl9NR2w3QjB3VGdoLXRDWkhjOWc?oc=5",
-  "names": [
-   "Yami Gautam"
-  ],
-  "one_line": "Movie trailer released for Chor Nikal Ke Bhaga 2.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:31:13+00:00",
-    "source": "stupidDOPE",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "stupidDOPE"
-  ],
-  "title": "Chor Nikal Ke Bhaga 2 Trailer: Yami Gautam Heist December 17, 2026",
-  "topic": "movie trailer release",
-  "us": false
- },
  "christmas-cake-charity-children": {
   "alerted": null,
   "big_sent": false,
@@ -7371,30 +7264,32 @@
   "us": true
  },
  "coast-guard-cocaine-seizure-19000": {
-  "alerted": "2026-12-04T14:48:25+00:00",
+  "alerted": "2026-12-11T17:54:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T16:12:22+00:00",
+  "brk_at": "2026-12-11T17:54:13+00:00",
   "brk_score": 75,
   "eff": 87,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "Coast Guard rescues sea turtle entangled in $53M worth of cocaine",
    "Coast Guard Seizes 19,195 Pounds of Cocaine in 72-Hour Pacific Operation",
    "Coast Guard seizes more than $144M worth of cocaine in drug operation",
    "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales",
    "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific",
-   "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper"
+   "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
+   "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-11T11:36:46+00:00",
+  "last_seen": "2026-12-11T17:54:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXdIUDl0bEFxTnpJQmdmTDdtNGoxbTFaelFqeTIyci11bzQtNng5MElUMVRPbnBJU01zTGZTcUlra2ZKTmVrRE5PZHF3bVlSRkJlYjcyVk1HUkNkOUV1ZXR3SHVBMFNmU0pnb0NIMXZuTVJ2TjB2STQ0SGVxVkVER0xhY181ZFha?oc=5",
-   "published": "2026-12-11T07:31:00+00:00",
-   "title": "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific"
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaX0lMSWNNSkxxekFIYy14d25JZkZvUXRrVHZINjZPT2t2SWZ2bjRJMzRnTWpnX3JIZTZrNS1BN2Z2aXdWWUtYaEJoajdDdw?oc=5",
+   "published": "2026-12-11T15:50:05+00:00",
+   "title": "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
-  "names": [],
+  "names": [
+   "Zr.Ms. Friesland"
+  ],
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
   "recent": [
    {
@@ -7405,6 +7300,11 @@
    {
     "published": "2026-12-11T07:00:44+00:00",
     "source": "Homeland Security Today",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T15:50:05+00:00",
+    "source": "NoticiaCla",
     "trade": false
    }
   ],
@@ -7423,7 +7323,8 @@
    "nationalenquirer.com",
    "Homeland Preparedness News",
    "Puente de Mando",
-   "Homeland Security Today"
+   "Homeland Security Today",
+   "NoticiaCla"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -9918,40 +9819,6 @@
   ],
   "title": "SLO County man dies after crash between UPS truck, Honda on Cuesta Grade",
   "topic": "Cuesta Grade fatal vehicle crash",
-  "us": true
- },
- "cunard-queen-elizabeth-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-04T17:34:40+00:00",
-  "headlines": [
-   "Cunard adds 12 new cruises to Queen Elizabeth’s 2027 Mediterranean schedule"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:34:40+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17013-cunard-adds-12-new-mediterranean-voyages-queen-elizabeth",
-   "published": "2026-12-04T17:34:40+00:00",
-   "title": "Cunard adds 12 new cruises to Queen Elizabeth’s 2027 Mediterranean schedule"
-  },
-  "link": "https://www.cruisemapper.com/news/17013-cunard-adds-12-new-mediterranean-voyages-queen-elizabeth",
-  "names": [],
-  "one_line": "Cunard added twelve new cruises to the Queen Elizabeth's 2027 Mediterranean schedule.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:34:40+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Cunard adds 12 new cruises to Queen Elizabeth’s 2027 Mediterranean schedule",
-  "topic": "Cunard adds Mediterranean cruises",
   "us": true
  },
  "curtin-maritime-battery-electric-tug": {
@@ -13776,25 +13643,32 @@
    "Gabe Newell wanted to sell physical Counter-Strike knives on Steam according to ex-Valve dev",
    "Oceanco unveils crew-focused refit of Gabe Newell’s 72m Indratus",
    "Good guy Gabe Newell listened to his crew again, spending eight months removing every guest room on his 236-foot superyacht so 26 workers could get a private cinema, games room, gym, and hospital.",
-   "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift"
+   "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift",
+   "Jeff Bezos' $500 million Koru needed three massive fuel trucks and over 26,000 gallons of diesel to leave New Zealand, a $150,000 fill-up that covers barely a day of the sailing yacht's upkeep"
   ],
   "hot": "gabe-newell-leviathan-superyacht",
-  "last_seen": "2026-12-11T11:36:46+00:00",
+  "last_seen": "2026-12-11T17:54:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0Y2VEk3X2dSV2xfZGV2UGFuWlZDZExNUDlhd3JQRE1YbGZwdnhqOVZZbF9DdGRqTUZWRGdxek01ODZRcU5BRXBueWxTU0hOUnRETWdZRXo5Y1I1STFlUzJxYWdnSHF6RzVWTnlsOVVlN2NKd3Z0T2pxaEJfMmp2cFRObnIyQnBDV1ptWk1LcS02b1I5VXRVeVBtazZQcE5xa0paOA?oc=5",
-   "published": "2026-12-11T10:49:00+00:00",
-   "title": "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaG5BZHlqcEJpdFlDaFB0cHFHOW45S0NFS1RpdFNGMjhXWWVURDBEeWVzQVFmX2FjekU5QlZtNjVmSG53cXNxSDY2aVdvcWhNT3hkYW5ETUFvUzQ2UkJkUTdGSFA4MElBVlpUcHNUdVJDS3NBaWVkVFh2UlNCXzI5U2lySkp3ajRFTjJDaQ?oc=5",
+   "published": "2026-12-11T13:09:54+00:00",
+   "title": "Jeff Bezos' $500 million Koru needed three massive fuel trucks and over 26,000 gallons of diesel to leave New Zealand, a $150,000 fill-up that covers barely a day of the sailing yacht's upkeep"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05cU1ETXRFeDlNVXNsUnV4dWtONW54VzhQdEZGZnBzNm1BUlU2bkVvbFdtbW15cU4tVUlIXzJDcGxRazlBbm1CZ05NdDA1OWpuamVGVUJhRXNiZ2NYUXZZWmF5bTB4aHc5VUtycUxweGU4OWJKWnpSeHVReFcyQQ?oc=5",
   "names": [
    "Gabe Newell",
-   "Draak"
+   "Draak",
+   "Koru"
   ],
   "one_line": "Tech billionaire Gabe Newell removed guest cabins on his superyacht to build recreational facilities for his crew.",
   "recent": [
    {
     "published": "2026-12-11T10:49:00+00:00",
     "source": "Business Insider",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T13:09:54+00:00",
+    "source": "Luxurylaunches",
     "trade": false
    }
   ],
@@ -16845,40 +16719,6 @@
   "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award",
   "topic": "IMO Bravery Award",
   "us": false
- },
- "india-sinks-us-submarine-netflix": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-04T17:34:40+00:00",
-  "headlines": [
-   "India sinks US submarine in Netflix's 'Trinity'; The real INS Guldar was a landing ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:34:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZjlIeHVvTkJaTU9lTHNDREJ3TUJ6NXhJbEVKLTdJQ0h6MDBfNUtvMmU0X1VQejAyWl9nTVRDTjdSYWQ4WUVqZmpha2c4UnlEZWh2bFRfWnZmZ0I4TTR6Yloyd19hVjJMam9xeWU1MGstOWJYLXZkQUpkOEV0VzFtbHk3Qy0wckRYZnRhaEduaWFtbTRTUzB5MTU3ZlRIUVJxYVhwUjRzOGY1cHJsM0ZaMGJVNUdkMXIxOXpnQmNpME1GMlIzT1pUVlVmZEIwaXdpX2ljVmxpVldZRC1PNHFsYXd2SHlZMlFycUFRQ0tNUnpCYzhRUGfSAfYBQVVfeXFMTWY5SHh1b05CWk1PZUxzQ0RCd01CejV4SWxFSi03SUNIejAwXzVLbzJlNF9VUHowMlpfZ01UQ043UmFkOFlFamZqYWtnOFJ5RGVodmxUX1p2ZmdCOE00emJaMndfYVYyTGpvcXllNTBrLTliWC12ZEFKZDhFdFcxbWx5N0MtMHJEWGZ0YWhHbmlhbW00U1MweTE1N2ZUSFFScWFYcFI0czhmNXBybDNGWjBiVTVHZDFyMTl6Z0JjaTBNRjJSM09aVFZVZmRCMGl3aV9pY1ZsaVZXWUQtTzRxbGF3dkh5WTJRcnFBUUNLTVJ6QmM4UVBn?oc=5",
-   "published": "2026-12-04T16:24:47+00:00",
-   "title": "India sinks US submarine in Netflix's 'Trinity'; The real INS Guldar was a landing ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZjlIeHVvTkJaTU9lTHNDREJ3TUJ6NXhJbEVKLTdJQ0h6MDBfNUtvMmU0X1VQejAyWl9nTVRDTjdSYWQ4WUVqZmpha2c4UnlEZWh2bFRfWnZmZ0I4TTR6Yloyd19hVjJMam9xeWU1MGstOWJYLXZkQUpkOEV0VzFtbHk3Qy0wckRYZnRhaEduaWFtbTRTUzB5MTU3ZlRIUVJxYVhwUjRzOGY1cHJsM0ZaMGJVNUdkMXIxOXpnQmNpME1GMlIzT1pUVlVmZEIwaXdpX2ljVmxpVldZRC1PNHFsYXd2SHlZMlFycUFRQ0tNUnpCYzhRUGfSAfYBQVVfeXFMTWY5SHh1b05CWk1PZUxzQ0RCd01CejV4SWxFSi03SUNIejAwXzVLbzJlNF9VUHowMlpfZ01UQ043UmFkOFlFamZqYWtnOFJ5RGVodmxUX1p2ZmdCOE00emJaMndfYVYyTGpvcXllNTBrLTliWC12ZEFKZDhFdFcxbWx5N0MtMHJEWGZ0YWhHbmlhbW00U1MweTE1N2ZUSFFScWFYcFI0czhmNXBybDNGWjBiVTVHZDFyMTl6Z0JjaTBNRjJSM09aVFZVZmRCMGl3aV9pY1ZsaVZXWUQtTzRxbGF3dkh5WTJRcnFBUUNLTVJ6QmM4UVBn?oc=5",
-  "names": [],
-  "one_line": "An article discusses a fictional depiction of a submarine sinking in a Netflix film.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:24:47+00:00",
-    "source": "Mathrubhumi English",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Mathrubhumi English"
-  ],
-  "title": "India sinks US submarine in Netflix's 'Trinity'; The real INS Guldar was a landing ship",
-  "topic": "Netflix movie submarine fiction",
-  "us": true
  },
  "india-us-lpg-imports-growth": {
   "alerted": null,
@@ -20323,40 +20163,6 @@
   ],
   "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County",
   "topic": "School bus highway crash",
-  "us": true
- },
- "massachusetts-celebrity-sinkhole": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-04T17:24:58+00:00",
-  "headlines": [
-   "This Mass. town has a 30-foot-deep celebrity sinkhole"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:24:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmtMeFY2TlZYRlNvS0VuYWlfZTY5UnVLUFB6UW9hQk1MRkcxNUlXZHQ3dkROYXVyTDRRalBmSGZfWTRsazVQUW1sTjhRVnVwbFdXQ1llaFhoUFRtSjU2Q25uczU2U3VaaW4zbmtVX1pjUENsaTFmaWphSkJsVFNkMTBVbEZWWHJEWW1pWHlPMUI0NVUzLVJwTl81UFBCZUNJRWRDRzN4bUhhZw?oc=5",
-   "published": "2026-12-04T16:48:33+00:00",
-   "title": "This Mass. town has a 30-foot-deep celebrity sinkhole"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmtMeFY2TlZYRlNvS0VuYWlfZTY5UnVLUFB6UW9hQk1MRkcxNUlXZHQ3dkROYXVyTDRRalBmSGZfWTRsazVQUW1sTjhRVnVwbFdXQ1llaFhoUFRtSjU2Q25uczU2U3VaaW4zbmtVX1pjUENsaTFmaWphSkJsVFNkMTBVbEZWWHJEWW1pWHlPMUI0NVUzLVJwTl81UFBCZUNJRWRDRzN4bUhhZw?oc=5",
-  "names": [],
-  "one_line": "A 30-foot-deep sinkhole in a Massachusetts town is featured in a local report.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:48:33+00:00",
-    "source": "The Boston Globe",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "The Boston Globe"
-  ],
-  "title": "This Mass. town has a 30-foot-deep celebrity sinkhole",
-  "topic": "Mass. celebrity sinkhole",
   "us": true
  },
  "massachusetts-ferry-service-study": {
@@ -25030,48 +24836,6 @@
   ],
   "title": "Oceanco Refits 72-Metre Indratus as Inkfish Support Ship",
   "topic": "Oceanco refits support ship",
-  "us": false
- },
- "oceania-arietta-construction": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-04T11:15:25+00:00",
-  "headlines": [
-   "Fincantieri begins construction of Oceania Cruises’ second Sonata-class ship, Oceania Arietta",
-   "Fincantieri begins construction of second SONATA-class cruise ship, Oceania Arietta"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T17:34:40+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17012-fincantieri-begins-construction-oceania-arietta",
-   "published": "2026-12-04T17:34:40+00:00",
-   "title": "Fincantieri begins construction of second SONATA-class cruise ship, Oceania Arietta"
-  },
-  "link": "https://www.cruisemapper.com/news/17012-fincantieri-begins-construction-oceania-arietta",
-  "names": [
-   "Oceania Arietta"
-  ],
-  "one_line": "Fincantieri has begun construction on Oceania Cruises' second Sonata-class ship, the Oceania Arietta.",
-  "recent": [
-   {
-    "published": "2026-12-04T11:15:25+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T17:34:40+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Fincantieri begins construction of Oceania Cruises’ second Sonata-class ship, Oceania Arietta",
-  "topic": "Oceania Arietta construction",
   "us": false
  },
  "oceania-cruises-around-the-world-voyage": {
