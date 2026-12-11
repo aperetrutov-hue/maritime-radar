@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -166,6 +166,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tanker Operators Avoid Hormuz Routes as Iran Escalates Attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on tankers in the Persian Gulf tied to regional conflict",
+   "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says"
+  },
+  {
+   "conf": 100,
+   "reason": "Military seizure of a US drone/submersible by Iran",
+   "title": "Iran’s Military Claims Capture of Third U.S. Submersible"
   }
  ],
  "items": [
@@ -1512,6 +1522,97 @@
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "travel-trends-2027",
+   "title": "7 trends shaping travel in 2027, according to travel experts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "orsted-long-island-wind",
+   "title": "Ship Owner Seeks $48.7M Unpaid NY Wind Farm Invoices",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "chao-phraya-river-ferry-death",
+   "title": "A man found dead in Chao Phraya River after fall at ferry pier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ocracoke-hatteras-dredging",
+   "title": "Dredging Underway to Restore Hatteras-Ocracoke Ferry Service After Nearly Two Weeks Out",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "marella-explorer-drydock",
+   "title": "Marella Explorer Completes Drydock Ahead of Winter Season",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "celebrity-cruises-excursion-death",
+   "title": "Florida Woman Dies During Tubing Excursion on Caribbean Cruise Vacation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-el-nino-2027",
+   "title": "El Niño Puts Global Shipping at Risk Through 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "celebrity-equinox-antarctica",
+   "title": "Celebrity Equinox Kicks Off Season in South America and Antarctica",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "holland-america-zuiderdam-cafe",
+   "title": "Holland America Brings Largest Grand Dutch Cafe at Sea to Zuiderdam",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "progreso-half-million-cruisers",
+   "title": "Carnival Celebrates Progreso’s Tourism Milestone",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "dix-hills-tanker-truck-crash",
+   "title": "Dix Hills tanker truck crash spills fuel near LIE",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "seema-sajdeh-yohan-sohail-khan",
+   "title": "Seema Sajdeh reveals why son Yohan left her home to live with Sohail Khan: 'I was a wreck'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "bhola-coast-guard-fertilizer-seizure",
+   "title": "Coast Guard Seizes 14,250 kg Myanmar-Bound Fertilizer in Bhola",
+   "us": false
   }
  ],
  "morning_sent": true,

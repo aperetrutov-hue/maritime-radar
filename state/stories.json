@@ -2905,6 +2905,41 @@
   "topic": "Best sci-fi ship discussion",
   "us": false
  },
+ "bhola-coast-guard-fertilizer-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T12:15:16+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "Coast Guard Seizes 14,250 kg Myanmar-Bound Fertilizer in Bhola"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45cjlla2xVekRjWk4xUjFPcWVPN3BMRmthUnNiZFJPT0V2Ry0zT1NWRVp4LTdhQThXSldZOUlma2M1S2hEdG9SeURMd3d4alpXQVhEaVowS0VxLVVzeWc?oc=5",
+   "published": "2026-12-11T11:26:41+00:00",
+   "title": "Coast Guard Seizes 14,250 kg Myanmar-Bound Fertilizer in Bhola"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45cjlla2xVekRjWk4xUjFPcWVPN3BMRmthUnNiZFJPT0V2Ry0zT1NWRVp4LTdhQThXSldZOUlma2M1S2hEdG9SeURMd3d4alpXQVhEaVowS0VxLVVzeWc?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard seized over 14,000 kilograms of Myanmar-bound fertilizer in Bhola.",
+  "recent": [
+   {
+    "published": "2026-12-11T11:26:41+00:00",
+    "source": "www.businesstimes-bd.com",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "www.businesstimes-bd.com"
+  ],
+  "title": "Coast Guard Seizes 14,250 kg Myanmar-Bound Fertilizer in Bhola",
+  "topic": "Coast Guard fertilizer seizure",
+  "us": false
+ },
  "bihar-son-river-boat-capsizing": {
   "alerted": null,
   "big_sent": false,
@@ -5808,24 +5843,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-10T23:58:29+00:00",
+  "brk_at": "2026-12-11T12:15:16+00:00",
   "brk_score": 58,
   "eff": 58,
   "first_seen": "2026-12-10T01:40:18+00:00",
   "headlines": [
-   "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean",
    "Cruise Passenger Dies After Falling into River During Tubing Excursion on Caribbean Island",
    "Caribbean cruise excursion turns deadly after Florida woman falls into river",
    "Florida cruise ship passenger suddenly dies while on tubing excursion in Caribbean",
    "Florida cruise ship passenger suddenly dies during Caribbean excursion",
-   "Passenger dies during excursion aboard Southampton cruise ship"
+   "Passenger dies during excursion aboard Southampton cruise ship",
+   "Florida Woman Dies During Tubing Excursion on Caribbean Cruise Vacation"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzdyQlRqWmlqVnhaTV9mVWNpWEp1X3J1Z0dkbERKeFh4SVNkcm9wVFBSazNZQlU4cnpDdW5MZzZYcFVkdGt3Y2ZZSkxGbTJHSXJRdm5pNUlYaXpXd283TWhOMF9zMGRDLW8wQ0JZdDlhY0Y1NTN0RWlqV0xuNVdZZDBtenpKVDRfQXdiVGhtR01lM0E?oc=5",
-   "published": "2026-12-11T09:59:44+00:00",
-   "title": "Passenger dies during excursion aboard Southampton cruise ship"
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCOWpaOXhkdFFabFZLNHNGMjEzdHVQVmN3TnN5LWlRVlZYcG12a0FOV3M3dVpXRExmbmpsYjI4MG9zUUIxS24wNzhhMXZCdUJUeWdnZlR6bFlYZzZUVFY2WWxSYTREUV9Ra1BLc3RCSEtmSzJaV2trNzFGSQ?oc=5",
+   "published": "2026-12-11T12:00:00+00:00",
+   "title": "Florida Woman Dies During Tubing Excursion on Caribbean Cruise Vacation"
   },
   "link": "https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/",
   "names": [],
@@ -5835,6 +5870,11 @@
     "published": "2026-12-11T09:59:44+00:00",
     "source": "Daily Echo",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T12:00:00+00:00",
+    "source": "Wide Open Country",
+    "trade": false
    }
   ],
   "score": 58,
@@ -5843,7 +5883,8 @@
    "People.com",
    "AOL.com",
    "Daily Mail",
-   "Daily Echo"
+   "Daily Echo",
+   "Wide Open Country"
   ],
   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
   "topic": "Celebrity Cruises excursion fatality",
@@ -5883,6 +5924,41 @@
   ],
   "title": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour",
   "topic": "Celebrity Eclipse passenger death in Dominica",
+  "us": true
+ },
+ "celebrity-equinox-antarctica": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "Celebrity Equinox Kicks Off Season in South America and Antarctica"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/celebrity-equinox-kicks-off-season-in-south-america-and-antarctica/",
+   "published": "2026-12-11T12:00:38+00:00",
+   "title": "Celebrity Equinox Kicks Off Season in South America and Antarctica"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/celebrity-equinox-kicks-off-season-in-south-america-and-antarctica/",
+  "names": [
+   "Celebrity Equinox"
+  ],
+  "one_line": "The Celebrity Equinox has arrived in Argentina to begin its Antarctica and South America cruise season.",
+  "recent": [
+   {
+    "published": "2026-12-11T12:00:38+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Celebrity Equinox Kicks Off Season in South America and Antarctica",
+  "topic": "Celebrity Equinox South America season",
   "us": true
  },
  "celebrity-river-cruises-onboard-experiences": {
@@ -6014,6 +6090,41 @@
   ],
   "title": "One held, Tk 2.56cr smuggled betel nuts seized in Chandpur",
   "topic": "Smuggled betel nuts seized in Chandpur",
+  "us": false
+ },
+ "chao-phraya-river-ferry-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T12:15:16+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "A man found dead in Chao Phraya River after fall at ferry pier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3FRQ3J6UzdmbkRlUWlxV0dnQkJiM081ekN5ZGhMRjZQNG9GRTdIVW00emtfZ0J6RkR5NUJsTGItajZJdWtfTHBoLU9tUTFwbGNvNzhLMWhBTVJPcGJMc21oUV9NVF82cXFmNzdWdlF0Tm1hWWNuaFlGdk5GNExuTVVWTmo5MWJkcUNjT0J1VGJyM1E4V0dmb3V2cXoxVDhWTUVlcVBOalF2RHIxUm040gG0AUFVX3lxTE5DYkRLSkNsZWFKV3ZLMTdLUnZKQmVJc3djTlBuZ0Q2eXpDVGhiTnJ2RXpJSVdPRlplMThEOVdreTQyVms3YW1ZX2ZORXhlT3pjZ3JOQllfRlBGMzRkdTFsMVFmNW1iaEx6VGV5VGx0aHFnVG53LTQwRkdyOWh6ZWZkeWc5MzNpLVZMakttZC1mQlk4TGVKMEVJdTVBRFlvNzFCcW5wTF9uTG15SjdoWmM4bmhKcw?oc=5",
+   "published": "2026-12-11T10:29:01+00:00",
+   "title": "A man found dead in Chao Phraya River after fall at ferry pier"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3FRQ3J6UzdmbkRlUWlxV0dnQkJiM081ekN5ZGhMRjZQNG9GRTdIVW00emtfZ0J6RkR5NUJsTGItajZJdWtfTHBoLU9tUTFwbGNvNzhLMWhBTVJPcGJMc21oUV9NVF82cXFmNzdWdlF0Tm1hWWNuaFlGdk5GNExuTVVWTmo5MWJkcUNjT0J1VGJyM1E4V0dmb3V2cXoxVDhWTUVlcVBOalF2RHIxUm040gG0AUFVX3lxTE5DYkRLSkNsZWFKV3ZLMTdLUnZKQmVJc3djTlBuZ0Q2eXpDVGhiTnJ2RXpJSVdPRlplMThEOVdreTQyVms3YW1ZX2ZORXhlT3pjZ3JOQllfRlBGMzRkdTFsMVFmNW1iaEx6VGV5VGx0aHFnVG53LTQwRkdyOWh6ZWZkeWc5MzNpLVZMakttZC1mQlk4TGVKMEVJdTVBRFlvNzFCcW5wTF9uTG15SjdoWmM4bmhKcw?oc=5",
+  "names": [],
+  "one_line": "A man was found dead in the Chao Phraya River after falling at a ferry pier.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:29:01+00:00",
+    "source": "Khaosod English",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Khaosod English"
+  ],
+  "title": "A man found dead in Chao Phraya River after fall at ferry pier",
+  "topic": "Ferry pier fall fatality",
   "us": false
  },
  "charter-boat-capsizes-south-coast": {
@@ -10757,55 +10868,35 @@
   "eff": 25,
   "first_seen": "2026-12-10T11:49:59+00:00",
   "headlines": [
-   "Crash involving tanker truck causes fuel spill in Dix Hills",
    "Fuel Tanker Overturns In Dix Hills Crash, Shutting Down LIE Exit, Commack Road: Police",
    "More than 1,000 gallons of fuel spill after tanker overturns in Dix Hills",
    "Diesel fuel spills onto Long Island road after tanker truck crashes",
    "Fuel Tanker Upended In Collision With 18-Wheeler In Dix Hills, Spilling Hundreds Of Gallons",
-   "More than 750 gallons of diesel fuel spill after tanker overturns in Dix Hills"
+   "More than 750 gallons of diesel fuel spill after tanker overturns in Dix Hills",
+   "Dix Hills tanker truck crash spills fuel near LIE"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T03:12:10+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzhESllOSjU2UG5oVkg5eTlLREFLS05yaEo2S1JQcUh4MHNtOUtLbm1lTWRoLVJRRGk5ZE9fZko2eGJaMVVfSFB0b3BjeURCVVhNQlBOcXlYbnVFaUNnYWhGVGlYb1ZfcThhNzF1LXNNTUtWT1o3N3VxMU9CenNUUGk1ZzBqdEJ5cWtOcnh0OFd0cmxKc1FGaXQ4OE5jX2NrQlIyOTJkdllmRWpKRG9tUDRFUm1JWGd2QkRPQWxKLVNmZlZkbVFNRkFhakdEWDFweHc?oc=5",
    "published": "2026-12-10T23:25:27+00:00",
    "title": "More than 750 gallons of diesel fuel spill after tanker overturns in Dix Hills"
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3lPNzJCZmZ5NlVKdTlQNHRNYWNIZnF0Q3U5Vkhfb1hLNk40OXVCeTdnRmNkRlE4SVpHTEtEVTFCdHlDYm9FcGFEQWdUamFMR1cxd2RTWXF3cW13dFduR2JqUDlWZ1ZmOTEzcWMwa1NfZVd1WU11NDY3SEFrRS1nUWdZNUI4LVNJckdMNnZfekVYYVk?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wekVXYlJ3WnhNeS12R2c4SXJLLWVGYVJzdEdsSUQ3cG8xcDdxUDZ2ZFZCWVhFT3pDbk1rUzNtNTVoSVptdzZGdkZwamVOZnM?oc=5",
   "names": [],
-  "one_line": "A fuel tanker upends in a collision with an 18-wheeler in Dix Hills, spilling hundreds of gallons of fuel.",
-  "recent": [
-   {
-    "published": "2026-12-10T15:59:31+00:00",
-    "source": "Patch",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T17:34:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T22:09:32+00:00",
-    "source": "DailyVoice.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T23:25:27+00:00",
-    "source": "News12 | Long Island",
-    "trade": false
-   }
-  ],
-  "score": 25,
+  "one_line": "A tanker truck crash spilled fuel near the Long Island Expressway in Dix Hills.",
+  "recent": [],
+  "score": 35,
   "sources": [
    "Newsday",
    "Patch",
    "NewsBreak: Local News & Alerts",
    "CBS News",
    "DailyVoice.com",
-   "News12 | Long Island"
+   "News12 | Long Island",
+   "ABC7 New York"
   ],
-  "title": "Fuel Tanker Upended In Collision With 18-Wheeler In Dix Hills, Spilling Hundreds Of Gallons",
+  "title": "Dix Hills tanker truck crash spills fuel near LIE",
   "topic": "Tanker truck crash Dix Hills",
   "us": true
  },
@@ -16213,6 +16304,41 @@
   "topic": "Hokkaido tour boat sinking debate",
   "us": false
  },
+ "holland-america-zuiderdam-cafe": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "Holland America Brings Largest Grand Dutch Cafe at Sea to Zuiderdam"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/holland-america-brings-largest-grand-dutch-cafe-at-sea-to-zuiderdam/",
+   "published": "2026-12-11T12:00:21+00:00",
+   "title": "Holland America Brings Largest Grand Dutch Cafe at Sea to Zuiderdam"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/holland-america-brings-largest-grand-dutch-cafe-at-sea-to-zuiderdam/",
+  "names": [
+   "Zuiderdam"
+  ],
+  "one_line": "Holland America Line is bringing the largest Grand Dutch Cafe at sea to the cruise ship Zuiderdam.",
+  "recent": [
+   {
+    "published": "2026-12-11T12:00:21+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Holland America Brings Largest Grand Dutch Cafe at Sea to Zuiderdam",
+  "topic": "Zuiderdam Grand Dutch Cafe",
+  "us": true
+ },
  "holland-america-zuiderdam-drydock-expansion": {
   "alerted": null,
   "big_sent": false,
@@ -18625,40 +18751,6 @@
   "topic": "Truck plunges into KZN river",
   "us": false
  },
- "lagos-gas-tanker-explosion-misinformation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-04T12:13:30+00:00",
-  "headlines": [
-   "A video of a gas tanker explosion in Lagos, Nigeria, is falsely shared as an explosion outside the Pakistan Navy's training centre in Karachi"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T12:13:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekFNR0VyZTFZSlB4UGJqakc2dVNYb1FybUdTX1RJa2VNRWZPRm1IN1JNR1Z1LW5CaVA3NEZkS0hCeVJnSHVRVDlGRGd0cVhCLTBDSWdkNFExb1F5UmR4UGlGSUc3cERsWW9teGZNLVJ4M2hRTjdkWW01OVF1OU84Ym9DaUFhM1g2TV81OU5YQzdRVmd3cmpFY3lrSUxkb0xWSDU3d2dqUEZMY3JfSHVGbTdGa3plVmhyV1RCR05XWVNrU0xqbmc2LUIxZEpGRWlnNEhCYlBuS0xGNmk3OWRhOGVBenQyd0REV08tSXNB?oc=5",
-   "published": "2026-12-04T07:46:49+00:00",
-   "title": "A video of a gas tanker explosion in Lagos, Nigeria, is falsely shared as an explosion outside the Pakistan Navy's training centre in Karachi"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekFNR0VyZTFZSlB4UGJqakc2dVNYb1FybUdTX1RJa2VNRWZPRm1IN1JNR1Z1LW5CaVA3NEZkS0hCeVJnSHVRVDlGRGd0cVhCLTBDSWdkNFExb1F5UmR4UGlGSUc3cERsWW9teGZNLVJ4M2hRTjdkWW01OVF1OU84Ym9DaUFhM1g2TV81OU5YQzdRVmd3cmpFY3lrSUxkb0xWSDU3d2dqUEZMY3JfSHVGbTdGa3plVmhyV1RCR05XWVNrU0xqbmc2LUIxZEpGRWlnNEhCYlBuS0xGNmk3OWRhOGVBenQyd0REV08tSXNB?oc=5",
-  "names": [],
-  "one_line": "A video of a gas tanker explosion in Lagos is falsely shared as an explosion in Pakistan.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:46:49+00:00",
-    "source": "FACTLY",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "FACTLY"
-  ],
-  "title": "A video of a gas tanker explosion in Lagos, Nigeria, is falsely shared as an explosion outside the Pakistan Navy's training centre in Karachi",
-  "topic": "Tanker explosion video misidentified",
-  "us": false
- },
  "lake-george-boat-fire-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -20147,6 +20239,41 @@
   ],
   "title": "Marella Reveals New Festive Celebrations for 2026",
   "topic": "Marella Cruises 2026 festive celebrations",
+  "us": false
+ },
+ "marella-explorer-drydock": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "Marella Explorer Completes Drydock Ahead of Winter Season"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/marella-explorer-completes-drydock-ahead-of-winter-season/",
+   "published": "2026-12-11T11:54:18+00:00",
+   "title": "Marella Explorer Completes Drydock Ahead of Winter Season"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/marella-explorer-completes-drydock-ahead-of-winter-season/",
+  "names": [
+   "Marella Explorer"
+  ],
+  "one_line": "The cruise ship Marella Explorer has completed a routine drydock ahead of its winter season.",
+  "recent": [
+   {
+    "published": "2026-12-11T11:54:18+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Marella Explorer Completes Drydock Ahead of Winter Season",
+  "topic": "Marella Explorer drydock maintenance",
   "us": false
  },
  "margaritaville-liner-belfast-refit": {
@@ -25148,23 +25275,31 @@
   "first_seen": "2026-12-10T22:20:42+00:00",
   "headlines": [
    "NCDOT to begin dredging to resume Ocracoke-Hatteras ferry service",
-   "Dredging underway in Sloop Channel to restore Hatteras-Ocracoke ferry service"
+   "Dredging underway in Sloop Channel to restore Hatteras-Ocracoke ferry service",
+   "Dredging Underway to Restore Hatteras-Ocracoke Ferry Service After Nearly Two Weeks Out"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T01:25:36+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeTJEUzBQR1gxazg4SnFrZmkzbHNQV01uU2tHYUpKbmZQVDN4eUIzQUpoZUlsNF9uT194bFdpandjSFFxWnNQb3puQkdkQ3h6SEpQdzdpTDg2VnNSVnpUVTdLNHo2dU1HZEZhMGMtbDY5d0paVm1hNnVTOXoyY2dQNzVtLXpnNmhRcmg2QTZpRzNVamF3VVdwN0xWZkhXOXFEUnR0OUpuSjllOXNIamVHMFRmV1Uza09lQzJjTHZjOU0?oc=5",
-   "published": "2026-12-10T12:29:09+00:00",
-   "title": "Dredging underway in Sloop Channel to restore Hatteras-Ocracoke ferry service"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFAyR3ZKR3VqMGJhcDhGdk5ZU1ppZEJGdVdZb1MtNlJleHU1Wl9fZGtjM1VURElVRy1jLTlyRF93VENxNjBjbFltMDctd2hfelNCLTlGRjB3MHNyM01ObTh2TFJ4bS1BQVJ0QWlwNHZPN0ZlWnlBTnJWZ3NHS01kZnNLVWUyY2NrOFE?oc=5",
+   "published": "2026-12-11T11:46:00+00:00",
+   "title": "Dredging Underway to Restore Hatteras-Ocracoke Ferry Service After Nearly Two Weeks Out"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm43NkRFdUpXRU5YZkJmWnhwN3ZMZk5zYjJCNHZ1cndOV1o4RkU3MWdqMTZnWlJPZVpJRU9jTDVtUldNckJXZmxBNV9kUXJZc0gyaHJLTUVEUmJpbTZleTBZeXRKQmlJOXZWR3l3aDY1ZVMxT0hSLUhJU0JHQ2cwcUtMU1FQRjQtdXpES3VZRTFBWEk?oc=5",
   "names": [],
   "one_line": "NCDOT begins dredging operations to resume Ocracoke-Hatteras ferry service.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-11T11:46:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
   "score": 25,
   "sources": [
    "DredgeWire",
-   "Island Free Press"
+   "Island Free Press",
+   "Wisevoter"
   ],
   "title": "NCDOT to begin dredging to resume Ocracoke-Hatteras ferry service",
   "topic": "Ocracoke Hatteras ferry dredging",
@@ -25784,10 +25919,11 @@
   "breaking": false,
   "first_seen": "2026-12-11T11:05:09+00:00",
   "headlines": [
-   "First power flows from Orsted's Long Island offshore wind project"
+   "First power flows from Orsted's Long Island offshore wind project",
+   "Ship Owner Seeks $48.7M Unpaid NY Wind Farm Invoices"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/first-power-flows-from-orsteds-long-island-offshore-wind-project",
    "published": "2026-12-11T10:17:02+00:00",
@@ -25801,11 +25937,17 @@
     "published": "2026-12-11T10:17:02+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-11T02:41:00+00:00",
+    "source": "Law360",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "Law360"
   ],
   "title": "First power flows from Orsted's Long Island offshore wind project",
   "topic": "Long Island offshore wind power",
@@ -26148,14 +26290,15 @@
    "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
    "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
    "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
-   "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027"
+   "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
+   "El Niño Puts Global Shipping at Risk Through 2027"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T05:27:36+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
-   "published": "2026-12-11T05:10:17+00:00",
-   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdFFLcXZFWmw0MUZzNl95WEp4b1FLSzc3dlk5TGJlTU1nd3U1RDBCRG0wOFhGZTBjZEY1XzBZNTRObUl2b25IaGpQQ1VOTVg0SHpfRkhYTjhXRXlFeUhJdzJodGp1X1pVdE9KZXk0Uk5KLTJ1TG5fRXRWZXYyeXREQWlqZHFha1o1?oc=5",
+   "published": "2026-12-11T11:57:11+00:00",
+   "title": "El Niño Puts Global Shipping at Risk Through 2027"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
   "names": [],
@@ -26165,6 +26308,11 @@
     "published": "2026-12-11T05:10:17+00:00",
     "source": "Ships & Ports",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T11:57:11+00:00",
+    "source": "Global Trade Magazine",
+    "trade": false
    }
   ],
   "score": 30,
@@ -26172,7 +26320,8 @@
    "safety4sea",
    "Smart Water Magazine",
    "gCaptain",
-   "Ships & Ports"
+   "Ships & Ports",
+   "Global Trade Magazine"
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
@@ -27942,30 +28091,39 @@
   "eff": 25,
   "first_seen": "2026-12-11T04:00:28+00:00",
   "headlines": [
-   "Progreso hits half million cruisers in a year for the first time"
+   "Progreso hits half million cruisers in a year for the first time",
+   "Carnival Celebrates Progreso’s Tourism Milestone"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T04:00:28+00:00",
+  "last_seen": "2026-12-11T12:15:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGxEby1WZzdFdFJQQlZzSmpocS1GRlNvaXhPM09fOEZHdThrYjFFX0hQTDJ6X1laT19FZC0yeXRJWXFGak92OGRwVnpfYko2enExdlBoYl9DaVNwRlBmZ2xrN3dGZXlhNUFlV1UwQ2VzYUxCRC1rWmJqT3lBcjJseWhBWHFSa2x1X2k3b0RscVZrdlBCQktQV1JITFBCTE5NbTI5OWR4Zm9haTVZUlpabjIxM3doQQ?oc=5",
-   "published": "2026-12-11T03:18:07+00:00",
-   "title": "Progreso hits half million cruisers in a year for the first time"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-celebrates-progresos-tourism-milestone/",
+   "published": "2026-12-11T11:56:52+00:00",
+   "title": "Carnival Celebrates Progreso’s Tourism Milestone"
   },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGxEby1WZzdFdFJQQlZzSmpocS1GRlNvaXhPM09fOEZHdThrYjFFX0hQTDJ6X1laT19FZC0yeXRJWXFGak92OGRwVnpfYko2enExdlBoYl9DaVNwRlBmZ2xrN3dGZXlhNUFlV1UwQ2VzYUxCRC1rWmJqT3lBcjJseWhBWHFSa2x1X2k3b0RscVZrdlBCQktQV1JITFBCTE5NbTI5OWR4Zm9haTVZUlpabjIxM3doQQ?oc=5",
-  "names": [],
-  "one_line": "Progreso hits half a million cruise passengers in a year for the first time.",
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-celebrates-progresos-tourism-milestone/",
+  "names": [
+   "Carnival Valor"
+  ],
+  "one_line": "Carnival Cruise Line celebrated Progreso welcoming its 500,000th cruise passenger in a single year.",
   "recent": [
    {
     "published": "2026-12-11T03:18:07+00:00",
     "source": "Seatrade Cruise News",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T11:56:52+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
-   "Seatrade Cruise News"
+   "Seatrade Cruise News",
+   "Cruise Industry News"
   ],
-  "title": "Progreso hits half million cruisers in a year for the first time",
+  "title": "Carnival Celebrates Progreso’s Tourism Milestone",
   "topic": "Progreso cruise passenger milestone",
   "us": true
  },
@@ -30204,6 +30362,39 @@
   "title": "Seattle Parks Crew Relocates Driftwood at Don Armeni Boat Ramp as High Tides Reach 12 Feet",
   "topic": "Seattle driftwood relocation",
   "us": true
+ },
+ "seema-sajdeh-yohan-sohail-khan": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "Seema Sajdeh reveals why son Yohan left her home to live with Sohail Khan: 'I was a wreck'"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYWNDTWZlTmJmbjVaVlZpRkVTSV9aaUNvT19fWnB4QXVmVmJuZWd6QnZkdlJhU2VjbmduUkNYazk0Z3JJQThYa1djeUFXWVd2bnptVW5iWnAwYi1jT1R6bUpId2Qyc3pheGY3TnNTbndDTXRGaUVwenc3eS1TRmtsMjI1dm1NaWRKcXNFVWhIMVRsZG9Ob1BSdEJRVzdwdW9KQ0JlOS1VOTRUbkpwMUZUV2NZeVpHR2d0dWZiQjAydGtKSHZwd0FKOTZyS1QzMVlaa0HSAdIBQVVfeXFMTWFjQ01mZU5iZm41WlZWaUZFU0lfWmlDb09fX1pweEF1ZlZibmVnekJ2ZHZSYVNlY25nblJDWGs5NGdySUE4WGtXY3lBV1lXdm56bVVuYlpwMGItY09Uem1KSHdkMnN6YXhmN05zU253Q010RmlFcHp3N3ktU0ZrbDIyNXZtTWlkSnFzRVVoSDFUbGRvTm9QUnRCUVc3cHVvSkNCZTktVTk0VG5KcDFGVFdjWXlaR0dndHVmYkIwMnRrSkh2cHdBSjk2cktUMzFZWmtB?oc=5",
+   "published": "2026-12-11T10:54:56+00:00",
+   "title": "Seema Sajdeh reveals why son Yohan left her home to live with Sohail Khan: 'I was a wreck'"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYWNDTWZlTmJmbjVaVlZpRkVTSV9aaUNvT19fWnB4QXVmVmJuZWd6QnZkdlJhU2VjbmduUkNYazk0Z3JJQThYa1djeUFXWVd2bnptVW5iWnAwYi1jT1R6bUpId2Qyc3pheGY3TnNTbndDTXRGaUVwenc3eS1TRmtsMjI1dm1NaWRKcXNFVWhIMVRsZG9Ob1BSdEJRVzdwdW9KQ0JlOS1VOTRUbkpwMUZUV2NZeVpHR2d0dWZiQjAydGtKSHZwd0FKOTZyS1QzMVlaa0HSAdIBQVVfeXFMTWFjQ01mZU5iZm41WlZWaUZFU0lfWmlDb09fX1pweEF1ZlZibmVnekJ2ZHZSYVNlY25nblJDWGs5NGdySUE4WGtXY3lBV1lXdm56bVVuYlpwMGItY09Uem1KSHdkMnN6YXhmN05zU253Q010RmlFcHp3N3ktU0ZrbDIyNXZtTWlkSnFzRVVoSDFUbGRvTm9QUnRCUVc3cHVvSkNCZTktVTk0VG5KcDFGVFdjWXlaR0dndHVmYkIwMnRrSkh2cHdBSjk2cktUMzFZWmtB?oc=5",
+  "names": [],
+  "one_line": "Seema Sajdeh revealed details about her son moving out to live with Sohail Khan.",
+  "recent": [
+   {
+    "published": "2026-12-11T10:54:56+00:00",
+    "source": "India.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "India.com"
+  ],
+  "title": "Seema Sajdeh reveals why son Yohan left her home to live with Sohail Khan: 'I was a wreck'",
+  "topic": "Celebrity family living arrangement",
+  "us": false
  },
  "sellafield-floating-platform-retrievals": {
   "alerted": null,
@@ -34583,6 +34774,33 @@
   "title": "Transnet Declares Force Majeure in South Africa Following Cyberattack on Its Terminals",
   "topic": "Transnet cyber incident recovery",
   "us": false
+ },
+ "travel-trends-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T12:15:16+00:00",
+  "headlines": [
+   "7 trends shaping travel in 2027, according to travel experts"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T12:15:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWVZQUVsUzhsdmZyLXVZeVBwUU9KemNiYUx2b0JVNHp6b3d6aGh2eGdXUE9JelRTb3dCdjB3d2lHV21Zc0c5VUhqa2szWWx1Z1FEYk1yMFg3bzFQbTRsdWxDdmxNN1NCUW5Ub0V2b0tLVkctMy1jUjlLblZTakh3ekVXX0hsR2NJZkt1Wnl6Ymp0STJEanM2aExvMlpZX0F0THdkWg?oc=5",
+   "published": "2026-12-10T12:15:12+00:00",
+   "title": "7 trends shaping travel in 2027, according to travel experts"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWVZQUVsUzhsdmZyLXVZeVBwUU9KemNiYUx2b0JVNHp6b3d6aGh2eGdXUE9JelRTb3dCdjB3d2lHV21Zc0c5VUhqa2szWWx1Z1FEYk1yMFg3bzFQbTRsdWxDdmxNN1NCUW5Ub0V2b0tLVkctMy1jUjlLblZTakh3ekVXX0hsR2NJZkt1Wnl6Ymp0STJEanM2aExvMlpZX0F0THdkWg?oc=5",
+  "names": [],
+  "one_line": "A news report outlines travel trends shaping the industry in 2027.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "East Bay Times"
+  ],
+  "title": "7 trends shaping travel in 2027, according to travel experts",
+  "topic": "Travel trends for 2027",
+  "us": true
  },
  "tribeca-apartment-fire": {
   "alerted": null,
