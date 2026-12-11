@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -44,6 +44,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US steps up push for shipowners to transit Hormuz despite Iranian attacks"
+  },
+  {
+   "conf": 95,
+   "reason": "Military drone seizure by Iran",
+   "title": "Iran Claims Capture Of Second US Army REMUS 600 Underwater Drone, Says It Obtained Sensitive Navigation &"
   }
  ],
  "items": [
@@ -725,6 +730,55 @@
    "story": "french-navy-narco-sub",
    "title": "French navy thwarts attempt to smuggle seven tons of cocaine in Atlantic",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "American Heritage Hit by Tanker While Docked in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "killer-whales-khor-fakkan",
+   "title": "Emirati spots five killer whales near fishing boat off Khor Fakkan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "7e0710274e86",
+   "title": "When Your Family Outgrows the Yacht: Rich and Tami Frain",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cde63bb42548",
+   "title": "Life extension work completed on Royal Canadian Navy frigate Toronto",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "3 people identified in deadly capsized boat accident in San Francisco",
+   "us": true
   }
  ],
  "morning_sent": false,

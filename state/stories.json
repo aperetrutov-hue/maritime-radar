@@ -33,6 +33,42 @@
   "topic": "1971 Karachi Port attack history",
   "us": false
  },
+ "7e0710274e86": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T05:27:36+00:00",
+  "headlines": [
+   "When Your Family Outgrows the Yacht: Rich and Tami Frain"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T05:27:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUFFrajlkdEc2RG9VdzV3a0lMeVRISFlxYmotbE10YjJOVXFnNHRaRlI0bXZGYk1xeW9DMVM4YlRjR2RHNWNKX0UwSl9DZS1VdVJ3bC01aWNKdVpxTE1CMTdiQlRGdXcxcWhCXzVnQUY4SVlGYjRqUmZLY2pBLXFma2tQaGVzcENKV2ZPYnF5SlFqMUZk?oc=5",
+   "published": "2026-12-11T05:06:34+00:00",
+   "title": "When Your Family Outgrows the Yacht: Rich and Tami Frain"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUFFrajlkdEc2RG9VdzV3a0lMeVRISFlxYmotbE10YjJOVXFnNHRaRlI0bXZGYk1xeW9DMVM4YlRjR2RHNWNKX0UwSl9DZS1VdVJ3bC01aWNKdVpxTE1CMTdiQlRGdXcxcWhCXzVnQUY4SVlGYjRqUmZLY2pBLXFma2tQaGVzcENKV2ZPYnF5SlFqMUZk?oc=5",
+  "names": [
+   "Rich Frain",
+   "Tami Frain"
+  ],
+  "one_line": "A feature story highlights a family transitioning to a larger yacht to accommodate their growing needs.",
+  "recent": [
+   {
+    "published": "2026-12-11T05:06:34+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Megayacht News"
+  ],
+  "title": "When Your Family Outgrows the Yacht: Rich and Tami Frain",
+  "topic": "Family yacht upgrade lifestyle",
+  "us": true
+ },
  "abby-choi-murder-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -813,15 +849,15 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Fuel, sewage removed from riverboat collision crash site",
    "New Orleans summit focuses on abandoned boats as American Heritage remains in river",
    "Electrical failure suspected in New Orleans cargo ship crash",
    "Judge consolidates legal actions after American Heritage sinking",
    "NTSB Details Tanker Collision That Sank American Heritage",
-   "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies"
+   "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies",
+   "American Heritage Hit by Tanker While Docked in New Orleans"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-10T17:39:35+00:00",
+  "last_seen": "2026-12-11T05:27:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQazNPR2NJWUFSZ3FDZkpoM3VrRmpkSFZVdXlFRy1WU3V1N1dEU1hXRjBNTjdMNEkwN3k0Q21GTUtsM21WelpjN0dSNkhtZ1JRRXVGcXlIcnFFcEsxa21QS1RQZndWTGV5OEtMbEZHVWRsd3ZOZTZrdWVaRlJyQ2k5ZmpnV1Z6QWlXQ1Ewd2R4cFZHVjlB?oc=5",
    "published": "2026-12-10T16:30:00+00:00",
@@ -835,23 +871,7 @@
    "Leonard Stewart"
   ],
   "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
-  "recent": [
-   {
-    "published": "2026-12-10T06:49:13+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T07:43:46+00:00",
-    "source": "Limapagi",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T16:30:00+00:00",
-    "source": "Autonocion.com",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 100,
   "sources": [
    "EMS1",
@@ -876,7 +896,8 @@
    "cbs19.tv",
    "Insurance Marine News",
    "Limapagi",
-   "Autonocion.com"
+   "Autonocion.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -5050,14 +5071,15 @@
   "first_seen": "2026-12-10T22:20:42+00:00",
   "headlines": [
    "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-   "Carnival To Pay $10.1M Over Cruise Ship Water Pollution"
+   "Carnival To Pay $10.1M Over Cruise Ship Water Pollution",
+   "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T04:48:49+00:00",
+  "last_seen": "2026-12-11T05:27:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEtSbkkzVzRuVF9TdGtoaXVWX09LUWdUU1IwTDd5aExzMkN3RzVlWC13M3hiMWUyRklQVHF2VWx2OGgyUmlsUEQwbFczMnRNYVp2aTlSaFlfQ3AxaTVjUXRFRHN0dTUzSTI3eXJnWGNJMXVFNlNYYjlUb2lBWVAwLURWMUhpM1duX2g4ekM3UDFBZVhscjlXWnlR0gFWQVVfeXFMUHNvSkt0b3RieVhPVGRNWkJPbG1nd1c2MnZ2SDBrbFJycGtsRE9RWVZxcHE0azBJN2NpVVJvOTF3WGRZUEt6R0xrUTNScm5iVEkySGtxT1E?oc=5",
-   "published": "2026-12-11T04:03:17+00:00",
-   "title": "Carnival To Pay $10.1M Over Cruise Ship Water Pollution"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTWtHV1lmSUFNSDhBaHpNRDJua2JSdDJpYXIzYmJFMFNOaFlIVVNDSUNCMWpMOEs2UEJtTzlOemkwcElQOU5aVExEOXlleXd0bExTbjJjZFVDbm5MLURQRk1telJzT0lydUtUekJndVBFemVZX3NOUEw1cHdDRUpTNVBvZllpMFhreUxRbWJHSkNXV0dJLXZ2dk85a0s2M1p0UFZDVDg2YWpQa0xncU9JRFVFQjRkenNJZUJBdW5yNm5hUHJjdXc?oc=5",
+   "published": "2026-12-11T04:37:00+00:00",
+   "title": "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges"
   },
   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
   "names": [],
@@ -5072,12 +5094,18 @@
     "published": "2026-12-11T04:03:17+00:00",
     "source": "Law360",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T04:37:00+00:00",
+    "source": "fox23maine.com",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "gCaptain",
-   "Law360"
+   "Law360",
+   "fox23maine.com"
   ],
   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
   "topic": "Carnival pollution settlement",
@@ -5435,6 +5463,41 @@
   "title": "CDC Issues Urgent Threat Warning For These 4 Potentially Fatal Superbugs",
   "topic": "CDC superbugs threat warning",
   "us": true
+ },
+ "cde63bb42548": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T05:27:36+00:00",
+  "headlines": [
+   "Life extension work completed on Royal Canadian Navy frigate Toronto"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T05:27:36+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/hmcs-toronto-davie-life-extension",
+   "published": "2026-12-11T04:48:17+00:00",
+   "title": "Life extension work completed on Royal Canadian Navy frigate Toronto"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-ships/hmcs-toronto-davie-life-extension",
+  "names": [
+   "Toronto"
+  ],
+  "one_line": "Life extension work has been completed on the Royal Canadian Navy Halifax-class frigate Toronto.",
+  "recent": [
+   {
+    "published": "2026-12-11T04:48:17+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Life extension work completed on Royal Canadian Navy frigate Toronto",
+  "topic": "Canadian Navy frigate life extension",
+  "us": false
  },
  "celebrity-cruise-ships-by-size": {
   "alerted": null,
@@ -17898,14 +17961,15 @@
   "breaking": false,
   "first_seen": "2026-12-10T19:45:46+00:00",
   "headlines": [
-   "Watch: Emirati man spots five killer whales off Khor Fakkan coast"
+   "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
+   "Emirati spots five killer whales near fishing boat off Khor Fakkan"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T19:45:46+00:00",
+  "last_seen": "2026-12-11T05:27:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmNUZUh1VWdOM05jdTJMUFlvaUJ2V1JUdTkwcDI4ZTlYeHllQVFJQ2lUV3ZueEg0RklkMVFUZlFlUDF4WktNSUdCREpXaTB4M29heEM4bnhqNEsyTEJWOUx4QUpXNVF1UUhjRWNqQU9pTUpXOURQcjFnakFYSUI3emFMYmU0MFN5MGJHS0tkS0FzYWN4bHVjbnpQRW9Cb2dfNW1IZVQtQXRRUGczSGfSAcABQVVfeXFMUHZOOEFRSnlhOHpfSHNod1BPZ0lJR25pa2RBUTYyOHlTSGtmd3FHdFBCWm9nZDVFajEyeDRBdDRnNDhJb2szUDNjWEw0OEN3eHQ4OTc2NVBoNjFXSzBSN3dRTklTQm1uanJJellGT3JzM0ZlVVdSS2swclprRjJwNnVkXzRRLU8yQ0YzeW4xc3QxTWVJcERzZXgwdmdhSmNqNTVlR201ZzlZRFY4eUxsNXZ2Qno5ZG01cjJ5SmZGcXZp?oc=5",
-   "published": "2026-12-10T19:18:00+00:00",
-   "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3cydnFaWmpVQnFyYi1leTBCSW5zVVE4UlFaYTJVczJsQXZyNVJyXy1QdmtrT0RGRDMxRVR4Nmlmamw5S3dFUkZxekluQ1V1X0xKYU9vT3lVWUUxS2I5SUgtTnZYWnJrbVctamU0UWxfTFdNNFBFRkpueU5QbVlhaW5rcDJkekJZTnlsMmRHSnRyTkFwa3dWM3UwWGZMWXZDY2pMRHVfQXZUdG4xZEJod2hxdHpyZDJPQkHSAb8BQVVfeXFMUEtXcXdXazNPOW94UmxIMW01VnZOQnZ6VFlBdnc0UzE5bmNNcFEydU5VWkhnR29mOERnTWNMOE5iTW1EbF9CLXdqaXM3WkJNTF85LWhsMFV6d3Y5b0N2T1RJcHFFSk9ZenFvRmFlS0RBd2xUOGRncTNYT1hEWW5rVXBMNTNxVFZjYlZ5U2UwdVpyaVJHMlJjVjNmaFF0ZXZZRVlwR09DRDM3WXdFQi1hYlVhcmV2NnUxcnFNcjlaUjg?oc=5",
+   "published": "2026-12-11T04:58:35+00:00",
+   "title": "Emirati spots five killer whales near fishing boat off Khor Fakkan"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmNUZUh1VWdOM05jdTJMUFlvaUJ2V1JUdTkwcDI4ZTlYeHllQVFJQ2lUV3ZueEg0RklkMVFUZlFlUDF4WktNSUdCREpXaTB4M29heEM4bnhqNEsyTEJWOUx4QUpXNVF1UUhjRWNqQU9pTUpXOURQcjFnakFYSUI3emFMYmU0MFN5MGJHS0tkS0FzYWN4bHVjbnpQRW9Cb2dfNW1IZVQtQXRRUGczSGfSAcABQVVfeXFMUHZOOEFRSnlhOHpfSHNod1BPZ0lJR25pa2RBUTYyOHlTSGtmd3FHdFBCWm9nZDVFajEyeDRBdDRnNDhJb2szUDNjWEw0OEN3eHQ4OTc2NVBoNjFXSzBSN3dRTklTQm1uanJJellGT3JzM0ZlVVdSS2swclprRjJwNnVkXzRRLU8yQ0YzeW4xc3QxTWVJcERzZXgwdmdhSmNqNTVlR201ZzlZRFY4eUxsNXZ2Qno5ZG01cjJ5SmZGcXZp?oc=5",
   "names": [],
@@ -17915,11 +17979,17 @@
     "published": "2026-12-10T19:18:00+00:00",
     "source": "Gulf News",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T04:58:35+00:00",
+    "source": "Madhyamam",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Gulf News"
+   "Gulf News",
+   "Madhyamam"
   ],
   "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
   "topic": "Killer whales off Khor Fakkan",
@@ -25707,47 +25777,34 @@
    "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
    "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
    "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
-   "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027"
+   "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+   "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T18:28:17+00:00",
+  "last_seen": "2026-12-11T05:27:36+00:00",
   "latest": {
-   "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
-   "published": "2026-12-10T16:30:55+00:00",
-   "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
+   "published": "2026-12-11T05:10:17+00:00",
+   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027"
   },
-  "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
   "names": [],
-  "one_line": "A record-breaking El Nino threatens Panama Canal capacity and shipping operations through 2027.",
+  "one_line": "A record-breaking El Nino threatens global shipping disruptions and higher freight costs into 2027.",
   "recent": [
    {
-    "published": "2026-12-10T12:13:17+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T15:00:00+00:00",
-    "source": "Smart Water Magazine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T16:30:55+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T16:30:31+00:00",
-    "source": "gCaptain",
+    "published": "2026-12-11T05:10:17+00:00",
+    "source": "Ships & Ports",
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "safety4sea",
    "Smart Water Magazine",
-   "gCaptain"
+   "gCaptain",
+   "Ships & Ports"
   ],
-  "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+  "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
   "us": true
  },
@@ -29318,15 +29375,15 @@
   "eff": 90,
   "first_seen": "2026-12-09T12:54:30+00:00",
   "headlines": [
-   "Berkeley fishing captain identified among 2 killed in San Francisco boat capsize",
    "Coast Guard suspends search for missing boater after vessel carrying 4 people capsizes off San Francisco coast",
    "One rescued, three missing after boat capsizes off the San Francisco coast",
    "2 dead, 1 rescued and 1 missing from capsized boat in San Francisco",
    "Victims of San Francisco boat capsizing ID’d as two brothers — as search for third suspended",
-   "What Happened in the San Francisco Boat Accident"
+   "What Happened in the San Francisco Boat Accident",
+   "3 people identified in deadly capsized boat accident in San Francisco"
   ],
   "hot": "san-francisco-boat-capsizes-missing",
-  "last_seen": "2026-12-11T03:12:10+00:00",
+  "last_seen": "2026-12-11T05:27:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHZHhZVzh3LVlOWWdwck9CMS1RQXI4RGpacmxoNTJ1dmU5U081YUR4MDlLaEVNY0cxS0RQWkpsaTJwSE03UEw0aUhmaUVCNnJjazR0VVEwMXc3T1hoUlJRenAtNA?oc=5",
    "published": "2026-12-10T23:35:06+00:00",
