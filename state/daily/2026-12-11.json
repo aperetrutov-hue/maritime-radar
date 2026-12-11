@@ -1,5 +1,5 @@
 {
- "ai_calls": 95,
+ "ai_calls": 96,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2595,6 +2595,27 @@
    "story": "vietnam-submarine-dolphin-development",
    "title": "Viettel's nearly two-year journey to create a 'submarine dolphin' capable of diving to a depth of 200 meters.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aai-rq-2-pioneer-history",
+   "title": "AAI RQ-2 Pioneer — History, Specs & Stories",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-migrant-smuggling-miami",
+   "title": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "trenton-truck-bridge-strike",
+   "title": "🚨 Oversized truck with 26 violations hits bridge in Trenton",
+   "us": true
   }
  ],
  "morning_sent": true,
