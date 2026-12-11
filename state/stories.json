@@ -5681,67 +5681,6 @@
   "topic": "Carnival Luminosa power loss",
   "us": true
  },
- "caspian-sea-cargo-ship-sinks-dec-2026": {
-  "alerted": "2026-12-02T17:41:33+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-03T16:37:25+00:00",
-  "brk_score": 85,
-  "eff": 24,
-  "first_seen": "2026-12-02T17:41:33+00:00",
-  "headlines": [
-   "Iranian cargo ship travelling from Makhachkala sinks in Caspian Sea",
-   "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing",
-   "Iranian General Cargo Vessel Capsizes and Sinks in Caspian Sea: One Crew Member Killed, Nine Missing, One Rescuer Loses Life",
-   "One dead, nine missing as Iranian ship sinks in Caspian Sea",
-   "What The Caspian Sea Cargo Ship Sinking Reveals About Regional Maritime Risk",
-   "Iran recovers another body from sunken cargo ship in Caspian Sea"
-  ],
-  "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
-  "last_seen": "2026-12-04T16:17:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQWVfLWFQRzdnQU9aOEdEUGNGSFUtOElsRVRtVzBOcHJENkdyWmMyWHZSRHBBanR2bnlJNWhHdjc4cmdFNFVvNTZsMW1xN0RBUGVtVGpFYnU?oc=5",
-   "published": "2026-12-04T15:43:00+00:00",
-   "title": "Iran recovers another body from sunken cargo ship in Caspian Sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1UwS1BJVkthejdjLWVmRGthNGpuQ0U2aV9RbnlpazlvQ3FPa2NnajM1VVNrdTFQeUxTdHVqeW1OOGE0eGNtOTVfWDU1SnFPZHR2TmM0bU1SUnhMRXVDZDNmSktKZ0p3SHJqd1JaX2NKak9VemdhUVQ1Tm5la1JaTW1FZEJNNWMzSnlWNzFuWi1tVGpNc1Qybi0zVzlWNVByRFRXc2RxbzlobmM3V0czWQ?oc=5",
-  "names": [
-   "Pezeshkian"
-  ],
-  "one_line": "An Iranian cargo ship carrying Russian corn sank in the Caspian Sea with crew members missing.",
-  "recent": [
-   {
-    "published": "2026-12-04T15:43:00+00:00",
-    "source": "Today.Az",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T15:43:00+00:00",
-    "source": "AzerNews",
-    "trade": false
-   }
-  ],
-  "score": 85,
-  "sources": [
-   "The Maritime Executive",
-   "NDTV",
-   "TABNAK",
-   "TengriNews",
-   "The Insight International",
-   "Medianews.az",
-   "صوت الإمارات",
-   "OC Media",
-   "Marine Insight",
-   "Xinde Marine News",
-   "The New Arab",
-   "ИФЗ РАН",
-   "Today.Az",
-   "AzerNews"
-  ],
-  "title": "Iranian Cargo Ship Carrying Russian Corn Sinks In Caspian Sea With Crew Missing",
-  "topic": "Iranian cargo ship sinks in Caspian Sea",
-  "us": false
- },
  "castillo-de-bellver-tanker-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -8974,25 +8913,25 @@
   "alerted": "2026-12-10T21:03:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-11T11:36:46+00:00",
+  "brk_at": "2026-12-11T16:27:03+00:00",
   "brk_score": 92,
   "checked_old": null,
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean",
    "Police Search for Missing Cruise Passenger in St Kitts",
    "Cruise passenger vanishes without a trace during island stop sparking search",
    "Zoltan Ignácz: Hungarian Cruise Passenger Vanishes During Caribbean Port Stop",
    "Cruise passenger, 35, vanishes without a trace sparking urgent search as ship leaves without him",
-   "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean"
+   "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean",
+   "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-11T14:40:37+00:00",
+  "last_seen": "2026-12-11T16:27:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNzdQOUR6TW4tLUF1QW9xNmc2TXJVdU81MkxHNFBUSzBfWUJERkcyWVRWODRhbUttQzAzVzdNbmt4cGx4TUphcEp6NHUwWjRwcnhiN2plblhfREdZSzQybV9NRWw5QzJ4Smc4Y3p6d3hDTjVWdzBuVnhuYnBpTllNaHdR?oc=5",
-   "published": "2026-12-11T14:07:32+00:00",
-   "title": "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjJkYnV5TXBwOVVsVW1Rc2lSckQ4OXEwRmdsN093ZFp0aDZVTDczQ3BBOEpydWszX0RpMnpnNG9JampxdlkxTjIxZ2ZkQVF4MFpta3NSaC1IUl9KWC1zUTZWbGdiZ0RNZGFrOUMzTEJBUENEV3F6aU5ta0pRbnM4NkRmV0tKUDZuSDFoLVhmdWgxOUN1QWJwZXI2VUhzMHd0ZlJjZWRDQ3pyTXl5UlZKNThydVBWM1ZuQzBN?oc=5",
+   "published": "2026-12-11T14:49:38+00:00",
+   "title": "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -9030,6 +8969,11 @@
     "published": "2026-12-11T14:07:32+00:00",
     "source": "Wide Open Country",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T14:49:38+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 92,
@@ -9055,7 +8999,8 @@
    "cwibc.co.id",
    "The Sun",
    "International Business Times, Singapore Edition",
-   "Wide Open Country"
+   "Wide Open Country",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -10020,40 +9965,6 @@
   ],
   "title": "DOJ seeks to remove Dali operator's lawyers, potentially delaying Key Bridge criminal trial",
   "topic": "Key Bridge collapse trial date",
-  "us": true
- },
- "dallas-airport-ipad-thief-caught": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-04T16:26:48+00:00",
-  "headlines": [
-   "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:26:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVAwcWhyczYwajRkc19fcnhLT2R1N2FYRTg0NG1pQ1g4a0VTYnEtRGJJWEhPYk5ndk5UdkZSLUNzdFlIeFBnQTduT1VYdGt4Q3NwRlpDQnNmWTVKNmRla0I4SThweWl2SWgxVEF2Q3NIYnRqM1EzS3hwRVJxYlhCd1NjUEU4WjJqOVZKdDJGSTJDNk1XUi02cFpIX25LSS1MQUM1X0NlQU1XWDBOUHl6N2dTdk90VXVNM0ZSZ2VxTEQ?oc=5",
-   "published": "2026-12-04T15:36:58+00:00",
-   "title": "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVAwcWhyczYwajRkc19fcnhLT2R1N2FYRTg0NG1pQ1g4a0VTYnEtRGJJWEhPYk5ndk5UdkZSLUNzdFlIeFBnQTduT1VYdGt4Q3NwRlpDQnNmWTVKNmRla0I4SThweWl2SWgxVEF2Q3NIYnRqM1EzS3hwRVJxYlhCd1NjUEU4WjJqOVZKdDJGSTJDNk1XUi02cFpIX25LSS1MQUM1X0NlQU1XWDBOUHl6N2dTdk90VXVNM0ZSZ2VxTEQ?oc=5",
-  "names": [],
-  "one_line": "A passenger catches an alleged iPad thief at Dallas airport using tracking technology.",
-  "recent": [
-   {
-    "published": "2026-12-04T15:36:58+00:00",
-    "source": "De Último Minuto",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "De Último Minuto"
-  ],
-  "title": "VIDEO: Passenger catches alleged iPad thief at Dallas airport using tracking technology",
-  "topic": "Airport iPad theft arrest",
   "us": true
  },
  "damen-multicat-protunus-naming": {
@@ -19231,30 +19142,49 @@
   "brk_score": 0,
   "first_seen": "2026-12-11T15:38:44+00:00",
   "headlines": [
-   "One dead, three critical after vehicle overturns on N1 in Limpopo"
+   "One dead, three critical after vehicle overturns on N1 in Limpopo",
+   "Knysna Doctor And Practice Manager Identified As The Two Killed In N2 Crash | SA Trucker",
+   "Truck And SUV Burst Into Flames After N1 Hanover Crash",
+   "Truck Rolls Away In Bethlehem, Damaging Four Parked Cars"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
+  "last_seen": "2026-12-11T16:27:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEtMTHhCRWw3Sm14aVJNbG5JbHYyYmpRNWUxUmdOZkZ3Z2xSWGdna1NDWEtsc0t3T2FZRU0tOHZrblZKdUpJM180SUd2MmJWWHF0MWx0RkhkV3g4MFZyQi1nVnpyQUxnXzZmalF4NGtscGVhWnZHM0EzSXA4QkxQTzRsY3pvVzd6S1lYZzFHeXZrQ29FTHF1UDNjVkFCTTNM?oc=5",
-   "published": "2026-12-11T09:07:27+00:00",
-   "title": "One dead, three critical after vehicle overturns on N1 in Limpopo"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TbzlsVW1RUXBZdlhNTlR6ZWJDX0F1Y0o4b3JsTUhKNzR0MWJZamtBVV9DRFIydkxfMnNIOTdhX2JCZU9KTmlZc2dmaHh0S2xIeVViaW1TaVQ5b05Ed2RKZEIxUGhjLUEzZ2pOdG04VTRHM29qUjEyZtIBfkFVX3lxTE5yWkVZdEp3MnVlQjk1VFJkclNIM1pEcWNHWk1VRWFpZDluR05EcnlTalBYZGZQMEZFQmVFcTNlaDJ5aFE2Ml93WVVwaS0ydkQwVERjeF9tTWw0cS1OUS0zeUhMb1N2cXR0VE9SZzJENU1xU2J2Y3dHR2hObXd3dw?oc=5",
+   "published": "2026-12-11T14:58:02+00:00",
+   "title": "Truck Rolls Away In Bethlehem, Damaging Four Parked Cars"
   },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEtMTHhCRWw3Sm14aVJNbG5JbHYyYmpRNWUxUmdOZkZ3Z2xSWGdna1NDWEtsc0t3T2FZRU0tOHZrblZKdUpJM180SUd2MmJWWHF0MWx0RkhkV3g4MFZyQi1nVnpyQUxnXzZmalF4NGtscGVhWnZHM0EzSXA4QkxQTzRsY3pvVzd6S1lYZzFHeXZrQ29FTHF1UDNjVkFCTTNM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVJDcnBGXzgtV1F2aEtiei1ESUV6X3o2SzNuOWlVRnd3WnBzNFUwVDIycThfeFZVS2IwOEc4d2tiMllPamZXaGNCX0VQZUVpcTFOTzRra1hFajRmeVJscVBiN1Rpc0RiWjFxbTRWQjM3dENoOHREU183VlZzWk90MEtrNjRpMU9wV3dtMFdyMjhxbFNXcHFhajhERmNhV3U10gGmAUFVX3lxTFBvdTBPdTRSazV0cE5tU29oOWhWcjB0ZHd6TzBDUUctTGpQQ2lJU0J1RkZlV1ZlQWZmME9BMUZXVVpBZHdWbEpkT3NObFUwOXVQODY0OVlSY3FkaEtuZDhpRjRXS1czS1pFSnBsSFFBZFRrajFCaHBsSmZhSGRCeExtaElha21VSGVuMThHZlJUREk4SnZqQWJ0OXVSakw2Q0p4WGQ0c0E?oc=5",
   "names": [],
-  "one_line": "One person died and three were left in critical condition after a vehicle overturned on the N1 in Limpopo.",
+  "one_line": "Two people are killed in a vehicle crash on the N2 highway.",
   "recent": [
    {
     "published": "2026-12-11T09:07:27+00:00",
     "source": "SABC News",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T10:00:29+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T14:23:17+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T14:58:02+00:00",
+    "source": "SA Trucker",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 5,
   "sources": [
-   "SABC News"
+   "SABC News",
+   "SA Trucker"
   ],
-  "title": "One dead, three critical after vehicle overturns on N1 in Limpopo",
+  "title": "Knysna Doctor And Practice Manager Identified As The Two Killed In N2 Crash | SA Trucker",
   "topic": "Limpopo vehicle crash",
   "us": false
  },
@@ -19586,40 +19516,6 @@
   "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
   "topic": "Lowest astronomical tide and chart datum",
   "us": false
- },
- "lumberton-robbery-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-04T16:26:48+00:00",
-  "headlines": [
-   "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:26:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbDQxTHh2STB0eEFzSmd5TV9YTDZPUU05OHNSa2JsbTJmbHJyYmJOM0lOMVpGUFIwQWUzWG9vTUFXT2dUWU9SR2FCSG94M1VkaGt3UTFTWlduaWk0NjFvRjVUNTBNUm9ENkZNRHotdTZMX2hxRERIcmRkTXMzaEVaaG9adktKUWhFc2xfWnlWc1NyWXk4QjJLWHhOWl9INkstY3d1THYwUmF3cGN3OVRWaHJHb1dxYWRobDJEM0FoX1BpQjlkczVOMlpIajFidW5Mb0lrWVdXQTVQcVZ2YktEQXJNYldXbWJLODZkWjZDWUJoWXU1bE5uRXJNZG1hUzgxaUtlN21aMTV4OThUV09jbzU1TDNadUFhSHU4eF9aWFA?oc=5",
-   "published": "2026-12-04T16:20:24+00:00",
-   "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbDQxTHh2STB0eEFzSmd5TV9YTDZPUU05OHNSa2JsbTJmbHJyYmJOM0lOMVpGUFIwQWUzWG9vTUFXT2dUWU9SR2FCSG94M1VkaGt3UTFTWlduaWk0NjFvRjVUNTBNUm9ENkZNRHotdTZMX2hxRERIcmRkTXMzaEVaaG9adktKUWhFc2xfWnlWc1NyWXk4QjJLWHhOWl9INkstY3d1THYwUmF3cGN3OVRWaHJHb1dxYWRobDJEM0FoX1BpQjlkczVOMlpIajFidW5Mb0lrWVdXQTVQcVZ2YktEQXJNYldXbWJLODZkWjZDWUJoWXU1bE5uRXJNZG1hUzgxaUtlN21aMTV4OThUV09jbzU1TDNadUFhSHU4eF9aWFA?oc=5",
-  "names": [],
-  "one_line": "A robbery suspect from a Lumberton 7-Eleven is subsequently arrested in Whiteville.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:20:24+00:00",
-    "source": "WPDE",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "WPDE"
-  ],
-  "title": "Robbery suspect at Lumberton 7-Eleven later arrested in Whiteville",
-  "topic": "Robbery suspect arrest",
-  "us": true
  },
  "luxury-cruise-ship-southampton-return": {
   "alerted": null,
@@ -20423,19 +20319,19 @@
   "brk_score": 55,
   "first_seen": "2026-12-11T09:19:39+00:00",
   "headlines": [
-   "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
    "Matsya-6000 achieves milestone in deep-sea exploration, successfully completes 503-metre trial",
    "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials",
    "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials",
    "India's Samudrayaan aces first uncrewed open-ocean trial with dive into Bay of Bengal",
-   "India's scientific submersible Matsya6000 completes ocean trials"
+   "India's scientific submersible Matsya6000 completes ocean trials",
+   "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
+  "last_seen": "2026-12-11T16:27:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXlyZjNmVFQwZ3E5cVlxdGlnelM2N1R5QUxZZXd2SXBhS0hTcTR1VXZKMzYtZ1RubGk1V1ZOMVh3eTViNHdlVU5xUGRfTXBtUHQzNklkQkVQNU9wVVNOY2NtLVIydGJUcTNURy05MVdfeFVsZ3E1WTNqMUNzd0VPZkpPUzFJVXZmRjlzZ0EtbjJqS2RiQUxDQzR4ZjlmT1h6cW9OMVZKdi1WTlE5Y2dlOUdRbXNVYXdEMkHSAb8BQVVfeXFMTzlVeXM2MkJjcVN3dEc5dDROR19USnVMa2k2cDcxeUxGajItN1hnaXQ3SHJGYTJqM0JZUUFSa19yU1BxZFNpNmVRdm5pVUZiV3RBN1JQWjB6b1dUWm0zYUphZVpZaV9IbWRsc3hzQ2xQUWZNNmtEVFRLV2NwSVNLVHQ5bWltS1prQVNZMXlDMkcxTlVvaVM0Mm81THlHQ1lySnl3dTJlelhBUXpCY3NXdDc1bXhmM0dsVkFEbEtnbDQ?oc=5",
-   "published": "2026-12-11T11:13:48+00:00",
-   "title": "India's scientific submersible Matsya6000 completes ocean trials"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0M4VTNDWVBmZXN5SGZFWk1IUndEeF9yZFRzdC1vOW1TOXBBbm9HY3ZobWNPZnEzMXl6dVBhZ2xJMks3clY4bHJueE81cHYtWWFCR1pHVURjSTBPU2tFV2l5R24xQUNhWllLWG9qdjJWWVhSWWhZcld1Um5UQ0FEbTlGWjRUS2E1blZLOVRxUGM4RlFxX2JRX2dQRVMwR1JHcUl4dUhiYUVDVWFSemNJWFgwZGlKWWlUcGJZZzd1aVBLWTNLaVQw0gHLAUFVX3lxTFBHbTdTYVdBTUtOWERMaWtjM1NId3FrOW4tUlpfTmQzY1pyUEREVllteEZqcUVHbXpCOUYxM1NBOEZ6NFFEYndLd3BIek1tLVFGb1RSQlk3WTAzM3NuRjU2cGh3LXFWZ21HWjRoWFBGWGduQ1lQelpqTDVvSDROYTRmSTAzd2QyNnlmMllBdW8yUjBHWXBIRkI2VDFXWEFWaWJyN1VYSHFkSUh3UXNBbkI0NkxLbXJlc21VbG53Mm1fYjdtZTZETEtyaGo4?oc=5",
+   "published": "2026-12-11T16:14:11+00:00",
+   "title": "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
@@ -20483,6 +20379,11 @@
     "published": "2026-12-11T11:13:48+00:00",
     "source": "Moneycontrol.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T16:14:11+00:00",
+    "source": "The Tribune",
+    "trade": false
    }
   ],
   "score": 55,
@@ -20494,7 +20395,8 @@
    "CNBC TV18",
    "Manorama Yearbook",
    "India Today",
-   "Moneycontrol.com"
+   "Moneycontrol.com",
+   "The Tribune"
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
@@ -22487,40 +22389,6 @@
   "topic": "MS Volendam sandbar grounding",
   "us": true
  },
- "msc-armonia-pomene-bay-cancellation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-04T16:17:14+00:00",
-  "headlines": [
-   "Water Shortage Forces MSC Armonia to Cancel Pomene Bay Call"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:17:14+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/water-shortage-forces-msc-armonia-to-cancel-pomene-bay-call/227248",
-   "published": "2026-12-04T16:03:30+00:00",
-   "title": "Water Shortage Forces MSC Armonia to Cancel Pomene Bay Call"
-  },
-  "link": "https://www.cruisehive.com/water-shortage-forces-msc-armonia-to-cancel-pomene-bay-call/227248",
-  "names": [],
-  "one_line": "Low water levels forced the MSC Armonia to cancel its scheduled port call at Pomene Bay.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:03:30+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Water Shortage Forces MSC Armonia to Cancel Pomene Bay Call",
-  "topic": "MSC Armonia port call cancelled",
-  "us": false
- },
  "msc-armonia-skips-pomene-bay": {
   "alerted": null,
   "big_sent": false,
@@ -23924,19 +23792,26 @@
   "breaking": true,
   "first_seen": "2026-12-11T14:40:37+00:00",
   "headlines": [
-   "Driver crashes into North Lauderdale home after reported shooting"
+   "Driver crashes into North Lauderdale home after reported shooting",
+   "Orlando man's September death ruled a homicide, police say"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T14:40:37+00:00",
+  "last_seen": "2026-12-11T16:27:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU1KVFE0QTFGVEk2dlV4U0JJWks2RVdheFVHbXNCTkFCUHpsQ0daRkZXemhRZ0YyX1pUeE5nbkY1WlZuTlBHVzg0b05YZ1pHb2I5QjdJZF9fY3FOOXl1N21DUHRfM2U0SHV3YUVkYTRoWXUyQTN6QTdJWnJneDlWLVpYSkZMRTZWSFM4WEdkdHozWUZhMGtvcHQ5LWNIOXM2UHZyNEp3bEdBUGU0LUY0?oc=5",
-   "published": "2026-12-10T20:45:41+00:00",
-   "title": "Driver crashes into North Lauderdale home after reported shooting"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNW11bEp5YU13ZEZZYTQxMDF5R3JCcDhsZGw5NjcwbDhzdnlLU3NYX1doc3Vkc1hnR0syRnlnQmg5YmRVRDFuWlQxcXVDSUVYQ1lHVjVkejhsTGNLY3ZhbERXZG1HVEJ0Z0hNVnNnUWUyQ1dWeFNiLVlWbFZQR2RENGtCaGdZeTQtUHF4cnNRTVBqX0ZBMW1UdDk0NDl5SkVqMjRWb0x6RUt5Tm1wTWRsZ1RndDEyUjBKR2lCN1JwZw?oc=5",
+   "published": "2026-12-11T13:09:47+00:00",
+   "title": "Orlando man's September death ruled a homicide, police say"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU1KVFE0QTFGVEk2dlV4U0JJWks2RVdheFVHbXNCTkFCUHpsQ0daRkZXemhRZ0YyX1pUeE5nbkY1WlZuTlBHVzg0b05YZ1pHb2I5QjdJZF9fY3FOOXl1N21DUHRfM2U0SHV3YUVkYTRoWXUyQTN6QTdJWnJneDlWLVpYSkZMRTZWSFM4WEdkdHozWUZhMGtvcHQ5LWNIOXM2UHZyNEp3bEdBUGU0LUY0?oc=5",
   "names": [],
   "one_line": "A driver crashed into a North Lauderdale home following a reported shooting.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-11T13:09:47+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -32320,42 +32195,6 @@
   "topic": "SR-21 Curlew vehicle accident",
   "us": true
  },
- "sr71-refueling-tanker-collision-1970": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-04T16:26:48+00:00",
-  "headlines": [
-   "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:26:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelp1WDFHTUNBXy1abVhFZXNmeUpoc2lubGlXRjl4bmJfZ3Rwb1BUT3ZHVzlMLXRFYlJQdzczNHBBS210YVNtckFJZVRWdU1hS29KbXZGamhKeEpYY2dweUlEVktiamxaRzRpR1hQNmV2Uk92aU1TbnUzZzNZek5LSklNRVdrYW14b3NNTklQdUVtMlpwX1U0OG9jWEVYOUZMU2NNdW9BUFFWalUzTDBUdHBsT1NjN2RMaVY3b3ljN3M0VU1hUUc2Y3RIYTc0UmtVYUJmQWdSN1FDLV9GcXhlN3NnWQ?oc=5",
-   "published": "2026-12-04T16:15:59+00:00",
-   "title": "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelp1WDFHTUNBXy1abVhFZXNmeUpoc2lubGlXRjl4bmJfZ3Rwb1BUT3ZHVzlMLXRFYlJQdzczNHBBS210YVNtckFJZVRWdU1hS29KbXZGamhKeEpYY2dweUlEVktiamxaRzRpR1hQNmV2Uk92aU1TbnUzZzNZek5LSklNRVdrYW14b3NNTklQdUVtMlpwX1U0OG9jWEVYOUZMU2NNdW9BUFFWalUzTDBUdHBsT1NjN2RMaVY3b3ljN3M0VU1hUUc2Y3RIYTc0UmtVYUJmQWdSN1FDLV9GcXhlN3NnWQ?oc=5",
-  "names": [
-   "SR-71 Blackbird"
-  ],
-  "one_line": "A historical retrospective details a 1970 mid-air collision between an SR-71 Blackbird and a refueling tanker near El Paso.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:15:59+00:00",
-    "source": "19FortyFive",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "19FortyFive"
-  ],
-  "title": "A Mach 3 US Air Force SR-71 Blackbird Struck Its Refueling Tanker at 26,000 Feet Near El Paso in 1970 and Crashed",
-  "topic": "SR-71 and tanker collision",
-  "us": true
- },
  "ss-bannockburn-disappearance-1902": {
   "alerted": null,
   "big_sent": false,
@@ -32929,44 +32768,6 @@
   "title": "Stevenson vs Carmel - Boys Freshman Basketball 12/05/2026 | Watch Live & On Demand",
   "topic": "Boys freshman basketball game",
   "us": true
- },
- "stranded-cruise-ship-singapore": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T01:44:36+00:00",
-  "brk_score": 42,
-  "eff": -1,
-  "first_seen": "2026-12-04T01:44:36+00:00",
-  "headlines": [
-   "Bored crew on stranded cruise ship play waiting game off Singapore",
-   "42 crew wait to return home as cruise ship Odyssey spends nearly a month detained in Singapore waters"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T16:17:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1dXcVpEOV9jSnBvdjhGc1FYUG1iNUJyVnUwMk9Wckg1WVZaRjhLRFVwa3lHMHdPZ3cxdDhmWmg5djJHaXpRQlNZcDhDdzY4V24tckZSQ3lxX1VJUWNYb2EzY0w5cDVEcUF6X3EtTU9UMDJQNG1RNHlETTZTdXh6SWlDUkNsbVZDUmJQZEtlaUg1OWlTb0VyYXJ2RmFCR2FQYXBQaDFZb1Jqb2l4RVZ3cG4wRzh5c28?oc=5",
-   "published": "2026-12-04T14:22:55+00:00",
-   "title": "42 crew wait to return home as cruise ship Odyssey spends nearly a month detained in Singapore waters"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1dXcVpEOV9jSnBvdjhGc1FYUG1iNUJyVnUwMk9Wckg1WVZaRjhLRFVwa3lHMHdPZ3cxdDhmWmg5djJHaXpRQlNZcDhDdzY4V24tckZSQ3lxX1VJUWNYb2EzY0w5cDVEcUF6X3EtTU9UMDJQNG1RNHlETTZTdXh6SWlDUkNsbVZDUmJQZEtlaUg1OWlTb0VyYXJ2RmFCR2FQYXBQaDFZb1Jqb2l4RVZ3cG4wRzh5c28?oc=5",
-  "names": [],
-  "one_line": "Dozens of crew members wait to return home as the cruise ship Odyssey remains detained in Singapore waters for nearly a month.",
-  "recent": [
-   {
-    "published": "2026-12-04T14:22:55+00:00",
-    "source": "联合早报",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "The Straits Times",
-   "联合早报"
-  ],
-  "title": "42 crew wait to return home as cruise ship Odyssey spends nearly a month detained in Singapore waters",
-  "topic": "Stranded cruise ship off Singapore",
-  "us": false
  },
  "stranded-cuban-boat-dominican-republic": {
   "alerted": null,
@@ -39282,37 +39083,6 @@
     "ratio": 2.8,
     "title": "How Singapore Became The ONLY Developed Country In South East Asia",
     "views": 31791
-   }
-  ]
- },
- "yt-singapore-strait-of-malacca-dominance": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -12,
-  "first_seen": "2026-12-04T15:48:31+00:00",
-  "headlines": [],
-  "hot": null,
-  "kind": "evergreen",
-  "last_seen": "2026-12-04T15:48:31+00:00",
-  "link": "https://youtu.be/VH-xlGcnMS4",
-  "names": [],
-  "one_line": "An analysis of why Singapore dominates maritime trade in the Strait of Malacca compared to Malaysia.",
-  "recent": [],
-  "score": 49,
-  "sources": [],
-  "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-  "topic": "Singapore Strait of Malacca dominance",
-  "us": false,
-  "yt": [
-   {
-    "channel": "Maritime Ledger",
-    "hours": 239,
-    "id": "VH-xlGcnMS4",
-    "published": "2026-11-26T11:41:02+00:00",
-    "ratio": 2.6,
-    "title": "Why Singapore Dominates the Strait of Malacca, Not Malaysia",
-    "views": 74937
    }
   ]
  }

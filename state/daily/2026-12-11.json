@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 75,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2068,6 +2068,48 @@
    "score": 30,
    "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
    "title": "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "Knysna Doctor And Practice Manager Identified As The Two Killed In N2 Crash | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "Truck And SUV Burst Into Flames After N1 Hanover Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "north-lauderdale-car-crash-shooting",
+   "title": "Orlando man's September death ruled a homicide, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "Truck Rolls Away In Bethlehem, Damaging Four Parked Cars",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
    "us": false
   }
  ],
