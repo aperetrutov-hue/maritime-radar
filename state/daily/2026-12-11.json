@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 94,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2462,6 +2462,55 @@
    "score": 48,
    "story": "carnival-cruise-pollution-settlement",
    "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard provides update on American Heritage wreckage removal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cargo-ship-grounding-norway",
+   "title": "Cargo Ship Holed by Grounding in Norway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "WATCH VIDEO: Six People Died In A Helicopter Crash Over New York's Hudson River, Final Investigation Report Reveals Disturbing Details About What Happened Mid-Air",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "Hudson River Helicopter Crash: NTSB Blames Bird Strike",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mcintyre-alma-globe-transat",
+   "title": "McIntyre Alma Globe 5.80 Transat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gerry-vagliano-obituary",
+   "title": "Pioneer of double-hull VLCCs, Lykiardopulo’s ‘Gerry’ Vagliano dies aged 91",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "syracuse-airport-drone-arrest",
+   "title": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
    "us": true
   }
  ],

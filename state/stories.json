@@ -3119,40 +3119,6 @@
   "topic": "Ship stranded in Black Sea",
   "us": false
  },
- "block-island-thanksgiving": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-04T20:38:40+00:00",
-  "headlines": [
-   "Island has plenty to be thankful for"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T20:38:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPTEhGQkx4YmROV2RkX1d0cW9weFZIamZnT0R2NzJJcDJPcWh3dEtLdlZUTmJiZGNvSGZrUUZqUDJFbW1zZ3B6TGNROEJsZGdOUnFQcUdEaDZRb253aEZoS3ctb0UzSm5NbERPZlBDSG5DZmE1cHlUYkFjSTVsRE5JNzJySTh4dWEwR2puTDVXb2lOVVRGcUROTmIxV1E0cTVkeTg0YlRCYTlfVFBXR0VaMEhuYmh4RlJQcXd6emY4UnR3bnpZTmd1aXkyNUFVZndYRVl1NzkzNVdFd081WmwyZElRRUplbFkwOWhuZzhsbEs4aDdNSWpxTEN0amh6d2FBQWpOM0NScWZtanBZaXJaY19ITUo2S0RmLWtlaVVFaHlIVGZrTXM5RzloQ0Jmc3VrSmJwbkkwYjdNck9GdFFWYTNmVXJRVC1kOFVmYTF5RnJyOHRBU0w5VGhFak5Xc3ZR?oc=5",
-   "published": "2026-12-04T17:19:00+00:00",
-   "title": "Island has plenty to be thankful for"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPTEhGQkx4YmROV2RkX1d0cW9weFZIamZnT0R2NzJJcDJPcWh3dEtLdlZUTmJiZGNvSGZrUUZqUDJFbW1zZ3B6TGNROEJsZGdOUnFQcUdEaDZRb253aEZoS3ctb0UzSm5NbERPZlBDSG5DZmE1cHlUYkFjSTVsRE5JNzJySTh4dWEwR2puTDVXb2lOVVRGcUROTmIxV1E0cTVkeTg0YlRCYTlfVFBXR0VaMEhuYmh4RlJQcXd6emY4UnR3bnpZTmd1aXkyNUFVZndYRVl1NzkzNVdFd081WmwyZElRRUplbFkwOWhuZzhsbEs4aDdNSWpxTEN0amh6d2FBQWpOM0NScWZtanBZaXJaY19ITUo2S0RmLWtlaVVFaHlIVGZrTXM5RzloQ0Jmc3VrSmJwbkkwYjdNck9GdFFWYTNmVXJRVC1kOFVmYTF5RnJyOHRBU0w5VGhFak5Xc3ZR?oc=5",
-  "names": [],
-  "one_line": "Block Island community reflects on local events.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:19:00+00:00",
-    "source": "Block Island Times",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Block Island Times"
-  ],
-  "title": "Island has plenty to be thankful for",
-  "topic": "Block Island community news",
-  "us": true
- },
  "bloemfontein-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -5232,18 +5198,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T12:44:21+00:00",
+  "brk_at": "2026-12-11T20:38:41+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-11T12:44:21+00:00",
   "headlines": [
-   "Cargo ship sustains bow damage after grounding off Norway"
+   "Cargo ship sustains bow damage after grounding off Norway",
+   "Cargo Ship Holed by Grounding in Norway"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T12:44:21+00:00",
+  "last_seen": "2026-12-11T20:38:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkQ1ZXNpUEdKN0sxU0pIeUpMbm1tTEhyMGxFQ2JPcXdNMHdtc2FpQUlzR1Jyc1NabFVLeWI1RENwTmFpdkp6bnV4RG1Ed2lqbzd2dGlWbjVfem9FdkxucmN4cUZIMVBpQ2NGS3kyVWd2WFpKMmRBeVNOLS0yeGZvd0hHaW9KUWRI?oc=5",
-   "published": "2026-12-11T09:41:24+00:00",
-   "title": "Cargo ship sustains bow damage after grounding off Norway"
+   "link": "https://maritime-executive.com/article/cargo-ship-holed-by-grounding-in-norway",
+   "published": "2026-12-11T20:02:37+00:00",
+   "title": "Cargo Ship Holed by Grounding in Norway"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkQ1ZXNpUEdKN0sxU0pIeUpMbm1tTEhyMGxFQ2JPcXdNMHdtc2FpQUlzR1Jyc1NabFVLeWI1RENwTmFpdkp6bnV4RG1Ed2lqbzd2dGlWbjVfem9FdkxucmN4cUZIMVBpQ2NGS3kyVWd2WFpKMmRBeVNOLS0yeGZvd0hHaW9KUWRI?oc=5",
   "names": [],
@@ -5253,11 +5220,17 @@
     "published": "2026-12-11T09:41:24+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T20:02:37+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 55,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "The Maritime Executive"
   ],
   "title": "Cargo ship sustains bow damage after grounding off Norway",
   "topic": "Cargo ship grounding off Norway",
@@ -14133,6 +14106,41 @@
   "topic": "viral burglar police portrait",
   "us": false
  },
+ "gerry-vagliano-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T20:38:41+00:00",
+  "headlines": [
+   "Pioneer of double-hull VLCCs, Lykiardopulo’s ‘Gerry’ Vagliano dies aged 91"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T20:38:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUxNT0V2NFo4VzZZR1NMbV9JT0pjdmdTVlduOWlKVlViZF9lS3RISV9qWEkyeTl1Rmt4YlRCLXl0N0FzeUNCdVBjWW82R2piS1RTVzZWT2I4YWVxYkNjZnI1eWszdEtzVFRlY1pfNElaNm1NTGFPQlc2eElyZlM5UGRNNVg4Wi1SZHNnYXg3Ul9QaHB6dGZRbDJydy1FWjEwM242X21LVndjakV3ZkZIcmFHWDMzQk9uX0FNODdR?oc=5",
+   "published": "2026-12-11T16:07:30+00:00",
+   "title": "Pioneer of double-hull VLCCs, Lykiardopulo’s ‘Gerry’ Vagliano dies aged 91"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUxNT0V2NFo4VzZZR1NMbV9JT0pjdmdTVlduOWlKVlViZF9lS3RISV9qWEkyeTl1Rmt4YlRCLXl0N0FzeUNCdVBjWW82R2piS1RTVzZWT2I4YWVxYkNjZnI1eWszdEtzVFRlY1pfNElaNm1NTGFPQlc2eElyZlM5UGRNNVg4Wi1SZHNnYXg3Ul9QaHB6dGZRbDJydy1FWjEwM242X21LVndjakV3ZkZIcmFHWDMzQk9uX0FNODdR?oc=5",
+  "names": [
+   "Gerry Vagliano"
+  ],
+  "one_line": "Gerry Vagliano, pioneer of double-hull VLCCs, has passed away at age 91.",
+  "recent": [
+   {
+    "published": "2026-12-11T16:07:30+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Pioneer of double-hull VLCCs, Lykiardopulo’s ‘Gerry’ Vagliano dies aged 91",
+  "topic": "Shipping pioneer obituary",
+  "us": false
+ },
  "gilbert-seaplane-emergency-landing": {
   "alerted": null,
   "big_sent": false,
@@ -20528,6 +20536,39 @@
   "topic": "Water main break school closure",
   "us": true
  },
+ "mcintyre-alma-globe-transat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T20:38:41+00:00",
+  "headlines": [
+   "McIntyre Alma Globe 5.80 Transat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T20:38:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNk9pXzRkYWxZeUVOSVRVTVJhVVlRczB1RnpYUFFwT25HQ05rcUpXSjQ2ZkVpZ1g5b1Rxcm5tTThhLUxZeEJScEo0SmxVVDZmY191dG9NeFdCMnpwYTFpT2s5Qk5RQlg1bGxxR0dtblUySlhQYks4Yzg0UE9tVHA1Z0hNTmRXQWV4Q0ltcHFSTzQ?oc=5",
+   "published": "2026-12-11T20:17:00+00:00",
+   "title": "McIntyre Alma Globe 5.80 Transat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNk9pXzRkYWxZeUVOSVRVTVJhVVlRczB1RnpYUFFwT25HQ05rcUpXSjQ2ZkVpZ1g5b1Rxcm5tTThhLUxZeEJScEo0SmxVVDZmY191dG9NeFdCMnpwYTFpT2s5Qk5RQlg1bGxxR0dtblUySlhQYks4Yzg0UE9tVHA1Z0hNTmRXQWV4Q0ltcHFSTzQ?oc=5",
+  "names": [],
+  "one_line": "Updates from the McIntyre Alma Globe 5.80 Transat sailing race.",
+  "recent": [
+   {
+    "published": "2026-12-11T20:17:00+00:00",
+    "source": "Sail-World.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Sail-World.com"
+  ],
+  "title": "McIntyre Alma Globe 5.80 Transat",
+  "topic": "McIntyre Globe Transat race",
+  "us": false
+ },
  "me-lgip-engine-orders-milestone": {
   "alerted": null,
   "big_sent": false,
@@ -21629,16 +21670,16 @@
   "eff": 95,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "NTSB examines electrical component in investigation of Mississippi River tanker crash",
    "Tanker’s steering equipment failed before New Orleans riverboat crash, NTSB says",
    "NTSB: Tanker's rudder went hard to starboard before striking riverboat American Heritage in New Orleans",
    "NTSB Details Tanker Failure Before River Cruise Ship Sank",
    "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
-   "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work"
+   "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
+   "Coast Guard provides update on American Heritage wreckage removal"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-11T19:59:57+00:00",
+  "last_seen": "2026-12-11T20:38:41+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXBJY1Y0ZnppalN5QU56ZjRiSEdfMkVNdDlWOEdLQlY4emFoVE1vSk9ZMER1cU9Yc1Z5V00zRktjMXppbWR5bXh2OWpwV1FjVW8zT2M4XzJZdjBJcFQzNDZ0NkYwY3JjNWFHaVpOUXhNRWhFTnZTZTNmVlpDd1JpUlVYRG5sMTdBQVNENUFCVm5hcXFYODZn?oc=5",
    "published": "2026-12-11T17:51:00+00:00",
@@ -21660,6 +21701,11 @@
    {
     "published": "2026-12-11T17:51:00+00:00",
     "source": "WDSU",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T16:08:00+00:00",
+    "source": "KPLC 7 News",
     "trade": false
    }
   ],
@@ -21702,7 +21748,8 @@
    "Fox 10 News",
    "Baird Maritime",
    "cwibc.co.id",
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "KPLC 7 News"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -24191,56 +24238,31 @@
   "eff": 35,
   "first_seen": "2026-12-10T19:16:42+00:00",
   "headlines": [
-   "NTSB Calls for Stronger Bird-Strike Standards Following Hudson River Helicopter Crash",
-   "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
    "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
    "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
    "NTSB confirms bird strike led to deadly NYC helicopter crash, killing all passengers",
-   "Sightseeing helicopter collided with geese before crashing and killing all six aboard"
+   "Sightseeing helicopter collided with geese before crashing and killing all six aboard",
+   "WATCH VIDEO: Six People Died In A Helicopter Crash Over New York's Hudson River, Final Investigation Report Reveals Disturbing Details About What Happened Mid-Air",
+   "Hudson River Helicopter Crash: NTSB Blames Bird Strike"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T07:33:25+00:00",
+  "last_seen": "2026-12-11T20:38:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcTRZZzdWNWNWOEhJUUozTVl6UXl2ZzVwWGNqZFJBT3RGRloxQlp5M0VTN2tmQkpicDZ2NEZUQjVQcVhMcGlVNnlPSFJRbjI1MGVfRk1WMHdDYmk5QmQtMHJmSVlIdmtPNDFIQ1FLRnBXUVhES0VJX1ZDY0RKME1Md3d4NTc2dEtZVDZhSWxLOFRkb1hXMlM1aHRvX2JLR21XM1FFT21HaUxaQTBrMGhQMjA4eThTV19maDFFbDZBbUpCcGFmVmxuV1lmLVNzcEVlNUhlREFWSFJoT21feUpTdDZIcU5sbjcxVjB3Y0JJUEJUWWh5bmtySzFGX0xqUEJ3MC1MU2hTbHYyUTh4S24yamN3?oc=5",
-   "published": "2026-12-10T23:21:47+00:00",
-   "title": "NTSB confirms bird strike led to deadly NYC helicopter crash, killing all passengers"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEeWNrb2lyQVBqS19ZaVNndTBsdU1RbGdHWWFXaGZpUTNlb3pBSWNBa0JwaDgwcTRCMHV1MHBmaWpIWWxUOTN0OWJSamZYOHhLVlhoa3lHdUltcjJ5ZWRrQlVjN2MtZVpQSDBfWkVCbHNudFdWYXV1MW5xcG85dw?oc=5",
+   "published": "2026-12-11T13:24:16+00:00",
+   "title": "Hudson River Helicopter Crash: NTSB Blames Bird Strike"
   },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDlRMmk2bDRnRjhOdDVRcFFTS1hhSmxsU3pkVnRzcEtDWEt4SmRnVFZzZGNLVFI5REk2Nno0TFJVUnZqY284ZFZkcFZ2bENjMWc4S2xlcTNWSTF6bms3Ym01dWRNSlVCOE1GdkN5cU82cUI2ZjFCbUwyekF1Q1dvUE1PQkhuODdUTVVCX1JpeWdWYWFpZDJYMUI0YjJGVWdyTlE4LV9XTDNpZ0kzX2g2dE1tYWM4aVhyeDBpTTdvWWl4Vl9xU0pz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEeWNrb2lyQVBqS19ZaVNndTBsdU1RbGdHWWFXaGZpUTNlb3pBSWNBa0JwaDgwcTRCMHV1MHBmaWpIWWxUOTN0OWJSamZYOHhLVlhoa3lHdUltcjJ5ZWRrQlVjN2MtZVpQSDBfWkVCbHNudFdWYXV1MW5xcG85dw?oc=5",
   "names": [],
-  "one_line": "NTSB investigators confirm a sightseeing helicopter struck geese before crashing and killing all six people on board.",
+  "one_line": "The NTSB blamed a bird strike for the fatal Hudson River helicopter crash.",
   "recent": [
    {
-    "published": "2026-12-10T20:39:18+00:00",
-    "source": "ABC11 News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T19:44:26+00:00",
-    "source": "WFTV",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T21:12:58+00:00",
-    "source": "FOX 5 New York",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T23:21:47+00:00",
-    "source": "KTUL",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T23:21:31+00:00",
-    "source": "KSNV",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T20:31:15+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-11T13:24:16+00:00",
+    "source": "Aviation Nepal",
     "trade": false
    }
   ],
-  "score": 35,
+  "score": 42,
   "sources": [
    "NTSB (.gov)",
    "ABC11 News",
@@ -24248,9 +24270,11 @@
    "FOX 5 New York",
    "KTUL",
    "KSNV",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "The Sunday Guardian",
+   "Aviation Nepal"
   ],
-  "title": "NTSB investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
+  "title": "Hudson River Helicopter Crash: NTSB Blames Bird Strike",
   "topic": "NTSB helicopter bird-strike standards",
   "us": true
  },
@@ -25267,40 +25291,6 @@
   "title": "Petrol tanker crushes motorcycle in Ondo, kills two, injures three",
   "topic": "Tanker truck road crash",
   "us": false
- },
- "onslow-county-toy-giveaway": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-04T20:38:40+00:00",
-  "headlines": [
-   "Onslow County hosts toy giveaway at fire station on Dec. 5"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T20:38:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkZwYm9JSUdaX2psZHhyT0l5VDZ0ZnlMdllpVGtRSHpKVVpwM2YxYThhRWlKclZqUzF2TVBGMTg1VGQwQW1NTFdjMWlaLWwyZDZWRl9jX2FEY1l4Q0xhTWk4UTNQNlZfUkszWC1XLVlDWmlDVElPMXNLM0FZVHR4eE1uV29NWF9YajYyNzBKRi1RQmZfekNJTzlBaWFON1hOSDJMckZBS2x0NnNXeFE?oc=5",
-   "published": "2026-12-04T16:39:08+00:00",
-   "title": "Onslow County hosts toy giveaway at fire station on Dec. 5"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkZwYm9JSUdaX2psZHhyT0l5VDZ0ZnlMdllpVGtRSHpKVVpwM2YxYThhRWlKclZqUzF2TVBGMTg1VGQwQW1NTFdjMWlaLWwyZDZWRl9jX2FEY1l4Q0xhTWk4UTNQNlZfUkszWC1XLVlDWmlDVElPMXNLM0FZVHR4eE1uV29NWF9YajYyNzBKRi1RQmZfekNJTzlBaWFON1hOSDJMckZBS2x0NnNXeFE?oc=5",
-  "names": [],
-  "one_line": "Onslow County hosts a holiday toy giveaway at a local fire station.",
-  "recent": [
-   {
-    "published": "2026-12-04T16:39:08+00:00",
-    "source": "Yahoo",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Yahoo"
-  ],
-  "title": "Onslow County hosts toy giveaway at fire station on Dec. 5",
-  "topic": "Onslow County toy giveaway",
-  "us": true
  },
  "oosterdam-australia-new-zealand-2028": {
   "alerted": null,
@@ -28749,88 +28739,6 @@
   ],
   "title": "China Delivers World’s First Ro-Ro Ship With Six Rotor Sails To Carry Airbus Aircraft Parts",
   "topic": "Ro-Ro ship with rotor sails",
-  "us": false
- },
- "romania-cargo-tanker-collision": {
-  "alerted": "2026-12-04T11:54:10+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-04T20:09:38+00:00",
-  "brk_score": 65,
-  "eff": 6,
-  "first_seen": "2026-12-04T11:54:10+00:00",
-  "headlines": [
-   "A cargo ship loaded with corn collided with a sunflower oil tanker in Tulcea",
-   "Video: Two cargo ships collided in Romania",
-   "Cargo vessel suffers hull breach following collision with tanker",
-   "Video: Maneuvering Cargo Ship Hits Anchored Tanker",
-   "A new tank container has washed ashore near Sinemorets ᐉ News from Fakti.bg",
-   "Two Cargo Ships Collide Near Tulcea ᐉ News from Fakti.bg"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T20:09:38+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/video-maneuvering-cargo-ship-hits-anchored-tanker",
-   "published": "2026-12-04T17:07:36+00:00",
-   "title": "Video: Maneuvering Cargo Ship Hits Anchored Tanker"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG1hQnZBVXdzdDVwM3V3REtwN09vWkQ0aC1LaTlLa1QxcjdqU21CZXRTZE9vVnVWby1XeURLT205Sm55TFowaC1VRnpHTFRNajVQNXF2X1VrX2VXZDhjWjF4c1lGcERWcGhBRDBpSklBdUZJNTJab0lPc0ljZVlRVUhoRHp1R0VBSXNxR3o5TXg?oc=5",
-  "names": [],
-  "one_line": "A ship carrying maize and a sunflower oil tanker collide off the coast of Romania.",
-  "recent": [
-   {
-    "published": "2026-12-04T11:48:34+00:00",
-    "source": "Egyptian Gazette",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T11:34:06+00:00",
-    "source": "Internazionale",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T11:34:15+00:00",
-    "source": "Informat.ro",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T12:25:55+00:00",
-    "source": "UA.NEWS",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T15:59:08+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T17:07:36+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T12:33:00+00:00",
-    "source": "Fakti.bg",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T14:11:00+00:00",
-    "source": "Fakti.bg",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Egyptian Gazette",
-   "Internazionale",
-   "Informat.ro",
-   "UA.NEWS",
-   "safety4sea",
-   "The Maritime Executive",
-   "Fakti.bg"
-  ],
-  "title": "Maize ship, sunflower oil tanker collide off Romania",
-  "topic": "Maize ship and tanker collision off Romania",
   "us": false
  },
  "rotterdam-port-hydrogen-fire-resumption": {
@@ -33117,6 +33025,41 @@
   "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap",
   "topic": "Sydney ferry towed for scrap",
   "us": false
+ },
+ "syracuse-airport-drone-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T20:38:41+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-11T20:38:41+00:00",
+  "headlines": [
+   "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T20:38:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWJBVlkwZXM5SmVLQjMyNERKSHRHTS1wY2U4R0Q1alh2U0dXd3g0QTNaZl9JVHNUWURLb3V1RHpxUHpSSHF1djZ5OEZ5TVNSRDhkRTcyd29EMGpOOGFoTklFYXhFQW9qTDlyRHAtc1ZSaHJUWWkxRmUtN3RtbTNHbVJQZGJPMEJRb1Z6WU1QZjAwVzQ1bXdrWFhoMUhjR0FNbWtaSjNmd2ZJRWV1WmRHZU9BMzM1RzlzM0RBUWJVV0FVdWxQeXdBcA?oc=5",
+   "published": "2026-12-11T16:36:28+00:00",
+   "title": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWJBVlkwZXM5SmVLQjMyNERKSHRHTS1wY2U4R0Q1alh2U0dXd3g0QTNaZl9JVHNUWURLb3V1RHpxUHpSSHF1djZ5OEZ5TVNSRDhkRTcyd29EMGpOOGFoTklFYXhFQW9qTDlyRHAtc1ZSaHJUWWkxRmUtN3RtbTNHbVJQZGJPMEJRb1Z6WU1QZjAwVzQ1bXdrWFhoMUhjR0FNbWtaSjNmd2ZJRWV1WmRHZU9BMzM1RzlzM0RBUWJVV0FVdWxQeXdBcA?oc=5",
+  "names": [],
+  "one_line": "A Mattydale man was arrested for allegedly flying a drone over the Syracuse airport no-fly zone.",
+  "recent": [
+   {
+    "published": "2026-12-11T16:36:28+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
+  "topic": "Illegal drone flight arrest",
+  "us": true
  },
  "taean-oil-spill-anniversary": {
   "alerted": null,
