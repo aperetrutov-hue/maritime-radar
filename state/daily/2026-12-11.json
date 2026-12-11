@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 26,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -900,6 +900,27 @@
    "story": "venezuela-cocaine-seizure-caribbean",
    "title": "Venezuela says it seized 3.9 tonnes of suspected cocaine off La Tortuga",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-bird-strike-standards-helicopter",
+   "title": "Sightseeing helicopter collided with geese before crashing and killing all six aboard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "killer-whales-khor-fakkan",
+   "title": "Scientists perform health checks on orcas with drones and a poop-sniffing dog",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "villa-vie-odyssey",
+   "title": "42 sailors stranded on the multi-million dollar cruise ship Odyssey",
+   "us": true
   }
  ],
  "morning_sent": true,
