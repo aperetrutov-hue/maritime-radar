@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 85,
    "reason": "military report links accident to distractions from war in Iran",
    "title": "Military report finds distractions from war in Iran contributed to mid-air collision at Idaho air show"
+  },
+  {
+   "conf": 90,
+   "reason": "Article discusses Houthi/Iranian attacks on international shipping in the Red Sea and Gulf of Aden region.",
+   "title": "How a smugglers’ cove became front line in Iran’s war on shipping | Gulf Times"
   }
  ],
  "items": [
@@ -83,6 +88,34 @@
    "story": "boatus-derelict-vessels-new-orleans",
    "title": "BoatUS Foundation Convenes 150 Attendees in New Orleans to Address Derelict Vessels",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "former-texas-college-basketball-star-dies",
+   "title": "Former Texas College Basketball Star Dies at 24",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "cruise-excursion-river-tubing-death",
+   "title": "US Woman Dies On River Tubing Tour During Cruise Excursion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Crew managed to call 911 after capsizing in deadly SF boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "northrop-n-3pb-history",
+   "title": "Northrop N-3PB — History, Specs & Stories",
+   "us": false
   }
  ],
  "morning_sent": false,
