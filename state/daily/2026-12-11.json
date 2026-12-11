@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -1035,6 +1035,83 @@
    "score": 10,
    "story": "moby-drea-asbestos-removal",
    "title": "Partial asbestos removal completed on MOBY DREA in Taranto",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 42,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India achieves major milestone in deep-sea exploration: Made-in-India Matsya6000 reaches 503m depth in Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "Matsya 6000 Reaches 503 Metres In Uncrewed Sea Trials, India Moves Closer To Human Deep-Sea Exploration",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "killer-whales-khor-fakkan",
+   "title": "Killer whales spotted in UAE waters: Are they dangerous to humans?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bees-ferry-falconer",
+   "title": "Taking Flight: Falconer works to keep pests in check at Bees Ferry",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB reviews steering controls in tanker-riverboat crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cokaliong-ro-ro-marina-probes",
+   "title": "Marina orders shipping line to explain vessel grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "deep-sea-carrier-snails",
+   "title": "Deep-Sea Carrier Snails Are Picky Decorators, Choosing What to Glue to Their Shells",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "canada-orca-buffer-zone",
+   "title": "Canada Makes 1,000-Metre Buffer for Endangered Southern Resident Orcas Permanent",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "shipboard-firefighting-innovation",
+   "title": "Fighting fires without a fire brigade",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 28,
+   "story": "port-of-long-beach-2026-record",
+   "title": "Port of Long Beach is On Track to Break Past 10 Million TEU Mark for 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "classnk-indonesia-ship-recycling",
+   "title": "ClassNK Certifies Its First HKC Ship Recycling Facility in Indonesia",
    "us": false
   }
  ],
