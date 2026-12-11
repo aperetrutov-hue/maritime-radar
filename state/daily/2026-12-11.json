@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 87,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -285,6 +285,11 @@
    "conf": 90,
    "reason": "Connected to war-linked grain transit involving Ukraine and Russia.",
    "title": "Belarus could let Ukrainian grain transit to Baltic ports if Russia is unharmed"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Third Turkish Navy Reis-class submarine completes provisional acceptance"
   }
  ],
  "items": [
@@ -2316,6 +2321,27 @@
    "score": 95,
    "story": "mississippi-river-tanker-allision",
    "title": "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "california-historic-shipwreck-oil-leak",
+   "title": "1953 shipwreck leaking oil off California coast, impacting hundreds of seabirds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "What's next for the capsized American Heritage? See when, how it will be removed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "celebrity-river-cruises-onboard",
+   "title": "Celebrity River Cruises reveals onboard experiences for its 2 new ships",
    "us": true
   }
  ],
