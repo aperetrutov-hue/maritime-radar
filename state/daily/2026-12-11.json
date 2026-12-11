@@ -1,5 +1,5 @@
 {
- "ai_calls": 66,
+ "ai_calls": 71,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -223,6 +223,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran’s Guards say two oil tankers hit mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says ships that call at Israeli ports will be barred from Hormuz for two years"
   }
  ],
  "items": [
@@ -1961,6 +1971,90 @@
    "story": "lowest-astronomical-tide-explained",
    "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "portmiami-six-berth-overhaul",
+   "title": "Expanded $791m six-berth overhaul approved at PortMiami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mississippi-river-low-water-barges",
+   "title": "What Happens If The Mississippi Drops Too Low For Barges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "boa-barge-38-vigo-arrival",
+   "title": "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uncruise-adventures-wilderness-explorer-2027",
+   "title": "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "One dead, three critical after vehicle overturns on N1 in Limpopo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "nikolas-pateras-mass-ship-order",
+   "title": "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival agrees to pay $10.1 million to settle allegations its cruise ships violated environmental laws",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "vilano-inlet-sailboat-rescue",
+   "title": "Deep water: Two cling to tipped sailboat at Vilano Inlet until jet ski crew plucks them off",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "pasig-river-vessel-salvage",
+   "title": "Agencies Coordinate Pasig River Vessel Salvage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "french-navy-narco-sub",
+   "title": "French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "puerto-rico-migrant-narcotics-vessel-interdiction",
+   "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "houston-ship-channel-history",
+   "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America",
+   "us": true
   }
  ],
  "morning_sent": true,

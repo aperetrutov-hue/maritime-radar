@@ -3276,6 +3276,42 @@
   "topic": "Blue Angels return to Smyrna",
   "us": true
  },
+ "boa-barge-38-vigo-arrival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\""
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZ3F5RDF1eDZkcEhwcnhGOXpIeVk5V1lBNE4xdTRNVFphS0lZbVdoajI3dGpsMTRKeU1BWVUwU2hHUGdlV0VCUDNIb2JhNDdhcTZLbTFaa1pNeUhPREl6TktWMExnX1UzUWpMd0U3MVpJZUkyakRr?oc=5",
+   "published": "2026-12-11T13:59:23+00:00",
+   "title": "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\""
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZ3F5RDF1eDZkcEhwcnhGOXpIeVk5V1lBNE4xdTRNVFphS0lZbVdoajI3dGpsMTRKeU1BWVUwU2hHUGdlV0VCUDNIb2JhNDdhcTZLbTFaa1pNeUhPREl6TktWMExnX1UzUWpMd0U3MVpJZUkyakRr?oc=5",
+  "names": [
+   "Boa Barge 38",
+   "Boa Heimdal"
+  ],
+  "one_line": "The semi-submersible barge Boa Barge 38 arrived at the port of Vigo towed by the tugboat Boa Heimdal.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:59:23+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\"",
+  "topic": "Boa Barge 38 arrives in Vigo",
+  "us": false
+ },
  "bob-giles-inace-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -5443,15 +5479,15 @@
   "eff": 40,
   "first_seen": "2026-12-10T22:20:42+00:00",
   "headlines": [
-   "Carnival reaches deal with US prosecutors for $10m civil penalty over scrubber discharges",
    "Carnival to pay $10.1m penalty over scrubber wastewater violations",
    "Carnival to pay more than $10M over environmental violations, including in Maine",
    "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships",
    "Carnival to Pay $10.1M Over US Cruise Ship Pollution Allegations",
-   "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine"
+   "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
+   "Carnival agrees to pay $10.1 million to settle allegations its cruise ships violated environmental laws"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T14:40:37+00:00",
+  "last_seen": "2026-12-11T15:38:44+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXN0ckwxaUM3XzVZcUtBVkgtZFd4M3JjOEFHY3RPTjJkMThVQ1Rhd0w3eWVoeXQydFRDR2xYU0ZNWDJLQnNzNk5sY1ROV1FReG10SDY2ZUktel9xanZvbTNFbDJrZmxtdkdXblBWZFEyb3N3NU5jZTFLWkNNOW41cUpMTWp1Y3U5QXFqSU5GbnhJVjFIUjc4akJqeXZ4YUpORmxaN3VhbmVoTGt2bEM0RVA4SEdmWFhzdW9DeTUyNA?oc=5",
    "published": "2026-12-11T13:52:50+00:00",
@@ -5512,7 +5548,8 @@
    "WGME",
    "Marine Insight",
    "Marine News Magazine",
-   "Bangor Daily News"
+   "Bangor Daily News",
+   "WTHR"
   ],
   "title": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
   "topic": "Carnival pollution settlement",
@@ -5558,12 +5595,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 169,
+    "hours": 170,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.9,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 74032
+    "views": 74177
    }
   ]
  },
@@ -9194,12 +9231,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 162,
+    "hours": 163,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 1.9,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 174371
+    "views": 174434
    }
   ]
  },
@@ -12535,7 +12572,8 @@
    "Family of Georgia Firefighter Who Went Overboard on Cruise Allegedly Still Haven’t Seen Footage of His Fall: Report"
   ],
   "hot": "firefighter-man-overboard-footage-quest",
-  "last_seen": "2026-12-10T21:03:13+00:00",
+  "kind": "past_story",
+  "last_seen": "2026-12-11T15:39:47+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFBWWHN0RktNWUVyblNjMUM5d3pYT1ZpMVdVVkx1UkFnYVEyWVFWOW5BZGR0eW9pTS1Lbno4ZWJuLVV1YU5FWFpPQnJBbzBOeU5HWDVnaFN4NlNWbDFhcWxIVElUSGgxSXFTOVJiYVJ6dnd4SWF1dHlEQXVBM2ZWcWFpSjhlSVB5elJ3ZzBZOHRIMEhxMnIxUXMzVmJtUjNZNl9hVHhmVGxDOEs3Y2ZxT3FmQTlyX1drT0VqbUxNbDNNZ0NURnN6WA?oc=5",
    "published": "2026-12-10T20:54:56+00:00",
@@ -12544,7 +12582,8 @@
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUS1pVHhfb0g4cEVjMWhXV1FrMEM4SFloVVJmSF96bE9rbXVTSEhrQmhqcVE0TDk2bk56N2lLeWRXRGh3UGZoQTd4WGF4SThOWDVCclJvRmV5ckRkeHRKU3VqZGItRlBRaWxCbEJEWDZyUm1sTU9Oelo1UnU5QjZfbzBIeGc0Ylp2QTlmc3ZDMlVuTThUT0RINFpYeWtHUkRxY3FpblhDa2o3U2txX05LNTVXaEZtVlZWZWlTbDYxTnM?oc=5",
   "names": [
    "Leo Conlon",
-   "Kristy Conlon"
+   "Kristy Conlon",
+   "Allure of the Seas"
   ],
   "one_line": "The wife of a firefighter who went overboard on the Allure of the Seas is demanding access to the ship's video footage.",
   "recent": [
@@ -12610,7 +12649,18 @@
   "started": "2026-12-02T15:55:14+00:00",
   "title": "Wife of Firefighter Who Went Overboard on Allure of the Seas Demands Access to Ship’s Video Footage",
   "topic": "Firefighter man overboard investigation",
-  "us": true
+  "us": true,
+  "yt": [
+   {
+    "channel": "The Megaship Files",
+    "hours": 17,
+    "id": "x646Nnhy8C8",
+    "published": "2026-12-10T21:46:49+00:00",
+    "ratio": 22.9,
+    "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
+    "views": 23306
+   }
+  ]
  },
  "fish-byproducts-marine-oil-technology": {
   "alerted": null,
@@ -13004,42 +13054,6 @@
   ],
   "title": "5th murder suspect in Bradenton bar shooting arrested in Jamaica, deputies say",
   "topic": "Florida murder investigation arrest",
-  "us": true
- },
- "florida-pilot-puerto-rico-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T15:38:24+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-04T15:38:24+00:00",
-  "headlines": [
-   "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T15:38:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGJQQW51NkxqY3dtQ21fQUUxemlfdmd1UWZuUGlhdjJUdER2ZlIzRnl0SjNsdXdGYjV4aHJsWlhpbUVvX2cwd2Zua1pjUUZwQk1rbVgwUjNiWWQ2cXIzMW1GQk90OTdsZUNtVEd5NWhMd1hsb2gxSFp2Uk9FRWl5TWdpLUhRMl83elUzN0VvVzNyY2pu?oc=5",
-   "published": "2026-12-04T14:45:40+00:00",
-   "title": "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGJQQW51NkxqY3dtQ21fQUUxemlfdmd1UWZuUGlhdjJUdER2ZlIzRnl0SjNsdXdGYjV4aHJsWlhpbUVvX2cwd2Zua1pjUUZwQk1rbVgwUjNiWWQ2cXIzMW1GQk90OTdsZUNtVEd5NWhMd1hsb2gxSFp2Uk9FRWl5TWdpLUhRMl83elUzN0VvVzNyY2pu?oc=5",
-  "names": [],
-  "one_line": "A Florida pilot was rescued after crashing an aircraft into a Puerto Rico harbor.",
-  "recent": [
-   {
-    "published": "2026-12-04T14:45:40+00:00",
-    "source": "nationalenquirer.com",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "nationalenquirer.com"
-  ],
-  "title": "Florida Pilot Rescued After Crashing Into Puerto Rico Harbor",
-  "topic": "Plane crashes into harbor",
   "us": true
  },
  "florida-river-teen-seizure-rescue": {
@@ -13522,36 +13536,31 @@
  },
  "french-navy-narco-sub": {
   "alerted": "2026-12-11T14:40:37+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-11T14:40:37+00:00",
+  "brk_at": "2026-12-11T15:38:44+00:00",
   "brk_score": 78,
   "eff": 60,
   "first_seen": "2026-12-11T03:21:49+00:00",
   "headlines": [
-   "Massive cocaine haul seized in French Navy's largest operation of the year",
    "French navy thwarts attempt to smuggle seven tons of cocaine in Atlantic",
    "French Navy Seizes Seven Tonnes of Cocaine at Sea in the Antilles",
    "French navy finds seven tonnes of cocaine on a fishing boat in the Atlantic",
    "French Navy seizes over 7 tonnes of cocaine in Atlantic raid",
-   "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception"
+   "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
+   "French Navy seizes more than seven tonnes of cocaine in Atlantic interception"
   ],
   "hot": "french-navy-narco-sub",
-  "last_seen": "2026-12-11T14:40:37+00:00",
+  "last_seen": "2026-12-11T15:38:44+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkpJak80Tm1sSEY0WElXWlFqV0pHRkFETVRmeVdjTlplRm81UUR0X0RTa3JWOTdaSlFBS2ljSDRISVJNaGFWS294RXYwdUdWcV9May1hR2Joc0dpWEJYOVdfeGNYcHFlV2lhNXJ1STB6QjBPMVpKVm9xWTQxMTVBcDlNR3FvTGF4MWo2Uy03RXVPbXZCVGRMVnFQajZvRHVUcDBRT1lOOXQwU01ybk4ydUUtZ29Nb3RaSms4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vbzJ2UWtvbVFUMXdSMTB6eDdKRHV4RlJaWU44Y2ZxN1ROODNrNjU3YklQSmVLTkZxb25YUXp3NDdPSWwtSUpwNWx2M3lXcmxkYzltWWM4NDF2aGdzR3loMkdDYi1TT2xpTWp3T0FwbVFJQmtOVFU0c19R?oc=5",
    "published": "2026-12-11T13:31:08+00:00",
-   "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception"
+   "title": "French Navy seizes more than seven tonnes of cocaine in Atlantic interception"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkpJak80Tm1sSEY0WElXWlFqV0pHRkFETVRmeVdjTlplRm81UUR0X0RTa3JWOTdaSlFBS2ljSDRISVJNaGFWS294RXYwdUdWcV9May1hR2Joc0dpWEJYOVdfeGNYcHFlV2lhNXJ1STB6QjBPMVpKVm9xWTQxMTVBcDlNR3FvTGF4MWo2Uy03RXVPbXZCVGRMVnFQajZvRHVUcDBRT1lOOXQwU01ybk4ydUUtZ29Nb3RaSms4?oc=5",
   "names": [],
   "one_line": "The French Navy seizes more than seven tonnes of cocaine in an Atlantic Ocean interception.",
   "recent": [
-   {
-    "published": "2026-12-11T03:10:14+00:00",
-    "source": "Roya News",
-    "trade": false
-   },
    {
     "published": "2026-12-11T04:50:37+00:00",
     "source": "Report.az",
@@ -13576,6 +13585,11 @@
     "published": "2026-12-11T13:31:08+00:00",
     "source": "Euronews.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T13:31:08+00:00",
+    "source": "Yahoo News Singapore",
+    "trade": false
    }
   ],
   "score": 78,
@@ -13585,7 +13599,8 @@
    "The Maritime Executive",
    "Antigua News",
    "la Repubblica",
-   "Euronews.com"
+   "Euronews.com",
+   "Yahoo News Singapore"
   ],
   "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
   "topic": "French Navy cocaine seizure",
@@ -15677,46 +15692,6 @@
   "topic": "Highfield Boats and Honda Marine partnership",
   "us": true
  },
- "highway-17-hit-and-run-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-04T13:50:13+00:00",
-  "headlines": [
-   "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
-   "Bond denied for man charged in woman's hit-and-run death"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T15:38:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
-   "published": "2026-12-04T04:07:22+00:00",
-   "title": "Bond denied for man charged in woman's hit-and-run death"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQWGpma3NPb09sbkNPQXViSzlMalJIa1Jra3Y4V3BMQVRiME5yYUQxbVd1T0tLdFR6bk1NNTQtUHNRQjdQWjd6WnJMN2VCN3QwODNZVEhZellqZDlJMmRoalFLMEFZNGpUZUxqbi0yNS1WeFVHc1poWHR0VS12SUFrWFB6ZGRxblVKV3FWcDN6SzFOeUVfXzhScEZjQ2U4OE9DeTJ6bGN2bngzdm02YWd0NEg5UFhfbDVyOFVUeF9wOXVYM1lZSWJQRVZIN240bjRValNBYUduLW9odHFoRTJfUjFUWENzYjNJQW5peDktb00weDJjZmNXODBPd1VqOXlsTXJrdHUySjVnMHp4ZzdRNmxDMFd2NHF5akF5anFrTmJGOGpBT0lhdXFDQ3Yyb0E3YzhyYXNfaTM?oc=5",
-  "names": [],
-  "one_line": "A man was charged in a fatal highway hit-and-run and denied bond.",
-  "recent": [
-   {
-    "published": "2026-12-04T04:07:22+00:00",
-    "source": "WPDE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T04:07:22+00:00",
-    "source": "WPDE",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WPDE"
-  ],
-  "title": "Man charged Highway 17 hit-and-run that killed 79-year-old woman, denied bond",
-  "topic": "Hit-and-run suspect denied bond",
-  "us": true
- },
  "highway-4-discovery-bay-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16403,6 +16378,39 @@
   ],
   "title": "One dead, two hospitalized after fiery crash at Houston-area intersection",
   "topic": "Houston area fiery crash",
+  "us": true
+ },
+ "houston-ship-channel-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/freedom-needed-a-harbor-houston-ship-545006",
+   "published": "2026-12-11T15:23:38+00:00",
+   "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America"
+  },
+  "link": "https://www.marinelink.com/news/freedom-needed-a-harbor-houston-ship-545006",
+  "names": [],
+  "one_line": "An article traces the history of how the Houston Ship Channel transformed into a major commercial shipping lane.",
+  "recent": [
+   {
+    "published": "2026-12-11T15:23:38+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America",
+  "topic": "Houston Ship Channel history",
   "us": true
  },
  "human-error-maritime-disasters": {
@@ -19203,6 +19211,41 @@
   "topic": "Raising lifeboat safety standards",
   "us": false
  },
+ "limpopo-n1-vehicle-overturn": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T15:38:44+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "One dead, three critical after vehicle overturns on N1 in Limpopo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEtMTHhCRWw3Sm14aVJNbG5JbHYyYmpRNWUxUmdOZkZ3Z2xSWGdna1NDWEtsc0t3T2FZRU0tOHZrblZKdUpJM180SUd2MmJWWHF0MWx0RkhkV3g4MFZyQi1nVnpyQUxnXzZmalF4NGtscGVhWnZHM0EzSXA4QkxQTzRsY3pvVzd6S1lYZzFHeXZrQ29FTHF1UDNjVkFCTTNM?oc=5",
+   "published": "2026-12-11T09:07:27+00:00",
+   "title": "One dead, three critical after vehicle overturns on N1 in Limpopo"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEtMTHhCRWw3Sm14aVJNbG5JbHYyYmpRNWUxUmdOZkZ3Z2xSWGdna1NDWEtsc0t3T2FZRU0tOHZrblZKdUpJM180SUd2MmJWWHF0MWx0RkhkV3g4MFZyQi1nVnpyQUxnXzZmalF4NGtscGVhWnZHM0EzSXA4QkxQTzRsY3pvVzd6S1lYZzFHeXZrQ29FTHF1UDNjVkFCTTNM?oc=5",
+  "names": [],
+  "one_line": "One person died and three were left in critical condition after a vehicle overturned on the N1 in Limpopo.",
+  "recent": [
+   {
+    "published": "2026-12-11T09:07:27+00:00",
+    "source": "SABC News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SABC News"
+  ],
+  "title": "One dead, three critical after vehicle overturns on N1 in Limpopo",
+  "topic": "Limpopo vehicle crash",
+  "us": false
+ },
  "literary-guild-library-donation": {
   "alerted": null,
   "big_sent": false,
@@ -21510,6 +21553,39 @@
   "topic": "Stolen boat and drugs seized",
   "us": true
  },
+ "mississippi-river-low-water-barges": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "What Happens If The Mississippi Drops Too Low For Barges"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeURFZFV2TFp6ZlllWVllamx0dXpoTWktTGpwb2JKVFF2c2VhM2ZCbUNaSmVjZEdkaVhBSThUdHE1QW5zMEg4djZpeWluSDI0dVhBS083YlJyRXNZaXFkcU92YmRLM201OGExTmlOeU1pdzFUUjdId25PbzIxOG9fd0RHaHJBSkMtQWxjck96dkU3c09HTksyNTdUVQ?oc=5",
+   "published": "2026-12-11T15:00:00+00:00",
+   "title": "What Happens If The Mississippi Drops Too Low For Barges"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeURFZFV2TFp6ZlllWVllamx0dXpoTWktTGpwb2JKVFF2c2VhM2ZCbUNaSmVjZEdkaVhBSThUdHE1QW5zMEg4djZpeWluSDI0dVhBS083YlJyRXNZaXFkcU92YmRLM201OGExTmlOeU1pdzFUUjdId25PbzIxOG9fd0RHaHJBSkMtQWxjck96dkU3c09HTksyNTdUVQ?oc=5",
+  "names": [],
+  "one_line": "An analysis examines the operational impacts on barge traffic if Mississippi River water levels drop too low.",
+  "recent": [
+   {
+    "published": "2026-12-11T15:00:00+00:00",
+    "source": "WorldAtlas",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "WorldAtlas"
+  ],
+  "title": "What Happens If The Mississippi Drops Too Low For Barges",
+  "topic": "Mississippi River water levels",
+  "us": true
+ },
  "mississippi-river-rescue-packers-saints": {
   "alerted": null,
   "big_sent": false,
@@ -23768,6 +23844,33 @@
   "title": "AFC North teams need to pay attention to Ravens’ WR Zay Flowers’ latest comments",
   "topic": "NFL football commentary",
   "us": true
+ },
+ "nikolas-pateras-mass-ship-order": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZsSjh6Sk9DZjMzTXQ4ZDJJRUlFTWVQeWozLWh2Q0NieEtSMG16clVWbUZDRWh3OV9BQUxaRWNTNUJPLWQ0eFdCXzM3bzlDdkRUeWpmaUQ5RWZVXy1FRUxxTGo3cmtnblBfaVhLVTBlUXVQSEFvS3dISGhOMEM3eHB6S3F3aERVWGZpSFcxRk8yczJoY0wzNHYwY3JDdkltVlF2OE9uTTJGX1hmd1BzQjR1VU5pLUdwejdMRTRjbExaWk0?oc=5",
+   "published": "2026-12-10T23:23:08+00:00",
+   "title": "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZsSjh6Sk9DZjMzTXQ4ZDJJRUlFTWVQeWozLWh2Q0NieEtSMG16clVWbUZDRWh3OV9BQUxaRWNTNUJPLWQ0eFdCXzM3bzlDdkRUeWpmaUQ5RWZVXy1FRUxxTGo3cmtnblBfaVhLVTBlUXVQSEFvS3dISGhOMEM3eHB6S3F3aERVWGZpSFcxRk8yczJoY0wzNHYwY3JDdkltVlF2OE9uTTJGX1hmd1BzQjR1VU5pLUdwejdMRTRjbExaWk0?oc=5",
+  "names": [],
+  "one_line": "Greek shipping owner Nikolas Pateras has firmed up a milestone order for up to 30 new ships.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships",
+  "topic": "Greek owner massive ship order",
+  "us": false
  },
  "nipah-virus-telangana": {
   "alerted": null,
@@ -26586,6 +26689,39 @@
   "topic": "Surfing tournament victory",
   "us": false
  },
+ "pasig-river-vessel-salvage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "Agencies Coordinate Pasig River Vessel Salvage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2UxN2RPMXI4YV9Kb3pEQmo2bWIxbUJwYVJoRmpiVmwxbks2ZGJjSF90eVV2NEpJaWVmRmV4VU9TT3FUU1ZqMWlsUXlzYlBsbWp0bDBCamNYVkJCbUdBeU56dGxJODQ0UGJEX1NNbTkxNl9GQnNEY3N3THotMG9sLWxfUHpNWnMwMTN4TnQ3OUFlTWhFd0F5Y2dR?oc=5",
+   "published": "2026-12-11T14:34:00+00:00",
+   "title": "Agencies Coordinate Pasig River Vessel Salvage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2UxN2RPMXI4YV9Kb3pEQmo2bWIxbUJwYVJoRmpiVmwxbks2ZGJjSF90eVV2NEpJaWVmRmV4VU9TT3FUU1ZqMWlsUXlzYlBsbWp0bDBCamNYVkJCbUdBeU56dGxJODQ0UGJEX1NNbTkxNl9GQnNEY3N3THotMG9sLWxfUHpNWnMwMTN4TnQ3OUFlTWhFd0F5Y2dR?oc=5",
+  "names": [],
+  "one_line": "Government agencies are coordinating the salvage of a sunken vessel in the Pasig River.",
+  "recent": [
+   {
+    "published": "2026-12-11T14:34:00+00:00",
+    "source": "Metro News Central",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Metro News Central"
+  ],
+  "title": "Agencies Coordinate Pasig River Vessel Salvage",
+  "topic": "Pasig River vessel salvage",
+  "us": false
+ },
  "paul-zukunft-death": {
   "alerted": null,
   "big_sent": false,
@@ -27710,6 +27846,39 @@
   "topic": "Fishing vessel sinks in Portland Harbor",
   "us": true
  },
+ "portmiami-six-berth-overhaul": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "Expanded $791m six-berth overhaul approved at PortMiami"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakUzWTZsZzBycjIwNEdNNzY5eVQta1RUSVloTFMxd3o5M0p1M2w4enFISDUxSUNXdmJ6VUhDa2J6WmpEX010alBKVzVsUGRna2JkamlRazZxVEJGR2tJaGZjclNZSF9hRGxFOEFBMnFKbkI0WXZrX2xRYjBEQVZOb3BYVENmaDc0U3h3SU83eTVWdnZzajZZWXEtYzdNekJ5U1loTlNzTFI?oc=5",
+   "published": "2026-12-11T14:41:36+00:00",
+   "title": "Expanded $791m six-berth overhaul approved at PortMiami"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakUzWTZsZzBycjIwNEdNNzY5eVQta1RUSVloTFMxd3o5M0p1M2w4enFISDUxSUNXdmJ6VUhDa2J6WmpEX010alBKVzVsUGRna2JkamlRazZxVEJGR2tJaGZjclNZSF9hRGxFOEFBMnFKbkI0WXZrX2xRYjBEQVZOb3BYVENmaDc0U3h3SU83eTVWdnZzajZZWXEtYzdNekJ5U1loTlNzTFI?oc=5",
+  "names": [],
+  "one_line": "PortMiami has approved an expanded $791 million six-berth infrastructure overhaul.",
+  "recent": [
+   {
+    "published": "2026-12-11T14:41:36+00:00",
+    "source": "Seatrade Cruise News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Seatrade Cruise News"
+  ],
+  "title": "Expanded $791m six-berth overhaul approved at PortMiami",
+  "topic": "PortMiami berth overhaul",
+  "us": true
+ },
  "portuguese-navy-drone-carrier": {
   "alerted": null,
   "big_sent": false,
@@ -27961,6 +28130,41 @@
   ],
   "title": "Carnival Celebrates Progreso’s Tourism Milestone",
   "topic": "Progreso cruise passenger milestone",
+  "us": true
+ },
+ "puerto-rico-migrant-narcotics-vessel-interdiction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T15:38:44+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNektRMjU2YWdra0hfWUtKVjVzaUlIcE93a05pbFhPWmJRMmFMbkJzbTk0NjFfaXBYRzlWOTJac19UUTg1WHJieWpKMDZqQlFkdWk4cEpVaW9DU0VaSXVtMWxNOTRvVUdUcGJUZTRsZ0Jpbkljdzl3cTRrUk5qWXVyaXJEeURKNlc4MWdwQjFMQUdVaHJkWkMwX0VXcHJ0eGJLRHFrM1VYQzY5SGxZeDJ4TmZKQVRuUzhHQy15UjhKUllMQQ?oc=5",
+   "published": "2026-12-11T15:37:00+00:00",
+   "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNektRMjU2YWdra0hfWUtKVjVzaUlIcE93a05pbFhPWmJRMmFMbkJzbTk0NjFfaXBYRzlWOTJac19UUTg1WHJieWpKMDZqQlFkdWk4cEpVaW9DU0VaSXVtMWxNOTRvVUdUcGJUZTRsZ0Jpbkljdzl3cTRrUk5qWXVyaXJEeURKNlc4MWdwQjFMQUdVaHJkWkMwX0VXcHJ0eGJLRHFrM1VYQzY5SGxZeDJ4TmZKQVRuUzhHQy15UjhKUllMQQ?oc=5",
+  "names": [],
+  "one_line": "Authorities interdicted a migrant and narcotics-laden vessel near the Puerto Rico coastline.",
+  "recent": [
+   {
+    "published": "2026-12-11T15:37:00+00:00",
+    "source": "Breitbart",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Breitbart"
+  ],
+  "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline",
+  "topic": "Vessel interdiction near Puerto Rico",
   "us": true
  },
  "pune-station-expansion": {
@@ -32422,12 +32626,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 88,
+    "hours": 89,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.5,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 123345
+    "views": 123871
    }
   ]
  },
@@ -35749,6 +35953,41 @@
   "topic": "Military medevac in Alaska",
   "us": true
  },
+ "uncruise-adventures-wilderness-explorer-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T15:38:44+00:00",
+  "headlines": [
+   "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T15:38:44+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17038-uncruise-adventures-return-wilderness-explorer-alaska",
+   "published": "2026-12-11T15:38:44+00:00",
+   "title": "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027"
+  },
+  "link": "https://www.cruisemapper.com/news/17038-uncruise-adventures-return-wilderness-explorer-alaska",
+  "names": [
+   "Wilderness Explorer"
+  ],
+  "one_line": "UnCruise Adventures announced that its ship Wilderness Explorer will resume Alaskan cruises in 2027.",
+  "recent": [
+   {
+    "published": "2026-12-11T15:38:44+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027",
+  "topic": "Wilderness Explorer Alaskan cruises",
+  "us": true
+ },
  "uniworld-ss-antoinette-bonn": {
   "alerted": null,
   "big_sent": false,
@@ -36672,12 +36911,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 135,
+    "hours": 136,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.6,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 37494
+    "views": 37714
    }
   ]
  },
@@ -36704,12 +36943,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 15,
+    "hours": 16,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 1.6,
+    "ratio": 1.7,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 22755
+    "views": 23851
    }
   ]
  },
@@ -37474,14 +37713,15 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T13:32:52+00:00",
+  "brk_at": "2026-12-11T15:38:44+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-11T13:32:52+00:00",
   "headlines": [
-   "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off"
+   "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off",
+   "Deep water: Two cling to tipped sailboat at Vilano Inlet until jet ski crew plucks them off"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T13:32:52+00:00",
+  "last_seen": "2026-12-11T15:38:44+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fLVpDZVB2YlR4dGlTNmJqcUY1SG9nWGdoSHhjOFFDRXRWajhkaWNTZEU1bFBvRW1RN0FJOFBUWjhaS1R4ZDN1Z3MxNTBnTDNZMmhzOTBLSWE4QU4yc0pXMWFUM3AxYmREQW5n?oc=5",
    "published": "2026-12-11T13:30:00+00:00",
@@ -37493,6 +37733,11 @@
   "recent": [
    {
     "published": "2026-12-11T13:30:00+00:00",
+    "source": "St. Johns Citizen",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T13:29:35+00:00",
     "source": "St. Johns Citizen",
     "trade": false
    }
@@ -38733,12 +38978,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 225,
+    "hours": 226,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 3.2,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 36342
+    "views": 36486
    }
   ]
  },
@@ -38779,12 +39024,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 144,
+    "hours": 145,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 84564
+    "views": 84584
    }
   ]
  },
@@ -38813,7 +39058,7 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 145,
+    "hours": 146,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.5,
@@ -38844,12 +39089,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 48,
+    "hours": 49,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 2.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 117749
+    "views": 119196
    }
   ]
  },
@@ -38875,30 +39120,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 131271
+    "views": 131591
    },
    {
     "channel": "Unreal Zone",
-    "hours": 24,
+    "hours": 25,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 58599
+    "views": 59040
    },
    {
     "channel": "Unreal Zone",
-    "hours": 120,
+    "hours": 121,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 34474
+    "views": 34561
    }
   ]
  },
@@ -38948,21 +39193,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 192,
+    "hours": 193,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 68094
+    "views": 68076
    },
    {
     "channel": "Unreal Zone",
-    "hours": 168,
+    "hours": 169,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 47877
+    "views": 47960
    }
   ]
  },
@@ -38988,12 +39233,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 213,
+    "hours": 214,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.6,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 283447
+    "views": 283702
    }
   ]
  },
