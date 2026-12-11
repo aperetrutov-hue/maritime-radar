@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 73,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -2055,6 +2055,20 @@
    "story": "houston-ship-channel-history",
    "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard expected to address removal plan for capsized American Heritage cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
+   "title": "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first",
+   "us": false
   }
  ],
  "morning_sent": true,

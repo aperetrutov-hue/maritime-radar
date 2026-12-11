@@ -885,19 +885,19 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Electrical failure suspected in New Orleans cargo ship crash",
    "Judge consolidates legal actions after American Heritage sinking",
    "NTSB Details Tanker Collision That Sank American Heritage",
    "A 298-foot river cruise ship has lain on her side at a New Orleans wharf since a tanker hit her on November 13, and because her hull is too lightly built to be pulled upright, salvors are bringing in a heavy grab to tear her apart right where she lies",
    "American Heritage Hit by Tanker While Docked in New Orleans",
-   "Coast Guard to provide update on American Heritage wreck removal plan"
+   "Coast Guard to provide update on American Heritage wreck removal plan",
+   "Coast Guard expected to address removal plan for capsized American Heritage cruise ship"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-11T13:13:30+00:00",
+  "last_seen": "2026-12-11T15:48:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVjFaSzdjX1J5RF9EN1AtdFU2V3RHVmlZUE9od29aQTlMU2NMS1VoNmRQQTJvVDNpUXM5bG5XNHNrbUJ1bFEwRGktSkxkVWFJODRrY2NLUDI1VEFJTkJWODMzdmQwTnVCX0VwQ2RQckU5QnF6VjRLaTBjQ0hBRXhtSVo4d3kyOE9zZkh0YVNFcVpBS3p5UTNDNFA5cUdtTnduREJncm42UC1LaTlvUU5qUHN4WTh4R0l2LWtENi0xQWFhd05GWEFDb2VUclRnZ3JVbDVvNWdPMmxSSkoyNTRMZ0RkWExhTGpo?oc=5",
-   "published": "2026-12-11T13:06:23+00:00",
-   "title": "Coast Guard to provide update on American Heritage wreck removal plan"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXBJY1Y0ZnppalN5QU56ZjRiSEdfMkVNdDlWOEdLQlY4emFoVE1vSk9ZMER1cU9Yc1Z5V00zRktjMXppbWR5bXh2OWpwV1FjVW8zT2M4XzJZdjBJcFQzNDZ0NkYwY3JjNWFHaVpOUXhNRWhFTnZTZTNmVlpDd1JpUlVYRG5sMTdBQVNENUFCVm5hcXFYODZn?oc=5",
+   "published": "2026-12-11T15:41:00+00:00",
+   "title": "Coast Guard expected to address removal plan for capsized American Heritage cruise ship"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -911,6 +911,11 @@
    {
     "published": "2026-12-11T13:06:23+00:00",
     "source": "WWLTV.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-11T15:41:00+00:00",
+    "source": "WDSU",
     "trade": false
    }
   ],
@@ -1316,10 +1321,11 @@
   "breaking": false,
   "first_seen": "2026-12-11T14:01:51+00:00",
   "headlines": [
-   "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier"
+   "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
+   "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T14:01:51+00:00",
+  "last_seen": "2026-12-11T15:48:21+00:00",
   "latest": {
    "link": "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986",
    "published": "2026-12-11T13:22:01+00:00",
@@ -1335,11 +1341,17 @@
     "published": "2026-12-11T13:22:01+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-11T09:41:39+00:00",
+    "source": "Dry Bulk",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Dry Bulk"
   ],
   "title": "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
   "topic": "Dual wind propulsion bulk carrier",
