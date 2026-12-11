@@ -2249,69 +2249,6 @@
   "topic": "MAIB report on cargo loss",
   "us": false
  },
- "baltic-klipper-container-loss": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T13:33:18+00:00",
-  "brk_score": 45,
-  "eff": -2,
-  "first_seen": "2026-12-03T00:29:20+00:00",
-  "headlines": [
-   "Why did the Baltic Klipper lose 16 containers off the Isle of Wight? Lashings were partly removed early",
-   "MAIB: Crew Removed Container Locks Causing Lose Of Boxes While Maneuvering",
-   "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
-   "Investigation reveals why shipping containers washed up on West Sussex beaches",
-   "UK investigators link loss of 16 containers from cargo ship off Portsmouth to early unlashing",
-   "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:30:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55VzJHWFJkMFpvVnh5X21WdGtEUGdybVVxUTFSWnZUUVEyTGo5YndGVW8ySGxhb094MXhJSjJxWXgtX09hbXVUUFU1aW9xbFhWUFBGQU5NV3ZQdmtscXo0MHBaN0hoQTZkNE9fcTFFSGdJR2gzUlpCdTN3?oc=5",
-   "published": "2026-12-04T12:29:05+00:00",
-   "title": "Cargo Ship Baltic Klipper Lost 16 Containers Mostly Filled With Bananas After Rolling Off Isle Of Wight"
-  },
-  "link": "https://maritime-executive.com/article/maib-crew-removed-container-locks-causing-lose-of-boxes-while-maneuvering",
-  "names": [
-   "Baltic Klipper"
-  ],
-  "one_line": "UK marine investigators blame the crew of the Baltic Klipper for the loss of 16 containers in the Solent.",
-  "recent": [
-   {
-    "published": "2026-12-04T11:06:26+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T12:29:05+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "UK MAIB",
-   "Isle of Wight County Press",
-   "Marine Industry News",
-   "Yahoo News New Zealand",
-   "cwibc.co.id",
-   "SuaraGarut.ID",
-   "TradeWinds News",
-   "BBC",
-   "Diplomacy and Law",
-   "Demokratis.co.id",
-   "AOL.co.uk",
-   "Nacionale",
-   "The Maritime Executive",
-   "V2 Radio",
-   "Baird Maritime",
-   "Marine Insight"
-  ],
-  "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
-  "topic": "Baltic Klipper container loss",
-  "us": false
- },
  "basketball-metaphor-warriors-jazz": {
   "alerted": null,
   "big_sent": false,
@@ -5470,19 +5407,19 @@
   "eff": 40,
   "first_seen": "2026-12-10T22:20:42+00:00",
   "headlines": [
-   "Carnival To Pay $10.1M Over Cruise Ship Water Pollution",
    "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges",
    "Carnival reaches deal with US prosecutors for $10m civil penalty over scrubber discharges",
    "Carnival to pay $10.1m penalty over scrubber wastewater violations",
    "Carnival to pay more than $10M over environmental violations, including in Maine",
-   "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships"
+   "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships",
+   "Carnival to Pay $10.1M Over US Cruise Ship Pollution Allegations"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T13:23:15+00:00",
+  "last_seen": "2026-12-11T13:32:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGd4ZzltYk5WaXd4NWlLUS1LWmp5MzFacTdDZm5EOWNSc0ZnMHZnSWlfNXp2WVNNZTJyNHFnaFU2b1NSLTg5Z09EU1B1c0dIVC1wMFRheDBpUm1NVFd2ei1rMVZWOFptX1hfbldlNFpDODZicHBxbnIyeE9lZE9Ma3hiRXVSYnhRaFY1c3VQd1d4UHVlaEFjLTk2MWtnaGI1UG51a1Z1eV9FNmxDTVR3ZQ?oc=5",
-   "published": "2026-12-11T12:38:47+00:00",
-   "title": "World's Largest Cruise Company To Pay $10.1 Million Over Alleged Wastewater Discharges From 88 Ships"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9qOG9FdU9zNGNyemdadF9tOTdITS1oNDJaQndXbkUxcmkxdm1hdVkzU0g0X3pPRFRIa05NcEpjMHl1NEdmWG9QcDZGTHR5MDhwOFl1T21XNzVRTF9qUk5sdkpuYUFDeUNTWWZaQmFpSFcycFZ6SU1FQnNfbzJIRFp6WmQ?oc=5",
+   "published": "2026-12-11T13:25:44+00:00",
+   "title": "Carnival to Pay $10.1M Over US Cruise Ship Pollution Allegations"
   },
   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
   "names": [],
@@ -5517,6 +5454,11 @@
     "published": "2026-12-11T12:38:47+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T13:25:44+00:00",
+    "source": "Marine News Magazine",
+    "trade": false
    }
   ],
   "score": 40,
@@ -5527,7 +5469,8 @@
    "TradeWinds News",
    "Baird Maritime",
    "WGME",
-   "Marine Insight"
+   "Marine Insight",
+   "Marine News Magazine"
   ],
   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
   "topic": "Carnival pollution settlement",
@@ -17980,63 +17923,6 @@
   ],
   "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
   "topic": "Kairos tanker grounding Sozopol",
-  "us": false
- },
- "kairos-tanker-sailor-rescue-sozopol": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T15:00:52+00:00",
-  "brk_score": 58,
-  "eff": -4,
-  "first_seen": "2026-12-03T15:00:52+00:00",
-  "headlines": [
-   "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
-   "Bulgaria Evacuates Last Two Chinese Sailors from Stranded Tanker Kairos",
-   "Bulgarian military evacuates last two sailors from tanker aground near Sozopol",
-   "Final two seafarers on grounded Kairos want to go home",
-   "Maritime Administration surveys the seabed around Kairos off Sozopol",
-   "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T13:30:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHNSYldjUzdyLTRtSUVoT3hlOFRabXJhbUd1VTFUYk9uUVJMVVlzSGU5blV5U3RYdTBoMnBQN1hMVjhnSWJCWnNNWWFEaENxaU9NcF9RWGlUbDlET3RNenMzRVVTOUt5dkVxTHRXcEJlNllvSUdmemVfaFNfSUNqaFg0dUM?oc=5",
-   "published": "2026-12-04T12:25:11+00:00",
-   "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbi11QTZrSFZpeEN0RUFDTWlaSGtyOWlXUElMSWhldGhJWDM3WDBsdG1ObnJzZHpZQk1JckJocmlKbUpHNjNYRmtabzFocnkxUkhvU3JGUEo1bXpBVGRkUWdobllWRTNINU4tLW9hU19lclVtXzc2bWZZYWhBVUJXbmRtMHNhS1JoOGRmZzhlZ3poX21DM0l5bGllczNjS0RWZ3ZRRzdlUHVoT0RoZmFjLXdicExqejEzM2FJ0gG7AUFVX3lxTFBuLXVBNmtIVml4Q3RFQUNNaVpIa3I5aVdQSUxJaGV0aElYMzdYMGx0bU5ucnNkellCTUlyQmhyaUptSkc2M1hGa1pvMWhyeTFSSG9TckZQSjVtekFUZGRRZ2huWVZFM0g1Ti0tb2FTX2VyVW1fNzZtZllhaEFVQlduZG0wc2FLUmg4ZGZnOGVnemhfbUMzSXlsaWVzM2NLRFZndlFHN2VQdWhPRGhmYWMtd2JwTGp6MTMzYUk?oc=5",
-  "names": [
-   "Kairos"
-  ],
-  "one_line": "A military helicopter hoisted two Chinese sailors off the tanker Kairos near Sozopol.",
-  "recent": [
-   {
-    "published": "2026-12-04T06:47:15+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-04T08:36:14+00:00",
-    "source": "BurgasMedia",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T12:25:11+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 58,
-  "sources": [
-   "BurgasMedia",
-   "Novinite.com",
-   "The Sofia Globe",
-   "Insurance Marine News",
-   "Marine Insight"
-  ],
-  "title": "Military helicopter lifts two Chinese sailors off tanker Kairos near Sozopol",
-  "topic": "Sailor rescue from tanker Kairos",
   "us": false
  },
  "kaizen-hybrid-catamaran": {
@@ -35911,6 +35797,39 @@
   "topic": "US 191 vehicle rollover",
   "us": true
  },
+ "us-drone-gps-denied-ship-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T13:32:52+00:00",
+  "headlines": [
+   "US Drone Built For GPS-Denied Landings Recovered On Ship Moving At 12 Knots"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:32:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUxkN2VKZTh1ZWhJeXktVVMwbnNSRk1jLWZzWjN5eGw2NzlYQ2E0SGxTMmNjNmsyenU0dWxMR0V0RWYzNW01U0pYc0VabXNHYkxFZVRMdGJ0U2ExaXVrZXFhWkN4bE5yc2hRUnpEaUdTMC1DU2lzQnNEM2ZUbWlodEFqR1hJLVE5N3Y2WGRiek0xTUZsZjNmUUJmdEZmS2ZhTUZUWkMxalZnVzNSUXVVQg?oc=5",
+   "published": "2026-12-11T12:43:21+00:00",
+   "title": "US Drone Built For GPS-Denied Landings Recovered On Ship Moving At 12 Knots"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUxkN2VKZTh1ZWhJeXktVVMwbnNSRk1jLWZzWjN5eGw2NzlYQ2E0SGxTMmNjNmsyenU0dWxMR0V0RWYzNW01U0pYc0VabXNHYkxFZVRMdGJ0U2ExaXVrZXFhWkN4bE5yc2hRUnpEaUdTMC1DU2lzQnNEM2ZUbWlodEFqR1hJLVE5N3Y2WGRiek0xTUZsZjNmUUJmdEZmS2ZhTUZUWkMxalZnVzNSUXVVQg?oc=5",
+  "names": [],
+  "one_line": "A US drone built for GPS-denied landings was successfully recovered on a moving ship.",
+  "recent": [
+   {
+    "published": "2026-12-11T12:43:21+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Drone Built For GPS-Denied Landings Recovered On Ship Moving At 12 Knots",
+  "topic": "US drone GPS-denied ship recovery",
+  "us": true
+ },
  "us-navy-supply-ship-india-repair": {
   "alerted": null,
   "big_sent": false,
@@ -37444,6 +37363,41 @@
   "title": "Viking Takes Delivery of Hydrogen-Powered Viking Libra",
   "topic": "Viking Libra delivery",
   "us": false
+ },
+ "vilano-inlet-sailboat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T13:32:52+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-11T13:32:52+00:00",
+  "headlines": [
+   "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T13:32:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fLVpDZVB2YlR4dGlTNmJqcUY1SG9nWGdoSHhjOFFDRXRWajhkaWNTZEU1bFBvRW1RN0FJOFBUWjhaS1R4ZDN1Z3MxNTBnTDNZMmhzOTBLSWE4QU4yc0pXMWFUM3AxYmREQW5n?oc=5",
+   "published": "2026-12-11T13:30:00+00:00",
+   "title": "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off"
+  },
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fLVpDZVB2YlR4dGlTNmJqcUY1SG9nWGdoSHhjOFFDRXRWajhkaWNTZEU1bFBvRW1RN0FJOFBUWjhaS1R4ZDN1Z3MxNTBnTDNZMmhzOTBLSWE4QU4yc0pXMWFUM3AxYmREQW5n?oc=5",
+  "names": [],
+  "one_line": "Two people clinging to a swamped sailboat at Vilano Inlet were rescued by a Jet Ski crew.",
+  "recent": [
+   {
+    "published": "2026-12-11T13:30:00+00:00",
+    "source": "St. Johns Citizen",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "St. Johns Citizen"
+  ],
+  "title": "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off",
+  "topic": "Vilano Inlet sailboat swamped rescue",
+  "us": true
  },
  "villa-vie-odyssey": {
   "alerted": null,

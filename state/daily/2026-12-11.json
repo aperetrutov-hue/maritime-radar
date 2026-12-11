@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -191,6 +191,11 @@
    "conf": 90,
    "reason": "Direct geopolitical impact of the Iran war and political shift on oil prices",
    "title": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing armed conflict and attacks on commercial shipping.",
+   "title": "Thousands Of Seafarers Stranded At Sea For Months As UN Agencies Demand Protection From Ship Attacks"
   }
  ],
  "items": [
@@ -1768,6 +1773,27 @@
    "story": "misc-ocean-fortune-ammonia-carriers",
    "title": "MISC, Ocean Fortune Strike JV Deal for Two Ammonia Dual-Fuel Gas Carriers",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival to Pay $10.1M Over US Cruise Ship Pollution Allegations",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "vilano-inlet-sailboat-rescue",
+   "title": "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "us-drone-gps-denied-ship-recovery",
+   "title": "US Drone Built For GPS-Denied Landings Recovered On Ship Moving At 12 Knots",
+   "us": true
   }
  ],
  "morning_sent": true,
