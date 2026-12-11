@@ -13077,6 +13077,41 @@
   "topic": "French drone carrier design",
   "us": false
  },
+ "french-navy-narco-sub": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T03:21:49+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-11T03:21:49+00:00",
+  "headlines": [
+   "Massive cocaine haul seized in French Navy's largest operation of the year"
+  ],
+  "hot": "french-navy-narco-sub",
+  "last_seen": "2026-12-11T03:21:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14S1ZPR2ZYcU9DSXA1Y0ZsN1lBT3IyRjgxalVPUFg4RUp2dmZCdWkwQmpkeDNpRXQtanZ4VE1OYmdSUmJmS215Q253?oc=5",
+   "published": "2026-12-11T03:10:14+00:00",
+   "title": "Massive cocaine haul seized in French Navy's largest operation of the year"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14S1ZPR2ZYcU9DSXA1Y0ZsN1lBT3IyRjgxalVPUFg4RUp2dmZCdWkwQmpkeDNpRXQtanZ4VE1OYmdSUmJmS215Q253?oc=5",
+  "names": [],
+  "one_line": "The French Navy intercepted a massive drug shipment in its largest maritime narcotics seizure of the year.",
+  "recent": [
+   {
+    "published": "2026-12-11T03:10:14+00:00",
+    "source": "Roya News",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Roya News"
+  ],
+  "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
+  "topic": "French Navy cocaine seizure",
+  "us": false
+ },
  "french-tugboat-strike-suspended": {
   "alerted": null,
   "big_sent": false,
@@ -24256,6 +24291,39 @@
   "title": "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation",
   "topic": "Joint maritime surveillance operation",
   "us": false
+ },
+ "oakdale-riverbank-fire-calls-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T03:21:49+00:00",
+  "headlines": [
+   "Oakdale-Riverbank Fire Calls 12-9-26"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T03:21:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iakFPRi1aX2t6MXNRWlJVelF6M3ZFMFlMNVFrdWtndzJBSGFUQ252cU5oRWktZFBzWWlZTWVIYS1fdlliZk5aUDloc2FLa3ducWsydExHZmdGUlVOVXk5MTctQXUyS2NmV3V1elZiR21sMjQ1WnBKUEFwc2g?oc=5",
+   "published": "2026-12-10T21:36:02+00:00",
+   "title": "Oakdale-Riverbank Fire Calls 12-9-26"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iakFPRi1aX2t6MXNRWlJVelF6M3ZFMFlMNVFrdWtndzJBSGFUQ252cU5oRWktZFBzWWlZTWVIYS1fdlliZk5aUDloc2FLa3ducWsydExHZmdGUlVOVXk5MTctQXUyS2NmV3V1elZiR21sMjQ1WnBKUEFwc2g?oc=5",
+  "names": [],
+  "one_line": "Local fire department emergency response log for Oakdale and Riverbank.",
+  "recent": [
+   {
+    "published": "2026-12-10T21:36:02+00:00",
+    "source": "Oakdale Leader",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Oakdale Leader"
+  ],
+  "title": "Oakdale-Riverbank Fire Calls 12-9-26",
+  "topic": "Oakdale Riverbank fire calls",
+  "us": true
  },
  "oakland-fire-memorial": {
   "alerted": null,

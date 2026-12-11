@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -546,6 +546,20 @@
    "score": 0,
    "story": "world-tour-finals-badminton",
    "title": "World Tour Finals: Lakshya beats Antonsen in thriller, moves closer to SF berth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "oakdale-riverbank-fire-calls-dec-2026",
+   "title": "Oakdale-Riverbank Fire Calls 12-9-26",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "french-navy-narco-sub",
+   "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
    "us": false
   }
  ],
