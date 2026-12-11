@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -329,6 +329,34 @@
    "story": "namyeongho-disaster-documentary",
    "title": "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "northern-sea-route-cargo-doubles",
+   "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "uscg-polar-star-antarctic",
+   "title": "Coast Guard Cutter Polar Star departs Seattle for historic Antarctic patrol",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "godawaya-shipwreck-artefacts",
+   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB preliminary report cites electrical issue as cause of riverboat allision",
+   "us": true
   }
  ],
  "morning_sent": false,

@@ -13768,6 +13768,39 @@
   "topic": "Glasgow station building collapse",
   "us": false
  },
+ "godawaya-shipwreck-artefacts": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T00:27:32+00:00",
+  "headlines": [
+   "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T00:27:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWJVdG5sRUFseHFYb2ExdmpCdlk2SE1jZzZzZjNWaFA3YkdpcEJnSlNDRnZjd2YtZFVjR0FSZ01QS3VMMlhERDJFOEl5TV9NY2N3ZGlubEFvNUtDNFdSMW93N01FYXJUS0ZHLWVfX3BNbV9VWERqdklGMlpyTnhYN3A3d3pZMnpHSnBPZjI2MTFuQQ?oc=5",
+   "published": "2026-12-11T00:17:05+00:00",
+   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWJVdG5sRUFseHFYb2ExdmpCdlk2SE1jZzZzZjNWaFA3YkdpcEJnSlNDRnZjd2YtZFVjR0FSZ01QS3VMMlhERDJFOEl5TV9NY2N3ZGlubEFvNUtDNFdSMW93N01FYXJUS0ZHLWVfX3BNbV9VWERqdklGMlpyTnhYN3A3d3pZMnpHSnBPZjI2MTFuQQ?oc=5",
+  "names": [],
+  "one_line": "Artefacts recovered from the 2000-year-old Godawaya shipwreck went on special exhibition.",
+  "recent": [
+   {
+    "published": "2026-12-11T00:17:05+00:00",
+    "source": "Island.lk",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Island.lk"
+  ],
+  "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
+  "topic": "Godawaya shipwreck artefacts exhibition",
+  "us": false
+ },
  "godzilla-megamullion-geological-site": {
   "alerted": null,
   "big_sent": false,
@@ -18641,42 +18674,6 @@
   "topic": "Leviathan film review",
   "us": true
  },
- "libya-boat-incident-fia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T00:04:16+00:00",
-  "brk_score": 40,
-  "eff": -18,
-  "first_seen": "2026-12-04T00:04:16+00:00",
-  "headlines": [
-   "Libya Boat Incident | FIA Action | 35 Pakistanis Identified | Bajaur"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T00:04:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnRVYVdIQmtmNXZ6VUUzUlN6bktBTzQ1NmhnTFlmMncwUmxmSUYwTnBIVm1uaGFZSlBISVl6Wmh4RUx1N19xb0pnYm1kbEJLS0xIYlBGTmFIdElMZk1DY3dGZWRodWducVBNZFlTYi1hNDZILTdpa2hhTENic2I0MGE1WlhNZExVYjVkOG5feGp0QUFaUmVGX2pTNC03NFhOOEpSdnYtX3pLYzNBR2fSAVNBVV95cUxPNEJJY28yR2g5YXBNYThPN21rRHRyU1N6WHNlY3lPemw1UFl5MUJKTmpjMnhhekh1WTlLX3FsT0tWZU03ZG11aW13RlNMWHowS0ZPZw?oc=5",
-   "published": "2026-12-03T15:12:04+00:00",
-   "title": "Libya Boat Incident | FIA Action | 35 Pakistanis Identified | Bajaur"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnRVYVdIQmtmNXZ6VUUzUlN6bktBTzQ1NmhnTFlmMncwUmxmSUYwTnBIVm1uaGFZSlBISVl6Wmh4RUx1N19xb0pnYm1kbEJLS0xIYlBGTmFIdElMZk1DY3dGZWRodWducVBNZFlTYi1hNDZILTdpa2hhTENic2I0MGE1WlhNZExVYjVkOG5feGp0QUFaUmVGX2pTNC03NFhOOEpSdnYtX3pLYzNBR2fSAVNBVV95cUxPNEJJY28yR2g5YXBNYThPN21rRHRyU1N6WHNlY3lPemw1UFl5MUJKTmpjMnhhekh1WTlLX3FsT0tWZU03ZG11aW13RlNMWHowS0ZPZw?oc=5",
-  "names": [],
-  "one_line": "Federal Investigation Agency action follows a boat incident in Libya involving identified Pakistani nationals.",
-  "recent": [
-   {
-    "published": "2026-12-03T15:12:04+00:00",
-    "source": "Aaj English TV",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Aaj English TV"
-  ],
-  "title": "Libya Boat Incident | FIA Action | 35 Pakistanis Identified | Bajaur",
-  "topic": "Libya boat incident investigation",
-  "us": false
- },
  "lifeboat-safety-standards": {
   "alerted": null,
   "big_sent": false,
@@ -22833,40 +22830,6 @@
   "topic": "Namyoung-ho 1970 sinking documentary",
   "us": false
  },
- "national-christmas-tree-lighting-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-04T00:13:58+00:00",
-  "headlines": [
-   "WATCH: President Trump speaks at National Christmas Tree Lighting 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T00:13:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nNkkwLVlPcnZRa1h2MVJsdDRzdWNfSm8tWkJKWUl0Mm13aGtXVDQ4Tmd1MFRUMEJKOHBISW5weXIzNlpldm5GcUl6NXdNaWN3SGNEbGI0Y19udE9L0gFiQVVfeXFMTWNUaWttZ050V2VZM1d1aWpGZFlDYU1RQUlndk1feUwxRDVwMUxFVGU4RWhOa0xEdklyR05tWnVDOVpSOThYOGRqT2JVV2dTVVc1bVJGam9KcXFTWEFia0VvaWc?oc=5",
-   "published": "2026-12-03T23:40:57+00:00",
-   "title": "WATCH: President Trump speaks at National Christmas Tree Lighting 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nNkkwLVlPcnZRa1h2MVJsdDRzdWNfSm8tWkJKWUl0Mm13aGtXVDQ4Tmd1MFRUMEJKOHBISW5weXIzNlpldm5GcUl6NXdNaWN3SGNEbGI0Y19udE9L0gFiQVVfeXFMTWNUaWttZ050V2VZM1d1aWpGZFlDYU1RQUlndk1feUwxRDVwMUxFVGU4RWhOa0xEdklyR05tWnVDOVpSOThYOGRqT2JVV2dTVVc1bVJGam9KcXFTWEFia0VvaWc?oc=5",
-  "names": [],
-  "one_line": "President Trump speaks at the National Christmas Tree Lighting.",
-  "recent": [
-   {
-    "published": "2026-12-03T23:40:57+00:00",
-    "source": "FOX 29 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "FOX 29 Philadelphia"
-  ],
-  "title": "WATCH: President Trump speaks at National Christmas Tree Lighting 2026",
-  "topic": "National Christmas Tree Lighting",
-  "us": true
- },
  "nebraska-national-quarantine-unit-hantavirus": {
   "alerted": null,
   "big_sent": false,
@@ -23430,32 +23393,39 @@
   "breaking": false,
   "first_seen": "2026-12-10T13:56:36+00:00",
   "headlines": [
-   "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands"
+   "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
+   "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T13:56:36+00:00",
+  "last_seen": "2026-12-11T00:27:32+00:00",
   "latest": {
-   "link": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/",
-   "published": "2026-12-10T12:29:22+00:00",
-   "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands"
+   "link": "https://maritime-executive.com/article/tonnage-on-northern-sea-route-doubles-year-on-year-hitting-new-record",
+   "published": "2026-12-10T23:44:00+00:00",
+   "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record"
   },
-  "link": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/",
+  "link": "https://maritime-executive.com/article/tonnage-on-northern-sea-route-doubles-year-on-year-hitting-new-record",
   "names": [],
-  "one_line": "Cargo volumes on Russia's Northern Sea Route nearly doubled as container shipping expanded.",
+  "one_line": "Tonnage on the Russian-controlled Northern Sea Route doubled year-on-year to hit a new record in 2026.",
   "recent": [
    {
     "published": "2026-12-10T12:29:22+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-10T23:44:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "The Maritime Executive"
   ],
-  "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
+  "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record",
   "topic": "Arctic Northern Sea Route shipping growth",
-  "us": false
+  "us": true
  },
  "norwegian-cancels-final-voyage": {
   "alerted": null,
@@ -23916,19 +23886,19 @@
   "breaking": false,
   "first_seen": "2026-12-10T08:55:43+00:00",
   "headlines": [
-   "NTSB examines steering gear failure following New Orleans vessel collision",
    "New report sheds light on New Orleans tanker, riverboat crash",
    "Tanker’s rudder was unresponsive before November collision with cruise ship in New Orleans",
    "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
    "NTSB details what happened as an asphalt tanker slammed into cruise ship full of passengers in New Orleans",
-   "NTSB: Tanker's steering system caused 'miracle' Mississippi River crash"
+   "NTSB: Tanker's steering system caused 'miracle' Mississippi River crash",
+   "NTSB preliminary report cites electrical issue as cause of riverboat allision"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-10T22:20:42+00:00",
+  "last_seen": "2026-12-11T00:27:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
-   "published": "2026-12-10T20:36:29+00:00",
-   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGpVZXdNblNySDlody1VaTFSZFNWSWxiQXAtT1hCT1B3dldxQnlRUngzRHgtSnNvUHNnNTJwUkFHMm84TlVqa3UyaGVLRGlXdmphcm5zOUwzbUMyU0lULUpUWmItSXRvNU1HZDljckw2ajI3cWFjeXlUZ0NjQ3M1TEVSaEt3XzZXUzNCZ2oxb2JWakxaSzAxOFZYcUdCUGd2SVE0aA?oc=5",
+   "published": "2026-12-11T00:01:49+00:00",
+   "title": "NTSB preliminary report cites electrical issue as cause of riverboat allision"
   },
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
   "names": [
@@ -23949,11 +23919,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-10T11:19:29+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-10T19:45:46+00:00",
     "source": "CNN",
     "trade": false
@@ -23967,6 +23932,11 @@
     "published": "2026-12-10T19:45:46+00:00",
     "source": "CNN",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T00:01:49+00:00",
+    "source": "WorkBoat",
+    "trade": false
    }
   ],
   "score": 95,
@@ -23978,7 +23948,8 @@
    "NewsBreak: Local News & Alerts",
    "CNN",
    "WBRZ",
-   "Yahoo"
+   "Yahoo",
+   "WorkBoat"
   ],
   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
   "topic": "NTSB tanker steering failure report",
@@ -35318,6 +35289,39 @@
   ],
   "title": "You are involved in a “minor” Marine Incident…So you think!",
   "topic": "reporting minor marine incidents to USCG",
+  "us": true
+ },
+ "uscg-polar-star-antarctic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T00:27:32+00:00",
+  "headlines": [
+   "Coast Guard Cutter Polar Star departs Seattle for historic Antarctic patrol"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T00:27:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWGYzZS1NMU1raUsxX0oxRGNBemhZTkY2NzJ2eXZFYzJkbExPdURyamtwQ2tpZGp1c1JBQmxTRkZsbTB1SHpGRjdnTmQ1VFE5UGNHQ0FJb0hJOExwX0dBS241eWJmYm9ETUt1ZmV4TDBvN1dXeHJxR05wZnNGd3d2dTBrMTZLaDBaUkk4NTEyWFZTYndlb05GWnhXWm5aS0MwNFZTSDRiS2RibjQ1dVZOMmVnVnhmUE85LVl0TVB5bjBwTFpGcFJRMzM5bmdCZw?oc=5",
+   "published": "2026-12-11T00:00:04+00:00",
+   "title": "Coast Guard Cutter Polar Star departs Seattle for historic Antarctic patrol"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWGYzZS1NMU1raUsxX0oxRGNBemhZTkY2NzJ2eXZFYzJkbExPdURyamtwQ2tpZGp1c1JBQmxTRkZsbTB1SHpGRjdnTmQ1VFE5UGNHQ0FJb0hJOExwX0dBS241eWJmYm9ETUt1ZmV4TDBvN1dXeHJxR05wZnNGd3d2dTBrMTZLaDBaUkk4NTEyWFZTYndlb05GWnhXWm5aS0MwNFZTSDRiS2RibjQ1dVZOMmVnVnhmUE85LVl0TVB5bjBwTFpGcFJRMzM5bmdCZw?oc=5",
+  "names": [],
+  "one_line": "Coast Guard Cutter Polar Star has departed Seattle for a historic Antarctic patrol.",
+  "recent": [
+   {
+    "published": "2026-12-11T00:00:04+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard Cutter Polar Star departs Seattle for historic Antarctic patrol",
+  "topic": "Coast Guard Cutter Polar Star Antarctic patrol",
   "us": true
  },
  "uscg-towing-vessel-crew-fatigue-alert": {
