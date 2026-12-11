@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 9,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -19,6 +19,11 @@
    "conf": 90,
    "reason": "capture of US military naval equipment by Iran in a tense geopolitical region",
    "title": "Iran Announces Capture of Third American Submersible Drone"
+  },
+  {
+   "conf": 85,
+   "reason": "Multinational counter-narcotics maritime operation involving military forces in the Caribbean.",
+   "title": "Venezuela, US and France Seize 3,895 Kilograms of Cocaine in Caribbean Operation"
   }
  ],
  "items": [
@@ -384,6 +389,55 @@
    "score": 25,
    "story": "namyeongho-disaster-documentary",
    "title": "'Tails of Tales' Examines the 1970 Namyoung-ho Sinking, a Tragedy with a Survival Rate Lower Than the Titanic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "hms-queen-elizabeth-uav-trials",
+   "title": "HMS Queen Elizabeth conducts first UK aircraft carrier launches of two new UAV series",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ocracoke-hatteras-dredging",
+   "title": "Dredging underway in Sloop Channel to restore Hatteras-Ocracoke ferry service",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "riviera-maya-park-shooting",
+   "title": "Woman shot to death when public park argument turns deadly",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "jonbenet-ramsey-evidence-retest",
+   "title": "Daughter Of Key Investigator Is On A Mission To Solve JonBenet's Murder",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "college-gymnast-shooting-verdict",
+   "title": "Guilty: Verdict Is In For Man Who Shot College Gymnast Girlfriend",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-india-box-office-record",
+   "title": "Titanic is still India's most-watched Hollywood film: 2.70 crore tickets, ahead of every Marvel hit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "chinese-rocket-recovery-vessel",
+   "title": "Chinese yard launches self-propelled rocket recovery vessel",
    "us": false
   }
  ],
