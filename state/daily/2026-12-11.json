@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran responds to US call for more Hormuz crossings with new strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "Black Sea attacks on Turkish ships during the Russia-Ukraine conflict",
+   "title": "Over 200 Turkish ships hit in Black Sea attacks, Russia's envoy claim"
   }
  ],
  "items": [
@@ -1413,6 +1418,90 @@
    "story": "birch-road-truck-taxi-crash",
    "title": "Six Killed In Head-On Crash Between Truck And Taxi On Birch Road",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival to pay more than $10M over environmental violations, including in Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "scenic-eclipse-drydock-rio",
+   "title": "Scenic Eclipse Enters Drydock in Rio de Janeiro",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "msc-world-europa-dominica",
+   "title": "MSC World Europa scheduled to make inaugural call in Dominica",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India's scientific submersible Matsya6000 completes ocean trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "killer-whales-khor-fakkan",
+   "title": "'I wish to see them again': Emirati fisherman recalls spotting orcas off Khor Fakkan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise passenger, 35, vanishes without a trace sparking urgent search as ship leaves without him",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "designer-wrongful-death-lawsuit",
+   "title": "Dead fashion designer’s family get major blow in wrongful death lawsuit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ben-ainslie-americas-cup-2027",
+   "title": "Ben Ainslie returns to the helm for final America’s Cup campaign",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "turkish-freighter-shelekhov-aground-kabardinka",
+   "title": "Cargo ship runs aground during storm off Russia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "resolute-grounding-fishguard-bay",
+   "title": "UK MAIB Investigation: Guard vessel runs aground after watchkeeper falls asleep",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
+   "us": true
   }
  ],
  "morning_sent": true,
