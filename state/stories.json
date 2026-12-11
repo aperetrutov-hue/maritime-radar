@@ -70,6 +70,39 @@
   "topic": "Family yacht upgrade lifestyle",
   "us": true
  },
+ "a6-luxembourg-traffic-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:40:54+00:00",
+  "headlines": [
+   "Accident on A6 causes 9km traffic jam and delays of over an hour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:40:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUhFQ1NtNDAySGtyRURic3dhXzRxWno5ZlgxUjdzUHR4MVJLLVlrMm9Td1ZtZEI5TkZrLTVOZmVzVjBtQ2ZpRnFxX0p2a2JlbDctMlRmOWVYVkxTdjhEMGRtczIyOHRYdEZoWF9Bb1JoNWQza1I1ZlNhdS0teFFTeFVHenF4S0YwbFo5SGp3NkdjX28xV28tUVNGUWZ6WnVUSnBpZ0R3dTNLNjRhNUR6cFh0SEU?oc=5",
+   "published": "2026-12-11T08:28:12+00:00",
+   "title": "Accident on A6 causes 9km traffic jam and delays of over an hour"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUhFQ1NtNDAySGtyRURic3dhXzRxWno5ZlgxUjdzUHR4MVJLLVlrMm9Td1ZtZEI5TkZrLTVOZmVzVjBtQ2ZpRnFxX0p2a2JlbDctMlRmOWVYVkxTdjhEMGRtczIyOHRYdEZoWF9Bb1JoNWQza1I1ZlNhdS0teFFTeFVHenF4S0YwbFo5SGp3NkdjX28xV28tUVNGUWZ6WnVUSnBpZ0R3dTNLNjRhNUR6cFh0SEU?oc=5",
+  "names": [],
+  "one_line": "An accident on the A6 caused a major traffic jam and delays in Luxembourg.",
+  "recent": [
+   {
+    "published": "2026-12-11T08:28:12+00:00",
+    "source": "Luxembourg Times",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Luxembourg Times"
+  ],
+  "title": "Accident on A6 causes 9km traffic jam and delays of over an hour",
+  "topic": "A6 traffic accident",
+  "us": false
+ },
  "abby-choi-murder-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -4631,24 +4664,24 @@
   "alerted": "2026-12-06T15:00:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-08T08:20:27+00:00",
+  "brk_at": "2026-12-11T08:40:54+00:00",
   "brk_score": 85,
   "eff": 73,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Winter storm closes schools in Türkiye, strands cargo ship off Istanbul",
    "15 sailors, including 10 Egyptians, rescued after cargo ship runs aground off Istanbul",
    "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul - Foreign Affairs",
    "Egypt confirms safety of 10 sailors after ship runs aground off Istanbul",
    "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul",
-   "How 10 Egyptian Sailors Survived A Storm-Driven Ship Grounding Off Istanbul"
+   "How 10 Egyptian Sailors Survived A Storm-Driven Ship Grounding Off Istanbul",
+   "Kilyos beach was covered with chickpeas! The Alya Beren ship half sank under giant waves."
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-09T15:00:46+00:00",
+  "last_seen": "2026-12-11T08:40:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFHalJ0TUhGQnNNZkROUjVPS0Z3WDE1c2twZEV0Wnk5YVhiUk9CeTR2ZmU0TjdLUGM3cldJWDFNeVRtSHRmN1FubWMwNktDWHNXZmpTWkFLSk4xRE5RVy1VeDR4THpORUNJOVhIMzNtcG5vTEJ1VUlZOC1iOXlMelhFaW90Q0tzbW1vdGp4eEhyWHdIVlpLRFlZUktvd1F2ZjRUODFkWVRTdVAtYUE?oc=5",
-   "published": "2026-12-08T18:43:40+00:00",
-   "title": "Ten Egyptian sailors safe after cargo ship runs aground off Istanbul"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW1yY0NnNk5kRjRCdGgxV0dOLTdVNl9oWEpialBUaWxyWllTSGtId1pRa1JYVTlvbmRoZmxDN2U2STRycTNnd29Dbzk5RlZPMGNkejZQLUt1QnlVY2xEaDFfWjhQQm5IU19KaEo0T1YwdkQyRlZqYlplX3FwZkpndmtSQy1ybmll?oc=5",
+   "published": "2026-12-11T08:34:33+00:00",
+   "title": "Kilyos beach was covered with chickpeas! The Alya Beren ship half sank under giant waves."
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUc2YktPUmhMREtLT2xHaWUwblhzelY1M3NGMUZWc0F4SEtoRjNYOVlKQ0tfZEdacTBEX2xTSFlfbmVfaThMNkRrMVJsaG1NTGtyaWFzaWdhdUw4V3lFUEtXbUxZYU9aSlFSNWRYRkNaNC1xRWpOaUNzTjlYU1BOUUg3ejN4R0p3UUxDX2RVLXdoWjYyc1Z5cDEtaE16a0hYUFZhSzVySGlKVV9hY3dF?oc=5",
   "names": [
@@ -4656,7 +4689,13 @@
    "Nova Orion"
   ],
   "one_line": "Crew members are rescued by rope from a storm-hit ship off the coast of Istanbul.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-11T08:34:33+00:00",
+    "source": "Haberler.com",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "Türkiye Today",
@@ -4694,7 +4733,8 @@
    "Ahram Online",
    "وكالة سوا الإخبارية",
    "الهيئة العامة للاستعلامات",
-   "Sada Elbalad English"
+   "Sada Elbalad English",
+   "Haberler.com"
   ],
   "started": null,
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
@@ -8585,40 +8625,6 @@
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
-  "us": true
- },
- "costa-rica-coast-guard-boats": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-04T08:11:12+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Costa Rica's new coast guard boats for interception and offshore patrols"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T08:11:12+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/costa-rica-safe-41-review",
-   "published": "2026-12-04T07:56:00+00:00",
-   "title": "VESSEL REVIEW | Costa Rica's new coast guard boats for interception and offshore patrols"
-  },
-  "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/costa-rica-safe-41-review",
-  "names": [],
-  "one_line": "A vessel review highlights Costa Rica's new coast guard boats built for interception.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:56:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Costa Rica's new coast guard boats for interception and offshore patrols",
-  "topic": "Costa Rica coast guard boats",
   "us": true
  },
  "costa-rica-drug-seizure": {
@@ -12805,40 +12811,6 @@
   "title": "Teen Experiencing Seizure Rescued From Disabled Boat On Florida River",
   "topic": "Teen rescued from disabled boat",
   "us": true
- },
- "floytind-electric-ferry-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-04T08:11:12+00:00",
-  "headlines": [
-   "Torghatten Nord's new electric ferry Floytind passes final sea trials"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T08:11:12+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/ro-pax/floytind-electric-ferry-sea-trials",
-   "published": "2026-12-04T07:46:56+00:00",
-   "title": "Torghatten Nord's new electric ferry Floytind passes final sea trials"
-  },
-  "link": "https://www.bairdmaritime.com/passenger/ro-pax/floytind-electric-ferry-sea-trials",
-  "names": [],
-  "one_line": "Torghatten Nord's new electric ferry Floytind successfully completes final sea trials.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:46:56+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Torghatten Nord's new electric ferry Floytind passes final sea trials",
-  "topic": "Floytind electric ferry trials",
-  "us": false
  },
  "flysafair-economy-bid-space": {
   "alerted": null,
@@ -17777,6 +17749,41 @@
   "topic": "Sailor rescue from tanker Kairos",
   "us": false
  },
+ "kaizen-hybrid-catamaran": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:40:54+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Kaizen – Hybrid electric catamaran workboat for Norwegian aquaculture support"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:40:54+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/fishing/aquaculture/kaizen-coastcat-18eh-vessel-review",
+   "published": "2026-12-11T07:55:00+00:00",
+   "title": "VESSEL REVIEW | Kaizen – Hybrid electric catamaran workboat for Norwegian aquaculture support"
+  },
+  "link": "https://www.bairdmaritime.com/fishing/aquaculture/kaizen-coastcat-18eh-vessel-review",
+  "names": [
+   "Kaizen"
+  ],
+  "one_line": "A new hybrid electric catamaran workboat has been delivered for Norwegian aquaculture support.",
+  "recent": [
+   {
+    "published": "2026-12-11T07:55:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Kaizen – Hybrid electric catamaran workboat for Norwegian aquaculture support",
+  "topic": "Kaizen hybrid catamaran review",
+  "us": false
+ },
  "kalymnos-landfill-fire": {
   "alerted": null,
   "big_sent": false,
@@ -20188,14 +20195,15 @@
    "Master Boat Builders delivers second escort tug to Suderman & Young",
    "Suderman and Young welcomes second escort tug in series",
    "Master Boat Builders Delivers Second Escort Tug to Suderman & Young Towing Company",
-   "RApport 3000 Escort Tug Delivered to Suderman & Young Towing Company"
+   "RApport 3000 Escort Tug Delivered to Suderman & Young Towing Company",
+   "VESSEL REVIEW | Saturn & Titan – First two of new tanker escort tug series for Suderman and Young Towing"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T16:41:22+00:00",
+  "last_seen": "2026-12-11T08:40:54+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/rapport-escort-tug-delivered-suderman-544964",
-   "published": "2026-12-10T14:32:27+00:00",
-   "title": "RApport 3000 Escort Tug Delivered to Suderman & Young Towing Company"
+   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/saturn-escort-tug-review",
+   "published": "2026-12-11T07:56:00+00:00",
+   "title": "VESSEL REVIEW | Saturn & Titan – First two of new tanker escort tug series for Suderman and Young Towing"
   },
   "link": "https://www.marinelink.com/news/rapport-escort-tug-delivered-suderman-544964",
   "names": [
@@ -20205,18 +20213,8 @@
   "one_line": "Master Boat Builders delivered the escort tug Titan to Suderman & Young Towing Company.",
   "recent": [
    {
-    "published": "2026-12-10T05:07:26+00:00",
+    "published": "2026-12-11T07:56:00+00:00",
     "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T14:32:27+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T14:32:27+00:00",
-    "source": "MarineLink",
     "trade": true
    }
   ],
@@ -21595,6 +21593,41 @@
   "title": "Mobile PD identifies motorcyclist killed in crash",
   "topic": "Mobile fatal motorcycle crash",
   "us": true
+ },
+ "moby-drea-asbestos-removal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T08:40:54+00:00",
+  "headlines": [
+   "Partial asbestos removal completed on MOBY DREA in Taranto"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T08:40:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUdYdFQ4QVlXa09lUXB4WXJvbER4bWI5UHMtcVp6VV9relJOZG4zbVQ2anFfblR3RmM2VXlBQklEQy1ua2dTQkNRX2Q4RDN4RE91Xy1oS1dYdnpkYjNWQnFiaWxLekRDUXBINnh3S045bWJ6WTR3b2p3STZBdWJjcktmcTRhZ3V6N09Hb3lfVWNKTmJwMFZ2Z3RSbw?oc=5",
+   "published": "2026-12-11T08:32:39+00:00",
+   "title": "Partial asbestos removal completed on MOBY DREA in Taranto"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUdYdFQ4QVlXa09lUXB4WXJvbER4bWI5UHMtcVp6VV9relJOZG4zbVQ2anFfblR3RmM2VXlBQklEQy1ua2dTQkNRX2Q4RDN4RE91Xy1oS1dYdnpkYjNWQnFiaWxLekRDUXBINnh3S045bWJ6WTR3b2p3STZBdWJjcktmcTRhZ3V6N09Hb3lfVWNKTmJwMFZ2Z3RSbw?oc=5",
+  "names": [
+   "MOBY DREA"
+  ],
+  "one_line": "Partial asbestos removal has been completed on the ferry MOBY DREA in Taranto.",
+  "recent": [
+   {
+    "published": "2026-12-11T08:32:39+00:00",
+    "source": "Shippax",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Shippax"
+  ],
+  "title": "Partial asbestos removal completed on MOBY DREA in Taranto",
+  "topic": "Moby Drea asbestos removal",
+  "us": false
  },
  "modot-route-30-speed-limit": {
   "alerted": null,
@@ -35987,40 +36020,6 @@
   "title": "USS Zumwalt Completes Modernization and Sails With First Hypersonic System",
   "topic": "USS Zumwalt modernization complete",
   "us": true
- },
- "utility-tender-icebreaker": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-04T08:11:12+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T08:11:12+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/rk-950-icebreaker-launch-review",
-   "published": "2026-12-04T07:55:00+00:00",
-   "title": "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers"
-  },
-  "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/rk-950-icebreaker-launch-review",
-  "names": [],
-  "one_line": "A utility tender designed for deployment aboard Russian nuclear icebreakers is reviewed.",
-  "recent": [
-   {
-    "published": "2026-12-04T07:55:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Utility tender for deployment aboard Russia's nuclear-powered icebreakers",
-  "topic": "Utility tender for icebreaker",
-  "us": false
  },
  "valentina-calantropo-obituary": {
   "alerted": null,

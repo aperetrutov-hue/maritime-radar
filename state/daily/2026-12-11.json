@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -91,6 +91,11 @@
    "conf": 75,
    "reason": "Discussion of nuclear submarine defense procurement and budget impact.",
    "title": "OPINION | Australia's nuclear submarine project has become the apex predator of its defence budget"
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses pollution and effects of maritime conflicts and flags of convenience.",
+   "title": "COLUMN | Pollution and the irrelevance of flags: the less-publicised effects of maritime conflicts [Grey Power]"
   }
  ],
  "items": [
@@ -996,6 +1001,41 @@
    "story": "b18-reconnaissance-usv-sea-trials",
    "title": "VESSEL REVIEW | B-18 – Ship-launched, long-endurance USV for reconnaissance missions",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "master-boat-builders-suderman-young-tug",
+   "title": "VESSEL REVIEW | Saturn & Titan – First two of new tanker escort tug series for Suderman and Young Towing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "kaizen-hybrid-catamaran",
+   "title": "VESSEL REVIEW | Kaizen – Hybrid electric catamaran workboat for Norwegian aquaculture support",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "a6-luxembourg-traffic-accident",
+   "title": "Accident on A6 causes 9km traffic jam and delays of over an hour",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Kilyos beach was covered with chickpeas! The Alya Beren ship half sank under giant waves.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "moby-drea-asbestos-removal",
+   "title": "Partial asbestos removal completed on MOBY DREA in Taranto",
+   "us": false
   }
  ],
  "morning_sent": true,
