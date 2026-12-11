@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [
   {
@@ -224,6 +224,34 @@
    "story": "seven-seas-prestige-delivery",
    "title": "Regent Seven Seas Takes Delivery of Ultra-Luxury Cruise Ship in New Class",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "nordic-helena-grounding-svolvaer",
+   "title": "General Cargo Ship Nordic Helena Runs Aground Near Svolvær, Sustains Bow Damage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "bonners-ferry-park-fire",
+   "title": "Mishap starts fire and sets of fireworks display over Bonners Ferry",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cdc-measles-death-toll",
+   "title": "CDC: Measles death toll reaches 17 nationwide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "stardream-cruises-vape-ban",
+   "title": "Cruise Line Introduces Immediate Fleetwide Vape Ban",
+   "us": false
   }
  ],
  "morning_sent": false,

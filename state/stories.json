@@ -3390,34 +3390,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T19:40:36+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-11T23:52:40+00:00",
+  "brk_score": 20,
   "first_seen": "2026-12-11T19:40:36+00:00",
   "headlines": [
-   "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display"
+   "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display",
+   "Mishap starts fire and sets of fireworks display over Bonners Ferry"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
+  "last_seen": "2026-12-11T23:52:40+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS29uSi1JakFkZDY0REJPaXdhR0tTUzQxS2NLZTJhUXpVeVJfX25wYnRfckxnM195TC0yY1BRVjZfRnlaUWp0OXAyaFZPcC1zRHZFbE5pVEVOTG5GUm4xcXBlbUQ1TlVoTEJmZVNSRWJ4WXZ2eF9pT2ZWZUhKTkdDRnl2T28wZUFzamZSRFVuWERYZjEzaHJ2cDFNdDJMQkdvcEIwbXUwZXNBbHlRS1FKUC1Oa1J6a0xlTmFWRkZTZEplTFlPNEtPVw?oc=5",
-   "published": "2026-12-11T08:00:00+00:00",
-   "title": "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGkweUpfVHBOUWNzdHhRNmRxUjhzaENaanUzRkJaVFN0MGEtVXFyb29laHJwd1QyRXpWVGRvSGtxUjA1am84SThoaFdZZVJjX2ZNS2JKRm1sTjgzTU9ydlVwNzJhZmdIbU14NWJGM180SS1jZjVzOWFzalg2WHh6UXFuVHBjUHhUTlhGbDY1eTVuRW13UHNnT3lrMkxWWFlIRzM2clhYR0M1V3MzaEdmMDZYUlhWUUo1?oc=5",
+   "published": "2026-12-11T22:20:00+00:00",
+   "title": "Mishap starts fire and sets of fireworks display over Bonners Ferry"
   },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS29uSi1JakFkZDY0REJPaXdhR0tTUzQxS2NLZTJhUXpVeVJfX25wYnRfckxnM195TC0yY1BRVjZfRnlaUWp0OXAyaFZPcC1zRHZFbE5pVEVOTG5GUm4xcXBlbUQ1TlVoTEJmZVNSRWJ4WXZ2eF9pT2ZWZUhKTkdDRnl2T28wZUFzamZSRFVuWERYZjEzaHJ2cDFNdDJMQkdvcEIwbXUwZXNBbHlRS1FKUC1Oa1J6a0xlTmFWRkZTZEplTFlPNEtPVw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGkweUpfVHBOUWNzdHhRNmRxUjhzaENaanUzRkJaVFN0MGEtVXFyb29laHJwd1QyRXpWVGRvSGtxUjA1am84SThoaFdZZVJjX2ZNS2JKRm1sTjgzTU9ydlVwNzJhZmdIbU14NWJGM180SS1jZjVzOWFzalg2WHh6UXFuVHBjUHhUTlhGbDY1eTVuRW13UHNnT3lrMkxWWFlIRzM2clhYR0M1V3MzaEdmMDZYUlhWUUo1?oc=5",
   "names": [],
-  "one_line": "A fire at Riverside Park in Bonners Ferry caused an unexpected display.",
+  "one_line": "A mishap started a fire and fireworks display over Bonners Ferry.",
   "recent": [
    {
-    "published": "2026-12-11T08:00:00+00:00",
-    "source": "Bonners Ferry Herald",
+    "published": "2026-12-11T22:20:00+00:00",
+    "source": "Hagadone News Network",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 20,
   "sources": [
-   "Bonners Ferry Herald"
+   "Bonners Ferry Herald",
+   "Hagadone News Network"
   ],
-  "title": "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display",
+  "title": "Mishap starts fire and sets of fireworks display over Bonners Ferry",
   "topic": "Bonners Ferry park fire",
   "us": true
  },
@@ -5907,6 +5909,39 @@
   ],
   "title": "AX300 Diesel Outboard Launched in US",
   "topic": "AX300 diesel outboard launch",
+  "us": true
+ },
+ "cdc-measles-death-toll": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T23:52:40+00:00",
+  "headlines": [
+   "CDC: Measles death toll reaches 17 nationwide"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:52:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3QxTm43eU1zelhPWE5oNW1JUFlnazF4QW9USWF3Z2lzUkRsbjU3Ri1POWVVOFNPQzVwMFlrekliLWtlTFFBQ0dZZnhObFVlSHFGYmYyUmFPbDZkcVFfd2xkZFNiZ2h0Z2V3MHlVS3lqLVI1a1hkUFVUS3ZRd0JvM2QtV2JKODU1ZUZKc3l1bkpxOVFKUENEb0Z0RXRyNkJucXc?oc=5",
+   "published": "2026-12-11T21:22:40+00:00",
+   "title": "CDC: Measles death toll reaches 17 nationwide"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3QxTm43eU1zelhPWE5oNW1JUFlnazF4QW9USWF3Z2lzUkRsbjU3Ri1POWVVOFNPQzVwMFlrekliLWtlTFFBQ0dZZnhObFVlSHFGYmYyUmFPbDZkcVFfd2xkZFNiZ2h0Z2V3MHlVS3lqLVI1a1hkUFVUS3ZRd0JvM2QtV2JKODU1ZUZKc3l1bkpxOVFKUENEb0Z0RXRyNkJucXc?oc=5",
+  "names": [],
+  "one_line": "The CDC reported that the nationwide measles death toll has reached 17.",
+  "recent": [
+   {
+    "published": "2026-12-11T21:22:40+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "CDC: Measles death toll reaches 17 nationwide",
+  "topic": "Measles outbreak death toll",
   "us": true
  },
  "cdc-measles-health-alert": {
@@ -23802,6 +23837,43 @@
   "topic": "Nipah virus outbreak info",
   "us": false
  },
+ "nordic-helena-grounding-svolvaer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-11T23:52:40+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-11T23:52:40+00:00",
+  "headlines": [
+   "General Cargo Ship Nordic Helena Runs Aground Near Svolvær, Sustains Bow Damage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:52:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGpMMHNtRWZLQ2V6SW02dXhMa3VDWG5oYXI5OF9RZVQ5QzJLRmRaZ3NTenA2SDVhUkE1R3doRDlPVzlXODcwUHFjMjM3STNJbFphb2tRc2Z3NGhDbTNGSHh2NXFsZ3FEM04xRDNaQTF0SW9JQ25PaGc2NkhNOG1DZ2tPQ1h1M1lYeDVHTXJRQUtNWndiTnllVjgzZEVRTDFyU3dYN1dCaGpSSU1ObU14UzY5VXZWMTY5S1lUVE1oZE50Rk0?oc=5",
+   "published": "2026-12-11T22:45:22+00:00",
+   "title": "General Cargo Ship Nordic Helena Runs Aground Near Svolvær, Sustains Bow Damage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGpMMHNtRWZLQ2V6SW02dXhMa3VDWG5oYXI5OF9RZVQ5QzJLRmRaZ3NTenA2SDVhUkE1R3doRDlPVzlXODcwUHFjMjM3STNJbFphb2tRc2Z3NGhDbTNGSHh2NXFsZ3FEM04xRDNaQTF0SW9JQ25PaGc2NkhNOG1DZ2tPQ1h1M1lYeDVHTXJRQUtNWndiTnllVjgzZEVRTDFyU3dYN1dCaGpSSU1ObU14UzY5VXZWMTY5S1lUVE1oZE50Rk0?oc=5",
+  "names": [
+   "Nordic Helena"
+  ],
+  "one_line": "General cargo ship Nordic Helena ran aground near Svolvær and sustained bow damage.",
+  "recent": [
+   {
+    "published": "2026-12-11T22:45:22+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "General Cargo Ship Nordic Helena Runs Aground Near Svolvær, Sustains Bow Damage",
+  "topic": "Cargo ship runs aground",
+  "us": false
+ },
  "north-lauderdale-car-crash-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -32557,6 +32629,39 @@
   "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry",
   "topic": "Vehicle crash near Knights Ferry",
   "us": true
+ },
+ "stardream-cruises-vape-ban": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T23:52:40+00:00",
+  "headlines": [
+   "Cruise Line Introduces Immediate Fleetwide Vape Ban"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T23:52:40+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/cruise-line-introduces-immediate-fleetwide-vape-ban/228057",
+   "published": "2026-12-11T23:48:53+00:00",
+   "title": "Cruise Line Introduces Immediate Fleetwide Vape Ban"
+  },
+  "link": "https://www.cruisehive.com/cruise-line-introduces-immediate-fleetwide-vape-ban/228057",
+  "names": [],
+  "one_line": "StarDream Cruises instituted an immediate fleetwide ban on vaping devices onboard its ships.",
+  "recent": [
+   {
+    "published": "2026-12-11T23:48:53+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Cruise Line Introduces Immediate Fleetwide Vape Ban",
+  "topic": "Cruise line fleetwide vape ban",
+  "us": false
  },
  "starling-murmuration-sky": {
   "alerted": null,
