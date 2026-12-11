@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -24,6 +24,11 @@
    "conf": 85,
    "reason": "Multinational counter-narcotics maritime operation involving military forces in the Caribbean.",
    "title": "Venezuela, US and France Seize 3,895 Kilograms of Cocaine in Caribbean Operation"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's IRGC claims capture of third US Army unmanned submersible"
   }
  ],
  "items": [
@@ -488,6 +493,27 @@
    "story": "ode-to-my-father-sequel",
    "title": "Hit Film 'Ode to My Father' Returns for Sequel Starring Lee Sung-min & Kang Haneul, Set for January 2027 Release",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ntsb-hawkins-field-plane-crash",
+   "title": "NTSB releases preliminary report on fatal plane crash at Hawkins Field",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-el-nino-forecast",
+   "title": "From California to the Amazon: How the strongest El Niño on record is hitting the world",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Reveals Preliminary Findings In American Heritage Collision",
+   "us": true
   }
  ],
  "morning_sent": false,
