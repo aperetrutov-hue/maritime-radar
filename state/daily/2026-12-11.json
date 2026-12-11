@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -39,6 +39,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis Claim They Hit Jeddah Port And Vow ‘A Siege For A Siege’"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US steps up push for shipowners to transit Hormuz despite Iranian attacks"
   }
  ],
  "items": [
@@ -685,6 +690,41 @@
    "story": "azamara-cruises-river-cruising",
    "title": "Azamara plans four river cruise ships for 2029 Rhine and Danube debut",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hoegh-evi-poland-fsru",
+   "title": "Hoegh Evi scoops newbuilding job to supply Poland’s second FSRU",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "assam-bus-tanker-crash",
+   "title": "Kaliabor Bus Accident: Several Injured as Night Bus Hits Oil Tanker",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "leyte-vessel-grounding-evacuation",
+   "title": "345 passengers evacuated from grounded vessel off Leyte reef",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "college-gymnast-shooting-verdict",
+   "title": "Video Former college wrestler faces life in prison for death of star gymnast girlfriend",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "french-navy-narco-sub",
+   "title": "French navy thwarts attempt to smuggle seven tons of cocaine in Atlantic",
+   "us": false
   }
  ],
  "morning_sent": false,
