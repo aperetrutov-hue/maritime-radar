@@ -3810,6 +3810,39 @@
   "topic": "Pompano Beach fatal shooting",
   "us": true
  },
+ "browns-ferry-nuclear-drill": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T06:06:15+00:00",
+  "headlines": [
+   "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T06:06:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3JqdEVzcjRsaHl3Y0dLYmRjbURaQi1KNU5QQ0dndWgtSHRHN3Mwd2VIWmdVNE4zSDVJR050SjFXbTRoUFpVbDJHYl91LWhRWElnUmU3dzEyRlFjeHdyTEFwVzNtbU5BenVpdkxyME81ZFRfY2NlT1hhTWlzM000TlFVQzBEYzR0Q3VfWGcwaXk1bU13WVlsV3J0ZTZRejFNS3F6M21id2RUYWxmdk1mX21yZmMzOGQ4?oc=5",
+   "published": "2026-12-11T00:36:33+00:00",
+   "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3JqdEVzcjRsaHl3Y0dLYmRjbURaQi1KNU5QQ0dndWgtSHRHN3Mwd2VIWmdVNE4zSDVJR050SjFXbTRoUFpVbDJHYl91LWhRWElnUmU3dzEyRlFjeHdyTEFwVzNtbU5BenVpdkxyME81ZFRfY2NlT1hhTWlzM000TlFVQzBEYzR0Q3VfWGcwaXk1bU13WVlsV3J0ZTZRejFNS3F6M21id2RUYWxmdk1mX21yZmMzOGQ4?oc=5",
+  "names": [],
+  "one_line": "Brown's Ferry Nuclear Plant held an emergency preparedness drill.",
+  "recent": [
+   {
+    "published": "2026-12-11T00:36:33+00:00",
+    "source": "WHNT.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "WHNT.com"
+  ],
+  "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m.",
+  "topic": "Nuclear plant emergency drill",
+  "us": true
+ },
  "bruce-bochy-hall-of-fame": {
   "alerted": null,
   "big_sent": false,
@@ -5072,10 +5105,11 @@
   "headlines": [
    "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
    "Carnival To Pay $10.1M Over Cruise Ship Water Pollution",
-   "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges"
+   "World's largest cruise ship company hit with $10M-plus penalty over wastewater discharges",
+   "Carnival reaches deal with US prosecutors for $10m civil penalty over scrubber discharges"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T05:27:36+00:00",
+  "last_seen": "2026-12-11T06:06:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTWtHV1lmSUFNSDhBaHpNRDJua2JSdDJpYXIzYmJFMFNOaFlIVVNDSUNCMWpMOEs2UEJtTzlOemkwcElQOU5aVExEOXlleXd0bExTbjJjZFVDbm5MLURQRk1telJzT0lydUtUekJndVBFemVZX3NOUEw1cHdDRUpTNVBvZllpMFhreUxRbWJHSkNXV0dJLXZ2dk85a0s2M1p0UFZDVDg2YWpQa0xncU9JRFVFQjRkenNJZUJBdW5yNm5hUHJjdXc?oc=5",
    "published": "2026-12-11T04:37:00+00:00",
@@ -5099,13 +5133,19 @@
     "published": "2026-12-11T04:37:00+00:00",
     "source": "fox23maine.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T04:13:12+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "gCaptain",
    "Law360",
-   "fox23maine.com"
+   "fox23maine.com",
+   "TradeWinds News"
   ],
   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
   "topic": "Carnival pollution settlement",
@@ -8419,25 +8459,25 @@
   "alerted": "2026-12-10T21:03:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T21:03:13+00:00",
+  "brk_at": "2026-12-11T06:06:15+00:00",
   "brk_score": 92,
   "checked_old": null,
   "eff": 90,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Where is Zoltan Ignacz? Costa Favolosa cruise passenger missing after Port Zante stop in St. Kitts",
    "St Kitts police check reported sightings of missing cruise passenger Zoltan Ignácz",
    "Police Search for Missing Hungarian Cruise Passenger in St Kitts",
    "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
    "Cruise ship passenger goes missing on Caribbean island port call",
-   "Search for 35-year-old cruise passenger missing after port call"
+   "Search for 35-year-old cruise passenger missing after port call",
+   "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-10T21:03:13+00:00",
+  "last_seen": "2026-12-11T06:06:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
-   "published": "2026-12-10T18:50:22+00:00",
-   "title": "Search for 35-year-old cruise passenger missing after port call"
+   "link": "https://nypost.com/2026/12/11/world-news/cruise-ship-passenger-mysteriously-vanishes-from-smallest-country-in-caribbean/",
+   "published": "2026-12-11T06:02:22+00:00",
+   "title": "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8447,21 +8487,6 @@
   "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
    {
-    "published": "2026-12-10T11:08:47+00:00",
-    "source": "bsinews.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T12:26:18+00:00",
-    "source": "FOX 9 Minneapolis-St. Paul",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T12:26:18+00:00",
-    "source": "LiveNOW from FOX",
-    "trade": false
-   },
-   {
     "published": "2026-12-10T18:25:13+00:00",
     "source": "Fox News",
     "trade": false
@@ -8470,6 +8495,11 @@
     "published": "2026-12-10T18:50:22+00:00",
     "source": "Fox News",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T06:02:22+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
    }
   ],
   "score": 92,
@@ -8490,7 +8520,8 @@
    "bsinews.id",
    "FOX 9 Minneapolis-St. Paul",
    "LiveNOW from FOX",
-   "Fox News"
+   "Fox News",
+   "NY Post tag cruises"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -13789,40 +13820,6 @@
   "topic": "Charter bus strikes employee",
   "us": true
  },
- "geoxyz-safeen-subsea-mou": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-04T05:36:31+00:00",
-  "headlines": [
-   "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T05:36:31+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/unmanned/unmanned-offshore/geoxyz-safeen-subsea-offshore-mou",
-   "published": "2026-12-04T04:56:03+00:00",
-   "title": "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination"
-  },
-  "link": "https://www.bairdmaritime.com/unmanned/unmanned-offshore/geoxyz-safeen-subsea-offshore-mou",
-  "names": [],
-  "one_line": "GEOxyz and Safeen Subsea have signed an MOU covering offshore surveys, UXO clearance, and subsea projects.",
-  "recent": [
-   {
-    "published": "2026-12-04T04:56:03+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "GEOxyz, Safeen Subsea ink MOU covering offshore surveys, UXO clearance and subsea desalination",
-  "topic": "GEOxyz Safeen Subsea MOU",
-  "us": false
- },
  "german-police-viral-burglar-portrait": {
   "alerted": null,
   "big_sent": false,
@@ -16486,42 +16483,6 @@
   "topic": "Fishing boat sinks in Iceland",
   "us": true
  },
- "idun-r-ebro-delta-dredging": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-04T05:36:31+00:00",
-  "headlines": [
-   "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T05:36:31+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/marine-projects/dredging/rohde-nielsen-ebro-delta-repairs",
-   "published": "2026-12-04T04:45:04+00:00",
-   "title": "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta"
-  },
-  "link": "https://www.bairdmaritime.com/marine-projects/dredging/rohde-nielsen-ebro-delta-repairs",
-  "names": [
-   "Idun R"
-  ],
-  "one_line": "The hopper dredger Idun R completed emergency coastal protection works in Spain's Ebro Delta.",
-  "recent": [
-   {
-    "published": "2026-12-04T04:45:04+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Rohde Nielsen completes emergency coastal protection works in Spain's Ebro Delta",
-  "topic": "Idun R Ebro Delta dredging",
-  "us": false
- },
  "ilocos-sur-wanted-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -18109,43 +18070,6 @@
   ],
   "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY",
   "topic": "Klamath River salmon rebound",
-  "us": true
- },
- "klaveness-banastar-upgrade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-04T05:36:31+00:00",
-  "headlines": [
-   "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-04T05:36:31+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/klaveness-banastar-upgrade-alunorte-contract",
-   "published": "2026-12-04T05:10:09+00:00",
-   "title": "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/klaveness-banastar-upgrade-alunorte-contract",
-  "names": [
-   "Banastar",
-   "Barcarena"
-  ],
-  "one_line": "Klaveness is upgrading the caustic soda carrier Banastar for operations in Brazil.",
-  "recent": [
-   {
-    "published": "2026-12-04T05:10:09+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Klaveness to upgrade caustic soda carrier Banastar for Alunorte contract in Brazil",
-  "topic": "Klaveness carrier upgrade for Brazil",
   "us": true
  },
  "knights-ferry-highway-crash": {
@@ -33514,6 +33438,39 @@
   ],
   "title": "Titanic is still India's most-watched Hollywood film: 2.70 crore tickets, ahead of every Marvel hit",
   "topic": "Titanic box office record in India",
+  "us": true
+ },
+ "titanic-passenger-fate-research": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-11T06:06:15+00:00",
+  "headlines": [
+   "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-11T06:06:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWNPWEtVa2F4a0ZTQU53S29laG5JcDl2X3NaSlRuYm5sak16S01Pd3RBcjdVamM2eC1NcW8ydklrSlc2N1dZM0RRaWdkZHZiVzRfMC0zM2phU2doclBfcGZ1NTFDWnlnbEg5WGlhTzd5alExYk1HMnFidHQwMml0enhjNUdmQQ?oc=5",
+   "published": "2026-12-11T05:55:00+00:00",
+   "title": "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWNPWEtVa2F4a0ZTQU53S29laG5JcDl2X3NaSlRuYm5sak16S01Pd3RBcjdVamM2eC1NcW8ydklrSlc2N1dZM0RRaWdkZHZiVzRfMC0zM2phU2doclBfcGZ1NTFDWnlnbEg5WGlhTzd5alExYk1HMnFidHQwMml0enhjNUdmQQ?oc=5",
+  "names": [],
+  "one_line": "Researchers discovered that a man believed to have died aboard the Titanic actually drowned 14 months later.",
+  "recent": [
+   {
+    "published": "2026-12-11T05:55:00+00:00",
+    "source": "The Cool Down",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover",
+  "topic": "Titanic passenger death research",
   "us": true
  },
  "titanic-sailor-missed-ship-pub": {

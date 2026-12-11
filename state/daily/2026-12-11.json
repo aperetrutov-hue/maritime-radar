@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -783,6 +783,34 @@
    "score": 70,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "3 people identified in deadly capsized boat accident in San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "Carnival reaches deal with US prosecutors for $10m civil penalty over scrubber discharges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "browns-ferry-nuclear-drill",
+   "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-passenger-fate-research",
+   "title": "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise ship passenger, 35, mysteriously vanishes from smallest country in Caribbean",
    "us": true
   }
  ],
