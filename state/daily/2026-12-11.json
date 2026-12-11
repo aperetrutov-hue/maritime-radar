@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRElITl9ONEI5RHpOa1hmZ1Z0NDFzUVk0VFY0T19PeEM0U2dLWDYzWjhzWDBnNlF6ajMzRmdkUXI0aFNJNkpsVXNPemFtOHJtX1BtNHoxVU1kVG5tdlJTdFBLZEs3MXZxVm1FSThFbnZBOU9VQl90X2F5cThHN0tSYVVQdEQ1WUFqOEEwSEFrUHFKdW1tYTFmVVBNUGdxZTlmbWZSbkpvZW9CYkFWc1FCRGxteDVreHdqTzFWMFBBQkRLMjkyVVZobTZicw?oc=5",
@@ -439,6 +439,34 @@
    "story": "chinese-rocket-recovery-vessel",
    "title": "Chinese yard launches self-propelled rocket recovery vessel",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "clearwater-us19-fatal-crash",
+   "title": "Clearwater Man Killed In 5-Vehicle Crash On U.S. 19: FL Troopers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "vancouver-wind-storm-ferries-cancelled",
+   "title": "Pinpoint Alert Day: High winds knock out power and impact bridges, ferry services",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "chelsea-carbon-monoxide-leak",
+   "title": "Chelsea Fire Crews Evacuate Ingleside Avenue Home After Carbon Monoxide Leak Sends Three to Hospital",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "2 men identified after boat capsizes near Golden Gate Bridge; 1 missing",
+   "us": true
   }
  ],
  "morning_sent": false,
