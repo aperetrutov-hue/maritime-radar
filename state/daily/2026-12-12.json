@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 28,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -792,8 +792,15 @@
    "story": "leyte-vessel-grounding-rescue",
    "title": "345 passengers rescued after ship gets stuck near Leyte reef",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Cokaliong Shipping Lines may face multiple penalties after its vessel, MV Filipinas Jagna, ran aground in the vicinity waters of Bato, Leyte on Friday (Dec. 11, 2026), the Department of Transportation says on Saturday.\n\nThe vessel was carrying more than 300 passengers and crew members. The Maritime Industry Authority has already directed the shipping company to explain. | via Froilan Hernandez Jr. (DOTr photo)",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
