@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 65,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1836,6 +1836,27 @@
    "score": 45,
    "story": "coast-guard-smuggling-boat-biscayne",
    "title": "Coast Guard Busts Boat Smuggling 22 Migrants Near Biscayne, Three Men Denied Bond",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "limpopo-n1-vehicle-overturn",
+   "title": "Truck Crashes Off Durban-bound N3 At Townhill, Catches Fire, One Critically Injured | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "avatar-4-skydance-movie",
+   "title": "James Cameron Jumps to Skydance — but What Does That Mean for 'Avatar' Sequels?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "american-heritage-new-orleans",
+   "title": "Here's what we know about the salvage plan for the American Heritage cruise ship in New Orleans",
    "us": true
   }
  ],
