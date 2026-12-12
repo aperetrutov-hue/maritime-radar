@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -387,6 +387,20 @@
    "score": 75,
    "story": "san-francisco-boat-capsizes-missing",
    "title": "Third Victim Identified From Fishing Boat That Capsized Off Muir Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 88,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
    "us": true
   }
  ],
