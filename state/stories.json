@@ -2697,6 +2697,33 @@
   "topic": "Bees Ferry falconry pest control",
   "us": true
  },
+ "beijing-shanghai-train-speed-increase": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:28:02+00:00",
+  "headlines": [
+   "China's fastest Beijing-Shanghai train just got faster"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjdQWloyTjBaS1VhUjI3YTF4WWV3cEpOSUtmR2RQYVdJSGFWWll0Rk1wRkpuUDE0YmpNd3BJM2s5ODJaQW1jRmVWRzYwRURQSERMUDZsVGFuZTJvWlFwZWt4NnJ6UXFnQmdqMkVzUHVYM0tlRFUyX0U0dUtISjZoODlGQnh1eHRVaDVxUmpFT2stMzNUR3k2VzlJRnBHbkFyRXJ6ZzZXVQ?oc=5",
+   "published": "2026-12-12T01:26:59+00:00",
+   "title": "China's fastest Beijing-Shanghai train just got faster"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjdQWloyTjBaS1VhUjI3YTF4WWV3cEpOSUtmR2RQYVdJSGFWWll0Rk1wRkpuUDE0YmpNd3BJM2s5ODJaQW1jRmVWRzYwRURQSERMUDZsVGFuZTJvWlFwZWt4NnJ6UXFnQmdqMkVzUHVYM0tlRFUyX0U0dUtISjZoODlGQnh1eHRVaDVxUmpFT2stMzNUR3k2VzlJRnBHbkFyRXJ6ZzZXVQ?oc=5",
+  "names": [],
+  "one_line": "China's Beijing-Shanghai high-speed train schedule becomes even faster.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "Travel Weekly Asia"
+  ],
+  "title": "China's fastest Beijing-Shanghai train just got faster",
+  "topic": "China high-speed train",
+  "us": false
+ },
  "belfast-dock-cruise-ship-refit": {
   "alerted": null,
   "big_sent": false,
@@ -4703,6 +4730,39 @@
   ],
   "title": "Canadian robotics firm secures contract for unmanned minehunting vessel",
   "topic": "unmanned minehunter contract",
+  "us": false
+ },
+ "cancun-bus-semi-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:28:02+00:00",
+  "headlines": [
+   "Two passengers hurt after Cancun city bus driver slams into back of semi"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkFQVXNUVmRCellzUk9fSGJTa2I1dVdta2ZKLVQyMnVwd09QSVZFdmdyRXFlSHQyc0g5MTl5blNwcWwxU21JNFd2cDA2SHlhYy1WTno2Q3dONzhJSF9najVlNW1pRkVzYlRUYTVhNm9WZmdhN01EcjBhbWZsbEJwemhfSHBIU2Uwc0tTdlNUbm0tR0VWUl9PMjY3cDRUNGMzUEt2cXRmcUpCUGl5WXNKN3JB?oc=5",
+   "published": "2026-12-12T16:15:03+00:00",
+   "title": "Two passengers hurt after Cancun city bus driver slams into back of semi"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkFQVXNUVmRCellzUk9fSGJTa2I1dVdta2ZKLVQyMnVwd09QSVZFdmdyRXFlSHQyc0g5MTl5blNwcWwxU21JNFd2cDA2SHlhYy1WTno2Q3dONzhJSF9najVlNW1pRkVzYlRUYTVhNm9WZmdhN01EcjBhbWZsbEJwemhfSHBIU2Uwc0tTdlNUbm0tR0VWUl9PMjY3cDRUNGMzUEt2cXRmcUpCUGl5WXNKN3JB?oc=5",
+  "names": [],
+  "one_line": "Two passengers were injured after a Cancun city bus collided with the back of a semi-trailer.",
+  "recent": [
+   {
+    "published": "2026-12-12T16:15:03+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Two passengers hurt after Cancun city bus driver slams into back of semi",
+  "topic": "Cancun bus crash",
   "us": false
  },
  "cancun-federal-search-arrest": {
@@ -9093,25 +9153,25 @@
   "alerted": "2026-12-10T21:03:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-11T16:27:03+00:00",
+  "brk_at": "2026-12-12T16:28:02+00:00",
   "brk_score": 92,
   "checked_old": null,
   "eff": 91,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Police Search for Missing Cruise Passenger in St Kitts",
    "Cruise passenger vanishes without a trace during island stop sparking search",
    "Zoltan Ignácz: Hungarian Cruise Passenger Vanishes During Caribbean Port Stop",
    "Cruise passenger, 35, vanishes without a trace sparking urgent search as ship leaves without him",
    "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean",
-   "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise"
+   "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise",
+   "Hungarian cruise passenger reported missing after failing to return to ship in St. Kitts"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-11T16:27:03+00:00",
+  "last_seen": "2026-12-12T16:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjJkYnV5TXBwOVVsVW1Rc2lSckQ4OXEwRmdsN093ZFp0aDZVTDczQ3BBOEpydWszX0RpMnpnNG9JampxdlkxTjIxZ2ZkQVF4MFpta3NSaC1IUl9KWC1zUTZWbGdiZ0RNZGFrOUMzTEJBUENEV3F6aU5ta0pRbnM4NkRmV0tKUDZuSDFoLVhmdWgxOUN1QWJwZXI2VUhzMHd0ZlJjZWRDQ3pyTXl5UlZKNThydVBWM1ZuQzBN?oc=5",
-   "published": "2026-12-11T14:49:38+00:00",
-   "title": "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise"
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONldRdXlRMUNXejY2dFIxbzM1WVVFdkM3MDViNHJaZW90cS13TWZBWExiWjE1V1YzM2phbnU5aXowc0lsWWk2dlRxV25fM1hmRWF4c2FUUy1pNXhuU3l0dVo4ODlwLXZ1amxpYVRjT3V2aWx5WmE2Y2tVSHhSblh0S0tPZ29FNzFTMk5XZEJOOGZlcFVfVmhJLTBoeGE1OWFXaW41cWFYeks3cWFxZzRVMjJHdW5rVWN0N3dkekNOX0hlZlU?oc=5",
+   "published": "2026-12-12T16:07:51+00:00",
+   "title": "Hungarian cruise passenger reported missing after failing to return to ship in St. Kitts"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -9121,38 +9181,8 @@
   "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
    {
-    "published": "2026-12-11T06:02:22+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   },
-   {
-    "published": "2026-12-11T07:47:04+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:29:35+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:29:49+00:00",
-    "source": "International Business Times, Singapore Edition",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T09:22:00+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T14:07:32+00:00",
-    "source": "Wide Open Country",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T14:49:38+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-12T16:07:51+00:00",
+    "source": "WIC News",
     "trade": false
    }
   ],
@@ -9180,7 +9210,8 @@
    "The Sun",
    "International Business Times, Singapore Edition",
    "Wide Open Country",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "WIC News"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -16119,6 +16150,39 @@
   "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code",
   "topic": "1583 shipwreck lock decoded",
   "us": false
+ },
+ "historical-rescue-never-happened": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:28:02+00:00",
+  "headlines": [
+   "HOLY COW! HISTORY | The rescue that never happened"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQam9mNDZTQW0zejA5dHVlSWRwWVAxV00xbDJNWGN2LU5wSUJETXoyb19aNjRUb3c2TGRtSE1tcjZ1dzU0WUdsQy00Q29qM2l0YW5DNi03N211UGR3QW41VGFkamJPSjc4NGJhWlhTdjJ5MjQ3VjJjc1hsTzlJUkJZQ2lCaWJNVnpyQWVUQjY1b1cyU1BZV2VaRzdnYms2M0ltVXlLTmRNcXR1Y1BweHlmVUQyRlpEb1dfWW1HaE45Q3hLNm1KT2ZJS3JsNlNvQ0RPa2g1bnc3ZjU0YzgtUnBGV2hrVkVHWTQ?oc=5",
+   "published": "2026-12-12T10:00:00+00:00",
+   "title": "HOLY COW! HISTORY | The rescue that never happened"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQam9mNDZTQW0zejA5dHVlSWRwWVAxV00xbDJNWGN2LU5wSUJETXoyb19aNjRUb3c2TGRtSE1tcjZ1dzU0WUdsQy00Q29qM2l0YW5DNi03N211UGR3QW41VGFkamJPSjc4NGJhWlhTdjJ5MjQ3VjJjc1hsTzlJUkJZQ2lCaWJNVnpyQWVUQjY1b1cyU1BZV2VaRzdnYms2M0ltVXlLTmRNcXR1Y1BweHlmVUQyRlpEb1dfWW1HaE45Q3hLNm1KT2ZJS3JsNlNvQ0RPa2g1bnc3ZjU0YzgtUnBGV2hrVkVHWTQ?oc=5",
+  "names": [],
+  "one_line": "A historical look back at a famous rescue operation that never actually took place.",
+  "recent": [
+   {
+    "published": "2026-12-12T10:00:00+00:00",
+    "source": "The Latrobe Bulletin",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Latrobe Bulletin"
+  ],
+  "title": "HOLY COW! HISTORY | The rescue that never happened",
+  "topic": "Historical maritime rescue story",
+  "us": true
  },
  "hms-queen-elizabeth-uav-trials": {
   "alerted": null,
@@ -24451,6 +24515,33 @@
   "topic": "Cargo ship runs aground",
   "us": false
  },
+ "north-carolina-cherohala-skyway-snow": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:28:02+00:00",
+  "headlines": [
+   "North Carolina snow covers Cherohala Skyway in white"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2VnRG5pZ2RrazNsZ3F4RUJhZ2ROVkpHejNHQWtSM2lySkxOWG9tQmZYRS1HbnBhdm83ODRhWDBTSHNFc0MtSHpUNlBJbjE0LTZRcERUNGljVUNDbVBLaTNfZjhlcDgzVHRMY2x1cjUwWkdBcmVUSnpwSnZWX3FYSk1aZGhOY0tSeXYxMUFfQWZRQ3h4RUg0RE94M1Q3Z0ZMaXc?oc=5",
+   "published": "2026-12-11T17:53:47+00:00",
+   "title": "North Carolina snow covers Cherohala Skyway in white"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2VnRG5pZ2RrazNsZ3F4RUJhZ2ROVkpHejNHQWtSM2lySkxOWG9tQmZYRS1HbnBhdm83ODRhWDBTSHNFc0MtSHpUNlBJbjE0LTZRcERUNGljVUNDbVBLaTNfZjhlcDgzVHRMY2x1cjUwWkdBcmVUSnpwSnZWX3FYSk1aZGhOY0tSeXYxMUFfQWZRQ3h4RUg0RE94M1Q3Z0ZMaXc?oc=5",
+  "names": [],
+  "one_line": "Snow covers the Cherohala Skyway in North Carolina.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "North Carolina snow covers Cherohala Skyway in white",
+  "topic": "North Carolina snow",
+  "us": true
+ },
  "north-lauderdale-car-crash-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -30828,18 +30919,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T08:15:28+00:00",
+  "brk_at": "2026-12-12T16:28:02+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-12T08:15:28+00:00",
   "headlines": [
-   "Explosion Hits Serbian Explosives Factory Near Belgrade"
+   "Explosion Hits Serbian Explosives Factory Near Belgrade",
+   "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T08:15:28+00:00",
+  "last_seen": "2026-12-12T16:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ja1Q5TTMxZy15ZndUdWpBbFJaVXhNOTJpaVl6dTVDdlFINjNFWW5tcWJHOW1UODJkeDRnUFpRR2hpZXF5YUJpUk9nblZueXdTOXNhS1FrR1VjSzQzNkQtZE53?oc=5",
-   "published": "2026-12-12T07:22:03+00:00",
-   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHY3MktqZHNBV3FaeXAxa0EyaC0zbWVTWUdKUzJSdXNVbWZZZVNoSER3V0VaVTdNYnJTWUZlYy1iWWdjdzQwaUQ4QjR5NUxtUHplRnBmUlBDTUNvUFlPeHJBcFFmdUlDeHItdWJsS1ZVcnBMZ2JxMElfNkpteXplY2o5QnEyZHJERkF6NkdudDI4Z3EzcTFUNkdQYnk5QUJDYlcxcTdval9UQWMtYVVQVjNyeXpheTBtcjB2NndfRWVPN0VhY0syZW9QZTU5Y1hiczVfbjJEWnliYU9vM3VlSw?oc=5",
+   "published": "2026-12-12T16:14:03+00:00",
+   "title": "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews"
   },
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ja1Q5TTMxZy15ZndUdWpBbFJaVXhNOTJpaVl6dTVDdlFINjNFWW5tcWJHOW1UODJkeDRnUFpRR2hpZXF5YUJpUk9nblZueXdTOXNhS1FrR1VjSzQzNkQtZE53?oc=5",
   "names": [],
@@ -30849,11 +30941,17 @@
     "published": "2026-12-12T07:22:03+00:00",
     "source": "bsinews.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T16:14:03+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "bsinews.id"
+   "bsinews.id",
+   "Facebook"
   ],
   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade",
   "topic": "Explosion at Serbian explosives factory",
@@ -33463,6 +33561,33 @@
   ],
   "title": "Students get a big surprise",
   "topic": "Student surprise news",
+  "us": true
+ },
+ "submarine-man-audio-feature": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:28:02+00:00",
+  "headlines": [
+   "Hey Mr. Submarine Man"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOF9xVk4xR1Z5SUFidUxDdy1rTU9TQVA5MmhXLUhLWkhJa25yWUFTbFhVSzhuLUw4cjVZZDI1QzhqRkRLWFA0Ym9SWFIxY2pfZDloaTdkZFEtOV9kQXJkLU9lRmFVa09NdXZUSmJsd1dqZXh6aWdqSmwzVjYxZnAyX2F1QXdYVHd0UHJ5T3I4Ni13cng4NlVIdG9JOWVsM1RXdTQ2emZtdnQyLWtoMFE?oc=5",
+   "published": "2026-12-11T18:45:00+00:00",
+   "title": "Hey Mr. Submarine Man"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOF9xVk4xR1Z5SUFidUxDdy1rTU9TQVA5MmhXLUhLWkhJa25yWUFTbFhVSzhuLUw4cjVZZDI1QzhqRkRLWFA0Ym9SWFIxY2pfZDloaTdkZFEtOV9kQXJkLU9lRmFVa09NdXZUSmJsd1dqZXh6aWdqSmwzVjYxZnAyX2F1QXdYVHd0UHJ5T3I4Ni13cng4NlVIdG9JOWVsM1RXdTQ2emZtdnQyLWtoMFE?oc=5",
+  "names": [],
+  "one_line": "An audio feature about submarines.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "The Current"
+  ],
+  "title": "Hey Mr. Submarine Man",
+  "topic": "Submarine audio feature",
   "us": true
  },
  "suez-canal-blockade-kosovo-impact": {

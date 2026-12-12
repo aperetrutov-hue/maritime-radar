@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 55,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -165,6 +165,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Hezbollah Turns to Old Allies to Offset Amal's Absence from Protests"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to the ongoing conflict involving Ansar Allah and armed clashes in Yemen.",
+   "title": "Ansar Allah strikes Aden over arms seizure, say govt forces"
   }
  ],
  "items": [
@@ -1503,6 +1508,55 @@
    "score": 15,
    "story": "nevada-i80-carlin-tunnel-fire",
    "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cancun-bus-semi-crash",
+   "title": "Two passengers hurt after Cancun city bus driver slams into back of semi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "north-carolina-cherohala-skyway-snow",
+   "title": "North Carolina snow covers Cherohala Skyway in white",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "submarine-man-audio-feature",
+   "title": "Hey Mr. Submarine Man",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Hungarian cruise passenger reported missing after failing to return to ship in St. Kitts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "beijing-shanghai-train-speed-increase",
+   "title": "China's fastest Beijing-Shanghai train just got faster",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historical-rescue-never-happened",
+   "title": "HOLY COW! HISTORY | The rescue that never happened",
    "us": true
   }
  ],
