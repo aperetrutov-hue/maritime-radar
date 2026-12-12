@@ -1,5 +1,5 @@
 {
- "ai_calls": 49,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1344,6 +1344,48 @@
    "score": 0,
    "story": "new-orleans-missing-teen-located",
    "title": "New Orleans Police Locate Missing Teen Girl Safely Friday Afternoon",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "aidaperla-rolling-stone-music-cruise",
+   "title": "AIDA Cruises introduces onboard ice rinks for Christmas and New Year cruises",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "MARINA sets probe into 2 incidents involving shipping line in Vis-Min",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "worlds-oldest-person-dies",
+   "title": "REST IN PEACE, ETHEL 🕊️\n\nEthel Caterham, the world's oldest person, died Thursday at the age of 117, LongeviQuest announced.\n\nEthel passed away peacefully in her sleep on the morning of December 10, 2026. \n\nAt the time of her death, Ethel held the title of the World’s Oldest Person and was the last living person born in the 1900s. She leaves a legacy as the longest-lived British person in history and the 10th oldest person ever recorded.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "celebrity-river-cruises-onboard",
+   "title": "A-ROSA opens bookings for 2028 River Cruise season",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "manchester-airport-plane-wing-strike",
+   "title": "Watch as a 767 narrowly avoids disaster by hitting a light pole and truck in New Jersey. Slow-mo footage reveals the close call with the left main gear! What do you think happened? Join the discussion below! #aviation #nearMiss...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "escondido-helicopter-crash-report",
+   "title": "California helicopter crash that killed 2 was a ‘discovery flight,’ preliminary findings say",
    "us": true
   }
  ],
