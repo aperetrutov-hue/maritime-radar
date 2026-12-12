@@ -1,7 +1,13 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Israel’s new leader offers Trump openings on Gaza, Iran diplomacy | Gulf Times"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -92,6 +98,55 @@
    "score": 10,
    "story": "kootenai-river-inn-fireworks-mismatch",
    "title": "Mishap starts fire, sets off fireworks display",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cdc-measles-death-toll",
+   "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "Bigger Than the Titanic: The World’s Largest Artificial Reef Gives Divers a New Reason to Visit Florida’s Emerald Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-ownership-history",
+   "title": "Which ports did the Titanic visit before leaving Europe for New York City?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "suez-canal-blockade-kosovo-impact",
+   "title": "Suez Canal traffic jam seen from space",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "former-texas-college-basketball-star-dies",
+   "title": "Tulane Beats Rhode Island 79-65 in New Orleans, Ending the Rams' Four-Game Win Streak",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "lamu-port-cargo-ship-tilts",
+   "title": "20 containers adrift: New maritime alert raises questions over Lamu ship accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "weather-forecast-rain-wind",
+   "title": "Greers Ferry Christmas Parade Canceled Due to Weather, Santa Moves Indoors",
    "us": true
   }
  ],
