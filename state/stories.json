@@ -5341,7 +5341,7 @@
  },
  "cargo-ship-aground-turkish-black-sea": {
   "alerted": "2026-12-10T06:49:59+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-10T11:49:59+00:00",
   "brk_score": 75,
@@ -5351,14 +5351,15 @@
    "Cargo Ship Omaya Runs Aground in Turkish Black Sea, All 15 Crew Members Rescued",
    "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
    "Turkish Freighter Runs Aground Off Russian Beach Resort",
-   "Turkish cargo ship grounded off Russia’s Black Sea coast amid rough weather"
+   "Turkish cargo ship grounded off Russia’s Black Sea coast amid rough weather",
+   "The end for the 274-meter oil tanker stranded for a year in the Black Sea."
   ],
   "hot": "cargo-ship-aground-turkish-black-sea",
-  "last_seen": "2026-12-10T11:49:59+00:00",
+  "last_seen": "2026-12-12T23:33:11+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/shelekhov-black-sea-grounding",
-   "published": "2026-12-10T11:37:48+00:00",
-   "title": "Turkish cargo ship grounded off Russia’s Black Sea coast amid rough weather"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHJVM25RZ1REZXh1ZUwzYTRJWG9Da2gtbFRrdHpnVFFzWWp5LWpyLUhvbFdtUFNrdVA5eGU2MFlmUzNOTl9mYXlScXVNVy03eFdMejFsMGJQc1gxZUYyeTI0b1N4M18tN0xnM3lMdy1JbE4walN4eklhQjBQZXVPNGgtQlBOUEZteFdKRXZrMXRJV3gwdmF2dHVnaUtoN2s?oc=5",
+   "published": "2026-12-12T23:31:57+00:00",
+   "title": "The end for the 274-meter oil tanker stranded for a year in the Black Sea."
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd21fVW03Q2tmdnEtRW9MZ0o0S1lzQWxaN0ljdkJlTDA2R2NuMmtVRVp1bFV2WS1wbjZrM1R3LXh5SzIyVEsyQndtYnQtRl9rOGZxY2hxY1lSRG5Edy1kT3hPUGFrUDcxQzBmLVVXMk1oTmxoa0l3UnAzd2llSjZrQlNFOU50NTl1X1ZsQ3RLdGgyYUZYVi1tc1hsS1liVEdKckFISUtuRk1sU3E5TWYtMC1mUDNRR1NBc2Q3SThn?oc=5",
   "names": [
@@ -5367,14 +5368,9 @@
   "one_line": "A severe storm in the Turkish Black Sea grounds a cargo ship, resulting in the successful rescue of 15 seafarers.",
   "recent": [
    {
-    "published": "2026-12-10T02:34:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T11:37:48+00:00",
-    "source": "Baird Maritime",
-    "trade": true
+    "published": "2026-12-12T23:31:57+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
    }
   ],
   "score": 75,
@@ -5382,7 +5378,8 @@
    "Data Portuaria",
    "TradeWinds News",
    "The Maritime Executive",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Vietnam.vn"
   ],
   "title": "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
   "topic": "Cargo ship aground Black Sea",
@@ -5726,42 +5723,6 @@
   "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated",
   "topic": "Illegal fishing boat confiscated",
   "us": false
- },
- "carmel-high-school-cyberattack": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T23:03:39+00:00",
-  "brk_score": 0,
-  "eff": -58,
-  "first_seen": "2026-12-05T23:03:39+00:00",
-  "headlines": [
-   "Carmel High School cancels classes Monday amid cyberattack probe"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T23:03:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
-   "published": "2026-12-05T19:53:04+00:00",
-   "title": "Carmel High School cancels classes Monday amid cyberattack probe"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
-  "names": [],
-  "one_line": "Carmel High School cancels classes amid a cyberattack probe.",
-  "recent": [
-   {
-    "published": "2026-12-05T19:53:04+00:00",
-    "source": "Chicago Tribune",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Chicago Tribune"
-  ],
-  "title": "Carmel High School cancels classes Monday amid cyberattack probe",
-  "topic": "School cyberattack investigation",
-  "us": true
  },
  "carmel-police-scam-warning": {
   "alerted": null,
@@ -6842,40 +6803,6 @@
   ],
   "title": "Chicago man detained after breaking into Coast Guard cutter in St. Ignace",
   "topic": "Man damages Coast Guard vessel",
-  "us": true
- },
- "chicago-med-star-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-05T23:13:22+00:00",
-  "headlines": [
-   "'Chicago Med' Star Dead at 48, Tributes Pour In"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T23:13:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVJTeF9kVkU1TzVkM1FCdC1kTmREZFJoODVTYkgwU2F5V293cWE2WmFIa3ZKVzZ0ZHVZSHV6VTI3STZzanNnTGNyM3d4Zk5RSDJZR284SUtJNlpCSkUyOWpJYzhTdjJTci04U0JLT1NYTGxCaUtuODN1Q1dpQUJsZE5mR3J2S25BN1FFNS1JdzhkRGtaNDdVV0ZGRURnQ1owYXlzQ1U4c19INXE1NWc?oc=5",
-   "published": "2026-12-05T22:10:29+00:00",
-   "title": "'Chicago Med' Star Dead at 48, Tributes Pour In"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVJTeF9kVkU1TzVkM1FCdC1kTmREZFJoODVTYkgwU2F5V293cWE2WmFIa3ZKVzZ0ZHVZSHV6VTI3STZzanNnTGNyM3d4Zk5RSDJZR284SUtJNlpCSkUyOWpJYzhTdjJTci04U0JLT1NYTGxCaUtuODN1Q1dpQUJsZE5mR3J2S25BN1FFNS1JdzhkRGtaNDdVV0ZGRURnQ1owYXlzQ1U4c19INXE1NWc?oc=5",
-  "names": [],
-  "one_line": "Tributes pour in following the death of a Chicago Med star at age 48.",
-  "recent": [
-   {
-    "published": "2026-12-05T22:10:29+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "'Chicago Med' Star Dead at 48, Tributes Pour In",
-  "topic": "Chicago Med star passes away",
   "us": true
  },
  "china-destroyer-zhuhai-public-opening": {
@@ -8560,49 +8487,6 @@
   "topic": "Sunken Colorado snowcat recovery",
   "us": true
  },
- "columbia-apartment-fire-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T22:25:04+00:00",
-  "brk_score": 5,
-  "eff": -48,
-  "first_seen": "2026-12-05T22:25:04+00:00",
-  "headlines": [
-   "Woman tossed baby to neighbors below, then jumped to escape Columbia apartment fire, officials say",
-   "Woman tossed baby to neighbors below, then jumped to escape South Carolina apartment fire, officials say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T23:32:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXZhbVM3Y1lHOWZnLVIxYThBYV9xMVl1WGRYTDRFcmJtNS0zMUl4WmlRQllVanllREhSdHdYZ3BiU0J0MmZrSTMxTVREN2h2M1paLU5DZ09vRzc2Vll3MG5OczJaY2xtc2s1aWxBdEtGWmlUYU8wTDNpSnhHY0daNVdUY1N6eVJMVURqUkhnMzNTQlJWMTF4MkozNmt3Tm1XemNtNnkyekF0bmtNVzYyRGdKMmc4SlVuamxtcEc5SHdNS0tGZlNwaDBWVUNpWG1lVFNQSC00RkstTVotMFpKN1Vn?oc=5",
-   "published": "2026-12-05T22:59:00+00:00",
-   "title": "Woman tossed baby to neighbors below, then jumped to escape South Carolina apartment fire, officials say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXZhbVM3Y1lHOWZnLVIxYThBYV9xMVl1WGRYTDRFcmJtNS0zMUl4WmlRQllVanllREhSdHdYZ3BiU0J0MmZrSTMxTVREN2h2M1paLU5DZ09vRzc2Vll3MG5OczJaY2xtc2s1aWxBdEtGWmlUYU8wTDNpSnhHY0daNVdUY1N6eVJMVURqUkhnMzNTQlJWMTF4MkozNmt3Tm1XemNtNnkyekF0bmtNVzYyRGdKMmc4SlVuamxtcEc5SHdNS0tGZlNwaDBWVUNpWG1lVFNQSC00RkstTVotMFpKN1Vn?oc=5",
-  "names": [],
-  "one_line": "A woman tossed her baby to neighbors and jumped from a burning apartment building in South Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-05T18:31:48+00:00",
-    "source": "WLTX",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T22:59:00+00:00",
-    "source": "KREM",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WLTX",
-   "KREM"
-  ],
-  "title": "Woman tossed baby to neighbors below, then jumped to escape South Carolina apartment fire, officials say",
-  "topic": "Apartment fire rescue",
-  "us": true
- },
  "columbus-mother-charged-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -9086,19 +8970,19 @@
   "eff": 91,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Cruise passenger, 35, vanishes without a trace sparking urgent search as ship leaves without him",
    "Cruise Ship Passenger Mysteriously Vanishes During Port Stop in the Caribbean",
    "Cruise Ship Passenger, 35, Mysteriously Vanishes in Paradise",
    "Hungarian cruise passenger reported missing after failing to return to ship in St. Kitts",
    "St. Kitts Cruise Passenger deliberately left ship, didn’t return: Reports",
-   "Horrific final struggle of woman, 80, found dead after being left behind by cruise ship on remote island – last words revealed"
+   "Horrific final struggle of woman, 80, found dead after being left behind by cruise ship on remote island – last words revealed",
+   "Cruise Industry Faces Missing Passenger Case and Safety Scrutiny"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-12T20:58:39+00:00",
+  "last_seen": "2026-12-12T23:33:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEhnWHROVWxSLUtMT3Z4QjUyNnFfd2l4OXN5bmtGTU53VldFNkdTY3llaWt1MUZ2a0FuX0JUc2xiZDJPenFwUzJmYl9aVmwzbnl2ZENfNTY5MlM2WWdhYWZQNURoTmRDREVvWkltZWFadUZYMXRPeDI5OUNYS1M1WTZpMHk1RWRlODZheENvTmpHOUNZVVo2Tktkb1lnVl9JS0Z2ZQ?oc=5",
-   "published": "2026-12-12T17:17:22+00:00",
-   "title": "St. Kitts Cruise Passenger deliberately left ship, didn’t return: Reports"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xUW1ydHdLb0dUUEREMnJIMlV3SDRvcElZT0thU05SNTRaYmlfWDlZajNsTnhIN2lyQjY2V3Q1YnRWMTcxYm04RDIweTZIXzRtWjg1NXJtaHdheFlmQVB5RkZCVThlYUw3NnNUSUpOOXNVZw?oc=5",
+   "published": "2026-12-12T22:34:00+00:00",
+   "title": "Cruise Industry Faces Missing Passenger Case and Safety Scrutiny"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -9120,6 +9004,11 @@
    {
     "published": "2026-12-12T14:06:49+00:00",
     "source": "vt.co",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T22:34:00+00:00",
+    "source": "www.suaralandak.co.id",
     "trade": false
    }
   ],
@@ -9150,7 +9039,8 @@
    "NewsBreak: Local News & Alerts",
    "WIC News",
    "Associates Times",
-   "vt.co"
+   "vt.co",
+   "www.suaralandak.co.id"
   ],
   "title": "Search for 35-year-old cruise passenger missing after port call",
   "topic": "Cruise passenger missing after ship departs St. Kitts",
@@ -9373,12 +9263,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 194,
+    "hours": 195,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 176906
+    "views": 177009
    }
   ]
  },
@@ -12839,12 +12729,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 48,
+    "hours": 49,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 54.4,
+    "ratio": 55.3,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 55237
+    "views": 56200
    }
   ]
  },
@@ -22294,49 +22184,6 @@
   "topic": "Car collides with road tanker",
   "us": false
  },
- "motorcyclist-saved-train-tracks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T22:25:04+00:00",
-  "brk_score": 15,
-  "eff": -43,
-  "first_seen": "2026-12-05T22:25:04+00:00",
-  "headlines": [
-   "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
-   "VIDEO - Vietnam: He Saves a Man from Certain Death One Second Before a Train Passes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T23:03:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTW9CMEhUcjUwdmFnd3RGOHBpOWZiUC02Q21kY20tMHp1TXRjSnpwcEgzdU9oZkZ3MTFETGtUNzdUNEd3NEZ6c1FySDU3TFNJVnZhRV9hSlM5RUhKMXhNQjF1b3VJSEJCc2N1dkRxQzlvdkphek0yQkhvSk1MUkVoX1I4aXlqeGR6SV9PeE5DbnBuQXRNdUYtV19uWWhwSF9iX2lZdlNDSnFyd0tqUnV6dzVSUnNBRmY3cWN3U3RBdEFJYkxPN3NTcjZFMldtdlJWZGhEVFBCRFVyVDBmRDl3ZE5R?oc=5",
-   "published": "2026-12-05T21:11:48+00:00",
-   "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTW9CMEhUcjUwdmFnd3RGOHBpOWZiUC02Q21kY20tMHp1TXRjSnpwcEgzdU9oZkZ3MTFETGtUNzdUNEd3NEZ6c1FySDU3TFNJVnZhRV9hSlM5RUhKMXhNQjF1b3VJSEJCc2N1dkRxQzlvdkphek0yQkhvSk1MUkVoX1I4aXlqeGR6SV9PeE5DbnBuQXRNdUYtV19uWWhwSF9iX2lZdlNDSnFyd0tqUnV6dzVSUnNBRmY3cWN3U3RBdEFJYkxPN3NTcjZFMldtdlJWZGhEVFBCRFVyVDBmRDl3ZE5R?oc=5",
-  "names": [],
-  "one_line": "A motorcyclist is rescued from train tracks just seconds before a speeding train passes.",
-  "recent": [
-   {
-    "published": "2026-12-05T21:11:48+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T12:14:00+00:00",
-    "source": "Entrevue.fr",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "Entrevue.fr"
-  ],
-  "title": "Motorcyclist Gets Knocked Out by Railroad Sign, Saved Seconds Before Train Speeds By",
-  "topic": "Motorcyclist saved near train tracks",
-  "us": true
- },
  "mourners-remember-crash-victim": {
   "alerted": null,
   "big_sent": false,
@@ -31269,40 +31116,6 @@
   "topic": "Missing socialite criminal investigation",
   "us": true
  },
- "south-boston-police-cruiser-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-05T23:13:22+00:00",
-  "headlines": [
-   "Trooper injured after driver crashes into state police cruiser in South Boston"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T23:13:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnI3SW9fZnpEM2dXa3RnNlB1dVFtOGxZeWNSbEw4clF5RlYySGVabWNYTDJLZ1IxajNoTFZWTHNxdG9Pei1SN05SQ2d6OG5YcmhEN0poUlBodnA1NHVxazdWLW9uNTJyd1MxSkN5VnozTlJQVk5LRWtyTE9xU1RRNVBXeGRQZnVYcFBJR1NsQmJjR0U1Q2VnN2E1VXNCS3FNbVplelhGMzNKLWZJR3o1ckdCNVVIQlBVUFNDZmFwbmU?oc=5",
-   "published": "2026-12-05T18:12:01+00:00",
-   "title": "Trooper injured after driver crashes into state police cruiser in South Boston"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnI3SW9fZnpEM2dXa3RnNlB1dVFtOGxZeWNSbEw4clF5RlYySGVabWNYTDJLZ1IxajNoTFZWTHNxdG9Pei1SN05SQ2d6OG5YcmhEN0poUlBodnA1NHVxazdWLW9uNTJyd1MxSkN5VnozTlJQVk5LRWtyTE9xU1RRNVBXeGRQZnVYcFBJR1NsQmJjR0U1Q2VnN2E1VXNCS3FNbVplelhGMzNKLWZJR3o1ckdCNVVIQlBVUFNDZmFwbmU?oc=5",
-  "names": [],
-  "one_line": "A state trooper was injured after a driver crashed into a police cruiser in South Boston.",
-  "recent": [
-   {
-    "published": "2026-12-05T18:12:01+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Trooper injured after driver crashes into state police cruiser in South Boston",
-  "topic": "Trooper injured in car crash",
-  "us": true
- },
  "south-carolina-fire-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -32421,12 +32234,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 120,
+    "hours": 121,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.9,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 136803
+    "views": 136987
    }
   ]
  },
@@ -32897,6 +32710,39 @@
   ],
   "title": "STRUCTURE FIRE - HIGHWAY 67\n\nAt 4:10 a.m., Horry County Fire Rescue was dispatched to a reported structure fire on the 500 block of Highway 67 in Loris, with fire showing upon firefighter arrival.\n\nThis incident is under control. \n\nOne manufactured home sustained heavy fire damage.\n\nThere are no reported injuries.\n\nThe cause of this fire will be under investigation.\n\nHorry County Police Department is assisting.\n\n#HCFR",
   "topic": "Structure fire on Highway 67",
+  "us": true
+ },
+ "structure-fire-powers-ferry-road": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T23:33:11+00:00",
+  "headlines": [
+   "Damage reported at Firehouse 7 on Powers Ferry Road, Atlanta GA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T23:33:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1lHVlBWT1lWd1Y0XzJ2R055d3plYjMzS09mdG42YlAxQXpibWZuZ0JIOU9Wd0tqVjJ2dWJqRTN6bTBpQThQaGlVcjNWUmJlcXhoNGY1Z3FHTERjajBjaTRaalB5QThWcTl6bVFMYllkU0Y2NGlNSkJKMlByNFE3c19JRUw5LTVCRl9qUWFfLTlnX2JmX2JfM0owelQzaHNNRGxZRGd0dC1jQlF0ZUdqTVFlNXE4VHNLLWV2UjJPT0ZmQm8?oc=5",
+   "published": "2026-12-12T11:54:23+00:00",
+   "title": "Damage reported at Firehouse 7 on Powers Ferry Road, Atlanta GA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1lHVlBWT1lWd1Y0XzJ2R055d3plYjMzS09mdG42YlAxQXpibWZuZ0JIOU9Wd0tqVjJ2dWJqRTN6bTBpQThQaGlVcjNWUmJlcXhoNGY1Z3FHTERjajBjaTRaalB5QThWcTl6bVFMYllkU0Y2NGlNSkJKMlByNFE3c19JRUw5LTVCRl9qUWFfLTlnX2JmX2JfM0owelQzaHNNRGxZRGd0dC1jQlF0ZUdqTVFlNXE4VHNLLWV2UjJPT0ZmQm8?oc=5",
+  "names": [],
+  "one_line": "Damage was reported at Firehouse 7 on Powers Ferry Road in Atlanta, Georgia.",
+  "recent": [
+   {
+    "published": "2026-12-12T11:54:23+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Damage reported at Firehouse 7 on Powers Ferry Road, Atlanta GA",
+  "topic": "Atlanta fire station damage",
   "us": true
  },
  "students-surprise-local-news": {
@@ -36670,6 +36516,39 @@
   "topic": "reporting minor marine incidents to USCG",
   "us": true
  },
+ "uscg-news-release-archive": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T23:33:11+00:00",
+  "headlines": [
+   "261101-G-MR731-1003"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T23:33:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRMXFyTVZ1WjVUbEpfQmFDejJDZjlrRjZLTFRmeTdWb3ZxZHpkN1d4YUNIZ1lXUHdtOFdieXVtMjdPeWR4RldkdVpGZWNZLVViMzExREoxZnE3bHJjcWRzdko3U01GX0R2VURpLWFCTHE5czdjS0E?oc=5",
+   "published": "2026-12-12T22:30:00+00:00",
+   "title": "261101-G-MR731-1003"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRMXFyTVZ1WjVUbEpfQmFDejJDZjlrRjZLTFRmeTdWb3ZxZHpkN1d4YUNIZ1lXUHdtOFdieXVtMjdPeWR4RldkdVpGZWNZLVViMzExREoxZnE3bHJjcWRzdko3U01GX0R2VURpLWFCTHE5czdjS0E?oc=5",
+  "names": [],
+  "one_line": "The United States Coast Guard published an official news or photo release.",
+  "recent": [
+   {
+    "published": "2026-12-12T22:30:00+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "261101-G-MR731-1003",
+  "topic": "US Coast Guard news release",
+  "us": true
+ },
  "uscg-polar-star-antarctic": {
   "alerted": null,
   "big_sent": false,
@@ -37094,12 +36973,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 167,
+    "hours": 168,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.2,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 45004
+    "views": 45226
    }
   ]
  },
@@ -37127,12 +37006,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 47,
+    "hours": 48,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 4.7,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 66390
+    "views": 67323
    }
   ]
  },
@@ -39310,12 +39189,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 217,
+    "hours": 218,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
-    "ratio": 2.7,
+    "ratio": 2.8,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 106069
+    "views": 106566
    }
   ]
  },
@@ -39356,7 +39235,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 176,
+    "hours": 177,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
@@ -39390,12 +39269,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 177,
+    "hours": 178,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.8,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 48401
+    "views": 48454
    }
   ]
  },
@@ -39421,12 +39300,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 80,
+    "hours": 81,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 127641
+    "views": 127751
    }
   ]
  },
@@ -39452,30 +39331,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 128,
+    "hours": 129,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 140522
+    "views": 140747
    },
    {
     "channel": "Unreal Zone",
-    "hours": 56,
+    "hours": 57,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 72664
+    "views": 72946
    },
    {
     "channel": "Unreal Zone",
-    "hours": 152,
+    "hours": 153,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 37825
+    "views": 38068
    }
   ]
  },
@@ -39500,12 +39379,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 60,
+    "hours": 61,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 2.6,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 30009
+    "views": 30355
    }
   ]
  },

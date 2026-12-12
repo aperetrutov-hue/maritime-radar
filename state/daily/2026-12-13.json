@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [
   {
@@ -148,6 +148,34 @@
    "story": "weather-forecast-rain-wind",
    "title": "Greers Ferry Christmas Parade Canceled Due to Weather, Santa Moves Indoors",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "structure-fire-powers-ferry-road",
+   "title": "Damage reported at Firehouse 7 on Powers Ferry Road, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "uscg-news-release-archive",
+   "title": "261101-G-MR731-1003",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Industry Faces Missing Passenger Case and Safety Scrutiny",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "The end for the 274-meter oil tanker stranded for a year in the Black Sea.",
+   "us": false
   }
  ],
  "morning_sent": false,
