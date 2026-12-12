@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -305,6 +305,34 @@
    "score": 15,
    "story": "panama-canal-el-nino-2027",
    "title": "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "four-seasons-miami-cruise-sint-maarten",
+   "title": "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "greenwich-tanker-truck-bridge-strike",
+   "title": "Route 15 shut down after tanker truck strikes bridge in Greenwich",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cyprus-ferry-capsizes",
+   "title": "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "former-nxt-wrestler-vehicular-homicide",
+   "title": "Former NXT Wrestler Arrested & Charged With Vehicular Homicide",
    "us": true
   }
  ],
