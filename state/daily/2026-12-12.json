@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 40,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1085,7 +1085,14 @@
   },
   {
    "breaking": false,
-   "score": 65,
+   "score": 15,
+   "story": "alang-ship-recycling-eu-list",
+   "title": "Two Alang Ship Recycling Yards In India Win EU Member State Backing For European List",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 62,
    "story": "polar-star-antarctic-mission",
    "title": "America's Only Operational Heavy Polar Icebreaker Starts Historic 30th Antarctic Deployment",
    "us": true
@@ -1100,16 +1107,9 @@
   {
    "breaking": false,
    "score": 0,
-   "story": "grandmother-personal-essay",
+   "story": "personal-essay-grandmother",
    "title": "For My Grandmother, the Sun Was Always Shining",
    "us": false
-  },
-  {
-   "breaking": true,
-   "score": 20,
-   "story": "davenport-train-truck-collision",
-   "title": "Video captures moment train hits dirt truck in Davenport",
-   "us": true
   }
  ],
  "morning_sent": true,
