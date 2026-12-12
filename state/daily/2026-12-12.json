@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -130,6 +130,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Yemen's Houthis Attack Aden in Retaliation for Vessel Seizure"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi coalition says it intercepted two Houthi missiles"
   }
  ],
  "items": [
@@ -1391,6 +1396,20 @@
    "score": 25,
    "story": "escondido-helicopter-crash-report",
    "title": "California helicopter crash that killed 2 was a ‘discovery flight,’ preliminary findings say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "new-lenox-woman-dominican-hospital-cruise-injury",
+   "title": "New Lenox Woman, 75, Stranded in Dominican Hospital After Cruise Injury",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lake-michigan-fishing-boat-missing-1998",
+   "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan",
    "us": true
   }
  ],
