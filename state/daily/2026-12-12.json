@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 37,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -95,6 +95,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran to Bar Israel-Linked Vessels from Hormuz for Two Years"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027"
   }
  ],
  "items": [
@@ -1013,6 +1018,48 @@
    "score": 40,
    "story": "matsya6000-deep-sea-trials",
    "title": "Video | India's Matsya-6000 Dives 503 Metres, Moves Closer To 6-Km Deep-Sea Mission",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Finalizes Plan to Remove Sunken Cruise Ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Plans Cruise Ship Removal as Carnival Faces Pollution Case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 88,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "US Coast Guard Plans To Cut Capsized American Heritage Cruise Ship Into About 14 Sections By 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lamu-port-cargo-ship-tilts",
+   "title": "At Least 15 Containers Fall Into Sea As Iranian-Flagged Ship Lists At Kenya’s Lamu Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
+   "title": "Japan's MV Harmony Winds Becomes World's First Ship To Combine Rotor Sails And A Hard Sail",
    "us": false
   }
  ],
