@@ -1,8 +1,93 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nautical-movies-ranking-collider",
+   "title": "The 10 Best Nautical Movies of All Time, Ranked",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-survival-rates-britannica",
+   "title": "Which groups had the highest and lowest survival rates on the Titanic?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-murdoch-orders",
+   "title": "What orders did First Officer William Murdoch give when the iceberg was spotted?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "worlds-oldest-person-dies",
+   "title": "116-year-old American woman becomes world’s oldest living person",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-wreck-discovery",
+   "title": "When and how was the Titanic wreck discovered?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-artifact-recovery-controversy",
+   "title": "Why has recovering artifacts from the Titanic wreck been controversial?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-ownership-history",
+   "title": "Who owned and operated the Titanic?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-lifeboat-seats",
+   "title": "Why were some of the Titanic’s lifeboats launched with empty seats?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-wireless-operators",
+   "title": "How did Jack Phillips and Harold Bride call for help from the Titanic?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tumakuru-lorry-car-crash",
+   "title": "Zee Business. . Karnataka के Tumakuru में APMC के पास Congress MLA Belur Gopalakrishna के PA अजय की कार को पीछे से एक लॉरी ने टक्कर मार दी। हादसे में अजय के सिर में चोट आई है और उन्हें इलाज के लिए Private Hospital में भर्ती कराया गया है।\n\n#Tumakuru #Karnataka #RoadAccident #CarAccident #CongressMLA #BelurGopalakrishna #TumakuruAccident #KarnatakaNews #AccidentNews #BreakingNews",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "southington-i84-suv-crash",
+   "title": "Waterbury Man Dies After SUV Crashes, Catches Fire On I-84 In Southington",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "florida-dengue-outbreak",
+   "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }
