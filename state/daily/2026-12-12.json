@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1823,6 +1823,20 @@
    "story": "marina-summons-cokaliong-ship-mishaps",
    "title": "Marina is investigating two Cokaliong ships in three days, including the ferry that rescued 345 people",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tacoma-holiday-lights-contest",
+   "title": "A Tacoma holiday lights contest includes the whole South Sound this year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-smuggling-boat-biscayne",
+   "title": "Coast Guard Busts Boat Smuggling 22 Migrants Near Biscayne, Three Men Denied Bond",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -8304,19 +8304,27 @@
   "brk_score": 45,
   "first_seen": "2026-12-12T18:43:19+00:00",
   "headlines": [
-   "Coast Guard Stops Smuggling Boat Near Biscayne National Park"
+   "Coast Guard Stops Smuggling Boat Near Biscayne National Park",
+   "Coast Guard Busts Boat Smuggling 22 Migrants Near Biscayne, Three Men Denied Bond"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T18:43:19+00:00",
+  "last_seen": "2026-12-12T20:10:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFJ3aHhYX1NaVEdnUlpySWdXNnRWZE00Z0FNWlQ3MUY4ZnRSQjlmdGFLamdobXlmWE41SHhmd0NjTmR0ZGp5T2RubU82MUZTQ1JvV0dLS09yRGJSVTFmSlpoemtmYnlRelpWR0hHd0NvT0lwVmF1Ql9tZWF5bHRKa1lmTUc4QzBEOFdSLXVDQ2wyTzR6eVpXc205M0pJVGNxV2NoVWVTQk41OUtEaG1n?oc=5",
    "published": "2026-12-12T18:19:20+00:00",
-   "title": "Coast Guard Stops Smuggling Boat Near Biscayne National Park"
+   "title": "Coast Guard Busts Boat Smuggling 22 Migrants Near Biscayne, Three Men Denied Bond"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFJ3aHhYX1NaVEdnUlpySWdXNnRWZE00Z0FNWlQ3MUY4ZnRSQjlmdGFLamdobXlmWE41SHhmd0NjTmR0ZGp5T2RubU82MUZTQ1JvV0dLS09yRGJSVTFmSlpoemtmYnlRelpWR0hHd0NvT0lwVmF1Ql9tZWF5bHRKa1lmTUc4QzBEOFdSLXVDQ2wyTzR6eVpXc205M0pJVGNxV2NoVWVTQk41OUtEaG1n?oc=5",
-  "names": [],
+  "names": [
+   "Ethan Adams"
+  ],
   "one_line": "The Coast Guard intercepted a smuggling boat near Biscayne National Park.",
   "recent": [
+   {
+    "published": "2026-12-12T18:19:20+00:00",
+    "source": "Hoodline",
+    "trade": false
+   },
    {
     "published": "2026-12-12T18:19:20+00:00",
     "source": "Hoodline",
@@ -20647,40 +20655,6 @@
   "topic": "School bus highway crash",
   "us": true
  },
- "massachusetts-ferry-service-study": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-05T20:09:47+00:00",
-  "headlines": [
-   "A new water transportation study is laying out a long-term investment plan aimed at improving ferry service in Massachusetts."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T20:09:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONElIWHl6Vjd0SVl2SDRvb0lsT0RKVm4wSTVOWWd5R29LSGw4ZndJdHZnd2l3Ui1GMHpIWXlNaGh1eHo5dFJRZ2hIMDRoTGw1Zl9RVGlieGFPWE5OdzAxa2xZOEZSYlpVZWJ0bjFTc3ZMRElKMm1RQ01GSWlYd1FTZEh3SlJIN3NVZHBzME5ZRVFtQnM0NHdpenhFRDdPazByQjRZUjRpcEdlNkNlUkRNWUl2ajYzWG9RR0FYWUJEZ0JTNFVXdlR5WEFrV2FsNnNfOWFWV1NlSW4wUzQ?oc=5",
-   "published": "2026-12-05T19:52:56+00:00",
-   "title": "A new water transportation study is laying out a long-term investment plan aimed at improving ferry service in Massachusetts."
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONElIWHl6Vjd0SVl2SDRvb0lsT0RKVm4wSTVOWWd5R29LSGw4ZndJdHZnd2l3Ui1GMHpIWXlNaGh1eHo5dFJRZ2hIMDRoTGw1Zl9RVGlieGFPWE5OdzAxa2xZOEZSYlpVZWJ0bjFTc3ZMRElKMm1RQ01GSWlYd1FTZEh3SlJIN3NVZHBzME5ZRVFtQnM0NHdpenhFRDdPazByQjRZUjRpcEdlNkNlUkRNWUl2ajYzWG9RR0FYWUJEZ0JTNFVXdlR5WEFrV2FsNnNfOWFWV1NlSW4wUzQ?oc=5",
-  "names": [],
-  "one_line": "A new transportation study outlines a long-term investment plan to improve ferry services in Massachusetts.",
-  "recent": [
-   {
-    "published": "2026-12-05T19:52:56+00:00",
-    "source": "Facebook",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Facebook"
-  ],
-  "title": "A new water transportation study is laying out a long-term investment plan aimed at improving ferry service in Massachusetts.",
-  "topic": "Massachusetts ferry study",
-  "us": true
- },
  "massachusetts-pedestrian-collisions": {
   "alerted": null,
   "big_sent": false,
@@ -21180,40 +21154,6 @@
   ],
   "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
   "topic": "Migrant boat rammed in Mediterranean",
-  "us": false
- },
- "mein-schiff-3-itinerary-revision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-05T20:09:47+00:00",
-  "headlines": [
-   "TUI's Mein Schiff 3 revises Christmas cruise itinerary, cancelling calls at Tenerife and Gran Canaria"
-  ],
-  "hot": "mein-schiff-3-bremerhaven-collision",
-  "last_seen": "2026-12-05T20:09:47+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17018-mein-schiff-3-revises-christmas-cruise-itinerary",
-   "published": "2026-12-05T20:09:47+00:00",
-   "title": "TUI's Mein Schiff 3 revises Christmas cruise itinerary, cancelling calls at Tenerife and Gran Canaria"
-  },
-  "link": "https://www.cruisemapper.com/news/17018-mein-schiff-3-revises-christmas-cruise-itinerary",
-  "names": [],
-  "one_line": "TUI's Mein Schiff 3 revises its Christmas cruise itinerary, cancelling scheduled calls at Tenerife and Gran Canaria.",
-  "recent": [
-   {
-    "published": "2026-12-05T20:09:47+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "TUI's Mein Schiff 3 revises Christmas cruise itinerary, cancelling calls at Tenerife and Gran Canaria",
-  "topic": "Mein Schiff 3 itinerary change",
   "us": false
  },
  "mein-schiff-3-norway-cancellation": {
@@ -33600,6 +33540,39 @@
   ],
   "title": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
   "topic": "Illegal drone flight arrest",
+  "us": true
+ },
+ "tacoma-holiday-lights-contest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T20:10:15+00:00",
+  "headlines": [
+   "A Tacoma holiday lights contest includes the whole South Sound this year"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T20:10:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOck9vampLX2tHQUpoX2lMSS1nLUFSeXZwTzRQNnVKMmgwZkhOcVQ2aUVKM3RNcUI3MnRlV0R4QS1TTzN4YzlwTkZfNk9aaTNLMkhNZTBaRHU3ZnJMTWxSMkFBbXZJeXlsV3NrMHdWanJZR215RjBaVks0Wml3RjRKdi1qMmtlNjA5T3cwTHAwQjFpdDRtSzM2RnVucDJuTDU1dEJlSHZJZ3FyNVNYVWRKYjdhWlIzNi1jQUFPQXI2SG5rNTJMVjJDMElPOVV6VzFGbUlvVmdUSQ?oc=5",
+   "published": "2026-12-12T14:00:21+00:00",
+   "title": "A Tacoma holiday lights contest includes the whole South Sound this year"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOck9vampLX2tHQUpoX2lMSS1nLUFSeXZwTzRQNnVKMmgwZkhOcVQ2aUVKM3RNcUI3MnRlV0R4QS1TTzN4YzlwTkZfNk9aaTNLMkhNZTBaRHU3ZnJMTWxSMkFBbXZJeXlsV3NrMHdWanJZR215RjBaVks0Wml3RjRKdi1qMmtlNjA5T3cwTHAwQjFpdDRtSzM2RnVucDJuTDU1dEJlSHZJZ3FyNVNYVWRKYjdhWlIzNi1jQUFPQXI2SG5rNTJMVjJDMElPOVV6VzFGbUlvVmdUSQ?oc=5",
+  "names": [],
+  "one_line": "A holiday lights contest in Tacoma expands to include the entire South Sound region.",
+  "recent": [
+   {
+    "published": "2026-12-12T14:00:21+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "A Tacoma holiday lights contest includes the whole South Sound this year",
+  "topic": "Tacoma holiday lights contest",
   "us": true
  },
  "taean-oil-spill-anniversary": {
