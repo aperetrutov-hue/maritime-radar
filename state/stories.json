@@ -2991,6 +2991,33 @@
   "topic": "Coast Guard fertilizer seizure",
   "us": false
  },
+ "bhola-fertilizer-seizure-coast-guard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-12T06:38:45+00:00",
+  "headlines": [
+   "Coast Guard seized Myanmar-bound fertiliser worth Tk 3.30 lakh in Bhola; one held"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T06:38:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkhxRndtMmJ3OXpsMUtQTkFuLVBtdTNxRldSV1I1c1ZMZ2NPeVpVR2RQUGZ5M1kzTFRvRFNta2hvYnhaV255VDBsREctSEZPNmpsZFdZSzQxNnZOT255Y2xGVkxrYmYwUXl2dUtKUEt1VWl1ajZjM3dmU1lULThKekd1eDdwb0RuRXBWQWNFWUJDVUQ4aHpkX3puOTkzd2h4WFZjYm11QUhTdVhLWWJ3WjROMFgyRU1TZld3?oc=5",
+   "published": "2026-12-11T16:58:00+00:00",
+   "title": "Coast Guard seized Myanmar-bound fertiliser worth Tk 3.30 lakh in Bhola; one held"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkhxRndtMmJ3OXpsMUtQTkFuLVBtdTNxRldSV1I1c1ZMZ2NPeVpVR2RQUGZ5M1kzTFRvRFNta2hvYnhaV255VDBsREctSEZPNmpsZFdZSzQxNnZOT255Y2xGVkxrYmYwUXl2dUtKUEt1VWl1ajZjM3dmU1lULThKekd1eDdwb0RuRXBWQWNFWUJDVUQ4aHpkX3puOTkzd2h4WFZjYm11QUhTdVhLWWJ3WjROMFgyRU1TZld3?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard seized Myanmar-bound fertilizer and detained one individual in Bhola.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "dailycountrytodaybd.com"
+  ],
+  "title": "Coast Guard seized Myanmar-bound fertiliser worth Tk 3.30 lakh in Bhola; one held",
+  "topic": "Coast Guard fertilizer seizure in Bhola",
+  "us": false
+ },
  "bihar-son-river-boat-capsizing": {
   "alerted": null,
   "big_sent": false,
@@ -19255,20 +19282,21 @@
   "alerted": "2026-12-12T04:52:29+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T04:52:29+00:00",
+  "brk_at": "2026-12-12T06:38:45+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-12T03:15:38+00:00",
   "headlines": [
    "345 passengers rescued from grounded vessel in Leyte",
-   "PCG evacuates 345 passengers after vessel runs aground in Leyte"
+   "PCG evacuates 345 passengers after vessel runs aground in Leyte",
+   "345 passengers rescued after ship gets stuck near Leyte reef"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T04:52:29+00:00",
+  "last_seen": "2026-12-12T06:38:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1lYMzFHckJET3BvVGtlLVFURjNKbHZsY1pieGhKQzA0N041UlR6ZHdiX1lOR0xYVFhrQzVXSVRhUnZrMkFoVVpYR1hTSU1SOC12aDZINnBCQk5JNjdXUEM5SmZ6UkxlZWxOS2o5cHBIWXNEOC1SQ1UxekdqcFVIOE5oVUJHTXhSMWc4UWZxeE5zQ2xqbGtNMjMwMVZScFpqWm1yb1dhbFVFUlBWWXlkWDhIQWtiY1k?oc=5",
-   "published": "2026-12-12T03:29:26+00:00",
-   "title": "PCG evacuates 345 passengers after vessel runs aground in Leyte"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXRfYmdEdE9WblBZaVlsV2ljRUl1alg2OWJLcURVcjFaWHE4SVJ1TnoxOEJBUkI1aG40S05mTGdTSmQzQm5lUHVMZzdBSEY4eWNXb1htV3gzVm15XzdxUlJxWnVaZW9BdTBZV0hwUUVrSURBWlNjdkFXTDNxOVk5NG9YakpMYnQzRXFEXzRGMVpjZw?oc=5",
+   "published": "2026-12-12T06:34:13+00:00",
+   "title": "345 passengers rescued after ship gets stuck near Leyte reef"
   },
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOExEakFaQ2o5dGZXMVhTOE1xYnJ5NXIzQ0F3a01DZzhjeE9MaVEzWmZqUUU5Z0F5R3JpdTM2WnZqS21tWGR0bG5CRXpGZHhualdtQkR3U2QwQVBrTjZqZVIyUlA0M3RuZjY5dzBHaFZCQ2Y3MnJzOFRjMzZJMU1TWVA4RTBCVTJHYlJpMHBpWDlNUzVjaGE5cy1UNVRFTDBuRzUtWDZWbGUtMm9xOWJrSWlkYWdlMGtZQ3fSAb8BQVVfeXFMTWhNVUpmTkxQTHFxdWJpVERFQXVhMWN1cTFwRm8taVhJMU9IMFRPYlgzbzdabmNSM005c2ZNa1d2QXFVRkZWTlYxeUZtZ05wR0w5REItSlBRVDZ5ek9WV3VqOWVVYmhmaW9TMHdCUEFMTkNZdENTa3lGOWZJbE9qcGNYeWIzaExqRzBGZVpybmdTWjNIM1dHcldBZzZyTndhWGlNc0hzbTBOVnBiaTBYZGplRzdEeDVualRyUldOWVE?oc=5",
   "names": [],
@@ -19283,12 +19311,18 @@
     "published": "2026-12-12T03:29:26+00:00",
     "source": "ABS-CBN",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T06:34:13+00:00",
+    "source": "brigadanews.ph",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "GMA Network",
-   "ABS-CBN"
+   "ABS-CBN",
+   "brigadanews.ph"
   ],
   "title": "345 passengers rescued from grounded vessel in Leyte",
   "topic": "Vessel grounded in Leyte",
