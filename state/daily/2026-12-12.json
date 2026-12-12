@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1281,6 +1281,34 @@
    "story": "aidaperla-rolling-stone-music-cruise",
    "title": "AIDAperla and Rolling Stone announce a music cruise from Hamburg to Norwegian ports in September 2027",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "truck-hits-cessna-taxiway",
+   "title": "Truck Hits Taxiing Cessna 560",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "worlds-oldest-person-dies",
+   "title": "Good genes: US granny makes history after becoming world's oldest person at 116",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton capsized tanker in a Spanish port is being leveled with compressed air pumped into its ballast tanks, so it can be shifted about 330 feet along the dock and drained of roughly 2 million gallons of diesel before it's rolled back onto its keel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "melaka-river-dog-rescue",
+   "title": "\"Something Touched My Toes\": US Actress Recounts Melaka River Dog Rescue",
+   "us": true
   }
  ],
  "morning_sent": true,
