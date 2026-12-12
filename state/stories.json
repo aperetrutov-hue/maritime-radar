@@ -507,6 +507,39 @@
   "topic": "AIDA Cruises 2027 artist lineup",
   "us": false
  },
+ "aidaperla-rolling-stone-music-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T13:34:14+00:00",
+  "headlines": [
+   "AIDAperla and Rolling Stone announce a music cruise from Hamburg to Norwegian ports in September 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T13:34:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlRhbEx2WFJvU0JHT3NRdWI2SG1DdUptT3lZLUc3MWc3b1ZrRDJ1b0ppaVZCNTBtSlB6Zk5qek1Wb3NabjVzZWlKOGN5dENxbDFHZ2Z4bXJQNWRYNHZLMnNKd0NzdzBQaW15bmtmTDAtakdPTHdTNm9SdmVMOE8zbnJfZF9JYk9EaHJBaS1tTWJWdVdMbHNBZG5iRGQyanVyYmNDbC1sX3ZldDk2Ry1vTTI2d3QwVkhs?oc=5",
+   "published": "2026-12-12T12:12:04+00:00",
+   "title": "AIDAperla and Rolling Stone announce a music cruise from Hamburg to Norwegian ports in September 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlRhbEx2WFJvU0JHT3NRdWI2SG1DdUptT3lZLUc3MWc3b1ZrRDJ1b0ppaVZCNTBtSlB6Zk5qek1Wb3NabjVzZWlKOGN5dENxbDFHZ2Z4bXJQNWRYNHZLMnNKd0NzdzBQaW15bmtmTDAtakdPTHdTNm9SdmVMOE8zbnJfZF9JYk9EaHJBaS1tTWJWdVdMbHNBZG5iRGQyanVyYmNDbC1sX3ZldDk2Ry1vTTI2d3QwVkhs?oc=5",
+  "names": [],
+  "one_line": "AIDAperla announces a music-themed cruise to Norwegian ports for September 2027.",
+  "recent": [
+   {
+    "published": "2026-12-12T12:12:04+00:00",
+    "source": "KarloBag.eu",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "KarloBag.eu"
+  ],
+  "title": "AIDAperla and Rolling Stone announce a music cruise from Hamburg to Norwegian ports in September 2027",
+  "topic": "AIDAperla music cruise partnership",
+  "us": false
+ },
  "aidastella-tv-chefs-mallorca": {
   "alerted": null,
   "big_sent": false,
@@ -8074,42 +8107,6 @@
   "topic": "Coast Guard rescues fishermen off Karaikal",
   "us": false
  },
- "coast-guard-rescues-kids-cam-sur": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T13:33:20+00:00",
-  "brk_score": 30,
-  "eff": -32,
-  "first_seen": "2026-12-05T13:33:20+00:00",
-  "headlines": [
-   "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T13:33:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVByeGZqN3RSRG1WcnpEZUN4MUtJY3ZHYUIySmxIX0tXMjN2MGlUR0hmSjJjbzVTNGdEdnllNjU0U08wYW5zSnZoYThJLWRhYkF3MnNEZ2lFak5ZbkdaODFMTk1YNE12SmZfWHVXeTZ2MzlTZWkwMkZzN2lIZEhpaGwzeVpzeUFBN21wQ09ZYm5yanlUWFNzdjEtX083MTlP?oc=5",
-   "published": "2026-12-05T12:30:52+00:00",
-   "title": "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVByeGZqN3RSRG1WcnpEZUN4MUtJY3ZHYUIySmxIX0tXMjN2MGlUR0hmSjJjbzVTNGdEdnllNjU0U08wYW5zSnZoYThJLWRhYkF3MnNEZ2lFak5ZbkdaODFMTk1YNE12SmZfWHVXeTZ2MzlTZWkwMkZzN2lIZEhpaGwzeVpzeUFBN21wQ09ZYm5yanlUWFNzdjEtX083MTlP?oc=5",
-  "names": [],
-  "one_line": "Coast Guard personnel rescued two children from nearly drowning in Camarines Sur.",
-  "recent": [
-   {
-    "published": "2026-12-05T12:30:52+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Daily Tribune"
-  ],
-  "title": "Coast Guard personnel save 2 kids from nearly drowning in Cam. Sur",
-  "topic": "Coast Guard rescues drowning kids",
-  "us": false
- },
  "coast-guard-rescues-pilot-plane-harbor": {
   "alerted": null,
   "big_sent": false,
@@ -11626,34 +11623,6 @@
   "topic": "Dow chemical spill Mississippi River",
   "us": true
  },
- "drifting-wood-supply-boat-maldives": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -52,
-  "first_seen": "2026-12-05T13:14:03+00:00",
-  "headlines": [
-   "Caution advised against drifting wood fallen off supply boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T13:14:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzeFNxYjZRTXBuYVd4SzBEQzRWQ09nVDkwdDVUNmhqUldLWlI1V3FVWHBUY0N4anhfX19kNTZ3MktaSFE?oc=5",
-   "published": "2026-12-04T14:59:23+00:00",
-   "title": "Caution advised against drifting wood fallen off supply boat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzeFNxYjZRTXBuYVd4SzBEQzRWQ09nVDkwdDVUNmhqUldLWlI1V3FVWHBUY0N4anhfX19kNTZ3MktaSFE?oc=5",
-  "names": [],
-  "one_line": "Authorities issued a navigational warning against drifting wood that fell from a supply boat.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Edition.mv"
-  ],
-  "title": "Caution advised against drifting wood fallen off supply boat",
-  "topic": "Drifting wood hazard warning",
-  "us": false
- },
  "drunk-driver-fatal-wreck-conviction": {
   "alerted": null,
   "big_sent": false,
@@ -12084,34 +12053,6 @@
   "title": "“We are holding our own” was the last radio transmission from the Edmund Fitzgerald before it sank in Lake Superior with all 29 aboard",
   "topic": "SS Edmund Fitzgerald history",
   "us": true
- },
- "egyptian-sailors-cargo-ship-capsizes-cuba": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": 3,
-  "first_seen": "2026-12-05T13:14:03+00:00",
-  "headlines": [
-   "Two Egyptian sailors killed, 11 rescued after cargo ship capsizes off Cuban coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T13:14:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWlOdmMzUGR0Q01SbWwySXh6bDZQTXQ4cFZSdVhaN0tRaG8zRzhjc2tiQl9XSmFaZC1oWXpfQ1R4YllCaEFEZFQ3TzNkcDlOS1hQdHV1b0JraXhGaWloaExuVC1aeUlCenZEMHpxOWVQR1FTSzVvdlVmMl9oRlJHd0dLcXJqTmFjdi1WYU1KMFRwZGlubWs3bGNybWhlb0xFNGZYUDI3VmRqQ1hu?oc=5",
-   "published": "2026-12-05T01:05:00+00:00",
-   "title": "Two Egyptian sailors killed, 11 rescued after cargo ship capsizes off Cuban coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWlOdmMzUGR0Q01SbWwySXh6bDZQTXQ4cFZSdVhaN0tRaG8zRzhjc2tiQl9XSmFaZC1oWXpfQ1R4YllCaEFEZFQ3TzNkcDlOS1hQdHV1b0JraXhGaWloaExuVC1aeUlCenZEMHpxOWVQR1FTSzVvdlVmMl9oRlJHd0dLcXJqTmFjdi1WYU1KMFRwZGlubWs3bGNybWhlb0xFNGZYUDI3VmRqQ1hu?oc=5",
-  "names": [],
-  "one_line": "Two Egyptian sailors were killed and 11 rescued after a cargo ship capsized off the coast of Cuba.",
-  "recent": [],
-  "score": 65,
-  "sources": [
-   "Egypt Today"
-  ],
-  "title": "Two Egyptian sailors killed, 11 rescued after cargo ship capsizes off Cuban coast",
-  "topic": "Cargo ship capsizes off Cuba",
-  "us": false
  },
  "egyptian-sailors-repatriation-cuba": {
   "alerted": null,
@@ -16150,6 +16091,33 @@
   "title": "From California to the Amazon: How the strongest El Niño on record is hitting the world",
   "topic": "Historic El Nino forecast",
   "us": true
+ },
+ "historic-shipwreck-lock-decoded": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T13:34:14+00:00",
+  "headlines": [
+   "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T13:34:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEc4QTRJX1pfTjNQcjhYbUMteFpZZlZ3ZklzY3d5V1VYYXptcUdhcEkta296bnFicE5iX3NsdnBLT0pvT3ZyenhoMWoxNkozYWZzNlpEZC1zM19FR3hyZ25tam9rY0RyZUh5NlVweGVxeWZTWkFfLXo0NFRZOG1rTTdTdw?oc=5",
+   "published": "2026-12-11T15:42:53+00:00",
+   "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEc4QTRJX1pfTjNQcjhYbUMteFpZZlZ3ZklzY3d5V1VYYXptcUdhcEkta296bnFicE5iX3NsdnBLT0pvT3ZyenhoMWoxNkozYWZzNlpEZC1zM19FR3hyZ25tam9rY0RyZUh5NlVweGVxeWZTWkFfLXo0NFRZOG1rTTdTdw?oc=5",
+  "names": [],
+  "one_line": "Scientists successfully open and analyze a lock recovered from a 1583 shipwreck.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "The Daily Galaxy"
+  ],
+  "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code",
+  "topic": "1583 shipwreck lock decoded",
+  "us": false
  },
  "hms-queen-elizabeth-uav-trials": {
   "alerted": null,
@@ -29470,6 +29438,39 @@
   "topic": "Royal Navy autonomous mine system",
   "us": false
  },
+ "russian-billionaire-feadship-yacht-price-cut": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T13:34:14+00:00",
+  "headlines": [
+   "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T13:34:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
+   "published": "2026-12-12T12:39:41+00:00",
+   "title": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
+  "names": [],
+  "one_line": "A billionaire has slashed the asking price for a 240-foot Feadship superyacht.",
+  "recent": [
+   {
+    "published": "2026-12-12T12:39:41+00:00",
+    "source": "Luxurylaunches",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Luxurylaunches"
+  ],
+  "title": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed",
+  "topic": "Feadship superyacht price reduction",
+  "us": true
+ },
  "russian-vessels-drifting-sea-ice": {
   "alerted": null,
   "big_sent": false,
@@ -38738,40 +38739,6 @@
   "topic": "WHO hantavirus health alert",
   "us": true
  },
- "williamsburg-deck-collapse-bodycam": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-05T13:33:20+00:00",
-  "headlines": [
-   "Body camera video shows aftermath of October Williamsburg deck collapse"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T13:33:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmVNdjY3T2M5MUhDbDE2a3VRdXA4U0x2aTgtdkVhN29SS1JwWG03OHNrRW92b2tQWTNoTlVpZXFQX05lVWNKMUFQXzlQUTlJdHJadFNHQ0VERjZ5eFFjYTRNWWtLenpCUnkwTXlydGd1V2Nfb0hwY1cxUHVtdUNfV3Jrb1VQTTRiRlozZGdtX0M0WV9FR1NTMXpqWWJTSGMwUEFxTmk4VTY4RkpIdjVhSmJVWUdUNmluTHJjUkdlenRVM0czbGlzUlV2NDI?oc=5",
-   "published": "2026-12-05T03:25:30+00:00",
-   "title": "Body camera video shows aftermath of October Williamsburg deck collapse"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUmVNdjY3T2M5MUhDbDE2a3VRdXA4U0x2aTgtdkVhN29SS1JwWG03OHNrRW92b2tQWTNoTlVpZXFQX05lVWNKMUFQXzlQUTlJdHJadFNHQ0VERjZ5eFFjYTRNWWtLenpCUnkwTXlydGd1V2Nfb0hwY1cxUHVtdUNfV3Jrb1VQTTRiRlozZGdtX0M0WV9FR1NTMXpqWWJTSGMwUEFxTmk4VTY4RkpIdjVhSmJVWUdUNmluTHJjUkdlenRVM0czbGlzUlV2NDI?oc=5",
-  "names": [],
-  "one_line": "Body camera footage shows the aftermath of a deck collapse in Williamsburg.",
-  "recent": [
-   {
-    "published": "2026-12-05T03:25:30+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Body camera video shows aftermath of October Williamsburg deck collapse",
-  "topic": "Williamsburg deck collapse bodycam",
-  "us": true
- },
  "wilmington-pedestrian-crash": {
   "alerted": null,
   "big_sent": false,
@@ -39087,14 +39054,15 @@
    "WORLD’S OLDEST PERSON ETHEL CATERHAM DIES AT 117\n\nEthel Caterham, recognized as the world’s oldest person and the last living person born in the 1900s, passed away peacefully in her sleep on the morning of December 10, 2026, at the age of 117, according to LongeviQuest.\n\nShe leaves behind a historic legacy as the longest-lived British person in history and the 10th oldest person ever recorded.\n\n#AllYouNeedToKnow",
    "Ethel Caterham, world's oldest recorded person dies in her sleep at 117",
    "World's oldest person dies aged 117",
-   "World’s oldest person, Ethel Caterham, dies at 117 years and 111 days"
+   "World’s oldest person, Ethel Caterham, dies at 117 years and 111 days",
+   "A 116-year-old American woman is now the world’s oldest person"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T12:16:48+00:00",
+  "last_seen": "2026-12-12T13:34:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fYVFsblNaYVRUN2RNRFF6NUFOeE1IbGVabFFMR21mYk52SjF3UC1hZXlUUURzVTJNMVNRZkpGUV9VUWRZdkF4c09LSzFTeWhHVjdPaDJB?oc=5",
-   "published": "2026-12-12T12:02:00+00:00",
-   "title": "World’s oldest person, Ethel Caterham, dies at 117 years and 111 days"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmJ6Q013SVNYN1E4cGtRellPa2ZGR29iQURpTV80bnR2MEVKbjB3MTl5THdnRXlNakVfWGdhb0p1dnZOVVduSGFrYVJXcTV6SkNvSHFrTEdZZWdqMkVGMUxiWl9jbEtpNGw3NUJUMllINEtkdEhSWFFiYUdEOFhSbkhfcw?oc=5",
+   "published": "2026-12-12T13:19:00+00:00",
+   "title": "A 116-year-old American woman is now the world’s oldest person"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVG80YnFCcXZreUxzYkI3OUlxWUpTcUoxalJhSElsYVJ5RjdUSURSNHFfWVpxSXlVQmsyb1RXTHR5aGxGTWl4Q1RDTXJXOGRIZGVRbDE0YnVZQ1E?oc=5",
   "names": [
@@ -39116,6 +39084,11 @@
     "published": "2026-12-12T12:02:00+00:00",
     "source": "Ynetnews",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T13:19:00+00:00",
+    "source": "The Guardian",
+    "trade": false
    }
   ],
   "score": 10,
@@ -39124,7 +39097,8 @@
    "Facebook",
    "The Jerusalem Post",
    "Yahoo News Canada",
-   "Ynetnews"
+   "Ynetnews",
+   "The Guardian"
   ],
   "title": "British woman who was world's oldest person dies aged 117",
   "topic": "Death of oldest person",

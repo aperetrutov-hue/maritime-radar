@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -105,6 +105,11 @@
    "conf": 85,
    "reason": "Connected to Russian military recruitment schemes involving seafarers.",
    "title": "Philippines rescues seafarer from suspected Russian military recruitment scheme"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Yemen’s army says Houthis attack Coast Guard headquarters in Aden with 3 drones"
   }
  ],
  "items": [
@@ -1248,6 +1253,34 @@
    "story": "bowling-green-tornado-recall",
    "title": "Bowling Green police officer recalls nearly 20 hours responding to 2021 tornado",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "russian-billionaire-feadship-yacht-price-cut",
+   "title": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "worlds-oldest-person-dies",
+   "title": "A 116-year-old American woman is now the world’s oldest person",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-shipwreck-lock-decoded",
+   "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aidaperla-rolling-stone-music-cruise",
+   "title": "AIDAperla and Rolling Stone announce a music cruise from Hamburg to Norwegian ports in September 2027",
+   "us": false
   }
  ],
  "morning_sent": true,
