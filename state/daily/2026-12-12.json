@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -338,6 +338,34 @@
    "score": 10,
    "story": "former-nxt-wrestler-vehicular-homicide",
    "title": "Former NXT Wrestler Arrested & Charged With Vehicular Homicide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "greece-fatal-crash-survivor",
+   "title": "7-Year-Old Sole Survivor of Fatal Crash in Greece Improves",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "merritt-parkway-major-crash",
+   "title": "Major Crash Closes Merritt Parkway In Greenwich: Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "greenwich-tanker-truck-bridge-strike",
+   "title": "Rt. 15 closed in Greenwich after propane tanker crash, reported spill",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "golden-gate-bridge-vessel-capsizes",
+   "title": "Boaters identified after vessel capsizes by Golden Gate Bridge",
    "us": true
   }
  ],
