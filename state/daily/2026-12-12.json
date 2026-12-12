@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1857,6 +1857,48 @@
    "score": 95,
    "story": "american-heritage-new-orleans",
    "title": "Here's what we know about the salvage plan for the American Heritage cruise ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "avatar-4-skydance-movie",
+   "title": "'I Will of Course Return to Pandora at Some Point' — Avatar 4 Will Happen 'When the Time Is Right', James Cameron Says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "former-texas-college-basketball-star-dies",
+   "title": "Video: Rory McIlroy shows his excitement backstage at Joshua vs Fury",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "worlds-oldest-person-dies",
+   "title": "World’s Oldest Person, Ethel Caterham, Dies at 117, Ending Remarkable Life of Longevity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "saints-coach-kellen-moore-workout",
+   "title": "Saints Activate Cornerback Jayden Price Before Sunday's Game Against the Panthers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fredericksburg-public-service-call",
+   "title": "Public service call on West Carnifex Ferry Road, Fredericksburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Horrific final struggle of woman, 80, found dead after being left behind by cruise ship on remote island – last words revealed",
    "us": true
   }
  ],
