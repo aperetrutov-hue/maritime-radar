@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -7,6 +7,13 @@
    "time": "2026-12-12T02:17:45+00:00",
    "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
    "topic": "Fishing ship sinks off Brazil"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODZmNWlrdzFGeFJUa3I3d1NjbzN0UlZVMnlJekF4ZWJQSk1uM282UzQ5Y2MzNWF0cGZoNm9HeHlkLWxySmxLZ19zLTlQekNYMmFjamJQV2Nmb09hajdpWXV2eC1FNlo2dmQ1VzE1bWR3bW5lRDFNaFdheW1xNFF6WklYZWpiV0dvR0xQLXZCaGxzdkp4YUFv?oc=5",
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "time": "2026-12-12T04:13:39+00:00",
+   "title": "PCG evacuates 345 passengers after ferry runs aground off Leyte",
+   "topic": "Ferry Runs Aground off Leyte"
   }
  ],
  "blocked": [
@@ -54,6 +61,11 @@
    "conf": 100,
    "reason": "A commercial tanker was shot at in the Gulf of Aden, directly connecting to Middle East armed conflict and maritime security threats.",
    "title": "Tanker shot at in Gulf of Aden, Eisenkot congratulated, and other Mideast news"
+  },
+  {
+   "conf": 95,
+   "reason": "UK Mutual War Risks Association handles maritime insurance for war zones and armed conflict risks.",
+   "title": "Tindall Riley to Assume Management of the UK Mutual War Risks Association"
   }
  ],
  "items": [
@@ -644,6 +656,41 @@
    "story": "mv-filipinas-jagna-grounding-leyte",
    "title": "LOOK: 345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated after the ferry ran aground in the vicinity waters of Dawahon Reef, Bato, Leyte on Friday (Dec. 11, 2026), according to the Philippine Coast Guard.\n\nThe passengers were transferred to the MV Filipinas Butuan and arrived in Cebu City at around 6 p.m. on the same day.\n\nThe PCG is investigating the structural integrity of the vessel and the exact cause of the incident. Initial monitoring showed no signs of oil spill. | Leo Savellano (PCG photos)",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Plans February Removal of New Orleans Riverboat Wreck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Plans to Cut Mississippi Riverboat Into 14 Sections",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Plans 14 Cuts to Remove Mississippi River Wreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "PCG evacuates 345 passengers after ferry runs aground off Leyte",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sea-machines-mfak-autonomy-kit",
+   "title": "Sea Machines Unveils MFAK Drop-In Autonomy Kit",
+   "us": true
   }
  ],
  "morning_sent": false,
