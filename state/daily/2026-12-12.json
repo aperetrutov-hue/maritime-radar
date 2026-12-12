@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 46,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -100,6 +100,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027"
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to Russian military recruitment schemes involving seafarers.",
+   "title": "Philippines rescues seafarer from suspected Russian military recruitment scheme"
   }
  ],
  "items": [
@@ -1228,6 +1233,20 @@
    "score": 25,
    "story": "american-pioneer-first-year",
    "title": "American Pioneer Completes First Year of Service",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "merritt-parkway-major-crash",
+   "title": "The southbound Merritt Parkway near Greenwich reopened around 5 a.m.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "bowling-green-tornado-recall",
+   "title": "Bowling Green police officer recalls nearly 20 hours responding to 2021 tornado",
    "us": true
   }
  ],
