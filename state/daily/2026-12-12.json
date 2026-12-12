@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -366,6 +366,27 @@
    "score": 65,
    "story": "golden-gate-bridge-vessel-capsizes",
    "title": "Boaters identified after vessel capsizes by Golden Gate Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gibraltar-cruise-terminal-2027",
+   "title": "Gibraltar Plans 2027 Cruise Terminal Work as Ships Keep Calling",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "belfast-dock-cruise-ship-refit",
+   "title": "All aboard! - Inside the cruise ship getting a refit at Belfast docks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "san-francisco-boat-capsizes-missing",
+   "title": "Third Victim Identified From Fishing Boat That Capsized Off Muir Beach",
    "us": true
   }
  ],
