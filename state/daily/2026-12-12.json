@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 68,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1906,6 +1906,48 @@
    "score": 10,
    "story": "serbian-explosives-factory-explosion",
    "title": "At least 11 dead, more than 1,600 hurt in Serbian explosives factory explosion",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cottonwood-head-on-crash",
+   "title": "Two Dead, One Injured in Head-On Crash North of Cottonwood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "msc-seascape",
+   "title": "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fredericksburg-vehicle-crash-carnifex",
+   "title": "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-titan",
+   "title": "How many passengers and crew members were aboard the Titanic?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-titan",
+   "title": "What happened to the Titanic’s musicians during the sinking?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "worlds-oldest-person-dies",
+   "title": "Tributes to world's oldest person after death at 117",
    "us": false
   }
  ],

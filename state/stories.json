@@ -5116,46 +5116,6 @@
   "topic": "Capsized diesel tanker tow",
   "us": true
  },
- "capsized-racing-yacht-cork": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -9,
-  "first_seen": "2026-12-05T20:29:04+00:00",
-  "headlines": [
-   "Capsized racing yacht recovered off Cork coast",
-   "Video | Capsized racing yacht recovered off Cork coast | RTÉ"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T21:36:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WR2toRlRVeFBYQUI2a0JOb2tHaUxPVzdlNVhKUmdxU2hWYlJCczV0THVzUGdFYUgtdmc5UEdkb0JCOE5XYWhUZg?oc=5",
-   "published": "2026-12-05T21:32:11+00:00",
-   "title": "Video | Capsized racing yacht recovered off Cork coast | RTÉ"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WR2toRlRVeFBYQUI2a0JOb2tHaUxPVzdlNVhKUmdxU2hWYlJCczV0THVzUGdFYUgtdmc5UEdkb0JCOE5XYWhUZg?oc=5",
-  "names": [],
-  "one_line": "Footage shows the successful recovery of a capsized racing yacht off the coast of Cork.",
-  "recent": [
-   {
-    "published": "2026-12-05T20:15:00+00:00",
-    "source": "RTE.ie",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T21:32:11+00:00",
-    "source": "RTE.ie",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "RTE.ie"
-  ],
-  "title": "Video | Capsized racing yacht recovered off Cork coast | RTÉ",
-  "topic": "Capsized racing yacht recovered off Cork",
-  "us": false
- },
  "captain-cigarette-smuggling-charges": {
   "alerted": null,
   "big_sent": false,
@@ -9270,6 +9230,41 @@
   "topic": "COTA bus fatal crash report",
   "us": true
  },
+ "cottonwood-head-on-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T21:37:22+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-12T21:37:22+00:00",
+  "headlines": [
+   "Two Dead, One Injured in Head-On Crash North of Cottonwood"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T21:37:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkYxUUpOT1c3MHQ3TndvN0ZiV3M3SnJianNDQl9acXNVR0hJcnMxaEtsS2hfdC1jNEFleWU5TXpiWEd6empNUk5KcDB6SFlGa0paMmwwY0h0VG5TSkY4VmZsN1VJNl9hTWtTbk1UZk5LYzB3ajdBSlNFQ0I2WWxyaVlvUG55RnUtOGs5UWlLV3p3Uk5IOXczdE1rZmNpdGsyXzhzekFjQVc4VnhyUlRZSzgxcy1faXhXaW0tc2R3?oc=5",
+   "published": "2026-12-12T20:01:21+00:00",
+   "title": "Two Dead, One Injured in Head-On Crash North of Cottonwood"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkYxUUpOT1c3MHQ3TndvN0ZiV3M3SnJianNDQl9acXNVR0hJcnMxaEtsS2hfdC1jNEFleWU5TXpiWEd6empNUk5KcDB6SFlGa0paMmwwY0h0VG5TSkY4VmZsN1VJNl9hTWtTbk1UZk5LYzB3ajdBSlNFQ0I2WWxyaVlvUG55RnUtOGs5UWlLV3p3Uk5IOXczdE1rZmNpdGsyXzhzekFjQVc4VnhyUlRZSzgxcy1faXhXaW0tc2R3?oc=5",
+  "names": [],
+  "one_line": "Two people died and one was injured in a head-on vehicle crash north of Cottonwood.",
+  "recent": [
+   {
+    "published": "2026-12-12T20:01:21+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Two Dead, One Injured in Head-On Crash North of Cottonwood",
+  "topic": "Cottonwood head-on crash",
+  "us": true
+ },
  "countdown-to-disaster-history-canada": {
   "alerted": null,
   "big_sent": false,
@@ -9382,12 +9377,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 192,
+    "hours": 193,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 176727
+    "views": 176819
    }
   ]
  },
@@ -12848,12 +12843,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 46,
+    "hours": 47,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 52.8,
+    "ratio": 53.5,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 53644
+    "views": 54386
    }
   ]
  },
@@ -13724,6 +13719,41 @@
   ],
   "title": "Public service call on West Carnifex Ferry Road, Fredericksburg VA",
   "topic": "Public service call in Virginia",
+  "us": true
+ },
+ "fredericksburg-vehicle-crash-carnifex": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T21:37:22+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-12T21:37:22+00:00",
+  "headlines": [
+   "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T21:37:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2FialEwYXp2WEdKeC1nM2VVd1JEcUtfYTZOM2pWRGI3YWtYYjFwUFpCeDVzT0VKSkU2azlsX2JvWTVpNnJQZzZNYk93RXFqXzBVMjdEQnkzQlNQMnZKMUNaNlNIS2cwc2xRQ1RTQWtYR3pmR3kweEt0NWZxemdRbUZ5SXdsYkFlQURzWWk3RUZ2OEVxQjVaN1ZnUERXeU9pM2NibC1iS2poNGx0RV9MaHEwblphd3pYR0NUTzhTLWtsdmJVOVE?oc=5",
+   "published": "2026-12-12T15:10:40+00:00",
+   "title": "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2FialEwYXp2WEdKeC1nM2VVd1JEcUtfYTZOM2pWRGI3YWtYYjFwUFpCeDVzT0VKSkU2azlsX2JvWTVpNnJQZzZNYk93RXFqXzBVMjdEQnkzQlNQMnZKMUNaNlNIS2cwc2xRQ1RTQWtYR3pmR3kweEt0NWZxemdRbUZ5SXdsYkFlQURzWWk3RUZ2OEVxQjVaN1ZnUERXeU9pM2NibC1iS2poNGx0RV9MaHEwblphd3pYR0NUTzhTLWtsdmJVOVE?oc=5",
+  "names": [],
+  "one_line": "Emergency responders performed an extrication following a vehicle crash on Carnifex Ferry Road in Fredericksburg, Virginia.",
+  "recent": [
+   {
+    "published": "2026-12-12T15:10:40+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA",
+  "topic": "Vehicle crash on Carnifex Ferry Road",
   "us": true
  },
  "freighter-final-voyage-lake-superior": {
@@ -15579,34 +15609,6 @@
   "title": "Driver Killed in Two-Vehicle Crash in Hauppauge",
   "topic": "Fatal vehicle crash in Hauppauge",
   "us": true
- },
- "havana-leaflet-plane-drop": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -44,
-  "first_seen": "2026-12-05T21:36:48+00:00",
-  "headlines": [
-   "Plane drops mashed potatoes and 'independence' leaflets over Havana"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T21:36:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTdhckcwMk02Qm1MLXR0WW9PMHRMeVNKLUxVSFJ4MzJlNXV0OGZLWk9oWS1Hc2dMX2I3cmZ2WTY2Y3hfR3dOclllNUNDVk1QeTF1SkNBYzlfNURhSDVuWHU1dDJUc3ZiQjl1Q1haZjdITzNKUVRycjIwcWhCeU1IUXFWcHJsNTYtRW5paVRHdU1DOUpJQ3JhU1BBaW0ya3pQdDZLRDd3aXIxcThlVU9JTF9OY2pSM1d2X2ttZUR6VWVPZw?oc=5",
-   "published": "2026-12-04T21:28:27+00:00",
-   "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTdhckcwMk02Qm1MLXR0WW9PMHRMeVNKLUxVSFJ4MzJlNXV0OGZLWk9oWS1Hc2dMX2I3cmZ2WTY2Y3hfR3dOclllNUNDVk1QeTF1SkNBYzlfNURhSDVuWHU1dDJUc3ZiQjl1Q1haZjdITzNKUVRycjIwcWhCeU1IUXFWcHJsNTYtRW5paVRHdU1DOUpJQ3JhU1BBaW0ya3pQdDZLRDd3aXIxcThlVU9JTF9OY2pSM1d2X2ttZUR6VWVPZw?oc=5",
-  "names": [],
-  "one_line": "An aircraft dropped mashed potatoes and independence leaflets over Havana.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-  "topic": "Plane drops leaflets over Havana",
-  "us": false
  },
  "heat-release-combustion-models-zero-carbon": {
   "alerted": null,
@@ -22690,6 +22692,39 @@
   "topic": "MSC Caribbean cruise schedule",
   "us": true
  },
+ "msc-seascape": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T21:37:22+00:00",
+  "headlines": [
+   "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?"
+  ],
+  "hot": "msc-seascape-homicide-galveston",
+  "last_seen": "2026-12-12T21:37:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWbnRHOWxKbWhLUW51WUVRbkFMbElHMWJfZFBEaFNzZWJmb1JzZXViYjdXdGN0QW5XQWlZNEVzNEVOUQ?oc=5",
+   "published": "2026-12-12T18:00:17+00:00",
+   "title": "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWbnRHOWxKbWhLUW51WUVRbkFMbElHMWJfZFBEaFNzZWJmb1JzZXViYjdXdGN0QW5XQWlZNEVzNEVOUQ?oc=5",
+  "names": [],
+  "one_line": "A cruise vlogger reviews whether skipping paid extras on the MSC Seascape is worth it.",
+  "recent": [
+   {
+    "published": "2026-12-12T18:00:17+00:00",
+    "source": "YouTube",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "YouTube"
+  ],
+  "title": "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?",
+  "topic": "MSC Seascape extras review",
+  "us": true
+ },
  "msc-seascape-homicide-galveston": {
   "alerted": null,
   "big_sent": false,
@@ -29718,42 +29753,6 @@
   "topic": "Santa Ship island tour",
   "us": true
  },
- "sardinia-migrant-arrivals": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T21:36:48+00:00",
-  "brk_score": 20,
-  "eff": -39,
-  "first_seen": "2026-12-05T21:36:48+00:00",
-  "headlines": [
-   "Migrants: 120 arrivals in two days in southern Sardinia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T21:36:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUxESVo1UG9ELWNLd2dpR2xWR3h1ZUV6Y3ZZRVc4MXZMWDM0YUxYb0NGaHFMQlpqY2NhQzRIN2lOZ0dZNDlEaldFaklFZE90c0hZTGF5NkFGbHpPZjhTd1lsdFJfTHhyMUtmdVhBSFY3eEFTUTJqekFpVjItb2RBU29LVkROa0QwNVZxdXE0TXpJMlpPLTFLNl9WWXBkS2UzXzZCSNIBrAFBVV95cUxQSkI1dTBEdU9qYVJULUZER1lJdVNrQ1R3ZmV4OExfYnZ3aF9VcDA1RHd2WnFOWmNOSk5uR1NDMjRIdmFIVC1ZRmpobGE0Q2hNLVc1RGhHeW5CRzVyajVHRXRqWFJwMTZJYmkwZ3dCdkUzd2dXVHpKWTk5X3E1Qmg3eTUtOWd5dHJhaUp1RTlDZGYzV205VC1aQ0JIVnZvQ25YMlJkRl9vWGxfU3hB?oc=5",
-   "published": "2026-12-05T20:09:24+00:00",
-   "title": "Migrants: 120 arrivals in two days in southern Sardinia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUxESVo1UG9ELWNLd2dpR2xWR3h1ZUV6Y3ZZRVc4MXZMWDM0YUxYb0NGaHFMQlpqY2NhQzRIN2lOZ0dZNDlEaldFaklFZE90c0hZTGF5NkFGbHpPZjhTd1lsdFJfTHhyMUtmdVhBSFY3eEFTUTJqekFpVjItb2RBU29LVkROa0QwNVZxdXE0TXpJMlpPLTFLNl9WWXBkS2UzXzZCSNIBrAFBVV95cUxQSkI1dTBEdU9qYVJULUZER1lJdVNrQ1R3ZmV4OExfYnZ3aF9VcDA1RHd2WnFOWmNOSk5uR1NDMjRIdmFIVC1ZRmpobGE0Q2hNLVc1RGhHeW5CRzVyajVHRXRqWFJwMTZJYmkwZ3dCdkUzd2dXVHpKWTk5X3E1Qmg3eTUtOWd5dHJhaUp1RTlDZGYzV205VC1aQ0JIVnZvQ25YMlJkRl9vWGxfU3hB?oc=5",
-  "names": [],
-  "one_line": "One hundred twenty migrants arrived in southern Sardinia over a two-day period.",
-  "recent": [
-   {
-    "published": "2026-12-05T20:09:24+00:00",
-    "source": "L'Unione Sarda",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "L'Unione Sarda"
-  ],
-  "title": "Migrants: 120 arrivals in two days in southern Sardinia",
-  "topic": "Migrant arrivals in southern Sardinia",
-  "us": false
- },
  "savannah-firefighter-missing-at-sea": {
   "alerted": "2026-12-06T09:02:56+00:00",
   "big_sent": false,
@@ -32503,12 +32502,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 118,
+    "hours": 119,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.9,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 136357
+    "views": 136557
    }
   ]
  },
@@ -34509,20 +34508,20 @@
   "eff": 49,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Titanic Belfast Hits Platinum Status In Environmental Survey",
-   "Titanic artefacts go on display as exhibition opens in Ingliston",
    "Kilmacolm nine-year-old recognised for impressive Lego Titanic model",
    "Grace & Benny Graymont – NEARER, MY GOD, TO THEE (Lead Me, My Lord, to You) | Titanic Opera Version",
    "Broadway’s ‘Titaníque’ Announces National Tour for 2027",
-   "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers"
+   "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers",
+   "How many passengers and crew members were aboard the Titanic?",
+   "What happened to the Titanic’s musicians during the sinking?"
   ],
   "hot": "titanic-titan",
   "kind": "past_story",
-  "last_seen": "2026-12-09T06:27:13+00:00",
+  "last_seen": "2026-12-12T21:37:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMzhfRzRSbXR0OVUzS3lCa2k5dDZvTTFSd2hZTThVMW1uSzdQUk5oNTNqTjhIbXkxaFNYVi16OS1qd1lMdUx6RWhfakdscXhhVG9rS3hnVUViME9VVnZiNGt6ZjhGekRMTGRRcjZyeEtzaFkxRGVXYi1Pek9hdUtzLWN3NW52UnBHRlpLWFJZZk0wX21tV0ZKenlicUpGZ0VhcFY3MGtKamppUGphcWY1TDN0eTZGQ213RGZaUUQ3bzNtM3QtbjNPem5VUFZKZzFRdkE3ZUphYVBhTlBJd05nUVVONXZzbER0OG55TVktVWJ2QkVsV1VkMNIB8gFBVV95cUxPOWFmUDlsdFdmY0FudFl0VldCd3ppb2JiVHlOT2V2V253Z05ES0JZSUUzNy1NZWF2TmFQYnlMRXRNS2ZSaW45SV9lU0ZjM0NDM2VlaFVtRTZPcGpkdDBXVnFEYnF1QTFCTE45Z2cxNmNYRjV6aXE5VEZISEJBOVVvdm80X2k1Qi1zaWt3VGEzSVBKQUdxaG9mTUhIaW5BcV9YNThiTUVaTTVMRlJTeE5sc2xZb19RSHYxY1pBcDNIN0RucFJwWG1mWWs0aHRMaFZYZXFFRlpKcXdHZERKNTMxXzNoLTFHR21yVmpoLTJRa3NYUQ?oc=5",
-   "published": "2026-12-03T10:17:47+00:00",
-   "title": "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUtxMHVlUXBCWGh0bHdjYTBDYUVOSkp5WGFsM2laWFd6dnUwVW9aYUdpTWxaNnV6SU9sQ3p0ZkJlNGthYm9BMGZJRXZfZFo3YXppUDFJa2dha2psWEdHQkdEYXc2M3RBdEZOYlRxSGJNUHVXMG9CYTQtWjd4dUJVUGx4M19Gc1p0RjB5STVmMERUMXFDeXc?oc=5",
+   "published": "2026-12-12T20:15:45+00:00",
+   "title": "What happened to the Titanic’s musicians during the sinking?"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTZ0SG9FZkhrYjh2RjRhdmFELWl6SlcyX3RFaTVJNHdMampvbkhNVTZKM2VuMVFudEVudDVEdnJ0QXhVUGk3QTFKZFhLZTJSUU5YeFowZEJ6VzQ5M04xdU04V3VjV1QyYzZqMFBDQkVNbk9TdmVuTlg1V253OER5Z3U2MkcweDBOclAxZ0M1dktqSUh2eHAzTTJDR2JOZw?oc=5",
   "names": [
@@ -34532,8 +34531,13 @@
   "one_line": "An iconic Titanic door prop has been sold for $718,750 after spending 20 years in storage.",
   "recent": [
    {
-    "published": "2026-12-03T10:17:47+00:00",
-    "source": "The Economic Times",
+    "published": "2026-12-12T20:15:44+00:00",
+    "source": "Britannica",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T20:15:45+00:00",
+    "source": "Britannica",
     "trade": false
    }
   ],
@@ -34548,7 +34552,8 @@
    "Greenock Telegraph",
    "CitiMuzik",
    "TicketNews",
-   "The Economic Times"
+   "The Economic Times",
+   "Britannica"
   ],
   "title": "Iconic Titanic Door Prop Sells for $718,750 After 20 Years in Storage",
   "topic": "Titanic door prop sale",
@@ -36894,12 +36899,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 165,
+    "hours": 166,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.1,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 44607
+    "views": 44795
    }
   ]
  },
@@ -36927,12 +36932,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 45,
+    "hours": 46,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 4.5,
+    "ratio": 4.6,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 64569
+    "views": 65527
    }
   ]
  },
@@ -38745,15 +38750,15 @@
   "brk_score": 0,
   "first_seen": "2026-12-12T08:54:00+00:00",
   "headlines": [
-   "REST IN PEACE, ETHEL 🕊️\n\nEthel Caterham, the world's oldest person, died Thursday at the age of 117, LongeviQuest announced.\n\nEthel passed away peacefully in her sleep on the morning of December 10, 2026. \n\nAt the time of her death, Ethel held the title of the World’s Oldest Person and was the last living person born in the 1900s. She leaves a legacy as the longest-lived British person in history and the 10th oldest person ever recorded.",
    "World’s oldest person, Ethel Caterham, dies aged 117",
    "Pennsylvania woman takes world’s oldest person title at 116 — her surprisingly simple secrets to a long life",
    "Ethel Caterham: Life and times of world oldest person wey die at 117",
    "King Charles photo takes centre stage in Piers Morgan's tribute to Ethel Caterham",
-   "World’s Oldest Person, Ethel Caterham, Dies at 117, Ending Remarkable Life of Longevity"
+   "World’s Oldest Person, Ethel Caterham, Dies at 117, Ending Remarkable Life of Longevity",
+   "Tributes to world's oldest person after death at 117"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T20:58:39+00:00",
+  "last_seen": "2026-12-12T21:37:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT183MjlfUUYtbmZpWHFYNHZjdDFMV3ZKSDZRNXd1bjBqUGY3MU5FUWY4QndLUzRxRzRGSlJ3c2JOb2M2X05SMFA1MTF0WTNSTWRKZjVjbV9Hd1NGTEVVUlY4S1lxekRTU0lsajg1U1pKMXZHeEh6TzhDdDdoam9RZk9JaVQzaEtjZ1J3bVhCTHk3QkVFUnFiRFBSUm9FN25WUGVKUUJlb3otMlU0cDB0UlJ0MDZDUkVreXc00gG7AUFVX3lxTE5PXzcyOV9RRi1uZmlYcVg0dmN0MUxXdkpINlE1d3VuMGpQZjcxTkVRZjhCd0tTNHFHNEZKUndzYk5vYzZfTlIwUDUxMXRZM1JNZEpmNWNtX0d3U0ZMRVVSVjhLWXF6RFNTSWxqODVTWkoxdkd4SHpPOEN0N2hqb1FmT0lpVDNoS2NnUndtWEJMeTdCRUVScWJEUFJSb0U3blZQZUpRQmVvei0yVTRwMHRSUnQwNkNSRWt5dzQ?oc=5",
    "published": "2026-12-12T18:39:30+00:00",
@@ -39097,12 +39102,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 215,
+    "hours": 216,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 2.7,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 105139
+    "views": 105567
    }
   ]
  },
@@ -39143,12 +39148,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 174,
+    "hours": 175,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 86455
+    "views": 86576
    }
   ]
  },
@@ -39177,12 +39182,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 175,
+    "hours": 176,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
-    "ratio": 8.7,
+    "ratio": 8.8,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 48277
+    "views": 48330
    }
   ]
  },
@@ -39208,12 +39213,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 78,
+    "hours": 79,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 127363
+    "views": 127477
    }
   ]
  },
@@ -39239,30 +39244,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 126,
+    "hours": 127,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 140002
+    "views": 140188
    },
    {
     "channel": "Unreal Zone",
-    "hours": 54,
+    "hours": 55,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
-    "ratio": 1.7,
+    "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 71805
+    "views": 72359
    },
    {
     "channel": "Unreal Zone",
-    "hours": 150,
+    "hours": 151,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 37449
+    "views": 37652
    }
   ]
  },
@@ -39287,12 +39292,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 58,
+    "hours": 59,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 2.6,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 29448
+    "views": 29669
    }
   ]
  },
