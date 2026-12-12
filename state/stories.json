@@ -3992,6 +3992,35 @@
   "topic": "Breathless movie review sunken tugboat",
   "us": false
  },
+ "brendan-dassey-early-release": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "'Making a Murderer' subject Brendan Dassey seeks early prison release"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdEaFRqbUF6UTVhSjZhZ1Y1bDVTRzdReUxXSndLMDhxclphLXY2aU1kSnc1SGRmcTd6cjdQUS1rWjNfQ0p2QWxQTDdzN1M0WnY1cFN4WExtOVN6cExSRVdVMTQ4dkthaHU2RHV5azR1UGVmUXZmZGZ2dkpBU0hKMHBXOWJuY2xWdjlpNXZsc0tkZlhxSE1QVVJRZm9LNW5TZnFDVGtYLUZXU1hsbGZ0ZS16UkNiYzFaRTEwbDlfaHl5ZGhkSW9wMjB0M05aZw?oc=5",
+   "published": "2026-12-11T17:57:27+00:00",
+   "title": "'Making a Murderer' subject Brendan Dassey seeks early prison release"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdEaFRqbUF6UTVhSjZhZ1Y1bDVTRzdReUxXSndLMDhxclphLXY2aU1kSnc1SGRmcTd6cjdQUS1rWjNfQ0p2QWxQTDdzN1M0WnY1cFN4WExtOVN6cExSRVdVMTQ4dkthaHU2RHV5azR1UGVmUXZmZGZ2dkpBU0hKMHBXOWJuY2xWdjlpNXZsc0tkZlhxSE1QVVJRZm9LNW5TZnFDVGtYLUZXU1hsbGZ0ZS16UkNiYzFaRTEwbDlfaHl5ZGhkSW9wMjB0M05aZw?oc=5",
+  "names": [
+   "Brendan Dassey"
+  ],
+  "one_line": "Brendan Dassey seeks early release from prison.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "'Making a Murderer' subject Brendan Dassey seeks early prison release",
+  "topic": "Brendan Dassey prison release bid",
+  "us": true
+ },
  "brevard-county-road-rage-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -5923,14 +5952,15 @@
   "eff": 40,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
-   "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed"
+   "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed",
+   "Carnival Sunshine Delays Bahamas Cruise From Norfolk"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T03:54:28+00:00",
+  "last_seen": "2026-12-12T15:59:07+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/carnival-sunshine-slows-for-rough-weather-next-embarkation-delayed/228089",
-   "published": "2026-12-12T03:19:45+00:00",
-   "title": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2lvVFNfVHUyVVdoUDBlamIxcU1UaF9ScU5vRGRtZ1B0bzdWczZ3ZldhUUtyeG5OdnR4NEpudzhmczlyS2MwZjhReUdCQW9reUoydHRLY01USTZLWjNieGVfdTJaNEJ6VXRtTk1EQUhFNlA4MXB5bWNJOENfV2pHU3gzVFBrOWI3X2dMWVZBME5hbjAzWG5EUk0xVQ?oc=5",
+   "published": "2026-12-12T14:55:54+00:00",
+   "title": "Carnival Sunshine Delays Bahamas Cruise From Norfolk"
   },
   "link": "https://www.cruisehive.com/carnival-sunshine-slows-for-rough-weather-next-embarkation-delayed/228089",
   "names": [
@@ -5939,14 +5969,15 @@
   "one_line": "Rough weather slowed the Carnival Sunshine, delaying its arrival and next embarkation in Norfolk.",
   "recent": [
    {
-    "published": "2026-12-12T03:19:45+00:00",
-    "source": "Cruise Hive",
-    "trade": true
+    "published": "2026-12-12T14:55:54+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Rus Tourism News"
   ],
   "title": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed",
   "topic": "Carnival Sunshine weather delay",
@@ -7783,35 +7814,6 @@
   ],
   "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge",
   "topic": "Coast Guard cutter trespassing incident",
-  "us": true
- },
- "coast-guard-cutter-vincent-danz-guam": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-04T21:07:40+00:00",
-  "headlines": [
-   "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa",
-   "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau patrol in Oceania"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T15:29:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFFIcmgzQmhUXzJ1V3hiXzBqd2RMenhQX0NsNUdRRmNFcVlTdGNnc0ZCd3haMmJxX0F6bDllRm44OXJhYUxSOVRuei1scVlaazE4bUFzdkIyODBuQXRWOGpWTUUxeWpjdVdQNE1jVmlaNFoxVXkyR0FXV3FCUzBzdlFVV0VfTkFHdFh6ajdQV2tiOV9TU1dOMlo4TFJEZ29uaGpWZkpsNERqMEJ2aDhGeXdlS25ucTBJcEVjamR0RTZKOGNETWJIcTl6NzhvcjViaUpv?oc=5",
-   "published": "2026-12-04T21:00:44+00:00",
-   "title": "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau patrol in Oceania"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFFIcmgzQmhUXzJ1V3hiXzBqd2RMenhQX0NsNUdRRmNFcVlTdGNnc0ZCd3haMmJxX0F6bDllRm44OXJhYUxSOVRuei1scVlaazE4bUFzdkIyODBuQXRWOGpWTUUxeWpjdVdQNE1jVmlaNFoxVXkyR0FXV3FCUzBzdlFVV0VfTkFHdFh6ajdQV2tiOV9TU1dOMlo4TFJEZ29uaGpWZkpsNERqMEJ2aDhGeXdlS25ucTBJcEVjamR0RTZKOGNETWJIcTl6NzhvcjViaUpv?oc=5",
-  "names": [],
-  "one_line": "Coast Guard Cutter Vincent Danz returns home to Guam following a 31-day operation.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "Coast Guard Cutter Vincent Danz returns home to Guam following 31-day Operation Rematau pa",
-  "topic": "Coast Guard cutter returns to Guam",
   "us": true
  },
  "coast-guard-dallas-cowboys-salute": {
@@ -20510,6 +20512,41 @@
   "topic": "Margaritaville at Sea whiskey partnership",
   "us": true
  },
+ "marina-summons-cokaliong-ship-mishaps": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "Marina summons Cokaliong over ship mishaps"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMExGNjZoNS1rcm00NGpiYUg0SlN4WG16dk1WQVRsakNPWXZoa3EzbFhQcVB0SjlqcmxoS1pLM0JGLWo4Y3hJcFlfbkRDSFNwY0VlYzdzTjZJUmlQaXJScTdxenhKa2dSRHNuVTFzOW9aUUVaWFdJcThPQmo1UFk2bU9n?oc=5",
+   "published": "2026-12-12T14:26:26+00:00",
+   "title": "Marina summons Cokaliong over ship mishaps"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMExGNjZoNS1rcm00NGpiYUg0SlN4WG16dk1WQVRsakNPWXZoa3EzbFhQcVB0SjlqcmxoS1pLM0JGLWo4Y3hJcFlfbkRDSFNwY0VlYzdzTjZJUmlQaXJScTdxenhKa2dSRHNuVTFzOW9aUUVaWFdJcThPQmo1UFk2bU9n?oc=5",
+  "names": [
+   "Cokaliong"
+  ],
+  "one_line": "Marina summons Cokaliong Shipping following a series of maritime incidents.",
+  "recent": [
+   {
+    "published": "2026-12-12T14:26:26+00:00",
+    "source": "Daily Tribune",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Daily Tribune"
+  ],
+  "title": "Marina summons Cokaliong over ship mishaps",
+  "topic": "Marina summons Cokaliong over ship mishaps",
+  "us": false
+ },
  "marina-team-quick-response-sunken-boat": {
   "alerted": null,
   "big_sent": false,
@@ -23192,40 +23229,6 @@
   "topic": "Multiple tornadoes sweep the south",
   "us": true
  },
- "mumbai-electric-flying-ferry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-05T15:29:25+00:00",
-  "headlines": [
-   "Mumbai's first electric 'flying ferry' set to cut Gateway-Mandwa travel time to 25 minutes from 75-90 minutes, offering a faster, quieter and pollution-free alternative to conventional boats; here's what to know"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T15:29:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQQWRkWWY1ZjhyVkNRRFYxY0hDSFY2YTY3OUI0cEVjN19YdHlYYUlVYmFDYlJ2UDl3cE4tek5RdnBFY3k2S0FlSGVQWGUxa3RyUzktdUl2RUxzN1FOanVYNDRwM2F6MDBoUklBSS1kNl9vRzFzLXVhck5VZDVfdHZwVWRRWEljTUJwOWxqUy1xY1lmdUd0MS1PN3owWkMtTnlrek9mZUNqWFh3RzdEMGs5eUJ3VXNEcEw3Y243OFJzOWlVb29sU0hLQnpBamU5WUNDdG04TFBQaGxEcEtaLWpKb0ZGMzdoekR4UVBOZ2E4UFdpTVRKbk5OTXUzcWdhRUNQQlhkVUV5WUt0VEJKeEFsTm1MOWpnQXVjazNBU0ZtUWE4NWM2VWRLSFNSTFVIX3BacWV1eHlwX3RLM2VsOE5PNVUyXzk4LUtjekNaY1JJZXBkeHQ2ZUJ3VDYtU1I2OHZmRHVXUWFhbW5lZzlFWHVDbGpnLW1ON2tPM0RUZDYtdUoyN1d5bzhoQkN5amhwQdIBlgNBVV95cUxOajRDdnBGMnFhb0w3Zk9YYlZsR012aDc4cWphYXJjV0N0WWlOd3pUZGhhYUJlak5aNElmblh5RFdtemRYdHVnR19hdE9vV3FEaG4zTWVQVk1nZnZiTkxmOENuSlVPWlZEWDFHRERCQjI2Tm5fQU1iZU5EeHZfZEp5YUxZdkxNaEZRdjhjRlktanMzSktzVVd2ZWYwRHZOZXNLdDUyTkRVWHJ4WmprUzU1bDNyUmtjM0djLUpUdl8xZ1J4ZmMtazZEZ1haeDhPdC14LWNZdGxtSkpNQ3dpU2FhNzJEY2tsRExGTWMydXBpQWxxSk8yZG13cURFS3FfcV9JME02ZllrUDE2ZkZ3Y1dsc1UySkVRMGNWS282TF9qOTFpbXE0MEJTWGdqVlBGN3I5YzhIU0xmdS1pMG9JOHdJU1hXRnROcUVvT0pqenVvVVBwbmNZTmZqcnF1WHEyUHFkbUtWRWRoUDhIS1RQRkNJMHNqRDd6WnNEWlZkbHRCSlJURXpfdUJQVXVhb1R6dVZnRlp3ZWNn?oc=5",
-   "published": "2026-12-05T10:43:41+00:00",
-   "title": "Mumbai's first electric 'flying ferry' set to cut Gateway-Mandwa travel time to 25 minutes from 75-90 minutes, offering a faster, quieter and pollution-free alternative to conventional boats; here's what to know"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQQWRkWWY1ZjhyVkNRRFYxY0hDSFY2YTY3OUI0cEVjN19YdHlYYUlVYmFDYlJ2UDl3cE4tek5RdnBFY3k2S0FlSGVQWGUxa3RyUzktdUl2RUxzN1FOanVYNDRwM2F6MDBoUklBSS1kNl9vRzFzLXVhck5VZDVfdHZwVWRRWEljTUJwOWxqUy1xY1lmdUd0MS1PN3owWkMtTnlrek9mZUNqWFh3RzdEMGs5eUJ3VXNEcEw3Y243OFJzOWlVb29sU0hLQnpBamU5WUNDdG04TFBQaGxEcEtaLWpKb0ZGMzdoekR4UVBOZ2E4UFdpTVRKbk5OTXUzcWdhRUNQQlhkVUV5WUt0VEJKeEFsTm1MOWpnQXVjazNBU0ZtUWE4NWM2VWRLSFNSTFVIX3BacWV1eHlwX3RLM2VsOE5PNVUyXzk4LUtjekNaY1JJZXBkeHQ2ZUJ3VDYtU1I2OHZmRHVXUWFhbW5lZzlFWHVDbGpnLW1ON2tPM0RUZDYtdUoyN1d5bzhoQkN5amhwQdIBlgNBVV95cUxOajRDdnBGMnFhb0w3Zk9YYlZsR012aDc4cWphYXJjV0N0WWlOd3pUZGhhYUJlak5aNElmblh5RFdtemRYdHVnR19hdE9vV3FEaG4zTWVQVk1nZnZiTkxmOENuSlVPWlZEWDFHRERCQjI2Tm5fQU1iZU5EeHZfZEp5YUxZdkxNaEZRdjhjRlktanMzSktzVVd2ZWYwRHZOZXNLdDUyTkRVWHJ4WmprUzU1bDNyUmtjM0djLUpUdl8xZ1J4ZmMtazZEZ1haeDhPdC14LWNZdGxtSkpNQ3dpU2FhNzJEY2tsRExGTWMydXBpQWxxSk8yZG13cURFS3FfcV9JME02ZllrUDE2ZkZ3Y1dsc1UySkVRMGNWS282TF9qOTFpbXE0MEJTWGdqVlBGN3I5YzhIU0xmdS1pMG9JOHdJU1hXRnROcUVvT0pqenVvVVBwbmNZTmZqcnF1WHEyUHFkbUtWRWRoUDhIS1RQRkNJMHNqRDd6WnNEWlZkbHRCSlJURXpfdUJQVXVhb1R6dVZnRlp3ZWNn?oc=5",
-  "names": [],
-  "one_line": "Mumbai is introducing a new electric flying ferry to cut travel time across the bay.",
-  "recent": [
-   {
-    "published": "2026-12-05T10:43:41+00:00",
-    "source": "The Times of India",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Times of India"
-  ],
-  "title": "Mumbai's first electric 'flying ferry' set to cut Gateway-Mandwa travel time to 25 minutes from 75-90 minutes, offering a faster, quieter and pollution-free alternative to conventional boats; here's what to know",
-  "topic": "Mumbai electric flying ferry",
-  "us": false
- },
  "mumbai-flying-electric-ferry": {
   "alerted": null,
   "big_sent": false,
@@ -24653,6 +24656,33 @@
   "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record",
   "topic": "Arctic Northern Sea Route shipping growth",
   "us": true
+ },
+ "northlander-passenger-train-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "CBC reporter reviews first Northlander passenger train north"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjY0Qjhzd1NTTHRrQkZBZmZIUjZIcmxZclNudTJvUWFVbnh2NVVhZHJSSENtZy1BT2VzZ010a2xMdFdfcmx5eFM2bEpoNlhTZ2ZIb0hoQkxhaDlHWlBuaHNiZS1RVXhFVjQ2d1lpZU5qS0RRMEVGSXo2MW1KUHMtdHZ2bDJ6SElTVVNROTZ1T0pxNUdhd2xpTWxrb0ZFcGZFaG0xYTREV2NVcXdtTVdfQW5UNThyeUhMU2Q1T0J2NU9LeHFh?oc=5",
+   "published": "2026-12-12T00:23:32+00:00",
+   "title": "CBC reporter reviews first Northlander passenger train north"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjY0Qjhzd1NTTHRrQkZBZmZIUjZIcmxZclNudTJvUWFVbnh2NVVhZHJSSENtZy1BT2VzZ010a2xMdFdfcmx5eFM2bEpoNlhTZ2ZIb0hoQkxhaDlHWlBuaHNiZS1RVXhFVjQ2d1lpZU5qS0RRMEVGSXo2MW1KUHMtdHZ2bDJ6SElTVVNROTZ1T0pxNUdhd2xpTWxrb0ZFcGZFaG0xYTREV2NVcXdtTVdfQW5UNThyeUhMU2Q1T0J2NU9LeHFh?oc=5",
+  "names": [],
+  "one_line": "A reporter reviews the first Northlander passenger train trip north.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "CBC reporter reviews first Northlander passenger train north",
+  "topic": "Northlander passenger train review",
+  "us": false
  },
  "northrop-n-3pb-history": {
   "alerted": null,
@@ -26123,50 +26153,6 @@
   ],
   "title": "December 13: Lighted Boat Parade – Orcas Island",
   "topic": "Lighted boat parade Orcas Island",
-  "us": true
- },
- "oregon-sailor-dog-rescue-california": {
-  "alerted": "2026-12-05T15:29:25+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T15:29:25+00:00",
-  "brk_score": 68,
-  "checked_old": null,
-  "eff": 7,
-  "first_seen": "2026-12-05T15:29:25+00:00",
-  "headlines": [
-   "Coast Guard Rescues Oregon Sailor and Dog Off California",
-   "An 86-year-old Oregon sailor and his one-eyed dog were rescued after their Pacific voyage left them stran"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T15:29:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0hTTVU2UUNGUmFDUURhSWVhVkQ3REZMX0M1TERfU1pIY0tneXpoNExxWVhlVExhMUFpMjVaaWlGd1ZZYW9kMHNvMVd6cVM3bnJ3SlVNaENmdTBUMTROSGhUNUdvSjVHcnlwYUJkcTJMYzNnM19IWHhhaFF1bzlHNFBleGFDbDgySkJOVXlFSl9aUDJQdVgzZA?oc=5",
-   "published": "2026-12-05T15:11:00+00:00",
-   "title": "Coast Guard Rescues Oregon Sailor and Dog Off California"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOcHR2RFJmNExTVWhRVGlXOGRhUlppSm91aDVOYm1Ra3RKODNUdXFrOE1vSkNOcUtjRjN6SHNrUk1ibjdHd3h0VTRCV2N6QnVWVklLellETHIzMW5nM1hMNXJvNXQ0V3BabGpUYWY2bGJBV2lFMDFuSmlSeExBUFVmUExLSHBSSm5uX0NPR2QxbDFHQmhFWENSWXhPWGNFbVk1YW9DUTdNYXJBUEVLNDg4dFBBYzdoUjRWYjc0eVJxbnppeXVjUFJUNFd6U3RuN29uYmF6LXNYZW5OMkc1S3JWVngwVUo4ME92LTdPMWpPdlB6eWw0dnZSSWNyaHhjYlVvSF8xaEs2ZjUtNmQ4OHUxeDkyWFVVeVR4S2FHbWdnMXB0a3Y4aWV1TE51RnhQLXJia3ZrMUU2N19fQlNWOXU1b1ZUSVJoeW1JdnFIVms4UnJDalNHcnVLbk5CbTMwaVpnRmxzdlVHaGVrWV9JNGVGem1SZ0pia1FRb25EZ0pITlpoMU800gGKA0FVX3lxTE01aTBoWW9FY0hwai1EUG1KdFpWbFYzanZSbnlST1VvY2JNa0VTd2hIMEQ3ZXZvNHo1Z2d3Y3BXOXFRclNFcUFZWms1blUxR0FJbHJKbFU4SE0ya3paSnN5QkJHOHB5RU9pVDVzN3hqUVl2NEhBQThtbDZSeW0yTnRUZ1NucjVGWTNrWEQ2MzEwNlNaN1hZNmVqUlZlV3BMRjBQUFVkWng0aG9NQ2JYbjVfN0ttSEJRMzE4UGI0NTBYYVVoWUdCUzV5VXhnd1UwVjJfT2djRlA1N1pYcC12blpTNmZYUWFEMWtXX2ZTSTFjNkxiMkpJelpaV1d0dnlXMVdpUkQ2emZ3eFVqWnVQLXl6cF9FVHVwSXpsZ3hIeUxwa05Oa3JmWlRzSUhXODhpNTdhaHBRTWRWSlJvM2Y4QkVLem1KbkVsenZyNUR3VUtVdEdYR010ZjhkMDdHVW83dVBiVlJ0R2s1czhDT04tRmdrMVE0R1Y2V3NsUlpfeWQ2eGpjeDVqWTlGVlE?oc=5",
-  "names": [],
-  "one_line": "An 86-year-old sailor and his dog were rescued after their Pacific voyage left them stranded.",
-  "recent": [
-   {
-    "published": "2026-12-05T15:11:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T14:35:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "Wisevoter",
-   "The Times of India"
-  ],
-  "title": "An 86-year-old Oregon sailor and his one-eyed dog were rescued after their Pacific voyage left them stran",
-  "topic": "Coast Guard rescues Oregon sailor",
   "us": true
  },
  "oregon-zoo-entrance-fire": {
@@ -29530,6 +29516,33 @@
   "topic": "Royal Navy autonomous mine system",
   "us": false
  },
+ "runaway-car-i70-frisco": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "Runaway car slides across I-70 near Frisco, Colorado"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2c5MmJQNDNkU216VHNXaGpzcG5lb1M5bld5Wi1UTjJFUVhFTWxZeEl1dEFReUd6c25PbWpzS3FFN1BCWjFaS2k3b0kxWFY4eWgwd2Niel9pajRrWmdmaEltbnQ4SGhEZEtzaTdkUWpoSEpLYVQxbWxYV0tGWEhIMmNmNHlrdHJfampTQTZMRGZvUQ?oc=5",
+   "published": "2026-12-11T22:51:27+00:00",
+   "title": "Runaway car slides across I-70 near Frisco, Colorado"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2c5MmJQNDNkU216VHNXaGpzcG5lb1M5bld5Wi1UTjJFUVhFTWxZeEl1dEFReUd6c25PbWpzS3FFN1BCWjFaS2k3b0kxWFY4eWgwd2Niel9pajRrWmdmaEltbnQ4SGhEZEtzaTdkUWpoSEpLYVQxbWxYV0tGWEhIMmNmNHlrdHJfampTQTZMRGZvUQ?oc=5",
+  "names": [],
+  "one_line": "A runaway car slides across Interstate 70 near Frisco, Colorado.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Runaway car slides across I-70 near Frisco, Colorado",
+  "topic": "Runaway car on I-70 Colorado",
+  "us": true
+ },
  "russian-billionaire-feadship-yacht-price-cut": {
   "alerted": null,
   "big_sent": false,
@@ -31683,6 +31696,39 @@
   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
   "topic": "US SMR fuel testing in Dutch reactor",
   "us": true
+ },
+ "snorkeler-orca-encounter-norway": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "Watch: Snorkeler records close encounter with orca whale in Norway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHY2SUJhcmY1NjVaOFJTdmxjXzVXem12UGJVUmM2OTN6Z3BrOWFqYm5VNVQxTk1ocnlhQnF3ckFkQmlPQktodHFBVHBlc3h1OFVDdG1QNEVETDQ1ZldPX2tBMUZMV2xSWHdmOTVkM0ZLbUJSeUhpRnhwZHZwQTgzNDF5eVQ5N29nSzQ1aFFzS0NIQ2xGY1RjZnZkX1VQQ1NL?oc=5",
+   "published": "2026-12-12T15:01:07+00:00",
+   "title": "Watch: Snorkeler records close encounter with orca whale in Norway"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHY2SUJhcmY1NjVaOFJTdmxjXzVXem12UGJVUmM2OTN6Z3BrOWFqYm5VNVQxTk1ocnlhQnF3ckFkQmlPQktodHFBVHBlc3h1OFVDdG1QNEVETDQ1ZldPX2tBMUZMV2xSWHdmOTVkM0ZLbUJSeUhpRnhwZHZwQTgzNDF5eVQ5N29nSzQ1aFFzS0NIQ2xGY1RjZnZkX1VQQ1NL?oc=5",
+  "names": [],
+  "one_line": "A snorkeler records a close-up encounter with an orca whale in Norway.",
+  "recent": [
+   {
+    "published": "2026-12-12T15:01:07+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Watch: Snorkeler records close encounter with orca whale in Norway",
+  "topic": "Snorkeler orca encounter in Norway",
+  "us": false
  },
  "socialite-missing-investigation": {
   "alerted": null,
@@ -35711,40 +35757,6 @@
   "topic": "Freighter runs aground in Russia",
   "us": false
  },
- "turkish-straits-tanker-delays": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-05T15:29:25+00:00",
-  "headlines": [
-   "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T15:29:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSEQybDd5THZjZU5KcE9KdC1EWmxjZzJaWkI5UzB1MnoxOUpOeVhNbDFpSnFnOVhHNXRyM2VHcV9SM2ZaQnFMbUVDcDlzZnhfdi1QVHlnQUZkSHI5TENINURnUjNQSkQxbHMxRWpTR1pHU1Fzd05kdXo4TEQ2NjBrNXN0ZlE2WHBNX1E?oc=5",
-   "published": "2026-12-05T15:21:56+00:00",
-   "title": "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSEQybDd5THZjZU5KcE9KdC1EWmxjZzJaWkI5UzB1MnoxOUpOeVhNbDFpSnFnOVhHNXRyM2VHcV9SM2ZaQnFMbUVDcDlzZnhfdi1QVHlnQUZkSHI5TENINURnUjNQSkQxbHMxRWpTR1pHU1Fzd05kdXo4TEQ2NjBrNXN0ZlE2WHBNX1E?oc=5",
-  "names": [],
-  "one_line": "Tanker delays in the Turkish Straits increase waiting costs significantly.",
-  "recent": [
-   {
-    "published": "2026-12-05T15:21:56+00:00",
-    "source": "The Eastern Herald",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Eastern Herald"
-  ],
-  "title": "Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million",
-  "topic": "Turkish Straits tanker delays",
-  "us": false
- },
  "tutto-le-marrane-grounding-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -36170,6 +36182,41 @@
   ],
   "title": "UK Royal Navy’s First Autonomous Mine Neutralising System Is Ready For Deployment Around The World",
   "topic": "UK Royal Navy autonomous mine system",
+  "us": false
+ },
+ "ultramar-ferry-cyberattack": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T15:59:07+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-12T15:59:07+00:00",
+  "headlines": [
+   "Ultramar ferry passenger services affected by weekend cyberattack"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T15:59:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONU5yOFJLWmRUbFhJOWZZTW5qUkFEOS1IYnVQUk50SWVOZGEtY3lnVUtMc1c4bWpYb0ZrVUYyS3ZjV3FGZjUwSzJfSlh2aDQwNi1XdWNna0M5dl9xX2hId1kxR3ZEdEQ5R1Y4d3dzdWY0eVl0UXVnZ2ZtWmc4WHAxZ053N1kwaDVhWjVNenU4TEVFYWhQV0haTUk0akJPS2dnQ0pGLW45S3c?oc=5",
+   "published": "2026-12-12T15:40:50+00:00",
+   "title": "Ultramar ferry passenger services affected by weekend cyberattack"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONU5yOFJLWmRUbFhJOWZZTW5qUkFEOS1IYnVQUk50SWVOZGEtY3lnVUtMc1c4bWpYb0ZrVUYyS3ZjV3FGZjUwSzJfSlh2aDQwNi1XdWNna0M5dl9xX2hId1kxR3ZEdEQ5R1Y4d3dzdWY0eVl0UXVnZ2ZtWmc4WHAxZ053N1kwaDVhWjVNenU4TEVFYWhQV0haTUk0akJPS2dnQ0pGLW45S3c?oc=5",
+  "names": [],
+  "one_line": "Ultramar ferry passenger services are disrupted following a weekend cyberattack.",
+  "recent": [
+   {
+    "published": "2026-12-12T15:40:50+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Ultramar ferry passenger services affected by weekend cyberattack",
+  "topic": "Ultramar ferry cyberattack",
   "us": false
  },
  "uluburun-shipwreck-cargo": {

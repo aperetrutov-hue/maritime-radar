@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1425,6 +1425,55 @@
    "score": 15,
    "story": "lake-michigan-fishing-boat-missing-1998",
    "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-sunshine-rough-weather-delay",
+   "title": "Carnival Sunshine Delays Bahamas Cruise From Norfolk",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "marina-summons-cokaliong-ship-mishaps",
+   "title": "Marina summons Cokaliong over ship mishaps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "northlander-passenger-train-review",
+   "title": "CBC reporter reviews first Northlander passenger train north",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "brendan-dassey-early-release",
+   "title": "'Making a Murderer' subject Brendan Dassey seeks early prison release",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "snorkeler-orca-encounter-norway",
+   "title": "Watch: Snorkeler records close encounter with orca whale in Norway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "ultramar-ferry-cyberattack",
+   "title": "Ultramar ferry passenger services affected by weekend cyberattack",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "runaway-car-i70-frisco",
+   "title": "Runaway car slides across I-70 near Frisco, Colorado",
    "us": true
   }
  ],
