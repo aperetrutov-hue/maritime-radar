@@ -3787,41 +3787,38 @@
   "alerted": "2026-12-12T02:17:45+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T02:17:45+00:00",
+  "brk_at": "2026-12-12T11:38:10+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 75,
   "first_seen": "2026-12-11T23:33:12+00:00",
   "headlines": [
    "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
-   "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast"
+   "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
+   "Border guards assist in salvaging a fishing boat sunk by waves at the estuary."
   ],
-  "hot": null,
-  "last_seen": "2026-12-12T02:17:45+00:00",
+  "hot": "brazil-fishing-ship-sinks",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNmbll2eklUV3JKVGc5MHNPNllSZWs0X3B0NEZyZF93YVBvR1BGTVdNTjJyOUZhTFdnZHdLUUxqbjJRX2Jpd2gxa3NtckE1azhYQ2Nacktra1VYRjNnMmduWlFfcUg2eUJaUFlWZVdfLXRxei1FLXNlYW9hellfTlE0Z0l3eEdES3B5dTU5Y1IwRFFyNkx2dDFWb2dUa0s4dS1JWWtPcmVyNWpZcnlIU21fUUN0ZGJqWlIzWTYxcVptdXFjMWJXSQ?oc=5",
-   "published": "2026-12-11T23:24:34+00:00",
-   "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUpHQ3ZLZ2gxM210Wm9QTk5DXzY3RUV1V0tOQUdQbHR5N3haTHpYckpyUXBGVmpIcWlWNWxQbDloelhyVzVTZHdpMjdrUXo0SnozQXVqSG5odkdNdm0wWk5TZG54SjgxMlpYYU8tcUdMLTczNXppN1ZDdHBoUFVnR3hNWXlRaHFrUzBKVWhlM2JjSWxFSUNUU0cxeTFodw?oc=5",
+   "published": "2026-12-12T10:53:31+00:00",
+   "title": "Border guards assist in salvaging a fishing boat sunk by waves at the estuary."
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
   "names": [],
   "one_line": "Ten crew members were rescued and 15 remain missing after a fishing ship sank off Brazil's southern coast.",
   "recent": [
    {
-    "published": "2026-12-11T23:24:34+00:00",
-    "source": "StreetInsider",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T23:24:09+00:00",
-    "source": "NDTV",
+    "published": "2026-12-12T10:53:31+00:00",
+    "source": "Vietnam.vn",
     "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "StreetInsider",
-   "NDTV"
+   "NDTV",
+   "Vietnam.vn"
   ],
   "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
   "topic": "Fishing ship sinks off Brazil",
@@ -10245,25 +10242,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-12T11:38:10+00:00",
+  "brk_score": 50,
   "eff": 75,
   "first_seen": "2026-12-12T00:40:56+00:00",
   "headlines": [
-   "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say"
+   "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
+   "10 People Rescued After 36 Hours at Sea"
   ],
-  "hot": null,
-  "last_seen": "2026-12-12T00:40:56+00:00",
+  "hot": "cyprus-ferry-capsizes",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa19rRng3dkh2anczT016bkk3VzBDbXF6T1NzekViME5WNnBJVDVjRUlmNHVjOXlEaXhuRFZrYUhuUGVpN2M4RllJZl90SlVzUXhGM3ktcUFVdUtmT3hWQ0picW12cF8wMXk4OHpIYmFOdUF6OVlod1prekNTamoyNnJzZHRPWjRuNFc1NUdseDg2bGhMZ2o4d2hGQ3ZnRjdWT1dra2E2d9IBrAFBVV95cUxQUFE3WlA5c1FyUUYzMEYtYWl6N0VMRHRUdHZzWTY0RV9zM1daMld1YnVHT0NTYjhuMmNyVWs1WDdaY1NWMjFUUlI5a2tIemlQakc3d01oUXh4dFRCQngtTzNZaGJsdHh4dl9GUUdSZ3hKUDZXdGpFVHAzRmdXS1RwQzhMYnVUbUdtalowQk5zRjVFeDBFeWN5NWRzUE1UVDJ1TVRFcHZyaDZvSDRN?oc=5",
-   "published": "2026-12-11T02:02:16+00:00",
-   "title": "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xbjh0bEZPZUIyWDRGUkxzSTNxR2JPSWxaTlVmZzNJekdfRTJvUTVXYUV0dER0aEIwcUFBZzJNd0htUGpvREJTcEVwaEhNSzg?oc=5",
+   "published": "2026-12-12T11:34:09+00:00",
+   "title": "10 People Rescued After 36 Hours at Sea"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa19rRng3dkh2anczT016bkk3VzBDbXF6T1NzekViME5WNnBJVDVjRUlmNHVjOXlEaXhuRFZrYUhuUGVpN2M4RllJZl90SlVzUXhGM3ktcUFVdUtmT3hWQ0picW12cF8wMXk4OHpIYmFOdUF6OVlod1prekNTamoyNnJzZHRPWjRuNFc1NUdseDg2bGhMZ2o4d2hGQ3ZnRjdWT1dra2E2d9IBrAFBVV95cUxQUFE3WlA5c1FyUUYzMEYtYWl6N0VMRHRUdHZzWTY0RV9zM1daMld1YnVHT0NTYjhuMmNyVWs1WDdaY1NWMjFUUlI5a2tIemlQakc3d01oUXh4dFRCQngtTzNZaGJsdHh4dl9GUUdSZ3hKUDZXdGpFVHAzRmdXS1RwQzhMYnVUbUdtalowQk5zRjVFeDBFeWN5NWRzUE1UVDJ1TVRFcHZyaDZvSDRN?oc=5",
   "names": [],
   "one_line": "Eight people die after a ferry carrying 267 passengers capsizes off the coast of Cyprus.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-12T11:34:09+00:00",
+    "source": "MTV Lebanon",
+    "trade": false
+   }
+  ],
   "score": 75,
   "sources": [
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "MTV Lebanon"
   ],
   "title": "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
   "topic": "Ferry capsizes off Cyprus",
@@ -13753,14 +13760,15 @@
   "eff": 25,
   "first_seen": "2026-12-12T00:40:56+00:00",
   "headlines": [
-   "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten"
+   "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
+   "Ambassador Reveals Ambella’s Maiden Season"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T00:40:56+00:00",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmFoTDI0LUdlRmRXRjZnTE94d09ZUjM3d2lVRk5SZk5Yd1d1OXRQdW94V0locjdoejJ4akpnaDVoZWR1cGZTUG16TEtaMWJpWnk5S2tWd0NwRjFrQ1AyTjJya1lNSjRUQWltZnRtV28xaUU0WE15R1g0WC12WDFSdXRXTEhyRUVqY3dQUnRQVTA?oc=5",
-   "published": "2026-12-11T22:52:20+00:00",
-   "title": "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/ambassador-reveals-ambellas-maiden-season/",
+   "published": "2026-12-12T11:11:59+00:00",
+   "title": "Ambassador Reveals Ambella’s Maiden Season"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmFoTDI0LUdlRmRXRjZnTE94d09ZUjM3d2lVRk5SZk5Yd1d1OXRQdW94V0locjdoejJ4akpnaDVoZWR1cGZTUG16TEtaMWJpWnk5S2tWd0NwRjFrQ1AyTjJya1lNSjRUQWltZnRtV28xaUU0WE15R1g0WC12WDFSdXRXTEhyRUVqY3dQUnRQVTA?oc=5",
   "names": [
@@ -13769,14 +13777,15 @@
   "one_line": "The Four Seasons I cruise from Miami ends early in Sint Maarten.",
   "recent": [
    {
-    "published": "2026-12-11T22:52:20+00:00",
-    "source": "deeparrival.com",
-    "trade": false
+    "published": "2026-12-12T11:11:59+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "deeparrival.com"
+   "deeparrival.com",
+   "Cruise Industry News"
   ],
   "title": "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
   "topic": "Four Seasons cruise itinerary",
@@ -23432,19 +23441,19 @@
   "eff": 75,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
-   "Over 300 passengers were rescued from a grounded vessel in the vicinity waters of Dawahon Reef, Bato, Leyte, the Philippine Coast Guard (PCG) said on Saturday.\n\nPCG said that MV Filipinas Jagna, which was carrying 345 passengers and 60 crew members, was en route from Nasipit, Agusan del Norte to Cebu City when it ran aground on Friday.\n\nREAD:\nhttps://www.gmanetwork.com/news/topstories/regions/1012402/345-passengers-rescued-from-grounded-vessel-in-leyte/story/",
    "Coast Guard Rescues 345 Passengers After Ferry Runs Aground Off Leyte Reef",
    "Cokaliong Shipping Lines may face multiple penalties after its vessel, MV Filipinas Jagna, ran aground in the vicinity waters of Bato, Leyte on Friday (Dec. 11, 2026), the Department of Transportation says on Saturday.\n\nThe vessel was carrying more than 300 passengers and crew members. The Maritime Industry Authority has already directed the shipping company to explain. | via Froilan Hernandez Jr. (DOTr photo)",
    "345 rescued after a Cokaliong ferry ran aground off Leyte, and Marina has ordered the shipowner to explain",
    "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
-   "PCG safely evacuates 345 passengers from grounded vessel in Leyte"
+   "PCG safely evacuates 345 passengers from grounded vessel in Leyte",
+   "Shipping firm issues statement on vessel grounding"
   ],
   "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-12T11:09:21+00:00",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl81X3EzYzRGN1NTbWJObW9fdkMzd3pHV21hdHhiTUFjb2dTOXpvSUg3MnhMNXBfZkFJUlJEVnZYSHlRN1hvRFJqeGNROWN5UXUwVjlpbXRQZkh1QkhxdlJxOURSTFhCUVNRUFc1NDFMN3FuNHhGcDlzMmhzZG9uM3dvWHI2NzByQ3FLWXZQMDhSSGE4WWFFYnhB?oc=5",
-   "published": "2026-12-12T10:57:05+00:00",
-   "title": "PCG safely evacuates 345 passengers from grounded vessel in Leyte"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnpKZXdMRTgtakdaOWRHWXpXOF81aWNveDl6dDAzT29aRFlVSHNUTklGbFhPMDJIdDdQNElZYldyVWw4T2g5MFFSTVhOcUFmUDBpeUJWRjYxa0VFcFZra2IwLXVaV29MVW5feVQ1Q09ERDFSMVdGemwzWEFURlAtQVdmYm1fdWRYNGVUeGJtU0tJMHpRQWg40gGcAUFVX3lxTFBYUVdIQ0lXY0pVVmQ2Q0MwbXN3UnVUdXBJOFVNZXR5dDh1aFZrdmtQYy1WMHZfQTBNa0kzTXRVMlBPX0JDdThzSTV1ZzJkbW1MSTRtUDJ0Nlcwc3JTTUhYUFV2MVBzT0JsUWxiVnpyM24tU2dKRzJrcVFzUzBjT193WE43NU1DVFlqMC1HUW9zTWUxUFJMYVlYb1FFVw?oc=5",
+   "published": "2026-12-12T11:15:00+00:00",
+   "title": "Shipping firm issues statement on vessel grounding"
   },
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSNE5QR01wYUgtT0xwV3hRNl9KSFUzVkRfM2lPemVpMjl6M3ZjUEEtUnRoWjFYYmdJcktlMDNYam1ndmhLakFvejNVc0dJODJxYkxvblZsQUoyVEhCaGYtMmduaml2M0EwamhMT05NemN0YWFMaHZjRjhGYw?oc=5",
   "names": [
@@ -23492,6 +23501,11 @@
     "published": "2026-12-12T10:57:05+00:00",
     "source": "thechronicle.com.ph",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T11:15:00+00:00",
+    "source": "Cebu Daily News",
+    "trade": false
    }
   ],
   "score": 80,
@@ -23501,7 +23515,8 @@
    "philnews.ph",
    "astig.ph",
    "Marine Insight",
-   "thechronicle.com.ph"
+   "thechronicle.com.ph",
+   "Cebu Daily News"
   ],
   "title": "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
   "topic": "Ferry runs aground in Leyte",
@@ -25209,7 +25224,7 @@
  },
  "nyc-ferry-tugboat-collision": {
   "alerted": "2026-12-09T12:35:11+00:00",
-  "big_sent": false,
+  "big_sent": true,
   "breaking": true,
   "brk_at": "2026-12-10T20:05:06+00:00",
   "brk_score": 75,
@@ -25219,33 +25234,29 @@
    "NYC ferry collides with tugboat near Staten Island",
    "NYC Ferry Collision Near Staten Island Sends Passenger to Hospital",
    "Staten Island Ferry Owl Head Gashed in Tugboat Collision Near St. George",
-   "NYC Ferry collides with tug towline"
+   "NYC Ferry collides with tug towline",
+   "Staten Island commuters expressed surprise and shock after an NYC Ferry collided with a tugboat near St. George on Tuesday evening, leaving two passengers injured. While regular riders said they've generally felt safe aboard th..."
   ],
   "hot": "nyc-ferry-tugboat-collision",
-  "last_seen": "2026-12-10T20:05:06+00:00",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcUVVWEZmanVJaWdSWmhKZFdSb3dEN1VFNldtRHBVZm90S1V4QmtQc1hHUGYtX1ZfTnEyaG4wZ2ZBQUZIQVNXYVlIb0k1MnhNQmFPYzMzRWgwM29PNmpxdlBET3JuX21XdFlmTw?oc=5",
-   "published": "2026-12-10T19:31:00+00:00",
-   "title": "NYC Ferry collides with tug towline"
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQlg5cUFDUnU3WUFnNmF1Y24zX2hNZGNQTmJMcVZ5Ym5XREdHM1plczdEZHFrSXNjUzBpWlRFT3NZSWRsRnFPckNMdm16ZkdHalo5OFU5OUVMTUJNS3dLcWFFNm41YV90YmhQbjZKQWt5RGk1OUVuY245cVduNklaTnRxRlp2bUFkSTdpanBlUFJaQUJDbFNvUnpsakE0dm96UVhZR1I4TGRCWUZMRlFNT3pJa3BodjBZeU9YZkNuNHV5UmpIYy1UYWNiSmtMVGkzQUw2STZYcDJEbnJZb2RJMFZ5THpvX2RXeHdXT29hRHl4VXNGeGtNalY5dndBMW9XYzdpVWN5Tk84eWtWZ3F2c1poVWNuY1RFbWc1d09yVVlTVUw5V0Z0VmlNb3pBUW4zdFFZdXUwOF9vNTA2YkItT3U3am1rNFlQYzF3V20zVEpTa1c5YUZxRmRqemc2cGVvQWxIWlRBZk9QbDhQNEkySGVBMExmdE82YXM3OXg2VUd4ZlBWS2xZbWlsVHVWZWY1a0dqb1UyZUtfUlhuQ1A3RFRzdmdyekVS?oc=5",
+   "published": "2026-12-11T20:26:09+00:00",
+   "title": "Staten Island commuters expressed surprise and shock after an NYC Ferry collided with a tugboat near St. George on Tuesday evening, leaving two passengers injured. While regular riders said they've generally felt safe aboard th..."
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEYxeVVpZTF0d2Q0SWNvaVUzRF91YmRlcnd3XzNFQ1g2d2VUUy1wWEFseldTTDNQWHRYTFhzWERKOG5feWdUUnlQMHRTcERpNGVWOHFKUFQ1di1NY09QNnNaOG9UUDBtNlpKaWtSNGFUOHFaTUJSUktydExNX19vT2c3dVVKX0pITEp3bk8yT1l3d1k?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQlg5cUFDUnU3WUFnNmF1Y24zX2hNZGNQTmJMcVZ5Ym5XREdHM1plczdEZHFrSXNjUzBpWlRFT3NZSWRsRnFPckNMdm16ZkdHalo5OFU5OUVMTUJNS3dLcWFFNm41YV90YmhQbjZKQWt5RGk1OUVuY245cVduNklaTnRxRlp2bUFkSTdpanBlUFJaQUJDbFNvUnpsakE0dm96UVhZR1I4TGRCWUZMRlFNT3pJa3BodjBZeU9YZkNuNHV5UmpIYy1UYWNiSmtMVGkzQUw2STZYcDJEbnJZb2RJMFZ5THpvX2RXeHdXT29hRHl4VXNGeGtNalY5dndBMW9XYzdpVWN5Tk84eWtWZ3F2c1poVWNuY1RFbWc1d09yVVlTVUw5V0Z0VmlNb3pBUW4zdFFZdXUwOF9vNTA2YkItT3U3am1rNFlQYzF3V20zVEpTa1c5YUZxRmRqemc2cGVvQWxIWlRBZk9QbDhQNEkySGVBMExmdE82YXM3OXg2VUd4ZlBWS2xZbWlsVHVWZWY1a0dqb1UyZUtfUlhuQ1A3RFRzdmdyekVS?oc=5",
   "names": [],
-  "one_line": "An NYC ferry collides with a tugboat near Staten Island.",
-  "recent": [
-   {
-    "published": "2026-12-10T19:31:00+00:00",
-    "source": "WorkBoat",
-    "trade": false
-   }
-  ],
-  "score": 75,
+  "one_line": "An NYC Ferry collided with a tugboat near St. George, injuring two passengers.",
+  "recent": [],
+  "score": 85,
   "sources": [
    "New York Post",
    "LongIsland.com",
    "Hoodline",
-   "WorkBoat"
+   "WorkBoat",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "NYC ferry collides with tugboat near Staten Island",
+  "title": "Staten Island commuters expressed surprise and shock after an NYC Ferry collided with a tugboat near St. George on Tuesday evening, leaving two passengers injured. While regular riders said they've generally felt safe aboard th...",
   "topic": "NYC ferry and tugboat collision",
   "us": true
  },
@@ -26590,27 +26601,27 @@
   "eff": 30,
   "first_seen": "2026-12-10T12:48:06+00:00",
   "headlines": [
-   "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
    "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
    "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
    "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
    "El Niño Puts Global Shipping at Risk Through 2027",
-   "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation"
+   "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation",
+   "El Nino Has Hit Hard from California to the Amazon, and It's Not Over"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T00:21:35+00:00",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sMG9IRXg2MmwzMzdZYTU3aW5DUndxNHRZdU1DNVVvS0F1bHNqUFF6dy1rN2w1eHN3YUJFMVc3c25YaWxCdDhoSVMzaHU2bjNBdGk0Vjh4N3N1bWhjWkJkYVQ4aDhKcXMz?oc=5",
-   "published": "2026-12-11T13:26:56+00:00",
-   "title": "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUVCMUs3dFFmdThxdUNVZlZ5N2FfZ293OUdEYUNEOEUyb01vdlg2Z18yTkZ5Vk1sLUhBQVBSSG1UTXhmeHAybUl0NnZqbllGZFFZdHh2SzA2Mk04WWwySHZIR3pOR05tM2k3SVd0RlZrb2RCMEpjUXpveXNNSXE2MjFVUklSRzItVmhpYy1iTjR5dGZpWjMzX2F3UnBsOFFz?oc=5",
+   "published": "2026-12-12T10:25:08+00:00",
+   "title": "El Nino Has Hit Hard from California to the Amazon, and It's Not Over"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
   "names": [],
   "one_line": "A record-breaking El Nino threatens global shipping disruptions and higher freight costs into 2027.",
   "recent": [
    {
-    "published": "2026-12-11T13:26:56+00:00",
-    "source": "Puente de Mando",
+    "published": "2026-12-12T10:25:08+00:00",
+    "source": "Tempo.co English",
     "trade": false
    }
   ],
@@ -26621,7 +26632,8 @@
    "gCaptain",
    "Ships & Ports",
    "Global Trade Magazine",
-   "Puente de Mando"
+   "Puente de Mando",
+   "Tempo.co English"
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
@@ -39358,22 +39370,37 @@
   "breaking": false,
   "first_seen": "2026-12-12T08:54:00+00:00",
   "headlines": [
-   "British woman who was world's oldest person dies aged 117"
+   "British woman who was world's oldest person dies aged 117",
+   "WORLD’S OLDEST PERSON ETHEL CATERHAM DIES AT 117\n\nEthel Caterham, recognized as the world’s oldest person and the last living person born in the 1900s, passed away peacefully in her sleep on the morning of December 10, 2026, at the age of 117, according to LongeviQuest.\n\nShe leaves behind a historic legacy as the longest-lived British person in history and the 10th oldest person ever recorded.\n\n#AllYouNeedToKnow",
+   "Ethel Caterham, world's oldest recorded person dies in her sleep at 117"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T08:54:00+00:00",
+  "last_seen": "2026-12-12T11:38:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVG80YnFCcXZreUxzYkI3OUlxWUpTcUoxalJhSElsYVJ5RjdUSURSNHFfWVpxSXlVQmsyb1RXTHR5aGxGTWl4Q1RDTXJXOGRIZGVRbDE0YnVZQ1E?oc=5",
-   "published": "2026-12-11T20:27:20+00:00",
-   "title": "British woman who was world's oldest person dies aged 117"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXemFGby1oRG9iS0g2LTBnRm5YR05YSWluWjI1UDVvRW5iZXktT1ZIRjZZY2h4TUFmb2ZNVUhxN29kSGNJZEd0VnAwcXYtSm9PY1pYTGtrVTRFZUlWeFZB?oc=5",
+   "published": "2026-12-12T11:20:10+00:00",
+   "title": "Ethel Caterham, world's oldest recorded person dies in her sleep at 117"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVG80YnFCcXZreUxzYkI3OUlxWUpTcUoxalJhSElsYVJ5RjdUSURSNHFfWVpxSXlVQmsyb1RXTHR5aGxGTWl4Q1RDTXJXOGRIZGVRbDE0YnVZQ1E?oc=5",
   "names": [],
   "one_line": "British woman who was world's oldest person dies aged 117.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-12T08:33:58+00:00",
+    "source": "Facebook",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T11:20:10+00:00",
+    "source": "The Jerusalem Post",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
-   "BBC"
+   "BBC",
+   "Facebook",
+   "The Jerusalem Post"
   ],
   "title": "British woman who was world's oldest person dies aged 117",
   "topic": "Death of oldest person",

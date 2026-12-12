@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1145,6 +1145,62 @@
    "story": "coast-guard-migrant-smuggling-miami",
    "title": "Coast Guard Coxswain Ethan Adams Receives Commendation Medal for Rescue of 49 Near Mona Island",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "worlds-oldest-person-dies",
+   "title": "WORLD’S OLDEST PERSON ETHEL CATERHAM DIES AT 117\n\nEthel Caterham, recognized as the world’s oldest person and the last living person born in the 1900s, passed away peacefully in her sleep on the morning of December 10, 2026, at the age of 117, according to LongeviQuest.\n\nShe leaves behind a historic legacy as the longest-lived British person in history and the 10th oldest person ever recorded.\n\n#AllYouNeedToKnow",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "panama-canal-el-nino-2027",
+   "title": "El Nino Has Hit Hard from California to the Amazon, and It's Not Over",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Border guards assist in salvaging a fishing boat sunk by waves at the estuary.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "four-seasons-miami-cruise-sint-maarten",
+   "title": "Ambassador Reveals Ambella’s Maiden Season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "worlds-oldest-person-dies",
+   "title": "Ethel Caterham, world's oldest recorded person dies in her sleep at 117",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "nyc-ferry-tugboat-collision",
+   "title": "Staten Island commuters expressed surprise and shock after an NYC Ferry collided with a tugboat near St. George on Tuesday evening, leaving two passengers injured. While regular riders said they've generally felt safe aboard th...",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "cyprus-ferry-capsizes",
+   "title": "10 People Rescued After 36 Hours at Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Shipping firm issues statement on vessel grounding",
+   "us": false
   }
  ],
  "morning_sent": true,
