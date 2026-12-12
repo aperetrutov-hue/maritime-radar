@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -175,6 +175,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Gaza Doctors Say Saved Baby from Womb of Mother Killed in Israeli Strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval mine clearance drone system for military combat operations",
+   "title": "A 36-foot drone boat can now sail into a minefield, lower a 220-pound robot submersible carrying an explosive charge down to the mine and blow it up, while sailors steer the whole thing from a control room ashore"
   }
  ],
  "items": [
@@ -1626,6 +1631,55 @@
    "story": "oceania-world-voyages-schedule",
    "title": "Oceania Cruises schedules 2028 and 2029 World Voyages and 4 new Grand Voyages",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "worlds-oldest-person-dies",
+   "title": "World’s oldest person, Ethel Caterham, dies aged 117",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-33-gustine-fatal-crash",
+   "title": "\"Warraq Disaster\": Court Renews Detention of Driver in Deadly Highway Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-excursion-river-tubing-death",
+   "title": "Cruise Passenger Blocks Poolside Space With Lounge Chair Barricade",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "St. Kitts Cruise Passenger deliberately left ship, didn’t return: Reports",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-sunshine-rough-weather-delay",
+   "title": "The sea was very rough😱",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "worlds-oldest-person-dies",
+   "title": "Pennsylvania woman takes world’s oldest person title at 116 — her surprisingly simple secrets to a long life",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "former-texas-college-basketball-star-dies",
+   "title": "'Worst I've ever seen' - Boxing fans slam 'abomination' fight on Tyson Fury vs Anthony Joshua undercard",
+   "us": false
   }
  ],
  "morning_sent": true,
