@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 85,
    "reason": "The military report explicitly attributes the crash partly to war distractions and ongoing conflict operations.",
    "title": "Military Report Finds Iran War Distractions Contributed to Idaho Air Show Jet Collision"
+  },
+  {
+   "conf": 85,
+   "reason": "Piracy and militant attacks on commercial shipping in the Gulf of Aden near conflict zones.",
+   "title": "Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy"
   }
  ],
  "items": [
@@ -252,6 +257,41 @@
    "story": "stardream-cruises-vape-ban",
    "title": "Cruise Line Introduces Immediate Fleetwide Vape Ban",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "polar-star-antarctic-mission",
+   "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-15-fatal-crash-investigation",
+   "title": "Details shed light on what led to fatal crash that closed I-15 for hours",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "hong-kong-christmas-attractions",
+   "title": "The best places in Hong Kong to experience Christmas magic",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 38,
+   "story": "little-river-sailboat-rescue",
+   "title": "Coast Guard rescues three people aboard sailboat off Little River coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "new-orleans-krewe-of-krampus",
+   "title": "New Orleans Hosts 10th Annual Krewe of Krampus Parade in Bywater",
+   "us": true
   }
  ],
  "morning_sent": false,
