@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -915,6 +915,76 @@
    "score": 45,
    "story": "matsya6000-deep-sea-trials",
    "title": "India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "china-wind-hydrogen-platform-mooring",
+   "title": "China moors a 33-meter floating wind-to-hydrogen platform off Hainan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "french-navy-narco-sub",
+   "title": "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "italian-mafia-costa-rica-cocaine",
+   "title": "Investigation Says Italian Mafia Groups Use Costa Rican Banana Exports to Move Cocaine to Europe",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nuclear-power-startup-profile",
+   "title": "This 28-Year-Old Founder Raised $28 Million and Wants to Put Nuclear Power Where Almost Nobody Can Reach It",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "worlds-oldest-person-dies",
+   "title": "British woman who was world's oldest person dies aged 117",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "data-like-clay-videogames",
+   "title": "Data Like Clay treats videogames as raw material",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "avatar-4-skydance-movie",
+   "title": "Avatar 4 In Doubt For 2029: Cameron Making A Skydance Event Movie First (Report)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "weekend-road-work",
+   "title": "Weekend road work",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Probes Steering Failure in New Orleans Cruise Ship Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India Achieves Major Milestone in Deep-Sea Exploration as Matsya-6000 Completes Uncrewed Sea Trials in Bay of Bengal",
    "us": false
   }
  ],
