@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -85,6 +85,13 @@
    "score": 5,
    "story": "florida-dengue-outbreak",
    "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kootenai-river-inn-fireworks-mismatch",
+   "title": "Mishap starts fire, sets off fireworks display",
    "us": true
   }
  ],
