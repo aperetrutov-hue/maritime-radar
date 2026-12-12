@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -401,6 +401,27 @@
    "score": 88,
    "story": "san-francisco-boat-capsizes",
    "title": "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "suez-canal-blockade-kosovo-impact",
+   "title": "Did Kosovo suffer from the ship blockade in the Suez Canal?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "california-to-arizona-balloon-house",
+   "title": "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure",
    "us": true
   }
  ],

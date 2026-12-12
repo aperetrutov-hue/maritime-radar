@@ -4402,6 +4402,39 @@
   "topic": "California rainfall and flooding",
   "us": true
  },
+ "california-to-arizona-balloon-house": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T01:38:55+00:00",
+  "headlines": [
+   "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T01:38:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdDB3YnF4TzhHN2cxX2ZpVXg2QWZ2dDJpemxsVVlnVXFWQ3ZQbWxULW9tY2dvZ002TGFfZUZsU0I1eXBRWTlLdVNKWjE4Zzd5UU1pQ2hNMnBTQS01UGZlSmFpdTR6SXFFNlNjRGJORmZmNGZnSmN5WTNrNzdMTnNLSmRVUDQyLWRLaFJ3eU5wbFdXOGxPa1o5U3JSd1Vxa2l1dG82c3kyRllteXMzbkYwV09UNVV6R2lCdTNlV1l3QTRvZndTeEFMY01mNTNaR19mMGhlLWNGakJJQUxianRBbEx6d2xEVW40M0xydlJmSmY?oc=5",
+   "published": "2026-12-11T21:16:12+00:00",
+   "title": "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdDB3YnF4TzhHN2cxX2ZpVXg2QWZ2dDJpemxsVVlnVXFWQ3ZQbWxULW9tY2dvZ002TGFfZUZsU0I1eXBRWTlLdVNKWjE4Zzd5UU1pQ2hNMnBTQS01UGZlSmFpdTR6SXFFNlNjRGJORmZmNGZnSmN5WTNrNzdMTnNLSmRVUDQyLWRLaFJ3eU5wbFdXOGxPa1o5U3JSd1Vxa2l1dG82c3kyRllteXMzbkYwV09UNVV6R2lCdTNlV1l3QTRvZndTeEFMY01mNTNaR19mMGhlLWNGakJJQUxianRBbEx6d2xEVW40M0xydlJmSmY?oc=5",
+  "names": [],
+  "one_line": "A house is lifted by balloons in an adventurous flight from California to Arizona.",
+  "recent": [
+   {
+    "published": "2026-12-11T21:16:12+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure",
+  "topic": "House lifted by balloons",
+  "us": true
+ },
  "canada-orca-buffer-zone": {
   "alerted": null,
   "big_sent": false,
@@ -29808,24 +29841,24 @@
   "alerted": "2026-12-10T19:16:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T01:29:24+00:00",
+  "brk_at": "2026-12-12T01:38:55+00:00",
   "brk_score": 88,
   "eff": 95,
   "first_seen": "2026-12-09T15:20:01+00:00",
   "headlines": [
-   "Three Missing as Boat Overturns Amid Heavy Surf in San Francisco",
    "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
    "What Passengers Should Know About Boat Safety on the San Francisco Bay",
    "Crew managed to call 911 after capsizing in deadly SF boat accident",
    "Man survives 2 hours in frigid ocean near SF without life jacket",
-   "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco"
+   "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
+   "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF"
   ],
   "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-12T01:29:24+00:00",
+  "last_seen": "2026-12-12T01:38:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JMXhjZHJhS0x6bXU1cFYzRUZrZ0hiUkVCby1LTXVyZ2E5VEszMFRFZm0tci1ZWTE1MGFZQ3dEREZYdFBDMTFPakxfOG5KZ3hNbjdXUVhuaTdJbUQzWjZOUkFpSGswV0ZZekYw?oc=5",
-   "published": "2026-12-12T01:24:25+00:00",
-   "title": "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYkdHTzlObGwtNUw1MVRQcWdiQ0xVSi1tcEgzR0FXZzVvSnFBRzRxRS1hWS1lUks1QjZCUmZSaXBldDhpVFRaWDFBYm4xYkVka2c5LWIyQXp2NmFBX2tsaXVfMy1rd1p4RFZWUjZxTmtWQjVObWc?oc=5",
+   "published": "2026-12-12T01:34:02+00:00",
+   "title": "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
   "names": [],
@@ -29845,6 +29878,11 @@
     "published": "2026-12-12T01:24:25+00:00",
     "source": "SuaraGarut.ID",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T01:34:02+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
    }
   ],
   "score": 95,
@@ -29856,7 +29894,8 @@
    "AOL.com",
    "KQED",
    "SFGATE",
-   "SuaraGarut.ID"
+   "SuaraGarut.ID",
+   "BeritaJejaring.co.id"
   ],
   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
   "topic": "San Francisco boat capsizes",
@@ -33175,6 +33214,39 @@
   "title": "Students get a big surprise",
   "topic": "Student surprise news",
   "us": true
+ },
+ "suez-canal-blockade-kosovo-impact": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T01:38:55+00:00",
+  "headlines": [
+   "Did Kosovo suffer from the ship blockade in the Suez Canal?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T01:38:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3d6aWhjRXNCRV9vWHc2V2xzTzZ1Y21lNk1hNDVwWjJpUFlpbWZKT2ZlSWJfQVpKOUthZUE1V3hGcG1hV0JDUUpWRE5JVTc5ZkMxTVN4dUtyRzFrTlJGQWJHZFlsVXVFOHZkNjJjUHRmLV9KeF85ME4xR3RqWWhhU2tnMEJDZTJqVWo3eno5dmcyZFZFa3RUVkhUMHVtWVVsR3R0Tmw5LWJmOTQ?oc=5",
+   "published": "2026-12-11T22:05:18+00:00",
+   "title": "Did Kosovo suffer from the ship blockade in the Suez Canal?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3d6aWhjRXNCRV9vWHc2V2xzTzZ1Y21lNk1hNDVwWjJpUFlpbWZKT2ZlSWJfQVpKOUthZUE1V3hGcG1hV0JDUUpWRE5JVTc5ZkMxTVN4dUtyRzFrTlJGQWJHZFlsVXVFOHZkNjJjUHRmLV9KeF85ME4xR3RqWWhhU2tnMEJDZTJqVWo3eno5dmcyZFZFa3RUVkhUMHVtWVVsR3R0Tmw5LWJmOTQ?oc=5",
+  "names": [],
+  "one_line": "An analysis examines whether Kosovo was affected by historical disruptions in the Suez Canal.",
+  "recent": [
+   {
+    "published": "2026-12-11T22:05:18+00:00",
+    "source": "Bota Sot",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Bota Sot"
+  ],
+  "title": "Did Kosovo suffer from the ship blockade in the Suez Canal?",
+  "topic": "Suez Canal blockade impact",
+  "us": false
  },
  "sunderland-star-performance": {
   "alerted": null,
