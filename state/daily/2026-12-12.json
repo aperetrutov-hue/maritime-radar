@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 31,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -838,6 +838,27 @@
    "score": 80,
    "story": "mississippi-river-ship-sinking-rescue",
    "title": "Coast Guard Begins Plan to Remove American Heritage Wreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "ms-volendam-amazon-sandbar",
+   "title": "Holland America Volendam Grounding Cancels 3 Ports",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "NTSB Examines Tanker Steering Failure in New Orleans Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cdc-measles-death-toll",
+   "title": "CDC adopts national definition for measles-related deaths, updates official total",
    "us": true
   }
  ],
