@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1313,6 +1313,27 @@
    "score": 15,
    "story": "melaka-river-dog-rescue",
    "title": "\"Something Touched My Toes\": US Actress Recounts Melaka River Dog Rescue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "india-coastal-police-upgrade",
+   "title": "India Steps Up Maritime Security, Plans To Strengthen 204 Coastal Police Stations Amid Infiltration, Drug Threats",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 12,
+   "story": "cozumel-navy-extortion-video",
+   "title": "Navy personnel videoed asking Cozumel tourists to pay fine in USD removed from duty",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "new-orleans-missing-teen-located",
+   "title": "New Orleans Police Locate Missing Teen Girl Safely Friday Afternoon",
    "us": true
   }
  ],
