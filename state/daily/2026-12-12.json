@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -73,6 +73,16 @@
    "conf": 95,
    "reason": "UK Mutual War Risks Association handles maritime insurance for war zones and armed conflict risks.",
    "title": "Tindall Riley to Assume Management of the UK Mutual War Risks Association"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strike on a suspected narco boat in the Eastern Pacific",
+   "title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific"
+  },
+  {
+   "conf": 95,
+   "reason": "Iran Revolutionary Guards seize US military underwater drone",
+   "title": "Iran’s Revolutionary Guards claim to have seized a third US underwater drone"
   }
  ],
  "items": [
@@ -726,6 +736,13 @@
    "story": "3rd-mengi-yay-virtus-xp-52-yacht",
    "title": "3rd Mengi Yay Virtus XP 52 Yacht Enters Outfitting, With Delivery in 10 Months",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "merritt-parkway-tanker-bridge-strike",
+   "title": "Merritt Parkway Shut Down after Tanker Hits Bridge",
+   "us": true
   }
  ],
  "morning_sent": false,
