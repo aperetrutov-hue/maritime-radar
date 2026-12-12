@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -573,6 +573,76 @@
    "score": 65,
    "story": "leyte-vessel-grounding-rescue",
    "title": "345 passengers rescued from grounded vessel in Leyte",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "suv-crashes-harnett-county-home",
+   "title": "SUV crashes into Harnett County home, knocks home off its foundation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "escondido-helicopter-crash-report",
+   "title": "Preliminary report details helicopter crash that killed Escondido pilot",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "carnival-sunshine-rough-weather-delay",
+   "title": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "holland-america-zuiderdam-cafe",
+   "title": "Zuiderdam Adds a 72-Seat Grand Dutch Café in 2028",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Orders American Heritage Dismantling in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-whale-rescue-crew-returns",
+   "title": "Local Whale Rescue Crew Returns Home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Orders On-Site Removal of Sunken River Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Approves American Heritage Ship Dismantling",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Orders On-Site Dismantling of American Heritage",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "LOOK: 345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated after the ferry ran aground in the vicinity waters of Dawahon Reef, Bato, Leyte on Friday (Dec. 11, 2026), according to the Philippine Coast Guard.\n\nThe passengers were transferred to the MV Filipinas Butuan and arrived in Cebu City at around 6 p.m. on the same day.\n\nThe PCG is investigating the structural integrity of the vessel and the exact cause of the incident. Initial monitoring showed no signs of oil spill. | Leo Savellano (PCG photos)",
    "us": false
   }
  ],
