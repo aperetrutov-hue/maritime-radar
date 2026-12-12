@@ -1,6 +1,14 @@
 {
- "ai_calls": 16,
- "alerts": [],
+ "ai_calls": 17,
+ "alerts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
+   "story": "brazil-fishing-ship-sinks",
+   "time": "2026-12-12T02:17:45+00:00",
+   "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
+   "topic": "Fishing ship sinks off Brazil"
+  }
+ ],
  "blocked": [
   {
    "conf": 90,
@@ -36,6 +44,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Kyiv blast kills general, two senior officials"
+  },
+  {
+   "conf": 85,
+   "reason": "Geopolitical maritime territorial dispute and tensions in the South China Sea",
+   "title": "From Barrier to Collision: Three years of covering tensions at Scarborough Shoal"
   }
  ],
  "items": [
@@ -423,6 +436,69 @@
    "story": "california-to-arizona-balloon-house",
    "title": "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "zoox-cofounder-delivery-robot",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-wind-hydrogen-platform-mooring",
+   "title": "China's semi-submersible wind-to-hydrogen platform completes mooring",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "anemoi-mol-dual-wind-propulsion-bulk-carrier",
+   "title": "First Bulker to Combine Two Wind Propulsion Technologies Delivered to MOL",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "times-square-subway-dispute-shoved",
+   "title": "Times Square Subway Dispute Ends With a 21-Year-Old Shoved Down the Stairs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "yacht-readers-sailing-mishaps",
+   "title": "Underestimated, overlooked, suddenly serious – listeners share their sailing mishaps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "belfast-dock-cruise-ship-refit",
+   "title": "Cruise ship to set sail for Miami after multi-million pound refit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "greenwich-tanker-truck-bridge-strike",
+   "title": "Natural gas tanker strikes bridge on Route 15 at Connecticut-New York line, officials say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Survivor Endures Two Hours in Frigid Ocean Off San Francisco",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
+   "us": false
   }
  ],
  "morning_sent": false,

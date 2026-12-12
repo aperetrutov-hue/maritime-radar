@@ -1298,14 +1298,15 @@
   "headlines": [
    "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
    "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first",
-   "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails"
+   "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
+   "First Bulker to Combine Two Wind Propulsion Technologies Delivered to MOL"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T17:54:13+00:00",
+  "last_seen": "2026-12-12T02:17:45+00:00",
   "latest": {
-   "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
-   "published": "2026-12-11T16:15:52+00:00",
-   "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails"
+   "link": "https://maritime-executive.com/article/first-bulker-to-combine-two-wind-propulsion-technologies-delivered-to-mol",
+   "published": "2026-12-12T01:29:35+00:00",
+   "title": "First Bulker to Combine Two Wind Propulsion Technologies Delivered to MOL"
   },
   "link": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
   "names": [
@@ -1314,18 +1315,13 @@
   "one_line": "Mitsui O.S.K. Lines took delivery of the Harmony Winds, the world's first bulk carrier combining hard sails and rotor sails.",
   "recent": [
    {
-    "published": "2026-12-11T13:22:01+00:00",
-    "source": "MarineLink",
+    "published": "2026-12-11T16:15:52+00:00",
+    "source": "gCaptain",
     "trade": true
    },
    {
-    "published": "2026-12-11T09:41:39+00:00",
-    "source": "Dry Bulk",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T16:15:52+00:00",
-    "source": "gCaptain",
+    "published": "2026-12-12T01:29:35+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
@@ -1333,7 +1329,8 @@
   "sources": [
    "MarineLink",
    "Dry Bulk",
-   "gCaptain"
+   "gCaptain",
+   "The Maritime Executive"
   ],
   "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
   "topic": "Dual wind propulsion bulk carrier",
@@ -2444,40 +2441,6 @@
   "topic": "British Columbia dog sanctuary fire",
   "us": false
  },
- "beaufort-boundary-street-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-05T01:57:50+00:00",
-  "headlines": [
-   "Crash update: 4 injured as crash blocks traffic for an hour on Beaufort's Boundary Street"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T01:57:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONXlURnBqS0dLcmdiSXNudWVlQ2txaEJ5NmJWRlB1Rms5X2ZVNXFkN3VLQ2drOGNCRllyLXZRLXh3MnpwSE5FVXozcUNzcEYxQnR2YUUwdlBzS3NRZ0JtTTVzVTVnQXV4SFlhdS1SZFpKNXFhY21zQ1BWbWNzLU9iYkRBZFhXVnExazBYRmJtNmtycWM3SURkWFlyX1FCZUoxSmw5U1d2eFV2WG5qWHpuUDAwVkxTMVVjTHZucW5qdk45LXMzTjlzQ0lGblZ6NkdGUHhfdUpPU0Jvb0ZEbkhaemVCN3p6bHhFV1E?oc=5",
-   "published": "2026-12-04T18:05:47+00:00",
-   "title": "Crash update: 4 injured as crash blocks traffic for an hour on Beaufort's Boundary Street"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONXlURnBqS0dLcmdiSXNudWVlQ2txaEJ5NmJWRlB1Rms5X2ZVNXFkN3VLQ2drOGNCRllyLXZRLXh3MnpwSE5FVXozcUNzcEYxQnR2YUUwdlBzS3NRZ0JtTTVzVTVnQXV4SFlhdS1SZFpKNXFhY21zQ1BWbWNzLU9iYkRBZFhXVnExazBYRmJtNmtycWM3SURkWFlyX1FCZUoxSmw5U1d2eFV2WG5qWHpuUDAwVkxTMVVjTHZucW5qdk45LXMzTjlzQ0lGblZ6NkdGUHhfdUpPU0Jvb0ZEbkhaemVCN3p6bHhFV1E?oc=5",
-  "names": [],
-  "one_line": "A car crash on Beaufort's Boundary Street injures four people and blocks traffic.",
-  "recent": [
-   {
-    "published": "2026-12-04T18:05:47+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Crash update: 4 injured as crash blocks traffic for an hour on Beaufort's Boundary Street",
-  "topic": "Beaufort boundary street crash",
-  "us": true
- },
  "beed-tanker-oil-theft": {
   "alerted": null,
   "big_sent": false,
@@ -2551,10 +2514,11 @@
   "breaking": false,
   "first_seen": "2026-12-12T01:19:44+00:00",
   "headlines": [
-   "All aboard! - Inside the cruise ship getting a refit at Belfast docks"
+   "All aboard! - Inside the cruise ship getting a refit at Belfast docks",
+   "Cruise ship to set sail for Miami after multi-million pound refit"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T01:19:44+00:00",
+  "last_seen": "2026-12-12T02:17:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53YTdET0lYejVQUUFOd05vX1JyekhsLXRmNlJiT3BGOUlCXzcyMXFIbjhvd1MxeU90TWpFSEtlTHlkaGdQc0Z5YW5mNzdPSnU3U0ZCVmxkclk?oc=5",
    "published": "2026-12-11T15:28:08+00:00",
@@ -2572,11 +2536,12 @@
   ],
   "score": 25,
   "sources": [
-   "BBC"
+   "BBC",
+   "AOL.co.uk"
   ],
   "title": "All aboard! - Inside the cruise ship getting a refit at Belfast docks",
   "topic": "Cruise ship Belfast drydock refit",
-  "us": false
+  "us": true
  },
  "belfast-shopfront-crash": {
   "alerted": null,
@@ -3700,37 +3665,45 @@
   "us": false
  },
  "brazil-fishing-ship-sinks": {
-  "alerted": null,
+  "alerted": "2026-12-12T02:17:45+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T23:33:12+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-12T02:17:45+00:00",
+  "brk_score": 75,
+  "checked_old": null,
   "first_seen": "2026-12-11T23:33:12+00:00",
   "headlines": [
-   "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast"
+   "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
+   "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T23:33:12+00:00",
+  "last_seen": "2026-12-12T02:17:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNmbll2eklUV3JKVGc5MHNPNllSZWs0X3B0NEZyZF93YVBvR1BGTVdNTjJyOUZhTFdnZHdLUUxqbjJRX2Jpd2gxa3NtckE1azhYQ2Nacktra1VYRjNnMmduWlFfcUg2eUJaUFlWZVdfLXRxei1FLXNlYW9hellfTlE0Z0l3eEdES3B5dTU5Y1IwRFFyNkx2dDFWb2dUa0s4dS1JWWtPcmVyNWpZcnlIU21fUUN0ZGJqWlIzWTYxcVptdXFjMWJXSQ?oc=5",
    "published": "2026-12-11T23:24:34+00:00",
    "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNmbll2eklUV3JKVGc5MHNPNllSZWs0X3B0NEZyZF93YVBvR1BGTVdNTjJyOUZhTFdnZHdLUUxqbjJRX2Jpd2gxa3NtckE1azhYQ2Nacktra1VYRjNnMmduWlFfcUg2eUJaUFlWZVdfLXRxei1FLXNlYW9hellfTlE0Z0l3eEdES3B5dTU5Y1IwRFFyNkx2dDFWb2dUa0s4dS1JWWtPcmVyNWpZcnlIU21fUUN0ZGJqWlIzWTYxcVptdXFjMWJXSQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
   "names": [],
-  "one_line": "Ten people are rescued and fifteen are missing after a fishing ship sinks off Brazil's southern coast.",
+  "one_line": "Ten crew members were rescued and 15 remain missing after a fishing ship sank off Brazil's southern coast.",
   "recent": [
    {
     "published": "2026-12-11T23:24:34+00:00",
     "source": "StreetInsider",
     "trade": false
+   },
+   {
+    "published": "2026-12-11T23:24:09+00:00",
+    "source": "NDTV",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 75,
   "sources": [
-   "StreetInsider"
+   "StreetInsider",
+   "NDTV"
   ],
-  "title": "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
+  "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
   "topic": "Fishing ship sinks off Brazil",
   "us": false
  },
@@ -5721,12 +5694,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 180,
+    "hours": 181,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 2.0,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 75286
+    "views": 75378
    }
   ]
  },
@@ -6809,6 +6782,39 @@
   ],
   "title": "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon",
   "topic": "Type 076 amphibious assault ship enters service",
+  "us": false
+ },
+ "china-wind-hydrogen-platform-mooring": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:17:45+00:00",
+  "headlines": [
+   "China's semi-submersible wind-to-hydrogen platform completes mooring"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:17:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVoxdVZCZHBKcnFmV3hKQ0ZPYkhFQTdUT3JUTEVqZ3hWRmUteFNFMjMxVlQzSVBOQ0JQN19XV2NoZ1A3S1YxMUNrUXp3TzQ5dENreVoyQ25DRnJ4RWlQa2RNN1A0cmhLdTRRSndQSk9rRDM2NjBHUDA2QjlGQ2VYR1czbmVoT3NBUDNRLWpn?oc=5",
+   "published": "2026-12-12T01:44:00+00:00",
+   "title": "China's semi-submersible wind-to-hydrogen platform completes mooring"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVoxdVZCZHBKcnFmV3hKQ0ZPYkhFQTdUT3JUTEVqZ3hWRmUteFNFMjMxVlQzSVBOQ0JQN19XV2NoZ1A3S1YxMUNrUXp3TzQ5dENreVoyQ25DRnJ4RWlQa2RNN1A0cmhLdTRRSndQSk9rRDM2NjBHUDA2QjlGQ2VYR1czbmVoT3NBUDNRLWpn?oc=5",
+  "names": [],
+  "one_line": "China's semi-submersible wind-to-hydrogen platform has completed its mooring operations.",
+  "recent": [
+   {
+    "published": "2026-12-12T01:44:00+00:00",
+    "source": "Interesting Engineering",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Interesting Engineering"
+  ],
+  "title": "China's semi-submersible wind-to-hydrogen platform completes mooring",
+  "topic": "Wind-to-hydrogen platform mooring",
   "us": false
  },
  "chinese-builder-launches-ships": {
@@ -9273,12 +9279,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 173,
+    "hours": 174,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 175288
+    "views": 175406
    }
   ]
  },
@@ -12771,12 +12777,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 27,
+    "hours": 28,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 35.9,
+    "ratio": 37.1,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 36479
+    "views": 37716
    }
   ]
  },
@@ -14974,23 +14980,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T01:10:02+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-12T02:17:45+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-12T00:40:56+00:00",
   "headlines": [
    "Route 15 shut down after tanker truck strikes bridge in Greenwich",
-   "Rt. 15 closed in Greenwich after propane tanker crash, reported spill"
+   "Rt. 15 closed in Greenwich after propane tanker crash, reported spill",
+   "Natural gas tanker strikes bridge on Route 15 at Connecticut-New York line, officials say"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T01:10:02+00:00",
+  "last_seen": "2026-12-12T02:17:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3NvdHhFTWhzTGV2ZHlCdGo4ZTh6dXR2ZVpYc1luNENYNll4NVVqQkl0dmZ2Nm5tTTczakFYZ3VMeFZPcUlvTjFKS2pJaGZGM1I0bnI1M0lQd3B6czRySVFHWlZCbXVqQ1VWaTU3N1lmTGtEcmlUek1acThuSXhLaHI3RFlMWkhpQ1hKRjZ6ckRWUlI0VTZlVDR5Z9IBrwFBVV95cUxNRy12dDk2ZzJyYzRuOHF1TXgyRW5OZVJoeGJOY205ZVdsSTZ2R0N1TmVOcHd3ZkZQU0w0SWtnM2JYRElfRVFsME14ZVRKVkszMk03NFFHTnVJdWtGaDdvTnQ5YVA4dTM1Wk5WTjQ0LVJuSWpVQUhVM0ZtSHE1NkVDMHNSc0YtdlN0ZmQ5RXY5R0VkbTRmVF9XaEdfZFkwVFZvSmRNbUV4UjMtbE1wSHhz?oc=5",
-   "published": "2026-12-12T00:33:00+00:00",
-   "title": "Route 15 shut down after tanker truck strikes bridge in Greenwich"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM3RfQi1wZUliZGlUbWxmRlNIeEJlc093NmhScVZoNUNld1RBZmU3RnU1TTJzei1EcENaQkM5OGlRZ2hsSW9EbENmbGJiMVdzWElhcVV1YjZ0VzRlZnpDYk1NMnBmWk1KUEpCYXUtM2J0UFhIZ0RUek9pTHF0X0JKTzhlLXFxTDU3T3Bj?oc=5",
+   "published": "2026-12-12T01:01:49+00:00",
+   "title": "Natural gas tanker strikes bridge on Route 15 at Connecticut-New York line, officials say"
   },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3NvdHhFTWhzTGV2ZHlCdGo4ZTh6dXR2ZVpYc1luNENYNll4NVVqQkl0dmZ2Nm5tTTczakFYZ3VMeFZPcUlvTjFKS2pJaGZGM1I0bnI1M0lQd3B6czRySVFHWlZCbXVqQ1VWaTU3N1lmTGtEcmlUek1acThuSXhLaHI3RFlMWkhpQ1hKRjZ6ckRWUlI0VTZlVDR5Z9IBrwFBVV95cUxNRy12dDk2ZzJyYzRuOHF1TXgyRW5OZVJoeGJOY205ZVdsSTZ2R0N1TmVOcHd3ZkZQU0w0SWtnM2JYRElfRVFsME14ZVRKVkszMk03NFFHTnVJdWtGaDdvTnQ5YVA4dTM1Wk5WTjQ0LVJuSWpVQUhVM0ZtSHE1NkVDMHNSc0YtdlN0ZmQ5RXY5R0VkbTRmVF9XaEdfZFkwVFZvSmRNbUV4UjMtbE1wSHhz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM3RfQi1wZUliZGlUbWxmRlNIeEJlc093NmhScVZoNUNld1RBZmU3RnU1TTJzei1EcENaQkM5OGlRZ2hsSW9EbENmbGJiMVdzWElhcVV1YjZ0VzRlZnpDYk1NMnBmWk1KUEpCYXUtM2J0UFhIZ0RUek9pTHF0X0JKTzhlLXFxTDU3T3Bj?oc=5",
   "names": [],
-  "one_line": "Route 15 is shut down after a tanker truck strikes a bridge in Greenwich.",
+  "one_line": "A natural gas tanker truck struck a bridge on Route 15 at the Connecticut-New York line.",
   "recent": [
    {
     "published": "2026-12-12T00:33:00+00:00",
@@ -15001,14 +15008,20 @@
     "published": "2026-12-12T00:18:00+00:00",
     "source": "Yahoo",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T01:01:49+00:00",
+    "source": "News-Times",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 45,
   "sources": [
    "WFSB",
-   "Yahoo"
+   "Yahoo",
+   "News-Times"
   ],
-  "title": "Route 15 shut down after tanker truck strikes bridge in Greenwich",
+  "title": "Natural gas tanker strikes bridge on Route 15 at Connecticut-New York line, officials say",
   "topic": "Tanker truck bridge strike",
   "us": true
  },
@@ -29841,24 +29854,24 @@
   "alerted": "2026-12-10T19:16:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T01:38:55+00:00",
+  "brk_at": "2026-12-12T02:17:45+00:00",
   "brk_score": 88,
   "eff": 95,
   "first_seen": "2026-12-09T15:20:01+00:00",
   "headlines": [
-   "Coast Guard suspends search for missing boater off SF coast: 2 dead, 1 rescued",
    "What Passengers Should Know About Boat Safety on the San Francisco Bay",
    "Crew managed to call 911 after capsizing in deadly SF boat accident",
    "Man survives 2 hours in frigid ocean near SF without life jacket",
    "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
-   "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF"
+   "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF",
+   "Survivor Endures Two Hours in Frigid Ocean Off San Francisco"
   ],
   "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-12T01:38:55+00:00",
+  "last_seen": "2026-12-12T02:17:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYkdHTzlObGwtNUw1MVRQcWdiQ0xVSi1tcEgzR0FXZzVvSnFBRzRxRS1hWS1lUks1QjZCUmZSaXBldDhpVFRaWDFBYm4xYkVka2c5LWIyQXp2NmFBX2tsaXVfMy1rd1p4RFZWUjZxTmtWQjVObWc?oc=5",
-   "published": "2026-12-12T01:34:02+00:00",
-   "title": "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uS2h3TnQ4S3dvMy16MnlrZWpjX1NpNWdkbVBoQkxQWWRFclV4Sk5IZ0MzUUJXQm9iZzM4cmhlQnN1LVc1TWNhMlRzRThZMzc1WGVqOWdOVlh2T0U3dVNRUHllN1RfZklWb0NSem1uTzBGZw?oc=5",
+   "published": "2026-12-12T01:53:03+00:00",
+   "title": "Survivor Endures Two Hours in Frigid Ocean Off San Francisco"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
   "names": [],
@@ -29883,6 +29896,11 @@
     "published": "2026-12-12T01:34:02+00:00",
     "source": "BeritaJejaring.co.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T01:53:03+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
    }
   ],
   "score": 95,
@@ -29895,7 +29913,8 @@
    "KQED",
    "SFGATE",
    "SuaraGarut.ID",
-   "BeritaJejaring.co.id"
+   "BeritaJejaring.co.id",
+   "Demokratis.co.id"
   ],
   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
   "topic": "San Francisco boat capsizes",
@@ -32738,12 +32757,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 99,
+    "hours": 100,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.7,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 127812
+    "views": 128319
    }
   ]
  },
@@ -34168,6 +34187,41 @@
   "title": "Russia's Tikhrybkom takes delivery of new crab boat one year ahead of schedule",
   "topic": "New crab boat delivery",
   "us": false
+ },
+ "times-square-subway-dispute-shoved": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T02:17:45+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-12T02:17:45+00:00",
+  "headlines": [
+   "Times Square Subway Dispute Ends With a 21-Year-Old Shoved Down the Stairs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:17:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUS1uMmRmTzY1Z1A3cGJxSlRWVEg1MGwwNFJvVzB3cmdhczJaeUx3c1lqOTB4QzZFYlRTU0ZfdjEzTWJfQ2NIUlh4WFcyRzdUT1BvRUtZRW1oaWIxVzdrcF9hM1EzQllBNG5BQjFmZ0s4M3p1eWFDRGtaYUVMSWJqOEs3dEF0WVFKQ25YWjM5Vl9sa2ZGZUh5SFYzY1pOcEQzcEtCTm1LQlJ3My1mWjZLY2swc3JwRzRFaURKS0FnMVA3aHNLbUQya2ljMHgtOFR5V21JMUlR?oc=5",
+   "published": "2026-12-11T22:49:20+00:00",
+   "title": "Times Square Subway Dispute Ends With a 21-Year-Old Shoved Down the Stairs"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUS1uMmRmTzY1Z1A3cGJxSlRWVEg1MGwwNFJvVzB3cmdhczJaeUx3c1lqOTB4QzZFYlRTU0ZfdjEzTWJfQ2NIUlh4WFcyRzdUT1BvRUtZRW1oaWIxVzdrcF9hM1EzQllBNG5BQjFmZ0s4M3p1eWFDRGtaYUVMSWJqOEs3dEF0WVFKQ25YWjM5Vl9sa2ZGZUh5SFYzY1pOcEQzcEtCTm1LQlJ3My1mWjZLY2swc3JwRzRFaURKS0FnMVA3aHNLbUQya2ljMHgtOFR5V21JMUlR?oc=5",
+  "names": [],
+  "one_line": "A Times Square subway dispute ended with a 21-year-old being shoved down the stairs.",
+  "recent": [
+   {
+    "published": "2026-12-11T22:49:20+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Times Square Subway Dispute Ends With a 21-Year-Old Shoved Down the Stairs",
+  "topic": "Times Square subway dispute",
+  "us": true
  },
  "titanic-breaking-news-1912": {
   "alerted": null,
@@ -36997,12 +37051,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 146,
+    "hours": 147,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.8,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 39800
+    "views": 39965
    }
   ]
  },
@@ -37029,12 +37083,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 26,
+    "hours": 27,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 2.7,
+    "ratio": 2.8,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 38297
+    "views": 40513
    }
   ]
  },
@@ -39128,6 +39182,33 @@
   "topic": "Yacht Indratus mission",
   "us": false
  },
+ "yacht-readers-sailing-mishaps": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:17:45+00:00",
+  "headlines": [
+   "Underestimated, overlooked, suddenly serious – listeners share their sailing mishaps"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:17:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmdUY2VldXdlNmNjNjNqT0R3SVpiVlRZbFM5dWkxV1E1TzBYcU1uVmN1eHVyOGx5dDZUTk1VemZuTmtLRHJZNThJMmRxaEFOOHFCelBPUmhwU204cE0zcGU1WEExMUR5X0Jud0JKYUlMYjltT1o4bnUzMWhVMnNpaGlDRDU1ZWg1MUlhY2czMHhiTXktUEp5RmFURldOVzlNU1ZLWWM2WkN1N0VqSEtOaVNOSmV2NE9fbFhHeTJZZG5feTNidHA5VEdBMWRTOXdtbHEtc1NyUQ?oc=5",
+   "published": "2026-12-11T12:52:44+00:00",
+   "title": "Underestimated, overlooked, suddenly serious – listeners share their sailing mishaps"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmdUY2VldXdlNmNjNjNqT0R3SVpiVlRZbFM5dWkxV1E1TzBYcU1uVmN1eHVyOGx5dDZUTk1VemZuTmtLRHJZNThJMmRxaEFOOHFCelBPUmhwU204cE0zcGU1WEExMUR5X0Jud0JKYUlMYjltT1o4bnUzMWhVMnNpaGlDRDU1ZWg1MUlhY2czMHhiTXktUEp5RmFURldOVzlNU1ZLWWM2WkN1N0VqSEtOaVNOSmV2NE9fbFhHeTJZZG5feTNidHA5VEdBMWRTOXdtbHEtc1NyUQ?oc=5",
+  "names": [],
+  "one_line": "Sailors share their unexpected and overlooked sailing mishaps.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "www.yacht.de"
+  ],
+  "title": "Underestimated, overlooked, suddenly serious – listeners share their sailing mishaps",
+  "topic": "Listener sailing mishaps stories",
+  "us": false
+ },
  "yellowjackets-season-4-episode-3": {
   "alerted": null,
   "big_sent": false,
@@ -39241,12 +39322,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 235,
+    "hours": 236,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 3.3,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 38042
+    "views": 38154
    }
   ]
  },
@@ -39271,12 +39352,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 196,
+    "hours": 197,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 2.5,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 96504
+    "views": 97011
    }
   ]
  },
@@ -39317,12 +39398,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 155,
+    "hours": 156,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 84705
+    "views": 84694
    }
   ]
  },
@@ -39351,12 +39432,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 156,
+    "hours": 157,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.6,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 47589
+    "views": 47628
    }
   ]
  },
@@ -39382,12 +39463,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 59,
+    "hours": 60,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 125272
+    "views": 125334
    }
   ]
  },
@@ -39413,30 +39494,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 107,
+    "hours": 108,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 136187
+    "views": 136444
    },
    {
     "channel": "Unreal Zone",
-    "hours": 35,
+    "hours": 36,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 64886
+    "views": 65388
    },
    {
     "channel": "Unreal Zone",
-    "hours": 131,
+    "hours": 132,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 35164
+    "views": 35250
    }
   ]
  },
@@ -39486,21 +39567,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 203,
+    "hours": 204,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 68517
+    "views": 68643
    },
    {
     "channel": "Unreal Zone",
-    "hours": 178,
+    "hours": 179,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 48552
+    "views": 48542
    }
   ]
  },
@@ -39526,12 +39607,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 223,
+    "hours": 224,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.6,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 286335
+    "views": 286747
    }
   ]
  },
@@ -39565,5 +39646,38 @@
     "views": 31791
    }
   ]
+ },
+ "zoox-cofounder-delivery-robot": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:17:45+00:00",
+  "headlines": [
+   "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:17:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTE1mWGdYcFlzeTJLUGlockd3dmwybXBRSXNZTHlLUkl1UGF2R1VBOGRNc0V1Wng5ajBIN1NuWmZqSi1pM2Ftbk9BQnItZmtLaTUta0RGZXQ4TmVTcWppYlNER24yUzkzby1QbDVfTWhKaS1NbF9ROUUzR1dYVEIxYW8zd1pIVGNDWlRhOFV3MGRqY1hKSmhxLTVfQjZhLVdjTWtv?oc=5",
+   "published": "2026-12-12T00:11:21+00:00",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTE1mWGdYcFlzeTJLUGlockd3dmwybXBRSXNZTHlLUkl1UGF2R1VBOGRNc0V1Wng5ajBIN1NuWmZqSi1pM2Ftbk9BQnItZmtLaTUta0RGZXQ4TmVTcWppYlNER24yUzkzby1QbDVfTWhKaS1NbF9ROUUzR1dYVEIxYW8zd1pIVGNDWlRhOFV3MGRqY1hKSmhxLTVfQjZhLVdjTWtv?oc=5",
+  "names": [],
+  "one_line": "The co-founder of Zoox is launching a shape-shifting delivery robot.",
+  "recent": [
+   {
+    "published": "2026-12-12T00:11:21+00:00",
+    "source": "TechCrunch",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "TechCrunch"
+  ],
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "topic": "Shape-shifting delivery robot",
+  "us": true
  }
 }
