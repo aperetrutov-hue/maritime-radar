@@ -15838,6 +15838,41 @@
   "topic": "Highfield Boats and Honda Marine partnership",
   "us": true
  },
+ "highway-33-gustine-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T04:52:29+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-12T04:52:29+00:00",
+  "headlines": [
+   "Head-on crash on Highway 33 claims one life south of Gustine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T04:52:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWh4bnZCRWtMbHYwaEVQR3J6MjJfMUxYQms3VGlNN0piVlNSMVluYmJjWXVEaldYeDZuZWhxYUFHR1JNbEI0b3dWbG1XZGd1V1hxb3pvYnZhSF85anhBd3B4bzRNS2RRX1RHdWRfWmFLV3cwaXJFSll6VE9ycmFPWDlNZk45d3F2c25wQTJUSVZZLWVoQVFVZ181R3JSdnNtUFo0RWdsTnQ?oc=5",
+   "published": "2026-12-12T00:39:56+00:00",
+   "title": "Head-on crash on Highway 33 claims one life south of Gustine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWh4bnZCRWtMbHYwaEVQR3J6MjJfMUxYQms3VGlNN0piVlNSMVluYmJjWXVEaldYeDZuZWhxYUFHR1JNbEI0b3dWbG1XZGd1V1hxb3pvYnZhSF85anhBd3B4bzRNS2RRX1RHdWRfWmFLV3cwaXJFSll6VE9ycmFPWDlNZk45d3F2c25wQTJUSVZZLWVoQVFVZ181R3JSdnNtUFo0RWdsTnQ?oc=5",
+  "names": [],
+  "one_line": "A head-on crash on Highway 33 south of Gustine resulted in one fatality.",
+  "recent": [
+   {
+    "published": "2026-12-12T00:39:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Head-on crash on Highway 33 claims one life south of Gustine",
+  "topic": "Highway 33 fatal crash",
+  "us": true
+ },
  "highway-4-discovery-bay-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19328,21 +19363,23 @@
   "us": false
  },
  "leyte-vessel-grounding-rescue": {
-  "alerted": null,
+  "alerted": "2026-12-12T04:52:29+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T03:15:38+00:00",
+  "brk_at": "2026-12-12T04:52:29+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-12T03:15:38+00:00",
   "headlines": [
-   "345 passengers rescued from grounded vessel in Leyte"
+   "345 passengers rescued from grounded vessel in Leyte",
+   "PCG evacuates 345 passengers after vessel runs aground in Leyte"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T03:15:38+00:00",
+  "last_seen": "2026-12-12T04:52:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOExEakFaQ2o5dGZXMVhTOE1xYnJ5NXIzQ0F3a01DZzhjeE9MaVEzWmZqUUU5Z0F5R3JpdTM2WnZqS21tWGR0bG5CRXpGZHhualdtQkR3U2QwQVBrTjZqZVIyUlA0M3RuZjY5dzBHaFZCQ2Y3MnJzOFRjMzZJMU1TWVA4RTBCVTJHYlJpMHBpWDlNUzVjaGE5cy1UNVRFTDBuRzUtWDZWbGUtMm9xOWJrSWlkYWdlMGtZQ3fSAb8BQVVfeXFMTWhNVUpmTkxQTHFxdWJpVERFQXVhMWN1cTFwRm8taVhJMU9IMFRPYlgzbzdabmNSM005c2ZNa1d2QXFVRkZWTlYxeUZtZ05wR0w5REItSlBRVDZ5ek9WV3VqOWVVYmhmaW9TMHdCUEFMTkNZdENTa3lGOWZJbE9qcGNYeWIzaExqRzBGZVpybmdTWjNIM1dHcldBZzZyTndhWGlNc0hzbTBOVnBiaTBYZGplRzdEeDVualRyUldOWVE?oc=5",
-   "published": "2026-12-12T02:56:03+00:00",
-   "title": "345 passengers rescued from grounded vessel in Leyte"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1lYMzFHckJET3BvVGtlLVFURjNKbHZsY1pieGhKQzA0N041UlR6ZHdiX1lOR0xYVFhrQzVXSVRhUnZrMkFoVVpYR1hTSU1SOC12aDZINnBCQk5JNjdXUEM5SmZ6UkxlZWxOS2o5cHBIWXNEOC1SQ1UxekdqcFVIOE5oVUJHTXhSMWc4UWZxeE5zQ2xqbGtNMjMwMVZScFpqWm1yb1dhbFVFUlBWWXlkWDhIQWtiY1k?oc=5",
+   "published": "2026-12-12T03:29:26+00:00",
+   "title": "PCG evacuates 345 passengers after vessel runs aground in Leyte"
   },
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOExEakFaQ2o5dGZXMVhTOE1xYnJ5NXIzQ0F3a01DZzhjeE9MaVEzWmZqUUU5Z0F5R3JpdTM2WnZqS21tWGR0bG5CRXpGZHhualdtQkR3U2QwQVBrTjZqZVIyUlA0M3RuZjY5dzBHaFZCQ2Y3MnJzOFRjMzZJMU1TWVA4RTBCVTJHYlJpMHBpWDlNUzVjaGE5cy1UNVRFTDBuRzUtWDZWbGUtMm9xOWJrSWlkYWdlMGtZQ3fSAb8BQVVfeXFMTWhNVUpmTkxQTHFxdWJpVERFQXVhMWN1cTFwRm8taVhJMU9IMFRPYlgzbzdabmNSM005c2ZNa1d2QXFVRkZWTlYxeUZtZ05wR0w5REItSlBRVDZ5ek9WV3VqOWVVYmhmaW9TMHdCUEFMTkNZdENTa3lGOWZJbE9qcGNYeWIzaExqRzBGZVpybmdTWjNIM1dHcldBZzZyTndhWGlNc0hzbTBOVnBiaTBYZGplRzdEeDVualRyUldOWVE?oc=5",
   "names": [],
@@ -19352,11 +19389,17 @@
     "published": "2026-12-12T02:56:03+00:00",
     "source": "GMA Network",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T03:29:26+00:00",
+    "source": "ABS-CBN",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "GMA Network"
+   "GMA Network",
+   "ABS-CBN"
   ],
   "title": "345 passengers rescued from grounded vessel in Leyte",
   "topic": "Vessel grounded in Leyte",
@@ -29449,40 +29492,6 @@
   "topic": "Search for missing man in Sabine River",
   "us": true
  },
- "safety4sea-quiz": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-05T04:42:16+00:00",
-  "headlines": [
-   "Ship Happens... Quiz"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T04:42:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdkxjRzNUc1FYZmNCck1WSVpqX2FwNjFoSHlaUVVsTjRBeWJCXzFyT3FFNkRCMnBXV3dkb2d3ZWpqUG9LM1FKV3M5RHllNEFfMGoyc3pxY2htWkJx?oc=5",
-   "published": "2026-12-04T23:12:11+00:00",
-   "title": "Ship Happens... Quiz"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdkxjRzNUc1FYZmNCck1WSVpqX2FwNjFoSHlaUVVsTjRBeWJCXzFyT3FFNkRCMnBXV3dkb2d3ZWpqUG9LM1FKV3M5RHllNEFfMGoyc3pxY2htWkJx?oc=5",
-  "names": [],
-  "one_line": "A maritime safety trivia quiz published by Safety4Sea.",
-  "recent": [
-   {
-    "published": "2026-12-04T23:12:11+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Ship Happens... Quiz",
-  "topic": "Maritime safety quiz",
-  "us": false
- },
  "safford-acid-tanker-crash": {
   "alerted": null,
   "big_sent": false,
@@ -31239,40 +31248,6 @@
   "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
   "topic": "Shipwreck provides windfall in Cuba",
   "us": true
- },
- "shipwrecks-mena-shores": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-05T04:42:16+00:00",
-  "headlines": [
-   "Where the Sea Left Its Ships Along MENA's Shores"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T04:42:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzloUm5lWUE0Nk5LVjdtdFlPbXlvdE1NMHQ3NnNVV05BVUtEbmlhNkZtWEhQQmhPVl9mT2VuNVRDN04zN3B2X0tpZ3VOUi1sWjF4M0owN25hdEpReEI3TWdkUFM4NkJ0eld1bWlUM2h1cUNBZ2czSlhWckpDYnJJdlNaMUdLTU1p?oc=5",
-   "published": "2026-12-05T04:04:50+00:00",
-   "title": "Where the Sea Left Its Ships Along MENA's Shores"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzloUm5lWUE0Nk5LVjdtdFlPbXlvdE1NMHQ3NnNVV05BVUtEbmlhNkZtWEhQQmhPVl9mT2VuNVRDN04zN3B2X0tpZ3VOUi1sWjF4M0owN25hdEpReEI3TWdkUFM4NkJ0eld1bWlUM2h1cUNBZ2czSlhWckpDYnJJdlNaMUdLTU1p?oc=5",
-  "names": [],
-  "one_line": "An article explores shipwrecks left along the shores of the Middle East and North Africa.",
-  "recent": [
-   {
-    "published": "2026-12-05T04:04:50+00:00",
-    "source": "CairoScene",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "CairoScene"
-  ],
-  "title": "Where the Sea Left Its Ships Along MENA's Shores",
-  "topic": "Shipwrecks along MENA shores",
-  "us": false
  },
  "sidi-kerir-oil-terminal-resumes": {
   "alerted": null,

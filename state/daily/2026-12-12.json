@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -14,6 +14,13 @@
    "time": "2026-12-12T04:13:39+00:00",
    "title": "PCG evacuates 345 passengers after ferry runs aground off Leyte",
    "topic": "Ferry Runs Aground off Leyte"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1lYMzFHckJET3BvVGtlLVFURjNKbHZsY1pieGhKQzA0N041UlR6ZHdiX1lOR0xYVFhrQzVXSVRhUnZrMkFoVVpYR1hTSU1SOC12aDZINnBCQk5JNjdXUEM5SmZ6UkxlZWxOS2o5cHBIWXNEOC1SQ1UxekdqcFVIOE5oVUJHTXhSMWc4UWZxeE5zQ2xqbGtNMjMwMVZScFpqWm1yb1dhbFVFUlBWWXlkWDhIQWtiY1k?oc=5",
+   "story": "leyte-vessel-grounding-rescue",
+   "time": "2026-12-12T04:52:29+00:00",
+   "title": "PCG evacuates 345 passengers after vessel runs aground in Leyte",
+   "topic": "Vessel grounded in Leyte"
   }
  ],
  "blocked": [
@@ -691,6 +698,20 @@
    "story": "sea-machines-mfak-autonomy-kit",
    "title": "Sea Machines Unveils MFAK Drop-In Autonomy Kit",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-33-gustine-fatal-crash",
+   "title": "Head-on crash on Highway 33 claims one life south of Gustine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "PCG evacuates 345 passengers after vessel runs aground in Leyte",
+   "us": false
   }
  ],
  "morning_sent": false,
