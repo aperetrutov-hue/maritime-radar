@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -743,6 +743,41 @@
    "story": "merritt-parkway-tanker-bridge-strike",
    "title": "Merritt Parkway Shut Down after Tanker Hits Bridge",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Second interdiction by HNLMS Friesland in the Caribbean Region",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "french-navy-narco-sub",
+   "title": "France intercepts a flagless ship in the Atlantic and seizes 7,021 kilos of cocaine",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Coast Guard Rescues 345 Passengers After Ferry Runs Aground Off Leyte Reef",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "batangas-tourists-rescued-mv-city-of-quezon",
+   "title": "A Korean mother and her 10-year-old son who went missing after swimming and snorkeling off a popular tourist beach in Mabini, Batangas, were rescued by a passenger ship on Saturday morning.\n\nLieutenant Commander Sean Jayner D. Cabral, commander of the Philippine Coast Guard (PCG) Station Batangas, said search and rescue operations were launched at around 8 p.m. on Friday after the victims’ husband and father reported that they had failed to return to their resort in Barangay Ligaya following their swimming and snorkeling activities.\n\nAt around 8 a.m. on Saturday, the crew of MV City of Quezon, operated by Montenegro Shipping Lines, spotted the two Koreans drifting at sea while the vessel was sailing from Anilao to Tingloy.\n\nThe ship’s crew immediately launched a rescue operation, throwing a lifebuoy to the mother and son, who were both wearing life vests when they were pulled from the water.\n\nThe rescued tourists, aged 45 and 10, were brought to Tingloy, where the vessel docked.\n\nThey ",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "french-navy-narco-sub",
+   "title": "7-ton drug bust by the French navy in the Atlantic! Macron on his way to the Antilles",
+   "us": false
   }
  ],
  "morning_sent": false,
