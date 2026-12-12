@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1474,6 +1474,20 @@
    "score": 0,
    "story": "runaway-car-i70-frisco",
    "title": "Runaway car slides across I-70 near Frisco, Colorado",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cozumel-marina-fire-arrest",
+   "title": "Police say man arrested for drug offences connected to Cozumel marina fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nevada-i80-carlin-tunnel-fire",
+   "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire",
    "us": true
   }
  ],

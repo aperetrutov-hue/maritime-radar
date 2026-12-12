@@ -9377,6 +9377,39 @@
    }
   ]
  },
+ "cozumel-marina-fire-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T16:08:47+00:00",
+  "headlines": [
+   "Police say man arrested for drug offences connected to Cozumel marina fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:08:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3NnVVliSXpnUEdROXBqRFZnOUk2QXpNZG1aRkNzQUx6Z0c3c0ZVSFdDaXVPR2g5ME0xVDFkU1NrTW5Yc1FfdFk3eWd5MlU3c1U1UDBzTmQweUtvYnJmUGIzWUEzcklpVUQyRFNlNEFhQ2FNSXpHbU9LX21mZ05BU1MxVUFWcFhQV01jWmx4aHI2R3JiMWZYbldwbWk0VklIZXZzQ3pUSXlJVzd1SXBNWklPeE0?oc=5",
+   "published": "2026-12-12T15:59:44+00:00",
+   "title": "Police say man arrested for drug offences connected to Cozumel marina fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3NnVVliSXpnUEdROXBqRFZnOUk2QXpNZG1aRkNzQUx6Z0c3c0ZVSFdDaXVPR2g5ME0xVDFkU1NrTW5Yc1FfdFk3eWd5MlU3c1U1UDBzTmQweUtvYnJmUGIzWUEzcklpVUQyRFNlNEFhQ2FNSXpHbU9LX21mZ05BU1MxVUFWcFhQV01jWmx4aHI2R3JiMWZYbldwbWk0VklIZXZzQ3pUSXlJVzd1SXBNWklPeE0?oc=5",
+  "names": [],
+  "one_line": "A man has been arrested for drug offenses connected to a marina fire in Cozumel.",
+  "recent": [
+   {
+    "published": "2026-12-12T15:59:44+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Police say man arrested for drug offences connected to Cozumel marina fire",
+  "topic": "Cozumel marina fire arrest",
+  "us": false
+ },
  "cozumel-navy-extortion-video": {
   "alerted": null,
   "big_sent": false,
@@ -23893,6 +23926,41 @@
   ],
   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
   "topic": "Nebraska quarantine unit hantavirus",
+  "us": true
+ },
+ "nevada-i80-carlin-tunnel-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T16:08:47+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-12T16:08:47+00:00",
+  "headlines": [
+   "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T16:08:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHNoU3Q0blFzaFdKWlF5OGRfTzhhQ3RNbm9CM3VfemVQX0tSTGM0UVQwZWNQX2ZiVWtRcHRmb2tMalhQeFRVZDk1bll2YXRmZWd1eVllSnluWlloSGs4UHhwU2s4emxnbDd4ekJOajJhbklSZkNITldjak80NzFRU3hOWjQwa21kOVBsdFRXaC1XMTJIdFRpOTcySUtlZHYwYUdiQ0ROeG0?oc=5",
+   "published": "2026-12-12T14:25:01+00:00",
+   "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHNoU3Q0blFzaFdKWlF5OGRfTzhhQ3RNbm9CM3VfemVQX0tSTGM0UVQwZWNQX2ZiVWtRcHRmb2tMalhQeFRVZDk1bll2YXRmZWd1eVllSnluWlloSGs4UHhwU2s4emxnbDd4ekJOajJhbklSZkNITldjak80NzFRU3hOWjQwa21kOVBsdFRXaC1XMTJIdFRpOTcySUtlZHYwYUdiQ0ROeG0?oc=5",
+  "names": [],
+  "one_line": "Nevada I-80 was closed in both directions following a fire inside the Carlin Tunnel.",
+  "recent": [
+   {
+    "published": "2026-12-12T14:25:01+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Rus Tourism News"
+  ],
+  "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire",
+  "topic": "Nevada I-80 Carlin Tunnel fire",
   "us": true
  },
  "neversoft-caps-rib-industry": {
