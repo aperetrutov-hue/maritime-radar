@@ -3390,24 +3390,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-11T23:52:40+00:00",
+  "brk_at": "2026-12-12T00:21:35+00:00",
   "brk_score": 20,
   "first_seen": "2026-12-11T19:40:36+00:00",
   "headlines": [
    "BREAKING: Fire at Riverside Park gives Bonners Ferry unexpected fireworks display",
-   "Mishap starts fire and sets of fireworks display over Bonners Ferry"
+   "Mishap starts fire and sets of fireworks display over Bonners Ferry",
+   "Mishap starts fire, sets off fireworks display over Bonners Ferry"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T23:52:40+00:00",
+  "last_seen": "2026-12-12T00:21:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGkweUpfVHBOUWNzdHhRNmRxUjhzaENaanUzRkJaVFN0MGEtVXFyb29laHJwd1QyRXpWVGRvSGtxUjA1am84SThoaFdZZVJjX2ZNS2JKRm1sTjgzTU9ydlVwNzJhZmdIbU14NWJGM180SS1jZjVzOWFzalg2WHh6UXFuVHBjUHhUTlhGbDY1eTVuRW13UHNnT3lrMkxWWFlIRzM2clhYR0M1V3MzaEdmMDZYUlhWUUo1?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZF9HVzhQNUh6QlJxT2RKY1FQbC1mX1ZtNVBWTXIzUFdGWEZCeHZFeW9jVVZBNUhEdHZhYmlyRFNlZTRaWnZCcFREdnd1a0xnclZDd0tNczZfRmlsZFVBZjJhNFVNaGJGdkZJRndjX1k1QlZXTjBsYVdaTDZMTXUxTGxnMWVxVGFFS2JyeUZ4aGYtYjN6ZTJUVnVhbXdwTW05U0ZIWWFidFlvZjRkdy1SR2hwc2I?oc=5",
    "published": "2026-12-11T22:20:00+00:00",
-   "title": "Mishap starts fire and sets of fireworks display over Bonners Ferry"
+   "title": "Mishap starts fire, sets off fireworks display over Bonners Ferry"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGkweUpfVHBOUWNzdHhRNmRxUjhzaENaanUzRkJaVFN0MGEtVXFyb29laHJwd1QyRXpWVGRvSGtxUjA1am84SThoaFdZZVJjX2ZNS2JKRm1sTjgzTU9ydlVwNzJhZmdIbU14NWJGM180SS1jZjVzOWFzalg2WHh6UXFuVHBjUHhUTlhGbDY1eTVuRW13UHNnT3lrMkxWWFlIRzM2clhYR0M1V3MzaEdmMDZYUlhWUUo1?oc=5",
   "names": [],
   "one_line": "A mishap started a fire and fireworks display over Bonners Ferry.",
   "recent": [
+   {
+    "published": "2026-12-11T22:20:00+00:00",
+    "source": "Hagadone News Network",
+    "trade": false
+   },
    {
     "published": "2026-12-11T22:20:00+00:00",
     "source": "Hagadone News Network",
@@ -3558,56 +3564,6 @@
   "title": "VESSEL REVIEW | Surfer 341 – Bourbon's new 60-passenger crewboat enters service off Angola",
   "topic": "Bourbon crewboat delivery",
   "us": false
- },
- "box-truck-state-patrol-car-seattle": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T00:21:11+00:00",
-  "brk_score": 20,
-  "eff": -38,
-  "first_seen": "2026-12-04T23:03:44+00:00",
-  "headlines": [
-   "Box Truck Strikes State Patrol Car on Seattle Bridge",
-   "An LAPD Chase of a Maserati Ended in a Crash and a Run on Foot",
-   "Ship Canal Bridge I-5 lanes reopen after WSP sergeant hurt in rear-end crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T00:21:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEpqR3c4c0gtZThPQXd1dmJKSXozV2o1akoyMDJyR25vdlNXR0xkb1NtZE9SMU9FMHNVQ0RGTURIV2N4UkRDRzc2cWNoRk5xOGpfZi1JTlFQbWlyT1RaTUZEbjhnNllXalJUQWZDWm9aRXBuQ0s5NzJwVi1tWUZNZUd4dFVDenNYSUI1R05xTFlOOGRFM044?oc=5",
-   "published": "2026-12-04T23:48:41+00:00",
-   "title": "An LAPD Chase of a Maserati Ended in a Crash and a Run on Foot"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN003LWwyOW1jZFZ4MXQ1eVhheVhTX0VJMGYxaEVFM0F3QlBtRDVtUVI5STRqYnQtU2pBSzUwN2pIei1pQmowMkdBUHUxZDNXRXRSQUViWEFQc2R6MUhSSUUxRjlYUFpON1V4RUxvVVo4SUhySXByVlZCZmZpeTU1QzJ0WVlRb0RrSFYtbFhqUTQ5YlVSdG92ZGcxTXVSbHRXVUY4cW0tbzd2WGJ3RTNCQVQ0UWdXS3U2R2dqNlZHbmVFdHBT?oc=5",
-  "names": [],
-  "one_line": "I-5 lanes on the Ship Canal Bridge reopened after a state patrol sergeant was injured in a rear-end collision.",
-  "recent": [
-   {
-    "published": "2026-12-04T22:54:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T23:48:41+00:00",
-    "source": "MotorBiscuit",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T23:48:36+00:00",
-    "source": "KOMO",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Wisevoter",
-   "MotorBiscuit",
-   "KOMO"
-  ],
-  "title": "Ship Canal Bridge I-5 lanes reopen after WSP sergeant hurt in rear-end crash",
-  "topic": "Box truck state patrol car crash",
-  "us": true
  },
  "bradenton-beach-sailboat-fire": {
   "alerted": null,
@@ -5733,12 +5689,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 178,
+    "hours": 179,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 1.9,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 75125
+    "views": 75212
    }
   ]
  },
@@ -9285,12 +9241,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 171,
+    "hours": 172,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 175103
+    "views": 175206
    }
   ]
  },
@@ -12756,12 +12712,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 25,
+    "hours": 26,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 33.6,
+    "ratio": 34.9,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 34169
+    "views": 35463
    }
   ]
  },
@@ -18429,40 +18385,6 @@
   ],
   "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts",
   "topic": "Dolphin strands in Kittery",
-  "us": true
- },
- "klamath-river-salmon-rebound": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-05T00:21:11+00:00",
-  "headlines": [
-   "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T00:21:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUtTdWh3R3RxRXpMbGhIX01lUDVrUkVuUVp5WTNxYVRhMFNRdzUwaFVDWWc3bC0zdHRyN1JyNEtOeFR2cm5OM0V5TjVvSUtZOUNwU3IyXzlBdjhXOTVlWVhJd3dWNGxkWUxFQ3pGZ0lLS29WZHZsT1ptdEZTNGhhMkNXelgyaFJiUVFKMUxNNlF3aFQ2bXlEWk8wSVpNN2F2WUVEdG1Vc1drVTBRRzlVYXhrWmxFYzZ3U0QyQ3dRVFBhTHdBZUctZUd0cUI3NFQ1NTN6dg?oc=5",
-   "published": "2026-12-04T23:42:53+00:00",
-   "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUtTdWh3R3RxRXpMbGhIX01lUDVrUkVuUVp5WTNxYVRhMFNRdzUwaFVDWWc3bC0zdHRyN1JyNEtOeFR2cm5OM0V5TjVvSUtZOUNwU3IyXzlBdjhXOTVlWVhJd3dWNGxkWUxFQ3pGZ0lLS29WZHZsT1ptdEZTNGhhMkNXelgyaFJiUVFKMUxNNlF3aFQ2bXlEWk8wSVpNN2F2WUVEdG1Vc1drVTBRRzlVYXhrWmxFYzZ3U0QyQ3dRVFBhTHdBZUctZUd0cUI3NFQ1NTN6dg?oc=5",
-  "names": [],
-  "one_line": "A new study shows a significant rebound of native chinook salmon in the Klamath River following the largest dam removal project in US history.",
-  "recent": [
-   {
-    "published": "2026-12-04T23:42:53+00:00",
-    "source": "Facebook",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Facebook"
-  ],
-  "title": "The New York Times. . After the largest dam removal project in American history, the Klamath River is experiencing a significant rebound of native chinook salmon, according to a new study. https://nytimes.visitlink.me/4IIQGY",
-  "topic": "Klamath River salmon rebound",
   "us": true
  },
  "knights-ferry-highway-crash": {
@@ -25611,40 +25533,6 @@
   "topic": "Oosterdam Australia cruise deployment",
   "us": true
  },
- "oosterdam-calls-at-valparaiso": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-05T00:21:11+00:00",
-  "headlines": [
-   "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T00:21:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9KNjc2cUF1M0EwUG9FT2dMcThRcFNwVDk2b09HcHRDaEtIWEZiVXhidUNlNFJUcDhGN3FqaXQ0NGZfRXJyOE10YTJYRzlyS1VSeGZLeHVqbERQSndsdnFlTGU5UWc3UzBtcGh4OEluak9MRW5yNV9feFNNbDJSbVhGY3djR2JHVm9v?oc=5",
-   "published": "2026-12-04T23:52:54+00:00",
-   "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9KNjc2cUF1M0EwUG9FT2dMcThRcFNwVDk2b09HcHRDaEtIWEZiVXhidUNlNFJUcDhGN3FqaXQ0NGZfRXJyOE10YTJYRzlyS1VSeGZLeHVqbERQSndsdnFlTGU5UWc3UzBtcGh4OEluak9MRW5yNV9feFNNbDJSbVhGY3djR2JHVm9v?oc=5",
-  "names": [],
-  "one_line": "Valparaiso opens Berth 8 to accommodate the 285-meter cruise ship Oosterdam.",
-  "recent": [
-   {
-    "published": "2026-12-04T23:52:54+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Valparaíso Opens Berth 8 to the 285-Meter Oosterdam",
-  "topic": "Oosterdam calls at Valparaiso",
-  "us": false
- },
  "orca-ai-gps-spoofing-report": {
   "alerted": null,
   "big_sent": false,
@@ -26226,32 +26114,27 @@
   "eff": 30,
   "first_seen": "2026-12-10T12:48:06+00:00",
   "headlines": [
-   "Intermodal: El Niño clouds Panama Canal shipping outlook for 2027",
    "Panama Canal lowers the draft limit for its largest ships to 49 feet from 27 December after a record-dry November",
    "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
    "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
    "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
-   "El Niño Puts Global Shipping at Risk Through 2027"
+   "El Niño Puts Global Shipping at Risk Through 2027",
+   "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T12:15:16+00:00",
+  "last_seen": "2026-12-12T00:21:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdFFLcXZFWmw0MUZzNl95WEp4b1FLSzc3dlk5TGJlTU1nd3U1RDBCRG0wOFhGZTBjZEY1XzBZNTRObUl2b25IaGpQQ1VOTVg0SHpfRkhYTjhXRXlFeUhJdzJodGp1X1pVdE9KZXk0Uk5KLTJ1TG5fRXRWZXYyeXREQWlqZHFha1o1?oc=5",
-   "published": "2026-12-11T11:57:11+00:00",
-   "title": "El Niño Puts Global Shipping at Risk Through 2027"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sMG9IRXg2MmwzMzdZYTU3aW5DUndxNHRZdU1DNVVvS0F1bHNqUFF6dy1rN2w1eHN3YUJFMVc3c25YaWxCdDhoSVMzaHU2bjNBdGk0Vjh4N3N1bWhjWkJkYVQ4aDhKcXMz?oc=5",
+   "published": "2026-12-11T13:26:56+00:00",
+   "title": "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
   "names": [],
   "one_line": "A record-breaking El Nino threatens global shipping disruptions and higher freight costs into 2027.",
   "recent": [
    {
-    "published": "2026-12-11T05:10:17+00:00",
-    "source": "Ships & Ports",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T11:57:11+00:00",
-    "source": "Global Trade Magazine",
+    "published": "2026-12-11T13:26:56+00:00",
+    "source": "Puente de Mando",
     "trade": false
    }
   ],
@@ -26261,7 +26144,8 @@
    "Smart Water Magazine",
    "gCaptain",
    "Ships & Ports",
-   "Global Trade Magazine"
+   "Global Trade Magazine",
+   "Puente de Mando"
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
@@ -32679,12 +32563,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 97,
+    "hours": 98,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.6,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 126976
+    "views": 127392
    }
   ]
  },
@@ -36943,12 +36827,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 144,
+    "hours": 145,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 2.8,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 39508
+    "views": 39651
    }
   ]
  },
@@ -36975,12 +36859,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 24,
+    "hours": 25,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 2.5,
+    "ratio": 2.6,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 35196
+    "views": 36742
    }
   ]
  },
@@ -39187,12 +39071,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 233,
+    "hours": 234,
     "id": "wK_EzQSkhfQ",
     "published": "2026-12-02T05:30:34+00:00",
     "ratio": 3.3,
     "title": "The Insane Logistics Behind Chinese Ports",
-    "views": 37770
+    "views": 37932
    }
   ]
  },
@@ -39217,12 +39101,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 194,
+    "hours": 195,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 2.5,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 95756
+    "views": 96090
    }
   ]
  },
@@ -39263,12 +39147,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 153,
+    "hours": 154,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 84665
+    "views": 84681
    }
   ]
  },
@@ -39297,12 +39181,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 154,
+    "hours": 155,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.6,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 47479
+    "views": 47541
    }
   ]
  },
@@ -39328,12 +39212,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 57,
+    "hours": 58,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 124692
+    "views": 125178
    }
   ]
  },
@@ -39359,25 +39243,25 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 105,
+    "hours": 106,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 135378
+    "views": 135829
    },
    {
     "channel": "Unreal Zone",
-    "hours": 33,
+    "hours": 34,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 63886
+    "views": 64417
    },
    {
     "channel": "Unreal Zone",
-    "hours": 129,
+    "hours": 130,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
@@ -39432,21 +39316,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 201,
+    "hours": 202,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 68350
+    "views": 68469
    },
    {
     "channel": "Unreal Zone",
-    "hours": 176,
+    "hours": 177,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 48552
+    "views": 48542
    }
   ]
  },
@@ -39472,12 +39356,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 221,
+    "hours": 222,
     "id": "3ef5lP1uKfM",
     "published": "2026-12-02T17:29:52+00:00",
     "ratio": 4.6,
     "title": "Why Costco and Walmart Started Running Their Own Ships?",
-    "views": 285762
+    "views": 286076
    }
   ]
  },

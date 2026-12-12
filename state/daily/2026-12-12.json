@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,20 @@
    "score": 5,
    "story": "new-orleans-krewe-of-krampus",
    "title": "New Orleans Hosts 10th Annual Krewe of Krampus Parade in Bywater",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bonners-ferry-park-fire",
+   "title": "Mishap starts fire, sets off fireworks display over Bonners Ferry",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "panama-canal-el-nino-2027",
+   "title": "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation",
    "us": true
   }
  ],
