@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -49,6 +49,11 @@
    "conf": 85,
    "reason": "Geopolitical maritime territorial dispute and tensions in the South China Sea",
    "title": "From Barrier to Collision: Three years of covering tensions at Scarborough Shoal"
+  },
+  {
+   "conf": 100,
+   "reason": "A commercial tanker was shot at in the Gulf of Aden, directly connecting to Middle East armed conflict and maritime security threats.",
+   "title": "Tanker shot at in Gulf of Aden, Eisenkot congratulated, and other Mideast news"
   }
  ],
  "items": [
@@ -541,6 +546,34 @@
    "story": "rancho-cordova-depot-fire",
    "title": "Fire Destroys Historic Southern Pacific Depot in Rancho Cordova",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-equinox-antarctica",
+   "title": "Celebrity Equinox’s Antarctica Cruises Start Jan. 2",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-cruise-pollution-settlement",
+   "title": "DOJ and EPA Penalize Carnival Corporation $10,100,000 for  Repeated and Systemic Poisoning U.S. Waters, Shorelines and Ports Spanning Nearly a Decade Despite Prior Criminal Convictions",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cochlear-implant-proposal-story",
+   "title": "He wanted the first thing he heard through his cochlear implant to be her saying ‘yes’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "345 passengers rescued from grounded vessel in Leyte",
+   "us": false
   }
  ],
  "morning_sent": false,
