@@ -10269,42 +10269,6 @@
   "topic": "Ancient iron cargo discovery",
   "us": false
  },
- "danube-cargo-tanker-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T02:36:31+00:00",
-  "brk_score": 45,
-  "eff": -12,
-  "first_seen": "2026-12-05T02:36:31+00:00",
-  "headlines": [
-   "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T02:36:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazg5SjdTTkg5X2pmNG1lVms4NkJJSXVzc2JfTXpyOHo5b01QTTQzc2NPclNmLVotQTIyUHNncUpBUTE2YmtwRnFGN19wdVVRa19tV2plckZ3ZnJMbDZ0VUZDeS02cmZSbU8tT3dMNktRUGF2RnRoQ203LWlDMmw0ck5QUlh5NFB0aEtaY2J3Q01KeHhfcWhjaENTRVVnU0sxMkt0ZVdvMUgtZ3pHTUdmWXhGZDV3X2VBc3E3NQ?oc=5",
-   "published": "2026-12-04T17:55:22+00:00",
-   "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazg5SjdTTkg5X2pmNG1lVms4NkJJSXVzc2JfTXpyOHo5b01QTTQzc2NPclNmLVotQTIyUHNncUpBUTE2YmtwRnFGN19wdVVRa19tV2plckZ3ZnJMbDZ0VUZDeS02cmZSbU8tT3dMNktRUGF2RnRoQ203LWlDMmw0ck5QUlh5NFB0aEtaY2J3Q01KeHhfcWhjaENTRVVnU0sxMkt0ZVdvMUgtZ3pHTUdmWXhGZDV3X2VBc3E3NQ?oc=5",
-  "names": [],
-  "one_line": "A collision between a cargo ship and a tanker on the Danube leaves hull damage.",
-  "recent": [
-   {
-    "published": "2026-12-04T17:55:22+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Data Portuaria"
-  ],
-  "title": "Collision Between Cargo Ship and Tanker on the Danube Leaves Hull Damaged",
-  "topic": "Danube cargo tanker collision",
-  "us": false
- },
  "dave-pettigrew-christmas-concert": {
   "alerted": null,
   "big_sent": false,
@@ -12089,40 +12053,6 @@
   "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars",
   "topic": "Electric mooring boat delivered to France",
   "us": false
- },
- "emmy-winning-actress-dui": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-05T02:36:31+00:00",
-  "headlines": [
-   "Emmy-Winning Actress Arrested for DUI"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T02:36:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME5nUmNuWmdsMGppVER0Q2tvOFIyTkNZaWZ5bWZ0TklXbmVjVk9hX0R3MEFUYnBmNThyWm51aEoxOVNsNUt6U2F0UXoxTEpfV1RlekdlWjZtUFB4RnU2T01jQ3U2ZS0xckkzcnpsSl9xS2ZSM1FrR2Z4NURQWEJBbWxnbXJTRmxldnRtUFRkR2U5ZE5TNGtXeDBpTWlxNE0?oc=5",
-   "published": "2026-12-04T22:45:31+00:00",
-   "title": "Emmy-Winning Actress Arrested for DUI"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME5nUmNuWmdsMGppVER0Q2tvOFIyTkNZaWZ5bWZ0TklXbmVjVk9hX0R3MEFUYnBmNThyWm51aEoxOVNsNUt6U2F0UXoxTEpfV1RlekdlWjZtUFB4RnU2T01jQ3U2ZS0xckkzcnpsSl9xS2ZSM1FrR2Z4NURQWEJBbWxnbXJTRmxldnRtUFRkR2U5ZE5TNGtXeDBpTWlxNE0?oc=5",
-  "names": [],
-  "one_line": "An Emmy-winning actress was arrested for driving under the influence.",
-  "recent": [
-   {
-    "published": "2026-12-04T22:45:31+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Emmy-Winning Actress Arrested for DUI",
-  "topic": "Emmy-winning actress arrested",
-  "us": true
  },
  "enniskillen-portora-head-of-shannon": {
   "alerted": null,
@@ -17021,40 +16951,6 @@
   "topic": "Wanted robbery suspect arrested",
   "us": false
  },
- "imo-bravery-award-2024": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-05T02:36:31+00:00",
-  "headlines": [
-   "Tanker and tugboat crews receive 2024 IMO Bravery Award"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T02:36:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVC1XYklLRDQzZUZ6a0RsWHZidUh4MGNsY2VZVUVST0dJM0JMU3NGcmZJT1NUOXN6TFRCZkQ2NzJwYlFEekJXZEZXVTQxSnF4UGFrYWwybUU0dVhudldlVmpfWXhyenFkdUE2cGFGQmoyLXhETWs1R1U0OWVJRmVxSHZwVjV5bDhhLS1SMGwxczdIbG4xVVd5dUt5Yw?oc=5",
-   "published": "2026-12-05T02:03:31+00:00",
-   "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVC1XYklLRDQzZUZ6a0RsWHZidUh4MGNsY2VZVUVST0dJM0JMU3NGcmZJT1NUOXN6TFRCZkQ2NzJwYlFEekJXZEZXVTQxSnF4UGFrYWwybUU0dVhudldlVmpfWXhyenFkdUE2cGFGQmoyLXhETWs1R1U0OWVJRmVxSHZwVjV5bDhhLS1SMGwxczdIbG4xVVd5dUt5Yw?oc=5",
-  "names": [],
-  "one_line": "Tanker and tugboat crews receive the 2024 IMO Bravery Award for maritime rescue efforts.",
-  "recent": [
-   {
-    "published": "2026-12-05T02:03:31+00:00",
-    "source": "India Shipping News",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "India Shipping News"
-  ],
-  "title": "Tanker and tugboat crews receive 2024 IMO Bravery Award",
-  "topic": "IMO Bravery Award",
-  "us": false
- },
  "india-us-lpg-imports-growth": {
   "alerted": null,
   "big_sent": false,
@@ -20222,6 +20118,33 @@
   "topic": "Manatee County boat mangrove crash",
   "us": true
  },
+ "manchester-airport-plane-wing-strike": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:46:37+00:00",
+  "headlines": [
+   "Plane narrowly avoids wing strike at Manchester airport"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:46:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1lRUXNRZDBPTm1CdHJUMFN6YUp0UDhLZll3NEs3ME9DVllxZkN6LXZUcHUyOWhSdU92dVI4R09hcjZrNWthci0wQjBPMlhOeVVMUWFYUlBWb2dfWW41dGNNWEhIYWVwd3RSYWhzX1RTZ2VDX2xjUkl1T2FFZi1qaUZZRlgwWlpUYTlwNHJ6QmNFVVJiQlZaaGhDREFhYUhvX2ZBX194QWZPSjl1N3VSN1ZGQzNSX0xEYzhYRTFB?oc=5",
+   "published": "2026-12-11T14:22:40+00:00",
+   "title": "Plane narrowly avoids wing strike at Manchester airport"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1lRUXNRZDBPTm1CdHJUMFN6YUp0UDhLZll3NEs3ME9DVllxZkN6LXZUcHUyOWhSdU92dVI4R09hcjZrNWthci0wQjBPMlhOeVVMUWFYUlBWb2dfWW41dGNNWEhIYWVwd3RSYWhzX1RTZ2VDX2xjUkl1T2FFZi1qaUZZRlgwWlpUYTlwNHJ6QmNFVVJiQlZaaGhDREFhYUhvX2ZBX194QWZPSjl1N3VSN1ZGQzNSX0xEYzhYRTFB?oc=5",
+  "names": [],
+  "one_line": "An airplane narrowly avoids a wing strike at Manchester airport.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Plane narrowly avoids wing strike at Manchester airport",
+  "topic": "Manchester airport plane near wing strike",
+  "us": false
+ },
  "manly-ferry-graveyard": {
   "alerted": null,
   "big_sent": false,
@@ -20677,32 +20600,28 @@
   "brk_score": 55,
   "first_seen": "2026-12-11T09:19:39+00:00",
   "headlines": [
-   "MATSYA 6000: India's deep-sea submersible reaches 503 metres in Bay of Bengal trials",
    "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials",
    "India's Samudrayaan aces first uncrewed open-ocean trial with dive into Bay of Bengal",
    "India's scientific submersible Matsya6000 completes ocean trials",
    "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
-   "Jammu-born Navy veteran helps test India’s deep-ocean submersible"
+   "Jammu-born Navy veteran helps test India’s deep-ocean submersible",
+   "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal"
   ],
   "hot": null,
-  "last_seen": "2026-12-11T22:44:52+00:00",
+  "last_seen": "2026-12-12T02:46:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFVaaVRhNTljYlJUU0g2TzdyRHhjckx1SUxZcEpzUS1kekQ3ckJ4d3BSZ3dpSlVweVRaSkQwMjJ5UXZCblpiZEVXZEpyWHNrRTg0bWI0QThsOEd3ZDc0dHJJU2dUanJjZTlqLXRWU1BZT01HQTYyX2FsbkctZTJlMVZwb0RfX2h3SURUc00ydW9KRkU5UW1HcjBzTGjSAaABQVVfeXFMTXR3NG85YzF3OHlBbFpwRS1pSkl2Zk05RW1HNjUxYlZpTURSbWpaYU9zaHY4OE5KU2psYmVwLUlsNDV5ckNXNjI1Nzdacm1UUVpHSWpYb3VwQXFWTlE1ZnJoUGNzVUNfamJQTTVRMlV0MEYyUGpqQXVnWVljMEpGM1ptRmc5VlgxdHZHbXIxb3VteWVBeG1oUUJYbWdOQVRNdw?oc=5",
-   "published": "2026-12-11T22:30:54+00:00",
-   "title": "Jammu-born Navy veteran helps test India’s deep-ocean submersible"
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzU5TE9YSnl4RnZ4WTU3YW9CalBrRDVhdHhXa2FReTd6SmdpZnRzQjNIamZXSXlqcnpLeFJIbGhzaW43V3dsenFBNW11SU1LTE1ZWnlkMnR4V18tZ0I4Rkd5ZFZOekE1akZSZUdRZFp5cEVscjFUYkRKc1VrSjVxN3NWaXZnZlMzaHFuME50NkQxUENLUHBRVjd4UnB3eWx4Z0tka3A5OHUtSGt3OGdEVVRUTHpQWngyYW9CSTY0WjlqMnNIcHNiWl94cEVTenB2bVYyRGoxYVhsbWc1Z1B3QW5RYmZaQQ?oc=5",
+   "published": "2026-12-12T02:33:00+00:00",
+   "title": "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
    "Matsya6000",
-   "Samudrayaan"
+   "Samudrayaan",
+   "Matsya-6000"
   ],
   "one_line": "India's deep-sea submersible Matsya6000 reached 503 metres in recent trials.",
   "recent": [
-   {
-    "published": "2026-12-11T11:13:48+00:00",
-    "source": "Moneycontrol.com",
-    "trade": false
-   },
    {
     "published": "2026-12-11T16:14:11+00:00",
     "source": "The Tribune",
@@ -20711,6 +20630,11 @@
    {
     "published": "2026-12-11T22:30:54+00:00",
     "source": "Daily Excelsior",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T02:33:00+00:00",
+    "source": "News On AIR",
     "trade": false
    }
   ],
@@ -20725,7 +20649,8 @@
    "India Today",
    "Moneycontrol.com",
    "The Tribune",
-   "Daily Excelsior"
+   "Daily Excelsior",
+   "News On AIR"
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
@@ -22005,20 +21930,20 @@
   "eff": 95,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Coast Guard Convenes Marine Board of Investigation into the Allision Between the Tank Vess",
    "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
    "Coast Guard provides update on American Heritage wreckage removal",
    "USCG Details Removal Plan for River Cruise Ship American Heritage",
    "American Heritage cruise ship to be removed from Mississippi River in sections, completed by mid-February",
-   "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash"
+   "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash",
+   "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-12T01:29:24+00:00",
+  "last_seen": "2026-12-12T02:46:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY3ZHSkFmaGc4RVN6U3lDZU83VXIwUm9jQkxiQU9RYkVucHBiVmJOR01aSzJ6U0gyRTdEZGhiMHBGY3pyQlh5QjltQnljWG94Z1RjMzFtUExLMk93TWt5QUdhNjIwZ01jTnV0aEtyaEhhQUNVRVNqRUJFRm1HSUQxd2FoSHBWcXA1MkVTejlSMlI3dTlLdDExbGdaUVJDZG9CUmxCYXJzN1JxdzdsWWxId05vSWk5X1UxRWVFeWlfT0ZUcGQ0ZGpUSm5RcVkxVkd2NWlXdmZXTjZldk0teWswLUJDcmVjMzlPcGd2X20xNXYzcEFTZkNhdFpBdWhicUZWLWp1bzJDZHNEbkVp?oc=5",
-   "published": "2026-12-12T01:20:42+00:00",
-   "title": "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEU3dEJpaUJIZ091elVXWmZRUmNPbDhtWkotMTdjbFFMcUdtUHZ4Q05MNlM0eUFVSmlCWk9HWUNBVW5yT0xuM0F2YTZJMGZLeDR1VlFuRzdkWEhucnlIdDd4b2haMjZNX01rYXFqc2dwMlNSUVloRm4zWE12QVpyM2hTT2Y4eXF1b0ZnQk5vZ3VnM3hhaGxMSkZuXzRpclVZZmNWTThPV0g3T2VJREl2UG0wYUI?oc=5",
+   "published": "2026-12-12T02:34:18+00:00",
+   "title": "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22056,6 +21981,11 @@
    {
     "published": "2026-12-12T01:20:42+00:00",
     "source": "wwltv.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T02:34:18+00:00",
+    "source": "cbs19.tv",
     "trade": false
    }
   ],
@@ -22099,7 +22029,8 @@
    "Baird Maritime",
    "cwibc.co.id",
    "United States Coast Guard News (.mil)",
-   "KPLC 7 News"
+   "KPLC 7 News",
+   "cbs19.tv"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -25591,6 +25522,39 @@
   "topic": "Shooting outside Ohio school",
   "us": true
  },
+ "oiled-birds-monterey-bodega-bay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:46:37+00:00",
+  "headlines": [
+   "More than 300 Oiled Birds Recovered from Monterey to Bodega Bay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:46:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWpMZjkwWFRXN04yaldWamViMGRDUFpQLWZwX3VCeTlheEhwa0Z4UnF2ZVl3N0FFM2huVzRTbFhtemdLTE5ubzF3SVZBLW5RNjgxRml6MTFIb0I4VFZ1QzlHZHczVWtickEybUZycWZ0ZVdKOGhmaDNVNElIOVQxVU9ESlRFLWE2TXFZc09iOF9FX0IwVTE5TA?oc=5",
+   "published": "2026-12-11T18:07:32+00:00",
+   "title": "More than 300 Oiled Birds Recovered from Monterey to Bodega Bay"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWpMZjkwWFRXN04yaldWamViMGRDUFpQLWZwX3VCeTlheEhwa0Z4UnF2ZVl3N0FFM2huVzRTbFhtemdLTE5ubzF3SVZBLW5RNjgxRml6MTFIb0I4VFZ1QzlHZHczVWtickEybUZycWZ0ZVdKOGhmaDNVNElIOVQxVU9ESlRFLWE2TXFZc09iOF9FX0IwVTE5TA?oc=5",
+  "names": [],
+  "one_line": "More than 300 oiled birds are recovered from Monterey to Bodega Bay.",
+  "recent": [
+   {
+    "published": "2026-12-11T18:07:32+00:00",
+    "source": "UC Davis",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "UC Davis"
+  ],
+  "title": "More than 300 Oiled Birds Recovered from Monterey to Bodega Bay",
+  "topic": "Oiled birds recovered along California coast",
+  "us": true
+ },
  "okay-madam-production-briefing": {
   "alerted": null,
   "big_sent": false,
@@ -25812,40 +25776,6 @@
   ],
   "title": "Orca AI: GPS spoofing affected 53% of monitored vessels in 2026",
   "topic": "GPS spoofing on commercial vessels",
-  "us": false
- },
- "orcas-behavior-documentary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-05T02:36:31+00:00",
-  "headlines": [
-   "Orcas' complex world of grieving mothers, playful pods"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T02:36:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDh6N01BNXZtV2l3VWI0TG9nWnBjWWZWNGFWZjFjRzlENl9DS2pwV2VCcjJXcTNlVnVzbW5YdkoyYjJUZGExZHFaWUtvUU5KdGplVE1Hb0VhQ0RVVEkxLVdYNlBEYjRLaTlIeEFzSXFCU3lzNXdwMUZjQ19vbTljblpLaWZERzd5SlUtZ0Zn?oc=5",
-   "published": "2026-12-05T00:10:30+00:00",
-   "title": "Orcas' complex world of grieving mothers, playful pods"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDh6N01BNXZtV2l3VWI0TG9nWnBjWWZWNGFWZjFjRzlENl9DS2pwV2VCcjJXcTNlVnVzbW5YdkoyYjJUZGExZHFaWUtvUU5KdGplVE1Hb0VhQ0RVVEkxLVdYNlBEYjRLaTlIeEFzSXFCU3lzNXdwMUZjQ19vbTljblpLaWZERzd5SlUtZ0Zn?oc=5",
-  "names": [],
-  "one_line": "A report explores the complex social lives and grieving behaviors of wild orcas.",
-  "recent": [
-   {
-    "published": "2026-12-05T00:10:30+00:00",
-    "source": "DW.com",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "DW.com"
-  ],
-  "title": "Orcas' complex world of grieving mothers, playful pods",
-  "topic": "Orcas complex world",
   "us": false
  },
  "orcas-island-lighted-boat-parade": {
@@ -26397,60 +26327,6 @@
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
-  "us": true
- },
- "panama-canal-neopanamax-draft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -12,
-  "first_seen": "2026-12-03T11:26:17+00:00",
-  "headlines": [
-   "Driest November on record forces Panama Canal to backtrack",
-   "Panama Canal to Set Maximum Draft of 49 Feet Following Driest November on Record",
-   "Panama Canal to Cut Neopanamax Draft Limit Later This Month Amid Low Rainfall",
-   "Panama Canal Cuts Draught Limits After Record-Dry November",
-   "Panama Canal Reduces Maximum Draft to 14.94 Meters Starting December 27",
-   "Panama Canal Lowers Neopanamax Draft Limit to 49 Feet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T02:36:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSUo1V2cxSWlxZzVNbkNneE5CV1lpMm8wcDVJWGM0Z0V1Z2lDSDBXZjVkYWNLYW4wR0tPdUd2TkNxYlZBcXNoWk9LdGkzb2U1NnBhUmgzNmxWM0RTTmxHWlJhWko2Z3ZoZXc3bHZTbW90VHljQ21xczZoSmxsejRzV18ySnhLUTk3Unc?oc=5",
-   "published": "2026-12-04T23:14:00+00:00",
-   "title": "Panama Canal Lowers Neopanamax Draft Limit to 49 Feet"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNXTFBNUVdxUlRRZkVVVnY1U0tiUG0xZTRiT0pRVVNKRkZHUjE2U0ZwZU5MWHBLejVhM3gydWZmb1RNTXdRZzI4QnloaWItS2E3SVZxQjhMaGNyLVBkS2dqekhSMFAwNHNvUVB0X3Z5MXFMNmtkQUh3TUxhdzFoa3ZPU05JSUlCZms2WFg5UFdTOG5CUWlkbzlQcw?oc=5",
-  "names": [],
-  "one_line": "The Panama Canal sets a 49-foot draft limit following record-low rainfall.",
-  "recent": [
-   {
-    "published": "2026-12-04T21:50:19+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
-    "published": "2026-12-04T23:14:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Container News",
-   "Container Management",
-   "Quantum Commodity Intelligence",
-   "ship.energy",
-   "ICIS",
-   "Portnews",
-   "Splash247",
-   "Data Portuaria",
-   "Ship & Bunker",
-   "IndexBox",
-   "Wisevoter"
-  ],
-  "title": "Panama Canal sets 49-foot draft limit following record-low rainfall",
-  "topic": "Panama Canal draft limit",
   "us": true
  },
  "panama-canal-terminals-bids": {
@@ -28454,6 +28330,41 @@
   "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham",
   "topic": "Rainham industrial vehicles fire",
   "us": false
+ },
+ "rancho-cordova-depot-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T02:46:37+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-12T02:46:37+00:00",
+  "headlines": [
+   "Fire Destroys Historic Southern Pacific Depot in Rancho Cordova"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:46:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93RklJU25URmpLRjE1NFA4QXhMWWdGWGJTR2JWaEUwVFhPS0Jvc1ktdGtmS0RQbkhMOGpzdW5JUDRhWjIyQnJjbnV0Sjd3SVRKUzR3N3Itam5Xc1ZFSTh5S3BfcWZfOHJvZ3c?oc=5",
+   "published": "2026-12-12T02:28:07+00:00",
+   "title": "Fire Destroys Historic Southern Pacific Depot in Rancho Cordova"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93RklJU25URmpLRjE1NFA4QXhMWWdGWGJTR2JWaEUwVFhPS0Jvc1ktdGtmS0RQbkhMOGpzdW5JUDRhWjIyQnJjbnV0Sjd3SVRKUzR3N3Itam5Xc1ZFSTh5S3BfcWZfOHJvZ3c?oc=5",
+  "names": [],
+  "one_line": "A fire destroys the historic Southern Pacific Depot in Rancho Cordova.",
+  "recent": [
+   {
+    "published": "2026-12-12T02:28:07+00:00",
+    "source": "bsinews.id",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "bsinews.id"
+  ],
+  "title": "Fire Destroys Historic Southern Pacific Depot in Rancho Cordova",
+  "topic": "Historic Southern Pacific Depot fire",
+  "us": true
  },
  "ransomware-attacks-shipping-ports-surge": {
   "alerted": null,
@@ -33368,6 +33279,39 @@
   "title": "Billionaires Bring Superyacht Fleet to St. Barts for New Year's, With Rentals Reaching $3 Million a Week",
   "topic": "Superyachts in St Barts",
   "us": false
+ },
+ "suspect-shooting-lawyer-statement": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T02:46:37+00:00",
+  "headlines": [
+   "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T02:46:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcktFV2pZX293Q3J2eDdYZmNPTFJNSC1SRlU2S1BSd2h3V2JORDh0cHpZeThscHRQYjR6Zjg4WUx2WVpTa2dsbXkwS1BZMVFTSFA2aUNHLUlBa1VuOXlKZzNWWVF0ZWx3RTVJT0tuY3FCc1g0UEpnbk9MQUlzaFFubUtWRzFGRmpGZGtmMFlXYjhrQUHSAacBQVVfeXFMT2Rtdi0tRTA0YjNiVndTM3lsRENHdHU2VlFubjhHODFrMmw3dE5KMEU2Q3BQZk8yYWE0NVNRWEpTLWdDSFBqQkd2UW5pZnpsRzd2NGowZFV0NFB5R3N1ZG1mYW1mOFFIMWpmRllmVXBpZVJ1TVJFOU1jUm1fbFhkaEhOajBvTE5rMDd6TFZPNWNRQ1lhZjdJN1ZCc0UwNjJMTEozOG1pVk0?oc=5",
+   "published": "2026-12-12T02:05:00+00:00",
+   "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcktFV2pZX293Q3J2eDdYZmNPTFJNSC1SRlU2S1BSd2h3V2JORDh0cHpZeThscHRQYjR6Zjg4WUx2WVpTa2dsbXkwS1BZMVFTSFA2aUNHLUlBa1VuOXlKZzNWWVF0ZWx3RTVJT0tuY3FCc1g0UEpnbk9MQUlzaFFubUtWRzFGRmpGZGtmMFlXYjhrQUHSAacBQVVfeXFMT2Rtdi0tRTA0YjNiVndTM3lsRENHdHU2VlFubjhHODFrMmw3dE5KMEU2Q3BQZk8yYWE0NVNRWEpTLWdDSFBqQkd2UW5pZnpsRzd2NGowZFV0NFB5R3N1ZG1mYW1mOFFIMWpmRllmVXBpZVJ1TVJFOU1jUm1fbFhkaEhOajBvTE5rMDd6TFZPNWNRQ1lhZjdJN1ZCc0UwNjJMTEozOG1pVk0?oc=5",
+  "names": [],
+  "one_line": "A lawyer states that a suspect in a shooting incident previously took concerns to police.",
+  "recent": [
+   {
+    "published": "2026-12-12T02:05:00+00:00",
+    "source": "Boston 25 News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Boston 25 News"
+  ],
+  "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says",
+  "topic": "Shooting suspect police concerns lawyer statement",
+  "us": true
  },
  "swedish-club-rescue-boat-drill-injuries": {
   "alerted": null,

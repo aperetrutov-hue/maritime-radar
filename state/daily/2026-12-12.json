@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -499,6 +499,48 @@
    "story": "brazil-fishing-ship-sinks",
    "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "manchester-airport-plane-wing-strike",
+   "title": "Plane narrowly avoids wing strike at Manchester airport",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "suspect-shooting-lawyer-statement",
+   "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oiled-birds-monterey-bodega-bay",
+   "title": "More than 300 Oiled Birds Recovered from Monterey to Bodega Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "rancho-cordova-depot-fire",
+   "title": "Fire Destroys Historic Southern Pacific Depot in Rancho Cordova",
+   "us": true
   }
  ],
  "morning_sent": false,
