@@ -7850,44 +7850,6 @@
   "topic": "Coast Guard cruise ship medevac",
   "us": true
  },
- "coast-guard-medevac-msc-opera": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-04T17:24:58+00:00",
-  "brk_score": 30,
-  "eff": -35,
-  "first_seen": "2026-12-04T17:24:58+00:00",
-  "headlines": [
-   "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico",
-   "Coast Guard airlifts 73-year-old from MSC Opera off Puerto Rico"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T07:06:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFVaWWF6N2lvTzdGSkZicmd6TUpfYVJjSFl4SEo1bllSM0xRTVNZQ0hEMEJOWHFlY1hRVmkwdUFlOTNiY0thOW1ZYzVWV2ljRDZWYUE4MTRhS3QxNGpvUHNzMUpuUXdKSWN5VTBsNGp4MVR0eGx5RHJ2c1Bmb2lEQkFnUmE2aWVGTGtUV1JEb0hqTzFaQldxbE92ZDcwQQ?oc=5",
-   "published": "2026-12-05T07:06:04+00:00",
-   "title": "Coast Guard airlifts 73-year-old from MSC Opera off Puerto Rico"
-  },
-  "link": "https://www.cruisehive.com/coast-guard-airlifts-73-year-old-passenger-from-msc-opera-off-puerto-rico/227267",
-  "names": [],
-  "one_line": "The U.S. Coast Guard airlifted a 73-year-old cruise passenger suffering from abdominal pain off Puerto Rico.",
-  "recent": [
-   {
-    "published": "2026-12-05T07:06:04+00:00",
-    "source": "piratesandprincesses.net",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Hive",
-   "piratesandprincesses.net"
-  ],
-  "title": "Coast Guard Airlifts 73-Year-Old Passenger From MSC Opera Off Puerto Rico",
-  "topic": "Coast Guard medical evacuation from MSC Opera",
-  "us": true
- },
  "coast-guard-medevac-resilient-lady": {
   "alerted": "2026-12-08T23:30:49+00:00",
   "big_sent": false,
@@ -12205,28 +12167,30 @@
   "eff": 25,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
-   "Preliminary report details helicopter crash that killed Escondido pilot"
+   "Preliminary report details helicopter crash that killed Escondido pilot",
+   "NTSB Identifies Improper Landing Gear Installation In Fatal Learjet Crash In Arizona"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T03:54:28+00:00",
+  "last_seen": "2026-12-12T07:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWtqZTNZMDh4YU9SU1NrQjI4SFBweTBuRWx4ZmlOWWRDMHVLazkwSU1ULUdrbHo4dzJUMHNBa0ItLVloWjVma3ptenc3cDZrMUIta2JraHJWSDBNazI1YWdXRTVEQ20zUGhDOVZWNVJETDlKYk8yOGMzRjBSajk2YUJNTERySTRKRm02bW04bHU3Z1lEX1VzSFhEX3RjUQ?oc=5",
-   "published": "2026-12-11T19:21:33+00:00",
-   "title": "Preliminary report details helicopter crash that killed Escondido pilot"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW1ZQlZNMzh6bWZIRVBuTXMtcUVRdTFpTFlkbDktUlNyMTV6U0JES3pZb3FTVkJDd0xld1U5R29MT1BtS19lVk9VbmlXNTNwZTI2eHRtc1Z2dFBaeVZjYTdKak5pU2J1REd0REdreGU2QXB2YzExbG1MLVFlaHFsajYwQXA5R2ZmN29QNHl0RHFHdzU5RWstVTBCdmtBbVJWNDIyYUdGYkZWcHkwdk1MekdGSnNVS09TWFpaUDNYR1FPQQ?oc=5",
+   "published": "2026-12-12T05:45:30+00:00",
+   "title": "NTSB Identifies Improper Landing Gear Installation In Fatal Learjet Crash In Arizona"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWtqZTNZMDh4YU9SU1NrQjI4SFBweTBuRWx4ZmlOWWRDMHVLazkwSU1ULUdrbHo4dzJUMHNBa0ItLVloWjVma3ptenc3cDZrMUIta2JraHJWSDBNazI1YWdXRTVEQ20zUGhDOVZWNVJETDlKYk8yOGMzRjBSajk2YUJNTERySTRKRm02bW04bHU3Z1lEX1VzSFhEX3RjUQ?oc=5",
   "names": [],
   "one_line": "A preliminary report details the helicopter crash that killed an Escondido pilot.",
   "recent": [
    {
-    "published": "2026-12-11T19:21:33+00:00",
-    "source": "The Coast News Group",
+    "published": "2026-12-12T05:45:30+00:00",
+    "source": "aviationtoday.in",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "The Coast News Group"
+   "The Coast News Group",
+   "aviationtoday.in"
   ],
   "title": "Preliminary report details helicopter crash that killed Escondido pilot",
   "topic": "Helicopter crash preliminary report",
@@ -21960,30 +21924,33 @@
   "us": true
  },
  "mississippi-river-ship-sinking-rescue": {
-  "alerted": "2026-12-05T23:03:39+00:00",
-  "big_sent": false,
+  "alerted": "2026-12-12T07:26:58+00:00",
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-05T17:54:24+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-12T07:26:58+00:00",
+  "brk_score": 80,
   "eff": 75,
   "first_seen": "2026-12-05T17:54:24+00:00",
   "headlines": [
-   "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
    "NOPD first responders sue over Mississippi River crash",
    "Coast Guard Plans February Removal of New Orleans Riverboat Wreck",
    "Coast Guard Plans to Cut Mississippi Riverboat Into 14 Sections",
-   "Coast Guard Plans 14 Cuts to Remove Mississippi River Wreck"
+   "Coast Guard Plans 14 Cuts to Remove Mississippi River Wreck",
+   "Coast Guard Approves Plan to Remove Sunken Cruise Ship",
+   "Coast Guard Begins Plan to Remove American Heritage Wreck"
   ],
   "hot": "mississippi-river-ship-sinking-rescue",
-  "last_seen": "2026-12-12T04:13:39+00:00",
+  "last_seen": "2026-12-12T07:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Hb3diaTFCNnJQMnRlQjJwb1MyX3ZEMW9QMTJEVThpOFYzNnZTR1NIRm4wVzlJVW5VdTlpOUNWNy1peUM1UGQtNXNXSE01bFl4amh3VjF2TXpuSWcwREY1N21CaUE3T28?oc=5",
-   "published": "2026-12-12T04:03:37+00:00",
-   "title": "Coast Guard Plans 14 Cuts to Remove Mississippi River Wreck"
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XTHNjRGx4MjRMZ3d4azFjQ0tnZFhCakI5T1dzRDE0bDRXMF9VSVlob3BZWF9yUVpUQUV0OFlXZU9jUTZJd21PcFVoWDI1NWpVa2Z0M2hscndFYXJfQ2otRUxQb2M2SkNiR2xR?oc=5",
+   "published": "2026-12-12T07:08:39+00:00",
+   "title": "Coast Guard Approves Plan to Remove Sunken Cruise Ship"
   },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHdLTDR3d1k5QllQbkVXQmJacXdDV25OVncwUjZNa3pyLU9uQUQ3Y010RDY4b1RCbVJUV01VQmF4MUsxOTBnZ3FvRUtMN1owaWMtdVNDQ0NfM2Q0NFdEam03Q2ZxSmpna0RuTEIyMVA0c29nV3ZVRnRGSmNDMkxuRkxXbnpmYmlZZGU1SnpXZHFadm8zdWFTVVhXSFJVOXRpaGtZU0Mwd1hUYmYxVjZIb3FYSmNVZVJDYm01VG8yQnJFOXdtWFHSAdoBQVVfeXFMTUItbDItMVZOZ2p4MXdsTUFyTXZSUkdweTZEdUI0bmhmWGg0d1hwTzFfbExJZFJPQXJMSDdzckViZHMyVjF4TEIzTzFGaWY4Q0VwMEo0azgyZ0JZMjJuSXh0UDFZRnBQQU50MEJmRFFTblgzUGE4VnFscm1Ic2pUMGZGbTVxajVoRzJaamJwSy0zUEU2UWhCU0VFVEZlNW5VWEhQUGFjOXhpTlhacTZxWTluZ05xM1drM0JxR1RBbE13NEN6eFBVT3VqQ09fOHd4RjQyQ2VxMXdSQ3c?oc=5",
-  "names": [],
-  "one_line": "Three people are rescued by a Good Samaritan after a ship begins sinking near the Mississippi River, according to the US Coast Guard.",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOW9GSFNzWDdyMWZlQzdRQXpLU0VSdFh4TWlkRE5hdXp6ZWVRNFBNaTNLcEhyMlhFWlNNTjYyc0swWXdWV01MUGxXSGtuZVotRmVxMlVBdDdsZXliMEMwcEp4VmFhUEt3M1BPbnBqZmNNWHNGY0gyUVRmME5HalA3aHlRYWxmTXV3M1E?oc=5",
+  "names": [
+   "American Heritage"
+  ],
+  "one_line": "The Coast Guard has begun executing the plan to remove the wrecked American Heritage.",
   "recent": [
    {
     "published": "2026-12-12T04:00:07+00:00",
@@ -22004,9 +21971,19 @@
     "published": "2026-12-12T04:03:37+00:00",
     "source": "SuaraGarut.ID",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T07:08:39+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T07:05:46+00:00",
+    "source": "SuaraGarut.ID",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 80,
   "sources": [
    "FOX 8 Local First",
    "cedarnews.net",
@@ -22015,7 +21992,7 @@
    "BeritaJejaring.co.id",
    "SuaraGarut.ID"
   ],
-  "title": "Three rescued by Good Samaritan after ship begins sinking near Mississippi River, USCG says",
+  "title": "Coast Guard Begins Plan to Remove American Heritage Wreck",
   "topic": "Ship sinks near Mississippi River",
   "us": true
  },
@@ -34560,6 +34537,39 @@
   "title": "The Titanic Scene Fans Agree Makes No Sense",
   "topic": "Titanic movie scene analysis",
   "us": true
+ },
+ "titanic-sister-ship-artifact-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T07:26:58+00:00",
+  "headlines": [
+   "Genuine artefact from the Titanic’s sister ship discovered for £10"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T07:26:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFhsY1ptZVdiemNxQjlrU292bmlWMGNnMU9OR2l2bndJYUV5S0xHUHQ2NG0wYjQtOEdESF92UmQ4R1h0UGtkZXQ5d3NRTUdBcUxHWXhDNnZjQkY2aVd5czRUWlMtTEFyeEZjMXZiY0wxRUFsNGhBcVc1TEh2ckZpa3JLN0dUNUdtbnBmWEI1b2lxcDZnWXVRNU4zcjVZSC00azZhTUozODRFLXdoRDAwZ1RUTW5SZFJjc3VOLUdsOW9UWkFmSXRMbU5jRQ?oc=5",
+   "published": "2026-12-12T07:00:00+00:00",
+   "title": "Genuine artefact from the Titanic’s sister ship discovered for £10"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFhsY1ptZVdiemNxQjlrU292bmlWMGNnMU9OR2l2bndJYUV5S0xHUHQ2NG0wYjQtOEdESF92UmQ4R1h0UGtkZXQ5d3NRTUdBcUxHWXhDNnZjQkY2aVd5czRUWlMtTEFyeEZjMXZiY0wxRUFsNGhBcVc1TEh2ckZpa3JLN0dUNUdtbnBmWEI1b2lxcDZnWXVRNU4zcjVZSC00azZhTUozODRFLXdoRDAwZ1RUTW5SZFJjc3VOLUdsOW9UWkFmSXRMbU5jRQ?oc=5",
+  "names": [],
+  "one_line": "A genuine artifact from the Titanic's sister ship was discovered and purchased for ten pounds.",
+  "recent": [
+   {
+    "published": "2026-12-12T07:00:00+00:00",
+    "source": "Northamptonshire Telegraph",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Northamptonshire Telegraph"
+  ],
+  "title": "Genuine artefact from the Titanic’s sister ship discovered for £10",
+  "topic": "Titanic sister ship artifact found",
+  "us": false
  },
  "titanic-star-hilary-duff-concert": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -21,6 +21,13 @@
    "time": "2026-12-12T04:52:29+00:00",
    "title": "PCG evacuates 345 passengers after vessel runs aground in Leyte",
    "topic": "Vessel grounded in Leyte"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XTHNjRGx4MjRMZ3d4azFjQ0tnZFhCakI5T1dzRDE0bDRXMF9VSVlob3BZWF9yUVpUQUV0OFlXZU9jUTZJd21PcFVoWDI1NWpVa2Z0M2hscndFYXJfQ2otRUxQb2M2SkNiR2xR?oc=5",
+   "story": "mississippi-river-ship-sinking-rescue",
+   "time": "2026-12-12T07:26:58+00:00",
+   "title": "Coast Guard Approves Plan to Remove Sunken Cruise Ship",
+   "topic": "Coast Guard sunken cruise ship removal"
   }
  ],
  "blocked": [
@@ -804,6 +811,34 @@
    "story": "mv-filipinas-jagna-grounding-leyte",
    "title": "Cokaliong Shipping Lines may face multiple penalties after its vessel, MV Filipinas Jagna, ran aground in the vicinity waters of Bato, Leyte on Friday (Dec. 11, 2026), the Department of Transportation says on Saturday.\n\nThe vessel was carrying more than 300 passengers and crew members. The Maritime Industry Authority has already directed the shipping company to explain. | via Froilan Hernandez Jr. (DOTr photo)",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "escondido-helicopter-crash-report",
+   "title": "NTSB Identifies Improper Landing Gear Installation In Fatal Learjet Crash In Arizona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-sister-ship-artifact-discovery",
+   "title": "Genuine artefact from the Titanic’s sister ship discovered for £10",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Approves Plan to Remove Sunken Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Coast Guard Begins Plan to Remove American Heritage Wreck",
+   "us": true
   }
  ],
  "morning_sent": true,
