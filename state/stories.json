@@ -5835,6 +5835,33 @@
   "topic": "School cyberattack investigation",
   "us": true
  },
+ "carmel-police-scam-warning": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "Carmel Police Warn of Scams After Residents Lose Over $500,000"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjc1c1RXcVUyYnlPblU3YzRkWnpaMkFXMnlrMEhzSlBILWlyYWZ6WnEyQUJ2ZWlpd0kyaVdpVFdlbnIyNUZXTlhQOTdkRTRsQkNhSUpzTGtWYVBvZ1ZtWXl1dktxN01TZ19VOFRzV0FZQkIwTGZCUEpjeVRqU1pNX3FoR0U5ZUpvcG5UUnQyRDl0R242SjctbDZIcURmT1NJVTVtTVJjT3FnNVNEcmV0UG1yMUdLMlFkOU5QY3puZW9xT18tZnc?oc=5",
+   "published": "2026-12-11T18:31:14+00:00",
+   "title": "Carmel Police Warn of Scams After Residents Lose Over $500,000"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjc1c1RXcVUyYnlPblU3YzRkWnpaMkFXMnlrMEhzSlBILWlyYWZ6WnEyQUJ2ZWlpd0kyaVdpVFdlbnIyNUZXTlhQOTdkRTRsQkNhSUpzTGtWYVBvZ1ZtWXl1dktxN01TZ19VOFRzV0FZQkIwTGZCUEpjeVRqU1pNX3FoR0U5ZUpvcG5UUnQyRDl0R242SjctbDZIcURmT1NJVTVtTVJjT3FnNVNEcmV0UG1yMUdLMlFkOU5QY3puZW9xT18tZnc?oc=5",
+  "names": [],
+  "one_line": "Carmel Police warn residents of scams after losses exceed $500,000.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Carmel Police Warn of Scams After Residents Lose Over $500,000",
+  "topic": "Carmel police scam warning",
+  "us": true
+ },
  "carnival-bahamas-festive-decor": {
   "alerted": null,
   "big_sent": false,
@@ -5993,12 +6020,12 @@
    },
    {
     "channel": "Embrace Today",
-    "hours": 196,
+    "hours": 197,
     "id": "5xhpy3f3ChA",
     "published": "2026-12-04T13:00:25+00:00",
     "ratio": 2.0,
     "title": "Carnival Can't Make up its Mind! Cruise News  #cruiseship #cruisevacation  #cruisetips #cruiselife",
-    "views": 76163
+    "views": 76252
    }
   ]
  },
@@ -8315,6 +8342,41 @@
   "topic": "Coast Guard rescues swimmers",
   "us": false
  },
+ "coast-guard-smuggling-boat-biscayne": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T18:43:19+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "Coast Guard Stops Smuggling Boat Near Biscayne National Park"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFJ3aHhYX1NaVEdnUlpySWdXNnRWZE00Z0FNWlQ3MUY4ZnRSQjlmdGFLamdobXlmWE41SHhmd0NjTmR0ZGp5T2RubU82MUZTQ1JvV0dLS09yRGJSVTFmSlpoemtmYnlRelpWR0hHd0NvT0lwVmF1Ql9tZWF5bHRKa1lmTUc4QzBEOFdSLXVDQ2wyTzR6eVpXc205M0pJVGNxV2NoVWVTQk41OUtEaG1n?oc=5",
+   "published": "2026-12-12T18:19:20+00:00",
+   "title": "Coast Guard Stops Smuggling Boat Near Biscayne National Park"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFJ3aHhYX1NaVEdnUlpySWdXNnRWZE00Z0FNWlQ3MUY4ZnRSQjlmdGFLamdobXlmWE41SHhmd0NjTmR0ZGp5T2RubU82MUZTQ1JvV0dLS09yRGJSVTFmSlpoemtmYnlRelpWR0hHd0NvT0lwVmF1Ql9tZWF5bHRKa1lmTUc4QzBEOFdSLXVDQ2wyTzR6eVpXc205M0pJVGNxV2NoVWVTQk41OUtEaG1n?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard intercepted a smuggling boat near Biscayne National Park.",
+  "recent": [
+   {
+    "published": "2026-12-12T18:19:20+00:00",
+    "source": "Hoodline",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "Coast Guard Stops Smuggling Boat Near Biscayne National Park",
+  "topic": "Coast Guard smuggling boat Biscayne",
+  "us": true
+ },
  "cobb-county-fatal-crashes": {
   "alerted": null,
   "big_sent": false,
@@ -8731,34 +8793,6 @@
   ],
   "title": "Columbus mother charged in shooting deaths of 12- and 14-year-old girls",
   "topic": "Mother charged in shooting deaths",
-  "us": true
- },
- "commanders-seahawks-football-game": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-05T18:13:48+00:00",
-  "headlines": [
-   "With three turnovers, Commanders defense stuns Seahawks"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T18:13:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWNnX3kyaW40MVhkZGt4OXl0Z2lJY3ZMSmpTZjRONDk1ZHFCdDRvMm9nZktrR1Nqc1ZiUFZ6ZFJXOFBOZnBGWFJPcWpTTkVVOWRKTE9RQTQxQnBYai1GeVd1dEY2TGp6WnZIVEJ4a3l0NElRYTZPX3BmNFB2OVAzUWJRWTNXNlVldWFFSEZxd1puNEE4WG44LXV1bl9ncW1VYllQQk4xUjdJcVIxYU1aTktR?oc=5",
-   "published": "2026-12-05T02:21:13+00:00",
-   "title": "With three turnovers, Commanders defense stuns Seahawks"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWNnX3kyaW40MVhkZGt4OXl0Z2lJY3ZMSmpTZjRONDk1ZHFCdDRvMm9nZktrR1Nqc1ZiUFZ6ZFJXOFBOZnBGWFJPcWpTTkVVOWRKTE9RQTQxQnBYai1GeVd1dEY2TGp6WnZIVEJ4a3l0NElRYTZPX3BmNFB2OVAzUWJRWTNXNlVldWFFSEZxd1puNEE4WG44LXV1bl9ncW1VYllQQk4xUjdJcVIxYU1aTktR?oc=5",
-  "names": [],
-  "one_line": "The Washington Commanders defense secured three turnovers to stun the Seattle Seahawks.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "Washington Times"
-  ],
-  "title": "With three turnovers, Commanders defense stuns Seahawks",
-  "topic": "Commanders defense stuns Seahawks",
   "us": true
  },
  "constellation-foresea-merger": {
@@ -9449,12 +9483,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 189,
+    "hours": 190,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 176416
+    "views": 176494
    }
   ]
  },
@@ -11442,6 +11476,41 @@
   "topic": "LNG dual-fuel tanker delivery",
   "us": false
  },
+ "dombivli-double-murder": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T18:43:19+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "Dombivli Double Murder: Private Bodyguard Accused of Killing Employer and Another Man"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUI5V0Vqblpxb1NjN0lLckxHWlhoTENDMEczOXlWV1liS1RWNWtYSkpVemkxTi1JT1BneWNRNHJPeGZGQmdmd0JBNFdNOEZENUxTeDJGaFVyeTRxLXgyNUdCamFzblNORVFZYkwwRUxsam5FbnA1NmdrVjg3Q0xpUERjTFROdUFnU2hoV21EUXZVbHdXUDBMMllR?oc=5",
+   "published": "2026-12-12T07:11:19+00:00",
+   "title": "Dombivli Double Murder: Private Bodyguard Accused of Killing Employer and Another Man"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUI5V0Vqblpxb1NjN0lLckxHWlhoTENDMEczOXlWV1liS1RWNWtYSkpVemkxTi1JT1BneWNRNHJPeGZGQmdmd0JBNFdNOEZENUxTeDJGaFVyeTRxLXgyNUdCamFzblNORVFZYkwwRUxsam5FbnA1NmdrVjg3Q0xpUERjTFROdUFnU2hoV21EUXZVbHdXUDBMMllR?oc=5",
+  "names": [],
+  "one_line": "A private bodyguard is accused of killing his employer and another man in Dombivli.",
+  "recent": [
+   {
+    "published": "2026-12-12T07:11:19+00:00",
+    "source": "Pune Mirror",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Pune Mirror"
+  ],
+  "title": "Dombivli Double Murder: Private Bodyguard Accused of Killing Employer and Another Man",
+  "topic": "Dombivli double murder",
+  "us": false
+ },
  "dominica-cruise-ships-pier-listing": {
   "alerted": null,
   "big_sent": false,
@@ -12910,12 +12979,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 43,
+    "hours": 44,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 50.7,
+    "ratio": 51.4,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 51508
+    "views": 52248
    }
   ]
  },
@@ -13386,40 +13455,6 @@
   ],
   "title": "Florida man wants to cross an ocean in a ‘hamster wheel’",
   "topic": "Florida man ocean hamster wheel",
-  "us": true
- },
- "florida-murder-investigation-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-05T00:21:11+00:00",
-  "headlines": [
-   "Florida woman opened the door to police looking ‘freshly showered’ after her boyfriend was murdered. Cops could still see blood on her face",
-   "Detectives identify people involved in deadly Winter Haven bar shooting, police say",
-   "5th murder suspect in Bradenton bar shooting arrested in Jamaica, deputies say",
-   "Hong Kong Influencer's Ex, In-Laws Guilty of Murder",
-   "Police responded to 2 domestic abuse calls in 2026 between Swanton woman later found dead and man arrested in connection to case",
-   "Assistant principal accused of killing Norland teacher heads to trial in January"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T18:33:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMHJob3NpRzlwcGJRQUNtZW9HS1dtMDFORmhPbUJTUUxfaWZLdS1wbExlVzI1ZTlFUmhnNHktaXdtN3ZIS1o0N2NiWVotTkhQQkEzX25ROFVYTnkycDZSNGNoRHhiRnhZVXAxbHRFejB6SjVac3lTc2s0OU9WOFRQWW5idjc4Y2l2RnpldkZnOXhtWG5kc0s4c2NTWl9XaEF6SWZiamJzUnhsUlBtalo4YVNHekFaNS02cURZQXFfRTEwUTBOVWZocVFTRjc1czdWZjAwMlEwMS1JQzBiRmRuRVFIdmZ0Y0ZqRFdMOVo4Z1luTFVPYV9LWmppVjdkRmtwdDhzLThWeTlsendZSnVNbA?oc=5",
-   "published": "2026-12-05T05:16:48+00:00",
-   "title": "Police responded to 2 domestic abuse calls in 2026 between Swanton woman later found dead and man arrested in connection to case"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWQtTlZOYzAxTU96WlFMYlJTdGszWUNlanlNSk0ycFIxaWNBQjhHRXBMOTRDVFIxTm1nbTF3STUwQ29aRk9nZzJWZDNnamdrQ01QNHJhc3hjbjEwLTVjdm1TajlaN1pmekxBc0ZaM0d0MjdhdURpdURDb00teFg5UGZPWWRMZjRjSmFuMi1PckEtUjdvc3hxLUhWNWJVSkQzWFo3bXpQSXd1NDE0NWlLa3pFZGVMLUhDTjQwZ3h3TmdZcjdaUWtfV3VtQTdjbmtySENfV3hWU3JoQQ?oc=5",
-  "names": [],
-  "one_line": "The fifth murder suspect in a Bradenton bar shooting was arrested in Jamaica.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "Newser"
-  ],
-  "title": "5th murder suspect in Bradenton bar shooting arrested in Jamaica, deputies say",
-  "topic": "Florida murder investigation arrest",
   "us": true
  },
  "florida-river-teen-seizure-rescue": {
@@ -26875,47 +26910,6 @@
   "topic": "Scottish football match win",
   "us": false
  },
- "pasco-road-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-05T01:57:50+00:00",
-  "headlines": [
-   "Three injured in high-speed crash on Pasco road",
-   "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube",
-   "Motorcyclist dies in crash at Martin County intersection"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T18:33:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWDBNbjV4NnBLQVp6MTRRLWhjVmhWd3JEaFNqaHJhcVBBSjJaXzFJVEx6NzlfUUctd0VSd3pzMTljX0JOT3dpT29ULWowNEk1TWVGS041ZW1oNGdHUjNUNXdtejBYTXZaa1cyZEdXMklYNUhuejRjbC03YzFmcDZXZnZ6VGRGdmlXLXQ4SlllQXZxRmlsNmFlc3lUMVNXRXJOcjRJVFZJVUc5dmdCbE9qMGRob01DWE9XTTJES2duWXBuT2t6aUxQSkdFZU5lXzhTS05VRHMyMExnemR6eVNR?oc=5",
-   "published": "2026-12-05T16:38:57+00:00",
-   "title": "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2RKbzB2eGpic3pkdGlSNkFKN2FUdG9FREM4NWg4aVNJREJUZHVvT2t4eFdQOVlvaV9xUFBPcFFJblBsZzVOLTBWZTJxWV9neEFycmtIaHNLUzlsUGNDVlNISWdmeUJNLVlPcEV2X090aHVFdkNadWNza0tUWWdqQjc2ZzRJaks1Si1SWllKYmd4bFcyNEJtU1l1d3A5dDVRSEFncXRfSmh4a00zcFZFRF8wNFluR2VR?oc=5",
-  "names": [],
-  "one_line": "Three people are injured in a high-speed car crash on a Pasco road.",
-  "recent": [
-   {
-    "published": "2026-12-05T16:38:57+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T14:05:08+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Three injured in high-speed crash on Pasco road",
-  "topic": "Pasco road crash",
-  "us": true
- },
  "pascuales-classic-surf-tournament": {
   "alerted": null,
   "big_sent": false,
@@ -29722,6 +29716,33 @@
   "topic": "Italy-Libya logistics partnership",
   "us": false
  },
+ "san-diego-holiday-boat-parades": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "Floating Lanterns, Holiday Boat Parades, Christmas Wonderlands: San Diego Weekend Guide"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3dBeGpwT0NLZmpuMG4xU3YzZ3o2alZqQ2dOY1pmdUNhcUJ0WVI0NGVVbWxFMmYyc3pibWU0ZnpTQWxWY0FVcWY0dFlHV1hxRGREcnVFV1I1OExtMVlnRTRwRXlyTFByQjFjcVN4S3BEbjB6cWFPQkJKa3BBV1Q3WWdNSE1uN0xkSndJZGJWbHZqUlhIOV81UmN0WFNBc2x4cHc1dE1CM0RUWG5YeVJWZDhQeDFOVHVU0gHSAUFVX3lxTE92Uk5TOGx3b0FXYTlJbXN3TkdKVHZZRHg3d3ExMkxyaTN2QmZmUXl4bG9YR3FXZVFXRFA0UUpDR00tOWR5T05OYnExdzRyVkNIN1M1X3B6VjMyZXppdl9ySGxQbEJSakd2QVFQNmg3dER4SlJVeG9yMXIxSWZ3cGRWN3pLSmVPaDhfMjFCT0VmT3dma3E0RnFKODBKVGF5YTdsV1BUZnV2eVdFazJFOXNhRlp2SU5uak82MERMZnV3aW5QQW03MV9zR3RUOER2SjVVQQ?oc=5",
+   "published": "2026-12-11T20:55:59+00:00",
+   "title": "Floating Lanterns, Holiday Boat Parades, Christmas Wonderlands: San Diego Weekend Guide"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3dBeGpwT0NLZmpuMG4xU3YzZ3o2alZqQ2dOY1pmdUNhcUJ0WVI0NGVVbWxFMmYyc3pibWU0ZnpTQWxWY0FVcWY0dFlHV1hxRGREcnVFV1I1OExtMVlnRTRwRXlyTFByQjFjcVN4S3BEbjB6cWFPQkJKa3BBV1Q3WWdNSE1uN0xkSndJZGJWbHZqUlhIOV81UmN0WFNBc2x4cHc1dE1CM0RUWG5YeVJWZDhQeDFOVHVU0gHSAUFVX3lxTE92Uk5TOGx3b0FXYTlJbXN3TkdKVHZZRHg3d3ExMkxyaTN2QmZmUXl4bG9YR3FXZVFXRFA0UUpDR00tOWR5T05OYnExdzRyVkNIN1M1X3B6VjMyZXppdl9ySGxQbEJSakd2QVFQNmg3dER4SlJVeG9yMXIxSWZ3cGRWN3pLSmVPaDhfMjFCT0VmT3dma3E0RnFKODBKVGF5YTdsV1BUZnV2eVdFazJFOXNhRlp2SU5uak82MERMZnV3aW5QQW03MV9zR3RUOER2SjVVQQ?oc=5",
+  "names": [],
+  "one_line": "San Diego hosts holiday boat parades and floating lantern events for the weekend.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Patch"
+  ],
+  "title": "Floating Lanterns, Holiday Boat Parades, Christmas Wonderlands: San Diego Weekend Guide",
+  "topic": "San Diego holiday boat parades",
+  "us": true
+ },
  "san-diego-rare-sea-snake": {
   "alerted": null,
   "big_sent": false,
@@ -30590,15 +30611,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T16:28:02+00:00",
+  "brk_at": "2026-12-12T18:43:19+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-12T08:15:28+00:00",
   "headlines": [
    "Explosion Hits Serbian Explosives Factory Near Belgrade",
-   "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews"
+   "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews",
+   "VIDEO - Massive Explosions at a Factory in Serbia. At Least 7 Dead and Over 1,300 Injured Near Belgrade"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T16:28:02+00:00",
+  "last_seen": "2026-12-12T18:43:19+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHY3MktqZHNBV3FaeXAxa0EyaC0zbWVTWUdKUzJSdXNVbWZZZVNoSER3V0VaVTdNYnJTWUZlYy1iWWdjdzQwaUQ4QjR5NUxtUHplRnBmUlBDTUNvUFlPeHJBcFFmdUlDeHItdWJsS1ZVcnBMZ2JxMElfNkpteXplY2o5QnEyZHJERkF6NkdudDI4Z3EzcTFUNkdQYnk5QUJDYlcxcTdval9UQWMtYVVQVjNyeXpheTBtcjB2NndfRWVPN0VhY0syZW9QZTU5Y1hiczVfbjJEWnliYU9vM3VlSw?oc=5",
    "published": "2026-12-12T16:14:03+00:00",
@@ -30617,12 +30639,18 @@
     "published": "2026-12-12T16:14:03+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T12:53:41+00:00",
+    "source": "Entrevue.fr",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "bsinews.id",
-   "Facebook"
+   "Facebook",
+   "Entrevue.fr"
   ],
   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade",
   "topic": "Explosion at Serbian explosives factory",
@@ -32757,12 +32785,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 115,
+    "hours": 116,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.9,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 135547
+    "views": 135862
    }
   ]
  },
@@ -33431,6 +33459,39 @@
   "title": "Billionaires Bring Superyacht Fleet to St. Barts for New Year's, With Rentals Reaching $3 Million a Week",
   "topic": "Superyachts in St Barts",
   "us": false
+ },
+ "survivor-legacy-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "She survived three of America’s darkest days. But her greatest legacy was her family."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3JSbkZGUkpOZE5VekR6Y2phV2h5bHozOUt1ZlFxOC1CTTZHOVpVRUpLUG1tRzYzdHR1NjZLalltdG92NTllTXRiZzVFdlBzczBZVUpQVnktb2EtMnJtVFc3NnRtUmhQV2FwSF9VRm5nQnZkQjlvTXZyQW14QnlFYUNvand3NXF2MG9uVzN4SjdwMmYxMGctZWV0TkFxVWEtVGpyR29jTGlyeXB6RmlpSjE5Q1Y4d3Vzd2RzQXQ1cXE?oc=5",
+   "published": "2026-12-12T12:02:00+00:00",
+   "title": "She survived three of America’s darkest days. But her greatest legacy was her family."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3JSbkZGUkpOZE5VekR6Y2phV2h5bHozOUt1ZlFxOC1CTTZHOVpVRUpLUG1tRzYzdHR1NjZLalltdG92NTllTXRiZzVFdlBzczBZVUpQVnktb2EtMnJtVFc3NnRtUmhQV2FwSF9VRm5nQnZkQjlvTXZyQW14QnlFYUNvand3NXF2MG9uVzN4SjdwMmYxMGctZWV0TkFxVWEtVGpyR29jTGlyeXB6RmlpSjE5Q1Y4d3Vzd2RzQXQ1cXE?oc=5",
+  "names": [],
+  "one_line": "An obituary highlights a woman who survived historical tragedies and left a family legacy.",
+  "recent": [
+   {
+    "published": "2026-12-12T12:02:00+00:00",
+    "source": "SILive.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "SILive.com"
+  ],
+  "title": "She survived three of America’s darkest days. But her greatest legacy was her family.",
+  "topic": "Survivor legacy obituary",
+  "us": true
  },
  "suspect-shooting-lawyer-statement": {
   "alerted": null,
@@ -36276,54 +36337,6 @@
   "topic": "Uniworld river cruise itinerary change",
   "us": false
  },
- "unrelated-podcast-episode": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-04T11:05:42+00:00",
-  "headlines": [
-   "You're Not Setting Boundaries, You're Just a Bad Friend | Straight Up with Vlad and Kelly",
-   "Cleveland Clinic Tracks Man's Eight Year Balance Problems",
-   "Virus outbreak reported in South Carolina",
-   "WATCH: Five orphaned bears released back into wild in Teller County by Colorado Parks and Wildlife",
-   "Linfield host champions Larne in titanic Windsor Park clash",
-   "Woman tossed baby from balcony to neighbors below, then jumped to escape Columbia apartment fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T18:33:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalUxYnBJekxxOFRJMVBvNXpxUlJlLWVtQ2laLVo1UEFERWh0VERhNlZrZ25lNXFUXzlEcWZ5LWVaNVFURW1PWnNSY0x5d1pmZlNKWUE0Z0h0cHdsQjA3elRLQzRxWHBpQ3hhOTVPSUVwbkZfazFfUTEyZzcwc0U1YWtDMDcxTlRURkJwSDJWek9SdjBKZWJqMkJ5QUhTcGY4RFNHYjlGUGNoV3pQekJLa0ltcjRZNXZpWlYxUmp3b2dxdl9vNEY3MEFHX29RM2Z1MF9hUi00blptbUhRWFA5anpYS0M2ekhFU24yTXJPeDN1QQ?oc=5",
-   "published": "2026-12-05T18:31:48+00:00",
-   "title": "Woman tossed baby from balcony to neighbors below, then jumped to escape Columbia apartment fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalUxYnBJekxxOFRJMVBvNXpxUlJlLWVtQ2laLVo1UEFERWh0VERhNlZrZ25lNXFUXzlEcWZ5LWVaNVFURW1PWnNSY0x5d1pmZlNKWUE0Z0h0cHdsQjA3elRLQzRxWHBpQ3hhOTVPSUVwbkZfazFfUTEyZzcwc0U1YWtDMDcxTlRURkJwSDJWek9SdjBKZWJqMkJ5QUhTcGY4RFNHYjlGUGNoV3pQekJLa0ltcjRZNXZpWlYxUmp3b2dxdl9vNEY3MEFHX29RM2Z1MF9hUi00blptbUhRWFA5anpYS0M2ekhFU24yTXJPeDN1QQ?oc=5",
-  "names": [],
-  "one_line": "A woman tosses a baby to neighbors and jumps to escape an apartment fire in Columbia.",
-  "recent": [
-   {
-    "published": "2026-12-05T18:14:10+00:00",
-    "source": "SSBCrack",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T18:31:48+00:00",
-    "source": "WLTX",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News",
-   "bsinews.id",
-   "NewsBreak: Local News & Alerts",
-   "SSBCrack",
-   "WLTX"
-  ],
-  "title": "Woman tossed baby from balcony to neighbors below, then jumped to escape Columbia apartment fire",
-  "topic": "Podcast friendship advice",
-  "us": true
- },
  "unsecured-fishing-equipment-crew-injury": {
   "alerted": null,
   "big_sent": false,
@@ -37135,7 +37148,7 @@
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.1,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 43482
+    "views": 43919
    }
   ]
  },
@@ -37166,9 +37179,9 @@
     "hours": 43,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 4.3,
+    "ratio": 4.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 61810
+    "views": 62708
    }
   ]
  },
@@ -37781,56 +37794,6 @@
   "topic": "Offshore wind turbine blade failure",
   "us": false
  },
- "vidyasagar-setu-trailer-tanker-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T16:56:20+00:00",
-  "brk_score": 25,
-  "eff": -35,
-  "first_seen": "2026-12-05T16:56:20+00:00",
-  "headlines": [
-   "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu",
-   "Two killed in road accident on Kolkata's Vidyasagar Setu",
-   "Trailer rams bikes, civic volunteer before hitting tanker; 3 killed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T18:13:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUlqYjlhdzFsWVc2a1JrRTRfcGwtd3hqakNQRlNoTHNsdmhmOGRIRWtGdHVoSjZyVEEzM3psUk50Q1Zia0YxSGpIYnRueTV0eUJJa3Zqd3FGTnJYejJHbUdyZlpUMjNEV2l4UW5HOHpjUG1xZ1VXS3piUmVJdFhsTUY4Q3ljYmxlcTFKSkE3QnBKMW5rbjNXOHc0cEczblltMlJKclBxdkNlazZpZkHSAbMBQVVfeXFMTkdscnNjb25aeGx0cHdta21pNmNjZWFtZWZWbzh3WnlhQnpUVjJEbHZONnlLX2NtTnJVczBYeXBpeFZpeC0wRXE2VUZqYm9uX2tVcUhaRXBmVm9CM080NGx4azJjbDdlWlRqLWFrSGljeHI5NzdpNzA1YmhzOXM2ZlFHZDlPbkJBWWl1dFZaUGV5V0xPaFlMeEdtNlpoci1XaXFyR0VnOTdyRnViQkYtV3ppa1E?oc=5",
-   "published": "2026-12-05T17:57:26+00:00",
-   "title": "Trailer rams bikes, civic volunteer before hitting tanker; 3 killed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkZTNi1YTjc0WkZzLW9jX1FZRmZYU0s0Q3k5Ni1EREtoUUJ6SDRveTFKZWlKU2VGZXlIeHJiRTJwYWhPcHJrQnE4ZnlTSVVwazJ4RXRZT1YwdWRpOUgtRVdaY1ctbEE1RXVMV2V2ZHRFUFJLdTRzLXdnYUJkQUpiREtSV0NTOTFwT2tSY1FGcDlIYjN0MHdpUVJXdFdwMWNIVXFPM2V4RUtWcFBXYW1INXB6czgwTkFhZHpOYlQ5UTNieVNUWVNxOUVhWkhsUERxSnQ2MFpjdVVyNm_SAeABQVVfeXFMTW1vc1kzbWJPM2Y1Y0ktUkVHR19ySWFkTEI1RlAxZkNFYzg3RmoxWjVDYlBwV0RlWEliMDlNcmZreDA0b2M5VFRhU3JPZ1VyY1M5bnBvcnc4aFdDVWN3WldodlRXQzM3bGlESGZjOXhiNU1XMXNib0hWSk5JSkxTb3VLR2NUdW04R1lwUVRFLXhzTkVZbHE1aHN0Z1BqeFl2WVpvMkZsb3U3X0ktdUZJaG1JdXBqZ09iTVlPOXpaVXB0dDZ2aE1HY0pob2FwTlN0MXV2T0lmLVVCZzRxUmNScV8?oc=5",
-  "names": [],
-  "one_line": "A trailer jumped the divider and rammed an oil tanker on Vidyasagar Setu, killing three people.",
-  "recent": [
-   {
-    "published": "2026-12-05T16:38:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T17:12:05+00:00",
-    "source": "The Hawk",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T17:57:26+00:00",
-    "source": "MillenniumPost",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Times of India",
-   "The Hawk",
-   "MillenniumPost"
-  ],
-  "title": "3 killed as trailer jumps divider, rams oil tanker on Vidyasagar Setu",
-  "topic": "Trailer rams oil tanker on bridge",
-  "us": false
- },
  "vietnam-fishing-boat-sinks-crew-saved": {
   "alerted": null,
   "big_sent": false,
@@ -38363,6 +38326,39 @@
   ],
   "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street",
   "topic": "Waymo autonomous cars lineup",
+  "us": true
+ },
+ "weather-forecast-rain-wind": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T18:43:19+00:00",
+  "headlines": [
+   "Sunny this afternoon, milder tomorrow before rain and gusty winds arrive Monday"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T18:43:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEU5U0dpUl9qSmZRYWxicC0yUFFGZVh4RVBRVEpIZ05zbmVScmFJS2s1czN1VzlCS0VOUGlqUDFHZEtmcTVSUGQxZGRKMGpaZXRWRzVJSm8yTEx1NE9pR2x3M3AzVGRncGxFZFdvcUlZWWUxUVZoMFkwdm4wV09NZkJ5SkZteDV2eDRJMXZ6UXVpd0V6MkZaTGVLYkZKTG9fR2pKR0ktSVVfd1JLYkpudEpMN3FxLVk3QW9SSmxpLTdMLVF4YXdjMndpVkw3OVU?oc=5",
+   "published": "2026-12-12T17:03:51+00:00",
+   "title": "Sunny this afternoon, milder tomorrow before rain and gusty winds arrive Monday"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEU5U0dpUl9qSmZRYWxicC0yUFFGZVh4RVBRVEpIZ05zbmVScmFJS2s1czN1VzlCS0VOUGlqUDFHZEtmcTVSUGQxZGRKMGpaZXRWRzVJSm8yTEx1NE9pR2x3M3AzVGRncGxFZFdvcUlZWWUxUVZoMFkwdm4wV09NZkJ5SkZteDV2eDRJMXZ6UXVpd0V6MkZaTGVLYkZKTG9fR2pKR0ktSVVfd1JLYkpudEpMN3FxLVk3QW9SSmxpLTdMLVF4YXdjMndpVkw3OVU?oc=5",
+  "names": [],
+  "one_line": "Sunny weather will turn milder before rain and gusty winds arrive.",
+  "recent": [
+   {
+    "published": "2026-12-12T17:03:51+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Sunny this afternoon, milder tomorrow before rain and gusty winds arrive Monday",
+  "topic": "Weather forecast rain and wind",
   "us": true
  },
  "weekend-road-work": {
@@ -39382,12 +39378,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 212,
+    "hours": 213,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 2.7,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 103543
+    "views": 104081
    }
   ]
  },
@@ -39428,7 +39424,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 171,
+    "hours": 172,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
@@ -39462,12 +39458,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 172,
+    "hours": 173,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.7,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 48107
+    "views": 48151
    }
   ]
  },
@@ -39493,12 +39489,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 75,
+    "hours": 76,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 126964
+    "views": 127067
    }
   ]
  },
@@ -39524,30 +39520,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 123,
+    "hours": 124,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 139010
+    "views": 139313
    },
    {
     "channel": "Unreal Zone",
-    "hours": 51,
+    "hours": 52,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 70800
+    "views": 71268
    },
    {
     "channel": "Unreal Zone",
-    "hours": 147,
+    "hours": 148,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 36967
+    "views": 37085
    }
   ]
  },
@@ -39597,21 +39593,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 219,
+    "hours": 220,
     "id": "DR1Hxh6WLNA",
     "published": "2026-12-03T14:00:04+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 24 (Best of 2026)",
-    "views": 69359
+    "views": 69362
    },
    {
     "channel": "Unreal Zone",
-    "hours": 195,
+    "hours": 196,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 48922
+    "views": 48931
    }
   ]
  },
@@ -39636,12 +39632,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 55,
+    "hours": 56,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 2.5,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 28496
+    "views": 28882
    }
   ]
  },

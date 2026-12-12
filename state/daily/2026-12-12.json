@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1691,6 +1691,55 @@
    "score": 10,
    "story": "ballymena-multi-vehicle-collision",
    "title": "Man dies following multi-vehicle collision in Ballymena as three people hospitalised",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "weather-forecast-rain-wind",
+   "title": "Sunny this afternoon, milder tomorrow before rain and gusty winds arrive Monday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "survivor-legacy-obituary",
+   "title": "She survived three of America’s darkest days. But her greatest legacy was her family.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-smuggling-boat-biscayne",
+   "title": "Coast Guard Stops Smuggling Boat Near Biscayne National Park",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "san-diego-holiday-boat-parades",
+   "title": "Floating Lanterns, Holiday Boat Parades, Christmas Wonderlands: San Diego Weekend Guide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "carmel-police-scam-warning",
+   "title": "Carmel Police Warn of Scams After Residents Lose Over $500,000",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "VIDEO - Massive Explosions at a Factory in Serbia. At Least 7 Dead and Over 1,300 Injured Near Belgrade",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "dombivli-double-murder",
+   "title": "Dombivli Double Murder: Private Bodyguard Accused of Killing Employer and Another Man",
    "us": false
   }
  ],
