@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 41,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1081,6 +1081,34 @@
    "score": 10,
    "story": "deborah-scaling-kiley-survival",
    "title": "What Deborah Scaling Kiley Saw During 5 Days Adrift with Sharks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "polar-star-antarctic-mission",
+   "title": "America's Only Operational Heavy Polar Icebreaker Starts Historic 30th Antarctic Deployment",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "panerai-submersible-watch-review",
+   "title": "Panerai Submersible Marina Militare GMT PAM01758 and Destro PAM01757 Watch Review",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "grandmother-personal-essay",
+   "title": "For My Grandmother, the Sun Was Always Shining",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "davenport-train-truck-collision",
+   "title": "Video captures moment train hits dirt truck in Davenport",
    "us": true
   }
  ],
