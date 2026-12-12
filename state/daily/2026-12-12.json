@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -1557,6 +1557,69 @@
    "score": 25,
    "story": "historical-rescue-never-happened",
    "title": "HOLY COW! HISTORY | The rescue that never happened",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "avatar-4-skydance-movie",
+   "title": "James Cameron Will Return to Pandora “When the Time Is Right,” Shifts Focus to New Stories",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "celebrity-river-cruises-onboard",
+   "title": "A-ROSA opens bookings for 2028 river cruise schedule",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aidaperla-rolling-stone-music-cruise",
+   "title": "AIDA Cruises introduces onboard ice rinks for Christmas and New Year voyages",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "shivajinagar-court-attack",
+   "title": "Shivajinagar Court Attack: 15–20 Doctors Save Mandar Kiwale’s Life, Left Hand Amputated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bahawalpur-salesman-death",
+   "title": "Salesman, 22, Found Dead in Bahawalpur Plaza Room",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-flash-flooding-storms",
+   "title": "Florida flash flooding, severe storms Sunday to Tuesday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tornado-warning-safety-guide",
+   "title": "How to make sure you get tornado warnings overnight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "california-hiker-helicopter-rescue",
+   "title": "Missing California hiker rescued by helicopter from mountains",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oceania-world-voyages-schedule",
+   "title": "Oceania Cruises schedules 2028 and 2029 World Voyages and 4 new Grand Voyages",
    "us": true
   }
  ],
