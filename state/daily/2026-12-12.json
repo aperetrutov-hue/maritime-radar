@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
@@ -873,6 +873,48 @@
    "score": 0,
    "story": "man-city-chelsea-premier-league",
    "title": "Man City Host Chelsea in Premier League Showdown",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Approves Plan to Remove Sunken New Orleans Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Plans to Cut American Heritage Into 14 Sections",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard Finalizes American Heritage Wreck Removal Plan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "former-coast-guard-commandant-paul-zukunft-dies",
+   "title": "Former Coast Guard Commandant Paul Zukunft dies at 71",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "matsya6000-deep-sea-trials",
+   "title": "India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials",
    "us": false
   }
  ],

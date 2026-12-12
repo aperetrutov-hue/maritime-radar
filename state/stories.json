@@ -859,19 +859,19 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "American Heritage cruise ship to be removed from Mississippi River by mid-February, U.S. Coast Guard says",
-   "Coast Guard reveals plan to remove American Heritage wreckage after New Orleans riverboat collision",
-   "Coast Guard Orders American Heritage Dismantling in New Orleans",
    "Coast Guard Orders On-Site Removal of Sunken River Cruise Ship",
    "Coast Guard Approves American Heritage Ship Dismantling",
-   "Coast Guard Orders On-Site Dismantling of American Heritage"
+   "Coast Guard Orders On-Site Dismantling of American Heritage",
+   "Coast Guard Approves Plan to Remove Sunken New Orleans Cruise Ship",
+   "Coast Guard Plans to Cut American Heritage Into 14 Sections",
+   "Coast Guard Finalizes American Heritage Wreck Removal Plan"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-12T03:54:28+00:00",
+  "last_seen": "2026-12-12T08:15:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15ZHNHbWNNTTgwVXI4dkR2NkNxRTliM0ZBMDJkOTQ1VTVqajVQQkNNdDBnUGhuNEhGTXdYRUhaSi1vZ2htd1BiTi1TYkRKeGVqS1JQdC1VTWZNelB5bkFUR0xGSm1Yek56?oc=5",
-   "published": "2026-12-12T03:45:58+00:00",
-   "title": "Coast Guard Approves American Heritage Ship Dismantling"
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6UklwcFRYaWcwM0NwbXhMUF9RVzl4MTAzb29WWFpadjhOWXMwSkstc1p3b0FIU3dQLVcxQV80Ml94RDViUDJHdDE2M3RlVmNORnZTb3M1X0VjZkdmLUY2MjNTWjVISFU1Umc?oc=5",
+   "published": "2026-12-12T07:37:27+00:00",
+   "title": "Coast Guard Approves Plan to Remove Sunken New Orleans Cruise Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -882,46 +882,6 @@
   ],
   "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
   "recent": [
-   {
-    "published": "2026-12-11T16:37:31+00:00",
-    "source": "Marine Log",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T17:51:00+00:00",
-    "source": "Audacy",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T17:53:00+00:00",
-    "source": "NOLA.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T18:12:56+00:00",
-    "source": "WBRZ",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T18:17:28+00:00",
-    "source": "WWLTV.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T18:32:53+00:00",
-    "source": "Axios",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T18:37:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T16:08:00+00:00",
-    "source": "KATC",
-    "trade": false
-   },
    {
     "published": "2026-12-11T23:11:10+00:00",
     "source": "WWLTV.com",
@@ -949,6 +909,21 @@
    },
    {
     "published": "2026-12-12T03:44:10+00:00",
+    "source": "bsinews.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T07:37:27+00:00",
+    "source": "Limapagi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T07:33:38+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T07:37:03+00:00",
     "source": "bsinews.id",
     "trade": false
    }
@@ -988,7 +963,8 @@
    "KATC",
    "SuaraGarut.ID",
    "Demokratis.co.id",
-   "bsinews.id"
+   "bsinews.id",
+   "BeritaJejaring.co.id"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
@@ -1621,42 +1597,6 @@
   "title": "Deep-Sea Expedition Describes 57 New Species Off Argentina",
   "topic": "Deep-sea new species discovery",
   "us": false
- },
- "arizona-flood-rescue-camera": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T08:14:31+00:00",
-  "brk_score": 15,
-  "eff": -49,
-  "first_seen": "2026-12-05T08:14:31+00:00",
-  "headlines": [
-   "First Alert Weather Extra: Flood rescue in Arizona caught on camera"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T08:14:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjRtTHZNaVhHLVFkM05BZzZlR3FXTFE0SFA4bUJZM2ZXRV82bGsyaEhCc2pvSWE3Q2xQczE0bjJBbVBWMkJveXFMQXpDa2dlM0MzYkluSEh1YXduZjQ0UDJKY05PNm5wNGl3NTVLbFkyYjFnajNFdTlhbEJ5YkM3TGs3WTFmcjB4QjdCWTU0bVlld2p0OXNnQi1GQWRWSlZ6T2FneGQtQ3ZVSTlxYmU1RVc0N3FoSUpteWV3?oc=5",
-   "published": "2026-12-04T22:55:00+00:00",
-   "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjRtTHZNaVhHLVFkM05BZzZlR3FXTFE0SFA4bUJZM2ZXRV82bGsyaEhCc2pvSWE3Q2xQczE0bjJBbVBWMkJveXFMQXpDa2dlM0MzYkluSEh1YXduZjQ0UDJKY05PNm5wNGl3NTVLbFkyYjFnajNFdTlhbEJ5YkM3TGs3WTFmcjB4QjdCWTU0bVlld2p0OXNnQi1GQWRWSlZ6T2FneGQtQ3ZVSTlxYmU1RVc0N3FoSUpteWV3?oc=5",
-  "names": [],
-  "one_line": "A flood rescue in Arizona was captured on camera during severe weather.",
-  "recent": [
-   {
-    "published": "2026-12-04T22:55:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "First Alert Weather Extra: Flood rescue in Arizona caught on camera",
-  "topic": "Arizona flood rescue caught on camera",
-  "us": true
  },
  "arleigh-burke-flight-iii": {
   "alerted": null,
@@ -13394,6 +13334,41 @@
   "topic": "College football commentary",
   "us": true
  },
+ "former-coast-guard-commandant-paul-zukunft-dies": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T08:15:28+00:00",
+  "headlines": [
+   "Former Coast Guard Commandant Paul Zukunft dies at 71"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T08:15:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalNPdFNNcUVsZHhiM3ROd0JhbzNSc0lQYUsxWHdWYy1sU3NGd0NWcG9vOENDXzJ1YWp6bmlFUkhPUFA0S2wwTThabmJNUEx5UC1RMG1ibXR6dnhZbGNVVUY2eDlMb3MzV3FhUzJMN1JscUlhTjhwUHMyRV95M1RFaElicHFHQlE4b0pYX1I4Zi1CZVZLUlJsYm1RRnBCRjMzRlFiZnJaMTNUczAyMGxlUnkxTzRQeXMwR1dB?oc=5",
+   "published": "2026-12-12T00:27:07+00:00",
+   "title": "Former Coast Guard Commandant Paul Zukunft dies at 71"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalNPdFNNcUVsZHhiM3ROd0JhbzNSc0lQYUsxWHdWYy1sU3NGd0NWcG9vOENDXzJ1YWp6bmlFUkhPUFA0S2wwTThabmJNUEx5UC1RMG1ibXR6dnhZbGNVVUY2eDlMb3MzV3FhUzJMN1JscUlhTjhwUHMyRV95M1RFaElicHFHQlE4b0pYX1I4Zi1CZVZLUlJsYm1RRnBCRjMzRlFiZnJaMTNUczAyMGxlUnkxTzRQeXMwR1dB?oc=5",
+  "names": [
+   "Paul Zukunft"
+  ],
+  "one_line": "Former Coast Guard Commandant Paul Zukunft passes away at age 71.",
+  "recent": [
+   {
+    "published": "2026-12-12T00:27:07+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Former Coast Guard Commandant Paul Zukunft dies at 71",
+  "topic": "Death of Paul Zukunft",
+  "us": true
+ },
  "former-nxt-wrestler-vehicular-homicide": {
   "alerted": null,
   "big_sent": false,
@@ -16114,47 +16089,6 @@
   ],
   "title": "Wreck of Japanese Prisoner-of-War Ship Hofuku Maru Identified Off the Philippines",
   "topic": "Hofuku Maru wreck identified",
-  "us": false
- },
- "hokkaido-tour-boat-sinking-hull": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-05T07:06:55+00:00",
-  "headlines": [
-   "Relatives of Victims in Hokkaido Tour Boat Sinking Divided Over Whether to Preserve Vessel’s Hull",
-   "Families divided over preserving hull of Hokkaido tour boat that sank in 2022"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T07:55:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXBNU0Y0Z2E0QkREOXc2cEU4bzdoVlVVLUJ0TUlROHk1a19XQ3BhejhKcHNGSkV3T042UWtITjgwSlg2Ylk2cWxVazFYSmd1dnNOclBsbVVEV3cwODEwLU15OGRCaG80VDQ4WWEyY0tEQUZZcU9tT0JicVR1RnE2bFdUNHdtRFk3ZTBXQkJUU2t6QUlCS1JZbzdrTHBWd0toTXlsRUd5Q2RsQTFudEpOMmZnOW5mM25RczhVQnJiZFlvOEZSMW1JaG5pVmNJQ3BZaHBIN0IwSQ?oc=5",
-   "published": "2026-12-05T07:40:00+00:00",
-   "title": "Families divided over preserving hull of Hokkaido tour boat that sank in 2022"
-  },
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5X3dfeVIxUWNuTUNtSTl4WlE3NENQSDlBSnpLNHNQRWdxVnl3ejRERTV1SXF6WTAxQXRmSHhkTG82aEZ3ZlJYQTZJVFJwV0xHamh1Tkk1a3lqWnIxbVA1MXpfWERpN0xEaFk0OXRyWGZPVnh6Q283Tw?oc=5",
-  "names": [],
-  "one_line": "Relatives of victims in the Hokkaido tour boat sinking are divided over whether to preserve the vessel's hull.",
-  "recent": [
-   {
-    "published": "2026-12-05T02:18:00+00:00",
-    "source": "The Japan News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-05T07:40:00+00:00",
-    "source": "The Star",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Japan News",
-   "The Star"
-  ],
-  "title": "Relatives of Victims in Hokkaido Tour Boat Sinking Divided Over Whether to Preserve Vessel’s Hull",
-  "topic": "Hokkaido tour boat sinking debate",
   "us": false
  },
  "holland-america-zuiderdam-cafe": {
@@ -20602,19 +20536,19 @@
   "eff": 55,
   "first_seen": "2026-12-11T09:19:39+00:00",
   "headlines": [
-   "Matsya 6000 submersible reaches 503 metres during uncrewed sea trials",
    "India's Samudrayaan aces first uncrewed open-ocean trial with dive into Bay of Bengal",
    "India's scientific submersible Matsya6000 completes ocean trials",
    "Indias submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
    "Jammu-born Navy veteran helps test India’s deep-ocean submersible",
-   "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal"
+   "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal",
+   "India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T02:46:37+00:00",
+  "last_seen": "2026-12-12T08:15:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzU5TE9YSnl4RnZ4WTU3YW9CalBrRDVhdHhXa2FReTd6SmdpZnRzQjNIamZXSXlqcnpLeFJIbGhzaW43V3dsenFBNW11SU1LTE1ZWnlkMnR4V18tZ0I4Rkd5ZFZOekE1akZSZUdRZFp5cEVscjFUYkRKc1VrSjVxN3NWaXZnZlMzaHFuME50NkQxUENLUHBRVjd4UnB3eWx4Z0tka3A5OHUtSGt3OGdEVVRUTHpQWngyYW9CSTY0WjlqMnNIcHNiWl94cEVTenB2bVYyRGoxYVhsbWc1Z1B3QW5RYmZaQQ?oc=5",
-   "published": "2026-12-12T02:33:00+00:00",
-   "title": "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONHptRmt6d1dmMzNaVzhWbkFxbTRUSDVHZDljYmN2Z1BSdEFxbUQ2UmFIb1ZESUpPd1VBX2gtVHJHdmRNWlFVRFBTZ1dYaUZqVGFPdkUxWlpYWDhMSHpIRnVPVVV4bmFOY2VWTkp2Q29zZjYzeTBKd0twZGYxV3Q2eTFNWUJMNzFmV0VYRTN5YnVxbWVYSnBpZUpqRXBRTjZlbFV1cVhfWEFZZElhWG5raVhLbFBCNGlobndsd0tUbVpSSmMxbkZVbG80RXFnSTQ?oc=5",
+   "published": "2026-12-12T06:41:37+00:00",
+   "title": "India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWpobmZVc2xramJmaWlvRi1rT19ITFItMU9QaEZKUm5ZUWR2bkY5YU9PbGdPN2NYQXh1MVRTbWdlNFFha2NKUlJLWTgxc2xJdWJ1ZjlGOEl3QnVPeko4cTNxenh3cmtlMGNUNWxnZXZhR1oxV3hHZEptRzlPY1dzWjhCN3I0T2RVeUtQSDNiSXJhaW8zMlRtdTlOUDJVME5sUm9oQ1RjZFA5NEQ4b0FjbnBvYmNJWmNBWVltdHFjVG5KYVM5ajdQZnBWdHRwNndX0gHWAUFVX3lxTFB6cURETHJsVGtoU2lIM1pFdFRfc0VTNERnb3V6T1pWQlJYX0RJX1NfaVlGU2s3QnJSWHZTbXBqLXR4Smtjc1JaZUpMcXZHZm14cUlYUUtmYWZxd2FWRzlPNnh1MzMzNXJIWFpVWEJwaU52dkVHcGhJQnhJbHFSdUluTjN5eVllcW5fb3RXRWJleHZwUmVlVkw5b1dQbFRwR2ZMcWJuTzZDSFBET2FSbVVVeC1YekJVNXVyRVMyQllYSURHeU9vMDkzaVRSOXpfVUNZRnZZeWc?oc=5",
   "names": [
@@ -20625,11 +20559,6 @@
   "one_line": "India's deep-sea submersible Matsya6000 reached 503 metres in recent trials.",
   "recent": [
    {
-    "published": "2026-12-11T16:14:11+00:00",
-    "source": "The Tribune",
-    "trade": false
-   },
-   {
     "published": "2026-12-11T22:30:54+00:00",
     "source": "Daily Excelsior",
     "trade": false
@@ -20637,6 +20566,11 @@
    {
     "published": "2026-12-12T02:33:00+00:00",
     "source": "News On AIR",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T06:41:37+00:00",
+    "source": "Utkarsh Classes",
     "trade": false
    }
   ],
@@ -20652,7 +20586,8 @@
    "Moneycontrol.com",
    "The Tribune",
    "Daily Excelsior",
-   "News On AIR"
+   "News On AIR",
+   "Utkarsh Classes"
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
@@ -30613,6 +30548,41 @@
   "topic": "Senegal migrant boat interception",
   "us": false
  },
+ "serbian-explosives-factory-explosion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-12T08:15:28+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-12T08:15:28+00:00",
+  "headlines": [
+   "Explosion Hits Serbian Explosives Factory Near Belgrade"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T08:15:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ja1Q5TTMxZy15ZndUdWpBbFJaVXhNOTJpaVl6dTVDdlFINjNFWW5tcWJHOW1UODJkeDRnUFpRR2hpZXF5YUJpUk9nblZueXdTOXNhS1FrR1VjSzQzNkQtZE53?oc=5",
+   "published": "2026-12-12T07:22:03+00:00",
+   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ja1Q5TTMxZy15ZndUdWpBbFJaVXhNOTJpaVl6dTVDdlFINjNFWW5tcWJHOW1UODJkeDRnUFpRR2hpZXF5YUJpUk9nblZueXdTOXNhS1FrR1VjSzQzNkQtZE53?oc=5",
+  "names": [],
+  "one_line": "An explosion hits a Serbian explosives factory near Belgrade.",
+  "recent": [
+   {
+    "published": "2026-12-12T07:22:03+00:00",
+    "source": "bsinews.id",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "bsinews.id"
+  ],
+  "title": "Explosion Hits Serbian Explosives Factory Near Belgrade",
+  "topic": "Explosion at Serbian explosives factory",
+  "us": false
+ },
  "seven-seas-prestige-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -30756,40 +30726,6 @@
   ],
   "title": "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX",
   "topic": "Sharjah Police robotic submersible",
-  "us": false
- },
- "sharks-stormers-durban-rematch": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-05T08:14:31+00:00",
-  "headlines": [
-   "Sharks and Stormers meet in titanic Durban rematch"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T08:14:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkJrLWdybGdlSmtrQmdFLXdwTFRuQUZjZE1xelA5dnI2U3pqTHhENjVEWWRpSjNFLTd4V1BhcEludHRUUTlFMENMZjFPNUVOcjNKN21kaTdBeXZEMFRCNlBaZklCZmdOcFIxOC1mY2FxOVF6OW1LXzRpbmZnWGtzNnl6anByX0V0WHFPTzhoN29vVUp1TEp3SQ?oc=5",
-   "published": "2026-12-05T08:04:51+00:00",
-   "title": "Sharks and Stormers meet in titanic Durban rematch"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkJrLWdybGdlSmtrQmdFLXdwTFRuQUZjZE1xelA5dnI2U3pqTHhENjVEWWRpSjNFLTd4V1BhcEludHRUUTlFMENMZjFPNUVOcjNKN21kaTdBeXZEMFRCNlBaZklCZmdOcFIxOC1mY2FxOVF6OW1LXzRpbmZnWGtzNnl6anByX0V0WHFPTzhoN29vVUp1TEp3SQ?oc=5",
-  "names": [],
-  "one_line": "The Sharks and Stormers rugby teams meet in a high-stakes Durban rematch.",
-  "recent": [
-   {
-    "published": "2026-12-05T08:04:51+00:00",
-    "source": "The Citizen",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Citizen"
-  ],
-  "title": "Sharks and Stormers meet in titanic Durban rematch",
-  "topic": "Sharks and Stormers rugby match",
   "us": false
  },
  "sheffield-united-west-ham-draw": {
