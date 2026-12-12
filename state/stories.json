@@ -1038,6 +1038,39 @@
   "topic": "american-legion-donation",
   "us": true
  },
+ "american-pioneer-first-year": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-12T12:16:48+00:00",
+  "headlines": [
+   "American Pioneer Completes First Year of Service"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-12T12:16:48+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/american-pioneer-completes-first-year-of-service/",
+   "published": "2026-12-12T12:00:05+00:00",
+   "title": "American Pioneer Completes First Year of Service"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/american-pioneer-completes-first-year-of-service/",
+  "names": [],
+  "one_line": "American Cruise Lines coastal vessel American Pioneer completes its first year of service.",
+  "recent": [
+   {
+    "published": "2026-12-12T12:00:05+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "American Pioneer Completes First Year of Service",
+  "topic": "American Cruise Lines coastal vessel milestone",
+  "us": true
+ },
  "amplitude-energy-gas-reservoir-australia": {
   "alerted": null,
   "big_sent": false,
@@ -26601,19 +26634,19 @@
   "eff": 30,
   "first_seen": "2026-12-10T12:48:06+00:00",
   "headlines": [
-   "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
    "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
    "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
    "El Niño Puts Global Shipping at Risk Through 2027",
    "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation",
-   "El Nino Has Hit Hard from California to the Amazon, and It's Not Over"
+   "El Nino Has Hit Hard from California to the Amazon, and It's Not Over",
+   "The Driest November on Record: How a Record El Niño Is Reaching Panama, and Then the Rest of Global Trade"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T11:38:10+00:00",
+  "last_seen": "2026-12-12T12:16:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUVCMUs3dFFmdThxdUNVZlZ5N2FfZ293OUdEYUNEOEUyb01vdlg2Z18yTkZ5Vk1sLUhBQVBSSG1UTXhmeHAybUl0NnZqbllGZFFZdHh2SzA2Mk04WWwySHZIR3pOR05tM2k3SVd0RlZrb2RCMEpjUXpveXNNSXE2MjFVUklSRzItVmhpYy1iTjR5dGZpWjMzX2F3UnBsOFFz?oc=5",
-   "published": "2026-12-12T10:25:08+00:00",
-   "title": "El Nino Has Hit Hard from California to the Amazon, and It's Not Over"
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYkhkTGxnN2wzNjVseHFCeVp4bXEyVWNXbklfWkRTWDFuQ2JnSTk3UGotd1RsRU9YZU5LNmt4aWdXU05wMzZxblR5LS1TZHF5WkIycXBvSG8xZDhfRVpEU2tyRFpCU3Z4bUxtcmhmQk9rd2REUkppRlhmMFFPYWVfOWIxUG45blY4eHNMVzlLbDRVdV81VDZ3NUdVeEM2aXlGQkt6aWc3b1JHRXFNTl91WDBJdENGR0JOUkF1TXUxWDRZRk9YLURQdXlyUE9GcGNyVmo1YmtFcXM3UkkyV0NMZ2NweWMzV0JQSmdqdWNqRF9sM1YwNngyWFBB?oc=5",
+   "published": "2026-12-12T11:48:13+00:00",
+   "title": "The Driest November on Record: How a Record El Niño Is Reaching Panama, and Then the Rest of Global Trade"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
   "names": [],
@@ -26622,6 +26655,11 @@
    {
     "published": "2026-12-12T10:25:08+00:00",
     "source": "Tempo.co English",
+    "trade": false
+   },
+   {
+    "published": "2026-12-12T11:48:13+00:00",
+    "source": "Portogente",
     "trade": false
    }
   ],
@@ -26633,7 +26671,8 @@
    "Ships & Ports",
    "Global Trade Magazine",
    "Puente de Mando",
-   "Tempo.co English"
+   "Tempo.co English",
+   "Portogente"
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
@@ -39161,42 +39200,6 @@
   "topic": "Windansea bluff stabilization project",
   "us": true
  },
- "winter-rain-ferry-cancellations-sbs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-05T11:47:11+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-05T11:47:11+00:00",
-  "headlines": [
-   "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-05T11:47:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMHpMWXlMZWpIV3J3UEJ0VnJUVHZjWFNxSl9FeFdvcHVrSzZHYVRFNFQtYkNNc25rNS1rMUppWmhiUm1ldndkVDNUT0NrT050LXF6R1lPQWZpN1dGZGNvQnlvUXlQdzJBdV9DZlJ30gFmQVVfeXFMTl9HVTNfM2Q5UDZOVHBxWWJnZmxPMkk3bzdqWWJLZHV6RlBPWjhvRjBFcU5YaWVtR0NmTFNOemZsMGpMeUJ5SWx3djhwN3h1Q3VZNTJscldRR01EYURONXhMQmxmSjV3?oc=5",
-   "published": "2026-12-05T11:06:52+00:00",
-   "title": "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMHpMWXlMZWpIV3J3UEJ0VnJUVHZjWFNxSl9FeFdvcHVrSzZHYVRFNFQtYkNNc25rNS1rMUppWmhiUm1ldndkVDNUT0NrT050LXF6R1lPQWZpN1dGZGNvQnlvUXlQdzJBdV9DZlJ30gFmQVVfeXFMTl9HVTNfM2Q5UDZOVHBxWWJnZmxPMkk3bzdqWWJLZHV6RlBPWjhvRjBFcU5YaWVtR0NmTFNOemZsMGpMeUJ5SWx3djhwN3h1Q3VZNTJscldRR01EYURONXhMQmxmSjV3?oc=5",
-  "names": [],
-  "one_line": "Heavy winter rain and strong winds cause slip accidents and cancel flights and ferry services.",
-  "recent": [
-   {
-    "published": "2026-12-05T11:06:52+00:00",
-    "source": "SBS 뉴스",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "SBS 뉴스"
-  ],
-  "title": "Winter Rain Causes Slip Accidents and Strong Winds Cancel Flights and Ferries",
-  "topic": "Winter rain cancels ferries",
-  "us": false
- },
  "wirral-man-bmw-fire-court": {
   "alerted": null,
   "big_sent": false,
@@ -39372,17 +39375,21 @@
   "headlines": [
    "British woman who was world's oldest person dies aged 117",
    "WORLD’S OLDEST PERSON ETHEL CATERHAM DIES AT 117\n\nEthel Caterham, recognized as the world’s oldest person and the last living person born in the 1900s, passed away peacefully in her sleep on the morning of December 10, 2026, at the age of 117, according to LongeviQuest.\n\nShe leaves behind a historic legacy as the longest-lived British person in history and the 10th oldest person ever recorded.\n\n#AllYouNeedToKnow",
-   "Ethel Caterham, world's oldest recorded person dies in her sleep at 117"
+   "Ethel Caterham, world's oldest recorded person dies in her sleep at 117",
+   "World's oldest person dies aged 117",
+   "World’s oldest person, Ethel Caterham, dies at 117 years and 111 days"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T11:38:10+00:00",
+  "last_seen": "2026-12-12T12:16:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXemFGby1oRG9iS0g2LTBnRm5YR05YSWluWjI1UDVvRW5iZXktT1ZIRjZZY2h4TUFmb2ZNVUhxN29kSGNJZEd0VnAwcXYtSm9PY1pYTGtrVTRFZUlWeFZB?oc=5",
-   "published": "2026-12-12T11:20:10+00:00",
-   "title": "Ethel Caterham, world's oldest recorded person dies in her sleep at 117"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fYVFsblNaYVRUN2RNRFF6NUFOeE1IbGVabFFMR21mYk52SjF3UC1hZXlUUURzVTJNMVNRZkpGUV9VUWRZdkF4c09LSzFTeWhHVjdPaDJB?oc=5",
+   "published": "2026-12-12T12:02:00+00:00",
+   "title": "World’s oldest person, Ethel Caterham, dies at 117 years and 111 days"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVG80YnFCcXZreUxzYkI3OUlxWUpTcUoxalJhSElsYVJ5RjdUSURSNHFfWVpxSXlVQmsyb1RXTHR5aGxGTWl4Q1RDTXJXOGRIZGVRbDE0YnVZQ1E?oc=5",
-  "names": [],
+  "names": [
+   "Ethel Caterham"
+  ],
   "one_line": "British woman who was world's oldest person dies aged 117.",
   "recent": [
    {
@@ -39394,13 +39401,20 @@
     "published": "2026-12-12T11:20:10+00:00",
     "source": "The Jerusalem Post",
     "trade": false
+   },
+   {
+    "published": "2026-12-12T12:02:00+00:00",
+    "source": "Ynetnews",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "BBC",
    "Facebook",
-   "The Jerusalem Post"
+   "The Jerusalem Post",
+   "Yahoo News Canada",
+   "Ynetnews"
   ],
   "title": "British woman who was world's oldest person dies aged 117",
   "topic": "Death of oldest person",
