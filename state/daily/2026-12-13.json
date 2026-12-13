@@ -1,5 +1,5 @@
 {
- "ai_calls": 8,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [
   {
@@ -283,6 +283,13 @@
    "score": 10,
    "story": "kettering-sudden-death-appeal",
    "title": "Police are appeal for witnesses following the sudden death of a man in Kettering",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "south-korean-mother-son-rescued-batangas",
+   "title": "South Korean mother, son rescued off Batangas after going missing at sea",
    "us": false
   }
  ],
