@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -632,6 +632,20 @@
    "score": 45,
    "story": "south-korean-mother-son-rescued-batangas",
    "title": "Korean mother, son rescued after going missing off Mabini, Batangas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gazipur-passenger-bus-fire",
+   "title": "WATCH VIRAL CCTV FOOTAGE: Passenger Bus & Massive Tanker Get Caught In A Terrifying Close Encounter On Slippery Road; Viewers Cannot Believe What Happens Next",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Med Emre spill slows leveling work at Cartagena port",
    "us": false
   }
  ],
