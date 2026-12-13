@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 75,
    "reason": "Procurement of military surveillance drones to protect a Black Sea port near the Ukraine conflict zone.",
    "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "All 19 Indian Crew Members Safe After Oil Tanker Attacked in Strait of Hormuz"
   }
  ],
  "items": [
@@ -490,6 +495,48 @@
    "story": "kanlaon-volcano-eruption",
    "title": "Kanlaon Volcano spews 3,000-meter ash plume in moderately explosive eruption",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "paturia-daulatdia-fog-ferry-disruption",
+   "title": "Fog disrupts ferry services on Paturia-Daulatdia, Aricha-Kazirhat routes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "worlds-oldest-person-dies",
+   "title": "THE GENTLE GOODBYE SHE WISHED FOR 🕊️🤍\n\nEthel Caterham, recognized as the world's oldest living person, passed away peacefully in her sleep on Thursday, December 10, 2026, at the age of 117. \n\nHer passing fulfills the simple wish she shared with LongeviQuest: \"When my time comes, I hope to go to bed one evening and not wake up in the morning.\"\n\nThe global research organization and database announced her passing on Friday.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "Passengers evacuated after vessel grounds in Leyte",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kabul-futsal-players-traffic-accident",
+   "title": "Three futsal players have been killed in a traffic accident in Kalakan district of Kabul province.\n\nThe Taliban’s district governor in Kalakan said on Saturday, December 12, that the accident occurred on Friday night, December 11.\n\nHe identified the victims as Sahel Sadat, Sayed Mubashir Sadat and Burhanuddin Sulaimankhel, residents of the Mashwani area of Kalakan district.\n\nRead more…",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "oxnard-car-crash-child-injured",
+   "title": "Child in unstable condition after injuries from Oxnard car crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "burke-lakefront-airport-tanker-crash",
+   "title": "2 injured after tanker crashes into Burke Lakefront Airport fence",
+   "us": true
   }
  ],
  "morning_sent": true,
