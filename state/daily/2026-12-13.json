@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -728,6 +728,13 @@
    "score": 25,
    "story": "scenic-eclipse-repairs-rio-de-janeiro",
    "title": "Scenic Eclipse Undergoes Repairs in Rio de Janeiro",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "PCG oversees evacuation of 345 from grounded vessel",
    "us": false
   }
  ],
