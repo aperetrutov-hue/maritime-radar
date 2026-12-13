@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Middle East conflict updates",
+   "title": "Middle East conflict: Key updates for UAE residents this evening, December 13"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military strike on cargo ships near Odesa",
+   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military strike on cargo ships near Odesa",
+   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa"
   }
  ],
  "items": [
@@ -964,6 +979,76 @@
    "story": "serbian-explosives-factory-explosion",
    "title": "Serbia mourns as factory explosions death toll rises to 13",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "otago-cruise-season-revenue",
+   "title": "Otago second-best region in near billion-dollar cruise season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "us-cruise-port-security-congestion",
+   "title": "'Follow All Signage': 11 U.S. Sailings Affected As Road Security Checkpoints Begin To Cause Congestion For Thousands Of Guests",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "karachi-water-tanker-motorcycle-crash",
+   "title": "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "engineering-disasters-retrospective",
+   "title": "7 major engineering disasters of last decade and what went wrong",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "poinsettia-plant-secrets",
+   "title": "Poinsettias: surprising secrets about the Christmas plant",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "suez-canal-transits-normalizing",
+   "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "marella-cruises-christmas-program",
+   "title": "Marella Cruises introduces Christmas programme across its 5-ship fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "marella-cruises-christmas-program",
+   "title": "Marella Cruises introduces fleetwide Christmas programme",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "amadeus-douro-itinerary-2028",
+   "title": "AMADEUS Douro unveils 8-day itinerary and included shore excursions for 2028 debut",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "msc-cruises-caribbean-winter-2028",
+   "title": "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule",
+   "us": true
   }
  ],
  "morning_sent": true,
