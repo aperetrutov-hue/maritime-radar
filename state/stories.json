@@ -6873,6 +6873,33 @@
   "topic": "Chesapeake Bay annual ship traffic",
   "us": true
  },
+ "chesterfield-mariners-football": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T10:59:10+00:00",
+  "headlines": [
+   "Chesterfield sink Mariners late on to go top of the league"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T10:59:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPck9ySkNsNXlWOVlWTGdqZmFlTEhBbWFGcExGU3p6NGxkWC1MSEVYVnQwQi0tamhlaU80VzdfNXBPWktyMUVtN3FLYVNjSl8yb0h0UkJaLXhMZzlCSENkRnlHWXo5MjVPcEhEcHJpaFVTZ0hiMGxTb0xLaXgxX1l3U1dhRlM3enQzYS1EYXZIdEVTdkM5ZXdFMzBjMkQyTkxXSjZpY0laXzllZ19vb2hLZ0oyQXdqYm1HVVR2UGNtRng5TjEyUzZTZjlBcw?oc=5",
+   "published": "2026-12-12T14:37:00+00:00",
+   "title": "Chesterfield sink Mariners late on to go top of the league"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPck9ySkNsNXlWOVlWTGdqZmFlTEhBbWFGcExGU3p6NGxkWC1MSEVYVnQwQi0tamhlaU80VzdfNXBPWktyMUVtN3FLYVNjSl8yb0h0UkJaLXhMZzlCSENkRnlHWXo5MjVPcEhEcHJpaFVTZ0hiMGxTb0xLaXgxX1l3U1dhRlM3enQzYS1EYXZIdEVTdkM5ZXdFMzBjMkQyTkxXSjZpY0laXzllZ19vb2hLZ0oyQXdqYm1HVVR2UGNtRng5TjEyUzZTZjlBcw?oc=5",
+  "names": [],
+  "one_line": "Chesterfield defeated the Mariners to take the top spot in the league.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Derbyshire Times"
+  ],
+  "title": "Chesterfield sink Mariners late on to go top of the league",
+  "topic": "soccer match result",
+  "us": false
+ },
  "chicago-man-damages-uscg-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -9648,29 +9675,25 @@
   "first_seen": "2026-12-11T22:54:29+00:00",
   "headlines": [
    "US Woman Dies On River Tubing Tour During Cruise Excursion",
-   "Cruise Passenger Blocks Poolside Space With Lounge Chair Barricade"
+   "Cruise Passenger Blocks Poolside Space With Lounge Chair Barricade",
+   "Mystery as cruise ship passenger, 74, dies when she began vomiting violently hours after rafting accident"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T17:35:49+00:00",
+  "last_seen": "2026-12-13T10:59:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BWVNoN194b2JTa2E5anU3aGhMTWR5RzRLQ3NCTmhVQzY0YTFXSUZWeUhGZ044SkJERHQ2emVLOHRtUVFkZ1RaUXltZDhUVHl0LU5IaE41dDVodGMzZEEtMGdLZTYzeTRkdlE?oc=5",
-   "published": "2026-12-12T17:03:00+00:00",
-   "title": "Cruise Passenger Blocks Poolside Space With Lounge Chair Barricade"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzQ3ZDE3ejlNOUg2Y0VwdlFVQ3ZKYmd2LWh4bktNTHhZZVIzRG00bElIdG0zbWY4RGYxdUFDUGttN01nVFQxUG5uZk9qdmZQUk5LX2x5Q2FHNDZMNmNtcEpUeWthLW9LSTVod2tlUzc1bnpVODRMZkdhWjExSTA0dWUzYjJnZzluRXd1SQ?oc=5",
+   "published": "2026-12-12T22:17:00+00:00",
+   "title": "Mystery as cruise ship passenger, 74, dies when she began vomiting violently hours after rafting accident"
   },
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoS3YzMkk3REJKRHh3eFMtVWRleW4weUtEWXZjQTFRcFdZYUYtaWF4TWE1YlNqNmZ6OTV4eksySXc3T09sWXJ2bG1Wc08zbnhUZHlVMHdOcmVtYndqNnJEOVFSZWJZN2l2YnhKNkFyV0tOTEZpUEFOTGx3?oc=5",
   "names": [],
   "one_line": "A US woman died during a river tubing tour while on a cruise ship excursion.",
-  "recent": [
-   {
-    "published": "2026-12-12T17:03:00+00:00",
-    "source": "Limapagi",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 42,
   "sources": [
    "AOL.com",
-   "Limapagi"
+   "Limapagi",
+   "The Sun"
   ],
   "title": "US Woman Dies On River Tubing Tour During Cruise Excursion",
   "topic": "Cruise excursion river tubing fatality",
@@ -14527,40 +14550,6 @@
   ],
   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
   "topic": "Godawaya shipwreck artefacts exhibition",
-  "us": false
- },
- "godzilla-megamullion-geological-site": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-06T10:29:54+00:00",
-  "headlines": [
-   "Godzilla Megamullion Named Geological Heritage Site"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T10:29:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVQ1cEhVZVZoZFVBYkFfYjRaMjhGMEd1eFYtWUd1X0RpdmxDMjQ0N0FtYTl3Tm1qUUp2Z2FLMEJCeUJlazU2MDdBUXdrSlVvVThWZnI0enVXX1RCUzdHMHlLM1h2OTkwZUhsS250SHlSODdyaVUxV293OFpkMjJYUExoQXBNQ1Q1Q29JYQ?oc=5",
-   "published": "2026-12-06T10:15:00+00:00",
-   "title": "Godzilla Megamullion Named Geological Heritage Site"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVQ1cEhVZVZoZFVBYkFfYjRaMjhGMEd1eFYtWUd1X0RpdmxDMjQ0N0FtYTl3Tm1qUUp2Z2FLMEJCeUJlazU2MDdBUXdrSlVvVThWZnI0enVXX1RCUzdHMHlLM1h2OTkwZUhsS250SHlSODdyaVUxV293OFpkMjJYUExoQXBNQ1Q1Q29JYQ?oc=5",
-  "names": [],
-  "one_line": "The Godzilla Megamullion has been named a geological heritage site.",
-  "recent": [
-   {
-    "published": "2026-12-06T10:15:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Godzilla Megamullion Named Geological Heritage Site",
-  "topic": "Godzilla Megamullion geological site",
   "us": false
  },
  "godzilla-x-kong-supernova-teaser": {
@@ -24454,42 +24443,6 @@
   "topic": "Cruise guest pools space controversy",
   "us": true
  },
- "norwegian-getaway-terminal-move": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-06T10:29:54+00:00",
-  "headlines": [
-   "Norwegian Getaway Boards at Terminal 6 and Returns to Terminal 5"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T10:29:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUtVSXlfQVp3ZmgxWkpHamVRR3dBcXZjeFBBSjVKeWxZS1pwWFZkcXY0d1U2MFZCc3liekxVaGUxaW9PVzN3OVBWb2J4MVAzLXAwRHJtb293SXdJNVBPaU16b05HOGJWaTF1aklRQkJ6V2daSV91NXZIblFIal9WYVlwUFZRLW9zT0J2ckNCanphOGc?oc=5",
-   "published": "2026-12-06T09:46:50+00:00",
-   "title": "Norwegian Getaway Boards at Terminal 6 and Returns to Terminal 5"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUtVSXlfQVp3ZmgxWkpHamVRR3dBcXZjeFBBSjVKeWxZS1pwWFZkcXY0d1U2MFZCc3liekxVaGUxaW9PVzN3OVBWb2J4MVAzLXAwRHJtb293SXdJNVBPaU16b05HOGJWaTF1aklRQkJ6V2daSV91NXZIblFIal9WYVlwUFZRLW9zT0J2ckNCanphOGc?oc=5",
-  "names": [
-   "Norwegian Getaway"
-  ],
-  "one_line": "The Norwegian Getaway changed terminals between Terminal 6 and Terminal 5.",
-  "recent": [
-   {
-    "published": "2026-12-06T09:46:50+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Norwegian Getaway Boards at Terminal 6 and Returns to Terminal 5",
-  "topic": "Norwegian Getaway terminal change",
-  "us": true
- },
  "norwegian-yacht-tragedy-diver-death": {
   "alerted": null,
   "big_sent": false,
@@ -25596,6 +25549,33 @@
   ],
   "title": "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing",
   "topic": "Okay Madam production briefing",
+  "us": false
+ },
+ "okotoks-parking-lot-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-13T10:59:10+00:00",
+  "headlines": [
+   "2 women killed in crash in Okotoks parking lot, man charged with impaired driving: RCMP"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T10:59:10+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObl9CSzlqT3pwWm1oSkZsSTFEcXdxWXVsNFlDQ1dqdjlNd0x5b0VmN1FBNkZjR3lmYXFIV2pBalJsd05SRHBNcjJ2dF9kUkZJWGNQN29QQnBOZnNiS2JYZkNuNkUyZmMwcVBIbHhGYloxLTVGSVRiWEREb3d6dkE3aGVPekY5cVlOOFU1d1pZVkplODhHNEJtYm5wMmZSQXdTVFZEVzhTSVM0Njg?oc=5",
+   "published": "2026-12-12T22:30:07+00:00",
+   "title": "2 women killed in crash in Okotoks parking lot, man charged with impaired driving: RCMP"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObl9CSzlqT3pwWm1oSkZsSTFEcXdxWXVsNFlDQ1dqdjlNd0x5b0VmN1FBNkZjR3lmYXFIV2pBalJsd05SRHBNcjJ2dF9kUkZJWGNQN29QQnBOZnNiS2JYZkNuNkUyZmMwcVBIbHhGYloxLTVGSVRiWEREb3d6dkE3aGVPekY5cVlOOFU1d1pZVkplODhHNEJtYm5wMmZSQXdTVFZEVzhTSVM0Njg?oc=5",
+  "names": [],
+  "one_line": "Two women were killed in a parking lot crash in Okotoks, resulting in impaired driving charges.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "CBC"
+  ],
+  "title": "2 women killed in crash in Okotoks parking lot, man charged with impaired driving: RCMP",
+  "topic": "parking lot car crash",
   "us": false
  },
  "olympia-woman-u-turn-school-bus-crash": {
@@ -34869,40 +34849,6 @@
   ],
   "title": "Toronto cop charged after man seriously injured in collision",
   "topic": "Toronto officer charged collision",
-  "us": false
- },
- "toronto-first-electric-ferry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-06T10:29:54+00:00",
-  "headlines": [
-   "Toronto's First Electric Ferry Arrives to Replace a Boat From 1963"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T10:29:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOamVNdWpHVnVxMWNlNXMtak1qWnl2U3NkM1pLUzFOdlNzSEJNMXZsMV9KTU9MR05EUi1QcDl6SEY4TUdZVnR3NXBVWnBEOERXenZIbm1ZMDMxNEJ5NHEtdERGN2hfdmY2SnhqbXRORWZBNEpHeHJ1eXVkV1JFVEtGN3FlbFZPRTZKNzhlMHdxU3BWcmRJcHRZamE5QVF3Zw?oc=5",
-   "published": "2026-12-06T09:49:17+00:00",
-   "title": "Toronto's First Electric Ferry Arrives to Replace a Boat From 1963"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOamVNdWpHVnVxMWNlNXMtak1qWnl2U3NkM1pLUzFOdlNzSEJNMXZsMV9KTU9MR05EUi1QcDl6SEY4TUdZVnR3NXBVWnBEOERXenZIbm1ZMDMxNEJ5NHEtdERGN2hfdmY2SnhqbXRORWZBNEpHeHJ1eXVkV1JFVEtGN3FlbFZPRTZKNzhlMHdxU3BWcmRJcHRZamE5QVF3Zw?oc=5",
-  "names": [],
-  "one_line": "Toronto's first electric ferry arrives to replace a vessel from 1963.",
-  "recent": [
-   {
-    "published": "2026-12-06T09:49:17+00:00",
-    "source": "ontariopost.ca",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "ontariopost.ca"
-  ],
-  "title": "Toronto's First Electric Ferry Arrives to Replace a Boat From 1963",
-  "topic": "Toronto electric ferry arrival",
   "us": false
  },
  "towboat-barges-steering-guide": {

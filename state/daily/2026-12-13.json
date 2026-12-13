@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -679,6 +679,27 @@
    "score": 60,
    "story": "coxs-bazar-fishing-trawler-sinking",
    "title": "Fishing trawler sinks after collision in Cox’s Bazar, 10 missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "cruise-excursion-river-tubing-death",
+   "title": "Mystery as cruise ship passenger, 74, dies when she began vomiting violently hours after rafting accident",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "okotoks-parking-lot-crash",
+   "title": "2 women killed in crash in Okotoks parking lot, man charged with impaired driving: RCMP",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "chesterfield-mariners-football",
+   "title": "Chesterfield sink Mariners late on to go top of the league",
    "us": false
   }
  ],
