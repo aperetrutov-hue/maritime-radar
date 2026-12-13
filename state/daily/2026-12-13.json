@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -618,6 +618,20 @@
    "score": 55,
    "story": "mv-filipinas-jagna-grounding-leyte",
    "title": "345 passengers evacuated from grounded vessel in Leyte",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-seeks-missing-sailing-trio-nc-florida",
+   "title": "Coast Guard seeks missing trio who sailed from North Carolina on trip to Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "south-korean-mother-son-rescued-batangas",
+   "title": "Korean mother, son rescued after going missing off Mabini, Batangas",
    "us": false
   }
  ],
