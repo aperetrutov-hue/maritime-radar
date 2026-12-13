@@ -1,6 +1,14 @@
 {
- "ai_calls": 3,
- "alerts": [],
+ "ai_calls": 4,
+ "alerts": [
+  {
+   "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "time": "2026-12-13T23:42:22+00:00",
+   "title": "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found",
+   "topic": "Cruise passenger missing St Kitts"
+  }
+ ],
  "blocked": [],
  "items": [
   {
@@ -44,6 +52,27 @@
    "story": "tulane-ul-womens-basketball",
    "title": "Tulane Defeats UL 71-60 in Women's Basketball Matchup at Avron Fogelman Arena",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-rough-seas-la-hawaii",
+   "title": "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ocean-city-shipwreck-anniversary",
+   "title": "125 years later, famed Ocean City shipwreck still holds mysteries",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found",
+   "us": false
   }
  ],
  "morning_sent": false,
