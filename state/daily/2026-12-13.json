@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1110,6 +1110,13 @@
    "score": 25,
    "story": "la-lune-wreck-exploration",
    "title": "La Lune wreck: robots explore a 17th-century warship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-tv-christmas-tradition",
+   "title": "Titanic and the Christmas tradition born from a television rivalry",
    "us": false
   }
  ],
