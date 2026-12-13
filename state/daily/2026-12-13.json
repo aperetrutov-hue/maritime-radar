@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1307,6 +1307,20 @@
    "score": 35,
    "story": "uscg-boating-flotation-devices-warning",
    "title": "USCG: Too Many Boaters Disregard Flotation Devices",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "flagler-beach-plane-crash",
+   "title": "Plane is towed away after crash landing on Flagler Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Man survives without life jacket after boat capsizes near San Francisco and his friends are killed",
    "us": true
   }
  ],
