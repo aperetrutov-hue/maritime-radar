@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Attacks in the Strait of Hormuz and Holiday in Iran to Rationalize Energy Consumption"
+  },
+  {
+   "conf": 75,
+   "reason": "Procurement of military surveillance drones to protect a Black Sea port near the Ukraine conflict zone.",
+   "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port"
   }
  ],
  "items": [
@@ -317,6 +322,55 @@
    "story": "flagler-beach-plane-crash",
    "title": "A plane crashed onto Flagler Beach Saturday just before noon",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wuhu-shipyard-45000-dwt-cargo-ship",
+   "title": "Wuhu Shipyard Weihai Shipbuilding Kicks Off Construction of First 45,000 DWT General Cargo Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "san-francisco-officer-involved-shooting",
+   "title": "Off-Duty Federal Officer Fatally Shoots Driver in San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "konya-trip-fatal-accident",
+   "title": "The Konya trip ended in death! An accident separated a couple who had been married for 6 months.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "Fuel tanker explosion at Jema Market leaves 2 dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "milwaukee-mosque-shooting-suspect",
+   "title": "Milwaukee Mosque Shooting Suspect Kaiden Fitterer Identified, Then Disturbing Racist Writings Emerge About His Hatred of Muslims",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "St. Kitts cruise passenger didn't go missing, left ship on choice",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aidaperla-rolling-stone-music-cruise",
+   "title": "AIDAperla Plans 7-Night Rolling Stone Cruise Without the Stones",
+   "us": false
   }
  ],
  "morning_sent": false,
