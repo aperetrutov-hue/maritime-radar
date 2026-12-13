@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1085,6 +1085,27 @@
    "story": "norwegian-aqua-rescues-stranded-boater",
    "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bangladesh-coast-guard-battery-scrap",
+   "title": "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "bangladesh-shipping-corporation-tanker-fire",
+   "title": "One dead as Bangladesh Shipping Corporation oil tanker catches fire in Ctg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "la-lune-wreck-exploration",
+   "title": "La Lune wreck: robots explore a 17th-century warship",
+   "us": false
   }
  ],
  "morning_sent": true,

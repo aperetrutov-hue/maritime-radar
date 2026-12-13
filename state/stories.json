@@ -2330,6 +2330,76 @@
   "topic": "security deployment in districts",
   "us": false
  },
+ "bangladesh-coast-guard-battery-scrap": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T18:23:39+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-13T18:23:39+00:00",
+  "headlines": [
+   "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T18:23:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkI1MVlKZnppdDZMbzYzd2JlM1NYZEg4TjJZS3dKTjlsN3lVSTAwWXE4ZEtmNzJpWmNXYmc0c2ZEM0prNU5HMTFJUGFuQlhXTURya1RNS0xOOUNaYjNzS3k1RnlYMHJPMFZzcXNTSXppVFNSTWZ4Zkl6UmVsVlp1Mg?oc=5",
+   "published": "2026-12-13T08:59:57+00:00",
+   "title": "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkI1MVlKZnppdDZMbzYzd2JlM1NYZEg4TjJZS3dKTjlsN3lVSTAwWXE4ZEtmNzJpWmNXYmc0c2ZEM0prNU5HMTFJUGFuQlhXTURya1RNS0xOOUNaYjNzS3k1RnlYMHJPMFZzcXNTSXppVFNSTWZ4Zkl6UmVsVlp1Mg?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard seized battery scrap near Patenga in Bangladesh.",
+  "recent": [
+   {
+    "published": "2026-12-13T08:59:57+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Daily Times Of Bangladesh"
+  ],
+  "title": "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga",
+  "topic": "Coast Guard seizes battery scrap",
+  "us": false
+ },
+ "bangladesh-shipping-corporation-tanker-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T18:23:39+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-13T18:23:39+00:00",
+  "headlines": [
+   "One dead as Bangladesh Shipping Corporation oil tanker catches fire in Ctg"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T18:23:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJT1docFNFem9zd29zTWlFak5zM1RoS3lhVEh1U2lRd2xJQ1dUZFV1Ykd1bjB2MGFOcDNtZjJUbElCZUVDRy11dTdya1lGLUxhb1VIbEVvZXhzSWE5YlktdmR3dzlEc2dINmtHYUQ1Nms5SU93?oc=5",
+   "published": "2026-12-13T12:49:00+00:00",
+   "title": "One dead as Bangladesh Shipping Corporation oil tanker catches fire in Ctg"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJT1docFNFem9zd29zTWlFak5zM1RoS3lhVEh1U2lRd2xJQ1dUZFV1Ykd1bjB2MGFOcDNtZjJUbElCZUVDRy11dTdya1lGLUxhb1VIbEVvZXhzSWE5YlktdmR3dzlEc2dINmtHYUQ1Nms5SU93?oc=5",
+  "names": [],
+  "one_line": "One person died after a Bangladesh Shipping Corporation oil tanker caught fire in Chittagong.",
+  "recent": [
+   {
+    "published": "2026-12-13T12:49:00+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "One dead as Bangladesh Shipping Corporation oil tanker catches fire in Ctg",
+  "topic": "Bangladesh oil tanker fire death",
+  "us": false
+ },
  "bastrop-prescribed-burn": {
   "alerted": null,
   "big_sent": false,
@@ -3428,40 +3498,6 @@
   ],
   "title": "Mishap starts fire and sets of fireworks display over Bonners Ferry",
   "topic": "Bonners Ferry park fire",
-  "us": true
- },
- "boston-cruise-port-parking-guide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "Boston Cruise Port Parking: Official Lot, Prices and Options"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:04:23+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/boston-cruise-port-parking/95298",
-   "published": "2026-12-06T18:01:12+00:00",
-   "title": "Boston Cruise Port Parking: Official Lot, Prices and Options"
-  },
-  "link": "https://www.cruisehive.com/boston-cruise-port-parking/95298",
-  "names": [],
-  "one_line": "A parking guide breaks down official lots, prices, and alternatives for the Boston cruise port.",
-  "recent": [
-   {
-    "published": "2026-12-06T18:01:12+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Boston Cruise Port Parking: Official Lot, Prices and Options",
-  "topic": "Boston cruise port parking guide",
   "us": true
  },
  "boston-to-europe-cruise-alternative": {
@@ -14913,40 +14949,6 @@
   "topic": "MV Barima ferry inquiry",
   "us": false
  },
- "hackney-restaurant-drumming-complaint": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:04:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYS1JRXFyRlFMTjd6ZHFUMGZqalNONDJHR3h2aXBnR2tpc3RQVzRnckR1VnZ5a0M1SXp6UWtOMVlfVEVaZWltSjdyeW80QldaZlZadFR3S2dyVUZqMDloZGw5Nlk5WU55SVdzVUZwemJidVNwc0k5ckxwczlsRXZVd2l6bk1LR2xmWnNqeGRmazAzclE2Z25iNmIxTl9RTlJF0gGmAUFVX3lxTE9aT1dRWXdXT2xUYTE4Y2RTYS1TLXZWSHltMjdzT1Y5M1NINFdQc3hzWGNLTGhTVTQ5NmYyclhpSTFIbWFfYXA5Q3ZqUUZoWi0tR05rd3VSYzZfb0dQeElXbkthWjhKalNBWU5US09kUExrTzJNM1dxalZSQXJtZTcxRGxFTl9SWkQzVFZncURmR2NBVTJDVHpTQTk0ZkFlMUlyc2w0TUE?oc=5",
-   "published": "2026-12-06T15:49:35+00:00",
-   "title": "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYS1JRXFyRlFMTjd6ZHFUMGZqalNONDJHR3h2aXBnR2tpc3RQVzRnckR1VnZ5a0M1SXp6UWtOMVlfVEVaZWltSjdyeW80QldaZlZadFR3S2dyVUZqMDloZGw5Nlk5WU55SVdzVUZwemJidVNwc0k5ckxwczlsRXZVd2l6bk1LR2xmWnNqeGRmazAzclE2Z25iNmIxTl9RTlJF0gGmAUFVX3lxTE9aT1dRWXdXT2xUYTE4Y2RTYS1TLXZWSHltMjdzT1Y5M1NINFdQc3hzWGNLTGhTVTQ5NmYyclhpSTFIbWFfYXA5Q3ZqUUZoWi0tR05rd3VSYzZfb0dQeElXbkthWjhKalNBWU5US09kUExrTzJNM1dxalZSQXJtZTcxRGxFTl9SWkQzVFZncURmR2NBVTJDVHpTQTk0ZkFlMUlyc2w0TUE?oc=5",
-  "names": [],
-  "one_line": "A Caribbean restaurant in Hackney faced complaints for loud drumming that disrupted nearby therapy sessions.",
-  "recent": [
-   {
-    "published": "2026-12-06T15:49:35+00:00",
-    "source": "My London",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "My London"
-  ],
-  "title": "Hackney Caribbean restaurant's drumming 'so loud that nearby therapy sessions were cut short'",
-  "topic": "Restaurant noise complaint",
-  "us": false
- },
  "halima-shipwreck-cuban-waters": {
   "alerted": null,
   "big_sent": false,
@@ -18529,6 +18531,39 @@
   "topic": "Truck plunges into KZN river",
   "us": false
  },
+ "la-lune-wreck-exploration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T18:23:39+00:00",
+  "headlines": [
+   "La Lune wreck: robots explore a 17th-century warship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T18:23:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcmVKSTJnTGVTV2M5dmJDaldvLUhmR29GNTcyN2h1OENSQUlsMzRjYTlRcjBSdzUyc3dKZ1NyS0NYVEtfSFUtS3RWOTkyWTVuMGlYbTdtNkZXdWhvSENKSktERjNqUjZ2SU5lZ2dJQmdPWkVNb2tKRUhrTF9VRVVvSk1FSzhOd1I1ODBaLTZCcFNVSVJ5eFFhMjhvQ25NQ2UtZldPNW1KUWhUREVTTEFfQnFfNWpuYmhUZGkxbDdR?oc=5",
+   "published": "2026-12-13T18:20:11+00:00",
+   "title": "La Lune wreck: robots explore a 17th-century warship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcmVKSTJnTGVTV2M5dmJDaldvLUhmR29GNTcyN2h1OENSQUlsMzRjYTlRcjBSdzUyc3dKZ1NyS0NYVEtfSFUtS3RWOTkyWTVuMGlYbTdtNkZXdWhvSENKSktERjNqUjZ2SU5lZ2dJQmdPWkVNb2tKRUhrTF9VRVVvSk1FSzhOd1I1ODBaLTZCcFNVSVJ5eFFhMjhvQ25NQ2UtZldPNW1KUWhUREVTTEFfQnFfNWpuYmhUZGkxbDdR?oc=5",
+  "names": [],
+  "one_line": "Robots explore the 17th-century warship wreck La Lune.",
+  "recent": [
+   {
+    "published": "2026-12-13T18:20:11+00:00",
+    "source": "KarloBag.eu",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "KarloBag.eu"
+  ],
+  "title": "La Lune wreck: robots explore a 17th-century warship",
+  "topic": "La Lune shipwreck robot exploration",
+  "us": false
+ },
  "lake-george-boat-fire-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -21394,40 +21429,6 @@
   "title": "Milwaukee Mosque Shooting Suspect Kaiden Fitterer Identified, Then Disturbing Racist Writings Emerge About His Hatred of Muslims",
   "topic": "Milwaukee mosque shooting suspect",
   "us": true
- },
- "miros-technology-rev-ocean": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "Miros Technology Selected for REV Ocean Research Vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:04:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnFYVDNFRFIxRk5EczJNS3VJMktoS0xNdHFnTEhWOUNuOHJ0ZWZleGFrX3BGNkxpODE3N295RGdJcEZDLUVnY3pDX0N5VHlVT2Z3QkhxN3RERElLY0l0U1lRRjVlOVNCUS1hM0E3UmtCa1JPd2JjSVM3cEF4RkR5MXNWMjVMeFI1VjBTMVB1dw?oc=5",
-   "published": "2026-12-06T17:06:50+00:00",
-   "title": "Miros Technology Selected for REV Ocean Research Vessel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnFYVDNFRFIxRk5EczJNS3VJMktoS0xNdHFnTEhWOUNuOHJ0ZWZleGFrX3BGNkxpODE3N295RGdJcEZDLUVnY3pDX0N5VHlVT2Z3QkhxN3RERElLY0l0U1lRRjVlOVNCUS1hM0E3UmtCa1JPd2JjSVM3cEF4RkR5MXNWMjVMeFI1VjBTMVB1dw?oc=5",
-  "names": [],
-  "one_line": "Miros Technology was selected to provide equipment for the REV Ocean research vessel.",
-  "recent": [
-   {
-    "published": "2026-12-06T17:06:50+00:00",
-    "source": "Ships Monthly",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Ships Monthly"
-  ],
-  "title": "Miros Technology Selected for REV Ocean Research Vessel",
-  "topic": "Miros technology on research vessel",
-  "us": false
  },
  "misc-ocean-fortune-ammonia-carriers": {
   "alerted": null,
@@ -30914,40 +30915,6 @@
   "topic": "Smartphone SOS emergency features",
   "us": true
  },
- "smith-haven-mall-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "Car crashes into Dick’s Sporting Goods at Smith Haven Mall"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:04:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODVQR2J0Z3FuN0pmTHFXMmFmVEZaeTZHalJfV2RPZFNDUngzOHd3dS1FSFVNaURDYzBDTnJXbl9FS0JxSkpUR2djamJ0eGtZb29Md3FxZFlOUXA5V1RNeE5nMHBpeXN3QnVfQVBYWTVkUDVWcW1mbkpSLWx5QmhnYWVVcGQyRl8yR041VjN5S3ZfSTVTSFd6djZZRVR2bnVablhrQ0tB?oc=5",
-   "published": "2026-12-06T16:21:43+00:00",
-   "title": "Car crashes into Dick’s Sporting Goods at Smith Haven Mall"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODVQR2J0Z3FuN0pmTHFXMmFmVEZaeTZHalJfV2RPZFNDUngzOHd3dS1FSFVNaURDYzBDTnJXbl9FS0JxSkpUR2djamJ0eGtZb29Md3FxZFlOUXA5V1RNeE5nMHBpeXN3QnVfQVBYWTVkUDVWcW1mbkpSLWx5QmhnYWVVcGQyRl8yR041VjN5S3ZfSTVTSFd6djZZRVR2bnVablhrQ0tB?oc=5",
-  "names": [],
-  "one_line": "A car crashed into a Dick's Sporting Goods store at the Smith Haven Mall.",
-  "recent": [
-   {
-    "published": "2026-12-06T16:21:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Car crashes into Dick’s Sporting Goods at Smith Haven Mall",
-  "topic": "Car crashes into mall",
-  "us": true
- },
  "smoky-mountains-cabin-getaway": {
   "alerted": null,
   "big_sent": false,
@@ -38526,40 +38493,6 @@
   ],
   "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court",
   "topic": "Wirral man BMW fire court",
-  "us": false
- },
- "wolverhampton-wanderers-championship-standings": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T18:04:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVRfSWFJYl9oMjZod2VBbExfMDBJeXlxWEN1YWIyQVdfSU14N1dCWkdKS0VreTJqNVJTdFhDVjJWcFF2ZURBRERHdkZ4Mm9kQmwtUXByY2pIdUFqNkZQUlhQcmxDZXFwdE0yUHNycXVTQ1ZvZlZRbDZYZ05iYldYZzBYbUQ5OFpQdFROeGM3cUhDcnhwNW9IZ0h5cmdNaHBY?oc=5",
-   "published": "2026-12-06T11:28:20+00:00",
-   "title": "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVRfSWFJYl9oMjZod2VBbExfMDBJeXlxWEN1YWIyQVdfSU14N1dCWkdKS0VreTJqNVJTdFhDVjJWcFF2ZURBRERHdkZ4Mm9kQmwtUXByY2pIdUFqNkZQUlhQcmxDZXFwdE0yUHNycXVTQ1ZvZlZRbDZYZ05iYldYZzBYbUQ5OFpQdFROeGM3cUhDcnhwNW9IZ0h5cmdNaHBY?oc=5",
-  "names": [],
-  "one_line": "Wolverhampton Wanderers took the lead in the championship standings after 19 matches.",
-  "recent": [
-   {
-    "published": "2026-12-06T11:28:20+00:00",
-    "source": "SSBCrack",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SSBCrack"
-  ],
-  "title": "Wolverhampton Wanderers Lead the Championship Standings After 19 Matches",
-  "topic": "Football championship standings",
   "us": false
  },
  "woman-swept-into-lake-michigan": {
