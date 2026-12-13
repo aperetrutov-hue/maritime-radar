@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 80,
    "reason": "Supertanker carrying oil attacked or on fire in a conflict context",
    "title": "Supertanker carrying 2 million barrels of oil on fire"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: What the Hormuz: Sail the Strait or Sell Your Tankers - U.S. Pressures Owners"
   }
  ],
  "items": [
