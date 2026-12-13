@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -824,6 +824,20 @@
    "score": 0,
    "story": "worlds-oldest-person-dies",
    "title": "A 116-year-old woman becomes the world's oldest living person: Her secret turns out to be very simple.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "derailment-halts-rail-link-with-sylhet",
+   "title": "Derailment halts rail link with Sylhet",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "Jema tanker explosion kills two and injures at least 100",
    "us": false
   }
  ],
