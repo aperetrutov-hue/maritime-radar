@@ -4373,42 +4373,6 @@
   "topic": "Tanker crashes into airport fence",
   "us": true
  },
- "burnley-preston-football-match": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T19:31:09+00:00",
-  "brk_score": 0,
-  "eff": -60,
-  "first_seen": "2026-12-06T19:31:09+00:00",
-  "headlines": [
-   "Reo Hatate gives Burnley the lead against Preston at 17 minutes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T19:31:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEVoS0VDNlA2UjZWU3dGRmxoVVNxampYOXpPVkdkdzRlREdpSURfNFVPQ2pqaTBZSS14NW9oUF84ZTMtR0E3YXZGXzUtdWVSVGVtZ25SOW92d000bHpkV1RmdDhzUVNkLTBVUENjVzFuUjdxelF4UVhFQ3VaN1VVYnhsQ1pHX3VaaVB6ZkpSc1Zva3g2?oc=5",
-   "published": "2026-12-06T12:34:14+00:00",
-   "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEVoS0VDNlA2UjZWU3dGRmxoVVNxampYOXpPVkdkdzRlREdpSURfNFVPQ2pqaTBZSS14NW9oUF84ZTMtR0E3YXZGXzUtdWVSVGVtZ25SOW92d000bHpkV1RmdDhzUVNkLTBVUENjVzFuUjdxelF4UVhFQ3VaN1VVYnhsQ1pHX3VaaVB6ZkpSc1Zva3g2?oc=5",
-  "names": [],
-  "one_line": "Reo Hatate scored to give Burnley the lead against Preston in a football match.",
-  "recent": [
-   {
-    "published": "2026-12-06T12:34:14+00:00",
-    "source": "SSBCrack",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SSBCrack"
-  ],
-  "title": "Reo Hatate gives Burnley the lead against Preston at 17 minutes",
-  "topic": "Burnley football match score",
-  "us": false
- },
  "c3-submarine-malaga-wreck": {
   "alerted": null,
   "big_sent": false,
@@ -16399,6 +16363,39 @@
   "topic": "I-55 semitrailer crash",
   "us": true
  },
+ "iconic-cruise-company-shutdown": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T19:40:55+00:00",
+  "headlines": [
+   "Iconic cruise company to shut down after 41 years"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T19:40:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUZMdHN1bGl3VG1mcHFldmEzaTVweHg4WGk5UmszN0hhMllDSDVZU3VMV2w1UUFmck5ZaUtETllXS0hkaXVNS3pVMUFOdHlHVU5oS1Z4MEF4Ty1WNGdnbk1YWGVhVkdENFcwQzV3VkxIeTNCZlpxMU9lLWVzVHdxcUlnanhEVmFURXc?oc=5",
+   "published": "2026-12-13T19:31:59+00:00",
+   "title": "Iconic cruise company to shut down after 41 years"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUZMdHN1bGl3VG1mcHFldmEzaTVweHg4WGk5UmszN0hhMllDSDVZU3VMV2w1UUFmck5ZaUtETllXS0hkaXVNS3pVMUFOdHlHVU5oS1Z4MEF4Ty1WNGdnbk1YWGVhVkdENFcwQzV3VkxIeTNCZlpxMU9lLWVzVHdxcUlnanhEVmFURXc?oc=5",
+  "names": [],
+  "one_line": "An iconic cruise company is shutting down operations after 41 years.",
+  "recent": [
+   {
+    "published": "2026-12-13T19:31:59+00:00",
+    "source": "www.thestreet.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "www.thestreet.com"
+  ],
+  "title": "Iconic cruise company to shut down after 41 years",
+  "topic": "Cruise company shutting down",
+  "us": true
+ },
  "iconsiam-pier-ferry-collision": {
   "alerted": null,
   "big_sent": false,
@@ -16570,34 +16567,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T15:10:24+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-13T19:40:55+00:00",
+  "brk_score": 40,
   "first_seen": "2026-12-13T15:10:24+00:00",
   "headlines": [
-   "Indonesia military helicopter crash kills six, injures another"
+   "Indonesia military helicopter crash kills six, injures another",
+   "Six killed in Indonesian military helicopter crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T15:10:24+00:00",
+  "last_seen": "2026-12-13T19:40:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
-   "published": "2026-12-13T13:37:52+00:00",
-   "title": "Indonesia military helicopter crash kills six, injures another"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
+   "published": "2026-12-13T19:29:09+00:00",
+   "title": "Six killed in Indonesian military helicopter crash"
   },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
   "names": [],
-  "one_line": "An Indonesian military helicopter crash killed six people and injured another.",
+  "one_line": "Six people were killed in an Indonesian military helicopter crash.",
   "recent": [
    {
     "published": "2026-12-13T13:37:52+00:00",
     "source": "Dawn",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T19:29:09+00:00",
+    "source": "Sharjah24",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 40,
   "sources": [
-   "Dawn"
+   "Dawn",
+   "Sharjah24"
   ],
-  "title": "Indonesia military helicopter crash kills six, injures another",
+  "title": "Six killed in Indonesian military helicopter crash",
   "topic": "Indonesia military helicopter crash",
   "us": false
  },
@@ -19509,6 +19513,41 @@
   "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
   "topic": "Lowest astronomical tide and chart datum",
   "us": false
+ },
+ "lusby-road-rage-vehicle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T19:40:55+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-13T19:40:55+00:00",
+  "headlines": [
+   "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T19:40:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFGTHhrS2N1Z3lsVms3dGZzeGxmcTNJUXNXaVNZR0JIRWFBbUxUc1Q3M2x6OEUtdHJ6Z3k1YUlIZWJJMURkN1AzWk5ONlJPeTdWdGgwMXBBRXN4N2Y0VHltZlk4M1NoT0E1bkNyUy0wQmhwbGE2aVpVZjFzdFV4RkZkU1pSQzRVb2JiVlh4Ql9Ec3ZWYks5MmNoSm9JejFHMU5DbXhJdV9md2tJNm5TLXVQWnZyZVJCVXRtYUZ1Zw?oc=5",
+   "published": "2026-12-13T16:15:05+00:00",
+   "title": "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFGTHhrS2N1Z3lsVms3dGZzeGxmcTNJUXNXaVNZR0JIRWFBbUxUc1Q3M2x6OEUtdHJ6Z3k1YUlIZWJJMURkN1AzWk5ONlJPeTdWdGgwMXBBRXN4N2Y0VHltZlk4M1NoT0E1bkNyUy0wQmhwbGE2aVpVZjFzdFV4RkZkU1pSQzRVb2JiVlh4Ql9Ec3ZWYks5MmNoSm9JejFHMU5DbXhJdV9md2tJNm5TLXVQWnZyZVJCVXRtYUZ1Zw?oc=5",
+  "names": [],
+  "one_line": "A vehicle crashed into a guardrail following a road rage incident in Lusby.",
+  "recent": [
+   {
+    "published": "2026-12-13T16:15:05+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby",
+  "topic": "Lusby road rage vehicle crash",
+  "us": true
  },
  "maasvlakte-hydrogen-pipeline-fire": {
   "alerted": null,
@@ -34649,6 +34688,39 @@
   "topic": "Toronto officer charged collision",
   "us": false
  },
+ "townsville-shipwreck-detective-stem-superstar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T19:40:55+00:00",
+  "headlines": [
+   "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T19:40:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZnNibWZocF9SVGgtY3FLVzB5a2stU2xMU3oxQ1owS1lXTW9taENpQWIxR2JDTjUzVXpTOFRyckJDQmVWWDd5WW5aOU1UU1ZuRl9SWVBnU2U1ZDdBTlFQZmhlSTlhZzlpUzgtQmxPUFFXYnR1Qmx0R1B0amFza3VXS2ZYNFZBWHZ6NV9vdjdpUDV2Qk1YMTV4dHF1VDlrejN6Z3NGam44THItbVpZbUpIS0pBd0hNLTA1dFd4d1VvbVpIajhkNGFuclNNMUt0WTcySWgzZ09CZlRYX1dxcVoybnBtZVk3TE0tTUowczBld0FMNlhUUTIzQkV6bWN6eWlJbkJhcXUyTmM2WXls?oc=5",
+   "published": "2026-12-13T19:02:02+00:00",
+   "title": "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZnNibWZocF9SVGgtY3FLVzB5a2stU2xMU3oxQ1owS1lXTW9taENpQWIxR2JDTjUzVXpTOFRyckJDQmVWWDd5WW5aOU1UU1ZuRl9SWVBnU2U1ZDdBTlFQZmhlSTlhZzlpUzgtQmxPUFFXYnR1Qmx0R1B0amFza3VXS2ZYNFZBWHZ6NV9vdjdpUDV2Qk1YMTV4dHF1VDlrejN6Z3NGam44THItbVpZbUpIS0pBd0hNLTA1dFd4d1VvbVpIajhkNGFuclNNMUt0WTcySWgzZ09CZlRYX1dxcVoybnBtZVk3TE0tTUowczBld0FMNlhUUTIzQkV6bWN6eWlJbkJhcXUyTmM2WXls?oc=5",
+  "names": [],
+  "one_line": "A Townsville shipwreck researcher has been named one of Australia's STEM Superstars.",
+  "recent": [
+   {
+    "published": "2026-12-13T19:02:02+00:00",
+    "source": "Townsville Bulletin",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Townsville Bulletin"
+  ],
+  "title": "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28",
+  "topic": "Townsville shipwreck detective STEM award",
+  "us": false
+ },
  "train-truck-collision-biloxi": {
   "alerted": null,
   "big_sent": false,
@@ -38005,42 +38077,6 @@
   ],
   "title": "Hometown Holidays brings community together for Christmas festivities",
   "topic": "Weekend event guide",
-  "us": true
- },
- "west-hollywood-cybertruck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T19:31:09+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-06T19:31:09+00:00",
-  "headlines": [
-   "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T19:31:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTcxNzlmVmh3WUlqNDhYUHVlMmxaZjZaVGtlZXZwNVFHeDlUNTZreC1PM1VFcjc2Q3VUeTI2dGdmTWQydWNQN0VjQ3E1d1d5UlVvaFBEcGN3dTAzWWx5RV92Nng2SGUwaHVmMkp4SV9sOHdoTDAtSjdvblNPcVgwZVdKLTNFVkxMQTdKX19UMzhnek91THE4TG85VHVkbDFvd3hzZllvWTR0aElDTG90cEU3TmhxMUhKNXVBMmVJTFBNRVBRVGFWcDNzdldhR2pM?oc=5",
-   "published": "2026-12-06T09:21:34+00:00",
-   "title": "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTcxNzlmVmh3WUlqNDhYUHVlMmxaZjZaVGtlZXZwNVFHeDlUNTZreC1PM1VFcjc2Q3VUeTI2dGdmTWQydWNQN0VjQ3E1d1d5UlVvaFBEcGN3dTAzWWx5RV92Nng2SGUwaHVmMkp4SV9sOHdoTDAtSjdvblNPcVgwZVdKLTNFVkxMQTdKX19UMzhnek91THE4TG85VHVkbDFvd3hzZllvWTR0aElDTG90cEU3TmhxMUhKNXVBMmVJTFBNRVBRVGFWcDNzdldhR2pM?oc=5",
-  "names": [],
-  "one_line": "A Tesla Cybertruck was involved in a fiery crash at a West Hollywood gas station.",
-  "recent": [
-   {
-    "published": "2026-12-06T09:21:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Another Fiery Crash at a West Hollywood Gas Station – This Time Involving a Tesla Cybertruck",
-  "topic": "Tesla Cybertruck gas station crash",
   "us": true
  },
  "west-knox-county-diesel-spill": {

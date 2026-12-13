@@ -1,5 +1,5 @@
 {
- "ai_calls": 49,
+ "ai_calls": 50,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1118,6 +1118,34 @@
    "story": "titanic-tv-christmas-tradition",
    "title": "Titanic and the Christmas tradition born from a television rivalry",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "townsville-shipwreck-detective-stem-superstar",
+   "title": "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "lusby-road-rage-vehicle-crash",
+   "title": "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "indonesia-military-helicopter-crash",
+   "title": "Six killed in Indonesian military helicopter crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "iconic-cruise-company-shutdown",
+   "title": "Iconic cruise company to shut down after 41 years",
+   "us": true
   }
  ],
  "morning_sent": true,
