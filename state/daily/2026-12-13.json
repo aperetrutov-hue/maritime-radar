@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 85,
    "reason": "Special forces military submarine development by Vietnam.",
    "title": "Vietnam's TN-03 special forces submarine: a hybrid submarine and speedboat, operating in three modes."
+  },
+  {
+   "conf": 80,
+   "reason": "Supertanker carrying oil attacked or on fire in a conflict context",
+   "title": "Supertanker carrying 2 million barrels of oil on fire"
   }
  ],
  "items": [
@@ -667,6 +672,13 @@
    "score": 55,
    "story": "anzali-port-ship-sinks",
    "title": "Azerbaijani cargo ship docks in Iran after 52-hour rescue operation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coxs-bazar-fishing-trawler-sinking",
+   "title": "Fishing trawler sinks after collision in Cox’s Bazar, 10 missing",
    "us": false
   }
  ],

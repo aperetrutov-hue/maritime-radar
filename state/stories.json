@@ -9284,6 +9284,41 @@
   "topic": "DUI suspect crashes into guardrail",
   "us": true
  },
+ "coxs-bazar-fishing-trawler-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T10:20:28+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-13T10:20:28+00:00",
+  "headlines": [
+   "Fishing trawler sinks after collision in Cox’s Bazar, 10 missing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T10:20:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHcwNmN4d25RdWxpT0dsWTcxRjhvYl92Y3RmSFB6TklfenJ3bmx6UWl4S2JxTlM3djBPVTdVSUtQaTRWb3Z2ZFJmZXZZeS0zZjJ1eDNSMFh1MmQxNjJlOWtQbGRsZXpoV2lQZUVCbVNsYWV4aXRSS0gxQll2QnRRQnhGVllKLWM?oc=5",
+   "published": "2026-12-13T10:07:19+00:00",
+   "title": "Fishing trawler sinks after collision in Cox’s Bazar, 10 missing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHcwNmN4d25RdWxpT0dsWTcxRjhvYl92Y3RmSFB6TklfenJ3bmx6UWl4S2JxTlM3djBPVTdVSUtQaTRWb3Z2ZFJmZXZZeS0zZjJ1eDNSMFh1MmQxNjJlOWtQbGRsZXpoV2lQZUVCbVNsYWV4aXRSS0gxQll2QnRRQnhGVllKLWM?oc=5",
+  "names": [],
+  "one_line": "A fishing trawler sank after a collision off Cox's Bazar, leaving 10 people missing.",
+  "recent": [
+   {
+    "published": "2026-12-13T10:07:19+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Daily Times Of Bangladesh"
+  ],
+  "title": "Fishing trawler sinks after collision in Cox’s Bazar, 10 missing",
+  "topic": "fishing trawler collision",
+  "us": false
+ },
  "cozumel-crocodile-attack": {
   "alerted": null,
   "big_sent": false,
