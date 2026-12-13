@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -370,6 +370,41 @@
    "score": 20,
    "story": "aidaperla-rolling-stone-music-cruise",
    "title": "AIDAperla Plans 7-Night Rolling Stone Cruise Without the Stones",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "interstate-76-portage-county-crash",
+   "title": "Two Akron Women Killed in Interstate 76 Crash With Semitrailer in Portage County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "southern-state-parkway-guilty-plea",
+   "title": "Queens man pleads guilty in connection with Southern State Parkway crash that killed uncle",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "worlds-oldest-person-dies",
+   "title": "World's oldest person Ethel Caterham dies at 117",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "weather-forecast-rain-wind",
+   "title": "Saturday morning weather update (Dec. 12)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dolphin-autonomous-submersible-vietnam",
+   "title": "Discover the DOLPHIN autonomous submersible, designed and manufactured by Vietnamese engineers.",
    "us": false
   }
  ],
