@@ -1839,42 +1839,6 @@
   "topic": "Supermassive black holes spotted",
   "us": false
  },
- "atmore-i65-tractor-trailer-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T03:24:31+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-06T03:24:31+00:00",
-  "headlines": [
-   "32-year-old man killed in crash with tractor trailer on I-65 in Atmore"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T03:24:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUnEtekk3bGNWMUVOcG40d0hZa3ZyZUN6UEYtall0NVY4eDV4WUZkUGtvU3NFd0xmTmw4MWdkZzBnWUhRSENPUU5DU0N5eWcyREdwMHp6WHhZT1dIb2pzaVVPMkhya1MzZDFjUDhEODVIa0NKZUp6UmJQN2t0TUY5QzF5dmtNTGExeURLRU9JeTRiSUkwdGw4TndsUVNnNFU0eTBhdEtiRUdTMDktXzdGZ2RKcUR5QQ?oc=5",
-   "published": "2026-12-05T17:14:57+00:00",
-   "title": "32-year-old man killed in crash with tractor trailer on I-65 in Atmore"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUnEtekk3bGNWMUVOcG40d0hZa3ZyZUN6UEYtall0NVY4eDV4WUZkUGtvU3NFd0xmTmw4MWdkZzBnWUhRSENPUU5DU0N5eWcyREdwMHp6WHhZT1dIb2pzaVVPMkhya1MzZDFjUDhEODVIa0NKZUp6UmJQN2t0TUY5QzF5dmtNTGExeURLRU9JeTRiSUkwdGw4TndsUVNnNFU0eTBhdEtiRUdTMDktXzdGZ2RKcUR5QQ?oc=5",
-  "names": [],
-  "one_line": "A 32-year-old man was killed in a collision involving a tractor-trailer on I-65 in Atmore.",
-  "recent": [
-   {
-    "published": "2026-12-05T17:14:57+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "32-year-old man killed in crash with tractor trailer on I-65 in Atmore",
-  "topic": "Fatal crash on I-65",
-  "us": true
- },
  "austin-wildfire-protection-plan": {
   "alerted": null,
   "big_sent": false,
@@ -12631,6 +12595,41 @@
   "topic": "Marine oil from fish waste",
   "us": false
  },
+ "flagler-beach-plane-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T03:34:52+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-13T03:34:52+00:00",
+  "headlines": [
+   "A plane crashed onto Flagler Beach Saturday just before noon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T03:34:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzN5cUtmeTU5cFNvdjVLbzRxckhBNFh2NS0xNmlGOTd0WWllN3BwYWVfM1pnZ21zZGZYTXBDQ2R3UnpGaE9PdTFPRVZRWVJHRmpWbTJIbUlSTU0zOXNqcDlZSkU0Nm9hOHZHeHJKNHZWdzlPNTUwdVIxdUlEdE41T2pGWWQzd3hnYkl2alpWMnZDQWU3NTFoSldQaVdNN3lCTlBNOWZqNktlX1gzWFdRdVd2eXMycFhMSmxRSjA5VUtCY0ZKTTJSRkYzVGxFLWUw?oc=5",
+   "published": "2026-12-12T17:46:44+00:00",
+   "title": "A plane crashed onto Flagler Beach Saturday just before noon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzN5cUtmeTU5cFNvdjVLbzRxckhBNFh2NS0xNmlGOTd0WWllN3BwYWVfM1pnZ21zZGZYTXBDQ2R3UnpGaE9PdTFPRVZRWVJHRmpWbTJIbUlSTU0zOXNqcDlZSkU0Nm9hOHZHeHJKNHZWdzlPNTUwdVIxdUlEdE41T2pGWWQzd3hnYkl2alpWMnZDQWU3NTFoSldQaVdNN3lCTlBNOWZqNktlX1gzWFdRdVd2eXMycFhMSmxRSjA5VUtCY0ZKTTJSRkYzVGxFLWUw?oc=5",
+  "names": [],
+  "one_line": "A small plane crashed onto Flagler Beach in Florida.",
+  "recent": [
+   {
+    "published": "2026-12-12T17:46:44+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "A plane crashed onto Flagler Beach Saturday just before noon",
+  "topic": "Plane crash on Flagler Beach",
+  "us": true
+ },
  "flanders-three-car-collision": {
   "alerted": null,
   "big_sent": false,
@@ -13057,42 +13056,6 @@
   ],
   "title": "The rats prepare to leave the sinking ship",
   "topic": "football commentary idiom",
-  "us": false
- },
- "forbes-vehicle-flips-guardrail": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T03:24:31+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-06T03:24:31+00:00",
-  "headlines": [
-   "Man injured after vehicle flips, hits bridge guardrail in Forbes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T03:24:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVJJR2xTT2MwLXYwbmJ0OVBPX2NwRy16VENPWVZrakZsYWpja3VZTEZUT19MVEpzOHRlRnl0MU1xQ0FfY21sdjdzQUlQc0Q1bGhvR21RdVJYQko5eV82MGpWRUd4OU5pclZNMy1FM2VWSzhNa0pwSllNYjctVzhGSFM0WjAxdTBwZnpHUzFMZUFIMngxNHBPM0xMcVBFVExPZHpwWGhyc0ViUllq?oc=5",
-   "published": "2026-12-06T00:33:47+00:00",
-   "title": "Man injured after vehicle flips, hits bridge guardrail in Forbes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVJJR2xTT2MwLXYwbmJ0OVBPX2NwRy16VENPWVZrakZsYWpja3VZTEZUT19MVEpzOHRlRnl0MU1xQ0FfY21sdjdzQUlQc0Q1bGhvR21RdVJYQko5eV82MGpWRUd4OU5pclZNMy1FM2VWSzhNa0pwSllNYjctVzhGSFM0WjAxdTBwZnpHUzFMZUFIMngxNHBPM0xMcVBFVExPZHpwWGhyc0ViUllq?oc=5",
-  "names": [],
-  "one_line": "A man was injured after his vehicle flipped and struck a bridge guardrail in Forbes.",
-  "recent": [
-   {
-    "published": "2026-12-06T00:33:47+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man injured after vehicle flips, hits bridge guardrail in Forbes",
-  "topic": "Vehicle flips into bridge guardrail",
   "us": false
  },
  "former-alabama-qb-michigan-commentary": {
@@ -22312,40 +22275,6 @@
   "topic": "Suspected murder on cruise ship",
   "us": true
  },
- "msc-splendida-copacabana-new-year": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-06T03:24:31+00:00",
-  "headlines": [
-   "MSC Splendida Plans a 9 P.M. Copacabana Stop for New Year’s"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T03:24:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFN5OFFuejFia2JGVDBwUDdTUk0yYUVRT0cyejE4OHd2T0g2V2J3dmpSVENndWxYNzViWjdDc09JeU5qQmhTLWhSOUxKS0dYcnlXd1U3eW9DMklCSWpOWnBPNUFXdjBud1NKS2dfR2UxZUcxalNxbGxMeGNZX2dGRG5ndlMxUjZRTnN3TEV4VQ?oc=5",
-   "published": "2026-12-06T02:36:44+00:00",
-   "title": "MSC Splendida Plans a 9 P.M. Copacabana Stop for New Year’s"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFN5OFFuejFia2JGVDBwUDdTUk0yYUVRT0cyejE4OHd2T0g2V2J3dmpSVENndWxYNzViWjdDc09JeU5qQmhTLWhSOUxKS0dYcnlXd1U3eW9DMklCSWpOWnBPNUFXdjBud1NKS2dfR2UxZUcxalNxbGxMeGNZX2dGRG5ndlMxUjZRTnN3TEV4VQ?oc=5",
-  "names": [],
-  "one_line": "MSC Splendida plans a special evening stop at Copacabana for New Year's celebrations.",
-  "recent": [
-   {
-    "published": "2026-12-06T02:36:44+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "MSC Splendida Plans a 9 P.M. Copacabana Stop for New Year’s",
-  "topic": "MSC Splendida New Year stop",
-  "us": false
- },
  "msc-world-asia-guinness-record": {
   "alerted": null,
   "big_sent": false,
@@ -24671,47 +24600,6 @@
   ],
   "title": "Oakdale-Riverbank Fire Calls 12-9-26",
   "topic": "Oakdale Riverbank fire calls",
-  "us": true
- },
- "oakland-fire-memorial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-05T23:03:39+00:00",
-  "headlines": [
-   "Symphony Honors 36 Victims of Oakland Fire",
-   "Families, friends of Ghost Ship victims introduce dandelion sculpture memorial"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T03:24:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXlMQ3Rrby1hRDhIY0JsYWRWeG52TFMxVE5nem9xVXNlTjZpRmViNFF2bHZSN2NnUUgyOFUxbDBHZHVnVFhsVWY0blhBZmFjZHVEZ2c5N1JsaTJreWpCT1ZFTHVEajAtOEo5SFRtb1N4aVhaU0U3ZWNVcmRJaVNxUlJLVW42SmJRcWI5aGtIaDVnRy1FZ2RnVERSY1VsVW5Wa3JqalVyUFBDYU56UjlOVUFBd2Y1LWtOMUE?oc=5",
-   "published": "2026-12-06T01:28:15+00:00",
-   "title": "Families, friends of Ghost Ship victims introduce dandelion sculpture memorial"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXlMQ3Rrby1hRDhIY0JsYWRWeG52TFMxVE5nem9xVXNlTjZpRmViNFF2bHZSN2NnUUgyOFUxbDBHZHVnVFhsVWY0blhBZmFjZHVEZ2c5N1JsaTJreWpCT1ZFTHVEajAtOEo5SFRtb1N4aVhaU0U3ZWNVcmRJaVNxUlJLVW42SmJRcWI5aGtIaDVnRy1FZ2RnVERSY1VsVW5Wa3JqalVyUFBDYU56UjlOVUFBd2Y1LWtOMUE?oc=5",
-  "names": [],
-  "one_line": "Families and friends of Ghost Ship fire victims unveiled a dandelion sculpture memorial.",
-  "recent": [
-   {
-    "published": "2026-12-05T22:54:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T01:28:15+00:00",
-    "source": "East Bay Times",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Wisevoter",
-   "East Bay Times"
-  ],
-  "title": "Families, friends of Ghost Ship victims introduce dandelion sculpture memorial",
-  "topic": "Oakland fire victims memorial",
   "us": true
  },
  "ocean-group-maldives-dealership": {
@@ -28294,6 +28182,39 @@
   "topic": "Park shooting in Riviera Maya",
   "us": false
  },
+ "romblon-sea-turtle-deaths": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T03:34:52+00:00",
+  "headlines": [
+   "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T03:34:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oVlBYMGNsSFN4M25GZTBpYUZnRkw1VGdQSGZSR2VMLTNWRE1mODFFeUpWTXdHNm8tUU1J?oc=5",
+   "published": "2026-12-13T03:31:46+00:00",
+   "title": "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oVlBYMGNsSFN4M25GZTBpYUZnRkw1VGdQSGZSR2VMLTNWRE1mODFFeUpWTXdHNm8tUU1J?oc=5",
+  "names": [],
+  "one_line": "An initiative in the Philippines is calling for an investigation into the deaths of over 70 sea turtles in Romblon.",
+  "recent": [
+   {
+    "published": "2026-12-13T03:31:46+00:00",
+    "source": "Howl.Link",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Howl.Link"
+  ],
+  "title": "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon",
+  "topic": "Sea turtle deaths in Romblon",
+  "us": false
+ },
  "rotterdam-port-hydrogen-fire-resumption": {
   "alerted": null,
   "big_sent": false,
@@ -29670,15 +29591,15 @@
   "brk_score": 25,
   "first_seen": "2026-12-12T08:15:28+00:00",
   "headlines": [
-   "Explosion Hits Serbian Explosives Factory Near Belgrade",
    "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews",
    "VIDEO - Massive Explosions at a Factory in Serbia. At Least 7 Dead and Over 1,300 Injured Near Belgrade",
    "At least 11 dead, more than 1,600 hurt in Serbian explosives factory explosion",
    "Explosion at Serbian Explosives Factory Near Belgrade Leaves Many Injured",
-   "Serbian Explosions at Prva Iskra Factory Trigger Barič Evacuations"
+   "Serbian Explosions at Prva Iskra Factory Trigger Barič Evacuations",
+   "Deadly blast hits Serbian factory, injuring hundreds of people"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T01:29:16+00:00",
+  "last_seen": "2026-12-13T03:34:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHY3MktqZHNBV3FaeXAxa0EyaC0zbWVTWUdKUzJSdXNVbWZZZVNoSER3V0VaVTdNYnJTWUZlYy1iWWdjdzQwaUQ4QjR5NUxtUHplRnBmUlBDTUNvUFlPeHJBcFFmdUlDeHItdWJsS1ZVcnBMZ2JxMElfNkpteXplY2o5QnEyZHJERkF6NkdudDI4Z3EzcTFUNkdQYnk5QUJDYlcxcTdval9UQWMtYVVQVjNyeXpheTBtcjB2NndfRWVPN0VhY0syZW9QZTU5Y1hiczVfbjJEWnliYU9vM3VlSw?oc=5",
    "published": "2026-12-12T16:14:03+00:00",
@@ -29691,11 +29612,6 @@
    {
     "published": "2026-12-12T16:14:03+00:00",
     "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T15:14:36+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],

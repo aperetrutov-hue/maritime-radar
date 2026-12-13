@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,27 @@
    "story": "south-korean-mother-son-rescued-batangas",
    "title": "South Korean mother, son rescued off Batangas after going missing at sea",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "Deadly blast hits Serbian factory, injuring hundreds of people",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "romblon-sea-turtle-deaths",
+   "title": "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "flagler-beach-plane-crash",
+   "title": "A plane crashed onto Flagler Beach Saturday just before noon",
+   "us": true
   }
  ],
  "morning_sent": false,
