@@ -4317,6 +4317,39 @@
   "topic": "Buffalo vacant building fire",
   "us": true
  },
+ "bureau-veritas-vessev-electric-hydrofoil": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T21:27:13+00:00",
+  "headlines": [
+   "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T21:27:13+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/bureau-veritas-grants-aip-for-vessevs-vs-9-electric-hydrofoil",
+   "published": "2026-12-13T15:57:00+00:00",
+   "title": "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil"
+  },
+  "link": "https://maritime-executive.com/article/bureau-veritas-grants-aip-for-vessevs-vs-9-electric-hydrofoil",
+  "names": [],
+  "one_line": "Bureau Veritas granted Approval in Principle for Vessev's electric hydrofoiling vessel, the VS-9.",
+  "recent": [
+   {
+    "published": "2026-12-13T15:57:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil",
+  "topic": "Vessev electric hydrofoil",
+  "us": false
+ },
  "burke-lakefront-airport-tanker-crash": {
   "alerted": null,
   "big_sent": false,
@@ -10572,6 +10605,39 @@
   "topic": "Delta Marine charter yacht Zembra",
   "us": false
  },
+ "delta-queen-steamboat-restoration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T21:27:13+00:00",
+  "headlines": [
+   "Ambitious Plans to Restore Legendary Delta Queen Steamboat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T21:27:13+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/ambitious-plans-to-restore-legendary-delta-queen-steamboat",
+   "published": "2026-12-13T21:09:00+00:00",
+   "title": "Ambitious Plans to Restore Legendary Delta Queen Steamboat"
+  },
+  "link": "https://maritime-executive.com/article/ambitious-plans-to-restore-legendary-delta-queen-steamboat",
+  "names": [],
+  "one_line": "Ambitious plans are underway to restore the legendary overnight passenger steamboat Delta Queen in the U.S.",
+  "recent": [
+   {
+    "published": "2026-12-13T21:09:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Ambitious Plans to Restore Legendary Delta Queen Steamboat",
+  "topic": "Delta Queen steamboat restoration",
+  "us": true
+ },
  "derailment-halts-rail-link-with-sylhet": {
   "alerted": null,
   "big_sent": false,
@@ -12883,6 +12949,41 @@
   "title": "Teen Experiencing Seizure Rescued From Disabled Boat On Florida River",
   "topic": "Teen rescued from disabled boat",
   "us": true
+ },
+ "fogo-island-power-outage-storm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T21:27:13+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-13T21:27:13+00:00",
+  "headlines": [
+   "It could be days before power is restored to Fogo Island after winter storm, says mayor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T21:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVdRb0Y0VTN0UjNHU1lLN2FsVTZWRC0yRlB5NEFDMWlsRTZyRVI5MFhMb3liWWNwVnRMT25telk5aVJmTkFvSVhuTFg1b1BibGtqZVBSZ2QwSGZva0QyRDNtdkltMlotQ0kxREpZMEZhUE9WWEVRVXdEU2NtZjBIZE5PN2k5RlU?oc=5",
+   "published": "2026-12-13T15:04:35+00:00",
+   "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVdRb0Y0VTN0UjNHU1lLN2FsVTZWRC0yRlB5NEFDMWlsRTZyRVI5MFhMb3liWWNwVnRMT25telk5aVJmTkFvSVhuTFg1b1BibGtqZVBSZ2QwSGZva0QyRDNtdkltMlotQ0kxREpZMEZhUE9WWEVRVXdEU2NtZjBIZE5PN2k5RlU?oc=5",
+  "names": [],
+  "one_line": "Power may take days to be restored to Fogo Island following a winter storm.",
+  "recent": [
+   {
+    "published": "2026-12-13T15:04:35+00:00",
+    "source": "CBC",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "CBC"
+  ],
+  "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor",
+  "topic": "Fogo Island power outage",
+  "us": false
  },
  "footie-central-rats-leaving-sinking-ship": {
   "alerted": null,
@@ -25485,42 +25586,6 @@
   "topic": "parking lot car crash",
   "us": false
  },
- "olympia-woman-u-turn-school-bus-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T21:17:20+00:00",
-  "brk_score": 15,
-  "eff": -44,
-  "first_seen": "2026-12-06T21:17:20+00:00",
-  "headlines": [
-   "Olympia woman, 81, makes U-turn on NB I-5 and crashes into school bus, WSP says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T21:17:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlJzWFJYdXhRRjdzb2lBNnRqbUZjWUd0ZjFGZTlVZkZyMU03UlNLcWdHdHZpOFVwTjlWdGptNGFGNFRmZkV3TzdPeUFKelBhZE9VUnFfQmlXSkdaMFdFY0hhclpJbUpzZUQ2WUNBYzhoOThidURLdXRlOWVzd18zcEN5TVRyWXFkcG5qOTRxdnhLOHA0SlJkU2ZaNFVfVXJ2SUpjejBHcnFpenJaTkppNENuaDczMEpSSWRLdWVfUXhnWHJjRU1OOVA0blNkY2lzTk9z?oc=5",
-   "published": "2026-12-06T19:52:07+00:00",
-   "title": "Olympia woman, 81, makes U-turn on NB I-5 and crashes into school bus, WSP says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlJzWFJYdXhRRjdzb2lBNnRqbUZjWUd0ZjFGZTlVZkZyMU03UlNLcWdHdHZpOFVwTjlWdGptNGFGNFRmZkV3TzdPeUFKelBhZE9VUnFfQmlXSkdaMFdFY0hhclpJbUpzZUQ2WUNBYzhoOThidURLdXRlOWVzd18zcEN5TVRyWXFkcG5qOTRxdnhLOHA0SlJkU2ZaNFVfVXJ2SUpjejBHcnFpenJaTkppNENuaDczMEpSSWRLdWVfUXhnWHJjRU1OOVA0blNkY2lzTk9z?oc=5",
-  "names": [],
-  "one_line": "An 81-year-old woman made a U-turn on Interstate 5 and crashed into a school bus.",
-  "recent": [
-   {
-    "published": "2026-12-06T19:52:07+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Olympia woman, 81, makes U-turn on NB I-5 and crashes into school bus, WSP says",
-  "topic": "U-turn crash with school bus",
-  "us": true
- },
  "onassis-yacht-history": {
   "alerted": null,
   "big_sent": false,
@@ -28284,29 +28349,31 @@
   "first_seen": "2026-12-09T11:46:49+00:00",
   "headlines": [
    "Major Shipbuilding Expansion Launched in the Pacific Northwest",
-   "Shipbuilder ReconCraft expands Oregon facilities, expects to double capacity"
+   "Shipbuilder ReconCraft expands Oregon facilities, expects to double capacity",
+   "RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest"
   ],
   "hot": null,
-  "last_seen": "2026-12-10T05:32:35+00:00",
+  "last_seen": "2026-12-13T21:27:13+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/reconcraft-oregon-shipyard-expansion",
-   "published": "2026-12-10T04:53:43+00:00",
-   "title": "Shipbuilder ReconCraft expands Oregon facilities, expects to double capacity"
+   "link": "https://maritime-executive.com/article/reconcraft-launches-major-shipbuilding-expansion-in-the-pacific-northwest",
+   "published": "2026-12-13T15:58:00+00:00",
+   "title": "RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest"
   },
   "link": "https://www.marinelink.com/news/major-shipbuilding-expansion-launched-544914",
   "names": [],
   "one_line": "RECONCRAFT announced a major shipyard expansion in Clackamas, Oregon, incorporating a former Vigor facility.",
   "recent": [
    {
-    "published": "2026-12-10T04:53:43+00:00",
-    "source": "Baird Maritime",
+    "published": "2026-12-13T15:58:00+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
   "score": 30,
   "sources": [
    "MarineLink",
-   "Baird Maritime"
+   "Baird Maritime",
+   "The Maritime Executive"
   ],
   "title": "Major Shipbuilding Expansion Launched in the Pacific Northwest",
   "topic": "Reconcraft shipbuilding expansion Oregon",
@@ -36285,6 +36352,39 @@
   ],
   "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
   "topic": "US Coast Guard boating fatality report",
+  "us": true
+ },
+ "uscg-boating-flotation-devices-warning": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T21:27:13+00:00",
+  "headlines": [
+   "USCG: Too Many Boaters Disregard Flotation Devices"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T21:27:13+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/u-s-boaters-disregard-flotation-devices-as-deaths-remain-high",
+   "published": "2026-12-13T20:59:00+00:00",
+   "title": "USCG: Too Many Boaters Disregard Flotation Devices"
+  },
+  "link": "https://maritime-executive.com/article/u-s-boaters-disregard-flotation-devices-as-deaths-remain-high",
+  "names": [],
+  "one_line": "The U.S. Coast Guard reports continued high numbers of recreational boating deaths due to lack of flotation devices.",
+  "recent": [
+   {
+    "published": "2026-12-13T20:59:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "USCG: Too Many Boaters Disregard Flotation Devices",
+  "topic": "USCG recreational boating safety",
   "us": true
  },
  "uscg-cutter-active-patrol": {

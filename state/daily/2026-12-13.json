@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1272,6 +1272,41 @@
    "score": 5,
    "story": "new-orleans-joe-brown-park-carousel",
    "title": "New Carousel Opens at Joe Brown Park in New Orleans East, Funded by $2 Million Mellon Foundation Grant",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "bureau-veritas-vessev-electric-hydrofoil",
+   "title": "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "reconcraft-shipbuilding-expansion-oregon",
+   "title": "RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "fogo-island-power-outage-storm",
+   "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "delta-queen-steamboat-restoration",
+   "title": "Ambitious Plans to Restore Legendary Delta Queen Steamboat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uscg-boating-flotation-devices-warning",
+   "title": "USCG: Too Many Boaters Disregard Flotation Devices",
    "us": true
   }
  ],
