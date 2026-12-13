@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -183,6 +183,27 @@
    "story": "california-historic-shipwreck-oil-leak",
    "title": "Humboldt wildlife responders help battle a decades-old threat off California’s coast",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "california-historic-shipwreck-oil-leak",
+   "title": "Hundreds of Seabirds Oiled by Leak From 73-Year-Old San Francisco Shipwreck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-migrant-smuggling-miami",
+   "title": "Miami judge denies bail to a Cuban man accused of trafficking 21 Chinese and Ecuadorian migrants from the Bahamas to Biscayne",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "man-repairing-pump-well-death",
+   "title": "Man repairing pump inside well dies, kin allege safety lapse",
+   "us": false
   }
  ],
  "morning_sent": false,
