@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [],
  "blocked": [
   {
@@ -804,6 +804,20 @@
    "story": "weather-forecast-rain-wind",
    "title": "STORM WATCH: More clouds with mild temperatures on Sunday before rain and wind impact New Jersey on Monday",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-65000-ton-semi-submersible",
+   "title": "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons",
+   "us": false
   }
  ],
  "morning_sent": true,

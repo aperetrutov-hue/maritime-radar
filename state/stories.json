@@ -1781,40 +1781,6 @@
   "topic": "Austin wildfire plan",
   "us": true
  },
- "australian-electric-ferry-rio-de-la-plata": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-06T13:33:41+00:00",
-  "headlines": [
-   "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T13:33:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZnlCWEJqa2xLV1FDZWVsNlFHMEkxdjRVU3RnLXB2RU1GNFExVzUwN2hhNFBPWVRhN2hOQ2ZJQ2tXNlB0LWtuTUtfOVlBaG1NQ3Q5c2dQeDlwSGN0?oc=5",
-   "published": "2026-12-06T09:00:15+00:00",
-   "title": "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZnlCWEJqa2xLV1FDZWVsNlFHMEkxdjRVU3RnLXB2RU1GNFExVzUwN2hhNFBPWVRhN2hOQ2ZJQ2tXNlB0LWtuTUtfOVlBaG1NQ3Q5c2dQeDlwSGN0?oc=5",
-  "names": [],
-  "one_line": "A large electric ferry designed in Australia has arrived in the Río de la Plata.",
-  "recent": [
-   {
-    "published": "2026-12-06T09:00:15+00:00",
-    "source": "YouTube",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "YouTube"
-  ],
-  "title": "Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship",
-  "topic": "Large electric ferry delivery",
-  "us": false
- },
  "australian-open-tennis": {
   "alerted": null,
   "big_sent": false,
@@ -6795,14 +6761,15 @@
   "breaking": false,
   "first_seen": "2026-12-13T12:26:17+00:00",
   "headlines": [
-   "China builds massive 65,000-ton semi-submersible ship"
+   "China builds massive 65,000-ton semi-submersible ship",
+   "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T12:26:17+00:00",
+  "last_seen": "2026-12-13T13:43:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU9BTWxENzNUSTl4ZVFwYkRkVGN4S0VpY0c2TDNSTmZZeWdZVVZhRDczM3B3NU05anpvdzNELWZzRHF3WEhNRGVpajhnNkxvaENPTGRSVzYyc0VIQzZnMkYyWFRadWtnZHRITXdOWTlrOTZhak5qNy1wTXRoUjhpUHZZLWlnQm00NGFHNGtn?oc=5",
-   "published": "2026-12-13T12:01:00+00:00",
-   "title": "China builds massive 65,000-ton semi-submersible ship"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHBLYTZIVTVJbDNnVG1MQkJnQlhOUzM1Vkg2MEVqY0FLUnlzR0JIYzNPWE5vTUpOLWlfVTBuVF8xLTM3dzhEZXhWNVh2Ti0yT1NoV1NhUlVPMVptUzFBM0ZSX2JKYkVZZ0Q4YkJ0enhHaF9RcThZdExKbDkwWGxnS21rWkFJTmMzTllVQWZwdmM1VDA?oc=5",
+   "published": "2026-12-13T12:22:38+00:00",
+   "title": "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU9BTWxENzNUSTl4ZVFwYkRkVGN4S0VpY0c2TDNSTmZZeWdZVVZhRDczM3B3NU05anpvdzNELWZzRHF3WEhNRGVpajhnNkxvaENPTGRSVzYyc0VIQzZnMkYyWFRadWtnZHRITXdOWTlrOTZhak5qNy1wTXRoUjhpUHZZLWlnQm00NGFHNGtn?oc=5",
   "names": [],
@@ -6812,11 +6779,17 @@
     "published": "2026-12-13T12:01:00+00:00",
     "source": "Interesting Engineering",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T12:22:38+00:00",
+    "source": "MLQ.ai",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Interesting Engineering"
+   "Interesting Engineering",
+   "MLQ.ai"
   ],
   "title": "China builds massive 65,000-ton semi-submersible ship",
   "topic": "China semi-submersible ship",
@@ -12718,58 +12691,6 @@
   "topic": "Floating resort cruise review",
   "us": false
  },
- "floating-restaurant-kitchen-sinks": {
-  "alerted": "2026-12-04T15:28:44+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-06T13:33:41+00:00",
-  "brk_score": 78,
-  "eff": 16,
-  "first_seen": "2026-12-04T14:48:25+00:00",
-  "headlines": [
-   "Paddington floating restaurant sinks during lunch service while staff play Titanic theme tune",
-   "Floating cheese restaurant sinks during lunch service while staff play Titanic theme tune",
-   "Diners ‘abandon ship’ after popular floating restaurant begins to sink",
-   "Diners abandon ship after it began to sink 'like Titanic'",
-   "Diners evacuated as kitchen at floating Paddington restaurant sinks",
-   "Paddington floating restaurant goes 'down like Titanic' as chef plays Celine Dion soundtrack"
-  ],
-  "hot": "floating-restaurant-kitchen-sinks",
-  "last_seen": "2026-12-06T13:33:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1VUcFFPOU9Qb2NnSEJVTkJWY3Q5cUJ0WTNleFpnUXkzT1QtR24tcm12YkFRM3F2bElIM1NTMF80NjVUdjJsSjBFM1hDbVQ4clF5MlJIeEZnRHVBVmdaQ1AwSG1rdlg3cnRfNmpsWHdRMXhLMVA5cjBZQnBTM3pyV21xTmpRSDFm?oc=5",
-   "published": "2026-12-06T12:54:06+00:00",
-   "title": "Paddington floating restaurant goes 'down like Titanic' as chef plays Celine Dion soundtrack"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXRkamZxbG5jR1oyWmVpVkhQZjJrbllXd0dhbEdOVEw0RElGUC1BQlIzcEwzWUtYREF6bXZjZm1Fcjh5dUtwZ01GamNwMnpVMWo4SHJYcXBrYk4ydUJ4MGZ1RE5nc05yUm5CNkk0ZlNjMG1VTXpVTFJOZzJDSktiS1hUa0x1X25QRzZOR0VidFE3aXhWdUI4aTJjT1lVNGJzcm9pREhXQUHSAbwBQVVfeXFMTVhtcHhfR0syYWpFUzc3ZHB1aWxQNWdwUjNJMzJMYmx5djdPXzRGSTBhS0xWOWRPZVdkTmU5SVE5UF90blQzamZKMDNhSGJjX1oyajc0RUlWUUZxeGl0d0VFZDVreVJ3akpKRHowUmpQak5jTmRPeGpwX1J1MnZMTEFreWxOc1l1SDc3M2RyUlpfMk5VdjU4M3VMTmxWb0pZNG5UUk1CRWhXbnlmeEVHY1BWUDFQSGMxaHItRXE?oc=5",
-  "names": [],
-  "one_line": "Diners had to evacuate as a popular floating restaurant began to sink.",
-  "recent": [
-   {
-    "published": "2026-12-06T12:54:06+00:00",
-    "source": "Yahoo News UK",
-    "trade": false
-   }
-  ],
-  "score": 78,
-  "sources": [
-   "Wisbech Standard",
-   "The Independent",
-   "Daily Mail",
-   "The Sun",
-   "BBC",
-   "Daily Star",
-   "The Mirror",
-   "LBC",
-   "AL.com",
-   "NewsBreak: Local News & Alerts",
-   "London Evening Standard",
-   "Yahoo News UK"
-  ],
-  "title": "Diners ‘abandon ship’ after popular floating restaurant begins to sink",
-  "topic": "Floating restaurant kitchen sinks",
-  "us": true
- },
  "floodwaters-car-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -16606,6 +16527,41 @@
   "title": "Another semitrailer incident on I-55",
   "topic": "I-55 semitrailer crash",
   "us": true
+ },
+ "iconsiam-pier-ferry-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T13:43:26+00:00",
+  "brk_score": 52,
+  "first_seen": "2026-12-13T13:43:26+00:00",
+  "headlines": [
+   "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T13:43:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2xvSFZHZ2NLTG56OUdxOFNibEI4d1JHcDhYZFZQc0YyYVV1QXRxUUcyam5CbG9TakZ0cXNhSVVHWFVwelVHZVFDd0hxSXBuclF6TnJoem5qZDNROWhaR2k0aXphYnV3YXpXOWxzc1FOMThlMWxkbjhvTXc1OFRXdHFWTjVrN0hKbDJMMjJldHJmZVpfVkFWTEwzQWNmS09udHNsQktDeFIyYVFrZDhmZldTYUpsT09ldkxvTtIBvAFBVV95cUxOb2xvSFZHZ2NLTG56OUdxOFNibEI4d1JHcDhYZFZQc0YyYVV1QXRxUUcyam5CbG9TakZ0cXNhSVVHWFVwelVHZVFDd0hxSXBuclF6TnJoem5qZDNROWhaR2k0aXphYnV3YXpXOWxzc1FOMThlMWxkbjhvTXc1OFRXdHFWTjVrN0hKbDJMMjJldHJmZVpfVkFWTEwzQWNmS09udHNsQktDeFIyYVFrZDhmZldTYUpsT09ldkxvTg?oc=5",
+   "published": "2026-12-13T12:09:23+00:00",
+   "title": "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2xvSFZHZ2NLTG56OUdxOFNibEI4d1JHcDhYZFZQc0YyYVV1QXRxUUcyam5CbG9TakZ0cXNhSVVHWFVwelVHZVFDd0hxSXBuclF6TnJoem5qZDNROWhaR2k0aXphYnV3YXpXOWxzc1FOMThlMWxkbjhvTXc1OFRXdHFWTjVrN0hKbDJMMjJldHJmZVpfVkFWTEwzQWNmS09udHNsQktDeFIyYVFrZDhmZldTYUpsT09ldkxvTtIBvAFBVV95cUxOb2xvSFZHZ2NLTG56OUdxOFNibEI4d1JHcDhYZFZQc0YyYVV1QXRxUUcyam5CbG9TakZ0cXNhSVVHWFVwelVHZVFDd0hxSXBuclF6TnJoem5qZDNROWhaR2k0aXphYnV3YXpXOWxzc1FOMThlMWxkbjhvTXc1OFRXdHFWTjVrN0hKbDJMMjJldHJmZVpfVkFWTEwzQWNmS09udHNsQktDeFIyYVFrZDhmZldTYUpsT09ldkxvTg?oc=5",
+  "names": [],
+  "one_line": "A ferry collided with the Iconsiam pier in Thailand, injuring 24 people including foreign visitors.",
+  "recent": [
+   {
+    "published": "2026-12-13T12:09:23+00:00",
+    "source": "Khaosod English",
+    "trade": false
+   }
+  ],
+  "score": 52,
+  "sources": [
+   "Khaosod English"
+  ],
+  "title": "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais",
+  "topic": "Ferry hits Iconsiam pier",
+  "us": false
  },
  "india-coastal-police-upgrade": {
   "alerted": null,
