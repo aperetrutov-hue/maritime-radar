@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -434,6 +434,13 @@
    "story": "vinalhaven-missing-scallop-diver",
    "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gazipur-passenger-bus-fire",
+   "title": "Passenger bus catches fire in Gazipur",
+   "us": false
   }
  ],
  "morning_sent": false,

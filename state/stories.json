@@ -14043,6 +14043,41 @@
   "topic": "Shipwreck dive on Gando Shoal",
   "us": false
  },
+ "gazipur-passenger-bus-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T05:31:01+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-13T05:31:01+00:00",
+  "headlines": [
+   "Passenger bus catches fire in Gazipur"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T05:31:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EMzZIaFAxUjlaTFNzcUdDbFVRRExmUU5yZml4bUpmZmlueGJjWDlBWmpvYW5Oc0ZVTnUzVHVZUldTVG5TUDdlbVduYUcwb1FwQTd1Y0xOd3VOZ2JmM3c?oc=5",
+   "published": "2026-12-13T05:28:30+00:00",
+   "title": "Passenger bus catches fire in Gazipur"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EMzZIaFAxUjlaTFNzcUdDbFVRRExmUU5yZml4bUpmZmlueGJjWDlBWmpvYW5Oc0ZVTnUzVHVZUldTVG5TUDdlbVduYUcwb1FwQTd1Y0xOd3VOZ2JmM3c?oc=5",
+  "names": [],
+  "one_line": "A passenger bus caught fire in Gazipur.",
+  "recent": [
+   {
+    "published": "2026-12-13T05:28:30+00:00",
+    "source": "Jagonews24",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Jagonews24"
+  ],
+  "title": "Passenger bus catches fire in Gazipur",
+  "topic": "passenger bus fire gazipur",
+  "us": false
+ },
  "gb1-americas-cup-yacht": {
   "alerted": null,
   "big_sent": false,
