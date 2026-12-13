@@ -5946,21 +5946,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T03:54:28+00:00",
+  "brk_at": "2026-12-13T02:07:52+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
    "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed",
    "Carnival Sunshine Delays Bahamas Cruise From Norfolk",
-   "The sea was very rough😱"
+   "The sea was very rough😱",
+   "Unfavorable Weather Delays Carnival Sunshine Operations in Norfolk"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T17:35:49+00:00",
+  "last_seen": "2026-12-13T02:07:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2lvVFNfVHUyVVdoUDBlamIxcU1UaF9ScU5vRGRtZ1B0bzdWczZ3ZldhUUtyeG5OdnR4NEpudzhmczlyS2MwZjhReUdCQW9reUoydHRLY01USTZLWjNieGVfdTJaNEJ6VXRtTk1EQUhFNlA4MXB5bWNJOENfV2pHU3gzVFBrOWI3X2dMWVZBME5hbjAzWG5EUk0xVQ?oc=5",
-   "published": "2026-12-12T14:55:54+00:00",
-   "title": "Carnival Sunshine Delays Bahamas Cruise From Norfolk"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/unfavorable-weather-delays-carnival-sunshine-operations-in-norfolk/",
+   "published": "2026-12-13T01:32:17+00:00",
+   "title": "Unfavorable Weather Delays Carnival Sunshine Operations in Norfolk"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3k2cXNoU0piTXZoOHBIaXhxSi12WWE3Nlp4WTd4REViUkNGQ0xXcWVnTjVOVzVPVkV0U282WThNX2tpMW5ZNDVqZXVpUVRlck5TX1I3dmZhT21IZjdVa2s5ZVRNU0h0aFFDTG1PZHpfT3FNM1d6MVBpeElreW90bDFQcmRWS0lSNjVfSXZzaUE?oc=5",
   "names": [
@@ -5972,13 +5973,19 @@
     "published": "2026-12-12T14:55:54+00:00",
     "source": "Rus Tourism News",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T01:32:17+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 45,
   "sources": [
    "Cruise Hive",
    "Rus Tourism News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Cruise Industry News"
   ],
   "title": "The sea was very rough😱",
   "topic": "Carnival Sunshine weather delay",
@@ -7665,40 +7672,6 @@
   ],
   "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge",
   "topic": "Coast Guard cutter trespassing incident",
-  "us": true
- },
- "coast-guard-dallas-cowboys-salute": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-06T01:38:19+00:00",
-  "headlines": [
-   "Coast Guard members participate in Dallas Cowboys salute to service game"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:38:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3ZEOVJVYjh5dWhDcXZBVTdhbGFEWnlua0tNZWt4SFBQbHBDUGtMUVU0dHZHeVdNeTgzcWxUQ3dmY0FOMU1GRjM3ZWFOZ2dUT0lKQ2QzOTMzS2dxb2JiVVM1R3BIbEZma3NVTldaYko5VExPZUZDTEd4d2YzbFlLY1NJT3hEME9HOGJXb1h1LTRZeW1kcnFNWWxZTXNIYTkwY1ZZOFZVTFhLZHl5d1p4WG1rbzRodkE?oc=5",
-   "published": "2026-12-05T18:55:42+00:00",
-   "title": "Coast Guard members participate in Dallas Cowboys salute to service game"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3ZEOVJVYjh5dWhDcXZBVTdhbGFEWnlua0tNZWt4SFBQbHBDUGtMUVU0dHZHeVdNeTgzcWxUQ3dmY0FOMU1GRjM3ZWFOZ2dUT0lKQ2QzOTMzS2dxb2JiVVM1R3BIbEZma3NVTldaYko5VExPZUZDTEd4d2YzbFlLY1NJT3hEME9HOGJXb1h1LTRZeW1kcnFNWWxZTXNIYTkwY1ZZOFZVTFhLZHl5d1p4WG1rbzRodkE?oc=5",
-  "names": [],
-  "one_line": "Coast Guard members participated in a Dallas Cowboys salute to service game.",
-  "recent": [
-   {
-    "published": "2026-12-05T18:55:42+00:00",
-    "source": "DVIDS",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "DVIDS"
-  ],
-  "title": "Coast Guard members participate in Dallas Cowboys salute to service game",
-  "topic": "Coast Guard Cowboys game",
   "us": true
  },
  "coast-guard-medevac-cruise-ship": {
@@ -11472,40 +11445,6 @@
   ],
   "title": "Keel laid for future US Navy aircraft carrier Doris Miller",
   "topic": "Aircraft carrier Doris Miller keel laid",
-  "us": true
- },
- "dorothy-sawyer-obituary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-06T01:38:19+00:00",
-  "headlines": [
-   "Dorothy Sawyer Obituary"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:38:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QRWdlQmtvd29qdXBBSHVqVExaYWlHUThqdEZqRzBOT3BVZ1ZtMUhWaWtIYjBZb2FtRHZibmJHWWlRa0VJY2VXNzd5UllXeF9NcE1aUDJ6QWotM1VJSVktTjZMWVdkTjh5b01xdTVCY3VaQ2lEMHc?oc=5",
-   "published": "2026-12-05T22:52:58+00:00",
-   "title": "Dorothy Sawyer Obituary"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QRWdlQmtvd29qdXBBSHVqVExaYWlHUThqdEZqRzBOT3BVZ1ZtMUhWaWtIYjBZb2FtRHZibmJHWWlRa0VJY2VXNzd5UllXeF9NcE1aUDJ6QWotM1VJSVktTjZMWVdkTjh5b01xdTVCY3VaQ2lEMHc?oc=5",
-  "names": [],
-  "one_line": "An obituary notice has been published for Dorothy Sawyer.",
-  "recent": [
-   {
-    "published": "2026-12-05T22:52:58+00:00",
-    "source": "The Press Democrat",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Press Democrat"
-  ],
-  "title": "Dorothy Sawyer Obituary",
-  "topic": "Dorothy Sawyer obituary",
   "us": true
  },
  "dow-chemical-mississippi-river": {
@@ -17807,6 +17746,41 @@
   "topic": "House fire gas cylinder removal",
   "us": false
  },
+ "kettering-sudden-death-appeal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T02:07:52+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-13T02:07:52+00:00",
+  "headlines": [
+   "Police are appeal for witnesses following the sudden death of a man in Kettering"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T02:07:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTi1zb0tsUVpHaEE4WjV6elRneHItcEU2WmRBRWJteFNjeGtabFdUTXZWdzBPMGpVbVVfLTVoQk5ZanhPOGFaemYtRVVWTTZqMmVlNW1Ca1RtdHkxdWU4VElVZUpHeUx5dWUzTWw5NWZHMEp2Vkk5ZV92RG45d05KU2hjRU9wYUEza1lHZUQ5RG1xeWNWQ0FFbkdteEdPX2thT3ZhZGRHVEZBQQ?oc=5",
+   "published": "2026-12-12T19:10:00+00:00",
+   "title": "Police are appeal for witnesses following the sudden death of a man in Kettering"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTi1zb0tsUVpHaEE4WjV6elRneHItcEU2WmRBRWJteFNjeGtabFdUTXZWdzBPMGpVbVVfLTVoQk5ZanhPOGFaemYtRVVWTTZqMmVlNW1Ca1RtdHkxdWU4VElVZUpHeUx5dWUzTWw5NWZHMEp2Vkk5ZV92RG45d05KU2hjRU9wYUEza1lHZUQ5RG1xeWNWQ0FFbkdteEdPX2thT3ZhZGRHVEZBQQ?oc=5",
+  "names": [],
+  "one_line": "Police appeal for witnesses following the sudden death of a man in Kettering.",
+  "recent": [
+   {
+    "published": "2026-12-12T19:10:00+00:00",
+    "source": "Northamptonshire Telegraph",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Northamptonshire Telegraph"
+  ],
+  "title": "Police are appeal for witnesses following the sudden death of a man in Kettering",
+  "topic": "Police witness appeal for death",
+  "us": false
+ },
  "key-west-missing-boater-search": {
   "alerted": null,
   "big_sent": false,
@@ -18559,34 +18533,6 @@
   ],
   "title": "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour",
   "topic": "new boat tour on Lake Taupo",
-  "us": false
- },
- "lam-dong-fishing-boat-sinks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -12,
-  "first_seen": "2026-12-06T01:38:19+00:00",
-  "headlines": [
-   "Six crew members were rescued in time after a vessel sank off the coast of Lam Dong province."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:38:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFhWNXZRdjl2N3QwNWt6bEo1UHdmdmdLdjJxLUlQeEFCVkVjakZEOF9OZHhfT3BDVVRHZS1VbzFJZUNaV3BIUGR5a2FDMFdVYk9BM3ZVamVnMkpodnZ0TTRyRkVpUUlmTlBQdGRQNDNPQkZmRUpGaUhaY3BDX01ydGl4T2RYZ0lwbkVaQnotYXpOOF83TkMzVVJDRnNXa2N3YmZmaw?oc=5",
-   "published": "2026-12-05T08:11:52+00:00",
-   "title": "Six crew members were rescued in time after a vessel sank off the coast of Lam Dong province."
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFhWNXZRdjl2N3QwNWt6bEo1UHdmdmdLdjJxLUlQeEFCVkVjakZEOF9OZHhfT3BDVVRHZS1VbzFJZUNaV3BIUGR5a2FDMFdVYk9BM3ZVamVnMkpodnZ0TTRyRkVpUUlmTlBQdGRQNDNPQkZmRUpGaUhaY3BDX01ydGl4T2RYZ0lwbkVaQnotYXpOOF83TkMzVVJDRnNXa2N3YmZmaw?oc=5",
-  "names": [],
-  "one_line": "Six crew members were safely rescued after their vessel sank off the coast of Lam Dong province.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "title": "Six crew members were rescued in time after a vessel sank off the coast of Lam Dong province.",
-  "topic": "Fishing boat sinks off Lam Dong",
   "us": false
  },
  "lamu-port-cargo-ship-tilts": {
@@ -35372,52 +35318,6 @@
   "topic": "TV anchor husband boat crash",
   "us": true
  },
- "tyler-man-indicted-cruise-ship-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 13,
-  "first_seen": "2026-12-04T21:26:59+00:00",
-  "headlines": [
-   "Tyler man indicted for murder in alleged cruise ship killing",
-   "Tyler man indicted in cruise ship death of wife",
-   "Federal grand jury charges Tyler man with murder in wife’s cruise ship death",
-   "Alleged cruise ship killer indicted for first-degree murder",
-   "Federal grand jury indicts Galveston cruise ship suspect for murder",
-   "Texas man indicted in wife’s killing aboard cruise ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:38:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94THhaTXNjSFdqZXBTOG1WZE1QcE9FRlJNNDBRYXltOEN1WjhGWm1LVS04cjNIX2J6YlZ4WFNlU2ZMbkZJbVVFTVl0Z2otTG96SnkySWRLb21nVXRLRFFV0gFcQVVfeXFMT2xHYUQ1ZnRtRW1yVVI4N1pqZnluUzBnUjJmRmhWUjFtWjNkajhPOVJ1cm8yMHJZRUctVkZFc1V4dE5HVGdERXJvZEFCQXdwS2FWREp0emladkNKUnE?oc=5",
-   "published": "2026-12-05T21:10:00+00:00",
-   "title": "Texas man indicted in wife’s killing aboard cruise ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdHlvTkNoRlF1NGhIVXM0b2lXeTBMS2dqR3d3Z2gwS0NaMVF1blIzbm5yQ2Vta3NTZ2xtaWt1cy05amZWbDgza0VyRnRMbXlFVHZPanVQNHNGZm9FWGVKVkh1aGJuaWFJZEplYnBGTXJ2dDYyVFJTMV95RmlBR2NfUk1DczhmVERHUjM3U29IN1ZTM0dPTHZzYXRFTFlraG1nQVFYVUt2bk5kY1kzdDUtMHJCdE5tOVY1bEJXWlQtNFNMaGow0gHEAUFVX3lxTE90eW9OQ2hGUXU0aEhVczRvaVd5MExLZ2pHd3dnaDBLQ1oxUXVuUjNubnJDZW1rc1NnbG1pa3VzLTlqZlZsODNrRXJGdExteUVUdk9qdVA0c0Zmb0VYZUpWSHVoYm5pYUlkSmVicEZNcnZ0NjJUUlMxX3lGaUFHY19STUNzOGZUREdSMzdTb0g3VlMzR09MdnNhdEVMWWtobWdBUVhVS3ZuTmRjWTN0NS0wckJ0Tm05VjVsQldaVC00U0xoajA?oc=5",
-  "names": [
-   "Jason Leon Watford"
-  ],
-  "one_line": "A federal grand jury charges a Tyler man with murder in his wife's cruise ship death.",
-  "recent": [
-   {
-    "published": "2026-12-05T21:10:00+00:00",
-    "source": "Modern Ghana",
-    "trade": false
-   }
-  ],
-  "score": 70,
-  "sources": [
-   "CW39 Houston",
-   "KLTV.com",
-   "KETK.com",
-   "- Bluebonnet News",
-   "Yahoo",
-   "Modern Ghana"
-  ],
-  "title": "Federal grand jury charges Tyler man with murder in wife’s cruise ship death",
-  "topic": "Cruise ship death indictment",
-  "us": true
- },
  "types-of-sea-waves-guide": {
   "alerted": null,
   "big_sent": false,
@@ -35575,34 +35475,6 @@
   "title": "From killer whales to hundreds of stingrays: 8 remarkable marine wildlife sightings in the UAE",
   "topic": "Marine wildlife sightings in UAE",
   "us": false
- },
- "uber-driver-murder-vigil": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-06T01:38:19+00:00",
-  "headlines": [
-   "Vigil planned for Uber driver shot, killed; passenger faces murder charge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:38:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnZHYTE2T2JDb1RvQllwTS1iSlliMUV0TDB1TWoxVUpicm5vYk1MRHhmdnlmb3pJMXRnMF9Gelp5Q2RNVG9rZmw3WWdNSzBpMC1tbHprRW1NdjMwd3g5YmY5TlQyTkJhcDMwWGIxbzV4TXJUd01LaHU4aXRxWGRqMVpod01Fa1FXd1dndE9pZjNHVl8tTG1rVVRiNnpjemhjS1RNTUpkUnc4eGFiOXpxcDhFck5zVHZ3V1JNM1h2azZWQQ?oc=5",
-   "published": "2026-12-05T05:24:42+00:00",
-   "title": "Vigil planned for Uber driver shot, killed; passenger faces murder charge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnZHYTE2T2JDb1RvQllwTS1iSlliMUV0TDB1TWoxVUpicm5vYk1MRHhmdnlmb3pJMXRnMF9Gelp5Q2RNVG9rZmw3WWdNSzBpMC1tbHprRW1NdjMwd3g5YmY5TlQyTkJhcDMwWGIxbzV4TXJUd01LaHU4aXRxWGRqMVpod01Fa1FXd1dndE9pZjNHVl8tTG1rVVRiNnpjemhjS1RNTUpkUnc4eGFiOXpxcDhFck5zVHZ3V1JNM1h2azZWQQ?oc=5",
-  "names": [],
-  "one_line": "A vigil is planned for a slain Uber driver as a passenger faces murder charges.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Vigil planned for Uber driver shot, killed; passenger faces murder charge",
-  "topic": "Uber driver murder vigil",
-  "us": true
  },
  "uci-titanic-the-musical": {
   "alerted": null,
