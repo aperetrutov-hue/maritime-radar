@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -23,6 +23,27 @@
    "story": "m4-motorway-collision-police",
    "title": "M4 closed as police deal with collision",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-replica-china",
+   "title": "Titanic replica being built with 23 tons of steel in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "montana-ancient-fish-age",
+   "title": "Fish swimming in Montana's river today hatched before the Titanic sank, and scientists just confirmed how old they really are",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tulane-ul-womens-basketball",
+   "title": "Tulane Defeats UL 71-60 in Women's Basketball Matchup at Avron Fogelman Arena",
+   "us": true
   }
  ],
  "morning_sent": false,
