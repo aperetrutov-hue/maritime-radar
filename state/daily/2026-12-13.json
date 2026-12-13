@@ -1,6 +1,14 @@
 {
- "ai_calls": 45,
- "alerts": [],
+ "ai_calls": 46,
+ "alerts": [
+  {
+   "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "time": "2026-12-13T17:35:22+00:00",
+   "title": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
+   "topic": "Norwegian Aqua rescues stranded boater"
+  }
+ ],
  "blocked": [
   {
    "conf": 100,
@@ -1048,6 +1056,27 @@
    "score": 15,
    "story": "msc-cruises-caribbean-winter-2028",
    "title": "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "cruise-passenger-missed-ship-death",
+   "title": "One crucial mistake meant cruise ship sailed away without 80-year-old passenger who later died on remote island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "chesterfield-mariners-football",
+   "title": "All-Ireland heartbreak for Boherlahan Dualla after titanic battle at Croke Park",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
    "us": true
   }
  ],
