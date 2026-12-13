@@ -401,6 +401,39 @@
   "topic": "Vehicle crash video review",
   "us": false
  },
+ "ai-chatbot-hiker-rescues": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T15:49:05+00:00",
+  "headlines": [
+   "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T15:49:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVjZXdS1RdU5URjZqNnQxaUlxZ0pxWWVpU29scmltbEJmWnB4VXNwSGptaUtKbW5vRG9fcEJNSVJPa3Y2Wk1UcXpvWmlQSW05VVZUTDZsUXFLN1BqZWQ3ZGRaSWhCWXoyT1FQQzZOVkk4RVk2eGxCUHhycw?oc=5",
+   "published": "2026-12-13T15:23:00+00:00",
+   "title": "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVjZXdS1RdU5URjZqNnQxaUlxZ0pxWWVpU29scmltbEJmWnB4VXNwSGptaUtKbW5vRG9fcEJNSVJPa3Y2Wk1UcXpvWmlQSW05VVZUTDZsUXFLN1BqZWQ3ZGRaSWhCWXoyT1FQQzZOVkk4RVk2eGxCUHhycw?oc=5",
+  "names": [],
+  "one_line": "Search teams report an increase in rescues of hikers who planned routes using AI chatbots.",
+  "recent": [
+   {
+    "published": "2026-12-13T15:23:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots",
+  "topic": "AI chatbot hiker rescues",
+  "us": true
+ },
  "ai-platform-underwater-communication": {
   "alerted": null,
   "big_sent": false,
@@ -10603,42 +10636,6 @@
   "topic": "Delta Marine charter yacht Zembra",
   "us": false
  },
- "delta-queen-inspection-funding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-06T15:29:27+00:00",
-  "headlines": [
-   "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T15:29:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnNFdHBxbVM4THk1SjJtb3JzMUJlQTEwNnRmc3BpWktuRWFkdVcwaU15ZHBCNG8tR01yY0FVWVdzMWstX2ZPdzQ4dGlrekNFYkJZakxZN3hqbGxveG5ldldmT3pjTXlfd0o4UFR4XzhxSERlOElhOXFHcURFOXZfb2tCbTNRa2VvMkw5WXpWYnhRZ1FwdjFhWVdWY3ZpSVdvSzVubXNzMDZIZlZtSDVCWlAzZGNWSU9sM0VXRGlCNnkwaF9WUTBFbw?oc=5",
-   "published": "2026-12-06T05:50:49+00:00",
-   "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnNFdHBxbVM4THk1SjJtb3JzMUJlQTEwNnRmc3BpWktuRWFkdVcwaU15ZHBCNG8tR01yY0FVWVdzMWstX2ZPdzQ4dGlrekNFYkJZakxZN3hqbGxveG5ldldmT3pjTXlfd0o4UFR4XzhxSERlOElhOXFHcURFOXZfb2tCbTNRa2VvMkw5WXpWYnhRZ1FwdjFhWVdWY3ZpSVdvSzVubXNzMDZIZlZtSDVCWlAzZGNWSU9sM0VXRGlCNnkwaF9WUTBFbw?oc=5",
-  "names": [
-   "Delta Queen"
-  ],
-  "one_line": "Funding for the historic Delta Queen's initial inspection survey reaches the halfway mark.",
-  "recent": [
-   {
-    "published": "2026-12-06T05:50:49+00:00",
-    "source": "Northern Kentucky Tribune",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Northern Kentucky Tribune"
-  ],
-  "title": "The River: Welcome news as funding for DELTA QUEEN’s initial inspection survey reaches halfway mark",
-  "topic": "Delta Queen inspection funding",
-  "us": true
- },
  "derailment-halts-rail-link-with-sylhet": {
   "alerted": null,
   "big_sent": false,
@@ -20125,32 +20122,34 @@
   "eff": 25,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
-   "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut"
+   "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut",
+   "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T01:29:16+00:00",
+  "last_seen": "2026-12-13T15:49:05+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/margaritaville-at-sea-beachcomber-leaves-shipyard-ahead-of-miami-debut/",
-   "published": "2026-12-13T01:28:02+00:00",
-   "title": "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut"
+   "link": "https://www.cruisemapper.com/news/17048-margaritaville-at-sea-beachcomber-ship-departs-belfast-after-refit",
+   "published": "2026-12-13T15:49:05+00:00",
+   "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/margaritaville-at-sea-beachcomber-leaves-shipyard-ahead-of-miami-debut/",
+  "link": "https://www.cruisemapper.com/news/17048-margaritaville-at-sea-beachcomber-ship-departs-belfast-after-refit",
   "names": [
    "Beachcomber"
   ],
-  "one_line": "The cruise ship Beachcomber has departed the shipyard ahead of its upcoming Miami debut for Margaritaville at Sea.",
+  "one_line": "The Margaritaville at Sea Beachcomber ship departs Belfast following a £40M refit at Harland and Wolff.",
   "recent": [
    {
-    "published": "2026-12-13T01:28:02+00:00",
-    "source": "Cruise Industry News",
+    "published": "2026-12-13T15:49:05+00:00",
+    "source": "CruiseMapper cruise news",
     "trade": true
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "CruiseMapper cruise news"
   ],
-  "title": "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut",
+  "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff",
   "topic": "Margaritaville at Sea Beachcomber shipyard departure",
   "us": true
  },
@@ -24133,6 +24132,41 @@
   ],
   "title": "Cruise Guest Fences Off Pool Space With Sideways Deck Chairs",
   "topic": "Cruise guest pools space controversy",
+  "us": true
+ },
+ "norwegian-star-antarctica-cruise-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T15:49:05+00:00",
+  "headlines": [
+   "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T15:49:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFM1WjA0UjBjaWp3aV83UWp6WnpXc1JtZFBOcWhIWU1IVW1wN2FnOUppV3AwWkJDX3lJOVV6UnhmNFVTZzVfTnlxeF9tdi1kalFTdnhJYkNhWVVvczlseGZDTTFvT3NWZlo5eU9Hd2JvWDhhR3Y1c3BEUFJjcVlhSnJGYzR0STZHUnB3eDRYNVdYRmtFeTNObUtDNA?oc=5",
+   "published": "2026-12-13T13:19:12+00:00",
+   "title": "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFM1WjA0UjBjaWp3aV83UWp6WnpXc1JtZFBOcWhIWU1IVW1wN2FnOUppV3AwWkJDX3lJOVV6UnhmNFVTZzVfTnlxeF9tdi1kalFTdnhJYkNhWVVvczlseGZDTTFvT3NWZlo5eU9Hd2JvWDhhR3Y1c3BEUFJjcVlhSnJGYzR0STZHUnB3eDRYNVdYRmtFeTNObUtDNA?oc=5",
+  "names": [
+   "Norwegian Star"
+  ],
+  "one_line": "An article discusses whether the Norwegian Star's 2028 Antarctica cruise includes landings.",
+  "recent": [
+   {
+    "published": "2026-12-13T13:19:12+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?",
+  "topic": "Norwegian Star Antarctica cruise itinerary",
   "us": true
  },
  "norwegian-yacht-tragedy-diver-death": {
@@ -28373,30 +28407,32 @@
   "eff": 15,
   "first_seen": "2026-12-13T03:34:52+00:00",
   "headlines": [
-   "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon"
+   "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon",
+   "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T03:34:52+00:00",
+  "last_seen": "2026-12-13T15:49:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oVlBYMGNsSFN4M25GZTBpYUZnRkw1VGdQSGZSR2VMLTNWRE1mODFFeUpWTXdHNm8tUU1J?oc=5",
-   "published": "2026-12-13T03:31:46+00:00",
-   "title": "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3E0OWp0UVdZM3lGYW43NWNNLVlXS2cxSEdoMjE0ZVNPRGJIVU04UWpCMnR0VFRKdkZpdDdLel9WeE5DSFlrNlVndnU4M09XRUZMTzJxRk9VZnBBdC0tb21xbldQZXhnZnd2Ujk0bTlENC1fdEpVeWx0ZlVhWVp2MzV6aUFSUG9yWHBUUmxVZDhsb3MwMkxIWC1ZbzhzbnJLTjZHRkdwd3B1YWI4T2pjRTFQWHE0TDdRaE9WV3Bwek40MmZpRUN4ay0xcC1MLTA?oc=5",
+   "published": "2026-12-13T06:10:56+00:00",
+   "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon"
   },
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oVlBYMGNsSFN4M25GZTBpYUZnRkw1VGdQSGZSR2VMLTNWRE1mODFFeUpWTXdHNm8tUU1J?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3E0OWp0UVdZM3lGYW43NWNNLVlXS2cxSEdoMjE0ZVNPRGJIVU04UWpCMnR0VFRKdkZpdDdLel9WeE5DSFlrNlVndnU4M09XRUZMTzJxRk9VZnBBdC0tb21xbldQZXhnZnd2Ujk0bTlENC1fdEpVeWx0ZlVhWVp2MzV6aUFSUG9yWHBUUmxVZDhsb3MwMkxIWC1ZbzhzbnJLTjZHRkdwd3B1YWI4T2pjRTFQWHE0TDdRaE9WV3Bwek40MmZpRUN4ay0xcC1MLTA?oc=5",
   "names": [],
-  "one_line": "An initiative in the Philippines is calling for an investigation into the deaths of over 70 sea turtles in Romblon.",
+  "one_line": "More than 70 dead sea turtles were found in Romblon, prompting environmental concerns.",
   "recent": [
    {
-    "published": "2026-12-13T03:31:46+00:00",
-    "source": "Howl.Link",
+    "published": "2026-12-13T06:10:56+00:00",
+    "source": "ABS-CBN",
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "Howl.Link"
+   "Howl.Link",
+   "ABS-CBN"
   ],
-  "title": "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon",
+  "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon",
   "topic": "Sea turtle deaths in Romblon",
   "us": false
  },
@@ -29270,6 +29306,39 @@
   "title": "Sanlorenzo launches the first SL80A in Ameglia",
   "topic": "Sanlorenzo launches first SL80A yacht",
   "us": false
+ },
+ "santa-monica-10-freeway-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T15:49:05+00:00",
+  "headlines": [
+   "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T15:49:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1lFN0NoTkZkeHM1SG9BZlgyOHdyY2FwMTVWdnFRZ2c2SUNPT3luZFRjdFl2OGl5S3g5RVVSanpIQU9MM3FDSk1CdF9DNzVlZ2FyRl9nZmd6eHBYMGpkWGd4aWEyRXhyYkNTT0dzX092aGM4ckJMRi0walFUWEkyTzV0c1NVVjZvV2w5UVVWTTM0RWFqaUEzVzJpZ3VoVk5DdWxucVFvQUtTR2dWcDY3OXlJMG0wWEpLVmlOTTNyU3pfaFczY0ZrbjlGTXhXcHh4VUlMblNwTjBrZXdZMUxJ?oc=5",
+   "published": "2026-12-13T14:33:16+00:00",
+   "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1lFN0NoTkZkeHM1SG9BZlgyOHdyY2FwMTVWdnFRZ2c2SUNPT3luZFRjdFl2OGl5S3g5RVVSanpIQU9MM3FDSk1CdF9DNzVlZ2FyRl9nZmd6eHBYMGpkWGd4aWEyRXhyYkNTT0dzX092aGM4ckJMRi0walFUWEkyTzV0c1NVVjZvV2w5UVVWTTM0RWFqaUEzVzJpZ3VoVk5DdWxucVFvQUtTR2dWcDY3OXlJMG0wWEpLVmlOTTNyU3pfaFczY0ZrbjlGTXhXcHh4VUlMblNwTjBrZXdZMUxJ?oc=5",
+  "names": [],
+  "one_line": "Authorities identify a woman killed in a four-vehicle crash on the 10 Freeway in Santa Monica.",
+  "recent": [
+   {
+    "published": "2026-12-13T14:33:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica",
+  "topic": "Santa Monica freeway crash",
+  "us": true
  },
  "santa-ship-sails-orcas": {
   "alerted": null,

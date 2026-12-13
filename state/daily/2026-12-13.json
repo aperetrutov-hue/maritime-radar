@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -876,6 +876,41 @@
    "score": 25,
    "story": "panama-canal-transit-time",
    "title": "How Long It Takes A Ship To Pass Through The Panama Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "norwegian-star-antarctica-cruise-2028",
+   "title": "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ai-chatbot-hiker-rescues",
+   "title": "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "santa-monica-10-freeway-crash",
+   "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "romblon-sea-turtle-deaths",
+   "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "margaritaville-at-sea-beachcomber-miami",
+   "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff",
    "us": true
   }
  ],
