@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -476,8 +476,22 @@
    "story": "coast-guard-smuggling-boat-biscayne",
    "title": "Judge in Miami Denies Bail for Cuban Accused of Smuggling 21 Migrants from Bahamas to Biscayne",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "historical-rescue-never-happened",
+   "title": "South Korea: sunken Sewol ferry pulled up",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "kanlaon-volcano-eruption",
+   "title": "Kanlaon Volcano spews 3,000-meter ash plume in moderately explosive eruption",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
