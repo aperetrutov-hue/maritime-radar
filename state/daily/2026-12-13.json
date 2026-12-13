@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -783,6 +783,27 @@
    "story": "dolphin-autonomous-submersible-vietnam",
    "title": "Discover the DOLPHIN VAUV-01 autonomous submersible, designed and manufactured by Vietnamese engineers.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "prantik-salvage-25-years",
+   "title": "Prantik celebrates 25 years of pioneering salvage operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "grandeur-of-the-seas-drydock-2026",
+   "title": "Royal Caribbean’s Grandeur in Drydock Ahead of Winter Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "weather-forecast-rain-wind",
+   "title": "STORM WATCH: More clouds with mild temperatures on Sunday before rain and wind impact New Jersey on Monday",
+   "us": true
   }
  ],
  "morning_sent": true,
