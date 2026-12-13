@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -597,6 +597,27 @@
    "score": 0,
    "story": "gazipur-passenger-bus-fire",
    "title": "Parked bus catches fire in Gazipur, helper narrowly escapes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bangladesh-bgb-platoons-deployment",
+   "title": "129 BGB platoons deployed to strengthen security in nine districts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "thiruvallam-backwater-tourism-accident",
+   "title": "Thiruvallam accident exposes safety gaps in backwater tourism",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "345 passengers evacuated from grounded vessel in Leyte",
    "us": false
   }
  ],
