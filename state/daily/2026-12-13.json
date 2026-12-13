@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "All 19 Indian Crew Members Safe After Oil Tanker Attacked in Strait of Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Special forces military submarine development by Vietnam.",
+   "title": "Vietnam's TN-03 special forces submarine: a hybrid submarine and speedboat, operating in three modes."
   }
  ],
  "items": [
@@ -578,6 +583,13 @@
    "score": 45,
    "story": "fishing-boat-sinks-coast-guard-rescue",
    "title": "Fishing boat carrying 6 passengers sinks; Coast Guard rescues everyone on board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dolphin-autonomous-submersible-vietnam",
+   "title": "DOLPHIN: An autonomous submersible designed and manufactured by Vietnamese people.",
    "us": false
   }
  ],
