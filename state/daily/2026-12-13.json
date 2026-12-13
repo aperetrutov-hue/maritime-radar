@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1145,6 +1145,48 @@
    "score": 30,
    "story": "iconic-cruise-company-shutdown",
    "title": "Iconic cruise company to shut down after 41 years",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "elmont-drunk-driver-crash",
+   "title": "Drunk driver pleads guilty in Elmont crash that killed one and seriously injured two",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "connacht-exeter-rugby-match",
+   "title": "‘Big second-half moments’ led Connacht to victory over Exeter, Stuart Lancaster says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "liberty-county-fatal-car-crash",
+   "title": "Allenhurst woman dies in fatal crash in Liberty Co.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ravens-season-outlook-zay-flowers",
+   "title": "Zay Flowers: Ravens want to wreck everybody else’s season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "bangladesh-coast-guard-battery-scrap",
+   "title": "Four detained with 15 tonnes of battery scrap in Chattogram ​",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-seeks-missing-sailing-trio-nc-florida",
+   "title": "Missing Sailboat Kolibrie: New Bern Trio Unheard From",
    "us": true
   }
  ],
