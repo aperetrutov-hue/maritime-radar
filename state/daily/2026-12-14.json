@@ -9,7 +9,13 @@
    "topic": "Cruise passenger missing St Kitts"
   }
  ],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthi drones hit Aden's coast guard headquarters, killing four"
+  }
+ ],
  "items": [
   {
    "breaking": false,
