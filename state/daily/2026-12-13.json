@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -817,6 +817,13 @@
    "score": 25,
    "story": "china-65000-ton-semi-submersible",
    "title": "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "worlds-oldest-person-dies",
+   "title": "A 116-year-old woman becomes the world's oldest living person: Her secret turns out to be very simple.",
    "us": false
   }
  ],
