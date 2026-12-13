@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,13 @@
    "story": "cargo-ship-aground-turkish-black-sea",
    "title": "The end for the 274-meter oil tanker stranded for a year in the Black Sea.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "california-historic-shipwreck-oil-leak",
+   "title": "Humboldt wildlife responders help battle a decades-old threat off California’s coast",
+   "us": true
   }
  ],
  "morning_sent": false,
