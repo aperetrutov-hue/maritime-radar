@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 44,
  "alerts": [],
  "blocked": [
   {
@@ -917,6 +917,48 @@
    "story": "margaritaville-at-sea-beachcomber-miami",
    "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-cdc-inspection-failure",
+   "title": "“33 Flies Were Observed”: Why This Cruise Ship Failed its Latest CDC Inspection",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cookson-adventures-superyacht-expeditions",
+   "title": "3 Cookson Adventures Expeditions for Superyacht Owners and Charterers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "weather-forecast-weekend-temperature",
+   "title": "Mainly dry this weekend with a big temperature rise from Saturday to Sunday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "french-navy-cocaine-seizure-west-africa",
+   "title": "French navy seizes nearly 10 tonnes of cocaine off West African coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-passenger-william-hipkins",
+   "title": "Remembering William Hipkins: Titanic Passenger",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "Serbia mourns as factory explosions death toll rises to 13",
+   "us": false
   }
  ],
  "morning_sent": true,
