@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,16 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: What the Hormuz: Sail the Strait or Sell Your Tankers - U.S. Pressures Owners"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to Chinese military amphibious invasion planning and floating bridge testing.",
+   "title": "DW News. . What if ordinary cargo ships could become part of an invasion fleet overnight? China's military is testing floating bridges that could help move troops, vehicles and equipment ashore with very little warning. \n\n#DWGeopolitics"
+  },
+  {
+   "conf": 60,
+   "reason": "Historical Christmas story set during wartime.",
+   "title": "A surprise Christmas visitor for a nation at war | Holy Cow! History"
   }
  ],
  "items": [
@@ -839,6 +849,34 @@
    "story": "jema-market-fuel-tanker-explosion",
    "title": "Jema tanker explosion kills two and injures at least 100",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "indonesia-military-helicopter-crash",
+   "title": "Indonesia military helicopter crash kills six, injures another",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "Two killed, hundreds injured in gas tanker explosion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-lifeboat-seats",
+   "title": "The Titanic had just 20 lifeboats for over 2,200 people, and shockingly, it was completely legal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-transit-time",
+   "title": "How Long It Takes A Ship To Pass Through The Panama Canal",
+   "us": true
   }
  ],
  "morning_sent": true,

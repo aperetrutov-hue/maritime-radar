@@ -401,42 +401,6 @@
   "topic": "Vehicle crash video review",
   "us": false
  },
- "ai-generated-sci-fi-film": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-05T12:25:55+00:00",
-  "headlines": [
-   "This futuristic sci-fi film is AI-generated",
-   "This Sci-Fi Anthology Series Debuted The Same Year As The Twilight Zone And Ran For Nearly 100 Episodes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T15:00:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEg2WjBvaWhEYzhPb0JGcXkwTlN2RV8tdERDRWNsb0paak5IMEF4b2J2SGQ2MXJfMzM1djJvNFJKeU9JWVY3MGItdlZhLVd1c2NkR3A3VnN5MHkyX05DZmhKNzZ4b1A1bTZPNUMybktEVjBMSXc3ZS0zYWVCcFZvYWtuRGtwZldUcjgzNk5JQ3Nyejg2dzlRbmM1OXh1VmlheFVhSVc3V2Q?oc=5",
-   "published": "2026-12-06T14:52:00+00:00",
-   "title": "This Sci-Fi Anthology Series Debuted The Same Year As The Twilight Zone And Ran For Nearly 100 Episodes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzQ3empISGRhT0d6d05RUlZpSHZXM2pPbkQyc1BkWnFSWVVoY25BUUJZWWlaWmh4WE5UV1hoNF9JSjh6SFBFNTRKZmhmbEI4dTFWMW9EVmxuYlpGUWotMWJPcTNNRXktQkhaeUR6OGlLR1VPZUtTM05lTUtvekhkSHJNQ2VsVE9FcmNJ?oc=5",
-  "names": [],
-  "one_line": "A news report showcases a futuristic sci-fi film created entirely using artificial intelligence.",
-  "recent": [
-   {
-    "published": "2026-12-06T14:52:00+00:00",
-    "source": "TVLine",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "CBS News",
-   "TVLine"
-  ],
-  "title": "This futuristic sci-fi film is AI-generated",
-  "topic": "AI-generated sci-fi film",
-  "us": true
- },
  "ai-platform-underwater-communication": {
   "alerted": null,
   "big_sent": false,
@@ -16623,6 +16587,41 @@
   "topic": "Indonesian ferry capsizes",
   "us": false
  },
+ "indonesia-military-helicopter-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T15:10:24+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-13T15:10:24+00:00",
+  "headlines": [
+   "Indonesia military helicopter crash kills six, injures another"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T15:10:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
+   "published": "2026-12-13T13:37:52+00:00",
+   "title": "Indonesia military helicopter crash kills six, injures another"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5",
+  "names": [],
+  "one_line": "An Indonesian military helicopter crash killed six people and injured another.",
+  "recent": [
+   {
+    "published": "2026-12-13T13:37:52+00:00",
+    "source": "Dawn",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Dawn"
+  ],
+  "title": "Indonesia military helicopter crash kills six, injures another",
+  "topic": "Indonesia military helicopter crash",
+  "us": false
+ },
  "indonesia-sues-shipowners-club-silver-sincere": {
   "alerted": null,
   "big_sent": false,
@@ -17292,20 +17291,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T14:51:05+00:00",
+  "brk_at": "2026-12-13T15:10:24+00:00",
   "brk_score": 30,
   "eff": 25,
   "first_seen": "2026-12-13T04:03:51+00:00",
   "headlines": [
    "Fuel tanker explosion at Jema Market leaves 2 dead",
-   "Jema tanker explosion kills two and injures at least 100"
+   "Jema tanker explosion kills two and injures at least 100",
+   "Two killed, hundreds injured in gas tanker explosion"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T14:51:05+00:00",
+  "last_seen": "2026-12-13T15:10:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TM0MtOVJGSjFGR2FzbHZoUmF1X2N6WFFjczN0dU41Y0tKQlhoZkFfQzFaZWpaY1lBNFNJWXpKUExFQk5uWi1ScEw1TkVWbFVXVzdoYzFoQ2dTM012eExvaEJaX0JlTG8zaXVMdnkxbw?oc=5",
-   "published": "2026-12-13T08:45:34+00:00",
-   "title": "Jema tanker explosion kills two and injures at least 100"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDdMVU5IaWFKT1U0VURESnYxeVowa0FNU1ktNXZsc21lSU53TTlMUlp3bWh2YmgwU2V3X0F2eHpMT1JxMjFyZHhRSlF3aFJkVnYydmhESXZyTnlZN2pLQjRueHVIa0tOZG5NdGs3OVo2dXZUckRMMmY5RHZpQ0FKUm1wV0tQczRza1pFRzFuOUhaN3dweWJTblNMWl9ZSjZRbFVv?oc=5",
+   "published": "2026-12-13T11:04:59+00:00",
+   "title": "Two killed, hundreds injured in gas tanker explosion"
   },
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TM0MtOVJGSjFGR2FzbHZoUmF1X2N6WFFjczN0dU41Y0tKQlhoZkFfQzFaZWpaY1lBNFNJWXpKUExFQk5uWi1ScEw1TkVWbFVXVzdoYzFoQ2dTM012eExvaEJaX0JlTG8zaXVMdnkxbw?oc=5",
   "names": [],
@@ -17315,12 +17315,18 @@
     "published": "2026-12-13T08:45:34+00:00",
     "source": "NewsGhana",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T11:04:59+00:00",
+    "source": "Graphic Online",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "GhanaWeb",
-   "NewsGhana"
+   "NewsGhana",
+   "Graphic Online"
   ],
   "title": "Jema tanker explosion kills two and injures at least 100",
   "topic": "Fuel tanker explosion in Ghana",
@@ -25937,6 +25943,39 @@
   "topic": "Panama Canal terminal bids",
   "us": false
  },
+ "panama-canal-transit-time": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T15:10:24+00:00",
+  "headlines": [
+   "How Long It Takes A Ship To Pass Through The Panama Canal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T15:10:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3VmbTZWQUFUWDFkQlRpeVROMTBLQXdMejFfbEdudnQ3dDR5NlJvV2ZsT3cwUDdpdHktM0V6LVVSNUhSUGtZem8wa0JFbUt4WGhSNC1zUkdObnM1anBVaWI1bkRWZkJ5bnFwQURFeWlvN0puM0wwbnlfTlN5a2ljd0VXbzhvMUNfN0liaTJDb2FFRTJiQlJmYTBmUkQ?oc=5",
+   "published": "2026-12-13T14:45:00+00:00",
+   "title": "How Long It Takes A Ship To Pass Through The Panama Canal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3VmbTZWQUFUWDFkQlRpeVROMTBLQXdMejFfbEdudnQ3dDR5NlJvV2ZsT3cwUDdpdHktM0V6LVVSNUhSUGtZem8wa0JFbUt4WGhSNC1zUkdObnM1anBVaWI1bkRWZkJ5bnFwQURFeWlvN0puM0wwbnlfTlN5a2ljd0VXbzhvMUNfN0liaTJDb2FFRTJiQlJmYTBmUkQ?oc=5",
+  "names": [],
+  "one_line": "An informational guide explains how long it takes a ship to pass through the Panama Canal.",
+  "recent": [
+   {
+    "published": "2026-12-13T14:45:00+00:00",
+    "source": "WorldAtlas",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WorldAtlas"
+  ],
+  "title": "How Long It Takes A Ship To Pass Through The Panama Canal",
+  "topic": "Panama Canal transit duration",
+  "us": true
+ },
  "panama-canal-water-scarcity": {
   "alerted": null,
   "big_sent": false,
@@ -33905,32 +33944,34 @@
   "eff": 15,
   "first_seen": "2026-12-12T22:15:54+00:00",
   "headlines": [
-   "Why were some of the Titanic’s lifeboats launched with empty seats?"
+   "Why were some of the Titanic’s lifeboats launched with empty seats?",
+   "The Titanic had just 20 lifeboats for over 2,200 people, and shockingly, it was completely legal"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
+  "last_seen": "2026-12-13T15:10:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0tjQ2FzcVVFQTZ3c29Wd21RbzktU1dfMnVkUUFzRndpc0pFdGxnSmRXTzc2TUlYbHhPZnZXd2xpV1RWNVVxbnN0MEstcWJCV1Z6MzJheFoxYU9tU2lILXNYRDBSRWpDYXJ1YTZTblZ1cG9URTJTcTdhQ0tDNXBvWURvTlRXQ2NCTHBoRWJSRzA1MU82RVZoSlNkOURic0k?oc=5",
-   "published": "2026-12-12T20:15:44+00:00",
-   "title": "Why were some of the Titanic’s lifeboats launched with empty seats?"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZUNJRl80RGhlNWtDdzNLM1dVQ19HclkzNTc0dkY1dkkyWElnNWFzVVpodkNWcV9GM1Z2SW1qNHIyT0lGZFNqNVU0ZFRQSDIzS0x3WUJCMVVrSHE1YXN4TldGTmprYW1ubjVuRHVJVl8tYzlodUZPQlVpeFdEOFJ1SU9MSGkxODBhMGhWV0tLeW9MZmt4U2hBNlZhWW4wVk5LblJHWHRKcFFqR1Bvem9PX3RTanc2M21faUFSTklzTlJURW84V05CY1ZpX2RPWjRtanc?oc=5",
+   "published": "2026-12-13T14:43:25+00:00",
+   "title": "The Titanic had just 20 lifeboats for over 2,200 people, and shockingly, it was completely legal"
   },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0tjQ2FzcVVFQTZ3c29Wd21RbzktU1dfMnVkUUFzRndpc0pFdGxnSmRXTzc2TUlYbHhPZnZXd2xpV1RWNVVxbnN0MEstcWJCV1Z6MzJheFoxYU9tU2lILXNYRDBSRWpDYXJ1YTZTblZ1cG9URTJTcTdhQ0tDNXBvWURvTlRXQ2NCTHBoRWJSRzA1MU82RVZoSlNkOURic0k?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZUNJRl80RGhlNWtDdzNLM1dVQ19HclkzNTc0dkY1dkkyWElnNWFzVVpodkNWcV9GM1Z2SW1qNHIyT0lGZFNqNVU0ZFRQSDIzS0x3WUJCMVVrSHE1YXN4TldGTmprYW1ubjVuRHVJVl8tYzlodUZPQlVpeFdEOFJ1SU9MSGkxODBhMGhWV0tLeW9MZmt4U2hBNlZhWW4wVk5LblJHWHRKcFFqR1Bvem9PX3RTanc2M21faUFSTklzTlJURW84V05CY1ZpX2RPWjRtanc?oc=5",
   "names": [],
-  "one_line": "An article explains why some of the Titanic's lifeboats were launched with empty seats.",
+  "one_line": "An article discusses how the Titanic carried only 20 lifeboats for over 2,200 people under the legal standards of the time.",
   "recent": [
    {
-    "published": "2026-12-12T20:15:44+00:00",
-    "source": "Britannica",
+    "published": "2026-12-13T14:43:25+00:00",
+    "source": "Futura, le média qui explore le monde",
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 35,
   "sources": [
-   "Britannica"
+   "Britannica",
+   "Futura, le média qui explore le monde"
   ],
-  "title": "Why were some of the Titanic’s lifeboats launched with empty seats?",
+  "title": "The Titanic had just 20 lifeboats for over 2,200 people, and shockingly, it was completely legal",
   "topic": "Titanic empty lifeboats",
-  "us": false
+  "us": true
  },
  "titanic-mcconaughey-audition": {
   "alerted": null,
