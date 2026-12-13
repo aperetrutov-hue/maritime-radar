@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -700,6 +700,34 @@
    "score": 0,
    "story": "chesterfield-mariners-football",
    "title": "Chesterfield sink Mariners late on to go top of the league",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "outer-banks-coastal-flooding-ferry-closure",
+   "title": "Outer Banks Travel Threatened by Coastal Flooding and Ferry Closure",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-6-cliff-fall-search",
+   "title": "Search underway for man who fell from cliff along Highway 6",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-coast-historic-shipwreck-treasure",
+   "title": "Incredible shipwreck with treasure worth £4bn lies off UK coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "scenic-eclipse-repairs-rio-de-janeiro",
+   "title": "Scenic Eclipse Undergoes Repairs in Rio de Janeiro",
    "us": false
   }
  ],
