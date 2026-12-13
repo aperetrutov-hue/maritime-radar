@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -406,6 +406,34 @@
    "story": "dolphin-autonomous-submersible-vietnam",
    "title": "Discover the DOLPHIN autonomous submersible, designed and manufactured by Vietnamese engineers.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ciovo-sunken-yacht-salvage",
+   "title": "Two cranes and more than 20 straps: See how a sunken yacht was pulled out of Čiovo (PHOTO)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fredericksburg-parking-lot-crash",
+   "title": "Woman injured after hitting vehicle in parking lot, Fredericksburg VA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "asuka-ii-fire-power-loss",
+   "title": "Asuka II restores power after fire and cancels its next cruise",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "vinalhaven-missing-scallop-diver",
+   "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
+   "us": true
   }
  ],
  "morning_sent": false,
