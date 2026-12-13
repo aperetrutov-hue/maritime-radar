@@ -1095,131 +1095,6 @@
   "topic": "Tanker truck rams stationary bus in Anakapalle",
   "us": false
  },
- "andhra-pradesh-tanker-bus-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T12:16:09+00:00",
-  "brk_score": 20,
-  "eff": -43,
-  "first_seen": "2026-12-06T02:55:32+00:00",
-  "headlines": [
-   "3 killed, 7 injured as tanker rams into bus in Andhra’s Anakapalli",
-   "Three killed as petrol tanker hits parked bus in AP",
-   "Three killed, seven injured as petrol tanker rams into stationary bus in Andhra Pradesh",
-   "Nakkapalli highway accident: why the bus was stopped when the tanker hit",
-   "Three killed, seven injured as tanker rams’ stationary bus in Anakapalli",
-   "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T12:16:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IQzNSUWduVTlDVkd4THdteS05OWpBaW4wdFplbFVuX2tuUE40N2NrMDhmMWctWjA5SWNSSDZwalA5Y0duT1FnZjZ0TmI3dWswaV9ESENjM19pcmhWX0UxZDBrOE1NQWhCbk1LU3JNQkFxVXY4bVo4?oc=5",
-   "published": "2026-12-06T12:11:26+00:00",
-   "title": "Three killed, seven injured as tanker rams stationary bus in Andhra Pradesh"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkV6dFBGQi1rdUJXUEVlUnpfMmVlVVJRMVRGOVVTUndnQnduZUlBWjJ5WFI0R0JtQ1ZLN3FobU1SbEU5S0Vic0ZCLWZERG10ZUo5NXZFdnBwaUhmYVJxbTZOUDEzVl9DNG1PR2VnSEJEREdyUUJfRUV5QXlXR3RkVHBMUXZhcmkyMTUwYWxhdlAteVVzT0xaTmxVNmxYT2NYZHU3enI1ZE96VmpWMHVzSm5LMWpBMUUyUzFvcUlvc1dWQjJsR2ZsbVI4bjVxenNjRTV3VEV5SGhPWU000gHiAUFVX3lxTE5FN0VmTVRFYldzTFVEeklmTmJobzQtQl9fV3k2Mk11bHNBRTcwR1pySzBrcDJyS3VVbFMzS0RpR1U4SDRDWmZtX1FoZTA0S2lSY0tEOHhxenZER29zWDFXeURfVm51TzF6YlV0N25sSE9vOWJncEdTVHhsbEppNXFQN1RrVmFzbjcxQjA3MGZRdmRzMU1JMjlhNkFkYUZrcUV6UTJ5OEZfOWxDd0pxeXNDZHBEc2lBSHVkSHUxekZKYmNYdnZlZWF1Z3ZJaXV4U1REdUN1V1RCZ3owUXF3WDdBNXc?oc=5",
-  "names": [],
-  "one_line": "A petrol tanker rammed into a parked bus in Andhra Pradesh, resulting in three deaths and seven injuries.",
-  "recent": [
-   {
-    "published": "2026-12-06T02:48:00+00:00",
-    "source": "ANI News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T02:52:40+00:00",
-    "source": "The News Mill",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T03:00:02+00:00",
-    "source": "Asianet Newsable",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T03:15:55+00:00",
-    "source": "Rediff.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T05:53:18+00:00",
-    "source": "The Hans India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T07:36:57+00:00",
-    "source": "Hindustan Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T08:02:09+00:00",
-    "source": "Udayavani",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T07:50:54+00:00",
-    "source": "Vartha Bharati",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T08:27:47+00:00",
-    "source": "India Today",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T08:49:05+00:00",
-    "source": "Deccan Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T09:21:57+00:00",
-    "source": "News Karnataka",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T11:29:38+00:00",
-    "source": "Lokmat Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T10:14:00+00:00",
-    "source": "DNP India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T09:41:44+00:00",
-    "source": "Munsif News 24x7",
-    "trade": false
-   },
-   {
-    "published": "2026-12-06T12:11:26+00:00",
-    "source": "Daijiworld",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "ANI News",
-   "The News Mill",
-   "Asianet Newsable",
-   "Rediff.com",
-   "The Hans India",
-   "Hindustan Times",
-   "Udayavani",
-   "Vartha Bharati",
-   "India Today",
-   "Deccan Herald",
-   "News Karnataka",
-   "Lokmat Times",
-   "DNP India",
-   "Munsif News 24x7",
-   "Daijiworld"
-  ],
-  "title": "3 killed, 7 injured as petrol tanker rams parked bus in Andhra Pradesh",
-  "topic": "Andhra Pradesh tanker bus collision",
-  "us": false
- },
  "andrew-tate-charges": {
   "alerted": null,
   "big_sent": false,
@@ -6914,6 +6789,39 @@
   "topic": "Man damages Coast Guard vessel",
   "us": true
  },
+ "china-65000-ton-semi-submersible": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T12:26:17+00:00",
+  "headlines": [
+   "China builds massive 65,000-ton semi-submersible ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T12:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU9BTWxENzNUSTl4ZVFwYkRkVGN4S0VpY0c2TDNSTmZZeWdZVVZhRDczM3B3NU05anpvdzNELWZzRHF3WEhNRGVpajhnNkxvaENPTGRSVzYyc0VIQzZnMkYyWFRadWtnZHRITXdOWTlrOTZhak5qNy1wTXRoUjhpUHZZLWlnQm00NGFHNGtn?oc=5",
+   "published": "2026-12-13T12:01:00+00:00",
+   "title": "China builds massive 65,000-ton semi-submersible ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU9BTWxENzNUSTl4ZVFwYkRkVGN4S0VpY0c2TDNSTmZZeWdZVVZhRDczM3B3NU05anpvdzNELWZzRHF3WEhNRGVpajhnNkxvaENPTGRSVzYyc0VIQzZnMkYyWFRadWtnZHRITXdOWTlrOTZhak5qNy1wTXRoUjhpUHZZLWlnQm00NGFHNGtn?oc=5",
+  "names": [],
+  "one_line": "China has built a massive 65,000-ton semi-submersible cargo vessel.",
+  "recent": [
+   {
+    "published": "2026-12-13T12:01:00+00:00",
+    "source": "Interesting Engineering",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Interesting Engineering"
+  ],
+  "title": "China builds massive 65,000-ton semi-submersible ship",
+  "topic": "China semi-submersible ship",
+  "us": false
+ },
  "china-destroyer-zhuhai-public-opening": {
   "alerted": null,
   "big_sent": false,
@@ -11142,40 +11050,6 @@
   "topic": "Disney Fantasy medical evacuation delay",
   "us": true
  },
- "disney-jonas-brothers-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-06T12:16:09+00:00",
-  "headlines": [
-   "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T12:16:09+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/disney-welcomes-jonas-brothers-for-two-jonascon-at-sea-sailings/",
-   "published": "2026-12-06T12:00:59+00:00",
-   "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/disney-welcomes-jonas-brothers-for-two-jonascon-at-sea-sailings/",
-  "names": [],
-  "one_line": "Disney Cruise Line announced themed Bahamian sailings featuring the Jonas Brothers for summer 2027.",
-  "recent": [
-   {
-    "published": "2026-12-06T12:00:59+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Disney Welcomes Jonas Brothers for Two JonasCon at Sea Sailings",
-  "topic": "Disney Jonas Brothers sailings",
-  "us": true
- },
  "disney-magic-panama-canal-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -11295,20 +11169,21 @@
   "first_seen": "2026-12-13T04:42:34+00:00",
   "headlines": [
    "Discover the DOLPHIN autonomous submersible, designed and manufactured by Vietnamese engineers.",
-   "DOLPHIN: An autonomous submersible designed and manufactured by Vietnamese people."
+   "DOLPHIN: An autonomous submersible designed and manufactured by Vietnamese people.",
+   "Discover the DOLPHIN VAUV-01 autonomous submersible, designed and manufactured by Vietnamese engineers."
   ],
   "hot": null,
-  "last_seen": "2026-12-13T08:34:16+00:00",
+  "last_seen": "2026-12-13T12:26:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2lYdzJ6MnBlaDlPZXBOeldzMV9QMkk5X0JMUURGdFl3ZnFLb0pMWDlXWVU0RVF5bDFsRVQ4MzQ4OWRNYVNRN21YbGVFRkhKWTVUMllBQ1dRZlcycm1zQlZqWFJ0Q3plMDhnT0VodVZaaTI4OFQzZWRCb0tRQnI3eFp1WnBYUFNtMURJdEtn?oc=5",
-   "published": "2026-12-13T07:16:47+00:00",
-   "title": "DOLPHIN: An autonomous submersible designed and manufactured by Vietnamese people."
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLW9LQzJLUzFSVkUwZ1BBai0xQWF1aEhLYWZRSjJmOHd5Z3pVelMwZC1NNjFXblo5czNWZXY0VmZ0Tko5cUJtdXpNdENsdDBGWXF4eGEtVElqSEdWRnJtZXIxVENsenBBdk8tNjc5NmNRWVRTdl82Y3pFZ0RtS2ZzWEliZGMzZFVVN2d1ZXFNQmFVMTNVR3d2OXFTNmRVY1oxNklMcQ?oc=5",
+   "published": "2026-12-13T12:23:19+00:00",
+   "title": "Discover the DOLPHIN VAUV-01 autonomous submersible, designed and manufactured by Vietnamese engineers."
   },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMklBRFE2VlB2Qzl5N05yRW1xMUlUWUdVRXlmTGpRU1FZcWRLc3dJVjRkOEl0allESjhtQkpBQS1RdEd2TVZPWnQ1NjNnZnpZcnRFeXoteldBcTZydnRkaDNMblp0TTBJcmRDUWlkTWdjUlAxM2ZodS1YbnUzdmFCanlXSzM0R2NmN0VEOUpKYUpzN2lhTHpSaEpB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLW9LQzJLUzFSVkUwZ1BBai0xQWF1aEhLYWZRSjJmOHd5Z3pVelMwZC1NNjFXblo5czNWZXY0VmZ0Tko5cUJtdXpNdENsdDBGWXF4eGEtVElqSEdWRnJtZXIxVENsenBBdk8tNjc5NmNRWVRTdl82Y3pFZ0RtS2ZzWEliZGMzZFVVN2d1ZXFNQmFVMTNVR3d2OXFTNmRVY1oxNklMcQ?oc=5",
   "names": [
    "Dolphin"
   ],
-  "one_line": "Engineers in Vietnam have designed and manufactured the DOLPHIN autonomous submersible.",
+  "one_line": "Vietnamese engineers have designed and manufactured the DOLPHIN VAUV-01 autonomous submersible.",
   "recent": [
    {
     "published": "2026-12-13T04:35:31+00:00",
@@ -11319,13 +11194,18 @@
     "published": "2026-12-13T07:16:47+00:00",
     "source": "Vietnam.vn",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T12:23:19+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 35,
   "sources": [
    "Vietnam.vn"
   ],
-  "title": "Discover the DOLPHIN autonomous submersible, designed and manufactured by Vietnamese engineers.",
+  "title": "Discover the DOLPHIN VAUV-01 autonomous submersible, designed and manufactured by Vietnamese engineers.",
   "topic": "Dolphin autonomous submersible",
   "us": false
  },
@@ -15255,6 +15135,39 @@
   "title": "Harrogate chef recalls Queen Elizabeth II’s sense of humour and life in the royal kitchens",
   "topic": "Harrogate chef remembers Queen Elizabeth II",
   "us": false
+ },
+ "hart-county-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T12:26:17+00:00",
+  "headlines": [
+   "Cornelia woman among two seriously injured in Hart County crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T12:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmtlQWN2OXlKNXlYOGk2NC0waHdvcTJSTVIzTmJGNTYzYWNtZDVXVDFFbVYtcnc4ckZVSG1DSU1hRHFHdG44WEJzLW53ZkpaVThQSjNUWDdIUENpRnJQR3FxOW5KOThKZ2NJUVVEMTJKQ0Y4QVcxbEpYODE1MEFkUHo2X2lrSjdrUHBWWTk2b1puRzgzMkNmZnVTMEZDYzZKdUg4VlhONGlDcGMyQnJ3ZzJjbk5ZRktOeHFqLUE3dlZkRG8?oc=5",
+   "published": "2026-12-13T08:51:57+00:00",
+   "title": "Cornelia woman among two seriously injured in Hart County crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmtlQWN2OXlKNXlYOGk2NC0waHdvcTJSTVIzTmJGNTYzYWNtZDVXVDFFbVYtcnc4ckZVSG1DSU1hRHFHdG44WEJzLW53ZkpaVThQSjNUWDdIUENpRnJQR3FxOW5KOThKZ2NJUVVEMTJKQ0Y4QVcxbEpYODE1MEFkUHo2X2lrSjdrUHBWWTk2b1puRzgzMkNmZnVTMEZDYzZKdUg4VlhONGlDcGMyQnJ3ZzJjbk5ZRktOeHFqLUE3dlZkRG8?oc=5",
+  "names": [],
+  "one_line": "Two people were seriously injured in a car crash in Hart County.",
+  "recent": [
+   {
+    "published": "2026-12-13T08:51:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Cornelia woman among two seriously injured in Hart County crash",
+  "topic": "Hart County car crash",
+  "us": true
  },
  "hatch-cover-accident-charleston": {
   "alerted": "2026-12-07T20:33:25+00:00",
@@ -32948,6 +32861,39 @@
   "topic": "Sunderland player performance mention",
   "us": false
  },
+ "sunstone-ocean-victory-five-years": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T12:26:17+00:00",
+  "headlines": [
+   "SunStone’s Ocean Victory Marks Five Years of Expedition Cruising"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T12:26:17+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/sunstones-ocean-victory-marks-five-years-of-expedition-cruising/",
+   "published": "2026-12-13T12:02:33+00:00",
+   "title": "SunStone’s Ocean Victory Marks Five Years of Expedition Cruising"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/sunstones-ocean-victory-marks-five-years-of-expedition-cruising/",
+  "names": [],
+  "one_line": "SunStone Ships marked the fifth operational year of the expedition cruise ship Ocean Victory.",
+  "recent": [
+   {
+    "published": "2026-12-13T12:02:33+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "SunStone’s Ocean Victory Marks Five Years of Expedition Cruising",
+  "topic": "Ocean Victory expedition anniversary",
+  "us": false
+ },
  "superyachts-spotted-london": {
   "alerted": null,
   "big_sent": false,
@@ -33641,28 +33587,27 @@
   "topic": "Tennessee nurse killed by inmate",
   "us": true
  },
- "terra-nova-antarctic-season": {
+ "terra-nova-antarctica-ship-switch": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-06T12:16:09+00:00",
+  "first_seen": "2026-12-13T12:26:17+00:00",
   "headlines": [
-   "Terra Nova Expeditions Opens Antarctic Season"
+   "Terra Nova Opens Antarctica with a Ship It Didn’t Plan to Use"
   ],
   "hot": null,
-  "last_seen": "2026-12-06T12:16:09+00:00",
+  "last_seen": "2026-12-13T12:26:17+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-expeditions-opens-antarctic-season/",
-   "published": "2026-12-06T11:58:07+00:00",
-   "title": "Terra Nova Expeditions Opens Antarctic Season"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-opens-antarctica-with-a-ship-it-didnt-plan-to-use/",
+   "published": "2026-12-13T11:50:28+00:00",
+   "title": "Terra Nova Opens Antarctica with a Ship It Didn’t Plan to Use"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-expeditions-opens-antarctic-season/",
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-opens-antarctica-with-a-ship-it-didnt-plan-to-use/",
   "names": [],
-  "one_line": "Terra Nova Expeditions has kicked off its inaugural Antarctic season with guests boarding in Ushuaia.",
+  "one_line": "Terra Nova Expeditions used a different ship than originally planned to open its Antarctica season.",
   "recent": [
    {
-    "published": "2026-12-06T11:58:07+00:00",
+    "published": "2026-12-13T11:50:28+00:00",
     "source": "Cruise Industry News",
     "trade": true
    }
@@ -33671,8 +33616,8 @@
   "sources": [
    "Cruise Industry News"
   ],
-  "title": "Terra Nova Expeditions Opens Antarctic Season",
-  "topic": "Antarctic cruise season opening",
+  "title": "Terra Nova Opens Antarctica with a Ship It Didn’t Plan to Use",
+  "topic": "Terra Nova Antarctica ship change",
   "us": false
  },
  "tesser-atomics-nuclear-ship-reactor": {
@@ -34681,6 +34626,39 @@
   "topic": "Toccoa River rising storms",
   "us": true
  },
+ "todays-hot-shots-standard-speaker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T12:26:17+00:00",
+  "headlines": [
+   "Today’s Hot Shots: Dec. 13, 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T12:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80dklub3ZEZm80T1BrVUcyX3hMc05yMHEzZlhjZ29NVzZza25ESXk2Q3o1bnJ6R3l6WmxfTXdLM0VYa3p3eW53cURKUl81RXctUjJEN2pkQnBvYTFZelBqX3pFZVhiWExWZk5US2ZHdlp3Uk9IeVNoSndYS20?oc=5",
+   "published": "2026-12-13T12:02:25+00:00",
+   "title": "Today’s Hot Shots: Dec. 13, 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80dklub3ZEZm80T1BrVUcyX3hMc05yMHEzZlhjZ29NVzZza25ESXk2Q3o1bnJ6R3l6WmxfTXdLM0VYa3p3eW53cURKUl81RXctUjJEN2pkQnBvYTFZelBqX3pFZVhiWExWZk5US2ZHdlp3Uk9IeVNoSndYS20?oc=5",
+  "names": [],
+  "one_line": "A daily photo selection featuring various news images.",
+  "recent": [
+   {
+    "published": "2026-12-13T12:02:25+00:00",
+    "source": "The Standard-Speaker",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Standard-Speaker"
+  ],
+  "title": "Today’s Hot Shots: Dec. 13, 2026",
+  "topic": "Daily photo feature",
+  "us": true
+ },
  "tommie-lee-jet-ski-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -35561,40 +35539,6 @@
   ],
   "title": "Types of Sea Waves And How Their Cause Period And Speed Differ",
   "topic": "Types of sea waves explained",
-  "us": false
- },
- "tyson-fury-anthony-joshua-prediction": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-06T12:16:09+00:00",
-  "headlines": [
-   "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T12:16:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5wbFliY20wVVEtSHNfTmtvazEyc2ZuVE9tOVpzckxhZ3d0dk9Tb1hUQWRaVWszN185eVYtSUFBT1JpNURDdHpnUjEzQ3lVNWMtUVcyZE02bURiSXViSThXWmhrenVVb2tzU0pwMXdmTU01a29nS2x4MWxWX1FXTlQtM3pWM01hZGFMUw?oc=5",
-   "published": "2026-12-06T11:22:30+00:00",
-   "title": "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5wbFliY20wVVEtSHNfTmtvazEyc2ZuVE9tOVpzckxhZ3d0dk9Tb1hUQWRaVWszN185eVYtSUFBT1JpNURDdHpnUjEzQ3lVNWMtUVcyZE02bURiSXViSThXWmhrenVVb2tzU0pwMXdmTU01a29nS2x4MWxWX1FXTlQtM3pWM01hZGFMUw?oc=5",
-  "names": [],
-  "one_line": "Carl Frampton provides his knockout prediction for the boxing match between Tyson Fury and Anthony Joshua.",
-  "recent": [
-   {
-    "published": "2026-12-06T11:22:30+00:00",
-    "source": "Yahoo Sports",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Yahoo Sports"
-  ],
-  "title": "Tyson Fury vs Anthony Joshua: Carl Frampton makes his KO prediction",
-  "topic": "boxing match prediction",
   "us": false
  },
  "tyson-fury-anthony-joshua-weigh-in": {

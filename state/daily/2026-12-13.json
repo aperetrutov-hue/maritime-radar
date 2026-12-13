@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -740,6 +740,48 @@
    "score": 62,
    "story": "leyte-vessel-grounding-rescue",
    "title": "PCG oversees evacuation of 345 from grounded vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hart-county-car-crash",
+   "title": "Cornelia woman among two seriously injured in Hart County crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "terra-nova-antarctica-ship-switch",
+   "title": "Terra Nova Opens Antarctica with a Ship It Didn’t Plan to Use",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-65000-ton-semi-submersible",
+   "title": "China builds massive 65,000-ton semi-submersible ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "todays-hot-shots-standard-speaker",
+   "title": "Today’s Hot Shots: Dec. 13, 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sunstone-ocean-victory-five-years",
+   "title": "SunStone’s Ocean Victory Marks Five Years of Expedition Cruising",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "dolphin-autonomous-submersible-vietnam",
+   "title": "Discover the DOLPHIN VAUV-01 autonomous submersible, designed and manufactured by Vietnamese engineers.",
    "us": false
   }
  ],
