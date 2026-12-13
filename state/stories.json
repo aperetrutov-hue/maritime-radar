@@ -1811,34 +1811,6 @@
   "topic": "Austin wildfire plan",
   "us": true
  },
- "australian-open-tennis": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-06T20:09:56+00:00",
-  "headlines": [
-   "Australian Open Final Round Highlights"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:09:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWJJc01QNEFuX2lnc1pjemRzeEk5Z01VZTFiRG9lU1phQnRuMXVxVDFfUVJwVFdmdFdoenRmcHB1dk5ZTk9CWDFfYlZYQmEwNmdORWlBUHVqOXNoT2hCY2RGY2p1ZHRJa2JEUjR1QWN6VmJfX0hLOFdsS3pPRmdLU3RqWGJubWNoRndWcld6NzJmMGw2VU9TSVd0T3hTYjZ1cHAwWGxXMHVrNXZEaWxEV053R2hCZ2tTTXN4NFhRUQ?oc=5",
-   "published": "2026-12-06T07:10:00+00:00",
-   "title": "Australian Open Final Round Highlights"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWJJc01QNEFuX2lnc1pjemRzeEk5Z01VZTFiRG9lU1phQnRuMXVxVDFfUVJwVFdmdFdoenRmcHB1dk5ZTk9CWDFfYlZYQmEwNmdORWlBUHVqOXNoT2hCY2RGY2p1ZHRJa2JEUjR1QWN6VmJfX0hLOFdsS3pPRmdLU3RqWGJubWNoRndWcld6NzJmMGw2VU9TSVd0T3hTYjZ1cHAwWGxXMHVrNXZEaWxEV053R2hCZ2tTTXN4NFhRUQ?oc=5",
-  "names": [],
-  "one_line": "Highlights from the Australian Open final round.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "The Daily Telegraph"
-  ],
-  "title": "Australian Open Final Round Highlights",
-  "topic": "Australian Open highlights",
-  "us": false
- },
  "avatar-4-skydance-movie": {
   "alerted": null,
   "big_sent": false,
@@ -14529,6 +14501,39 @@
   "topic": "Personal essay about grandmother",
   "us": false
  },
+ "great-barrier-reef-bleaching-heat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T20:38:56+00:00",
+  "headlines": [
+   "A Severe Heat Wave – and More Bleaching – Likely for the Great Barrier Reef"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T20:38:56+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef",
+   "published": "2026-12-13T20:19:00+00:00",
+   "title": "A Severe Heat Wave – and More Bleaching – Likely for the Great Barrier Reef"
+  },
+  "link": "https://maritime-executive.com/article/a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef",
+  "names": [],
+  "one_line": "Scientists warn of severe heat waves and potential mass coral bleaching on the Great Barrier Reef.",
+  "recent": [
+   {
+    "published": "2026-12-13T20:19:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "A Severe Heat Wave – and More Bleaching – Likely for the Great Barrier Reef",
+  "topic": "Great Barrier Reef bleaching",
+  "us": false
+ },
  "greece-fatal-crash-survivor": {
   "alerted": null,
   "big_sent": false,
@@ -15165,42 +15170,6 @@
   ],
   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
   "topic": "Hatteras Inlet ferry suspension",
-  "us": true
- },
- "hauppauge-two-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T20:09:56+00:00",
-  "brk_score": 15,
-  "eff": -44,
-  "first_seen": "2026-12-06T20:09:56+00:00",
-  "headlines": [
-   "Driver Killed in Two-Vehicle Crash in Hauppauge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:09:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYnZ4U1RYSWxNbU9pWVJIVFBfRGoydXVlRmkxNHo3N25Od2s3dmRTcEEwUGlFMnRQaFpOSE5lb0JKR3Uxa25CdlloWU92UE1sQjQ0ZnJyMnhudW5IQ3QyVmpuUnVnVWI1b0RscDgxX3NuSm0xMXMzZklLMHg5MDB1MmFpTkhoRzhOTk1wQ2g2ejRXbTZKNjZLSkhwMUJzbE1CR3BmQkdHajNFUVB3MVFVYlp5NVJQRzU4ZXIxZ3cxRlg?oc=5",
-   "published": "2026-12-06T16:57:58+00:00",
-   "title": "Driver Killed in Two-Vehicle Crash in Hauppauge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYnZ4U1RYSWxNbU9pWVJIVFBfRGoydXVlRmkxNHo3N25Od2s3dmRTcEEwUGlFMnRQaFpOSE5lb0JKR3Uxa25CdlloWU92UE1sQjQ0ZnJyMnhudW5IQ3QyVmpuUnVnVWI1b0RscDgxX3NuSm0xMXMzZklLMHg5MDB1MmFpTkhoRzhOTk1wQ2g2ejRXbTZKNjZLSkhwMUJzbE1CR3BmQkdHajNFUVB3MVFVYlp5NVJQRzU4ZXIxZ3cxRlg?oc=5",
-  "names": [],
-  "one_line": "A driver was killed in a two-vehicle crash in Hauppauge.",
-  "recent": [
-   {
-    "published": "2026-12-06T16:57:58+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver Killed in Two-Vehicle Crash in Hauppauge",
-  "topic": "Fatal vehicle crash in Hauppauge",
   "us": true
  },
  "heat-release-combustion-models-zero-carbon": {
@@ -17427,6 +17396,39 @@
   ],
   "title": "89-year-old billionaire Joe Lewis loves his $250 million superyacht so much he's lived on it for nearly a decade, but repairs are finally forcing him off the 322-foot Aviva built around a padel court",
   "topic": "Joe Lewis superyacht Aviva repairs",
+  "us": false
+ },
+ "joe-lewis-superyacht-refit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T20:38:56+00:00",
+  "headlines": [
+   "Joe Lewis says “We’re not on the ‘Titanic’ here,” as his padel superyacht enters refit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T20:38:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcFdRYXo3ZTRxQTQ2aTlkbE5UU2FnbmNaMVdTTjZLaktzZmRRQUhwYXE0aUhpdFZUUTd4YlRyS01GVWt6SHA3dXpzUHR0Mld5ejVvTk52Y1Ziak1OU2NUWjVEOVF4LUltS0RteWplbGEyb3dpSU4ycERlU2JVOFJsSFEyRWxRb2xCVU9IQ243TkNlYlJlcXJKTUJBX25yXzF3aThHOVdMT0RTbnBBUDh6MS1VN3JrNTRWck9pTVhTdUJxd3c?oc=5",
+   "published": "2026-12-13T20:21:54+00:00",
+   "title": "Joe Lewis says “We’re not on the ‘Titanic’ here,” as his padel superyacht enters refit"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcFdRYXo3ZTRxQTQ2aTlkbE5UU2FnbmNaMVdTTjZLaktzZmRRQUhwYXE0aUhpdFZUUTd4YlRyS01GVWt6SHA3dXpzUHR0Mld5ejVvTk52Y1Ziak1OU2NUWjVEOVF4LUltS0RteWplbGEyb3dpSU4ycERlU2JVOFJsSFEyRWxRb2xCVU9IQ243TkNlYlJlcXJKTUJBX25yXzF3aThHOVdMT0RTbnBBUDh6MS1VN3JrNTRWck9pTVhTdUJxd3c?oc=5",
+  "names": [],
+  "one_line": "Joe Lewis comments on safety as his superyacht enters refit.",
+  "recent": [
+   {
+    "published": "2026-12-13T20:21:54+00:00",
+    "source": "Tennis Tonic",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Tennis Tonic"
+  ],
+  "title": "Joe Lewis says “We’re not on the ‘Titanic’ here,” as his padel superyacht enters refit",
+  "topic": "Superyacht refit comment",
   "us": false
  },
  "johns-creek-home-fire": {
@@ -23548,6 +23550,41 @@
   "topic": "New Orleans police suspect search",
   "us": true
  },
+ "new-orleans-vacant-plaza-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-13T20:38:56+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-13T20:38:56+00:00",
+  "headlines": [
+   "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T20:38:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblgwelN2WkwzMGZxUlE5SkFXUVl0ODZ5Z01lT3UxTExVTkN2Um5nLTQ3amFwbmVtWTFTWDIxS0t0RFpoTDYwbUpNLXpPWTV1NEZVLW84eU93d2E1S3FfTDN2VXFuRzR1WVJYaldBdko4b29oUThZM0tEUkt2RUhSYkFwU3l2RU5fZEpjZTQ1N1VpWXhmcDBxWGVvYmVlUG83cUxzbmhoWjE?oc=5",
+   "published": "2026-12-13T15:55:00+00:00",
+   "title": "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblgwelN2WkwzMGZxUlE5SkFXUVl0ODZ5Z01lT3UxTExVTkN2Um5nLTQ3amFwbmVtWTFTWDIxS0t0RFpoTDYwbUpNLXpPWTV1NEZVLW84eU93d2E1S3FfTDN2VXFuRzR1WVJYaldBdko4b29oUThZM0tEUkt2RUhSYkFwU3l2RU5fZEpjZTQ1N1VpWXhmcDBxWGVvYmVlUG83cUxzbmhoWjE?oc=5",
+  "names": [],
+  "one_line": "Firefighters in New Orleans control a two-alarm blaze at a vacant apartment complex.",
+  "recent": [
+   {
+    "published": "2026-12-13T15:55:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane",
+  "topic": "New Orleans apartment fire",
+  "us": true
+ },
  "newport-arctic-security-cutters-homeport": {
   "alerted": null,
   "big_sent": false,
@@ -24163,26 +24200,27 @@
   "alerted": "2026-12-13T17:35:22+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T18:04:18+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-13T20:38:56+00:00",
+  "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-13T17:35:22+00:00",
   "headlines": [
    "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
-   "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12"
+   "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
+   "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay"
   ],
-  "hot": null,
-  "last_seen": "2026-12-13T18:04:18+00:00",
+  "hot": "norwegian-aqua-rescues-stranded-boater",
+  "last_seen": "2026-12-13T20:38:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHlZUllWaHYzMlMyM0kwc3NKMWRYZTZ3cXF6eHdTTzVXMHd3TUlkVjl3a2x1dlhHaGFsckkxV2NoTkRSelFnbmpqcXJIcGlzM1ZPbl9ENWFlMmJLOHhOQlFSLXhpaE8zRURxYjEwby01NFIxOGFMLXpGMklrSkRYeHNNcmNxdjBMS3JEMFl3?oc=5",
-   "published": "2026-12-13T17:52:00+00:00",
-   "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWVZNWw5ZFBvbHY3RktSQm5WTk9fT2hpalpNaldySGJmYUJUNUhFVlJNWUVUeVBoZ2s0LV9BWFBwQ3ZpQVp4cEx0OVRtbFFJcGlUczdURE5CV0Z6UHdRYmdqSHduU19GM0EzdnJSUzVSMEZVSlR2Ri1JcnJQeTNSWEZLY1dxMlJIa2J3WEhQZGhPSG83VEtnclNHSzRGOFNmNFZLWS13WG16X00?oc=5",
+   "published": "2026-12-13T19:39:38+00:00",
+   "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay"
   },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHlZUllWaHYzMlMyM0kwc3NKMWRYZTZ3cXF6eHdTTzVXMHd3TUlkVjl3a2x1dlhHaGFsckkxV2NoTkRSelFnbmpqcXJIcGlzM1ZPbl9ENWFlMmJLOHhOQlFSLXhpaE8zRURxYjEwby01NFIxOGFMLXpGMklrSkRYeHNNcmNxdjBMS3JEMFl3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWVZNWw5ZFBvbHY3RktSQm5WTk9fT2hpalpNaldySGJmYUJUNUhFVlJNWUVUeVBoZ2s0LV9BWFBwQ3ZpQVp4cEx0OVRtbFFJcGlUczdURE5CV0Z6UHdRYmdqSHduU19GM0EzdnJSUzVSMEZVSlR2Ri1JcnJQeTNSWEZLY1dxMlJIa2J3WEhQZGhPSG83VEtnclNHSzRGOFNmNFZLWS13WG16X00?oc=5",
   "names": [
    "Norwegian Aqua"
   ],
-  "one_line": "The cruise ship Norwegian Aqua rescued a stranded boater near Great Stirrup Cay in the Bahamas.",
+  "one_line": "The cruise ship Norwegian Aqua used its lifeboat to rescue a stranded boater near Great Stirrup Cay.",
   "recent": [
    {
     "published": "2026-12-13T17:32:53+00:00",
@@ -24193,14 +24231,20 @@
     "published": "2026-12-13T17:52:00+00:00",
     "source": "Wisevoter",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T19:39:38+00:00",
+    "source": "Cruise Fever",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 85,
   "sources": [
    "Cruise Hive",
-   "Wisevoter"
+   "Wisevoter",
+   "Cruise Fever"
   ],
-  "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
+  "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
   "topic": "Norwegian Aqua rescues stranded boater",
   "us": true
  },
@@ -26614,34 +26658,6 @@
   "topic": "Pedestrian killed in Chicago collision",
   "us": true
  },
- "pedestrian-truck-collision-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-06T20:38:39+00:00",
-  "headlines": [
-   "Friday night collision between truck and pedestrians determined to have been accidental"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:38:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeVNWZkloNktXWUVsZ05nbFBTbHY2blNvcmhSSUZONXBtb3hBeWpPTGR5dHg1bXVtUTF2aFRyTHlleXc5UXlZRks1aTdJQ1pyOFJ2dl9YREVRSTJIWW1EUnIwcHdCYVJsYUlzTlNBWjNWT0d0YjdVUzFpclEzMXUyUnUyUjA5Yy1tTmkyN1JjMkpyNkhiNXpyRDFJTExsSVdQNjBfQlpCQl9MR2VQUTYzQU1ZZklXOVJkczYzM2dLeGYtNVBaa2lKOWM2QnpnWWg4ZUFDX25jMWpHc1ZIMU05WkprNUI1UQ?oc=5",
-   "published": "2026-12-06T01:50:32+00:00",
-   "title": "Friday night collision between truck and pedestrians determined to have been accidental"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeVNWZkloNktXWUVsZ05nbFBTbHY2blNvcmhSSUZONXBtb3hBeWpPTGR5dHg1bXVtUTF2aFRyTHlleXc5UXlZRks1aTdJQ1pyOFJ2dl9YREVRSTJIWW1EUnIwcHdCYVJsYUlzTlNBWjNWT0d0YjdVUzFpclEzMXUyUnUyUjA5Yy1tTmkyN1JjMkpyNkhiNXpyRDFJTExsSVdQNjBfQlpCQl9MR2VQUTYzQU1ZZklXOVJkczYzM2dLeGYtNVBaa2lKOWM2QnpnWWg4ZUFDX25jMWpHc1ZIMU05WkprNUI1UQ?oc=5",
-  "names": [],
-  "one_line": "A Friday night collision between a truck and pedestrians was determined to have been accidental.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Friday night collision between truck and pedestrians determined to have been accidental",
-  "topic": "Friday night pedestrian collision",
-  "us": true
- },
  "penang-cruise-passenger-surge": {
   "alerted": null,
   "big_sent": false,
@@ -27743,6 +27759,39 @@
   "topic": "Preston residential fire",
   "us": true
  },
+ "princess-cruises-rough-seas-noise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T20:38:56+00:00",
+  "headlines": [
+   "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T20:38:56+00:00",
+  "latest": {
+   "link": "https://nypost.com/2026/12/13/us-news/womans-dream-cruise-from-la-to-hawaii-descends-into-nightmare/",
+   "published": "2026-12-13T20:20:08+00:00",
+   "title": "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin"
+  },
+  "link": "https://nypost.com/2026/12/13/us-news/womans-dream-cruise-from-la-to-hawaii-descends-into-nightmare/",
+  "names": [],
+  "one_line": "A cruise passenger shares footage of intense cabin noise and rolling caused by rough seas on a voyage to Hawaii.",
+  "recent": [
+   {
+    "published": "2026-12-13T20:20:08+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "NY Post tag cruises"
+  ],
+  "title": "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin",
+  "topic": "Cruise rough seas cabin noise",
+  "us": true
+ },
  "princess-royal-south-georgia-voyage-vega": {
   "alerted": null,
   "big_sent": false,
@@ -28366,42 +28415,6 @@
   "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
   "topic": "Resolute guard vessel grounding report",
   "us": true
- },
- "return-of-titanic-akiss": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-06T20:09:56+00:00",
-  "headlines": [
-   "The Return of Titanic: Ten years later, Adjeley-Bi Darku returns home to AKISSS"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:09:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3lqX3MzOXh5bmJNVGhFRUlzUmVuYldfdEdaRHFsRUZvVllvSHlIVTV3YVI2REpVaTAxcGZQX3FBd1RtMVZvdXQ0UFVCYmdRT1NPZUxBUjJGd2hNSWZ2V01TelN4VkY4bUp0c1hhMG5lcGo0c2xrNllpZWdsYUJlSVNsRGZpVUdXT0x0ZU56d3VYSnNTSG1nMXhPVHlBaEJoY0dZVjlpdUhOV3Y5eUhjMzBaaFlKTkl5MWROWFRZUzRkQ2dlYnVlMW04aGZoRkU5WU1IMlUyczVqa2hiOVEzSmFB?oc=5",
-   "published": "2026-12-06T17:12:07+00:00",
-   "title": "The Return of Titanic: Ten years later, Adjeley-Bi Darku returns home to AKISSS"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3lqX3MzOXh5bmJNVGhFRUlzUmVuYldfdEdaRHFsRUZvVllvSHlIVTV3YVI2REpVaTAxcGZQX3FBd1RtMVZvdXQ0UFVCYmdRT1NPZUxBUjJGd2hNSWZ2V01TelN4VkY4bUp0c1hhMG5lcGo0c2xrNllpZWdsYUJlSVNsRGZpVUdXT0x0ZU56d3VYSnNTSG1nMXhPVHlBaEJoY0dZVjlpdUhOV3Y5eUhjMzBaaFlKTkl5MWROWFRZUzRkQ2dlYnVlMW04aGZoRkU5WU1IMlUyczVqa2hiOVEzSmFB?oc=5",
-  "names": [
-   "Adjeley-Bi Darku"
-  ],
-  "one_line": "A former student returns home to AKISSS for an anniversary event.",
-  "recent": [
-   {
-    "published": "2026-12-06T17:12:07+00:00",
-    "source": "GhanaWeb",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "GhanaWeb"
-  ],
-  "title": "The Return of Titanic: Ten years later, Adjeley-Bi Darku returns home to AKISSS",
-  "topic": "School homecoming event",
-  "us": false
  },
  "richmond-county-rollover-crash": {
   "alerted": null,
@@ -30288,40 +30301,6 @@
   "topic": "Sharjah Police robotic submersible",
   "us": false
  },
- "sheffield-united-west-ham-draw": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-06T20:09:56+00:00",
-  "headlines": [
-   "Ten-Man Sheffield United Hold West Ham to Dramatic Draw Amid Controversy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:09:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcld2bmk4emdHc1RBUTdUTHFncXpralFBVmJ0bzUwOGhCcThEZkxfT25lY0ZDNi1aamQxbXhtOV9IZnRoUm1fMFByUHE4eVhLektQTmNkYnFzZkoza2pwNEd1SnM4VWF4a1RrLXhHMDJYSi1DVW5sTjdfVzhDbEZoU0g3eVMtSG1qV3JTSzlWanluU1JuNkcyNTh3NXRhQTRW?oc=5",
-   "published": "2026-12-06T13:42:11+00:00",
-   "title": "Ten-Man Sheffield United Hold West Ham to Dramatic Draw Amid Controversy"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcld2bmk4emdHc1RBUTdUTHFncXpralFBVmJ0bzUwOGhCcThEZkxfT25lY0ZDNi1aamQxbXhtOV9IZnRoUm1fMFByUHE4eVhLektQTmNkYnFzZkoza2pwNEd1SnM4VWF4a1RrLXhHMDJYSi1DVW5sTjdfVzhDbEZoU0g3eVMtSG1qV3JTSzlWanluU1JuNkcyNTh3NXRhQTRW?oc=5",
-  "names": [],
-  "one_line": "Sheffield United holds West Ham to a dramatic draw.",
-  "recent": [
-   {
-    "published": "2026-12-06T13:42:11+00:00",
-    "source": "SSBCrack",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SSBCrack"
-  ],
-  "title": "Ten-Man Sheffield United Hold West Ham to Dramatic Draw Amid Controversy",
-  "topic": "Football match draw",
-  "us": false
- },
  "shenhai-hydrogen-energy-1-trials": {
   "alerted": null,
   "big_sent": false,
@@ -30537,44 +30516,6 @@
   ],
   "title": "Fighting fires without a fire brigade",
   "topic": "Shipboard firefighting systems",
-  "us": false
- },
- "shipwreck-lock-secret-code": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -14,
-  "first_seen": "2026-12-05T16:56:20+00:00",
-  "headlines": [
-   "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-   "CT Scans Reveal 400-Year-Old Combination to Shipwreck Padlock: ANCE",
-   "Padlock from 16th-Century Shipwreck Unlocked Using CT Scans"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T20:09:56+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/padlock-from-16th-century-shipwreck-unlocked-using-ct-scans",
-   "published": "2026-12-06T19:32:00+00:00",
-   "title": "Padlock from 16th-Century Shipwreck Unlocked Using CT Scans"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGpLcm5KT2RzZ3BpN2hJSVR5ajU2LVNIZ2ItakY5c0hXNHBmUFZvWmFjMUVOd3diMjhoVVVWRE1HVUFPdkdOeEFQUm4xeWxMcHdaWUJFb1RFS1F6N05WT2Y2MWpKd1ZiODlWdXduTUU0YnJQcVVaZHduXzA5NmFYalNJU3ZPc0NHcDI5azNyS1Mxb1JrYWE0dw?oc=5",
-  "names": [],
-  "one_line": "CT scans reveal the combination to a 400-year-old shipwreck padlock.",
-  "recent": [
-   {
-    "published": "2026-12-06T19:32:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Science Daily",
-   "SSBCrack",
-   "The Maritime Executive"
-  ],
-  "title": "CT Scans Reveal 400-Year-Old Combination to Shipwreck Padlock: ANCE",
-  "topic": "400-year-old shipwreck lock decoded",
   "us": false
  },
  "shipwreck-windfall-cubans": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 55,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -94,6 +94,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis say 55 killed in Saudi strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Article discusses cross-gulf smuggling operations continuing amid an ongoing war.",
+   "title": "Cross-Gulf Smuggling Continues Despite the War"
+  },
+  {
+   "conf": 85,
+   "reason": "Alternative grain export routes directly tied to the wartime blockade and conflict.",
+   "title": "Government is working on alternative grain export routes,"
+  },
+  {
+   "conf": 95,
+   "reason": "Analysis of military defense planning and cooperation between Russia and China in a potential war scenario.",
+   "title": "In a War, China-Russia Cooperation Could Stretch Japan's Defenses"
   }
  ],
  "items": [
@@ -1187,6 +1202,41 @@
    "score": 45,
    "story": "coast-guard-seeks-missing-sailing-trio-nc-florida",
    "title": "Missing Sailboat Kolibrie: New Bern Trio Unheard From",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "joe-lewis-superyacht-refit",
+   "title": "Joe Lewis says “We’re not on the ‘Titanic’ here,” as his padel superyacht enters refit",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "great-barrier-reef-bleaching-heat",
+   "title": "A Severe Heat Wave – and More Bleaching – Likely for the Great Barrier Reef",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "princess-cruises-rough-seas-noise",
+   "title": "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "new-orleans-vacant-plaza-fire",
+   "title": "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane",
    "us": true
   }
  ],
