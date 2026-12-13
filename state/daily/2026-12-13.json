@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [],
  "blocked": [
   {
@@ -537,6 +537,48 @@
    "story": "burke-lakefront-airport-tanker-crash",
    "title": "2 injured after tanker crashes into Burke Lakefront Airport fence",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "north-port-woman-car-crash",
+   "title": "North Port woman, 81, dies in crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "high-springs-fatal-car-crash",
+   "title": "Lake City woman killed, High Springs man seriously injured in crash north of High Springs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "marvel-avengers-doomsday-doctor-doom",
+   "title": "Marvel Sets Doctor Doom to Lead Avengers Doomsday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chennai-airport-smuggling-bust",
+   "title": "DRI busts novel modus operandi of smugglers, arrests 13 in two-day operation at Chennai airport, seizes g",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "nyc-helicopter-crash-geese",
+   "title": "Cause of NYC helicopter crash that killed 6 revealed to be collision with geese",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fishing-boat-sinks-coast-guard-rescue",
+   "title": "Fishing boat carrying 6 passengers sinks; Coast Guard rescues everyone on board",
+   "us": false
   }
  ],
  "morning_sent": true,
