@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1237,6 +1237,41 @@
    "score": 10,
    "story": "new-orleans-vacant-plaza-fire",
    "title": "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "southington-i84-suv-crash",
+   "title": "Fiery crash involving tractor-trailer, trooper cruiser closes I-84 east in Connecticut",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "outer-banks-coastal-flooding-ferry-closure",
+   "title": "Fourth major storm since September could flood N.C. 12, delay ferry reopening",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "san-francisco-boat-capsizes",
+   "title": "Man survives after fishing boat capsizes near San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uk-coast-historic-shipwreck-treasure",
+   "title": "The Cornish wreckers: what’s myth and what really happened",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "new-orleans-joe-brown-park-carousel",
+   "title": "New Carousel Opens at Joe Brown Park in New Orleans East, Funded by $2 Million Mellon Foundation Grant",
    "us": true
   }
  ],

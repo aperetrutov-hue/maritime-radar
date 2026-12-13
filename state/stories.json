@@ -12427,12 +12427,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 70,
+    "hours": 71,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 67.1,
+    "ratio": 67.0,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 68148
+    "views": 68055
    }
   ]
  },
@@ -23448,6 +23448,39 @@
   "topic": "Passenger vessel capsizing in New Orleans",
   "us": true
  },
+ "new-orleans-joe-brown-park-carousel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T20:48:33+00:00",
+  "headlines": [
+   "New Carousel Opens at Joe Brown Park in New Orleans East, Funded by $2 Million Mellon Foundation Grant"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T20:48:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlR2OUpxbFlDRW1uaHM0YkJYdEFkSlFKYXZPbkx0dTZSSE5ydDV1VGJNb2VaWE5GU0t3ektaUGZTc2hQOFhySjFDejRRZW12Mi1BZV9IbnlfempZX2UyZjVFeHhONzY3MzdJMEF5SWVSSUhvR3BlM2JVMXNQZVNfWDRaSzJ4Y2FKTWhSNWNJNU0xZ09hTUtwRXBGcEhRa2dwQWsw?oc=5",
+   "published": "2026-12-13T16:11:00+00:00",
+   "title": "New Carousel Opens at Joe Brown Park in New Orleans East, Funded by $2 Million Mellon Foundation Grant"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlR2OUpxbFlDRW1uaHM0YkJYdEFkSlFKYXZPbkx0dTZSSE5ydDV1VGJNb2VaWE5GU0t3ektaUGZTc2hQOFhySjFDejRRZW12Mi1BZV9IbnlfempZX2UyZjVFeHhONzY3MzdJMEF5SWVSSUhvR3BlM2JVMXNQZVNfWDRaSzJ4Y2FKTWhSNWNJNU0xZ09hTUtwRXBGcEhRa2dwQWsw?oc=5",
+  "names": [],
+  "one_line": "A new carousel opened at Joe Brown Park in New Orleans East funded by a grant.",
+  "recent": [
+   {
+    "published": "2026-12-13T16:11:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Wisevoter"
+  ],
+  "title": "New Carousel Opens at Joe Brown Park in New Orleans East, Funded by $2 Million Mellon Foundation Grant",
+  "topic": "New carousel Joe Brown Park",
+  "us": true
+ },
  "new-orleans-krewe-of-krampus": {
   "alerted": null,
   "big_sent": false,
@@ -25808,18 +25841,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T11:37:49+00:00",
+  "brk_at": "2026-12-13T20:48:33+00:00",
   "brk_score": 30,
   "first_seen": "2026-12-13T11:37:49+00:00",
   "headlines": [
-   "Outer Banks Travel Threatened by Coastal Flooding and Ferry Closure"
+   "Outer Banks Travel Threatened by Coastal Flooding and Ferry Closure",
+   "Fourth major storm since September could flood N.C. 12, delay ferry reopening"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T11:37:49+00:00",
+  "last_seen": "2026-12-13T20:48:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcW40SWtWcHZiQkhfZTJ0U3FhdGNlYy1Fc1kzdWpocld5Q0tncWxRUlR4VjJ3Y1pNRGcwYlNiNnBzMlpYN1J3a2t5VTBXMWpMdXczS3hQX05rYVVKbmNNa1FoSEQ2SUl5eWtwRDNGaGdyUEdVYXZPb1Flem1TWWY3TjZIYUZfMzE0akl3R3R6dXBlUGgzUHVvX3lWckVsYmF3clFGeGtRczYza3lNallv?oc=5",
-   "published": "2026-12-13T09:44:47+00:00",
-   "title": "Outer Banks Travel Threatened by Coastal Flooding and Ferry Closure"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmVoLWpXT3BqREVfRzRCZFc0M1R6ajYzS3NnYnRtaDl4cWx1WUZYeGJjR2FHNHFKYV9CZ1JOZ1NiWjRuTUlSaXVueWtpU1psQm1DamE0dUh5SUJZakdfZkN2Nmt1UUhwZVY3NkQ1OVV3Ri1PUGgzNlE5d0xnQUowQTZQSVhBdGlXZ25LcUVzNWpGMTFaU1ctdXNDNGVrVEhIcFJycUoxX01KeDFfVENWd1R4OW1Bek0?oc=5",
+   "published": "2026-12-13T19:08:00+00:00",
+   "title": "Fourth major storm since September could flood N.C. 12, delay ferry reopening"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcW40SWtWcHZiQkhfZTJ0U3FhdGNlYy1Fc1kzdWpocld5Q0tncWxRUlR4VjJ3Y1pNRGcwYlNiNnBzMlpYN1J3a2t5VTBXMWpMdXczS3hQX05rYVVKbmNNa1FoSEQ2SUl5eWtwRDNGaGdyUEdVYXZPb1Flem1TWWY3TjZIYUZfMzE0akl3R3R6dXBlUGgzUHVvX3lWckVsYmF3clFGeGtRczYza3lNallv?oc=5",
   "names": [],
@@ -25829,11 +25863,17 @@
     "published": "2026-12-13T09:44:47+00:00",
     "source": "Rus Tourism News",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T19:08:00+00:00",
+    "source": "Ocracoke Observer",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Rus Tourism News"
+   "Rus Tourism News",
+   "Ocracoke Observer"
   ],
   "title": "Outer Banks Travel Threatened by Coastal Flooding and Ferry Closure",
   "topic": "Outer Banks Coastal Flooding and Ferry Closure",
@@ -29340,52 +29380,32 @@
   "alerted": "2026-12-10T19:16:42+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T02:17:45+00:00",
+  "brk_at": "2026-12-13T20:48:33+00:00",
   "brk_score": 88,
   "eff": 88,
   "first_seen": "2026-12-09T15:20:01+00:00",
   "headlines": [
-   "What Passengers Should Know About Boat Safety on the San Francisco Bay",
    "Crew managed to call 911 after capsizing in deadly SF boat accident",
    "Man survives 2 hours in frigid ocean near SF without life jacket",
    "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
    "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF",
-   "Survivor Endures Two Hours in Frigid Ocean Off San Francisco"
+   "Survivor Endures Two Hours in Frigid Ocean Off San Francisco",
+   "Man survives after fishing boat capsizes near San Francisco"
   ],
   "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-12T02:17:45+00:00",
+  "last_seen": "2026-12-13T20:48:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uS2h3TnQ4S3dvMy16MnlrZWpjX1NpNWdkbVBoQkxQWWRFclV4Sk5IZ0MzUUJXQm9iZzM4cmhlQnN1LVc1TWNhMlRzRThZMzc1WGVqOWdOVlh2T0U3dVNRUHllN1RfZklWb0NSem1uTzBGZw?oc=5",
-   "published": "2026-12-12T01:53:03+00:00",
-   "title": "Survivor Endures Two Hours in Frigid Ocean Off San Francisco"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWVtS1FVTExOSjh0LUdTbGszck9Ud2JRLWg4bmx6Tjc0WGNYMlNrNWkxY1d6cjE0b0VZd3piZG9hN3c5OE1Vbk5PUDV4NTVCNlJWa0RHSkxDU1kxcktQaHhzbW10enVYZGx2aDNHTmd2S18wWk14czBKUmZNLV9UcHFmZ2h6NFhNOUdNdWQtdWppakRQU2hzeTk3Vk9oc3JwWmd2RWlsWlNPeEVpcTNqeVg1eFJfYmM1ZDVqUDhB?oc=5",
+   "published": "2026-12-13T20:44:54+00:00",
+   "title": "Man survives after fishing boat capsizes near San Francisco"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
   "names": [],
   "one_line": "Three boaters are missing and one is rescued after a boat capsizes off San Francisco.",
   "recent": [
    {
-    "published": "2026-12-11T22:48:57+00:00",
-    "source": "SFGATE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T22:48:57+00:00",
-    "source": "SFGATE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T01:24:25+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T01:34:02+00:00",
-    "source": "BeritaJejaring.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T01:53:03+00:00",
-    "source": "Demokratis.co.id",
+    "published": "2026-12-13T20:44:54+00:00",
+    "source": "Daily Mail",
     "trade": false
    }
   ],
@@ -29400,7 +29420,8 @@
    "SFGATE",
    "SuaraGarut.ID",
    "BeritaJejaring.co.id",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "Daily Mail"
   ],
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
@@ -31451,26 +31472,27 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T22:15:54+00:00",
+  "brk_at": "2026-12-13T20:48:33+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-12T22:15:54+00:00",
   "headlines": [
-   "Waterbury Man Dies After SUV Crashes, Catches Fire On I-84 In Southington"
+   "Waterbury Man Dies After SUV Crashes, Catches Fire On I-84 In Southington",
+   "Fiery crash involving tractor-trailer, trooper cruiser closes I-84 east in Connecticut"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
+  "last_seen": "2026-12-13T20:48:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUVBBb3I5T240QU83WFdtY05SOW1HcnpHNUR5dnFmTmZXY0Uwcmhqd3dKTHoyNWdVUVNiTWZVU2ViM2o5VVBFV0NmTHZjZWtpZERkTkc5MmNEQ1FSN0dvcjJKX2N1NTlzeXl4bmxuWTAwMDRSRGJDaXpnR0ZxcGFZZVJob3RGWWtQRXpBVW1xUkVvLTRhQWpfWjVONVJIbFZyS0toQmVyeHl5aURkZlNmbEtqZnZKcXd2WjB4UG1vQ0prcGRmdlJHRWhqTQ?oc=5",
-   "published": "2026-12-12T21:19:40+00:00",
-   "title": "Waterbury Man Dies After SUV Crashes, Catches Fire On I-84 In Southington"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmYwWHJMSHctU3ZzaWtqa2tKS3E1WFIzUjZldDZsV1ZfYllRMmhIWnVkYzVfcm5ENVM0TFktM2hSOFlQejZ1WEtQWnRCbGdkcWk4S3NkcnFqUHFoLXBDeE9YX0RIbmdEVjFMN25vTzBmRnhrcGZPcDBLN2ZWeE5BVHhsLXgyNm1vc0pMTnRKWjZEZFRUcFRzclloZlM4dTRFM1JyLTFtZHF4MXFpOV9zZWhqcWdONnVkN1BWVnZkQVB5R3M0Yk5TNVVn?oc=5",
+   "published": "2026-12-13T16:41:43+00:00",
+   "title": "Fiery crash involving tractor-trailer, trooper cruiser closes I-84 east in Connecticut"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUVBBb3I5T240QU83WFdtY05SOW1HcnpHNUR5dnFmTmZXY0Uwcmhqd3dKTHoyNWdVUVNiTWZVU2ViM2o5VVBFV0NmTHZjZWtpZERkTkc5MmNEQ1FSN0dvcjJKX2N1NTlzeXl4bmxuWTAwMDRSRGJDaXpnR0ZxcGFZZVJob3RGWWtQRXpBVW1xUkVvLTRhQWpfWjVONVJIbFZyS0toQmVyeHl5aURkZlNmbEtqZnZKcXd2WjB4UG1vQ0prcGRmdlJHRWhqTQ?oc=5",
   "names": [],
   "one_line": "A Waterbury man died after his SUV crashed and caught fire on I-84 in Southington.",
   "recent": [
    {
-    "published": "2026-12-12T21:19:40+00:00",
+    "published": "2026-12-13T16:41:43+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -32174,12 +32196,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 141,
+    "hours": 142,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
-    "ratio": 4.1,
+    "ratio": 4.2,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 145237
+    "views": 145331
    }
   ]
  },
@@ -35707,14 +35729,15 @@
   "breaking": false,
   "first_seen": "2026-12-13T11:37:49+00:00",
   "headlines": [
-   "Incredible shipwreck with treasure worth £4bn lies off UK coast"
+   "Incredible shipwreck with treasure worth £4bn lies off UK coast",
+   "The Cornish wreckers: what’s myth and what really happened"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T11:37:49+00:00",
+  "last_seen": "2026-12-13T20:48:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWo3WnBmbzNraF91bXFXSUZDeU8zaGJOV0xycXA1dk9jRUtZYWU4Q3pqWWhtUEg5WndsQzFiVU8ybjFVX1ZucFFLWlN5dnp0cVZKZFh6ODZCZ2t5cnRxbHFTN2NJX2Y4SURZM2lDeGZwbFNzTklYdXVScU4zajk4TGoteHg2WmVQRkFfTktB?oc=5",
-   "published": "2026-12-13T11:23:00+00:00",
-   "title": "Incredible shipwreck with treasure worth £4bn lies off UK coast"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXRnUXpFWWcyYjdBTHRhRGs4WFpZWnF2OEFoYURBaUZ6V2dlTlVKY0p1bExEV1ZGMWxFMXR0czlFc1FJWWJrV0drcXZJLTVCdHhkaVA0TnlSbEVPVjVUTm1UcDV3NkhSckc5Qmh4amdMbm94Wk9odzdJQ21lczdnVEJ1X2Mya1pNT0JDckc5MDBSN0EzTEVjMUktNDJTMWM?oc=5",
+   "published": "2026-12-13T20:44:36+00:00",
+   "title": "The Cornish wreckers: what’s myth and what really happened"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWo3WnBmbzNraF91bXFXSUZDeU8zaGJOV0xycXA1dk9jRUtZYWU4Q3pqWWhtUEg5WndsQzFiVU8ybjFVX1ZucFFLWlN5dnp0cVZKZFh6ODZCZ2t5cnRxbHFTN2NJX2Y4SURZM2lDeGZwbFNzTklYdXVScU4zajk4TGoteHg2WmVQRkFfTktB?oc=5",
   "names": [],
@@ -35724,11 +35747,17 @@
     "published": "2026-12-13T11:23:00+00:00",
     "source": "AOL.co.uk",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T20:44:36+00:00",
+    "source": "CornishStuff",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "AOL.co.uk"
+   "AOL.co.uk",
+   "CornishStuff"
   ],
   "title": "Incredible shipwreck with treasure worth £4bn lies off UK coast",
   "topic": "UK Coast Historic Shipwreck",
@@ -36820,12 +36849,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 189,
+    "hours": 190,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.5,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 49142
+    "views": 49276
    }
   ]
  },
@@ -36853,12 +36882,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 69,
+    "hours": 70,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 83471
+    "views": 83847
    }
   ]
  },
@@ -38889,12 +38918,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 238,
+    "hours": 239,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 3.0,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 114651
+    "views": 115094
    }
   ]
  },
@@ -38920,12 +38949,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 101,
+    "hours": 102,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 128573
+    "views": 128624
    }
   ]
  },
@@ -38951,30 +38980,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 149,
+    "hours": 150,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 143740
+    "views": 143884
    },
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 76528
+    "views": 77056
    },
    {
     "channel": "Unreal Zone",
-    "hours": 173,
+    "hours": 174,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 40657
+    "views": 40803
    }
   ]
  },
@@ -39000,12 +39029,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 81,
+    "hours": 82,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 4.1,
+    "ratio": 4.2,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 47533
+    "views": 47962
    }
   ]
  },
