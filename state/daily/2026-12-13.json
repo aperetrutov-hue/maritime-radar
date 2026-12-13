@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,41 @@
    "story": "gazipur-passenger-bus-fire",
    "title": "Passenger bus catches fire in Gazipur",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "worlds-oldest-person-dies",
+   "title": "World's oldest recorded person dies at 117",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bogura-pickup-drum-truck-crash",
+   "title": "2 killed as pickup rams into drum truck in Bogura",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Royal Caribbean Refuses To Let Widow See Video Of Georgia Firefighter Leo Conlon’s Final Moments Befo...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "weather-forecast-rain-wind",
+   "title": "Eric's First Alert: heavy rain overnight, strong winds, another round Sunday night",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-smuggling-boat-biscayne",
+   "title": "Judge in Miami Denies Bail for Cuban Accused of Smuggling 21 Migrants from Bahamas to Biscayne",
+   "us": true
   }
  ],
  "morning_sent": false,
