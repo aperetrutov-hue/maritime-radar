@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -204,6 +204,62 @@
    "story": "man-repairing-pump-well-death",
    "title": "Man repairing pump inside well dies, kin allege safety lapse",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "Explosion at Serbian Explosives Factory Near Belgrade Leaves Many Injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "serbian-explosives-factory-explosion",
+   "title": "Serbian Explosions at Prva Iskra Factory Trigger Barič Evacuations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "malcolm-wellmaker-ufc-335",
+   "title": "Malcolm Wellmaker Takes Short-Notice UFC 335 Featherweight Fight With Yannis",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "star-of-the-seas-live-blog",
+   "title": "Live Blog: Star of the Seas Dec. 13-20",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "margaritaville-at-sea-beachcomber-miami",
+   "title": "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut",
+   "us": true
   }
  ],
  "morning_sent": false,

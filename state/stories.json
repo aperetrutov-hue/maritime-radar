@@ -5842,6 +5842,41 @@
   "topic": "Carnival pollution settlement",
   "us": true
  },
+ "carnival-festivale-float-out": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T01:29:16+00:00",
+  "headlines": [
+   "Carnival Festivale Floats Out Without Its Whale Tail Funnel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T01:29:16+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/carnival-festivale-floats-out-without-its-whale-tail-funnel/228099",
+   "published": "2026-12-13T00:52:33+00:00",
+   "title": "Carnival Festivale Floats Out Without Its Whale Tail Funnel"
+  },
+  "link": "https://www.cruisehive.com/carnival-festivale-floats-out-without-its-whale-tail-funnel/228099",
+  "names": [
+   "Carnival Festivale"
+  ],
+  "one_line": "The new cruise ship Carnival Festivale floated out from the Meyer Werft shipyard in Germany without its funnel.",
+  "recent": [
+   {
+    "published": "2026-12-13T00:52:33+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
+  "topic": "Carnival Festivale shipyard float out",
+  "us": true
+ },
  "carnival-luminosa-loses-power-darwin": {
   "alerted": "2026-12-07T15:59:31+00:00",
   "big_sent": true,
@@ -9182,12 +9217,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 196,
+    "hours": 197,
     "id": "axdO4PBCg4M",
     "published": "2026-12-04T20:00:11+00:00",
     "ratio": 2.0,
     "title": "Shocking Crocodile Attack at Popular Cruise Port",
-    "views": 177108
+    "views": 177212
    }
   ]
  },
@@ -12614,12 +12649,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 50,
+    "hours": 51,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 56.4,
+    "ratio": 57.4,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 57289
+    "views": 58294
    }
   ]
  },
@@ -15924,42 +15959,6 @@
   "title": "HMS Queen Elizabeth conducts first UK aircraft carrier launches of two new UAV series",
   "topic": "HMS Queen Elizabeth UAV trials",
   "us": true
- },
- "ho-chi-minh-city-fishing-boat-sinks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-06T01:09:21+00:00",
-  "brk_score": 50,
-  "eff": -7,
-  "first_seen": "2026-12-06T01:09:21+00:00",
-  "headlines": [
-   "Fishing boat sinks in waters off Ho Chi Minh City; 16 crew members rescued by another vessel."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:09:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHlJV1ZOa3NLSUp4TDM0dVZERU9pWmpuSGF6ZXlaSDVCVmQyWkRVUUI3UzB4SEZvN21JM0lTYVpxMnMwTkVwWkd5Z0drTzJGa2lPV3ROVlRpekFxaXJuOU93QWdzN0l5NC1RVl9kVElxVW9hU0dxWVVVc1E5OXRYMmVPb3RiM1JrRTFqckJNd3o5NVB3d0h5TFJzZE5Uclk?oc=5",
-   "published": "2026-12-06T01:08:05+00:00",
-   "title": "Fishing boat sinks in waters off Ho Chi Minh City; 16 crew members rescued by another vessel."
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHlJV1ZOa3NLSUp4TDM0dVZERU9pWmpuSGF6ZXlaSDVCVmQyWkRVUUI3UzB4SEZvN21JM0lTYVpxMnMwTkVwWkd5Z0drTzJGa2lPV3ROVlRpekFxaXJuOU93QWdzN0l5NC1RVl9kVElxVW9hU0dxWVVVc1E5OXRYMmVPb3RiM1JrRTFqckJNd3o5NVB3d0h5TFJzZE5Uclk?oc=5",
-  "names": [],
-  "one_line": "A fishing boat sank off the coast of Ho Chi Minh City, with all 16 crew members successfully rescued by another vessel.",
-  "recent": [
-   {
-    "published": "2026-12-06T01:08:05+00:00",
-    "source": "Vietnam.vn",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "title": "Fishing boat sinks in waters off Ho Chi Minh City; 16 crew members rescued by another vessel.",
-  "topic": "Fishing boat sinks off Vietnam",
-  "us": false
  },
  "hoegh-evi-poland-fsru": {
   "alerted": null,
@@ -19706,6 +19705,36 @@
   "topic": "Malaria study on settlements",
   "us": false
  },
+ "malcolm-wellmaker-ufc-335": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T01:29:16+00:00",
+  "headlines": [
+   "Malcolm Wellmaker Takes Short-Notice UFC 335 Featherweight Fight With Yannis"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T01:29:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnpHUGplTUdlNHg5LWVpcXdlZU9UUDFUdkxTSG1wd2xvSTNDT0ttTnBNZkFUOFBZXzl1YTVHMlZXeW9xNVI1bzBCRUM0UE1FWUgzY3JjT09PUGdhZ3ZnaUtad0NHajk0SF9Qb3Z6U1FQaGdHQTRjSFJzS1hyRkFzYTRxVDNtMGtIZHFNanhobzE?oc=5",
+   "published": "2026-12-12T07:33:37+00:00",
+   "title": "Malcolm Wellmaker Takes Short-Notice UFC 335 Featherweight Fight With Yannis"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnpHUGplTUdlNHg5LWVpcXdlZU9UUDFUdkxTSG1wd2xvSTNDT0ttTnBNZkFUOFBZXzl1YTVHMlZXeW9xNVI1bzBCRUM0UE1FWUgzY3JjT09PUGdhZ3ZnaUtad0NHajk0SF9Qb3Z6U1FQaGdHQTRjSFJzS1hyRkFzYTRxVDNtMGtIZHFNanhobzE?oc=5",
+  "names": [
+   "Malcolm Wellmaker",
+   "Yannis"
+  ],
+  "one_line": "Malcolm Wellmaker took a short-notice UFC 335 featherweight fight.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "gadget.qoo10.co.id"
+  ],
+  "title": "Malcolm Wellmaker Takes Short-Notice UFC 335 Featherweight Fight With Yannis",
+  "topic": "UFC 335 fight announcement",
+  "us": true
+ },
  "man-city-chelsea-premier-league": {
   "alerted": null,
   "big_sent": false,
@@ -20055,6 +20084,41 @@
   "title": "Marella Explorer Completes Drydock Ahead of Winter Season",
   "topic": "Marella Explorer drydock maintenance",
   "us": false
+ },
+ "margaritaville-at-sea-beachcomber-miami": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T01:29:16+00:00",
+  "headlines": [
+   "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T01:29:16+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/margaritaville-at-sea-beachcomber-leaves-shipyard-ahead-of-miami-debut/",
+   "published": "2026-12-13T01:28:02+00:00",
+   "title": "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/margaritaville-at-sea-beachcomber-leaves-shipyard-ahead-of-miami-debut/",
+  "names": [
+   "Beachcomber"
+  ],
+  "one_line": "The cruise ship Beachcomber has departed the shipyard ahead of its upcoming Miami debut for Margaritaville at Sea.",
+  "recent": [
+   {
+    "published": "2026-12-13T01:28:02+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut",
+  "topic": "Margaritaville at Sea Beachcomber shipyard departure",
+  "us": true
  },
  "margaritaville-liner-belfast-refit": {
   "alerted": null,
@@ -21515,20 +21579,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Coast Guard approves removal plan for American Heritage cruise ship. Here's how it will work",
    "Coast Guard provides update on American Heritage wreckage removal",
    "USCG Details Removal Plan for River Cruise Ship American Heritage",
    "American Heritage cruise ship to be removed from Mississippi River in sections, completed by mid-February",
    "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash",
-   "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash"
+   "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash",
+   "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-12T02:46:37+00:00",
+  "last_seen": "2026-12-13T01:29:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEU3dEJpaUJIZ091elVXWmZRUmNPbDhtWkotMTdjbFFMcUdtUHZ4Q05MNlM0eUFVSmlCWk9HWUNBVW5yT0xuM0F2YTZJMGZLeDR1VlFuRzdkWEhucnlIdDd4b2haMjZNX01rYXFqc2dwMlNSUVloRm4zWE12QVpyM2hTT2Y4eXF1b0ZnQk5vZ3VnM3hhaGxMSkZuXzRpclVZZmNWTThPV0g3T2VJREl2UG0wYUI?oc=5",
-   "published": "2026-12-12T02:34:18+00:00",
-   "title": "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlMyc3VOMFBPZFhPWW1GckNWal85WVUzbm1yaEM5MElXcGJPMkt2cXBHU01yWXItX1l1N0dUMldyblJDazZPZzMxS2g1X2VTcVRNLWVQOUpJRG1iZUN0N3Awa2duVTJPWUhDNnJseXVwRnhzRExtdVJrMGxlcFpkeVdfUm9wTV9CX0E?oc=5",
+   "published": "2026-12-12T03:57:39+00:00",
+   "title": "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -21537,46 +21601,9 @@
    "Carmel"
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
-  "recent": [
-   {
-    "published": "2026-12-11T17:07:36+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T17:51:00+00:00",
-    "source": "WDSU",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T16:08:00+00:00",
-    "source": "KPLC 7 News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T22:39:27+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T22:37:43+00:00",
-    "source": "WGNO",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T01:20:42+00:00",
-    "source": "wwltv.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T02:34:18+00:00",
-    "source": "cbs19.tv",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 100,
   "sources": [
-   "Marine Insight",
    "NTD News",
    "Speaks Media",
    "WXLV",
@@ -21615,7 +21642,8 @@
    "cwibc.co.id",
    "United States Coast Guard News (.mil)",
    "KPLC 7 News",
-   "cbs19.tv"
+   "cbs19.tv",
+   "gadget.qoo10.co.id"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -22699,15 +22727,15 @@
   "eff": 75,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
-   "Coast Guard Rescues 345 Passengers After Ferry Runs Aground Off Leyte Reef",
    "Cokaliong Shipping Lines may face multiple penalties after its vessel, MV Filipinas Jagna, ran aground in the vicinity waters of Bato, Leyte on Friday (Dec. 11, 2026), the Department of Transportation says on Saturday.\n\nThe vessel was carrying more than 300 passengers and crew members. The Maritime Industry Authority has already directed the shipping company to explain. | via Froilan Hernandez Jr. (DOTr photo)",
    "345 rescued after a Cokaliong ferry ran aground off Leyte, and Marina has ordered the shipowner to explain",
    "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
    "PCG safely evacuates 345 passengers from grounded vessel in Leyte",
-   "Shipping firm issues statement on vessel grounding"
+   "Shipping firm issues statement on vessel grounding",
+   "345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated"
   ],
   "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-12T11:38:10+00:00",
+  "last_seen": "2026-12-13T01:29:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnpKZXdMRTgtakdaOWRHWXpXOF81aWNveDl6dDAzT29aRFlVSHNUTklGbFhPMDJIdDdQNElZYldyVWw4T2g5MFFSTVhOcUFmUDBpeUJWRjYxa0VFcFZra2IwLXVaV29MVW5feVQ1Q09ERDFSMVdGemwzWEFURlAtQVdmYm1fdWRYNGVUeGJtU0tJMHpRQWg40gGcAUFVX3lxTFBYUVdIQ0lXY0pVVmQ2Q0MwbXN3UnVUdXBJOFVNZXR5dDh1aFZrdmtQYy1WMHZfQTBNa0kzTXRVMlBPX0JDdThzSTV1ZzJkbW1MSTRtUDJ0Nlcwc3JTTUhYUFV2MVBzT0JsUWxiVnpyM24tU2dKRzJrcVFzUzBjT193WE43NU1DVFlqMC1HUW9zTWUxUFJMYVlYb1FFVw?oc=5",
    "published": "2026-12-12T11:15:00+00:00",
@@ -22719,53 +22747,7 @@
    "MV Filipinas Butuan"
   ],
   "one_line": "Over 300 passengers were evacuated after a Philippine ro-ro ship ran aground near a reef in Leyte.",
-  "recent": [
-   {
-    "published": "2026-12-12T03:41:02+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T02:35:53+00:00",
-    "source": "DZRH News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T05:00:29+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T06:14:14+00:00",
-    "source": "philnews.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T06:05:32+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T04:34:42+00:00",
-    "source": "astig.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T08:50:15+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T10:57:05+00:00",
-    "source": "thechronicle.com.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T11:15:00+00:00",
-    "source": "Cebu Daily News",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 80,
   "sources": [
    "Facebook",
@@ -22774,7 +22756,8 @@
    "astig.ph",
    "Marine Insight",
    "thechronicle.com.ph",
-   "Cebu Daily News"
+   "Cebu Daily News",
+   "balita.com"
   ],
   "title": "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
   "topic": "Ferry runs aground in Leyte",
@@ -29854,10 +29837,12 @@
    "Explosion Hits Serbian Explosives Factory Near Belgrade",
    "DW News. . Massive blasts at an explosives factory near Serbia's capital, Belgrade, killed at least 11 people, while more than 1,600 sought medical treatment, officials said. Children were among those hospitalized. The explosions devastated parts of the town of Baric. A search for survivors is underway.\n\n#dwnews",
    "VIDEO - Massive Explosions at a Factory in Serbia. At Least 7 Dead and Over 1,300 Injured Near Belgrade",
-   "At least 11 dead, more than 1,600 hurt in Serbian explosives factory explosion"
+   "At least 11 dead, more than 1,600 hurt in Serbian explosives factory explosion",
+   "Explosion at Serbian Explosives Factory Near Belgrade Leaves Many Injured",
+   "Serbian Explosions at Prva Iskra Factory Trigger Barič Evacuations"
   ],
   "hot": null,
-  "last_seen": "2026-12-12T21:08:13+00:00",
+  "last_seen": "2026-12-13T01:29:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHY3MktqZHNBV3FaeXAxa0EyaC0zbWVTWUdKUzJSdXNVbWZZZVNoSER3V0VaVTdNYnJTWUZlYy1iWWdjdzQwaUQ4QjR5NUxtUHplRnBmUlBDTUNvUFlPeHJBcFFmdUlDeHItdWJsS1ZVcnBMZ2JxMElfNkpteXplY2o5QnEyZHJERkF6NkdudDI4Z3EzcTFUNkdQYnk5QUJDYlcxcTdval9UQWMtYVVQVjNyeXpheTBtcjB2NndfRWVPN0VhY0syZW9QZTU5Y1hiczVfbjJEWnliYU9vM3VlSw?oc=5",
    "published": "2026-12-12T16:14:03+00:00",
@@ -29873,11 +29858,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-12T12:53:41+00:00",
-    "source": "Entrevue.fr",
-    "trade": false
-   },
-   {
     "published": "2026-12-12T15:14:36+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -29888,7 +29868,8 @@
    "bsinews.id",
    "Facebook",
    "Entrevue.fr",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "gadget.qoo10.co.id"
   ],
   "title": "Explosion Hits Serbian Explosives Factory Near Belgrade",
   "topic": "Explosion at Serbian explosives factory",
@@ -32026,12 +32007,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 122,
+    "hours": 123,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 3.9,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 137190
+    "views": 137389
    }
   ]
  },
@@ -32139,6 +32120,35 @@
   ],
   "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry",
   "topic": "Vehicle crash near Knights Ferry",
+  "us": true
+ },
+ "star-of-the-seas-live-blog": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-13T01:29:16+00:00",
+  "headlines": [
+   "Live Blog: Star of the Seas Dec. 13-20"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-13T01:29:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1BqbVhBWHh1dmh1N1UyVGpJcnhPRG50cmVhTVphdmJocVBXVEtvMXpUTXVieU9SRFI0cFpIR2JoNDNqUTk4UXN6d2ZVZXRORFdENUFzb2hGcHRpaFA3eEt3d2pYSXhTaFVsLWZtN01zajJSVzhDSg?oc=5",
+   "published": "2026-12-12T13:00:50+00:00",
+   "title": "Live Blog: Star of the Seas Dec. 13-20"
+  },
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aR1BqbVhBWHh1dmh1N1UyVGpJcnhPRG50cmVhTVphdmJocVBXVEtvMXpUTXVieU9SRFI0cFpIR2JoNDNqUTk4UXN6d2ZVZXRORFdENUFzb2hGcHRpaFA3eEt3d2pYSXhTaFVsLWZtN01zajJSVzhDSg?oc=5",
+  "names": [
+   "Star of the Seas"
+  ],
+  "one_line": "A live blog is covering the Star of the Seas cruise.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "AOL.co.uk"
+  ],
+  "title": "Live Blog: Star of the Seas Dec. 13-20",
+  "topic": "Star of the Seas live coverage",
   "us": true
  },
  "stardream-cruises-vape-ban": {
@@ -36765,12 +36775,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 169,
+    "hours": 170,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.2,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 45472
+    "views": 45669
    }
   ]
  },
@@ -36798,12 +36808,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 49,
+    "hours": 50,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 4.8,
+    "ratio": 4.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 68259
+    "views": 69176
    }
   ]
  },
@@ -38900,34 +38910,6 @@
   "topic": "Yoon San-ha cruise ship drama",
   "us": false
  },
- "youths-car-crash-injuries": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -42,
-  "first_seen": "2026-12-06T01:09:21+00:00",
-  "headlines": [
-   "2 of the 5 youths travelling in car injured & shifted to hospital"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-06T01:09:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmVvYzRZbWdMZ2l4czdFc1dOcklySF9YOVFfNjU5eFB1XzB4TFNZaGJnQ3JNZkw5b21hWHgtMkxjNXIydkZ0U0J3cExsYTd2amtWVDh2V204ZUVuendvQ3VQbzhqQThYS1ItNlhOWW9mLUhuLTJ3OFdJbFZXUTdIY0VVMlNGRE8tb0Y3WWF1SzV3a0FUeS1mdDRCd01nSUFLRFF3WUZhT0Z5NTJfeW9GWVgyN3NWQ3dtY3BVQkxuLXRNcmVVSTBIOE54NW9xQnRLak42TzdB?oc=5",
-   "published": "2026-12-05T07:06:30+00:00",
-   "title": "2 of the 5 youths travelling in car injured & shifted to hospital"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmVvYzRZbWdMZ2l4czdFc1dOcklySF9YOVFfNjU5eFB1XzB4TFNZaGJnQ3JNZkw5b21hWHgtMkxjNXIydkZ0U0J3cExsYTd2amtWVDh2V204ZUVuendvQ3VQbzhqQThYS1ItNlhOWW9mLUhuLTJ3OFdJbFZXUTdIY0VVMlNGRE8tb0Y3WWF1SzV3a0FUeS1mdDRCd01nSUFLRFF3WUZhT0Z5NTJfeW9GWVgyN3NWQ3dtY3BVQkxuLXRNcmVVSTBIOE54NW9xQnRLak42TzdB?oc=5",
-  "names": [],
-  "one_line": "Two of five youths traveling in a car were injured and transported to the hospital following an accident.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Bhaskar English"
-  ],
-  "title": "2 of the 5 youths travelling in car injured & shifted to hospital",
-  "topic": "Car crash injuries",
-  "us": false
- },
  "yt-chinese-port-logistics-and-container-volume": {
   "alerted": null,
   "big_sent": false,
@@ -38981,12 +38963,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 219,
+    "hours": 220,
     "id": "xiI7_LHIeDk",
     "published": "2026-12-03T21:14:01+00:00",
     "ratio": 2.8,
     "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 107016
+    "views": 107478
    }
   ]
  },
@@ -39027,12 +39009,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 178,
+    "hours": 179,
     "id": "_GN58xXf2EY",
     "published": "2026-12-05T14:00:31+00:00",
     "ratio": 2.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 10",
-    "views": 86885
+    "views": 86991
    }
   ]
  },
@@ -39061,12 +39043,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 179,
+    "hours": 180,
     "id": "361zLQVece0",
     "published": "2026-12-05T13:00:33+00:00",
     "ratio": 8.8,
     "title": "Final MAIB report on Bayesian Tragedy - Let's Discuss | SY News",
-    "views": 48511
+    "views": 48554
    }
   ]
  },
@@ -39092,12 +39074,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 82,
+    "hours": 83,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 127808
+    "views": 127821
    }
   ]
  },
@@ -39123,30 +39105,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 130,
+    "hours": 131,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 140928
+    "views": 141057
    },
    {
     "channel": "Unreal Zone",
-    "hours": 58,
+    "hours": 59,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 73169
+    "views": 73393
    },
    {
     "channel": "Unreal Zone",
-    "hours": 154,
+    "hours": 155,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 0.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 38220
+    "views": 38351
    }
   ]
  },
@@ -39171,12 +39153,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 62,
+    "hours": 63,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 2.7,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 30788
+    "views": 31293
    }
   ]
  },
