@@ -14143,14 +14143,15 @@
   "eff": 10,
   "first_seen": "2026-12-13T05:31:01+00:00",
   "headlines": [
-   "Passenger bus catches fire in Gazipur"
+   "Passenger bus catches fire in Gazipur",
+   "Parked bus catches fire in Gazipur, helper narrowly escapes"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T05:31:01+00:00",
+  "last_seen": "2026-12-13T08:44:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EMzZIaFAxUjlaTFNzcUdDbFVRRExmUU5yZml4bUpmZmlueGJjWDlBWmpvYW5Oc0ZVTnUzVHVZUldTVG5TUDdlbVduYUcwb1FwQTd1Y0xOd3VOZ2JmM3c?oc=5",
-   "published": "2026-12-13T05:28:30+00:00",
-   "title": "Passenger bus catches fire in Gazipur"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBTSXRCRWlaa2h2RTcyMFUzY2hfaEJ6cU92S25GakZKWUNXNElwSzlCRVRoVzB1TUVyOVY4TGhZWlNXbnVua2pBbmdlQ1BTZ2Vxek45QjZLTi1NLTJLNXB4eTk4dGhwZmJZV0ZxcVRoLU90SWF5QzRtNlVIWEhPaGp3?oc=5",
+   "published": "2026-12-13T05:31:12+00:00",
+   "title": "Parked bus catches fire in Gazipur, helper narrowly escapes"
   },
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EMzZIaFAxUjlaTFNzcUdDbFVRRExmUU5yZml4bUpmZmlueGJjWDlBWmpvYW5Oc0ZVTnUzVHVZUldTVG5TUDdlbVduYUcwb1FwQTd1Y0xOd3VOZ2JmM3c?oc=5",
   "names": [],
@@ -14160,11 +14161,17 @@
     "published": "2026-12-13T05:28:30+00:00",
     "source": "Jagonews24",
     "trade": false
+   },
+   {
+    "published": "2026-12-13T05:31:12+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "Jagonews24"
+   "Jagonews24",
+   "Daily Times Of Bangladesh"
   ],
   "title": "Passenger bus catches fire in Gazipur",
   "topic": "passenger bus fire gazipur",

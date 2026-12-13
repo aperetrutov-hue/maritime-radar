@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -590,6 +590,13 @@
    "score": 15,
    "story": "dolphin-autonomous-submersible-vietnam",
    "title": "DOLPHIN: An autonomous submersible designed and manufactured by Vietnamese people.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gazipur-passenger-bus-fire",
+   "title": "Parked bus catches fire in Gazipur, helper narrowly escapes",
    "us": false
   }
  ],
