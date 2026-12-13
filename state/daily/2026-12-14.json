@@ -1,8 +1,30 @@
 {
- "ai_calls": 0,
+ "ai_calls": 1,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "marietta-i75-four-vehicle-crash",
+   "title": "Deadly four-vehicle crash reported on I-75 in Marietta",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "polk-county-car-horse-trailer-crash",
+   "title": "1 dead, 2 injured after car crashes into horse trailer in Polk County: PCSO",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "m4-motorway-collision-police",
+   "title": "M4 closed as police deal with collision",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "yt_searches": 0
 }
