@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -646,6 +646,27 @@
    "score": 50,
    "story": "capsized-diesel-tanker-cartagena",
    "title": "Med Emre spill slows leveling work at Cartagena port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "warraq-fire-compensation-egypt",
+   "title": "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "russian-tycoon-divorce-yacht-dispute",
+   "title": "Russian tycoon's nearly $800M London divorce fight draws in Zuckerberg's $300M yacht",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "anzali-port-ship-sinks",
+   "title": "Azerbaijani cargo ship docks in Iran after 52-hour rescue operation",
    "us": false
   }
  ],
