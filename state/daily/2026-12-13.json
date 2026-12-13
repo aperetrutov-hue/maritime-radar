@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
@@ -1077,6 +1077,13 @@
    "score": 65,
    "story": "norwegian-aqua-rescues-stranded-boater",
    "title": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
    "us": true
   }
  ],

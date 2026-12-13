@@ -24128,35 +24128,44 @@
   "alerted": "2026-12-13T17:35:22+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T17:35:22+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-13T18:04:18+00:00",
+  "brk_score": 75,
   "checked_old": null,
   "first_seen": "2026-12-13T17:35:22+00:00",
   "headlines": [
-   "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay"
+   "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
+   "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T17:35:22+00:00",
+  "last_seen": "2026-12-13T18:04:18+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
-   "published": "2026-12-13T17:32:53+00:00",
-   "title": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHlZUllWaHYzMlMyM0kwc3NKMWRYZTZ3cXF6eHdTTzVXMHd3TUlkVjl3a2x1dlhHaGFsckkxV2NoTkRSelFnbmpqcXJIcGlzM1ZPbl9ENWFlMmJLOHhOQlFSLXhpaE8zRURxYjEwby01NFIxOGFMLXpGMklrSkRYeHNNcmNxdjBMS3JEMFl3?oc=5",
+   "published": "2026-12-13T17:52:00+00:00",
+   "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12"
   },
-  "link": "https://www.cruisehive.com/norwegian-aqua-rescues-stranded-boater-near-great-stirrup-cay/228111",
-  "names": [],
-  "one_line": "The cruise ship Norwegian Aqua diverted its course to rescue a stranded boater near Great Stirrup Cay.",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHlZUllWaHYzMlMyM0kwc3NKMWRYZTZ3cXF6eHdTTzVXMHd3TUlkVjl3a2x1dlhHaGFsckkxV2NoTkRSelFnbmpqcXJIcGlzM1ZPbl9ENWFlMmJLOHhOQlFSLXhpaE8zRURxYjEwby01NFIxOGFMLXpGMklrSkRYeHNNcmNxdjBMS3JEMFl3?oc=5",
+  "names": [
+   "Norwegian Aqua"
+  ],
+  "one_line": "The cruise ship Norwegian Aqua rescued a stranded boater near Great Stirrup Cay in the Bahamas.",
   "recent": [
    {
     "published": "2026-12-13T17:32:53+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-13T17:52:00+00:00",
+    "source": "Wisevoter",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Wisevoter"
   ],
-  "title": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
+  "title": "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
   "topic": "Norwegian Aqua rescues stranded boater",
   "us": true
  },
