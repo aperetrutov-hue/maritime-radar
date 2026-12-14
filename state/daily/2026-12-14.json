@@ -1,5 +1,5 @@
 {
- "ai_calls": 88,
+ "ai_calls": 89,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1038,6 +1038,27 @@
    "score": 10,
    "story": "jema-market-fuel-tanker-explosion",
    "title": "Ghana: 3 Die, 100 Injured in Tanker Explosion, Road Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "holland-america-book-club-2027",
+   "title": "Holland America Brings Back Book Club for 2027 Grand Voyages",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "msc-cruises-grand-bahama-beach-club-2029",
+   "title": "MSC Cruises to Introduce Exclusive Beach Club on Grand Bahama in 2029",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "saxdor-partner-factory-fire-poland",
+   "title": "Major fire at Saxdor’s production partner in Poland",
    "us": false
   }
  ],
