@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -381,6 +381,27 @@
    "score": 30,
    "story": "teknaf-human-trafficking-rescue",
    "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "Bangkok ferry crash injures 24 passengers from 8 countries",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "nz-navy-unmanned-surface-vessel",
+   "title": "Royal New Zealand Navy experiments with long-range unmanned surface capability",
    "us": false
   }
  ],
