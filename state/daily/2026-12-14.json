@@ -1,5 +1,5 @@
 {
- "ai_calls": 227,
+ "ai_calls": 235,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1946,6 +1946,62 @@
    "story": "sapphire-princess-tokyo-debut",
    "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "subway-attack-nyc-chef",
+   "title": "Video shows teens fare-beating before fatal subway attack of NYC chef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ocean-hackathon-victoria-team",
+   "title": "Canadian Team From Victoria Places Third at Ocean Hackathon 10 Grand Finale",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "winona-county-pickup-tractor-crash",
+   "title": "Icy Roads Blamed in Pickup-Tractor Crash in Winona County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hanover-remains-found-drive",
+   "title": "See the short drive between Hanover sites where remains were found",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "caspian-sea-cargo-ship-rescue",
+   "title": "Iran Reports Rescue of Cargo Ship in the Caspian Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "margaritaville-at-sea-beachcomber-makeover",
+   "title": "Margaritaville at Sea Beachcomber emerges from Belfast makeover",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "orcas-wales-iberian-investigation",
+   "title": "Rare pod of up to six killer whales spotted off Welsh coast after swimming hundreds of miles in search for food",
+   "us": false
   }
  ],
  "morning_sent": true,
