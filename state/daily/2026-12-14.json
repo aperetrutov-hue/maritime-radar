@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -24,6 +24,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis expand pressure campaign beyond Taiz to Aden"
   }
  ],
  "items": [
@@ -235,6 +240,41 @@
    "score": 52,
    "story": "iconsiam-pier-ferry-collision",
    "title": "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pdc-highway-dump-truck-collision",
+   "title": "Driver serious from PDC highway collision with dump truck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "san-francisco-water-rescue",
+   "title": "Coast Guard rescues man in freezing water near San Francisco",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "zachary-vehicle-theft-suspect",
+   "title": "Zachary police seek suspect in vehicle theft, debit card fraud",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "journey-drummer-sudden-death",
+   "title": "Journey drummer dies suddenly just weeks after leaving band",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Police confirm Hungarian cruise passenger remains missing",
    "us": false
   }
  ],
