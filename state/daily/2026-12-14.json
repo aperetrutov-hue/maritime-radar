@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -590,6 +590,20 @@
    "score": 65,
    "story": "leyte-vessel-grounding-rescue",
    "title": "345 passengers safely evacuated from grounded ferry In the Philippines",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua turns around to rescue a boater in the Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
    "us": false
   }
  ],
