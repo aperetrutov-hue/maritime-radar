@@ -1,5 +1,5 @@
 {
- "ai_calls": 95,
+ "ai_calls": 96,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -200,6 +200,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "2 Indian sailors missing after missile strike sets Dubai-registered ship ablaze off Oman coast"
+  },
+  {
+   "conf": 85,
+   "reason": "Discusses Red Sea shipping route returns and security pressures related to ongoing conflict zones.",
+   "title": "The Week in Charts: Vehicle carriers test Red Sea return as pressure mounts to end Cape diversions | So far, so good for Panama Canal but 2027 drought risk remains"
   }
  ],
  "items": [
@@ -1112,6 +1117,27 @@
    "story": "classnk-co2-capture-approval",
    "title": "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hollywood-car-tree-collision",
+   "title": "1 dead, 3 hospitalized after car collides with tree in Hollywood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "container-fire-lessons-cssf-meeting",
+   "title": "Container fire lessons dominate CSSF meeting",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "celebrity-infinity-canaries-winter",
+   "title": "Celebrity Infinity Repositions to the Canaries for Winter",
+   "us": true
   }
  ],
  "morning_sent": true,
