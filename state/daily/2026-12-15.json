@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,27 @@
    "score": 5,
    "story": "i84-baker-city-closure",
    "title": "Section of westbound I-84 closed between Baker City and La Grande",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lanham-fatal-morning-crash",
+   "title": "Lanham Father Of Two Killed At 26 In Morning Crash Less Than Two Weeks Before Christmas: Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "marietta-fiery-i75-crash",
+   "title": "One dead, several injured in fiery I-75 crash in Marietta",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "giles-county-house-fire",
+   "title": "1 person found dead after house fire in Giles County",
    "us": true
   }
  ],

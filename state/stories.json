@@ -295,40 +295,6 @@
   "topic": "Truck brake failure crash",
   "us": false
  },
- "accordia-shipping-port-everglades": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/accordia-shipping-begins-service-between-port-everglades-and-puerto-cabello",
-   "published": "2026-12-07T22:09:36+00:00",
-   "title": "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello"
-  },
-  "link": "https://maritime-executive.com/article/accordia-shipping-begins-service-between-port-everglades-and-puerto-cabello",
-  "names": [],
-  "one_line": "Accordia Shipping has begun a new service between Port Everglades and Puerto Cabello.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:09:36+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello",
-  "topic": "Accordia Shipping new service",
-  "us": true
- },
  "adirondac-fire-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -13835,6 +13801,41 @@
   "topic": "The Gilded Age television show hint",
   "us": true
  },
+ "giles-county-house-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T22:45:48+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-14T22:45:48+00:00",
+  "headlines": [
+   "1 person found dead after house fire in Giles County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:45:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzhXQjIxT3RoZnhuNzZfN3dPNHhiV3Vqb2p0MTZkNlZ6ZW1RbFQtTXVyc2Z4dmtoRDBieG94bFZrTmNPSC03UTdrVXRlYjU2a3JNLTZmRXVXTU9RWVhWTHpyNFo4RlJRdlRYNUQ4Mkp2eHY5N3dXdWFoVjhTN3pIbVFaekVIeWRBVGRlcWhLeFRmWkZuQkdiYzExeVJFOEFXY2I3SDZuRzJ6R09BVS1hNFd3?oc=5",
+   "published": "2026-12-14T22:36:36+00:00",
+   "title": "1 person found dead after house fire in Giles County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzhXQjIxT3RoZnhuNzZfN3dPNHhiV3Vqb2p0MTZkNlZ6ZW1RbFQtTXVyc2Z4dmtoRDBieG94bFZrTmNPSC03UTdrVXRlYjU2a3JNLTZmRXVXTU9RWVhWTHpyNFo4RlJRdlRYNUQ4Mkp2eHY5N3dXdWFoVjhTN3pIbVFaekVIeWRBVGRlcWhLeFRmWkZuQkdiYzExeVJFOEFXY2I3SDZuRzJ6R09BVS1hNFd3?oc=5",
+  "names": [],
+  "one_line": "One person was found dead following a residential house fire in Giles County.",
+  "recent": [
+   {
+    "published": "2026-12-14T22:36:36+00:00",
+    "source": "WSET",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WSET"
+  ],
+  "title": "1 person found dead after house fire in Giles County",
+  "topic": "Giles County house fire",
+  "us": true
+ },
  "glasgow-central-station-collapse": {
   "alerted": null,
   "big_sent": false,
@@ -15963,40 +15964,6 @@
   ],
   "title": "Construction begins on 10,800CEU dual-fuel PCTC for Hyundai Glovis",
   "topic": "Hyundai Glovis dual-fuel PCTC construction",
-  "us": false
- },
- "hyundai-glovis-world-largest-car-carrier": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Hyundai Glovis Introduces World’s Largest Car Carrier"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/hyundai-glovis-introduces-world-s-largest-car-carrier",
-   "published": "2026-12-07T21:59:03+00:00",
-   "title": "Hyundai Glovis Introduces World’s Largest Car Carrier"
-  },
-  "link": "https://maritime-executive.com/article/hyundai-glovis-introduces-world-s-largest-car-carrier",
-  "names": [],
-  "one_line": "Hyundai Glovis has named two new car carriers featuring the largest capacity in the industry.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:59:03+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Hyundai Glovis Introduces World’s Largest Car Carrier",
-  "topic": "Hyundai Glovis car carriers",
   "us": false
  },
  "i-10-car-fire-new-orleans": {
@@ -18735,6 +18702,39 @@
   "topic": "Vessel capsizes near Lands End",
   "us": false
  },
+ "lanham-fatal-morning-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T22:45:48+00:00",
+  "headlines": [
+   "Lanham Father Of Two Killed At 26 In Morning Crash Less Than Two Weeks Before Christmas: Police"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:45:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmJSaEdGazNDUTNWa21lR2xaLTB5bHVqclp2ZUZYVloyMHEteV9KRGRsOFAxTi1ubklFcjdTdjl5dHB4ZnpoV29MaVRxekhtaklocHFEMkVfZVdieG1sLVVtaURCajhNMEhidFh3VUxIdzZ6NUhSWk5mQzZ0MlhBOHZxRGdsZEJVMTNPNEhqREExME9QQm1mNUgxRzBOZmdPV0Rnbi00YXY2RlNIU3VDSjZSTjV6T1pnZjVKTXdnZ29IU0NfNlNJVm5ubUdzbU9iSjVFb19wOFU1MExnaWtZUGRjN09wNDNs?oc=5",
+   "published": "2026-12-14T22:04:59+00:00",
+   "title": "Lanham Father Of Two Killed At 26 In Morning Crash Less Than Two Weeks Before Christmas: Police"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmJSaEdGazNDUTNWa21lR2xaLTB5bHVqclp2ZUZYVloyMHEteV9KRGRsOFAxTi1ubklFcjdTdjl5dHB4ZnpoV29MaVRxekhtaklocHFEMkVfZVdieG1sLVVtaURCajhNMEhidFh3VUxIdzZ6NUhSWk5mQzZ0MlhBOHZxRGdsZEJVMTNPNEhqREExME9QQm1mNUgxRzBOZmdPV0Rnbi00YXY2RlNIU3VDSjZSTjV6T1pnZjVKTXdnZ29IU0NfNlNJVm5ubUdzbU9iSjVFb19wOFU1MExnaWtZUGRjN09wNDNs?oc=5",
+  "names": [],
+  "one_line": "A 26-year-old father of two was killed in a morning car crash in Lanham.",
+  "recent": [
+   {
+    "published": "2026-12-14T22:04:59+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Lanham Father Of Two Killed At 26 In Morning Crash Less Than Two Weeks Before Christmas: Police",
+  "topic": "Lanham fatal car crash",
+  "us": true
+ },
  "launceston-food-court-crash": {
   "alerted": null,
   "big_sent": false,
@@ -20418,6 +20418,41 @@
   "topic": "Margaritaville liner Belfast refit",
   "us": false
  },
+ "marietta-fiery-i75-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T22:45:48+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-14T22:45:48+00:00",
+  "headlines": [
+   "One dead, several injured in fiery I-75 crash in Marietta"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:45:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVVqLVVJX0tSaEVCb21FRktWbE9qX1drN092VmZVdlFRbUZOWFB4RE1qUFZnTkpaeFpMSk1BVkRub043WE1GN3BsMXVQVm9zYUY2X19PcUhZc3dEZVlETWgxYkJFQk9BRzBqTi1CTFV2by1iaHFZdThhVFZfdXdhZHFNVWNreDNWSVQ4MG1POFhYTWZkYWtNTmY1LUJ2OU9PQnVCRGZUQlF4UXUyaEVQQ29RYWhOLWFKVlV2cUpaUC10bUtD?oc=5",
+   "published": "2026-12-14T21:41:52+00:00",
+   "title": "One dead, several injured in fiery I-75 crash in Marietta"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVVqLVVJX0tSaEVCb21FRktWbE9qX1drN092VmZVdlFRbUZOWFB4RE1qUFZnTkpaeFpMSk1BVkRub043WE1GN3BsMXVQVm9zYUY2X19PcUhZc3dEZVlETWgxYkJFQk9BRzBqTi1CTFV2by1iaHFZdThhVFZfdXdhZHFNVWNreDNWSVQ4MG1POFhYTWZkYWtNTmY1LUJ2OU9PQnVCRGZUQlF4UXUyaEVQQ29RYWhOLWFKVlV2cUpaUC10bUtD?oc=5",
+  "names": [],
+  "one_line": "One person is dead and several others are injured following a fiery multi-vehicle crash on I-75 in Marietta.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:41:52+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "One dead, several injured in fiery I-75 crash in Marietta",
+  "topic": "Marietta fiery I-75 crash",
+  "us": true
+ },
  "marietta-i75-four-vehicle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -21680,55 +21715,6 @@
   "topic": "Mississippi River water levels",
   "us": true
  },
- "mississippi-river-rescue-packers-saints": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 7,
-  "first_seen": "2026-12-07T00:30:47+00:00",
-  "headlines": [
-   "Miracle on the Mississippi first responders recognized at Packers-Saints game",
-   "Captain Honored for Actions in Riverboat Sinking",
-   "Captain honoured for actions following New Orleans riverboat incident",
-   "MARAD Honors Captain Leonard Stewart for Leadership During Mississippi Riverboat Emergency",
-   "Mobile captain receives Merchant Marine medal after New Orleans riverboat sinking"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEEtekZrTDRxRGdDWFhDLWpPMjJHcFVPRDBQMVVEUWU1WmZnZE5GYnNCd29CUlRoSW1QZzR4NFBvUWc4ak1FLUR2dWJiMEsxUzJ3dDZWNHlGbDhGX2xubWduRUh1a2ozUEVHSTVLdlBVaGx1R1dOcnJHNVVtZVVRRThKXzBRa2NpekhBU2RSWUNGMnlFcGNqQTFKU2FfVW1iU21YYUFLNXJ6Z0pld2J1RV9vbGFQRFpz0gHMAUFVX3lxTE9fSEYzOEVqNWJ1UVU2Qk1CWFdaelFIMVZiMF9IVXE3X1ZNdnNHWVVxckFXcVVtR29YZlVBMWN1OUVMYnFiek1yNEJwYnkxZE8tY3BOcjlCRmd5V1g0NndiUzRJc1NkNnNVd1k3TkFOYWRKQ19KZV9sOVlpNjNCdE5RSXFnZTB6ZVAtaDFkb0RoQW1scW9yalZRckdXRXlsaktzT2ZPMGFNNDNLRkJWZFY5Q0Y1Q3p0TS1mNFlYcTRiWWF0eUtBQ0hFV1luVw?oc=5",
-   "published": "2026-12-07T22:31:00+00:00",
-   "title": "Mobile captain receives Merchant Marine medal after New Orleans riverboat sinking"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2NjcUg4ZV9tb2lkOFVMREtyczhnQWgwZUhHcFVld3lOelpxaTVfR2dRR1BfX2RvSDdjNlhfLTZRU21nanJGSUN5b2F2Z005eGtWNVNEVXBMR21DSHpfdjRnamc3cWx4N1RpSEZXTEpWSVBZa3liWUNEck55eFJOa0Nhc1Y5NS00djhTbFpPZ2pYeXk5MTZuREgtUW9KZ3ltZ1JWZ3F6dw?oc=5",
-  "names": [
-   "Leonard Stewart"
-  ],
-  "one_line": "A captain is honored for actions following a riverboat sinking.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:24:24+00:00",
-    "source": "DredgeWire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T22:31:00+00:00",
-    "source": "Fox 10 News",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "WDSU",
-   "Wisevoter",
-   "Baird Maritime",
-   "DredgeWire",
-   "Fox 10 News"
-  ],
-  "title": "Captain Honored for Actions in Riverboat Sinking",
-  "topic": "Miracle on the Mississippi recognition",
-  "us": true
- },
  "mississippi-river-ship-sinking-rescue": {
   "alerted": "2026-12-12T07:26:58+00:00",
   "big_sent": true,
@@ -22905,48 +22891,6 @@
   "topic": "Murder suspect cruise ship arrest",
   "us": true
  },
- "mv-barima-crew-testimony": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-07T21:50:44+00:00",
-  "headlines": [
-   "Doctor testifies one surviving crew member from MV Barima was concerned about drug and alcohol tests",
-   "MV Barima Canteen operator's wife tells Commission of persistent flooding and overloading of vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOURZdmRvT3Zha19tUzVXbEV6T19IRnhISnc2TWRHbnlZazZsNU9tMHFoOWdCanE2TlNBRklvdlFQejVFWUJLQUNhZi0xaEhzNmZ4dHZOaFlkNHV6ZThVZG5CbkppU0NvRkd4cEFPZnQ1MDAwVkdtQWxOX3dQend0Y05UWG93YTlKdGhXMmhydkJIWTlXdG5QVEZnekwxa1hveWNQS2wtRG4xNkJxOGlUVHRZQUZWTU1qWndOaEl1UWVVMUFqZlJnVw?oc=5",
-   "published": "2026-12-07T22:24:46+00:00",
-   "title": "MV Barima Canteen operator's wife tells Commission of persistent flooding and overloading of vessel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZDJsN1NqR252NkhPRmtjN3VYMm1JNXJiWnFkalMtd0VWX2xLSHZsZGhiQnRtcmRweHRkUDVuTWN6THNzdUp4QTJwa2I5UGczdlotLUZlQUo4Y1FqQzczNk5VbF96dlpHMTd5RTBQY0lKN0FFOF85ZDZ1RTRLOUxSM281MnlDOWtyZ25WcHctcnJpbjVRQ2dfSXhvM0tZaDRab1B2dTBXZURxUTZ1MHVucFROMWlPT2FDUDJuajdrZkRRVEZIUjdqRF9IYw?oc=5",
-  "names": [
-   "MV Barima"
-  ],
-  "one_line": "A doctor testifies about a surviving crew member's concerns regarding drug and alcohol tests following an incident involving the MV Barima.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:42:38+00:00",
-    "source": "News Source Guyana",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T22:24:46+00:00",
-    "source": "News Source Guyana",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "News Source Guyana"
-  ],
-  "title": "Doctor testifies one surviving crew member from MV Barima was concerned about drug and alcohol tests",
-  "topic": "MV Barima crew drug and alcohol tests",
-  "us": false
- },
  "mv-filipinas-jagna-grounding-leyte": {
   "alerted": "2026-12-12T04:13:39+00:00",
   "big_sent": true,
@@ -23582,40 +23526,6 @@
   ],
   "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire",
   "topic": "Nevada I-80 Carlin Tunnel fire",
-  "us": true
- },
- "new-cruise-ship-suites-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "The coolest new cruise ship suites, amenities and attractions launching in 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1BUZGJOaGtndmhGS1lUZk9XcU9TWXRFQzg5dXlBSlBGYzBoaUd1eEVUcDVyZjlSTFlhNVJSdTktUXVVbG81RHU4MFhOZ0NBS0tvYlpsenlZLUx3SlpEU2hhdDhaUUMyWlItWFkxbDN5UkZoQ1FWZU9YV3VoWVRjMkZMNTRfaHFfd09yLTNNNGZOakRoZDR6eQ?oc=5",
-   "published": "2026-12-07T18:00:00+00:00",
-   "title": "The coolest new cruise ship suites, amenities and attractions launching in 2027"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1BUZGJOaGtndmhGS1lUZk9XcU9TWXRFQzg5dXlBSlBGYzBoaUd1eEVUcDVyZjlSTFlhNVJSdTktUXVVbG81RHU4MFhOZ0NBS0tvYlpsenlZLUx3SlpEU2hhdDhaUUMyWlItWFkxbDN5UkZoQ1FWZU9YV3VoWVRjMkZMNTRfaHFfd09yLTNNNGZOakRoZDR6eQ?oc=5",
-  "names": [],
-  "one_line": "A preview highlights the new cruise ship suites, amenities, and attractions launching in 2027.",
-  "recent": [
-   {
-    "published": "2026-12-07T18:00:00+00:00",
-    "source": "Yahoo",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Yahoo"
-  ],
-  "title": "The coolest new cruise ship suites, amenities and attractions launching in 2027",
-  "topic": "New cruise ship suites 2027",
   "us": true
  },
  "new-lenox-woman-dominican-hospital-cruise-injury": {
@@ -27322,40 +27232,6 @@
   ],
   "title": "For My Grandmother, the Sun Was Always Shining",
   "topic": "Personal essay about a grandmother",
-  "us": false
- },
- "pertamina-east-natuna-wildcat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Pertamina lines up rig for East Natuna 2027 wildcat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXNMTHNRdU1GakNVQ0pfUTR3MXBRbmd3c2tHNHZDN3ZvakFkY19fUzgxbW1xYm9ZcVFjNzhZVVgySU13azZmRG95alVHeFNwSXVIRlduOTJ0YjFJQ2JTOUd3Y183QVhJMWFtS2FCVFdIWXU2Zm5BWm5TQzVyal9mZTlYX3hXT2NOaXpsMVJQWl9MaEUxU21mVlhjZ0M1RWtQQXZmT3NmMmk4czZ0QjhZOQ?oc=5",
-   "published": "2026-12-07T22:33:38+00:00",
-   "title": "Pertamina lines up rig for East Natuna 2027 wildcat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXNMTHNRdU1GakNVQ0pfUTR3MXBRbmd3c2tHNHZDN3ZvakFkY19fUzgxbW1xYm9ZcVFjNzhZVVgySU13azZmRG95alVHeFNwSXVIRlduOTJ0YjFJQ2JTOUd3Y183QVhJMWFtS2FCVFdIWXU2Zm5BWm5TQzVyal9mZTlYX3hXT2NOaXpsMVJQWl9MaEUxU21mVlhjZ0M1RWtQQXZmT3NmMmk4czZ0QjhZOQ?oc=5",
-  "names": [],
-  "one_line": "Pertamina has lined up a drilling rig for an East Natuna wildcat well planned for 2027.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:33:38+00:00",
-    "source": "Upstream Online",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Upstream Online"
-  ],
-  "title": "Pertamina lines up rig for East Natuna 2027 wildcat",
-  "topic": "Pertamina East Natuna rig",
   "us": false
  },
  "petrobras-p80-fpso-arrival": {
@@ -33627,40 +33503,6 @@
   "topic": "Ocean Victory expedition anniversary",
   "us": false
  },
- "superyachts-spotted-london": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Superyachts spotted in London"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uNkpMTUttOW0zOUU1aTVmRmF2MnBoT1VhQVJfN0RGVkEyY0gtZ1l6c0NLVkdzOVZuRG1CdXI2OHo2Qkpfa2owU0l1aU05LWZzSFp6TTZjRUZ0c3VJUG5SVEtvS3ZNekhBVVJfTS04cWxwQ2VVZ1E?oc=5",
-   "published": "2026-12-07T14:29:31+00:00",
-   "title": "Superyachts spotted in London"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uNkpMTUttOW0zOUU1aTVmRmF2MnBoT1VhQVJfN0RGVkEyY0gtZ1l6c0NLVkdzOVZuRG1CdXI2OHo2Qkpfa2owU0l1aU05LWZzSFp6TTZjRUZ0c3VJUG5SVEtvS3ZNekhBVVJfTS04cWxwQ2VVZ1E?oc=5",
-  "names": [],
-  "one_line": "Several superyachts have been spotted docked in London.",
-  "recent": [
-   {
-    "published": "2026-12-07T14:29:31+00:00",
-    "source": "BOAT International",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "BOAT International"
-  ],
-  "title": "Superyachts spotted in London",
-  "topic": "Superyachts spotted in London",
-  "us": false
- },
  "superyachts-st-barts-new-year": {
   "alerted": null,
   "big_sent": false,
@@ -34382,40 +34224,6 @@
   ],
   "title": "Tesser Atomics Raises $5 Million Seed Round Led by DCVC to Bring Nuclear Power to Commercial Shipping",
   "topic": "Nuclear ship reactor funding",
-  "us": true
- },
- "texas-am-sea-aggies-courses": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Ports, Cargo, Cruises: Interdisciplinary Courses Prepare Sea Aggies to Lead"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhzcHBSX0FZWU9tS3ZZTTBKTW5OQ3Itd1ZtU21OSzN1WmQxbmpKZWRZSVVGaWppSm5oQjQ0MlAtSEtnSEdJZ19hNVhQSDZ1OHlybVQ1MkprS0lMTnJnd0JacGZ1NFJscEZnLTFvQm4wbVZCYkFod1pVWG1wQXJRWmtqSFBOU2ExdWRaSWhxN08yQnFRN0VhY2pCa2dzQ0pMMEI3X0RNYWlHWFVSWmhIb2ZPaFhsU2s?oc=5",
-   "published": "2026-12-07T21:05:41+00:00",
-   "title": "Ports, Cargo, Cruises: Interdisciplinary Courses Prepare Sea Aggies to Lead"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhzcHBSX0FZWU9tS3ZZTTBKTW5OQ3Itd1ZtU21OSzN1WmQxbmpKZWRZSVVGaWppSm5oQjQ0MlAtSEtnSEdJZ19hNVhQSDZ1OHlybVQ1MkprS0lMTnJnd0JacGZ1NFJscEZnLTFvQm4wbVZCYkFod1pVWG1wQXJRWmtqSFBOU2ExdWRaSWhxN08yQnFRN0VhY2pCa2dzQ0pMMEI3X0RNYWlHWFVSWmhIb2ZPaFhsU2s?oc=5",
-  "names": [],
-  "one_line": "Texas A&M University is offering new interdisciplinary courses to prepare students for careers in ports, cargo, and cruises.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:05:41+00:00",
-    "source": "Texas A&M University",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Texas A&M University"
-  ],
-  "title": "Ports, Cargo, Cruises: Interdisciplinary Courses Prepare Sea Aggies to Lead",
-  "topic": "Texas A&M maritime courses",
   "us": true
  },
  "thalia-street-recovery-briefing": {
@@ -38558,40 +38366,6 @@
   "title": "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society",
   "topic": "Warraq fire victim compensation",
   "us": false
- },
- "washington-county-ems-transport": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-07T22:39:18+00:00",
-  "headlines": [
-   "Fairplay and Rohrersville residents, prepare for faster emergency medical responses as new services roll out, but what is the exact timeline?\n\nRead More at https://radiofreehubcity.com/2026/12/07/washington-county-bolsters-ems-response-with-new-transport-services-in-fairplay-and-rohrersville/"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:39:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdHNHUW5vYUZQVmRNMFVrTkZvMGNxcGowc3M2VUNXcF96UnFjM1dON2xUXzhqczRKM1EyMzREQ0Z0YTdNY1F0cUlVWFpZc1JrMWNJcjVCSzU5cHlIY29UT25PVDN5d1g2R0hEWTFOYnFLQk5HWjI0ZDJBVHFIT3pkLVBWNzE5ZjlVeG1vVWRzdWdnLU0zWHpaOTRUVDJyTFJ4OExOcVBDdjVaZC12V0xhYk9lbVZlVjdLR2tZVjJ0X1R1a2pEUkRyUHRwY0w0VnYzck1JMFRRNTl4VjBYUFpqbQ?oc=5",
-   "published": "2026-12-07T22:19:01+00:00",
-   "title": "Fairplay and Rohrersville residents, prepare for faster emergency medical responses as new services roll out, but what is the exact timeline?\n\nRead More at https://radiofreehubcity.com/2026/12/07/washington-county-bolsters-ems-response-with-new-transport-services-in-fairplay-and-rohrersville/"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdHNHUW5vYUZQVmRNMFVrTkZvMGNxcGowc3M2VUNXcF96UnFjM1dON2xUXzhqczRKM1EyMzREQ0Z0YTdNY1F0cUlVWFpZc1JrMWNJcjVCSzU5cHlIY29UT25PVDN5d1g2R0hEWTFOYnFLQk5HWjI0ZDJBVHFIT3pkLVBWNzE5ZjlVeG1vVWRzdWdnLU0zWHpaOTRUVDJyTFJ4OExOcVBDdjVaZC12V0xhYk9lbVZlVjdLR2tZVjJ0X1R1a2pEUkRyUHRwY0w0VnYzck1JMFRRNTl4VjBYUFpqbQ?oc=5",
-  "names": [],
-  "one_line": "Washington County is bolstering its emergency medical response services with new transport options in Fairplay and Rohrersville.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:19:01+00:00",
-    "source": "Facebook",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Facebook"
-  ],
-  "title": "Fairplay and Rohrersville residents, prepare for faster emergency medical responses as new services roll out, but what is the exact timeline?\n\nRead More at https://radiofreehubcity.com/2026/12/07/washington-county-bolsters-ems-response-with-new-transport-services-in-fairplay-and-rohrersville/",
-  "topic": "Washington County EMS services",
-  "us": true
  },
  "waterford-pedestrian-struck-two-vehicles": {
   "alerted": null,
