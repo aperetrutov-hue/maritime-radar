@@ -1,5 +1,5 @@
 {
- "ai_calls": 207,
+ "ai_calls": 208,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1807,6 +1807,13 @@
    "story": "nyc-ferry-tugboat-collision",
    "title": "‘How it didn’t sink is beyond me’: Tourist recalls aftermath of NYC Ferry collision near Staten Island",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "serbian-explosion-death-toll",
+   "title": "Serbian explosion death toll rises as victims return to ruins",
+   "us": false
   }
  ],
  "morning_sent": true,
