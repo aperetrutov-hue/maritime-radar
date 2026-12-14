@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 24,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -68,6 +68,36 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Supertanker carrying two million barrels of oil catches fire in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan completes shipboard test firings of upgraded Type 12 missile"
+  },
+  {
+   "conf": 85,
+   "reason": "Russian military vessel movements connected to naval posture in the Mediterranean and ongoing conflict context",
+   "title": "Russian military vessels leaving the Mediterranean"
+  },
+  {
+   "conf": 85,
+   "reason": "Russian military cargo ship movements in the Western Mediterranean tied to strategic redeployments",
+   "title": "Russian military cargo ships leave Western Med"
+  },
+  {
+   "conf": 90,
+   "reason": "Philippines responds to seafarer assistance requests in the Red Sea crisis zone",
+   "title": "Philippines responds to request by seafarers for help in Red Sea"
+  },
+  {
+   "conf": 75,
+   "reason": "Global UN agencies issue protection calls for seafarers amid ongoing armed conflict and shipping attacks",
+   "title": "“Seafarers serve the world. The world must protect them” say ILO, IMO and UN"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions and restrictions on Russian LNG deliveries to EU ports tied to the Ukraine war",
+   "title": "Final days for Russian LNG heading for EU ports"
   }
  ],
  "items": [
@@ -448,8 +478,22 @@
    "story": "maib-workboat-alarm-rule-grounding",
    "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "methanol-electric-roro-yangtze",
+   "title": "New methanol-electric Ro-Ro vessel enters service on upper Yangtze River in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wuhu-shipyard-45000-dwt-cargo-ship",
+   "title": "Chinese yard begins construction of 45,000DWT general cargo ship",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "yt_searches": 0
 }
