@@ -1,4 +1,4 @@
-# News board — Mon 14 Dec 20:14 Vilnius
+# News board — Mon 14 Dec 20:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 23 h ago · YT best: Eyewitness News ABC7NY 3K in 11.4h · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOXhpczVLVUN5cDdWTzhmbmoyNno5VWZ1a09fSUpCMnZqNFlRVF9nVDBNRXEzemZIUlFEVEZwZlM0RXhtRW5Jbk1Id0hXekxoLTJqOEtuTHpURERycWJ2dkRvaHNWR1o4dXFnSjUwVlhRQ2xHQmd1enUtcTdkQ3J2QnRKM3RTWnJ1TW9PZ1F4ZndNZUdhTHVrNXY5X3ZrNWJMUzktU2VEaEcxVWplaVY3Tkxjenk1NFhKVzh2eXI0enQtc3daQkZldXZNWlk?oc=5)
 - **70** 🎥 📨 sent **West Bengal coal mine explosion and trapped miners** — A methane blast at an eastern India coal mine kills at least 2 workers and leaves over 50 trapped underground as rescuers battle toxic gas.
   - Angle: Rescuers Battle Toxic Gas to Reach Over 50 Trapped Miners in India Coal Mine Blast · Show: rescue operation · Next: rescue operation status
-  - 66 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5)
+  - 66 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5)
 - **51** 📹 **DR Congo building collapse** — At least 19 people are killed after a five-storey residential building collapses in eastern DR Congo, triggering emergency rescue operations.
   - Angle: At Least 19 Killed After Five-Storey Building Collapses in Eastern DR Congo · Show: collapsed building rubble · Next: rescue and casualty updates
   - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE03MU5Va2E1bDBlQ1k5RThJQnJGYlgyWUlVYnNTOFRhTmZzRWVhMFJFVnR2MW9BN1VzaE01Vml6M2pqU0J3MXVVcnU5NWxkWG1IZVFpVXo0QjNQS21RemhwZllBMENiby1US05fSGp5N05RWDJCOEgzT2s1VV8?oc=5)
 - **45** 📹 **Ebonyi bridge collapse emergency response** — The Nigerian government begins emergency response and orders immediate reconstruction of the collapsed Ebonyi bridge.
   - Angle: Nigeria Begins Emergency Response to Ebonyi Bridge Collapse · Show: collapsed bridge aerials · Next: Reconstruction updates
-  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1hhOFNERUMzcTI1MV9NdVQxdUVfcVNvdVpCU2NqNkhHMjVKX0JFSmNJUXN4Zm1fZW5aZTBnb2lhelU2alZpQnVDRWFqNXNoRmlreG5MU1dkSmp4cktLU01JMG9WM25sblJ4NXpHaHNVUmtXWUZzckZidFFNMzEyaFFBMVF4QQ?oc=5)
+  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1hhOFNERUMzcTI1MV9NdVQxdUVfcVNvdVpCU2NqNkhHMjVKX0JFSmNJUXN4Zm1fZW5aZTBnb2lhelU2alZpQnVDRWFqNXNoRmlreG5MU1dkSmp4cktLU01JMG9WM25sblJ4NXpHaHNVUmtXWUZzckZidFFNMzEyaFFBMVF4QQ?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 197,
+ "ai_calls": 201,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -285,6 +285,11 @@
    "conf": 85,
    "reason": "Commercial vessel attacked in Middle East conflict corridor off Oman",
    "title": "UAE-flagged vessel attacked off Oman, two Indian seafarers missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Analysis and commentary on the ongoing Ukraine war.",
+   "title": "The Next Phase of the Ukraine War"
   }
  ],
  "items": [
@@ -1736,6 +1741,20 @@
    "story": "gabe-newell-leviathan-superyacht",
    "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "royal-caribbean-meyer-turku-icon-8-9",
+   "title": "Royal Caribbean confirms Meyer Turku order for Icon 8 and 9",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "orwell-bridge-collision-arrests",
+   "title": "Police Arrest Two Drivers After Orwell Bridge Collision",
+   "us": false
   }
  ],
  "morning_sent": true,
