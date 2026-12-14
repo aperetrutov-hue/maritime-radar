@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 58,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -145,6 +145,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oman Missile Attack: 2 Indian Sailors Missing as Cargo Ship Goes Up in Flames"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three Turkish Freighters Hit by Drone Attacks in Black Sea"
   }
  ],
  "items": [
@@ -701,7 +706,9 @@
   "howe-police-department-resigns",
   "shedeur-sanders-browns-record",
   "houston-severe-storms-hail",
-  "derrick-henry-rushing-record"
+  "derrick-henry-rushing-record",
+  "carlin-tunnel-fire-nevada",
+  "escaped-tiger-captured-india"
  ],
  "yt_searches": 0
 }
