@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -14,6 +14,13 @@
    "time": "2026-12-14T05:20:24+00:00",
    "title": "Ferry crashes into pier at Bangkok’s Iconsiam mall, 5 S’poreans among 24 injured",
    "topic": "Ferry hits Iconsiam pier"
+  },
+  {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/us-coast-guard-confirms-plan-for-salvage-of-american-heritage/",
+   "story": "american-heritage-new-orleans",
+   "time": "2026-12-14T06:08:54+00:00",
+   "title": "US Coast Guard confirms plan for salvage of American Heritage",
+   "topic": "American Heritage salvage plan confirmed"
   }
  ],
  "blocked": [
@@ -402,6 +409,34 @@
    "score": 25,
    "story": "nz-navy-unmanned-surface-vessel",
    "title": "Royal New Zealand Navy experiments with long-range unmanned surface capability",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tanker-bike-collision",
+   "title": "Tanker drags bike for 1 km, kills two brothers in Rajasthan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "containership-stabilized-kenya",
+   "title": "Containership stabilized after listing off Kenya",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "american-heritage-new-orleans",
+   "title": "US Coast Guard confirms plan for salvage of American Heritage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maib-workboat-alarm-rule-grounding",
+   "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
    "us": false
   }
  ],

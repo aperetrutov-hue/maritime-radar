@@ -891,27 +891,27 @@
   "us": true
  },
  "american-heritage-new-orleans": {
-  "alerted": "2026-12-04T11:54:10+00:00",
+  "alerted": "2026-12-14T06:08:54+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T11:54:10+00:00",
+  "brk_at": "2026-12-14T06:08:54+00:00",
   "brk_score": 100,
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Coast Guard Orders On-Site Dismantling of American Heritage",
    "Coast Guard Approves Plan to Remove Sunken New Orleans Cruise Ship",
    "Coast Guard Plans to Cut American Heritage Into 14 Sections",
    "Coast Guard Finalizes American Heritage Wreck Removal Plan",
    "Here's what we know about the salvage plan for the American Heritage cruise ship in New Orleans",
-   "American Heritage Crash Moves to Federal Court"
+   "American Heritage Crash Moves to Federal Court",
+   "US Coast Guard confirms plan for salvage of American Heritage"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-14T02:07:24+00:00",
+  "last_seen": "2026-12-14T06:08:54+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/american-heritage-crash-moves-to-federal-court/",
-   "published": "2026-12-14T01:32:22+00:00",
-   "title": "American Heritage Crash Moves to Federal Court"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/us-coast-guard-confirms-plan-for-salvage-of-american-heritage/",
+   "published": "2026-12-14T06:06:42+00:00",
+   "title": "US Coast Guard confirms plan for salvage of American Heritage"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -925,6 +925,11 @@
    {
     "published": "2026-12-14T01:32:22+00:00",
     "source": "Cruise Industry News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-14T06:06:42+00:00",
+    "source": "Insurance Marine News",
     "trade": true
    }
   ],
@@ -8303,6 +8308,41 @@
   ],
   "title": "Containers wash ashore following containership sinking off Cuba",
   "topic": "Containers wash ashore off Cuba",
+  "us": false
+ },
+ "containership-stabilized-kenya": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T06:08:54+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-14T06:08:54+00:00",
+  "headlines": [
+   "Containership stabilized after listing off Kenya"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T06:08:54+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/containership-stabilized-after-listing-off-kenya/",
+   "published": "2026-12-14T06:08:08+00:00",
+   "title": "Containership stabilized after listing off Kenya"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/containership-stabilized-after-listing-off-kenya/",
+  "names": [],
+  "one_line": "A containership was successfully stabilized after listing off the coast of Kenya.",
+  "recent": [
+   {
+    "published": "2026-12-14T06:08:08+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Containership stabilized after listing off Kenya",
+  "topic": "Containership stabilized off Kenya",
   "us": false
  },
  "contra-costa-tanker-car-crash": {
@@ -19719,6 +19759,39 @@
   "topic": "Capsized boat rescue honor",
   "us": true
  },
+ "maib-workboat-alarm-rule-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T06:08:54+00:00",
+  "headlines": [
+   "MAIB calls for workboat alarm rule grounding while watchkeeper slept"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T06:08:54+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/maib-calls-for-workboat-alarm-rule-grounding-while-watchkeeper-slept/",
+   "published": "2026-12-14T06:05:34+00:00",
+   "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/maib-calls-for-workboat-alarm-rule-grounding-while-watchkeeper-slept/",
+  "names": [],
+  "one_line": "The MAIB called for new workboat alarm rules following a grounding incident where the watchkeeper slept.",
+  "recent": [
+   {
+    "published": "2026-12-14T06:05:34+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
+  "topic": "MAIB workboat alarm rule grounding",
+  "us": false
+ },
  "malcolm-wellmaker-ufc-335": {
   "alerted": null,
   "big_sent": false,
@@ -23013,19 +23086,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T03:05:11+00:00",
+  "brk_at": "2026-12-14T06:08:54+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-14T03:05:11+00:00",
   "headlines": [
    "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
-   "Rajasthan Horror: Drunk Tanker Driver Runs Over Brothers, Drags Bike For 1 Km"
+   "Rajasthan Horror: Drunk Tanker Driver Runs Over Brothers, Drags Bike For 1 Km",
+   "Tanker drags bike for 1 km, kills two brothers in Rajasthan"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T05:20:24+00:00",
+  "last_seen": "2026-12-14T06:08:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDlTR0tuYUJJNFRVbzlXdnZ5LXRORDNlOHZuVHE0NEhXem5ScnR5RW9MSUV6RThEQ3FOZ3lrWnNJdXlBYUZHSHFxWEtjYjFMUG1BMU5jMGtwT1gtdzgycUJqNmdKcm16SEU4Z0ZEcEEzM3g4M1A0TTd6WXlUWEk4VmJOellaUVJFTWJVVzNtQTFMWVBfWWZwRHZlcmdvdEVMaWJvZDk1Sy0xaXpjMFl6YmNXaWJrTDdqNElBS1lEUmZjNmsydF8wLUZRQ3ZhUdIB0wFBVV95cUxQcUwyNzFiMTg4S0xWUlBhNzMyU3plbUIxSVdfWUVoLUZGRm5zd1UyeTJUUnhkWExoaTVTcXdDQVhpOUlzTVotOUQ1YV90TFBXeTlqc1ZuRGJUdDNYdlNwaVA4RHByYTYtMERBM1dmTmFIOVZidnBnaWNBaXV5VG4td1NtdzFQSE5qZFJSMEprbS0yMlViZjU3TWVFb01HTjllbHp0WExTYmRTSDRIUTdLaWo3NkJHcDJ5S2lIWEVmLWRMSXJ4MXo3Q3VGU0R1OWpYVno4?oc=5",
-   "published": "2026-12-14T04:51:23+00:00",
-   "title": "Rajasthan Horror: Drunk Tanker Driver Runs Over Brothers, Drags Bike For 1 Km"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEl0T19oZURuaWtoNTlDM2ZZd3dkdnJVZm40TXh2SHMyQXNKSzhjbXBEaVp2ejFnaVRtZlZId3VKVnlFbGhsTUd4OGUxRUZlRU9sNjFBeUwxX1BnX1pOU0lsRHNjbnczYmZuWnM2cEdQTDhhTGJqY09ydUd4c1E5UmVodlFHZHh1VzJjVUp2TjBtRXllRV9DYlZ2a2prSmJYcEQtVQ?oc=5",
+   "published": "2026-12-14T05:02:34+00:00",
+   "title": "Tanker drags bike for 1 km, kills two brothers in Rajasthan"
   },
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMNIB4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMA?oc=5",
   "names": [],
@@ -23040,12 +23114,18 @@
     "published": "2026-12-14T04:51:23+00:00",
     "source": "Asianet Newsable",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T05:02:34+00:00",
+    "source": "Inshorts",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "India Today",
-   "Asianet Newsable"
+   "Asianet Newsable",
+   "Inshorts"
   ],
   "title": "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
   "topic": "Tanker bike collision Nagaur",
