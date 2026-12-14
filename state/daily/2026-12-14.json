@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 69,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -165,6 +165,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Hormuz clash of claims: Iran says five tankers struck mines, US says no ships were hit"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on tankers and energy infrastructure directly relate to ongoing geopolitical conflicts and maritime security threats.",
+   "title": "IEA: Attacks on tankers and energy infrastructure threaten oil supply recovery"
   }
  ],
  "items": [
@@ -782,6 +787,55 @@
    "score": 0,
    "story": "mickle-trafford-pedestrian-collision",
    "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "daesan-port-cruise-tourism",
+   "title": "Daesan Port Emerges as Gateway for West Coast Cruise Tourism",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "containership-ambition-grounding-western-scheldt",
+   "title": "Grounded container ship refloated in Western Scheldt following major salvage operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "strathmerton-crash-inquest",
+   "title": "Families Speak at Strathmerton Crash Inquest",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "ai-locate-british-shipwreck",
+   "title": "AI helps locate the likely wreck of a British ship that sank 109 years ago",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "seafarer-killed-mooring-indonesia",
+   "title": "Seafarer killed in mooring line accident in Indonesia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mol-wind-propulsion-bulk-carrier",
+   "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "livestock-carrier-incidents-safety",
+   "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare",
    "us": false
   }
  ],

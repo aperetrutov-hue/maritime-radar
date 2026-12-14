@@ -470,6 +470,41 @@
   "topic": "AI chatbot hiker rescues",
   "us": true
  },
+ "ai-locate-british-shipwreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T10:39:33+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "AI helps locate the likely wreck of a British ship that sank 109 years ago"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WWk9qY3BTbUx6aHhGbU1ZWVBNY0F4eUg2RVZFeUlsTjlMT2pHU2VLSmhaS3FqdjZIZ2JHUDJaUUd4aGpTVWFJMw?oc=5",
+   "published": "2026-12-14T10:31:00+00:00",
+   "title": "AI helps locate the likely wreck of a British ship that sank 109 years ago"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WWk9qY3BTbUx6aHhGbU1ZWVBNY0F4eUg2RVZFeUlsTjlMT2pHU2VLSmhaS3FqdjZIZ2JHUDJaUUd4aGpTVWFJMw?oc=5",
+  "names": [],
+  "one_line": "Artificial intelligence has helped locate the likely wreck of a British ship that sank 109 years ago.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:31:00+00:00",
+    "source": "NEWS.am TECH",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "NEWS.am TECH"
+  ],
+  "title": "AI helps locate the likely wreck of a British ship that sank 109 years ago",
+  "topic": "AI locates historic shipwreck",
+  "us": false
+ },
  "ai-platform-underwater-communication": {
   "alerted": null,
   "big_sent": false,
@@ -8243,16 +8278,18 @@
   "breaking": true,
   "brk_at": "2026-12-14T10:29:55+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-14T10:29:55+00:00",
   "headlines": [
-   "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated"
+   "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
+   "Grounded container ship refloated in Western Scheldt following major salvage operation"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T10:29:55+00:00",
+  "last_seen": "2026-12-14T10:39:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkZMQklIUlliWExwdDNzSjRlelZDUVVwRXRlRHFvT2E5ZS16QUxIYjNPLW5RUHIyVHQxQWhSb0Y5QURqbmNPMHhZZnR0VVpSNmV4blR1NDhMU1ZHV1l0MmhodWh0ZXozY21iZzFYWW5wc2w0allOd1AzRHBmMlVzNU5UdWZQLVBSLVZpTFpBaElXYUc3ZkpQQ3dqREYxaGJlSGpTYVNFTmFvZ2piZnJNNGd0di1KLTRJVldlVWNn?oc=5",
-   "published": "2026-12-14T05:55:20+00:00",
-   "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWs2dHg2VHlSNGwtd2RDY2lhWGRZRUZIejlxRGVOeVNEcXhmWnlqUnlRRnlOUmFSTllfRnhmQm9WbUhOVGl5NDJuaEZ0b3BOdzg0NlZrRjZ5SE95NWNEemQwdGxhWFB1U3hsZ3N3S3c0VG5WRzNtQjl4TkdiQ0liNENXTFh6b0pHS0FXeTlzb3M3cUxCMlR1Z2VCVkN5bTA0blNwUDl0b0txWEY0NzVN?oc=5",
+   "published": "2026-12-14T10:34:55+00:00",
+   "title": "Grounded container ship refloated in Western Scheldt following major salvage operation"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkZMQklIUlliWExwdDNzSjRlelZDUVVwRXRlRHFvT2E5ZS16QUxIYjNPLW5RUHIyVHQxQWhSb0Y5QURqbmNPMHhZZnR0VVpSNmV4blR1NDhMU1ZHV1l0MmhodWh0ZXozY21iZzFYWW5wc2w0allOd1AzRHBmMlVzNU5UdWZQLVBSLVZpTFpBaElXYUc3ZkpQQ3dqREYxaGJlSGpTYVNFTmFvZ2piZnJNNGd0di1KLTRJVldlVWNn?oc=5",
   "names": [
@@ -8264,11 +8301,17 @@
     "published": "2026-12-14T05:55:20+00:00",
     "source": "Data Portuaria",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T10:34:55+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "Data Portuaria"
+   "Data Portuaria",
+   "safety4sea"
   ],
   "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
   "topic": "Containership Ambition aground Western Scheldt",
@@ -9911,6 +9954,39 @@
   ],
   "title": "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
   "topic": "Ferry capsizes off Cyprus",
+  "us": false
+ },
+ "daesan-port-cruise-tourism": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "Daesan Port Emerges as Gateway for West Coast Cruise Tourism"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFYTDRnOHlSY2RIel83QXpsbzZCN25ndlhqMG0wMjRmUnpNd2hJaTltVThZNHpYdnR0Z1FGc1BOdVVtVXBrQW5wbEpRSGw1REhEeGRIeEFpUVpncnlfUHd3OHllMzgzTnVVbHBrZ0FIUFhYbS1HQnBnRERUSVNQVF81emV3Mkc0dmN4RzR1VjZUM04zdExJZng0ZmJnQ1Y2TnZKbg?oc=5",
+   "published": "2026-12-14T04:16:04+00:00",
+   "title": "Daesan Port Emerges as Gateway for West Coast Cruise Tourism"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFYTDRnOHlSY2RIel83QXpsbzZCN25ndlhqMG0wMjRmUnpNd2hJaTltVThZNHpYdnR0Z1FGc1BOdVVtVXBrQW5wbEpRSGw1REhEeGRIeEFpUVpncnlfUHd3OHllMzgzTnVVbHBrZ0FIUFhYbS1HQnBnRERUSVNQVF81emV3Mkc0dmN4RzR1VjZUM04zdExJZng0ZmJnQ1Y2TnZKbg?oc=5",
+  "names": [],
+  "one_line": "Daesan Port is developing as a new hub for West Coast cruise tourism.",
+  "recent": [
+   {
+    "published": "2026-12-14T04:16:04+00:00",
+    "source": "Seoul Economic Daily",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Seoul Economic Daily"
+  ],
+  "title": "Daesan Port Emerges as Gateway for West Coast Cruise Tourism",
+  "topic": "Daesan Port cruise tourism",
   "us": false
  },
  "dali-key-bridge": {
@@ -19269,6 +19345,39 @@
   "topic": "Solo plane crash",
   "us": true
  },
+ "livestock-carrier-incidents-safety": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "Livestock carrier incidents raise concerns over maritime safety and animal welfare"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb21JTDVlYlFXTXBIYW5KcU80dDZGVlFXdmc1V250a0hLejNGTWV3enRJZk5lVGl1eXRXQU9uSnhTQ19kZDVidVp1VVM3RGEtMEVtTm5fWGFRYmk3M1lDOGVIemNLTWJGQzc3cDFsWVdCQS1mWk1CSHJQa2l0ZTFtSXM4V2t1VVNGZUthUDdacTNoNG1jd3ExQnBVS1ZEZjFNZEhZVHA5MTZwQQ?oc=5",
+   "published": "2026-12-14T10:34:49+00:00",
+   "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb21JTDVlYlFXTXBIYW5KcU80dDZGVlFXdmc1V250a0hLejNGTWV3enRJZk5lVGl1eXRXQU9uSnhTQ19kZDVidVp1VVM3RGEtMEVtTm5fWGFRYmk3M1lDOGVIemNLTWJGQzc3cDFsWVdCQS1mWk1CSHJQa2l0ZTFtSXM4V2t1VVNGZUthUDdacTNoNG1jd3ExQnBVS1ZEZjFNZEhZVHA5MTZwQQ?oc=5",
+  "names": [],
+  "one_line": "Recent livestock carrier incidents have raised fresh concerns over maritime safety and animal welfare.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:34:49+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare",
+  "topic": "Livestock carrier safety concerns",
+  "us": false
+ },
  "local-whale-rescue-crew-returns": {
   "alerted": null,
   "big_sent": false,
@@ -22092,6 +22201,39 @@
   ],
   "title": "MOL names new wind-assisted LNG carrier",
   "topic": "Wind-assisted LNG carrier naming",
+  "us": false
+ },
+ "mol-wind-propulsion-bulk-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "MOL takes delivery of first bulk carrier combining two wind propulsion technologies"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJLUzBtS0NyUHZDbXlMeHZoclBZcWdGUlZpdUhnQ3RnOVFGS25YYlg5NlNxRmdVVFVBQVRVVTdoSlRoVWZRb1JRdFNtZlFTbDFBb01OZktTOFhsb2JELXlxTlZkVTZLWl9pWl9PNWpnWl9Pa3V4OVZMbERWMDVidUNQVHZEZmJJNHZITTY4X2lxTnNJY0JzLXBwV2ZYMDYtMnlBeXEyMkNZWnM?oc=5",
+   "published": "2026-12-14T10:34:01+00:00",
+   "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJLUzBtS0NyUHZDbXlMeHZoclBZcWdGUlZpdUhnQ3RnOVFGS25YYlg5NlNxRmdVVFVBQVRVVTdoSlRoVWZRb1JRdFNtZlFTbDFBb01OZktTOFhsb2JELXlxTlZkVTZLWl9pWl9PNWpnWl9Pa3V4OVZMbERWMDVidUNQVHZEZmJJNHZITTY4X2lxTnNJY0JzLXBwV2ZYMDYtMnlBeXEyMkNZWnM?oc=5",
+  "names": [],
+  "one_line": "MOL has taken delivery of its first bulk carrier combining two distinct wind propulsion technologies.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:34:01+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies",
+  "topic": "Wind propulsion bulk carrier delivery",
   "us": false
  },
  "montana-ancient-fish-age": {
@@ -30355,6 +30497,41 @@
   "topic": "Sea-Watch Mediterranean rescue operations",
   "us": false
  },
+ "seafarer-killed-mooring-indonesia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T10:39:33+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "Seafarer killed in mooring line accident in Indonesia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlBEejFDbnpoR3hRbzIzWWQzWmg0bU9kbmFRS0JXcXpKcFhLZnEtLWY5ZlFYUzRCN0htMFlWYlV2azJsYl9qNFd4OWNWOWJrZXE1NkVVRS05Y2w1RTVhSXFjcnIzMXZmOS0xOC1heXpub0FnYWRtS1YyTFVLejhLVEtpWQ?oc=5",
+   "published": "2026-12-14T10:34:53+00:00",
+   "title": "Seafarer killed in mooring line accident in Indonesia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlBEejFDbnpoR3hRbzIzWWQzWmg0bU9kbmFRS0JXcXpKcFhLZnEtLWY5ZlFYUzRCN0htMFlWYlV2azJsYl9qNFd4OWNWOWJrZXE1NkVVRS05Y2w1RTVhSXFjcnIzMXZmOS0xOC1heXpub0FnYWRtS1YyTFVLejhLVEtpWQ?oc=5",
+  "names": [],
+  "one_line": "A seafarer was killed in a mooring line accident in Indonesia.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:34:53+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Seafarer killed in mooring line accident in Indonesia",
+  "topic": "Seafarer killed in mooring accident",
+  "us": false
+ },
  "seafarer-routine-work-injuries": {
   "alerted": null,
   "big_sent": false,
@@ -32942,6 +33119,39 @@
   "title": "Inside stranded sailor's desperate bid for survival",
   "topic": "Sailor drifts at sea for two days",
   "us": true
+ },
+ "strathmerton-crash-inquest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:39:33+00:00",
+  "headlines": [
+   "Families Speak at Strathmerton Crash Inquest"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:39:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TSFg3OU9OTzVvelZieFVDY0szWExraEF6a0kxRUhwNDZoVmRuNnB3UVJUZ3Zad29KSE0xeVZaQ2NqVW8wcUllSkdRSk0wVVdlWFA5VENySUxfajA1anhyRUk0V3lOTjgwVERxaWFQWnVnVFZL?oc=5",
+   "published": "2026-12-14T10:31:08+00:00",
+   "title": "Families Speak at Strathmerton Crash Inquest"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TSFg3OU9OTzVvelZieFVDY0szWExraEF6a0kxRUhwNDZoVmRuNnB3UVJUZ3Zad29KSE0xeVZaQ2NqVW8wcUllSkdRSk0wVVdlWFA5VENySUxfajA1anhyRUk0V3lOTjgwVERxaWFQWnVnVFZL?oc=5",
+  "names": [],
+  "one_line": "Families spoke at the inquest regarding a fatal crash in Strathmerton.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:31:08+00:00",
+    "source": "Oz Arab Media",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Oz Arab Media"
+  ],
+  "title": "Families Speak at Strathmerton Crash Inquest",
+  "topic": "Strathmerton crash inquest",
+  "us": false
  },
  "structure-fire-highway-67": {
   "alerted": null,
