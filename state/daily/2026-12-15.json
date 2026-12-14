@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -113,6 +113,62 @@
    "story": "giles-county-house-fire",
    "title": "1 person found dead after house fire in Giles County",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cruise-line-vape-ban",
+   "title": "Cruise Line Issues Fleetwide Vape Ban Effective Immediately",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Watch Titanic original artifacts unveiled for new Biltmore Estate exhibit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "stena-immaculate-imo-bravery-honor",
+   "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "tanker-incident-destroys-shops-vehicles",
+   "title": "Trouble as tanker incident leaves 1 dead, destroys 40 shops and 30 vehicles",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pascagoula-chevron-refinery-fire",
+   "title": "‘No danger to the community’ after flames observed shooting out of Chevron refinery in Pascagoula",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nevada-man-dies-powered-parachute-crash",
+   "title": "Nevada Man, 30, Dies in Powered Parachute Crash Near Grove City, Second Victim Hospitalized",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "gulfport-pass-road-lane-closure-ends",
+   "title": "Lane closure on Pass Road in Gulfport ends",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "filion-ai-detects-vessel-failures",
+   "title": "Filion \"AI Detects Vessel Failures Before They Happen\"",
+   "us": false
   }
  ],
  "morning_sent": false,
