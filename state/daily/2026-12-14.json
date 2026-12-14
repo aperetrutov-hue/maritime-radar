@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 76,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -170,6 +170,11 @@
    "conf": 90,
    "reason": "Attacks on tankers and energy infrastructure directly relate to ongoing geopolitical conflicts and maritime security threats.",
    "title": "IEA: Attacks on tankers and energy infrastructure threaten oil supply recovery"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oman: 3 Indian Sailors Injured, 2 Missing After Missile Hits Cargo Ship Near Khasab"
   }
  ],
  "items": [
