@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 51,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -125,6 +125,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oman: 3 Indian sailors injured, 2 missing in missile attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Indians missing, 3 hurt after missile hits ship off Oman"
   }
  ],
  "items": [
@@ -613,16 +618,23 @@
   },
   {
    "breaking": false,
-   "score": 38,
+   "score": 35,
    "story": "matsya-6000-deep-sea-trials",
    "title": "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres",
    "us": false
   },
   {
    "breaking": true,
-   "score": 62,
-   "story": "giant-containership-grounding-netherlands",
+   "score": 65,
+   "story": "dutch-containership-sandbank-grounding",
    "title": "Giant container ship refloated after running aground on sandbank",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ostheim-titanic-revival-dance",
+   "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening",
    "us": false
   }
  ],

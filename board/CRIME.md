@@ -1,17 +1,11 @@
-# News board — Mon 14 Dec 11:17 Vilnius
+# News board — Mon 14 Dec 11:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CRIME
-- **94** 🇺🇸 🎥 📨 sent **Howe police department resigns over bodycam** — The entire police force in Howe, Oklahoma, resigned after viral bodycam footage showed an officer pepper-spraying and tasering a 70-year-old woman during a traffic stop.
-  - Angle: Entire Oklahoma Police Department Resigns After Bodycam Shows Officer Tasing 70-Year-Old Woman · Show: shocking bodycam video · Next: Official police department restructuring updates
-  - 10 outlets · first report 22 h ago · YT best: NBC News 137K in 8.7h · [news](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbnhMR18xR01XWlZnRkJXZ0twblFzOW9vcUlZSTllUEFhdHBiY3N0dm5iQlU2aTF2T0dQNE10MWUwVHhoWmN0aWFPMXptOC10d28zYzZCaHlwQlFWb3lsQ2lobGJiVTF4SUZacEo3cFdHbkJ2QUI4RkRRVERheDlwVTFEN2tPN2tLbDdtQW1UOHlQZWdIRXkzVDBfQ1ZOSmFFZzRiZDlDbEFBTFBqbXg5Qi1INEgwRWlhVkVZejhiN3h0SEZpX09acEd6aE45Zjl3VEVtMkFSQlhCLWR5QmRoVGJWbU44c0ROVkFaakcweTR5U0pfai1CS2pmQl9nTkpDeXhZd1RiTHFoTmVKY3ZSWGZUU052Z1BETDkxTl9qOTBXUmVoZ25lQ293cTRuaTNvNXN0MDBKRzVkT2ZSVVhKM1ByR09wT3lnYkZFWE96RXJ2UdIB1wJBVV95cUxPdnVJZUQyWGM1ZkZndzRkU0xNQkRMd3dWVEQ0RE9tQVdBc2RvUWtabVR1ZjR3cnUzbngxTmJ3eXRfc18zWFNudU9qeUNkaXJTQm95aHRDOGJGb09sendPa0IxRnVyS1ZObzlkRWJzX3c4MjdyNFN3LXZmOUw5Z1VxNkRtazZoZHVrNHVCTXhiSzRSc3VoLVVqOTFfNUlrNXBJMGNlNF9MN3lWNVBOUU53OTdNeVAxdUJGRlJlZ25KWi1tRDI2eUVXVGpTMFhGVkVmc1VaQmtORElJVURaQURoZ2ZMRmtFUTdvU1FtLXZHZENqalBRbDdpYkxGNVByZ0xCclVpUUVpVHVaRnBqX004dEI5enF2OGwxclVwcDF4OHN5MGgyTnNMM01QLTRxMlhTVVJ2eDRDdks1ZGpvZzBtUXhFeVh1eWRUbDRtU0Y3eEVUZFQ4UHdj?oc=5)
-- **66** 🇺🇸 📹 **Father and child train murder-suicide** — A father and child were killed by a train in a suspected murder-suicide, according to local police investigating the scene.
-  - Angle: Father and Child Killed by Train in Suspected Murder-Suicide, Police Say · Show: aerial scene footage · Next: Police department press conference
-  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0hyZkpxNjE3WklkQlgxUEVVTDZPZUxkM3dVbHBocEFoLThSaDhIRWlnNURndXp4Tm9MSnB5cFNJaWVTcXBaUjN5LXRpa29nWVF1OVAxOUNWQ24yQlg4dUlZRzhIU0VPb1lmcW41UFQzSFRhbkpDUkVnU185Qnc3azRmWmVXZ3RKUVhnSDRaNGJmYVdBOTRZY2VnLVRvTlpGQVJvaHFLRWZRR2RHNV8yQ20weG8zZk5XN0w3RzRZSGtSeE9vRTdZdG42OA?oc=5)
+- **78** 🇺🇸 📹 **Jacky Liang subway murder** — Public scrutiny intensifies following the fatal NYC subway attack on Jacky Liang as thousands rally for justice.
+  - Angle: NYC Subway Slaying Fallout Grows as Suspect's Background Comes to Light · Show: photos and court documents · Next: Court arraignment
+  - 0 outlets · first report 39 h ago · YT best: Paper Has Teeth 417K in 8.4h · [news](https://youtu.be/T2G9URqgweA)
 - **48** **San Francisco hostage standoff** — A 73-year-old New Zealand teacher and another victim were killed during a violent hostage standoff and house fire in San Francisco's Haight-Ashbury neighborhood.
   - Angle: - · Show: -
-  - 5 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1NTZUVrM1NIVmRDUzZhZ3F6SlZMbnFmbnRQSFBZZTN1emJfN1V1NmlLNWJFZFVLUVlVZUljT3p2enFqcGlHSmFlX0hRNWdwQlU1YmRJaWFQaV9DSzRCU1ROWjZwRTB5LTRsSlRZUUdiWWhGREVnT1VWd2dOa3h4d21PcEZUdUFZN0ZuUERUQUROZDdaTlZlT0dQWHZLUQ?oc=5)
-- **46** **Kogi abducted students manhunt** — The Nigerian police deployed an AIG to Kogi State and escalated a tactical manhunt to rescue 13 abducted Ogga students.
-  - Angle: IGP Deploys AIG to Kogi and Intensifies Tactical Manhunt for Abducted Ogga Students · Show: police deployment photos · Next: Rescue operation progress report
-  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFF1U3d3dXhYVGt3cHNMeU9sLTZ3UDM0Z1N2X2NxNjl2RVByazJUSi1kTEVvZ0twM2tETElBNDY0MG9STXdQaXBMWnpMdVpHX1kyME1mNGRRekZhSkRLdVhwc0VCUUEwSzF3WmFLQU5NMlFCU2dHWHA4Nnp0TFE1UkYwekNkcnpZUGFEenpqTVhKMDRsMUIzbGowMmk4QlFpajVxby1xX1l3SmVmcEZQSU80cWpDN3hJ?oc=5)
+  - 5 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1NTZUVrM1NIVmRDUzZhZ3F6SlZMbnFmbnRQSFBZZTN1emJfN1V1NmlLNWJFZFVLUVlVZUljT3p2enFqcGlHSmFlX0hRNWdwQlU1YmRJaWFQaV9DSzRCU1ROWjZwRTB5LTRsSlRZUUdiWWhGREVnT1VWd2dOa3h4d21PcEZUdUFZN0ZuUERUQUROZDdaTlZlT0dQWHZLUQ?oc=5)

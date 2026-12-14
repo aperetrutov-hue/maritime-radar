@@ -11318,6 +11318,41 @@
   "topic": "Dunedin cruise ship visits",
   "us": false
  },
+ "dutch-containership-sandbank-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T09:25:06+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-14T09:25:06+00:00",
+  "headlines": [
+   "Giant container ship refloated after running aground on sandbank"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T09:25:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
+   "published": "2026-12-14T09:14:41+00:00",
+   "title": "Giant container ship refloated after running aground on sandbank"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
+  "names": [],
+  "one_line": "A giant container ship has been refloated after running aground on a sandbank in Dutch waters.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:14:41+00:00",
+    "source": "DutchNews.nl",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "DutchNews.nl"
+  ],
+  "title": "Giant container ship refloated after running aground on sandbank",
+  "topic": "Container ship refloated sandbank",
+  "us": false
+ },
  "eagle-peak-hiker-death": {
   "alerted": null,
   "big_sent": false,
@@ -12236,7 +12271,7 @@
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 68.7,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 69784
+    "views": 69796
    }
   ]
  },
@@ -20465,12 +20500,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-14T09:17:08+00:00",
+  "first_seen": "2026-12-14T09:25:06+00:00",
   "headlines": [
    "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T09:17:08+00:00",
+  "last_seen": "2026-12-14T09:25:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXN2X25UNWEteWF0alZSMktRcHpMQ1pZVWlVR1lDZG1kWHdlNDc0cXo0a3VwNDNfbkYtOTRPZzA5M0ZnODlyTFlIcnZOZk00Vzgza05BMURSYnFWMFpDSnBvaFk1MHA5UkpBeFJTOTNWQU9VSDBTMExwRC1iX1dEX0paVGJkY1FmRXZOX3VZb3dRMTc1LUxhbk5NTXJnSnZrNVd4elZIaw?oc=5",
    "published": "2026-12-14T08:54:30+00:00",
@@ -20480,7 +20515,7 @@
   "names": [
    "Matsya 6000"
   ],
-  "one_line": "India's indigenous deep-ocean exploration submersible Matsya 6000 completed uncrewed sea trials at a depth of 503 meters.",
+  "one_line": "India's deep-sea exploration submersible Matsya 6000 successfully completed uncrewed sea trials at a depth of 503 meters.",
   "recent": [
    {
     "published": "2026-12-14T08:54:30+00:00",
@@ -20488,7 +20523,7 @@
     "trade": false
    }
   ],
-  "score": 38,
+  "score": 35,
   "sources": [
    "News On AIR"
   ],
@@ -24977,9 +25012,9 @@
     "hours": 45,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 24.5,
+    "ratio": 24.6,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 24933
+    "views": 25005
    }
   ]
  },
@@ -25819,6 +25854,39 @@
   "title": "OSHA investigates Down East wreathmaker after three workers die of respiratory illnesses",
   "topic": "OSHA workplace illness investigation",
   "us": true
+ },
+ "ostheim-titanic-revival-dance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T09:25:06+00:00",
+  "headlines": [
+   "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T09:25:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWNfVTktMDdTNTg1Mzk1a3ZobzZJYjNEYkFHNTFzcmtBaW1nelViTVlDTmNwMDhsRmh1Yi1PTDJZYjBDa2dvbklDUHp5MHNCWWl6RkptV2wwalUtdW0wWDAwNnpmdnI4NXhBaVJRMHIzMDZEc3lqSzdBTHdtcTFzbWFXV3V4Nkt3c0tWNVRaR3V1MGhmTHRmUTkydGNKT0sydjdIa09yWTVndw?oc=5",
+   "published": "2026-12-13T23:03:33+00:00",
+   "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWNfVTktMDdTNTg1Mzk1a3ZobzZJYjNEYkFHNTFzcmtBaW1nelViTVlDTmNwMDhsRmh1Yi1PTDJZYjBDa2dvbklDUHp5MHNCWWl6RkptV2wwalUtdW0wWDAwNnpmdnI4NXhBaVJRMHIzMDZEc3lqSzdBTHdtcTFzbWFXV3V4Nkt3c0tWNVRaR3V1MGhmTHRmUTkydGNKT0sydjdIa09yWTVndw?oc=5",
+  "names": [],
+  "one_line": "A vinyl dance party called Titanic Revival was held in Ostheim.",
+  "recent": [
+   {
+    "published": "2026-12-13T23:03:33+00:00",
+    "source": "Foro3D",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Foro3D"
+  ],
+  "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening",
+  "topic": "Ostheim dance evening",
+  "us": false
  },
  "otago-cruise-season-revenue": {
   "alerted": null,
@@ -32144,7 +32212,7 @@
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 4.3,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 150501
+    "views": 150533
    }
   ]
  },
@@ -36790,7 +36858,7 @@
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.6,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 51842
+    "views": 51891
    }
   ]
  },
@@ -36823,7 +36891,7 @@
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 90818
+    "views": 90857
    }
   ]
  },
@@ -38910,7 +38978,7 @@
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 78524
+    "views": 78533
    },
    {
     "channel": "Unreal Zone",
@@ -38919,7 +38987,7 @@
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 42291
+    "views": 42295
    }
   ]
  },
@@ -38950,11 +39018,11 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 74897
+    "views": 75430
    },
    {
     "channel": "Unreal Zone",
-    "hours": 234,
+    "hours": 235,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
@@ -38990,7 +39058,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 5.1,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 59119
+    "views": 59192
    }
   ]
  },
