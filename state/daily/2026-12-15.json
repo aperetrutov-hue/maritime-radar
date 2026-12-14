@@ -1,11 +1,16 @@
 {
- "ai_calls": 12,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Spanish naval shipbuilder unveils new air and missile defence frigate variant with 64 vertical launch cells"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock"
   }
  ],
  "items": [
@@ -169,6 +174,34 @@
    "story": "filion-ai-detects-vessel-failures",
    "title": "Filion \"AI Detects Vessel Failures Before They Happen\"",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "american-heritage-new-orleans",
+   "title": "Coast Guard announces plan to remove American Heritage from New Orleans riverfront",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pembroke-house-fire",
+   "title": "One dead in Pembroke house fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "New exhibit showing artifacts from the Titanic opens soon at Biltmore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-flight-5342-briefing",
+   "title": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations",
+   "us": true
   }
  ],
  "morning_sent": false,
