@@ -2453,6 +2453,33 @@
   "topic": "British Columbia dog sanctuary fire",
   "us": false
  },
+ "beech-island-motorcycle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T07:35:51+00:00",
+  "headlines": [
+   "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T07:35:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFtZjlfcFh5WjdXR1VCOUltRmVrSVhSeFI4QzByc19lemNESnBmSVhpOVNUQUlHT3pQRHlTM181MS1rOFNjaEJGVHhoZlFoc3M0akRadzBodVd3dDJQUHhMWG83MzNBcl9zZmpfQ0dWT0l5WjBBWmstbzJlaGVEdmNOak5OUEdkRzJoSjVsQ2VkbUNQZU9fbkNBNWVwaVBhR3I5eURjMDc3dGd0Mm1hazRYcTc1M2trc1Rya1J5OGd6N1VaVC1rMm1aU3QzTWs?oc=5",
+   "published": "2026-12-13T11:25:37+00:00",
+   "title": "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFtZjlfcFh5WjdXR1VCOUltRmVrSVhSeFI4QzByc19lemNESnBmSVhpOVNUQUlHT3pQRHlTM181MS1rOFNjaEJGVHhoZlFoc3M0akRadzBodVd3dDJQUHhMWG83MzNBcl9zZmpfQ0dWT0l5WjBBWmstbzJlaGVEdmNOak5OUEdkRzJoSjVsQ2VkbUNQZU9fbkNBNWVwaVBhR3I5eURjMDc3dGd0Mm1hazRYcTc1M2trc1Rya1J5OGd6N1VaVC1rMm1aU3QzTWs?oc=5",
+  "names": [],
+  "one_line": "A 19-year-old man died after his motorcycle collided with an SUV in Beech Island.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says",
+  "topic": "Beech Island motorcycle crash",
+  "us": true
+ },
  "bees-ferry-falconer": {
   "alerted": null,
   "big_sent": false,
@@ -6903,40 +6930,6 @@
   ],
   "title": "Chinese yard launches self-propelled rocket recovery vessel",
   "topic": "Chinese rocket recovery vessel launch",
-  "us": false
- },
- "chinese-yard-construction-two-dsvs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-07T07:26:59+00:00",
-  "headlines": [
-   "Chinese yard starts construction of two DSVs for local owner"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T07:26:59+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/dive-support/weihai-diving-support-vessel-construction",
-   "published": "2026-12-07T06:45:28+00:00",
-   "title": "Chinese yard starts construction of two DSVs for local owner"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/dive-support/weihai-diving-support-vessel-construction",
-  "names": [],
-  "one_line": "A Chinese shipyard has started construction on two new diving support vessels for a local owner.",
-  "recent": [
-   {
-    "published": "2026-12-07T06:45:28+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Chinese yard starts construction of two DSVs for local owner",
-  "topic": "Chinese yard builds DSVs",
   "us": false
  },
  "chinese-yard-ethane-ethylene-carrier": {
@@ -17483,42 +17476,6 @@
   "topic": "Journey drummer sudden death",
   "us": true
  },
- "junzheng-shipping-stainless-steel-chemical-tanker": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-07T07:26:59+00:00",
-  "headlines": [
-   "China's Junzheng Shipping welcomes new 25,900DWT stainless steel chemical tanker to fleet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T07:26:59+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/wuchang-delivers-sc-jadeite-tanker",
-   "published": "2026-12-07T06:59:47+00:00",
-   "title": "China's Junzheng Shipping welcomes new 25,900DWT stainless steel chemical tanker to fleet"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/wuchang-delivers-sc-jadeite-tanker",
-  "names": [
-   "SC Jadeite"
-  ],
-  "one_line": "Junzheng Shipping welcomed a new 25,900DWT stainless steel chemical tanker to its fleet.",
-  "recent": [
-   {
-    "published": "2026-12-07T06:59:47+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "China's Junzheng Shipping welcomes new 25,900DWT stainless steel chemical tanker to fleet",
-  "topic": "New chemical tanker delivery",
-  "us": false
- },
  "kabul-futsal-players-traffic-accident": {
   "alerted": null,
   "big_sent": false,
@@ -17737,6 +17694,39 @@
   ],
   "title": "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar",
   "topic": "Karachi water tanker crash",
+  "us": false
+ },
+ "karnataka-goods-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T07:35:51+00:00",
+  "headlines": [
+   "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T07:35:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0NQSE5Pc2RsZ1diTFZuaTlweFdvMVdVQXhYdUMwT1ptU1lMWnQzRkZyZEswT3JLU3F6ZUF2RndnWjRCSjNHSEVwbXB0VzVfSUVYa21qWVVkcmpNZUhZbnZiS3Y0WFRHamNGdHNIbHpuZHBMak9CRktVdlFHNkV2T3puVnpRODdRNVVzZEFtcWdKbFNYd0hCa1pNaVpfS1FoaWVPVE5aY3RXclRzSVNYTUpTUTV3UVM3SGE1Wm1zQnZzaFF5VnNBSHF2Zzd3QTNP0gHeAUFVX3lxTE90amdKRU1YUWJjNjBEQ245YWtHUllxRFVqUXkydjVfY01DeU5ueDc4QnFONFZib3lGTFFyeFhHZnpRTlhUWDJjT1VqdUlqRF95YUR2WlFsRkhYU3lqUEVOQVdCcVFYeEFFaUZaNmd6aFRoZjBzLW13ZU5BU3NHeHV0cmdQTjgySDh6ZEpVVG5ITFhlRmo0LWdRbGRVLUtQMm05MTlwVmJHZW1kM1Z4Wkw1eWQwR0dwTVFkT3o4NDJGQmYtWDlQanFRbXcwSjRZanFtc2htUi01ajlxV0hlZw?oc=5",
+   "published": "2026-12-14T07:23:08+00:00",
+   "title": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0NQSE5Pc2RsZ1diTFZuaTlweFdvMVdVQXhYdUMwT1ptU1lMWnQzRkZyZEswT3JLU3F6ZUF2RndnWjRCSjNHSEVwbXB0VzVfSUVYa21qWVVkcmpNZUhZbnZiS3Y0WFRHamNGdHNIbHpuZHBMak9CRktVdlFHNkV2T3puVnpRODdRNVVzZEFtcWdKbFNYd0hCa1pNaVpfS1FoaWVPVE5aY3RXclRzSVNYTUpTUTV3UVM3SGE1Wm1zQnZzaFF5VnNBSHF2Zzd3QTNP0gHeAUFVX3lxTE90amdKRU1YUWJjNjBEQ245YWtHUllxRFVqUXkydjVfY01DeU5ueDc4QnFONFZib3lGTFFyeFhHZnpRTlhUWDJjT1VqdUlqRF95YUR2WlFsRkhYU3lqUEVOQVdCcVFYeEFFaUZaNmd6aFRoZjBzLW13ZU5BU3NHeHV0cmdQTjgySDh6ZEpVVG5ITFhlRmo0LWdRbGRVLUtQMm05MTlwVmJHZW1kM1Z4Wkw1eWQwR0dwTVFkT3o4NDJGQmYtWDlQanFRbXcwSjRZanFtc2htUi01ajlxV0hlZw?oc=5",
+  "names": [],
+  "one_line": "Eight people were killed and 22 injured when a goods vehicle collided with a truck in Karnataka.",
+  "recent": [
+   {
+    "published": "2026-12-14T07:23:08+00:00",
+    "source": "The New Indian Express",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The New Indian Express"
+  ],
+  "title": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka",
+  "topic": "Goods vehicle collision in Karnataka",
   "us": false
  },
  "katt-williams-tour-mobile": {
@@ -23018,24 +23008,24 @@
   "alerted": "2026-12-12T04:13:39+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T11:09:21+00:00",
+  "brk_at": "2026-12-14T07:35:51+00:00",
   "brk_score": 80,
   "eff": 80,
   "first_seen": "2026-12-12T03:54:28+00:00",
   "headlines": [
-   "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
    "PCG safely evacuates 345 passengers from grounded vessel in Leyte",
    "Shipping firm issues statement on vessel grounding",
    "345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated",
    "345 passengers evacuated from grounded vessel in Leyte",
-   "Philippine shipping regulator orders ferry operator Cokaliong to explain grounding off Leyte"
+   "Philippine shipping regulator orders ferry operator Cokaliong to explain grounding off Leyte",
+   "345-passengers-safely-evacuated-after-ferry-runs-aground-off-leyte-pcg"
   ],
   "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-14T00:30:38+00:00",
+  "last_seen": "2026-12-14T07:35:51+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/cokaliong-ferry-grounding-leyte",
-   "published": "2026-12-14T00:00:00+00:00",
-   "title": "Philippine shipping regulator orders ferry operator Cokaliong to explain grounding off Leyte"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUJVN0kxVXBvS1NRNDJvYlNOZ1JJb29CT3NVZE43ejlEOERldWlSbzNwbV8tVWxOVFRkSV82clFnb2p2cDdFUks1dTBDX2F1MW9sbVVodnFyLUFWbmp6STVfV0Y1QjBrdS1vV2FsMTRjZEVQOGZQM1FBWVNFaGZzSFhmNjlaNzVXMElfaFRQYTh4Z29yZUdUaVZyaUhHdENv?oc=5",
+   "published": "2026-12-14T06:32:50+00:00",
+   "title": "345-passengers-safely-evacuated-after-ferry-runs-aground-off-leyte-pcg"
   },
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSNE5QR01wYUgtT0xwV3hRNl9KSFUzVkRfM2lPemVpMjl6M3ZjUEEtUnRoWjFYYmdJcktlMDNYam1ndmhLakFvejNVc0dJODJxYkxvblZsQUoyVEhCaGYtMmduaml2M0EwamhMT05NemN0YWFMaHZjRjhGYw?oc=5",
   "names": [
@@ -23050,6 +23040,11 @@
     "published": "2026-12-14T00:00:00+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T06:32:50+00:00",
+    "source": "DZRH News",
+    "trade": false
    }
   ],
   "score": 80,
@@ -33543,42 +33538,6 @@
   ],
   "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf",
   "topic": "Coast Guard human trafficking rescue",
-  "us": false
- },
- "telangana-bus-overturns-medchal": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T07:26:59+00:00",
-  "brk_score": 10,
-  "eff": -55,
-  "first_seen": "2026-12-07T07:26:59+00:00",
-  "headlines": [
-   "Telangana: One killed, 30 injured as bus overturns in Medchal district"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T07:26:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRVFBWkVzdUQzSFZmdW9LUzM0bVdrRzUtV1RSNFpSQWQ2RTFPV25KMS12ZkRpbjdlQjUyeTdZS1Izak10Sm1GNVREQTlNNExDNE5sWkFDTUVWTDFncUc5cGJ4aVh0RnJQbGVnalFlaE94aHJGYk1RVE4wQnNDVFhOc0FmcUFLX0Yzb0pBaUVhNy1SdUNtZDhzWXNpSDNiMEJnLXVVM0xDUU8wTk5TekJmMzZBZGxqV2FldnZqUXZCc0xMaHU5RTh2bXlrcmljZDDSAdQBQVVfeXFMUEIxM3JOZWhYQ2Frd09KZ256Wmp0ai1qLVhId1VhQ0pscVJWdVI4NXRmRWg0c2gwcUdlNUhfWXRVWUFTblBMMTVSVng4cVZvVmxZaEZCNTItUU1WV2ZuMEhfSTMzaEY0QlJNbHFPQkZZS0NuTkpfUnNMZTVudGxNNG1BcFYtRDJUTDc0YW1NRWd2eE5xWUROVE1fZUJyaDZtb2FrYnFWbXlYbHlzaFlOdjFZckJVeWQ1TmpUY21uN2JhXy1tMDRuMVJTaENmOVIzb1FuVWY?oc=5",
-   "published": "2026-12-07T04:28:21+00:00",
-   "title": "Telangana: One killed, 30 injured as bus overturns in Medchal district"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRVFBWkVzdUQzSFZmdW9LUzM0bVdrRzUtV1RSNFpSQWQ2RTFPV25KMS12ZkRpbjdlQjUyeTdZS1Izak10Sm1GNVREQTlNNExDNE5sWkFDTUVWTDFncUc5cGJ4aVh0RnJQbGVnalFlaE94aHJGYk1RVE4wQnNDVFhOc0FmcUFLX0Yzb0pBaUVhNy1SdUNtZDhzWXNpSDNiMEJnLXVVM0xDUU8wTk5TekJmMzZBZGxqV2FldnZqUXZCc0xMaHU5RTh2bXlrcmljZDDSAdQBQVVfeXFMUEIxM3JOZWhYQ2Frd09KZ256Wmp0ai1qLVhId1VhQ0pscVJWdVI4NXRmRWg0c2gwcUdlNUhfWXRVWUFTblBMMTVSVng4cVZvVmxZaEZCNTItUU1WV2ZuMEhfSTMzaEY0QlJNbHFPQkZZS0NuTkpfUnNMZTVudGxNNG1BcFYtRDJUTDc0YW1NRWd2eE5xWUROVE1fZUJyaDZtb2FrYnFWbXlYbHlzaFlOdjFZckJVeWQ1TmpUY21uN2JhXy1tMDRuMVJTaENmOVIzb1FuVWY?oc=5",
-  "names": [],
-  "one_line": "One person was killed and thirty injured when a bus overturned in the Medchal district of Telangana.",
-  "recent": [
-   {
-    "published": "2026-12-07T04:28:21+00:00",
-    "source": "India TV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "India TV News"
-  ],
-  "title": "Telangana: One killed, 30 injured as bus overturns in Medchal district",
-  "topic": "Bus overturns in Medchal district",
   "us": false
  },
  "temecula-helicopter-crash": {
