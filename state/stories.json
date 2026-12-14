@@ -2065,34 +2065,6 @@
   "topic": "Great white shark sighting",
   "us": true
  },
- "baa-indonesia-earthquake": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "5.3-magnitude quake hits 71 km NW of Baa, Indonesia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnI4bUoxbU1tblZuVlhDUm13VmVqUy1ZdzNvSTk5N3dSa3pqVGtZdGNvMmFfUV83VzdGQ0M2Nk5LV1RfNmNleU1tTll6ekRaYnU2NDBab3ZzbFAxOG9nSGYyc3dZaDB0OHZaamdGRWVCQWdTejdWNm1FdWRVTl9YYU5RMHE0RDhoUUxpMA?oc=5",
-   "published": "2026-12-06T20:46:00+00:00",
-   "title": "5.3-magnitude quake hits 71 km NW of Baa, Indonesia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnI4bUoxbU1tblZuVlhDUm13VmVqUy1ZdzNvSTk5N3dSa3pqVGtZdGNvMmFfUV83VzdGQ0M2Nk5LV1RfNmNleU1tTll6ekRaYnU2NDBab3ZzbFAxOG9nSGYyc3dZaDB0OHZaamdGRWVCQWdTejdWNm1FdWRVTl9YYU5RMHE0RDhoUUxpMA?oc=5",
-  "names": [],
-  "one_line": "A 5.3-magnitude earthquake struck northwest of Baa, Indonesia.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Apa.az"
-  ],
-  "title": "5.3-magnitude quake hits 71 km NW of Baa, Indonesia",
-  "topic": "Earthquake hits near Baa Indonesia",
-  "us": false
- },
  "bahawalpur-salesman-death": {
   "alerted": null,
   "big_sent": false,
@@ -2231,6 +2203,41 @@
   ],
   "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
   "topic": "MAIB report on cargo loss",
+  "us": false
+ },
+ "bangkok-ferry-crash-malaysians": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T13:14:36+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-14T13:14:36+00:00",
+  "headlines": [
+   "Two Malaysians escape with minor injuries in Bangkok ferry crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T13:14:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXJJMk5uV0w0d2ZmMHQ3N0NtUklFMVBWRU80djBoZ293dzBCZ3JoTGRmLXpza1BubWtfMXNyZXF0Uko0WnZIRWRhd09oRGlabGxva2lSRkROOVFjWURzdnpocjVNZk55aDd4bDZYM1N4QzlRRmRUdmVzWEVVSDFmWUp5NEhRVmI0bW1VLWs4TVl6TGhnNjhSTEZyOTdNMlhMM2xoaTFfNF9RZVlHSkNEWThhMV9qSFU?oc=5",
+   "published": "2026-12-14T12:56:07+00:00",
+   "title": "Two Malaysians escape with minor injuries in Bangkok ferry crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXJJMk5uV0w0d2ZmMHQ3N0NtUklFMVBWRU80djBoZ293dzBCZ3JoTGRmLXpza1BubWtfMXNyZXF0Uko0WnZIRWRhd09oRGlabGxva2lSRkROOVFjWURzdnpocjVNZk55aDd4bDZYM1N4QzlRRmRUdmVzWEVVSDFmWUp5NEhRVmI0bW1VLWs4TVl6TGhnNjhSTEZyOTdNMlhMM2xoaTFfNF9RZVlHSkNEWThhMV9qSFU?oc=5",
+  "names": [],
+  "one_line": "Two Malaysians escape with minor injuries following a ferry crash in Bangkok.",
+  "recent": [
+   {
+    "published": "2026-12-14T12:56:07+00:00",
+    "source": "The Sun Malaysia",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Sun Malaysia"
+  ],
+  "title": "Two Malaysians escape with minor injuries in Bangkok ferry crash",
+  "topic": "Bangkok ferry crash",
   "us": false
  },
  "bangladesh-bgb-platoons-deployment": {
@@ -2682,40 +2689,6 @@
   ],
   "title": "'Extensive' damage caused to Belfast shopfront after crash",
   "topic": "Belfast shopfront car crash",
-  "us": false
- },
- "belfast-titanic-drone-show": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "950 drones created a silhouette of the «Titanic» in Belfast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVOEdoSjAtUElmZjhpVzEtMDRqWVliVW16ZzRocndyQVZVUjBhVjlVdVhZVFNyWkptV045ek11YzhvellzaEw0TVZnNnRsZmFHSG5HOVl3VDlBelBocFUybjF1cC1pMWk5OXc?oc=5",
-   "published": "2026-12-07T11:05:01+00:00",
-   "title": "950 drones created a silhouette of the «Titanic» in Belfast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVOEdoSjAtUElmZjhpVzEtMDRqWVliVW16ZzRocndyQVZVUjBhVjlVdVhZVFNyWkptV045ek11YzhvellzaEw0TVZnNnRsZmFHSG5HOVl3VDlBelBocFUybjF1cC1pMWk5OXc?oc=5",
-  "names": [],
-  "one_line": "A display of 950 drones created a silhouette of the Titanic in Belfast.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:05:01+00:00",
-    "source": "UkrMedia News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "UkrMedia News"
-  ],
-  "title": "950 drones created a silhouette of the «Titanic» in Belfast",
-  "topic": "Titanic drone light show in Belfast",
   "us": false
  },
  "bells-ferry-road-pedestrian-collision": {
@@ -6724,42 +6697,6 @@
   "topic": "China semi-submersible ship",
   "us": false
  },
- "china-destroyer-zhuhai-public-opening": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "China's 10,000-Tonne-Class Type 055 Destroyer Zhuhai Becomes First Of Its Class To Open To Public"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FLXVtLW94UWJjalp6aVExMU15VlNVSTdtUElRd3RLN3c1LWdqMzEzMEZ5UElpWjFGX0M5bzd1UFVuYXpBVllLMVJtNWJ2aWFNSzFLR3BqN0taTEZobkdKN0tOU3ljSWlXMTdDckYzSndTenJHS3hGTVBhX1Y4R1E?oc=5",
-   "published": "2026-12-07T11:36:23+00:00",
-   "title": "China's 10,000-Tonne-Class Type 055 Destroyer Zhuhai Becomes First Of Its Class To Open To Public"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FLXVtLW94UWJjalp6aVExMU15VlNVSTdtUElRd3RLN3c1LWdqMzEzMEZ5UElpWjFGX0M5bzd1UFVuYXpBVllLMVJtNWJ2aWFNSzFLR3BqN0taTEZobkdKN0tOU3ljSWlXMTdDckYzSndTenJHS3hGTVBhX1Y4R1E?oc=5",
-  "names": [
-   "Zhuhai"
-  ],
-  "one_line": "China's Type 055 destroyer Zhuhai has become the first of its class to open to the public.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:36:23+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "China's 10,000-Tonne-Class Type 055 Destroyer Zhuhai Becomes First Of Its Class To Open To Public",
-  "topic": "Type 055 destroyer opens to public",
-  "us": false
- },
  "china-submarine-hunting-helicopter": {
   "alerted": null,
   "big_sent": false,
@@ -6826,42 +6763,6 @@
   ],
   "title": "China names Type 055 destroyer Zhuhai",
   "topic": "China names destroyer Zhuhai",
-  "us": false
- },
- "china-type-076-sichuan-service": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/china-type-076-sichuan-enter-service-soon/?utm_source=rss&utm_medium=rss&utm_campaign=china-type-076-sichuan-enter-service-soon",
-   "published": "2026-12-07T12:11:53+00:00",
-   "title": "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon"
-  },
-  "link": "https://www.marineinsight.com/china-type-076-sichuan-enter-service-soon/?utm_source=rss&utm_medium=rss&utm_campaign=china-type-076-sichuan-enter-service-soon",
-  "names": [
-   "Sichuan"
-  ],
-  "one_line": "China's largest amphibious assault ship, the Type 076 Sichuan fitted with electromagnetic catapults, is set to enter service.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:11:53+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "China’s Largest Amphibious Assault Ship Type 076 Sichuan Set To Enter Service Soon",
-  "topic": "Type 076 amphibious assault ship enters service",
   "us": false
  },
  "china-wind-hydrogen-platform-mooring": {
@@ -7437,20 +7338,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T12:35:47+00:00",
+  "brk_at": "2026-12-14T13:14:36+00:00",
   "brk_score": 60,
   "first_seen": "2026-12-14T09:41:45+00:00",
   "headlines": [
    "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
    "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
-   "Navy rescues 9 as coal-laden vessel sinks near Mongla"
+   "Navy rescues 9 as coal-laden vessel sinks near Mongla",
+   "Navy pulls nine crew members from sinking coal ship near Sundarbans"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T12:35:47+00:00",
+  "last_seen": "2026-12-14T13:14:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iX092UGtBZ2RPamVGOXNpMUZTQm5Jdlg5X3NRQjd5SXpMNEYteEdibHA2MEM1TUk0NkloVEpkc0hFY3dQV2NfcWhXRnRiYnI3LWZyaTJaOGd0NUc5MjYwUkZxcTc?oc=5",
-   "published": "2026-12-14T12:08:45+00:00",
-   "title": "Navy rescues 9 as coal-laden vessel sinks near Mongla"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4dVVJdlZEU1drTi12dFp2czVqSHlIYnNRSjRrYlhZd2xVRjlUdHpNSnU1MjROWVozd2puSWZhUF9aOHBnUkcycTNjOXVCMEpOQWJETg?oc=5",
+   "published": "2026-12-14T13:10:00+00:00",
+   "title": "Navy pulls nine crew members from sinking coal ship near Sundarbans"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
   "names": [],
@@ -7470,12 +7372,18 @@
     "published": "2026-12-14T12:08:45+00:00",
     "source": "Bonik Barta",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T13:10:00+00:00",
+    "source": "bdnews24.com",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
    "Daily Times Of Bangladesh",
-   "Bonik Barta"
+   "Bonik Barta",
+   "bdnews24.com"
   ],
   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
   "topic": "Coal cargo vessel sinks Mongla",
@@ -7823,64 +7731,6 @@
   "topic": "Coast Guard rescues fishermen off Karaikal",
   "us": false
  },
- "coast-guard-rescues-stranded-boater": {
-  "alerted": "2026-12-07T02:28:33+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T12:55:35+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 3,
-  "first_seen": "2026-12-07T00:30:47+00:00",
-  "headlines": [
-   "Coast Guard rescues boater stranded for 2 days",
-   "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
-   "Stranded sailor rescued off Key West after 2 days adrift",
-   "Sailor rescued off Key West after 2 days adrift with giant 'HELP' sign",
-   "Coast Guard rescues boater stranded at sea for 2 days near Florida after Good Samaritan's alert"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:55:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2Vma0hzY1lUX0xvSFFtX0YzU1NYem56RUNaejdZLTl3VDVnSnVicHAxUE12Y1VKd0hLUHpzN3JiX1IzanhXanVBVzZsNVM3Sms2N3dzcjhoVzVMQ3AwaWxuRWc4alRlR2doQURzMUdPVkNZQUJMbGhqNE1faFYwQ2Z0T1BGMndWYWJzVXRBTjQ5QQ?oc=5",
-   "published": "2026-12-07T12:49:00+00:00",
-   "title": "Coast Guard rescues boater stranded at sea for 2 days near Florida after Good Samaritan's alert"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tVGRnVEd4LUczdmhibzFDZFZzMkZwVUh6OU4wS2Q4SS1GMDVXa3NXMXFLbDBiZlJpaDFNRW1leGlucy14bDZXbFE2RVZHZnowUEVPU1ln?oc=5",
-  "names": [],
-  "one_line": "A stranded sailor was rescued off Key West after being adrift for two days.",
-  "recent": [
-   {
-    "published": "2026-12-07T01:55:35+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T02:24:11+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T06:48:18+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T12:49:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "CBS News",
-   "Fox News",
-   "Daily Mail"
-  ],
-  "title": "Stranded sailor rescued off Key West after 2 days adrift",
-  "topic": "Coast Guard rescues stranded boater",
-  "us": true
- },
  "coast-guard-seeks-missing-sailing-trio-nc-florida": {
   "alerted": null,
   "big_sent": false,
@@ -8004,42 +7854,6 @@
   ],
   "title": "Two fatal crashes claim lives in Cobb County",
   "topic": "Fatal crashes in Cobb County",
-  "us": true
- },
- "cobb-county-parking-lot-collapse": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T12:45:54+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "Viewer video captures the moment a parking lot in Cobb County collapses following severe storms in the area. Severe Weather Team 2 has been tracking weather in the North Georgia area today, bringing you the latest on WSB Tonight at 11 p.m."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPSnhXdXZITGRjOTQ2NUxUNVVtaU1kTzZWNndFMTJBUVM4MG1Ca1NJa2lHMk1lX092d25PNEg2S1ZtbEVWMmhzMU1lcWlwMDU4eVFTTm90cDNYT2dKUVhXVGN6cVdSeTQ0b0RyU0lpbHV0UENtejZEalhwd2VNUkRpb0hPeGhXWjZzLUJLRVhkT0RjWWJmaGsxNEZWb3ZUR25aakd3SUhLTVRNR1pteUVoaUJOcG5VUXkxY3piZC1zUzViQkM4UFh0aVp0djBHUE9OZXJCM3lQYzhPdy1FTm1zNHEwWU9KVURKenJ5d1pFUjBnZlRXV19KRjFfVE5EMDR5akpVekY1bnBnbnJkR1RDRG5Nc18yM3ZweU9NWEQtaE1SeUtyTXVOcU1oUGZwXzk3WjJrX1NvVFRMN3h0RmFlUjdDS0VPRlNzcWFnNEE3VU15ZmM5OWJLVDNLbnBkQXdmNVpVd0VPTVpDcnlacEZwWEpwdkt5SjM1UTlGWHpqNFZYNFQ0bG01VXIxalhVYkN4S3dlTElQOExHZTFRSV9kencxTVNCbDBiNEhZQlRQSlpjS2VqX1E?oc=5",
-   "published": "2026-12-07T05:22:04+00:00",
-   "title": "Viewer video captures the moment a parking lot in Cobb County collapses following severe storms in the area. Severe Weather Team 2 has been tracking weather in the North Georgia area today, bringing you the latest on WSB Tonight at 11 p.m."
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPSnhXdXZITGRjOTQ2NUxUNVVtaU1kTzZWNndFMTJBUVM4MG1Ca1NJa2lHMk1lX092d25PNEg2S1ZtbEVWMmhzMU1lcWlwMDU4eVFTTm90cDNYT2dKUVhXVGN6cVdSeTQ0b0RyU0lpbHV0UENtejZEalhwd2VNUkRpb0hPeGhXWjZzLUJLRVhkT0RjWWJmaGsxNEZWb3ZUR25aakd3SUhLTVRNR1pteUVoaUJOcG5VUXkxY3piZC1zUzViQkM4UFh0aVp0djBHUE9OZXJCM3lQYzhPdy1FTm1zNHEwWU9KVURKenJ5d1pFUjBnZlRXV19KRjFfVE5EMDR5akpVekY1bnBnbnJkR1RDRG5Nc18yM3ZweU9NWEQtaE1SeUtyTXVOcU1oUGZwXzk3WjJrX1NvVFRMN3h0RmFlUjdDS0VPRlNzcWFnNEE3VU15ZmM5OWJLVDNLbnBkQXdmNVpVd0VPTVpDcnlacEZwWEpwdkt5SjM1UTlGWHpqNFZYNFQ0bG01VXIxalhVYkN4S3dlTElQOExHZTFRSV9kencxTVNCbDBiNEhZQlRQSlpjS2VqX1E?oc=5",
-  "names": [],
-  "one_line": "A parking lot collapsed in Cobb County following severe storms in the area.",
-  "recent": [
-   {
-    "published": "2026-12-07T05:22:04+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Viewer video captures the moment a parking lot in Cobb County collapses following severe storms in the area. Severe Weather Team 2 has been tracking weather in the North Georgia area today, bringing you the latest on WSB Tonight at 11 p.m.",
-  "topic": "Parking lot collapse in Cobb County",
   "us": true
  },
  "cobb-county-pedestrian-crash": {
@@ -26774,56 +26588,6 @@
   "topic": "Fuel tanker highway crash",
   "us": true
  },
- "palnadu-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T11:28:34+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-07T10:20:51+00:00",
-  "headlines": [
-   "Six die after car loses control and hits hill in Palnadu district",
-   "Andhra Pradesh Horror: 6 Killed As Speeding Innova Crashes Into Hill On Ghat Road",
-   "Andhra Pradesh Horror: Six killed as speeding car crashes into hill"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:55:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDRZNjBGLXl4ZzVNNUVsb3FCUVVNbnFaR3dRbXVMcnpkNzM1QTJVUzZINmxDdEdBNjhlYXphMkJ0c25aRXV0N2gzYmRtRXp3MW1Uc0Q1Mnd4akhiWTN1dXNQRWI1VlZKblBsbGpIZGU3TnllVTR6c3ZnWXY1b1ZZRXpCNjBJZ1FNVDR3V0hmOEd5UWM0X1l1ZVVnak1oNzNtdjUtR2pHQnBlUFBuNm1UTTN30gG3AUFVX3lxTE91MFh6ajN6UE51d3AwRG5YaWhvaXBST2NFN0tYaU9faWFrdTJwdXBHOEZBVk9wWmlIQ21QdXJvRVdtMWJVX25ReDRTdThzS1NMWTBEelFHMVFtaUNzRWdpSTU3WWZPM084UldZOWs2Q04yZTZ6b3N3MUIwQkY5Ym5FZ2dhZjFZbjlEUWV5MGNySnQybHIxNnZQX0puaGtpU0MtUnV0aEJpRGNkMkxDUzVUdUhqb0pEOA?oc=5",
-   "published": "2026-12-07T12:41:00+00:00",
-   "title": "Andhra Pradesh Horror: Six killed as speeding car crashes into hill"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklJZWIzUmJ2aHRyNjg5T21jeV9MOWk5WENZalgzYTlFMXVSX3R3dDREdExVSVZpeVQ4a1dFUWpDYlpGU01vWXhQLVhyQm11NVd5NEs4c2l2eWEzLUZEcmNhYVNFNWpGQ0wzZTdDZGRlaXpzRmJXSm9VelBTWTZwcnBmWVRtcW4wbG5aZ3JDdDl2dlhUTlJIQlNfUEVGQVk?oc=5",
-  "names": [],
-  "one_line": "Six people died after a car lost control and hit a hill in the Palnadu district.",
-  "recent": [
-   {
-    "published": "2026-12-07T10:07:18+00:00",
-    "source": "The News Mill",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T11:10:21+00:00",
-    "source": "Republic World",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T12:41:00+00:00",
-    "source": "DNA India",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The News Mill",
-   "Republic World",
-   "DNA India"
-  ],
-  "title": "Six die after car loses control and hits hill in Palnadu district",
-  "topic": "Palnadu car crash",
-  "us": false
- },
  "panama-canal-el-nino-2027": {
   "alerted": null,
   "big_sent": false,
@@ -36680,6 +36444,41 @@
   "topic": "Wilderness Explorer Alaskan cruises",
   "us": true
  },
+ "uniondale-car-crash-house": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T13:14:36+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-14T13:14:36+00:00",
+  "headlines": [
+   "Car crashes into 2 parked cars before slamming into Uniondale home; 2 hurt"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T13:14:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjhyUzl6Y0d5emNzUkxRdGdoRzN0OGMzc0JNc2FpTWJtSWl4V0o1d1BMdzB6VG1HU3RxNW04S3FzUXhnUUlsU2wwYkJ5NHM1RnB2VkcxUUF2dzl6eTJKS3FSUkVvcGltVjJUbzROTkk2NE01dkdPT1Nwem1oM09oTnFaeXg1LThEbVJEUlJnZnctZkVQWDZkMHVNSnMxemV0UG5uUE40dmNqblhWTmM0OVNYanBFYUMtMFRNNUdTMWs0eFZRV0ZzbA?oc=5",
+   "published": "2026-12-14T03:56:24+00:00",
+   "title": "Car crashes into 2 parked cars before slamming into Uniondale home; 2 hurt"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjhyUzl6Y0d5emNzUkxRdGdoRzN0OGMzc0JNc2FpTWJtSWl4V0o1d1BMdzB6VG1HU3RxNW04S3FzUXhnUUlsU2wwYkJ5NHM1RnB2VkcxUUF2dzl6eTJKS3FSUkVvcGltVjJUbzROTkk2NE01dkdPT1Nwem1oM09oTnFaeXg1LThEbVJEUlJnZnctZkVQWDZkMHVNSnMxemV0UG5uUE40dmNqblhWTmM0OVNYanBFYUMtMFRNNUdTMWs0eFZRV0ZzbA?oc=5",
+  "names": [],
+  "one_line": "A car crashes into parked cars and a home in Uniondale, injuring two people.",
+  "recent": [
+   {
+    "published": "2026-12-14T03:56:24+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Car crashes into 2 parked cars before slamming into Uniondale home; 2 hurt",
+  "topic": "Uniondale car crash into home",
+  "us": true
+ },
  "united-passengers-trap-rogue-flyer": {
   "alerted": null,
   "big_sent": false,
@@ -37507,42 +37306,6 @@
   ],
   "title": "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery",
   "topic": "USS Arkansas sea trials",
-  "us": true
- },
- "uss-john-warner-overhaul-return": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-07T12:45:54+00:00",
-  "headlines": [
-   "US Navy Submarine USS John Warner Returns To Fleet After 46-Month Overhaul"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T12:45:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmF4VjJjTmItS280bXctaGl3SDQ2RFlUNk1CRk9mVlBiaUJpX080VUYxSHhfTEpaazFtOGUwZ1RTc2ZrZGYxN05hei1WRFMtVUFKN3kzNTVhdUNIbmU0NXZtWHNHMmRyNXlEWFhBX0RwbVNPSlA3MW4weHJBRzdtS0JMYVY?oc=5",
-   "published": "2026-12-07T11:38:06+00:00",
-   "title": "US Navy Submarine USS John Warner Returns To Fleet After 46-Month Overhaul"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmF4VjJjTmItS280bXctaGl3SDQ2RFlUNk1CRk9mVlBiaUJpX080VUYxSHhfTEpaazFtOGUwZ1RTc2ZrZGYxN05hei1WRFMtVUFKN3kzNTVhdUNIbmU0NXZtWHNHMmRyNXlEWFhBX0RwbVNPSlA3MW4weHJBRzdtS0JMYVY?oc=5",
-  "names": [
-   "USS John Warner"
-  ],
-  "one_line": "The US Navy attack submarine USS John Warner has returned to the fleet following a 46-month overhaul.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:38:06+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "US Navy Submarine USS John Warner Returns To Fleet After 46-Month Overhaul",
-  "topic": "USS John Warner returns to fleet",
   "us": true
  },
  "uss-john-warner-pipe-repair": {
