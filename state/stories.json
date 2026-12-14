@@ -10005,7 +10005,7 @@
   "us": false
  },
  "danaos-container-ship-grounded-tugs": {
-  "alerted": null,
+  "alerted": "2026-12-14T07:26:13+00:00",
   "big_sent": false,
   "breaking": true,
   "brk_at": "2026-12-14T02:55:41+00:00",
@@ -10013,10 +10013,11 @@
   "eff": 75,
   "first_seen": "2026-12-14T02:55:41+00:00",
   "headlines": [
-   "Seventeen tugs mobilised to free grounded Danaos container ship"
+   "Seventeen tugs mobilised to free grounded Danaos container ship",
+   "Video: 16 Tugs Refloat Grounded Container Ship Near Antwerp"
   ],
-  "hot": null,
-  "last_seen": "2026-12-14T02:55:41+00:00",
+  "hot": "danaos-container-ship-grounded-tugs",
+  "last_seen": "2026-12-14T07:26:13+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWhjVWxVYm5vYXZOdThONk04SHRvWmMtYV9VbWE5cTdBY09CYlRmd0pVUnRobEtrTk1RemtHUDA5c28wdHZOOUhKQm0tYVdHc3ZPaURXVVdkTURNWEVFZDFCeU1ZaW1aM2RBc29Idmhnd3JYcmNwNG1SZlNENlZjY1lia1lOeUc5ZS03OEluSU1laE13WkdwZnlxX29yU0JvY2VBT3FtT0hBTDZnTmo5R3QwRXRmXzVq?oc=5",
    "published": "2026-12-14T02:53:20+00:00",
@@ -10030,15 +10031,21 @@
     "published": "2026-12-14T02:53:20+00:00",
     "source": "TradeWinds News",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T02:48:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "TradeWinds News"
+   "TradeWinds News",
+   "The Maritime Executive"
   ],
   "title": "Seventeen tugs mobilised to free grounded Danaos container ship",
   "topic": "Grounded container ship salvage",
-  "us": false
+  "us": true
  },
  "danube-ancient-iron-cargo": {
   "alerted": null,
@@ -12079,6 +12086,41 @@
   "topic": "Falcon inland chemical bunker tanker",
   "us": false
  },
+ "fatehpur-road-accident-children": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T07:26:13+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-14T07:26:13+00:00",
+  "headlines": [
+   "3 children killed in road accident near Fatehpur"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T07:26:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR19veHNELTZlYkpveWRXOHFwVHUtZWlhRnZYR3dTanJZbWwwSncwYWhJajFVQUxMeFVwcUMzRjlTSlRGNThQN19kNUs2aVVSRkdYbnV6cVJ1T0djX2prbGNodVBFYnh6RU1nZVRMbTlIaEtwNWVGRXA5ZEJ4VHhCTnZybnBrSVlhTHVN?oc=5",
+   "published": "2026-12-14T02:21:00+00:00",
+   "title": "3 children killed in road accident near Fatehpur"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR19veHNELTZlYkpveWRXOHFwVHUtZWlhRnZYR3dTanJZbWwwSncwYWhJajFVQUxMeFVwcUMzRjlTSlRGNThQN19kNUs2aVVSRkdYbnV6cVJ1T0djX2prbGNodVBFYnh6RU1nZVRMbTlIaEtwNWVGRXA5ZEJ4VHhCTnZybnBrSVlhTHVN?oc=5",
+  "names": [],
+  "one_line": "Three children were killed in a road accident near Fatehpur.",
+  "recent": [
+   {
+    "published": "2026-12-14T02:21:00+00:00",
+    "source": "The Nation (Pakistan )",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Nation (Pakistan )"
+  ],
+  "title": "3 children killed in road accident near Fatehpur",
+  "topic": "Road accident in Fatehpur",
+  "us": false
+ },
  "ferrari-hypersail-development": {
   "alerted": null,
   "big_sent": false,
@@ -12273,12 +12315,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 80,
+    "hours": 81,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 68.5,
+    "ratio": 68.6,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 69569
+    "views": 69662
    }
   ]
  },
@@ -16335,15 +16377,15 @@
   "eff": 85,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Five Singaporeans among 24 injured after ferry crashes into Bangkok's ICONSIAM pier, Asia News",
    "24 people injured after ferry hits Icon Siam Pier in Bangkok",
    "Ferry crashes into pier at Bangkok’s Iconsiam mall, 5 S’poreans among 24 injured",
    "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
    "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
-   "Bangkok ferry crash injures 24 passengers from 8 countries"
+   "Bangkok ferry crash injures 24 passengers from 8 countries",
+   "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok"
   ],
   "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-14T05:59:20+00:00",
+  "last_seen": "2026-12-14T07:26:13+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHN5Nzd2V0tOVmRJY0NfQVhvb19rOW8zYV9SMTRHakJpWHpNc0FiSXNMZ09BOHpPZ2RIbENrMEs5ZWo4OGhoTV9rcWVTUWlia2x1a1dYZ1hqYUFOZHlDTmJDVkEwVU9LR0xfOGdyX2czUDA2NXdGelhQNmVJMnAyUHNjS0xDbHF4bmVMNUtSaTM3WjZyQUZ5R0pPZzFqZUVxQkRBX2Vn?oc=5",
    "published": "2026-12-14T05:27:18+00:00",
@@ -16397,6 +16439,11 @@
     "published": "2026-12-14T05:27:18+00:00",
     "source": "NewsBytes",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T00:43:00+00:00",
+    "source": "The Straits Times",
+    "trade": false
    }
   ],
   "score": 85,
@@ -16412,7 +16459,7 @@
   ],
   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
   "topic": "Ferry hits Iconsiam pier",
-  "us": false
+  "us": true
  },
  "india-coastal-police-upgrade": {
   "alerted": null,
@@ -17509,19 +17556,19 @@
   "eff": 54,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Bulgaria’s Transport Ministry: Preparations underway to tow Kairos, aground on the rocks near Sozopol",
    "Experts check all tanks on grounded tanker Kairos off Sozopol for holes (updated)",
    "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond",
    "Inspections of stranded Kairos continue, ahead of towing attempt",
    "RIOSV-Burgas checks air around the ship „Kairos“ in Sozopol",
-   "Divers continue inspecting the grounded Kairos tanker near Sozopol"
+   "Divers continue inspecting the grounded Kairos tanker near Sozopol",
+   "BNR Burgas reports on water monitoring near the tanker Kyros"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-11T17:15:26+00:00",
+  "last_seen": "2026-12-14T07:26:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRpRVZvRnNqaWc4dnIyRHpCMnZweUJvVGZIc3UwZ2Z3ODRRY1ZRcUdMZS1LblVyUGljTTZvSlkzdldTLUNlT2Q4UlJzMTBsV0dWaFBNcjNRSy01RjJRQjRiMllWRmFjRGxaamd3OFF3aEZyVWVEQ0t4NVVOc1ZtOUZST0hzcjNqbS0weUszeUJMcXg5QW45U19JOW1uLW8?oc=5",
-   "published": "2026-12-11T11:40:13+00:00",
-   "title": "Inspections of stranded Kairos continue, ahead of towing attempt"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVBEY2R5RU13dER3N3Zqc1pHaW8ycl9RX0lBVkVJR0JUODYyT3JPMXFOc1FhSUczWGhQMTVfZ2x3S0pSLVdtQmZKdk9zWndmTlQxYkV2V1N4Ul9XckdfRVNKeXJQQjhBN1Z5b2ZuZ2pSNzZoTHM1NkgwUFJJM1lwdV9ydThENzcyZ2JkSlh4SXU0SEZhSVVIRWVsa1ZwOWJD0gGmAUFVX3lxTE55eGc0UmVJSnpkMTNSVTFOT01mYjBob0NPVC1PVDlSdTRzRzl2b2o4ZXYzOTdud0VTRWpHdndWT2NaaTVQV3FQN1ZpNmJvdXdrQXdqM0ZnNGJzRHM1bHRiUGE1SUd1aldwQjhDTGdOUUwzdi1vRnpNWEtJRFRxbUNTWThxRk1MXzlKa2syOG9scFFMZEY0QjRXczBCZnZDRzdBc0ZqZnc?oc=5",
+   "published": "2026-12-14T06:08:52+00:00",
+   "title": "BNR Burgas reports on water monitoring near the tanker Kyros"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
@@ -17530,22 +17577,7 @@
   "one_line": "A military helicopter rescues the final two crew members from the grounded tanker Kairos near Sozopol.",
   "recent": [
    {
-    "published": "2026-12-11T06:27:11+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-11T11:40:13+00:00",
-    "source": "The Sofia Globe",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T10:18:11+00:00",
-    "source": "BurgasMedia",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T08:19:19+00:00",
+    "published": "2026-12-14T06:08:52+00:00",
     "source": "BurgasMedia",
     "trade": false
    }
@@ -25194,12 +25226,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 42,
+    "hours": 43,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 23.1,
+    "ratio": 23.6,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 23440
+    "views": 23972
    }
   ]
  },
@@ -32395,12 +32427,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 152,
+    "hours": 153,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 4.3,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 149571
+    "views": 149988
    }
   ]
  },
@@ -37078,12 +37110,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 199,
+    "hours": 200,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.6,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 51580
+    "views": 51748
    }
   ]
  },
@@ -37111,12 +37143,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 79,
+    "hours": 80,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.3,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 89539
+    "views": 90226
    }
   ]
  },
@@ -39158,12 +39190,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 112,
+    "hours": 113,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 128995
+    "views": 129033
    }
   ]
  },
@@ -39189,30 +39221,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 160,
+    "hours": 161,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
-    "ratio": 3.5,
+    "ratio": 3.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 145715
+    "views": 145885
    },
    {
     "channel": "Unreal Zone",
-    "hours": 88,
+    "hours": 89,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 78299
+    "views": 78379
    },
    {
     "channel": "Unreal Zone",
-    "hours": 184,
+    "hours": 185,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 42046
+    "views": 42132
    }
   ]
  },
@@ -39238,21 +39270,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 16,
+    "hours": 17,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 1.5,
+    "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 62255
+    "views": 68547
    },
    {
     "channel": "Unreal Zone",
-    "hours": 231,
+    "hours": 232,
     "id": "WNAXYYeUims",
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 49679
+    "views": 49669
    }
   ]
  },
@@ -39278,12 +39310,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 92,
+    "hours": 93,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 4.9,
+    "ratio": 5.0,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 56678
+    "views": 57717
    }
   ]
  },

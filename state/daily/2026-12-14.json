@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 25,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -21,6 +21,13 @@
    "time": "2026-12-14T06:08:54+00:00",
    "title": "US Coast Guard confirms plan for salvage of American Heritage",
    "topic": "American Heritage salvage plan confirmed"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1JyWk1mZ1Z5MVpYLTFtTFdWYWNvX1ludWxOdHZwSjdxZFJIQjVpMlBtRVBXbkdnUDR1NkxDMEh5UE1hM3pfVkk4M0VYNXZfYVVoRzUzUkpkb3VhMFBxME0wNk5HTnJqSE1NYzlpOTlUNFlmMUFpZUJ4eGRCMUZ6cXlTakFZVHBKVHl0MWZwY1N5Mzl1ZERXSURkY2F1QQ?oc=5",
+   "story": "danaos-container-ship-grounded-tugs",
+   "time": "2026-12-14T07:26:13+00:00",
+   "title": "Video: 16 Tugs Refloat Grounded Container Ship Near Antwerp",
+   "topic": "Grounded container ship refloated"
   }
  ],
  "blocked": [
@@ -98,6 +105,11 @@
    "conf": 90,
    "reason": "Sanctions and restrictions on Russian LNG deliveries to EU ports tied to the Ukraine war",
    "title": "Final days for Russian LNG heading for EU ports"
+  },
+  {
+   "conf": 75,
+   "reason": "Involves a sanctioned Iranian ship connected to shadow fleet and sanctions evasion concerns.",
+   "title": "Sanctioned Iranian ship stabilised after container loss off Lamu, Kenya"
   }
  ],
  "items": [
@@ -491,6 +503,34 @@
    "score": 15,
    "story": "wuhu-shipyard-45000-dwt-cargo-ship",
    "title": "Chinese yard begins construction of 45,000DWT general cargo ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "danaos-container-ship-grounded-tugs",
+   "title": "Video: 16 Tugs Refloat Grounded Container Ship Near Antwerp",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "BNR Burgas reports on water monitoring near the tanker Kyros",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "fatehpur-road-accident-children",
+   "title": "3 children killed in road accident near Fatehpur",
    "us": false
   }
  ],
