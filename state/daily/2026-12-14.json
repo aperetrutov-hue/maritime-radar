@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 61,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -150,6 +150,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Three Turkish Freighters Hit by Drone Attacks in Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial ships in the Black Sea amidst the ongoing Russia-Ukraine war.",
+   "title": "Black Sea strikes hit two more ships, including vessel that rescued seafarers days earlier"
   }
  ],
  "items": [
@@ -690,6 +695,55 @@
    "score": 25,
    "story": "plane-crash-wreckage-bodies-spain",
    "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "overseas-worker-car-crash-australia",
+   "title": "Parents of overseas worker killed in crash regret letting her come to Australia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "portchester-motorcycle-car-crash",
+   "title": "Motorcyclist suffers serious injuries after crash with car in Portchester",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nevada-fatal-crash-lghs-alumni",
+   "title": "LGHS alumni mourned following fatal crash in Nevada",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Missing Costa cruise passenger still not found, St. Kitts police say",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "taiwan-bird-flu-vaccine-smuggling",
+   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "a-guarda-vessel-cocaine-seizure",
+   "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda",
    "us": false
   }
  ],

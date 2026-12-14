@@ -70,6 +70,41 @@
   "topic": "Family yacht upgrade lifestyle",
   "us": true
  },
+ "a-guarda-vessel-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T10:10:37+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-14T10:10:37+00:00",
+  "headlines": [
+   "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:10:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SN3NITTVtbUxwQ0ViS3hudzVHalM1bm9saTl3bktHRVZWMTlCSHlZTF82YVEyLXRFeC1XOUozeXFnVEtObTZ3dHBxRWIybTdkSmk4ZURQaVVkSUN1MlUwbmRHM2JmREc2SUVra2NEZmFyeExKQl9HTmlIelF0UQ?oc=5",
+   "published": "2026-12-14T07:53:47+00:00",
+   "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SN3NITTVtbUxwQ0ViS3hudzVHalM1bm9saTl3bktHRVZWMTlCSHlZTF82YVEyLXRFeC1XOUozeXFnVEtObTZ3dHBxRWIybTdkSmk4ZURQaVVkSUN1MlUwbmRHM2JmREc2SUVra2NEZmFyeExKQl9HTmlIelF0UQ?oc=5",
+  "names": [],
+  "one_line": "National Police seize over 5,500 kilos of cocaine hidden inside a vessel at a shipyard in A Guarda.",
+  "recent": [
+   {
+    "published": "2026-12-14T07:53:47+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda",
+  "topic": "Cocaine seized in shipyard vessel",
+  "us": false
+ },
  "a6-luxembourg-traffic-accident": {
   "alerted": null,
   "big_sent": false,
@@ -8651,19 +8686,19 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "St. Kitts Cruise Passenger deliberately left ship, didn’t return: Reports",
    "Horrific final struggle of woman, 80, found dead after being left behind by cruise ship on remote island – last words revealed",
    "Cruise Industry Faces Missing Passenger Case and Safety Scrutiny",
    "St. Kitts cruise passenger didn't go missing, left ship on choice",
    "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found",
-   "Police confirm Hungarian cruise passenger remains missing"
+   "Police confirm Hungarian cruise passenger remains missing",
+   "Missing Costa cruise passenger still not found, St. Kitts police say"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-14T03:14:52+00:00",
+  "last_seen": "2026-12-14T10:10:37+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
-   "published": "2026-12-13T23:33:16+00:00",
-   "title": "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1RzeEIybE0yM0J0UFhCQkdzeE53RFBUTnAwVVYtZF9GWFliUFpCUFVSN2NERmRtTVZ3SHEyZG1RTWJCZkd5ZzREYzg2T3Y3STc3Rm5JbjdwS0NZMW5hOG5vNW8taUU4VTZFaXZxLU01am9nYjBsaUUyWkRVNXQ0LWlxTl9lU3V3aW8zcUJZRi1IM0J6R0FPaTBtbFUxTUpCS2c?oc=5",
+   "published": "2026-12-14T10:06:12+00:00",
+   "title": "Missing Costa cruise passenger still not found, St. Kitts police say"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8680,6 +8715,11 @@
    {
     "published": "2026-12-13T23:30:25+00:00",
     "source": "SKNVibes",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T10:06:12+00:00",
+    "source": "piratesandprincesses.net",
     "trade": false
    }
   ],
@@ -8712,7 +8752,8 @@
    "Associates Times",
    "vt.co",
    "www.suaralandak.co.id",
-   "SKNVibes"
+   "SKNVibes",
+   "piratesandprincesses.net"
   ],
   "started": "2026-12-09T17:37:54+00:00",
   "title": "Search for 35-year-old cruise passenger missing after port call",
@@ -16294,21 +16335,21 @@
   "alerted": "2026-12-14T05:20:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-14T08:43:35+00:00",
+  "brk_at": "2026-12-14T10:10:37+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Ferry crashes into pier at Bangkok’s Iconsiam mall, 5 S’poreans among 24 injured",
    "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
    "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
    "Bangkok ferry crash injures 24 passengers from 8 countries",
    "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
-   "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam"
+   "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
+   "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok"
   ],
   "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-14T08:43:35+00:00",
+  "last_seen": "2026-12-14T10:10:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDZnNFl0LUpDWjBhTkpybjdpT3FDSEZKZXlhMGtUMVR5c1JVSnRMT3lfN1M3Y0FMNWp1YzB6YzVmY045V0dSRHUtR2NuanFuQ3FULXA1OHZUTWZOUHVaZTRnSDZUalZnNEJmQ1FLWjVhNjlMOW85V3VnWGNNeVNTejlKcjh1QWwxemRTR19VQjZQR1dRZndza2pnOFlGdw?oc=5",
    "published": "2026-12-14T08:21:56+00:00",
@@ -16371,6 +16412,11 @@
    {
     "published": "2026-12-14T08:21:56+00:00",
     "source": "Goody Feed",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T00:43:00+00:00",
+    "source": "The Straits Times",
     "trade": false
    }
   ],
@@ -23309,6 +23355,39 @@
   "topic": "best nautical movies",
   "us": false
  },
+ "nevada-fatal-crash-lghs-alumni": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:10:37+00:00",
+  "headlines": [
+   "LGHS alumni mourned following fatal crash in Nevada"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:10:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXo3X0xKUGRJZmgzUW5DcDR1TkgyUnNIWWlLcUVxaEtGc18xVHRoZHN1WkkxbFdvQ0NvaWd1NGFvQ2VkOXBTaFdBMXpoQnJ3WGlmNGM1WXJqWHpaWmpxUXRreGo4VEI0ZlRFVHlpVnI3Y3FMRS14NTVELVdfdUY1TmVPQ3BMajVQTUN1TWRoQjdyNW41T1hQc2ZlQUM?oc=5",
+   "published": "2026-12-14T03:52:55+00:00",
+   "title": "LGHS alumni mourned following fatal crash in Nevada"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXo3X0xKUGRJZmgzUW5DcDR1TkgyUnNIWWlLcUVxaEtGc18xVHRoZHN1WkkxbFdvQ0NvaWd1NGFvQ2VkOXBTaFdBMXpoQnJ3WGlmNGM1WXJqWHpaWmpxUXRreGo4VEI0ZlRFVHlpVnI3Y3FMRS14NTVELVdfdUY1TmVPQ3BMajVQTUN1TWRoQjdyNW41T1hQc2ZlQUM?oc=5",
+  "names": [],
+  "one_line": "Alumni are mourned following a fatal highway crash in Nevada.",
+  "recent": [
+   {
+    "published": "2026-12-14T03:52:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "LGHS alumni mourned following fatal crash in Nevada",
+  "topic": "Nevada fatal crash alumni",
+  "us": true
+ },
  "nevada-i80-carlin-tunnel-fire": {
   "alerted": null,
   "big_sent": false,
@@ -26014,6 +26093,39 @@
   "topic": "Outer Banks Coastal Flooding and Ferry Closure",
   "us": true
  },
+ "overseas-worker-car-crash-australia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:10:37+00:00",
+  "headlines": [
+   "Parents of overseas worker killed in crash regret letting her come to Australia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:10:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTZOMXN5anNUb1BLandYcHdrVWtKcVpuMlJMQWI1WFVvejVIMW9zUk5EM3lhX0NJQUhXaXRtRkNWb3JVSmg1emVkbWxZNzVweFIwZFdOTGs4dkxCSF9zeVozNjdQVnUxTVh2TWdZbkYxWDVjOTRaLUVlcHR3aWY5OXY3ZHAxV2N6MGpHb2IxdHNlMFJ5d3h2bGNXVDVGZ0d1ekRzQTRSSQ?oc=5",
+   "published": "2026-12-14T08:10:38+00:00",
+   "title": "Parents of overseas worker killed in crash regret letting her come to Australia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTZOMXN5anNUb1BLandYcHdrVWtKcVpuMlJMQWI1WFVvejVIMW9zUk5EM3lhX0NJQUhXaXRtRkNWb3JVSmg1emVkbWxZNzVweFIwZFdOTGs4dkxCSF9zeVozNjdQVnUxTVh2TWdZbkYxWDVjOTRaLUVlcHR3aWY5OXY3ZHAxV2N6MGpHb2IxdHNlMFJ5d3h2bGNXVDVGZ0d1ekRzQTRSSQ?oc=5",
+  "names": [],
+  "one_line": "Parents express regret after an overseas worker is killed in an Australian crash.",
+  "recent": [
+   {
+    "published": "2026-12-14T08:10:38+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "ABC News & Headlines – Australian Broadcasting Corporation"
+  ],
+  "title": "Parents of overseas worker killed in crash regret letting her come to Australia",
+  "topic": "Overseas worker crash Australia",
+  "us": false
+ },
  "oxnard-car-crash-child-injured": {
   "alerted": null,
   "big_sent": false,
@@ -27710,6 +27822,39 @@
   "title": "Fire destroys home in Portage Lake last week",
   "topic": "Portage Lake home fire destruction",
   "us": true
+ },
+ "portchester-motorcycle-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:10:37+00:00",
+  "headlines": [
+   "Motorcyclist suffers serious injuries after crash with car in Portchester"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:10:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThBQTFtdDFDRVNuSUI0ZGpmZnIxMGo3UE9qWTBRUW5mRUliek9wUTd6YkM5NGN4R0RWUXNmOWdobE1PQ0tLUFQ0LWdkMEdVUlNSOEpLcUY4cm93Sjk4T2F3UHdXV1oxUXB0MjhlQ0s3UHg5TnEzckMxUl9mV3h3VUp6SExoMmFBWTZRaGNHYkphMjhCcjNyZg?oc=5",
+   "published": "2026-12-14T09:35:39+00:00",
+   "title": "Motorcyclist suffers serious injuries after crash with car in Portchester"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThBQTFtdDFDRVNuSUI0ZGpmZnIxMGo3UE9qWTBRUW5mRUliek9wUTd6YkM5NGN4R0RWUXNmOWdobE1PQ0tLUFQ0LWdkMEdVUlNSOEpLcUY4cm93Sjk4T2F3UHdXV1oxUXB0MjhlQ0s3UHg5TnEzckMxUl9mV3h3VUp6SExoMmFBWTZRaGNHYkphMjhCcjNyZg?oc=5",
+  "names": [],
+  "one_line": "A motorcyclist suffers serious injuries in a collision with a car in Portchester.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:35:39+00:00",
+    "source": "Daily Echo",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Daily Echo"
+  ],
+  "title": "Motorcyclist suffers serious injuries after crash with car in Portchester",
+  "topic": "Motorcycle car crash Portchester",
+  "us": false
  },
  "portland-harbor-fishing-vessel-sinks": {
   "alerted": "2026-12-08T21:34:36+00:00",
@@ -33261,6 +33406,39 @@
   "topic": "Tacoma holiday lights contest",
   "us": true
  },
+ "taiwan-bird-flu-vaccine-smuggling": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:10:37+00:00",
+  "headlines": [
+   "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:10:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44WmFzVllwVHpSaE1hUHhsVWcyWWVIVXZOak5sLUNpejI4OXlfNDJ1OVRaSWowVEZtT1Z5dThIZWg2SW15Mkh1TWRqT1YtdERDN2NyV0d6RWc?oc=5",
+   "published": "2026-12-14T09:55:00+00:00",
+   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44WmFzVllwVHpSaE1hUHhsVWcyWWVIVXZOak5sLUNpejI4OXlfNDJ1OVRaSWowVEZtT1Z5dThIZWg2SW15Mkh1TWRqT1YtdERDN2NyV0d6RWc?oc=5",
+  "names": [],
+  "one_line": "Taiwan Coast Guard breaks up an illegal bird flu vaccine smuggling ring.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:55:00+00:00",
+    "source": "Taiwan News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Taiwan News"
+  ],
+  "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
+  "topic": "Taiwan vaccine smuggling ring",
+  "us": false
+ },
  "tanker-jin-hui-leaves-sweden": {
   "alerted": null,
   "big_sent": false,
@@ -37604,42 +37782,6 @@
   ],
   "title": "Viettel's nearly two-year journey to create a 'submarine dolphin' capable of diving to a depth of 200 meters.",
   "topic": "Submarine dolphin robot development",
-  "us": false
- },
- "viking-libra-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-07T10:01:25+00:00",
-  "headlines": [
-   "Viking Takes Delivery of Hydrogen-Powered Viking Libra"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T10:01:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzBna00zVjQtWDdjSC1mUllGMThnZDBCZWxUcUVvSWZObUhvVlVlOWFFT1kxY1M3R01WMXBEQmdMZklEdVduZjcxckZ4eUtxSU5JXzlReWQ4NUV3X1RxRC04QTRkRXpCMlJuaGMyYWlWU0RNRFBHSk1RdmxOQTVzRk5EX0taUVhn?oc=5",
-   "published": "2026-12-07T09:13:00+00:00",
-   "title": "Viking Takes Delivery of Hydrogen-Powered Viking Libra"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzBna00zVjQtWDdjSC1mUllGMThnZDBCZWxUcUVvSWZObUhvVlVlOWFFT1kxY1M3R01WMXBEQmdMZklEdVduZjcxckZ4eUtxSU5JXzlReWQ4NUV3X1RxRC04QTRkRXpCMlJuaGMyYWlWU0RNRFBHSk1RdmxOQTVzRk5EX0taUVhn?oc=5",
-  "names": [
-   "Viking Libra"
-  ],
-  "one_line": "Viking has taken delivery of the hydrogen-powered cruise vessel Viking Libra.",
-  "recent": [
-   {
-    "published": "2026-12-07T09:13:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Viking Takes Delivery of Hydrogen-Powered Viking Libra",
-  "topic": "Viking Libra delivery",
   "us": false
  },
  "vilano-inlet-sailboat-rescue": {
