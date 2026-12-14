@@ -143,6 +143,7 @@ world:
   followup_min_pot: 70   # events watched for follow-ups (reports, bodycam, charges, verdicts) for 12 months
   followup_checks_per_run: 6
   followup_tg_size: 7    # a new wave this big goes to Telegram as FOLLOW-UP
+  drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
   max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)
   top_feeds:
@@ -187,18 +188,6 @@ world:
     BIG:
       - "(\"mass casualty\" OR \"dozens killed\" OR \"hundreds killed\" OR \"death toll rises\" OR \"death toll climbs\")"
       - "(\"caught on camera\" OR \"video shows\" OR \"dramatic video\") (crash OR collapse OR explosion OR fire OR flood OR tornado)"
-    CRIME:
-      - "(manhunt OR \"prison escape\" OR \"escaped inmate\" OR \"on the run\" OR \"most wanted\") (police OR FBI OR captured OR caught)"
-      - "(heist OR robbery OR stolen OR theft) (million OR jewels OR museum OR \"armored truck\" OR gold)"
-      - "(verdict OR sentenced OR \"found guilty\" OR acquitted OR \"life in prison\") (murder OR killer OR trial)"
-      - "(bodycam OR \"body camera\" OR \"police chase\" OR dashcam OR \"surveillance video\") (video OR footage OR released)"
-      - "(missing OR disappeared OR vanished OR \"found dead\" OR kidnapped) (hiker OR girl OR boy OR woman OR tourist OR family) (search OR found OR police)"
-      - "(\"mass shooting\" OR stabbing OR \"ramming\" OR hostage OR standoff) (police OR suspect OR killed)"
-    SPORTS:
-      - "(record OR historic OR \"first time ever\" OR \"never been done\") (NFL OR NBA OR MLB OR NHL OR soccer OR UFC OR Olympics OR F1 OR tennis OR golf)"
-      - "(collapses OR collapsed OR \"carted off\" OR \"scary injury\" OR brawl OR fight OR ejected) (game OR match OR player OR fans OR stadium)"
-      - "(fired OR suspended OR banned OR scandal OR arrested OR \"betting scandal\") (coach OR player OR star OR athlete OR referee)"
-      - "(F1 OR NASCAR OR IndyCar OR MotoGP OR rally OR \"drag race\") (crash OR fire OR flip OR airborne)"
     ANIMALS:
       - "(shark OR bear OR alligator OR crocodile OR tiger OR lion OR elephant OR snake OR moose OR bison) (attack OR attacked OR mauled OR bitten OR killed OR charged)"
       - "(whale OR orca OR \"giant squid\" OR \"new species\" OR \"rare animal\" OR oarfish) (\"washed ashore\" OR stranded OR spotted OR discovered OR footage OR filmed)"
@@ -235,10 +224,6 @@ world:
       - "(dies OR dead OR \"found dead\") (actor OR singer OR rapper OR star) \"at age\""
       - "(celebrity OR rapper OR actor OR singer) (arrested OR charged OR booked) police say bodycam OR video"
       - "(premiere OR concert OR \"red carpet\" OR stage) (attacked OR rushed OR collapsed OR incident) star video"
-    R_SPORTS:
-      - "(NFL OR NBA OR MLB OR NCAA) (brawl OR ejected OR fight OR scuffle) video fans OR players"
-      - "(NFL OR NBA OR NCAA) player (carted off OR hospitalized OR injured OR dies) video"
-      - "(coach OR quarterback OR star) (fired OR benched OR released OR suspended OR arrested) (NFL OR NBA OR college)"
     R_ROAD:
       - "(pileup OR \"multi-vehicle crash\") (interstate OR highway) (closed OR killed OR injured)"
       - "(bodycam OR \"dash camera\" OR \"surveillance video\") (crash OR \"road rage\" OR \"wrong-way\") released"
@@ -302,17 +287,6 @@ world:
     R_SPACE:
       - "(SpaceX OR \"Blue Origin\" OR ULA OR NASA OR \"Rocket Lab\") (launch OR rocket) (explodes OR failure OR anomaly OR scrub OR first OR catch) (video OR livestream)"
       - "(asteroid OR meteor OR fireball OR \"space station\" OR astronaut) (\"close approach\" OR impact OR emergency OR evacuated OR \"seen across\") (video OR caught)"
-    R_CRIME:
-      - "(bodycam OR \"body camera\") (released OR footage) (shooting OR arrest OR chase) police"
-      - "(\"police chase\" OR pursuit) (helicopter OR dashcam OR \"caught on camera\") suspect arrested"
-      - "manhunt OR \"suspect at large\" OR \"escaped inmate\" OR \"on the run\" police search"
-      - "(\"surveillance video\" OR \"security camera\" OR \"doorbell camera\") (released OR shows) suspect police"
-      - "(missing OR \"Amber Alert\") (child OR girl OR boy) (\"found dead\" OR remains OR rescued) police"
-      - "(officer OR deputy OR trooper OR \"police chief\") (killed OR shot) suspect (arrested OR custody)"
-      - "(FBI OR ATF OR DEA OR ICE) (raid OR arrests OR indicted) (video OR footage)"
-      - "(\"911 call\" OR \"dispatch audio\" OR \"body camera video\") released murder OR kidnapping"
-      - "(trial OR hearing OR sentencing OR verdict) (murder OR \"parole hearing\") (outburst OR testimony OR livestream)"
-      - "(\"cold case\" OR DNA) (arrested OR charged) decades murder"
     R_MYSTERY:
       - "(UFO OR UAP OR unidentified) (video OR footage OR sighting) (Pentagon OR Congress OR FAA OR pilots OR military)"
       - "(UAP OR UFO) (declassified OR \"files released\" OR hearing OR whistleblower) government"

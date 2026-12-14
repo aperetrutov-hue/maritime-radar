@@ -895,8 +895,7 @@ For every group return one JSON object:
 - "key": stable short kebab-case name of the EVENT. Groups about the same event MUST share one key. Reuse a key from
   KNOWN EVENTS only when it is truly the same event.
 - "event": true for a real story a viewer would watch: accident, disaster, extreme weather, crash, explosion,
-  collapse, crime (manhunt, heist, murder case, verdict, shooting, escape, bodycam), sports moment or scandal
-  (record, injury, brawl, firing, death), animal attack, discovery, survival story, outage or hack, outbreak,
+  collapse, animal attack, discovery, survival story, outage or hack, outbreak,
   mystery, celebrity death or arrest, viral moment, rocket or space event, major official report.
   FALSE for politics, elections, policy, economy and markets news, opinion, routine business, reviews, gossip
   without an event, and ROUTINE SPORTS: game results, highlights, a trade, a first basket, a press-conference quote,
@@ -921,6 +920,7 @@ For every group return one JSON object:
    4-6 = regional or niche-only news. 0-3 = minor, local, or not an event.
   Raise the size for: proven YouTube demand, high Google Trends traffic, deaths and many people affected, a famous
   place, person or object, dramatic video, a clear "how did this happen?", a US link (the audience is in the US).
+- CRIME and SPORTS are out of scope (operator): still label them CRIME or SPORTS so they can be dropped.
 - "niche": one of FLIGHT, BOAT, RAIL, ROAD, ENG (bridges, tunnels, dams, buildings, plants, mines, grid), WEATHER,
   DISASTER (quake, volcano, tsunami, wildfire, landslide), SPACE, CRIME, SPORTS, ANIMALS, SCIENCE, TECH, MYSTERY,
   HEALTH, SURVIVAL, MONEY, VIRAL, CELEB, MILITARY, OTHER
@@ -1148,6 +1148,7 @@ def run_world(send=True, force=False):
 
 def eligible(s):
     """A real, fresh, peaceful event (crime and sports included; war, politics, markets never)."""
+    if s.get("niche") in (W.get("drop_niches") or []): return False  # operator 2026-12-14: no crime, no sports
     return bool(s.get("event") and s.get("fresh") and not s.get("war")) and \
         not CONFLICT.search(" ".join([s.get("title", ""), s.get("topic", ""), s.get("one_line", "")]))
 
