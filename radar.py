@@ -935,6 +935,9 @@ For every group return one JSON object:
   invent facts
 - "next": the next dated development that will bring a new wave of videos (bodycam release, NTSB preliminary report,
   arraignment, landfall, launch retry), or "" if none
+- "next_date": when "next" is expected, YYYY-MM-DD, or "" if unknown. Use known patterns when no date is given:
+  NTSB preliminary report about 30 days after a crash, NTSB final report 12-24 months, bodycam often 1-4 weeks,
+  first court appearance 1-3 days after an arrest.
 - "topic": 2-6 plain words naming the event, e.g. "Carlin tunnel fire, Nevada"
 - "one_line": one plain sentence with the key numbers (dead, injured, affected, magnitude, money) and the place.
   Only facts present in the evidence; never invent numbers.
@@ -1076,7 +1079,7 @@ def run_world(send=True, force=False):
         s.setdefault("last_dev", s["first"])
         s["size"] = max(s.get("size", 0), m["size"])
         s["us"], s["visual"] = max(s.get("us", 0), m.get("us", 0)), max(s.get("visual", 0), m.get("visual", 0))
-        for f_ in ("visual_what", "angle", "next"):
+        for f_ in ("visual_what", "angle", "next", "next_date"):
             if isinstance(r.get(f_), str) and r[f_].strip(): s[f_] = r[f_].strip()[:160]
         ys = m.get("yt", []) + ([s["yt_best"]] if s.get("yt_best") else [])
         if ys:
@@ -1091,6 +1094,10 @@ def run_world(send=True, force=False):
     for s in stories.values(): s["pot"] = potential(s)
     yt_check(stories, day)  # YouTube search for the strongest new events: demand, competition, footage
     for s in stories.values(): s["pot"] = potential(s)
+    try:
+        followups(stories, day, send)  # watchlist of big events: reports, bodycam, charges, verdicts (12 months)
+    except Exception as ex:
+        import traceback; traceback.print_exc(); print("followups failed:", repr(ex))
     # Telegram: only the very top, each event once; one UPDATE later if a big new wave comes (operator 2026-12-14)
     sent_today = day.setdefault("world_sent", [])
     recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
@@ -1202,6 +1209,117 @@ def yt_check(stories, day):
         if best and (not s.get("yt_best") or best["vph"] > s["yt_best"].get("vph", 0)):
             s["yt_best"] = dict(best, x=0)
 
+# ---------- FOLLOW-UPS (operator 2026-12-14: «we need to track followups somehow - like reports») ----------
+FOLLOW_WORDS = ('(report OR bodycam OR "body camera" OR "911 call" OR released OR footage OR charged OR arrested OR '
+                'indicted OR verdict OR sentenced OR lawsuit OR NTSB OR cause OR identified OR "death toll" OR investigation)')
+
+FOLLOW = """You track follow-ups of big news events for US YouTube news channels. Today is {today}.
+For each EVENT below you get fresh headlines (last 2 days) found by searching its name with follow-up words.
+Decide for each event whether there is a REAL NEW DEVELOPMENT that would start a new wave of YouTube videos:
+an official report (NTSB, police, coroner, fire marshal), bodycam / 911 / CCTV / court video released, an arrest,
+charges, verdict or sentence, a new death toll, a lawsuit, the cause found, a new discovery, a recall, a reopening.
+A headline that only retells the original event, or is about a DIFFERENT event, is NOT a development.
+
+Return a JSON array, one object per event that HAS a new development (leave the others out):
+{{"key": "...", "what": "one plain sentence: the new development with its key fact",
+  "kind": "report|video|arrest|charges|verdict|toll|lawsuit|cause|other", "size": 0-10 how big this new wave is
+  on YouTube, "headline": "the exact headline that shows it",
+  "next": "the next expected development or ''", "next_date": "YYYY-MM-DD or ''"}}
+
+EVENTS:
+{events}"""
+
+def followups(stories, day, send):
+    """Watchlist (12 months) of every event that was sent or reached potential 70: each is searched again with
+    follow-up words (young events every 6 h, older ones every 3 days, at most world.followup_checks_per_run per run).
+    Gemini confirms real new developments; size 7+ goes to Telegram as 🔁 FOLLOW-UP; all go to the board."""
+    wl = load("followups.json", {})
+    for key, s in stories.items():
+        if (s.get("sent") or s.get("pot", 0) >= W.get("followup_min_pot", 70)) and eligible(s):
+            f = wl.setdefault(key, {"topic": s.get("topic"), "niche": s.get("niche"), "first": s.get("first"),
+                                    "added": iso(NOW), "last_check": None, "waves": []})
+            f.update(topic=s.get("topic") or f["topic"], one_line=s.get("one_line", ""), link=s.get("link"))
+            if s.get("next"): f["next"], f["next_date"] = s["next"], s.get("next_date", "")
+    wl = {k_: f for k_, f in wl.items() if NOW - parse(f["added"]) < timedelta(days=365)}
+    def due(f):
+        age = NOW - parse(f.get("first") or f["added"])
+        gap = timedelta(hours=6) if age < timedelta(days=7) else timedelta(days=3)
+        nd = f.get("next_date") or ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", nd) and abs((NOW.date() - datetime.fromisoformat(nd).date()).days) <= 2:
+            gap = timedelta(hours=6)  # the expected report or hearing is around now: look often
+        return not f.get("last_check") or NOW - parse(f["last_check"]) > gap
+    todo = sorted([k_ for k_, f in wl.items() if due(f)], key=lambda k_: wl[k_].get("last_check") or "")
+    todo = todo[: W.get("followup_checks_per_run", 6)]
+    found = {}
+    for key in todo:
+        f = wl[key]; f["last_check"] = iso(NOW)
+        words = " ".join(w for w in re.findall(r"[A-Za-z0-9-]+", f["topic"] or "") if w.lower() not in WSTOP)[:80]
+        if not words: continue
+        try:
+            r = requests.get(gn_url(f"{words} {FOLLOW_WORDS}", "2d"), headers=UA, timeout=25)
+            if r.status_code != 200: print("followup search", r.status_code); break
+            ents = feedparser.parse(r.content).entries
+        except Exception as ex:
+            print("followup search fail", ex); break
+        time.sleep(1.5)
+        seen_t = {w_["headline"] for w_ in f["waves"]}
+        heads = []
+        for en in ents[:25]:
+            t = (en.get("title") or "").rsplit(" - ", 1)[0].strip()
+            pt = en.get("published_parsed")
+            if not t or t in seen_t or not pt: continue
+            if datetime(*pt[:6], tzinfo=timezone.utc) < NOW - timedelta(hours=48): continue
+            if not same_story(t, {"topic": f["topic"], "title": f.get("one_line", "")}, need=2): continue
+            heads.append({"t": t, "link": en.get("link"), "src": (en.get("source") or {}).get("title", "")})
+        if heads: found[key] = heads[:8]
+    save("followups.json", wl)
+    if not found: print(f"followups: {len(wl)} watched, {len(todo)} checked, nothing new"); return
+    ev = "\n".join(json.dumps({"key": k_, "event": wl[k_]["topic"], "what_happened": wl[k_].get("one_line", ""),
+                               "first_report": (wl[k_].get("first") or "")[:10],
+                               "fresh_headlines": [h["t"] + " (" + h["src"] + ")" for h in hs]}, ensure_ascii=False)
+                   for k_, hs in found.items())
+    try:
+        res = gemini(FOLLOW.format(today=local_today(), events=ev), day)
+    except AIError as ex:
+        print("followup AI failed:", ex); return
+    for r in res if isinstance(res, list) else []:
+        if not isinstance(r, dict) or r.get("key") not in found: continue
+        f, hs = wl[r["key"]], found[r["key"]]
+        h = next((x for x in hs if x["t"] == r.get("headline")), hs[0])
+        try: size = max(0, min(10, int(float(r.get("size") or 0))))
+        except (TypeError, ValueError): size = 0
+        wave = {"at": iso(NOW), "what": str(r.get("what") or "")[:240], "kind": str(r.get("kind") or "other")[:12],
+                "size": size, "headline": h["t"], "link": h["link"], "outlets": len({x["src"] for x in hs})}
+        if CONFLICT.search(wave["what"] + " " + wave["headline"]): continue
+        f["waves"] = (f["waves"] + [wave])[-12:]
+        if r.get("next"): f["next"], f["next_date"] = str(r["next"])[:160], str(r.get("next_date") or "")[:10]
+        st = stories.get(r["key"])
+        if st is not None: st["last_dev"] = iso(NOW)
+        recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")]
+        if size >= W.get("followup_tg_size", 7) and not recent:
+            text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
+                    f'<b>{e(f["topic"])}</b> (first report {dm(f.get("first") or f["added"])})\n{e(wave["what"])}\n'
+                    f'<a href="{e(wave["link"])}">{e(wave["headline"])}</a>'
+                    + (f'\n⏭ {e(f["next"])}' + (f' ({e(f["next_date"])})' if f.get("next_date") else "") if f.get("next") else ""))
+            if not send: print("WOULD SEND FOLLOW-UP:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); wave["tg"] = True
+            elif tg(text, preview=True): wave["tg"] = iso(NOW)
+    save("followups.json", wl)
+    print(f"followups: {len(wl)} watched, {len(todo)} checked, {len(found)} with fresh headlines")
+
+def followup_md():
+    wl = load("followups.json", {})
+    new = sorted([(f, w_) for f in wl.values() for w_ in f.get("waves", []) if NOW - parse(w_["at"]) < timedelta(days=3)],
+                 key=lambda x: x[1]["at"], reverse=True)
+    coming = sorted([f for f in wl.values() if re.fullmatch(r"\d{4}-\d{2}-\d{2}", f.get("next_date") or "")
+                     and datetime.fromisoformat(f["next_date"]).date() >= NOW.date() - timedelta(days=2)],
+                    key=lambda f: f["next_date"])
+    L = [f"\n## 🔁 FOLLOW-UPS (last 3 days) — {len(wl)} events watched for 12 months"]
+    L += [f'- **{w_["size"]}** {NICHE_ICON.get(f.get("niche"), "")} **{f["topic"]}** — {w_["kind"]}: {w_["what"]} · [news]({w_["link"]})'
+          for f, w_ in new[:25]] or ["- nothing new yet"]
+    L += ["\n## 📅 COMING UP (expected next developments)"]
+    L += [f'- {f["next_date"]} · {NICHE_ICON.get(f.get("niche"), "")} **{f["topic"]}** — {f.get("next", "")}' for f in coming[:30]] or ["- none dated yet"]
+    return "\n".join(L)
+
 BOARD_NICHES = ["CRIME", "WEATHER", "DISASTER", "FLIGHT", "ROAD", "RAIL", "BOAT", "ENG", "SPACE", "SPORTS", "CELEB",
                 "VIRAL", "ANIMALS", "SURVIVAL", "MYSTERY", "TECH", "HEALTH", "MONEY", "SCIENCE", "MILITARY", "OTHER"]
 
@@ -1247,6 +1365,7 @@ def write_board(stories, out_dir=None):
         (out / f"{n}.md").write_text(head + f"\n## {n}\n" + "\n".join(md(r) for r in rows[n]) + "\n")
     for f in out.glob("*.md"):
         if f.stem not in rows and f.stem != "README": f.unlink()
+    summary.insert(1, followup_md())
     (out / "README.md").write_text("\n".join(summary) + "\n")
 
 if __name__ == "__main__":

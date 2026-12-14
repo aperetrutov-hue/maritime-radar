@@ -140,6 +140,9 @@ world:
   yt_outlier_views: 200000
   yt_local_ratio: 30     # a local TV video at 30x its normal and 80K+ views = a story breaking out
   yt_local_views: 80000
+  followup_min_pot: 70   # events watched for follow-ups (reports, bodycam, charges, verdicts) for 12 months
+  followup_checks_per_run: 6
+  followup_tg_size: 7    # a new wave this big goes to Telegram as FOLLOW-UP
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
   max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)
   top_feeds:
