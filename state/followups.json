@@ -37,24 +37,24 @@
  "alabang-helicopter-crash": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:19:22+00:00",
-  "last_check": "2026-12-14T16:18:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UWpxMDBwUkxITndkUU5WdGhVSzJVWVdBNHQ3alRkblhyOUZzcGFqSlY2VnMwamJCdENqeXZrY2VGY1ZXdE1JQjhHZ2NoLTAtTUpMbUF2Z2lvcm5pYmh2RHJNbllQUWp1aVAtSS1Zclo?oc=5",
-  "next": "investigation findings",
-  "next_date": "2027-01-14",
+  "last_check": "2026-12-14T22:36:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTNvQ3lHOUU3Z1hoQmhFYTJQbUNTVlVidTk4SmhYMEctU3hLcUp4VnN2OFR0QmluWTBuM0R5VVpfTHZnUmFOOHY0cFZYaVJEb3NMSEh6b0FibnVCd1g5WHZmdUlCb1I1U2pMMGU5RXZJeXA1eXV6ay1OeUVuYlVyS2FDRmNhN2dQc2NrSWdLY0lZZVFFbzhpT05ERkZOMGdsdmlPb1dHelN2cUs5VFZkTQ?oc=5",
+  "next": "Aviation board preliminary findings",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "Five people sustain injuries when a helicopter carrying Santa Claus crashes during a Christmas event at Madrigal Business Park in Alabang.",
-  "topic": "Alabang helicopter crash",
+  "one_line": "Investigators in the Philippines stated strong winds may have contributed to the Alabang helicopter crash that injured five people.",
+  "topic": "Alabang helicopter crash investigation",
   "waves": []
  },
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
-  "last_check": "2026-12-14T16:18:51+00:00",
+  "last_check": "2026-12-14T22:36:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3BWWDFuSFN5Q09JOFdNLVJ4WDhCX2t1eVNuQ2dIcUxiMGtUZTBjSDFXZGdfZ2RGUVo3OFNvd1dwOHFzbV9QUUNDLUE0TnRra293V0ZUdUVyS09TQ2N0YjYtUW9INnJiUkRla2p4U2xOUVVLQ1NpdmM0UHNnSFR0YkcxX2NvUF9JZExDTHJfQ0VxR3pJU2J3MHZNaDB3YkFta0E?oc=5",
-  "next": "NTSB and DOT report",
-  "next_date": "2027-01-14",
+  "next": "Highway reopening inspection",
+  "next_date": "2026-12-18",
   "niche": "ROAD",
-  "one_line": "A massive fire involving fuel and propane trucks prompts a state of emergency and closes a major highway tunnel on I-80 in Nevada.",
+  "one_line": "A massive fuel and propane truck fire forced an emergency shutdown and state of emergency at the I-80 Carlin Tunnel in Nevada.",
   "topic": "Carlin tunnel fire Nevada I-80",
   "waves": [
    {
@@ -92,10 +92,10 @@
  "china-gansu-earthquake": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:25:00+00:00",
-  "last_check": "2026-12-14T16:18:51+00:00",
+  "last_check": "2026-12-14T22:36:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeldERERfXzI0a0VRX2VYemY3ZUMzTHlORm1paWxiU2ZmdldyZXA3MmlzMWxHWGQxRE9RTkJYbExnakJ1bnhaSWhlOXBpaWtlTFY4ZUZQNzlXMHg1MGdyN0xMalJudXd1eEE2WlQzSU5icnpSZEFleDh2QlRhdnZfVlBvOFRTZnVsSlF4em9vSk9SVk90?oc=5",
-  "next": "Rescue operation update",
-  "next_date": "2026-12-16",
+  "next": "Updated rescue and casualty reports from state media",
+  "next_date": "2026-12-17",
   "niche": "DISASTER",
   "one_line": "Rescuers rushed to respond after a deadly earthquake struck northwestern China, leaving dozens dead and trapping residents in freezing temperatures.",
   "topic": "China Gansu earthquake rescue response",
@@ -118,6 +118,15 @@
     "outlets": 8,
     "size": 7,
     "what": "The death toll from the magnitude 5.4 earthquake in China's Gansu province has risen to 62 as rescue operations are largely completed."
+   },
+   {
+    "at": "2026-12-14T22:36:15+00:00",
+    "headline": "Predawn Earthquake Flattens Villages in China’s Gansu Province, Killing at Least 62 as Rescuers Dig Through Snow in Subzero Cold — While Xi Jinping Orders an ‘All-Out’ Response From the G20 in Miami",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY01VQllTRWVRYk1MVUoxNE1VLTN4RDVMQkFUWXVmekY2eFFnNkc4T2xQa3lsM1NaTnlrRTRwQmlRbVJEY2pGVUZoRXdIb09TU3l6QnRiODloYWdYSWRwRGM2aXVCXzM5cm9GSHZyQktlcWV3R2ZrN1lUUDRnaFZKLUpSMjVKMnlfQXNnSTE3bUhHYnJfR21RTGNEZnVXS3p3S1VkQ0VB?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "what": "The death toll from the magnitude 5.8 earthquake in China's Gansu province rose to at least 61-62 as rescue efforts continue in subzero temperatures."
    }
   ]
  },
@@ -126,11 +135,11 @@
   "first": "2026-12-13T13:07:34+00:00",
   "last_check": "2026-12-14T18:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1c1WWJLN19rTVJMdjZHSC1qSFVXaUxGVmJWV1A3d0Y1RU90dWxrbTVHd3ZFQmw2enBsLS1zX3M0c0pGMFZYYllmS2RobWloM0NRRkhJVUZwVkF6dzVoQnMwaC1rMGtCOElUMDhFZ2ppMHJ4WjBQeXZzU3VYUUNvcWZvRjlGNmNkUTUwMkQ0cHVwVWNSM1BFWi1oUHltbHJOVldteG40UnZpLWZQZWc3bUVUY1IwOWxNalNoSUxEUmpILWRtQnZqZkZ3?oc=5",
-  "next": "crash investigation report",
+  "next": "Police accident report",
   "next_date": "2027-01-14",
   "niche": "ROAD",
-  "one_line": "Dramatic bodycam footage is released showing the fiery crash between a tractor-trailer and a state police cruiser in Union, Connecticut.",
-  "topic": "Connecticut I-84 cruiser crash bodycam",
+  "one_line": "Bodycam footage shows the fiery tractor-trailer crash involving a state police cruiser in Union.",
+  "topic": "Union Connecticut state police cruiser crash",
   "waves": [
    {
     "at": "2026-12-14T11:56:59+00:00",
@@ -156,14 +165,25 @@
  "deen-castronovo-death": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T16:28:55+00:00",
-  "last_check": "2026-12-14T16:18:51+00:00",
+  "last_check": "2026-12-14T22:36:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDQ1Rnc2V25qNkpZNnNaY0l3Q05oNl9feFJfcThReTFZVmthVzcwSWxscUpRZ19EUUlJSmgxMTVRRnl3YV9ub3B1NWRhM2FSRlNfbUhXaEx6Qmc0NnVkejN3dnpOS1lRajRObDNXWHpyWi1GY3hiZi1kZXNyMnRaeDMwVk9PV294d0I3cVB6dVk?oc=5",
-  "next": "Memorial service announcements",
-  "next_date": "2026-12-20",
+  "next": "Official coroner's medical examiner report",
+  "next_date": "2026-12-22",
   "niche": "CELEB",
   "one_line": "Longtime Journey drummer Deen Castronovo has died at the age of 62.",
   "topic": "Deen Castronovo death",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-14T22:36:15+00:00",
+    "headline": "Exclusive | Tragic new details in Journey drummer Deen Castronovo's sudden death at 62 revealed",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHhERk5qa0FqYm1ySmYxXzBMbEM2ZFI4V2U4cjhiWklLZUhBY2U4LWpremZDRmQ5LURSdU5qbDJWTC1qTVotOTd1cUM1eTl0LTBiTW5rd2lpREJQNFBpZkFUczM2S0ZqZ0U5RVR3ekNZeVZRRWFRY0tNQ3c0QjEwd2pRU2Z0cVdfTUc3Y3B3cDBrSGxhQTFNcW9mN2tpYmpaQlVKZmZkSm84RUhIODR2cDVuNnBVdHJuOHFHVlgtSlVWZWU2Q19N?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "tg": "2026-12-14T22:36:15+00:00",
+    "what": "New details emerged revealing that Journey drummer Deen Castronovo suffered a cardiac arrest during a private performance at Scottsdale Stadium prior to his death at age 62."
+   }
+  ]
  },
  "escaped-tiger-captured-india": {
   "added": "2026-12-14T10:00:56+00:00",
@@ -279,10 +299,10 @@
   "first": "2026-12-14T12:18:09+00:00",
   "last_check": "2026-12-14T20:11:08+00:00",
   "link": "https://youtu.be/vRSAfXmzBy8",
-  "next": "G20 final communiqué",
+  "next": "Summit closing statements",
   "next_date": "2026-12-16",
   "niche": "OTHER",
-  "one_line": "President Trump hosted international leaders and world figures for the G20 Summit at his Doral resort in Miami, Florida.",
+  "one_line": "President Trump hosted international leaders and world officials at the G20 summit in Doral, Florida.",
   "topic": "G20 summit Florida 2026",
   "waves": [
    {
@@ -313,12 +333,12 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T14:54:56+00:00",
   "last_check": "2026-12-14T16:47:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVB4cXZvME94MUlMRzcwNHNrZjZTWThTS1YyTHNlQWh3NHNBbEF3dldMY2J5dXk3VHVBdUJ0R055NHBxRjhDclducEU3YjJVMUpZdGt4cmZDMU1ZTVl2LW9ETGZjZ0ZvRFNvV1dKVFBxVEw4MEVmZ2xUY2hVSXVyMkVtWXVRbEJRdXpJQzNlTXpVaG1nMmZoOHUtYjhOWGotYWc?oc=5",
-  "next": "meteorological damage assessment",
+  "link": "https://youtu.be/ZHzc-isqFK0",
+  "next": "Storm damage assessment",
   "next_date": "2026-12-16",
   "niche": "WEATHER",
-  "one_line": "Severe thunderstorms swept across the Houston, Texas area, bringing large hail and strong winds under a severe thunderstorm watch.",
-  "topic": "Severe storms and hail hit Houston Texas area",
+  "one_line": "Severe thunderstorms brought heavy rain, damaging winds, and tornado warnings across Central Florida.",
+  "topic": "Severe storms and hail hit Florida",
   "waves": []
  },
  "howe-police-department-resignation": {
@@ -326,10 +346,10 @@
   "first": "2026-12-13T12:51:08+00:00",
   "last_check": "2026-12-14T19:42:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUZfQjhkWTFmeWg1RHZVTzQ3Z2FDRWludVhyUzh4MTdFY041UDVQbFNJQm9oa1liUlROMlQ0cWtGaVZxVktrTVg5ZmdyQmJub3ZxVnlGRzk5Z1ZzM3JpbUZXbjRtSWx0a2tISFRmWEhMSVAzS3hNblRpNXoxRGNUYktfUVUyblBfU1E?oc=5",
-  "next": "town council meeting",
-  "next_date": "2026-12-17",
+  "next": "Town council emergency meeting",
+  "next_date": "2026-12-18",
   "niche": "VIRAL",
-  "one_line": "The police chief and entire police force in Howe, Oklahoma, resign following widespread outrage over bodycam footage showing the tasing and pepper-spraying of a 70-year-old woman.",
+  "one_line": "The police chief and all officers in Howe, Oklahoma, resigned after bodycam footage showed a 70-year-old woman pepper-sprayed and tased.",
   "topic": "Howe Oklahoma police department resigns",
   "waves": [
    {
@@ -357,11 +377,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
   "last_check": "2026-12-14T16:47:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDNCcDhnSUM3Q21IRkR0WkxzMWRPd0tpRE1mTDRVYzlvREhFbVhtMjJnYzZXdDBneURCcGQyM2dnUGlBQmNydDhvWmRCRXdQdEtEUHJlR182M1VGOWE4ODZraktKNjZDZ2tmd2FZSm1LNDNXSFBLWkZYMXRYSFhZOV9xQmt1c18tUlRtWHhkaURpdXViZ2dIZFJrU09qR1k3Y1VnMUR4MzBRWjNxQmQ3c3lR?oc=5",
-  "next": "Rescue operation progress report",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
+  "next": "Rescue operation status",
   "next_date": "2026-12-16",
   "niche": "ENG",
-  "one_line": "Angry families clashed with police outside a West Bengal coal mine where dozens of workers remained trapped following an explosion.",
+  "one_line": "At least 2 people were killed and nearly 50 miners were trapped following a methane gas explosion at an eastern India coal mine.",
   "topic": "West Bengal coal mine explosion",
   "waves": [
    {
@@ -384,6 +404,18 @@
    }
   ]
  },
+ "indiana-mall-shooting": {
+  "added": "2026-12-14T22:36:15+00:00",
+  "first": "2026-12-13T23:00:57+00:00",
+  "last_check": "2026-12-14T22:36:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2wwMFY4Ni11NU5Pc01WUFBqOXpMcndRQU9MeUFud2hSdjN2ZXk3VUFoWV9LM00wY2ZSWWdWS0p3OU0wak90UlAxVVllQ0NxeGV2SGgxMmkyUFpnZ2RjSXBOeTZXTTNXLVo4Qnd2LTBfT2ZoUU0td0JCR3RoNFBseDVmRFFwaXJVR2RPenFhUTlJR1FZbklZWFdNM21LYWdKMWpiYmxQUl9qOElMSHdsYTVSYTdieXhXWGVzVUNiM2c?oc=5",
+  "next": "Attorney general review",
+  "next_date": "2026-12-20",
+  "niche": "VIRAL",
+  "one_line": "Law enforcement agencies released bodycam and surveillance footage from recent officer-involved shooting incidents.",
+  "topic": "Police bodycam video release of shooting",
+  "waves": []
+ },
  "indonesia-military-helicopter-crash": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:43:39+00:00",
@@ -400,11 +432,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-14T17:16:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0FBRngyckdjNW12NUkyZWxQSFV2N1lpSTBodE5aOVdCdzJvckJaRUY1WHh2QU9qeWFqUi0tMUR0WmIteWs4cmxweWl5VDVvcEZHcUpETEdLUk4xa2xyWHVJbUVEYVFJMVpDTDFReV9jdm0wb25SUG43Ull6SHB3eUxGQ19naEhoYi1WcVdmUmx3NW9zeUJtSFRiMW1qelZXTWRqZEp0amh1b253cXlZSV9lRE4xMXVZOERjeTdOUEtYS2dhQjA3bDRRUQ?oc=5",
-  "next": "USGS activity report",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc2lNcmNZOWk1T1V3eWoyMjA4ZWtoZVFWai1CWVdWbkl6U2dIMHJwSTA0enB5TUhmVzRyRXdvdkxmelBlbzdMRXRleG1RQ3JTblVhcGN5Q2hFbUxGNFFlN2RsUVVOUmZFOGdxUGpnTGN0ejF3cFlRWEhkNVhudFFPZnFKeEJsUWw3Q2s1VF9mQjVmRC1kU3g4ZFh2QTNjOHFjLVhpOE4wN1c1aEZVQnY2X19tR0VJWFhsRFc3T1JWMExYajdTU1A4ZUM2UVNTZ3hna0IyUHlsY2diVUtBbHliZFZ2VzlyS21oajdpbg?oc=5",
+  "next": "Volcano advisory update",
   "next_date": "2026-12-16",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano resumed erupting, sending plumes of molten lava into the crater as officials raised alert levels.",
+  "one_line": "Hawaii's Kilauea volcano erupted spectacularly, sending ash plumes 10,000 feet high and spewing molten lava.",
   "topic": "Kilauea volcano eruption Hawaii",
   "waves": [
    {
@@ -422,11 +454,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T13:43:05+00:00",
   "last_check": "2026-12-14T16:47:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMEpMRWdZU1NxaUJOZld3eC02OGZFbmdXMXQwOUNPMnZmQmdhTl9ibTRwMWZOZVRIVVktN0tQRHZnaWZ6S0dKZ1dWYy1DcVZteU9xSVNxbFVYdjk2MWJ5NERRNGc0elZJ?oc=5",
-  "next": "memorial announcements",
-  "next_date": "2026-12-21",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmV4cGJlNDBOUU1vejdsT0N6Y1ItS0lWcml3MENXMVdjT1d6YWItU014Ty1OT0JZUGlydXlzRlhhRTdjcHh6MkV4MjVIT2s5cTVlSGVWV2IyQkl3aXFVWTJVSm15YjFSWmN5OFlWWUVqUDZpdGNhbTRiOTZZVG1zNDJmWEZ5eEJGeWJPLWdmWWlUczN6V21RTGkzQVh1SDh5emfSAacBQVVfeXFMTzE3Um00YVFadHJ0YUkwbzB1WnFZTDVjbExEb2RaREZFRFhOVUUxZzYxQ056Nk1XY3RZY1pFdFFWMGhZbmJUMFRRSjMzSzlPNmE4UTR3elBUT01zaVhDbHJJbzgxRlRPdHJkYUZsVkw0ZFMwUEJVLTBWLW5rdzFGMnZSaEtYc1NEbTBHeFJjZHZ2R3RCWjZodnFUZmNnTHRrUXhwVURBNkU?oc=5",
+  "next": "Memorial service announcements",
+  "next_date": "2026-12-22",
   "niche": "CELEB",
-  "one_line": "Lee Majors, the iconic television star of 'The Six Million Dollar Man' and 'The Fall Guy', has died at age 87.",
+  "one_line": "Iconic television star Lee Majors, famous for 'The Six Million Dollar Man' and 'The Fall Guy', passed away at 87.",
   "topic": "Lee Majors death at 87",
   "waves": []
  },
@@ -515,10 +547,10 @@
   "first": "2026-12-14T11:37:12+00:00",
   "last_check": "2026-12-14T22:07:12+00:00",
   "link": "https://youtu.be/f8R4l9P_MCo",
-  "next": "Medical update on her condition from the hospital or police",
-  "next_date": "2026-12-18",
+  "next": "Medical update",
+  "next_date": "2026-12-20",
   "niche": "SURVIVAL",
-  "one_line": "A missing Howard University dental student was found in the ICU after being hit by a car.",
+  "one_line": "A missing Howard University dental student was found in the ICU after being struck by a car.",
   "topic": "Howard University student found in ICU",
   "waves": [
    {
@@ -538,8 +570,8 @@
   "first": "2026-12-13T12:31:45+00:00",
   "last_check": "2026-12-14T22:07:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00a2xEbXBrUUc5dl8taWJ3RklNb2Q5RG1Ka0ZYYkNxM1FISnMwMWZITDRVeFI4ZGNVajJHQm1tcWVJOEpEX0I1eW94aGJkbmtEamIzbE9sSmxvTjJzU1FBaDdPQ29ZQk5WcS1HbjVub0dBWEo4VFdsbw?oc=5",
-  "next": "Analysis of the specific UFO files by investigative journalists",
-  "next_date": "2026-12-20",
+  "next": "next DoD UFO archive release",
+  "next_date": "2027-03-14",
   "niche": "MYSTERY",
   "one_line": "The Pentagon has released 81 new UAP files, bringing the archive total to 602 entries including an unresolved 2026 sighting.",
   "topic": "Pentagon UFO files release December 2026",
@@ -564,15 +596,37 @@
    }
   ]
  },
+ "rocket-lab-viasat-launch": {
+  "added": "2026-12-14T22:36:15+00:00",
+  "first": "2026-12-14T13:30:00+00:00",
+  "last_check": "2026-12-14T22:36:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3BsNzBsS3g2UXktSmFiZ1pLd0RVWVNkNzBibWQyTGpMVzhEVGM5OTNZejhCbGpIY2VzX2l0X295UVBiVTZHOUd3dGNEdGhhMWJGc0FwVkNkTnotbjlna3hsblZOVXdJMTRkN3JHdEFTU3ZlN1FkMlNYMVFhVXE5dHJXdlFiMEtyMTJLR1BhZkFRZEF3UDJjamlETXJyQWRiY3ZuR2dGcWU5VFNiWGdRM0YzbHhFazVvNnFN?oc=5",
+  "next": "First satellite bus delivery milestone or launch schedule announcement",
+  "next_date": "2027-06-30",
+  "niche": "SPACE",
+  "one_line": "Rocket Lab secured a $591M Viasat contract and set an annual launch record with its 23rd successful Electron mission.",
+  "topic": "Rocket Lab Viasat satellite bus contract",
+  "waves": [
+   {
+    "at": "2026-12-14T22:36:15+00:00",
+    "headline": "Rocket Lab Wins a $591 Million Contract to Build Satellite Buses for Viasat",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHlYOFJGZ0IyVzlsdUVYRzhlM1JfSllWd3BEQkhNaVNmbE9NNzc5enJYUmpCNHkzMjI5WVBOQ2tldjNQbENQTXpMdzFpNVBlTXBLM2JXQ2R0UU1GQWw4LWExMmJtMEdGMUJucTE3MGVpajRIR1VRdHVfbEZyS0xhekJDc3JaendvUFNFQjhTSQ?oc=5",
+    "outlets": 3,
+    "size": 6,
+    "what": "Rocket Lab secured a $591 million contract from Viasat to build 160 satellite buses."
+   }
+  ]
+ },
  "santa-helicopter-crash-philippines": {
   "added": "2026-12-14T21:09:18+00:00",
   "first": "2026-12-13T17:17:56+00:00",
   "last_check": "2026-12-14T21:09:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3A5dVNoNmw3d0RrVXl5MmVGal9GbGFVdzZaZFlIcmN2aVNRZ2M0NVFmSWM3QWs0Z0pDdU41V1QzY0dpRG5GM19jWlVTVzdhTG8zaTNmU3RONzFBcmhLQVNyMGJiMWhYV2lDNFNLNV9wMzk4Y1A1WFdkQ3VQM3R4c3JMUHBGVHp1OWJwd1Zuc0MtSXpRTWdvZVFIengtakNZZG5ENg?oc=5",
-  "next": "Aviation accident investigation report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9raFJRSktRY2dUTHp1MXp0UVhHTlRMcTZQYTVNejFKakcxSW8xakxYUmh1WDJGY3BGclh6Mi0zUjREOTgta09POXE0ZGlPT3RtNlFfbVF3?oc=5",
+  "next": "Aviation accident report",
+  "next_date": "2027-01-14",
   "niche": "FLIGHT",
-  "one_line": "A helicopter carrying a person dressed as Santa Claus crashed during a Christmas event in the Philippines, injuring five people.",
+  "one_line": "Five people were injured after a helicopter carrying a person dressed as Santa Claus spun out of control and crashed in the Philippines.",
   "topic": "Santa helicopter crash Philippines",
   "waves": [
    {
@@ -622,12 +676,12 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T19:01:06+00:00",
   "last_check": "2026-12-14T16:47:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWZPd0FGLXgtT2t2VUZUbzJmZGdyMkNFbGt5Mm5hYjltOWJkSk5ldS1yaXZ0LWQ4c05IckpHcDBnYXlmU0lqRmd3ejJwZEpTZXFLLVdOMU9ySVVHQTdyZXN1ZUpYY1NwZVJadFhMQnlJX0Y0OEZzOFQ2dngzU1VUeWFkUmpXcjFsdTZlZlpGLWRueUVHS0FBbWtaY1BuaUY1UlR6NWlpbERBZHNYSnh6d1V6OUxXcUJf?oc=5",
-  "next": "Weather advisory updates",
+  "link": "https://weather.com/2026/12/14/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
+  "next": "Storm path updates",
   "next_date": "2026-12-16",
   "niche": "WEATHER",
-  "one_line": "An atmospheric river brought heavy rain and strong wind gusts across Washington and the Pacific Northwest.",
-  "topic": "Atmospheric river brings heavy rain to Washington",
+  "one_line": "A powerful winter storm shaped by El Niño took aim at 210 million people across 25 states with heavy rain and snow.",
+  "topic": "Severe winter storm hits East Coast and Midwest",
   "waves": []
  },
  "spacex-ussf-321-launch": {
@@ -635,10 +689,10 @@
   "first": "2026-12-13T12:59:40+00:00",
   "last_check": "2026-12-14T17:45:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGQ4dkg5U1NxT2RBblZUajdYX21kMDVNTmg3QmloanBOT0hDNGhpSjV0VFBFMlZmUDlkRHRwSXVmS1RzYnZ2bnZQX1pEM0phYld5ZDJpM0kwUllyTGE4UUR3aE41bXBEUk1RaERXTXZib3VpM014MUdPTjRiNzJDUHMxTnEyNTFHY1dxVlNFLVlkQlFlSkZpOERWQk9KRzVPVWtEUWJETkg2ak4tQlZhYVJnTmJ3ZEwt?oc=5",
-  "next": "Starship Flight 16 static fire test",
-  "next_date": "2026-12-20",
+  "next": "Booster static fire test",
+  "next_date": "2026-12-28",
   "niche": "SPACE",
-  "one_line": "A SpaceX Starship Super Heavy booster arrived in Florida as preparations ramp up for launches from the Space Coast.",
+  "one_line": "SpaceX's giant Super Heavy booster arrived at the Space Coast in Florida ahead of historic Starship launch tests.",
   "topic": "SpaceX Starship Super Heavy booster arrives in Florida",
   "waves": [
    {

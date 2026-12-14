@@ -3709,6 +3709,41 @@
   "topic": "Brevard County road rage arrest",
   "us": true
  },
+ "bright-field-ship-disaster-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T22:36:15+00:00",
+  "headlines": [
+   "30 years ago: The Bright Field ship disaster in New Orleans"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:36:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzU5Rk4xbTdIZGpqanBNcmJzSjV3dkFza0ZBdUpiRmtCN1BSNVp5VGhxaDJXOXRKdWExUVZIdlBMZ2xIOUM4R0NyQUZfYklSaUlyY2F1V1RxY19BbWpSdGlReFR1YVpFd3pTV1gxeXVPRS1qcDhOMnQ4bnd4a3FkSzNYRzllWndBM2R1dDZuSHpEZ0MyRGp1bEx6UHJDVnd3RW8wSV9OMDgyQWhtM0E?oc=5",
+   "published": "2026-12-14T14:32:18+00:00",
+   "title": "30 years ago: The Bright Field ship disaster in New Orleans"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzU5Rk4xbTdIZGpqanBNcmJzSjV3dkFza0ZBdUpiRmtCN1BSNVp5VGhxaDJXOXRKdWExUVZIdlBMZ2xIOUM4R0NyQUZfYklSaUlyY2F1V1RxY19BbWpSdGlReFR1YVpFd3pTV1gxeXVPRS1qcDhOMnQ4bnd4a3FkSzNYRzllWndBM2R1dDZuSHpEZ0MyRGp1bEx6UHJDVnd3RW8wSV9OMDgyQWhtM0E?oc=5",
+  "names": [
+   "Bright Field"
+  ],
+  "one_line": "Marking the 30th anniversary of the Bright Field ship disaster in New Orleans.",
+  "recent": [
+   {
+    "published": "2026-12-14T14:32:18+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "30 years ago: The Bright Field ship disaster in New Orleans",
+  "topic": "Bright Field ship disaster anniversary",
+  "us": true
+ },
  "brighton-charity-superyacht-donation": {
   "alerted": null,
   "big_sent": false,
@@ -5462,33 +5497,40 @@
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
    "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
-   "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team"
+   "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
+   "Carnival Festivale floats out at Meyer Werft and names senior officers"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-marks-festivales-float-out-and-names-senior-leadership-team/",
-   "published": "2026-12-14T17:18:45+00:00",
-   "title": "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0JsX0lxSUI5ekNYZ0tXdGRya0loS2F6R0tCS0dLOE5nOXhvMENYX3FIUjFIa1RtdTZ2cjZvSS1JNERkUS1ZSzJnc1hFX1IwREdqMU5sWFAtWnlPUmxrVDk0dmlQaFB1UnlHLWRzTjNyZWVoWkZTOTdzSHFOOWdHWjRwd09kYW9qeDFlYVRYUF84US00Z01FMWJud2ZublBYN09vSXA1bERjZDRqVld1cTdDZnlSVGlBSFVBbXBwUktVUkJqWWlr?oc=5",
+   "published": "2026-12-14T19:35:07+00:00",
+   "title": "Carnival Festivale floats out at Meyer Werft and names senior officers"
   },
-  "link": "https://www.cruisehive.com/carnival-festivale-floats-out-without-its-whale-tail-funnel/228099",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0JsX0lxSUI5ekNYZ0tXdGRya0loS2F6R0tCS0dLOE5nOXhvMENYX3FIUjFIa1RtdTZ2cjZvSS1JNERkUS1ZSzJnc1hFX1IwREdqMU5sWFAtWnlPUmxrVDk0dmlQaFB1UnlHLWRzTjNyZWVoWkZTOTdzSHFOOWdHWjRwd09kYW9qeDFlYVRYUF84US00Z01FMWJud2ZublBYN09vSXA1bERjZDRqVld1cTdDZnlSVGlBSFVBbXBwUktVUkJqWWlr?oc=5",
   "names": [
    "Carnival Festivale"
   ],
-  "one_line": "The new cruise ship Carnival Festivale floated out from the Meyer Werft shipyard in Germany without its funnel.",
+  "one_line": "The Carnival Festivale floated out at Meyer Werft and named its senior officers.",
   "recent": [
    {
     "published": "2026-12-14T17:18:45+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T19:35:07+00:00",
+    "source": "Data Portuaria",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "Cruise Hive",
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "Data Portuaria"
   ],
-  "title": "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
+  "title": "Carnival Festivale floats out at Meyer Werft and names senior officers",
   "topic": "Carnival Festivale shipyard float out",
   "us": true
  },
@@ -6537,14 +6579,15 @@
   "breaking": false,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes"
+   "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
+   "Security Vessel News Roundup | December 15 – Portuguese drone carrier, Chinese semi-submersible salvage ship and more"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to/?utm_source=rss&utm_medium=rss&utm_campaign=china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to",
-   "published": "2026-12-14T13:45:58+00:00",
-   "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes"
+   "link": "https://www.bairdmaritime.com/security/security-vessel-news-roundup-december-15-portuguese-drone-carrier-chinese-semi-submersible-salvage-ship-and-more",
+   "published": "2026-12-14T22:13:55+00:00",
+   "title": "Security Vessel News Roundup | December 15 – Portuguese drone carrier, Chinese semi-submersible salvage ship and more"
   },
   "link": "https://www.marineinsight.com/china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to/?utm_source=rss&utm_medium=rss&utm_campaign=china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to",
   "names": [],
@@ -6554,11 +6597,17 @@
     "published": "2026-12-14T13:45:58+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T22:13:55+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "Baird Maritime"
   ],
   "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
   "topic": "New heavy salvage ship build",
@@ -8676,40 +8725,6 @@
   ],
   "title": "Costa Rica Seizes 14.5 Tonnes of Drugs in Largest Single Operation",
   "topic": "Costa Rica drug seizure",
-  "us": true
- },
- "cota-driver-red-light-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-07T22:10:09+00:00",
-  "headlines": [
-   "COTA driver ran red light before crash that killed 2: report"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:10:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1ndlNBMmhkZFltcU9HWkhoNzdJdGoycTQyY2xQR18zaWZGWng1YkFuQUNQcWtNaENnZ1ZfejVXazhwQW9LRnJLNkx5SWJUUnNXNWRZTUlGRXR1Z3g4bDdiUFp6VmhSUjlWa19pRFk3QUFlQjJQay16QnZQSHZ0WnBwaDZfbE0tNGRQWjVfQ1M2azN0T0MxMlNrZmhYeEh0bkEwVWc5ZXNLV3paVkZTRE1wZmxXX1d3UFdISG43QjMyNWVNTkVoZEotYjhQeTRydmtvRWl0djZvdXBXdTB5Qg?oc=5",
-   "published": "2026-12-07T22:05:19+00:00",
-   "title": "COTA driver ran red light before crash that killed 2: report"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1ndlNBMmhkZFltcU9HWkhoNzdJdGoycTQyY2xQR18zaWZGWng1YkFuQUNQcWtNaENnZ1ZfejVXazhwQW9LRnJLNkx5SWJUUnNXNWRZTUlGRXR1Z3g4bDdiUFp6VmhSUjlWa19pRFk3QUFlQjJQay16QnZQSHZ0WnBwaDZfbE0tNGRQWjVfQ1M2azN0T0MxMlNrZmhYeEh0bkEwVWc5ZXNLV3paVkZTRE1wZmxXX1d3UFdISG43QjMyNWVNTkVoZEotYjhQeTRydmtvRWl0djZvdXBXdTB5Qg?oc=5",
-  "names": [],
-  "one_line": "A report revealed a COTA driver ran a red light prior to a fatal traffic collision.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:05:19+00:00",
-    "source": "WPDE",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WPDE"
-  ],
-  "title": "COTA driver ran red light before crash that killed 2: report",
-  "topic": "COTA bus fatal crash report",
   "us": true
  },
  "cottonwood-head-on-crash": {
@@ -13218,19 +13233,19 @@
   "eff": 50,
   "first_seen": "2026-12-04T04:48:05+00:00",
   "headlines": [
-   "Gabe Newell wanted to sell physical Counter-Strike knives on Steam according to ex-Valve dev",
    "Oceanco unveils crew-focused refit of Gabe Newell’s 72m Indratus",
    "Good guy Gabe Newell listened to his crew again, spending eight months removing every guest room on his 236-foot superyacht so 26 workers could get a private cinema, games room, gym, and hospital.",
    "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift",
    "Jeff Bezos' $500 million Koru needed three massive fuel trucks and over 26,000 gallons of diesel to leave New Zealand, a $150,000 fill-up that covers barely a day of the sailing yacht's upkeep",
-   "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years"
+   "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years",
+   "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell"
   ],
   "hot": "gabe-newell-leviathan-superyacht",
-  "last_seen": "2026-12-14T18:34:15+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMnJ0V3JmMzBvSXhyei1aV1BGMmY0emt0a3lRak5PMjhqRDFOdzVoYUF4YXdtMzNjQ1lRdmRURXh2MlV5cUx2cmdnNmx6LW5HZzZNeGVTRV9HNDhiVXRVaWJ0d29SS2J6YzhmanRXY0dvWmN5blAtd2dsenVNY0VSWlJKd3VlRXQ4MFZYTzZHdFFxOGkwdzVOVUJ2eXY4RGsyMWh3Q2cxWHBVU2pmM3ZLa3N4SmR4ZjBQeUhUNThFXzA3WWR1RWlGNWxVOTYwY2xhQ1FUdG1JbjM1ZWtVWlM5aGhuRnRXRWwzOGo4eTltTFpLOTFrYk9SLVRGdG1tRlJ5eUY5aUpoNlpYUQ?oc=5",
-   "published": "2026-12-14T16:48:51+00:00",
-   "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years"
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQclh0Q1M5N3NJNm1UZFJEMktUaXIzQ3I4S0hCU1dRWGl4Sk5zVkVkRHZVazhqVU1nbFhFVHFxN2pQaGIwOFRRZWYyZURZUEQ0eHFkNWs0Rlg5X2d2enhyVE1GS0FKbGFhdC1NSTZSNWtfMHcyTkx6aXNoUHJpNGwwSVNmeU1ybkx4N25mT09mUjJ2X3NmdjVuSGZQZERiTmV6YlpnalBtenk5YXJCVGdCVWZRaUJ0cmdidWVkbWotZklvdXd5TV9CaW51Ukt6N2NFWVZhZ2dB?oc=5",
+   "published": "2026-12-14T20:17:01+00:00",
+   "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05cU1ETXRFeDlNVXNsUnV4dWtONW54VzhQdEZGZnBzNm1BUlU2bkVvbFdtbW15cU4tVUlIXzJDcGxRazlBbm1CZ05NdDA1OWpuamVGVUJhRXNiZ2NYUXZZWmF5bTB4aHc5VUtycUxweGU4OWJKWnpSeHVReFcyQQ?oc=5",
   "names": [
@@ -13244,6 +13259,11 @@
     "published": "2026-12-14T16:48:51+00:00",
     "source": "GamesRadar+",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T20:17:01+00:00",
+    "source": "PC Gamer",
+    "trade": false
    }
   ],
   "score": 70,
@@ -13252,7 +13272,8 @@
    "SuperYacht Times",
    "Luxurylaunches",
    "Business Insider",
-   "GamesRadar+"
+   "GamesRadar+",
+   "PC Gamer"
   ],
   "title": "Good guy Gabe Newell listened to his crew again, spending eight months removing every guest room on his 236-foot superyacht so 26 workers could get a private cinema, games room, gym, and hospital.",
   "topic": "Valve and Gabe Newell interview history",
@@ -16113,6 +16134,39 @@
   "topic": "Interstate 20 crash Waskom",
   "us": true
  },
+ "i40-reopened-semi-overturned": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T22:36:15+00:00",
+  "headlines": [
+   "I-40 reopened after semi overturned"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:36:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDYxX3dNMDhBQXBTSzBPRDc3OGs5T1AtRkc2al9reXZBV2lSOHhEMWVyZkV5bTRWTHJwVThWdGs2YVZJV2FjUzBsMVhCa2h1OENFbk1KXzhKTDBmSnhIMTdsNllrUGV0SjgyNmpPOURCbWxSaEs1V1dFYjduUHZkaTJmNy1KU3FCYXZidWZ2ZVJFY1ZN?oc=5",
+   "published": "2026-12-14T21:03:25+00:00",
+   "title": "I-40 reopened after semi overturned"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDYxX3dNMDhBQXBTSzBPRDc3OGs5T1AtRkc2al9reXZBV2lSOHhEMWVyZkV5bTRWTHJwVThWdGs2YVZJV2FjUzBsMVhCa2h1OENFbk1KXzhKTDBmSnhIMTdsNllrUGV0SjgyNmpPOURCbWxSaEs1V1dFYjduUHZkaTJmNy1KU3FCYXZidWZ2ZVJFY1ZN?oc=5",
+  "names": [],
+  "one_line": "Interstate 40 reopened following an overturned semi-truck incident.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:03:25+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "I-40 reopened after semi overturned",
+  "topic": "I-40 highway semi-truck crash",
+  "us": true
+ },
  "i41-menomonee-falls-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16144,6 +16198,33 @@
   ],
   "title": "I-41 crash in Menomonee Falls Monday, southbound lanes closed",
   "topic": "I-41 Menomonee Falls crash",
+  "us": true
+ },
+ "i84-baker-city-closure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-14T22:36:15+00:00",
+  "headlines": [
+   "Section of westbound I-84 closed between Baker City and La Grande"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:36:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWg5c3FuWHBfQUduZ0VETEtwLWUxdGd2d3d0YTVBM3llMVZuWE5QN0ZacnAtWEVlQVhacVpDODFTLUg0NVNGV01KUnJ4aUdYTjR6LU5zMnlOdkFhS3BrWEoxZjR5T2RKTVpmRkpkSEhMUE96NXV1YkhVQnVud3RtUV8xbS1tRnBqc3FLSG53QWZtU1VHUzJjQjF0dFpUcHFqS2kwUTNjdU5oa0t1Tm04TksyM1lJTGJ3b2NCT2xnaVVBX1B2Y1c1bG5yY01DVkE?oc=5",
+   "published": "2026-12-13T23:45:24+00:00",
+   "title": "Section of westbound I-84 closed between Baker City and La Grande"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWg5c3FuWHBfQUduZ0VETEtwLWUxdGd2d3d0YTVBM3llMVZuWE5QN0ZacnAtWEVlQVhacVpDODFTLUg0NVNGV01KUnJ4aUdYTjR6LU5zMnlOdkFhS3BrWEoxZjR5T2RKTVpmRkpkSEhMUE96NXV1YkhVQnVud3RtUV8xbS1tRnBqc3FLSG53QWZtU1VHUzJjQjF0dFpUcHFqS2kwUTNjdU5oa0t1Tm04TksyM1lJTGJ3b2NCT2xnaVVBX1B2Y1c1bG5yY01DVkE?oc=5",
+  "names": [],
+  "one_line": "A section of westbound Interstate 84 was closed between Baker City and La Grande.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Section of westbound I-84 closed between Baker City and La Grande",
+  "topic": "I-84 highway section closed",
   "us": true
  },
  "i85-anderson-county-crash": {
@@ -27181,42 +27262,6 @@
   "topic": "Fog disrupts ferry services",
   "us": false
  },
- "paul-zukunft-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-07T22:10:09+00:00",
-  "headlines": [
-   "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:10:09+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident",
-   "published": "2026-12-07T21:43:00+00:00",
-   "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident"
-  },
-  "link": "https://maritime-executive.com/article/former-uscg-commandant-adm-paul-zukunft-dies-in-an-accident",
-  "names": [
-   "Paul Zukunft"
-  ],
-  "one_line": "Former U.S. Coast Guard Commandant Admiral Paul Zukunft died at age 71 following an accidental fall at his church.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:43:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Former USCG Commandant Adm. Paul Zukunft Dies in an Accident",
-  "topic": "Former USCG Commandant death",
-  "us": true
- },
  "pdc-highway-dump-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -27566,40 +27611,6 @@
   "topic": "Pipeline Masters surfing live chat",
   "us": true
  },
- "piper-comanche-crash-grand-canyon": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-07T22:10:09+00:00",
-  "headlines": [
-   "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:10:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWpBbnJ6MnJ5MVRNMGltM3dTZXpTb0ZMODNVWE0tQ1pPVFVqT3RaUFQ4V0htc1B0cG5PUjExRE9CV3FGejVQdGxEc2kwb2dZa1pvS0dhNExZdnBCZHRHamxsNkY0NTRPWU5rVGk4STh6ZzUzSlI0V3F3YU5BUjdmei10RkNzTkZXNzkxWEZzYTI1S0JDeGJCUmZ0eUZMRDdhUVpUSllWZkNqSms?oc=5",
-   "published": "2026-12-07T21:15:00+00:00",
-   "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWpBbnJ6MnJ5MVRNMGltM3dTZXpTb0ZMODNVWE0tQ1pPVFVqT3RaUFQ4V0htc1B0cG5PUjExRE9CV3FGejVQdGxEc2kwb2dZa1pvS0dhNExZdnBCZHRHamxsNkY0NTRPWU5rVGk4STh6ZzUzSlI0V3F3YU5BUjdmei10RkNzTkZXNzkxWEZzYTI1S0JDeGJCUmZ0eUZMRDdhUVpUSllWZkNqSms?oc=5",
-  "names": [],
-  "one_line": "The NTSB released a preliminary report on a fatal Piper Comanche airplane crash near the Grand Canyon.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:15:00+00:00",
-    "source": "FLYING Magazine",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "FLYING Magazine"
-  ],
-  "title": "NTSB Releases Preliminary Report on Fatal Piper Comanche Crash Near Grand Canyon",
-  "topic": "Piper Comanche crash report",
-  "us": true
- },
  "piscataway-condo-fire": {
   "alerted": null,
   "big_sent": false,
@@ -27635,42 +27646,6 @@
   "title": "Heavy fire rips through multiple condos in Piscataway",
   "topic": "Piscataway condo fire",
   "us": true
- },
- "pitt-meadows-serious-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T22:10:09+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-07T22:10:09+00:00",
-  "headlines": [
-   "Serious collision in Pitt Meadows under investigation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T22:10:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXA2OERNVDJSTk1QWFk2NmNZU0dKa1hWNE05OGRLVVNYeVRhN3cwTkhSYkx6aXhWamNyQmNCaFlMVXRRa1pHUmpEN0k1X2ZPc3JFcWtOVDd5TTVqejBfVlJpSU9nSF9LYURkZ3E2ak1XTGV3cVl3TkRjS0Zmdlg3Qy0wNDUwWi01MXBGVFVnQkp6UXRHVUN6OEtSaw?oc=5",
-   "published": "2026-12-07T22:02:42+00:00",
-   "title": "Serious collision in Pitt Meadows under investigation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXA2OERNVDJSTk1QWFk2NmNZU0dKa1hWNE05OGRLVVNYeVRhN3cwTkhSYkx6aXhWamNyQmNCaFlMVXRRa1pHUmpEN0k1X2ZPc3JFcWtOVDd5TTVqejBfVlJpSU9nSF9LYURkZ3E2ak1XTGV3cVl3TkRjS0Zmdlg3Qy0wNDUwWi01MXBGVFVnQkp6UXRHVUN6OEtSaw?oc=5",
-  "names": [],
-  "one_line": "Police launched an investigation into a serious vehicle collision in Pitt Meadows.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:02:42+00:00",
-    "source": "CTV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CTV News"
-  ],
-  "title": "Serious collision in Pitt Meadows under investigation",
-  "topic": "Pitt Meadows serious collision",
-  "us": false
  },
  "plane-crash-investigation": {
   "alerted": null,
@@ -29178,6 +29153,36 @@
   "topic": "Park shooting in Riviera Maya",
   "us": false
  },
+ "romania-cargo-ship-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-14T22:36:15+00:00",
+  "headlines": [
+   "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:36:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEljeUlaMjliUnBBZFNqQ1ZkQU1FYXU5eFpibDZLOFY5VzNvYTg2T29iZ0o0amNBM2xhSC11WHI5eTRTcmRJU2hGYndhX1RwSVlzMThTZ1ZSTXgtdzRNckVNdW90WGQtMGtFLXppTFhub3N5WkNmUndHMENtLW95UE0wVmNibV9tdFZDNGM1SE1hbDhHcDloaS01M3BGbzRrMmc?oc=5",
+   "published": "2026-12-13T22:38:31+00:00",
+   "title": "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEljeUlaMjliUnBBZFNqQ1ZkQU1FYXU5eFpibDZLOFY5VzNvYTg2T29iZ0o0amNBM2xhSC11WHI5eTRTcmRJU2hGYndhX1RwSVlzMThTZ1ZSTXgtdzRNckVNdW90WGQtMGtFLXppTFhub3N5WkNmUndHMENtLW95UE0wVmNibV9tdFZDNGM1SE1hbDhHcDloaS01M3BGbzRrMmc?oc=5",
+  "names": [
+   "Progress IV",
+   "Royad Mammadov"
+  ],
+  "one_line": "Two vessels, Progress IV and Royad Mammadov, sank 20 miles off the coast of Romania.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "GreenPost.ua"
+  ],
+  "title": "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV",
+  "topic": "Cargo ships sink near Romania",
+  "us": false
+ },
  "romblon-sea-turtle-deaths": {
   "alerted": null,
   "big_sent": false,
@@ -29254,30 +29259,37 @@
   "breaking": false,
   "first_seen": "2026-12-14T18:43:55+00:00",
   "headlines": [
-   "Royal Caribbean confirms Meyer Turku order for Icon 8 and 9"
+   "Royal Caribbean confirms Meyer Turku order for Icon 8 and 9",
+   "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T18:43:55+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGpGVHRPX2lNWDAtTkcwM09ESEhPWnBWMmNtSkFDS3BwVUQ2aE53TU90cktscWlYbHVKRFJYZFNNOVZaVWhpU2oxRVFXMVZSYklvel9PRW5YM0toV09ZRVYyRk4wV3p5T3FDdUQyelZMWExJZjU3RFI1anpCTFlRWUc2UmE5TjM0c0dEeVpQbVgtdkEwLW1vemxDb2tGdkFfVTNBZExZWEdST1NT?oc=5",
-   "published": "2026-12-14T18:40:54+00:00",
-   "title": "Royal Caribbean confirms Meyer Turku order for Icon 8 and 9"
+   "link": "https://maritime-executive.com/article/royal-caribbean-orders-two-more-ultra-large-icon-class-cruise-ships",
+   "published": "2026-12-14T22:01:13+00:00",
+   "title": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships"
   },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGpGVHRPX2lNWDAtTkcwM09ESEhPWnBWMmNtSkFDS3BwVUQ2aE53TU90cktscWlYbHVKRFJYZFNNOVZaVWhpU2oxRVFXMVZSYklvel9PRW5YM0toV09ZRVYyRk4wV3p5T3FDdUQyelZMWExJZjU3RFI1anpCTFlRWUc2UmE5TjM0c0dEeVpQbVgtdkEwLW1vemxDb2tGdkFfVTNBZExZWEdST1NT?oc=5",
+  "link": "https://maritime-executive.com/article/royal-caribbean-orders-two-more-ultra-large-icon-class-cruise-ships",
   "names": [],
-  "one_line": "Royal Caribbean confirmed an order with Meyer Turku for Icon class ships 8 and 9.",
+  "one_line": "Royal Caribbean Group has ordered two additional ultra-large Icon class cruise ships.",
   "recent": [
    {
     "published": "2026-12-14T18:40:54+00:00",
     "source": "Marine Log",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T22:01:13+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "Marine Log"
+   "Marine Log",
+   "The Maritime Executive"
   ],
-  "title": "Royal Caribbean confirms Meyer Turku order for Icon 8 and 9",
+  "title": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships",
   "topic": "Royal Caribbean Icon ships order",
   "us": true
  },
@@ -30251,28 +30263,37 @@
   "breaking": false,
   "first_seen": "2026-12-14T20:30:30+00:00",
   "headlines": [
-   "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan"
+   "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
+   "First Tokyo Call Marks Japan Homecoming for Sapphire Princess"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T20:30:30+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWwydG03UFR1MGREUGVsaTByUVBrWWFvMElXUFZla1YtRU96WTBic3VXd2RyaE9tYlpweUQybko4bGNVT1pEOVMwLVBia2R6NGVFMWl0dVYwd2hOZ1JycFNsbE1OYkY1Z2FqR0RCMG9vZkVVVnY4YnR4REI5aXNTcFdaN2tjcW8waGcwQVlYUGE1Qy1RNDF3bGNsVEJxUlZiR3R5RlI5MTVCZkQzYzVyTzNBSGFSS2g5QXV4N29od1pHTEJpa05Ya1MxZFlqaEh1VmppT0EyMkRXa1RNREUwelBFbE4yZ3NRZkE5QkM1YmE?oc=5",
-   "published": "2026-12-14T20:07:00+00:00",
-   "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/first-tokyo-call-marks-japan-homecoming-for-sapphire-princess/",
+   "published": "2026-12-14T22:03:49+00:00",
+   "title": "First Tokyo Call Marks Japan Homecoming for Sapphire Princess"
   },
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWwydG03UFR1MGREUGVsaTByUVBrWWFvMElXUFZla1YtRU96WTBic3VXd2RyaE9tYlpweUQybko4bGNVT1pEOVMwLVBia2R6NGVFMWl0dVYwd2hOZ1JycFNsbE1OYkY1Z2FqR0RCMG9vZkVVVnY4YnR4REI5aXNTcFdaN2tjcW8waGcwQVlYUGE1Qy1RNDF3bGNsVEJxUlZiR3R5RlI5MTVCZkQzYzVyTzNBSGFSS2g5QXV4N29od1pHTEJpa05Ya1MxZFlqaEh1VmppT0EyMkRXa1RNREUwelBFbE4yZ3NRZkE5QkM1YmE?oc=5",
-  "names": [],
+  "names": [
+   "Sapphire Princess"
+  ],
   "one_line": "Tokyo welcomes the Sapphire Princess for the first time as Princess Cruises expands in Japan.",
   "recent": [
    {
     "published": "2026-12-14T20:07:00+00:00",
     "source": "PR Newswire",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T22:03:49+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "PR Newswire"
+   "PR Newswire",
+   "Cruise Industry News"
   ],
   "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
   "topic": "Sapphire Princess Tokyo debut",
@@ -34726,14 +34747,16 @@
   "headlines": [
    "Shoes from dead men on the Titanic and the Ghosts of the abyss",
    "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
-   "New Biltmore Titanic exhibit tells human stories behind the artifacts"
+   "New Biltmore Titanic exhibit tells human stories behind the artifacts",
+   "Inside the uncrating of original Titanic artifacts at Biltmore",
+   "Artifacts uncrated at new Biltmore exhibit, 'Titanic: A Human Story'"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T19:12:55+00:00",
+  "last_seen": "2026-12-14T22:36:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG1pYy1iT3RXbzl3RWhCaHJQaFd4T19WNThpeVA2engxTVF0cS03aVpoenlld25VYy1ZY3hEczBPbWlCVjhia09Vd3RmcU1BNHN6Nkk5dUhNV2Y5VWo3a1NMa1hVcGRBeTcydUVIT2loUjRjN0dOZDlJa1NNWnhaX3J1SWZCMW5taXNOUjlnbllWYUhHbWN4Q2NYSUNoYkk1eW9uMFJEYmE?oc=5",
-   "published": "2026-12-14T18:48:43+00:00",
-   "title": "New Biltmore Titanic exhibit tells human stories behind the artifacts"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUREQkt3V3lneXNabFNCeWRoUlN2ZnVaMW1kUXhsSjdBd2JpYnV6X1BMQWVGTmFrN01RbmNmc1F4THdESGw1TEVXUWVyenN1RzVGcVdrU3kwaGdvb0JTUXJPUW1zQ2JqYU9EeElWRjVCRmoza0xNcGgtRmpsaVhpVUItb1prZm15YjRTc3BMN2JxNHl1eWJoMndYT3daWE83amk1amQ2eHZtbEk?oc=5",
+   "published": "2026-12-14T22:15:55+00:00",
+   "title": "Artifacts uncrated at new Biltmore exhibit, 'Titanic: A Human Story'"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWJtcTBlUlFXNVZnYjBTNlVHd25GaUZIMTQwNmIxN0tfa3AtWXI1Rzk5UFQ2T0Z1RmYzQzVJR2sxaWhocXBDYy1rVkN6eDA0cEZ2ajFVUnFYTFE3elVUQUs1RHV2a3BxMTFMOGpleEtRV1ZVVTQtOWRub05UcWstaDVqcDRER0Fy?oc=5",
   "names": [
@@ -34742,25 +34765,38 @@
   "one_line": "A retrospective look examines artifact discoveries related to the Titanic shipwreck.",
   "recent": [
    {
-    "published": "2026-12-14T07:46:39+00:00",
-    "source": "The Tanzania Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T07:46:39+00:00",
-    "source": "The Tanzania Times",
-    "trade": false
-   },
-   {
     "published": "2026-12-14T18:48:43+00:00",
     "source": "828 News Now",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T21:53:00+00:00",
+    "source": "The Asheville Citizen Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T22:15:55+00:00",
+    "source": "Winston-Salem Journal",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T21:53:34+00:00",
+    "source": "Hickory Daily Record",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T21:53:00+00:00",
+    "source": "The Asheville Citizen Times",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "The Tanzania Times",
-   "828 News Now"
+   "828 News Now",
+   "The Asheville Citizen Times",
+   "Winston-Salem Journal",
+   "Hickory Daily Record"
   ],
   "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
   "topic": "Titanic artifacts and ghosts",
@@ -37467,6 +37503,41 @@
   ],
   "title": "US Navy amphibious ship Wasp completes contractor sea trials following 18-month maintenance period",
   "topic": "USS Wasp contractor sea trials",
+  "us": true
+ },
+ "uss-zumwalt-eastern-pacific": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T22:36:15+00:00",
+  "headlines": [
+   "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T22:36:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
+   "published": "2026-12-14T21:56:00+00:00",
+   "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
+  "names": [
+   "USS Zumwalt"
+  ],
+  "one_line": "The USS Zumwalt is now in the Eastern Pacific following a transit through the Panama Canal.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:56:00+00:00",
+    "source": "USNI News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "USNI News"
+  ],
+  "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+  "topic": "USS Zumwalt Eastern Pacific transit",
   "us": true
  },
  "uss-zumwalt-hypersonic-upgrade": {

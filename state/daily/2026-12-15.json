@@ -1,5 +1,5 @@
 {
- "ai_calls": 3,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
@@ -8,7 +8,92 @@
    "title": "Spanish naval shipbuilder unveils new air and missile defence frigate variant with 64 vertical launch cells"
   }
  ],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i40-reopened-semi-overturned",
+   "title": "I-40 reopened after semi overturned",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sapphire-princess-tokyo-debut",
+   "title": "First Tokyo Call Marks Japan Homecoming for Sapphire Princess",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Inside the uncrating of original Titanic artifacts at Biltmore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Artifacts uncrated at new Biltmore exhibit, 'Titanic: A Human Story'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-caribbean-meyer-turku-icon-8-9",
+   "title": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bright-field-ship-disaster-anniversary",
+   "title": "30 years ago: The Bright Field ship disaster in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uss-zumwalt-eastern-pacific",
+   "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Festivale floats out at Meyer Werft and names senior officers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "china-semi-submersible-salvage-ship",
+   "title": "Security Vessel News Roundup | December 15 – Portuguese drone carrier, Chinese semi-submersible salvage ship and more",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "romania-cargo-ship-sinking",
+   "title": "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "i84-baker-city-closure",
+   "title": "Section of westbound I-84 closed between Baker City and La Grande",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "world_sent": [
   "g20-summit-florida-2026",
@@ -21,7 +106,10 @@
   "flagler-beach-plane-emergency-landing",
   "pentagon-ufo-files-december-2026",
   "connecticut-i84-fiery-crash",
-  "father-child-train-incident"
+  "father-child-train-incident",
+  "china-gansu-earthquake",
+  "indiana-mall-shooting",
+  "rocket-lab-viasat-launch"
  ],
  "yt_searches": 0
 }
