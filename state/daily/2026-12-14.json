@@ -1,5 +1,5 @@
 {
- "ai_calls": 148,
+ "ai_calls": 149,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1493,6 +1493,13 @@
    "score": 45,
    "story": "vinalhaven-scallop-diver-missing",
    "title": "Search for missing Vinalhaven scallop diver enters 3rd day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "us": true
   }
  ],
