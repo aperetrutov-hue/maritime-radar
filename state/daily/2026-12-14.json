@@ -1,5 +1,5 @@
 {
- "ai_calls": 235,
+ "ai_calls": 236,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -2002,6 +2002,20 @@
    "story": "orcas-wales-iberian-investigation",
    "title": "Rare pod of up to six killer whales spotted off Welsh coast after swimming hundreds of miles in search for food",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "autonomous-vessel-navigation-test",
+   "title": "Nami Island and Samsung Heavy test autonomous vessel navigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Who Is Zoltan Ignácz? Missing Cruise Passenger Update",
+   "us": true
   }
  ],
  "morning_sent": true,
