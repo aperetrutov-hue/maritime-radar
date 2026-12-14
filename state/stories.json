@@ -1040,63 +1040,6 @@
   "topic": "Amplitude Energy gas reservoir discovery",
   "us": false
  },
- "anakapalle-tanker-bus-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T04:03:19+00:00",
-  "brk_score": 30,
-  "eff": -26,
-  "first_seen": "2026-12-06T17:25:32+00:00",
-  "headlines": [
-   "Three killed, seven injured as tanker truck rams into a stationary bus in Anakapalle district",
-   "3 killed, 7 injured as tanker rams into bus in Anakapalli",
-   "Three killed, seven injured as oil tanker rams private bus in Anakapalli",
-   "Three killed as tanker rams stationary bus in Andhra's Anakapalle district"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T04:03:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGwzUHBpUFdXXy10VmhhaTM0ZlczRGRGTzdLOTh4YzBpY3hNal8tVEh6UjhfTzRzU2s4SjNEdXVBeTlBc1E1aklSZXhFbDNuTTZOTWFSOWFpeTgwT0Z6X21jYlZ0ZjdNUWdNbzBjM0piN21UWHk3MXpoaUlCdW5jVU1SUkgwZzBfT3BMRWFUMzRFamRSbDN6MDNYaUhLdU5mOUhrRWY2SHdEbzNXYUxscFMzLWh3OEVLLWFNaU5Fd0VQRS05QUlWLXBhcEU5Z29YNFV1TEJEc9IB5AFBVV95cUxNTGdDVzhCZGRzSE5yY2UyQnZMYlBSXzNCWlE0Qm5rX0ZlbnJSenktZGd5S0xBYzFjbW50cHB6aWJCeW9iV0ktVjUxM1g2RlQ1UktkeFFfT0FSZHdxdE1JZzhXelNvU0ZxLURzRjBlTmlGcHQtcUVtbWQ0VDA5R1dsZHE2elk2Y3VodmVjWkxrYjZZbFpZX0FNLS1FWG4tV2FycnJ3azdpU2QyOC1jS0JIdnZ0ZFh4WlBySmhWZGlvMXJBNW53NzFRd0NGVlBMc0d4Si1QenQtR25pSFlGNjZETjZEOU4?oc=5",
-   "published": "2026-12-07T03:47:40+00:00",
-   "title": "Three killed as tanker rams stationary bus in Andhra's Anakapalle district"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzhlemZnLUw2ZjAwcU1CY1ZyRjRFci1VaDVUMDdHR051UDhDOGpVS0VHUnRBOUtVY3ZsRVZMckhOd0N6TmZHa1J0dG9ZTnNqZGNGSGdMaEdMeHZfNHBKTDM2SVFPZ3pmOVNIVTNrTFd5dmcwel82eTlKZEp6VU9Ja2lJamFqQ3pLWkwyR2NNYTZHcnYweXVCZDBTQzY4ZkpmbXhXVWdMYjhEZ9IBqgFBVV95cUxOSzhlemZnLUw2ZjAwcU1CY1ZyRjRFci1VaDVUMDdHR051UDhDOGpVS0VHUnRBOUtVY3ZsRVZMckhOd0N6TmZHa1J0dG9ZTnNqZGNGSGdMaEdMeHZfNHBKTDM2SVFPZ3pmOVNIVTNrTFd5dmcwel82eTlKZEp6VU9Ja2lJamFqQ3pLWkwyR2NNYTZHcnYweXVCZDBTQzY4ZkpmbXhXVWdMYjhEZw?oc=5",
-  "names": [],
-  "one_line": "Three people were killed and seven injured when a tanker rammed into a bus in Anakapalli.",
-  "recent": [
-   {
-    "published": "2026-12-06T17:13:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T00:10:18+00:00",
-    "source": "The Pioneer",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T01:51:22+00:00",
-    "source": "The Hans India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T03:47:40+00:00",
-    "source": "The New Indian Express",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Times of India",
-   "The Pioneer",
-   "The Hans India",
-   "The New Indian Express"
-  ],
-  "title": "3 killed, 7 injured as tanker rams into bus in Anakapalli",
-  "topic": "Tanker truck rams stationary bus in Anakapalle",
-  "us": false
- },
  "andrew-tate-charges": {
   "alerted": null,
   "big_sent": false,
@@ -7155,40 +7098,6 @@
   ],
   "title": "Chinese yard secures tender for shallow-water salvage vessel",
   "topic": "Chinese yard secures salvage vessel tender",
-  "us": false
- },
- "christmas-cake-charity-children": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-07T04:03:19+00:00",
-  "headlines": [
-   "A 50-kg of Christmas cake readied for children in care homes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T04:03:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHZWUnI4M3BRWHJxRnZSYXh0UGtkMmJSakJKVUdRemVDbHVHWFhqZHJpMW1Bd2d5WjVMNjMtN2hfa1BHem9tM0FidWotT29XSmV3WS1tczVILXQ1QWdtOUtxVm1zTWxBY0lLZWtlN0xvcVpIcFJncmw2b0ZQdldwOEttRDBTWXp2WUtERW1uUlpidnZvYkotU2F2ZTJJTXBKTWhWN1ZnWlB5ZnJYLTFGZUVyOUkybW9hbllYOHlCVW5zbUVfU1HSAcYBQVVfeXFMTkR2VlJyODNwUVhycUZ2UmF4dFBrZDJiUmpCSlVHUXplQ2x1R1hYamRyaTFtQXdneVo1TDYzLTdoX2tQR3pvbTNBYnVqLU9vV0pld1ktbXM1SC10NUFnbTlLcVZtc01sQWNJS2VrZTdMb3FaSHBSZ3JsNm9GUHZXcDhLbUQwU1l6dllLREVtblJaYnZ2b2JKLVNhdmUySU1wSk1oVjdWZ1pQeWZyWC0xRmVFcjlJMm1vYW5ZWDh5QlVuc21FX1NR?oc=5",
-   "published": "2026-12-07T01:53:08+00:00",
-   "title": "A 50-kg of Christmas cake readied for children in care homes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHZWUnI4M3BRWHJxRnZSYXh0UGtkMmJSakJKVUdRemVDbHVHWFhqZHJpMW1Bd2d5WjVMNjMtN2hfa1BHem9tM0FidWotT29XSmV3WS1tczVILXQ1QWdtOUtxVm1zTWxBY0lLZWtlN0xvcVpIcFJncmw2b0ZQdldwOEttRDBTWXp2WUtERW1uUlpidnZvYkotU2F2ZTJJTXBKTWhWN1ZnWlB5ZnJYLTFGZUVyOUkybW9hbllYOHlCVW5zbUVfU1HSAcYBQVVfeXFMTkR2VlJyODNwUVhycUZ2UmF4dFBrZDJiUmpCSlVHUXplQ2x1R1hYamRyaTFtQXdneVo1TDYzLTdoX2tQR3pvbTNBYnVqLU9vV0pld1ktbXM1SC10NUFnbTlLcVZtc01sQWNJS2VrZTdMb3FaSHBSZ3JsNm9GUHZXcDhLbUQwU1l6dllLREVtblJaYnZ2b2JKLVNhdmUySU1wSk1oVjdWZ1pQeWZyWC0xRmVFcjlJMm1vYW5ZWDh5QlVuc21FX1NR?oc=5",
-  "names": [],
-  "one_line": "A 50-kg Christmas cake is prepared for children in care homes.",
-  "recent": [
-   {
-    "published": "2026-12-07T01:53:08+00:00",
-    "source": "The Hans India",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Hans India"
-  ],
-  "title": "A 50-kg of Christmas cake readied for children in care homes",
-  "topic": "Christmas cake charity preparation",
   "us": false
  },
  "cimc-enric-lng-bunkering-vessel": {
@@ -16435,14 +16344,16 @@
    "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais",
    "5 Singaporeans among 24 people injured after ferry hits pier in Bangkok",
    "5 Singaporeans among 24 people injured after ferry hits pier at Icon Siam in Bangkok",
-   "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok"
+   "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok",
+   "Five Singaporeans among 24 injured after ferry crashes into Bangkok's ICONSIAM pier, Asia News",
+   "24 people injured after ferry hits Icon Siam Pier in Bangkok"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T03:05:11+00:00",
+  "last_seen": "2026-12-14T04:41:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzFoeFFRWFJCLThUVmgxUnB4eEZvS2hSTnl3czJ5UHFGRGc4a0dhaktuLUpsd1JtS2dqeFZqY3pzZThITklVQlctSnZ0Z2o0ZHg3Q0pmS1BzYnpubnVFQy1wV3VONkFTenF4alUtdVdacjFfVHpHdVVzSGZGWWtaLVlwbGdyUnVIbENPRjF3ODFmWXJfd05ZUy1hRHBGdm5FdEQ4OENMNklJRHRfRDhtSmln?oc=5",
-   "published": "2026-12-14T02:55:45+00:00",
-   "title": "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHBPcmFvUXhzWVJtUzZTOVdzOFRhX0VDd2NGU1VicjNRTTZCUFhkVDd0UVJjOEV6RUZKRl9uYS1SVWhlRnBmVzBKNFZFbG9xYXo5OG95aTJiVFhEVzJ5bFN1QjJhb0x1bC1rNWUyVFRYQ2xsYlNMbWFqbUwydUF4bVVOdTFDUEVmZ1FJUW1nOEROTmp2NW9rTnI4dXRKdWxOYjJN?oc=5",
+   "published": "2026-12-14T04:37:00+00:00",
+   "title": "24 people injured after ferry hits Icon Siam Pier in Bangkok"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmkzOFdtSDhfOW02djNfZ0otRHFlWEsyLUsxUXFEeTVkeFdjRTN6ZmhJWkVYNUFIdGZINDdYSlJVQkppdEVnV0V6aXN5TkUxOTV3eDV5RUhmejFGd3FUSFRsWE0tOTBjWmk0QUJwcXJLalFkLW05dTJuLUZ1QjBFRG9QWlNBdlRtWk00N2ItNDhYNU5RUHowU29XUHUyV2xMSGpOdnh6ZWkxaWI2V2ZvbDZBNA?oc=5",
   "names": [],
@@ -16462,13 +16373,25 @@
     "published": "2026-12-14T02:55:45+00:00",
     "source": "Stomp Singapore",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T04:09:07+00:00",
+    "source": "AsiaOne",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T04:37:00+00:00",
+    "source": "Inquirer.net",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
    "Khaosod English",
    "The Straits Times",
-   "Stomp Singapore"
+   "Stomp Singapore",
+   "AsiaOne",
+   "Inquirer.net"
   ],
   "title": "5 Singaporeans among 24 people injured after ferry hits pier in Bangkok",
   "topic": "Ferry hits Iconsiam pier",
@@ -16646,42 +16569,6 @@
   ],
   "title": "Six killed in Indonesian military helicopter crash",
   "topic": "Indonesia military helicopter crash",
-  "us": false
- },
- "indonesia-sues-shipowners-club-silver-sincere": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-07T04:03:19+00:00",
-  "headlines": [
-   "Exclusive: Indonesia sues The Shipowners’ Club over “Silver Sincere” oil spill damages"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T04:03:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmp4d2VpdHRGb1FIYmNJYU1hSFBLTGtaLV9kOFBCbDJFMEZ1SE9PdWNzUnJhTjZ6eTl4VEd4emhCelNiTFdETkRlQ2llczdYNFhXVU9vczZGWGJmVjhhZHM2ejBibUtLTXl6d3FGYjZiSnk5QUZBMFJoRVVDSERNSXRoMmV6ZEdWdjc2dHdMOGUtZXhHclFSSm1iWFpCd1VoMk9fVFdKazVBNFZBOTV1TzBObHlQU3pEM3c?oc=5",
-   "published": "2026-12-07T03:44:32+00:00",
-   "title": "Exclusive: Indonesia sues The Shipowners’ Club over “Silver Sincere” oil spill damages"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmp4d2VpdHRGb1FIYmNJYU1hSFBLTGtaLV9kOFBCbDJFMEZ1SE9PdWNzUnJhTjZ6eTl4VEd4emhCelNiTFdETkRlQ2llczdYNFhXVU9vczZGWGJmVjhhZHM2ejBibUtLTXl6d3FGYjZiSnk5QUZBMFJoRVVDSERNSXRoMmV6ZEdWdjc2dHdMOGUtZXhHclFSSm1iWFpCd1VoMk9fVFdKazVBNFZBOTV1TzBObHlQU3pEM3c?oc=5",
-  "names": [
-   "Silver Sincere"
-  ],
-  "one_line": "Indonesia sues The Shipowners' Club for damages related to the Silver Sincere oil spill.",
-  "recent": [
-   {
-    "published": "2026-12-07T03:44:32+00:00",
-    "source": "Manifold Times",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Manifold Times"
-  ],
-  "title": "Exclusive: Indonesia sues The Shipowners’ Club over “Silver Sincere” oil spill damages",
-  "topic": "Silver Sincere oil spill lawsuit",
   "us": false
  },
  "indonesia-warehouse-fire": {
