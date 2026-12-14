@@ -127,12 +127,21 @@ world:
   min_outlets: 8         # distinct outlets in the last 36 h
   min_outlets_8: 6       # size 8
   min_outlets_huge: 4    # size 9-10, or a competitor already posted it
-  daily_max: 10          # aim: about 10 a day
-  daily_max_huge: 14     # size 9-10 may go a little over
+  daily_max: 14          # Telegram: only the top (YouTube potential 72+); the full per-niche feed is board/
+  daily_max_huge: 18     # potential 88+ may go a little over
+  tg_min_pot: 72
+  tg_min_pot_size9: 64   # size 9-10 needs less (huge even without footage or US link)
+  board_min_pot: 40
+  yt_check_min_pot: 62   # YouTube Data API search (100 units) for strong events: demand, competition, footage
+  yt_checks_per_run: 3
+  yt_checks_per_day: 60  # 6,000 of the key's 10,000 free units; ytwatch uses the rest
   trends_url: https://trends.google.com/trending/rss?geo=US   # Google Trends US: what Americans search right now
   yt_outlier_ratio: 5    # a big channel's video at 5x its normal within 48 h = proof of demand
   yt_outlier_views: 200000
-  max_clusters: 70       # biggest groups sent to the AI per run
+  yt_local_ratio: 30     # a local TV video at 30x its normal and 80K+ views = a story breaking out
+  yt_local_views: 80000
+  search_parts: 3        # 123 searches: a third per run, every search every 90 min
+  max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)
   top_feeds:
     "Google top": https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
     "Google world": https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en
@@ -213,6 +222,97 @@ world:
       - "(celebrity OR singer OR actor OR rapper OR influencer OR YouTuber OR star) (dies OR died OR dead OR arrested OR hospitalized OR crash OR attacked)"
     MILITARY:
       - "(military OR Navy OR \"Air Force\" OR Army OR Marines OR \"fighter jet\" OR submarine) (crash OR accident OR explosion OR missing OR mishap OR \"training accident\")"
+    # research 2026-12-14: searches for the story types that went big on YouTube
+    R_VIRAL:
+      - "(bodycam OR \"body camera\" OR dashcam) (released OR releases) police shooting OR pursuit OR arrest"
+      - "(\"caught on camera\" OR \"surveillance video\" OR \"security video\") (attack OR confrontation OR rescue) police say"
+      - "(\"911 call\" OR \"court video\" OR hearing) (released OR \"takes turn\" OR verdict OR sentenced) viral case"
+      - "(viral OR \"video shows\" OR \"video captures\") (mountain lion OR bear OR road rage OR fight OR rescue) police OR deputies"
+    R_CELEB:
+      - "(dies OR dead OR \"found dead\") (actor OR singer OR rapper OR star) \"at age\""
+      - "(celebrity OR rapper OR actor OR singer) (arrested OR charged OR booked) police say bodycam OR video"
+      - "(premiere OR concert OR \"red carpet\" OR stage) (attacked OR rushed OR collapsed OR incident) star video"
+    R_SPORTS:
+      - "(NFL OR NBA OR MLB OR NCAA) (brawl OR ejected OR fight OR scuffle) video fans OR players"
+      - "(NFL OR NBA OR NCAA) player (carted off OR hospitalized OR injured OR dies) video"
+      - "(coach OR quarterback OR star) (fired OR benched OR released OR suspended OR arrested) (NFL OR NBA OR college)"
+    R_ROAD:
+      - "(pileup OR \"multi-vehicle crash\") (interstate OR highway) (closed OR killed OR injured)"
+      - "(bodycam OR \"dash camera\" OR \"surveillance video\") (crash OR \"road rage\" OR \"wrong-way\") released"
+      - "(Tesla OR Waymo OR \"self-driving\") (crash OR recall OR investigation OR ban) NHTSA OR DMV"
+      - "(tunnel OR bridge OR overpass) (fire OR collapse OR closed) (tanker OR truck OR crash)"
+    R_RAIL:
+      - "(train OR Amtrak OR freight) (derails OR derailment OR collides) (truck OR hazmat OR evacuated)"
+    R_ENG:
+      - "(building OR parking garage OR bridge OR crane) collapse (video OR \"caught on camera\") rescue"
+      - "(explosion OR blast) (plant OR refinery OR home OR \"gas leak\") (evacuated OR \"caught on camera\")"
+      - "(blackout OR \"power outage\" OR \"grid failure\") (hundreds of thousands OR millions) customers"
+      - "NTSB (preliminary report OR final report) (collapse OR derailment OR explosion OR crash)"
+    R_TECH:
+      - "(outage OR \"system down\") (Microsoft OR Amazon OR Apple OR bank OR airline OR FAA) nationwide"
+      - "(hackers OR \"data breach\" OR cyberattack) (FBI OR bank OR hospital OR agency) confirmed millions"
+      - "(humanoid OR robot OR \"AI\") (attack OR injured OR malfunction OR \"went rogue\") video"
+    R_WEATHER:
+      - "(tornado OR hurricane OR flood OR blizzard) AND (video shows OR caught on camera OR drone video) AND (damage OR killed OR evacuate)"
+      - "(\"king tide\" OR \"storm surge\" OR \"atmospheric river\" OR \"bomb cyclone\") AND (flooding OR outages OR evacuation)"
+      - "(\"power outages\" OR \"hundreds of thousands\" OR \"state of emergency\") AND (storm OR tornado OR blizzard OR \"ice storm\")"
+      - "(\"tornado emergency\" OR \"tornado warning\" OR EF3 OR EF4) AND (damage OR killed OR video)"
+    R_DISASTER:
+      - "(earthquake OR tsunami OR volcano) AND (magnitude OR eruption) AND (California OR Hawaii OR Alaska OR Washington OR Oregon)"
+      - "(wildfire OR \"brush fire\") AND (evacuation OR evacuations OR \"homes destroyed\") AND (video OR aerial OR drone)"
+      - "(\"flash flood\" OR \"flood rescue\" OR \"swift water\") AND (rescued OR trapped OR swept) AND (video OR dashcam OR bodycam)"
+      - "(sinkhole OR landslide OR mudslide OR avalanche) AND (video OR \"caught on camera\" OR homes OR \"road collapses\")"
+    R_ANIMALS:
+      - "(\"mountain lion\" OR bear OR alligator OR shark OR coyote) AND (attack OR attacked OR killed OR mauled) AND (video OR footage OR bodycam)"
+      - "(dogs OR dog) AND (killed OR mauled) AND (police OR deputies OR \"animal control\") AND (family OR child OR neighbor)"
+      - "(zoo OR sanctuary) AND (escaped OR escape OR loose) AND (tiger OR lion OR bear OR monkey OR snake)"
+      - "(bear OR moose OR bison OR snake OR gator) AND (\"found in\" OR \"spotted in\" OR entered) AND (home OR school OR pool OR neighborhood OR airport)"
+    R_MONEY:
+      - "(\"surveillance video\" OR \"caught on camera\") (scam OR theft OR robbery) police warn"
+      - "(FBI OR \"Secret Service\" OR \"attorney general\") (arrested OR charged) (fraud OR Ponzi OR bribery) million"
+      - "(shoppers OR customers OR workers) warned scam (Walmart OR Costco OR Amazon OR ATM)"
+      - "lottery jackpot winner (revealed OR claims) Powerball OR \"Mega Millions\" million ticket sold"
+    R_HEALTH:
+      - "(passengers OR students OR residents) fall ill outbreak (cruise OR school OR restaurant) health department"
+      - "FDA \"highest risk\" OR \"Class I\" recall (listeria OR salmonella OR E. coli) nationwide"
+      - "mystery illness OR \"unknown illness\" OR \"new variant\" hospitals CDC alert"
+    R_SURVIVAL:
+      - "(found alive OR rescued) (toddler OR child OR hiker OR boater) missing days sheriff"
+      - "hiker OR climber OR skier (killed OR dies OR survives) fall OR avalanche rescue helicopter"
+      - "\"911 call\" OR bodycam rescue trapped (buried OR pinned OR sinking) survived"
+    R_SCIENCE:
+      - "archaeologists OR scientists (discover OR unearth OR uncover) tomb OR fossils OR shipwreck drone footage"
+      - "asteroid OR meteor OR fireball OR sinkhole seen on camera NASA scientists"
+    R_FLIGHT:
+      - "(plane OR jet OR airliner) (\"emergency landing\" OR mayday OR \"declared an emergency\") (video OR \"caught on camera\" OR \"air traffic control\")"
+      - "(plane OR helicopter) (crash OR \"went down\" OR missing) (NTSB OR FAA OR \"Coast Guard\") (video OR photos OR surveillance)"
+      - "NTSB (\"preliminary report\" OR \"final report\" OR \"cockpit voice recorder\" OR \"air traffic control audio\") (crash OR collision)"
+      - "(airline OR airport) (\"runway incursion\" OR \"near miss\" OR \"engine fire\" OR \"bird strike\" OR turbulence) (video OR \"passenger filmed\")"
+    R_BOAT:
+      - "(ship OR tanker OR \"cruise ship\" OR ferry OR riverboat) (collision OR collides OR allision OR capsizes OR sinks OR \"caught fire\") (video OR footage OR \"caught on camera\")"
+      - "(\"Coast Guard\" OR rescue) (helicopter OR boat OR cruise) (missing OR overboard OR \"drug boat\" OR rescued) (video OR footage)"
+      - "(NTSB OR \"Coast Guard investigation\") (cruise OR tanker OR ferry OR \"cargo ship\" OR \"fishing vessel\") (report OR findings OR cause)"
+    R_MILITARY:
+      - "(military OR Army OR Navy OR \"Air Force\" OR Marine) (helicopter OR jet OR aircraft OR Osprey OR \"Black Hawk\") (crash OR crashes OR \"emergency landing\" OR mishap) (video OR footage)"
+      - "(Pentagon OR Navy OR \"Air Force\" OR Army) (unveils OR \"first flight\" OR \"first test\" OR tests OR \"new weapon\") (hypersonic OR drone OR bomber OR fighter OR laser)"
+      - "(Navy OR carrier OR destroyer OR submarine) (collision OR fire OR aground OR emergency) (video OR photos)"
+    R_SPACE:
+      - "(SpaceX OR \"Blue Origin\" OR ULA OR NASA OR \"Rocket Lab\") (launch OR rocket) (explodes OR failure OR anomaly OR scrub OR first OR catch) (video OR livestream)"
+      - "(asteroid OR meteor OR fireball OR \"space station\" OR astronaut) (\"close approach\" OR impact OR emergency OR evacuated OR \"seen across\") (video OR caught)"
+    R_CRIME:
+      - "(bodycam OR \"body camera\") (released OR footage) (shooting OR arrest OR chase) police"
+      - "(\"police chase\" OR pursuit) (helicopter OR dashcam OR \"caught on camera\") suspect arrested"
+      - "manhunt OR \"suspect at large\" OR \"escaped inmate\" OR \"on the run\" police search"
+      - "(\"surveillance video\" OR \"security camera\" OR \"doorbell camera\") (released OR shows) suspect police"
+      - "(missing OR \"Amber Alert\") (child OR girl OR boy) (\"found dead\" OR remains OR rescued) police"
+      - "(officer OR deputy OR trooper OR \"police chief\") (killed OR shot) suspect (arrested OR custody)"
+      - "(FBI OR ATF OR DEA OR ICE) (raid OR arrests OR indicted) (video OR footage)"
+      - "(\"911 call\" OR \"dispatch audio\" OR \"body camera video\") released murder OR kidnapping"
+      - "(trial OR hearing OR sentencing OR verdict) (murder OR \"parole hearing\") (outburst OR testimony OR livestream)"
+      - "(\"cold case\" OR DNA) (arrested OR charged) decades murder"
+    R_MYSTERY:
+      - "(UFO OR UAP OR unidentified) (video OR footage OR sighting) (Pentagon OR Congress OR FAA OR pilots OR military)"
+      - "(UAP OR UFO) (declassified OR \"files released\" OR hearing OR whistleblower) government"
   watch_channels:
     - {id: UClV6fKPzI4wUrp-XTNrR-FQ, name: "American Weather System"}
     - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "First Report News"}
@@ -248,12 +348,225 @@ world:
     - {id: UCu3sKtOW9TGaErPsAYVPplA, name: "Dateline NBC"}
     - {id: UCYwVxWpjeKFWwu8TML-Te9A, name: "JCS Criminal Psychology"}
     - {id: UCtPrkXdtCM5DACLufB9jbsA, name: "MrBallen"}
-    - {id: UCiWLfSweyRNmLpgEHekhoAg, name: "ESPN"}
-    - {id: UCqQo7ewe87aYAe7ub5UqXMw, name: "House of Highlights"}
-    - {id: UC9-OpMMVoNP5o10_Iyq7Ndw, name: "Bleacher Report"}
-    - {id: UCDVYQ4Zhbm3S2dlz7P1GBDg, name: "NFL"}
+    - {id: UCiWLfSweyRNmLpgEHekhoAg, name: "ESPN", group: false}
+    - {id: UCqQo7ewe87aYAe7ub5UqXMw, name: "House of Highlights", group: false}
+    - {id: UC9-OpMMVoNP5o10_Iyq7Ndw, name: "Bleacher Report", group: false}
+    - {id: UCDVYQ4Zhbm3S2dlz7P1GBDg, name: "NFL", group: false}
     - {id: UCSUu1lih2RifWkKtDOJdsBA, name: "NASASpaceflight"}
     - {id: UCLA_DiR1FfKNvjuUpBHmylQ, name: "NASA"}
     - {id: UCxzC4EngIsMrPmbm6Nxvb-A, name: "Scott Manley"}
-    - {id: UC3339WgBDKIcxTfywuSmG8w, name: "ViralHog"}
+    - {id: UC3339WgBDKIcxTfywuSmG8w, name: "ViralHog", group: false}
     - {id: UCW9igSL4SfQCH_5q4-zshbQ, name: "The Poster News"}
+    # research 2026-12-14 (190 channels across 20 niches, RSS-verified): demand evidence; group: false = never a story on its own
+    - {id: UChgDp_uE5PVqnpdV05xKOOA, name: "Chaz NBA", group: false}
+    - {id: UCl9E4Zxa8CVr2LBLD0_TaNg, name: "Jomboy Media", group: false}
+    - {id: UCtG-elouHQdUnpN9cVLdltg, name: "A.M. Hoops", group: false}
+    - {id: UCg-q_MDeWQrjizr1VPLEpYg, name: "Josh Pate's College Football Show", group: false}
+    - {id: UCu_AhDgp68YP8Bzt1yWeT6Q, name: "NFL Rivals", group: false}
+    - {id: UCh2aTKSbIyxpnOsbHsmV-ig, name: "Agent 00", group: false}
+    - {id: UC_rKK9jvqBf6ugVk9cxsc4w, name: "Highlight Hell", group: false}
+    - {id: UCPahzXZvF8f5bRJ5TNvZS8w, name: "TYT Sports", group: false}
+    - {id: UCxcTeAKWJca6XyJ37_ZoKIQ, name: "The Pat McAfee Show", group: false}
+    - {id: UCKnodHJpZd8UbSvAufDd3_g, name: "Nightcap", group: false}
+    - {id: UC8ybHJltwhtpk0cFKU4G8kQ, name: "Ring Magazine", group: false}
+    - {id: UC-ZfPO20AQzg6hLf9eyuuGw, name: "MMA Zone", group: false}
+    - {id: UCdtXPiqI2cLorKaPrfpKc4g, name: "Entertainment Tonight", group: false}
+    - {id: UCjDsbbzHgTrGc4Ff26TJtsA, name: "E! News"}
+    - {id: UCNWsXxEbKkKXOYzw-SwaXoA, name: "Page Six", group: false}
+    - {id: UC2IcTVb8f5oWNuX3bwbLGng, name: "Mystery Man", group: false}
+    - {id: UCCUO-5aK1pQ16mLacSkkrsQ, name: "The Fame Files", group: false}
+    - {id: UCF6-DtXR5feBLW8k2WJpsTw, name: "Kjersti Flaa", group: false}
+    - {id: UCNzzo6bsrjOST47aTqNf4Nw, name: "GrislyDeshaun", group: false}
+    - {id: UCG-QCAEjFIncUYS0ZsSw3SQ, name: "Rapflux", group: false}
+    - {id: UClbwfidJIvYPV_99AcJI2_g, name: "Rap Underworld", group: false}
+    - {id: UCE41rLGkZRPLBb2--zC_ItQ, name: "Hollywood Culture", group: false}
+    - {id: UCiDwa95bWaCGX2sM4E-a8GA, name: "Legacy.com"}
+    - {id: UCazRf1jcMNZEL1MS5i_rWQQ, name: "Midwest Safety", group: false}
+    - {id: UCRmnt09hfWo6hD574tLVVDQ, name: "EWU Bodycam", group: false}
+    - {id: UCuobtuGxJny9V5lX5a1ieuw, name: "Sergeant Steve", group: false}
+    - {id: UCdC0An4ZPNr_YiFiYoVbwaw, name: "Daily Dose Of Internet", group: false}
+    - {id: UC4dTFr8l833KNtPV1Ag2aKA, name: "Shots Fired Bodycam", group: false}
+    - {id: UCnetiRHPnIMBCm-yY4m69qA, name: "Dashcam Lessons", group: false}
+    - {id: UCc4QBVKl4uyT-TRTdc8rwqg, name: "Clearly Established", group: false}
+    - {id: UCH07gVLsCvKYOPML5WlRzvA, name: "Checkout Cuffs", group: false}
+    - {id: UC69uYUqvx-vw4luuX7aHNLQ, name: "True Crime News"}
+    - {id: UC-NPQYmHM9AagZg2GfaiiBw, name: "Viral Now", group: false}
+    - {id: UCMV3pzWIhJGLYzoHyxBjjNw, name: "Law&Crime BodyCam", group: false}
+    - {id: UC4FhvdvgZU5CVbXi2uWgiZg, name: "Hodgetwins Bodycams", group: false}
+    - {id: UCrOKDAUB-iL2wLzZdRN7xgA, name: "Daily Dose Of Crime", group: false}
+    - {id: UCW8Oog9pSV5i4pC4aEB50dw, name: "Police Watch", group: false}
+    - {id: UCoEAf9DqlFLAHYzog_Y21DQ, name: "StacheD Training", group: false}
+    - {id: UCSn-jzJf_LMbT8bAfHj92_Q, name: "Global Weather Network", group: false}
+    - {id: UCxS8EUQnEYZfHLQy7iuFTkw, name: "The Evidence Room Files", group: false}
+    - {id: UCyA60Sr8wmZVWKGsLfM1cfw, name: "The DUI Files", group: false}
+    - {id: UC1dcRoXHbZ0QFOBB6DKPmdg, name: "Dan Robinson", group: false}
+    - {id: UCy896-M6_lOJscXrAm0GSwg, name: "American Truck Drivers", group: false}
+    - {id: UCinjnmQEwCddOudyCC1v7qA, name: "KTLA 5"}
+    - {id: UCVsXhcmL91CoRZ2h68G3IOA, name: "KLFY News 10"}
+    - {id: UCJgU-4V308a_7XVApOuCamg, name: "Casey Jones - Professional Engineer", group: false}
+    - {id: UCb0MyY46T9ZYOzDHkYnIoXg, name: "Plainly Difficult", group: false}
+    - {id: UCSfKlIyIeL7eA-oF6lxNLVg, name: "Gordon Crum", group: false}
+    - {id: UCQr41WBbI0oGTsYTm2FB99g, name: "jeffostroff", group: false}
+    - {id: UCyRpIP6Psss_KOY1OLK-lXg, name: "iCkEdMeL", group: false}
+    - {id: UCshCsg1YVKli8yBai-wa78w, name: "Agenda-Free TV"}
+    - {id: UCnOW3Q-L-NG-wV1CWRA0bag, name: "The Electric Brit", group: false}
+    - {id: UC_Ywcgjflp3fY3wJJ_Y3rvg, name: "Margin of Safety", group: false}
+    - {id: UCNzszbnvQeFzObW0ghk0Ckw, name: "Dave's Garage", group: false}
+    - {id: UCfv7-e6_6ZhvDL9-7Yw5OVA, name: "Ryan Shaw", group: false}
+    - {id: UC_9iG1I_ic5jUOyzR9vTMBg, name: "Steve Ram", group: false}
+    - {id: UCCZLVYAGIoGvaFUrTyyeaXA, name: "TESLA CAR WORLD", group: false}
+    - {id: UCpQd9myRItXqMsZA_Eq_C9A, name: "Prime Insights", group: false}
+    - {id: UCGLA2qQ_N_83Spcjz51d8HA, name: "MAGNO NEWS", group: false}
+    - {id: UCg2fTYTcZFogZH_ZagJjSFA, name: "Future Files", group: false}
+    - {id: UCuDoeT6EEdOTtuZh0s_gcpQ, name: "DL Scales - West Coast Storm Chasers", group: false}
+    - {id: UCqZtDGnFDeno6Pg01XGDHcw, name: "Chase Cain", group: false}
+    - {id: UCGTUbwceCMibvpbd2NaIP7A, name: "The Weather Channel"}
+    - {id: UCuYqi3hOfz6-3Hdp6tEJjAg, name: "AccuWeather"}
+    - {id: UC1FbPiXx59_ltnFVx7IxWow, name: "FOX Weather"}
+    - {id: UCIYVU7fPs_n6gJIBso3ryeg, name: "Gulf Coast News"}
+    - {id: UCD9nZ3qeRGbPuHJaJduiQxA, name: "WESH 2 News"}
+    - {id: UCb0U1g5r4kH_NDMGiGRhysA, name: "Connor Croff", group: false}
+    - {id: UCQDC0j2oiSRSbQ5sSalzFYA, name: "Mikes Weather Page", group: false}
+    - {id: UCkxAhgJwOhHIP9Agw_rJDQQ, name: "US Weather Alert", group: false}
+    - {id: UCGutiiMqD6jEy6J9hNdNniA, name: "Stefan Burns", group: false}
+    - {id: UCHk0CtKNznRCLbQoipkegUw, name: "Disaster Watch Channel", group: false}
+    - {id: UCc26uLaFgKP2HtbHglBm8og, name: "Global Storm Desk", group: false}
+    - {id: UCaMREFmoLECTDmyrCkIo1Mg, name: "Storm Central TV"}
+    - {id: UCBLWVlF_JVA4ndjKxiByMZw, name: "Disaster Archives", group: false}
+    - {id: UCYeGh5VML5XPr5jYnzh3J6g, name: "GeologyHub", group: false}
+    - {id: UCgbZUptqe0YlOcQCN5kbZ2w, name: "Wild WeatherUS", group: false}
+    - {id: UCpxYSWgxVt3Pyn1ovXsGQ0g, name: "PBS Terra", group: false}
+    - {id: UCIGeMYoII8ONE2mxTyL6zmg, name: "Sharks Beware", group: false}
+    - {id: UC4O9LhULkvWqrek88tB52Yg, name: "SHARK BYTES", group: false}
+    - {id: UCm_Ri4aJNzJ5w7c3g_FRfdw, name: "Scary Bear Attacks", group: false}
+    - {id: UClEJ7ITW5mEMbvTF6GBh6Aw, name: "Fatal Adventures", group: false}
+    - {id: UC7E9XYQ8hbV54ZDuOKYYxmA, name: "Forrest Galante", group: false}
+    - {id: UCu6H0owNo5Cm_J2znpYBjGA, name: "Underworld", group: false}
+    - {id: UCVxBA3Cbu3pm8w8gEIoMEog, name: "ABC7"}
+    - {id: UCkH1uDkyuO9sVjSqdqBygOg, name: "CBS LA"}
+    - {id: UCV4FhdL2u9iRVMgPOzdp6tg, name: "WSET ABC 13"}
+    - {id: UCaFgN6V43Xo1pRjQ4PjlSqw, name: "WSLS 10"}
+    - {id: UC13mSI38YWz5zfvxXDPpePA, name: "FOX 13 Tampa Bay"}
+    - {id: UCNjfNLnQYbjBEvnS8KFuyGQ, name: "FOX 10 Phoenix"}
+    - {id: UCPQWSVDjBEyptGQAX1x82eA, name: "WIS News 10"}
+    - {id: UCFVUStJ4azXbWMhFO4yTELg, name: "KUTV 2 News Salt Lake City"}
+    - {id: UCmDTerxNU_gvCWLkIPkqghA, name: "KATU News"}
+    - {id: UCsIzhRSKbRtvBGsiLHfcGOA, name: "CBS 12 News - WPEC"}
+    - {id: UCXJryYh6xcW5iEeJGzK191A, name: "CBS Miami"}
+    - {id: UCEUYiWFyzpEBMZ3aG7ud7xg, name: "KFOR Oklahoma's News 4"}
+    - {id: UC8Tm7Xuz8QekHzjsDxgFNnw, name: "WISN 12 News"}
+    - {id: UCrlIS7z20CnVaCrMvdkig_g, name: "Eyewitness News ABC7NY"}
+    - {id: UCKgAB8lqTbqbwXC-e6_9lhQ, name: "KGW News"}
+    - {id: UCTvZcgH_rsvaGuZ8mU5jpnA, name: "WHAS11", group: false}
+    - {id: UCruQg25yVBppUWjza8AlyZA, name: "FOX 4 Dallas-Fort Worth"}
+    - {id: UCTln5ss6h6L_xNfMeujfPbg, name: "Scripps News"}
+    - {id: UCqlYzSgsh5jdtWYfVIBoTDw, name: "Fox News Clips"}
+    - {id: UC7PYy5Tx1WhbnGKc3KJeRKw, name: "Rossen Reports", group: false}
+    - {id: UCq3501T8DlgLpLfeAg8fnhg, name: "American Desk", group: false}
+    - {id: UCg40OxZ1GYh3u3jBntB6DLg, name: "Forbes Breaking News"}
+    - {id: UCCXoCcu9Rp7NPbTzIvogpZg, name: "Fox Business"}
+    - {id: UCrp_UI8XtuYfpiqluWLD7Lw, name: "CNBC Television"}
+    - {id: UCMljRGC0eBJrxbUorWEnasg, name: "Steve Lehto", group: false}
+    - {id: UCsriTAn_a_8VU1Nv1bxTNSw, name: "imuRgency", group: false}
+    - {id: UCKHDLJdo7VlN39eEB5EjaZw, name: "its Jimmy", group: false}
+    - {id: UCBDrbqudUtPUQxAK_K2JaNQ, name: "Lisa Haven", group: false}
+    - {id: UCUh_MOM621MvpW_HLtfkLyQ, name: "Ben Azadi", group: false}
+    - {id: UCVh93PmEHlYpFPOAJfljC2Q, name: "RAID Reports", group: false}
+    - {id: UCitc8xNXCz1L9Kj8GDNPBYw, name: "The Empty Chair", group: false}
+    - {id: UCyUhfhH-j2PjsgbYduclsVg, name: "Fortune Stories", group: false}
+    - {id: UCtrFDttZdb4QxBpQc3fi1Cg, name: "Uncharted Mysteries", group: false}
+    - {id: UCu7oxHVBemRuErORN6P1R6w, name: "Inside Archaeology", group: false}
+    - {id: UC11MjaCTJzTdTYhePzxNdRQ, name: "Unearthed History", group: false}
+    - {id: UCAHbrGtjtPKtZs4NnWcM9XQ, name: "Earth Unseen", group: false}
+    - {id: UCQVHLs5ZHIaQ1mkyqvmHInw, name: "Final Coordinates", group: false}
+    - {id: UC0BA0wiNly6n2A6iZ4JFxQg, name: "Reported Overdue", group: false}
+    - {id: UCVHxhFaQEjEDo71ziz6thYQ, name: "Everest.Live_YT", group: false}
+    - {id: UCr17eO9Sbr1Jh1jcGexcXQA, name: "eXtreme", group: false}
+    - {id: UCjRvrJ0v-wQ3cd7GnYvd1lQ, name: "Outdoor Thor", group: false}
+    - {id: UCx8Thl4BbkOwslTGXzPJx0A, name: "Captain Steeeve", group: false}
+    - {id: UC_JVFhPXaWB4toVQHQoHe8g, name: "Taking Off", group: false}
+    - {id: UCuedf_fJVrOppky5gl3U6QQ, name: "VASAviation", group: false}
+    - {id: UCz3IAwjF4iVxtK86kfjvsWQ, name: "You can see ATC", group: false}
+    - {id: UCApe3mPmkeOtKE3YyiG-vfA, name: "28Left ATC", group: false}
+    - {id: UCUtY5vyhV9SPfhpNrG5isTg, name: "Flight Follower", group: false}
+    - {id: UCHlebHCQHUG7mJs68xa_hzQ, name: "BlackboxAnalyst", group: false}
+    - {id: UC0skbWXthvxmIW0XBBH2-Mg, name: "GeographicUnited", group: false}
+    - {id: UCgHrw0XfWX2F2EKGFuECRnA, name: "Canada 360", group: false}
+    - {id: UCDQOwbP5rS3vRzOPmt0k35A, name: "Flight Investigator", group: false}
+    - {id: UCBeZYVlqOeSSlrBSXl4aTig, name: "Pilot Debrief", group: false}
+    - {id: UCAwniUYYxhjOGhM86x0h0Bg, name: "The Yacht Report", group: false}
+    - {id: UCt-7eJBT7HIMpvmBzMDuVqA, name: "Cruise News Today"}
+    - {id: UCqFivW2VWJtGfvrMreyjNbw, name: "La Lido Loca", group: false}
+    - {id: UCSSC2ldo6KPQlqXhoJUaElA, name: "Scrlpt", group: false}
+    - {id: UC8dH8xBziPX8hUJ8ocFXPpA, name: "Coast Guard TV"}
+    - {id: UCn_FGsKdqraELztqQLL1pcQ, name: "Overflight Records", group: false}
+    - {id: UC2FAHHJz1rLyBk7bky8nWBQ, name: "Disasters At Sea", group: false}
+    - {id: UCY-8GjJUa_-rWTo_g8CZQiQ, name: "Cargo Ship", group: false}
+    - {id: UC3EmxrWVl7K8xBH_UVIWY4Q, name: "The Mirror"}
+    - {id: UCgVZ0mrM3liHNhRYC5Mchgg, name: "WPLG Local 10"}
+    - {id: UCbu5IJxGyw1HZ_d-V8MhXgg, name: "DefenseWebTV", group: false}
+    - {id: UC6uKrU_WqJ1R2HMTY3LIx5Q, name: "Everyday Astronaut", group: false}
+    - {id: UCVTomc35agH1SM6kCKzwW_g, name: "VideoFromSpace"}
+    - {id: UCeMcDx6-rOq_RlKSPehk2tQ, name: "The Space Race", group: false}
+    - {id: UC1XvxnHFtWruS9egyFasP1Q, name: "What about it!?", group: false}
+    - {id: UCBNHHEoiSF8pcLgqLKVugOw, name: "Marcus House", group: false}
+    - {id: UCoLdERT4-TJ82PJOHSrsZLQ, name: "Spaceflight Now"}
+    - {id: UCciQ8wFcVoIIMi-lfu8-cjQ, name: "Anton Petrov", group: false}
+    - {id: UC_Se32jLBjnOuftl1u3zfLw, name: "Fluctus", group: false}
+    - {id: UCelXvXZDvx8_TdOOffevzGg, name: "Ellie in Space", group: false}
+    - {id: UCz8K1occVvDTYDfFo7N5EZw, name: "Law&Crime Network"}
+    - {id: UCwmrix5TJ0wR5PYVOS6GSpA, name: "Brian Entin"}
+    - {id: UC7h51_tIHgOjlU0C7dPGBqg, name: "The Bodycam Disagrees", group: false}
+    - {id: UCsC4kiJ9EjKRnWpqcrcrong, name: "Case zero Files", group: false}
+    - {id: UCR8BPwY0zOqe05CY3ZM4tjw, name: "Crossing The Line", group: false}
+    - {id: UClEXxBDr4Yx2S71W3WUgMKQ, name: "California Reports", group: false}
+    - {id: UC2Rd_iCTrh5mS8Jmg1L7khA, name: "WARRANT DAY", group: false}
+    - {id: UCXMYxKMh3prxnM_4kYZuB3g, name: "PoliceActivity", group: false}
+    - {id: UCIjSUWHWp6KohfnR5OQTXnQ, name: "FOX 5 New York"}
+    - {id: UClpN1KGwKTTbnCNBdqL5pfQ, name: "Sheriff Lamb", group: false}
+    - {id: UCsKoK2I0iDWtbCvRzGTnPTQ, name: "Caspersight", group: false}
+    - {id: UCJqo83iPTdpMNOT-3O-RnKA, name: "Blueprint", group: false}
+    # US local TV stations (research: one story in a few hundred breaks out at 100-3,000x their normal)
+    - {id: UCP2Lwaz0cG8ugZvOuuw7ZeA, name: "WFLAnews"}
+    - {id: UC0IyiKpx7Oirfbqelu3WFJA, name: "WSVN"}
+    - {id: UCQiqIX1gs-9yYDW1DkhUI9Q, name: "KUSA"}
+    - {id: UCNZyLULUQBp5e9Q1cKtvk6Q, name: "CBS New York"}
+    - {id: UCPsSnSR7ymSE8on3wafNbqg, name: "WSB-TV"}
+    - {id: UCDmNmxF3ZVMeGyvWE9tOqPQ, name: "ABC13 Houston"}
+    - {id: UCSWoppsVL0TLxFQ2qP_DLqQ, name: "NBC LA"}
+    - {id: UC-rOgnTonRr4MQkrjq3nLnw, name: "6abc"}
+    - {id: UCQ5U2ljKP0eQ37LKIGTMDtQ, name: "KTVU"}
+    - {id: UCEnzlfXR2LgI9nnuBCQT1Ig, name: "NBC10"}
+    - {id: UCf_hCzyHlz095itMT36NHvg, name: "WXYZ"}
+    - {id: UCL9C44BZd_8hRa9OPMjIpMg, name: "NBC Chicago"}
+    - {id: UCxCfoSInadl-4i3F70zDt1A, name: "NBC New York"}
+    - {id: UCR9cWslRXxTjlXFLgQUVAXA, name: "KOCO 5"}
+    - {id: UC0vghXki_PTFsMSGPQSpf8A, name: "KMOV"}
+    - {id: UCduAY0n6OTwtctnj7EawbWQ, name: "KFOR"}
+    - {id: UCJCreS7pODbA6XYRsI5fdLg, name: "WWL-TV"}
+    - {id: UC5T7D-Dh1eDGtsAFCuwv_Sw, name: "7News Boston"}
+    - {id: UCry2gCVdntv6r661sKUiKXw, name: "WCCO"}
+    - {id: UCie7RmdcnvXA1FXHRJa7WtA, name: "KCTV5"}
+    - {id: UCLS9LRKp6MYUJm0LEDsOUxQ, name: "NBC4 Washington"}
+    - {id: UCvSEVyJ1O5ieTliBNsjeCPw, name: "WRAL"}
+    - {id: UClNiQJqUDBGqe7LygW-fGyA, name: "WISN 12"}
+    - {id: UC5EPoig8pf6Z8hDw6j8AXFg, name: "WKYC"}
+    - {id: UC68hPiyzPDK0RU4pvpd0OgA, name: "KJRH"}
+    - {id: UCGyj2JYiJL7w9AOcy5UKrmg, name: "KWTV News 9"}
+    - {id: UClwddNv0Cr6SIEGkzVK886w, name: "FOX 9"}
+    - {id: UCojNA7ZvnmGuIvYnm44wl3Q, name: "WLKY"}
+    - {id: UCVD3c6_FJ54pPTAhA6I47Ew, name: "WTOC"}
+    - {id: UC4OqEJz6oABzz_7nu29zF3A, name: "FOX 26 Houston"}
+    - {id: UC_vFLohxs5PkAxlk7Y6jEtw, name: "ABC7 Chicago"}
+    - {id: UCh6B4Wr5marHaAhH27VR9GA, name: "WDSU"}
+    - {id: UCHLyP4MuA-JAFBCwxXOEDdA, name: "FOX 5 DC"}
+    - {id: UCVHTypjbrXH-maZaIkwweJA, name: "KSDK"}
+    - {id: UC41xJSNY2xCPC4-gOsRcDcg, name: "KOAT"}
+    - {id: UC72nbKQLSDyiSARhg0Ywj4w, name: "9NEWS Denver"}
+    - {id: UC1JAwKeDUjN2orv5t7LWODQ, name: "KARE 11"}
+    - {id: UC72UssJ1DNQcakZXm-B2-zw, name: "WCVB"}
+    - {id: UCqdOvfSmM2NKRNE0FSbATuw, name: "FOX 29 Philadelphia"}
+    - {id: UC-RxXi2Xws6Uk22vp-sLbGA, name: "WCNC"}
+    - {id: UCOGa-48fFt4cW0UnW5WSdRg, name: "FOX 2 Detroit"}
+    - {id: UC__2_0RJ8XnHt2angfw6S1Q, name: "KOMO News"}
+    - {id: UCT350j4u6alUKyF9eu2bGug, name: "ABC10"}

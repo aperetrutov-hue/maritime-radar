@@ -161,7 +161,7 @@ def gemini(prompt, day):
     key = os.environ.get("GEMINI_API_KEY")
     if not key: raise AIError("no GEMINI_API_KEY")
     body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, "maxOutputTokens": 32768}}
     last = None
     for model in CFG["gemini_models"]:
         for attempt in range(3):
@@ -725,10 +725,10 @@ def wtoks(t):
 def world_fetch(all_q=False):
     """Every niche search + Google's top-story pages + USGS. One item per headline, with every outlet that ran it."""
     allq = [(niche, q) for niche, qs in (W.get("queries") or {}).items() for q in qs]
-    half = load("world_half.json", {}).get("n", 0) % 2  # each run asks half the searches: every search once an hour
-    save("world_half.json", {"n": half + 1})
-    srcs = [(niche, None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq) if all_q or n % 2 == half]
-    srcs += [(None, name, url) for name, url in (W.get("top_feeds") or {}).items()]
+    parts = W.get("search_parts", 3)  # each run asks one part of the searches: every search every parts x 30 min
+    half = load("world_half.json", {}).get("n", 0) % parts
+    srcs = [(None, name, url) for name, url in (W.get("top_feeds") or {}).items()]  # the best signal first
+    srcs += [(niche.removeprefix("R_"), None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq) if all_q or n % parts == half]
     by_id, g_blocked = {}, False
     for niche, name, url in srcs:
         if g_blocked and "news.google" in url: continue
@@ -757,6 +757,7 @@ def world_fetch(all_q=False):
             if niche and niche not in it["niches"]: it["niches"].append(niche)
             if iso(pub) < it["published"]: it["published"] = iso(pub)
     print(f"world: {len(by_id)} headlines" + (" (Google slowed us down)" if g_blocked else ""))
+    if not g_blocked: save("world_half.json", {"n": half + 1})  # a blocked part is asked again next run
     return list(by_id.values())
 
 # common incident words: they describe many events at once, so they never link two headlines on their own
@@ -831,7 +832,7 @@ def yt_pulse():
                         "hours": round(h, 1), "vph": int(v["views"] / h), "x": (lambda x: round(x) if x >= 10 else round(x, 1))(v["views"] / med) if med else 0})
         return out
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(12) as ex:
         for out in ex.map(one, W.get("watch_channels") or []): rows += out
     rows.sort(key=lambda r: -(r["x"] * 2 + r["vph"] / 5000))
     print(f"youtube pulse: {len(rows)} videos of the last 48 h")
@@ -858,16 +859,33 @@ def google_trends():
     return out
 
 WORLD = """You are the news desk for a network of US YouTube channels (many niches) that cover the craziest REAL EVENTS
-the day they happen. Today is {today}. The operator wants ONLY the stories that will get the BIGGEST coverage on
-YouTube: about 10 a day across every niche. Missing a giant story is the worst failure; sending small local news is
-the second worst.
+the day they happen. Today is {today}. The network will run many channels, each posting 3-14 videos a day, so it
+needs every story that can pull big YouTube views in the US: American first, visual first (footage or photos a
+video can show), big and fresh. Missing a giant story is the worst failure; small local news with nothing to show
+is the second worst.
 
 You get three kinds of evidence:
 1. GROUPS: headlines our news searches clustered together, with how many distinct outlets ran them in the last 36 h.
-2. ON YOUTUBE NOW: videos of the last 48 h from 40+ big news, weather, aviation, crime, sports, space and viral
-   channels, with views, hours, views per hour and "x" = times that channel's normal video. A story whose videos run
-   3x+ their channel's normal, or 50K+ views per hour, is proven demand: that is the strongest signal of all.
+2. ON YOUTUBE NOW: the strongest videos of the last 48 h from 250 channels (national news, 50 US local TV stations,
+   and news-driven channels in every niche), with views, hours, views per hour and "x" = times that channel's normal
+   video. A story whose videos run 3x+ their channel's normal, or 50K+ views per hour, is proven demand: the
+   strongest signal of all. A local TV station at 30x+ its normal = a story breaking out nationally.
 3. GOOGLE TRENDS US: what Americans are searching right now, with search traffic. 200K+ searches = huge interest.
+
+WHAT WE LEARNED FROM 2026 YOUTUBE DATA (use it when sizing):
+- US first: about 3 of 4 top news videos are US events. Foreign events win only with dramatic footage or a huge toll.
+- Footage first: bodycam, dashcam, CCTV, doorbell, phone, drone and aerial video make 10-100x the views of the same
+  story with no footage. "Bodycam released", "911 call released", court video and verdicts start a second, often
+  bigger, wave. Photos are enough for a celebrity death.
+- What explodes: nationwide outages and hacks of US brands (Microsoft, banks, airlines, FAA): 1-2.5M the same day;
+  US tornado outbreaks, quakes and storms with live video; a person vs animal near home (mountain lion by a child,
+  dogs kill a family); police chases, shootings of officers, manhunts; same-day celebrity deaths; a named star in a
+  violent or shocking moment; sports ejections, brawls, scary injuries, betting scandals; airliner emergencies with
+  ATC audio or passenger video; Waymo/Tesla crashes and bans; rare space firsts (Starship catch) and failures;
+  consumer-danger scams at Walmart/Costco/ATMs; mass sickness on a cruise or mystery illness; a child found alive.
+- What flops: routine launches, routine derailments with no video, store closures and corporate news, routine CDC
+  updates, foreign news without footage, trades and game results.
+- Numbers in the headline (dead, without power, inches, magnitude, records) predict clicks.
 
 For every group return one JSON object:
 - "cid": same cid as given
@@ -877,8 +895,10 @@ For every group return one JSON object:
   collapse, crime (manhunt, heist, murder case, verdict, shooting, escape, bodycam), sports moment or scandal
   (record, injury, brawl, firing, death), animal attack, discovery, survival story, outage or hack, outbreak,
   mystery, celebrity death or arrest, viral moment, rocket or space event, major official report.
-  FALSE only for politics, elections, policy, economy and markets news, opinion, routine business, game results with
-  nothing unusual, reviews, gossip without an event.
+  FALSE for politics, elections, policy, economy and markets news, opinion, routine business, reviews, gossip
+  without an event, and ROUTINE SPORTS: game results, highlights, a trade, a first basket, a press-conference quote,
+  a fan reaction clip. Sports count only when something unusual happens: a scary injury that stops a game, a death,
+  a brawl, a viral ejection, a scandal or arrest, an all-time record.
 - "war_related": true if tied in any way to a war or armed conflict (strikes, attacks, drones, missiles, sabotage
   blamed on a party to a war). A military TRAINING accident or an air-show crash is not war.
 - "fresh": true if the event itself (or a big new development: death toll jump, arrest, verdict, video released,
@@ -901,6 +921,17 @@ For every group return one JSON object:
 - "niche": one of FLIGHT, BOAT, RAIL, ROAD, ENG (bridges, tunnels, dams, buildings, plants, mines, grid), WEATHER,
   DISASTER (quake, volcano, tsunami, wildfire, landslide), SPACE, CRIME, SPORTS, ANIMALS, SCIENCE, TECH, MYSTERY,
   HEALTH, SURVIVAL, MONEY, VIRAL, CELEB, MILITARY, OTHER
+- "us": 2 = it happened in the US (or to Americans abroad, or a US-famous person/brand); 1 = abroad but US viewers
+  care a lot (huge death toll, famous place, could happen here); 0 = foreign news US viewers ignore.
+- "visual": what a YouTube video can SHOW. 3 = dramatic raw footage of the moment exists or is coming (bodycam,
+  CCTV, dashcam, phone video, drone, "caught on camera", "video shows", live stream, stadium broadcast replay);
+  2 = news video of the aftermath (aerials, scene video, press conference with images); 1 = photos only;
+  0 = nothing to show (documents, a statement, a number).
+- "visual_what": 1-4 words: what can be shown, e.g. "bodycam", "CCTV of blast", "aerial flood video", "photos"
+- "angle": one YouTube title a news channel would post on it now (plain, specific, with the key number); never
+  invent facts
+- "next": the next dated development that will bring a new wave of videos (bodycam release, NTSB preliminary report,
+  arraignment, landfall, launch retry), or "" if none
 - "topic": 2-6 plain words naming the event, e.g. "Carlin tunnel fire, Nevada"
 - "one_line": one plain sentence with the key numbers (dead, injured, affected, magnitude, money) and the place.
   Only facts present in the evidence; never invent numbers.
@@ -924,16 +955,21 @@ NICHE_ICON = {"FLIGHT": "✈️", "BOAT": "⚓", "RAIL": "🚆", "ROAD": "🚗",
               "TECH": "💻", "MYSTERY": "🛸", "HEALTH": "🦠", "SURVIVAL": "🧗", "MONEY": "💰", "VIRAL": "📱",
               "CELEB": "⭐", "MILITARY": "🎖", "OTHER": "📰"}
 
-def world_text(s, n_today):
-    lines = [f'{W.get("label", "🌍 WORLD")} #{n_today} today · {NICHE_ICON.get(s["niche"], "📰")} {e(s["niche"])} · size {s["size"]}/10',
+def world_text(s, n_today, update=False):
+    flags = (" · 🇺🇸" if s.get("us") == 2 else "") + (f' · 🎥 {e(s.get("visual_what") or "footage")}' if s.get("visual") == 3
+                                                      else f' · 📹 {e(s.get("visual_what") or "video")}' if s.get("visual") == 2 else "")
+    lines = [f'{W.get("label", "🌍 WORLD")} #{n_today}{" · 🔁 UPDATE" if update else ""} · {NICHE_ICON.get(s["niche"], "📰")} {e(s["niche"])}{flags} · {s.get("pot", 0)}/100',
              f'<b>{e(s.get("topic") or s["title"])}</b>']
     if s.get("one_line"): lines.append(e(s["one_line"]))
-    lines.append(f'<a href="{e(s["link"])}">{e(s["title"])}</a>')
-    lines.append(f'{len(s["outlets"])} outlets · first report {ago(parse(s["first"]))}')
-    y = s.get("yt_best")
+    if s.get("angle"): lines.append(f'💡 {e(s["angle"])}')
+    lines.append(f'<a href="{e(s["link"])}">{e(s["title"])}</a> · {len(s["outlets"])} outlets · first report {ago(parse(s["first"]))}')
+    y, yc = s.get("yt_best"), s.get("ytc") or {}
     if y: lines.append(f'▶️ YouTube: <a href="https://youtu.be/{e(y["vid"])}">{e(y["channel"])}</a> {k(y["views"])} views in {y["hours"]:g}h'
-                       + (f' (×{y["x"]:g} their normal)' if y.get("x") else ""))
+                       + (f' (×{y["x"]:g} their normal)' if y.get("x") else "")
+                       + (f' · {yc["n"]} videos so far' if yc else ""))
+    elif yc: lines.append(f'▶️ YouTube: {yc["n"]} videos so far — open field')
     if s.get("trend"): lines.append(f'🔎 Google: "{e(s["trend"])}" {k(s.get("trend_traffic", 0))}+ searches')
+    if s.get("next"): lines.append(f'⏭ {e(s["next"])}')
     return "\n".join(lines)
 
 def run_world(send=True, force=False):
@@ -948,8 +984,11 @@ def run_world(send=True, force=False):
         clusters.append({"cid": hid("trend " + t["query"]), "outlets": sorted(set(t["sources"])), "n": len(set(t["sources"])),
                          "headlines": t["headlines"], "link": t["link"], "title": t["headlines"][0], "first": iso(NOW),
                          "niches": ["TRENDS"], "auth": True})
-    for v in pulse:  # so is a big channel's video far above its normal (proof of demand)
-        if v["x"] >= W.get("yt_outlier_ratio", 5) and v["views"] >= W.get("yt_outlier_views", 200000):
+    no_group = {c["name"] for c in W.get("watch_channels") or [] if c.get("group") is False}
+    for v in pulse:  # so is a big channel's video far above its normal (proof of demand); not highlight channels
+        big = v["x"] >= W.get("yt_outlier_ratio", 5) and v["views"] >= W.get("yt_outlier_views", 200000)
+        local_break = v["x"] >= W.get("yt_local_ratio", 30) and v["views"] >= W.get("yt_local_views", 80000)
+        if v["channel"] not in no_group and (big or local_break):
             clusters.append({"cid": hid("yt " + v["vid"]), "outlets": [], "n": 0, "headlines": [v["title"]],
                              "link": f'https://youtu.be/{v["vid"]}', "title": v["title"],
                              "first": iso(NOW - timedelta(hours=v["hours"])), "niches": ["YOUTUBE"], "auth": True})
@@ -957,11 +996,20 @@ def run_world(send=True, force=False):
     sent_keys = {k_ for k_, s in stories.items() if s.get("sent")}
     # what goes to the AI: the biggest groups, authoritative quake reports, nothing war-worded, nothing already sent
     pick = [c for c in clusters if (c["n"] >= 3 or c["auth"]) and not CONFLICT.search(" ".join(c["headlines"]))]
-    pick = [c for c in pick if c["auth"]][:40] + [c for c in pick if not c["auth"]][: W.get("max_clusters", 70)]
+    auth = sorted([c for c in pick if c["auth"]], key=lambda c: (c["niches"] != ["YOUTUBE"], c["niches"] != ["TRENDS"]))
+    def fresh_rank(c):  # outlets, with a lift for groups whose first report is under 6 h old (breaking now)
+        return c["n"] + (8 if NOW - parse(c["first"]) < timedelta(hours=6) else 0)
+    rest = sorted([c for c in pick if not c["auth"]], key=lambda c: -fresh_rank(c))
+    pick = auth[:35] + rest[: W.get("max_clusters", 80)]
+    if len(auth) > 35 or len(rest) > W.get("max_clusters", 80):
+        print(f"world: {max(0, len(auth) - 35) + max(0, len(rest) - W.get('max_clusters', 80))} weaker groups not judged this run")
     if not pick: print("world: nothing big"); return
-    known = sorted(stories.items(), key=lambda x: x[1].get("last_seen", ""), reverse=True)[:120]
+    # KNOWN: every sent event and every real event first (so the AI reuses their keys), then the newest of the rest
+    imp = [(k_, s) for k_, s in stories.items() if s.get("sent") or (s.get("event") and s.get("size", 0) >= 6)]
+    other = sorted([(k_, s) for k_, s in stories.items() if (k_, s) not in imp], key=lambda x: x[1].get("last_seen", ""), reverse=True)
+    known = (imp + other)[:220]
     known_txt = "\n".join(f'{k_}: {s.get("topic")}' + (" (already sent)" if s.get("sent") else "") for k_, s in known) or "(none)"
-    ytl = pulse[:60]
+    ytl = pulse[:90]
     yt_txt = "\n".join(f'[{n}] {v["channel"]}: "{v["title"]}" {k(v["views"])} views in {v["hours"]:g}h, '
                         f'{k(v["vph"])}/h, x{v["x"]:g} normal' for n, v in enumerate(ytl)) or "(none)"
     tr_txt = "\n".join(f'"{t["query"]}" {k(t["traffic"])}+ searches: {t["headlines"][0]}' for t in trends) or "(none)"
@@ -969,14 +1017,22 @@ def run_world(send=True, force=False):
     groups = "\n".join(json.dumps({"cid": c["cid"], "outlets": c["n"], "first_report": ago(parse(c["first"])),
                                    "search_niche": c["niches"], "headlines": c["headlines"]}, ensure_ascii=False)
                        for c in pick)
-    try:
-        res = gemini(WORLD.format(today=local_today(), known=known_txt, yt=yt_txt, trends=tr_txt, groups=groups), day)
-    except AIError as ex:
-        print("world AI failed:", ex); save_daily(day); return
+    res = []
+    for b in range(0, len(pick), 40):  # 40 groups per call; later calls reuse the keys of earlier ones
+        part = "\n".join(groups.split("\n")[b:b + 40])
+        try:
+            got = gemini(WORLD.format(today=local_today(), known=known_txt, yt=yt_txt, trends=tr_txt, groups=part), day)
+        except AIError as ex:
+            print("world AI failed:", ex); break
+        got = [r for r in got if isinstance(r, dict)] if isinstance(got, list) else []
+        res += got
+        known_txt += "".join(f'\n{slug(r.get("key") or "")}: {r.get("topic")}' for r in got if r.get("key"))
+    if not res: save_daily(day); return
     by_cid = {c["cid"]: c for c in pick}
     merged = {}
     for r in res if isinstance(res, list) else []:
-        if not isinstance(r, dict) or r.get("cid") not in by_cid: continue
+        if not isinstance(r, dict) or not isinstance(r.get("cid"), str) or r["cid"] not in by_cid: continue
+        if not isinstance(r.get("yt"), list): r["yt"] = []
         c = by_cid[r["cid"]]
         key = slug(r.get("key") or "") or c["cid"]
         try: size = max(0, min(10, int(float(r.get("size") or 0))))
@@ -988,6 +1044,11 @@ def run_world(send=True, force=False):
         m["event"] |= r.get("event") is True
         m["war"] |= r.get("war_related") is not False
         m["fresh"] |= r.get("fresh") is True
+        if r.get("fresh") is True and NOW - parse(c["first"]) < timedelta(hours=6):
+            m["new_wave"] = True  # fresh reports in the last 6 h: a new development (bodycam, verdict, new toll)
+        for f_, hi in (("us", 2), ("visual", 3)):
+            try: m[f_] = max(m.get(f_, 0), max(0, min(hi, int(float(r.get(f_) or 0)))))
+            except (TypeError, ValueError): pass
         for n in r.get("yt") or []:
             if isinstance(n, int) and 0 <= n < len(ytl): m.setdefault("yt", []).append(ytl[n])
         t = tr_by.get(str(r.get("trend") or "").lower())
@@ -997,49 +1058,190 @@ def run_world(send=True, force=False):
     for key, m in merged.items():
         s = stories.setdefault(key, {"first_seen": iso(NOW), "outlets": [], "sent": None})
         r, c = m["r"], m["best"]
+        old_dev = s.get("last_dev") or s.get("first") or m["first"]
+        fresh_before = s.get("fresh") and NOW - parse(old_dev) < timedelta(hours=48)
         s.update(topic=str(r.get("topic") or s.get("topic") or key)[:120], last_seen=iso(NOW),
-                 one_line=str(r.get("one_line") or "")[:300], niche=str(r.get("niche") or "OTHER").upper()[:10],
+                 one_line=str(r.get("one_line") or s.get("one_line") or "")[:300],
+                 niche=str(r.get("niche") or s.get("niche") or "OTHER").upper()[:10],
                  title=c["title"], link=c["link"],
-                 event=m["event"], war=m["war"], fresh=m["fresh"], first=min(s.get("first", m["first"]), m["first"]))
+                 event=bool(s.get("event")) or m["event"], war=bool(s.get("war")) or m["war"],  # sticky; war only upward
+                 fresh=m["fresh"] or bool(fresh_before), first=min(s.get("first", m["first"]), m["first"]))
+        if m.get("new_wave") and NOW - parse(s["first"]) > timedelta(hours=12): s["last_dev"] = iso(NOW)
+        s.setdefault("last_dev", s["first"])
         s["size"] = max(s.get("size", 0), m["size"])
+        s["us"], s["visual"] = max(s.get("us", 0), m.get("us", 0)), max(s.get("visual", 0), m.get("visual", 0))
+        for f_ in ("visual_what", "angle", "next"):
+            if isinstance(r.get(f_), str) and r[f_].strip(): s[f_] = r[f_].strip()[:160]
         ys = m.get("yt", []) + ([s["yt_best"]] if s.get("yt_best") else [])
         if ys:
             s["yt_best"] = max(ys, key=lambda v: (v["x"], v["vph"]))
         if m.get("trend_traffic", 0) >= s.get("trend_traffic", 0) and m.get("trend"):
             s["trend"], s["trend_traffic"] = m["trend"], m["trend_traffic"]
         y = s.get("yt_best") or {}
-        s["proven"] = (y.get("x", 0) >= 5 and y.get("vph", 0) >= 5000) or y.get("vph", 0) >= 50000 \
+        s["proven"] = bool(s.get("proven")) or (y.get("x", 0) >= 5 and y.get("vph", 0) >= 5000) \
+            or y.get("vph", 0) >= 50000 or (s.get("ytc") or {}).get("best_vph", 0) >= 20000 \
             or s.get("trend_traffic", 0) >= 200000
         s["outlets"] = sorted(set(s["outlets"]) | m["outlets"])[:200]
-    # send: biggest first, each event once, about 10 a day
+    for s in stories.values(): s["pot"] = potential(s)
+    yt_check(stories, day)  # YouTube search for the strongest new events: demand, competition, footage
+    for s in stories.values(): s["pot"] = potential(s)
+    # Telegram: only the very top, each event once; one UPDATE later if a big new wave comes (operator 2026-12-14)
     sent_today = day.setdefault("world_sent", [])
+    recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
     ready = []
     for key, s in stories.items():
-        if s.get("sent") or key in sent_keys or s.get("war") or not s.get("event") or not s.get("fresh"): continue
-        if CONFLICT.search(" ".join([s.get("title", ""), s.get("topic", ""), s.get("one_line", "")])): continue
-        huge = s["size"] >= 9 or s.get("proven")  # proven = YouTube 5x normal and 5K/h, or 50K/h, or 200K+ Google searches
-        need = 0 if s.get("proven") and s["size"] >= 8 else W.get("min_outlets_huge", 4) if huge else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
-        if s["size"] >= W.get("min_size", 7) and len(s["outlets"]) >= need:
+        if not eligible(s) or key in sent_keys and not s.get("sent"): continue
+        if NOW - parse(s.get("last_dev") or s["first"]) > timedelta(hours=36): continue  # too old to be news
+        if s.get("sent"):  # an update only for a big new wave on a sent story, once
+            if s.get("update_sent") or s.get("pot", 0) < 80 or not s.get("last_dev") \
+                    or parse(s["last_dev"]) <= parse(s["sent"]) + timedelta(hours=12): continue
+        elif any(o is not s and o.get("niche") == s.get("niche") and same_story(
+                " ".join([s.get("topic", ""), s.get("title", "")]), o, need=3) for o in recent_sent):
+            s["dup_of_sent"] = True; continue  # the AI gave a sent event a new key: never send it twice
+        huge = s["size"] >= 9 or s.get("proven")
+        need = 0 if s.get("proven") and s["size"] >= 8 else W.get("min_outlets_huge", 4) if huge \
+            else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
+        gate = W.get("tg_min_pot", 72) if s["size"] < 9 else W.get("tg_min_pot_size9", 64)
+        if s.get("pot", 0) >= gate and len(s["outlets"]) >= need:
             ready.append((key, s))
-    ready.sort(key=lambda x: (-x[1]["size"], -len(x[1]["outlets"])))
+    ready.sort(key=lambda x: -x[1]["pot"])
     for key, s in ready:
-        cap = W.get("daily_max_huge", 13) if s["size"] >= 9 else W.get("daily_max", 10)
+        cap = W.get("daily_max_huge", 18) if s["pot"] >= 88 else W.get("daily_max", 14)
         if len(sent_today) >= cap: continue
-        text = world_text(s, len(sent_today) + 1)
+        upd = bool(s.get("sent"))
+        text = world_text(s, len(sent_today) + 1, update=upd)
         if not send:
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
-            s["sent"] = iso(NOW); sent_today.append(key)
-    print(f"world: {len(pick)} groups judged, {len(merged)} events, {len(ready)} big enough, sent today {len(sent_today)}")
+            if upd: s["update_sent"] = iso(NOW)
+            else: s["sent"] = iso(NOW)
+            sent_today.append(key)
+            save("world_stories.json", stories); save_daily(day)  # at once: a crash later must never send it twice
+    print(f"world: {len(pick)} groups judged, {len(merged)} events, {len(ready)} for Telegram, sent today {len(sent_today)}")
+    stories = {k_: s for k_, s in stories.items() if NOW - parse(s["last_seen"]) < timedelta(days=5)}
     if send:
-        save("world_stories.json", {k_: s for k_, s in stories.items() if NOW - parse(s["last_seen"]) < timedelta(days=5)})
+        save("world_stories.json", stories)
         save_daily(day)
-    else:
-        for key, s in sorted(stories.items(), key=lambda x: (-x[1].get("size", 0), -len(x[1]["outlets"])))[:25]:
-            print(f'{s.get("size",0):>2} {len(s["outlets"]):>3} ev={int(bool(s.get("event")))} war={int(bool(s.get("war")))} '
-                  f'fresh={int(bool(s.get("fresh")))} proven={int(bool(s.get("proven")))} {s.get("niche"):8} {s.get("topic")}'
-                  + (f' | YT {s["yt_best"]["channel"]} {k(s["yt_best"]["views"])} x{s["yt_best"]["x"]:g}' if s.get("yt_best") else "")
-                  + (f' | G {k(s.get("trend_traffic",0))}' if s.get("trend") else ""))
+    try:
+        write_board(stories, out_dir=None if send else STATE / "board_preview")
+    except Exception as ex:
+        print("board failed:", repr(ex))
+    if not send:
+        for key, s in sorted(stories.items(), key=lambda x: -x[1].get("pot", 0))[:40]:
+            y = s.get("ytc") or {}
+            print(f'{s.get("pot",0):>3} s{s.get("size",0)} us{s.get("us",0)} v{s.get("visual",0)} {len(s["outlets"]):>3}o '
+                  f'{"OK" if eligible(s) else "--"}{" dup" if s.get("dup_of_sent") else ""} {s.get("niche"):8} {s.get("topic")} [{s.get("visual_what","")}]'
+                  + (f' | YT search: {y.get("n")} vids, best {k(y.get("best_vph",0))}/h' if y else ""))
+
+def eligible(s):
+    """A real, fresh, peaceful event (crime and sports included; war, politics, markets never)."""
+    return bool(s.get("event") and s.get("fresh") and not s.get("war")) and \
+        not CONFLICT.search(" ".join([s.get("title", ""), s.get("topic", ""), s.get("one_line", "")]))
+
+def potential(s):
+    """0-100: how well a video on this would do on US YouTube today. Size first; then US, footage, proven demand."""
+    p = s.get("size", 0) * 6 + {0: 0, 1: 7, 2: 15}.get(s.get("us", 0), 0) \
+        + {0: 0, 1: 4, 2: 9, 3: 15}.get(s.get("visual", 0), 0)
+    if s.get("proven"): p += 10
+    y = s.get("ytc") or {}
+    if y.get("best_vph", 0) >= 20000: p += 6
+    ref = s.get("last_dev") or s.get("first")
+    age_h = (NOW - parse(ref)).total_seconds() / 3600 if ref else 0
+    p -= max(0, int((age_h - 18) / 12) * 4)  # older than 18 h: -4 per 12 h (a new development refreshes "first")
+    return max(0, min(100, int(p)))
+
+FOOTAGE = re.compile(r"\b(bodycam|body ?cam(era)? (video|footage)|cctv|dash ?cam|surveillance (video|footage)|doorbell (cam|video)|"
+                     r"caught on (camera|video)|video shows|(raw|new|dramatic|drone|aerial|helicopter) (video|footage)|"
+                     r"911 call|livestream)\b", re.I)
+
+def yt_check(stories, day):
+    """YouTube Data API search for the strongest events not checked yet (100 quota units each; at most
+    world.yt_checks_per_day). Gives: how many videos already, the best views per hour, and whether footage exists.
+    Lots of views and few videos = an open field for a fast channel."""
+    if not os.environ.get("YOUTUBE_API_KEY"): return
+    qday = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()  # YouTube quota resets at Pacific midnight
+    quota = load("yt_quota.json", {})
+    if quota.get("day") != qday: quota = {"day": qday, "n": 0}
+    left = W.get("yt_checks_per_day", 60) - quota["n"]
+    todo = [(k_, s) for k_, s in stories.items() if eligible(s) and not s.get("sent") and s.get("pot", 0) >= W.get("yt_check_min_pot", 62)
+            and (not s.get("ytc_at") or NOW - parse(s["ytc_at"]) > timedelta(hours=8))]
+    todo.sort(key=lambda x: (bool(x[1].get("ytc_at")), -x[1]["pot"]))  # never-checked first
+    for key, s in todo[: max(0, min(left, W.get("yt_checks_per_run", 6)))]:
+        try:
+            after = (parse(s["first"]) - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            q = s.get("topic") or s["title"]
+            quota["n"] += 1; save("yt_quota.json", quota)
+            res = yt("search", part="snippet", q=q, type="video", order="viewCount", maxResults=10,
+                     publishedAfter=after, regionCode="US", relevanceLanguage="en")
+            ids = [x["id"]["videoId"] for x in res.get("items", []) if x.get("id", {}).get("videoId")]
+            vids = yt("videos", part="statistics,snippet", id=",".join(ids)).get("items", []) if ids else []
+        except Exception as ex:
+            print("yt check fail", type(ex).__name__, str(ex)[:120]); break  # quota or key trouble: stop this run
+        rows = []
+        for v in vids:
+            sn = v["snippet"]
+            if not same_story(sn["title"] + " " + sn.get("description", "")[:300], {"topic": s.get("topic"), "title": s["title"],
+                                                                                      "headlines": [s.get("one_line", "")]}, need=2):
+                continue
+            h = max(0.5, (NOW - parse(sn["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)
+            views = int(v["statistics"].get("viewCount", 0))
+            rows.append({"title": sn["title"], "channel": sn["channelTitle"], "vid": v["id"], "views": views,
+                         "vph": int(views / h), "hours": round(h, 1)})
+        best = max(rows, key=lambda r: r["vph"], default=None)
+        s["ytc"] = {"n": len(rows), "best_vph": best["vph"] if best else 0, "best": best,
+                    "footage": any(FOOTAGE.search(r["title"]) and r["views"] >= 10000 for r in rows)}
+        s["ytc_at"] = iso(NOW)
+        if s["ytc"]["footage"]: s["visual"] = 3
+        if best and best["vph"] >= 20000: s["proven"] = True
+        if best and (not s.get("yt_best") or best["vph"] > s["yt_best"].get("vph", 0)):
+            s["yt_best"] = dict(best, x=0)
+
+BOARD_NICHES = ["CRIME", "WEATHER", "DISASTER", "FLIGHT", "ROAD", "RAIL", "BOAT", "ENG", "SPACE", "SPORTS", "CELEB",
+                "VIRAL", "ANIMALS", "SURVIVAL", "MYSTERY", "TECH", "HEALTH", "MONEY", "SCIENCE", "MILITARY", "OTHER"]
+
+def board_row(s):
+    y, yc = s.get("yt_best") or {}, s.get("ytc") or {}
+    d = {"topic": s.get("topic"), "pot": s.get("pot", 0), "size": s.get("size", 0), "us": s.get("us", 0),
+         "visual": s.get("visual", 0), "visual_what": s.get("visual_what", ""), "angle": s.get("angle", ""),
+         "one_line": s.get("one_line", ""), "next": s.get("next", ""), "link": s.get("link"), "title": s.get("title"),
+         "outlets": len(s.get("outlets", [])), "first_report": s.get("first"), "sent_to_telegram": s.get("sent"),
+         "youtube_videos_found": yc.get("n"), "youtube_best": {k_: y.get(k_) for k_ in ("channel", "title", "views", "hours", "vid")} if y else None,
+         "google_searches": s.get("trend_traffic") or None}
+    d["open_field"] = bool(yc) and yc.get("n", 0) <= 3 and s.get("pot", 0) >= 70  # big story, few videos yet
+    return d
+
+def write_board(stories, out_dir=None):
+    """The per-niche feed for the channels (every niche, ranked by YouTube potential): board/board.json for the
+    pipeline, board/README.md + board/<NICHE>.md to read on a phone. Events of the last 48 h, potential 40+."""
+    out = Path(out_dir) if out_dir else ROOT / "board"
+    out.mkdir(parents=True, exist_ok=True)
+    rows = {}
+    for key, s in stories.items():
+        if not eligible(s) or s.get("pot", 0) < W.get("board_min_pot", 40): continue
+        if len(s.get("outlets", [])) < 2 and not (s.get("proven") and s.get("size", 0) >= 7): continue  # news must back it
+        if NOW - parse(s.get("first") or s["first_seen"]) > timedelta(hours=48): continue
+        n = s.get("niche") if s.get("niche") in BOARD_NICHES else "OTHER"
+        rows.setdefault(n, []).append(dict(board_row(s), key=key))
+    for n in rows: rows[n].sort(key=lambda r: -r["pot"])
+    loc = NOW.astimezone(TZ)
+    (out / "board.json").write_text(json.dumps({"updated": iso(NOW), "niches": rows}, indent=1, ensure_ascii=False))
+    def md(r):
+        flags = ("🇺🇸 " if r["us"] == 2 else "") + ("🎥 " if r["visual"] == 3 else "📹 " if r["visual"] == 2 else "") \
+            + ("🟢 open field " if r["open_field"] else "") + ("📨 sent " if r["sent_to_telegram"] else "")
+        yb = r["youtube_best"]
+        ytl = f' · YT best: {yb["channel"]} {k(yb["views"] or 0)} in {yb["hours"]:g}h' if yb else ""
+        return (f'- **{r["pot"]}** {flags}**{r["topic"]}** — {r["one_line"]}\n'
+                f'  - Angle: {r["angle"] or "-"} · Show: {r["visual_what"] or "-"}' + (f' · Next: {r["next"]}' if r["next"] else "") + "\n"
+                f'  - {r["outlets"]} outlets · first report {ago(parse(r["first_report"]))}{ytl} · [news]({r["link"]})')
+    head = f'# News board — {loc.strftime("%a %d %b %H:%M")} Vilnius\n\nYouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.\n'
+    summary = [head]
+    for n in BOARD_NICHES:
+        if n not in rows: continue
+        summary.append(f'\n## {NICHE_ICON.get(n, "")} {n} ({len(rows[n])}) — [all]({n}.md)\n' + "\n".join(md(r) for r in rows[n][:5]))
+        (out / f"{n}.md").write_text(head + f"\n## {n}\n" + "\n".join(md(r) for r in rows[n]) + "\n")
+    for f in out.glob("*.md"):
+        if f.stem not in rows and f.stem != "README": f.unlink()
+    (out / "README.md").write_text("\n".join(summary) + "\n")
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
