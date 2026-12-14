@@ -8237,6 +8237,43 @@
   "topic": "Offshore driller merger",
   "us": false
  },
+ "containership-ambition-grounding-western-scheldt": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T10:29:55+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-14T10:29:55+00:00",
+  "headlines": [
+   "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:29:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkZMQklIUlliWExwdDNzSjRlelZDUVVwRXRlRHFvT2E5ZS16QUxIYjNPLW5RUHIyVHQxQWhSb0Y5QURqbmNPMHhZZnR0VVpSNmV4blR1NDhMU1ZHV1l0MmhodWh0ZXozY21iZzFYWW5wc2w0allOd1AzRHBmMlVzNU5UdWZQLVBSLVZpTFpBaElXYUc3ZkpQQ3dqREYxaGJlSGpTYVNFTmFvZ2piZnJNNGd0di1KLTRJVldlVWNn?oc=5",
+   "published": "2026-12-14T05:55:20+00:00",
+   "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkZMQklIUlliWExwdDNzSjRlelZDUVVwRXRlRHFvT2E5ZS16QUxIYjNPLW5RUHIyVHQxQWhSb0Y5QURqbmNPMHhZZnR0VVpSNmV4blR1NDhMU1ZHV1l0MmhodWh0ZXozY21iZzFYWW5wc2w0allOd1AzRHBmMlVzNU5UdWZQLVBSLVZpTFpBaElXYUc3ZkpQQ3dqREYxaGJlSGpTYVNFTmFvZ2piZnJNNGd0di1KLTRJVldlVWNn?oc=5",
+  "names": [
+   "Ambition"
+  ],
+  "one_line": "Containership Ambition ran aground in the Western Scheldt before being successfully refloated.",
+  "recent": [
+   {
+    "published": "2026-12-14T05:55:20+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
+  "topic": "Containership Ambition aground Western Scheldt",
+  "us": false
+ },
  "containership-sinking-cuba-containers": {
   "alerted": null,
   "big_sent": false,
@@ -12351,12 +12388,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 83,
+    "hours": 84,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 68.7,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 69796
+    "views": 69784
    }
   ]
  },
@@ -21376,6 +21413,33 @@
   "topic": "Miami underwater art installation",
   "us": true
  },
+ "mickle-trafford-pedestrian-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T10:29:55+00:00",
+  "headlines": [
+   "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:29:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWFMdUxTTUFYZnJIYVlrVjQwZGRrU0ZaVlN5NDhYdXJRQVNzWEJVcmJsVDJnaldjTDMyQUNDS292S1ByV3V4MGdPZUVWbk1KZ1VpNklJWGhtTEJ1VEFuNGprZFRqTllfdkhMT0VEOFBxSDFnYnpHcFA5R1RuemdmdlpKTFdpRkdSQTg2SFU1M2h1azA5UVhES3V6Qm12bGswVlR3UEY4aw?oc=5",
+   "published": "2026-12-13T22:21:33+00:00",
+   "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWFMdUxTTUFYZnJIYVlrVjQwZGRrU0ZaVlN5NDhYdXJRQVNzWEJVcmJsVDJnaldjTDMyQUNDS292S1ByV3V4MGdPZUVWbk1KZ1VpNklJWGhtTEJ1VEFuNGprZFRqTllfdkhMT0VEOFBxSDFnYnpHcFA5R1RuemdmdlpKTFdpRkdSQTg2SFU1M2h1azA5UVhES3V6Qm12bGswVlR3UEY4aw?oc=5",
+  "names": [],
+  "one_line": "Police appealed for footage following a fatal collision involving an 87-year-old pedestrian in Mickle Trafford.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Deeside.com"
+  ],
+  "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
+  "topic": "Mickle Trafford pedestrian collision appeal",
+  "us": false
+ },
  "millionaire-hot-seat": {
   "alerted": null,
   "big_sent": false,
@@ -25139,12 +25203,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 45,
+    "hours": 46,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 24.6,
+    "ratio": 25.0,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 25005
+    "views": 25353
    }
   ]
  },
@@ -32504,12 +32568,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 155,
+    "hours": 156,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 4.3,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 150533
+    "views": 150822
    }
   ]
  },
@@ -37183,12 +37247,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 202,
+    "hours": 203,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.6,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 51891
+    "views": 51936
    }
   ]
  },
@@ -37216,12 +37280,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 82,
+    "hours": 83,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 90857
+    "views": 91110
    }
   ]
  },
@@ -39227,12 +39291,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 115,
+    "hours": 116,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 129038
+    "views": 129069
    }
   ]
  },
@@ -39258,30 +39322,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 163,
+    "hours": 164,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 145936
+    "views": 146716
    },
    {
     "channel": "Unreal Zone",
-    "hours": 91,
+    "hours": 92,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 78533
+    "views": 78595
    },
    {
     "channel": "Unreal Zone",
-    "hours": 187,
+    "hours": 188,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 42295
+    "views": 42261
    }
   ]
  },
@@ -39307,12 +39371,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 19,
+    "hours": 20,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 1.8,
+    "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 75430
+    "views": 77754
    },
    {
     "channel": "Unreal Zone",
@@ -39321,7 +39385,7 @@
     "published": "2026-12-04T14:33:31+00:00",
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
-    "views": 49720
+    "views": 49722
    }
   ]
  },
@@ -39347,12 +39411,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 95,
+    "hours": 96,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 5.1,
+    "ratio": 5.2,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 59192
+    "views": 59895
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 67,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -155,6 +155,16 @@
    "conf": 100,
    "reason": "Attacks on commercial ships in the Black Sea amidst the ongoing Russia-Ukraine war.",
    "title": "Black Sea strikes hit two more ships, including vessel that rescued seafarers days earlier"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Indian sailors missing, three injured in missile strike on ship off Oman coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hormuz clash of claims: Iran says five tankers struck mines, US says no ships were hit"
   }
  ],
  "items": [
@@ -759,6 +769,20 @@
    "story": "brazil-fishing-ship-sinks",
    "title": "Fishing vessel sinking off southern Brazil leaves 15 missing",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "containership-ambition-grounding-western-scheldt",
+   "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "mickle-trafford-pedestrian-collision",
+   "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -776,7 +800,8 @@
   "houston-severe-storms-hail",
   "derrick-henry-rushing-record",
   "carlin-tunnel-fire-nevada",
-  "escaped-tiger-captured-india"
+  "escaped-tiger-captured-india",
+  "kilauea-volcano-eruption"
  ],
  "yt_searches": 0
 }
