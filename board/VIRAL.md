@@ -1,8 +1,8 @@
-# News board — Mon 14 Dec 19:45 Vilnius
+# News board — Mon 14 Dec 20:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
-- **88** 🇺🇸 🎥 📨 sent **Howe Oklahoma police force resigns after tasing elderly woman** — The entire Howe, Oklahoma police force resigns after viral bodycam footage shows officers pepper-spraying and tasing a 70-year-old woman during a traffic stop.
-  - Angle: Entire Oklahoma Police Department Resigns After Bodycam Shows 70-Year-Old Tased · Show: bodycam footage · Next: state police investigation findings
-  - 19 outlets · first report 28 h ago · YT best: KGW News 10K in 9.9h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUZfQjhkWTFmeWg1RHZVTzQ3Z2FDRWludVhyUzh4MTdFY041UDVQbFNJQm9oa1liUlROMlQ0cWtGaVZxVktrTVg5ZmdyQmJub3ZxVnlGRzk5Z1ZzM3JpbUZXbjRtSWx0a2tISFRmWEhMSVAzS3hNblRpNXoxRGNUYktfUVUyblBfU1E?oc=5)
+- **57** 🎥 **Mexican influencer El Seras shot dead on livestream** — Mexican content creator El Seras is shot dead during an Instagram livestream attack caught entirely on camera.
+  - Angle: Mexican Content Creator El Seras Shot Dead on Instagram Livestream as Attack is Caught on Camera · Show: livestream attack footage · Next: Police manhunt arrest update
+  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXpGVk5sZE01Um15QU5Da3ZvQVpYMWVlVEY2X0lCN0FvdG9VR19DQXh4eGd5U1MxVTdhdEMtVG1XRzNJMlc3cm9NeUpyNjhmN2RnQ1J3Y3dEUVliOUV6U2s4ZjBHa2FoR1BpYkFoTEFod0ZIRXBnTVFBM1JTYWZTd1Q1aXc3MU1yeFVWcFFoc2hSSS1tc0MwSFNINlZsZE1pU0pLMGsycXpPRFFUQlViWjI5eGJrZTlBMGFCZ1RWRzZ3bTJhUlhLYmRn?oc=5)
