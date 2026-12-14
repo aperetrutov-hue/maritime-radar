@@ -12933,6 +12933,41 @@
   "topic": "football commentary idiom",
   "us": false
  },
+ "fordham-apartment-building-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T00:49:55+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-14T00:49:55+00:00",
+  "headlines": [
+   "Firefighter hurt after 3-alarm fire rips through Fordham apartment building"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T00:49:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlRhZkY0WUZvV0k1M3JUYm1ZYUM0dXc5eFNRMkI1V01fUzlEMmJuOGh2Q0YyX0hCYmZlbjZQZWQzMHFZWmdwUlRzMlNIQ3preFJPdDNMNi04aVVyZ0d0ZFRaeGRxcHNrbE1JZWZUc3VqMXF0XzE2RUhtVVQ1bUxRQ2dZMU14QmU4cUczcGlZekkwd0d4WVU3V1AxOExGQW9jaFJJc1ZidEJhZ21GVnlsbk91cTBjemN3bmlZMkdvdVJKZnUycGtaZkVVZw?oc=5",
+   "published": "2026-12-13T23:41:00+00:00",
+   "title": "Firefighter hurt after 3-alarm fire rips through Fordham apartment building"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlRhZkY0WUZvV0k1M3JUYm1ZYUM0dXc5eFNRMkI1V01fUzlEMmJuOGh2Q0YyX0hCYmZlbjZQZWQzMHFZWmdwUlRzMlNIQ3preFJPdDNMNi04aVVyZ0d0ZFRaeGRxcHNrbE1JZWZUc3VqMXF0XzE2RUhtVVQ1bUxRQ2dZMU14QmU4cUczcGlZekkwd0d4WVU3V1AxOExGQW9jaFJJc1ZidEJhZ21GVnlsbk91cTBjemN3bmlZMkdvdVJKZnUycGtaZkVVZw?oc=5",
+  "names": [],
+  "one_line": "A firefighter was injured after a 3-alarm fire ripped through a Fordham apartment building.",
+  "recent": [
+   {
+    "published": "2026-12-13T23:41:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Firefighter hurt after 3-alarm fire rips through Fordham apartment building",
+  "topic": "Fordham apartment fire",
+  "us": true
+ },
  "former-coast-guard-commandant-paul-zukunft-dies": {
   "alerted": null,
   "big_sent": false,
@@ -17974,40 +18009,6 @@
   ],
   "title": "Eight die in Kilimanjaro road crash",
   "topic": "Kilimanjaro road crash",
-  "us": false
- },
- "killer-whales-attack-blue-whales": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-07T00:30:47+00:00",
-  "headlines": [
-   "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T00:30:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3g3N2lzUGZNMjI4TWFPaDFlWVRUUEFWUHpscEpnRDN6M0VyQnFvbzR0TERDVDFKQUJvXzhWQVlZRVJUelozbFJDRFBCX3luZXJCZ0h1cXBnRDdvZTE3dVBqcGpZMXU4Q2VVaXk0S29ya0Z3RFppcVh5WkR0bFIxWE4yQQ?oc=5",
-   "published": "2026-12-07T00:17:00+00:00",
-   "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3g3N2lzUGZNMjI4TWFPaDFlWVRUUEFWUHpscEpnRDN6M0VyQnFvbzR0TERDVDFKQUJvXzhWQVlZRVJUelozbFJDRFBCX3luZXJCZ0h1cXBnRDdvZTE3dVBqcGpZMXU4Q2VVaXk0S29ya0Z3RFppcVh5WkR0bFIxWE4yQQ?oc=5",
-  "names": [],
-  "one_line": "Documented cases show killer whales off Western Australia have hunted and killed giant blue whales.",
-  "recent": [
-   {
-    "published": "2026-12-07T00:17:00+00:00",
-    "source": "A-Z Animals",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "A-Z Animals"
-  ],
-  "title": "Killer whales off Western Australia have killed 4 blue whales on record, the largest animals ever, the first in 2019",
-  "topic": "Killer whales hunt blue whales",
   "us": false
  },
  "killer-whales-khor-fakkan": {
@@ -28516,34 +28517,6 @@
   ],
   "title": "Huge ship crashed into rocks at Welsh coast after crew member fell asleep",
   "topic": "Resolute guard vessel grounding report",
-  "us": true
- },
- "richmond-county-rollover-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-07T00:30:47+00:00",
-  "headlines": [
-   "Richmond County Coroner’s Office identifies man killed in rollover car crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T00:30:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2xTMFhXUkQ3ZXNZTVMtZzhOZldwd2x0R25ueVM0U3RkOURab3hISUY1cjFBNVlVUHd1NG1OelFOdlZGSTBvaGZtbVRUT1Eydy01UFVXMFloaXRaR29DV3hfNU5FT29EMnA5Y1EtMTdfSHlKeU9ONEtfcFVMRThhVnRnX0N2WXkzcjVWY3ExeHltV3EyZEtQWXo2OU8tQkhUYmJ4Sm9WZThjUElvbXVmd3FpWWM5TVBZUEZrYmln?oc=5",
-   "published": "2026-12-06T05:11:31+00:00",
-   "title": "Richmond County Coroner’s Office identifies man killed in rollover car crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2xTMFhXUkQ3ZXNZTVMtZzhOZldwd2x0R25ueVM0U3RkOURab3hISUY1cjFBNVlVUHd1NG1OelFOdlZGSTBvaGZtbVRUT1Eydy01UFVXMFloaXRaR29DV3hfNU5FT29EMnA5Y1EtMTdfSHlKeU9ONEtfcFVMRThhVnRnX0N2WXkzcjVWY3ExeHltV3EyZEtQWXo2OU8tQkhUYmJ4Sm9WZThjUElvbXVmd3FpWWM5TVBZUEZrYmln?oc=5",
-  "names": [],
-  "one_line": "A man was killed in a rollover car crash in Richmond County.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Richmond County Coroner’s Office identifies man killed in rollover car crash",
-  "topic": "Richmond County rollover crash",
   "us": true
  },
  "richmond-police-shooting": {
