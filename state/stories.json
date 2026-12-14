@@ -8620,15 +8620,15 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Missing Costa cruise passenger still not found, St. Kitts police say",
    "Update : Missing Person -Zoltan Ignacz",
    "St. Kitts police confirm missing Hungarian cruise passenger left ship with passport and belongings",
    "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm",
    "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found",
-   "Who Is Zoltan Ignácz? Missing Cruise Passenger Update"
+   "Who Is Zoltan Ignácz? Missing Cruise Passenger Update",
+   "What Is Port Zante? Missing Cruise Passenger Explained"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-14T21:18:51+00:00",
+  "last_seen": "2026-12-14T21:28:29+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ab3oyVWYwR3RGakNfMzBuSk92SnBvam9TUTRUT05mYnJFUEJheUIxeERudFhHbDRGOFI1YlNuZnI2MGRIYVlRel9FNmJqSm42bHJPZS1fYXFDUQ?oc=5",
    "published": "2026-12-14T21:10:06+00:00",
@@ -8663,6 +8663,11 @@
    },
    {
     "published": "2026-12-14T21:10:06+00:00",
+    "source": "PopTV Culture",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T21:05:06+00:00",
     "source": "PopTV Culture",
     "trade": false
    }
@@ -10065,56 +10070,6 @@
   ],
   "title": "Video captures moment train hits dirt truck in Davenport",
   "topic": "Train hits truck in Davenport",
-  "us": true
- },
- "dc-aircraft-crash-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-07T18:35:10+00:00",
-  "headlines": [
-   "Investigating the 2025 aircraft crash in DC: A Q&A with National Academies study chair Jim Bagian",
-   "US Lawmakers Agree to Require Anti-Collision Tech on Planes After Washington Crash",
-   "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T21:21:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0pBY01hVHctank3MS1XV2Y3ajJkVVNOLXBYZFZ4cExZaDFTeC1HNjBKUlJVV3pKSk9CVEpJallmX2R3a0J0RmxWc1NxTGtJVV9oUTFsM3RDT3RwM3Jyc3E1N2p0TGgtYV9XdC1fZ2h3b280aFZXQXdsV1lzajBGMEdnRDF3Uzg2ODctR1YtSy1EQnlrREhldjhyT1o3V0E2X2RwVVF6dFRMN0lQVVNFbnd4Rkp3S3p5UC03V2c0WWR2d2o5?oc=5",
-   "published": "2026-12-07T21:17:22+00:00",
-   "title": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXUyaGsxMmtKdHdWWUVWMWxmaHZuWHUzTUMtWlcxeTBBdzIwX25pUDlFVzNxMm51S1hVQ1NjRWRMY3B3ZnBHUVljenJ2amtzYVQySE1oMlFidmFJM3VfSFRycXhuY2QxbU0zWktBRzMwYW1UQUtBVzFOeTVnTzdLV3ZyeVBnSE1PYWlzWm9xTk1nTXNLOFZqNldKZjZ4anp6T2tUdU1XQ3loUTFBSWJBNnJ6akw?oc=5",
-  "names": [
-   "Jim Bagian"
-  ],
-  "one_line": "US lawmakers agreed to require anti-collision technology on planes following a Washington crash.",
-  "recent": [
-   {
-    "published": "2026-12-07T17:59:25+00:00",
-    "source": "Michigan Engineering News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T16:23:00+00:00",
-    "source": "U.S. News & World Report",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T21:17:22+00:00",
-    "source": "PBS",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Michigan Engineering News",
-   "U.S. News & World Report",
-   "PBS"
-  ],
-  "title": "US Lawmakers Agree to Require Anti-Collision Tech on Planes After Washington Crash",
-  "topic": "DC aircraft crash study Q&A",
   "us": true
  },
  "deborah-scaling-kiley-survival": {
@@ -16193,6 +16148,39 @@
   ],
   "title": "Crash closes inside westbound lane of Interstate 20 near Waskom",
   "topic": "Interstate 20 crash Waskom",
+  "us": true
+ },
+ "i41-menomonee-falls-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T21:28:29+00:00",
+  "headlines": [
+   "I-41 crash in Menomonee Falls Monday, southbound lanes closed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:28:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX1pYWlVaVkdXWHQ0NzQwcjdCRWZzZzJzSE1nUFc3Z2FPUXlIQ1FsOVdWQnNucjhhVU5NT0JKTHR1Q0NPODl6azBPLXBKbzFpcVpieFpBOTZkU2drekdsOWRkMTJzMFRfSU5zM0N2RktQLTlYRjFuVU1rS2c5aVNZUmNGNEZEZ1RWRGQtZzlRVE1JbFpGdWhDdEFIU1pJMTJxT3VhSmwtaWpWbVE1dVM5YW5TZEtrMDlFelFWSkFMeWM3c2t1?oc=5",
+   "published": "2026-12-14T20:38:47+00:00",
+   "title": "I-41 crash in Menomonee Falls Monday, southbound lanes closed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX1pYWlVaVkdXWHQ0NzQwcjdCRWZzZzJzSE1nUFc3Z2FPUXlIQ1FsOVdWQnNucjhhVU5NT0JKTHR1Q0NPODl6azBPLXBKbzFpcVpieFpBOTZkU2drekdsOWRkMTJzMFRfSU5zM0N2RktQLTlYRjFuVU1rS2c5aVNZUmNGNEZEZ1RWRGQtZzlRVE1JbFpGdWhDdEFIU1pJMTJxT3VhSmwtaWpWbVE1dVM5YW5TZEtrMDlFelFWSkFMeWM3c2t1?oc=5",
+  "names": [],
+  "one_line": "A highway crash closed southbound lanes on I-41 in Menomonee Falls.",
+  "recent": [
+   {
+    "published": "2026-12-14T20:38:47+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "I-41 crash in Menomonee Falls Monday, southbound lanes closed",
+  "topic": "I-41 Menomonee Falls crash",
   "us": true
  },
  "i85-anderson-county-crash": {
@@ -33002,6 +32990,39 @@
   ],
   "title": "Live Blog: Star of the Seas Dec. 13-20",
   "topic": "Star of the Seas live coverage",
+  "us": true
+ },
+ "star-princess-cruise-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T21:28:29+00:00",
+  "headlines": [
+   "Star Princess Cruise Ship Review: What A Week Onboard Is Really Like"
+  ],
+  "hot": "coast-guard-medevac-cruise-ship",
+  "last_seen": "2026-12-14T21:28:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kVnlrVENtanNEcDJHWHU0TGIzc21oa01xNGYwZUY5b0xVMEZ3UC1GZkNoV0lDcFFMUWd4c1V1a29hOXlfSVpOSWlKS2p4LWdHcVRNVHpOTFBkc2ZwUmZOT2FqLVRPem5CX2hqRTNhaVpRUThxeWVubQ?oc=5",
+   "published": "2026-12-14T21:13:19+00:00",
+   "title": "Star Princess Cruise Ship Review: What A Week Onboard Is Really Like"
+  },
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kVnlrVENtanNEcDJHWHU0TGIzc21oa01xNGYwZUY5b0xVMEZ3UC1GZkNoV0lDcFFMUWd4c1V1a29hOXlfSVpOSWlKS2p4LWdHcVRNVHpOTFBkc2ZwUmZOT2FqLVRPem5CX2hqRTNhaVpRUThxeWVubQ?oc=5",
+  "names": [],
+  "one_line": "A lifestyle publication shares a weekly review and experience aboard the Star Princess cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:13:19+00:00",
+    "source": "Scary Mommy",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Scary Mommy"
+  ],
+  "title": "Star Princess Cruise Ship Review: What A Week Onboard Is Really Like",
+  "topic": "Star Princess cruise review",
   "us": true
  },
  "stardream-cruises-vape-ban": {
