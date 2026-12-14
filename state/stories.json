@@ -14528,6 +14528,41 @@
   "topic": "Superyacht toy battery safety",
   "us": false
  },
+ "greenwell-springs-road-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T20:30:30+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-14T20:30:30+00:00",
+  "headlines": [
+   "6 injured in crash on Greenwell Springs Road, officials say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T20:30:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnB0bDZ2TWwzeDgzU2tJSzNBTXA2VGlSNFB4S2VzM3UzaFI3RGFOLTJXQVMxRUhxN0xDeGF1cE5JS0ZZWkxTTUNoaUVfVzRhLURTVnpobGtlLXpjVnBONEZCV0dFaVdsa29DSU1fMzV4bUEtamlSdmd1dEdmdWRSUk1RN19zQk95aUZzU01XWGxDSnFCbXhBdTRQQ05JMTZmUkRMU2hieHN5cUZ2c0FqYXJVRkQ?oc=5",
+   "published": "2026-12-14T15:02:16+00:00",
+   "title": "6 injured in crash on Greenwell Springs Road, officials say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnB0bDZ2TWwzeDgzU2tJSzNBTXA2VGlSNFB4S2VzM3UzaFI3RGFOLTJXQVMxRUhxN0xDeGF1cE5JS0ZZWkxTTUNoaUVfVzRhLURTVnpobGtlLXpjVnBONEZCV0dFaVdsa29DSU1fMzV4bUEtamlSdmd1dEdmdWRSUk1RN19zQk95aUZzU01XWGxDSnFCbXhBdTRQQ05JMTZmUkRMU2hieHN5cUZ2c0FqYXJVRkQ?oc=5",
+  "names": [],
+  "one_line": "Six people are injured in a car crash on Greenwell Springs Road.",
+  "recent": [
+   {
+    "published": "2026-12-14T15:02:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "6 injured in crash on Greenwell Springs Road, officials say",
+  "topic": "Greenwell Springs Road crash",
+  "us": true
+ },
  "greenwich-tanker-truck-bridge-strike": {
   "alerted": null,
   "big_sent": false,
@@ -22707,6 +22742,33 @@
   "topic": "MSC Grand Bahama Beach Club",
   "us": true
  },
+ "msc-lirica-port-said-alexandria": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T20:30:30+00:00",
+  "headlines": [
+   "MSC Lirica Reportedly Skips Alexandria And Stays Longer In Port Said"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T20:30:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGVGRGbDczNGRvcUlqeEtTWmFtODBKSUc4bmtGVUtCU2RZeGdfUVRPcnNhWjExd0xPMUY1bEVJUjlBeVNYUUFxb3VQcDJhX1JPS09FMTVaNVVZSVZhUnpsYlRDNTJzZnlpcGc?oc=5",
+   "published": "2026-12-13T21:23:39+00:00",
+   "title": "MSC Lirica Reportedly Skips Alexandria And Stays Longer In Port Said"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGVGRGbDczNGRvcUlqeEtTWmFtODBKSUc4bmtGVUtCU2RZeGdfUVRPcnNhWjExd0xPMUY1bEVJUjlBeVNYUUFxb3VQcDJhX1JPS09FMTVaNVVZSVZhUnpsYlRDNTJzZnlpcGc?oc=5",
+  "names": [],
+  "one_line": "The cruise ship MSC Lirica skips Alexandria and stays longer in Port Said.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Cruise Addicts"
+  ],
+  "title": "MSC Lirica Reportedly Skips Alexandria And Stays Longer In Port Said",
+  "topic": "MSC Lirica skips Alexandria",
+  "us": false
+ },
  "msc-seascape": {
   "alerted": null,
   "big_sent": false,
@@ -23502,6 +23564,39 @@
   "title": "The 10 Best Nautical Movies of All Time, Ranked",
   "topic": "best nautical movies",
   "us": false
+ },
+ "nc-fish-power-outage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T20:30:30+00:00",
+  "headlines": [
+   "A fish fell from the sky and knocked out power in North Carolina"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T20:30:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGVkcndaaFlaM2tCWUwtMHdWX0o4U2NVVjVaZXpfTE1DRkp0S21DbFZJVmpfQml0cVdDQzN6SkZMd2ltTDVZc192X1VsRTVJQ2JsTmJhMEEyblNwZU84emxiai1VWmJ5SW5OSW84V2ZwSzJJVkwzdlFFVEt4TFBTUU9HT1psUDVveG1FOWRFWHpLcjNIeTVzNG11MFJEUDVtY1JiMDBkVGVjdV9Pd1hhbG40VFpuYkYyZ3VTeVBNZndSSEU?oc=5",
+   "published": "2026-12-14T19:10:27+00:00",
+   "title": "A fish fell from the sky and knocked out power in North Carolina"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGVkcndaaFlaM2tCWUwtMHdWX0o4U2NVVjVaZXpfTE1DRkp0S21DbFZJVmpfQml0cVdDQzN6SkZMd2ltTDVZc192X1VsRTVJQ2JsTmJhMEEyblNwZU84emxiai1VWmJ5SW5OSW84V2ZwSzJJVkwzdlFFVEt4TFBTUU9HT1psUDVveG1FOWRFWHpLcjNIeTVzNG11MFJEUDVtY1JiMDBkVGVjdV9Pd1hhbG40VFpuYkYyZ3VTeVBNZndSSEU?oc=5",
+  "names": [],
+  "one_line": "A falling fish knocks out power in North Carolina.",
+  "recent": [
+   {
+    "published": "2026-12-14T19:10:27+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "A fish fell from the sky and knocked out power in North Carolina",
+  "topic": "Fish drops and cuts power",
+  "us": true
  },
  "nc-highway-12-coastal-storm": {
   "alerted": null,
@@ -26564,6 +26659,41 @@
   "title": "Bidding Starts at $50,000 for Restored Paddlewheeler, Once Owned by Debbie Reynolds",
   "topic": "Restored paddlewheeler auction",
   "us": true
+ },
+ "pakistan-u19-cricket-england": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T20:30:30+00:00",
+  "headlines": [
+   "Hasnain Abbas Dar misses century by two runs as Pakistan U19 dominate England"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T20:30:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXR3YnBLb0hPUmpMVE1mdWlkdWJTSHdFQ1ZBUVhBWUlGc1BnLW1wS3ExRWVSN1RMaHN4WndmSGNtZDI3bWZQczlhSENzU21wN0hGSTFWR0FMUDRqMkZnY0EwMVlCN0paZ21PSG8yVHBFcVprQTBkYWdHbVo4MTB2S25CV3IxRjhWSEF4SS1VZEhHZV9ZOUpxaDBNODREQQ?oc=5",
+   "published": "2026-12-14T14:14:15+00:00",
+   "title": "Hasnain Abbas Dar misses century by two runs as Pakistan U19 dominate England"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXR3YnBLb0hPUmpMVE1mdWlkdWJTSHdFQ1ZBUVhBWUlGc1BnLW1wS3ExRWVSN1RMaHN4WndmSGNtZDI3bWZQczlhSENzU21wN0hGSTFWR0FMUDRqMkZnY0EwMVlCN0paZ21PSG8yVHBFcVprQTBkYWdHbVo4MTB2S25CV3IxRjhWSEF4SS1VZEhHZV9ZOUpxaDBNODREQQ?oc=5",
+  "names": [
+   "Hasnain Abbas Dar"
+  ],
+  "one_line": "Hasnain Abbas Dar scores nearly a century as Pakistan U19 dominates England in cricket.",
+  "recent": [
+   {
+    "published": "2026-12-14T14:14:15+00:00",
+    "source": "Abb Takk News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Abb Takk News"
+  ],
+  "title": "Hasnain Abbas Dar misses century by two runs as Pakistan U19 dominate England",
+  "topic": "Pakistan U19 cricket match",
+  "us": false
  },
  "pakistan-vehicle-ravine-crash": {
   "alerted": null,
@@ -30314,6 +30444,39 @@
   ],
   "title": "December 12: Santa Ship sails to Orcas, Lopez and outer islands",
   "topic": "Santa Ship island tour",
+  "us": true
+ },
+ "sapphire-princess-tokyo-debut": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T20:30:30+00:00",
+  "headlines": [
+   "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T20:30:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWwydG03UFR1MGREUGVsaTByUVBrWWFvMElXUFZla1YtRU96WTBic3VXd2RyaE9tYlpweUQybko4bGNVT1pEOVMwLVBia2R6NGVFMWl0dVYwd2hOZ1JycFNsbE1OYkY1Z2FqR0RCMG9vZkVVVnY4YnR4REI5aXNTcFdaN2tjcW8waGcwQVlYUGE1Qy1RNDF3bGNsVEJxUlZiR3R5RlI5MTVCZkQzYzVyTzNBSGFSS2g5QXV4N29od1pHTEJpa05Ya1MxZFlqaEh1VmppT0EyMkRXa1RNREUwelBFbE4yZ3NRZkE5QkM1YmE?oc=5",
+   "published": "2026-12-14T20:07:00+00:00",
+   "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWwydG03UFR1MGREUGVsaTByUVBrWWFvMElXUFZla1YtRU96WTBic3VXd2RyaE9tYlpweUQybko4bGNVT1pEOVMwLVBia2R6NGVFMWl0dVYwd2hOZ1JycFNsbE1OYkY1Z2FqR0RCMG9vZkVVVnY4YnR4REI5aXNTcFdaN2tjcW8waGcwQVlYUGE1Qy1RNDF3bGNsVEJxUlZiR3R5RlI5MTVCZkQzYzVyTzNBSGFSS2g5QXV4N29od1pHTEJpa05Ya1MxZFlqaEh1VmppT0EyMkRXa1RNREUwelBFbE4yZ3NRZkE5QkM1YmE?oc=5",
+  "names": [],
+  "one_line": "Tokyo welcomes the Sapphire Princess for the first time as Princess Cruises expands in Japan.",
+  "recent": [
+   {
+    "published": "2026-12-14T20:07:00+00:00",
+    "source": "PR Newswire",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "PR Newswire"
+  ],
+  "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
+  "topic": "Sapphire Princess Tokyo debut",
   "us": true
  },
  "saranac-downed-tree-injury": {
