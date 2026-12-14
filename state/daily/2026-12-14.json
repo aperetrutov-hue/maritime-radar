@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 197,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -275,6 +275,16 @@
    "conf": 90,
    "reason": "Cargo ship hit by a drone in the Black Sea and grounded off Turkey",
    "title": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Nuclear submarine reactor investment tied to AUKUS military alliance",
+   "title": "UK invests $773m to scale up nuclear reactor core output for AUKUS submarines"
+  },
+  {
+   "conf": 85,
+   "reason": "Commercial vessel attacked in Middle East conflict corridor off Oman",
+   "title": "UAE-flagged vessel attacked off Oman, two Indian seafarers missing"
   }
  ],
  "items": [
@@ -1635,6 +1645,97 @@
    "story": "msc-cruises-caribbean-winter-2028",
    "title": "MSC Opens Sales for First-Ever Singapore Homeport Season",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nevada-fatal-crash-lghs-alumni",
+   "title": "Los Gatos Mourns Three Young Women Killed in Nevada Highway Crash That Took Six Lives",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 8,
+   "story": "merritt-parkway-gas-tanker-crash",
+   "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "panama-canal-transit-time",
+   "title": "Panama Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ntsb-historical-accident-report",
+   "title": "DCA78AA008.aspx",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "odisha-anugola-road-accident",
+   "title": "Odisha: Two killed, over 20 in Anugola road accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "eamonn-holmes-funeral",
+   "title": "Eamonn Holmes hailed as 'boy from Titanic town who became titan of broadcasting'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nc-highway-12-coastal-storm",
+   "title": "11AM: NCDOT: Highway 12 open, potential hazardous conditions ahead of coastal storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 8,
+   "story": "nc-highway-12-coastal-storm",
+   "title": "Coastal storm brings strong winds and rain",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 3,
+   "story": "london-santa-charity-run",
+   "title": "Santas run and bike through London for charity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 4,
+   "story": "chp-christmas-lights-car-stop",
+   "title": "California Highway Patrol criticized for stopping driver with Christmas lights on car",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "lego-sets-retiring-list",
+   "title": "Every LEGO set retiring in 2026, 2027, 2028 and beyond",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 32,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Carnival Luminosa Returns to Brisbane After Refresh for Fifth Summer Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 14,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years",
+   "us": true
   }
  ],
  "morning_sent": true,
