@@ -1,7 +1,13 @@
 {
  "ai_calls": 3,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Spanish naval shipbuilder unveils new air and missile defence frigate variant with 64 vertical launch cells"
+  }
+ ],
  "items": [],
  "morning_sent": false,
  "world_sent": [
