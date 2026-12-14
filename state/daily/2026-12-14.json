@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -29,6 +29,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis expand pressure campaign beyond Taiz to Aden"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly discusses grain ship insurance costs related to the ongoing Russia-Ukraine war in the Black Sea.",
+   "title": "Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes"
   }
  ],
  "items": [
@@ -283,6 +288,27 @@
    "story": "lagos-gas-tanker-fire",
    "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cancun-isla-mujeres-structure-fire",
+   "title": "Cancun firemen assisted by Isla Mujeres to battle stubborn two story blaze",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sagay-motorbanca-rescue-philippines",
+   "title": "PCG rescues 31 as motorbanca breaks down off Sagay shores",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "bobby-fischer-chess-retrospective",
+   "title": "For 24 years, the Soviet Union held the world chess championship as proof of its intellectual superiority. In 1972, an American named Bobby Fischer beat Boris Spassky and took the title",
+   "us": true
   }
  ],
  "morning_sent": false,
