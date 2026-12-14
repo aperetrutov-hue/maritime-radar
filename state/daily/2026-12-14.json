@@ -1,5 +1,5 @@
 {
- "ai_calls": 201,
+ "ai_calls": 207,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -290,6 +290,16 @@
    "conf": 100,
    "reason": "Analysis and commentary on the ongoing Ukraine war.",
    "title": "The Next Phase of the Ukraine War"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Why Tanker Fires In The Strait Of Hormuz Are Getting Harder To Read"
+  },
+  {
+   "conf": 80,
+   "reason": "Connected to armed conflict statistics and reports",
+   "title": "Watch Nigeria Is World’s Deadliest Country After Ukraine, Report Finds"
   }
  ],
  "items": [
@@ -1755,6 +1765,48 @@
    "story": "orwell-bridge-collision-arrests",
    "title": "Police Arrest Two Drivers After Orwell Bridge Collision",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "New Biltmore Titanic exhibit tells human stories behind the artifacts",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i85-anderson-county-crash",
+   "title": "Crash shuts down all lanes on I-85 in Anderson County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "saranac-downed-tree-injury",
+   "title": "4 people were hurt trying to move a downed tree near Saranac",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "red-squirrel-oxygen-car-hit",
+   "title": "Young red squirrel given oxygen after being hit by a car",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "richard-camaur-obituary",
+   "title": "Richard Camaur Obituary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "nyc-ferry-tugboat-collision",
+   "title": "‘How it didn’t sink is beyond me’: Tourist recalls aftermath of NYC Ferry collision near Staten Island",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -1775,7 +1827,8 @@
   "escaped-tiger-captured-india",
   "kilauea-volcano-eruption",
   "howe-police-department-resignation",
-  "spacex-ussf-321-launch"
+  "spacex-ussf-321-launch",
+  "central-florida-storm-flooding"
  ],
  "yt_searches": 0
 }
