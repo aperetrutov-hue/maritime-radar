@@ -143,6 +143,7 @@ world:
   followup_min_pot: 70   # events watched for follow-ups (reports, bodycam, charges, verdicts) for 12 months
   followup_checks_per_run: 6
   followup_tg_size: 7    # a new wave this big goes to Telegram as FOLLOW-UP
+  junk_outlets: [Nacionale, Demokratis.co.id, Limapagi]   # content farms (2026-12-14: they inflated a minor O'Hare incident)
   drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
   max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)

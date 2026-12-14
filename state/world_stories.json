@@ -993,7 +993,7 @@
  "ohare-runway-aborted-takeoff": {
   "angle": "\"Stop, Stop\": American Airlines 737 Aborts Takeoff at O'Hare with Vehicles on Runway",
   "event": true,
-  "first": "2026-12-14T09:25:06+00:00",
+  "first": "2026-12-13T17:27:41+00:00",
   "first_seen": "2026-12-14T09:25:06+00:00",
   "fresh": true,
   "last_dev": "2026-12-14T09:25:06+00:00",
@@ -1003,14 +1003,12 @@
   "niche": "FLIGHT",
   "one_line": "An American Airlines Boeing 737 was forced to abruptly abort takeoff at Chicago O'Hare after airport vehicles were spotted on the active runway.",
   "outlets": [
-   "Limapagi",
-   "Nacionale",
    "Simple Flying"
   ],
   "pot": 78,
   "proven": false,
   "sent": null,
-  "size": 8,
+  "size": 5,
   "title": "\"Stop, Stop\": American Airlines Boeing 737 Aborts O'Hare Takeoff With Vehicles On Runway",
   "topic": "O'Hare runway aborted takeoff",
   "trend": "chicago airport",
@@ -1179,38 +1177,6 @@
    "x": 292
   }
  },
- "southern-california-windstorm": {
-  "angle": "Damaging 65 MPH Wind Gusts Hit Southern California",
-  "event": true,
-  "first": "2026-12-13T19:01:06+00:00",
-  "first_seen": "2026-12-14T09:25:06+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-13T19:01:06+00:00",
-  "last_seen": "2026-12-14T09:25:06+00:00",
-  "link": "https://youtu.be/rCaniz2bcQw",
-  "niche": "WEATHER",
-  "one_line": "Damaging wind gusts up to 65 mph threatened Southern California, downing trees and raising power hazard concerns.",
-  "outlets": [],
-  "pot": 70,
-  "proven": true,
-  "sent": null,
-  "size": 6,
-  "title": "Damaging 65 mph wind gusts threaten Southern California",
-  "topic": "Southern California windstorm",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "wind damage scene video",
-  "war": false,
-  "yt_best": {
-   "channel": "KTLA 5",
-   "hours": 14.4,
-   "title": "Damaging 65 mph wind gusts threaten Southern California",
-   "vid": "rCaniz2bcQw",
-   "views": 192275,
-   "vph": 13394,
-   "x": 36
-  }
- },
  "shedeur-sanders-browns-record": {
   "angle": "Shedeur Sanders Sets Cleveland Browns Franchise Record In Win Over Falcons",
   "event": true,
@@ -1260,6 +1226,38 @@
    "n": 10
   },
   "ytc_at": "2026-12-14T09:17:08+00:00"
+ },
+ "southern-california-windstorm": {
+  "angle": "Damaging 65 MPH Wind Gusts Hit Southern California",
+  "event": true,
+  "first": "2026-12-13T19:01:06+00:00",
+  "first_seen": "2026-12-14T09:25:06+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-13T19:01:06+00:00",
+  "last_seen": "2026-12-14T09:25:06+00:00",
+  "link": "https://youtu.be/rCaniz2bcQw",
+  "niche": "WEATHER",
+  "one_line": "Damaging wind gusts up to 65 mph threatened Southern California, downing trees and raising power hazard concerns.",
+  "outlets": [],
+  "pot": 70,
+  "proven": true,
+  "sent": null,
+  "size": 6,
+  "title": "Damaging 65 mph wind gusts threaten Southern California",
+  "topic": "Southern California windstorm",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "wind damage scene video",
+  "war": false,
+  "yt_best": {
+   "channel": "KTLA 5",
+   "hours": 14.4,
+   "title": "Damaging 65 mph wind gusts threaten Southern California",
+   "vid": "rCaniz2bcQw",
+   "views": 192275,
+   "vph": 13394,
+   "x": 36
+  }
  },
  "teen-terror-plot-arrest": {
   "competitor": false,

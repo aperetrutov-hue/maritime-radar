@@ -15,6 +15,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import feedparser, requests, yaml
+from email.utils import parsedate_to_datetime
 
 ROOT = Path(__file__).resolve().parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
@@ -722,6 +723,8 @@ def wtoks(t):
         out.add(w)
     return out
 
+JUNK = set(W.get("junk_outlets") or [])
+
 def world_fetch(all_q=False):
     """Every niche search + Google's top-story pages + USGS. One item per headline, with every outlet that ran it."""
     allq = [(niche, q) for niche, qs in (W.get("queries") or {}).items() for q in qs]
@@ -748,6 +751,7 @@ def world_fetch(all_q=False):
         for en in f.entries:
             title = (en.get("title") or "").strip()
             src = name if name in ("USGS",) else (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
+            if src in JUNK: continue  # content farms that copy real news: they made a minor story look big
             if src and title.endswith(" - " + src): title = title[: -len(src) - 3]
             t = en.get("published_parsed") or en.get("updated_parsed")
             try: pub = min(datetime(*t[:6], tzinfo=timezone.utc), NOW) if t else NOW
@@ -854,10 +858,13 @@ def google_trends():
         heads = [html.unescape(x).strip() for x in re.findall(r"<ht:news_item_title>(.*?)</ht:news_item_title>", it, re.S)]
         srcs = [html.unescape(x).strip() for x in re.findall(r"<ht:news_item_source>(.*?)</ht:news_item_source>", it, re.S)]
         url = (re.search(r"<ht:news_item_url>(.*?)</ht:news_item_url>", it, re.S) or [None, ""])[1]
+        try: tpub = iso(min(parsedate_to_datetime((re.search(r"<pubDate>(.*?)</pubDate>", it) or [None, ""])[1]), NOW))
+        except (TypeError, ValueError, IndexError): tpub = iso(NOW - timedelta(hours=12))  # unknown: never "just now"
         mm = re.match(r"\s*([\d.,]+)\s*([KkMm]?)", tr or "")
         n = int(float(mm.group(1).replace(",", "")) * {"k": 1e3, "m": 1e6}.get(mm.group(2).lower(), 1)) if mm else 0
         if q and heads and n >= 2000 and re.search(r"[A-Za-z]", heads[0]):
-            out.append({"query": q, "traffic": n, "headlines": heads[:4], "sources": srcs, "link": html.unescape(url)})
+            out.append({"query": q, "traffic": n, "headlines": heads[:4], "sources": [x for x in srcs if x not in JUNK],
+                        "link": html.unescape(url), "pub": tpub})
     print(f"google trends: {len(out)} searches over 2K")
     return out
 
@@ -918,6 +925,8 @@ For every group return one JSON object:
      7 = e.g. "Washington windstorm: 102,000 without power"; a tornado through a town; a shark attack at a famous
          beach; a huge heist; a nationwide outage.
    4-6 = regional or niche-only news. 0-3 = minor, local, or not an event.
+  An incident where nothing really happened (no injuries, no damage, no video: an aborted takeoff, a go-around,
+  a diversion, a precautionary landing, a scare) is size 5 at most, unless it is a household-name near-disaster.
   Raise the size for: proven YouTube demand, high Google Trends traffic, deaths and many people affected, a famous
   place, person or object, dramatic video, a clear "how did this happen?", a US link (the audience is in the US).
 - CRIME and SPORTS are out of scope (operator): still label them CRIME or SPORTS so they can be dropped.
@@ -988,7 +997,7 @@ def run_world(send=True, force=False):
     pulse, trends = yt_pulse(), google_trends()
     for t in trends:  # a big Google search is a group of its own (its news titles), even if our searches missed it
         clusters.append({"cid": hid("trend " + t["query"]), "outlets": sorted(set(t["sources"])), "n": len(set(t["sources"])),
-                         "headlines": t["headlines"], "link": t["link"], "title": t["headlines"][0], "first": iso(NOW),
+                         "headlines": t["headlines"], "link": t["link"], "title": t["headlines"][0], "first": t["pub"],
                          "niches": ["TRENDS"], "auth": True})
     no_group = {c["name"] for c in W.get("watch_channels") or [] if c.get("group") is False}
     for v in pulse:  # so is a big channel's video far above its normal (proof of demand); not highlight channels
