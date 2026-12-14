@@ -1,5 +1,5 @@
 {
- "ai_calls": 208,
+ "ai_calls": 213,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -300,6 +300,21 @@
    "conf": 80,
    "reason": "Connected to armed conflict statistics and reports",
    "title": "Watch Nigeria Is World’s Deadliest Country After Ukraine, Report Finds"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Blames Five Tanker Fires in Hormuz on Naval Mines"
+  },
+  {
+   "conf": 90,
+   "reason": "Commercial vessel attacked near the Oman coast.",
+   "title": "Two Indian Seafarers Remain Missing After Vessel Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "EU sanctions against Russia over its full-scale invasion of Ukraine.",
+   "title": "EU Agrees to 22nd Package of Russian Sanctions"
   }
  ],
  "items": [
@@ -1813,6 +1828,20 @@
    "score": 10,
    "story": "serbian-explosion-death-toll",
    "title": "Serbian explosion death toll rises as victims return to ruins",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mountains-to-sea-trail-reopens",
+   "title": "Mountains-to-Sea Trail fully reopens over 2 years after Helene",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "viking-ningbo-msc-fleet-rebuilt",
+   "title": "MSC Adds the PCTC Vessel \"Viking Ningbo\" to Its Fleet, Rebuilt After the Fire Off the Coast of the Netherlands",
    "us": false
   }
  ],

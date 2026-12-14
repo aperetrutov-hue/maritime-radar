@@ -6958,43 +6958,6 @@
   "topic": "LNG carrier conversion in China",
   "us": false
  },
- "cincinnati-bridge-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T19:35:26+00:00",
-  "brk_score": 15,
-  "eff": -45,
-  "first_seen": "2026-12-07T00:30:47+00:00",
-  "headlines": [
-   "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati",
-   "Man Dies, Woman Badly Hurt as Car Strikes Bridge Support in Cincinnati"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T19:35:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWh4d0tHZkRPcGw2bDdHMEVGQUZQRHBZaERwNUlGT0Nld1kyTXFNNXVGeklSSlkyNmZxZ19Wb2Nad0MyNFRueEZ3UzFhMWkyYnZDZWhFcGRYSU8xamhFa1hHWmlTNWlvQmVVOFFCVDJrTDZDN3ZYTXY0bHhaTHo0cWhaMDRqSHdHMXd4a3liZ09veFRUcmQxVDdwbmoyVkVWQ19DM1V4M29iWG5hS01RaDBjRGJTZW1CX0g5N0xUOGFTLWlxNDB5U2lhMllBM00?oc=5",
-   "published": "2026-12-07T12:13:47+00:00",
-   "title": "Man Dies, Woman Badly Hurt as Car Strikes Bridge Support in Cincinnati"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGp0WTdHWmEwLThLSGYyTFFHQ0ZQeC02dmxINVVtMHlWTTZZazN0akJYa01ucWdQMjZsSEVJdVhneXBxeVJaQ3A4bjl0SUhoUy1JWWNZM0xiZWY3YXlpdEZHSWhWek1DNVMtNWp2RFhKY0lIOTBTLTNNZnJXZzZMU2piZUxzXzRBNWNVb3pMUXM1SEtsa3YtOHpzZWQ4djNIaUFxaFdydjlncmZTbXFUcGYybVlpZkxrTzBoUG5nMWVvNkY0eHZleHpSRzBpcVNKRFdRbElSNA?oc=5",
-  "names": [],
-  "one_line": "A car crash into a bridge support in Cincinnati left one person dead and another seriously injured.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:13:47+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man Killed, Woman Seriously Hurt as Car Strikes Bridge Support in Cincinnati",
-  "topic": "Cincinnati car crash bridge support",
-  "us": true
- },
  "ciovo-sunken-yacht-salvage": {
   "alerted": null,
   "big_sent": false,
@@ -12675,42 +12638,6 @@
   ],
   "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
   "topic": "Florida dengue outbreak",
-  "us": true
- },
- "florida-domestic-assault-video": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T19:35:26+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-07T19:35:26+00:00",
-  "headlines": [
-   "Man accused of beating woman in disturbing Florida video turns himself in"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T19:35:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1d6Z1JpaDRTbmljREs0Q2Vwa3REeGZFbjJGTHFJblRMTFhkNGF6Tk40VHJiWHJ5dEZBendLX0FmakVINUQ2ckt1ZURTMnIyY1RTWV9YdVpidzZFZzNLaktJRmdlSjBpZ3VBbmMtaThmcGw5cHFBUEpFS0FrZ3c4NWc2Zlh3ODgwOC1NTk1Mc2JaQ3NUcHBvS2ZxeF9uZ01JNmpXMlJqaVI5Slp2Rkw0?oc=5",
-   "published": "2026-12-07T13:47:00+00:00",
-   "title": "Man accused of beating woman in disturbing Florida video turns himself in"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1d6Z1JpaDRTbmljREs0Q2Vwa3REeGZFbjJGTHFJblRMTFhkNGF6Tk40VHJiWHJ5dEZBendLX0FmakVINUQ2ckt1ZURTMnIyY1RTWV9YdVpidzZFZzNLaktJRmdlSjBpZ3VBbmMtaThmcGw5cHFBUEpFS0FrZ3c4NWc2Zlh3ODgwOC1NTk1Mc2JaQ3NUcHBvS2ZxeF9uZ01JNmpXMlJqaVI5Slp2Rkw0?oc=5",
-  "names": [],
-  "one_line": "A man accused of beating a woman in a Florida video turned himself in to authorities.",
-  "recent": [
-   {
-    "published": "2026-12-07T13:47:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Man accused of beating woman in disturbing Florida video turns himself in",
-  "topic": "Florida assault video surrender",
   "us": true
  },
  "florida-flash-flooding-storms": {
@@ -22427,6 +22354,39 @@
   "topic": "Car overturns on I-205",
   "us": true
  },
+ "mountains-to-sea-trail-reopens": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T19:42:09+00:00",
+  "headlines": [
+   "Mountains-to-Sea Trail fully reopens over 2 years after Helene"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T19:42:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjFtLUxqbVYwT3pMUS1FX251NGZSQ0RabkdndndsQzc1WkE1dWI5UXJ6amduWkxsZDU4bU1Cdk5uSzFzZUw5M24tdjNqaHB5eTRZR3Zyc2ZqN3BKb3p3LXE5NHZTX1o1Q3NtVDlzS0F2aUdoSDFpYXpzbFg4NkZKOXN0aTlLV09OUjFnWnNaVTlGV2NHQWd3T0ZVVXphbU0?oc=5",
+   "published": "2026-12-14T19:10:16+00:00",
+   "title": "Mountains-to-Sea Trail fully reopens over 2 years after Helene"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjFtLUxqbVYwT3pMUS1FX251NGZSQ0RabkdndndsQzc1WkE1dWI5UXJ6amduWkxsZDU4bU1Cdk5uSzFzZUw5M24tdjNqaHB5eTRZR3Zyc2ZqN3BKb3p3LXE5NHZTX1o1Q3NtVDlzS0F2aUdoSDFpYXpzbFg4NkZKOXN0aTlLV09OUjFnWnNaVTlGV2NHQWd3T0ZVVXphbU0?oc=5",
+  "names": [],
+  "one_line": "The Mountains-to-Sea Trail fully reopens over two years after Hurricane Helene.",
+  "recent": [
+   {
+    "published": "2026-12-14T19:10:16+00:00",
+    "source": "828 News Now",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "828 News Now"
+  ],
+  "title": "Mountains-to-Sea Trail fully reopens over 2 years after Helene",
+  "topic": "Mountains-to-Sea Trail reopening",
+  "us": true
+ },
  "mourners-remember-crash-victim": {
   "alerted": null,
   "big_sent": false,
@@ -26008,40 +25968,6 @@
   ],
   "title": "2 women killed in crash in Okotoks parking lot, man charged with impaired driving: RCMP",
   "topic": "parking lot car crash",
-  "us": false
- },
- "onassis-yacht-history": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-07T19:35:26+00:00",
-  "headlines": [
-   "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T19:35:26+00:00",
-  "latest": {
-   "link": "https://loosecannon.substack.com/p/onassis-yacht-just-sold-again-read",
-   "published": "2026-12-07T15:52:26+00:00",
-   "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title"
-  },
-  "link": "https://loosecannon.substack.com/p/onassis-yacht-just-sold-again-read",
-  "names": [],
-  "one_line": "An article looks back at the history and sales of the famous Onassis yacht.",
-  "recent": [
-   {
-    "published": "2026-12-07T15:52:26+00:00",
-    "source": "Loose Cannon",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Loose Cannon"
-  ],
-  "title": "Onassis Yacht Just Sold Again. Read About the Time a Penniless Busboy Almost Got Title",
-  "topic": "Onassis yacht history and sale",
   "us": false
  },
  "ondo-road-tanker-crash": {
@@ -36195,40 +36121,6 @@
   "topic": "Yacht Tutto le Marrane grounds and sinks",
   "us": false
  },
- "tv-anchor-husband-boat-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-07T19:35:26+00:00",
-  "headlines": [
-   "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T19:35:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX0pHQlhDTnY3aDFnMkQyRzA0NVUtX0RhS0drR0F1Z3o0M2hxNzBaRE1PWVE0R0V2QUtYUzBTMXVFTHZIRjZwZDI4YW9nV05sQUdvZXR1SWEzYlpBMzkxUlBSVHFZTTdVWjZuTXk5ZmZOX2pGRUljVUlDVmYzZGNiUmVoRmNzOGtLN2lEUENqRENNUUo1OHdfUFBWQ21vOVVFVEFxUHhFWXgzYzh4WUxjZ3N0anBlR2lpRXRORXNPWkF4b2ZhRnJycnZsdFY3akszbE5zSTlJSHNPb05hdGdTaTNWM0JUOFR2YldoWkx4Q29UNlVKcnpsNXhzTWk3Sjlta1VxcFJB?oc=5",
-   "published": "2026-12-07T19:26:00+00:00",
-   "title": "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX0pHQlhDTnY3aDFnMkQyRzA0NVUtX0RhS0drR0F1Z3o0M2hxNzBaRE1PWVE0R0V2QUtYUzBTMXVFTHZIRjZwZDI4YW9nV05sQUdvZXR1SWEzYlpBMzkxUlBSVHFZTTdVWjZuTXk5ZmZOX2pGRUljVUlDVmYzZGNiUmVoRmNzOGtLN2lEUENqRENNUUo1OHdfUFBWQ21vOVVFVEFxUHhFWXgzYzh4WUxjZ3N0anBlR2lpRXRORXNPWkF4b2ZhRnJycnZsdFY3akszbE5zSTlJSHNPb05hdGdTaTNWM0JUOFR2YldoWkx4Q29UNlVKcnpsNXhzTWk3Sjlta1VxcFJB?oc=5",
-  "names": [],
-  "one_line": "The husband of a TV anchor has been charged in connection with a drunken boating crash.",
-  "recent": [
-   {
-    "published": "2026-12-07T19:26:00+00:00",
-    "source": "Page Six",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Page Six"
-  ],
-  "title": "TV anchor’s husband charged in drunken boat crash that left his wife suffering from months-long health struggles",
-  "topic": "TV anchor husband boat crash",
-  "us": true
- },
  "tyson-fury-anthony-joshua-weigh-in": {
   "alerted": null,
   "big_sent": false,
@@ -36994,42 +36886,6 @@
   ],
   "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine",
   "topic": "US Coast Guard orders icebreaker engine assessment",
-  "us": true
- },
- "uscg-icebreaker-intruder-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T19:35:26+00:00",
-  "brk_score": 45,
-  "eff": -15,
-  "first_seen": "2026-12-07T19:35:26+00:00",
-  "headlines": [
-   "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T19:35:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa05raWlXZGZGTDJSdlRDYnd5SWJ4OUlEWHV6ang5ZEx3a19oZkU4dkx0R2ROV1VRUVZPNG4zemx5c2o0YUtHU2xjZ3IwVE0wOFd6RWUtQk51YzlYV0t6MWJGWTducWUwZDhJa0tXZDNaWGJVa3BnVFJxUnQySENfVXV6NGEteVpHMi1ERGtpS0dKRi0zZ0xld3BTbEhXRnB3THVv?oc=5",
-   "published": "2026-12-07T19:16:00+00:00",
-   "title": "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa05raWlXZGZGTDJSdlRDYnd5SWJ4OUlEWHV6ang5ZEx3a19oZkU4dkx0R2ROV1VRUVZPNG4zemx5c2o0YUtHU2xjZ3IwVE0wOFd6RWUtQk51YzlYV0t6MWJGWTducWUwZDhJa0tXZDNaWGJVa3BnVFJxUnQySENfVXV6NGEteVpHMi1ERGtpS0dKRi0zZ0xld3BTbEhXRnB3THVv?oc=5",
-  "names": [],
-  "one_line": "An intruder triggered the sprinkler system aboard a US Coast Guard icebreaking tug.",
-  "recent": [
-   {
-    "published": "2026-12-07T19:16:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Intruder Sets Off Sprinkler System Aboard USCG Icebreaking Tug",
-  "topic": "Intruder on USCG icebreaker",
   "us": true
  },
  "uscg-marine-incident-reporting": {
@@ -38135,6 +37991,41 @@
   ],
   "title": "Viettel's nearly two-year journey to create a 'submarine dolphin' capable of diving to a depth of 200 meters.",
   "topic": "Submarine dolphin robot development",
+  "us": false
+ },
+ "viking-ningbo-msc-fleet-rebuilt": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T19:42:09+00:00",
+  "headlines": [
+   "MSC Adds the PCTC Vessel \"Viking Ningbo\" to Its Fleet, Rebuilt After the Fire Off the Coast of the Netherlands"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T19:42:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xU0RZQ3A3YTY0UmV1ZTNYcUdLZW9sRFpnNGRHYVV0ajJjX0JpNG5SWjVUQlpnVzNQTXI0b1ZqZVJEX2xTRFR2c1pOc2ZuSHl1Mm9INWlKUVlkc1I3SmNwTTNCY2F6OVU?oc=5",
+   "published": "2026-12-14T19:40:16+00:00",
+   "title": "MSC Adds the PCTC Vessel \"Viking Ningbo\" to Its Fleet, Rebuilt After the Fire Off the Coast of the Netherlands"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xU0RZQ3A3YTY0UmV1ZTNYcUdLZW9sRFpnNGRHYVV0ajJjX0JpNG5SWjVUQlpnVzNQTXI0b1ZqZVJEX2xTRFR2c1pOc2ZuSHl1Mm9INWlKUVlkc1I3SmNwTTNCY2F6OVU?oc=5",
+  "names": [
+   "Viking Ningbo"
+  ],
+  "one_line": "MSC adds the PCTC vessel Viking Ningbo to its fleet after it was rebuilt following a fire off the Netherlands.",
+  "recent": [
+   {
+    "published": "2026-12-14T19:40:16+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "MSC Adds the PCTC Vessel \"Viking Ningbo\" to Its Fleet, Rebuilt After the Fire Off the Coast of the Netherlands",
+  "topic": "Rebuilt PCTC vessel joins MSC",
   "us": false
  },
  "vilano-inlet-sailboat-rescue": {
