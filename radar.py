@@ -729,11 +729,14 @@ def world_fetch(all_q=False):
     half = load("world_half.json", {}).get("n", 0) % parts
     srcs = [(None, name, url) for name, url in (W.get("top_feeds") or {}).items()]  # the best signal first
     srcs += [(niche.removeprefix("R_"), None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq) if all_q or n % parts == half]
-    by_id, g_blocked = {}, False
+    by_id, g_blocked, slowed = {}, False, False
     for niche, name, url in srcs:
         if g_blocked and "news.google" in url: continue
         try:
             r = requests.get(url, headers=UA, timeout=25)
+            if r.status_code in (429, 503) and "news.google" in url and not slowed:
+                slowed = True; time.sleep(25)  # Google asks us to slow down: wait once, then go on slower
+                r = requests.get(url, headers=UA, timeout=25)
             if r.status_code != 200:
                 print("world feed fail", r.status_code, url[:90])
                 if r.status_code in (429, 503) and "news.google" in url: g_blocked = True
@@ -741,7 +744,7 @@ def world_fetch(all_q=False):
             f = feedparser.parse(r.content)
         except Exception as ex:
             print("world feed fail", url[:90], ex); continue
-        if "news.google" in url: time.sleep(1.2)
+        if "news.google" in url: time.sleep(3.0 if slowed else 1.5)
         for en in f.entries:
             title = (en.get("title") or "").strip()
             src = name if name in ("USGS",) else (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
@@ -1020,10 +1023,13 @@ def run_world(send=True, force=False):
     res = []
     for b in range(0, len(pick), 40):  # 40 groups per call; later calls reuse the keys of earlier ones
         part = "\n".join(groups.split("\n")[b:b + 40])
-        try:
-            got = gemini(WORLD.format(today=local_today(), known=known_txt, yt=yt_txt, trends=tr_txt, groups=part), day)
-        except AIError as ex:
-            print("world AI failed:", ex); break
+        got = None
+        for attempt in range(2):  # Gemini is sometimes overloaded (503): wait and try the whole chain once more
+            try:
+                got = gemini(WORLD.format(today=local_today(), known=known_txt, yt=yt_txt, trends=tr_txt, groups=part), day); break
+            except AIError as ex:
+                print("world AI failed:", ex); time.sleep(20)
+        if got is None: continue  # this batch is lost; the next batches still run
         got = [r for r in got if isinstance(r, dict)] if isinstance(got, list) else []
         res += got
         known_txt += "".join(f'\n{slug(r.get("key") or "")}: {r.get("topic")}' for r in got if r.get("key"))
