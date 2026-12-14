@@ -128,7 +128,10 @@ world:
   min_outlets_8: 6       # size 8
   min_outlets_huge: 4    # size 9-10, or a competitor already posted it
   daily_max: 10          # aim: about 10 a day
-  daily_max_huge: 13     # size 9-10 may go a little over
+  daily_max_huge: 14     # size 9-10 may go a little over
+  trends_url: https://trends.google.com/trending/rss?geo=US   # Google Trends US: what Americans search right now
+  yt_outlier_ratio: 5    # a big channel's video at 5x its normal within 48 h = proof of demand
+  yt_outlier_views: 200000
   max_clusters: 70       # biggest groups sent to the AI per run
   top_feeds:
     "Google top": https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
@@ -172,7 +175,85 @@ world:
     BIG:
       - "(\"mass casualty\" OR \"dozens killed\" OR \"hundreds killed\" OR \"death toll rises\" OR \"death toll climbs\")"
       - "(\"caught on camera\" OR \"video shows\" OR \"dramatic video\") (crash OR collapse OR explosion OR fire OR flood OR tornado)"
+    CRIME:
+      - "(manhunt OR \"prison escape\" OR \"escaped inmate\" OR \"on the run\" OR \"most wanted\") (police OR FBI OR captured OR caught)"
+      - "(heist OR robbery OR stolen OR theft) (million OR jewels OR museum OR \"armored truck\" OR gold)"
+      - "(verdict OR sentenced OR \"found guilty\" OR acquitted OR \"life in prison\") (murder OR killer OR trial)"
+      - "(bodycam OR \"body camera\" OR \"police chase\" OR dashcam OR \"surveillance video\") (video OR footage OR released)"
+      - "(missing OR disappeared OR vanished OR \"found dead\" OR kidnapped) (hiker OR girl OR boy OR woman OR tourist OR family) (search OR found OR police)"
+      - "(\"mass shooting\" OR stabbing OR \"ramming\" OR hostage OR standoff) (police OR suspect OR killed)"
+    SPORTS:
+      - "(record OR historic OR \"first time ever\" OR \"never been done\") (NFL OR NBA OR MLB OR NHL OR soccer OR UFC OR Olympics OR F1 OR tennis OR golf)"
+      - "(collapses OR collapsed OR \"carted off\" OR \"scary injury\" OR brawl OR fight OR ejected) (game OR match OR player OR fans OR stadium)"
+      - "(fired OR suspended OR banned OR scandal OR arrested OR \"betting scandal\") (coach OR player OR star OR athlete OR referee)"
+      - "(F1 OR NASCAR OR IndyCar OR MotoGP OR rally OR \"drag race\") (crash OR fire OR flip OR airborne)"
+    ANIMALS:
+      - "(shark OR bear OR alligator OR crocodile OR tiger OR lion OR elephant OR snake OR moose OR bison) (attack OR attacked OR mauled OR bitten OR killed OR charged)"
+      - "(whale OR orca OR \"giant squid\" OR \"new species\" OR \"rare animal\" OR oarfish) (\"washed ashore\" OR stranded OR spotted OR discovered OR footage OR filmed)"
+    SCIENCE:
+      - "(archaeologists OR scientists OR researchers OR divers) (discovered OR unearthed OR found OR uncovered) (ancient OR tomb OR fossil OR shipwreck OR treasure OR mummy OR city)"
+      - "(iceberg OR glacier OR Antarctica OR \"ocean floor\" OR \"deep sea\" OR sinkhole OR crater) (record OR breaks OR collapse OR discovered OR footage OR massive)"
+    TECH:
+      - "(outage OR \"went down\" OR \"is down\" OR hacked OR hack OR breach OR ransomware OR glitch) (millions OR worldwide OR nationwide OR airline OR bank)"
+      - "(robot OR robotaxi OR Waymo OR Tesla OR self-driving OR autopilot OR drone OR AI) (crash OR malfunction OR attacks OR incident OR viral OR \"out of control\")"
+    MYSTERY:
+      - "(UFO OR UAP OR \"mystery drones\" OR \"unidentified object\" OR \"strange lights\") (sighting OR spotted OR Pentagon OR video OR mystery)"
+      - "(mysterious OR mystery OR unexplained OR baffled) (sound OR boom OR object OR deaths OR illness OR disappearance OR signal)"
+    HEALTH:
+      - "(outbreak OR \"bird flu\" OR measles OR virus OR \"mystery illness\" OR pandemic) (cases OR deaths OR spread OR emergency OR quarantine)"
+      - "(recall OR recalled OR contaminated) (listeria OR salmonella OR \"E. coli\" OR \"baby formula\" OR deaths OR nationwide)"
+    SURVIVAL:
+      - "(survived OR survivor OR \"found alive\" OR miracle OR \"against all odds\") (days OR crash OR stranded OR trapped OR lost OR sea OR wilderness)"
+      - "(climber OR climbers OR Everest OR skydiver OR stuntman OR \"base jumper\" OR diver OR cave) (dies OR died OR rescued OR record OR missing OR trapped)"
+    MONEY:
+      - "(bankrupt OR bankruptcy OR \"shuts down\" OR \"closing all\" OR collapse OR \"mass layoffs\") (company OR chain OR bank OR airline OR stores OR brand)"
+      - "(lottery OR jackpot OR \"found treasure\" OR \"worth millions\" OR auction OR \"record price\") (winner OR won OR found OR sold OR record)"
+    VIRAL:
+      - "(\"goes viral\" OR \"went viral\" OR \"viral video\" OR \"caught on camera\") (shocking OR terrifying OR insane OR wild OR moment OR dramatic)"
+      - "(celebrity OR singer OR actor OR rapper OR influencer OR YouTuber OR star) (dies OR died OR dead OR arrested OR hospitalized OR crash OR attacked)"
+    MILITARY:
+      - "(military OR Navy OR \"Air Force\" OR Army OR Marines OR \"fighter jet\" OR submarine) (crash OR accident OR explosion OR missing OR mishap OR \"training accident\")"
   watch_channels:
     - {id: UClV6fKPzI4wUrp-XTNrR-FQ, name: "American Weather System"}
     - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "First Report News"}
     - {id: UCT_yBgKSiwb3WP4ACPnF5nA, name: "What's Going on With Shipping?"}
+    - {id: UCeY0bbntWzzVIaj2z3QigXg, name: "NBC News"}
+    - {id: UCBi2mrWuNuyYy4gbM6fU18Q, name: "ABC News"}
+    - {id: UC8p1vwvWtl6T73JiExfWs1g, name: "CBS News"}
+    - {id: UCXIJgqnII2ZOINSWNOGFThA, name: "Fox News"}
+    - {id: UCupvZG-5ko_eiXAupbDfxWw, name: "CNN"}
+    - {id: UCoMdktPbSTixAyNGwb-UYkQ, name: "Sky News"}
+    - {id: UChqUTb7kYRX8-EiaN3XFrSQ, name: "Reuters"}
+    - {id: UC52X5wxOL_s5yw0dQk7NtgA, name: "Associated Press"}
+    - {id: UCIRYBXDze5krPDzAEOxFGVA, name: "Guardian News"}
+    - {id: UC_gUM8rL-Lrg6O3adPW9K1g, name: "WION"}
+    - {id: UCNye-wNBqNL5ZzHSJj3l8Bg, name: "Al Jazeera English"}
+    - {id: UC9k-yiEpRHMNVOnOi_aQK8w, name: "Inside Edition"}
+    - {id: UCCjG8NtOig0USdrT5D1FpxQ, name: "NewsNation"}
+    - {id: UCyEUZXhmHr2rXGVHqX4gt7g, name: "LiveNOW from FOX"}
+    - {id: UCw3fku0sH3qA3c3pZeJwdAw, name: "Daily Mail"}
+    - {id: UCrvhNP_lWuPIP6QZzJmM-bw, name: "New York Post"}
+    - {id: UCK7IIV6Q2junGSdYK3BmZMg, name: "TMZ"}
+    - {id: UCsN32BtMd0IoByjJRNF12cw, name: "60 Minutes"}
+    - {id: UCXwRxm0zS0jBNTMOVI6xZJw, name: "KHOU 11"}
+    - {id: UCzF4Ryn8TKn64md77gS5Q5Q, name: "11Alive"}
+    - {id: UCJHAT3Uvv-g3I8H3GhHWV7w, name: "Ryan Hall, Y'all"}
+    - {id: UCvBVK2ymNzPLRJrgip2GeQQ, name: "Max Velocity"}
+    - {id: UCV6hWxB0-u_IX7e-h4fEBAw, name: "Reed Timmer"}
+    - {id: UCWAN-rRJFLosqgiiIFVpkEQ, name: "StormChasingVideo"}
+    - {id: UCwpHKudUkP5tNgmMdexB3ow, name: "Mentour Pilot"}
+    - {id: UCTbcSRduRJJTMaQhUVqywRw, name: "Mentour Now"}
+    - {id: UCrURR48zvn2vsyncjMYj9MA, name: "Aviation Outlet"}
+    - {id: UCo5E9pEhK_9kWG7-5HHcyRg, name: "Court TV"}
+    - {id: UCu3sKtOW9TGaErPsAYVPplA, name: "Dateline NBC"}
+    - {id: UCYwVxWpjeKFWwu8TML-Te9A, name: "JCS Criminal Psychology"}
+    - {id: UCtPrkXdtCM5DACLufB9jbsA, name: "MrBallen"}
+    - {id: UCiWLfSweyRNmLpgEHekhoAg, name: "ESPN"}
+    - {id: UCqQo7ewe87aYAe7ub5UqXMw, name: "House of Highlights"}
+    - {id: UC9-OpMMVoNP5o10_Iyq7Ndw, name: "Bleacher Report"}
+    - {id: UCDVYQ4Zhbm3S2dlz7P1GBDg, name: "NFL"}
+    - {id: UCSUu1lih2RifWkKtDOJdsBA, name: "NASASpaceflight"}
+    - {id: UCLA_DiR1FfKNvjuUpBHmylQ, name: "NASA"}
+    - {id: UCxzC4EngIsMrPmbm6Nxvb-A, name: "Scott Manley"}
+    - {id: UC3339WgBDKIcxTfywuSmG8w, name: "ViralHog"}
+    - {id: UCW9igSL4SfQCH_5q4-zshbQ, name: "The Poster News"}
