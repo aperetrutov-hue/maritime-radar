@@ -1,5 +1,5 @@
 {
- "ai_calls": 120,
+ "ai_calls": 121,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1302,6 +1302,13 @@
    "story": "rem-pioneer-energy-recovering-crane",
    "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "St. Kitts police confirm missing Hungarian cruise passenger left ship with passport and belongings",
+   "us": true
   }
  ],
  "morning_sent": true,
