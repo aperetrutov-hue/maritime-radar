@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -19,6 +19,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthi Drone Attack on Aden Coast Guard HQ Kills 4"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit"
   }
  ],
  "items": [
@@ -209,6 +214,27 @@
    "score": 0,
    "story": "mindys-blanket-fort",
    "title": "Mindy's Blanket Fort 🙂🏳️‍🌈 (@mindymumrage)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tanker-bike-collision",
+   "title": "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tulum-hotel-fire",
+   "title": "Authorities confirm fire out and six palapas of Tulum hotel devoured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok",
    "us": false
   }
  ],
