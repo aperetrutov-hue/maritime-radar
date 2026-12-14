@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -209,6 +209,13 @@
    "story": "federal-highway-fatal-collision-mexico",
    "title": "Driver killed in early morning collision on federal highway",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "giles-county-house-fire",
+   "title": "One person found dead after Giles County house fire",
+   "us": true
   }
  ],
  "morning_sent": false,
