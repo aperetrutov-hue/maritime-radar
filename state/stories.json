@@ -787,40 +787,6 @@
   "topic": "Algerian migrants arrive in Sardinia",
   "us": false
  },
- "allseas-deme-prgt-pipeline": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-07T13:34:17+00:00",
-  "headlines": [
-   "Allseas Taps DEME for Canadian LNG Pipeline Marine Works"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T13:34:17+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/allseas-taps-deme-canadian-lng-pipeline-544840",
-   "published": "2026-12-07T13:15:12+00:00",
-   "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works"
-  },
-  "link": "https://www.marinelink.com/news/allseas-taps-deme-canadian-lng-pipeline-544840",
-  "names": [],
-  "one_line": "DEME secures a contract from Allseas to carry out marine works for the PRGT Pipeline in Canada.",
-  "recent": [
-   {
-    "published": "2026-12-07T13:15:12+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
-  "topic": "DEME marine works for pipeline",
-  "us": false
- },
  "amadeus-douro-itinerary-2028": {
   "alerted": null,
   "big_sent": false,
@@ -1082,40 +1048,6 @@
   "title": "American Pioneer Completes First Year of Service",
   "topic": "American Cruise Lines coastal vessel milestone",
   "us": true
- },
- "amplitude-energy-gas-reservoir-australia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-07T13:34:17+00:00",
-  "headlines": [
-   "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T13:34:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM282NmxvRHFMUVg0b3c1MGF2dDR3aXhlQnFHamx2eTNZT0U4MF9GWmVIMHhWNVh5QkdYNzFqdDJzQ2NBNmcxRHZrMWFYSTBjNmdVU0dIbkxJRVpKZWlScW03ckd3aXlvYVEtRU1MRUZfWEczM2VYcGpRdGw4cjFiWU5IXzh1enVoS3E2ekhZSHJlN0h1eW9lYk9URjdfUUowQnc?oc=5",
-   "published": "2026-12-07T12:20:32+00:00",
-   "title": "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM282NmxvRHFMUVg0b3c1MGF2dDR3aXhlQnFHamx2eTNZT0U4MF9GWmVIMHhWNVh5QkdYNzFqdDJzQ2NBNmcxRHZrMWFYSTBjNmdVU0dIbkxJRVpKZWlScW03ckd3aXlvYVEtRU1MRUZfWEczM2VYcGpRdGw4cjFiWU5IXzh1enVoS3E2ekhZSHJlN0h1eW9lYk9URjdfUUowQnc?oc=5",
-  "names": [],
-  "one_line": "Amplitude Energy hits a gas-bearing reservoir offshore Australia.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:20:32+00:00",
-    "source": "Offshore Engineer Magazine",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Offshore Engineer Magazine"
-  ],
-  "title": "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia",
-  "topic": "Amplitude Energy gas reservoir discovery",
-  "us": false
  },
  "andrew-tate-charges": {
   "alerted": null,
@@ -12575,6 +12507,39 @@
   "topic": "Flanders three-car crash",
   "us": true
  },
+ "fleet-nuclear-hanwha-ocean-barges": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T13:53:20+00:00",
+  "headlines": [
+   "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T13:53:20+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/fleet-nuclear-hanwha-ocean-chart-course-545040",
+   "published": "2026-12-14T13:25:42+00:00",
+   "title": "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges"
+  },
+  "link": "https://www.marinelink.com/news/fleet-nuclear-hanwha-ocean-chart-course-545040",
+  "names": [],
+  "one_line": "Fleet Nuclear and Hanwha Ocean partner to build floating nuclear power plants.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:25:42+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges",
+  "topic": "Shipyard nuclear barges",
+  "us": true
+ },
  "fleetzero-aet-hybrid-osv": {
   "alerted": null,
   "big_sent": false,
@@ -22678,28 +22643,30 @@
   "eff": 14,
   "first_seen": "2026-12-13T17:06:17+00:00",
   "headlines": [
-   "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule"
+   "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule",
+   "MSC Cruises Opens Bookings for Winter 2028/29 Caribbean Season"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T17:06:17+00:00",
+  "last_seen": "2026-12-14T13:53:20+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17049-msc-cruises-opens-bookings-winter-caribbean-season",
-   "published": "2026-12-13T17:06:17+00:00",
-   "title": "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTklYQjc2S0tEX2FxV2lMR0lnMFVtc0ZNaFRabng5RUhHYklwcUM1NHpvZEtHNGxVN3hScDI0VXB3ZTNaZmJZYWQxeGo4WDEyS1JZa0JwOFM3TG9xcFVBSXk2VGpmc2d4ZUw1RDBuZXVxc3FsN1owMHkwdENyTzI2VG9jTjF5ek5FbUdaa3pqem1iV0xnV2FaYk9rQ2VSMzZIMkRaeEtlS2s?oc=5",
+   "published": "2026-12-14T12:48:50+00:00",
+   "title": "MSC Cruises Opens Bookings for Winter 2028/29 Caribbean Season"
   },
   "link": "https://www.cruisemapper.com/news/17049-msc-cruises-opens-bookings-winter-caribbean-season",
   "names": [],
   "one_line": "MSC Cruises opens bookings for its Winter 2028-2029 Caribbean cruise schedule.",
   "recent": [
    {
-    "published": "2026-12-13T17:06:17+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
+    "published": "2026-12-14T12:48:50+00:00",
+    "source": "Open Jaw",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Open Jaw"
   ],
   "title": "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule",
   "topic": "MSC Cruises Caribbean winter schedule",
@@ -25651,40 +25618,6 @@
   "topic": "Oceanside woman fatal DWI crash",
   "us": true
  },
- "oceanwide-expeditions-arctic-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-07T13:34:17+00:00",
-  "headlines": [
-   "Oceanwide Expeditions Aims for New Farthest-North Arctic Record in 2028"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T13:34:17+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceanwide-expeditions-aims-for-new-farthest-north-arctic-record-in-2028/",
-   "published": "2026-12-07T13:15:37+00:00",
-   "title": "Oceanwide Expeditions Aims for New Farthest-North Arctic Record in 2028"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceanwide-expeditions-aims-for-new-farthest-north-arctic-record-in-2028/",
-  "names": [],
-  "one_line": "Oceanwide Expeditions launches its Arctic 2028 season featuring new Greenland itineraries.",
-  "recent": [
-   {
-    "published": "2026-12-07T13:15:37+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Oceanwide Expeditions Aims for New Farthest-North Arctic Record in 2028",
-  "topic": "Oceanwide Expeditions Arctic 2028 record",
-  "us": false
- },
  "ocracoke-hatteras-dredging": {
   "alerted": null,
   "big_sent": false,
@@ -27765,40 +27698,6 @@
   ],
   "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain",
   "topic": "Plane crash wreckage found off Spain",
-  "us": false
- },
- "playa-blanca-cruise-stops": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-07T13:34:17+00:00",
-  "headlines": [
-   "New plans for cruise ships to stop in Playa Blanca"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T13:34:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LRTdmWjIzZ0hxNnJteWQwR3BHR1FqVzEzUm4tU2pJMURVOC1mcU9Vc0VMdm1XcVNYWEJLLWJ5TUZ5RDlmWXM5X0kteTg5akZWdlh2MG5jQnBCX3lsd2YtSktVTTB3UXd0VHJ4RXJMWXRjM2prTmc?oc=5",
-   "published": "2026-12-07T12:59:58+00:00",
-   "title": "New plans for cruise ships to stop in Playa Blanca"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LRTdmWjIzZ0hxNnJteWQwR3BHR1FqVzEzUm4tU2pJMURVOC1mcU9Vc0VMdm1XcVNYWEJLLWJ5TUZ5RDlmWXM5X0kteTg5akZWdlh2MG5jQnBCX3lsd2YtSktVTTB3UXd0VHJ4RXJMWXRjM2prTmc?oc=5",
-  "names": [],
-  "one_line": "New plans are underway for cruise ships to make stops in Playa Blanca.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:59:58+00:00",
-    "source": "Canarian Weekly",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Canarian Weekly"
-  ],
-  "title": "New plans for cruise ships to stop in Playa Blanca",
-  "topic": "Playa Blanca cruise stops",
   "us": false
  },
  "poinsettia-plant-secrets": {
@@ -31057,6 +30956,41 @@
   ],
   "title": "\"Shenhai Hydrogen Energy 1\" Towed into Position Semi-Submersible Offshore Hydrogen Production Platform Enters Sea Trials",
   "topic": "Shenhai Hydrogen Energy 1 trials",
+  "us": false
+ },
+ "shenhai-yongshi-1000th-dive": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T13:53:20+00:00",
+  "headlines": [
+   "China's deep-sea manned submersible Shenhai Yongshi completes 1,000th dive"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T13:53:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeklQZ0l1YV9MVHlQRElna19BV3IteGxDRWphWWUydWs1SDRvSXB5YXJvT0FVQmw2cmNxTUppV0JFaW43QTdNeWVKam1sWFdrTUl3V2U4c3E0UWpFUlBwQmU0dVNIVEctSzdteTNLaXI3YnJHX3ZPNjY2dTk3dGIwVlI2cEg4ejYtOFhnUHFmTlgwTmZ5aG9PTXNmZ2JGS2poSS1TQ19FdS1XUW9ybzNWZFhOaVRTemZqaTUzeElzdFlRZw?oc=5",
+   "published": "2026-12-14T13:14:00+00:00",
+   "title": "China's deep-sea manned submersible Shenhai Yongshi completes 1,000th dive"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeklQZ0l1YV9MVHlQRElna19BV3IteGxDRWphWWUydWs1SDRvSXB5YXJvT0FVQmw2cmNxTUppV0JFaW43QTdNeWVKam1sWFdrTUl3V2U4c3E0UWpFUlBwQmU0dVNIVEctSzdteTNLaXI3YnJHX3ZPNjY2dTk3dGIwVlI2cEg4ejYtOFhnUHFmTlgwTmZ5aG9PTXNmZ2JGS2poSS1TQ19FdS1XUW9ybzNWZFhOaVRTemZqaTUzeElzdFlRZw?oc=5",
+  "names": [
+   "Shenhai Yongshi"
+  ],
+  "one_line": "China's deep-sea manned submersible Shenhai Yongshi completes its 1,000th dive.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:14:00+00:00",
+    "source": "巴士的報",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "巴士的報"
+  ],
+  "title": "China's deep-sea manned submersible Shenhai Yongshi completes 1,000th dive",
+  "topic": "Deep-sea submersible milestone",
   "us": false
  },
  "shindong-tesla-modification-apology": {
@@ -34583,32 +34517,40 @@
   "breaking": false,
   "first_seen": "2026-12-14T08:04:53+00:00",
   "headlines": [
-   "Shoes from dead men on the Titanic and the Ghosts of the abyss"
+   "Shoes from dead men on the Titanic and the Ghosts of the abyss",
+   "Ghosts of the Abyss: Shoes from dead men on the Titanic Found"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T08:04:53+00:00",
+  "last_seen": "2026-12-14T13:53:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWJtcTBlUlFXNVZnYjBTNlVHd25GaUZIMTQwNmIxN0tfa3AtWXI1Rzk5UFQ2T0Z1RmYzQzVJR2sxaWhocXBDYy1rVkN6eDA0cEZ2ajFVUnFYTFE3elVUQUs1RHV2a3BxMTFMOGpleEtRV1ZVVTQtOWRub05UcWstaDVqcDRER0Fy?oc=5",
    "published": "2026-12-14T07:46:39+00:00",
-   "title": "Shoes from dead men on the Titanic and the Ghosts of the abyss"
+   "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWJtcTBlUlFXNVZnYjBTNlVHd25GaUZIMTQwNmIxN0tfa3AtWXI1Rzk5UFQ2T0Z1RmYzQzVJR2sxaWhocXBDYy1rVkN6eDA0cEZ2ajFVUnFYTFE3elVUQUs1RHV2a3BxMTFMOGpleEtRV1ZVVTQtOWRub05UcWstaDVqcDRER0Fy?oc=5",
-  "names": [],
-  "one_line": "A retrospective piece discusses artifacts from the Titanic and deep-sea explorations.",
+  "names": [
+   "Titanic"
+  ],
+  "one_line": "A retrospective look examines artifact discoveries related to the Titanic shipwreck.",
   "recent": [
+   {
+    "published": "2026-12-14T07:46:39+00:00",
+    "source": "The Tanzania Times",
+    "trade": false
+   },
    {
     "published": "2026-12-14T07:46:39+00:00",
     "source": "The Tanzania Times",
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
    "The Tanzania Times"
   ],
-  "title": "Shoes from dead men on the Titanic and the Ghosts of the abyss",
+  "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
   "topic": "Titanic artifacts and ghosts",
-  "us": false
+  "us": true
  },
  "titanic-era-law-yacht-death-lawsuit": {
   "alerted": null,

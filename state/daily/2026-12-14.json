@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 112,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1190,6 +1190,34 @@
    "story": "anzali-port-ship-sinks",
    "title": "Cargo ship refloated after water ingress at Iranian port",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fleet-nuclear-hanwha-ocean-barges",
+   "title": "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "msc-cruises-caribbean-winter-2028",
+   "title": "MSC Cruises Opens Bookings for Winter 2028/29 Caribbean Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shenhai-yongshi-1000th-dive",
+   "title": "China's deep-sea manned submersible Shenhai Yongshi completes 1,000th dive",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
+   "us": true
   }
  ],
  "morning_sent": true,

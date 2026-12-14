@@ -1,11 +1,11 @@
-# News board — Mon 14 Dec 15:24 Vilnius
+# News board — Mon 14 Dec 15:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
 - **78** 🇺🇸 🎥 **Flagler Beach plane emergency landing** — A small yellow plane carrying a father and son flipped upside down while making an emergency landing on Florida's Flagler Beach.
   - Angle: Small Plane Flips Upside Down on Florida Beach After Emergency Landing · Show: plane flipped on beach · Next: NFAA preliminary accident investigation report
-  - 20 outlets · first report 26 h ago · YT best: ABC News 21K in 10.4h · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzU2VE54dm1kMHREVG5oMllOcjBuR2VKU3FNVzZVdFYzZU5EaGdCNWFSR3NkRk1IdXlKZFdHWGxRX0Q5bnFmaXZWMjJrZ245Y1BGcmJtVk5nM3VxM2hJYzdFenZORm40Ylpwc3l2bW0xTVJkejRERFR1MzA3eWF1NjUwREhqaDBIRzJhUjZxNGVsYzZubGczcVp0QVZjbE1SNjBRendJNFVJcFhva2JTM3UyVQ?oc=5)
+  - 20 outlets · first report 27 h ago · YT best: ABC News 21K in 10.4h · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzU2VE54dm1kMHREVG5oMllOcjBuR2VKU3FNVzZVdFYzZU5EaGdCNWFSR3NkRk1IdXlKZFdHWGxRX0Q5bnFmaXZWMjJrZ245Y1BGcmJtVk5nM3VxM2hJYzdFenZORm40Ylpwc3l2bW0xTVJkejRERFR1MzA3eWF1NjUwREhqaDBIRzJhUjZxNGVsYzZubGczcVp0QVZjbE1SNjBRendJNFVJcFhva2JTM3UyVQ?oc=5)
 - **64** 📹 📨 sent **Indonesian military helicopter crash** — An Indonesian military helicopter crash killed six soldiers and injured another.
   - Angle: Military Helicopter Crash Kills 6 Soldiers in Indonesia · Show: aftermath aerials · Next: Official accident investigation report
   - 55 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVp4b3E3NldCU21Zb2NJTzVsMDZPcVcwbFJiRXlfU0dFRHV0MlVZLTZ3czRuWEJGU1dZV0pHODY1UTdDYncweml3cHgzdDVSc09QamVpRWx5UzNwWjRZMFdBelZJLWRDM1Rhak82QmQyYmowUUxjbG1CRkgta1dHS3FCYnVFeUFrTEZXVk1Ua1ZsZ2t6TW9uVEY1Yw?oc=5)
