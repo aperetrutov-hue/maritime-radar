@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 214,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1843,6 +1843,13 @@
    "story": "viking-ningbo-msc-fleet-rebuilt",
    "title": "MSC Adds the PCTC Vessel \"Viking Ningbo\" to Its Fleet, Rebuilt After the Fire Off the Coast of the Netherlands",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kapahulu-moped-collision",
+   "title": "20-year-old moped passenger critically injured in Kapahulu collision",
+   "us": true
   }
  ],
  "morning_sent": true,
