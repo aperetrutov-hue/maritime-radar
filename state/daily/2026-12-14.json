@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 36,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -120,6 +120,11 @@
    "conf": 90,
    "reason": "Article explicitly mentions intensifying attacks against tanker traffic and global shipping disruptions tied to conflict zones.",
    "title": "2026: The Year That Rewarded Oil and Gas Interests"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oman: 3 Indian sailors injured, 2 missing in missile attack"
   }
  ],
  "items": [
