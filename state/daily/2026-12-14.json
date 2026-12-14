@@ -1,5 +1,5 @@
 {
- "ai_calls": 79,
+ "ai_calls": 83,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -180,6 +180,11 @@
    "conf": 90,
    "reason": "Connected to ongoing Middle East conflict and tanker attacks.",
    "title": "OPINION | Spreading Iranian tanker attacks appear to stall Middle East crude exports"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Missile hits Dubai-registered Emirate-5 ship off coast of Oman"
   }
  ],
  "items": [

@@ -1,14 +1,20 @@
-# News board — Mon 14 Dec 12:58 Vilnius
+# News board — Mon 14 Dec 13:27 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **72** 🇺🇸 📹 📨 sent **Deen Castronovo death at 62** — Journey drummer Deen Castronovo passed away at age 62 after collapsing during a live performance.
-  - Angle: Journey Drummer Deen Castronovo Dead at 62 After On-Stage Collapse · Show: stage photos
+- **72** 🇺🇸 📹 📨 sent **Deen Castronovo death at 62** — Longtime Journey drummer Deen Castronovo has died at age 62 after collapsing at a stadium gig in Scottsdale.
+  - Angle: Journey Drummer Deen Castronovo Collapses and Dies at Stadium Gig · Show: concert photos · Next: memorial service
   - 10 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmRWdWRaTUVLVmZxM0twbF91Y3MwUjhHM3l6XzVuQUp5eGowNDZZc0tXbU9GNlltQUZJMDA2akVkTU1yYkphY2doNm12dHNNTmNudVBub2pxNTFRSzFaMFFqcHE0NFJRRmYzRWlmQjNWZ28zNjBhU21kSHFXR0RLZkYzX1BuMTk1bE5aTHF6aDBoNzZsRlNDcXpDeGFWSV84?oc=5)
 - **67** 🇺🇸 📨 sent **Lee Majors death at 87** — Lee Majors, iconic television action hero of 'The Six Million Dollar Man' and 'The Fall Guy', has died at the age of 87.
   - Angle: Lee Majors, Star of 'The Six Million Dollar Man' and 'The Fall Guy', Dies at 87 · Show: archive photos · Next: Memorial service announcements
   - 24 outlets · first report 21 h ago · YT best: Entertainment Tonight 183K in 13.7h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOU1JlNzVqbERsTi1pODhOQ2JtTVdrbzVDSm85bkUtS0pHbWFLZVF1UVdqaHFGZTZPcW1VRURPNjhVc0JvenhWbWR4bUtiUVV6QlFnMTEyTTlzVm01Sm91SmlRZm1JS3BTVGVlUkZ2T043NUlWWFN6LXZsRkYwaDFQcUMtd1AweS1qdzIwanh4TQ?oc=5)
-- **55** 🇺🇸 **Jamie Newton death at 45** — Jamie Newton, a notable contestant on 'Survivor: Guatemala,' died at the age of 45.
-  - Angle: 'Survivor: Guatemala' Contestant Jamie Newton Passes Away at 45 · Show: reality tv photos
-  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE1id2pxam9NSWhXb1NwXzM2aFFGSnQ4SkJuQ1o1ODRCcE11SUNWaDJlTV9JMjdxaTdleVBkQ3U1M3NCWmNmNkdMaVpKNnB1ZWJLUEY3TEJxazBXSHllRU1VZlRHUUdBa3FzLU9rXzJ0Zmoxa1EtQ19tY0FWTQ?oc=5)
+- **55** 🇺🇸 **Jamie Newton death at 45** — Jamie Newton, reality TV competitor who reached the merge on 'Survivor: Guatemala', has died at age 45.
+  - Angle: 'Survivor: Guatemala' Contestant Jamie Newton Dead at 45 · Show: show photos
+  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE1id2pxam9NSWhXb1NwXzM2aFFGSnQ4SkJuQ1o1ODRCcE11SUNWaDJlTV9JMjdxaTdleVBkQ3U1M3NCWmNmNkdMaVpKNnB1ZWJLUEY3TEJxazBXSHllRU1VZlRHUUdBa3FzLU9rXzJ0Zmoxa1EtQ19tY0FWTQ?oc=5)
+- **53** **Princess Diana revenge dress auction** — Princess Diana’s iconic black 'revenge dress' sells at auction for nearly $7.2 million.
+  - Angle: Princess Diana’s Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction · Show: dress photo
+  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUo2cDJSY3pCSnhNM3RibDVOc3lFZk5tckhDODJmMERENzJhNjBoUDUwdkEzZldwVXA0OHVMRUtVVWR4OHpGR0Z0R0dhWElZMy0zLXctdDhJYUlESmt3aHZ4MXN0WUpMbVgtblZsVEJxT0psQXpmMWVzMVJkazFLekRGMGF1WEtDSGFJc3RaNVhaZ2Y5OElCTVU2ejgtUjhVWWfSAaIBQVVfeXFMTjlKNnAyUmN6Qkp4TTN0Ymw1TnN5RWZObXJIQzgyZjBERDcyYTYwaFA1MHZBM2ZXcFVwNDh1TEVLVVVkeDh6RkdGdEdHYVhJWTMtMy13LXQ4SWFJREprd2h2eDFzdFlKTG1YLW5WbFRCcU9KbEF6ZjFlczFSZGsxS3pERjBhdVhLQ0hhSXN0WjVYWmdmOThJQk1VNno4LVI4VVln?oc=5)
+- **51** 🎥 **Sir David Amess statue spitting incident arrest** — A 35-year-old man has been charged after footage emerged showing a person spitting on the statue honoring murdered MP Sir David Amess.
+  - Angle: Man Charged After Video Appears to Show Spitting at Sir David Amess Statue · Show: security camera footage · Next: court appearance
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUVUbHlNOURYbUFuOHpGTldCWlhyT3VsOEpWbFlLbEVSZ3FLblMwNUlxTkhRQVFyLXNXREFsVHN5OF9lUXEtYW9hcUt1V3lCdUlyVW90bE5HaTBsVmhXdi1nX1gzRGVmaTZJYzVPS2tWQng5Y09adnVwYjJHZXFQc1ZvZ1dZZlQyaFJVY2JCSXJyZURD?oc=5)
