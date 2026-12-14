@@ -3631,7 +3631,7 @@
   "alerted": "2026-12-12T02:17:45+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-12T11:38:10+00:00",
+  "brk_at": "2026-12-14T10:20:17+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 62,
@@ -3639,30 +3639,32 @@
   "headlines": [
    "Ten rescued, 15 missing after fishing ship sinks off Brazil's southern coast",
    "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
-   "Border guards assist in salvaging a fishing boat sunk by waves at the estuary."
+   "Border guards assist in salvaging a fishing boat sunk by waves at the estuary.",
+   "Fishing vessel sinking off southern Brazil leaves 15 missing"
   ],
   "hot": "brazil-fishing-ship-sinks",
-  "last_seen": "2026-12-12T11:38:10+00:00",
+  "last_seen": "2026-12-14T10:20:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUpHQ3ZLZ2gxM210Wm9QTk5DXzY3RUV1V0tOQUdQbHR5N3haTHpYckpyUXBGVmpIcWlWNWxQbDloelhyVzVTZHdpMjdrUXo0SnozQXVqSG5odkdNdm0wWk5TZG54SjgxMlpYYU8tcUdMLTczNXppN1ZDdHBoUFVnR3hNWXlRaHFrUzBKVWhlM2JjSWxFSUNUU0cxeTFodw?oc=5",
-   "published": "2026-12-12T10:53:31+00:00",
-   "title": "Border guards assist in salvaging a fishing boat sunk by waves at the estuary."
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/fishing-vessel-sinking-off-southern-brazil-leaves-15-missing",
+   "published": "2026-12-14T09:54:41+00:00",
+   "title": "Fishing vessel sinking off southern Brazil leaves 15 missing"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa25FV2pDTGIzNWJ4UGtENXNoM252S2JrQXN0TGloUGdhWVZFeW1hUmtOUDU3MXkxbTdnUE5BY3V6dnJHbzIwTWJQdlkxNmFicWxuVmJQbFdtdHZ3bEw5TmFSNW5FMktXVDk4bDFBcFBQS2p3eDRHMzhZaGNTdTRpR1d1dmRyVllWY3c1QkpjN2hpaHlSekU4cmgzUkdzTWFXZktiUkVzM1lnOEMtamt5ZVNvN0tJZ9IBvgFBVV95cUxQZXNISWlNWjVXLVlMTmh2Z3ZISmNRS1FCVnVUcnBsZkJGX2dVVS1xSTNWNDllY1dTTC1fYnE1eGtfMmZrdkRVTVc0OFUwd0dLYXQ2ZlpxbEZfalZ0WmxmcmY1TGdCWlBZQ0pvSm1BRldyUGlVLWNibmh6dkZIM3R5aEdncm85MUY4WGJ6SHNzM1ZBOWU4ZElrSGotOFdVNXpON2hUTU5ETjFTRjNBcXpsQVhzUWFPbHBOTmlPWlJn?oc=5",
   "names": [],
   "one_line": "Ten crew members were rescued and 15 remain missing after a fishing ship sank off Brazil's southern coast.",
   "recent": [
    {
-    "published": "2026-12-12T10:53:31+00:00",
-    "source": "Vietnam.vn",
-    "trade": false
+    "published": "2026-12-14T09:54:41+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 75,
   "sources": [
    "StreetInsider",
    "NDTV",
-   "Vietnam.vn"
+   "Vietnam.vn",
+   "Baird Maritime"
   ],
   "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
   "topic": "Fishing ship sinks off Brazil",
@@ -30499,6 +30501,41 @@
   "title": "6-Month-Old Rescued From Burning Car Crushed Between Two Semis",
   "topic": "Infant rescued from crushed car",
   "us": true
+ },
+ "senegal-navy-migrant-rescue-dakar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T10:20:17+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-14T10:20:17+00:00",
+  "headlines": [
+   "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T10:20:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWRvd0J0Skt4NHFaR1lRUE93Q1R5NEF0cWtzLVJMdFZ5aGcxeDcwclZaYmE4REczTlluQVdHSUhSNWxWaWZYRmRnUGQtSVIxOXJ5UnlON01vTTBEYk1VRU1IajMwTkJ4c3hERS1JNFZJRVZySXU4MnM3Z3lyU2dHR1NWdEdqNTNQS3BDUjN1QnhWZ3Jsd3RxcXBGSmhCaFp2OVZWYjd5TnJDUXlKemRv0gG0AUFVX3lxTE1iSUxoMWdRclN1bEpYc1drSGJFMXM4bjhJa1ZmbkwzVjBqb2wyZUVjdW9NczVreHJlTk8wRUJTR25BclZmRlMwV0EwbGExUXV0QUlrWkFkMzdCSlFwSXgzSGkzbjNTRnlsUHNVZ0lWdXl3NUpyR0hzQjV5SlVOZWVNRFVLck5RcTU5ZXc0SEg2SFY0a1pDdnhHaFNTai1xR0lzSmVBNzQyRWdOX3ItWUd4QTg4Xw?oc=5",
+   "published": "2026-12-14T09:56:28+00:00",
+   "title": "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWRvd0J0Skt4NHFaR1lRUE93Q1R5NEF0cWtzLVJMdFZ5aGcxeDcwclZaYmE4REczTlluQVdHSUhSNWxWaWZYRmRnUGQtSVIxOXJ5UnlON01vTTBEYk1VRU1IajMwTkJ4c3hERS1JNFZJRVZySXU4MnM3Z3lyU2dHR1NWdEdqNTNQS3BDUjN1QnhWZ3Jsd3RxcXBGSmhCaFp2OVZWYjd5TnJDUXlKemRv0gG0AUFVX3lxTE1iSUxoMWdRclN1bEpYc1drSGJFMXM4bjhJa1ZmbkwzVjBqb2wyZUVjdW9NczVreHJlTk8wRUJTR25BclZmRlMwV0EwbGExUXV0QUlrWkFkMzdCSlFwSXgzSGkzbjNTRnlsUHNVZ0lWdXl3NUpyR0hzQjV5SlVOZWVNRFVLck5RcTU5ZXc0SEg2SFY0a1pDdnhHaFNTai1xR0lzSmVBNzQyRWdOX3ItWUd4QTg4Xw?oc=5",
+  "names": [],
+  "one_line": "The Senegalese Navy rescued 173 migrants from a vessel south of Dakar.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:56:28+00:00",
+    "source": "Demócrata",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Demócrata"
+  ],
+  "title": "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar",
+  "topic": "Senegalese Navy migrant rescue",
+  "us": false
  },
  "serbian-explosives-factory-explosion": {
   "alerted": null,

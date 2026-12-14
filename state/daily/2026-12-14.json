@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 62,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -744,6 +744,20 @@
    "score": 50,
    "story": "a-guarda-vessel-cocaine-seizure",
    "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "senegal-navy-migrant-rescue-dakar",
+   "title": "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Fishing vessel sinking off southern Brazil leaves 15 missing",
    "us": false
   }
  ],
