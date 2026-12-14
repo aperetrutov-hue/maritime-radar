@@ -4,8 +4,10 @@
   "first": "2026-12-13T10:19:22+00:00",
   "last_check": "2026-12-14T10:00:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UWpxMDBwUkxITndkUU5WdGhVSzJVWVdBNHQ3alRkblhyOUZzcGFqSlY2VnMwamJCdENqeXZrY2VGY1ZXdE1JQjhHZ2NoLTAtTUpMbUF2Z2lvcm5pYmh2RHJNbllQUWp1aVAtSS1Zclo?oc=5",
+  "next": "Aviation accident report",
+  "next_date": "2027-01-14",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crashed during a Christmas event at the Alabang Country Club in Muntinlupa, injuring five people on board including the club president and a Santa Claus actor.",
+  "one_line": "A helicopter carrying Santa Claus crashes during a Christmas event in Alabang, injuring five people.",
   "topic": "Alabang helicopter crash",
   "waves": []
  },
@@ -13,12 +15,12 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
   "last_check": "2026-12-14T10:00:56+00:00",
-  "link": "https://youtu.be/5UGRY6BIMao",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-13",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZ3Y5WUJQYl9IeEtkRjN2NEQ1TlpVMUNsQWw2ZDJ3X2Z0ZEFYNFZqczZrRURsSWR2RlhBSkN5N1ZQa2RVb2Q3V2c2YjBSSTBRYVBvQUxDcFZGZC1adUdRZWs1Q0dDMjNVRzRhQ2RqSjFLTzk1MXcybEdMaHFpdUw0cTlNMkNrRVJ5bFFrQmxtSU5mYlZxRWZZTW0tTGRRRnp4RnBIRXIzNndIRjk1NllYVzNDRnNtMW8zWVN6cTk5bkRiaF9jY1UzVkJPNDNjcklVa0prT2JtdVc0X3AwQ2JTRW5hYUt0QWF0dFNLbjU0cEZ3UlVJZjFyVWEzb24zWXNtWUxtTFBjSWp0UQ?oc=5",
+  "next": "Nevada DOT reopening schedule",
+  "next_date": "2026-12-21",
   "niche": "ROAD",
-  "one_line": "A fiery crash caused the Carlin Tunnel on I-80 in Nevada to cave in, shutting down the vital route.",
-  "topic": "Carlin tunnel fire and collapse",
+  "one_line": "A fiery 14-vehicle crash sparked an inferno that partially collapsed the I-80 Carlin tunnel in Nevada, shutting down the route.",
+  "topic": "Carlin tunnel fire, Nevada",
   "waves": [
    {
     "at": "2026-12-14T10:00:56+00:00",
@@ -31,15 +33,27 @@
    }
   ]
  },
+ "central-florida-storm-flooding": {
+  "added": "2026-12-14T11:56:59+00:00",
+  "first": "2026-12-13T23:56:59+00:00",
+  "last_check": "2026-12-14T11:56:59+00:00",
+  "link": "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
+  "next": "Central Florida rainfall totals and flood warnings",
+  "next_date": "2026-12-15",
+  "niche": "WEATHER",
+  "one_line": "Central Florida faces a high flooding risk and tornado watch as a powerful storm moves in.",
+  "topic": "Central Florida storm flooding",
+  "waves": []
+ },
  "china-gansu-earthquake": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:25:00+00:00",
   "last_check": "2026-12-14T10:00:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjZtYnN3U1lYdlZkUTN1aXJZMk9xMjYxQkRtWGV5YlRNalZhRGg0dXlsQUh2akNleTZDU0FVc0w3U09HaE52MnI3ZjU5UmtYWll5LTNadUdtaHRwLWtIRzlVUGZDbnVUYnVmRW8xR0hTLUYyY2R5TEtYRlVYVzRhTlhJeno0RUU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Kc3JhYUgyZzM0bVdybjI4Z295eUNSRm85WW9vMTExU1I0bjhEZjBRR3lFelZ5ZE03d1d5THBhRjJ1ZHBVV3pHUEhfSVh6WWpqa3hhZEpRU2dXanJOcmctakxreEVBaGgzbnhyN2VncmMycU5mOVF2bTZPWQ?oc=5",
   "next": "Rescue update",
   "next_date": "2026-12-15",
   "niche": "DISASTER",
-  "one_line": "A powerful 5.8 magnitude earthquake in China's northwestern Gansu province killed at least 61 people and injured over 120.",
+  "one_line": "A strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures.",
   "topic": "Gansu province earthquake fatalities",
   "waves": [
    {
@@ -54,16 +68,38 @@
    }
   ]
  },
+ "connecticut-i84-fiery-crash": {
+  "added": "2026-12-14T11:56:59+00:00",
+  "first": "2026-12-13T13:07:34+00:00",
+  "last_check": "2026-12-14T11:56:59+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVNJQ3JiSy1CRWlUT1VPWjcySFJEeHRRd0lNQjlGeWVoU2psdE1yN2hzUmo2UXdBeVI1TzNEQzl0NjN5LS0xX0htbUNoMHNZYVpXMFcyWDFMc2wyR3hoUFZ5OExZODJhRVdJU3ItQTVOR3dhQ21lTm1kQXljZEZjT1lGbFAyZ0pzRzR2Zk1nT0l0ZXdVY3JybkFBZTZEdHFieFlGYTM5RXFzbDhQY2JrdllQejVzY3FoMHc2Q1NDM1laZ0poWkE?oc=5",
+  "next": "State police accident report release",
+  "next_date": "2026-12-20",
+  "niche": "ROAD",
+  "one_line": "A tractor-trailer collides with a state police cruiser, overturning and burning on I-84 in Connecticut.",
+  "topic": "Connecticut I-84 crash with state police cruiser",
+  "waves": [
+   {
+    "at": "2026-12-14T11:56:59+00:00",
+    "headline": "I-84 in Union reopens after crash involving tractor trailer, state police cruiser",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUHR4dVZJcjRJVmpMdHJRNHVNVm9LeG8tMXFDS2FvbkN2SXA1dEppUTVRTktzMlpCeU1tU3lFQ19NSldlZS01TWxmT0J4Wk9Zbk5QOW1mWGFOVXk5R2pXYU4yaUJSNWRXMjZ6ajdqVU5IZUNlZzN0bmJlSk5rRWVTZnJELUNHeHNfNGhBN191NWowVFVRR1ZVMEQ4NzUxaUZJYVRkUGN5OWFtV0NCaDBPbE5sOEo3SWs5OUdYVE1ZV2FGTXF5M2JKUVBSNm1LM21PMzV2X3drN3RLZndPUEg1R2tpaHV3cC1PRHp0X0kxaDZZQjJJdExva2pwZmhKNW9KdlR6WlY4Vmppb1dCZnc?oc=5",
+    "outlets": 5,
+    "size": 5,
+    "what": "Interstate 84 has reopened following the fiery collision involving a tractor-trailer and a Connecticut state police cruiser."
+   }
+  ]
+ },
  "deen-castronovo-death": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T16:28:55+00:00",
   "last_check": "2026-12-14T10:00:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmRWdWRaTUVLVmZxM0twbF91Y3MwUjhHM3l6XzVuQUp5eGowNDZZc0tXbU9GNlltQUZJMDA2akVkTU1yYkphY2doNm12dHNNTmNudVBub2pxNTFRSzFaMFFqcHE0NFJRRmYzRWlmQjNWZ28zNjBhU21kSHFXR0RLZkYzX1BuMTk1bE5aTHF6aDBoNzZsRlNDcXpDeGFWSV84?oc=5",
-  "next": "memorial service",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEh1RW9kbGZsZzU1ZkNsemZfZmVCVl9MUzAtSG1yRE1ub3FKamU2THplaHIxUFBUd0dZTm5RVWRsYXlHcmlZc2FqSm9rUTFzSHhuaHJOQjRidGlfeXVfREFxZmlPVUZCNG9rVzdIcy1lNmdMaTJra3RjSTljQ3ZDODBtekRoNFplZ0E3Sl9XVFZVd0FmakZXX1NqUDFacVpoYzFoZGxmRGZldw?oc=5",
+  "next": "Memorial service details",
   "next_date": "2026-12-20",
   "niche": "CELEB",
-  "one_line": "Longtime Journey drummer Deen Castronovo has died at age 62 after collapsing at a stadium gig in Scottsdale.",
-  "topic": "Deen Castronovo death at 62",
+  "one_line": "Tributes pour in for Journey drummer Deen Castronovo who died at 62 after his final performance captured on video.",
+  "topic": "Deen Castronovo death",
   "waves": []
  },
  "escaped-tiger-captured-india": {
@@ -126,11 +162,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T14:54:56+00:00",
   "last_check": "2026-12-14T10:29:55+00:00",
-  "link": "https://youtu.be/95eahHx9S0g",
-  "next": "Storm system landfall",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZzBfRmJLTlVIc2Zuc0lDdzRwRm84eWtJNV9wdjZfZEZFbnlsQ3V2bUtTUlRGczlYNkoybEw2MG1jcWdoTXB0R2k2YWFaZWZzbmlVV3hHd0xDX0IzVEJpNjZYS2Z4TEVhZ3d3Uk9nTGROU2xqaXBsbm1vNGU5UGhnRmRzdnJHa2JtajdDR1dvNHFjejZxejZnOENLNm5oclNCbnJDbVlEaVp6Q3V0azVpa21jajZfaVVOWDVYVmUtY0xQWHQyR00ta1VTbkJGY2NzN3NWM1l0NU1ZUTBhTXlMTTNLZjNwZw?oc=5",
+  "next": "Storm tracking updates",
   "next_date": "2026-12-15",
   "niche": "WEATHER",
-  "one_line": "Severe storms threaten the Gulf Coast and Central Florida with heavy rain and damaging winds lasting through Tuesday.",
+  "one_line": "Severe thunderstorms brought heavy downpours and potential tornadoes to parts of Florida and Georgia.",
   "topic": "Gulf Coast severe weather threat",
   "waves": []
  },
@@ -138,11 +174,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
   "last_check": "2026-12-14T10:29:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVFYWDlQTGl5UmlTeGU4NXlyaGVKdDI4bXEtSk5CeXNvVHR4X0hwS3pTSHdBN2ptUWh1TEswSWlWQmdvUC1hMG1GQXZxdV9sM3FCVk00ZXdjWW1pNWpKTnhIdEp3NUowaDZ6ZDNJejhpX015c1gwUVNFSHNLVmNacFg0Z2w4Rm1hdHZMdkNtMG1PQTgxTnBkd3htMl90d2xWMjE1alFxSkpZcUxRS2JqetIBswFBVV95cUxQSmduS2dvaDRHczg2SDctakJ4c0p1NFB4UTgtMGhLUHRfa2NaZ3RMa090NGFDQ2lieFdhSk1PcHRFS3dxbXpuSzh2ejRUbGdBYlZKS1FJdUdZMzBSN0RBZGpqbktCZXBIRGhpaE9IeW5oZmRHOTVVRWdtYW1yejFsTVdEN0NkbzNuLWJTZlVUaWdWdDhqbGtNd21CYnpZbTZxY1V3clA1Umk1eDRrMUplMGJBZw?oc=5",
-  "next": "Rescue operation update",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDVE1OeEIydXRFTXdiZ0JfTWp4MUVFX2pFc3c2OVJKc0JQMUZiZzlhVzhTM0gwYmVnQ1d4TldiUjIzcXpMT283T3pyZ0lNTnRSUXBobVBpTV9Ia21kYXdMVEQ2dF9zb1c1RFZtQ1N0aGpkeWlWSVlQck9FOA?oc=5",
+  "next": "Rescue operation status report",
   "next_date": "2026-12-15",
   "niche": "ENG",
-  "one_line": "Angry families of trapped miners clashed with police and vandalized helpdesks following a deadly explosion at a West Bengal coal mine.",
+  "one_line": "An explosion at an eastern India coal mine kills 2 and leaves at least 50 workers trapped.",
   "topic": "West Bengal coal mine blast protests",
   "waves": [
    {
@@ -160,11 +196,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:43:39+00:00",
   "last_check": "2026-12-14T10:29:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0FfOUp3elNQbUthZjBScGJ6bGdfa1d4aF9iVjNCU0pXYm1tNXlXeUQ2V0ZRZ2dZbWdrbmc5SG1BSFZuT2xSM2l1MXA0eGR5dVI4TXI5eXRzSk8yaE1hZndVbUsxYmVQTDNUMFJ3ekFkY0t3dFJ1RVNjbXpNdlJ6VHZpdFA5cGQ2amJrRW9CWFZ5ZW8?oc=5",
-  "next": "Military investigation report",
-  "next_date": "2027-01-13",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXZ2dWYkx0M25MNWdmckVXWDJhbEJfUzFfbm5PNDd2VUZzRDlEUlVUbXVxY2UyWnN1MzNTYjBUX2ZLaVIzVFp3VktTMmZyY2F4WlBxQnp1RHdZT2FhS2R2QTV3eGhrd2JUcHBYUWFJM2hTZ3ZIN1FfWlM2SQ?oc=5",
+  "next": "Military accident investigation report",
+  "next_date": "2027-01-14",
   "niche": "FLIGHT",
-  "one_line": "An Indonesian Army helicopter crashed in West Java, killing six military personnel and injuring one other.",
+  "one_line": "An Indonesian military helicopter crash during training in West Java kills six soldiers.",
   "topic": "Indonesian Army helicopter crash",
   "waves": []
  },
@@ -172,11 +208,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-14T10:58:58+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1VZaGhDWkU4eUdzVEM4dzh2NGZ2RHZsczVLU3lSWHZxbFhvNFMyNjJlU1JleHVTampEMHJPd0UxX0pBU2hWeWxKTUM4OGxsS3FHUXllVXlmODJsUnp3SFM1TXdlOEV0RDQyNWNLWVp2YUp6Wl9UU1UzSjhHM3hLWVdFc182WWJGeXNKcjY4Y2pidmJNTkFTM1pOYkNIV20xcVFxQTZZX2lkYk5KUXg4dmdSbWNjYnZ6cEM4SUlpSElBQXd5ZlNHUkxnMA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGpRWGQ3U29aVUh3eHprWnB6WVBHQ24xUXI4OVVBWG5uVjJpcHBneDJqdkRMZ3FTX3JRdmxpWl9Ub0RwUnpNand0Z0hLeTI2bG5rZDloVTh3dmRDZlBvT2hSYl9HbTUzMFl2TDZTdzhlQXphME5Db3FCdUJGTlpDYkhhOW5sLUE?oc=5",
   "next": "USGS status report",
   "next_date": "2026-12-17",
   "niche": "DISASTER",
-  "one_line": "Kilauea Volcano in Hawaii resumed eruptions as officials elevated the alert level for the region.",
+  "one_line": "Live footage shows lava spewing from the crater as Hawaii's Kilauea volcano erupts.",
   "topic": "Kilauea volcano resumes eruption",
   "waves": []
  },
@@ -188,9 +224,32 @@
   "next": "Memorial service announcements",
   "next_date": "",
   "niche": "CELEB",
-  "one_line": "Lee Majors, iconic television action hero of 'The Six Million Dollar Man' and 'The Fall Guy', has died at the age of 87.",
+  "one_line": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy', dies at 87.",
   "topic": "Lee Majors death at 87",
   "waves": []
+ },
+ "maryland-ai-cyber-emergency": {
+  "added": "2026-12-14T11:56:59+00:00",
+  "first": "2026-12-13T14:10:43+00:00",
+  "last_check": "2026-12-14T11:56:59+00:00",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
+  "next": "Additional international sanctions or Russian retaliatory measures",
+  "next_date": "2026-12-21",
+  "niche": "TECH",
+  "one_line": "UK leaders state Russia was almost certainly behind a cyberattack on the UK energy sector.",
+  "topic": "UK energy sector cyber attack",
+  "waves": [
+   {
+    "at": "2026-12-14T11:56:59+00:00",
+    "headline": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlREJuZmtsT2FmODdQcW1RRDVFSlV4bGJENVY3bDAzaUl2d0JvVkQ4d1FvT1otdFdoWHk3T2lMZWlTYVRSeDZ5ZXp0cHlabXA3Z2JvcHFoY2pWZ29vbnA1NmZXQjh3RVhndWQycg?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-14T11:56:59+00:00",
+    "what": "The UK government officially accused Russia and its FSB spy unit of launching a major cyberattack on the UK energy sector and imposed new sanctions."
+   }
+  ]
  },
  "meta-global-outage-december-2026": {
   "added": "2026-12-14T11:27:57+00:00",
@@ -208,11 +267,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-12T14:41:55+00:00",
   "last_check": "2026-12-14T10:58:58+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zWnBwa05vb1dyei1ZeEptd2ZuNUJ3WWdfVmRRS3RmU3luSWFGYjUwMW5LT0VhVlF6ZHA2UGNPbDJPWTRQcUZlWmZlRndGcVkzM21LRjdyZ2s3MmpvYS1wc2lNMA?oc=5",
+  "link": "https://youtu.be/VJDT2_FQd9Y",
   "next": "Minnesota State Patrol weather traffic update",
   "next_date": "2026-12-15",
   "niche": "WEATHER",
-  "one_line": "A severe winter snowstorm across Minnesota resulted in 123 traffic crashes and 111 vehicles sliding off roads.",
+  "one_line": "Minnesota towns receive their first snow of the season creating icy roads and crashes.",
   "topic": "Minnesota snowstorm accidents",
   "waves": []
  },
@@ -220,11 +279,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T22:36:56+00:00",
   "last_check": "2026-12-14T10:29:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdnFQU3h4MFh0TU5aanYyc21RaGFCdGhpbTVxQ1Z4eklPc1JGQ2lPd0VUVW02eEQ2YlFVQXB5X2U1NEh0VGZma201OHF3VHR1dzJEX2ItMHBQckJoc2h5S0Z5bnZsZDhvMzdkMnQxWktzamV5SnVaTlZab3VkaURZdGdEQjNxV0U3Q0E?oc=5",
-  "next": "official safety report",
-  "next_date": "2027-01-14",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hMQjI5a1RjaGlqOTVURlVrM283OVZqTnNzZ29WdWxBd1BWMGltMG9OMDFkVkNnQ0lwZDVJelBmQ2djcW9DX2M5LUJnYmF6RkhMbGR4dmFZbFFIdHRYVldLZnMwZmlZR3dDcEgzQkdUdjZIYmh3MjJoRlk1UXBMaDJIZE5BajU3Q0laajd5dFdZaXRpZUtMaDR5bzFEMFV1OEZWbzE0ZGI0TzdqMmktZA?oc=5",
+  "next": "Official casualty report",
+  "next_date": "2026-12-16",
   "niche": "DISASTER",
-  "one_line": "Serbia increases security at all military facilities following an explosives factory explosion that killed 14 people.",
+  "one_line": "A massive blast at a Serbian explosives factory causes multiple fatalities and injures hundreds.",
   "topic": "Serbia military factory blast security",
   "waves": [
    {
@@ -257,7 +316,7 @@
   "next": "Next SpaceX launch",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully launched a Falcon 9 rocket carrying a classified national security payload for the US Space Force from California.",
+  "one_line": "SpaceX successfully launched a classified USSF-321 Space Force mission from California and landed the booster.",
   "topic": "SpaceX USSF-321 launch",
   "waves": []
  }
