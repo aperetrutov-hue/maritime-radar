@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 15,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -275,6 +275,13 @@
    "score": 65,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Police confirm Hungarian cruise passenger remains missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "lagos-gas-tanker-fire",
+   "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident",
    "us": false
   }
  ],
