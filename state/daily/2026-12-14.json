@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 79,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -175,6 +175,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oman: 3 Indian Sailors Injured, 2 Missing After Missile Hits Cargo Ship Near Khasab"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to ongoing Middle East conflict and tanker attacks.",
+   "title": "OPINION | Spreading Iranian tanker attacks appear to stall Middle East crude exports"
   }
  ],
  "items": [
@@ -841,6 +846,90 @@
    "score": 35,
    "story": "livestock-carrier-incidents-safety",
    "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "canton-head-on-crash",
+   "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mombasa-cruise-market-europa-2",
+   "title": "Mombasa eyes bigger cruise market as MS Europa 2 makes maiden call with 457 passengers",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "charlotte-fatal-crash",
+   "title": "Passenger killed in north Charlotte crash; driver faces felony charge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "Samudrayaan: NIOT releases first images of Matsya's maiden ocean trial. See pics",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tipperary-gaa-match",
+   "title": "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "russia-nuclear-icebreaker-rescue",
+   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "silverstream-air-lubrication-cruise",
+   "title": "LR confirms power savings from Silverstream® System on cruise ship | LR",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "silverstream-air-lubrication-cruise",
+   "title": "Silverstream air lubrication system achieves 6.5% propulsion power savings on cruise ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coal-cargo-vessel-sinks-mongla",
+   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-rough-seas-la-hawaii",
+   "title": "Family Reports Illness and Rough Seas on Hawaii Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ge-shipping-jag-apurva",
+   "title": "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sse-cadeler-berwick-bank",
+   "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
    "us": false
   }
  ],

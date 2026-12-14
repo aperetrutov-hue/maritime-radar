@@ -4805,6 +4805,33 @@
   "topic": "Candida auris superbug rise",
   "us": true
  },
+ "canton-head-on-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "Firefighters extricate occupants after head-on crash in Canton, officials say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXFyN1gzWFpGcnlfb2hvbmg5bnlIaGg3STkyckNzVFpYc2JpYzdORlE0UDRhdUlQTl9DTGtBdU9Oelh0QUF0SndPM2JwR0Q2N3N3NTJZaWRDMXE0d284RjVLaDhjSzZ0QlRYcG04MWpzcTlsQS11MmNiT01YTUlmTm5XUU5ETzlFTzkxTEdkZkc5czFmV1Z2cm0yaUItWXhwUEgwMm1PWUU5OXB3WjVlTEhPMW9GUlNzVkxuS1N3?oc=5",
+   "published": "2026-12-13T15:53:07+00:00",
+   "title": "Firefighters extricate occupants after head-on crash in Canton, officials say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXFyN1gzWFpGcnlfb2hvbmg5bnlIaGg3STkyckNzVFpYc2JpYzdORlE0UDRhdUlQTl9DTGtBdU9Oelh0QUF0SndPM2JwR0Q2N3N3NTJZaWRDMXE0d284RjVLaDhjSzZ0QlRYcG04MWpzcTlsQS11MmNiT01YTUlmTm5XUU5ETzlFTzkxTEdkZkc5czFmV1Z2cm0yaUItWXhwUEgwMm1PWUU5OXB3WjVlTEhPMW9GUlNzVkxuS1N3?oc=5",
+  "names": [],
+  "one_line": "Firefighters extricate occupants following a head-on car crash in Canton.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
+  "topic": "Canton head-on crash",
+  "us": true
+ },
  "capo-teulada-migrant-boat-intercepted": {
   "alerted": null,
   "big_sent": false,
@@ -6323,6 +6350,41 @@
   "topic": "Ferry pier fall fatality",
   "us": false
  },
+ "charlotte-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T11:08:35+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "Passenger killed in north Charlotte crash; driver faces felony charge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFJLamowbkRKYXg1RTBpWEtkbVBuSHdoUURzQTRBVHJkWWg4VVRDMDhFV2hjXzVRNFdNLUdCN0s1UGd4d3NfV1RWUEp1bEs1U2RBVTMtOFItOV94UlFwclJac1Fqc19iR0xmaFlRQXlOSDlsWWdvOGJRZkpqcjlpRS1oZjJvdVItaXhFaXRLZGxKNzZVbVdtVHlQUjRfdXltTFpYSEFmTnc3MzB3UlpEU2NmM0RkbzFzanlxNQ?oc=5",
+   "published": "2026-12-14T10:36:06+00:00",
+   "title": "Passenger killed in north Charlotte crash; driver faces felony charge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFJLamowbkRKYXg1RTBpWEtkbVBuSHdoUURzQTRBVHJkWWg4VVRDMDhFV2hjXzVRNFdNLUdCN0s1UGd4d3NfV1RWUEp1bEs1U2RBVTMtOFItOV94UlFwclJac1Fqc19iR0xmaFlRQXlOSDlsWWdvOGJRZkpqcjlpRS1oZjJvdVItaXhFaXRLZGxKNzZVbVdtVHlQUjRfdXltTFpYSEFmTnc3MzB3UlpEU2NmM0RkbzFzanlxNQ?oc=5",
+  "names": [],
+  "one_line": "A passenger is killed in a north Charlotte crash, and the driver faces felony charges.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:36:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Passenger killed in north Charlotte crash; driver faces felony charge",
+  "topic": "Charlotte fatal crash",
+  "us": true
+ },
  "cheese-barge-london-reopening": {
   "alerted": null,
   "big_sent": false,
@@ -7307,34 +7369,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T09:41:45+00:00",
-  "brk_score": 50,
+  "brk_at": "2026-12-14T11:08:35+00:00",
+  "brk_score": 60,
   "first_seen": "2026-12-14T09:41:45+00:00",
   "headlines": [
-   "Coal-laden cargo vessel sinks in Poshur channel near Mongla port"
+   "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
+   "Coal-laden cargo vessel sinks in Pasur channel near Mongla port"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T09:41:45+00:00",
+  "last_seen": "2026-12-14T11:08:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
-   "published": "2026-12-14T09:33:55+00:00",
-   "title": "Coal-laden cargo vessel sinks in Poshur channel near Mongla port"
+   "published": "2026-12-14T09:40:28+00:00",
+   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
   "names": [],
-  "one_line": "A coal-laden cargo vessel sinks in the Poshur channel near Mongla port.",
+  "one_line": "A coal-laden cargo vessel sinks in the Pasur channel near Mongla port.",
   "recent": [
    {
     "published": "2026-12-14T09:33:55+00:00",
     "source": "Daily Times Of Bangladesh",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T09:40:28+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
    }
   ],
-  "score": 50,
+  "score": 60,
   "sources": [
    "Daily Times Of Bangladesh"
   ],
-  "title": "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
+  "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
   "topic": "Coal cargo vessel sinks Mongla",
   "us": false
  },
@@ -9532,30 +9600,37 @@
   "eff": 25,
   "first_seen": "2026-12-13T23:42:22+00:00",
   "headlines": [
-   "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler"
+   "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler",
+   "Family Reports Illness and Rough Seas on Hawaii Cruise"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T23:42:22+00:00",
+  "last_seen": "2026-12-14T11:08:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmtDamJpSUp5Q2pMX1Q1bDZEYWx2UDhsbmRURmlSYnB2UkRXRUFjRmxZZ1BVY3p1ZHNIWldjSGFTS3c1RUViTDZCeWhqUGxSVFB1SExnNTRwanFYbG1lZi1pTk96Rkk5SklQUEVoUFdiUDZUQzlpRWZkeFlQOW5Obml5WTNsdVcxMDBabHJ6bXBNRUlIQ1FNMVR4WlIzR2NBWUpzSjR6OFVwNjg4U1gw?oc=5",
-   "published": "2026-12-13T23:29:45+00:00",
-   "title": "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KR3dRWWVvOGlBUUNjTzNOZHNJVC01X2JZYzJEZjlxNlpTby1ENlFPQWVHSVNkQkJ5dnAyVjZqOWhFUHZrcjRsMFpxY3dqNTNSeXdPd2FpLUFsZmpLU0pZR0tEX2Q?oc=5",
+   "published": "2026-12-14T11:03:10+00:00",
+   "title": "Family Reports Illness and Rough Seas on Hawaii Cruise"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmtDamJpSUp5Q2pMX1Q1bDZEYWx2UDhsbmRURmlSYnB2UkRXRUFjRmxZZ1BVY3p1ZHNIWldjSGFTS3c1RUViTDZCeWhqUGxSVFB1SExnNTRwanFYbG1lZi1pTk96Rkk5SklQUEVoUFdiUDZUQzlpRWZkeFlQOW5Obml5WTNsdVcxMDBabHJ6bXBNRUlIQ1FNMVR4WlIzR2NBWUpzSjR6OFVwNjg4U1gw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KR3dRWWVvOGlBUUNjTzNOZHNJVC01X2JZYzJEZjlxNlpTby1ENlFPQWVHSVNkQkJ5dnAyVjZqOWhFUHZrcjRsMFpxY3dqNTNSeXdPd2FpLUFsZmpLU0pZR0tEX2Q?oc=5",
   "names": [],
-  "one_line": "A family reports experiencing rough seas on a cruise from Los Angeles to Hawaii.",
+  "one_line": "A family reports encountering illness and rough seas during a cruise to Hawaii.",
   "recent": [
    {
     "published": "2026-12-13T23:29:45+00:00",
     "source": "Hoodline",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T11:03:10+00:00",
+    "source": "bsinews.id",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 40,
   "sources": [
-   "Hoodline"
+   "Hoodline",
+   "bsinews.id"
   ],
-  "title": "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler",
+  "title": "Family Reports Illness and Rough Seas on Hawaii Cruise",
   "topic": "Cruise rough seas LA to Hawaii",
   "us": true
  },
@@ -9732,44 +9807,6 @@
   "title": "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?",
   "topic": "Cruise ship Oscar meaning",
   "us": true
- },
- "cuba-endangered-sea-turtles": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-06T18:04:23+00:00",
-  "headlines": [
-   "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
-   "FEATURE | Stranded without fuel, Cuban authorities struggle to protect endangered sea turtles"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T10:49:53+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/work-boat-world/research-environment-training/feature-stranded-without-fuel-cuban-authorities-struggle-to-protect-endangered-sea-turtles",
-   "published": "2026-12-07T10:06:01+00:00",
-   "title": "FEATURE | Stranded without fuel, Cuban authorities struggle to protect endangered sea turtles"
-  },
-  "link": "https://www.bairdmaritime.com/work-boat-world/research-environment-training/feature-stranded-without-fuel-cuban-authorities-struggle-to-protect-endangered-sea-turtles",
-  "names": [
-   "Guillermo Quintana"
-  ],
-  "one_line": "Cuban authorities struggle to protect endangered sea turtles amid severe fuel shortages.",
-  "recent": [
-   {
-    "published": "2026-12-07T10:06:01+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain",
-   "Baird Maritime"
-  ],
-  "title": "FEATURE | Stranded without fuel, Cuban authorities struggle to protect endangered sea turtles",
-  "topic": "Cuba sea turtles conservation",
-  "us": false
  },
  "cuba-lifeboat-found-artemisa": {
   "alerted": null,
@@ -13847,6 +13884,39 @@
   ],
   "title": "GB1 unveils modified America’s Cup yacht in Naples",
   "topic": "America's Cup yacht test sail",
+  "us": false
+ },
+ "ge-shipping-jag-apurva": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzZZdWpNZm4xa3BxSEtLaEdmS3ZHOEFUaFBua3B6Y1llQlo3RFlDUWlEekdwYnJzZ1J6RmNvY01JaHVlX3FuM2JDWC1IbmJ1b0N5V3pSelBQUGMtQTRjaXpvZ0dJMW5nTEhEVVQ3RTNhbXZyX2M1OGFkTWhZaTdPQl9pWExaQVdTMUtSODVKMzZtMjRzM3k0c0h0SXlBY0Fhb3pxeWhqSUoxS2FKRFp4c0hFLWtYWF82Z1RUZXhuUXpkT0NVRDNoTg?oc=5",
+   "published": "2026-12-14T11:01:48+00:00",
+   "title": "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzZZdWpNZm4xa3BxSEtLaEdmS3ZHOEFUaFBua3B6Y1llQlo3RFlDUWlEekdwYnJzZ1J6RmNvY01JaHVlX3FuM2JDWC1IbmJ1b0N5V3pSelBQUGMtQTRjaXpvZ0dJMW5nTEhEVVQ3RTNhbXZyX2M1OGFkTWhZaTdPQl9pWExaQVdTMUtSODVKMzZtMjRzM3k0c0h0SXlBY0Fhb3pxeWhqSUoxS2FKRFp4c0hFLWtYWF82Z1RUZXhuUXpkT0NVRDNoTg?oc=5",
+  "names": [],
+  "one_line": "GE Shipping takes delivery of a 2019-built Kamsarmax dry bulk carrier named Jag Apurva.",
+  "recent": [
+   {
+    "published": "2026-12-14T11:01:48+00:00",
+    "source": "Dry Bulk",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Dry Bulk"
+  ],
+  "title": "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva",
+  "topic": "Kamsarmax dry bulk carrier delivery",
   "us": false
  },
  "genbu-autonomous-containership": {
@@ -20739,14 +20809,15 @@
   "first_seen": "2026-12-14T09:25:06+00:00",
   "headlines": [
    "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres",
-   "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial"
+   "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial",
+   "Samudrayaan: NIOT releases first images of Matsya's maiden ocean trial. See pics"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T09:41:45+00:00",
+  "last_seen": "2026-12-14T11:08:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZEdW93Ql9EbnBJWXZYUnZqcUN5WFZTcnFCZ0NWVnVyXzUwQnhiTWdzMXBWNjdvYlAzb0xTbm1ieFVQdURJYVNIOFprdzAzUjREYXA0RzhNR1JXNW5LUjZMWlR6NTNaSVo3bG8yX2xBaVVreUczeFFHcVhSblBqdmQ3dkpIZnhFdUJGYmxKZWJPZVRhOExKaWdiNFpjcUhJYThzRm1xRHYxNVlSZXNR?oc=5",
-   "published": "2026-12-14T09:26:46+00:00",
-   "title": "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMl9VT3gySUhzc05rUnVkeDBCS29PZ0NFM3ZjQlJhXzBxLUt5WW1fbVBKdGFibDlDTzIwSXZKQXVZLUNmVk9xcGY4NlJzaXBSVmNPdTdDSTM0c0lLWGNPUEJ1TldTdUlSeW1zaTJhNXhpUDZ3M2xqd3I1ckZrenFCTDhiZFI2SmI1WkdDWXd1UnBlTjM3QlNyUFIxNlRYMUwtMmhKVHQ2N003cUVDT3FDX0ZDVmZ6eDBsZ1VKUlpfQVpHdEN4QkhFXzRseXVMcWdYNmfSAdcBQVVfeXFMT0FiUmUwdmlOOHlTa202N1dCb1hJNVdRZTZSd2VKbmU3SjNNbWZOQm1tVmNqcVVkUUhGR3VRUmhFTzlqMEV6QWZfTnZibUNXc2prakw4UVJuanlDUUVhN01aY041YUVBbE1jN1VFUDluanhWR0lteW5mQW5LVUtuckpUcTRvQWFYWTBGMDQ1ZjU1UERFMlpTekhHZzNSY19kd1FfRGV5bFQ0Q2REblB5TGdXamlkUkxxdXBYZ2gtOXIyS2h4ZEZaYlhBd0pMTDNwT2JwWWUwSEE?oc=5",
+   "published": "2026-12-14T10:52:49+00:00",
+   "title": "Samudrayaan: NIOT releases first images of Matsya's maiden ocean trial. See pics"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZEdW93Ql9EbnBJWXZYUnZqcUN5WFZTcnFCZ0NWVnVyXzUwQnhiTWdzMXBWNjdvYlAzb0xTbm1ieFVQdURJYVNIOFprdzAzUjREYXA0RzhNR1JXNW5LUjZMWlR6NTNaSVo3bG8yX2xBaVVreUczeFFHcVhSblBqdmQ3dkpIZnhFdUJGYmxKZWJPZVRhOExKaWdiNFpjcUhJYThzRm1xRHYxNVlSZXNR?oc=5",
   "names": [
@@ -20763,12 +20834,18 @@
     "published": "2026-12-14T09:26:46+00:00",
     "source": "Indian Masterminds",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T10:52:49+00:00",
+    "source": "India Today",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "News On AIR",
-   "Indian Masterminds"
+   "Indian Masterminds",
+   "India Today"
   ],
   "title": "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial",
   "topic": "Matsya 6000 submersible trials",
@@ -22234,6 +22311,39 @@
   ],
   "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies",
   "topic": "Wind propulsion bulk carrier delivery",
+  "us": false
+ },
+ "mombasa-cruise-market-europa-2": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "Mombasa eyes bigger cruise market as MS Europa 2 makes maiden call with 457 passengers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2pESi1UcFRSSnZobThfS09kR05FTlg2YzZjXzRWNGJKb3NWd3UtdE45N0xSWlVMdTU2ck5DOG14YzNTRC10b2JiWXN2ZWN2cWFqYVlDazZpVlB6REhpS2F1MnlLVzZvYVBOSnBrVGlBclAwUFpnSlF0U3BVcV9zTGtBM2V4SjF4bllqcGlzTGxpMjA5UUhNX0ZXQVpSUFFOX3pZTkV2U0xkalpCbTM1SWdwTzlYX1JZWEhEQWo3NGNxcHprd2J3?oc=5",
+   "published": "2026-12-14T10:44:10+00:00",
+   "title": "Mombasa eyes bigger cruise market as MS Europa 2 makes maiden call with 457 passengers"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2pESi1UcFRSSnZobThfS09kR05FTlg2YzZjXzRWNGJKb3NWd3UtdE45N0xSWlVMdTU2ck5DOG14YzNTRC10b2JiWXN2ZWN2cWFqYVlDazZpVlB6REhpS2F1MnlLVzZvYVBOSnBrVGlBclAwUFpnSlF0U3BVcV9zTGtBM2V4SjF4bllqcGlzTGxpMjA5UUhNX0ZXQVpSUFFOX3pZTkV2U0xkalpCbTM1SWdwTzlYX1JZWEhEQWo3NGNxcHprd2J3?oc=5",
+  "names": [],
+  "one_line": "Mombasa targets cruise market growth as MS Europa 2 makes its maiden call with 457 passengers.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:44:10+00:00",
+    "source": "The Eastleigh Voice",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Eastleigh Voice"
+  ],
+  "title": "Mombasa eyes bigger cruise market as MS Europa 2 makes maiden call with 457 passengers",
+  "topic": "Mombasa cruise market expansion",
   "us": false
  },
  "montana-ancient-fish-age": {
@@ -29427,6 +29537,42 @@
   "topic": "Runaway car on I-70 Colorado",
   "us": true
  },
+ "russia-nuclear-icebreaker-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T11:08:35+00:00",
+  "brk_score": 75,
+  "checked_old": null,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
+   "published": "2026-12-14T09:34:54+00:00",
+   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks"
+  },
+  "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
+  "names": [],
+  "one_line": "Russia's nuclear-powered icebreaker Sibir reaches four cargo ships trapped in East Siberian Sea ice.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:34:54+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+  "topic": "Nuclear icebreaker frees cargo ships",
+  "us": false
+ },
  "russian-billionaire-feadship-yacht-price-cut": {
   "alerted": null,
   "big_sent": false,
@@ -31481,6 +31627,46 @@
   "topic": "Siloam Springs tornado damage",
   "us": true
  },
+ "silverstream-air-lubrication-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "LR confirms power savings from Silverstream® System on cruise ship | LR",
+   "Silverstream air lubrication system achieves 6.5% propulsion power savings on cruise ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW5SdXdVd2phQS1BaHNtMDJ1TmpWak8xLXhMdlZ3OVFpUzVXU0lMQUZvaVpjZVBITGg4SXlVYnJFOVRmd0ZIZXRaWFRsVFlQSi1TRGF5aWVTekxVODY2QXU3enVhZ0NIVzNkNU5yd3dtT1E3VmUteHBzT3pHUVlGSVFadEUxUVJLMWFPYTVLTHRSdkZEU0tsTEhnYlpLb2d1V0N3U1NSbzNaX01pRnNyaGN0dGk2SElzU2tqb3F3?oc=5",
+   "published": "2026-12-14T11:06:51+00:00",
+   "title": "Silverstream air lubrication system achieves 6.5% propulsion power savings on cruise ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSkYyZ0piTE1oNTZyNzVHaW5DNEpaWWFIOU96Y3RjbFp5ZzY3eTVOai1zbzI3ZWlxNVNHYndDN29ldm9xVDVPeV9VWWt5Yi13RTRpVGNrcmhDajF4bGd1VllxTUdGQk1wRGZPZjZuRjNUUGtiSW42aFh6Q25OOGwyR1dUX2Nyb1VGSzNCeHZZZmw1NWRfSzdxLXlPeWx4RDFON194TFlxLUR0VlNvMFNlTTZtdS1ndzdTMlZDWTVYVVR1MjBzVW5qV2UwcXI1ck1oR1ZsaXNkVW85S3gyZDZzcl9KQl9WWkFuZktpOWZnb3E0UTRqNE5HWWNtdVlJYnJKN2p4ZUwyUmFUdmZLX2ZJ?oc=5",
+  "names": [],
+  "one_line": "Lloyd's Register confirms propulsion power savings from the Silverstream system on a cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:16:36+00:00",
+    "source": "Lloyd's Register",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T11:06:51+00:00",
+    "source": "ship.energy",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Lloyd's Register",
+   "ship.energy"
+  ],
+  "title": "LR confirms power savings from Silverstream® System on cruise ship | LR",
+  "topic": "Air lubrication system power savings",
+  "us": false
+ },
  "singapore-maritime-safety-approach": {
   "alerted": null,
   "big_sent": false,
@@ -32649,6 +32835,39 @@
   "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
   "topic": "SSA Marine cargo record",
   "us": true
+ },
+ "sse-cadeler-berwick-bank": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/sse-lines-cadeler-installation-vessel-545032",
+   "published": "2026-12-14T10:58:08+00:00",
+   "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project"
+  },
+  "link": "https://www.marinelink.com/news/sse-lines-cadeler-installation-vessel-545032",
+  "names": [],
+  "one_line": "Cadeler signs a vessel reservation agreement with SSE for turbine installation at the Berwick Bank wind farm.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:58:08+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
+  "topic": "Offshore wind vessel contract",
+  "us": false
  },
  "st-kitts-cruise-passenger-arrivals": {
   "alerted": null,
@@ -34375,6 +34594,39 @@
   "title": "Times Square Subway Dispute Ends With a 21-Year-Old Shoved Down the Stairs",
   "topic": "Times Square subway dispute",
   "us": true
+ },
+ "tipperary-gaa-match": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:08:35+00:00",
+  "headlines": [
+   "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:08:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzQtZUNCOUt3WVhhNkFTZnVkMk9RbFNqc1NaZ2VRVWh1TnhTcWV0dWx3X1JaUjZhUkx0S1BPQmhNcE1rZ3FMaEZlX0RYbTNBUTNJSGM1Z09zbnpybjJyRHdFTDZfaUlVV04xQm5iOENnX0JZb1lzRU4yODNudkppakRkSXZSZ19sUVZkbHdYQjJfUTRnd0RjLWphWlNJUTRxY3FzNUVBV190T0RKdHJlR3Q0Z3NMOU5KY1pqSTJn?oc=5",
+   "published": "2026-12-14T10:47:00+00:00",
+   "title": "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzQtZUNCOUt3WVhhNkFTZnVkMk9RbFNqc1NaZ2VRVWh1TnhTcWV0dWx3X1JaUjZhUkx0S1BPQmhNcE1rZ3FMaEZlX0RYbTNBUTNJSGM1Z09zbnpybjJyRHdFTDZfaUlVV04xQm5iOENnX0JZb1lzRU4yODNudkppakRkSXZSZ19sUVZkbHdYQjJfUTRnd0RjLWphWlNJUTRxY3FzNUVBV190T0RKdHJlR3Q0Z3NMOU5KY1pqSTJn?oc=5",
+  "names": [],
+  "one_line": "Woodlock’s team secures a victory over Carlow seniors in a local sports match.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:47:00+00:00",
+    "source": "Tipperary Live",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Tipperary Live"
+  ],
+  "title": "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors",
+  "topic": "Tipperary sports match",
+  "us": false
  },
  "titanic-artifact-recovery-controversy": {
   "alerted": null,
@@ -38890,40 +39142,6 @@
   ],
   "title": "Man killed, woman hospitalized in two-vehicle crash on Whitfield Chapel Road",
   "topic": "Whitfield Chapel Road fatal crash",
-  "us": true
- },
- "who-hantavirus-cluster-alert": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-07T10:49:53+00:00",
-  "headlines": [
-   "WHO says suspected hantavirus cluster 'is not the start of a COVID pandemic'"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T10:49:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanBya3VnenlXNEprVzFhcGNBN1MwQ0VCSE9rU1dSRHp6THlLTElCZThJb0VvMW9xbVk3cnhYNUFBVTBPWHpkWDM1clBkaTRiNVIyQm0xLUhsYzh2X0x3dXBMN0xPVUtpa3FDQWgyZHFUc1ZNVUtMM0JiVW52OW1tS2ZaeEROeUVxYS1OX2NYcW1JVzBFbVU2X0lsMTNzdUp5azJLNUp1Y3FJNWvSAbABQVVfeXFMUFFXRG5FYW9leWxiQmVtVWlSY1FLd1kxWnFnS0NCMm1Ra0lsUnlxRmVoVmFJazVfSnNzQVctcEYwM0JhQVNBRnNMLUZrRkIwcFh2ZTlNeGxoYU9ic1BLemd0Q3hrMVpzQk42UUlkbENhaTFfZDJhYTRMVHYtbzhlVFdiUWhNNFoxekpOOUJDcGJkYW1oeGo0RW85bl9WZzBaeGpvejV6VGNnbVFKSS1OZlI?oc=5",
-   "published": "2026-12-07T09:39:55+00:00",
-   "title": "WHO says suspected hantavirus cluster 'is not the start of a COVID pandemic'"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanBya3VnenlXNEprVzFhcGNBN1MwQ0VCSE9rU1dSRHp6THlLTElCZThJb0VvMW9xbVk3cnhYNUFBVTBPWHpkWDM1clBkaTRiNVIyQm0xLUhsYzh2X0x3dXBMN0xPVUtpa3FDQWgyZHFUc1ZNVUtMM0JiVW52OW1tS2ZaeEROeUVxYS1OX2NYcW1JVzBFbVU2X0lsMTNzdUp5azJLNUp1Y3FJNWvSAbABQVVfeXFMUFFXRG5FYW9leWxiQmVtVWlSY1FLd1kxWnFnS0NCMm1Ra0lsUnlxRmVoVmFJazVfSnNzQVctcEYwM0JhQVNBRnNMLUZrRkIwcFh2ZTlNeGxoYU9ic1BLemd0Q3hrMVpzQk42UUlkbENhaTFfZDJhYTRMVHYtbzhlVFdiUWhNNFoxekpOOUJDcGJkYW1oeGo0RW85bl9WZzBaeGpvejV6VGNnbVFKSS1OZlI?oc=5",
-  "names": [],
-  "one_line": "The WHO clarified that a suspected hantavirus cluster is not the start of a new pandemic.",
-  "recent": [
-   {
-    "published": "2026-12-07T09:39:55+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "ABC News - Breaking News, Latest News and Videos"
-  ],
-  "title": "WHO says suspected hantavirus cluster 'is not the start of a COVID pandemic'",
-  "topic": "WHO hantavirus health alert",
   "us": true
  },
  "wilmington-pedestrian-crash": {
