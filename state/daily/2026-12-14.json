@@ -1,5 +1,5 @@
 {
- "ai_calls": 179,
+ "ai_calls": 183,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1571,6 +1571,69 @@
    "score": 45,
    "story": "vessel-incident-oman-coast",
    "title": "Tanker repels suspected pirate attack in Gulf of Aden",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "flint-river-car-crash",
+   "title": "Driver dies after pickup truck crashes into Flint River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "shenhai-yongshi-1000th-dive",
+   "title": "China's Deep-Sea Warrior submersible completes 1,000 dives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hainan-semi-submersible-hydrogen-platform",
+   "title": "Shenergy Group Unveils World’s First Semi-Submersible Hydrogen Platform off Hainan Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "teen-fatal-four-vehicle-crash",
+   "title": "17-Year-Old Arrested After Four-Vehicle Crash Kills Two People",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Capsized riverboat in New Orleans to be removed in pieces",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "fleet-nuclear-hanwha-ocean-barges",
+   "title": "VIDEO: Fleet Nuclear in nuclear barge partnership with Hanwha Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "royal-caribbean-passenger-seagull-dispute",
+   "title": "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "msc-cruises-caribbean-winter-2028",
+   "title": "MSC Opens Sales for First-Ever Singapore Homeport Season",
    "us": false
   }
  ],
