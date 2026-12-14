@@ -1,5 +1,5 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -139,6 +139,41 @@
    "score": 0,
    "story": "maple-leafs-unrecoverable-move",
    "title": "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "dolphin-autonomous-submersible-vietnam",
+   "title": "A \"submarine dolphin\" created by Vietnamese engineers can scout and attack at depths of 200 meters below the sea.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "American Heritage Crash Moves to Federal Court",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "paddlewheeler-debbie-reynolds-auction",
+   "title": "Bidding Starts at $50,000 for Restored Paddlewheeler, Once Owned by Debbie Reynolds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "5 Singaporeans among 24 people injured after ferry hits pier in Bangkok",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "new-london-car-building-crash",
+   "title": "Man crashes into New London building, charged with OUI",
    "us": true
   }
  ],
