@@ -7293,6 +7293,39 @@
   "topic": "Electric passenger ferry floated",
   "us": false
  },
+ "classnk-co2-capture-approval": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T12:35:47+00:00",
+  "headlines": [
+   "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T12:35:47+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/classnk-gives-earlystage-nod-new-co-545036",
+   "published": "2026-12-14T12:30:48+00:00",
+   "title": "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships"
+  },
+  "link": "https://www.marinelink.com/news/classnk-gives-earlystage-nod-new-co-545036",
+  "names": [],
+  "one_line": "ClassNK granted Approval in Principle to a new onboard carbon dioxide capture system for ships.",
+  "recent": [
+   {
+    "published": "2026-12-14T12:30:48+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships",
+  "topic": "Ship carbon capture technology",
+  "us": false
+ },
  "classnk-indonesia-ship-recycling": {
   "alerted": null,
   "big_sent": false,
@@ -7369,19 +7402,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T11:08:35+00:00",
+  "brk_at": "2026-12-14T12:35:47+00:00",
   "brk_score": 60,
   "first_seen": "2026-12-14T09:41:45+00:00",
   "headlines": [
    "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
-   "Coal-laden cargo vessel sinks in Pasur channel near Mongla port"
+   "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
+   "Navy rescues 9 as coal-laden vessel sinks near Mongla"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
+  "last_seen": "2026-12-14T12:35:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
-   "published": "2026-12-14T09:40:28+00:00",
-   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iX092UGtBZ2RPamVGOXNpMUZTQm5Jdlg5X3NRQjd5SXpMNEYteEdibHA2MEM1TUk0NkloVEpkc0hFY3dQV2NfcWhXRnRiYnI3LWZyaTJaOGd0NUc5MjYwUkZxcTc?oc=5",
+   "published": "2026-12-14T12:08:45+00:00",
+   "title": "Navy rescues 9 as coal-laden vessel sinks near Mongla"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
   "names": [],
@@ -7396,11 +7430,17 @@
     "published": "2026-12-14T09:40:28+00:00",
     "source": "Daily Times Of Bangladesh",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T12:08:45+00:00",
+    "source": "Bonik Barta",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
-   "Daily Times Of Bangladesh"
+   "Daily Times Of Bangladesh",
+   "Bonik Barta"
   ],
   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
   "topic": "Coal cargo vessel sinks Mongla",
@@ -16483,25 +16523,25 @@
   "alerted": "2026-12-14T05:20:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-14T11:47:18+00:00",
+  "brk_at": "2026-12-14T12:35:47+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
    "Bangkok ferry crash injures 24 passengers from 8 countries",
    "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
    "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
    "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
-   "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok"
+   "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok",
+   "Five Singaporeans among 24 injured as ferry hits pier in Bangkok"
   ],
   "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-14T11:47:18+00:00",
+  "last_seen": "2026-12-14T12:35:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDZnNFl0LUpDWjBhTkpybjdpT3FDSEZKZXlhMGtUMVR5c1JVSnRMT3lfN1M3Y0FMNWp1YzB6YzVmY045V0dSRHUtR2NuanFuQ3FULXA1OHZUTWZOUHVaZTRnSDZUalZnNEJmQ1FLWjVhNjlMOW85V3VnWGNNeVNTejlKcjh1QWwxemRTR19VQjZQR1dRZndza2pnOFlGdw?oc=5",
-   "published": "2026-12-14T08:21:56+00:00",
-   "title": "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1g5SFF1elNvRFduaC03a1BjWC0xMTMwWjVCZ3NwcVdfT2NpS0l1N2g1c3pSRG44LUVsX1ZsOG5VYlRfMG5KakxpZk01N0xrb3JYUTZ3bUVzdGo2bFFoZXY2N191d1BJZ2x1UTNQM29mMjFOcmw5MlhncGlLX1o3SFVsM1VKRFZDS1Q2a0tfMDdTX0ptUWxsUlhjSXI?oc=5",
+   "published": "2026-12-14T12:10:53+00:00",
+   "title": "Five Singaporeans among 24 injured as ferry hits pier in Bangkok"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVhyTXhrWFV2MW9sMS01Yk51eEJxVnp6VjB2VWY5b1dXeDFXaWhDblpjUkFPd1ZrLWh6eDRtakg1RkRnMEcyMGxuY1JRTDlpMW1lY2lvMWZUd3phNWRUWTJFZUN4RUZob3U5UjVudkZvUE9tdUR0SlhpdG8zdDN2NlVNU25BMmNMd1JKMm9oNkRiRnp1cUtJa2Q3QTNsV2VXSVhJbkxsa0VyRVQxY0NEZG93ZEk1d1F1d2ZhZnVjZjhUNWtKTUY1ZHdwc9IB0AFBVV95cUxNUzFZMzV0QVJZRS1vVkl1aHRqekQxRzZDR1Qwc0QtTHVBSUwyRXhWT3RWTEhsQTFMTG5GdHFKOWVGTDJKVzAtcnFhYVdCSmVad0p2aEV1ZUVkbjZlNE13eFdMNG50Nml4emp6enNfWUVmY3RsVmhxeHViU0dJZ284TFRKWGVOdkw3WGxmdjYxTTU5TmpSNGN1WmpNbV9UWGZJOGxRU2stRHlqb19PcGFzeW9tU0NjbHQ4dDF4MFhxa1ZBRmo3WTlFakp1OS1icU55?oc=5",
   "names": [],
@@ -16571,6 +16611,11 @@
     "published": "2026-12-14T00:43:00+00:00",
     "source": "The Straits Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T12:10:53+00:00",
+    "source": "联合早报",
+    "trade": false
    }
   ],
   "score": 85,
@@ -16583,7 +16628,8 @@
    "Must Share News",
    "Hindustan Times",
    "NewsBytes",
-   "Goody Feed"
+   "Goody Feed",
+   "联合早报"
   ],
   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
   "topic": "Ferry hits Iconsiam pier",
@@ -19933,14 +19979,15 @@
   "eff": 30,
   "first_seen": "2026-12-14T06:08:54+00:00",
   "headlines": [
-   "MAIB calls for workboat alarm rule grounding while watchkeeper slept"
+   "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
+   "MAIB: amend workboat code to prevent groundings when a watchkeeper becomes incapacitated"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T06:08:54+00:00",
+  "last_seen": "2026-12-14T12:35:47+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/maib-calls-for-workboat-alarm-rule-grounding-while-watchkeeper-slept/",
-   "published": "2026-12-14T06:05:34+00:00",
-   "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept"
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT21ZclBUTno3Ui1IaFZfNFZfd3NzLW1SZXRsZXpPb0gyMl9RQW5aYzIzZEs0MUtVbVplbGFBRGREeExpR2VJbmt3ZjBnMHBlQU5YWmx1bUtXN1cwbG45VnZON0FvOFNiT0hXSFVUcU8ySDVXelQ3c3J0eXV2dGJHT24xMGN0MFNzZWxxV3kzazNpM3ltM3R4Um1saFhrU2cxQkRnQnJOajhRVVk3TTdPeFF4Tl9XMXViRGNyVGdRUEJzTmxNb3p3RzU1QjRCWVEtblkyRFY1WlZSYUFIWVZJN0hn?oc=5",
+   "published": "2026-12-14T12:04:16+00:00",
+   "title": "MAIB: amend workboat code to prevent groundings when a watchkeeper becomes incapacitated"
   },
   "link": "https://insurancemarinenews.com/insurance-marine-news/maib-calls-for-workboat-alarm-rule-grounding-while-watchkeeper-slept/",
   "names": [],
@@ -19950,11 +19997,17 @@
     "published": "2026-12-14T06:05:34+00:00",
     "source": "Insurance Marine News",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T12:04:16+00:00",
+    "source": "Riviera Maritime Media",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "Riviera Maritime Media"
   ],
   "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
   "topic": "MAIB workboat alarm rule grounding",
@@ -28312,30 +28365,32 @@
   "eff": 13,
   "first_seen": "2026-12-13T13:04:53+00:00",
   "headlines": [
-   "Prantik celebrates 25 years of pioneering salvage operation"
+   "Prantik celebrates 25 years of pioneering salvage operation",
+   "Prantik turns maritime crisis into entrepreneurial success"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T13:04:53+00:00",
+  "last_seen": "2026-12-14T12:35:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmJ5WFpJRmxBZGZaS2JTNTI3VDdSZFBkTHVuNzlxZm5pZ3N0V292WkpPejJlaFJDYURjcmVid3hfbWt4MXBlaHhmV1A3allaamdCcWh4TldXRlp2Wi0tWk16NkhnWDNSSlUydDBOb0dPeVFlOUthS1I4amcxSHhKc0VzdVllWmxwa1ViZFo5cDVOUGRQMXlrOTdHQTVJN20zZ3NLSlk2anhVdw?oc=5",
-   "published": "2026-12-13T12:31:00+00:00",
-   "title": "Prantik celebrates 25 years of pioneering salvage operation"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3F3VjRhWUItekVkUVVSVE5pWWlTdmtlWXFXTlJVUUMyU2RxbU1iakdHSVVveGVqUC1pVE1HZDV6dVMyZE9OT3dmeDktUkZlM1c5Qm9aZHFYNDJRX3ZjZE9HaUVYTFlmZWlRV3l0V25hamVMMWhQcnRmMnBBVTZrOGxMZXJNUjBxTEg4OHV2UnRRYXhXZjdJbzRvMFp3QzQ?oc=5",
+   "published": "2026-12-14T12:02:03+00:00",
+   "title": "Prantik turns maritime crisis into entrepreneurial success"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmJ5WFpJRmxBZGZaS2JTNTI3VDdSZFBkTHVuNzlxZm5pZ3N0V292WkpPejJlaFJDYURjcmVid3hfbWt4MXBlaHhmV1A3allaamdCcWh4TldXRlp2Wi0tWk16NkhnWDNSSlUydDBOb0dPeVFlOUthS1I4amcxSHhKc0VzdVllWmxwa1ViZFo5cDVOUGRQMXlrOTdHQTVJN20zZ3NLSlk2anhVdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3F3VjRhWUItekVkUVVSVE5pWWlTdmtlWXFXTlJVUUMyU2RxbU1iakdHSVVveGVqUC1pVE1HZDV6dVMyZE9OT3dmeDktUkZlM1c5Qm9aZHFYNDJRX3ZjZE9HaUVYTFlmZWlRV3l0V25hamVMMWhQcnRmMnBBVTZrOGxMZXJNUjBxTEg4OHV2UnRRYXhXZjdJbzRvMFp3QzQ?oc=5",
   "names": [],
-  "one_line": "Prantik celebrates 25 years of pioneering salvage operations in Bangladesh.",
+  "one_line": "Prantik has grown into a successful maritime crisis response and salvage business.",
   "recent": [
    {
-    "published": "2026-12-13T12:31:00+00:00",
-    "source": "New Age BD",
+    "published": "2026-12-14T12:02:03+00:00",
+    "source": "Bangladesh Post",
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "New Age BD"
+   "New Age BD",
+   "Bangladesh Post"
   ],
-  "title": "Prantik celebrates 25 years of pioneering salvage operation",
+  "title": "Prantik turns maritime crisis into entrepreneurial success",
   "topic": "Prantik salvage 25 years anniversary",
   "us": false
  },
@@ -37940,6 +37995,41 @@
   "title": "Tornado hits northern Vernon Parish Saturday",
   "topic": "Tornado hits Vernon Parish",
   "us": true
+ },
+ "vessel-incident-oman-coast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T12:35:47+00:00",
+  "brk_score": 62,
+  "first_seen": "2026-12-14T12:35:47+00:00",
+  "headlines": [
+   "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T12:35:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE1DTjg3SjE2T1YwQldvbHRVREl0cVp2RFRUVGZSQkd4aVN0TlE1dHI2dS1LU2dFWDMzd2xWNEw0SGJ4OE42QWZ1eUNPMloxaXhRUk11V2FNX1JsQmFVNGYyNEdyUm1SdmY0VU1oNjN4dVBqcVc5bnMtVnpvNmtwR3Y1RGxYdW5OUS1OcU82WFlhN014ZTRNUEdKaG1ZU29nSS1zblFnLXh0NDM3azRKdWNidk8zempEZFVheUlSYw?oc=5",
+   "published": "2026-12-14T12:09:00+00:00",
+   "title": "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE1DTjg3SjE2T1YwQldvbHRVREl0cVp2RFRUVGZSQkd4aVN0TlE1dHI2dS1LU2dFWDMzd2xWNEw0SGJ4OE42QWZ1eUNPMloxaXhRUk11V2FNX1JsQmFVNGYyNEdyUm1SdmY0VU1oNjN4dVBqcVc5bnMtVnpvNmtwR3Y1RGxYdW5OUS1OcU82WFlhN014ZTRNUEdKaG1ZU29nSS1zblFnLXh0NDM3azRKdWNidk8zempEZFVheUlSYw?oc=5",
+  "names": [],
+  "one_line": "Six Indian sailors were rescued, three injured, and two are missing following a vessel incident off the Oman coast.",
+  "recent": [
+   {
+    "published": "2026-12-14T12:09:00+00:00",
+    "source": "IANS LIVE",
+    "trade": false
+   }
+  ],
+  "score": 62,
+  "sources": [
+   "IANS LIVE"
+  ],
+  "title": "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
+  "topic": "Vessel incident off Oman coast",
+  "us": false
  },
  "vessel-review-castor-german-navy": {
   "alerted": null,
