@@ -1253,19 +1253,19 @@
   "eff": 71,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Nine Sailors Missing After Iranian Morvarid Darya Ship Sinks in Caspian Storm",
    "Sailor’s body recovered after cargo ship sinks near Bandar Anzali",
    "Iranian Fishermen Blame Port Authorities for Shipwreck Deaths",
    "Body of Fourth Morvarid Darya Victim Found as Seven Sailors Remain Missing",
    "Azerbaijani cargo ship docks in Iran after 52-hour rescue operation",
-   "Cargo ship refloated after water ingress at Iranian port"
+   "Cargo ship refloated after water ingress at Iranian port",
+   "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation"
   ],
   "hot": "anzali-port-ship-sinks",
-  "last_seen": "2026-12-14T13:24:12+00:00",
+  "last_seen": "2026-12-14T14:12:48+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUENRbURqRW9jOThLRXRIUE9SQXo0Q2FLQlh5SlVVTVl3c0hjZjRockJEb1ZzZTVBSk1iSEk0Z0ctaDhYM0JoX0xwUHNjLWU1aGZmRzhqdmFjTGdJLUxfU1d5eDlYRGNmU3BhR3ZFNkxMV3JPbDJOVmg2NkNpSEJWQjM1VEZjUHc?oc=5",
-   "published": "2026-12-14T12:51:04+00:00",
-   "title": "Cargo ship refloated after water ingress at Iranian port"
+   "link": "https://www.marineinsight.com/azerbaijani-cargo-ship-refloated-anzali-iran-azerbaijani-ship-sank-iranian-port/?utm_source=rss&utm_medium=rss&utm_campaign=azerbaijani-cargo-ship-refloated-anzali-iran-azerbaijani-ship-sank-iranian-port",
+   "published": "2026-12-14T13:44:40+00:00",
+   "title": "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
   "names": [
@@ -1279,6 +1279,11 @@
     "published": "2026-12-14T12:51:04+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T13:44:40+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 75,
@@ -1318,7 +1323,8 @@
    "Bol News",
    "IranWire",
    "Operativ Məlumat Mərkəzi",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Insight"
   ],
   "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
   "topic": "Corn ship sinks at Iranian port",
@@ -1677,6 +1683,45 @@
   ],
   "title": "Asuka II restores power after fire and cancels its next cruise",
   "topic": "Asuka II cruise ship fire and power loss",
+  "us": false
+ },
+ "asuka-ii-generator-fire-drifts": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T14:12:48+00:00",
+  "brk_score": 75,
+  "checked_old": "2026-07-15T07:00:00+00:00",
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r/?utm_source=rss&utm_medium=rss&utm_campaign=asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r",
+   "published": "2026-12-14T13:46:38+00:00",
+   "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard"
+  },
+  "link": "https://www.marineinsight.com/asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r/?utm_source=rss&utm_medium=rss&utm_campaign=asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r",
+  "names": [
+   "Asuka II"
+  ],
+  "one_line": "The luxury cruise ship Asuka II drifted off Japan after a generator room fire with over 1,300 people on board.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:46:38+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Marine Insight"
+  ],
+  "started": "2026-07-15T07:00:00+00:00",
+  "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
+  "topic": "Asuka II engine room fire",
   "us": false
  },
  "austin-wildfire-protection-plan": {
@@ -3092,6 +3137,39 @@
   "title": "Blue Angels returning to Smyrna in 2028",
   "topic": "Blue Angels return to Smyrna",
   "us": true
+ },
+ "bluebarge-floating-battery-trial-cyprus": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke/?utm_source=rss&utm_medium=rss&utm_campaign=floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke",
+   "published": "2026-12-14T13:39:56+00:00",
+   "title": "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial"
+  },
+  "link": "https://www.marineinsight.com/floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke/?utm_source=rss&utm_medium=rss&utm_campaign=floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke",
+  "names": [],
+  "one_line": "A chemical tanker was successfully powered at anchor by a floating battery system off Cyprus in a first-of-its-kind trial.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:39:56+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial",
+  "topic": "Floating battery chemical tanker trial",
+  "us": false
  },
  "boa-barge-38-vigo-arrival": {
   "alerted": null,
@@ -6627,6 +6705,39 @@
   ],
   "title": "China builds massive 65,000-ton semi-submersible ship",
   "topic": "China semi-submersible ship",
+  "us": false
+ },
+ "china-semi-submersible-salvage-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to/?utm_source=rss&utm_medium=rss&utm_campaign=china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to",
+   "published": "2026-12-14T13:45:58+00:00",
+   "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes"
+  },
+  "link": "https://www.marineinsight.com/china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to/?utm_source=rss&utm_medium=rss&utm_campaign=china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to",
+  "names": [],
+  "one_line": "Guangzhou Shipyard laid the keel for a massive 65,000-tonne semi-submersible salvage vessel.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:45:58+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
+  "topic": "New heavy salvage ship build",
   "us": false
  },
  "china-submarine-hunting-helicopter": {
@@ -27874,6 +27985,39 @@
   "topic": "Port of Constanta patrol drones",
   "us": true
  },
+ "port-of-long-beach-10-million-teu": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor/?utm_source=rss&utm_medium=rss&utm_campaign=port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor",
+   "published": "2026-12-14T13:42:30+00:00",
+   "title": "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time"
+  },
+  "link": "https://www.marineinsight.com/port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor/?utm_source=rss&utm_medium=rss&utm_campaign=port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor",
+  "names": [],
+  "one_line": "The Port of Long Beach is on track to handle 10 million TEUs in a single year for the first time.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:42:30+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time",
+  "topic": "Port of Long Beach cargo record",
+  "us": true
+ },
  "port-of-long-beach-2026-record": {
   "alerted": null,
   "big_sent": false,
@@ -28781,6 +28925,41 @@
   ],
   "title": "Rem Offshore's Methanol-Ready Subsea Vessel Set for Naming Ceremony",
   "topic": "Rem Pioneer subsea vessel naming",
+  "us": false
+ },
+ "rem-pioneer-energy-recovering-crane": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e/?utm_source=rss&utm_medium=rss&utm_campaign=rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e",
+   "published": "2026-12-14T13:39:04+00:00",
+   "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries"
+  },
+  "link": "https://www.marineinsight.com/rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e/?utm_source=rss&utm_medium=rss&utm_campaign=rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e",
+  "names": [
+   "Rem Pioneer"
+  ],
+  "one_line": "Rem Offshore's hybrid vessel features an innovative electric crane that recharges the ship's batteries during lifting operations.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:39:04+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries",
+  "topic": "Hybrid offshore vessel energy-recovery crane",
   "us": false
  },
  "remembering-the-edmund-fitzgerald": {
@@ -30812,6 +30991,39 @@
   "title": "Regent Seven Seas Takes Delivery of Ultra-Luxury Cruise Ship in New Class",
   "topic": "Seven Seas Prestige delivery",
   "us": true
+ },
+ "shanghai-port-automated-terminal-west-i": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T14:12:48+00:00",
+  "headlines": [
+   "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T14:12:48+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t/?utm_source=rss&utm_medium=rss&utm_campaign=shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t",
+   "published": "2026-12-14T13:47:51+00:00",
+   "title": "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity"
+  },
+  "link": "https://www.marineinsight.com/shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t/?utm_source=rss&utm_medium=rss&utm_campaign=shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t",
+  "names": [],
+  "one_line": "Shanghai Port opened its third fully automated container terminal at Northern Xiaoyangshan.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:47:51+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity",
+  "topic": "Shanghai port automated terminal",
+  "us": false
  },
  "shanghai-salvage-semi-submersible-keel": {
   "alerted": null,
@@ -33938,43 +34150,6 @@
   "title": "Helicopter Crash Near Temecula Killed Pilot and Marine Passenger on Nov. 23 Discovery Flight",
   "topic": "Temecula helicopter crash investigation",
   "us": true
- },
- "temerloh-crash-victims": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-07T06:38:03+00:00",
-  "headlines": [
-   "Temerloh crash: Police identify four victims, including family of three [WATCH]",
-   "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
-   "Crash on Atebubu-Yeji highway kills police station officer"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:03:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zV1lpRnFKRXpYd2U1cENOTlhobVdrZjBFWVRSdk1VWHlvNjladTVVQjVTdm1ZWkUxY01GTXZsU0hUQ1p0dV9HSHhhWm1PYUFnckN0bld1TnlSTUlieUg4eGQ2QUxhN0NIeU41bU81NlpKS1ZVaF8ydg?oc=5",
-   "published": "2026-12-07T13:45:02+00:00",
-   "title": "Crash on Atebubu-Yeji highway kills police station officer"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRVJrdEc3dy10N2NHNnFIbk9JWkZFNE1sdUFaeTE1QmVXeDFtbWhHQk9RQU53OUE2REU5RmhyM2d0NjMtOW5jbHgyaFpFaDhXOW1zQlpMWVJ2dkRzelVweFhLQkJEYnk1a3RyUWxJSTV4X2hPYVNIU3RHTEJuNE8zbG52ck5JTWVqWW9Ub0JtVWFGRnR3ZkV5ZHdNc2FvNGMzUVVteGZWeERWZkZQR1IzXzczYUpid2ozUlFnS0hn0gHDAUFVX3lxTE5WUTV6czBxRV9sMGlDNUM0b2tINjZNSHJfQjhvODh1MDhsZndCeVEzcDR3dG5laVgtOFp0bUlqbHpBSmVZRGIzeTkxaWtOYXd0aThJRTAtWFFpZC0zZnAtS1QzUzM2RWNjNVRnNTNnMnIzRUtiajRfMGxEelJpdkxBbGN0aUpjY3Q2Y1pWMWxGbWZiUHpEOUo1WjZhY3FlaDFGTFo0NTZLVUZJdE11YWttSmlNTDNsOUJGV3pjaDZlUEpBMA?oc=5",
-  "names": [],
-  "one_line": "A tragic road crash in Temerloh resulted in three fatalities returning from celebrations.",
-  "recent": [
-   {
-    "published": "2026-12-07T13:45:02+00:00",
-    "source": "NewsGhana",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NST Online",
-   "NewsGhana"
-  ],
-  "title": "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
-  "topic": "Temerloh road traffic crash",
-  "us": false
  },
  "tempe-house-fire-rescue": {
   "alerted": null,
@@ -38282,47 +38457,6 @@
   ],
   "title": "Marine Safety Investigation Underway into Virgin Gorda Yacht Harbour Collision",
   "topic": "Virgin Gorda yacht harbour collision",
-  "us": false
- },
- "volunteer-dies-northern-nsw-fire-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T04:51:40+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-07T04:51:40+00:00",
-  "headlines": [
-   "Volunteer dies in northern NSW fire truck crash",
-   "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash",
-   "Dedicated: Firefighter killed in tanker rollover identified"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:03:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcV92c1BtcDJpRTdEVkFGMldFc1FVUHRudmhqOHZ3OVg0My02cmVvWnVJUnRyQzRxblV0MVJYVmNpZ3Z4elNYc2lIRDFlRmt3UGJTX2lENWRqRWZYSmduZG95THE3eVVlQVFxNlBLY1plQ3hOLW9EZTRiMEgzbDYzSTdoYldUTjEzNW5RSzdqc0owOERvMHZtcHR0REtTRF9CQ2hQMFRoUXFrMm9nQTZoOTAzS0FWNmw0QUx3aXYwZGNOVjJVS0xITDBUVTZ5NjZqVW56Y19mWG1NVHM2RVNpaXVsckdzdFB5Qks0R1gxRGU3N1drdWJWWVY2eWthbG8?oc=5",
-   "published": "2026-12-07T09:56:25+00:00",
-   "title": "Dedicated: Firefighter killed in tanker rollover identified"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW51SHZoS2t0ZTJFaFN6S3Jqbkc0T2RIOFltQkh4YUpTenhnUFFqMkZsS01OcU9aS1R3bk1NSDJFZVh6S0lSWUI2UWxqX3dwelFhSURpRXIwWjRKNWRXYllDLUpXMllRejhQV0kwbENlQTVLbnJLV1BTV0pvd2YzX0NZb01TNDFud1JTMmVZWm8xSFhkQ2c?oc=5",
-  "names": [
-   "James Edward Kelly"
-  ],
-  "one_line": "An RFS volunteer dies following a fire truck crash in northern New South Wales.",
-  "recent": [
-   {
-    "published": "2026-12-07T09:56:25+00:00",
-    "source": "The Daily Telegraph",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "ABC News & Headlines – Australian Broadcasting Corporation",
-   "The Daily Telegraph"
-  ],
-  "title": "RFS volunteer James Edward Kelly dies in northern NSW fire truck crash",
-  "topic": "Volunteer firefighter truck crash",
   "us": false
  },
  "wales-otters-rivers-recovery": {

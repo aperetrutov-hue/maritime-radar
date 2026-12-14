@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 115,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -220,6 +220,36 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Indian Sailors Missing, Three Suffer Burn Injuries After Missile Hits Ship Off Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan Completes Six Ship-Launched Tests Of Upgraded Type 12 Missile With 1,000 km Range"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis Announce 5 Attacks On Saudi Arabia Including Jeddah Port And East-West Oil Pipeline"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "19 Indian Seafarers Safe After Tanker Hit By Unknown Projectile In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Military Denies Iranian Report Of 5 Tankers Hitting Sea Mines In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct Russian drone strike on a Ukrainian museum holding historic watercraft during the ongoing war.",
+   "title": "Russian Drones Destroy Ukraine Museum Holding Centuries-Old Boats Recovered From Dnipro River"
+  },
+  {
+   "conf": 90,
+   "reason": "Construction of nuclear-powered attack submarines for military naval defense.",
+   "title": "India Is Building 2 Nuclear-Powered Attack Submarines, Confirms Indian Navy Chief"
   }
  ],
  "items": [
@@ -1223,6 +1253,55 @@
    "story": "titanic-dead-men-shoes-ghosts-abyss",
    "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shanghai-port-automated-terminal-west-i",
+   "title": "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-semi-submersible-salvage-ship",
+   "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "anzali-port-ship-sinks",
+   "title": "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "port-of-long-beach-10-million-teu",
+   "title": "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "bluebarge-floating-battery-trial-cyprus",
+   "title": "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "rem-pioneer-energy-recovering-crane",
+   "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries",
+   "us": false
   }
  ],
  "morning_sent": true,
