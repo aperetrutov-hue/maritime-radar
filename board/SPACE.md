@@ -1,4 +1,4 @@
-# News board — Mon 14 Dec 16:22 Vilnius
+# News board — Mon 14 Dec 16:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 🎥 **SpaceX USSF-321 launch** — SpaceX successfully launches a classified USSF-321 Space Force mission from California and successfully lands the booster.
   - Angle: SpaceX Launches Classified USSF-321 Space Force Mission from California and Sticks Landing · Show: rocket liftoff and landing · Next: Next SpaceX military launch
   - 15 outlets · first report 25 h ago · YT best: NBC News 532K in 11.2h · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5)
-- **72** 🇺🇸 🎥 📨 sent **Geminid meteor shower peak** — The Geminids, the year's strongest meteor shower, peaked over Australia and New Zealand.
-  - Angle: Geminids Meteor Shower Peaks Over Australia and New Zealand · Show: meteor streaking across night sky · Next: Stargazing photo roundups
-  - 33 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1JnM3dZekh0YmVuUXJ5NnMxazJPMWNMQ2M1c0JxWC13RElJNzRSazBXR0h1clJxbS1RbHZXMXQzb0QwdnN3cDBIRlp0M3F6Y28xTnRDVEFtNlBubmE0cFViMGZqTTVKU2tpb3JRTUZBNkRDZXZrUGFsSUV3bnhJWA?oc=5)
+- **72** 🇺🇸 🎥 📨 sent **Geminid meteor shower peak** — The annual Geminid meteor shower peaks with up to 150 meteors visible per hour.
+  - Angle: Geminid Meteor Shower Peaks Tonight With Up to 150 Meteors Per Hour · Show: meteor shower footage · Next: Peak viewing analysis
+  - 35 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjk1WjlJYjlTYVRqV2pwVW1HbHB6ZmxqV3VoUkFEQVlqSWVVcHRMeUlZbkpUNnM0OFU5RmtCMWVuQkZVZzRiaW5teklOMmNTanZYNU4ta1hMeTl3V1c5RXltRVlEbzYzbExmY3FEWENuUFM5MEJhc2xaYzZMdnF4NndEenV2cl9p?oc=5)

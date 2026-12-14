@@ -1,8 +1,8 @@
-# News board — Mon 14 Dec 16:22 Vilnius
+# News board — Mon 14 Dec 16:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MYSTERY
-- **55** 🇺🇸 **UFO exotic materials records demand** — Rep. Eric Burlison demanded records on alleged exotic UFO materials as Canada launched a study.
-  - Angle: Lawmaker Demands Records on Alleged UFO Exotic Materials · Show: documents
-  - 12 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUxHNXhkSWx0UzNiNXZkNWlJZWc3eEtUUnNtSnR6LXRySTRtS01aYmxtUlNEclJpdDFZcUlrd0xRaDZJU0pGblFJZEM5SkZpNXExWnNtaWpIVkY1YXowTW05d3VEMVJIM1pwQXF4SzlBWndoaENyd0lqMmhpZVFZTTMtT1dNZ3lZMUUxT0pmNDhNRkNOeU5yQ2dPdEllbV9BemZtLWJHS3YtQ29JUGc?oc=5)
+- **55** 🇺🇸 **Pentagon UFO files release** — The Pentagon released 81 new UFO files in its 9th batch, including an unresolved 2026 sighting.
+  - Angle: Pentagon Publishes 9th Release of UFO Files, Including Unresolved 2026 Sighting · Show: declassified UFO document pages · Next: Congressional UFO hearing
+  - 13 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE00a2xEbXBrUUc5dl8taWJ3RklNb2Q5RG1Ka0ZYYkNxM1FISnMwMWZITDRVeFI4ZGNVajJHQm1tcWVJOEpEX0I1eW94aGJkbmtEamIzbE9sSmxvTjJzU1FBaDdPQ29ZQk5WcS1HbjVub0dBWEo4VFdsbw?oc=5)
