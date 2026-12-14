@@ -8836,15 +8836,15 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Horrific final struggle of woman, 80, found dead after being left behind by cruise ship on remote island – last words revealed",
    "Cruise Industry Faces Missing Passenger Case and Safety Scrutiny",
    "St. Kitts cruise passenger didn't go missing, left ship on choice",
    "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found",
    "Police confirm Hungarian cruise passenger remains missing",
-   "Missing Costa cruise passenger still not found, St. Kitts police say"
+   "Missing Costa cruise passenger still not found, St. Kitts police say",
+   "Update : Missing Person -Zoltan Ignacz"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-14T10:10:37+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1RzeEIybE0yM0J0UFhCQkdzeE53RFBUTnAwVVYtZF9GWFliUFpCUFVSN2NERmRtTVZ3SHEyZG1RTWJCZkd5ZzREYzg2T3Y3STc3Rm5JbjdwS0NZMW5hOG5vNW8taUU4VTZFaXZxLU01am9nYjBsaUUyWkRVNXQ0LWlxTl9lU3V3aW8zcUJZRi1IM0J6R0FPaTBtbFUxTUpCS2c?oc=5",
    "published": "2026-12-14T10:06:12+00:00",
@@ -8857,16 +8857,6 @@
   ],
   "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
-   {
-    "published": "2026-12-13T23:33:16+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-13T23:30:25+00:00",
-    "source": "SKNVibes",
-    "trade": false
-   },
    {
     "published": "2026-12-14T10:06:12+00:00",
     "source": "piratesandprincesses.net",
@@ -8903,7 +8893,8 @@
    "vt.co",
    "www.suaralandak.co.id",
    "SKNVibes",
-   "piratesandprincesses.net"
+   "piratesandprincesses.net",
+   "NevisPages.com"
   ],
   "started": "2026-12-09T17:37:54+00:00",
   "title": "Search for 35-year-old cruise passenger missing after port call",
@@ -9601,34 +9592,43 @@
   "first_seen": "2026-12-13T23:42:22+00:00",
   "headlines": [
    "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler",
-   "Family Reports Illness and Rough Seas on Hawaii Cruise"
+   "Family Reports Illness and Rough Seas on Hawaii Cruise",
+   "Hawaii Cruise Leaves McVey Family Sick and Exhausted",
+   "Hawaii Cruise Leaves McVey Family Exhausted After Rough Seas"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KR3dRWWVvOGlBUUNjTzNOZHNJVC01X2JZYzJEZjlxNlpTby1ENlFPQWVHSVNkQkJ5dnAyVjZqOWhFUHZrcjRsMFpxY3dqNTNSeXdPd2FpLUFsZmpLU0pZR0tEX2Q?oc=5",
-   "published": "2026-12-14T11:03:10+00:00",
-   "title": "Family Reports Illness and Rough Seas on Hawaii Cruise"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02eDRtS3otZjdvdVRFQW1aOFRlZ3BLRDZMZmY2TF9Fc2l0OTNodnlfNmRfVzY4OGp1dlpDZWFZTWxKMEZVbTdxYVVkQkJycF9zbFpkVDhaRXR1eDIwNlQ4ajRKOWthUQ?oc=5",
+   "published": "2026-12-14T11:04:47+00:00",
+   "title": "Hawaii Cruise Leaves McVey Family Sick and Exhausted"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KR3dRWWVvOGlBUUNjTzNOZHNJVC01X2JZYzJEZjlxNlpTby1ENlFPQWVHSVNkQkJ5dnAyVjZqOWhFUHZrcjRsMFpxY3dqNTNSeXdPd2FpLUFsZmpLU0pZR0tEX2Q?oc=5",
   "names": [],
   "one_line": "A family reports encountering illness and rough seas during a cruise to Hawaii.",
   "recent": [
    {
-    "published": "2026-12-13T23:29:45+00:00",
-    "source": "Hoodline",
+    "published": "2026-12-14T11:03:10+00:00",
+    "source": "bsinews.id",
     "trade": false
    },
    {
-    "published": "2026-12-14T11:03:10+00:00",
-    "source": "bsinews.id",
+    "published": "2026-12-14T11:04:47+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T11:02:27+00:00",
+    "source": "Limapagi",
     "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "Hoodline",
-   "bsinews.id"
+   "bsinews.id",
+   "Demokratis.co.id",
+   "Limapagi"
   ],
   "title": "Family Reports Illness and Rough Seas on Hawaii Cruise",
   "topic": "Cruise rough seas LA to Hawaii",
@@ -15468,40 +15468,6 @@
   "topic": "High Springs car crash",
   "us": true
  },
- "highfield-honda-partnership": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "Highfield Boats and Honda Marine launch North American partnership"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/highfield-boats-and-honda-marine-launch-north-american-partnership/",
-   "published": "2026-12-07T09:50:54+00:00",
-   "title": "Highfield Boats and Honda Marine launch North American partnership"
-  },
-  "link": "https://marineindustrynews.co.uk/highfield-boats-and-honda-marine-launch-north-american-partnership/",
-  "names": [],
-  "one_line": "Highfield Boats and Honda Marine launched a strategic North American partnership.",
-  "recent": [
-   {
-    "published": "2026-12-07T09:50:54+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Highfield Boats and Honda Marine launch North American partnership",
-  "topic": "Highfield Boats and Honda Marine partnership",
-  "us": true
- },
  "highway-33-gustine-fatal-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16520,21 +16486,21 @@
   "alerted": "2026-12-14T05:20:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-14T10:10:37+00:00",
+  "brk_at": "2026-12-14T11:47:18+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
    "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
    "Bangkok ferry crash injures 24 passengers from 8 countries",
    "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
    "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
-   "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok"
+   "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
+   "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok"
   ],
   "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-14T10:10:37+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDZnNFl0LUpDWjBhTkpybjdpT3FDSEZKZXlhMGtUMVR5c1JVSnRMT3lfN1M3Y0FMNWp1YzB6YzVmY045V0dSRHUtR2NuanFuQ3FULXA1OHZUTWZOUHVaZTRnSDZUalZnNEJmQ1FLWjVhNjlMOW85V3VnWGNNeVNTejlKcjh1QWwxemRTR19VQjZQR1dRZndza2pnOFlGdw?oc=5",
    "published": "2026-12-14T08:21:56+00:00",
@@ -16597,6 +16563,11 @@
    {
     "published": "2026-12-14T08:21:56+00:00",
     "source": "Goody Feed",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T00:43:00+00:00",
+    "source": "The Straits Times",
     "trade": false
    },
    {
@@ -16716,6 +16687,39 @@
   "title": "Eighth India-US Navy Explosive Ordnance Disposal Exercise concludes in Kochi",
   "topic": "India-US Navy exercise in Kochi",
   "us": true
+ },
+ "indian-seafarers-union-captain-detained": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:47:18+00:00",
+  "headlines": [
+   "Indian seafarers’ union calls for government intervention over captain detained in UK"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:47:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakcyS2QwMmdjVGdnVGdpb1VEaC1IVW1WWjZFX3FOXzFyQXlBWUNqSjFFQTI5Rk9RMDhELTMwZXdjNVJ5Y2ZtdnBtMExHQl9Ld25HXzBuTHQ1eWFPcWw5bUJpa29TN1NnUkdKWjhXODNFRzZ2OWUwcWxqY1c0SWdERnB5Nmg5Z2I3R1E4N0RsdDRVUEhFeWJTYTVEd2l0aHNFelpZblpYVVhra2Mt?oc=5",
+   "published": "2026-12-14T11:13:36+00:00",
+   "title": "Indian seafarers’ union calls for government intervention over captain detained in UK"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakcyS2QwMmdjVGdnVGdpb1VEaC1IVW1WWjZFX3FOXzFyQXlBWUNqSjFFQTI5Rk9RMDhELTMwZXdjNVJ5Y2ZtdnBtMExHQl9Ld25HXzBuTHQ1eWFPcWw5bUJpa29TN1NnUkdKWjhXODNFRzZ2OWUwcWxqY1c0SWdERnB5Nmg5Z2I3R1E4N0RsdDRVUEhFeWJTYTVEd2l0aHNFelpZblpYVVhra2Mt?oc=5",
+  "names": [],
+  "one_line": "The Indian seafarers union called for government intervention over a captain detained in the UK.",
+  "recent": [
+   {
+    "published": "2026-12-14T11:13:36+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Indian seafarers’ union calls for government intervention over captain detained in UK",
+  "topic": "Indian seafarers union union captain UK detention",
+  "us": false
  },
  "indonesia-ferry-capsizes": {
   "alerted": null,
@@ -17797,35 +17801,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T17:06:17+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-14T11:47:18+00:00",
+  "brk_score": 15,
   "eff": 9,
   "first_seen": "2026-12-13T17:06:17+00:00",
   "headlines": [
-   "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar"
+   "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar",
+   "Police ASI killed as oil tanker hits motorcycle in Demra"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T17:06:17+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjY4OTZ3Q0Q1ZDdXR1d4aEFKN3plSDRfc3BnNUlaa0Mwd3RuVU1DNUNxWmtLV0s5Wmg4VXRpYkN0Zm1vTEdNZktmXzk3M3JnMEI2b2ktTkJUTXJyQXpxOGM0NUV5RExQRldiWjliUWM1NFEyU003Rk02Nnc3V3paUXpOdmFHMTQ?oc=5",
-   "published": "2026-12-13T16:17:00+00:00",
-   "title": "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar"
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB2NExZVzliRUx3T3p4MW9vNzc4aWI0UU1UZ0dmM3lWWUU4cm16a0NMVlNzckNYUzkzWW4yZDBQRGlpa196eVFrdjl3?oc=5",
+   "published": "2026-12-14T11:01:20+00:00",
+   "title": "Police ASI killed as oil tanker hits motorcycle in Demra"
   },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjY4OTZ3Q0Q1ZDdXR1d4aEFKN3plSDRfc3BnNUlaa0Mwd3RuVU1DNUNxWmtLV0s5Wmg4VXRpYkN0Zm1vTEdNZktmXzk3M3JnMEI2b2ktTkJUTXJyQXpxOGM0NUV5RExQRldiWjliUWM1NFEyU003Rk02Nnc3V3paUXpOdmFHMTQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB2NExZVzliRUx3T3p4MW9vNzc4aWI0UU1UZ0dmM3lWWUU4cm16a0NMVlNzckNYUzkzWW4yZDBQRGlpa196eVFrdjl3?oc=5",
   "names": [],
-  "one_line": "A motorcyclist is killed in a crash involving a water tanker in Karachi.",
+  "one_line": "A police officer was killed when an oil tanker hit a motorcycle in Demra.",
   "recent": [
    {
-    "published": "2026-12-13T16:17:00+00:00",
-    "source": "24 News HD",
+    "published": "2026-12-14T11:01:20+00:00",
+    "source": "Daily Observer",
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
-   "24 News HD"
+   "24 News HD",
+   "Daily Observer"
   ],
-  "title": "Motorcyclist Killed in Karachi Water Tanker Crash Near Gulshan-e-Maymar",
+  "title": "Police ASI killed as oil tanker hits motorcycle in Demra",
   "topic": "Karachi water tanker crash",
   "us": false
  },
@@ -23742,40 +23748,6 @@
   "topic": "Nevada I-80 Carlin Tunnel fire",
   "us": true
  },
- "neversoft-caps-rib-industry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "Could NeverSoft caps solve one of the RIB industry’s biggest problems?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/could-neversoft-caps-solve-one-of-the-rib-industrys-biggest-problems/",
-   "published": "2026-12-07T10:15:25+00:00",
-   "title": "Could NeverSoft caps solve one of the RIB industry’s biggest problems?"
-  },
-  "link": "https://marineindustrynews.co.uk/could-neversoft-caps-solve-one-of-the-rib-industrys-biggest-problems/",
-  "names": [],
-  "one_line": "Barton Marine introduces NeverSoft automatic air pressure management valve caps for inflatable boats.",
-  "recent": [
-   {
-    "published": "2026-12-07T10:15:25+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Could NeverSoft caps solve one of the RIB industry’s biggest problems?",
-  "topic": "NeverSoft air pressure caps for RIBs",
-  "us": false
- },
  "new-cruise-ship-suites-2027": {
   "alerted": null,
   "big_sent": false,
@@ -24669,7 +24641,7 @@
   "alerted": "2026-12-13T17:35:22+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T08:43:35+00:00",
+  "brk_at": "2026-12-14T11:47:18+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
@@ -24678,10 +24650,11 @@
    "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
    "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
    "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
-   "Norwegian Aqua turns around to rescue a boater in the Bahamas"
+   "Norwegian Aqua turns around to rescue a boater in the Bahamas",
+   "Norwegian Aqua Reportedly Rescues Stranded Boater In The Bahamas"
   ],
   "hot": "norwegian-aqua-rescues-stranded-boater",
-  "last_seen": "2026-12-14T08:43:35+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2pvbmh5eFRKNFBjOTZrVHZORk1YWUpJSVRPTW81M1VxQlhZOXhhZHFuVmNFbTFDRm9GU2JwSTh3TUpHR3M2d29xTE8tQXN1c2dPYlgtR1pJbENENVJyZ2dGWjJMaFRtMzFCNzhWYVFzWW9yNnJEbUdjQWM5OWFiTU95NTlJSHd5Q1ZlU0l0aTFFWVNxRDdQaFVZVQ?oc=5",
    "published": "2026-12-14T08:05:47+00:00",
@@ -24697,6 +24670,11 @@
     "published": "2026-12-14T08:05:47+00:00",
     "source": "Pirates and Princesses",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T04:07:04+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
    }
   ],
   "score": 85,
@@ -24704,7 +24682,8 @@
    "Cruise Hive",
    "Wisevoter",
    "Cruise Fever",
-   "Pirates and Princesses"
+   "Pirates and Princesses",
+   "Cruise Addicts"
   ],
   "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
   "topic": "Norwegian Aqua rescues stranded boater",
@@ -25532,6 +25511,39 @@
   "topic": "Ocean Group Maldives boat dealership",
   "us": false
  },
+ "ocean-race-2027-tv-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:47:18+00:00",
+  "headlines": [
+   "The Ocean Race 2027 to launch with TV show"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:47:18+00:00",
+  "latest": {
+   "link": "https://marineindustrynews.co.uk/the-ocean-race-2027-tv-launch-show/",
+   "published": "2026-12-14T10:15:41+00:00",
+   "title": "The Ocean Race 2027 to launch with TV show"
+  },
+  "link": "https://marineindustrynews.co.uk/the-ocean-race-2027-tv-launch-show/",
+  "names": [],
+  "one_line": "The Ocean Race 2027 will launch its round-the-world challenge with an international TV program.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:15:41+00:00",
+    "source": "Marine Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Industry News"
+  ],
+  "title": "The Ocean Race 2027 to launch with TV show",
+  "topic": "Ocean Race 2027 TV launch",
+  "us": false
+ },
  "oceanco-refit-indratus": {
   "alerted": null,
   "big_sent": false,
@@ -26170,6 +26182,39 @@
   "topic": "Lighted boat parade Orcas Island",
   "us": true
  },
+ "orcas-wales-iberian-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T11:47:18+00:00",
+  "headlines": [
+   "Are the orcas seen off Wales the Iberian orcas that ram boats? Not confirmed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:47:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFlKM0lfMFQ4V3YwYVBEZXl0LVdzRnBSd21WTkQxVW16ejVrT0RvSVBIZzRwOGwtWGQ0T1pCNHY3MGUzWU92WlBfS1RFaVMyY0V4cU9aMjBxR2NLaEIxaDFKWE5leExPd2VhSDY5dEJPYUFMRDhTNmg1ckM4bGVDWHhzdGgzcVBDXzRWTnRYb1ZOUGtXTjN3dnM5Yw?oc=5",
+   "published": "2026-12-14T11:29:59+00:00",
+   "title": "Are the orcas seen off Wales the Iberian orcas that ram boats? Not confirmed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFlKM0lfMFQ4V3YwYVBEZXl0LVdzRnBSd21WTkQxVW16ejVrT0RvSVBIZzRwOGwtWGQ0T1pCNHY3MGUzWU92WlBfS1RFaVMyY0V4cU9aMjBxR2NLaEIxaDFKWE5leExPd2VhSDY5dEJPYUFMRDhTNmg1ckM4bGVDWHhzdGgzcVBDXzRWTnRYb1ZOUGtXTjN3dnM5Yw?oc=5",
+  "names": [],
+  "one_line": "Experts examine whether orcas seen off Wales are the boat-ramming Iberian orcas.",
+  "recent": [
+   {
+    "published": "2026-12-14T11:29:59+00:00",
+    "source": "Nacionale",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Nacionale"
+  ],
+  "title": "Are the orcas seen off Wales the Iberian orcas that ram boats? Not confirmed",
+  "topic": "Orcas sighted off Wales",
+  "us": false
+ },
  "oregon-zoo-entrance-fire": {
   "alerted": null,
   "big_sent": false,
@@ -26805,30 +26850,38 @@
   "eff": 23,
   "first_seen": "2026-12-13T15:10:24+00:00",
   "headlines": [
-   "How Long It Takes A Ship To Pass Through The Panama Canal"
+   "How Long It Takes A Ship To Pass Through The Panama Canal",
+   "Watch Saltier Panama Canal Threatens Trade, Drinking Water and Ecosystems",
+   "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T15:10:24+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3VmbTZWQUFUWDFkQlRpeVROMTBLQXdMejFfbEdudnQ3dDR5NlJvV2ZsT3cwUDdpdHktM0V6LVVSNUhSUGtZem8wa0JFbUt4WGhSNC1zUkdObnM1anBVaWI1bkRWZkJ5bnFwQURFeWlvN0puM0wwbnlfTlN5a2ljd0VXbzhvMUNfN0liaTJDb2FFRTJiQlJmYTBmUkQ?oc=5",
-   "published": "2026-12-13T14:45:00+00:00",
-   "title": "How Long It Takes A Ship To Pass Through The Panama Canal"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd2pXaU1nUHp6RWU1Yi1Ub3ZSZDMtZjk2bkdJRTM5SXBBek9zSHlnSFFNR0ZmaU90Y1JwSWUyR0VickhVWXctQ2lYTlA4aWtUSGxsUENUSEQtcWlvQ1hheWtzcU0zNHZOV3F6ZUpQT0kwQWp3T3gzcXNaV0dEejlvd2dmaGhwelRHZWhFQXRJbE84UHdNNXpJcTdxS0p1Y1JneDdiMXJjU0dNbGtENU1razhJUFItZw?oc=5",
+   "published": "2026-12-14T11:31:47+00:00",
+   "title": "Watch Saltier Panama Canal Threatens Trade, Drinking Water and Ecosystems"
   },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3VmbTZWQUFUWDFkQlRpeVROMTBLQXdMejFfbEdudnQ3dDR5NlJvV2ZsT3cwUDdpdHktM0V6LVVSNUhSUGtZem8wa0JFbUt4WGhSNC1zUkdObnM1anBVaWI1bkRWZkJ5bnFwQURFeWlvN0puM0wwbnlfTlN5a2ljd0VXbzhvMUNfN0liaTJDb2FFRTJiQlJmYTBmUkQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd2pXaU1nUHp6RWU1Yi1Ub3ZSZDMtZjk2bkdJRTM5SXBBek9zSHlnSFFNR0ZmaU90Y1JwSWUyR0VickhVWXctQ2lYTlA4aWtUSGxsUENUSEQtcWlvQ1hheWtzcU0zNHZOV3F6ZUpQT0kwQWp3T3gzcXNaV0dEejlvd2dmaGhwelRHZWhFQXRJbE84UHdNNXpJcTdxS0p1Y1JneDdiMXJjU0dNbGtENU1razhJUFItZw?oc=5",
   "names": [],
-  "one_line": "An informational guide explains how long it takes a ship to pass through the Panama Canal.",
+  "one_line": "Reports highlight how rising salinity in the Panama Canal threatens trade, drinking water, and local ecosystems.",
   "recent": [
    {
-    "published": "2026-12-13T14:45:00+00:00",
-    "source": "WorldAtlas",
+    "published": "2026-12-14T11:31:47+00:00",
+    "source": "Bloomberg.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T11:30:10+00:00",
+    "source": "Bloomberg.com",
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
-   "WorldAtlas"
+   "WorldAtlas",
+   "Bloomberg.com"
   ],
-  "title": "How Long It Takes A Ship To Pass Through The Panama Canal",
+  "title": "Watch Saltier Panama Canal Threatens Trade, Drinking Water and Ecosystems",
   "topic": "Panama Canal transit duration",
   "us": true
  },
@@ -29784,40 +29837,6 @@
   "topic": "Saginaw train derailment",
   "us": true
  },
- "sailgp-impact-league-title": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "New Zealand’s Black Foils reclaim SailGP’s Impact League title"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/new-zealands-black-foils-reclaim-sailgps-impact-league-title/",
-   "published": "2026-12-07T09:30:13+00:00",
-   "title": "New Zealand’s Black Foils reclaim SailGP’s Impact League title"
-  },
-  "link": "https://marineindustrynews.co.uk/new-zealands-black-foils-reclaim-sailgps-impact-league-title/",
-  "names": [],
-  "one_line": "New Zealand’s Black Foils reclaimed SailGP’s Impact League championship title.",
-  "recent": [
-   {
-    "published": "2026-12-07T09:30:13+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "New Zealand’s Black Foils reclaim SailGP’s Impact League title",
-  "topic": "SailGP Impact League winners",
-  "us": false
- },
  "sailing-eastern-seaboard-backgammon": {
   "alerted": null,
   "big_sent": false,
@@ -30199,40 +30218,6 @@
   "title": "Coast Guard rescues man in freezing water near San Francisco",
   "topic": "Coast Guard water rescue",
   "us": true
- },
- "sanlorenzo-launches-first-sl80a": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "Sanlorenzo launches the first SL80A in Ameglia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/sanlorenzo-launches-the-first-sl80a-in-ameglia/",
-   "published": "2026-12-07T10:30:22+00:00",
-   "title": "Sanlorenzo launches the first SL80A in Ameglia"
-  },
-  "link": "https://marineindustrynews.co.uk/sanlorenzo-launches-the-first-sl80a-in-ameglia/",
-  "names": [],
-  "one_line": "Sanlorenzo launched the first SL80A yacht at its Ameglia shipyard.",
-  "recent": [
-   {
-    "published": "2026-12-07T10:30:22+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Sanlorenzo launches the first SL80A in Ameglia",
-  "topic": "Sanlorenzo launches first SL80A yacht",
-  "us": false
  },
  "santa-monica-10-freeway-crash": {
   "alerted": null,
@@ -32240,44 +32225,6 @@
   "topic": "Fatal SUV crash on I-84",
   "us": true
  },
- "spain-arrests-drug-lord-sito-minanco": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T11:28:34+00:00",
-  "brk_score": 30,
-  "eff": -33,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "Spain Arrests High-Profile Drug Lord ‘Sito Miñanco,’ Tons of Cocaine Seized"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFkybE4wZ2M1SmlUM05SclNzZDhLWHJvVVprVVBUR1ZpbDNUU0IzNE5NTUFhMUhDMjc5YVNCZGV6aEs3ampxbVFNZXNLLUJaV0hEWVUwNmt1VE9SR3hCVU9iY2dFRjgzQmwtb2RraGotcWwxMnk5WEl1ZWVTcmJyVlVqLUlkeTJ0YWFSUFMxMVJmN19NRm5jV1VLNWpXNHhyYXJLeC1xdm5VbDF1Mm5TQ3p2ZDFwOWhR?oc=5",
-   "published": "2026-12-07T11:19:20+00:00",
-   "title": "Spain Arrests High-Profile Drug Lord ‘Sito Miñanco,’ Tons of Cocaine Seized"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFkybE4wZ2M1SmlUM05SclNzZDhLWHJvVVprVVBUR1ZpbDNUU0IzNE5NTUFhMUhDMjc5YVNCZGV6aEs3ampxbVFNZXNLLUJaV0hEWVUwNmt1VE9SR3hCVU9iY2dFRjgzQmwtb2RraGotcWwxMnk5WEl1ZWVTcmJyVlVqLUlkeTJ0YWFSUFMxMVJmN19NRm5jV1VLNWpXNHhyYXJLeC1xdm5VbDF1Mm5TQ3p2ZDFwOWhR?oc=5",
-  "names": [
-   "Sito Miñanco"
-  ],
-  "one_line": "Spain arrested high-profile drug lord Sito Miñanco and seized tons of cocaine.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:19:20+00:00",
-    "source": "Breitbart",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Breitbart"
-  ],
-  "title": "Spain Arrests High-Profile Drug Lord ‘Sito Miñanco,’ Tons of Cocaine Seized",
-  "topic": "Spain arrests drug lord Sito Miñanco",
-  "us": false
- },
  "spain-light-aircraft-crash-drone-search": {
   "alerted": null,
   "big_sent": false,
@@ -32649,40 +32596,6 @@
   ],
   "title": "Flipped delivery truck in 4 car collision closes SR 224 Thursday evening",
   "topic": "SR 224 truck collision",
-  "us": true
- },
- "ss-bannockburn-disappearance-1902": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "In 1912, a Ship Carrying Christmas Trees Sank on Lake Michigan; Its Crew’s Story Became Part of Great Lakes History"
-  ],
-  "hot": "ss-bannockburn-disappearance-1902",
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SSjVrVzBvVzhiZTc1akhXOFNYR0s5dmU1Qjk4cXNaUW4za1RQWE5rTzlKWlVCdy1kWWZnMTBfUkxldGtpekpLd0FhLWJheGNCVFdzQ0liZnhzZ1JuQ1cxNm9ZTlFCUGpnN0ZFeXI1VHd3bVU?oc=5",
-   "published": "2026-12-07T11:10:18+00:00",
-   "title": "In 1912, a Ship Carrying Christmas Trees Sank on Lake Michigan; Its Crew’s Story Became Part of Great Lakes History"
-  },
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SSjVrVzBvVzhiZTc1akhXOFNYR0s5dmU1Qjk4cXNaUW4za1RQWE5rTzlKWlVCdy1kWWZnMTBfUkxldGtpekpLd0FhLWJheGNCVFdzQ0liZnhzZ1JuQ1cxNm9ZTlFCUGpnN0ZFeXI1VHd3bVU?oc=5",
-  "names": [],
-  "one_line": "A look back at the 1912 sinking of a ship carrying Christmas trees on Lake Michigan.",
-  "recent": [
-   {
-    "published": "2026-12-07T11:10:18+00:00",
-    "source": "Parade Magazine",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Parade Magazine"
-  ],
-  "title": "In 1912, a Ship Carrying Christmas Trees Sank on Lake Michigan; Its Crew’s Story Became Part of Great Lakes History",
-  "topic": "1912 Christmas tree ship history",
   "us": true
  },
  "ss-mount-temple-search": {
@@ -35420,42 +35333,6 @@
   "title": "When and how was the Titanic wreck discovered?",
   "topic": "Titanic wreck discovery",
   "us": false
- },
- "toccoa-river-rising-mccaysville": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T11:28:34+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-07T11:28:34+00:00",
-  "headlines": [
-   "Toccoa River rising below bridge in McCaysville following storms"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T11:28:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVFPaEdxM1pEX092UHBkYXQ0QWxXdnpYVDRLYXlIa1liNjNOVTEwbU1fZ2hObDRuVmc5a21xUVRKM3lpSFFiZnJwYUJtNWdZZjhQbHdyZFNqdnVwSnNLZmZSR2lWVWR6VlFvWnJ4Uk0temdlQWVFVGdfUkhfVm5GcUhIdjRaM29UZlR4NElfUzRMXzlOLU1MdUFIZjZMSTd0bFhGNlhRR3k5NF9yX2dhcElIb0x6cFFFQW5zUnhqZF9BV2VuOUxoWThJYw?oc=5",
-   "published": "2026-12-07T02:30:00+00:00",
-   "title": "Toccoa River rising below bridge in McCaysville following storms"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVFPaEdxM1pEX092UHBkYXQ0QWxXdnpYVDRLYXlIa1liNjNOVTEwbU1fZ2hObDRuVmc5a21xUVRKM3lpSFFiZnJwYUJtNWdZZjhQbHdyZFNqdnVwSnNLZmZSR2lWVWR6VlFvWnJ4Uk0temdlQWVFVGdfUkhfVm5GcUhIdjRaM29UZlR4NElfUzRMXzlOLU1MdUFIZjZMSTd0bFhGNlhRR3k5NF9yX2dhcElIb0x6cFFFQW5zUnhqZF9BV2VuOUxoWThJYw?oc=5",
-  "names": [],
-  "one_line": "The Toccoa River is rising below the bridge in McCaysville following severe storms.",
-  "recent": [
-   {
-    "published": "2026-12-07T02:30:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Toccoa River rising below bridge in McCaysville following storms",
-  "topic": "Toccoa River rising storms",
-  "us": true
  },
  "todays-hot-shots-standard-speaker": {
   "alerted": null,
@@ -38520,6 +38397,41 @@
   "topic": "Vinings apartment wall collapse",
   "us": true
  },
+ "virgin-gorda-boat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T11:47:18+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-14T11:47:18+00:00",
+  "headlines": [
+   "Virgin Gorda boat collision leaves captain seriously injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T11:47:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2pjdks2QlRCRUZhV2dkaGRLdmg4ZGZLMzgtUXBXc2hWWm50OGJoNUd2OHg3ZEt5ZGVOcGI4Z3pkRmlTd0NnMHJhUjRhSkI2RVlGWlNINlRrMUxCUGw2ZFhEc1E3LUF2RGxMekFoUlFSd3djWWs5OE85VUJvZEFQaVVSS3NrWFdP?oc=5",
+   "published": "2026-12-14T11:35:54+00:00",
+   "title": "Virgin Gorda boat collision leaves captain seriously injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2pjdks2QlRCRUZhV2dkaGRLdmg4ZGZLMzgtUXBXc2hWWm50OGJoNUd2OHg3ZEt5ZGVOcGI4Z3pkRmlTd0NnMHJhUjRhSkI2RVlGWlNINlRrMUxCUGw2ZFhEc1E3LUF2RGxMekFoUlFSd3djWWs5OE85VUJvZEFQaVVSS3NrWFdP?oc=5",
+  "names": [],
+  "one_line": "A boat collision in Virgin Gorda left the vessel's captain seriously injured.",
+  "recent": [
+   {
+    "published": "2026-12-14T11:35:54+00:00",
+    "source": "BVI News",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "BVI News"
+  ],
+  "title": "Virgin Gorda boat collision leaves captain seriously injured",
+  "topic": "Virgin Gorda boat collision injury",
+  "us": false
+ },
  "virgin-gorda-yacht-harbour-collision": {
   "alerted": null,
   "big_sent": false,
@@ -39390,33 +39302,34 @@
   "eff": 18,
   "first_seen": "2026-12-12T08:54:00+00:00",
   "headlines": [
-   "Tributes to world's oldest person after death at 117",
    "116-year-old American woman becomes world’s oldest living person",
    "World's oldest person Ethel Caterham dies at 117",
    "World's oldest recorded person dies at 117",
    "THE GENTLE GOODBYE SHE WISHED FOR 🕊️🤍\n\nEthel Caterham, recognized as the world's oldest living person, passed away peacefully in her sleep on Thursday, December 10, 2026, at the age of 117. \n\nHer passing fulfills the simple wish she shared with LongeviQuest: \"When my time comes, I hope to go to bed one evening and not wake up in the morning.\"\n\nThe global research organization and database announced her passing on Friday.",
-   "A 116-year-old woman becomes the world's oldest living person: Her secret turns out to be very simple."
+   "A 116-year-old woman becomes the world's oldest living person: Her secret turns out to be very simple.",
+   "At 116, Georgia-born Naomi Whitehead becomes the world’s oldest living person; born before the Titanic sa"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T14:22:06+00:00",
+  "last_seen": "2026-12-14T11:47:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00SnpuTS10YlEwdlRLT3pjNUN1aFR2VWNMZ1FSb0J0bUFtTTR6RGtGam41bEExMGRETGJJZHppcUd1QTlYUHYyQVhZQkROd9IBU0FVX3lxTFAxQTdYYjgzUFY3Tkk1czlmbURwVTRwQV9XbXNXSmxOQU1VYmhJNlVTcHFnXy1oeUExaHdyakxmRTBwMVdhQXBGRDR1LUtUZzVLSm1j?oc=5",
-   "published": "2026-12-13T05:11:48+00:00",
-   "title": "World's oldest recorded person dies at 117"
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQU0RTSGVMU0pnU042TjlwT1JpVVNpYjBMTnY3WFN5djlWY3ItNFdwdHFLYlVBSUxnYXBBQWsxOGM4bmg3X255dmVfaXVwamtHMi1jTmtUS3pxWW5Yc2JTWllLTGpQTTZLaTlROGZVZklCTjlTRi1UVWhRd09IcDJfT0VPSXpHZ2k5UktqYjVQVWhrNWItalg2aXQySG5tSUV5QV85aUVOUDlqMWlyc0pJT2JZOEdVQk5IN3ltaGVDQnpzMmpKSW5XMFIxRzlVMlN4NHZiQ0hmQ2twdHZUbi1EVlNSZlhJNkZ5bGp4X04yLXZEcE9ZbXprZ1o5cEcwMVozamsxWnBNcVVuT0VlVlhubEhtbVgtS3FPR3RNN21aRE13enFBMlU2eVgwT3ZRUlUwNzQ0SDVSYlNvWUw4Q3REQ3c1UGs2c3h1M0ZrUXY0V3BUMnhVVlRZREtnZDg2VHc0N3hLYTZndm1IRFBKRWVR0gH0AkFVX3lxTE1LY2ZWUHpPOFZuY0FyV3hVWWIwaU9kWmR2MFBfQkhXbW9wblFua3dMZGdyRXZpSER5LVRoc21kMnVlU0pGTDRFR0duMVIyVzFTM2hVYjVGT2ZiZXpzbF9vSm1GSF9MSjhiSVZISlFaMklHamc5Sm9tM0xOaVBxS2FKZ1V6WnpMa2d6Sm9FNzZxZjNsWnRDVFI5Y0g5MnNXeHZ4VVpRVUdOWmFtZ1YyelFYdEROT0FidG1vMno0YTd5cXJJYmFXeUhqOXpSQkdtQ1gyUlpZdzJiR0VPZEhPYXNEa1FFMHVjQnRNSHh1WDhfSW9TNXRSemhPdzRiRjVWZVNLYlI2WHVSVEFoN04zVnVfdmZNQkZPcEI4MXFyN1Bsb0lObmxtS3NMU3AxdXBETUVaVjZCbENSZ2Jkdnl5SDFXZVdESTdBbDFRZnhVWjFkNnNGc2gtYUowZk1tVHlDbjF5WHZlWDV5X0xVYWZHTl90VDNQUQ?oc=5",
+   "published": "2026-12-14T11:26:00+00:00",
+   "title": "At 116, Georgia-born Naomi Whitehead becomes the world’s oldest living person; born before the Titanic sa"
   },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1RYTGZSQzgza0oyeW1VUjE3UmQ1ZHdlTkh2dWhGWVd3OXA3UFVlOERsNTZ6aXBVU2d6bjU3ak1fb0FoRlNIT3ZXdWtrbEpVTXItelJ1cHpkSVR4a0EtLUktd1ZZUkxlQ1ZMV0lnMzNRMDZGbWJoSWZsMzR4TlBlc185ODdGUDV2Y2VoeGZxbzJTVEJDbG13T2hYeHVQcjFOamRoOEtsUnJPMjdEWkh4bzJ5QXduS00?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQU0RTSGVMU0pnU042TjlwT1JpVVNpYjBMTnY3WFN5djlWY3ItNFdwdHFLYlVBSUxnYXBBQWsxOGM4bmg3X255dmVfaXVwamtHMi1jTmtUS3pxWW5Yc2JTWllLTGpQTTZLaTlROGZVZklCTjlTRi1UVWhRd09IcDJfT0VPSXpHZ2k5UktqYjVQVWhrNWItalg2aXQySG5tSUV5QV85aUVOUDlqMWlyc0pJT2JZOEdVQk5IN3ltaGVDQnpzMmpKSW5XMFIxRzlVMlN4NHZiQ0hmQ2twdHZUbi1EVlNSZlhJNkZ5bGp4X04yLXZEcE9ZbXprZ1o5cEcwMVozamsxWnBNcVVuT0VlVlhubEhtbVgtS3FPR3RNN21aRE13enFBMlU2eVgwT3ZRUlUwNzQ0SDVSYlNvWUw4Q3REQ3c1UGs2c3h1M0ZrUXY0V3BUMnhVVlRZREtnZDg2VHc0N3hLYTZndm1IRFBKRWVR0gH0AkFVX3lxTE1LY2ZWUHpPOFZuY0FyV3hVWWIwaU9kWmR2MFBfQkhXbW9wblFua3dMZGdyRXZpSER5LVRoc21kMnVlU0pGTDRFR0duMVIyVzFTM2hVYjVGT2ZiZXpzbF9vSm1GSF9MSjhiSVZISlFaMklHamc5Sm9tM0xOaVBxS2FKZ1V6WnpMa2d6Sm9FNzZxZjNsWnRDVFI5Y0g5MnNXeHZ4VVpRVUdOWmFtZ1YyelFYdEROT0FidG1vMno0YTd5cXJJYmFXeUhqOXpSQkdtQ1gyUlpZdzJiR0VPZEhPYXNEa1FFMHVjQnRNSHh1WDhfSW9TNXRSemhPdzRiRjVWZVNLYlI2WHVSVEFoN04zVnVfdmZNQkZPcEI4MXFyN1Bsb0lObmxtS3NMU3AxdXBETUVaVjZCbENSZ2Jkdnl5SDFXZVdESTdBbDFRZnhVWjFkNnNGc2gtYUowZk1tVHlDbjF5WHZlWDV5X0xVYWZHTl90VDNQUQ?oc=5",
   "names": [
-   "Ethel Caterham"
+   "Ethel Caterham",
+   "Naomi Whitehead"
   ],
-  "one_line": "A Pennsylvania woman becomes the holder of the world's oldest person title at age 116.",
+  "one_line": "Naomi Whitehead became the world's oldest living person at age 116, having been born before the Titanic sailed.",
   "recent": [
    {
-    "published": "2026-12-13T05:11:48+00:00",
-    "source": "Aaj English TV",
+    "published": "2026-12-14T11:26:00+00:00",
+    "source": "The Times of India",
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 35,
   "sources": [
    "BBC",
    "Facebook",
@@ -39432,9 +39345,10 @@
    "Tribune Online",
    "Aqreqator.az",
    "Aaj English TV",
-   "Vietnam.vn"
+   "Vietnam.vn",
+   "The Times of India"
   ],
-  "title": "Pennsylvania woman takes world’s oldest person title at 116 — her surprisingly simple secrets to a long life",
+  "title": "At 116, Georgia-born Naomi Whitehead becomes the world’s oldest living person; born before the Titanic sa",
   "topic": "Death of oldest person",
   "us": true
  },

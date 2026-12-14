@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 84,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -185,6 +185,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Missile hits Dubai-registered Emirate-5 ship off coast of Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military strikes on cargo vessels in the Black Sea during the ongoing Russia-Ukraine conflict.",
+   "title": "Russia says it struck 4 cargo vessels carrying weapons to Ukraine in Black Sea"
   }
  ],
  "items": [
@@ -935,6 +940,97 @@
    "score": 25,
    "story": "sse-cadeler-berwick-bank",
    "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "karachi-water-tanker-motorcycle-crash",
+   "title": "Police ASI killed as oil tanker hits motorcycle in Demra",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 72,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-rough-seas-la-hawaii",
+   "title": "Hawaii Cruise Leaves McVey Family Sick and Exhausted",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-rough-seas-la-hawaii",
+   "title": "Hawaii Cruise Leaves McVey Family Exhausted After Rough Seas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "indian-seafarers-union-captain-detained",
+   "title": "Indian seafarers’ union calls for government intervention over captain detained in UK",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ocean-race-2027-tv-launch",
+   "title": "The Ocean Race 2027 to launch with TV show",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "worlds-oldest-person-dies",
+   "title": "At 116, Georgia-born Naomi Whitehead becomes the world’s oldest living person; born before the Titanic sa",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orcas-wales-iberian-investigation",
+   "title": "Are the orcas seen off Wales the Iberian orcas that ram boats? Not confirmed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "panama-canal-transit-time",
+   "title": "Watch Saltier Panama Canal Threatens Trade, Drinking Water and Ecosystems",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "panama-canal-transit-time",
+   "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "virgin-gorda-boat-collision",
+   "title": "Virgin Gorda boat collision leaves captain seriously injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua Reportedly Rescues Stranded Boater In The Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Update : Missing Person -Zoltan Ignacz",
    "us": false
   }
  ],
