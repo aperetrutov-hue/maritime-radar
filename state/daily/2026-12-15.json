@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -202,6 +202,13 @@
    "story": "ntsb-flight-5342-briefing",
    "title": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "federal-highway-fatal-collision-mexico",
+   "title": "Driver killed in early morning collision on federal highway",
+   "us": false
   }
  ],
  "morning_sent": false,
