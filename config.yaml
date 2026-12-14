@@ -112,3 +112,67 @@ watch_channels:
   - {id: UCp_4jPuOy1m0zJnpL02wtyQ, name: "Maritime Ledger"}
   - {id: UC5_HIscbiDZM0dMX-nCksuA, name: "Casual Navigation"}
   - {id: UCJDkIWNJwY0wHg13ORIyVCw, name: "Still Onboard"}
+
+# ---------- WORLD lane (operator 2026-12-14): ONLY the biggest breaking news on the planet, ~10 a day ----------
+# "I'm missing all the biggest news". Many niches (planes, boats, cars, rail, space, weather, disasters, engineering).
+# Size = how many news outlets carry it + the AI's 0-10 judgement, calibrated on what competitors jumped on.
+# Old BOAT alerts / BOAT morning / viral-video alerts are switched off below: the chat gets world news only.
+boat_alerts: false
+boat_morning: false
+viral_alerts: false
+world:
+  label: "🌍 WORLD"
+  every_minutes: 30
+  min_size: 7            # AI size 0-10 (see the WORLD prompt in radar.py)
+  min_outlets: 8         # distinct outlets in the last 36 h
+  min_outlets_8: 6       # size 8
+  min_outlets_huge: 4    # size 9-10, or a competitor already posted it
+  daily_max: 10          # aim: about 10 a day
+  daily_max_huge: 13     # size 9-10 may go a little over
+  max_clusters: 70       # biggest groups sent to the AI per run
+  top_feeds:
+    "Google top": https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
+    "Google world": https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en
+    "Google US": https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en
+    "Google science": https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en
+    "USGS": https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.atom
+  queries:
+    FLIGHT:
+      - "(plane OR jet OR airliner OR aircraft OR flight) (crash OR crashed OR \"emergency landing\" OR \"skidded off\" OR \"engine fire\" OR evacuated OR turbulence OR \"near miss\" OR \"near collision\")"
+      - "(helicopter OR \"small plane\" OR \"private jet\" OR \"military jet\" OR \"fighter jet\") crash"
+      - "(Boeing OR Airbus OR FAA OR NTSB) (grounded OR grounding OR investigation OR \"preliminary report\") (flight OR plane OR jet)"
+    BOAT:
+      - "(ship OR ferry OR \"cruise ship\" OR tanker OR \"cargo ship\" OR boat) (sank OR capsized OR collision OR aground OR fire OR \"lost power\" OR rescued OR missing)"
+      - "\"Coast Guard\" (search OR rescue OR \"oil spill\") (vessel OR boat OR ship)"
+    RAIL:
+      - "(train OR railway OR subway OR metro) (derailment OR derailed OR collision OR crash OR \"hazardous materials\")"
+    ROAD:
+      - "(pileup OR \"multi-vehicle crash\" OR \"bus crash\" OR \"tanker truck\" OR \"truck crash\") (dead OR killed OR injured OR closed)"
+      - "(interstate OR highway OR freeway OR tunnel) (closed OR shut OR collapse OR fire) (crash OR fire OR collapse OR sinkhole)"
+      - "(recall OR recalls) (vehicles OR cars OR SUVs OR trucks) (fire OR crash OR NHTSA)"
+    ENG:
+      - "(bridge OR building OR dam OR tower OR stadium OR \"parking garage\" OR crane) collapse"
+      - "(explosion OR blast OR explodes) (factory OR plant OR refinery OR pipeline OR warehouse OR mine OR chemical)"
+      - "(\"power outage\" OR blackout OR \"without power\") (millions OR thousands OR grid)"
+      - "(mine collapse OR \"trapped miners\" OR \"gas leak\" OR \"chemical leak\" OR \"oil spill\" OR \"train fire\")"
+    WEATHER:
+      - "(tornado OR tornadoes OR hurricane OR typhoon OR cyclone) (damage OR landfall OR killed OR dead OR destroyed)"
+      - "(\"flash flood\" OR flooding OR floods) (dead OR killed OR evacuations OR record OR emergency)"
+      - "(blizzard OR \"winter storm\" OR \"ice storm\" OR \"snowstorm\" OR \"heat wave\" OR \"atmospheric river\") (record OR emergency OR dead OR closed OR \"without power\")"
+      - "\"National Weather Service\" (\"tornado emergency\" OR \"flash flood emergency\" OR \"extreme wind warning\" OR \"particularly dangerous situation\")"
+      - "(hail OR windstorm OR \"dust storm\" OR waterspout OR derecho) (record OR damage OR video)"
+    DISASTER:
+      - "(earthquake OR quake) (magnitude OR killed OR dead OR tsunami OR damage)"
+      - "(volcano OR eruption OR lava OR tsunami OR landslide OR mudslide OR avalanche) (evacuat OR dead OR killed OR erupts OR warning)"
+      - "(wildfire OR bushfire OR \"forest fire\") (evacuations OR acres OR destroyed OR dead)"
+      - "\"state of emergency\" declared"
+    SPACE:
+      - "(SpaceX OR Starship OR NASA OR rocket OR launch OR satellite OR \"space station\" OR astronauts) (explodes OR explosion OR failure OR anomaly OR emergency OR record OR historic)"
+      - "(asteroid OR meteor OR fireball OR \"solar storm\" OR aurora OR comet) (Earth OR seen OR warning OR record)"
+    BIG:
+      - "(\"mass casualty\" OR \"dozens killed\" OR \"hundreds killed\" OR \"death toll rises\" OR \"death toll climbs\")"
+      - "(\"caught on camera\" OR \"video shows\" OR \"dramatic video\") (crash OR collapse OR explosion OR fire OR flood OR tornado)"
+  watch_channels:
+    - {id: UClV6fKPzI4wUrp-XTNrR-FQ, name: "American Weather System"}
+    - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "First Report News"}
+    - {id: UCT_yBgKSiwb3WP4ACPnF5nA, name: "What's Going on With Shipping?"}

@@ -453,11 +453,11 @@ def handle_item(it, c, day):
     if s.get("checked_old") and not hot_key: young = False  # an old event dressed as news goes to the morning only
     if fresh_brk and young and not recently and confirmed:
         kind = "update" if hot_key else "us" if s["us"] else "world"
-        if tg(alert_text(it, c, kind), preview=True):
+        if CFG.get("boat_alerts", True) and tg(alert_text(it, c, kind), preview=True):  # off since 2026-12-14 (world only)
             s["alerted"] = iso(NOW)
             day["alerts"].append({"title": it["title"], "link": it["link"], "story": c["story_key"],
                                   "topic": c.get("topic"), "time": iso(NOW)})
-    elif recently and not s["big_sent"] and len(s["sources"]) >= CFG["alert"]["big_sources"]:
+    elif CFG.get("boat_alerts", True) and recently and not s["big_sent"] and len(s["sources"]) >= CFG["alert"]["big_sources"]:
         if tg(f'{LABEL} · {e(s["topic"])}\n🔥🔥 BIG — now {len(s["sources"])} sources · <a href="{e(s["link"])}">open</a>'):
             s["big_sent"] = True
     stories[c["story_key"]] = s
@@ -664,7 +664,7 @@ def run_morning(send=True, force=False):
                      + (", ".join(e(v.get("outlet")) for v in src) or "none yet"))
     text = "\n".join(L)
     if send:
-        if tg(text): day["morning_sent"] = True   # not delivered -> the next 10-minute run tries again
+        if not CFG.get("boat_morning", True) or tg(text): day["morning_sent"] = True  # boat_morning off = never sent   # not delivered -> the next 10-minute run tries again
     else:
         print(text)
     save_daily(day)
@@ -706,9 +706,268 @@ def run_test():
         print(f"| {t} | {'YES' if w else 'no'} ({wr}){' +' + layer if layer else ''} | {'Y' if us else ''} | {'Y' if br else ''} | {sc} | {route} |")
     json.dump(rows, open(ROOT / ".test_rows.json", "w"), ensure_ascii=False)
 
+# ---------- WORLD: only the biggest breaking news on the planet (operator 2026-12-14) ----------
+W = CFG.get("world") or {}
+WSTOP = set("""the and for with from that this after into over about their were been will says said amid more than
+have has had its are was not but who what when where why how new news video watch live update updates latest breaking
+report reports year years day days week weeks today tonight just could would after before near home homes people
+officials police least first one two three four five dozens hundreds thousands least killed dead injured death toll
+says amp via""".split())
+
+def wtoks(t):
+    out = set()
+    for w in re.findall(r"[a-z0-9]{3,}", str(t or "").lower()):
+        if w in WSTOP: continue
+        if len(w) > 4 and w.endswith("s") and not w.endswith("ss"): w = w[:-1]
+        out.add(w)
+    return out
+
+def world_fetch(all_q=False):
+    """Every niche search + Google's top-story pages + USGS. One item per headline, with every outlet that ran it."""
+    allq = [(niche, q) for niche, qs in (W.get("queries") or {}).items() for q in qs]
+    half = load("world_half.json", {}).get("n", 0) % 2  # each run asks half the searches: every search once an hour
+    save("world_half.json", {"n": half + 1})
+    srcs = [(niche, None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq) if all_q or n % 2 == half]
+    srcs += [(None, name, url) for name, url in (W.get("top_feeds") or {}).items()]
+    by_id, g_blocked = {}, False
+    for niche, name, url in srcs:
+        if g_blocked and "news.google" in url: continue
+        try:
+            r = requests.get(url, headers=UA, timeout=25)
+            if r.status_code != 200:
+                print("world feed fail", r.status_code, url[:90])
+                if r.status_code in (429, 503) and "news.google" in url: g_blocked = True
+                continue
+            f = feedparser.parse(r.content)
+        except Exception as ex:
+            print("world feed fail", url[:90], ex); continue
+        if "news.google" in url: time.sleep(1.2)
+        for en in f.entries:
+            title = (en.get("title") or "").strip()
+            src = name if name in ("USGS",) else (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
+            if src and title.endswith(" - " + src): title = title[: -len(src) - 3]
+            t = en.get("published_parsed") or en.get("updated_parsed")
+            try: pub = min(datetime(*t[:6], tzinfo=timezone.utc), NOW) if t else NOW
+            except (TypeError, ValueError): pub = NOW
+            if not title or not en.get("link") or NOW - pub > timedelta(hours=36): continue
+            i = hid(title)
+            it = by_id.setdefault(i, {"id": i, "title": title, "link": en.get("link"), "published": iso(pub),
+                                      "outlets": [], "niches": [], "auth": name == "USGS"})
+            if src and src not in it["outlets"]: it["outlets"].append(src)
+            if niche and niche not in it["niches"]: it["niches"].append(niche)
+            if iso(pub) < it["published"]: it["published"] = iso(pub)
+    print(f"world: {len(by_id)} headlines" + (" (Google slowed us down)" if g_blocked else ""))
+    return list(by_id.values())
+
+# common incident words: they describe many events at once, so they never link two headlines on their own
+WLINKSTOP = set("""crash crashe crashed fire fires blast explosion storm storms flood flooding flood snow wind winds
+tornado plane jet flight helicopter ship boat train truck bus car vehicle vehicles multi multiple road highway
+interstate emergency warning rescue rescued missing collapse earthquake quake magnitude rain power outage weather
+dies died kill kills family man woman driver pilot passenger passengers crew county city state north south east west
+national service coast guard officials authority""".split())
+
+def world_cluster(items):
+    """Group headlines about the same event: 2+ shared rare words and enough overlap. Union-find over a word index."""
+    toks = [wtoks(it["title"]) for it in items]
+    df = {}
+    for ts in toks:
+        for w in ts: df[w] = df.get(w, 0) + 1
+    limit = max(8, len(items) // 40)  # words in more headlines than this ("storm", "crash") cannot link alone
+    idx = {}
+    for n, ts in enumerate(toks):
+        for w in ts:
+            if df[w] <= limit and w not in WLINKSTOP: idx.setdefault(w, []).append(n)
+    par = list(range(len(items)))
+    def root(a):
+        while par[a] != a: par[a] = par[par[a]]; a = par[a]
+        return a
+    for n, ts in enumerate(toks):
+        cnt = {}
+        for w in ts:
+            for m in idx.get(w, ()):
+                if m > n: cnt[m] = cnt.get(m, 0) + 1
+        for m, c in cnt.items():
+            if c >= 2 and c / max(1, len(ts | toks[m])) >= 0.25: par[root(m)] = root(n)
+    groups = {}
+    for n, it in enumerate(items): groups.setdefault(root(n), []).append(it)
+    out = []
+    for g in groups.values():
+        outlets = sorted({o for it in g for o in it["outlets"]})
+        g.sort(key=lambda it: -len(it["outlets"]))
+        heads = list(dict.fromkeys(it["title"] for it in g))[:6]
+        out.append({"cid": hid(heads[0]), "outlets": outlets, "n": len(outlets), "headlines": heads,
+                    "link": g[0]["link"], "title": g[0]["title"], "first": min(it["published"] for it in g),
+                    "niches": sorted({x for it in g for x in it["niches"]}), "auth": any(it["auth"] for it in g)})
+    out.sort(key=lambda c: -c["n"])
+    return out
+
+def world_competitors():
+    """Titles the competitors posted in the last 48 h (free RSS): what they jumped on is the bar."""
+    rows = []
+    for ch in W.get("watch_channels") or []:
+        try:
+            f = feedparser.parse(requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['id']}",
+                                              headers=UA, timeout=25).content)
+        except Exception as ex:
+            print("competitor feed fail", ch["name"], ex); continue
+        for x in f.entries[:15]:
+            t = x.get("published_parsed")
+            if t and NOW - datetime(*t[:6], tzinfo=timezone.utc) < timedelta(hours=48):
+                rows.append(f'{ch["name"]}: {x.get("title", "")}')
+    return rows
+
+WORLD = """You are the news desk for a network of US YouTube channels that rebuild REAL EVENTS (accidents, disasters,
+extreme weather, engineering failures, transport incidents, space events) the day they happen. Today is {today}.
+The operator wants ONLY the biggest breaking events on the planet: about 10 a day. Missing a giant story is the worst
+failure; sending small local news is the second worst.
+
+Each GROUP below is headlines our searches clustered together, with how many distinct news outlets ran them in the
+last 36 hours ("outlets") and when the first one appeared. One group can hold two events, or one event can be split
+over several groups: judge by meaning.
+
+For every group return one JSON object:
+- "cid": same cid as given
+- "key": stable short kebab-case name of the EVENT. Groups about the same event MUST share one key. Reuse a key from
+  KNOWN EVENTS only when it is truly the same event (same place, same incident).
+- "event": true only for a real physical event: crash, collision, sinking, derailment, explosion, fire, collapse,
+  earthquake, eruption, tsunami, storm, tornado, flood, wildfire, blizzard, heat record, outage, spill, rocket or
+  spacecraft event, rescue, emergency landing, a major official crash report (NTSB etc.). FALSE for politics,
+  elections, economy, markets, business deals, sports, celebrities, entertainment, health policy, opinion, and
+  ordinary crime (shootings, murders, trials).
+- "war_related": true if tied in any way to a war or armed conflict (strikes, attacks, drones, missiles, sabotage
+  blamed on a party to a war). A military TRAINING accident or an air-show crash is not war.
+- "fresh": true if the event itself happened in the last 48 hours (or a big new development did: death toll jump,
+  report released). False for anniversaries, look-backs, old events re-reported.
+- "size": 0-10, how big this is for a world audience RIGHT NOW. Calibration from what competitor channels jumped on
+  (views on small channels):
+    10 = the planet is watching: deadly M7+ quake, major hurricane landfall, airliner crash with many dead, huge
+         industrial explosion in a city, a big bridge or dam collapse.
+     9 = e.g. "Nevada tunnel fire: fuel and propane trucks burn, I-80 shut" (1.6M views); "Serbia explosives factory
+         blast: 11 dead, 1,770 injured"; "China earthquake: 61 dead, dozens trapped".
+     8 = e.g. "United flight emergency over the Pacific"; "Maldives hit by first cyclone landfall since 1878";
+         a deadly derailment; a rocket explosion; a ferry sinking with many missing.
+     7 = e.g. "Washington windstorm: 62 mph gusts, 102,000 without power"; a tornado through a town; a deadly
+         pileup on an interstate; a state of emergency.
+   4-6 = regional news: local hail, one road closed, a small plane crash with 1-2 dead, a forecast.
+   0-3 = minor or local; anything that is not an event.
+  Size goes up with: deaths and injured, how many people affected, famous place or object, dramatic video exists,
+  a clear "how did this happen", US link (the audience is in the US), and a competitor already posted it.
+- "competitor": true if a title in COMPETITORS POSTED is about this same event
+- "niche": one of FLIGHT, BOAT, RAIL, ROAD, ENG (bridges, tunnels, dams, buildings, plants, mines, grid), WEATHER,
+  DISASTER (quake, volcano, tsunami, wildfire, landslide), SPACE, OTHER
+- "topic": 2-6 plain words naming the event, e.g. "Carlin tunnel fire, Nevada"
+- "one_line": one plain sentence with the key numbers (dead, injured, affected, magnitude, speed) and the place.
+  Only facts present in the headlines; never invent numbers.
+
+KNOWN EVENTS (key: topic):
+{known}
+
+COMPETITORS POSTED (last 48 h):
+{comp}
+
+GROUPS:
+{groups}
+
+Return only a JSON array."""
+
+NICHE_ICON = {"FLIGHT": "✈️", "BOAT": "⚓", "RAIL": "🚆", "ROAD": "🚗", "ENG": "🏗", "WEATHER": "🌪",
+              "DISASTER": "🌋", "SPACE": "🚀", "OTHER": "📰"}
+
+def world_text(s, n_today):
+    lines = [f'{W.get("label", "🌍 WORLD")} #{n_today} today · {NICHE_ICON.get(s["niche"], "📰")} {e(s["niche"])} · size {s["size"]}/10',
+             f'<b>{e(s.get("topic") or s["title"])}</b>']
+    if s.get("one_line"): lines.append(e(s["one_line"]))
+    lines.append(f'<a href="{e(s["link"])}">{e(s["title"])}</a>')
+    extra = " · a competitor already posted it" if s.get("competitor") else ""
+    lines.append(f'{len(s["outlets"])} outlets · first report {ago(parse(s["first"]))}{extra}')
+    return "\n".join(lines)
+
+def run_world(send=True, force=False):
+    day = daily()
+    last = load("world_last.json", {}).get("at")
+    if not force and last and NOW - parse(last) < timedelta(minutes=W.get("every_minutes", 30) - 2):
+        return
+    save("world_last.json", {"at": iso(NOW)})
+    clusters = world_cluster(world_fetch())
+    stories = load("world_stories.json", {})
+    sent_keys = {k_ for k_, s in stories.items() if s.get("sent")}
+    # what goes to the AI: the biggest groups, authoritative quake reports, nothing war-worded, nothing already sent
+    pick = [c for c in clusters if (c["n"] >= 3 or c["auth"]) and not CONFLICT.search(" ".join(c["headlines"]))]
+    pick = pick[: W.get("max_clusters", 70)]
+    if not pick: print("world: nothing big"); return
+    known = sorted(stories.items(), key=lambda x: x[1].get("last_seen", ""), reverse=True)[:120]
+    known_txt = "\n".join(f'{k_}: {s.get("topic")}' + (" (already sent)" if s.get("sent") else "") for k_, s in known) or "(none)"
+    comp = world_competitors()
+    groups = "\n".join(json.dumps({"cid": c["cid"], "outlets": c["n"], "first_report": ago(parse(c["first"])),
+                                   "search_niche": c["niches"], "headlines": c["headlines"]}, ensure_ascii=False)
+                       for c in pick)
+    try:
+        res = gemini(WORLD.format(today=local_today(), known=known_txt, comp="\n".join(comp) or "(none)", groups=groups), day)
+    except AIError as ex:
+        print("world AI failed:", ex); save_daily(day); return
+    by_cid = {c["cid"]: c for c in pick}
+    merged = {}
+    for r in res if isinstance(res, list) else []:
+        if not isinstance(r, dict) or r.get("cid") not in by_cid: continue
+        c = by_cid[r["cid"]]
+        key = slug(r.get("key") or "") or c["cid"]
+        try: size = max(0, min(10, int(float(r.get("size") or 0))))
+        except (TypeError, ValueError): size = 0
+        m = merged.setdefault(key, {"outlets": set(), "size": 0, "first": c["first"], "event": False, "war": False,
+                                    "fresh": False, "competitor": False, "best": c, "r": r})
+        m["outlets"] |= set(c["outlets"])
+        m["first"] = min(m["first"], c["first"])
+        m["event"] |= r.get("event") is True
+        m["war"] |= r.get("war_related") is not False
+        m["fresh"] |= r.get("fresh") is True
+        m["competitor"] |= r.get("competitor") is True
+        if size > m["size"] or c["n"] > m["best"]["n"] and size == m["size"]:
+            m["size"], m["best"], m["r"] = size, c, r
+    for key, m in merged.items():
+        s = stories.setdefault(key, {"first_seen": iso(NOW), "outlets": [], "sent": None})
+        r, c = m["r"], m["best"]
+        s.update(topic=str(r.get("topic") or s.get("topic") or key)[:120], last_seen=iso(NOW),
+                 one_line=str(r.get("one_line") or "")[:300], niche=str(r.get("niche") or "OTHER").upper()[:10],
+                 title=c["title"], link=c["link"], competitor=m["competitor"] or s.get("competitor", False),
+                 event=m["event"], war=m["war"], fresh=m["fresh"], first=min(s.get("first", m["first"]), m["first"]))
+        s["size"] = max(s.get("size", 0), m["size"])
+        s["outlets"] = sorted(set(s["outlets"]) | m["outlets"])[:200]
+    # send: biggest first, each event once, about 10 a day
+    sent_today = day.setdefault("world_sent", [])
+    ready = []
+    for key, s in stories.items():
+        if s.get("sent") or key in sent_keys or s.get("war") or not s.get("event") or not s.get("fresh"): continue
+        if CONFLICT.search(" ".join([s.get("title", ""), s.get("topic", ""), s.get("one_line", "")])): continue
+        huge = s["size"] >= 9 or s.get("competitor")
+        need = W.get("min_outlets_huge", 4) if huge else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
+        if s["size"] >= W.get("min_size", 7) and len(s["outlets"]) >= need:
+            ready.append((key, s))
+    ready.sort(key=lambda x: (-x[1]["size"], -len(x[1]["outlets"])))
+    for key, s in ready:
+        cap = W.get("daily_max_huge", 13) if s["size"] >= 9 else W.get("daily_max", 10)
+        if len(sent_today) >= cap: continue
+        text = world_text(s, len(sent_today) + 1)
+        if not send:
+            print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
+        if tg(text, preview=True):
+            s["sent"] = iso(NOW); sent_today.append(key)
+    print(f"world: {len(pick)} groups judged, {len(merged)} events, {len(ready)} big enough, sent today {len(sent_today)}")
+    if send:
+        save("world_stories.json", {k_: s for k_, s in stories.items() if NOW - parse(s["last_seen"]) < timedelta(days=5)})
+        save_daily(day)
+    else:
+        for key, s in sorted(stories.items(), key=lambda x: (-x[1].get("size", 0), -len(x[1]["outlets"])))[:25]:
+            print(f'{s.get("size",0):>2} {len(s["outlets"]):>3} ev={int(bool(s.get("event")))} war={int(bool(s.get("war")))} '
+                  f'fresh={int(bool(s.get("fresh")))} comp={int(bool(s.get("competitor")))} {s.get("niche"):8} {s.get("topic")}')
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
-    if mode == "alerts": run_alerts()
+    if mode == "alerts":
+        run_alerts()
+        try: run_world()
+        except Exception as ex:
+            import traceback; traceback.print_exc(); print("world failed:", repr(ex))
+    elif mode == "world": run_world(send="--send" in sys.argv, force=True)
     elif mode == "morning":
         loc = NOW.astimezone(TZ)
         hh, mm = map(int, CFG["morning_time"].split(":"))

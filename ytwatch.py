@@ -249,7 +249,7 @@ def apply_story(m, r, vid, stories, hot, day):
     big = r["ratio"] >= W.get("alert_ratio", 5) and r["views"] >= W.get("alert_views", 100000) and r["hours"] <= 72
     sent_today = sum(1 for a in day["alerts"] if a.get("yt"))
     recently = s["alerted"] and NOW - parse(s["alerted"]) < timedelta(days=3)
-    if big and not recently and m.get("kind") != "evergreen" and sent_today < W.get("max_alerts_per_day", 2):
+    if R.CFG.get("viral_alerts", True) and big and not recently and m.get("kind") != "evergreen" and sent_today < W.get("max_alerts_per_day", 2):
         ok = R.tg(f'{R.LABEL} · {e(s["topic"])}\n📺 VIRAL ON YOUTUBE\n<b><a href="https://youtu.be/{vid}">{e(r["title"])}</a></b>\n'
              f'{e(m.get("one_line"))}\n{k(r["views"])} views in {r["hours"]}h · {e(r["channel"])} · ×{r["ratio"]:.0f} their normal',
              preview=True)
