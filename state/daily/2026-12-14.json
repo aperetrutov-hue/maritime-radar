@@ -1,5 +1,5 @@
 {
- "ai_calls": 240,
+ "ai_calls": 241,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -2037,6 +2037,41 @@
    "story": "star-princess-cruise-review",
    "title": "Star Princess Cruise Ship Review: What A Week Onboard Is Really Like",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-southeast-flood-watch",
+   "title": "Flood watch for over 15 million people in Florida, Southeast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "orca-activity-tracking-after-dark",
+   "title": "Tracking orca activity after dark",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "spencer-residential-structure-fire",
+   "title": "Spencer firefighters rescue occupant from residential structure fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pa-turnpike-tractor-trailer-crash",
+   "title": "Early morning tractor-trailer crash closes PA Turnpike",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "wild-horses-in-the-snow",
+   "title": "Wild horses in the snow",
+   "us": false
   }
  ],
  "morning_sent": true,

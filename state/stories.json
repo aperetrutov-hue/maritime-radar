@@ -821,34 +821,6 @@
   "topic": "AMADEUS Douro 2028 itinerary",
   "us": false
  },
- "amazon-driver-package-theft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -49,
-  "first_seen": "2026-12-07T21:50:44+00:00",
-  "headlines": [
-   "Amazon driver arrested for stealing over 1,300 packages worth over $35k"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T21:50:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1V4SEdrRFliXzV5U1BSTmsxd01DeXZMRm40Q3N4N2JvVVNQOXFmbnB2dTM0TlNHeU9fX1Q0STNnRVBFSFZ6YUUzbWlvTnlJTi1vakNVYllBcXFFU0JlRzN3Zjl6Z3B1eFJNZTh3MC1Cd3MyZW5vU0k5eFFBYThGTjFNdzhnMHVoQ0NicWoxZVNSci1kMk44cmF2YXFGZ0dLSkllWWZTNGh6VjlDc3dZMlp1d2JpZEw4eVpQcFRma0Q5MW85TGEyVWZHTV9PZXcyNkE?oc=5",
-   "published": "2026-12-06T22:34:30+00:00",
-   "title": "Amazon driver arrested for stealing over 1,300 packages worth over $35k"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1V4SEdrRFliXzV5U1BSTmsxd01DeXZMRm40Q3N4N2JvVVNQOXFmbnB2dTM0TlNHeU9fX1Q0STNnRVBFSFZ6YUUzbWlvTnlJTi1vakNVYllBcXFFU0JlRzN3Zjl6Z3B1eFJNZTh3MC1Cd3MyZW5vU0k5eFFBYThGTjFNdzhnMHVoQ0NicWoxZVNSci1kMk44cmF2YXFGZ0dLSkllWWZTNGh6VjlDc3dZMlp1d2JpZEw4eVpQcFRma0Q5MW85TGEyVWZHTV9PZXcyNkE?oc=5",
-  "names": [],
-  "one_line": "An Amazon driver was arrested for allegedly stealing over 1,300 packages valued at more than $35,000.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Amazon driver arrested for stealing over 1,300 packages worth over $35k",
-  "topic": "Amazon driver package theft arrest",
-  "us": true
- },
  "ambassador-cruise-line-heathrow-flights": {
   "alerted": null,
   "big_sent": false,
@@ -8248,48 +8220,6 @@
   "topic": "Containership stabilized off Kenya",
   "us": false
  },
- "contra-costa-tanker-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T21:50:44+00:00",
-  "brk_score": 15,
-  "eff": -44,
-  "first_seen": "2026-12-07T21:50:44+00:00",
-  "headlines": [
-   "1 dead after tanker truck, car crash in eastern Contra Costa Co."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T21:50:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuQk16WlJOREJmSWhoSDVrTk1ZYWlvV0NjQ181U2RScWlDREZ4VlVMcXFIa2hKN3Z4Yk5JU3haYWxPeVRHcm5oNnN5VVNLWjZ6cXc?oc=5",
-   "published": "2026-12-07T21:18:11+00:00",
-   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuQk16WlJOREJmSWhoSDVrTk1ZYWlvV0NjQ181U2RScWlDREZ4VlVMcXFIa2hKN3Z4Yk5JU3haYWxPeVRHcm5oNnN5VVNLWjZ6cXc?oc=5",
-  "names": [],
-  "one_line": "One person died following a crash involving a tanker truck and a car in eastern Contra Costa County.",
-  "recent": [
-   {
-    "published": "2026-12-07T21:18:11+00:00",
-    "source": "ABC7 Bay Area",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T21:26:41+00:00",
-    "source": "cedarnews.net",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "ABC7 Bay Area",
-   "cedarnews.net"
-  ],
-  "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.",
-  "topic": "Tanker truck car crash Contra Costa",
-  "us": true
- },
  "contra-costa-tanker-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -12593,6 +12523,39 @@
   ],
   "title": "Teen Experiencing Seizure Rescued From Disabled Boat On Florida River",
   "topic": "Teen rescued from disabled boat",
+  "us": true
+ },
+ "florida-southeast-flood-watch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T21:57:34+00:00",
+  "headlines": [
+   "Flood watch for over 15 million people in Florida, Southeast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:57:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUlCZVpXR1NmR3ZDZWs2MmEwX1NJXzZQTmhYOVZoTjJQZ19LWW5rWC15bzlybmxBVHJsd05LX0hBRWZVdkVhU0FoZEF5UTBialhHWVpYdWo2Ni1wMUliU2g5V3FTV2tsR0RyVXRJcWpwX3dSZi1mTm02TkJ6RjVYdEZaRFl2VWduMHpDNFFRTzNuNDIyYWlWYkVxQ2k?oc=5",
+   "published": "2026-12-14T11:57:59+00:00",
+   "title": "Flood watch for over 15 million people in Florida, Southeast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUlCZVpXR1NmR3ZDZWs2MmEwX1NJXzZQTmhYOVZoTjJQZ19LWW5rWC15bzlybmxBVHJsd05LX0hBRWZVdkVhU0FoZEF5UTBialhHWVpYdWo2Ni1wMUliU2g5V3FTV2tsR0RyVXRJcWpwX3dSZi1mTm02TkJ6RjVYdEZaRFl2VWduMHpDNFFRTzNuNDIyYWlWYkVxQ2k?oc=5",
+  "names": [],
+  "one_line": "A flood watch has been issued for over 15 million people across Florida and the Southeast.",
+  "recent": [
+   {
+    "published": "2026-12-14T11:57:59+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Flood watch for over 15 million people in Florida, Southeast",
+  "topic": "Florida flood watch",
   "us": true
  },
  "fogo-island-power-outage-storm": {
@@ -25977,6 +25940,39 @@
   "topic": "Tanker truck road crash",
   "us": false
  },
+ "orca-activity-tracking-after-dark": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T21:57:34+00:00",
+  "headlines": [
+   "Tracking orca activity after dark"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:57:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEtNUVlnLTJMWWZCQlI1SUFDSFdwVjViVDZqN2c1RzJ3bk9VVmZtdzBkcjNVMy1aVHR1NmJKbTJsYk81UE1MdHZEUzFoU011Q3Q4M0pRSzZHQ0g2eWNHdXBXLVBWcFdBRTBVSk5TZDlLNlFzcWNYeF94U0hLWnNFY0JZMXJGR1E5NTBEc2l4T2Q?oc=5",
+   "published": "2026-12-14T13:47:54+00:00",
+   "title": "Tracking orca activity after dark"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEtNUVlnLTJMWWZCQlI1SUFDSFdwVjViVDZqN2c1RzJ3bk9VVmZtdzBkcjNVMy1aVHR1NmJKbTJsYk81UE1MdHZEUzFoU011Q3Q4M0pRSzZHQ0g2eWNHdXBXLVBWcFdBRTBVSk5TZDlLNlFzcWNYeF94U0hLWnNFY0JZMXJGR1E5NTBEc2l4T2Q?oc=5",
+  "names": [],
+  "one_line": "Researchers and observers are tracking orca whale activity occurring after dark.",
+  "recent": [
+   {
+    "published": "2026-12-14T13:47:54+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Tracking orca activity after dark",
+  "topic": "Tracking orca activity",
+  "us": false
+ },
  "orca-ai-gps-spoofing-report": {
   "alerted": null,
   "big_sent": false,
@@ -26428,6 +26424,41 @@
   ],
   "title": "Child in unstable condition after injuries from Oxnard car crash",
   "topic": "Oxnard car crash child injured",
+  "us": true
+ },
+ "pa-turnpike-tractor-trailer-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T21:57:34+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-14T21:57:34+00:00",
+  "headlines": [
+   "Early morning tractor-trailer crash closes PA Turnpike"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:57:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUpkUEdyZWJreXpmYXpOT0F5NFZpekM5X0JMeW9ObkdEUnBHQlhtWUNVd01OYlVVYTZHOGU5SEhPM3J4R1dvSEhCYkcxdUJaTFdPMFJuM1JnaFdmZGFuRTRTM2FpT1hrTFZNVEZGR25sZENzOGNxc2xLakNpVlc3WE02VW1XQlFiVUVNR2RieVBnNlE0dWU4R0FRMkJ4RUxESG9KNl9FakxBU2tyZndudU14RQ?oc=5",
+   "published": "2026-12-14T12:35:22+00:00",
+   "title": "Early morning tractor-trailer crash closes PA Turnpike"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUpkUEdyZWJreXpmYXpOT0F5NFZpekM5X0JMeW9ObkdEUnBHQlhtWUNVd01OYlVVYTZHOGU5SEhPM3J4R1dvSEhCYkcxdUJaTFdPMFJuM1JnaFdmZGFuRTRTM2FpT1hrTFZNVEZGR25sZENzOGNxc2xLakNpVlc3WE02VW1XQlFiVUVNR2RieVBnNlE0dWU4R0FRMkJ4RUxESG9KNl9FakxBU2tyZndudU14RQ?oc=5",
+  "names": [],
+  "one_line": "An early morning tractor-trailer crash has closed a section of the Pennsylvania Turnpike.",
+  "recent": [
+   {
+    "published": "2026-12-14T12:35:22+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Early morning tractor-trailer crash closes PA Turnpike",
+  "topic": "PA Turnpike tractor-trailer crash",
   "us": true
  },
  "paddlewheeler-debbie-reynolds-auction": {
@@ -32321,6 +32352,41 @@
   "title": "Spanish Police Arrest Top Union Leader in Valencia Drug-Smuggling Case",
   "topic": "Valencia port drug-smuggling arrests",
   "us": false
+ },
+ "spencer-residential-structure-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T21:57:34+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-14T21:57:34+00:00",
+  "headlines": [
+   "Spencer firefighters rescue occupant from residential structure fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:57:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW5aejhuRTU4NEJHT2Rod3NqNDJxUEV6TTdvdktkQW5NNVB0TmVNNlhJUjVicEF0akRmRFF2YlNqdnpiOXBwS3EyNHB5eFBXVmxMRWlISWVOZHpQNXFJaW1ma1BZQ0IyTHNwcHA5RTh1OFpKbXpxXzdsWTU2QWtmMFJvUkpSaEJIRnNZcG16c3Z2LXItVVZfNjdBN19UUGNzWEZpQXN0VUFQYi1TSEtv?oc=5",
+   "published": "2026-12-14T21:48:02+00:00",
+   "title": "Spencer firefighters rescue occupant from residential structure fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW5aejhuRTU4NEJHT2Rod3NqNDJxUEV6TTdvdktkQW5NNVB0TmVNNlhJUjVicEF0akRmRFF2YlNqdnpiOXBwS3EyNHB5eFBXVmxMRWlISWVOZHpQNXFJaW1ma1BZQ0IyTHNwcHA5RTh1OFpKbXpxXzdsWTU2QWtmMFJvUkpSaEJIRnNZcG16c3Z2LXItVVZfNjdBN19UUGNzWEZpQXN0VUFQYi1TSEtv?oc=5",
+  "names": [],
+  "one_line": "Spencer firefighters successfully rescued an occupant from a burning residential structure.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:48:02+00:00",
+    "source": "Salisbury Post",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Salisbury Post"
+  ],
+  "title": "Spencer firefighters rescue occupant from residential structure fire",
+  "topic": "Spencer structure fire",
+  "us": true
  },
  "spirit-ii-red-sea-sale": {
   "alerted": null,
@@ -38836,6 +38902,39 @@
   "title": "Man killed, woman hospitalized in two-vehicle crash on Whitfield Chapel Road",
   "topic": "Whitfield Chapel Road fatal crash",
   "us": true
+ },
+ "wild-horses-in-the-snow": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T21:57:34+00:00",
+  "headlines": [
+   "Wild horses in the snow"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T21:57:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1JPZlBCaDBKcHBBcDIzTUtoc1RLNVpXTTkwY3FYOUxWVUl2Z1poQmF2Nnl4OXVtZE9pQkw0UVExN1BGSW1kdzVZUWVlbDNuWG1CdHpMakFMR2IxYVFXcnpOQzhOUmYyMy1HejNWdzh3QWRxNXJuNkluT0ZhSVZqMi1tc2J5bFJHV25OZjNxUkJ2UQ?oc=5",
+   "published": "2026-12-14T10:11:17+00:00",
+   "title": "Wild horses in the snow"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1JPZlBCaDBKcHBBcDIzTUtoc1RLNVpXTTkwY3FYOUxWVUl2Z1poQmF2Nnl4OXVtZE9pQkw0UVExN1BGSW1kdzVZUWVlbDNuWG1CdHpMakFMR2IxYVFXcnpOQzhOUmYyMy1HejNWdzh3QWRxNXJuNkluT0ZhSVZqMi1tc2J5bFJHV25OZjNxUkJ2UQ?oc=5",
+  "names": [],
+  "one_line": "Wild horses are featured moving through snowy landscapes.",
+  "recent": [
+   {
+    "published": "2026-12-14T10:11:17+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Wild horses in the snow",
+  "topic": "Wild horses in snow",
+  "us": false
  },
  "wilmington-pedestrian-crash": {
   "alerted": null,
