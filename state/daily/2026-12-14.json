@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 148,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -255,6 +255,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Fresh tanker strike sparks fire in Strait of Hormuz"
   }
  ],
  "items": [
@@ -1433,6 +1438,62 @@
    "story": "famous-replica-attractions",
    "title": "Famous American Tourist Attractions That Are Actually Replicas",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "‘Magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i20-waskom-crash",
+   "title": "Crash closes inside westbound lane of Interstate 20 near Waskom",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "mableton-car-house-crash",
+   "title": "Car crashes into house, injuring Mableton family",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "kakinada-coast-guard-turtle-rescue",
+   "title": "Operation Olivia: Coast Guard rescues ridley turtle off Kakinada coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nepal-flood-survivors-rebuild",
+   "title": "Nepal flood survivors rebuild their lives, one stitch at a time",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-ship-latecomers-miss-departure",
+   "title": "Passengers aboard a cruise ship were left watching as two latecomers rushed back to the vessel in a cart, only to miss their departure. Despite waiting an extra 30 minutes for the pair, the ship eventually ran out of patience ...",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "vinalhaven-scallop-diver-missing",
+   "title": "Search for missing Vinalhaven scallop diver enters 3rd day",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -1452,7 +1513,8 @@
   "carlin-tunnel-fire-nevada",
   "escaped-tiger-captured-india",
   "kilauea-volcano-eruption",
-  "howe-police-department-resignation"
+  "howe-police-department-resignation",
+  "spacex-ussf-321-launch"
  ],
  "yt_searches": 0
 }
