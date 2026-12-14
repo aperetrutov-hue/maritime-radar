@@ -1,14 +1,14 @@
-# News board — Mon 14 Dec 23:38 Vilnius
+# News board — Tue 15 Dec 00:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **67** 🇺🇸 **Unvaccinated teen Ohio measles death** — An unvaccinated teenager dies from rare measles complications in Ohio, marking the state's first measles-associated death in decades amid a nationwide surge.
   - Angle: Unvaccinated teen in Ohio dies from measles complications in state's first death in decades · Show: medical charts · Next: health department briefing
-  - 85 outlets · first report 23 h ago · YT best: WKYC Channel 3 1K in 3.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkNYZWs0b3RYaFcxSWtBSm5CdHluUl9BU1RuTFFNbEtUbGNhVUk2Yl8zM2lnZ1FGLXZnVUxRazFWVGtQOG15MGJpU185UlpvclBiWWNMSjU1dTFWLWdFa3J4aWpHcUdsNm5MMUxQc2cyNGVnZVE1NEdvZzFSVG1wbVU0bHRpTXk0bzdEdHFYR0YxcG9uU1RiRENxMG9hOU5mVWx5VVgyQUY?oc=5)
-- **65** 🇺🇸 **Mystery illness medical analysis** — Medical experts discuss why a persistent mystery illness is continuing to spread and baffle doctors.
-  - Angle: Doctor Reveals Why That Puzzling 'Mystery Illness' Won't Go Away · Show: doctor interview graphics · Next: CDC health advisory
-  - 6 outlets · first report 20 h ago · YT best: Fox News Clips 197K in 8.6h · [news](https://youtu.be/7mbqtWycZ74)
+  - 85 outlets · first report 24 h ago · YT best: WKYC Channel 3 1K in 3.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkNYZWs0b3RYaFcxSWtBSm5CdHluUl9BU1RuTFFNbEtUbGNhVUk2Yl8zM2lnZ1FGLXZnVUxRazFWVGtQOG15MGJpU185UlpvclBiWWNMSjU1dTFWLWdFa3J4aWpHcUdsNm5MMUxQc2cyNGVnZVE1NEdvZzFSVG1wbVU0bHRpTXk0bzdEdHFYR0YxcG9uU1RiRENxMG9hOU5mVWx5VVgyQUY?oc=5)
+- **65** 🇺🇸 **Mystery illness medical analysis** — Doctors addressed public concern over a spreading 'mystery virus,' clarifying that many cases are likely RSV.
+  - Angle: Doctors explain what is behind the mystery virus sweeping the US and UK · Show: doctor interview · Next: Health agency advisory
+  - 6 outlets · first report 20 h ago · YT best: Fox News Clips 213K in 9.1h · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE52S1Y3X0F5eV95bDRyNUxoam9QRFR4QVdIZEdOQUN6LWltNGN1VTJ6QW5zM1ZoaXlmUG81UkFabGh5VmdhcWN2RGN5Q3E4SUh5MUhrZVhUa2FUM3dRanNCOVZSZVFDTkZULU96a25xaUc?oc=5)
 - **61** 🇺🇸 **Frozen biscuits Listeria recall for Wendy's and Waffle House** — Nearly 1.9 million cases of frozen biscuits served at major chains including Wendy's and Waffle House have been recalled over potential Listeria contamination.
   - Angle: Nearly 2 Million Cases Of Frozen Biscuits Served At Wendy's And Waffle House Recalled Over Listeria Fears · Show: frozen biscuit packages · Next: FDA food safety inspection update
   - 18 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFRoa1UtNzRvTTJIYUZVQXNENlEyQnJKYWRDYUgxR0thdTViZFItUk5hUWxVMl9nbS1oRzUybzhZc0ZEQ1Q3VEhGZFZNS3o5aVppamkybzM2RFo2c0FVMU5IaGwtLW42SHpVeVYyRVBOcnpFNFVZWkhzNTF2WVc0T3hqVjFaaElhb203M21kbkc4Y1o0LVoyUVYxQjJYWlVwRjFKRmxvSlF3bExWS3N6eVRTeFc?oc=5)
