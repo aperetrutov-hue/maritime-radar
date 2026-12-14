@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -115,6 +115,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims"
+  },
+  {
+   "conf": 90,
+   "reason": "Article explicitly mentions intensifying attacks against tanker traffic and global shipping disruptions tied to conflict zones.",
+   "title": "2026: The Year That Rewarded Oil and Gas Interests"
   }
  ],
  "items": [
@@ -557,6 +562,34 @@
    "score": 10,
    "story": "karnataka-goods-vehicle-collision",
    "title": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "eide-fish-farm-loss-farming-system",
+   "title": "Eide bets on redesigned farming system after loss of 435,000 fish",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Shoes from dead men on the Titanic and the Ghosts of the abyss",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gangda-29-lng-roro-maiden-voyage",
+   "title": "China's Changsha Gangda Logistics welcomes LNG-powered Ro-Ro to fleet",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "leyte-vessel-grounding-rescue",
+   "title": "345 passengers safely evacuated from grounded ferry In the Philippines",
    "us": false
   }
  ],
