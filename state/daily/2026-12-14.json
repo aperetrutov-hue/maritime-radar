@@ -1,5 +1,5 @@
 {
- "ai_calls": 149,
+ "ai_calls": 150,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1501,6 +1501,13 @@
    "story": "mississippi-river-tanker-allision",
    "title": "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "karachi-water-tanker-motorcycle-crash",
+   "title": "Water tanker collision claims motorcyclist’s life in Karachi",
+   "us": false
   }
  ],
  "morning_sent": true,
