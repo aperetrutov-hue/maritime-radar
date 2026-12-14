@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 54,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -135,6 +135,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Missile attack on ship off Oman coast leaves 3 Indian sailors injured, 2 missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ship Carrying Livestock From Somalia Catches Fire After Missile Attack Off Oman"
   }
  ],
  "items": [
@@ -640,6 +645,41 @@
    "score": 0,
    "story": "ostheim-titanic-revival-dance",
    "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "schottel-spj-s-auxiliary-thruster",
+   "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "containership-stabilized-kenya",
+   "title": "Container ship lists off Lamu, loses containers overboard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coal-cargo-vessel-sinks-mongla",
+   "title": "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "plane-crash-wreckage-bodies-spain",
+   "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain",
    "us": false
   }
  ],

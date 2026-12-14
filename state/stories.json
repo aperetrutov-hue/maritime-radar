@@ -7231,6 +7231,41 @@
   "topic": "Clearwater vehicle crash",
   "us": true
  },
+ "coal-cargo-vessel-sinks-mongla": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T09:41:45+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-14T09:41:45+00:00",
+  "headlines": [
+   "Coal-laden cargo vessel sinks in Poshur channel near Mongla port"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T09:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
+   "published": "2026-12-14T09:33:55+00:00",
+   "title": "Coal-laden cargo vessel sinks in Poshur channel near Mongla port"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVVnRkdZUWpCSW1RbzVJd0dVRXMwY3EtVVd3LWQzc08tNWtkcUNaaERkTkRzZkdlNmstSWhFcXQwcHlqTzhJZzVFTWozTFE2UWt1RmFIR2RobEJ2ci1CU3B0ZHh5TnVYVzJSdFVSaERUWFJFdTl6T1ZkNWJOS0xFVm50cHI3Y2F2ZHc?oc=5",
+  "names": [],
+  "one_line": "A coal-laden cargo vessel sinks in the Poshur channel near Mongla port.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:33:55+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Daily Times Of Bangladesh"
+  ],
+  "title": "Coal-laden cargo vessel sinks in Poshur channel near Mongla port",
+  "topic": "Coal cargo vessel sinks Mongla",
+  "us": false
+ },
  "coast-guard-cocaine-seizure-19000": {
   "alerted": "2026-12-11T17:54:13+00:00",
   "big_sent": true,
@@ -8205,35 +8240,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T06:08:54+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-14T09:41:45+00:00",
+  "brk_score": 55,
   "eff": 45,
   "first_seen": "2026-12-14T06:08:54+00:00",
   "headlines": [
-   "Containership stabilized after listing off Kenya"
+   "Containership stabilized after listing off Kenya",
+   "Container ship lists off Lamu, loses containers overboard"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T06:08:54+00:00",
+  "last_seen": "2026-12-14T09:41:45+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/containership-stabilized-after-listing-off-kenya/",
-   "published": "2026-12-14T06:08:08+00:00",
-   "title": "Containership stabilized after listing off Kenya"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1NXWlV3UHd5VnVJZU13UU9EU1JHVU40a1k1ZXI3ellfNHpoMmJlVGFqam45T0syMG1CeXp0S0pqYVl1SFd1TjZEc0R0cFlWc0dnY3E1bEdwN2xtYnNnQzhFRW9RYzNqM1Y2bFhDZVd6NVhFNjZQaWl0cVA3ZndyRTYzcHpMWjJENWdSODF3al85OEFQd2U1WWloLTdWLWFYampj?oc=5",
+   "published": "2026-12-14T09:29:13+00:00",
+   "title": "Container ship lists off Lamu, loses containers overboard"
   },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/containership-stabilized-after-listing-off-kenya/",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1NXWlV3UHd5VnVJZU13UU9EU1JHVU40a1k1ZXI3ellfNHpoMmJlVGFqam45T0syMG1CeXp0S0pqYVl1SFd1TjZEc0R0cFlWc0dnY3E1bEdwN2xtYnNnQzhFRW9RYzNqM1Y2bFhDZVd6NVhFNjZQaWl0cVA3ZndyRTYzcHpMWjJENWdSODF3al85OEFQd2U1WWloLTdWLWFYampj?oc=5",
   "names": [],
-  "one_line": "A containership was successfully stabilized after listing off the coast of Kenya.",
+  "one_line": "A container ship develops a severe list and loses containers overboard off the coast of Lamu.",
   "recent": [
    {
     "published": "2026-12-14T06:08:08+00:00",
     "source": "Insurance Marine News",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T09:29:13+00:00",
+    "source": "WorldCargo News",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 55,
   "sources": [
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "WorldCargo News"
   ],
-  "title": "Containership stabilized after listing off Kenya",
+  "title": "Container ship lists off Lamu, loses containers overboard",
   "topic": "Containership stabilized off Kenya",
   "us": false
  },
@@ -20502,32 +20544,39 @@
   "breaking": false,
   "first_seen": "2026-12-14T09:25:06+00:00",
   "headlines": [
-   "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres"
+   "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres",
+   "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T09:25:06+00:00",
+  "last_seen": "2026-12-14T09:41:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXN2X25UNWEteWF0alZSMktRcHpMQ1pZVWlVR1lDZG1kWHdlNDc0cXo0a3VwNDNfbkYtOTRPZzA5M0ZnODlyTFlIcnZOZk00Vzgza05BMURSYnFWMFpDSnBvaFk1MHA5UkpBeFJTOTNWQU9VSDBTMExwRC1iX1dEX0paVGJkY1FmRXZOX3VZb3dRMTc1LUxhbk5NTXJnSnZrNVd4elZIaw?oc=5",
-   "published": "2026-12-14T08:54:30+00:00",
-   "title": "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZEdW93Ql9EbnBJWXZYUnZqcUN5WFZTcnFCZ0NWVnVyXzUwQnhiTWdzMXBWNjdvYlAzb0xTbm1ieFVQdURJYVNIOFprdzAzUjREYXA0RzhNR1JXNW5LUjZMWlR6NTNaSVo3bG8yX2xBaVVreUczeFFHcVhSblBqdmQ3dkpIZnhFdUJGYmxKZWJPZVRhOExKaWdiNFpjcUhJYThzRm1xRHYxNVlSZXNR?oc=5",
+   "published": "2026-12-14T09:26:46+00:00",
+   "title": "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial"
   },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXN2X25UNWEteWF0alZSMktRcHpMQ1pZVWlVR1lDZG1kWHdlNDc0cXo0a3VwNDNfbkYtOTRPZzA5M0ZnODlyTFlIcnZOZk00Vzgza05BMURSYnFWMFpDSnBvaFk1MHA5UkpBeFJTOTNWQU9VSDBTMExwRC1iX1dEX0paVGJkY1FmRXZOX3VZb3dRMTc1LUxhbk5NTXJnSnZrNVd4elZIaw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZEdW93Ql9EbnBJWXZYUnZqcUN5WFZTcnFCZ0NWVnVyXzUwQnhiTWdzMXBWNjdvYlAzb0xTbm1ieFVQdURJYVNIOFprdzAzUjREYXA0RzhNR1JXNW5LUjZMWlR6NTNaSVo3bG8yX2xBaVVreUczeFFHcVhSblBqdmQ3dkpIZnhFdUJGYmxKZWJPZVRhOExKaWdiNFpjcUhJYThzRm1xRHYxNVlSZXNR?oc=5",
   "names": [
    "Matsya 6000"
   ],
-  "one_line": "India's deep-sea exploration submersible Matsya 6000 successfully completed uncrewed sea trials at a depth of 503 meters.",
+  "one_line": "India's Matsya 6000 submersible successfully completes a 503-metre deep-sea trial.",
   "recent": [
    {
     "published": "2026-12-14T08:54:30+00:00",
     "source": "News On AIR",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T09:26:46+00:00",
+    "source": "Indian Masterminds",
+    "trade": false
    }
   ],
-  "score": 35,
+  "score": 50,
   "sources": [
-   "News On AIR"
+   "News On AIR",
+   "Indian Masterminds"
   ],
-  "title": "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres",
+  "title": "India Enters A New Deep-Sea Era! Matsya 6000 Successfully Completes 503-Metre Trial",
   "topic": "Matsya 6000 submersible trials",
   "us": false
  },
@@ -27323,6 +27372,39 @@
   "topic": "Plane crash landing gear report",
   "us": true
  },
+ "plane-crash-wreckage-bodies-spain": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T09:41:45+00:00",
+  "headlines": [
+   "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T09:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dudGNKM2R6WF9XdVptREltMm1HTTRSbmpZZW8xM243NnV3ZGtvc0tMNmFYSGZFOWlEZkM1azM3YUZXYkJsLWxCUTBsdTI1MkV5YWtfOXlwOGFKVTljRWQ3VFZkUWZmMUpsdDFBYzVBLXZ1YzhqcnlzVmxtaTVMZ3pLZmlVVWNlN016STJSRzI?oc=5",
+   "published": "2026-12-14T09:39:40+00:00",
+   "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dudGNKM2R6WF9XdVptREltMm1HTTRSbmpZZW8xM243NnV3ZGtvc0tMNmFYSGZFOWlEZkM1azM3YUZXYkJsLWxCUTBsdTI1MkV5YWtfOXlwOGFKVTljRWQ3VFZkUWZmMUpsdDFBYzVBLXZ1YzhqcnlzVmxtaTVMZ3pLZmlVVWNlN016STJSRzI?oc=5",
+  "names": [],
+  "one_line": "Bodies of a reality TV star and family are found trapped inside plane wreckage off Spain.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:39:40+00:00",
+    "source": "The Irish Sun",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Irish Sun"
+  ],
+  "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain",
+  "topic": "Plane crash wreckage found off Spain",
+  "us": false
+ },
  "playa-blanca-cruise-stops": {
   "alerted": null,
   "big_sent": false,
@@ -29903,6 +29985,39 @@
   ],
   "title": "Scenic Eclipse Undergoes Repairs in Rio de Janeiro",
   "topic": "Scenic Eclipse Repairs in Rio",
+  "us": false
+ },
+ "schottel-spj-s-auxiliary-thruster": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T09:41:45+00:00",
+  "headlines": [
+   "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T09:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNDWHlOT2hkQ1BFa214SzZPRTR2WVJ3b0k0Rm5jZ09SRlRQQzU3ZzZ6NjlQOVhxczR6NnI2U09qMmZidVdWMXRTTXFKckFKZkQyTGZFUjZrMHpvYXRFNk4yYlR0VlFwNnVhdWNxQkFfSGlISW5lOUt3NjhPUWM3UHg2N3JJdXhERERWNV9wQkpGVVdNN0E?oc=5",
+   "published": "2026-12-14T09:32:30+00:00",
+   "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNDWHlOT2hkQ1BFa214SzZPRTR2WVJ3b0k0Rm5jZ09SRlRQQzU3ZzZ6NjlQOVhxczR6NnI2U09qMmZidVdWMXRTTXFKckFKZkQyTGZFUjZrMHpvYXRFNk4yYlR0VlFwNnVhdWNxQkFfSGlISW5lOUt3NjhPUWM3UHg2N3JJdXhERERWNV9wQkpGVVdNN0E?oc=5",
+  "names": [],
+  "one_line": "SCHOTTEL presents a compact auxiliary thruster designed for precise manoeuvring in underwater operations.",
+  "recent": [
+   {
+    "published": "2026-12-14T09:32:30+00:00",
+    "source": "Naval News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Naval News"
+  ],
+  "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
+  "topic": "Schottel auxiliary thruster tech",
   "us": false
  },
  "schp-tractor-trailer-school-bus-collision": {
