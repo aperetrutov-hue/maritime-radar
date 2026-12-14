@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 47,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -610,6 +610,20 @@
    "story": "iconsiam-pier-ferry-collision",
    "title": "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "Indigenous submersible Matsya 6000 completes uncrewed sea trials at 503 metres",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "giant-containership-grounding-netherlands",
+   "title": "Giant container ship refloated after running aground on sandbank",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -621,7 +635,11 @@
   "lee-majors-death",
   "deen-castronovo-death",
   "geminid-meteor-shower-2026",
-  "alabang-helicopter-crash"
+  "alabang-helicopter-crash",
+  "howe-police-department-resigns",
+  "shedeur-sanders-browns-record",
+  "houston-severe-storms-hail",
+  "derrick-henry-rushing-record"
  ],
  "yt_searches": 0
 }
