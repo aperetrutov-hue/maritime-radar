@@ -1,4 +1,4 @@
-# News board — Mon 14 Dec 16:51 Vilnius
+# News board — Mon 14 Dec 17:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,8 +6,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** **Amazon ancient bread discovery** — Scientists discovered that strange objects buried in the Amazon previously thought to be fungus are actually 750-year-old bread.
   - Angle: Scientists Discover Strange Amazon Objects Were Actually 750-Year-Old Bread · Show: Artifact photos · Next: Archaeological journal publication
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnY1TkdPUHByNVBFc1Y4N0dGclpZX0I2YUlFRzJ0cGVfRmUzZ3JRcTRCRldzUWRQRzBHVUd0SUN0R193b05VVnh4QnNJTzZjS1k0VXZaUGlWTmV1dFdiZU9qWGl0b05XenNmUGM2Qnc4MlJhVDItTGhjUzlZbXN1MVVHTGZ6VS04UW94ejZreUNjSGFSMFQtTzVyVTdrclk?oc=5)
-- **52** 📹 **Antarctica ice shelves warning** — Scientists issued warnings regarding the potential collapse of Antarctica's two largest ice shelves.
-  - Angle: Scientists Warn of Potential Collapse of Antarctica's Two Largest Ice Shelves · Show: satellite imagery of ice shelves · Next: Glaciology research findings publication
+- **52** 📹 **Antarctica ice shelves warning** — Scientists warn of the potential collapse of Antarctica's two largest ice shelves.
+  - Angle: Why Scientists Are Sounding the Alarm on Antarctica's Ice Shelves · Show: ice shelf photos · Next: research publication update
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWW1sZmdBb1Z1MjFRT3g2TGpNN3V0RU1GdVpEZlBCYWY0YzdjZGhjcmx1b0tabmd3RkV3c29tNTh2Vk96aEtzQjhfOUZYWkpQeFZGbXdmSUhQWS1MaFZGVEZMRVdERlU4bG9SMW1zOGxFbEJEY1JvdHJScVN3VFhIYUo2SkRrMXkwQkdOODF2aWFCSXJBV2g0MVE4QUEtY0p0OGtYaDZSX2ZsaDFhTGY0U2diM1JSUk4xOFNtc08zZFdsdlBz?oc=5)
 - **48** 📹 **3500 year old tomb in Luxor** — Egyptian archaeologists uncovered an intact 3,500-year-old tomb with complete funerary assemblage in Luxor.
   - Angle: 3,500-Year-Old Intact Governor's Tomb Discovered in Luxor · Show: ancient tomb and artifacts

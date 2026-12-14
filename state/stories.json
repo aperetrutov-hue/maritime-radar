@@ -1689,19 +1689,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T14:12:48+00:00",
+  "brk_at": "2026-12-14T15:20:41+00:00",
   "brk_score": 75,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard"
+   "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
+   "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise"
   ],
-  "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
+  "hot": "asuka-ii-generator-fire-drifts",
+  "last_seen": "2026-12-14T15:20:41+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r/?utm_source=rss&utm_medium=rss&utm_campaign=asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r",
-   "published": "2026-12-14T13:46:38+00:00",
-   "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWpJY0RFejA3OHFCYXBWZE1aR3J1U3ppWW1QRG8wdG01RWFfc1pFd3huOFJoNTVFZEg3MEtIQWJ1Qmd1c0JWcjdIelB1Umg1VjBzczJyMGNiRGdKYklOTEZxWnhKSlc1NWhuSzJ5eTNlS3FqMVFtSWpNb3EtQkM1QWJTT2k0X3c?oc=5",
+   "published": "2026-12-14T14:51:36+00:00",
+   "title": "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise"
   },
   "link": "https://www.marineinsight.com/asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r/?utm_source=rss&utm_medium=rss&utm_campaign=asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r",
   "names": [
@@ -1713,11 +1714,17 @@
     "published": "2026-12-14T13:46:38+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-14T14:51:36+00:00",
+    "source": "deeparrival.com",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "deeparrival.com"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
@@ -2255,42 +2262,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T18:23:39+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-14T15:20:41+00:00",
+  "brk_score": 20,
   "eff": 15,
   "first_seen": "2026-12-13T18:23:39+00:00",
   "headlines": [
    "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga",
-   "Four detained with 15 tonnes of battery scrap in Chattogram ​"
+   "Four detained with 15 tonnes of battery scrap in Chattogram ​",
+   "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held"
   ],
   "hot": null,
-  "last_seen": "2026-12-13T20:00:26+00:00",
+  "last_seen": "2026-12-14T15:20:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHVZRVFPNllRdjYzajdzTjI2OHM1RWRkMXNiYWozR3lLd2NSM0xqWUxnam5xMWNhWFpRbmIyY1F3b0lIenFxNTNicEVZelNZMlRyeE0zVjBqdldRMmY2RXpXMjJHdXpNSTN1dTFEZFpKMFhhbGlFSFo4cUpBaXpvcnR5SVpRd2RfRklIbUZjWHpsTWdna0ozZG15WEJlcTlFR0xxWHdYamVlYW8?oc=5",
-   "published": "2026-12-13T16:49:21+00:00",
-   "title": "Four detained with 15 tonnes of battery scrap in Chattogram ​"
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0V2JMRVpEQzBWdVpxM0ZWX1liNF9vaVFDczkwelBZOU9FZ0luTlZIY29XeWFyWlVGX1Z5alo2bWE3WlI5Uk9LYUNR?oc=5",
+   "published": "2026-12-14T13:57:25+00:00",
+   "title": "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHVZRVFPNllRdjYzajdzTjI2OHM1RWRkMXNiYWozR3lLd2NSM0xqWUxnam5xMWNhWFpRbmIyY1F3b0lIenFxNTNicEVZelNZMlRyeE0zVjBqdldRMmY2RXpXMjJHdXpNSTN1dTFEZFpKMFhhbGlFSFo4cUpBaXpvcnR5SVpRd2RfRklIbUZjWHpsTWdna0ozZG15WEJlcTlFR0xxWHdYamVlYW8?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0V2JMRVpEQzBWdVpxM0ZWX1liNF9vaVFDczkwelBZOU9FZ0luTlZIY29XeWFyWlVGX1Z5alo2bWE3WlI5Uk9LYUNR?oc=5",
   "names": [],
-  "one_line": "Four people were detained in Chattogram along with 15 tonnes of battery scrap.",
+  "one_line": "Authorities seized battery scrap worth 31.5 lakh taka and arrested four people in Patenga.",
   "recent": [
    {
-    "published": "2026-12-13T08:59:57+00:00",
-    "source": "Daily Times Of Bangladesh",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T16:49:21+00:00",
-    "source": "dailycountrytodaybd.com",
+    "published": "2026-12-14T13:57:25+00:00",
+    "source": "Daily Observer",
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "Daily Times Of Bangladesh",
-   "dailycountrytodaybd.com"
+   "dailycountrytodaybd.com",
+   "Daily Observer"
   ],
-  "title": "Four detained with 15 tonnes of battery scrap in Chattogram ​",
+  "title": "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held",
   "topic": "Coast Guard seizes battery scrap",
   "us": false
  },
@@ -12034,40 +12038,6 @@
   "topic": "Helicopter crash preliminary report",
   "us": true
  },
- "etermar-energia-floating-wind": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-07T14:42:03+00:00",
-  "headlines": [
-   "Etermar Energia completes Portuguese floating wind foundation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGFsVGxKcVpnMkFncDFmOFJMUjJldFlQN2RpRnRwclJ4ODlEUVptem44eUhxYVdydHRhRXdPQncwbTczb1VBY1V6VkhqclVYY21XbWFJclp5RHZ1dklNMkRPYWp5Q2M1SWIxbEl4Z2Jmdi0tMFpDZ2tsWDNTT2dxZTkzbFpxUHZUSGpqTlRBbnNmb0dBSm8yRlFLUHhYRzVzUkE1a2dtWDE?oc=5",
-   "published": "2026-12-07T14:09:11+00:00",
-   "title": "Etermar Energia completes Portuguese floating wind foundation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGFsVGxKcVpnMkFncDFmOFJMUjJldFlQN2RpRnRwclJ4ODlEUVptem44eUhxYVdydHRhRXdPQncwbTczb1VBY1V6VkhqclVYY21XbWFJclp5RHZ1dklNMkRPYWp5Q2M1SWIxbEl4Z2Jmdi0tMFpDZ2tsWDNTT2dxZTkzbFpxUHZUSGpqTlRBbnNmb0dBSm8yRlFLUHhYRzVzUkE1a2dtWDE?oc=5",
-  "names": [],
-  "one_line": "Etermar Energia completed the construction of a Portuguese floating wind foundation.",
-  "recent": [
-   {
-    "published": "2026-12-07T14:09:11+00:00",
-    "source": "Energy Global",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Energy Global"
-  ],
-  "title": "Etermar Energia completes Portuguese floating wind foundation",
-  "topic": "Portuguese floating wind foundation",
-  "us": false
- },
  "everllence-ethanol-engines-bulk-carriers": {
   "alerted": null,
   "big_sent": false,
@@ -12477,12 +12447,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 88,
+    "hours": 89,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 68.9,
+    "ratio": 69.0,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 70021
+    "views": 70061
    }
   ]
  },
@@ -13107,42 +13077,6 @@
   "topic": "Former basketball star death",
   "us": true
  },
- "fort-hood-shooting-execution": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-07T15:11:06+00:00",
-  "headlines": [
-   "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T15:11:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk5oWlNWUVpvSUk5cjV2WDRNejhNbk40T3AyMmRRakYxR1l1T2tvNTA3YkNxYmN5MWFyNzFpN3k2dC1XWXhFVE1VQWR3VzFUQkVNTjZicU1xNjRTNDVRa2JZZ3lzZktnbVlaaGgwcWpvV0I5N0VadDZRTElsZHhuNnp5eWVieUs5LXVrTnlIaUJSM1lKX0FzN1Vza3VEYzZLWmdqUHc1dFdKNXdLZUt5Y1BBUjI?oc=5",
-   "published": "2026-12-07T12:11:00+00:00",
-   "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk5oWlNWUVpvSUk5cjV2WDRNejhNbk40T3AyMmRRakYxR1l1T2tvNTA3YkNxYmN5MWFyNzFpN3k2dC1XWXhFVE1VQWR3VzFUQkVNTjZicU1xNjRTNDVRa2JZZ3lzZktnbVlaaGgwcWpvV0I5N0VadDZRTElsZHhuNnp5eWVieUs5LXVrTnlIaUJSM1lKX0FzN1Vza3VEYzZLWmdqUHc1dFdKNXdLZUt5Y1BBUjI?oc=5",
-  "names": [
-   "Nidal Hasan"
-  ],
-  "one_line": "Survivors of the Fort Hood shooting speak out following the execution of Nidal Hasan.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:11:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Fort Hood shooting survivors speak out after Nidal Hasan's execution by firing squad",
-  "topic": "Fort Hood shooting execution",
-  "us": true
- },
  "fort-lauderdale-scuba-reefs": {
   "alerted": null,
   "big_sent": false,
@@ -13705,6 +13639,33 @@
   "title": "Three Children Hospitalized After Deadly Monday Morning Crash In Gaithersburg (DEVELOPING)",
   "topic": "Gaithersburg morning vehicle crash",
   "us": true
+ },
+ "galicia-plane-crash-sunken-tecnam": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-14T15:20:41+00:00",
+  "headlines": [
+   "Galicia Plane Crash: Three Found Inside Sunken Tecnam"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T15:20:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nc0MzbzBTS3MySzloQm0yRmFlUFpPSTctYk1FeUd0eW10RXBRZ3dObTA2Rlpld2lqa1Vkd2drM1F1SWJVVGpVdUZmUUc3cTNMbFNoSXBhOGNibmNfSmotMnd5SVVTak5Z?oc=5",
+   "published": "2026-12-13T21:49:33+00:00",
+   "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nc0MzbzBTS3MySzloQm0yRmFlUFpPSTctYk1FeUd0eW10RXBRZ3dObTA2Rlpld2lqa1Vkd2drM1F1SWJVVGpVdUZmUUc3cTNMbFNoSXBhOGNibmNfSmotMnd5SVVTak5Z?oc=5",
+  "names": [],
+  "one_line": "Three bodies were found inside a sunken Tecnam plane following a crash in Galicia.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Aviation Nepal"
+  ],
+  "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam",
+  "topic": "Galicia plane crash wreckage",
+  "us": false
  },
  "galveston-shooting-indictment": {
   "alerted": null,
@@ -16195,40 +16156,6 @@
   "topic": "Human error in maritime disasters",
   "us": false
  },
- "hurtigruten-uk-charter-expansion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-07T14:42:03+00:00",
-  "headlines": [
-   "Hurtigruten expands UK charter programme for 2027–2028 with new Glasgow departures"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17025-hurtigruten-expands-uk-charter-programme",
-   "published": "2026-12-07T14:42:03+00:00",
-   "title": "Hurtigruten expands UK charter programme for 2027–2028 with new Glasgow departures"
-  },
-  "link": "https://www.cruisemapper.com/news/17025-hurtigruten-expands-uk-charter-programme",
-  "names": [],
-  "one_line": "Hurtigruten expanded its UK charter programme for 2027–2028 with new Glasgow departures.",
-  "recent": [
-   {
-    "published": "2026-12-07T14:42:03+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Hurtigruten expands UK charter programme for 2027–2028 with new Glasgow departures",
-  "topic": "Hurtigruten expands UK charter program",
-  "us": false
- },
  "hybrid-electric-ferry-fabrication": {
   "alerted": null,
   "big_sent": false,
@@ -17502,43 +17429,6 @@
   ],
   "title": "Over 30 killed in 10 days, Jharkhand steps up measures for road safety",
   "topic": "road safety measures",
-  "us": false
- },
- "joe-lewis-aviva-yacht-repairs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -17,
-  "first_seen": "2026-12-07T14:42:03+00:00",
-  "headlines": [
-   "89-year-old billionaire Joe Lewis loves his $250 million superyacht so much he's lived on it for nearly a decade, but repairs are finally forcing him off the 322-foot Aviva built around a padel court"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQnN6Z1VCU3BhNmloeDB1TnQ4VGpuemxrVXpRcGd4Um5zd0x0LVJPNEJ1d25QcnRQWE5mMjRxOXd1Rnl0NlBhOVdkOEpjQjBpem93Qm9ra2hTdGs5NktJNnhBTV9CejZ1VWFidjVJU3lXdXFQX05sWlhuQzFRdms?oc=5",
-   "published": "2026-12-07T12:26:33+00:00",
-   "title": "89-year-old billionaire Joe Lewis loves his $250 million superyacht so much he's lived on it for nearly a decade, but repairs are finally forcing him off the 322-foot Aviva built around a padel court"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQnN6Z1VCU3BhNmloeDB1TnQ4VGpuemxrVXpRcGd4Um5zd0x0LVJPNEJ1d25QcnRQWE5mMjRxOXd1Rnl0NlBhOVdkOEpjQjBpem93Qm9ra2hTdGs5NktJNnhBTV9CejZ1VWFidjVJU3lXdXFQX05sWlhuQzFRdms?oc=5",
-  "names": [
-   "Joe Lewis",
-   "Aviva"
-  ],
-  "one_line": "Billionaire Joe Lewis is forced off his 322-foot superyacht Aviva after nearly a decade due to major repairs.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:26:33+00:00",
-    "source": "Luxurylaunches",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Luxurylaunches"
-  ],
-  "title": "89-year-old billionaire Joe Lewis loves his $250 million superyacht so much he's lived on it for nearly a decade, but repairs are finally forcing him off the 322-foot Aviva built around a padel court",
-  "topic": "Joe Lewis superyacht Aviva repairs",
   "us": false
  },
  "joe-lewis-superyacht-refit": {
@@ -22913,42 +22803,6 @@
   "topic": "Suspected murder on cruise ship",
   "us": true
  },
- "msc-world-asia-guinness-record": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-07T15:11:06+00:00",
-  "headlines": [
-   "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T15:11:06+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-world-asia-earns-guinness-world-record-ahead-of-inaugural-cruise/",
-   "published": "2026-12-07T15:06:49+00:00",
-   "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-world-asia-earns-guinness-world-record-ahead-of-inaugural-cruise/",
-  "names": [
-   "Paolo Benini"
-  ],
-  "one_line": "Crew members aboard the newly delivered MSC World Asia set a Guinness World Record ahead of its inaugural cruise.",
-  "recent": [
-   {
-    "published": "2026-12-07T15:06:49+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "MSC World Asia Earns Guinness World Record Ahead of Inaugural Cruise",
-  "topic": "MSC World Asia Guinness record",
-  "us": false
- },
  "msc-world-asia-mediterranean-cruises": {
   "alerted": null,
   "big_sent": false,
@@ -23046,44 +22900,6 @@
   "title": "MSC World Europa scheduled to make inaugural call in Dominica",
   "topic": "MSC World Europa Dominica call",
   "us": false
- },
- "multiple-tornadoes-sweep-south": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T14:42:03+00:00",
-  "brk_score": 30,
-  "eff": -32,
-  "first_seen": "2026-12-06T22:34:36+00:00",
-  "headlines": [
-   "Multiple tornadoes sweep across the south damaging homes",
-   "Eye Opener: Storms tear through the South"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ibnVMYldDRkFXSWVCTFJpYmVYM2JjZjRQRDU0QmtkQVZsSGlCZmVIZGctdUVFMXZKajVGMFQ4RzdaN3pjRzR2OWM1YTZ4enpUQWc3aWVjaEJSVFFzQVR6a2V2SG1VdjFOc0R1OFhfNjV3dUI2M1VFbWFGaw?oc=5",
-   "published": "2026-12-07T12:00:00+00:00",
-   "title": "Eye Opener: Storms tear through the South"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ibnVMYldDRkFXSWVCTFJpYmVYM2JjZjRQRDU0QmtkQVZsSGlCZmVIZGctdUVFMXZKajVGMFQ4RzdaN3pjRzR2OWM1YTZ4enpUQWc3aWVjaEJSVFFzQVR6a2V2SG1VdjFOc0R1OFhfNjV3dUI2M1VFbWFGaw?oc=5",
-  "names": [],
-  "one_line": "Severe storms and tornadoes tear through the southern United States.",
-  "recent": [
-   {
-    "published": "2026-12-07T12:00:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "CBS News"
-  ],
-  "title": "Eye Opener: Storms tear through the South",
-  "topic": "Multiple tornadoes sweep the south",
-  "us": true
  },
  "mumbai-flying-electric-ferry": {
   "alerted": null,
@@ -25446,12 +25262,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 50,
+    "hours": 51,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 26.3,
+    "ratio": 26.6,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 26685
+    "views": 27043
    }
   ]
  },
@@ -28632,49 +28448,6 @@
   "topic": "Radiologist bleach IV case",
   "us": false
  },
- "rainham-industrial-vehicles-blaze": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T15:11:06+00:00",
-  "brk_score": 15,
-  "eff": -47,
-  "first_seen": "2026-12-07T09:03:36+00:00",
-  "headlines": [
-   "Eight Fire Engines Rush To Rainham Blaze As Six Industrial Vehicles Destroyed",
-   "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T15:11:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHh1Yy10R3ZNRU93TFZoVGxkZnhNejhCVHpldDdpYkpVSGRIaWJFUTJ5TXBudGdRNlZENWhHTnN4S0NCTjBFN2Vfd2pTMmNweHVsZldWNEpHQkhvQmI2a1BJeXpQMUtBTEJ2Nm9UZGRwaGs2SmdoS0VaeUNRZDZqVkFlT0ZZNTB1SG1NZ3pCeS1jbmNUTkF1MTh3RnI?oc=5",
-   "published": "2026-12-07T14:44:07+00:00",
-   "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHh1Yy10R3ZNRU93TFZoVGxkZnhNejhCVHpldDdpYkpVSGRIaWJFUTJ5TXBudGdRNlZENWhHTnN4S0NCTjBFN2Vfd2pTMmNweHVsZldWNEpHQkhvQmI2a1BJeXpQMUtBTEJ2Nm9UZGRwaGs2SmdoS0VaeUNRZDZqVkFlT0ZZNTB1SG1NZ3pCeS1jbmNUTkF1MTh3RnI?oc=5",
-  "names": [],
-  "one_line": "Thick plumes of smoke fill the sky as a fire breaks out in Rainham.",
-  "recent": [
-   {
-    "published": "2026-12-07T08:57:31+00:00",
-    "source": "The Havering Daily",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T14:44:07+00:00",
-    "source": "Romford Recorder",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "The Havering Daily",
-   "Romford Recorder"
-  ],
-  "title": "WATCH as plumes of smoke billow into sky after fire breaks out in Rainham",
-  "topic": "Rainham industrial vehicles fire",
-  "us": false
- },
  "rancho-cordova-depot-fire": {
   "alerted": null,
   "big_sent": false,
@@ -29692,6 +29465,39 @@
   ],
   "title": "Russian vessels drifting in sea ice north of Russia",
   "topic": "Russian vessels drifting in sea ice",
+  "us": false
+ },
+ "saab-cb90-cx-combat-boat-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T15:20:41+00:00",
+  "headlines": [
+   "Saab hands over first CB90 CX combat boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T15:20:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kTHpYVHlLUkNfWGthRS1JY2VDSDZ6NnFRU1JLeThjQmJKZ3lYWm9xZHY2elRfb2pOT0h0MzMtUVBlSkNfS29qVEd2ZXdUWDdZbm5TN1NHSjN2VlBKYVM2Ny1CbXRQTVlhX0VCbzlXLUlodm5fMDZGOGRkUWlkUQ?oc=5",
+   "published": "2026-12-14T15:02:23+00:00",
+   "title": "Saab hands over first CB90 CX combat boat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kTHpYVHlLUkNfWGthRS1JY2VDSDZ6NnFRU1JLeThjQmJKZ3lYWm9xZHY2elRfb2pOT0h0MzMtUVBlSkNfS29qVEd2ZXdUWDdZbm5TN1NHSjN2VlBKYVM2Ny1CbXRQTVlhX0VCbzlXLUlodm5fMDZGOGRkUWlkUQ?oc=5",
+  "names": [],
+  "one_line": "Saab has handed over the first CB90 CX combat boat.",
+  "recent": [
+   {
+    "published": "2026-12-14T15:02:23+00:00",
+    "source": "Marine Log",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Log"
+  ],
+  "title": "Saab hands over first CB90 CX combat boat",
+  "topic": "Saab CB90 CX delivery",
   "us": false
  },
  "sabine-river-boat-adrift-search": {
@@ -32049,40 +31855,6 @@
   "topic": "Coast Guard officers bravery awards",
   "us": false
  },
- "south-korea-norovirus-cases": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-07T15:11:06+00:00",
-  "headlines": [
-   "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T15:11:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcTNjVmVJOE54MUp0OHp4MldUWjlMWU5FMklBdWNSZnpDdXFzZkJvTVlpR0lrYmRUemYzZU9SMnk0ZkRBQkI1WlRRTC1WWWNuR3pLY2pHQjlLTUtpOGoyUVgwc0tVVENObFdZ?oc=5",
-   "published": "2026-12-07T13:34:32+00:00",
-   "title": "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits"
-  },
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcTNjVmVJOE54MUp0OHp4MldUWjlMWU5FMklBdWNSZnpDdXFzZkJvTVlpR0lrYmRUemYzZU9SMnk0ZkRBQkI1WlRRTC1WWWNuR3pLY2pHQjlLTUtpOGoyUVgwc0tVVENObFdZ?oc=5",
-  "names": [],
-  "one_line": "South Korea reports a rise in norovirus cases leading to hospital visit restrictions.",
-  "recent": [
-   {
-    "published": "2026-12-07T13:34:32+00:00",
-    "source": "Limapagi",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Limapagi"
-  ],
-  "title": "South Korea Reports Rising Norovirus Cases as Hospitals Restrict Visits",
-  "topic": "South Korea norovirus surge",
-  "us": false
- },
  "south-korean-mother-son-rescued-batangas": {
   "alerted": null,
   "big_sent": false,
@@ -32944,12 +32716,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 160,
+    "hours": 161,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
-    "ratio": 4.3,
+    "ratio": 4.4,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 152093
+    "views": 152475
    }
   ]
  },
@@ -37021,42 +36793,6 @@
   "topic": "USCG recreational boating safety",
   "us": true
  },
- "uscg-cutter-active-patrol": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-07T14:42:03+00:00",
-  "headlines": [
-   "Coast Guard cutter Active returns to Port Angeles following 45-day patrol"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-07T14:42:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWhQVk1GYnYtR3EwX0tWQnN3Ti1nTzh2SkpfRm0yZmlxUW8xdzlPSDRYV0dHRlRkb09RZG5DUGxQY2ttcWNuRzZ6TzVRdWpiUi1ETWlqSm5ULWFqTnF3SFNHT3Bxc1R3Mml6cmRzcTdLNUtYWnR3ZmNYVUVDNHIxUi1fcmFnREFXUGdXV0lMRjh3VzhOdjhuYWRQakpkRWw0LXQzM0lONnd4YTFCWml1MHV3UndUNl91?oc=5",
-   "published": "2026-12-07T14:37:57+00:00",
-   "title": "Coast Guard cutter Active returns to Port Angeles following 45-day patrol"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWhQVk1GYnYtR3EwX0tWQnN3Ti1nTzh2SkpfRm0yZmlxUW8xdzlPSDRYV0dHRlRkb09RZG5DUGxQY2ttcWNuRzZ6TzVRdWpiUi1ETWlqSm5ULWFqTnF3SFNHT3Bxc1R3Mml6cmRzcTdLNUtYWnR3ZmNYVUVDNHIxUi1fcmFnREFXUGdXV0lMRjh3VzhOdjhuYWRQakpkRWw0LXQzM0lONnd4YTFCWml1MHV3UndUNl91?oc=5",
-  "names": [
-   "Active"
-  ],
-  "one_line": "The Coast Guard cutter Active returned to Port Angeles following a 45-day patrol.",
-  "recent": [
-   {
-    "published": "2026-12-07T14:37:57+00:00",
-    "source": "My Clallam County",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "My Clallam County"
-  ],
-  "title": "Coast Guard cutter Active returns to Port Angeles following 45-day patrol",
-  "topic": "Coast Guard cutter returns from patrol",
-  "us": true
- },
  "uscg-icebreaker-healy-engine-assessment": {
   "alerted": null,
   "big_sent": false,
@@ -37547,12 +37283,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 207,
+    "hours": 208,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.7,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 51960
+    "views": 52116
    }
   ]
  },
@@ -37580,12 +37316,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 87,
+    "hours": 88,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 91789
+    "views": 91721
    }
   ]
  },
@@ -39588,12 +39324,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 120,
+    "hours": 121,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 129090
+    "views": 129136
    }
   ]
  },
@@ -39619,30 +39355,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 168,
+    "hours": 169,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 148037
+    "views": 148342
    },
    {
     "channel": "Unreal Zone",
-    "hours": 96,
+    "hours": 97,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 78661
+    "views": 78946
    },
    {
     "channel": "Unreal Zone",
-    "hours": 192,
+    "hours": 193,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 42379
+    "views": 42382
    }
   ]
  },
@@ -39668,12 +39404,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 24,
+    "hours": 25,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 2.0,
+    "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 83687
+    "views": 84420
    },
    {
     "channel": "Unreal Zone",
@@ -39710,12 +39446,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 25,
+    "hours": 26,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 1.3,
+    "ratio": 1.4,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 83067
+    "views": 86079
    }
   ]
  },
@@ -39741,12 +39477,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 100,
+    "hours": 101,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 5.5,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 62895
+    "views": 63398
    }
   ]
  },

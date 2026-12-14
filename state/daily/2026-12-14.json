@@ -1,5 +1,5 @@
 {
- "ai_calls": 123,
+ "ai_calls": 133,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -250,6 +250,11 @@
    "conf": 90,
    "reason": "Construction of nuclear-powered attack submarines for military naval defense.",
    "title": "India Is Building 2 Nuclear-Powered Attack Submarines, Confirms Indian Navy Chief"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker carrying 19 Indian seafarers attacked in Strait of Hormuz"
   }
  ],
  "items": [
@@ -1309,6 +1314,34 @@
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "St. Kitts police confirm missing Hungarian cruise passenger left ship with passport and belongings",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "saab-cb90-cx-combat-boat-delivery",
+   "title": "Saab hands over first CB90 CX combat boat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "galicia-plane-crash-sunken-tecnam",
+   "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "bangladesh-coast-guard-battery-scrap",
+   "title": "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held",
+   "us": false
   }
  ],
  "morning_sent": true,
