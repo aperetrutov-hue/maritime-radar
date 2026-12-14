@@ -15254,6 +15254,39 @@
   "topic": "Hertfordshire historical stories",
   "us": false
  },
+ "hialeah-bomb-threat-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-14T05:20:24+00:00",
+  "headlines": [
+   "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T05:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2paY1JCV0ozWVFFOEVFa3RQV2RoNzVnSm04UWxLczNSSEhNLTA1dDFPQ21fY1h3RXViLXBHYVVFZ2JzOFhmX09uQ1NLdUtvcTJKWlZVRFl6dUZjdG1jSGVJckwxQ1JRWTVsYlVLQUZOWVhVWEt2R0Fxd2RfNTdiSjladlRNaU1qMXF0T0t4eDQzSElXS2ZDZTNGb29jVVR6UmxMcjM0eURadGNJbGtySXk0VEgxS0R3eVdWNGxuaHVDV2lYeFpicklhT1hTWm1ISVB2MVlDWm8?oc=5",
+   "published": "2026-12-13T23:44:53+00:00",
+   "title": "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2paY1JCV0ozWVFFOEVFa3RQV2RoNzVnSm04UWxLczNSSEhNLTA1dDFPQ21fY1h3RXViLXBHYVVFZ2JzOFhmX09uQ1NLdUtvcTJKWlZVRFl6dUZjdG1jSGVJckwxQ1JRWTVsYlVLQUZOWVhVWEt2R0Fxd2RfNTdiSjladlRNaU1qMXF0T0t4eDQzSElXS2ZDZTNGb29jVVR6UmxMcjM0eURadGNJbGtySXk0VEgxS0R3eVdWNGxuaHVDV2lYeFpicklhT1hTWm1ISVB2MVlDWm8?oc=5",
+  "names": [],
+  "one_line": "A man was arrested in Hialeah after falsely reporting a bomb inside a car.",
+  "recent": [
+   {
+    "published": "2026-12-13T23:44:53+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say",
+  "topic": "Hialeah bomb threat arrest",
+  "us": true
+ },
  "high-springs-fatal-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16334,30 +16367,31 @@
   "us": true
  },
  "iconsiam-pier-ferry-collision": {
-  "alerted": null,
-  "big_sent": false,
+  "alerted": "2026-12-14T05:20:24+00:00",
+  "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-14T03:05:11+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-14T05:20:24+00:00",
+  "brk_score": 85,
+  "checked_old": null,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais",
-   "5 Singaporeans among 24 people injured after ferry hits pier in Bangkok",
    "5 Singaporeans among 24 people injured after ferry hits pier at Icon Siam in Bangkok",
    "5 Singaporeans among 24 people injured after ferry hits Icon Siam Pier in Bangkok",
    "Five Singaporeans among 24 injured after ferry crashes into Bangkok's ICONSIAM pier, Asia News",
-   "24 people injured after ferry hits Icon Siam Pier in Bangkok"
+   "24 people injured after ferry hits Icon Siam Pier in Bangkok",
+   "Ferry crashes into pier at Bangkok’s Iconsiam mall, 5 S’poreans among 24 injured",
+   "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending"
   ],
-  "hot": null,
-  "last_seen": "2026-12-14T04:41:49+00:00",
+  "hot": "iconsiam-pier-ferry-collision",
+  "last_seen": "2026-12-14T05:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHBPcmFvUXhzWVJtUzZTOVdzOFRhX0VDd2NGU1VicjNRTTZCUFhkVDd0UVJjOEV6RUZKRl9uYS1SVWhlRnBmVzBKNFZFbG9xYXo5OG95aTJiVFhEVzJ5bFN1QjJhb0x1bC1rNWUyVFRYQ2xsYlNMbWFqbUwydUF4bVVOdTFDUEVmZ1FJUW1nOEROTmp2NW9rTnI4dXRKdWxOYjJN?oc=5",
-   "published": "2026-12-14T04:37:00+00:00",
-   "title": "24 people injured after ferry hits Icon Siam Pier in Bangkok"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVhyTXhrWFV2MW9sMS01Yk51eEJxVnp6VjB2VWY5b1dXeDFXaWhDblpjUkFPd1ZrLWh6eDRtakg1RkRnMEcyMGxuY1JRTDlpMW1lY2lvMWZUd3phNWRUWTJFZUN4RUZob3U5UjVudkZvUE9tdUR0SlhpdG8zdDN2NlVNU25BMmNMd1JKMm9oNkRiRnp1cUtJa2Q3QTNsV2VXSVhJbkxsa0VyRVQxY0NEZG93ZEk1d1F1d2ZhZnVjZjhUNWtKTUY1ZHdwc9IB0AFBVV95cUxNUzFZMzV0QVJZRS1vVkl1aHRqekQxRzZDR1Qwc0QtTHVBSUwyRXhWT3RWTEhsQTFMTG5GdHFKOWVGTDJKVzAtcnFhYVdCSmVad0p2aEV1ZUVkbjZlNE13eFdMNG50Nml4emp6enNfWUVmY3RsVmhxeHViU0dJZ284TFRKWGVOdkw3WGxmdjYxTTU5TmpSNGN1WmpNbV9UWGZJOGxRU2stRHlqb19PcGFzeW9tU0NjbHQ4dDF4MFhxa1ZBRmo3WTlFakp1OS1icU55?oc=5",
+   "published": "2026-12-14T05:07:15+00:00",
+   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending"
   },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmkzOFdtSDhfOW02djNfZ0otRHFlWEsyLUsxUXFEeTVkeFdjRTN6ZmhJWkVYNUFIdGZINDdYSlJVQkppdEVnV0V6aXN5TkUxOTV3eDV5RUhmejFGd3FUSFRsWE0tOTBjWmk0QUJwcXJLalFkLW05dTJuLUZ1QjBFRG9QWlNBdlRtWk00N2ItNDhYNU5RUHowU29XUHUyV2xMSGpOdnh6ZWkxaWI2V2ZvbDZBNA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVhyTXhrWFV2MW9sMS01Yk51eEJxVnp6VjB2VWY5b1dXeDFXaWhDblpjUkFPd1ZrLWh6eDRtakg1RkRnMEcyMGxuY1JRTDlpMW1lY2lvMWZUd3phNWRUWTJFZUN4RUZob3U5UjVudkZvUE9tdUR0SlhpdG8zdDN2NlVNU25BMmNMd1JKMm9oNkRiRnp1cUtJa2Q3QTNsV2VXSVhJbkxsa0VyRVQxY0NEZG93ZEk1d1F1d2ZhZnVjZjhUNWtKTUY1ZHdwc9IB0AFBVV95cUxNUzFZMzV0QVJZRS1vVkl1aHRqekQxRzZDR1Qwc0QtTHVBSUwyRXhWT3RWTEhsQTFMTG5GdHFKOWVGTDJKVzAtcnFhYVdCSmVad0p2aEV1ZUVkbjZlNE13eFdMNG50Nml4emp6enNfWUVmY3RsVmhxeHViU0dJZ284TFRKWGVOdkw3WGxmdjYxTTU5TmpSNGN1WmpNbV9UWGZJOGxRU2stRHlqb19PcGFzeW9tU0NjbHQ4dDF4MFhxa1ZBRmo3WTlFakp1OS1icU55?oc=5",
   "names": [],
-  "one_line": "Twenty-four people, including five Singaporeans, were injured after a passenger ferry crashed into a pier in Bangkok.",
+  "one_line": "A tourist ferry crashed into Bangkok's Iconsiam pier, resulting in 24 injuries.",
   "recent": [
    {
     "published": "2026-12-14T00:43:00+00:00",
@@ -16383,17 +16417,29 @@
     "published": "2026-12-14T04:37:00+00:00",
     "source": "Inquirer.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T04:57:27+00:00",
+    "source": "Must Share News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T05:07:15+00:00",
+    "source": "Hindustan Times",
+    "trade": false
    }
   ],
-  "score": 60,
+  "score": 85,
   "sources": [
    "Khaosod English",
    "The Straits Times",
    "Stomp Singapore",
    "AsiaOne",
-   "Inquirer.net"
+   "Inquirer.net",
+   "Must Share News",
+   "Hindustan Times"
   ],
-  "title": "5 Singaporeans among 24 people injured after ferry hits pier in Bangkok",
+  "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
   "topic": "Ferry hits Iconsiam pier",
   "us": false
  },
@@ -23071,14 +23117,15 @@
   "brk_score": 10,
   "first_seen": "2026-12-14T03:05:11+00:00",
   "headlines": [
-   "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers"
+   "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
+   "Rajasthan Horror: Drunk Tanker Driver Runs Over Brothers, Drags Bike For 1 Km"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T03:05:11+00:00",
+  "last_seen": "2026-12-14T05:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMNIB4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMA?oc=5",
-   "published": "2026-12-14T02:59:44+00:00",
-   "title": "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers"
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDlTR0tuYUJJNFRVbzlXdnZ5LXRORDNlOHZuVHE0NEhXem5ScnR5RW9MSUV6RThEQ3FOZ3lrWnNJdXlBYUZHSHFxWEtjYjFMUG1BMU5jMGtwT1gtdzgycUJqNmdKcm16SEU4Z0ZEcEEzM3g4M1A0TTd6WXlUWEk4VmJOellaUVJFTWJVVzNtQTFMWVBfWWZwRHZlcmdvdEVMaWJvZDk1Sy0xaXpjMFl6YmNXaWJrTDdqNElBS1lEUmZjNmsydF8wLUZRQ3ZhUdIB0wFBVV95cUxQcUwyNzFiMTg4S0xWUlBhNzMyU3plbUIxSVdfWUVoLUZGRm5zd1UyeTJUUnhkWExoaTVTcXdDQVhpOUlzTVotOUQ1YV90TFBXeTlqc1ZuRGJUdDNYdlNwaVA4RHByYTYtMERBM1dmTmFIOVZidnBnaWNBaXV5VG4td1NtdzFQSE5qZFJSMEprbS0yMlViZjU3TWVFb01HTjllbHp0WExTYmRTSDRIUTdLaWo3NkJHcDJ5S2lIWEVmLWRMSXJ4MXo3Q3VGU0R1OWpYVno4?oc=5",
+   "published": "2026-12-14T04:51:23+00:00",
+   "title": "Rajasthan Horror: Drunk Tanker Driver Runs Over Brothers, Drags Bike For 1 Km"
   },
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMNIB4wFBVV95cUxOVUw0cDF3cVZiT2ZiZHlNNTNrYXo4X19XdU5HUTJLU3hobl9fb2JjeXdjSm92NGp3VmxueDlYNmZHWWNTWlhUMnZXVmQ1UXhxSjhSVjZNaExTUEI1SFBFVjVYbzhMaG8zaEZ4MmZFSG04emFvblVrNmRWZ0d5LVlaRTBXOTRUYUZ1MnE4ZkJaX3N6bnV0OUk4S0g5QkFldHlKemVlVmlycnBpTnRhamozRkdqYWxxTXZJbl9tazREdWUzR1ZxcFA5ZWxsWGp5cVNxcUlBazdRdlFtaU5HMFJTVTRtMA?oc=5",
   "names": [],
@@ -23088,11 +23135,17 @@
     "published": "2026-12-14T02:59:44+00:00",
     "source": "India Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T04:51:23+00:00",
+    "source": "Asianet Newsable",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "India Today"
+   "India Today",
+   "Asianet Newsable"
   ],
   "title": "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
   "topic": "Tanker bike collision Nagaur",
@@ -27005,6 +27058,41 @@
   "title": "Petronas, MISC Seal 20-Year FSRU Deal for LNG Terminal",
   "topic": "Petronas and MISC FSRU deal",
   "us": false
+ },
+ "phoenix-canal-body-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-14T05:20:24+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-14T05:20:24+00:00",
+  "headlines": [
+   "Crews work to recover body from Phoenix canal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T05:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RxRE0wYlhpWGFMZzkyVTZnVGJkNk9Say1RM0V2azkxNUI5M0M2RE50TEt1VUNQc2xmS1I4WURYenVHcHFkekVSMkZnZG04OXlDelhYMFV4VnJNVm5wdTU1dWFEMzJ2emZ6RTR2S1dZQzhaLUdRRHp1dXZOSTVoZWc4eWZ1ZHkzcWVDcGRHeXdMVDFfY0NCaDFGX1V6ak1CM2c?oc=5",
+   "published": "2026-12-14T04:09:41+00:00",
+   "title": "Crews work to recover body from Phoenix canal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RxRE0wYlhpWGFMZzkyVTZnVGJkNk9Say1RM0V2azkxNUI5M0M2RE50TEt1VUNQc2xmS1I4WURYenVHcHFkekVSMkZnZG04OXlDelhYMFV4VnJNVm5wdTU1dWFEMzJ2emZ6RTR2S1dZQzhaLUdRRHp1dXZOSTVoZWc4eWZ1ZHkzcWVDcGRHeXdMVDFfY0NCaDFGX1V6ak1CM2c?oc=5",
+  "names": [],
+  "one_line": "Emergency crews worked to recover a body from a Phoenix canal.",
+  "recent": [
+   {
+    "published": "2026-12-14T04:09:41+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Crews work to recover body from Phoenix canal",
+  "topic": "Phoenix canal body recovery",
+  "us": true
  },
  "phoenix-reisen-amadea-resumes-service": {
   "alerted": null,
@@ -33408,6 +33496,33 @@
   "title": "New Accident Video Reconstruction Disputes Claims Agape Gospel Band Driver Caused Fatal Crash",
   "topic": "Fatal vehicle crash charges",
   "us": true
+ },
+ "teknaf-human-trafficking-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-14T05:20:24+00:00",
+  "headlines": [
+   "Coast Guard, SRB rescue 67 from human trafficking in Teknaf"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-14T05:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0ZTdk9mcjBfTnFPcHlsTWVrTzU0SVEwbWlqdWpCQ3pZTDJUbV9mZUhSVktkQk13bk8xanJTTVgxdW16V3hmOUtBeWRUeTdVdERKLWZYWWFhWTRYR0ZPVXRQSTdCLUgtSlRKTG1Pc252Z0E2alU2WkhVXzdqajhOMw?oc=5",
+   "published": "2026-12-13T09:08:12+00:00",
+   "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0ZTdk9mcjBfTnFPcHlsTWVrTzU0SVEwbWlqdWpCQ3pZTDJUbV9mZUhSVktkQk13bk8xanJTTVgxdW16V3hmOUtBeWRUeTdVdERKLWZYWWFhWTRYR0ZPVXRQSTdCLUgtSlRKTG1Pc252Z0E2alU2WkhVXzdqajhOMw?oc=5",
+  "names": [],
+  "one_line": "The Bangladesh Coast Guard rescued 67 victims from a human trafficking ring in Teknaf.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "Daily Times Of Bangladesh"
+  ],
+  "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf",
+  "topic": "Coast Guard human trafficking rescue",
+  "us": false
  },
  "telangana-bus-overturns-medchal": {
   "alerted": null,
