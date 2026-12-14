@@ -1,5 +1,5 @@
 {
- "ai_calls": 214,
+ "ai_calls": 219,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -1850,6 +1850,62 @@
    "story": "kapahulu-moped-collision",
    "title": "20-year-old moped passenger critically injured in Kapahulu collision",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "frederick-fatal-car-crash",
+   "title": "Two Frederick Men Killed, Two Backseat Passengers Seriously Hurt In Violent Crash: Sheriff",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sse-cadeler-berwick-bank",
+   "title": "Cadeler signs vessel reservation agreement with SSE for Berwick Bank B",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "luxury-yacht-strikes-reef-private-island",
+   "title": "150ft luxury yacht partially sinks on its side after striking a reef off the coast of a private island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "florida-beach-plane-crash-survivors",
+   "title": "Miracle as Dad And Son Survive Plane Crash on Florida Beach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "belt-parkway-crash-brooklyn",
+   "title": "18-Year-Old BMW Driver Dies After Belt Parkway Crash in Brooklyn",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ocean-city-sindia-anniversary",
+   "title": "GALLERY: Ocean City commemorates 125th anniversary of Sindia shipwreck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Eamonn Holmes’ ‘immense joy’ over his children and grandchildren revealed in emotional funeral homily",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Eamonn Holmes’ final journey through his beloved Belfast as ‘titan of broadcasting’ is laid to rest",
+   "us": false
   }
  ],
  "morning_sent": true,
