@@ -1,5 +1,5 @@
 {
- "ai_calls": 163,
+ "ai_calls": 167,
  "alerts": [
   {
    "link": "https://www.cruisehive.com/cruise-passenger-still-missing-as-police-dismiss-reports-he-was-found/228140",
@@ -270,6 +270,11 @@
    "conf": 90,
    "reason": "Protection of seafarers caught in geopolitical armed conflicts.",
    "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts"
+  },
+  {
+   "conf": 90,
+   "reason": "Cargo ship hit by a drone in the Black Sea and grounded off Turkey",
+   "title": "Drone-hit cargo ship drifts across Black Sea, runs aground off Turkish coast"
   }
  ],
  "items": [
@@ -1538,6 +1543,34 @@
    "score": 60,
    "story": "vessel-incident-oman-coast",
    "title": "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "Trouble as tanker incident leaves 3 dead, destroys 40 shops and 30 vehicles",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "mableton-car-house-crash",
+   "title": "Three people, including two children, were seriously injured early Sunday when a car crashed into their home, according to Cobb County police. #atlantanewsfirst #crimewatchatlanta",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "vessel-incident-oman-coast",
+   "title": "Tanker repels suspected pirate attack in Gulf of Aden",
    "us": false
   }
  ],

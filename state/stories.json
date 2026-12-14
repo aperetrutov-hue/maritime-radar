@@ -8741,19 +8741,19 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Cruise Passenger Still Missing as Police Dismiss Reports He Was Found",
    "Police confirm Hungarian cruise passenger remains missing",
    "Missing Costa cruise passenger still not found, St. Kitts police say",
    "Update : Missing Person -Zoltan Ignacz",
    "St. Kitts police confirm missing Hungarian cruise passenger left ship with passport and belongings",
-   "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm"
+   "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm",
+   "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-14T16:18:51+00:00",
+  "last_seen": "2026-12-14T17:16:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1U2ajg4dm5qZFRlQkxDZEZBSHYxYlRmX25JY0VZVEtHeGRCdFpHdU8tQlBvYko2OW1jSHlOU2xiRVRvSUIxX0RiZkpnR0JEX1lIZUhEOG5tbUhoOXFCdlJXU1VVUVNBeHhxbFpfaWhzNjZzZ2szT21LWXVyM3RBenFJbUljblZlQUk0N01kU09vNU9CYW4tVm9KOXNQQWNNRHpobE9qMS03aHV2eDRYdURWV2dTQXJQS1EySk9CbFRqNDNt?oc=5",
-   "published": "2026-12-14T15:53:35+00:00",
-   "title": "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm"
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yRXllb1VYXzk2eFFhOHNWTWt3MUFzZ1F5WTNnZUswUm9WOTQ0cDlNVUJxcjZxTEFuMHQyMU5RUzNRcVk5ZWRSTnR3cU1iWHlneF9n?oc=5",
+   "published": "2026-12-14T17:09:32+00:00",
+   "title": "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8775,6 +8775,11 @@
    {
     "published": "2026-12-14T15:53:35+00:00",
     "source": "Writeups 24",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T17:09:32+00:00",
+    "source": "شبكة تواصل الإخبارية",
     "trade": false
    }
   ],
@@ -12522,12 +12527,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 90,
+    "hours": 91,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 69.0,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 70094
+    "views": 70101
    }
   ]
  },
@@ -17433,7 +17438,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-13T15:10:24+00:00",
+  "brk_at": "2026-12-14T17:16:54+00:00",
   "brk_score": 30,
   "eff": 28,
   "first_seen": "2026-12-13T04:03:51+00:00",
@@ -17441,10 +17446,11 @@
    "Fuel tanker explosion at Jema Market leaves 2 dead",
    "Jema tanker explosion kills two and injures at least 100",
    "Two killed, hundreds injured in gas tanker explosion",
-   "Ghana: 3 Die, 100 Injured in Tanker Explosion, Road Crash"
+   "Ghana: 3 Die, 100 Injured in Tanker Explosion, Road Crash",
+   "Trouble as tanker incident leaves 3 dead, destroys 40 shops and 30 vehicles"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T11:56:59+00:00",
+  "last_seen": "2026-12-14T17:16:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TXY1RWctMW9VTkpIbHB6Ml9vTk5EVTUxVmduQ1lFeWN6X2hMYnE2UU5RRm4wQkdPd3phbVVWNFlxeEJRV29ITk5GMTI0ZHhIQjFFSmNsRVhvV1E?oc=5",
    "published": "2026-12-14T09:37:48+00:00",
@@ -17458,6 +17464,11 @@
     "published": "2026-12-14T09:37:48+00:00",
     "source": "allAfrica.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T09:05:06+00:00",
+    "source": "Yen News",
+    "trade": false
    }
   ],
   "score": 30,
@@ -17465,7 +17476,8 @@
    "GhanaWeb",
    "NewsGhana",
    "Graphic Online",
-   "allAfrica.com"
+   "allAfrica.com",
+   "Yen News"
   ],
   "title": "Jema tanker explosion kills two and injures at least 100",
   "topic": "Fuel tanker explosion in Ghana",
@@ -19878,18 +19890,19 @@
   "brk_score": 0,
   "first_seen": "2026-12-14T16:18:51+00:00",
   "headlines": [
-   "Car crashes into house, injuring Mableton family"
+   "Car crashes into house, injuring Mableton family",
+   "Three people, including two children, were seriously injured early Sunday when a car crashed into their home, according to Cobb County police. #atlantanewsfirst #crimewatchatlanta"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
+  "last_seen": "2026-12-14T17:16:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFYxcXAzTnR3cms4eDNrbkZ4dnhLcDVVQkJxMjhMYldFc295MHdkVmJQTUVHZ0QwUktFQU00M0dmY1QzeUdRZE5DT2JQVmM4Z3A1Qkc5Q2hJd1c5RDVWN3NnV3FpdjZEZnFZVm1yVnZ5N0JweFZDTTA3WHZxRXhmeWtFNmVzNzkyZ1gwOHd6bURNZVdNUHFuTGdrR1RVXzkxbVF1LXNQeXRjeUxqdlJiN1BMLXc0aWlH?oc=5",
    "published": "2026-12-14T15:12:17+00:00",
    "title": "Car crashes into house, injuring Mableton family"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFYxcXAzTnR3cms4eDNrbkZ4dnhLcDVVQkJxMjhMYldFc295MHdkVmJQTUVHZ0QwUktFQU00M0dmY1QzeUdRZE5DT2JQVmM4Z3A1Qkc5Q2hJd1c5RDVWN3NnV3FpdjZEZnFZVm1yVnZ5N0JweFZDTTA3WHZxRXhmeWtFNmVzNzkyZ1gwOHd6bURNZVdNUHFuTGdrR1RVXzkxbVF1LXNQeXRjeUxqdlJiN1BMLXc0aWlH?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2eXBLMFVQSi1oTkFyRDRBd25mZ2lTXzF3TWRLOEg3M3dTbEdHTkp1WktCMll0UkdEWF82WXhYXy03TVBBWktVVmJMMzhOQjZNZWc?oc=5",
   "names": [],
-  "one_line": "A car crashed into a house in Mableton, injuring a family.",
+  "one_line": "Three people are seriously injured when a car crashes into a home in Cobb County.",
   "recent": [
    {
     "published": "2026-12-14T15:12:17+00:00",
@@ -19897,11 +19910,12 @@
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Instagram"
   ],
-  "title": "Car crashes into house, injuring Mableton family",
+  "title": "Three people, including two children, were seriously injured early Sunday when a car crashed into their home, according to Cobb County police. #atlantanewsfirst #crimewatchatlanta",
   "topic": "Car crashes into Mableton home",
   "us": true
  },
@@ -25481,9 +25495,9 @@
     "hours": 52,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 26.9,
+    "ratio": 27.2,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 27358
+    "views": 27608
    }
   ]
  },
@@ -32864,12 +32878,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 162,
+    "hours": 163,
     "id": "uNRXwxPa6QM",
     "published": "2026-12-07T22:00:07+00:00",
     "ratio": 4.4,
     "title": "How Is a 120-Year-Old Ship With No Engine Still Working on the Great Lakes?",
-    "views": 152809
+    "views": 153146
    }
   ]
  },
@@ -37431,12 +37445,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 209,
+    "hours": 210,
     "id": "lMaCNSktG90",
     "published": "2026-12-05T22:45:09+00:00",
     "ratio": 3.7,
     "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 52253
+    "views": 52362
    }
   ]
  },
@@ -37464,12 +37478,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 89,
+    "hours": 90,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.5,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 91812
+    "views": 91907
    }
   ]
  },
@@ -37906,15 +37920,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T17:07:27+00:00",
+  "brk_at": "2026-12-14T17:16:54+00:00",
   "brk_score": 62,
   "first_seen": "2026-12-14T12:35:47+00:00",
   "headlines": [
    "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
-   "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman"
+   "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman",
+   "Tanker repels suspected pirate attack in Gulf of Aden"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T17:07:27+00:00",
+  "last_seen": "2026-12-14T17:16:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGZiUkVNT3BvZ0JxMHdIaWdBWUQ2OVVmWGxXa29UbWRBdnNwUlEyM19BLVNQRy1qeVRTYjRQTHJBR0dqMUFpc2VRRlRfZzNjZzRiTFZjYkExbGN3OVlyS1E2NVRtdEt0T2c0a0tnTWFNcnNUNnpablMzNFZLMFVrV1A3RV9LTi1UYWRaRTQ5SThmSWk4ZzNaQmFDd1hZTktxNWtjcTdXd0dweVNMTmtaYTNOb2lMODg?oc=5",
    "published": "2026-12-14T16:54:54+00:00",
@@ -37933,12 +37948,18 @@
     "published": "2026-12-14T16:54:54+00:00",
     "source": "INDIA New England News",
     "trade": false
+   },
+   {
+    "published": "2026-12-14T15:04:29+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 62,
   "sources": [
    "IANS LIVE",
-   "INDIA New England News"
+   "INDIA New England News",
+   "safety4sea"
   ],
   "title": "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
   "topic": "Vessel incident off Oman coast",
@@ -39547,7 +39568,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 122,
+    "hours": 123,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.1,
@@ -39578,25 +39599,25 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 170,
+    "hours": 171,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 148616
+    "views": 148935
    },
    {
     "channel": "Unreal Zone",
-    "hours": 98,
+    "hours": 99,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 79072
+    "views": 79182
    },
    {
     "channel": "Unreal Zone",
-    "hours": 194,
+    "hours": 195,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.0,
@@ -39627,12 +39648,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 26,
+    "hours": 27,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 85744
+    "views": 87611
    },
    {
     "channel": "Unreal Zone",
@@ -39669,12 +39690,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 27,
+    "hours": 28,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 1.5,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 89551
+    "views": 92599
    }
   ]
  },
@@ -39705,7 +39726,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 5.6,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 63967
+    "views": 64597
    }
   ]
  },
