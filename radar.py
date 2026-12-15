@@ -835,7 +835,7 @@ def yt_pulse():
         for v in vids:
             h = max(0.5, (NOW - v["pub"]).total_seconds() / 3600)
             if h > 48 or v["views"] < 1000: continue
-            out.append({"channel": ch["name"], "title": v["title"], "vid": v["vid"], "views": v["views"],
+            out.append({"channel": ch["name"], "comp": bool(ch.get("comp")), "title": v["title"], "vid": v["vid"], "views": v["views"],
                         "hours": round(h, 1), "vph": int(v["views"] / h), "x": (lambda x: round(x) if x >= 10 else round(x, 1))(v["views"] / med) if med else 0})
         return out
     from concurrent.futures import ThreadPoolExecutor
@@ -1003,7 +1003,9 @@ def run_world(send=True, force=False):
     for v in pulse:  # so is a big channel's video far above its normal (proof of demand); not highlight channels
         big = v["x"] >= W.get("yt_outlier_ratio", 5) and v["views"] >= W.get("yt_outlier_views", 200000)
         local_break = v["x"] >= W.get("yt_local_ratio", 30) and v["views"] >= W.get("yt_local_views", 80000)
-        if v["channel"] not in no_group and (big or local_break):
+        # a competitor of our channels taking off (operator 2026-12-15: news channels first, competitors as well)
+        comp_break = v.get("comp") and v["x"] >= W.get("comp_ratio", 5) and v["views"] >= W.get("comp_views", 30000)
+        if v["channel"] not in no_group and (big or local_break or comp_break):
             clusters.append({"cid": hid("yt " + v["vid"]), "outlets": [], "n": 0, "headlines": [v["title"]],
                              "link": f'https://youtu.be/{v["vid"]}', "title": v["title"],
                              "first": iso(NOW - timedelta(hours=v["hours"])), "niches": ["YOUTUBE"], "auth": True})
@@ -1113,6 +1115,7 @@ def run_world(send=True, force=False):
     ready = []
     for key, s in stories.items():
         if not eligible(s) or key in sent_keys and not s.get("sent"): continue
+        if not tg_niche_ok(s.get("niche"), s.get("size", 0)): continue  # Telegram: our channels' niches only (2026-12-15)
         if NOW - parse(s.get("last_dev") or s["first"]) > timedelta(hours=36): continue  # too old to be news
         if s.get("sent"):  # an update only for a big new wave on a sent story, once
             if s.get("update_sent") or s.get("pot", 0) < 80 or not s.get("last_dev") \
@@ -1154,6 +1157,13 @@ def run_world(send=True, force=False):
             print(f'{s.get("pot",0):>3} s{s.get("size",0)} us{s.get("us",0)} v{s.get("visual",0)} {len(s["outlets"]):>3}o '
                   f'{"OK" if eligible(s) else "--"}{" dup" if s.get("dup_of_sent") else ""} {s.get("niche"):8} {s.get("topic")} [{s.get("visual_what","")}]'
                   + (f' | YT search: {y.get("n")} vids, best {k(y.get("best_vph",0))}/h' if y else ""))
+
+def tg_niche_ok(niche, size):
+    """Telegram goes only to the niches of the channels we run now (operator 2026-12-15: «we don't need that many news
+    in that alert»); the board keeps every niche. Some niches need a bigger event (tg_niche_min_size)."""
+    ok = W.get("tg_niches")
+    if ok and niche not in ok: return False
+    return size >= (W.get("tg_niche_min_size") or {}).get(niche, 0)
 
 def eligible(s):
     """A real, fresh, peaceful event (crime and sports included; war, politics, markets never)."""
@@ -1306,7 +1316,7 @@ def followups(stories, day, send):
         st = stories.get(r["key"])
         if st is not None: st["last_dev"] = iso(NOW)
         recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")]
-        if size >= W.get("followup_tg_size", 7) and not recent:
+        if size >= W.get("followup_tg_size", 7) and not recent and tg_niche_ok(f.get("niche"), size):
             text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
                     f'<b>{e(f["topic"])}</b> (first report {dm(f.get("first") or f["added"])})\n{e(wave["what"])}\n'
                     f'<a href="{e(wave["link"])}">{e(wave["headline"])}</a>'

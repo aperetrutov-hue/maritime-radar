@@ -127,10 +127,17 @@ world:
   min_outlets: 8         # distinct outlets in the last 36 h
   min_outlets_8: 6       # size 8
   min_outlets_huge: 4    # size 9-10, or a competitor already posted it
-  daily_max: 14          # Telegram: only the top (YouTube potential 72+); the full per-niche feed is board/
-  daily_max_huge: 18     # potential 88+ may go a little over
-  tg_min_pot: 72
-  tg_min_pot_size9: 64   # size 9-10 needs less (huge even without footage or US link)
+  # Telegram since 2026-12-15 (operator: «we don't need that many news in that alert»): only the niches of our
+  # channels FLIGHT / ENG / BOAT (ROAD = tunnels, bridges, highways; DISASTER = towns destroyed -> ENG), a higher bar,
+  # and few a day. Every other niche still goes to the board for future channels.
+  tg_niches: [FLIGHT, ENG, BOAT, ROAD, DISASTER, SPACE]
+  tg_niche_min_size: {SPACE: 9, DISASTER: 8, ROAD: 8}   # space only a failure/explosion-size event
+  daily_max: 4           # was 14
+  daily_max_huge: 6      # potential 88+ may go a little over (was 18)
+  tg_min_pot: 80         # was 72
+  tg_min_pot_size9: 72   # size 9-10 needs less (was 64)
+  comp_ratio: 5          # a competitor of our channels (comp: true below) at 5x its normal within 48 h...
+  comp_views: 30000      # ...and 30K+ views = proof the story is taking off
   board_min_pot: 40
   yt_check_min_pot: 62   # YouTube Data API search (100 units) for strong events: demand, competition, footage
   yt_checks_per_run: 3
@@ -292,9 +299,50 @@ world:
       - "(UFO OR UAP OR unidentified) (video OR footage OR sighting) (Pentagon OR Congress OR FAA OR pilots OR military)"
       - "(UAP OR UFO) (declassified OR \"files released\" OR hearing OR whistleblower) government"
   watch_channels:
-    - {id: UClV6fKPzI4wUrp-XTNrR-FQ, name: "American Weather System"}
-    - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "First Report News"}
-    - {id: UCT_yBgKSiwb3WP4ACPnF5nA, name: "What's Going on With Shipping?"}
+    # competitors of FLIGHT / ENG / BOAT (channels/COMPETITORS.json, 2026-12-15): a take-off here is a breaking signal
+    - {id: UCKSeyRvWndecj7oGZ6jr6jA, name: "Flying for Money", comp: true}
+    - {id: UC7bGK0A1weWfNaRfO0hGVdg, name: "Bilawal Sidhu", comp: true}
+    - {id: UCeRxxz9ByOqdd8A-0iF_Idg, name: "Mayday: Air Disaster", comp: true}
+    - {id: UCfCNU6LWB66VR48V58d2KOg, name: "Green Dot Aviation", comp: true}
+    - {id: UCXh6VKhioaeEaMQasii7IfQ, name: "TheFlightChannel", comp: true}
+    - {id: UCphqjYZxxzjNbONVmY-0J7Q, name: "blancolirio", comp: true}
+    - {id: UCKS-DNHu6BYk9fxH-jCdV_g, name: "Mini Air Crash Investigation", comp: true}
+    - {id: UCRSfQQpt1l7DEBZBuCk4fnw, name: "Pilot Blog", comp: true}
+    - {id: UCGnt6wuMPoof3bvYUDSODNw, name: "Wyngx", comp: true}
+    - {id: UCB389sx-L4Jiy79-K0kGUiA, name: "Fault Lines Official", comp: true}
+    - {id: UCdZhRs4wM7SgVXoP9WSW2yA, name: "Reconstructed", comp: true}
+    - {id: UCfDPwaVu8uF1_C4_uy6ntVw, name: "Rewynd3D", comp: true}
+    - {id: UCvg0ptslJ2rIiacMSUhMwVA, name: "MERIDIAN", comp: true}
+    - {id: UCGAiy7Po03FjOfwAI9ZvT2g, name: "3DCrash", comp: true}
+    - {id: UCaX40SkubWr4GCfHMaqnctA, name: "Maximus Aviation", comp: true}
+    - {id: UCMx2SGcXHp4FrNe5BOmHfwA, name: "CIVILDETECTIVE", comp: true}
+    - {id: UCMOqf8ab-42UUQIdVoKwjlQ, name: "Practical Engineering", comp: true}
+    - {id: UClb6yg8d7eoZF6vnL4e8mog, name: "Dark Records", comp: true}
+    - {id: UCXIkr0SRTnZO4_QpZozvCCA, name: "USCSB", comp: true}
+    - {id: UC0woBco6Dgcxt0h8SwyyOmw, name: "Megaprojects", comp: true}
+    - {id: UC6n8I1UDTKP1IWjQMg6_TwA, name: "The B1M", comp: true}
+    - {id: UCFXad0mx4WxY1fXdbvtg0CQ, name: "Fascinating Horror", comp: true}
+    - {id: UCc8gkrlruNjkbvhsqflBI1A, name: "Trace the Failure", comp: true}
+    - {id: UC-PK8qhi4XfP5Aua11FQtxw, name: "Current Reconstruction", comp: true}
+    - {id: UCsIimABfeRDqoWmdWO87XZg, name: "Sail Away Magazine", comp: true}
+    - {id: UCsE8PTncfn2Vga48jH46HnQ, name: "Oceanliner Designs", comp: true}
+    - {id: UCjw9YUv4UoA3d0V_Pc6zLTQ, name: "Brick Immortar", comp: true}
+    - {id: UC5_HIscbiDZM0dMX-nCksuA, name: "Casual Navigation", comp: true}
+    - {id: UCsfmMGC3TObdmW3lx_v9dfQ, name: "THE AFTERMATH", comp: true}
+    - {id: UC3l-MBGanXHD3UKJtkaQSAw, name: "Part-Time Explorer", comp: true}
+    - {id: UCU4MrOmalNBJHAK69q6ue9w, name: "Waterline Stories", comp: true}
+    - {id: UCwVBc3YzxbJjTJVrlL77MrQ, name: "Be The Captain", comp: true}
+    - {id: UCoftW9U27KfkNz5jFES7htg, name: "Mentour's Black Box", comp: true}
+    - {id: UC3Nvw5ABkcfv3yn47MXH5fg, name: "Keel Official", comp: true}
+    - {id: UCzUizabVH_AbuzWH0Wz-U_g, name: "Spammals", comp: true}
+    - {id: UC8Qfgv0uLScIH_VIItlYdwA, name: "Piston TV", comp: true}
+    - {id: UCYij_aWGl0Q31qzJ3sxpJZA, name: "Normalcy Bureau", comp: true}
+    - {id: UCLplh5wKoRNaq_QqX3dp-lQ, name: "AirBrief", comp: true}
+    - {id: UC1xaOCNeVbO9q9cnoCA-XaA, name: "atomic marvel", comp: true}
+    - {id: UCAVxoa11gRHcit9_onvTkMQ, name: "Ambrose Discovery", comp: true}
+    - {id: UClV6fKPzI4wUrp-XTNrR-FQ, name: "American Weather System", comp: true}
+    - {id: UCIjSMTyz7e5RH50jKxHBNLA, name: "First Report News", comp: true}
+    - {id: UCT_yBgKSiwb3WP4ACPnF5nA, name: "What's Going on With Shipping?", comp: true}
     - {id: UCeY0bbntWzzVIaj2z3QigXg, name: "NBC News"}
     - {id: UCBi2mrWuNuyYy4gbM6fU18Q, name: "ABC News"}
     - {id: UC8p1vwvWtl6T73JiExfWs1g, name: "CBS News"}
