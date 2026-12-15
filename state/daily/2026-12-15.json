@@ -1,5 +1,5 @@
 {
- "ai_calls": 205,
+ "ai_calls": 214,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,11 @@
    "conf": 100,
    "reason": "Creation of UN group specifically to protect seafarers caught in armed conflicts",
    "title": "UN Sets Up New Group To Protect Seafarers Caught In Armed Conflicts Worldwide"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulker struck in Strait of Hormuz with crew status ‘unknown’, says UKMTO"
   }
  ],
  "items": [
