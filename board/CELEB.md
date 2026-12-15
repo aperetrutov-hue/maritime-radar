@@ -1,11 +1,14 @@
-# News board — Tue 15 Dec 21:44 Vilnius
+# News board — Tue 15 Dec 22:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **80** 🎥 **Eamonn Holmes funeral** — Mourners and family gather in the UK for the funeral of television legend Eamonn Holmes.
-  - Angle: Eamonn Holmes Funeral: Devastated Ruth Langsford Walks Behind TV Legend’s Coffin · Show: funeral procession
-  - 0 outlets · first report 29 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **80** 🎥 **Eamonn Holmes funeral** — Mourners and family gather in the UK for the funeral of veteran television presenter Eamonn Holmes.
+  - Angle: Heartbreaking Scenes as TV Icon Eamonn Holmes Laid to Rest · Show: funeral cortege video
+  - 0 outlets · first report 30 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **60** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Avengers Doomsday premiere in Los Angeles brings Marvel stars together for a special tribute.
+  - Angle: Avengers: Doomsday Premiere Brings Major Marvel Reunions · Show: premiere red carpet · Next: movie release
+  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5)
 - **55** 🇺🇸 **Jamey Johnson tour cancellation** — Country music star Jamey Johnson cancels the remainder of his 2026 tour dates due to a family emergency.
   - Angle: Jamey Johnson cancels final tour dates due to family emergency · Show: artist photos · Next: Health update from management
   - 3 outlets · first report 29 h ago · [news](https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html)
