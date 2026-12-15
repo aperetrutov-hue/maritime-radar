@@ -1,5 +1,5 @@
 {
- "ai_calls": 164,
+ "ai_calls": 165,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two missing from cargo ship, tanker abandoned after fire amidst ongoing attacks in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Conflicting Hormuz mine reports raise fears for tanker crews and US gas prices"
   }
  ],
  "items": [
@@ -1294,6 +1299,34 @@
    "story": "pipe-freezing-temperature",
    "title": "AM Freezing with Slick Spots, Patchy Dense Fog",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sterling-i190-van-crash",
+   "title": "Driver rescued after van crashes into rock ledge on I-190 in Sterling",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "ferry-landing-house-fire",
+   "title": "Fire department responds to house fire at Ferry Landing",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "vinings-cumberland-pkwy-crash",
+   "title": "Crash shuts down all lanes on Cumberland Pkwy NB in Vinings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "predictwind-fuel-saving-tools",
+   "title": "Go With the Flow - Part 2: Proper Use of Current Can Lead to Big Savings in Time and Money",
+   "us": false
   }
  ],
  "morning_sent": true,
