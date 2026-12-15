@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 46,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: Why Did Anyone Save USS Slater?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz"
   }
  ],
  "items": [
