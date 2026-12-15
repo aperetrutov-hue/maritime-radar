@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 26,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's armed forces say 3 more oilers ablaze in Strait of Hormuz after hitting mines"
   }
  ],
  "items": [
