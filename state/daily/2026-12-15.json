@@ -1,5 +1,5 @@
 {
- "ai_calls": 154,
+ "ai_calls": 155,
  "alerts": [],
  "blocked": [
   {
@@ -1148,6 +1148,34 @@
    "score": 10,
    "story": "cement-smuggling-arrests",
    "title": "10 ‘smugglers’ with 700 bags cement held",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "surfing-aging-shane-dorian",
+   "title": "Sexy Senior Shane Dorian On The Decrepitude That Spares No Surfer, Kelly Slater Included",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "zurich-sailor-disappearance-updates",
+   "title": "A Zurich-based round-the-world sailor disappeared without a trace four years ago—now there are new developments",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-south-america-season",
+   "title": "MSC’s Five-Ship Season in South America in Full Swing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-submersibles-deep-sea-dives",
+   "title": "China’s two crewed submersibles complete 235 deep-sea dives in 2026",
    "us": false
   }
  ],
