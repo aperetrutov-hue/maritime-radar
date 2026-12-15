@@ -1,5 +1,5 @@
 {
- "ai_calls": 398,
+ "ai_calls": 402,
  "alerts": [],
  "blocked": [
   {
@@ -2535,6 +2535,55 @@
    "story": "europe-cocaine-tsunami-seizures",
    "title": "European Cocaine Seizures Hit Record Levels",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Cruise ship killing: Judge orders stepbrother be taken into US Marshals' custody",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orca-conservation-dogs-salmon",
+   "title": "Scientists use poop-sniffing dogs to monitor endangered southern resident orcas as salmon declines and re",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orca-conservation-dogs-salmon",
+   "title": "From the Streets to the Seas: Eba the Whale Dog, Sniffing Out Clues to Orca Survival",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "stolen-sailing-boat-turkish-court",
+   "title": "Turkish man given 3-year suspended prison sentence for stealing seized sailing boat from port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "halima-shipwreck-artemisa-reefs",
+   "title": "The sinking of the Halima causes damage to reefs and debris along the coast of Artemisa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "‘How It Didn’t Sink Is Beyond Me’: Tourist Recalls NYC Ferry Collision Near Staten Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "saam-atalaya-panama-fleet",
+   "title": "SAAM Atalaya Joins SAAM Towage Panama Fleet",
+   "us": true
   }
  ],
  "morning_sent": true,
