@@ -1,5 +1,5 @@
 {
- "ai_calls": 138,
+ "ai_calls": 139,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,31 @@
    "conf": 90,
    "reason": "Transport and delivery of Russian diesel linked to sanctions and shadow fleet activities related to the Ukraine war.",
    "title": "Tanker carrying Russian diesel set to unload in Brazil following weeks-long halt off US coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran adds 22 ships to Strait of Hormuz blacklist"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "EU to blacklist 74 more shadow fleet vessels under new sanctions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Projectile hits outbound LNG tanker in Strait of Hormuz, sparks fire"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on seafarers and commercial tankers in the Middle East conflict zone.",
+   "title": "Middle East latest attacks leave two seafarers missing and over 30 VLCCs out of service"
+  },
+  {
+   "conf": 90,
+   "reason": "UN coordination group formed to protect seafarers operating in active conflict zones.",
+   "title": "MSC 112: UN launches coordination group to protect seafarers in conflict zones"
   }
  ],
  "items": [
@@ -1069,6 +1094,13 @@
    "score": 20,
    "story": "methanol-electric-container-ship-delivery",
    "title": "A2B Online's first methanol-electric container ship delivered",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "matsya-6000-deep-sea-submersible",
+   "title": "Explained | Human deep sea submersible ‘Matsya 6000’",
    "us": false
   }
  ],
