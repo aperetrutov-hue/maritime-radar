@@ -1,5 +1,5 @@
 {
- "ai_calls": 367,
+ "ai_calls": 377,
  "alerts": [],
  "blocked": [
   {
@@ -2417,6 +2417,83 @@
    "story": "asuka-ii-generator-fire-drifts",
    "title": "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seabourn-encore-drydock-enhancements",
+   "title": "Seabourn Encore: How to Book Its New Head Spa",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "lexington-park-three-notch-road-crash",
+   "title": "One Injured Following Three-Vehicle Crash On Three Notch Road In Lexington Park",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "measles-outbreak-deaths",
+   "title": "Five more die with measles symptoms in 24 hours",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dingmans-bridge-viral-video",
+   "title": "Toll Bridge Owned by Private Company Over Delaware River Speaks Out After Viral Video",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bondi-lifeguard-rescue-viral",
+   "title": "When the Bondi lifeguard rescues the couple from a rip.....but watch what happens after the lifeguard drops them back to shore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-festivale-float-out",
+   "title": "CCL's newest ship Carnival Festivale floated out at Meyer Werft Papenburg (Germany)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "samudrayaan-first-crewed-dive",
+   "title": "Samudrayaan’s First Crewed Dive Into The Ocean Likely By April 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "sister-bay-liberty-grove-fire",
+   "title": "\"Firehouse\" Features Sister Bay-Liberty Grove Fire Department",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "interstate-multi-vehicle-crash",
+   "title": "Multi-vehicle crash causes morning delays on interstate",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pipe-masters-live-chat",
+   "title": "Live Chat Day 2 Of The Pipe Masters: “We Need Never Be Ashamed Of Our Tears”",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "paddlewheeler-auction-broker",
+   "title": "Paddlewheeler Auction: Brit Boat Brokerage Boss Books To Bid",
+   "us": true
   }
  ],
  "morning_sent": true,
