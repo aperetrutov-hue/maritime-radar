@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 07:22 Vilnius
+# News board — Tue 15 Dec 07:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 17 outlets · first report 34 h ago · YT best: FOX 5 New York 104K in 13.8h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDRwSzFxT0Q4TjRRemh5TnFqUG9ZVzdTcE9nM2E1amloMmpNME01cU1uQWlfSWR4emFmRXFyamFMTENPOEN5dEtweWdjMXkxN3hhdF9mOVRySW1FRWxzQXBkazlySlVDVHZCZmY3U3p1TG9icGxFY1c3THYzZ0ZoaU5DeDFyR2taVm5RYmdpQnZ4NE1IcTJvczhySznSAaIBQVVfeXFMTUF4V3lQOFVGTUtGSHkxdVZpY1hNUmlfUGpvUkRxQzlJWjhvOEdhUHU2dDZybjhaMFlsNG1QcjBrYV9KSnUzUEZMZVZMZTVKRWhYanlyY2VJcS1iVkFvQ1VaXzNHeDRKQUFHWXpRU25EVHFraGExcTUwc3BRMjFZZy1ILWlKSHlzWVBLS3A0cnBlbXNpVEFQcFpPR2ppRUxaQkhB?oc=5)
 - **82** 🇺🇸 🎥 📨 sent **Severe storms and hail hit Florida** — Severe thunderstorms brought heavy rain, damaging winds, and tornado warnings across Central Florida.
   - Angle: Tornado watch extended for Central Florida as severe storms batter region · Show: severe storm flooding · Next: Storm damage assessment
-  - 12 outlets · first report 38 h ago · YT best: Gulf Coast News 253K in 25.9h · [news](https://youtu.be/ZHzc-isqFK0)
-- **47** 📹 **Cyclone Kani Maldives impacts** — Rare Cyclone Kani leaves one person dead, grounds 86 flights, and affects over 90,000 people across the Maldives.
-  - Angle: Cyclone Kani Leaves One Dead and Over 90,000 Affected in Maldives · Show: storm damage aerials · Next: disaster relief update
-  - 11 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE5US25sU2pQRXBRQk0tNXh0WWt1SmJMTTFtU045ZWlFRmZ6aUMtLXZON1dpSDVfb1JvQXFkSWR1dXhPS01OSWJJVWZ3U2RnQk05U1lobWJUd1ljajVzd3g4c2N6Ny1GNzFCOGJIbzhR0gFuQVVfeXFMTlRLbmxTalBFcFFCTS01eHRZa3VKYkxNMW1TTjllaUVGZnppQy0tdk43V2lINV9vUm9BcWRJZHV1eE9LTU5JYklVZndTZGdCTTlTWWhtYlR3WWNqNXN3eDhzY3o3LUY3MUI4YkhvOFE?oc=5)
+  - 12 outlets · first report 39 h ago · YT best: Gulf Coast News 253K in 25.9h · [news](https://youtu.be/ZHzc-isqFK0)
+- **47** 📹 **Cyclone Kaani damage Maldives** — NDMA reports that nine islands, including 9 health centers and 27 schools, sustained heavy damage from tidal swells caused by Cyclone Kaani.
+  - Angle: Nine Islands Sustained Damage From Tidal Swells Triggered by Cyclone Kaani · Show: flooded island damage aerials · Next: Damage assessment completion
+  - 11 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ONkdteUdjVTJiQzY0a0RncXhNX0ItMHQwTUdoak9CRDlsT1RNU2M2YjNFWXlFaGh4M1lN?oc=5)
