@@ -1,8 +1,11 @@
-# News board — Wed 16 Dec 00:18 Vilnius
+# News board — Wed 16 Dec 00:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **71** 🇺🇸 🟢 open field **Holiday online shopping scams warning** — Scammers used fake online stores to target holiday shoppers.
+  - Angle: Scammers Use Fake Online Stores to Target Holiday Shopping Customers · Show: fake website screenshots · Next: bank compensation reports
+  - 26 outlets · first report 35 h ago · YT best: WSB-TV 171K in 17.7h · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU0FJdTBacmUzYlBWME1tUVlqMjN5dVY4WmhoTWVLd1VTS0g2NFJUU2dMam1MOV9rdXdWaGU3OXB5a3VUd3F2X3hra2dIV2xPVU9veWtwODh1R2xfYmQzYUlSMW41UVJTalA0a01BMTBRdUNrMUdadkljUjFWc1NwTWRLUER2Z25xbm9SX0VTSnA1M28tdk9JSFJjMkxtaldsbkJ1VnM3bVJjZ09rVkJrV2lpZlhkSGtJUFNuZjhCOHlMdWExSi1RaWM1YWhFMFV1M0M3NGpvM2tfSzNYRmdZZmZsSm9iOEdOanY0Y2FKdUZEbURBTXhiemx3?oc=5)
 - **56** 🇺🇸 📹 **California doctor Medicare fraud extradition** — A California doctor who fled to Spain with a secret passport following a Medicare fraud plea was successfully extradited back to the United States.
   - Angle: California Doctor Who Fled to Spain After Medicare Fraud Plea Is Extradited to US · Show: mugshot and airport extradition photos · Next: federal court arraignment
   - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxONGZYeXVoVTZjNzZpd0l0cTFjcFl3TjVkNElnaDZEbzAwWWdRSUVmS1BIeGQ5OGo4RFhpakpZeFhWREhjclpWMWc0aXpnMWozR0hsMF8tOWdWSHYzTHUtY2RSZUZJZUZmeWNNTjNRTzYzSzdhWmN1dHlUSHQ3a3FjTEF1OTBVY1Z4X2VfbU9DRV9VWXZIbVI4TVVUaGdQSDZJR3Z4eFNWZURWaVVOUFJXSTNMRjRzQml2NUFmNA?oc=5)
