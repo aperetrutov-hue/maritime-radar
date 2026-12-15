@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 04:28 Vilnius
+# News board — Tue 15 Dec 04:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 56 outlets · first report 24 h ago · YT best: Firstpost 387K in 15.4h · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5)
 - **83** 🇺🇸 📨 sent **Meta Instagram WhatsApp global outage** — Major Meta platforms including Instagram, Facebook, and WhatsApp suffered a massive global outage before gradually recovering.
   - Angle: Meta Restores Instagram, Facebook, and WhatsApp After Massive Worldwide Outage · Show: app error screenshots · Next: root cause report
-  - 31 outlets · first report 21 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
-- **76** 🇺🇸 📹 🟢 open field **Dangerous AI incident warning** — UK officials and tech leaders warned that a dangerous AI incident could be weeks away following recent government website hacks.
-  - Angle: Dangerous AI incident could be just weeks away, UK officials warn after hacks · Show: tech officials speaking · Next: Government cybersecurity report
-  - 6 outlets · first report 21 h ago · YT best: Fox News Clips 134K in 14.2h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU9FUl9DX0lyWjMyTG1MTHJOYUNwajMwWGdVVXVqNXJwR2p5WjUwdmVvcy1FclNlMzdNeU11MDNCLWpuc0RMYjJ0QzhLMTRCMTB3azIxZzV5ZVNKMzZyMEtOT19HN2UwQUdnOHBMWXdQQUFObHh1N2o1SDdVbjRIMjI4MWlYQzlPRVdkZ2ZZZFRNMmxZVWx4aTZlX2FrRHk4Q1k2THY0ZlpkRFVNT29J?oc=5)
-- **71** 🇺🇸 **Flair Airlines data breach scam emails** — A massive airline and airport data breach exposed the personal and passport details of over 675,000 passengers.
-  - Angle: Major Airline Data Breach Exposes Personal Details of Hundreds of Thousands of Passengers · Show: cybersecurity warning · Next: privacy commissioner report
-  - 27 outlets · first report 28 h ago · YT best: Fox News Clips 103K in 10.8h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0VRclJWYVpiRXVleUp4SFdYN2RMbER0anRETDNXT09ZRERxTWR0X1A3UW1tWXNkb2t4QjQ4WHhBVUFHUzhhWXBJQXBLeHkwTVFULVZlLVg0ZkpmUmIwUWRTb3Y0SDVrM3gtcU9RcU9Pa3FDVGMyWnVfV3d5WEItR3l5OUZqWFUwczJtTVFHMmE?oc=5)
+  - 31 outlets · first report 22 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
+- **76** 🇺🇸 📹 🟢 open field **Microsoft flaw US agencies hack** — Hackers utilized a major Microsoft vulnerability to target over 80 federal, state, and local government agencies.
+  - Angle: AI-Powered Hackers Target Over 80 US Agencies Using Microsoft Flaw · Show: cybersecurity advisory documents · Next: CISA patch advisory update
+  - 12 outlets · first report 21 h ago · YT best: Fox News Clips 134K in 14.2h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk45YkZOYjFLWU5tcWpvTC1ZXzdnS3hmM3JGd1REZlMyZ01vV3VrZ3gwUDVvYUphTG5zOGJVb05nTW45VlI2TjByTmpNQmdvRnhxVUk4VzRKQjBDc3RmQzZWTWtZbUxVLXk2bmdMOUh4V2Q3bUU5OEE3MjR2QlV2dW81Ym1pM2o1bk1WcXNjTlNhMzk0?oc=5)
+- **71** 🇺🇸 **Flair Airlines data breach scam** — Flair Airlines warned customers about convincing scam emails following a customer data security breach.
+  - Angle: Flair Airlines Warns Customers of Convincing Scam Emails After Data Breach · Show: warning emails · Next: privacy commissioner report
+  - 30 outlets · first report 29 h ago · YT best: Fox News Clips 103K in 10.8h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei03d0RFbGdEMTRkN2ZRaWRFdDNHZ09XOVNtUy1IWEZRUG1UcHhzYjdNUzgtcmZwQ2QtRE1rUkEyb0k2Q1ZSczc4VTJGaDZ0RkhTR2YwbG1ERUZ4NkxmdmZBUGd4X1pfZjB5eUtRYXFPMFJNZmhyaVdWRjdkWHhCMmVwQ0JILU5FUXpGbXpjMFU1bnFjVm9DREdZNTM4aVhCVDkzMG9yQ01Ca09USzQwZXlTV1lEWVVTcXlGeFphbTZPUVRMbGV3RWJvNE5OSG5HVnNEMVJDSzVIUEVKcmUw?oc=5)
 - **61** 🇺🇸 **OpenAI launches computer control agent** — OpenAI rolls out new features allowing users to control their computers by voice at human speed.
   - Angle: OpenAI Rolls Out New Voice Computer Control Feature · Show: AI interface screenshots · Next: User beta feedback reports
   - 6 outlets · first report 8 h ago · [news](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed)

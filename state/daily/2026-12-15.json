@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 50,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Condemnation of Iranian military attacks on Kuwait in a regional conflict context",
+   "title": "Mideast countries, regional blocs condemn Iranian attacks on Kuwait"
   }
  ],
  "items": [
@@ -467,6 +472,62 @@
    "story": "carnival-festivale-float-out",
    "title": "Carnival Marks Float Out of New Ship Carnival Festivale",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "panama-canal-hybrid-tugs-floating-pier",
+   "title": "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chinese-builder-psv-order",
+   "title": "Chinese builder secures order for two PSVs with options for two more",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "bright-field-ship-disaster-anniversary",
+   "title": "New Orleans remembers 1996 Bright Field ship crash that slammed into Riverwalk",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mableton-car-house-crash",
+   "title": "Family details injuries after Jeep crashes into Mableton home",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "Jema gas tanker explosion: Security agencies in Bono East Region launch investigation into incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "cancun-officers-capture-tulum-most-wanted",
+   "title": "Cancun officers capture Tulum Most Wanted in relation to two murders that left three dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "margaritaville-at-sea-beachcomber-makeover",
+   "title": "Margaritaville’s Largest Ship Beachcomber Crosses Atlantic After Belfast Makeover",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "containership-ambition-grounded-western-scheldt",
+   "title": "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
+   "us": false
   }
  ],
  "morning_sent": false,
@@ -485,7 +546,8 @@
   "china-gansu-earthquake",
   "indiana-mall-shooting",
   "rocket-lab-viasat-launch",
-  "kilauea-volcano-eruption"
+  "kilauea-volcano-eruption",
+  "howe-police-department-resignation"
  ],
  "yt_searches": 0
 }
