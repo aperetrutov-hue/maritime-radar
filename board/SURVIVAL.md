@@ -1,14 +1,14 @@
-# News board — Tue 15 Dec 10:16 Vilnius
+# News board — Tue 15 Dec 10:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **82** 🇺🇸 📹 📨 sent **missing-howard-university-student-found** — A missing Howard University dental student was located in an ICU after being struck by a car in Washington D.C.
   - Angle: Missing Howard University Dental Student Found In ICU After Being Hit By Car · Show: hospital interview · Next: family medical update
-  - 0 outlets · first report 20 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
+  - 0 outlets · first report 21 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
 - **62** 🇺🇸 📹 **Hernando County cave diver death** — A 51-year-old diver is recovered dead from about 200 feet deep in Florida's notoriously dangerous Eagle's Nest cave system.
   - Angle: Body of Diver Recovered from Hernando County's Deadliest Eagle's Nest Cave System · Show: cave recovery operation · Next: Medical examiner report
-  - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeV9Gc20tUTdVTzd0VF9jYVRwcEFGVzJMZ1EyOGJfWU51RGZmMllkTWEyNEFyRTFWdUlZY1NiYzFjcWJ5NlNzWGI5Ykl1R05objZSTmtmY1RjZmZZUE9QbmdwNll3TE5uX0hiWHFib1dpTDUyNVprQjBsVFpTcTNTYQ?oc=5)
+  - 7 outlets · first report 34 h ago · YT best: Unexplained archives 18 in 8.8h · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeV9Gc20tUTdVTzd0VF9jYVRwcEFGVzJMZ1EyOGJfWU51RGZmMllkTWEyNEFyRTFWdUlZY1NiYzFjcWJ5NlNzWGI5Ykl1R05objZSTmtmY1RjZmZZUE9QbmdwNll3TE5uX0hiWHFib1dpTDUyNVprQjBsVFpTcTNTYQ?oc=5)
 - **60** 🇺🇸 📹 **body-climber-recovered-dragontail-peak** — Rescue crews successfully recovered the body of Washington climber Justin Sackett from Dragontail Peak after weather delays.
   - Angle: Body of Washington Climber Justin Sackett Recovered Near Leavenworth After Weather Delays · Show: mountain recovery footage
   - 3 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZk1nV1l5WG5VMGp5MV9wVkdfOHJxdHUyVnZkZ0dCUFpRSVdlQXpYUnNRRzAwRm00QWVTdDRBNzY2VktLNUNyUGJObmlNcUg2UlVQLVozbE11bXBXdkVpZHZDb3ZTcGJkX0dFRWJrUFZ0dllkdHBYNVpOcXZ2LTdCQzZERTBySFdYdVFESjZrajZQZklRZGFpRklJS3dTeVlISnI5NklnanJKMnpUQ3NNVjJKZk1UakJadDU5eWR0RW9tRGsxMGx6UHBhVUNzM29zVzNB?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 101,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Sixth Violating Oil Tanker Catches Fire in Eastern Hormuz Strait"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says 3 oil tankers ablaze in Strait of Hormuz after hitting mines"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacks and conflict-related shipping disruptions in the Middle East",
+   "title": "Iran takes out 30 VLCCs after nearly 200 tanker attacks in Middle East"
   }
  ],
  "items": [
@@ -929,6 +939,20 @@
    "score": 25,
    "story": "fountain-city-tug-delivery",
    "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hd-hyundai-safety-deficiencies",
+   "title": "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "florida-storm-system-weather",
+   "title": "First Alert Weather Extra: Strong storm system impacts central Florida",
    "us": true
   }
  ],
