@@ -1,5 +1,5 @@
 {
- "ai_calls": 397,
+ "ai_calls": 398,
  "alerts": [],
  "blocked": [
   {
@@ -303,18 +303,18 @@
    "title": "Asia-US container rates should fall but remain above pre-war levels"
   },
   {
-   "conf": 95,
-   "reason": "Piracy and attacks in the Gulf of Aden tied to regional conflict zones off Yemen",
+   "conf": 90,
+   "reason": "Piracy and militant attacks in the Gulf of Aden tied to regional conflict zones",
    "title": "Bulker Damaged During Third Failed Hijacking in a Week in the Gulf of Aden"
   },
   {
    "conf": 90,
-   "reason": "Unauthorized boarding off the coast of Yemen amid regional maritime security threats",
+   "reason": "Unauthorized boarding of a bulk carrier off the coast of Yemen",
    "title": "Unauthorized Individuals Board Bulk Carrier off Yemen"
   },
   {
    "conf": 85,
-   "reason": "Lawsuit directly challenges supertanker freight pricing disruptions caused by the Iran war",
+   "reason": "Lawsuit challenging freight pricing directly tied to Iran war disruptions",
    "title": "UK Court Rejects Lawsuit by Mercuria Against Baltic Exchange Freight Pricing"
   }
  ],
@@ -2512,28 +2512,14 @@
   },
   {
    "breaking": true,
-   "score": 75,
+   "score": 72,
    "story": "iconsiam-pier-ferry-collision",
    "title": "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 20,
-   "story": "lake-diefenbaker-aircraft-collision-report",
-   "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes",
    "us": false
   },
   {
    "breaking": false,
-   "score": 15,
-   "story": "jordan-porter-trial",
-   "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 35,
+   "score": 30,
    "story": "carnival-liberty-brooklyn-homeport-2028",
    "title": "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises",
    "us": true
