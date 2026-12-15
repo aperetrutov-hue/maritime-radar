@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,27 @@
    "story": "giles-county-house-fire",
    "title": "One person found dead after Giles County house fire",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "merritt-parkway-gas-tanker-crash",
+   "title": "Greenwich Fire Dept Releases Additional Details on Merritt Parkway Truck Crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fort-bend-school-bus-crash",
+   "title": "Fort Bend County school bus driver accused of DWI, crashing into Taco Bell",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "worlds-oldest-person-dies",
+   "title": "Born before Titanic, U.S. woman who has outlived all her children makes history as world’s oldest person",
+   "us": true
   }
  ],
  "morning_sent": false,
@@ -233,7 +254,8 @@
   "father-child-train-incident",
   "china-gansu-earthquake",
   "indiana-mall-shooting",
-  "rocket-lab-viasat-launch"
+  "rocket-lab-viasat-launch",
+  "kilauea-volcano-eruption"
  ],
  "yt_searches": 0
 }
