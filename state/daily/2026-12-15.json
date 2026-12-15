@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -312,6 +312,27 @@
    "story": "greer-18-wheeler-highway-crash",
    "title": "Crews respond after 18-wheeler slides off highway in Greer",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "teen-e-bike-rider-collision-anza",
+   "title": "Teen E-Bike Rider Dies in Collision with Pickup in Anza",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orcas-wales-iberian-investigation",
+   "title": "Killer Whales Seen Off Wales Twice in One Week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chinese-yard-standardised-flng-portfolio",
+   "title": "Chinese yard launches standardised FLNG portfolio with capacities up to six million tonnes per year",
+   "us": false
   }
  ],
  "morning_sent": false,
