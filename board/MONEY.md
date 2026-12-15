@@ -1,26 +1,23 @@
-# News board — Tue 15 Dec 11:43 Vilnius
+# News board — Tue 15 Dec 12:12 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **100** 🇺🇸 🎥 📨 sent **G20 summit Florida** — President Trump hosts world leaders including Xi Jinping and Indian officials for the G20 summit and banquet dinner in Florida.
-  - Angle: President Trump hosts global leaders for G20 banquet dinner at Mar-a-Lago in Florida · Show: G20 summit live footage · Next: summit closing statements
-  - 7 outlets · first report 21 h ago · YT best: Forbes Breaking News 101K in 1.4h · [news](https://youtu.be/pSEiVhvmKJE)
-- **57** 🇺🇸 **Princess Diana revenge dress auction** — Princess Diana's famous 'revenge dress' sold at auction for nearly $7.2 million, shattering world auction records for a fashion garment.
-  - Angle: Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction · Show: Princess Diana revenge dress
-  - 6 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikwJBVV95cUxQQzBDSnJaZGIyYkhiWHJPdGVJWG5uLVBnOUlLdHV2dVdKSV9DNVdZWUlfdzJhOFJRZE9lOWtWQUU0Vjc4QjRWdElWOThUZnZKX0lyQUZZQWFDenhRYlpJZ09XM2tUWkpBSC15d2RtVmxmRXc2N3NzMXI2eXlieXRMeFdsLUVjTk1Ud2ZRZXU3cHlfbXJFVEh3OEdHTFY5TDUwMlBVZzQ1VFNMZEdJNDdacFNMdURNeW5CdjVwRlA2dF9wU3JKU0RndHNGQjlfLVpISHZBY0JfRlJ3MUxBblpMSlpMdDh5ZTdlbUNxNnBwWGcwVExMZjFUbHB3bUplWWN1cHNFcVgxa1kxRVp0c0NidGxJaw?oc=5)
 - **55** 🇺🇸 **Consumer impersonation scams warning** — Amazon, Flair Airlines, and regional utilities issued public alerts warning customers against sophisticated email and phone impersonation scams.
   - Angle: Amazon, Utilities, and Airlines Issue Urgent Warnings Over Impersonation Scams · Show: scam email screenshots
-  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei03d0RFbGdEMTRkN2ZRaWRFdDNHZ09XOVNtUy1IWEZRUG1UcHhzYjdNUzgtcmZwQ2QtRE1rUkEyb0k2Q1ZSczc4VTJGaDZ0RkhTR2YwbG1ERUZ4NkxmdmZBUGd4X1pfZjB5eUtRYXFPMFJNZmhyaVdWRjdkWHhCMmVwQ0JILU5FUXpGbXpjMFU1bnFjVm9DREdZNTM4aVhCVDkzMG9yQ01Ca09USzQwZXlTV1lEWVVTcXlGeFphbTZPUVRMbGV3RWJvNE5OSG5HVnNEMVJDSzVIUEVKcmUw?oc=5)
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei03d0RFbGdEMTRkN2ZRaWRFdDNHZ09XOVNtUy1IWEZRUG1UcHhzYjdNUzgtcmZwQ2QtRE1rUkEyb0k2Q1ZSczc4VTJGaDZ0RkhTR2YwbG1ERUZ4NkxmdmZBUGd4X1pfZjB5eUtRYXFPMFJNZmhyaVdWRjdkWHhCMmVwQ0JILU5FUXpGbXpjMFU1bnFjVm9DREdZNTM4aVhCVDkzMG9yQ01Ca09USzQwZXlTV1lEWVVTcXlGeFphbTZPUVRMbGV3RWJvNE5OSG5HVnNEMVJDSzVIUEVKcmUw?oc=5)
 - **55** 🇺🇸 **Federal charges accusing James Comey of leaking to media are dismissed** — A federal judge dealt a blow to the Justice Department by throwing out charges accusing former FBI Director James Comey of leaking classified information.
   - Angle: Judge throws out federal charges against former FBI Director James Comey · Show: court documents · Next: Justice Department response
-  - 4 outlets · first report 12 h ago · YT best: Forbes Breaking News 3K in 0.8h · [news](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
-- **55** 🇺🇸 **Powerball jackpot December 2026** — The Powerball jackpot climbs to $43 million as multi-million dollar winning tickets are sold across several states.
-  - Angle: Powerball Jackpot Reaches $43 Million as Players Score Big Wins Across US · Show: lottery ticket and store photos · Next: drawing
-  - 37 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTFBENDVOX1pNNUpXOXJXX0tzTFM1MzZidVhfY05ERmlxcU90VWRLSmpfRFVmRnJmUFFkOUJTVGlaSVhsNU1PR1lFdXpIM2R0SVFtdVdtcXJKVEMyX2ZINmRxaG1wRmpHTHpZSG5taUd1Vjk?oc=5)
-- **52** 🇺🇸 📹 **LiveWire files bankruptcy** — Harley-Davidson's electric spinoff LiveWire files for Chapter 11 bankruptcy with plans to sell off assets.
-  - Angle: Harley-Davidson’s electric brand LiveWire files for US Chapter 11 bankruptcy · Show: electric motorcycles and logo · Next: asset auction hearing
-  - 12 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3FWM2ZEaDlGZ0dyQ1Fkb0lKbzlwU1Q4aUJvd05vM2dtV2pkWjhlREJkcF9fOXVVeDhULUNKUy1hbjNsb3ZQOHphZHZJeE1oTVhQZGhwemJ5enNQMm9TTW5ET180b2RoekNfMVE0cUVEQzFkdGp5WWt2RXRnc2tja25hNGdOTm5FVklKMy10aFlDOVQ3bWxnUjZndGM0XzI5UHFIME5QQ1Q1a2lZc1lmT2ZQR0o?oc=5)
+  - 4 outlets · first report 13 h ago · YT best: Forbes Breaking News 3K in 0.8h · [news](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
+- **55** 🇺🇸 **Powerball jackpot December 2026** — Winning numbers were drawn for the $29 million Powerball jackpot on Monday, December 14, 2026.
+  - Angle: Powerball winning numbers for December 14 $29 million drawing · Show: lottery graphic · Next: Next drawing jackpot update
+  - 38 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLU1YN2h6RTNXSEEyUWVhYnpHSGZwTDcyNDR3cm14UHZxVDdxeTRlSTN6amtZMklobHgwTEF4QXdpWjh5aVk4V1JSM1p1aWYwX3hYSkxwVHFyaEtCZGZrck9UN1pGd0lrZGloUXJmUWx6OXFybS1sR1hXY0FDM3JtdDhwbHRQQWFZWWs5Ui0tQ2hiSHkzSVZQT0s2enk5cUlzall4a1QyVEx1WndBVTdBY0tlOGtpSEd1NzVKRmdfaDZCWlRTb284T3U2d1NNSnprcVg4amliSkR4OEtNVDl3?oc=5)
+- **53** 🇺🇸 **Princess Diana revenge dress auction** — Princess Diana's famous 'revenge dress' sold at auction for nearly $7.2 million, shattering world auction records for a fashion garment.
+  - Angle: Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction · Show: Princess Diana revenge dress
+  - 6 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMikwJBVV95cUxQQzBDSnJaZGIyYkhiWHJPdGVJWG5uLVBnOUlLdHV2dVdKSV9DNVdZWUlfdzJhOFJRZE9lOWtWQUU0Vjc4QjRWdElWOThUZnZKX0lyQUZZQWFDenhRYlpJZ09XM2tUWkpBSC15d2RtVmxmRXc2N3NzMXI2eXlieXRMeFdsLUVjTk1Ud2ZRZXU3cHlfbXJFVEh3OEdHTFY5TDUwMlBVZzQ1VFNMZEdJNDdacFNMdURNeW5CdjVwRlA2dF9wU3JKU0RndHNGQjlfLVpISHZBY0JfRlJ3MUxBblpMSlpMdDh5ZTdlbUNxNnBwWGcwVExMZjFUbHB3bUplWWN1cHNFcVgxa1kxRVp0c0NidGxJaw?oc=5)
+- **52** 🇺🇸 📹 **LiveWire files bankruptcy** — Harley-Davidson’s electric spinoff LiveWire filed for US Chapter 11 bankruptcy alongside Brightspeed's $2.5 billion loan.
+  - Angle: Harley-Davidson’s electric brand LiveWire files for Chapter 11 bankruptcy · Show: company photos · Next: Bankruptcy court hearing
+  - 13 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQekVYTEQ4UFpJYmVlVDBLRlQ3YVJDb3g3MU1GelBkemdVY2dZNXB0LXpLSlowMzBXTXdJdEFCeTVhWkJHc3YtN1Z1SDM3SjVkNTdQNzVQVEpzYWUyM1FEWTkxbDd0QjBPbTRwVG1xR0diZ1FmN0VkRlA3MEF2S2lRUWtGWDBrNjlJenhtWmg2aVR0MTJrbmZBRnRaNDVjRTRFTGk2enJ1TnZLRmgx?oc=5)
 - **46** **Timipre Sylva arrested UK fraud** — Former Nigerian minister and Bayelsa governor Timipre Sylva is reportedly arrested and detained in London amid an extradition push over alleged $14.8 million fraud.
   - Angle: Former Nigerian Minister Timipre Sylva Arrested and Detained in London Over Alleged $14.8M Fraud · Show: mugshot and court building photos · Next: court appearance
   - 17 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxObjlkN2JMeUhGbkhqTjRCb1UxNV9WR2ZLclpHZzNrMDB0OU1oUWEzak5YN0ZDS2RMd1dvaGNENHd4ZVVtS0VmejV2MUxOcHhtRGNrazFZWmhQWS1yeUxDdzgxRmNXOFR4SjBvekFWLWpxY0FtSHlnY0YwVFE4LWI4X3BuY9IBiAFBVV95cUxQcFZ4SHU3RkFzVlFiNFE3WTFTV3dReFdVOGFNNHZiNXQ5S2dpODdvR3BfbDltajFMY3BnUVpfUHRwSWVub0hyaHdFSFJQRjE5S3QwVjdzUXI5UjZjZGo1ZjFQT0ItdnZqVE94WF9hSk8tRjRFTGZJbENMU2h5eldvNFNQSVdIbnhF?oc=5)
