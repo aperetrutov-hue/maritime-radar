@@ -1,10 +1,10 @@
-# News board — Tue 15 Dec 02:32 Vilnius
+# News board — Tue 15 Dec 03:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **82** 🇺🇸 📹 📨 sent **Missing Howard University student found in ICU** — A missing Howard University dental student is located in an ICU after being struck by a car in Washington D.C.
-  - Angle: Missing Howard University dental student found in ICU after being hit by a car · Show: hospital family photos · Next: Family press conference
+- **82** 🇺🇸 📹 📨 sent **missing-howard-university-student-found** — A missing Howard University dental student was located in an ICU after being struck by a car in Washington D.C.
+  - Angle: Missing Howard University Dental Student Found In ICU After Being Hit By Car · Show: hospital interview · Next: family medical update
   - 0 outlets · first report 13 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
 - **62** 🇺🇸 📹 **Missing Vinalhaven scallop diver** — Maine Marine Patrol and rescue crews continued an air and sea search for a missing scallop diver from Vinalhaven who failed to surface.
   - Angle: Search for missing Vinalhaven scallop diver enters third day off Maine coast · Show: coast guard boat search · Next: Coast guard search update
