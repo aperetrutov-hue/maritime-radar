@@ -1,5 +1,5 @@
 {
- "ai_calls": 96,
+ "ai_calls": 97,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 100,
    "reason": "Connected to military strikes on tankers in the Gulf amid conflict.",
    "title": "Gulf oil exports stall as Iran expands tanker strike range"
+  },
+  {
+   "conf": 80,
+   "reason": "Black Sea trade hazards tied to the Ukraine war conflict zone",
+   "title": "Syrian seafarers pay heavy price for Black Sea trade"
+  },
+  {
+   "conf": 90,
+   "reason": "Military submarine acquisition and defense strategy",
+   "title": "OPINION | South Korea getting nuclear-powered submarines is good for Australia"
   }
  ],
  "items": [
@@ -858,6 +868,62 @@
    "score": 20,
    "story": "manson-nc-beach-nourishment-project",
    "title": "Manson stages equipment for $37.6m North Carolina beach nourishment project",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "stena-immaculate-imo-bravery-honor",
+   "title": "Stena Immaculate crew honoured for bravery at sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "anzali-port-ship-sinks",
+   "title": "Iran reports refloating of Azerbaijani cargo ship Delfin-1 at Bandar Anzali",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "panama-canal-hybrid-tugs-floating-pier",
+   "title": "Panama Canal Authority christens three new hybrid tugs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "jfk-plane-collision",
+   "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "florida-southeast-flood-watch",
+   "title": "Heavy rain, flooding stalls cars on Florida's Gulf Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "soholmen-battery-ferry-review",
+   "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "fpso-raia-vessel-review",
+   "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "fountain-city-tug-delivery",
+   "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers",
    "us": true
   }
  ],

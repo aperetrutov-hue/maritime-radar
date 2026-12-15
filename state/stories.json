@@ -1126,36 +1126,32 @@
   "eff": 73,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Sailor’s body recovered after cargo ship sinks near Bandar Anzali",
    "Iranian Fishermen Blame Port Authorities for Shipwreck Deaths",
    "Body of Fourth Morvarid Darya Victim Found as Seven Sailors Remain Missing",
    "Azerbaijani cargo ship docks in Iran after 52-hour rescue operation",
    "Cargo ship refloated after water ingress at Iranian port",
-   "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation"
+   "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation",
+   "Iran reports refloating of Azerbaijani cargo ship Delfin-1 at Bandar Anzali"
   ],
   "hot": "anzali-port-ship-sinks",
-  "last_seen": "2026-12-14T14:12:48+00:00",
+  "last_seen": "2026-12-15T08:06:56+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/azerbaijani-cargo-ship-refloated-anzali-iran-azerbaijani-ship-sank-iranian-port/?utm_source=rss&utm_medium=rss&utm_campaign=azerbaijani-cargo-ship-refloated-anzali-iran-azerbaijani-ship-sank-iranian-port",
-   "published": "2026-12-14T13:44:40+00:00",
-   "title": "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation"
+   "link": "https://www.bairdmaritime.com/security/emergency-services/salvage/delfin-1-refloated-bandar-anzali",
+   "published": "2026-12-15T07:46:25+00:00",
+   "title": "Iran reports refloating of Azerbaijani cargo ship Delfin-1 at Bandar Anzali"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
   "names": [
    "Tufan",
    "Darya-ye Morvarid",
-   "Morvarid Darya"
+   "Morvarid Darya",
+   "Delfin-1"
   ],
   "one_line": "The cargo ship Darya-ye Morvarid sank off Iran’s Anzali Port after capsizing in a storm.",
   "recent": [
    {
-    "published": "2026-12-14T12:51:04+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T13:44:40+00:00",
-    "source": "Marine Insight",
+    "published": "2026-12-15T07:46:25+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
@@ -1197,7 +1193,8 @@
    "IranWire",
    "Operativ Məlumat Mərkəzi",
    "The Maritime Executive",
-   "Marine Insight"
+   "Marine Insight",
+   "Baird Maritime"
   ],
   "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
   "topic": "Corn ship sinks at Iranian port",
@@ -12746,32 +12743,36 @@
  "florida-southeast-flood-watch": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T08:06:56+00:00",
+  "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-14T21:57:34+00:00",
   "headlines": [
-   "Flood watch for over 15 million people in Florida, Southeast"
+   "Flood watch for over 15 million people in Florida, Southeast",
+   "Heavy rain, flooding stalls cars on Florida's Gulf Coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T21:57:34+00:00",
+  "last_seen": "2026-12-15T08:06:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUlCZVpXR1NmR3ZDZWs2MmEwX1NJXzZQTmhYOVZoTjJQZ19LWW5rWC15bzlybmxBVHJsd05LX0hBRWZVdkVhU0FoZEF5UTBialhHWVpYdWo2Ni1wMUliU2g5V3FTV2tsR0RyVXRJcWpwX3dSZi1mTm02TkJ6RjVYdEZaRFl2VWduMHpDNFFRTzNuNDIyYWlWYkVxQ2k?oc=5",
-   "published": "2026-12-14T11:57:59+00:00",
-   "title": "Flood watch for over 15 million people in Florida, Southeast"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGNfLXo2YnJNQ0xsTjdVSlgwRlFZMHJlQzFYXzg1Qm9JZEtENjQ5bGd4cEladUlNTWM1d3I0eE1YeTRVMzVrU25QZlAyYjNUaWxadmlYZVlUNVAtamFOeXAzZklQclk5N09Jem95ZVQyQ3Y2MnhETkhQTTRycUVDdkltWEh2S0hhMERoZzJCR3pDbnNUWnRQcThoNUk4THJvQUwwNzUzd1JfcG1NMGlLSU0wMzZVX01Sb1E?oc=5",
+   "published": "2026-12-14T20:12:30+00:00",
+   "title": "Heavy rain, flooding stalls cars on Florida's Gulf Coast"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUlCZVpXR1NmR3ZDZWs2MmEwX1NJXzZQTmhYOVZoTjJQZ19LWW5rWC15bzlybmxBVHJsd05LX0hBRWZVdkVhU0FoZEF5UTBialhHWVpYdWo2Ni1wMUliU2g5V3FTV2tsR0RyVXRJcWpwX3dSZi1mTm02TkJ6RjVYdEZaRFl2VWduMHpDNFFRTzNuNDIyYWlWYkVxQ2k?oc=5",
   "names": [],
   "one_line": "A flood watch has been issued for over 15 million people across Florida and the Southeast.",
   "recent": [
    {
-    "published": "2026-12-14T11:57:59+00:00",
-    "source": "The Weather Channel",
+    "published": "2026-12-14T20:12:30+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "The Weather Channel"
+   "The Weather Channel",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Flood watch for over 15 million people in Florida, Southeast",
   "topic": "Florida flood watch",
@@ -13061,6 +13062,41 @@
   "topic": "Fort Lauderdale scuba reefs",
   "us": true
  },
+ "fountain-city-tug-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T08:06:56+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T08:06:56+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/fountain-city-usace-towboat-review",
+   "published": "2026-12-15T07:54:00+00:00",
+   "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers"
+  },
+  "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/fountain-city-usace-towboat-review",
+  "names": [
+   "Fountain City"
+  ],
+  "one_line": "The US Army Corps of Engineers took delivery of the new Mississippi River maintenance tug Fountain City.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:54:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers",
+  "topic": "Mississippi River maintenance tug",
+  "us": true
+ },
  "four-seasons-miami-cruise-sint-maarten": {
   "alerted": null,
   "big_sent": false,
@@ -13098,6 +13134,41 @@
   "title": "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
   "topic": "Four Seasons cruise itinerary",
   "us": true
+ },
+ "fpso-raia-vessel-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T08:06:56+00:00",
+  "headlines": [
+   "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T08:06:56+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-vessel-review",
+   "published": "2026-12-15T07:55:00+00:00",
+   "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-vessel-review",
+  "names": [
+   "FPSO Raia"
+  ],
+  "one_line": "A review of Equinor's new gas production and export unit FPSO Raia deployed off Brazil.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:55:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil",
+  "topic": "FPSO Raia vessel review",
+  "us": false
  },
  "frederick-fatal-car-crash": {
   "alerted": null,
@@ -17431,6 +17502,41 @@
   "title": "Jema gas tanker explosion: Security agencies in Bono East Region launch investigation into incident",
   "topic": "Fuel tanker explosion in Ghana",
   "us": false
+ },
+ "jfk-plane-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T08:06:56+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T08:06:56+00:00",
+  "headlines": [
+   "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T08:06:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMzByckFjTnpRemJOZU13Y0o2Y1RmM3NlUDBOZm04dldrUl84M0FpUVQ5amVUTWxQYUd0UVB4SnVUWno3c0ljX2h4MksyOHVVOWNBS1NOcWE0NDdVMWpwdWNHOXZDOFp2bzdoQ1Q0VGpxNkVDeFlFcW1Gb2NfTjZMWFk0NnZqeU5QOEtrZFJRWXVMUU5ORHc3ZFpELVo5enJZZFdwTDh1UXVyTkRQYkNoUWdlaFhmUnVzWDdPZFFQeXpPQQ?oc=5",
+   "published": "2026-12-15T07:48:13+00:00",
+   "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMzByckFjTnpRemJOZU13Y0o2Y1RmM3NlUDBOZm04dldrUl84M0FpUVQ5amVUTWxQYUd0UVB4SnVUWno3c0ljX2h4MksyOHVVOWNBS1NOcWE0NDdVMWpwdWNHOXZDOFp2bzdoQ1Q0VGpxNkVDeFlFcW1Gb2NfTjZMWFk0NnZqeU5QOEtrZFJRWXVMUU5ORHc3ZFpELVo5enJZZFdwTDh1UXVyTkRQYkNoUWdlaFhmUnVzWDdPZFFQeXpPQQ?oc=5",
+  "names": [],
+  "one_line": "Two planes collided on a JFK airport tarmac, causing three injuries.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:48:13+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
+  "topic": "Planes collide on JFK tarmac",
+  "us": true
  },
  "jharkhand-road-safety-measures": {
   "alerted": null,
@@ -27206,14 +27312,15 @@
   "eff": 20,
   "first_seen": "2026-12-15T02:57:31+00:00",
   "headlines": [
-   "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso"
+   "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso",
+   "Panama Canal Authority christens three new hybrid tugs"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T02:57:31+00:00",
+  "last_seen": "2026-12-15T08:06:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGJ5ZjBndnFyOWVmSm5nWnNzeGdETUJwREUxNnZCWmZYMi0tNmFaMnNVTXJaOE5sc1lYcTB5X0xBeUZFdmRtcjRkUmlzV2tPWkVCRER6cDlONTFQUER6Rl91YlhJTGZYUmRrYVVBWVRYM1VpMzVBR1YzY0ZpVFdxYmlXNjd4TTQ4SVdhX0RYSnM0YWZGbGZNbHRMNlFva1NmazI2c0RQQWo1YlN5djBobmE0aDhNVlBCTjln?oc=5",
-   "published": "2026-12-14T23:40:09+00:00",
-   "title": "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso"
+   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/panama-canal-hybrid-tugs-dock",
+   "published": "2026-12-15T07:32:15+00:00",
+   "title": "Panama Canal Authority christens three new hybrid tugs"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGJ5ZjBndnFyOWVmSm5nWnNzeGdETUJwREUxNnZCWmZYMi0tNmFaMnNVTXJaOE5sc1lYcTB5X0xBeUZFdmRtcjRkUmlzV2tPWkVCRER6cDlONTFQUER6Rl91YlhJTGZYUmRrYVVBWVRYM1VpMzVBR1YzY0ZpVFdxYmlXNjd4TTQ4SVdhX0RYSnM0YWZGbGZNbHRMNlFva1NmazI2c0RQQWo1YlN5djBobmE0aDhNVlBCTjln?oc=5",
   "names": [],
@@ -27223,11 +27330,17 @@
     "published": "2026-12-14T23:40:09+00:00",
     "source": "Data Portuaria",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T07:32:15+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 20,
   "sources": [
-   "Data Portuaria"
+   "Data Portuaria",
+   "Baird Maritime"
   ],
   "title": "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso",
   "topic": "Panama Canal adds tugboats and pier",
@@ -32600,6 +32713,41 @@
   "topic": "Missing socialite criminal investigation",
   "us": true
  },
+ "soholmen-battery-ferry-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T08:06:56+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T08:06:56+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/ro-pax/soholmen-battery-hybrid-ferry-review",
+   "published": "2026-12-15T07:56:00+00:00",
+   "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/ro-pax/soholmen-battery-hybrid-ferry-review",
+  "names": [
+   "Soholmen"
+  ],
+  "one_line": "A review of the new battery-hybrid double-ended ferry Soholmen designed for Norled routes.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:56:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes",
+  "topic": "Battery-hybrid ferry review",
+  "us": false
+ },
  "south-florida-heat-weather": {
   "alerted": null,
   "big_sent": false,
@@ -33914,14 +34062,15 @@
   "eff": 40,
   "first_seen": "2026-12-14T23:24:35+00:00",
   "headlines": [
-   "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno"
+   "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+   "Stena Immaculate crew honoured for bravery at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T23:24:35+00:00",
+  "last_seen": "2026-12-15T08:06:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZIT29mVlRmWm9vb1lCcGlVRWVMZ1V2TlBJTXNlNGJTdTBJRzBDcFkwYWtpMFhGZnY2YU83UWZNUHNMZW5zaGNKeWJ4bUd3NFFpNmdlRnhKOGswckduTDVtaVVHMUZ6WVhMd1IweXZUR2NiMldCTVpuZmJ4UFcyX0xXYVZRYWJDQ2JoYzJKZWVzZWdnOFY4SDk4YldsUEtkcllr?oc=5",
-   "published": "2026-12-14T21:27:25+00:00",
-   "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHY2FJZ1pHanlnX2owTDlNa0JOOEZpdDBvSTVjX0pKZG5LX2wtdkNzTjZ0SWdyY1F2THFwZm1wVVRUWEluOWFka2xEb1VXYUdwYXROaEJyUHN0dXNxb2Z6MnpYLUNWSHY3SzhYOUVLUFRjVmc4d3hsUDZTVVQ?oc=5",
+   "published": "2026-12-15T07:42:33+00:00",
+   "title": "Stena Immaculate crew honoured for bravery at sea"
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZIT29mVlRmWm9vb1lCcGlVRWVMZ1V2TlBJTXNlNGJTdTBJRzBDcFkwYWtpMFhGZnY2YU83UWZNUHNMZW5zaGNKeWJ4bUd3NFFpNmdlRnhKOGswckduTDVtaVVHMUZ6WVhMd1IweXZUR2NiMldCTVpuZmJ4UFcyX0xXYVZRYWJDQ2JoYzJKZWVzZWdnOFY4SDk4YldsUEtkcllr?oc=5",
   "names": [
@@ -33933,11 +34082,17 @@
     "published": "2026-12-14T21:27:25+00:00",
     "source": "gCaptain",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T07:42:33+00:00",
+    "source": "Splash247",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "Splash247"
   ],
   "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
   "topic": "Stena Immaculate crew IMO honor",
