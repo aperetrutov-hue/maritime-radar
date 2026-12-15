@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -433,6 +433,34 @@
    "score": 30,
    "story": "california-oil-covered-birds",
    "title": "Hundreds of oil-covered birds found along California's coastline",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nevada-tunnel-fire-i80",
+   "title": "Major fire hits Nevada tunnel on I-80",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "oconee-county-mudslide",
+   "title": "Mudslide slows traffic near state line in Oconee Co",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "bright-field-ship-disaster-anniversary",
+   "title": "30 years since a ship hit the Riverwalk. 60 since the Luling ferry crash. How have maritime investigations changed?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Marks Float Out of New Ship Carnival Festivale",
    "us": true
   }
  ],
