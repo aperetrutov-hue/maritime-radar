@@ -1,5 +1,5 @@
 {
- "ai_calls": 324,
+ "ai_calls": 325,
  "alerts": [],
  "blocked": [
   {
@@ -2096,6 +2096,48 @@
    "story": "carnival-festivale-float-out",
    "title": "Carnival Festivale completes float-out at Meyer Werft and announces senior officers",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-cruise-line-port-canaveral-2028",
+   "title": "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "norwegian-fjords-cruise-itinerary-change",
+   "title": "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "maine-coast-wwii-freighter-remains",
+   "title": "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cruise-ship-passenger-missing-grounding",
+   "title": "Cruise Ship That Just Lost Passenger Runs Aground",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-daytona-tornado",
+   "title": "EF0 tornado rips through South Daytona yard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "midwest-snowstorm-chicago-minneapolis",
+   "title": "More snow for Chicago, Minneapolis, Green Bay Thursday",
+   "us": true
   }
  ],
  "morning_sent": true,

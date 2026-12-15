@@ -1228,42 +1228,6 @@
   "topic": "Corn ship sinks at Iranian port",
   "us": false
  },
- "appling-lakes-apartment-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T17:13:11+00:00",
-  "brk_score": 15,
-  "eff": -46,
-  "first_seen": "2026-12-08T17:13:11+00:00",
-  "headlines": [
-   "Fire damage of Appling lakes apartment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmJoZUFFLUhMZU5wX0UyamFfelN5V2FhVUQ0VDROV25vajZwZy02ZTlMaDFJaHYxeERGWDBNU2pRNm9lUm0tU20taXR3ZnYwQTFELUFjTnotaTR0Uk9aUll5OXNUUHEzdVpjaDdQdGVkWlBSOE9ocU5UenByMlRzbV9CTXZyTjdNZy0wbHg3RXkzbkhyNGFxV1VsLVR5aWlfTjNtOFZFOA?oc=5",
-   "published": "2026-12-08T14:18:15+00:00",
-   "title": "Fire damage of Appling lakes apartment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmJoZUFFLUhMZU5wX0UyamFfelN5V2FhVUQ0VDROV25vajZwZy02ZTlMaDFJaHYxeERGWDBNU2pRNm9lUm0tU20taXR3ZnYwQTFELUFjTnotaTR0Uk9aUll5OXNUUHEzdVpjaDdQdGVkWlBSOE9ocU5UenByMlRzbV9CTXZyTjdNZy0wbHg3RXkzbkhyNGFxV1VsLVR5aWlfTjNtOFZFOA?oc=5",
-  "names": [],
-  "one_line": "Fire damage reported at an Appling lakes apartment.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:18:15+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Fire damage of Appling lakes apartment",
-  "topic": "Appling lakes apartment fire",
-  "us": true
- },
  "arab-potash-company-workboat-review": {
   "alerted": null,
   "big_sent": false,
@@ -5937,40 +5901,6 @@
   "topic": "Celebrity River Cruises onboard experiences",
   "us": true
  },
- "celebrity-river-cruises-onboard-experiences": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-08T17:13:11+00:00",
-  "headlines": [
-   "Celebrity Compass and Seeker Onboard Experiences Revealed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/celebrity-compass-and-seeker-onboard-experiences-revealed/227810",
-   "published": "2026-12-08T16:35:36+00:00",
-   "title": "Celebrity Compass and Seeker Onboard Experiences Revealed"
-  },
-  "link": "https://www.cruisehive.com/celebrity-compass-and-seeker-onboard-experiences-revealed/227810",
-  "names": [],
-  "one_line": "Celebrity River Cruises revealed new locally-focused onboard experiences and dining options for its river ships.",
-  "recent": [
-   {
-    "published": "2026-12-08T16:35:36+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Celebrity Compass and Seeker Onboard Experiences Revealed",
-  "topic": "Celebrity river cruises onboard experiences",
-  "us": true
- },
  "cement-smuggling-arrests": {
   "alerted": null,
   "big_sent": false,
@@ -9580,6 +9510,41 @@
   "title": "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?",
   "topic": "Cruise ship Oscar meaning",
   "us": true
+ },
+ "cruise-ship-passenger-missing-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:28:16+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "Cruise Ship That Just Lost Passenger Runs Aground"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNTBST2JCekxMQVJuY2NPWHJiczhmNE9xQUFBdURaTlpONVRKRFJXSTFocXFaUDB4ZlNwaXBBbUMxZG8xQy1lM2FoclRraE9QWGRVbTZGZEdKcHNjTGJRYUFNMFl0WmNCWkpqcDlGbEE2bi1JWFNqYVJ0YXZVOG4xdjVDQ0FZWXU5OVlvc2xtajJOaUlQX2U2Zjl6UEhqazlzQWk1emlsVXpRYWhrNjlncno4cDdvbE1vejlFVUVHek5hamdJTi10R01RaDlfTUV5VF82aUxhUFBvTG9pMWFubEd0RGxoZFZrLXYxTGhsbHAzYXhsam1lTC1XaVJJQjBCZDZaSmRxNGJpMG5vbEdBNm5LSTl0b1pqZXd0czc3QVhLN3ptLTA2TnRvbUNmOVE?oc=5",
+   "published": "2026-12-15T10:46:31+00:00",
+   "title": "Cruise Ship That Just Lost Passenger Runs Aground"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNTBST2JCekxMQVJuY2NPWHJiczhmNE9xQUFBdURaTlpONVRKRFJXSTFocXFaUDB4ZlNwaXBBbUMxZG8xQy1lM2FoclRraE9QWGRVbTZGZEdKcHNjTGJRYUFNMFl0WmNCWkpqcDlGbEE2bi1JWFNqYVJ0YXZVOG4xdjVDQ0FZWXU5OVlvc2xtajJOaUlQX2U2Zjl6UEhqazlzQWk1emlsVXpRYWhrNjlncno4cDdvbE1vejlFVUVHek5hamdJTi10R01RaDlfTUV5VF82aUxhUFBvTG9pMWFubEd0RGxoZFZrLXYxTGhsbHAzYXhsam1lTC1XaVJJQjBCZDZaSmRxNGJpMG5vbEdBNm5LSTl0b1pqZXd0czc3QVhLN3ptLTA2TnRvbUNmOVE?oc=5",
+  "names": [],
+  "one_line": "A cruise ship runs aground shortly after losing a passenger.",
+  "recent": [
+   {
+    "published": "2026-12-15T10:46:31+00:00",
+    "source": "Newser",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Newser"
+  ],
+  "title": "Cruise Ship That Just Lost Passenger Runs Aground",
+  "topic": "Cruise ship passenger missing and grounding",
+  "us": false
  },
  "cuba-lifeboat-found-artemisa": {
   "alerted": null,
@@ -20534,6 +20499,39 @@
   "topic": "MAIB workboat alarm rule grounding",
   "us": false
  },
+ "maine-coast-wwii-freighter-remains": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTFoRHFoTnoyT3ZKVzc2dlVsNUs3VG1fNWhZVkQ1Uy1RUXBWb21Dc0NqbkY1WGJzdHVUQ3FKeUlUMVpfckk2cFFjVXdVMEpoX2FYdlM3aEJjSHUxWFF3bXd2S00wOXYxWUJfUkwyVHRvZ0gyOG5aZmVZVWVtZldYVktuV2dLLWxpWTM4ZWJjbUl4MUNIZWtub0FIS3dlMlhvZGpuaGtOT3IwNm02VFJNZU1WS1BQazZ4Z2MydGVJRQ?oc=5",
+   "published": "2026-12-15T17:18:31+00:00",
+   "title": "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTFoRHFoTnoyT3ZKVzc2dlVsNUs3VG1fNWhZVkQ1Uy1RUXBWb21Dc0NqbkY1WGJzdHVUQ3FKeUlUMVpfckk2cFFjVXdVMEpoX2FYdlM3aEJjSHUxWFF3bXd2S00wOXYxWUJfUkwyVHRvZ0gyOG5aZmVZVWVtZldYVktuV2dLLWxpWTM4ZWJjbUl4MUNIZWtub0FIS3dlMlhvZGpuaGtOT3IwNm02VFJNZU1WS1BQazZ4Z2MydGVJRQ?oc=5",
+  "names": [],
+  "one_line": "Divers find human remains off the Maine coast from a freighter sunk by Germans eight decades ago.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:18:31+00:00",
+    "source": "The Maine Wire",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maine Wire"
+  ],
+  "title": "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans",
+  "topic": "WWII freighter divers discovery",
+  "us": true
+ },
  "malcolm-wellmaker-ufc-335": {
   "alerted": null,
   "big_sent": false,
@@ -22263,6 +22261,39 @@
   "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
   "topic": "Mickle Trafford pedestrian collision appeal",
   "us": false
+ },
+ "midwest-snowstorm-chicago-minneapolis": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "More snow for Chicago, Minneapolis, Green Bay Thursday"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9qcmNUdXF5TDZHUlV4OUpKanJGcE0xOFJwcmRtanp1ZmY5YjVBZy01NUt4bzJ2blk1SVJWQk5ELVlLTjVWbTBWbFU5ZG11NHQtdUlGUUNDUjNILTBaQXhndHhZU25fUXByYjhEZzkzTDExeVdUM0tNWFNvVDVYdmRwMTBIVU5PWV8wVllnVnotRkc4X3JnelM2X0RtUQ?oc=5",
+   "published": "2026-12-15T11:34:49+00:00",
+   "title": "More snow for Chicago, Minneapolis, Green Bay Thursday"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9qcmNUdXF5TDZHUlV4OUpKanJGcE0xOFJwcmRtanp1ZmY5YjVBZy01NUt4bzJ2blk1SVJWQk5ELVlLTjVWbTBWbFU5ZG11NHQtdUlGUUNDUjNILTBaQXhndHhZU25fUXByYjhEZzkzTDExeVdUM0tNWFNvVDVYdmRwMTBIVU5PWV8wVllnVnotRkc4X3JnelM2X0RtUQ?oc=5",
+  "names": [],
+  "one_line": "More snow is forecasted for Chicago, Minneapolis, and Green Bay.",
+  "recent": [
+   {
+    "published": "2026-12-15T11:34:49+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "More snow for Chicago, Minneapolis, Green Bay Thursday",
+  "topic": "Midwest snow forecast",
+  "us": true
  },
  "midwest-south-snowstorm-accidents": {
   "alerted": null,
@@ -25337,6 +25368,39 @@
   "topic": "Norwegian Aqua rescues stranded boater",
   "us": true
  },
+ "norwegian-cruise-line-port-canaveral-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWcwRkdsaGw4bHk5MTg3YTdSZVlDV1U1X1JQMXVMRDF5WDY3N0Z6cGRMdndESVVwcTh5MzBnTUV1TC1PZmtkZzZoeTZEdmxTLXJFZ1Z3Y05jUU1CbkZBZXhnbUZRNkhYSGlsYmp0WVh1cFRhTHZEM3d2MDdUTmpIWFJNOExNUkNoVDJ0ZGRfZUZPbWgxNzdOaEVGRVRGV29fWXY2b1BR?oc=5",
+   "published": "2026-12-15T16:00:00+00:00",
+   "title": "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWcwRkdsaGw4bHk5MTg3YTdSZVlDV1U1X1JQMXVMRDF5WDY3N0Z6cGRMdndESVVwcTh5MzBnTUV1TC1PZmtkZzZoeTZEdmxTLXJFZ1Z3Y05jUU1CbkZBZXhnbUZRNkhYSGlsYmp0WVh1cFRhTHZEM3d2MDdUTmpIWFJNOExNUkNoVDJ0ZGRfZUZPbWgxNzdOaEVGRVRGV29fWXY2b1BR?oc=5",
+  "names": [],
+  "one_line": "Norwegian Cruise Line announces its newest ship will homeport in Port Canaveral in 2028.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:00:00+00:00",
+    "source": "The Business Journals",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Business Journals"
+  ],
+  "title": "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028",
+  "topic": "Norwegian Cruise Line Port Canaveral",
+  "us": true
+ },
  "norwegian-cruise-line-reroute": {
   "alerted": null,
   "big_sent": false,
@@ -25370,6 +25434,39 @@
   "title": "Norwegian Cruise Line Praised For Playing Hero In Unexpected 30-Minute Reroute On Miami Sailing",
   "topic": "Norwegian Cruise Line emergency reroute",
   "us": true
+ },
+ "norwegian-fjords-cruise-itinerary-change": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGVCZTZQYmVKX09mb3pnVm9nalkyWEozZk82VkZpN05vc1FtbzE4RXJiSUJNWkF2eHlsZEZDRUpuYTN3RWJQdWlKeUU1aXh5OHFGUzZudUNYM0xOZmRUeWpmQkh2MmhHd1d5NnR6MDEydkJZckw3QjdyTmFoSFhCU1hKQ05DbTRUYlVrYmVUN016dTY5NFhEWmFZZlhCOERxbHZPTzlGYlNDTWJqTU92anAtcFlZdnBaQUlJdA?oc=5",
+   "published": "2026-12-15T15:09:19+00:00",
+   "title": "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGVCZTZQYmVKX09mb3pnVm9nalkyWEozZk82VkZpN05vc1FtbzE4RXJiSUJNWkF2eHlsZEZDRUpuYTN3RWJQdWlKeUU1aXh5OHFGUzZudUNYM0xOZmRUeWpmQkh2MmhHd1d5NnR6MDEydkJZckw3QjdyTmFoSFhCU1hKQ05DbTRUYlVrYmVUN016dTY5NFhEWmFZZlhCOERxbHZPTzlGYlNDTWJqTU92anAtcFlZdnBaQUlJdA?oc=5",
+  "names": [],
+  "one_line": "Cruise passengers booked for the Norwegian Fjords end up visiting Copenhagen and Oslo instead.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:09:19+00:00",
+    "source": "FTN news",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "FTN news"
+  ],
+  "title": "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo",
+  "topic": "Norwegian Fjords cruise rerouting",
+  "us": false
  },
  "norwegian-star-antarctica-cruise-2028": {
   "alerted": null,
@@ -33341,6 +33438,41 @@
   "topic": "Battery-hybrid ferry review",
   "us": false
  },
+ "south-daytona-tornado": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:28:16+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T17:28:16+00:00",
+  "headlines": [
+   "EF0 tornado rips through South Daytona yard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:28:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTh0VUg4QXV6bEFuS0lrNjVYM050X2szV3VweVpWVFRpUzBCYmpMWlVONDU2bUlGVVZGZ3pDOU9lRTVsR1hXNExtbjhKdG45S29mUGo3M2hqdExGdE05RXZuekFvNkxRSWJxQ3ZuYmJRdzZ2Q2dSNTAxZnFhNDhhSk5yMWNSTXk1UlUzUVBIdw?oc=5",
+   "published": "2026-12-15T13:45:57+00:00",
+   "title": "EF0 tornado rips through South Daytona yard"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTh0VUg4QXV6bEFuS0lrNjVYM050X2szV3VweVpWVFRpUzBCYmpMWlVONDU2bUlGVVZGZ3pDOU9lRTVsR1hXNExtbjhKdG45S29mUGo3M2hqdExGdE05RXZuekFvNkxRSWJxQ3ZuYmJRdzZ2Q2dSNTAxZnFhNDhhSk5yMWNSTXk1UlUzUVBIdw?oc=5",
+  "names": [],
+  "one_line": "An EF0 tornado rips through a South Daytona yard.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:45:57+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "EF0 tornado rips through South Daytona yard",
+  "topic": "South Daytona tornado damage",
+  "us": true
+ },
  "south-florida-heat-weather": {
   "alerted": null,
   "big_sent": false,
@@ -34567,34 +34699,6 @@
   "title": "Driver rescued after van crashes into rock ledge on I-190 in Sterling",
   "topic": "van crash on I-190",
   "us": true
- },
- "stranded-cuban-boat-dominican-republic": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -16,
-  "first_seen": "2026-12-08T17:13:11+00:00",
-  "headlines": [
-   "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTdjdjh5cjVwZjE2dzhhOFdQY0kzZ3hOYmd6NVNZclE1ME9yUFBGcjJuaFlxaUh5VkN5emtxZWhPZzJHUDQ0YXFZdUVVWjV2ckNwc1g3VEZYMFpJY1RrRW1LeC1WcEh1b0JmNjlrMGZLQWFCOGhiY0pLajBOVGFsQW5XdV9RaXdYWW1EQnhmVDJZNjlDYzJQVGZ3d1RyVGN6akI3QUtlTkg4dFd5ZGh2QjRWYnRIY3NNSUZqZjR3d1Y?oc=5",
-   "published": "2026-12-07T23:42:57+00:00",
-   "title": "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTdjdjh5cjVwZjE2dzhhOFdQY0kzZ3hOYmd6NVNZclE1ME9yUFBGcjJuaFlxaUh5VkN5emtxZWhPZzJHUDQ0YXFZdUVVWjV2ckNwc1g3VEZYMFpJY1RrRW1LeC1WcEh1b0JmNjlrMGZLQWFCOGhiY0pLajBOVGFsQW5XdV9RaXdYWW1EQnhmVDJZNjlDYzJQVGZ3d1RyVGN6akI3QUtlTkg4dFd5ZGh2QjRWYnRIY3NNSUZqZjR3d1Y?oc=5",
-  "names": [],
-  "one_line": "Alarm was raised in the Dominican Republic over a stranded Cuban boat approaching a tourist beach.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "CiberCuba"
-  ],
-  "title": "Alarm in the Dominican Republic over a stranded Cuban boat: Neighbors report it is approaching a tourist beach",
-  "topic": "Stranded Cuban boat Dominican Republic",
-  "us": false
  },
  "stranded-sailor-help-sign-key-west": {
   "alerted": "2026-12-07T08:05:27+00:00",
@@ -38755,54 +38859,6 @@
   "topic": "USS John Warner ballast tank repair",
   "us": true
  },
- "uss-lexington-corpus-christi-museum": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 21,
-  "first_seen": "2026-12-07T06:38:29+00:00",
-  "headlines": [
-   "USS Lexington Museum Names 10 Millionth Visitor",
-   "Missing Man Flyover from USS Midway Museum",
-   "USS Lexington welcomes 10 millionth guest during Pearl Harbor remembrance ceremony",
-   "USS Lexington welcomes 10 millionth visitor on Pearl Harbor Day"
-  ],
-  "hot": "uss-lexington-corpus-christi-museum",
-  "kind": "past_story",
-  "last_seen": "2026-12-08T17:13:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWdEZkt0MkYycThPQWdxal9TNmZ4N2M2c3hMTTZQZWoxcjlMakZVS19vdnYzUEpyT3lBZ3d2SVlITzdOVF93dWVXd3ZxUnU1UGJQNkEyaGZqakN2UzRDaVJfZWQwT3ZfcGQ4d1J3M1RjeFR4bkVWTk5TWmtCVUZPM2ZycXFZbWZSTTJ4RlhJMnVudEVEWW9Nak9oWVBmVkRZdzQySXhiYjNEckJwZGNFUlEwaDJkMHdNbGtuZnA1TVJadnNEbzlCNWM1Q05zZ2gwU0h5S2pXRnRpQVNIR0Nqa0VESEJTVENHdGV3OGpwZw?oc=5",
-   "published": "2026-12-08T02:28:57+00:00",
-   "title": "USS Lexington welcomes 10 millionth guest during Pearl Harbor remembrance ceremony"
-  },
-  "link": "https://youtu.be/lMaCNSktG90",
-  "names": [
-   "USS Lexington"
-  ],
-  "one_line": "USS Lexington was intentionally grounded in Corpus Christi Bay to become a museum ship.",
-  "recent": [],
-  "score": 82,
-  "sources": [
-   "Wisevoter",
-   "NewsBreak: Local News & Alerts",
-   "kiiitv.com",
-   "KRIS 6 News Corpus Christi"
-  ],
-  "title": "Why Is USS Lexington Sitting on the Seabed?",
-  "topic": "USS Lexington aircraft carrier museum",
-  "us": true,
-  "yt": [
-   {
-    "channel": "Final Berth",
-    "hours": 234,
-    "id": "lMaCNSktG90",
-    "published": "2026-12-05T22:45:09+00:00",
-    "ratio": 3.8,
-    "title": "Why Is USS Lexington Sitting on the Seabed?",
-    "views": 54650
-   }
-  ]
- },
  "uss-missouri-drydock-maintenance": {
   "alerted": null,
   "big_sent": false,
@@ -40449,43 +40505,6 @@
   "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court",
   "topic": "Wirral man BMW fire court",
   "us": false
- },
- "woman-swept-into-lake-michigan": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T11:05:02+00:00",
-  "brk_score": 40,
-  "eff": -21,
-  "first_seen": "2026-12-08T11:05:02+00:00",
-  "headlines": [
-   "Woman swept into Lake Michigan by waves",
-   "Illinois woman dies after being swept into Lake Michigan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:13:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTJXOVhJblMyUUFKYkVUbjQ1cWZlS2ViYmJ6NHpqWUx5YWZVUTQ2WlppQnNoQi1iblhLeEdYYy1XMEw4NGJWQ2lzVVRzREU0bmlqUlFlVDd5U3VRNWUyWmhYVl81UGtkZF90blh4UXB6Szc4LW9hNWtMU2lkV0JkUTdIRmNMVjhLZVo3WXZRNC1GQVhfM0NSTV9QUjFYTDNyTldheEN1eFlMUnktZVNRVnAzeDZkYXZ0N293?oc=5",
-   "published": "2026-12-08T14:02:05+00:00",
-   "title": "Illinois woman dies after being swept into Lake Michigan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2hnMXB3Mm9xNGdMWUxRd0puaDZ5XzBJTXl4bGFkQkdQQS1TaTEtYmlRSHhhSFY3Ni14Wm15bXM2VEZSODRGQk5OeUkwekxYSllRSWlSdHd5UlRDbTRmVG94T2RqUzR5YjQ2QlJnWFZwWTB2RnVmZkFsSEs1aVNQcWtjQXRvNDRoYlRlWW14dnpmUzVfXzhTajBSWGZsckg1Mzd4Rg?oc=5",
-  "names": [],
-  "one_line": "A woman was swept into Lake Michigan by rough waves.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:02:05+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Woman swept into Lake Michigan by waves",
-  "topic": "Woman swept into Lake Michigan",
-  "us": true
  },
  "workboat-evidence-preservation": {
   "alerted": null,
