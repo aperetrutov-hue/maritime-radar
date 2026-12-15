@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two drone attacks on ships in Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to military strikes on tankers in the Gulf amid conflict.",
+   "title": "Gulf oil exports stall as Iran expands tanker strike range"
   }
  ],
  "items": [
@@ -812,6 +817,48 @@
    "story": "orcas-surround-school-of-fish",
    "title": "- Orcas Surround Huge School Of Fish In Incredible Underwater Encounter",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "bombay-high-court-tanker-crash-compensation",
+   "title": "Bombay High Court Raises Awards To ₹50.78 Lakh For Two Tanker Crash Riders",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Coast Guard, partner agencies establish Unified Command, respond to hazardous substance re",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mombasa-port-luxury-cruise-maiden-call",
+   "title": "Luxury cruise liner makes maiden call at Mombasa port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "manson-nc-beach-nourishment-project",
+   "title": "Manson stages equipment for $37.6m North Carolina beach nourishment project",
+   "us": true
   }
  ],
  "morning_sent": true,

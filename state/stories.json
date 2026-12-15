@@ -3152,6 +3152,39 @@
   "topic": "Boise Greenbelt tree accident",
   "us": true
  },
+ "bombay-high-court-tanker-crash-compensation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T07:28:13+00:00",
+  "headlines": [
+   "Bombay High Court Raises Awards To ₹50.78 Lakh For Two Tanker Crash Riders"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T07:28:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSTFQa1EyM3Nja1lnUkFEX2V2cXB6SE94enU1Mm9nZzdMd3ZzTGs4SU95Z05xamkzYjBqeE12amtPLVRaRjFLVno0TUg2RzNnTFY2eFViQ3J5djRCci1VMkFKcGRCY0hDUmp2NDFPOElqRVV1NjFFdThURE1VNlJhWg?oc=5",
+   "published": "2026-12-15T06:55:51+00:00",
+   "title": "Bombay High Court Raises Awards To ₹50.78 Lakh For Two Tanker Crash Riders"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSTFQa1EyM3Nja1lnUkFEX2V2cXB6SE94enU1Mm9nZzdMd3ZzTGs4SU95Z05xamkzYjBqeE12amtPLVRaRjFLVno0TUg2RzNnTFY2eFViQ3J5djRCci1VMkFKcGRCY0hDUmp2NDFPOElqRVV1NjFFdThURE1VNlJhWg?oc=5",
+  "names": [],
+  "one_line": "The Bombay High Court increased compensation to ₹50.78 lakh for two victims of a tanker crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T06:55:51+00:00",
+    "source": "LawChakra",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "LawChakra"
+  ],
+  "title": "Bombay High Court Raises Awards To ₹50.78 Lakh For Two Tanker Crash Riders",
+  "topic": "Tanker crash court compensation",
+  "us": false
+ },
  "bond-set-accused-killer": {
   "alerted": null,
   "big_sent": false,
@@ -3862,46 +3895,6 @@
   "topic": "Subway attack investigation",
   "us": true
  },
- "broward-man-accused-killing-father": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T00:06:11+00:00",
-  "brk_score": 15,
-  "eff": -50,
-  "first_seen": "2026-12-07T17:37:07+00:00",
-  "headlines": [
-   "Broward man accused of killing father after strip club dispute",
-   "Father, son argued over women at strip club before deadly shooting, BSO says",
-   "Broward man shoots and kills his father over dispute over women at strip club, report says",
-   "Man arrested in father's murder after argument in Pompano Beach, BSO says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGxRcUFKU1NQRVZBb3F6cmU5VWRERE8wNE9va20wUHJPRFNtNTE4cVRoT0ZVakU1N1dmVGlZVGFXTGNIam0yMWEzV3ZQRWpmcUtxcjAyX1B4ZXVneHVBWUxwT3U4SFRyT21jODE5REtteEp2eHpqcEIxLUtYYXdaXy1XU0ppaTh1STY3Y0x1LWktTlE0b0owdFJsNGYwTllibGRKaGcxQmJha2JiU3NZQVpWTTJzYnlXR2xCaG9ROGpqS3Rt?oc=5",
-   "published": "2026-12-07T23:43:00+00:00",
-   "title": "Broward man shoots and kills his father over dispute over women at strip club, report says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGxRcUFKU1NQRVZBb3F6cmU5VWRERE8wNE9va20wUHJPRFNtNTE4cVRoT0ZVakU1N1dmVGlZVGFXTGNIam0yMWEzV3ZQRWpmcUtxcjAyX1B4ZXVneHVBWUxwT3U4SFRyT21jODE5REtteEp2eHpqcEIxLUtYYXdaXy1XU0ppaTh1STY3Y0x1LWktTlE0b0owdFJsNGYwTllibGRKaGcxQmJha2JiU3NZQVpWTTJzYnlXR2xCaG9ROGpqS3Rt?oc=5",
-  "names": [],
-  "one_line": "A Broward man was arrested for shooting and killing his father following a dispute over women at a strip club.",
-  "recent": [
-   {
-    "published": "2026-12-07T23:43:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "CBS News",
-   "NBC 6 South Florida"
-  ],
-  "title": "Broward man shoots and kills his father over dispute over women at strip club, report says",
-  "topic": "Broward man accused of killing father",
-  "us": true
- },
  "broward-pompano-beach-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -4464,40 +4457,6 @@
   ],
   "title": "Distance limit between boats and endangered orcas is now permanent",
   "topic": "Orca distance limit rules",
-  "us": false
- },
- "canadian-firm-unmanned-minehunter-contract": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-08T07:22:28+00:00",
-  "headlines": [
-   "Canadian robotics firm secures contract for unmanned minehunting vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T07:22:28+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/canada-mine-countermeasures-vessel-contract",
-   "published": "2026-12-08T07:09:22+00:00",
-   "title": "Canadian robotics firm secures contract for unmanned minehunting vessel"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/canada-mine-countermeasures-vessel-contract",
-  "names": [],
-  "one_line": "A Canadian robotics firm has secured a contract to build an unmanned minehunting vessel.",
-  "recent": [
-   {
-    "published": "2026-12-08T07:09:22+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Canadian robotics firm secures contract for unmanned minehunting vessel",
-  "topic": "unmanned minehunter contract",
   "us": false
  },
  "cancun-bus-semi-crash": {
@@ -5532,26 +5491,23 @@
    "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
    "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
    "Carnival Festivale floats out at Meyer Werft and names senior officers",
-   "Carnival Marks Float Out of New Ship Carnival Festivale"
+   "Carnival Marks Float Out of New Ship Carnival Festivale",
+   "Carnival Cruise Line's newest LNG-powered ship launched in Germany"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T02:18:39+00:00",
+  "last_seen": "2026-12-15T07:28:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0JsX0lxSUI5ekNYZ0tXdGRya0loS2F6R0tCS0dLOE5nOXhvMENYX3FIUjFIa1RtdTZ2cjZvSS1JNERkUS1ZSzJnc1hFX1IwREdqMU5sWFAtWnlPUmxrVDk0dmlQaFB1UnlHLWRzTjNyZWVoWkZTOTdzSHFOOWdHWjRwd09kYW9qeDFlYVRYUF84US00Z01FMWJud2ZublBYN09vSXA1bERjZDRqVld1cTdDZnlSVGlBSFVBbXBwUktVUkJqWWlr?oc=5",
-   "published": "2026-12-14T19:35:07+00:00",
-   "title": "Carnival Festivale floats out at Meyer Werft and names senior officers"
+   "link": "https://www.bairdmaritime.com/passenger/cruise/carnival-festivale-float-out-papenburg",
+   "published": "2026-12-15T06:51:45+00:00",
+   "title": "Carnival Cruise Line's newest LNG-powered ship launched in Germany"
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFI0bVBKSVNlWWNiTkgzN2EtZ3I5TUpCZmtfdGVlV2VUaFpIdHM3MjR2cVVKRW50MTVHaEhPOTJIY2cyT2hjOVlRRDg4UzhlUS14dklVWEFyRzMwbWtJM0lnVS16c2dfbW9PdnZIbFYzaHlkVDVFWFA0Uk9xMWVXc0hHbEJFR3JQaVhHSHp1WGEwbW0zOHhtdlhsNWZQNy12LTNB?oc=5",
   "names": [
-   "Carnival Festivale"
+   "Carnival Festivale",
+   "Stefano Bonica"
   ],
   "one_line": "Carnival Cruise Line marks the float out of its new ship Carnival Festivale.",
   "recent": [
-   {
-    "published": "2026-12-14T17:18:45+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
    {
     "published": "2026-12-14T19:35:07+00:00",
     "source": "Data Portuaria",
@@ -5561,6 +5517,11 @@
     "published": "2026-12-14T19:29:17+00:00",
     "source": "Cruiseline.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T06:51:45+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 45,
@@ -5568,7 +5529,8 @@
    "Cruise Hive",
    "Cruise Industry News",
    "Data Portuaria",
-   "Cruiseline.com"
+   "Cruiseline.com",
+   "Baird Maritime"
   ],
   "title": "Carnival Marks Float Out of New Ship Carnival Festivale",
   "topic": "Carnival Festivale shipyard float out",
@@ -12851,40 +12813,6 @@
   "topic": "Fogo Island power outage",
   "us": false
  },
- "footie-central-rats-leaving-sinking-ship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -65,
-  "first_seen": "2026-12-08T07:22:28+00:00",
-  "headlines": [
-   "The rats prepare to leave the sinking ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T07:22:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pa3I3UFJVWVN4YkhTWGtZN0JiS0lWRU1kOW5TVUMxckUtd1NNakY0SmhDQW52Q1RoTGtwNnNlTUlCUWNudFQtME1rUlRwUl91YkduZkNXRHNjR00xWUVWdXhrbnVIMGFMRGNsR0NJVVNTTFd5NDctbUhHOXdIUQ?oc=5",
-   "published": "2026-12-08T07:12:46+00:00",
-   "title": "The rats prepare to leave the sinking ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pa3I3UFJVWVN4YkhTWGtZN0JiS0lWRU1kOW5TVUMxckUtd1NNakY0SmhDQW52Q1RoTGtwNnNlTUlCUWNudFQtME1rUlRwUl91YkduZkNXRHNjR00xWUVWdXhrbnVIMGFMRGNsR0NJVVNTTFd5NDctbUhHOXdIUQ?oc=5",
-  "names": [],
-  "one_line": "A football commentary article uses the sinking ship metaphor.",
-  "recent": [
-   {
-    "published": "2026-12-08T07:12:46+00:00",
-    "source": "Footie Central",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Footie Central"
-  ],
-  "title": "The rats prepare to leave the sinking ship",
-  "topic": "football commentary idiom",
-  "us": false
- },
  "fordham-apartment-building-fire": {
   "alerted": null,
   "big_sent": false,
@@ -13871,40 +13799,6 @@
   "title": "General Jackson Showboat preparing for final cruise in Nashville",
   "topic": "General Jackson Showboat final cruise",
   "us": true
- },
- "german-police-viral-burglar-portrait": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -65,
-  "first_seen": "2026-12-08T07:22:28+00:00",
-  "headlines": [
-   "Portrait of burglar with large, popping eyes goes viral, German police hope to catch her riding on the attention"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T07:22:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVkJadUlUb3NIaHZ2bjdMTGhmQ1JfY2ZuRW5nT2ZialRpN0JjUXNjT05lZVFMeG5ocGFtRWMwdllGbm5WX3VLTWd5RUl2ZXhERFVTWHNDWmVGVlZoaW5EU28tWHYyX2pmUzZ1aV9IQnY5QVUwZlRVMjBBTUljVHo3b2VFazRha0FFSVBlNzVNdGlzLVpFcTlab2RHSzBxOWN3S0tSWlBHdGEtZlNuYUZiWTBnMm5ybWvSAbcBQVVfeXFMTVZCWnVJVG9zSGh2dm43TExoZkNSX2NmbkVuZ09mYmpUaTdCY1FzY09OZWVRTHhuaHBhbUVjMHZZRm5uVl91S01neUVJdmV4RERVU1hzQ1plRlZWaGluRFNvLVh2Ml9qZlM2dWlfSEJ2OUFVMGZUVTIwQU1JY1R6N29lRWs0YWtBRUlQZTc1TXRpcy1aRXE5Wm9kR0swcTljd0tLUlpQR3RhLWZTbmFGYlkwZzJucm1r?oc=5",
-   "published": "2026-12-08T05:03:00+00:00",
-   "title": "Portrait of burglar with large, popping eyes goes viral, German police hope to catch her riding on the attention"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVkJadUlUb3NIaHZ2bjdMTGhmQ1JfY2ZuRW5nT2ZialRpN0JjUXNjT05lZVFMeG5ocGFtRWMwdllGbm5WX3VLTWd5RUl2ZXhERFVTWHNDWmVGVlZoaW5EU28tWHYyX2pmUzZ1aV9IQnY5QVUwZlRVMjBBTUljVHo3b2VFazRha0FFSVBlNzVNdGlzLVpFcTlab2RHSzBxOWN3S0tSWlBHdGEtZlNuYUZiWTBnMm5ybWvSAbcBQVVfeXFMTVZCWnVJVG9zSGh2dm43TExoZkNSX2NmbkVuZ09mYmpUaTdCY1FzY09OZWVRTHhuaHBhbUVjMHZZRm5uVl91S01neUVJdmV4RERVU1hzQ1plRlZWaGluRFNvLVh2Ml9qZlM2dWlfSEJ2OUFVMGZUVTIwQU1JY1R6N29lRWs0YWtBRUlQZTc1TXRpcy1aRXE5Wm9kR0swcTljd0tLUlpQR3RhLWZTbmFGYlkwZzJucm1r?oc=5",
-  "names": [],
-  "one_line": "German police use a viral portrait of a burglar with large eyes to help catch her.",
-  "recent": [
-   {
-    "published": "2026-12-08T05:03:00+00:00",
-    "source": "WION",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WION"
-  ],
-  "title": "Portrait of burglar with large, popping eyes goes viral, German police hope to catch her riding on the attention",
-  "topic": "viral burglar police portrait",
-  "us": false
  },
  "gerry-vagliano-obituary": {
   "alerted": null,
@@ -17044,40 +16938,6 @@
   ],
   "title": "Massive fire torches 21 warehouses in Indonesia",
   "topic": "Massive warehouse fire Indonesia",
-  "us": false
- },
- "indonesian-air-force-evacuation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-08T06:53:29+00:00",
-  "headlines": [
-   "Indonesian Air Force Evacuates 3,489 People from Wamena Using C-130 Hercules"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTd6aHBIMmw2eENBN1dyTzZabm1zVFVuR1dFelF4WmNNMjcwNTVTdjhRel9sdDdhYzM4UER6OGcyWlRBUTkyV1NweGs4aDJQSVJjYlNVN3B0TkNPU2RiWWxQeXBiRU9mZ3J6LTlDdmVoNHN0Wnk0T3EzclhkeWt6c1hFa2xISUZBUGlMN3Rtck1VZHVxNjFCOXJZSEtPWTRpVDYwc25YT1NGSjBhT0I3S2dlTmF5OEotcDNWNml3Slg?oc=5",
-   "published": "2026-12-08T06:33:29+00:00",
-   "title": "Indonesian Air Force Evacuates 3,489 People from Wamena Using C-130 Hercules"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTd6aHBIMmw2eENBN1dyTzZabm1zVFVuR1dFelF4WmNNMjcwNTVTdjhRel9sdDdhYzM4UER6OGcyWlRBUTkyV1NweGs4aDJQSVJjYlNVN3B0TkNPU2RiWWxQeXBiRU9mZ3J6LTlDdmVoNHN0Wnk0T3EzclhkeWt6c1hFa2xISUZBUGlMN3Rtck1VZHVxNjFCOXJZSEtPWTRpVDYwc25YT1NGSjBhT0I3S2dlTmF5OEotcDNWNml3Slg?oc=5",
-  "names": [],
-  "one_line": "The Indonesian Air Force evacuated thousands of people from Wamena using C-130 Hercules aircraft.",
-  "recent": [
-   {
-    "published": "2026-12-08T06:33:29+00:00",
-    "source": "Kompas.com",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Kompas.com"
-  ],
-  "title": "Indonesian Air Force Evacuates 3,489 People from Wamena Using C-130 Hercules",
-  "topic": "Indonesian Air Force Wamena evacuation",
   "us": false
  },
  "inland-vessel-sinks-germany-collision": {
@@ -20612,6 +20472,39 @@
   "topic": "Surfer collision with rescue boat",
   "us": false
  },
+ "manson-nc-beach-nourishment-project": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T07:28:13+00:00",
+  "headlines": [
+   "Manson stages equipment for $37.6m North Carolina beach nourishment project"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T07:28:13+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/marine-projects/dredging/carteret-county-beach-nourishment",
+   "published": "2026-12-15T07:08:42+00:00",
+   "title": "Manson stages equipment for $37.6m North Carolina beach nourishment project"
+  },
+  "link": "https://www.bairdmaritime.com/marine-projects/dredging/carteret-county-beach-nourishment",
+  "names": [],
+  "one_line": "Manson stages equipment for a multi-million dollar beach nourishment project along the North Carolina coastline.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:08:42+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Manson stages equipment for $37.6m North Carolina beach nourishment project",
+  "topic": "North Carolina beach nourishment project",
+  "us": true
+ },
  "maple-leafs-unrecoverable-move": {
   "alerted": null,
   "big_sent": false,
@@ -22549,6 +22442,33 @@
   ],
   "title": "Mombasa eyes bigger cruise market as MS Europa 2 makes maiden call with 457 passengers",
   "topic": "Mombasa cruise market expansion",
+  "us": false
+ },
+ "mombasa-port-luxury-cruise-maiden-call": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T07:28:13+00:00",
+  "headlines": [
+   "Luxury cruise liner makes maiden call at Mombasa port"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T07:28:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajUzbFhGQ2ZmcjVVYVduNlExSmw2MWFlVGhlazBRLTNzR29EdjVnVkx5VDN0NXdhVmszdGdhbG85dXVmV2szOHRTd1poWGNtT2RfT0V0aHFpNVdWTVI5M2JwaUhhZDczTGhfVVpqdzNlU1dURGxjRGYzLXJlYWxVNDRR?oc=5",
+   "published": "2026-12-14T13:00:17+00:00",
+   "title": "Luxury cruise liner makes maiden call at Mombasa port"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajUzbFhGQ2ZmcjVVYVduNlExSmw2MWFlVGhlazBRLTNzR29EdjVnVkx5VDN0NXdhVmszdGdhbG85dXVmV2szOHRTd1poWGNtT2RfT0V0aHFpNVdWTVI5M2JwaUhhZDczTGhfVVpqdzNlU1dURGxjRGYzLXJlYWxVNDRR?oc=5",
+  "names": [],
+  "one_line": "A luxury cruise liner made its historic maiden call at the port of Mombasa.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "KBC Digital"
+  ],
+  "title": "Luxury cruise liner makes maiden call at Mombasa port",
+  "topic": "Mombasa port luxury cruise visit",
   "us": false
  },
  "montana-ancient-fish-age": {
@@ -28545,6 +28465,49 @@
   "topic": "Port of Constanta patrol drones",
   "us": true
  },
+ "port-of-la-hazardous-substance-response": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T07:28:13+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-15T07:28:13+00:00",
+  "headlines": [
+   "Coast Guard, partner agencies establish Unified Command, respond to hazardous substance re",
+   "Coast Guard, LAFD try to contain hazardous material release at Port of LA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T07:28:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
+   "published": "2026-12-15T07:11:32+00:00",
+   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard and LAFD are working to contain a hazardous material release at the Port of LA.",
+  "recent": [
+   {
+    "published": "2026-12-15T07:08:42+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T07:11:32+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "United States Coast Guard News (.mil)",
+   "CBS News"
+  ],
+  "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
+  "topic": "Port of LA hazardous substance response",
+  "us": true
+ },
  "port-of-long-beach-10-million-teu": {
   "alerted": null,
   "big_sent": false,
@@ -31410,34 +31373,6 @@
   "title": "Sea Machines Unveils MFAK Drop-In Autonomy Kit",
   "topic": "Marine Autonomy Kit Unveiled",
   "us": true
- },
- "sea-shanties-explained": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-08T06:53:29+00:00",
-  "headlines": [
-   "Sea Shanties Explained And How Sailors Used Them To Coordinate Work Aboard Ships"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:53:29+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/what-are-sea-shanties/?utm_source=rss&utm_medium=rss&utm_campaign=what-are-sea-shanties",
-   "published": "2026-12-07T10:06:49+00:00",
-   "title": "Sea Shanties Explained And How Sailors Used Them To Coordinate Work Aboard Ships"
-  },
-  "link": "https://www.marineinsight.com/what-are-sea-shanties/?utm_source=rss&utm_medium=rss&utm_campaign=what-are-sea-shanties",
-  "names": [],
-  "one_line": "An explanation of how sailors used sea shanties to coordinate work aboard historical merchant sailing ships.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Sea Shanties Explained And How Sailors Used Them To Coordinate Work Aboard Ships",
-  "topic": "History of sea shanties",
-  "us": false
  },
  "sea-watch-libya-med-rescue": {
   "alerted": null,
