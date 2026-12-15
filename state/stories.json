@@ -8424,40 +8424,6 @@
   "topic": "Cook Islands seabed exploration",
   "us": false
  },
- "cook-islands-whale-shark-encounter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -16,
-  "first_seen": "2026-12-08T04:57:21+00:00",
-  "headlines": [
-   "Humpback whale carries biologist to her boat as tiger shark closes in near Cook Islands"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:57:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVZfQWlSR0NOSkVLV2dmSlphclc5VXdKNi04YXlnX0VHenFuNEtfdXA3T0k5QmROSFV5ZExQYXA4WXotTFg2dUZmbkhwbDZ1WUVzZ1prQzZpcXlZZG5BUVJZcjcwYVg1TEZDTWdHelN6dE1uZ3FSMmMwbkpNMnhWd1c3ODFteDJHY2p3?oc=5",
-   "published": "2026-12-08T04:30:00+00:00",
-   "title": "Humpback whale carries biologist to her boat as tiger shark closes in near Cook Islands"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVZfQWlSR0NOSkVLV2dmSlphclc5VXdKNi04YXlnX0VHenFuNEtfdXA3T0k5QmROSFV5ZExQYXA4WXotTFg2dUZmbkhwbDZ1WUVzZ1prQzZpcXlZZG5BUVJZcjcwYVg1TEZDTWdHelN6dE1uZ3FSMmMwbkpNMnhWd1c3ODFteDJHY2p3?oc=5",
-  "names": [],
-  "one_line": "A humpback whale carried a biologist to her boat as a tiger shark approached near the Cook Islands.",
-  "recent": [
-   {
-    "published": "2026-12-08T04:30:00+00:00",
-    "source": "The Cool Down",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "The Cool Down"
-  ],
-  "title": "Humpback whale carries biologist to her boat as tiger shark closes in near Cook Islands",
-  "topic": "Whale and shark encounter",
-  "us": false
- },
  "cookson-adventures-superyacht-expeditions": {
   "alerted": null,
   "big_sent": false,
@@ -10988,55 +10954,6 @@
   "topic": "Landscaping truck pedestrian strike",
   "us": true
  },
- "doral-pedestrian-hit-run": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T04:57:21+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-08T00:06:11+00:00",
-  "headlines": [
-   "Driver hits woman in Doral, flees without stopping to help",
-   "Woman hospitalized after hit-and-run crash in Doral, police said",
-   "Driver saw injured woman and fled after hitting her in Doral, police say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:57:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3g4UUlsR3VIZ3Nfc3FwVFpUM1dubGJYc0I5MTgtUm9YN1JxY1AxbUd0cXQ3SnRzemVaVi00ZHZ0Y2Zwdk42cDM3U196TDhsNjU5QUE5VTdFdUdVYUxmQzBJYjc5b0l6cDFyREZHT2pvcTdLUnRNSGZwYm9kNnl0RVFCWHBhSTdPT1RLUm1MaDBFTzRvZ0kwZXpIeWFvS3RMR3FDakhabXhSbW94eW5HaDFuTGRHSmJqN3BtWUo4b9IBxwFBVV95cUxNcUtsZ1dTUUNGQ1VhQi1zUEx2UWt2azBtX3VIVTBEQ0xaSVV3RUNrcDVFYi1JRjN2U2U0dlNDUzBLQmNPbkJ4VS1PcVQ1Yzh4bUprTVdDUFB2aU04N2R1U3NId1dFMFdnTGxpM1gzN3FFTVIySUd6Z0RIXzJyaHBoaklIMi1MNmRrMFlVNXZJSW9JY18wLXZfU1BhUk9xbXhJZzVkOTdZb2Vsakw4ZExnZGU4R01BSEpsNmF3M3VzTUJSLWUxWkpR?oc=5",
-   "published": "2026-12-08T04:30:11+00:00",
-   "title": "Driver saw injured woman and fled after hitting her in Doral, police say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9rR0VjaGZJcDZscklmM3kzQXdlVWc3VUV1SHJ2cFRKS2ZUUjVyV3NfcjkzT1p1S19kS0lhMkNvLWg3bDVBaVpMSzVscms5ZGJ2b3RyTFlwVzBmdEo3RGRuRHl3QmVYVVdpQU9kMm9GY2gyWUxwTlhmejRobW94a1RrMndkUDNzdVVsb01Ec2U3TVNSQWkzbnViOTZpZDc3QmdITFY3VDh4Q0g5ck5UbUNEWjnSAbQBQVVfeXFMT0Zva0dFY2hmSXA2bHJJZjN5M0F3ZVVnN1VFdUhydnBUSktmVFI1cldzX3I5M09adUtfZEtJYTJDby1oN2w1QWlaTEs1bHJrOWRidm90ckxZcFcwZnRKN0RkbkR5d0JlWFVXaUFPZDJvRmNoMllMcE5YZno0aG1veGtUazJ3ZFAzc3VVbG9NRHNlN01TUkFpM251Yjk2aWQ3N0JnSExWN1Q4eENIOXJOVG1DRFo5?oc=5",
-  "names": [],
-  "one_line": "A driver struck a woman in Doral and fled the scene without stopping to help.",
-  "recent": [
-   {
-    "published": "2026-12-07T22:05:19+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   },
-   {
-    "published": "2026-12-07T22:38:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T04:30:11+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NBC 6 South Florida",
-   "CBS News"
-  ],
-  "title": "Driver hits woman in Doral, flees without stopping to help",
-  "topic": "Doral hit and run",
-  "us": true
- },
  "drunk-driver-fatal-wreck-conviction": {
   "alerted": null,
   "big_sent": false,
@@ -13013,42 +12930,6 @@
   "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot",
   "topic": "Fort Lauderdale scuba reefs",
   "us": true
- },
- "four-crew-members-rescued-mindoro": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T05:07:07+00:00",
-  "brk_score": 30,
-  "eff": -26,
-  "first_seen": "2026-12-08T05:07:07+00:00",
-  "headlines": [
-   "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T05:07:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWUydGJ1cE9YckJ2dWE5ZzVRR284T29KeUZzNlZiVFhLenhlbU9ZR2FLOWRlclpqNm9kM21vLVF0ajJWZ05ZSzk2OWJDR09ZUTVyX29zNERWWlBjcFZVd21JenlPaFZmejAzZUx5emJpUEZlVURyQXRHYzU5YUlJeVVFdHhWcGV6VlZV?oc=5",
-   "published": "2026-12-08T04:46:18+00:00",
-   "title": "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWUydGJ1cE9YckJ2dWE5ZzVRR284T29KeUZzNlZiVFhLenhlbU9ZR2FLOWRlclpqNm9kM21vLVF0ajJWZ05ZSzk2OWJDR09ZUTVyX29zNERWWlBjcFZVd21JenlPaFZmejAzZUx5emJpUEZlVURyQXRHYzU5YUlJeVVFdHhWcGV6VlZV?oc=5",
-  "names": [],
-  "one_line": "Four crew members were rescued after their boat sank off the coast of Occidental Mindoro.",
-  "recent": [
-   {
-    "published": "2026-12-08T04:46:18+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Daily Tribune"
-  ],
-  "title": "Four Crew Members Rescued After Boat Sinks Off Occidental Mindoro Coast",
-  "topic": "Boat sinks off Occidental Mindoro",
-  "us": false
  },
  "four-seasons-miami-cruise-sint-maarten": {
   "alerted": null,
@@ -16339,6 +16220,39 @@
   ],
   "title": "I-41 crash in Menomonee Falls Monday, southbound lanes closed",
   "topic": "I-41 Menomonee Falls crash",
+  "us": true
+ },
+ "i83-york-county-tractor-trailer-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T05:12:44+00:00",
+  "headlines": [
+   "I-83 Southbound Reopens in York County After Two Tractor-Trailer Crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T05:12:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzR2NHN5Yy0zc294b0o2d084a0JvRHNWWE9vbGRFR2prQXdRazZaT3VrNVg3RzVoNC1paG9wMm00V09IUUdzZk9mbFNXNUVrYmNDYm5GY1B5S1dkdzVZaGZaYlROcUNTekJZbUk3RmRXYnc5UUZwNnpYcm55V3Q2WWVyTjl5blhZUGVvUTBFcGhDaTRZbUN3VzBXcTdCRnlucW9vZm9jeHI4SzBHd1puOF9mNlNOdG50MXBlZy10clZBUQ?oc=5",
+   "published": "2026-12-14T21:31:39+00:00",
+   "title": "I-83 Southbound Reopens in York County After Two Tractor-Trailer Crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzR2NHN5Yy0zc294b0o2d084a0JvRHNWWE9vbGRFR2prQXdRazZaT3VrNVg3RzVoNC1paG9wMm00V09IUUdzZk9mbFNXNUVrYmNDYm5GY1B5S1dkdzVZaGZaYlROcUNTekJZbUk3RmRXYnc5UUZwNnpYcm55V3Q2WWVyTjl5blhZUGVvUTBFcGhDaTRZbUN3VzBXcTdCRnlucW9vZm9jeHI4SzBHd1puOF9mNlNOdG50MXBlZy10clZBUQ?oc=5",
+  "names": [],
+  "one_line": "Interstate 83 southbound in York County reopened following a crash involving two tractor-trailers.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:31:39+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "I-83 Southbound Reopens in York County After Two Tractor-Trailer Crash",
+  "topic": "I-83 tractor-trailer crash",
   "us": true
  },
  "i84-baker-city-closure": {
@@ -23329,40 +23243,6 @@
   "topic": "LNG carrier damaged in Gulf",
   "us": false
  },
- "namo-yamuna-cruise-delhi": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-08T04:57:21+00:00",
-  "headlines": [
-   "Namo Yamuna cruise is northeast Delhi’s new hangout—Titanic poses, Punjabi beats, 400 AQI"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:57:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcm15dURUeXpzRzJHWE04bGV1UmVUMGloWEtCZXRlOUJzcUIyZUJmb0lwMGMtUkRQcjZrejJUaWdVOGdHSDk1Rjk5QUJpemd0Z1FmVHVYMEpPclZIOE5yM2ZhXzEwOVVjcFEyNUVzNEM3NzhXSTdwRzJWSThodjhqTlExQXFmNGVXb1BLZnZJVFY5SkRjLXlCOEx5SUxzVWxZemVaMG5POEpTaVVnRkxESEU3NXVlZkZXODhyclhlUkZpeTFoOHVHWjVn0gHPAUFVX3lxTE1jZnR3Z3YzWTZneVJ1SG9nQmk0SmF6aUZ3TFNScFFMVHMyeVhvTUhTTE4wSTJqc3RyWm1SQWxBcmhwei1PZy1wT0ZEbUI0QTFWUm5IMFhuTS1LbmhqZlJQZDVPZWl0UFJ6dU9sTmQxTXM3M0wxb2ZmcDhEMHBqZi1vUUFtZW5SQzI4MHJUZG5EQkVEaG9Uc1g2eVVsNURUTnNUNXJzOExfR0pCc1NhU0lhUjZMU2VDUXhrT3JnTXNkLXlRcVFhbHJlZXBPQTdJYw?oc=5",
-   "published": "2026-12-08T03:56:01+00:00",
-   "title": "Namo Yamuna cruise is northeast Delhi’s new hangout—Titanic poses, Punjabi beats, 400 AQI"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcm15dURUeXpzRzJHWE04bGV1UmVUMGloWEtCZXRlOUJzcUIyZUJmb0lwMGMtUkRQcjZrejJUaWdVOGdHSDk1Rjk5QUJpemd0Z1FmVHVYMEpPclZIOE5yM2ZhXzEwOVVjcFEyNUVzNEM3NzhXSTdwRzJWSThodjhqTlExQXFmNGVXb1BLZnZJVFY5SkRjLXlCOEx5SUxzVWxZemVaMG5POEpTaVVnRkxESEU3NXVlZkZXODhyclhlUkZpeTFoOHVHWjVn0gHPAUFVX3lxTE1jZnR3Z3YzWTZneVJ1SG9nQmk0SmF6aUZ3TFNScFFMVHMyeVhvTUhTTE4wSTJqc3RyWm1SQWxBcmhwei1PZy1wT0ZEbUI0QTFWUm5IMFhuTS1LbmhqZlJQZDVPZWl0UFJ6dU9sTmQxTXM3M0wxb2ZmcDhEMHBqZi1vUUFtZW5SQzI4MHJUZG5EQkVEaG9Uc1g2eVVsNURUTnNUNXJzOExfR0pCc1NhU0lhUjZMU2VDUXhrT3JnTXNkLXlRcVFhbHJlZXBPQTdJYw?oc=5",
-  "names": [],
-  "one_line": "The Namo Yamuna cruise has emerged as a new hangout spot in northeast Delhi.",
-  "recent": [
-   {
-    "published": "2026-12-08T03:56:01+00:00",
-    "source": "ThePrint",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "ThePrint"
-  ],
-  "title": "Namo Yamuna cruise is northeast Delhi’s new hangout—Titanic poses, Punjabi beats, 400 AQI",
-  "topic": "Namo Yamuna cruise hangout",
-  "us": false
- },
  "namyeongho-disaster-documentary": {
   "alerted": null,
   "big_sent": false,
@@ -27670,6 +27550,39 @@
   ],
   "title": "Petronas, MISC Seal 20-Year FSRU Deal for LNG Terminal",
   "topic": "Petronas and MISC FSRU deal",
+  "us": false
+ },
+ "philippine-ferry-fire-death-toll": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T05:12:44+00:00",
+  "headlines": [
+   "Philippine ferry fire death toll hits 76"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T05:12:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RG4yNEU4ZGRIN21kNVRkMnZ5cy14aTJRenNIRWhaYTJ6ZVF4bTk0a2ZRQXYwVXVjcTdkdXN4U1JxQm9jN2FvTkxhdGgyeEpQOFlaMGYwSmF6Ql9Ec1cxeTAwMVNSaHJKVm50aEZqOA?oc=5",
+   "published": "2026-12-14T19:48:00+00:00",
+   "title": "Philippine ferry fire death toll hits 76"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RG4yNEU4ZGRIN21kNVRkMnZ5cy14aTJRenNIRWhaYTJ6ZVF4bTk0a2ZRQXYwVXVjcTdkdXN4U1JxQm9jN2FvTkxhdGgyeEpQOFlaMGYwSmF6Ql9Ec1cxeTAwMVNSaHJKVm50aEZqOA?oc=5",
+  "names": [],
+  "one_line": "The death toll from a devastating Philippine ferry fire has climbed to 76.",
+  "recent": [
+   {
+    "published": "2026-12-14T19:48:00+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "Philippine ferry fire death toll hits 76",
+  "topic": "Philippine ferry fire casualties",
   "us": false
  },
  "phoenix-canal-body-recovery": {
@@ -36907,40 +36820,6 @@
   ],
   "title": "Uluburun Shipwreck Cargo: Ten Tons of Copper, One of Tin, and a Route Still in Debate",
   "topic": "Uluburun shipwreck cargo analysis",
-  "us": false
- },
- "un-food-insecurity-warning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-08T04:57:21+00:00",
-  "headlines": [
-   "UN agency chief warns 45 million may face food insecurity"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:57:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnBHZEpJQzVzcmZvVi1ud3pfM21YSFFkal9ySmpNcGRRRHFBTTRmRVVncU11Vm1WOG91bW9rUnlDQ2RiRk94TG5Oem1tR1BBcnJlN2tFbFRlOVRGQXNwanpNRURlYVRSMjNmcFlyUDZtdXE2WnJ4MV9oWkVrZlZyc25xVUxJaWNlZWdCNy1pQ3ZLNWlmSmY5azNmdjRfRXlUUWltM2sxaGNYOHdLYVc4cm5BZ0NRQ2REaE5vUTZhU21xcjBuRTBGYWx3?oc=5",
-   "published": "2026-12-08T04:15:59+00:00",
-   "title": "UN agency chief warns 45 million may face food insecurity"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnBHZEpJQzVzcmZvVi1ud3pfM21YSFFkal9ySmpNcGRRRHFBTTRmRVVncU11Vm1WOG91bW9rUnlDQ2RiRk94TG5Oem1tR1BBcnJlN2tFbFRlOVRGQXNwanpNRURlYVRSMjNmcFlyUDZtdXE2WnJ4MV9oWkVrZlZyc25xVUxJaWNlZWdCNy1pQ3ZLNWlmSmY5azNmdjRfRXlUUWltM2sxaGNYOHdLYVc4cm5BZ0NRQ2REaE5vUTZhU21xcjBuRTBGYWx3?oc=5",
-  "names": [],
-  "one_line": "A UN agency chief warns that 45 million people may face food insecurity.",
-  "recent": [
-   {
-    "published": "2026-12-08T04:15:59+00:00",
-    "source": "UA.NEWS",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "UA.NEWS"
-  ],
-  "title": "UN agency chief warns 45 million may face food insecurity",
-  "topic": "Global food security warning",
   "us": false
  },
  "uncruise-adventures-wilderness-explorer-2027": {

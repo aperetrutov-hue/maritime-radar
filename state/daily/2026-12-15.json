@@ -1,5 +1,5 @@
 {
- "ai_calls": 66,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 85,
    "reason": "Involves Iran's shadow fleet and blacklisted tankers circumventing sanctions.",
    "title": "Iranian blackist nears 300 ships as Tehran adds Adnoc and Sinokor tankers"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors"
   }
  ],
  "items": [
@@ -631,6 +636,20 @@
    "story": "coast-guard-georgetown-rescues-mariners",
    "title": "Missing trio sailing from North Carolina are safe with torn sail, no power off Georgia coast: Officials",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i83-york-county-tractor-trailer-crash",
+   "title": "I-83 Southbound Reopens in York County After Two Tractor-Trailer Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "philippine-ferry-fire-death-toll",
+   "title": "Philippine ferry fire death toll hits 76",
+   "us": false
   }
  ],
  "morning_sent": false,
