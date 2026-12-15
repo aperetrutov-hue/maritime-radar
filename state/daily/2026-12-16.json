@@ -1,0 +1,78 @@
+{
+ "ai_calls": 5,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 95,
+   "reason": "Measures against Russian shadow fleet linked to the Ukraine war sanctions",
+   "title": "EU Council calls for closing Russian dark fleet ‘loopholes’"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-balcony-fall-incident",
+   "title": "A Traveler Booked a 16 Day Hawaii Cruise From Los Angeles, Then Recorded the Repeated Banging She Said Kept Her Awake at Sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "nsib-accident-reports-tanker-explosion",
+   "title": "M/V Mariana owners shift blame to vessel manager as families seek millions in wrongful-death claims",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "monterey-boat-capsizes-missing",
+   "title": "'Big Hearts': Brothers In Deadly Bay Area Boat Capsizing Remembered As Heroes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "senegal-migrant-boat-rescue",
+   "title": "CBP Rescues Injured Migrant Abandoned by Smuggler for 2 Days in Arizona Mountains",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "samudrayaan-first-crewed-dive",
+   "title": "First Images of India's Samudrayaan Entering Into Ocean Are Here",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "hokkaido-tour-boat-video",
+   "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "upper-providence-first-responders",
+   "title": "First responders recognized by Upper Providence",
+   "us": true
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}

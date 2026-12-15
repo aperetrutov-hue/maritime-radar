@@ -685,40 +685,6 @@
   "topic": "AMADEUS Douro 2028 itinerary",
   "us": false
  },
- "ambassador-cruise-line-heathrow-flights": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQURvZ3V4ZWM3M0lQTnpqdndhVkVYRGR1V05za2Z0VGpOc3doTHR6UjVxRmhHNFBLZlNxMWJfM3R6TFNuSVZ5V3ROdU1yV3ZuQVIzR1VZaUpCTTBPOWxKNXd0VUhveTRaakUxNFQyLUFUYVRUQWZsMENzaUZMZ1BPMGRBR1NGR252ZndN?oc=5",
-   "published": "2026-12-08T20:46:07+00:00",
-   "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQURvZ3V4ZWM3M0lQTnpqdndhVkVYRGR1V05za2Z0VGpOc3doTHR6UjVxRmhHNFBLZlNxMWJfM3R6TFNuSVZ5V3ROdU1yV3ZuQVIzR1VZaUpCTTBPOWxKNXd0VUhveTRaakUxNFQyLUFUYVRUQWZsMENzaUZMZ1BPMGRBR1NGR252ZndN?oc=5",
-  "names": [],
-  "one_line": "Ambassador Cruise Line added Monday Heathrow flights to Barbados.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:46:07+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados",
-  "topic": "Ambassador Cruise Line flights",
-  "us": false
- },
  "american-cruise-lines-new-ships-2027": {
   "alerted": null,
   "big_sent": false,
@@ -750,51 +716,6 @@
   ],
   "title": "American Cruise Lines Plans Three New Ships And Expanded Alaska Cruises For 2027",
   "topic": "American Cruise Lines 2027 expansion",
-  "us": true
- },
- "american-cruise-lines-second-great-lakes-ship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-07T20:33:25+00:00",
-  "headlines": [
-   "Demand fuels a second Great Lakes ship for American",
-   "American Cruise Lines assigns a second ship to the Great Lakes",
-   "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
-   "American Cruise Lines Adds Four Great Lakes Routes for 2028"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTZzbXlOeEctN0Itb0UwbGs4Mm93R1hQWEZYWXM2VWNzZjQwTzlDN2tGVU8zblpGaXpuNWFDblRZQW52R3NzVDJfcXFVbmxZX1Y4V2h4Ym9GMF9OUGFOZGNfeG12aTd5cEFFQXZsU2dFNDdlOThULWF4MFRuQWZsTmVKTGQzLWZoYXVHbA?oc=5",
-   "published": "2026-12-08T21:03:17+00:00",
-   "title": "American Cruise Lines Adds Four Great Lakes Routes for 2028"
-  },
-  "link": "https://www.cruisemapper.com/news/17031-american-cruise-lines-deploy-second-ship-great-lakes",
-  "names": [],
-  "one_line": "American Cruise Lines announced plans to deploy a second ship on the Great Lakes in 2028.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:13:11+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T21:03:17+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Seatrade Cruise News",
-   "Travel Weekly",
-   "CruiseMapper cruise news",
-   "deeparrival.com"
-  ],
-  "title": "ACL-American Cruise Lines to deploy second ship on the Great Lakes in 2028",
-  "topic": "Great Lakes ship demand",
   "us": true
  },
  "american-heritage-new-orleans": {
@@ -1483,19 +1404,19 @@
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Asuka II Cancels Christmas Cruise After Generator Room Fire",
    "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
    "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
    "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
    "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
-   "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage"
+   "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
+   "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-15T19:15:00+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17056-fire-asuka-ii-generator-room-forces-temporary-loss-propulsion",
-   "published": "2026-12-15T19:15:00+00:00",
-   "title": "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage"
+   "link": "https://www.cruisehive.com/cruise-ship-fire-cuts-power-overnight-holiday-sailing-cancelled/228272",
+   "published": "2026-12-15T20:42:03+00:00",
+   "title": "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1504,11 +1425,6 @@
   "one_line": "The luxury cruise ship Asuka II drifted at sea following an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-15T09:40:36+00:00",
-    "source": "Crew Center",
-    "trade": false
-   },
-   {
     "published": "2026-12-15T17:08:56+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
@@ -1516,6 +1432,11 @@
    {
     "published": "2026-12-15T19:15:00+00:00",
     "source": "CruiseMapper cruise news",
+    "trade": true
+   },
+   {
+    "published": "2026-12-15T20:42:03+00:00",
+    "source": "Cruise Hive",
     "trade": true
    }
   ],
@@ -1527,40 +1448,13 @@
    "News On Japan",
    "Data Portuaria",
    "Crew Center",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Cruise Hive"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
   "topic": "Asuka II engine room fire",
   "us": false
- },
- "austin-wildfire-protection-plan": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTMtOW5scjlLTWxKNWdrdmVfSEVKYkJwQjRSX1Q0SlZ6VmYwWkpuakNLTmhsdl9oYnNlek14bXpncXkyUDJhVWV0Yjd4Tk5wYnBUSFg3SHByWXZUS2xjaEYtLU5fNkhOZ2prLXZyaFVwSGFWak5ob2lIcE1NbC1wanM2bUVKTHRjc1llOW50VUlNdjhoLUhrMElCeHRoZnpwUE8yd3h2dHZ2LWstWWd0TUJ4eF8tdl8zbURzeFl4TU10eXhXejNaT2F1VW43MzA?oc=5",
-   "published": "2026-12-07T22:10:30+00:00",
-   "title": "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTMtOW5scjlLTWxKNWdrdmVfSEVKYkJwQjRSX1Q0SlZ6VmYwWkpuakNLTmhsdl9oYnNlek14bXpncXkyUDJhVWV0Yjd4Tk5wYnBUSFg3SHByWXZUS2xjaEYtLU5fNkhOZ2prLXZyaFVwSGFWak5ob2lIcE1NbC1wanM2bUVKTHRjc1llOW50VUlNdjhoLUhrMElCeHRoZnpwUE8yd3h2dHZ2LWstWWd0TUJ4eF8tdl8zbURzeFl4TU10eXhXejNaT2F1VW43MzA?oc=5",
-  "names": [],
-  "one_line": "Leaders in Austin and Travis County signed a new plan to protect Central Texas from wildfires.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Austin, Travis County leaders sign new plan to protect Central Texas from wildfires",
-  "topic": "Austin wildfire plan",
-  "us": true
  },
  "autonomous-vessel-navigation-test": {
   "alerted": null,
@@ -4443,40 +4337,6 @@
   "topic": "Cancun officers capture fugitive",
   "us": false
  },
- "candela-electric-ferry-mumbai": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "Candela’s electric ferry takes off in Mumbai"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDFBY1AxbWJPejZmR2Mwc29jQVlXY25MY3dwQ1JlNEZRVGlxRks0NnVFUlE1TUVBNko0eHpvbkxIaGR1NDVlR2lKLXU3MEh5NXh4RVF6RmYxWlY3S2xCQVFjQ29NblN2d2drdGxWTUlYYWFPSVlZMFlNZDNoTE94SDZVN2FaT0pTRmJ6TUh3?oc=5",
-   "published": "2026-12-08T15:52:51+00:00",
-   "title": "Candela’s electric ferry takes off in Mumbai"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDFBY1AxbWJPejZmR2Mwc29jQVlXY25MY3dwQ1JlNEZRVGlxRks0NnVFUlE1TUVBNko0eHpvbkxIaGR1NDVlR2lKLXU3MEh5NXh4RVF6RmYxWlY3S2xCQVFjQ29NblN2d2drdGxWTUlYYWFPSVlZMFlNZDNoTE94SDZVN2FaT0pTRmJ6TUh3?oc=5",
-  "names": [],
-  "one_line": "Candela's electric ferry officially launched operations in Mumbai.",
-  "recent": [
-   {
-    "published": "2026-12-08T15:52:51+00:00",
-    "source": "Interesting Engineering",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Interesting Engineering"
-  ],
-  "title": "Candela’s electric ferry takes off in Mumbai",
-  "topic": "Electric ferry launch in Mumbai",
-  "us": false
- },
  "candela-p12-mumbai-launch": {
   "alerted": null,
   "big_sent": false,
@@ -5261,19 +5121,19 @@
   "eff": 45,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
-   "Carnival Marks Float Out of New Ship Carnival Festivale",
    "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
    "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
    "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut",
    "Carnival Festivale completes float-out at Meyer Werft and announces senior officers",
-   "CCL's newest ship Carnival Festivale floated out at Meyer Werft Papenburg (Germany)"
+   "CCL's newest ship Carnival Festivale floated out at Meyer Werft Papenburg (Germany)",
+   "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17057-carnival-festivale-completes-float-out",
-   "published": "2026-12-15T19:44:12+00:00",
-   "title": "CCL's newest ship Carnival Festivale floated out at Meyer Werft Papenburg (Germany)"
+   "link": "https://cruiseradio.net/carnival-cruise-line-wildcard-kitchen-at-sea/",
+   "published": "2026-12-15T21:11:56+00:00",
+   "title": "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist"
   },
   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
   "names": [
@@ -5301,6 +5161,11 @@
     "published": "2026-12-15T19:44:12+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T21:11:56+00:00",
+    "source": "Cruise Radio",
+    "trade": true
    }
   ],
   "score": 55,
@@ -5312,7 +5177,8 @@
    "Baird Maritime",
    "Marine Insight",
    "Open Jaw",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Cruise Radio"
   ],
   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
   "topic": "Carnival Festivale shipyard float out",
@@ -5905,34 +5771,6 @@
   ],
   "title": "Central America | Countries, History, Geography, Language, Culture, & Maps",
   "topic": "Central America geography reference",
-  "us": false
- },
- "central-nigeria-truck-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -49,
-  "first_seen": "2026-12-08T21:44:27+00:00",
-  "headlines": [
-   "Truck collision kills 7, injures 6 in central Nigeria"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:44:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLW52SXdYQ25INFNhUnFZR3E1X08yVVJtLV82WkRQaG9xTXJ3Nm1GNU8yY1lnZVdHVGF4bXpNQ1ZWN0lrNTJyZmJhLUZ0V080bFgwekwyLTFmdXhsS2Zib1dxYjJIa2ZGeTRaaS0ySmc2ME55SnJBbmMtTlhfQlpON0FzeEhBNjVHZGxHSy1RdkIwZldO0gGkAUFVX3lxTE1DZGpNRjdUSWx5clJ2X2szZ2xjeUhxTl9rcUhmR3ZiczVtemt6SVBnaHVWV3lVSFpGRlp4SGN3eUpNWDU0V2g4a01icnlJelhnQmlCcjB2b3QwRmVGM0stc3JXQlBoWnhmMjRjVjBPMkhLNkJyNkVrZU81U0llUkcxSE0yLTBUWldlOUFCS2t1cFBMeEpfSUdBakJVZDliRFBvSEZS?oc=5",
-   "published": "2026-12-08T07:01:22+00:00",
-   "title": "Truck collision kills 7, injures 6 in central Nigeria"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLW52SXdYQ25INFNhUnFZR3E1X08yVVJtLV82WkRQaG9xTXJ3Nm1GNU8yY1lnZVdHVGF4bXpNQ1ZWN0lrNTJyZmJhLUZ0V080bFgwekwyLTFmdXhsS2Zib1dxYjJIa2ZGeTRaaS0ySmc2ME55SnJBbmMtTlhfQlpON0FzeEhBNjVHZGxHSy1RdkIwZldO0gGkAUFVX3lxTE1DZGpNRjdUSWx5clJ2X2szZ2xjeUhxTl9rcUhmR3ZiczVtemt6SVBnaHVWV3lVSFpGRlp4SGN3eUpNWDU0V2g4a01icnlJelhnQmlCcjB2b3QwRmVGM0stc3JXQlBoWnhmMjRjVjBPMkhLNkJyNkVrZU81U0llUkcxSE0yLTBUWldlOUFCS2t1cFBMeEpfSUdBakJVZDliRFBvSEZS?oc=5",
-  "names": [],
-  "one_line": "A truck collision in central Nigeria has resulted in seven deaths and six injuries.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "US Muslims"
-  ],
-  "title": "Truck collision kills 7, injures 6 in central Nigeria",
-  "topic": "Truck collision in central Nigeria",
   "us": false
  },
  "chao-phraya-river-ferry-death": {
@@ -7288,61 +7126,6 @@
   "topic": "Coast Guard drug seizure",
   "us": true
  },
- "coast-guard-cruise-ship-rescues-multiple": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-08T19:38:30+00:00",
-  "headlines": [
-   "Coast Guard Completes More Than 10 Cruise Ship Rescues",
-   "Coast Guard Conducts More Than 10 Cruise Ship Rescues",
-   "12 Months of U.S. Coast Guard Rescues",
-   "Coast Guard conducts over 10 cruise ship medevacs in past 60 days"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeG5TRUNyNEFHaTdNUC1IczdpMHNPaHRxXzlndW1zdHhCdlVVTzhZSUg5VlF1cmo5OVZJalIyeUNOQzNueFIzcFFuZXlwd0ZuYXp2X1VQWDNpMkxNSjRnTGUwZi1Wekx4TkppTWhzSTkwZw?oc=5",
-   "published": "2026-12-08T21:03:03+00:00",
-   "title": "12 Months of U.S. Coast Guard Rescues"
-  },
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeG5TRUNyNEFHaTdNUC1IczdpMHNPaHRxXzlndW1zdHhCdlVVTzhZSUg5VlF1cmo5OVZJalIyeUNOQzNueFIzcFFuZXlwd0ZuYXp2X1VQWDNpMkxNSjRnTGUwZi1Wekx4TkppTWhzSTkwZw?oc=5",
-  "names": [],
-  "one_line": "A foundation published a retrospective overview highlighting 12 months of U.S. Coast Guard rescues.",
-  "recent": [
-   {
-    "published": "2026-12-08T19:12:00+00:00",
-    "source": "Peradaban.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T19:11:00+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T21:03:03+00:00",
-    "source": "Coast Guard Foundation",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T15:13:37+00:00",
-    "source": "Yahoo",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Peradaban.id",
-   "cwibc.co.id",
-   "Coast Guard Foundation",
-   "Yahoo"
-  ],
-  "title": "12 Months of U.S. Coast Guard Rescues",
-  "topic": "Coast Guard cruise ship rescues",
-  "us": true
- },
  "coast-guard-cutter-richard-etheridge-interdiction": {
   "alerted": null,
   "big_sent": false,
@@ -7945,40 +7728,6 @@
   "topic": "Bay Area earthquake",
   "us": true
  },
- "colorado-snowcat-recovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-08T20:55:54+00:00",
-  "headlines": [
-   "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T20:55:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYU9HN2otZnRrNlFCQ2xRS1dQQ0dyWXdwQkJCNWhHV1JFb3dwS25RNkdsWU5yaERzbTFzUXBRRFZkU042SmJJZEVfdGlSZnlZaUszUVIza2VKMm03Ul9fMjAta1BHREh3dnRjSUVkRlA1VXI2T0pFZzZPT1h2akxGMW5Lc1VjeHJoMGxTQjhQaw?oc=5",
-   "published": "2026-12-08T20:16:05+00:00",
-   "title": "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat."
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYU9HN2otZnRrNlFCQ2xRS1dQQ0dyWXdwQkJCNWhHV1JFb3dwS25RNkdsWU5yaERzbTFzUXBRRFZkU042SmJJZEVfdGlSZnlZaUszUVIza2VKMm03Ul9fMjAta1BHREh3dnRjSUVkRlA1VXI2T0pFZzZPT1h2akxGMW5Lc1VjeHJoMGxTQjhQaw?oc=5",
-  "names": [],
-  "one_line": "A multi-day effort successfully recovers a sunken snowcat in Colorado.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:16:05+00:00",
-    "source": "Outside Magazine",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Outside Magazine"
-  ],
-  "title": "“The Cat Came Out in Pieces.” Inside the Five-Day Effort to Recover a Sunken Colorado Snowcat.",
-  "topic": "Sunken Colorado snowcat recovery",
-  "us": true
- },
  "columbus-mother-charged-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -8264,34 +8013,6 @@
   "title": "Container ship lists off Lamu, loses containers overboard",
   "topic": "Containership stabilized off Kenya",
   "us": false
- },
- "contra-costa-tanker-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -34,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNU1fdmFOcGpBc3ZERjNCZ0tObno1TjUyTGNBYXlBdFlBQWNrWmlPRWl5OWlrQ3A1eG1qNG5RQ09UVHJCakdzbTU2ZWtOb1o4aVo3N2l2akY5b0w5d3l4aEpROXhGYXBBc19PRkd0ZnhFZlJoelFBaGVPcmYzYkpPYTk2ZWVuT3pqckVnWUtjZnFHTm12NENNRjFiUkRaZw?oc=5",
-   "published": "2026-12-08T02:04:39+00:00",
-   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNU1fdmFOcGpBc3ZERjNCZ0tObno1TjUyTGNBYXlBdFlBQWNrWmlPRWl5OWlrQ3A1eG1qNG5RQ09UVHJCakdzbTU2ZWtOb1o4aVo3N2l2akY5b0w5d3l4aEpROXhGYXBBc19PRkd0ZnhFZlJoelFBaGVPcmYzYkpPYTk2ZWVuT3pqckVnWUtjZnFHTm12NENNRjFiUkRaZw?oc=5",
-  "names": [],
-  "one_line": "One person died following a collision involving a tanker truck and a car in Contra Costa County.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "ABC7 Bay Area"
-  ],
-  "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP",
-  "topic": "Tanker truck highway crash",
-  "us": true
  },
  "cookson-adventures-superyacht-expeditions": {
   "alerted": null,
@@ -8947,14 +8668,15 @@
   "brk_score": 40,
   "first_seen": "2026-12-15T12:18:22+00:00",
   "headlines": [
-   "He and a 14-year-old fell from the balcony 💔"
+   "He and a 14-year-old fell from the balcony 💔",
+   "A Traveler Booked a 16 Day Hawaii Cruise From Los Angeles, Then Recorded the Repeated Banging She Said Kept Her Awake at Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T12:18:22+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGdPSnpIS2pzY0tTZjAxOEwydmVGSEdnUXREVkdDLW0zWVB5QW9WWElmaWg4UmVmZlVCQmhqc051ZHZ6RERZSzNoTXNUdGV2SDFkdF9tQ0R6S3RraC10V0FFNE9QaEV1RUtTTE80U3gtdUNabjRJN3lPMG5VZG45OVdVdFFOTXNiTnYxSHh4VXdVV0JQWU94ZXdnN0lpU2loc2xfUEs0T0xSUHBKWXVNdy00b3k?oc=5",
-   "published": "2026-12-15T10:50:43+00:00",
-   "title": "He and a 14-year-old fell from the balcony 💔"
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemhUQ3JiTHFSU1BCNzR3aWR2OXNjXzB4TnM0T19OVDd6VTVsSmE1Sk55a2xxbF96blY2aFZoUlR1RG1OWmFOcmEwZVBIclR6OGR1WUt5QkpLQVp6dzZ1OVZiOFBzNGVoanpHcVg1aVpscG9UWEd3VmdRb2dMNjRKWTFXcmxBWnF2YUFKOC1QZ2pNX0VtU0JiZTBNNFBWZnhOZF9qTnIxWm50MjczZDJYOGdYb29rdDZ1ZUxjdGZPd1pJNks5cldjRk56VjhqaG14Q2I1X2ZQY19UYnJrRGktb1pER296djRUa3ZB?oc=5",
+   "published": "2026-12-15T20:31:14+00:00",
+   "title": "A Traveler Booked a 16 Day Hawaii Cruise From Los Angeles, Then Recorded the Repeated Banging She Said Kept Her Awake at Sea"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGdPSnpIS2pzY0tTZjAxOEwydmVGSEdnUXREVkdDLW0zWVB5QW9WWElmaWg4UmVmZlVCQmhqc051ZHZ6RERZSzNoTXNUdGV2SDFkdF9tQ0R6S3RraC10V0FFNE9QaEV1RUtTTE80U3gtdUNabjRJN3lPMG5VZG45OVdVdFFOTXNiTnYxSHh4VXdVV0JQWU94ZXdnN0lpU2loc2xfUEs0T0xSUHBKWXVNdy00b3k?oc=5",
   "names": [],
@@ -8964,15 +8686,21 @@
     "published": "2026-12-15T10:50:43+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T20:31:14+00:00",
+    "source": "FODMAP Everyday",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Facebook"
+   "Facebook",
+   "FODMAP Everyday"
   ],
   "title": "He and a 14-year-old fell from the balcony 💔",
   "topic": "Cruise ship balcony fall",
-  "us": false
+  "us": true
  },
  "cruise-excursion-river-tubing-death": {
   "alerted": null,
@@ -10689,40 +10417,6 @@
   "topic": "Dombivli double murder",
   "us": false
  },
- "dominica-cruise-ships-pier-listing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0t6S3JrWjJjaVkzd25INmtOUlBKSHdYQ0F3ODRYU3NsNkx4Q29xajU4RS1DOXgtRzRwc2pxcURwblBVY0JXallFRWlEYmFxMTRGcFhIeW9OU3luX0ZJNjQwUWh6amhiekFUNzhna2FMLWt4ejlWZzU0dWhleW8tVkFKdkxJNnJiT3VfMnprdjlwUQ?oc=5",
-   "published": "2026-12-08T21:08:50+00:00",
-   "title": "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0t6S3JrWjJjaVkzd25INmtOUlBKSHdYQ0F3ODRYU3NsNkx4Q29xajU4RS1DOXgtRzRwc2pxcURwblBVY0JXallFRWlEYmFxMTRGcFhIeW9OU3luX0ZJNjQwUWh6amhiekFUNzhna2FMLWt4ejlWZzU0dWhleW8tVkFKdkxJNnJiT3VfMnprdjlwUQ?oc=5",
-  "names": [],
-  "one_line": "Dominica published its cruise ship pier listings for December 11.",
-  "recent": [
-   {
-    "published": "2026-12-08T21:08:50+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Dominica Lists 3 Cruise Ships Dec. 11. Check Your Pier",
-  "topic": "Dominica cruise ships pier list",
-  "us": false
- },
  "don-mclean-legacy": {
   "alerted": null,
   "big_sent": false,
@@ -11485,40 +11179,6 @@
   ],
   "title": "7 major engineering disasters of last decade and what went wrong",
   "topic": "Engineering disasters retrospective",
-  "us": false
- },
- "enniskillen-portora-head-of-shannon": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-08T21:44:27+00:00",
-  "headlines": [
-   "Enniskillen and Portora Close 2026 at Head of the Shannon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:44:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9DbzVFX29ITml3MXZZWVRxZC1oQzlYZElNUXJVNFJ2cXBPWWxSS2wtOE5uSjhSQmdRQ3F5QUxPcU5HcU1pY1lpZ19aSUZCMXl1R0FvaFUyZ3N0R19KS21la01VSzBnT0F1VHBiVjNSdktsa3NKbUxscjF1aWgxQmliakFpbGZuc0ZtczJBMWZTSzVaQXExRTk4ZnAtZ2lGcWY1Q0J3?oc=5",
-   "published": "2026-12-08T19:14:00+00:00",
-   "title": "Enniskillen and Portora Close 2026 at Head of the Shannon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9DbzVFX29ITml3MXZZWVRxZC1oQzlYZElNUXJVNFJ2cXBPWWxSS2wtOE5uSjhSQmdRQ3F5QUxPcU5HcU1pY1lpZ19aSUZCMXl1R0FvaFUyZ3N0R19KS21la01VSzBnT0F1VHBiVjNSdktsa3NKbUxscjF1aWgxQmliakFpbGZuc0ZtczJBMWZTSzVaQXExRTk4ZnAtZ2lGcWY1Q0J3?oc=5",
-  "names": [],
-  "one_line": "Enniskillen and Portora close out 2026 at the Head of the Shannon.",
-  "recent": [
-   {
-    "published": "2026-12-08T19:14:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Enniskillen and Portora Close 2026 at Head of the Shannon",
-  "topic": "Enniskillen and Portora at Head of the Shannon",
   "us": false
  },
  "escondido-helicopter-crash-report": {
@@ -14206,40 +13866,6 @@
   "topic": "Godawaya shipwreck artefacts exhibition",
   "us": false
  },
- "godzilla-x-kong-supernova-teaser": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-08T21:44:27+00:00",
-  "headlines": [
-   "Godzilla x Kong: Supernova Teaser Trailer Revealed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:44:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkliUjdHZWNqU3RLNUhNTnJFM3NGeElicy1EcWVyTXRwYm5LaTl2NzJXdUNWQTZIZFFEX0J2dGRTZjE4dEE5MWJibEFBUDJSSl9WT1NCajZvWmhIZWg5WEZSM3dvbVJINXdYNTRzbHR4Y2lhT0MzeXZuc1JLN2VFZ1k4Rnk?oc=5",
-   "published": "2026-12-08T21:35:19+00:00",
-   "title": "Godzilla x Kong: Supernova Teaser Trailer Revealed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkliUjdHZWNqU3RLNUhNTnJFM3NGeElicy1EcWVyTXRwYm5LaTl2NzJXdUNWQTZIZFFEX0J2dGRTZjE4dEE5MWJibEFBUDJSSl9WT1NCajZvWmhIZWg5WEZSM3dvbVJINXdYNTRzbHR4Y2lhT0MzeXZuc1JLN2VFZ1k4Rnk?oc=5",
-  "names": [],
-  "one_line": "A teaser trailer for Godzilla x Kong: Supernova has been revealed.",
-  "recent": [
-   {
-    "published": "2026-12-08T21:35:19+00:00",
-    "source": "titanquisitor.com",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "titanquisitor.com"
-  ],
-  "title": "Godzilla x Kong: Supernova Teaser Trailer Revealed",
-  "topic": "Godzilla x Kong teaser trailer",
-  "us": true
- },
  "gold-coast-unit-fire": {
   "alerted": null,
   "big_sent": false,
@@ -15857,6 +15483,39 @@
   "topic": "Hofuku Maru wreck identified",
   "us": false
  },
+ "hokkaido-tour-boat-video": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T22:09:15+00:00",
+  "headlines": [
+   "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:09:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MFg5MmIzeDJwckExS1ZXWTN5OE83RmMzOEJjYU5wd2o0UU93MHVHUTVRSnFUZ2ZWdERQN1B3VzhJMjBQQUNZYzRjdHVEMDNoVDZrUEQxdWp1UWxTMEZldk5wbi1adVBjc2wtMnMyeXJxdFE?oc=5",
+   "published": "2026-12-15T22:01:35+00:00",
+   "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking"
+  },
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MFg5MmIzeDJwckExS1ZXWTN5OE83RmMzOEJjYU5wd2o0UU93MHVHUTVRSnFUZ2ZWdERQN1B3VzhJMjBQQUNZYzRjdHVEMDNoVDZrUEQxdWp1UWxTMEZldk5wbi1adVBjc2wtMnMyeXJxdFE?oc=5",
+  "names": [],
+  "one_line": "Recovered video shows a Hokkaido tour boat battling rough seas before a fatal sinking.",
+  "recent": [
+   {
+    "published": "2026-12-15T22:01:35+00:00",
+    "source": "毎日新聞",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "毎日新聞"
+  ],
+  "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking",
+  "topic": "Hokkaido tour boat recovered video",
+  "us": true
+ },
  "holland-america-book-club-2027": {
   "alerted": null,
   "big_sent": false,
@@ -16190,58 +15849,6 @@
   "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard",
   "topic": "Hybrid-electric ferry fabrication",
   "us": true
- },
- "hydrogen-fire-maasvlakte-apmt": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T22:03:49+00:00",
-  "brk_score": 45,
-  "eff": -14,
-  "first_seen": "2026-12-07T08:05:27+00:00",
-  "headlines": [
-   "APMT MVII restores operations after hydrogen fire closes Maasvlakte",
-   "Access to Parts of Rotterdam's Port Area Restored After Hydrogen Pipeline Fire",
-   "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
-   "Hydrogen fire extinguished, leaving logistics backlog at Maasvlakte",
-   "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
-   "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:03:49+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/hydrogen-pipeline-fire-shuts-down-maasvlakte-container-terminals",
-   "published": "2026-12-08T21:52:00+00:00",
-   "title": "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals"
-  },
-  "link": "https://www.marineinsight.com/hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte/?utm_source=rss&utm_medium=rss&utm_campaign=hydrogen-pipeline-fire-port-of-rotterdam-maasvlakte",
-  "names": [],
-  "one_line": "A hydrogen pipeline fire shut down part of the Dutch Port of Rotterdam before terminal operations resumed.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:30:30+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T21:52:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "WorldCargo News",
-   "Flexport",
-   "Kuehne+Nagel",
-   "Ship & Bunker",
-   "NL Times",
-   "Marine Insight",
-   "The Maritime Executive"
-  ],
-  "title": "Hydrogen Pipeline Fire Shuts Part Of Dutch Port Of Rotterdam And Halts Container Terminals",
-  "topic": "Hydrogen fire closes Maasvlakte",
-  "us": false
  },
  "hyundai-glovis-10800ceu-pctc": {
   "alerted": null,
@@ -18538,49 +18145,6 @@
   ],
   "title": "Cleanup taking longer than expected after 2,000 gallons of diesel fuel spill in Knox County crash",
   "topic": "Knox County diesel spill",
-  "us": true
- },
- "knoxville-tanker-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T19:19:24+00:00",
-  "brk_score": 20,
-  "eff": -39,
-  "first_seen": "2026-12-08T19:19:24+00:00",
-  "headlines": [
-   "Tanker Truck Crash Closes Westland Drive in Knoxville",
-   "Lane closures to be in place for days after crash causes 3,000 gallon diesel spill in West Knox County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkk2R3hXVllSTDNFQkE1aWswdnJUTk5ZLXFyNE1iN0pHNHlVcEhEeXpYZ01SODBxSUFMYU9HaVNOczkwVkdCSW51RlBwT2ZaZHRXWmVlbVBwWXRuUjRCNHRvdUN3S3J6Zmx0RWtLYXV1VkxBOTZUVWhQaW9wTVFmY0J6cGZDcXEwcW5lUDZmRkVkLUl5aXFlMGYtUzFZU21qVzJnb0JFeEdYcDQ0bXBocmdhekVKYzQ?oc=5",
-   "published": "2026-12-08T19:02:17+00:00",
-   "title": "Tanker Truck Crash Closes Westland Drive in Knoxville"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkk2R3hXVllSTDNFQkE1aWswdnJUTk5ZLXFyNE1iN0pHNHlVcEhEeXpYZ01SODBxSUFMYU9HaVNOczkwVkdCSW51RlBwT2ZaZHRXWmVlbVBwWXRuUjRCNHRvdUN3S3J6Zmx0RWtLYXV1VkxBOTZUVWhQaW9wTVFmY0J6cGZDcXEwcW5lUDZmRkVkLUl5aXFlMGYtUzFZU21qVzJnb0JFeEdYcDQ0bXBocmdhekVKYzQ?oc=5",
-  "names": [],
-  "one_line": "A tanker truck crash closed Westland Drive in Knoxville.",
-  "recent": [
-   {
-    "published": "2026-12-08T19:02:17+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T14:09:55+00:00",
-    "source": "WATE 6 On Your Side",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Hoodline",
-   "WATE 6 On Your Side"
-  ],
-  "title": "Tanker Truck Crash Closes Westland Drive in Knoxville",
-  "topic": "Tanker truck crash",
   "us": true
  },
  "komenda-trailer-collision-death": {
@@ -23082,28 +22646,30 @@
   "eff": 29,
   "first_seen": "2026-12-09T11:17:42+00:00",
   "headlines": [
-   "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says"
+   "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
+   "'Big Hearts': Brothers In Deadly Bay Area Boat Capsizing Remembered As Heroes"
   ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:17:42+00:00",
+  "hot": "monterey-boat-capsizes-missing",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
-   "published": "2026-12-09T10:38:45+00:00",
-   "title": "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR1N1WVJsckw1OEltV2RRRTY0ekZWbzBwamhwU05PcGI1S2xyR1ZLVTJDQ2g2UGs5aFFuV0hUNmRfbFlMV2ZSbVdNMW4wbjFqdkVlY3ZlUWhFQVdTa0tKU3Z5Sy1abHNXdjBONkNzS284dUJweHk2Z1h3YnY3RXNYak1Gc2QwejhWYnBwaTF0MTlaR1FFbFc5S0lzUnI5R1VvbEtTM1N1WdIBygFBVV95cUxNWGRkM1pIc1NQRzh6Zlp2eDdrUllMc2Y2RUVvX3J6UmZRVEw2bHV3Q0J0bUxVS0ZqUS10a3o5TkpBenZ1b0ViTHpXcW9XejMtYVNFbnNQZ2p3dkRDSl9xajFwMG9YcThxUmhhc19wWU5QZ3RnWEZ1d2JQb2VxVnl3WE9sbHRTWHJjb2l1YWhFUmc0Q0dsV1hhVV9aUTJMLV9OTXNaQk9Oc0YzQ0d4Vk1ydWdmeFFIT1h1bXN4ckFqQVFxSXhBTnJJaER3?oc=5",
+   "published": "2026-12-15T15:53:44+00:00",
+   "title": "'Big Hearts': Brothers In Deadly Bay Area Boat Capsizing Remembered As Heroes"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
   "names": [],
   "one_line": "Three people are missing after a boat capsized off the Monterey County coast, with one person rescued near San Francisco.",
   "recent": [
    {
-    "published": "2026-12-09T10:38:45+00:00",
-    "source": "ABC7 Bay Area",
+    "published": "2026-12-15T15:53:44+00:00",
+    "source": "Patch",
     "trade": false
    }
   ],
   "score": 82,
   "sources": [
-   "ABC7 Bay Area"
+   "ABC7 Bay Area",
+   "Patch"
   ],
   "title": "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
   "topic": "Boat capsizes off Monterey coast",
@@ -25570,18 +25136,19 @@
   "breaking": false,
   "first_seen": "2026-12-15T16:51:29+00:00",
   "headlines": [
-   "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports"
+   "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
+   "M/V Mariana owners shift blame to vessel manager as families seek millions in wrongful-death claims"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:51:29+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXduQkpQVi1oMWFvSHgxYzM0aThPeDNMRnB0LU9BQTJfbDMtMlJGaHJOY2pQdVZScVJLMGdmaE01T29heEc0amdSMjFwUDFUTl9Oa3VYVG5yWG10V2FpeU45dFpEQUFrdWJ1V0c1MDY4cVpJaEV1TTRGUTlrWjdTN2twRHl6RTFoaGxzclk5Q1E?oc=5",
    "published": "2026-12-15T15:53:11+00:00",
    "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports"
   },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXduQkpQVi1oMWFvSHgxYzM0aThPeDNMRnB0LU9BQTJfbDMtMlJGaHJOY2pQdVZScVJLMGdmaE01T29heEc0amdSMjFwUDFUTl9Oa3VYVG5yWG10V2FpeU45dFpEQUFrdWJ1V0c1MDY4cVpJaEV1TTRGUTlrWjdTN2twRHl6RTFoaGxzclk5Q1E?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUVBX3N2eHRUZW9HVWI0RnNTSmZwelkxWld3UmtNR21qVkp0aDk1WEpBNVZ6enlLSEwtLTh1MDVNSmdSb0RjcFRwMG5VZkFRa2phOE9OcVRkY2N6cVFyMjN1VXZFQW83czZ2ZklNdEJZU2xLNWcwQk5Dc3RSSUs4UExSYkJKZ0Z1SUtoemZMd2hTUXcwemllUG1fWWllQjlUWDlBMHc0Zl9pUml3bnRfdDNtSldZZ1NpaHpuZ1cycGhYYks3WWZxeDRQVklvLWs1ZmhQS0drQWJkUHhFNWJQOENGUWRpZE1INUhzV3lNM1RyMTdyU2V6RQ?oc=5",
   "names": [],
-  "one_line": "Tanker explosions and boat mishaps top the latest NSIB accident reports.",
+  "one_line": "Owners of the vessel M/V Mariana shifted blame to the vessel manager as families pursue millions in wrongful-death claims.",
   "recent": [
    {
     "published": "2026-12-15T15:53:11+00:00",
@@ -25589,13 +25156,14 @@
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 35,
   "sources": [
-   "LEADERSHIP Newspapers"
+   "LEADERSHIP Newspapers",
+   "guampdn.com"
   ],
-  "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
+  "title": "M/V Mariana owners shift blame to vessel manager as families seek millions in wrongful-death claims",
   "topic": "NSIB accident reports review",
-  "us": false
+  "us": true
  },
  "ntsb-bird-strike-standards-helicopter": {
   "alerted": null,
@@ -26035,40 +25603,6 @@
   ],
   "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier",
   "topic": "Dual-fuel car carrier delivery",
-  "us": false
- },
- "nz-maritime-surveillance-operation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-08T20:55:54+00:00",
-  "headlines": [
-   "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T20:55:54+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/royal-new-zealand-navy-nz-customs-conduct-joint-maritime-surveillance-operation",
-   "published": "2026-12-08T20:38:12+00:00",
-   "title": "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation"
-  },
-  "link": "https://www.bairdmaritime.com/security/royal-new-zealand-navy-nz-customs-conduct-joint-maritime-surveillance-operation",
-  "names": [],
-  "one_line": "The Royal New Zealand Navy and NZ Customs conduct a joint maritime surveillance operation.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:38:12+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Royal New Zealand Navy, NZ Customs conduct joint maritime surveillance operation",
-  "topic": "Joint maritime surveillance operation",
   "us": false
  },
  "nz-navy-unmanned-surface-vessel": {
@@ -29304,57 +28838,6 @@
   "topic": "Portland campus medical response",
   "us": true
  },
- "portland-harbor-fishing-vessel-sinks": {
-  "alerted": "2026-12-08T21:34:36+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T21:34:36+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 6,
-  "first_seen": "2026-12-08T19:38:30+00:00",
-  "headlines": [
-   "Fishing vessel sinks in Portland Harbor, causing diesel spill",
-   "Sunken fishing boat spills diesel into Portland Harbor",
-   "Sunken fishing vessel leaks diesel into Portland Harbor"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGF0LXZWWjhuRzZTeDdpV1hiNFBrU3NDZWsyMVhqa3B1RlJBTUtFNUtMaU1ZczNMWmM2MExaOW5pWTdCV0todlJaQ0QwcmtocGZqVzQtNXlBczFFQjZoY1hOOTJuV3J0bE9yaU5rMEZRQWdWNU9FZGNzZFpfQURJVWNiNnVyTEdHZzVua2ZR?oc=5",
-   "published": "2026-12-08T21:20:54+00:00",
-   "title": "Sunken fishing vessel leaks diesel into Portland Harbor"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNHVnoybFdWbVkxOFBWeVhlZWMwS1JRUjhmdU9yeFhGMjhkRU5QTTRHdlpWR2NpbnBNWjB0Rkx5N2Y2c2gwbnhiU0RmR2NfYlJtZW9VbmQ0RDdZVFRpVTkzQ1dUVXdNMzhJcXkxWVFKOWNDaTNDdWk3Wnc4SlIxQUNnTjA?oc=5",
-  "names": [],
-  "one_line": "A fishing vessel sank in Portland Harbor, resulting in a diesel fuel spill.",
-  "recent": [
-   {
-    "published": "2026-12-08T19:29:00+00:00",
-    "source": "WMTW",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T21:01:00+00:00",
-    "source": "newscentermaine.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T21:20:54+00:00",
-    "source": "Newsradio WGAN |",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "WMTW",
-   "newscentermaine.com",
-   "Newsradio WGAN |"
-  ],
-  "title": "Fishing vessel sinks in Portland Harbor, causing diesel spill",
-  "topic": "Fishing vessel sinks in Portland Harbor",
-  "us": true
- },
  "portmiami-six-berth-overhaul": {
   "alerted": null,
   "big_sent": false,
@@ -31311,16 +30794,17 @@
  "samudrayaan-first-crewed-dive": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2026-12-15T13:55:08+00:00",
   "headlines": [
    "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
    "Samudrayaan's Crewed Dive Set for April 2027",
    "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
-   "Samudrayaan’s First Crewed Dive Into The Ocean Likely By April 2027"
+   "Samudrayaan’s First Crewed Dive Into The Ocean Likely By April 2027",
+   "First Images of India's Samudrayaan Entering Into Ocean Are Here"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjJ1ekhESUhrcHhXVDVDWldJd2JubWllckZ1RVduVC1OeDZGTFFDX1FQX2RvbU5wZFZwY0FYdjAtXzRxMzljdWJRVG1ienNXbEFjWU1aUElCeDFMNXVtWmw0TS1aX29ENmxRZmZhRWpuemZvd25TV3V1ZW5xNG5BS1NMOTBJRTU1T2pn?oc=5",
    "published": "2026-12-15T13:24:09+00:00",
@@ -31351,7 +30835,8 @@
   "score": 45,
   "sources": [
    "India Today",
-   "The CSR Journal"
+   "The CSR Journal",
+   "Indian Defence News"
   ],
   "title": "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
   "topic": "Samudrayaan crewed dive",
@@ -32544,10 +32029,11 @@
   "brk_score": 35,
   "first_seen": "2026-12-15T12:18:22+00:00",
   "headlines": [
-   "Senegal rescues 510 migrants from three boats intercepted off its coast"
+   "Senegal rescues 510 migrants from three boats intercepted off its coast",
+   "CBP Rescues Injured Migrant Abandoned by Smuggler for 2 Days in Arizona Mountains"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T12:18:22+00:00",
+  "last_seen": "2026-12-15T22:09:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFEwQmJ4SEE3ZWc4MVRYcGJLb1FBVkdmcFpmRXJDUFZrVWpYa3lyNjJKOUtFOFE4Ry1KbmMzaXRMMG5TY3dtNmxkWjRXX2JTMDNmNGJya1dVdl8xMGJEdkIyeUNIek5feHdOWXVZbWRHRzUtRk4tYjNNdEhLWkIzMkZBN1NpTW04YnFMTGh1eWZrbUZHdlAtRWRNT3dwMzEyUDNvUnhtVFZUanZ1MFBzTlFXVkbSAboBQVVfeXFMT2dROTVOT1FCZkV2SVVEV2ROY0xuNG55dVJINTl1YjcyZEZpeHVYTjUtNVhMSzZDMXZtSERmSklPRm81SF9mc0ExRzM1N280bF9ZeEY3ZWFkcU9LUGlacW5XUC0xUURFNFJub3pVcVc3U215a0NuLWl3aHl6dnZTN0k1OE9qM2prY05td3JpTUVsTTRiMTRDcHZLZFU4b1FVTEVfS2RqdGVRRTdyS3I5NXBiQVg2YU5kS3Rn?oc=5",
    "published": "2026-12-15T11:54:30+00:00",
@@ -32565,11 +32051,12 @@
   ],
   "score": 35,
   "sources": [
-   "Demócrata"
+   "Demócrata",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Senegal rescues 510 migrants from three boats intercepted off its coast",
   "topic": "Senegal migrant boat rescue",
-  "us": false
+  "us": true
  },
  "senegal-navy-migrant-rescue-dakar": {
   "alerted": null,
@@ -33096,34 +32583,6 @@
   ],
   "title": "Ship Simulator Trials Find Third-Person Views Require Wider Safe Clearance",
   "topic": "Ship simulator safe clearance trials",
-  "us": false
- },
- "ship-sinks-off-ibiza-diesel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": 1,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmNSY2Q2c3BDeVVUOUVzVmkycU1OTVQ3a0hMX01FS1hjeFoyS3BWVXliQnRqVzM3UDg3a2hBOXFaeUdsNjZFZ2YxNU5MTmhYVll5TzBmUnNhVVFhWVR5NmVfV1JoZU12SmN4WFVNMjVJNHpEV0d0R09XOWdMbG1ZLVh1ak5PZ3JUMEE2VHVGSTN4dk9weHF5NDFBU3lYM0ZrVnpWaWw5alpyN0xHYzVaNnp2ck44REVoYnk0M2xtT3Q5TDI3aDY3aWFvV1lUQQ?oc=5",
-   "published": "2026-12-07T22:20:37+00:00",
-   "title": "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmNSY2Q2c3BDeVVUOUVzVmkycU1OTVQ3a0hMX01FS1hjeFoyS3BWVXliQnRqVzM3UDg3a2hBOXFaeUdsNjZFZ2YxNU5MTmhYVll5TzBmUnNhVVFhWVR5NmVfV1JoZU12SmN4WFVNMjVJNHpEV0d0R09XOWdMbG1ZLVh1ak5PZ3JUMEE2VHVGSTN4dk9weHF5NDFBU3lYM0ZrVnpWaWw5alpyN0xHYzVaNnp2ck44REVoYnk0M2xtT3Q5TDI3aDY3aWFvV1lUQQ?oc=5",
-  "names": [],
-  "one_line": "A ship carrying 7,000 tons of diesel sank off Ibiza, triggering environmental alerts to protect marine fauna.",
-  "recent": [],
-  "score": 60,
-  "sources": [
-   "Evidence Network"
-  ],
-  "title": "A ship with 7,000 tons of diesel sinks off Ibiza: alert for the possible risk to posidonia and marine fauna",
-  "topic": "Ship sinks off Ibiza with diesel",
   "us": false
  },
  "shipboard-firefighting-innovation": {
@@ -37888,40 +37347,6 @@
   "topic": "Yacht Tutto le Marrane grounds and sinks",
   "us": false
  },
- "tyson-fury-anthony-joshua-weigh-in": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-08T21:34:36+00:00",
-  "headlines": [
-   "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm9paXFnaFZsVUJkeG9QTkE1UFRRcXJQeFliQVVUa29NUFYtQ2xBbVh3dmktVHpiY2V6aUpSNDV3LXVla3BJS2psRUNETFVCbEJkYWZ4RUJfZzJiOGFyaDdDS1BuaHQ0Z3Q2V0QyX09tMWxUbEJqQnlJNDNqRm9LVndmN1JwNUtjams4TEZqUUlXVUVyMHZVT0dZNWtVYk1qZ1E?oc=5",
-   "published": "2026-12-08T20:00:00+00:00",
-   "title": "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm9paXFnaFZsVUJkeG9QTkE1UFRRcXJQeFliQVVUa29NUFYtQ2xBbVh3dmktVHpiY2V6aUpSNDV3LXVla3BJS2psRUNETFVCbEJkYWZ4RUJfZzJiOGFyaDdDS1BuaHQ0Z3Q2V0QyX09tMWxUbEJqQnlJNDNqRm9LVndmN1JwNUtjams4TEZqUUlXVUVyMHZVT0dZNWtVYk1qZ1E?oc=5",
-  "names": [],
-  "one_line": "Details were released for the weigh-in and broadcast schedule for the upcoming Tyson Fury versus Anthony Joshua fight.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:00:00+00:00",
-    "source": "The Sun",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "The Sun"
-  ],
-  "title": "Tyson Fury vs Anthony Joshua weigh-in: Date, start time & how to watch for FREE",
-  "topic": "Tyson Fury vs Anthony Joshua weigh-in",
-  "us": false
- },
  "uae-coast-oil-spill-2026": {
   "alerted": null,
   "big_sent": false,
@@ -38344,6 +37769,33 @@
   "title": "Lessons learned: Unsecured fishing equipment results in crew injury",
   "topic": "Unsecured fishing equipment injury",
   "us": false
+ },
+ "upper-providence-first-responders": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T22:09:15+00:00",
+  "headlines": [
+   "First responders recognized by Upper Providence"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:09:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam5tbjRKWVo4MWRkNkdXak9ROEZkSlgyN1FFUjRTbWFNNHFZeVlIbGlzYml2aFB6WE5hc0lIbXJsMUtNcF9aamFKVmh2ZERVWHYzejBsem42X1hZVWE4QUNDcGpfVTJOTnNUVko0eEU2TVVJVzZMU2hQbDFpaVYxakcyVGthdHBmUUpXU2dB?oc=5",
+   "published": "2026-12-15T06:27:35+00:00",
+   "title": "First responders recognized by Upper Providence"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam5tbjRKWVo4MWRkNkdXak9ROEZkSlgyN1FFUjRTbWFNNHFZeVlIbGlzYml2aFB6WE5hc0lIbXJsMUtNcF9aamFKVmh2ZERVWHYzejBsem42X1hZVWE4QUNDcGpfVTJOTnNUVko0eEU2TVVJVzZMU2hQbDFpaVYxakcyVGthdHBmUUpXU2dB?oc=5",
+  "names": [],
+  "one_line": "First responders were recognized by Upper Providence for their service.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "First responders recognized by Upper Providence",
+  "topic": "First responders recognized",
+  "us": true
  },
  "us-191-rollover-dui": {
   "alerted": null,
@@ -40005,60 +39457,6 @@
   "title": "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society",
   "topic": "Warraq fire victim compensation",
   "us": false
- },
- "waterford-pedestrian-struck-two-vehicles": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T21:34:36+00:00",
-  "brk_score": 15,
-  "eff": -44,
-  "first_seen": "2026-12-08T05:55:24+00:00",
-  "headlines": [
-   "Person suffers serious injuries after being struck by two vehicles in Waterford",
-   "Pedestrian struck by two vehicles in Waterford seriously injured",
-   "Pedestrian dies after being struck by 2 vehicles in Waterford",
-   "Waterford Pedestrian Hit by Two Vehicles on Rope Ferry Road, Rushed to Hospital",
-   "Pedestrian struck by two vehicles in Waterford dies",
-   "Man dies from being struck by two vehicles in Waterford, police confirm"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T21:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
-   "published": "2026-12-08T21:20:08+00:00",
-   "title": "Pedestrian struck by two vehicles in Waterford dies"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWVycl9uVkV2TTIxWkd1STd4LWJXbHJhTUNjUTlJbm5uT284aHRZaDRmY3VndjdLOEhWcXNvcmpFbElZU01pUnE2LVZJOXN2ZTVGVjNZc3RPbmdRZ2FUWml5U0w4Nld0ZmRtdG1OVkowMzJRSXpacVkxNjVab1l3a1RBeF95OEZPSXZJTHJhUDN2RU5fNDRscERIeTQwbVpmOWc?oc=5",
-  "names": [],
-  "one_line": "A pedestrian was seriously injured after being struck by two vehicles in Waterford.",
-  "recent": [
-   {
-    "published": "2026-12-08T15:25:07+00:00",
-    "source": "Hartford Courant",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T19:02:17+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T21:20:08+00:00",
-    "source": "Hartford Courant",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WFSB",
-   "Hartford Courant",
-   "WTNH.com",
-   "Hoodline"
-  ],
-  "title": "Pedestrian struck by two vehicles in Waterford seriously injured",
-  "topic": "Waterford pedestrian crash",
-  "us": true
  },
  "weather-forecast-rain-wind": {
   "alerted": null,
