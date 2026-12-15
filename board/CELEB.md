@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 08:49 Vilnius
+# News board — Tue 15 Dec 09:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 133 outlets · first report 41 h ago · YT best: Entertainment Tonight 204K in 24.1h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OLVNYc1hQTWpiTWdQaHU1d0t6cXlCMFRkckVYTktNdDUwcUF0SkRySV80M082dkRJX2h6a01MM2FueEJBTlJYZ3BBQS05QUtYUlVUOHROeTJTOGxINXM1emJwQjVZRWlqa2I2S1Rn?oc=5)
 - **80** 📹 **Eamonn Holmes funeral** — Mourners gather for the funeral of UK TV legend Eamonn Holmes.
   - Angle: Eamonn Holmes funeral: Devastated Ruth Langsford walks behind coffin · Show: funeral procession
-  - 0 outlets · first report 16 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
+  - 0 outlets · first report 17 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **78** 🇺🇸 🎥 📨 sent **Journey drummer Deen Castronovo death** — Longtime Journey drummer Deen Castronovo has died at age 62 following a major health incident.
   - Angle: Journey Drummer Deen Castronovo Dies at 62 After Health Battle · Show: concert photos · Next: tribute concert
   - 22 outlets · first report 38 h ago · YT best: FOX 10 Phoenix 87K in 18.3h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDNrb25Sczhhdk96b0lFZWd1cUJrdlBSanNYbzlsTks2VDlPc1ZVak82T0xoX19aQ0ozTGctUGRiS1RtMGJjWXBPWTMyRGNnNGJkd2hqa2JBOGw0U2pGaUt4UFFObUt1dTM5eVVwczRDT3JrbHFrQ2lBaFBUM05jU3R3WVJQeTIyYkJtSHhNeDNWN1V4Umg1UmQ0MXRtRVk?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html)
 - **55** 🇺🇸 **Jamie Newton Survivor death details** — New details revealed in Survivor Guatemala alum Jamie Newton's death as twin brother shares health struggles.
   - Angle: New Details Revealed in Survivor Alum Jamie Newton's Death at 45 · Show: Survivor show photos · Next: memorial service
-  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOC0zb3BwX3VVeVdVT2ZmOW5ReEFzM3ZOUWNrNkM4SmdvaFRENlBwM05FSVRpMlVhX3JQRHlGbVhvbEVEMVU5UExzQnAzSERpcHg5RVlPTUFlMjgzS05jeFlSTDFOVkphUndMZlJOTjI2cldZR1ZhbGtiZUVtUWlndTQtWUMxRjVWYW5SOXJyeEM1eVprM0NUc25rSTNmRFdqS0tfWE8tR0VvWk9KQnRaZVpKc3dXV2dyczZwVjFHZUpxZ1kyMmZaOVpiczNndHkyS1l2N0loU0h4azlucUVCUnJtVmp0ZnJxc29Uag?oc=5)
+  - 8 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOC0zb3BwX3VVeVdVT2ZmOW5ReEFzM3ZOUWNrNkM4SmdvaFRENlBwM05FSVRpMlVhX3JQRHlGbVhvbEVEMVU5UExzQnAzSERpcHg5RVlPTUFlMjgzS05jeFlSTDFOVkphUndMZlJOTjI2cldZR1ZhbGtiZUVtUWlndTQtWUMxRjVWYW5SOXJyeEM1eVprM0NUc25rSTNmRFdqS0tfWE8tR0VvWk9KQnRaZVpKc3dXV2dyczZwVjFHZUpxZ1kyMmZaOVpiczNndHkyS1l2N0loU0h4azlucUVCUnJtVmp0ZnJxc29Uag?oc=5)
 - **54** 📹 **paul-martin-death** — Paul Martin, Canada's 21st prime minister who led the country in the 2000s, passes away at the age of 88.
   - Angle: Paul Martin, Former Canadian Prime Minister, Dies at 88 · Show: archive political photos · Next: State funeral arrangements
   - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMidkFVX3lxTE1pbGlOdjllS0dramgydGg5b0xOandhVlJnUzVhYlRHeF8zbVUzcC0teUw0TzlEVXdNRzhJTUtaTWtUOHUyWjZNQ3JUOXFVTmNTT2JXVGFQVU9HNk1kRVNNR3lMWWl4aUdYRVd0ellXdjdtRVJoOWc?oc=5)

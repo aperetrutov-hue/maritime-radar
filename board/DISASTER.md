@@ -1,17 +1,26 @@
-# News board — Tue 15 Dec 08:49 Vilnius
+# News board — Tue 15 Dec 09:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
-- **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Kilauea volcano continues its active eruption in Hawaii, captured via live aerial and ground feeds.
-  - Angle: Kilauea volcano eruption in Hawaii · Show: lava eruption aerials · Next: USGS volcanic update
-  - 27 outlets · first report 27 h ago · YT best: Associated Press 651K in 7.5h · [news](https://youtu.be/jyLnRSA0pWU)
-- **92** 🎥 📨 sent **China Gansu earthquake dozens killed** — A magnitude 5.8 earthquake in northwest China's Gansu province kills at least 62 people as rescuers search rubble in freezing temperatures.
-  - Angle: Dozens Killed as 5.8-Magnitude Earthquake Rocks Northwest China · Show: rescue rubble aerials · Next: death toll update
-  - 150 outlets · first report 44 h ago · YT best: Al Jazeera English 220K in 8.2h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaklPa0Z5dXo1UHVkSl9aQmFST1U5T3JPbDFic213UHZRSEFicl9pSXI3MnBkX3ljcHhCWTh4X2M1c0lYTE5kLVBsUVdxX1RUcktsQ3NrVWJLZDd0LTg2NnhZMEZvMjlJWFFhakM4UU1wcUpDUUwyUjRiOFg5TWlEOUFHY3BBaUNWOGw1c3FMVDVmclIxZ3puNFREYlc?oc=5)
-- **53** 🎥 **Kanlaon volcano eruption** — Kanlaon volcano erupts twice, sending ash plumes 3,000 meters high and blanketing nearby areas.
-  - Angle: Kanlaon Volcano Erupts Twice, Sends Ash Plumes 3,000 Meters High · Show: volcano ash plume eruption · Next: Volcano observatory update
-  - 6 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQXRyM2dxUUdCSHVUejlYWGhncHFYby1qZm11NGRQbmVsM25Kd21wZWdMLTBYTGxQYmxUajdkTHVfeUNxVG9OVVVLa1FadzhCbTZqNjlKNTRvN2tOQnNRM04tM3Q3MHR2RkVhbGVxbHhOUGlHMXhXTVpn?oc=5)
+- **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Hawaii's Kilauea volcano entered its 58th eruption episode, sending towering molten lava fountains into the air and prompting a raised alert level.
+  - Angle: Kilauea Volcano Erupts Again with Towering Lava Fountains in Hawaii · Show: lava fountains video · Next: USGS volcanic update
+  - 27 outlets · first report 27 h ago · YT best: Associated Press 651K in 7.5h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0h3Y0liRkZOMjU0bXBqd2k3RmRBazdKVDVsVkYxUGRBcmhuODctVjNBM1lXMkg0bTJzZHpPNUNUdThCTEQwYmVNaTJ6UEtxaVkyVG1pS2pxZGJCSG83M01GbzAweFp0ZERwWFAzTWNSd2toNUlyUjNtSGxtSDZnVTJuRzNFUmpCNkhRbzl3LUIwcXo4OWh5ZWFhSUg4Yk4wM3dDYnhwQ0VudEV1Z3dLN2o2YkFVWDFsZ0FLeU1PS1c1OG5WVHFrUE1VWXhHOFRGUmtQaGFVLUpzYWgxaFJn?oc=5)
+- **92** 🎥 📨 sent **China Gansu earthquake dozens killed** — A 5.8-magnitude earthquake in northwest China killed at least 62 people and injured 121, leaving rescuers searching rubble in freezing temperatures.
+  - Angle: 5.8 Magnitude Earthquake Rocks Northwest China Killing at Least 62 · Show: rubble aerial video · Next: death toll update
+  - 155 outlets · first report 44 h ago · YT best: Al Jazeera English 220K in 8.2h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaklPa0Z5dXo1UHVkSl9aQmFST1U5T3JPbDFic213UHZRSEFicl9pSXI3MnBkX3ljcHhCWTh4X2M1c0lYTE5kLVBsUVdxX1RUcktsQ3NrVWJLZDd0LTg2NnhZMEZvMjlJWFFhakM4UU1wcUpDUUwyUjRiOFg5TWlEOUFHY3BBaUNWOGw1c3FMVDVmclIxZ3puNFREYlc?oc=5)
+- **88** 🇺🇸 🎥 🟢 open field 📨 sent **NC12 emergency declaration** — An emergency declaration was issued for highway NC12 with federal aid sought following severe coastal storm impacts.
+  - Angle: Emergency Declaration Issued for NC12 as Federal Aid Sought for Storm Damage · Show: storm damage photos · Next: Federal aid assessment
+  - 17 outlets · first report 36 h ago · YT best: FOX 5 New York 104K in 13.8h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDRwSzFxT0Q4TjRRemh5TnFqUG9ZVzdTcE9nM2E1amloMmpNME01cU1uQWlfSWR4emFmRXFyamFMTENPOEN5dEtweWdjMXkxN3hhdF9mOVRySW1FRWxzQXBkazlySlVDVHZCZmY3U3p1TG9icGxFY1c3THYzZ0ZoaU5DeDFyR2taVm5RYmdpQnZ4NE1IcTJvczhySznSAaIBQVVfeXFMTUF4V3lQOFVGTUtGSHkxdVZpY1hNUmlfUGpvUkRxQzlJWjhvOEdhUHU2dDZybjhaMFlsNG1QcjBrYV9KSnUzUEZMZVZMZTVKRWhYanlyY2VJcS1iVkFvQ1VaXzNHeDRKQUFHWXpRU25EVHFraGExcTUwc3BRMjFZZy1ILWlKSHlzWVBLS3A0cnBlbXNpVEFQcFpPR2ppRUxaQkhB?oc=5)
+- **70** 🇺🇸 📹 **California avalanche lawsuit** — The family of a backcountry skier killed in a deadly avalanche near Castle Peak filed a lawsuit against Blackbird Mountain Guides and its owner.
+  - Angle: Family of Backcountry Skier Killed in Castle Peak Avalanche Sues Guides · Show: mountain backcountry photos · Next: court ruling
+  - 23 outlets · first report 43 h ago · YT best: ABC10 61K in 4.2h · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUhCOE9tbVB6OHpSWHZUVks0c285QW43VWcxWmJwdTBkYWJvLUsxaG9ZSmI5aDlZUzJEU3UxaDdPNWVnUFhIcm9UWlRYb1U5Z0xPNmdMU19mNzZjMy04Rkt3YmpXSklNT0VhanBnSnBKVFVQakhLN2VmY0x4ZmJIckxxenZlX0hxV1J1TzN1TmxPWnBuTjF2RHlrZm4zbHlQWTE2U0ZCcnd2MzNYUWJjbjZzdVBJT2Mwc3JyWGktVU5vTzVobGNKdQ?oc=5)
+- **58** 📹 **Ecuador El Nino state of emergency** — Ecuador declared a 60-day state of emergency across 7 provinces as severe El Niño flooding and dengue outbreaks batter South America.
+  - Angle: Ecuador and Peru Declare State of Emergency Due to Severe El Niño Flooding and Dengue Outbreaks · Show: flooded streets aerials · Next: aid distribution update
+  - 25 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxONHVpc3pEMnV3YkFjZHNyR1lNaXp4NmlBVld4YmpkUGdSNk14Y01MeC1KSElEcWpjZmVBMktKMU1wbTRDQ2VoZ3BtcFE1emFRMkpYR3B3VzdTalE5b1BxSzNvNTUtU05rRnBBWmVPUWs5WU1tY19GWENCMzJpcldYek1US0hkQnpyVF9LWWdLTDdWb3FHV3pJR1RQRmFrY2hxQmxxUEVuM2JtRW5LVk9xWHNxQlJaVmRpbXB2czZZRDZHQ1V0aFhCUG5oYjN4aUU?oc=5)
 - **51** 🎥 **Johannesburg sinkhole cars** — Two vehicles fell into a major sinkhole that opened up on Nasrec Road in Johannesburg, prompting a partial road closure.
   - Angle: Two Vehicles Fall Into Major Johannesburg Sinkhole on Nasrec Road · Show: vehicles fallen in sinkhole · Next: Road repair updates
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)
+- **49** 🎥 **Kanlaon volcano eruption** — Kanlaon volcano erupts twice, sending ash plumes 3,000 meters high and blanketing nearby areas.
+  - Angle: Kanlaon Volcano Erupts Twice, Sends Ash Plumes 3,000 Meters High · Show: volcano ash plume eruption · Next: Volcano observatory update
+  - 6 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQXRyM2dxUUdCSHVUejlYWGhncHFYby1qZm11NGRQbmVsM25Kd21wZWdMLTBYTGxQYmxUajdkTHVfeUNxVG9OVVVLa1FadzhCbTZqNjlKNTRvN2tOQnNRM04tM3Q3MHR2RkVhbGVxbHhOUGlHMXhXTVpn?oc=5)
