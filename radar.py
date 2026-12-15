@@ -1141,10 +1141,10 @@ def run_world(send=True, force=False):
     ready.sort(key=lambda x: -x[1]["pot"])
     for key, s in ready:
         cap = W.get("daily_max_huge", 18) if s["pot"] >= 88 else W.get("daily_max", 14)
+        upd = bool(s.get("sent"))
         if n_sent() >= cap:
             if not upd: s["cap_skipped"] = iso(NOW)  # over today's cap: dropped, never sent stale tomorrow
             print("world: over daily cap, not sent:", key); continue
-        upd = bool(s.get("sent"))
         text = world_text(s, n_sent() + 1, update=upd)
         if not send:
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
