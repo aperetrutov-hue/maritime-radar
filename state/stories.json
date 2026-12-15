@@ -4334,6 +4334,41 @@
   "topic": "Historic shipwreck oil leak",
   "us": true
  },
+ "california-oil-covered-birds": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T01:30:18+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-15T01:30:18+00:00",
+  "headlines": [
+   "Hundreds of oil-covered birds wash up along California's coastline"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:30:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEFhVHoyMnBmQ2FSSVBLRGlzaUVUcmx4Ri1zWWlvdWpMNVFVVVlxUm5tTkFjSFMwMUphYWhJVDdiVGlUdkx4VE5Jdk5vVk1PMUN5bTZOMHRZdnBuMEZ6a19IeGF3ZWE5NWZwdks2ZTN1c1hVT1pKd0RNdEtTUUY0VG1VMl9YYVRiOG5jc29n0gGWAUFVX3lxTE9yUDJBSjNVLWRQUEJaUjhxQ2o0ZVdvdDY2UmVmeDZTeXg2cTNaNjROelBjbS1Fcy1GNHo3Q01FaU9ielh4OG9CMHhXSHhzMGIzcnJQZTNPUFZ1QXkzWWhUV1hzT2I2ZUcybTdfQkRoZGxoNm1CcEN0ckdHQ0N6andQYm1ZLWFVNDFRQVl6UlViWkxHNEp0Zw?oc=5",
+   "published": "2026-12-15T01:12:32+00:00",
+   "title": "Hundreds of oil-covered birds wash up along California's coastline"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEFhVHoyMnBmQ2FSSVBLRGlzaUVUcmx4Ri1zWWlvdWpMNVFVVVlxUm5tTkFjSFMwMUphYWhJVDdiVGlUdkx4VE5Jdk5vVk1PMUN5bTZOMHRZdnBuMEZ6a19IeGF3ZWE5NWZwdks2ZTN1c1hVT1pKd0RNdEtTUUY0VG1VMl9YYVRiOG5jc29n0gGWAUFVX3lxTE9yUDJBSjNVLWRQUEJaUjhxQ2o0ZVdvdDY2UmVmeDZTeXg2cTNaNjROelBjbS1Fcy1GNHo3Q01FaU9ielh4OG9CMHhXSHhzMGIzcnJQZTNPUFZ1QXkzWWhUV1hzT2I2ZUcybTdfQkRoZGxoNm1CcEN0ckdHQ0N6andQYm1ZLWFVNDFRQVl6UlViWkxHNEp0Zw?oc=5",
+  "names": [],
+  "one_line": "Hundreds of oil-covered birds washed up along California's coastline.",
+  "recent": [
+   {
+    "published": "2026-12-15T01:12:32+00:00",
+    "source": "NBC Bay Area",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "NBC Bay Area"
+  ],
+  "title": "Hundreds of oil-covered birds wash up along California's coastline",
+  "topic": "California oil-covered birds",
+  "us": true
+ },
  "california-to-arizona-balloon-house": {
   "alerted": null,
   "big_sent": false,
@@ -4743,24 +4778,24 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-09T15:10:24+00:00",
+  "brk_at": "2026-12-15T01:30:18+00:00",
   "brk_score": 85,
   "eff": 81,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized tanker towed into port for fuel removal",
    "Capsized tanker arrives in Spanish port for fuel removal",
    "Stern Mast Removed from Tanker \"Med Emre\" During Stabilization Work in Cartagena",
    "An 8,267-ton tanker upside down in a Spanish port still holds about 2.1 million gallons of diesel, and salvors have to pump every drop out with the hull still capsized before tugboats and winches can try to roll it back onto its keel",
    "An 8,267-ton capsized tanker in a Spanish port is being leveled with compressed air pumped into its ballast tanks, so it can be shifted about 330 feet along the dock and drained of roughly 2 million gallons of diesel before it's rolled back onto its keel",
-   "Med Emre spill slows leveling work at Cartagena port"
+   "Med Emre spill slows leveling work at Cartagena port",
+   "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-13T09:41:54+00:00",
+  "last_seen": "2026-12-15T01:30:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmpfRWZMc1QzRXFZY1MtdE41Ri1lV3dxWmZXc2lobW44Slladm1CV0dHYXNHNUhLeHhhcnhtWERhVTdfZEZKYXFZWUxVZXc0VnRjd2lIaGtiTWxBdEhBaExsRENXem9XN2dfQjNUbGJIaE5ndzZXYWJDZ0xpM3R6UmU5TTBycmpFRzNOaTJn?oc=5",
-   "published": "2026-12-13T07:00:05+00:00",
-   "title": "Med Emre spill slows leveling work at Cartagena port"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcHBOYzl4TFR2bUhRb1J4RDlXekdTZWk4VThLMHdneFpZOFNDRG1BcGRfaXNxdGpvME5scDEzaC1xR3hNaGhSSmp5T3VmU0NNNGNYMGlSUnBHNGNhWDJZWjJVSkhJZXV1VWh6X1Z1a2t2TlpxTUFOUVF2VElFM1NCTWlNRmhmSFVsRDVJa1hpVVU0bGZaSVg2N3dUYXo4S0R1amlsUWwxX3hrR1lmdE1VVS1VRUdkay1LYTQ5SE5wSWtXTG45?oc=5",
+   "published": "2026-12-15T01:21:39+00:00",
+   "title": "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -4769,8 +4804,8 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-13T07:00:05+00:00",
-    "source": "Periskopi",
+    "published": "2026-12-15T01:21:39+00:00",
+    "source": "Nature World News",
     "trade": false
    }
   ],
@@ -4803,7 +4838,8 @@
    "Insurance Marine News",
    "TradeWinds News",
    "safety4sea",
-   "Periskopi"
+   "Periskopi",
+   "Nature World News"
   ],
   "started": "2026-11-27T12:03:27+00:00",
   "title": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs 95 feet of water instead of 25",
@@ -7422,6 +7458,39 @@
   ],
   "title": "12 Months of U.S. Coast Guard Rescues",
   "topic": "Coast Guard cruise ship rescues",
+  "us": true
+ },
+ "coast-guard-cutter-richard-etheridge-interdiction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T01:30:18+00:00",
+  "headlines": [
+   "Coast Guard Cutter Richard Etheridge crew member aboard interdicted vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:30:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaVBsSUlJd0tReW1PdFJaWmtYR2l1QW1YeWlBaE9hcUs0WWdjUkEtUmxhdUhBQ1VHT0o2ekNiWkw1ZmZoOUN5QVF1SldXTTVGNlpFSVVPMGlJLTlkR09iOG1iNWtydE5ETXhsbjFON29Ka0p4b3c?oc=5",
+   "published": "2026-12-15T00:11:41+00:00",
+   "title": "Coast Guard Cutter Richard Etheridge crew member aboard interdicted vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaVBsSUlJd0tReW1PdFJaWmtYR2l1QW1YeWlBaE9hcUs0WWdjUkEtUmxhdUhBQ1VHT0o2ekNiWkw1ZmZoOUN5QVF1SldXTTVGNlpFSVVPMGlJLTlkR09iOG1iNWtydE5ETXhsbjFON29Ka0p4b3c?oc=5",
+  "names": [],
+  "one_line": "A Coast Guard Cutter Richard Etheridge crew member was deployed aboard an interdicted vessel.",
+  "recent": [
+   {
+    "published": "2026-12-15T00:11:41+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard Cutter Richard Etheridge crew member aboard interdicted vessel",
+  "topic": "Coast Guard vessel interdiction",
   "us": true
  },
  "coast-guard-cutter-trespassing-mackinac": {
@@ -19108,6 +19177,41 @@
   "topic": "LEGO sets retiring",
   "us": false
  },
+ "levy-county-fatal-traffic-incidents": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T01:30:18+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T01:30:18+00:00",
+  "headlines": [
+   "2 fatal weekend traffic incidents in Levy County involved pedestrian, single vehicle collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:30:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQlBtUFZuM2ZLWk9TWUtwNmtGTHU3RFBsczQ2dklzbzNfbXhadzNUSEZLejdCektvUUxpQzh1LWQxb0FQS2VkMFJZM3lBcXk3U0hjRGIyeE4xbUlqUi1aMmNLbFEzQVVrbGppVERqbkZxQ3drWXFYc1AtbEZkX005b2xKckhteUlYYXRFa0R6bk8wRUdPV3NsdXNZbVBfTWh6cWhKMGpFZkNXeU9LNjBjMFRvUzRiaU9BZVpmVTJSelQ2cmMwa1dpOWJkb3Z4aktTdkxVOA?oc=5",
+   "published": "2026-12-14T18:22:08+00:00",
+   "title": "2 fatal weekend traffic incidents in Levy County involved pedestrian, single vehicle collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQlBtUFZuM2ZLWk9TWUtwNmtGTHU3RFBsczQ2dklzbzNfbXhadzNUSEZLejdCektvUUxpQzh1LWQxb0FQS2VkMFJZM3lBcXk3U0hjRGIyeE4xbUlqUi1aMmNLbFEzQVVrbGppVERqbkZxQ3drWXFYc1AtbEZkX005b2xKckhteUlYYXRFa0R6bk8wRUdPV3NsdXNZbVBfTWh6cWhKMGpFZkNXeU9LNjBjMFRvUzRiaU9BZVpmVTJSelQ2cmMwa1dpOWJkb3Z4aktTdkxVOA?oc=5",
+  "names": [],
+  "one_line": "Two fatal weekend traffic incidents in Levy County involved a pedestrian and a single vehicle collision.",
+  "recent": [
+   {
+    "published": "2026-12-14T18:22:08+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "2 fatal weekend traffic incidents in Levy County involved pedestrian, single vehicle collision",
+  "topic": "Levy County traffic accidents",
+  "us": true
+ },
  "leyte-vessel-grounding-evacuation": {
   "alerted": "2026-12-11T08:02:26+00:00",
   "big_sent": false,
@@ -27254,6 +27358,39 @@
   ],
   "title": "Agencies Coordinate Pasig River Vessel Salvage",
   "topic": "Pasig River vessel salvage",
+  "us": false
+ },
+ "paturia-daulatdia-ferry-resumption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T01:30:18+00:00",
+  "headlines": [
+   "Ferry services on Paturia-Daulatdia, Aricha-Kazirhat routes resume"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:30:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRE9BZEhGVDY5cFUyQ19HOHllWDdyeC1nM3JJaDZMNk02b2dHa1E1VlZ2cHJNalBDUGg5bnpiUC0xdnFqbWV3V3ppVEFCLUxMVTBSUlFybk1NWjBWek8yMFhUbDJYRDZMUDAxd3I2alBtdGFRT1JKOHVjWUVXbzcxTG4zMUVvTi1lUE1BcHYxQXFxZw?oc=5",
+   "published": "2026-12-14T14:38:00+00:00",
+   "title": "Ferry services on Paturia-Daulatdia, Aricha-Kazirhat routes resume"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRE9BZEhGVDY5cFUyQ19HOHllWDdyeC1nM3JJaDZMNk02b2dHa1E1VlZ2cHJNalBDUGg5bnpiUC0xdnFqbWV3V3ppVEFCLUxMVTBSUlFybk1NWjBWek8yMFhUbDJYRDZMUDAxd3I2alBtdGFRT1JKOHVjWUVXbzcxTG4zMUVvTi1lUE1BcHYxQXFxZw?oc=5",
+  "names": [],
+  "one_line": "Ferry services on the Paturia-Daulatdia and Aricha-Kazirhat routes have resumed.",
+  "recent": [
+   {
+    "published": "2026-12-14T14:38:00+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "Ferry services on Paturia-Daulatdia, Aricha-Kazirhat routes resume",
+  "topic": "Ferry services resume in Bangladesh",
   "us": false
  },
  "paturia-daulatdia-fog-ferry-disruption": {

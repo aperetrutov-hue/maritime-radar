@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -365,6 +365,41 @@
    "score": 0,
    "story": "charred-restaurant-carmel",
    "title": "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "levy-county-fatal-traffic-incidents",
+   "title": "2 fatal weekend traffic incidents in Levy County involved pedestrian, single vehicle collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "california-oil-covered-birds",
+   "title": "Hundreds of oil-covered birds wash up along California's coastline",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "paturia-daulatdia-ferry-resumption",
+   "title": "Ferry services on Paturia-Daulatdia, Aricha-Kazirhat routes resume",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-cutter-richard-etheridge-interdiction",
+   "title": "Coast Guard Cutter Richard Etheridge crew member aboard interdicted vessel",
    "us": true
   }
  ],
