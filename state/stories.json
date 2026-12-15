@@ -2307,47 +2307,6 @@
   "topic": "Belfast shopfront car crash",
   "us": false
  },
- "bells-ferry-road-pedestrian-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-08T21:54:05+00:00",
-  "headlines": [
-   "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com",
-   "Marietta man killed in Bells Ferry Road pedestrian collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:39:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0JYbTlYdnB6aWlYTVJHUnJDU0tlQTZoZHhPU29CVjNYa25DX1BiZlplRE1qNXRBVzlvRUQwN1hmbGV2azkwbzR6eUl4QVpDSVdfWERKa3JnaFlxSGxFd2M4eHRFWllkZy1DTWxQVlRUckhzdk8wajc1Qy16cUhCUFBCQ0lJdC1jSlN0aV9QMHlsbHFMT0VPVDlkdUFoSGd4bGpwRGE3WDdlemR2TnRHbFEyeWZQcURmM1hneGQzUEhqeUxEUVJWNXVB?oc=5",
-   "published": "2026-12-08T21:40:29+00:00",
-   "title": "Marietta man killed in Bells Ferry Road pedestrian collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkZmUEtfcm5UQUhOcUxrUjJXTE9SckRnak83My1FWU9xTWdLWnpDaFYzZkVUTS0zN2otMWluWldUVVdNVDV6d0FXaC1ON0FMZVVrRUZpSlkyNmczRFA2TnpzR0dQZ0Z6VVVjSXcycTVzYURvR0l3ZjljVUJtRFRXVEZJRDRqakVUZC1TVzFHWnEzdjVZcWU2a3RCZzM0dmM4STA0YnJ1N1BPNTBpX2YwMm9mZW4tQzZkOUFISVJvQzBoV2doUlNiQXA4dGU4X2ZDZVl4T3dFbDR3QTNNT0pwcF91a3hmYmJW?oc=5",
-  "names": [],
-  "one_line": "A pedestrian was killed in a vehicle collision on Bells Ferry Road in Marietta.",
-  "recent": [
-   {
-    "published": "2026-12-08T21:40:00+00:00",
-    "source": "Marietta Daily Journal",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T21:40:29+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Marietta Daily Journal",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Marietta man killed in Bells Ferry Road pedestrian collision | Police Fire | mdjonline.com",
-  "topic": "Pedestrian vehicle collision",
-  "us": true
- },
  "belt-parkway-crash-brooklyn": {
   "alerted": null,
   "big_sent": false,
@@ -5000,40 +4959,6 @@
   "title": "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
   "topic": "Carmel Beach shark attack",
   "us": true
- },
- "carmel-coast-illegal-fishing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-08T22:39:15+00:00",
-  "headlines": [
-   "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:39:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQYWFIeTlDaElyeElmRFNGRENXdW5tTzdiOWZaZncyRjZ2UV9Ra253cE1fd20xTWJpS1hNdGlnZXl5LUFxV0t1X21R?oc=5",
-   "published": "2026-12-08T15:05:59+00:00",
-   "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQYWFIeTlDaElyeElmRFNGRENXdW5tTzdiOWZaZncyRjZ2UV9Ra253cE1fd20xTWJpS1hNdGlnZXl5LUFxV0t1X21R?oc=5",
-  "names": [],
-  "one_line": "A fisherman from the Carmel Coast was fined and his boat confiscated for illegal fishing.",
-  "recent": [
-   {
-    "published": "2026-12-08T15:05:59+00:00",
-    "source": "haipo.co.il",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "haipo.co.il"
-  ],
-  "title": "Illegal fishing – A fisherman from the Carmel Coast was fined 18 shekels and his boat was confiscated",
-  "topic": "Illegal fishing boat confiscated",
-  "us": false
  },
  "carmel-police-scam-warning": {
   "alerted": null,
@@ -14994,6 +14919,39 @@
   "topic": "Hatteras Inlet ferry suspension",
   "us": true
  },
+ "hatteras-ocracoke-ferry-weather": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T23:17:00+00:00",
+  "headlines": [
+   "Hatteras-Ocracoke Ferry resumes service after nor’easter"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T23:17:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0VxMUVTMEVEbVluQmd4ZXRMWWdJcURoWGIzenEtZXFBRWg1Y3l6XzVWcHg3OWpYV21IbmppZlhJMlRSd1dZUHpzQ2toZ3ZhR1RBam0wWGdFYXp5UlE1QVNRRTZib1JsSGFKel9aWjZpaGdqNVYxOHZIWmE1ekJiQTEzdVFuUEFvd0VZTklzMUQ2dTBoVEhUaF8xSW5OM0VvT2htWTRlaEZtRHNfblHSAbMBQVVfeXFMTlc1S2daczBmXzZMWm5DaFJnZHRKOXlTa2tfVExOZllnYVZNMEl1VGlVRVF2U1Y0UVY1aEdzdDJvWFBUV05rQnlPZGV3ZWZMX2I3ei1HSDZQQnRMa3NYRTVaNkFCaWpjNnowemNBUkhzNWJqSDhEdEZpcU9MQ1pjaTg3blpBblVndmpPanYySEhYQnNLNWpvb3RBVlBmQjlXYVJaYzJReURVcFNndHo2cG1YbWc?oc=5",
+   "published": "2026-12-15T20:25:09+00:00",
+   "title": "Hatteras-Ocracoke Ferry resumes service after nor’easter"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0VxMUVTMEVEbVluQmd4ZXRMWWdJcURoWGIzenEtZXFBRWg1Y3l6XzVWcHg3OWpYV21IbmppZlhJMlRSd1dZUHpzQ2toZ3ZhR1RBam0wWGdFYXp5UlE1QVNRRTZib1JsSGFKel9aWjZpaGdqNVYxOHZIWmE1ekJiQTEzdVFuUEFvd0VZTklzMUQ2dTBoVEhUaF8xSW5OM0VvT2htWTRlaEZtRHNfblHSAbMBQVVfeXFMTlc1S2daczBmXzZMWm5DaFJnZHRKOXlTa2tfVExOZllnYVZNMEl1VGlVRVF2U1Y0UVY1aEdzdDJvWFBUV05rQnlPZGV3ZWZMX2I3ei1HSDZQQnRMa3NYRTVaNkFCaWpjNnowemNBUkhzNWJqSDhEdEZpcU9MQ1pjaTg3blpBblVndmpPanYySEhYQnNLNWpvb3RBVlBmQjlXYVJaYzJReURVcFNndHo2cG1YbWc?oc=5",
+  "names": [],
+  "one_line": "The Hatteras-Ocracoke Ferry resumed normal operations after being suspended due to a nor’easter.",
+  "recent": [
+   {
+    "published": "2026-12-15T20:25:09+00:00",
+    "source": "WAVY.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "WAVY.com"
+  ],
+  "title": "Hatteras-Ocracoke Ferry resumes service after nor’easter",
+  "topic": "Hatteras Ocracoke ferry resumes service",
+  "us": true
+ },
  "hazle-township-copper-wire-heist": {
   "alerted": null,
   "big_sent": false,
@@ -15304,40 +15262,6 @@
   ],
   "title": "Search underway for man who fell from cliff along Highway 6",
   "topic": "Highway 6 Cliff Fall Search",
-  "us": true
- },
- "hines-furlong-line-pusher-tug": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-08T22:39:15+00:00",
-  "headlines": [
-   "New pusher tug delivered to Hines Furlong Line"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:39:15+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/eymard-delivers-steel-city-towboat",
-   "published": "2026-12-08T22:21:09+00:00",
-   "title": "New pusher tug delivered to Hines Furlong Line"
-  },
-  "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/eymard-delivers-steel-city-towboat",
-  "names": [],
-  "one_line": "A new pusher tug with Mitsubishi engines has been delivered to Hines Furlong Line.",
-  "recent": [
-   {
-    "published": "2026-12-08T22:21:09+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "New pusher tug delivered to Hines Furlong Line",
-  "topic": "New pusher tug delivery",
   "us": true
  },
  "historic-el-nino-forecast": {
@@ -18549,6 +18473,39 @@
   "topic": "Gas tanker fire in Lagos",
   "us": false
  },
+ "laguardia-airport-crash-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T23:17:00+00:00",
+  "headlines": [
+   "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T23:17:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
+   "published": "2026-12-15T12:01:38+00:00",
+   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
+  "names": [],
+  "one_line": "The NTSB reported that a runway safety system failed to alert during a deadly LaGuardia Airport crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:01:38+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
+  "topic": "LaGuardia Airport crash runway safety",
+  "us": true
+ },
  "lake-diefenbaker-aircraft-collision-report": {
   "alerted": null,
   "big_sent": false,
@@ -18890,34 +18847,6 @@
   "title": "Lanham Father Of Two Killed At 26 In Morning Crash Less Than Two Weeks Before Christmas: Police",
   "topic": "Lanham fatal car crash",
   "us": true
- },
- "launceston-food-court-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-08T22:42:23+00:00",
-  "headlines": [
-   "Driver charged over fatal crash into Launceston food court"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:42:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVG5ienFsQ2cyZGkyUW44XzBvekF2OEJLdGlHTWNub0hCRXcyd3Rqc2RfT2h1SmwzbWNCaDItZUtsTGpmWjBmNEdId2ZkbkdtMlEyZEpOZzFObmhSRm82QU95Sm9NRDVYU3pKdmFnS2ZjNGo1NmhnRmtYSG1JOXBQeW4ybjEtQzY2SWprRmM2ZjZFZ2p1UjRvSkVEbm1ma3JQaTE1bDRfcUlxUmNfUWNwTzVB?oc=5",
-   "published": "2026-12-08T02:21:09+00:00",
-   "title": "Driver charged over fatal crash into Launceston food court"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVG5ienFsQ2cyZGkyUW44XzBvekF2OEJLdGlHTWNub0hCRXcyd3Rqc2RfT2h1SmwzbWNCaDItZUtsTGpmWjBmNEdId2ZkbkdtMlEyZEpOZzFObmhSRm82QU95Sm9NRDVYU3pKdmFnS2ZjNGo1NmhnRmtYSG1JOXBQeW4ybjEtQzY2SWprRmM2ZjZFZ2p1UjRvSkVEbm1ma3JQaTE1bDRfcUlxUmNfUWNwTzVB?oc=5",
-  "names": [],
-  "one_line": "A driver has been charged following a fatal vehicle crash into a food court in Launceston.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "ABC News & Headlines – Australian Broadcasting Corporation"
-  ],
-  "title": "Driver charged over fatal crash into Launceston food court",
-  "topic": "Fatal vehicle crash in Launceston",
-  "us": false
  },
  "leander-fisher-wind-propulsion-funding": {
   "alerted": null,
@@ -22322,20 +22251,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship",
    "Tanker Owner Seeks $24.5 Million Liability Cap Over American Heritage Capsizing",
    "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "New Orleans EMS honored for heroism after tanker crash",
    "New Orleans EMS honors first responders to November tanker-riverboat crash",
-   "Ship-barge crash closes Mississippi at New Orleans"
+   "Ship-barge crash closes Mississippi at New Orleans",
+   "NTSB investigators focus on electrical component in tanker-river cruise vessel accident"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-15T23:17:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmN6cERWS1RuY1g2U3hSS3RDeHFxek4tVDluaEZyVXRaQ3oxS1hNcmNwaGN2MEZPcFFOSnI5WktiN1pVS05McDJkS3o2Q0RZVGN0RXpUdTRTLVQ5REs3OFBtU1p4WHM1QmNKanc1U1RBNWR4QkM4eGp2aVVjUWVRengxV285dnZ3X3Z2WnBzUlVDOXFLQ2o5SGRkUm5ra0s3blNMVjRhQ3lSd3ZWaExqcU9uTjV2WHpWUUZ3eTBKWF9ab0ltSjV6ZU1IRkZISkt2YzdIQnJkRVpEOFc4?oc=5",
-   "published": "2026-12-15T05:52:44+00:00",
-   "title": "Ship-barge crash closes Mississippi at New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkRObHl1ckdsSDZQenlwZ1Z2MzBablZ6XzFEaFByZEhYWFI4aDJaMHVERTR0bV9qUmgzelpIV2d5YXAzNkhsSWFkM24wbm45N1pFd0hyQnR5Vk1aOEV1TlF4dlR5S0JlRWtvLUNSMUtsejVJU3RaazIxaDhPRU1OSDNQQVV2NWVtUWx0WmN4WVk0YTlBUnN1Uk50a2FrUzRocnoyTTZFSGN0M2lBT25HelJYMmlHNlBxM3lvQjZ0UUlWRjNQZ21vaUZQZHZQaUpqMVE?oc=5",
+   "published": "2026-12-15T21:54:10+00:00",
+   "title": "NTSB investigators focus on electrical component in tanker-river cruise vessel accident"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22346,14 +22275,13 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-15T05:52:44+00:00",
-    "source": "JournalStar.com",
+    "published": "2026-12-15T21:54:10+00:00",
+    "source": "www.rivieramm.com",
     "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "Speaks Media",
    "WXLV",
    "The Log Newspaper",
    "KRCR",
@@ -22392,7 +22320,8 @@
    "KPLC 7 News",
    "cbs19.tv",
    "gadget.qoo10.co.id",
-   "JournalStar.com"
+   "JournalStar.com",
+   "www.rivieramm.com"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",

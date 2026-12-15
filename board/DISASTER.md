@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 00:48 Vilnius
+# News board — Wed 16 Dec 01:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **64** 🎥 **Jerusalem high-rise fire rescue** — Israeli firefighters rescued 53 people from a high-rise building fire in Jerusalem, leaving two victims in serious condition in a mass-casualty event.
   - Angle: Mass-Casualty Event: Firefighters Rescue 53 From Jerusalem High-Rise Blaze · Show: firefighter rescue raw footage · Next: cause of fire report
   - 3 outlets · first report 20 h ago · YT best: TRT World 6K in 8.6h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2ZqeXExTkJUNnJSUHpwYmtlQ0FNcUR0OHZkQ0dGVEpuU0pCMm01UE5weVhuUDloaHNpTjFBTHpaN0JnWkhmbG9tQ0xNLTl3SzN3ZlhkMURVS1k2RTEwVUhtdVFRY1pEQWtLV2Vrbk9nZ2lVQTVVRFV3TzBUby1SUmREWHota09uQUctS2lsVQ?oc=5)
+- **47** **Haiti UN gang raids** — The UN condemns violent gang raids in Haiti that resulted in nearly 300 deaths.
+  - Angle: UN Decries Haiti Gang Raids That Left Nearly 300 Dead · Show: UN raid aftermath photos · Next: UN Security Council briefing on Haiti
+  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMkZiam1tT2VBS1FlQVN0OVhBN25xeGhiNk13aGVJX1JDRHMza3Q4blBsb0FVaWRfM1JNLUF0ZjNLend4QTJqYWEtSUg0emlubWFkM3B3MzNDN2M?oc=5)
 - **47** 🎥 **Johannesburg sinkhole cars** — Two vehicles fell into a major sinkhole that opened up on Nasrec Road in Johannesburg, prompting a partial road closure.
   - Angle: Two Vehicles Fall Into Major Johannesburg Sinkhole on Nasrec Road · Show: vehicles fallen in sinkhole · Next: Road repair updates
   - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)
-- **41** **Haiti UN gang raids death toll** — The United Nations decries brutal gang raids in Haiti that have left nearly 300 people dead.
-  - Angle: UN decries Haiti raids that killed nearly 300 people · Show: UN press conference · Next: UN Security Council briefing on Haiti
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMkZiam1tT2VBS1FlQVN0OVhBN25xeGhiNk13aGVJX1JDRHMza3Q4blBsb0FVaWRfM1JNLUF0ZjNLend4QTJqYWEtSUg0emlubWFkM3B3MzNDN2M?oc=5)

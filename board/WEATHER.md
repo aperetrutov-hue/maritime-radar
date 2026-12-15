@@ -1,14 +1,14 @@
-# News board — Wed 16 Dec 00:48 Vilnius
+# News board — Wed 16 Dec 01:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## WEATHER
 - **94** 🇺🇸 🎥 📨 sent **Jackson County Alabama tornado damage** — Severe storm damage was reported in Jackson County, Alabama following a Monday evening tornado warning.
   - Angle: Storm damage reported in Jackson County, Alabama after Monday evening tornado warning · Show: storm damage and radar · Next: Damage assessment report
-  - 18 outlets · first report 46 h ago · YT best: Gulf Coast News 30K in 3.9h · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUdSQmM2WU1ucTFxRjVYaGdhOTFiaFRFckZNUXVGRVZNblRWdDlsZjhmV2VURHg5bEp0RWR0MmQ2dE1zVkR0WjBUUVNqWmRJUlNLNEtrOFlJNHk2UWNPZjRnZm41bVF4UlhVWkVyLURNTmtWMmtzV3BDTk1xMTZ6TWgtOWVrSXZPS2RRSnQ3bjI2N2ZfTjhkcWxvdG1zc2V0dnU2NmdSZWZUMUU3b2NSSDZUSURPNHFVdzdXRlVQMkIwbmphdFVGNjRYLWhyNmg4NlFGcUxGSUZRS2VJ?oc=5)
-- **90** 🇺🇸 🎥 **Florida severe weather tornado threat** — Severe storms and confirmed tornadoes smash Florida from the Big Bend to Orlando, leaving over 30,000 without power and triggering widespread flooding.
-  - Angle: Florida hit by severe tornado storms leaving tens of thousands without power · Show: tornado damage footage · Next: Damage assessment and power restoration updates
-  - 11 outlets · first report 36 h ago · YT best: Gulf Coast News 34K in 5.7h · [news](https://youtu.be/VZGp2_M7d18)
+  - 18 outlets · first report 47 h ago · YT best: Gulf Coast News 30K in 3.9h · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUdSQmM2WU1ucTFxRjVYaGdhOTFiaFRFckZNUXVGRVZNblRWdDlsZjhmV2VURHg5bEp0RWR0MmQ2dE1zVkR0WjBUUVNqWmRJUlNLNEtrOFlJNHk2UWNPZjRnZm41bVF4UlhVWkVyLURNTmtWMmtzV3BDTk1xMTZ6TWgtOWVrSXZPS2RRSnQ3bjI2N2ZfTjhkcWxvdG1zc2V0dnU2NmdSZWZUMUU3b2NSSDZUSURPNHFVdzdXRlVQMkIwbmphdFVGNjRYLWhyNmg4NlFGcUxGSUZRS2VJ?oc=5)
+- **90** 🇺🇸 🎥 **Florida severe weather tornado threat** — Powerful storms dumped heavy rain and spawned tornadoes across Florida, leaving thousands without power and triggering flood warnings.
+  - Angle: Severe Tornado Storms Smash Florida With 70 MPH Winds and Widespread Flooding · Show: tornado damage footage · Next: Damage assessment update
+  - 11 outlets · first report 36 h ago · YT best: Gulf Coast News 30K in 5.2h · [news](https://youtu.be/VZGp2_M7d18)
 - **88** 🇺🇸 🎥 📨 sent **Lake Lure Dam gates open** — Emergency warning sirens sounded and floodgates opened to 6 feet at Lake Lure Dam following torrential rains in western North Carolina.
   - Angle: Warning Sirens Sound as Lake Lure Dam Opens Gates to 6 Feet in North Carolina · Show: dam spillway gushing footage · Next: Water level update
   - 9 outlets · first report 33 h ago · YT best: WFLA News Channel 8 129K in 3.5h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlNaeVB2aW5FZmhsQ2t2QUxlUFRPODFhN0F4WmdseGMzUjcwQm5XZ1RSRXN2cXdZR0t6ZEpJVHdkWTJ0blZ6SkViRkJ6d2dsWjFxUEc5VFZPY1JxbTdiclFKdjBSUEE5dllqd1V5UUtZUkNBQkNTVWlTdWVMRURzRXVGX2NPclJIeXVOT3ZtS3N2OXJpQXpFVVliMk5pVjNVdl8wcGNqWjBZSVFzTFFJ?oc=5)
@@ -21,15 +21,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **74** 📹 🟢 open field **Ecuador El Nino emergency** — Ecuador declared a 90-day national emergency after severe El Niño floods killed 63 people since August.
   - Angle: Ecuador Declares 90-Day National Emergency as El Niño Floods Kill 63 · Show: flood aerial footage · Next: Emergency relief update
   - 29 outlets · first report 41 h ago · YT best: Ryan Hall, Y'all 1.9M in 18.3h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ySTg1cnFVSzRfYjJNVXFub3hwaEJpUk8weWt0WHhJVTlZczYxTDYxZXpLSDkwYkZoVnpOaEpTSFVsMWRhT1lQNFhlNHBLeGtsSkR3Tmk2RTBFZWc?oc=5)
-- **66** 🇺🇸 📹 **Maine Massachusetts windstorm power outages** — Tens of thousands lose power across Maine and Massachusetts as strong overnight winds and heavy rain move through the region.
-  - Angle: Tens of Thousands Without Power Across Maine and Massachusetts After Severe Storms · Show: downed power lines · Next: Power restoration progress report
-  - 4 outlets · first report 11 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
+- **66** 🇺🇸 📹 **Maine Massachusetts windstorm power outages** — Strong winds and rain knocked out power to tens of thousands of residents across Maine and Massachusetts.
+  - Angle: Tens of Thousands Lose Power Across Maine and Massachusetts as Strong Overnight Winds Strike · Show: downed power lines and tree damage · Next: Utility restoration timeline
+  - 4 outlets · first report 12 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
 - **60** 🇺🇸 📹 **nj-power-outages-wind** — Gusty winds sweep through New Jersey, knocking out power to thousands of homes and triggering live outage tracking.
   - Angle: Gusty Winds Knock Out Power to Thousands of Homes Across New Jersey · Show: utility crew working · Next: Power restoration update
-  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
+  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
 - **54** 🇺🇸 📹 **Disney Blizzard Beach closure extension** — Walt Disney World extended the closure of its Blizzard Beach water park through December 17 amid persistent rainy weather.
   - Angle: Disney's Blizzard Beach extends closure for fourth straight day due to rain · Show: park closure signs · Next: Park reopening update
   - 6 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUhOX1VhMzlweGRJellUSW0xaDNpa2RZQl9CRHNGSnBsV2gyTXVwWVh5WVg1Z1BRVV9TSlk5Z2dtRnlOUjdCY1UtRXJIbnNmdkpYOWVBVVAtb1NJMUFmejViWERoMnVSZERWVDNiTUJadVdQMW1TQ0U2ZmpmZlA0dzZMU2lNTnE2SHcya3ZWbw?oc=5)
-- **53** 🎥 **Sydney severe storms** — Severe thunderstorms slam Sydney, closing roads and knocking out power for thousands of residents.
-  - Angle: Severe Thunderstorms Slam Sydney Closing Roads and Knocking Out Power · Show: flooded street footage · Next: Weather clear and damage assessment
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUhqU1NaVk9tVFVsVXNmSWo5eHhjQnVqOEpkRllDbGx6RER2bjluMWh3VTZCN19nc3IxMWdpNEJTZXJwNXR5SDVaYzZyZTVjLU9FUTgzYmhoSDZYSktrX3FkUGgzRWRYdmJnRmxtVV9Vd2lTLXozRVNSRmlhQUdGa20zcnB5dw?oc=5)
+- **53** 🎥 **Sydney severe thunderstorms** — Severe thunderstorms strike Sydney, closing roads and leaving thousands without power.
+  - Angle: Severe Thunderstorms Slam Sydney and Close Roads · Show: flooded streets and lightning · Next: Weather clear and damage assessment
+  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXRVR0ZtLWdjSi1IMDdtV2x5QnhpVnZKSGl4VElTejN3X0NENVhxNkQ0RkxIR3Zwd3hPV0dNcUJsb3VGOVQtZ0tfcHk0b1dDekpYQWhGV1N0QktlSmtRTkhlU3VPczdXQlpYMW1ZX0pVLXV3N24xSjZkVkcyeEtxekZhbVdtZjFaalR1YlNMRjBaVGk4dWNaZUtycXdrQUVKeXFtWWZ0X1lmRmdKQm5SeHhHRGJ6dXNialk2NGFvR0kzWVhCUFY0SHZmbW1kNHEzNldwY1FzaWVDWVcxY0k40gHkAUFVX3lxTE5kZW9FcDllN28tZUtNWTRYVmFSMGdMd0ZNd0NyUHlxcU81NC1CN0kzcE5TYUNka0hGUmJYYm5TMDhwekVfc0hqejZ3dWRKUE4xTXVCTktsWUxnNGRQWGd0dzhVNFNqTWtFc3NncGpoV0VMZVIyWi1yMzM0MkkzMV8zd05WNDBnLUlDczFQWlVJM0w2dEltcV9uSjVPdDVHSnd3Wko5emdCcVhUOTE5WUhPbmdlS3piODFCUHZwSlBZdjhGOGtNTU5hU3F1ekEyaklZTmJNVWo3a0Z4TTRQekxZZGtjWQ?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 50,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,16 @@
    "conf": 90,
    "reason": "Drone strike on oil tanker near port in conflict-prone region",
    "title": "Drone hits tanker near Iraq’s Basra oil port, officials say"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian Drones Destroy Historic Cossack Boats at Ukrainian Ship Museum"
+  },
+  {
+   "conf": 75,
+   "reason": "Transport of Russian petroleum products affected by international sanctions and trade shifts.",
+   "title": "Tanker Bringing Russian Diesel to USA Ends Up in Brazil"
   }
  ],
  "items": [
@@ -108,6 +118,27 @@
    "score": 25,
    "story": "twin-span-bridge-rescue",
    "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB investigators focus on electrical component in tanker-river cruise vessel accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hatteras-ocracoke-ferry-weather",
+   "title": "Hatteras-Ocracoke Ferry resumes service after nor’easter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
    "us": true
   }
  ],

@@ -1,17 +1,17 @@
-# News board — Wed 16 Dec 00:48 Vilnius
+# News board — Wed 16 Dec 01:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **67** 🇺🇸 **FDA multi-cancer blood test approval** — The FDA grants its first historic approval to a multi-cancer early detection blood test for individuals aged 50 and older.
   - Angle: FDA Grants First Approval to Multicancer Detection Blood Test for Adults 50 and Older · Show: medical test graphics · Next: rollout details
-  - 4 outlets · first report 5 h ago · YT best: GRAIL 291 in 1.9h · [news](https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri)
+  - 4 outlets · first report 6 h ago · YT best: GRAIL 291 in 1.9h · [news](https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri)
 - **65** 🇺🇸 **Berrien County measles outbreak** — Berrien County confirmed a measles outbreak after identifying three linked cases.
   - Angle: Berrien County Confirms Measles Outbreak After 3 Related Cases Identified · Show: health officials speaking · Next: Updated health department figures
-  - 33 outlets · first report 45 h ago · YT best: Fox News Clips 213K in 9.1h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPV1R0c3BsYnFWTEVjZWhjN2hWM0JkTGFhckZhWllRQUozaGVMcW1ab29HUXBYSkJOZkRGYnBNbEY3NEtJbWtxdVVTTTNYOW45YzdSX1dDaDFnREpQaHdDRDVkQTB4aFBDc29NMGZBdVpFSGEzNGljeFZDbnF1XzBiNzBsSVpaYkFqM1c4WW1mOUlWNXBZODR0VTBjT2EtZw?oc=5)
+  - 33 outlets · first report 46 h ago · YT best: Fox News Clips 213K in 9.1h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPV1R0c3BsYnFWTEVjZWhjN2hWM0JkTGFhckZhWllRQUozaGVMcW1ab29HUXBYSkJOZkRGYnBNbEY3NEtJbWtxdVVTTTNYOW45YzdSX1dDaDFnREpQaHdDRDVkQTB4aFBDc29NMGZBdVpFSGEzNGljeFZDbnF1XzBiNzBsSVpaYkFqM1c4WW1mOUlWNXBZODR0VTBjT2EtZw?oc=5)
 - **55** 🇺🇸 **La Crosse measles exposure Wisconsin** — Health officials issued a measles exposure alert for the Emplify Health by Gundersen La Crosse Emergency Department.
   - Angle: Measles exposure alert issued for Emplify Health by Gundersen emergency department · Show: hospital building · Next: Health department update
-  - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYl84emxTcTNTMFI4M01CZnRpcnpBamNyZmdyUUFUVmJHSlZoSFlKVEdaWEhOUzRqc3YxVU94V0J0UHBITEpVdEhjdUJJUlV3Zl9yNjkzUkNGUEM1VndtRTNkdDhmT3doa3B2YXNUZExnMUc5RjBxUEg3M3JsRkpvczhkTGotaVRiY2ZHTVBSS2hfdm94MzhqOHpXZ19fZmh6aEdRUTBIOEhTLWhLX2dnT2xVXzdKYkNy?oc=5)
+  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYl84emxTcTNTMFI4M01CZnRpcnpBamNyZmdyUUFUVmJHSlZoSFlKVEdaWEhOUzRqc3YxVU94V0J0UHBITEpVdEhjdUJJUlV3Zl9yNjkzUkNGUEM1VndtRTNkdDhmT3doa3B2YXNUZExnMUc5RjBxUEg3M3JsRkpvczhkTGotaVRiY2ZHTVBSS2hfdm94MzhqOHpXZ19fZmh6aEdRUTBIOEhTLWhLX2dnT2xVXzdKYkNy?oc=5)
 - **47** 🇺🇸 **Yellow dock root salmonella recall** — Toxaway Tea and San Francisco Herb recalled yellow dock root and herbal products due to possible Salmonella contamination.
   - Angle: Yellow Dock Root and Tea Recalled Over Possible Salmonella Contamination · Show: product photos · Next: FDA safety update
   - 10 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1c1T3JNTWVQNG1ibXMtaDRHOGpRUjIzMHN1emFSQzk5M0c2am0tSHNPZDlMVEk3OFB6VTdXaVJzNHdhdWdyVS12VlNhMEN2a2xmdEIxd1FLYmRpM3JqbmZzdm83VEdYRjRWWFdJTDd4ekpoNjJfSE9VanNQa2M0aE5waTZwLU1jczd3SEt5VEgwMUo4cGdudTFpYXlpYWdjcVZzcWthR3JYWWxBMmJuaEJmYndYM0k0UVN2Y3FkZ0w5d3h2TkNnOA?oc=5)
