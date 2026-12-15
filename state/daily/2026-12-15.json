@@ -1,5 +1,5 @@
 {
- "ai_calls": 108,
+ "ai_calls": 109,
  "alerts": [],
  "blocked": [
   {
@@ -954,6 +954,27 @@
    "story": "florida-storm-system-weather",
    "title": "First Alert Weather Extra: Strong storm system impacts central Florida",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "visund-platform-fire-restart-delay",
+   "title": "Equinor Delays Visund Platform Restart Until Late January",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "family-reports-noise-illness-hawaii-cruise",
+   "title": "Family Reports Noise and Illness on Hawaii Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "shenhai-yongshi-1000th-dive",
+   "title": "China’s deep-sea submersible completes 1,000th dive",
+   "us": false
   }
  ],
  "morning_sent": true,
