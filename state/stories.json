@@ -1885,6 +1885,41 @@
   "topic": "Ballymena multi-vehicle collision",
   "us": false
  },
+ "balochistan-coach-ravine-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:55:08+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW1BTkU0dWFuckViRXYwTEt1S0JlRVpZVnVSeEdTaFBuLTJhMlBXM2tUbDFfc3hrSkFWdHZweHJjZzRqMm9EQzVLRUZDYnVVUlJTQjFrNFctSml6OWJ0c0kxRkY4Q1FLUWFCSzJNQnQ3dmVaLVhmRHZiRXkwWlZ6VFpnbmZkR3ExbVdmX01Bd3d3RmZYY0RPYUM5VjdIY0VUemJ0LTZxMzhFQVFHeWJzR0hLV0o5ZjYx?oc=5",
+   "published": "2026-12-15T13:29:18+00:00",
+   "title": "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW1BTkU0dWFuckViRXYwTEt1S0JlRVpZVnVSeEdTaFBuLTJhMlBXM2tUbDFfc3hrSkFWdHZweHJjZzRqMm9EQzVLRUZDYnVVUlJTQjFrNFctSml6OWJ0c0kxRkY4Q1FLUWFCSzJNQnQ3dmVaLVhmRHZiRXkwWlZ6VFpnbmZkR3ExbVdmX01Bd3d3RmZYY0RPYUM5VjdIY0VUemJ0LTZxMzhFQVFHeWJzR0hLV0o5ZjYx?oc=5",
+  "names": [],
+  "one_line": "A passenger coach plunged into a ravine in Balochistan, resulting in multiple fatalities and injuries.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:29:18+00:00",
+    "source": "HUM News English",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "HUM News English"
+  ],
+  "title": "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan",
+  "topic": "Coach plunges into ravine",
+  "us": false
+ },
  "baltic-dry-bulk-index-rises": {
   "alerted": null,
   "big_sent": false,
@@ -3641,6 +3676,39 @@
   "title": "Route 72 in Bristol closed in both directions following crash",
   "topic": "road traffic crash Bristol",
   "us": false
+ },
+ "britoil-acquires-seacor-marine": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Britoil to Acquire SEACOR Marine in $500M Deal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/britoil-acquire-seacor-marine-m-deal-545077",
+   "published": "2026-12-15T13:20:19+00:00",
+   "title": "Britoil to Acquire SEACOR Marine in $500M Deal"
+  },
+  "link": "https://www.marinelink.com/news/britoil-acquire-seacor-marine-m-deal-545077",
+  "names": [],
+  "one_line": "Britoil has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $502 million.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:20:19+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Britoil to Acquire SEACOR Marine in $500M Deal",
+  "topic": "Seacor Marine acquisition",
+  "us": true
  },
  "broadmeadows-motorcycle-collision": {
   "alerted": null,
@@ -10093,6 +10161,42 @@
   "topic": "Deepest explosive volcanic eruption",
   "us": false
  },
+ "deepocean-charters-subsea-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/deepocean-charters-subsea-vessel-545078",
+   "published": "2026-12-15T13:26:21+00:00",
+   "title": "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations"
+  },
+  "link": "https://www.marinelink.com/news/deepocean-charters-subsea-vessel-545078",
+  "names": [
+   "Deep Orca",
+   "Challenger"
+  ],
+  "one_line": "DeepOcean has chartered a subsea construction and diving support vessel to expand Asia-Pacific operations.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:26:21+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations",
+  "topic": "Subsea vessel charter",
+  "us": false
+ },
  "delta-marine-zembra-yacht": {
   "alerted": null,
   "big_sent": false,
@@ -11340,6 +11444,39 @@
   "title": "Drunk driver pleads guilty in Elmont crash that killed one and seriously injured two",
   "topic": "Elmont drunk driving crash",
   "us": true
+ },
+ "emerald-nuclear-appoints-vard-veteran": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Emerald Nuclear Appoints VARD Veteran as Norway Chief"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/emerald-nuclear-appoints-vard-veteran-545079",
+   "published": "2026-12-15T13:34:15+00:00",
+   "title": "Emerald Nuclear Appoints VARD Veteran as Norway Chief"
+  },
+  "link": "https://www.marinelink.com/news/emerald-nuclear-appoints-vard-veteran-545079",
+  "names": [],
+  "one_line": "Emerald Nuclear appoints a new managing director for its Norwegian operations to develop nuclear ship propulsion.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:34:15+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Emerald Nuclear Appoints VARD Veteran as Norway Chief",
+  "topic": "Nuclear propulsion for ships",
+  "us": false
  },
  "engineering-disasters-retrospective": {
   "alerted": null,
@@ -13317,6 +13454,33 @@
   "topic": "Valve and Gabe Newell interview history",
   "us": true
  },
+ "galena-area-residence-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Authorities: Galena-area fire damages residence, kills dog"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhMQXhrVXVjckp5WXV3Z0VKT3hhZVl0a2NzckVUR3prRUNfUThNT19rcElObjhMTklDVGZpU0JETGJ1NmRVQU5YUEcta2NLODlaenJFczZPUkhGbXZBQWxHMVcwVUtGd2pYNTBiQ0hXbWM4eVZpQXJRWXVxdWlqNWxUaVhIUkpwWkFUV0JEMkhrMzFTRjJ5Q18yYUo?oc=5",
+   "published": "2026-12-14T22:15:00+00:00",
+   "title": "Authorities: Galena-area fire damages residence, kills dog"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhMQXhrVXVjckp5WXV3Z0VKT3hhZVl0a2NzckVUR3prRUNfUThNT19rcElObjhMTklDVGZpU0JETGJ1NmRVQU5YUEcta2NLODlaenJFczZPUkhGbXZBQWxHMVcwVUtGd2pYNTBiQ0hXbWM4eVZpQXJRWXVxdWlqNWxUaVhIUkpwWkFUV0JEMkhrMzFTRjJ5Q18yYUo?oc=5",
+  "names": [],
+  "one_line": "A residential fire near Galena caused severe damage and killed a dog.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "TelegraphHerald.com"
+  ],
+  "title": "Authorities: Galena-area fire damages residence, kills dog",
+  "topic": "Galena area house fire",
+  "us": true
+ },
  "galicia-plane-crash-sunken-tecnam": {
   "alerted": null,
   "big_sent": false,
@@ -14818,6 +14982,41 @@
   "topic": "Hanover human remains found",
   "us": true
  },
+ "harmony-of-the-seas-family-vacation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Royal Caribbean Harmony of the Seas #family #vacation #fyp"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkVtSXJBLUx2RDM3T0IxQ2liZDFoemF1Vmw4NWpVNXlGYTlSaTBLcGxDNUhwUEZXam5ZZFJSV1FnYkhWSGtfZjNwMl8zMzgwOXRHS0E5TWViRkxhaFhMNHpNcExSTTEzNnNfcndjSWhBa25FNEFJM1NDZk1UTHN0YUI3X25BZUtDX0ZZelc1UjVpakd1ejN6a2Y4dEJ4cTRBYklELUUxTDIxd3p6dXBYRkRCY0lZbGoxQk40eXI2em1yZw?oc=5",
+   "published": "2026-12-15T04:46:55+00:00",
+   "title": "Royal Caribbean Harmony of the Seas #family #vacation #fyp"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkVtSXJBLUx2RDM3T0IxQ2liZDFoemF1Vmw4NWpVNXlGYTlSaTBLcGxDNUhwUEZXam5ZZFJSV1FnYkhWSGtfZjNwMl8zMzgwOXRHS0E5TWViRkxhaFhMNHpNcExSTTEzNnNfcndjSWhBa25FNEFJM1NDZk1UTHN0YUI3X25BZUtDX0ZZelc1UjVpakd1ejN6a2Y4dEJ4cTRBYklELUUxTDIxd3p6dXBYRkRCY0lZbGoxQk40eXI2em1yZw?oc=5",
+  "names": [
+   "Harmony of the Seas"
+  ],
+  "one_line": "A short video showcases a family vacation aboard the cruise ship Harmony of the Seas.",
+  "recent": [
+   {
+    "published": "2026-12-15T04:46:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Royal Caribbean Harmony of the Seas #family #vacation #fyp",
+  "topic": "Harmony of the Seas vacation",
+  "us": true
+ },
  "harrogate-chef-queen-elizabeth-memories": {
   "alerted": null,
   "big_sent": false,
@@ -14926,6 +15125,41 @@
   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
   "topic": "Hatteras Inlet ferry suspension",
   "us": true
+ },
+ "hc-directs-igp-coast-guard-missing-person": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZ3psWVdIT05nR0d1U2duOEZwVnpZUC01bUNVNWVOOTMyTkVWVFdKMEREbXVZeWJscXlzaVpCYk1pUUwweWhtQm54YjAwNUJaZE1JejRDQ0pLdVRLdlE?oc=5",
+   "published": "2026-12-15T06:51:30+00:00",
+   "title": "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZ3psWVdIT05nR0d1U2duOEZwVnpZUC01bUNVNWVOOTMyTkVWVFdKMEREbXVZeWJscXlzaVpCYk1pUUwweWhtQm54YjAwNUJaZE1JejRDQ0pLdVRLdlE?oc=5",
+  "names": [
+   "Miraj Sheikh"
+  ],
+  "one_line": "The High Court directed authorities including the Coast Guard to produce a missing individual by January 14.",
+  "recent": [
+   {
+    "published": "2026-12-15T06:51:30+00:00",
+    "source": "Jagonews24",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Jagonews24"
+  ],
+  "title": "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14",
+  "topic": "High Court missing person directive",
+  "us": false
  },
  "hd-hyundai-safety-deficiencies": {
   "alerted": null,
@@ -30397,6 +30631,41 @@
   "topic": "Italy-Libya logistics partnership",
   "us": false
  },
+ "samudrayaan-first-crewed-dive": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVExYm9qUDA4V1djN1lHbTVsN0s1aDFRdXFIRUQtUzkxT0pTSUhJS3p4dnhxWVZmNk1ITjVodEJMV3pqR0ludEdxbkFMSHd4SVZkdTR6T3ZnRlZWRERZOGl2SUhqTzBBanVVVnUzV1FaWDN6QjZzcGRfSXlFM29yWHZTcy1tcy1tdE4waUxrWjF6UEgzU3RoaUtXc2xoMVJ2SVBPYVFDQ3JFODlieWsyZWhxTG05UkU5ak9meWQ2SExhcTBGYndOMWs3cG9aRVE4S1dSWjhUeV9YNm_SAdsBQVVfeXFMTWlRMWJvalAwOFdXYzdZR201bDdLNWgxUXVxSEVELVM5MU9KU0lISUt6eHZ4cVlWZjZNSE41aHRCTFd6akdJbnRHcW5BTEh3eElWZHU0ek92Z0ZWVkREWThpdklIak8wQWp1VVZ1M1dRWlgzekI2c3BkX0l5RTNvclh2U3MtbXMtbXROMGlMa1oxelBIM1N0aGlLV3NsaDFSdklQT2FRQ0NyRTg5YnlrMmVocUxtOVJFOWpPZnlkNkhMYXEwRmJ3TjFrN3BvWkVROEtXUlo4VHlfWDZv?oc=5",
+   "published": "2026-12-15T10:56:43+00:00",
+   "title": "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVExYm9qUDA4V1djN1lHbTVsN0s1aDFRdXFIRUQtUzkxT0pTSUhJS3p4dnhxWVZmNk1ITjVodEJMV3pqR0ludEdxbkFMSHd4SVZkdTR6T3ZnRlZWRERZOGl2SUhqTzBBanVVVnUzV1FaWDN6QjZzcGRfSXlFM29yWHZTcy1tcy1tdE4waUxrWjF6UEgzU3RoaUtXc2xoMVJ2SVBPYVFDQ3JFODlieWsyZWhxTG05UkU5ak9meWQ2SExhcTBGYndOMWs3cG9aRVE4S1dSWjhUeV9YNm_SAdsBQVVfeXFMTWlRMWJvalAwOFdXYzdZR201bDdLNWgxUXVxSEVELVM5MU9KU0lISUt6eHZ4cVlWZjZNSE41aHRCTFd6akdJbnRHcW5BTEh3eElWZHU0ek92Z0ZWVkREWThpdklIak8wQWp1VVZ1M1dRWlgzekI2c3BkX0l5RTNvclh2U3MtbXMtbXROMGlMa1oxelBIM1N0aGlLV3NsaDFSdklQT2FRQ0NyRTg5YnlrMmVocUxtOVJFOWpPZnlkNkhMYXEwRmJ3TjFrN3BvWkVROEtXUlo4VHlfWDZv?oc=5",
+  "names": [
+   "Sagar Nidhi"
+  ],
+  "one_line": "India's Samudrayaan project schedules its first crewed deep-sea dive for April 2027.",
+  "recent": [
+   {
+    "published": "2026-12-15T10:56:43+00:00",
+    "source": "India Today",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "India Today"
+  ],
+  "title": "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
+  "topic": "Samudrayaan crewed dive",
+  "us": false
+ },
  "san-diego-holiday-boat-parades": {
   "alerted": null,
   "big_sent": false,
@@ -36438,6 +36707,41 @@
   ],
   "title": "Truck Hits Taxiing Cessna 560",
   "topic": "Truck hits taxiing aircraft",
+  "us": true
+ },
+ "truman-parkway-wrong-way-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:55:08+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T13:55:08+00:00",
+  "headlines": [
+   "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:55:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXlITEE2NUc0QkVxSGdKM1JIOVdaelA0bWFFc3AyRDl0TUkxQXhKTU9lbUxBRHBfUmVnQ0ZJM0h4NUNSWlhPak1zV1dMRkZmS2FacVR2ZW9RSkxsT05UZUE3SzlNMEdRMGNoM2g4V0VPSGFTUGtkaGFGMm5WLXpEQzAwMFJhMTU1ZlRHVlJGeHBxa0JDVUZublV4UGhEM3c3RFFSTjlldDVHOWtud2c?oc=5",
+   "published": "2026-12-15T05:41:43+00:00",
+   "title": "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXlITEE2NUc0QkVxSGdKM1JIOVdaelA0bWFFc3AyRDl0TUkxQXhKTU9lbUxBRHBfUmVnQ0ZJM0h4NUNSWlhPak1zV1dMRkZmS2FacVR2ZW9RSkxsT05UZUE3SzlNMEdRMGNoM2g4V0VPSGFTUGtkaGFGMm5WLXpEQzAwMFJhMTU1ZlRHVlJGeHBxa0JDVUZublV4UGhEM3c3RFFSTjlldDVHOWtud2c?oc=5",
+  "names": [],
+  "one_line": "A wrong-way driver caused a three-car crash on Truman Parkway.",
+  "recent": [
+   {
+    "published": "2026-12-15T05:41:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says",
+  "topic": "Truman Parkway crash",
   "us": true
  },
  "trump-nyc-attack-punishment": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 183,
+ "ai_calls": 209,
  "alerts": [],
  "blocked": [
   {
@@ -1516,6 +1516,69 @@
    "story": "imo-bravery-awards-honors",
    "title": "Norwegian rescue diver receives posthumous IMO Bravery Award",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "harmony-of-the-seas-family-vacation",
+   "title": "Royal Caribbean Harmony of the Seas #family #vacation #fyp",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "truman-parkway-wrong-way-crash",
+   "title": "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "balochistan-coach-ravine-crash",
+   "title": "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "samudrayaan-first-crewed-dive",
+   "title": "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "emerald-nuclear-appoints-vard-veteran",
+   "title": "Emerald Nuclear Appoints VARD Veteran as Norway Chief",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "deepocean-charters-subsea-vessel",
+   "title": "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "britoil-acquires-seacor-marine",
+   "title": "Britoil to Acquire SEACOR Marine in $500M Deal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hc-directs-igp-coast-guard-missing-person",
+   "title": "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "galena-area-residence-fire",
+   "title": "Authorities: Galena-area fire damages residence, kills dog",
+   "us": true
   }
  ],
  "morning_sent": true,
