@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 18:24 Vilnius
+# News board — Tue 15 Dec 18:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **71** 🇺🇸 🟢 open field **IRS DoorDash veteran scam** — An IRS tax notice falsely claimed a veteran owed thousands for working for DoorDash despite never driving for them.
-  - Angle: IRS Claims Veteran Owes Thousands for DoorDash She Never Drove For · Show: interview and documents · Next: bank compensation reports
-  - 6 outlets · first report 29 h ago · YT best: WSB-TV 118K in 15.7h · [news](https://youtu.be/SZ_APxBo0G0)
+- **71** 🇺🇸 🟢 open field **IRS DoorDash veteran scam** — IRS claims a veteran owes thousands for working for DoorDash, but she says she never drove for them.
+  - Angle: IRS Claims Veteran Owes Thousands for DoorDash She Never Drove For · Show: IRS documents · Next: bank compensation reports
+  - 6 outlets · first report 29 h ago · YT best: WSB-TV 154K in 17.1h · [news](https://youtu.be/SZ_APxBo0G0)
 - **60** 🇺🇸 📹 **California doctor Medicare fraud extradition** — A California doctor who fled to Spain with a secret passport following a Medicare fraud plea was successfully extradited back to the United States.
   - Angle: California Doctor Who Fled to Spain After Medicare Fraud Plea Is Extradited to US · Show: mugshot and airport extradition photos · Next: federal court arraignment
   - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxONGZYeXVoVTZjNzZpd0l0cTFjcFl3TjVkNElnaDZEbzAwWWdRSUVmS1BIeGQ5OGo4RFhpakpZeFhWREhjclpWMWc0aXpnMWozR0hsMF8tOWdWSHYzTHUtY2RSZUZJZUZmeWNNTjNRTzYzSzdhWmN1dHlUSHQ3a3FjTEF1OTBVY1Z4X2VfbU9DRV9VWXZIbVI4TVVUaGdQSDZJR3Z4eFNWZURWaVVOUFJXSTNMRjRzQml2NUFmNA?oc=5)

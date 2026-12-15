@@ -1,5 +1,5 @@
 {
- "ai_calls": 300,
+ "ai_calls": 296,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Second Nakilat LNG carrier struck in Strait of Hormuz within a week"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UK court junks Mercuria’s lawsuit against Baltic Exchange"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack or hostile approach by an unknown craft off Yemen, directly connected to ongoing Red Sea conflict dynamics.",
+   "title": "Approach by unknown craft off Yemen sends bulk carrier crew into shelter"
+  },
+  {
+   "conf": 75,
+   "reason": "Discussion of geopolitical war deadlock in Iran impacting crude tanker rates and shipping markets.",
+   "title": "Iran war deadlock to keep crude tanker rates high in 2027, Mitsui OSK chief says"
   }
  ],
  "items": [
@@ -1916,6 +1931,13 @@
    "story": "stardream-cruises-vape-ban",
    "title": "StarDream Cruises prohibits vape smoking devices/e-cigarettes fleetwide",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "jfk-plane-collision",
+   "title": "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
+   "us": true
   }
  ],
  "morning_sent": true,
