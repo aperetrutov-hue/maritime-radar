@@ -1,5 +1,5 @@
 {
- "ai_calls": 170,
+ "ai_calls": 183,
  "alerts": [],
  "blocked": [
   {
@@ -1481,6 +1481,41 @@
    "story": "uss-abraham-lincoln-maintenance-arrival",
    "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "fishing-vessel-strikes-drifting-tanker",
+   "title": "Real Life Incident: Fishing Vessel Strikes Drifting Tanker After Bridge Computer Distraction",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tanker-drags-anchor-bunkering",
+   "title": "Real Life Incident: Loaded Tanker Drags Anchor During Bunkering Amid Strong Currents",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dingmans-bridge-viral-video",
+   "title": "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "imo-bravery-awards-honors",
+   "title": "Norwegian rescue diver receives posthumous IMO Bravery Award",
+   "us": false
   }
  ],
  "morning_sent": true,

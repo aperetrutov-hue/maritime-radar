@@ -7133,25 +7133,26 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T06:10:45+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-15T13:26:17+00:00",
+  "brk_score": 50,
   "eff": 45,
   "first_seen": "2026-12-15T06:10:45+00:00",
   "headlines": [
    "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
    "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal",
-   "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy"
+   "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy",
+   "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T10:35:08+00:00",
+  "last_seen": "2026-12-15T13:26:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVBZcDRlbE1uX3ByUHhUdElpYjhVR0lKNU9xbVpTQmJsb3RhR1BPcFdFNHRwbTJfY0dZX0Frc195eXg2aV9SdTkxOWdiczdad3dhdEZDcFluMklFWjdIT2RzeTFfSG1fd1VrNWZoZVhweUY2RW5Hc01nTS1MRU5yaFFjT3NYNEJiclphWUdqbC0xT2NuSGlnaQ?oc=5",
-   "published": "2026-12-15T06:00:00+00:00",
-   "title": "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
+   "published": "2026-12-15T13:08:11+00:00",
+   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew"
   },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVBZcDRlbE1uX3ByUHhUdElpYjhVR0lKNU9xbVpTQmJsb3RhR1BPcFdFNHRwbTJfY0dZX0Frc195eXg2aV9SdTkxOWdiczdad3dhdEZDcFluMklFWjdIT2RzeTFfSG1fd1VrNWZoZVhweUY2RW5Hc01nTS1MRU5yaFFjT3NYNEJiclphWUdqbC0xT2NuSGlnaQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
   "names": [],
-  "one_line": "A coal-carrying cargo ship sinks near the Sundarbans, and nine crew members are rescued.",
+  "one_line": "A coal-laden ship sank near the Sundarbans, and the navy rescued all nine crew members.",
   "recent": [
    {
     "published": "2026-12-15T06:00:00+00:00",
@@ -7162,15 +7163,21 @@
     "published": "2026-12-15T05:28:41+00:00",
     "source": "Hindusthan Samachar English",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T13:08:11+00:00",
+    "source": "Nature World News",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 50,
   "sources": [
    "The Climate Watch",
    "Hindusthan Samachar English",
-   "Dhaka Tribune"
+   "Dhaka Tribune",
+   "Nature World News"
   ],
-  "title": "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
+  "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
   "topic": "Coal cargo ship sinks",
   "us": false
  },
@@ -10323,6 +10330,39 @@
   "topic": "DHT acquires VLCC newbuildings",
   "us": true
  },
+ "dingmans-bridge-viral-video": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:26:17+00:00",
+  "headlines": [
+   "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGx0V19lT2dXUzluaHVzUGlnWDlRbDdEcGJ3U0xqN3VNbXlLUWMtYXpFS3lMN1hpck1rbjZ4bWtLWXVaXzVDcmViUnYtUUhPeDhFUFViSW55alRNaTc4NWUyUEhycms1WEZ2MmN4cW95WWJHYnhPZnZKdTlIUzMxWlcwNEY2REo4UnRta3o5TzRoR0FCSUVVUnVDWVJSUTFlengxdXZ1V19NREZKVlBVdnF1aDZpdEdBM1dOUV90RDA?oc=5",
+   "published": "2026-12-15T13:16:54+00:00",
+   "title": "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGx0V19lT2dXUzluaHVzUGlnWDlRbDdEcGJ3U0xqN3VNbXlLUWMtYXpFS3lMN1hpck1rbjZ4bWtLWXVaXzVDcmViUnYtUUhPeDhFUFViSW55alRNaTc4NWUyUEhycms1WEZ2MmN4cW95WWJHYnhPZnZKdTlIUzMxWlcwNEY2REo4UnRta3o5TzRoR0FCSUVVUnVDWVJSUTFlengxdXZ1V19NREZKVlBVdnF1aDZpdEdBM1dOUV90RDA?oc=5",
+  "names": [],
+  "one_line": "New Jersey's private Dingman's Bridge was highlighted in a viral video.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:16:54+00:00",
+    "source": "Shore News Network",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Shore News Network"
+  ],
+  "title": "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video",
+  "topic": "Dingman's Bridge viral video",
+  "us": true
+ },
  "disc-dispatch-death-ship": {
   "alerted": null,
   "big_sent": false,
@@ -12061,6 +12101,39 @@
   ],
   "title": "Fishing boat carrying 6 passengers sinks; Coast Guard rescues everyone on board",
   "topic": "Fishing boat sinks and rescue",
+  "us": false
+ },
+ "fishing-vessel-strikes-drifting-tanker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:26:17+00:00",
+  "headlines": [
+   "Real Life Incident: Fishing Vessel Strikes Drifting Tanker After Bridge Computer Distraction"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDNjLXpHYTlnMGJQUmhScE9hSWN0dFVPM2FRSERtbUlaYndnSGhLNUhSM1lRLWtmN2M4aU85MllfU2ppOThSR2ZZby1nRVVJaDJzbGpmOUlVYkVWY3czd1g4TG85a2FycjN5ck9Cel81QnFMcXg3a01rRTg2TjlTV2Qwa0pOT0NKRmhzLW05YmZ2ODlacFJOeG5ubW1HV0FMcnZrcGQ1TXppT0VRaGNXWUhMbm90RjFmb0UtalJ1aw?oc=5",
+   "published": "2026-12-15T12:36:57+00:00",
+   "title": "Real Life Incident: Fishing Vessel Strikes Drifting Tanker After Bridge Computer Distraction"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDNjLXpHYTlnMGJQUmhScE9hSWN0dFVPM2FRSERtbUlaYndnSGhLNUhSM1lRLWtmN2M4aU85MllfU2ppOThSR2ZZby1nRVVJaDJzbGpmOUlVYkVWY3czd1g4TG85a2FycjN5ck9Cel81QnFMcXg3a01rRTg2TjlTV2Qwa0pOT0NKRmhzLW05YmZ2ODlacFJOeG5ubW1HV0FMcnZrcGQ1TXppT0VRaGNXWUhMbm90RjFmb0UtalJ1aw?oc=5",
+  "names": [],
+  "one_line": "A fishing vessel struck a drifting tanker following a bridge computer distraction.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:36:57+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Real Life Incident: Fishing Vessel Strikes Drifting Tanker After Bridge Computer Distraction",
+  "topic": "Fishing vessel strikes drifting tanker",
   "us": false
  },
  "flagler-beach-plane-crash": {
@@ -16204,14 +16277,15 @@
   "headlines": [
    "Selfless acts of courage honoured at IMO Bravery Awards",
    "Norwegian Rescue Diver Honoured Posthumously with IMO Bravery Award",
-   "IMO Honours Rescue Diver and Maritime Crews for Exceptional Bravery at Sea"
+   "IMO Honours Rescue Diver and Maritime Crews for Exceptional Bravery at Sea",
+   "Norwegian rescue diver receives posthumous IMO Bravery Award"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T10:03:03+00:00",
+  "last_seen": "2026-12-15T13:26:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhaU9mOXNDRXZhQ0g4WnNLLTFaWlZRbHVsN0J4cTM0THZWeVFEbDJkcjdScl9oZVlKdDdj?oc=5",
-   "published": "2026-12-15T09:49:45+00:00",
-   "title": "IMO Honours Rescue Diver and Maritime Crews for Exceptional Bravery at Sea"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFFxTXJiUDFBaGM1NEt6OEE3VlFKOWU5bWVzdWFoMWlBMjhDZ0dKQnZ1TWFnTXplNWNOeHE1MVlWczhVYWR2NHU0bTdXM3RtTW92Vno0ektud0xkeUFuY0xISGNadlpqMXZCbWUzR0NhQndJeWwxcTItVFZ2a1RfQnJ4REtMSGw4QUFhRQ?oc=5",
+   "published": "2026-12-15T13:19:54+00:00",
+   "title": "Norwegian rescue diver receives posthumous IMO Bravery Award"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWkZqcnlmRnhjMTVuQUtlR0c5cU9KLVd2TUJVWXd0b3dmVll4Y2x1clg5M05jQ2RVMVhKcjBvZC1OMmpCZDhqTEtlNGw2ZFZQNHV4c1dnSkxpNGlFYmRfbHNuRldQblVVTVNLNnVwRUJYTE5WWkU4SnV6QWZ2ekxuVU45SjRiZ0Q5eWpEQXJlRFV1LVo4QnRCczlpT3l4Zw?oc=5",
   "names": [],
@@ -16231,13 +16305,19 @@
     "published": "2026-12-15T09:49:45+00:00",
     "source": "Howl.Link",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T13:19:54+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "India Shipping News",
    "Ships & Ports",
-   "Howl.Link"
+   "Howl.Link",
+   "safety4sea"
   ],
   "title": "Norwegian Rescue Diver Honoured Posthumously with IMO Bravery Award",
   "topic": "IMO Bravery Awards ceremony",
@@ -34485,6 +34565,39 @@
   ],
   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
   "topic": "Taiwan vaccine smuggling ring",
+  "us": false
+ },
+ "tanker-drags-anchor-bunkering": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:26:17+00:00",
+  "headlines": [
+   "Real Life Incident: Loaded Tanker Drags Anchor During Bunkering Amid Strong Currents"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:26:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNURUenc5Smo0YTByXzJMZk1TdG1KelAyWmNiNUFMLWNaQXc4cF9DQkVOeTM0WVQ1b1E1TE9PYnhxQ0h2X0M0Q3FBSWxkOVJxVVRBUVlFY1ZtaVVmcFNFM1M0TlVZLUJZTzVBNW9ubjc3ZU1kRTJnRlRBRXZObW9QMGhnYmRRQl9CM3dMOEY2YnRkTFZUQ3RBTHJfMGJiWXBId0JDNjFNSUZDeElCQUhvdHpNOGk?oc=5",
+   "published": "2026-12-15T12:38:51+00:00",
+   "title": "Real Life Incident: Loaded Tanker Drags Anchor During Bunkering Amid Strong Currents"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNURUenc5Smo0YTByXzJMZk1TdG1KelAyWmNiNUFMLWNaQXc4cF9DQkVOeTM0WVQ1b1E1TE9PYnhxQ0h2X0M0Q3FBSWxkOVJxVVRBUVlFY1ZtaVVmcFNFM1M0TlVZLUJZTzVBNW9ubjc3ZU1kRTJnRlRBRXZObW9QMGhnYmRRQl9CM3dMOEY2YnRkTFZUQ3RBTHJfMGJiWXBId0JDNjFNSUZDeElCQUhvdHpNOGk?oc=5",
+  "names": [],
+  "one_line": "A loaded tanker dragged its anchor during bunkering operations amid strong currents.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:38:51+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Real Life Incident: Loaded Tanker Drags Anchor During Bunkering Amid Strong Currents",
+  "topic": "Tanker drags anchor during bunkering",
   "us": false
  },
  "tanker-incident-destroys-shops-vehicles": {

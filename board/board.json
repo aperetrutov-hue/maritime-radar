@@ -1,34 +1,7 @@
 {
- "updated": "2026-12-15T12:57:09+00:00",
+ "updated": "2026-12-15T13:26:17+00:00",
  "niches": {
   "MONEY": [
-   {
-    "topic": "G20 summit Florida 2026",
-    "pot": 100,
-    "size": 10,
-    "us": 2,
-    "visual": 3,
-    "visual_what": "G20 summit footage",
-    "angle": "President Trump hosts global leaders at G20 summit in Florida",
-    "one_line": "President Trump hosts global leaders at the G20 summit at Mar-a-Lago in Florida amid international tensions.",
-    "next": "Summit closing statements",
-    "link": "https://youtu.be/pSEiVhvmKJE",
-    "title": "LIVE: Trump greets G20 leaders ahead of a banquet dinner",
-    "outlets": 9,
-    "first_report": "2026-12-14T12:18:09+00:00",
-    "sent_to_telegram": "2026-12-14T22:07:12+00:00",
-    "youtube_videos_found": 9,
-    "youtube_best": {
-     "channel": "Forbes Breaking News",
-     "title": "LIVE: President Trump Holds G20 Dinner For World Leaders At Mar-A-Lago",
-     "views": 100885,
-     "hours": 1.4,
-     "vid": "aeKlyX3kTKo"
-    },
-    "google_searches": 5000,
-    "open_field": false,
-    "key": "g20-summit-florida-2026"
-   },
    {
     "topic": "Federal charges accusing James Comey of leaking to media are dismissed",
     "pot": 55,
@@ -97,27 +70,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "princess-diana-revenge-dress-auction"
-   },
-   {
-    "topic": "LiveWire bankruptcy Chapter 11",
-    "pot": 52,
-    "size": 6,
-    "us": 2,
-    "visual": 2,
-    "visual_what": "electric motorcycle photos",
-    "angle": "Harley-Davidson's electric brand LiveWire files for US Chapter 11 bankruptcy",
-    "one_line": "Harley-Davidson's electric vehicle spinoff LiveWire filed for Chapter 11 bankruptcy while Brightspeed secured a $2.5 billion loan.",
-    "next": "asset auction hearing",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekVYTEQ4UFpJYmVlVDBLRlQ3YVJDb3g3MU1GelBkemdVY2dZNXB0LXpLSlowMzBXTXdJdEFCeTVhWkJHc3YtN1Z1SDM3SjVkNTdQNzVQVEpzYWUyM1FEWTkxbDd0QjBPbTRwVG1xR0diZ1FmN0VkRlA3MEF2S2lRUWtGWDBrNjlJenhtWmg2aVR0MTJrbmZBRnRaNDVjRTRFTGk2enJ1TnZLRmgx?oc=5",
-    "title": "Brightspeed Gets $2.5 Billion Bankruptcy Loan as It Files for Chapter 11",
-    "outlets": 13,
-    "first_report": "2026-12-13T13:24:31+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": null,
-    "google_searches": null,
-    "open_field": false,
-    "key": "livewire-files-bankruptcy"
    },
    {
     "topic": "2026 major auction sales review",
@@ -379,14 +331,14 @@
   ],
   "CELEB": [
    {
-    "topic": "Eamonn Holmes funeral",
+    "topic": "eamonn-holmes-funeral",
     "pot": 86,
     "size": 8,
     "us": 1,
     "visual": 3,
-    "visual_what": "funeral procession",
+    "visual_what": "funeral procession video",
     "angle": "Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin",
-    "one_line": "Mourners and family gather for the funeral of legendary British television broadcaster Eamonn Holmes.",
+    "one_line": "Mourners and family gathered for the funeral of TV legend Eamonn Holmes.",
     "next": "",
     "link": "https://youtu.be/jJtZrWX8Wwc",
     "title": "Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin",
@@ -1427,17 +1379,17 @@
     "key": "central-florida-storm-flooding"
    },
    {
-    "topic": "Florida severe weather tornadoes",
+    "topic": "florida-severe-weather-tornadoes",
     "pot": 94,
     "size": 8,
     "us": 2,
     "visual": 3,
-    "visual_what": "storm and tornado damage",
-    "angle": "Suspected Tornado Causes Severe Damage to Florida Homes",
-    "one_line": "Suspected tornadoes and severe storms caused property damage across parts of Florida.",
-    "next": "National Weather Service damage survey report",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05N1plWlF4cVVSYjUzV1ZvbmV2QmVodFVBM3NwMVFiTFlKSjBuYlpVZGtXdEVwMGJOWXpBQkFsNWxDUkxYYV9Zb3JfRExUWFJ3U0xOaWZiVHlxbi1oN1d6Zk5KUUhOQ0hQS1hja1d0eUwzVGZzTng2VnNRazg?oc=5",
-    "title": "Possible tornado causes damage in Skyline",
+    "visual_what": "radar and storm footage",
+    "angle": "FLORIDA HIT BY TORNADO STORMS NOW — Warnings From Big Bend to Orlando",
+    "one_line": "Severe storms and tornado warnings hit Florida from Big Bend to Orlando, threatening millions.",
+    "next": "Damage assessments and NWS storm survey",
+    "link": "https://youtu.be/VZGp2_M7d18",
+    "title": "FLORIDA HIT BY TORNADO STORMS NOW — Warnings From Big Bend to Orlando",
     "outlets": 3,
     "first_report": "2026-12-14T11:24:44+00:00",
     "sent_to_telegram": null,
@@ -1535,6 +1487,27 @@
     "key": "southern-california-windstorm"
    },
    {
+    "topic": "maine-severe-winds-power-outages",
+    "pot": 66,
+    "size": 7,
+    "us": 2,
+    "visual": 2,
+    "visual_what": "downed power lines footage",
+    "angle": "Thousands without power across Maine as strong winds and rain move through",
+    "one_line": "Tens of thousands lost power across Maine as strong winds and heavy rain swept through the state.",
+    "next": "Power restoration updates",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5",
+    "title": "Thousands without power across Maine as strong winds move through",
+    "outlets": 3,
+    "first_report": "2026-12-15T10:54:00+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": 0,
+    "youtube_best": null,
+    "google_searches": null,
+    "open_field": false,
+    "key": "maine-severe-winds-power-outages"
+   },
+   {
     "topic": "Ecuador El Nino emergency",
     "pot": 54,
     "size": 7,
@@ -1604,33 +1577,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "suv-flips-utah-neighborhood-crash"
-   },
-   {
-    "topic": "Marietta I-75 fiery multi-vehicle crash",
-    "pot": 78,
-    "size": 8,
-    "us": 2,
-    "visual": 3,
-    "visual_what": "fiery multi-vehicle crash scene",
-    "angle": "1 dead and several injured in fiery multi-vehicle weekend crash on I-75 in Marietta",
-    "one_line": "One person died and several others were injured in a fiery multi-vehicle weekend crash on I-75 in Marietta, Georgia.",
-    "next": "Police crash investigation report",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGYyUURTT2RTVzV1aVBKU25jR1hVM2UyUHV3R0Jad1ZNX21SczRjTWJYaVBoZXNzSng4clI0UU1sZjBXVzdWMDZ1Y0IwVC1VMGt5cXpYTzV2cHU0Y3ozc1FQeXdwai0zUzhpZTViTDVpSm5XLTNheTlQT2tuOGNBZi13SWVhcDhvZzBidE14MUZXRGtoWmp4RUVJbFdjUjdhSURZNEg1UTFfYTJtNjlScjdlazdIQ0QyZTNzd2Z0bk1CbUFTbFE4MWpnVHNUbDFacDBSTVlpdUo1djlVQV9nbFh2Zw?oc=5",
-    "title": "One dead, several injured in fiery I-75 crash in Marietta",
-    "outlets": 10,
-    "first_report": "2026-12-13T13:07:34+00:00",
-    "sent_to_telegram": "2026-12-14T22:07:12+00:00",
-    "youtube_videos_found": 3,
-    "youtube_best": {
-     "channel": "NBC Connecticut",
-     "title": "Fiery tractor-trailer crash involving state police cruiser closes I-84 in Union",
-     "views": 13011,
-     "hours": 20.6,
-     "vid": "MPI_Ew6xeT8"
-    },
-    "google_searches": null,
-    "open_field": true,
-    "key": "connecticut-i84-fiery-crash"
    },
    {
     "topic": "CHP shooting 10 Freeway Rosemead",
@@ -1708,15 +1654,15 @@
     "key": "ford-explorer-transit-recall"
    },
    {
-    "topic": "Lucid Mazda airbag recall NHTSA",
+    "topic": "lucid-airbag-recall",
     "pot": 55,
     "size": 6,
     "us": 2,
     "visual": 1,
-    "visual_what": "vehicle recall photos",
-    "angle": "Lucid and Mazda recall nearly 170,000 US vehicles over airbag defect risks",
-    "one_line": "Lucid recalled over 27,000 electric vehicles and Mazda recalled 142,000 US vehicles over airbag rupture risks.",
-    "next": "NHTSA recall campaign updates",
+    "visual_what": "vehicle recall notices",
+    "angle": "Lucid recalls nearly 28,000 electric vehicles over air bag issue, NHTSA says",
+    "one_line": "Lucid recalled nearly 28,000 electric vehicles over an airbag issue, according to the NHTSA.",
+    "next": "NHTSA recall completion report",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SYnlKdFlyd2UzeDZOa2daVUtMMHRLUHY2YnNUVE1TWGEyMmNNbmhGREstYnlIbFR2ZTk4VU9ILUw4dFpnbDZodG9COGRGS3lGbDFBb2tYYXplaFljcHZsajNtTHJHNkVyZmNkSjJKdzfSAXZBVV95cUxOalVjUVVfOHJYOWVfWk9ENVRHa3NSWng3VTYxNlZaRFZJeURVcW1BUXFsZDR0Q0tENFdJMHMzTFJ1WTI5a3dqUThtZjlZRm12b3djekUycGluLS1za3dIYW5vQ3otSVV5YUE0WVVTQnhrODdJSFp3?oc=5",
     "title": "Lucid recalls over 27,000 vehicles for air bag issue, NHTSA says",
     "outlets": 11,
@@ -2044,6 +1990,27 @@
     "key": "grand-island-train-collision"
    },
    {
+    "topic": "spain-madrid-seville-high-speed-rail-crash",
+    "pot": 57,
+    "size": 8,
+    "us": 0,
+    "visual": 2,
+    "visual_what": "railway repair aerials",
+    "angle": "Spain to reopen Madrid-Seville high-speed rail line weeks after deadly crash that killed 69",
+    "one_line": "Spain is set to reopen the Madrid-Seville high-speed rail line following the fatal train crash that killed 69 people.",
+    "next": "Line reopening ceremony",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeUpHR0VVR1pCd1JkR19iLXJuTFgwSE9hLTlNUlIzclpVQlAtYy10MUVSSlBiUmxibXlzNE4tcE5uZFpsUUNTY2xHM0FXS3gtdUxzbTFCcWo4a211ZlNxOFQwQkY2QzhfaW1DSlpmZkJoanEtalhzRmlKQkxCLTVDREFFcmNBaWRoTk9LSVkzNGktamZOWGxEYzk2U2lDS3Vqdm5mSlBYVU1yNjJ4V3FSaE9UQkNfWnRNWlpmcG84d0NTekNXMF9JcXpzdEo4dw?oc=5",
+    "title": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
+    "outlets": 4,
+    "first_report": "2026-12-15T10:22:59+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": null,
+    "youtube_best": null,
+    "google_searches": null,
+    "open_field": false,
+    "key": "spain-madrid-seville-high-speed-rail-crash"
+   },
+   {
     "topic": "Santa Barbara Amtrak train and bicyclist collision",
     "pot": 56,
     "size": 6,
@@ -2086,6 +2053,35 @@
     "key": "salem-train-vehicle-collision"
    }
   ],
+  "OTHER": [
+   {
+    "topic": "g20-summit-florida-2026",
+    "pot": 100,
+    "size": 10,
+    "us": 2,
+    "visual": 3,
+    "visual_what": "summit banquet footage",
+    "angle": "Trump is showcasing the global system he destroyed at the G20",
+    "one_line": "President Trump hosted global leaders at the G20 summit and banquet dinner in Mar-a-Lago, Florida.",
+    "next": "G20 closing statements",
+    "link": "https://www.cnn.com/2026/12/15/politics/g20-trump-world-leaders-america-first",
+    "title": "Trump is showcasing the global system he destroyed at the G20",
+    "outlets": 10,
+    "first_report": "2026-12-14T12:18:09+00:00",
+    "sent_to_telegram": "2026-12-14T22:07:12+00:00",
+    "youtube_videos_found": 9,
+    "youtube_best": {
+     "channel": "Forbes Breaking News",
+     "title": "LIVE: President Trump Holds G20 Dinner For World Leaders At Mar-A-Lago",
+     "views": 100885,
+     "hours": 1.4,
+     "vid": "aeKlyX3kTKo"
+    },
+    "google_searches": 5000,
+    "open_field": false,
+    "key": "g20-summit-florida-2026"
+   }
+  ],
   "MYSTERY": [
    {
     "topic": "Oklahoma woman tased traffic stop citation thrown out",
@@ -2116,33 +2112,6 @@
    }
   ],
   "SPACE": [
-   {
-    "topic": "SpaceX USSF-321 Falcon 9 launch",
-    "pot": 88,
-    "size": 8,
-    "us": 2,
-    "visual": 3,
-    "visual_what": "rocket launch video",
-    "angle": "SpaceX Falcon 9 Launches Classified USSF-321 Mission",
-    "one_line": "SpaceX successfully launched a Falcon 9 rocket carrying the classified USSF-321 mission for the United States Space Force.",
-    "next": "Next military satellite launch",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
-    "title": "USSF-491 Mission",
-    "outlets": 35,
-    "first_report": "2026-12-13T12:59:40+00:00",
-    "sent_to_telegram": "2026-12-14T16:18:51+00:00",
-    "youtube_videos_found": 10,
-    "youtube_best": {
-     "channel": "NBC News",
-     "title": "NBC Nightly News Full Episode - Dec. 13",
-     "views": 532184,
-     "hours": 11.2,
-     "vid": "pnMFFvxrxmI"
-    },
-    "google_searches": null,
-    "open_field": false,
-    "key": "spacex-ussf-321-launch"
-   },
    {
     "topic": "SpaceX Starship Flight 16 Florida launch",
     "pot": 78,

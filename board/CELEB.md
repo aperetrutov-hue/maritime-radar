@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 14:57 Vilnius
+# News board — Tue 15 Dec 15:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **86** 🎥 **Eamonn Holmes funeral** — Mourners and family gather for the funeral of legendary British television broadcaster Eamonn Holmes.
-  - Angle: Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin · Show: funeral procession
-  - 0 outlets · first report 22 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **86** 🎥 **eamonn-holmes-funeral** — Mourners and family gathered for the funeral of TV legend Eamonn Holmes.
+  - Angle: Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin · Show: funeral procession video
+  - 0 outlets · first report 23 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **80** 🇺🇸 📹 📨 sent **Lee Majors death at 87** — Iconic television actor Lee Majors, famous for 'The Six Million Dollar Man', has died at the age of 87.
   - Angle: Lee Majors, Star of 'The Six Million Dollar Man', Dies at 87 · Show: archival photos · Next: Memorial service announcements
   - 135 outlets · first report 47 h ago · YT best: Entertainment Tonight 204K in 24.1h · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFRtR2ZNMGRHMC13Q1BWU25YR19DbFBhQ0hfVk00SFVSMUVlUU9SbC0tUEZ4TXBuYlNpVEl6LUlPUGRGZjdpZWpaaDFCUXM2ZHhHZVFYYXZNeldXaFJrcHFVYVh6Nngzbnh0MFNsazRWMGxwWmFNOFd5OWdXTG9iYXNaaUlWNkRvdHJReA?oc=5)
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 22 outlets · first report 44 h ago · YT best: YT Daddy Pacino  92K in 27.8h · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE14VV9xN0NxTFZTZzRoTnZwcVRZVzh4dlBRRmtFMHZaNDhDaU9VT3BieDVDRHRDM2VpQ2ZLMTlFLU56dE9IY3R3VDhVbUxGYWNRTWVHbkZtUFNVeGNnOGdWVkFyckhJZFJmWS05UmRxVVl4d29FRldodU1zYw?oc=5)
 - **55** 🇺🇸 **Jamey Johnson tour cancellation** — Country music star Jamey Johnson cancels the remainder of his 2026 tour dates due to a family emergency.
   - Angle: Jamey Johnson cancels final tour dates due to family emergency · Show: artist photos · Next: Health update from management
-  - 3 outlets · first report 22 h ago · [news](https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html)
+  - 3 outlets · first report 23 h ago · [news](https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html)
 - **55** 🇺🇸 **Nathan Leftenant death Cameo** — Nathan Leftenant, co-founder and original member of the legendary funk band Cameo, passed away at the age of 73.
   - Angle: Nathan Leftenant, Co-Founder of Legendary Funk Group Cameo, Dies at 73 · Show: archival photos
   - 3 outlets · first report 1 h ago · [news](https://www.usatoday.com/story/entertainment/music/2026/12/14/nathan-leftenant-dead-cameo-member/93235997007/)
@@ -35,4 +35,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnRtd2hOb01rdllCTmsyNFhFb0xoYmpoQlg2NGVMY1lVWE4zN1ZzLUdfRDdQbU9PV1RHZFRHR0VBNDZNYTZ3bWRPeWRONnRHZ2ZrZlB5ZHFvcmF0U3g3dVpCZ1Q3VGh6ZVdqRjlNcnlxajYzMVE1VkJMcTNMalB6eFlyLXRLRlZ3eFE?oc=5)
 - **49** 🇺🇸 **The Price Is Right live special** — The Price Is Right aired a live holiday special, drawing significant search interest across the US.
   - Angle: 'The Price Is Right' is airing a live holiday special · Show: show photos and clips
-  - 3 outlets · first report 23 h ago · [news](https://www.wusa9.com/article/news/nation-world/the-price-is-right-drew-carey-20-years-holiday-special/507-289025a7-3a12-4556-aa7a-47c5ccdfda26)
+  - 3 outlets · first report 24 h ago · [news](https://www.wusa9.com/article/news/nation-world/the-price-is-right-drew-carey-20-years-holiday-special/507-289025a7-3a12-4556-aa7a-47c5ccdfda26)
