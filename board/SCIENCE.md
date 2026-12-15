@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 07:51 Vilnius
+# News board — Tue 15 Dec 08:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmJzQU9RX0kzV2cyb252N0dYdWNFY3U2UTRXbmpxdHJTbThQOWYyZGN6T0x0cDB0VUV0aGpUQmF0OGdvTG02cmE5M3cyLWdiQjNVLVFCaEJqVmx2T1k2ckxrYnZOcmN4Z2ltcXFROXhjQkN6N1hwR3VDWUh1eHo4bV9NbFBuNVVfUUJwajhrVm40M2hpZDRsQ0w2YjVYeWdn?oc=5)
 - **41** **Ancient toothed whale fossil discovery** — Ancient toothed whale fossils add a new branch to the evolutionary tree of dolphins.
   - Angle: Ancient Toothed Whale Fossils Rewrite Dolphin Evolutionary History · Show: ancient fossil photos · Next: Scientific paper publication
-  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTG5aUDlTMGZQZktxam9IWktlTWJsbFozU0Z0OVJqdDRreExzZmNQVFozWE1GZklISjlwb3EwZnRRUDdVS0NLc3FxNVFUZGIzbFJjd3MzNUoyUGI3SmY4cFA1clhfMFk2VXBCT2E1NE1BbTZOaUJPN3FJLWs4OTBMcFhxLWhGOHJoU21taXQyLVdvdnU0Nko3Y2RSY044RWs0ZUMxOTJ5ZWRYWmw5eEhnMThwV201TzhrTHVtNTdSc3RNSXhiVnpaLXFWblhDUVNmdmtILU1DMEUxUQ?oc=5)
+  - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTG5aUDlTMGZQZktxam9IWktlTWJsbFozU0Z0OVJqdDRreExzZmNQVFozWE1GZklISjlwb3EwZnRRUDdVS0NLc3FxNVFUZGIzbFJjd3MzNUoyUGI3SmY4cFA1clhfMFk2VXBCT2E1NE1BbTZOaUJPN3FJLWs4OTBMcFhxLWhGOHJoU21taXQyLVdvdnU0Nko3Y2RSY044RWs0ZUMxOTJ5ZWRYWmw5eEhnMThwV201TzhrTHVtNTdSc3RNSXhiVnpaLXFWblhDUVNmdmtILU1DMEUxUQ?oc=5)

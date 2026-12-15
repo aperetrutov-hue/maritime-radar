@@ -295,38 +295,6 @@
   "topic": "Truck brake failure crash",
   "us": false
  },
- "adirondac-fire-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -5,
-  "first_seen": "2026-12-07T13:34:17+00:00",
-  "headlines": [
-   "NTSB Finds Electrical Source Likely Caused Adirondac Fire",
-   "NTSB finds Adirondac tour boat fire ‘likely electrical’",
-   "NTSB investigation finds that Adirondac Steamboat fire was \"Likely electrical\""
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:14:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDdFZ1FOanNjRjZGQjJHS3MwNGhNOVZZdVg3ek1xb0NRVFp3SVBLWTJHREI3Mmp5Z3lGejhoZTJWTm9rZmQ5UnBvbHZVQnpkRi1EXzQtWklvR1h4YXNZdUpoZGtXZTcxNHFZS2VTQl84NmNWbHhsdFNSd2lfbm5CRUJwTmpYOVE?oc=5",
-   "published": "2026-12-07T13:22:00+00:00",
-   "title": "NTSB Finds Electrical Source Likely Caused Adirondac Fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOektxVkd1QVdlU283YmtCUEJzVzVKZDJwWTVDR1J5cVJZOXFWb2hTd3g5NnVRN3Z3dWtNTFp5NHBZR0lCelY0eG9QWFJLcGJHbk45VDFKd19FMkt3SkRWdGRHTF9vNnA4cnk5RFNzb1pNQ2Jsa0JmZTdEeFpENGdPMzgySENlMTI4c091N2Y4cTlNMUI1eDN2NA?oc=5",
-  "names": [],
-  "one_line": "An NTSB investigation concluded that the Adirondac Steamboat fire was likely electrical.",
-  "recent": [],
-  "score": 50,
-  "sources": [
-   "Wisevoter",
-   "NEWS10 ABC",
-   "Yahoo"
-  ],
-  "title": "NTSB investigation finds that Adirondac Steamboat fire was \"Likely electrical\"",
-  "topic": "Adirondac fire electrical source",
-  "us": true
- },
  "adriatic-timber-structure-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -6576,6 +6544,39 @@
   ],
   "title": "China builds massive 65,000-ton semi-submersible ship",
   "topic": "China semi-submersible ship",
+  "us": false
+ },
+ "china-offshore-solar-project": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:20:25+00:00",
+  "headlines": [
+   "New offshore solar demonstration project connected to grid at China's Huaneng Lingao wind farm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:20:25+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/renewables/other-renewables/hainan-offshore-solar-grid-connection",
+   "published": "2026-12-15T06:05:17+00:00",
+   "title": "New offshore solar demonstration project connected to grid at China's Huaneng Lingao wind farm"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/renewables/other-renewables/hainan-offshore-solar-grid-connection",
+  "names": [],
+  "one_line": "A new offshore solar power demonstration project has been connected to the grid at an offshore wind farm in China.",
+  "recent": [
+   {
+    "published": "2026-12-15T06:05:17+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "New offshore solar demonstration project connected to grid at China's Huaneng Lingao wind farm",
+  "topic": "Offshore solar demonstration project",
   "us": false
  },
  "china-semi-submersible-salvage-ship": {
@@ -20436,6 +20437,39 @@
   "topic": "Manchester airport plane near wing strike",
   "us": true
  },
+ "manly-surfer-irb-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:20:25+00:00",
+  "headlines": [
+   "Talented teenage surfer narrowly avoids death after collision with Surf Lifesaving IRB at Manly"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:20:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHkxR244TEFhSUdEbTFIWmhqdlpzTGVRTmJQb0xTR3l1U0dMS2ZIWXlGU3d3RjZtWjBlYzdFcVYtUklNT3dKWkxVZVVBSnhfZ1ViakVyMzVEYUx4WWxILUdZRFNoUkRudG1VemwwWGtrbHhhNGVPMy0yNldCem5IYVFHMThxOXZ5eUdWLW0zNnVSTWRBZUNjUXZSZWpvNTZ6c3dVMy1VUFA2NDIwVDdUcG50N29oOGNkNEJZM1M3b3VablJl?oc=5",
+   "published": "2026-12-15T00:08:51+00:00",
+   "title": "Talented teenage surfer narrowly avoids death after collision with Surf Lifesaving IRB at Manly"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHkxR244TEFhSUdEbTFIWmhqdlpzTGVRTmJQb0xTR3l1U0dMS2ZIWXlGU3d3RjZtWjBlYzdFcVYtUklNT3dKWkxVZVVBSnhfZ1ViakVyMzVEYUx4WWxILUdZRFNoUkRudG1VemwwWGtrbHhhNGVPMy0yNldCem5IYVFHMThxOXZ5eUdWLW0zNnVSTWRBZUNjUXZSZWpvNTZ6c3dVMy1VUFA2NDIwVDdUcG50N29oOGNkNEJZM1M3b3VablJl?oc=5",
+  "names": [],
+  "one_line": "A teenage surfer narrowly escaped serious injury after colliding with a rescue boat at Manly beach.",
+  "recent": [
+   {
+    "published": "2026-12-15T00:08:51+00:00",
+    "source": "BeachGrit.com",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "BeachGrit.com"
+  ],
+  "title": "Talented teenage surfer narrowly avoids death after collision with Surf Lifesaving IRB at Manly",
+  "topic": "Surfer collision with rescue boat",
+  "us": false
+ },
  "maple-leafs-unrecoverable-move": {
   "alerted": null,
   "big_sent": false,
@@ -21110,6 +21144,41 @@
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
+  "us": false
+ },
+ "mb-angasil-safety-certificate-suspension": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:20:25+00:00",
+  "headlines": [
+   "MARINA suspends MB Angasil safety certificate after propulsion failure off Sagay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:20:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFM3lsT3N1SkNvZHAxcWFzSVlKQUo5UldKM2ZQM0JwdkUyLUhHcE9ON0s1Ti1rMmVhN0FlSXdJdEs2Q3RNa1FVRndsWHFVdW5SRTVpbnJPQ0lGb2k1TFIyZi1JcmdGNkx6SGtSejdwM0dnQkpLc2ZId0c3d2VCdzQ?oc=5",
+   "published": "2026-12-15T03:38:31+00:00",
+   "title": "MARINA suspends MB Angasil safety certificate after propulsion failure off Sagay"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFM3lsT3N1SkNvZHAxcWFzSVlKQUo5UldKM2ZQM0JwdkUyLUhHcE9ON0s1Ti1rMmVhN0FlSXdJdEs2Q3RNa1FVRndsWHFVdW5SRTVpbnJPQ0lGb2k1TFIyZi1JcmdGNkx6SGtSejdwM0dnQkpLc2ZId0c3d2VCdzQ?oc=5",
+  "names": [
+   "MB Angasil"
+  ],
+  "one_line": "The maritime authority suspended the safety certificate of MB Angasil following a propulsion failure off Sagay.",
+  "recent": [
+   {
+    "published": "2026-12-15T03:38:31+00:00",
+    "source": "astig.ph",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "astig.ph"
+  ],
+  "title": "MARINA suspends MB Angasil safety certificate after propulsion failure off Sagay",
+  "topic": "Propulsion failure suspension",
   "us": false
  },
  "mbuya-nehanda-ferry-disaster-inquiry": {
@@ -22025,20 +22094,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "American Heritage cruise ship to be removed from Mississippi River in sections, completed by mid-February",
-   "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash",
    "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash",
    "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship",
    "Tanker Owner Seeks $24.5 Million Liability Cap Over American Heritage Capsizing",
-   "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision"
+   "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
+   "New Orleans EMS honored for heroism after tanker crash",
+   "New Orleans EMS honors first responders to November tanker-riverboat crash"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-14T16:28:28+00:00",
+  "last_seen": "2026-12-15T06:20:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3BtVkJMYzVnRXRuaDVzbXgwejNqMHJZZW0yZDhzdndUZTRFSVh5ZGlEMmN1cTNKVzN6RmNSTjU0R0tpTzJfbmdlME5lbHFKQ3hqUVU1Z051dTdxRUtfSThjTTdKNFlOZVVVVzBwZXFtUW1IUDRmY2RGTlVYYXpYQnJiZHU1YkprY3c?oc=5",
-   "published": "2026-12-14T16:21:00+00:00",
-   "title": "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlhlODhHWjJ6NTV6R2k1Q0FabHRwelpjLUtQbTNMcDJyRUk0RVgtS1dsMy1MelZBdXd1dUNPRWI3RlUzbV9UMldHLVpWNmI1UkxQX3hPS3JIVVluZHU4bllyemxOZWJkZngxaXQtMGd0YkNPcHZOajIwUk9sbXhoM0ZLQ05aYUk2V3BXel9WakFHVVAzX2NkVjdmZHpGbEgxbDkyeWFTMGc?oc=5",
+   "published": "2026-12-15T00:42:41+00:00",
+   "title": "New Orleans EMS honored for heroism after tanker crash"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22049,8 +22118,13 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-14T16:21:00+00:00",
-    "source": "WDSU",
+    "published": "2026-12-15T00:42:41+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-14T22:00:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -31998,93 +32072,6 @@
   "topic": "Shipboard firefighting systems",
   "us": false
  },
- "shipwreck-windfall-cubans": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T06:14:46+00:00",
-  "brk_score": 65,
-  "eff": 10,
-  "first_seen": "2026-12-02T23:28:50+00:00",
-  "headlines": [
-   "Cubans in Artemisa are hoping for worsening weather to recover more goods from the shipwrecked vessel",
-   "Cubans flock to beach strewn with cargo after fatal container ship sinking",
-   "Shipwreck off Cuba sparks ‘treasure’ hunt",
-   "Cubans in Artemisa hope the weather worsens to recover more goods from the shipwrecked vessel",
-   "Dominican Republic on Alert as Cuban Ship Drifts Toward Tourist Beach",
-   "Containers wash ashore after sinking of vessel off Cuba"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:14:46+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/containers-wash-ashore-after-sinking-of-vessel-off-cuba/",
-   "published": "2026-12-08T06:08:06+00:00",
-   "title": "Containers wash ashore after sinking of vessel off Cuba"
-  },
-  "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
-  "names": [
-   "Halima"
-  ],
-  "one_line": "Thousands of Cubans flocked to a beach west of Havana after goods from a shipwreck washed ashore.",
-  "recent": [
-   {
-    "published": "2026-12-08T06:05:58+00:00",
-    "source": "CubaHeadlines",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T06:08:06+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "France 24",
-   "Yahoo News Canada",
-   "Newsday",
-   "KTVN",
-   "WKMG",
-   "WHQR",
-   "Latest news from Azerbaijan",
-   "Peradaban.id",
-   "Yahoo News New Zealand",
-   "RTE.ie",
-   "Dosya Haber",
-   "Latin Times",
-   "CBS News",
-   "The Independent",
-   "upi",
-   "The Maritime Executive",
-   "Star Beacon",
-   "dailyadvance.com",
-   "CiberCuba",
-   "SuaraGarut.ID",
-   "Fakti.bg",
-   "bsinews.id",
-   "CubaHeadlines",
-   "Daily Beirut",
-   "WTVB",
-   "WHTC",
-   "vijesti.me",
-   "The Guardian",
-   "Baird Maritime",
-   "Nacionale",
-   "MLQ.ai",
-   "PJ Media",
-   "UrduPoint",
-   "Gulf Daily News (Bahrain)",
-   "gCaptain",
-   "The Weather Channel",
-   "www.suaralandak.co.id",
-   "TradeWinds News",
-   "PressReader",
-   "Insurance Marine News"
-  ],
-  "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
-  "topic": "Shipwreck provides windfall in Cuba",
-  "us": true
- },
  "shivajinagar-court-attack": {
   "alerted": null,
   "big_sent": false,
@@ -39070,42 +39057,6 @@
   ],
   "title": "Pedestrian struck by two vehicles in Waterford seriously injured",
   "topic": "Waterford pedestrian crash",
-  "us": true
- },
- "waymo-cars-miami-dade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T06:14:46+00:00",
-  "brk_score": 10,
-  "eff": -45,
-  "first_seen": "2026-12-08T06:14:46+00:00",
-  "headlines": [
-   "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T06:14:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0Jvb1VVbHBEcnlzY0llWmhEa2Z1djMtUHlkQUM4QVE4Smw0cDc4c0Vnd3QydEdvQS1tMnQzMl9OSWUxQWRia0xVcHpzZ2ZYcEV6T3BSbE02SHM5Vm1vWkRkN21BZml3LVRUeERZM0tuWjNadnBGVHYwd24yTElaeE1RMmZxcVlHYU02dGtXRVRDb1o1N1JFeHFVTGY2UjVlNFNZWnFhSWZ1UDVGZldLb1JUdF8yRTBVajhuR2gyLXYxVDR1VkptdmJKWQ?oc=5",
-   "published": "2026-12-07T23:52:00+00:00",
-   "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0Jvb1VVbHBEcnlzY0llWmhEa2Z1djMtUHlkQUM4QVE4Smw0cDc4c0Vnd3QydEdvQS1tMnQzMl9OSWUxQWRia0xVcHpzZ2ZYcEV6T3BSbE02SHM5Vm1vWkRkN21BZml3LVRUeERZM0tuWjNadnBGVHYwd24yTElaeE1RMmZxcVlHYU02dGtXRVRDb1o1N1JFeHFVTGY2UjVlNFNZWnFhSWZ1UDVGZldLb1JUdF8yRTBVajhuR2gyLXYxVDR1VkptdmJKWQ?oc=5",
-  "names": [],
-  "one_line": "Waymo is investigating after dozens of driverless cars lined up on a Miami-Dade street.",
-  "recent": [
-   {
-    "published": "2026-12-07T23:52:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street",
-  "topic": "Waymo autonomous cars lineup",
   "us": true
  },
  "weather-forecast-rain-wind": {

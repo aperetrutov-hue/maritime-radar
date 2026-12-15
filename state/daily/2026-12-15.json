@@ -1,5 +1,5 @@
 {
- "ai_calls": 79,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -734,6 +734,41 @@
    "story": "pipe-freezing-temperature",
    "title": "What temperature do pipes freeze? The number to watch for",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mb-angasil-safety-certificate-suspension",
+   "title": "MARINA suspends MB Angasil safety certificate after propulsion failure off Sagay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans EMS honored for heroism after tanker crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "New Orleans EMS honors first responders to November tanker-riverboat crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "manly-surfer-irb-collision",
+   "title": "Talented teenage surfer narrowly avoids death after collision with Surf Lifesaving IRB at Manly",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-offshore-solar-project",
+   "title": "New offshore solar demonstration project connected to grid at China's Huaneng Lingao wind farm",
+   "us": false
   }
  ],
  "morning_sent": false,
