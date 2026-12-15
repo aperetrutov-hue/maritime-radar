@@ -1,5 +1,5 @@
 {
- "ai_calls": 163,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -1252,6 +1252,48 @@
    "story": "cheetah-marine-ceases-trading",
    "title": "British boatbuilder Cheetah Marine ceases trading with 25 jobs lost",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "maritime-salvage-doctrine-growth",
+   "title": "The Salvage Doctrine: How method turns crisis into entrepreneurial growth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "madrid-alan-settlement-archaeology",
+   "title": "Sunken huts and chamber tombs near Madrid may reveal a rare Alan settlement from 409 CE",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Visiting the family whose fishing boat sank, causing 16 crew members to fall into the sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "bristol-route-72-crash",
+   "title": "Route 72 in Bristol closed in both directions following crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sandbanks-chain-ferry-delay",
+   "title": "Chain ferry return delayed again after critical repairs found",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pipe-freezing-temperature",
+   "title": "AM Freezing with Slick Spots, Patchy Dense Fog",
+   "us": true
   }
  ],
  "morning_sent": true,
