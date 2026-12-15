@@ -1,5 +1,5 @@
 {
- "ai_calls": 265,
+ "ai_calls": 273,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,11 @@
    "conf": 90,
    "reason": "yemeni armed conflict maritime incident",
    "title": "Bulk carrier approached by small craft off Yemen, crew shelters, UKMTO says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Second Nakilat LNG carrier struck in Strait of Hormuz within a week"
   }
  ],
  "items": [
@@ -1861,6 +1866,55 @@
    "score": 0,
    "story": "aganan-flyover-opening",
    "title": "𝗔𝗚𝗔𝗡𝗔𝗡 𝗙𝗟𝗬𝗢𝗩𝗘𝗥’𝗦 𝗦𝗢𝗨𝗧𝗛𝗕𝗢𝗨𝗡𝗗 𝗟𝗔𝗡𝗘 𝗧𝗢 𝗢𝗣𝗘𝗡 𝗗𝗘𝗖. 𝟭𝟲\n\nThe southbound lane of the Aganan Flyover will be opened to traffic on Wednesday, December 16, after 7 years since it started construction in 2019, the DPWH-6 confirmed.\n\nDPWH Secretary Giovanni Lopez will inspect and lead the partial opening tomorrow. | Rjay Zuriaga Castor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-liberty-brooklyn-homeport-2028",
+   "title": "Carnival to sail its first year-round cruises from Brooklyn",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lone-fisherman-survives-boat-flip",
+   "title": "Missing fisherman saved lone survivor and called 911 after wave flipped boat, family says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "yacht-sama-custom-superyacht",
+   "title": "Yacht Sama Shows Just How Custom a Semi-Custom Superyacht Can Be",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mv-daisy-containers-lost-lamu",
+   "title": "Containers lost overboard as MV Daisy lists off Port of Lamu",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "akhtopol-beach-cleanup-volunteers",
+   "title": "Volunteers to clean Akhtopol beach and raise white flags on 27 December",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "scenic-eclipse-technical-issues-brazil",
+   "title": "Scenic Eclipse’s Next Sailing to be Impacted by Technical Issues",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "stardream-cruises-vape-ban",
+   "title": "StarDream Cruises prohibits vape smoking devices/e-cigarettes fleetwide",
    "us": false
   }
  ],
