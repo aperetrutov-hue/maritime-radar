@@ -734,6 +734,7 @@ def world_fetch(all_q=False):
     fast = set(W.get("fast_niches") or [])  # our channels' searches run every run; the rest a part per run (2026-12-15)
     srcs += [(niche.removeprefix("R_"), None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq)
              if all_q or niche.removeprefix("R_") in fast or n % parts == half]
+    srcs += [(niche, name, url) for niche, feeds in (W.get("niche_feeds") or {}).items() for name, url in feeds.items()]
     by_id, g_blocked, slowed = {}, False, False
     for niche, name, url in srcs:
         if g_blocked and "news.google" in url: continue
@@ -752,7 +753,7 @@ def world_fetch(all_q=False):
         if "news.google" in url: time.sleep(3.0 if slowed else 1.5)
         for en in f.entries:
             title = (en.get("title") or "").strip()
-            src = name if name in ("USGS",) else (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
+            src = name if name and "news.google" not in url else (en.get("source") or {}).get("title") or title.rsplit(" - ", 1)[-1]
             if src in JUNK: continue  # content farms that copy real news: they made a minor story look big
             if src and title.endswith(" - " + src): title = title[: -len(src) - 3]
             t = en.get("published_parsed") or en.get("updated_parsed")
@@ -765,9 +766,42 @@ def world_fetch(all_q=False):
             if src and src not in it["outlets"]: it["outlets"].append(src)
             if niche and niche not in it["niches"]: it["niches"].append(niche)
             if iso(pub) < it["published"]: it["published"] = iso(pub)
+    for it in bsky_items():
+        if it["id"] in by_id: by_id[it["id"]]["outlets"] += [o for o in it["outlets"] if o not in by_id[it["id"]]["outlets"]]
+        else: by_id[it["id"]] = it
     print(f"world: {len(by_id)} headlines" + (" (Google slowed us down)" if g_blocked else ""))
     if not g_blocked: save("world_half.json", {"n": half + 1})  # a blocked part is asked again next run
     return list(by_id.values())
+
+def bsky_items():
+    """Bluesky search (free, no login) for our niches: local TV and newsrooms post links there hours before Google
+    News has them (2026-12-15: Flagler Beach plane on Bluesky 13.7 h earlier). Only posts that carry a link card count:
+    the card's headline is the item, the poster's handle is the outlet."""
+    out = {}
+    for niche, qs in (W.get("bsky_queries") or {}).items():
+        for q in qs:
+            try:
+                r = requests.get("https://api.bsky.app/xrpc/app.bsky.feed.searchPosts", headers=UA, timeout=20,
+                                 params={"q": q, "sort": "latest", "limit": 50, "since": iso(NOW - timedelta(hours=12))})
+                if r.status_code != 200:
+                    print("bsky fail", r.status_code, q[:40]); return list(out.values())  # blocked: stop, Google still runs
+                posts = r.json().get("posts", [])
+            except Exception as ex:
+                print("bsky fail", q[:40], ex); continue
+            for p in posts:
+                ext = ((p.get("embed") or {}).get("external") or {})
+                title, link = (ext.get("title") or "").strip(), ext.get("uri")
+                if not title or not link or "bsky" in link: continue
+                try: pub = min(parse((p.get("record") or {}).get("createdAt", "").replace("Z", "+00:00")), NOW)
+                except ValueError: pub = NOW
+                i = hid(title)
+                it = out.setdefault(i, {"id": i, "title": title[:200], "link": link, "published": iso(pub),
+                                        "outlets": [], "niches": [niche], "auth": False})
+                who = (p.get("author") or {}).get("handle")
+                if who and who not in it["outlets"]: it["outlets"].append(who)
+                if iso(pub) < it["published"]: it["published"] = iso(pub)
+            time.sleep(1)
+    return list(out.values())
 
 # common incident words: they describe many events at once, so they never link two headlines on their own
 WLINKSTOP = set("""crash crashe crashed fire fires blast explosion storm storms flood flooding flood snow wind winds
@@ -1014,10 +1048,13 @@ def run_world(send=True, force=False):
     stories = load("world_stories.json", {})
     sent_keys = {k_ for k_, s in stories.items() if s.get("sent")}
     # what goes to the AI: the biggest groups, authoritative quake reports, nothing war-worded, nothing already sent
-    pick = [c for c in clusters if (c["n"] >= 3 or c["auth"]) and not CONFLICT.search(" ".join(c["headlines"]))]
+    fast = set(W.get("fast_niches") or [])
+    ours = lambda c: bool(fast & set(c.get("niches") or []))
+    # our niches go to the AI from 2 outlets, the rest from 3 (2026-12-15: our events were first seen 8-22 h late)
+    pick = [c for c in clusters if (c["n"] >= (2 if ours(c) else 3) or c["auth"]) and not CONFLICT.search(" ".join(c["headlines"]))]
     auth = sorted([c for c in pick if c["auth"]], key=lambda c: (c["niches"] != ["YOUTUBE"], c["niches"] != ["TRENDS"]))
     def fresh_rank(c):  # outlets, with a lift for groups whose first report is under 6 h old (breaking now)
-        return c["n"] + (8 if NOW - parse(c["first"]) < timedelta(hours=6) else 0)
+        return c["n"] + (8 if NOW - parse(c["first"]) < timedelta(hours=6) else 0) + (20 if ours(c) else 0)
     rest = sorted([c for c in pick if not c["auth"]], key=lambda c: -fresh_rank(c))
     pick = auth[:35] + rest[: W.get("max_clusters", 80)]
     if len(auth) > 35 or len(rest) > W.get("max_clusters", 80):
@@ -1113,8 +1150,13 @@ def run_world(send=True, force=False):
         import traceback; traceback.print_exc(); print("followups failed:", repr(ex))
     # Telegram: only the very top, each event once; one UPDATE later if a big new wave comes (operator 2026-12-14)
     sent_today = day.setdefault("world_sent", [])
-    # the cap counts only alerts that pass today's Telegram filter (old all-niche sends must not block our niches)
-    n_sent = lambda: sum(1 for k_ in sent_today if k_ not in stories or tg_niche_ok(stories[k_].get("niche"), stories[k_].get("size", 0)))
+    # the cap counts only FIRST alerts sent today in our niches (2026-12-15: updates on old stories and the old
+    # all-niche sends had used today's whole cap, so a new big event would have been dropped)
+    today = local_today()
+    is_today = lambda t: bool(t) and parse(t).astimezone(TZ).date().isoformat() == today
+    n_sent = lambda: sum(1 for k_ in set(sent_today) if k_ in stories and is_today(stories[k_].get("sent"))
+                         and tg_niche_ok(stories[k_].get("niche"), stories[k_].get("size", 0)))
+    n_upd = lambda: sum(1 for k_ in set(sent_today) if k_ in stories and is_today(stories[k_].get("update_sent")))
     recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
     ready = []
     for key, s in stories.items():
@@ -1140,17 +1182,25 @@ def run_world(send=True, force=False):
             ready.append((key, s))
     ready.sort(key=lambda x: -x[1]["pot"])
     for key, s in ready:
-        cap = W.get("daily_max_huge", 18) if s["pot"] >= 88 else W.get("daily_max", 14)
         upd = bool(s.get("sent"))
-        if n_sent() >= cap:
-            if not upd: s["cap_skipped"] = iso(NOW)  # over today's cap: dropped, never sent stale tomorrow
-            print("world: over daily cap, not sent:", key); continue
+        if upd:
+            if n_upd() >= W.get("tg_daily_updates", 2): continue  # updates never take a first alert's place
+        else:
+            cap = W.get("daily_max_huge", 18) if s["pot"] >= 88 else W.get("daily_max", 14)
+            if n_sent() >= cap:
+                s["cap_skipped"] = iso(NOW)  # over today's cap: dropped, never sent stale tomorrow
+                print("world: over daily cap, not sent:", key); continue
         text = world_text(s, n_sent() + 1, update=upd)
         if not send:
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
             if upd: s["update_sent"] = iso(NOW)
-            else: s["sent"] = iso(NOW)
+            else:
+                s["sent"] = iso(NOW)
+                with open(STATE / "speed.jsonl", "a") as fh:  # first report -> radar -> Telegram, for the weekly check
+                    fh.write(json.dumps({"key": key, "niche": s.get("niche"), "size": s.get("size"), "pot": s.get("pot"),
+                                         "first": s.get("first"), "first_seen": s.get("first_seen"), "sent": s["sent"],
+                                         "lag_h": round((NOW - parse(s["first"])).total_seconds() / 3600, 1)}) + "\n")
             sent_today.append(key)
             save("world_stories.json", stories); save_daily(day)  # at once: a crash later must never send it twice
     print(f"world: {len(pick)} groups judged, {len(merged)} events, {len(ready)} for Telegram, sent today {len(sent_today)}")

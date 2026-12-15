@@ -155,6 +155,15 @@ world:
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
   fast_niches: [FLIGHT, BOAT, ENG]   # our channels' searches run every 30 min, not every 90 (2026-12-15: speed)
   tg_max_age_h: 12       # a first alert only within 12 h of the latest development; late = not sent (2026-12-15)
+  tg_daily_updates: 2    # UPDATE messages on sent stories: own cap, never use a first alert's place (2026-12-15)
+  niche_feeds:           # specialist feeds counted as outlets of our niches (2026-12-15 source test)
+    FLIGHT:
+      AIRLIVE: https://airlive.net/feed/
+      AeroTime: https://www.aerotime.aero/rss
+  bsky_queries:          # Bluesky search, last 12 h, posts with a link card (local TV posts there first)
+    FLIGHT: ["plane crash", "emergency landing", "helicopter crash", "jet crash"]
+    BOAT: ["ship collision", "boat capsized", "ferry sinks", "coast guard rescue"]
+    ENG: ["bridge collapse", "building collapse", "explosion plant", "tunnel fire"]
   max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)
   top_feeds:
     "Google top": https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
