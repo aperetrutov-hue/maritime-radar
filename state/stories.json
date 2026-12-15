@@ -14258,6 +14258,39 @@
   "topic": "Boat capsizes near Golden Gate Bridge",
   "us": true
  },
+ "governors-island-fashion-institute-alarm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T04:34:16+00:00",
+  "headlines": [
+   "Alarm at Fashion Institute on Governors Island, New York NY"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T04:34:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWJkOEJwamlfcllpSGc0Z3M2dC1raGoyTmJTWldWZXNteGhKd0tjV2VWMHNYNENvbW5zYVZvdktER0dwb09ibnZZN3VmSTVVOE5oaWsxNXNTUXIwc1FsemJSZ2VEVmRsZzNYMGJlbTM5ekcxNzNtOHJGbFpoWVRRcmI5RnpENjVkd3RiSW10RVpkZ1ljX1JuTXpHOFZ1aXhsMzRNeEdlNHFMUy1TdmRJVTZGX3N0MlVvU3RfVEtn?oc=5",
+   "published": "2026-12-15T03:00:25+00:00",
+   "title": "Alarm at Fashion Institute on Governors Island, New York NY"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWJkOEJwamlfcllpSGc0Z3M2dC1raGoyTmJTWldWZXNteGhKd0tjV2VWMHNYNENvbW5zYVZvdktER0dwb09ibnZZN3VmSTVVOE5oaWsxNXNTUXIwc1FsemJSZ2VEVmRsZzNYMGJlbTM5ekcxNzNtOHJGbFpoWVRRcmI5RnpENjVkd3RiSW10RVpkZ1ljX1JuTXpHOFZ1aXhsMzRNeEdlNHFMUy1TdmRJVTZGX3N0MlVvU3RfVEtn?oc=5",
+  "names": [],
+  "one_line": "An alarm was triggered at the Fashion Institute on Governors Island in New York.",
+  "recent": [
+   {
+    "published": "2026-12-15T03:00:25+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Alarm at Fashion Institute on Governors Island, New York NY",
+  "topic": "Fashion Institute alarm Governors Island",
+  "us": true
+ },
  "governors-island-ferry-false-alarm": {
   "alerted": null,
   "big_sent": false,
@@ -18662,40 +18695,6 @@
   "title": "Lake Powell Gains 23 Feet but Remains Far From Recovery",
   "topic": "Lake Powell water levels",
   "us": true
- },
- "lake-taupo-new-boat-tour": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-08T04:18:42+00:00",
-  "headlines": [
-   "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:18:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZKQ25CSzFBY2FURmNCS3UtYkxOMU5MVTB3XzNWYlBoYTVMUy1sZUN2M3VFY000b1JNeXFHejhjdWI0STNiRzkwSVhnbE1wTUFTTWVhVFJzVzVQbEhaOE9JdWdIRkpmbUFtb29GcnpDaWFYOG5iQUl4OFM3dVBiMUc0NkkyM1NsU3k0cW9ScUx0bjY3X01NR3h5cTdPYzluRXJ3Y0pFMEt2dXJ3VEJQUnhSM1pNSFduRElpOGo1SXpiNzg?oc=5",
-   "published": "2026-12-08T04:00:00+00:00",
-   "title": "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmZKQ25CSzFBY2FURmNCS3UtYkxOMU5MVTB3XzNWYlBoYTVMUy1sZUN2M3VFY000b1JNeXFHejhjdWI0STNiRzkwSVhnbE1wTUFTTWVhVFJzVzVQbEhaOE9JdWdIRkpmbUFtb29GcnpDaWFYOG5iQUl4OFM3dVBiMUc0NkkyM1NsU3k0cW9ScUx0bjY3X01NR3h5cTdPYzluRXJ3Y0pFMEt2dXJ3VEJQUnhSM1pNSFduRElpOGo1SXpiNzg?oc=5",
-  "names": [],
-  "one_line": "A new boat tour company launches on Lake Taupo following a historical fire incident.",
-  "recent": [
-   {
-    "published": "2026-12-08T04:00:00+00:00",
-    "source": "The Post NZ",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "The Post NZ"
-  ],
-  "title": "From a horrific fire to ‘flying’ above Lake Taupō: The remarkable story behind NZ’s newest boat tour",
-  "topic": "new boat tour on Lake Taupo",
-  "us": false
  },
  "lake-wylie-tornado-storm": {
   "alerted": null,
@@ -33635,42 +33634,6 @@
   ],
   "title": "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
   "topic": "Stranded sailor rescued off Key West",
-  "us": true
- },
- "stranded-sailor-rescue-four-letters": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -11,
-  "first_seen": "2026-12-08T02:03:24+00:00",
-  "headlines": [
-   "Sailor Drifts at Sea for Two Days—Four Letters Bring Rescue",
-   "Inside stranded sailor's desperate bid for survival"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T04:18:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1pwbEN4VzdlZDdvbDc1a252MVBBUVdsN2dFb1lWWl9EZDB5V1hnV090LTJ6YkQzME5Lb2Uwd3lUNFIwLXZPN3g1WkFDaFdHS3BXYkV1bGNRMmZiQnV0Y09NYVlYTmt6bUdvUlRLZUZzN1Rmdm9zUjA5UmNWcUZqUTFWTnl6c2dndEQtcEYxNjZKMnBxRktHam0wTHJjMDJkQXNzUUhhN3Q0WE9BSFVsbnJtRHh0UQ?oc=5",
-   "published": "2026-12-07T19:40:56+00:00",
-   "title": "Sailor Drifts at Sea for Two Days—Four Letters Bring Rescue"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc050clFzNng0aHdVSnhzdmdKYktaM0gwMzBqZDhuSHdaYlVDVGt5RDRrNkhUaXdXQktKZ2FxSUFrdmpwZEVtWDgwLXA2Q3RQMGpvci1xLU1CaWVraldwbGdqMGdiUUlkYnVJM25HM2p6TFRsS2dUWVY2TmFla3hOeGNIUTd3UG04b1k5NDBRTFZkX2lUV2pHZmt3Nm5lQ3Zha1VBSlFhVGtPbGhrelE?oc=5",
-  "names": [],
-  "one_line": "A stranded sailor describes a desperate bid for survival at sea.",
-  "recent": [
-   {
-    "published": "2026-12-07T19:40:56+00:00",
-    "source": "blue News",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "blue News",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Inside stranded sailor's desperate bid for survival",
-  "topic": "Sailor drifts at sea for two days",
   "us": true
  },
  "strathmerton-crash-inquest": {

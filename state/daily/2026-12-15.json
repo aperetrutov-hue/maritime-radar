@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 62,
  "alerts": [],
  "blocked": [
   {
@@ -588,6 +588,13 @@
    "score": 5,
    "story": "boise-greenbelt-tree-injury",
    "title": "Woman injured after tree falls along Boise Greenbelt",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "governors-island-fashion-institute-alarm",
+   "title": "Alarm at Fashion Institute on Governors Island, New York NY",
    "us": true
   }
  ],
