@@ -22660,6 +22660,41 @@
   "topic": "Ancient Montana river fish",
   "us": true
  },
+ "montauk-highway-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T22:38:19+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T22:38:19+00:00",
+  "headlines": [
+   "Driver Airlifted After Collision With Pickup On Montauk Highway, Cops Say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:38:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX3ZaLVBiNFRyUzliQ2h2VVVyWC1iU3RsanY1UEVsVUxnSXZiN1NLZVB2eEhqRE9OWWFKSEhEV2hWWENhaEhSc3RHZ0V1UUg3MlN5alRRSExFdHRnY2JockZlRnIzMjRlWTduaFVvVkVLM1ZHMW5DQ2JCVGpVM1BRbTd3aU9Kem9ISDRScXVJdXVqTmNfSUFvTU53ZUtyLVlTbXBubDFkd0M1a3lFQjE4YlVYR0RNSnVYVHhFUGhlaDRfcGxGSlJNSGRVWQ?oc=5",
+   "published": "2026-12-15T18:42:54+00:00",
+   "title": "Driver Airlifted After Collision With Pickup On Montauk Highway, Cops Say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX3ZaLVBiNFRyUzliQ2h2VVVyWC1iU3RsanY1UEVsVUxnSXZiN1NLZVB2eEhqRE9OWWFKSEhEV2hWWENhaEhSc3RHZ0V1UUg3MlN5alRRSExFdHRnY2JockZlRnIzMjRlWTduaFVvVkVLM1ZHMW5DQ2JCVGpVM1BRbTd3aU9Kem9ISDRScXVJdXVqTmNfSUFvTU53ZUtyLVlTbXBubDFkd0M1a3lFQjE4YlVYR0RNSnVYVHhFUGhlaDRfcGxGSlJNSGRVWQ?oc=5",
+  "names": [],
+  "one_line": "A driver was airlifted following a collision with a pickup truck on Montauk Highway.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:42:54+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver Airlifted After Collision With Pickup On Montauk Highway, Cops Say",
+  "topic": "Montauk Highway vehicle collision",
+  "us": true
+ },
  "montauk-yacht-mystery-lawsuit": {
   "alerted": null,
   "big_sent": false,
@@ -37416,6 +37451,41 @@
   "title": "46m Tutto le Marrane seen partly sunk after reportedly running aground",
   "topic": "Yacht Tutto le Marrane grounds and sinks",
   "us": false
+ },
+ "twin-span-bridge-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T22:38:19+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-15T22:38:19+00:00",
+  "headlines": [
+   "U.S. Coast Guard rescues man who jumped off Twin Span Bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:38:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3JGZlR0TFIwLUoxUzRnZzVRdzBqZmlvQTFVLW5ORGNPdzZfRUN5ZjJGTjJKNi1oeEJKVTNIVW5ELUo1a0FKb0xleVRmM3BycWROaEJVbHAwb3hBOFFwVk05b25uVmY2dTFsdnhTREoyLU5jcl9qZndDRjVOdVFEbVJGbFR6bnJ6MkpaX0hEOTAydUd5RzNidFFxdHozZmV2cHc?oc=5",
+   "published": "2026-12-15T22:31:00+00:00",
+   "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3JGZlR0TFIwLUoxUzRnZzVRdzBqZmlvQTFVLW5ORGNPdzZfRUN5ZjJGTjJKNi1oeEJKVTNIVW5ELUo1a0FKb0xleVRmM3BycWROaEJVbHAwb3hBOFFwVk05b25uVmY2dTFsdnhTREoyLU5jcl9qZndDRjVOdVFEbVJGbFR6bnJ6MkpaX0hEOTAydUd5RzNidFFxdHozZmV2cHc?oc=5",
+  "names": [],
+  "one_line": "The U.S. Coast Guard successfully rescued a man who jumped off the Twin Span Bridge.",
+  "recent": [
+   {
+    "published": "2026-12-15T22:31:00+00:00",
+    "source": "WDSU",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WDSU"
+  ],
+  "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
+  "topic": "Coast Guard bridge rescue",
+  "us": true
  },
  "uae-coast-oil-spill-2026": {
   "alerted": null,

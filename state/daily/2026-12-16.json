@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -94,6 +94,20 @@
    "score": 0,
    "story": "bertie-county-multi-vehicle-collision",
    "title": "74-year-old charged after multi-vehicle collision in Bertie County: Highway Patrol",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "montauk-highway-vehicle-collision",
+   "title": "Driver Airlifted After Collision With Pickup On Montauk Highway, Cops Say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "twin-span-bridge-rescue",
+   "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
    "us": true
   }
  ],
