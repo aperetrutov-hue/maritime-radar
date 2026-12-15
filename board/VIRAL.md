@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 20:17 Vilnius
+# News board — Tue 15 Dec 20:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMlhiQmxYLVowZ01xMjJYMlpCWkpheEFDSmx4bWRHT3gzWmxDdE9vWGJsX0c3blJaSzR0MWhpUDJPeFRSOThRZEcweG96aVdKVzhOZXJKbXNfeUxwbkJCNk9Edl96ejdpQVFRaGp0djVpYzBWaW5TVW9rUlpRSi1UbXVTbzd6TzFrbjRqY05Zc3VnR0hwdi1ReHZ2UQ?oc=5)
 - **51** 🇺🇸 **Former WWE star hospitalized** — A former professional wrestling star has been hospitalized and reported to be very ill, prompting well wishes from fans.
   - Angle: Former WWE star hospitalized and critically ill · Show: wrestling photos · Next: Hospital medical bulletin
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE92UGF6MkFrak9kT21jMHAxXzdIZjFiNTVmODAzbEZIUlZvT0tDamhMdU9EVTN2amNHcHozaC00UnJ4M3ZCQkdVcWxWYmJLNVgxVHB3QWcwd2tDbldvdV8yeC03UG9XZHRSNUFEZ2ZyajE5aGZ4TFozdzdXbmlla2FyMzA2dmlzSUd3MlhYSDFGV2w2LTJR?oc=5)
-- **43** 🎥 **PM Modi Giorgia Meloni G20 viral moment** — A selfie featuring PM Modi and Italian PM Giorgia Meloni went viral at the Miami G20 summit alongside her car door mishap.
-  - Angle: PM Modi and Giorgia Meloni's G20 Selfie Goes Viral Alongside Car Door Laugh · Show: viral selfie and video · Next: Next India cricket match
-  - 8 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFZJc2xqVnAtZU5aVFVXUG13S0ZDZE1VVU1sUnl0dm5uQmtkWXBxblBYUmRrSjhBTXp0UXVFMXhmbUlDbXY0ajdpUUM4NDdqUmh0Q1YzdVQ3bUhtRW5MdlFhbEFSSmxVMGZ5TXdsdFREMUlLUG5KRzJEbWxHQWJkcUNVYmRWU1VGSHFWUGhzQWZTanFncHBwOHhyZEtOTnhSWkFDRFMxYnTSAa4BQVVfeXFMUExzZXRMY3RfMEsydldvNnB2TFd4ZHNfZEJGQkxZaVVKNGhXaXFmdkF3bUgwY01jU0tQc3EwUUFxQ09fSHNFVS1neURaRHRsN1RLdFRTMGN6OHprbkVUSWptSXI5LTFJRW5oMzVNVEhsbTU1NnNKWnB6TEZXaDIteUs0X2VBcEVQc0dPaEpNckJSejRpcUZJenlnbTBKOC1EOXRFRERSSzFSVTlaLTdB?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE92UGF6MkFrak9kT21jMHAxXzdIZjFiNTVmODAzbEZIUlZvT0tDamhMdU9EVTN2amNHcHozaC00UnJ4M3ZCQkdVcWxWYmJLNVgxVHB3QWcwd2tDbldvdV8yeC03UG9XZHRSNUFEZ2ZyajE5aGZ4TFozdzdXbmlla2FyMzA2dmlzSUd3MlhYSDFGV2w2LTJR?oc=5)
 - **40** **World chess championship Sindarov** — 21-year-old Javokhir Sindarov won the world chess championship after defeating India’s Gukesh.
   - Angle: 21-Year-Old Javokhir Sindarov Crowned World Chess Champion · Show: chess tournament photos
-  - 3 outlets · first report 3 h ago · [news](https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e)
+  - 3 outlets · first report 4 h ago · [news](https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e)

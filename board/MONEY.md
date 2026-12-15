@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 20:17 Vilnius
+# News board — Tue 15 Dec 20:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **100** 🇺🇸 🎥 📨 sent **G20 summit Doral Florida** — World leaders gather in Doral, Florida, for the G20 summit hosted by President Trump.
-  - Angle: President Trump Hosts World Leaders for G20 Banquet at Mar-a-Lago · Show: summit live stream · Next: G20 closing statements
-  - 10 outlets · first report 29 h ago · YT best: Forbes Breaking News 101K in 1.4h · [news](https://youtu.be/QcU9UoLDZao)
+- **100** 🇺🇸 🎥 📨 sent **G20 summit Doral Florida** — World leaders gather in Doral, Florida for the second day of the G20 summit hosted by President Trump.
+  - Angle: G20 Summit Day 2 in Doral Florida: World Leaders Gather · Show: summit live stream · Next: G20 closing statements
+  - 10 outlets · first report 30 h ago · YT best: Forbes Breaking News 101K in 1.4h · [news](https://youtu.be/QcU9UoLDZao)
 - **67** 🇺🇸 **IRS DoorDash veteran scam** — An IRS notice claims a US veteran owes thousands in taxes for DoorDash work she never performed.
   - Angle: IRS Claims Veteran Owes Thousands for DoorDash She Never Drove For · Show: interview photos · Next: bank compensation reports
   - 6 outlets · first report 31 h ago · YT best: WSB-TV 171K in 17.7h · [news](https://youtu.be/SZ_APxBo0G0)
