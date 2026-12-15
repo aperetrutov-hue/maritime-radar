@@ -1,5 +1,5 @@
 {
- "ai_calls": 168,
+ "ai_calls": 170,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,36 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy Establishes 9th Fleet To Command 14 Nuclear Ballistic Missile Submarines"
+  },
+  {
+   "conf": 90,
+   "reason": "Vessel attacked near Oman in regional Middle East conflict context",
+   "title": "2 Indian Crew Missing And 3 Injured After Reported Attack On Vessel Near Oman’s Khasab"
+  },
+  {
+   "conf": 100,
+   "reason": "Aircraft carrier returning from active combat deployment in the Middle East",
+   "title": "USS George Washington Returns To Japan After 7-Month Deployment Including 3 Months Of Combat In Middle East"
+  },
+  {
+   "conf": 75,
+   "reason": "US maritime policy restricting Chinese-built ships due to geopolitical and arms embargo tensions",
+   "title": "US Bars Chinese-Built Tankers From New Enrolments In Tanker Security Program"
+  },
+  {
+   "conf": 90,
+   "reason": "IMO framework addressing drone threats to merchant ships in conflict zones",
+   "title": "IMO To Consider Framework For Counter-Drone Technology On Merchant Ships"
+  },
+  {
+   "conf": 100,
+   "reason": "Creation of UN group specifically to protect seafarers caught in armed conflicts",
+   "title": "UN Sets Up New Group To Protect Seafarers Caught In Armed Conflicts Worldwide"
   }
  ],
  "items": [
@@ -1332,6 +1362,125 @@
    "story": "predictwind-fuel-saving-tools",
    "title": "Go With the Flow - Part 2: Proper Use of Current Can Lead to Big Savings in Time and Money",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "kr-carbon-capture-verification-hmm-mongla",
+   "title": "KR Begins Verification of Carbon Capture System Aboard HMM Mongla",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "american-cruise-lines-new-ships-2027",
+   "title": "American Cruise Lines Plans Three New Ships And Expanded Alaska Cruises For 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-general-reference",
+   "title": "Titanik",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aida-cruises-booking-system-outage",
+   "title": "AIDA Cruises Warns Of Booking System And MyAIDA Outage December 17–18",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "seabourn-encore-drydock-enhancements",
+   "title": "Seabourn Encore Features Enhancements Following Drydock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "sitka-fishing-boat-sinking-report",
+   "title": "Report finds bad weather, wrong decisions led to 2024 sinking of Sitka fishing boat",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "magellan-discoverer-maiden-voyage",
+   "title": "Antarctica21’s Magellan Discoverer Ready for Maiden Voyage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "ro-ro-deck-fatal-crushing-accident",
+   "title": "Real Life Incident: Crew Member Fatally Crushed Behind A Reversing Trailer During Ro-Ro Stowage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "russia-nuclear-icebreaker-rescue",
+   "title": "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "containership-ambition-grounded-western-scheldt",
+   "title": "13,100 TEU Container Ship Ambition Refloated After Grounding In Netherlands’ Western Scheldt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "kr-carbon-capture-verification-hmm-mongla",
+   "title": "South Korea’s First Onboard Carbon Capture System Enters Verification On HMM Container Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "india-hydrogen-containership-launch",
+   "title": "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "leander-fisher-wind-propulsion-funding",
+   "title": "British Shipping Company Secures £6.6 Million Funding To Equip Its Largest Tanker With Wind Propulsion",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "sunrise-wind-first-electricity",
+   "title": "New York’s Largest Offshore Wind Farm Generates First Electricity",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "uss-abraham-lincoln-maintenance-arrival",
+   "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance",
+   "us": true
   }
  ],
  "morning_sent": true,

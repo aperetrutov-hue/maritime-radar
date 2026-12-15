@@ -403,6 +403,39 @@
   "topic": "AI platform underwater communication",
   "us": false
  },
+ "aida-cruises-booking-system-outage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "AIDA Cruises Warns Of Booking System And MyAIDA Outage December 17–18"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XNTZuckEzcFVneExJaFFxUjFNb1BELURfakgwYzFXZjNmTHRGUjd0cVZfWW9HdUR2MS1TNDV5X283Mnp5NVRESVNTX1hfUDRaNWFFMTM5Y25Na2htUldNaV8xYUNuOXlaVnVxcHV3?oc=5",
+   "published": "2026-12-15T03:43:20+00:00",
+   "title": "AIDA Cruises Warns Of Booking System And MyAIDA Outage December 17–18"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XNTZuckEzcFVneExJaFFxUjFNb1BELURfakgwYzFXZjNmTHRGUjd0cVZfWW9HdUR2MS1TNDV5X283Mnp5NVRESVNTX1hfUDRaNWFFMTM5Y25Na2htUldNaV8xYUNuOXlaVnVxcHV3?oc=5",
+  "names": [],
+  "one_line": "AIDA Cruises has warned customers of an upcoming booking system and MyAIDA outage.",
+  "recent": [
+   {
+    "published": "2026-12-15T03:43:20+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Cruise Addicts"
+  ],
+  "title": "AIDA Cruises Warns Of Booking System And MyAIDA Outage December 17–18",
+  "topic": "AIDA Cruises booking system outage",
+  "us": false
+ },
  "aidaperla-rolling-stone-music-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -648,6 +681,39 @@
   "title": "Ambassador Cruise Line Adds Monday Heathrow Flights to Barbados",
   "topic": "Ambassador Cruise Line flights",
   "us": false
+ },
+ "american-cruise-lines-new-ships-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "American Cruise Lines Plans Three New Ships And Expanded Alaska Cruises For 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OR21JQnh6V2NGLXNJeXF3bUtDWmd4czFIN0ZMdGJfblJiODZwaGszdXJOM010X3VTLXZEakt5ZnhJd09RVEJ2QzNUbVdSYVU2akxCWFVobVE2U2NySGh1OFA4MzdET1BvT0JwSllhWmI?oc=5",
+   "published": "2026-12-15T03:43:30+00:00",
+   "title": "American Cruise Lines Plans Three New Ships And Expanded Alaska Cruises For 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OR21JQnh6V2NGLXNJeXF3bUtDWmd4czFIN0ZMdGJfblJiODZwaGszdXJOM010X3VTLXZEakt5ZnhJd09RVEJ2QzNUbVdSYVU2akxCWFVobVE2U2NySGh1OFA4MzdET1BvT0JwSllhWmI?oc=5",
+  "names": [],
+  "one_line": "American Cruise Lines has announced plans to introduce three new ships and expand Alaska cruises for 2027.",
+  "recent": [
+   {
+    "published": "2026-12-15T03:43:30+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Addicts"
+  ],
+  "title": "American Cruise Lines Plans Three New Ships And Expanded Alaska Cruises For 2027",
+  "topic": "American Cruise Lines 2027 expansion",
+  "us": true
  },
  "american-cruise-lines-second-great-lakes-ship": {
   "alerted": null,
@@ -5183,7 +5249,9 @@
  "carnival-festivale-float-out": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 55,
   "eff": 45,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
@@ -5191,47 +5259,44 @@
    "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
    "Carnival Festivale floats out at Meyer Werft and names senior officers",
    "Carnival Marks Float Out of New Ship Carnival Festivale",
-   "Carnival Cruise Line's newest LNG-powered ship launched in Germany"
+   "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
+   "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T07:28:13+00:00",
+  "last_seen": "2026-12-15T13:06:47+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/cruise/carnival-festivale-float-out-papenburg",
-   "published": "2026-12-15T06:51:45+00:00",
-   "title": "Carnival Cruise Line's newest LNG-powered ship launched in Germany"
+   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
+   "published": "2026-12-15T12:53:39+00:00",
+   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFI0bVBKSVNlWWNiTkgzN2EtZ3I5TUpCZmtfdGVlV2VUaFpIdHM3MjR2cVVKRW50MTVHaEhPOTJIY2cyT2hjOVlRRDg4UzhlUS14dklVWEFyRzMwbWtJM0lnVS16c2dfbW9PdnZIbFYzaHlkVDVFWFA0Uk9xMWVXc0hHbEJFR3JQaVhHSHp1WGEwbW0zOHhtdlhsNWZQNy12LTNB?oc=5",
+  "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
   "names": [
    "Carnival Festivale",
    "Stefano Bonica"
   ],
-  "one_line": "Carnival Cruise Line marks the float out of its new ship Carnival Festivale.",
+  "one_line": "Carnival Cruise Line's newest vessel, Carnival Festivale, has completed its float out at the Meyer Werft shipyard.",
   "recent": [
-   {
-    "published": "2026-12-14T19:35:07+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T19:29:17+00:00",
-    "source": "Cruiseline.com",
-    "trade": false
-   },
    {
     "published": "2026-12-15T06:51:45+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T12:53:39+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
-  "score": 45,
+  "score": 55,
   "sources": [
    "Cruise Hive",
    "Cruise Industry News",
    "Data Portuaria",
    "Cruiseline.com",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Marine Insight"
   ],
-  "title": "Carnival Marks Float Out of New Ship Carnival Festivale",
+  "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
   "topic": "Carnival Festivale shipyard float out",
   "us": true
  },
@@ -5243,38 +5308,35 @@
   "first_seen": "2026-12-14T18:34:15+00:00",
   "headlines": [
    "Carnival Luminosa Returns to Brisbane After Refresh for Fifth Summer Season",
-   "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock"
+   "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock",
+   "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season"
   ],
   "hot": "carnival-luminosa-loses-power-darwin",
-  "last_seen": "2026-12-14T21:09:18+00:00",
+  "last_seen": "2026-12-15T13:06:47+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/carnival-luminosa-back-in-brisbane-after-18-day-singapore-dry-dock/228194",
-   "published": "2026-12-14T20:42:51+00:00",
-   "title": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock"
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaDZfdFgtQWpDbUx4Y3IzNnJhb09PNHBXdkliZnF0YzJZa2tLdXhKRXRBNlpNdlRUWExHVDZHM2FodC1NVDY1aHBHanJubGRQaFcxQUt6V08wc21mblNVZzVSckppSDYzT3ZVdg?oc=5",
+   "published": "2026-12-15T03:43:26+00:00",
+   "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season"
   },
-  "link": "https://www.cruisehive.com/carnival-luminosa-back-in-brisbane-after-18-day-singapore-dry-dock/228194",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaDZfdFgtQWpDbUx4Y3IzNnJhb09PNHBXdkliZnF0YzJZa2tLdXhKRXRBNlpNdlRUWExHVDZHM2FodC1NVDY1aHBHanJubGRQaFcxQUt6V08wc21mblNVZzVSckppSDYzT3ZVdg?oc=5",
   "names": [
    "Carnival Luminosa"
   ],
-  "one_line": "Carnival Luminosa has returned to Brisbane for its fifth summer Australian cruise season following an 18-day dry dock in Singapore.",
+  "one_line": "The Carnival Luminosa has kicked off its fifth Brisbane summer cruise season following a refresh.",
   "recent": [
    {
-    "published": "2026-12-14T18:32:40+00:00",
-    "source": "Cruise Industry News",
+    "published": "2026-12-15T03:43:26+00:00",
+    "source": "Cruise Addicts",
     "trade": false
-   },
-   {
-    "published": "2026-12-14T20:42:51+00:00",
-    "source": "Cruise Hive",
-    "trade": true
    }
   ],
-  "score": 40,
+  "score": 50,
   "sources": [
    "Cruise Industry News",
-   "Cruise Hive"
+   "Cruise Hive",
+   "Cruise Addicts"
   ],
-  "title": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock",
+  "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
   "topic": "Carnival Luminosa Brisbane return",
   "us": true
  },
@@ -8000,20 +8062,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T06:39:53+00:00",
+  "brk_at": "2026-12-15T13:06:47+00:00",
   "brk_score": 55,
   "eff": 65,
   "first_seen": "2026-12-15T02:57:31+00:00",
   "headlines": [
    "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
-   "Large container ship runs aground on Western Scheldt"
+   "Large container ship runs aground on Western Scheldt",
+   "13,100 TEU Container Ship Ambition Refloated After Grounding In Netherlands’ Western Scheldt"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T06:39:53+00:00",
+  "last_seen": "2026-12-15T13:06:47+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/large-container-ship-runs-aground-on-western-scheldt/",
-   "published": "2026-12-15T06:38:56+00:00",
-   "title": "Large container ship runs aground on Western Scheldt"
+   "link": "https://www.marineinsight.com/container-ship-ambition-refloated/?utm_source=rss&utm_medium=rss&utm_campaign=container-ship-ambition-refloated",
+   "published": "2026-12-15T12:55:00+00:00",
+   "title": "13,100 TEU Container Ship Ambition Refloated After Grounding In Netherlands’ Western Scheldt"
   },
   "link": "https://www.bairdmaritime.com/security/incidents/accidents/ambition-blackout-western-scheldt-grounding",
   "names": [
@@ -8030,12 +8093,18 @@
     "published": "2026-12-15T06:38:56+00:00",
     "source": "Insurance Marine News",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T12:55:00+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 65,
   "sources": [
    "Baird Maritime",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "Marine Insight"
   ],
   "title": "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
   "topic": "Containership Ambition grounds in Western Scheldt",
@@ -16208,6 +16277,41 @@
   "topic": "India coastal police upgrade",
   "us": false
  },
+ "india-hydrogen-containership-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/india-hydrogen-containership-cochin-shipyard/?utm_source=rss&utm_medium=rss&utm_campaign=india-hydrogen-containership-cochin-shipyard",
+   "published": "2026-12-15T12:49:04+00:00",
+   "title": "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year"
+  },
+  "link": "https://www.marineinsight.com/india-hydrogen-containership-cochin-shipyard/?utm_source=rss&utm_medium=rss&utm_campaign=india-hydrogen-containership-cochin-shipyard",
+  "names": [],
+  "one_line": "India has launched the world's first hydrogen-powered containership alongside two offshore wind support vessels.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:49:04+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year",
+  "topic": "India launches hydrogen containership",
+  "us": false
+ },
  "india-us-lpg-imports-growth": {
   "alerted": null,
   "big_sent": false,
@@ -17703,42 +17807,6 @@
   "topic": "Cargo ship grounds in Kilyos",
   "us": false
  },
- "kittery-dolphin-stranding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T13:01:19+00:00",
-  "brk_score": 25,
-  "eff": -37,
-  "first_seen": "2026-12-08T13:01:19+00:00",
-  "headlines": [
-   "Dolphin dies after washing ashore in Kittery despite rescue efforts"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT21xODhuUFRTMXludmZnd29sby15OEZHWVp4SldKbmJadnl0Wm1sdDFGaWdMWkVqdlRUZ1l3dmtFU0FYNVJMek1ucUZ4QnI0V1pMRzJ5Mm50V1JYdUFXTng3TnFnejZja3BHRnZjdm1TWFRXVHhscFFWbDlSdVZHQXF2N2txbmk5cE5mZURRYk5qajBiOTlXaEZfOEp2TmMxZGc0ZXdNejdid0Voc3REUWlUa1Z2YzdZNGNWS2FpUmczaUhzR3dTSmg2REJ4dV9TVVBsZ3VlZ25zaHZPdWxCUmI0WWd0dG8?oc=5",
-   "published": "2026-12-08T12:33:45+00:00",
-   "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT21xODhuUFRTMXludmZnd29sby15OEZHWVp4SldKbmJadnl0Wm1sdDFGaWdMWkVqdlRUZ1l3dmtFU0FYNVJMek1ucUZ4QnI0V1pMRzJ5Mm50V1JYdUFXTng3TnFnejZja3BHRnZjdm1TWFRXVHhscFFWbDlSdVZHQXF2N2txbmk5cE5mZURRYk5qajBiOTlXaEZfOEp2TmMxZGc0ZXdNejdid0Voc3REUWlUa1Z2YzdZNGNWS2FpUmczaUhzR3dTSmg2REJ4dV9TVVBsZ3VlZ25zaHZPdWxCUmI0WWd0dG8?oc=5",
-  "names": [],
-  "one_line": "A dolphin died after washing ashore in Kittery, Maine, despite rescue efforts.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:33:45+00:00",
-    "source": "WGME",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WGME"
-  ],
-  "title": "Dolphin dies after washing ashore in Kittery despite rescue efforts",
-  "topic": "Dolphin strands in Kittery",
-  "us": true
- },
  "knights-ferry-highway-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18030,6 +18098,48 @@
   "title": "Morning mishap sets off Kootenai River Inn Casino's fireworks display hours early",
   "topic": "Kootenai River Inn fireworks mishap",
   "us": true
+ },
+ "kr-carbon-capture-verification-hmm-mongla": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "KR Begins Verification of Carbon Capture System Aboard HMM Mongla",
+   "South Korea’s First Onboard Carbon Capture System Enters Verification On HMM Container Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/onboard-carbon-capture-hmm-mongla/?utm_source=rss&utm_medium=rss&utm_campaign=onboard-carbon-capture-hmm-mongla",
+   "published": "2026-12-15T12:54:15+00:00",
+   "title": "South Korea’s First Onboard Carbon Capture System Enters Verification On HMM Container Ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVG5PX2xXUzA5V1QxUzd1OFRJQ2xoU2c4UG1La0dPVmFyVlltTEV4TFU4bnhfczRmcWZJYjlQUUdoVG1BOW1uUFBIVG1ONkd6d2tRTDg3Z1paZUUyUDRERVNYdkFnRFA2RUQ2akJxNVREcmdfdk5xRUtIeDREejNOblJHZ2lLcFpEZXdITlZTQ1cyTWlVc0V3UUhKbTJPdVBxZWZfSnplQm9kcDFDWWNBNU13?oc=5",
+  "names": [
+   "HMM Mongla"
+  ],
+  "one_line": "The Korean Register has begun verifying a carbon capture system aboard the container ship HMM Mongla.",
+  "recent": [
+   {
+    "published": "2026-12-15T09:25:20+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T12:54:15+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Data Portuaria",
+   "Marine Insight"
+  ],
+  "title": "KR Begins Verification of Carbon Capture System Aboard HMM Mongla",
+  "topic": "Carbon capture verification HMM Mongla",
+  "us": false
  },
  "kronenwetter-tornado-home-damage": {
   "alerted": null,
@@ -18521,6 +18631,41 @@
   "topic": "Fatal vehicle crash in Launceston",
   "us": false
  },
+ "leander-fisher-wind-propulsion-funding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "British Shipping Company Secures £6.6 Million Funding To Equip Its Largest Tanker With Wind Propulsion"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/wind-propulsion-leander-fisher-grant/?utm_source=rss&utm_medium=rss&utm_campaign=wind-propulsion-leander-fisher-grant",
+   "published": "2026-12-15T12:45:47+00:00",
+   "title": "British Shipping Company Secures £6.6 Million Funding To Equip Its Largest Tanker With Wind Propulsion"
+  },
+  "link": "https://www.marineinsight.com/wind-propulsion-leander-fisher-grant/?utm_source=rss&utm_medium=rss&utm_campaign=wind-propulsion-leander-fisher-grant",
+  "names": [
+   "Leander Fisher"
+  ],
+  "one_line": "A British shipping company secured government funding to install wind-assisted propulsion on a product tanker.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:45:47+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "British Shipping Company Secures £6.6 Million Funding To Equip Its Largest Tanker With Wind Propulsion",
+  "topic": "Tanker wind propulsion funding",
+  "us": false
+ },
  "learjet-crash-maintenance-records-gap": {
   "alerted": null,
   "big_sent": false,
@@ -18856,40 +19001,6 @@
   "title": "Allenhurst woman dies in fatal crash in Liberty Co.",
   "topic": "Liberty County fatal car crash",
   "us": true
- },
- "lifeboat-safety-standards": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-08T13:01:19+00:00",
-  "headlines": [
-   "Raising the standard for lifeboat safety"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwUlA3UG9ESUY0Vl9FTjR3TEhtTkFMeDhVXzk1a1ZOWFExck1MSHdjd2MtQzBXN3FmVTFQeUk3MmFmSG9IcXFOLWt4SG5maWlfcTVsQlNsc1I3ZTJodzlBQnNILTZMTXY5RW95ZzFKUDA3UQ?oc=5",
-   "published": "2026-12-08T11:03:37+00:00",
-   "title": "Raising the standard for lifeboat safety"
-  },
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwUlA3UG9ESUY0Vl9FTjR3TEhtTkFMeDhVXzk1a1ZOWFExck1MSHdjd2MtQzBXN3FmVTFQeUk3MmFmSG9IcXFOLWt4SG5maWlfcTVsQlNsc1I3ZTJodzlBQnNILTZMTXY5RW95ZzFKUDA3UQ?oc=5",
-  "names": [],
-  "one_line": "An overview of initiatives and standards aimed at improving marine lifeboat safety.",
-  "recent": [
-   {
-    "published": "2026-12-08T11:03:37+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Raising the standard for lifeboat safety",
-  "topic": "Raising lifeboat safety standards",
-  "us": false
  },
  "limpopo-n1-vehicle-overturn": {
   "alerted": null,
@@ -19721,6 +19832,41 @@
   ],
   "title": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
   "topic": "Madrid-Seville rail line reopening",
+  "us": false
+ },
+ "magellan-discoverer-maiden-voyage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "Antarctica21’s Magellan Discoverer Ready for Maiden Voyage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/antarctica21s-magellan-discoverer-ready-for-maiden-voyage/",
+   "published": "2026-12-15T13:02:48+00:00",
+   "title": "Antarctica21’s Magellan Discoverer Ready for Maiden Voyage"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/antarctica21s-magellan-discoverer-ready-for-maiden-voyage/",
+  "names": [],
+  "one_line": "Antarctica21’s new expedition vessel Magellan Discoverer is embarking on its inaugural Antarctic air-cruise.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:02:48+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Antarctica21’s Magellan Discoverer Ready for Maiden Voyage",
+  "topic": "Magellan Discoverer maiden voyage",
   "us": false
  },
  "maib-workboat-alarm-rule-grounding": {
@@ -26533,42 +26679,6 @@
   "topic": "Pakistan U19 cricket match",
   "us": false
  },
- "pakistan-vehicle-ravine-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T13:01:19+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-08T13:01:19+00:00",
-  "headlines": [
-   "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVFiUThnUlNtNURvbGRMbjJkTnhyWXQyT21yR2k3QVo3aVlIX19yc1o4QWRjUFNNcXRBbTBYZFJRWC1qenNoekZ3eWxqOEFhR3k0d1VWVmxjRU1keWdzQzFhTHFNZnlTN1h5RERRVW5lcUV1M3dtT2NXUXEtYWRJZlRTSk1sdVpNZWROenEyeUtodmlpek5reTJUanc4aU1xTWJTU1pkR3RvNE9RUUJsR29EeVJKNmxLMlNLR0pVRU1Cb3U0M2M4?oc=5",
-   "published": "2026-12-08T07:46:00+00:00",
-   "title": "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVFiUThnUlNtNURvbGRMbjJkTnhyWXQyT21yR2k3QVo3aVlIX19yc1o4QWRjUFNNcXRBbTBYZFJRWC1qenNoekZ3eWxqOEFhR3k0d1VWVmxjRU1keWdzQzFhTHFNZnlTN1h5RERRVW5lcUV1M3dtT2NXUXEtYWRJZlRTSk1sdVpNZWROenEyeUtodmlpek5reTJUanc4aU1xTWJTU1pkR3RvNE9RUUJsR29EeVJKNmxLMlNLR0pVRU1Cb3U0M2M4?oc=5",
-  "names": [],
-  "one_line": "At least nine people were killed when a vehicle plunged into a ravine in Khyber Pakhtunkhwa, Pakistan.",
-  "recent": [
-   {
-    "published": "2026-12-08T07:46:00+00:00",
-    "source": "IANS LIVE",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "IANS LIVE"
-  ],
-  "title": "Pakistan: At least nine people killed after vehicle plunges into ravine in Khyber Pakhtunkhwa",
-  "topic": "Pakistan vehicle ravine crash",
-  "us": false
- },
  "palawan-motorbanca-sinks-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -29360,6 +29470,41 @@
   "topic": "Park shooting in Riviera Maya",
   "us": false
  },
+ "ro-ro-deck-fatal-crushing-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "Real Life Incident: Crew Member Fatally Crushed Behind A Reversing Trailer During Ro-Ro Stowage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/real-life-incident-crew-member-fatally-crushed-behind-a-reversing-trailer-during-ro-ro-stowage/?utm_source=rss&utm_medium=rss&utm_campaign=real-life-incident-crew-member-fatally-crushed-behind-a-reversing-trailer-during-ro-ro-stowage",
+   "published": "2026-12-15T13:04:12+00:00",
+   "title": "Real Life Incident: Crew Member Fatally Crushed Behind A Reversing Trailer During Ro-Ro Stowage"
+  },
+  "link": "https://www.marineinsight.com/real-life-incident-crew-member-fatally-crushed-behind-a-reversing-trailer-during-ro-ro-stowage/?utm_source=rss&utm_medium=rss&utm_campaign=real-life-incident-crew-member-fatally-crushed-behind-a-reversing-trailer-during-ro-ro-stowage",
+  "names": [],
+  "one_line": "A crew member was fatally crushed behind a reversing trailer on a ro-ro vessel deck.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:04:12+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Real Life Incident: Crew Member Fatally Crushed Behind A Reversing Trailer During Ro-Ro Stowage",
+  "topic": "Ro-ro deck fatal trailer accident",
+  "us": false
+ },
  "romania-cargo-ship-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -29425,40 +29570,6 @@
   ],
   "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon",
   "topic": "Sea turtle deaths in Romblon",
-  "us": false
- },
- "rotterdam-port-hydrogen-fire-resumption": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-08T13:01:19+00:00",
-  "headlines": [
-   "Rotterdam port operations resume following hydrogen pipeline fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1RFcGhyT0lwREllNGVsSzhjcU9XeVBndDlzNHN5T3Y5em9WbVRQelNYMHozbHhWaUljWEUzbk1lNWgwM29WOVhKY0R5dWlhbmtEN0Y3cWpjNnBSc2EtUWc3aE5wZFBSd1VQeTNMN2swMTY3RWNEbE9BaUtod2ttaXkzc191R1Nhd0l6aklFX1hwMlE?oc=5",
-   "published": "2026-12-08T12:27:09+00:00",
-   "title": "Rotterdam port operations resume following hydrogen pipeline fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1RFcGhyT0lwREllNGVsSzhjcU9XeVBndDlzNHN5T3Y5em9WbVRQelNYMHozbHhWaUljWEUzbk1lNWgwM29WOVhKY0R5dWlhbmtEN0Y3cWpjNnBSc2EtUWc3aE5wZFBSd1VQeTNMN2swMTY3RWNEbE9BaUtod2ttaXkzc191R1Nhd0l6aklFX1hwMlE?oc=5",
-  "names": [],
-  "one_line": "Port operations have resumed in Rotterdam following a hydrogen pipeline fire.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:27:09+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Rotterdam port operations resume following hydrogen pipeline fire",
-  "topic": "Rotterdam port hydrogen fire",
   "us": false
  },
  "royal-caribbean-meyer-turku-icon-8-9": {
@@ -29784,34 +29895,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T11:08:35+00:00",
+  "brk_at": "2026-12-15T13:06:47+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 72,
   "first_seen": "2026-12-14T11:08:35+00:00",
   "headlines": [
-   "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks"
+   "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+   "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice"
   ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
+  "hot": "russia-nuclear-icebreaker-rescue",
+  "last_seen": "2026-12-15T13:06:47+00:00",
   "latest": {
-   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
-   "published": "2026-12-14T09:34:54+00:00",
-   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks"
+   "link": "https://www.marineinsight.com/sibir-icebreaker-arctic-cargo-ships/?utm_source=rss&utm_medium=rss&utm_campaign=sibir-icebreaker-arctic-cargo-ships",
+   "published": "2026-12-15T12:59:10+00:00",
+   "title": "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice"
   },
   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
-  "names": [],
+  "names": [
+   "Sibir"
+  ],
   "one_line": "Russia's nuclear-powered icebreaker Sibir reaches four cargo ships trapped in East Siberian Sea ice.",
   "recent": [
    {
-    "published": "2026-12-14T09:34:54+00:00",
-    "source": "gCaptain",
+    "published": "2026-12-15T12:59:10+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
   "score": 75,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "Marine Insight"
   ],
   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
   "topic": "Nuclear icebreaker frees cargo ships",
@@ -31008,6 +31123,39 @@
   "topic": "Sea-Watch Mediterranean rescue operations",
   "us": false
  },
+ "seabourn-encore-drydock-enhancements": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "Seabourn Encore Features Enhancements Following Drydock"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/seabourn-encore-features-enhancements-following-drydock/",
+   "published": "2026-12-15T12:50:02+00:00",
+   "title": "Seabourn Encore Features Enhancements Following Drydock"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/seabourn-encore-features-enhancements-following-drydock/",
+  "names": [],
+  "one_line": "The Seabourn Encore has emerged from a two-week drydock with upgraded public spaces and amenities.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:50:02+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Seabourn Encore Features Enhancements Following Drydock",
+  "topic": "Seabourn Encore drydock enhancements",
+  "us": false
+ },
  "seafarer-killed-mooring-indonesia": {
   "alerted": null,
   "big_sent": false,
@@ -32124,38 +32272,37 @@
   "topic": "Singapore maritime safety lessons",
   "us": false
  },
- "smoky-mountains-cabin-getaway": {
+ "sitka-fishing-boat-sinking-report": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-08T13:01:19+00:00",
+  "first_seen": "2026-12-15T13:06:47+00:00",
   "headlines": [
-   "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway"
+   "Report finds bad weather, wrong decisions led to 2024 sinking of Sitka fishing boat"
   ],
   "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
+  "last_seen": "2026-12-15T13:06:47+00:00",
   "latest": {
-   "link": "https://cruiseradio.net/smoky-mountains-cabin-getaway/",
-   "published": "2026-12-08T12:58:28+00:00",
-   "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHlMMnBYdFlmYkkzak82YWNZa203Y3BFT08zLTdtRjFXLVNsUmJWZmxYZGc0YVJZRzMxVEFUNXAzSzg3Y3Q1RjZMT1RkcHZwNXI1LTlObm5hRjRHSHZWeG5Ebzg0LThfa2hHRU9fNGVkenJuQnMwdExMTFlOX2E4bGpCbThjeXhaOUN4bUhlYnBRa2VMY2IwR2J2cUNLTkNPX25oWnh1czZtSmdZLUFvTmVsNTN6MHBqMkN5OHEzOFNEWnozWDlZ?oc=5",
+   "published": "2026-12-15T13:00:00+00:00",
+   "title": "Report finds bad weather, wrong decisions led to 2024 sinking of Sitka fishing boat"
   },
-  "link": "https://cruiseradio.net/smoky-mountains-cabin-getaway/",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHlMMnBYdFlmYkkzak82YWNZa203Y3BFT08zLTdtRjFXLVNsUmJWZmxYZGc0YVJZRzMxVEFUNXAzSzg3Y3Q1RjZMT1RkcHZwNXI1LTlObm5hRjRHSHZWeG5Ebzg0LThfa2hHRU9fNGVkenJuQnMwdExMTFlOX2E4bGpCbThjeXhaOUN4bUhlYnBRa2VMY2IwR2J2cUNLTkNPX25oWnh1czZtSmdZLUFvTmVsNTN6MHBqMkN5OHEzOFNEWnozWDlZ?oc=5",
   "names": [],
-  "one_line": "A guide on how to choose a cabin and plan a calmer getaway in the Smoky Mountains.",
+  "one_line": "An official report concluded that bad weather and poor decisions caused the 2024 sinking of a Sitka fishing boat.",
   "recent": [
    {
-    "published": "2026-12-08T12:58:28+00:00",
-    "source": "Cruise Radio",
-    "trade": true
+    "published": "2026-12-15T13:00:00+00:00",
+    "source": "Wrangell Sentinel",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 45,
   "sources": [
-   "Cruise Radio"
+   "Wrangell Sentinel"
   ],
-  "title": "More Room, Less Stress: Planning a Smoky Mountains Cabin Getaway",
-  "topic": "Smoky Mountains cabin getaway",
+  "title": "Report finds bad weather, wrong decisions led to 2024 sinking of Sitka fishing boat",
+  "topic": "Sitka fishing boat sinking report",
   "us": true
  },
  "snorkeler-orca-encounter-norway": {
@@ -33940,6 +34087,41 @@
   "topic": "Sunderland player performance mention",
   "us": false
  },
+ "sunrise-wind-first-electricity": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "New York’s Largest Offshore Wind Farm Generates First Electricity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/new-york-largest-offshore-wind-farm-first-electricity/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-largest-offshore-wind-farm-first-electricity",
+   "published": "2026-12-15T12:44:19+00:00",
+   "title": "New York’s Largest Offshore Wind Farm Generates First Electricity"
+  },
+  "link": "https://www.marineinsight.com/new-york-largest-offshore-wind-farm-first-electricity/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-largest-offshore-wind-farm-first-electricity",
+  "names": [],
+  "one_line": "New York’s largest offshore wind farm, Sunrise Wind, has generated its first electricity during transmission testing.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:44:19+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "New York’s Largest Offshore Wind Farm Generates First Electricity",
+  "topic": "Sunrise Wind generates first electricity",
+  "us": true
+ },
  "sunstone-ocean-victory-five-years": {
   "alerted": null,
   "big_sent": false,
@@ -35159,6 +35341,39 @@
   "topic": "Titanic-era law yacht lawsuit",
   "us": true
  },
+ "titanic-general-reference": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "Titanik"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkUXkyRGF4Vy1nZU02bDNWdDJRbHYyVkFiRGhfSURNZHZNb1I4TlJLejR3dVd4RVRNUTdabHR3UG5vY1BibHJ5ZlhiVVhrTzBkSExLNE9B0gFSQVVfeXFMTzVWMGZlMjQxa21sRG9xLVlRUnQweGFMZTZ1ZHY2Nm5qdVBxMURmcENmU2tWbF9DcDhra2V4aXhhZEJ6bl9KV0d2MmtFNkRxdWx5QQ?oc=5",
+   "published": "2026-12-15T09:06:44+00:00",
+   "title": "Titanik"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkUXkyRGF4Vy1nZU02bDNWdDJRbHYyVkFiRGhfSURNZHZNb1I4TlJLejR3dVd4RVRNUTdabHR3UG5vY1BibHJ5ZlhiVVhrTzBkSExLNE9B0gFSQVVfeXFMTzVWMGZlMjQxa21sRG9xLVlRUnQweGFMZTZ1ZHY2Nm5qdVBxMURmcENmU2tWbF9DcDhra2V4aXhhZEJ6bl9KV0d2MmtFNkRxdWx5QQ?oc=5",
+  "names": [],
+  "one_line": "A general news article references the Titanic.",
+  "recent": [
+   {
+    "published": "2026-12-15T09:06:44+00:00",
+    "source": "vijesti.me",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "vijesti.me"
+  ],
+  "title": "Titanik",
+  "topic": "Titanic reference article",
+  "us": false
+ },
  "titanic-india-box-office-record": {
   "alerted": null,
   "big_sent": false,
@@ -35853,42 +36068,6 @@
   "title": "How to make sure you get tornado warnings overnight",
   "topic": "Overnight tornado warning safety",
   "us": true
- },
- "toronto-cop-charged-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T13:01:19+00:00",
-  "brk_score": 5,
-  "eff": -57,
-  "first_seen": "2026-12-08T13:01:19+00:00",
-  "headlines": [
-   "Toronto cop charged after man seriously injured in collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T13:01:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOENicmlxcmVaYi1WMm1PU2JDZ2x4ZDBVTDY5aExjdS15SlgxeVNWS1FyUG9oNGh6YmhWREtyR3pqNTJ2RlFabGxwR0d3SkNkWEdRdGtzMzEyTE91Qms1ODljclF1aVJJTWFOVXFsZkE2cWdER1JFNzRway0wajhwS21kUGNDT09uU19CTTRhVmY4aDZ2cjZHR0N0N3hfSFlVaVBuTEt6ME1fSjBFdWhmOHZ2TGxYc2hjNjRYVmxnbnd1dGxLYmJz?oc=5",
-   "published": "2026-12-08T12:04:14+00:00",
-   "title": "Toronto cop charged after man seriously injured in collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOENicmlxcmVaYi1WMm1PU2JDZ2x4ZDBVTDY5aExjdS15SlgxeVNWS1FyUG9oNGh6YmhWREtyR3pqNTJ2RlFabGxwR0d3SkNkWEdRdGtzMzEyTE91Qms1ODljclF1aVJJTWFOVXFsZkE2cWdER1JFNzRway0wajhwS21kUGNDT09uU19CTTRhVmY4aDZ2cjZHR0N0N3hfSFlVaVBuTEt6ME1fSjBFdWhmOHZ2TGxYc2hjNjRYVmxnbnd1dGxLYmJz?oc=5",
-  "names": [],
-  "one_line": "A Toronto police officer has been charged after a man was seriously injured in a traffic collision.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:04:14+00:00",
-    "source": "TorontoToday.ca",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "TorontoToday.ca"
-  ],
-  "title": "Toronto cop charged after man seriously injured in collision",
-  "topic": "Toronto officer charged collision",
-  "us": false
  },
  "townsville-shipwreck-detective-stem-superstar": {
   "alerted": null,
@@ -37468,6 +37647,43 @@
   ],
   "title": "US Postal Service holiday shipping deadline is Dec. 17",
   "topic": "USPS holiday shipping deadline",
+  "us": true
+ },
+ "uss-abraham-lincoln-maintenance-arrival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-15T13:06:47+00:00",
+  "headlines": [
+   "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T13:06:47+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/uss-abraham-lincoln-new-homeport-kitsap/?utm_source=rss&utm_medium=rss&utm_campaign=uss-abraham-lincoln-new-homeport-kitsap",
+   "published": "2026-12-15T12:43:31+00:00",
+   "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance"
+  },
+  "link": "https://www.marineinsight.com/uss-abraham-lincoln-new-homeport-kitsap/?utm_source=rss&utm_medium=rss&utm_campaign=uss-abraham-lincoln-new-homeport-kitsap",
+  "names": [
+   "USS Abraham Lincoln"
+  ],
+  "one_line": "The Nimitz-class aircraft carrier USS Abraham Lincoln arrived at its new homeport to undergo scheduled maintenance.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:43:31+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance",
+  "topic": "USS Abraham Lincoln arrives for maintenance",
   "us": true
  },
  "uss-arkansas-sea-trials": {
