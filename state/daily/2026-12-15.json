@@ -1,5 +1,5 @@
 {
- "ai_calls": 232,
+ "ai_calls": 235,
  "alerts": [],
  "blocked": [
   {
@@ -1820,6 +1820,48 @@
    "story": "carnival-liberty-brooklyn-homeport-2028",
    "title": "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "spencer-house-fire",
+   "title": "Firefighters rescue man from burning Spencer home within minutes of arrival",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "suzanne-rees-cruise-death",
+   "title": "Suzanne Rees cruise death: Operator could face charges",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "indiana-jones-comic-dracula",
+   "title": "Marvel’s New Indiana Jones Comic Takes on the Dracula Legend",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "eamonn-holmes-funeral",
+   "title": "Funeral of broadcaster Eamonn Holmes held in church where he was baptised",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "aganan-flyover-opening",
+   "title": "𝗔𝗚𝗔𝗡𝗔𝗡 𝗙𝗟𝗬𝗢𝗩𝗘𝗥’𝗦 𝗦𝗢𝗨𝗧𝗛𝗕𝗢𝗨𝗡𝗗 𝗟𝗔𝗡𝗘 𝗧𝗢 𝗢𝗣𝗘𝗡 𝗗𝗘𝗖. 𝟭𝟲\n\nThe southbound lane of the Aganan Flyover will be opened to traffic on Wednesday, December 16, after 7 years since it started construction in 2019, the DPWH-6 confirmed.\n\nDPWH Secretary Giovanni Lopez will inspect and lead the partial opening tomorrow. | Rjay Zuriaga Castor",
+   "us": false
   }
  ],
  "morning_sent": true,
