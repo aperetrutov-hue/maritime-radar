@@ -1,10 +1,13 @@
-# News board — Tue 15 Dec 04:57 Vilnius
+# News board — Tue 15 Dec 05:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SCIENCE
-- **60** 🇺🇸 📹 **antarctica-ice-shelves-warning** — Polar scientists warned of potential catastrophic collapse risks facing Antarctica's two largest ice shelves.
-  - Angle: Scientists Issue Urgent Warning Over Potential Collapse of Antarctica's Two Largest Ice Shelves · Show: satellite imagery of ice shelves · Next: Scientific research publication
+- **66** 🇺🇸 📹 **Bennu asteroid sample phosphorus compounds** — Analysis of samples from asteroid Bennu revealed phosphorus chemistry essential to life, answering questions pursued for nearly 30 years.
+  - Angle: Asteroid Bennu Sample Reveals Phosphorus Compounds Essential to Life's Chemistry · Show: asteroid sample lab photos · Next: scientific paper publication
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tU2Z4UWxwZDRXR09hdG9EQ08tbFZSZ1ZZWDdaQ19mM0prRDMxMjBPUmc0Sk1xUXpTYUxQUnZhZmthOWdWMFhZX3RXcmQ3M1Z4WEV0dW5yS3ZnQQ?oc=5)
+- **60** 🇺🇸 📹 **Antarctica two largest ice shelves collapse warning** — Scientists have issued warnings regarding the potential collapse of Antarctica's two largest ice shelves.
+  - Angle: Scientists Warn Of Potential Collapse Of Antarctica's Two Largest Ice Shelves · Show: satellite ice shelf aerials · Next: research report release
   - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWW1sZmdBb1Z1MjFRT3g2TGpNN3V0RU1GdVpEZlBCYWY0YzdjZGhjcmx1b0tabmd3RkV3c29tNTh2Vk96aEtzQjhfOUZYWkpQeFZGbXdmSUhQWS1MaFZGVEZMRVdERlU4bG9SMW1zOGxFbEJEY1JvdHJScVN3VFhIYUo2SkRrMXkwQkdOODF2aWFCSXJBV2g0MVE4QUEtY0p0OGtYaDZSX2ZsaDFhTGY0U2diM1JSUk4xOFNtc08zZFdsdlBz?oc=5)
 - **49** **750-year-old bread Amazon** — Archaeologists have discovered 750-year-old bread made without grain buried underground in the Amazon.
   - Angle: Archaeologists Discover 750-Year-Old Grain-Free Bread Underground in the Amazon · Show: archaeological photos · Next: Peer-reviewed publication
