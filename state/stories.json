@@ -806,19 +806,19 @@
   "eff": 100,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Coast Guard Finalizes American Heritage Wreck Removal Plan",
    "Here's what we know about the salvage plan for the American Heritage cruise ship in New Orleans",
    "American Heritage Crash Moves to Federal Court",
    "US Coast Guard confirms plan for salvage of American Heritage",
    "Coast Guard announces plan to remove American Heritage from New Orleans riverfront",
-   "EMS workers honored for American Heritage riverboat rescue, dubbed the 'Miracle on the Mississippi'"
+   "EMS workers honored for American Heritage riverboat rescue, dubbed the 'Miracle on the Mississippi'",
+   "American Heritage wreck to be removed from New Orleans in sections"
   ],
   "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-15T04:43:41+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1pJeUhYVzlIT0xER1NOYkNFTVZhei1oUTBJM05wTjdNOTY2SFU4Z0tLdE5heVdHMTliUm5tNThPdGNiRGVKZEFrSzAweXNoeWJsLUE2anRDbUpIOTd2Tkszb0w0cFEyc0RrUmNtZnJENi1zeVd1RWEyVEtic1Q2RFIwRXg2MGpiSUs3TVgtdTl5bm91Ym5URVNzeFpDSzgwNXNQU1hyQzZyX2E1eFlpbEJMOGswQ2RnbkVpRk5PWWY0MV9ibndNRA?oc=5",
-   "published": "2026-12-15T04:24:46+00:00",
-   "title": "EMS workers honored for American Heritage riverboat rescue, dubbed the 'Miracle on the Mississippi'"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYndCRExkZTZZaWhpZU5tSlZ0Q21lMVJDZ3ZxRE14QzN2WUF4R2lKZDBCUXZmX1cwUGt5NmRoS2k0cGVEVHFJTW1naTg5eXpNbk43ZkZ1WVo2eWpNXzloMFRFVTdiTHZRSHctRjVBMk9KdmtWc0dQekhOOVZlREdWd1VyNEY0M0tCaXRJSTlnTHNCZEkzdzBKSElGOU1nWUk?oc=5",
+   "published": "2026-12-15T18:04:23+00:00",
+   "title": "American Heritage wreck to be removed from New Orleans in sections"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
   "names": [
@@ -830,13 +830,8 @@
   "one_line": "All passengers and crew are rescued after a riverboat capsizes following a collision with a tanker near New Orleans.",
   "recent": [
    {
-    "published": "2026-12-14T23:11:02+00:00",
-    "source": "WorkBoat",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T04:24:46+00:00",
-    "source": "WGNO",
+    "published": "2026-12-15T18:04:23+00:00",
+    "source": "Marine Log",
     "trade": false
    }
   ],
@@ -1934,40 +1929,6 @@
   "topic": "Baltic dry bulk index",
   "us": false
  },
- "baltic-dry-bulk-index-rises": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-08T18:11:32+00:00",
-  "headlines": [
-   "Baltic dry bulk index rises to two-month high across all segments"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-rises-to-two-month-high-across-all-segments",
-   "published": "2026-12-08T17:40:43+00:00",
-   "title": "Baltic dry bulk index rises to two-month high across all segments"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-rises-to-two-month-high-across-all-segments",
-  "names": [],
-  "one_line": "The Baltic dry bulk index rose to a two-month high across all segments.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:40:43+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Baltic dry bulk index rises to two-month high across all segments",
-  "topic": "Baltic dry bulk index rises",
-  "us": false
- },
  "baltic-klipper-cargo-loss-maib": {
   "alerted": null,
   "big_sent": false,
@@ -2699,30 +2660,37 @@
   "breaking": false,
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
-   "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels"
+   "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels",
+   "BIO-UV Group Secures New MSC World Class Orders as Cruise Demand Grows"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/biouv-group-supply-biosea-ballast-545089",
-   "published": "2026-12-15T15:05:00+00:00",
-   "title": "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels"
+   "link": "https://maritime-executive.com/article/bio-uv-group-secures-new-msc-world-class-orders-as-cruise-demand-grows",
+   "published": "2026-12-15T18:16:00+00:00",
+   "title": "BIO-UV Group Secures New MSC World Class Orders as Cruise Demand Grows"
   },
-  "link": "https://www.marinelink.com/news/biouv-group-supply-biosea-ballast-545089",
+  "link": "https://maritime-executive.com/article/bio-uv-group-secures-new-msc-world-class-orders-as-cruise-demand-grows",
   "names": [],
-  "one_line": "BIO-UV Group secures contracts to supply ballast water treatment systems to four additional MSC cruise vessels.",
+  "one_line": "BIO-UV Group secured additional ballast water treatment contracts for MSC World Class vessels.",
   "recent": [
    {
     "published": "2026-12-15T15:05:00+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T18:16:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "The Maritime Executive"
   ],
-  "title": "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels",
+  "title": "BIO-UV Group Secures New MSC World Class Orders as Cruise Demand Grows",
   "topic": "BIO-UV ballast treatment contract",
   "us": false
  },
@@ -5522,42 +5490,6 @@
   "topic": "Caspian Sea cargo ship rescue",
   "us": false
  },
- "castillo-de-bellver-tanker-anniversary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -10,
-  "first_seen": "2026-12-08T15:26:32+00:00",
-  "headlines": [
-   "The Hell of the Oil Tanker \"Castillo de Bellver\", 35 Years Later",
-   "The Oil Spill Nobody Owned"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:21:03+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/the-oil-spill-nobody-owned",
-   "published": "2026-12-08T18:15:00+00:00",
-   "title": "The Oil Spill Nobody Owned"
-  },
-  "link": "https://maritime-executive.com/article/the-oil-spill-nobody-owned",
-  "names": [],
-  "one_line": "An oil pollution disaster stemming from a grounded tanker at Al Qibliyyah has gone unclaimed and unowned for five months.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:15:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Puente de Mando",
-   "The Maritime Executive"
-  ],
-  "title": "The Oil Spill Nobody Owned",
-  "topic": "Castillo de Bellver oil tanker disaster",
-  "us": false
- },
  "caudwell-marine-ax300-diesel-outboard-launch": {
   "alerted": null,
   "big_sent": false,
@@ -6560,58 +6492,6 @@
   "topic": "Wind-to-hydrogen platform mooring",
   "us": false
  },
- "chinese-builder-launches-ships": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-08T08:20:27+00:00",
-  "headlines": [
-   "Chinese builder launches car carrier and containership on same day",
-   "Chinese yard lays keel of new 3,100TEU container vessel for Israel's XT Shipping",
-   "Construction begins on COSCO Shipping Energy's new 50,000DWT product tanker; sister's keel also laid",
-   "New 24,000TEU CMA CGM boxship begins maiden voyage from China"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
-   "published": "2026-12-08T17:29:58+00:00",
-   "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
-  "names": [],
-  "one_line": "The fourth of 10 dual-fuel container ships in the Yangzijiang series has begun its maiden voyage from China.",
-  "recent": [
-   {
-    "published": "2026-12-08T07:25:35+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T11:14:09+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T11:28:32+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T17:29:58+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China",
-  "topic": "Chinese shipyard launches dual-fuel vessels",
-  "us": false
- },
  "chinese-builder-psv-order": {
   "alerted": null,
   "big_sent": false,
@@ -7240,29 +7120,20 @@
    "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal",
    "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy",
    "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
-   "Sunken coal-laden vessel near Sundarbans yet to be salvaged"
+   "Sunken coal-laden vessel near Sundarbans yet to be salvaged",
+   "No salvage operation yet for sunken coal vessel in Sundarbans"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:51:29+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnBCdjBrQXRVSmhRYmtwcTRhUVo3X2hTQXBEZ2RnYVpiaDBQR3VOdks0eHpBX2NfeFpYX1ByZmxaSURFZUZORGlaOHZqdDVVajJ6SFB2a0w5SFR3NEV3N1dtTnljR0xRdHlGU2dwa0hLTTB3dlJTdnNMV2VkdFZwTVUwVWNVVjdXc2tqdzV1UWV0M3R5RzFKSmhLS3dRVWNmal9UM2JyLU0?oc=5",
-   "published": "2026-12-15T16:17:06+00:00",
-   "title": "Sunken coal-laden vessel near Sundarbans yet to be salvaged"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWGNJVkw0U2tfM24zOVV6NkNOdnA1ZzVhMU0ycWdoOVNIbUw5anZLblBtc1AyejBPaDB0blJ5MlJvT09RdG5pb3dRX0h2S1FOZ1ZmOWUweTdiTWNxQXI0V0x4R19QUQ?oc=5",
+   "published": "2026-12-15T18:00:00+00:00",
+   "title": "No salvage operation yet for sunken coal vessel in Sundarbans"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
   "names": [],
   "one_line": "A coal-laden ship sank near the Sundarbans, and the navy rescued all nine crew members.",
   "recent": [
-   {
-    "published": "2026-12-15T06:00:00+00:00",
-    "source": "The Climate Watch",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T05:28:41+00:00",
-    "source": "Hindusthan Samachar English",
-    "trade": false
-   },
    {
     "published": "2026-12-15T13:08:11+00:00",
     "source": "Nature World News",
@@ -7272,6 +7143,11 @@
     "published": "2026-12-15T16:17:06+00:00",
     "source": "United News of Bangladesh",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T18:00:00+00:00",
+    "source": "www.daily-sun.com",
+    "trade": false
    }
   ],
   "score": 50,
@@ -7280,7 +7156,8 @@
    "Hindusthan Samachar English",
    "Dhaka Tribune",
    "Nature World News",
-   "United News of Bangladesh"
+   "United News of Bangladesh",
+   "www.daily-sun.com"
   ],
   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
   "topic": "Coal cargo ship sinks",
@@ -7711,6 +7588,41 @@
   ],
   "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico",
   "topic": "Coast Guard medevac Resilient Lady cruise ship",
+  "us": true
+ },
+ "coast-guard-medevac-trawler-gulf": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "Watch: Coast Guard rescues ill fisherman from trawler in the Gulf"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWVkd21MRmM5SWRrUnBhbTBsTW45akFRa21zcXk0d2pTZmRKYUFZR3JWQ3BONEkyWjBsMDlKT2E5TXVqVlNUSEI2YkFxallsYUNFTUxucFNucDV5bUdZYWJ4S2dWLTFHa2lJcWRnb2RFZlV6cTZCR3ZXZVUwMGp1Vi1pZEo4LTE0SEZDWHkxLWt1OTFwd3fSAaoBQVVfeXFMUHhUb1dKbnFtOW5YR1NjbU9yWF9iS0pIeHRtTTUzSFlCNmh1NU44aklWS2YwVGNjbTB5bHVCaGFuRzNzM09VNUx2MkZGQVFSSDhMaDFRVGVEYjZta2tndFNYZGJQNXVsRXdOb3YxRTlxYlNjalBHc3F0T0ZrRG82X0w4TVNvX2ZWN08yb3d5WnBQMXBaeURxRTRncEVmdVlPel9yOUtCVXBac2c?oc=5",
+   "published": "2026-12-15T16:13:00+00:00",
+   "title": "Watch: Coast Guard rescues ill fisherman from trawler in the Gulf"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWVkd21MRmM5SWRrUnBhbTBsTW45akFRa21zcXk0d2pTZmRKYUFZR3JWQ3BONEkyWjBsMDlKT2E5TXVqVlNUSEI2YkFxallsYUNFTUxucFNucDV5bUdZYWJ4S2dWLTFHa2lJcWRnb2RFZlV6cTZCR3ZXZVUwMGp1Vi1pZEo4LTE0SEZDWHkxLWt1OTFwd3fSAaoBQVVfeXFMUHhUb1dKbnFtOW5YR1NjbU9yWF9iS0pIeHRtTTUzSFlCNmh1NU44aklWS2YwVGNjbTB5bHVCaGFuRzNzM09VNUx2MkZGQVFSSDhMaDFRVGVEYjZta2tndFNYZGJQNXVsRXdOb3YxRTlxYlNjalBHc3F0T0ZrRG82X0w4TVNvX2ZWN08yb3d5WnBQMXBaeURxRTRncEVmdVlPel9yOUtCVXBac2c?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard successfully rescued and medevaced an ill fisherman from a trawler in the Gulf.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:13:00+00:00",
+    "source": "ABC7 WWSB",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "ABC7 WWSB"
+  ],
+  "title": "Watch: Coast Guard rescues ill fisherman from trawler in the Gulf",
+  "topic": "Coast Guard trawler medevac",
   "us": true
  },
  "coast-guard-migrant-smuggling-miami": {
@@ -10584,40 +10496,6 @@
   "topic": "Disney Fantasy medical evacuation delay",
   "us": true
  },
- "disney-magic-panama-canal-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-08T18:11:32+00:00",
-  "headlines": [
-   "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWVXMTQxMjRieUJyRVk3OE5LWkJUdEFBQm1fVTdEMjlZdnA1QTM1NzdvZnlCV203VVNjLWgwOWRIRmdSTl90Ukh5YWZwekc1cUEweE1TTk9VMTZQazJCTVMzVm9CaklHYUpwdEptclROVnJRMjEtSEhETEZyNTA4WUVtMWU3bnJ0Q3ZONE1ubFBXa1MxbmZORGxRQVUwMG16Y2FrT1dST25PM2RILTUzMm1FcExySU1mQ1hMOWw1ZS1nMHRENDU2SldJcGdnaU5RY09peUpieWNHaFUzbUVhS3NNVQ?oc=5",
-   "published": "2026-12-08T17:58:31+00:00",
-   "title": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWVXMTQxMjRieUJyRVk3OE5LWkJUdEFBQm1fVTdEMjlZdnA1QTM1NzdvZnlCV203VVNjLWgwOWRIRmdSTl90Ukh5YWZwekc1cUEweE1TTk9VMTZQazJCTVMzVm9CaklHYUpwdEptclROVnJRMjEtSEhETEZyNTA4WUVtMWU3bnJ0Q3ZONE1ubFBXa1MxbmZORGxRQVUwMG16Y2FrT1dST25PM2RILTUzMm1FcExySU1mQ1hMOWw1ZS1nMHRENDU2SldJcGdnaU5RY09peUpieWNHaFUzbUVhS3NNVQ?oc=5",
-  "names": [],
-  "one_line": "A trip log details the first day of a 14-night Panama Canal cruise aboard the Disney Magic.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:58:31+00:00",
-    "source": "The Disney Cruise Line Blog",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "The Disney Cruise Line Blog"
-  ],
-  "title": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026",
-  "topic": "Disney Magic Panama Canal cruise trip log",
-  "us": true
- },
  "dix-hills-tanker-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -10665,32 +10543,39 @@
   "breaking": false,
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
-   "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO"
+   "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
+   "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/dnv-awards-two-noise-class-notations-545084",
-   "published": "2026-12-15T14:35:18+00:00",
-   "title": "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO"
+   "link": "https://maritime-executive.com/article/eps-rs-atlantico-delivered-with-dnvs-silent-e-and-quiet-notations",
+   "published": "2026-12-15T18:18:00+00:00",
+   "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations"
   },
-  "link": "https://www.marinelink.com/news/dnv-awards-two-noise-class-notations-545084",
+  "link": "https://maritime-executive.com/article/eps-rs-atlantico-delivered-with-dnvs-silent-e-and-quiet-notations",
   "names": [
    "RS Atlantico"
   ],
-  "one_line": "DNV has awarded Silent(E) and Quiet class notations to the newbuild RS Atlantico.",
+  "one_line": "Eastern Pacific Shipping's newbuild RS Atlantico received DNV's Silent(E) and Quiet class notations.",
   "recent": [
    {
     "published": "2026-12-15T14:35:18+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T18:18:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 15,
+  "score": 30,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "The Maritime Executive"
   ],
-  "title": "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
+  "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
   "topic": "RS Atlantico noise class notations",
   "us": false
  },
@@ -11709,42 +11594,6 @@
   "topic": "Ethanol engines for bulk carriers",
   "us": false
  },
- "eymard-marine-mv-steel-city": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-08T18:21:03+00:00",
-  "headlines": [
-   "Eymard Marine Construction and Repair Builds M/V Steel City"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:21:03+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/eymard-marine-construction-repair-builds-544893",
-   "published": "2026-12-08T17:55:51+00:00",
-   "title": "Eymard Marine Construction and Repair Builds M/V Steel City"
-  },
-  "link": "https://www.marinelink.com/news/eymard-marine-construction-repair-builds-544893",
-  "names": [
-   "Steel City"
-  ],
-  "one_line": "Eymard Marine Construction & Repair completed the new vessel M/V Steel City for Hines Furlong Line at its Harvey, Louisiana shipyard.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:55:51+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Eymard Marine Construction and Repair Builds M/V Steel City",
-  "topic": "Eymard Marine builds M/V Steel City",
-  "us": true
- },
  "eymard-marine-steel-city-tug": {
   "alerted": null,
   "big_sent": false,
@@ -12471,6 +12320,39 @@
   "title": "VIDEO: Fleet Nuclear in nuclear barge partnership with Hanwha Ocean",
   "topic": "Shipyard nuclear barges",
   "us": true
+ },
+ "fleet-nuclear-hanwha-ocean-nuclear-barge": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/fleet-nuclear-and-hanwha-ocean-partner-on-nuclear-barge-demonstration-plant",
+   "published": "2026-12-15T18:14:00+00:00",
+   "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant"
+  },
+  "link": "https://maritime-executive.com/article/fleet-nuclear-and-hanwha-ocean-partner-on-nuclear-barge-demonstration-plant",
+  "names": [],
+  "one_line": "Fleet Nuclear and Hanwha Ocean partnered to build a nuclear barge demonstration plant.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:14:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
+  "topic": "Nuclear barge demonstration",
+  "us": false
  },
  "fleetzero-aet-hybrid-osv": {
   "alerted": null,
@@ -14482,6 +14364,41 @@
   "topic": "Personal essay about grandmother",
   "us": false
  },
+ "grant-county-tanker-accident-evacuation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "Half-mile radius of Grant County being evacuated due to tanker accident"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDNwRzFOYzFiRy1aLTlKMWJoQ1RHaTdxbmw4VXRlYUxGLTNpU09NbU5TTF9zSlZZOFpMTXd4alRydXppMHlLU0JadVdWV2dVajFqZF95VVI4ZWNRZEQtWHNoQjNabjBJWEg3SGhEQUFWU3JDanQ3RTJLYlJaQ2RHbUZQY0JPeVg0a0VtQzBUVEpWNVg1RWFBUHN3cmJUSDVRYnF6UWxRMWXSAa4BQVVfeXFMUDlEeE1sQkNGRFNUVzJzZzNKemtqay05d3JjMzhMdE5Qc1Zza1VRRHUwQmNyd0ViNkg0UkdPR1dRZXdGbHRTaHd0Y1BmTWlQbVNjaDItc09leWo0Q1hOTl9ZNXpQaDFVV2t6WDNNSWJUNXpTdGxTNEpldm1IN19GQ2hraGVRTG9IbG9fZXN6V29Zb1FFV2plWFVHVjMwN3NjNzlwRDVwQ2RIVFZxNVVB?oc=5",
+   "published": "2026-12-15T17:25:56+00:00",
+   "title": "Half-mile radius of Grant County being evacuated due to tanker accident"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDNwRzFOYzFiRy1aLTlKMWJoQ1RHaTdxbmw4VXRlYUxGLTNpU09NbU5TTF9zSlZZOFpMTXd4alRydXppMHlLU0JadVdWV2dVajFqZF95VVI4ZWNRZEQtWHNoQjNabjBJWEg3SGhEQUFWU3JDanQ3RTJLYlJaQ2RHbUZQY0JPeVg0a0VtQzBUVEpWNVg1RWFBUHN3cmJUSDVRYnF6UWxRMWXSAa4BQVVfeXFMUDlEeE1sQkNGRFNUVzJzZzNKemtqay05d3JjMzhMdE5Qc1Zza1VRRHUwQmNyd0ViNkg0UkdPR1dRZXdGbHRTaHd0Y1BmTWlQbVNjaDItc09leWo0Q1hOTl9ZNXpQaDFVV2t6WDNNSWJUNXpTdGxTNEpldm1IN19GQ2hraGVRTG9IbG9fZXN6V29Zb1FFV2plWFVHVjMwN3NjNzlwRDVwQ2RIVFZxNVVB?oc=5",
+  "names": [],
+  "one_line": "A half-mile radius in Grant County is being evacuated following a tanker accident.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:25:56+00:00",
+    "source": "WBOY.com",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "WBOY.com"
+  ],
+  "title": "Half-mile radius of Grant County being evacuated due to tanker accident",
+  "topic": "Grant County tanker accident",
+  "us": true
+ },
  "great-barrier-reef-bleaching-heat": {
   "alerted": null,
   "big_sent": false,
@@ -15241,6 +15158,33 @@
   ],
   "title": "Hyde County EMS will assess individual patient needs during Hatteras Inlet ferry suspension",
   "topic": "Hatteras Inlet ferry suspension",
+  "us": true
+ },
+ "hazle-township-copper-wire-heist": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "PSP investigating $61,144 copper wire heist at PPL site in Hazle Twp."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3ZES3RhX3pFc1oyV0VoZUpkdE9vTXNuY2NFTk55c1F2a2RpMXpVcUJBSS1ZS1Y3aEpjOHdlVEpzWG9OaWRMR3pqNnQ3TlVhWDRTVUJWS2RZX1d4X1JlYXN4NDlYTjh0LXhfUXlnX3EwNGJKUk8yMXVHZGlaTjN6bjJvVTdRalFqZWdDajhwTEd3OHRraGV5M3BvaWxDOElOREJfY1BvZnF6dktQclpJ?oc=5",
+   "published": "2026-12-15T00:54:58+00:00",
+   "title": "PSP investigating $61,144 copper wire heist at PPL site in Hazle Twp."
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3ZES3RhX3pFc1oyV0VoZUpkdE9vTXNuY2NFTk55c1F2a2RpMXpVcUJBSS1ZS1Y3aEpjOHdlVEpzWG9OaWRMR3pqNnQ3TlVhWDRTVUJWS2RZX1d4X1JlYXN4NDlYTjh0LXhfUXlnX3EwNGJKUk8yMXVHZGlaTjN6bjJvVTdRalFqZWdDajhwTEd3OHRraGV5M3BvaWxDOElOREJfY1BvZnF6dktQclpJ?oc=5",
+  "names": [],
+  "one_line": "Pennsylvania State Police are investigating a copper wire heist at a utility site.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Standard-Speaker"
+  ],
+  "title": "PSP investigating $61,144 copper wire heist at PPL site in Hazle Twp.",
+  "topic": "Copper wire theft investigation",
   "us": true
  },
  "hc-directs-igp-coast-guard-missing-person": {
@@ -16006,6 +15950,41 @@
   "topic": "Houston Ship Channel history",
   "us": true
  },
+ "huron-east-two-vehicle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "Serious two-vehicle crash under investigation in Huron East"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDZlaUlERTZpdzU5Z2xTNHMwTGVmclVfRXFwRjBFY29xdlZxMzFSNU9BMGxnRVNrVW1xeG5CRVdCYTRKcnZKejFRTEJYRG9uZVJHM3hBME1wRTVsV2hlSldDWkdsYVh0Z2dReFhRV1BDNEduMEVXV2VjTW1UN1p6QnB6M2o4QmZPc1VTdEJLcmxDWUpORDdyQndNTXlKbWc?oc=5",
+   "published": "2026-12-15T18:09:33+00:00",
+   "title": "Serious two-vehicle crash under investigation in Huron East"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDZlaUlERTZpdzU5Z2xTNHMwTGVmclVfRXFwRjBFY29xdlZxMzFSNU9BMGxnRVNrVW1xeG5CRVdCYTRKcnZKejFRTEJYRG9uZVJHM3hBME1wRTVsV2hlSldDWkdsYVh0Z2dReFhRV1BDNEduMEVXV2VjTW1UN1p6QnB6M2o4QmZPc1VTdEJLcmxDWUpORDdyQndNTXlKbWc?oc=5",
+  "names": [],
+  "one_line": "Police are investigating a serious two-vehicle collision in Huron East.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:09:33+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Serious two-vehicle crash under investigation in Huron East",
+  "topic": "Huron East vehicle crash",
+  "us": false
+ },
  "hyattsville-teen-fatal-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16671,30 +16650,39 @@
   "breaking": false,
   "first_seen": "2026-12-15T17:08:56+00:00",
   "headlines": [
-   "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park"
+   "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park",
+   "New tourist transfer ferry Fitzroy Flyer II goes to work"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T17:08:56+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
    "link": "https://www.marinelink.com/news/incat-crowther-tourism-ferry-enters-545096",
    "published": "2026-12-15T16:42:46+00:00",
    "title": "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park"
   },
-  "link": "https://www.marinelink.com/news/incat-crowther-tourism-ferry-enters-545096",
-  "names": [],
-  "one_line": "A new tourist transfer ferry enters service in the Great Barrier Reef Marine Park.",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1lwWE5jbHBqeUlMRF82MFp3c2wwWUI3eEdtZkxjZEJacFcwRE85M3Zvdm1TNkVrQ0NVVU81eTU5T0NsUlJWQUNJTmhoZWd4WTl4SHhTUzJCYVF5TzBrSU9UTk9PN3BBajZnS2JUdk1rMWxycWFSYnhQUWdaNzh0ZWdBMmMtRFN4OTJEVHpib3VzOWp3cnFlOEt1b25FQThWQVVF?oc=5",
+  "names": [
+   "Fitzroy Flyer II"
+  ],
+  "one_line": "The new tourist transfer ferry Fitzroy Flyer II has officially entered service.",
   "recent": [
    {
     "published": "2026-12-15T16:42:46+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T15:18:43+00:00",
+    "source": "Marine Log",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Marine Log"
   ],
-  "title": "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park",
+  "title": "New tourist transfer ferry Fitzroy Flyer II goes to work",
   "topic": "New tourist ferry service",
   "us": false
  },
@@ -17110,50 +17098,6 @@
   "topic": "ISA GTO 100 yacht",
   "us": false
  },
- "island-evolution-sea-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-08T12:22:42+00:00",
-  "headlines": [
-   "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
-   "Island Offshore’s first hybrid construction vessel begins sea trials"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:21:03+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/island-evolution-hybrid-sea-trials",
-   "published": "2026-12-08T18:01:18+00:00",
-   "title": "Island Offshore’s first hybrid construction vessel begins sea trials"
-  },
-  "link": "https://www.marinelink.com/news/island-offshores-hybrid-construction-544878",
-  "names": [
-   "Island Evolution",
-   "Island Explorer"
-  ],
-  "one_line": "Island Offshore's new hybrid construction vessel Island Evolution begins sea trials ahead of delivery.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:07:22+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T18:01:18+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "MarineLink",
-   "Baird Maritime"
-  ],
-  "title": "Island Offshore's Hybrid Construction Vessel Begins Sea Trials (Video)",
-  "topic": "hybrid construction vessel sea trials",
-  "us": false
- },
  "isle-of-wight-boat-driver-alcohol-tragedy": {
   "alerted": null,
   "big_sent": false,
@@ -17542,24 +17486,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T16:51:29+00:00",
+  "brk_at": "2026-12-15T18:36:19+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
    "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
    "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
    "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
    "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
-   "The tails of 2 planes collide at JFK Airport leaving 3 people hurt"
+   "The tails of 2 planes collide at JFK Airport leaving 3 people hurt",
+   "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:51:29+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHI3VE1hZGlVVjVNZnZ3SVlqZEtQWEU2aTlfT19xZ1RwUnh3d0ZSbEdPRzJld3RBX0xOWHBlRlVtTm9NWEdUei05YUpUcTd1YW5mT3BfNHZkbDRVMzRsTUZ3bWlickdTYWN4R19ZUEVTM19WXzZkcG1pRGpqc2tEZTVNa2lHLWUtQ3JJQkhkOE1yRnNFTkN3bERmZnJHXy1DbGdYbzZDeDhnQjlvUTlERVQ1MXNKM1RBdzJ6ckpGRGVJMTBsbTJsZHVTR1NIV0Zia3ViS3Z5blpwRWRqQzB3SDNPSlRETy02d0xZ?oc=5",
-   "published": "2026-12-15T15:17:54+00:00",
-   "title": "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTh3ck9hVEQ4akZnYk5QdkVRaXFucUZxQW5ySzdTTUZmbDJHWXVDR290VVFmUS1lazNCaFdVTkFSak13MHFpM3pERGFYbERKaFRvQnRRUUFDTlR5WGdUZVg1SGNsREJ0UVFZSVFNXzA3b21yZUd3VWJ2ZFVBU3hrTkNZTDB4cWFMejRSRXpzbkh6ZjZvaWpOV1RwTVlkNnhKRmRKVW1oZEk?oc=5",
+   "published": "2026-12-15T15:25:26+00:00",
+   "title": "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
   "names": [],
@@ -17594,13 +17538,19 @@
     "published": "2026-12-15T13:19:00+00:00",
     "source": "BlueRidgeNow.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T15:25:26+00:00",
+    "source": "Hollywood Unlocked",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
    "vijesti.me",
-   "BlueRidgeNow.com"
+   "BlueRidgeNow.com",
+   "Hollywood Unlocked"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -17967,6 +17917,39 @@
   "title": "20-year-old moped passenger critically injured in Kapahulu collision",
   "topic": "Kapahulu moped collision",
   "us": true
+ },
+ "karachi-port-dredging-campaign": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "100-day dredging campaign restores Karachi Port channel depth"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/marine-projects/dredging/karachi-port-channel-depth-restored",
+   "published": "2026-12-15T18:15:22+00:00",
+   "title": "100-day dredging campaign restores Karachi Port channel depth"
+  },
+  "link": "https://www.bairdmaritime.com/marine-projects/dredging/karachi-port-channel-depth-restored",
+  "names": [],
+  "one_line": "A 100-day dredging campaign successfully restored channel depth at Karachi Port.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:15:22+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "100-day dredging campaign restores Karachi Port channel depth",
+  "topic": "Karachi Port channel dredging",
+  "us": false
  },
  "karachi-water-tanker-motorcycle-crash": {
   "alerted": null,
@@ -21838,49 +21821,6 @@
   "topic": "Mecca vehicle collision",
   "us": false
  },
- "mediterranean-migrant-boat-rammed": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T11:49:36+00:00",
-  "brk_score": 45,
-  "eff": -15,
-  "first_seen": "2026-12-08T11:49:36+00:00",
-  "headlines": [
-   "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
-   "Ships have become frontline rescue service for migrants trying to reach Europe"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:21:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSllSWDNFblBnZHlBWkxQcndvVUMzeUdtQjViYjhYRGpnbWpJeEludjBfS1JpZEdpYjF4UF92Z0FEUF9YX3l4UENZWExPZ2lIQ0N0eDJoeTd5T2RidnVQMkFFNTBWaGV3TjhHR2VOZHcyQlFDZzFiUVdRNE9CTlBrYXc5NHNtYmFsRjQtVUZfWlFhU2VfU2JKMUpxbHRxVEVFNHVlU2RpcEtQUjVxcThrQVhKZFdKa3F5NV8wel9WOGw5WDVOWGRodktrMTU?oc=5",
-   "published": "2026-12-08T14:18:39+00:00",
-   "title": "Ships have become frontline rescue service for migrants trying to reach Europe"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1HbDVuVy1jWGhVYWpyWUttU0ctVl9GaDFNd3RSOXFUR2IxdlVZcF9yamZuNkUwalRXSGpVXzFRQjl0M0ozTVlfcXI5ZUpWM0FHRXRUV3FXMGdLZWhFcjdGU0JTQnRZd1VFM0VjVy1DSGI5NkRUaUUwclVwT0diTGl6OXk2bnVPcTdRTlo2WndxTFBlT0p5WHJjYzlkNXJ0cEVuVmw1UndLbWkzWnRHdk1kTlNTcmEzM3VqUFFfYV9HbGPSAcgBQVVfeXFMUE5UTlVqMXNfY25uOVdSSk1BNW1aQmZ2Nkplb1NsUDVmQXFHUWFBTEtaOXFBbmxnR2Y0eUQ2OTJRWUotbDFRdVBVaTVtM1BqNVVBXzZlNG5zcWR2aktfbEJNeHRHUUduWGZMQ1Uwb21Nc0Q4bFE5V1hEWHZiVkpDVm96RlBidU1Bb1FTMnZvTTF6ZmNtWXEwTEFXa2R1Y3ZmQ1hiNWxhU3dJbDZYdTZfMkQza3NPTHNRRGtmN0VSSWc4WlhiT0JJaHc?oc=5",
-  "names": [],
-  "one_line": "A patrol boat rams a dinghy carrying 60 migrants after an interception in the Mediterranean Sea.",
-  "recent": [
-   {
-    "published": "2026-12-08T11:13:22+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T14:18:39+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Daily Mail",
-   "TradeWinds News"
-  ],
-  "title": "Dinghy carrying 60 migrants is rammed by patrol boat after being intercepted in the Mediterranean",
-  "topic": "Migrant boat rammed in Mediterranean",
-  "us": false
- },
  "mein-schiff-3-norway-cancellation": {
   "alerted": null,
   "big_sent": false,
@@ -23985,34 +23925,6 @@
   ],
   "title": "MV Maa Maritime Museum Planned at Tenneti Park",
   "topic": "MV Maa Maritime Museum",
-  "us": false
- },
- "n1-kroonstad-weighbridge-plate-stolen": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-08T18:11:32+00:00",
-  "headlines": [
-   "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTelRRXzUxVWIwcTFrUEtVZENUMTI4SDNJOTRNcFFXdy02a09NMzZDdjZKWnN5Z25ZYkUwVXk3Q2VXbUpKaVk5NDZnOEF0elZYdVlRZWxqQVJiMl9GVU1ScV9pNXg4MnRjdFRBX1FYNNIBdEFVX3lxTE5zdmZwSTVLRk5naFJzYUN1b0dzY3dRUExTTmZwaXc5bjhoMmQzWDdPcUdPVTRmNnBXTVhIX21qaXZ2TTN1al90Y0hlT3VJVzZvLTVXMkJvVjVsWGVOX3dCS0NLSUYxS2VEb3VXazVUdFpwazRU?oc=5",
-   "published": "2026-12-08T04:17:00+00:00",
-   "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad"
-  },
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTelRRXzUxVWIwcTFrUEtVZENUMTI4SDNJOTRNcFFXdy02a09NMzZDdjZKWnN5Z25ZYkUwVXk3Q2VXbUpKaVk5NDZnOEF0elZYdVlRZWxqQVJiMl9GVU1ScV9pNXg4MnRjdFRBX1FYNNIBdEFVX3lxTE5zdmZwSTVLRk5naFJzYUN1b0dzY3dRUExTTmZwaXc5bjhoMmQzWDdPcUdPVTRmNnBXTVhIX21qaXZ2TTN1al90Y0hlT3VJVzZvLTVXMkJvVjVsWGVOX3dCS0NLSUYxS2VEb3VXazVUdFpwazRU?oc=5",
-  "names": [],
-  "one_line": "A stolen weighbridge plate created a dangerous hazard on the N1 near Kroonstad.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "SA Trucker"
-  ],
-  "title": "Stolen Weighbridge Plate Leaves Dangerous Hazard On N1 Near Kroonstad",
-  "topic": "stolen weighbridge plate hazard",
   "us": false
  },
  "nagaur-tanker-bike-collision": {
@@ -28580,48 +28492,6 @@
   "topic": "Pigeon Forge holiday dinner shows",
   "us": true
  },
- "pilot-leaflets-cuba-everglades-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -15,
-  "first_seen": "2026-12-07T12:07:15+00:00",
-  "headlines": [
-   "Pilot flies again after dropping leaflets over Cuba",
-   "Pilot who dropped leaflets over Cuba may be planning another mission",
-   "Pilot linked to plane that flew over Cuba makes new claims",
-   "Pilot who flew over Cuba dropping leaflets crash landed in the Everglades",
-   "Canadian pilot who dropped leaflets over Havana declared missing in Everglades",
-   "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://loosecannon.substack.com/p/havana-leaflet-dude-previously-wanted",
-   "published": "2026-12-08T17:35:23+00:00",
-   "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)"
-  },
-  "link": "https://loosecannon.substack.com/p/havana-leaflet-dude-previously-wanted",
-  "names": [],
-  "one_line": "A Canadian pilot previously known for leaflet drops previously attempted to sail to Cuba in a houseboat.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:35:23+00:00",
-    "source": "Loose Cannon",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "CBS News",
-   "NBC 6 South Florida",
-   "NewsBreak: Local News & Alerts",
-   "Loose Cannon"
-  ],
-  "title": "Havana-Leaflet Dude Previously Wanted To Sail to Madagascar in This Houseboat (Video)",
-  "topic": "Pilot safe amid Everglades search",
-  "us": true
- },
  "pipe-freezing-temperature": {
   "alerted": null,
   "big_sent": false,
@@ -29089,24 +28959,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T16:51:29+00:00",
+  "brk_at": "2026-12-15T18:36:19+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T07:28:13+00:00",
   "headlines": [
-   "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
    "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
    "Hazardous container removed from Maersk ship in LA port",
    "LAFD and US Coast Guard Respond to Chemical Release on Container Ship in Port",
    "LAFD, Coast Guard Respond to Chemical Release on Container Ship",
-   "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles"
+   "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
+   "Hazardous Container Removed from Maersk Vessel in Port of LA"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:51:29+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0VVTmo2VW5VbzVPX2N6Q0pFSFdjTE53WnRJVGw3TFVtUzVTVHpRSlpaSHpNck52Y25CRU5SdWtVOENXOTIzeVM4RnlFeHFDTEVVTVhWOU03QnZuc0QwZlNpVGpaZVdzQ3JrVHJ3LW84UHh4WWJHTFR4b05lWmdJVW1lNk4xamctNzRfb2FNUnQwcmVxbTRjNVc3Uzk3TXF1RzduOUoyNFJEMzBHZUtoeVVR?oc=5",
-   "published": "2026-12-15T15:44:26+00:00",
-   "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles"
+   "link": "https://maritime-executive.com/article/hazardous-container-removed-from-maersk-vessel-in-port-of-la",
+   "published": "2026-12-15T18:09:11+00:00",
+   "title": "Hazardous Container Removed from Maersk Vessel in Port of LA"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
@@ -29146,6 +29016,11 @@
     "published": "2026-12-15T15:44:26+00:00",
     "source": "gCaptain",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T18:09:11+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 65,
@@ -29154,7 +29029,8 @@
    "CBS News",
    "Seatrade Maritime News",
    "MyNewsLA.com",
-   "gCaptain"
+   "gCaptain",
+   "The Maritime Executive"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
@@ -30171,40 +30047,6 @@
   "topic": "Hybrid offshore vessel energy-recovery crane",
   "us": false
  },
- "remembering-the-edmund-fitzgerald": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-08T18:30:42+00:00",
-  "headlines": [
-   "Remembering the Edmund Fitzgerald"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:30:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83blZBQVNTTXhycjF6YlczQlNPRmFrLTZDQWdHNlRwZEYzcHlzQUpJQldBR1B0R2JrOVdtZ0JLdldhaTNKYXNMRVd3UkQydE5uQXd0bEE5SkxubGd1R3NRaTEzZThkblhhMFA4eDd1RzNiQkxyY3c?oc=5",
-   "published": "2026-12-08T13:59:50+00:00",
-   "title": "Remembering the Edmund Fitzgerald"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83blZBQVNTTXhycjF6YlczQlNPRmFrLTZDQWdHNlRwZEYzcHlzQUpJQldBR1B0R2JrOVdtZ0JLdldhaTNKYXNMRVd3UkQydE5uQXd0bEE5SkxubGd1R3NRaTEzZThkblhhMFA4eDd1RzNiQkxyY3c?oc=5",
-  "names": [],
-  "one_line": "An article looks back at the history and memory of the shipwrecked Edmund Fitzgerald.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:59:50+00:00",
-    "source": "Hope College",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Hope College"
-  ],
-  "title": "Remembering the Edmund Fitzgerald",
-  "topic": "Remembering the Edmund Fitzgerald",
-  "us": true
- },
  "resolute-grounding-fishguard-bay": {
   "alerted": null,
   "big_sent": false,
@@ -30557,6 +30399,39 @@
   "topic": "Sea turtle deaths in Romblon",
   "us": false
  },
+ "rouen-ocean-season-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T18:36:19+00:00",
+  "headlines": [
+   "Rouen Ends 2026 Ocean Season with Most Passengers Since 2019"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T18:36:19+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/rouen-ends-2026-ocean-season-with-most-passengers-since-2019/",
+   "published": "2026-12-15T18:30:22+00:00",
+   "title": "Rouen Ends 2026 Ocean Season with Most Passengers Since 2019"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/rouen-ends-2026-ocean-season-with-most-passengers-since-2019/",
+  "names": [],
+  "one_line": "Rouen concluded its 2026 ocean cruise season with its highest passenger total since 2019.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:30:22+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Rouen Ends 2026 Ocean Season with Most Passengers Since 2019",
+  "topic": "Rouen cruise season record",
+  "us": false
+ },
  "royal-caribbean-meyer-turku-icon-8-9": {
   "alerted": null,
   "big_sent": false,
@@ -30780,72 +30655,6 @@
   ],
   "title": "New locally-built USVs to be delivered to Royal Danish Navy by year-end",
   "topic": "Royal Danish Navy USVs delivery",
-  "us": false
- },
- "royal-navy-autonomous-mine-neutralising-system": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-08T00:06:11+00:00",
-  "headlines": [
-   "Royal Navy turns North Sea tech into mine hunting robots",
-   "Royal Navy ready to send robot submersibles after sea mines, keeping sailors out of the minefield",
-   "Royal Navy ready to deploy its first autonomous mine neutralising system",
-   "From North Sea oil rigs to sea mines: Drones repurposed so Navy can make seas safe",
-   "British Navy to Deploy its First Autonomous Mine Neutralizing System",
-   "Royal Navy says autonomous mine neutralisation system ready to deploy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:30:42+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/royal-navy-mako-mine-neutralisation",
-   "published": "2026-12-08T18:13:36+00:00",
-   "title": "Royal Navy says autonomous mine neutralisation system ready to deploy"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTAxb1Y4U3NKTUVrNklFZHc0TG1RQkRVU3FjTFdpNFJTcW56S2wxSFBBb05YOGZ3QmZjWWp1Nk5ORExfOUQzV09FRGswd2xzYjF0SlNkb012aXR1VGtZR0RHR3A4UWVKQzhhc1BYU3JweTJoUG8xUkpHZVJGOURPcWxpTmczcU5fdW8tVWQ5WnRNZVZoMXo0UDBNTjhjQjVMaVFyVndDcUZMN1ljS1ZYUzhkVFE5U21hRWtOdUwyNA?oc=5",
-  "names": [],
-  "one_line": "The Royal Navy prepares to deploy its first autonomous mine neutralising system to keep personnel safe.",
-  "recent": [
-   {
-    "published": "2026-12-08T10:55:22+00:00",
-    "source": "Defence Industry Europe",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T09:43:53+00:00",
-    "source": "Royal Navy",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T11:29:02+00:00",
-    "source": "Forces News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T10:33:52+00:00",
-    "source": "Defense Mirror",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T18:13:36+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Portsmouth News",
-   "Joint Forces News",
-   "The Scotsman",
-   "Defence Industry Europe",
-   "Royal Navy",
-   "Forces News",
-   "Defense Mirror",
-   "Baird Maritime"
-  ],
-  "title": "“Keeping our naval personnel safe” Royal Navy ready to deploy its first autonomous mine neutralising system",
-  "topic": "Royal Navy autonomous mine system",
   "us": false
  },
  "runaway-car-i70-frisco": {
@@ -35418,32 +35227,39 @@
   "breaking": false,
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
-   "World's Largest Electric Escort Tug Arrives in Gothenburg"
+   "World's Largest Electric Escort Tug Arrives in Gothenburg",
+   "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-15T18:36:19+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/worlds-largest-electric-escort-tug-545080",
-   "published": "2026-12-15T13:49:53+00:00",
-   "title": "World's Largest Electric Escort Tug Arrives in Gothenburg"
+   "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
+   "published": "2026-12-15T18:18:00+00:00",
+   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg"
   },
-  "link": "https://www.marinelink.com/news/worlds-largest-electric-escort-tug-545080",
+  "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
   "names": [
    "Svitzer Balder"
   ],
-  "one_line": "The world's largest battery-powered escort tug, Svitzer Balder, arrives at the Port of Gothenburg.",
+  "one_line": "The world's largest battery-driven escort tug, Svitzer Balder, arrived at the Port of Gothenburg.",
   "recent": [
    {
     "published": "2026-12-15T13:49:53+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T18:18:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 50,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "The Maritime Executive"
   ],
-  "title": "World's Largest Electric Escort Tug Arrives in Gothenburg",
+  "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
   "topic": "World's largest electric tug arrives",
   "us": false
  },
@@ -38595,40 +38411,6 @@
   ],
   "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine",
   "topic": "US Coast Guard orders icebreaker engine assessment",
-  "us": true
- },
- "uscg-marine-incident-reporting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-08T18:11:32+00:00",
-  "headlines": [
-   "You are involved in a “minor” Marine Incident…So you think!"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:11:32+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
-   "published": "2026-12-08T16:14:35+00:00",
-   "title": "You are involved in a “minor” Marine Incident…So you think!"
-  },
-  "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
-  "names": [],
-  "one_line": "An advisory highlights when mariners should report minor marine incidents to the U.S. Coast Guard.",
-  "recent": [
-   {
-    "published": "2026-12-08T16:14:35+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "You are involved in a “minor” Marine Incident…So you think!",
-  "topic": "reporting minor marine incidents to USCG",
   "us": true
  },
  "uscg-news-release-archive": {

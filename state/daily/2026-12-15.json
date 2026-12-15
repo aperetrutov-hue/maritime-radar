@@ -1,5 +1,5 @@
 {
- "ai_calls": 336,
+ "ai_calls": 341,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Qatar's LNG Exports Closely Linked to its Iran War Mediation Effort"
+  },
+  {
+   "conf": 50,
+   "reason": "Yemeni Coast Guard intercepting a smuggling boat in a conflict zone area",
+   "title": "Yemeni Coast Guard Seizes Smuggling Boat Off Ras Amran"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker hit by a drone while loading fuel near an Iraqi port during regional conflict",
+   "title": "Tanker hit by drone while loading fuel near Iraqi port"
   }
  ],
  "items": [
@@ -2204,6 +2214,111 @@
    "score": 15,
    "story": "lake-diefenbaker-aircraft-collision-report",
    "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "american-heritage-new-orleans",
+   "title": "American Heritage wreck to be removed from New Orleans in sections",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "fleet-nuclear-hanwha-ocean-nuclear-barge",
+   "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Hazardous Container Removed from Maersk Vessel in Port of LA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jfk-plane-collision",
+   "title": "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-medevac-trawler-gulf",
+   "title": "Watch: Coast Guard rescues ill fisherman from trawler in the Gulf",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hazle-township-copper-wire-heist",
+   "title": "PSP investigating $61,144 copper wire heist at PPL site in Hazle Twp.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "huron-east-two-vehicle-crash",
+   "title": "Serious two-vehicle crash under investigation in Huron East",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dnv-noise-class-notations-rs-atlantico",
+   "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "svitzer-balder-electric-tug-gothenburg",
+   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "bio-uv-msc-ballast-treatment-contract",
+   "title": "BIO-UV Group Secures New MSC World Class Orders as Cruise Demand Grows",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "grant-county-tanker-accident-evacuation",
+   "title": "Half-mile radius of Grant County being evacuated due to tanker accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "incat-crowther-ferry-great-barrier-reef",
+   "title": "New tourist transfer ferry Fitzroy Flyer II goes to work",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "No salvage operation yet for sunken coal vessel in Sundarbans",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "rouen-ocean-season-2026",
+   "title": "Rouen Ends 2026 Ocean Season with Most Passengers Since 2019",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "karachi-port-dredging-campaign",
+   "title": "100-day dredging campaign restores Karachi Port channel depth",
    "us": false
   }
  ],
