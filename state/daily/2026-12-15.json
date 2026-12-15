@@ -1,5 +1,5 @@
 {
- "ai_calls": 144,
+ "ai_calls": 146,
  "alerts": [],
  "blocked": [
   {
@@ -1106,6 +1106,48 @@
    "score": 25,
    "story": "matsya-6000-deep-sea-submersible",
    "title": "Explained | Human deep sea submersible ‘Matsya 6000’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dong-fang-offshore-sov-sea-trials",
+   "title": "Dong Fang Offshore's New SOV Starts Sea Trials Ahead of January Delivery",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "madrid-seville-rail-reopening",
+   "title": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "qatar-lng-production-resume",
+   "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pembroke-house-fire",
+   "title": "One person dead after house fire in Pembroke",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "martins-ferry-basketball-broadcast",
+   "title": "Martins Ferry vs HCHS - Boys Varsity Basketball 02/05/2027 | Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cement-smuggling-arrests",
+   "title": "10 ‘smugglers’ with 700 bags cement held",
    "us": false
   }
  ],
