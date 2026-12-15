@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -241,6 +241,76 @@
    "score": 10,
    "story": "worlds-oldest-person-dies",
    "title": "Born before Titanic, U.S. woman who has outlived all her children makes history as world’s oldest person",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sr-14-newhall-avenue-collision",
+   "title": "Pickup trucks collide on SR 14 at Newhall Avenue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "i90-tanker-crash-multiple-vehicles",
+   "title": "Video shows tanker crash involving 10 vehicles on I-90",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "nashville-showboat-final-journey",
+   "title": "Famous Nashville Showboat to Make Final Journey Tomorrow",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shad-khan-kismet-megayacht",
+   "title": "5 things to know about Jaguars owner Shad Khan’s Kismet megayacht",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-georgetown-rescues-mariners",
+   "title": "Coast Guard Station Georgetown rescues three mariners off Little River, South Carolina [Image 3 of 3]",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "bodies-recovered-aircraft-off-oia",
+   "title": "Two bodies recovered from wrecked aircraft off Oia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "No air pollution in Sozopol from the damaged tanker Kairos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "kootenai-river-casino-fireworks-blast",
+   "title": "Kootenai River casino fireworks celebration turns into blastoff during setup",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "royal-caribbean-meyer-turku-icon-8-9",
+   "title": "Royal Caribbean orders two additional cruise ships from Finnish builder",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "greer-18-wheeler-highway-crash",
+   "title": "Crews respond after 18-wheeler slides off highway in Greer",
    "us": true
   }
  ],
