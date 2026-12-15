@@ -7325,58 +7325,6 @@
   "topic": "Coast Guard cruise ship medevac",
   "us": true
  },
- "coast-guard-medevac-resilient-lady": {
-  "alerted": "2026-12-08T23:30:49+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T23:30:49+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 7,
-  "first_seen": "2026-12-08T18:40:27+00:00",
-  "headlines": [
-   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of",
-   "Coast Guard medevacs Resilient Lady cruise ship passenger 123 nautical miles northwest of Aguadilla, Puerto Rico",
-   "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:30:49+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
-   "published": "2026-12-08T23:04:29+00:00",
-   "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico"
-  },
-  "link": "https://www.cruisehive.com/coast-guard-hoists-woman-from-virgin-voyages-ship-off-puerto-rico/227860",
-  "names": [
-   "Resilient Lady"
-  ],
-  "one_line": "The U.S. Coast Guard airlifted a 60-year-old female passenger from the cruise ship Resilient Lady off Puerto Rico.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:30:37+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T18:30:37+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T23:04:29+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "United States Coast Guard News (.mil)",
-   "Cruise Hive"
-  ],
-  "title": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico",
-  "topic": "Coast Guard medevac Resilient Lady cruise ship",
-  "us": true
- },
  "coast-guard-medevac-trawler-gulf": {
   "alerted": null,
   "big_sent": false,
@@ -14127,18 +14075,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_at": "2026-12-15T23:36:24+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-15T18:36:19+00:00",
   "headlines": [
-   "Half-mile radius of Grant County being evacuated due to tanker accident"
+   "Half-mile radius of Grant County being evacuated due to tanker accident",
+   "Crash, fuel spill prompts evacuations in Grant County"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-15T23:36:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDNwRzFOYzFiRy1aLTlKMWJoQ1RHaTdxbmw4VXRlYUxGLTNpU09NbU5TTF9zSlZZOFpMTXd4alRydXppMHlLU0JadVdWV2dVajFqZF95VVI4ZWNRZEQtWHNoQjNabjBJWEg3SGhEQUFWU3JDanQ3RTJLYlJaQ2RHbUZQY0JPeVg0a0VtQzBUVEpWNVg1RWFBUHN3cmJUSDVRYnF6UWxRMWXSAa4BQVVfeXFMUDlEeE1sQkNGRFNUVzJzZzNKemtqay05d3JjMzhMdE5Qc1Zza1VRRHUwQmNyd0ViNkg0UkdPR1dRZXdGbHRTaHd0Y1BmTWlQbVNjaDItc09leWo0Q1hOTl9ZNXpQaDFVV2t6WDNNSWJUNXpTdGxTNEpldm1IN19GQ2hraGVRTG9IbG9fZXN6V29Zb1FFV2plWFVHVjMwN3NjNzlwRDVwQ2RIVFZxNVVB?oc=5",
-   "published": "2026-12-15T17:25:56+00:00",
-   "title": "Half-mile radius of Grant County being evacuated due to tanker accident"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXBxN2JpU05HVkVPMzdMUk42LTdHRzVVWW9ZYkxVUEJfaUpza3dibmZTb2NZNzk5bFZQMnpibkZDQ0sxTEJQZTQ5OV9uOEZNekFka0NwX21IOXVfTEg0WjJtYV9FSDAyNFN2LUdxUXk1WGtWT3dKSTNNUHhyQlhVTmpIcUZaclVLcm1yei12VlBpcFJZeFI1aXdYQlpONGlvbFY5ME1CX052MGxpa282WnE3Q182SlVURV9pRC1fR3VBcno2WXVyWU5wNzFBdjlRa0xkTHpnMTA3YW83NUE?oc=5",
+   "published": "2026-12-15T17:52:00+00:00",
+   "title": "Crash, fuel spill prompts evacuations in Grant County"
   },
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDNwRzFOYzFiRy1aLTlKMWJoQ1RHaTdxbmw4VXRlYUxGLTNpU09NbU5TTF9zSlZZOFpMTXd4alRydXppMHlLU0JadVdWV2dVajFqZF95VVI4ZWNRZEQtWHNoQjNabjBJWEg3SGhEQUFWU3JDanQ3RTJLYlJaQ2RHbUZQY0JPeVg0a0VtQzBUVEpWNVg1RWFBUHN3cmJUSDVRYnF6UWxRMWXSAa4BQVVfeXFMUDlEeE1sQkNGRFNUVzJzZzNKemtqay05d3JjMzhMdE5Qc1Zza1VRRHUwQmNyd0ViNkg0UkdPR1dRZXdGbHRTaHd0Y1BmTWlQbVNjaDItc09leWo0Q1hOTl9ZNXpQaDFVV2t6WDNNSWJUNXpTdGxTNEpldm1IN19GQ2hraGVRTG9IbG9fZXN6V29Zb1FFV2plWFVHVjMwN3NjNzlwRDVwQ2RIVFZxNVVB?oc=5",
   "names": [],
@@ -14148,11 +14097,17 @@
     "published": "2026-12-15T17:25:56+00:00",
     "source": "WBOY.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T17:52:00+00:00",
+    "source": "The Cumberland Times-News",
+    "trade": false
    }
   ],
   "score": 55,
   "sources": [
-   "WBOY.com"
+   "WBOY.com",
+   "The Cumberland Times-News"
   ],
   "title": "Half-mile radius of Grant County being evacuated due to tanker accident",
   "topic": "Grant County tanker accident",
@@ -17180,44 +17135,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_at": "2026-12-15T23:36:24+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
    "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
    "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
    "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
    "The tails of 2 planes collide at JFK Airport leaving 3 people hurt",
-   "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries"
+   "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries",
+   "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-15T23:36:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTh3ck9hVEQ4akZnYk5QdkVRaXFucUZxQW5ySzdTTUZmbDJHWXVDR290VVFmUS1lazNCaFdVTkFSak13MHFpM3pERGFYbERKaFRvQnRRUUFDTlR5WGdUZVg1SGNsREJ0UVFZSVFNXzA3b21yZUd3VWJ2ZFVBU3hrTkNZTDB4cWFMejRSRXpzbkh6ZjZvaWpOV1RwTVlkNnhKRmRKVW1oZEk?oc=5",
-   "published": "2026-12-15T15:25:26+00:00",
-   "title": "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEhkRFUzdW1VYVByZThFZ0h2SE43NTdpYnRCNFZxWEpZSkJiby05aFNpNWNTelhCUU5CbUVKR2J0aFFfbmdINV9lU2hJdDVSR0ZfTG92MnV0YllCa25zZjg5S3drUFNWcmVtbzNjZldBT0JVRTM0d01hd3RxQWxIN0R6cnVzVE1qVUxaOE5mUXhnZzZtV2l4SEFFb0EwMGVMSFg3T3A3NExaN2U4TS1GVzVjZ0lSZWx1d282UkQ1bW5pRDJ4WmpjNUhIRDdSQ1Z1aXJn?oc=5",
+   "published": "2026-12-15T23:34:18+00:00",
+   "title": "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
   "names": [],
   "one_line": "Two planes collide on the JFK Airport tarmac, resulting in three injuries.",
   "recent": [
-   {
-    "published": "2026-12-15T07:48:13+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T08:58:54+00:00",
-    "source": "vijesti.me",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T11:19:46+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-15T12:48:34+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -17237,6 +17177,11 @@
     "published": "2026-12-15T15:25:26+00:00",
     "source": "Hollywood Unlocked",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T23:34:18+00:00",
+    "source": "www.foreignpolicyjournal.com",
+    "trade": false
    }
   ],
   "score": 65,
@@ -17244,7 +17189,8 @@
    "NewsBreak: Local News & Alerts",
    "vijesti.me",
    "BlueRidgeNow.com",
-   "Hollywood Unlocked"
+   "Hollywood Unlocked",
+   "www.foreignpolicyjournal.com"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -21808,47 +21754,6 @@
   "topic": "Metrolink train pedestrian strike",
   "us": true
  },
- "miami-hot-car-infant-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T04:57:21+00:00",
-  "brk_score": 5,
-  "eff": -48,
-  "first_seen": "2026-12-08T01:33:06+00:00",
-  "headlines": [
-   "3-month-old girl found dead in a hot car in North Miami Beach, police say",
-   "3-month-old baby found dead inside of hot car amid record hot temperatures in North Miami Beach",
-   "‘It is painful': Baby found dead inside hot vehicle in North Miami Beach",
-   "Experts discuss prevention after baby girl found dead in hot car in North Miami Beach",
-   "What happened? Questions remain after baby found dead in hot car"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:30:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3FLLXhhazJLeWZuXzVQOS1aSmEwYzdZT3Q1aWhQQjZyQ19haUk5Z0tJNzJDazJ4VzlkZmk3S00zM0tfX1k0SWlTNjVvRGhpOXlYM05BektxMko5TjlzZlZ2WW9ocExhUHhpQy1pVEhqTENycXoySFlicVRrWTFHaDl1Vno3TXIyVzJySjJJck1aTndBbEJueGlzWmhnd0F1YkI3dFJ4VzV6SDRWSUZObWU1T3fSAbwBQVVfeXFMT2pqY2dqYkJzeG5ObTdJWjZNdnNENUlhU0R0XzNnRWhLVFRQRV9wRVVURjlaOWxQZ1RYVHQ1cDc4NlJLQVB6NXNtOWNyWXJyQ1VFVDc4RGFWLUdpZUNDTmJtRS1nbFdZYUZQQXhzS2h2ME5ZcEo5cVowMHhMMUFUSEFKNGR3MC1UVllKOWhLV3V2UnlYeC02MlNXbVE3M1phaHRnQzNSd1U1WUxGcE54MGFVUDI1TjU2STlITjE?oc=5",
-   "published": "2026-12-08T22:47:37+00:00",
-   "title": "What happened? Questions remain after baby found dead in hot car"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEwwSl9IQ2VYcXU3QVIwYk5Ed3pGbTNReXVlUG1hazFvWTB0YXNQSmhMQzB4ZVBCeGdoUWdwS2FrdnpVMURrZFpTLTFIZzFRTHBaLUg3RThZdGtsQU5zMkxQSF92QncybEhsRlZ0clhQaDRkbVdmZzRYX1NOOGJWMVI3Z0JTYWVuWmU5UVNGQWI5ZVRjV1dUV1RhbmpKeS1neHdtc1hUdVFXM2NpM3c?oc=5",
-  "names": [],
-  "one_line": "A three-month-old girl was found dead in a hot car in North Miami Beach.",
-  "recent": [
-   {
-    "published": "2026-12-08T22:47:37+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News",
-   "NBC 6 South Florida"
-  ],
-  "title": "3-month-old girl found dead in a hot car in North Miami Beach, police say",
-  "topic": "Infant hot car death",
-  "us": true
- },
  "miami-underwater-art-installation": {
   "alerted": null,
   "big_sent": false,
@@ -26366,6 +26271,39 @@
   "topic": "Okay Madam production briefing",
   "us": false
  },
+ "oklahoma-taser-citation-thrown-out": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T23:36:24+00:00",
+  "headlines": [
+   "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T23:36:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UOFd0Y0xKS3E0cFFmbDhZbGdPV3ByX252ajJETXNhODluaHp6Q2lablBwNk55cHc1Mm81T3BSVlV2dTBVbkQ3bV9tZWhBajdZbzBSeEV1VlBEU3NfdkpraFhWQlhFZmlFdDBBR09uSnphN0l2?oc=5",
+   "published": "2026-12-15T11:56:34+00:00",
+   "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UOFd0Y0xKS3E0cFFmbDhZbGdPV3ByX252ajJETXNhODluaHp6Q2lablBwNk55cHc1Mm81T3BSVlV2dTBVbkQ3bV9tZWhBajdZbzBSeEV1VlBEU3NfdkpraFhWQlhFZmlFdDBBR09uSnphN0l2?oc=5",
+  "names": [],
+  "one_line": "A citation was thrown out against an Oklahoma woman who was shocked multiple times with a Taser during a traffic stop.",
+  "recent": [
+   {
+    "published": "2026-12-15T11:56:34+00:00",
+    "source": "The Mercury",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+  "topic": "Traffic stop Taser citation dismissed",
+  "us": true
+ },
  "okotoks-impaired-driving-bail": {
   "alerted": null,
   "big_sent": false,
@@ -30309,63 +30247,6 @@
   "topic": "Passenger reports influencer feeding seagulls",
   "us": true
  },
- "royal-caribbean-sixth-icon-class": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -3,
-  "first_seen": "2026-12-07T16:39:00+00:00",
-  "headlines": [
-   "Royal Caribbean’s Sixth Icon Class Ship Officially Underway After Steel-Cutting Ceremony",
-   "RCI-Royal Caribbean begins construction of 6th Icon Class ship at Meyer Turku",
-   "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
-   "Royal Caribbean Begins Construction of Sixth Icon Class Cruise Ship",
-   "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World",
-   "Meyer Turku cuts steel for Royal Caribbean’s sixth Icon-class cruise ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:30:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUNWMjlZaC16VzZDbmVOTUF6VndaaEhlbFNKTHRHU0Z6bi10QmxBVGFDOFpMcmtoUzJaVWhKVWRaZGJQaEhxWVpTZXNYTFJuVjNlaWFVOTVjSTRoa1FEX2t5ckxCdlhCMm05eHVfQV91ZjdwVTNPdzhxdzZpWjB4V3Zxenh5TG9aZFVaUkxSTnMwbV9yQld3QkhsRmgtTTVIM1lLT1Z3Qk1pUjdsWnp4aHpwOFd5NV8xMXE3VVpJVFh2UQ?oc=5",
-   "published": "2026-12-08T21:06:05+00:00",
-   "title": "Royal Caribbean Begins Construction on Sixth Icon Class Cruise Ship, Tied for Biggest in the World"
-  },
-  "link": "https://www.cruisemapper.com/news/17029-royal-caribbean-begins-construction-sixth-icon-class-ship",
-  "names": [],
-  "one_line": "Royal Caribbean has begun construction on its sixth Icon-class ship at Meyer Turku.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:38:03+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T15:55:41+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T21:06:05+00:00",
-    "source": "People.com",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Cruise Industry News",
-   "Cruise Hive",
-   "Travel Pulse",
-   "Yahoo",
-   "Data Portuaria",
-   "CruiseMapper cruise news",
-   "Rus Tourism News",
-   "People.com",
-   "Portnews"
-  ],
-  "title": "RCI-Royal Caribbean begins construction of 6th ICON ship at Meyer Turku",
-  "topic": "Sixth Icon-class ship construction",
-  "us": true
- },
  "royal-danish-navy-usvs-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -30640,49 +30521,6 @@
   ],
   "title": "SAAM Atalaya Joins SAAM Towage Panama Fleet",
   "topic": "New tugboat in Panama",
-  "us": true
- },
- "sabine-river-boat-adrift-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T23:30:49+00:00",
-  "brk_score": 50,
-  "eff": -8,
-  "first_seen": "2026-12-08T18:30:42+00:00",
-  "headlines": [
-   "Search underway for missing Orange man after boat found adrift in Sabine River",
-   "Orange man missing after going fishing in Sabine River"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:30:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGJtZGxpNDBqN2xHX2JrNFZ6bzlLMEFYQ2drQ1N5VVZmRmNaM2pLX2RKMnNReXVMNXNRaGxjdFd1aTRFdHpDSHFHa0tDdzZfVVhNdWlUbEIyem1sUWhqankyQWRXTFhvdkNnejE1NzJtTXI1N2VCUmhudWxobHVtLUZyUzd0YnlRMFVwa0pObDJsSE9SNGJPTGp2b3ZfMnZxWGVaWTRLVW0xTUk?oc=5",
-   "published": "2026-12-08T18:13:18+00:00",
-   "title": "Orange man missing after going fishing in Sabine River"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeldjWC1wYmhObm84ZTY2dmEtaE1kazg4UUYxRXI5RDdvazUxbHhKem1FWTBVSXFmaThMYkdXMW4wSzZPTXotRVQ5N1N1dmxPX29mV21NNFdWRkYyb1hyZ2NmRE5xQXdvX1RGSWxOR2Z1SzhFNldLR3RJdFZPYmVxT3hSOGpId005WGl3T0YxVVF2TlRMZVo0aDVvVVluendya3Vyemx1ZjJKS3ppVFpIVm02emwzMWhseDE2aDhmWjh3YUtEbXFqcV9wRjlVRUc3NXRIT21Ud3UwZThnY0lUeHc2ckN5OWhYNnZFamhmbTQ4RkkzdWJRcHRBZkY4dFprRGxnRQ?oc=5",
-  "names": [],
-  "one_line": "A search is underway for a missing man after his boat was found adrift in the Sabine River.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:08:00+00:00",
-    "source": "easttexasbanner.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T18:13:18+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "easttexasbanner.com",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Search underway for missing Orange man after boat found adrift in Sabine River",
-  "topic": "Search for missing man in Sabine River",
   "us": true
  },
  "sagay-motorbanca-rescue-philippines": {

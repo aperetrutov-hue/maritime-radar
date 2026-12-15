@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 55,
  "alerts": [],
  "blocked": [
   {
@@ -167,6 +167,27 @@
    "score": 35,
    "story": "port-of-la-methyl-bromide-container-leak",
    "title": "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "grant-county-tanker-accident-evacuation",
+   "title": "Crash, fuel spill prompts evacuations in Grant County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jfk-plane-collision",
+   "title": "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oklahoma-taser-citation-thrown-out",
+   "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
    "us": true
   }
  ],
