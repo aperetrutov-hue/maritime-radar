@@ -4,10 +4,10 @@
   "first": "2026-12-14T05:02:54+00:00",
   "last_check": "2026-12-15T12:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0Y4VlVNVExXZmNJeWIyTlRiZEltcFoyRjlHTnNsLXBsQUJ1X0l5WUc3OGxvM1NJZGpDU3VZc3VuVndjZzZIVFAxcE5neWxhQUVrTjBXV3VVajVFZ1pnYzFXcnZPeXhvVXk1YzM3UTdJQ0drdHg3dHVnbTY2QnIyRlNHT3I4TFFLNHNLSXlMNGZCdUxVVXdqLXJ6a2llbjJlWGV0bUF5dnhLUGZqVmRzNDhQU2czLWsxZkRVUFdoRWh5VDkxaHJ4VlpSOGNsbm1IMHFz?oc=5",
-  "next": "Official federal cyber agency briefing",
-  "next_date": "2026-12-17",
+  "next": "CISA security advisory update",
+  "next_date": "2026-12-18",
   "niche": "TECH",
-  "one_line": "AI-driven cyber attacks targeted roughly 80 U.S. government websites and the Mississippi Department of Transportation.",
+  "one_line": "AI-driven cyber attacks targeted approximately 80 U.S. government websites and state infrastructure agencies.",
   "topic": "US agencies Microsoft flaw hack",
   "waves": [
    {
@@ -57,7 +57,7 @@
  "alabang-helicopter-crash": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:19:22+00:00",
-  "last_check": "2026-12-15T11:01:04+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUpGQng2VHMxLXk2TktxX2RsdVQ0a2pzS19PcGdWbkRFRE80VjNfYmdHXzhldktZM1Y2VDlyMmVQNUYxcmR6ZEN0cFhXZ0tSS284c18teG5nbGt1bndBYzZwNHZ5OGNDbXh2RnN6ZDlkdU1ZMkNZVDdoZVRoZmNrcGJGX1N4OU1XYXNYZnZOdFBLNnVXYnJzM2YtWEpPckdURktuYkNlSVN3LVpVT09RaEZublhSNkhVc1RhQg?oc=5",
   "next": "CAAP preliminary crash report",
   "next_date": "2027-01-15",
@@ -81,10 +81,10 @@
   "first": "2026-12-13T11:19:30+00:00",
   "last_check": "2026-12-15T12:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV05SUUZINEtVODVkcW11NEJnYmJMcmZYT2YxX211U1lpclJ5OWV2ZDFHMjAwVGphS1VkZk5wZUtXYTh4UmF1MHhvcUY1aHFlTFVGVC1VY2k2bHpoNHZva3JLdmtGajlwUUZnNDJiOHVrT2hvOUg0ckFyQ0tsQVBBTGp5dnhSaG1VZVprdVNjSlRsLURvTk02b1FKRTN1N2lWZUt5akpvQVhGVWxmZlRMeS12WVIwQVllN3lvMDBB?oc=5",
-  "next": "court response filing",
-  "next_date": "2027-01-15",
+  "next": "court hearing",
+  "next_date": "2027-01-20",
   "niche": "OTHER",
-  "one_line": "The family of a backcountry skier killed in California's deadliest avalanche near Castle Peak filed a lawsuit against the guiding company alleging safety failures.",
+  "one_line": "The family of a backcountry skier killed in California's deadliest avalanche near Castle Peak filed a lawsuit against the guiding company.",
   "topic": "California avalanche lawsuit",
   "waves": [
    {
@@ -124,13 +124,13 @@
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
-  "last_check": "2026-12-15T11:01:04+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
   "link": "https://youtu.be/ilk6Cy95pMg",
-  "next": "Tunnel inspection completion report",
+  "next": "Tunnel repair timeline and official investigation findings",
   "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "Inspectors check burned Carlin Tunnels on I-80 in Nevada as bodycam footage reveals inside conditions.",
-  "topic": "Carlin Tunnel fire investigation",
+  "one_line": "Investigators and police released 3D footage and bodycam views from the severe Carlin Tunnel fire on I-80 in Nevada.",
+  "topic": "Carlin Tunnel fire Nevada",
   "waves": [
    {
     "at": "2026-12-14T10:00:56+00:00",
@@ -168,6 +168,15 @@
     "outlets": 8,
     "size": 8,
     "what": "Bodycam video shows the police response to the fiery 15-vehicle crash that partially collapsed the I-80 Carlin Tunnel in Nevada."
+   },
+   {
+    "at": "2026-12-15T17:18:40+00:00",
+    "headline": "Utah truck driver recounts fiery crash in eastern Nevada tunnel",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMTdGckZjWWc2aGpZSU1lUWJrcmFoUkhQNXFWTC1ScDFiaHAzdzIwX0F6V2V5cy1tMms1Vks1MUlHd1UzZ1hFVThSclAxLVZZRVRJbWtkMjFoOVJVa2hxVk5SZmg1OGRYNmxMTmF2QWRrWkFJM2lOb25NYXFLU2x5NVVHc2JxZXhGSDJROTE5Njljb19TN3c?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "what": "Nevada Highway Patrol and investigators released bodycam footage showing the response to the 15-vehicle crash and fire inside the Carlin Tunnels."
    }
   ]
  },
@@ -175,11 +184,11 @@
   "added": "2026-12-14T11:56:59+00:00",
   "first": "2026-12-13T23:56:59+00:00",
   "last_check": "2026-12-15T12:57:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalNUSzVJcWlWRkhhYXJUd0pKanA1anVzMFRFeWN5LXJXQkhsaFRjVGFKMWJwQWNPNW5YYjY4QTQ2RlZvNWdjRS1pX2RVd2xtNHA5RHNDQXR1OFZYMnNnZkQtRWhXSHFHRldaSkxCbUxtMjkxU3dqTVJGdUFwMXpIZFpLOW1GTDhPR0cyODlPdGJIRGdDdHZjcnpfd0lnZkw2dndRTTFWbHU2MVZNeDJ4Y0MxeFljWUduQm9NVw?oc=5",
-  "next": "NWS damage survey report",
-  "next_date": "2026-12-18",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUdSQmM2WU1ucTFxRjVYaGdhOTFiaFRFckZNUXVGRVZNblRWdDlsZjhmV2VURHg5bEp0RWR0MmQ2dE1zVkR0WjBUUVNqWmRJUlNLNEtrOFlJNHk2UWNPZjRnZm41bVF4UlhVWkVyLURNTmtWMmtzV3BDTk1xMTZ6TWgtOWVrSXZPS2RRSnQ3bjI2N2ZfTjhkcWxvdG1zc2V0dnU2NmdSZWZUMUU3b2NSSDZUSURPNHFVdzdXRlVQMkIwbmphdFVGNjRYLWhyNmg4NlFGcUxGSUZRS2VJ?oc=5",
+  "next": "Damage assessment report",
+  "next_date": "2026-12-17",
   "niche": "WEATHER",
-  "one_line": "A severe storm and tornado warning damaged multiple structures near Skyline in Jackson County, Alabama, with no injuries initially reported.",
+  "one_line": "Severe storm damage was reported in Jackson County, Alabama following a Monday evening tornado warning.",
   "topic": "Jackson County Alabama tornado damage",
   "waves": [
    {
@@ -257,10 +266,10 @@
   "first": "2026-12-15T02:00:00+00:00",
   "last_check": "2026-12-15T12:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldrZHZvMUthbGprd1RFOEJkUXl1dkZ3OWVhYXl0Ykkwa1BGSkJneHVLc2xYRWtVcVpBTTVvUWVOWDJHMzZaZkZaMEEtSE9scjBweC1nVDMxZHF6R0JCSmN5QV9oTFdudVlfWGE0Vmh6Q1A5UjZSMUpUU3k2eXhOVnB3d1NYc2ZxY0ZmLUZ3Ri02bTl2YmZNSHo0bjhHVXhv0gGmAUFVX3lxTE5BTjJ1WHNHaEVSMlNVZmtBdmVFbHFmcDMwWEdTSUJnNnV2SmhzdGxLbzU4WjZsb1o0TjhoTF9zNzl0aWdFZGpiel9FOG1kX2d4cTY2bUFpSGgzVXpTYUF3Ml9xZ3B1cmJCelp2UkEyNXhhaS1VZC1QcVIwVFMyNm9Oc2Z5bkt0MjQ5d2FhZFl4bkZWQTQycnhSeEZvTF94RWw5WXJZUXc?oc=5",
-  "next": "coroner ID release",
-  "next_date": "2026-12-18",
+  "next": "Coroner identification and video release",
+  "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "CHP officers fatally shot a knife-wielding man on the eastbound 10 Freeway in Rosemead, triggering major lane closures and traffic jams.",
+  "one_line": "A knife-wielding man was fatally shot by CHP officers on the eastbound 10 Freeway in Rosemead, prompting major lane closures.",
   "topic": "CHP shooting 10 Freeway Rosemead",
   "waves": []
  },
@@ -375,7 +384,7 @@
   "next": "Project groundbreaking",
   "next_date": "2027-03-01",
   "niche": "ENG",
-  "one_line": "A massive $11 billion project plans to demolish a major industrial urban disaster zone.",
+  "one_line": "A massive $11 billion megaproject plan aims to demolish one of the most troubled locations on earth.",
   "topic": "Demolition project documentary",
   "waves": []
  },
@@ -385,7 +394,7 @@
   "last_check": "2026-12-15T14:43:32+00:00",
   "link": "https://youtu.be/jJtZrWX8Wwc",
   "niche": "CELEB",
-  "one_line": "Devastated Ruth Langsford walks behind television legend Eamonn Holmes's coffin at his funeral.",
+  "one_line": "A devastated Ruth Langsford walked behind TV legend Eamonn Holmes's coffin at his funeral service.",
   "topic": "Eamonn Holmes funeral",
   "waves": [
    {
@@ -515,11 +524,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-13T10:44:38+00:00",
   "last_check": "2026-12-15T11:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMldsbXM5SXNtOHJfOFVPQUpqWXBaanR6NmZhVFBSdFlqNy1TZVJnSlJ5RVgwSi1tNXVmTVVSVEtUVHRnNWRJUFJMUTBhWkxRUXhJMFpPRU80bFV4R1hRckpiR3VHazZSbU8yTlR4QjRmbXpscW1DMjYwUFpVSkVPczI4dVFuUGlMeDdSV1pvcG05aFE3OXJRYVpZTVRKVUtsTUdsRFN2N2x4VDFqbkx1Q19rckdQRWs?oc=5",
-  "next": "FAA preliminary incident report",
-  "next_date": "2027-01-14",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSW5TSDRhYldBNHlCYzZJcXhILWM3SkhpdU1hVUVMWFZBakhORGxtcF8xMGVjbFM2cHhOU1dCaEh6R2UwYko4ZGw3SGJncWRLMU16M0Y2RWdCWXhmeFJucUNobF9TbzktWXJtLXhNWXZfX2lSbmpSeHQyS0xJX29XcWVHNXhGeGJ4d253OGpZbWxheEZNZmF2UXgyM3o5Sk1odGxYMlJyQmg?oc=5",
+  "next": "NTSB report",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "A plane flipped upside down during an emergency landing on a Florida beach.",
+  "one_line": "A small aircraft flipped completely upside down during an emergency landing on a Florida beach.",
   "topic": "Plane flips on Florida beach",
   "waves": [
    {
@@ -569,8 +578,8 @@
   "next": "investigation report",
   "next_date": "2027-02-14",
   "niche": "ENG",
-  "one_line": "The NYPD hosted a holiday toy drive to assist displaced families affected by the fatal Flatbush building collapse in Brooklyn.",
-  "topic": "Brooklyn building collapse toy drive",
+  "one_line": "The NYPD held a holiday toy drive to support families affected by the deadly Flatbush building collapse in Brooklyn.",
+  "topic": "Flatbush building collapse toy drive",
   "waves": [
    {
     "at": "2026-12-14T23:34:13+00:00",
@@ -599,12 +608,12 @@
   "added": "2026-12-15T10:12:44+00:00",
   "first": "2026-12-14T11:24:44+00:00",
   "last_check": "2026-12-15T16:42:06+00:00",
-  "link": "https://youtu.be/VZGp2_M7d18",
-  "next": "Damage assessment and power restoration",
-  "next_date": "2026-12-16",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05N1plWlF4cVVSYjUzV1ZvbmV2QmVodFVBM3NwMVFiTFlKSjBuYlpVZGtXdEVwMGJOWXpBQkFsNWxDUkxYYV9Zb3JfRExUWFJ3U0xOaWZiVHlxbi1oN1d6Zk5KUUhOQ0hQS1hja1d0eUwzVGZzTng2VnNRazg?oc=5",
+  "next": "NWS tornado survey report",
+  "next_date": "2026-12-17",
   "niche": "WEATHER",
-  "one_line": "Powerful severe storms and confirmed tornadoes strike Florida, leaving tens of thousands without power and triggering widespread flood warnings.",
-  "topic": "Florida severe weather tornadoes",
+  "one_line": "Possible tornadoes cause structural damage and power outages across Skyline and Florida.",
+  "topic": "Skyline Florida tornado damage",
   "waves": []
  },
  "g20-summit-florida-2026": {
@@ -729,11 +738,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
   "last_check": "2026-12-15T11:30:05+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdnVfbktpRHVnZjBJekduUDdxNk4waUxLaU9aQ3pUZG1KcWk0QnplZmEta3M5M3pxTEljWWVEdENVdjZLSTFNbnhmX09oeS1wV014dF9xeEFDRHFGc3JRYnEtVU41M1N0eUNBLU1WNHk0Zk8wTElPbTRqdUR0N1BibTlrWU9IeDY2Qnh0MGQ0M0FLbzBUcFdyNzZ4a2xLVGRGNURBOTgxUmRyU002S05HOFJjXzVOV21CLUdqVzhoS2xVSllRSHJUMXhwdWNTc1VOYk5JYzJrSHhuT3g0RWlnYTlmLVM1S1VfbHlRanRQdVZLME9jY0Iya1dGTUpLdnduVDdUVWxVcHRKVXN2bW02UDlYaUR6bDg?oc=5",
-  "next": "Rescue operation progress update",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+  "next": "rescue operation update",
   "next_date": "2026-12-16",
   "niche": "ENG",
-  "one_line": "Rescue teams battle toxic fumes and navigate damaged tunnels, crossing the halfway mark to reach over 50 miners trapped after a coal mine blast in Bengal.",
+  "one_line": "Rescuers had no contact with at least 50 miners trapped underground more than 40 hours after an explosion in an Indian coal mine.",
   "topic": "India coal mine explosion trapped miners",
   "waves": [
    {
@@ -814,10 +823,10 @@
   "first": "2026-12-15T07:04:59+00:00",
   "last_check": "2026-12-15T16:42:06+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2Nxb1RnWnBTTGtXSFdqdVVUN2FlZGkzV1M4RTJEcjh5Y21XOGlzdW5sb2twMnNwaTY5aEpHd0NqWTd3ekg0eEU4Y1VlQjVPN3doUWx5dTlUaUxtczg0RXA3blN0eVQ0VU1NeEpvbkVpV3dNbERvV0tuQzcyaXhXcDB3LW5BY0llcU9TdC11aWdnZmtJ0gGaAUFVX3lxTE5NMlNwdWdlYW1QU0tDTVRoQ2hZUzFMblkzOXFrVHEzY1htUGJkekg4VE5ZdngyYnRNaFBsMEhtV0xScHNlOXJ2S242VE1MQkRINi1iNDQyNXBtR1dKbDEybEVlUWx4MmJmT2hWS0xqQWZCOHNVWVNjQTJJalNKOHBUQ3JMcU51bGlRTnFyNU00RnR6MDBTYlVqMWc?oc=5",
-  "next": "FAA and NTSB report",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Three people are injured after two planes clip tails and collide on a taxiway at JFK International Airport.",
+  "one_line": "Three people were injured and passengers were evacuated after two planes collided on a taxiway at JFK International Airport.",
   "topic": "JFK Airport taxiway plane collision",
   "waves": []
  },
@@ -825,11 +834,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-15T12:28:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmpjLXg0UDFjckFZY3lPanU0Q2xwdGRSd2oyUERjUEVVbnViU2hZdzdZOVBFOUpfamlBTmd3UGRwci1XX28tNTZWc2N0ZTFuR1RkNXd1bTJYenBJTmxkYk1qa0lYZldHdWtMTHlseVVScWI4U0NRaktGbGtnWEFhSnQ2d0JDVFJ5S1BucF9hZi1ZV2VCRmZMUF84a01YSEZZWngyTGU0c0E1MG9vZjBXUkZmWXJyVzJIYlpNN1ZZbVZESU1qSF91aThmVWtoenByTUtZS2twaTBBS0VnY09SN1k0MDExUWJjS3ZKNTBn?oc=5",
-  "next": "USGS volcanic activity update",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KZUF0cjRHdFJSYnZ5cTRGRHFFRGUzbnJwdmNGbWhJVzdSdS1DZHp6VE1ZZklQUmV0UWhQbXpRNG4xbFVaTEtUSFJ5c0xla0pBMUJucUlsTnJNN2NZZzV3YnNSWQ?oc=5",
+  "next": "geological survey update",
   "next_date": "2026-12-16",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano erupted, sending volcanic plumes 10,000 feet high and spilling molten lava from the crater in a dramatic display.",
+  "one_line": "Hawaii's Kilauea volcano erupted, sending volcanic plumes 10,000 feet high and spewing lava from its crater.",
   "topic": "Kilauea volcano eruption Hawaii",
   "waves": [
    {
@@ -897,12 +906,24 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T13:43:05+00:00",
   "last_check": "2026-12-15T11:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVHk2UGg2dXplaUs1WXN2UDZZbGE2MnpCd3NDX2hhWlBNaWsyNUNKaGl2WU9UT2JndDZWY1lsaHdsZW5XQVNLUVF6LVk1RGtuOTd4Z0R0VmoxUjhCQ1c4bzlfRFBsR1pRSFBEUHZlOFdxa0J0dXkySWprZE5xWDltX1U1T3RfSFR6SlN1dlFJTlFWU0ZTNDZJTUR2VXhIdmRtZl9nMXFSZndrZzZkckNUMmI2Si01VHF0NkwxOGhQRjJ6anhJYzJNQjJtazQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFRtR2ZNMGRHMC13Q1BWU25YR19DbFBhQ0hfVk00SFVSMUVlUU9SbC0tUEZ4TXBuYlNpVEl6LUlPUGRGZjdpZWpaaDFCUXM2ZHhHZVFYYXZNeldXaFJrcHFVYVh6Nngzbnh0MFNsazRWMGxwWmFNOFd5OWdXTG9iYXNaaUlWNkRvdHJReA?oc=5",
   "next": "Memorial service announcements",
   "next_date": "2026-12-22",
   "niche": "CELEB",
-  "one_line": "Co-stars William Shatner and Lindsay Wagner led heartfelt tributes honoring actor Lee Majors following his death.",
+  "one_line": "Actor Lee Majors, famous for starring in 'The Six Million Dollar Man', has passed away at age 87.",
   "topic": "Lee Majors death tributes",
+  "waves": []
+ },
+ "maine-severe-winds-power-outages": {
+  "added": "2026-12-15T17:18:40+00:00",
+  "first": "2026-12-14T17:45:23+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5",
+  "next": "power restoration update",
+  "next_date": "2026-12-16",
+  "niche": "WEATHER",
+  "one_line": "Tens of thousands of residents lost power across Maine, Massachusetts, and New Jersey as strong winds and rain battered the Northeast.",
+  "topic": "Maine and Massachusetts windstorm power outages",
   "waves": []
  },
  "maryland-ai-cyber-emergency": {
@@ -1083,7 +1104,7 @@
  "missing-howard-university-student-found": {
   "added": "2026-12-14T22:07:12+00:00",
   "first": "2026-12-14T11:37:12+00:00",
-  "last_check": "2026-12-15T10:25:05+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
   "link": "https://youtu.be/f8R4l9P_MCo",
   "next": "family medical update",
   "next_date": "2026-12-18",
@@ -1124,7 +1145,7 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-15T10:25:05+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00a2xEbXBrUUc5dl8taWJ3RklNb2Q5RG1Ka0ZYYkNxM1FISnMwMWZITDRVeFI4ZGNVajJHQm1tcWVJOEpEX0I1eW94aGJkbmtEamIzbE9sSmxvTjJzU1FBaDdPQ29ZQk5WcS1HbjVub0dBWEo4VFdsbw?oc=5",
   "next": "Next batch release",
   "next_date": "2027-06-15",
@@ -1277,23 +1298,23 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T19:01:06+00:00",
   "last_check": "2026-12-15T11:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDRwSzFxT0Q4TjRRemh5TnFqUG9ZVzdTcE9nM2E1amloMmpNME01cU1uQWlfSWR4emFmRXFyamFMTENPOEN5dEtweWdjMXkxN3hhdF9mOVRySW1FRWxzQXBkazlySlVDVHZCZmY3U3p1TG9icGxFY1c3THYzZ0ZoaU5DeDFyR2taVm5RYmdpQnZ4NE1IcTJvczhySznSAaIBQVVfeXFMTUF4V3lQOFVGTUtGSHkxdVZpY1hNUmlfUGpvUkRxQzlJWjhvOEdhUHU2dDZybjhaMFlsNG1QcjBrYV9KSnUzUEZMZVZMZTVKRWhYanlyY2VJcS1iVkFvQ1VaXzNHeDRKQUFHWXpRU25EVHFraGExcTUwc3BRMjFZZy1ILWlKSHlzWVBLS3A0cnBlbXNpVEFQcFpPR2ppRUxaQkhB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGZwajZndmJyMzZDSmxiemRCbTMzNV9TNFZDRm84UlJyT05BanotajNNcS1QWjVsN0RnUmp1eFQwejVkMHY4TmR1a09MRXpQOEFoeDFEbUNSdG8tanZ0NU1pMHllc1hlcUxRWGNjekZ5SHVEdG1qSGlBYkg0aW1nZTJKbEx1b0lUQnV3dkxTUGRZY1VrMV9kZXdrUHAwRWdzbkEzdWlQSzNtWkcyV195REJySjlnQ0RtbzBJZW1n?oc=5",
   "next": "storm damage assessment",
   "next_date": "2026-12-17",
   "niche": "WEATHER",
-  "one_line": "An emergency declaration was issued for NC12 and federal aid was sought following severe weather and coastal impacts.",
+  "one_line": "The North Carolina governor declared a state of emergency for Highway 12 on the Outer Banks following severe coastal storm damage.",
   "topic": "NC12 emergency declaration",
   "waves": []
  },
  "spacex-starship-florida": {
   "added": "2026-12-15T03:55:27+00:00",
   "first": "2026-12-14T05:41:40+00:00",
-  "last_check": "2026-12-15T10:25:05+00:00",
+  "last_check": "2026-12-15T17:18:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
-  "next": "Starship Flight 16 launch attempt",
+  "next": "Launch attempt and booster catch results",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX fires up Super Heavy and prepares for a historic double-catch recovery attempt of both Starship rocket stages.",
+  "one_line": "SpaceX fired up its Super Heavy booster in Florida and prepared for its first-ever double rocket catch on Starship Flight 16.",
   "topic": "SpaceX Starship Flight 16 double catch launch",
   "waves": [
    {
@@ -1314,6 +1335,15 @@
     "outlets": 6,
     "size": 6,
     "what": "The first SpaceX Starship Super Heavy booster arrived in Florida for pre-launch testing ahead of Flight 16."
+   },
+   {
+    "at": "2026-12-15T17:18:40+00:00",
+    "headline": "SpaceX prepares for first-ever double rocket catch on Starship Flight 16",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXBVN1FoTDQxWTI5TjJYQS1NMkJBYWRiM3d3Rm5tYjl6WnFSYzgxandCdkQ1SWR4dGtLaXcxZm5xOUJicDRSZm5Lc01pTEpfTDl5Y0cxcVdSMEwya0VOcVJIR3RIZU9HY043TmFscUxWRW1EZWRzM0xSbS1zSGR2bFhFbkp2akpRWVBvdw?oc=5",
+    "outlets": 3,
+    "size": 7,
+    "what": "SpaceX has officially scheduled the Starship Flight 16 double-catch attempt for December 20."
    }
   ]
  },
@@ -1343,11 +1373,11 @@
   "added": "2026-12-15T02:57:31+00:00",
   "first": "2026-12-14T15:13:51+00:00",
   "last_check": "2026-12-15T15:51:23+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmJmS3NXMC1lTEhmWG1FZ2dSV2lzcTVCM2xNTmZVeDZSLW40MGg5VGhDQW9vak1nV1l5N0p4aUhfY2JzR25PN3BEZ210WV9laUFNVm9qanBlT3d5eTVKU0Vua056VkNwWFhReC0zaE9zZ0U1UmtOOG1HQkNxQzg5dkNjQW9ET21oUV9oQVk1dmNWVkU0WXE5REJhYlZuRmotVjdVX3pHN0g1S21yREJfandqam5CdTJNcGdXTkkwWXNZZEJG?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BR2JIS3gtNGRaYU5zZ09Va3hiNElkWWF3Vk1rUC01UFpub3kySWFqR0E0dEI2bGp1X29MeTRfRlZRbk9kdmZQak9sRDA?oc=5",
   "next": "Driver court appearance",
   "next_date": "2026-12-18",
   "niche": "ROAD",
-  "one_line": "An SUV crashed through a fence and rolled multiple times in a dramatic neighborhood accident caught on video in Utah.",
+  "one_line": "Security camera footage captured an SUV rolling multiple times after crashing through a fence in a Utah neighborhood.",
   "topic": "Utah neighborhood SUV rollover",
   "waves": [
    {
@@ -1376,10 +1406,10 @@
   "first": "2026-12-13T21:46:00+00:00",
   "last_check": "2026-12-15T12:28:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBGcENWQmRWS0R2aUpXazhUbFVYaXJxUzd3TTJOUWlCNTBvWFhSZXdaektkakFUa2pKQzlTcnJZeEZ5VEJQV0RKcFVBeTNkd1JpWmNmcXk4TVFzVmgyemYzUk5jcVVPaE5RZzNqZzRueE1UYnNBYzBMd1pZbTRTNHFhUGdQcnVsbjg5OXVPRWR5SzdCajNabU5ldTBUUnUtd1VQZnppaVlBQ0hNU1Y3amFwcjFqX2lva3Jr?oc=5",
-  "next": "CDC measles update",
-  "next_date": "2026-12-23",
+  "next": "CDC health advisory",
+  "next_date": "2026-12-20",
   "niche": "HEALTH",
-  "one_line": "An unvaccinated teenager in Ohio's Wayne County died from measles complications, marking the state's first measles-related death in decades and bringing US tolls to 18.",
+  "one_line": "Ohio reported its first measles-related death in more than four decades, bringing the total US measles toll this year to 18.",
   "topic": "US measles outbreak death Wayne County",
   "waves": [
    {

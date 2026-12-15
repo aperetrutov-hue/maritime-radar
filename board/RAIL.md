@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 18:42 Vilnius
+# News board — Tue 15 Dec 19:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeUpHR0VVR1pCd1JkR19iLXJuTFgwSE9hLTlNUlIzclpVQlAtYy10MUVSSlBiUmxibXlzNE4tcE5uZFpsUUNTY2xHM0FXS3gtdUxzbTFCcWo4a211ZlNxOFQwQkY2QzhfaW1DSlpmZkJoanEtalhzRmlKQkxCLTVDREFFcmNBaWRoTk9LSVkzNGktamZOWGxEYzk2U2lDS3Vqdm5mSlBYVU1yNjJ4V3FSaE9UQkNfWnRNWlpmcG84d0NTekNXMF9JcXpzdEo4dw?oc=5)
 - **52** 🇺🇸 📹 **Santa Barbara Amtrak train and bicyclist collision** — A bicyclist suffered major injuries after being struck by an Amtrak train in Santa Barbara.
   - Angle: Bicyclist Suffers Major Injuries in Amtrak Train Collision in Santa Barbara · Show: train scene aftermath · Next: police investigation report
-  - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1pVQXNFdjYydS1hVEpvUU0ydy16SG42NDZfMVppNUVQTDFaZVRWRjZPdlRacjdscVE2X1RjdkNPNmg1cFhiZmhDWlZKaXNRaGtJX0lWaTVzTzlLRG5pUUhtN1pUTGctbldpenQ3TkZXVjQxU21URWJEUlNpci1teFRPZmRVdjdkVUdfYkNsNHdPSUU0U2tKZmNsbWpDM1ctUzRIT3JQTEJQQWZESDRpSENMUVU4bnBqWW0zRw?oc=5)
+  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1pVQXNFdjYydS1hVEpvUU0ydy16SG42NDZfMVppNUVQTDFaZVRWRjZPdlRacjdscVE2X1RjdkNPNmg1cFhiZmhDWlZKaXNRaGtJX0lWaTVzTzlLRG5pUUhtN1pUTGctbldpenQ3TkZXVjQxU21URWJEUlNpci1teFRPZmRVdjdkVUdfYkNsNHdPSUU0U2tKZmNsbWpDM1ctUzRIT3JQTEJQQWZESDRpSENMUVU4bnBqWW0zRw?oc=5)
 - **46** 🇺🇸 📹 **Salem train vehicle collision** — Salem police urge alternate routes after a train hits a vehicle with no injuries reported.
   - Angle: Salem Train Collides With Vehicle on Tracks · Show: photos · Next: Traffic reopening update
-  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2F3NmNrLUZZdDd5ZlZHdkFQZDlqTHRmSklzR3lQUTc3Nmh1TlFiQmlnMUdHVEsyVllYMWZUNzdDcGJBbzhNamR5cTk5Rzdvbk9wTXpBcjNPVEtrUFVJZ1hYQmJJelNKcVZjRnhuS3F3MzBoNFlsSE80SThsY29tRjQ4ZTl3QjBpTzUzZkFIUWJ4NjlTcEhqcWZrcmFtakNsazQ3RDV5a3EyNFNVaGJrWnU2SXNJcU1aSWdpWjJUZFRzRWhGRGFfMVBsQ3J2dw?oc=5)
+  - 3 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2F3NmNrLUZZdDd5ZlZHdkFQZDlqTHRmSklzR3lQUTc3Nmh1TlFiQmlnMUdHVEsyVllYMWZUNzdDcGJBbzhNamR5cTk5Rzdvbk9wTXpBcjNPVEtrUFVJZ1hYQmJJelNKcVZjRnhuS3F3MzBoNFlsSE80SThsY29tRjQ4ZTl3QjBpTzUzZkFIUWJ4NjlTcEhqcWZrcmFtakNsazQ3RDV5a3EyNFNVaGJrWnU2SXNJcU1aSWdpWjJUZFRzRWhGRGFfMVBsQ3J2dw?oc=5)

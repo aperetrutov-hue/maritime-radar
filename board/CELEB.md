@@ -1,23 +1,23 @@
-# News board — Tue 15 Dec 18:42 Vilnius
+# News board — Tue 15 Dec 19:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **86** 🎥 **Eamonn Holmes funeral** — Devastated Ruth Langsford walks behind television legend Eamonn Holmes's coffin at his funeral.
-  - Angle: Eamonn Holmes Funeral: Ruth Langsford Walks Behind Coffin · Show: funeral procession video
-  - 0 outlets · first report 26 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **86** 🎥 **Eamonn Holmes funeral** — A devastated Ruth Langsford walked behind TV legend Eamonn Holmes's coffin at his funeral service.
+  - Angle: Eamonn Holmes Funeral: Devastated Ruth Langsford Walks Behind Coffin · Show: funeral procession video
+  - 0 outlets · first report 27 h ago · YT best: The Mirror 457K in 9.6h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **55** 🇺🇸 **Jamey Johnson tour cancellation** — Country music star Jamey Johnson cancels the remainder of his 2026 tour dates due to a family emergency.
   - Angle: Jamey Johnson cancels final tour dates due to family emergency · Show: artist photos · Next: Health update from management
   - 3 outlets · first report 26 h ago · [news](https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html)
-- **55** 🇺🇸 **Nathan Leftenant death** — Nathan Leftenant, original member and trumpeter of the funk band Cameo, passes away at the age of 73.
-  - Angle: Nathan Leftenant, Cameo Co-Founder and Funk Trumpeter, Dies at 73 · Show: band archive photos
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJWSU5aZ0k1bFdILVNMazBTVkZsMzRlTTlINzFqeF9ZdmV4ZlFsUUxITzVkVFVPQ29EVHlBSHl5ai1FZXBaWmREVFk4eFZnMS1QRHVRR29Eb2xSRE92TWlGLXp4OHRRVGNqa3JscXI0dHJaUDRJdld1WDdUbEhYVXhmcnpFaDJYWGhMdXUtVGtkZWt1S0xLTnpkOU55MnB3SkE0Y1E1bGVYYUl4R1E?oc=5)
+- **55** 🇺🇸 **Nathan Leftenant Cameo cofounder dies** — Nathan Leftenant, trumpeter and original founding member of the iconic R&B funk group Cameo, has passed away at age 73.
+  - Angle: Nathan Leftenant, Trumpeter and Co-Founder of Funk Band Cameo, Dies at 73 · Show: photos archival performance clips
+  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJWSU5aZ0k1bFdILVNMazBTVkZsMzRlTTlINzFqeF9ZdmV4ZlFsUUxITzVkVFVPQ29EVHlBSHl5ai1FZXBaWmREVFk4eFZnMS1QRHVRR29Eb2xSRE92TWlGLXp4OHRRVGNqa3JscXI0dHJaUDRJdld1WDdUbEhYVXhmcnpFaDJYWGhMdXUtVGtkZWt1S0xLTnpkOU55MnB3SkE0Y1E1bGVYYUl4R1E?oc=5)
 - **55** 🇺🇸 **Former WWE star hospitalized illness** — A former professional wrestling star was hospitalized and reported to be suffering from a severe illness.
   - Angle: Former WWE star hospitalized and reported to be very ill · Show: wrestling star photos
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE92UGF6MkFrak9kT21jMHAxXzdIZjFiNTVmODAzbEZIUlZvT0tDamhMdU9EVTN2amNHcHozaC00UnJ4M3ZCQkdVcWxWYmJLNVgxVHB3QWcwd2tDbldvdV8yeC03UG9XZHRSNUFEZ2ZyajE5aGZ4TFozdzdXbmlla2FyMzA2dmlzSUd3MlhYSDFGV2w2LTJR?oc=5)
-- **53** 🇺🇸 **Frankie Valli hospitalized ICU** — Four Seasons singer Frankie Valli, 92, was placed in the ICU days after being hospitalized and canceling tour dates.
-  - Angle: Frankie Valli, 92, hospitalized in ICU after canceling tour · Show: celebrity photos · Next: Manager health update
-  - 13 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjVQeENiU2hQenJjNTcwTE1tS1d1X0FBOEZvWDhUYU9Zams5MENVTkVqQmtwaDBDdk9BVkhSZWdYSy11SlBPZ182bDJaZi05UzdyVVA0NGo3UTY2YjlCS29tZWNYUVJneDJLUEtrQlZaS1p2ZTdpTFh1RUkxbDM3eThBc3lSQUp1NzZ5cU9vMjQzRzBYME5mTWx1UWU?oc=5)
+- **53** 🇺🇸 **Frankie Valli hospitalized in ICU** — Four Seasons lead singer Frankie Valli, 92, has been moved to an intensive care unit amid health concerns.
+  - Angle: Four Seasons Legend Frankie Valli, 92, Moved to Hospital ICU · Show: photos · Next: Manager health update
+  - 14 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjVQeENiU2hQenJjNTcwTE1tS1d1X0FBOEZvWDhUYU9Zams5MENVTkVqQmtwaDBDdk9BVkhSZWdYSy11SlBPZ182bDJaZi05UzdyVVA0NGo3UTY2YjlCS29tZWNYUVJneDJLUEtrQlZaS1p2ZTdpTFh1RUkxbDM3eThBc3lSQUp1NzZ5cU9vMjQzRzBYME5mTWx1UWU?oc=5)
 - **50** 📹 **paul-martin-death** — Paul Martin, Canada's 21st prime minister who led the country in the 2000s, passes away at the age of 88.
   - Angle: Paul Martin, Former Canadian Prime Minister, Dies at 88 · Show: archive political photos · Next: State funeral arrangements
   - 7 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMidkFVX3lxTE1pbGlOdjllS0dramgydGg5b0xOandhVlJnUzVhYlRHeF8zbVUzcC0teUw0TzlEVXdNRzhJTUtaTWtUOHUyWjZNQ3JUOXFVTmNTT2JXVGFQVU9HNk1kRVNNR3lMWWl4aUdYRVd0ellXdjdtRVJoOWc?oc=5)
