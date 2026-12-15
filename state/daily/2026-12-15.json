@@ -1,5 +1,5 @@
 {
- "ai_calls": 229,
+ "ai_calls": 232,
  "alerts": [],
  "blocked": [
   {
@@ -196,6 +196,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Bulker struck in Strait of Hormuz with crew status ‘unknown’, says UKMTO"
+  },
+  {
+   "conf": 90,
+   "reason": "yemeni armed conflict maritime incident",
+   "title": "Bulk carrier approached by small craft off Yemen, crew shelters, UKMTO says"
   }
  ],
  "items": [
@@ -1583,6 +1588,237 @@
    "score": 0,
    "story": "galena-area-residence-fire",
    "title": "Authorities: Galena-area fire damages residence, kills dog",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Ship-barge crash closes Mississippi at New Orleans",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "balochistan-coach-ravine-crash",
+   "title": "Eight killed, 20 injured as passenger coach plunges into ravine in Balochistan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "child-killed-by-truck-n4",
+   "title": "Child Killed By Truck On N4 After Getting Off Bus: Warning For Truckers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-iuu-fishing-reporting",
+   "title": "Coast Guard advances the fight against illegal, unreported and unregulated fishing through proven public reporting system",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "operation-olivia-olive-ridley-rescue",
+   "title": "Operation Olivia: Coast Guard frees Olive Ridley off Kakinada",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "samudrayaan-first-crewed-dive",
+   "title": "Samudrayaan's Crewed Dive Set for April 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "samudrayaan-first-crewed-dive",
+   "title": "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "wind-surf-drydock-refurbishment",
+   "title": "Wind Surf Wraps Up Phase Two of Its Biggest Drydock Yet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "svitzer-balder-electric-tug-gothenburg",
+   "title": "World's Largest Electric Escort Tug Arrives in Gothenburg",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "khagrachhari-shop-shooting",
+   "title": "Man shot dead inside shop in Khagrachhari",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "teknaf-yaba-pills-seizure",
+   "title": "70,000 Yaba pills seized in Teknaf",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "LAFD and US Coast Guard Respond to Chemical Release on Container Ship in Port",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jfk-plane-collision",
+   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "thornapple-river-drive-crash",
+   "title": "Westbound M-6 at Thornapple River Drive closed due to crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "garland-businesses-car-crash",
+   "title": "Driver arrested after crashing car into two Garland businesses with a child passenger",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "LAFD, Coast Guard Respond to Chemical Release on Container Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "christin-munn-holliday-suspect-return",
+   "title": "Suspect in Christin Munn-Holliday case returned to EBR Parish Prison, records show",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Further Update: Missing Hungarian National Zoltan Ignacz",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "georgetown-lane-closures-key-bridge",
+   "title": "Georgetown Lane Closures Narrow Key Bridge Access Dec. 15 to 19",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lego-retirement-schedule",
+   "title": "Every LEGO set retiring in 2026, 2027, 2028 and beyond – from Star Wars to City",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "saint-lucia-cruise-ship-arrivals",
+   "title": "Saint Lucia set to welcome 15 cruise ships bringing over 37,000 passengers this week",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "eidesvik-viking-wind-power-contract",
+   "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dnv-noise-class-notations-rs-atlantico",
+   "title": "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "scientists-explore-historic-sunken-liner",
+   "title": "Scientists explore historic sunken ocean liner for the first time",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "houston-public-media-broadcast",
+   "title": "Hello Houston (December 14, 2026)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pigeon-forge-holiday-dinner-shows",
+   "title": "Big Holiday fun at dinner shows in Pigeon Forge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Eamonn Holmes Funeral: Ruth Langsford Walks Behind the Coffin in Belfast as Crowds Line the Streets for the King of Breakfast Television",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Holmes remembered as 'titan of broadcasting' at funeral",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "central-america-encyclopedia-geography",
+   "title": "Central America | Countries, History, Geography, Language, Culture, & Maps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "uniworld-executive-appointments",
+   "title": "Uniworld Names New Finance, Digital and Technology Heads",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "bio-uv-msc-ballast-treatment-contract",
+   "title": "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carnival-liberty-brooklyn-homeport-2028",
+   "title": "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028",
    "us": true
   }
  ],

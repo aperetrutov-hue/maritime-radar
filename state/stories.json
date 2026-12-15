@@ -1889,34 +1889,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T13:55:08+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-15T13:55:08+00:00",
   "headlines": [
-   "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan"
+   "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan",
+   "Eight killed, 20 injured as passenger coach plunges into ravine in Balochistan"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW1BTkU0dWFuckViRXYwTEt1S0JlRVpZVnVSeEdTaFBuLTJhMlBXM2tUbDFfc3hrSkFWdHZweHJjZzRqMm9EQzVLRUZDYnVVUlJTQjFrNFctSml6OWJ0c0kxRkY4Q1FLUWFCSzJNQnQ3dmVaLVhmRHZiRXkwWlZ6VFpnbmZkR3ExbVdmX01Bd3d3RmZYY0RPYUM5VjdIY0VUemJ0LTZxMzhFQVFHeWJzR0hLV0o5ZjYx?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3R1MVNkak9GQmNCdUp1d2hYa3lOR3NrUnd1cE9DblZqV2ZidDduYnpKUlJ4WlRNMU1Ed0U5YUViUDFleHlfVFQ0OHNPTkdOOVN0YmR0a0NNTTBYUUwycHloXzdrWjEtTE5KeElJYUxWdldlRHVCd1lBSl9ndjJSTWF5WWF4U0ZCYTFVZ1NkVUdVbU5ZdFRDcEpEcVVhT0thN2Jac3ZRTlFqaUhOZ054OUR4NTZmYU1Z?oc=5",
    "published": "2026-12-15T13:29:18+00:00",
-   "title": "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan"
+   "title": "Eight killed, 20 injured as passenger coach plunges into ravine in Balochistan"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW1BTkU0dWFuckViRXYwTEt1S0JlRVpZVnVSeEdTaFBuLTJhMlBXM2tUbDFfc3hrSkFWdHZweHJjZzRqMm9EQzVLRUZDYnVVUlJTQjFrNFctSml6OWJ0c0kxRkY4Q1FLUWFCSzJNQnQ3dmVaLVhmRHZiRXkwWlZ6VFpnbmZkR3ExbVdmX01Bd3d3RmZYY0RPYUM5VjdIY0VUemJ0LTZxMzhFQVFHeWJzR0hLV0o5ZjYx?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3R1MVNkak9GQmNCdUp1d2hYa3lOR3NrUnd1cE9DblZqV2ZidDduYnpKUlJ4WlRNMU1Ed0U5YUViUDFleHlfVFQ0OHNPTkdOOVN0YmR0a0NNTTBYUUwycHloXzdrWjEtTE5KeElJYUxWdldlRHVCd1lBSl9ndjJSTWF5WWF4U0ZCYTFVZ1NkVUdVbU5ZdFRDcEpEcVVhT0thN2Jac3ZRTlFqaUhOZ054OUR4NTZmYU1Z?oc=5",
   "names": [],
-  "one_line": "A passenger coach plunged into a ravine in Balochistan, resulting in multiple fatalities and injuries.",
+  "one_line": "A passenger coach plunges into a ravine in Balochistan, resulting in eight deaths and twenty injuries.",
   "recent": [
+   {
+    "published": "2026-12-15T13:29:18+00:00",
+    "source": "HUM News English",
+    "trade": false
+   },
    {
     "published": "2026-12-15T13:29:18+00:00",
     "source": "HUM News English",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
    "HUM News English"
   ],
-  "title": "Seven killed, 20 injured as passenger coach plunges into ravine in Balochistan",
+  "title": "Eight killed, 20 injured as passenger coach plunges into ravine in Balochistan",
   "topic": "Coach plunges into ravine",
   "us": false
  },
@@ -2719,6 +2725,39 @@
   ],
   "title": "9 people including 4 children killed after boat capsizes in Bihar's Son river, rescue ops underway",
   "topic": "Boat capsizes in Son river",
+  "us": false
+ },
+ "bio-uv-msc-ballast-treatment-contract": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/biouv-group-supply-biosea-ballast-545089",
+   "published": "2026-12-15T15:05:00+00:00",
+   "title": "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels"
+  },
+  "link": "https://www.marinelink.com/news/biouv-group-supply-biosea-ballast-545089",
+  "names": [],
+  "one_line": "BIO-UV Group secures contracts to supply ballast water treatment systems to four additional MSC cruise vessels.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:05:00+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "BIO-UV Group to Supply BIO-SEA Ballast Treatment Systems to Four MSC Cruise Vessels",
+  "topic": "BIO-UV ballast treatment contract",
   "us": false
  },
  "birch-road-truck-taxi-crash": {
@@ -3840,42 +3879,6 @@
   ],
   "title": "Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says",
   "topic": "Subway attack investigation",
-  "us": true
- },
- "broward-pompano-beach-shooting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T15:26:32+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-08T15:26:32+00:00",
-  "headlines": [
-   "Man killed in Pompano Beach shooting, Broward Sheriff's Office says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVRZQ1RKWlNMODg2VUR5UDNpakdPanl5QTdZMFdaZU1mRmVGMUpZNHJ3S2MzcVQ4ZndMM1V4Tkpob3BIWkJmQy03Q2dBZzEwcXBQeHBBZkFQc2pqb2NUVTl0ZExYVVZWZjhLd0s4VVUxM1k2Q3RnT3dQdVVZQzctMkFxWEhkempmanR1Y1Rna1ZmZFZFWTRaaWJ5UFZRRnZRN0Y3OA?oc=5",
-   "published": "2026-12-08T12:42:00+00:00",
-   "title": "Man killed in Pompano Beach shooting, Broward Sheriff's Office says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVRZQ1RKWlNMODg2VUR5UDNpakdPanl5QTdZMFdaZU1mRmVGMUpZNHJ3S2MzcVQ4ZndMM1V4Tkpob3BIWkJmQy03Q2dBZzEwcXBQeHBBZkFQc2pqb2NUVTl0ZExYVVZWZjhLd0s4VVUxM1k2Q3RnT3dQdVVZQzctMkFxWEhkempmanR1Y1Rna1ZmZFZFWTRaaWJ5UFZRRnZRN0Y3OA?oc=5",
-  "names": [],
-  "one_line": "A man was killed in a shooting in Pompano Beach, according to the Broward Sheriff's Office.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:42:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Man killed in Pompano Beach shooting, Broward Sheriff's Office says",
-  "topic": "Pompano Beach fatal shooting",
   "us": true
  },
  "browns-ferry-nuclear-drill": {
@@ -5368,6 +5371,41 @@
   "topic": "Carnival Festivale shipyard float out",
   "us": true
  },
+ "carnival-liberty-brooklyn-homeport-2028": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-liberty-heads-to-brooklyn-for-year-round-cruises-in-2028/",
+   "published": "2026-12-15T15:27:49+00:00",
+   "title": "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-liberty-heads-to-brooklyn-for-year-round-cruises-in-2028/",
+  "names": [
+   "Carnival Liberty"
+  ],
+  "one_line": "Carnival Cruise Line announces that the Carnival Liberty will sail year-round from Brooklyn starting in June 2028.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:27:49+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028",
+  "topic": "Carnival Liberty Brooklyn homeport",
+  "us": true
+ },
  "carnival-luminosa-brisbane-summer-season": {
   "alerted": null,
   "big_sent": false,
@@ -5377,14 +5415,15 @@
   "headlines": [
    "Carnival Luminosa Returns to Brisbane After Refresh for Fifth Summer Season",
    "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock",
-   "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season"
+   "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
+   "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season"
   ],
   "hot": "carnival-luminosa-loses-power-darwin",
-  "last_seen": "2026-12-15T13:06:47+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaDZfdFgtQWpDbUx4Y3IzNnJhb09PNHBXdkliZnF0YzJZa2tLdXhKRXRBNlpNdlRUWExHVDZHM2FodC1NVDY1aHBHanJubGRQaFcxQUt6V08wc21mblNVZzVSckppSDYzT3ZVdg?oc=5",
-   "published": "2026-12-15T03:43:26+00:00",
-   "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0tnRGV2WExzb1o5S09fbXhJcExiZzFyWEZ2dWxGR3NEVUluSGgxMnB2ZTdjZmZHMU1aRFRLendaOXFVNWcwZUMySDhJTzlpdTg2NVZkcDBhaG5TYnBNOFBCZm0wUEFzQzhuM1hLQmVsTE92NzRQRFc0R3JjSzJGOUJfWmQ5ZmtjYlpSaEFLendxVFU1azAxNFBEOENNLW5qMG82Rjd4UEdqdkU3UXRVbENB?oc=5",
+   "published": "2026-12-15T14:37:45+00:00",
+   "title": "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season"
   },
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaDZfdFgtQWpDbUx4Y3IzNnJhb09PNHBXdkliZnF0YzJZa2tLdXhKRXRBNlpNdlRUWExHVDZHM2FodC1NVDY1aHBHanJubGRQaFcxQUt6V08wc21mblNVZzVSckppSDYzT3ZVdg?oc=5",
   "names": [
@@ -5396,13 +5435,19 @@
     "published": "2026-12-15T03:43:26+00:00",
     "source": "Cruise Addicts",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T14:37:45+00:00",
+    "source": "www.carnival-news.com",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "Cruise Industry News",
    "Cruise Hive",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "www.carnival-news.com"
   ],
   "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
   "topic": "Carnival Luminosa Brisbane return",
@@ -6003,6 +6048,39 @@
   "topic": "Cement smuggling interdiction",
   "us": false
  },
+ "central-america-encyclopedia-geography": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Central America | Countries, History, Geography, Language, Culture, & Maps"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KOWVjNUpucTBZZF82VDBUQlk2cTlvQ2RZM0R1c3gxZUp3SUtPMFBPS0g5VlhHWDhOb0UtQ2UxUXdlNnRTWS1oSFFUeDg0d0tzX3F2eEttM1NKUjhh?oc=5",
+   "published": "2026-12-15T08:42:22+00:00",
+   "title": "Central America | Countries, History, Geography, Language, Culture, & Maps"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KOWVjNUpucTBZZF82VDBUQlk2cTlvQ2RZM0R1c3gxZUp3SUtPMFBPS0g5VlhHWDhOb0UtQ2UxUXdlNnRTWS1oSFFUeDg0d0tzX3F2eEttM1NKUjhh?oc=5",
+  "names": [],
+  "one_line": "An overview of Central America covering history, geography, and culture.",
+  "recent": [
+   {
+    "published": "2026-12-15T08:42:22+00:00",
+    "source": "Britannica",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Britannica"
+  ],
+  "title": "Central America | Countries, History, Geography, Language, Culture, & Maps",
+  "topic": "Central America geography reference",
+  "us": false
+ },
  "central-nigeria-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -6338,6 +6416,41 @@
   "topic": "soccer match result",
   "us": false
  },
+ "child-killed-by-truck-n4": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Child Killed By Truck On N4 After Getting Off Bus: Warning For Truckers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Qb1BTcHh1QmZMUktNQ1B4VHgwUkFvWUM2a2dJY04wdjhDZHpaUEJuVzZ3b1FjOXU5aGZ3em5vU1lNb1M1V3dCSzQ0bktsRG9xdTg5anc5MjBERVoxZHAxN0hna0JfQ09pSXVpb1U1RS1rRlVZaDRmNFk1c9IBgAFBVV95cUxOSThHY1BJLTd2UzJ3SV9RNEF0MTczckRTQjBTS25XSG50WFBYN2VPYmtneTNKcm03RFRJcUlKRFZyNFdfZkp5UF94a0tob1Z6Zkc5VS1QaWxyUHpBMjN4MnFESTItTFQza3cxOU4xVmVJeFRGT0VhUEw1dTJ4MG5BZg?oc=5",
+   "published": "2026-12-15T08:18:40+00:00",
+   "title": "Child Killed By Truck On N4 After Getting Off Bus: Warning For Truckers"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Qb1BTcHh1QmZMUktNQ1B4VHgwUkFvWUM2a2dJY04wdjhDZHpaUEJuVzZ3b1FjOXU5aGZ3em5vU1lNb1M1V3dCSzQ0bktsRG9xdTg5anc5MjBERVoxZHAxN0hna0JfQ09pSXVpb1U1RS1rRlVZaDRmNFk1c9IBgAFBVV95cUxOSThHY1BJLTd2UzJ3SV9RNEF0MTczckRTQjBTS25XSG50WFBYN2VPYmtneTNKcm03RFRJcUlKRFZyNFdfZkp5UF94a0tob1Z6Zkc5VS1QaWxyUHpBMjN4MnFESTItTFQza3cxOU4xVmVJeFRGT0VhUEw1dTJ4MG5BZg?oc=5",
+  "names": [],
+  "one_line": "A child is killed by a truck on the N4 after getting off a bus.",
+  "recent": [
+   {
+    "published": "2026-12-15T08:18:40+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "SA Trucker"
+  ],
+  "title": "Child Killed By Truck On N4 After Getting Off Bus: Warning For Truckers",
+  "topic": "Child killed by truck",
+  "us": false
+ },
  "china-65000-ton-semi-submersible": {
   "alerted": null,
   "big_sent": false,
@@ -6453,40 +6566,6 @@
   "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
   "topic": "New heavy salvage ship build",
   "us": false
- },
- "china-submarine-hunting-helicopter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-08T14:08:59+00:00",
-  "headlines": [
-   "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-   "published": "2026-12-08T13:17:58+00:00",
-   "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers"
-  },
-  "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-  "names": [],
-  "one_line": "China unveiled a new shipborne anti-submarine helicopter at the Zhuhai air show.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:17:58+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
-  "topic": "China unveils anti-submarine helicopter",
-  "us": true
  },
  "china-submersibles-deep-sea-dives": {
   "alerted": null,
@@ -6918,6 +6997,39 @@
   ],
   "title": "California Highway Patrol criticized for stopping driver with Christmas lights on car",
   "topic": "Christmas lights car stop",
+  "us": true
+ },
+ "christin-munn-holliday-suspect-return": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Suspect in Christin Munn-Holliday case returned to EBR Parish Prison, records show"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUoxY2loSmx2NGNHMUFEUEdrVU1xWWFySDdfMnQtNUJaZG1jeWdnTGotcW9JRndHdXRYZkFIek1pZzhyS0E5OGJXeWhLM3EzcGtXV0NCQnd6cE41am9wSG9SVERZdVQ4Y0R0VDgtdkhZQmlyT2MzZ2hQbTkwdmFmNDZtVWpMOWtZV3ljVlFHb0hJZ2hHaDhsTEY0X0V0NkNsR3U5c28tODBTbExHWi1HWmNZZTBTa1F3MUppYnRaRmtReVl2R0otRVZoVWROSnVlNGNB?oc=5",
+   "published": "2026-12-15T13:47:37+00:00",
+   "title": "Suspect in Christin Munn-Holliday case returned to EBR Parish Prison, records show"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUoxY2loSmx2NGNHMUFEUEdrVU1xWWFySDdfMnQtNUJaZG1jeWdnTGotcW9JRndHdXRYZkFIek1pZzhyS0E5OGJXeWhLM3EzcGtXV0NCQnd6cE41am9wSG9SVERZdVQ4Y0R0VDgtdkhZQmlyT2MzZ2hQbTkwdmFmNDZtVWpMOWtZV3ljVlFHb0hJZ2hHaDhsTEY0X0V0NkNsR3U5c28tODBTbExHWi1HWmNZZTBTa1F3MUppYnRaRmtReVl2R0otRVZoVWROSnVlNGNB?oc=5",
+  "names": [],
+  "one_line": "A suspect in the Christin Munn-Holliday case is returned to EBR Parish Prison.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:47:37+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Suspect in Christin Munn-Holliday case returned to EBR Parish Prison, records show",
+  "topic": "Suspect returned to parish prison",
   "us": true
  },
  "cimc-enric-lng-bunkering-vessel": {
@@ -7528,6 +7640,39 @@
   ],
   "title": "Missing trio sailing from North Carolina are safe with torn sail, no power off Georgia coast: Officials",
   "topic": "Coast Guard mariner rescue",
+  "us": true
+ },
+ "coast-guard-iuu-fishing-reporting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Coast Guard advances the fight against illegal, unreported and unregulated fishing through proven public reporting system"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUZYTHg1Uk8tQ1MwczJ5M3pseGYwUVNIYWRMT3JqaU8zNklaVG1GYUtLaVZCRm5DTDRsNWZUTnN3UFlFMElWLVZtanNQWlVMUXNLYzF1bGlBV3JlNk1oc0UwMmJtcjZrejA1VFpxNHJleUtKbjNGQ1A1WUxCR0ZTZFZGb2hBNlRwN2VkYzRDZXVndTA4ODI1bVBfVnV1SjFfLXl5T1ZLMlRfSlhySlVpZkJBNmNidUV5TkV2NFlobGQ2T2xxMW5PdGpnVXM4UlRDanM1QlpDblgxRW1mOHp2aGU2OERsY3hyQXNsSXdXdw?oc=5",
+   "published": "2026-12-15T14:03:29+00:00",
+   "title": "Coast Guard advances the fight against illegal, unreported and unregulated fishing through proven public reporting system"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUZYTHg1Uk8tQ1MwczJ5M3pseGYwUVNIYWRMT3JqaU8zNklaVG1GYUtLaVZCRm5DTDRsNWZUTnN3UFlFMElWLVZtanNQWlVMUXNLYzF1bGlBV3JlNk1oc0UwMmJtcjZrejA1VFpxNHJleUtKbjNGQ1A1WUxCR0ZTZFZGb2hBNlRwN2VkYzRDZXVndTA4ODI1bVBfVnV1SjFfLXl5T1ZLMlRfSlhySlVpZkJBNmNidUV5TkV2NFlobGQ2T2xxMW5PdGpnVXM4UlRDanM1QlpDblgxRW1mOHp2aGU2OERsY3hyQXNsSXdXdw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard advances efforts against illegal fishing through a public reporting system.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:03:29+00:00",
+    "source": "Alaska Native News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Alaska Native News"
+  ],
+  "title": "Coast Guard advances the fight against illegal, unreported and unregulated fishing through proven public reporting system",
+  "topic": "Coast Guard illegal fishing reporting",
   "us": true
  },
  "coast-guard-medevac-cruise-ship": {
@@ -8231,42 +8376,6 @@
   "topic": "Containership Ambition aground Western Scheldt",
   "us": false
  },
- "containership-sinking-cuba-containers": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T14:18:40+00:00",
-  "brk_score": 60,
-  "eff": -2,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "Containers wash ashore following containership sinking off Cuba"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcS1uSWQxb3laSkVFR3dvWndzS1JOWHVCYkNzaGdxYkZDRl8wLV9iSHp2QjU0XzktNDhtcUVRMVFWLUtTTzBJeGQ5Vkw0TC1DWHJ6YjRGYVM0eVNfdk9aSl9qSWpfOGlMV08zdTc0bUNodWY4b0gxQzBkLUVqVE5Vdzh5dnAtRmpIUTBKX3JuUmw?oc=5",
-   "published": "2026-12-08T14:15:09+00:00",
-   "title": "Containers wash ashore following containership sinking off Cuba"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcS1uSWQxb3laSkVFR3dvWndzS1JOWHVCYkNzaGdxYkZDRl8wLV9iSHp2QjU0XzktNDhtcUVRMVFWLUtTTzBJeGQ5Vkw0TC1DWHJ6YjRGYVM0eVNfdk9aSl9qSWpfOGlMV08zdTc0bUNodWY4b0gxQzBkLUVqVE5Vdzh5dnAtRmpIUTBKX3JuUmw?oc=5",
-  "names": [],
-  "one_line": "Containers wash ashore following a containership sinking off the coast of Cuba.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:15:09+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Containers wash ashore following containership sinking off Cuba",
-  "topic": "Containers wash ashore off Cuba",
-  "us": false
- },
  "containership-stabilized-kenya": {
   "alerted": null,
   "big_sent": false,
@@ -8538,19 +8647,19 @@
   "eff": 92,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Update : Missing Person -Zoltan Ignacz",
    "St. Kitts police confirm missing Hungarian cruise passenger left ship with passport and belongings",
    "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm",
    "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found",
    "Who Is Zoltan Ignácz? Missing Cruise Passenger Update",
-   "What Is Port Zante? Missing Cruise Passenger Explained"
+   "What Is Port Zante? Missing Cruise Passenger Explained",
+   "Further Update: Missing Hungarian National Zoltan Ignacz"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-14T21:28:29+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ab3oyVWYwR3RGakNfMzBuSk92SnBvam9TUTRUT05mYnJFUEJheUIxeERudFhHbDRGOFI1YlNuZnI2MGRIYVlRel9FNmJqSm42bHJPZS1fYXFDUQ?oc=5",
-   "published": "2026-12-14T21:10:06+00:00",
-   "title": "Who Is Zoltan Ignácz? Missing Cruise Passenger Update"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWlfRWdkOU04S0cwbnkwcXhHcE9YN01xanZ5SW5ySDMwSHJ5U0NZWXNZZDdveFBod0YxN2p0VmdXam9sN245ZEw3WGVsRkNCZFU3bDNuV0dfc2dXMTNnVVlWXzNHd0trUktIM19yMnZ5bGtjelg3X3l5RFhPZjI3SExCdXNfSFB2Z3ZCV093?oc=5",
+   "published": "2026-12-15T12:59:47+00:00",
+   "title": "Further Update: Missing Hungarian National Zoltan Ignacz"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -8560,33 +8669,8 @@
   "one_line": "A search is underway for a 35-year-old cruise passenger reported missing after a port stop.",
   "recent": [
    {
-    "published": "2026-12-14T10:06:12+00:00",
-    "source": "piratesandprincesses.net",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T14:29:36+00:00",
-    "source": "WIC News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T15:53:35+00:00",
-    "source": "Writeups 24",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T17:09:32+00:00",
-    "source": "شبكة تواصل الإخبارية",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T21:10:06+00:00",
-    "source": "PopTV Culture",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T21:05:06+00:00",
-    "source": "PopTV Culture",
+    "published": "2026-12-15T12:59:47+00:00",
+    "source": "WINNFM 98.9",
     "trade": false
    }
   ],
@@ -8623,7 +8707,8 @@
    "piratesandprincesses.net",
    "NevisPages.com",
    "Writeups 24",
-   "PopTV Culture"
+   "PopTV Culture",
+   "WINNFM 98.9"
   ],
   "started": "2026-12-09T17:37:54+00:00",
   "title": "Search for 35-year-old cruise passenger missing after port call",
@@ -10467,40 +10552,6 @@
   "topic": "Dingman's Bridge viral video",
   "us": true
  },
- "disc-dispatch-death-ship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "Disc Dispatch: DEATH SHIP from Kino Lorber"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GUmpTaWc2SDYweVpSM2VubVBMSkNsdmF1R21XTFlIS3JYYTVhcGdJN0Q3VFVaYWNqc3BZbTlXY3ZtbTRsaVJPLTViQjZ6NzBsRkc4V01hZjdJaDVMQ01ncGVUWlF0Wl9HaUp6YUxvVmxYelE?oc=5",
-   "published": "2026-12-08T14:00:00+00:00",
-   "title": "Disc Dispatch: DEATH SHIP from Kino Lorber"
-  },
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GUmpTaWc2SDYweVpSM2VubVBMSkNsdmF1R21XTFlIS3JYYTVhcGdJN0Q3VFVaYWNqc3BZbTlXY3ZtbTRsaVJPLTViQjZ6NzBsRkc4V01hZjdJaDVMQ01ncGVUWlF0Wl9HaUp6YUxvVmxYelE?oc=5",
-  "names": [],
-  "one_line": "Kino Lorber releases the film Death Ship on disc.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:00:00+00:00",
-    "source": "Moviejawn",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Moviejawn"
-  ],
-  "title": "Disc Dispatch: DEATH SHIP from Kino Lorber",
-  "topic": "Death Ship movie release",
-  "us": false
- },
  "disney-cruise-holiday-community-events": {
   "alerted": null,
   "big_sent": false,
@@ -10647,6 +10698,41 @@
   "title": "Dix Hills tanker truck crash spills fuel near LIE",
   "topic": "Tanker truck crash Dix Hills",
   "us": true
+ },
+ "dnv-noise-class-notations-rs-atlantico": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/dnv-awards-two-noise-class-notations-545084",
+   "published": "2026-12-15T14:35:18+00:00",
+   "title": "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO"
+  },
+  "link": "https://www.marinelink.com/news/dnv-awards-two-noise-class-notations-545084",
+  "names": [
+   "RS Atlantico"
+  ],
+  "one_line": "DNV has awarded Silent(E) and Quiet class notations to the newbuild RS Atlantico.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:35:18+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
+  "topic": "RS Atlantico noise class notations",
+  "us": false
  },
  "dnv-ntua-nuclear-commercial-shipping": {
   "alerted": null,
@@ -11077,33 +11163,42 @@
   "eff": 10,
   "first_seen": "2026-12-14T15:40:03+00:00",
   "headlines": [
-   "‘Magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
-   "Eamonn Holmes hailed as 'boy from Titanic town who became titan of broadcasting'",
    "Eamonn Holmes’ ‘immense joy’ over his children and grandchildren revealed in emotional funeral homily",
    "Eamonn Holmes’ final journey through his beloved Belfast as ‘titan of broadcasting’ is laid to rest",
    "Veteran broadcaster Eamonn Holmes has been remembered as “the boy from Titanic town who became a titan of broadcasting”, during his funeral mass in Belfast. #eamonnholmes #uknews",
-   "Eamonn Holmes was ‘boy from Titanic town who became titan of broadcasting’ | ITV News"
+   "Eamonn Holmes was ‘boy from Titanic town who became titan of broadcasting’ | ITV News",
+   "Eamonn Holmes Funeral: Ruth Langsford Walks Behind the Coffin in Belfast as Crowds Line the Streets for the King of Breakfast Television",
+   "Holmes remembered as 'titan of broadcasting' at funeral"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T12:18:22+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDFhRERhQ3Ixc1JWY3dtR3dGYTJneWRoNGNfclYtWVJCSjg0bFZVaTVvTTlfM1Nqb0VWYWhsOW83Q05tTjNaaTd6RFliQi1hOWhKQ3R2SkZtTldfN2c3cEpZUS1DdHlOVEpFRjYxY2FxRGlIczZCQjVOVG4zVTZfck9ndGZnTjl4bVBodkszUlg1bi1yd0lXWWVoVG1FV21S?oc=5",
-   "published": "2026-12-14T20:01:00+00:00",
-   "title": "Eamonn Holmes’ ‘immense joy’ over his children and grandchildren revealed in emotional funeral homily"
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb0R5N0t6R0V3eFlVaHJhdkpROUhzSnZJMi14TW5lVTlKZ3RFRTRHbTk1dDZ0TzQ5dF8wcF9xcmlqMVFQMjZCLUVQNnJTVzdIckppWklXY2RNU0JtdlJ3cTR0eUZNS1J0cTc2V3ZXcy1SWVJJdUxnTjB4OFJUMlF1M1pwYU1KT3Y3WUp1aDQ2azRNaU1WVVVuaFR4WHhjY0lBV2p3YXVZRVVJQ2cta0pCTWloWUdHZnN5YUhCWmVlS3lIbUg1V0FDU3BjTlp3SmEtY28zeERnQnlJWW4zaHFNUDY1MUZjOXFOUFI0eUpCS3JveEE?oc=5",
+   "published": "2026-12-15T08:07:08+00:00",
+   "title": "Eamonn Holmes Funeral: Ruth Langsford Walks Behind the Coffin in Belfast as Crowds Line the Streets for the King of Breakfast Television"
   },
   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTUFkb0lCSXQ2RDFyaXdQMGd6UnF3VnR1WThGYXI0X1FiSUR1OGQ5aGg5alJycjI4elc0MWlaZDBpODQ5LUd6V1JmZzVtSV80dlk3WmFjYUdXc2poY1hfbzAybVlGWUV6V2RHVVFUN1RRaUhXYTF4cG0wN0hjM2xOTmdIcDZnemtDM0lfcE1GUkZZY0lxZ2lHZW03M0UtXzcybURpSks4WXB6eW9PMFZSMHBwYmZUV3lxUGVHSUtrOWtPdjBtaVV1OU1vZHlzUkdtZWN3WHdVXzRPZlNKaGhpQ1hjYW9PNkJJM1ZFdEZfR21BNjdVVGx6RzlKb0k4Q3dxOXJXV0paeUFSZGJabkU0cURWZVpGdlktWmtnS1U4Vm1UMGFZRDgwSU14SGxrZw?oc=5",
   "names": [
-   "Eamonn Holmes"
+   "Eamonn Holmes",
+   "Ruth Langsford"
   ],
   "one_line": "Belfast says a final farewell to broadcaster Eamonn Holmes.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-15T08:07:08+00:00",
+    "source": "www.mcgoo.com.au",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
    "Belfast Telegraph",
    "Irish Mirror",
    "London Evening Standard",
    "NewsBreak: Local News & Alerts",
-   "ITVX"
+   "ITVX",
+   "www.mcgoo.com.au",
+   "RTE.ie"
   ],
   "title": "‘Magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
   "topic": "Eamonn Holmes funeral",
@@ -11337,6 +11432,41 @@
   ],
   "title": "Eide bets on redesigned farming system after loss of 435,000 fish",
   "topic": "Fish farm fish loss",
+  "us": false
+ },
+ "eidesvik-viking-wind-power-contract": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/eidesvik-puts-viking-wind-power-course-545086",
+   "published": "2026-12-15T14:33:12+00:00",
+   "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job"
+  },
+  "link": "https://www.marinelink.com/news/eidesvik-puts-viking-wind-power-course-545086",
+  "names": [
+   "Viking Wind Power"
+  ],
+  "one_line": "Eidesvik Offshore has secured a contract with Aker BP for its Viking Wind Power vessel.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:33:12+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job",
+  "topic": "Viking Wind Power vessel contract",
   "us": false
  },
  "el-nino-record-heat": {
@@ -13615,6 +13745,41 @@
   "topic": "LNG-powered Ro-Ro maiden voyage",
   "us": false
  },
+ "garland-businesses-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Driver arrested after crashing car into two Garland businesses with a child passenger"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTXlQM3pmWlpDb2k2bXRaZEV1WHFiZkU2Rl9DQUxoMHE4bTQxbjh1dndwbzd2MmtmalRPa0ZmNzJjVmtmdHlwS0dSUkJDOWFod0QzdnZzbWF6cTBzLWJHUDlqbnFOUG0xWlJuQWlZS01FSnlPSTBtUkFzbEFfaWFFZTZMRDdQYzlsTG8tQXBsWHZWdnczYVhjTlA4bDNTbTNSbHRRQS1nSGNQUmZvNXlia2xXSEh2aVdYM2xlN1J0MzY0cFkxR3J6Qk1iWFZLV09VdXFMWS1NN1FGaXljTFNuVjd6NFcxa2hTcFVoSzFxMVI?oc=5",
+   "published": "2026-12-15T13:53:35+00:00",
+   "title": "Driver arrested after crashing car into two Garland businesses with a child passenger"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTXlQM3pmWlpDb2k2bXRaZEV1WHFiZkU2Rl9DQUxoMHE4bTQxbjh1dndwbzd2MmtmalRPa0ZmNzJjVmtmdHlwS0dSUkJDOWFod0QzdnZzbWF6cTBzLWJHUDlqbnFOUG0xWlJuQWlZS01FSnlPSTBtUkFzbEFfaWFFZTZMRDdQYzlsTG8tQXBsWHZWdnczYVhjTlA4bDNTbTNSbHRRQS1nSGNQUmZvNXlia2xXSEh2aVdYM2xlN1J0MzY0cFkxR3J6Qk1iWFZLV09VdXFMWS1NN1FGaXljTFNuVjd6NFcxa2hTcFVoSzFxMVI?oc=5",
+  "names": [],
+  "one_line": "A driver is arrested after crashing a car into two Garland businesses with a child passenger.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:53:35+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver arrested after crashing car into two Garland businesses with a child passenger",
+  "topic": "Car crashes into businesses",
+  "us": true
+ },
  "gazipur-passenger-bus-fire": {
   "alerted": null,
   "big_sent": false,
@@ -13803,6 +13968,39 @@
   "topic": "General Jackson Showboat final cruise",
   "us": true
  },
+ "georgetown-lane-closures-key-bridge": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Georgetown Lane Closures Narrow Key Bridge Access Dec. 15 to 19"
+  ],
+  "hot": "dali-key-bridge",
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVVUbHZoOUNFZ281RHpuMmhDcUpmbEZrbnZoVThqRVg1Z25lSF9vSU5CZTVHNWxFMmp0U3JPYVg0NVpfV29jUWYyaHRxdDBpQUJKWWJjSnhCbEJZRXpIcDlIeHFlbEg0VFNNdTN6LW9jVWxBZGFzSnB3M3pYTXRaT3k3ZDRNU1dxV3VvZ3NKaHZfYU11RzQyVXc3TzVYcWU5?oc=5",
+   "published": "2026-12-15T13:12:24+00:00",
+   "title": "Georgetown Lane Closures Narrow Key Bridge Access Dec. 15 to 19"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVVUbHZoOUNFZ281RHpuMmhDcUpmbEZrbnZoVThqRVg1Z25lSF9vSU5CZTVHNWxFMmp0U3JPYVg0NVpfV29jUWYyaHRxdDBpQUJKWWJjSnhCbEJZRXpIcDlIeHFlbEg0VFNNdTN6LW9jVWxBZGFzSnB3M3pYTXRaT3k3ZDRNU1dxV3VvZ3NKaHZfYU11RzQyVXc3TzVYcWU5?oc=5",
+  "names": [],
+  "one_line": "Lane closures narrow Key Bridge access in Georgetown from December 15 to 19.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:12:24+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Georgetown Lane Closures Narrow Key Bridge Access Dec. 15 to 19",
+  "topic": "Georgetown Key Bridge lane closures",
+  "us": true
+ },
  "gerry-vagliano-obituary": {
   "alerted": null,
   "big_sent": false,
@@ -13908,48 +14106,6 @@
   "title": "Gibraltar Plans 2027 Cruise Terminal Work as Ships Keep Calling",
   "topic": "Gibraltar cruise terminal upgrades",
   "us": false
- },
- "gilbert-seaplane-emergency-landing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T11:05:02+00:00",
-  "brk_score": 35,
-  "eff": -22,
-  "first_seen": "2026-12-08T11:05:02+00:00",
-  "headlines": [
-   "Looking into the emergency landing of seaplane in Gilbert",
-   "Pilot behind emergency landing in Gilbert speaks with 12News"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:38:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMndrOFNXcU5jeU5raXhxcndZd0FDUDVuMC16Nm4xbFVMNzNILUltWU9NUms5QjZ6NG04N05XSzV5WUg4b1JwYkt1NEhWLXg4QldoMzREeTZBek5CeXlzajczeGN3TWJrVHVkaHdoTng5OURZTlJxRlBXSXdlT2dlUXFCRTUtU3puMnFvUnctZ0NnSjJZUEt0bDRxRVR0RkV3UGY0dEQ1UC05c2UxYm1oZFNIbzJaZw?oc=5",
-   "published": "2026-12-08T10:57:20+00:00",
-   "title": "Pilot behind emergency landing in Gilbert speaks with 12News"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMndrOFNXcU5jeU5raXhxcndZd0FDUDVuMC16Nm4xbFVMNzNILUltWU9NUms5QjZ6NG04N05XSzV5WUg4b1JwYkt1NEhWLXg4QldoMzREeTZBek5CeXlzajczeGN3TWJrVHVkaHdoTng5OURZTlJxRlBXSXdlT2dlUXFCRTUtU3puMnFvUnctZ0NnSjJZUEt0bDRxRVR0RkV3UGY0dEQ1UC05c2UxYm1oZFNIbzJaZw?oc=5",
-  "names": [],
-  "one_line": "The pilot involved in an emergency seaplane landing in Gilbert speaks about the incident.",
-  "recent": [
-   {
-    "published": "2026-12-08T05:11:49+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T10:57:20+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Pilot behind emergency landing in Gilbert speaks with 12News",
-  "topic": "Seaplane emergency landing in Gilbert",
-  "us": true
  },
  "giles-county-house-fire": {
   "alerted": null,
@@ -15375,42 +15531,6 @@
   "topic": "Highway 33 fatal crash",
   "us": true
  },
- "highway-4-discovery-bay-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T14:18:40+00:00",
-  "brk_score": 20,
-  "eff": -42,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "Reported deadly crash closes Highway 4 near Discovery Bay"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80d2wtUFlweWJ1S2JuMEphNU00YnlFeGJEZVRsZ2VfSFJFUGtoN3JOaGZBS292VTFseXJDVnctdUt4T0V0aFAzc256UzNYMlFHbklTSk8wUDduWWFVOWlibUhRYnhINFUtdXBLYTY0OUhTbEp4QlR1Nm13S1dDQ0k?oc=5",
-   "published": "2026-12-08T07:22:00+00:00",
-   "title": "Reported deadly crash closes Highway 4 near Discovery Bay"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80d2wtUFlweWJ1S2JuMEphNU00YnlFeGJEZVRsZ2VfSFJFUGtoN3JOaGZBS292VTFseXJDVnctdUt4T0V0aFAzc256UzNYMlFHbklTSk8wUDduWWFVOWlibUhRYnhINFUtdXBLYTY0OUhTbEp4QlR1Nm13S1dDQ0k?oc=5",
-  "names": [],
-  "one_line": "A reported deadly crash closes Highway 4 near Discovery Bay.",
-  "recent": [
-   {
-    "published": "2026-12-08T07:22:00+00:00",
-    "source": "KCRA",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "KCRA"
-  ],
-  "title": "Reported deadly crash closes Highway 4 near Discovery Bay",
-  "topic": "Fatal crash on Highway 4",
-  "us": true
- },
  "highway-6-cliff-fall-search": {
   "alerted": null,
   "big_sent": false,
@@ -15863,6 +15983,33 @@
   "title": "The best places in Hong Kong to experience Christmas magic",
   "topic": "Hong Kong Christmas guide",
   "us": false
+ },
+ "houston-public-media-broadcast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Hello Houston (December 14, 2026)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3MwMlBZdWEyTUM3eVFzSlMzM244dmExQWNZZm9reXF2XzVpYTdZaGhoR3RTVTkyUmdLWGhTdTJxVHlPLWRRZEtzMV9PUnlJQV94WHBqMVNERXM5REZ6Zkl0R3R6aTZlamFHYkozOTZfaHZTckJFbDVjUkZNSjIwNk1sSWQ4SEZVeVY0Nm01cWlXSmg5R0JMbFNWb1hsdkExb1FpYnZ2TlpoMDduQnhmOWp4WdIBuwFBVV95cUxNQWREYXBjVjgtZ2FOMXBhc0ZpckhPdDktM2hyWGJkRUNDdk9zU0ttbndXX3dCcS11NVZkUUpTSThyZ0xJRkVzRWNMSHVPYS1VdEhxNEhBdWlQcnB4QVpuY01YOWU4V1lMbkstVTJQTWdmQksyQ2hPVE9vZUd1dnlfX0hPY3ZFWTJaZk9IeE1BemJRdFdFR003Y1Yxd29rM3FiRlFzNG05b01tVVBwNlJFUUFuLUtQcHVORDdJ?oc=5",
+   "published": "2026-12-14T20:09:20+00:00",
+   "title": "Hello Houston (December 14, 2026)"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3MwMlBZdWEyTUM3eVFzSlMzM244dmExQWNZZm9reXF2XzVpYTdZaGhoR3RTVTkyUmdLWGhTdTJxVHlPLWRRZEtzMV9PUnlJQV94WHBqMVNERXM5REZ6Zkl0R3R6aTZlamFHYkozOTZfaHZTckJFbDVjUkZNSjIwNk1sSWQ4SEZVeVY0Nm01cWlXSmg5R0JMbFNWb1hsdkExb1FpYnZ2TlpoMDduQnhmOWp4WdIBuwFBVV95cUxNQWREYXBjVjgtZ2FOMXBhc0ZpckhPdDktM2hyWGJkRUNDdk9zU0ttbndXX3dCcS11NVZkUUpTSThyZ0xJRkVzRWNMSHVPYS1VdEhxNEhBdWlQcnB4QVpuY01YOWU4V1lMbkstVTJQTWdmQksyQ2hPVE9vZUd1dnlfX0hPY3ZFWTJaZk9IeE1BemJRdFdFR003Y1Yxd29rM3FiRlFzNG05b01tVVBwNlJFUUFuLUtQcHVORDdJ?oc=5",
+  "names": [],
+  "one_line": "A local public media broadcast covers regional news and events.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Houston Public Media"
+  ],
+  "title": "Hello Houston (December 14, 2026)",
+  "topic": "Houston local news broadcast",
+  "us": true
  },
  "houston-ship-channel-history": {
   "alerted": null,
@@ -17333,24 +17480,26 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T12:18:22+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
    "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
    "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
-   "3 Injured as Passenger Jets Collide on JFK Airport Tarmac"
+   "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
+   "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T12:18:22+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnpXaEFncEJ3cF9zenlYcWtKelVSM2RFM25mVDM3bGV4WVpnS3M4Vk9ickF5Y3lXMVhQTTlna2ptOXo3dUlYZjlDWExHZ2dnMEFVemx4bldLMXVmRHhwR0xNMXRnaE1TQ2xtczd1QVFFblhCU19xSjlVVVBXR1pyQzNZcXJyQ1h3VHF6bUpYMzdubnlsU3g0MWNzMV9hdE44ZTJYSU0wTm50VjBiWjMxZW5wbw?oc=5",
-   "published": "2026-12-15T11:19:46+00:00",
-   "title": "3 Injured as Passenger Jets Collide on JFK Airport Tarmac"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
+   "published": "2026-12-15T12:48:34+00:00",
+   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved"
   },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazlhMWFIVlNFcmtuV0hEbG5rSGFJZ0RYWTJZZWRCU0I3dV9lZE55aHlldWpWTzZDZ3RsbDlBUTU0Yy0xejJzT0NXTExPNkRQbjh5VGtUUGZHVW5menpUcVdnMjhQRS1ENU5QaFR3S0pPRzI5OWhLSmRuODQ5MEIweGRGZFMtbjZFUk9zbk5UQXRVUlFPZnNVd3d2Y1VoV2Nuek0wOF8wSVAxMTdLUkZDbmJCbGhIMWpwWGxwcHBVWWswRXh6NlHSAcYBQVVfeXFMUGs5YTFhSFZTRXJrbldIRGxua0hhSWdEWFkyWWVkQlNCN3VfZWROeWh5ZXVqVk82Q2d0bGw5QVE1NGMtMXoyc09DV0xMTzZEUG44eVRrVFBmR1VuZnp6VHFXZzI4UEUtRDVOUGhUd0tKT0cyOTloS0pkbjg0OTBCMHhkRmRTLW42RVJPc25OVEF0VVJRT2ZzVXd3dmNVaFdjbnpNMDhfMElQMTE3S1JGQ25iQmxoSDFqcFhscHBwVVlrMEV4ejZR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
   "names": [],
-  "one_line": "Two planes collided on the runway at John F. Kennedy Airport in New York, leaving three people injured.",
+  "one_line": "Two planes collide on the JFK Airport tarmac, resulting in three injuries.",
   "recent": [
    {
     "published": "2026-12-15T07:48:13+00:00",
@@ -17366,14 +17515,19 @@
     "published": "2026-12-15T11:19:46+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T12:48:34+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
    "vijesti.me"
   ],
-  "title": "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
+  "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
   "us": true
  },
@@ -17954,6 +18108,33 @@
   "title": "Coast Guard searches for missing 77-year-old boater near Key West",
   "topic": "Coast Guard search missing boater Key West",
   "us": true
+ },
+ "khagrachhari-shop-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Man shot dead inside shop in Khagrachhari"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oR05oTXQ1eGYzV29vRlljc1FPZkhnb0gtN3NsV0JyZVhJNDkzQ0ZmOXJFOW9MZTJIQlJ0VGNkVU45TThObzBoRi1uX1ZkVWlUbXFTVTVkbVRVUjI0WVE?oc=5",
+   "published": "2026-12-14T15:52:13+00:00",
+   "title": "Man shot dead inside shop in Khagrachhari"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oR05oTXQ1eGYzV29vRlljc1FPZkhnb0gtN3NsV0JyZVhJNDkzQ0ZmOXJFOW9MZTJIQlJ0VGNkVU45TThObzBoRi1uX1ZkVWlUbXFTVTVkbVRVUjI0WVE?oc=5",
+  "names": [],
+  "one_line": "A man is shot dead inside a shop in Khagrachhari.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "Jagonews24"
+  ],
+  "title": "Man shot dead inside shop in Khagrachhari",
+  "topic": "Man shot dead in shop",
+  "us": false
  },
  "khan-sir-road-accident": {
   "alerted": null,
@@ -19080,6 +19261,33 @@
   "topic": "Lee Seung-gi hospital performance",
   "us": false
  },
+ "lego-retirement-schedule": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Every LEGO set retiring in 2026, 2027, 2028 and beyond – from Star Wars to City"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMGp1TU1iQy1hUlotSEd4anNDdzFFRmtGbFJZN3pNaEwxQnE2c1lPZmRwWktYZGhjUUt2Y2dtMmVpWDVnQzFySS1lcUVEUUNMLU1XSUJwZGVYamF3SGc5UHM1UFNWTXhyMHhIMUFPcGFUZHlkM2ZrcWI2SWwxVmc?oc=5",
+   "published": "2026-12-14T17:39:46+00:00",
+   "title": "Every LEGO set retiring in 2026, 2027, 2028 and beyond – from Star Wars to City"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMGp1TU1iQy1hUlotSEd4anNDdzFFRmtGbFJZN3pNaEwxQnE2c1lPZmRwWktYZGhjUUt2Y2dtMmVpWDVnQzFySS1lcUVEUUNMLU1XSUJwZGVYamF3SGc5UHM1UFNWTXhyMHhIMUFPcGFUZHlkM2ZrcWI2SWwxVmc?oc=5",
+  "names": [],
+  "one_line": "A list of LEGO sets retiring across various themes has been published.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Brick Fanatics"
+  ],
+  "title": "Every LEGO set retiring in 2026, 2027, 2028 and beyond – from Star Wars to City",
+  "topic": "Retiring LEGO sets schedule",
+  "us": false
+ },
  "lego-sets-retiring-list": {
   "alerted": null,
   "big_sent": false,
@@ -19658,42 +19866,6 @@
   ],
   "title": "Long Beach to deploy first US electric hydrofoil pilot boat",
   "topic": "Electric hydrofoil pilot boat",
-  "us": true
- },
- "loop-202-red-mountain-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T14:18:40+00:00",
-  "brk_score": 15,
-  "eff": -47,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "Today in AZ FAST START: Deadly crash closes Loop 202 Red Mountain, deadly Phx house party shooting"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3NMd2YtSlRjcjFkTXA3ZjBHeFVVVFBiZTNfaGl4ZDd1bkc1eGZYMl9CaTdrYnR4Mk5HQ1Z2R1Ixcl9BNW5pUkpiSGdxNS1OSHFvQmJreWpiNmxXMmx4UnFhemk5VXlyMlZxQXh4X3FUMTBlSTNkRTRkZDlKUklBNGpqcmV4Tjc4VExHdV9iTElQblFmRXNBSUtZQ3JEWlNidi1yV2M4b1hKVHV1MXhqUEFIbGo4dnpfNHRKYU81eEZyM19zbEZ2elA2TXpTS0VVTUIzV1BBcmQ0b1ZyVC0xY240dXlnQQ?oc=5",
-   "published": "2026-12-08T11:50:42+00:00",
-   "title": "Today in AZ FAST START: Deadly crash closes Loop 202 Red Mountain, deadly Phx house party shooting"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3NMd2YtSlRjcjFkTXA3ZjBHeFVVVFBiZTNfaGl4ZDd1bkc1eGZYMl9CaTdrYnR4Mk5HQ1Z2R1Ixcl9BNW5pUkpiSGdxNS1OSHFvQmJreWpiNmxXMmx4UnFhemk5VXlyMlZxQXh4X3FUMTBlSTNkRTRkZDlKUklBNGpqcmV4Tjc4VExHdV9iTElQblFmRXNBSUtZQ3JEWlNidi1yV2M4b1hKVHV1MXhqUEFIbGo4dnpfNHRKYU81eEZyM19zbEZ2elA2TXpTS0VVTUIzV1BBcmQ0b1ZyVC0xY240dXlnQQ?oc=5",
-  "names": [],
-  "one_line": "A deadly crash closes Loop 202 Red Mountain in Arizona.",
-  "recent": [
-   {
-    "published": "2026-12-08T11:50:42+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Today in AZ FAST START: Deadly crash closes Loop 202 Red Mountain, deadly Phx house party shooting",
-  "topic": "Deadly crash on Loop 202",
   "us": true
  },
  "louisiana-mystery-virus": {
@@ -22227,25 +22399,25 @@
   "alerted": "2026-12-03T15:20:15+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-04T10:56:06+00:00",
+  "brk_at": "2026-12-15T15:31:57+00:00",
   "brk_score": 100,
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Coast Guard begins salvaging cruise ship wreckage after New Orleans cargo ship crash",
    "Coast Guard Approves Plan to Dismantle Sunken American Heritage Ship",
    "Tanker Owner Seeks $24.5 Million Liability Cap Over American Heritage Capsizing",
    "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "New Orleans EMS honored for heroism after tanker crash",
-   "New Orleans EMS honors first responders to November tanker-riverboat crash"
+   "New Orleans EMS honors first responders to November tanker-riverboat crash",
+   "Ship-barge crash closes Mississippi at New Orleans"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-15T06:20:25+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlhlODhHWjJ6NTV6R2k1Q0FabHRwelpjLUtQbTNMcDJyRUk0RVgtS1dsMy1MelZBdXd1dUNPRWI3RlUzbV9UMldHLVpWNmI1UkxQX3hPS3JIVVluZHU4bllyemxOZWJkZngxaXQtMGd0YkNPcHZOajIwUk9sbXhoM0ZLQ05aYUk2V3BXel9WakFHVVAzX2NkVjdmZHpGbEgxbDkyeWFTMGc?oc=5",
-   "published": "2026-12-15T00:42:41+00:00",
-   "title": "New Orleans EMS honored for heroism after tanker crash"
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmN6cERWS1RuY1g2U3hSS3RDeHFxek4tVDluaEZyVXRaQ3oxS1hNcmNwaGN2MEZPcFFOSnI5WktiN1pVS05McDJkS3o2Q0RZVGN0RXpUdTRTLVQ5REs3OFBtU1p4WHM1QmNKanc1U1RBNWR4QkM4eGp2aVVjUWVRengxV285dnZ3X3Z2WnBzUlVDOXFLQ2o5SGRkUm5ra0s3blNMVjRhQ3lSd3ZWaExqcU9uTjV2WHpWUUZ3eTBKWF9ab0ltSjV6ZU1IRkZISkt2YzdIQnJkRVpEOFc4?oc=5",
+   "published": "2026-12-15T05:52:44+00:00",
+   "title": "Ship-barge crash closes Mississippi at New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22256,19 +22428,13 @@
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
   "recent": [
    {
-    "published": "2026-12-15T00:42:41+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T22:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-15T05:52:44+00:00",
+    "source": "JournalStar.com",
     "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "NTD News",
    "Speaks Media",
    "WXLV",
    "The Log Newspaper",
@@ -22307,7 +22473,8 @@
    "United States Coast Guard News (.mil)",
    "KPLC 7 News",
    "cbs19.tv",
-   "gadget.qoo10.co.id"
+   "gadget.qoo10.co.id",
+   "JournalStar.com"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -25037,46 +25204,6 @@
   "topic": "Norwegian yacht tragedy diver death",
   "us": false
  },
- "norwich-transfer-station-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-08T09:28:11+00:00",
-  "headlines": [
-   "Crews respond to fire at Norwich transfer station",
-   "Fire at Norwich Transfer Station prompts response from multiple departments"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
-   "published": "2026-12-08T09:19:00+00:00",
-   "title": "Fire at Norwich Transfer Station prompts response from multiple departments"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3FBRUJvRS0zakFYVmR0ZjVYZDRMdkJvUk4ydEJBLTdMNGFIaHAzNERtNHpqamc1WlZ0WFVtOEMwVUhDeHA4amphaVFrdW53bWRXazVmMF9IZy1QOW5MSW5WdkRUQ0NMel9iS0JmMDZvQ2RzRGJNc0ZQNWIxeFR2VjBn?oc=5",
-  "names": [],
-  "one_line": "Emergency crews responded to a fire at a transfer station in Norwich.",
-  "recent": [
-   {
-    "published": "2026-12-08T09:19:00+00:00",
-    "source": "WFSB",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T09:19:00+00:00",
-    "source": "WFSB",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WFSB"
-  ],
-  "title": "Crews respond to fire at Norwich transfer station",
-  "topic": "Norwich transfer station fire",
-  "us": true
- },
  "ntsb-bird-strike-standards-helicopter": {
   "alerted": null,
   "big_sent": false,
@@ -25252,40 +25379,6 @@
   ],
   "title": "NTSB: Learjet Crash in Scottsdale Caused by Improper Landing Gear Maintenance",
   "topic": "NTSB Scottsdale Learjet crash report",
-  "us": true
- },
- "ntsb-sweden-plane-crash-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-08T14:08:59+00:00",
-  "headlines": [
-   "NTSB releases report on deadly plane crash in Sweden"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2tURTlpZ2FKVmhWMzNCMjVRYXI1U1Bma3RwTVRWVV92dWszM1VCOVJUNVJJWW9jMXI1SG13N01lZ0NpVkhWRTdMamEzZWw3WnpBQmhxVmlYQ09EN0VlcmVPM3k1WnVIbU16Smd3VlBIbFNqVzh5T0IxZjVrS0FiNWZCNHJvdEpBSGpmNVVRbHpycDJY?oc=5",
-   "published": "2026-12-08T13:28:00+00:00",
-   "title": "NTSB releases report on deadly plane crash in Sweden"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2tURTlpZ2FKVmhWMzNCMjVRYXI1U1Bma3RwTVRWVV92dWszM1VCOVJUNVJJWW9jMXI1SG13N01lZ0NpVkhWRTdMamEzZWw3WnpBQmhxVmlYQ09EN0VlcmVPM3k1WnVIbU16Smd3VlBIbFNqVzh5T0IxZjVrS0FiNWZCNHJvdEpBSGpmNVVRbHpycDJY?oc=5",
-  "names": [],
-  "one_line": "The NTSB released a report regarding a deadly plane crash in Sweden.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:28:00+00:00",
-    "source": "WMTW",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WMTW"
-  ],
-  "title": "NTSB releases report on deadly plane crash in Sweden",
-  "topic": "NTSB Sweden plane crash report",
   "us": true
  },
  "ntsb-tanker-steering-failure-cruise-ship": {
@@ -26364,6 +26457,33 @@
   ],
   "title": "Petrol tanker crushes motorcycle in Ondo, kills two, injures three",
   "topic": "Tanker truck road crash",
+  "us": false
+ },
+ "operation-olivia-olive-ridley-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Operation Olivia: Coast Guard frees Olive Ridley off Kakinada"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GX203LXhLVHFGdXRBYnB0VTRJVWpfMmFDVWYzT01CVURCMmJZMGR0RmZEWlZsb0Radm9R?oc=5",
+   "published": "2026-12-14T15:57:05+00:00",
+   "title": "Operation Olivia: Coast Guard frees Olive Ridley off Kakinada"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GX203LXhLVHFGdXRBYnB0VTRJVWpfMmFDVWYzT01CVURCMmJZMGR0RmZEWlZsb0Radm9R?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard frees an Olive Ridley turtle off Kakinada during Operation Olivia.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Howl.Link"
+  ],
+  "title": "Operation Olivia: Coast Guard frees Olive Ridley off Kakinada",
+  "topic": "Coast Guard olive ridley rescue",
   "us": false
  },
  "orca-activity-tracking-after-dark": {
@@ -27966,6 +28086,33 @@
   "topic": "Boat rescue near Pickles Reef",
   "us": true
  },
+ "pigeon-forge-holiday-dinner-shows": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Big Holiday fun at dinner shows in Pigeon Forge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVm5KOFJqOVpUbm9hWTRXNjVSWGZBY01WbjRUellZdFhBdkhGQXEtdWRVekhqZFRoMDN4Zmp4RGk3NjBQTXFZUWlJTTFyS1J3QzVQNmVWalJZaGhHTkw3QjJQajlsaUpHZXMyeW1vMm5RZGpONFRUUTN3VVdTR3N1T0tmMHlUMTRaWndyVA?oc=5",
+   "published": "2026-12-14T17:18:32+00:00",
+   "title": "Big Holiday fun at dinner shows in Pigeon Forge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVm5KOFJqOVpUbm9hWTRXNjVSWGZBY01WbjRUellZdFhBdkhGQXEtdWRVekhqZFRoMDN4Zmp4RGk3NjBQTXFZUWlJTTFyS1J3QzVQNmVWalJZaGhHTkw3QjJQajlsaUpHZXMyeW1vMm5RZGpONFRUUTN3VVdTR3N1T0tmMHlUMTRaWndyVA?oc=5",
+  "names": [],
+  "one_line": "Holiday dinner shows offer festive entertainment in Pigeon Forge.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "WJHL"
+  ],
+  "title": "Big Holiday fun at dinner shows in Pigeon Forge",
+  "topic": "Pigeon Forge holiday dinner shows",
+  "us": true
+ },
  "pilot-leaflets-cuba-everglades-search": {
   "alerted": null,
   "big_sent": false,
@@ -28403,7 +28550,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T10:03:03+00:00",
+  "brk_at": "2026-12-15T15:31:57+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T07:28:13+00:00",
@@ -28411,14 +28558,16 @@
    "Coast Guard, partner agencies establish Unified Command, respond to hazardous substance re",
    "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
    "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
-   "Hazardous container removed from Maersk ship in LA port"
+   "Hazardous container removed from Maersk ship in LA port",
+   "LAFD and US Coast Guard Respond to Chemical Release on Container Ship in Port",
+   "LAFD, Coast Guard Respond to Chemical Release on Container Ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T10:35:08+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHNWUnBMYk90ZGJsUldCMk10TTZnYnBBa25RaTVjRXczc1RBc0M4dUJSbmplSEVydGtONVlXemw4RGVTMGpzaDk3N0xVQ2ZBZlpYX0QyWGNpaGE1ZEoxRVFyYk1YTFpwdlhsWG5qR1BlMUVrU0Jzd055UDVZd2VrdVV3R01SVm1WZjI0Y2pWRDRRb1k2dlduZHpaVXlubFV5?oc=5",
-   "published": "2026-12-15T10:10:12+00:00",
-   "title": "Hazardous container removed from Maersk ship in LA port"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUtBUGVRSjltY2ZMLUV2TmRFeEtIdFJjaGJKSTJuOFBvTktFMXluQlBFVkI0dC1ONHliRHpBNnpKMkcyQlZxemZsZThYa3hpekFHM3B3TXMtU0xCRHhuN3hRa3Q2QlpkSjUyaW1LVmRVWnNEUlVXN1RKb00wWlBRbFVTVkNCNllUSDBOTlJoOVJ4dmVwTTFfQzhiQ3hYdUUzZWNmUFp4VU94blc4QnFJY1JfSFFjVlI5ZkJVUHBSUzRiYk1BZlV6OWJR?oc=5",
+   "published": "2026-12-15T14:26:00+00:00",
+   "title": "LAFD, Coast Guard Respond to Chemical Release on Container Ship"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
@@ -28443,13 +28592,24 @@
     "published": "2026-12-15T10:10:12+00:00",
     "source": "Seatrade Maritime News",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T14:25:46+00:00",
+    "source": "MyNewsLA.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T14:26:00+00:00",
+    "source": "MyNewsLA.com",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "United States Coast Guard News (.mil)",
    "CBS News",
-   "Seatrade Maritime News"
+   "Seatrade Maritime News",
+   "MyNewsLA.com"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
@@ -29319,40 +29479,6 @@
   "title": "Zay Flowers: Ravens want to wreck everybody else’s season",
   "topic": "Ravens season outlook",
   "us": true
- },
- "recaap-armed-robbery-incidents-dec": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "ReCAAP ISC: Two incidents of armed robbery 1 to 7 December"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXJjcVpWQS1QcUJWLW9OZGl3Q0lzSnREZlA2X3hCclBJYzNHUkFqcGNOOFpXZFI1VUJqcWRQbWNDeDJiYy1YblA1Yy01aW8zR1RKSWFOQXQxN25SbnVHbUstQzVWSFBmVnd5aWFGQzBiYWM3VVZEZG1jd3ZwR2thc2VveVAya1Vs?oc=5",
-   "published": "2026-12-08T14:15:12+00:00",
-   "title": "ReCAAP ISC: Two incidents of armed robbery 1 to 7 December"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXJjcVpWQS1QcUJWLW9OZGl3Q0lzSnREZlA2X3hCclBJYzNHUkFqcGNOOFpXZFI1VUJqcWRQbWNDeDJiYy1YblA1Yy01aW8zR1RKSWFOQXQxN25SbnVHbUstQzVWSFBmVnd5aWFGQzBiYWM3VVZEZG1jd3ZwR2thc2VveVAya1Vs?oc=5",
-  "names": [],
-  "one_line": "ReCAAP ISC reports two incidents of armed robbery against ships in early December.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:15:12+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "ReCAAP ISC: Two incidents of armed robbery 1 to 7 December",
-  "topic": "ReCAAP reports armed robbery incidents",
-  "us": false
  },
  "reconcraft-shipbuilding-expansion-oregon": {
   "alerted": null,
@@ -30525,6 +30651,39 @@
   "topic": "Sailing up Eastern Seaboard",
   "us": true
  },
+ "saint-lucia-cruise-ship-arrivals": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Saint Lucia set to welcome 15 cruise ships bringing over 37,000 passengers this week"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjhpeEJRSWRVVk5Hb0hQZ0dBcllUSXlSaDMwbWx5d0JpdjR0QUJfdTVhU0ZEZDBBZEg2X1NnR1BybFlfOGlONjBIVTFmYWNNQjRsN0tHT0xCUFdiWUpJN2RvWmRRQV9aNzBMemFPTks0TUlHOVc4UkV3ZGRRYi1oUjAxSWRwRC1oLTBGRUxPcFRvblpxbE0yRDROUnVwMlNhOGM1XzF6WEJ4UFJkWE9PMEp6eUVvQQ?oc=5",
+   "published": "2026-12-15T13:16:17+00:00",
+   "title": "Saint Lucia set to welcome 15 cruise ships bringing over 37,000 passengers this week"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjhpeEJRSWRVVk5Hb0hQZ0dBcllUSXlSaDMwbWx5d0JpdjR0QUJfdTVhU0ZEZDBBZEg2X1NnR1BybFlfOGlONjBIVTFmYWNNQjRsN0tHT0xCUFdiWUpJN2RvWmRRQV9aNzBMemFPTks0TUlHOVc4UkV3ZGRRYi1oUjAxSWRwRC1oLTBGRUxPcFRvblpxbE0yRDROUnVwMlNhOGM1XzF6WEJ4UFJkWE9PMEp6eUVvQQ?oc=5",
+  "names": [],
+  "one_line": "Saint Lucia is set to welcome 15 cruise ships bringing over 37,000 passengers.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:16:17+00:00",
+    "source": "WIC News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "WIC News"
+  ],
+  "title": "Saint Lucia set to welcome 15 cruise ships bringing over 37,000 passengers this week",
+  "topic": "Saint Lucia cruise ship arrivals",
+  "us": true
+ },
  "saints-coach-kellen-moore-workout": {
   "alerted": null,
   "big_sent": false,
@@ -30637,32 +30796,45 @@
   "breaking": false,
   "first_seen": "2026-12-15T13:55:08+00:00",
   "headlines": [
-   "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane"
+   "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
+   "Samudrayaan's Crewed Dive Set for April 2027",
+   "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
+  "last_seen": "2026-12-15T15:31:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVExYm9qUDA4V1djN1lHbTVsN0s1aDFRdXFIRUQtUzkxT0pTSUhJS3p4dnhxWVZmNk1ITjVodEJMV3pqR0ludEdxbkFMSHd4SVZkdTR6T3ZnRlZWRERZOGl2SUhqTzBBanVVVnUzV1FaWDN6QjZzcGRfSXlFM29yWHZTcy1tcy1tdE4waUxrWjF6UEgzU3RoaUtXc2xoMVJ2SVBPYVFDQ3JFODlieWsyZWhxTG05UkU5ak9meWQ2SExhcTBGYndOMWs3cG9aRVE4S1dSWjhUeV9YNm_SAdsBQVVfeXFMTWlRMWJvalAwOFdXYzdZR201bDdLNWgxUXVxSEVELVM5MU9KU0lISUt6eHZ4cVlWZjZNSE41aHRCTFd6akdJbnRHcW5BTEh3eElWZHU0ek92Z0ZWVkREWThpdklIak8wQWp1VVZ1M1dRWlgzekI2c3BkX0l5RTNvclh2U3MtbXMtbXROMGlMa1oxelBIM1N0aGlLV3NsaDFSdklQT2FRQ0NyRTg5YnlrMmVocUxtOVJFOWpPZnlkNkhMYXEwRmJ3TjFrN3BvWkVROEtXUlo4VHlfWDZv?oc=5",
-   "published": "2026-12-15T10:56:43+00:00",
-   "title": "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjJ1ekhESUhrcHhXVDVDWldJd2JubWllckZ1RVduVC1OeDZGTFFDX1FQX2RvbU5wZFZwY0FYdjAtXzRxMzljdWJRVG1ienNXbEFjWU1aUElCeDFMNXVtWmw0TS1aX29ENmxRZmZhRWpuemZvd25TV3V1ZW5xNG5BS1NMOTBJRTU1T2pn?oc=5",
+   "published": "2026-12-15T13:24:09+00:00",
+   "title": "Samudrayaan's Crewed Dive Set for April 2027"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVExYm9qUDA4V1djN1lHbTVsN0s1aDFRdXFIRUQtUzkxT0pTSUhJS3p4dnhxWVZmNk1ITjVodEJMV3pqR0ludEdxbkFMSHd4SVZkdTR6T3ZnRlZWRERZOGl2SUhqTzBBanVVVnUzV1FaWDN6QjZzcGRfSXlFM29yWHZTcy1tcy1tdE4waUxrWjF6UEgzU3RoaUtXc2xoMVJ2SVBPYVFDQ3JFODlieWsyZWhxTG05UkU5ak9meWQ2SExhcTBGYndOMWs3cG9aRVE4S1dSWjhUeV9YNm_SAdsBQVVfeXFMTWlRMWJvalAwOFdXYzdZR201bDdLNWgxUXVxSEVELVM5MU9KU0lISUt6eHZ4cVlWZjZNSE41aHRCTFd6akdJbnRHcW5BTEh3eElWZHU0ek92Z0ZWVkREWThpdklIak8wQWp1VVZ1M1dRWlgzekI2c3BkX0l5RTNvclh2U3MtbXMtbXROMGlMa1oxelBIM1N0aGlLV3NsaDFSdklQT2FRQ0NyRTg5YnlrMmVocUxtOVJFOWpPZnlkNkhMYXEwRmJ3TjFrN3BvWkVROEtXUlo4VHlfWDZv?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQakVmb011ZGZ1TW9BMjhuNXE5Zjg2TFNCMGFuQnV2dUZVbWhzSWpZRzlROGJ5TngzcVZBZkEtVmt4NF9vVWp4enBoZGFpS2RhOTFoLVh2Z1VGVHpodUdPMGQxOWRabkgtOWxFeXdDMkJvRS13Q09hLUt2VFZnejFtdmNwdUFCWVBubnV3dkFBWU0xSFNKSGJtamFScWFaTjVmTWtoSHgwa2FIdlZUN1J2QlVTMDV3ZTNBLVRsMmd6SUJCUEtKdDA3TFJHNW16cnZnQ0JnWWN2WC15Z21lelg0UtIB4AFBVV95cUxQakVmb011ZGZ1TW9BMjhuNXE5Zjg2TFNCMGFuQnV2dUZVbWhzSWpZRzlROGJ5TngzcVZBZkEtVmt4NF9vVWp4enBoZGFpS2RhOTFoLVh2Z1VGVHpodUdPMGQxOWRabkgtOWxFeXdDMkJvRS13Q09hLUt2VFZnejFtdmNwdUFCWVBubnV3dkFBWU0xSFNKSGJtamFScWFaTjVmTWtoSHgwa2FIdlZUN1J2QlVTMDV3ZTNBLVRsMmd6SUJCUEtKdDA3TFJHNW16cnZnQ0JnWWN2WC15Z21lelg0Ug?oc=5",
   "names": [
    "Sagar Nidhi"
   ],
-  "one_line": "India's Samudrayaan project schedules its first crewed deep-sea dive for April 2027.",
+  "one_line": "Exclusive footage emerges of India's Samudrayaan submersible during Bay of Bengal ocean trials.",
   "recent": [
    {
     "published": "2026-12-15T10:56:43+00:00",
     "source": "India Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T13:24:09+00:00",
+    "source": "The CSR Journal",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T06:00:54+00:00",
+    "source": "India Today",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
-   "India Today"
+   "India Today",
+   "The CSR Journal"
   ],
-  "title": "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
+  "title": "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
   "topic": "Samudrayaan crewed dive",
   "us": false
  },
@@ -31198,50 +31370,6 @@
   "topic": "ScaffFloat CE certification",
   "us": false
  },
- "scenic-eclipse-cancels-antarctic-voyage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T15:26:32+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-08T14:57:24+00:00",
-  "headlines": [
-   "Scenic Eclipse cancels Antarctic voyage due to Azipod propulsion unit repairs",
-   "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
-   "published": "2026-12-08T15:26:32+00:00",
-   "title": "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs"
-  },
-  "link": "https://www.cruisemapper.com/news/17030-scenic-eclipse-cancels-antarctic-voyage",
-  "names": [
-   "Scenic Eclipse"
-  ],
-  "one_line": "Scenic Eclipse canceled an Antarctic cruise due to propulsion repairs.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:57:24+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T15:26:32+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Scenic Eclipse cancels Antarctic cruise due to propulsion repairs",
-  "topic": "Scenic Eclipse propulsion repair",
-  "us": true
- },
  "scenic-eclipse-drydock-rio": {
   "alerted": null,
   "big_sent": false,
@@ -31374,6 +31502,41 @@
   ],
   "title": "SCHP: Tractor-trailer driver charged in connection with school bus collision",
   "topic": "Tractor-trailer school bus collision",
+  "us": true
+ },
+ "scientists-explore-historic-sunken-liner": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Scientists explore historic sunken ocean liner for the first time"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRXBCSFdwbWp0UnpkbUVxM084NFZ6NHlKQTBzZG9FZGtGd2Q2cTN3SGVxb1I1LWVpOGhSTFRJMXl6aEZWQzk1THNqcXBCVTVUUXB2Ml9JcXQzQWZZS1NLT0RLUWhIWVluTkJv?oc=5",
+   "published": "2026-12-15T15:00:00+00:00",
+   "title": "Scientists explore historic sunken ocean liner for the first time"
+  },
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRXBCSFdwbWp0UnpkbUVxM084NFZ6NHlKQTBzZG9FZGtGd2Q2cTN3SGVxb1I1LWVpOGhSTFRJMXl6aEZWQzk1THNqcXBCVTVUUXB2Ml9JcXQzQWZZS1NLT0RLUWhIWVluTkJv?oc=5",
+  "names": [],
+  "one_line": "Scientists explore a historic sunken ocean liner for the first time.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:00:00+00:00",
+    "source": "Popular Science",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Popular Science"
+  ],
+  "title": "Scientists explore historic sunken ocean liner for the first time",
+  "topic": "Historic sunken ocean liner exploration",
   "us": true
  },
  "sea-empress-anniversary": {
@@ -32082,40 +32245,6 @@
   ],
   "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker",
   "topic": "New chemical tanker delivery",
-  "us": false
- },
- "sharjah-police-al-seeb-submersible": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-08T15:26:32+00:00",
-  "headlines": [
-   "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T15:26:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnNFMlVKUndPNjZkMVNNMEExNTNhX0RsVTdoalNBRlpLS3M0aHVyNE9scnlZQVpSQ3RMNlJnTzdmWG4yV2U5djVjMXNFMDBZSFRXNndBVFhsSVF1cjh5MU9wY0c0MXFBc0RhLTc5dWRvZXhLYjNtOTZkcmkzMTZQSnliT2Y2VzdNUG1OaWw3b1hCT21ZR09ISm1RWXBUNUVH?oc=5",
-   "published": "2026-12-08T15:19:49+00:00",
-   "title": "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnNFMlVKUndPNjZkMVNNMEExNTNhX0RsVTdoalNBRlpLS3M0aHVyNE9scnlZQVpSQ3RMNlJnTzdmWG4yV2U5djVjMXNFMDBZSFRXNndBVFhsSVF1cjh5MU9wY0c0MXFBc0RhLTc5dWRvZXhLYjNtOTZkcmkzMTZQSnliT2Y2VzdNUG1OaWw3b1hCT21ZR09ISm1RWXBUNUVH?oc=5",
-  "names": [],
-  "one_line": "Sharjah Police unveiled the 'Al Seeb' robotic submersible at GITEX.",
-  "recent": [
-   {
-    "published": "2026-12-08T15:19:49+00:00",
-    "source": "Gulf Today",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Gulf Today"
-  ],
-  "title": "Sharjah Police unveil 'Al Seeb' robotic submersible at GITEX",
-  "topic": "Sharjah Police robotic submersible",
   "us": false
  },
  "shenhai-hydrogen-energy-1-trials": {
@@ -32872,42 +33001,6 @@
   "topic": "South Korean tourists rescued Batangas",
   "us": false
  },
- "south-phoenix-rv-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T14:08:59+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-08T14:08:59+00:00",
-  "headlines": [
-   "RV Fire in south Phoenix"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGZOT1V6ek5pQU45YnpIOE5zb1pNMWI0dlZlRkxfNWg4aW9PenJ0VDU5Y3ZLVzdwZXJqWXFNUnd6ZnVTLVE0T1VmN2pWQzJlbDZERURHYTBnSklLMnpHdV9mRmg0blFadWRrZEFnZU1lVlRXc0Z2bTQ0RDlGR2txY3NIS0Vndw?oc=5",
-   "published": "2026-12-08T11:57:30+00:00",
-   "title": "RV Fire in south Phoenix"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGZOT1V6ek5pQU45YnpIOE5zb1pNMWI0dlZlRkxfNWg4aW9PenJ0VDU5Y3ZLVzdwZXJqWXFNUnd6ZnVTLVE0T1VmN2pWQzJlbDZERURHYTBnSklLMnpHdV9mRmg0blFadWRrZEFnZU1lVlRXc0Z2bTQ0RDlGR2txY3NIS0Vndw?oc=5",
-  "names": [],
-  "one_line": "An RV fire occurred in south Phoenix.",
-  "recent": [
-   {
-    "published": "2026-12-08T11:57:30+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "RV Fire in south Phoenix",
-  "topic": "RV Fire in south Phoenix",
-  "us": true
- },
  "south-uist-vehicle-fire": {
   "alerted": null,
   "big_sent": false,
@@ -33069,40 +33162,6 @@
   ],
   "title": "Search resumes with underwater drone after light aircraft carrying three Portuguese people crashes off Spain",
   "topic": "Light aircraft crash off Spain",
-  "us": false
- },
- "spanish-beach-cannons-lost-ship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-08T14:08:59+00:00",
-  "headlines": [
-   "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEpDN2xib25WTFA5LUliODVHNGRabC1pamhmTHk0WC1wV0dXQ2ZOY0NJaXdoSnpwVU5zWXZLMGRoZ29DOVVmcDVOZ205aFJ1d1dqdTFBTHA4U2hycWcyOV82bWlqR2Q4X0tYN0VEM3haTXlaWGlJbHlQZUEwZUZXOGE4ZEQ?oc=5",
-   "published": "2026-12-08T13:15:00+00:00",
-   "title": "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEpDN2xib25WTFA5LUliODVHNGRabC1pamhmTHk0WC1wV0dXQ2ZOY0NJaXdoSnpwVU5zWXZLMGRoZ29DOVVmcDVOZ205aFJ1d1dqdTFBTHA4U2hycWcyOV82bWlqR2Q4X0tYN0VEM3haTXlaWGlJbHlQZUEwZUZXOGE4ZEQ?oc=5",
-  "names": [],
-  "one_line": "Police divers discovered five cannons and a lost ship off a Spanish beach after strange shapes were reported.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:15:00+00:00",
-    "source": "The Daily Galaxy",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "The Daily Galaxy"
-  ],
-  "title": "Someone Reported Strange Shapes Off a Spanish Beach. Police Divers Found Five Cannons and a Lost Ship",
-  "topic": "Cannons and lost ship found off Spanish beach",
   "us": false
  },
  "spanish-police-valencia-drug-arrests": {
@@ -34698,6 +34757,41 @@
   "topic": "SUV crashes into home",
   "us": true
  },
+ "svitzer-balder-electric-tug-gothenburg": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "World's Largest Electric Escort Tug Arrives in Gothenburg"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/worlds-largest-electric-escort-tug-545080",
+   "published": "2026-12-15T13:49:53+00:00",
+   "title": "World's Largest Electric Escort Tug Arrives in Gothenburg"
+  },
+  "link": "https://www.marinelink.com/news/worlds-largest-electric-escort-tug-545080",
+  "names": [
+   "Svitzer Balder"
+  ],
+  "one_line": "The world's largest battery-powered escort tug, Svitzer Balder, arrives at the Port of Gothenburg.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:49:53+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "World's Largest Electric Escort Tug Arrives in Gothenburg",
+  "topic": "World's largest electric tug arrives",
+  "us": false
+ },
  "sydney-ferry-scrapped-outrage": {
   "alerted": null,
   "big_sent": false,
@@ -35103,6 +35197,41 @@
   "topic": "Coast Guard human trafficking rescue",
   "us": false
  },
+ "teknaf-yaba-pills-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "70,000 Yaba pills seized in Teknaf"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEeDFjcHlJWlVIajRKWDhBeU9GcU1kN3g2R3FCcHBNZjFtUkQwZ0NhUnJ0emtENXd0Ynl2MGh3a1ZUcC1VOUYwVkZPRnVTTXhMT3N6WklneThLVE9IdTRyMg?oc=5",
+   "published": "2026-12-15T14:21:15+00:00",
+   "title": "70,000 Yaba pills seized in Teknaf"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEeDFjcHlJWlVIajRKWDhBeU9GcU1kN3g2R3FCcHBNZjFtUkQwZ0NhUnJ0emtENXd0Ynl2MGh3a1ZUcC1VOUYwVkZPRnVTTXhMT3N6WklneThLVE9IdTRyMg?oc=5",
+  "names": [],
+  "one_line": "Seventy thousand Yaba pills are seized by law enforcement in Teknaf.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:21:15+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Daily Times Of Bangladesh"
+  ],
+  "title": "70,000 Yaba pills seized in Teknaf",
+  "topic": "Yaba pills seized in Teknaf",
+  "us": false
+ },
  "temecula-helicopter-crash": {
   "alerted": null,
   "big_sent": false,
@@ -35408,6 +35537,41 @@
   "title": "Thiruvallam accident exposes safety gaps in backwater tourism",
   "topic": "backwater tourism boat accident",
   "us": false
+ },
+ "thornapple-river-drive-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Westbound M-6 at Thornapple River Drive closed due to crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEhkVVVBSVJ6NGlBTDhZSmlIYzRGUzZyckp2X2dFdFBOeXVFVDczVTkydm04RVpJNHJ1V3haSHVZMzNsOGhlalNEWE8wNlR2dm0wUkJZcXo0NDlpWExTZ3MyVmVZZVNmdmowQVVabDZzcmtwdFc4UURmNnFoM2g1ZU9VbmdDUEFCSWlLd0NMRTRXRzFXT1FJTGFTbXN5ZUFQelJqcHd3M3FSRjdHSFZjbmdzS2tLTkNidUtrMVpNMA?oc=5",
+   "published": "2026-12-15T14:17:33+00:00",
+   "title": "Westbound M-6 at Thornapple River Drive closed due to crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEhkVVVBSVJ6NGlBTDhZSmlIYzRGUzZyckp2X2dFdFBOeXVFVDczVTkydm04RVpJNHJ1V3haSHVZMzNsOGhlalNEWE8wNlR2dm0wUkJZcXo0NDlpWExTZ3MyVmVZZVNmdmowQVVabDZzcmtwdFc4UURmNnFoM2g1ZU9VbmdDUEFCSWlLd0NMRTRXRzFXT1FJTGFTbXN5ZUFQelJqcHd3M3FSRjdHSFZjbmdzS2tLTkNidUtrMVpNMA?oc=5",
+  "names": [],
+  "one_line": "Westbound M-6 at Thornapple River Drive is closed following a road crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:17:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Westbound M-6 at Thornapple River Drive closed due to crash",
+  "topic": "Highway closure due to crash",
+  "us": true
  },
  "tikhrybkom-new-crab-boat-delivery": {
   "alerted": null,
@@ -36519,42 +36683,6 @@
   "topic": "Transcend Cruises culinary partner",
   "us": true
  },
- "transnet-port-operations-cyberattack": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T14:18:40+00:00",
-  "brk_score": 35,
-  "eff": -27,
-  "first_seen": "2026-12-08T14:18:40+00:00",
-  "headlines": [
-   "Transnet moves to restore port operations following cyberattack"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:18:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2d6alhsQno2LWZ0NmZKNFR3dVFKTThTajJtVkU2OU1DX3NuU2V1a0pyZnc0dUFyVm1vcVFtazFCNFNoZUY5eWxkenhQWDlCS3FWWi1SblZZenVQblhIYURDOXNkczF0M0ZmNlVwZU91X3RITjdjVWJyRFdzVmpLaDZ2TktiWm1ITktXR1hZVWM?oc=5",
-   "published": "2026-12-08T14:15:11+00:00",
-   "title": "Transnet moves to restore port operations following cyberattack"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2d6alhsQno2LWZ0NmZKNFR3dVFKTThTajJtVkU2OU1DX3NuU2V1a0pyZnc0dUFyVm1vcVFtazFCNFNoZUY5eWxkenhQWDlCS3FWWi1SblZZenVQblhIYURDOXNkczF0M0ZmNlVwZU91X3RITjdjVWJyRFdzVmpLaDZ2TktiWm1ITktXR1hZVWM?oc=5",
-  "names": [],
-  "one_line": "Transnet works to restore port operations following a cyberattack.",
-  "recent": [
-   {
-    "published": "2026-12-08T14:15:11+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Transnet moves to restore port operations following cyberattack",
-  "topic": "Transnet restores port operations",
-  "us": false
- },
  "travel-trends-2027": {
   "alerted": null,
   "big_sent": false,
@@ -37503,6 +37631,41 @@
   "topic": "United flight passenger disturbance",
   "us": true
  },
+ "uniworld-executive-appointments": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Uniworld Names New Finance, Digital and Technology Heads"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/uniworld-names-new-finance-digital-and-technology-heads/",
+   "published": "2026-12-15T15:04:14+00:00",
+   "title": "Uniworld Names New Finance, Digital and Technology Heads"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/uniworld-names-new-finance-digital-and-technology-heads/",
+  "names": [
+   "Stephen Pini"
+  ],
+  "one_line": "Uniworld Boutique River Cruises announces strategic executive appointments and expanded leadership roles.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:04:14+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Uniworld Names New Finance, Digital and Technology Heads",
+  "topic": "Uniworld executive appointments",
+  "us": false
+ },
  "unsecured-fishing-equipment-crew-injury": {
   "alerted": null,
   "big_sent": false,
@@ -38101,51 +38264,6 @@
   ],
   "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance",
   "topic": "USS Abraham Lincoln arrives for maintenance",
-  "us": true
- },
- "uss-arkansas-sea-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -17,
-  "first_seen": "2026-12-07T07:46:07+00:00",
-  "headlines": [
-   "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery",
-   "US Navy’s 7,900-Ton Nuclear Attack Submarine USS Arkansas Completes Initial Sea Trials",
-   "US Navy's 27th Virginia-Class Submarine USS Arkansas Completes Initial Sea Trials Ahead Of Delivery"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T14:08:59+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/uss-arkansas-virginia-class-submarine-sea-trials/?utm_source=rss&utm_medium=rss&utm_campaign=uss-arkansas-virginia-class-submarine-sea-trials",
-   "published": "2026-12-08T13:35:28+00:00",
-   "title": "US Navy’s 7,900-Ton Nuclear Attack Submarine USS Arkansas Completes Initial Sea Trials"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/submarine-arkansas-initial-sea-trials",
-  "names": [
-   "Arkansas",
-   "USS Arkansas"
-  ],
-  "one_line": "The US Navy submarine Arkansas completes initial sea trials ahead of its planned delivery.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:35:28+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T13:05:28+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Baird Maritime",
-   "Marine Insight"
-  ],
-  "title": "US Navy submarine Arkansas completes initial sea trials ahead of planned year-end delivery",
-  "topic": "USS Arkansas sea trials",
   "us": true
  },
  "uss-john-warner-pipe-repair": {
@@ -39743,6 +39861,41 @@
   ],
   "title": "Vehicle-pedestrian collision in Wilmington under police investigation",
   "topic": "Wilmington vehicle-pedestrian collision",
+  "us": true
+ },
+ "wind-surf-drydock-refurbishment": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T15:31:57+00:00",
+  "headlines": [
+   "Wind Surf Wraps Up Phase Two of Its Biggest Drydock Yet"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T15:31:57+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/wind-surf-wraps-up-phase-two-of-its-biggest-drydock-yet/",
+   "published": "2026-12-15T14:17:21+00:00",
+   "title": "Wind Surf Wraps Up Phase Two of Its Biggest Drydock Yet"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/wind-surf-wraps-up-phase-two-of-its-biggest-drydock-yet/",
+  "names": [
+   "Wind Surf"
+  ],
+  "one_line": "Windstar's Wind Surf wraps up the second phase of its largest drydock refurbishment in Cádiz, Spain.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:17:21+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Wind Surf Wraps Up Phase Two of Its Biggest Drydock Yet",
+  "topic": "Wind Surf drydock completion",
   "us": true
  },
  "winona-county-pickup-tractor-crash": {
