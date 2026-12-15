@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 63,
  "alerts": [],
  "blocked": [
   {
@@ -596,6 +596,34 @@
    "story": "governors-island-fashion-institute-alarm",
    "title": "Alarm at Fashion Institute on Governors Island, New York NY",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "idaho-recent-fatal-accidents-isp",
+   "title": "Updated List of Idaho’s Most Recent Fatal Accidents Reported by ISP",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "imo-bravery-awards-honors",
+   "title": "Selfless acts of courage honoured at IMO Bravery Awards",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "american-heritage-new-orleans",
+   "title": "EMS workers honored for American Heritage riverboat rescue, dubbed the 'Miracle on the Mississippi'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "NPA investigates fatal Jema tanker explosion; warns public against crowding accident scenes",
+   "us": false
   }
  ],
  "morning_sent": false,
