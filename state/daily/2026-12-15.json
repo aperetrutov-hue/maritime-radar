@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 138,
  "alerts": [],
  "blocked": [
   {
@@ -1031,24 +1031,45 @@
   },
   {
    "breaking": true,
-   "score": 15,
-   "story": "marietta-fiery-i75-crash",
-   "title": "Officers pull woman from burning SUV after a pre-dawn Marietta crash",
+   "score": 45,
+   "story": "jfk-plane-collision",
+   "title": "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
    "us": true
   },
   {
    "breaking": true,
-   "score": 10,
-   "story": "giles-county-house-fire",
-   "title": "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews",
+   "score": 30,
+   "story": "coast-guard-georgetown-rescues-mariners",
+   "title": "Coast Guard rescues 22 in separate incidents",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Hazardous container removed from Maersk ship in LA port",
    "us": true
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "port-of-la-hazardous-substance-response",
-   "title": "Hazardous container removed from Maersk ship in LA port",
-   "us": true
+   "score": 30,
+   "story": "jema-market-fuel-tanker-explosion",
+   "title": "NPA investigates fatal Jema tanker explosion",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "methanol-electric-container-ship-delivery",
+   "title": "A2B Online's first methanol-electric container ship delivered",
+   "us": false
   }
  ],
  "morning_sent": true,
