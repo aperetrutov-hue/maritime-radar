@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military strikes on cargo ships in the Russia-Ukraine war zone.",
+   "title": "Russia says it struck three cargo ships near Odesa"
   }
  ],
  "items": [
@@ -768,6 +773,20 @@
    "score": 25,
    "story": "china-offshore-solar-project",
    "title": "New offshore solar demonstration project connected to grid at China's Huaneng Lingao wind farm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "suriname-semi-submersible-cocaine",
+   "title": "A trawler’s call for help leads Suriname to a semi-submersible full of suspected cocaine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "containership-ambition-grounded-western-scheldt",
+   "title": "Large container ship runs aground on Western Scheldt",
    "us": false
   }
  ],

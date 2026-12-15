@@ -8282,17 +8282,20 @@
  "containership-ambition-grounded-western-scheldt": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T06:39:53+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-15T02:57:31+00:00",
   "headlines": [
-   "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt"
+   "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
+   "Large container ship runs aground on Western Scheldt"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T02:57:31+00:00",
+  "last_seen": "2026-12-15T06:39:53+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/ambition-blackout-western-scheldt-grounding",
-   "published": "2026-12-15T02:46:15+00:00",
-   "title": "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/large-container-ship-runs-aground-on-western-scheldt/",
+   "published": "2026-12-15T06:38:56+00:00",
+   "title": "Large container ship runs aground on Western Scheldt"
   },
   "link": "https://www.bairdmaritime.com/security/incidents/accidents/ambition-blackout-western-scheldt-grounding",
   "names": [
@@ -8304,11 +8307,17 @@
     "published": "2026-12-15T02:46:15+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T06:38:56+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
    }
   ],
   "score": 65,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "Insurance Marine News"
   ],
   "title": "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
   "topic": "Containership Ambition grounds in Western Scheldt",
@@ -34205,6 +34214,41 @@
   "title": "Billionaires Bring Superyacht Fleet to St. Barts for New Year's, With Rentals Reaching $3 Million a Week",
   "topic": "Superyachts in St Barts",
   "us": false
+ },
+ "suriname-semi-submersible-cocaine": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T06:39:53+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-15T06:39:53+00:00",
+  "headlines": [
+   "A trawler’s call for help leads Suriname to a semi-submersible full of suspected cocaine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:39:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmlaZXRzYnZHY2VXR2lYUGxibHJRV25GbnZ2WkdMVzR5bHF6MzdDRVpDVzZnRnZSUWItaUVJMnlEeW9oTkozb3RfalRaY2owZzdjbUZfQjZtT1RWRHNsQ3JPbEVjby02a0gxcG4wYlE4MUc5Z3MzbGk4T3JmOHJySjhYTlB3NThnNml6VzBWcjBWanFQQWJfcERn?oc=5",
+   "published": "2026-12-15T06:27:57+00:00",
+   "title": "A trawler’s call for help leads Suriname to a semi-submersible full of suspected cocaine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmlaZXRzYnZHY2VXR2lYUGxibHJRV25GbnZ2WkdMVzR5bHF6MzdDRVpDVzZnRnZSUWItaUVJMnlEeW9oTkozb3RfalRaY2owZzdjbUZfQjZtT1RWRHNsQ3JPbEVjby02a0gxcG4wYlE4MUc5Z3MzbGk4T3JmOHJySjhYTlB3NThnNml6VzBWcjBWanFQQWJfcERn?oc=5",
+  "names": [],
+  "one_line": "A trawler's distress call leads authorities in Suriname to intercept a semi-submersible loaded with suspected cocaine.",
+  "recent": [
+   {
+    "published": "2026-12-15T06:27:57+00:00",
+    "source": "Antigua News",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Antigua News"
+  ],
+  "title": "A trawler’s call for help leads Suriname to a semi-submersible full of suspected cocaine",
+  "topic": "Suriname semi-submersible cocaine seizure",
+  "us": true
  },
  "survivor-legacy-obituary": {
   "alerted": null,
