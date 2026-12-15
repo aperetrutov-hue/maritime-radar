@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 17:23 Vilnius
+# News board — Tue 15 Dec 17:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 89 outlets · first report 37 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0RpSzByb2E5WFU3RklSUHhtTFVaN255QUV0dUthbTMzcjRzQXU1MXpzSV96TUFSNk5EMnlKMFN5dDVqajczc3J0UzRjNmVseVpFaXpxc09OQUI5YjRVY1NTUzY3VGJZSUUtV0hRWmVnb19ZZ0RmSDNWWmxLY1dJTDAyUGN0ZnJBVy10aG1iQllmbk5qa19nVVB5cmI1Q1NKeGQ5VDk0MjFVcnZacVA2YkNrUFFwMkVtZ3YxMXR5NNIBxAFBVV95cUxPQXBPcE9VcUdGTGlYejFuTEQydUszS3h6YjlhUmFhdEJkSWVVaEM3OTVJckI4S2MtZWdFWnY1bXFxWGE5c1hlQlgyZWZndFFXNktaSHg5S2NvekFpbkFMQ1BndkY5YnpOdDlOcXQ4QnN2UWprODVwYkk2dTZKcVpnVTQydzlZV3lablM0dHAyZWo0SXMwWk1JSDc1aXk1bk9Cc3RldWc2VXRnaTQ3cUkteFQ5QjZaNGFJOHY2WTl0UVIwYTdn?oc=5)
 - **83** 🇺🇸 📨 sent **meta-global-outage-december-2026** — Meta apps including Instagram, Facebook, and WhatsApp suffer a major global outage before gradually recovering.
   - Angle: Meta Products Instagram, Facebook and WhatsApp Suffer Major Worldwide Outage · Show: app error screen grabs · Next: Root cause technical explanation
-  - 37 outlets · first report 34 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
+  - 37 outlets · first report 35 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
 - **82** 🇺🇸 📹 **US agencies Microsoft flaw hack** — AI-driven cyber attacks targeted roughly 80 U.S. government websites and the Mississippi Department of Transportation.
   - Angle: AI-Driven Cyber Attacks Target 80 U.S. Government Websites and State Agencies · Show: cybersecurity graphics · Next: Official federal cyber agency briefing
   - 20 outlets · first report 34 h ago · YT best: Fox News Clips 134K in 14.2h · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0Y4VlVNVExXZmNJeWIyTlRiZEltcFoyRjlHTnNsLXBsQUJ1X0l5WUc3OGxvM1NJZGpDU3VZc3VuVndjZzZIVFAxcE5neWxhQUVrTjBXV3VVajVFZ1pnYzFXcnZPeXhvVXk1YzM3UTdJQ0drdHg3dHVnbTY2QnIyRlNHT3I4TFFLNHNLSXlMNGZCdUxVVXdqLXJ6a2llbjJlWGV0bUF5dnhLUGZqVmRzNDhQU2czLWsxZkRVUFdoRWh5VDkxaHJ4VlpSOGNsbm1IMHFz?oc=5)
 - **71** 🇺🇸 **Airline data breach passenger records** — Major airlines including Ryanair, Wizz Air, and Jet2 warned of massive data breaches affecting hundreds of thousands of passengers amid a wave of cyberattacks.
   - Angle: Major Airlines Hit by Cyberattacks as Ryanair and Jet2 Data Breach Affects 575,000 Passengers · Show: cybersecurity warning graphic · Next: Additional company disclosures
   - 32 outlets · first report 41 h ago · YT best: Fox News Clips 103K in 10.8h · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0JZcmZieFNSUDEtTnk3UjBtYjF2aVZLeDVWZHU0d1VfQWdiTmRiM0ZmR2xIVFJibFduOTlFMndZNnI3WFEzMk5qNXFhUjNMYmltQTQzeWcxRXlrbkVNTXlTdFRpUFJzczJYWFFtazlBNk9HaWR4dVFrUHdwZl9pN2M3djhmdXVSYjdXTXNuZUdsODV0SDdaMWxUQlljYmFZb242aTFCbzZTMEJzQ1E?oc=5)
+- **66** 🇺🇸 🎥 **Project Hail Mary movie teaser** — Movie teaser and first look footage for Project Hail Mary released.
+  - Angle: Project Hail Mary First Look Teaser Trailer Released · Show: movie trailer footage · Next: Official trailer release
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEFNdktSd0JkMDFRZ0RHTXdpejJTenFiN1dRS2s0a20wRm13YnJvaVR4clNNUi1qMVR5azhSSFMzei1IZUFyal9tZ1pUckQ2NTZ2TUUyOGNpaWhZcVhSWmJhcXBnM2lJbHJYb1czUGdEbnc1ckIySU1qcDZXWnZyZFZTd0l4MGpENmtF?oc=5)
 - **61** 🇺🇸 **Deloitte US payroll breach** — Deloitte disclosed a payroll breach nearly 3 months after detection, warning that staff bank details and social security numbers may be at risk.
   - Angle: Deloitte Says US Payroll Breach May Have Exposed SSNs and Bank Details · Show: statement document graphics · Next: regulatory notification update
   - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
