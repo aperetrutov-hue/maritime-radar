@@ -1,5 +1,5 @@
 {
- "ai_calls": 121,
+ "ai_calls": 122,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's armed forces say 3 more oil tankers ablaze in Strait of Hormuz after hitting mines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatari LNG Tanker Struck in Strait of Hormuz; Iran Claims Two Tankers Hit Mines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LNG Tanker Hit in Hormuz as Iran Reports Two Tanker Mine Strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military instructions to target US ships and break a naval blockade in an active geopolitical conflict zone.",
+   "title": "Iran tells military to target US ships as it looks to break naval blockade"
+  },
+  {
+   "conf": 90,
+   "reason": "Transport and delivery of Russian diesel linked to sanctions and shadow fleet activities related to the Ukraine war.",
+   "title": "Tanker carrying Russian diesel set to unload in Brazil following weeks-long halt off US coast"
   }
  ],
  "items": [
@@ -979,6 +999,34 @@
    "score": 35,
    "story": "shenhai-yongshi-1000th-dive",
    "title": "China’s deep-sea submersible completes 1,000th dive",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mombasa-port-luxury-cruise-maiden-call",
+   "title": "Mombasa cruise passenger arrivals rise 23pc as luxury liner makes maiden call",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "msc-cruise-ship-detained-miami",
+   "title": "MSC Cruises canceled a sailing after the Coast Guard detained its ship in Miami",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "imo-bravery-awards-honors",
+   "title": "IMO Honours Rescue Diver and Maritime Crews for Exceptional Bravery at Sea",
    "us": false
   }
  ],
