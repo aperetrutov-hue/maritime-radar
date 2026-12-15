@@ -1,47 +1,53 @@
-# News board — Tue 15 Dec 22:13 Vilnius
+# News board — Tue 15 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ENG
-- **76** 🇺🇸 📹 🟢 open field **China-tied crypto web on Oklahoma grid** — An investigative report reveals Chinese-tied cryptocurrency mining operations plugging into Oklahoma's power grid.
-  - Angle: Oklahoma's Grid Targeted? Hidden Chinese-Tied Crypto Mines Exposed · Show: investigative footage · Next: State regulatory hearing
+- **76** 🇺🇸 📹 🟢 open field **China-tied crypto web on Oklahoma grid** — A hidden China-tied crypto mining operation was discovered plugged into Oklahoma's power grid, sparking national security concerns.
+  - Angle: China-Tied Crypto Mining Operation Found Hooked Into Oklahoma Grid · Show: substation photos · Next: Federal energy investigation report
   - 0 outlets · first report 13 h ago · YT best: KFOR Oklahoma's News 4 112K in 12.4h · [news](https://youtu.be/Asv6ktzhY48)
-- **74** 🎥 🟢 open field **Demolition project documentary** — An engineering documentary details the multi-billion-dollar project aimed at demolishing and remediating a notorious site.
-  - Angle: Inside the $11 Billion Plan to Demolish 'The Worst Place on Earth' · Show: demolition footage · Next: Project groundbreaking
+- **74** 🎥 🟢 open field **Demolition project documentary** — An in-depth documentary explores the massive $11 billion engineering and demolition plan for a severely troubled urban zone.
+  - Angle: The $11 Billion Plan to Demolish ‘The Worst Place on Earth’ · Show: documentary footage · Next: Project groundbreaking
   - 0 outlets · first report 27 h ago · YT best: The B1M 1.3M in 26.7h · [news](https://youtu.be/iO3PdfCWiwU)
-- **66** 🇺🇸 📹 **Florida Keys sailboat power outage** — A drifting sailboat collided with electrical infrastructure in the Florida Keys, knocking out power for roughly 30,000 customers.
-  - Angle: Drifting Sailboat Knocks Out Power to 30,000 in Florida Keys · Show: sailboat collision scene · Next: Grid restoration report
+- **66** 🇺🇸 📹 **Drifting Sailboat Causes Power Outage for 30,000 Florida Keys Customers** — A drifting sailboat collision caused a major power outage leaving 30,000 customers in the dark across the Florida Keys.
+  - Angle: Drifting Sailboat Knocks Out Power for 30,000 Florida Keys Customers · Show: sailboat and power lines · Next: Grid repair and power restoration report
   - 3 outlets · first report 6 h ago · YT best: NHÀ ĐẸP TEXAS - MUA BÁN ĐỊA ỐC 10 in 0.5h · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZEllLTFzYlZPOFpEM1BuUzkwYzRXUGxrWDAxSXZaaXJIaDdhLTh5ZVdhVUh5NlpialdTV19CUHZJd2hSdEgtVTZneWNYSXZNdXRubDNPQ1hmeWFJSTU3Y2ZPSlQ0dGs4WnkzdkNGczJDWDQ1ZDRaM2VHNmgwbENrZERJTkpQR3Q5RTlSX1lzNHpjN2V2M1c1TXN6RExFdndiSnMwN0hKeXFiaTYtZkVNMHptTmlTUXZkN3BoWHVwb0kxclBhanNlaTE0SXV5NVNnN19ONWNjUQ?oc=5)
 - **61** 🇺🇸 **Supreme Court Ten Commandments ruling** — The Supreme Court rejects challenges, letting stand laws in Texas and Louisiana requiring the display of the Ten Commandments in public schools.
   - Angle: Supreme Court lets stand Texas, Louisiana laws on Ten Commandments in public schools · Show: court documents · Next: court hearings
   - 6 outlets · first report 28 h ago · YT best: WDSU 5K in 4h · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktKeEE0Z1drMmZEM3BFbkY0UldpNGZkdlB1c0stcXg4enFNS1lLdEVXdGkwaklGYTVlVmhBRzAtNU5nRFZqemliOHFRdHhwSWNJQVJFQklNTXdqREZJbW92RDhzd3E1cHNoZTFmQUl6bnF4ZFFyMXhaWVV1d1M4RlNpLTAtX3N6ZjZFelFpbGVOdEUwYjFZWjFtVnlWSnZGTTc3QjhmWG5jak5IMVNvSnRR?oc=5)
-- **60** 📹 **Bukavu DR Congo building collapse** — At least 22 people were killed when a multi-story building collapsed in Bukavu in eastern DR Congo as rescue crews sift through rubble.
-  - Angle: At Least 22 Killed in Catastrophic DR Congo Building Collapse in Bukavu · Show: collapsed rubble video · Next: Official casualty report
+- **60** 📹 **DR Congo Bukavu building collapse** — At least 22 people were confirmed dead following a catastrophic building collapse in Bukavu, DR Congo, as distraught families awaited news.
+  - Angle: At Least 22 Dead in Bukavu Building Collapse as DR Congo Rescuers Search Rubble · Show: collapsed building rubble and rescue · Next: Final death toll and rescue operation conclusion
   - 11 outlets · first report 30 h ago · YT best: Al Jazeera English 4K in 7.9h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVg4dzltdWpmdjVoRExwRG5tMkNpUzVxSHBKRFFjNlc1X0hobGNvVVFhOXYxVjBOMmpQVGd0LXFjNWYwSUpQUVVqRlVNSTN6cmU1OUVUd1ROcm9QczFVT0lEVDZVMVVPcnNrNmJsbnlFX05TekRxVmszRXFvelNJWGE0WEg5b0tuODlnZmJ6UQ?oc=5)
 - **60** 🇺🇸 📹 **Empire Towers parking garage collapse lawsuit** — Businesses file a lawsuit against Empire Towers owners following a partial parking garage collapse in Glen Burnie.
   - Angle: Empire Towers Tenants Sue Owners Over Partial Parking Garage Collapse · Show: garage collapse photos · Next: Court hearing on civil lawsuit
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtxT3NOai0yRXF3R0IxbWFWaHRDUGF1c3VPT1d0V1BwVHBKTlR0TTllVGFHZXFaRzBMYldSVHE2em1GTHdVaEMxME9YalJiWEQ2RlQzV28xUWRfZ1RMNUpuTFVPWjV1QmY1dXFLZWUxRWxKVDltcXpCZjZGU3FrSENEUlpCaFRPRmo2VUlWQkNfQTkyeFE0?oc=5)
-- **57** 🎥 **Rawalpindi bridge collapse** — A heavy iron bridge structure collapses onto a busy road underneath the Rawalpindi railway bridge, causing massive traffic delays.
-  - Angle: Heavy Iron Structure Collapses Under Rawalpindi Railway Bridge Onto Busy Road · Show: collapsed bridge structure · Next: cleanup and safety review
+- **60** 🇺🇸 📹 **Maine and Massachusetts windstorm power outages** — Tens of thousands of residents lost power across Maine and Massachusetts after a strong overnight storm brought destructive winds.
+  - Angle: Tens of Thousands Without Power After Strong Winds Slam Maine and Massachusetts · Show: storm damage aerials
+  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
+- **60** 🇺🇸 📹 **N.J. live power outage tracker: Gusty winds knock out power to thousands of homes** — Gusty winds knocked out power to thousands of residential customers across New Jersey.
+  - Angle: Gusty Winds Knock Out Power to Thousands of Homes Across New Jersey · Show: downed power lines footage
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
+- **57** 🎥 **Rawalpindi bridge collapse** — A heavy iron structure collapsed under a railway bridge onto a busy road in Rawalpindi, disrupting traffic.
+  - Angle: Heavy Iron Structure Collapses Underneath Railway Bridge onto Busy Road in Rawalpindi · Show: bridge structure collapse footage · Next: Emergency clearance and casualty reports
   - 2 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeV9jVEl6cTl3TG9GQ3IxUkF5VlJLWEdHekpEREx0LUEzeWpiTVdhaF95MktfRS1TQzNPdzQ2MENXbGQwY1o3dzZUNExweEcyX0lRVUtrdklVS2dWNy04d3NDSHd0dFg0YVJ2czdmSUQwOXhObl9iaA?oc=5)
-- **57** 🎥 **Verkhnyaya Salda gas explosion collapse** — A gas explosion partially collapses a five-story apartment building in Verkhnyaya Salda, Russia, killing one.
-  - Angle: Deadly Gas Explosion Partially Collapses 5-Story Apartment Building in Russia · Show: collapsed apartment building · Next: search and rescue update
+- **57** 🎥 **Verkhnyaya Salda gas explosion collapse** — A gas explosion partially collapsed a five-story apartment building in Verkhnyaya Salda, Russia, killing one person.
+  - Angle: Deadly Gas Explosion Partially Collapses Five-Story Apartment Building in Russia · Show: collapsed building rubble · Next: Search and rescue updates
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFdYd1VNejFMQjVkR04zRHd6Nk9qY1dMN214Uzh5c3JneU1DWHhUSDZiUFl0b2V1Y0VkU2wyOTZ0anY2SlFlMnBRZkhYUkE3Zzg4MnYxQWZqRDgwYk9ibWJYSmg4UHZwYkV0RW5aMktETVpldVI4TGxnMEhtSXdmMTRnTUNaMFhJMmFzMWNUcE9HS0pMZ1F2c1Y4Q1lyTnU0Sk5jZG9HZDFQTkpQbEs1OGdGazZyQjFtNVJZVXJyY0h6V1ZNOTJ1NW93?oc=5)
-- **57** 📹 **Turkish steel plant explosion safety review** — Safety certifications come under scrutiny after an explosion kills 19 workers at a Turkish steel plant.
-  - Angle: British Safety Certification Questioned After Blast Kills 19 Workers at Turkish Steel Plant · Show: damaged steel plant · Next: safety investigation report
+- **57** 📹 **Turkish steel plant explosion safety review** — British safety certifications are under scrutiny after an industrial explosion killed 19 workers at a Turkish steel plant.
+  - Angle: British Safety Certification Questioned After Blast Kills 19 Workers at Turkish Steel Plant · Show: steel plant explosion aftermath · Next: Safety audit findings
   - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZVo5Y1czcmgxT3YwbDQyb3czaFhCWEdJUUI1Wmh6a3YzWDVYM2FiUDdRRUlrcm13Mm1JUUhqNUZ4em10bU04dGt6b0VUR0RkS2c0Yk45N2I1VjlRR2F6UWVFdWt3cjVLT1ZBekd4T2ZGNnZna2plRFROb3JTdHNQOWw3djZSU0V4VkZESnN5OE5IMllFbGxFMmFuSDBQa0hLTkFGdnYyLTVlOWdEZGhLbWhhVDYyQ3RmaXNoYTdhYlY5djlhQThqYUZ2c1pfd9IB0wFBVV95cUxOMzJmTy1WSkNaNm93enV0aVc1QkM4djNUWWkxUEd4YWNOSWdsQWtkdlNIaFBrR0NQY045UDUwdDBocTJMQ0VGT2lCOVk5dFlkZ3NSUmxTWlh4cFFmcFJCdzJVMmpJWHBzZG9rQV9UNE9Ud0EwcFNnZGRLbG1DQXB3Zzk1UTNqaVVCb0FkTjFUSFhzMmU5TEY2dHZncE9BaWdMRWg0U09BS0RvQ3llZ3BCTHBKVFJrcHZCSjVueTlONmZTV0dVRUc4NEk4c1I0THNUZzFR?oc=5)
-- **54** 🇺🇸 📹 **Giles County house fire fatality** — One person is found dead following a destructive house fire in Giles County.
-  - Angle: 1 Person Found Dead After Devastating House Fire in Giles County · Show: house fire aftermath · Next: cause of fire investigation
+- **54** 🇺🇸 📹 **Giles County house fire fatality** — One person was found dead following a residential house fire in Giles County.
+  - Angle: 1 Person Found Dead After Devastating House Fire in Giles County · Show: burned house aerials · Next: Fire marshal cause determination report
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhzREdEMXlIWUlJN1pPU0NQNXdKUUMzRThmX1N0MllJeWZoeFhabWpLdm1oUklIRkJkbGFUTVF0V0d4VjgwRGpEWDg2LWxqRE52dDZmVnVWSWZXV21yamZoZDNOaThvQTJUQ09acDFVTmd0emxOdllNaXV6WGhCUDhMd0ZBOTZxRnhPWVNR0gGiAUFVX3lxTFBuOUhfZ0xsNEQwdTJMVkpIZ0RTM2VuS0wwRjNvcHJxZExhRjVxOTVOX0s5TnpNQTNHMTlNUmNuWGtFWGQyVnphY2hQTGd3UXpmY2I1dnZLM2hCbk9XVzU5S0dSRmZlWkpKSnNObkowaFdVTlhzN05XVDA2OW1WMUs4aS13dUhTOW41MkZ4V1JRWGNZak5INkMyTDdmT3kteW5uQQ?oc=5)
-- **54** 🇺🇸 📹 **Giles County house fire fatality** — One person was found dead following a destructive residential house fire in Giles County.
-  - Angle: One Person Found Dead After Destructive House Fire in Giles County · Show: burned house wreckage · Next: Fire marshal cause report
+- **54** 🇺🇸 📹 **Giles County house fire fatality** — One person was found dead after a destructive residential house fire broke out in Giles County.
+  - Angle: One Person Found Dead Following Residential House Fire in Giles County · Show: burned house aftermath · Next: Fire marshal cause report
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhzREdEMXlIWUlJN1pPU0NQNXdKUUMzRThmX1N0MllJeWZoeFhabWpLdm1oUklIRkJkbGFUTVF0V0d4VjgwRGpEWDg2LWxqRE52dDZmVnVWSWZXV21yamZoZDNOaThvQTJUQ09acDFVTmd0emxOdllNaXV6WGhCUDhMd0ZBOTZxRnhPWVNR0gGiAUFVX3lxTFBuOUhfZ0xsNEQwdTJMVkpIZ0RTM2VuS0wwRjNvcHJxZExhRjVxOTVOX0s5TnpNQTNHMTlNUmNuWGtFWGQyVnphY2hQTGd3UXpmY2I1dnZLM2hCbk9XVzU5S0dSRmZlWkpKSnNObkowaFdVTlhzN05XVDA2OW1WMUs4aS13dUhTOW41MkZ4V1JRWGNZak5INkMyTDdmT3kteW5uQQ?oc=5)
 - **51** 🇺🇸 **Principal outage retirement plan blackout** — Stanley Black & Decker, Papa John's, and McCormick flag retirement plan blackouts following a systems outage at Principal.
   - Angle: Retirement Plan Blackouts Hit Major Brands Following Principal Outage · Show: corporate filings · Next: Company restoration updates
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjJVTU1sdVI3Y1VzS3h3cFRsX3BTWUZIUjQ2UmtJTXdjUlBnZzh6TDVRSEhiX1FrZ2pTcEhYWjZEMmNCZzhZLUN2bVJOSlh5VWxWSkd4TzVGS2ZMTzRhT2FoOGFnRXNjZkgxTVBRNGk3UzFxNktGTTd0azc1aUJ6MWVBbWl5QllNcjhycVF6eUdwQzBua1lMVjZn?oc=5)
-- **51** 📹 **Thane building collapse** — A woman was injured and over 80 residents were evacuated after a section of a 40-year-old building collapsed in Thane, India.
-  - Angle: Over 80 Evacuated as 40-Year-Old Building Partially Collapses in Thane · Show: debris building aftermath · Next: Structural safety audit report
+- **51** 📹 **Thane building collapse Wagle Estate** — A woman was injured and 90 residents were successfully evacuated after a portion of a 40-year-old building collapsed in Thane's Wagle Estate.
+  - Angle: 90 Residents Evacuated After 40-Year-Old Building Collapse in Thane Leaves 1 Injured · Show: evacuated residents and damaged building · Next: Structural safety audit of adjacent buildings
   - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSF9hSDJYc1ZFX0kxblBSdkZEUWlHeEFMUmtNbWhmcGprY0lEN21LdzR6dkZ3X2xLdHBfaGRaZkR4U0NyVGVtT2x0aU9zWHhRN2xManFHTWF2NS1OeGZCbkIyS2ZkTC1zSlplWE1SZ1NWQ0dwV3VNQTNTZm9rMjIzcGNXX1NMMmtRTmlMQmtRVk42UEo3MUxma2lTbFByS1puN01XbVpsVDg5STZiTmdUYTB2V3hmUExmR0ZzOVVrc3RDRXhzSm95MDJXaG9xUy1QYUNCMlgzUUpKd9IB3wFBVV95cUxQQkJFVlRMZ04zQVFkOGFZUXdpUEdCRnJlSVVqQjhYVnZoV09pWklaZEVJY1NtTXVYVUk5cDB3b05fYjdhVGk2aFFVREFwVXJORGliV3JVRHZwUW94emtIeG9HN1VrYURtR0dSR1pEZnNGdU1pckZBUzdWYWs1aG5uLUwxdXNjY3hUVjlQbjNKRmRneTRROEhvR2p4U3lIVXFPVnFpaEp5MDVQd193T052c1lwSWdJYlpSOGxrbGlHU1p4WldLY180eFVvbGM2Q2dVbmM0T1drYkVMZXpWcDFJ?oc=5)
-- **45** 📹 **Jaipur garment factory fire** — An industrial explosion ignited a massive fire inside a garment factory in Jaipur, India, leaving five workers injured.
-  - Angle: Blast Triggers Massive Blaze at Jaipur Garment Factory, 5 Injured · Show: factory fire scene · Next: Factory safety audit report
+- **45** 📹 **Jaipur garment factory blast and fire** — At least five people were injured when an explosion triggered a fierce blaze at a garment factory in Jaipur.
+  - Angle: 5 Injured as Massive Blast Triggers Blaze in Jaipur Garment Factory · Show: factory fire flames and smoke · Next: Fire department casualty and damage report
   - 2 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREREWE9yTE9iWjRpekFCTnBIb2xjbnhhZ3BVNVZQNmRoYy1MYkdMX2dTV2pWT2NBbUNERHlFSm1Kd3MwYnptRGx4VVpFckQ2Q0xKRE1RajVvRUhFcHM5cm5fUEZhdEVwdVdOQlB4eGt2cVBBcldoWE1ZbGJsN1VQckRXeXowUVVHTmowTkd0aUVFMHlMZ0U0YnBxRWlvZGZueklPR3hLRkUyZVhYUXNGZTlhS013NjZ1QXl2aFo2Yl96RFA1VUQ2N2Z4XzBWUVRLR3Q1ZGpYdGRIeXBpRlhv?oc=5)

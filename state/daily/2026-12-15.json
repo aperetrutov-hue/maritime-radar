@@ -1,5 +1,5 @@
 {
- "ai_calls": 392,
+ "ai_calls": 397,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,21 @@
    "conf": 75,
    "reason": "Container shipping freight rates discussing pre-war levels and ongoing Red Sea disruption impacts.",
    "title": "Asia-US container rates should fall but remain above pre-war levels"
+  },
+  {
+   "conf": 95,
+   "reason": "Piracy and attacks in the Gulf of Aden tied to regional conflict zones off Yemen",
+   "title": "Bulker Damaged During Third Failed Hijacking in a Week in the Gulf of Aden"
+  },
+  {
+   "conf": 90,
+   "reason": "Unauthorized boarding off the coast of Yemen amid regional maritime security threats",
+   "title": "Unauthorized Individuals Board Bulk Carrier off Yemen"
+  },
+  {
+   "conf": 85,
+   "reason": "Lawsuit directly challenges supertanker freight pricing disruptions caused by the Iran war",
+   "title": "UK Court Rejects Lawsuit by Mercuria Against Baltic Exchange Freight Pricing"
   }
  ],
  "items": [
@@ -2494,6 +2509,41 @@
    "story": "paddlewheeler-auction-broker",
    "title": "Paddlewheeler Auction: Brit Boat Brokerage Boss Books To Bid",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "iconsiam-pier-ferry-collision",
+   "title": "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "lake-diefenbaker-aircraft-collision-report",
+   "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "jordan-porter-trial",
+   "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-liberty-brooklyn-homeport-2028",
+   "title": "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "European Cocaine Seizures Hit Record Levels",
+   "us": false
   }
  ],
  "morning_sent": true,

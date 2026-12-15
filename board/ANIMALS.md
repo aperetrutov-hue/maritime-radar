@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 22:13 Vilnius
+# News board — Tue 15 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **88** 🇺🇸 📹 **Pet raccoon attacks baby Florida** — A 4-month-old girl was fatally mauled by a pet raccoon at a Florida home daycare, leading to the arrest of a sheriff's deputy and his wife.
-  - Angle: Florida Deputy and Wife Arrested After Pet Raccoon Kills 4-Month-Old Baby · Show: sheriff press conference · Next: First court appearance
-  - 13 outlets · first report 7 h ago · YT best: WESH 2 News 63K in 5.5h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeEVjRGFMY1BHLU95QWR0QVpRUkFiX3lJOWZQUDZrUkU2U2JZdGdHMHpuYl9jRzBOQUs5T0M3enVSeFhRaTh5MU9SMkNGQi1aOHlfT09lS2JNZnVST1FqWTVYeVkwTnJneHIwRVRFWEZPR0trTjhvZ3liTVpsYlFnTGRrLXNEOEtHZ2RWbl9Yb3pGMHJGUG5kazh6azBVSHp0YmV5WEZwaERlUHBi?oc=5)
+- **88** 🇺🇸 📹 **Pet raccoon attacks baby at Florida daycare** — A 4-month-old baby girl was fatally mauled by a pet raccoon at a Florida home daycare run by a deputy and his wife.
+  - Angle: Pet Raccoon Mauls 4-Month-Old Baby to Death at Florida Daycare · Show: press conference · Next: arraignment
+  - 12 outlets · first report 7 h ago · YT best: WESH 2 News 63K in 5.7h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNazg3bk1CajB1OGxWNkhRYlkwLUE5NHQ3MVFkdVdjLV9LSUpWUV9manpkWm83VEVydmpEREcyenZaeTYzQzFwQlFYRXdNR1NVcXA3YWRYa1F5WURtQjNtZTFwZFlkT3VuVE9LTGwyZU50VEE1Ymp6LVo5cWktejROWHNFVV9HN0xrUV9yNGNobzN2SktQRm4zcWItY19nUTJXampUcG1Maw?oc=5)
 - **66** 🇺🇸 📹 **Montana teen grizzly bear recovery** — A teenager who survived a grizzly bear attack has successfully been released from the intensive care unit.
   - Angle: Teen Released From ICU Following Brutal Grizzly Bear Attack · Show: hospital recovery photos · Next: Interview with survivor
   - 8 outlets · first report 28 h ago · YT best: NCWLIFE Channel 13 in 2.2h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3pqSVJlT2NEeGtsdXhXMzMwWktTR3hPN2NiMVBGS0dCY1dVQTBuenpLd3Vqb1d3dFZ5QTFyaVFKMGxsbURSVUtkV1dnSUQ2WUtUcUZpNUtPc1hBckpCeW5ybk5ud0pRb2VXQmdSY0FUbHE0V2htUUVtT1VZdUNrcTlfS2VuUQ?oc=5)

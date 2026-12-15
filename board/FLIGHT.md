@@ -1,44 +1,44 @@
-# News board — Tue 15 Dec 22:13 Vilnius
+# News board — Tue 15 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
-- **88** 🇺🇸 🎥 📨 sent **JFK Airport taxiway plane collision** — An El Al jet and a Delta Endeavor aircraft clipped tails while taxiing at New York's JFK International Airport, injuring three people.
-  - Angle: 2 Airliners Collide on JFK Taxiway: 3 Injured in Delta Endeavor and El Al Clip · Show: tarmac damage aftermath · Next: FAA and NTSB preliminary report
-  - 61 outlets · first report 13 h ago · YT best: ABC News 47K in 4h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2Nxb1RnWnBTTGtXSFdqdVVUN2FlZGkzV1M4RTJEcjh5Y21XOGlzdW5sb2twMnNwaTY5aEpHd0NqWTd3ekg0eEU4Y1VlQjVPN3doUWx5dTlUaUxtczg0RXA3blN0eVQ0VU1NeEpvbkVpV3dNbERvV0tuQzcyaXhXcDB3LW5BY0llcU9TdC11aWdnZmtJ0gGaAUFVX3lxTE5NMlNwdWdlYW1QU0tDTVRoQ2hZUzFMblkzOXFrVHEzY1htUGJkekg4VE5ZdngyYnRNaFBsMEhtV0xScHNlOXJ2S242VE1MQkRINi1iNDQyNXBtR1dKbDEybEVlUWx4MmJmT2hWS0xqQWZCOHNVWVNjQTJJalNKOHBUQ3JMcU51bGlRTnFyNU00RnR6MDBTYlVqMWc?oc=5)
-- **60** 🇺🇸 📹 **Cape Cod pedestrian crash medical helicopter** — A 17-year-old girl is airlifted to a trauma center by medical helicopter following a severe pedestrian crash on Cape Cod.
-  - Angle: 17-Year-Old Girl Flown to Trauma Center After Cape Cod Pedestrian Crash · Show: medical helicopter landing · Next: police report
+- **88** 🇺🇸 🎥 📨 sent **JFK Airport taxiway plane collision** — Three people were injured when the tails of an El Al plane and a Delta Endeavor aircraft collided on a taxiway at New York's JFK International Airport.
+  - Angle: 3 Injured After El Al and Delta Planes Clip Tails on JFK Tarmac · Show: airport tarmac aftermath photos · Next: NTSB preliminary incident report
+  - 61 outlets · first report 14 h ago · YT best: ABC News 47K in 4h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2Nxb1RnWnBTTGtXSFdqdVVUN2FlZGkzV1M4RTJEcjh5Y21XOGlzdW5sb2twMnNwaTY5aEpHd0NqWTd3ekg0eEU4Y1VlQjVPN3doUWx5dTlUaUxtczg0RXA3blN0eVQ0VU1NeEpvbkVpV3dNbERvV0tuQzcyaXhXcDB3LW5BY0llcU9TdC11aWdnZmtJ0gGaAUFVX3lxTE5NMlNwdWdlYW1QU0tDTVRoQ2hZUzFMblkzOXFrVHEzY1htUGJkekg4VE5ZdngyYnRNaFBsMEhtV0xScHNlOXJ2S242VE1MQkRINi1iNDQyNXBtR1dKbDEybEVlUWx4MmJmT2hWS0xqQWZCOHNVWVNjQTJJalNKOHBUQ3JMcU51bGlRTnFyNU00RnR6MDBTYlVqMWc?oc=5)
+- **60** 🇺🇸 📹 **Cape Cod pedestrian crash medical helicopter** — A 17-year-old girl was airlifted to a trauma center by medical helicopter following a pedestrian crash in Cape Cod.
+  - Angle: 17-Year-Old Girl Flown to Trauma Center by Medical Helicopter After Cape Cod Crash · Show: medical helicopter footage · Next: Police crash investigation update
   - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjVjMGM0QUVZNDNVTG4yc05nc0JTcEd5YUZXWXdPY2VNMHI5U0ZOUXFjdzFmTkRRTFZKV2dWd1Rkd3I0UzdEbDI2UEVNQUEtc0FuMjAyeXRiM3JyaHd3TlFXUy1UaVJDRFZJV3U1amFtSTlLSlpQTDJNWlU3NXpYQmotZTN6SDU4TmpPdDFDVWx5S3Q2b05PQ3RtR2haSEZBN1V3SXZzRXp2YVNHemRUTk5EOEZmMlZDTmFmX0J0d0l4YmxrZDk5SnM5dzFrUzRVY1VsU3FsWjdVWlNP?oc=5)
-- **60** 🇺🇸 📹 **Flight 5342 safety bill push** — Families of Flight 5342 victims and the NTSB urge Congress to pass vital aviation safety legislation.
-  - Angle: Families Push Congress to Pass Flight 5342 Aviation Safety Bill · Show: press conference · Next: congressional vote
+- **60** 🇺🇸 📹 **Potomac flight 5342 safety bill** — Families of Flight 5342 victims and the NTSB held a media briefing urging Congress to pass aviation safety legislation.
+  - Angle: Flight 5342 Families Push Congress to Pass Aviation Safety Bill · Show: press conference photos · Next: Congressional committee vote
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYTluNDMxakU2akh3ZmpXQ1dhbWJCc1ZPRVlQNjVLMGRIREJpbXh6bnBneVQ0RUhjdVg1Wmo3cW0yeVlaaTMzSEJ0RWV2VGRSQy02UDBmN1Q2dV9ZR1lia3VDbFh4bFJrR1dIT3VDSjVHWkxfc0ZZWnRmb2ViclpWTC1zcTQ2a2RjZmJzeTFMeWVWcDRzTDFBSG1veGRncEd3VjZ6cjdSa2xySW9UdWt4SWp6eU9DN3dnbFBtY2QwdnV5OThUcjRkajkwZjEtci05NTZTdEFHdVBKM0Rld3MwNUtFeXRvb3NkQWNNZVB2OA?oc=5)
 - **60** 📹 **TV star plane crash Spain** — The bodies of a TV star, his girlfriend, and his brother were found trapped inside plane wreckage in the sea off Spain after a week-long search.
   - Angle: Bodies of TV Star, Girlfriend and Brother Found in Sea Plane Wreckage Off Spain · Show: sea wreckage recovery · Next: Crash investigation findings
   - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdllLZ21kdG9LVWNTNUxnX01xdTl4elRURWgzaFo2NVMxNlROdEdYN2JsdzRTU2dleDV1eWszcHMtWUNkalVHNzJhV01oTVNXVE1oaHlTeUdGZk1wNFpISy0yOFZ2WnF4T3ZJNEdkbjM?oc=5)
-- **58** 🇺🇸 📹 **Canadian pilot arrested Florida** — A Canadian pilot known for dropping pro-democracy leaflets over Cuba was arrested in Florida while walking his dog.
-  - Angle: Canadian Pilot Who Dropped Leaflets Over Cuba Arrested in Florida · Show: mugshot and airplane photos · Next: extradition or court appearance
-  - 8 outlets · first report 45 h ago · YT best: CBC News 41K in 7.3h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHd4U2xLQjVFWUw2VVVRR0RVaFhCUUloRkVmc2pJMzNlR0ctVzgxcl9hMVVBZFEzcnVWZ2VBLUhqb280Qjhpc3RldWpqVVZiR2Flcmh4bGVTWnRmdWZ6RUJ0WTVFdnFlVUh6R3JiM2E1d091MHJ2bXgxeC1FMWRpTjhNbkFkQ0xHVFpwUXNZZ1RveGNoQzdZWnVLaEs5LWVfanBOQk8xSWhKT0lTUXJtRXhZX0xYT2laYnpCM195SU9EZw?oc=5)
-- **58** 📹 **Air India crash probe report court** — India's Supreme Court has ordered investigators to submit the AI171 Ahmedabad plane crash probe report in a confidential sealed cover.
-  - Angle: Air India Crash: Supreme Court Orders AI171 Probe Report Submitted in Sealed Cover · Show: court photos · Next: Supreme Court closed-door hearing
-  - 56 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTVydWNCWU50UWNzTHo2X2x1WkhVMDROazI1Y3ZQYnNpX25LekFDcGJISWZXUTVBOG9CNzVYN1hRb2hiNTJNTG1CZlZWck1kNFVUcVBsd2J1dUJ4VnZUcEpVNHZGd0dIZW11YzRVdkd1Vmp5eUJ5bXVZVG9LRnRvRGdsMFl1OVp5RGc?oc=5)
-- **55** 🇺🇸 **Anchorage plane crash remains returned** — An Anchorage widow has brought her husband's remains home 104 days after he died in an Alaska plane crash.
-  - Angle: Alaska Widow Brings Husband's Remains Home 104 Days After Plane Crash · Show: interview photos
+- **58** 🇺🇸 📹 **Canadian pilot arrested Florida** — A rogue pilot who flew and dropped political leaflets over Cuba was located and arrested in Florida.
+  - Angle: Rogue Pilot Who Dropped Political Leaflets Over Cuba Arrested in Florida · Show: suspect mugshot · Next: First court appearance
+  - 9 outlets · first report 45 h ago · YT best: CBC News 41K in 7.3h · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTY3UkhiNFV1UlRlWUtQanlOQ0dQTklVR19aZEs1Z2lXd0JocWh5Z2kzZjNrZkV5Z3Z1QzdnNnJzUExJSE5hNUJDa2ZTWl84eFFFQ2NQMjg3bGlpWmpWQXZJMnctYlhPblJhZ1E2aDVHZmo1ZWhCeU1hQXBscjI5eEh4Zi1EQXNVTGlVcE9XaXhiUTUtZEwzdA?oc=5)
+- **58** 📹 **Air India crash probe report court** — India's Supreme Court directed the government to submit the Air India plane crash investigation report in a sealed, confidential cover.
+  - Angle: India Supreme Court Orders Air India Crash Investigation Report Sealed · Show: court hearing documents · Next: Supreme Court private review of crash report
+  - 57 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTVydWNCWU50UWNzTHo2X2x1WkhVMDROazI1Y3ZQYnNpX25LekFDcGJISWZXUTVBOG9CNzVYN1hRb2hiNTJNTG1CZlZWck1kNFVUcVBsd2J1dUJ4VnZUcEpVNHZGd0dIZW11YzRVdkd1Vmp5eUJ5bXVZVG9LRnRvRGdsMFl1OVp5RGc?oc=5)
+- **55** 🇺🇸 **Anchorage plane crash remains returned** — An Anchorage woman finally brought her husband's remains home 104 days after a fatal plane crash in Alaska.
+  - Angle: Anchorage Widow Brings Husband's Remains Home 104 Days After Fatal Plane Crash · Show: family memorial photos
   - 4 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0JzdTRVbjRpMGwxdC15TnhqWC04SVBuZWRBTlB5ejFQTmJjNkVzVGpoUGdVSXJlRjAyNHdCaXB4MGg0c09PNGUtTHEyckFUelZhZzg5LVQ0SzMxN3VFQkdRUGpESFNVQnEtTlJVTnpxeV9pNUUxSEJ0M0RsdE02OUFrQkZtaEl0dW9lUnduYTZKRjNaNlJ3NnhEVmRfMVJvYWtMNlFBbHc4TERUMEpURHk0RmY1U21xWVJfZnAwU1LSAdQBQVVfeXFMT3IwMHc3TkNaOFpMaXk5U3hyRlE3SnZOcDFjT1RNU0ZhMkxMdWhSSVhkQThreHlxZkt4cjE4Z2ltVlJ1bXVHbE9jNTlOZlJuUVBoT1JLaEJ5aVcxeExvd0pNcDNZRmRRR0hqM0ZQV0toel9kV3VxUDdYaVBEUWpQeEdBdU5aeDRaSUI5QkVzZ0Z3WTR1QjY2dGttRFZpc0FUNXV4UXB6NGFVLTJaT2JvSXB4NkJvZ2pSLTdRZUdvSUw2WVNTODFINEg0YTFTcUVhanNSd2c?oc=5)
-- **55** 🇺🇸 **Missing New Hampshire plane crash** — An FAA report confirms a small plane reported missing from New Hampshire has crashed under unknown circumstances.
-  - Angle: FAA Confirms Missing New Hampshire Plane Crashed Under 'Unknown Circumstances' · Show: wreckage photos · Next: NTSB preliminary report
+- **55** 🇺🇸 **Missing plane from NH crashed FAA report** — An FAA report confirmed that a small plane missing from New Hampshire ultimately crashed under unknown circumstances.
+  - Angle: Missing New Hampshire Plane Crashed Under 'Unknown Circumstances,' FAA Says · Show: wreckage site photos · Next: NTSB final factual report
   - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzd5VlhUU3o0VHg2TkRxOHJtN0NmeFYzdGUxd1ZsY1JRM2JfUkZwQjN4c0h6NmNZX3JLcmRjVlM0b2N5NTJnMDlhSF9PbHo3bUt2eDJpNXpzTmVoRWlEZGdTYXR3NGtyMWZQemdtcjR1M1BDWXgwdzhRZzNyeHA2cDIyWDQ?oc=5)
-- **55** 🇺🇸 **US supersonic flight ban legislation** — Congress orders the FAA to end the long-standing supersonic flight ban by a strict statutory deadline.
-  - Angle: US Senate Passes Bill to End Supersonic Flight Ban · Show: supersonic jet footage · Next: FAA implementation guidelines
-  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVE43NVNLS1U1eGxwVkxQUjFIdGZLTGZZR096dlg1ZXNzcmdLR3dweGRZVDFySXA4bmlmVXZ4ODl6bzBHNFVGRTdFYWk3OEFIQWZQZzNMaDZDUjdvdVljY2dSSmxNNXFqWWR4bDk1a0FGRHFpaWdBX3BBVUlNRHJvQ282TlNGM2ZjRVJPX1NQMjB4dGpTcGhJUDJYazI2d0N0Snd6ZjFkcjdsZw?oc=5)
-- **54** 🇺🇸 📹 **Delta plane aborted landing LAX animal** — A Delta flight is forced to abort its landing at LAX after an animal is spotted crossing the runway.
-  - Angle: Delta Plane Abruptly Aborts Landing at LAX After Animal Spotted on Runway · Show: plane on runway
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcE1iRklwN2EzRHdWQ2M3U2dVSXpCQVlZeGF3WF8yWEptVTdiMnRmUkdBSFZYM1B1Qi1jRXF1bVN4QkVOd2tCQnY0NFBDMWF0ZnJacEkwTnNnVEZSVzJwNjJwampuTk1BUm4yM0pnVmZqOTF1b3ZiZlk5RVNheFg4YUZhc29Vakw0MXVzbGhR?oc=5)
-- **52** 🎥 **Airbus A350F prototype test flight** — Airbus completed the maiden flight of its second A350F freighter test aircraft in Toulouse as part of its flight certification trials.
-  - Angle: Airbus Flies Second A350F Prototype in Toulouse Flight Test Campaign · Show: aircraft flight video · Next: Certification flight milestone
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2R3g5c3hGM3FUUk1pV3hNRnNaaWF3VmFPaWFhV0djbVVIdUJQLUFtenRFbU9vejBJRnV2dm1TOUE5QzBOcGZwa0VMVGUzZzlGcUlaaGRWMmM1MzIwZkVoVzI1X05KZVZlZ25CR1BSVE1EcEJEREw4?oc=5)
-- **51** 🇺🇸 **Boeing 777X GE9X engine seal failure** — Boeing's 777X program hits a new setback as the GE9X engine seal fix fails critical stress testing.
-  - Angle: Boeing 777X Faces Fresh Risk After GE9X Engine Seal Fix Fails Testing · Show: GE9X engine testing · Next: Boeing certification update
+- **51** 🇺🇸 **Boeing 777X GE9X engine seal failure** — Boeing's 777X program faces new risks after the GE9X engine seal fix failed recent engineering tests.
+  - Angle: Boeing 777X Faces Fresh Setback After GE9X Engine Seal Fix Fails Testing · Show: engine testing photos · Next: Boeing and GE Aerospace engineering update
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXdnQkxQLXEwZklvTWQtdnVXZjBWNlA3aXZIMHZudXVMWmR6ekJBX3hSS1dscEhCMlVVLUdETzZabHcxMlA4dEhaNWZSb1Y0S3RGWnVnZDRERGduY0hoWnUyWWFaWWVQblNiSDdtbVpWeXEwaklSZjBuaGtXSWFYMmkwdEtTbmdHSlg5Uy1R?oc=5)
-- **45** 📹 **Poland light aircraft crash** — Two people are killed when a light aircraft crashes in southeastern Poland.
-  - Angle: Two Killed in Light Aircraft Crash in Southeastern Poland · Show: crash wreckage site · Next: investigation findings
+- **51** 🇺🇸 **US supersonic flight ban legislation** — The US Senate passed a bill ordering the FAA to lift the long-standing ban on commercial supersonic flight.
+  - Angle: US Senate Passes Legislation Ordering FAA to End Decades-Old Supersonic Flight Ban · Show: congressional documents · Next: House consideration of supersonic flight bill
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmMwS3g1SEVCRzhWU0drbUs5YTlOemcyYnhpdEh3ekoyRXJaaERoNG1NSy1TVzJ3RDZ2NzNRai1BbW01OV93WG9kaWNHWl9penFrLTFCS2FHdVpybjRfUE16ZWJReFdid1VqdXNaVDlROFVlMFY3YzJsLWtfdTB2TW95Tk9Sdw?oc=5)
+- **45** 🎥 **Airbus A350F second prototype flight test** — Airbus ramped up its freighter trials as the second A350F prototype aircraft took to the skies over Toulouse for testing.
+  - Angle: Airbus Flies Second A350F Freighter Prototype in Toulouse Test Campaign · Show: prototype aircraft in flight · Next: Additional flight test milestones
+  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2R3g5c3hGM3FUUk1pV3hNRnNaaWF3VmFPaWFhV0djbVVIdUJQLUFtenRFbU9vejBJRnV2dm1TOUE5QzBOcGZwa0VMVGUzZzlGcUlaaGRWMmM1MzIwZkVoVzI1X05KZVZlZ25CR1BSVE1EcEJEREw4?oc=5)
+- **45** 📹 **Poland light aircraft crash** — Two people were killed when a light aircraft crashed in southeastern Poland.
+  - Angle: Two Killed in Light Aircraft Crash in Southeastern Poland · Show: crash site photos · Next: Aviation authority accident report
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1BiaS1kZ3NFbXRtVEw5NFlyUndxblVNb2JKUHBoMFpYVlBOV2JLRHdxdmtjd0ozTldUUW9qUnJDcUd3RnZUa004NTNGRDFoYWlLM09wcFVRQVhQVVFJazdhTlZ3N2RROXBJSVR6X3VtNGNfSHRPTmdKQUhqS1JMbVQ5VGpHSVI0YzF1cXlxYU9kbkE?oc=5)
+- **45** 🇺🇸 **Plane abruptly aborts landing at LAX due to animal on runway** — A Delta Air Lines flight was forced to abort its landing at LAX after an animal was spotted on the active runway.
+  - Angle: Delta Plane Abruptly Aborts Landing at LAX After Animal Spotted on Runway · Show: runway footage
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcE1iRklwN2EzRHdWQ2M3U2dVSXpCQVlZeGF3WF8yWEptVTdiMnRmUkdBSFZYM1B1Qi1jRXF1bVN4QkVOd2tCQnY0NFBDMWF0ZnJacEkwTnNnVEZSVzJwNjJwampuTk1BUm4yM0pnVmZqOTF1b3ZiZlk5RVNheFg4YUZhc29Vakw0MXVzbGhR?oc=5)

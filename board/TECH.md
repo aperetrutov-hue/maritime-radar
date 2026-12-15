@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 22:13 Vilnius
+# News board — Tue 15 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **88** 🇺🇸 📹 📨 sent **Microsoft Azure outage cancels flights** — A Microsoft Azure cloud outage caused major disruption for IndiGo airline, forcing the cancellation of 287 flights and affecting 51,000 passengers.
-  - Angle: Microsoft Azure Outage Forces IndiGo to Cancel 287 Flights, Stranding 51,000 · Show: airport crowd chaos · Next: Microsoft root cause analysis
-  - 106 outlets · first report 41 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSFMzMVcyNkZQY1o0R00tdVJqRHpya2ZxYWRGOGFsZk5oTDdQaGRPVkxBUGFieDV4TjA2RC04T083bGh0dklYSnhwWmgzZGd0TXVBU2M2S2dHWDZVZDdZYm14alc1N2Myd2U3YmFLekdTd3AxTnB3TG1PRlpyN0FiQnkyeUl0UFY3eHdrcHBLbWJFa2NxSDJqM1JHZkxPNDdtbnNNN0VIV0I1RWNZT0FGNDFPUDJnTWdIc2NxbUpndDR2eE4tMTlGWDg5dDhyWVlDejdZRWtJSWVzLXRzU0FLQWF6eUpNaGw3cGNndHREaFo3STk5MlFGUHdTUFp5TWhp?oc=5)
+- **88** 🇺🇸 📹 📨 sent **IndiGo cancels 287 flights Microsoft Azure outage** — A global Microsoft Azure cloud outage crippled airline systems, forcing IndiGo to cancel 287 flights and stranding over 51,000 passengers.
+  - Angle: IndiGo Cancels 287 Flights Affecting 51K Passengers Following Microsoft Azure Outage · Show: stranded passengers at airport · Next: Microsoft cloud system stability report
+  - 106 outlets · first report 42 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSFMzMVcyNkZQY1o0R00tdVJqRHpya2ZxYWRGOGFsZk5oTDdQaGRPVkxBUGFieDV4TjA2RC04T083bGh0dklYSnhwWmgzZGd0TXVBU2M2S2dHWDZVZDdZYm14alc1N2Myd2U3YmFLekdTd3AxTnB3TG1PRlpyN0FiQnkyeUl0UFY3eHdrcHBLbWJFa2NxSDJqM1JHZkxPNDdtbnNNN0VIV0I1RWNZT0FGNDFPUDJnTWdIc2NxbUpndDR2eE4tMTlGWDg5dDhyWVlDejdZRWtJSWVzLXRzU0FLQWF6eUpNaGw3cGNndHREaFo3STk5MlFGUHdTUFp5TWhp?oc=5)
 - **83** 🇺🇸 📨 sent **meta-global-outage-december-2026** — Meta apps including Instagram, Facebook, and WhatsApp suffer a major global outage before gradually recovering.
   - Angle: Meta Products Instagram, Facebook and WhatsApp Suffer Major Worldwide Outage · Show: app error screen grabs · Next: Root cause technical explanation
   - 37 outlets · first report 39 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)

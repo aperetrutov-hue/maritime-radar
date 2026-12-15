@@ -1962,42 +1962,6 @@
   "topic": "Baltic dry bulk index",
   "us": false
  },
- "baltic-klipper-cargo-loss-maib": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -14,
-  "first_seen": "2026-12-08T20:17:11+00:00",
-  "headlines": [
-   "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T20:17:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVBWOGNnQ3FpemZING1ZajBxMWNpczgwNWpRci1fLTd4WmZZbTZ6aWZvX2pZZEhDMEFDcWRlTWQ1TGYzbUpRWWxZT01zTmJubFBmSlpna2J1emFoQW1acVNVRkNCTkVxdnU0bFg4RERITHE2c0lRVGRidUlRalpHT1Q3cG1SRXNCeGdTUGtyd09JcGl0a1hueTI4ZWFlSGVlNmlfOVRpSQ?oc=5",
-   "published": "2026-12-08T18:21:26+00:00",
-   "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVBWOGNnQ3FpemZING1ZajBxMWNpczgwNWpRci1fLTd4WmZZbTZ6aWZvX2pZZEhDMEFDcWRlTWQ1TGYzbUpRWWxZT01zTmJubFBmSlpna2J1emFoQW1acVNVRkNCTkVxdnU0bFg4RERITHE2c0lRVGRidUlRalpHT1Q3cG1SRXNCeGdTUGtyd09JcGl0a1hueTI4ZWFlSGVlNmlfOVRpSQ?oc=5",
-  "names": [
-   "Baltic Klipper"
-  ],
-  "one_line": "The MAIB finds that routine unlashing of containers at sea led to cargo loss aboard the Baltic Klipper.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:21:26+00:00",
-    "source": "gCaptain",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
-  "topic": "MAIB report on cargo loss",
-  "us": false
- },
  "bangkok-ferry-crash-malaysians": {
   "alerted": null,
   "big_sent": false,
@@ -5389,20 +5353,21 @@
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
    "Carnival Liberty Heads to Brooklyn for Year-Round Cruises in 2028",
-   "Carnival to sail its first year-round cruises from Brooklyn"
+   "Carnival to sail its first year-round cruises from Brooklyn",
+   "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:04:08+00:00",
+  "last_seen": "2026-12-15T20:22:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEpta0VyaTJxY0dyQUI5RE14THRLaXVBcVJ6ZUMwbFlIMXZNNDRMVzI3WC1ZU0IyR3ZpbmJkd0kzeUZLRC15Rm5mYkp1MG9wSng1YVg5V0xaUlg2VmdZdEJiYmNWWHpyUDE1SXR4NzVtbGdJMUZCMWJsd25adm0wU0FPX2xlVDJ5eUJjb3FWMndxbUlPeE1RWnR2eW54X0dWYzNnSTgzX1Atb0Z3U0kw?oc=5",
-   "published": "2026-12-15T15:52:26+00:00",
-   "title": "Carnival to sail its first year-round cruises from Brooklyn"
+   "link": "https://www.cruisehive.com/carnival-liberty-leaving-new-orleans-for-year-round-brooklyn-cruises/228270",
+   "published": "2026-12-15T20:13:22+00:00",
+   "title": "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEpta0VyaTJxY0dyQUI5RE14THRLaXVBcVJ6ZUMwbFlIMXZNNDRMVzI3WC1ZU0IyR3ZpbmJkd0kzeUZLRC15Rm5mYkp1MG9wSng1YVg5V0xaUlg2VmdZdEJiYmNWWHpyUDE1SXR4NzVtbGdJMUZCMWJsd25adm0wU0FPX2xlVDJ5eUJjb3FWMndxbUlPeE1RWnR2eW54X0dWYzNnSTgzX1Atb0Z3U0kw?oc=5",
+  "link": "https://www.cruisehive.com/carnival-liberty-leaving-new-orleans-for-year-round-brooklyn-cruises/228270",
   "names": [
    "Carnival Liberty"
   ],
-  "one_line": "Carnival Cruise Line announced its first year-round cruise operations departing from Brooklyn.",
+  "one_line": "Carnival Liberty will shift from New Orleans to sail year-round cruises from Brooklyn starting in June 2028.",
   "recent": [
    {
     "published": "2026-12-15T15:27:49+00:00",
@@ -5413,14 +5378,20 @@
     "published": "2026-12-15T15:52:26+00:00",
     "source": "Seatrade Cruise News",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T20:13:22+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
-  "score": 30,
+  "score": 35,
   "sources": [
    "Cruise Industry News",
-   "Seatrade Cruise News"
+   "Seatrade Cruise News",
+   "Cruise Hive"
   ],
-  "title": "Carnival to sail its first year-round cruises from Brooklyn",
+  "title": "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises",
   "topic": "Carnival Liberty Brooklyn homeport",
   "us": true
  },
@@ -9786,49 +9757,6 @@
   "topic": "Dalí Museum Klimt shows",
   "us": true
  },
- "damen-multicat-protunus-naming": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-08T14:08:59+00:00",
-  "headlines": [
-   "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
-   "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T20:17:11+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/damen-multicat-2712-named-protunus-in-rotterdam-ceremony",
-   "published": "2026-12-08T19:26:12+00:00",
-   "title": "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony"
-  },
-  "link": "https://maritime-executive.com/article/damen-multicat-2712-named-protunus-in-rotterdam-ceremony",
-  "names": [
-   "Protunus"
-  ],
-  "one_line": "Damen Shipyards delivered and named the MultiCat 2712 vessel Protunus in Rotterdam.",
-  "recent": [
-   {
-    "published": "2026-12-08T12:52:47+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T19:26:12+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain",
-   "The Maritime Executive"
-  ],
-  "title": "Damen MultiCat 2712 Named Protunus in Rotterdam Ceremony",
-  "topic": "Damen MultiCat Protunus named in Rotterdam",
-  "us": false
- },
  "danaos-container-ship-grounded-tugs": {
   "alerted": "2026-12-14T07:26:13+00:00",
   "big_sent": false,
@@ -11665,30 +11593,37 @@
   "breaking": false,
   "first_seen": "2026-12-15T19:15:00+00:00",
   "headlines": [
-   "Europe hit by cocaine 'tsunami' despite record seizures"
+   "Europe hit by cocaine 'tsunami' despite record seizures",
+   "European Cocaine Seizures Hit Record Levels"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
+  "last_seen": "2026-12-15T20:22:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDBSb0QzTVlPUGNwY2NsQWFvSEJ6aW94Vk5XUnVycU5DLUJqb3NqaElJaW95bGJLcG1QU1dMMWsycmlRTDY4MXdkOGlwd1FuT3BUTHpaUHYtajl6YkhmLVBSMzdJM3VkX3ZUUXgwd2cyY3pmQl9felJiNXQ0b21LekQ3WTZWMU1lQi1YSGZiSzRSZTFRVC14cUVMSVppVWVmQi1YQTRCNNIBmAFBVV95cUxONGRod09VcldmaEZZa0Q2eTIyVlpYdnhFSFFBbUlRdW1lMGUwbjlxd21aRjY1dUFRaUdXX2gzS2Y3b1NfZjFmWE5Tb3dWUUdULTZDejNIT3lJUkFfYTI0enhDelV0WFp5ZGlVcThYQlNyN2ktb09Id1Z3OVdGaUw4UGRaYndWYnFEX19KRDhJR2tseU1qSW5jWA?oc=5",
-   "published": "2026-12-15T18:09:23+00:00",
-   "title": "Europe hit by cocaine 'tsunami' despite record seizures"
+   "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
+   "published": "2026-12-15T19:40:03+00:00",
+   "title": "European Cocaine Seizures Hit Record Levels"
   },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDBSb0QzTVlPUGNwY2NsQWFvSEJ6aW94Vk5XUnVycU5DLUJqb3NqaElJaW95bGJLcG1QU1dMMWsycmlRTDY4MXdkOGlwd1FuT3BUTHpaUHYtajl6YkhmLVBSMzdJM3VkX3ZUUXgwd2cyY3pmQl9felJiNXQ0b21LekQ3WTZWMU1lQi1YSGZiSzRSZTFRVC14cUVMSVppVWVmQi1YQTRCNNIBmAFBVV95cUxONGRod09VcldmaEZZa0Q2eTIyVlpYdnhFSFFBbUlRdW1lMGUwbjlxd21aRjY1dUFRaUdXX2gzS2Y3b1NfZjFmWE5Tb3dWUUdULTZDejNIT3lJUkFfYTI0enhDelV0WFp5ZGlVcThYQlNyN2ktb09Id1Z3OVdGaUw4UGRaYndWYnFEX19KRDhJR2tseU1qSW5jWA?oc=5",
+  "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
   "names": [],
-  "one_line": "Europe continues to face a massive influx of cocaine smuggling despite record seizures by authorities.",
+  "one_line": "European anti-drugs centers warn that criminal networks are using sophisticated vessels and smuggling routes to unleash a cocaine tsunami.",
   "recent": [
    {
     "published": "2026-12-15T18:09:23+00:00",
     "source": "vijesti.me",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T19:40:03+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 45,
   "sources": [
-   "vijesti.me"
+   "vijesti.me",
+   "MarineLink"
   ],
-  "title": "Europe hit by cocaine 'tsunami' despite record seizures",
+  "title": "European Cocaine Seizures Hit Record Levels",
   "topic": "Europe cocaine smuggling increase",
   "us": false
  },
@@ -12271,7 +12206,7 @@
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.3,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 71382
+    "views": 71415
    }
   ]
  },
@@ -16647,95 +16582,24 @@
   "eff": 82,
   "first_seen": "2026-12-13T13:43:26+00:00",
   "headlines": [
-   "Bangkok ferry crash injures 24 passengers from 8 countries",
    "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
    "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
    "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
    "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok",
-   "Five Singaporeans among 24 injured as ferry hits pier in Bangkok"
+   "Five Singaporeans among 24 injured as ferry hits pier in Bangkok",
+   "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier"
   ],
   "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-14T12:35:47+00:00",
+  "last_seen": "2026-12-15T20:22:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1g5SFF1elNvRFduaC03a1BjWC0xMTMwWjVCZ3NwcVdfT2NpS0l1N2g1c3pSRG44LUVsX1ZsOG5VYlRfMG5KakxpZk01N0xrb3JYUTZ3bUVzdGo2bFFoZXY2N191d1BJZ2x1UTNQM29mMjFOcmw5MlhncGlLX1o3SFVsM1VKRFZDS1Q2a0tfMDdTX0ptUWxsUlhjSXI?oc=5",
-   "published": "2026-12-14T12:10:53+00:00",
-   "title": "Five Singaporeans among 24 injured as ferry hits pier in Bangkok"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjVyb1ZwaUVNbE9zR2hRMlVsdHVGV1lEVl9pQWZHYlBuMDlOenlWZ284aGwweEdXdDVabkcyS2lnT09XcFd3ZHRrVDNGYmVmVzFSRUl2a0lrOEpVeXFRWC1nVGhndWg1UFB0bW8waEl2LXhMdEFqLURUaU83bHR2dEJFWWtIX1Z3bE5hZE5DRldQN1lJS3l2UkcySGhGd3ItczJMT0hfWWQ0dFNxZ0JsYTE4QVM?oc=5",
+   "published": "2026-12-15T05:34:22+00:00",
+   "title": "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVhyTXhrWFV2MW9sMS01Yk51eEJxVnp6VjB2VWY5b1dXeDFXaWhDblpjUkFPd1ZrLWh6eDRtakg1RkRnMEcyMGxuY1JRTDlpMW1lY2lvMWZUd3phNWRUWTJFZUN4RUZob3U5UjVudkZvUE9tdUR0SlhpdG8zdDN2NlVNU25BMmNMd1JKMm9oNkRiRnp1cUtJa2Q3QTNsV2VXSVhJbkxsa0VyRVQxY0NEZG93ZEk1d1F1d2ZhZnVjZjhUNWtKTUY1ZHdwc9IB0AFBVV95cUxNUzFZMzV0QVJZRS1vVkl1aHRqekQxRzZDR1Qwc0QtTHVBSUwyRXhWT3RWTEhsQTFMTG5GdHFKOWVGTDJKVzAtcnFhYVdCSmVad0p2aEV1ZUVkbjZlNE13eFdMNG50Nml4emp6enNfWUVmY3RsVmhxeHViU0dJZ284TFRKWGVOdkw3WGxmdjYxTTU5TmpSNGN1WmpNbV9UWGZJOGxRU2stRHlqb19PcGFzeW9tU0NjbHQ4dDF4MFhxa1ZBRmo3WTlFakp1OS1icU55?oc=5",
   "names": [],
   "one_line": "A tourist ferry crashed into Bangkok's Iconsiam pier, resulting in 24 injuries.",
-  "recent": [
-   {
-    "published": "2026-12-14T00:43:00+00:00",
-    "source": "The Straits Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T00:43:00+00:00",
-    "source": "The Straits Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T02:55:45+00:00",
-    "source": "Stomp Singapore",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T04:09:07+00:00",
-    "source": "AsiaOne",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T04:37:00+00:00",
-    "source": "Inquirer.net",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T04:57:27+00:00",
-    "source": "Must Share News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T05:07:15+00:00",
-    "source": "Hindustan Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T05:07:15+00:00",
-    "source": "Hindustan Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T05:27:18+00:00",
-    "source": "NewsBytes",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T00:43:00+00:00",
-    "source": "The Straits Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T08:21:56+00:00",
-    "source": "Goody Feed",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T00:43:00+00:00",
-    "source": "The Straits Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T00:43:00+00:00",
-    "source": "The Straits Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T12:10:53+00:00",
-    "source": "联合早报",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "Khaosod English",
@@ -16747,7 +16611,8 @@
    "Hindustan Times",
    "NewsBytes",
    "Goody Feed",
-   "联合早报"
+   "联合早报",
+   "PenangToday"
   ],
   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
   "topic": "Ferry hits Iconsiam pier",
@@ -17852,6 +17717,44 @@
   ],
   "title": "Daughter Of Key Investigator Is On A Mission To Solve JonBenet's Murder",
   "topic": "JonBenet Ramsey case evidence",
+  "us": true
+ },
+ "jordan-porter-trial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T20:22:19+00:00",
+  "headlines": [
+   "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T20:22:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3pYVzJrclQ5R0tjYTRWdVNLbnNrU0lLeVlrREU2QkRfR1dJVHJZVjRYcmVTcDVqQkExVnVaUFZTdU1VUnEwUFNJV3UyUlZBMHEtQjdmTFhlU1dQSnpXdUNnOWdqVTlPSXo5SkxCcVZ1ZzZ5UmNKOHVqRTV1ZXRHNldwdXlvd05FZzZFMDRBODhCTXN6YnplUlFSQ21mQm5UVzFlZVhYS3I4eWNBSnpscXJ1bUVUYlZTemVwZGJjRjlSTlNYTjVTNUFJYXhzVkdpVUxoUFln0gHbAUFVX3lxTE1BbDN3RFV1eXpHQ0xrajlGTVlqaXhPeFFGVmNsc282T2p3Z0loaDlZcDB5dFRSeTk2T20zekhaaFF4NF9SYUhFVHd3RzdDRUtUVWZCTWV0WFM5anpON3R3YWI1ZGVyaWtWOVhpRVB3MmpXWVNYVWY4bjJieUtwbmZtRlNuWjhBai1OV0t6ZlcyLVBsN3FDbmJEZWdMVmhuRFlvb24zWDBwMjd5Zld2ZWNOZVVaWFRjekVaYXltd1JFNU5nVUNETnpYSXc3VG5QWWlEbC0wdU5IWlV4RQ?oc=5",
+   "published": "2026-12-15T20:12:05+00:00",
+   "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3pYVzJrclQ5R0tjYTRWdVNLbnNrU0lLeVlrREU2QkRfR1dJVHJZVjRYcmVTcDVqQkExVnVaUFZTdU1VUnEwUFNJV3UyUlZBMHEtQjdmTFhlU1dQSnpXdUNnOWdqVTlPSXo5SkxCcVZ1ZzZ5UmNKOHVqRTV1ZXRHNldwdXlvd05FZzZFMDRBODhCTXN6YnplUlFSQ21mQm5UVzFlZVhYS3I4eWNBSnpscXJ1bUVUYlZTemVwZGJjRjlSTlNYTjVTNUFJYXhzVkdpVUxoUFln0gHbAUFVX3lxTE1BbDN3RFV1eXpHQ0xrajlGTVlqaXhPeFFGVmNsc282T2p3Z0loaDlZcDB5dFRSeTk2T20zekhaaFF4NF9SYUhFVHd3RzdDRUtUVWZCTWV0WFM5anpON3R3YWI1ZGVyaWtWOVhpRVB3MmpXWVNYVWY4bjJieUtwbmZtRlNuWjhBai1OV0t6ZlcyLVBsN3FDbmJEZWdMVmhuRFlvb24zWDBwMjd5Zld2ZWNOZVVaWFRjekVaYXltd1JFNU5nVUNETnpYSXc3VG5QWWlEbC0wdU5IWlV4RQ?oc=5",
+  "names": [
+   "Jordan Porter",
+   "Tyler Campbell",
+   "Susan Campbell",
+   "Miles Campbell"
+  ],
+  "one_line": "An officer testified in the Jordan Porter trial regarding the speed of the vehicle before a fatal crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T20:12:05+00:00",
+    "source": "ABC11 News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "ABC11 News"
+  ],
+  "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell",
+  "topic": "Jordan Porter trial testimony",
   "us": true
  },
  "journey-drummer-sudden-death": {
@@ -19013,30 +18916,37 @@
   "breaking": false,
   "first_seen": "2026-12-15T17:57:22+00:00",
   "headlines": [
-   "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker"
+   "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
+   "Fatal Saskatchewan crop-spraying crash prompts safety changes"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
+  "last_seen": "2026-12-15T20:22:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW8tdVdhZXIyZzVxdTFQYW93WW5XLXdJWXJPaEdDRk81YmtBVFBQVDhCc2NRd3RhM1RBeldUSE5QUDhYcEM3RURDa3FSQzdwNGNQZ0UzUVBOTUxlVEVzWXppY3QwYmwxaEw5amtiMk03bVh1SFFnUURCZHl4TDd5WGZjUFgzbngwU1YteTRSX0tJVHZXdWpLS08zTDdZOEdzYnFlanRwRjQ1R1hTWU5MRkhMcG10N2VqejU1ckRoM1o?oc=5",
-   "published": "2026-12-15T17:49:44+00:00",
-   "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemIwOFBnblpPQTV2OTBKUjZ2RndTYnpVVVdCMzQ2b29JM2l2ZTVuOUx0M2F6elZqbWhoLV9lQndnQ2NleGRJb1g0T2ZnaTR1cjZodV9QY2l3ZGxlRzA2d0xVSS0wQU9VVURkc1Z3SEJOd052ellHRFFmeTJtOUR2d3NJbWc1QnotTmxNdFEwNHFDeVAzcmkzYjVJLWY3dw?oc=5",
+   "published": "2026-12-15T20:00:00+00:00",
+   "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes"
   },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW8tdVdhZXIyZzVxdTFQYW93WW5XLXdJWXJPaEdDRk81YmtBVFBQVDhCc2NRd3RhM1RBeldUSE5QUDhYcEM3RURDa3FSQzdwNGNQZ0UzUVBOTUxlVEVzWXppY3QwYmwxaEw5amtiMk03bVh1SFFnUURCZHl4TDd5WGZjUFgzbngwU1YteTRSX0tJVHZXdWpLS08zTDdZOEdzYnFlanRwRjQ1R1hTWU5MRkhMcG10N2VqejU1ckRoM1o?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemIwOFBnblpPQTV2OTBKUjZ2RndTYnpVVVdCMzQ2b29JM2l2ZTVuOUx0M2F6elZqbWhoLV9lQndnQ2NleGRJb1g0T2ZnaTR1cjZodV9QY2l3ZGxlRzA2d0xVSS0wQU9VVURkc1Z3SEJOd052ellHRFFmeTJtOUR2d3NJbWc1QnotTmxNdFEwNHFDeVAzcmkzYjVJLWY3dw?oc=5",
   "names": [],
-  "one_line": "An investigation report found that an aerodynamic stall caused an aircraft collision near Lake Diefenbaker.",
+  "one_line": "A fatal Saskatchewan crop-spraying crash prompts safety changes.",
   "recent": [
    {
     "published": "2026-12-15T17:49:44+00:00",
     "source": "SwiftCurrentOnline",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T20:00:00+00:00",
+    "source": "620 CKRM",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "SwiftCurrentOnline"
+   "SwiftCurrentOnline",
+   "620 CKRM"
   ],
-  "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
+  "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes",
   "topic": "Aircraft collision report",
   "us": false
  },
@@ -33315,43 +33225,6 @@
   "topic": "Sikorsky HH-52A Seaguard history",
   "us": true
  },
- "siloam-springs-tornado": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T16:24:47+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-08T16:24:47+00:00",
-  "headlines": [
-   "84 residents displaced after Siloam Springs tornado",
-   "Community rallies after EF3 tornado strikes Siloam Springs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T20:17:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3Jjb3NoZ1VoNVIwOFlqRDNkZDlrSEZIbVcwZTVqZG43RTdsOFlleUNwMUdPUjZWeWxNTDkzNl9yUEpvSDBKT1NnTkE1ZTIyV2tRS3VPMTVxaW5mQjAtRDQ0UjlMangtN2RLNHRnM2JVNUN4RmxkcHhwd0tLQ3JKU2JwdXNJNmtOS1Y3LUpjcDVjUXVhdHVJRXBEbkRPQkRrc3ZRSng1aw?oc=5",
-   "published": "2026-12-08T13:43:06+00:00",
-   "title": "84 residents displaced after Siloam Springs tornado"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3Jjb3NoZ1VoNVIwOFlqRDNkZDlrSEZIbVcwZTVqZG43RTdsOFlleUNwMUdPUjZWeWxNTDkzNl9yUEpvSDBKT1NnTkE1ZTIyV2tRS3VPMTVxaW5mQjAtRDQ0UjlMangtN2RLNHRnM2JVNUN4RmxkcHhwd0tLQ3JKU2JwdXNJNmtOS1Y3LUpjcDVjUXVhdHVJRXBEbkRPQkRrc3ZRSng1aw?oc=5",
-  "names": [],
-  "one_line": "Eighty-four residents are displaced following a tornado in Siloam Springs.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:43:06+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "84 residents displaced after Siloam Springs tornado",
-  "topic": "Siloam Springs tornado",
-  "us": true
- },
  "silverstream-air-lubrication-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -38973,7 +38846,7 @@
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.8,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 96976
+    "views": 96979
    }
   ]
  },
@@ -41026,7 +40899,7 @@
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 131690
+    "views": 131708
    }
   ]
  },
@@ -41057,7 +40930,7 @@
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 154588
+    "views": 154607
    },
    {
     "channel": "Unreal Zone",
@@ -41066,7 +40939,7 @@
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 82142
+    "views": 82185
    },
    {
     "channel": "Unreal Zone",
@@ -41075,7 +40948,7 @@
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 43150
+    "views": 43152
    }
   ]
  },
@@ -41106,7 +40979,7 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 116681
+    "views": 116879
    },
    {
     "channel": "Unreal Zone",
@@ -41149,7 +41022,7 @@
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.2,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 197041
+    "views": 197403
    }
   ]
  },
@@ -41175,12 +41048,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 129,
+    "hours": 130,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 6.7,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 77238
+    "views": 77286
    }
   ]
  },
