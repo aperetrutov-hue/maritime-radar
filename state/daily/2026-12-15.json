@@ -1,5 +1,5 @@
 {
- "ai_calls": 165,
+ "ai_calls": 168,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Conflicting Hormuz mine reports raise fears for tanker crews and US gas prices"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz"
   }
  ],
  "items": [
