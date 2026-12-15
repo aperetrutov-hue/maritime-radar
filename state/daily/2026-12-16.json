@@ -1,11 +1,21 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
    "conf": 95,
    "reason": "Measures against Russian shadow fleet linked to the Ukraine war sanctions",
    "title": "EU Council calls for closing Russian dark fleet ‘loopholes’"
+  },
+  {
+   "conf": 100,
+   "reason": "Seafarer killed in a tanker attack linked to active conflict",
+   "title": "Mortal remains of Indian seafarer killed in tanker attack repatriated to Chennai"
+  },
+  {
+   "conf": 90,
+   "reason": "Drone strike on oil tanker near port in conflict-prone region",
+   "title": "Drone hits tanker near Iraq’s Basra oil port, officials say"
   }
  ],
  "items": [
@@ -70,6 +80,20 @@
    "score": 10,
    "story": "upper-providence-first-responders",
    "title": "First responders recognized by Upper Providence",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "china-earthquake-freezing",
+   "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "bertie-county-multi-vehicle-collision",
+   "title": "74-year-old charged after multi-vehicle collision in Bertie County: Highway Patrol",
    "us": true
   }
  ],

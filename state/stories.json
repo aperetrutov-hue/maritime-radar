@@ -2481,6 +2481,41 @@
   "topic": "Pedestrian killed by bus near Bengaluru",
   "us": false
  },
+ "bertie-county-multi-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T22:28:36+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T22:28:36+00:00",
+  "headlines": [
+   "74-year-old charged after multi-vehicle collision in Bertie County: Highway Patrol"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:28:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZU1OUlhzMnRrOU1zcW1KelkyWTJVR1dyMlEwekU3enNJdGxCQ3VUVHo1UzJJN043ZkJONG5hdjEtU0tfMEpuVmZ5SzdvdVg2c0F3R1FFYnduNkJOYmRKaWN6Y1ZXdUJLMUFIam1YS01xRHQ5aGo4N0swV2NBVGxueWZJamlvUFo4T0lZaEMwVjF0LTN6MUHSAZsBQVVfeXFMTWRzcDFGVldxd1BabFNfRTVFODRNcHhqal9tOVFjM0gyNTFQV1lNeVh6T2tyUjBERUM0N3l0Y2p5X1ZSZnExZHY4aEpjWkdReU05czczSThYMlhhMmRTZ2FxYURqS1h1Rm9WbFgzdmdsV0w3N1ZneDNEZ1JaUTUtd2ZTZm5oYmEtTzRBN3R3enhscFlpS0NPZk15b28?oc=5",
+   "published": "2026-12-15T20:44:50+00:00",
+   "title": "74-year-old charged after multi-vehicle collision in Bertie County: Highway Patrol"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZU1OUlhzMnRrOU1zcW1KelkyWTJVR1dyMlEwekU3enNJdGxCQ3VUVHo1UzJJN043ZkJONG5hdjEtU0tfMEpuVmZ5SzdvdVg2c0F3R1FFYnduNkJOYmRKaWN6Y1ZXdUJLMUFIam1YS01xRHQ5aGo4N0swV2NBVGxueWZJamlvUFo4T0lZaEMwVjF0LTN6MUHSAZsBQVVfeXFMTWRzcDFGVldxd1BabFNfRTVFODRNcHhqal9tOVFjM0gyNTFQV1lNeVh6T2tyUjBERUM0N3l0Y2p5X1ZSZnExZHY4aEpjWkdReU05czczSThYMlhhMmRTZ2FxYURqS1h1Rm9WbFgzdmdsV0w3N1ZneDNEZ1JaUTUtd2ZTZm5oYmEtTzRBN3R3enhscFlpS0NPZk15b28?oc=5",
+  "names": [],
+  "one_line": "A 74-year-old is charged after a multi-vehicle collision in Bertie County.",
+  "recent": [
+   {
+    "published": "2026-12-15T20:44:50+00:00",
+    "source": "WNCT",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WNCT"
+  ],
+  "title": "74-year-old charged after multi-vehicle collision in Bertie County: Highway Patrol",
+  "topic": "Multi-vehicle collision",
+  "us": true
+ },
  "bhola-coast-guard-fertilizer-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -6154,6 +6189,41 @@
   ],
   "title": "China builds massive 65,000-ton semi-submersible ship",
   "topic": "China semi-submersible ship",
+  "us": false
+ },
+ "china-earthquake-freezing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T22:28:36+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-15T22:28:36+00:00",
+  "headlines": [
+   "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T22:28:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96Nmp2aXhuOEtmOE95MGZ1UF93X3FzWGtOemZObl84NEVwSGc3dDJEVDVxeG9Xd244S1M3T0xpOFROMmFpTkk0ZGNfQnBxUzlrX0pvMVlsZnFLaGhKdnlScDVwZWVGVU5kLU1wcXI1N2ZxUQ?oc=5",
+   "published": "2026-12-15T15:49:25+00:00",
+   "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96Nmp2aXhuOEtmOE95MGZ1UF93X3FzWGtOemZObl84NEVwSGc3dDJEVDVxeG9Xd244S1M3T0xpOFROMmFpTkk0ZGNfQnBxUzlrX0pvMVlsZnFLaGhKdnlScDVwZWVGVU5kLU1wcXI1N2ZxUQ?oc=5",
+  "names": [],
+  "one_line": "Thousands face freezing temperatures after a deadly earthquake devastates villages in northwest China.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:49:25+00:00",
+    "source": "The Mercury",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
+  "topic": "Earthquake in China",
   "us": false
  },
  "china-offshore-solar-project": {
@@ -11833,12 +11903,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 119,
+    "hours": 120,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.3,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 71420
+    "views": 71466
    }
   ]
  },
@@ -25697,7 +25767,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 81,
+    "hours": 82,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.2,
@@ -38188,40 +38258,6 @@
   "topic": "Coast Guard warns towing operators on crew fatigue",
   "us": true
  },
- "uscg-usv-maritime-surveillance": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-08T22:13:26+00:00",
-  "headlines": [
-   "Robotics firm to supply USVs to US Coast Guard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T22:13:26+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/aevex-chaser-coast-guard-contract",
-   "published": "2026-12-08T21:56:46+00:00",
-   "title": "Robotics firm to supply USVs to US Coast Guard"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/aevex-chaser-coast-guard-contract",
-  "names": [],
-  "one_line": "The US Coast Guard awarded a contract for uncrewed surface vessels for maritime surveillance.",
-  "recent": [
-   {
-    "published": "2026-12-08T21:56:46+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Robotics firm to supply USVs to US Coast Guard",
-  "topic": "US Coast Guard USVs",
-  "us": true
- },
  "uscg-usv-surveillance-demo": {
   "alerted": null,
   "big_sent": false,
@@ -38389,12 +38425,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 118,
+    "hours": 119,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.8,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 97062
+    "views": 97148
    }
   ]
  },
@@ -40388,12 +40424,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 151,
+    "hours": 152,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 131817
+    "views": 131894
    }
   ]
  },
@@ -40419,30 +40455,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 199,
+    "hours": 200,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 154716
+    "views": 154834
    },
    {
     "channel": "Unreal Zone",
-    "hours": 127,
+    "hours": 128,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 82340
+    "views": 82517
    },
    {
     "channel": "Unreal Zone",
-    "hours": 223,
+    "hours": 224,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
     "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 43238
+    "views": 43263
    }
   ]
  },
@@ -40468,12 +40504,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 55,
+    "hours": 56,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 117807
+    "views": 118346
    },
    {
     "channel": "Unreal Zone",
@@ -40511,12 +40547,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 56,
+    "hours": 57,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.3,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 201113
+    "views": 204653
    }
   ]
  },
@@ -40542,12 +40578,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 131,
+    "hours": 132,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 6.7,
+    "ratio": 6.8,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 77534
+    "views": 77756
    }
   ]
  },
