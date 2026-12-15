@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 41,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran adds ADNOC and Sinokor tankers to Hormuz blacklist as total reaches 294"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: Why Did Anyone Save USS Slater?"
   }
  ],
  "items": [
