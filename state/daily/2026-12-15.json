@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 90,
    "reason": "Condemnation of Iranian military attacks on Kuwait in a regional conflict context",
    "title": "Mideast countries, regional blocs condemn Iranian attacks on Kuwait"
+  },
+  {
+   "conf": 85,
+   "reason": "Involves Iran's shadow fleet and blacklisted tankers circumventing sanctions.",
+   "title": "Iranian blackist nears 300 ships as Tehran adds Adnoc and Sinokor tankers"
   }
  ],
  "items": [
@@ -527,6 +532,41 @@
    "score": 65,
    "story": "containership-ambition-grounded-western-scheldt",
    "title": "Pilot reported blackout minutes before containership Ambition grounded in Western Scheldt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "margaritaville-at-sea-beachcomber-makeover",
+   "title": "Margaritaville’s New Beachcomber Begins Atlantic Crossing After Belfast Makeover",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sr-167-expressway-tolling",
+   "title": "Tolling begins on new SR 167 Expressway in Pierce County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "muskegon-county-snow-prep",
+   "title": "Snow may be on the way, and Muskegon County plow drivers are ready",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "race-across-the-world-po-wedding",
+   "title": "Race Across the World star to marry fiancé onboard popular P&O Cruises' ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mv-collaroy-final-voyage",
+   "title": "The MV Collaroy’s final voyage",
    "us": false
   }
  ],
