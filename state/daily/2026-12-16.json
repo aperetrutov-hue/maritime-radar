@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -139,6 +139,34 @@
    "score": 40,
    "story": "laguardia-airport-crash-investigation",
    "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "delco-auto-parts-car-crash",
+   "title": "Driver injured after car crashes into Delco Auto Parts storefront",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "panama-canal-hybrid-tugs-floating-dock",
+   "title": "Panama Canal Adds Ten Hybrid Tugboats and a Floating Dock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "portuguese-shipwreck-namibia-copper-ingots",
+   "title": "In March 1533, a Portuguese ship left Lisbon for India. In 2008, diamond miners in Namibia found 1,845 copper ingots where it sank",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "port-of-la-methyl-bromide-container-leak",
+   "title": "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
    "us": true
   }
  ],
