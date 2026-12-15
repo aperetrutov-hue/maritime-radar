@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 12:12 Vilnius
+# News board — Tue 15 Dec 12:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **88** 🇺🇸 📹 📨 sent **Microsoft Azure outage India airline** — A massive global Microsoft Azure cloud outage disrupted airline bookings in India, forcing IndiGo to cancel nearly 300 flights and stranding over 51,000 passengers.
-  - Angle: Microsoft Azure Outage Triggers Chaos, Stranding 51,000 Passengers and Canceling 300 Flights · Show: crowded airport terminal · Next: system recovery report
-  - 76 outlets · first report 31 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU93WU9rOEF6V0lLSjNPRVhOczVEbmloM1lrcXEyZy1PY0cwZ2xyM3hURXNPMUlRM3RDbGN3ei1aUUM5dmRvT25KSVVCMzhNbnlyUy10RFdjU0MzRjZMZGpVVG4tRGtlUzFIbFUzSVJ5WGI0alFsUTg2TE9IOHREZWZLeDBvbXhIMmpBR3dPaTR5djdKWWlzSk52VGFWZW8?oc=5)
+- **88** 🇺🇸 📹 📨 sent **Microsoft Azure outage India airline** — A global Microsoft Azure outage forced IndiGo to cancel nearly 300 flights, stranding 51,000 passengers and sending airfares soaring in India.
+  - Angle: Microsoft Azure Outage Grounds IndiGo Flights and Strands 51,000 Passengers in India · Show: crowded airport terminal · Next: Full IT system restoration report
+  - 76 outlets · first report 32 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU93WU9rOEF6V0lLSjNPRVhOczVEbmloM1lrcXEyZy1PY0cwZ2xyM3hURXNPMUlRM3RDbGN3ei1aUUM5dmRvT25KSVVCMzhNbnlyUy10RFdjU0MzRjZMZGpVVG4tRGtlUzFIbFUzSVJ5WGI0alFsUTg2TE9IOHREZWZLeDBvbXhIMmpBR3dPaTR5djdKWWlzSk52VGFWZW8?oc=5)
 - **83** 🇺🇸 📨 sent **Meta global outage Instagram WhatsApp** — Tens of thousands of users worldwide experience severe disruptions as Meta platforms Instagram, Facebook, and WhatsApp suffer a major global outage.
   - Angle: Meta Platforms Recover After Massive Worldwide Outage Hits Instagram, Facebook, and WhatsApp · Show: app error screens and status charts · Next: Meta incident report
   - 35 outlets · first report 29 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0F0U1VoNXdwaGtmOUxwdTlkby1CV2Q4WmxLaUpoVVhJSTFlYTdiVW5uUTk3b2RyME1vdTJSWUprS0s4N1BmM01memdkTm9YMndKMHpick9nb05lS1ltTUhNTU9IZkhwb1JkOUJrbERtS0l2empDTUZPbW1TMzFPaENTQWV2SlNFQXRjTEZESEhhak1JSXRqWno0LTlQN280UktCY191QWVONkRGOFhVMGg3QmlITFBhZWNv?oc=5)
 - **42** **Australia Post cyberattack data breach** — A major cyberattack on Australia Post compromised the data of over five million Australians, while Woolworths faced fallout.
   - Angle: Data of Over 5 Million Australians Compromised in Cyberattack on Australia Post · Show: cybersecurity graphics · Next: Company security briefing
-  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5)
+  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5)
 - **42** **Kotak Bank outage India** — Kotak Mahindra Bank suffers a major digital outage affecting UPI payments, net banking, mobile apps, and ATM services.
   - Angle: Kotak Mahindra Bank Outage Hits UPI Payments, Net Banking, and ATM Services Across India · Show: mobile banking error screenshots · Next: Full service restoration confirmation
   - 24 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0JZcmZieFNSUDEtTnk3UjBtYjF2aVZLeDVWZHU0d1VfQWdiTmRiM0ZmR2xIVFJibFduOTlFMndZNnI3WFEzMk5qNXFhUjNMYmltQTQzeWcxRXlrbkVNTXlTdFRpUFJzczJYWFFtazlBNk9HaWR4dVFrUHdwZl9pN2M3djhmdXVSYjdXTXNuZUdsODV0SDdaMWxUQlljYmFZb242aTFCbzZTMEJzQ1E?oc=5)

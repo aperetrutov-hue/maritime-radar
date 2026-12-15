@@ -1,14 +1,11 @@
-# News board — Tue 15 Dec 12:12 Vilnius
+# News board — Tue 15 Dec 12:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
-- **94** 🇺🇸 🎥 📨 sent **Hawaii Kilauea volcano eruption** — Kilauea volcano in Hawaii began a new eruption, drawing hundreds of thousands of live viewers.
-  - Angle: Kilauea Volcano Eruption Live Feed Shows Glowing Lava in Hawaii · Show: live volcano eruption · Next: USGS volcanic activity update
+- **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Kilauea volcano in Hawaii enters a new eruption phase captured on live video streams.
+  - Angle: Kilauea Volcano Eruption Live Feed: Hawaii Activity Intensifies · Show: live volcano eruption · Next: USGS volcanic activity update
   - 27 outlets · first report 30 h ago · YT best: Associated Press 651K in 7.5h · [news](https://youtu.be/jyLnRSA0pWU)
-- **92** 🎥 📨 sent **China Gansu earthquake dozens killed** — A strong 5.8 magnitude earthquake strikes northwestern China, killing at least 62 people as rescue teams search rubble in freezing temperatures.
-  - Angle: Deadly 5.8 Magnitude Earthquake Rocks Northwest China, Leaving Dozens Dead · Show: earthquake rubble rescue aerials · Next: death toll update
-  - 161 outlets · first report 47 h ago · YT best: Al Jazeera English 220K in 8.2h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaklPa0Z5dXo1UHVkSl9aQmFST1U5T3JPbDFic213UHZRSEFicl9pSXI3MnBkX3ljcHhCWTh4X2M1c0lYTE5kLVBsUVdxX1RUcktsQ3NrVWJLZDd0LTg2NnhZMEZvMjlJWFFhakM4UU1wcUpDUUwyUjRiOFg5TWlEOUFHY3BBaUNWOGw1c3FMVDVmclIxZ3puNFREYlc?oc=5)
 - **64** 📹 **DR Congo Bukavu building collapse 19 dead** — At least 19 people are confirmed dead following the sudden collapse of a five-story building in eastern DR Congo.
   - Angle: At Least 19 Dead and Families Await News After Five-Storey Building Collapse in DR Congo · Show: collapsed five-story building rubble · Next: rescue operation update
   - 8 outlets · first report 20 h ago · YT best: Al Jazeera English 4K in 7.9h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxONkZRU2JtR2c0dHFya1p4YVRXWGFSeXR2eVVjdXlHQ0VkVk1hdDVzaE53TlVtSm5GOWdKeHdlcWRqcW5Dd3ZSY0JhM1pma21wMUNCczdoRTFiMmpFd2gwX3hIcDdQM1dQd0Z4eExCWDMwZFI0c2ZTZ2IyeFhsRXNFN2VaQi1adw?oc=5)

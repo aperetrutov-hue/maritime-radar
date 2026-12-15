@@ -1,5 +1,5 @@
 {
- "ai_calls": 137,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -1028,6 +1028,27 @@
    "story": "imo-bravery-awards-honors",
    "title": "IMO Honours Rescue Diver and Maritime Crews for Exceptional Bravery at Sea",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "marietta-fiery-i75-crash",
+   "title": "Officers pull woman from burning SUV after a pre-dawn Marietta crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "giles-county-house-fire",
+   "title": "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Hazardous container removed from Maersk ship in LA port",
+   "us": true
   }
  ],
  "morning_sent": true,

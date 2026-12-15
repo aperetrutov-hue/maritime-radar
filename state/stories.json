@@ -13841,20 +13841,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T22:45:48+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-15T10:25:05+00:00",
+  "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-14T22:45:48+00:00",
   "headlines": [
    "1 person found dead after house fire in Giles County",
-   "One person found dead after Giles County house fire"
+   "One person found dead after Giles County house fire",
+   "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T23:53:33+00:00",
+  "last_seen": "2026-12-15T10:25:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhzREdEMXlIWUlJN1pPU0NQNXdKUUMzRThmX1N0MllJeWZoeFhabWpLdm1oUklIRkJkbGFUTVF0V0d4VjgwRGpEWDg2LWxqRE52dDZmVnVWSWZXV21yamZoZDNOaThvQTJUQ09acDFVTmd0emxOdllNaXV6WGhCUDhMd0ZBOTZxRnhPWVNR0gGiAUFVX3lxTFBuOUhfZ0xsNEQwdTJMVkpIZ0RTM2VuS0wwRjNvcHJxZExhRjVxOTVOX0s5TnpNQTNHMTlNUmNuWGtFWGQyVnphY2hQTGd3UXpmY2I1dnZLM2hCbk9XVzU5S0dSRmZlWkpKSnNObkowaFdVTlhzN05XVDA2OW1WMUs4aS13dUhTOW41MkZ4V1JRWGNZak5INkMyTDdmT3kteW5uQQ?oc=5",
-   "published": "2026-12-14T22:46:00+00:00",
-   "title": "One person found dead after Giles County house fire"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWVETHplLWh2bjJyb1ZtOFdsVTd3Zmh5UWZFRE9kQU9QLVJqTVlIUWFJd2FyX2F4dlNtSlhtMXB2ejk4Vjdhb1Bzb0E1THNqMEFfS2VORHBwU2pkSVl1NVpJNWhfTWlCUlVoM3NSMW1waXZOQ19iV1U2RFoydFFoZFVFNkdDVDVYYWdWTENsRmNrRmlVN0hsN3YyU1ZjaG05VzhlNmhwWDR4RV9mNFVZNmN2Yw?oc=5",
+   "published": "2026-12-15T10:20:34+00:00",
+   "title": "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhzREdEMXlIWUlJN1pPU0NQNXdKUUMzRThmX1N0MllJeWZoeFhabWpLdm1oUklIRkJkbGFUTVF0V0d4VjgwRGpEWDg2LWxqRE52dDZmVnVWSWZXV21yamZoZDNOaThvQTJUQ09acDFVTmd0emxOdllNaXV6WGhCUDhMd0ZBOTZxRnhPWVNR0gGiAUFVX3lxTFBuOUhfZ0xsNEQwdTJMVkpIZ0RTM2VuS0wwRjNvcHJxZExhRjVxOTVOX0s5TnpNQTNHMTlNUmNuWGtFWGQyVnphY2hQTGd3UXpmY2I1dnZLM2hCbk9XVzU5S0dSRmZlWkpKSnNObkowaFdVTlhzN05XVDA2OW1WMUs4aS13dUhTOW41MkZ4V1JRWGNZak5INkMyTDdmT3kteW5uQQ?oc=5",
   "names": [],
@@ -13869,12 +13870,18 @@
     "published": "2026-12-14T22:46:00+00:00",
     "source": "WDBJ7",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T10:20:34+00:00",
+    "source": "Fingerlakes1.com",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "WSET",
-   "WDBJ7"
+   "WDBJ7",
+   "Fingerlakes1.com"
   ],
   "title": "One person found dead after Giles County house fire",
   "topic": "Giles County house fire",
@@ -20673,35 +20680,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T22:45:48+00:00",
-  "brk_score": 0,
+  "brk_at": "2026-12-15T10:25:05+00:00",
+  "brk_score": 15,
   "eff": 0,
   "first_seen": "2026-12-14T22:45:48+00:00",
   "headlines": [
-   "One dead, several injured in fiery I-75 crash in Marietta"
+   "One dead, several injured in fiery I-75 crash in Marietta",
+   "Officers pull woman from burning SUV after a pre-dawn Marietta crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T22:45:48+00:00",
+  "last_seen": "2026-12-15T10:25:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVVqLVVJX0tSaEVCb21FRktWbE9qX1drN092VmZVdlFRbUZOWFB4RE1qUFZnTkpaeFpMSk1BVkRub043WE1GN3BsMXVQVm9zYUY2X19PcUhZc3dEZVlETWgxYkJFQk9BRzBqTi1CTFV2by1iaHFZdThhVFZfdXdhZHFNVWNreDNWSVQ4MG1POFhYTWZkYWtNTmY1LUJ2OU9PQnVCRGZUQlF4UXUyaEVQQ29RYWhOLWFKVlV2cUpaUC10bUtD?oc=5",
-   "published": "2026-12-14T21:41:52+00:00",
-   "title": "One dead, several injured in fiery I-75 crash in Marietta"
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRGJ1YWxxMFVMN3Jnemx1OVd5N1FGWkE4UWZ5dmJRclRnVWUtakloOEpNT2FmSlAxWXBKNm1aQ1dsZVFZUklZM09KY0ktZS1tSElYSFpUUUxPVjR5azBEZTlsZm5NNUlqOG1IamdiazY3eTd1b3VYNDFyZFppeFhDWUpRbmNYZWZROVl3ZHA3ODZmSW9la2NibnNCX1JkOVpveUp0VjFBRWNYdUw2ZG91LUhuQUNMZEJWcW05RjhHM1NPSDhhYThDZTN4UVo?oc=5",
+   "published": "2026-12-15T03:29:32+00:00",
+   "title": "Officers pull woman from burning SUV after a pre-dawn Marietta crash"
   },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVVqLVVJX0tSaEVCb21FRktWbE9qX1drN092VmZVdlFRbUZOWFB4RE1qUFZnTkpaeFpMSk1BVkRub043WE1GN3BsMXVQVm9zYUY2X19PcUhZc3dEZVlETWgxYkJFQk9BRzBqTi1CTFV2by1iaHFZdThhVFZfdXdhZHFNVWNreDNWSVQ4MG1POFhYTWZkYWtNTmY1LUJ2OU9PQnVCRGZUQlF4UXUyaEVQQ29RYWhOLWFKVlV2cUpaUC10bUtD?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRGJ1YWxxMFVMN3Jnemx1OVd5N1FGWkE4UWZ5dmJRclRnVWUtakloOEpNT2FmSlAxWXBKNm1aQ1dsZVFZUklZM09KY0ktZS1tSElYSFpUUUxPVjR5azBEZTlsZm5NNUlqOG1IamdiazY3eTd1b3VYNDFyZFppeFhDWUpRbmNYZWZROVl3ZHA3ODZmSW9la2NibnNCX1JkOVpveUp0VjFBRWNYdUw2ZG91LUhuQUNMZEJWcW05RjhHM1NPSDhhYThDZTN4UVo?oc=5",
   "names": [],
-  "one_line": "One person is dead and several others are injured following a fiery multi-vehicle crash on I-75 in Marietta.",
+  "one_line": "Officers rescued a woman from a burning SUV following a pre-dawn crash in Marietta.",
   "recent": [
    {
-    "published": "2026-12-14T21:41:52+00:00",
+    "published": "2026-12-15T03:29:32+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 15,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "One dead, several injured in fiery I-75 crash in Marietta",
+  "title": "Officers pull woman from burning SUV after a pre-dawn Marietta crash",
   "topic": "Marietta fiery I-75 crash",
   "us": true
  },
@@ -28392,14 +28400,15 @@
   "headlines": [
    "Coast Guard, partner agencies establish Unified Command, respond to hazardous substance re",
    "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
-   "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles"
+   "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
+   "Hazardous container removed from Maersk ship in LA port"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T10:03:03+00:00",
+  "last_seen": "2026-12-15T10:25:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMlVkbUNjMzNZWkdRdnJfSHFFQzlackVVazMxOEZqS2M0UzgwWGRMaVJtVVI5T080VkdtMkFKeURicHJXMVhxZVpTNWpFRTk5SWxXWkRyZkhBTzFQbWdPSTVlWFk4a0J4dFF2YUgydnJnWUFrUU0zQ0hSZ1FQMjJZRU96NUo1RFZDVnRfa0w1R2tDOVlrUzNnVE9xRzRucmtHaGNja1hFVDFwSDlmZGJTcXRFdzRfaWRUcHZid1Zya292LVNqYkFyNzlQS1JheGROQ3JF?oc=5",
-   "published": "2026-12-15T09:24:20+00:00",
-   "title": "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHNWUnBMYk90ZGJsUldCMk10TTZnYnBBa25RaTVjRXczc1RBc0M4dUJSbmplSEVydGtONVlXemw4RGVTMGpzaDk3N0xVQ2ZBZlpYX0QyWGNpaGE1ZEoxRVFyYk1YTFpwdlhsWG5qR1BlMUVrU0Jzd055UDVZd2VrdVV3R01SVm1WZjI0Y2pWRDRRb1k2dlduZHpaVXlubFV5?oc=5",
+   "published": "2026-12-15T10:10:12+00:00",
+   "title": "Hazardous container removed from Maersk ship in LA port"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
@@ -28419,12 +28428,18 @@
     "published": "2026-12-15T09:24:20+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T10:10:12+00:00",
+    "source": "Seatrade Maritime News",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "United States Coast Guard News (.mil)",
-   "CBS News"
+   "CBS News",
+   "Seatrade Maritime News"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
