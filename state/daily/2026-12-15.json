@@ -1,5 +1,5 @@
 {
- "ai_calls": 353,
+ "ai_calls": 367,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping"
+  },
+  {
+   "conf": 95,
+   "reason": "Bulk carrier illegally boarded in waters off Yemen, reported by UKMTO, connected to Red Sea armed conflict.",
+   "title": "Bulk carrier illegally boarded in waters off Yemen, UKMTO says"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker rate challenge and legal battle directly linked to market fallout from the Iran war.",
+   "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark"
+  },
+  {
+   "conf": 75,
+   "reason": "Container shipping freight rates discussing pre-war levels and ongoing Red Sea disruption impacts.",
+   "title": "Asia-US container rates should fall but remain above pre-war levels"
   }
  ],
  "items": [
@@ -2324,6 +2339,83 @@
    "score": 30,
    "story": "karachi-port-dredging-campaign",
    "title": "100-day dredging campaign restores Karachi Port channel depth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shandong-zhihai-delivery",
+   "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "fauntleroy-ferry-terminal-closures",
+   "title": "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "cruise-ship-stranded-cambodia-fuel",
+   "title": "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ss-morro-castle-memorial",
+   "title": "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "west-caln-child-abuse-trial",
+   "title": "Trial underway for West Caln man in multi-generational child abuse case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Europe hit by cocaine 'tsunami' despite record seizures",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "asheville-pedestrian-collision",
+   "title": "Asheville driver charged in fatal pedestrian collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "schenectady-fatal-head-on-wreck",
+   "title": "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "george-chatzis-fleet-expansion",
+   "title": "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
    "us": false
   }
  ],

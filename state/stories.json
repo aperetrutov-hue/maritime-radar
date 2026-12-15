@@ -1293,6 +1293,39 @@
   "topic": "Arthur Fils tennis season",
   "us": false
  },
+ "asheville-pedestrian-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Asheville driver charged in fatal pedestrian collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnZWc3d6MEp6V1JnZmgxVl8tek5qV21ta0IzSzEtbHdJc0dHbWdNeU9RNS02Qnd1LV8zcTRpZC1VMVhuc29UbXlrSUMyZk5ldDFIcEppOFNHTUx2Q1BVZkFWdnphUnBVY3ppOWdhYkNiNkMwRGlTM3FuUWltZzdsY3I5NEFqRWRDa2pja3FSRmhEYm85OUVxRlZCUFFHcDZzWkpSV1BUb2dEYlk?oc=5",
+   "published": "2026-12-15T18:38:47+00:00",
+   "title": "Asheville driver charged in fatal pedestrian collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnZWc3d6MEp6V1JnZmgxVl8tek5qV21ta0IzSzEtbHdJc0dHbWdNeU9RNS02Qnd1LV8zcTRpZC1VMVhuc29UbXlrSUMyZk5ldDFIcEppOFNHTUx2Q1BVZkFWdnphUnBVY3ppOWdhYkNiNkMwRGlTM3FuUWltZzdsY3I5NEFqRWRDa2pja3FSRmhEYm85OUVxRlZCUFFHcDZzWkpSV1BUb2dEYlk?oc=5",
+  "names": [],
+  "one_line": "An Asheville driver has been charged following a fatal pedestrian collision.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:38:47+00:00",
+    "source": "Greensboro News and Record",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Greensboro News and Record"
+  ],
+  "title": "Asheville driver charged in fatal pedestrian collision",
+  "topic": "Asheville fatal pedestrian collision",
+  "us": true
+ },
  "ashland-train-car-collision": {
   "alerted": null,
   "big_sent": false,
@@ -1444,25 +1477,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T17:08:56+00:00",
+  "brk_at": "2026-12-15T19:15:00+00:00",
   "brk_score": 85,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise",
    "Asuka II Cancels Christmas Cruise After Generator Room Fire",
    "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
    "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
    "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
-   "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage"
+   "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
+   "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-15T17:08:56+00:00",
+  "last_seen": "2026-12-15T19:15:00+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17056-fire-asuka-ii-generator-room-forces-temporary-loss-propulsion",
-   "published": "2026-12-15T17:08:56+00:00",
-   "title": "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage"
+   "published": "2026-12-15T19:15:00+00:00",
+   "title": "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1471,17 +1504,17 @@
   "one_line": "The luxury cruise ship Asuka II drifted at sea following an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-15T05:35:20+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
     "published": "2026-12-15T09:40:36+00:00",
     "source": "Crew Center",
     "trade": false
    },
    {
     "published": "2026-12-15T17:08:56+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   },
+   {
+    "published": "2026-12-15T19:15:00+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
    }
@@ -4607,24 +4640,24 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-15T01:30:18+00:00",
+  "brk_at": "2026-12-15T19:15:00+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Capsized tanker arrives in Spanish port for fuel removal",
    "Stern Mast Removed from Tanker \"Med Emre\" During Stabilization Work in Cartagena",
    "An 8,267-ton tanker upside down in a Spanish port still holds about 2.1 million gallons of diesel, and salvors have to pump every drop out with the hull still capsized before tugboats and winches can try to roll it back onto its keel",
    "An 8,267-ton capsized tanker in a Spanish port is being leveled with compressed air pumped into its ballast tanks, so it can be shifted about 330 feet along the dock and drained of roughly 2 million gallons of diesel before it's rolled back onto its keel",
    "Med Emre spill slows leveling work at Cartagena port",
-   "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage"
+   "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage",
+   "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-15T01:30:18+00:00",
+  "last_seen": "2026-12-15T19:15:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcHBOYzl4TFR2bUhRb1J4RDlXekdTZWk4VThLMHdneFpZOFNDRG1BcGRfaXNxdGpvME5scDEzaC1xR3hNaGhSSmp5T3VmU0NNNGNYMGlSUnBHNGNhWDJZWjJVSkhJZXV1VWh6X1Z1a2t2TlpxTUFOUVF2VElFM1NCTWlNRmhmSFVsRDVJa1hpVVU0bGZaSVg2N3dUYXo4S0R1amlsUWwxX3hrR1lmdE1VVS1VRUdkay1LYTQ5SE5wSWtXTG45?oc=5",
-   "published": "2026-12-15T01:21:39+00:00",
-   "title": "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMjFUZDBxQUYwS3Q3eGliamtYY29zTzQ4LVZIT1M2MnJDRnBVWTdmTGlQN000MVFnSGR5YmU3S1JVQm92NXRaQXlwckRVRWZNeGVKM3lIUG9kME9TRzdVYnkyUUdIeDlQeDlFWDcxM0pldmdqRUM5U1YxZVJtRUpGOHhzTQ?oc=5",
+   "published": "2026-12-15T16:20:00+00:00",
+   "title": "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -4633,8 +4666,8 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-15T01:21:39+00:00",
-    "source": "Nature World News",
+    "published": "2026-12-15T16:20:00+00:00",
+    "source": "Autonocion.com",
     "trade": false
    }
   ],
@@ -9457,6 +9490,33 @@
   "topic": "Cruise ship passenger missing and grounding",
   "us": false
  },
+ "cruise-ship-stranded-cambodia-fuel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMC1JUFlzY2puZzlKZFhuUFlSalU3LWNJdC1XRnU3ekxNcTFpOV9KWGxDYkFlUEVUVTA0d0xFYWktTHFOYU4yUHE2Sm9SU3k0T3N5NGpUS0dFRjhJaVJTMXhVS3lvYjRiNWE3NjN5dUVGTVR6bnRXaUZvVU13eDY4WUxmdk4yS1hZZHlkNXozaw?oc=5",
+   "published": "2026-12-14T19:48:00+00:00",
+   "title": "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMC1JUFlzY2puZzlKZFhuUFlSalU3LWNJdC1XRnU3ekxNcTFpOV9KWGxDYkFlUEVUVTA0d0xFYWktTHFOYU4yUHE2Sm9SU3k0T3N5NGpUS0dFRjhJaVJTMXhVS3lvYjRiNWE3NjN5dUVGTVR6bnRXaUZvVU13eDY4WUxmdk4yS1hZZHlkNXozaw?oc=5",
+  "names": [],
+  "one_line": "A cruise ship world tour has been halted as the vessel became stranded in Cambodia due to soaring fuel prices.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price",
+  "topic": "Cruise ship stranded in Cambodia",
+  "us": false
+ },
  "cuba-lifeboat-found-artemisa": {
   "alerted": null,
   "big_sent": false,
@@ -11560,6 +11620,39 @@
   "topic": "Helicopter crash preliminary report",
   "us": true
  },
+ "europe-cocaine-tsunami-seizures": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Europe hit by cocaine 'tsunami' despite record seizures"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDBSb0QzTVlPUGNwY2NsQWFvSEJ6aW94Vk5XUnVycU5DLUJqb3NqaElJaW95bGJLcG1QU1dMMWsycmlRTDY4MXdkOGlwd1FuT3BUTHpaUHYtajl6YkhmLVBSMzdJM3VkX3ZUUXgwd2cyY3pmQl9felJiNXQ0b21LekQ3WTZWMU1lQi1YSGZiSzRSZTFRVC14cUVMSVppVWVmQi1YQTRCNNIBmAFBVV95cUxONGRod09VcldmaEZZa0Q2eTIyVlpYdnhFSFFBbUlRdW1lMGUwbjlxd21aRjY1dUFRaUdXX2gzS2Y3b1NfZjFmWE5Tb3dWUUdULTZDejNIT3lJUkFfYTI0enhDelV0WFp5ZGlVcThYQlNyN2ktb09Id1Z3OVdGaUw4UGRaYndWYnFEX19KRDhJR2tseU1qSW5jWA?oc=5",
+   "published": "2026-12-15T18:09:23+00:00",
+   "title": "Europe hit by cocaine 'tsunami' despite record seizures"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDBSb0QzTVlPUGNwY2NsQWFvSEJ6aW94Vk5XUnVycU5DLUJqb3NqaElJaW95bGJLcG1QU1dMMWsycmlRTDY4MXdkOGlwd1FuT3BUTHpaUHYtajl6YkhmLVBSMzdJM3VkX3ZUUXgwd2cyY3pmQl9felJiNXQ0b21LekQ3WTZWMU1lQi1YSGZiSzRSZTFRVC14cUVMSVppVWVmQi1YQTRCNNIBmAFBVV95cUxONGRod09VcldmaEZZa0Q2eTIyVlpYdnhFSFFBbUlRdW1lMGUwbjlxd21aRjY1dUFRaUdXX2gzS2Y3b1NfZjFmWE5Tb3dWUUdULTZDejNIT3lJUkFfYTI0enhDelV0WFp5ZGlVcThYQlNyN2ktb09Id1Z3OVdGaUw4UGRaYndWYnFEX19KRDhJR2tseU1qSW5jWA?oc=5",
+  "names": [],
+  "one_line": "Europe continues to face a massive influx of cocaine smuggling despite record seizures by authorities.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:09:23+00:00",
+    "source": "vijesti.me",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "vijesti.me"
+  ],
+  "title": "Europe hit by cocaine 'tsunami' despite record seizures",
+  "topic": "Europe cocaine smuggling increase",
+  "us": false
+ },
  "everllence-ethanol-engines-bulk-carriers": {
   "alerted": null,
   "big_sent": false,
@@ -11767,6 +11860,39 @@
   "title": "3 children killed in road accident near Fatehpur",
   "topic": "Road accident in Fatehpur",
   "us": false
+ },
+ "fauntleroy-ferry-terminal-closures": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2JGV19JQnhpRWtWSU9xTDBNMTdXMFhRMDgzM1N4S1RiRmhud0dIcS1ZYkpOUmd1OXVMYnVvcW1nVjhFN2U0TFlTRng2a2RNb202QUVaNklvZ3Q3WG0zWmlzejZoVjV3TnA1d0tONzAyb0RZd0E2NWZxSDBLZVVjVmNNT2dkWmlPNC1BNVc5YjUtWnFrRUdKYXlfMFNKTWxrcll5NE90OXIwUnZldlFjdXBmSlBxYVFfcEg3bmxvRm9zVG1BVk530gHbAUFVX3lxTFBYSXVIWmtJSk1IQl9vS1dVSWpaNkpERzh2X0l5Q1BVeXNvZGdkb2NobVMzYVdKOGtDV19FX3JoVXpyZlppakp6Z2VCNGNyX3pEWFRLRHdKdWlPMVRPS3Z2eHd1bHkzMjloMFR1YklHTDJwcmFEaXlWT3lzdkJaNnY2RUMyODFXUHd5OW90NzdsVHdRMmJSWDhiTmJJVEZMRFhnMVUtOUlJcG82VTVRUVVuZGhKb3BmNjBhaFNPd1V3X2ItV0hPeVFpTnRjZ0s2VUdtWHo4SGwxejJ1QQ?oc=5",
+   "published": "2026-12-15T17:08:16+00:00",
+   "title": "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2JGV19JQnhpRWtWSU9xTDBNMTdXMFhRMDgzM1N4S1RiRmhud0dIcS1ZYkpOUmd1OXVMYnVvcW1nVjhFN2U0TFlTRng2a2RNb202QUVaNklvZ3Q3WG0zWmlzejZoVjV3TnA1d0tONzAyb0RZd0E2NWZxSDBLZVVjVmNNT2dkWmlPNC1BNVc5YjUtWnFrRUdKYXlfMFNKTWxrcll5NE90OXIwUnZldlFjdXBmSlBxYVFfcEg3bmxvRm9zVG1BVk530gHbAUFVX3lxTFBYSXVIWmtJSk1IQl9vS1dVSWpaNkpERzh2X0l5Q1BVeXNvZGdkb2NobVMzYVdKOGtDV19FX3JoVXpyZlppakp6Z2VCNGNyX3pEWFRLRHdKdWlPMVRPS3Z2eHd1bHkzMjloMFR1YklHTDJwcmFEaXlWT3lzdkJaNnY2RUMyODFXUHd5OW90NzdsVHdRMmJSWDhiTmJJVEZMRFhnMVUtOUlJcG82VTVRUVVuZGhKb3BmNjBhaFNPd1V3X2ItV0hPeVFpTnRjZ0s2VUdtWHo4SGwxejJ1QQ?oc=5",
+  "names": [],
+  "one_line": "The Fauntleroy ferry terminal in Seattle is closing early on select dates for repairs.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:08:16+00:00",
+    "source": "KIRO 7 News Seattle",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "KIRO 7 News Seattle"
+  ],
+  "title": "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5",
+  "topic": "Fauntleroy ferry terminal repairs",
+  "us": true
  },
  "fayette-county-collision-grand-jury": {
   "alerted": null,
@@ -12101,12 +12227,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 116,
+    "hours": 117,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
-    "ratio": 70.2,
+    "ratio": 70.3,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 71358
+    "views": 71382
    }
   ]
  },
@@ -13810,6 +13936,39 @@
   "title": "General Jackson Showboat preparing for final cruise in Nashville",
   "topic": "General Jackson Showboat final cruise",
   "us": true
+ },
+ "george-chatzis-fleet-expansion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejJyeXVFM3RMRl9YMy1XQS1hZlJncHVQQ1BPTXRXOThNMGFVUFY4LVFrbUJySmFxTld0MWRHRW5sZ0NwTlVMYnVYdDFUWVlYZFQwNlV5eDVrVVpKdlRnVlVSZEc4QjdFOXh2c2NJcnVVY0pUOVNxM214S01nd0haalZxM3BqNEw3Q3VOVmlQQjVPVVBCNHc1c0ZYeDdXZGtaWVZGVXhLU1gxODR2a0ZCTHVqaGdOSzR2Zm5hRkgzRlFBbnNfakRN?oc=5",
+   "published": "2026-12-15T13:24:46+00:00",
+   "title": "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejJyeXVFM3RMRl9YMy1XQS1hZlJncHVQQ1BPTXRXOThNMGFVUFY4LVFrbUJySmFxTld0MWRHRW5sZ0NwTlVMYnVYdDFUWVlYZFQwNlV5eDVrVVpKdlRnVlVSZEc4QjdFOXh2c2NJcnVVY0pUOVNxM214S01nd0haalZxM3BqNEw3Q3VOVmlQQjVPVVBCNHc1c0ZYeDdXZGtaWVZGVXhLU1gxODR2a0ZCTHVqaGdOSzR2Zm5hRkgzRlFBbnNfakRN?oc=5",
+  "names": [],
+  "one_line": "Greek shipowner George Chatzis has surpassed the 50-ship mark following newbuild and purchase deals.",
+  "recent": [
+   {
+    "published": "2026-12-15T13:24:46+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals",
+  "topic": "Greek shipowner fleet expansion",
+  "us": false
  },
  "georgetown-lane-closures-key-bridge": {
   "alerted": null,
@@ -26125,12 +26284,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 78,
+    "hours": 79,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.2,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 29656
+    "views": 29689
    }
   ]
  },
@@ -31897,6 +32056,33 @@
   "topic": "Scenic Ikon inaugural voyages sold out",
   "us": false
  },
+ "schenectady-fatal-head-on-wreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPME54MjF5ZEFIUFlvZ0FIY2VDaV9ZZ2lDaUVSZjRuVEFfQjBhb21FNHVqOS1lc0lTZ01VQnFNVURlZ19vanVuSktIOEtiUDZKaWxPR3hTLWxmNlM4TkkyNFdVN0k1aEVQNExxOXFWR1VabEhVNmM1alVIQ3h0SW9xR3VtTk9pdklJR1dGM2w1QU81MGtCTm5rMFFTUzB3N3BEQTNQX2FRUkszYUVkWUJHbHc5ZkZtVzgxTTNDa0xTQ1dsRVJ6TDd3VmE0QnRvUkpwdDh2SA?oc=5",
+   "published": "2026-12-14T21:01:32+00:00",
+   "title": "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPME54MjF5ZEFIUFlvZ0FIY2VDaV9ZZ2lDaUVSZjRuVEFfQjBhb21FNHVqOS1lc0lTZ01VQnFNVURlZ19vanVuSktIOEtiUDZKaWxPR3hTLWxmNlM4TkkyNFdVN0k1aEVQNExxOXFWR1VabEhVNmM1alVIQ3h0SW9xR3VtTk9pdklJR1dGM2w1QU81MGtCTm5rMFFTUzB3N3BEQTNQX2FRUkszYUVkWUJHbHc5ZkZtVzgxTTNDa0xTQ1dsRVJ6TDd3VmE0QnRvUkpwdDh2SA?oc=5",
+  "names": [],
+  "one_line": "A deadly head-on vehicle crash in Schenectady has resulted in murder charges against a local man.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors",
+  "topic": "Schenectady fatal head-on crash",
+  "us": true
+ },
  "schottel-spj-s-auxiliary-thruster": {
   "alerted": null,
   "big_sent": false,
@@ -32599,6 +32785,41 @@
   "title": "5 things to know about Jaguars owner Shad Khan’s Kismet megayacht",
   "topic": "Shad Khan Kismet megayacht",
   "us": true
+ },
+ "shandong-zhihai-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/shandong-zhihai-methanol-ore-carrier",
+   "published": "2026-12-15T18:29:15+00:00",
+   "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/shandong-zhihai-methanol-ore-carrier",
+  "names": [
+   "Shandong Zhihai"
+  ],
+  "one_line": "The wind-assisted methanol dual-fuel VLOC Shandong Zhihai has been delivered early to Shandong Shipping.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:29:15+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade",
+  "topic": "Wind-assisted VLOC delivery",
+  "us": false
  },
  "shanghai-port-automated-terminal-west-i": {
   "alerted": null,
@@ -33965,6 +34186,33 @@
   ],
   "title": "Flipped delivery truck in 4 car collision closes SR 224 Thursday evening",
   "topic": "SR 224 truck collision",
+  "us": true
+ },
+ "ss-morro-castle-memorial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdTYzOUFIcDZnaldyLVhvQWZESjR1WDdncnl5VkZIZ3g3T3FCTzhVNDh5U0x0Z1dLbkNHWkRGNERJWVRScG13YnppNFVVNUxzRnlxSGRJa0JPNGZWT3VqVG83Q0RWMGNPT3J2dUZCMjJlUDZSbHJlMnVZU0h6SjFMQUdKVnZrYjlrdm90dFhIMnlNNHNzcFY3c3VJVkZLYlNhX2tRTERNMXdMdXRQdzNYRlRab3dpdktsWWstWEkwSVlwdEcwRnVmVGpGOGtvcjkwMm9vRnprVURkU1NBSmJqcllyTkVha1dtaFg5N2g3Sl9qcjhVVnNyOXd6dGpNQzJweGc?oc=5",
+   "published": "2026-12-14T21:13:14+00:00",
+   "title": "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdTYzOUFIcDZnaldyLVhvQWZESjR1WDdncnl5VkZIZ3g3T3FCTzhVNDh5U0x0Z1dLbkNHWkRGNERJWVRScG13YnppNFVVNUxzRnlxSGRJa0JPNGZWT3VqVG83Q0RWMGNPT3J2dUZCMjJlUDZSbHJlMnVZU0h6SjFMQUdKVnZrYjlrdm90dFhIMnlNNHNzcFY3c3VJVkZLYlNhX2tRTERNMXdMdXRQdzNYRlRab3dpdktsWWstWEkwSVlwdEcwRnVmVGpGOGtvcjkwMm9vRnprVURkU1NBSmJqcllyTkVha1dtaFg5N2g3Sl9qcjhVVnNyOXd6dGpNQzJweGc?oc=5",
+  "names": [],
+  "one_line": "A memorial for the SS Morro Castle disaster has been dedicated at a Neptune City cemetery 92 years later.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "TAPinto"
+  ],
+  "title": "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster",
+  "topic": "SS Morro Castle memorial dedication",
   "us": true
  },
  "ss-mount-temple-search": {
@@ -38729,12 +38977,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 115,
+    "hours": 116,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 6.8,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 96848
+    "views": 96921
    }
   ]
  },
@@ -39999,6 +40247,33 @@
   "topic": "Weekend event guide",
   "us": true
  },
+ "west-caln-child-abuse-trial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T19:15:00+00:00",
+  "headlines": [
+   "Trial underway for West Caln man in multi-generational child abuse case"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T19:15:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGR6NW50RFgxZ2NLZkV6R0k3R2tDa2ZOUmVianBvYURkcjl4UGFnVlNQV2JKRlJrUnBCb2x4SV9wM3NuTUdtdHA1MTBUY3pvcWwySGRYSGxLT2Vka2UxRmM1QTc2WmNaWW9aNHlQeFZyREozV2tnRHdMTFNBUmF0dHBkcFdISEJPbEpNVjBrNkk2Nm9vVnZfZ2dTRkt4dGJxaHhic3l6WnJWQ0R1REE?oc=5",
+   "published": "2026-12-14T20:24:59+00:00",
+   "title": "Trial underway for West Caln man in multi-generational child abuse case"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGR6NW50RFgxZ2NLZkV6R0k3R2tDa2ZOUmVianBvYURkcjl4UGFnVlNQV2JKRlJrUnBCb2x4SV9wM3NuTUdtdHA1MTBUY3pvcWwySGRYSGxLT2Vka2UxRmM1QTc2WmNaWW9aNHlQeFZyREozV2tnRHdMTFNBUmF0dHBkcFdISEJPbEpNVjBrNkk2Nm9vVnZfZ2dTRkt4dGJxaHhic3l6WnJWQ0R1REE?oc=5",
+  "names": [],
+  "one_line": "A trial is underway in West Caln for a man involved in a multi-generational child abuse case.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "Trial underway for West Caln man in multi-generational child abuse case",
+  "topic": "Child abuse trial in West Caln",
+  "us": true
+ },
  "west-knox-county-diesel-spill": {
   "alerted": null,
   "big_sent": false,
@@ -40317,40 +40592,6 @@
   "title": "Icy Roads Blamed in Pickup-Tractor Crash in Winona County",
   "topic": "Winona County vehicle crash",
   "us": true
- },
- "wirral-man-bmw-fire-court": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-08T18:40:27+00:00",
-  "headlines": [
-   "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T18:40:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNFWHA0anBKQVB5QTF2SU1kVmhIM2EyVzdXdmlSbzZ4Sk1lS3pwdGN6cEk5c2tPeDJNQXFSRkpDUWVuRFp4X1dVU0kxVDI4aDUySldvM2M4cFFhNTJkMjdCVmIwanFQLUhXQWNSaS1VeEdfZzJEbGxDR0p1R3BmYUQ4NVNtXzE4U3Zzb3BFQ3FkR2s?oc=5",
-   "published": "2026-12-08T11:06:58+00:00",
-   "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNFWHA0anBKQVB5QTF2SU1kVmhIM2EyVzdXdmlSbzZ4Sk1lS3pwdGN6cEk5c2tPeDJNQXFSRkpDUWVuRFp4X1dVU0kxVDI4aDUySldvM2M4cFFhNTJkMjdCVmIwanFQLUhXQWNSaS1VeEdfZzJEbGxDR0p1R3BmYUQ4NVNtXzE4U3Zzb3BFQ3FkR2s?oc=5",
-  "names": [],
-  "one_line": "A Wirral man accused of setting fire to a BMW has been sent to Crown Court.",
-  "recent": [
-   {
-    "published": "2026-12-08T11:06:58+00:00",
-    "source": "Wirral Globe",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Wirral Globe"
-  ],
-  "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court",
-  "topic": "Wirral man BMW fire court",
-  "us": false
  },
  "workboat-evidence-preservation": {
   "alerted": null,
@@ -40789,12 +41030,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 148,
+    "hours": 149,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 131349
+    "views": 131537
    }
   ]
  },
@@ -40820,30 +41061,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 196,
+    "hours": 197,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 154312
+    "views": 154469
    },
    {
     "channel": "Unreal Zone",
-    "hours": 124,
+    "hours": 125,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 81637
+    "views": 81918
    },
    {
     "channel": "Unreal Zone",
-    "hours": 220,
+    "hours": 221,
     "id": "rK7g2vlj6TM",
     "published": "2026-12-06T14:00:03+00:00",
-    "ratio": 1.0,
+    "ratio": 1.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 26 (Best of 2026)",
-    "views": 43077
+    "views": 43150
    }
   ]
  },
@@ -40869,12 +41110,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 52,
+    "hours": 53,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 114968
+    "views": 115727
    },
    {
     "channel": "Unreal Zone",
@@ -40912,12 +41153,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 53,
+    "hours": 54,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 3.0,
+    "ratio": 3.1,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 187999
+    "views": 193053
    }
   ]
  },
@@ -40943,12 +41184,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 127,
+    "hours": 129,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 6.7,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 76603
+    "views": 76961
    }
   ]
  },
