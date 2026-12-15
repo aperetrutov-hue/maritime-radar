@@ -2793,6 +2793,41 @@
   "topic": "Head-on truck and taxi crash",
   "us": false
  },
+ "blake-baker-lsu-ohio-state": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "REPORT: Blake Baker leaving LSU for Ohio State"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnpqb241Nk9GYnhRSHJIdWJudFZCUmk3ZlRqNlNmSWJxdl9QSE9OZWo1VjNsam8weGZ6Tm1ucjE1Ny1NVHh6bG5BQV9vTVAzVURyZ2tWTUpQakRmS1NPTGVtM2pYRkw4S0Y4aGp0cl9SVlBoMUw2X3VuMGdWQ19QNjhIWHU?oc=5",
+   "published": "2026-12-15T05:07:30+00:00",
+   "title": "REPORT: Blake Baker leaving LSU for Ohio State"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnpqb241Nk9GYnhRSHJIdWJudFZCUmk3ZlRqNlNmSWJxdl9QSE9OZWo1VjNsam8weGZ6Tm1ucjE1Ny1NVHh6bG5BQV9vTVAzVURyZ2tWTUpQakRmS1NPTGVtM2pYRkw4S0Y4aGp0cl9SVlBoMUw2X3VuMGdWQ19QNjhIWHU?oc=5",
+  "names": [
+   "Blake Baker"
+  ],
+  "one_line": "Blake Baker leaves LSU for Ohio State.",
+  "recent": [
+   {
+    "published": "2026-12-15T05:07:30+00:00",
+    "source": "WGNO",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WGNO"
+  ],
+  "title": "REPORT: Blake Baker leaving LSU for Ohio State",
+  "topic": "College football coaching move",
+  "us": true
+ },
  "bloemfontein-truck-collision": {
   "alerted": null,
   "big_sent": false,
@@ -5287,19 +5322,19 @@
   "eff": 45,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
-   "Carnival Festivale Floats Out Without Its Whale Tail Funnel",
    "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
    "Carnival Festivale floats out at Meyer Werft and names senior officers",
    "Carnival Marks Float Out of New Ship Carnival Festivale",
    "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
-   "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany"
+   "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
+   "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T13:06:47+00:00",
+  "last_seen": "2026-12-15T16:51:29+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
-   "published": "2026-12-15T12:53:39+00:00",
-   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1cwR1dMUXkwRVNPeVRtRzV2TWxZSkRnMWFUYjcyeEJOSjFtTVFHNm1KT09ReFZmeFNlOEZnaU55dUV2XzJKS2Y2Q202WXdqZHIySjRsQktqZURWS0NSdUJnUG5TdjYwOEhEYnA0UEdYUWN2TEIzMWE5RHdiUUJ1ZjJNTzZJT194Tk5KUlFNVDBlbHB4WEVBYnNJYWp3RVZhdjVWUVAyVnZscGM?oc=5",
+   "published": "2026-12-15T13:59:32+00:00",
+   "title": "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut"
   },
   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
   "names": [
@@ -5317,6 +5352,11 @@
     "published": "2026-12-15T12:53:39+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T13:59:32+00:00",
+    "source": "Open Jaw",
+    "trade": false
    }
   ],
   "score": 55,
@@ -5326,7 +5366,8 @@
    "Data Portuaria",
    "Cruiseline.com",
    "Baird Maritime",
-   "Marine Insight"
+   "Marine Insight",
+   "Open Jaw"
   ],
   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
   "topic": "Carnival Festivale shipyard float out",
@@ -7224,14 +7265,15 @@
    "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
    "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal",
    "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy",
-   "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew"
+   "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
+   "Sunken coal-laden vessel near Sundarbans yet to be salvaged"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T13:26:17+00:00",
+  "last_seen": "2026-12-15T16:51:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
-   "published": "2026-12-15T13:08:11+00:00",
-   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnBCdjBrQXRVSmhRYmtwcTRhUVo3X2hTQXBEZ2RnYVpiaDBQR3VOdks0eHpBX2NfeFpYX1ByZmxaSURFZUZORGlaOHZqdDVVajJ6SFB2a0w5SFR3NEV3N1dtTnljR0xRdHlGU2dwa0hLTTB3dlJTdnNMV2VkdFZwTVUwVWNVVjdXc2tqdzV1UWV0M3R5RzFKSmhLS3dRVWNmal9UM2JyLU0?oc=5",
+   "published": "2026-12-15T16:17:06+00:00",
+   "title": "Sunken coal-laden vessel near Sundarbans yet to be salvaged"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
   "names": [],
@@ -7251,6 +7293,11 @@
     "published": "2026-12-15T13:08:11+00:00",
     "source": "Nature World News",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T16:17:06+00:00",
+    "source": "United News of Bangladesh",
+    "trade": false
    }
   ],
   "score": 50,
@@ -7258,7 +7305,8 @@
    "The Climate Watch",
    "Hindusthan Samachar English",
    "Dhaka Tribune",
-   "Nature World News"
+   "Nature World News",
+   "United News of Bangladesh"
   ],
   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
   "topic": "Coal cargo ship sinks",
@@ -17166,6 +17214,41 @@
   "topic": "Mafia banana export drug ring",
   "us": false
  },
+ "james-cameron-disney-rumors": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "James Cameron Slams Claim He Has \"Bad Blood\" With Disney After Signing Deal With Another Studio"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeWx4cm9uczVmXzRGSk1YQzlSWU1BZ21DVktMN2h6NmFRYU1JS3UzLWkyME5Rb0xUYmJVQ19ibVpJVElSZUNQem00ZUtRSVVydEhpYzI1UndTSFpGd3VFQ3huV05OWl83WkNDNkdKNWs0bmJ6ZzBSWlZHbTdxbFN0dFc0VlYxRk5DTkVXUURfazJaUm5iNlp1dklsNGcyaHlaQklhN25R?oc=5",
+   "published": "2026-12-15T12:28:00+00:00",
+   "title": "James Cameron Slams Claim He Has \"Bad Blood\" With Disney After Signing Deal With Another Studio"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeWx4cm9uczVmXzRGSk1YQzlSWU1BZ21DVktMN2h6NmFRYU1JS3UzLWkyME5Rb0xUYmJVQ19ibVpJVElSZUNQem00ZUtRSVVydEhpYzI1UndTSFpGd3VFQ3huV05OWl83WkNDNkdKNWs0bmJ6ZzBSWlZHbTdxbFN0dFc0VlYxRk5DTkVXUURfazJaUm5iNlp1dklsNGcyaHlaQklhN25R?oc=5",
+  "names": [
+   "James Cameron"
+  ],
+  "one_line": "James Cameron dismisses claims of bad blood with Disney following a new studio deal.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:28:00+00:00",
+    "source": "E! News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "E! News"
+  ],
+  "title": "James Cameron Slams Claim He Has \"Bad Blood\" With Disney After Signing Deal With Another Studio",
+  "topic": "James Cameron studio deal",
+  "us": true
+ },
  "james-cameron-skydance": {
   "alerted": null,
   "big_sent": false,
@@ -17417,7 +17500,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T16:42:06+00:00",
+  "brk_at": "2026-12-15T16:51:29+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
@@ -17426,10 +17509,11 @@
    "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
    "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
    "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
-   "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured"
+   "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
+   "The tails of 2 planes collide at JFK Airport leaving 3 people hurt"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:42:06+00:00",
+  "last_seen": "2026-12-15T16:51:29+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHI3VE1hZGlVVjVNZnZ3SVlqZEtQWEU2aTlfT19xZ1RwUnh3d0ZSbEdPRzJld3RBX0xOWHBlRlVtTm9NWEdUei05YUpUcTd1YW5mT3BfNHZkbDRVMzRsTUZ3bWlickdTYWN4R19ZUEVTM19WXzZkcG1pRGpqc2tEZTVNa2lHLWUtQ3JJQkhkOE1yRnNFTkN3bERmZnJHXy1DbGdYbzZDeDhnQjlvUTlERVQ1MXNKM1RBdzJ6ckpGRGVJMTBsbTJsZHVTR1NIV0Zia3ViS3Z5blpwRWRqQzB3SDNPSlRETy02d0xZ?oc=5",
    "published": "2026-12-15T15:17:54+00:00",
@@ -17463,12 +17547,18 @@
     "published": "2026-12-15T15:17:54+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T13:19:00+00:00",
+    "source": "BlueRidgeNow.com",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "vijesti.me"
+   "vijesti.me",
+   "BlueRidgeNow.com"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -20935,6 +21025,39 @@
   "title": "Deadly four-vehicle crash reported on I-75 in Marietta",
   "topic": "Marietta I-75 car crash",
   "us": true
+ },
+ "marina-grounds-negros-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "Marina grounds Negros boat, warns Cokaliong"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWJPNWxJQk1HTUxVRVpSandxeHJwbWFiZC1nQzRfUHVKU29RbVhVQlVTVGZzVlQzOUViTkl3bUVCODQ5SEVCWUJVd2RSRFhwNVUzZzZuWWdDREJ1XzVvQ3NUd0MtbXByNDMxM25tR3B3YWRfSjNjcW1CR25yV3RUeXlCN0I0WUhMWTBaTlZWbk1acWN0dXVObEUyRGpPemdvLUVUNHJtZy0zYkHSAbABQVVfeXFMTkx1akJyMUxBZnRCRFV3aHlWSzlJYnFfb1BMa2ktdksyZ1AtZmJ6V0I4U3hfTm9oODQ4UEJtVzMzQjNIN1NRVnB4Rlc4X0x1V2VRMWNfWmstRFBRMXZ3dEdkeWhZTTZWLTVhM3MxM05NNllOMFh5MG05aGZ0TnJDMV8xY2pkaG4zNFZ1Q3VUMnMwUWNTSkVoaVk4aGw4VEFXX3VXaG8xa2xQVkgxUXdVMWI?oc=5",
+   "published": "2026-12-15T16:07:00+00:00",
+   "title": "Marina grounds Negros boat, warns Cokaliong"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWJPNWxJQk1HTUxVRVpSandxeHJwbWFiZC1nQzRfUHVKU29RbVhVQlVTVGZzVlQzOUViTkl3bUVCODQ5SEVCWUJVd2RSRFhwNVUzZzZuWWdDREJ1XzVvQ3NUd0MtbXByNDMxM25tR3B3YWRfSjNjcW1CR25yV3RUeXlCN0I0WUhMWTBaTlZWbk1acWN0dXVObEUyRGpPemdvLUVUNHJtZy0zYkHSAbABQVVfeXFMTkx1akJyMUxBZnRCRFV3aHlWSzlJYnFfb1BMa2ktdksyZ1AtZmJ6V0I4U3hfTm9oODQ4UEJtVzMzQjNIN1NRVnB4Rlc4X0x1V2VRMWNfWmstRFBRMXZ3dEdkeWhZTTZWLTVhM3MxM05NNllOMFh5MG05aGZ0TnJDMV8xY2pkaG4zNFZ1Q3VUMnMwUWNTSkVoaVk4aGw4VEFXX3VXaG8xa2xQVkgxUXdVMWI?oc=5",
+  "names": [],
+  "one_line": "Marina grounds Negros boat and issues warnings to Cokaliong.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:07:00+00:00",
+    "source": "The Manila Times",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Manila Times"
+  ],
+  "title": "Marina grounds Negros boat, warns Cokaliong",
+  "topic": "Marina grounds boat",
+  "us": false
  },
  "marina-summons-cokaliong-ship-mishaps": {
   "alerted": null,
@@ -25170,6 +25293,39 @@
   "topic": "Norwegian yacht tragedy diver death",
   "us": false
  },
+ "nsib-accident-reports-tanker-explosion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXduQkpQVi1oMWFvSHgxYzM0aThPeDNMRnB0LU9BQTJfbDMtMlJGaHJOY2pQdVZScVJLMGdmaE01T29heEc0amdSMjFwUDFUTl9Oa3VYVG5yWG10V2FpeU45dFpEQUFrdWJ1V0c1MDY4cVpJaEV1TTRGUTlrWjdTN2twRHl6RTFoaGxzclk5Q1E?oc=5",
+   "published": "2026-12-15T15:53:11+00:00",
+   "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXduQkpQVi1oMWFvSHgxYzM0aThPeDNMRnB0LU9BQTJfbDMtMlJGaHJOY2pQdVZScVJLMGdmaE01T29heEc0amdSMjFwUDFUTl9Oa3VYVG5yWG10V2FpeU45dFpEQUFrdWJ1V0c1MDY4cVpJaEV1TTRGUTlrWjdTN2twRHl6RTFoaGxzclk5Q1E?oc=5",
+  "names": [],
+  "one_line": "Tanker explosions and boat mishaps top the latest NSIB accident reports.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:53:11+00:00",
+    "source": "LEADERSHIP Newspapers",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "LEADERSHIP Newspapers"
+  ],
+  "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
+  "topic": "NSIB accident reports review",
+  "us": false
+ },
  "ntsb-bird-strike-standards-helicopter": {
   "alerted": null,
   "big_sent": false,
@@ -28516,24 +28672,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T15:31:57+00:00",
+  "brk_at": "2026-12-15T16:51:29+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T07:28:13+00:00",
   "headlines": [
-   "Coast Guard, partner agencies establish Unified Command, respond to hazardous substance re",
    "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
    "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
    "Hazardous container removed from Maersk ship in LA port",
    "LAFD and US Coast Guard Respond to Chemical Release on Container Ship in Port",
-   "LAFD, Coast Guard Respond to Chemical Release on Container Ship"
+   "LAFD, Coast Guard Respond to Chemical Release on Container Ship",
+   "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-15T16:51:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUtBUGVRSjltY2ZMLUV2TmRFeEtIdFJjaGJKSTJuOFBvTktFMXluQlBFVkI0dC1ONHliRHpBNnpKMkcyQlZxemZsZThYa3hpekFHM3B3TXMtU0xCRHhuN3hRa3Q2QlpkSjUyaW1LVmRVWnNEUlVXN1RKb00wWlBRbFVTVkNCNllUSDBOTlJoOVJ4dmVwTTFfQzhiQ3hYdUUzZWNmUFp4VU94blc4QnFJY1JfSFFjVlI5ZkJVUHBSUzRiYk1BZlV6OWJR?oc=5",
-   "published": "2026-12-15T14:26:00+00:00",
-   "title": "LAFD, Coast Guard Respond to Chemical Release on Container Ship"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0VVTmo2VW5VbzVPX2N6Q0pFSFdjTE53WnRJVGw3TFVtUzVTVHpRSlpaSHpNck52Y25CRU5SdWtVOENXOTIzeVM4RnlFeHFDTEVVTVhWOU03QnZuc0QwZlNpVGpaZVdzQ3JrVHJ3LW84UHh4WWJHTFR4b05lWmdJVW1lNk4xamctNzRfb2FNUnQwcmVxbTRjNVc3Uzk3TXF1RzduOUoyNFJEMzBHZUtoeVVR?oc=5",
+   "published": "2026-12-15T15:44:26+00:00",
+   "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
@@ -28568,6 +28724,11 @@
     "published": "2026-12-15T14:26:00+00:00",
     "source": "MyNewsLA.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T15:44:26+00:00",
+    "source": "gCaptain",
+    "trade": false
    }
   ],
   "score": 65,
@@ -28575,7 +28736,8 @@
    "United States Coast Guard News (.mil)",
    "CBS News",
    "Seatrade Maritime News",
-   "MyNewsLA.com"
+   "MyNewsLA.com",
+   "gCaptain"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
@@ -30756,6 +30918,41 @@
   "topic": "Italy-Libya logistics partnership",
   "us": false
  },
+ "sams-point-road-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T16:51:29+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "1 dead after 3-vehicle collision on Sam’s Point Road in Beaufort County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeld5LW9sZkhVNGdyZzVTUExwSjBIbzlhVWdVczFfWDhzMzE4Wm5ydzB3bTljYk95d1ZKNzJIY0pTOEFrcGU1UjJjN2xpMTRnWURiUVJXZG00SmNaUEFNNm8tNkU1a0tsaXVBT00yTWVZVUV3SlpFekFRZ1dfR0NLTloyejlCTGFQRmVhbXEyLVZKeEczaEc0c1RtMHNQYUhfV0lfNkEyMFpHaGgwSGVTdzBETWhocTA?oc=5",
+   "published": "2026-12-15T14:42:06+00:00",
+   "title": "1 dead after 3-vehicle collision on Sam’s Point Road in Beaufort County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeld5LW9sZkhVNGdyZzVTUExwSjBIbzlhVWdVczFfWDhzMzE4Wm5ydzB3bTljYk95d1ZKNzJIY0pTOEFrcGU1UjJjN2xpMTRnWURiUVJXZG00SmNaUEFNNm8tNkU1a0tsaXVBT00yTWVZVUV3SlpFekFRZ1dfR0NLTloyejlCTGFQRmVhbXEyLVZKeEczaEc0c1RtMHNQYUhfV0lfNkEyMFpHaGgwSGVTdzBETWhocTA?oc=5",
+  "names": [],
+  "one_line": "One person died following a three-vehicle collision on Sam’s Point Road in Beaufort County.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:42:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "1 dead after 3-vehicle collision on Sam’s Point Road in Beaufort County",
+  "topic": "Vehicle collision on Sam's Point Road",
+  "us": true
+ },
  "samudrayaan-first-crewed-dive": {
   "alerted": null,
   "big_sent": false,
@@ -31443,6 +31640,35 @@
   ],
   "title": "Scenic Eclipse’s Next Sailing to be Impacted by Technical Issues",
   "topic": "Scenic Eclipse technical issues",
+  "us": false
+ },
+ "scenic-ikon-inaugural-voyages-sold-out": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "Scenic Ikon’s two inaugural voyages are already sold out, 16 months before her maiden journey in 2028"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVZObDJTREt6VElSQlBHd0l0UFB2N3dBY3hhbXJuUklKZG5ZaU1pRXhUZkN4MFdwemtPZUwtN3hiZmNrMWloaWtpWFk2cEFGNFdJb0RNNldVc2M3NDBzaTlZUmNqWEN4d1E5LXJ1azI0dHg4QlZtV3VQNzNGNjhJRFhjOUhiOGdNb0pHc3dpRGdUbkZnbndieFduOXRiMV9qcDY5aF9pSTExVnVUOTlmbXZMU2VXelFYak1BSFUwUXJBWmxrSEdieExpZTBybkd4dWc?oc=5",
+   "published": "2026-12-15T04:28:17+00:00",
+   "title": "Scenic Ikon’s two inaugural voyages are already sold out, 16 months before her maiden journey in 2028"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVZObDJTREt6VElSQlBHd0l0UFB2N3dBY3hhbXJuUklKZG5ZaU1pRXhUZkN4MFdwemtPZUwtN3hiZmNrMWloaWtpWFk2cEFGNFdJb0RNNldVc2M3NDBzaTlZUmNqWEN4d1E5LXJ1azI0dHg4QlZtV3VQNzNGNjhJRFhjOUhiOGdNb0pHc3dpRGdUbkZnbndieFduOXRiMV9qcDY5aF9pSTExVnVUOTlmbXZMU2VXelFYak1BSFUwUXJBWmxrSEdieExpZTBybkd4dWc?oc=5",
+  "names": [
+   "Scenic Ikon"
+  ],
+  "one_line": "Scenic Ikon's inaugural voyages sell out 16 months before her 2028 maiden journey.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Cruise Passenger"
+  ],
+  "title": "Scenic Ikon’s two inaugural voyages are already sold out, 16 months before her maiden journey in 2028",
+  "topic": "Scenic Ikon inaugural voyages sold out",
   "us": false
  },
  "schottel-spj-s-auxiliary-thruster": {
@@ -38460,6 +38686,35 @@
   ],
   "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
   "topic": "USS Zumwalt Eastern Pacific transit",
+  "us": true
+ },
+ "uss-zumwalt-eastern-pacific-panama-canal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T16:51:29+00:00",
+  "headlines": [
+   "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T16:51:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
+   "published": "2026-12-14T21:56:00+00:00",
+   "title": "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
+  "names": [
+   "USS Zumwalt"
+  ],
+  "one_line": "USS Zumwalt arrives in the Eastern Pacific following a Panama Canal transit.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "USNI News"
+  ],
+  "title": "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+  "topic": "USS Zumwalt Panama Canal transit",
   "us": true
  },
  "uss-zumwalt-hypersonic-upgrade": {

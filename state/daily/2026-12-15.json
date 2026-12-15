@@ -1,5 +1,5 @@
 {
- "ai_calls": 296,
+ "ai_calls": 304,
  "alerts": [],
  "blocked": [
   {
@@ -214,13 +214,23 @@
   },
   {
    "conf": 90,
-   "reason": "Attack or hostile approach by an unknown craft off Yemen, directly connected to ongoing Red Sea conflict dynamics.",
-   "title": "Approach by unknown craft off Yemen sends bulk carrier crew into shelter"
+   "reason": "Pirate or militant attack in Gulf of Aden / Yemen conflict zone",
+   "title": "Pirate attack in Gulf of Aden forces bulker crew retreat to citadel"
   },
   {
-   "conf": 75,
-   "reason": "Discussion of geopolitical war deadlock in Iran impacting crude tanker rates and shipping markets.",
+   "conf": 85,
+   "reason": "Impact of Iran war deadlock on global tanker shipping rates",
    "title": "Iran war deadlock to keep crude tanker rates high in 2027, Mitsui OSK chief says"
+  },
+  {
+   "conf": 90,
+   "reason": "Suspected militant attack or approach near Yemen conflict zone",
+   "title": "Bulk carrier crew retreats to citadel following suspicious approach off Yemen"
+  },
+  {
+   "conf": 90,
+   "reason": "Suspected militant attack or approach near Yemen conflict zone",
+   "title": "Approach by unknown craft off Yemen sends bulk carrier crew into shelter"
   }
  ],
  "items": [
@@ -1934,9 +1944,86 @@
   },
   {
    "breaking": true,
-   "score": 55,
+   "score": 40,
    "story": "jfk-plane-collision",
    "title": "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Sunken coal-laden vessel near Sundarbans yet to be salvaged",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "blake-baker-lsu-ohio-state",
+   "title": "REPORT: Blake Baker leaving LSU for Ohio State",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "marina-grounds-negros-boat",
+   "title": "Marina grounds Negros boat, warns Cokaliong",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sams-point-road-crash",
+   "title": "1 dead after 3-vehicle collision on Sam’s Point Road in Beaufort County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "nsib-accident-reports-tanker-explosion",
+   "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "james-cameron-disney-rumors",
+   "title": "James Cameron Slams Claim He Has \"Bad Blood\" With Disney After Signing Deal With Another Studio",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "jfk-plane-collision",
+   "title": "The tails of 2 planes collide at JFK Airport leaving 3 people hurt",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "scenic-ikon-inaugural-voyages-sold-out",
+   "title": "Scenic Ikon’s two inaugural voyages are already sold out, 16 months before her maiden journey in 2028",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-zumwalt-eastern-pacific-panama-canal",
+   "title": "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
    "us": true
   }
  ],
