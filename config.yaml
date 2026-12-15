@@ -153,6 +153,8 @@ world:
   junk_outlets: [Nacionale, Demokratis.co.id, Limapagi]   # content farms (2026-12-14: they inflated a minor O'Hare incident)
   drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
+  fast_niches: [FLIGHT, BOAT, ENG]   # our channels' searches run every 30 min, not every 90 (2026-12-15: speed)
+  tg_max_age_h: 12       # a first alert only within 12 h of the latest development; late = not sent (2026-12-15)
   max_clusters: 80       # biggest groups sent to the AI per run (two AI calls)
   top_feeds:
     "Google top": https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en

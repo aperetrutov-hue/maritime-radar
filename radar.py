@@ -731,7 +731,9 @@ def world_fetch(all_q=False):
     parts = W.get("search_parts", 3)  # each run asks one part of the searches: every search every parts x 30 min
     half = load("world_half.json", {}).get("n", 0) % parts
     srcs = [(None, name, url) for name, url in (W.get("top_feeds") or {}).items()]  # the best signal first
-    srcs += [(niche.removeprefix("R_"), None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq) if all_q or n % parts == half]
+    fast = set(W.get("fast_niches") or [])  # our channels' searches run every run; the rest a part per run (2026-12-15)
+    srcs += [(niche.removeprefix("R_"), None, gn_url(q, "1d")) for n, (niche, q) in enumerate(allq)
+             if all_q or niche.removeprefix("R_") in fast or n % parts == half]
     by_id, g_blocked, slowed = {}, False, False
     for niche, name, url in srcs:
         if g_blocked and "news.google" in url: continue
@@ -1111,12 +1113,19 @@ def run_world(send=True, force=False):
         import traceback; traceback.print_exc(); print("followups failed:", repr(ex))
     # Telegram: only the very top, each event once; one UPDATE later if a big new wave comes (operator 2026-12-14)
     sent_today = day.setdefault("world_sent", [])
+    # the cap counts only alerts that pass today's Telegram filter (old all-niche sends must not block our niches)
+    n_sent = lambda: sum(1 for k_ in sent_today if k_ not in stories or tg_niche_ok(stories[k_].get("niche"), stories[k_].get("size", 0)))
     recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
     ready = []
     for key, s in stories.items():
         if not eligible(s) or key in sent_keys and not s.get("sent"): continue
         if not tg_niche_ok(s.get("niche"), s.get("size", 0)): continue  # Telegram: our channels' niches only (2026-12-15)
-        if NOW - parse(s.get("last_dev") or s["first"]) > timedelta(hours=36): continue  # too old to be news
+        age = NOW - parse(s.get("last_dev") or s["first"])
+        if age > timedelta(hours=36): continue  # too old to be news
+        # a first alert is only worth it while we can still be first (2026-12-15: alerts came 9-34 h late because
+        # events held by the daily cap were all sent at midnight). Never held for later: late = not sent.
+        if not s.get("sent") and age > timedelta(hours=W.get("tg_max_age_h", 12)): continue
+        if not s.get("sent") and s.get("cap_skipped"): continue
         if s.get("sent"):  # an update only for a big new wave on a sent story, once
             if s.get("update_sent") or s.get("pot", 0) < 80 or not s.get("last_dev") \
                     or parse(s["last_dev"]) <= parse(s["sent"]) + timedelta(hours=12): continue
@@ -1132,9 +1141,11 @@ def run_world(send=True, force=False):
     ready.sort(key=lambda x: -x[1]["pot"])
     for key, s in ready:
         cap = W.get("daily_max_huge", 18) if s["pot"] >= 88 else W.get("daily_max", 14)
-        if len(sent_today) >= cap: continue
+        if n_sent() >= cap:
+            if not upd: s["cap_skipped"] = iso(NOW)  # over today's cap: dropped, never sent stale tomorrow
+            print("world: over daily cap, not sent:", key); continue
         upd = bool(s.get("sent"))
-        text = world_text(s, len(sent_today) + 1, update=upd)
+        text = world_text(s, n_sent() + 1, update=upd)
         if not send:
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
