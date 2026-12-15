@@ -1519,25 +1519,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T15:41:41+00:00",
+  "brk_at": "2026-12-15T17:08:56+00:00",
   "brk_score": 85,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
    "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise",
    "Asuka II Cancels Christmas Cruise After Generator Room Fire",
    "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
    "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
-   "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage"
+   "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
+   "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-15T15:41:41+00:00",
+  "last_seen": "2026-12-15T17:08:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbTQ4VFNWMGZEcGRDS0dDZW9LT3o4bUZXMUZSM1dXZ2trRmZia3AzZ3Y4dzgwV3B3MC1HQWFFb0xQb2hpSm44MnFpSmxvVkZJUGVWWDd5N1hUREtsNV9uUFQyMnhRS2NTVHRydC1VWmlBWFlrYlU4ZzFEeS1ZQ3FMSjRQa3NKNUZT?oc=5",
-   "published": "2026-12-15T09:40:36+00:00",
-   "title": "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage"
+   "link": "https://www.cruisemapper.com/news/17056-fire-asuka-ii-generator-room-forces-temporary-loss-propulsion",
+   "published": "2026-12-15T17:08:56+00:00",
+   "title": "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1554,6 +1554,11 @@
     "published": "2026-12-15T09:40:36+00:00",
     "source": "Crew Center",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T17:08:56+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
   "score": 85,
@@ -1563,7 +1568,8 @@
    "Cruise Addicts",
    "News On Japan",
    "Data Portuaria",
-   "Crew Center"
+   "Crew Center",
+   "CruiseMapper cruise news"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
@@ -5322,19 +5328,19 @@
   "eff": 45,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
-   "Carnival Marks Festivale’s Float Out and Names Senior Leadership Team",
    "Carnival Festivale floats out at Meyer Werft and names senior officers",
    "Carnival Marks Float Out of New Ship Carnival Festivale",
    "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
    "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
-   "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut"
+   "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut",
+   "Carnival Festivale completes float-out at Meyer Werft and announces senior officers"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T16:51:29+00:00",
+  "last_seen": "2026-12-15T17:08:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1cwR1dMUXkwRVNPeVRtRzV2TWxZSkRnMWFUYjcyeEJOSjFtTVFHNm1KT09ReFZmeFNlOEZnaU55dUV2XzJKS2Y2Q202WXdqZHIySjRsQktqZURWS0NSdUJnUG5TdjYwOEhEYnA0UEdYUWN2TEIzMWE5RHdiUUJ1ZjJNTzZJT194Tk5KUlFNVDBlbHB4WEVBYnNJYWp3RVZhdjVWUVAyVnZscGM?oc=5",
-   "published": "2026-12-15T13:59:32+00:00",
-   "title": "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut"
+   "link": "https://www.cruisemapper.com/news/17057-carnival-festivale-completes-float-out",
+   "published": "2026-12-15T17:08:56+00:00",
+   "title": "Carnival Festivale completes float-out at Meyer Werft and announces senior officers"
   },
   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
   "names": [
@@ -5357,6 +5363,11 @@
     "published": "2026-12-15T13:59:32+00:00",
     "source": "Open Jaw",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T17:08:56+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
   "score": 55,
@@ -5367,7 +5378,8 @@
    "Cruiseline.com",
    "Baird Maritime",
    "Marine Insight",
-   "Open Jaw"
+   "Open Jaw",
+   "CruiseMapper cruise news"
   ],
   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
   "topic": "Carnival Festivale shipyard float out",
@@ -7043,6 +7055,39 @@
   "title": "Two cranes and more than 20 straps: See how a sunken yacht was pulled out of Čiovo (PHOTO)",
   "topic": "Sunken yacht salvage in Ciovo",
   "us": false
+ },
+ "circassian-dedication-ceremony": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "Photos: Circassian Dedication Ceremony at Tiana Life Saving Station"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnhDNmw3V0lDcFFoMldyblVJU2M5NF9hRDNZZFZ1SGFHakRRZXozUzVMQmZodGxBbG15UjVkSDA3NVRnYjVOdFZBMzk3U0RPRElfUU1IOUJlYnloVVVzemNJX29MY05vS3h1cVNaclBFOFdFUDM3ak9vVGRwS1c5akR0THFOQ1VxZkVTTlExMzEyNjY3MkhZZlpBYw?oc=5",
+   "published": "2026-12-15T16:35:00+00:00",
+   "title": "Photos: Circassian Dedication Ceremony at Tiana Life Saving Station"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnhDNmw3V0lDcFFoMldyblVJU2M5NF9hRDNZZFZ1SGFHakRRZXozUzVMQmZodGxBbG15UjVkSDA3NVRnYjVOdFZBMzk3U0RPRElfUU1IOUJlYnloVVVzemNJX29MY05vS3h1cVNaclBFOFdFUDM3ak9vVGRwS1c5akR0THFOQ1VxZkVTTlExMzEyNjY3MkhZZlpBYw?oc=5",
+  "names": [],
+  "one_line": "Photos from the Circassian Dedication Ceremony at the Tiana Life Saving Station.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:35:00+00:00",
+    "source": "27east",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "27east"
+  ],
+  "title": "Photos: Circassian Dedication Ceremony at Tiana Life Saving Station",
+  "topic": "Circassian dedication ceremony",
+  "us": true
  },
  "circassian-shipwreck-150-years": {
   "alerted": null,
@@ -16656,6 +16701,39 @@
   "topic": "IMO Bravery Awards ceremony",
   "us": false
  },
+ "incat-crowther-ferry-great-barrier-reef": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/incat-crowther-tourism-ferry-enters-545096",
+   "published": "2026-12-15T16:42:46+00:00",
+   "title": "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park"
+  },
+  "link": "https://www.marinelink.com/news/incat-crowther-tourism-ferry-enters-545096",
+  "names": [],
+  "one_line": "A new tourist transfer ferry enters service in the Great Barrier Reef Marine Park.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:42:46+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park",
+  "topic": "New tourist ferry service",
+  "us": false
+ },
  "india-coastal-police-upgrade": {
   "alerted": null,
   "big_sent": false,
@@ -21130,6 +21208,41 @@
   "topic": "Marina response to sunken boat",
   "us": false
  },
+ "maritime-ferry-weather-cancellations": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:08:56+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "Wet, windy weather cancels Maritime ferry crossings, causes power outages"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGFSRnFFQTdRS1Y2NGNLcTVxQWtBV1QyTTA5b05DZWFyU1U5RlZsS3M4QnhpWkJidVZMYTBHc3NMaXFqUTUxQW9EcEdfY2VpWWtKcnBZd2oxQmIwMlZOUllrZ0JqRWE1ZkZlTE14X2NSWnBhT3dXcWs0MjBKb0d2ZF9nSnBaRHBTSEhsN0VZTUFUS1l3cGc?oc=5",
+   "published": "2026-12-15T15:49:24+00:00",
+   "title": "Wet, windy weather cancels Maritime ferry crossings, causes power outages"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGFSRnFFQTdRS1Y2NGNLcTVxQWtBV1QyTTA5b05DZWFyU1U5RlZsS3M4QnhpWkJidVZMYTBHc3NMaXFqUTUxQW9EcEdfY2VpWWtKcnBZd2oxQmIwMlZOUllrZ0JqRWE1ZkZlTE14X2NSWnBhT3dXcWs0MjBKb0d2ZF9nSnBaRHBTSEhsN0VZTUFUS1l3cGc?oc=5",
+  "names": [],
+  "one_line": "Wet and windy weather cancels Maritime ferry crossings and causes power outages.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:49:24+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Wet, windy weather cancels Maritime ferry crossings, causes power outages",
+  "topic": "Maritime ferry weather cancellations",
+  "us": false
+ },
  "maritime-salvage-doctrine-growth": {
   "alerted": null,
   "big_sent": false,
@@ -22150,6 +22263,41 @@
   "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
   "topic": "Mickle Trafford pedestrian collision appeal",
   "us": false
+ },
+ "midwest-south-snowstorm-accidents": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:08:56+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "Midwest, South snowstorm causes accidents on slick roads"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNby1oUHZ3bDhCS0tYeVZBb2o0d1VRdmZpY0VSQkRHRGRGRUhDY1NDMDQwV0hJbHNkSlpXd2l3djgwSkkyLXlERXVJZGlPX0Z6S2ZTdEZmNnpPMWEwbm9ZQ0VuQ0dHRVFmNXFDdkNxdjl3QjM4WTQ4TlRCTEZtZ2JTeTVVMmhTMFVRYTlGdUVzQQ?oc=5",
+   "published": "2026-12-15T12:47:07+00:00",
+   "title": "Midwest, South snowstorm causes accidents on slick roads"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNby1oUHZ3bDhCS0tYeVZBb2o0d1VRdmZpY0VSQkRHRGRGRUhDY1NDMDQwV0hJbHNkSlpXd2l3djgwSkkyLXlERXVJZGlPX0Z6S2ZTdEZmNnpPMWEwbm9ZQ0VuQ0dHRVFmNXFDdkNxdjl3QjM4WTQ4TlRCTEZtZ2JTeTVVMmhTMFVRYTlGdUVzQQ?oc=5",
+  "names": [],
+  "one_line": "A snowstorm in the Midwest and South causes multiple accidents on slick roads.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:47:07+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Midwest, South snowstorm causes accidents on slick roads",
+  "topic": "Midwest and South snowstorm accidents",
+  "us": true
  },
  "millionaire-hot-seat": {
   "alerted": null,
@@ -28458,6 +28606,43 @@
   "topic": "Plane crash wreckage found off Spain",
   "us": false
  },
+ "po-aurora-technical-delay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:08:56+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "P&O Aurora Delays Return to Southampton Due to Technical Issue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/po-aurora-delays-return-to-southampton-due-to-technical-issue/",
+   "published": "2026-12-15T17:04:13+00:00",
+   "title": "P&O Aurora Delays Return to Southampton Due to Technical Issue"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/po-aurora-delays-return-to-southampton-due-to-technical-issue/",
+  "names": [
+   "Aurora"
+  ],
+  "one_line": "P&O Cruises' Aurora delays its return to Southampton by 24 hours due to a technical issue in Rotterdam.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:04:13+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "P&O Aurora Delays Return to Southampton Due to Technical Issue",
+  "topic": "P&O Aurora technical delay",
+  "us": false
+ },
  "po-aurora-technical-delay-rotterdam": {
   "alerted": null,
   "big_sent": false,
@@ -28493,6 +28678,41 @@
   "title": "P&O Cruises Aurora Returning to Southampton a Day Late After Technical Issue",
   "topic": "PO Cruises Aurora technical delay",
   "us": true
+ },
+ "po-cruise-ship-technical-fault": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:08:56+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-15T17:08:56+00:00",
+  "headlines": [
+   "Passengers stranded overnight as P&O cruise ship suffers technical fault"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:08:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjOEtOanVWdF9UVW1KZXFPLUkybFUyQUVZLTRORkNBZjdnY3hqOFJIck9DeExzc0oxR2tkUVpvcEdEZ041THpVdDR6czRTV3MzZEhRYTFCdk9NMXlrTjZVUHVtRWpWZjZXMVBSWHBHOEFXaklENEdrb2tLcmU4UGM?oc=5",
+   "published": "2026-12-15T14:57:21+00:00",
+   "title": "Passengers stranded overnight as P&O cruise ship suffers technical fault"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjOEtOanVWdF9UVW1KZXFPLUkybFUyQUVZLTRORkNBZjdnY3hqOFJIck9DeExzc0oxR2tkUVpvcEdEZ041THpVdDR6czRTV3MzZEhRYTFCdk9NMXlrTjZVUHVtRWpWZjZXMVBSWHBHOEFXaklENEdrb2tLcmU4UGM?oc=5",
+  "names": [],
+  "one_line": "Passengers are stranded overnight as a P&O cruise ship suffers a technical fault.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:57:21+00:00",
+    "source": "Yahoo News UK",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Yahoo News UK"
+  ],
+  "title": "Passengers stranded overnight as P&O cruise ship suffers technical fault",
+  "topic": "P&O cruise ship technical fault",
+  "us": false
  },
  "poinsettia-plant-secrets": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 313,
+ "ai_calls": 315,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,21 @@
    "conf": 90,
    "reason": "Suspected militant attack or approach near Yemen conflict zone",
    "title": "Approach by unknown craft off Yemen sends bulk carrier crew into shelter"
+  },
+  {
+   "conf": 90,
+   "reason": "Shadow fleet tankers concealing movements and evading war-linked sanctions",
+   "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations"
+  },
+  {
+   "conf": 95,
+   "reason": "Vessel boarded off Yemen in connection with regional armed conflict and Houthi threat",
+   "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel"
+  },
+  {
+   "conf": 95,
+   "reason": "Vessel boarded off Yemen in connection with regional conflict",
+   "title": "Four unauthorised people illegally board bulk carrier off Yemen"
   }
  ],
  "items": [
@@ -2025,6 +2040,62 @@
    "story": "port-of-la-hazardous-substance-response",
    "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "maritime-ferry-weather-cancellations",
+   "title": "Wet, windy weather cancels Maritime ferry crossings, causes power outages",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "po-cruise-ship-technical-fault",
+   "title": "Passengers stranded overnight as P&O cruise ship suffers technical fault",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "midwest-south-snowstorm-accidents",
+   "title": "Midwest, South snowstorm causes accidents on slick roads",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "circassian-dedication-ceremony",
+   "title": "Photos: Circassian Dedication Ceremony at Tiana Life Saving Station",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "po-aurora-technical-delay",
+   "title": "P&O Aurora Delays Return to Southampton Due to Technical Issue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "incat-crowther-ferry-great-barrier-reef",
+   "title": "Incat Crowther Tourism Ferry Enters Service in Great Barrier Reef Marine Park",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Festivale completes float-out at Meyer Werft and announces senior officers",
+   "us": false
   }
  ],
  "morning_sent": true,
