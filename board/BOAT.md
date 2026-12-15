@@ -1,10 +1,10 @@
-# News board — Tue 15 Dec 05:26 Vilnius
+# News board — Tue 15 Dec 05:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **57** 🎥 **Bangkok Iconsiam ferry crash** — At least 24 people, including 5 Singaporeans, were injured when a passenger ferry crashed directly into the ICONSIAM pier in Bangkok.
-  - Angle: 24 Injured Including Singaporeans After Ferry Crashes Into Bangkok Pier · Show: ferry crashing into pier · Next: Investigation report
+- **57** 🎥 **Bangkok Iconsiam ferry crash** — Twenty-four people were injured, including five Singaporeans, after a ferry crashed into the ICONSIAM pier in Bangkok.
+  - Angle: Ferry Crashes Into Pier at Bangkok Mall, Leaving 24 Injured Including Tourists · Show: damaged ferry pier · Next: safety inspection report
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFB1b00za2NSVjJKN2NnX3pvWnNlZ3VLcm9rcVdWTGdILUE2aUd3YWxjbWJPMTg2ekZfMlBIUVNCOEJPdXVUWnZtaWZsRkRiMGFtd3hMWkVaOW81Z1ZpVGJHZ1VaQUlpUk4zNTd5Qmc0eXhmNE03?oc=5)
 - **41** 📹 **Thiruvananthapuram wedding boat accident** — The body of a wedding photographer who went missing when a boat capsized during a photoshoot in Kerala was recovered 13km off the coast.
   - Angle: Missing Wedding Photographer Found Dead After Boat Capsizes in Kerala · Show: recovery boat on water · Next: Local authorities safety report on wedding shoots

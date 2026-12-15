@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 58,
  "alerts": [],
  "blocked": [
   {
@@ -568,6 +568,27 @@
    "story": "mv-collaroy-final-voyage",
    "title": "The MV Collaroy’s final voyage",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nevada-fatal-crash-lghs-alumni",
+   "title": "Victims identified in deadly US-50 crash near Fallon that killed six",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "fayette-county-collision-grand-jury",
+   "title": "Fayette County grand jury to consider case of Oak Hill man charged in collision that killed sister",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "boise-greenbelt-tree-injury",
+   "title": "Woman injured after tree falls along Boise Greenbelt",
+   "us": true
   }
  ],
  "morning_sent": false,
