@@ -937,6 +937,39 @@
   "topic": "Dual wind propulsion bulk carrier",
   "us": false
  },
+ "antarctic-icebreaker-nuyina-milestone": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "Serco Marks Five Years of Antarctic Ops, Newbuild Milestone"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/serco-marks-five-years-antarctic-ops-545072",
+   "published": "2026-12-15T11:57:43+00:00",
+   "title": "Serco Marks Five Years of Antarctic Ops, Newbuild Milestone"
+  },
+  "link": "https://www.marinelink.com/news/serco-marks-five-years-antarctic-ops-545072",
+  "names": [],
+  "one_line": "Australia's Antarctic icebreaker RSV Nuyina marked five years and 30 voyages of polar operations.",
+  "recent": [
+   {
+    "published": "2026-12-15T11:57:43+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Serco Marks Five Years of Antarctic Ops, Newbuild Milestone",
+  "topic": "Antarctic icebreaker operational milestone",
+  "us": false
+ },
  "antigua-welcomes-msc-world-europa": {
   "alerted": null,
   "big_sent": false,
@@ -1383,7 +1416,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T01:20:37+00:00",
+  "brk_at": "2026-12-15T12:18:22+00:00",
   "brk_score": 85,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "eff": 85,
@@ -1392,14 +1425,15 @@
    "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
    "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise",
    "Asuka II Cancels Christmas Cruise After Generator Room Fire",
-   "Luxury Cruise Ship Asuka II Drifts at Sea After Fire"
+   "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
+   "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-15T01:20:37+00:00",
+  "last_seen": "2026-12-15T12:18:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
-   "published": "2026-12-15T01:12:17+00:00",
-   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWZmbDF6c181UjM5Z0FqdWhBak1LUW9Ja0Z2U2phUkxwbUl3cVlTZ0VnTlpHY0lOVzZWMmw0aUFaVEpZOWpoRGN3RC1wTUQza1o0M3FKLTJWRXVmQ09LVUpST0l0RXU1VmlzMmQ4MkNJUURoTVd5a1lnOERkMHYtRmcwZDBaUjdSX1JRWEE5Z3dKLXV1QUVjaVRrOTlFN3oycWlTTVRfaEZMVjJK?oc=5",
+   "published": "2026-12-15T05:35:20+00:00",
+   "title": "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1408,18 +1442,13 @@
   "one_line": "The luxury cruise ship Asuka II drifted at sea following an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-14T13:46:38+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T14:51:36+00:00",
-    "source": "deeparrival.com",
+    "published": "2026-12-15T01:12:17+00:00",
+    "source": "News On Japan",
     "trade": false
    },
    {
-    "published": "2026-12-15T01:12:17+00:00",
-    "source": "News On Japan",
+    "published": "2026-12-15T05:35:20+00:00",
+    "source": "Data Portuaria",
     "trade": false
    }
   ],
@@ -1428,7 +1457,8 @@
    "Marine Insight",
    "deeparrival.com",
    "Cruise Addicts",
-   "News On Japan"
+   "News On Japan",
+   "Data Portuaria"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
@@ -4841,42 +4871,6 @@
   "topic": "Cargo ship fire at Unye Port",
   "us": false
  },
- "cargo-ship-grounded-sa-huynh": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T11:49:36+00:00",
-  "brk_score": 50,
-  "eff": -13,
-  "first_seen": "2026-12-08T11:49:36+00:00",
-  "headlines": [
-   "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1lGODdJUEZtWEx1R0VWaUlrbENReWhQQ2NlbFh6Z1RtbFdKVTcwLTRWOUhmNDNFTDN1dkNxUWdaZ0hJajZ3WlZrN0pGMDJ6ZGVQQ1NkNlFsVG9wcEtIMzlxLVRjM1NaOENEUlRjdEtXMjg1Sjg1ZC0xY0l1LWd6YU1fX2FFWlo4aXJ6a09XN0NWaHBpYXc?oc=5",
-   "published": "2026-12-08T10:04:24+00:00",
-   "title": "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil."
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1lGODdJUEZtWEx1R0VWaUlrbENReWhQQ2NlbFh6Z1RtbFdKVTcwLTRWOUhmNDNFTDN1dkNxUWdaZ0hJajZ3WlZrN0pGMDJ6ZGVQQ1NkNlFsVG9wcEtIMzlxLVRjM1NaOENEUlRjdEtXMjg1Sjg1ZC0xY0l1LWd6YU1fX2FFWlo4aXJ6a09XN0NWaHBpYXc?oc=5",
-  "names": [],
-  "one_line": "Emergency teams work urgently to pump out thousands of liters of oil from a cargo ship grounded off Sa Huynh.",
-  "recent": [
-   {
-    "published": "2026-12-08T10:04:24+00:00",
-    "source": "Vietnam.vn",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "title": "Cargo ship grounded in Sa Huynh: Urgent efforts underway to pump out thousands of liters of oil.",
-  "topic": "Cargo ship grounded in Sa Huynh",
-  "us": false
- },
  "cargo-ship-grounded-turkey-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -6009,6 +6003,41 @@
   "title": "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel",
   "topic": "New restaurant opens in Carmel",
   "us": true
+ },
+ "cheetah-marine-ceases-trading": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T12:18:22+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "British boatbuilder Cheetah Marine ceases trading with 25 jobs lost"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://marineindustrynews.co.uk/cheetah-marine-faces-liquidation-as-25-jobs-are-lost/",
+   "published": "2026-12-15T10:00:00+00:00",
+   "title": "British boatbuilder Cheetah Marine ceases trading with 25 jobs lost"
+  },
+  "link": "https://marineindustrynews.co.uk/cheetah-marine-faces-liquidation-as-25-jobs-are-lost/",
+  "names": [],
+  "one_line": "British boatbuilder Cheetah Marine International ceased trading, resulting in 25 job losses.",
+  "recent": [
+   {
+    "published": "2026-12-15T10:00:00+00:00",
+    "source": "Marine Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Industry News"
+  ],
+  "title": "British boatbuilder Cheetah Marine ceases trading with 25 jobs lost",
+  "topic": "British boatbuilder Cheetah Marine closes",
+  "us": false
  },
  "chelsea-boston-ferry-study": {
   "alerted": null,
@@ -8866,6 +8895,41 @@
   "topic": "Ancient shipwreck artifacts off Croatia",
   "us": false
  },
+ "cruise-balcony-fall-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T12:18:22+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "He and a 14-year-old fell from the balcony 💔"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGdPSnpIS2pzY0tTZjAxOEwydmVGSEdnUXREVkdDLW0zWVB5QW9WWElmaWg4UmVmZlVCQmhqc051ZHZ6RERZSzNoTXNUdGV2SDFkdF9tQ0R6S3RraC10V0FFNE9QaEV1RUtTTE80U3gtdUNabjRJN3lPMG5VZG45OVdVdFFOTXNiTnYxSHh4VXdVV0JQWU94ZXdnN0lpU2loc2xfUEs0T0xSUHBKWXVNdy00b3k?oc=5",
+   "published": "2026-12-15T10:50:43+00:00",
+   "title": "He and a 14-year-old fell from the balcony 💔"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGdPSnpIS2pzY0tTZjAxOEwydmVGSEdnUXREVkdDLW0zWVB5QW9WWElmaWg4UmVmZlVCQmhqc051ZHZ6RERZSzNoTXNUdGV2SDFkdF9tQ0R6S3RraC10V0FFNE9QaEV1RUtTTE80U3gtdUNabjRJN3lPMG5VZG45OVdVdFFOTXNiTnYxSHh4VXdVV0JQWU94ZXdnN0lpU2loc2xfUEs0T0xSUHBKWXVNdy00b3k?oc=5",
+  "names": [],
+  "one_line": "A man and a 14-year-old fell from a cruise ship balcony in an incident.",
+  "recent": [
+   {
+    "published": "2026-12-15T10:50:43+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "He and a 14-year-old fell from the balcony 💔",
+  "topic": "Cruise ship balcony fall",
+  "us": false
+ },
  "cruise-excursion-river-tubing-death": {
   "alerted": null,
   "big_sent": false,
@@ -9185,44 +9249,6 @@
   ],
   "title": "Family Reports Illness and Rough Seas on Hawaii Cruise",
   "topic": "Cruise rough seas LA to Hawaii",
-  "us": true
- },
- "cruise-sailings-announcements-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-08T11:05:02+00:00",
-  "headlines": [
-   "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details",
-   "Italian cruise liner MS AIDAstella arrives in Maldives with 2,810 passengers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5WU09lTWhodFpIWUhESmlrQlBBYzlIb3NMQURoRGRjVFVvazRkdG5zMVo5bFp4eEhLd3FXcHB3dVFBVHM?oc=5",
-   "published": "2026-12-08T10:00:59+00:00",
-   "title": "Italian cruise liner MS AIDAstella arrives in Maldives with 2,810 passengers"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHVWeUM0QVVuRFpVVkYyNmFWTTJHSE1DQW1GQjVsM1RsdWhrRVIxQ19yTXlQSHc0S3VWaFBtNC1yYVlfd3g2TkZBRTNxV2VZSjdSd3RCSk05eXhKcWtURVVLRHF4Rk9CLWZremI4SWFXSS1HTG91VjRuQURqS1pKeVhVQndSd2FfcFEzODNsal8zLUtsYUpXSy0yeEluLWw1Um5r?oc=5",
-  "names": [
-   "AIDAstella"
-  ],
-  "one_line": "New cruise sailings have been announced for multiple ships for the 2027 season.",
-  "recent": [
-   {
-    "published": "2026-12-08T10:00:59+00:00",
-    "source": "SunOnline International",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Yahoo",
-   "SunOnline International"
-  ],
-  "title": "Celebrity Cruise Sailings Announced for Multiple Disney Ships in 2027. See Dates and Booking Details",
-  "topic": "Cruise sailings announcements 2027",
   "us": true
  },
  "cruise-ship-cdc-inspection-failure": {
@@ -10903,15 +10929,15 @@
   "eff": 10,
   "first_seen": "2026-12-14T15:40:03+00:00",
   "headlines": [
-   "The ‘magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
    "‘Magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
    "Eamonn Holmes hailed as 'boy from Titanic town who became titan of broadcasting'",
    "Eamonn Holmes’ ‘immense joy’ over his children and grandchildren revealed in emotional funeral homily",
    "Eamonn Holmes’ final journey through his beloved Belfast as ‘titan of broadcasting’ is laid to rest",
-   "Veteran broadcaster Eamonn Holmes has been remembered as “the boy from Titanic town who became a titan of broadcasting”, during his funeral mass in Belfast. #eamonnholmes #uknews"
+   "Veteran broadcaster Eamonn Holmes has been remembered as “the boy from Titanic town who became a titan of broadcasting”, during his funeral mass in Belfast. #eamonnholmes #uknews",
+   "Eamonn Holmes was ‘boy from Titanic town who became titan of broadcasting’ | ITV News"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T02:08:56+00:00",
+  "last_seen": "2026-12-15T12:18:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDFhRERhQ3Ixc1JWY3dtR3dGYTJneWRoNGNfclYtWVJCSjg0bFZVaTVvTTlfM1Nqb0VWYWhsOW83Q05tTjNaaTd6RFliQi1hOWhKQ3R2SkZtTldfN2c3cEpZUS1DdHlOVEpFRjYxY2FxRGlIczZCQjVOVG4zVTZfck9ndGZnTjl4bVBodkszUlg1bi1yd0lXWWVoVG1FV21S?oc=5",
    "published": "2026-12-14T20:01:00+00:00",
@@ -10922,39 +10948,14 @@
    "Eamonn Holmes"
   ],
   "one_line": "Belfast says a final farewell to broadcaster Eamonn Holmes.",
-  "recent": [
-   {
-    "published": "2026-12-14T15:26:19+00:00",
-    "source": "Belfast Telegraph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T15:26:19+00:00",
-    "source": "Belfast Telegraph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T20:01:00+00:00",
-    "source": "London Evening Standard",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T15:26:19+00:00",
-    "source": "Belfast Telegraph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T16:47:30+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 10,
   "sources": [
    "Belfast Telegraph",
    "Irish Mirror",
    "London Evening Standard",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "ITVX"
   ],
   "title": "‘Magic ingredient’ that made ‘boy from Titanic town’ a ‘titan of broadcasting’: Belfast says final farewell to favourite son Eamonn Holmes",
   "topic": "Eamonn Holmes funeral",
@@ -13674,34 +13675,6 @@
   "topic": "Seaplane emergency landing in Gilbert",
   "us": true
  },
- "gilded-age-tv-hint": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-08T11:49:36+00:00",
-  "headlines": [
-   "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQazZuYjk4NUV3MUxGbUpIUGU4UWRlWXk3VU5YNnFaYXpBOGpCeVEzV0NrVTlQdDRuV2hkeXVqTWlhX05EM2d6QzNqcFFNb0VOSE04THEyLU5YMWNreTRjRnJSbEJ6eU9aV2hxUjlaT19wcVI4NGsxbGtUSGtKY2YzbmdoVjNaRElPUklpTzRBaHVxankwN3NkR0MzcnVGclpINlo4Q0NqUFZGVUVYM2hBdXpzeHY4N2xyZURtSDBPRllNWnRoakpDeDE3TG5aZHNkc2luNW9iLTFJTWttLVR0emItYw?oc=5",
-   "published": "2026-12-07T22:32:35+00:00",
-   "title": "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQazZuYjk4NUV3MUxGbUpIUGU4UWRlWXk3VU5YNnFaYXpBOGpCeVEzV0NrVTlQdDRuV2hkeXVqTWlhX05EM2d6QzNqcFFNb0VOSE04THEyLU5YMWNreTRjRnJSbEJ6eU9aV2hxUjlaT19wcVI4NGsxbGtUSGtKY2YzbmdoVjNaRElPUklpTzRBaHVxankwN3NkR0MzcnVGclpINlo4Q0NqUFZGVUVYM2hBdXpzeHY4N2xyZURtSDBPRllNWnRoakpDeDE3TG5aZHNkc2luNW9iLTFJTWttLVR0emItYw?oc=5",
-  "names": [],
-  "one_line": "Actress Carrie Coon drops hints about character storylines in the television series 'The Gilded Age'.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Carrie Coon Drops a Hint About Bertha’s Reaction to Marian’s Pregnancy in ‘The Gilded Age’",
-  "topic": "The Gilded Age television show hint",
-  "us": true
- },
  "giles-county-house-fire": {
   "alerted": null,
   "big_sent": false,
@@ -14210,49 +14183,6 @@
   ],
   "title": "Three firms to collaborate on submarine work in Greece",
   "topic": "Greek shipyard submarine collaboration",
-  "us": false
- },
- "greenvenergy-superyacht-battery-safety": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-08T09:37:50+00:00",
-  "headlines": [
-   "GreenVenergy presenta un self safety case certificato per le batterie dei toys",
-   "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX1pEWllrV1Iwa0gwQ3ZJNExkNWwxZEpwRzMtN0FSeFIwMmM5NjNjSlhYM0JJczI4a2VKZHg0R0l6X1RNbndSVHpmSnBEakpTTWZDSG1zUE5lWmRtcWljMFIwVW5Lb0otWFJDS2o3YmdNZGs5NE1wQVkycmg?oc=5",
-   "published": "2026-12-08T10:30:00+00:00",
-   "title": "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX1pEWllrV1Iwa0gwQ3ZJNExkNWwxZEpwRzMtN0FSeFIwMmM5NjNjSlhYM0JJczI4a2VKZHg0R0l6X1RNbndSVHpmSnBEakpTTWZDSG1zUE5lWmRtcWljMFIwVW5Lb0otWFJDS2o3YmdNZGs5NE1wQVkycmg?oc=5",
-  "names": [
-   "Zembra"
-  ],
-  "one_line": "Delta Marine has delivered its newest 46-meter superyacht named Zembra.",
-  "recent": [
-   {
-    "published": "2026-12-08T00:53:53+00:00",
-    "source": "SuperYacht24",
-    "trade": false
-   },
-   {
-    "published": "2026-12-08T10:30:00+00:00",
-    "source": "SuperYacht Times",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "SuperYacht24",
-   "SuperYacht Times"
-  ],
-  "title": "Delta Marine delivers ‘most technically ambitious’ 46m yacht Zembra",
-  "topic": "Superyacht toy battery safety",
   "us": false
  },
  "greenwell-springs-road-crash": {
@@ -17049,19 +16979,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T10:35:08+00:00",
+  "brk_at": "2026-12-15T12:18:22+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
    "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
-   "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured"
+   "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured",
+   "3 Injured as Passenger Jets Collide on JFK Airport Tarmac"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T10:35:08+00:00",
+  "last_seen": "2026-12-15T12:18:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazlhMWFIVlNFcmtuV0hEbG5rSGFJZ0RYWTJZZWRCU0I3dV9lZE55aHlldWpWTzZDZ3RsbDlBUTU0Yy0xejJzT0NXTExPNkRQbjh5VGtUUGZHVW5menpUcVdnMjhQRS1ENU5QaFR3S0pPRzI5OWhLSmRuODQ5MEIweGRGZFMtbjZFUk9zbk5UQXRVUlFPZnNVd3d2Y1VoV2Nuek0wOF8wSVAxMTdLUkZDbmJCbGhIMWpwWGxwcHBVWWswRXh6NlHSAcYBQVVfeXFMUGs5YTFhSFZTRXJrbldIRGxua0hhSWdEWFkyWWVkQlNCN3VfZWROeWh5ZXVqVk82Q2d0bGw5QVE1NGMtMXoyc09DV0xMTzZEUG44eVRrVFBmR1VuZnp6VHFXZzI4UEUtRDVOUGhUd0tKT0cyOTloS0pkbjg0OTBCMHhkRmRTLW42RVJPc25OVEF0VVJRT2ZzVXd3dmNVaFdjbnpNMDhfMElQMTE3S1JGQ25iQmxoSDFqcFhscHBwVVlrMEV4ejZR?oc=5",
-   "published": "2026-12-15T08:58:54+00:00",
-   "title": "Two planes collide on the runway at John F. Kennedy Airport in New York, three people injured"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnpXaEFncEJ3cF9zenlYcWtKelVSM2RFM25mVDM3bGV4WVpnS3M4Vk9ickF5Y3lXMVhQTTlna2ptOXo3dUlYZjlDWExHZ2dnMEFVemx4bldLMXVmRHhwR0xNMXRnaE1TQ2xtczd1QVFFblhCU19xSjlVVVBXR1pyQzNZcXJyQ1h3VHF6bUpYMzdubnlsU3g0MWNzMV9hdE44ZTJYSU0wTm50VjBiWjMxZW5wbw?oc=5",
+   "published": "2026-12-15T11:19:46+00:00",
+   "title": "3 Injured as Passenger Jets Collide on JFK Airport Tarmac"
   },
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazlhMWFIVlNFcmtuV0hEbG5rSGFJZ0RYWTJZZWRCU0I3dV9lZE55aHlldWpWTzZDZ3RsbDlBUTU0Yy0xejJzT0NXTExPNkRQbjh5VGtUUGZHVW5menpUcVdnMjhQRS1ENU5QaFR3S0pPRzI5OWhLSmRuODQ5MEIweGRGZFMtbjZFUk9zbk5UQXRVUlFPZnNVd3d2Y1VoV2Nuek0wOF8wSVAxMTdLUkZDbmJCbGhIMWpwWGxwcHBVWWswRXh6NlHSAcYBQVVfeXFMUGs5YTFhSFZTRXJrbldIRGxua0hhSWdEWFkyWWVkQlNCN3VfZWROeWh5ZXVqVk82Q2d0bGw5QVE1NGMtMXoyc09DV0xMTzZEUG44eVRrVFBmR1VuZnp6VHFXZzI4UEUtRDVOUGhUd0tKT0cyOTloS0pkbjg0OTBCMHhkRmRTLW42RVJPc25OVEF0VVJRT2ZzVXd3dmNVaFdjbnpNMDhfMElQMTE3S1JGQ25iQmxoSDFqcFhscHBwVVlrMEV4ejZR?oc=5",
   "names": [],
@@ -17075,6 +17006,11 @@
    {
     "published": "2026-12-15T08:58:54+00:00",
     "source": "vijesti.me",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T11:19:46+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -26736,40 +26672,6 @@
   "topic": "Motorbanca sinks off Palawan",
   "us": false
  },
- "palm-desert-fire-station": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-08T11:49:36+00:00",
-  "headlines": [
-   "Palm Desert opens new fire station"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T11:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEdIa0NRS1g3dlZzaGFFWDVIRXh2Smt4RXF1YUVyYnkyNG9LYmE4UzFpZ2RQQTVQUUFxVW90T1V0eFlsUVI4Zmk2U3BMSEFFQ3g3LWJvRmVBYXVybVdYSkh0dEpBclAxSHVaTXljQXJLc0NSVVQyMVlsUS1kYU5LSUktSV9KUFo5TEtDWGs2LV9sdGt2SEQzZ0V1bTB0b3FuNkVIcw?oc=5",
-   "published": "2026-12-08T05:16:55+00:00",
-   "title": "Palm Desert opens new fire station"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEdIa0NRS1g3dlZzaGFFWDVIRXh2Smt4RXF1YUVyYnkyNG9LYmE4UzFpZ2RQQTVQUUFxVW90T1V0eFlsUVI4Zmk2U3BMSEFFQ3g3LWJvRmVBYXVybVdYSkh0dEpBclAxSHVaTXljQXJLc0NSVVQyMVlsUS1kYU5LSUktSV9KUFo5TEtDWGs2LV9sdGt2SEQzZ0V1bTB0b3FuNkVIcw?oc=5",
-  "names": [],
-  "one_line": "The city of Palm Desert officially opens a brand new municipal fire station.",
-  "recent": [
-   {
-    "published": "2026-12-08T05:16:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Palm Desert opens new fire station",
-  "topic": "Palm Desert new fire station",
-  "us": true
- },
  "palm-harbor-tanker-crash": {
   "alerted": null,
   "big_sent": false,
@@ -30259,6 +30161,39 @@
   "topic": "Saints coach defends quarterback workout",
   "us": true
  },
+ "salama-blackspot-kenya-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "“Hii ndio inaleta ajali”:Kenyan driver shares real-time clip of Salama blackspot"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTlsU2RYb1VlTTZsYWs5bWhfNE5nZlpZcWtOMnhhQmJiaE0tN3JTUGNNbUxpaVFCVlg5ZWdRdnkxUFlFSHlZMnkydnI5MHI1ZVZrcWxDT3BxOU9sa2JLanZ1NXhRUk9BUWhLeHNzczBGQVM1TGhjb3JFdm9ucWx0VlZITWZ3ZzdobVdDRXlJREk4ajdhRGNRaEtrNThFbTI2UGhiQzgwckNBRzYybzY1M3Z3?oc=5",
+   "published": "2026-12-15T12:11:21+00:00",
+   "title": "“Hii ndio inaleta ajali”:Kenyan driver shares real-time clip of Salama blackspot"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTlsU2RYb1VlTTZsYWs5bWhfNE5nZlpZcWtOMnhhQmJiaE0tN3JTUGNNbUxpaVFCVlg5ZWdRdnkxUFlFSHlZMnkydnI5MHI1ZVZrcWxDT3BxOU9sa2JLanZ1NXhRUk9BUWhLeHNzczBGQVM1TGhjb3JFdm9ucWx0VlZITWZ3ZzdobVdDRXlJREk4ajdhRGNRaEtrNThFbTI2UGhiQzgwckNBRzYybzY1M3Z3?oc=5",
+  "names": [],
+  "one_line": "A Kenyan driver shared real-time footage of a dangerous road accident blackspot.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:11:21+00:00",
+    "source": "Tuko News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Tuko News"
+  ],
+  "title": "“Hii ndio inaleta ajali”:Kenyan driver shares real-time clip of Salama blackspot",
+  "topic": "Kenyan road crash blackspot",
+  "us": false
+ },
  "samawat-ht-italy-libya-logistics": {
   "alerted": null,
   "big_sent": false,
@@ -30533,6 +30468,39 @@
   "title": "Coast Guard rescues man in freezing water near San Francisco",
   "topic": "Coast Guard water rescue",
   "us": true
+ },
+ "sandbanks-chain-ferry-delay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "Sandbanks Chain Ferry return delayed again after critical repairs found"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGg5VDhObUdpaUg3RGFPVjBieEtxeV90LUM4dURROFBwQnlvU3NuX0dmeHVCSmdxMzBIQzJ6dkZwYmY2TFZJZFdtUXFxN3REM19QV0hNb3NKdWdBZi1uaTE5b2lzVnRzb0IyMEpzOEU5WGVYOGd1VjBJRW1HOVB0RTZIZUtCSmt6c2VhZV9EWFF6S2FxU0xqT19XY3NmVWs?oc=5",
+   "published": "2026-12-15T11:39:59+00:00",
+   "title": "Sandbanks Chain Ferry return delayed again after critical repairs found"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGg5VDhObUdpaUg3RGFPVjBieEtxeV90LUM4dURROFBwQnlvU3NuX0dmeHVCSmdxMzBIQzJ6dkZwYmY2TFZJZFdtUXFxN3REM19QV0hNb3NKdWdBZi1uaTE5b2lzVnRzb0IyMEpzOEU5WGVYOGd1VjBJRW1HOVB0RTZIZUtCSmt6c2VhZV9EWFF6S2FxU0xqT19XY3NmVWs?oc=5",
+  "names": [],
+  "one_line": "The return of the Sandbanks Chain Ferry has been delayed again due to the discovery of critical repairs needed.",
+  "recent": [
+   {
+    "published": "2026-12-15T11:39:59+00:00",
+    "source": "Bournemouth Echo",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Bournemouth Echo"
+  ],
+  "title": "Sandbanks Chain Ferry return delayed again after critical repairs found",
+  "topic": "Sandbanks Chain Ferry delay",
+  "us": false
  },
  "santa-monica-10-freeway-crash": {
   "alerted": null,
@@ -31305,6 +31273,41 @@
   "title": "6-Month-Old Rescued From Burning Car Crushed Between Two Semis",
   "topic": "Infant rescued from crushed car",
   "us": true
+ },
+ "senegal-migrant-boat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T12:18:22+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-15T12:18:22+00:00",
+  "headlines": [
+   "Senegal rescues 510 migrants from three boats intercepted off its coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T12:18:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFEwQmJ4SEE3ZWc4MVRYcGJLb1FBVkdmcFpmRXJDUFZrVWpYa3lyNjJKOUtFOFE4Ry1KbmMzaXRMMG5TY3dtNmxkWjRXX2JTMDNmNGJya1dVdl8xMGJEdkIyeUNIek5feHdOWXVZbWRHRzUtRk4tYjNNdEhLWkIzMkZBN1NpTW04YnFMTGh1eWZrbUZHdlAtRWRNT3dwMzEyUDNvUnhtVFZUanZ1MFBzTlFXVkbSAboBQVVfeXFMT2dROTVOT1FCZkV2SVVEV2ROY0xuNG55dVJINTl1YjcyZEZpeHVYTjUtNVhMSzZDMXZtSERmSklPRm81SF9mc0ExRzM1N280bF9ZeEY3ZWFkcU9LUGlacW5XUC0xUURFNFJub3pVcVc3U215a0NuLWl3aHl6dnZTN0k1OE9qM2prY05td3JpTUVsTTRiMTRDcHZLZFU4b1FVTEVfS2RqdGVRRTdyS3I5NXBiQVg2YU5kS3Rn?oc=5",
+   "published": "2026-12-15T11:54:30+00:00",
+   "title": "Senegal rescues 510 migrants from three boats intercepted off its coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFEwQmJ4SEE3ZWc4MVRYcGJLb1FBVkdmcFpmRXJDUFZrVWpYa3lyNjJKOUtFOFE4Ry1KbmMzaXRMMG5TY3dtNmxkWjRXX2JTMDNmNGJya1dVdl8xMGJEdkIyeUNIek5feHdOWXVZbWRHRzUtRk4tYjNNdEhLWkIzMkZBN1NpTW04YnFMTGh1eWZrbUZHdlAtRWRNT3dwMzEyUDNvUnhtVFZUanZ1MFBzTlFXVkbSAboBQVVfeXFMT2dROTVOT1FCZkV2SVVEV2ROY0xuNG55dVJINTl1YjcyZEZpeHVYTjUtNVhMSzZDMXZtSERmSklPRm81SF9mc0ExRzM1N280bF9ZeEY3ZWFkcU9LUGlacW5XUC0xUURFNFJub3pVcVc3U215a0NuLWl3aHl6dnZTN0k1OE9qM2prY05td3JpTUVsTTRiMTRDcHZLZFU4b1FVTEVfS2RqdGVRRTdyS3I5NXBiQVg2YU5kS3Rn?oc=5",
+  "names": [],
+  "one_line": "Senegalese authorities rescued 510 migrants from three boats intercepted off the coast.",
+  "recent": [
+   {
+    "published": "2026-12-15T11:54:30+00:00",
+    "source": "Demócrata",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Demócrata"
+  ],
+  "title": "Senegal rescues 510 migrants from three boats intercepted off its coast",
+  "topic": "Senegal migrant boat rescue",
+  "us": false
  },
  "senegal-navy-migrant-rescue-dakar": {
   "alerted": null,
@@ -35065,19 +35068,19 @@
   "eff": 45,
   "first_seen": "2026-12-14T08:04:53+00:00",
   "headlines": [
-   "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
    "New Biltmore Titanic exhibit tells human stories behind the artifacts",
    "Inside the uncrating of original Titanic artifacts at Biltmore",
    "Artifacts uncrated at new Biltmore exhibit, 'Titanic: A Human Story'",
    "Watch Titanic original artifacts unveiled for new Biltmore Estate exhibit",
-   "New exhibit showing artifacts from the Titanic opens soon at Biltmore"
+   "New exhibit showing artifacts from the Titanic opens soon at Biltmore",
+   "Harpyie’s Nach uns die Sintflut puts the Titanic’s last band at its heart"
   ],
   "hot": null,
-  "last_seen": "2026-12-14T23:34:13+00:00",
+  "last_seen": "2026-12-15T12:18:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUFBQYk9rb3RtU1FBeHl1bURpVzFua2hKOC1BRGhFejZaek9EU1JvaWVfSVdlQW9YSWNObXNndngzY2pKOXJWMjBHQ3JnaWJBbUtyVmdfNERzeHl1dHVmcjZsNHoxSHE4UFlEUEdxNVJxanhCd0VoQi1KZnZ1NGVFc2lsQ1Y2TGszSmxNU1hLalp1ZGFZck92aTgzVE5NbEhzMV95WTY5Z3o5RjgwZlo4LUNRd0l1NHJwSnV6STVsT1U2dFd2dDFQbkFVdDFlVjNKdk5UbG1B?oc=5",
-   "published": "2026-12-14T22:40:14+00:00",
-   "title": "Watch Titanic original artifacts unveiled for new Biltmore Estate exhibit"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92YTkxVGtaS3RTVVpJRlg1dmdJRTN1ZEpRNWtndTZYR0ZNanJiVkQxVEV3UnMwNHF0akdlOHNQaDJ2VTZjTHJVOUVuMjVyWVhuMTZPRURqc01jVldLR2RfaW1JcnBvdHh0b3g1QllHemJtSWc?oc=5",
+   "published": "2026-12-15T12:00:00+00:00",
+   "title": "Harpyie’s Nach uns die Sintflut puts the Titanic’s last band at its heart"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWJtcTBlUlFXNVZnYjBTNlVHd25GaUZIMTQwNmIxN0tfa3AtWXI1Rzk5UFQ2T0Z1RmYzQzVJR2sxaWhocXBDYy1rVkN6eDA0cEZ2ajFVUnFYTFE3elVUQUs1RHV2a3BxMTFMOGpleEtRV1ZVVTQtOWRub05UcWstaDVqcDRER0Fy?oc=5",
   "names": [
@@ -35086,38 +35089,8 @@
   "one_line": "A retrospective look examines artifact discoveries related to the Titanic shipwreck.",
   "recent": [
    {
-    "published": "2026-12-14T18:48:43+00:00",
-    "source": "828 News Now",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T21:53:00+00:00",
-    "source": "The Asheville Citizen Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T22:15:55+00:00",
-    "source": "Winston-Salem Journal",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T21:53:34+00:00",
-    "source": "Hickory Daily Record",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T21:53:00+00:00",
-    "source": "The Asheville Citizen Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T22:40:14+00:00",
-    "source": "The Asheville Citizen Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T20:36:56+00:00",
-    "source": "WSPA 7News",
+    "published": "2026-12-15T12:00:00+00:00",
+    "source": "Martin Cid Magazine",
     "trade": false
    }
   ],
@@ -35128,7 +35101,8 @@
    "The Asheville Citizen Times",
    "Winston-Salem Journal",
    "Hickory Daily Record",
-   "WSPA 7News"
+   "WSPA 7News",
+   "Martin Cid Magazine"
   ],
   "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
   "topic": "Titanic artifacts and ghosts",

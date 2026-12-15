@@ -1,5 +1,5 @@
 {
- "ai_calls": 158,
+ "ai_calls": 159,
  "alerts": [],
  "blocked": [
   {
@@ -1181,6 +1181,76 @@
    "score": 30,
    "story": "china-submersibles-deep-sea-dives",
    "title": "China’s two crewed submersibles complete 235 deep-sea dives in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sandbanks-chain-ferry-delay",
+   "title": "Sandbanks Chain Ferry return delayed again after critical repairs found",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "jfk-plane-collision",
+   "title": "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "salama-blackspot-kenya-crash",
+   "title": "“Hii ndio inaleta ajali”:Kenyan driver shares real-time clip of Salama blackspot",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "cruise-balcony-fall-incident",
+   "title": "He and a 14-year-old fell from the balcony 💔",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Eamonn Holmes was ‘boy from Titanic town who became titan of broadcasting’ | ITV News",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-dead-men-shoes-ghosts-abyss",
+   "title": "Harpyie’s Nach uns die Sintflut puts the Titanic’s last band at its heart",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "senegal-migrant-boat-rescue",
+   "title": "Senegal rescues 510 migrants from three boats intercepted off its coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "antarctic-icebreaker-nuyina-milestone",
+   "title": "Serco Marks Five Years of Antarctic Ops, Newbuild Milestone",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "cheetah-marine-ceases-trading",
+   "title": "British boatbuilder Cheetah Marine ceases trading with 25 jobs lost",
    "us": false
   }
  ],
