@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 13:30 Vilnius
+# News board — Tue 15 Dec 13:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE1SYnlKdFlyd2UzeDZOa2daVUtMMHRLUHY2YnNUVE1TWGEyMmNNbmhGREstYnlIbFR2ZTk4VU9ILUw4dFpnbDZodG9COGRGS3lGbDFBb2tYYXplaFljcHZsajNtTHJHNkVyZmNkSjJKdzfSAXZBVV95cUxOalVjUVVfOHJYOWVfWk9ENVRHa3NSWng3VTYxNlZaRFZJeURVcW1BUXFsZDR0Q0tENFdJMHMzTFJ1WTI5a3dqUThtZjlZRm12b3djekUycGluLS1za3dIYW5vQ3otSVV5YUE0WVVTQnhrODdJSFp3?oc=5)
 - **54** 🇺🇸 📹 **Highway 11 Loudon fire** — Highway 11 in Loudon County reopens to traffic following emergency closures due to a major fire at the TNT Bait and Tackle shop.
   - Angle: Highway 11 in Loudon reopens after closure due to fire at bait and tackle shop · Show: fire damage and road reopening · Next: Fire marshal cause report
-  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)
+  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)

@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 13:30 Vilnius
+# News board — Tue 15 Dec 13:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE92UGF6MkFrak9kT21jMHAxXzdIZjFiNTVmODAzbEZIUlZvT0tDamhMdU9EVTN2amNHcHozaC00UnJ4M3ZCQkdVcWxWYmJLNVgxVHB3QWcwd2tDbldvdV8yeC03UG9XZHRSNUFEZ2ZyajE5aGZ4TFozdzdXbmlla2FyMzA2dmlzSUd3MlhYSDFGV2w2LTJR?oc=5)
 - **47** 🎥 **PM Modi Giorgia Meloni G20 viral moment** — A casual selfie between Indian Prime Minister Narendra Modi and Italian PM Giorgia Meloni at the Miami G20 summit goes viral online.
   - Angle: PM Modi and Giorgia Meloni's G20 selfie goes viral alongside Meloni's car door mishap in Miami · Show: viral selfie video · Next: Next India cricket match
-  - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFZJc2xqVnAtZU5aVFVXUG13S0ZDZE1VVU1sUnl0dm5uQmtkWXBxblBYUmRrSjhBTXp0UXVFMXhmbUlDbXY0ajdpUUM4NDdqUmh0Q1YzdVQ3bUhtRW5MdlFhbEFSSmxVMGZ5TXdsdFREMUlLUG5KRzJEbWxHQWJkcUNVYmRWU1VGSHFWUGhzQWZTanFncHBwOHhyZEtOTnhSWkFDRFMxYnTSAa4BQVVfeXFMUExzZXRMY3RfMEsydldvNnB2TFd4ZHNfZEJGQkxZaVVKNGhXaXFmdkF3bUgwY01jU0tQc3EwUUFxQ09fSHNFVS1neURaRHRsN1RLdFRTMGN6OHprbkVUSWptSXI5LTFJRW5oMzVNVEhsbTU1NnNKWnB6TEZXaDIteUs0X2VBcEVQc0dPaEpNckJSejRpcUZJenlnbTBKOC1EOXRFRERSSzFSVTlaLTdB?oc=5)
+  - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFZJc2xqVnAtZU5aVFVXUG13S0ZDZE1VVU1sUnl0dm5uQmtkWXBxblBYUmRrSjhBTXp0UXVFMXhmbUlDbXY0ajdpUUM4NDdqUmh0Q1YzdVQ3bUhtRW5MdlFhbEFSSmxVMGZ5TXdsdFREMUlLUG5KRzJEbWxHQWJkcUNVYmRWU1VGSHFWUGhzQWZTanFncHBwOHhyZEtOTnhSWkFDRFMxYnTSAa4BQVVfeXFMUExzZXRMY3RfMEsydldvNnB2TFd4ZHNfZEJGQkxZaVVKNGhXaXFmdkF3bUgwY01jU0tQc3EwUUFxQ09fSHNFVS1neURaRHRsN1RLdFRTMGN6OHprbkVUSWptSXI5LTFJRW5oMzVNVEhsbTU1NnNKWnB6TEZXaDIteUs0X2VBcEVQc0dPaEpNckJSejRpcUZJenlnbTBKOC1EOXRFRERSSzFSVTlaLTdB?oc=5)
