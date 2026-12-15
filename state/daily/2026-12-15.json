@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -649,6 +649,48 @@
    "score": 45,
    "story": "philippine-ferry-fire-death-toll",
    "title": "Philippine ferry fire death toll hits 76",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "fort-bragg-dui-crash",
+   "title": "Driver arrested on suspicion of DUI after crash north of Fort Bragg",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "imo-bravery-awards-honors",
+   "title": "Norwegian Rescue Diver Honoured Posthumously with IMO Bravery Award",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "portland-campus-medical-response",
+   "title": "Person with abdominal pain at campus building in Portland, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "st-louis-snow-forecast",
+   "title": "Snow winds down this evening | St. Louis forecast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dhl-peak-shipping-cvg",
+   "title": "Inside DHL's peak shipping season at CVG",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "broadmeadows-motorcycle-collision",
+   "title": "Man charged following critical motorcycle collision in Broadmeadows",
    "us": false
   }
  ],
