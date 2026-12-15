@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 66,
  "alerts": [],
  "blocked": [
   {
@@ -624,6 +624,13 @@
    "story": "jema-market-fuel-tanker-explosion",
    "title": "NPA investigates fatal Jema tanker explosion; warns public against crowding accident scenes",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "coast-guard-georgetown-rescues-mariners",
+   "title": "Missing trio sailing from North Carolina are safe with torn sail, no power off Georgia coast: Officials",
+   "us": true
   }
  ],
  "morning_sent": false,
@@ -644,7 +651,8 @@
   "rocket-lab-viasat-launch",
   "kilauea-volcano-eruption",
   "howe-police-department-resignation",
-  "lake-lure-dam-gates-open"
+  "lake-lure-dam-gates-open",
+  "carlin-tunnel-fire-nevada"
  ],
  "yt_searches": 0
 }

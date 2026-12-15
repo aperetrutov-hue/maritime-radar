@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 06:24 Vilnius
+# News board — Tue 15 Dec 06:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 7 h ago · YT best: Forbes Breaking News 3K in 0.8h · [news](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
 - **55** 🇺🇸 **Powerball lottery winners** — A California Powerball player won $3.7 million by matching five numbers in the latest lottery drawing.
   - Angle: California Powerball player wins $3.7 million as winning numbers are drawn · Show: lottery ticket and numbers · Next: Next Powerball drawing
-  - 23 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXUwbnVKOGNEckJjZWpVYnhNaVpVUjV2bmlBZFpaMGtEejF0NU9QU0hNbXFmMzRteUtCa0FfaXNNbHdfVVVhWlhhb2Q3a2VaT19WY040YWdjOGpBMUpuZC1vOTFmWU5yNnQ5NGpUMzZjTXlRVUNaeGY4LTRNdlJUT09hb3NCVVRDVnp1QmZfT0hrVVhBaDFR?oc=5)
-- **51** 🇺🇸 **livewire-files-bankruptcy** — Harley-Davidson's electric vehicle spinoff LiveWire files for Chapter 11 bankruptcy with plans to sell off its remaining assets.
-  - Angle: Harley-Davidson’s Electric Motorcycle Brand LiveWire Files for Bankruptcy · Show: electric motorcycle photos · Next: asset auction proceedings
-  - 12 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3FWM2ZEaDlGZ0dyQ1Fkb0lKbzlwU1Q4aUJvd05vM2dtV2pkWjhlREJkcF9fOXVVeDhULUNKUy1hbjNsb3ZQOHphZHZJeE1oTVhQZGhwemJ5enNQMm9TTW5ET180b2RoekNfMVE0cUVEQzFkdGp5WWt2RXRnc2tja25hNGdOTm5FVklKMy10aFlDOVQ3bWxnUjZndGM0XzI5UHFIME5QQ1Q1a2lZc1lmT2ZQR0o?oc=5)
+  - 23 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXUwbnVKOGNEckJjZWpVYnhNaVpVUjV2bmlBZFpaMGtEejF0NU9QU0hNbXFmMzRteUtCa0FfaXNNbHdfVVVhWlhhb2Q3a2VaT19WY040YWdjOGpBMUpuZC1vOTFmWU5yNnQ5NGpUMzZjTXlRVUNaeGY4LTRNdlJUT09hb3NCVVRDVnp1QmZfT0hrVVhBaDFR?oc=5)
+- **51** 🇺🇸 **LiveWire files bankruptcy** — Harley-Davidson's electric motorcycle spinoff LiveWire filed for Chapter 11 bankruptcy after struggling with low sales and heavy losses per bike.
+  - Angle: Harley-Davidson’s Electric Brand LiveWire Files for Chapter 11 Bankruptcy · Show: motorcycle photos · Next: Asset sale proceedings
+  - 12 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3FWM2ZEaDlGZ0dyQ1Fkb0lKbzlwU1Q4aUJvd05vM2dtV2pkWjhlREJkcF9fOXVVeDhULUNKUy1hbjNsb3ZQOHphZHZJeE1oTVhQZGhwemJ5enNQMm9TTW5ET180b2RoekNfMVE0cUVEQzFkdGp5WWt2RXRnc2tja25hNGdOTm5FVklKMy10aFlDOVQ3bWxnUjZndGM0XzI5UHFIME5QQ1Q1a2lZc1lmT2ZQR0o?oc=5)
+- **51** 🇺🇸 **Principal outage retirement blackout** — Stanley Black & Decker and other major firms flagged employee retirement plan blackouts tied directly to the Principal financial outage.
+  - Angle: Retirement Plan Blackouts Hit Major Companies Following Principal Outage · Show: corporate documents · Next: company statement
+  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmRZRldQdV9QaFV4Q2JTbWlfOEZySHVUcEg2aU5nV0h3N2xyQm8wSVBkeE43TGg0SnUtcWJmRENKbHplNDM1SUNKWXZUOG9Uektsa1Rmcm1qZEc2Yy1oZjZ2Vkc3cTRXdzRHOUZRSHJ3NE1rTjgtQjRYN1ZGYUdlRlhoN1ZKbnM?oc=5)
 - **49** 🇺🇸 **California doctor extradited Medicare fraud** — A California doctor who fled to Spain using a secret passport to escape Medicare fraud charges was extradited back to the US.
   - Angle: California Doctor Who Fled to Spain Extradited in Medicare Fraud Case · Show: airport extradition · Next: Court arraignment
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEJDUW1oNURqSkp6R3VSV3AwejFpM3dBbzJfZFdCblpEcldLbWc4Wmc4cWdLc1l2MWZGWHhmMy1KSkJJcGdPRDkxM25BTTRDc1NUczZUZU9jTWtDUkU2Vlk2dl9NZ1ZsTlY5aU9ZSkNGeDhCRkM2WHpIODZvbzVfN2swYWNzM1NEcDRuMWI1LW5oTDQ?oc=5)
