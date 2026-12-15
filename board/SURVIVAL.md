@@ -1,4 +1,4 @@
-# News board — Tue 15 Dec 09:47 Vilnius
+# News board — Tue 15 Dec 10:16 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 📹 📨 sent **missing-howard-university-student-found** — A missing Howard University dental student was located in an ICU after being struck by a car in Washington D.C.
   - Angle: Missing Howard University Dental Student Found In ICU After Being Hit By Car · Show: hospital interview · Next: family medical update
   - 0 outlets · first report 20 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
-- **62** 🇺🇸 📹 **Missing Vinalhaven scallop diver** — Maine Marine Patrol uses sea and air assets to continue the search for a missing scallop diver from Vinalhaven.
-  - Angle: Search Continues for Missing Vinalhaven Scallop Diver · Show: marine patrol search boat · Next: Search update
-  - 12 outlets · first report 41 h ago · YT best: NEWS CENTER Maine 541 in 7.7h · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxONHExRzZEWkI2eXlDMTdRUXdSd01PaWZVc3dudERrOGQxaUlueTZ4M1hKSUlJVlBOa05aNExjNnpQMm5LY3Y5LTJNSmNlY0ZnVWJjNDcwRTNER3cyY1ZWYmpZaURWa3lZemlkMzE3NXA2dm5qaF9TNzlIYUhaMGlaTjZMY0NYX3NFbzR3d1FCVm5MeGU3WkRxWjlCaw?oc=5)
-- **56** 🇺🇸 📹 **Hernando County Eagle's Nest cave diver death** — The body of a 51-year-old cave diver was recovered from the treacherous Eagle's Nest Sink site in Hernando County.
-  - Angle: Cave diver found dead at Eagle's Nest site in Hernando County · Show: recovery operation photos · Next: Sheriff investigative report
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWFPNmswRDNkeXFXeExWeUgtWHN6YnFUTi1hWmFuOE45cWhjdFRqOXpTUTR3Y29ZRnRPQkZRZ0dsTnpoNHNleUdqYUdZWWpKLUFsNWxsTnRJeU5nVWlpYVU2MHdMWnVqc09mX0Z4WFQxZ1FESC1fU21uSHpKal9US05xWWhTcnh5T0lLUTVB0gGTAUFVX3lxTE10MGxTTlJqaHBOalNaYUdrR21lYmNqQmgzN193cEk5YS1ySF9TUlllTEpTN1pSODhzLVA3ZTNUZE5OTVY5Y3pydTRzMWYzbTdQeTZIVG92dlNDXzBNZ0xnRlR1d3lydW81aXpIaS1RVGlJZzdYTEtMR0FKekU0QUp2ekdDeFEtQi1HOHpwVWFid1VMUQ?oc=5)
+- **62** 🇺🇸 📹 **Hernando County cave diver death** — A 51-year-old diver is recovered dead from about 200 feet deep in Florida's notoriously dangerous Eagle's Nest cave system.
+  - Angle: Body of Diver Recovered from Hernando County's Deadliest Eagle's Nest Cave System · Show: cave recovery operation · Next: Medical examiner report
+  - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeV9Gc20tUTdVTzd0VF9jYVRwcEFGVzJMZ1EyOGJfWU51RGZmMllkTWEyNEFyRTFWdUlZY1NiYzFjcWJ5NlNzWGI5Ykl1R05objZSTmtmY1RjZmZZUE9QbmdwNll3TE5uX0hiWHFib1dpTDUyNVprQjBsVFpTcTNTYQ?oc=5)
+- **60** 🇺🇸 📹 **body-climber-recovered-dragontail-peak** — Rescue crews successfully recovered the body of Washington climber Justin Sackett from Dragontail Peak after weather delays.
+  - Angle: Body of Washington Climber Justin Sackett Recovered Near Leavenworth After Weather Delays · Show: mountain recovery footage
+  - 3 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZk1nV1l5WG5VMGp5MV9wVkdfOHJxdHUyVnZkZ0dCUFpRSVdlQXpYUnNRRzAwRm00QWVTdDRBNzY2VktLNUNyUGJObmlNcUg2UlVQLVozbE11bXBXdkVpZHZDb3ZTcGJkX0dFRWJrUFZ0dllkdHBYNVpOcXZ2LTdCQzZERTBySFdYdVFESjZrajZQZklRZGFpRklJS3dTeVlISnI5NklnanJKMnpUQ3NNVjJKZk1UakJadDU5eWR0RW9tRGsxMGx6UHBhVUNzM29zVzNB?oc=5)
+- **58** 🇺🇸 📹 **Missing Vinalhaven scallop diver** — Authorities continue air and sea searches for a missing scallop diver from Vinalhaven who failed to surface.
+  - Angle: Maine Marine Patrol Continues Multi-Day Search for Missing Vinalhaven Diver · Show: coast guard search boats · Next: Search updates
+  - 13 outlets · first report 42 h ago · YT best: NEWS CENTER Maine 541 in 7.7h · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxONHExRzZEWkI2eXlDMTdRUXdSd01PaWZVc3dudERrOGQxaUlueTZ4M1hKSUlJVlBOa05aNExjNnpQMm5LY3Y5LTJNSmNlY0ZnVWJjNDcwRTNER3cyY1ZWYmpZaURWa3lZemlkMzE3NXA2dm5qaF9TNzlIYUhaMGlaTjZMY0NYX3NFbzR3d1FCVm5MeGU3WkRxWjlCaw?oc=5)

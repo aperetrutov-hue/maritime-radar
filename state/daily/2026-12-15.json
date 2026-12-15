@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 101,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 90,
    "reason": "Military submarine acquisition and defense strategy",
    "title": "OPINION | South Korea getting nuclear-powered submarines is good for Australia"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sixth Violating Oil Tanker Catches Fire in Eastern Hormuz Strait"
   }
  ],
  "items": [
