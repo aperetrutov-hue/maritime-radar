@@ -1,11 +1,11 @@
-# News board — Tue 15 Dec 12:25 Vilnius
+# News board — Tue 15 Dec 13:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **82** 🇺🇸 📹 📨 sent **missing-howard-university-student-found** — A missing Howard University dental student was located in an ICU after being struck by a car in Washington D.C.
   - Angle: Missing Howard University Dental Student Found In ICU After Being Hit By Car · Show: hospital interview · Next: family medical update
-  - 0 outlets · first report 22 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
+  - 0 outlets · first report 23 h ago · YT best: FOX 5 DC 81K in 10.5h · [news](https://youtu.be/f8R4l9P_MCo)
 - **70** 🇺🇸 📹 **California avalanche lawsuit Castle Peak** — The family of a backcountry skier killed in a deadly avalanche near Castle Peak files a lawsuit against Blackbird Mountain Guides.
   - Angle: Family of backcountry skier killed in California avalanche files lawsuit against guides · Show: avalanche site aerial photos · Next: court hearing
   - 23 outlets · first report 47 h ago · YT best: ABC10 61K in 4.2h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNV05SUUZINEtVODVkcW11NEJnYmJMcmZYT2YxX211U1lpclJ5OWV2ZDFHMjAwVGphS1VkZk5wZUtXYTh4UmF1MHhvcUY1aHFlTFVGVC1VY2k2bHpoNHZva3JLdmtGajlwUUZnNDJiOHVrT2hvOUg0ckFyQ0tsQVBBTGp5dnhSaG1VZVprdVNjSlRsLURvTk02b1FKRTN1N2lWZUt5akpvQVhGVWxmZlRMeS12WVIwQVllN3lvMDBB?oc=5)

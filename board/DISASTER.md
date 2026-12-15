@@ -1,17 +1,17 @@
-# News board — Tue 15 Dec 12:25 Vilnius
+# News board — Tue 15 Dec 13:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
-- **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Kilauea volcano in Hawaii enters a new eruption phase captured on live video streams.
-  - Angle: Kilauea Volcano Eruption Live Feed: Hawaii Activity Intensifies · Show: live volcano eruption · Next: USGS volcanic activity update
-  - 27 outlets · first report 30 h ago · YT best: Associated Press 651K in 7.5h · [news](https://youtu.be/jyLnRSA0pWU)
+- **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Kilauea volcano in Hawaii continues an active eruption with live video streams capturing lava flows.
+  - Angle: Kilauea Volcano Eruption LIVE: Watch the Latest Activity in Hawaii · Show: live volcano eruption · Next: USGS volcanic activity update
+  - 27 outlets · first report 31 h ago · YT best: Associated Press 651K in 7.5h · [news](https://youtu.be/jyLnRSA0pWU)
 - **64** 📹 **DR Congo Bukavu building collapse 19 dead** — At least 19 people are confirmed dead following the sudden collapse of a five-story building in eastern DR Congo.
   - Angle: At Least 19 Dead and Families Await News After Five-Storey Building Collapse in DR Congo · Show: collapsed five-story building rubble · Next: rescue operation update
-  - 8 outlets · first report 20 h ago · YT best: Al Jazeera English 4K in 7.9h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxONkZRU2JtR2c0dHFya1p4YVRXWGFSeXR2eVVjdXlHQ0VkVk1hdDVzaE53TlVtSm5GOWdKeHdlcWRqcW5Dd3ZSY0JhM1pma21wMUNCczdoRTFiMmpFd2gwX3hIcDdQM1dQd0Z4eExCWDMwZFI0c2ZTZ2IyeFhsRXNFN2VaQi1adw?oc=5)
+  - 8 outlets · first report 21 h ago · YT best: Al Jazeera English 4K in 7.9h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxONkZRU2JtR2c0dHFya1p4YVRXWGFSeXR2eVVjdXlHQ0VkVk1hdDVzaE53TlVtSm5GOWdKeHdlcWRqcW5Dd3ZSY0JhM1pma21wMUNCczdoRTFiMmpFd2gwX3hIcDdQM1dQd0Z4eExCWDMwZFI0c2ZTZ2IyeFhsRXNFN2VaQi1adw?oc=5)
 - **51** 🎥 **Johannesburg sinkhole cars** — Two vehicles fell into a major sinkhole that opened up on Nasrec Road in Johannesburg, prompting a partial road closure.
   - Angle: Two Vehicles Fall Into Major Johannesburg Sinkhole on Nasrec Road · Show: vehicles fallen in sinkhole · Next: Road repair updates
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)
 - **49** 🎥 **Kanlaon volcano eruption** — Kanlaon volcano erupts twice, sending ash plumes 3,000 meters high and blanketing nearby areas.
   - Angle: Kanlaon Volcano Erupts Twice, Sends Ash Plumes 3,000 Meters High · Show: volcano ash plume eruption · Next: Volcano observatory update
-  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQXRyM2dxUUdCSHVUejlYWGhncHFYby1qZm11NGRQbmVsM25Kd21wZWdMLTBYTGxQYmxUajdkTHVfeUNxVG9OVVVLa1FadzhCbTZqNjlKNTRvN2tOQnNRM04tM3Q3MHR2RkVhbGVxbHhOUGlHMXhXTVpn?oc=5)
+  - 6 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQXRyM2dxUUdCSHVUejlYWGhncHFYby1qZm11NGRQbmVsM25Kd21wZWdMLTBYTGxQYmxUajdkTHVfeUNxVG9OVVVLa1FadzhCbTZqNjlKNTRvN2tOQnNRM04tM3Q3MHR2RkVhbGVxbHhOUGlHMXhXTVpn?oc=5)

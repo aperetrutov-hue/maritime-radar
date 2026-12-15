@@ -1,5 +1,5 @@
 {
- "ai_calls": 139,
+ "ai_calls": 144,
  "alerts": [],
  "blocked": [
   {
@@ -141,6 +141,11 @@
    "conf": 90,
    "reason": "UN coordination group formed to protect seafarers operating in active conflict zones.",
    "title": "MSC 112: UN launches coordination group to protect seafarers in conflict zones"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say"
   }
  ],
  "items": [
