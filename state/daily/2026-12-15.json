@@ -1,5 +1,5 @@
 {
- "ai_calls": 325,
+ "ai_calls": 328,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Spain to fund development of submarine-launched missile alone"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia Strengthens Naval Approaches to St. Petersburg"
+  },
+  {
+   "conf": 90,
+   "reason": "Internal armed conflict involving army operations and KNF insurgents.",
+   "title": "KNF member killed in army operation in Bandarban, arms recovered"
+  },
+  {
+   "conf": 95,
+   "reason": "Ferry involved in rescue operations struck by drones in an active conflict zone.",
+   "title": "Ferry that rescued a stricken crew reportedly hit by drones days later on the Türkiye–Russia run"
   }
  ],
  "items": [
@@ -2143,6 +2158,48 @@
    "story": "midwest-snowstorm-chicago-minneapolis",
    "title": "More snow for Chicago, Minneapolis, Green Bay Thursday",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "baltic-dry-bulk-index-low",
+   "title": "Baltic dry bulk index hits near two-week low on weaker rates across the board",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "louisiana-bridge-truck-crash",
+   "title": "Two Pearland residents killed after truck plunges off Louisiana bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "okotoks-impaired-driving-bail",
+   "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "noordam-penguin-conservation-kangaroo-island",
+   "title": "Noordam Crew Supports Penguin Conservation in South Australia",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "khulna-pharmacy-owner-stabbing",
+   "title": "Pharmacy owner stabbed to death inside shop in Khulna",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "lake-diefenbaker-aircraft-collision-report",
+   "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
+   "us": false
   }
  ],
  "morning_sent": true,

@@ -224,40 +224,6 @@
   "topic": "Truck brake failure crash",
   "us": false
  },
- "adriatic-timber-structure-discovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-08T17:42:17+00:00",
-  "headlines": [
-   "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:42:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IS2tFbG9NWk5NZjZuYThpZUtCcENpQ0VIeWk4Q2F0S3NMUXdQakNjczEtbXFmX1VZT2U5VWkyUndoTjlId2ZwV3VXdDJJWV8xcEpjR1pTNjJLT2tFcC1Ba1VqRWp1aExUWm42UzRSenhhV3BOVjlhYTBha0ZOQ0k?oc=5",
-   "published": "2026-12-08T17:00:00+00:00",
-   "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IS2tFbG9NWk5NZjZuYThpZUtCcENpQ0VIeWk4Q2F0S3NMUXdQakNjczEtbXFmX1VZT2U5VWkyUndoTjlId2ZwV3VXdDJJWV8xcEpjR1pTNjJLT2tFcC1Ba1VqRWp1aExUWm42UzRSenhhV3BOVjlhYTBha0ZOQ0k?oc=5",
-  "names": [],
-  "one_line": "Divers have discovered a 150-meter timber structure under the Adriatic Sea off the coast of Croatia.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:00:00+00:00",
-    "source": "Curiosmos",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Curiosmos"
-  ],
-  "title": "Divers Find a 150-Meter Timber Structure Under the Adriatic Off Croatia",
-  "topic": "Adriatic timber structure discovery",
-  "us": false
- },
  "aganan-flyover-opening": {
   "alerted": null,
   "big_sent": false,
@@ -1933,6 +1899,39 @@
   ],
   "title": "Eight killed, 20 injured as passenger coach plunges into ravine in Balochistan",
   "topic": "Coach plunges into ravine",
+  "us": false
+ },
+ "baltic-dry-bulk-index-low": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Baltic dry bulk index hits near two-week low on weaker rates across the board"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-hits-near-two-week-low-on-weaker-rates-across-the-board",
+   "published": "2026-12-15T17:21:34+00:00",
+   "title": "Baltic dry bulk index hits near two-week low on weaker rates across the board"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-hits-near-two-week-low-on-weaker-rates-across-the-board",
+  "names": [],
+  "one_line": "The Baltic dry bulk index dropped to a near two-week low due to weaker rates across all vessel segments.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:21:34+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Baltic dry bulk index hits near two-week low on weaker rates across the board",
+  "topic": "Baltic dry bulk index",
   "us": false
  },
  "baltic-dry-bulk-index-rises": {
@@ -17899,42 +17898,6 @@
   "topic": "Coast Guard turtle rescue",
   "us": false
  },
- "kalymnos-landfill-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T17:42:17+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-08T17:42:17+00:00",
-  "headlines": [
-   "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:42:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaW05ay1SbnNkOHdjbV8yYW9Ea2M4eExWQnVLZ2hmWlhLYS10Y2VYVUl5SHRRanZ5S1lZVExKV0wyS2xNSWlpWlRRRWQ1djdtLUxBdUlGTFpQbEdnSmFuR1NGUG5fdWhycnFHS3plOWJaTlo0M09lWEcxdXU3TG82Nk4zcV9vbENyTm5oVHYxakIyRVRlZXdpemw1WjJfQlNrdml3aTFlVkVMVFdWODZuX3JLMnItd0pVNl96TTJFNjhaUlpwSndZRHlB?oc=5",
-   "published": "2026-12-08T16:20:07+00:00",
-   "title": "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaW05ay1SbnNkOHdjbV8yYW9Ea2M4eExWQnVLZ2hmWlhLYS10Y2VYVUl5SHRRanZ5S1lZVExKV0wyS2xNSWlpWlRRRWQ1djdtLUxBdUlGTFpQbEdnSmFuR1NGUG5fdWhycnFHS3plOWJaTlo0M09lWEcxdXU3TG82Nk4zcV9vbENyTm5oVHYxakIyRVRlZXdpemw1WjJfQlNrdml3aTFlVkVMVFdWODZuX3JLMnItd0pVNl96TTJFNjhaUlpwSndZRHlB?oc=5",
-  "names": [],
-  "one_line": "A fire at the Kalymnos landfill in Giannochorafa has blanketed the area in thick black smoke.",
-  "recent": [
-   {
-    "published": "2026-12-08T16:20:07+00:00",
-    "source": "Δημοκρατική της Ρόδου",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Δημοκρατική της Ρόδου"
-  ],
-  "title": "Fire at Kalymnos landfill in Giannochorafa black cloud of smoke blankets the area",
-  "topic": "Kalymnos landfill fire",
-  "us": false
- },
  "kanlaon-volcano-eruption": {
   "alerted": null,
   "big_sent": false,
@@ -18274,6 +18237,41 @@
   ],
   "title": "Furniture, documents destroyed in fire at Khulna housing office",
   "topic": "Khulna housing office fire",
+  "us": false
+ },
+ "khulna-pharmacy-owner-stabbing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:57:22+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Pharmacy owner stabbed to death inside shop in Khulna"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVlFnMmpnSVF0NkZYdXNIeFdVRlhRMkpEMVQ1aDhaVWxVQmNMNk1Qdkp4T1d0ZnpuWjBUVGFZdXZueVZhNnlGT2ZDcWF5OUdJejRseUtlWkNLelRuLUE?oc=5",
+   "published": "2026-12-15T15:43:24+00:00",
+   "title": "Pharmacy owner stabbed to death inside shop in Khulna"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVlFnMmpnSVF0NkZYdXNIeFdVRlhRMkpEMVQ1aDhaVWxVQmNMNk1Qdkp4T1d0ZnpuWjBUVGFZdXZueVZhNnlGT2ZDcWF5OUdJejRseUtlWkNLelRuLUE?oc=5",
+  "names": [],
+  "one_line": "A pharmacy owner was stabbed to death inside a shop in Khulna.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:43:24+00:00",
+    "source": "Jagonews24",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Jagonews24"
+  ],
+  "title": "Pharmacy owner stabbed to death inside shop in Khulna",
+  "topic": "Khulna pharmacy stabbing",
   "us": false
  },
  "killer-whales-khor-fakkan": {
@@ -18870,6 +18868,39 @@
   ],
   "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident",
   "topic": "Gas tanker fire in Lagos",
+  "us": false
+ },
+ "lake-diefenbaker-aircraft-collision-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW8tdVdhZXIyZzVxdTFQYW93WW5XLXdJWXJPaEdDRk81YmtBVFBQVDhCc2NRd3RhM1RBeldUSE5QUDhYcEM3RURDa3FSQzdwNGNQZ0UzUVBOTUxlVEVzWXppY3QwYmwxaEw5amtiMk03bVh1SFFnUURCZHl4TDd5WGZjUFgzbngwU1YteTRSX0tJVHZXdWpLS08zTDdZOEdzYnFlanRwRjQ1R1hTWU5MRkhMcG10N2VqejU1ckRoM1o?oc=5",
+   "published": "2026-12-15T17:49:44+00:00",
+   "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW8tdVdhZXIyZzVxdTFQYW93WW5XLXdJWXJPaEdDRk81YmtBVFBQVDhCc2NRd3RhM1RBeldUSE5QUDhYcEM3RURDa3FSQzdwNGNQZ0UzUVBOTUxlVEVzWXppY3QwYmwxaEw5amtiMk03bVh1SFFnUURCZHl4TDd5WGZjUFgzbngwU1YteTRSX0tJVHZXdWpLS08zTDdZOEdzYnFlanRwRjQ1R1hTWU5MRkhMcG10N2VqejU1ckRoM1o?oc=5",
+  "names": [],
+  "one_line": "An investigation report found that an aerodynamic stall caused an aircraft collision near Lake Diefenbaker.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:49:44+00:00",
+    "source": "SwiftCurrentOnline",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "SwiftCurrentOnline"
+  ],
+  "title": "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
+  "topic": "Aircraft collision report",
   "us": false
  },
  "lake-george-excursion-boat-fire": {
@@ -19971,6 +20002,41 @@
   "topic": "Electric hydrofoil pilot boat",
   "us": true
  },
+ "louisiana-bridge-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T17:57:22+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Two Pearland residents killed after truck plunges off Louisiana bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUdRY2Q0UW5jZzZhZ0o0TXpYanJDcE8tTVBGNjU1LVh4NFhmSGsxNWMzOGtLRzcyTUlwSTJUTWY2SXRUaGVvYm5KNm1WN1U1LWtjQzV1djgyV1k2WkxVNVRjckYwbW1nVTRaY3BfUkE0djFLUWNxbl93SUhWaVh0YjJnZDFqUzRlNzlkczJuOWlNdkdQTm5aX00ydjNrVWdxdWE5NEpVM0lDbjB1RV9xM2hOdFJaalVhWTB0S2tpVQ?oc=5",
+   "published": "2026-12-15T12:25:23+00:00",
+   "title": "Two Pearland residents killed after truck plunges off Louisiana bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUdRY2Q0UW5jZzZhZ0o0TXpYanJDcE8tTVBGNjU1LVh4NFhmSGsxNWMzOGtLRzcyTUlwSTJUTWY2SXRUaGVvYm5KNm1WN1U1LWtjQzV1djgyV1k2WkxVNVRjckYwbW1nVTRaY3BfUkE0djFLUWNxbl93SUhWaVh0YjJnZDFqUzRlNzlkczJuOWlNdkdQTm5aX00ydjNrVWdxdWE5NEpVM0lDbjB1RV9xM2hOdFJaalVhWTB0S2tpVQ?oc=5",
+  "names": [],
+  "one_line": "Two Pearland residents were killed when their truck plunged off a Louisiana bridge.",
+  "recent": [
+   {
+    "published": "2026-12-15T12:25:23+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Two Pearland residents killed after truck plunges off Louisiana bridge",
+  "topic": "Louisiana bridge truck crash",
+  "us": true
+ },
  "louisiana-mystery-virus": {
   "alerted": null,
   "big_sent": false,
@@ -20802,40 +20868,6 @@
   "title": "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?",
   "topic": "Maple Leafs sports commentary",
   "us": true
- },
- "mar-adentro-superyacht-concept": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-08T17:42:17+00:00",
-  "headlines": [
-   "Mar Adentro: A sea-inspired 70m superyacht interior concept"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:42:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVROeG80SkRKWXhQTXZ3bHU1N0xaZ2gweWJ6R2NmTE9KU1hmVUlRZHNSaTFiNm94WlZBUmk5VFpQS0M5RUg2cU8wWmxvUnpfaTdzMzVYUDRVYlQtSE1IY0RrMXdrWTQ1akpHWDJEVXgtM0dYYkY1U3JwOFg4OVdDbHdmazhSaXVDTGN4OTRveUQ?oc=5",
-   "published": "2026-12-08T16:15:00+00:00",
-   "title": "Mar Adentro: A sea-inspired 70m superyacht interior concept"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVROeG80SkRKWXhQTXZ3bHU1N0xaZ2gweWJ6R2NmTE9KU1hmVUlRZHNSaTFiNm94WlZBUmk5VFpQS0M5RUg2cU8wWmxvUnpfaTdzMzVYUDRVYlQtSE1IY0RrMXdrWTQ1akpHWDJEVXgtM0dYYkY1U3JwOFg4OVdDbHdmazhSaXVDTGN4OTRveUQ?oc=5",
-  "names": [],
-  "one_line": "A sea-inspired 70m superyacht interior concept called Mar Adentro has been unveiled.",
-  "recent": [
-   {
-    "published": "2026-12-08T16:15:00+00:00",
-    "source": "SuperYacht Times",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "SuperYacht Times"
-  ],
-  "title": "Mar Adentro: A sea-inspired 70m superyacht interior concept",
-  "topic": "Mar Adentro superyacht interior concept",
-  "us": false
  },
  "marella-cruises-christmas-program": {
   "alerted": null,
@@ -24958,6 +24990,41 @@
   "topic": "Nipah virus outbreak info",
   "us": false
  },
+ "noordam-penguin-conservation-kangaroo-island": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Noordam Crew Supports Penguin Conservation in South Australia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/noordam-crew-supports-penguin-conservation-in-south-australia/",
+   "published": "2026-12-15T17:39:03+00:00",
+   "title": "Noordam Crew Supports Penguin Conservation in South Australia"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/noordam-crew-supports-penguin-conservation-in-south-australia/",
+  "names": [
+   "Noordam"
+  ],
+  "one_line": "Crew members from the cruise ship Noordam participated in penguin conservation work during a stop in South Australia.",
+  "recent": [
+   {
+    "published": "2026-12-15T17:39:03+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Noordam Crew Supports Penguin Conservation in South Australia",
+  "topic": "Noordam penguin conservation",
+  "us": true
+ },
  "nordic-helena-grounding-svolvaer": {
   "alerted": null,
   "big_sent": false,
@@ -26746,6 +26813,39 @@
   ],
   "title": "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing",
   "topic": "Okay Madam production briefing",
+  "us": false
+ },
+ "okotoks-impaired-driving-bail": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T17:57:22+00:00",
+  "headlines": [
+   "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T17:57:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHc4Q1UzSzgydjRabENBMEljMmFLdkVwSXo2ZmFZdEZScnBpYXZ3SDhhT1FXY3pHOUlSUTJRNFE0Ylh3Y093ZzJGYlNKZ1VTUGhzOV9rd0Z1dTV6Y0tHZnRmUGNvVTRpYUMxS20wLWN1bHJXQkVzdEhDWEc4M1BDeUpFRW92QmhkQl9JazAyZ3lGZ1lPem5KVkRLLXRkcTNRYnJ1dmY4SmZ6NkVLWnc?oc=5",
+   "published": "2026-12-15T16:07:37+00:00",
+   "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHc4Q1UzSzgydjRabENBMEljMmFLdkVwSXo2ZmFZdEZScnBpYXZ3SDhhT1FXY3pHOUlSUTJRNFE0Ylh3Y093ZzJGYlNKZ1VTUGhzOV9rd0Z1dTV6Y0tHZnRmUGNvVTRpYUMxS20wLWN1bHJXQkVzdEhDWEc4M1BDeUpFRW92QmhkQl9JazAyZ3lGZ1lPem5KVkRLLXRkcTNRYnJ1dmY4SmZ6NkVLWnc?oc=5",
+  "names": [],
+  "one_line": "A man charged in an Okotoks impaired driving crash that killed two women was granted $50,000 bail.",
+  "recent": [
+   {
+    "published": "2026-12-15T16:07:37+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail",
+  "topic": "Okotoks impaired driving crash",
   "us": false
  },
  "okotoks-parking-lot-crash": {
@@ -34020,42 +34120,6 @@
   ],
   "title": "Tolling begins on new SR 167 Expressway in Pierce County",
   "topic": "SR 167 Expressway tolling",
-  "us": true
- },
- "sr-21-curlew-vehicle-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-08T17:42:17+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-08T17:42:17+00:00",
-  "headlines": [
-   "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T17:42:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YMWlHUWJlRHhRbDlEbFhkenAySXdoQ2hhaFk1bHh1WHlIc0Y5WHR2aDFwNWhMYkRZTlBlVzVjNVd3Q2dDQ05vMzVqVTNpYXg5akg5clRGWUNydTUxWkxDTlZiQQ?oc=5",
-   "published": "2026-12-08T17:39:30+00:00",
-   "title": "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YMWlHUWJlRHhRbDlEbFhkenAySXdoQ2hhaFk1bHh1WHlIc0Y5WHR2aDFwNWhMYkRZTlBlVzVjNVd3Q2dDQ05vMzVqVTNpYXg5akg5clRGWUNydTUxWkxDTlZiQQ?oc=5",
-  "names": [],
-  "one_line": "Two people were injured in a two-vehicle accident on SR-21 near Curlew.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:39:30+00:00",
-    "source": "NewsRadio 560 KPQ",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsRadio 560 KPQ"
-  ],
-  "title": "Two Injured In Two-Vehicle Accident On SR-21 Near Curlew",
-  "topic": "SR-21 Curlew vehicle accident",
   "us": true
  },
  "sr-224-flipped-truck-collision": {
