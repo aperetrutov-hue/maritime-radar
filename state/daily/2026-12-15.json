@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 79,
  "alerts": [],
  "blocked": [
   {
@@ -692,6 +692,48 @@
    "story": "broadmeadows-motorcycle-collision",
    "title": "Man charged following critical motorcycle collision in Broadmeadows",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "knox-county-diesel-spill",
+   "title": "Cleanup taking longer than expected after 2,000 gallons of diesel fuel spill in Knox County crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sea-empress-anniversary",
+   "title": "Sea Empress: 30 years since the grounding that transformed safety in Milford Haven",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "fire-island-gay-guide",
+   "title": "Fire Island Gay Guide 2027 | The Pines and Cherry Grove",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pipe-freezing-temperature",
+   "title": "What temperature do pipes freeze? The number to watch for",
+   "us": true
   }
  ],
  "morning_sent": false,

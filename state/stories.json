@@ -7324,6 +7324,48 @@
   "topic": "Clearwater vehicle crash",
   "us": true
  },
+ "coal-cargo-ship-sinks-sundarbans": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-15T06:10:45+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-15T06:10:45+00:00",
+  "headlines": [
+   "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
+   "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:10:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVBZcDRlbE1uX3ByUHhUdElpYjhVR0lKNU9xbVpTQmJsb3RhR1BPcFdFNHRwbTJfY0dZX0Frc195eXg2aV9SdTkxOWdiczdad3dhdEZDcFluMklFWjdIT2RzeTFfSG1fd1VrNWZoZVhweUY2RW5Hc01nTS1MRU5yaFFjT3NYNEJiclphWUdqbC0xT2NuSGlnaQ?oc=5",
+   "published": "2026-12-15T06:00:00+00:00",
+   "title": "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVBZcDRlbE1uX3ByUHhUdElpYjhVR0lKNU9xbVpTQmJsb3RhR1BPcFdFNHRwbTJfY0dZX0Frc195eXg2aV9SdTkxOWdiczdad3dhdEZDcFluMklFWjdIT2RzeTFfSG1fd1VrNWZoZVhweUY2RW5Hc01nTS1MRU5yaFFjT3NYNEJiclphWUdqbC0xT2NuSGlnaQ?oc=5",
+  "names": [],
+  "one_line": "A coal-carrying cargo ship sinks near the Sundarbans, and nine crew members are rescued.",
+  "recent": [
+   {
+    "published": "2026-12-15T06:00:00+00:00",
+    "source": "The Climate Watch",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T05:28:41+00:00",
+    "source": "Hindusthan Samachar English",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Climate Watch",
+   "Hindusthan Samachar English"
+  ],
+  "title": "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
+  "topic": "Coal cargo ship sinks",
+  "us": false
+ },
  "coal-cargo-vessel-sinks-mongla": {
   "alerted": null,
   "big_sent": false,
@@ -8422,40 +8464,6 @@
   "title": "1 dead after tanker truck, car crash in eastern Contra Costa Co.: CHP",
   "topic": "Tanker truck highway crash",
   "us": true
- },
- "cook-islands-deep-seabed": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-08T05:55:24+00:00",
-  "headlines": [
-   "Scientist becomes first Cook Islander to see her country's deep seabed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T05:55:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS002M292dmRwY2NxZndFVFBkWmk0YW1vSTJnNFdGdUVhekZkN1JiczFUclhKRFRpclBxbTJORWYyMUl5WGdLQWJ5dUkweDdGZGxvRFY0LTdBN3UtQ0doaDd4T2lrYkZJMUFQazNoVV8tRHRGOUlHUDdnZ25XTkZRaFdWYVk?oc=5",
-   "published": "2026-12-07T20:00:00+00:00",
-   "title": "Scientist becomes first Cook Islander to see her country's deep seabed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS002M292dmRwY2NxZndFVFBkWmk0YW1vSTJnNFdGdUVhekZkN1JiczFUclhKRFRpclBxbTJORWYyMUl5WGdLQWJ5dUkweDdGZGxvRFY0LTdBN3UtQ0doaDd4T2lrYkZJMUFQazNoVV8tRHRGOUlHUDdnZ25XTkZRaFdWYVk?oc=5",
-  "names": [],
-  "one_line": "A scientist has become the first Cook Islander to observe her country's deep seabed.",
-  "recent": [
-   {
-    "published": "2026-12-07T20:00:00+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "ABC News & Headlines – Australian Broadcasting Corporation"
-  ],
-  "title": "Scientist becomes first Cook Islander to see her country's deep seabed",
-  "topic": "Cook Islands seabed exploration",
-  "us": false
  },
  "cookson-adventures-superyacht-expeditions": {
   "alerted": null,
@@ -12144,6 +12152,39 @@
   ],
   "title": "Filipino Chef Found Dead On Norwegian Jewel",
   "topic": "Filipino chef found dead on Norwegian Jewel",
+  "us": true
+ },
+ "fire-island-gay-guide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:10:45+00:00",
+  "headlines": [
+   "Fire Island Gay Guide 2027 | The Pines and Cherry Grove"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:10:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Md2h2aVB4REtmWEdDeWZmUHYyeVV3SEJpWnhWYWtOV3JlaUN2SHppTkdKM2UxVjlvOG45ZlFvb0h6UHktc29sR3FQeVduSkwxY1E?oc=5",
+   "published": "2026-12-14T23:29:32+00:00",
+   "title": "Fire Island Gay Guide 2027 | The Pines and Cherry Grove"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Md2h2aVB4REtmWEdDeWZmUHYyeVV3SEJpWnhWYWtOV3JlaUN2SHppTkdKM2UxVjlvOG45ZlFvb0h6UHktc29sR3FQeVduSkwxY1E?oc=5",
+  "names": [],
+  "one_line": "A travel guide for Fire Island's Pines and Cherry Grove.",
+  "recent": [
+   {
+    "published": "2026-12-14T23:29:32+00:00",
+    "source": "Gayety",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Gayety"
+  ],
+  "title": "Fire Island Gay Guide 2027 | The Pines and Cherry Grove",
+  "topic": "Fire Island Gay Guide",
   "us": true
  },
  "firefighter-man-overboard-footage-quest": {
@@ -18070,38 +18111,6 @@
   "topic": "Khan Sir road accident",
   "us": false
  },
- "kilimanjaro-road-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-07T06:18:50+00:00",
-  "brk_score": 10,
-  "eff": -45,
-  "first_seen": "2026-12-07T06:18:50+00:00",
-  "headlines": [
-   "Eight die in Kilimanjaro road crash",
-   "Tanzania: Eight Die in Kilimanjaro Road Crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T05:55:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvREVxcHc5WXBjRzhiRXFVSEVSWHppc2NwazFFNmZRc050YWJiQVBBNEwydDZieEViaE0wR2tCQW9pbTFvMnA5NEdqZjJWOTdqU0FCRHZacnFlVzg?oc=5",
-   "published": "2026-12-07T10:24:48+00:00",
-   "title": "Tanzania: Eight Die in Kilimanjaro Road Crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zYlYtU0ZJcEVIV1NOLWpZN2VMdS1jb0lXNzdwNU5ZYlVXeUYtN2NaSkZvTngySWFweER3c3k0Qm1qZjJydjV1aHliSWVRUng4ZXkxbjQ3U3llQWx5WVZOdF93MFg4dFZiUTdWVQ?oc=5",
-  "names": [],
-  "one_line": "Eight people died in a road crash in Kilimanjaro.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Daily News",
-   "allAfrica.com"
-  ],
-  "title": "Eight die in Kilimanjaro road crash",
-  "topic": "Kilimanjaro road crash",
-  "us": false
- },
  "killer-whales-khor-fakkan": {
   "alerted": null,
   "big_sent": false,
@@ -18323,6 +18332,39 @@
   ],
   "title": "Knox County diesel tanker crash prompts response from Tennessee conservation department",
   "topic": "Car and tanker truck crash",
+  "us": true
+ },
+ "knox-county-diesel-spill": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:10:45+00:00",
+  "headlines": [
+   "Cleanup taking longer than expected after 2,000 gallons of diesel fuel spill in Knox County crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:10:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWVrTUhoRlRTNHdtM2poTDctaTJwWGtkYktLUllRaXIzTlJHU3FTNWw4R3Naaml5UUJYa2NTd212djE5VUxLeFdHUTZlNC1jc3BfZTNzbHNGdS1nLTdicTFmeXVyd0s0QnFIcVlObEVxRTkwSE1uNFJWekVHNGFzTEM3QVZsa1E1S1VVQ3VkTjJIUUtjaWIyRjQ1aEdRdXhsSWJFc2JOTzVFaW41QU1jT1VVSmxxZG9RRGIyWjc2UQ?oc=5",
+   "published": "2026-12-14T23:16:00+00:00",
+   "title": "Cleanup taking longer than expected after 2,000 gallons of diesel fuel spill in Knox County crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWVrTUhoRlRTNHdtM2poTDctaTJwWGtkYktLUllRaXIzTlJHU3FTNWw4R3Naaml5UUJYa2NTd212djE5VUxLeFdHUTZlNC1jc3BfZTNzbHNGdS1nLTdicTFmeXVyd0s0QnFIcVlObEVxRTkwSE1uNFJWekVHNGFzTEM3QVZsa1E1S1VVQ3VkTjJIUUtjaWIyRjQ1aEdRdXhsSWJFc2JOTzVFaW41QU1jT1VVSmxxZG9RRGIyWjc2UQ?oc=5",
+  "names": [],
+  "one_line": "Cleanup continues after a truck crash spills 2,000 gallons of diesel fuel in Knox County.",
+  "recent": [
+   {
+    "published": "2026-12-14T23:16:00+00:00",
+    "source": "WVLT",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WVLT"
+  ],
+  "title": "Cleanup taking longer than expected after 2,000 gallons of diesel fuel spill in Knox County crash",
+  "topic": "Knox County diesel spill",
   "us": true
  },
  "knoxville-tanker-truck-crash": {
@@ -27833,6 +27875,33 @@
   "topic": "Pilot safe amid Everglades search",
   "us": true
  },
+ "pipe-freezing-temperature": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:10:45+00:00",
+  "headlines": [
+   "What temperature do pipes freeze? The number to watch for"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:10:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzJHYm84MGVkWVBHMXNqUnhNOFJOd1ZqLVJaWVhtX2pwczVhSFllM1BrWmRvSXB2M2VKVDVvT2N1UU5Majk1eVJTR2dYRUU3NjQtV3dRN3JoN012eGN1Y1JzUmpWeGhCb3NqTFcxRGFaUzRvZl9kcEViYW1wRHM2T1NjaHpiSDROdHM1SWhGMEFGUzgwZ2c?oc=5",
+   "published": "2026-12-14T10:17:26+00:00",
+   "title": "What temperature do pipes freeze? The number to watch for"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzJHYm84MGVkWVBHMXNqUnhNOFJOd1ZqLVJaWVhtX2pwczVhSFllM1BrWmRvSXB2M2VKVDVvT2N1UU5Majk1eVJTR2dYRUU3NjQtV3dRN3JoN012eGN1Y1JzUmpWeGhCb3NqTFcxRGFaUzRvZl9kcEViYW1wRHM2T1NjaHpiSDROdHM1SWhGMEFGUzgwZ2c?oc=5",
+  "names": [],
+  "one_line": "A weather advisory details the temperatures at which household pipes freeze.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "What temperature do pipes freeze? The number to watch for",
+  "topic": "Pipe freezing temperatures",
+  "us": true
+ },
  "pipeline-masters-live-chat": {
   "alerted": null,
   "big_sent": false,
@@ -30974,6 +31043,33 @@
   "topic": "Tractor-trailer school bus collision",
   "us": true
  },
+ "sea-empress-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T06:10:45+00:00",
+  "headlines": [
+   "Sea Empress: 30 years since the grounding that transformed safety in Milford Haven"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T06:10:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUJnQ1R0ZUtSMWw3emF3aUtEai00S1VKM3ZOVnZJYlBOQ0JxX1RxZmZJNGhFcDdWTWp1YzNtRmJ0Y1p3Z0tNNklBcndZT2xidHFkRjJfVVJkNDlURzBGdm5DTExDY2xhcUtMQVU1YlFSMlNPaVNLTWxDei03enQycVduTWd6ZzVVZ3ZKYUNUQUZEOHE5by02eXVzdDlSeGFHQWd4SGhZNnJSM3U0YTRQOUNlVU1Hb1dN?oc=5",
+   "published": "2026-12-14T13:52:09+00:00",
+   "title": "Sea Empress: 30 years since the grounding that transformed safety in Milford Haven"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUJnQ1R0ZUtSMWw3emF3aUtEai00S1VKM3ZOVnZJYlBOQ0JxX1RxZmZJNGhFcDdWTWp1YzNtRmJ0Y1p3Z0tNNklBcndZT2xidHFkRjJfVVJkNDlURzBGdm5DTExDY2xhcUtMQVU1YlFSMlNPaVNLTWxDei03enQycVduTWd6ZzVVZ3ZKYUNUQUZEOHE5by02eXVzdDlSeGFHQWd4SGhZNnJSM3U0YTRQOUNlVU1Hb1dN?oc=5",
+  "names": [],
+  "one_line": "A look back at the Sea Empress grounding in Milford Haven 30 years ago.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Herald.Wales"
+  ],
+  "title": "Sea Empress: 30 years since the grounding that transformed safety in Milford Haven",
+  "topic": "Sea Empress grounding anniversary",
+  "us": false
+ },
  "sea-machines-mfak-autonomy-kit": {
   "alerted": null,
   "big_sent": false,
@@ -32868,39 +32964,6 @@
   ],
   "title": "Spirit of Tasmania II, Born as Greece’s Superfast III, Sold to Egyptian Ferry Operator",
   "topic": "Old Spirit of Tasmania ferry sold",
-  "us": false
- },
- "sports-achievements-commentary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-08T05:55:24+00:00",
-  "headlines": [
-   "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil..."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T05:55:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRvRko2eUc2VjdNUm8yd05UakVweDlLWTNTT2VzaEZsaDF0bTIyTUY0VUJGNEVTb2VxTTk0VVpmNHJGMWZZc2VWRU9GdXVLTmdnMklNWVdTRHFpUTcxMzJjNXJmOFRzNmlscVFLR2pCZnhILWd1aUF5Z1piWVkyVm5YMG54QlhsM28yYm05Y2NoY3daa085YTJzbkpLbG5KaXBtZnU5dlRKWngwR3FTcENZNWhGMzVJVGVBeS1nM0RHTVkwREItZ0c4MVBDZUlKbERqaXhR?oc=5",
-   "published": "2026-12-07T12:06:13+00:00",
-   "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil..."
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRvRko2eUc2VjdNUm8yd05UakVweDlLWTNTT2VzaEZsaDF0bTIyTUY0VUJGNEVTb2VxTTk0VVpmNHJGMWZZc2VWRU9GdXVLTmdnMklNWVdTRHFpUTcxMzJjNXJmOFRzNmlscVFLR2pCZnhILWd1aUF5Z1piWVkyVm5YMG54QlhsM28yYm05Y2NoY3daa085YTJzbkpLbG5KaXBtZnU5dlRKWngwR3FTcENZNWhGMzVJVGVBeS1nM0RHTVkwREItZ0c4MVBDZUlKbERqaXhR?oc=5",
-  "names": [
-   "Majlinda",
-   "Nora",
-   "Loriana",
-   "Akil"
-  ],
-  "one_line": "A sports commentary piece highlights notable athletic performances and returns.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Bota Sot"
-  ],
-  "title": "Kuka: The miracles of Dis, the titanic return of Majlinda, the brilliance of Nora, Loriana and Akil...",
-  "topic": "Sports achievements commentary",
   "us": false
  },
  "sports-metaphor-sinking-ship": {
