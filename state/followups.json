@@ -2,14 +2,25 @@
  "ai-bots-government-websites-hack": {
   "added": "2026-12-14T18:14:54+00:00",
   "first": "2026-12-14T05:02:54+00:00",
-  "last_check": "2026-12-15T00:32:18+00:00",
+  "last_check": "2026-12-15T06:49:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk45YkZOYjFLWU5tcWpvTC1ZXzdnS3hmM3JGd1REZlMyZ01vV3VrZ3gwUDVvYUphTG5zOGJVb05nTW45VlI2TjByTmpNQmdvRnhxVUk4VzRKQjBDc3RmQzZWTWtZbUxVLXk2bmdMOUh4V2Q3bUU5OEE3MjR2QlV2dW81Ym1pM2o1bk1WcXNjTlNhMzk0?oc=5",
-  "next": "CISA patch advisory update",
-  "next_date": "2026-12-18",
+  "next": "Congressional briefings on the Microsoft vulnerability",
+  "next_date": "2026-12-20",
   "niche": "TECH",
   "one_line": "Hackers utilized a major Microsoft vulnerability to target over 80 federal, state, and local government agencies.",
   "topic": "Microsoft flaw US agencies hack",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-15T06:49:32+00:00",
+    "headline": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmUyVGRhMVFwTG1TNS1SbFItVVE0YXRnc1Rib0RPNGJvUUVLYi1SeUVTVXBKUlVCX3hlY2ZVOGRnN2tXUWtiOFVmS2Zad2NoZGRnTlpiQXU0SFNUS0lwUkVGcFN4eVpRb0pIOXZjSnEwaUZjZllkVzU4U3BSN01wTFhMY0RyZFZQTTZWNWhzem5hbmtlOGJWQkNMWmNfbU1jWmF6Smp0SzFEUdIBrwFBVV95cUxObzYtZUg2Vlh4eWtwZ3R3U0lnVnptZGQ2anhocTQyUHFzbEtWeGdJazY5Vzc1ODhyMjV6MmJLbVBOcHZCQ210VlJmV3ZVZFJyOG01eGVkWjAzNWxCN2s1UWVDTkZlSFlWVC1FZnFpVkt3aDh0UkFUd0ZXd29VcmVPWmpwMEdzRjl0YmdkR3hNQWV2TWZpR3FUZEF5bDZFSGxROGlSb1dtOGtGQ1JSVkUw?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-15T06:49:32+00:00",
+    "what": "An official report revealed that AI-powered hackers exploited a major Microsoft vulnerability to breach over 80 US government agencies, including NASA."
+   }
+  ]
  },
  "airline-data-breach-2026": {
   "added": "2026-12-14T19:12:55+00:00",
@@ -56,15 +67,27 @@
    }
   ]
  },
+ "california-avalanche-lawsuit": {
+  "added": "2026-12-15T06:49:32+00:00",
+  "first": "2026-12-13T11:19:30+00:00",
+  "last_check": "2026-12-15T06:49:32+00:00",
+  "link": "https://youtu.be/m5578tuZvYM",
+  "next": "court ruling",
+  "next_date": "2027-01-15",
+  "niche": "OTHER",
+  "one_line": "California Supreme Court appears poised to reject Governor Newsom's plan to commute 548 death sentences.",
+  "topic": "California death row commutations",
+  "waves": []
+ },
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
   "last_check": "2026-12-15T04:53:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3BWWDFuSFN5Q09JOFdNLVJ4WDhCX2t1eVNuQ2dIcUxiMGtUZTBjSDFXZGdfZ2RGUVo3OFNvd1dwOHFzbV9QUUNDLUE0TnRra293V0ZUdUVyS09TQ2N0YjYtUW9INnJiUkRla2p4U2xOUVVLQ1NpdmM0UHNnSFR0YkcxX2NvUF9JZExDTHJfQ0VxR3pJU2J3MHZNaDB3YkFta0E?oc=5",
-  "next": "Nevada DOT reopening update",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTFOTmZNc0hhaUZOa2ViY0E4d0FselJyLXJ6VDUtVUtJN0VYT3pDdWU5NzZUMktEVzltc0RiUmtZM2FtRE9fMzJsci02QWtHOUdZU2NSS2xXdFd0QmVMUlpLckQxb0phenpTQTNTNzRISWFHazVZVjZkSThOQXBvOURhUlVHcmc?oc=5",
+  "next": "Highway reopening update",
   "next_date": "2026-12-16",
   "niche": "ROAD",
-  "one_line": "A massive multi-vehicle crash and fuel fire shuts down the Carlin Tunnel on I-80, prompting a state of emergency in Nevada.",
+  "one_line": "Nevada Highway Patrol confirmed at least 15 vehicles were involved in a massive crash and fire that shut down the Carlin Tunnels on I-80.",
   "topic": "Carlin tunnel fire Nevada I-80",
   "waves": [
    {
@@ -100,14 +123,24 @@
  "central-florida-storm-flooding": {
   "added": "2026-12-14T11:56:59+00:00",
   "first": "2026-12-13T23:56:59+00:00",
-  "last_check": "2026-12-15T00:32:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalNUSzVJcWlWRkhhYXJUd0pKanA1anVzMFRFeWN5LXJXQkhsaFRjVGFKMWJwQWNPNW5YYjY4QTQ2RlZvNWdjRS1pX2RVd2xtNHA5RHNDQXR1OFZYMnNnZkQtRWhXSHFHRldaSkxCbUxtMjkxU3dqTVJGdUFwMXpIZFpLOW1GTDhPR0cyODlPdGJIRGdDdHZjcnpfd0lnZkw2dndRTTFWbHU2MVZNeDJ4Y0MxeFljWUduQm9NVw?oc=5",
-  "next": "damage assessment",
-  "next_date": "2026-12-16",
+  "last_check": "2026-12-15T06:49:32+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUdSQmM2WU1ucTFxRjVYaGdhOTFiaFRFckZNUXVGRVZNblRWdDlsZjhmV2VURHg5bEp0RWR0MmQ2dE1zVkR0WjBUUVNqWmRJUlNLNEtrOFlJNHk2UWNPZjRnZm41bVF4UlhVWkVyLURNTmtWMmtzV3BDTk1xMTZ6TWgtOWVrSXZPS2RRSnQ3bjI2N2ZfTjhkcWxvdG1zc2V0dnU2NmdSZWZUMUU3b2NSSDZUSURPNHFVdzdXRlVQMkIwbmphdFVGNjRYLWhyNmg4NlFGcUxGSUZRS2VJ?oc=5",
+  "next": "Damage assessment and repair updates",
+  "next_date": "2026-12-18",
   "niche": "WEATHER",
-  "one_line": "Severe storms and tornado warnings struck Jackson County, Alabama, destroying multiple structures near Skyline with no injuries immediately reported.",
+  "one_line": "Severe storms and a tornado warning leave structural damage in Jackson County, Alabama.",
   "topic": "Jackson County Alabama storm damage",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-15T06:49:32+00:00",
+    "headline": "How many tornadoes hit Jackson County, Alabama? Two, the county EMA says, with damage on County Road 17",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT08xUDRtM2RYUmlMOENhZUVoQnFTLWpkdXhqVXI5ZlNlR0w2REJSZkdYS0ladEVLdkg3dWpFYzA1N1ZDajF1Mm95QjZGbWRHWUFIRU9uS2NvQnlHdG95aVAtRXdsbXVBMVJhdXBoZXN6RXNPYW12TjBWMHRrUmY3Z1hxRlpULVVXamFWM1ZTM0Y2Wm5XRnRHVWVRdnlveUJoMTdCQ3FwUlRFc0R2aXc?oc=5",
+    "outlets": 3,
+    "size": 4,
+    "what": "The county EMA confirmed that two tornadoes hit Jackson County, Alabama, causing structural damage near Skyline."
+   }
+  ]
  },
  "china-gansu-earthquake": {
   "added": "2026-12-14T10:00:56+00:00",
@@ -162,12 +195,12 @@
  "connecticut-i84-fiery-crash": {
   "added": "2026-12-14T11:56:59+00:00",
   "first": "2026-12-13T13:07:34+00:00",
-  "last_check": "2026-12-15T00:32:18+00:00",
+  "last_check": "2026-12-15T06:49:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGYyUURTT2RTVzV1aVBKU25jR1hVM2UyUHV3R0Jad1ZNX21SczRjTWJYaVBoZXNzSng4clI0UU1sZjBXVzdWMDZ1Y0IwVC1VMGt5cXpYTzV2cHU0Y3ozc1FQeXdwai0zUzhpZTViTDVpSm5XLTNheTlQT2tuOGNBZi13SWVhcDhvZzBidE14MUZXRGtoWmp4RUVJbFdjUjdhSURZNEg1UTFfYTJtNjlScjdlazdIQ0QyZTNzd2Z0bk1CbUFTbFE4MWpnVHNUbDFacDBSTVlpdUo1djlVQV9nbFh2Zw?oc=5",
-  "next": "Police traffic report",
-  "next_date": "2026-12-18",
+  "next": "Name release of the deceased victim",
+  "next_date": "2026-12-17",
   "niche": "ROAD",
-  "one_line": "One person was killed and several others injured in a severe multi-vehicle fiery crash over the weekend on I-75 in Marietta, Georgia.",
+  "one_line": "One person was killed and several others injured in a fiery multi-vehicle crash on I-75 over the weekend.",
   "topic": "Fiery multi-vehicle crash on I-75 Marietta",
   "waves": [
    {
@@ -197,6 +230,15 @@
     "outlets": 2,
     "size": 6,
     "what": "The death toll from the fiery multi-vehicle crash on I-75 in Marietta has been updated to include two children killed."
+   },
+   {
+    "at": "2026-12-15T06:49:32+00:00",
+    "headline": "1 killed, several injured in multi-vehicle crash on I-75 over weekend, Marietta police say",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWXZDbkZTTzl1Wm5qMWdxX3BxbTRKU2hNZDNvSmhadGlLc0VWU1dPcjIxaUxtVUR3MWlSczU0ZE95R001NzV5WmJiRUtvZTNnaTBSVHJSX0tXRXhlY08ySnZCb3lkTkZBaVpFM21VanNRRFhIOHA3N19JRS1MSnBPSExZek10Z0FKWEkxSFd6TnMzVDdNZ0tVM09OejhnZ0dQQzNON0FyWjE2bkNEYlVBMnNyU0JGd1FCN2tNOXhZMUl5RVNQa0HSAdoBQVVfeXFMUFdkQk1sc2hRcVRGX0xLR2JoT1VDc21DWWRibUtIWU1DekpDRnpYb3N5RXF1eEh2ZzNnUlNnQU80NkxNMVRQU0hBcEp1VHFpUThCVm9iOGdPRDcwT05YTVF2cG9Bc1BmSnctVVEtTnVsbmoyZmJ3VklwckZoOW9JLXFfLXh0blFzSzRlT3NwMml6bnZrNm1ZaUNSczk5N1VqcHpfcGloRmJLOEZzVGRVTWI4WXpIa0prWGk5X2VuZ01nTWRMNVNpMVdvajM2QlAwOHBwWTVmSzc4a0E?oc=5",
+    "outlets": 6,
+    "size": 5,
+    "what": "Marietta police confirmed that one person was killed and three others injured in a four-vehicle pileup on I-75."
    }
   ]
  },
@@ -208,7 +250,7 @@
   "next": "tribute concert",
   "next_date": "2027-01-10",
   "niche": "CELEB",
-  "one_line": "Longtime Journey drummer Deen Castronovo passed away at age 62, just days after leaving the band.",
+  "one_line": "Longtime Journey drummer Deen Castronovo has died at age 62 following a major health incident.",
   "topic": "Journey drummer Deen Castronovo death",
   "waves": [
    {
@@ -238,17 +280,17 @@
   "last_check": "2026-12-15T01:59:18+00:00",
   "link": "https://youtu.be/jJtZrWX8Wwc",
   "niche": "CELEB",
-  "one_line": "Devastated Ruth Langsford walks behind TV legend Eamonn Holmes's coffin at his funeral.",
+  "one_line": "Mourners gather for the funeral of UK TV legend Eamonn Holmes.",
   "topic": "Eamonn Holmes funeral",
   "waves": []
  },
  "el-seras-shot-dead-livestream": {
   "added": "2026-12-15T00:32:18+00:00",
   "first": "2026-12-14T09:58:11+00:00",
-  "last_check": "2026-12-15T00:32:18+00:00",
+  "last_check": "2026-12-15T06:49:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXpGVk5sZE01Um15QU5Da3ZvQVpYMWVlVEY2X0lCN0FvdG9VR19DQXh4eGd5U1MxVTdhdEMtVG1XRzNJMlc3cm9NeUpyNjhmN2RnQ1J3Y3dEUVliOUV6U2s4ZjBHa2FoR1BpYkFoTEFod0ZIRXBnTVFBM1JTYWZTd1Q1aXc3MU1yeFVWcFFoc2hSSS1tc0MwSFNINlZsZE1pU0pLMGsycXpPRFFUQlViWjI5eGJrZTlBMGFCZ1RWRzZ3bTJhUlhLYmRn?oc=5",
-  "next": "Police arrest announcement",
-  "next_date": "2026-12-18",
+  "next": "Police arrests of the suspects",
+  "next_date": "2026-12-20",
   "niche": "VIRAL",
   "one_line": "Mexican social media influencer El Seras is shot and killed by attackers who stormed his shop while he was broadcasting a live video.",
   "topic": "Mexican influencer El Seras shot on livestream",
@@ -262,6 +304,15 @@
     "size": 8,
     "tg": "2026-12-15T00:32:18+00:00",
     "what": "Mexican influencer Carlos Aguilar León, known as 'El Seras', was shot and killed by armed attackers during an Instagram livestream at his cap shop in Irapuato."
+   },
+   {
+    "at": "2026-12-15T06:49:32+00:00",
+    "headline": "Mexican Content Creator El Seras Shot Dead During Instagram Livestream Attack Caught On Camera (WATCH)",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXpGVk5sZE01Um15QU5Da3ZvQVpYMWVlVEY2X0lCN0FvdG9VR19DQXh4eGd5U1MxVTdhdEMtVG1XRzNJMlc3cm9NeUpyNjhmN2RnQ1J3Y3dEUVliOUV6U2s4ZjBHa2FoR1BpYkFoTEFod0ZIRXBnTVFBM1JTYWZTd1Q1aXc3MU1yeFVWcFFoc2hSSS1tc0MwSFNINlZsZE1pU0pLMGsycXpPRFFUQlViWjI5eGJrZTlBMGFCZ1RWRzZ3bTJhUlhLYmRn?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "Graphic video footage emerged showing the fatal shooting of Mexican influencer El Seras by attackers during his Instagram livestream."
    }
   ]
  },
@@ -273,7 +324,7 @@
   "next": "Wildlife department release",
   "next_date": "2026-12-20",
   "niche": "ANIMALS",
-  "one_line": "An escaped tiger that spent eight days on the loose in India has been safely recaptured alive.",
+  "one_line": "Forest department officials capture an elusive tiger using trained elephants after an 8-day search in southern India.",
   "topic": "Escaped tiger captured India",
   "waves": [
    {
@@ -341,10 +392,10 @@
   "first": "2026-12-13T10:44:38+00:00",
   "last_check": "2026-12-15T05:51:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMldsbXM5SXNtOHJfOFVPQUpqWXBaanR6NmZhVFBSdFlqNy1TZVJnSlJ5RVgwSi1tNXVmTVVSVEtUVHRnNWRJUFJMUTBhWkxRUXhJMFpPRU80bFV4R1hRckpiR3VHazZSbU8yTlR4QjRmbXpscW1DMjYwUFpVSkVPczI4dVFuUGlMeDdSV1pvcG05aFE3OXJRYVpZTVRKVUtsTUdsRFN2N2x4VDFqbkx1Q19rckdQRWs?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "FAA investigation report",
   "next_date": "2027-01-14",
   "niche": "FLIGHT",
-  "one_line": "A small aircraft flipped upside down on a Florida beach after making an emergency landing at Flagler Beach.",
+  "one_line": "A small aircraft flips upside down during an emergency landing on a Florida beach.",
   "topic": "Flagler Beach plane emergency landing",
   "waves": [
    {
@@ -411,7 +462,7 @@
  "florida-mom-dating-app-disappearance": {
   "added": "2026-12-14T18:14:54+00:00",
   "first": "2026-12-13T00:57:22+00:00",
-  "last_check": "2026-12-15T00:32:18+00:00",
+  "last_check": "2026-12-15T06:49:32+00:00",
   "link": "https://youtu.be/kQaFIp_-nlc",
   "next": "Police press conference",
   "next_date": "2026-12-16",
@@ -425,10 +476,10 @@
   "first": "2026-12-14T12:18:09+00:00",
   "last_check": "2026-12-15T02:28:24+00:00",
   "link": "https://youtu.be/pSEiVhvmKJE",
-  "next": "G20 summit closing",
+  "next": "summit conclusion",
   "next_date": "2026-12-16",
   "niche": "OTHER",
-  "one_line": "President Trump hosts global leaders at the G20 summit in Florida.",
+  "one_line": "President Trump greets global leaders ahead of a G20 banquet dinner in Florida.",
   "topic": "G20 Summit in Florida",
   "waves": [
    {
@@ -447,11 +498,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T09:56:00+00:00",
   "last_check": "2026-12-15T05:22:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjk1WjlJYjlTYVRqV2pwVW1HbHB6ZmxqV3VoUkFEQVlqSWVVcHRMeUlZbkpUNnM0OFU5RmtCMWVuQkZVZzRiaW5teklOMmNTanZYNU4ta1hMeTl3V1c5RXltRVlEbzYzbExmY3FEWENuUFM5MEJhc2xaYzZMdnF4NndEenV2cl9p?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTWNPaUZ2ZWZqWFh2bktSLWxlbTNRRGZMSEp4eGptSWtQNFRRajRPdG42MTBmcm00TlVkTUxvdlhLTFBieWFkdUVHd0hyQ0RPSG9xTFZsSDg3VUotV3JsMUpnREE2N1o1V3BqUFNwZlhkU1JCaXB4MmpNUVZGQVpPbm5aeVoyeHFuRHhnM2RGakdvbktLMmx1Vm5UY056MXVNZlB0SUQ2NTZIcmRhaC1uenBUWE1zQ1RsR3JCOXhoR3U3OW1KSVJJM2VZLWk0RHdBQ01ubzc1enVLMElFZnF2VllfSUpWbzVSWkxlN0FyUQ?oc=5",
   "next": "Peak viewing analysis",
   "next_date": "2026-12-15",
   "niche": "SPACE",
-  "one_line": "The Geminid meteor shower reached its peak, offering up to 150 shooting stars per hour across the night sky.",
+  "one_line": "The annual Geminid meteor shower streaks across night skies globally, captured in stunning astrophotography.",
   "topic": "Geminid meteor shower 2026",
   "waves": []
  },
@@ -608,11 +659,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-15T06:20:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmpjLXg0UDFjckFZY3lPanU0Q2xwdGRSd2oyUERjUEVVbnViU2hZdzdZOVBFOUpfamlBTmd3UGRwci1XX28tNTZWc2N0ZTFuR1RkNXd1bTJYenBJTmxkYk1qa0lYZldHdWtMTHlseVVScWI4U0NRaktGbGtnWEFhSnQ2d0JDVFJ5S1BucF9hZi1ZV2VCRmZMUF84a01YSEZZWngyTGU0c0E1MG9vZjBXUkZmWXJyVzJIYlpNN1ZZbVZESU1qSF91aThmVWtoenByTUtZS2twaTBBS0VnY09SN1k0MDExUWJjS3ZKNTBn?oc=5",
-  "next": "Updates on lava flow spread and hazard assessments",
-  "next_date": "2026-12-18",
+  "link": "https://youtu.be/jyLnRSA0pWU",
+  "next": "USGS volcanic update",
+  "next_date": "2026-12-16",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano erupts, spewing molten lava and sending volcanic plumes 10,000 feet high.",
+  "one_line": "Kilauea volcano continues its active eruption in Hawaii, captured via live aerial and ground feeds.",
   "topic": "Kilauea volcano eruption Hawaii",
   "waves": [
    {
@@ -650,10 +701,10 @@
   "first": "2026-12-14T13:41:00+00:00",
   "last_check": "2026-12-15T05:22:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlNaeVB2aW5FZmhsQ2t2QUxlUFRPODFhN0F4WmdseGMzUjcwQm5XZ1RSRXN2cXdZR0t6ZEpJVHdkWTJ0blZ6SkViRkJ6d2dsWjFxUEc5VFZPY1JxbTdiclFKdjBSUEE5dllqd1V5UUtZUkNBQkNTVWlTdWVMRURzRXVGX2NPclJIeXVOT3ZtS3N2OXJpQXpFVVliMk5pVjNVdl8wcGNqWjBZSVFzTFFJ?oc=5",
-  "next": "Downstream flood water updates",
-  "next_date": "2026-12-17",
+  "next": "water level update",
+  "next_date": "2026-12-16",
   "niche": "ENG",
-  "one_line": "Officials in Rutherford County opened Lake Lure dam gates to 6 feet and activated flash flood sirens amid ongoing flooding concerns.",
+  "one_line": "Officials open Lake Lure dam gates to 6 feet and activate flash flood sirens across North Carolina.",
   "topic": "Lake Lure dam gates open",
   "waves": [
    {
@@ -671,11 +722,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T13:43:05+00:00",
   "last_check": "2026-12-15T05:51:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFRtR2ZNMGRHMC13Q1BWU25YR19DbFBhQ0hfVk00SFVSMUVlUU9SbC0tUEZ4TXBuYlNpVEl6LUlPUGRGZjdpZWpaaDFCUXM2ZHhHZVFYYXZNeldXaFJrcHFVYVh6Nngzbnh0MFNsazRWMGxwWmFNOFd5OWdXTG9iYXNaaUlWNkRvdHJReA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OLVNYc1hQTWpiTWdQaHU1d0t6cXlCMFRkckVYTktNdDUwcUF0SkRySV80M082dkRJX2h6a01MM2FueEJBTlJYZ3BBQS05QUtYUlVUOHROeTJTOGxINXM1emJwQjVZRWlqa2I2S1Rn?oc=5",
   "next": "Memorial service announcements",
   "next_date": "2026-12-20",
   "niche": "CELEB",
-  "one_line": "Legendary television actor Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy', passes away at 87.",
+  "one_line": "Lee Majors, iconic star of The Six Million Dollar Man and The Fall Guy, passes away at age 87.",
   "topic": "Lee Majors death",
   "waves": []
  },
@@ -746,11 +797,11 @@
   "added": "2026-12-14T17:16:54+00:00",
   "first": "2026-12-14T02:13:47+00:00",
   "last_check": "2026-12-15T06:20:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzlCUUZrNWVUNGZVVjF1SUJaTTZaWW5Yc1N1eUQ5d0ozMFF3Yks2VkszS3d0RzBXSldaUXdXTWNiRHQybk5HRjBaY1JRZllJbHlCUzlQR2l2SFBkc2FOTjIyRF9ZckhRUkFhUVliZ01EOTl1dllSNGF6WXNzbHRETkd0M2RKajBOZGFhVXVEeDItcDF6ZlRzV05Ld3RnWm9UWFY3SA?oc=5",
-  "next": "system restoration report",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnJ1djFEN2dLR3JyNTNUMEtiME03Sm9KX0N1c0VkbUt0M0trVDlDUlJRdm9BUlZBRXdkWDdkTU1FRUswMTRWdUxGU1FoaDRIeHRXTkZvZnM3UXljcDFRZHVtMUdVeU94VmFYV1BwYUozajBJeW8zWEt3eW1vTnJLNy00aXpJVUhheTI3a0h4NFhNV2M0WEJYb2E4aGJFUGp3WDdEYzZ6UUXSAa4BQVVfeXFMTW90b19NR0x3ZFlTajROSWx3Q2pTVndJRHFkSGpPQkdjTmxqcjhyWnNoaTV1LThxRU1mY0lrcUhwZ1NUUjZBT3pBa3lvLTZnLXhjTkJkNjVuNnFQVVF5aTBQWUNBR3hLTmxZb1Myc3JXVl9JTklyM3NKdHBMaGlLQVRnWVVaN3B1QWp0S1V0NzlLSjYyNkQxWjJoYTQzaldjZGRDOHhjMkxEYlpYbkJB?oc=5",
+  "next": "airline resumption report",
   "next_date": "2026-12-16",
   "niche": "TECH",
-  "one_line": "India's largest airline, IndiGo, cancels nearly 300 flights after a global Microsoft Azure outage disrupts check-in systems.",
+  "one_line": "A global Microsoft Azure cloud outage grounds over 280 IndiGo flights, affecting 51,000 passengers in India.",
   "topic": "Microsoft Azure outage India airline",
   "waves": [
    {
@@ -1058,8 +1109,8 @@
   "first": "2026-12-13T21:46:00+00:00",
   "last_check": "2026-12-15T06:20:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2VMUmtZVjFpWmZsMmdnOUVfYzFTUDVNRFJEdHRRZW40TjdmUHlNSWNqQWJTU0YtYkFEeFRYZ1dWZWRCT3N2TkJvRWFfdE9VLVh5bUxzYXBORVV6WmhRaDVWb0t3d1lydGlUd19lVmpzWFBodmZDTzg2b1VvZVgxaXN3aFFoT2dudXVabG1WRzN0TWgyQ003M2hn0gGfAUFVX3lxTE5EVFhyYzZ0Vjc2Zm9Ca21lMXdEUW1Yb3U3eWphdzM2Zk5rRmh1V1BGd3Fuek5NTl9DYldwMkZCWkJjV2dXRThqcWx2aURqQjJEbVd1TlppV2hDRHBmUG42ZHJ0Zzd5WTBvN2Q2X3pBb0EyXzJpLThQYmNveHNFNU13SUVhRzNOWUdXb21SMmNXQXo3VDA3YTFMWGFnaU9ZZw?oc=5",
-  "next": "CDC updates on the nationwide measles outbreak and vaccination statistics",
-  "next_date": "2026-12-20",
+  "next": "Health department briefing",
+  "next_date": "2026-12-17",
   "niche": "HEALTH",
   "one_line": "An unvaccinated teen in Wayne County dies from measles complications, marking Ohio's first such death in decades and bringing the US toll to 18.",
   "topic": "Ohio measles death",

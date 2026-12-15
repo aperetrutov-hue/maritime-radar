@@ -1,26 +1,23 @@
-# News board — Tue 15 Dec 08:20 Vilnius
+# News board — Tue 15 Dec 08:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **100** 🇺🇸 🎥 📨 sent **G20 Summit in Florida** — President Trump hosts global leaders at the G20 summit in Florida.
-  - Angle: President Trump greets G20 leaders ahead of banquet dinner in Florida · Show: summit arrival live · Next: G20 summit closing
-  - 5 outlets · first report 18 h ago · YT best: Forbes Breaking News 101K in 1.4h · [news](https://youtu.be/pSEiVhvmKJE)
 - **71** 🇺🇸 **Airline data breach passenger records** — Airlines and utility providers issue urgent warnings to customers regarding convincing phishing scams following recent data security breaches affecting passenger records.
   - Angle: Warning Issued After Airline Data Breach Leads to Scams · Show: phishing email screenshots · Next: Additional company disclosures
   - 31 outlets · first report 32 h ago · YT best: Fox News Clips 103K in 10.8h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei03d0RFbGdEMTRkN2ZRaWRFdDNHZ09XOVNtUy1IWEZRUG1UcHhzYjdNUzgtcmZwQ2QtRE1rUkEyb0k2Q1ZSczc4VTJGaDZ0RkhTR2YwbG1ERUZ4NkxmdmZBUGd4X1pfZjB5eUtRYXFPMFJNZmhyaVdWRjdkWHhCMmVwQ0JILU5FUXpGbXpjMFU1bnFjVm9DREdZNTM4aVhCVDkzMG9yQ01Ca09USzQwZXlTV1lEWVVTcXlGeFphbTZPUVRMbGV3RWJvNE5OSG5HVnNEMVJDSzVIUEVKcmUw?oc=5)
 - **57** 🇺🇸 **Princess Diana revenge dress auction** — Princess Diana's famous 'revenge dress' sold at auction for nearly $7.2 million, shattering world auction records for a fashion garment.
   - Angle: Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction · Show: Princess Diana revenge dress
   - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMikwJBVV95cUxQQzBDSnJaZGIyYkhiWHJPdGVJWG5uLVBnOUlLdHV2dVdKSV9DNVdZWUlfdzJhOFJRZE9lOWtWQUU0Vjc4QjRWdElWOThUZnZKX0lyQUZZQWFDenhRYlpJZ09XM2tUWkpBSC15d2RtVmxmRXc2N3NzMXI2eXlieXRMeFdsLUVjTk1Ud2ZRZXU3cHlfbXJFVEh3OEdHTFY5TDUwMlBVZzQ1VFNMZEdJNDdacFNMdURNeW5CdjVwRlA2dF9wU3JKU0RndHNGQjlfLVpISHZBY0JfRlJ3MUxBblpMSlpMdDh5ZTdlbUNxNnBwWGcwVExMZjFUbHB3bUplWWN1cHNFcVgxa1kxRVp0c0NidGxJaw?oc=5)
+- **56** 🇺🇸 📹 **LiveWire files bankruptcy** — Harley-Davidson's electric motorcycle spinoff LiveWire files for Chapter 11 bankruptcy to sell assets.
+  - Angle: Harley-Davidson's electric brand LiveWire files for bankruptcy · Show: electric motorcycle · Next: bankruptcy court hearing
+  - 12 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3FWM2ZEaDlGZ0dyQ1Fkb0lKbzlwU1Q4aUJvd05vM2dtV2pkWjhlREJkcF9fOXVVeDhULUNKUy1hbjNsb3ZQOHphZHZJeE1oTVhQZGhwemJ5enNQMm9TTW5ET180b2RoekNfMVE0cUVEQzFkdGp5WWt2RXRnc2tja25hNGdOTm5FVklKMy10aFlDOVQ3bWxnUjZndGM0XzI5UHFIME5QQ1Q1a2lZc1lmT2ZQR0o?oc=5)
 - **55** 🇺🇸 **Federal charges accusing James Comey of leaking to media are dismissed** — A federal judge dealt a blow to the Justice Department by throwing out charges accusing former FBI Director James Comey of leaking classified information.
   - Angle: Judge throws out federal charges against former FBI Director James Comey · Show: court documents · Next: Justice Department response
   - 4 outlets · first report 9 h ago · YT best: Forbes Breaking News 3K in 0.8h · [news](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
-- **55** 🇺🇸 **Powerball lottery winners December 2026** — Powerball players score big across multiple states with a $3.7 million winning ticket sold in California.
-  - Angle: California Powerball player wins $3.7M by matching 5 numbers · Show: lottery ticket store · Next: next powerball drawing
-  - 26 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXUwbnVKOGNEckJjZWpVYnhNaVpVUjV2bmlBZFpaMGtEejF0NU9QU0hNbXFmMzRteUtCa0FfaXNNbHdfVVVhWlhhb2Q3a2VaT19WY040YWdjOGpBMUpuZC1vOTFmWU5yNnQ5NGpUMzZjTXlRVUNaeGY4LTRNdlJUT09hb3NCVVRDVnp1QmZfT0hrVVhBaDFR?oc=5)
-- **51** 🇺🇸 **LiveWire files bankruptcy** — Harley-Davidson's electric motorcycle brand LiveWire filed for US Chapter 11 bankruptcy despite a $9 million lifeline.
-  - Angle: Harley-Davidson Electric Motorcycle Brand LiveWire Files for Bankruptcy · Show: electric motorcycles · Next: Asset sale proceedings
-  - 12 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3FWM2ZEaDlGZ0dyQ1Fkb0lKbzlwU1Q4aUJvd05vM2dtV2pkWjhlREJkcF9fOXVVeDhULUNKUy1hbjNsb3ZQOHphZHZJeE1oTVhQZGhwemJ5enNQMm9TTW5ET180b2RoekNfMVE0cUVEQzFkdGp5WWt2RXRnc2tja25hNGdOTm5FVklKMy10aFlDOVQ3bWxnUjZndGM0XzI5UHFIME5QQ1Q1a2lZc1lmT2ZQR0o?oc=5)
+- **55** 🇺🇸 **Powerball winner December 2026** — Powerball jackpot reaches $29 million for the Monday, December 14, 2026 drawing.
+  - Angle: Powerball winning numbers for $29 million drawing · Show: lottery numbers · Next: next drawing
+  - 30 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLU1YN2h6RTNXSEEyUWVhYnpHSGZwTDcyNDR3cm14UHZxVDdxeTRlSTN6amtZMklobHgwTEF4QXdpWjh5aVk4V1JSM1p1aWYwX3hYSkxwVHFyaEtCZGZrck9UN1pGd0lrZGloUXJmUWx6OXFybS1sR1hXY0FDM3JtdDhwbHRQQWFZWWs5Ui0tQ2hiSHkzSVZQT0s2enk5cUlzall4a1QyVEx1WndBVTdBY0tlOGtpSEd1NzVKRmdfaDZCWlRTb284T3U2d1NNSnprcVg4amliSkR4OEtNVDl3?oc=5)
 - **49** 🇺🇸 **California doctor extradited Medicare fraud** — A California doctor who fled to Spain using a secret passport to escape Medicare fraud charges was extradited back to the US.
   - Angle: California Doctor Who Fled to Spain Extradited in Medicare Fraud Case · Show: airport extradition · Next: Court arraignment
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEJDUW1oNURqSkp6R3VSV3AwejFpM3dBbzJfZFdCblpEcldLbWc4Wmc4cWdLc1l2MWZGWHhmMy1KSkJJcGdPRDkxM25BTTRDc1NUczZUZU9jTWtDUkU2Vlk2dl9NZ1ZsTlY5aU9ZSkNGeDhCRkM2WHpIODZvbzVfN2swYWNzM1NEcDRuMWI1LW5oTDQ?oc=5)

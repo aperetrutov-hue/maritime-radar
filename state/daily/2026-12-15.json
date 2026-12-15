@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 89,
  "alerts": [],
  "blocked": [
   {
@@ -788,9 +788,23 @@
    "story": "containership-ambition-grounded-western-scheldt",
    "title": "Large container ship runs aground on Western Scheldt",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "khulna-housing-office-fire",
+   "title": "Furniture, documents destroyed in fire at Khulna housing office",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orcas-surround-school-of-fish",
+   "title": "- Orcas Surround Huge School Of Fish In Incredible Underwater Encounter",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "g20-summit-florida-2026",
   "microsoft-azure-indigo-outage",
