@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -338,6 +338,34 @@
    "story": "chinese-yard-standardised-flng-portfolio",
    "title": "Chinese yard launches standardised FLNG portfolio with capacities up to six million tonnes per year",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "new-river-cruise-routes-europe",
+   "title": "Newcomer to the river cruise market announces two scenic routes through Europe",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dave-keuning-wife-window-escape",
+   "title": "Dave Keuning's wife says she jumped from window with 3-month-old to escape intruders",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "charred-restaurant-carmel",
+   "title": "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel",
+   "us": true
   }
  ],
  "morning_sent": false,

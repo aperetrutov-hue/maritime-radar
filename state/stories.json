@@ -1588,27 +1588,28 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T15:20:41+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-15T01:20:37+00:00",
+  "brk_score": 85,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
    "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
    "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise",
-   "Asuka II Cancels Christmas Cruise After Generator Room Fire"
+   "Asuka II Cancels Christmas Cruise After Generator Room Fire",
+   "Luxury Cruise Ship Asuka II Drifts at Sea After Fire"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-14T15:40:03+00:00",
+  "last_seen": "2026-12-15T01:20:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWpJY0RFejA3OHFCYXBWZE1aR3J1U3ppWW1QRG8wdG01RWFfc1pFd3huOFJoNTVFZEg3MEtIQWJ1Qmd1c0JWcjdIelB1Umg1VjBzczJyMGNiRGdKYklOTEZxWnhKSlc1NWhuSzJ5eTNlS3FqMVFtSWpNb3EtQkM1QWJTT2k0X3c?oc=5",
-   "published": "2026-12-14T14:51:36+00:00",
-   "title": "Asuka II Fire Cancels December 13 Yokohama Christmas Cruise"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
+   "published": "2026-12-15T01:12:17+00:00",
+   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire"
   },
-  "link": "https://www.marineinsight.com/asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r/?utm_source=rss&utm_medium=rss&utm_campaign=asuka-ii-cruise-ship-generator-room-fire-drift-asuka-ii-drifts-after-generator-r",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
    "Asuka II"
   ],
-  "one_line": "The luxury cruise ship Asuka II drifted off Japan after a generator room fire with over 1,300 people on board.",
+  "one_line": "The luxury cruise ship Asuka II drifted at sea following an engine room fire.",
   "recent": [
    {
     "published": "2026-12-14T13:46:38+00:00",
@@ -1619,16 +1620,22 @@
     "published": "2026-12-14T14:51:36+00:00",
     "source": "deeparrival.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T01:12:17+00:00",
+    "source": "News On Japan",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 85,
   "sources": [
    "Marine Insight",
    "deeparrival.com",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "News On Japan"
   ],
   "started": "2026-07-15T07:00:00+00:00",
-  "title": "Japan’s Luxury Cruise Ship Asuka II Drifts At Sea After Generator Room Fire With Over 1,300 People Onboard",
+  "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
   "topic": "Asuka II engine room fire",
   "us": false
  },
@@ -6197,6 +6204,39 @@
   "topic": "Charlotte fatal crash",
   "us": true
  },
+ "charred-restaurant-carmel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T01:20:37+00:00",
+  "headlines": [
+   "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:20:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFdnLTgwcmFyR1RBc2NCNjY2cTBiMjg1Q0dWNl9pQnBERktBYWQzaFBHa0Z4R3VQUHNyZGtibzJIVWNnaFhseXRWQ2Rhc0dSVVIzdFhjSmNoamFtZHNBeHJOaFRNdkFhN09XVXVtRlF3SlIxRE10RWF2US1yU0hsQktnSWwzaTZWeWdibTBBZ0l6N1Uwc0NjOEZIc3lwTVlreXJiWllsYUNOMHk3UVczS3RYdUEwTlVIT2FiYw?oc=5",
+   "published": "2026-12-14T21:46:46+00:00",
+   "title": "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFdnLTgwcmFyR1RBc2NCNjY2cTBiMjg1Q0dWNl9pQnBERktBYWQzaFBHa0Z4R3VQUHNyZGtibzJIVWNnaFhseXRWQ2Rhc0dSVVIzdFhjSmNoamFtZHNBeHJOaFRNdkFhN09XVXVtRlF3SlIxRE10RWF2US1yU0hsQktnSWwzaTZWeWdibTBBZ0l6N1Uwc0NjOEZIc3lwTVlreXJiWllsYUNOMHk3UVczS3RYdUEwTlVIT2FiYw?oc=5",
+  "names": [],
+  "one_line": "A new restaurant named Charred has opened in Carmel offering locally sourced steaks and rare bourbon.",
+  "recent": [
+   {
+    "published": "2026-12-14T21:46:46+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Charred Brings Locally Sourced Steaks and Rare Bourbon to Carmel",
+  "topic": "New restaurant opens in Carmel",
+  "us": true
+ },
  "cheese-barge-london-reopening": {
   "alerted": null,
   "big_sent": false,
@@ -9959,6 +9999,39 @@
   "title": "Data Like Clay treats videogames as raw material",
   "topic": "Videogame art analysis",
   "us": false
+ },
+ "dave-keuning-wife-window-escape": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T01:20:37+00:00",
+  "headlines": [
+   "Dave Keuning's wife says she jumped from window with 3-month-old to escape intruders"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:20:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0M4eENmT1BoeU00ZGQ3cDZOSHlnalI1eVhOSVpMTWFsWldKbDlxV3V3WDUwZUNqa2RfUVUyek1kbk5saEVKSTVvTkkxRTFHZTcwV1FPWjNDNVlOTVliV0FkLXRhaEtCM2p0NHRiV2RCeURYWDRLZWNKVmdRcnlpRi05cUhMVDJ5NkV2SXZmc25ra3VMcEdJdGpQZHBwb2RoOTV3X0NhV2lIdEhVNGJOd0RzZnlfb1pTTU1pQVBZNVB6QVVUWm5xWUJQWkhPaHUzUzhGZVFta0pQNGotUkY4?oc=5",
+   "published": "2026-12-15T00:16:55+00:00",
+   "title": "Dave Keuning's wife says she jumped from window with 3-month-old to escape intruders"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0M4eENmT1BoeU00ZGQ3cDZOSHlnalI1eVhOSVpMTWFsWldKbDlxV3V3WDUwZUNqa2RfUVUyek1kbk5saEVKSTVvTkkxRTFHZTcwV1FPWjNDNVlOTVliV0FkLXRhaEtCM2p0NHRiV2RCeURYWDRLZWNKVmdRcnlpRi05cUhMVDJ5NkV2SXZmc25ra3VMcEdJdGpQZHBwb2RoOTV3X0NhV2lIdEhVNGJOd0RzZnlfb1pTTU1pQVBZNVB6QVVUWm5xWUJQWkhPaHUzUzhGZVFta0pQNGotUkY4?oc=5",
+  "names": [],
+  "one_line": "The wife of musician Dave Keuning recounted jumping from a window with their infant to escape intruders.",
+  "recent": [
+   {
+    "published": "2026-12-15T00:16:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Dave Keuning's wife says she jumped from window with 3-month-old to escape intruders",
+  "topic": "Home invasion window escape",
+  "us": true
  },
  "davenport-train-truck-collision": {
   "alerted": null,
@@ -23908,6 +23981,33 @@
   ],
   "title": "New Orleans Firefighters Control Two-Alarm Blaze at Vacant Plaza Park Apartments on Tara Lane",
   "topic": "New Orleans apartment fire",
+  "us": true
+ },
+ "new-river-cruise-routes-europe": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-15T01:20:37+00:00",
+  "headlines": [
+   "Newcomer to the river cruise market announces two scenic routes through Europe"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-15T01:20:37+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY09BeDRabWQybDdQME45ekhNYzBPMVAyWHZybmk3TzJ0MDNUZ19KU0lxSVhLVFJOQXgtbWJLdFoyQ3p0VDhPRlVmVGhqcUpKVF96UFpIU21DTjlVTTloNUtnM0J6TjNlOG1aMnEzTnpqSWZvMVNWaXJaWWVDRE1sLTQ5QU1rLU42LUE?oc=5",
+   "published": "2026-12-14T10:29:57+00:00",
+   "title": "Newcomer to the river cruise market announces two scenic routes through Europe"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY09BeDRabWQybDdQME45ekhNYzBPMVAyWHZybmk3TzJ0MDNUZ19KU0lxSVhLVFJOQXgtbWJLdFoyQ3p0VDhPRlVmVGhqcUpKVF96UFpIU21DTjlVTTloNUtnM0J6TjNlOG1aMnEzTnpqSWZvMVNWaXJaWWVDRE1sLTQ5QU1rLU42LUE?oc=5",
+  "names": [],
+  "one_line": "A new entrant in the river cruise market has announced two scenic new routes through Europe.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Newcomer to the river cruise market announces two scenic routes through Europe",
+  "topic": "New European river cruise routes",
   "us": true
  },
  "newport-coast-guard-helicopter": {
