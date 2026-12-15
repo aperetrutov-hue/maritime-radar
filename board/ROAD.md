@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 01:17 Vilnius
+# News board — Wed 16 Dec 01:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,22 +14,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 32 h ago · YT best: Midwest Safety 1.2M in 8.4h · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BR2JIS3gtNGRaYU5zZ09Va3hiNElkWWF3Vk1rUC01UFpub3kySWFqR0E0dEI2bGp1X29MeTRfRlZRbk9kdmZQak9sRDA?oc=5)
 - **62** 🇺🇸 🎥 **Las Vegas tour bus fire** — A large vehicle and tour bus burst into flames on a Las Vegas freeway.
   - Angle: Tour Bus Bursts Into Flames on Las Vegas Freeway Causing Major Delays · Show: tour bus fire video · Next: Highway patrol incident report
-  - 3 outlets · first report 30 h ago · YT best: FOX5 Las Vegas 2K in 10.7h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1dFc1I1bDdWSGExc0hfTEo0eENacjk5S0Q0c3MzbVE3d0pxYlZGd1A4eXhqT2VSd29Zc3U4clhzX3kzZTVSLUU0RjUzOW9BQjlNeHB2RkJUMjZVS1V3ekFSNldiM3NUZUROZTVGZTZweFVBR1JaYkpiS3R4V21HRVE4SUlEcXE0OUkwT0Jkc0xoMFnSAZgBQVVfeXFMT2VoZjlhbXo4MGFaR1dSZFJ5QlI2MWZ5RVVQa2RVaTBzczdsZmJ0c0RKUlY1djluaUUybzJKY1g1dGJyNE1ISU9pdzlxNmhoWmRfQlk2Y1ZhSV9oTlpKTVZHakhjMExtc0E0cV9Ld1RjSFc0OHRMOTdvRDZuQ2dZMWhYQ196ZHlIaTYyMGthdXVLaWtjQ2FVS1U?oc=5)
+  - 3 outlets · first report 31 h ago · YT best: FOX5 Las Vegas 2K in 10.7h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1dFc1I1bDdWSGExc0hfTEo0eENacjk5S0Q0c3MzbVE3d0pxYlZGd1A4eXhqT2VSd29Zc3U4clhzX3kzZTVSLUU0RjUzOW9BQjlNeHB2RkJUMjZVS1V3ekFSNldiM3NUZUROZTVGZTZweFVBR1JaYkpiS3R4V21HRVE4SUlEcXE0OUkwT0Jkc0xoMFnSAZgBQVVfeXFMT2VoZjlhbXo4MGFaR1dSZFJ5QlI2MWZ5RVVQa2RVaTBzczdsZmJ0c0RKUlY1djluaUUybzJKY1g1dGJyNE1ISU9pdzlxNmhoWmRfQlk2Y1ZhSV9oTlpKTVZHakhjMExtc0E0cV9Ld1RjSFc0OHRMOTdvRDZuQ2dZMWhYQ196ZHlIaTYyMGthdXVLaWtjQ2FVS1U?oc=5)
 - **60** 🇺🇸 📹 **Cape Cod pedestrian crash helicopter** — A 17-year-old girl is flown to a trauma center by medical helicopter after being struck by a vehicle in Cape Cod.
   - Angle: 17-Year-Old Girl Airlifted to Trauma Center After Cape Cod Crash · Show: medical helicopter landing · Next: Victim medical condition update
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjVjMGM0QUVZNDNVTG4yc05nc0JTcEd5YUZXWXdPY2VNMHI5U0ZOUXFjdzFmTkRRTFZKV2dWd1Rkd3I0UzdEbDI2UEVNQUEtc0FuMjAyeXRiM3JyaHd3TlFXUy1UaVJDRFZJV3U1amFtSTlLSlpQTDJNWlU3NXpYQmotZTN6SDU4TmpPdDFDVWx5S3Q2b05PQ3RtR2haSEZBN1V3SXZzRXp2YVNHemRUTk5EOEZmMlZDTmFmX0J0d0l4YmxrZDk5SnM5dzFrUzRVY1VsU3FsWjdVWlNP?oc=5)
 - **60** 🇺🇸 📹 **Fiery multi-vehicle crash on I-75 and I-95** — At least one person died and several were injured following fiery multi-vehicle crashes on I-75 and I-95 in Florida.
   - Angle: 1 Dead, Several Injured in Fiery Multi-Vehicle Crash on I-75 · Show: crash aftermath aerials · Next: traffic safety council meeting
   - 10 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGYyUURTT2RTVzV1aVBKU25jR1hVM2UyUHV3R0Jad1ZNX21SczRjTWJYaVBoZXNzSng4clI0UU1sZjBXVzdWMDZ1Y0IwVC1VMGt5cXpYTzV2cHU0Y3ozc1FQeXdwai0zUzhpZTViTDVpSm5XLTNheTlQT2tuOGNBZi13SWVhcDhvZzBidE14MUZXRGtoWmp4RUVJbFdjUjdhSURZNEg1UTFfYTJtNjlScjdlazdIQ0QyZTNzd2Z0bk1CbUFTbFE4MWpnVHNUbDFacDBSTVlpdUo1djlVQV9nbFh2Zw?oc=5)
-- **52** 🇺🇸 📹 **Lucid airbag recall** — Lucid issued a recall for nearly 28,000 electric vehicles due to a passenger air bag defect flagged by the NHTSA.
-  - Angle: Lucid Recalls Over 27,000 Vehicles Over Air Bag Defect, NHTSA Says · Show: vehicle photos · Next: NHTSA recall completion tracking
-  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE1SYnlKdFlyd2UzeDZOa2daVUtMMHRLUHY2YnNUVE1TWGEyMmNNbmhGREstYnlIbFR2ZTk4VU9ILUw4dFpnbDZodG9COGRGS3lGbDFBb2tYYXplaFljcHZsajNtTHJHNkVyZmNkSjJKdzfSAXZBVV95cUxOalVjUVVfOHJYOWVfWk9ENVRHa3NSWng3VTYxNlZaRFZJeURVcW1BUXFsZDR0Q0tENFdJMHMzTFJ1WTI5a3dqUThtZjlZRm12b3djekUycGluLS1za3dIYW5vQ3otSVV5YUE0WVVTQnhrODdJSFp3?oc=5)
 - **51** 🇺🇸 **Mazda and Lucid vehicle airbag recall** — Mazda and Lucid are recalling over 169,000 US vehicles combined due to Takata and front passenger airbag deployment risks.
   - Angle: Mazda and Lucid Recall Nearly 170,000 Vehicles Over Airbag Risks · Show: car photos · Next: NHTSA update
   - 16 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTFXTVhIaUd6Nm5HakxnRk1pSjJ6VTRJUk5QQmFOS0R3eGRfODVvLWhMdk85MWFoQ0pIRkphVlRNYmZCcHNONGZaZXRLNlFQd0M0Njh0QmdIQmFfU1pPaGI5b1NLV2tadGQzSW9RRGdzcS1aa0hjNWtCMW13QWpfWHpqa3YtcEs2QjNaUU5ocGZfeXdDNElaNk14RmFXOTFKY2JsRjV5VXloLVJwUGdHY1ZSSnJOYUxMZ29QOVFqeGVrRnhEVUpB?oc=5)
 - **51** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalled 142,024 vehicles in the US over dangerous Takata airbag inflators posing rupture risks.
   - Angle: Mazda Recalls Over 142,000 Vehicles Over Takata Airbag Risk · Show: car photos · Next: NHTSA recall completion updates
-  - 13 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
+  - 13 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
 - **50** 🇺🇸 📹 **Highway 11 Loudon fire** — Highway 11 in Loudon reopened after being temporarily closed due to a nearby fire.
   - Angle: Highway 11 in Loudon reopens after closure due to fire · Show: road closure sign · Next: Fire marshal cause report
-  - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)
+  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)

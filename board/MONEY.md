@@ -1,8 +1,11 @@
-# News board — Wed 16 Dec 01:17 Vilnius
+# News board — Wed 16 Dec 01:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **100** 🇺🇸 🎥 📨 sent **G20 Summit in Doral Florida** — World leaders gather in Doral, Florida, for the second day of the G20 Summit hosted by President Trump.
+  - Angle: President Trump hosts world leaders for the G20 Summit in Miami, Florida · Show: world leaders summit · Next: G20 communique implementation
+  - 16 outlets · first report 35 h ago · YT best: Forbes Breaking News 101K in 1.4h · [news](https://youtu.be/QcU9UoLDZao)
 - **71** 🇺🇸 🟢 open field **Holiday online shopping scams warning** — Scammers used fake online stores to target holiday shoppers.
   - Angle: Scammers Use Fake Online Stores to Target Holiday Shopping Customers · Show: fake website screenshots · Next: bank compensation reports
   - 26 outlets · first report 36 h ago · YT best: WSB-TV 171K in 17.7h · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU0FJdTBacmUzYlBWME1tUVlqMjN5dVY4WmhoTWVLd1VTS0g2NFJUU2dMam1MOV9rdXdWaGU3OXB5a3VUd3F2X3hra2dIV2xPVU9veWtwODh1R2xfYmQzYUlSMW41UVJTalA0a01BMTBRdUNrMUdadkljUjFWc1NwTWRLUER2Z25xbm9SX0VTSnA1M28tdk9JSFJjMkxtaldsbkJ1VnM3bVJjZ09rVkJrV2lpZlhkSGtJUFNuZjhCOHlMdWExSi1RaWM1YWhFMFV1M0M3NGpvM2tfSzNYRmdZZmZsSm9iOEdOanY0Y2FKdUZEbURBTXhiemx3?oc=5)

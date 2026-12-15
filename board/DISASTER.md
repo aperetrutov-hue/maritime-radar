@@ -1,17 +1,17 @@
-# News board — Wed 16 Dec 01:17 Vilnius
+# News board — Wed 16 Dec 01:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **94** 🇺🇸 🎥 📨 sent **Kilauea volcano eruption Hawaii** — Hawaii's Kilauea volcano puts on fiery display with towering lava fountains during its 58th eruption episode.
   - Angle: Hawaii's Kilauea Volcano Erupts With Spectacular Towering Lava Fountains · Show: lava fountains erupting · Next: USGS volcanic activity update
-  - 31 outlets · first report 43 h ago · YT best: Associated Press 651K in 7.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZTE4Qm1fQU9xazFrMWpFRHB4a1l4aTFMZFRsaWRtUm54MWVVanRIYXRnOWlmUWlWNEtiMlNvUWc4eDJ2VlA5bXdpbnJwXzdHaFZWYXloVElBaUI0OVpDMXF1b3dKdDZjM0trMTV4bnBuVE8tZGZxT2tlYk9lblNnSGg4UTVVRWZ2cEpodjNnUGRVS1BMWXV4YnViVWhTd9IBowFBVV95cUxQMkV4ZEpwSWdxcW1IM1MxaEhQOUZTTzZLSEZSbTg1TElGd3o1WHpma1drOXZWRU1PTjNlV2ZsTE1USlFFckpKWGF0SUJHMm5GeUJtVjZmSEZJUXlNVFlRVzMwOVlfMHNUOUxNLXpGYUFwdjg1TTlzdDB4dFNuclg0QkNxWW1jRk9fNjZ1b05JaDl4MkR6ajhoVzBabG1fNTNReWhj?oc=5)
+  - 31 outlets · first report 44 h ago · YT best: Associated Press 651K in 7.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZTE4Qm1fQU9xazFrMWpFRHB4a1l4aTFMZFRsaWRtUm54MWVVanRIYXRnOWlmUWlWNEtiMlNvUWc4eDJ2VlA5bXdpbnJwXzdHaFZWYXloVElBaUI0OVpDMXF1b3dKdDZjM0trMTV4bnBuVE8tZGZxT2tlYk9lblNnSGg4UTVVRWZ2cEpodjNnUGRVS1BMWXV4YnViVWhTd9IBowFBVV95cUxQMkV4ZEpwSWdxcW1IM1MxaEhQOUZTTzZLSEZSbTg1TElGd3o1WHpma1drOXZWRU1PTjNlV2ZsTE1USlFFckpKWGF0SUJHMm5GeUJtVjZmSEZJUXlNVFlRVzMwOVlfMHNUOUxNLXpGYUFwdjg1TTlzdDB4dFNuclg0QkNxWW1jRk9fNjZ1b05JaDl4MkR6ajhoVzBabG1fNTNReWhj?oc=5)
 - **64** 🎥 **Jerusalem high-rise fire rescue** — Israeli firefighters rescued 53 people from a high-rise building fire in Jerusalem, leaving two victims in serious condition in a mass-casualty event.
   - Angle: Mass-Casualty Event: Firefighters Rescue 53 From Jerusalem High-Rise Blaze · Show: firefighter rescue raw footage · Next: cause of fire report
-  - 3 outlets · first report 20 h ago · YT best: TRT World 6K in 8.6h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2ZqeXExTkJUNnJSUHpwYmtlQ0FNcUR0OHZkQ0dGVEpuU0pCMm01UE5weVhuUDloaHNpTjFBTHpaN0JnWkhmbG9tQ0xNLTl3SzN3ZlhkMURVS1k2RTEwVUhtdVFRY1pEQWtLV2Vrbk9nZ2lVQTVVRFV3TzBUby1SUmREWHota09uQUctS2lsVQ?oc=5)
+  - 3 outlets · first report 21 h ago · YT best: TRT World 6K in 8.6h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2ZqeXExTkJUNnJSUHpwYmtlQ0FNcUR0OHZkQ0dGVEpuU0pCMm01UE5weVhuUDloaHNpTjFBTHpaN0JnWkhmbG9tQ0xNLTl3SzN3ZlhkMURVS1k2RTEwVUhtdVFRY1pEQWtLV2Vrbk9nZ2lVQTVVRFV3TzBUby1SUmREWHota09uQUctS2lsVQ?oc=5)
 - **47** **Haiti UN gang raids** — The UN condemns violent gang raids in Haiti that resulted in nearly 300 deaths.
   - Angle: UN Decries Haiti Gang Raids That Left Nearly 300 Dead · Show: UN raid aftermath photos · Next: UN Security Council briefing on Haiti
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMkZiam1tT2VBS1FlQVN0OVhBN25xeGhiNk13aGVJX1JDRHMza3Q4blBsb0FVaWRfM1JNLUF0ZjNLend4QTJqYWEtSUg0emlubWFkM3B3MzNDN2M?oc=5)
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMkZiam1tT2VBS1FlQVN0OVhBN25xeGhiNk13aGVJX1JDRHMza3Q4blBsb0FVaWRfM1JNLUF0ZjNLend4QTJqYWEtSUg0emlubWFkM3B3MzNDN2M?oc=5)
 - **47** 🎥 **Johannesburg sinkhole cars** — Two vehicles fell into a major sinkhole that opened up on Nasrec Road in Johannesburg, prompting a partial road closure.
   - Angle: Two Vehicles Fall Into Major Johannesburg Sinkhole on Nasrec Road · Show: vehicles fallen in sinkhole · Next: Road repair updates
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRqd05sVl9PR3VrTXlLVkxlS0dfWExaTm9kLXFvcjk1UWlPM0NJZmg3WjB4dFhXZ0hlNG1JbzFBTEZfMmpLVmhsUWFwWlhiYUdyVVB6Ymw2LVZhWXQwdE9ZVGhWRFNCQ0Rya29QRGRHcWFBbkZ0OGplSlFOLWJXOERjX2M3b0hvS0hCOXl1cmdKdmIwb2NMNGpNdWk0UlJUanc?oc=5)

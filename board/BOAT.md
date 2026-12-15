@@ -1,20 +1,20 @@
-# News board — Wed 16 Dec 01:17 Vilnius
+# News board — Wed 16 Dec 01:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **66** 🇺🇸 🎥 **Coast Guard Gulf fisherman rescue** — The US Coast Guard conducts a dramatic helicopter rescue of an ill fisherman from a trawler in the Gulf of Mexico.
-  - Angle: Dramatic Coast Guard Rescue of Ill Fisherman in the Gulf of Mexico · Show: Coast Guard helicopter hoist
+- **66** 🇺🇸 🎥 **Gulf Coast fisherman rescue** — The Coast Guard rescued an ill fisherman from a trawler in the Gulf of Mexico.
+  - Angle: Dramatic Coast Guard Rescue of Ill Fisherman From Trawler in the Gulf · Show: Coast Guard hoist
   - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPLThRY0ZpdnhhZTJsc3AtbmdjTnVxYW9SdndaSnpHclFzWGQ0aHh4SXNzcnBQMWhqMWQzRi1mUlMwZTNPVm9WTmwtTEVqYVdSVW4yWVVzSzV6VEVBdHNsZHhSSFA2cXk1dUFuS2RnMWhNVm1TaFRjZDFxX25CNEZXNWF1dEpzRGx2amRiT01KeUVITkZlalp0SnFEcmdQa1duUEE?oc=5)
 - **66** 🇺🇸 🎥 **Caught on Camera lithium-ion boat explosion** — Surveillance footage captures a dramatic boat explosion in Massachusetts triggered by damaged lithium-ion batteries.
   - Angle: Caught on Camera: Damaged lithium-ion batteries trigger boat explosion in Massachusetts · Show: caught on camera boat explosion
-  - 2 outlets · first report 3 h ago · YT best: KIMT News 3 451 in 3.4h · [news](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0R6Nm13Sk82am9NaFA4VHhBVTRQQm9PUUlrZ1BzcXd6R1o0YUVXNmpFbkQxWHlBeThJazdXNl9VTDA1UzU3ZFZDenltMGU1TEZZMUVqVjg0Sm41M2R1a0t6R0tFcDliQUNfRzVZWkhMb2Q4WXFsYXg4RWxXTzFiOU9LcnpCeWxhY0YyUG1FWXBMcGVWVEtGYjNIS1ZISUdaQVh1TkswaUozVXY5X0tFT0xLbWNLN2JhZkhoRFM4cDNlZ0Rpay1HZm5TZEFRaDBqS2hadTBBckZDQXEzLWpZdUtvR3dzX0x2a2JQZkxva2FHZlU?oc=5)
+  - 2 outlets · first report 4 h ago · YT best: KIMT News 3 451 in 3.4h · [news](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0R6Nm13Sk82am9NaFA4VHhBVTRQQm9PUUlrZ1BzcXd6R1o0YUVXNmpFbkQxWHlBeThJazdXNl9VTDA1UzU3ZFZDenltMGU1TEZZMUVqVjg0Sm41M2R1a0t6R0tFcDliQUNfRzVZWkhMb2Q4WXFsYXg4RWxXTzFiOU9LcnpCeWxhY0YyUG1FWXBMcGVWVEtGYjNIS1ZISUdaQVh1TkswaUozVXY5X0tFT0xLbWNLN2JhZkhoRFM4cDNlZ0Rpay1HZm5TZEFRaDBqS2hadTBBckZDQXEzLWpZdUtvR3dzX0x2a2JQZkxva2FHZlU?oc=5)
 - **60** 🇺🇸 📹 **American Heritage wreck removal** — The U.S. Coast Guard announces plans to remove the American Heritage shipwreck from the New Orleans riverfront in sections.
   - Angle: Coast Guard Announces Plan to Remove American Heritage Wreck from New Orleans Riverfront · Show: riverfront wreck aerials · Next: Wreck removal commencement
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFdkUUdlNXpTS3RoY3lXRU5KRHZURUYyQTg3bTNpV0dlaHdJR1NTb3YwdFNPS1p5U3FBVUJ2TV9jX1FNeGt6dE9waVJQbWNVRl9OVGpjOVVqVTB4LUVkTElQVHlLLVhhN3ZWT2E0V1daQ2NMTnhHUWg4QVY5SHJOUjJEUGtGdHJCMXlvc0xlNUZFM05vc0VLX1hpNlNVdHVuM19NZWEwdTJBS0k?oc=5)
 - **60** 🇺🇸 📹 **Missing duck hunter Charleston County** — Search teams recovered the body of a missing duck hunter in Charleston County after an empty boat was discovered.
   - Angle: Body of Missing Duck Hunter Recovered in Charleston County After Empty Boat Found · Show: boat search water footage · Next: Coroner final report
-  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNU9oTFo0X0dQRWhwd0FGTVlxR2dBeTVnaXY1MFZmbjRhTkdxWlA1TkNsSHZWN3VKNVNMUlNSOGpBM2hpTmVheHhvQzJsNjhBcU9NWXNfQlljZVoycmdkSzREdnZYNDZqRF81Z1pPWjdVbkZ0U096aVk0bmthTUItdHI0UWI0MEhDVmlEM0JQVm40S1FLSGZDUmJsbnMxWHhBcGQwYXV5cW9EOWdoOUtUUHdxM1BOdw?oc=5)
+  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNU9oTFo0X0dQRWhwd0FGTVlxR2dBeTVnaXY1MFZmbjRhTkdxWlA1TkNsSHZWN3VKNVNMUlNSOGpBM2hpTmVheHhvQzJsNjhBcU9NWXNfQlljZVoycmdkSzREdnZYNDZqRF81Z1pPWjdVbkZ0U096aVk0bmthTUItdHI0UWI0MEhDVmlEM0JQVm40S1FLSGZDUmJsbnMxWHhBcGQwYXV5cW9EOWdoOUtUUHdxM1BOdw?oc=5)
 - **60** 🇺🇸 📹 **New Orleans EMS honors riverboat collision rescuers** — New Orleans EMS honors the first responders who saved lives during the American Heritage riverboat collision known as the Miracle on the Mississippi.
   - Angle: New Orleans EMS honors riverboat collision rescuers dubbed Miracle on the Mississippi · Show: EMS awards ceremony · Next: NTSB final report
   - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3BtVkJMYzVnRXRuaDVzbXgwejNqMHJZZW0yZDhzdndUZTRFSVh5ZGlEMmN1cTNKVzN6RmNSTjU0R0tpTzJfbmdlME5lbHFKQ3hqUVU1Z051dTdxRUtfSThjTTdKNFlOZVVVVzBwZXFtUW1IUDRmY2RGTlVYYXpYQnJiZHU1YkprY3c?oc=5)
