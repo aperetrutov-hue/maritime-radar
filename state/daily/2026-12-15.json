@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -405,6 +405,34 @@
    "score": 25,
    "story": "coast-guard-cutter-richard-etheridge-interdiction",
    "title": "Coast Guard Cutter Richard Etheridge crew member aboard interdicted vessel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "eamonn-holmes-funeral",
+   "title": "Veteran broadcaster Eamonn Holmes has been remembered as “the boy from Titanic town who became a titan of broadcasting”, during his funeral mass in Belfast. #eamonnholmes #uknews",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "po-aurora-technical-delay-rotterdam",
+   "title": "P&O Cruises Aurora Returning to Southampton a Day Late After Technical Issue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "navy-smuggling-arrests-myanmar",
+   "title": "Navy arrests 11 with huge cement, diesel while smuggling to Myanmar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "california-oil-covered-birds",
+   "title": "Hundreds of oil-covered birds found along California's coastline",
    "us": true
   }
  ],
