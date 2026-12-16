@@ -1,5 +1,5 @@
 {
- "ai_calls": 373,
+ "ai_calls": 375,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,11 @@
    "conf": 95,
    "reason": "Sanctioned Iranian shadow fleet ship evading US naval blockades and sanctions",
    "title": "Sanctioned Iranian Ship RAMA 3 Reportedly Reaches Malaysia After Crossing US Naval Blockade"
+  },
+  {
+   "conf": 90,
+   "reason": "Refers to a diplomatic or armed conflict declaration involving nations.",
+   "title": "Ukraine declared war on Libya"
   }
  ],
  "items": [
@@ -1345,6 +1350,83 @@
    "score": 5,
    "story": "vanceboro-head-injury-incident",
    "title": "Small grill fire on Piney Neck Road, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "army-autonomous-cargo-ship-charleston",
+   "title": "Army Autonomous Cargo Ship Leaves Charleston With Four Aboard; Shore Operators Can Steer Remotely",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "philippine-coast-guard-medevac-leyte",
+   "title": "Coast Guard rescues 4 sailboat passengers off Dumaran, Palawan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-titan",
+   "title": "Titanic artefacts go on display as exhibition opens in Ingliston",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "saam-atalaya-panama-fleet",
+   "title": "SAAM Towage deploys 70-tonne tug in Panama to improve Neopanamax vessel handling",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "explora-ii-canary-islands-itinerary",
+   "title": "Scenic Reveals Ikon’s Helicopter Program Ahead of Slipway Launch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "icon-of-the-seas-port-of-miami",
+   "title": "Celebrity Orders Nirvana-Class Newbuilds at Chantiers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "uss-missouri-drydock-maintenance",
+   "title": "US Navy Lays Keel For New Arleigh Burke-Class Destroyer USS John F. Lehman",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dnv-noise-class-notations-rs-atlantico",
+   "title": "Robotic Hull Cleaning By Neptune Robotics To Be Assessed By DNV Under Singapore Maritime Programme",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Cruise passenger charged with murder after woman found dead in cabin",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Oman says oil spill from stranded tanker has affected some beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "icon-of-the-seas-port-of-miami",
+   "title": "Celebrity Cruises Orders Two Nirvana Class Cruise Ships",
    "us": true
   }
  ],

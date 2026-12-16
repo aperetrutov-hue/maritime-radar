@@ -1339,10 +1339,11 @@
   "brk_score": 45,
   "first_seen": "2026-12-16T12:59:37+00:00",
   "headlines": [
-   "Army’s Autonomous Cargo Ship Leaves Charleston With Four People Aboard"
+   "Army’s Autonomous Cargo Ship Leaves Charleston With Four People Aboard",
+   "Army Autonomous Cargo Ship Leaves Charleston With Four Aboard; Shore Operators Can Steer Remotely"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T12:59:37+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zc0VyRG9UYXh3V0dXZ2lkUEU0REdYRXFoQmdpMmxhUF90QVpLWGVCSXBNQUJJNlJKLWp3TEFJM3B2RFd2RThkREdXSDZxdnlKWkIwZFVxMmxvaDM4M0dUbnh3c1BhQ2JsZ2Y1TFE0QjE?oc=5",
    "published": "2026-12-16T12:39:15+00:00",
@@ -1356,11 +1357,17 @@
     "published": "2026-12-16T12:39:15+00:00",
     "source": "International Business Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T12:29:57+00:00",
+    "source": "Tech Times",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "International Business Times"
+   "International Business Times",
+   "Tech Times"
   ],
   "title": "Army’s Autonomous Cargo Ship Leaves Charleston With Four People Aboard",
   "topic": "Army autonomous cargo ship",
@@ -5059,43 +5066,6 @@
   ],
   "title": "Fire breaks out aboard cargo ship at Ünye Port",
   "topic": "Cargo ship fire at Unye Port",
-  "us": false
- },
- "cargo-ship-grounded-turkey-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T01:56:03+00:00",
-  "brk_score": 55,
-  "eff": -1,
-  "first_seen": "2026-12-09T01:56:03+00:00",
-  "headlines": [
-   "Critical wait on the grounded ship! Governor Gül gave a time for the rescue.",
-   "This is how those stranded on the ship in Sarıyer were rescued."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T13:13:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFRqVXQyUm4wVlBCZ0lRMjA2VFFyNFlSRWZ3d1R0MHVuRTB0Ym1pZU1MWW9ZalRVVFhOUW8tV1RSTVVnYkFtVk5PZFotNW9lV0VhQ3dJWmdyNUhNRldzRWRIUmQyTVlOQjQ3dGRyd1J6dmRPcjdkaU5mYVVZUGxueHNEdXV6YW8?oc=5",
-   "published": "2026-12-09T01:48:22+00:00",
-   "title": "Critical wait on the grounded ship! Governor Gül gave a time for the rescue."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUV2bkJEMnJPcFZURnB3c2l3dnJmT2tMMF9EbVRSSTA5dmo5MUxnNERXbnItVkdNZ3QtRnhWRE9WcHdXRUQzbk1DWEptWXVLY3NVaXFNbnRaZjl1VlJWWjhhd01TeVRmZnJWRE1oci1JeDNkZ0t6LXlZYmlnOEo5cFNLWFI0aEpqS2c?oc=5",
-  "names": [],
-  "one_line": "A rescue operation successfully brought ashore people stranded on a ship in Sarıyer following a maritime incident.",
-  "recent": [
-   {
-    "published": "2026-12-09T01:48:22+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   }
-  ],
-  "score": 62,
-  "sources": [
-   "Haberler.com"
-  ],
-  "title": "This is how those stranded on the ship in Sarıyer were rescued.",
-  "topic": "Cargo ship grounding rescue",
   "us": false
  },
  "cargo-ship-grounding-norway": {
@@ -10540,10 +10510,11 @@
   "headlines": [
    "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
    "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
-   "World’s First Car Carrier To Receive Two DNV Noise Reduction Class Notations"
+   "World’s First Car Carrier To Receive Two DNV Noise Reduction Class Notations",
+   "Robotic Hull Cleaning By Neptune Robotics To Be Assessed By DNV Under Singapore Maritime Programme"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNNlpaQUpaSTRxXzZVYm12VGx0RHVKN0M1T0tNUm5LcFhxWEpwS2pCNFBpTlNPY1ZHWFhrNk5OLXVyNTZIcS1pbUpGdUJjOUNCYWs5WE1CbVluWXdNc28yQ0QyY0FCMFZuYlY3WXF1WEUzUnE5cWhvUDFCcEg?oc=5",
    "published": "2026-12-16T11:42:28+00:00",
@@ -10557,6 +10528,11 @@
   "recent": [
    {
     "published": "2026-12-16T11:42:28+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T11:38:08+00:00",
     "source": "Marine Insight",
     "trade": false
    }
@@ -11540,14 +11516,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T11:51:41+00:00",
   "headlines": [
-   "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather"
+   "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather",
+   "Scenic Reveals Ikon’s Helicopter Program Ahead of Slipway Launch"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T11:51:41+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/explora-adjusts-canary-islands-itinerary-due-to-adverse-weather/",
-   "published": "2026-12-16T11:31:26+00:00",
-   "title": "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-reveals-ikons-helicopter-program-ahead-of-slipway-launch/",
+   "published": "2026-12-16T13:08:15+00:00",
+   "title": "Scenic Reveals Ikon’s Helicopter Program Ahead of Slipway Launch"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/explora-adjusts-canary-islands-itinerary-due-to-adverse-weather/",
   "names": [],
@@ -11555,6 +11532,11 @@
   "recent": [
    {
     "published": "2026-12-16T11:31:26+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-16T13:08:15+00:00",
     "source": "Cruise Industry News",
     "trade": true
    }
@@ -16441,24 +16423,39 @@
   "eff": 50,
   "first_seen": "2026-12-16T05:35:57+00:00",
   "headlines": [
-   "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]"
+   "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]",
+   "Celebrity Orders Nirvana-Class Newbuilds at Chantiers",
+   "Celebrity Cruises Orders Two Nirvana Class Cruise Ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMjZrSVZGWk9pWHU5Ry1Zd1VuQlNFNllvT2JBeFlZX0NHaG9KUUJ5YXJGVW9TbWpWRmFINkZCT1EybkJLcklVQlpMdGJxU0ZOQWhxMjlTaGVTbldFdEIzLWpBc3VSSm5JU0pxc1A5ZWszSDlaQXdJQjVFbUhZSHVSMkM2UzFPZlc4dXAzYi1WSy14c3dMdWpqWjg3cnJDR1ZOYmhlVF9Sb09tRTVMUlY2d2xFWHB2T1JYMVlnVDgwaUFZRzR3MnlNOG5Md29iUzk1ZnJteVBlQmJOakdTdXNacUtHSGliaUpyYll5ZFR2ZWlZdy1XWkpxV290bmtoSG5vMkZHOHd4ejM?oc=5",
-   "published": "2026-12-15T11:59:38+00:00",
-   "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGpfSURBa1FoWVlOaktOTmJLR1A2RjdXTzdELW5ka2lhcm5aZDhpaXVNZjgwWi1DQ1hyTGZqcm5obENPb1N3NXZYb1FiTV9KZkNES2dPNlNrZlN1dHhkV05hbzBlV1RDNFc3QTZsTU02OERCX3hZOXRyVFNpTDlsR0p6cjJmN2M?oc=5",
+   "published": "2026-12-16T13:25:37+00:00",
+   "title": "Celebrity Cruises Orders Two Nirvana Class Cruise Ships"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMjZrSVZGWk9pWHU5Ry1Zd1VuQlNFNllvT2JBeFlZX0NHaG9KUUJ5YXJGVW9TbWpWRmFINkZCT1EybkJLcklVQlpMdGJxU0ZOQWhxMjlTaGVTbldFdEIzLWpBc3VSSm5JU0pxc1A5ZWszSDlaQXdJQjVFbUhZSHVSMkM2UzFPZlc4dXAzYi1WSy14c3dMdWpqWjg3cnJDR1ZOYmhlVF9Sb09tRTVMUlY2d2xFWHB2T1JYMVlnVDgwaUFZRzR3MnlNOG5Md29iUzk1ZnJteVBlQmJOakdTdXNacUtHSGliaUpyYll5ZFR2ZWlZdy1XWkpxV290bmtoSG5vMkZHOHd4ejM?oc=5",
   "names": [
    "Icon of the Seas"
   ],
   "one_line": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-16T13:04:38+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-16T13:25:37+00:00",
+    "source": "Cruise Fever",
+    "trade": false
+   }
+  ],
   "score": 50,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Cruise Industry News",
+   "Cruise Fever"
   ],
   "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]",
   "topic": "Icon of the Seas arrives in Miami",
@@ -17824,32 +17821,26 @@
   "eff": 67,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Bulgaria proceeds with salvage plan; tanker’s owner failed to respond",
    "Inspections of stranded Kairos continue, ahead of towing attempt",
    "RIOSV-Burgas checks air around the ship „Kairos“ in Sozopol",
    "Divers continue inspecting the grounded Kairos tanker near Sozopol",
    "BNR Burgas reports on water monitoring near the tanker Kyros",
-   "No air pollution in Sozopol from the damaged tanker Kairos"
+   "No air pollution in Sozopol from the damaged tanker Kairos",
+   "Oman says oil spill from stranded tanker has affected some beaches"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-15T00:42:01+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFM2cU4ta2VVejFvck1oeFF3T2hjMngxbWlEdnlBeFVjVnJUUnk2LUZ0X3RER1ZjSEIxWlpjVmN2WnpNVHJ6dkQ3UXA3RjU5emdhX0M2a2hiaHBNVEJFN0ZuNzBXRUZxNHUxVHdMaFZuYnFtM3VmdTBIYUQ2bjJZNW9Oa2RReFBkQjBHX3V4Q0piNUpsRXdQX3BtWTlsRVc4SHUtVlZLcmbSAa4BQVVfeXFMTU9zRWREelJDcHQtNGJRTnRQWHRObjhoNDlzQko1ZVFUelRlbF91NjVFdG5rTUk0bXJndFpqNUplSnBzcU9HVWg3azNQX1NtNHEtU2Q5YXdJSlNldnF6cllqdnBaX2hGeE1FSkplc1pTMmY4VmVZUFYzQVlBVzJNNTAwSGxMdnlYR2RNbjI2eHZ3cGJjS3Fkek1mbjh4T0VFTkRoV0hlSUdNODVMQm1n?oc=5",
-   "published": "2026-12-14T14:55:36+00:00",
-   "title": "No air pollution in Sozopol from the damaged tanker Kairos"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlRaRzJZWFJDNGlKOTZ4MzJ4RnB0NE1sb2dROHBsOHJpZzA0RmRZU0d0aWloX2czYUFjb1JzS0w5VWVnU3p0YTBpZWt1TC1KSE4wNUdkaWduSzJINlF1bTNnVlI4MnVzM3lWWXU2Z05ZZEZ3MFY5dU5uWUVGWlIyRWpteDhsXzhseUo3NERvWTJRbURScXdGZWRtcmlRSDJjQVlIRjFBYldzT010dkoxaEVn?oc=5",
+   "published": "2026-12-15T18:13:13+00:00",
+   "title": "Oman says oil spill from stranded tanker has affected some beaches"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
    "Kairos"
   ],
   "one_line": "A military helicopter rescues the final two crew members from the grounded tanker Kairos near Sozopol.",
-  "recent": [
-   {
-    "published": "2026-12-14T14:55:36+00:00",
-    "source": "BurgasMedia",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 75,
   "sources": [
    "BurgasMedia",
@@ -17857,7 +17848,8 @@
    "Insurance Marine News",
    "БТА",
    "The Maritime Executive",
-   "The Sofia Globe"
+   "The Sofia Globe",
+   "Perspectify"
   ],
   "title": "Military helicopter takes last two crew members off grounded tanker Kairos near Sozopol",
   "topic": "Kairos tanker grounding Sozopol",
@@ -20365,47 +20357,6 @@
   ],
   "title": "Three people, including two children, were seriously injured early Sunday when a car crashed into their home, according to Cobb County police. #atlantanewsfirst #crimewatchatlanta",
   "topic": "Car crashes into Mableton home",
-  "us": true
- },
- "macon-road-fatal-halloween-motorcycle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-09T09:31:16+00:00",
-  "headlines": [
-   "Woman arrested for fatal Halloween motorcycle crash on Macon Road",
-   "Motorcycle Crash Stalls Traffic on Avent Ferry Road Near Athens Drive High School in Raleigh"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T13:04:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFV6dG4zZ01lV2R5UGlyVTU1ZUMzTmQyNmpLNE4xRnFtUlRuWUpZYkIybW0xVlVWMzZSQU9mZ1BjNmJlYUlla2tYaE14dEQtb3hYcS1XZWlsSW01TllkZk5zSHFlMjM5amFXTjgyV2Zqc1N4M19JU0h6TWdfZHZHQ2dJOEZWZkNNanVJQkxqTUZiTFM2ODF4Z3Z3?oc=5",
-   "published": "2026-12-09T12:51:00+00:00",
-   "title": "Motorcycle Crash Stalls Traffic on Avent Ferry Road Near Athens Drive High School in Raleigh"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHJ6RnFQdFRtSmpKTWJRZjNsOFNHbTFyS2laNy1hUXUxYU9ZUjhmYktpLWJoSUYtMl9Fb01YNURMdkE3ZXd5V2xIWENaQk1QRHBiNGVjQTRoR1VEQ19GVlFvV0JGajRaR29YUHRUdkhueDlhd0Y4dUNGR3BwSEFodlItWG9jOE5IOFBpOWVia3ZuOURqTVpEeEtJTjdndDRuNllRVTJ4SGlaZXZkNEcwS2dmeFdHMmJzSWRzc2FjY3RnTERyOHc?oc=5",
-  "names": [],
-  "one_line": "A woman has been arrested in connection with a fatal Halloween motorcycle crash on Macon Road.",
-  "recent": [
-   {
-    "published": "2026-12-09T01:40:16+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T12:51:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "Wisevoter"
-  ],
-  "title": "Woman arrested for fatal Halloween motorcycle crash on Macon Road",
-  "topic": "Fatal Halloween motorcycle crash arrest",
   "us": true
  },
  "macys-titanic-exhibition-herald-square": {
@@ -23580,38 +23531,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-06T02:26:34+00:00",
-  "brk_score": 92,
+  "brk_at": "2026-12-16T13:28:45+00:00",
+  "brk_score": 95,
   "eff": 92,
   "first_seen": "2026-12-02T17:51:31+00:00",
   "headlines": [
-   "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
    "Cruise Ship Passenger From Texas Indicted In Fatal Room Attack After Dinner Argument",
    "Federal grand jury indicts man accused of killing wife aboard MSC cruise ship",
    "Galveston cruise ship death: Man accused of killing wife aboard MSC Seascape pleads not guilty",
    "Cruise ship homicide suspect allegedly struck, strangled wife after argument: Officials",
-   "Cruise ship killing: Judge orders stepbrother be taken into US Marshals' custody"
+   "Cruise ship killing: Judge orders stepbrother be taken into US Marshals' custody",
+   "Cruise passenger charged with murder after woman found dead in cabin"
   ],
   "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-15T20:42:20+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0hXdXlxeXhQUWlMZ0sxMEg1OE9MVWxRWkEyUXU5UE1aYzlaaVZydWxLUk1oR2MwNzNmSmRQUFZMOXMxbXU2V0VKQkZqM29FWTNVcjlSVzE3M05NV0kwdjhyVlJqejlmNWdfM3B4LWxLcXB3eXlJRWVCckl4VV9lYkUzbEZPVGgzaVBwQUpmM0FYTnpVQkpITzdmTHlnMTTSAaQBQVVfeXFMUDRPQ0ZMLUpEYVZmd0dJeTQ0ZkpGV21XLTlKc0REOG9HSWQ4cVZJR0k3MS02OG5WaG1maWJqVTA1eElySDdaUG8yM1hES2ZMNlB1d3RzOUZQR3hzMkdyWXd0RmVuRzZyZFVPTXc4TDE2dVZSQ3lmMU04TjNfT0l4bEZjX2JUcFkwVXEzOU1rd3lRR2xLbWU1cmtKVzNFTkNRZ05FeFA?oc=5",
-   "published": "2026-12-15T09:35:16+00:00",
-   "title": "Cruise ship killing: Judge orders stepbrother be taken into US Marshals' custody"
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOUTdNdWx0bGZ4WDI3Q0lwdDA1RGNuTFhoazJwaUZINW5oVW41b1Q3T25ZcFR3U1VpSEZ5WW5JRnJ2Zk1aTkNHTDFYMkw3N1c5MVYxY21iWTlZbXlLWVBLbWVIbUdQTmVPWkFLQjJOZEQ0OG5mWmpSRFUxTmMtSU9CRGc3LVJfWjlRYUdXM2FWQldESE9nX1RGVjRVVGl2T2d0MkZTMUFRRTdvRUhCelZubngtNjc4eVd2MnRpNldLUHdyX0FIMWEwVnpLN1lMMjd1WS1aamRWNWdHeWlBWUJCLWJDUDRDVFlWWHBPTG5IUGVqYzdPbnd4LUxCZlBkWVRSMEgzMUNHZGNxYTFvYWh6MkRFV05Tb3VBUUZOWQ?oc=5",
+   "published": "2026-12-16T03:58:10+00:00",
+   "title": "Cruise passenger charged with murder after woman found dead in cabin"
   },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZEl1TGlVVWpUOWlxVzl0enA0Y3FTNld1aHFrZzVHQXd1czZBS0xlVHVVRUtQVVF2dDVBdTBCLXo5djdQTGFHekQ5VkU0WG9wQWl2MjJPTF9jX3AzeGpVcU5zdE5Cdkk0cWNnVDNNWDhjdk5odVJQbDdDY21CVzFCTm44d0Q0VkFNNk42bFNldG05UDhnbXM4c3diUzRrMlhybm14VzFVMHVIa21wOVNoOS13V0NSeTJYWHJ1aURlZ1Q0WnM0RTk4R0l4V1h5X0gw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOUTdNdWx0bGZ4WDI3Q0lwdDA1RGNuTFhoazJwaUZINW5oVW41b1Q3T25ZcFR3U1VpSEZ5WW5JRnJ2Zk1aTkNHTDFYMkw3N1c5MVYxY21iWTlZbXlLWVBLbWVIbUdQTmVPWkFLQjJOZEQ0OG5mWmpSRFUxTmMtSU9CRGc3LVJfWjlRYUdXM2FWQldESE9nX1RGVjRVVGl2T2d0MkZTMUFRRTdvRUhCelZubngtNjc4eVd2MnRpNldLUHdyX0FIMWEwVnpLN1lMMjd1WS1aamRWNWdHeWlBWUJCLWJDUDRDVFlWWHBPTG5IUGVqYzdPbnd4LUxCZlBkWVRSMEgzMUNHZGNxYTFvYWh6MkRFV05Tb3VBUUZOWQ?oc=5",
   "names": [
    "Jason Leon Watford"
   ],
-  "one_line": "A man is taken into custody in connection with a woman's death aboard the cruise ship MSC Seascape.",
+  "one_line": "A cruise passenger has been charged with murder after a woman was found dead inside a cabin.",
   "recent": [
    {
-    "published": "2026-12-15T09:35:16+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-16T03:58:10+00:00",
+    "source": "WPDE",
     "trade": false
    }
   ],
-  "score": 92,
+  "score": 95,
   "sources": [
    "Daily Mail",
    "ABC News - Breaking News, Latest News and Videos",
@@ -23627,10 +23578,11 @@
    "Tampa Free Press",
    "Houston Public Media",
    "Yahoo",
-   "6abc Philadelphia"
+   "6abc Philadelphia",
+   "WPDE"
   ],
   "started": "2026-11-09T08:00:00+00:00",
-  "title": "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
+  "title": "Cruise passenger charged with murder after woman found dead in cabin",
   "topic": "Suspected murder on cruise ship",
   "us": true
  },
@@ -28354,35 +28306,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T04:20:59+00:00",
-  "brk_score": 35,
+  "brk_at": "2026-12-16T13:28:45+00:00",
+  "brk_score": 40,
   "eff": 35,
   "first_seen": "2026-12-16T04:20:59+00:00",
   "headlines": [
-   "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel"
+   "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel",
+   "Coast Guard rescues 4 sailboat passengers off Dumaran, Palawan"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T04:20:59+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUNWdFQ2TWtobkI5LVJvTkU0aEtSejBETHl3QlUyV29uVVgtODE4ZTVPUnpOUGFMS0NpaldqM2U3dTBxSlptdFhJSTh2a1NYaWRpLTNFZGtFX1RfSjFhWVkxam9TX3oyN2tyUGJ3NHJoSHVjYzNDWExSNWpTc2tkelY1MmNrWjJRd0c1ZA?oc=5",
-   "published": "2026-12-16T03:08:00+00:00",
-   "title": "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZm9oRWtZOC12RVp1MDJlUGxieVpUSGdMV1Vua182a3RIcGZqT1JLQlNvN21DYW1XMXJYeHdtQjhaRC0yUHVYSDBDb1dBZWc5YTlPNktydTZEXzFJRG1BenFIbXNrenpQdW5ZcW1iMk03MXoxQTBKdXB1Y0hMUFVYcEhCemc0RnRNMHJUWlNldGczaDVFcFQ4eXNJYlhTLXBw0gGmAUFVX3lxTFBGVVJOOFJMVlBvQTlab0ZBVEJIWUNaUnBwMmRUMTd6N21QVHJ2MDhnOEV3V0ZuTzdaUlR5SmxjaHZmZTdYcnZMQmdyYjdwT09LTzdLb2JuS2pSSU9pUnF4aGVPNnVTYlFpemxSQXUyb01RSzROSG5yc1JPelFfcjZNeGoxQkdPOUlGd1VfTFlvVFFtZzMwXzduSmRTekhuZTMwTnlwd3c?oc=5",
+   "published": "2026-12-16T12:48:00+00:00",
+   "title": "Coast Guard rescues 4 sailboat passengers off Dumaran, Palawan"
   },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUNWdFQ2TWtobkI5LVJvTkU0aEtSejBETHl3QlUyV29uVVgtODE4ZTVPUnpOUGFMS0NpaldqM2U3dTBxSlptdFhJSTh2a1NYaWRpLTNFZGtFX1RfSjFhWVkxam9TX3oyN2tyUGJ3NHJoSHVjYzNDWExSNWpTc2tkelY1MmNrWjJRd0c1ZA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZm9oRWtZOC12RVp1MDJlUGxieVpUSGdMV1Vua182a3RIcGZqT1JLQlNvN21DYW1XMXJYeHdtQjhaRC0yUHVYSDBDb1dBZWc5YTlPNktydTZEXzFJRG1BenFIbXNrenpQdW5ZcW1iMk03MXoxQTBKdXB1Y0hMUFVYcEhCemc0RnRNMHJUWlNldGczaDVFcFQ4eXNJYlhTLXBw0gGmAUFVX3lxTFBGVVJOOFJMVlBvQTlab0ZBVEJIWUNaUnBwMmRUMTd6N21QVHJ2MDhnOEV3V0ZuTzdaUlR5SmxjaHZmZTdYcnZMQmdyYjdwT09LTzdLb2JuS2pSSU9pUnF4aGVPNnVTYlFpemxSQXUyb01RSzROSG5yc1JPelFfcjZNeGoxQkdPOUlGd1VfTFlvVFFtZzMwXzduSmRTekhuZTMwTnlwd3c?oc=5",
   "names": [],
-  "one_line": "The Philippine Coast Guard swiftly rescued a passenger experiencing a medical emergency aboard a Leyte-bound vessel.",
+  "one_line": "The Coast Guard rescued four sailboat passengers off Dumaran in Palawan.",
   "recent": [
    {
     "published": "2026-12-16T03:08:00+00:00",
     "source": "Daily Tribune",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T12:48:00+00:00",
+    "source": "Inquirer.net",
+    "trade": false
    }
   ],
-  "score": 35,
+  "score": 40,
   "sources": [
-   "Daily Tribune"
+   "Daily Tribune",
+   "Inquirer.net"
   ],
-  "title": "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel",
+  "title": "Coast Guard rescues 4 sailboat passengers off Dumaran, Palawan",
   "topic": "Passenger medical emergency rescue",
   "us": false
  },
@@ -30855,14 +30814,15 @@
   "headlines": [
    "SAAM Atalaya Joins SAAM Towage Panama Fleet",
    "Panama Canal Christens Three Hybrid Tugboats, Completing Fleet of Ten Units",
-   "SAAM Towage strengthens Panama fleet with upgraded SAAM Atalaya tug"
+   "SAAM Towage strengthens Panama fleet with upgraded SAAM Atalaya tug",
+   "SAAM Towage deploys 70-tonne tug in Panama to improve Neopanamax vessel handling"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T09:26:36+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDIwMnRfMDE4ODJXdkd4NFZHTzBRMi1tZ2lvNGpwYU9lOEdsb2VUUGFibHd3ZmRUWjJMY0hWUEl6UHU3dGpkX2lWek4zMENiNDY4Sjl2Q2RXUEU4WTRPNzc1ZWR2dWs2MF9rSHFZSURQZklDUmM4MkxVYlNKVGQzU0NEakNETzhNOHlGNGt0SzE5NFBTVmJQZjJpSQ?oc=5",
-   "published": "2026-12-16T09:00:51+00:00",
-   "title": "SAAM Towage strengthens Panama fleet with upgraded SAAM Atalaya tug"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3JVSkxkY1hrTnFkUmlkOWtBTWNvLTNFZVpoUE8tZkJNNGZHWlVQSnRiS2VRbVpXblJCeElBNVgtMzFMektDQ0EydXEzSXVqcnFDelJqTEFES2wxY3hfMHF5djBNN1Myb0RMSnB6bjlGUm5oQUVzUWo4eWNtLW5Xb1dZSm1yU2pEYnVzbEpmS29yRDVFX0pfM1Bfa0dmdWxxNnIyR3FiTQ?oc=5",
+   "published": "2026-12-16T10:36:37+00:00",
+   "title": "SAAM Towage deploys 70-tonne tug in Panama to improve Neopanamax vessel handling"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakx6bkFfWTFlOWdxVWtTTGU0azBfYnUyS0czMjFHU25lelNrVE9FTDBiaTNFU1NOX3BRWlVvdzUzRjY1T1V1SGVSaHFtUzJnX3JkVDRaZC16TXQtQTRRSEJHRjU5b2F6S0lsV2lXYV81MnJ1TVdfbG94bnpoLTI1QzV0R3ROdlVORVhrOXJQN3c2eEowYlVaTHBLNm9NcHFVZWFhOEk0QWNaVHNLMGRBMk9GMnVvMmpUblRBYklB?oc=5",
   "names": [],
@@ -30872,13 +30832,19 @@
     "published": "2026-12-16T09:00:51+00:00",
     "source": "Container News",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T10:36:37+00:00",
+    "source": "Breakbulk.News",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "MarineLink",
    "Data Portuaria",
-   "Container News"
+   "Container News",
+   "Breakbulk.News"
   ],
   "title": "Panama Canal Christens Three Hybrid Tugboats, Completing Fleet of Ten Units",
   "topic": "New tugboat in Panama",
@@ -36554,16 +36520,16 @@
   "eff": 45,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Broadway’s ‘Titaníque’ Announces National Tour for 2027",
    "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers",
    "How many passengers and crew members were aboard the Titanic?",
    "What happened to the Titanic’s musicians during the sinking?",
    "Why James Horner Won Two Music Oscars for Titanic",
-   "Biltmore announces Titanic exhibit with 200+ artifacts, stories, more"
+   "Biltmore announces Titanic exhibit with 200+ artifacts, stories, more",
+   "Titanic artefacts go on display as exhibition opens in Ingliston"
   ],
   "hot": "titanic-titan",
   "kind": "past_story",
-  "last_seen": "2026-12-16T11:15:13+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUV2bGhsaEFmWGZOUGNyNzZuM2ZMd05sb2lJTkdoVUZwbEdqaER2ZzUzTF9lVXRtaEVjMzd2Y0pxT3lEZy1OLVZROW15T0dxTkd3Z1lfNjVNNk4ySEhSNFpwbU1YT1dQTUgxOXpybnFzZmRRaGVjUUdTSFF6MU5ReTNRQTRxTk8zN1c4Nlg3RUJWaTg?oc=5",
    "published": "2026-12-16T11:00:00+00:00",
@@ -36580,6 +36546,11 @@
    {
     "published": "2026-12-16T11:00:00+00:00",
     "source": "Cardinal & Pine",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T07:01:18+00:00",
+    "source": "ScottishNews.com",
     "trade": false
    }
   ],
@@ -38555,21 +38526,37 @@
   "breaking": false,
   "eff": 31,
   "first_seen": "2026-12-11T12:45:56+00:00",
-  "headlines": [],
-  "hot": null,
+  "headlines": [
+   "US Navy Lays Keel For New Arleigh Burke-Class Destroyer USS John F. Lehman"
+  ],
+  "hot": "uss-missouri-drydock-maintenance",
   "kind": "past_story",
-  "last_seen": "2026-12-11T12:45:56+00:00",
+  "last_seen": "2026-12-16T13:28:45+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/uss-john-f-lehman-keel-laid-ingalls/?utm_source=rss&utm_medium=rss&utm_campaign=uss-john-f-lehman-keel-laid-ingalls",
+   "published": "2026-12-16T12:13:25+00:00",
+   "title": "US Navy Lays Keel For New Arleigh Burke-Class Destroyer USS John F. Lehman"
+  },
   "link": "https://youtu.be/cTSzYhPTxGI",
   "names": [
-   "USS Missouri"
+   "USS Missouri",
+   "John F. Lehman"
   ],
   "one_line": "The historic battleship USS Missouri returns to a Navy dry dock for preservation and maintenance.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-16T12:13:25+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
   "score": 74,
-  "sources": [],
+  "sources": [
+   "Marine Insight"
+  ],
   "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
   "topic": "Battleship Missouri drydock maintenance",
-  "us": false,
+  "us": true,
   "yt": [
    {
     "channel": "Final Berth",
