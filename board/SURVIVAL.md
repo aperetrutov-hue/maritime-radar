@@ -1,14 +1,11 @@
-# News board — Wed 16 Dec 14:20 Vilnius
+# News board — Wed 16 Dec 14:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **72** 🇺🇸 🎥 🟢 open field **Arizona backcountry 911 text rescue** — A 911 text message sparked a nighttime helicopter rescue of a missing man in the Arizona backcountry.
   - Angle: 911 text sparks dramatic nighttime helicopter rescue of missing man in Arizona backcountry · Show: nighttime helicopter rescue
-  - 2 outlets · first report 8 h ago · YT best: FOX 10 Phoenix 15K in 7.7h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXAzbVpFMHVfc0xjbUJCSVduNHZyUkxsbXFaVUJMdHEzNHhoM3djMko4VU1CenF5VkRXWjk3cExjeXhYUEo3ZGhTUmhsTDNSYWFjYlFEemJfd0FaZzZtbXFrSmV0WVJ5bldfS2Z3ME1qVER6VXlSTjQyVmczbjlCRXFsZ1A2b0U5Q2ZacFVyUnpSNE5nWm9MbXhkYk9vdWhKSGFFWnFvY19Cdw?oc=5)
-- **62** 🇺🇸 📹 **Dragontail Peak climber body recovered** — Search teams recovered the body of climber Justin Sackett from Dragontail Peak in the Enchantments after weather delays.
-  - Angle: Body of Climber Justin Sackett Recovered From Dragontail Peak After Weather Delays · Show: mountain rescue aerials · Next: Coroner report
-  - 4 outlets · first report 39 h ago · YT best: NCWLIFE Channel 82 in 9h · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZk1nV1l5WG5VMGp5MV9wVkdfOHJxdHUyVnZkZ0dCUFpRSVdlQXpYUnNRRzAwRm00QWVTdDRBNzY2VktLNUNyUGJObmlNcUg2UlVQLVozbE11bXBXdkVpZHZDb3ZTcGJkX0dFRWJrUFZ0dllkdHBYNVpOcXZ2LTdCQzZERTBySFdYdVFESjZrajZQZklRZGFpRklJS3dTeVlISnI5NklnanJKMnpUQ3NNVjJKZk1UakJadDU5eWR0RW9tRGsxMGx6UHBhVUNzM29zVzNB?oc=5)
+  - 2 outlets · first report 9 h ago · YT best: FOX 10 Phoenix 15K in 7.7h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXAzbVpFMHVfc0xjbUJCSVduNHZyUkxsbXFaVUJMdHEzNHhoM3djMko4VU1CenF5VkRXWjk3cExjeXhYUEo3ZGhTUmhsTDNSYWFjYlFEemJfd0FaZzZtbXFrSmV0WVJ5bldfS2Z3ME1qVER6VXlSTjQyVmczbjlCRXFsZ1A2b0U5Q2ZacFVyUnpSNE5nWm9MbXhkYk9vdWhKSGFFWnFvY19Cdw?oc=5)
 - **56** 🇺🇸 📹 **Tibble Fork Reservoir sledding helicopter rescue** — A man was rescued by helicopter following a severe sledding accident near Tibble Fork Reservoir.
   - Angle: Man Rescued by Helicopter Following Sledding Accident Near Tibble Fork Reservoir · Show: helicopter rescue video
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWF6Uy1WN0RjemJ5LS01X3UxWk4zZG81ZlFadHZ3OC01ZUFneVZXRG1OUEg3aHY3MHlOS20xRW9XX2VZLWxEQ2MzWDZMR2tnVHJqQVZ4QUZoNnhJRHczS2dmdlI1ZGRaay1Ycks3SkhUY3pLRkJZLWh4LXpGd3BwNURvUUc1Rm5rYnRRV0o0SVHSAZYBQVVfeXFMTnRPYTRSZkppTlVBSWtXQXFQODBTamJUaDlSUzdVZXBKX1N2QUNpVG1fXzEzNDFzMy1TZWJ0QWhuLTA3ZExZZG93RkZtWWs4S0xrR0ZpUTdESERmWVdjdVRBdkc1b3R2QXBMSTJ3VXFSTUhERk5EWEZ3c2x3eVdlOWFPRHlia3ZaT3N6ZlFpdy1sSkFYUERB?oc=5)

@@ -1,11 +1,11 @@
-# News board — Wed 16 Dec 14:20 Vilnius
+# News board — Wed 16 Dec 14:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
-- **88** 🇺🇸 🎥 **Indianapolis 13-vehicle pileup crash** — At least two people were killed in a massive 13-vehicle pileup crash on I-69 in Indianapolis amid slick conditions.
-  - Angle: 2 Dead in Massive 13-Vehicle Pileup on Indianapolis I-69 · Show: dashcam crash aftermath · Next: Traffic reopening report
-  - 11 outlets · first report 25 h ago · YT best: Global Storm Desk 131K in 15.2h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5)
+- **88** 🇺🇸 🎥 **Indianapolis 13-vehicle pileup crash** — At least 2 people were killed in a massive 13-vehicle pileup crash on I-69 in Indianapolis amid slick black ice conditions.
+  - Angle: 2 Dead After Massive 13-Vehicle Pileup on I-69 in Indianapolis Amid Slick Conditions · Show: dashcam and crash pileup footage · Next: State police crash reconstruction report
+  - 11 outlets · first report 26 h ago · YT best: Global Storm Desk 134K in 16.8h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5)
 - **82** 🇺🇸 🎥 **CHP shooting 10 Freeway Rosemead** — A knife-wielding man was fatally shot by CHP officers on the eastbound 10 Freeway in Rosemead, prompting major lane closures.
   - Angle: Knife-wielding man fatally shot by CHP officers on Eastbound 10 Freeway in Rosemead · Show: freeway closure and police scene · Next: Coroner identification and video release
   - 3 outlets · first report 34 h ago · YT best: CBS LA 72K in 7.3h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldrZHZvMUthbGprd1RFOEJkUXl1dkZ3OWVhYXl0Ykkwa1BGSkJneHVLc2xYRWtVcVpBTTVvUWVOWDJHMzZaZkZaMEEtSE9scjBweC1nVDMxZHF6R0JCSmN5QV9oTFdudVlfWGE0Vmh6Q1A5UjZSMUpUU3k2eXhOVnB3d1NYc2ZxY0ZmLUZ3Ri02bTl2YmZNSHo0bjhHVXhv0gGmAUFVX3lxTE5BTjJ1WHNHaEVSMlNVZmtBdmVFbHFmcDMwWEdTSUJnNnV2SmhzdGxLbzU4WjZsb1o0TjhoTF9zNzl0aWdFZGpiel9FOG1kX2d4cTY2bUFpSGgzVXpTYUF3Ml9xZ3B1cmJCelp2UkEyNXhhaS1VZC1QcVIwVFMyNm9Oc2Z5bkt0MjQ5d2FhZFl4bkZWQTQycnhSeEZvTF94RWw5WXJZUXc?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
 - **51** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalls 142,024 US vehicles over Takata airbag inflator rupture risks.
   - Angle: Mazda Recalls 142,000 Vehicles Over Takata Airbag Rupture Risk · Show: recalled vehicles · Next: NHTSA recall bulletin
-  - 15 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
+  - 15 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
 - **49** 🇺🇸 **Pedestrian Killed In Hit Run Crash** — A pedestrian was killed in a hit-and-run crash in Florence Township as police search for the driver.
   - Angle: Police Search for Driver After Pedestrian Killed in Florence Township Hit-and-Run · Show: police tape scene · Next: suspect arrest
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)

@@ -1,17 +1,17 @@
-# News board — Wed 16 Dec 14:20 Vilnius
+# News board — Wed 16 Dec 14:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **94** 🇺🇸 📹 **Florida daycare pet raccoon attack baby killed** — A 4-month-old baby girl was fatally attacked by a pet raccoon at an unlicensed Florida home daycare, leading to the arrest of the operator and her husband.
   - Angle: 4-Month-Old Baby Killed by Pet Raccoon at Unlicensed Florida Daycare; Owners Charged · Show: police press conference · Next: court arraignment
-  - 21 outlets · first report 23 h ago · YT best: CBS 12 News - WPEC 17K in 14.3h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxORWt3LXdZckRRSGMtSDVaT2pGa0IteUFZbnVvNTAzMVMzZ21PVklCYVpEWWl5Uzhxd1Y4YnpkMWszVzFlalpmVjYzeEQ5MDN4SWdrVkM0WjJRRlRnVkxqY0NPU3dqcU83TEwyQlM0SVVrN3VRdWRJTlY0VFBPMjFBSUR4bWpWSFY5b2tEQ3VScnk?oc=5)
-- **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old baby girl was killed by a pet raccoon at an Avon Park home daycare, leading to the arrest of a deputy and his wife.
-  - Angle: Pet Raccoon Kills Baby in Florida Daycare; Owners Arrested · Show: sheriff press conference · Next: Court arraignment of the charged couple
-  - 25 outlets · first report 23 h ago · YT best: CBS 12 News - WPEC 17K in 13.3h · [news](https://youtu.be/898KiMcHo6w)
+  - 21 outlets · first report 24 h ago · YT best: CBS 12 News - WPEC 17K in 14.3h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxORWt3LXdZckRRSGMtSDVaT2pGa0IteUFZbnVvNTAzMVMzZ21PVklCYVpEWWl5Uzhxd1Y4YnpkMWszVzFlalpmVjYzeEQ5MDN4SWdrVkM0WjJRRlRnVkxqY0NPU3dqcU83TEwyQlM0SVVrN3VRdWRJTlY0VFBPMjFBSUR4bWpWSFY5b2tEQ3VScnk?oc=5)
+- **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A pet raccoon attacked and killed a 4-month-old girl at a Florida home daycare, leading to the arrest of the operator and her husband.
+  - Angle: Florida Daycare Pet Raccoon Attacks and Kills 4-Month-Old Baby · Show: sheriff press conference · Next: Court arraignment
+  - 25 outlets · first report 24 h ago · YT best: CBS 12 News - WPEC 17K in 16.2h · [news](https://youtu.be/898KiMcHo6w)
 - **60** 🇺🇸 📹 **Humpback whale Jones Beach** — A juvenile humpback whale washed ashore at Jones Beach State Park, marking the second dead whale on Long Island this month.
   - Angle: Dead Humpback Whale Washes Ashore at Jones Beach, Second This Month · Show: beached whale drone footage · Next: Necropsy results
-  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVG1sNE5jWEhIT1dCWE9yRWo5dzBFNmZySEZEQmZwaWVCM21SRU1janJDcHByZkVTYUpjYlNyeloyM21XZ3NPVGpSRFZJQzhPNlQxakk5c2RYeUNhSWEyWWQ3c245LVM4WFhiLU5CeEgyTlphMGctSDNteC1OODVTOTgtRFN5NXRsUlgzU0EteFJDa0dEektCTXZPaFItdnR5OGpyVUhYMFBOT0ZSS0hPNEVrQTh5NXpPUnB0d1N3MDhUTTBxOFJTdzBQdmNnUjhwWXZpTXdn?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVG1sNE5jWEhIT1dCWE9yRWo5dzBFNmZySEZEQmZwaWVCM21SRU1janJDcHByZkVTYUpjYlNyeloyM21XZ3NPVGpSRFZJQzhPNlQxakk5c2RYeUNhSWEyWWQ3c245LVM4WFhiLU5CeEgyTlphMGctSDNteC1OODVTOTgtRFN5NXRsUlgzU0EteFJDa0dEektCTXZPaFItdnR5OGpyVUhYMFBOT0ZSS0hPNEVrQTh5NXpPUnB0d1N3MDhUTTBxOFJTdzBQdmNnUjhwWXZpTXdn?oc=5)
 - **58** 🇺🇸 📹 **Montana teen grizzly bear recovery** — A teenager who survived a grizzly bear attack has successfully been released from the intensive care unit.
   - Angle: Teen Released From ICU Following Brutal Grizzly Bear Attack · Show: hospital recovery photos · Next: Interview with survivor
   - 8 outlets · first report 44 h ago · YT best: NCWLIFE Channel 13 in 2.2h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3pqSVJlT2NEeGtsdXhXMzMwWktTR3hPN2NiMVBGS0dCY1dVQTBuenpLd3Vqb1d3dFZ5QTFyaVFKMGxsbURSVUtkV1dnSUQ2WUtUcUZpNUtPc1hBckpCeW5ybk5ud0pRb2VXQmdSY0FUbHE0V2htUUVtT1VZdUNrcTlfS2VuUQ?oc=5)
