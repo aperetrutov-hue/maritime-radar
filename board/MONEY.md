@@ -1,17 +1,14 @@
-# News board — Thu 17 Dec 01:20 Vilnius
+# News board — Thu 17 Dec 01:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **76** 🇺🇸 📹 **Former Dolton Mayor indicted** — Former Dolton Mayor Tiffany Henyard has been indicted for alleged misuse of public funds and embezzlement.
-  - Angle: Former Dolton Mayor Indicted For Alleged Misuse Of Public Funds · Show: press conference · Next: Court arraignment
-  - 0 outlets · first report 22 h ago · YT best: NBC Chicago 82K in 20.9h · [news](https://youtu.be/-lncK7N-YPk)
 - **57** 🇺🇸 **Brightspeed bankruptcy** — Brightspeed files for Chapter 11 bankruptcy securing $2.5 billion in restructuring loans.
   - Angle: Brightspeed files for Chapter 11 bankruptcy with $2.5 billion in restructuring debt · Show: corporate logo · Next: Bankruptcy court hearing
   - 16 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5)
 - **45** 🇺🇸 **Tucson Phoenix lottery winners** — A Tucson resident claims a $6.5 million lottery ticket while other players win big prizes in Phoenix and North Texas.
   - Angle: Tucson Resident Claims $6.5 Million Lottery Prize as Arizona and Texas See Big Wins · Show: lottery ticket winner photo
-  - 8 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
+  - 8 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
 - **45** 📹 **Matheesha Pathirana IPL auction record** — Mumbai Indians signed Matheesha Pathirana for a record-shattering ₹28 crore in the IPL auction history.
   - Angle: Mumbai Indians Shatter IPL Auction Record With ₹28 Crore Bid For Matheesha Pathirana · Show: auction room footage · Next: IPL tournament start
   - 33 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTJIRm9RZFJfYVBRUjFndVZFdU9fQ2I4OTZzZE1PTWlaODBTWng2SERCVlk1UzJjUlJkbXpTS3pOZU9kcHVidG1SeWFGSnNmZzdlZVNkcDlTLVE3UzNUcVA1T1cxRXFXRzJEVG1UOEN4NGEyTk12ZnpJT0o3QUxsU3hNWWw0WFBSMFJkVGZIWm5ZTmVVbnpVTlljdnNMVEVseDBNd2tUQ2RDejZ0cjJob0NDWm1GaVZuWWlzUW9sdzVkZFhwXzlWazI4d2I2Zw?oc=5)

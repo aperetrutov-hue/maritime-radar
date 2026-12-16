@@ -1,10 +1,10 @@
-# News board — Thu 17 Dec 01:20 Vilnius
+# News board — Thu 17 Dec 01:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will announced she is turning down the money.
-  - Angle: CNBC Anchor Named In Warren Buffett's Will And Turns Down Money · Show: photos
+- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will is turning down the money.
+  - Angle: CNBC Anchor named in Warren Buffett's will turns down the money · Show: interview footage
   - 0 outlets · first report 25 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
@@ -21,9 +21,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Marvel honored X-Men icon Patrick Stewart with a touching tribute at the world premiere of 'Avengers: Doomsday' in Los Angeles.
   - Angle: Marvel Shares Touching Tribute to Patrick Stewart at 'Avengers: Doomsday' Premiere · Show: red carpet premiere · Next: Movie theatrical release
   - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjlxVVM1NGl6Z09XSTMxSVVteTVPUmRHZmVtblFMTWRVTG95Nkh0dXItYm5vS3lsdm9RWnhrM01PbVpRSndvdXA5aUtRVERiZzN3WWJWbS1CbTVuRk1aVm11MHVIamlfYkhDd1NrVGtqVGhDVExLekZzeTFic2tEaEY1cXY2a1BxSUxLSWRUd0o5Q0puSkRQNnFWZVhMYWVTZjNCLWpqSmF3Y1dsR2JRUg?oc=5)
-- **45** 📹 **Nagma Shaikh drug arrest** — Social media influencer Nagma Shaikh was arrested in Mumbai for possessing MD drugs worth Rs 45 lakh.
-  - Angle: Social Media Influencer Nagma Shaikh Arrested For Possessing MD Drugs Worth Rs 45 Lakh · Show: police photos · Next: Court hearing
-  - 36 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYm5FdDdtMG95c1RMSUU3OUhiVTN6NVdPZmV2M01rUFFGUzc1dGpGN3U5eVpyLXNTaDg3SlRVc3V0cW0xQWVpVHVUb1Q1TUZqdnVpTTdubzlTRzVFSUIzaDhITU5TU1V0Nnl5T0w1eHpwMnpxTkxxbE1yc05qZWZydEpLd2ZUOU95cER5TVlpQ19GYUI4aG96YXhZV1JEdWJ4SFd5c1h0UVliN0VzVTF1YU9oaEJMaGM2RUJiWjZFWkFsalZtLWJN?oc=5)
 - **45** 🇺🇸 **Superdrag split with Don Coffey Jr.** — 90s alt-rock band Superdrag parts ways with founding drummer Don Coffey Jr. following a reported health crisis.
   - Angle: Superdrag Splits With Founding Drummer Don Coffey Jr. Amid Health Crisis · Show: band photos
   - 2 outlets · first report 32 h ago · [news](https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news)

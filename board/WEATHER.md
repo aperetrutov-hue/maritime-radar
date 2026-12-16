@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 01:20 Vilnius
+# News board — Thu 17 Dec 01:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,10 +17,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 11 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
 - **50** 🇺🇸 📹 **Disney Blizzard Beach closure extended** — Disney World extended the closure of its Blizzard Beach water park through Thursday due to ongoing rainy weather and storms in Orlando.
   - Angle: Disney World Extends Blizzard Beach Water Park Closure Through Thursday · Show: water park entrance photos · Next: Park reopening
-  - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUlTMzlkaTRnNVpLN21lMkt2NWZoaTFHNWRKZDRDZXZvSUhUVmgxRU1hZ2xqcEtLa1UwcnBob3BqVWdjWlFENnZwSl9iT29zZ2V6aDYxRWlXVFlWNVBqREJEQlZxZk4xY3BUSTVLd3BiMXh5VS04RkdtTHoxSVRwRjd2aXZhVDVJVFRhMHB6TDlFYlJSX1lz?oc=5)
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUlTMzlkaTRnNVpLN21lMkt2NWZoaTFHNWRKZDRDZXZvSUhUVmgxRU1hZ2xqcEtLa1UwcnBob3BqVWdjWlFENnZwSl9iT29zZ2V6aDYxRWlXVFlWNVBqREJEQlZxZk4xY3BUSTVLd3BiMXh5VS04RkdtTHoxSVRwRjd2aXZhVDVJVFRhMHB6TDlFYlJSX1lz?oc=5)
 - **50** 🇺🇸 📹 **Flash Flood Warning Issued** — Flash flood warnings were issued for Hernando County in Florida and multiple counties across Pennsylvania and Delaware.
   - Angle: Flash Flood Warnings Issued Across Multiple US Counties Amid Heavy Rains · Show: flooded roadways · Next: weather system advisory expiration
-  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0JKU2UxSVF0U1VMc1RZUjQySUYyV0JNMi1ra2I5bXlZYWR6Szl6bXlGWlAwOGg1VFFqTUFuZlF0MzZpYmNOelg3ZldDaUpLWWhlVVN6emNrWHhGb2RiN1BCa2pMQ2xYelRNSktadHhtaHFJblUzaXJMRmM4Z3I3WkY1NnNrek1Mc1NVZ18wR29YQ2ZVaC1URDk4Xy0xMGEtTl9kODRESVdRdUthNmk4bXEyUlY?oc=5)
+  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0JKU2UxSVF0U1VMc1RZUjQySUYyV0JNMi1ra2I5bXlZYWR6Szl6bXlGWlAwOGg1VFFqTUFuZlF0MzZpYmNOelg3ZldDaUpLWWhlVVN6emNrWHhGb2RiN1BCa2pMQ2xYelRNSktadHhtaHFJblUzaXJMRmM4Z3I3WkY1NnNrek1Mc1NVZ18wR29YQ2ZVaC1URDk4Xy0xMGEtTl9kODRESVdRdUthNmk4bXEyUlY?oc=5)
 - **50** 🇺🇸 📹 **St. Louis winter storm school closures** — A winter storm brought heavy snow to the St. Louis area, forcing over 150 school closures and remote learning transitions.
   - Angle: Over 150 School Closures After Winter Storm Dumps Snow on St. Louis · Show: snow-covered street aerials · Next: Storm cleanup updates
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWlJMVNsNUZKT1lEaGtFcDhpQUstTi01NWh3VDBWVXJpSlZmQjY2ZEtXM196OEhwaHNKcHNwRm45MkhCU3V1dkZJVnhMX19RdEhab0gzMTQ1WW1mSHVYdGVBLUNFcGNDbURYRDRlUmFGdEtRaFBVMHFQaWM1NW1XTVNoTE9Hd2Y0VVg5cUs5blNtaGsybHVTUUVB?oc=5)
+  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWlJMVNsNUZKT1lEaGtFcDhpQUstTi01NWh3VDBWVXJpSlZmQjY2ZEtXM196OEhwaHNKcHNwRm45MkhCU3V1dkZJVnhMX19RdEhab0gzMTQ1WW1mSHVYdGVBLUNFcGNDbURYRDRlUmFGdEtRaFBVMHFQaWM1NW1XTVNoTE9Hd2Y0VVg5cUs5blNtaGsybHVTUUVB?oc=5)
