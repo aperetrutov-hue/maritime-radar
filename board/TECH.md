@@ -1,38 +1,38 @@
-# News board — Wed 16 Dec 01:45 Vilnius
+# News board — Wed 16 Dec 02:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **88** 🇺🇸 📹 📨 sent **Microsoft Azure IndiGo outage** — A Microsoft Azure outage disrupted IndiGo flights across India, resulting in 287 cancellations.
   - Angle: Microsoft Azure Outage Forces IndiGo to Cancel 287 Flights · Show: crowded airport · Next: Microsoft cloud system stability report
-  - 108 outlets · first report 45 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5)
+  - 108 outlets · first report 46 h ago · YT best: Reuters 26K in 9h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5)
 - **83** 🇺🇸 📨 sent **meta-global-outage-december-2026** — Meta apps including Instagram, Facebook, and WhatsApp suffer a major global outage before gradually recovering.
   - Angle: Meta Products Instagram, Facebook and WhatsApp Suffer Major Worldwide Outage · Show: app error screen grabs · Next: Root cause technical explanation
   - 37 outlets · first report 43 h ago · YT best: V R Facts In Telugu 259K in 5h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJCMmRXMjlsSVlweHFTMkxOeXJlYTlOWXJQWHVtczRxOWtLeU9SZEZ4MmwzNFdCVHdPUTk2c040NlNheEQyZG43bFJwVU5Hbk5JaDU5eXBoZThBRTE4c0I2V0R1a3NGT2RwV1ZlbkxCRE9HVExPeTZNczBmcWVPcmNFV1pwbzZCdmZmdXpoLXpiQmlRTXh3Y1ZGaFgyTjYtNEE?oc=5)
 - **82** 🇺🇸 📹 🟢 open field **Connecticut unemployment site hack** — AI-driven cyberattacks forced Connecticut's unemployment website to shut down.
   - Angle: AI Attacks Force Connecticut's Unemployment System to Shut Down · Show: cybersecurity report documents · Next: State cybersecurity status update
-  - 25 outlets · first report 42 h ago · YT best: KFOR Oklahoma's News 4 93K in 10.5h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0prX2NMbXAxeWNFQU9XTWhMU05WS2NJVEdLTTI0UjZ6OXV6MEQxbTVmV1UycnNDOUw0R2pDNU5fSlUzZEM5X3BxUDlPekFJQUhqVWZjRWN0OE04amRmRy00YXYxOG84S0w1c2ZpWXRMcThfU19WUDY2NTJyeGQ0T3BDTFpELUwwZm9FZl9PWVoxeVV3dm1JcVY2cGUwdFlCaHJJc3NfcU1pdTVUNU5TVlJud2Q?oc=5)
+  - 25 outlets · first report 43 h ago · YT best: KFOR Oklahoma's News 4 93K in 10.5h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0prX2NMbXAxeWNFQU9XTWhMU05WS2NJVEdLTTI0UjZ6OXV6MEQxbTVmV1UycnNDOUw0R2pDNU5fSlUzZEM5X3BxUDlPekFJQUhqVWZjRWN0OE04amRmRy00YXYxOG84S0w1c2ZpWXRMcThfU19WUDY2NTJyeGQ0T3BDTFpELUwwZm9FZl9PWVoxeVV3dm1JcVY2cGUwdFlCaHJJc3NfcU1pdTVUNU5TVlJud2Q?oc=5)
 - **76** 🇺🇸 📹 🟢 open field **China-tied crypto web on Oklahoma grid** — An investigative report reveals a hidden China-tied crypto mining network plugged into Oklahoma's power grid.
   - Angle: Hidden China-tied crypto mining operation plugged into Oklahoma grid · Show: news report footage · Next: Official state grid investigation report
   - 0 outlets · first report 17 h ago · YT best: KFOR Oklahoma's News 4 131K in 16.5h · [news](https://youtu.be/Asv6ktzhY48)
 - **66** 🇺🇸 📹 **Missouri state of emergency cyberattacks** — Missouri Governor Kehoe declared a state of emergency to build defenses and protect state systems from a rise in AI-driven cyberattacks.
   - Angle: Missouri Governor Declares State of Emergency Over AI-Driven Cyberattacks · Show: press conference · Next: State cybersecurity update
-  - 15 outlets · first report 13 h ago · YT best: FOX4 News Kansas City 316 in 1.1h · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFFsMTZ5WldkM0thR1dzanF0a21YUkdoMEtwTFNNV1JnSXJzZThYMnBLaklHeFNGSklTWUgzQ0dRc1MzNUVtam4zb0Z4NzN0ZnJqLXNQbkFsMl8zdUowQ3hHdVhOeDhqRVRtd1IxRVAxYkc0dVR0Q1g1XzZIYmlYNVdGdHZGWHVLOVBfbDdGVkUxQnBuLXVxbmhyZThJak1oRGpDemlfVW5NaEFvVl9DLUNrODZTOGpUdnN1TXo1cHB5VVktY0FHeTFyTDNlYXRV?oc=5)
+  - 15 outlets · first report 14 h ago · YT best: FOX4 News Kansas City 316 in 1.1h · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFFsMTZ5WldkM0thR1dzanF0a21YUkdoMEtwTFNNV1JnSXJzZThYMnBLaklHeFNGSklTWUgzQ0dRc1MzNUVtam4zb0Z4NzN0ZnJqLXNQbkFsMl8zdUowQ3hHdVhOeDhqRVRtd1IxRVAxYkc0dVR0Q1g1XzZIYmlYNVdGdHZGWHVLOVBfbDdGVkUxQnBuLXVxbmhyZThJak1oRGpDemlfVW5NaEFvVl9DLUNrODZTOGpUdnN1TXo1cHB5VVktY0FHeTFyTDNlYXRV?oc=5)
 - **62** 🇺🇸 🎥 **Project Hail Mary movie teaser** — Movie teaser and first look footage for Project Hail Mary released.
   - Angle: Project Hail Mary First Look Teaser Trailer Released · Show: movie trailer footage · Next: Official trailer release
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEFNdktSd0JkMDFRZ0RHTXdpejJTenFiN1dRS2s0a20wRm13YnJvaVR4clNNUi1qMVR5azhSSFMzei1IZUFyal9tZ1pUckQ2NTZ2TUUyOGNpaWhZcVhSWmJhcXBnM2lJbHJYb1czUGdEbnc1ckIySU1qcDZXWnZyZFZTd0l4MGpENmtF?oc=5)
-- **61** 🇺🇸 **OpenAI launches computer control agent** — OpenAI rolls out new features allowing users to control their computers by voice at human speed.
-  - Angle: OpenAI Rolls Out New Voice Computer Control Feature · Show: AI interface screenshots · Next: User beta feedback reports
-  - 6 outlets · first report 29 h ago · [news](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed)
 - **61** 🇺🇸 **mtg commander brackets** — Wizards of the Coast introduces sweeping bracket changes and unbans powerhouse cards in the biggest Magic: The Gathering Commander rules update in years.
   - Angle: Wizards of the Coast Issues Biggest Commander Rules Change in Years and Unbans Powerhouse Cards · Show: trading card artwork · Next: Rules committee follow-up statement
-  - 3 outlets · first report 12 h ago · [news](https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned)
+  - 3 outlets · first report 13 h ago · [news](https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned)
 - **57** 🇺🇸 **Deloitte US payroll breach** — Deloitte disclosed a payroll breach nearly 3 months after detection, warning that staff bank details and social security numbers may be at risk.
   - Angle: Deloitte Says US Payroll Breach May Have Exposed SSNs and Bank Details · Show: statement document graphics · Next: regulatory notification update
-  - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
-- **47** **Dangerous AI incident warning UK** — UK leaders warned that a dangerous AI incident could be just weeks away.
-  - Angle: UK PM Warns Dangerous AI Incident Could Be Weeks Away · Show: official statements · Next: government AI safety summit
-  - 33 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ISFU0WVBJaGs2WWlXem9Rb1FPdVBmcHR1cHQ5NTdYb28yR1p4RFg0RHRSOEltVFVIVHdXeEMyYl9aU3ZJdUFDbzByNDZyUzZ1bW1mamM5Zjc0M3FzN0lYMV9oeFhhSnNDWjZrNF9SOXg1WFcwZnA0ZlA5R2FMZG8?oc=5)
+  - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
+- **57** 🇺🇸 **OpenAI launches computer control agent** — OpenAI rolls out new features allowing users to control their computers by voice at human speed.
+  - Angle: OpenAI Rolls Out New Voice Computer Control Feature · Show: AI interface screenshots · Next: User beta feedback reports
+  - 6 outlets · first report 30 h ago · [news](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed)
+- **47** **Dangerous AI incident warning UK** — UK officials warned that a dangerous AI incident could be weeks away.
+  - Angle: UK PM warns dangerous AI incident could be weeks away · Show: officials speaking · Next: government AI safety summit
+  - 33 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ISFU0WVBJaGs2WWlXem9Rb1FPdVBmcHR1cHQ5NTdYb28yR1p4RFg0RHRSOEltVFVIVHdXeEMyYl9aU3ZJdUFDbzByNDZyUzZ1bW1mamM5Zjc0M3FzN0lYMV9oeFhhSnNDWjZrNF9SOXg1WFcwZnA0ZlA5R2FMZG8?oc=5)
 - **46** **Redsys Spain cyberattack card exposure** — Spain's largest payment processor Redsys confirmed a Cyber Monday cyberattack that potentially exposed data from 500,000 bank cards.
   - Angle: Spain's Redsys Confirms Cyberattack May Have Exposed 500,000 Bank Cards · Show: cybersecurity warning · Next: Platform security audit
-  - 10 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5)
+  - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5)

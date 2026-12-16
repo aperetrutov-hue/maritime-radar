@@ -1,11 +1,11 @@
-# News board — Wed 16 Dec 01:45 Vilnius
+# News board — Wed 16 Dec 02:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **80** 🎥 **Eamonn Holmes funeral** — Mourners and family gather for the funeral of television legend Eamonn Holmes.
-  - Angle: Devastated Ruth Langsford Walks Behind Eamonn Holmes' Coffin at Funeral · Show: funeral procession
-  - 0 outlets · first report 33 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
+  - Angle: Eamonn Holmes funeral: Devastated Ruth Langsford walks behind TV legend’s coffin · Show: funeral procession photos
+  - 0 outlets · first report 34 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **60** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Avengers Doomsday premiere in Los Angeles brings Marvel stars together for a special tribute.
   - Angle: Avengers: Doomsday Premiere Brings Major Marvel Reunions · Show: premiere red carpet · Next: movie release
   - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5)
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5)
 - **55** 🇺🇸 **Brooke Shields husband DWI arrest** — Producer Chris Henchy, husband of Brooke Shields, was arrested for misdemeanor DWI in the Hamptons.
   - Angle: Brooke Shields' Husband Chris Henchy Arrested for DWI in the Hamptons · Show: mugshot photos · Next: Court appearance
-  - 6 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVE1VMFo2OUJtakZVVGx6cjJPby0zM1NjeXNRb3Y2eTd2Z05CY2t3R3d1SG9ReEtnZE5DZWpkVHRsNW8xUnVkOXI2bmhlVFJaVE16NEtXRktaNDJUYUtpZDJYRFJ4TkZqQ3FKcXBsekNTSHRTZkk4Q2F1QjU4akt2UmFpVE93R2ZUN1pCc19ZbUJYMXdlZ2w5bzJ0ZG50SFZ0VlVLWjBvUUhDcm9PTl9NcWQtWmQ0MldiaWZQdjZ3RzY5TGtIZ051d2tkNkJhcmRzbnBnVDdXZGY5VnlsUzZwU01yNmVIZEF6OGVYS1ZVY2NzdndBN2lwdQ?oc=5)
+  - 6 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVE1VMFo2OUJtakZVVGx6cjJPby0zM1NjeXNRb3Y2eTd2Z05CY2t3R3d1SG9ReEtnZE5DZWpkVHRsNW8xUnVkOXI2bmhlVFJaVE16NEtXRktaNDJUYUtpZDJYRFJ4TkZqQ3FKcXBsekNTSHRTZkk4Q2F1QjU4akt2UmFpVE93R2ZUN1pCc19ZbUJYMXdlZ2w5bzJ0ZG50SFZ0VlVLWjBvUUhDcm9PTl9NcWQtWmQ0MldiaWZQdjZ3RzY5TGtIZ051d2tkNkJhcmRzbnBnVDdXZGY5VnlsUzZwU01yNmVIZEF6OGVYS1ZVY2NzdndBN2lwdQ?oc=5)
 - **55** 🇺🇸 **Nathan Leftenant Cameo cofounder dies** — Nathan Leftenant, trumpeter and original founding member of the iconic R&B funk group Cameo, has passed away at age 73.
   - Angle: Nathan Leftenant, Trumpeter and Co-Founder of Funk Band Cameo, Dies at 73 · Show: photos archival performance clips
   - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJWSU5aZ0k1bFdILVNMazBTVkZsMzRlTTlINzFqeF9ZdmV4ZlFsUUxITzVkVFVPQ29EVHlBSHl5ai1FZXBaWmREVFk4eFZnMS1QRHVRR29Eb2xSRE92TWlGLXp4OHRRVGNqa3JscXI0dHJaUDRJdld1WDdUbEhYVXhmcnpFaDJYWGhMdXUtVGtkZWt1S0xLTnpkOU55MnB3SkE0Y1E1bGVYYUl4R1E?oc=5)
