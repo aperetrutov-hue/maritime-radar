@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -340,6 +340,41 @@
    "story": "portsmouth-naval-shipyard-fire",
    "title": "No injuries reported in fire at Portsmouth Naval Shipyard",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Reveals Learjet Broke Apart Before Florida Crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Finds Learjet 60 Broke Apart Midair in Florida Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "grand-pre-fatal-crash-charges",
+   "title": "18-year-old charged after fatal crash in Grand Pré, N.S.",
+   "us": false
   }
  ],
  "morning_sent": false,

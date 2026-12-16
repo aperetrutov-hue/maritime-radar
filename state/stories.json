@@ -7307,40 +7307,6 @@
   "topic": "Daily news pictures",
   "us": false
  },
- "cityboat-electric-ferry-floated": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-09T23:15:20+00:00",
-  "headlines": [
-   "Norwegian operator Cityboat's new 50-passenger electric ferry floated out"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:15:20+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/ferry/cityboat-haugesund-electric-ferry-launch",
-   "published": "2026-12-09T22:27:50+00:00",
-   "title": "Norwegian operator Cityboat's new 50-passenger electric ferry floated out"
-  },
-  "link": "https://www.bairdmaritime.com/passenger/ferry/cityboat-haugesund-electric-ferry-launch",
-  "names": [],
-  "one_line": "Cityboat's new 50-passenger electric ferry has been floated out in Norway.",
-  "recent": [
-   {
-    "published": "2026-12-09T22:27:50+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Norwegian operator Cityboat's new 50-passenger electric ferry floated out",
-  "topic": "Electric passenger ferry floated",
-  "us": false
- },
  "clarks-summit-house-fire-victim": {
   "alerted": null,
   "big_sent": false,
@@ -13121,19 +13087,19 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Learjet turned to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
-   "Key Highlights: NTSB Preliminary Report on Fatal Learjet 60 Crash in Florida",
    "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
    "NTSB Finds Learjet 60 Debris Across Eight Florida Locations",
    "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-   "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says"
+   "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
+   "NTSB Reveals Learjet Broke Apart Before Florida Crash",
+   "NTSB Finds Learjet 60 Broke Apart Midair in Florida Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:41:45+00:00",
+  "last_seen": "2026-12-16T23:20:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiS010ZXF1dWJfNTBiaVBidU9XaWJyRW5rM3JqVU1TWkVQYTJWQTIzem16cHRYQk54bFdvajBrbUdDN0tSYmk2VFdSajAtQTItRXZuOVRNMHZVdFFvYXRXbFpVNzBRSjFzamw2T3A1QnlwclU2RUtZ?oc=5",
-   "published": "2026-12-16T22:02:00+00:00",
-   "title": "NTSB Finds Learjet 60 Debris Across Eight Florida Locations"
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzNHgySzhwWDFFTkxiVEt3SS04QlY4M05mTEF6TEp6NVJ6UDQ1V09rU2xPNV9HZEd0dTVKSWFyb21OR0lfV1RSRXN6cXdjUG5JYzJhdmZmdzcwLV91bHFzVnV1Ym9pME96VU9v?oc=5",
+   "published": "2026-12-16T22:04:00+00:00",
+   "title": "NTSB Reveals Learjet Broke Apart Before Florida Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
@@ -13173,6 +13139,16 @@
     "published": "2026-12-16T20:43:33+00:00",
     "source": "inkl",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T22:04:00+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T22:02:00+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13182,7 +13158,9 @@
    "FL360aero",
    "AOL.com",
    "BeritaJejaring.co.id",
-   "Yahoo News Singapore"
+   "Yahoo News Singapore",
+   "cwibc.co.id",
+   "Demokratis.co.id"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -15013,6 +14991,39 @@
   "title": "False alarm at Governors Island ferry terminal, New York NY",
   "topic": "Governors Island ferry false alarm",
   "us": true
+ },
+ "grand-pre-fatal-crash-charges": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T23:20:35+00:00",
+  "headlines": [
+   "18-year-old charged after fatal crash in Grand Pré, N.S."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T23:20:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHdWb1lvTVFGWUs0QjNvU3RJQnk1ODJWMkNibDNnQUJoQm1NY2E0LTh6WDJzbTk5UE9mdU9xX1hQbHpNa2VSRTNwd21UZXExbTNoaXEzby1BQWhxbmNZbUdpVDlCNUMtQlpBdjJ1bDN5OEJPd0FMdVotdWk2TERZRmstX08yVTRwZ3NpNjlRVmVYZU5JRHlGUnNENlVQanhWSS15Smg2OEZwUQ?oc=5",
+   "published": "2026-12-16T19:19:12+00:00",
+   "title": "18-year-old charged after fatal crash in Grand Pré, N.S."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHdWb1lvTVFGWUs0QjNvU3RJQnk1ODJWMkNibDNnQUJoQm1NY2E0LTh6WDJzbTk5UE9mdU9xX1hQbHpNa2VSRTNwd21UZXExbTNoaXEzby1BQWhxbmNZbUdpVDlCNUMtQlpBdjJ1bDN5OEJPd0FMdVotdWk2TERZRmstX08yVTRwZ3NpNjlRVmVYZU5JRHlGUnNENlVQanhWSS15Smg2OEZwUQ?oc=5",
+  "names": [],
+  "one_line": "An 18-year-old was charged after a fatal crash in Grand Pre, Nova Scotia.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:19:12+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "18-year-old charged after fatal crash in Grand Pré, N.S.",
+  "topic": "Grand Pre fatal crash charges",
+  "us": false
  },
  "grandeur-of-the-seas-drydock-2026": {
   "alerted": null,
@@ -30679,29 +30690,24 @@
   "eff": 65,
   "first_seen": "2026-12-15T07:28:13+00:00",
   "headlines": [
-   "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
    "Hazardous Container Removed from Maersk Vessel in Port of LA",
    "Container removed from ship following onboard gas leak at Port of Los Angeles",
    "Container removed from ship following hazardous gas release at Port of Los Angeles",
    "Port of LA chemical scare prompts emergency response",
-   "Port of Los Angeles chemical scare prompts emergency response"
+   "Port of Los Angeles chemical scare prompts emergency response",
+   "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
+  "last_seen": "2026-12-16T23:20:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkVtVmI5NXlfdXJuMDJEUzQxNHlGbE8tcVIyVEl1WExHX3RlRS1JUkRQY3BIWGU3NkR0UlEwZkFqY29EZ2xndDNXT3BHQmg5MHZGNVpITHZuYmtzaGpXTGxzMjZpTjlON1NoUDA2bUVQMEx3NnNrbTVkV2NjSzVKaF9VV05DWGNvaVc2bmNPdFFUbjR2VGJhUlQ5UzdUdjg2M2c?oc=5",
-   "published": "2026-12-16T19:18:45+00:00",
-   "title": "Port of Los Angeles chemical scare prompts emergency response"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM2JNYU1IamJmazh4RkJMM1lCM3JMdUVZVU4zQjl0Rm5mcEFOZm5CZDhjdTI4eFhjdVJ3QWNOR0FTc2p2ejlPMVg1cjdpNHRqSzYwRU44MDNZakFZdnJOOWlCUDB3eC1wMHNUM2NQdjBWMUltV0U0YWl2Z09tRlZXdzR5RFVjRTl6VE5EQ050SnJ2ODdRM2ljQXNTWDMwZVU3eUhCXzlCRkpBdWFYdmxjQ0sxaVpCdWlYUjRZUk0weGxYaG5aR0hSZ0taMGtEbVVTS0dz?oc=5",
+   "published": "2026-12-16T22:58:14+00:00",
+   "title": "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
   "one_line": "The Coast Guard and LAFD are working to contain a hazardous material release at the Port of LA.",
   "recent": [
-   {
-    "published": "2026-12-16T10:08:07+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
    {
     "published": "2026-12-16T15:17:36+00:00",
     "source": "dailydispatch.com",
@@ -30710,6 +30716,11 @@
    {
     "published": "2026-12-16T19:18:45+00:00",
     "source": "DailyDispatch.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T22:58:14+00:00",
+    "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
   ],
@@ -33190,6 +33201,41 @@
   "title": "4 people were hurt trying to move a downed tree near Saranac",
   "topic": "Saranac tree removal accident",
   "us": true
+ },
+ "saudi-linked-tanker-sinks-djibouti": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T23:20:35+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-16T23:20:35+00:00",
+  "headlines": [
+   "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T23:20:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
+   "published": "2026-12-16T21:14:40+00:00",
+   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
+  "names": [],
+  "one_line": "A Saudi-linked tanker sank off Djibouti, leaving seven missing and 19 rescued.",
+  "recent": [
+   {
+    "published": "2026-12-16T21:14:40+00:00",
+    "source": "houseofsaud.com",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "houseofsaud.com"
+  ],
+  "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
+  "topic": "Tanker sinks off Djibouti",
+  "us": false
  },
  "saxdor-partner-factory-fire-poland": {
   "alerted": null,
@@ -36084,61 +36130,6 @@
   "title": "Turkish man given 3-year suspended prison sentence for stealing seized sailing boat from port",
   "topic": "Stolen sailing boat sentence",
   "us": false
- },
- "stranded-sailor-help-sign-key-west": {
-  "alerted": "2026-12-07T08:05:27+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-09T13:04:09+00:00",
-  "brk_score": 85,
-  "eff": 27,
-  "first_seen": "2026-12-07T07:26:59+00:00",
-  "headlines": [
-   "Sailor With a Giant \"HELP\" Sign on Deck Rescued After Two Days Adrift Off Key West",
-   "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West",
-   "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
-   "Makeshift ‘SOS’ sign and orange flag save sailor adrift 2 days near Key West",
-   "Sailor stranded at sea for 2 days rescued after rescuers spot unusual message",
-   "Stranded sailor’s simple message helps save him after 2 days off Florida coast"
-  ],
-  "hot": "stranded-sailor-help-sign-key-west",
-  "last_seen": "2026-12-09T23:15:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYk5pa0hnWXpYTGhMZjROYVdzSGJ2dk1pRkw3dU5vQ2pTckZoeEZUV2pBeEs4Y1l4eWRvT1ZJb0kzNzZVN3l0T2tiTjc4NmFwOF91emZNYnVDNjhTdkRyWEQ2dGRCOXNUX2dTdVRqcTJiekJaV0tIRzZLa2t5Ul9xQnRHMVNQd2o1OW9xSFVuV3NTTVNxSTJiQmlUTzA4LUpoOXJlQ2hCVlBLNmd0MVdjb2VGeGltNzVVOHJSQXdfMFFQUQ?oc=5",
-   "published": "2026-12-09T13:00:00+00:00",
-   "title": "Stranded sailor’s simple message helps save him after 2 days off Florida coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlNTN0d2X1N1c2xfYUpGV0U5Wnc2ZG1ueUk0aThDT1lwMTJtNUNDczYtZEJrTnlrSlYwWGFwellIT1RlNmtnRFNOa0dWRXN2TDFMT3V6ZmFHOWxGM0tjWEVYRFMyc1FhMGRMOUxZSkR4UkFOVWltVUgzNDVIT285UXp1aVcyeUdzSmRYbnVZWG80eHhMaHFCdWxqQi1QY2N2MmE0eHFCdGxiNXdSeHfSAbYBQVVfeXFMT0p6RE0yYXd5M0JJczBzNVMxR3FWUWI3U05oYWJYSE1icHU4aTFiTk5yZk5kMklCS3dLN1BENEFxSlNqejBuWXYtNUpXckRjWjJlT0xVa2Z4ckdNalpKUHQ3a3pSY2N4Um02SGNiNVdyV241eFpCejNUVTRrZGdIQWZoOFRXRjA2VVVJVE5scTlhVF9jVlZudkhFemZfSnNJSEFEOUpHeFVoZjk4Q21yNU80UlBCS1E?oc=5",
-  "names": [],
-  "one_line": "A Florida man who wrote HELP on his sailboat is rescued after drifting at sea for two days.",
-  "recent": [
-   {
-    "published": "2026-12-09T13:00:00+00:00",
-    "source": "AL.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T13:00:00+00:00",
-    "source": "OregonLive.com",
-    "trade": false
-   }
-  ],
-  "score": 85,
-  "sources": [
-   "Daily Mail",
-   "NewsBreak: Local News & Alerts",
-   "ABC News - Breaking News, Latest News and Videos",
-   "Breitbart",
-   "Wide Open Country",
-   "DVIDS",
-   "NDTV",
-   "AccuWeather",
-   "AL.com",
-   "OregonLive.com"
-  ],
-  "title": "Florida Man Writes \"HELP\" On Sailboat, Gets Rescued After 2 Days At Sea",
-  "topic": "Stranded sailor rescued off Key West",
-  "us": true
  },
  "strathmerton-crash-inquest": {
   "alerted": null,
