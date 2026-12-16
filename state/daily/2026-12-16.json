@@ -1,5 +1,5 @@
 {
- "ai_calls": 484,
+ "ai_calls": 508,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,16 @@
    "conf": 85,
    "reason": "Attack on a tanker by an unidentified projectile off Djibouti, connected to regional Red Sea armed conflict dynamics.",
    "title": "Report of a tanker sinking off the coast of Djibouti and casualties from an unidentified projectile"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Guards say four Hormuz tankers on fire as attacks reach Iraq"
+  },
+  {
+   "conf": 85,
+   "reason": "Unknown projectile attack on an oil tanker near conflict-prone regional waters",
+   "title": "Unknown Projectile Sinks Oil Tanker 33 Miles Off Djibouti, Causing Casualties"
   }
  ],
  "items": [
@@ -2750,6 +2760,48 @@
    "story": "port-of-la-hazardous-substance-response",
    "title": "Port of Los Angeles chemical scare prompts emergency response",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "Key Highlights: NTSB Preliminary Report on Fatal Learjet 60 Crash in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-hitron-hangar-contract",
+   "title": "Coast Guard interdicts 67 aliens near San Diego",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-massachusetts-boat-rescue",
+   "title": "US Coast Guard comes to rescue of grounded ship in Massachusetts",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -2761,7 +2813,8 @@
   "state-of-emergency-cyberattacks",
   "new-zealand-mine-explosion-charges",
   "virginia-rockslide-i64",
-  "laguardia-crash-controllers-fired"
+  "laguardia-crash-controllers-fired",
+  "virginia-mountain-collapse-i64"
  ],
  "yt_searches": 0
 }

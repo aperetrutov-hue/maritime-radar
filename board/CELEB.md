@@ -1,8 +1,11 @@
-# News board — Wed 16 Dec 22:44 Vilnius
+# News board — Wed 16 Dec 23:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
+- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will announces she is turning down the money.
+  - Angle: CNBC Anchor Named In Warren Buffett's Will, And She’s Turning Down The Money · Show: photos
+  - 0 outlets · first report 23 h ago · YT best: Inside Edition 1.1M in 23h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **61** 🇺🇸 **Brooke Shields husband Chris Henchy DWI arrest Hamptons** — Producer Chris Henchy, husband of Brooke Shields, was arrested in the Hamptons on misdemeanor DWI charges.
   - Angle: Brooke Shields’ Producer Husband Chris Henchy Arrested for DWI in the Hamptons · Show: mugshot and couple photos · Next: Court arraignment
   - 12 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzJlQUlZZy1WQ1JyMWF6MHV0S095NDk2WUk1bGNBWHZvT1JIVWlLLWowYmV6ZkpoTENfNEZkSnNPczBfV01Ed1JnQ01kRllORHhIUTFXRWdoQzFVVktkQUlvUnpFdWo5ck1lNGVPcV9ZdlZISWJPbnI4S2NtcGtaOC0yYmFoRHlmT0NkVE5tWDRBczFrVG1mR2xoQ0tUNjU1eHhJa1JJZWxlV0tyQzZMcmRlMkNJaFZqTEE0NVU0OU5mdw?oc=5)
