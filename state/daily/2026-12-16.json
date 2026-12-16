@@ -1,5 +1,5 @@
 {
- "ai_calls": 252,
+ "ai_calls": 267,
  "alerts": [],
  "blocked": [
   {
@@ -634,7 +634,7 @@
    "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "flatbush-brooklyn-building-collapse"
  ],
