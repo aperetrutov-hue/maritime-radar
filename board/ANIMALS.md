@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 05:08 Vilnius
+# News board — Wed 16 Dec 05:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old infant was killed by a pet raccoon at a Florida home daycare, leading to arrests of the owners.
   - Angle: Florida Deputy and Wife Arrested After Pet Raccoon Kills 4-Month-Old Baby at Home Daycare · Show: sheriff press conference · Next: Arraignment and court appearance
   - 11 outlets · first report 14 h ago · YT best: FOX 13 Tampa Bay 64K in 4.3h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2VTdFhMZEExMi1hQ21ZeVBFMVE3VnZHa24wV0dJQ3RIN09ncTJQWnpLSncwYXg4d1V6YjZPZ0N1ZUFXVTUwQVJkZ1FTaktrdE5SaU9sbndDS29xaldPOG1zQ3lTemlDekpWY1FhN3lrYVpjTXJkeXFkaTZsWENGUXZQUEoxRnB6dzVkbE02S3l5OUprZWN2Nlp6d1dnd0FlaWsyZjVjMHprQ1U0ekJ0eTBnLUwzcUE?oc=5)
-- **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old baby girl is killed by a pet raccoon at an unlicensed home daycare in Florida, leading to charges against the operators.
-  - Angle: Pet Raccoon Kills 4-Month-Old Baby at Unlicensed Florida Home Daycare · Show: sheriff press conference · Next: Court arraignment of owners
-  - 19 outlets · first report 14 h ago · YT best: WESH 2 News 63K in 5.7h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxORWt3LXdZckRRSGMtSDVaT2pGa0IteUFZbnVvNTAzMVMzZ21PVklCYVpEWWl5Uzhxd1Y4YnpkMWszVzFlalpmVjYzeEQ5MDN4SWdrVkM0WjJRRlRnVkxqY0NPU3dqcU83TEwyQlM0SVVrN3VRdWRJTlY0VFBPMjFBSUR4bWpWSFY5b2tEQ3VScnk?oc=5)
+- **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old infant was killed by a pet raccoon at an unlicensed home daycare in Highlands County, Florida, leading to criminal charges against a sheriff's deputy and his wife.
+  - Angle: Pet Raccoon Kills 4-Month-Old Baby at Florida Daycare: Deputy and Wife Charged · Show: press conference scene footage · Next: Court arraignment
+  - 20 outlets · first report 14 h ago · YT best: WESH 2 News 63K in 5.7h · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVl90WXNfaHBidldrV3BBRllCbEVXRGxfMDlQY1lTTkxGcFNqdjJiZldILXVvZ3JLblpWRHFzOG9scHY0U0lCZ3BkOGdLWi1FQ1dCcy14Qm9KMkVzelk4N05jNkl4a1F5a2VLQ2dZSzJKd2hSRHZ1QS13dmZ1ZU5GMQ?oc=5)
 - **62** 🇺🇸 📹 **Montana teen grizzly bear recovery** — A teenager who survived a grizzly bear attack has successfully been released from the intensive care unit.
   - Angle: Teen Released From ICU Following Brutal Grizzly Bear Attack · Show: hospital recovery photos · Next: Interview with survivor
   - 8 outlets · first report 35 h ago · YT best: NCWLIFE Channel 13 in 2.2h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3pqSVJlT2NEeGtsdXhXMzMwWktTR3hPN2NiMVBGS0dCY1dVQTBuenpLd3Vqb1d3dFZ5QTFyaVFKMGxsbURSVUtkV1dnSUQ2WUtUcUZpNUtPc1hBckpCeW5ybk5ud0pRb2VXQmdSY0FUbHE0V2htUUVtT1VZdUNrcTlfS2VuUQ?oc=5)

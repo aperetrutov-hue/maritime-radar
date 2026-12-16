@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 05:08 Vilnius
+# News board — Wed 16 Dec 05:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,21 +9,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 📹 **Charleston County missing duck hunter** — Divers find the body of a missing duck hunter in Charleston County after an empty boat was discovered.
   - Angle: Missing Duck Hunter Found Dead by Divers in Charleston County · Show: divers search river · Next: Coroner report
   - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkpESHRDQXpDYVdJQmJyNlpoVEVhcUhPTHBDZGdPQUhUeGFZdHNRRzBKSnExNUdDRXZaYzJwZHk2N3NiZ3ozQnVIN2w5M3REWmt2SjZ6Y05kOE9xajhabEt2R29oMThJU0JERDR0NzROcTRQOVIwak54NGItZmhIYmNOaEpnTlloZ3dnRVA5aFdveFdULU03Y05zcHIwR0dQeWVZU0piWndDQ2lxdktLYw?oc=5)
-- **66** 🇺🇸 🎥 **Fishing charter boat rescue** — Fifteen passengers were safely rescued after their fishing charter boat took on water and issued a Mayday call.
-  - Angle: 15 Passengers Rescued After Fishing Charter Takes on Water · Show: rescue boat footage · Next: Coast Guard incident report
-  - 8 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQTEwd3ZsdW14LVpOYlFaN0VNaUxhU0lUdWhNV0pPdFVyMk1rSU5GRHNmUTZGckxGSUZMMzNZQnlWNnB3Q2tqbTBNa0ktV0pZUFlCQ3dfUDdpekkzWTBCREJ1NTVoQ19ONVJlZ0hFLVBvZmE0dWZJQzByQzd0MUU3OUI2LXRsVTAyN0NadTdmNjhLYzBGQm5kLTJCNTUyYzgyVkxiMWFHRl81ZmI0TXRSdmVBWlFoZWJmbHhEbmEycS1DbmtnWWlqWU5vSGduU3Rqb1JEZW1HM2NaSld1NnFPR0VnbmdGNTI5NHc?oc=5)
+- **66** 🇺🇸 🎥 **Coast Guard Bahamas search Lynette Hooker** — The Coast Guard ended its search in the Bahamas for missing person Lynette Hooker while asking the public for information.
+  - Angle: Coast Guard Ends Bahamas Search for Lynette Hooker · Show: coast guard photos
+  - 6 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOT01Zdng3cE1TY254TlRqMXlaMkpQbWJoWGlTeUtyeXU5aU0tY0o3M3FidWM5VzRHRm9YcmZtTGhXcE9GMGszQ0JQcWd0bm8waU1XTjVpMERsS3Z2VEtENnlqUm05ZmNTMUxLSUx4ZHo1SDNwMUJYY3lPbXhMZDRjNVRoSDNERVUwdkxYWXVSUEVWOTV2WUZQYmhCMnJhTkpvTGZPYnlHeUJqQjFVSXdGTHFGWdIBuAFBVV95cUxPN1VSUEVSQnJBdkZUSXhYZjRWMUtNU1hVVFhwaElxUlpuVHJSNHh5ZEhNNG11QUlGZFU3dXR2azFoNlZ3bXZIWTZDeEFpZXVNeXdxeXZfaVl2NVlQRUs0YU9jQjdXTWZOQVlCOTNpZGE0ZS1WV05rT2VsR2FfcHRvcXhlTkNKUUxRczhBMmVKSEdJczJIVk5OdkxPWHhYem1nNHRfdGs0a2FzQVV0UmdpX2F1b2MzTXBM?oc=5)
 - **60** 🇺🇸 📹 **American Heritage wreck removal** — The U.S. Coast Guard announces plans to remove the American Heritage shipwreck from the New Orleans riverfront in sections.
   - Angle: Coast Guard Announces Plan to Remove American Heritage Wreck from New Orleans Riverfront · Show: riverfront wreck aerials · Next: Wreck removal commencement
-  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFdkUUdlNXpTS3RoY3lXRU5KRHZURUYyQTg3bTNpV0dlaHdJR1NTb3YwdFNPS1p5U3FBVUJ2TV9jX1FNeGt6dE9waVJQbWNVRl9OVGpjOVVqVTB4LUVkTElQVHlLLVhhN3ZWT2E0V1daQ2NMTnhHUWg4QVY5SHJOUjJEUGtGdHJCMXlvc0xlNUZFM05vc0VLX1hpNlNVdHVuM19NZWEwdTJBS0k?oc=5)
+  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFdkUUdlNXpTS3RoY3lXRU5KRHZURUYyQTg3bTNpV0dlaHdJR1NTb3YwdFNPS1p5U3FBVUJ2TV9jX1FNeGt6dE9waVJQbWNVRl9OVGpjOVVqVTB4LUVkTElQVHlLLVhhN3ZWT2E0V1daQ2NMTnhHUWg4QVY5SHJOUjJEUGtGdHJCMXlvc0xlNUZFM05vc0VLX1hpNlNVdHVuM19NZWEwdTJBS0k?oc=5)
 - **60** 🇺🇸 📹 **Miracle on the Mississippi riverboat rescue** — New Orleans EMS workers were honored for their heroic rescue efforts during the American Heritage riverboat collision.
   - Angle: EMS Workers Honored for American Heritage Riverboat Rescue Dubbed 'Miracle on the Mississippi' · Show: EMS awards ceremony · Next: NTSB final report
   - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1pJeUhYVzlIT0xER1NOYkNFTVZhei1oUTBJM05wTjdNOTY2SFU4Z0tLdE5heVdHMTliUm5tNThPdGNiRGVKZEFrSzAweXNoeWJsLUE2anRDbUpIOTd2Tkszb0w0cFEyc0RrUmNtZnJENi1zeVd1RWEyVEtic1Q2RFIwRXg2MGpiSUs3TVgtdTl5bm91Ym5URVNzeFpDSzgwNXNQU1hyQzZyX2E1eFlpbEJMOGswQ2RnbkVpRk5PWWY0MV9ibndNRA?oc=5)
-- **60** 🇺🇸 📹 **Twin Span Bridge water rescue** — The U.S. Coast Guard successfully rescued a man from the water near the Twin Span Bridge.
-  - Angle: Coast Guard Rescues Man from Water Near Twin Span Bridge · Show: water rescue boat
-  - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOHF2S2hVRnJ3Zk01TDZjQzdpdWd5eWxCWXFnTDJoLU9kRHBiVENjb1Z4Rl9WWVhGZlFCWFBWSk95bnNRYVl1YVJpazZUZ0xLdURMZEVwZnZXd3ZEc3cxTlNEODJLVUZ6ZzVEaVJnbnRnRkNyZVYtaDJqb0JQX2pvbTI3Q0E5TkJja2J6TGFqcWFqRm1uMHkzMXpOWk13R0IzNktTdzRiZjgyR2hidnVFOEJ5SnJGNEVDdUdaZ3lKQTRNY3hOdlN0QkJjM2xjWEZQR3I3MU5PdVFTQTAyQmVLX2JNNG9GdkhG?oc=5)
 - **54** 📹 **Japan Luxury Cruise Ship Asuka II Fire** — Japan's luxury cruise ship Asuka II drifted off Sagami Bay with over 1,300 people on board following a generator room fire.
   - Angle: Japan's luxury cruise ship Asuka II drifts at sea after generator room fire · Show: cruise ship at sea · Next: Towing and damage report
-  - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5)
+  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5)
 - **45** 📹 **Coal-laden ship sinks Sundarbans** — A cargo ship carrying coal sinks near the Sundarbans, with the Indian Navy successfully rescuing all nine crew members.
   - Angle: Coal-Laden Cargo Ship Sinks Near Sundarbans as Crew Rescued · Show: sinking cargo ship
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5)

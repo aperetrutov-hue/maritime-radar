@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 05:08 Vilnius
+# News board — Wed 16 Dec 05:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,13 +20,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned)
 - **57** 🇺🇸 **Deloitte US payroll breach** — Deloitte disclosed a payroll breach nearly 3 months after detection, warning that staff bank details and social security numbers may be at risk.
   - Angle: Deloitte Says US Payroll Breach May Have Exposed SSNs and Bank Details · Show: statement document graphics · Next: regulatory notification update
-  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
+  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
 - **57** 🇺🇸 **OpenAI launches computer control agent** — OpenAI rolls out new features allowing users to control their computers by voice at human speed.
   - Angle: OpenAI Rolls Out New Voice Computer Control Feature · Show: AI interface screenshots · Next: User beta feedback reports
   - 6 outlets · first report 33 h ago · [news](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed)
 - **49** **Redsys payment platform cyberattack Spain** — Spain's Redsys payment platform announced that a cyberattack may have exposed data from 500,000 bank cards.
   - Angle: 500,000 Bank Cards Compromised in Major Redsys Cyberattack · Show: documents · Next: Official cyber security audit findings
-  - 11 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVG9lbHZxVUJPRWJzRlZjUHV5WVBlQW1LU0VGMXc1M1Z6YkIwTlYxQmJ4V25POGUxS1AyYVJKRlVGZVlfSnJLeWd5Q2RKSEZhaE93ZEtJd1pwY0E1OFg5WVVVNkpfYVctTEQxeUZUb04yZlNzcUJZcWNPTno0NTViTVlLUXEwX0ht?oc=5)
+  - 11 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVG9lbHZxVUJPRWJzRlZjUHV5WVBlQW1LU0VGMXc1M1Z6YkIwTlYxQmJ4V25POGUxS1AyYVJKRlVGZVlfSnJLeWd5Q2RKSEZhaE93ZEtJd1pwY0E1OFg5WVVVNkpfYVctTEQxeUZUb04yZlNzcUJZcWNPTno0NTViTVlLUXEwX0ht?oc=5)
 - **47** **Dangerous AI incident warning UK** — UK politicians warn that a dangerous artificial intelligence incident could be weeks away, urging strict safeguards.
   - Angle: Dangerous AI Incident Could Be Weeks Away, Warns Andy Burnham · Show: politician speaking · Next: Official government briefing on AI safety
   - 33 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5)
