@@ -1,5 +1,5 @@
 {
- "ai_calls": 407,
+ "ai_calls": 419,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia-Linked Shadow Fleet Tanker to Remain in UK Detention"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade"
   }
  ],
  "items": [
