@@ -1,5 +1,5 @@
 {
- "ai_calls": 483,
+ "ai_calls": 484,
  "alerts": [],
  "blocked": [
   {
@@ -386,6 +386,16 @@
    "conf": 85,
    "reason": "Nuclear-armed strategic military submarine docks at a Northern Fleet naval base.",
    "title": "Russia's Zircon hypersonic nuclear submarine has docked at the Northern Fleet base."
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on a tanker by an unidentified projectile off Djibouti, connected to regional Red Sea armed conflict dynamics.",
+   "title": "Report of a tanker sinking off the coast of Djibouti and casualties from an unidentified projectile"
   }
  ],
  "items": [
@@ -2662,6 +2672,83 @@
    "score": 45,
    "story": "impounded-boat-sinks-ala-wai",
    "title": "Impounded Boat Sinks at Ala Wai Harbor, Hawaii",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "port-canaveral-passenger-growth",
+   "title": "Port Canaveral Sees 9.2 Million Passenger Movements With More Growth Ahead",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i-70-semi-crash",
+   "title": "I-70 WB closed after semi crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet turned to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombia seizes 3.4 tonnes of cocaine from semi submersible in Pacific",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Lake Superior wreck found after 145 years. What happened to Tom Boy",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "laurel-oaks-christmas-party",
+   "title": "Laurel Oaks neighborhood hosts Christmas party",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sea-sponges-ocean-currents",
+   "title": "Far from passive, sea sponges actively sense ocean currents",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "eagles-notebook-injuries",
+   "title": "Eagles notebook: Vic Fangio forging ahead as Jonathan Greenard, Jalyx Hunt go down for season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "fda-cancer-blood-test",
+   "title": "International News: FDA approves 1st blood test designed to detect multiple types of cancer",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "coast-guard-hitron-hangar-contract",
+   "title": "U.S. Coast Guard awards contract to modernize HITRON hangar at Jacksonville’s Cecil Field",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Port of Los Angeles chemical scare prompts emergency response",
    "us": true
   }
  ],
