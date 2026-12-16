@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 09:56 Vilnius
+# News board — Wed 16 Dec 10:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,6 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **76** 🇺🇸 📹 **North Carolina Highway 12 State of Emergency** — North Carolina declares a state of emergency after coastal storms batter the Outer Banks and Highway 12.
   - Angle: North Carolina Declares State of Emergency After Outer Banks Batter Highway 12 · Show: aerial storm damage
   - 5 outlets · first report 37 h ago · YT best: FOX Weather 40K in 6.7h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxONGZwajZndmJyMzZDSmxiemRCbTMzNV9TNFZDRm84UlJyT05BanotajNNcS1QWjVsN0RnUmp1eFQwejVkMHY4TmR1a09MRXpQOEFoeDFEbUNSdG8tanZ0NU1pMHllc1hlcUxRWGNjekZ5SHVEdG1qSGlBYkg0aW1nZTJKbEx1b0lUQnV3dkxTUGRZY1VrMV9kZXdrUHAwRWdzbkEzdWlQSzNtWkcyV195REJySjlnQ0RtbzBJZW1n?oc=5)
+- **66** 🇺🇸 📹 **Maine Massachusetts windstorm power outages** — Thousands of residents are without power across Maine and Massachusetts after an overnight storm brought strong winds.
+  - Angle: Thousands Without Power Across Maine and Massachusetts After Strong Winds · Show: downed trees and power lines · Next: Power restoration updates
+  - 4 outlets · first report 21 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
 - **56** 🇺🇸 📹 **nj-power-outages-wind** — Gusty winds sweep through New Jersey, knocking out power to thousands of homes and triggering live outage tracking.
   - Angle: Gusty Winds Knock Out Power to Thousands of Homes Across New Jersey · Show: utility crew working · Next: Power restoration update
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
