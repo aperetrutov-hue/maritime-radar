@@ -1,11 +1,8 @@
-# News board — Wed 16 Dec 12:45 Vilnius
+# News board — Wed 16 Dec 12:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
-- **66** 🇺🇸 📹 **San Luis firefighter train collision** — A San Luis, Arizona firefighter tragically dies after a train collides with his vehicle at a crossing.
-  - Angle: San Luis Arizona firefighter dies after train crashes into vehicle · Show: train crash wreckage · Next: Police crash reconstruction report
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
 - **60** 🇺🇸 📹 **NJ Transit Gladstone train derailment** — NJ Transit Gladstone Branch service resumes after a minor train derailment in Somerset County.
   - Angle: NJ Transit Gladstone Branch Service Resumes After Minor Train Derailment · Show: train on tracks aftermath · Next: NTSB brief report
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNllXXy1OVFZlSHpCcEF2UmFieG82eHhjRk9Vc1RkTFBhX0tVTkhuZmJHQU9PcnpxTUVnR1ZwVWtGQnZXVlFVQThsU09VY3lacXNIWThJWXdBNkh1c29xUFk5R1RBLXg5QjhENFhSX2Y1RFpNVDdfVFl4Vi1mdmZjUi1PcWNmSDJLeFFrZlMwVldaS25pSE9oRUdxLUxwQVlIZm1ROWhWWEN6SFh1N0daRm91a0w?oc=5)

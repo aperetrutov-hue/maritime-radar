@@ -1,11 +1,14 @@
-# News board — Wed 16 Dec 12:45 Vilnius
+# News board — Wed 16 Dec 12:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **80** 🎥 **Eamonn Holmes funeral** — Mourners and family attend the funeral of television legend Eamonn Holmes.
-  - Angle: Eamonn Holmes funeral: Devastated Ruth Langsford walks behind coffin · Show: funeral procession
-  - 0 outlets · first report 44 h ago · YT best: The Mirror 561K in 44.7h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **80** 🎥 **Eamonn Holmes funeral** — Mourners gathered for the funeral of TV legend Eamonn Holmes.
+  - Angle: Devastated Ruth Langsford Walks Behind Eamonn Holmes' Coffin at Funeral · Show: funeral procession
+  - 0 outlets · first report 44 h ago · YT best: The Mirror 561K in 44.9h · [news](https://youtu.be/jJtZrWX8Wwc)
+- **77** 🇺🇸 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will publicly declined the offered money.
+  - Angle: CNBC Anchor Named In Warren Buffett's Will Turns Down The Money · Show: photos
+  - 0 outlets · first report 12 h ago · YT best: Inside Edition 693K in 12.7h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **56** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Avengers Doomsday premiere in Los Angeles brings Marvel stars together for a special tribute.
   - Angle: Avengers: Doomsday Premiere Brings Major Marvel Reunions · Show: premiere red carpet · Next: movie release
   - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5)
@@ -15,8 +18,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **Chris Henchy DWI arrest Hamptons** — Producer Chris Henchy, husband of Brooke Shields, is arrested for DWI in the Hamptons while his attorney denies hit-and-run allegations.
   - Angle: Brooke Shields' Producer Husband Chris Henchy Arrested for DWI in the Hamptons · Show: celebrity couple photo · Next: Court arraignment appearance
   - 9 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzJlQUlZZy1WQ1JyMWF6MHV0S095NDk2WUk1bGNBWHZvT1JIVWlLLWowYmV6ZkpoTENfNEZkSnNPczBfV01Ed1JnQ01kRllORHhIUTFXRWdoQzFVVktkQUlvUnpFdWo5ck1lNGVPcV9ZdlZISWJPbnI4S2NtcGtaOC0yYmFoRHlmT0NkVE5tWDRBczFrVG1mR2xoQ0tUNjU1eHhJa1JJZWxlV0tyQzZMcmRlMkNJaFZqTEE0NVU0OU5mdw?oc=5)
-- **55** 🇺🇸 **Nathan Leftenant death** — Nathan Leftenant, original co-founder and trumpeter of the classic funk band Cameo, has died at age 73.
-  - Angle: Cameo Co-Founder and Trumpeter Nathan Leftenant Dies at 73 · Show: photos of artist · Next: memorial service details
+- **55** 🇺🇸 **Nathan Leftenant death** — Nathan Leftenant, co-founder and trumpeter of the funk band Cameo, dies at 73 after battling illness.
+  - Angle: Nathan Leftenant, Co-Founder of Funk Band Cameo, Dies at 73 · Show: archive band photos · Next: Memorial service details
   - 9 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJWSU5aZ0k1bFdILVNMazBTVkZsMzRlTTlINzFqeF9ZdmV4ZlFsUUxITzVkVFVPQ29EVHlBSHl5ai1FZXBaWmREVFk4eFZnMS1QRHVRR29Eb2xSRE92TWlGLXp4OHRRVGNqa3JscXI0dHJaUDRJdld1WDdUbEhYVXhmcnpFaDJYWGhMdXUtVGtkZWt1S0xLTnpkOU55MnB3SkE0Y1E1bGVYYUl4R1E?oc=5)
 - **49** 🇺🇸 **Superdrag split with Don Coffey Jr.** — 90s alt-rock band Superdrag parts ways with founding drummer Don Coffey Jr. following a reported health crisis.
   - Angle: Superdrag Splits With Founding Drummer Don Coffey Jr. Amid Health Crisis · Show: band photos

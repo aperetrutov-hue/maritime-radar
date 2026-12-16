@@ -1,11 +1,11 @@
-# News board — Wed 16 Dec 12:45 Vilnius
+# News board — Wed 16 Dec 12:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **94** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A sheriff's deputy and his wife were arrested after their pet raccoon killed a 4-month-old infant at an unregistered home daycare in Avon Park, Florida.
-  - Angle: 4-Month-Old Baby Killed by Pet Raccoon at Unregistered Florida Daycare · Show: sheriff press conference · Next: first court appearance
-  - 17 outlets · first report 21 h ago · YT best: CBS 12 News - WPEC 17K in 14.1h · [news](https://news.google.com/rss/articles/CBMi1gJBVV95cUxQLVA5cXg0MWtURWtnSE8wSGtZWkxVZG96WU8zaWhaN1JEU3dXZDVwZGhsVlZzQmdMRXpWQUY1YzdOajc4azVMbHlzeVQwckxsd1R2TjJFWHI4ZmxuWjBvU1dud0dhU0tlM3lkUmRYWnU2cnM0RWk2UTktZWVfcXNmbnFTeVNaWDlWZ0tjVWZkbjJnYWhhWjRUdHVtcVZrdnRPUVZpUGVnSnhMRjB6Y3UwY0M2YnJlVldId0d3RE1uUFZ1Qm9Lc2JjaFRPS1ZYMHVqS3QyMWl0NjB1TUpQNW0wOElxRWVTaTdISi01bVdDSGdMYlpfTW15LThIZFFFcUhiTk9SdGMyeC1CZG5IZU1FaHgzUFBTU1dDcmZWMmprM2dhaWtJcDhVVkM2TnRtcTIwX04zUGIzQ3RaYkRHdEktWUtNWndVYk8wTEVOdzZ4R0s5SDg5aVE?oc=5)
+- **94** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old baby girl was killed by a pet raccoon at an Avon Park home daycare, leading to charges against a sheriff's deputy and his wife.
+  - Angle: Florida Baby Dies After Pet Raccoon Attack at Home Daycare · Show: sheriff press conference · Next: Court arraignment of charged couple
+  - 11 outlets · first report 22 h ago · YT best: CBS 12 News - WPEC 17K in 14.3h · [news](https://youtu.be/898KiMcHo6w)
 - **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old girl was killed by a pet raccoon at a Florida daycare, leading to criminal charges against a deputy and his wife.
   - Angle: Florida Pet Raccoon Attacks and Kills 4-Month-Old Baby at Daycare · Show: sheriff press conference · Next: Court arraignment of daycare owners
   - 25 outlets · first report 22 h ago · YT best: CBS 12 News - WPEC 17K in 13.3h · [news](https://youtu.be/898KiMcHo6w)

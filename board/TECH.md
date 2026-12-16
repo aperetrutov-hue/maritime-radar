@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 12:45 Vilnius
+# News board — Wed 16 Dec 12:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 7 h ago · YT best: CNN 311K in 5.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **76** 🇺🇸 📹 🟢 open field **China-tied crypto web on Oklahoma grid** — An investigative report reveals a hidden China-tied crypto mining network plugged into Oklahoma's power grid.
   - Angle: Hidden China-tied crypto mining operation plugged into Oklahoma grid · Show: news report footage · Next: Official state grid investigation report
-  - 0 outlets · first report 27 h ago · YT best: KFOR Oklahoma's News 4 131K in 16.5h · [news](https://youtu.be/Asv6ktzhY48)
+  - 0 outlets · first report 28 h ago · YT best: KFOR Oklahoma's News 4 131K in 16.5h · [news](https://youtu.be/Asv6ktzhY48)
 - **66** 🇺🇸 📹 **UK PM AI cyberattack warning** — UK Prime Minister Burnham warned G20 leaders that dangerous AI cyberattacks could freeze bank accounts and disrupt critical public services within weeks.
   - Angle: UK Prime Minister Warns AI Cyberattacks Could Freeze Bank Accounts · Show: press conference · Next: G20 security follow-up
   - 46 outlets · first report 24 h ago · YT best: FOX4 News Kansas City 316 in 1.1h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5)
@@ -30,9 +30,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** **Redsys Spain cyberattack bank cards** — Spain's Redsys confirms a cyberattack may have exposed data from 500,000 bank cards during Cyber Monday.
   - Angle: Cyberattack on Spanish Payment Processor Redsys Compromises 500,000 Bank Cards · Show: cybersecurity warning graphic · Next: Payment processor security audit
   - 11 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5)
-- **47** 🇺🇸 **Principal Financial Group system restoration** — Principal Financial Group confirms its systems are back online following a 12-day outage linked to an AI-sourced cyberattack.
-  - Angle: Principal Financial Group back online after 12-day AI-sourced cyber outage · Show: company logo graphics · Next: Full post-incident security report
-  - 6 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2NDQWJhZXBueG1BcU5OZmtMS3VWTzVyWUpINGtZV2R2WWo3SXZDdnFULVRrcjhJM2o3TENfcnBrcWZSWVFhRldleWRWN1JSQ2dxUURPd3VsR01sRWprOTJUYXI1M2ZrZEFJNWgzdGJxNl95U19YeUozZ2MxbF9VZHJEQnBBd2tiS094cGtKTXJHcEo2a1NlZTdGMGo?oc=5)
+- **47** 🇺🇸 **Principal Financial Group outage** — Principal Financial Group is back online after a 12-day outage linked to an AI-sourced cyber attack.
+  - Angle: Principal Financial Group Back Online After 12-Day Cyber Outage · Show: press conference · Next: Company restoration updates
+  - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnAzNmFyX1JXSHFEV3hMckN0Wk52dDJnWWZsZjQydnQxRTVvWC0yMHFlcHdnT3oxV2tCeVQ0bFpxZkhESkhidHllSlZDWFRxc1NxWlJ0ZS1DWnhXXzhqUUpKWnVyeGhQbG9BUzZOcUtzTzNHOGl4SVg1UmlKRUdtUXc2LUFYNXEzc3gzdnpHSWxzcjQ?oc=5)
 - **43** **Andy Burnham AI incident warning** — UK PM Andy Burnham warned G20 leaders that a dangerous AI incident could be weeks away, urging strict guardrails.
   - Angle: UK PM Warns Dangerous AI Incident Could Be Weeks Away · Show: politician speaking · Next: AI safety summit updates
-  - 38 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5)
+  - 38 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5)
