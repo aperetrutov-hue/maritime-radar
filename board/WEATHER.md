@@ -1,11 +1,11 @@
-# News board — Wed 16 Dec 23:13 Vilnius
+# News board — Wed 16 Dec 23:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## WEATHER
 - **66** 🇺🇸 📹 **Metro Detroit winter storm snow totals** — A heavy winter storm across Michigan triggers school closures and significant snowfall totals across multiple cities.
   - Angle: Metro Detroit Winter Storm: School Closings and Snow Totals · Show: snow-covered roads · Next: Weather advisory expiration
-  - 3 outlets · first report 10 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
+  - 3 outlets · first report 11 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
 - **62** 🇺🇸 📹 **Maine and Massachusetts windstorm power outages** — Tens of thousands lose power across Maine and Massachusetts as strong overnight winds and heavy rain sweep through the region.
   - Angle: Thousands without power across Maine and Massachusetts after strong storm · Show: downed power lines · Next: Power restoration estimates
   - 4 outlets · first report 34 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)

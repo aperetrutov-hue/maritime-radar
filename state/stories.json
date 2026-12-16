@@ -7484,31 +7484,37 @@
   "alerted": "2026-12-11T17:54:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-11T17:54:13+00:00",
+  "brk_at": "2026-12-16T21:24:43+00:00",
   "brk_score": 75,
   "eff": 53,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "Coast Guard seizes more than $144M worth of cocaine in drug operation",
    "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales",
    "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific",
    "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
    "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
-   "Second interdiction by HNLMS Friesland in the Caribbean Region"
+   "Second interdiction by HNLMS Friesland in the Caribbean Region",
+   "Coast Guard interdicts 67 aliens near San Diego"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-12T06:19:23+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaX0lMSWNNSkxxekFIYy14d25JZkZvUXRrVHZINjZPT2t2SWZ2bjRJMzRnTWpnX3JIZTZrNS1BN2Z2aXdWWUtYaEJoajdDdw?oc=5",
-   "published": "2026-12-11T15:50:05+00:00",
-   "title": "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDRhdnhROWZPemt5NG5zTFVUaWNCTTQ2SUdFN1cwQWRmdEt2ZlRESTJ1bmhSOFFXdHdjUVZpcnV1RzU5U1NjcU5hMjYyb092OENiYXdNckxUdF92UFQtQkNtNXU1Nm0wdENBcmVtVE9yeU40VXdDZF9NR0lzWnkyYldtTHdCX0xUZ2RoY1pGZDdBb0JtM0g1dVJwSExOcy1hdzhXb0xwMlQ?oc=5",
+   "published": "2026-12-16T21:05:56+00:00",
+   "title": "Coast Guard interdicts 67 aliens near San Diego"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [
    "Zr.Ms. Friesland"
   ],
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-16T21:05:56+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
   "score": 88,
   "sources": [
    "Wisevoter",
@@ -7755,15 +7761,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T21:13:58+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-16T21:24:43+00:00",
+  "brk_score": 40,
   "first_seen": "2026-12-16T19:27:13+00:00",
   "headlines": [
    "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
+   "U.S. Coast Guard crew from Traverse City rescues man",
    "US Coast Guard comes to rescue of grounded ship in Massachusetts"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T21:13:58+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEQ4RnBlaERkQ3F1aWgzRVE2QTkyVk5FVDVWd1dPNnItQnJjcWxubDZ2OVdHUXJoeW0xVm9PdmgzNHVadkItVjc0eFFPWHdkWDVqRGRlREh5QzFVLTZ1OGlkc2NWU3ZuR2ZOM2pkYlUydmVTRWlVeHpaX2YxWFhjdTFZNU53bzFraUktQzZIMEpqM3BiQ3VDNDJxcw?oc=5",
    "published": "2026-12-16T18:03:06+00:00",
@@ -7771,11 +7778,16 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVA2bmFINUN4bUdacEIteEVpTzdaY1o2ZTJ5SFppU2g2UVZuNmxRR0ZOc25hMHBjM2FKc0RVeVZsOGF0NUFrU3dHMTNJTndydWhHTEVLQ0pkcDNfUnh5SjljVHM2cjJFdmloOC1UTWNXZVlKek05eF9WOXM4dlZDZXNmR0g5SXB2SVp3SXlNbjBhdlhwdmJtTzUxVG9oVlk3VjVvLUhLX19Lalhlb2lwQmRJaW9RWGRZel9Z?oc=5",
   "names": [],
-  "one_line": "The US Coast Guard comes to the rescue of a grounded ship in Massachusetts.",
+  "one_line": "The US Coast Guard came to the rescue of a grounded ship in Massachusetts.",
   "recent": [
    {
     "published": "2026-12-16T18:03:06+00:00",
     "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T17:11:40+00:00",
+    "source": "USA Today",
     "trade": false
    },
    {
@@ -7784,9 +7796,10 @@
     "trade": false
    }
   ],
-  "score": 45,
+  "score": 40,
   "sources": [
    "Yahoo",
+   "USA Today",
    "WLNE-TV (ABC6)"
   ],
   "title": "US Coast Guard comes to rescue of grounded ship in Massachusetts",
@@ -12931,7 +12944,7 @@
    "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T21:13:58+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUXhfOFBwTWoxNFBKR2ZXc1pQNnZySHN4VHlhZFZtZ0g5ZXBxMHN5Y3pqSjJXRi1yaWNGbFZlVGVCaVJ6THgzV2RpU0x2TFJ1R2lZTk44TWxJZGNGTExVSnJOMWlTQ0RxN3VIemhJeHBaT1k5N3ZjcElRWmlJaHlVMGtDTjNsV0h3ek5hMjBLTGhTUmNuZ0lKN2p0bmlBZkJEQVdWbWt3ckhtdFNRUy1ocUtqZWpVMzVjOEROSldnblpQV1d0NkxIV0NlaHcxUG9UZmNneWxYQWxnQ3pMdjBNN2V0c0ROcU1KUDVPbg?oc=5",
    "published": "2026-12-16T20:58:11+00:00",
@@ -14557,7 +14570,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T10:25:05+00:00",
+  "brk_at": "2026-12-16T21:24:43+00:00",
   "brk_score": 10,
   "eff": 6,
   "first_seen": "2026-12-14T22:45:48+00:00",
@@ -14565,10 +14578,11 @@
    "1 person found dead after house fire in Giles County",
    "One person found dead after Giles County house fire",
    "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews",
-   "One dead in Giles County house fire"
+   "One dead in Giles County house fire",
+   "Smoke detector alarm at East Greenbrier River Road, Fredericksburg VA"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:46:51+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2ZVMU1XWmx2OGF3clRVX0hsOHJVeDJqT1JsejBiNHdjaVl1VFRUdklYVmVzYUZJbW8teFVXVzNROXdKQVFBeUY2dFlmSXltSk9XMHlVQkVsRkR4ak9aS3R2d0VFYVI2UnVxTVNQR3VEQVQyME1mSHNVemlzY2YySUZDQmNBQU5IUnpQblJQSTRjTWp6dU9Wbk92dEpuRnQ0NExLSkxxUExyU2Q1TlgxTDR5ZFZPZjVzNGpZSVlReG1qYW5FYmc?oc=5",
    "published": "2026-12-16T19:37:00+00:00",
@@ -14582,6 +14596,11 @@
     "published": "2026-12-16T19:37:00+00:00",
     "source": "Bluefield Daily Telegraph",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T16:11:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 10,
@@ -14589,7 +14608,8 @@
    "WSET",
    "WDBJ7",
    "Fingerlakes1.com",
-   "Bluefield Daily Telegraph"
+   "Bluefield Daily Telegraph",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "One person found dead after Giles County house fire",
   "topic": "Giles County house fire",
@@ -19746,15 +19766,15 @@
   "eff": 40,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "“Who Paid Them to Walk Away?”: LaGuardia Controllers Fired for Leaving Tower Before Fatal Jet Crash — Where Were They?",
    "2 controllers were fired for leaving early on night jet struck truck, memo shows",
    "Two LaGuardia air traffic controllers fired for leaving an hour early on night of fatal Air Canada crash",
    "Scandal in the tower on the night of the accident at LaGuardia in which two pilots died! Two controllers were fired.",
    "LaGuardia Controllers Fired After Deadly Runway Collision",
-   "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia"
+   "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia",
+   "6 workers fired after fatal LaGuardia Airport crash, feds say"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T21:13:58+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSjBmU2pxRUEzTHh6MV9GV2JGS0thNElPMDBSVEZfcjFWSzlqOUdLVjVQdDRnX2VvQ25iM0tUSEt0Z1hhZ3BqR2FnTENuZ3VDU2M1NnVHWHdNRHpGeXNYVWJEc29mODRZS01ZZDVKQk5JNDhTNGplaGFkd2JiX19YZkx5eEFVV3RnU2ZHYTc5Sm1pU2x4eldueGJwRWsybGlpbm9VeVFaREhrdHVKTFhhNlFZNU1aTS11YnJVNlczSTVuemRfTlo0UQ?oc=5",
    "published": "2026-12-16T21:02:14+00:00",
@@ -19803,6 +19823,11 @@
     "published": "2026-12-16T21:02:14+00:00",
     "source": "NewsRadio WHAM 1180",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T20:28:00+00:00",
+    "source": "Gothamist",
+    "trade": false
    }
   ],
   "score": 40,
@@ -19823,7 +19848,8 @@
    "inkl",
    "Haberler.com",
    "Hoodline",
-   "NewsRadio WHAM 1180"
+   "NewsRadio WHAM 1180",
+   "Gothamist"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -27259,7 +27285,7 @@
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.5,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30045
+    "views": 30064
    }
   ]
  },
@@ -34998,18 +35024,21 @@
  "ss-bannockburn-disappearance-1902": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T21:24:43+00:00",
+  "brk_score": 70,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
    "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
-   "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'"
+   "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'",
+   "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery"
   ],
   "hot": "ss-bannockburn-disappearance-1902",
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T21:24:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEV4V19kNThTSzk0RXlzd2N2NV9tb0ZLWFJyWk92cnkzVko2ZWFhbzdwUE4xTDZjLURhN19hQXFfVzVSSDVrNk9FXzVBTHNJejhiLVpqZ0VVQmpNZHJmM3RNS0o0NTl2S3AtaVBBVDJ4blNYUXhpMVBSMktubEI2OW9YYXJnNG1hSl82a0JqTUZiZHM1U1NpUzlZcFRiUFRyajhIQzNzaUotM09pallkbF9TbmhKWTQ3bnc?oc=5",
-   "published": "2026-12-16T18:59:20+00:00",
-   "title": "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnRzMXpiZTRGRjdXMW5rUzFCUGRQXzZQTjNScGJJaks0SUxxc0pPOEE4dXhaM3EzWjdOQTBTU2JVSko2aXltcWN5LUxVRmRIWHZDUnlqc2pOay1jVHRseXlmM2hvOFdBY3ZpZ2hudjJwX2J4cnhZSzhYTndmVml4RldqQkNtcjVqT3dEd1NhZTZzdWg3am43d3hEMVN1Y0pWYXNwUGR3OWh1dzhNOVpJZnQ3YzBLNHBIX1dNOUNVZ21IOThrQzlCbElVTW9yZFk?oc=5",
+   "published": "2026-12-16T21:04:00+00:00",
+   "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery"
   },
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEt0TmpLb0xBcXFHdFNBY3pqTW5zQjFqOHB1emlZSWRTdDlnQXVOU3FPVWV6TzlzdDc1Z1ZCcEZfRFNQa0ZCMXE5enpVLXp4SEpMY0N5NWp0WjQ4QVUtVzlqMlNGM29INkFpUXhpWDJMUkJIRF9BQ0hNUlZpYm9tOFliMXdlams?oc=5",
   "names": [],
@@ -35029,13 +35058,19 @@
     "published": "2026-12-16T16:49:40+00:00",
     "source": "ktnv.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T21:04:00+00:00",
+    "source": "Upper Michigan's Source",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "CBS News",
    "Scripps News",
-   "ktnv.com"
+   "ktnv.com",
+   "Upper Michigan's Source"
   ],
   "title": "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
   "topic": "Long-lost ship found Lake Superior",
@@ -39496,7 +39531,7 @@
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 100822
+    "views": 100838
    }
   ]
  },
@@ -41634,7 +41669,7 @@
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 134190
+    "views": 134204
    }
   ]
  },
@@ -41665,7 +41700,7 @@
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 157564
+    "views": 157585
    },
    {
     "channel": "Unreal Zone",
@@ -41674,7 +41709,7 @@
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 84973
+    "views": 84997
    },
    {
     "channel": "Unreal Zone",
@@ -41714,7 +41749,7 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 131394
+    "views": 131561
    },
    {
     "channel": "Unreal Zone",
@@ -41757,7 +41792,7 @@
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.5,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 258560
+    "views": 258765
    }
   ]
  },
@@ -41788,7 +41823,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 22.5,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 83154
+    "views": 83162
    }
   ]
  },

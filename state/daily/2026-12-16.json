@@ -1,5 +1,5 @@
 {
- "ai_calls": 508,
+ "ai_calls": 503,
  "alerts": [],
  "blocked": [
   {
@@ -403,8 +403,8 @@
    "title": "Iran’s Guards say four Hormuz tankers on fire as attacks reach Iraq"
   },
   {
-   "conf": 85,
-   "reason": "Unknown projectile attack on an oil tanker near conflict-prone regional waters",
+   "conf": 90,
+   "reason": "Oil tanker struck by an unknown projectile off Djibouti in a conflict-adjacent region",
    "title": "Unknown Projectile Sinks Oil Tanker 33 Miles Off Djibouti, Causing Casualties"
   }
  ],
@@ -2762,6 +2762,13 @@
    "us": true
   },
   {
+   "breaking": true,
+   "score": 10,
+   "story": "giles-county-house-fire",
+   "title": "Smoke detector alarm at East Greenbrier River Road, Fredericksburg VA",
+   "us": true
+  },
+  {
    "breaking": false,
    "score": 15,
    "story": "florida-learjet-crash-report",
@@ -2770,7 +2777,7 @@
   },
   {
    "breaking": false,
-   "score": 20,
+   "score": 15,
    "story": "laguardia-airport-crash-investigation",
    "title": "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia",
    "us": true
@@ -2784,21 +2791,35 @@
   },
   {
    "breaking": false,
-   "score": 40,
-   "story": "lake-superior-wreck-tom-boy",
-   "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
+   "score": 15,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "6 workers fired after fatal LaGuardia Airport crash, feds say",
    "us": true
   },
   {
-   "breaking": false,
+   "breaking": true,
    "score": 30,
-   "story": "coast-guard-hitron-hangar-contract",
-   "title": "Coast Guard interdicts 67 aliens near San Diego",
+   "story": "coast-guard-massachusetts-boat-rescue",
+   "title": "U.S. Coast Guard crew from Traverse City rescues man",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "ss-bannockburn-disappearance-1902",
+   "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
    "us": true
   },
   {
    "breaking": true,
    "score": 45,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard interdicts 67 aliens near San Diego",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
    "story": "coast-guard-massachusetts-boat-rescue",
    "title": "US Coast Guard comes to rescue of grounded ship in Massachusetts",
    "us": true
