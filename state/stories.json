@@ -29705,18 +29705,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T08:47:51+00:00",
+  "brk_at": "2026-12-16T09:46:01+00:00",
   "brk_score": 12,
   "first_seen": "2026-12-16T08:47:51+00:00",
   "headlines": [
-   "Queensferry Crossing restricted northbound due to lorry fire"
+   "Queensferry Crossing restricted northbound due to lorry fire",
+   "Queensferry Crossing vehicle fire leads to morning rush hour traffic chaos"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T08:47:51+00:00",
+  "last_seen": "2026-12-16T09:46:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVNqaVdWSVZwdzI2dk1aU0ZxaUUxbldsQURwR3ExbF9ERFJpUnhneFVHX1Bsb1BoaUp2N2g4SzhhalpYeFlMX1R2T2NQRHhYR1lVUkhBYWVqbmY0QmNLNmtfa1hJN1FUbXdDdVhPbHFRcGFtYTNnYXBvcXJfeHVCS20xY1RXLWhRVmpYTndVaDJCQWJya0sxNA?oc=5",
-   "published": "2026-12-16T08:46:11+00:00",
-   "title": "Queensferry Crossing restricted northbound due to lorry fire"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc1gtY2RXNG4wU2ozY1lHQVh0aVphSnVNTzU1WndHQW5aeVcwZVpzTmY4NTJDZzVsNHdYb05JOWxxbWhrTUVBb2dvWkNoQi1faVFYWEhVQ3VNUmlkNlQzWHdXLXcyY2dpZlFXR1BlS3hfMElSUDRWbmxuMnc3MTVpdHBicmNRVnNDVGo1b25idk5maHRvYWFTVnVsekZHakNmMF9XVGlLbU9rZVpzLTBtWDFkcTRpQnVQRndIRjlpQkRjMDI4b0VNbG10QzR5bnRRTTFqdUt4QmVGT0J1ZVE?oc=5",
+   "published": "2026-12-16T09:36:00+00:00",
+   "title": "Queensferry Crossing vehicle fire leads to morning rush hour traffic chaos"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVNqaVdWSVZwdzI2dk1aU0ZxaUUxbldsQURwR3ExbF9ERFJpUnhneFVHX1Bsb1BoaUp2N2g4SzhhalpYeFlMX1R2T2NQRHhYR1lVUkhBYWVqbmY0QmNLNmtfa1hJN1FUbXdDdVhPbHFRcGFtYTNnYXBvcXJfeHVCS20xY1RXLWhRVmpYTndVaDJCQWJya0sxNA?oc=5",
   "names": [],
@@ -29726,11 +29727,17 @@
     "published": "2026-12-16T08:46:11+00:00",
     "source": "STV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T09:36:00+00:00",
+    "source": "Edinburgh News",
+    "trade": false
    }
   ],
   "score": 12,
   "sources": [
-   "STV News"
+   "STV News",
+   "Edinburgh News"
   ],
   "title": "Queensferry Crossing restricted northbound due to lorry fire",
   "topic": "Queensferry Crossing lorry fire",

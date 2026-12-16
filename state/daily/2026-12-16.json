@@ -1,5 +1,5 @@
 {
- "ai_calls": 304,
+ "ai_calls": 306,
  "alerts": [],
  "blocked": [
   {
@@ -934,6 +934,13 @@
    "story": "ntsb-accident-reports-tanker-explosion",
    "title": "ATL88MA089 Final Report",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "queensferry-crossing-lorry-fire",
+   "title": "Queensferry Crossing vehicle fire leads to morning rush hour traffic chaos",
+   "us": false
   }
  ],
  "morning_sent": true,
