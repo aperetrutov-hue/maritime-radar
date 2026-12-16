@@ -1,5 +1,5 @@
 {
- "ai_calls": 317,
+ "ai_calls": 278,
  "alerts": [],
  "blocked": [
   {
@@ -63,28 +63,28 @@
    "title": "Multiple incidents near Strait of Hormuz"
   },
   {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "South Korea approves continued production of land attack missiles for naval use"
+  },
+  {
    "conf": 75,
-   "reason": "Territorial dispute and military tension between Venezuela and Guyana over offshore oil exploration.",
+   "reason": "Territorial dispute and geopolitical tensions between Venezuela and Guyana over offshore oil exploration.",
    "title": "Venezuela warns Guyana over ExxonMobil offshore exploration plans"
   },
   {
-   "conf": 85,
-   "reason": "Cargo ship struck by a drone, connecting it to armed conflict/drone attacks in the region.",
+   "conf": 80,
+   "reason": "Ship previously targeted in a drone attack ran aground in Trabzon.",
    "title": "The ship that was attacked by a drone ran aground in Trabzon! Its anchor did not hold, and it was dragged ashore."
   },
   {
-   "conf": 70,
-   "reason": "Military deployment and geopolitical tension involving US troops at Guantanamo Bay and Cuba.",
-   "title": "US plans to send troops to Guantanamo Bay amid mounting pressure on Cuba: Report | Hindustan Times"
-  },
-  {
    "conf": 85,
-   "reason": "Connected to Iranian attacks testing shuttle service in the Gulf of Oman.",
+   "reason": "Connected to regional tensions and attacks in the Gulf of Oman impacting shipping.",
    "title": "Dynacom VLCC fixed in Gulf of Oman as Iranian attacks test shuttle service"
   },
   {
-   "conf": 70,
-   "reason": "Connected to local insurgency issues impacting port operations.",
+   "conf": 75,
+   "reason": "Connected to regional insurgency affecting port operations and logistics.",
    "title": "Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency"
   }
  ],
@@ -686,57 +686,57 @@
   },
   {
    "breaking": true,
-   "score": 60,
-   "story": "bulk-carrier-pirates-yemen",
+   "score": 50,
+   "story": "bulker-pirates-gulf-of-aden",
    "title": "Bulk carrier crew regains control after pirates board vessel off Yemen",
    "us": false
   },
   {
    "breaking": true,
-   "score": 10,
+   "score": 15,
    "story": "novopokrovka-minibus-truck-collision",
    "title": "A passenger minibus and a truck collided in the village of Novopokrovka.",
    "us": false
   },
   {
    "breaking": true,
-   "score": 40,
+   "score": 45,
    "story": "coal-cargo-ship-sinks-sundarbans",
    "title": "Coal carrying cargo ship sinks in Sundarbans",
    "us": false
   },
   {
    "breaking": true,
-   "score": 15,
-   "story": "isipingo-dashcam-car-truck-collision",
+   "score": 20,
+   "story": "isipingo-dashcam-car-truck-driver",
    "title": "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo",
    "us": false
   },
   {
    "breaking": false,
-   "score": 10,
-   "story": "anchorage-plane-crash-remains",
+   "score": 15,
+   "story": "anchorage-plane-crash-remains-home",
    "title": "Anchorage woman brings husband’s remains home months after fatal plane crash",
    "us": true
   },
   {
    "breaking": false,
-   "score": 25,
+   "score": 30,
    "story": "jfk-plane-collision",
    "title": "Two LaGuardia Air Traffic Controllers Fired After Deadly Air Canada Crash",
    "us": true
   },
   {
    "breaking": false,
-   "score": 25,
+   "score": 30,
    "story": "jfk-plane-collision",
    "title": "LaGuardia Fires Two Controllers After Fatal Runway Crash",
    "us": true
   },
   {
    "breaking": true,
-   "score": 10,
-   "story": "amarillo-transit-overdose-rescue",
+   "score": 15,
+   "story": "amarillo-transit-overdose-revival",
    "title": "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger",
    "us": true
   },
@@ -749,8 +749,8 @@
   },
   {
    "breaking": true,
-   "score": 20,
-   "story": "fontana-nvidia-chips-theft",
+   "score": 25,
+   "story": "fontana-stolen-chips-recovery",
    "title": "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested",
    "us": true
   },
@@ -762,6 +762,13 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 15,
+   "story": "aer-lingus-workers-stoppage",
+   "title": "Aer Lingus workers to stage 12-hour stoppage on December 23",
+   "us": false
+  },
+  {
    "breaking": true,
    "score": 20,
    "story": "spacex-starbase-facility-blaze",
@@ -770,17 +777,45 @@
   },
   {
    "breaking": true,
-   "score": 50,
-   "story": "port-of-la-hazardous-substance-response",
+   "score": 60,
+   "story": "port-of-la-methyl-bromide-container-leak",
    "title": "Container removed from ship following onboard gas leak at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tampa-surplus-store-demolition",
+   "title": "Tampa’s former Army-Navy surplus store set for demolition Wednesday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "berks-couple-straw-purchases",
+   "title": "Berks couple charged in straw purchases of firearms",
    "us": true
   },
   {
    "breaking": false,
    "score": 30,
-   "story": "laguardia-airport-crash-investigation",
-   "title": "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety",
-   "us": true
+   "story": "carnival-festivale-float-out",
+   "title": "Carnival Festivale’s first cruise director is Jacky Tang",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "mein-schiff-flow-drops-ports",
+   "title": "Mein Schiff Flow Drops Southampton, Le Havre Dec 16, TUI Says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "andaman-ferry-connectivity-upgrade",
+   "title": "From Swaraj Dweep to Shaheed Dweep: Andaman gears up for better ferry connectivity",
+   "us": false
   }
  ],
  "morning_sent": true,

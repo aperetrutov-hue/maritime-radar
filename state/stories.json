@@ -224,6 +224,33 @@
   "topic": "Truck brake failure crash",
   "us": false
  },
+ "aer-lingus-workers-stoppage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:03:04+00:00",
+  "headlines": [
+   "Aer Lingus workers to stage 12-hour stoppage on December 23"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:03:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUHItWVJRNUJWX2loc21PWUI5NFpRYWxya1QyMW0yOFMzV1hNSlBJNnA5dGFwVExkckdfeVZLQnFWV3JNY1M0T2JYbFNLc25kWlBPMHo2LWkxSmYxOWE4V2hrR2hQY2JGcDgyajFfN1g5Ujd3bWxCMWxKSExmV3NsTkhreXZCc29ILWh2WE85MkhQS052cUlpVU9PLUtrdVh1cG9NY1Bfd0NGV2N4MFVFM2czc2FQRS1KUTlKallYZ2M5dzRCRVBrMm9SbWh3T1lsUmc?oc=5",
+   "published": "2026-12-15T17:10:07+00:00",
+   "title": "Aer Lingus workers to stage 12-hour stoppage on December 23"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUHItWVJRNUJWX2loc21PWUI5NFpRYWxya1QyMW0yOFMzV1hNSlBJNnA5dGFwVExkckdfeVZLQnFWV3JNY1M0T2JYbFNLc25kWlBPMHo2LWkxSmYxOWE4V2hrR2hQY2JGcDgyajFfN1g5Ujd3bWxCMWxKSExmV3NsTkhreXZCc29ILWh2WE85MkhQS052cUlpVU9PLUtrdVh1cG9NY1Bfd0NGV2N4MFVFM2czc2FQRS1KUTlKallYZ2M5dzRCRVBrMm9SbWh3T1lsUmc?oc=5",
+  "names": [],
+  "one_line": "Aer Lingus workers are scheduled to stage a 12-hour work stoppage on December 23.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "Belfast Telegraph"
+  ],
+  "title": "Aer Lingus workers to stage 12-hour stoppage on December 23",
+  "topic": "Aer Lingus workers to stage stoppage",
+  "us": false
+ },
  "aganan-flyover-opening": {
   "alerted": null,
   "big_sent": false,
@@ -722,16 +749,16 @@
   "topic": "AMADEUS Douro 2028 itinerary",
   "us": false
  },
- "amarillo-transit-overdose-rescue": {
+ "amarillo-transit-overdose-revival": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcDcydnF2MFd2VFBYWWNrSHBxblFRWkZfZ1NyWUZITVFMNUloUWM1ajg3NDVOQWhjM3hobjNnVUdqeDRyS3VBanRUX0NxYWM1M3lWY2Zvc0k4RUxsOWJyR0I3ekJ1NkptU1g0cjZ3Q2dQNGkxRW9kWG9xWWc1T3hTX1l1NU9Oa25JZ1phMWdvZHE3ekVpOS1pLWw3eGlqWWxrLUV1S3lNdFAzdkotaHZBLXpGcTByaE11bmVKamEwRU5PQ3ZQSGQ0?oc=5",
    "published": "2026-12-15T18:14:54+00:00",
@@ -741,12 +768,12 @@
   "names": [],
   "one_line": "Transit workers in Amarillo revived an unresponsive passenger following an apparent overdose.",
   "recent": [],
-  "score": 10,
+  "score": 15,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
   "title": "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger",
-  "topic": "Transit passenger overdose revival",
+  "topic": "Passenger revived from overdose on transit",
   "us": true
  },
  "american-cruise-lines-new-ships-2027": {
@@ -900,16 +927,16 @@
   "topic": "American Cruise Lines coastal vessel milestone",
   "us": true
  },
- "anchorage-plane-crash-remains": {
+ "anchorage-plane-crash-remains-home": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Anchorage woman brings husband’s remains home months after fatal plane crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWm80VmpGOTZaZXN5TmJaRzc2aWhwb3lPRlhaMzRyZDN6dnhvcDktWWpjc1ROU2ZJZS1FeWdlT1k4Ml9RU2V1di1ielh5eTBvdTgzdWpnYWpHWEVZcmc2Mm9jN3pnZFgzOUI2RHF4Y0ZsUkY5MFhvckdYM0toM1pXSXh6c1pydjExSTZZOWQ5cUVOd2loVXdTRnBjcHN1Zjk1RWpkVmcyR2s3OVM1bmVRekhON3gtMkZfWWJwZTc5WXU1QjhDZzVEM0VWVXNkanNhRlIwakw2T2llX2Yw?oc=5",
    "published": "2026-12-15T21:33:09+00:00",
@@ -917,7 +944,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWm80VmpGOTZaZXN5TmJaRzc2aWhwb3lPRlhaMzRyZDN6dnhvcDktWWpjc1ROU2ZJZS1FeWdlT1k4Ml9RU2V1di1ielh5eTBvdTgzdWpnYWpHWEVZcmc2Mm9jN3pnZFgzOUI2RHF4Y0ZsUkY5MFhvckdYM0toM1pXSXh6c1pydjExSTZZOWQ5cUVOd2loVXdTRnBjcHN1Zjk1RWpkVmcyR2s3OVM1bmVRekhON3gtMkZfWWJwZTc5WXU1QjhDZzVEM0VWVXNkanNhRlIwakw2T2llX2Yw?oc=5",
   "names": [],
-  "one_line": "An Anchorage woman brought her husband's remains home months after a fatal plane crash.",
+  "one_line": "An Anchorage woman brings her husband's remains home months after a fatal plane crash.",
   "recent": [
    {
     "published": "2026-12-15T21:33:09+00:00",
@@ -925,12 +952,12 @@
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 15,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
   "title": "Anchorage woman brings husband’s remains home months after fatal plane crash",
-  "topic": "Plane crash remains returned",
+  "topic": "Remains returned after plane crash",
   "us": true
  },
  "ancient-world-wonder-divers-discovery": {
@@ -944,7 +971,7 @@
    "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVFZVaGJkNm1MM1lXYlNpQzY3ZGppeUlUZGMxSmVJaExQZExDY2JRMjltVTFHSnVpNG41U2dkQjdJN01Hck5XTkNPbHoza2F2by0yM3czSXh6NjVSbE5BYWI5cU1tVlowZlFVQWpKWUJCM1AwZjVxRUp1S0s0VFBjVE9LZmdvRkNQZ0hidnAtdHo3ajhCZ2t4N1JIZW1uNUZuaE9hQmxFS29yZFBRTG1nVU41Y3dnRGN0MTJkdm9CY0lmSWkyUVBpVFlJZXV3R3FELS02YW9CNUY4bTU1VkxsLWpUZDd2Uy1yVG9KS09jVXVIR0NuZHF0RlZXeHNCNEM1LTlONFNQc3FuMUtrY3BYWkwzNmc5bnJpWFZwSkxUTlRRTS1IajJN0gGsAkFVX3lxTFBtZjVBNklSaW12ZHEyc3VmSERQTmUyM2pzRVNZbVFOekRndWk2LVNYeVNiSk9NX2lBSUFZeDV1T09MdmlTOVEwYTl0NGVtMWtkZDZQSGg0LXl3Z09uV2RYRnRuWWZjU1BpTlRsb3JGYnV2ZkVTWHVWcDB4RGFyUk1IRmRVNUIyMERLYzFNbldrc0tjdERSMk9KWk1PbnVnc19KeUhjOHRLcGIxcTk2aEdhT3I3Z1djVDZsTVBZME1yZjIxRnE2RTh3WWlFVVVIVjRzcE1XQ2YwMlpyVXBITzhCREZmbnROQTJSa3V3Vkk3Y0dud2tjdDBPM1YxWkVmRzg3UEJ2RE14eno1c0phT29IalVkTW1oZWVydXBKbEl4Qjl4bEM1aUY1Wkg5MA?oc=5",
    "published": "2026-12-16T05:40:28+00:00",
@@ -952,7 +979,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVFZVaGJkNm1MM1lXYlNpQzY3ZGppeUlUZGMxSmVJaExQZExDY2JRMjltVTFHSnVpNG41U2dkQjdJN01Hck5XTkNPbHoza2F2by0yM3czSXh6NjVSbE5BYWI5cU1tVlowZlFVQWpKWUJCM1AwZjVxRUp1S0s0VFBjVE9LZmdvRkNQZ0hidnAtdHo3ajhCZ2t4N1JIZW1uNUZuaE9hQmxFS29yZFBRTG1nVU41Y3dnRGN0MTJkdm9CY0lmSWkyUVBpVFlJZXV3R3FELS02YW9CNUY4bTU1VkxsLWpUZDd2Uy1yVG9KS09jVXVIR0NuZHF0RlZXeHNCNEM1LTlONFNQc3FuMUtrY3BYWkwzNmc5bnJpWFZwSkxUTlRRTS1IajJN0gGsAkFVX3lxTFBtZjVBNklSaW12ZHEyc3VmSERQTmUyM2pzRVNZbVFOekRndWk2LVNYeVNiSk9NX2lBSUFZeDV1T09MdmlTOVEwYTl0NGVtMWtkZDZQSGg0LXl3Z09uV2RYRnRuWWZjU1BpTlRsb3JGYnV2ZkVTWHVWcDB4RGFyUk1IRmRVNUIyMERLYzFNbldrc0tjdERSMk9KWk1PbnVnc19KeUhjOHRLcGIxcTk2aEdhT3I3Z1djVDZsTVBZME1yZjIxRnE2RTh3WWlFVVVIVjRzcE1XQ2YwMlpyVXBITzhCREZmbnROQTJSa3V3Vkk3Y0dud2tjdDBPM1YxWkVmRzg3UEJ2RE14eno1c0phT29IalVkTW1oZWVydXBKbEl4Qjl4bEM1aUY1Wkg5MA?oc=5",
   "names": [],
-  "one_line": "Divers off the coast of Croatia excavated a 1,300-year-old Byzantine wreck, recovering over 600 grams of gold.",
+  "one_line": "Divers excavated a Byzantine shipwreck off Croatia, recovering gold and ancient cargo.",
   "recent": [
    {
     "published": "2026-12-16T00:15:56+00:00",
@@ -972,6 +999,39 @@
   ],
   "title": "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News",
   "topic": "Divers explore sunken ancient world wonder",
+  "us": false
+ },
+ "andaman-ferry-connectivity-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:03:04+00:00",
+  "headlines": [
+   "From Swaraj Dweep to Shaheed Dweep: Andaman gears up for better ferry connectivity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:03:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc3FoVlY0dHc3YUw0Ry1zSlNXN3REQU9uOXRVNkpJZ0JvZHhhcDhYRDNWRlY2UWI5NzNaNUJrVHVQWlhwdl94VVlHUmxoaXJyWW04dUxvTS1VNmJ6MC04TDlzaEsxR2RrN2x4NzZ4ZWtTeWtyOEdRTm10aFBHb2dSVi1NdWNOMGVCZEFoVTBvT1ZoWklPalR4bVNlWDNhXzJIekM2WFQ4MExBNjNjWDRodG1EUFZEQUZUSjhWTmpsUjZJWjRrSkgtM2ZwOWZENlA3aFdqNFhKNnVXbnRHZTZjddIB5wFBVV95cUxOR1FNUm5MUDdQYm91R1RMaTZDYlJIU3RxdE5nXzNhem9hVWp3dk5ZRGlfdG1sMndzcFRtRUs1M2ZtX2JWWEVIZHBvTVRTMF9qMmVMUURuQkRTaXVQei1kSVlaRUpaQ3ZGVmFTWl8wbVNka05FSllvYlBGQnl5aFpkbVVfMk42bmdHMHNUZ1VWM0s1X1h4UHJBRGdKa1Y5NTBDREREOVYyQllmamxURTVyd2hQaE1zMEQ2ODQxanhLT1dEZ2RhNFRhNUdEaUVzTXRUdlk1RVN2X3NvRDZIYWF1UXY5bC0yc1k?oc=5",
+   "published": "2026-12-16T07:42:55+00:00",
+   "title": "From Swaraj Dweep to Shaheed Dweep: Andaman gears up for better ferry connectivity"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc3FoVlY0dHc3YUw0Ry1zSlNXN3REQU9uOXRVNkpJZ0JvZHhhcDhYRDNWRlY2UWI5NzNaNUJrVHVQWlhwdl94VVlHUmxoaXJyWW04dUxvTS1VNmJ6MC04TDlzaEsxR2RrN2x4NzZ4ZWtTeWtyOEdRTm10aFBHb2dSVi1NdWNOMGVCZEFoVTBvT1ZoWklPalR4bVNlWDNhXzJIekM2WFQ4MExBNjNjWDRodG1EUFZEQUZUSjhWTmpsUjZJWjRrSkgtM2ZwOWZENlA3aFdqNFhKNnVXbnRHZTZjddIB5wFBVV95cUxOR1FNUm5MUDdQYm91R1RMaTZDYlJIU3RxdE5nXzNhem9hVWp3dk5ZRGlfdG1sMndzcFRtRUs1M2ZtX2JWWEVIZHBvTVRTMF9qMmVMUURuQkRTaXVQei1kSVlaRUpaQ3ZGVmFTWl8wbVNka05FSllvYlBGQnl5aFpkbVVfMk42bmdHMHNUZ1VWM0s1X1h4UHJBRGdKa1Y5NTBDREREOVYyQllmamxURTVyd2hQaE1zMEQ2ODQxanhLT1dEZ2RhNFRhNUdEaUVzTXRUdlk1RVN2X3NvRDZIYWF1UXY5bC0yc1k?oc=5",
+  "names": [],
+  "one_line": "The Andaman islands gear up for improved ferry connectivity between Swaraj Dweep and Shaheed Dweep.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:42:55+00:00",
+    "source": "The Financial Express",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Financial Express"
+  ],
+  "title": "From Swaraj Dweep to Shaheed Dweep: Andaman gears up for better ferry connectivity",
+  "topic": "Andaman ferry connectivity upgrade",
   "us": false
  },
  "andrew-tate-charges": {
@@ -2651,6 +2711,39 @@
   "topic": "Pedestrian killed by bus near Bengaluru",
   "us": false
  },
+ "berks-couple-straw-purchases": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:03:04+00:00",
+  "headlines": [
+   "Berks couple charged in straw purchases of firearms"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:03:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFFxR0ZrTjBTYmdobWUwcXBfWGFPaFFxd01mZ1BIV0tudmc0M3p5Y3BERlBoelF0Z0NOaUdvU251ZGxFUVh0WnM0Y1JaRGV3SVZveFkyMHFJMXlKaFBTS00xOEU0c1B3QWtQclp4LXJ1MEUtS0kzN3ctVkNtbHBJdzREcUFiM0E0LVVJSU9UTFlpdUE?oc=5",
+   "published": "2026-12-15T22:50:17+00:00",
+   "title": "Berks couple charged in straw purchases of firearms"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFFxR0ZrTjBTYmdobWUwcXBfWGFPaFFxd01mZ1BIV0tudmc0M3p5Y3BERlBoelF0Z0NOaUdvU251ZGxFUVh0WnM0Y1JaRGV3SVZveFkyMHFJMXlKaFBTS00xOEU0c1B3QWtQclp4LXJ1MEUtS0kzN3ctVkNtbHBJdzREcUFiM0E0LVVJSU9UTFlpdUE?oc=5",
+  "names": [],
+  "one_line": "A Berks couple is charged with straw purchases of firearms.",
+  "recent": [
+   {
+    "published": "2026-12-15T22:50:17+00:00",
+    "source": "The Mercury",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "Berks couple charged in straw purchases of firearms",
+  "topic": "Berks firearms straw purchases",
+  "us": true
+ },
  "bertie-county-multi-vehicle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -4056,18 +4149,18 @@
   "topic": "Buffalo vacant building fire",
   "us": true
  },
- "bulk-carrier-pirates-yemen": {
+ "bulker-pirates-gulf-of-aden": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
-  "brk_score": 60,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Bulk carrier crew regains control after pirates board vessel off Yemen"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
    "published": "2026-12-16T06:12:11+00:00",
@@ -4075,7 +4168,7 @@
   },
   "link": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
   "names": [],
-  "one_line": "The crew of a bulk carrier regained control after suspected pirates boarded the vessel off Yemen and the crew sheltered in the citadel.",
+  "one_line": "The crew of a bulk carrier regained control after pirates boarded the vessel off Yemen and sheltered in the citadel.",
   "recent": [
    {
     "published": "2026-12-16T06:12:11+00:00",
@@ -4083,12 +4176,12 @@
     "trade": true
    }
   ],
-  "score": 60,
+  "score": 50,
   "sources": [
    "Baird Maritime"
   ],
   "title": "Bulk carrier crew regains control after pirates board vessel off Yemen",
-  "topic": "Pirates board bulk carrier off Yemen",
+  "topic": "Bulk carrier crew regains control from pirates",
   "us": false
  },
  "bureau-veritas-vessev-electric-hydrofoil": {
@@ -5340,51 +5433,37 @@
   "eff": 55,
   "first_seen": "2026-12-13T01:29:16+00:00",
   "headlines": [
-   "Carnival Cruise Line's newest LNG-powered ship launched in Germany",
    "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
    "Carnival Festivale Floats Out in Germany Ahead of May 2027 Debut",
    "Carnival Festivale completes float-out at Meyer Werft and announces senior officers",
    "CCL's newest ship Carnival Festivale floated out at Meyer Werft Papenburg (Germany)",
-   "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist"
+   "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist",
+   "Carnival Festivale’s first cruise director is Jacky Tang"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
-   "link": "https://cruiseradio.net/carnival-cruise-line-wildcard-kitchen-at-sea/",
-   "published": "2026-12-15T21:11:56+00:00",
-   "title": "Carnival Cruise Line Hosts Special High Stakes Wildcard Game With a Foodie Twist"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGNVZk5ZTEJiYkFsb1ZsUkxlYUFrRnliT05xZnVKUjdJZUEtZUFKSTJLMjNxbDRtRlk1NTVzN2Y4SXoxcGJlbko4VEZlam0zTjFkR3dZeEFhVEFWX0NfX0hEY2hWX29yRDJsREI3LVdMa1ZoTkFUdE5ndzBxTVhKQTZVbXBuVHlkZWxDVnZ3TEpfSlE?oc=5",
+   "published": "2026-12-16T07:07:31+00:00",
+   "title": "Carnival Festivale’s first cruise director is Jacky Tang"
   },
   "link": "https://www.marineinsight.com/carnival-festivale-float-out-germany/?utm_source=rss&utm_medium=rss&utm_campaign=carnival-festivale-float-out-germany",
   "names": [
    "Carnival Festivale",
-   "Stefano Bonica"
+   "Stefano Bonica",
+   "Jacky Tang"
   ],
   "one_line": "Carnival Cruise Line's newest vessel, Carnival Festivale, has completed its float out at the Meyer Werft shipyard.",
   "recent": [
    {
-    "published": "2026-12-15T12:53:39+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T13:59:32+00:00",
-    "source": "Open Jaw",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T17:08:56+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T19:44:12+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
     "published": "2026-12-15T21:11:56+00:00",
     "source": "Cruise Radio",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T07:07:31+00:00",
+    "source": "Pirates and Princesses",
+    "trade": false
    }
   ],
   "score": 55,
@@ -5397,7 +5476,8 @@
    "Marine Insight",
    "Open Jaw",
    "CruiseMapper cruise news",
-   "Cruise Radio"
+   "Cruise Radio",
+   "Pirates and Princesses"
   ],
   "title": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany",
   "topic": "Carnival Festivale shipyard float out",
@@ -7291,7 +7371,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-15T06:10:45+00:00",
@@ -7304,7 +7384,7 @@
    "Coal carrying cargo ship sinks in Sundarbans"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmc3BfUFJyYWZGUXpYWTBsZ3Jyd1BQX2l6SGF5OUpZWnRPOWNJdmd1ZjI4bFp5WjJ2aTVSRUlVQV93eWdHWG9wTW1McDFZNzg?oc=5",
    "published": "2026-12-16T01:30:59+00:00",
@@ -11325,7 +11405,7 @@
    "The Port cocaine plot (I): Bubito, the stevedore who ended up \"sunk like the Titanic\""
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWhURGtSdlI0NFduWUd1Wk5pMGk4WkJDS1BpdUdTTlFTLXVKRENnWW84RXlZVGZJdENUMjAwalBSdkhoOHozRExhUmlKZWhZZjJQY3c4cGVwS3RJd1loVGpmeV82Rms5VEJoaWRUcXlWWjNYN2EzMXROTl8tN0RNQ09adXc3blVLalZhVmxmYnVqZE9VdFFyQlFHRDZXVE85Snh4NU1iVnBCWHljR2Z2dERtUXlLVjJsRTc0cTBR?oc=5",
    "published": "2026-12-16T06:08:14+00:00",
@@ -12591,18 +12671,18 @@
   "topic": "Fogo Island power outage",
   "us": false
  },
- "fontana-nvidia-chips-theft": {
+ "fontana-stolen-chips-recovery": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
-  "brk_score": 20,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUm9jRmJZVU5md0dxaHlUSmtZQ2dEZy1CMmhwRHU2TUFQUHh5QUppOU5KWnFCYlVIaGwxbG5EV21lVFZqWUxhVnVwQXNaM1VtTllwclVjelBvNGhvYjkyUkVzUGx1S2xzSUVvTzltSFRnb0E3OHVKUHg3RWVBaVJ2ejM1cWUxX1Z4VkVKbGh1V280eHdiSEQ1S2dTUHZTZDJKS0pnYVhCaHhUZlFCVVpZVE5BcG41MVNiTG1qX1loWk9hTDVqbHVRUXhkNmNqWjlaRmlnWjEzSzJsV0ZpQ3QtZnMtdkFPTEJvc1V2R0dsR0Mwem1SV205S3JqNzFWN0Vp?oc=5",
    "published": "2026-12-16T06:44:22+00:00",
@@ -12618,12 +12698,12 @@
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
    "Hindustan Times"
   ],
   "title": "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested",
-  "topic": "Fontana stolen tractor-trailers chip recovery",
+  "topic": "Police recover stolen Nvidia chips in Fontana",
   "us": true
  },
  "fordham-apartment-building-fire": {
@@ -13236,7 +13316,7 @@
   "alerted": "2026-12-11T14:40:37+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
   "brk_score": 78,
   "eff": 44,
   "first_seen": "2026-12-11T03:21:49+00:00",
@@ -13249,7 +13329,7 @@
    "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific | Hindustan Times"
   ],
   "hot": "french-navy-narco-sub",
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://insurancemarinenews.com/insurance-marine-news/huge-cocaine-haul-reported-by-frances-military/",
    "published": "2026-12-16T06:33:13+00:00",
@@ -17058,18 +17138,18 @@
   "topic": "ISA GTO 100 yacht",
   "us": false
  },
- "isipingo-dashcam-car-truck-collision": {
+ "isipingo-dashcam-car-truck-driver": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
-  "brk_score": 15,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdmFTbDZXZU4ycE5wUkRsUEd3RXdvZThoQ2VrbFVDOHRDejlOSFpEd040UUlNX0Q5RjBJTmxacllOZUZiOUFJNkFHMWw4em9KNkh5bzhNSldKc0Nnc3V5b3ZVTVJqVTBoMU1sSkZwSVlNb21KRjNUN2JfakhFekXSAYQBQVVfeXFMTy05RC1PNjZBTXZTQk5OOVRMUTlRUE1GcjJEYzczS2xONXZ6eUE3eld5REV4NUdoYndfUFpYY1JWWXo4NzczWk43NXpLMzlHZXNzMXNqQUlYY2xxLUtMMm1vb0RabmVVQnFIV3hEam9wclhkckgzWURsNENESGdOYlNVZWRs?oc=5",
    "published": "2026-12-16T05:42:47+00:00",
@@ -17077,7 +17157,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdmFTbDZXZU4ycE5wUkRsUEd3RXdvZThoQ2VrbFVDOHRDejlOSFpEd040UUlNX0Q5RjBJTmxacllOZUZiOUFJNkFHMWw4em9KNkh5bzhNSldKc0Nnc3V5b3ZVTVJqVTBoMU1sSkZwSVlNb21KRjNUN2JfakhFekXSAYQBQVVfeXFMTy05RC1PNjZBTXZTQk5OOVRMUTlRUE1GcjJEYzczS2xONXZ6eUE3eld5REV4NUdoYndfUFpYY1JWWXo4NzczWk43NXpLMzlHZXNzMXNqQUlYY2xxLUtMMm1vb0RabmVVQnFIV3hEam9wclhkckgzWURsNENESGdOYlNVZWRs?oc=5",
   "names": [],
-  "one_line": "Dashcam footage captures a car plowing into a truck driver in Isipingo.",
+  "one_line": "Dashcam footage captures a car ploughing into a truck driver in Isipingo.",
   "recent": [
    {
     "published": "2026-12-16T05:42:47+00:00",
@@ -17085,12 +17165,12 @@
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "SA Trucker"
   ],
   "title": "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo",
-  "topic": "Car plows into truck driver",
+  "topic": "Car hits truck driver in Isipingo",
   "us": false
  },
  "isle-of-wight-boat-driver-alcohol-tragedy": {
@@ -17453,7 +17533,7 @@
    "LaGuardia Fires Two Controllers After Fatal Runway Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQck83LW5YN3BzdXQ3SHBEQlB2b3UtRVZpQ1ZWSU1DRGhsVGVSSDFnNjRqMUdZMlFlRG5IcTY5cUxqY0dGVWVMNktrOGJUTEhFU1YxdVJnSWtsU3M4QTNFaW1TLUpJMUFyWFdSb01DSlNrWjVsOE5WZTNSaWEtVnpicllzOUEwTFVjRzAweEpNMUhKbWxZam8tQ0JjUQ?oc=5",
    "published": "2026-12-16T07:12:00+00:00",
@@ -21757,6 +21837,41 @@
   "topic": "Mein Schiff 3 itinerary change",
   "us": false
  },
+ "mein-schiff-flow-drops-ports": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-16T08:03:04+00:00",
+  "headlines": [
+   "Mein Schiff Flow Drops Southampton, Le Havre Dec 16, TUI Says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:03:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0JEbFh6SlZBR2djRTVXcmFlNjFhekxHRFFMTFJHTnJsUDRhNGRBeWwyMkxzbnNld0cya1R1aVlZZHNDS19GVy14MGlNakZmU0tYU3JCYWpqNVRXaV9McldJNXNYZ2RmcHJaOVVuMUcyTDhkZkFZX2ljOGNueEU3a3A5TFl0NEk?oc=5",
+   "published": "2026-12-16T07:41:35+00:00",
+   "title": "Mein Schiff Flow Drops Southampton, Le Havre Dec 16, TUI Says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0JEbFh6SlZBR2djRTVXcmFlNjFhekxHRFFMTFJHTnJsUDRhNGRBeWwyMkxzbnNld0cya1R1aVlZZHNDS19GVy14MGlNakZmU0tYU3JCYWpqNVRXaV9McldJNXNYZ2RmcHJaOVVuMUcyTDhkZkFZX2ljOGNueEU3a3A5TFl0NEk?oc=5",
+  "names": [],
+  "one_line": "TUI announces that Mein Schiff Flow is dropping Southampton and Le Havre port calls.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:41:35+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "Mein Schiff Flow Drops Southampton, Le Havre Dec 16, TUI Says",
+  "topic": "Mein Schiff Flow drops port calls",
+  "us": false
+ },
  "melaka-river-dog-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -25382,12 +25497,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "A passenger minibus and a truck collided in the village of Novopokrovka."
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMTltSlh1UklCeFVBNHlVQ2puZ3M4blRsVHh4aVVkamxBaHF4MGpyWUNhamJQYWl6QmRjSjRJYXBITnhhZ1R6UzUydW1Ga0VSbFc4Q2l4TnhXZ3Q5Ym9za0hHT2s3Zkd4cXJDT0VzcjJYVzJWRElzMEw0Z05qUkpBMVBVb2dvYUdyLVo1aEk0Nm8wSVAzYXJvd1BNcm1MY3NQSzJCQ3Rlb2RUczQ?oc=5",
    "published": "2026-12-15T11:58:32+00:00",
@@ -25397,7 +25512,7 @@
   "names": [],
   "one_line": "A passenger minibus and a truck collided in the village of Novopokrovka.",
   "recent": [],
-  "score": 10,
+  "score": 15,
   "sources": [
    "open.kg"
   ],
@@ -29003,34 +29118,43 @@
  "port-of-la-methyl-bromide-container-leak": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 60,
   "eff": 35,
   "first_seen": "2026-12-15T23:26:41+00:00",
   "headlines": [
-   "Coast Guard leads investigation of methyl bromide container leak at L.A. port"
+   "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
+   "Container removed from ship following onboard gas leak at Port of Los Angeles"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T23:26:41+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2tMdnlUek9XY0RnZUVFc1h4eWJJd2o2SE1XVDFwZWw5UDVfcHR0cGFET1I2U29xS1AxUUJ3Qk52ZGtzd2lDTjgtSExzZThuUk5CM3Z1Y0NraVlqLWhaaklsQjdxaXlqdGRPQ0ZhdjlaNnVSRmVxU3EzSGZON19PQWRDelI2aVRybGFXLUJTY1dmWWFZamd2NmpyUU9sRlp5Vy1yTXFXbXdscE1TbjlXYTBtRlhxM3M?oc=5",
-   "published": "2026-12-15T23:05:29+00:00",
-   "title": "Coast Guard leads investigation of methyl bromide container leak at L.A. port"
+   "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
+   "published": "2026-12-16T06:44:28+00:00",
+   "title": "Container removed from ship following onboard gas leak at Port of Los Angeles"
   },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2tMdnlUek9XY0RnZUVFc1h4eWJJd2o2SE1XVDFwZWw5UDVfcHR0cGFET1I2U29xS1AxUUJ3Qk52ZGtzd2lDTjgtSExzZThuUk5CM3Z1Y0NraVlqLWhaaklsQjdxaXlqdGRPQ0ZhdjlaNnVSRmVxU3EzSGZON19PQWRDelI2aVRybGFXLUJTY1dmWWFZamd2NmpyUU9sRlp5Vy1yTXFXbXdscE1TbjlXYTBtRlhxM3M?oc=5",
+  "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
   "names": [],
-  "one_line": "The Coast Guard is leading an investigation into a methyl bromide container leak at the Port of Los Angeles.",
+  "one_line": "A container was removed from a ship following an onboard gas leak at the Port of Los Angeles, prompting US Coast Guard air monitoring.",
   "recent": [
    {
     "published": "2026-12-15T23:05:29+00:00",
     "source": "Daily Breeze",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T06:44:28+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 60,
   "sources": [
-   "Daily Breeze"
+   "Daily Breeze",
+   "Baird Maritime"
   ],
-  "title": "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
+  "title": "Container removed from ship following onboard gas leak at Port of Los Angeles",
   "topic": "Methyl bromide container leak LA port",
   "us": true
  },
@@ -30619,7 +30743,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 73,
@@ -30630,7 +30754,7 @@
    "Russian nuclear icebreaker arrives to free cargo ships trapped in Arctic for two weeks"
   ],
   "hot": "russia-nuclear-icebreaker-rescue",
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://insurancemarinenews.com/insurance-marine-news/russian-nuclear-icebreaker-arrives-to-free-cargo-ships-trapped-in-arctic-for-two-weeks/",
    "published": "2026-12-16T06:34:32+00:00",
@@ -33508,14 +33632,14 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_at": "2026-12-16T08:03:04+00:00",
   "brk_score": 20,
-  "first_seen": "2026-12-16T07:56:55+00:00",
+  "first_seen": "2026-12-16T08:03:04+00:00",
   "headlines": [
    "Small blaze reported at SpaceX's Starbase facility in Texas; no injuries | Hindustan Times"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T07:56:55+00:00",
+  "last_seen": "2026-12-16T08:03:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUlnODFRc0gzNkNWbjJjTXc3bHZYS2VzSnlDOWVvbEkyN3d5NHdSVnk2TVh6QTRNVXN6TktmeWJoN3JUNnNYWl81ZmRXTzMtdEJTRGxRa3FBMHd0RE54VFM2YnVHWVI4bUNwZ1lGUUVTbjZzS21KSEM4WmtnVWY4aDlVNlFLNExzZ3l5eGg1bmNqczl6VG9GQkxqU29kbUZCVlRSRWxkVUxZRFB4VTMyNzhRTUxKRTd4eGdHV0ZtYnVEOFdKbjV4dnl1am9KS2VWQ3dfcHlwNnTSAd4BQVVfeXFMTXlOdERVb3h1bGFRY2VzMVVLbEt3MWg3TXdkckpMRndpbnNkdFpMY0FncnNuZHYwLXNBM0RVNHBiOEgwdERXY1JENkFIdjFHUHFiVzVnTHhFX2RoTXE1a2c3YzZQcE9SNlpzelhyZHVNVi0tVUtPLXdYQ2xaaWRKbjl0UlFzNTN5Q0NLclJ1dkxXSlNaQUZxZGZtSmNELXNTdlNfNk8wX2VKd2ZwQ2xkc0NBQ3FaOWJvSEZ0emg1QzhDZkVicVhuTGdKV3J2TjVCUFVuN3RtXzN1UGVmRFVB?oc=5",
    "published": "2026-12-16T05:57:32+00:00",
@@ -35279,6 +35403,41 @@
   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
   "topic": "Taiwan vaccine smuggling ring",
   "us": false
+ },
+ "tampa-surplus-store-demolition": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-16T08:03:04+00:00",
+  "headlines": [
+   "Tampa’s former Army-Navy surplus store set for demolition Wednesday"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:03:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWlJ6UkwzWTQycXFNajRzdHZyX1A5UXg5MjU5MnVjS21ZRk1WdHBZZ2dmQmVNZFIxNERyZFZraHM4d2VjOHFhbjlIVlM1OWprS3F4cVlmOHNKTkd5cXIxanhEd0VpTFBleXk5SkJMUlRDcVU4RU5YVEQwNGpuYVRxel9LaVhkMjBzVWxNZVlWcEl3N2ZDRUQ4azM2OTlyaUhrRzNwREs0Qzd1b3J2RFh1TmZ4RVh0dTBtMUJhWlFtU3V6N0tDSHc?oc=5",
+   "published": "2026-12-16T05:39:05+00:00",
+   "title": "Tampa’s former Army-Navy surplus store set for demolition Wednesday"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWlJ6UkwzWTQycXFNajRzdHZyX1A5UXg5MjU5MnVjS21ZRk1WdHBZZ2dmQmVNZFIxNERyZFZraHM4d2VjOHFhbjlIVlM1OWprS3F4cVlmOHNKTkd5cXIxanhEd0VpTFBleXk5SkJMUlRDcVU4RU5YVEQwNGpuYVRxel9LaVhkMjBzVWxNZVlWcEl3N2ZDRUQ4azM2OTlyaUhrRzNwREs0Qzd1b3J2RFh1TmZ4RVh0dTBtMUJhWlFtU3V6N0tDSHc?oc=5",
+  "names": [],
+  "one_line": "Tampa's former Army-Navy surplus store is scheduled for demolition.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:39:05+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Tampa’s former Army-Navy surplus store set for demolition Wednesday",
+  "topic": "Tampa surplus store demolition",
+  "us": true
  },
  "tanker-drags-anchor-bunkering": {
   "alerted": null,
