@@ -1,5 +1,5 @@
 {
- "ai_calls": 453,
+ "ai_calls": 454,
  "alerts": [],
  "blocked": [
   {
@@ -276,6 +276,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tanker Hit by Missile Sinks Off Djibouti, Report Says"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attack off the coast of Djibouti in connection with regional Middle East maritime conflicts.",
+   "title": "Multiple deaths after tanker attacked off Djibouti coast: UKMTO"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone strikes on oil tankers near Basra port in an active conflict zone.",
+   "title": "Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore, sources say"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial tanker sinking following a military-style strike off Djibouti.",
+   "title": "UKMTO Reports Tanker Sinking Off Djibouti After Strike"
+  },
+  {
+   "conf": 95,
+   "reason": "Red Sea maritime attack on a tanker.",
+   "title": "Tanker Sinks After Attack in the Red Sea"
   }
  ],
  "items": [
@@ -2349,6 +2369,90 @@
    "score": 5,
    "story": "berks-women-girl-scouts-honor",
    "title": "4 Berks women to be honored by Girl Scouts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "lacey-car-fence-crash",
+   "title": "Lacey driver crashes into industrial fence on Carpenter Road, police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-massachusetts-boat-rescue",
+   "title": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "northern-california-shipwreck-oil-leak",
+   "title": "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ammonia-fueled-pacific-voyage",
+   "title": "Everllence ME-LGIA Engine Gains Sea-Going Experience on Ammonia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "abandoned-building-arson-investigation",
+   "title": "Fire breaks out at abandoned gas station, treated as possible arson",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard evacuates passenger suffering suspected heart attack",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hit-and-run-fatal-collision-arrest",
+   "title": "Two Arrested After Scottish Survival Expert Peter Yuill Dies in Hit-and-Run",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "portland-fall-tree-road-closure",
+   "title": "Fall tree closes SW Portland road, causes power outages",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "vineland-teens-weapon-arrest",
+   "title": "2 Vineland Teens Arrested After Police Find Loaded Gun and Brass Knuckles",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "A 300-Foot Steel Ship Vanished in Lake Superior in 1892. Searchers Finally Found Its Wreck 132 Years Later",
    "us": true
   }
  ],

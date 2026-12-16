@@ -182,19 +182,25 @@
   "breaking": false,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Fire breaks out in abandoned building, treated as possible arson"
+   "Fire breaks out in abandoned building, treated as possible arson",
+   "Fire breaks out at abandoned gas station, treated as possible arson"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGFzUkhBZG5sMV9MZkEwdU9GV180ZmppVkZXTktIUEw0dlBrbFpuWjBaU2lSYnROaHBPaEY5LWFrdG42bDdvM3RtMGREQXVNXzJGcUpKS3R3aFZJY3l4R2JHbjBLYTZ3X1dnU1lyWjdnaDd3VGMweEg2eUpEUjR3RnVYSlhYU1pDODRmS0NjbTVDZ0Z4UGtLSUk5YlFhZW1zd1UxWg?oc=5",
    "published": "2026-12-16T17:53:36+00:00",
-   "title": "Fire breaks out in abandoned building, treated as possible arson"
+   "title": "Fire breaks out at abandoned gas station, treated as possible arson"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGFzUkhBZG5sMV9MZkEwdU9GV180ZmppVkZXTktIUEw0dlBrbFpuWjBaU2lSYnROaHBPaEY5LWFrdG42bDdvM3RtMGREQXVNXzJGcUpKS3R3aFZJY3l4R2JHbjBLYTZ3X1dnU1lyWjdnaDd3VGMweEg2eUpEUjR3RnVYSlhYU1pDODRmS0NjbTVDZ0Z4UGtLSUk5YlFhZW1zd1UxWg?oc=5",
   "names": [],
   "one_line": "A fire broke out in an abandoned building and is being treated as possible arson.",
   "recent": [
+   {
+    "published": "2026-12-16T17:53:36+00:00",
+    "source": "CTV News",
+    "trade": false
+   },
    {
     "published": "2026-12-16T17:53:36+00:00",
     "source": "CTV News",
@@ -1019,14 +1025,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience"
+   "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience",
+   "Everllence ME-LGIA Engine Gains Sea-Going Experience on Ammonia"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3RvTGt2cUxRaDBHM2l6bmRDaDBzTDM3dUhyRXVUWnpRYU93VF9LWWNrX1I0NXNJVWRqQnlmTTFFUWpqcTd5d0UyeXdSMkhmcEk2YndQclhqdzdfS1ZJbWNqSzc0Q3BsZjJJQ0Z6M3FaTWNybHgzcnExYjJMdm9jMGRfVXhpUTZEd3JqWmMtVDlNT3FGbjhFblE5dllac195Y0hVSUhBaU43RXdvbUtnYzUzNDR3TnQtaEpj?oc=5",
-   "published": "2026-12-16T18:20:35+00:00",
-   "title": "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience"
+   "link": "https://maritime-executive.com/article/everllence-me-lgia-engine-gains-sea-going-experience-on-ammonia",
+   "published": "2026-12-16T19:09:00+00:00",
+   "title": "Everllence ME-LGIA Engine Gains Sea-Going Experience on Ammonia"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3RvTGt2cUxRaDBHM2l6bmRDaDBzTDM3dUhyRXVUWnpRYU93VF9LWWNrX1I0NXNJVWRqQnlmTTFFUWpqcTd5d0UyeXdSMkhmcEk2YndQclhqdzdfS1ZJbWNqSzc0Q3BsZjJJQ0Z6M3FaTWNybHgzcnExYjJMdm9jMGRfVXhpUTZEd3JqWmMtVDlNT3FGbjhFblE5dllac195Y0hVSUhBaU43RXdvbUtnYzUzNDR3TnQtaEpj?oc=5",
   "names": [],
@@ -1036,11 +1043,17 @@
     "published": "2026-12-16T18:20:35+00:00",
     "source": "Marine Log",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T19:09:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 35,
   "sources": [
-   "Marine Log"
+   "Marine Log",
+   "The Maritime Executive"
   ],
   "title": "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience",
   "topic": "First ammonia-fueled Pacific voyage",
@@ -1843,25 +1856,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T19:15:00+00:00",
+  "brk_at": "2026-12-16T19:27:13+00:00",
   "brk_score": 85,
   "checked_old": "2026-07-15T07:00:00+00:00",
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
    "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
    "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
    "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
    "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
-   "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled"
+   "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled",
+   "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-15T22:09:15+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/cruise-ship-fire-cuts-power-overnight-holiday-sailing-cancelled/228272",
-   "published": "2026-12-15T20:42:03+00:00",
-   "title": "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/asuka-ii-cruises-canceled-through-mid-january-after-engine-room-fire/",
+   "published": "2026-12-16T19:07:43+00:00",
+   "title": "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1870,18 +1883,8 @@
   "one_line": "The luxury cruise ship Asuka II drifted at sea following an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-15T17:08:56+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T19:15:00+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T20:42:03+00:00",
-    "source": "Cruise Hive",
+    "published": "2026-12-16T19:07:43+00:00",
+    "source": "Cruise Industry News",
     "trade": true
    }
   ],
@@ -1894,7 +1897,8 @@
    "Data Portuaria",
    "Crew Center",
    "CruiseMapper cruise news",
-   "Cruise Hive"
+   "Cruise Hive",
+   "Cruise Industry News"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
@@ -4203,40 +4207,6 @@
   ],
   "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn",
   "topic": "FDNY fire trucks collide in Brooklyn",
-  "us": true
- },
- "brooklyn-subway-attack-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-09T19:22:36+00:00",
-  "headlines": [
-   "Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T19:22:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPOWxhaGpsYkdBc1g1SGhhd0g5RllyS01adXQyMnNYb1hmYW1NOGM5WG9fRERYT1g0TEtYYVhtODRkM0N6SDl6ZURjM1VLaURuMi1qaFkzeDhvb2RxT1F2NGtJcFBvelAwVUU4V3hneklDcTlYVy1ZWXV0djZwM2IzdUN6OWVJcERHay05eWtHa3ZjYXZkdzhlLU9xbkgtNGZzd1dOM0RSRHF1dmUxb1Iwd3RHTmxXUnQ5SGUxU0tTX1VpSk8xNHpBYXVGZUFmZlFtRHJhc2h0ZmNreXlHYkFQYVEzRlN6V1JJXzNvZEg5S3F1NkFCTXFydGRUYUI5cWtVbl83RGdQZXpWbC1kTU5LcTdOTExSSkxXMVUyRm1qM2JlcFdfSGc4eWgtY2FxZE04a0VsbE90UlJMVHlpLXkxZXkzWjd4b1BRdlJoOHAzbWxpRnlzSW1SNkR5RWRxR2pNSWNQYXpGckw2cHJVX3pHM1lEQm9QX3o3WnNxUHpaRQ?oc=5",
-   "published": "2026-12-09T17:08:53+00:00",
-   "title": "Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPOWxhaGpsYkdBc1g1SGhhd0g5RllyS01adXQyMnNYb1hmYW1NOGM5WG9fRERYT1g0TEtYYVhtODRkM0N6SDl6ZURjM1VLaURuMi1qaFkzeDhvb2RxT1F2NGtJcFBvelAwVUU4V3hneklDcTlYVy1ZWXV0djZwM2IzdUN6OWVJcERHay05eWtHa3ZjYXZkdzhlLU9xbkgtNGZzd1dOM0RSRHF1dmUxb1Iwd3RHTmxXUnQ5SGUxU0tTX1VpSk8xNHpBYXVGZUFmZlFtRHJhc2h0ZmNreXlHYkFQYVEzRlN6V1JJXzNvZEg5S3F1NkFCTXFydGRUYUI5cWtVbl83RGdQZXpWbC1kTU5LcTdOTExSSkxXMVUyRm1qM2JlcFdfSGc4eWgtY2FxZE04a0VsbE90UlJMVHlpLXkxZXkzWjd4b1BRdlJoOHAzbWxpRnlzSW1SNkR5RWRxR2pNSWNQYXpGckw2cHJVX3pHM1lEQm9QX3o3WnNxUHpaRQ?oc=5",
-  "names": [],
-  "one_line": "The mother of a Brooklyn chef killed in a subway attack has not been informed of his death.",
-  "recent": [
-   {
-    "published": "2026-12-09T17:08:53+00:00",
-    "source": "WJLA",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WJLA"
-  ],
-  "title": "Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says",
-  "topic": "Subway attack investigation",
   "us": true
  },
  "browns-ferry-nuclear-drill": {
@@ -7808,29 +7778,64 @@
   "topic": "Coast Guard Izmir migrant rescue",
   "us": false
  },
+ "coast-guard-massachusetts-boat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T19:27:13+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-16T19:27:13+00:00",
+  "headlines": [
+   "Coast Guard rescues crew aboard grounded boat off Massachusetts coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T19:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEQ4RnBlaERkQ3F1aWgzRVE2QTkyVk5FVDVWd1dPNnItQnJjcWxubDZ2OVdHUXJoeW0xVm9PdmgzNHVadkItVjc0eFFPWHdkWDVqRGRlREh5QzFVLTZ1OGlkc2NWU3ZuR2ZOM2pkYlUydmVTRWlVeHpaX2YxWFhjdTFZNU53bzFraUktQzZIMEpqM3BiQ3VDNDJxcw?oc=5",
+   "published": "2026-12-16T18:03:06+00:00",
+   "title": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEQ4RnBlaERkQ3F1aWgzRVE2QTkyVk5FVDVWd1dPNnItQnJjcWxubDZ2OVdHUXJoeW0xVm9PdmgzNHVadkItVjc0eFFPWHdkWDVqRGRlREh5QzFVLTZ1OGlkc2NWU3ZuR2ZOM2pkYlUydmVTRWlVeHpaX2YxWFhjdTFZNU53bzFraUktQzZIMEpqM3BiQ3VDNDJxcw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard rescued the crew aboard a grounded boat off the Massachusetts coast.",
+  "recent": [
+   {
+    "published": "2026-12-16T18:03:06+00:00",
+    "source": "Yahoo",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Yahoo"
+  ],
+  "title": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
+  "topic": "Coast Guard rescues grounded boat",
+  "us": true
+ },
  "coast-guard-medevac-cruise-ship": {
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T15:23:49+00:00",
+  "brk_at": "2026-12-16T19:27:13+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 33,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard Conducts Cruise Ship Medical Evacuations Near Puerto Rico",
    "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
    "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
    "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico",
-   "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico"
+   "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
+   "Coast Guard evacuates passenger suffering suspected heart attack"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-10T15:23:49+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlVmdDZ2MW04dWpFTV9ZeE1OZlctRWwwdTBxalpLRnFlZVBfSm1FZ1NfNVFpS21tU1JQc1hJcnJ0bGxtQVh4Z3dxSERYaFdhQl96SWNxZ2REQ0pnRXpkLTB1WWw4UnIweDRtZE9UODZOd2R6NUJrQkprVWRSZ3BKUmtNTkxvek1SMzdiekZuM0JRQUJtQ3Q5R3d3?oc=5",
-   "published": "2026-12-10T05:03:02+00:00",
-   "title": "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0ZMZ3VYSkNZMEtxS0pYSlNFMGUxdUlMMzF1U1RpOEJEcTMtVWd5WGxlVU50NmdWTzRFM2IyRWtVQWxPMVB2Wl9fZXVXOXJvREk0bWNtYWpXSnBFQThPMmJ0ZXhsdmZfY05vbzJoZ1F0SzhmYV9pRjR5Q3FlTE9LZkdrVG84RDFvRHkzWGgzY3FpbTNZUmNvdmNOTkx5Z2s?oc=5",
+   "published": "2026-12-16T19:10:21+00:00",
+   "title": "Coast Guard evacuates passenger suffering suspected heart attack"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
@@ -7840,8 +7845,8 @@
   "one_line": "Video shows the air rescue of a cruise ship passenger near Miami by the Coast Guard.",
   "recent": [
    {
-    "published": "2026-12-10T05:03:02+00:00",
-    "source": "Pirates and Princesses",
+    "published": "2026-12-16T19:10:21+00:00",
+    "source": "Daily Tribune",
     "trade": false
    }
   ],
@@ -7862,7 +7867,8 @@
    "CruiseMapper cruise news",
    "Yahoo",
    "nationalenquirer.com",
-   "Pirates and Princesses"
+   "Pirates and Princesses",
+   "Daily Tribune"
   ],
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
@@ -15977,28 +15983,37 @@
   "breaking": false,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Man arrested after fleeing scene of collision that killed woman and injured juvenile"
+   "Man arrested after fleeing scene of collision that killed woman and injured juvenile",
+   "Two Arrested After Scottish Survival Expert Peter Yuill Dies in Hit-and-Run"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9qYXUxZ1oyVE1fZjNsLURrRzdxclVGZU1vRXYtV2N0MV9EbzZfSmg4QjJZMnNDMWV5aGFhN241cDJ4SUV3aWFSdnpFek52akhUODN4blFhWnpMVlBXZWxfcHZtR1BkWGh6OFM2aWNPSTM1S0wtQlJJbFFHV09ycVpYRFBVX21EWE1FVWgtSUxwSy1kQUpiejhoQzZrUVVYX2U5QnV4WjlZVGNTU3U4eHM2TlUzR0JKV3dWYW1BN0lPWE5TdzZfbw?oc=5",
-   "published": "2026-12-16T14:50:31+00:00",
-   "title": "Man arrested after fleeing scene of collision that killed woman and injured juvenile"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0g5OHJNTnJHb0ZmTklnT3A1OGRfLVBHT2dtLUxXZW9QWGhfQXRXcUQtcjM5MXFkMFZuNHJTaVlSbEdXQUYwYkluRmZES3lfYlhBeWdldzh5bVBWS0JSeTJMbUs3VkVmR0lLeFZSQjNmNVdUQzc2SWw0eEdrR0dGcEhaZmk?oc=5",
+   "published": "2026-12-16T17:33:32+00:00",
+   "title": "Two Arrested After Scottish Survival Expert Peter Yuill Dies in Hit-and-Run"
   },
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9qYXUxZ1oyVE1fZjNsLURrRzdxclVGZU1vRXYtV2N0MV9EbzZfSmg4QjJZMnNDMWV5aGFhN241cDJ4SUV3aWFSdnpFek52akhUODN4blFhWnpMVlBXZWxfcHZtR1BkWGh6OFM2aWNPSTM1S0wtQlJJbFFHV09ycVpYRFBVX21EWE1FVWgtSUxwSy1kQUpiejhoQzZrUVVYX2U5QnV4WjlZVGNTU3U4eHM2TlUzR0JKV3dWYW1BN0lPWE5TdzZfbw?oc=5",
-  "names": [],
+  "names": [
+   "Peter Yuill"
+  ],
   "one_line": "A man was arrested after fleeing a collision that killed a woman and injured a juvenile.",
   "recent": [
    {
     "published": "2026-12-16T14:50:31+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T17:33:32+00:00",
+    "source": "gadget.qoo10.co.id",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "gadget.qoo10.co.id"
   ],
   "title": "Man arrested after fleeing scene of collision that killed woman and injured juvenile",
   "topic": "Fatal hit-and-run collision arrest",
@@ -19373,6 +19388,33 @@
   "topic": "La Lune shipwreck robot exploration",
   "us": false
  },
+ "lacey-car-fence-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T19:27:13+00:00",
+  "headlines": [
+   "Lacey driver crashes into industrial fence on Carpenter Road, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T19:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXRJU3lla0s0WkZ1d3VJblRFYVotWjVydVNFdEhzb0wyejNGMkxjb3dXdEpyeVg2YWtseGNsTVl2MjlQdVNxdExKUF8zM1p0ZWNERXZ5SlQ1ZkxHYUxWWFFGZHlPU2o3NldIT3JjWjZaSXBDdVo1OTRsamdfeU5ISEtVVERELWlJWlM2ZUNZemtoeld3RS1JMUlPSjNXc0ZsSmtmWlNsUUtrbHJKM0lJdHZDVU5BQWpQSkMtcmVZTldBZ3ZxME4wMlBmWHM?oc=5",
+   "published": "2026-12-15T19:39:47+00:00",
+   "title": "Lacey driver crashes into industrial fence on Carpenter Road, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXRJU3lla0s0WkZ1d3VJblRFYVotWjVydVNFdEhzb0wyejNGMkxjb3dXdEpyeVg2YWtseGNsTVl2MjlQdVNxdExKUF8zM1p0ZWNERXZ5SlQ1ZkxHYUxWWFFGZHlPU2o3NldIT3JjWjZaSXBDdVo1OTRsamdfeU5ISEtVVERELWlJWlM2ZUNZemtoeld3RS1JMUlPSjNXc0ZsSmtmWlNsUUtrbHJKM0lJdHZDVU5BQWpQSkMtcmVZTldBZ3ZxME4wMlBmWHM?oc=5",
+  "names": [],
+  "one_line": "A driver crashed into an industrial fence on Carpenter Road in Lacey.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Lacey driver crashes into industrial fence on Carpenter Road, police say",
+  "topic": "Car crashes into fence",
+  "us": true
+ },
  "ladys-island-multi-vehicle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19660,33 +19702,49 @@
  "lake-superior-wreck-tom-boy": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T19:27:13+00:00",
+  "brk_score": 60,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Lake Superior wreck found after 146 years. What happened to Tom Boy"
+   "Lake Superior wreck found after 146 years. What happened to Tom Boy",
+   "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
+   "A 300-Foot Steel Ship Vanished in Lake Superior in 1892. Searchers Finally Found Its Wreck 132 Years Later"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T19:27:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82YUUyTkdKRmpZVFJGRl9VUE94ckloOFh6R09wTm42bmVXQ1B3SWU2U2Q1LWVOSEVpUkYwYjhJaUdCV1FPNks0NWRzZlZNVGdxYU9wQmNjZTlWNzc0SnJGUF8tN3pCQXpVcFYxTURza3E2dmpLdzU0?oc=5",
-   "published": "2026-12-16T18:12:00+00:00",
-   "title": "Lake Superior wreck found after 146 years. What happened to Tom Boy"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTndBWlNwNEt3Yk4zNjZRR3ZjQi1VRmdYWmppZElQallCUWtjT0ZRMlF5T0d2YXZxRTl6d2RNcW1yZ0c2b091OGgzMWFteUJreTRYZjRvakhjSFkwNHl4akFvOTgwb3ZQZmVaNHRJS0s5YUxOT01FWG9fRExzeElqVV9XQkFmdXo4elBDLXFOblVUWGt3ejFNeDFoNm12Tm9aR3M5YnIxMXJVTkJISG9leHZn0gG3AUFVX3lxTE5OR0FmTWFpNUpuWE1pS2s2RGxKcVZtLWdMak9zS0NyUmFiNWtXRTFqdEI4dDRCXzVHcTBlUFhBaDNSUHdlVEdtaGdCbktuUkgxVXdZcnE4QzFFZjY3SktTdmdZRGNEY193blEyV2l5Ny1WYUVhdHFESGkzTG9DY2JmN21OVG16dHlqNnVBdW5hNWRsMldnWE91TFMxc3RGU0U5U0ExMHJLVmdSbjdtRFdETjFQMkV4MA?oc=5",
+   "published": "2026-12-16T18:31:18+00:00",
+   "title": "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’"
   },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82YUUyTkdKRmpZVFJGRl9VUE94ckloOFh6R09wTm42bmVXQ1B3SWU2U2Q1LWVOSEVpUkYwYjhJaUdCV1FPNks0NWRzZlZNVGdxYU9wQmNjZTlWNzc0SnJGUF8tN3pCQXpVcFYxTURza3E2dmpLdzU0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTndBWlNwNEt3Yk4zNjZRR3ZjQi1VRmdYWmppZElQallCUWtjT0ZRMlF5T0d2YXZxRTl6d2RNcW1yZ0c2b091OGgzMWFteUJreTRYZjRvakhjSFkwNHl4akFvOTgwb3ZQZmVaNHRJS0s5YUxOT01FWG9fRExzeElqVV9XQkFmdXo4elBDLXFOblVUWGt3ejFNeDFoNm12Tm9aR3M5YnIxMXJVTkJISG9leHZn0gG3AUFVX3lxTE5OR0FmTWFpNUpuWE1pS2s2RGxKcVZtLWdMak9zS0NyUmFiNWtXRTFqdEI4dDRCXzVHcTBlUFhBaDNSUHdlVEdtaGdCbktuUkgxVXdZcnE4QzFFZjY3SktTdmdZRGNEY193blEyV2l5Ny1WYUVhdHFESGkzTG9DY2JmN21OVG16dHlqNnVBdW5hNWRsMldnWE91TFMxc3RGU0U5U0ExMHJLVmdSbjdtRFdETjFQMkV4MA?oc=5",
   "names": [],
-  "one_line": "The Lake Superior shipwreck Tom Boy has been located after 146 years.",
+  "one_line": "A 146-year-old steel ship that vanished in Lake Superior has been discovered in remarkably good condition after 132 years.",
   "recent": [
    {
     "published": "2026-12-16T18:12:00+00:00",
     "source": "Belleville News-Democrat",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T18:31:18+00:00",
+    "source": "WOODTV.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T18:15:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 60,
   "sources": [
-   "Belleville News-Democrat"
+   "Belleville News-Democrat",
+   "WOODTV.com",
+   "The Daily Galaxy"
   ],
-  "title": "Lake Superior wreck found after 146 years. What happened to Tom Boy",
+  "title": "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
   "topic": "Lake Superior wreck Tom Boy found",
   "us": true
  },
@@ -25807,6 +25865,41 @@
   "topic": "North Wales port terminal reopening",
   "us": false
  },
+ "northern-california-shipwreck-oil-leak": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T19:27:13+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-16T19:27:13+00:00",
+  "headlines": [
+   "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T19:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmZjR2VReU1oS3d6aGowUzFOMFI2dmQ3MVctVE9wRTdIQlJVT3YyZDEtSGlVM0JtZUdBSXh2MlF5a3ZIclZwZkVKa0NhV25iTG9KRmJMcmg3eXpnLUtjN3ltMXhhRXVfN000ajlMRzdSaEViWmQ3QXBCSzd3OGRXcU1n?oc=5",
+   "published": "2026-12-16T16:00:00+00:00",
+   "title": "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmZjR2VReU1oS3d6aGowUzFOMFI2dmQ3MVctVE9wRTdIQlJVT3YyZDEtSGlVM0JtZUdBSXh2MlF5a3ZIclZwZkVKa0NhV25iTG9KRmJMcmg3eXpnLUtjN3ltMXhhRXVfN000ajlMRzdSaEViWmQ3QXBCSzd3OGRXcU1n?oc=5",
+  "names": [],
+  "one_line": "An oil leak from a 1953 shipwreck coated hundreds of seabirds along the Northern California coast.",
+  "recent": [
+   {
+    "published": "2026-12-16T16:00:00+00:00",
+    "source": "Local News Matters",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Local News Matters"
+  ],
+  "title": "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast",
+  "topic": "Oil leak from 1953 shipwreck",
+  "us": true
+ },
  "northern-sea-route-cargo-doubles": {
   "alerted": null,
   "big_sent": false,
@@ -30011,6 +30104,33 @@
   ],
   "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR",
   "topic": "Medical emergency at Southwest Taylor Ferry",
+  "us": true
+ },
+ "portland-fall-tree-road-closure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-16T19:27:13+00:00",
+  "headlines": [
+   "Fall tree closes SW Portland road, causes power outages"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T19:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTN0dWFGTzB0OFdDYjh1S2ZxM3NUbmhMOXJkQ0pkaGtNMTd2M3RweEVyRXBObXkxZWhvY0lzeUlsSDdLSFVjV0Z6VXFuT2REUlJFaWlBVnRVNlIzQUQ5bU5LOEV3bUk1dUtMV2NvNU82bEtYcFNtREl0dkF0NncwODBKNkFVUm5vSXY3ZFFGZWxlaU8wZUhSUjEyV2JXXzlnekQyU0NSZERRN2s?oc=5",
+   "published": "2026-12-15T20:52:47+00:00",
+   "title": "Fall tree closes SW Portland road, causes power outages"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTN0dWFGTzB0OFdDYjh1S2ZxM3NUbmhMOXJkQ0pkaGtNMTd2M3RweEVyRXBObXkxZWhvY0lzeUlsSDdLSFVjV0Z6VXFuT2REUlJFaWlBVnRVNlIzQUQ5bU5LOEV3bUk1dUtMV2NvNU82bEtYcFNtREl0dkF0NncwODBKNkFVUm5vSXY3ZFFGZWxlaU8wZUhSUjEyV2JXXzlnekQyU0NSZERRN2s?oc=5",
+  "names": [],
+  "one_line": "A fallen tree closed a Southwest Portland road and caused power outages.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Fall tree closes SW Portland road, causes power outages",
+  "topic": "Fall tree closes road",
   "us": true
  },
  "portmiami-six-berth-overhaul": {
@@ -38205,40 +38325,6 @@
   "topic": "Ultramar ferry cyberattack",
   "us": false
  },
- "uluburun-shipwreck-cargo": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-09T19:22:36+00:00",
-  "headlines": [
-   "Uluburun Shipwreck Cargo: Ten Tons of Copper, One of Tin, and a Route Still in Debate"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T19:22:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQUJpaENGNmhBNHBsem5USFIxVzRLaG5hcWlTakZVUlRqS0xUYXd2akZQaTFYVmxHUTl4WWVSZzJYWU5HQTBjLWE5U0VqdC1IVVoxdmpmQnBaWGc?oc=5",
-   "published": "2026-12-09T13:00:00+00:00",
-   "title": "Uluburun Shipwreck Cargo: Ten Tons of Copper, One of Tin, and a Route Still in Debate"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQUJpaENGNmhBNHBsem5USFIxVzRLaG5hcWlTakZVUlRqS0xUYXd2akZQaTFYVmxHUTl4WWVSZzJYWU5HQTBjLWE5U0VqdC1IVVoxdmpmQnBaWGc?oc=5",
-  "names": [],
-  "one_line": "An analysis explores the cargo and trade route of the ancient Uluburun shipwreck.",
-  "recent": [
-   {
-    "published": "2026-12-09T13:00:00+00:00",
-    "source": "Curiosmos",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Curiosmos"
-  ],
-  "title": "Uluburun Shipwreck Cargo: Ten Tons of Copper, One of Tin, and a Route Still in Debate",
-  "topic": "Uluburun shipwreck cargo analysis",
-  "us": false
- },
  "uncruise-adventures-wilderness-explorer-2027": {
   "alerted": null,
   "big_sent": false,
@@ -39743,6 +39829,41 @@
   ],
   "title": "Search for missing Vinalhaven scallop diver enters 3rd day",
   "topic": "Missing Vinalhaven scallop diver",
+  "us": true
+ },
+ "vineland-teens-weapon-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T19:27:13+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-16T19:27:13+00:00",
+  "headlines": [
+   "2 Vineland Teens Arrested After Police Find Loaded Gun and Brass Knuckles"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T19:27:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSEZlakpDYWlJU21hSEh5WlJodHpZNmZpaldBdUowWEI5SnJWemRKdUh2U0pDcHRQQ3FMMUhrRko4aWtCclJzTGxfdzVUZXBDTjRHbmo0b3dQbTJSd3ZyNFFDbm8ydVNYQ1VUN1JpRDhZR1lTVVE0aUVwbG00QlVaU1E4cnVrYW5wTzM1enVBeTN0YjcyWGZmWm4zVERJOWhLcjhHM29ycjZDN2dQSWIzQUgzNm5NQWNweDkzampqNldteTBLbHdLcXg0VVY5N3RySGU0dmlZaGE?oc=5",
+   "published": "2026-12-16T18:23:56+00:00",
+   "title": "2 Vineland Teens Arrested After Police Find Loaded Gun and Brass Knuckles"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSEZlakpDYWlJU21hSEh5WlJodHpZNmZpaldBdUowWEI5SnJWemRKdUh2U0pDcHRQQ3FMMUhrRko4aWtCclJzTGxfdzVUZXBDTjRHbmo0b3dQbTJSd3ZyNFFDbm8ydVNYQ1VUN1JpRDhZR1lTVVE0aUVwbG00QlVaU1E4cnVrYW5wTzM1enVBeTN0YjcyWGZmWm4zVERJOWhLcjhHM29ycjZDN2dQSWIzQUgzNm5NQWNweDkzampqNldteTBLbHdLcXg0VVY5N3RySGU0dmlZaGE?oc=5",
+  "names": [],
+  "one_line": "Two Vineland teens were arrested after police found a loaded gun and brass knuckles.",
+  "recent": [
+   {
+    "published": "2026-12-16T18:23:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "2 Vineland Teens Arrested After Police Find Loaded Gun and Brass Knuckles",
+  "topic": "Teens arrested with weapon",
   "us": true
  },
  "vinings-cumberland-pkwy-crash": {
