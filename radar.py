@@ -1384,7 +1384,11 @@ def followups(stories, day, send):
         if r.get("next"): f["next"], f["next_date"] = str(r["next"])[:160], str(r.get("next_date") or "")[:10]
         st = stories.get(r["key"])
         if st is not None: st["last_dev"] = iso(NOW)
-        recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")]
+        # one message per event per 24 h, but a new KIND of development (e.g. bodycam video after a report) still
+        # goes through: it is what the channels need (operator 2026-12-16: Carlin bodycam was held back by a
+        # witness-appeal update sent 6 h earlier). Same kind twice in 24 h stays blocked.
+        recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")
+                  and w_.get("kind") == wave["kind"]]
         if size >= W.get("followup_tg_size", 7) and not recent and tg_niche_ok(f.get("niche"), size):
             text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
                     f'<b>{e(f["topic"])}</b> (first report {dm(f.get("first") or f["added"])})\n{e(wave["what"])}\n'
