@@ -1,5 +1,5 @@
 {
- "ai_calls": 436,
+ "ai_calls": 453,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 95,
    "reason": "Tanker attacked and reported sunk off Djibouti in an armed conflict zone incident.",
    "title": "Tanker reported sunk after attack off Djibouti, UKMTO says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker Hit by Missile Sinks Off Djibouti, Report Says"
   }
  ],
  "items": [
