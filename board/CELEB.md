@@ -1,11 +1,11 @@
-# News board — Wed 16 Dec 04:33 Vilnius
+# News board — Wed 16 Dec 05:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **80** 🎥 **Eamonn Holmes funeral** — Family, colleagues, and fans gathered for the funeral service of veteran British television presenter Eamonn Holmes.
   - Angle: Ruth Langsford Walks Behind Coffin at Funeral of TV Legend Eamonn Holmes · Show: funeral procession video
-  - 0 outlets · first report 36 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
+  - 0 outlets · first report 37 h ago · YT best: The Mirror 544K in 29.2h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **60** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Avengers Doomsday premiere in Los Angeles brings Marvel stars together for a special tribute.
   - Angle: Avengers: Doomsday Premiere Brings Major Marvel Reunions · Show: premiere red carpet · Next: movie release
   - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5)

@@ -9912,40 +9912,6 @@
   "topic": "Rare deep sea creature",
   "us": false
  },
- "deep-sea-snails-shell-decorations": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-09T02:34:34+00:00",
-  "headlines": [
-   "Deep-Sea Snails Pick Their Shell Decorations, and Wear Them for Life"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T02:34:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelZoLXQxVjhNYzZkT21jTVJjYVQ4U2ZDdHY4VVFkNk5BbEw4MzB6bmRDVERYTlVKOGZJQlU4OWRBRkdxS1ZuYjFobV82Z2NOcVg2MzN3TkU3dUdvWkxLYW9rUVIxLVpRUVpiQU1XSjgzNThlMWJpQ2dLTEhmaC1Ld0tlQ0JIQ3g0ZUlHRnRmQVpEcGZWMlJEUlZXNEhXS3VtaEE2Ykhna2VjUUk?oc=5",
-   "published": "2026-12-09T01:49:19+00:00",
-   "title": "Deep-Sea Snails Pick Their Shell Decorations, and Wear Them for Life"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelZoLXQxVjhNYzZkT21jTVJjYVQ4U2ZDdHY4VVFkNk5BbEw4MzB6bmRDVERYTlVKOGZJQlU4OWRBRkdxS1ZuYjFobV82Z2NOcVg2MzN3TkU3dUdvWkxLYW9rUVIxLVpRUVpiQU1XSjgzNThlMWJpQ2dLTEhmaC1Ld0tlQ0JIQ3g0ZUlHRnRmQVpEcGZWMlJEUlZXNEhXS3VtaEE2Ykhna2VjUUk?oc=5",
-  "names": [],
-  "one_line": "Marine researchers discover that deep-sea snails pick their shell decorations and wear them for life.",
-  "recent": [
-   {
-    "published": "2026-12-09T01:49:19+00:00",
-    "source": "Around Prague",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Around Prague"
-  ],
-  "title": "Deep-Sea Snails Pick Their Shell Decorations, and Wear Them for Life",
-  "topic": "Deep-sea snail shell decorations",
-  "us": false
- },
  "deepest-explosive-volcano-found": {
   "alerted": null,
   "big_sent": false,
@@ -10316,44 +10282,6 @@
   ],
   "title": "Disney Cruise Line Spreads Holiday Cheer in Port Communities",
   "topic": "Disney Cruise holiday events",
-  "us": true
- },
- "disney-fantasy-medical-evacuation-delay": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T02:34:34+00:00",
-  "brk_score": 38,
-  "eff": -19,
-  "first_seen": "2026-12-09T02:34:34+00:00",
-  "headlines": [
-   "Disney Fantasy Delays Next Sailing After Medical Emergency Detour"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T02:34:34+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/disney-fantasy-delays-next-sailing-after-medical-emergency-detour/227884",
-   "published": "2026-12-09T02:08:36+00:00",
-   "title": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour"
-  },
-  "link": "https://www.cruisehive.com/disney-fantasy-delays-next-sailing-after-medical-emergency-detour/227884",
-  "names": [
-   "Disney Fantasy"
-  ],
-  "one_line": "Disney Fantasy experiences sailing delays back to Port Canaveral following multiple medical evacuations.",
-  "recent": [
-   {
-    "published": "2026-12-09T02:08:36+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 38,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour",
-  "topic": "Disney Fantasy medical evacuation delay",
   "us": true
  },
  "dix-hills-tanker-truck-crash": {
@@ -11281,18 +11209,21 @@
  "europe-cocaine-tsunami-seizures": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T03:08:46+00:00",
+  "brk_score": 30,
   "first_seen": "2026-12-15T19:15:00+00:00",
   "headlines": [
    "Europe hit by cocaine 'tsunami' despite record seizures",
-   "European Cocaine Seizures Hit Record Levels"
+   "European Cocaine Seizures Hit Record Levels",
+   "Three charged after 400kg cocaine seizure off Queensland, Australia"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T20:31:27+00:00",
+  "last_seen": "2026-12-16T03:08:46+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
-   "published": "2026-12-15T19:40:03+00:00",
-   "title": "European Cocaine Seizures Hit Record Levels"
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/three-charged-after-400kg-cocaine-seizure-off-queensland-australia",
+   "published": "2026-12-16T02:35:21+00:00",
+   "title": "Three charged after 400kg cocaine seizure off Queensland, Australia"
   },
   "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
   "names": [],
@@ -11307,12 +11238,18 @@
     "published": "2026-12-15T19:40:03+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T02:35:21+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 45,
   "sources": [
    "vijesti.me",
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
   "title": "European Cocaine Seizures Hit Record Levels",
   "topic": "Europe cocaine smuggling increase",
@@ -15035,14 +14972,15 @@
   "breaking": false,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "Hatteras-Ocracoke Ferry resumes service after nor’easter"
+   "Hatteras-Ocracoke Ferry resumes service after nor’easter",
+   "Hatteras-Ocracoke ferry resumes after nor’easter"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T23:17:00+00:00",
+  "last_seen": "2026-12-16T03:08:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0VxMUVTMEVEbVluQmd4ZXRMWWdJcURoWGIzenEtZXFBRWg1Y3l6XzVWcHg3OWpYV21IbmppZlhJMlRSd1dZUHpzQ2toZ3ZhR1RBam0wWGdFYXp5UlE1QVNRRTZib1JsSGFKel9aWjZpaGdqNVYxOHZIWmE1ekJiQTEzdVFuUEFvd0VZTklzMUQ2dTBoVEhUaF8xSW5OM0VvT2htWTRlaEZtRHNfblHSAbMBQVVfeXFMTlc1S2daczBmXzZMWm5DaFJnZHRKOXlTa2tfVExOZllnYVZNMEl1VGlVRVF2U1Y0UVY1aEdzdDJvWFBUV05rQnlPZGV3ZWZMX2I3ei1HSDZQQnRMa3NYRTVaNkFCaWpjNnowemNBUkhzNWJqSDhEdEZpcU9MQ1pjaTg3blpBblVndmpPanYySEhYQnNLNWpvb3RBVlBmQjlXYVJaYzJReURVcFNndHo2cG1YbWc?oc=5",
-   "published": "2026-12-15T20:25:09+00:00",
-   "title": "Hatteras-Ocracoke Ferry resumes service after nor’easter"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcjJaWkppSVZoWG1FVC0tSGZ5cl9BMTV0dWREdFlDbzdZUUdGS2IzRlFkUTU3YTlxeGNhV0YzelVZYlFiVzNYRXJXZWhaWm03U3Z2ZnRqSW5hc0JoRlE4Y0I5ZDN0ODZZc0hIeGtteHZMNTVhTjl1V3kzZ0xBOGYxclE0Y1RXVlVkSGNZeQ?oc=5",
+   "published": "2026-12-16T01:36:45+00:00",
+   "title": "Hatteras-Ocracoke ferry resumes after nor’easter"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0VxMUVTMEVEbVluQmd4ZXRMWWdJcURoWGIzenEtZXFBRWg1Y3l6XzVWcHg3OWpYV21IbmppZlhJMlRSd1dZUHpzQ2toZ3ZhR1RBam0wWGdFYXp5UlE1QVNRRTZib1JsSGFKel9aWjZpaGdqNVYxOHZIWmE1ekJiQTEzdVFuUEFvd0VZTklzMUQ2dTBoVEhUaF8xSW5OM0VvT2htWTRlaEZtRHNfblHSAbMBQVVfeXFMTlc1S2daczBmXzZMWm5DaFJnZHRKOXlTa2tfVExOZllnYVZNMEl1VGlVRVF2U1Y0UVY1aEdzdDJvWFBUV05rQnlPZGV3ZWZMX2I3ei1HSDZQQnRMa3NYRTVaNkFCaWpjNnowemNBUkhzNWJqSDhEdEZpcU9MQ1pjaTg3blpBblVndmpPanYySEhYQnNLNWpvb3RBVlBmQjlXYVJaYzJReURVcFNndHo2cG1YbWc?oc=5",
   "names": [],
@@ -15050,6 +14988,11 @@
   "recent": [
    {
     "published": "2026-12-15T20:25:09+00:00",
+    "source": "WAVY.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T01:36:45+00:00",
     "source": "WAVY.com",
     "trade": false
    }
@@ -17286,24 +17229,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T23:36:24+00:00",
+  "brk_at": "2026-12-16T03:08:46+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
-   "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
-   "The tails of 2 planes collide at JFK Airport leaving 3 people hurt",
    "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries",
    "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe",
-   "Injuries Reported After Two Planes Collide at JFK Airport"
+   "Injuries Reported After Two Planes Collide at JFK Airport",
+   "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+   "Breaking News: Two LaGuardia air traffic controllers were fired for leaving their posts early before a deadly plane collision in March. Read more: https://nyti.ms/4jUizDV",
+   "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:52:33+00:00",
+  "last_seen": "2026-12-16T03:08:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEhkRFUzdW1VYVByZThFZ0h2SE43NTdpYnRCNFZxWEpZSkJiby05aFNpNWNTelhCUU5CbUVKR2J0aFFfbmdINV9lU2hJdDVSR0ZfTG92MnV0YllCa25zZjg5S3drUFNWcmVtbzNjZldBT0JVRTM0d01hd3RxQWxIN0R6cnVzVE1qVUxaOE5mUXhnZzZtV2l4SEFFb0EwMGVMSFg3T3A3NExaN2U4TS1GVzVjZ0lSZWx1d282UkQ1bW5pRDJ4WmpjNUhIRDdSQ1Z1aXJn?oc=5",
-   "published": "2026-12-15T23:34:18+00:00",
-   "title": "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1N3ZTJMVmdYaENxLVZTUEhUNzhkYk1BM05HTFFQN0JjYzExT2xWcHNJTHBZdnRUekFsRDh5eHBCcnlSYnB3VUtMMVc1MkQzVU96djl0Z2RsUUY5RmpIa083bThtbmJnTnRUR2Z4QnpNa2o3MTZ1Vmc3UVRPRFJmbHJRUkF3bUk?oc=5",
+   "published": "2026-12-16T03:00:00+00:00",
+   "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
   "names": [],
@@ -17323,6 +17266,21 @@
     "published": "2026-12-15T23:34:18+00:00",
     "source": "www.foreignpolicyjournal.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T01:59:25+00:00",
+    "source": "CityNews Vancouver",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T02:52:05+00:00",
+    "source": "Facebook",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T03:00:00+00:00",
+    "source": "CBC",
+    "trade": false
    }
   ],
   "score": 65,
@@ -17332,7 +17290,10 @@
    "BlueRidgeNow.com",
    "Hollywood Unlocked",
    "www.foreignpolicyjournal.com",
-   "Travel Pulse"
+   "Travel Pulse",
+   "CityNews Vancouver",
+   "Facebook",
+   "CBC"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -33326,34 +33287,6 @@
   "topic": "Fatal SUV crash on I-84",
   "us": true
  },
- "spain-light-aircraft-crash-drone-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -15,
-  "first_seen": "2026-12-09T02:34:34+00:00",
-  "headlines": [
-   "Search resumes with underwater drone after light aircraft carrying three Portuguese people crashes off Spain"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T02:34:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFhoR1p4TlpKd3FqQTRIRkYyN2ZhckFDRWk5aGlrTHpHdEcybHpXVEx2bzk1RjJrcm5NOElSWnIzZ3VJYmpSNUtydWRjeW9jWHdTcFRlby1xTTBlUkpZQjhVVmltczdoZkVzenRBNXNTQ3hlclFqanZKRlRsMjVVNnNiNzdGZEk?oc=5",
-   "published": "2026-12-08T03:53:39+00:00",
-   "title": "Search resumes with underwater drone after light aircraft carrying three Portuguese people crashes off Spain"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFhoR1p4TlpKd3FqQTRIRkYyN2ZhckFDRWk5aGlrTHpHdEcybHpXVEx2bzk1RjJrcm5NOElSWnIzZ3VJYmpSNUtydWRjeW9jWHdTcFRlby1xTTBlUkpZQjhVVmltczdoZkVzenRBNXNTQ3hlclFqanZKRlRsMjVVNnNiNzdGZEk?oc=5",
-  "names": [],
-  "one_line": "An underwater drone search resumes for a light aircraft carrying three Portuguese people that crashed off Spain.",
-  "recent": [],
-  "score": 42,
-  "sources": [
-   "Latin Times"
-  ],
-  "title": "Search resumes with underwater drone after light aircraft carrying three Portuguese people crashes off Spain",
-  "topic": "Light aircraft crash off Spain",
-  "us": false
- },
  "spanish-police-valencia-drug-arrests": {
   "alerted": null,
   "big_sent": false,
@@ -37404,19 +37337,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T01:52:33+00:00",
+  "brk_at": "2026-12-16T03:08:46+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-15T22:38:19+00:00",
   "headlines": [
    "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
-   "Coast Guard rescues man from water near Twin Spans Bridge"
+   "Coast Guard rescues man from water near Twin Spans Bridge",
+   "Slidell firefighters respond to reports of person overboard on I-10 Twin Span bridge",
+   "Coast Guard presents Lifesaving Medal to good Samaritan for Lake Ontario rescue"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:52:33+00:00",
+  "last_seen": "2026-12-16T03:08:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOHF2S2hVRnJ3Zk01TDZjQzdpdWd5eWxCWXFnTDJoLU9kRHBiVENjb1Z4Rl9WWVhGZlFCWFBWSk95bnNRYVl1YVJpazZUZ0xLdURMZEVwZnZXd3ZEc3cxTlNEODJLVUZ6ZzVEaVJnbnRnRkNyZVYtaDJqb0JQX2pvbTI3Q0E5TkJja2J6TGFqcWFqRm1uMHkzMXpOWk13R0IzNktTdzRiZjgyR2hidnVFOEJ5SnJGNEVDdUdaZ3lKQTRNY3hOdlN0QkJjM2xjWEZQR3I3MU5PdVFTQTAyQmVLX2JNNG9GdkhG?oc=5",
-   "published": "2026-12-15T23:15:12+00:00",
-   "title": "Coast Guard rescues man from water near Twin Spans Bridge"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3cxX0cyQXcyZ25WeGJfZkQwTVhRZnhyOE8yZUNjOGVOamlzdEVaS1cwVEZESWN0SVpacTBPMEU3NnJjY3NvdTYxUXRUbjllRnpvLVVSWEc1ZEQwVGlHWXhtRHVjdVBhT3lWdFBITnJOdXYtbUpCN2JDSU5uOFdQQjEyV2lPYWJiaDVPX2d4dnV5OWFUdUVGbmpQTmhabjRzZFlEWXByRG5zbnNQVk5aX2I5M2UyWWJJWVJMbE1VOVFwZXJJRkRTX0ZmYVVPNTMwcFVJ?oc=5",
+   "published": "2026-12-16T02:21:31+00:00",
+   "title": "Coast Guard presents Lifesaving Medal to good Samaritan for Lake Ontario rescue"
   },
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOHF2S2hVRnJ3Zk01TDZjQzdpdWd5eWxCWXFnTDJoLU9kRHBiVENjb1Z4Rl9WWVhGZlFCWFBWSk95bnNRYVl1YVJpazZUZ0xLdURMZEVwZnZXd3ZEc3cxTlNEODJLVUZ6ZzVEaVJnbnRnRkNyZVYtaDJqb0JQX2pvbTI3Q0E5TkJja2J6TGFqcWFqRm1uMHkzMXpOWk13R0IzNktTdzRiZjgyR2hidnVFOEJ5SnJGNEVDdUdaZ3lKQTRNY3hOdlN0QkJjM2xjWEZQR3I3MU5PdVFTQTAyQmVLX2JNNG9GdkhG?oc=5",
   "names": [],
@@ -37431,12 +37366,24 @@
     "published": "2026-12-15T23:15:12+00:00",
     "source": "WWLTV.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T21:28:10+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T02:21:31+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "WDSU",
-   "WWLTV.com"
+   "WWLTV.com",
+   "NewsBreak: Local News & Alerts",
+   "United States Coast Guard News (.mil)"
   ],
   "title": "Coast Guard rescues man from water near Twin Spans Bridge",
   "topic": "Coast Guard bridge rescue",

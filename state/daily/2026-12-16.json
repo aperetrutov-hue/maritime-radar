@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 179,
  "alerts": [],
  "blocked": [
   {
@@ -409,6 +409,55 @@
    "story": "carlin-tunnel-truck-fire-rescue",
    "title": "Video shows Nevada police rescuing truck driver from Carlin Tunnel ‘moments before fire engulfed scene’",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hatteras-ocracoke-ferry-weather",
+   "title": "Hatteras-Ocracoke ferry resumes after nor’easter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jfk-plane-collision",
+   "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "twin-span-bridge-rescue",
+   "title": "Slidell firefighters respond to reports of person overboard on I-10 Twin Span bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "jfk-plane-collision",
+   "title": "Breaking News: Two LaGuardia air traffic controllers were fired for leaving their posts early before a deadly plane collision in March. Read more: https://nyti.ms/4jUizDV",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "jfk-plane-collision",
+   "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "twin-span-bridge-rescue",
+   "title": "Coast Guard presents Lifesaving Medal to good Samaritan for Lake Ontario rescue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Three charged after 400kg cocaine seizure off Queensland, Australia",
+   "us": false
   }
  ],
  "morning_sent": false,
