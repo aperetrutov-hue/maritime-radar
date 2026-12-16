@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -326,6 +326,20 @@
    "story": "asuka-ii-generator-fire-drifts",
    "title": "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-64-rockslide-tractor-trailer",
+   "title": "I-64 remains closed after rockslide",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "portsmouth-naval-shipyard-fire",
+   "title": "No injuries reported in fire at Portsmouth Naval Shipyard",
+   "us": true
   }
  ],
  "morning_sent": false,
