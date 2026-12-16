@@ -1,5 +1,5 @@
 {
- "ai_calls": 267,
+ "ai_calls": 301,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran threatens two-year Hormuz ban for ships calling at Israel"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Multiple incidents near Strait of Hormuz"
   }
  ],
  "items": [
