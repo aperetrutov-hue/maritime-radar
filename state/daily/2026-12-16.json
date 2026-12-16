@@ -1,5 +1,5 @@
 {
- "ai_calls": 455,
+ "ai_calls": 469,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,21 @@
    "conf": 100,
    "reason": "Attack on a tanker in the Red Sea, part of ongoing armed conflict involving Houthi militant attacks on shipping.",
    "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Four crew missing after tanker sinks off Djibouti in likely Houthi attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC Navy says it seized third US unmanned surface vessel in Strait of Hormuz"
   }
  ],
  "items": [
@@ -2480,6 +2495,27 @@
    "story": "celebrity-cruises-nirvana-series",
    "title": "Celebrity Cruises to debut new ship class in 2031",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "giles-county-house-fire",
+   "title": "One dead in Giles County house fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "halifax-incident-sailor-phone-call",
+   "title": "Royal Canadian Navy sailor pleaded guilty to charge related to fatal Halifax harbour capsizing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "marina-suspends-ship-master-grounding",
+   "title": "Marina suspends ship master, duty personnel of grounded vessel",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -2489,7 +2525,8 @@
   "jfk-airport-plane-collision",
   "brooklyn-building-collapse-8-dead",
   "state-of-emergency-cyberattacks",
-  "new-zealand-mine-explosion-charges"
+  "new-zealand-mine-explosion-charges",
+  "virginia-rockslide-i64"
  ],
  "yt_searches": 0
 }

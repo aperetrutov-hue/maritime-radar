@@ -1,8 +1,11 @@
-# News board — Wed 16 Dec 21:17 Vilnius
+# News board — Wed 16 Dec 21:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
+- **88** 🇺🇸 🎥 🟢 open field 📨 sent **Virginia mountain collapses onto I-64** — A massive rockslide sent huge boulders crashing across I-64 in Virginia, overturning vehicles and shutting down traffic in both directions.
+  - Angle: Virginia Mountain Collapses Onto I-64, Closing Interstate Both Ways Indefinitely · Show: boulders blocking highway · Next: debris clearance update
+  - 2 outlets · first report 4 h ago · YT best: Global Storm Desk 143K in 8.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **84** 🇺🇸 🎥 **Indianapolis 13-vehicle pileup crash** — At least 2 people were killed in a massive 13-vehicle pileup crash on I-69 in Indianapolis amid slick black ice conditions.
   - Angle: 2 Dead After Massive 13-Vehicle Pileup on I-69 in Indianapolis Amid Slick Conditions · Show: dashcam and crash pileup footage · Next: State police crash reconstruction report
   - 11 outlets · first report 32 h ago · YT best: Global Storm Desk 134K in 16.8h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5)
@@ -23,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQMTZwaUZjTFdhUE5MQUtKUnpCUU42RUpHUXo1NUNRV21rZ1RpOFZkRFBzUkFia3l3X3ZOelBhVzN3aVNfUkpWZVRKMVZWaUVKWEt0bDgtaUZzbENsMmVheURlNll0eW1pQ0wxVXFwdkw3b3dTaXNURU5scVg0dnhWVnJ5SzBuRVppZ09LQjVadERrT2FjcHVXUWUya1pWUdIBtwFBVV95cUxOQ2s4VmltUXNpV1laVjROVGFmZ2ZnSzJUMFI0QzNpU0lqdGpRT29tWmQ4d1dKQk92LU5kNnhsYnVCLXVBbC13QWw2ZXNwRGlfMk9zZFp0N3BJNm1DNmY0YVZRRkdTSHlUdGJhR25WNDJpeHFYbnBsY29HUmJwNXN5SWFKaGd3Y0ZFaURHNVdmMDVaVllnZGhUdDc0czJZbjJvRHFuNW1lY1lOQmJnVGhrUFBnelJzOE0?oc=5)
 - **60** 🇺🇸 📹 **Hit-and-run pedestrian crash** — Police search for drivers involved in pedestrian hit-and-run crashes across multiple locations.
   - Angle: Police Search for Driver After Fatal Hit-and-Run Crash · Show: police scene photos · Next: Suspect arrest
-  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **60** 🇺🇸 📹 **Fiery multi-vehicle crash on I-75 and I-95** — At least one person died and several were injured following fiery multi-vehicle crashes on I-75 and I-95 in Florida.
   - Angle: 1 Dead, Several Injured in Fiery Multi-Vehicle Crash on I-75 · Show: crash aftermath aerials · Next: traffic safety council meeting
   - 10 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGYyUURTT2RTVzV1aVBKU25jR1hVM2UyUHV3R0Jad1ZNX21SczRjTWJYaVBoZXNzSng4clI0UU1sZjBXVzdWMDZ1Y0IwVC1VMGt5cXpYTzV2cHU0Y3ozc1FQeXdwai0zUzhpZTViTDVpSm5XLTNheTlQT2tuOGNBZi13SWVhcDhvZzBidE14MUZXRGtoWmp4RUVJbFdjUjdhSURZNEg1UTFfYTJtNjlScjdlazdIQ0QyZTNzd2Z0bk1CbUFTbFE4MWpnVHNUbDFacDBSTVlpdUo1djlVQV9nbFh2Zw?oc=5)
@@ -38,10 +41,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **47** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalls 142,024 US vehicles over Takata airbag inflator rupture risks.
   - Angle: Mazda Recalls 142,000 Vehicles Over Takata Airbag Rupture Risk · Show: recalled vehicles · Next: NHTSA recall bulletin
-  - 15 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
+  - 15 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
 - **45** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu, Nepal, rose to six with 32 others injured.
   - Angle: Tanahu Bus Accident: Death Toll Rises to Six With 32 Injured · Show: bus crash wreckage aerials · Next: Official investigation report
   - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
 - **40** **Toyota Hilux recalled fire risk** — Toyota issued a recall for the all-new HiLux due to a faulty bolt posing potential fire risks.
   - Angle: Toyota Recalls All-New HiLux Over Faulty Bolt That Could Trigger Fire · Show: Toyota Hilux truck · Next: Dealer inspection notices
-  - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)
+  - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)
