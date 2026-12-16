@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,16 @@
    "conf": 90,
    "reason": "Tanker attacks and maritime incidents reported in the Gulf, linked to regional conflicts.",
    "title": "Five tanker attacks and maritime incidents reported across the Gulf in a single day"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s navy says tanker struck naval mine in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis claim 13 killed in Saudi attack on Bedouin tents in south-central Yemen"
   }
  ],
  "items": [
@@ -96,6 +106,27 @@
    "score": 15,
    "story": "workboat-news-roundup-december",
    "title": "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "brooke-shields-husband-chris-henchy-dwi",
+   "title": "Brooke Shields’ Husband Chris Henchy Charged With DWI After Hamptons Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Finds Learjet 60 Debris Across Eight Florida Locations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mark-occhilupo-health-tributes",
+   "title": "\"Prayers For A Speedy Recovery\" Tributes Flow For World Surf Champ Mark 'Occy' Occhiliupo",
    "us": false
   }
  ],
