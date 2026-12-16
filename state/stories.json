@@ -553,6 +553,39 @@
   "topic": "Akhtopol beach cleanup volunteers",
   "us": false
  },
+ "alabama-builder-coast-guard-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:05:23+00:00",
+  "headlines": [
+   "Alabama builder delivers law enforcement boat to US Coast Guard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:05:23+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/silver-ships-20th-spc-le2",
+   "published": "2026-12-15T23:48:10+00:00",
+   "title": "Alabama builder delivers law enforcement boat to US Coast Guard"
+  },
+  "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/silver-ships-20th-spc-le2",
+  "names": [],
+  "one_line": "An Alabama shipbuilder has delivered a new law enforcement interdiction boat to the US Coast Guard.",
+  "recent": [
+   {
+    "published": "2026-12-15T23:48:10+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Alabama builder delivers law enforcement boat to US Coast Guard",
+  "topic": "Coast Guard interdiction boat delivery",
+  "us": true
+ },
  "alang-ship-recycling-eu-list": {
   "alerted": null,
   "big_sent": false,
@@ -9575,6 +9608,41 @@
   "topic": "Train hits truck in Davenport",
   "us": true
  },
+ "davis-island-boat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T00:05:23+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-16T00:05:23+00:00",
+  "headlines": [
+   "Four rescued near Davis Island after boat takes on water amid dangerous waves"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:05:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1llNE10TDQtQzZkdl9JdEpzZkVPS3N4ODZERGpGR00wOEc1OU1oYVhJSjluM2hYbGFaR291SGNtdTAwLTJYaUJQSW5MZE0xRWpyc3pqZTg0eFZLNHBVWDdScHFVVkNnNUdqNjJ1VVBOVXJ2UHliUXhMNHRKT1F0ZVREWG1XOWZCZmIwVWpDNkljbERRQ2tMNWpPbTBjYnJQN2EtSnlTZzJmZW9XYzh0VnN3VTVzbnBwTmtxdXg2SUcwajFmV1JoN3dVOE1oQ1NuaEY4c2dlQy1fV0ZNa044bVZ4SzBBT2dp?oc=5",
+   "published": "2026-12-16T00:02:19+00:00",
+   "title": "Four rescued near Davis Island after boat takes on water amid dangerous waves"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1llNE10TDQtQzZkdl9JdEpzZkVPS3N4ODZERGpGR00wOEc1OU1oYVhJSjluM2hYbGFaR291SGNtdTAwLTJYaUJQSW5MZE0xRWpyc3pqZTg0eFZLNHBVWDdScHFVVkNnNUdqNjJ1VVBOVXJ2UHliUXhMNHRKT1F0ZVREWG1XOWZCZmIwVWpDNkljbERRQ2tMNWpPbTBjYnJQN2EtSnlTZzJmZW9XYzh0VnN3VTVzbnBwTmtxdXg2SUcwajFmV1JoN3dVOE1oQ1NuaEY4c2dlQy1fV0ZNa044bVZ4SzBBT2dp?oc=5",
+  "names": [],
+  "one_line": "Four people were rescued near Davis Island after their boat began taking on water in dangerous waves.",
+  "recent": [
+   {
+    "published": "2026-12-16T00:02:19+00:00",
+    "source": "WPEC",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "WPEC"
+  ],
+  "title": "Four rescued near Davis Island after boat takes on water amid dangerous waves",
+  "topic": "Four rescued near Davis Island",
+  "us": true
+ },
  "deborah-scaling-kiley-survival": {
   "alerted": null,
   "big_sent": false,
@@ -10983,44 +11051,6 @@
   "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job",
   "topic": "Viking Wind Power vessel contract",
   "us": false
- },
- "el-nino-record-heat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-08T05:55:24+00:00",
-  "headlines": [
-   "El Nino watch: strongest on record pushes world into uncharted heat",
-   "How El Niño could affect your holiday gift shopping and delivery",
-   "Will El Niño slow your holiday packages?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-08T23:50:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ueEcyajlFeDhfTWlPYURYdzA3M0N5WXZnTm1BNHhvWEZhanY2SnpXVXdfMGVTTm8wbUZlNXdfb0JqNUx4dHhacUdoRm10bDRtRHVIUUR0UHJCZC1TeFFKN0h3ckZRNVlDdUVwT2hUN1pFQQ?oc=5",
-   "published": "2026-12-08T13:30:21+00:00",
-   "title": "Will El Niño slow your holiday packages?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0g2dFp1d0dIMzEzem84Mm1sbHYybHFoam9zdXhLN0NWd0JjZ3dOb0Rva0VlUFVZMkRPZzdzSlZiQ3JWSGlCcTBXUEoxMElPLWYxc2R6X3J1QWZidFE1UW1DclF5MllxZXdvODltcVN0UFZWTTgxVC04ZEFkbzVkV0ZiaXpYRktpcjVfNV81Z0RvY1dYV1htSUxOZGpiQ3pfNU85U2FVakYwQ1l1VmRTU9IBtAFBVV95cUxNWUY2Q1dONkRDVkxtM1Z3MUJOdlFrUGNSelFIdXR2VjZxaU9QbzZFTHU1MnZFcVp5NWdtaWFTdUM4MkhFQm9nTlNJMmNXN09tc2xiMkxaR2pGa1JLUGVKSkdzU3F3RVhfR2xGNGhhc2otZkF0Z2RvWkVraUNMbmRMN29ScVZQY0p0MmppQXBQMWpRak5QUGExWURHSkJvbDAzZVdEZVE1dGNCS3cyZXE3OW4zQWQ?oc=5",
-  "names": [],
-  "one_line": "A record-strong El Nino watch has pushed global temperatures into uncharted heat levels.",
-  "recent": [
-   {
-    "published": "2026-12-08T13:30:21+00:00",
-    "source": "AOL.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Kuwait Times",
-   "The Weather Channel",
-   "AOL.com"
-  ],
-  "title": "El Nino watch: strongest on record pushes world into uncharted heat",
-  "topic": "El Nino record heat",
-  "us": true
  },
  "electric-mooring-boat-france-lamanage": {
   "alerted": null,
@@ -23207,6 +23237,43 @@
   "topic": "MSC World Europa Dominica call",
   "us": false
  },
+ "msc-world-europa-saint-lucia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T00:05:23+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-16T00:05:23+00:00",
+  "headlines": [
+   "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:05:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVQwcVJwN1JYSXIwemdveVVGTUZhYXoxZWlkbUx0VXNXUWFlSFJVMHNqdjgyNTA3MU1QQ3FyUkQwMmhaNWtoQTRWMTNLZUltOTNSNVBxb3c0Rm5WSlJ2TjZzcWxEX2hpV2FYRFJJZE93MnY4QVg5VkJQTTJORHRHM2ZNRGFpUklQVzZxMElGRm43YVp3YklFOG9ES0U2dVd6ZVhmN2JSclk5czVQU2Zv?oc=5",
+   "published": "2026-12-15T22:11:31+00:00",
+   "title": "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVQwcVJwN1JYSXIwemdveVVGTUZhYXoxZWlkbUx0VXNXUWFlSFJVMHNqdjgyNTA3MU1QQ3FyUkQwMmhaNWtoQTRWMTNLZUltOTNSNVBxb3c0Rm5WSlJ2TjZzcWxEX2hpV2FYRFJJZE93MnY4QVg5VkJQTTJORHRHM2ZNRGFpUklQVzZxMElGRm43YVp3YklFOG9ES0U2dVd6ZVhmN2JSclk5czVQU2Zv?oc=5",
+  "names": [
+   "MSC World Europa"
+  ],
+  "one_line": "The cruise ship MSC World Europa has made a historic arrival as the largest cruise vessel to visit Saint Lucia.",
+  "recent": [
+   {
+    "published": "2026-12-15T22:11:31+00:00",
+    "source": "St. Lucia News Now",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "St. Lucia News Now"
+  ],
+  "title": "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia",
+  "topic": "MSC World Europa Saint Lucia",
+  "us": true
+ },
  "mumbai-flying-electric-ferry": {
   "alerted": null,
   "big_sent": false,
@@ -30496,18 +30563,19 @@
   "breaking": false,
   "first_seen": "2026-12-15T20:42:20+00:00",
   "headlines": [
-   "SAAM Atalaya Joins SAAM Towage Panama Fleet"
+   "SAAM Atalaya Joins SAAM Towage Panama Fleet",
+   "Panama Canal Christens Three Hybrid Tugboats, Completing Fleet of Ten Units"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T20:42:20+00:00",
+  "last_seen": "2026-12-16T00:05:23+00:00",
   "latest": {
    "link": "https://www.marinelink.com/news/saam-atalaya-joins-saam-towage-panama-545109",
    "published": "2026-12-15T20:20:41+00:00",
    "title": "SAAM Atalaya Joins SAAM Towage Panama Fleet"
   },
-  "link": "https://www.marinelink.com/news/saam-atalaya-joins-saam-towage-panama-545109",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakx6bkFfWTFlOWdxVWtTTGU0azBfYnUyS0czMjFHU25lelNrVE9FTDBiaTNFU1NOX3BRWlVvdzUzRjY1T1V1SGVSaHFtUzJnX3JkVDRaZC16TXQtQTRRSEJHRjU5b2F6S0lsV2lXYV81MnJ1TVdfbG94bnpoLTI1QzV0R3ROdlVORVhrOXJQN3c2eEowYlVaTHBLNm9NcHFVZWFhOEk0QWNaVHNLMGRBMk9GMnVvMmpUblRBYklB?oc=5",
   "names": [],
-  "one_line": "SAAM Towage added the newly delivered tugboat SAAM Atalaya to its Panama operations.",
+  "one_line": "The Panama Canal has christened three new hybrid tugboats, completing a fleet of ten units.",
   "recent": [
    {
     "published": "2026-12-15T20:20:41+00:00",
@@ -30515,11 +30583,12 @@
     "trade": true
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Data Portuaria"
   ],
-  "title": "SAAM Atalaya Joins SAAM Towage Panama Fleet",
+  "title": "Panama Canal Christens Three Hybrid Tugboats, Completing Fleet of Ten Units",
   "topic": "New tugboat in Panama",
   "us": true
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 62,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 75,
    "reason": "Transport of Russian petroleum products affected by international sanctions and trade shifts.",
    "title": "Tanker Bringing Russian Diesel to USA Ends Up in Brazil"
+  },
+  {
+   "conf": 80,
+   "reason": "Clash involving KNF insurgent group in Bandarban",
+   "title": "BGB member shot in KNF attack in Bandarban, airlifted to CMH"
   }
  ],
  "items": [
@@ -188,6 +193,34 @@
    "score": 10,
    "story": "oklahoma-taser-citation-thrown-out",
    "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "msc-world-europa-saint-lucia",
+   "title": "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "davis-island-boat-rescue",
+   "title": "Four rescued near Davis Island after boat takes on water amid dangerous waves",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "saam-atalaya-panama-fleet",
+   "title": "Panama Canal Christens Three Hybrid Tugboats, Completing Fleet of Ten Units",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "alabama-builder-coast-guard-boat",
+   "title": "Alabama builder delivers law enforcement boat to US Coast Guard",
    "us": true
   }
  ],
