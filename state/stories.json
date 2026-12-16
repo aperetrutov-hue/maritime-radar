@@ -14723,40 +14723,6 @@
   "topic": "Gulfport lane closure ends",
   "us": true
  },
- "guwahati-brahmaputra-tourism-potential": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-09T09:50:26+00:00",
-  "headlines": [
-   "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T09:50:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWFlKOWw0Mk9Ea1pFSDBpRnpManJkd1hVS3VWTTVYZWFQbEF0VXd3Y0l1ZzlTNENmaExwS3hEaE5URHJLTFc3a1hRTlhlZ0J3MFdUWlgyQldUWDFGZUhMdEtXOTQ1X0ZPVUhpRWFsZWtKUkpuT2w0UGhobFBpSXFXa29UdjJDZFZOb09TamNmRmxwZEpBMXlLVmVJYzBaQ0M3em1NTW1OTkVWY1ZjMHVTMnByRW90cTcxM2tWZjkxbHUta25tM1Vjb1NCbWxQNUZCcjdGeUF0bGNQazlJMi10Y2J0MHE1azcyb1ozWnpDMXhob1RVbE5J?oc=5",
-   "published": "2026-12-09T09:44:26+00:00",
-   "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWFlKOWw0Mk9Ea1pFSDBpRnpManJkd1hVS3VWTTVYZWFQbEF0VXd3Y0l1ZzlTNENmaExwS3hEaE5URHJLTFc3a1hRTlhlZ0J3MFdUWlgyQldUWDFGZUhMdEtXOTQ1X0ZPVUhpRWFsZWtKUkpuT2w0UGhobFBpSXFXa29UdjJDZFZOb09TamNmRmxwZEpBMXlLVmVJYzBaQ0M3em1NTW1OTkVWY1ZjMHVTMnByRW90cTcxM2tWZjkxbHUta25tM1Vjb1NCbWxQNUZCcjdGeUF0bGNQazlJMi10Y2J0MHE1azcyb1ozWnpDMXhob1RVbE5J?oc=5",
-  "names": [],
-  "one_line": "An analysis explores the potential of developing tourism along the Brahmaputra River in Guwahati.",
-  "recent": [
-   {
-    "published": "2026-12-09T09:44:26+00:00",
-    "source": "Dailyhunt",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Dailyhunt"
-  ],
-  "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?",
-  "topic": "Guwahati Brahmaputra tourism potential",
-  "us": false
- },
  "ha-long-bay-tourist-boat-capsizes": {
   "alerted": null,
   "big_sent": false,
@@ -18171,6 +18137,39 @@
   ],
   "title": "Pharmacy owner stabbed to death inside shop in Khulna",
   "topic": "Khulna pharmacy stabbing",
+  "us": false
+ },
+ "kien-hai-rescued-crew-visit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T09:55:43+00:00",
+  "headlines": [
+   "Kien Hai visits and inquires about the well-being of the three rescued crew members."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T09:55:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWnJISDNacGkyT1lnUUNNekZSd2NMUjZFSlhtMDhnd3J0Mkl6U0hGTTFKZWhwX0Rla00xaXZOUWJEeDBxeE9RT2FlZFF1aUhrR3pETXJ1QklIQmNjNllzY0k4aVlkb0VVaGw1SjVjMWpPYkY3eWYwRDhn?oc=5",
+   "published": "2026-12-16T08:08:36+00:00",
+   "title": "Kien Hai visits and inquires about the well-being of the three rescued crew members."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWnJISDNacGkyT1lnUUNNekZSd2NMUjZFSlhtMDhnd3J0Mkl6U0hGTTFKZWhwX0Rla00xaXZOUWJEeDBxeE9RT2FlZFF1aUhrR3pETXJ1QklIQmNjNllzY0k4aVlkb0VVaGw1SjVjMWpPYkY3eWYwRDhn?oc=5",
+  "names": [],
+  "one_line": "Local authorities in Kien Hai visited and checked on the well-being of three rescued crew members.",
+  "recent": [
+   {
+    "published": "2026-12-16T08:08:36+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "title": "Kien Hai visits and inquires about the well-being of the three rescued crew members.",
+  "topic": "Rescued crew welfare check",
   "us": false
  },
  "killer-whales-khor-fakkan": {

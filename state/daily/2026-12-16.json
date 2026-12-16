@@ -1,5 +1,5 @@
 {
- "ai_calls": 306,
+ "ai_calls": 315,
  "alerts": [],
  "blocked": [
   {
@@ -940,6 +940,13 @@
    "score": 10,
    "story": "queensferry-crossing-lorry-fire",
    "title": "Queensferry Crossing vehicle fire leads to morning rush hour traffic chaos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "kien-hai-rescued-crew-visit",
+   "title": "Kien Hai visits and inquires about the well-being of the three rescued crew members.",
    "us": false
   }
  ],

@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 11:26 Vilnius
+# News board — Wed 16 Dec 11:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,9 +14,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 42 h ago · YT best: Midwest Safety 1.2M in 8.4h · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BR2JIS3gtNGRaYU5zZ09Va3hiNElkWWF3Vk1rUC01UFpub3kySWFqR0E0dEI2bGp1X29MeTRfRlZRbk9kdmZQak9sRDA?oc=5)
 - **78** 🇺🇸 🎥 **Indianapolis 13-vehicle pileup crash** — At least two people are killed in a massive 13-vehicle pileup on the I-69 ramp to I-465 in Indianapolis amid slick road conditions.
   - Angle: Deadly 13-Vehicle Pileup on Indianapolis I-69 Ramp Amid Icy Conditions · Show: icy highway crash wreckage · Next: State police crash investigation report
-  - 11 outlets · first report 22 h ago · YT best: Global Storm Desk 125K in 12.4h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5)
-- **72** 🇺🇸 📹 🟢 open field **Tesla Autopilot fatal crash 12-year-old** — An NHTSA filing reveals Tesla admitted Autopilot or FSD was engaged in a Florida crash that killed a 12-year-old child.
-  - Angle: Tesla Filing Confirms Autopilot Was Active in Fatal Crash That Killed 12-Year-Old · Show: crash aftermath photos · Next: NTSB official investigation report
+  - 11 outlets · first report 23 h ago · YT best: Global Storm Desk 125K in 12.4h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5)
+- **72** 🇺🇸 📹 🟢 open field **Tesla Autopilot fatal crash 12-year-old** — A filing reveals Tesla admitted Autopilot or FSD was engaged in a Florida crash that killed a 12-year-old child.
+  - Angle: Tesla Admits Autopilot Was Engaged in Fatal Crash That Killed 12-Year-Old · Show: crash scene aftermath · Next: NHTSA investigation report
   - 5 outlets · first report 18 h ago · YT best: Silicon Machines Radio 4 in 8.2h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5)
 - **66** 🇺🇸 📹 **San Luis firefighter train crash** — A San Luis, Arizona firefighter dies after a train crashes into his vehicle.
   - Angle: San Luis Firefighter Dies After Train Crashes Into Vehicle · Show: crash aftermath · Next: Police investigation report
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTFXTVhIaUd6Nm5HakxnRk1pSjJ6VTRJUk5QQmFOS0R3eGRfODVvLWhMdk85MWFoQ0pIRkphVlRNYmZCcHNONGZaZXRLNlFQd0M0Njh0QmdIQmFfU1pPaGI5b1NLV2tadGQzSW9RRGdzcS1aa0hjNWtCMW13QWpfWHpqa3YtcEs2QjNaUU5ocGZfeXdDNElaNk14RmFXOTFKY2JsRjV5VXloLVJwUGdHY1ZSSnJOYUxMZ29QOVFqeGVrRnhEVUpB?oc=5)
 - **46** 🇺🇸 📹 **Highway 11 Loudon fire** — Highway 11 in Loudon reopened after being temporarily closed due to a nearby fire.
   - Angle: Highway 11 in Loudon reopens after closure due to fire · Show: road closure sign · Next: Fire marshal cause report
-  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)
+  - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSm13dm9sRG9IVzQ4SzZqQXMwRnRHN1ozeWxJSkhHVXhfcHMybXhncV9CZlJsZ0lCRzVCZ1hiNEUwOWJHNjN2VnAxZE9KYVF6R3dEWFRkRXJMaEVKODNjQlMzdzd5VUNva2lfdC0tWml4RDZnel9FVHlhUzVJOWRsTEsxdGhKb0tYcHJ3cGVFWk5KaERhYVE?oc=5)
 - **45** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu rises to six, with 32 others injured.
   - Angle: Tanahu Bus Accident Death Toll Rises to Six With Dozens Injured · Show: overturned bus wreckage · Next: Hospital condition updates
   - 5 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
