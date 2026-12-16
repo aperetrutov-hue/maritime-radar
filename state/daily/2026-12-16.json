@@ -1,5 +1,5 @@
 {
- "ai_calls": 285,
+ "ai_calls": 287,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,16 @@
    "conf": 75,
    "reason": "Connected to regional insurgency affecting port operations and logistics.",
    "title": "Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency"
+  },
+  {
+   "conf": 90,
+   "reason": "Construction of nuclear-powered attack submarines for the Indian Navy",
+   "title": "Indian Navy chief confirms construction start on two nuclear-powered attack submarines"
+  },
+  {
+   "conf": 75,
+   "reason": "Armed clash between political/military factions in Bangladesh",
+   "title": "JSS, UPDF members exchange fire in Sajek"
   }
  ],
  "items": [
@@ -815,6 +825,48 @@
    "score": 25,
    "story": "andaman-ferry-connectivity-upgrade",
    "title": "From Swaraj Dweep to Shaheed Dweep: Andaman gears up for better ferry connectivity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "patkamla-geledek-indonesian-navy",
+   "title": "VESSEL REVIEW | Patkamla Geledek – Indonesian Navy commissions optionally crewed patrol vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sacramento-adaptive-sailing-club",
+   "title": "Adaptive sailing club opens doors for people with disabilities in Sacramento",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "us-army-saronic-unmanned-vessel",
+   "title": "US Army begins 90-day autonomous vessel resupply trial from Charleston to Caribbean ports",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "magellan-discoverer-antarctic-cruise",
+   "title": "VESSEL REVIEW | Magellan Discoverer – Latin America's first hybrid-electric cruise ship to be deployed on Antarctic expeditions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shanghai-undersea-data-centre",
+   "title": "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai",
    "us": false
   }
  ],

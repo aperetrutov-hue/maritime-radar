@@ -2346,42 +2346,6 @@
   "topic": "Panama Canal Neopanamax draft",
   "us": true
  },
- "bc-dog-sanctuary-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T08:03:30+00:00",
-  "brk_score": 5,
-  "eff": -60,
-  "first_seen": "2026-12-09T08:03:30+00:00",
-  "headlines": [
-   "Woman and 8 dogs dead in fire at B.C. dog sanctuary"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:03:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVkVLclEwNlBEX3p6Z21FUVhTeFY5Sk5ab005dmplLVhKVldTdGsyMlJmZ1VmN2tvMEdLWDBDRXNnM2UwVktfaUFGcUVkU09M?oc=5",
-   "published": "2026-12-08T20:50:40+00:00",
-   "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVkVLclEwNlBEX3p6Z21FUVhTeFY5Sk5ab005dmplLVhKVldTdGsyMlJmZ1VmN2tvMEdLWDBDRXNnM2UwVktfaUFGcUVkU09M?oc=5",
-  "names": [],
-  "one_line": "A tragic fire at a British Columbia dog sanctuary has resulted in the deaths of a woman and eight dogs.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:50:40+00:00",
-    "source": "CBC",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "CBC"
-  ],
-  "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
-  "topic": "British Columbia dog sanctuary fire",
-  "us": false
- },
  "beech-island-motorcycle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -8110,6 +8074,41 @@
   "topic": "Bay Area earthquake",
   "us": true
  },
+ "colombia-submersible-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T08:38:08+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-16T08:38:08+00:00",
+  "headlines": [
+   "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:38:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcExGemJrY3J5ZkEyNGhPUWJBcmtSYnEzc25jY2VneWtxRVRPODVfMmFYWkxFZ0Y4S2Q3bVV6dkdQWXlqc29YTGJRcUhzeGtzZF9PRERxbTZqWnFDbDM5NUZjSVV3eGZ4WDIxZ0l0bmw3Tng1ZGxhcWNBUEdFX2Z2VmFJbV94TzN5bVU0VlZTX0lvY0p3YXRvWTZxaEszRWtCQUZiMjBFQzBmWjVLUFBzYnpHNnA1M25TSkxEME95OUoyQUUxTWkySzNlWHMwQk1obDZCemw4LTJWYWpwTGtZOHFpX3N2MnVCbnZjclZBV05oa2M?oc=5",
+   "published": "2026-12-16T08:05:00+00:00",
+   "title": "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcExGemJrY3J5ZkEyNGhPUWJBcmtSYnEzc25jY2VneWtxRVRPODVfMmFYWkxFZ0Y4S2Q3bVV6dkdQWXlqc29YTGJRcUhzeGtzZF9PRERxbTZqWnFDbDM5NUZjSVV3eGZ4WDIxZ0l0bmw3Tng1ZGxhcWNBUEdFX2Z2VmFJbV94TzN5bVU0VlZTX0lvY0p3YXRvWTZxaEszRWtCQUZiMjBFQzBmWjVLUFBzYnpHNnA1M25TSkxEME95OUoyQUUxTWkySzNlWHMwQk1obDZCemw4LTJWYWpwTGtZOHFpX3N2MnVCbnZjclZBV05oa2M?oc=5",
+  "names": [],
+  "one_line": "Authorities in Colombia intercepted a narco-submersible carrying 3.5 tonnes of cocaine bound for Costa Rica.",
+  "recent": [
+   {
+    "published": "2026-12-16T08:05:00+00:00",
+    "source": "la Repubblica",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "la Repubblica"
+  ],
+  "title": "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted",
+  "topic": "Submersible cocaine seizure Colombia",
+  "us": false
+ },
  "columbus-mother-charged-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -12296,42 +12295,6 @@
   "topic": "Driver dies in Flint River crash",
   "us": true
  },
- "floodwaters-car-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T08:13:09+00:00",
-  "brk_score": 45,
-  "eff": -20,
-  "first_seen": "2026-12-09T08:13:09+00:00",
-  "headlines": [
-   "2 people and dog rescued from car swept away by floodwaters"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:13:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFNCWEZwVmQ0MnlwSGtqNVhZY3BVTktHZXdjVUFyMmN2Z3VzeDVfMTFZLTlIcW9jRU5IR2JlMDRFLXBWajlsbzVEbUtSeDFXU1o3U2JhaTY1allFam1fcVFkWUJmWi1oeE1BQng1ZTNqTkgwUzVHRlVjQVdqOEdyOHhSOFhwbEl2dXFxT0tnQ0Ffd21tZk1PeGdzbXEtajBRNW1ZM1FIQ1BXT2lmcU5nSg?oc=5",
-   "published": "2026-12-09T06:17:32+00:00",
-   "title": "2 people and dog rescued from car swept away by floodwaters"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFNCWEZwVmQ0MnlwSGtqNVhZY3BVTktHZXdjVUFyMmN2Z3VzeDVfMTFZLTlIcW9jRU5IR2JlMDRFLXBWajlsbzVEbUtSeDFXU1o3U2JhaTY1allFam1fcVFkWUJmWi1oeE1BQng1ZTNqTkgwUzVHRlVjQVdqOEdyOHhSOFhwbEl2dXFxT0tnQ0Ffd21tZk1PeGdzbXEtajBRNW1ZM1FIQ1BXT2lmcU5nSg?oc=5",
-  "names": [],
-  "one_line": "Two people and a dog are rescued after their car is swept away by floodwaters.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:17:32+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "2 people and dog rescued from car swept away by floodwaters",
-  "topic": "Car swept away rescue",
-  "us": true
- },
  "florida-beach-plane-crash-survivors": {
   "alerted": null,
   "big_sent": false,
@@ -13807,40 +13770,6 @@
   "title": "Inside GENBU, Japan's Autonomous Commercial Containership",
   "topic": "Japan autonomous containership Genbu",
   "us": false
- },
- "general-jackson-showboat-final-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-09T08:03:30+00:00",
-  "headlines": [
-   "General Jackson Showboat preparing for final cruise in Nashville"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:03:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDR0THdiY1gzT1hkdHBRNVVzbUUwS2E2c3VWakhTcDREU2xxbjFERDNndW42RWwyZGw4WnliY2VCVVlhT0F1dF83TFItSl9MeVVHdkowcXo3dmJrYWpkZHZ3aVEzVTVNRV9pLVZBLUhjcjBHLTd3eEE4dHRCdldfTFE4NUtwOF9sbnc2aUdnelVXcWV2WjcwX3hLeURObVUyS2d2N3ZPZ0pfSVF6NjhYN205SGRVZjRMMkFGOEtrRmFCQQ?oc=5",
-   "published": "2026-12-08T23:46:14+00:00",
-   "title": "General Jackson Showboat preparing for final cruise in Nashville"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDR0THdiY1gzT1hkdHBRNVVzbUUwS2E2c3VWakhTcDREU2xxbjFERDNndW42RWwyZGw4WnliY2VCVVlhT0F1dF83TFItSl9MeVVHdkowcXo3dmJrYWpkZHZ3aVEzVTVNRV9pLVZBLUhjcjBHLTd3eEE4dHRCdldfTFE4NUtwOF9sbnc2aUdnelVXcWV2WjcwX3hLeURObVUyS2d2N3ZPZ0pfSVF6NjhYN205SGRVZjRMMkFGOEtrRmFCQQ?oc=5",
-  "names": [],
-  "one_line": "The General Jackson Showboat is preparing for its final cruise in Nashville, Tennessee.",
-  "recent": [
-   {
-    "published": "2026-12-08T23:46:14+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "General Jackson Showboat preparing for final cruise in Nashville",
-  "topic": "General Jackson Showboat final cruise",
-  "us": true
  },
  "george-chatzis-fleet-expansion": {
   "alerted": null,
@@ -20472,6 +20401,41 @@
   "topic": "Madrid-Seville rail line reopening",
   "us": false
  },
+ "magellan-discoverer-antarctic-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:38:08+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Magellan Discoverer – Latin America's first hybrid-electric cruise ship to be deployed on Antarctic expeditions"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:38:08+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/passenger/cruise/magellan-discoverer-hybrid-ship-review",
+   "published": "2026-12-16T07:56:00+00:00",
+   "title": "VESSEL REVIEW | Magellan Discoverer – Latin America's first hybrid-electric cruise ship to be deployed on Antarctic expeditions"
+  },
+  "link": "https://www.bairdmaritime.com/passenger/cruise/magellan-discoverer-hybrid-ship-review",
+  "names": [
+   "Magellan Discoverer"
+  ],
+  "one_line": "Latin America's first hybrid-electric cruise ship, Magellan Discoverer, has been deployed on Antarctic expeditions.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:56:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Magellan Discoverer – Latin America's first hybrid-electric cruise ship to be deployed on Antarctic expeditions",
+  "topic": "Magellan Discoverer hybrid cruise ship",
+  "us": false
+ },
  "magellan-discoverer-maiden-voyage": {
   "alerted": null,
   "big_sent": false,
@@ -23546,34 +23510,6 @@
   "title": "MSC’s Five-Ship Season in South America in Full Swing",
   "topic": "MSC cruise season South America",
   "us": false
- },
- "msc-world-asia-mediterranean-cruises": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-09T08:03:30+00:00",
-  "headlines": [
-   "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:03:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0JvN3VYUWgybFo5cWxSNl95UXktV1RlRWZZR3BtQzM2Q3FOTnhTT19YSFcwMVJLNDVfb1hOaWhCamx6QVB0alVRRnZ6Zi1rUElyM0Y1ZjJOYXB2Vm9jNy1tQVp2UHFoeng5SFNpanJ3VWNMOFJXMjBjWDN1b3VEMEkxdzVRZkJFVnlrd2RkVUFQTGkxRjRoek85TG4yeU1EdExoMkxuZ3NLdW03Zzlqd1otczlVTTA?oc=5",
-   "published": "2026-12-08T15:15:15+00:00",
-   "title": "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0JvN3VYUWgybFo5cWxSNl95UXktV1RlRWZZR3BtQzM2Q3FOTnhTT19YSFcwMVJLNDVfb1hOaWhCamx6QVB0alVRRnZ6Zi1rUElyM0Y1ZjJOYXB2Vm9jNy1tQVp2UHFoeng5SFNpanJ3VWNMOFJXMjBjWDN1b3VEMEkxdzVRZkJFVnlrd2RkVUFQTGkxRjRoek85TG4yeU1EdExoMkxuZ3NLdW03Zzlqd1otczlVTTA?oc=5",
-  "names": [],
-  "one_line": "The new €1 billion cruise ship MSC World Asia has begun its Mediterranean cruises from Barcelona.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "Newswav"
-  ],
-  "title": "MSC World Asia, €1 billion 'floating city', begins Mediterranean cruises from Barcelona",
-  "topic": "MSC World Asia maiden cruises",
-  "us": true
  },
  "msc-world-europa-dominica": {
   "alerted": null,
@@ -28083,6 +28019,41 @@
   "topic": "Pasig River vessel salvage",
   "us": false
  },
+ "patkamla-geledek-indonesian-navy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:38:08+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Patkamla Geledek – Indonesian Navy commissions optionally crewed patrol vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:38:08+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/geledek-indonesian-navy-vessel-review",
+   "published": "2026-12-16T07:54:00+00:00",
+   "title": "VESSEL REVIEW | Patkamla Geledek – Indonesian Navy commissions optionally crewed patrol vessel"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/geledek-indonesian-navy-vessel-review",
+  "names": [
+   "Patkamla Geledek"
+  ],
+  "one_line": "The Indonesian Navy has commissioned its new 20-metre optionally crewed patrol vessel Patkamla Geledek.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:54:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Patkamla Geledek – Indonesian Navy commissions optionally crewed patrol vessel",
+  "topic": "Indonesian Navy patrol vessel",
+  "us": false
+ },
  "paturia-daulatdia-ferry-resumption": {
   "alerted": null,
   "big_sent": false,
@@ -30920,6 +30891,39 @@
   "topic": "New tugboat in Panama",
   "us": true
  },
+ "sacramento-adaptive-sailing-club": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:38:08+00:00",
+  "headlines": [
+   "Adaptive sailing club opens doors for people with disabilities in Sacramento"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:38:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWJ4UXNXSEV3dVVXeGNncEhMbENNUzI4dURTSzZlTTRtTzA2ZnlDbHVBM3F4Z1J5TU5uUU01NEhTZTY5T08yQnZHMUtYWE9TSmp5UHRZbVh5Wk1Wb2FpT2pKd195VlZ4Q0Zsa2xIMWtNUWFVNGpjODg0R3FFbDVKSUR3TmppdDNiOHB4djJfLTMtZVR1NF9mX19yLWVsYXpLQVdaanFxcXhLbUJNS0FNSEhSY0tlbktucTB3aWcyanJ4aTVYRHVfSg?oc=5",
+   "published": "2026-12-16T01:53:10+00:00",
+   "title": "Adaptive sailing club opens doors for people with disabilities in Sacramento"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWJ4UXNXSEV3dVVXeGNncEhMbENNUzI4dURTSzZlTTRtTzA2ZnlDbHVBM3F4Z1J5TU5uUU01NEhTZTY5T08yQnZHMUtYWE9TSmp5UHRZbVh5Wk1Wb2FpT2pKd195VlZ4Q0Zsa2xIMWtNUWFVNGpjODg0R3FFbDVKSUR3TmppdDNiOHB4djJfLTMtZVR1NF9mX19yLWVsYXpLQVdaanFxcXhLbUJNS0FNSEhSY0tlbktucTB3aWcyanJ4aTVYRHVfSg?oc=5",
+  "names": [],
+  "one_line": "An adaptive sailing club has opened its doors for people with disabilities in Sacramento.",
+  "recent": [
+   {
+    "published": "2026-12-16T01:53:10+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Adaptive sailing club opens doors for people with disabilities in Sacramento",
+  "topic": "Adaptive sailing club Sacramento",
+  "us": true
+ },
  "sagay-motorbanca-rescue-philippines": {
   "alerted": null,
   "big_sent": false,
@@ -32739,6 +32743,39 @@
   ],
   "title": "Keel laid for Shanghai Salvage Bureau's 65,000-tonne semi-submersible",
   "topic": "Semi-submersible vessel keel laying",
+  "us": false
+ },
+ "shanghai-undersea-data-centre": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:38:08+00:00",
+  "headlines": [
+   "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:38:08+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/refining-processing/offshore-processing-storage/shanghai-undersea-wind-data-centre",
+   "published": "2026-12-16T07:55:00+00:00",
+   "title": "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/refining-processing/offshore-processing-storage/shanghai-undersea-wind-data-centre",
+  "names": [],
+  "one_line": "A topside module with cooling and a power plant has been reviewed for an undersea data centre off Shanghai.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:55:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai",
+  "topic": "Shanghai undersea data centre",
   "us": false
  },
  "shanghai-xingtong-wanbang-chemical-tanker": {
@@ -35737,43 +35774,6 @@
   "topic": "Temecula helicopter crash investigation",
   "us": true
  },
- "tempe-house-fire-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T08:13:09+00:00",
-  "brk_score": 10,
-  "eff": -55,
-  "first_seen": "2026-12-08T20:55:54+00:00",
-  "headlines": [
-   "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
-   "ASU students run into burning Tempe home to save neighbors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:13:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2pseDVxZkVfYXYxcUFFQ3A0elJfNWVWTGRBTlZuVUNwM0s1OFppVzZtZ3RPdUVZQlNzRXV4bEZqOTM4RHluNEpKYU4yMHF6RUkwb25MdG0xWHRxQUtieXNIWjE0Ml9hNnQtOE9KaU9DVnRKSjMxamJsUWlyUGdmay00NGNneHJzeVJTRHBXb3h3UWRYeWdmS0ZHN2ppVEwyR0tWbk5oSTZIcjdQbWFqNTRNZXpDSU5OV180?oc=5",
-   "published": "2026-12-09T03:36:03+00:00",
-   "title": "ASU students run into burning Tempe home to save neighbors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbkl4NFJpeEI1a0pZZlJIbnFIQVA0UDlRcWJMTGxLcWtOdHJlbTJpR1k4aXhRU25tdmU4aTZtTmt6OWIzWnQtSS0zUWFWWGk0OUZ2OG5NZUVDLXBRWW0ySEtnMGM4QmVPWmwtNnhOdWJ4ek9kcl81cXM4MXVrRV9rTU5tcTBOREMtcGlscmpTWW1WbnNZUTJ6VUJaTVBlTHg0YVphVFlMdko5VWU0aVQ1SzUyNEpYSHZRLW9wbmp1TEpvdVBlMnFQZ3o5blpQWU4zUHlMWVpiTHo0Y2haZEdWQg?oc=5",
-  "names": [],
-  "one_line": "Students save an elderly man from a house fire in Tempe.",
-  "recent": [
-   {
-    "published": "2026-12-09T03:36:03+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Tempe house fire rescue: ASU students save 95-year-old man, two firefighters shocked",
-  "topic": "Tempe house fire rescue",
-  "us": true
- },
  "tenerife-beach-choking-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -38222,30 +38222,37 @@
   "eff": 32,
   "first_seen": "2026-12-16T01:52:33+00:00",
   "headlines": [
-   "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo"
+   "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
+   "US Army begins 90-day autonomous vessel resupply trial from Charleston to Caribbean ports"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:52:33+00:00",
+  "last_seen": "2026-12-16T08:38:08+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/u-s-army-tries-out-a-navy-unmanned-vessel-design-for-moving-cargo",
-   "published": "2026-12-16T01:14:00+00:00",
-   "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo"
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/us-army-autonomous-resupply-trial",
+   "published": "2026-12-16T08:03:41+00:00",
+   "title": "US Army begins 90-day autonomous vessel resupply trial from Charleston to Caribbean ports"
   },
-  "link": "https://maritime-executive.com/article/u-s-army-tries-out-a-navy-unmanned-vessel-design-for-moving-cargo",
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/us-army-autonomous-resupply-trial",
   "names": [],
-  "one_line": "The U.S. Army chartered an autonomous vessel from maritime startup Saronic to test unmanned military cargo delivery.",
+  "one_line": "The US Army has begun a 90-day autonomous vessel resupply trial from Charleston to Caribbean ports.",
   "recent": [
    {
     "published": "2026-12-16T01:14:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T08:03:41+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 32,
+  "score": 60,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Baird Maritime"
   ],
-  "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
+  "title": "US Army begins 90-day autonomous vessel resupply trial from Charleston to Caribbean ports",
   "topic": "US Army unmanned vessel trial",
   "us": true
  },
@@ -39160,108 +39167,6 @@
   ],
   "title": "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
   "topic": "Vessel incident off Oman coast",
-  "us": false
- },
- "vessel-review-castor-german-navy": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-09T08:13:09+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Castor – German Navy commissions SWATH personnel transfer boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:13:09+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/castor-german-navy-swath-review",
-   "published": "2026-12-09T07:54:00+00:00",
-   "title": "VESSEL REVIEW | Castor – German Navy commissions SWATH personnel transfer boat"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/castor-german-navy-swath-review",
-  "names": [],
-  "one_line": "The German Navy commissions a new SWATH personnel transfer boat built in Finland.",
-  "recent": [
-   {
-    "published": "2026-12-09T07:54:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Castor – German Navy commissions SWATH personnel transfer boat",
-  "topic": "German Navy SWATH boat Castor review",
-  "us": false
- },
- "vessel-review-equinox-fisheries": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-09T08:13:09+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:13:09+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/fishing/regulation-enforcement/equinox-fisheries-patrol-boat-review",
-   "published": "2026-12-09T07:56:00+00:00",
-   "title": "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols"
-  },
-  "link": "https://www.bairdmaritime.com/fishing/regulation-enforcement/equinox-fisheries-patrol-boat-review",
-  "names": [],
-  "one_line": "A long-range boat developed for Western Australia fisheries patrols is reviewed.",
-  "recent": [
-   {
-    "published": "2026-12-09T07:56:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Equinox – Long-range boat for Western Australia fisheries patrols",
-  "topic": "Equinox fisheries patrol boat review",
-  "us": false
- },
- "vessel-review-fortuna-felicitas-tankers": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-09T08:13:09+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Fortuna & Felicitas – Dutch operator deploys new bunker tankers on inland waters"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T08:13:09+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/ams-barging-fortuna-felicitas-tankers",
-   "published": "2026-12-09T07:55:00+00:00",
-   "title": "VESSEL REVIEW | Fortuna & Felicitas – Dutch operator deploys new bunker tankers on inland waters"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/ams-barging-fortuna-felicitas-tankers",
-  "names": [],
-  "one_line": "Dutch operator deploys new bunker tankers for inland waters service.",
-  "recent": [
-   {
-    "published": "2026-12-09T07:55:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Fortuna & Felicitas – Dutch operator deploys new bunker tankers on inland waters",
-  "topic": "Bunker tankers Fortuna and Felicitas review",
   "us": false
  },
  "vestas-wind-turbine-blade-break": {
