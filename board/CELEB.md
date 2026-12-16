@@ -1,8 +1,11 @@
-# News board — Thu 17 Dec 00:22 Vilnius
+# News board — Thu 17 Dec 00:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
+- **82** 🇺🇸 📹 **CNBC anchor named in Warren Buffett will** — A CNBC anchor was named in Warren Buffett's will and is reportedly turning down the money.
+  - Angle: CNBC Anchor Named In Warren Buffett's Will, And She’s Turning Down The Money · Show: photos
+  - 0 outlets · first report 24 h ago · YT best: Inside Edition 1.1M in 24.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
   - 3 outlets · first report 19 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
