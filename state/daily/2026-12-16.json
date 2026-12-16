@@ -1,5 +1,5 @@
 {
- "ai_calls": 469,
+ "ai_calls": 470,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Announces \"New Phase of Management\" As Four Tankers Burn in Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks targeting oil tankers near Basra port in an active regional conflict zone.",
+   "title": "Two Oil Tankers Struck Near Basra Port, Third Targeted"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile strike sinking a tanker with casualties in a regional conflict zone.",
+   "title": "Shafaq News..Projectile strike sinks tanker off Djibouti, causes casualties"
+  },
+  {
+   "conf": 90,
+   "reason": "Market reaction directly driven by ongoing tanker attacks in the Middle East conflict zone.",
+   "title": "Oil Prices Rise More Than 3% After Surprise US Crude Draw, Tanker Attacks"
   }
  ],
  "items": [
@@ -2521,6 +2536,13 @@
    "story": "marina-suspends-ship-master-grounding",
    "title": "Marina suspends ship master, duty personnel of grounded vessel",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kent-co-first-snowfall-crashes",
+   "title": "NOW: Multiple central Ohio interchanges blocked off due to overnight crashes",
+   "us": true
   }
  ],
  "morning_sent": true,

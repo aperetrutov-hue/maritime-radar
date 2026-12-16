@@ -18676,14 +18676,15 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T19:07:30+00:00",
+  "brk_at": "2026-12-16T20:06:03+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Kent Co. deputies responded to over 100 crashes during first snowfall of the season"
+   "Kent Co. deputies responded to over 100 crashes during first snowfall of the season",
+   "NOW: Multiple central Ohio interchanges blocked off due to overnight crashes"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T20:06:03+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWWxxMWl4SmtuWGZuLThCb0c1ei1JS2hLa280ZUh4c0p3cmFVZEVjTVNaalBQNy1UeUhlcGlZbEl4Mnhicm1yYzVmcjMtcDAwS2U5WG03M3VmeXo1d2dNZGtUZ3h0WGdPQUV4UFlUcnRDOE1aUVNsd2tzeVIzeXlpWkZ4WlVnSVdKb1VTSHFJaWJ0aG52ZVlzS1MzQ1J2V0xlUnNJZDZUTUFNUElSRDVXZGRXVUVGSHJsYUhkZHJpWGo3Tlp0b0FKWWxuSDIxaGtuR3o2UzZrTXNCTWRZcUE?oc=5",
    "published": "2026-12-16T12:23:03+00:00",
@@ -18695,6 +18696,11 @@
   "recent": [
    {
     "published": "2026-12-16T12:23:03+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T11:23:36+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
