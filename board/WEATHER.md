@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 10:57 Vilnius
+# News board — Wed 16 Dec 11:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,8 +18,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 📹 **nj-power-outages-wind** — Gusty winds sweep through New Jersey, knocking out power to thousands of homes and triggering live outage tracking.
   - Angle: Gusty Winds Knock Out Power to Thousands of Homes Across New Jersey · Show: utility crew working · Next: Power restoration update
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
-- **54** 🇺🇸 📹 **Disney Blizzard Beach closure extension** — Disney World extended the closure of its Blizzard Beach water park for a fourth straight day as heavy rain and storms continue in Orlando.
-  - Angle: Disney's Blizzard Beach Extends Closure to Fourth Straight Day Due to Storms · Show: closed park gates · Next: Park reopening announcement
+- **54** 🇺🇸 📹 **Disney Blizzard Beach closure extension** — Disney World extends the closure of its Blizzard Beach water park for a fourth straight day due to rainy weather in Orlando.
+  - Angle: Disney World Extends Blizzard Beach Closure Through Thursday Amid Storms · Show: closed water park entrance · Next: Water park reopening update
   - 7 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUhOX1VhMzlweGRJellUSW0xaDNpa2RZQl9CRHNGSnBsV2gyTXVwWVh5WVg1Z1BRVV9TSlk5Z2dtRnlOUjdCY1UtRXJIbnNmdkpYOWVBVVAtb1NJMUFmejViWERoMnVSZERWVDNiTUJadVdQMW1TQ0U2ZmpmZlA0dzZMU2lNTnE2SHcya3ZWbw?oc=5)
 - **54** 🇺🇸 📹 **St. Louis winter storm school closures** — A winter storm brought heavy snow to the St. Louis area, forcing over 150 school closures and remote learning transitions.
   - Angle: Over 150 School Closures After Winter Storm Dumps Snow on St. Louis · Show: snow-covered street aerials · Next: Storm cleanup updates

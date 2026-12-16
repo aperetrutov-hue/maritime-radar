@@ -1,5 +1,5 @@
 {
- "ai_calls": 293,
+ "ai_calls": 304,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran claims it seized another US drone boat in Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "False AIS transmissions are heavily used by shadow fleets evading war-linked sanctions.",
+   "title": "Study: One Third of AIS Transmissions From Tankers are False"
   }
  ],
  "items": [
@@ -887,6 +892,48 @@
    "story": "queensferry-crossing-lorry-fire",
    "title": "Queensferry Crossing restricted northbound due to lorry fire",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "fort-wayne-snowstorm-crashes",
+   "title": "Wiinter Driving Conditions Expected For Tuesday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "tivat-tourist-ship-sinks",
+   "title": "Tivat: Russian-owned tourist ship begins to sink",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "saam-atalaya-panama-fleet",
+   "title": "SAAM Towage strengthens Panama fleet with upgraded SAAM Atalaya tug",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "totalenergies-sembcorp-lng-bunkering",
+   "title": "TotalEnergies, Sembcorp Join Forces on LNG Bunkering in Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-titan",
+   "title": "Why James Horner Won Two Music Oscars for Titanic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ntsb-accident-reports-tanker-explosion",
+   "title": "ATL88MA089 Final Report",
+   "us": true
   }
  ],
  "morning_sent": true,

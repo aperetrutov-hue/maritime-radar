@@ -81,10 +81,10 @@
   "first": "2026-12-16T00:23:32+00:00",
   "last_check": "2026-12-16T08:28:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTnRfZnZ4d3hzQndlbHVLNTdXOFVvaVNpSUdJWkVxU1U4cnNHZFhreUxjX0hDVE01VkFnLXZPT29rOTNOeHNNZW1MR0lxZjczTGtXWjJDTGZWNThSaVhqaEhqMzZfOWZhMXZ6RnFlck1KaTBKLXFtLVNwd3RuYUF0NDNJODNMUXFkNS1rMW02N29zVGJaaEc2YnRfZU56N3VESmhFT2xDaGVEaW5zZVhhUTV4NHo2ZlhGenJiMlRwYVdXZWcyUk5sNXVDYjZMVDJzZmwyd0k3MlJtRFdQZ0hISzNWLXlTekZ0dEN6RmZqUlg1THlkU1MyTjNRd2xVYXAzWV9nRS13djJ6YlhJMVJ5anhfMTR1R0hTdXhvakVENjlMcGZUS1BFTFNkM1BCQmF0TV8wZVhvYWpCRy1xeE1tV2M3bmtVTmpaNk8yTWVLbk91WGg1TE1DQ3B4TXYxU09sc3c?oc=5",
-  "next": "Investigation findings",
-  "next_date": "2026-12-20",
+  "next": "Subcontractor and city violation report",
+  "next_date": "2027-01-16",
   "niche": "ENG",
-  "one_line": "Brooklyn building collapse kills 8, including 2 children, as crews search rubble in rain.",
+  "one_line": "The death toll in the Brooklyn building collapse rises to 8, including 2 children, as rescue crews sift through rubble in the rain.",
   "topic": "Brooklyn building collapse 8 dead",
   "waves": []
  },
@@ -165,8 +165,8 @@
   "first": "2026-12-12T16:36:56+00:00",
   "last_check": "2026-12-16T08:57:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeElwc3BYQklkc0xiSUNuRjlCYjJHbS0tdGFHUHBBbjNyeEp3WGlmWDRqQ3J3eGhUSTVURno2cGN3T0dSWUtuVEo0aFM0ZzZDb0VvWmNDYndZNUMyM1J5UmtqbVAtUUVRR0psTHdLSEVqZTdnMFdwaUNLTHBoejNwOHZ0VWZlQnV3MmhsUDB3cjlSOEN1MkdUb05YaVNLaWwwYTZxa0FpLXNOeDhaZkk2MTNyeHBDLXV2RXRQd1Q3OGQyS0RGNmx1aDNjR0tsSXI2R3ow?oc=5",
-  "next": "Official NTSB investigation findings or traffic clearance updates",
-  "next_date": "2026-12-23",
+  "next": "Highway reopening report",
+  "next_date": "2026-12-18",
   "niche": "ROAD",
   "one_line": "Newly released bodycam footage shows Nevada police rescuing a truck driver from a 15-vehicle fiery crash inside the Carlin Tunnel on I-80.",
   "topic": "Carlin Tunnel fire bodycam response",
@@ -271,10 +271,10 @@
  "china-gansu-earthquake": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:25:00+00:00",
-  "last_check": "2026-12-16T00:14:59+00:00",
+  "last_check": "2026-12-16T09:26:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-  "next": "Disaster relief updates",
-  "next_date": "2026-12-19",
+  "next": "Official casualty and damage final updates from state media",
+  "next_date": "2026-12-18",
   "niche": "DISASTER",
   "one_line": "Thousands face freezing conditions after a deadly earthquake devastated villages in northwest China.",
   "topic": "China Gansu earthquake",
@@ -324,6 +324,15 @@
     "outlets": 8,
     "size": 6,
     "what": "The death toll from the Gansu earthquake in China has risen to 62 as rescue workers search in sub-zero temperatures."
+   },
+   {
+    "at": "2026-12-16T09:26:36+00:00",
+    "headline": "China: 61 dead in earthquake in Gansu, state media report",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The death toll from the Gansu earthquake rose to 62 as rescue operations continued amidst freezing temperatures."
    }
   ]
  },
@@ -436,7 +445,7 @@
  "deen-castronovo-death": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T16:28:55+00:00",
-  "last_check": "2026-12-16T00:14:59+00:00",
+  "last_check": "2026-12-16T09:26:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWlPWFZta1RmNWxpZmMyWXhtQlRpVUIwWVZSU1RzNFBYajg1WUE1TmtrRHdoREdBeGI0X2VHWnA1bmxvUXBHVFBqM0hkZzl4VjIxNHlpN2hzWE53YmhVMVJUZV9nUGJxRkZ4QWh1VXVCc0pEWHB4cl85TU42UnR3NjAxdGhTWUREU0dieVJTSHA0cUE?oc=5",
   "next": "Band tribute concert",
   "next_date": "2026-12-20",
@@ -599,12 +608,12 @@
  "escaped-tiger-captured-india": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:46:00+00:00",
-  "last_check": "2026-12-16T00:14:59+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWlDUU5UeEVEY0VJWnByVmc1eE9JSHlMcE9Ca0czVmtyc1BUVHBnT3E5aUpmZTlzLWV4SHFMMmFISzF0d0p3ak9vbk1ES2h4M1l0RzNYdFVZTkY5V1ZwOW4wRm9ranpERHo5ZnE2TEd4R1NFWTJ3LWNVQ2hERmVjUXhsYVd3VGpXRnh3d01BYXdsc3BNT0FpWEdwTnhfckZsNllNcWlXVVB4V2JFTWVCOUJSd2JTdXhQb1AtaFpsUDQ1OV9NTE9LU3g1dG0?oc=5",
-  "next": "Zoo veterinary necropsy report",
-  "next_date": "2026-12-20",
+  "last_check": "2026-12-16T09:26:36+00:00",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YSlFxU0xkN2p0NHAwMmtoZzN5RFR4cXhSUm84Z2RBZ0xmM2xCdlRmOFpYM1VqLUhESU43ckJCN3VsYlpUNUFUZEVuSUNRTDFOZG4yTnQzZ0tybW1yQWFPNVl6WWp2N2gyUmVxMTNYVHpoSmE1Mzln?oc=5",
+  "next": "Zoo health report",
+  "next_date": "2026-12-23",
   "niche": "ANIMALS",
-  "one_line": "A seven-year-old white tiger died of a kidney ailment at Vandalur zoo following an eight-day search and recapture operation near Chennai.",
+  "one_line": "A 7-year-old white tiger died of a kidney ailment at Vandalur Zoo following the recapture of another escaped tiger.",
   "topic": "Vandalur zoo white tiger death and recapture",
   "waves": [
    {
@@ -748,11 +757,11 @@
   "added": "2026-12-14T17:16:54+00:00",
   "first": "2026-12-13T18:48:48+00:00",
   "last_check": "2026-12-16T01:13:05+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeXZudjNkcTRiMVBsWmRza082a1c5MnZxeFc5R1VUSUQtQUpYa0Q5RnpqcEFxWUNZMDVlRVdBV2V3TktuVlktXzJDWlFpdXZYdWJWSUJ0NFNMRElwc2Q0RmhYdXpuUlMzcENJNHJRZlFGc1Z2MVRLMnhHOU45RUJ1YlhnUWpxWmIyR0Iwd2g0eTllcGtLb25VeWVtbFFMQ2VWd2lFb0c1MmcwVEFKd1ZlMzlnd0ZKU1ZfampUMXY2V2g0b0llcmQ3UmJKZXJqUVhrY1NIcW1mbTctMGFfeHc?oc=5",
-  "next": "Official cause investigation report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTZUTWw4TGxHNXByMEU5RG93b1gtN3FqUVlWU3FNaUswU0lIRUZhVHV5alFPdmZ3aGk4Tm9ZN3pNZVlsOG5fYjBna2FLTC03LVBmdm5sdEl6ckJHSkR1Zlg4YnNndTVBa0xDM3liOXgxTlRsX0J1bjRObmNTS0R5cG5qYnVBSUJ3Nl95UW4zbElvVXJwaDRkaXBxY0NGZTFyaEtGa0xSbjV2R1hp?oc=5",
+  "next": "City housing assistance report",
+  "next_date": "2027-01-16",
   "niche": "ENG",
-  "one_line": "A family displaced by the deadly Flatbush building collapse signs a lease for a new apartment.",
+  "one_line": "A family displaced by the deadly Flatbush building collapse successfully signs a lease for a new apartment.",
   "topic": "Flatbush building collapse displaced family",
   "waves": [
    {
@@ -980,11 +989,11 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
   "last_check": "2026-12-16T00:44:15+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnZqVExFeEthbEdTN3B5cUpiU0J3ZENtbG5CeUNwVUJNNlUwaWdtcUo2WVA3SV9pNTl0cVpBdmR5TnRabzlpZ0VaWXF6NEMxSWdFeEY4MjY4cng5d1FLVmh5LTRhWHNTYm1ZbWFldlZfbDUxUFR4V01oNkNyVVdLdGtibUlPWmozVUp2YUtYdy1JLV9SMDloY2NJVVhTUHhMVlZaME5KSlFROWNGQktxYXAzRm9zZThB?oc=5",
-  "next": "Rescue operation updates",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+  "next": "Rescue operation status update",
   "next_date": "2026-12-18",
   "niche": "ENG",
-  "one_line": "Death toll rises to 18 in an Indian coal mine explosion with dozens still trapped.",
+  "one_line": "The death toll from a coal mine explosion in West Bengal, India, rose to 18, with approximately 40 workers still trapped underground.",
   "topic": "India coal mine explosion",
   "waves": [
    {
@@ -1072,11 +1081,11 @@
   "first": "2026-12-15T10:48:00+00:00",
   "last_check": "2026-12-16T01:42:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5",
-  "next": "Traffic safety report",
-  "next_date": "2027-01-16",
+  "next": "State police crash investigation report",
+  "next_date": "2026-12-20",
   "niche": "ROAD",
-  "one_line": "At least 2 people were killed in a massive 13-vehicle pileup on the I-69 ramp to I-465 in Indianapolis amid slick road conditions.",
-  "topic": "Indianapolis 13-vehicle I-69 pileup",
+  "one_line": "At least two people are killed in a massive 13-vehicle pileup on the I-69 ramp to I-465 in Indianapolis amid slick road conditions.",
+  "topic": "Indianapolis 13-vehicle pileup crash",
   "waves": []
  },
  "indonesia-military-helicopter-crash": {
@@ -1099,7 +1108,7 @@
   "next": "FAA investigation update",
   "next_date": "2027-01-16",
   "niche": "FLIGHT",
-  "one_line": "Three people were injured after two planes clipped tails on the tarmac at John F. Kennedy International Airport.",
+  "one_line": "Three people were injured after El Al and Delta Endeavor planes clipped tails on the tarmac at John F. Kennedy International Airport.",
   "topic": "JFK Airport plane collision",
   "waves": [
    {
@@ -1204,9 +1213,9 @@
   "last_check": "2026-12-16T04:20:59+00:00",
   "link": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378",
   "next": "NTSB final report",
-  "next_date": "2027-12-16",
+  "next_date": "2027-12-15",
   "niche": "FLIGHT",
-  "one_line": "Two LaGuardia air traffic controllers were fired for leaving their shift early on the night of the fatal plane crash.",
+  "one_line": "Two LaGuardia air traffic controllers were fired for leaving early on the night of the deadly crash that killed two pilots.",
   "topic": "LaGuardia crash air traffic controllers fired",
   "waves": []
  },
@@ -1388,11 +1397,11 @@
   "first": "2026-12-14T02:13:47+00:00",
   "last_check": "2026-12-16T01:42:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5",
-  "next": "Official Microsoft post-mortem report",
-  "next_date": "2027-01-15",
+  "next": "Aviation authority compliance report",
+  "next_date": "2026-12-22",
   "niche": "TECH",
-  "one_line": "A global Microsoft Azure outage forced IndiGo to cancel 287 flights and disrupted operations.",
-  "topic": "Microsoft Azure IndiGo outage",
+  "one_line": "A global Microsoft Azure outage forces IndiGo to cancel 287 flights after disrupting check-in systems.",
+  "topic": "Microsoft Azure IndiGo flight cancellations",
   "waves": [
    {
     "at": "2026-12-14T17:16:54+00:00",
@@ -1592,7 +1601,7 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-15T23:45:59+00:00",
+  "last_check": "2026-12-16T09:26:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
   "next": "National Archives release",
   "next_date": "2027-01-15",
@@ -1833,7 +1842,7 @@
  "spacex-starship-florida": {
   "added": "2026-12-15T03:55:27+00:00",
   "first": "2026-12-14T05:41:40+00:00",
-  "last_check": "2026-12-15T23:45:59+00:00",
+  "last_check": "2026-12-16T09:26:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
   "next": "Starship Flight 16 launch attempt",
   "next_date": "2026-12-20",
