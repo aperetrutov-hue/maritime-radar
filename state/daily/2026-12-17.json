@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 95,
    "reason": "Tanker attacked and sunk off Djibouti with four crew members missing, linked to ongoing regional armed conflict and shipping attacks.",
    "title": "Four crew members missing after tanker sinks following attack off Djibouti"
+  },
+  {
+   "conf": 80,
+   "reason": "Connected to Iran shipping sanctions and shadow fleet monitoring related to geopolitical conflict",
+   "title": "Iran Shipping Update – December 16, 2026"
   }
  ],
  "items": [
@@ -300,6 +305,27 @@
    "story": "west-charleston-motorcycle-collision",
    "title": "Motorcyclist killed in collision with SUV on West Charleston Boulevard",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "lee-supermarket-car-crash",
+   "title": "Driver dies after car crashes into Supermarket in Lee",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "dali-key-bridge",
+   "title": "Maryland opens bids for another Key Bridge rebuilding contract",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises",
+   "us": false
   }
  ],
  "morning_sent": false,
