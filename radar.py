@@ -244,7 +244,11 @@ def slug(x): return re.sub(r"[^a-z0-9]+", "-", str(x).lower()).strip("-")[:80]
 
 COMMON = set("""ship ships boat boats vessel vessels cruise cruises yacht yachts ferry tanker cargo container news
 video videos what when where with from that this they have after into over about their were been will says said
-first world worlds large year years still really happened story maritime marine navy coast guard port ocean""".split())
+first world worlds large year years still really happened story maritime marine navy coast guard port ocean
+crash crashes crashed report reports reported ntsb faa preliminary final fatal deadly killed killing dead dies died
+before plane planes aircraft flight flights pilot pilots airport investigators investigation probe says new update
+breaking people injured hurt collision accident incident""".split())  # 2026-12-16: generic accident words made the
+# Learjet NTSB report "the same story" as a Flagler Beach landing (report, crash, ntsb, fatal, before) and it was never sent
 def words(t): return {w for w in re.findall(r"[a-z0-9]{4,}", str(t or "").lower()) if w not in COMMON}
 def same_story(text, st, extra_names=(), need=2):
     """Is this text (a video title + description) really about story st? A shared ship/person name, or 2+ shared
