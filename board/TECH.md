@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 15:48 Vilnius
+# News board — Wed 16 Dec 15:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0Y1VW44SzZGeUJtcWFPLUQ0ekhpdTVONVhIODFjR0lGeW0yb2FvTXJBbnBpZXJUYjc2TlRoWGc1cU0xT2NrQzNQRDdsNDBlRlVWSzJFS1FmdUxXTVA5OUYwcmZTOFBGMm05NG1nR3Z6d3E0dkQ0Z0lVeHY4QW9MZXowVE8wcE1QVmZDYjltZ2J0eVd0eGJuWXZSMmVnMEp1OV96VEtpMXNoYmpVZ2hMeUxSNm1YM2xfaVVTNGVEVGJfbGVOY0lTQQ?oc=5)
 - **55** 🇺🇸 **Congressional panel warns of crippling AI cyber attacks** — A congressional panel was warned that the United States remains at risk of crippling AI-powered cyber attacks.
   - Angle: US at risk of crippling AI cyber attacks, congressional panel is warned · Show: congressional panel hearing · Next: Congressional cyber security report publication
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVZ3U1dfMUNCSXozdlhQVmVZdmF5ODhvU01xbklGR1NIMW1NNkJhMUNnLVJsYlZ5WWVJQ0NiRFhrQUZuYzVpR1RUOFlTRXFzbll4TGl6OEVFd3RqMF82ZEtoZ0gyLUpSTHUzbU1Ra3NLSHJOYlAzc2pQTGNzTmNvYldLNEhoVnZLQi1OR20wT2R0YUxZOUw5SVY2ekZ4bE4xQTlpSTNubHVmdElKbTRnNUw5UUxfcGFDU1RDNTRrcjZQMDE3blFNWUVBXzJaUWJyczFnOXF4TTM3WXQ4Mmc?oc=5)
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVZ3U1dfMUNCSXozdlhQVmVZdmF5ODhvU01xbklGR1NIMW1NNkJhMUNnLVJsYlZ5WWVJQ0NiRFhrQUZuYzVpR1RUOFlTRXFzbll4TGl6OEVFd3RqMF82ZEtoZ0gyLUpSTHUzbU1Ra3NLSHJOYlAzc2pQTGNzTmNvYldLNEhoVnZLQi1OR20wT2R0YUxZOUw5SVY2ekZ4bE4xQTlpSTNubHVmdElKbTRnNUw5UUxfcGFDU1RDNTRrcjZQMDE3blFNWUVBXzJaUWJyczFnOXF4TTM3WXQ4Mmc?oc=5)
 - **53** 🇺🇸 **Deloitte US payroll breach** — Deloitte disclosed a payroll breach nearly 3 months after detection, warning that staff bank details and social security numbers may be at risk.
   - Angle: Deloitte Says US Payroll Breach May Have Exposed SSNs and Bank Details · Show: statement document graphics · Next: regulatory notification update
   - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiREFVX3lxTE1XZy1XdWFfR0FaRm1DTWp4NVFDdnpKMDJJeHZ3SXU3NFN1SUtKYUpySTdodVptYjRmNmxTenZabTJ4TjRS?oc=5)
@@ -35,4 +35,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWN1bmRXVzhBaF80N2h5cEtHM29GaDJtZFZGTkliNjdhWmJnV0pLLUxORDMzRmRHbmRtMzE4MU5PSnhDX2pSYW5SWUd6ckFOSnRWQzJYYkl5SjBFdm5JdmV3TTh5empPTF90NVlYOE1mMFppb2h3VkNNZjlfZVZUQWRWb3BFQUxsMEtZLVR3OHZuNTlQVFZpSnAxSm4yTzBvVUVj?oc=5)
 - **43** **Burnham AI cyber attack warning** — UK PM Andy Burnham warned world leaders at the G20 that a dangerous AI-led cyberattack could disrupt bank accounts within weeks.
   - Angle: UK Prime Minister Burnham warns dangerous AI cyberattack could target bank accounts within weeks · Show: press conference · Next: G20 cyber policy updates
-  - 44 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5)
+  - 44 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5)

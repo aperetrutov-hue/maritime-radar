@@ -1,11 +1,8 @@
-# News board — Wed 16 Dec 15:48 Vilnius
+# News board — Wed 16 Dec 15:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **80** 🎥 **Eamonn Holmes funeral** — Mourners and family attended the funeral of television legend Eamonn Holmes.
-  - Angle: Eamonn Holmes Funeral: Ruth Langsford Walks Behind Coffin · Show: funeral procession
-  - 0 outlets · first report 47 h ago · YT best: The Mirror 561K in 45.3h · [news](https://youtu.be/jJtZrWX8Wwc)
 - **61** 🇺🇸 **Brooke Shields husband Chris Henchy DWI arrest Hamptons** — Producer Chris Henchy, husband of Brooke Shields, was arrested in the Hamptons on misdemeanor DWI charges.
   - Angle: Brooke Shields’ Producer Husband Chris Henchy Arrested for DWI in the Hamptons · Show: mugshot and couple photos · Next: Court arraignment
   - 12 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzJlQUlZZy1WQ1JyMWF6MHV0S095NDk2WUk1bGNBWHZvT1JIVWlLLWowYmV6ZkpoTENfNEZkSnNPczBfV01Ed1JnQ01kRllORHhIUTFXRWdoQzFVVktkQUlvUnpFdWo5ck1lNGVPcV9ZdlZISWJPbnI4S2NtcGtaOC0yYmFoRHlmT0NkVE5tWDRBczFrVG1mR2xoQ0tUNjU1eHhJa1JJZWxlV0tyQzZMcmRlMkNJaFZqTEE0NVU0OU5mdw?oc=5)
@@ -15,9 +12,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 📹 **Avengers Doomsday premiere and tribute** — Marvel honored X-Men icon Patrick Stewart with a touching tribute at the world premiere of 'Avengers: Doomsday' in Los Angeles.
   - Angle: Marvel Shares Touching Tribute to Patrick Stewart at 'Avengers: Doomsday' Premiere · Show: red carpet premiere · Next: Movie theatrical release
   - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjlxVVM1NGl6Z09XSTMxSVVteTVPUmRHZmVtblFMTWRVTG95Nkh0dXItYm5vS3lsdm9RWnhrM01PbVpRSndvdXA5aUtRVERiZzN3WWJWbS1CbTVuRk1aVm11MHVIamlfYkhDd1NrVGtqVGhDVExLekZzeTFic2tEaEY1cXY2a1BxSUxLSWRUd0o5Q0puSkRQNnFWZVhMYWVTZjNCLWpqSmF3Y1dsR2JRUg?oc=5)
-- **55** 🇺🇸 **Nathan Leftenant death** — Nathan Leftenant, co-founder and trumpeter of the funk band Cameo, passes away at 73.
-  - Angle: Nathan Leftenant, original member of funk band Cameo, dead at 73 · Show: band photos · Next: memorial service details
-  - 10 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVJNQW42U1hGdHpILTJWRnphSUxfbFZTOUkwb2VMOEhrS05XaE52enRjOXY2d0pKaUNOOTNrYXF4TDBGQV9acGM0ZVlGMWw3SFBkREpUX1pNd3lEd1JBaEJsSTZCX3RERkItZF9MeDVub3FjSXRtbXd2X1VMcU12RHRCdThnSmlNN2dtWW1PV0pnTDJCQmZFeGktMl84NmFzSk1tNmE4U3NLd24xWkVYQkpXT1NxRm80aEpTNGJES2xGYklNd29N?oc=5)
+- **55** 🇺🇸 **Nathan Leftenant death** — Nathan Leftenant, original co-founder and trumpeter of the classic funk band Cameo, has died at age 73.
+  - Angle: Cameo Co-Founder and Trumpeter Nathan Leftenant Dies at 73 · Show: photos of artist · Next: memorial service details
+  - 9 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJWSU5aZ0k1bFdILVNMazBTVkZsMzRlTTlINzFqeF9ZdmV4ZlFsUUxITzVkVFVPQ29EVHlBSHl5ai1FZXBaWmREVFk4eFZnMS1QRHVRR29Eb2xSRE92TWlGLXp4OHRRVGNqa3JscXI0dHJaUDRJdld1WDdUbEhYVXhmcnpFaDJYWGhMdXUtVGtkZWt1S0xLTnpkOU55MnB3SkE0Y1E1bGVYYUl4R1E?oc=5)
 - **49** 🇺🇸 **Superdrag split with Don Coffey Jr.** — 90s alt-rock band Superdrag parts ways with founding drummer Don Coffey Jr. following a reported health crisis.
   - Angle: Superdrag Splits With Founding Drummer Don Coffey Jr. Amid Health Crisis · Show: band photos
   - 2 outlets · first report 22 h ago · [news](https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news)

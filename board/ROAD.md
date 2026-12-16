@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 15:48 Vilnius
+# News board — Wed 16 Dec 15:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,12 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 📹 🟢 open field **Tesla Autopilot fatal crash 12-year-old** — A filing reveals Tesla admitted Autopilot or FSD was engaged in a Florida crash that killed a 12-year-old child.
   - Angle: Tesla Admits Autopilot Was Engaged in Fatal Crash That Killed 12-Year-Old · Show: crash scene aftermath · Next: NHTSA investigation report
   - 5 outlets · first report 22 h ago · YT best: Silicon Machines Radio 4 in 8.2h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5)
-- **66** 🇺🇸 📹 **Highway 37 bridge plunge driver** — A 56-year-old Sonoma resident is identified as the driver in a fatal Highway 37 bridge plunge into the river.
-  - Angle: Sonoma Man, 56, Identified in Fatal Highway 37 Bridge Plunge Into River · Show: bridge damage and crane recovery · Next: CHP accident reconstruction report
-  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQMTZwaUZjTFdhUE5MQUtKUnpCUU42RUpHUXo1NUNRV21rZ1RpOFZkRFBzUkFia3l3X3ZOelBhVzN3aVNfUkpWZVRKMVZWaUVKWEt0bDgtaUZzbENsMmVheURlNll0eW1pQ0wxVXFwdkw3b3dTaXNURU5scVg0dnhWVnJ5SzBuRVppZ09LQjVadERrT2FjcHVXUWUya1pWUdIBtwFBVV95cUxOQ2s4VmltUXNpV1laVjROVGFmZ2ZnSzJUMFI0QzNpU0lqdGpRT29tWmQ4d1dKQk92LU5kNnhsYnVCLXVBbC13QWw2ZXNwRGlfMk9zZFp0N3BJNm1DNmY0YVZRRkdTSHlUdGJhR25WNDJpeHFYbnBsY29HUmJwNXN5SWFKaGd3Y0ZFaURHNVdmMDVaVllnZGhUdDc0czJZbjJvRHFuNW1lY1lOQmJnVGhrUFBnelJzOE0?oc=5)
-- **66** 🇺🇸 📹 **San Luis firefighter train crash** — A San Luis, Arizona firefighter dies after a train crashes into his vehicle.
-  - Angle: San Luis Arizona Firefighter Dies After Train Crashes Into His Vehicle · Show: train and vehicle crash site · Next: Police investigation report
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
+- **66** 🇺🇸 📹 **Highway 37 bridge plunge driver identified** — A 56-year-old Sonoma man was identified as the driver in the fatal Highway 37 bridge plunge into the river.
+  - Angle: Driver Identified in Fatal Highway 37 Bridge Plunge Into River · Show: bridge accident site aerials · Next: CHP accident reconstruction report
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEtkQXBHLWxhWVMtWS12TmFaNXJMM0p6LUZJMDRnMFpkd3VmM2lVZVpyY1k0RGxnOTVWVGlOaHpuQ0M3djdHU09KMWg4MWgxb1J5azhwemJxZnZHMUpKeDIyVko5VFFDVi1lc19uOFRJaG50ME1LWnlTLWZwSFI3MFZZM3FWT1NEWDJQTzkwTTLSAaYBQVVfeXFMTVMxU3QtY1F5SXRxWjhRY1Y1TU1MMi1VckY3WmVjZWJKSF91ckEtZ09nV0JxS2FNRm5ObkdyV0p0SlJCQXlua1E1NVBIY1J3aTJWZ3dYUjhTaUxGU3BjdS03dm5YMTdhVVdtLTVKRzVzZVpVcFF0WG5yQVRwbmJZR2lOaThTOTlscEdLb1RvbWZwRXh1VzBhWVdEd2wxSFduNllMZUJ2QQ?oc=5)
 - **60** 🇺🇸 📹 **Hit-and-run pedestrian crash** — Police search for drivers involved in pedestrian hit-and-run crashes across multiple locations.
   - Angle: Police Search for Driver After Fatal Hit-and-Run Crash · Show: police scene photos · Next: Suspect arrest
   - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
