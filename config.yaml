@@ -151,6 +151,27 @@ world:
   followup_min_pot: 70   # events watched for follow-ups (reports, bodycam, charges, verdicts) for 12 months
   followup_checks_per_run: 6
   followup_tg_size: 7    # a new wave this big goes to Telegram as FOLLOW-UP
+  our_tg_size: 5          # operator 2026-12-16: a new wave on OUR video topic goes to Telegram from size 5
+  our_checks_per_run: 4   # extra follow-up searches per run reserved for our topics
+  our_topics:             # every event we made a video about (operator 2026-12-16). Add a line per new video.
+    - {key: our-learjet60-greenacres, niche: FLIGHT, topic: "Learjet 60 Greenacres Florida crash", one_line: "Learjet 60 crash near Greenacres, Palm Beach County, 9 dead, NTSB investigation", first: "2026-11-01T00:00:00+00:00"}
+    - {key: our-mh370, niche: FLIGHT, topic: "MH370 search Ocean Infinity", one_line: "Malaysia Airlines MH370 new seabed search by Ocean Infinity", first: "2014-03-08T00:00:00+00:00"}
+    - {key: our-hudson-helicopter, niche: FLIGHT, topic: "Hudson River helicopter crash", one_line: "Hudson River tour helicopter broke apart in mid-air, NTSB", first: "2025-04-10T00:00:00+00:00"}
+    - {key: our-amazon-767-miami, niche: FLIGHT, topic: "Amazon Air 767 Miami crash", one_line: "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop", first: "2026-12-01T00:00:00+00:00"}
+    - {key: our-jfk-el-al-crj, niche: FLIGHT, topic: "JFK El Al 787 Delta CRJ-900 collision", one_line: "towed El Al 787 struck a Delta Connection CRJ-900 at JFK", first: "2026-12-15T00:00:00+00:00"}
+    - {key: our-laguardia-ac8646, niche: FLIGHT, topic: "LaGuardia Air Canada Express crash controllers", one_line: "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead", first: "2026-03-22T00:00:00+00:00"}
+    - {key: our-jeju-air-2216, niche: FLIGHT, topic: "Jeju Air 2216 Muan crash", one_line: "Jeju Air flight 2216 belly landing and mound crash at Muan", first: "2024-12-29T00:00:00+00:00"}
+    - {key: our-carlin-tunnel, niche: ENG, topic: "Carlin tunnel fire I-80", one_line: "I-80 Carlin tunnel crash and fire in Nevada, bodycam, closure", first: "2026-12-10T00:00:00+00:00"}
+    - {key: our-maine-silo, niche: ENG, topic: "Maine silo explosion", one_line: "grain silo explosion in Maine", first: "2026-12-01T00:00:00+00:00"}
+    - {key: our-i64-afton-rockslide, niche: ENG, topic: "Afton Mountain I-64 rockslide", one_line: "rockslide closed I-64 on Afton Mountain, Virginia", first: "2026-12-15T00:00:00+00:00"}
+    - {key: our-siloam-springs-tornado, niche: ENG, topic: "Siloam Springs tornado", one_line: "tornado hit Siloam Springs, Arkansas", first: "2026-12-01T00:00:00+00:00"}
+    - {key: our-california-levee, niche: ENG, topic: "California levee break El Nino", one_line: "California levee broke during the record 2026 El Nino storms", first: "2026-12-01T00:00:00+00:00"}
+    - {key: our-bayesian, niche: BOAT, topic: "Bayesian superyacht sinking", one_line: "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe", first: "2024-08-19T00:00:00+00:00"}
+    - {key: our-new-orleans-riverboat, niche: BOAT, topic: "New Orleans riverboat capsized salvage", one_line: "riverboat capsized in New Orleans, cofferdam and airbag salvage", first: "2026-11-20T00:00:00+00:00"}
+    - {key: our-new-orleans-tanker, niche: BOAT, topic: "New Orleans tanker crash NTSB rudder", one_line: "tanker lost steering and crashed in New Orleans, NTSB found locked rudder part", first: "2026-11-16T00:00:00+00:00"}
+    - {key: our-titan-sub, niche: BOAT, topic: "Titan submersible OceanGate", one_line: "OceanGate Titan submersible implosion, Coast Guard final report", first: "2023-06-18T00:00:00+00:00"}
+    - {key: our-key-bridge-dali, niche: BOAT, topic: "Baltimore Key Bridge Dali", one_line: "Dali struck the Francis Scott Key Bridge, new bridge built", first: "2024-03-26T00:00:00+00:00"}
+    - {key: our-alalunga-v, niche: BOAT, topic: "Alalunga V Brazil fishing boat", one_line: "fishing boat Alalunga V sank off Brazil, 15 missing", first: "2026-12-10T00:00:00+00:00"}
   junk_outlets: [Nacionale, Demokratis.co.id, Limapagi]   # content farms (2026-12-14: they inflated a minor O'Hare incident)
   drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
@@ -185,6 +206,7 @@ world:
     ROAD:
       - "(pileup OR \"multi-vehicle crash\" OR \"bus crash\" OR \"tanker truck\" OR \"truck crash\") (dead OR killed OR injured OR closed)"
       - "(interstate OR highway OR freeway OR tunnel) (closed OR shut OR collapse OR fire) (crash OR fire OR collapse OR sinkhole)"
+      - "(rockslide OR \"rock slide\" OR landslide OR mudslide OR boulders OR \"slope failure\") (interstate OR highway OR freeway OR road) (closed OR shut OR crushed OR overturned OR trapped)"   # 2026-12-16: I-64 Afton Mountain rockslide was missed (no query had "rockslide")
       - "(recall OR recalls) (vehicles OR cars OR SUVs OR trucks) (fire OR crash OR NHTSA)"
     ENG:
       - "(bridge OR building OR dam OR tower OR stadium OR \"parking garage\" OR crane) collapse"
@@ -249,6 +271,7 @@ world:
       - "(bodycam OR \"dash camera\" OR \"surveillance video\") (crash OR \"road rage\" OR \"wrong-way\") released"
       - "(Tesla OR Waymo OR \"self-driving\") (crash OR recall OR investigation OR ban) NHTSA OR DMV"
       - "(tunnel OR bridge OR overpass) (fire OR collapse OR closed) (tanker OR truck OR crash)"
+      - "(rockslide OR \"rock slide\" OR landslide OR boulders) AND (interstate OR highway) AND (video OR drone OR \"caught on camera\" OR closed)"
     R_RAIL:
       - "(train OR Amtrak OR freight) (derails OR derailment OR collides) (truck OR hazmat OR evacuated)"
     R_ENG:

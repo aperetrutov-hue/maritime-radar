@@ -1333,16 +1333,22 @@ def followups(stories, day, send):
                                     "added": iso(NOW), "last_check": None, "waves": []})
             f.update(topic=s.get("topic") or f["topic"], one_line=s.get("one_line", ""), link=s.get("link"))
             if s.get("next"): f["next"], f["next_date"] = s["next"], s.get("next_date", "")
-    wl = {k_: f for k_, f in wl.items() if NOW - parse(f["added"]) < timedelta(days=365)}
+    # operator 2026-12-16: every event we made a video about is watched for good (world.our_topics in config.yaml),
+    # checked every 6 h, and a smaller new wave reaches Telegram (the Learjet NTSB prelim was missed on our own topic)
+    for o in W.get("our_topics") or []:
+        f = wl.setdefault(o["key"], {"topic": o["topic"], "niche": o["niche"], "first": o.get("first"),
+                                     "added": iso(NOW), "last_check": None, "waves": []})
+        f.update(ours=True, topic=o["topic"], niche=o["niche"], one_line=o.get("one_line", f.get("one_line", "")))
+    wl = {k_: f for k_, f in wl.items() if f.get("ours") or NOW - parse(f["added"]) < timedelta(days=365)}
     def due(f):
         age = NOW - parse(f.get("first") or f["added"])
-        gap = timedelta(hours=6) if age < timedelta(days=7) else timedelta(days=3)
+        gap = timedelta(hours=6) if age < timedelta(days=7) or f.get("ours") else timedelta(days=3)
         nd = f.get("next_date") or ""
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", nd) and abs((NOW.date() - datetime.fromisoformat(nd).date()).days) <= 2:
             gap = timedelta(hours=6)  # the expected report or hearing is around now: look often
         return not f.get("last_check") or NOW - parse(f["last_check"]) > gap
-    todo = sorted([k_ for k_, f in wl.items() if due(f)], key=lambda k_: wl[k_].get("last_check") or "")
-    todo = todo[: W.get("followup_checks_per_run", 6)]
+    todo = sorted([k_ for k_, f in wl.items() if due(f)], key=lambda k_: (not wl[k_].get("ours"), wl[k_].get("last_check") or ""))
+    todo = todo[: W.get("followup_checks_per_run", 6) + W.get("our_checks_per_run", 4)]
     found = {}
     for key in todo:
         f = wl[key]; f["last_check"] = iso(NOW)
@@ -1393,8 +1399,9 @@ def followups(stories, day, send):
         # witness-appeal update sent 6 h earlier). Same kind twice in 24 h stays blocked.
         recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")
                   and w_.get("kind") == wave["kind"]]
-        if size >= W.get("followup_tg_size", 7) and not recent and tg_niche_ok(f.get("niche"), size):
-            text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
+        min_size = W.get("our_tg_size", 5) if f.get("ours") else W.get("followup_tg_size", 7)
+        if size >= min_size and not recent and (f.get("ours") or tg_niche_ok(f.get("niche"), size)):
+            text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP{" · ⭐ OUR VIDEO TOPIC" if f.get("ours") else ""} · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
                     f'<b>{e(f["topic"])}</b> (first report {dm(f.get("first") or f["added"])})\n{e(wave["what"])}\n'
                     f'<a href="{e(wave["link"])}">{e(wave["headline"])}</a>'
                     + (f'\n⏭ {e(f["next"])}' + (f' ({e(f["next_date"])})' if f.get("next_date") else "") if f.get("next") else ""))
