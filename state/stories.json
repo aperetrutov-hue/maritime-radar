@@ -766,6 +766,39 @@
   "topic": "Electric bus crashes into pharmacy",
   "us": false
  },
+ "algeria-morocco-border-drug-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "Algerian Army Seizes 295kg of Cannabis Along Morocco Border in Major Security Operations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFplaU81bFVERVJIQVBHVTJWUk1mcGpzT050S2RULUI2UjdQZS1naElWU2JyTVpSLVhacjRNZFRBakFJR1JJb3hsdWFHOUVVUk5WdE1Cd2Z2ZU5qemRncDMtc1NnZkVjV010a2M1QlUtVlRlRW1PSDJxMWNPMnZnUGlERzFSa3pPSkt4X3A0X2MwMmdtc0tWOGVMWllzNnYwSzc2U1Uza2RhQXJKZXhmX1FLQzE0MkFURVE?oc=5",
+   "published": "2026-12-16T16:48:43+00:00",
+   "title": "Algerian Army Seizes 295kg of Cannabis Along Morocco Border in Major Security Operations"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFplaU81bFVERVJIQVBHVTJWUk1mcGpzT050S2RULUI2UjdQZS1naElWU2JyTVpSLVhacjRNZFRBakFJR1JJb3hsdWFHOUVVUk5WdE1Cd2Z2ZU5qemRncDMtc1NnZkVjV010a2M1QlUtVlRlRW1PSDJxMWNPMnZnUGlERzFSa3pPSkt4X3A0X2MwMmdtc0tWOGVMWllzNnYwSzc2U1Uza2RhQXJKZXhmX1FLQzE0MkFURVE?oc=5",
+  "names": [],
+  "one_line": "The Algerian Army seized 295kg of cannabis along the Morocco border during security operations.",
+  "recent": [
+   {
+    "published": "2026-12-16T16:48:43+00:00",
+    "source": "دزاير تيوب",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "دزاير تيوب"
+  ],
+  "title": "Algerian Army Seizes 295kg of Cannabis Along Morocco Border in Major Security Operations",
+  "topic": "Border security cannabis seizure",
+  "us": false
+ },
  "amadeus-douro-itinerary-2028": {
   "alerted": null,
   "big_sent": false,
@@ -1856,19 +1889,19 @@
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Fire in Generator Room of Cruise Ship Asuka II off Sagami Bay",
    "Fire Breaks Out on Cruise Ship in Japan During Christmas Voyage",
    "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
    "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
    "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled",
-   "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire"
+   "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire",
+   "Asuka II Restores Power After Engine Room Fire Off Japan"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-16T19:27:13+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/asuka-ii-cruises-canceled-through-mid-january-after-engine-room-fire/",
-   "published": "2026-12-16T19:07:43+00:00",
-   "title": "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire"
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiX2VaRVBoTVl4aHFNeHVjU000TUFEdno2WVhoZWR1bTNoZWZNQy1tNDFHcU4ybnJyalFrZkhHYUFOX0ZjWGxEQmZvMjBoTkJoZElBcGN4RE53cVhKWU1SRHE5U19pOGZjTmc?oc=5",
+   "published": "2026-12-16T22:31:00+00:00",
+   "title": "Asuka II Restores Power After Engine Room Fire Off Japan"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1880,6 +1913,11 @@
     "published": "2026-12-16T19:07:43+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T22:31:00+00:00",
+    "source": "www.suaralandak.co.id",
+    "trade": false
    }
   ],
   "score": 85,
@@ -1892,11 +1930,45 @@
    "Crew Center",
    "CruiseMapper cruise news",
    "Cruise Hive",
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "www.suaralandak.co.id"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
   "topic": "Asuka II engine room fire",
+  "us": false
+ },
+ "australian-police-ship-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "Australian police find 910 pounds of cocaine in ship’s walls"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHo5YTlVOHVvc0xDdlY5aVR5SWRvcjZZTXJmdGZDRTNJcXZZaTdfcG53Yy1ma25mekwzZmxPcVR0R2hyczZJaGE2d1NubExzZHRVdGpMUUR3R2xtLTNhZjJFRmJFNHZhUXgtcThnQWpOMXZKQVZtNjMwLWxDLUtJcHFkNUhuZGM?oc=5",
+   "published": "2026-12-16T15:54:53+00:00",
+   "title": "Australian police find 910 pounds of cocaine in ship’s walls"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHo5YTlVOHVvc0xDdlY5aVR5SWRvcjZZTXJmdGZDRTNJcXZZaTdfcG53Yy1ma25mekwzZmxPcVR0R2hyczZJaGE2d1NubExzZHRVdGpMUUR3R2xtLTNhZjJFRmJFNHZhUXgtcThnQWpOMXZKQVZtNjMwLWxDLUtJcHFkNUhuZGM?oc=5",
+  "names": [],
+  "one_line": "Australian police discovered 910 pounds of cocaine hidden inside the walls of a commercial ship.",
+  "recent": [
+   {
+    "published": "2026-12-16T15:54:53+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Australian police find 910 pounds of cocaine in ship’s walls",
+  "topic": "Police find cocaine in ship walls",
   "us": false
  },
  "autonomous-vessel-navigation-test": {
@@ -7005,6 +7077,39 @@
   "topic": "Chinese yard FLNG portfolio",
   "us": false
  },
+ "chios-court-shipwreck-sentencing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "Chios Court Hands Moroccan Man 16 Life Sentences Over Shipwreck"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcjBTYXYybjJ6cmxlNGhNTzFaUG9yaHRwVlhXVHNVWFZhSzhGOXFtdU9ZNnN6bGdSMlEyQ0xQcGd2bExEV3dLXzBiY0JqcEpuM0NJTkpmQUlFbjRtaTYzbWlDQ3ZpQXp2SUhqMVBYOA?oc=5",
+   "published": "2026-12-16T21:48:54+00:00",
+   "title": "Chios Court Hands Moroccan Man 16 Life Sentences Over Shipwreck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcjBTYXYybjJ6cmxlNGhNTzFaUG9yaHRwVlhXVHNVWFZhSzhGOXFtdU9ZNnN6bGdSMlEyQ0xQcGd2bExEV3dLXzBiY0JqcEpuM0NJTkpmQUlFbjRtaTYzbWlDQ3ZpQXp2SUhqMVBYOA?oc=5",
+  "names": [],
+  "one_line": "A Greek court handed a Moroccan man 16 life sentences over a fatal migrant shipwreck.",
+  "recent": [
+   {
+    "published": "2026-12-16T21:48:54+00:00",
+    "source": "Greek City Times",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Greek City Times"
+  ],
+  "title": "Chios Court Hands Moroccan Man 16 Life Sentences Over Shipwreck",
+  "topic": "Court sentences man over shipwreck",
+  "us": false
+ },
  "chp-christmas-lights-car-stop": {
   "alerted": null,
   "big_sent": false,
@@ -7574,6 +7679,39 @@
   "topic": "Coast Guard drug seizure",
   "us": true
  },
+ "coast-guard-cutter-bertholf-pacific": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
+   "published": "2026-12-16T22:24:49+00:00",
+   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
+  "names": [],
+  "one_line": "US Coast Guard Cutter Bertholf returned home following a 158-day Western Pacific deployment.",
+  "recent": [
+   {
+    "published": "2026-12-16T22:24:49+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d",
+  "topic": "Coast Guard cutter returns from patrol",
+  "us": true
+ },
  "coast-guard-cutter-richard-etheridge-interdiction": {
   "alerted": null,
   "big_sent": false,
@@ -7796,21 +7934,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_at": "2026-12-16T22:41:45+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-16T19:27:13+00:00",
   "headlines": [
    "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
    "U.S. Coast Guard crew from Traverse City rescues man",
    "US Coast Guard comes to rescue of grounded ship in Massachusetts",
-   "U.S. Coast Guard come to rescue of grounded ship in Massachusetts"
+   "U.S. Coast Guard come to rescue of grounded ship in Massachusetts",
+   "Coast Guard Rescues 4 Near Woods Hole, Massachusetts"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:03:12+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEQ4RnBlaERkQ3F1aWgzRVE2QTkyVk5FVDVWd1dPNnItQnJjcWxubDZ2OVdHUXJoeW0xVm9PdmgzNHVadkItVjc0eFFPWHdkWDVqRGRlREh5QzFVLTZ1OGlkc2NWU3ZuR2ZOM2pkYlUydmVTRWlVeHpaX2YxWFhjdTFZNU53bzFraUktQzZIMEpqM3BiQ3VDNDJxcw?oc=5",
-   "published": "2026-12-16T18:03:06+00:00",
-   "title": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUszRHNxWVVxMjRSQ3ZDLVJkMDdTMUFsSDdzdVFBRUlXQ0RSZlB2WUpBaXV4S2w2djZuaUNaWHRZMV83YklmNWNTLTdPeFMtNFpmSGtlNDhxYWVBRHRpeGIzNnc4UW1vUTJjN01JZmdGdUdWbXFWdnlxME93bi02QUhfblF0R1JMczJHYktfSm9KeVJhU3paYWdhYXRZRnF3bk9tT3FB?oc=5",
+   "published": "2026-12-16T22:31:31+00:00",
+   "title": "Coast Guard Rescues 4 Near Woods Hole, Massachusetts"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnZkWm9oXzh0Q0dKSzlIdkFBSkNBXzI4WFhMN1NGOER6b2libzlMMWFVc2hJOFA3VldkY1ppT3JiV09nWThocEF1cENhNGZjV08tYzhGa0Z4V2FHeVlUUkFuLUxsdU9nb0djWjZ1dTM2b1dBcVRRVVZJaHo1ZXBWa1p0azg3TDNQSXRWVWlZN1MtMm5lSEhadW0xTnFzQQ?oc=5",
   "names": [],
@@ -7835,13 +7974,19 @@
     "published": "2026-12-16T17:21:05+00:00",
     "source": "WLNE-TV (ABC6)",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T22:31:31+00:00",
+    "source": "Hoodline",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Yahoo",
    "USA Today",
-   "WLNE-TV (ABC6)"
+   "WLNE-TV (ABC6)",
+   "Hoodline"
   ],
   "title": "U.S. Coast Guard come to rescue of grounded ship in Massachusetts",
   "topic": "Coast Guard rescues grounded boat",
@@ -8266,15 +8411,15 @@
   "brk_score": 55,
   "first_seen": "2026-12-16T08:38:08+00:00",
   "headlines": [
-   "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted",
    "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
    "Colombian Navy Seizes 3.4 Tonnes Of Cocaine From Semi-Submersible In Pacific | #shorts #shorts #shortvideo",
    "\"Narco-submarine\" carrying 157 million dollars in cargo in the Pacific - 3.4 tons of cocaine seized in Colombia",
    "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific",
-   "Colombia seizes 3.4 tonnes of cocaine from semi submersible in Pacific"
+   "Colombia seizes 3.4 tonnes of cocaine from semi submersible in Pacific",
+   "Colombia seizes 3.4 tonnes of cocaine from semi-submarine in Pacific Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGk3Q19Mc2xobWpjSy01a1BxZTJiVkNOSU5ObTdzRXoxZUFrTS1ULXdLcHY1OEhudy05LV9XMUNzejdVYUlxeVJwdWlTZE1TWEZHNjVSdjFtbXRIRFFQN19xTlU1UnlXMm9IckZnTlpsdHplUTVQNWdlakNqVms3elhWb2F5cWpQaXdoaEh2WkpBMy1ZSmhON2J2cFA4OHh5MFJIQ0R1STNVelhRWWprcGpkVzNPaVVL?oc=5",
    "published": "2026-12-16T19:21:33+00:00",
@@ -8284,11 +8429,6 @@
   "names": [],
   "one_line": "Authorities in Colombia intercepted a narco-submersible carrying 3.5 tonnes of cocaine bound for Costa Rica.",
   "recent": [
-   {
-    "published": "2026-12-16T10:34:37+00:00",
-    "source": "Ada Derana",
-    "trade": false
-   },
    {
     "published": "2026-12-16T12:00:39+00:00",
     "source": "Hindustan",
@@ -8308,6 +8448,11 @@
     "published": "2026-12-16T19:21:33+00:00",
     "source": "Belize News and Opinion on www.breakingbelizenews.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T12:00:13+00:00",
+    "source": "Newswire",
+    "trade": false
    }
   ],
   "score": 55,
@@ -8317,7 +8462,8 @@
    "Hindustan",
    "Bankingnews",
    "Hiru News",
-   "Belize News and Opinion on www.breakingbelizenews.com"
+   "Belize News and Opinion on www.breakingbelizenews.com",
+   "Newswire"
   ],
   "title": "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted",
   "topic": "Submersible cocaine seizure Colombia",
@@ -10005,19 +10151,19 @@
   "eff": 31,
   "first_seen": "2026-12-02T22:48:31+00:00",
   "headlines": [
-   "Maryland advances Key bridge replacement with design, demo contracts",
    "Key Bridge collapse: Criminal defense could be disqualified before trial",
    "DOJ seeks to remove Dali operator's lawyers, potentially delaying Key Bridge criminal trial",
    "Key Bridge criminal case: prosecutors seek defense lawyer swap",
    "Legal Wrangling Continues Before Dali Criminal Trial Begins",
-   "Bids open for third contract in Key Bridge reconstruction"
+   "Bids open for third contract in Key Bridge reconstruction",
+   "MDTA opens bidding for South Land Approach contract in Key Bridge rebuild"
   ],
   "hot": "dali-key-bridge",
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNnpKdUpxallSMzlFaFhtSV9FeHByeFkzQldsM2pWTTkxaTZOalVlRXBBNmx0eVVQLUxBREEtTmJ6bjE1RlFFWGtQNWlkTk5lZ2RZS2RjMElTbzBoMHRGQ21venZBR0kyTFBuRXJud0duMWtjaFNsaXhSM3dwRlpnMzI5VExLcVllOWZDUQ?oc=5",
-   "published": "2026-12-16T17:06:29+00:00",
-   "title": "Bids open for third contract in Key Bridge reconstruction"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVTNTWVU3Q3VKWDZPTGx6TGVDWGRhX0laV3pxckNfeFhlZndzT3hBQVZ3dldrajN0QmZlMThfcFotOTlQdnJORk1TcnQxYkhmMDIybGY3YjdrU3p2SlotZUQyYWFPcUJfVmxHSlpHWXBYcktKRVFDWHV4QTVZOTBrQjNmUHdOcHJPMF9odEJTcXliQUFxLWNNQlNOcHRaOHZLUDVaRnRUME4xOVFJMVRobmlxSnpnLVkycHR0RUtKa3M3RzZOaFpRcDJHSG8zQzc0OWxraUx2eEVQbXZiVXpIQU1JaU1Rb1U?oc=5",
+   "published": "2026-12-16T21:32:44+00:00",
+   "title": "MDTA opens bidding for South Land Approach contract in Key Bridge rebuild"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzR1VEN0cm1STzh1em14VXA2YXZfUktYNEtzQk9xbzBuNkVwUFhmdG1LQXRGUHVjU085WV9FNTFGOUZJTTlWWUs5U1I3UFhRWFhtUjVFWmdLMGN6RHBNbVMyV1A5aDU2NjUtTE5BOXJUOC1EYnk1bUQxNlMtT3F3dHZiSklxRUQ3dlF2ZkdMSnlVR2tGTEdlZ0tvcVJkRUNRRXRWQzJhNnpLbGdxN1JwcVhrRlM0cnlHNDhfSEFmeXhmLWU1U1FFQW1kNDNIb2s?oc=5",
   "names": [
@@ -10029,6 +10175,11 @@
    {
     "published": "2026-12-16T17:06:29+00:00",
     "source": "Baltimore Sun",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T21:32:44+00:00",
+    "source": "WBFF",
     "trade": false
    }
   ],
@@ -11828,15 +11979,15 @@
   "eff": 45,
   "first_seen": "2026-12-15T19:15:00+00:00",
   "headlines": [
-   "Three charged after 400kg cocaine seizure off Queensland, Australia",
-   "Europe faces a \"cocaine tsunami,\" while law enforcement lacks the resources to intercept hundreds of tonnes of drugs",
    "The Port cocaine plot (I): Bubito, the stevedore who ended up \"sunk like the Titanic\"",
    "Europe faces cocaine ‘tsunami’ even as seizures hit record levels, report says",
    "Europe is being “flooded” with Cocaine: Record seizures, but hundreds of tonnes are reaching the market",
-   "The Port's cocaine plot (I): Bubito, the docker who ended up \"sunk like the Titanic\""
+   "The Port's cocaine plot (I): Bubito, the docker who ended up \"sunk like the Titanic\"",
+   "Report warns of “cocaine tsunami” hitting Europe",
+   "Europe Hit by 'Cocaine Tsunami' as Hundreds of Tonnes of Drugs Evade Authorities"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOGtFUUNxRUotSl9ObDJpXy1ScGRjQVVkQ3R2VzhIdmYyMXRRbzVsaXhSeTdxV0VmclJvUkVHSHpFa2ZlanpuVjdJcDNkSzZ0RjdadWNxZUVOeDJtbEpNVjUxZkNmSTlzYWNHZEE5UkRJZVdKR1hyWWc0UnpDcnpzR2pGNGxMbnVEa0pac2IwNXpsSE55aEM2R2l5NUxEc05SS3Yxb29rZXF2Z0lXRGYxNjlDV1l1REVsUG56Z2hxWDRsSjFSeGIyRmtRZXdPSTdkdkE?oc=5",
    "published": "2026-12-16T17:53:00+00:00",
@@ -11852,6 +12003,11 @@
     "published": "2026-12-16T17:53:00+00:00",
     "source": "ProtoThema English",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T16:00:00+00:00",
+    "source": "Taipei Times",
+    "trade": false
    }
   ],
   "score": 45,
@@ -11862,7 +12018,9 @@
    "Українські Національні Новини (УНН)",
    "Diari ARA",
    "Internazionale",
-   "ProtoThema English"
+   "ProtoThema English",
+   "Taipei Times",
+   "BGNES"
   ],
   "title": "European Cocaine Seizures Hit Record Levels",
   "topic": "Europe cocaine smuggling increase",
@@ -12986,23 +13144,23 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report",
    "Learjet turned to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
    "Key Highlights: NTSB Preliminary Report on Fatal Learjet 60 Crash in Florida",
    "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
    "NTSB Finds Learjet 60 Debris Across Eight Florida Locations",
-   "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals"
+   "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+   "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:22:25+00:00",
+  "last_seen": "2026-12-16T22:41:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiS010ZXF1dWJfNTBiaVBidU9XaWJyRW5rM3JqVU1TWkVQYTJWQTIzem16cHRYQk54bFdvajBrbUdDN0tSYmk2VFdSajAtQTItRXZuOVRNMHZVdFFvYXRXbFpVNzBRSjFzamw2T3A1QnlwclU2RUtZ?oc=5",
    "published": "2026-12-16T22:02:00+00:00",
    "title": "NTSB Finds Learjet 60 Debris Across Eight Florida Locations"
   },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0dlUVc0cU9zeUFDb2p0TjFfekZyWDlGaEozdkd2Qk1zMUpseC13T0RETmRUYlZ6WHU2b0VISThndzUyN19tY2U4bV9CU3FVZ2xHcFNEUzR5MkMybUNpeGtXVWhJOWtsNl9YY1EzWDN1LWdNaVVsS094WXZ6VXRVclRJWQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
-  "one_line": "NTSB reveals that the private jet that crashed in Florida was breaking apart in midair.",
+  "one_line": "NTSB report reveals Learjet pilot attempted to avoid bad weather before fatal Florida crash.",
   "recent": [
    {
     "published": "2026-12-16T20:00:02+00:00",
@@ -13033,9 +13191,14 @@
     "published": "2026-12-16T21:22:25+00:00",
     "source": "Yahoo News Singapore",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T20:43:33+00:00",
+    "source": "inkl",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 45,
   "sources": [
    "News4JAX",
    "inkl",
@@ -13044,7 +13207,7 @@
    "BeritaJejaring.co.id",
    "Yahoo News Singapore"
   ],
-  "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+  "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
   "us": true
  },
@@ -23489,6 +23652,39 @@
   "topic": "Milwaukee mosque shooting suspect",
   "us": true
  },
+ "minab-smuggled-gasoline-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "540 Liters of Smuggled Gasoline Discovered in Minab"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTFppWkw0WVhWbnhSbFpwOC1jY3VNb0xMRklidEdUTmN5dERJdU5uWkxHNTJxLTZXREw2VWpYd3hCMjBxVWVPWi1OSndCXzlVRVljZldSU05xNElsM2d5bGhzMU5TbVVwYU9fM1RxZEpkbzdOejZZZktkREpZOXhNYU4ybDliQjFGb0dsUE9CQlRvWmM?oc=5",
+   "published": "2026-12-16T14:58:00+00:00",
+   "title": "540 Liters of Smuggled Gasoline Discovered in Minab"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTFppWkw0WVhWbnhSbFpwOC1jY3VNb0xMRklidEdUTmN5dERJdU5uWkxHNTJxLTZXREw2VWpYd3hCMjBxVWVPWi1OSndCXzlVRVljZldSU05xNElsM2d5bGhzMU5TbVVwYU9fM1RxZEpkbzdOejZZZktkREpZOXhNYU4ybDliQjFGb0dsUE9CQlRvWmM?oc=5",
+  "names": [],
+  "one_line": "Authorities discovered 540 liters of smuggled gasoline in Minab.",
+  "recent": [
+   {
+    "published": "2026-12-16T14:58:00+00:00",
+    "source": "گروه رسانه ای صبح ساحل",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "گروه رسانه ای صبح ساحل"
+  ],
+  "title": "540 Liters of Smuggled Gasoline Discovered in Minab",
+  "topic": "Smuggled gasoline discovered in Minab",
+  "us": false
+ },
  "mindys-blanket-fort": {
   "alerted": null,
   "big_sent": false,
@@ -23806,6 +24002,33 @@
   ],
   "title": "Mitsui Ocean Sakura debut cruise wins top industry award",
   "topic": "Mitsui Ocean Sakura debut award",
+  "us": false
+ },
+ "mmea-smuggled-eggs-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "MMEA seizes 94,080 smuggled eggs worth RM56,000"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanNVSzdRWW9jOThRdmdzN2RxaXI2NzA5aDB3VjFETWxkTmk1Y1hzWlhsRms5WlliTVFDRmJSS0hzMTMxUGxPRmhzYjd1OFJmZXRuRmMwaWZKdzRGWk40LTdSZkFxeGtzT1JBVmhxUVpLT3RnekxvOVM0azdmTUZCMFpFMkN4RjRFT3NjaDIzTDBhSU4wemxLV1Z0U2xkRFHSAaQBQVVfeXFMTlRDaEtPa18wX3ZRTjdzd3pqVXlGUnBfc2RYTTRTT3g5UE1RdlpmRktYUDFoTzdyV0dBLV9KcXdtMnNXX28zT3gtUkNuNThTNWlSNHB5eHE1RGlfSzBPWmVlYVMyeE9hQmtoaVBiNG5CbHBlSUlVVmlsR2JJbWczMnVYeFNDMGdHdWhlNnRpWGJWTU9IM3cwOC0zVjlLU0VoV3dlQVU?oc=5",
+   "published": "2026-12-16T00:48:07+00:00",
+   "title": "MMEA seizes 94,080 smuggled eggs worth RM56,000"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanNVSzdRWW9jOThRdmdzN2RxaXI2NzA5aDB3VjFETWxkTmk1Y1hzWlhsRms5WlliTVFDRmJSS0hzMTMxUGxPRmhzYjd1OFJmZXRuRmMwaWZKdzRGWk40LTdSZkFxeGtzT1JBVmhxUVpLT3RnekxvOVM0azdmTUZCMFpFMkN4RjRFT3NjaDIzTDBhSU4wemxLV1Z0U2xkRFHSAaQBQVVfeXFMTlRDaEtPa18wX3ZRTjdzd3pqVXlGUnBfc2RYTTRTT3g5UE1RdlpmRktYUDFoTzdyV0dBLV9KcXdtMnNXX28zT3gtUkNuNThTNWlSNHB5eHE1RGlfSzBPWmVlYVMyeE9hQmtoaVBiNG5CbHBlSUlVVmlsR2JJbWczMnVYeFNDMGdHdWhlNnRpWGJWTU9IM3cwOC0zVjlLU0VoV3dlQVU?oc=5",
+  "names": [],
+  "one_line": "The Malaysian Maritime Enforcement Agency seized 94,080 smuggled eggs worth thousands of ringgit.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "NST Online"
+  ],
+  "title": "MMEA seizes 94,080 smuggled eggs worth RM56,000",
+  "topic": "Maritime agency seizes smuggled eggs",
   "us": false
  },
  "moby-drea-asbestos-removal": {
@@ -27382,6 +27605,39 @@
   ],
   "title": "NYK Car, Bulk Carriers to Support Testing of Neptune Robotics Hull Cleaning Technology",
   "topic": "NYK tests robotic hull cleaning",
+  "us": false
+ },
+ "nz-navy-drone-boat-tests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "New Zealand navy tests high-speed drone boat for interception"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlpRVHRVcGYtYnFXQ0RiZWJzTUQ2UVFpR0VsY25CYXBzVXpCQjYxazdBLUt3Y2xHNkp3N1ZpYkRTLUhKbTRCbDVfUWFmYjd3VVZsUVJ0M0FJOEpRMUFaVF84bk44Q012QnQyYzg4VDRGU0VhUmNBemJuRVpEQjh0TjdBb3lpaWtaeUUyRUpPQTfSAZYBQVVfeXFMTURiLXZYM1hqSkJ3MEx6VkNaUHY0MDZBOFVXRUJCcGxXSFFpMHlNVjZrZGh4ZjlUM21IUzJJM0pUSHQyeGNONmNBWk16dmtSU3ZydzAtalRyS2VOVThSSHNOYktDcmtEY1E0U2FHM3M4Um9SMFVQalA1QjZ5NFNLWGxGZVA0VkZBc29BeHRzSkllTkR6UWdn?oc=5",
+   "published": "2026-12-16T14:19:39+00:00",
+   "title": "New Zealand navy tests high-speed drone boat for interception"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlpRVHRVcGYtYnFXQ0RiZWJzTUQ2UVFpR0VsY25CYXBzVXpCQjYxazdBLUt3Y2xHNkp3N1ZpYkRTLUhKbTRCbDVfUWFmYjd3VVZsUVJ0M0FJOEpRMUFaVF84bk44Q012QnQyYzg4VDRGU0VhUmNBemJuRVpEQjh0TjdBb3lpaWtaeUUyRUpPQTfSAZYBQVVfeXFMTURiLXZYM1hqSkJ3MEx6VkNaUHY0MDZBOFVXRUJCcGxXSFFpMHlNVjZrZGh4ZjlUM21IUzJJM0pUSHQyeGNONmNBWk16dmtSU3ZydzAtalRyS2VOVThSSHNOYktDcmtEY1E0U2FHM3M4Um9SMFVQalA1QjZ5NFNLWGxGZVA0VkZBc29BeHRzSkllTkR6UWdn?oc=5",
+  "names": [],
+  "one_line": "The New Zealand navy is testing a high-speed drone boat designed for maritime interception.",
+  "recent": [
+   {
+    "published": "2026-12-16T14:19:39+00:00",
+    "source": "The Defence Blog",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Defence Blog"
+  ],
+  "title": "New Zealand navy tests high-speed drone boat for interception",
+  "topic": "Navy tests high-speed drone boat",
   "us": false
  },
  "nz-navy-unmanned-surface-vessel": {
@@ -39671,6 +39927,41 @@
   ],
   "title": "US Navy Carrier USS Abraham Lincoln Arrives At New Homeport For Maintenance",
   "topic": "USS Abraham Lincoln arrives for maintenance",
+  "us": true
+ },
+ "uss-enterprise-fire-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:41:45+00:00",
+  "headlines": [
+   "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:41:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzR1a2Z3YnY4Q0ZlUXp2TVFVelUxajFIaEtmcDNkS21RMW10VGNGSDJGZUFzMnlCclNoSWtSZlVDNEdCSzV1aVlpc0JyZUZOVkJCVm9Jc0dsSXpXTjFXTFdvZUlWSkdXNGVDVFlESDZwTlVHdjNZVk9yMV9Qd1hQY1lqZFRRMG03TUE?oc=5",
+   "published": "2026-12-16T13:00:00+00:00",
+   "title": "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzR1a2Z3YnY4Q0ZlUXp2TVFVelUxajFIaEtmcDNkS21RMW10VGNGSDJGZUFzMnlCclNoSWtSZlVDNEdCSzV1aVlpc0JyZUZOVkJCVm9Jc0dsSXpXTjFXTFdvZUlWSkdXNGVDVFlESDZwTlVHdjNZVk9yMV9Qd1hQY1lqZFRRMG03TUE?oc=5",
+  "names": [
+   "John McCain"
+  ],
+  "one_line": "A look back recounts how John McCain almost died when the Navy's first supercarrier caught fire.",
+  "recent": [
+   {
+    "published": "2026-12-16T13:00:00+00:00",
+    "source": "Yahoo",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Yahoo"
+  ],
+  "title": "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire",
+  "topic": "Historic supercarrier fire account",
   "us": true
  },
  "uss-john-warner-pipe-repair": {

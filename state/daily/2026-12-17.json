@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 90,
    "reason": "Iran Revolutionary Guard claims responsibility for tanker fires in a regional conflict context",
    "title": "World news today, 16 Dec: Iran Guards claim 4 tanker fires"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly covers an ongoing armed conflict (US war on Iran and Yemen conflict).",
+   "title": "UPDATES: US War on Iran, Day 293 - 400,000+ Displaced in West Yemen Since September"
   }
  ],
  "items": [
@@ -166,6 +171,111 @@
    "story": "yt-final-maib-report-on-bayesian-superyacht",
    "title": "Bayesian Yacht Sinking: Lessons For Owners From The MAIB Report",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cutter-bertholf-pacific",
+   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Asuka II Restores Power After Engine Room Fire Off Japan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-massachusetts-boat-rescue",
+   "title": "Coast Guard Rescues 4 Near Woods Hole, Massachusetts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Report warns of “cocaine tsunami” hitting Europe",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "australian-police-ship-cocaine-seizure",
+   "title": "Australian police find 910 pounds of cocaine in ship’s walls",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombia seizes 3.4 tonnes of cocaine from semi-submarine in Pacific Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Europe Hit by 'Cocaine Tsunami' as Hundreds of Tonnes of Drugs Evade Authorities",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "algeria-morocco-border-drug-seizure",
+   "title": "Algerian Army Seizes 295kg of Cannabis Along Morocco Border in Major Security Operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mmea-smuggled-eggs-seizure",
+   "title": "MMEA seizes 94,080 smuggled eggs worth RM56,000",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "chios-court-shipwreck-sentencing",
+   "title": "Chios Court Hands Moroccan Man 16 Life Sentences Over Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "nz-navy-drone-boat-tests",
+   "title": "New Zealand navy tests high-speed drone boat for interception",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "minab-smuggled-gasoline-discovery",
+   "title": "540 Liters of Smuggled Gasoline Discovered in Minab",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "dali-key-bridge",
+   "title": "MDTA opens bidding for South Land Approach contract in Key Bridge rebuild",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uss-enterprise-fire-history",
+   "title": "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire",
+   "us": true
   }
  ],
  "morning_sent": false,
