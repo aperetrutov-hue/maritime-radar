@@ -1525,6 +1525,39 @@
   "topic": "Arctic sea ice conservation experiment",
   "us": false
  },
+ "arkansas-court-official-bar-exam-tampering": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Former Arkansas court official pleads not guilty to tampering with bar exams"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlJGVlBvMEt6Rk1GSEx4TFd2cUZWVkgtQnByejZzYWxZOHViekw3Ni1NVzlhTnFHRFg5Sl9sdlVORDJERGlvYkxvTF96XzRsaVRaSmk2NnJRVnZuc0hyVmZfck9aajhPSzdHV3ZvZ1JmT1kyUUI2QkxCVVFzZ2lNWEZzZ0dlOWs?oc=5",
+   "published": "2026-12-16T21:36:35+00:00",
+   "title": "Former Arkansas court official pleads not guilty to tampering with bar exams"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlJGVlBvMEt6Rk1GSEx4TFd2cUZWVkgtQnByejZzYWxZOHViekw3Ni1NVzlhTnFHRFg5Sl9sdlVORDJERGlvYkxvTF96XzRsaVRaSmk2NnJRVnZuc0hyVmZfck9aajhPSzdHV3ZvZ1JmT1kyUUI2QkxCVVFzZ2lNWEZzZ0dlOWs?oc=5",
+  "names": [],
+  "one_line": "A former Arkansas court official pleads not guilty to tampering with bar exams.",
+  "recent": [
+   {
+    "published": "2026-12-16T21:36:35+00:00",
+    "source": "www.pottsmerc.com",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "www.pottsmerc.com"
+  ],
+  "title": "Former Arkansas court official pleads not guilty to tampering with bar exams",
+  "topic": "Bar exam tampering charges",
+  "us": true
+ },
  "army-autonomous-cargo-ship-charleston": {
   "alerted": null,
   "big_sent": false,
@@ -2842,40 +2875,6 @@
   "title": "Ben Ainslie returns to the helm for final America’s Cup campaign",
   "topic": "Ben Ainslie America's Cup return",
   "us": false
- },
- "bengals-overtime-victory": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-09T21:47:52+00:00",
-  "headlines": [
-   "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T21:47:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVF0dEN1NklVbU1PNTQySFdtM29UQ196WGxaLU9iTFQxSkxJQUpOTk52ZVJMa0JiY0M2c2txT2JjaVl6akNfcVZTWURTTEVTdXYwMEttQ3NKY09Vc3Z1TUtpb2t3M0g1N2N3RHJkZkM3d1cxc2NYQjAzSmlFaHJIY2lOT29JandScHJKU3VBN1hBWmZMSEVDNS1hdGhwcE1XaXdJNmZleVJ2U01uOWtacTd3dzNPWG91dmtLaGtLaFMzVDBLU09iUnVOMnhJUDRWZUpCWHduc3JSSE04bkE?oc=5",
-   "published": "2026-12-09T14:15:12+00:00",
-   "title": "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVF0dEN1NklVbU1PNTQySFdtM29UQ196WGxaLU9iTFQxSkxJQUpOTk52ZVJMa0JiY0M2c2txT2JjaVl6akNfcVZTWURTTEVTdXYwMEttQ3NKY09Vc3Z1TUtpb2t3M0g1N2N3RHJkZkM3d1cxc2NYQjAzSmlFaHJIY2lOT29JandScHJKU3VBN1hBWmZMSEVDNS1hdGhwcE1XaXdJNmZleVJ2U01uOWtacTd3dzNPWG91dmtLaGtLaFMzVDBLU09iUnVOMnhJUDRWZUpCWHduc3JSSE04bkE?oc=5",
-  "names": [],
-  "one_line": "An NFL game recap uses the word Titanic in a headline pun for a football victory.",
-  "recent": [
-   {
-    "published": "2026-12-09T14:15:12+00:00",
-    "source": "WKRC",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WKRC"
-  ],
-  "title": "Titan-ic victory: Burrow leads wild Bengals comeback, scores winning TD in overtime",
-  "topic": "NFL football game recap",
-  "us": true
  },
  "bengaluru-bus-pedestrian-accident": {
   "alerted": null,
@@ -7761,24 +7760,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T21:24:43+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-16T19:27:13+00:00",
   "headlines": [
    "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
    "U.S. Coast Guard crew from Traverse City rescues man",
-   "US Coast Guard comes to rescue of grounded ship in Massachusetts"
+   "US Coast Guard comes to rescue of grounded ship in Massachusetts",
+   "U.S. Coast Guard come to rescue of grounded ship in Massachusetts"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T21:24:43+00:00",
+  "last_seen": "2026-12-16T22:03:12+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEQ4RnBlaERkQ3F1aWgzRVE2QTkyVk5FVDVWd1dPNnItQnJjcWxubDZ2OVdHUXJoeW0xVm9PdmgzNHVadkItVjc0eFFPWHdkWDVqRGRlREh5QzFVLTZ1OGlkc2NWU3ZuR2ZOM2pkYlUydmVTRWlVeHpaX2YxWFhjdTFZNU53bzFraUktQzZIMEpqM3BiQ3VDNDJxcw?oc=5",
    "published": "2026-12-16T18:03:06+00:00",
    "title": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVA2bmFINUN4bUdacEIteEVpTzdaY1o2ZTJ5SFppU2g2UVZuNmxRR0ZOc25hMHBjM2FKc0RVeVZsOGF0NUFrU3dHMTNJTndydWhHTEVLQ0pkcDNfUnh5SjljVHM2cjJFdmloOC1UTWNXZVlKek05eF9WOXM4dlZDZXNmR0g5SXB2SVp3SXlNbjBhdlhwdmJtTzUxVG9oVlk3VjVvLUhLX19Lalhlb2lwQmRJaW9RWGRZel9Z?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnZkWm9oXzh0Q0dKSzlIdkFBSkNBXzI4WFhMN1NGOER6b2libzlMMWFVc2hJOFA3VldkY1ppT3JiV09nWThocEF1cENhNGZjV08tYzhGa0Z4V2FHeVlUUkFuLUxsdU9nb0djWjZ1dTM2b1dBcVRRVVZJaHo1ZXBWa1p0azg3TDNQSXRWVWlZN1MtMm5lSEhadW0xTnFzQQ?oc=5",
   "names": [],
-  "one_line": "The US Coast Guard came to the rescue of a grounded ship in Massachusetts.",
+  "one_line": "The U.S. Coast Guard comes to the rescue of a grounded ship off the coast of Massachusetts.",
   "recent": [
    {
     "published": "2026-12-16T18:03:06+00:00",
@@ -7794,15 +7794,20 @@
     "published": "2026-12-16T16:44:48+00:00",
     "source": "WLNE-TV (ABC6)",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T17:21:05+00:00",
+    "source": "WLNE-TV (ABC6)",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "Yahoo",
    "USA Today",
    "WLNE-TV (ABC6)"
   ],
-  "title": "US Coast Guard comes to rescue of grounded ship in Massachusetts",
+  "title": "U.S. Coast Guard come to rescue of grounded ship in Massachusetts",
   "topic": "Coast Guard rescues grounded boat",
   "us": true
  },
@@ -7810,21 +7815,21 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-16T19:27:13+00:00",
+  "brk_at": "2026-12-16T22:03:12+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 33,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard Airlifts Queen Elizabeth Crew Member Near Puerto Rico",
    "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
    "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico",
    "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
-   "Coast Guard evacuates passenger suffering suspected heart attack"
+   "Coast Guard evacuates passenger suffering suspected heart attack",
+   "Passenger Airlifted From Cruise Ship After Medical Emergency"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-16T19:27:13+00:00",
+  "last_seen": "2026-12-16T22:03:12+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0ZMZ3VYSkNZMEtxS0pYSlNFMGUxdUlMMzF1U1RpOEJEcTMtVWd5WGxlVU50NmdWTzRFM2IyRWtVQWxPMVB2Wl9fZXVXOXJvREk0bWNtYWpXSnBFQThPMmJ0ZXhsdmZfY05vbzJoZ1F0SzhmYV9pRjR5Q3FlTE9LZkdrVG84RDFvRHkzWGgzY3FpbTNZUmNvdmNOTkx5Z2s?oc=5",
    "published": "2026-12-16T19:10:21+00:00",
@@ -7840,6 +7845,11 @@
    {
     "published": "2026-12-16T19:10:21+00:00",
     "source": "Daily Tribune",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T17:22:37+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -9664,40 +9674,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T19:07:30+00:00",
+  "brk_at": "2026-12-16T22:03:12+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-16T10:24:43+00:00",
   "headlines": [
    "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
-   "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire"
+   "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
+   "Cruise ship fire breaks out in generator room during Japan sailing"
   ],
-  "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "hot": "cruise-ship-generator-fire-christmas-cancelled",
+  "last_seen": "2026-12-16T22:03:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
-   "published": "2026-12-16T16:56:44+00:00",
-   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire"
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTnhGQ1NXVllTdmpaa3JxNWs3VnFwclYzQ20zTHFOb0FVTThwb1JlaWszRFY3a25NbUxBLVdNRUIwdUVlVGFUWGNLalJIWGJER2RRRjB5NnNWVjNmdlhZcHhYbG5oeHpBVjlGS1lqVjRNZWs5R0FIbEdsc1hGX1liSHh1Xy1rLXloRnhzV3BzLWNIWGNKbGdMd0pwTERSdENHN0lnQjhuMGdVdFI2cWpnQVNXQzh4QjBacGlWSl9sOURKWk05bG1tVmlUWG9LaDE4ZmpzblVhWVNWUDN2WTVxd3FjTEtCRzdoc2hUMGhPU1RfbzFRNnc?oc=5",
+   "published": "2026-12-16T21:43:16+00:00",
+   "title": "Cruise ship fire breaks out in generator room during Japan sailing"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
   "names": [],
   "one_line": "A luxury cruise ship lost power and drifted at sea after an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-16T09:32:01+00:00",
-    "source": "Cruise Mummy",
+    "published": "2026-12-16T16:56:44+00:00",
+    "source": "People.com",
     "trade": false
    },
    {
-    "published": "2026-12-16T16:56:44+00:00",
-    "source": "People.com",
+    "published": "2026-12-16T21:43:16+00:00",
+    "source": "Central Oregon Daily",
     "trade": false
    }
   ],
   "score": 85,
   "sources": [
    "Cruise Mummy",
-   "People.com"
+   "People.com",
+   "Central Oregon Daily"
   ],
   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
   "topic": "Cruise ship generator fire",
@@ -19436,6 +19448,39 @@
   "topic": "Kootenai River Inn fireworks mishap",
   "us": true
  },
+ "kosher-certified-holiday-treats": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jdU91MUM2XzhacWctTnkwQnVtRjVOc1liSm5HX2owaUR4eTB3ZXprUjlkb1YwMGp0WXVLV1pFOUNsUW0tdDgzR0tyMGIxcWllWnpZaWxuYlNTLV9RSHJyQ1FOalo?oc=5",
+   "published": "2026-12-16T15:34:01+00:00",
+   "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jdU91MUM2XzhacWctTnkwQnVtRjVOc1liSm5HX2owaUR4eTB3ZXprUjlkb1YwMGp0WXVLV1pFOUNsUW0tdDgzR0tyMGIxcWllWnpZaWxuYlNTLV9RSHJyQ1FOalo?oc=5",
+  "names": [],
+  "one_line": "Candy canes and eggnog receive kosher certification as consumers follow Jewish dietary rules.",
+  "recent": [
+   {
+    "published": "2026-12-16T15:34:01+00:00",
+    "source": "The Mercury",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules",
+  "topic": "Kosher certified holiday treats",
+  "us": true
+ },
  "kr-carbon-capture-verification-hmm-mongla": {
   "alerted": null,
   "big_sent": false,
@@ -19758,6 +19803,39 @@
   "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident",
   "topic": "Gas tanker fire in Lagos",
   "us": false
+ },
+ "laguardia-air-traffic-controllers-fired": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Two LaGuardia air traffic controllers fired after leaving early before deadly crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2ZCZXcyU1NiODVBcmZTdzJyOXpULXNxUnBWR0x1Qkw3dXMtTTNFeVNON04wYXIzek40UUo1WnY5a0ZreVMtQktySnNSUzZ4Mk82RWJOTE4xMk9odzcwdzR6S25DZURxT2VMY0VNX20yUDViOVFSMkp1c3phbnVFSjc4LTBLM1pjYTVzRkxCQnBMcklPNWVyaG1wT05vNzV6a3pMcklSc0MtQVR0VEpjMi1GLWMxdWF5X3c?oc=5",
+   "published": "2026-12-16T17:38:41+00:00",
+   "title": "Two LaGuardia air traffic controllers fired after leaving early before deadly crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2ZCZXcyU1NiODVBcmZTdzJyOXpULXNxUnBWR0x1Qkw3dXMtTTNFeVNON04wYXIzek40UUo1WnY5a0ZreVMtQktySnNSUzZ4Mk82RWJOTE4xMk9odzcwdzR6S25DZURxT2VMY0VNX20yUDViOVFSMkp1c3phbnVFSjc4LTBLM1pjYTVzRkxCQnBMcklPNWVyaG1wT05vNzV6a3pMcklSc0MtQVR0VEpjMi1GLWMxdWF5X3c?oc=5",
+  "names": [],
+  "one_line": "Two LaGuardia air traffic controllers are fired after leaving early before a deadly crash.",
+  "recent": [
+   {
+    "published": "2026-12-16T17:38:41+00:00",
+    "source": "WCTI",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "WCTI"
+  ],
+  "title": "Two LaGuardia air traffic controllers fired after leaving early before deadly crash",
+  "topic": "LaGuardia air traffic controllers fired",
+  "us": true
  },
  "laguardia-airport-crash-investigation": {
   "alerted": null,
@@ -22395,42 +22473,6 @@
   "topic": "Marvel Avengers movie casting",
   "us": true
  },
- "maryland-route-97-school-bus-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T21:47:52+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-09T21:47:52+00:00",
-  "headlines": [
-   "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T21:47:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2RoNXhZb0RiTDEwc0c4Zm02LXF4Z3ZvTE5RcDBIc1lVd0wyNnY0anRaRWlqLTdTOXRBc00tWjNTZVNWQkhHNm5tMl8wN2RrS3ZqbHhVc2dvNVJQYTZQOWg1MTMwbGxaQ2otQkN4Ymp0RFNJbk1RcnBtODZMblUxSm04X3NGcWp6UGZOaUJsY05nTmYxMnVtc3pGS3dlTVVOZHNsNQ?oc=5",
-   "published": "2026-12-09T21:36:44+00:00",
-   "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2RoNXhZb0RiTDEwc0c4Zm02LXF4Z3ZvTE5RcDBIc1lVd0wyNnY0anRaRWlqLTdTOXRBc00tWjNTZVNWQkhHNm5tMl8wN2RrS3ZqbHhVc2dvNVJQYTZQOWg1MTMwbGxaQ2otQkN4Ymp0RFNJbk1RcnBtODZMblUxSm04X3NGcWp6UGZOaUJsY05nTmYxMnVtc3pGS3dlTVVOZHNsNQ?oc=5",
-  "names": [],
-  "one_line": "A school bus was involved in a multi-vehicle crash on Maryland Route 97.",
-  "recent": [
-   {
-    "published": "2026-12-09T21:36:44+00:00",
-    "source": "WBAL News Radio",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WBAL News Radio"
-  ],
-  "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County",
-  "topic": "School bus highway crash",
-  "us": true
- },
  "master-boat-builders-suderman-young-tug": {
   "alerted": null,
   "big_sent": false,
@@ -25013,6 +25055,42 @@
   "topic": "Ferry runs aground in Leyte",
   "us": false
  },
+ "mystic-delivers-star-explorer-windstar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Mystic Delivers Star Explorer to Windstar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/mystic-delivers-star-explorer-to-windstar/",
+   "published": "2026-12-16T21:53:32+00:00",
+   "title": "Mystic Delivers Star Explorer to Windstar"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/mystic-delivers-star-explorer-to-windstar/",
+  "names": [
+   "Star Explorer",
+   "World Explorer"
+  ],
+  "one_line": "Mystic Cruises delivers the newly refurbished Star Explorer to Windstar Cruises.",
+  "recent": [
+   {
+    "published": "2026-12-16T21:53:32+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Mystic Delivers Star Explorer to Windstar",
+  "topic": "Star Explorer delivered to Windstar",
+  "us": true
+ },
  "n2-crash-international-tourists": {
   "alerted": null,
   "big_sent": false,
@@ -26994,6 +27072,39 @@
   "topic": "Nuclear power startup founder",
   "us": true
  },
+ "nurse-killed-in-crash-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMW1qQ1pybFY2UE4yLUc4OC1pNHhYSzdvdktIUV9wYWhfMzBRYW1WcHJaR2dCblBQcHVqMmRrUk1mUl9mVHRuM1lKRVJ3ekpOc1gyUFpXSW8xM1NKM0FDR3Y0RF84THVybDNlRW1lZDZaUVJKdjYyb2IybWhmY2ltM1VwWm1MVGQ3VjRCZDd3MjdRTEI5UWRSa2RWLURYeGtsWExVYlhCNVI3QktESWN2M2dQNUVKakZxOGxPSllrM1F5NXN0Wnc?oc=5",
+   "published": "2026-12-16T19:57:29+00:00",
+   "title": "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMW1qQ1pybFY2UE4yLUc4OC1pNHhYSzdvdktIUV9wYWhfMzBRYW1WcHJaR2dCblBQcHVqMmRrUk1mUl9mVHRuM1lKRVJ3ekpOc1gyUFpXSW8xM1NKM0FDR3Y0RF84THVybDNlRW1lZDZaUVJKdjYyb2IybWhmY2ltM1VwWm1MVGQ3VjRCZDd3MjdRTEI5UWRSa2RWLURYeGtsWExVYlhCNVI3QktESWN2M2dQNUVKakZxOGxPSllrM1F5NXN0Wnc?oc=5",
+  "names": [],
+  "one_line": "An investigation clarifies details regarding a crash involving an off-duty police officer and a nurse.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:57:29+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says",
+  "topic": "Nurse killed in crash",
+  "us": false
+ },
  "nyc-ferry-staten-island-collision": {
   "alerted": "2026-12-10T00:13:15+00:00",
   "big_sent": false,
@@ -27734,6 +27845,41 @@
   "title": "Odisha: Two killed, over 20 in Anugola road accident",
   "topic": "Odisha road accident",
   "us": false
+ },
+ "ohio-state-trooper-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Ohio Driver Crashes Into State Trooper's Patrol Car In Frightening Dashcam Footage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaC16RHNwdXV0LUxzTVk5N2Y1d3JOLWV1T1lUTjJ6QU9BTUZwY010Z1puclNDUWZFTDNrR0VZakRtQ1ZkTzZTa3NBQ1hrX0NoUFF6TUFUbGttX21pZ1l5WGpDU1pyR0NucmhBYWl0dmUwY3BZUUJmckEtSVJKbDJoMzYxOVVkbWFoV1Z2LVVBWUwxR1VTem9hMG1xWlJyVjhCbEswU3QweGg0SW92UWRwWUZNUXlKOEs0dXQ5TEQ0b1BFUkgwNkE?oc=5",
+   "published": "2026-12-16T18:26:07+00:00",
+   "title": "Ohio Driver Crashes Into State Trooper's Patrol Car In Frightening Dashcam Footage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaC16RHNwdXV0LUxzTVk5N2Y1d3JOLWV1T1lUTjJ6QU9BTUZwY010Z1puclNDUWZFTDNrR0VZakRtQ1ZkTzZTa3NBQ1hrX0NoUFF6TUFUbGttX21pZ1l5WGpDU1pyR0NucmhBYWl0dmUwY3BZUUJmckEtSVJKbDJoMzYxOVVkbWFoV1Z2LVVBWUwxR1VTem9hMG1xWlJyVjhCbEswU3QweGg0SW92UWRwWUZNUXlKOEs0dXQ5TEQ0b1BFUkgwNkE?oc=5",
+  "names": [],
+  "one_line": "An Ohio driver crashes into a state trooper's patrol car, captured on dashcam footage.",
+  "recent": [
+   {
+    "published": "2026-12-16T18:26:07+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Ohio Driver Crashes Into State Trooper's Patrol Car In Frightening Dashcam Footage",
+  "topic": "Ohio police car crash",
+  "us": true
  },
  "oiled-birds-monterey-bodega-bay": {
   "alerted": null,
@@ -29361,6 +29507,39 @@
   "topic": "Pembroke house fire fatality",
   "us": true
  },
+ "pennsylvania-measles-outbreak-deaths": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUjZzQXNWdUJNNTdjNkNmcGQ2b0FHSG1hMExxdmlVTzN5TnhfNWppeXZ4SU1sSWcydmI5V0NwZFd4cUJ1NEVuZDI4RjNoek5iWFNseExtTVJnTkJxUmxGYU1XMUQyWVZ5ODFfRWdPWUJUc25MWE40eUo4UlNLSXlxT01qTHB0aTFLdEVGaXliVXBFNG1ibVdrd1pkX0llQ1Rfa3NXOGJIV0h2elprMEtwenFZOWJFNmJ0YndoRUMtZVhFbTl4Sm9J?oc=5",
+   "published": "2026-12-16T20:56:21+00:00",
+   "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUjZzQXNWdUJNNTdjNkNmcGQ2b0FHSG1hMExxdmlVTzN5TnhfNWppeXZ4SU1sSWcydmI5V0NwZFd4cUJ1NEVuZDI4RjNoek5iWFNseExtTVJnTkJxUmxGYU1XMUQyWVZ5ODFfRWdPWUJUc25MWE40eUo4UlNLSXlxT01qTHB0aTFLdEVGaXliVXBFNG1ibVdrd1pkX0llQ1Rfa3NXOGJIV0h2elprMEtwenFZOWJFNmJ0YndoRUMtZVhFbTl4Sm9J?oc=5",
+  "names": [],
+  "one_line": "Pennsylvania's measles-related death toll rises to 11 as the outbreak continues to spread.",
+  "recent": [
+   {
+    "published": "2026-12-16T20:56:21+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads",
+  "topic": "Pennsylvania measles outbreak",
+  "us": true
+ },
  "personal-essay-grandmother": {
   "alerted": null,
   "big_sent": false,
@@ -30065,6 +30244,41 @@
   "title": "1 dead, 2 injured after car crashes into horse trailer in Polk County: PCSO",
   "topic": "Polk County car crash",
   "us": true
+ },
+ "ponza-hydrofoil-crashes-into-rocks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2JuMEdWMlpuX3hlUW4ta3RsRmJqeDd4RF95Tno0WmVQbXU3amY4aHd4ejVMMGxIbk5sRHctT1hyRzdkMVoySDRuaTN3SWw5cVE2UmYxSVBmYnB3Z0xGOWU4eHRsNkNpLUNQRjJoamhCTDd6Y1lDSEtaYVlEUlR3d2NMM0k2V3l5QnIxT0w1LTU1UzYyZ3l1M1VGV3lZaWsyaGNGNDJHT0luREtCVTQ3MDA4eDVZSzJNeDRJOXRRZENDc0XSAcsBQVVfeXFMTlhyd1doWWtyMlBwLU14WTNucVVsYU5sYXNEaWxBSjdMektQOERxRklTQTVza3MwMXlmaHlIUEpBd2h6SWwtZzJIVWUzZ1ljb1M4RHpINEVkVVpybk5wejVtcGtCeEswTjBiZlB3YTEwdzdnQnlqcWVDYzZjd2hQdEdVbVZIZ3BqRXA0a0lYU2lxNGpQTFpoSzFteWVYV3R3LU5UaDZEMkU5Tnc2aXBUQmZRYWJ1WXBTZWgxa0RXVUI1cmVtZWJmeUdIZEE?oc=5",
+   "published": "2026-12-16T20:50:46+00:00",
+   "title": "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2JuMEdWMlpuX3hlUW4ta3RsRmJqeDd4RF95Tno0WmVQbXU3amY4aHd4ejVMMGxIbk5sRHctT1hyRzdkMVoySDRuaTN3SWw5cVE2UmYxSVBmYnB3Z0xGOWU4eHRsNkNpLUNQRjJoamhCTDd6Y1lDSEtaYVlEUlR3d2NMM0k2V3l5QnIxT0w1LTU1UzYyZ3l1M1VGV3lZaWsyaGNGNDJHT0luREtCVTQ3MDA4eDVZSzJNeDRJOXRRZENDc0XSAcsBQVVfeXFMTlhyd1doWWtyMlBwLU14WTNucVVsYU5sYXNEaWxBSjdMektQOERxRklTQTVza3MwMXlmaHlIUEpBd2h6SWwtZzJIVWUzZ1ljb1M4RHpINEVkVVpybk5wejVtcGtCeEswTjBiZlB3YTEwdzdnQnlqcWVDYzZjd2hQdEdVbVZIZ3BqRXA0a0lYU2lxNGpQTFpoSzFteWVYV3R3LU5UaDZEMkU5Tnc2aXBUQmZRYWJ1WXBTZWgxa0RXVUI1cmVtZWJmeUdIZEE?oc=5",
+  "names": [],
+  "one_line": "A hydrofoil crashes into rocks off Ponza, leaving four injured and one in serious condition.",
+  "recent": [
+   {
+    "published": "2026-12-16T20:50:46+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "L'Unione Sarda"
+  ],
+  "title": "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition.",
+  "topic": "Hydrofoil crashes into rocks",
+  "us": false
  },
  "port-argentia-dry-dock": {
   "alerted": null,
@@ -41230,6 +41444,39 @@
   "title": "In case of accident, preserve evidence",
   "topic": "Marine accident evidence preservation",
   "us": true
+ },
+ "workboat-news-roundup-december": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T22:03:12+00:00",
+  "headlines": [
+   "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T22:03:12+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/work-boat-world/workboat-news-roundup-december-17-chinese-rocket-recovery-ship-french-electric-mooring-launch-and-more",
+   "published": "2026-12-16T21:49:56+00:00",
+   "title": "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more"
+  },
+  "link": "https://www.bairdmaritime.com/work-boat-world/workboat-news-roundup-december-17-chinese-rocket-recovery-ship-french-electric-mooring-launch-and-more",
+  "names": [],
+  "one_line": "A workboat industry roundup highlights a Chinese rocket recovery ship and a French electric mooring launch.",
+  "recent": [
+   {
+    "published": "2026-12-16T21:49:56+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more",
+  "topic": "Workboat news roundup",
+  "us": false
  },
  "world-chess-championship-2026": {
   "alerted": null,

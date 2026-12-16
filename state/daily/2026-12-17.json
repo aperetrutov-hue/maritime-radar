@@ -1,0 +1,104 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Revolutionary Guard Reports Fires on Four Oil Tankers in Strait of Hormuz, Announces New Phase of Waterway Management"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacks and maritime incidents reported in the Gulf, linked to regional conflicts.",
+   "title": "Five tanker attacks and maritime incidents reported across the Gulf in a single day"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "ohio-state-trooper-car-crash",
+   "title": "Ohio Driver Crashes Into State Trooper's Patrol Car In Frightening Dashcam Footage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laguardia-air-traffic-controllers-fired",
+   "title": "Two LaGuardia air traffic controllers fired after leaving early before deadly crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "kosher-certified-holiday-treats",
+   "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nurse-killed-in-crash-investigation",
+   "title": "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Passenger Airlifted From Cruise Ship After Medical Emergency",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "arkansas-court-official-bar-exam-tampering",
+   "title": "Former Arkansas court official pleads not guilty to tampering with bar exams",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mystic-delivers-star-explorer-windstar",
+   "title": "Mystic Delivers Star Explorer to Windstar",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Cruise ship fire breaks out in generator room during Japan sailing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pennsylvania-measles-outbreak-deaths",
+   "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-massachusetts-boat-rescue",
+   "title": "U.S. Coast Guard come to rescue of grounded ship in Massachusetts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "workboat-news-roundup-december",
+   "title": "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
