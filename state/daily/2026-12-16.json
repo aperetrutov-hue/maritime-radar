@@ -1,5 +1,5 @@
 {
- "ai_calls": 319,
+ "ai_calls": 320,
  "alerts": [],
  "blocked": [
   {
@@ -968,6 +968,34 @@
    "score": 30,
    "story": "port-of-la-hazardous-substance-response",
    "title": "Container removed from ship following hazardous gas release at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "alexandria-electric-bus-pharmacy-crash",
+   "title": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jappina-mogaru-tanker-car-crash",
+   "title": "Mangaluru: Car Crushed in Tanker Collision on National Highway at Jeppinamogaru",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "jacky-liang-subway-killing-trial",
+   "title": "Lawyer for 15-year-old girl charged in Jacky Liang subway killing blames chef for his own murder",
    "us": true
   }
  ],
