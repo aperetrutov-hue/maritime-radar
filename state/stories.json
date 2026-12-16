@@ -520,6 +520,39 @@
   "topic": "Airbus training centre Belfast",
   "us": false
  },
+ "airbus-zephyr-boree-wind-roro": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/airbus-selects-zephyr-boree-to-build-next-wind-powered-roro",
+   "published": "2026-12-16T00:12:47+00:00",
+   "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo"
+  },
+  "link": "https://maritime-executive.com/article/airbus-selects-zephyr-boree-to-build-next-wind-powered-roro",
+  "names": [],
+  "one_line": "Airbus selected Zéphyr & Borée to construct a new wind-assisted RoRo cargo vessel.",
+  "recent": [
+   {
+    "published": "2026-12-16T00:12:47+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo",
+  "topic": "Airbus wind-powered RoRo contract",
+  "us": false
+ },
  "akhtopol-beach-cleanup-volunteers": {
   "alerted": null,
   "big_sent": false,
@@ -867,6 +900,39 @@
   "title": "American Pioneer Completes First Year of Service",
   "topic": "American Cruise Lines coastal vessel milestone",
   "us": true
+ },
+ "ancient-world-wonder-divers-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "Divers recover sunken remains of an Ancient World Wonder"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2hkT1VlYWItUTBWMkNIUmVZVDJWRmVseFVXWjNyUG5GYmlIam1ZS1FrSVNhVVJLdGtDRExmakZDNjVFMzdESmtIaThQWl81cFo5UXhMUVFoeUNCVjNyN0ZraUpXTjVHNWlmcnp2N1lBdm9Yem1iMnYybU1XRk1McW1VMA?oc=5",
+   "published": "2026-12-16T00:15:56+00:00",
+   "title": "Divers recover sunken remains of an Ancient World Wonder"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2hkT1VlYWItUTBWMkNIUmVZVDJWRmVseFVXWjNyUG5GYmlIam1ZS1FrSVNhVVJLdGtDRExmakZDNjVFMzdESmtIaThQWl81cFo5UXhMUVFoeUNCVjNyN0ZraUpXTjVHNWlmcnp2N1lBdm9Yem1iMnYybU1XRk1McW1VMA?oc=5",
+  "names": [],
+  "one_line": "Divers recovered and explored the sunken remains of an ancient world wonder underwater.",
+  "recent": [
+   {
+    "published": "2026-12-16T00:15:56+00:00",
+    "source": "geekspin",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "geekspin"
+  ],
+  "title": "Divers recover sunken remains of an Ancient World Wonder",
+  "topic": "Divers explore sunken ancient world wonder",
+  "us": false
  },
  "andrew-tate-charges": {
   "alerted": null,
@@ -5236,14 +5302,15 @@
    "Carnival Luminosa Returns to Brisbane After Refresh for Fifth Summer Season",
    "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock",
    "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
-   "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season"
+   "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season",
+   "Carnival Luminosa Returns to Brisbane After Singapore Refurbishment for Fifth Season"
   ],
   "hot": "carnival-luminosa-loses-power-darwin",
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "last_seen": "2026-12-16T00:44:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0tnRGV2WExzb1o5S09fbXhJcExiZzFyWEZ2dWxGR3NEVUluSGgxMnB2ZTdjZmZHMU1aRFRLendaOXFVNWcwZUMySDhJTzlpdTg2NVZkcDBhaG5TYnBNOFBCZm0wUEFzQzhuM1hLQmVsTE92NzRQRFc0R3JjSzJGOUJfWmQ5ZmtjYlpSaEFLendxVFU1azAxNFBEOENNLW5qMG82Rjd4UEdqdkU3UXRVbENB?oc=5",
-   "published": "2026-12-15T14:37:45+00:00",
-   "title": "Refreshed Carnival Luminosa Returns to Brisbane for Fifth Summer Season"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVRlOWNtc1pKemFSQ2VOU3pjT1Jyc1hYLXhrT0FsS0MxNjZzbjhVOFZycVRYaEY1cVAybHdZR3V6ZFBPNUtka0JFaUhxNHl4VGE0WE9hYVJIa01iZmRmZHc5YnAwb0pnWVZ3eWZDT0ViZ1F2QXBoZzlTZ2pHSzVZenZ2LXc0bTBrUEhQVTZGMmJ3aVQ2UTdiS1VhSVpjcXNUSmliWGtUWnNlZWMwTE1VR1BjOVpWMEI1eE1wVEFicXRzMnJxbV9IaUQ2dw?oc=5",
+   "published": "2026-12-15T19:15:25+00:00",
+   "title": "Carnival Luminosa Returns to Brisbane After Singapore Refurbishment for Fifth Season"
   },
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaDZfdFgtQWpDbUx4Y3IzNnJhb09PNHBXdkliZnF0YzJZa2tLdXhKRXRBNlpNdlRUWExHVDZHM2FodC1NVDY1aHBHanJubGRQaFcxQUt6V08wc21mblNVZzVSckppSDYzT3ZVdg?oc=5",
   "names": [
@@ -5252,13 +5319,13 @@
   "one_line": "The Carnival Luminosa has kicked off its fifth Brisbane summer cruise season following a refresh.",
   "recent": [
    {
-    "published": "2026-12-15T03:43:26+00:00",
-    "source": "Cruise Addicts",
+    "published": "2026-12-15T14:37:45+00:00",
+    "source": "www.carnival-news.com",
     "trade": false
    },
    {
-    "published": "2026-12-15T14:37:45+00:00",
-    "source": "www.carnival-news.com",
+    "published": "2026-12-15T19:15:25+00:00",
+    "source": "Data Portuaria",
     "trade": false
    }
   ],
@@ -5267,7 +5334,8 @@
    "Cruise Industry News",
    "Cruise Hive",
    "Cruise Addicts",
-   "www.carnival-news.com"
+   "www.carnival-news.com",
+   "Data Portuaria"
   ],
   "title": "Refreshed Carnival Luminosa Begins Fifth Brisbane Summer Cruise Season",
   "topic": "Carnival Luminosa Brisbane return",
@@ -10115,47 +10183,6 @@
   "topic": "DHL peak shipping season",
   "us": true
  },
- "dht-acquires-vlcc-newbuildings": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-08T18:11:32+00:00",
-  "headlines": [
-   "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
-   "DHT Bets Big on Supertankers With 10 VLCC Newbuilds"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T00:28:48+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
-   "published": "2026-12-08T23:02:28+00:00",
-   "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/dht-hengli-vlcc-share-deal",
-  "names": [],
-  "one_line": "Tanker owner DHT acquired 10 VLCC newbuildings from an Eastern Pacific unit.",
-  "recent": [
-   {
-    "published": "2026-12-08T17:43:32+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-08T23:02:28+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime",
-   "gCaptain"
-  ],
-  "title": "DHT acquires 10 VLCC newbuildings from Eastern Pacific unit",
-  "topic": "DHT acquires VLCC newbuildings",
-  "us": true
- },
  "dingmans-bridge-viral-video": {
   "alerted": null,
   "big_sent": false,
@@ -10527,42 +10554,6 @@
   "title": "Dong Fang Offshore's New SOV Starts Sea Trials Ahead of January Delivery",
   "topic": "Dong Fang Offshore SOV sea trials",
   "us": false
- },
- "doral-landscaping-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T00:28:48+00:00",
-  "brk_score": 0,
-  "eff": -58,
-  "first_seen": "2026-12-09T00:28:48+00:00",
-  "headlines": [
-   "Man arrested after hitting woman with landscaping truck in Doral, police say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T00:28:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMm8wVHJzQ19hX1RYektIUGRqTUZNeWNFdTRlSFBPVDNUeklMUnoxcWdRam9YWWlJX190N0lyWVk0dkZiUlNOSG5WTGpmMUxBeWo5Mi1Vb1pSUWgyZEdvTmRxZ1RQaEtWSjFZMVZhcFJMcU05MGFCVDFJdjM1WWdlUlluWWtlZll1UEtoWEZXTDNpeV8wZElNQm1aTDRYS3gwQVpoVjZkeWZacTBhM0JJNWlGdEtJc2NMa183VmpJbXJaWXpR0gHMAUFVX3lxTE5EWThuWE1RR2ZoZG0ySHVpSm93Q0E5NS11cXN4MkJRaWlaMlZ2bTdrdkxUOU5xc1l0UmQ3dktYYnVQSjlLaV9BaVdfdS1YMFBGTjV3WFhqVUpoczZicFhRazhBOTNFYVBHMjlydWhyVmRGNFZvZUpsLUk5amVhOFBRcUYwa0tHUWtlZlJHVEp4ZDZuM1NLUXA5cnhjaEI5V3ZvRlNhWlNMeERKZWR4SUo3d2pqOFRxa0tCeFc2QXBxSUhHREVfaWc5RUJjeg?oc=5",
-   "published": "2026-12-08T23:32:46+00:00",
-   "title": "Man arrested after hitting woman with landscaping truck in Doral, police say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMm8wVHJzQ19hX1RYektIUGRqTUZNeWNFdTRlSFBPVDNUeklMUnoxcWdRam9YWWlJX190N0lyWVk0dkZiUlNOSG5WTGpmMUxBeWo5Mi1Vb1pSUWgyZEdvTmRxZ1RQaEtWSjFZMVZhcFJMcU05MGFCVDFJdjM1WWdlUlluWWtlZll1UEtoWEZXTDNpeV8wZElNQm1aTDRYS3gwQVpoVjZkeWZacTBhM0JJNWlGdEtJc2NMa183VmpJbXJaWXpR0gHMAUFVX3lxTE5EWThuWE1RR2ZoZG0ySHVpSm93Q0E5NS11cXN4MkJRaWlaMlZ2bTdrdkxUOU5xc1l0UmQ3dktYYnVQSjlLaV9BaVdfdS1YMFBGTjV3WFhqVUpoczZicFhRazhBOTNFYVBHMjlydWhyVmRGNFZvZUpsLUk5amVhOFBRcUYwa0tHUWtlZlJHVEp4ZDZuM1NLUXA5cnhjaEI5V3ZvRlNhWlNMeERKZWR4SUo3d2pqOFRxa0tCeFc2QXBxSUhHREVfaWc5RUJjeg?oc=5",
-  "names": [],
-  "one_line": "A man was arrested after hitting a woman with a landscaping truck in Doral.",
-  "recent": [
-   {
-    "published": "2026-12-08T23:32:46+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NBC 6 South Florida"
-  ],
-  "title": "Man arrested after hitting woman with landscaping truck in Doral, police say",
-  "topic": "Landscaping truck pedestrian strike",
-  "us": true
  },
  "drunk-driver-fatal-wreck-conviction": {
   "alerted": null,
@@ -12706,6 +12697,39 @@
   "topic": "Fort Lauderdale scuba reefs",
   "us": true
  },
+ "fort-wayne-snowstorm-crashes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "First snow brings 27 crashes in Fort Wayne; officials urge drivers to slow down"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmhUMkdXVm1YaDVtaUxUZTZubEYyaDBaMmR3dVZ4ZWFCaDFGYk4zc0ZEaXhYUkxpdG5iaTMwYm43N003WGVqYkFfbWNpU3plY3d3V25EVUNKZ1pNLVpBSTl4c3RDMERjYXNEeW1xUmt1MjZxUDhMck5EVk1DQ2c4U1U5MFlzMTFKV05JTmRwOTJIZ3FTcEVOQnJYZ3ZNNEt1Vnc3dDU1UzRaWVNiNkFKMkN4Q0hSRlZwVGo5Zjhvand6N2xDZGd4Z0hxaW9yZDY3QTJNVWpkdw?oc=5",
+   "published": "2026-12-15T23:13:27+00:00",
+   "title": "First snow brings 27 crashes in Fort Wayne; officials urge drivers to slow down"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmhUMkdXVm1YaDVtaUxUZTZubEYyaDBaMmR3dVZ4ZWFCaDFGYk4zc0ZEaXhYUkxpdG5iaTMwYm43N003WGVqYkFfbWNpU3plY3d3V25EVUNKZ1pNLVpBSTl4c3RDMERjYXNEeW1xUmt1MjZxUDhMck5EVk1DQ2c4U1U5MFlzMTFKV05JTmRwOTJIZ3FTcEVOQnJYZ3ZNNEt1Vnc3dDU1UzRaWVNiNkFKMkN4Q0hSRlZwVGo5Zjhvand6N2xDZGd4Z0hxaW9yZDY3QTJNVWpkdw?oc=5",
+  "names": [],
+  "one_line": "The first winter snowstorm caused 27 vehicle crashes across Fort Wayne.",
+  "recent": [
+   {
+    "published": "2026-12-15T23:13:27+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "First snow brings 27 crashes in Fort Wayne; officials urge drivers to slow down",
+  "topic": "Fort Wayne first snow traffic accidents",
+  "us": true
+ },
  "fountain-city-tug-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -13870,40 +13894,6 @@
   ],
   "title": "Artefacts from 2000-year-old Godawaya shipwreck on special exhibition",
   "topic": "Godawaya shipwreck artefacts exhibition",
-  "us": false
- },
- "gold-coast-unit-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-09T00:38:28+00:00",
-  "headlines": [
-   "Gold Coast Streets Locked Down After Unit Fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T00:38:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IYXhudVJzVW9wbFc1Y1NiODR0WDN0UFJaSzFJS3FsQzJDcWdfYXNkZGx3MUhMWlF6ZzdRT0lfcnR1aEN1b3lXdllmOFdOYThPQzNEQTN4SUZNVXQ1TEFEbEltbVREMEIxa05OMW9nSldkLWRGbjFr?oc=5",
-   "published": "2026-12-09T00:31:58+00:00",
-   "title": "Gold Coast Streets Locked Down After Unit Fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IYXhudVJzVW9wbFc1Y1NiODR0WDN0UFJaSzFJS3FsQzJDcWdfYXNkZGx3MUhMWlF6ZzdRT0lfcnR1aEN1b3lXdllmOFdOYThPQzNEQTN4SUZNVXQ1TEFEbEltbVREMEIxa05OMW9nSldkLWRGbjFr?oc=5",
-  "names": [],
-  "one_line": "A unit fire on the Gold Coast led to street lockdowns.",
-  "recent": [
-   {
-    "published": "2026-12-09T00:31:58+00:00",
-    "source": "Oz Arab Media",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Oz Arab Media"
-  ],
-  "title": "Gold Coast Streets Locked Down After Unit Fire",
-  "topic": "Gold Coast unit fire",
   "us": false
  },
  "golden-gate-bridge-vessel-capsizes": {
@@ -15922,6 +15912,33 @@
   ],
   "title": "Details shed light on what led to fatal crash that closed I-15 for hours",
   "topic": "I-15 fatal highway crash",
+  "us": true
+ },
+ "i-64-bridge-crash-indiana-illinois": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "Crash closes I-64 bridge for hours at near Ind./Ill. state line"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVwVUxUdm11QTdnMXFORXRRNVdiTkxubmdpLVhsTjZhVko4dzJyc05WMlRKM0p6aEl1TG4xN0ktanFUbzRXTkpTX0JBQ2VoTUpfS2xQdGtvalZsN25RODdtUHBRVFhZcy13U3dtNFVjakZyVHVIYktnbl9GaGJFcWlTb0xLT1FaZ3BmRTJkTGZJRUlQaWtuMlBGRFJscTZ6a09CUWpoeWlNUTRvcTk5ZVRENEM2aE9r?oc=5",
+   "published": "2026-12-15T11:05:00+00:00",
+   "title": "Crash closes I-64 bridge for hours at near Ind./Ill. state line"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVwVUxUdm11QTdnMXFORXRRNVdiTkxubmdpLVhsTjZhVko4dzJyc05WMlRKM0p6aEl1TG4xN0ktanFUbzRXTkpTX0JBQ2VoTUpfS2xQdGtvalZsN25RODdtUHBRVFhZcy13U3dtNFVjakZyVHVIYktnbl9GaGJFcWlTb0xLT1FaZ3BmRTJkTGZJRUlQaWtuMlBGRFJscTZ6a09CUWpoeWlNUTRvcTk5ZVRENEM2aE9r?oc=5",
+  "names": [],
+  "one_line": "A vehicle crash closed an I-64 bridge for hours near the Indiana-Illinois state line.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Crash closes I-64 bridge for hours at near Ind./Ill. state line",
+  "topic": "I-64 bridge crash near state line",
   "us": true
  },
  "i20-waskom-crash": {
@@ -18488,28 +18505,30 @@
   "breaking": false,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says"
+   "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
+   "DOT Fires Six Workers After Fatal LaGuardia Airport Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T23:17:00+00:00",
+  "last_seen": "2026-12-16T00:44:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
-   "published": "2026-12-15T12:01:38+00:00",
-   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1URnBwVU1QUUFlMlFSM3hrTmVoS3dIZ3ZLS2xXU2dXdGRtYzBQQWJXT0pqeXJuZkEzT0tsY2tFS1ZmOTBmMWw5VjR2MEtjTVhXS0p5SUh1cmFmejdSREFjQ3JPdzQ?oc=5",
+   "published": "2026-12-16T00:34:16+00:00",
+   "title": "DOT Fires Six Workers After Fatal LaGuardia Airport Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
   "names": [],
   "one_line": "The NTSB reported that a runway safety system failed to alert during a deadly LaGuardia Airport crash.",
   "recent": [
    {
-    "published": "2026-12-15T12:01:38+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-16T00:34:16+00:00",
+    "source": "bsinews.id",
     "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "bsinews.id"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -26672,34 +26691,6 @@
   "topic": "Orcas sighted off Wales",
   "us": false
  },
- "oregon-zoo-entrance-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-09T00:38:28+00:00",
-  "headlines": [
-   "Fire breaks out at Oregon Zoo entrance during ZooLights"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T00:38:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEY0Q1ZiTVpSWnRMQWdKXzdVUy1HQ2RXTkxaQ25mRmhSakJid1h6bXhDeWtKajBRM3VLSFQyQWdObGQ5amM4Qi1OaUJiSktubVNmSHg3dUdqVklEQjh1cnQ5WlBlMXV2cFVKZHY3bWVSMy1xVnlsWUotVWp0a0EzVW9GeTlVN1l5LV9tdE5DY29jQ1NvS3hHR3pUcnB3QnpfZF9DM0xkZWZOUQ?oc=5",
-   "published": "2026-12-08T07:28:55+00:00",
-   "title": "Fire breaks out at Oregon Zoo entrance during ZooLights"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEY0Q1ZiTVpSWnRMQWdKXzdVUy1HQ2RXTkxaQ25mRmhSakJid1h6bXhDeWtKajBRM3VLSFQyQWdObGQ5amM4Qi1OaUJiSktubVNmSHg3dUdqVklEQjh1cnQ5WlBlMXV2cFVKZHY3bWVSMy1xVnlsWUotVWp0a0EzVW9GeTlVN1l5LV9tdE5DY29jQ1NvS3hHR3pUcnB3QnpfZF9DM0xkZWZOUQ?oc=5",
-  "names": [],
-  "one_line": "A fire broke out at the Oregon Zoo entrance during the ZooLights event.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Fire breaks out at Oregon Zoo entrance during ZooLights",
-  "topic": "Oregon Zoo entrance fire",
-  "us": true
- },
  "orsted-long-island-wind": {
   "alerted": null,
   "big_sent": false,
@@ -27949,6 +27940,39 @@
   "title": "For My Grandmother, the Sun Was Always Shining",
   "topic": "Personal essay about a grandmother",
   "us": false
+ },
+ "peter-iredale-wreck-warrenton": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "The Wreck of the Peter Iredale in Warrenton"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3N2MF9wWnd1RWFVaXJVZDM0N2ZORnN6SGFPZExEb1FIQmdjNkQ3U1RLZnV3enlMRnV0RWJVaENsekdDMlJQamhsbldjSXN6dThIWnJxRmJlVHYyeTcyS19hNmlpdjNXUGpGZXQtdm5VZUJVZzUwNGhDUE5zeDhaLU1QT0M5TzhUS19N?oc=5",
+   "published": "2026-12-15T20:22:00+00:00",
+   "title": "The Wreck of the Peter Iredale in Warrenton"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3N2MF9wWnd1RWFVaXJVZDM0N2ZORnN6SGFPZExEb1FIQmdjNkQ3U1RLZnV3enlMRnV0RWJVaENsekdDMlJQamhsbldjSXN6dThIWnJxRmJlVHYyeTcyS19hNmlpdjNXUGpGZXQtdm5VZUJVZzUwNGhDUE5zeDhaLU1QT0M5TzhUS19N?oc=5",
+  "names": [],
+  "one_line": "A look at the historical remains of the shipwreck Peter Iredale located in Warrenton, Oregon.",
+  "recent": [
+   {
+    "published": "2026-12-15T20:22:00+00:00",
+    "source": "Atlas Obscura",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Atlas Obscura"
+  ],
+  "title": "The Wreck of the Peter Iredale in Warrenton",
+  "topic": "Historical wreck of the Peter Iredale",
+  "us": true
  },
  "petrobras-p80-fpso-arrival": {
   "alerted": null,
@@ -33976,42 +34000,6 @@
   "topic": "St. Louis snow forecast",
   "us": true
  },
- "st-marys-mike-lynch-honor": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-09T00:28:48+00:00",
-  "headlines": [
-   "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement"
-  ],
-  "hot": "bayesian-superyacht",
-  "last_seen": "2026-12-09T00:28:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXcwTTlXNHo1aFlUMFE2VG5zd19nQ3M1Z1d0eTZvNlBpbTk2U01aNk9QZFYxbjBERV91dl9odzJQQWIwczg4R3FHa2JBVS1MdmRZQ1g3aWtxM3kwdDVVS193VGcwUXhqRC1rckllSHBPU3BMc3RVT0tJeW4wdExQOGExV0tIUy0wMEo1cmwwdm1vcldwcHU3cVE5d2hzdHdMRmdmVEd5MVU0aFJhVGJSLXVLSmnSAc8BQVVfeXFMTWVwTkx4c0c4TmNCdkVmVzh4OHUtSDV1TGd0MmdNcV9pc3RuRXpRYVpORkFkdjU5TDNqNzlVZWFuSFJ0b1hTaEZmbE9qVEV3WEczLVZ2enVmOFI2YU1iVnMxR29HOHhBQVVheDRKU0t4Nm02SlNubkFiazktRGhLVms1WWwtQXlpUkl5Tkl1aWFjR2Vpb1FuSTNlNXcyNS1IXzJoT1ZubVFxYlF1Z2NIQ0hTS0dxVnVwM0w1YnpneDFZV1hlZ092ZTg0WTY3RnFB?oc=5",
-   "published": "2026-12-08T16:12:37+00:00",
-   "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXcwTTlXNHo1aFlUMFE2VG5zd19nQ3M1Z1d0eTZvNlBpbTk2U01aNk9QZFYxbjBERV91dl9odzJQQWIwczg4R3FHa2JBVS1MdmRZQ1g3aWtxM3kwdDVVS193VGcwUXhqRC1rckllSHBPU3BMc3RVT0tJeW4wdExQOGExV0tIUy0wMEo1cmwwdm1vcldwcHU3cVE5d2hzdHdMRmdmVEd5MVU0aFJhVGJSLXVLSmnSAc8BQVVfeXFMTWVwTkx4c0c4TmNCdkVmVzh4OHUtSDV1TGd0MmdNcV9pc3RuRXpRYVpORkFkdjU5TDNqNzlVZWFuSFJ0b1hTaEZmbE9qVEV3WEczLVZ2enVmOFI2YU1iVnMxR29HOHhBQVVheDRKU0t4Nm02SlNubkFiazktRGhLVms1WWwtQXlpUkl5Tkl1aWFjR2Vpb1FuSTNlNXcyNS1IXzJoT1ZubVFxYlF1Z2NIQ0hTS0dxVnVwM0w1YnpneDFZV1hlZ092ZTg0WTY3RnFB?oc=5",
-  "names": [
-   "Mike Lynch"
-  ],
-  "one_line": "St. Mary's is honoring sports anchor Mike Lynch for lifetime achievement.",
-  "recent": [
-   {
-    "published": "2026-12-08T16:12:37+00:00",
-    "source": "Patch",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Patch"
-  ],
-  "title": "St. Mary's To Honor Swampscott Sports Anchor Mike Lynch For Lifetime Achievement",
-  "topic": "Lifetime achievement award for sports anchor",
-  "us": true
- },
  "st-scholastica-hannan-soccer": {
   "alerted": null,
   "big_sent": false,
@@ -37905,42 +37893,6 @@
   "topic": "First responders recognized",
   "us": true
  },
- "us-191-rollover-dui": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T00:28:48+00:00",
-  "brk_score": 0,
-  "eff": -58,
-  "first_seen": "2026-12-09T00:28:48+00:00",
-  "headlines": [
-   "Driver identified in US 191 rollover, booked on DUI charge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T00:28:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWlNiSFNvSDJiRFhUUUdIbmtaVU1LXzdmWHQ3dElxTGxOZjhCNTFaZllnaWdzdm5SUDZJZ0ZqWlNyM0NCT1U3elhfVllfdzZ3T1lTdEFaaEtGZGE5RjJyZVpSSzNzM1gwRXRNQy1vM3h6MmpIMDNQRnBQWWFtcFBvazdrcjdXLTJzYzVrYU1wU2NES2p3VHJtalJtMG5EWjB4ekNVSUgtUEVZR2huWk02M1JHUmNVeFJnTEtRTHltTldLMnhZNEVNU3lPOFdKVk1rQllGbw?oc=5",
-   "published": "2026-12-08T18:27:00+00:00",
-   "title": "Driver identified in US 191 rollover, booked on DUI charge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWlNiSFNvSDJiRFhUUUdIbmtaVU1LXzdmWHQ3dElxTGxOZjhCNTFaZllnaWdzdm5SUDZJZ0ZqWlNyM0NCT1U3elhfVllfdzZ3T1lTdEFaaEtGZGE5RjJyZVpSSzNzM1gwRXRNQy1vM3h6MmpIMDNQRnBQWWFtcFBvazdrcjdXLTJzYzVrYU1wU2NES2p3VHJtalJtMG5EWjB4ekNVSUgtUEVZR2huWk02M1JHUmNVeFJnTEtRTHltTldLMnhZNEVNU3lPOFdKVk1rQllGbw?oc=5",
-  "names": [],
-  "one_line": "A driver was identified and booked on DUI charges following a vehicle rollover on US 191.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:27:00+00:00",
-    "source": "Eastern Arizona Courier",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Eastern Arizona Courier"
-  ],
-  "title": "Driver identified in US 191 rollover, booked on DUI charge",
-  "topic": "US 191 vehicle rollover",
-  "us": true
- },
  "us-cruise-port-security-congestion": {
   "alerted": null,
   "big_sent": false,
@@ -39952,6 +39904,39 @@
   ],
   "title": "Vehicle-pedestrian collision in Wilmington under police investigation",
   "topic": "Wilmington vehicle-pedestrian collision",
+  "us": true
+ },
+ "wilson-county-highway-109-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T00:44:15+00:00",
+  "headlines": [
+   "Highway 109 reopens in Wilson County after crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T00:44:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanNLX2E2bjVvNW8zSkVXdnRWbktqdDdJSC0zUUJzcHRFSmhqZGVQekVpY01zS080RENFbldheWltQVFzSUVDaWdoNWFGaGJDTXNvckxZbWxCblZtNGdFYk5EbHZfaHhXQllQTDlfa2FTSnE4S25kb3F4WUlKOV9YNXozcWdGM25tOWNpLXljOE44UVVPeXc0UGMxeDJTX1dLZVN2alNVV0thdEhk?oc=5",
+   "published": "2026-12-15T21:50:57+00:00",
+   "title": "Highway 109 reopens in Wilson County after crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanNLX2E2bjVvNW8zSkVXdnRWbktqdDdJSC0zUUJzcHRFSmhqZGVQekVpY01zS080RENFbldheWltQVFzSUVDaWdoNWFGaGJDTXNvckxZbWxCblZtNGdFYk5EbHZfaHhXQllQTDlfa2FTSnE4S25kb3F4WUlKOV9YNXozcWdGM25tOWNpLXljOE44UVVPeXc0UGMxeDJTX1dLZVN2alNVV0thdEhk?oc=5",
+  "names": [],
+  "one_line": "Highway 109 in Wilson County reopened following a vehicle crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T21:50:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Highway 109 reopens in Wilson County after crash",
+  "topic": "Highway 109 crash in Wilson County",
   "us": true
  },
  "wind-surf-drydock-refurbishment": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 71,
  "alerts": [],
  "blocked": [
   {
@@ -222,6 +222,62 @@
    "story": "alabama-builder-coast-guard-boat",
    "title": "Alabama builder delivers law enforcement boat to US Coast Guard",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "wilson-county-highway-109-crash",
+   "title": "Highway 109 reopens in Wilson County after crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Carnival Luminosa Returns to Brisbane After Singapore Refurbishment for Fifth Season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "i-64-bridge-crash-indiana-illinois",
+   "title": "Crash closes I-64 bridge for hours at near Ind./Ill. state line",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "fort-wayne-snowstorm-crashes",
+   "title": "First snow brings 27 crashes in Fort Wayne; officials urge drivers to slow down",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "airbus-zephyr-boree-wind-roro",
+   "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "DOT Fires Six Workers After Fatal LaGuardia Airport Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "peter-iredale-wreck-warrenton",
+   "title": "The Wreck of the Peter Iredale in Warrenton",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ancient-world-wonder-divers-discovery",
+   "title": "Divers recover sunken remains of an Ancient World Wonder",
+   "us": false
   }
  ],
  "morning_sent": false,

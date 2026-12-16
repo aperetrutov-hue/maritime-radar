@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 02:14 Vilnius
+# News board — Wed 16 Dec 02:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFAtcXVhVUlUa2VfTlpjaVU2S1dHeFNrbWRxeXp3Y0NUbE5LLUtmeEZ5ODFLZmVNTWJXOHF2R0FSZjBHWXoydWdWeFk3bzdUTzllTi1UaWZ1SDNSVFkwcVBObTRkTVBoVjBkVmU0N00wSG5XZw?oc=5)
 - **40** 🇺🇸 📹 **2026 major auction sales review** — A review highlights the most expensive works of art and cars sold at major auctions during 2026.
   - Angle: The Most Expensive Works and Cars Sold at Auction in 2026 · Show: auction artwork and cars
-  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbndELUdLM1U3Z2dzZlpReXFKc3lTUW9WMWZzX2xlMGZTdXJ5QXlqWUZSaFcwVlpxMzB1ZW5tTjVPN2JYenZtQ1FPOGdrTlFRWi1OaXNSempleW5jTS1OaTY1ZFpFVmtSTExDWTJQWjUzdGJieHpSRzFjTVlXTUxXNGRFUlF6d09ucHFoNHhpckJGMEtxWHBkX1VFSjJVNnh2NzlDd0tJWkVPQQ?oc=5)
+  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbndELUdLM1U3Z2dzZlpReXFKc3lTUW9WMWZzX2xlMGZTdXJ5QXlqWUZSaFcwVlpxMzB1ZW5tTjVPN2JYenZtQ1FPOGdrTlFRWi1OaXNSempleW5jTS1OaTY1ZFpFVmtSTExDWTJQWjUzdGJieHpSRzFjTVlXTUxXNGRFUlF6d09ucHFoNHhpckJGMEtxWHBkX1VFSjJVNnh2NzlDd0tJWkVPQQ?oc=5)
