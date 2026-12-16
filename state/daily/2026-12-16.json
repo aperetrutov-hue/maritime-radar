@@ -1,5 +1,5 @@
 {
- "ai_calls": 216,
+ "ai_calls": 228,
  "alerts": [],
  "blocked": [
   {
@@ -463,9 +463,81 @@
    "story": "europe-cocaine-tsunami-seizures",
    "title": "Three charged after 400kg cocaine seizure off Queensland, Australia",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 78,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "flytahoe-electric-ferry-lake-tahoe",
+   "title": "FlyTahoe signs lease term sheet for first electric ferry on Lake Tahoe",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "jfk-plane-collision",
+   "title": "2 LaGuardia air traffic controllers fired for leaving shifts early before deadly plane collision in March, DOT says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "philippine-coast-guard-medevac-leyte",
+   "title": "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "uk-murder-freezer-conviction",
+   "title": "Convicted fraudster found guilty of murdering friend and storing her body in freezer",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bellingham-alabama-hill-homicide",
+   "title": "Bellingham police provide more details in Alabama Hill homicide investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uruguayan-drug-smuggling-explosion-sentencing",
+   "title": "Uruguayan National Sentenced to 20 Years in Prison After Causing Explosion During Drug Smuggling Venture",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-caribbean-migrant-boat-seizure",
+   "title": "WATCH: A makeshift boat packed with 66 migrants is intercepted by the U.S. Coast Guard in the Caribbean, with aerial footage capturing the vessel as crews move in to assist those onboard. ⠀ The Coast Guard says the vessel was stop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mitsui-ocean-sakura-debut-award",
+   "title": "Mitsui Ocean Sakura debut cruise wins top industry award",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "jfk-plane-collision",
+   "title": "Six air traffic controllers fired after deadly LaGuardia collision",
+   "us": true
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "flatbush-brooklyn-building-collapse"
+ ],
  "yt_searches": 0
 }

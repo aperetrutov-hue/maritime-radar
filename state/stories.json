@@ -2406,6 +2406,39 @@
   "topic": "Belfast shopfront car crash",
   "us": false
  },
+ "bellingham-alabama-hill-homicide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "Bellingham police provide more details in Alabama Hill homicide investigation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOME5mNTBTa0llRlZkR1hIYXhwUTdVSnExbVNLRmNBeHdnQlNDSkNFbllKWldINVJMcUMzWF9ORms5SlBLVGF0OWdfRVZaZjhFY2xoQkU4eVBVeHhlZGJwTWRCZ09pSkdVZEhkUDlpMENiTUNELUJUVUg5U0Njdm8tSnB0US1JcFd3TGlIVTg1eXNVMlVFNHpqSHY2TW1WaDJmekxxWDM0YUF2Q2VWTjRscE5MWGxCaVIxNHEwX0p6d2NtVWlDR1NKRV9MdUQ5MWRw0gHkAUFVX3lxTE1rS2ZpVDFfQldKbE1Pa28zSjJRb05SOE1iZGp4bVVnNWFGbUQwUmhnaER6VHRnT3NJdUV6cDNpUDc3QnFXRERCN0ZObnotZWRlLTd4M3FfUXg1QU84R08tWXcyRW1rY3ZJS0hUbUFtZlk3UGFCeWlPMFZHeGJBT0xBMHlmWDFSdVFKZXdaZ0huNV9RVmk4N1FGVzU3ejBtR0VDdTFuMnNSc0RkdkUxcHdXbXVNazUxNmdUcFVuQVVyRDZfdG9LZzdEUDBsYUx3UFZmRTRpTWdFNXlEOW5DZ1I0NFU0Ng?oc=5",
+   "published": "2026-12-16T02:46:00+00:00",
+   "title": "Bellingham police provide more details in Alabama Hill homicide investigation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOME5mNTBTa0llRlZkR1hIYXhwUTdVSnExbVNLRmNBeHdnQlNDSkNFbllKWldINVJMcUMzWF9ORms5SlBLVGF0OWdfRVZaZjhFY2xoQkU4eVBVeHhlZGJwTWRCZ09pSkdVZEhkUDlpMENiTUNELUJUVUg5U0Njdm8tSnB0US1JcFd3TGlIVTg1eXNVMlVFNHpqSHY2TW1WaDJmekxxWDM0YUF2Q2VWTjRscE5MWGxCaVIxNHEwX0p6d2NtVWlDR1NKRV9MdUQ5MWRw0gHkAUFVX3lxTE1rS2ZpVDFfQldKbE1Pa28zSjJRb05SOE1iZGp4bVVnNWFGbUQwUmhnaER6VHRnT3NJdUV6cDNpUDc3QnFXRERCN0ZObnotZWRlLTd4M3FfUXg1QU84R08tWXcyRW1rY3ZJS0hUbUFtZlk3UGFCeWlPMFZHeGJBT0xBMHlmWDFSdVFKZXdaZ0huNV9RVmk4N1FGVzU3ejBtR0VDdTFuMnNSc0RkdkUxcHdXbXVNazUxNmdUcFVuQVVyRDZfdG9LZzdEUDBsYUx3UFZmRTRpTWdFNXlEOW5DZ1I0NFU0Ng?oc=5",
+  "names": [],
+  "one_line": "Bellingham police provided additional details regarding an ongoing homicide investigation in the Alabama Hill neighborhood.",
+  "recent": [
+   {
+    "published": "2026-12-16T02:46:00+00:00",
+    "source": "KIRO 7 News Seattle",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "KIRO 7 News Seattle"
+  ],
+  "title": "Bellingham police provide more details in Alabama Hill homicide investigation",
+  "topic": "Bellingham homicide investigation",
+  "us": true
+ },
  "belt-parkway-crash-brooklyn": {
   "alerted": null,
   "big_sent": false,
@@ -7300,6 +7333,33 @@
   "title": "Coal-laden cargo vessel sinks in Pasur channel near Mongla port",
   "topic": "Coal cargo vessel sinks Mongla",
   "us": false
+ },
+ "coast-guard-caribbean-migrant-boat-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "WATCH: A makeshift boat packed with 66 migrants is intercepted by the U.S. Coast Guard in the Caribbean, with aerial footage capturing the vessel as crews move in to assist those onboard. ⠀ The Coast Guard says the vessel was stop"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQT1ltbjU1Z01ablNXU2FhenhnazlaV2thalBBNF9NT1Z6VjJTM2xZdlQzZ1g2TXFuQzhJdWIxN3I3a3NWV055c18tT0ZscDJTRFBEdXU0aXdwcVQ0ZVdlWHhOU0MtYm1RZFlzYjk0YUp2c29BXzhfOHkxWVFkMXdjUkxONHd1VVFibGthcUcxUWhQVHk1WEd5RDl4TzR2ZGN1anNVbEM1WUg0em5mU1RVYTBvQkpFNjBZUTEzY0FNbHJPVmQ2TmtJY0tQYS1IRWV6WTJnMlJ5SHFyUHVMZ2R6VTFmVzZyRHR1N3lfd2hULWdkdkJGdm5IaktwV1pYSkp2alJUMUZ5a3FHRTZGUEhIdTAzaXd5T3NMaGxNUkowalhvOTVIY0VMSk9oMV8yZjhSb0kyY2tFZHZFN2NaYl9ycl9SZnVZYmEzLTU0eTFoNlFYbjEzWXdRMjgtaFo4ZVF6VVlDRW10NHNDaUV5RW0yZ3V1c0ZvZFFDOXlROG8wTFpxVnRWdUR0MXh1V09LeF9DcHZxek1rMmpJcGp0?oc=5",
+   "published": "2026-12-15T13:59:31+00:00",
+   "title": "WATCH: A makeshift boat packed with 66 migrants is intercepted by the U.S. Coast Guard in the Caribbean, with aerial footage capturing the vessel as crews move in to assist those onboard. ⠀ The Coast Guard says the vessel was stop"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQT1ltbjU1Z01ablNXU2FhenhnazlaV2thalBBNF9NT1Z6VjJTM2xZdlQzZ1g2TXFuQzhJdWIxN3I3a3NWV055c18tT0ZscDJTRFBEdXU0aXdwcVQ0ZVdlWHhOU0MtYm1RZFlzYjk0YUp2c29BXzhfOHkxWVFkMXdjUkxONHd1VVFibGthcUcxUWhQVHk1WEd5RDl4TzR2ZGN1anNVbEM1WUg0em5mU1RVYTBvQkpFNjBZUTEzY0FNbHJPVmQ2TmtJY0tQYS1IRWV6WTJnMlJ5SHFyUHVMZ2R6VTFmVzZyRHR1N3lfd2hULWdkdkJGdm5IaktwV1pYSkp2alJUMUZ5a3FHRTZGUEhIdTAzaXd5T3NMaGxNUkowalhvOTVIY0VMSk9oMV8yZjhSb0kyY2tFZHZFN2NaYl9ycl9SZnVZYmEzLTU0eTFoNlFYbjEzWXdRMjgtaFo4ZVF6VVlDRW10NHNDaUV5RW0yZ3V1c0ZvZFFDOXlROG8wTFpxVnRWdUR0MXh1V09LeF9DcHZxek1rMmpJcGp0?oc=5",
+  "names": [],
+  "one_line": "The U.S. Coast Guard intercepted a makeshift boat packed with 66 migrants in the Caribbean, capturing the operation on video.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "WATCH: A makeshift boat packed with 66 migrants is intercepted by the U.S. Coast Guard in the Caribbean, with aerial footage capturing the vessel as crews move in to assist those onboard. ⠀ The Coast Guard says the vessel was stop",
+  "topic": "Coast Guard migrant boat interdiction",
+  "us": true
  },
  "coast-guard-cocaine-seizure-19000": {
   "alerted": "2026-12-11T17:54:13+00:00",
@@ -12412,6 +12472,39 @@
   "topic": "Florida storm system weather",
   "us": true
  },
+ "flytahoe-electric-ferry-lake-tahoe": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "FlyTahoe signs lease term sheet for first electric ferry on Lake Tahoe"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW9HYTBvbzVWUm83OWhVVF80MEswcFFMelpSQU5CRENSQWdfbjFUbkYtRFdfZTIyeF94a0RjdzczNXlJR2JJaXhPdHVwVkRFNGZZMUhYbFRqYkh1cmpGaGJSNjVOV2w0R3pFcnV1YnFPN1EyQ0g1RlpUMjVnT2dzeVBkRlFGcUhKSHlnaGZWUlVFV1k4MGpETGpJRzAxc1BVV0tF?oc=5",
+   "published": "2026-12-15T21:23:39+00:00",
+   "title": "FlyTahoe signs lease term sheet for first electric ferry on Lake Tahoe"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW9HYTBvbzVWUm83OWhVVF80MEswcFFMelpSQU5CRENSQWdfbjFUbkYtRFdfZTIyeF94a0RjdzczNXlJR2JJaXhPdHVwVkRFNGZZMUhYbFRqYkh1cmpGaGJSNjVOV2w0R3pFcnV1YnFPN1EyQ0g1RlpUMjVnT2dzeVBkRlFGcUhKSHlnaGZWUlVFV1k4MGpETGpJRzAxc1BVV0tF?oc=5",
+  "names": [],
+  "one_line": "FlyTahoe signed a lease term sheet to introduce the first electric ferry on Lake Tahoe.",
+  "recent": [
+   {
+    "published": "2026-12-15T21:23:39+00:00",
+    "source": "KRXI2",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "KRXI2"
+  ],
+  "title": "FlyTahoe signs lease term sheet for first electric ferry on Lake Tahoe",
+  "topic": "Lake Tahoe electric ferry",
+  "us": true
+ },
  "fogo-island-power-outage-storm": {
   "alerted": null,
   "big_sent": false,
@@ -17234,15 +17327,15 @@
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries",
-   "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe",
    "Injuries Reported After Two Planes Collide at JFK Airport",
    "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
    "Breaking News: Two LaGuardia air traffic controllers were fired for leaving their posts early before a deadly plane collision in March. Read more: https://nyti.ms/4jUizDV",
-   "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots"
+   "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
+   "2 LaGuardia air traffic controllers fired for leaving shifts early before deadly plane collision in March, DOT says",
+   "Six air traffic controllers fired after deadly LaGuardia collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T03:08:46+00:00",
+  "last_seen": "2026-12-16T04:20:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1N3ZTJMVmdYaENxLVZTUEhUNzhkYk1BM05HTFFQN0JjYzExT2xWcHNJTHBZdnRUekFsRDh5eHBCcnlSYnB3VUtMMVc1MkQzVU96djl0Z2RsUUY5RmpIa083bThtbmJnTnRUR2Z4QnpNa2o3MTZ1Vmc3UVRPRFJmbHJRUkF3bUk?oc=5",
    "published": "2026-12-16T03:00:00+00:00",
@@ -17252,16 +17345,6 @@
   "names": [],
   "one_line": "Two planes collide on the JFK Airport tarmac, resulting in three injuries.",
   "recent": [
-   {
-    "published": "2026-12-15T15:17:54+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T15:25:26+00:00",
-    "source": "Hollywood Unlocked",
-    "trade": false
-   },
    {
     "published": "2026-12-15T23:34:18+00:00",
     "source": "www.foreignpolicyjournal.com",
@@ -17281,6 +17364,16 @@
     "published": "2026-12-16T03:00:00+00:00",
     "source": "CBC",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T02:48:45+00:00",
+    "source": "Newsday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-15T22:40:51+00:00",
+    "source": "PIX11",
+    "trade": false
    }
   ],
   "score": 65,
@@ -17293,7 +17386,9 @@
    "Travel Pulse",
    "CityNews Vancouver",
    "Facebook",
-   "CBC"
+   "CBC",
+   "Newsday",
+   "PIX11"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -22238,20 +22333,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "Tanker Owner Seeks $24.5 Million Liability Cap Over American Heritage Capsizing",
    "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "New Orleans EMS honored for heroism after tanker crash",
    "New Orleans EMS honors first responders to November tanker-riverboat crash",
    "Ship-barge crash closes Mississippi at New Orleans",
-   "NTSB investigators focus on electrical component in tanker-river cruise vessel accident"
+   "NTSB investigators focus on electrical component in tanker-river cruise vessel accident",
+   "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-15T23:17:00+00:00",
+  "last_seen": "2026-12-16T04:20:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkRObHl1ckdsSDZQenlwZ1Z2MzBablZ6XzFEaFByZEhYWFI4aDJaMHVERTR0bV9qUmgzelpIV2d5YXAzNkhsSWFkM24wbm45N1pFd0hyQnR5Vk1aOEV1TlF4dlR5S0JlRWtvLUNSMUtsejVJU3RaazIxaDhPRU1OSDNQQVV2NWVtUWx0WmN4WVk0YTlBUnN1Uk50a2FrUzRocnoyTTZFSGN0M2lBT25HelJYMmlHNlBxM3lvQjZ0UUlWRjNQZ21vaUZQZHZQaUpqMVE?oc=5",
-   "published": "2026-12-15T21:54:10+00:00",
-   "title": "NTSB investigators focus on electrical component in tanker-river cruise vessel accident"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE5XOUVONURLVDlJaS1YYktZbmFLRm5LXzZwY0x4TGVWV2ZJaUVGWS0xZ0ZMSUFwanJUWWVWQzhJcHhBdHZFZmFCQ3JtVmJfVGlRNmluR2g4UEdtN0FBMWpPWGVYRXNqT3R2YjFjTjVBa1RqcTdkaU9mTFQ0YzR0MzJHb3pXbUFZLVVYNVFMdW1GN3lzNDJJSzRoSEdHc3Uw?oc=5",
+   "published": "2026-12-16T03:29:00+00:00",
+   "title": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -22265,11 +22360,15 @@
     "published": "2026-12-15T21:54:10+00:00",
     "source": "www.rivieramm.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T03:29:00+00:00",
+    "source": "NBC News",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "WXLV",
    "The Log Newspaper",
    "KRCR",
    "AFP.com",
@@ -22308,7 +22407,8 @@
    "cbs19.tv",
    "gadget.qoo10.co.id",
    "JournalStar.com",
-   "www.rivieramm.com"
+   "www.rivieramm.com",
+   "NBC News"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -22325,6 +22425,39 @@
     "views": 1504375
    }
   ]
+ },
+ "mitsui-ocean-sakura-debut-award": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "Mitsui Ocean Sakura debut cruise wins top industry award"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tUk4yb19vN3FJZy1YanJhSVl1X2c3MmRyS2RwZDZNekJ2RTBFdm0xQ0c5bVdFejNCbGExSzB2YXJLRVRoejR3d252VFAxLWM5aVh2X3I4ZE1Yci13TFdr?oc=5",
+   "published": "2026-12-16T03:04:28+00:00",
+   "title": "Mitsui Ocean Sakura debut cruise wins top industry award"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tUk4yb19vN3FJZy1YanJhSVl1X2c3MmRyS2RwZDZNekJ2RTBFdm0xQ0c5bVdFejNCbGExSzB2YXJLRVRoejR3d252VFAxLWM5aVh2X3I4ZE1Yci13TFdr?oc=5",
+  "names": [],
+  "one_line": "The debut cruise of the Mitsui Ocean Sakura won a top industry award.",
+  "recent": [
+   {
+    "published": "2026-12-16T03:04:28+00:00",
+    "source": "トラベルボイス",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "トラベルボイス"
+  ],
+  "title": "Mitsui Ocean Sakura debut cruise wins top industry award",
+  "topic": "Mitsui Ocean Sakura debut award",
+  "us": false
  },
  "moby-drea-asbestos-removal": {
   "alerted": null,
@@ -26565,40 +26698,6 @@
   "topic": "Orca conservation dogs",
   "us": true
  },
- "orcas-island-lighted-boat-parade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-09T03:13:31+00:00",
-  "headlines": [
-   "December 13: Lighted Boat Parade – Orcas Island"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T03:13:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BMDBya0NUdGN4a1JjeWhJS1Q5Y0dCX0xEcUZ5amFPam81ZkNFNUcyUjVIZ1oxVjNHckF2MndEY0JRTnFOekxNaV9FOEd3LXEzQzhQb0tVMWM0YkNrMTlLeUF1bk9WS1RvQ3NycUFPSlhNckI2QlZGMnc5bXdvZw?oc=5",
-   "published": "2026-12-09T03:01:59+00:00",
-   "title": "December 13: Lighted Boat Parade – Orcas Island"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BMDBya0NUdGN4a1JjeWhJS1Q5Y0dCX0xEcUZ5amFPam81ZkNFNUcyUjVIZ1oxVjNHckF2MndEY0JRTnFOekxNaV9FOEd3LXEzQzhQb0tVMWM0YkNrMTlLeUF1bk9WS1RvQ3NycUFPSlhNckI2QlZGMnc5bXdvZw?oc=5",
-  "names": [],
-  "one_line": "Orcas Island prepares to host its annual lighted boat parade.",
-  "recent": [
-   {
-    "published": "2026-12-09T03:01:59+00:00",
-    "source": "San Juan Islander",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "San Juan Islander"
-  ],
-  "title": "December 13: Lighted Boat Parade – Orcas Island",
-  "topic": "Lighted boat parade Orcas Island",
-  "us": true
- },
  "orcas-surround-school-of-fish": {
   "alerted": null,
   "big_sent": false,
@@ -28028,6 +28127,41 @@
   ],
   "title": "Petronas, MISC Seal 20-Year FSRU Deal for LNG Terminal",
   "topic": "Petronas and MISC FSRU deal",
+  "us": false
+ },
+ "philippine-coast-guard-medevac-leyte": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T04:20:59+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUNWdFQ2TWtobkI5LVJvTkU0aEtSejBETHl3QlUyV29uVVgtODE4ZTVPUnpOUGFMS0NpaldqM2U3dTBxSlptdFhJSTh2a1NYaWRpLTNFZGtFX1RfSjFhWVkxam9TX3oyN2tyUGJ3NHJoSHVjYzNDWExSNWpTc2tkelY1MmNrWjJRd0c1ZA?oc=5",
+   "published": "2026-12-16T03:08:00+00:00",
+   "title": "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUNWdFQ2TWtobkI5LVJvTkU0aEtSejBETHl3QlUyV29uVVgtODE4ZTVPUnpOUGFMS0NpaldqM2U3dTBxSlptdFhJSTh2a1NYaWRpLTNFZGtFX1RfSjFhWVkxam9TX3oyN2tyUGJ3NHJoSHVjYzNDWExSNWpTc2tkelY1MmNrWjJRd0c1ZA?oc=5",
+  "names": [],
+  "one_line": "The Philippine Coast Guard swiftly rescued a passenger experiencing a medical emergency aboard a Leyte-bound vessel.",
+  "recent": [
+   {
+    "published": "2026-12-16T03:08:00+00:00",
+    "source": "Daily Tribune",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Daily Tribune"
+  ],
+  "title": "Philippine Coast Guard Swiftly Rescues Passenger in Medical Emergency Aboard Leyte-Bound Vessel",
+  "topic": "Passenger medical emergency rescue",
   "us": false
  },
  "philippine-ferry-fire-death-toll": {
@@ -31203,40 +31337,6 @@
   ],
   "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica",
   "topic": "Santa Monica freeway crash",
-  "us": true
- },
- "santa-ship-sails-orcas": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-09T03:13:31+00:00",
-  "headlines": [
-   "December 12: Santa Ship sails to Orcas, Lopez and outer islands"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T03:13:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVkybVRhN1RaT0hrcXJ3bFlQVnY2SThyc184MWEyLUltc2xrTG55RndTaURDU3l3REVweTJGUG5XWlNJYTNJdnpXNEFDR1E3WjNwX0xvUlV0WXF5OUNoQS00czMzUWJiZlpOSTV2bEZFOWZxRG5xTXFMSVRCNWFuVlFzYnRwZEIxUTBQT3I5T1RvWHZ6?oc=5",
-   "published": "2026-12-09T02:56:33+00:00",
-   "title": "December 12: Santa Ship sails to Orcas, Lopez and outer islands"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVkybVRhN1RaT0hrcXJ3bFlQVnY2SThyc184MWEyLUltc2xrTG55RndTaURDU3l3REVweTJGUG5XWlNJYTNJdnpXNEFDR1E3WjNwX0xvUlV0WXF5OUNoQS00czMzUWJiZlpOSTV2bEZFOWZxRG5xTXFMSVRCNWFuVlFzYnRwZEIxUTBQT3I5T1RvWHZ6?oc=5",
-  "names": [],
-  "one_line": "The Santa Ship is scheduled to sail to Orcas and neighboring islands.",
-  "recent": [
-   {
-    "published": "2026-12-09T02:56:33+00:00",
-    "source": "San Juan Islander",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "San Juan Islander"
-  ],
-  "title": "December 12: Santa Ship sails to Orcas, Lopez and outer islands",
-  "topic": "Santa Ship island tour",
   "us": true
  },
  "sapphire-princess-tokyo-debut": {
@@ -35149,40 +35249,6 @@
   "topic": "Tanker Jin Hui released in Sweden",
   "us": false
  },
- "tanker-news-roundup-december": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-09T03:13:31+00:00",
-  "headlines": [
-   "Tanker News Roundup | December 9 – UK dual-fuel newbuild, Turkish chemical carrier launch and more"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T03:13:31+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more",
-   "published": "2026-12-09T02:41:58+00:00",
-   "title": "Tanker News Roundup | December 9 – UK dual-fuel newbuild, Turkish chemical carrier launch and more"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more",
-  "names": [],
-  "one_line": "A tanker news roundup covers newbuilds and chemical carrier launches.",
-  "recent": [
-   {
-    "published": "2026-12-09T02:41:58+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Tanker News Roundup | December 9 – UK dual-fuel newbuild, Turkish chemical carrier launch and more",
-  "topic": "Tanker news roundup",
-  "us": false
- },
  "teen-charged-fatal-crash-stv": {
   "alerted": null,
   "big_sent": false,
@@ -37141,51 +37207,6 @@
   "topic": "Lorry and car collision in Tumakuru",
   "us": false
  },
- "turkey-cargo-ship-grounded-storm": {
-  "alerted": "2026-12-08T23:30:49+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T03:22:57+00:00",
-  "brk_score": 68,
-  "checked_old": null,
-  "eff": 12,
-  "first_seen": "2026-12-08T12:32:18+00:00",
-  "headlines": [
-   "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
-   "Evacuation has begun on the ship that ran aground in Sarıyer! 1 crew member rescued",
-   "Latest situation on the grounded ship! The governorship announced: Intervention is not possible due to the storm."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T03:22:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EbGIxV1Z4LWsxdGFwYVRNc0xUd19SalpLRTBoVFFremtva21pNFEzcjRjZmQ4bVZzc2FkWUMwdTQyWWtsSlJwMjFEV1I3ZVVPOFdLdkg5TFlmLXNMNmx3clJSdWlqUldmOERiNkQyY0FzYnFvazJ1MjI3VHM2cXM?oc=5",
-   "published": "2026-12-09T03:15:53+00:00",
-   "title": "Latest situation on the grounded ship! The governorship announced: Intervention is not possible due to the storm."
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWtjQ2pNaWZCMFVzQjVZaTJuZmk5WVBhY1dlLVdTakRFU0ZmYU16Rk0wUUd3eXNLYmtJRU5nMS1MT09aQ1VOQzA0NGY4TE1STDl1WWdfekRvTDA2enQwc3dmejZjaDhUT1lydlRpUENsRWwzbWlVUkFvbWhDdU03T1RGTlJ2dC1ycUFmOGRZSUZlOTgzbHJpdW5fa2w5Zw?oc=5",
-  "names": [],
-  "one_line": "Turkey rescues 15 seafarers from a grounded cargo ship amid severe weather.",
-  "recent": [
-   {
-    "published": "2026-12-08T23:25:08+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T03:15:53+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "safety4sea",
-   "Haberler.com"
-  ],
-  "title": "Türkiye rescues 15 seafarers from grounded cargo ship amid severe weather",
-  "topic": "cargo ship grounded storm Turkey",
-  "us": false
- },
  "turkish-airlines-lax-bomb-threat": {
   "alerted": null,
   "big_sent": false,
@@ -37526,6 +37547,33 @@
   "topic": "UK Coast Historic Shipwreck",
   "us": false
  },
+ "uk-murder-freezer-conviction": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "Convicted fraudster found guilty of murdering friend and storing her body in freezer"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTzBLbG1kTFdmdFNod2JXUFk4MFFDaFZRUHJLSFBkS3hHMjZCSmpnT2RzM1RhVktWX1FZTFhGVG1QNzJSTkc4QkhIY1ZRNTdraXpJSGMwb1hiTXVMYjNQRVNTY3JEeEpIWGFrUEo5LTBPb1FXU2JjVGJBUWV2V2pHaXJZUVcwejlUMXBHQk1sZTVPUkhhMlkxR2ptazRYM1lMaWFkdUtyTFBSWXhRVHh3WnpQaTJHZ2VRQnV4Tk00VUE?oc=5",
+   "published": "2026-12-15T12:56:00+00:00",
+   "title": "Convicted fraudster found guilty of murdering friend and storing her body in freezer"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTzBLbG1kTFdmdFNod2JXUFk4MFFDaFZRUHJLSFBkS3hHMjZCSmpnT2RzM1RhVktWX1FZTFhGVG1QNzJSTkc4QkhIY1ZRNTdraXpJSGMwb1hiTXVMYjNQRVNTY3JEeEpIWGFrUEo5LTBPb1FXU2JjVGJBUWV2V2pHaXJZUVcwejlUMXBHQk1sZTVPUkhhMlkxR2ptazRYM1lMaWFkdUtyTFBSWXhRVHh3WnpQaTJHZ2VRQnV4Tk00VUE?oc=5",
+  "names": [],
+  "one_line": "A convicted fraudster was found guilty of murdering a friend and storing her body in a freezer.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "ITVX"
+  ],
+  "title": "Convicted fraudster found guilty of murdering friend and storing her body in freezer",
+  "topic": "Murder conviction and freezer body",
+  "us": false
+ },
  "uk-royal-navy-autonomous-mine-system": {
   "alerted": null,
   "big_sent": false,
@@ -37837,6 +37885,39 @@
   ],
   "title": "First responders recognized by Upper Providence",
   "topic": "First responders recognized",
+  "us": true
+ },
+ "uruguayan-drug-smuggling-explosion-sentencing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T04:20:59+00:00",
+  "headlines": [
+   "Uruguayan National Sentenced to 20 Years in Prison After Causing Explosion During Drug Smuggling Venture"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T04:20:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0JUTGU0em1yQWhZOUc2eVFvYmo3UGZCMkcyTHdFWUhnMW5WX2RGUWRWTERwSE5OTkxES2lGR1YwVnVUdDdKbVpmS041aEpKaldVR3Y1SmRXTDJyNE9RcHZ1WVAtRzRhX2ZTVHVJTlAwdllOZFVqSU0tcWhoNmpISENETzhUamZMbFZrN3JtYzlpbWpLQk5oTHhLNlBERUFWb2NHTFpoUE1QX0xBTl9sTE9tVC0?oc=5",
+   "published": "2026-12-15T21:25:29+00:00",
+   "title": "Uruguayan National Sentenced to 20 Years in Prison After Causing Explosion During Drug Smuggling Venture"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0JUTGU0em1yQWhZOUc2eVFvYmo3UGZCMkcyTHdFWUhnMW5WX2RGUWRWTERwSE5OTkxES2lGR1YwVnVUdDdKbVpmS041aEpKaldVR3Y1SmRXTDJyNE9RcHZ1WVAtRzRhX2ZTVHVJTlAwdllOZFVqSU0tcWhoNmpISENETzhUamZMbFZrN3JtYzlpbWpLQk5oTHhLNlBERUFWb2NHTFpoUE1QX0xBTl9sTE9tVC0?oc=5",
+  "names": [],
+  "one_line": "A Uruguayan national was sentenced to 20 years in prison for causing an explosion during a drug smuggling venture.",
+  "recent": [
+   {
+    "published": "2026-12-15T21:25:29+00:00",
+    "source": "DEA (.gov)",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "DEA (.gov)"
+  ],
+  "title": "Uruguayan National Sentenced to 20 Years in Prison After Causing Explosion During Drug Smuggling Venture",
+  "topic": "Smuggling vessel explosion sentencing",
   "us": true
  },
  "us-army-saronic-unmanned-vessel": {
