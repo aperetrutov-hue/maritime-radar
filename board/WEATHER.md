@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 13:51 Vilnius
+# News board — Wed 16 Dec 14:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,10 +14,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 41 h ago · YT best: FOX Weather 40K in 6.7h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxONGZwajZndmJyMzZDSmxiemRCbTMzNV9TNFZDRm84UlJyT05BanotajNNcS1QWjVsN0RnUmp1eFQwejVkMHY4TmR1a09MRXpQOEFoeDFEbUNSdG8tanZ0NU1pMHllc1hlcUxRWGNjekZ5SHVEdG1qSGlBYkg0aW1nZTJKbEx1b0lUQnV3dkxTUGRZY1VrMV9kZXdrUHAwRWdzbkEzdWlQSzNtWkcyV195REJySjlnQ0RtbzBJZW1n?oc=5)
 - **66** 🇺🇸 📹 **Maine and Massachusetts windstorm power outages** — Tens of thousands lose power across Maine and Massachusetts as strong overnight winds and heavy rain sweep through the region.
   - Angle: Thousands without power across Maine and Massachusetts after strong storm · Show: downed power lines · Next: Power restoration estimates
-  - 4 outlets · first report 24 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
+  - 4 outlets · first report 25 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNxYURDV1IzYW5DWVlhbDFlNzhoRk9jeHIzcElZVFJUb05zUElmWl9zOHFhcVo1OV9uXzZIZEdCbFBMRTlXcDhKdzQyczhnOGpvTmRibFZPRzlvcnpTemx0RFhzbWRTME01X3pPTWNWS0ZPZTdXQnM5S0xwXzZ2dk9xN1JoWmdscmtKVFRSTWl1cm9TdXdLazdpeUhuT1EzaVZ1V1lyMGk0VzBHb01IN2VLdXM2UGxZTjNVdk1wQXIyQkxjZl9UUk1YVU9nRXBPaFRQTmt4cTJ3WXlIRVJ5V2JzTlZLV1BpdmxGRTRwbThWcDJUNk0xc2NNT1o?oc=5)
 - **66** 🇺🇸 📹 **Metro Detroit winter storm snow totals** — A heavy winter storm across Michigan triggers school closures and significant snowfall totals across multiple cities.
   - Angle: Metro Detroit Winter Storm: School Closings and Snow Totals · Show: snow-covered roads · Next: Weather advisory expiration
-  - 3 outlets · first report 1 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
+  - 3 outlets · first report 2 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
+- **60** 🇺🇸 📹 **Northeast Ohio lake effect snow** — Heavy bands of lake effect snow hit Northeast Ohio, impacting road conditions around Cleveland, Akron, and Canton.
+  - Angle: TRACKING: Heavy Lake Effect Snow Bands Slam Northeast Ohio · Show: snow-covered roads · Next: Winter storm advisory updates
+  - 2 outlets · first report 30 min ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
 - **56** 🇺🇸 📹 **nj-power-outages-wind** — Gusty winds sweep through New Jersey, knocking out power to thousands of homes and triggering live outage tracking.
   - Angle: Gusty Winds Knock Out Power to Thousands of Homes Across New Jersey · Show: utility crew working · Next: Power restoration update
   - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZOTlA1MkFvMk9sMUQwY0NhemNaRmJnQTlfTTVIZGExeVR0XzBYdEU0dnVFR1Atd25wSC05RUFqQ0ZBWFRsaFdYUUZFRUVyMG1fS1BQM2htREZadjNhMFJMVkF1TUtwY3gtSExzRWJUZXA4eGZzLWNtMjFGSUgtNW5oV19VM2JzZkEyUVln?oc=5)
@@ -27,6 +30,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **St. Louis winter storm school closures** — A winter storm brought heavy snow to the St. Louis area, forcing over 150 school closures and remote learning transitions.
   - Angle: Over 150 School Closures After Winter Storm Dumps Snow on St. Louis · Show: snow-covered street aerials · Next: Storm cleanup updates
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWlJMVNsNUZKT1lEaGtFcDhpQUstTi01NWh3VDBWVXJpSlZmQjY2ZEtXM196OEhwaHNKcHNwRm45MkhCU3V1dkZJVnhMX19RdEhab0gzMTQ1WW1mSHVYdGVBLUNFcGNDbURYRDRlUmFGdEtRaFBVMHFQaWM1NW1XTVNoTE9Hd2Y0VVg5cUs5blNtaGsybHVTUUVB?oc=5)
+- **54** 🇺🇸 📹 **Flash Flood Warning Issued** — Flash flood warnings were issued for Hernando County in Florida and multiple counties across Pennsylvania and Delaware.
+  - Angle: Flash Flood Warnings Issued Across Multiple US Counties Amid Heavy Rains · Show: flooded roadways · Next: weather system advisory expiration
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0JKU2UxSVF0U1VMc1RZUjQySUYyV0JNMi1ra2I5bXlZYWR6Szl6bXlGWlAwOGg1VFFqTUFuZlF0MzZpYmNOelg3ZldDaUpLWWhlVVN6emNrWHhGb2RiN1BCa2pMQ2xYelRNSktadHhtaHFJblUzaXJMRmM4Z3I3WkY1NnNrek1Mc1NVZ18wR29YQ2ZVaC1URDk4Xy0xMGEtTl9kODRESVdRdUthNmk4bXEyUlY?oc=5)
 - **43** 🇺🇸 **Disney World Blizzard Beach closure** — Disney World extended the closure of its Blizzard Beach water park through Thursday due to ongoing Orlando storms.
   - Angle: Disney's Blizzard Beach Extends Closure to Four Straight Days Due to Storms · Show: Disney park entrance · Next: Park reopening
   - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUhOX1VhMzlweGRJellUSW0xaDNpa2RZQl9CRHNGSnBsV2gyTXVwWVh5WVg1Z1BRVV9TSlk5Z2dtRnlOUjdCY1UtRXJIbnNmdkpYOWVBVVAtb1NJMUFmejViWERoMnVSZERWVDNiTUJadVdQMW1TQ0U2ZmpmZlA0dzZMU2lNTnE2SHcya3ZWbw?oc=5)
