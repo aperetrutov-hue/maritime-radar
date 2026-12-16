@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 03:13 Vilnius
+# News board — Wed 16 Dec 03:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFAtcXVhVUlUa2VfTlpjaVU2S1dHeFNrbWRxeXp3Y0NUbE5LLUtmeEZ5ODFLZmVNTWJXOHF2R0FSZjBHWXoydWdWeFk3bzdUTzllTi1UaWZ1SDNSVFkwcVBObTRkTVBoVjBkVmU0N00wSG5XZw?oc=5)
 - **49** **Timipre Sylva arrested UK fraud** — Former Nigerian Petroleum Minister Timipre Sylva was arrested and detained in London amid an extradition push over alleged fraud.
   - Angle: Ex-Petroleum Minister Timipre Sylva Arrested in UK Over Fraud Case · Show: mugshot and court photos · Next: extradition hearing
-  - 19 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxObjlkN2JMeUhGbkhqTjRCb1UxNV9WR2ZLclpHZzNrMDB0OU1oUWEzak5YN0ZDS2RMd1dvaGNENHd4ZVVtS0VmejV2MUxOcHhtRGNrazFZWmhQWS1yeUxDdzgxRmNXOFR4SjBvekFWLWpxY0FtSHlnY0YwVFE4LWI4X3BuY9IBiAFBVV95cUxQcFZ4SHU3RkFzVlFiNFE3WTFTV3dReFdVOGFNNHZiNXQ5S2dpODdvR3BfbDltajFMY3BnUVpfUHRwSWVub0hyaHdFSFJQRjE5S3QwVjdzUXI5UjZjZGo1ZjFQT0ItdnZqVE94WF9hSk8tRjRFTGZJbENMU2h5eldvNFNQSVdIbnhF?oc=5)
+  - 19 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxObjlkN2JMeUhGbkhqTjRCb1UxNV9WR2ZLclpHZzNrMDB0OU1oUWEzak5YN0ZDS2RMd1dvaGNENHd4ZVVtS0VmejV2MUxOcHhtRGNrazFZWmhQWS1yeUxDdzgxRmNXOFR4SjBvekFWLWpxY0FtSHlnY0YwVFE4LWI4X3BuY9IBiAFBVV95cUxQcFZ4SHU3RkFzVlFiNFE3WTFTV3dReFdVOGFNNHZiNXQ5S2dpODdvR3BfbDltajFMY3BnUVpfUHRwSWVub0hyaHdFSFJQRjE5S3QwVjdzUXI5UjZjZGo1ZjFQT0ItdnZqVE94WF9hSk8tRjRFTGZJbENMU2h5eldvNFNQSVdIbnhF?oc=5)
+- **49** 🇺🇸 **Arizona and Texas lottery jackpot wins** — An Arizona lottery player claimed a $6.5 million jackpot with a ticket sold at a Tucson Walmart, alongside a $2 million win in North Texas.
+  - Angle: Arizona Player Wins $6.5 Million Lottery Jackpot at Tucson Walmart · Show: winner photos
+  - 8 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1NIbVNydV9NeFQwaTNIS2lxWmNqLUJOb0FZanBMZmFzOXdUR0xZZ3JFWjJyZmQyaFVwQVl1dVdHSUNRNEJGc0FDQUs5SlVWRUN0d05CU2VWWFY4cTdOU19JMlR2NFQxTE84Rnl3WFJxT2JLTnlqcHh4blhwSl9lU2U1eXdVTmRueUdEOFhveXNNNXRqTHItNEk0V0VPZmN1czNkYVNWVUFCd1JjT2JydklVNmdJdV9wRVU4UVpSaHFaVWVoNVlmTVUyVEFid3VWWFBkWElSUHBRWHBiMHNCOXZIVHMteWc?oc=5)
 - **40** 🇺🇸 📹 **2026 major auction sales review** — A review highlights the most expensive works of art and cars sold at major auctions during 2026.
   - Angle: The Most Expensive Works and Cars Sold at Auction in 2026 · Show: auction artwork and cars
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbndELUdLM1U3Z2dzZlpReXFKc3lTUW9WMWZzX2xlMGZTdXJ5QXlqWUZSaFcwVlpxMzB1ZW5tTjVPN2JYenZtQ1FPOGdrTlFRWi1OaXNSempleW5jTS1OaTY1ZFpFVmtSTExDWTJQWjUzdGJieHpSRzFjTVlXTUxXNGRFUlF6d09ucHFoNHhpckJGMEtxWHBkX1VFSjJVNnh2NzlDd0tJWkVPQQ?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbndELUdLM1U3Z2dzZlpReXFKc3lTUW9WMWZzX2xlMGZTdXJ5QXlqWUZSaFcwVlpxMzB1ZW5tTjVPN2JYenZtQ1FPOGdrTlFRWi1OaXNSempleW5jTS1OaTY1ZFpFVmtSTExDWTJQWjUzdGJieHpSRzFjTVlXTUxXNGRFUlF6d09ucHFoNHhpckJGMEtxWHBkX1VFSjJVNnh2NzlDd0tJWkVPQQ?oc=5)

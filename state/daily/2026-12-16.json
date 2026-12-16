@@ -1,5 +1,5 @@
 {
- "ai_calls": 102,
+ "ai_calls": 132,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 80,
    "reason": "Clash involving KNF insurgent group in Bandarban",
    "title": "BGB member shot in KNF attack in Bandarban, airlifted to CMH"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker security issues connected to Middle East conflict and OPEC+ policy",
+   "title": "Saudi minister: No new Opec+ quotas until tanker security problems resolved"
   }
  ],
  "items": [
@@ -306,6 +311,69 @@
    "story": "clarks-summit-house-fire-victim",
    "title": "Man killed in Clarks Summit house fire identified",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orca-conservation-dogs-salmon",
+   "title": "Why Poop-sniffing Dogs Are Saving Endangered Southern Resident Orcas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "svitzer-balder-electric-tug-gothenburg",
+   "title": "World’s largest electric tug set to go to work at the Port of Gothenburg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "india-hydrogen-containership-launch",
+   "title": "World’s First Hydrogen-Powered Short-Sea Container Vessel Launched",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "jfk-plane-collision",
+   "title": "Injuries Reported After Two Planes Collide at JFK Airport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ha-long-bay-tourist-boat-capsizes",
+   "title": "28 dead as Ha Long Bay tourist boat capsizes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "twin-span-bridge-rescue",
+   "title": "Coast Guard rescues man from water near Twin Spans Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-sea-exploration",
+   "title": "China achieves breakthroughs in crewed deep-sea exploration",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-army-unmanned-vessel-saronic",
+   "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "china-icy-road-car-crash",
+   "title": "Car slides out of control down icy mountain road in China",
+   "us": false
   }
  ],
  "morning_sent": false,

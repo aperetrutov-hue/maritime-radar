@@ -6217,6 +6217,39 @@
   "topic": "China semi-submersible ship",
   "us": false
  },
+ "china-deep-sea-exploration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T01:42:04+00:00",
+  "headlines": [
+   "China achieves breakthroughs in crewed deep-sea exploration"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T01:42:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZldjbUh2dDM5X1Z2eDlPdDBYbEpaZXd5SmplSi1MckRQNVE4SlF0ek9kY2JKSXZ3a0V5U0ZIcWlLOER5V25EelJHUExpUlhTXzlibnd4SU5lSTRCaGVaVk9TNFdsaVVaeW4xVGFhRERiZm8wcXcwV19wWE1wbXVpQQ?oc=5",
+   "published": "2026-12-15T14:58:18+00:00",
+   "title": "China achieves breakthroughs in crewed deep-sea exploration"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZldjbUh2dDM5X1Z2eDlPdDBYbEpaZXd5SmplSi1MckRQNVE4SlF0ek9kY2JKSXZ3a0V5U0ZIcWlLOER5V25EelJHUExpUlhTXzlibnd4SU5lSTRCaGVaVk9TNFdsaVVaeW4xVGFhRERiZm8wcXcwV19wWE1wbXVpQQ?oc=5",
+  "names": [],
+  "one_line": "China achieves new breakthroughs in crewed deep-sea exploration.",
+  "recent": [
+   {
+    "published": "2026-12-15T14:58:18+00:00",
+    "source": "Ecns.cn",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Ecns.cn"
+  ],
+  "title": "China achieves breakthroughs in crewed deep-sea exploration",
+  "topic": "China deep-sea exploration",
+  "us": false
+ },
  "china-earthquake-freezing": {
   "alerted": null,
   "big_sent": false,
@@ -6250,6 +6283,41 @@
   ],
   "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
   "topic": "Earthquake in China",
+  "us": false
+ },
+ "china-icy-road-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T01:42:04+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-16T01:42:04+00:00",
+  "headlines": [
+   "Car slides out of control down icy mountain road in China"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T01:42:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktLdGlISlhzdXdieXBKLWNackx6UFVUaXB1TmtJZ1IwOWxjNjcxbC1uMXVKRGM3SlloS1J5Vm5uMXducUQwUHpBWWhEV1VSTktlX0FldjhGaVFYMmxhLWVzRGxvS3kxeWE5TWR5c01vT2ZzazhfbUNUOVhWTndoZGM1bXZiVm1iYWRxUlQtWjQ1TndIMjRmMDdiSXdHaXk0MkE?oc=5",
+   "published": "2026-12-15T15:48:07+00:00",
+   "title": "Car slides out of control down icy mountain road in China"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktLdGlISlhzdXdieXBKLWNackx6UFVUaXB1TmtJZ1IwOWxjNjcxbC1uMXVKRGM3SlloS1J5Vm5uMXducUQwUHpBWWhEV1VSTktlX0FldjhGaVFYMmxhLWVzRGxvS3kxeWE5TWR5c01vT2ZzazhfbUNUOVhWTndoZGM1bXZiVm1iYWRxUlQtWjQ1TndIMjRmMDdiSXdHaXk0MkE?oc=5",
+  "names": [],
+  "one_line": "A car slides out of control down an icy mountain road in China.",
+  "recent": [
+   {
+    "published": "2026-12-15T15:48:07+00:00",
+    "source": "The Weather Channel",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Weather Channel"
+  ],
+  "title": "Car slides out of control down icy mountain road in China",
+  "topic": "Car slides on icy mountain road",
   "us": false
  },
  "china-offshore-solar-project": {
@@ -9200,40 +9268,6 @@
   ],
   "title": "Passengers aboard a cruise ship were left watching as two latecomers rushed back to the vessel in a cart, only to miss their departure. Despite waiting an extra 30 minutes for the pair, the ship eventually ran out of patience ...",
   "topic": "Cruise passengers miss ship departure",
-  "us": true
- },
- "cruise-ship-oscar-meaning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-09T01:17:15+00:00",
-  "headlines": [
-   "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:17:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3MxU1F6Tk0zbVhQc1ZWamlkeTZHeWFwN1lqY1hkdGxFVk9OVVBVT056Uk5XcVdwckh5UUxuUDRYV2xNVk90Um1saFlTTExhbk5xVmx5bzRnODhhNi1VeHAzT3RUbDVuUVl2V1NIQUVUMUhaRzJ2NmZWYWJvQ1ZIZGZ3eUlQQ09HRk9qdHVTdU1VXzQ?oc=5",
-   "published": "2026-12-09T00:45:00+00:00",
-   "title": "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3MxU1F6Tk0zbVhQc1ZWamlkeTZHeWFwN1lqY1hkdGxFVk9OVVBVT056Uk5XcVdwckh5UUxuUDRYV2xNVk90Um1saFlTTExhbk5xVmx5bzRnODhhNi1VeHAzT3RUbDVuUVl2V1NIQUVUMUhaRzJ2NmZWYWJvQ1ZIZGZ3eUlQQ09HRk9qdHVTdU1VXzQ?oc=5",
-  "names": [],
-  "one_line": "An explanatory article explores what the emergency code word 'Oscar' means when announced on a cruise ship.",
-  "recent": [
-   {
-    "published": "2026-12-09T00:45:00+00:00",
-    "source": "https://www.islands.com/",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "https://www.islands.com/"
-  ],
-  "title": "What Does It Mean If You Hear 'Oscar' On A Cruise Ship?",
-  "topic": "Cruise ship Oscar meaning",
   "us": true
  },
  "cruise-ship-passenger-missing-grounding": {
@@ -14658,6 +14692,41 @@
   "topic": "MV Barima ferry inquiry",
   "us": false
  },
+ "ha-long-bay-tourist-boat-capsizes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T01:42:04+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-16T01:42:04+00:00",
+  "headlines": [
+   "28 dead as Ha Long Bay tourist boat capsizes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T01:42:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbkRqTWdVdllZdDZhOXNGdjJmdDRtcGRDYUNhZDhycnNiN1hCSTlNVGhEaUcxN25lZmZXUlJWUUF5UmVLYVJlalVwYTNjX00yclh1RENwemd4YnpKbjFBbUxVdktMUDhsRlBZSnppdW4?oc=5",
+   "published": "2026-12-15T19:49:37+00:00",
+   "title": "28 dead as Ha Long Bay tourist boat capsizes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbkRqTWdVdllZdDZhOXNGdjJmdDRtcGRDYUNhZDhycnNiN1hCSTlNVGhEaUcxN25lZmZXUlJWUUF5UmVLYVJlalVwYTNjX00yclh1RENwemd4YnpKbjFBbUxVdktMUDhsRlBZSnppdW4?oc=5",
+  "names": [],
+  "one_line": "Twenty-eight people died after a tourist boat capsized in Ha Long Bay.",
+  "recent": [
+   {
+    "published": "2026-12-15T19:49:37+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "28 dead as Ha Long Bay tourist boat capsizes",
+  "topic": "Ha Long Bay tourist boat capsizes",
+  "us": false
+ },
  "hainan-semi-submersible-hydrogen-platform": {
   "alerted": null,
   "big_sent": false,
@@ -16511,28 +16580,30 @@
   "brk_score": 40,
   "first_seen": "2026-12-15T13:06:47+00:00",
   "headlines": [
-   "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year"
+   "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year",
+   "World’s First Hydrogen-Powered Short-Sea Container Vessel Launched"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T13:06:47+00:00",
+  "last_seen": "2026-12-16T01:42:04+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/india-hydrogen-containership-cochin-shipyard/?utm_source=rss&utm_medium=rss&utm_campaign=india-hydrogen-containership-cochin-shipyard",
-   "published": "2026-12-15T12:49:04+00:00",
-   "title": "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year"
+   "link": "https://maritime-executive.com/article/world-s-first-hydrogen-powered-short-sea-container-vessel-launched",
+   "published": "2026-12-16T01:03:44+00:00",
+   "title": "World’s First Hydrogen-Powered Short-Sea Container Vessel Launched"
   },
   "link": "https://www.marineinsight.com/india-hydrogen-containership-cochin-shipyard/?utm_source=rss&utm_medium=rss&utm_campaign=india-hydrogen-containership-cochin-shipyard",
   "names": [],
   "one_line": "India has launched the world's first hydrogen-powered containership alongside two offshore wind support vessels.",
   "recent": [
    {
-    "published": "2026-12-15T12:49:04+00:00",
-    "source": "Marine Insight",
+    "published": "2026-12-16T01:03:44+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
   "score": 40,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "The Maritime Executive"
   ],
   "title": "India Launches World’s First Hydrogen-Powered Containership That Would Prevent 25,000 Tonnes Of CO2 Per Year",
   "topic": "India launches hydrogen containership",
@@ -17266,15 +17337,15 @@
   "checked_old": null,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "3 Injured as Passenger Jets Collide on JFK Airport Tarmac",
    "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
    "Two Planes Carrying 310 Passengers Collide at New York’s JFK Airport, Leaving Three Injured",
    "The tails of 2 planes collide at JFK Airport leaving 3 people hurt",
    "Two Planes Collide on JFK Airport Tarmac, Leaving Three With Minor Injuries",
-   "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe"
+   "Foggy Pre-Dawn Tarmac Collision At JFK Draws 141 Emergency Responders As FAA Opens Probe",
+   "Injuries Reported After Two Planes Collide at JFK Airport"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T23:36:24+00:00",
+  "last_seen": "2026-12-16T01:42:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEhkRFUzdW1VYVByZThFZ0h2SE43NTdpYnRCNFZxWEpZSkJiby05aFNpNWNTelhCUU5CbUVKR2J0aFFfbmdINV9lU2hJdDVSR0ZfTG92MnV0YllCa25zZjg5S3drUFNWcmVtbzNjZldBT0JVRTM0d01hd3RxQWxIN0R6cnVzVE1qVUxaOE5mUXhnZzZtV2l4SEFFb0EwMGVMSFg3T3A3NExaN2U4TS1GVzVjZ0lSZWx1d282UkQ1bW5pRDJ4WmpjNUhIRDdSQ1Z1aXJn?oc=5",
    "published": "2026-12-15T23:34:18+00:00",
@@ -17285,18 +17356,8 @@
   "one_line": "Two planes collide on the JFK Airport tarmac, resulting in three injuries.",
   "recent": [
    {
-    "published": "2026-12-15T12:48:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-15T15:17:54+00:00",
     "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T13:19:00+00:00",
-    "source": "BlueRidgeNow.com",
     "trade": false
    },
    {
@@ -17316,7 +17377,8 @@
    "vijesti.me",
    "BlueRidgeNow.com",
    "Hollywood Unlocked",
-   "www.foreignpolicyjournal.com"
+   "www.foreignpolicyjournal.com",
+   "Travel Pulse"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -17355,42 +17417,6 @@
   "title": "Joe Lewis says “We’re not on the ‘Titanic’ here,” as his padel superyacht enters refit",
   "topic": "Superyacht refit comment",
   "us": false
- },
- "johns-creek-home-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-08T22:42:23+00:00",
-  "headlines": [
-   "Johns Creek Home Damaged by Gas-Fed Fire",
-   "Cobb Schools Community rallies around teacher after devastating house fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:26:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS3JDMWZTUERLc1cwa19iSXFqaG5yRlZ0UnVMOEZDYmI1R3lNNF9sOVRFNzNUUWl3bjhGTHpKWmtEb3BielBMcWtIZmY0Q2p5NGdQcm9fbnBnQ0tDYTRVb0ItaUdrSVcyT1B6MTNReENKa0lHUlZ6dGVZZ3Y5cnVKbl9obHVtaVdIeXlfNjZvSG41aTlPSWNLU0IyUHFtdUV2Ml9RTzZKNFQwR2tUcTRLVnhNUnBDVmd2SlV2a0hRTDRpazVrYy11ZkRLOFhJT1ZYUEUyX1pPelZGaEpZVW45Qk4wZjByZnpNZTVFcFZ6LUhUWXQ5ZVVMRQ?oc=5",
-   "published": "2026-12-08T20:26:00+00:00",
-   "title": "Cobb Schools Community rallies around teacher after devastating house fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1ZxLXFxSFJHdm5uLTdMOFd0M2JBeFlMNEd4LTd6VVRxb2loRG9SbXlIM0xwTlI5czBmczhqQU1fem5tSXVsXzBmM1hJc093RHZmZmNkeVpHMklJRmEzaWFqMTJKN2VnVzl2UHAxNmJZRkp2THV3eFFNdThJcm5lVTNwN3Jtc25aVXRDQ2d6dmlodWM4QjZtT0xna2Q?oc=5",
-  "names": [],
-  "one_line": "A home in Johns Creek suffered significant damage from a gas-fed fire.",
-  "recent": [
-   {
-    "published": "2026-12-08T20:26:00+00:00",
-    "source": "Marietta Daily Journal",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Wisevoter",
-   "Marietta Daily Journal"
-  ],
-  "title": "Johns Creek Home Damaged by Gas-Fed Fire",
-  "topic": "Home fire in Johns Creek",
-  "us": true
  },
  "jonbenet-ramsey-evidence-retest": {
   "alerted": null,
@@ -18749,40 +18775,6 @@
   ],
   "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan",
   "topic": "Lake Michigan fishing boat missing anniversary",
-  "us": true
- },
- "lake-powell-water-levels": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-09T01:17:15+00:00",
-  "headlines": [
-   "Lake Powell Gains 23 Feet but Remains Far From Recovery"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:17:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVb3dvU0UzOG03QS1YYlZ0ZlRoSzR3dVdsaTlueE51U0F5M0cyWk1CNHU2a3VlY2V3N2hzSU1jZFRIQldUTTlUdmdJVk1LSWJFQXZSUVMzdlp4MzJ5UmlBOWZBWEFFZw?oc=5",
-   "published": "2026-12-08T15:26:20+00:00",
-   "title": "Lake Powell Gains 23 Feet but Remains Far From Recovery"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVb3dvU0UzOG03QS1YYlZ0ZlRoSzR3dVdsaTlueE51U0F5M0cyWk1CNHU2a3VlY2V3N2hzSU1jZFRIQldUTTlUdmdJVk1LSWJFQXZSUVMzdlp4MzJ5UmlBOWZBWEFFZw?oc=5",
-  "names": [],
-  "one_line": "Lake Powell gained 23 feet of water but remains far from full recovery.",
-  "recent": [
-   {
-    "published": "2026-12-08T15:26:20+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "cwibc.co.id"
-  ],
-  "title": "Lake Powell Gains 23 Feet but Remains Far From Recovery",
-  "topic": "Lake Powell water levels",
   "us": true
  },
  "lake-wylie-tornado-storm": {
@@ -21130,40 +21122,6 @@
   ],
   "title": "School bus involved in multi-vehicle crash on Maryland Route 97 in Carroll County",
   "topic": "School bus highway crash",
-  "us": true
- },
- "massachusetts-pedestrian-collisions": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-09T01:17:15+00:00",
-  "headlines": [
-   "Two women killed in separate pedestrian collisions in Massachusetts"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:17:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1A4czY5M2hEZDBlTnYwWHN6bnJ1NGV5a3o4RlVEVkRFN3gyai1OSzJBZXpqeWNBcEVPM1QtaFk5QnBwRU1oWVpZNHdlVkRoaUhqaDRkOXdJYjk1eGV5QVZleE85d0RNUi1kSkoyMkVucTlOQ0pEY3VhbVpRdzhXd2p2ck9GV2tDU1AyNHBrYVktQjFFRFhQTWZfRHRLcjQ?oc=5",
-   "published": "2026-12-08T18:57:52+00:00",
-   "title": "Two women killed in separate pedestrian collisions in Massachusetts"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1A4czY5M2hEZDBlTnYwWHN6bnJ1NGV5a3o4RlVEVkRFN3gyai1OSzJBZXpqeWNBcEVPM1QtaFk5QnBwRU1oWVpZNHdlVkRoaUhqaDRkOXdJYjk1eGV5QVZleE85d0RNUi1kSkoyMkVucTlOQ0pEY3VhbVpRdzhXd2p2ck9GV2tDU1AyNHBrYVktQjFFRFhQTWZfRHRLcjQ?oc=5",
-  "names": [],
-  "one_line": "Two women were killed in separate pedestrian vehicle collisions across Massachusetts.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:57:52+00:00",
-    "source": "Fall River Reporter",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Fall River Reporter"
-  ],
-  "title": "Two women killed in separate pedestrian collisions in Massachusetts",
-  "topic": "Massachusetts pedestrian collisions",
   "us": true
  },
  "master-boat-builders-suderman-young-tug": {
@@ -24788,34 +24746,6 @@
   "topic": "North Lauderdale car crash",
   "us": true
  },
- "north-lubbock-structure-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -47,
-  "first_seen": "2026-12-09T01:26:53+00:00",
-  "headlines": [
-   "North Lubbock Morning Structure Fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:26:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUdZV3ZWRDRqRTJUNFhRelRRR0otVkpFSTJGZ2lJYnJxOEtUYm45UzZYX2dyUmV5ckhEb3VlWjVTRzRjeEdhWnQ4Z3ozdHZZSWdJbHk0a0t0MzdTMUU2bzJobkw2Y0tsamd4cEZCTXphT3oyYlRzQXNGRkdodmstS09FWTNtbXROME8yS2p1Y2F5YTZMeWlpUks1aVlDaUFoSnBmMUowR1JqTjMwM0dsSHZ1aUszamc?oc=5",
-   "published": "2026-12-08T13:05:08+00:00",
-   "title": "North Lubbock Morning Structure Fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUdZV3ZWRDRqRTJUNFhRelRRR0otVkpFSTJGZ2lJYnJxOEtUYm45UzZYX2dyUmV5ckhEb3VlWjVTRzRjeEdhWnQ4Z3ozdHZZSWdJbHk0a0t0MzdTMUU2bzJobkw2Y0tsamd4cEZCTXphT3oyYlRzQXNGRkdodmstS09FWTNtbXROME8yS2p1Y2F5YTZMeWlpUks1aVlDaUFoSnBmMUowR1JqTjMwM0dsSHZ1aUszamc?oc=5",
-  "names": [],
-  "one_line": "A structure fire occurred in North Lubbock during the morning.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "North Lubbock Morning Structure Fire",
-  "topic": "North Lubbock structure fire",
-  "us": true
- },
  "north-port-woman-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -26632,18 +26562,19 @@
   "first_seen": "2026-12-15T20:42:20+00:00",
   "headlines": [
    "Scientists use poop-sniffing dogs to monitor endangered southern resident orcas as salmon declines and re",
-   "From the Streets to the Seas: Eba the Whale Dog, Sniffing Out Clues to Orca Survival"
+   "From the Streets to the Seas: Eba the Whale Dog, Sniffing Out Clues to Orca Survival",
+   "Why Poop-sniffing Dogs Are Saving Endangered Southern Resident Orcas"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T20:42:20+00:00",
+  "last_seen": "2026-12-16T01:42:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPc1ZJcjh6MmFFbExfS0hfSVVGaFY1cVdGZk5KQ3RzcDBoMmFMY1dRZm40ZWRuOHgxQzlDRjhTMllLbndVVzVyNkYtOUNwdXhHX1pXUTIyMk9NZUdlWmJ5R1pyT2tOSXlMMUl2bHJINnhBZ2JQNjU4QWZwSGpXRHR1SGUyVGtnVnRkRzBmZlNJaVZYS1ZzZ01UQS1xcGUzeXVHbjBCOTNlZ0dPZm9odW80TTdHbkZTUXNlWjJIU3NlazJTVTA5WDkydkxuLUJ4U050M21MZWpnRy03OWJTMy03OWxWNl9UanhmX2pTXzhhd3R3aW1fTGtSX3NVa3Y2RDlqejY2dk5UWjM3WEw5czdQVEhobnpkWnRod19JUUF4elJlOHc4cXRYRExydXBDREtKSGJzaHVfejJMX0JpTGpmUnVVbzRGNHPSAccCQVVfeXFMT3NWSXI4ejJhRWxMX0tIX0lVRmhWNXFXRmZOSkN0c3AwaDJhTGNXUWZuNGVkbjh4MUM5Q0Y4UzJZS253VVc1cjZGLTlDcHV4R19aV1EyMjJPTWVHZVpieUdack9rTkl5TDFJdmxySDZ4QWdiUDY1OEFmcEhqV0R0dUhlMlRrZ1Z0ZEcwZmZTSWlWWEtWc2dNVEEtcXBlM3l1R24wQjkzZWdHT2ZvaHVvNE03R25GU1FzZVoySFNzZWsyU1UwOVg5MnZMbi1CeFNOdDNtTGVqZ0ctNzliUzMtNzlsVjZfVGp4Zl9qU184YXd0d2ltX0xrUl9zVWt2NkQ5ano2NnZOVFozN1hMOXM3UFRIaG56ZFp0aHdfSVFBeHpSZTh3OHF0WERMcnVwQ0RLSkhic2h1X3oyTF9CaUxqZlJ1VW80RjRz?oc=5",
-   "published": "2026-12-15T18:55:00+00:00",
-   "title": "Scientists use poop-sniffing dogs to monitor endangered southern resident orcas as salmon declines and re"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLXdhdkg0VENkWGhYZGVtdWhpcENlMFl3MjJoM3FGcm5VTER6U3JZVTdoZ1FMeFF4NllwRXFYS2c3VElDU1BaN3NHZDRtNGpKZXo5QUR5NzI2bzhFRk1rRmdMOXJ2b2FnNDVxNTcxWFhnWEpXbkZRSmZCSDFWcktuakU5N3pjNDZhckNITWJn?oc=5",
+   "published": "2026-12-15T23:50:03+00:00",
+   "title": "Why Poop-sniffing Dogs Are Saving Endangered Southern Resident Orcas"
   },
-  "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPc1ZJcjh6MmFFbExfS0hfSVVGaFY1cVdGZk5KQ3RzcDBoMmFMY1dRZm40ZWRuOHgxQzlDRjhTMllLbndVVzVyNkYtOUNwdXhHX1pXUTIyMk9NZUdlWmJ5R1pyT2tOSXlMMUl2bHJINnhBZ2JQNjU4QWZwSGpXRHR1SGUyVGtnVnRkRzBmZlNJaVZYS1ZzZ01UQS1xcGUzeXVHbjBCOTNlZ0dPZm9odW80TTdHbkZTUXNlWjJIU3NlazJTVTA5WDkydkxuLUJ4U050M21MZWpnRy03OWJTMy03OWxWNl9UanhmX2pTXzhhd3R3aW1fTGtSX3NVa3Y2RDlqejY2dk5UWjM3WEw5czdQVEhobnpkWnRod19JUUF4elJlOHc4cXRYRExydXBDREtKSGJzaHVfejJMX0JpTGpmUnVVbzRGNHPSAccCQVVfeXFMT3NWSXI4ejJhRWxMX0tIX0lVRmhWNXFXRmZOSkN0c3AwaDJhTGNXUWZuNGVkbjh4MUM5Q0Y4UzJZS253VVc1cjZGLTlDcHV4R19aV1EyMjJPTWVHZVpieUdack9rTkl5TDFJdmxySDZ4QWdiUDY1OEFmcEhqV0R0dUhlMlRrZ1Z0ZEcwZmZTSWlWWEtWc2dNVEEtcXBlM3l1R24wQjkzZWdHT2ZvaHVvNE03R25GU1FzZVoySFNzZWsyU1UwOVg5MnZMbi1CeFNOdDNtTGVqZ0ctNzliUzMtNzlsVjZfVGp4Zl9qU184YXd0d2ltX0xrUl9zVWt2NkQ5ano2NnZOVFozN1hMOXM3UFRIaG56ZFp0aHdfSVFBeHpSZTh3OHF0WERMcnVwQ0RLSkhic2h1X3oyTF9CaUxqZlJ1VW80RjRz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLXdhdkg0VENkWGhYZGVtdWhpcENlMFl3MjJoM3FGcm5VTER6U3JZVTdoZ1FMeFF4NllwRXFYS2c3VElDU1BaN3NHZDRtNGpKZXo5QUR5NzI2bzhFRk1rRmdMOXJ2b2FnNDVxNTcxWFhnWEpXbkZRSmZCSDFWcktuakU5N3pjNDZhckNITWJn?oc=5",
   "names": [],
-  "one_line": "Scientists are using specially trained dogs to monitor endangered southern resident orcas.",
+  "one_line": "Dogs are being used to sniff out scat to help protect endangered southern resident orcas.",
   "recent": [
    {
     "published": "2026-12-15T18:55:00+00:00",
@@ -26654,14 +26585,20 @@
     "published": "2026-12-15T18:39:17+00:00",
     "source": "Dogster",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T23:50:03+00:00",
+    "source": "ИФЗ РАН",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "The Times of India",
-   "Dogster"
+   "Dogster",
+   "ИФЗ РАН"
   ],
-  "title": "Scientists use poop-sniffing dogs to monitor endangered southern resident orcas as salmon declines and re",
+  "title": "Why Poop-sniffing Dogs Are Saving Endangered Southern Resident Orcas",
   "topic": "Orca conservation dogs",
   "us": true
  },
@@ -30730,34 +30667,6 @@
   "title": "PCG rescues 31 as motorbanca breaks down off Sagay shores",
   "topic": "Motorbanca rescue off Sagay",
   "us": false
- },
- "saginaw-texas-train-derailment": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -32,
-  "first_seen": "2026-12-09T01:26:53+00:00",
-  "headlines": [
-   "Saginaw, Texas train derailment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:26:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjREWngwc3RkU01EUkpDa2JIUUVBQ3BwX0ZxWjFDREUzSlJqWVdNWFFlb2ZUT01tVUJQWFlsSnNubnZXNE1tODVzVXNHM2NMb0l2WFpkY01kaDljYVVlVHVQNDFaR2hMMy1HMGFiREI4U1YtcWxJWkc2VVFpeFZKM3UtLVM5ZUxVQVE?oc=5",
-   "published": "2026-12-08T12:01:05+00:00",
-   "title": "Saginaw, Texas train derailment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjREWngwc3RkU01EUkpDa2JIUUVBQ3BwX0ZxWjFDREUzSlJqWVdNWFFlb2ZUT01tVUJQWFlsSnNubnZXNE1tODVzVXNHM2NMb0l2WFpkY01kaDljYVVlVHVQNDFaR2hMMy1HMGFiREI4U1YtcWxJWkc2VVFpeFZKM3UtLVM5ZUxVQVE?oc=5",
-  "names": [],
-  "one_line": "A train derailed in Saginaw, Texas.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Saginaw, Texas train derailment",
-  "topic": "Saginaw train derailment",
-  "us": true
  },
  "sailing-eastern-seaboard-backgammon": {
   "alerted": null,
@@ -35035,10 +34944,11 @@
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
    "World's Largest Electric Escort Tug Arrives in Gothenburg",
-   "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg"
+   "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
+   "World’s largest electric tug set to go to work at the Port of Gothenburg"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-16T01:42:04+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
    "published": "2026-12-15T18:18:00+00:00",
@@ -35059,12 +34969,18 @@
     "published": "2026-12-15T18:18:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-15T16:48:02+00:00",
+    "source": "Marine Log",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "MarineLink",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Log"
   ],
   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
   "topic": "World's largest electric tug arrives",
@@ -37491,34 +37407,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T22:38:19+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-16T01:42:04+00:00",
+  "brk_score": 50,
   "first_seen": "2026-12-15T22:38:19+00:00",
   "headlines": [
-   "U.S. Coast Guard rescues man who jumped off Twin Span Bridge"
+   "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
+   "Coast Guard rescues man from water near Twin Spans Bridge"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T22:38:19+00:00",
+  "last_seen": "2026-12-16T01:42:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3JGZlR0TFIwLUoxUzRnZzVRdzBqZmlvQTFVLW5ORGNPdzZfRUN5ZjJGTjJKNi1oeEJKVTNIVW5ELUo1a0FKb0xleVRmM3BycWROaEJVbHAwb3hBOFFwVk05b25uVmY2dTFsdnhTREoyLU5jcl9qZndDRjVOdVFEbVJGbFR6bnJ6MkpaX0hEOTAydUd5RzNidFFxdHozZmV2cHc?oc=5",
-   "published": "2026-12-15T22:31:00+00:00",
-   "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge"
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOHF2S2hVRnJ3Zk01TDZjQzdpdWd5eWxCWXFnTDJoLU9kRHBiVENjb1Z4Rl9WWVhGZlFCWFBWSk95bnNRYVl1YVJpazZUZ0xLdURMZEVwZnZXd3ZEc3cxTlNEODJLVUZ6ZzVEaVJnbnRnRkNyZVYtaDJqb0JQX2pvbTI3Q0E5TkJja2J6TGFqcWFqRm1uMHkzMXpOWk13R0IzNktTdzRiZjgyR2hidnVFOEJ5SnJGNEVDdUdaZ3lKQTRNY3hOdlN0QkJjM2xjWEZQR3I3MU5PdVFTQTAyQmVLX2JNNG9GdkhG?oc=5",
+   "published": "2026-12-15T23:15:12+00:00",
+   "title": "Coast Guard rescues man from water near Twin Spans Bridge"
   },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3JGZlR0TFIwLUoxUzRnZzVRdzBqZmlvQTFVLW5ORGNPdzZfRUN5ZjJGTjJKNi1oeEJKVTNIVW5ELUo1a0FKb0xleVRmM3BycWROaEJVbHAwb3hBOFFwVk05b25uVmY2dTFsdnhTREoyLU5jcl9qZndDRjVOdVFEbVJGbFR6bnJ6MkpaX0hEOTAydUd5RzNidFFxdHozZmV2cHc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOHF2S2hVRnJ3Zk01TDZjQzdpdWd5eWxCWXFnTDJoLU9kRHBiVENjb1Z4Rl9WWVhGZlFCWFBWSk95bnNRYVl1YVJpazZUZ0xLdURMZEVwZnZXd3ZEc3cxTlNEODJLVUZ6ZzVEaVJnbnRnRkNyZVYtaDJqb0JQX2pvbTI3Q0E5TkJja2J6TGFqcWFqRm1uMHkzMXpOWk13R0IzNktTdzRiZjgyR2hidnVFOEJ5SnJGNEVDdUdaZ3lKQTRNY3hOdlN0QkJjM2xjWEZQR3I3MU5PdVFTQTAyQmVLX2JNNG9GdkhG?oc=5",
   "names": [],
-  "one_line": "The U.S. Coast Guard successfully rescued a man who jumped off the Twin Span Bridge.",
+  "one_line": "The Coast Guard rescued a man from the water near the Twin Spans Bridge.",
   "recent": [
    {
     "published": "2026-12-15T22:31:00+00:00",
     "source": "WDSU",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T23:15:12+00:00",
+    "source": "WWLTV.com",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 50,
   "sources": [
-   "WDSU"
+   "WDSU",
+   "WWLTV.com"
   ],
-  "title": "U.S. Coast Guard rescues man who jumped off Twin Span Bridge",
+  "title": "Coast Guard rescues man from water near Twin Spans Bridge",
   "topic": "Coast Guard bridge rescue",
   "us": true
  },
@@ -37970,6 +37893,39 @@
   ],
   "title": "First responders recognized by Upper Providence",
   "topic": "First responders recognized",
+  "us": true
+ },
+ "us-army-unmanned-vessel-saronic": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T01:42:04+00:00",
+  "headlines": [
+   "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T01:42:04+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/u-s-army-tries-out-a-navy-unmanned-vessel-design-for-moving-cargo",
+   "published": "2026-12-16T01:14:00+00:00",
+   "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo"
+  },
+  "link": "https://maritime-executive.com/article/u-s-army-tries-out-a-navy-unmanned-vessel-design-for-moving-cargo",
+  "names": [],
+  "one_line": "The U.S. Army charters a crewboat-sized unmanned vessel from startup Saronic for cargo transport testing.",
+  "recent": [
+   {
+    "published": "2026-12-16T01:14:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
+  "topic": "US Army tests unmanned vessel",
   "us": true
  },
  "us-cruise-port-security-congestion": {
@@ -38636,40 +38592,6 @@
   ],
   "title": "USS Zumwalt Completes Modernization and Sails With First Hypersonic System",
   "topic": "USS Zumwalt modernization complete",
-  "us": true
- },
- "valentina-calantropo-obituary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-09T01:26:53+00:00",
-  "headlines": [
-   "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:26:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0F6aHNxVmNuQk1jWUZtTW1fTFQ0bG1lN3Y2ZWRLOThYdDAtRURCN2dHNUFPVFYzMTRNSHBUMDVTeXRMSWwwdGJXOWlHY29OLVdGSm9XcG5RX3o5bUhlOWlyS21JOHlka0FWTG1aWHFEME9nMTBYU1JHLS1sTW9kVnVueUduanFFYlp4emJWV19hT0taNUJDYWp3WQ?oc=5",
-   "published": "2026-12-08T18:38:54+00:00",
-   "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0F6aHNxVmNuQk1jWUZtTW1fTFQ0bG1lN3Y2ZWRLOThYdDAtRURCN2dHNUFPVFYzMTRNSHBUMDVTeXRMSWwwdGJXOWlHY29OLVdGSm9XcG5RX3o5bUhlOWlyS21JOHlka0FWTG1aWHFEME9nMTBYU1JHLS1sTW9kVnVueUduanFFYlp4emJWV19hT0taNUJDYWp3WQ?oc=5",
-  "names": [],
-  "one_line": "An obituary notice for Valentina Calantropo of Hampton, New Hampshire.",
-  "recent": [
-   {
-    "published": "2026-12-08T18:38:54+00:00",
-    "source": "Legacy | Obituary",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Legacy | Obituary"
-  ],
-  "title": "VALENTINA CALANTROPO Obituary (2026) - Hampton, NH",
-  "topic": "Obituary notice",
   "us": true
  },
  "vallejera-riofrio-car-crash": {
@@ -39499,34 +39421,6 @@
   ],
   "title": "Otters reclaim rivers in Wales, with signs of the animal at 93% of surveyed sites",
   "topic": "Otters return to Welsh rivers",
-  "us": false
- },
- "wamena-unrest-evacuation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-09T01:17:15+00:00",
-  "headlines": [
-   "More than 3,600 evacuated from Wamena after unrest in Indonesia's Papua"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T01:17:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkNzakR2QnVVY0JVd0FxclM1RHRhcHlfM29ldEZBeHN1elk3ZXBET2xRSUxveGpIVU40NHI5S2VVQ1BTVlAwYk9ZWmVhdGh4S2tFZ3FhVHFYeWs4N011UDJQNEFKdFNXLXczeFd0VHBoSC1hRTdrZXZwSTBsOEtYYlhFdG5pbGE4b1JpSlRZWW4tbXVwUGtLbldB?oc=5",
-   "published": "2026-12-08T09:20:09+00:00",
-   "title": "More than 3,600 evacuated from Wamena after unrest in Indonesia's Papua"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkNzakR2QnVVY0JVd0FxclM1RHRhcHlfM29ldEZBeHN1elk3ZXBET2xRSUxveGpIVU40NHI5S2VVQ1BTVlAwYk9ZWmVhdGh4S2tFZ3FhVHFYeWs4N011UDJQNEFKdFNXLXczeFd0VHBoSC1hRTdrZXZwSTBsOEtYYlhFdG5pbGE4b1JpSlRZWW4tbXVwUGtLbldB?oc=5",
-  "names": [],
-  "one_line": "More than 3,600 people were evacuated from Wamena following civil unrest in Indonesia's Papua province.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "联合早报"
-  ],
-  "title": "More than 3,600 evacuated from Wamena after unrest in Indonesia's Papua",
-  "topic": "Wamena unrest evacuation",
   "us": false
  },
  "warraq-fire-compensation-egypt": {
