@@ -1,5 +1,5 @@
 {
- "ai_calls": 454,
+ "ai_calls": 455,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,11 @@
    "conf": 95,
    "reason": "Red Sea maritime attack on a tanker.",
    "title": "Tanker Sinks After Attack in the Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a tanker in the Red Sea, part of ongoing armed conflict involving Houthi militant attacks on shipping.",
+   "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea"
   }
  ],
  "items": [
@@ -2454,6 +2459,27 @@
    "story": "lake-superior-wreck-tom-boy",
    "title": "A 300-Foot Steel Ship Vanished in Lake Superior in 1892. Searchers Finally Found Its Wreck 132 Years Later",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "scientists-explore-historic-sunken-liner",
+   "title": "Scientists sent cameras and sonar underwater to examine an artificial reef and two shipwrecks off Souther",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "northern-california-shipwreck-oil-leak",
+   "title": "Over 7,200 fish found at California reefs and shipwrecks on concrete structures",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "celebrity-cruises-nirvana-series",
+   "title": "Celebrity Cruises to debut new ship class in 2031",
+   "us": false
   }
  ],
  "morning_sent": true,

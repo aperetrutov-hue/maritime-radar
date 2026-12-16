@@ -5950,14 +5950,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Celebrity Cruises Plans Its First Nirvana Ship for 2031"
+   "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
+   "Celebrity Cruises to debut new ship class in 2031"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-16T19:29:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUYxbi1ISDZhRUFWbkxIcDNCVU1HMFRyODNBNThzXzgwN1RTUzNJN25QenZxRkp2bGgteElJcXlQeVhjWWJSUDZFYVBXeklCWjVRYjBnRDU0TlpCem9vck1Ubklyc09NRmlQU3FDc3FEWlBKWXAzdllMVnRibXRNWGtyWnNhWUtJM20zQnJiRnU4WmFRYWFNZGNWbnI4X29RaEV6ZnVzSQ?oc=5",
-   "published": "2026-12-16T16:09:12+00:00",
-   "title": "Celebrity Cruises Plans Its First Nirvana Ship for 2031"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkMyVHpVUjhqeVY2SjlKMFNnQTVaZ2xjcG5jNHRUXy04RnBmTzI4M3Y3YWNNYWIza3RnODdnS25SamVMbzdmTk44OWpHOWVfQ3NPZHlLejdrRmtDUUpSYWZzWmlTam1sT004OXRNWlZBbUlaUkZFcm16N0pMMTAxMHdfZGhJQ1FmY3d3dDdDRy1zNE5jb05R?oc=5",
+   "published": "2026-12-16T17:03:28+00:00",
+   "title": "Celebrity Cruises to debut new ship class in 2031"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUYxbi1ISDZhRUFWbkxIcDNCVU1HMFRyODNBNThzXzgwN1RTUzNJN25QenZxRkp2bGgteElJcXlQeVhjWWJSUDZFYVBXeklCWjVRYjBnRDU0TlpCem9vck1Ubklyc09NRmlQU3FDc3FEWlBKWXAzdllMVnRibXRNWGtyWnNhWUtJM20zQnJiRnU4WmFRYWFNZGNWbnI4X29RaEV6ZnVzSQ?oc=5",
   "names": [],
@@ -5967,11 +5968,17 @@
     "published": "2026-12-16T16:09:12+00:00",
     "source": "deeparrival.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T17:03:28+00:00",
+    "source": "Cruise Trade News",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "deeparrival.com"
+   "deeparrival.com",
+   "Cruise Trade News"
   ],
   "title": "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
   "topic": "Celebrity Cruises new ship class",
@@ -25873,10 +25880,11 @@
   "brk_score": 60,
   "first_seen": "2026-12-16T19:27:13+00:00",
   "headlines": [
-   "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast"
+   "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast",
+   "Over 7,200 fish found at California reefs and shipwrecks on concrete structures"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T19:27:13+00:00",
+  "last_seen": "2026-12-16T19:29:29+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmZjR2VReU1oS3d6aGowUzFOMFI2dmQ3MVctVE9wRTdIQlJVT3YyZDEtSGlVM0JtZUdBSXh2MlF5a3ZIclZwZkVKa0NhV25iTG9KRmJMcmg3eXpnLUtjN3ltMXhhRXVfN000ajlMRzdSaEViWmQ3QXBCSzd3OGRXcU1n?oc=5",
    "published": "2026-12-16T16:00:00+00:00",
@@ -25890,11 +25898,17 @@
     "published": "2026-12-16T16:00:00+00:00",
     "source": "Local News Matters",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T09:52:34+00:00",
+    "source": "FlipItMoney",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
-   "Local News Matters"
+   "Local News Matters",
+   "FlipItMoney"
   ],
   "title": "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast",
   "topic": "Oil leak from 1953 shipwreck",
@@ -32652,28 +32666,30 @@
   "eff": 73,
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
-   "Scientists explore historic sunken ocean liner for the first time"
+   "Scientists explore historic sunken ocean liner for the first time",
+   "Scientists sent cameras and sonar underwater to examine an artificial reef and two shipwrecks off Souther"
   ],
-  "hot": null,
-  "last_seen": "2026-12-15T15:31:57+00:00",
+  "hot": "scientists-explore-historic-sunken-liner",
+  "last_seen": "2026-12-16T19:29:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRXBCSFdwbWp0UnpkbUVxM084NFZ6NHlKQTBzZG9FZGtGd2Q2cTN3SGVxb1I1LWVpOGhSTFRJMXl6aEZWQzk1THNqcXBCVTVUUXB2Ml9JcXQzQWZZS1NLT0RLUWhIWVluTkJv?oc=5",
-   "published": "2026-12-15T15:00:00+00:00",
-   "title": "Scientists explore historic sunken ocean liner for the first time"
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNY1NuTVZjMmtIb1M0SmF1LTFUQnVaSW5aWkpZS1AzdTBmSkstcFgzRDdnZmpKdV9xQUh6RTAzcy13TndSUnRjMkdEb2MyOENsSFg0bmNyZXNkMTM3QTl0b1AyeHVxcy00RkFpX2ZORFQtYkh2UFlXWUMwNDBsS2FaRUxkNFJoOXBlWFQzNHVqaTFjcV85cDB6cFYwTC0xTUZmVVBvaUgweGx4NVh0dG5JUXdzS1lLMmZ4UUZtNHhVNXdfYnoxcXRSZDg5RjFUYkJ4a196NXhPNnQwdnJ1NGRhNmdUS1pkZE9GaTBCRVh5bk9qZGZTS2FKMHlkR0JQbE9IZ1Fta2dGZURYUGluQW13bVR5SzMtbk5UbWhfcDlFbnhMS05ndG95QTlYM3R5UnUzdlIwVlY2WEMwT1MtV2NGZjc5U0hvRzZvZzBuaU91c1hNVHRsaWdVcDROb0pVanVuRF80UWpoUlJKc1hxaTY0UGJYY1JGSGRtUUd4VXpaeFlRR2RBZmNKQVNPbTNVQ3ZWOXFMYVcwOURjQXF3Y3Jz0gGkA0FVX3lxTE5EdlBsMk9VUkJqbWV2OTlnak4takg4MjcwMTFIanRkUktQU20xQnp2M2dqVlZjX25lcHhyTE1vdy1XdnJRci1iVHo5Ml9JTzVWWDhQOTRwOEF0eGlheVBRcTZrbUlvUGhTVV9YMnhvWWJBYjVkVUN5Mm5BUVg1UjFpUDhGTndGa0ZLUXlzSkM1NHNONVBIbWdxa1FCRVlVWTBjalV0czU0dEJoWmhXMVBMYS1GLUFWMXFnbk5yUHQtdjhOaHMtMmpITzYtdzFHM3JjeTAxQXhvZmpJUldTaXNIZ0J1ejI4bWprRFVtSHR0X0JfeEtfd0E0RW01U2Q3Y29KNm1BRnFvY2d6RkFQVFNGX0ZVUUpHdGRWSzNhWk9hRERYam5MTVNDZ0RkdE5TVzNMUFFVRC1uUmFZMEdUSGZyN294VFBsTmxBWldHUTg1T0tnd0dTWGduZlpsMzBDNVFHOHBQN3V0MDNIdUFOMlRDa01tRWFKWjgzM052ZDVROGNfN0FRZmZGOEdkcmtOREQ4TEkxV0w0SGM4SVNmcDhZZTU4bA?oc=5",
+   "published": "2026-12-16T08:55:00+00:00",
+   "title": "Scientists sent cameras and sonar underwater to examine an artificial reef and two shipwrecks off Souther"
   },
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRXBCSFdwbWp0UnpkbUVxM084NFZ6NHlKQTBzZG9FZGtGd2Q2cTN3SGVxb1I1LWVpOGhSTFRJMXl6aEZWQzk1THNqcXBCVTVUUXB2Ml9JcXQzQWZZS1NLT0RLUWhIWVluTkJv?oc=5",
   "names": [],
   "one_line": "Scientists explore a historic sunken ocean liner for the first time.",
   "recent": [
    {
-    "published": "2026-12-15T15:00:00+00:00",
-    "source": "Popular Science",
+    "published": "2026-12-16T08:55:00+00:00",
+    "source": "The Times of India",
     "trade": false
    }
   ],
   "score": 75,
   "sources": [
-   "Popular Science"
+   "Popular Science",
+   "The Times of India"
   ],
   "title": "Scientists explore historic sunken ocean liner for the first time",
   "topic": "Historic sunken ocean liner exploration",
