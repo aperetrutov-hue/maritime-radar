@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 12:55 Vilnius
+# News board — Wed 16 Dec 13:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
