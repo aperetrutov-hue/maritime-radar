@@ -1,5 +1,5 @@
 {
- "ai_calls": 315,
+ "ai_calls": 319,
  "alerts": [],
  "blocked": [
   {
@@ -948,6 +948,27 @@
    "story": "kien-hai-rescued-crew-visit",
    "title": "Kien Hai visits and inquires about the well-being of the three rescued crew members.",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "jappina-mogaru-tanker-car-crash",
+   "title": "Tanker crushes car after highway accident at Jappina Mogaru",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 48,
+   "story": "port-tampa-bay-boat-rescue",
+   "title": "Four people aboard sinking boat rescued near Port Tampa Bay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Container removed from ship following hazardous gas release at Port of Los Angeles",
+   "us": true
   }
  ],
  "morning_sent": true,
