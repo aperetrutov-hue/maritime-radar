@@ -1,5 +1,5 @@
 {
- "ai_calls": 132,
+ "ai_calls": 109,
  "alerts": [],
  "blocked": [
   {
@@ -33,8 +33,8 @@
    "title": "BGB member shot in KNF attack in Bandarban, airlifted to CMH"
   },
   {
-   "conf": 85,
-   "reason": "Tanker security issues connected to Middle East conflict and OPEC+ policy",
+   "conf": 90,
+   "reason": "Tanker security issues directly linked to maritime attacks in regional conflict zones",
    "title": "Saudi minister: No new Opec+ quotas until tanker security problems resolved"
   }
  ],
@@ -314,7 +314,14 @@
   },
   {
    "breaking": false,
-   "score": 30,
+   "score": 0,
+   "story": "lehigh-valley-quarterback-commitment",
+   "title": "Lehigh Valley football: Record-breaking quarterback changes college commitment",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
    "story": "orca-conservation-dogs-salmon",
    "title": "Why Poop-sniffing Dogs Are Saving Endangered Southern Resident Orcas",
    "us": true
@@ -328,14 +335,14 @@
   },
   {
    "breaking": false,
-   "score": 25,
+   "score": 20,
    "story": "india-hydrogen-containership-launch",
    "title": "World’s First Hydrogen-Powered Short-Sea Container Vessel Launched",
    "us": false
   },
   {
    "breaking": true,
-   "score": 0,
+   "score": 5,
    "story": "jfk-plane-collision",
    "title": "Injuries Reported After Two Planes Collide at JFK Airport",
    "us": true
@@ -348,32 +355,60 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 3,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Air Traffic Control: Six workers fired after LaGuardia audit",
+   "us": true
+  },
+  {
    "breaking": true,
-   "score": 50,
+   "score": 45,
    "story": "twin-span-bridge-rescue",
    "title": "Coast Guard rescues man from water near Twin Spans Bridge",
    "us": true
   },
   {
    "breaking": false,
-   "score": 30,
-   "story": "china-deep-sea-exploration",
+   "score": 25,
+   "story": "china-crewed-deep-sea-breakthroughs",
    "title": "China achieves breakthroughs in crewed deep-sea exploration",
    "us": false
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "us-army-unmanned-vessel-saronic",
+   "score": 32,
+   "story": "us-army-saronic-unmanned-vessel",
    "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
    "us": true
   },
   {
-   "breaking": true,
+   "breaking": false,
+   "score": 3,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "2 La Guardia air traffic controllers who left their shifts early before deadly plane collision in March are fired",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 3,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash",
+   "us": true
+  },
+  {
+   "breaking": false,
    "score": 0,
-   "story": "china-icy-road-car-crash",
+   "story": "china-icy-road-car-slide",
    "title": "Car slides out of control down icy mountain road in China",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "carlin-tunnel-truck-fire-rescue",
+   "title": "Video shows Nevada police rescuing truck driver from Carlin Tunnel ‘moments before fire engulfed scene’",
+   "us": true
   }
  ],
  "morning_sent": false,
