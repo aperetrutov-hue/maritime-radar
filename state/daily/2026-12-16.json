@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 252,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,11 @@
    "conf": 95,
    "reason": "Iranian gunboat targeting a container ship off the coast of Oman in an active conflict context.",
    "title": "Iranian gunboat targets container ship off Oman coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran threatens two-year Hormuz ban for ships calling at Israel"
   }
  ],
  "items": [
