@@ -1,62 +1,59 @@
-# News board — Wed 16 Dec 10:28 Vilnius
+# News board — Wed 16 Dec 10:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
-- **88** 🇺🇸 🎥 📨 sent **JFK Airport plane collision** — El Al and Delta Endeavor planes clip tails on the ground at New York's JFK airport, resulting in 3 injuries and passenger evacuation.
-  - Angle: Two Planes Collide on Tarmac at JFK Airport Leaving 3 Injured · Show: airport tarmac aftermath · Next: FAA investigation update
-  - 77 outlets · first report 26 h ago · YT best: ABC News 47K in 4h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNakhTTTA1UDRTYkpGUWgwR3hLUXNEVk5OdUlhMzZjZmpqYUdSU09RXzI5cFRDcllnMGwyUWtKcFRlUzA1VW96bUtRZXlza2NuMWNySWQ1bnM5bnA0cG9rSk9WMzJ1WXdUOWJCNHFBUDIyUmRVeGRVeWtNcFdXbzZqTFZfVQ?oc=5)
+- **88** 🇺🇸 🎥 📨 sent **JFK Airport plane collision** — Three people were injured after two planes clipped tails on the tarmac at John F. Kennedy International Airport.
+  - Angle: 2 Planes Collide on Tarmac at JFK Airport · Show: tarmac aftermath · Next: FAA investigation update
+  - 77 outlets · first report 26 h ago · YT best: ABC News 47K in 4h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmtnU0hiQkE3RElmbUY3RWhJSUEwOFk0d0xXeE1OMlhRcVdoOWhCc2UzOVdQR2tYUlBxSXpYSXhMWjhLZzdSa2FhT2dVaktxanpTaURiN19zdXpXdzBxaE9QRDMtVE13M3F5V3hFb3hXLTZrOXVJMTRTZHJnWkpaUmVYSnJHQ0RhS2NMWDJYbjEtV3prMFRrdTZYYzB4OEVnT1NJclB2M0RNQnZiLWNtTw?oc=5)
 - **88** 🇺🇸 📹 **LaGuardia air traffic controllers fired** — Two LaGuardia air traffic controllers were fired for leaving early on the night an Air Canada jet collided with a truck, killing 2 pilots.
   - Angle: LaGuardia Air Traffic Controllers Fired After Fatal Crash · Show: press conference · Next: NTSB preliminary accident report
   - 47 outlets · first report 8 h ago · YT best: Eyewitness News ABC7NY 202K in 4h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUwzZUdYMEpsMXllRnpxTXptYXoyelJrZXFySWc1RGU4aXo0ck13WVR1VC1fQ2UwSmpOQS1KaFJnbjNiX2NXOWlDZ2xEdUwtaXNwSlV2c3RObFhaaXZFM0xZVUt4MDZzQzRjU2RLWmFJQ25DQUJtTDYxckVQRTFDQjdjSEkyaVIxLV9UbFFyZE5xMHB6SmpBUHd3?oc=5)
-- **82** 🇺🇸 📹 📨 sent **LaGuardia air traffic controllers fired** — Two air traffic controllers are fired for leaving early on the night a jet struck a truck and killed 2 Air Canada pilots in LaGuardia.
-  - Angle: 2 Air Traffic Controllers Fired After Deadly LaGuardia Crash · Show: press conference and news · Next: NTSB preliminary report
-  - 76 outlets · first report 8 h ago · YT best: Eyewitness News ABC7NY 184K in 4h · [news](https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378)
-- **66** 🇺🇸 📹 **Newnan Coweta County plane crash** — One person was killed when a small plane crashed onto a CSX railway line near Newnan-Coweta County Airport in Georgia.
-  - Angle: Pilot Killed After Small Plane Crashes Onto CSX Railway in Georgia · Show: wreckage on railway · Next: NTSB preliminary crash report
-  - 12 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxORklKeDhRM1ppQUkybm90Y3BDYUNfdWNRZjAtQUdHWGg1MHU3SGctY2FiT1JqREZhZHhNM2RkcTdvNE9OTDQtbzd1U205b1owc3hLdGJrUFpheXhQd19RdXNJZkhQeFJJTWRaTFUxR2pzaGlic1RiZVliM0dMLU1sLUhBX2h3czU4RWp1Y0p2RHF3X1dFSHFpZTVfNnMyVVhjS3dFLVpvSkdpdl9JTlRLdA?oc=5)
-- **66** 🇺🇸 📹 **Washington Dulles severe turbulence** — Severe turbulence near Washington Dulles forces at least 5 passenger jets to declare emergencies and prompts thunderstorm ground stops.
-  - Angle: Severe Turbulence Near Washington Dulles Forces 5 Emergency Declarations · Show: airport emergency ground stops · Next: FAA weather incident report
-  - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0xhRzlrQXdacHpseVFqRTRlc0lydGdSWFZSNGVNTy02WGdZT0Qtb1BtRlZGUFJCMjJxS3V1Y0dIVmFsakVkR0NMZmRWM3d0MjJnckRzbjdYaG9JSFpENzBPVW1JRkpwU0Uyc1NvQ3lDMHdGY2VZeXllV2o1bEM2Mkt1UkhWaVZDcS0xU0JFM3RoRlg2THY5SFAxaUMyTTl4bFZOZ3FLbHlEa1JUcTNCOW9POFdrdTNYVlBxdERBRnJaN3JwN0J3Z0VJMERmLUk?oc=5)
-- **60** 🇺🇸 📹 **Cape Cod pedestrian crash helicopter** — A 17-year-old girl was taken to a trauma center by a medical helicopter following a pedestrian crash on Cape Cod.
-  - Angle: 17-Year-Old Girl Flown to Trauma Center After Cape Cod Pedestrian Crash · Show: medical helicopter · Next: Condition update
-  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjVjMGM0QUVZNDNVTG4yc05nc0JTcEd5YUZXWXdPY2VNMHI5U0ZOUXFjdzFmTkRRTFZKV2dWd1Rkd3I0UzdEbDI2UEVNQUEtc0FuMjAyeXRiM3JyaHd3TlFXUy1UaVJDRFZJV3U1amFtSTlLSlpQTDJNWlU3NXpYQmotZTN6SDU4TmpPdDFDVWx5S3Q2b05PQ3RtR2haSEZBN1V3SXZzRXp2YVNHemRUTk5EOEZmMlZDTmFmX0J0d0l4YmxrZDk5SnM5dzFrUzRVY1VsU3FsWjdVWlNP?oc=5)
-- **60** 🇺🇸 📹 **Delta emergency landing Jacksonville** — An Atlanta-bound Delta flight makes an emergency landing in Jacksonville due to a cabin pressure issue.
-  - Angle: Atlanta-Bound Delta Flight Makes Emergency Landing in Jacksonville · Show: airplane on tarmac · Next: Airline maintenance report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRTBtT3RlTmxkdFkwQ05YZ0k5SnBVenBCNUJHLTRsd1Q4cHIzZWhvVW5xNGxpeUg2VlptZFlic1FXZ1pUZ25HUWxpb2xhZVZfcWFKcDBRQVJ6NmRoSWtPeVdpUFpiZTdlWFRFSTZoSjRjTk1Ka2RVZFotVG9SOUhLVnctSFVHUHNKVE94eG5wS1o1a2lpNl9iLXZ6LW9SNHY0M05KU2ZKZ1BsUlVlMUhCOFNCQkM1OHVDLXNCVTlNa2xzQ2tyY092dlVzbFF5cHlyRG9vR3kyNzdfYTlzbFVNMWd5LWY2WUpyLXZ4ZzBzMjJJZXZka2tjcFltRk0xZw?oc=5)
-- **60** 🇺🇸 📹 **New Hampshire plane crash FAA report** — Officials identify the pilot of a missing plane as search efforts resume in northern New Hampshire.
-  - Angle: Officials Identify Pilot of Missing Plane As Search Resumes in New Hampshire · Show: aerial search in snowy mountains · Next: Recovery operations update
+- **82** 🇺🇸 📹 📨 sent **LaGuardia crash air traffic controllers fired** — Two LaGuardia air traffic controllers were fired for leaving their shift early on the night of the fatal plane crash.
+  - Angle: 2 Air Traffic Controllers Fired After Deadly LaGuardia Crash · Show: press conference · Next: NTSB final report
+  - 80 outlets · first report 9 h ago · YT best: Eyewitness News ABC7NY 228K in 4.4h · [news](https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378)
+- **66** 🇺🇸 📹 **New Hampshire missing plane search** — Officials identify the pilot of a missing plane as search efforts resume in northern New Hampshire.
+  - Angle: Pilot Identified as Search Resumes for Missing New Hampshire Plane · Show: search operation · Next: Wreckage discovery update
   - 8 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0VYNmh2ZWRicHBtRkVuVTNBV1RveVZLRU1zYkp3THp5SjhqZnlGQ3liS3dYZGdQMTZDV3dtN3ZvaDhTQll2NFRDdWotenhNR0ZGc2RJcTJwNlp4U2ZNOE9VSzdaS2VlSE9zWnVnSHo0dlJRSVNYenctX3JxUXJaR0VoVV9RemlGTUM3aFNDdw?oc=5)
-- **60** 🇺🇸 📹 **Aviation safety bill push** — NTSB and families of Flight 5342 crash victims push the House to pass aviation safety legislation.
-  - Angle: Families of Plane Crash Victims Urge Congress to Pass Aviation Safety Bill · Show: press conference and Capitol · Next: Congressional vote on aviation safety bill
+- **66** 🇺🇸 📹 **Newnan Coweta County plane crash** — One person was killed when a small plane crashed onto a CSX railway near the Newnan-Coweta County Airport in Georgia.
+  - Angle: Pilot Killed in Fiery Plane Crash Near Newnan Railway · Show: crash site wreckage · Next: NTSB preliminary report
+  - 12 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkFxdDFaUm56X3RmVTk1XzA3Qlp0bFgtdGFFTExib2N5cklfQ2ItOUVzejdZNDNqM2sxVVE4YzNTM2FIZmZNSTdRS1FRNXBsRXBYRHY1UXd0SGJ2N1BBb1lMR0dQTVhxYlFZN29yeEk0QmdUUEh0Q3hQOXpWTXRIUFlyVHNsOVg5RmctVG5YdDhSUGtTeF8zNWJ0bw?oc=5)
+- **66** 🇺🇸 📹 **Washington Dulles severe turbulence** — Severe turbulence near Washington Dulles forced five passenger jets to declare emergencies and triggered ground stops.
+  - Angle: Severe Turbulence Near Washington Dulles Forces 5 Emergency Declarations · Show: weather radar photos · Next: FAA turbulence report
+  - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0xhRzlrQXdacHpseVFqRTRlc0lydGdSWFZSNGVNTy02WGdZT0Qtb1BtRlZGUFJCMjJxS3V1Y0dIVmFsakVkR0NMZmRWM3d0MjJnckRzbjdYaG9JSFpENzBPVW1JRkpwU0Uyc1NvQ3lDMHdGY2VZeXllV2o1bEM2Mkt1UkhWaVZDcS0xU0JFM3RoRlg2THY5SFAxaUMyTTl4bFZOZ3FLbHlEa1JUcTNCOW9POFdrdTNYVlBxdERBRnJaN3JwN0J3Z0VJMERmLUk?oc=5)
+- **60** 🇺🇸 📹 **Delta flight emergency landing Jacksonville** — An Atlanta-bound Delta flight makes an emergency landing in Jacksonville due to a cabin pressure issue.
+  - Angle: Atlanta-Bound Delta Flight Makes Emergency Landing in Jacksonville · Show: airport tarmac · Next: FAA incident report
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRTBtT3RlTmxkdFkwQ05YZ0k5SnBVenBCNUJHLTRsd1Q4cHIzZWhvVW5xNGxpeUg2VlptZFlic1FXZ1pUZ25HUWxpb2xhZVZfcWFKcDBRQVJ6NmRoSWtPeVdpUFpiZTdlWFRFSTZoSjRjTk1Ka2RVZFotVG9SOUhLVnctSFVHUHNKVE94eG5wS1o1a2lpNl9iLXZ6LW9SNHY0M05KU2ZKZ1BsUlVlMUhCOFNCQkM1OHVDLXNCVTlNa2xzQ2tyY092dlVzbFF5cHlyRG9vR3kyNzdfYTlzbFVNMWd5LWY2WUpyLXZ4ZzBzMjJJZXZka2tjcFltRk0xZw?oc=5)
+- **60** 🇺🇸 📹 **Aviation safety bill push** — Families of victims killed in plane crashes and the NTSB are urging the House to pass new aviation safety legislation.
+  - Angle: Families Push Congress for Aviation Safety Legislation · Show: press conference · Next: Congressional hearing
   - 27 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1ZVaFI5Vmh2aUVncllzZmlaYUxReDlfaVktWmcyQzJPQl9TT1ROSk5YOVM1LVVFWEJ2czduekF3WWFiMnZ4Y0dXalU0TGh3cFhuWll4bFA3YktKR3ZKVlZ1X2s1ZjVCbTFINGJQZHlGemhpYk0zeG5GSkR5MzhKWGcwall2b1NwZnR4MlJuNUhTYVloX3E3aA?oc=5)
-- **58** 📹 **Air India crash probe report court** — India's Supreme Court orders the final crash report for Air India Flight 171 submitted in a sealed cover.
-  - Angle: India Supreme Court Orders Air India Crash Final Report Submitted in Sealed Cover · Show: courtroom documents · Next: Court decision on public release
-  - 59 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vOVZPUzVWYUlZeWNvQzROUmEwaGhSRVZmbEZyU1BYWnliSVB4anZpcm4zX1VmZ0tpbmxaX0puUmw2MkZ3N2lxSWY4WUdTRjVjSHpFWG04cFRPNnNrOTM0aDVNV2pfNWJYQm5pS3FJVGxMZzA?oc=5)
+- **58** 📹 **Air India crash report court** — India's top court asks for the Air India crash probe report to be submitted confidentially.
+  - Angle: Top Court Asks for Air India Crash Report to Be Submitted Confidentially · Show: court documents · Next: Court ruling on public release
+  - 59 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TkctWTJJWVRHeWNNWlpJa1poT2x2dG11SzE3TUljcW9ya21JS3hDZHNCOHJpYXRhMWI2MXZmRzdDT09fMGJOR2tGbmVtTEpuYjVkdG0zYmptMHc?oc=5)
 - **56** 📹 **TV star plane crash Spain** — The bodies of a TV star, his girlfriend, and his brother were found trapped inside plane wreckage in the sea off Spain after a week-long search.
   - Angle: Bodies of TV Star, Girlfriend and Brother Found in Sea Plane Wreckage Off Spain · Show: sea wreckage recovery · Next: Crash investigation findings
-  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdllLZ21kdG9LVWNTNUxnX01xdTl4elRURWgzaFo2NVMxNlROdEdYN2JsdzRTU2dleDV1eWszcHMtWUNkalVHNzJhV01oTVNXVE1oaHlTeUdGZk1wNFpISy0yOFZ2WnF4T3ZJNEdkbjM?oc=5)
+  - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdllLZ21kdG9LVWNTNUxnX01xdTl4elRURWgzaFo2NVMxNlROdEdYN2JsdzRTU2dleDV1eWszcHMtWUNkalVHNzJhV01oTVNXVE1oaHlTeUdGZk1wNFpISy0yOFZ2WnF4T3ZJNEdkbjM?oc=5)
 - **55** 🇺🇸 **Anchorage plane crash remains returned** — An Anchorage woman finally brought her husband's remains home months after a fatal plane crash.
   - Angle: Anchorage Woman Brings Husband’s Remains Home Months After Fatal Plane Crash · Show: family interview photos
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2JVRVpYcGREYkUtSml5bzlEbkxUM1pOUWF2QnlfT24wV2VETEcxMXJZM3ZhdzFWUnU0Q182d3VoZWJnMnNEWnlmVktreURCNGp5b1VwTVpIaUpDN3F3Y1hkRHI3YmpINVdVQTlwNTNyLVpXX0JzbkV2Qjg3SkprRVFORHlmT25rS1ZCS1RfNHFBbEhIcnFuYnRWZlU3QmlsTXJtR09TT0M3NG80WFViWEZvekZXRlhYaUExTDYzd2tXcDlyTEE?oc=5)
+  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2JVRVpYcGREYkUtSml5bzlEbkxUM1pOUWF2QnlfT24wV2VETEcxMXJZM3ZhdzFWUnU0Q182d3VoZWJnMnNEWnlmVktreURCNGp5b1VwTVpIaUpDN3F3Y1hkRHI3YmpINVdVQTlwNTNyLVpXX0JzbkV2Qjg3SkprRVFORHlmT25rS1ZCS1RfNHFBbEhIcnFuYnRWZlU3QmlsTXJtR09TT0M3NG80WFViWEZvekZXRlhYaUExTDYzd2tXcDlyTEE?oc=5)
 - **52** 🎥 **Airbus A350F prototype test flight** — Airbus ramped up its freighter trials as the second A350F prototype aircraft took to the skies over Toulouse for testing.
   - Angle: Airbus Flies Second A350F Freighter Prototype in Toulouse Test Campaign · Show: prototype aircraft in flight · Next: Additional flight test milestones
-  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2R3g5c3hGM3FUUk1pV3hNRnNaaWF3VmFPaWFhV0djbVVIdUJQLUFtenRFbU9vejBJRnV2dm1TOUE5QzBOcGZwa0VMVGUzZzlGcUlaaGRWMmM1MzIwZkVoVzI1X05KZVZlZ25CR1BSVE1EcEJEREw4?oc=5)
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2R3g5c3hGM3FUUk1pV3hNRnNaaWF3VmFPaWFhV0djbVVIdUJQLUFtenRFbU9vejBJRnV2dm1TOUE5QzBOcGZwa0VMVGUzZzlGcUlaaGRWMmM1MzIwZkVoVzI1X05KZVZlZ25CR1BSVE1EcEJEREw4?oc=5)
 - **47** 🇺🇸 **Boeing 777X GE9X engine seal failure** — Boeing's 777X program faces new risks after the GE9X engine seal fix failed recent engineering tests.
   - Angle: Boeing 777X Faces Fresh Risk After GE9X Engine Seal Fix Fails Testing · Show: engine testing photos · Next: Boeing certification update
-  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXdnQkxQLXEwZklvTWQtdnVXZjBWNlA3aXZIMHZudXVMWmR6ekJBX3hSS1dscEhCMlVVLUdETzZabHcxMlA4dEhaNWZSb1Y0S3RGWnVnZDRERGduY0hoWnUyWWFaWWVQblNiSDdtbVpWeXEwaklSZjBuaGtXSWFYMmkwdEtTbmdHSlg5Uy1R?oc=5)
+  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXdnQkxQLXEwZklvTWQtdnVXZjBWNlA3aXZIMHZudXVMWmR6ekJBX3hSS1dscEhCMlVVLUdETzZabHcxMlA4dEhaNWZSb1Y0S3RGWnVnZDRERGduY0hoWnUyWWFaWWVQblNiSDdtbVpWeXEwaklSZjBuaGtXSWFYMmkwdEtTbmdHSlg5Uy1R?oc=5)
 - **47** 🇺🇸 **US supersonic flight ban legislation** — The US Senate passed a bill ordering the FAA to lift the long-standing ban on commercial supersonic flight.
   - Angle: US Senate Passes Legislation Ordering FAA to End Decades-Old Supersonic Flight Ban · Show: congressional documents · Next: House consideration of supersonic flight bill
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmMwS3g1SEVCRzhWU0drbUs5YTlOemcyYnhpdEh3ekoyRXJaaERoNG1NSy1TVzJ3RDZ2NzNRai1BbW01OV93WG9kaWNHWl9penFrLTFCS2FHdVpybjRfUE16ZWJReFdid1VqdXNaVDlROFVlMFY3YzJsLWtfdTB2TW95Tk9Sdw?oc=5)
-- **45** 📹 **Union Minister Murlidhar Mohol emergency landing** — A chartered plane carrying Union Minister Murlidhar Mohol made an emergency landing in Kolhapur due to a technical glitch.
-  - Angle: Union Minister Murlidhar Mohol's Plane Makes Emergency Landing · Show: plane on tarmac · Next: Aviation authority probe report
+- **45** 📹 **Murlidhar Mohol emergency landing** — A plane carrying Union Minister Murlidhar Mohol makes an emergency landing in Kolhapur after a technical glitch.
+  - Angle: Union Minister's Plane Makes Emergency Landing After Glitch · Show: plane on tarmac · Next: Aviation authority probe report
   - 41 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGltVUVMVUpUNjM0N1U5b0J5eHNoeVo4amM5MFlRRFA5Y3VCeEI2TjdqTklkSFVNeEdPQXY4TWdqWTJNSG5EdTlwYk5QdVh0V3VLR3JUSm1nbEZLOHFGZ1RNUkZEbEswV2J2WWFoaVgtX3hZS3ptbFVrMzVrSVFCS19qZ3NhN3VhLWViMGlnLXREanQ1bEpxUHFQUm92c19zVDZFdUxod2FzOXpRVlhKdVpiWUdDSTJqdGRCand6aDBXODAyS05ZeTRrTDhCUHY0dmFwTldhZnVRa3hYZnFkZmRqNG5QM2stSVNSalpxakJIYmFSXzRSeTdrOA?oc=5)
 - **45** 📹 **Poland light aircraft crash** — Two people are killed when a light aircraft crashes in southeastern Poland.
   - Angle: Two Killed in Light Aircraft Crash in Southeastern Poland · Show: crash wreckage site · Next: investigation findings
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1BiaS1kZ3NFbXRtVEw5NFlyUndxblVNb2JKUHBoMFpYVlBOV2JLRHdxdmtjd0ozTldUUW9qUnJDcUd3RnZUa004NTNGRDFoYWlLM09wcFVRQVhQVVFJazdhTlZ3N2RROXBJSVR6X3VtNGNfSHRPTmdKQUhqS1JMbVQ5VGpHSVI0YzF1cXlxYU9kbkE?oc=5)
 - **44** 🇺🇸 📹 **Boeing 737 MAX Southwest delivery** — Boeing delivers its first 737 MAX 7 to Southwest Airlines following years of regulatory delays.
   - Angle: Boeing Delivers First 737 MAX 7 to Southwest Airlines After Years of Delays · Show: Boeing 737 MAX airplane
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWHZxbmR6YVFHcHNrYWpEc1ZycFVxYmZ1UElvSVhPWHZ4REJ0T3UwSFBOMVhuRzZfTXVZOV9JVU5DMllNNlVSeGc3cklWbjc1STh2eTk5bUpYYk1jeUlTdnBBNGlUcHJNWlBucjlETWx6VWJBZ01uaXF1T2tld3FEZmpTVi02NUxHdUxMLXVGV0xnbTNWTkNybUMzek56clhoVDRfQnVLcjRtTEtkSG55eC1OUGpvc0F4bjhpR3F6U3VmdjZZWnFteTRQQmxldk45OS1udjl3?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWHZxbmR6YVFHcHNrYWpEc1ZycFVxYmZ1UElvSVhPWHZ4REJ0T3UwSFBOMVhuRzZfTXVZOV9JVU5DMllNNlVSeGc3cklWbjc1STh2eTk5bUpYYk1jeUlTdnBBNGlUcHJNWlBucjlETWx6VWJBZ01uaXF1T2tld3FEZmpTVi02NUxHdUxMLXVGV0xnbTNWTkNybUMzek56clhoVDRfQnVLcjRtTEtkSG55eC1OUGpvc0F4bjhpR3F6U3VmdjZZWnFteTRQQmxldk45OS1udjl3?oc=5)
 - **41** 🇺🇸 **Plane abruptly aborts landing at LAX due to animal on runway** — A Delta Air Lines flight was forced to abort its landing at LAX after an animal was spotted on the active runway.
   - Angle: Delta Plane Abruptly Aborts Landing at LAX After Animal Spotted on Runway · Show: runway footage
   - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcE1iRklwN2EzRHdWQ2M3U2dVSXpCQVlZeGF3WF8yWEptVTdiMnRmUkdBSFZYM1B1Qi1jRXF1bVN4QkVOd2tCQnY0NFBDMWF0ZnJacEkwTnNnVEZSVzJwNjJwampuTk1BUm4yM0pnVmZqOTF1b3ZiZlk5RVNheFg4YUZhc29Vakw0MXVzbGhR?oc=5)
