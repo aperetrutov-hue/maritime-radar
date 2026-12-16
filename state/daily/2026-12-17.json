@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,11 @@
    "conf": 80,
    "reason": "Connected to Iran shipping sanctions and shadow fleet monitoring related to geopolitical conflict",
    "title": "Iran Shipping Update – December 16, 2026"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker strike and sinking off Djibouti connected to regional armed conflict.",
+   "title": "Djibouti tanker sinks after strike, with four crew reported missing"
   }
  ],
  "items": [
@@ -375,6 +380,55 @@
    "story": "grand-pre-fatal-crash-charges",
    "title": "18-year-old charged after fatal crash in Grand Pré, N.S.",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "royal-caribbean-passenger-overboard-footage",
+   "title": "Search begins for passenger reported overboard from cruise ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Reports Learjet Broke Apart During Florida Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "steamship-authority-ferry-grounding",
+   "title": "Repairs to Steamship Authority ferry will cost more than $300,000 after running aground",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Live Florida updates: NTSB preliminary report on Learjet crash that killed 9",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-toledo-shooting-guilty-plea",
+   "title": "Man pleads guilty to murder in shooting that killed car passenger in South Toledo",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "holiday-flotilla-boat-sinks",
+   "title": "Couple faces thousands in repairs after holiday flotilla boat sinks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-united-states-reef",
+   "title": "Dive Program at FSU Panama City receives donation of $91k for SS United States reef research",
+   "us": true
   }
  ],
  "morning_sent": false,
