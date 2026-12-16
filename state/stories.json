@@ -3526,42 +3526,6 @@
   "topic": "Bradenton Beach sailboat fire",
   "us": true
  },
- "bradenton-shooting-suspect-arrested-jamaica": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T11:46:49+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "Fatal Bradenton shooting suspect caught in Jamaica, deputies say. What to know"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:46:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejBoVW1lQnItSkxERGxoZ3lmUjN3RmYzOE9iZVE1eGVYQ0tpYVREU3Y3YlhzWU5xTkdZX3RxUzhBcDB0RzBaSlJCSm9Jd1lOVFpFV3hFajRZTzh6cGpmTDRxaU9fbVRaV0JHU183Q29CMWhjRmtTbDM5NjN4T1ZUVV9DZVVzNk53QkJzVTBOb3pvN3l6R3JQUzhnTFh0ZzFIMnhiWnZmQUdMMS1WNHhmb2hSNmFQR3QzaWlhdGFfYl9UZWFSZEN6eUNtQ0Qxb3cyN0xBTV8zV3o?oc=5",
-   "published": "2026-12-09T10:50:23+00:00",
-   "title": "Fatal Bradenton shooting suspect caught in Jamaica, deputies say. What to know"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejBoVW1lQnItSkxERGxoZ3lmUjN3RmYzOE9iZVE1eGVYQ0tpYVREU3Y3YlhzWU5xTkdZX3RxUzhBcDB0RzBaSlJCSm9Jd1lOVFpFV3hFajRZTzh6cGpmTDRxaU9fbVRaV0JHU183Q29CMWhjRmtTbDM5NjN4T1ZUVV9DZVVzNk53QkJzVTBOb3pvN3l6R3JQUzhnTFh0ZzFIMnhiWnZmQUdMMS1WNHhmb2hSNmFQR3QzaWlhdGFfYl9UZWFSZEN6eUNtQ0Qxb3cyN0xBTV8zV3o?oc=5",
-  "names": [],
-  "one_line": "A suspect wanted in connection with a fatal Bradenton shooting was captured in Jamaica.",
-  "recent": [
-   {
-    "published": "2026-12-09T10:50:23+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Fatal Bradenton shooting suspect caught in Jamaica, deputies say. What to know",
-  "topic": "Bradenton shooting suspect arrested",
-  "us": true
- },
  "brazen-drive-by-shooting-n2": {
   "alerted": null,
   "big_sent": false,
@@ -7599,6 +7563,41 @@
   "topic": "Coast Guard illegal fishing reporting",
   "us": true
  },
+ "coast-guard-izmir-migrant-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T11:51:41+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-16T11:51:41+00:00",
+  "headlines": [
+   "Coast Guard rescues 44 migrants off İzmir, 16 held on land"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T11:51:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVBYSXJiQi1NTWJEb2pKdjZ0VUhPT29ORm5OSU5mZjBCVk1qeEtSd0RCSTRBb2o2MmVNM1prUmxIczN6OUI5M0dVMDNlMUlWcDFaZEh1THdSQkt1c0pkNzJrbU44OVk3MWx2dEFkWTVIRjM2aDgzNEJ0OFQ5UmFTSjdJQjFXUVZRT0ZwZnBDYzk1YzZGNnpITjZzcGxVSGM?oc=5",
+   "published": "2026-12-16T05:52:14+00:00",
+   "title": "Coast Guard rescues 44 migrants off İzmir, 16 held on land"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVBYSXJiQi1NTWJEb2pKdjZ0VUhPT29ORm5OSU5mZjBCVk1qeEtSd0RCSTRBb2o2MmVNM1prUmxIczN6OUI5M0dVMDNlMUlWcDFaZEh1THdSQkt1c0pkNzJrbU44OVk3MWx2dEFkWTVIRjM2aDgzNEJ0OFQ5UmFTSjdJQjFXUVZRT0ZwZnBDYzk1YzZGNnpITjZzcGxVSGM?oc=5",
+  "names": [],
+  "one_line": "The Turkish Coast Guard rescued 44 migrants off the coast of Izmir.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:52:14+00:00",
+    "source": "Hürriyet Daily News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Hürriyet Daily News"
+  ],
+  "title": "Coast Guard rescues 44 migrants off İzmir, 16 held on land",
+  "topic": "Coast Guard Izmir migrant rescue",
+  "us": false
+ },
  "coast-guard-medevac-cruise-ship": {
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
@@ -11476,6 +11475,39 @@
   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
   "topic": "Ethanol engines for bulk carriers",
   "us": false
+ },
+ "explora-ii-canary-islands-itinerary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T11:51:41+00:00",
+  "headlines": [
+   "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T11:51:41+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/explora-adjusts-canary-islands-itinerary-due-to-adverse-weather/",
+   "published": "2026-12-16T11:31:26+00:00",
+   "title": "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/explora-adjusts-canary-islands-itinerary-due-to-adverse-weather/",
+  "names": [],
+  "one_line": "Explora Journeys adjusted the Explora II itinerary due to adverse weather in the Canary Islands.",
+  "recent": [
+   {
+    "published": "2026-12-16T11:31:26+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather",
+  "topic": "Explora II Canary Islands weather diversion",
+  "us": true
  },
  "eymard-marine-steel-city-tug": {
   "alerted": null,
@@ -16899,42 +16931,6 @@
   "topic": "Massive warehouse fire Indonesia",
   "us": false
  },
- "inland-vessel-sinks-germany-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T11:46:49+00:00",
-  "brk_score": 45,
-  "eff": -18,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "Inland vessel sinks following collision in Germany"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:46:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00UkpZR3pzekdIZUZDRVdkT1RxejloTi0wN3ZPYlJDS1dYbDhpZ1prZWNIbFFPR19CaE9sR1RfeHRQQ096ajBzNkpTcXNpUlNvWDA0cWtLcF9tajVYVzBwWHp0VXotZHBVR0lta0E5cGFnRS05My1mRWxDc2F4S2s?oc=5",
-   "published": "2026-12-09T11:30:02+00:00",
-   "title": "Inland vessel sinks following collision in Germany"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00UkpZR3pzekdIZUZDRVdkT1RxejloTi0wN3ZPYlJDS1dYbDhpZ1prZWNIbFFPR19CaE9sR1RfeHRQQ096ajBzNkpTcXNpUlNvWDA0cWtLcF9tajVYVzBwWHp0VXotZHBVR0lta0E5cGFnRS05My1mRWxDc2F4S2s?oc=5",
-  "names": [],
-  "one_line": "An inland vessel sank following a collision in Germany.",
-  "recent": [
-   {
-    "published": "2026-12-09T11:30:02+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Inland vessel sinks following collision in Germany",
-  "topic": "Inland vessel sinks in Germany",
-  "us": false
- },
  "interstate-76-portage-county-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18875,19 +18871,19 @@
   "eff": 40,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "Air Traffic Control: Six workers fired after LaGuardia audit",
-   "2 La Guardia air traffic controllers who left their shifts early before deadly plane collision in March are fired",
    "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash",
    "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA",
    "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety",
-   "FAA Faces Timekeeping Scandal After Fatal LaGuardia Collision as Six Air Traffic Controllers Are Dismissed"
+   "FAA Faces Timekeeping Scandal After Fatal LaGuardia Collision as Six Air Traffic Controllers Are Dismissed",
+   "Two controllers fired over deadly LaGuardia Airport crash",
+   "LaGuardia air traffic controllers left early on night of deadly crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T11:15:13+00:00",
+  "last_seen": "2026-12-16T11:51:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFF5TkxSMHZvZnQ0aXFUTm9zVEhYX0dleTZMbVBCZTVDQVk0TmZTTFB5cVVScXZGdGdfMGFSNFFUakN6cFFGWElScjFZRjZ2OVZod2ZrLWl0VEJCcVcwdjFSb1dNRW91cHFfcU9WajBvT3M5QmNiREhxUjNnMDVCNXN3cXBVcmZ0Ym9BV1RnMEFsa2NwRXhVZ0RHQkhudXRBc0VwLWlDdVI1RWdqSGRLd3k4VHQxRkJOU2ltUUszcjQyMGNLUzJrb05zWWtBbUc2Y2E2RVVUaw?oc=5",
-   "published": "2026-12-16T10:47:59+00:00",
-   "title": "FAA Faces Timekeeping Scandal After Fatal LaGuardia Collision as Six Air Traffic Controllers Are Dismissed"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0dKTXRQMG52V0s4YjlZNHNic0pvYk50c3VjQkJrVWNzamtZaHItaXhrX05sRnJnaTFZd1dQNDJvQ2xMVHJYclo5b0Q3WktEVEZYeWxzLW9oVzJsRms4QXB1Y3lQbFlRaEtPUkxaN0hsSVBYQjhFZGJnNnROR0Vmd3h4SjBOUmZGRGZuYlh6ZnZoSW9jdXNRd2o3aW9rV0k?oc=5",
+   "published": "2026-12-16T11:18:00+00:00",
+   "title": "LaGuardia air traffic controllers left early on night of deadly crash"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
   "names": [],
@@ -18927,6 +18923,16 @@
     "published": "2026-12-16T10:47:59+00:00",
     "source": "FL360aero",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T10:14:52+00:00",
+    "source": "Ticker News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T11:18:00+00:00",
+    "source": "The Independent",
+    "trade": false
    }
   ],
   "score": 40,
@@ -18938,7 +18944,9 @@
    "Howl.Link",
    "Newsweek",
    "ИФЗ РАН",
-   "FL360aero"
+   "FL360aero",
+   "Ticker News",
+   "The Independent"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -23980,40 +23988,6 @@
   ],
   "title": "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
   "topic": "Ferry runs aground in Leyte",
-  "us": false
- },
- "mv-maa-maritime-museum-vizag": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "MV Maa Maritime Museum Planned at Tenneti Park"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:46:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UVWJUb05yazQ1WENsaEZqN3RXR1lvVjByd2dOZXJkcl9OLU9WZGt6ZUlJSmtTQzczT05GZWVNV0dOS1VJOGx0N0poTVdINFZMZnhNZlhsR3oyTXAtdnFMWGVKX2d5eFBKWFdEMDNScXhsRHgzSmxPMHNuQQ?oc=5",
-   "published": "2026-12-09T07:38:05+00:00",
-   "title": "MV Maa Maritime Museum Planned at Tenneti Park"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UVWJUb05yazQ1WENsaEZqN3RXR1lvVjByd2dOZXJkcl9OLU9WZGt6ZUlJSmtTQzczT05GZWVNV0dOS1VJOGx0N0poTVdINFZMZnhNZlhsR3oyTXAtdnFMWGVKX2d5eFBKWFdEMDNScXhsRHgzSmxPMHNuQQ?oc=5",
-  "names": [],
-  "one_line": "Plans are underway to establish the MV Maa Maritime Museum at Tenneti Park.",
-  "recent": [
-   {
-    "published": "2026-12-09T07:38:05+00:00",
-    "source": "Yo Vizag",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Yo Vizag"
-  ],
-  "title": "MV Maa Maritime Museum Planned at Tenneti Park",
-  "topic": "MV Maa Maritime Museum",
   "us": false
  },
  "nagaur-tanker-bike-collision": {
@@ -30342,40 +30316,6 @@
   "topic": "Police officer shoots man",
   "us": true
  },
- "riverhurst-ferry-season-extended": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "Riverhurst Ferry's season extended due to warm weather"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:46:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOE9BTGE1MG9oU0FGanhuZVk5RHpvMU9nOS04VFZQZTZnZG04UU1qVkR5Nk9OMFZTNHlleHBObi03MlpyYjFFTUZJRXpXb3JKd2FQUC1FWTNQU1poeTdfcVhQU3FKcDBhLWNkQlVycFU0d2VHazZBUmc1bmZWc0tGR0pNak55anpZVmhOdGx2b1Y1ZGJ0WkF3?oc=5",
-   "published": "2026-12-09T11:32:59+00:00",
-   "title": "Riverhurst Ferry's season extended due to warm weather"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOE9BTGE1MG9oU0FGanhuZVk5RHpvMU9nOS04VFZQZTZnZG04UU1qVkR5Nk9OMFZTNHlleHBObi03MlpyYjFFTUZJRXpXb3JKd2FQUC1FWTNQU1poeTdfcVhQU3FKcDBhLWNkQlVycFU0d2VHazZBUmc1bmZWc0tGR0pNak55anpZVmhOdGx2b1Y1ZGJ0WkF3?oc=5",
-  "names": [],
-  "one_line": "The Riverhurst Ferry operating season has been extended due to unseasonably warm weather.",
-  "recent": [
-   {
-    "published": "2026-12-09T11:32:59+00:00",
-    "source": "WestCentralOnline",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WestCentralOnline"
-  ],
-  "title": "Riverhurst Ferry's season extended due to warm weather",
-  "topic": "Riverhurst Ferry season extension",
-  "us": false
- },
  "riverside-fire-water-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -35934,40 +35874,6 @@
   "topic": "Highway closure due to crash",
   "us": true
  },
- "tikhrybkom-new-crab-boat-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "Russia's Tikhrybkom takes delivery of new crab boat one year ahead of schedule"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T11:46:49+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/fishing/catching/potting/aleksandr-rodin-crabber-completed-early",
-   "published": "2026-12-09T11:02:29+00:00",
-   "title": "Russia's Tikhrybkom takes delivery of new crab boat one year ahead of schedule"
-  },
-  "link": "https://www.bairdmaritime.com/fishing/catching/potting/aleksandr-rodin-crabber-completed-early",
-  "names": [],
-  "one_line": "Russia's Tikhrybkom has taken early delivery of a new Ice2-classed crab fishing vessel.",
-  "recent": [
-   {
-    "published": "2026-12-09T11:02:29+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Russia's Tikhrybkom takes delivery of new crab boat one year ahead of schedule",
-  "topic": "New crab boat delivery",
-  "us": false
- },
  "timberlake-away-girls-basketball": {
   "alerted": null,
   "big_sent": false,
@@ -38099,6 +38005,39 @@
   ],
   "title": "Uniworld Names New Finance, Digital and Technology Heads",
   "topic": "Uniworld executive appointments",
+  "us": false
+ },
+ "unmanned-narco-submarines-threat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T11:51:41+00:00",
+  "headlines": [
+   "Unmanned narco subs; New regional drug threat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T11:51:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMHVqeWlPdHl6OVBlRTZJck15ejBneEFRZE11czJmdkFwRE1pNWh4V1M3R0FRRGItSV9Mc2x4ck1tRHZ1dDktMEdKQWoxOHp2b2hHMnBZdDgwWDBRY3JvZl9QbGNYSUlJanB4c18tWXVYU2RhUWZTcWJuZjBVQWhqVXo3dw?oc=5",
+   "published": "2026-12-16T07:55:19+00:00",
+   "title": "Unmanned narco subs; New regional drug threat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMHVqeWlPdHl6OVBlRTZJck15ejBneEFRZE11czJmdkFwRE1pNWh4V1M3R0FRRGItSV9Mc2x4ck1tRHZ1dDktMEdKQWoxOHp2b2hHMnBZdDgwWDBRY3JvZl9QbGNYSUlJanB4c18tWXVYU2RhUWZTcWJuZjBVQWhqVXo3dw?oc=5",
+  "names": [],
+  "one_line": "Authorities report on the emergence of unmanned narco submarines as a new regional drug smuggling threat.",
+  "recent": [
+   {
+    "published": "2026-12-16T07:55:19+00:00",
+    "source": "FBC News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "FBC News"
+  ],
+  "title": "Unmanned narco subs; New regional drug threat",
+  "topic": "Unmanned narco submarines regional threat",
   "us": false
  },
  "upper-providence-first-responders": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 346,
+ "ai_calls": 352,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,11 @@
    "conf": 90,
    "reason": "Talks on unlocking sanctioned oil tankers connected to international oil sanctions",
    "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers"
+  },
+  {
+   "conf": 90,
+   "reason": "Boarding of a bulk carrier off the coast of Yemen, linked to regional conflict waters",
+   "title": "Four Intruders Board Bulk Carrier off Yemen, UKMTO Says"
   }
  ],
  "items": [
@@ -1107,6 +1112,41 @@
    "score": 15,
    "story": "nahoa-yachts-nanni-propulsion",
    "title": "New Zealand’s Nahoa Yachts selects Nanni propulsion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Two controllers fired over deadly LaGuardia Airport crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "LaGuardia air traffic controllers left early on night of deadly crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "explora-ii-canary-islands-itinerary",
+   "title": "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "unmanned-narco-submarines-threat",
+   "title": "Unmanned narco subs; New regional drug threat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-izmir-migrant-rescue",
+   "title": "Coast Guard rescues 44 migrants off İzmir, 16 held on land",
    "us": false
   }
  ],
