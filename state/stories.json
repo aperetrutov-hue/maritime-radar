@@ -18626,6 +18626,39 @@
   "topic": "Kronenwetter tornado recovery",
   "us": true
  },
+ "kuban-tanker-disaster-ecological-persistence": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T08:47:51+00:00",
+  "headlines": [
+   "Ecologists pointed out the persistence of the consequences of the ecological disaster in Kuban two years after the tanker disaster."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:47:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XSmlaLUpYNEpZNHduc25IYVNBT0RHR1c2Q1lNQWNuWWJUNHh0LVM1cEg5QldiclpVUG4wX0Y1ZnpsMU1hMzYyc2p2bk1wWk1zOTBqOXhnNk0?oc=5",
+   "published": "2026-12-16T05:11:00+00:00",
+   "title": "Ecologists pointed out the persistence of the consequences of the ecological disaster in Kuban two years after the tanker disaster."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XSmlaLUpYNEpZNHduc25IYVNBT0RHR1c2Q1lNQWNuWWJUNHh0LVM1cEg5QldiclpVUG4wX0Y1ZnpsMU1hMzYyc2p2bk1wWk1zOTBqOXhnNk0?oc=5",
+  "names": [],
+  "one_line": "Ecologists highlight the ongoing environmental consequences of a tanker disaster in Kuban two years later.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:11:00+00:00",
+    "source": "Caucasian Knot",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Caucasian Knot"
+  ],
+  "title": "Ecologists pointed out the persistence of the consequences of the ecological disaster in Kuban two years after the tanker disaster.",
+  "topic": "Kuban tanker spill aftermath",
+  "us": false
+ },
  "kwqc-festival-of-trees-parade": {
   "alerted": null,
   "big_sent": false,
@@ -29762,6 +29795,41 @@
   ],
   "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
   "topic": "Qatar LNG production resumption",
+  "us": false
+ },
+ "queensferry-crossing-lorry-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T08:47:51+00:00",
+  "brk_score": 12,
+  "first_seen": "2026-12-16T08:47:51+00:00",
+  "headlines": [
+   "Queensferry Crossing restricted northbound due to lorry fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T08:47:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVNqaVdWSVZwdzI2dk1aU0ZxaUUxbldsQURwR3ExbF9ERFJpUnhneFVHX1Bsb1BoaUp2N2g4SzhhalpYeFlMX1R2T2NQRHhYR1lVUkhBYWVqbmY0QmNLNmtfa1hJN1FUbXdDdVhPbHFRcGFtYTNnYXBvcXJfeHVCS20xY1RXLWhRVmpYTndVaDJCQWJya0sxNA?oc=5",
+   "published": "2026-12-16T08:46:11+00:00",
+   "title": "Queensferry Crossing restricted northbound due to lorry fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVNqaVdWSVZwdzI2dk1aU0ZxaUUxbldsQURwR3ExbF9ERFJpUnhneFVHX1Bsb1BoaUp2N2g4SzhhalpYeFlMX1R2T2NQRHhYR1lVUkhBYWVqbmY0QmNLNmtfa1hJN1FUbXdDdVhPbHFRcGFtYTNnYXBvcXJfeHVCS20xY1RXLWhRVmpYTndVaDJCQWJya0sxNA?oc=5",
+  "names": [],
+  "one_line": "The Queensferry Crossing was restricted northbound following a lorry fire.",
+  "recent": [
+   {
+    "published": "2026-12-16T08:46:11+00:00",
+    "source": "STV News",
+    "trade": false
+   }
+  ],
+  "score": 12,
+  "sources": [
+   "STV News"
+  ],
+  "title": "Queensferry Crossing restricted northbound due to lorry fire",
+  "topic": "Queensferry Crossing lorry fire",
   "us": false
  },
  "race-across-the-world-po-wedding": {

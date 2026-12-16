@@ -1,5 +1,5 @@
 {
- "ai_calls": 287,
+ "ai_calls": 288,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 75,
    "reason": "Armed clash between political/military factions in Bangladesh",
    "title": "JSS, UPDF members exchange fire in Sajek"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran claims it seized another US drone boat in Hormuz"
   }
  ],
  "items": [
@@ -867,6 +872,20 @@
    "score": 25,
    "story": "shanghai-undersea-data-centre",
    "title": "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "kuban-tanker-disaster-ecological-persistence",
+   "title": "Ecologists pointed out the persistence of the consequences of the ecological disaster in Kuban two years after the tanker disaster.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 12,
+   "story": "queensferry-crossing-lorry-fire",
+   "title": "Queensferry Crossing restricted northbound due to lorry fire",
    "us": false
   }
  ],
