@@ -1184,8 +1184,12 @@ def run_world(send=True, force=False):
         if big_enough and len(s["outlets"]) >= need:
             ready.append((key, s))
     ready.sort(key=lambda x: -x[1]["pot"])
+    this_run = []  # the AI sometimes gives one event two keys in the same run: send it once
     for key, s in ready:
         upd = bool(s.get("sent"))
+        if not upd and any(o.get("niche") == s.get("niche") and same_story(
+                " ".join([s.get("topic", ""), s.get("title", "")]), o, need=3) for o in this_run):
+            s["dup_of_sent"] = True; continue
         if upd:
             if n_upd() >= W.get("tg_daily_updates", 2): continue  # updates never take a first alert's place
         else:
@@ -1197,6 +1201,7 @@ def run_world(send=True, force=False):
         if not send:
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
+            this_run.append(s)
             if upd: s["update_sent"] = iso(NOW)
             else:
                 s["sent"] = iso(NOW)
