@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 22:16 Vilnius
+# News board — Wed 16 Dec 22:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,6 +12,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 🎥 **CHP shooting 10 Freeway Rosemead** — A knife-wielding man was fatally shot by CHP officers on the eastbound 10 Freeway in Rosemead, prompting major lane closures.
   - Angle: Knife-wielding man fatally shot by CHP officers on Eastbound 10 Freeway in Rosemead · Show: freeway closure and police scene · Next: Coroner identification and video release
   - 3 outlets · first report 42 h ago · YT best: CBS LA 72K in 7.3h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldrZHZvMUthbGprd1RFOEJkUXl1dkZ3OWVhYXl0Ykkwa1BGSkJneHVLc2xYRWtVcVpBTTVvUWVOWDJHMzZaZkZaMEEtSE9scjBweC1nVDMxZHF6R0JCSmN5QV9oTFdudVlfWGE0Vmh6Q1A5UjZSMUpUU3k2eXhOVnB3d1NYc2ZxY0ZmLUZ3Ri02bTl2YmZNSHo0bjhHVXhv0gGmAUFVX3lxTE5BTjJ1WHNHaEVSMlNVZmtBdmVFbHFmcDMwWEdTSUJnNnV2SmhzdGxLbzU4WjZsb1o0TjhoTF9zNzl0aWdFZGpiel9FOG1kX2d4cTY2bUFpSGgzVXpTYUF3Ml9xZ3B1cmJCelp2UkEyNXhhaS1VZC1QcVIwVFMyNm9Oc2Z5bkt0MjQ5d2FhZFl4bkZWQTQycnhSeEZvTF94RWw5WXJZUXc?oc=5)
+- **82** 🇺🇸 🎥 **Virginia rockslide I-64** — Large rockslide on a Virginia interstate sends boulders across the roadway, overturning vehicles and halting traffic.
+  - Angle: Massive rockslide sends boulders crashing onto Virginia highway, overturning vehicles · Show: massive boulders on highway · Next: Interstate reopening update
+  - 2 outlets · first report 22 h ago · YT best: Global Storm Desk 155K in 9.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **72** 🇺🇸 📹 🟢 open field **Tesla Autopilot fatal Florida crash** — A NHTSA filing and Tesla reports confirm that Autopilot or FSD was engaged during a fatal Florida crash that killed a 12-year-old child.
   - Angle: Tesla report confirms Autopilot or FSD was active in Florida crash that killed 12-year-old child · Show: wrecked Tesla photos · Next: NTSB final report
   - 5 outlets · first report 29 h ago · YT best: Silicon Machines Radio 5 in 12.5h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5)
@@ -32,10 +35,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxObTI5V0MzVVZ0NUU3WTNIZ2JKbTM3MXJSN3dyc1RSSmVMS05GOHB1bFcwc25vbUxoTlBudkdhOXVtY0h0WC10VjdrVGpsZy1VT1E3WUFHb3VaX3hNV0REZ29kVjNKVS1veWtKMFZESmxKZHdoVGhIdzdGal9kUloxcGl0NnJuY3kwR1YwcHJ4TGJYcVV3US04SVBTZGZEQlIyYThxLUR3Q3owOF92ZzA4Z2NFaS1IYkFTQ3c?oc=5)
 - **56** 🇺🇸 📹 **Hit-and-run pedestrian crash** — Police search for drivers involved in pedestrian hit-and-run crashes across multiple locations.
   - Angle: Police Search for Driver After Fatal Hit-and-Run Crash · Show: police scene photos · Next: Suspect arrest
-  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **54** 🇺🇸 📹 **Pedestrian hit-and-run crashes** — Pedestrians were struck in separate hit-and-run crashes in Silver Spring and Melbourne.
   - Angle: Pedestrians struck in separate hit-and-run crashes · Show: accident scene · Next: Suspect arrest updates
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
 - **49** 🇺🇸 **Pedestrian Killed In Hit Run Crash** — A pedestrian was killed in a hit-and-run crash in Florence Township as police search for the driver.
   - Angle: Police Search for Driver After Pedestrian Killed in Florence Township Hit-and-Run · Show: police tape scene · Next: suspect arrest
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
@@ -44,10 +47,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **47** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalls 142,024 US vehicles over Takata airbag inflator rupture risks.
   - Angle: Mazda Recalls 142,000 Vehicles Over Takata Airbag Rupture Risk · Show: recalled vehicles · Next: NHTSA recall bulletin
-  - 15 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
+  - 15 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9waG9WT01ndUczTXAyNjllVkp5TnRnaHZVdkRwOWZaQVJ4RDg4ZFB0RG1mbFh2OVdWcXV3eVB3YThNRVJ1U29ULTJtTG1CdzFmTDV1TlpmUXpXTmpWUWNOYzZabzVodU4xdzdGMFZ4Z3FuQnNXamhzZHFB?oc=5)
 - **45** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu, Nepal, rose to six with 32 others injured.
   - Angle: Tanahu Bus Accident: Death Toll Rises to Six With 32 Injured · Show: bus crash wreckage aerials · Next: Official investigation report
   - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
 - **40** **Toyota Hilux recalled fire risk** — Toyota issued a recall for the all-new HiLux due to a faulty bolt posing potential fire risks.
   - Angle: Toyota Recalls All-New HiLux Over Faulty Bolt That Could Trigger Fire · Show: Toyota Hilux truck · Next: Dealer inspection notices
-  - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)
+  - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)
