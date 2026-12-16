@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis claim 13 killed in Saudi attack on Bedouin tents in south-central Yemen"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Report: Tanker Hit by Missile Sinks Off Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Iran Revolutionary Guard claims responsibility for tanker fires in a regional conflict context",
+   "title": "World news today, 16 Dec: Iran Guards claim 4 tanker fires"
   }
  ],
  "items": [
@@ -128,8 +138,39 @@
    "story": "mark-occhilupo-health-tributes",
    "title": "\"Prayers For A Speedy Recovery\" Tributes Flow For World Surf Champ Mark 'Occy' Occhiliupo",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "general-jackson-showboat-shuts-down",
+   "title": "Longtime General Jackson Showboat Captain Shares Heartfelt Message to Crew as Cruise Shuts Down for Good",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "i-64-rockslide-tractor-trailer",
+   "title": "Camera captures rockslide hitting semi on I-64 in Virginia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "yt-final-maib-report-on-bayesian-superyacht",
+   "title": "Bayesian Yacht Sinking: Lessons For Owners From The MAIB Report",
+   "us": false
   }
  ],
  "morning_sent": false,
+ "world_sent": [
+  "santa-helicopter-crash-philippines"
+ ],
  "yt_searches": 0
 }
