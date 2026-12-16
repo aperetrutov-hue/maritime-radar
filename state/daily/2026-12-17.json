@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -428,6 +428,20 @@
    "score": 70,
    "story": "ss-united-states-reef",
    "title": "Dive Program at FSU Panama City receives donation of $91k for SS United States reef research",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "australian-police-ship-cocaine-seizure",
+   "title": "Botched Boat Robbery Leads Australia to Massive Cocaine Seizure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Crew member sues for negligence after injury from New Orleans riverboat collision",
    "us": true
   }
  ],

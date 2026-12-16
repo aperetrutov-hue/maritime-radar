@@ -1950,30 +1950,37 @@
   "breaking": false,
   "first_seen": "2026-12-16T22:41:45+00:00",
   "headlines": [
-   "Australian police find 910 pounds of cocaine in ship’s walls"
+   "Australian police find 910 pounds of cocaine in ship’s walls",
+   "Botched Boat Robbery Leads Australia to Massive Cocaine Seizure"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:41:45+00:00",
+  "last_seen": "2026-12-16T23:59:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHo5YTlVOHVvc0xDdlY5aVR5SWRvcjZZTXJmdGZDRTNJcXZZaTdfcG53Yy1ma25mekwzZmxPcVR0R2hyczZJaGE2d1NubExzZHRVdGpMUUR3R2xtLTNhZjJFRmJFNHZhUXgtcThnQWpOMXZKQVZtNjMwLWxDLUtJcHFkNUhuZGM?oc=5",
-   "published": "2026-12-16T15:54:53+00:00",
-   "title": "Australian police find 910 pounds of cocaine in ship’s walls"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUZyM2c4R0lNU1I0Vkh1UjNBSVJUTmNodHV2aU5UMWo0eVczeW9VV0E1WWdUZUJZQldPUEdNV0VuTmVPcVBDQTZlbENCQm9pVjVMaHZPbGMzdUQxU25Wckp5c045bUVkekd0bU81ajRTZkZSbmNOUUZaQ3duMm9iUWQzZ2xMbERnSmVyNVNFR2diZk1JOWFBZ2lTaVVaWEpYVmdGXw?oc=5",
+   "published": "2026-12-16T23:39:38+00:00",
+   "title": "Botched Boat Robbery Leads Australia to Massive Cocaine Seizure"
   },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHo5YTlVOHVvc0xDdlY5aVR5SWRvcjZZTXJmdGZDRTNJcXZZaTdfcG53Yy1ma25mekwzZmxPcVR0R2hyczZJaGE2d1NubExzZHRVdGpMUUR3R2xtLTNhZjJFRmJFNHZhUXgtcThnQWpOMXZKQVZtNjMwLWxDLUtJcHFkNUhuZGM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUZyM2c4R0lNU1I0Vkh1UjNBSVJUTmNodHV2aU5UMWo0eVczeW9VV0E1WWdUZUJZQldPUEdNV0VuTmVPcVBDQTZlbENCQm9pVjVMaHZPbGMzdUQxU25Wckp5c045bUVkekd0bU81ajRTZkZSbmNOUUZaQ3duMm9iUWQzZ2xMbERnSmVyNVNFR2diZk1JOWFBZ2lTaVVaWEpYVmdGXw?oc=5",
   "names": [],
-  "one_line": "Australian police discovered 910 pounds of cocaine hidden inside the walls of a commercial ship.",
+  "one_line": "A botched boat robbery leads Australian authorities to a massive cocaine seizure.",
   "recent": [
    {
     "published": "2026-12-16T15:54:53+00:00",
     "source": "AOL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T23:39:38+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
-   "AOL.com"
+   "AOL.com",
+   "The Maritime Executive"
   ],
-  "title": "Australian police find 910 pounds of cocaine in ship’s walls",
+  "title": "Botched Boat Robbery Leads Australia to Massive Cocaine Seizure",
   "topic": "Police find cocaine in ship walls",
   "us": false
  },
@@ -9197,47 +9204,6 @@
   "topic": "Cozumel navy extortion video",
   "us": false
  },
- "cpt-towage-asd-tug-chile": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-09T18:14:49+00:00",
-  "headlines": [
-   "CPT Towage orders ASD tug for Chilean port operations",
-   "Damen Signs Contract with CPT Towage for ASD Tug 2312"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:44:14+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/damen-signs-contract-with-cpt-towage-for-asd-tug-2312",
-   "published": "2026-12-09T23:28:01+00:00",
-   "title": "Damen Signs Contract with CPT Towage for ASD Tug 2312"
-  },
-  "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/cpt-towage-damen-tug-order",
-  "names": [],
-  "one_line": "CPT Towage orders a new ASD tug for operations at a Chilean port.",
-  "recent": [
-   {
-    "published": "2026-12-09T17:39:02+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-09T23:28:01+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime",
-   "The Maritime Executive"
-  ],
-  "title": "CPT Towage orders ASD tug for Chilean port operations",
-  "topic": "Harbour tug order for Chile",
-  "us": false
- },
  "crescent-city-tanker-collision": {
   "alerted": null,
   "big_sent": false,
@@ -11969,40 +11935,6 @@
   "topic": "Europe cocaine smuggling increase",
   "us": false
  },
- "everllence-ethanol-engines-bulk-carriers": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-09T23:44:14+00:00",
-  "headlines": [
-   "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:44:14+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
-   "published": "2026-12-09T23:31:45+00:00",
-   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers"
-  },
-  "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
-  "names": [],
-  "one_line": "Everllence secures orders for ethanol-capable two-stroke engines for 12 new bulk carriers.",
-  "recent": [
-   {
-    "published": "2026-12-09T23:31:45+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
-  "topic": "Ethanol engines for bulk carriers",
-  "us": false
- },
  "explora-ii-canary-islands-itinerary": {
   "alerted": null,
   "big_sent": false,
@@ -12040,40 +11972,6 @@
   ],
   "title": "Explora Adjusts Canary Islands Itinerary Due to Adverse Weather",
   "topic": "Explora II Canary Islands weather diversion",
-  "us": true
- },
- "eymard-marine-steel-city-tug": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-09T23:44:14+00:00",
-  "headlines": [
-   "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:44:14+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/eymard-marine-construction-repair-builds-vessel-for-hines-furlong-line",
-   "published": "2026-12-09T23:24:48+00:00",
-   "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line"
-  },
-  "link": "https://maritime-executive.com/article/eymard-marine-construction-repair-builds-vessel-for-hines-furlong-line",
-  "names": [],
-  "one_line": "Eymard Marine Construction builds the new vessel M/V Steel City for Hines Furlong Line.",
-  "recent": [
-   {
-    "published": "2026-12-09T23:24:48+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 22,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line",
-  "topic": "New towboat construction",
   "us": true
  },
  "fairhaven-boat-explosion-storm": {
@@ -23910,20 +23808,20 @@
   "eff": 100,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
-   "New Orleans EMS honors first responders who saved lives in Miracle on the Mississippi ship collision",
    "New Orleans EMS honored for heroism after tanker crash",
    "New Orleans EMS honors first responders to November tanker-riverboat crash",
    "Ship-barge crash closes Mississippi at New Orleans",
    "NTSB investigators focus on electrical component in tanker-river cruise vessel accident",
-   "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans"
+   "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans",
+   "Crew member sues for negligence after injury from New Orleans riverboat collision"
   ],
   "hot": "mississippi-river-tanker-allision",
   "kind": "follow_up",
-  "last_seen": "2026-12-16T04:20:59+00:00",
+  "last_seen": "2026-12-16T23:59:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE5XOUVONURLVDlJaS1YYktZbmFLRm5LXzZwY0x4TGVWV2ZJaUVGWS0xZ0ZMSUFwanJUWWVWQzhJcHhBdHZFZmFCQ3JtVmJfVGlRNmluR2g4UEdtN0FBMWpPWGVYRXNqT3R2YjFjTjVBa1RqcTdkaU9mTFQ0YzR0MzJHb3pXbUFZLVVYNVFMdW1GN3lzNDJJSzRoSEdHc3Uw?oc=5",
-   "published": "2026-12-16T03:29:00+00:00",
-   "title": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1abkxuX05DM2Q1SjlxaDNldkREeVZuV3AxT1RQa3BITTNSUWp1enZVQThsSFhqTG5XbTc2blNoLWlLVERfeURrU0RQWWdEQkpEOVYxOUpjR1dpOUw3WTV5N2RLeV9MMEtCQ3lxb1d4YWRMeHhQTzNBOQ?oc=5",
+   "published": "2026-12-16T03:29:59+00:00",
+   "title": "Crew member sues for negligence after injury from New Orleans riverboat collision"
   },
   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNUFc2WTV6LTlDVWhCem54eUhzOEdaMlFfalR6cUFrQ1ZrWGh5ekp5TVZSY1BfVU5pYm1zbnFKYlpLR2RzdERUOVdvU3dOSFJ3cmdUdUxfWFExbXVnLThySHpRZDc1MGxLUEhkcExRZFNCNTJtYzB0amV1djJsR3p3anJPcHM5X1FHd3RHSFdUcEtHMk9EUVNDRzJ4TkVDOEU1QS1XU1ZScHlLQTAtd3kzMTUwYnQ4SFBJb0syRXFacGhyTHdVYUgzZUYtNGhBTHVySHB1ZnRWTEstWlV0bnlIVEw1ZWdaRmFsVnJQT1ZWcDFoOTdtdkhSNS1JZWhsbEZKdktVOF9TRjNqd0lrVjJocDh0RFYydF9hWDhXR1UzT2NqMDlsLUFDYXk3OVROd2NQQl9MMDFtd1hvT0l5YlBfMFhvenVKclNSbzNYZG1OX2ttZGxjc3pZZUdEQVl5dm1XZG5Hc1F3U1dpai0wR2tFUGticEswSzVXOFhBR1FTQmdyRTVB?oc=5",
   "names": [
@@ -23932,21 +23830,9 @@
    "Carmel"
   ],
   "one_line": "Passengers swim after a tanker crash sends them into the Mississippi River following an allision with a river cruise ship.",
-  "recent": [
-   {
-    "published": "2026-12-15T21:54:10+00:00",
-    "source": "www.rivieramm.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T03:29:00+00:00",
-    "source": "NBC News",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 100,
   "sources": [
-   "The Log Newspaper",
    "KRCR",
    "AFP.com",
    "WDSU",
@@ -23985,7 +23871,8 @@
    "gadget.qoo10.co.id",
    "JournalStar.com",
    "www.rivieramm.com",
-   "NBC News"
+   "NBC News",
+   "AOL.com"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "WATCH: Passengers frantically swim after tanker crash sends them into Mississippi River",
@@ -32657,40 +32544,6 @@
   ],
   "title": "“Hii ndio inaleta ajali”:Kenyan driver shares real-time clip of Salama blackspot",
   "topic": "Kenyan road crash blackspot",
-  "us": false
- },
- "samawat-ht-italy-libya-logistics": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-09T23:44:14+00:00",
-  "headlines": [
-   "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T23:44:14+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/samawat-ht-partner-to-offer-full-logistics-services-between-italy-libya",
-   "published": "2026-12-09T23:11:35+00:00",
-   "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya"
-  },
-  "link": "https://maritime-executive.com/article/samawat-ht-partner-to-offer-full-logistics-services-between-italy-libya",
-  "names": [],
-  "one_line": "Samawat Maritime and H.T. Agenzia Marittima partner to provide logistics services between Italy and Libya.",
-  "recent": [
-   {
-    "published": "2026-12-09T23:11:35+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya",
-  "topic": "Italy-Libya logistics partnership",
   "us": false
  },
  "sams-point-road-crash": {
