@@ -7104,40 +7104,6 @@
   "topic": "Fatal Chubbuck intersection crash",
   "us": true
  },
- "cimc-enric-lng-bunkering-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-09T20:11:10+00:00",
-  "headlines": [
-   "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T20:11:10+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakt0ZmlNX0ZrLW9aMlRPRjAwSVNzaU9kY0l5b2pGc2VKNVRJeTVIRHRCM3hJSWtpRGQwaUhxczMxbndDM0xVTVpEVVJjZVhQU3RHMzllQjQ3a0RCZ2ItSDgtdVppU21XNkVhRnY2X1EzVkdycFVPMWVGMUx5cnRiQjNsOGxXbF8xVThmZkxCcTBBVUI1eTU5dENCZlI2X3FvYk5WTUpNcTh3RmIxYWhXc01KTnFxcHhsWER4dFVn?oc=5",
-   "published": "2026-12-09T18:27:21+00:00",
-   "title": "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakt0ZmlNX0ZrLW9aMlRPRjAwSVNzaU9kY0l5b2pGc2VKNVRJeTVIRHRCM3hJSWtpRGQwaUhxczMxbndDM0xVTVpEVVJjZVhQU3RHMzllQjQ3a0RCZ2ItSDgtdVppU21XNkVhRnY2X1EzVkdycFVPMWVGMUx5cnRiQjNsOGxXbF8xVThmZkxCcTBBVUI1eTU5dENCZlI2X3FvYk5WTUpNcTh3RmIxYWhXc01KTnFxcHhsWER4dFVn?oc=5",
-  "names": [],
-  "one_line": "A CIMC Enric subsidiary completes the conversion of a second LNG carrier into a bunkering vessel in China.",
-  "recent": [
-   {
-    "published": "2026-12-09T18:27:21+00:00",
-    "source": "Ship & Bunker",
-    "trade": false
-   }
-  ],
-  "score": 22,
-  "sources": [
-   "Ship & Bunker"
-  ],
-  "title": "CIMC Enric Subsidiary Converts Second LNG Carrier to Bunkering Vessel in China",
-  "topic": "LNG carrier conversion in China",
-  "us": false
- },
  "ciovo-sunken-yacht-salvage": {
   "alerted": null,
   "big_sent": false,
@@ -12507,48 +12473,14 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 141,
+    "hours": 142,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.6,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 71907
+    "views": 71937
    }
   ]
- },
- "fish-byproducts-marine-oil-technology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-09T20:11:10+00:00",
-  "headlines": [
-   "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T20:11:10+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
-   "published": "2026-12-09T17:04:00+00:00",
-   "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil"
-  },
-  "link": "https://maritime-executive.com/article/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
-  "names": [],
-  "one_line": "A new method utilizes waste heat to turn fish by-products into valuable marine oil amid low fishing quotas.",
-  "recent": [
-   {
-    "published": "2026-12-09T17:04:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Using Waste Heat to Turn Fish By-Products Into Valuable Marine Oil",
-  "topic": "Marine oil from fish waste",
-  "us": false
  },
  "fishing-boat-sinks-coast-guard-rescue": {
   "alerted": null,
@@ -12944,6 +12876,39 @@
   ],
   "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical",
   "topic": "Florida highway pileup and fire",
+  "us": true
+ },
+ "florida-learjet-crash-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T20:16:05+00:00",
+  "headlines": [
+   "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T20:16:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXdvdFYxSV9SdUdsVmR0MVIweDg2aTh4UFJjb2g0UFRPR19LM2RtZHVKWlNsakpPOVlQdC1sZDl6Rl85R05wdWdKeXI3eV9WMjdwbVF1ZEVDUzJjVmJSb0dQdk0zaldGeEF5akRNRlJlSDRUcl96M1lrSEljS0t5bUI3dGdrMjdjS21nbnhJMlNiRnRYRGtUUmhQSV9oMlpONTlNdTBFZHl2U05XbHVxRGpFVWdWbHRXMEl1QmcxeWctdUlPTkh6Z0ZTbnNuX1lXX0ExTVBfZGswd2tIUnc?oc=5",
+   "published": "2026-12-16T20:00:02+00:00",
+   "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXdvdFYxSV9SdUdsVmR0MVIweDg2aTh4UFJjb2g0UFRPR19LM2RtZHVKWlNsakpPOVlQdC1sZDl6Rl85R05wdWdKeXI3eV9WMjdwbVF1ZEVDUzJjVmJSb0dQdk0zaldGeEF5akRNRlJlSDRUcl96M1lrSEljS0t5bUI3dGdrMjdjS21nbnhJMlNiRnRYRGtUUmhQSV9oMlpONTlNdTBFZHl2U05XbHVxRGpFVWdWbHRXMEl1QmcxeWctdUlPTkh6Z0ZTbnNuX1lXX0ExTVBfZGswd2tIUnc?oc=5",
+  "names": [],
+  "one_line": "A report revealed a Learjet flew into turbulence after turning to avoid bad weather before a fatal Florida crash.",
+  "recent": [
+   {
+    "published": "2026-12-16T20:00:02+00:00",
+    "source": "News4JAX",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "News4JAX"
+  ],
+  "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report",
+  "topic": "Florida Learjet turbulence crash report",
   "us": true
  },
  "florida-man-hamster-wheel-ocean": {
@@ -14930,6 +14895,39 @@
   "topic": "Greek shipyard submarine collaboration",
   "us": false
  },
+ "greenacres-jet-crash-ntsb": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T20:16:05+00:00",
+  "headlines": [
+   "NTSB says jet dropped 50,000 feet per minute before Greenacres crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T20:16:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVltMGxybXUxdFNMczBuUXVBdlNnYkd4dUdITk1mTTM0R0RqRHhXaDl2anEwZENHMTUybmpXaUFBRE4zMy1nSHN5bWtsY2NDWFJhSm92b3hydVBRN2lmeWdhYnJhNUt5UjJ1Y1FTTG9wRTlMREVUN3B6emUybVU2ZW4wNklPM2U1eTVPNVNPUjVRbDZFNDdNc3lmdmZiMGJIeHdMUUt3MllFcjBrOHpvRVlHNmE3WjRSYUJQc2Z3NVppQmJQRkNveE94bnRHejdrazREbVVJcHVsZUxucHhFWW9n?oc=5",
+   "published": "2026-12-16T19:57:00+00:00",
+   "title": "NTSB says jet dropped 50,000 feet per minute before Greenacres crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVltMGxybXUxdFNMczBuUXVBdlNnYkd4dUdITk1mTTM0R0RqRHhXaDl2anEwZENHMTUybmpXaUFBRE4zMy1nSHN5bWtsY2NDWFJhSm92b3hydVBRN2lmeWdhYnJhNUt5UjJ1Y1FTTG9wRTlMREVUN3B6emUybVU2ZW4wNklPM2U1eTVPNVNPUjVRbDZFNDdNc3lmdmZiMGJIeHdMUUt3MllFcjBrOHpvRVlHNmE3WjRSYUJQc2Z3NVppQmJQRkNveE94bnRHejdrazREbVVJcHVsZUxucHhFWW9n?oc=5",
+  "names": [],
+  "one_line": "The NTSB reported that a jet dropped 50,000 feet per minute before crashing in Greenacres.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:57:00+00:00",
+    "source": "The Palm Beach Post",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "The Palm Beach Post"
+  ],
+  "title": "NTSB says jet dropped 50,000 feet per minute before Greenacres crash",
+  "topic": "Greenacres jet crash NTSB report",
+  "us": true
+ },
  "greenwell-springs-road-crash": {
   "alerted": null,
   "big_sent": false,
@@ -16660,6 +16658,33 @@
   "topic": "I-64 bridge crash near state line",
   "us": true
  },
+ "i-64-multi-vehicle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-16T20:16:05+00:00",
+  "headlines": [
+   "Multi-vehicle crash shuts down I-64W; detour in place"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T20:16:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0FZajVIZHYtcEduV3ZzOEswV3F3MEE2SXpSWVlJdUVxZzJFZ3EzSGZUUFVvcXdXZ2ZfS0JhamNZM3RvZnl5XzVSYy1GcXdZYkFTWE9XenpnNXpuOWRSZl9vcE9IbnRSM0lSWGQwbTA1cjhndDZkRkZtMlZjMzlNMWhPekVBUzg1WEd2VmxvcTlxbkdlVEdLSGJwZjlmTzZxenBfZUphdVk?oc=5",
+   "published": "2026-12-16T04:19:39+00:00",
+   "title": "Multi-vehicle crash shuts down I-64W; detour in place"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0FZajVIZHYtcEduV3ZzOEswV3F3MEE2SXpSWVlJdUVxZzJFZ3EzSGZUUFVvcXdXZ2ZfS0JhamNZM3RvZnl5XzVSYy1GcXdZYkFTWE9XenpnNXpuOWRSZl9vcE9IbnRSM0lSWGQwbTA1cjhndDZkRkZtMlZjMzlNMWhPekVBUzg1WEd2VmxvcTlxbkdlVEdLSGJwZjlmTzZxenBfZUphdVk?oc=5",
+  "names": [],
+  "one_line": "A multi-vehicle crash on I-64W shut down the highway and forced detours.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Multi-vehicle crash shuts down I-64W; detour in place",
+  "topic": "I-64 multi-vehicle crash",
+  "us": true
+ },
  "i-64-rockslide-tractor-trailer": {
   "alerted": null,
   "big_sent": false,
@@ -17091,6 +17116,39 @@
   ],
   "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
   "topic": "Ferry hits Iconsiam pier",
+  "us": true
+ },
+ "idaho-casino-fireworks-blastoff": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T20:16:05+00:00",
+  "headlines": [
+   "Idaho casino fireworks celebration turns into blastoff during setup"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T20:16:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZTRIbU4yQ0M4MWlzb0FvU2FhLUNHRzRkeUFPaWtpenZSbnJmclNBZ0Y0NFhGN1FHM0lxSE40eEU0VXZSQWRVbUVndEUzMmkxTXRVUzFyR1Y4STNaOGFLUDlKMTZKVXdXYng1eXNiOU5uOUJCaV9qQ2UwUldXY1RwWUN6Y09FRHB3bkZEeDZGT1pEemw5c1dJX0lpaWNhOFlUTHotQWdmYXE2ZWh3c0d4YTRRd1ZOd3dveVdXOWk1aF9tbTBDQV9DNzIzLWNyQjhSUVdNUFk4NU5fSDZacVdVLVRuWXVxMzB3M3dlU2tiTHVTd2M?oc=5",
+   "published": "2026-12-16T19:46:00+00:00",
+   "title": "Idaho casino fireworks celebration turns into blastoff during setup"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZTRIbU4yQ0M4MWlzb0FvU2FhLUNHRzRkeUFPaWtpenZSbnJmclNBZ0Y0NFhGN1FHM0lxSE40eEU0VXZSQWRVbUVndEUzMmkxTXRVUzFyR1Y4STNaOGFLUDlKMTZKVXdXYng1eXNiOU5uOUJCaV9qQ2UwUldXY1RwWUN6Y09FRHB3bkZEeDZGT1pEemw5c1dJX0lpaWNhOFlUTHotQWdmYXE2ZWh3c0d4YTRRd1ZOd3dveVdXOWk1aF9tbTBDQV9DNzIzLWNyQjhSUVdNUFk4NU5fSDZacVdVLVRuWXVxMzB3M3dlU2tiTHVTd2M?oc=5",
+  "names": [],
+  "one_line": "An Idaho casino fireworks celebration experienced a premature blastoff during setup.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:46:00+00:00",
+    "source": "Idaho State Journal",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Idaho State Journal"
+  ],
+  "title": "Idaho casino fireworks celebration turns into blastoff during setup",
+  "topic": "Idaho casino fireworks accident",
   "us": true
  },
  "idaho-recent-fatal-accidents-isp": {
@@ -26951,12 +27009,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 102,
+    "hours": 104,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.5,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30045
+    "views": 30043
    }
   ]
  },
@@ -34809,53 +34867,6 @@
   "topic": "SS United States reefing",
   "us": true
  },
- "ssa-marine-mit-3-million-teus": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-09T19:42:02+00:00",
-  "headlines": [
-   "SSA Marine MIT Sets Personal Record With 3 Million TEUs in 2026",
-   "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T20:11:10+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
-   "published": "2026-12-09T19:36:23+00:00",
-   "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port"
-  },
-  "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
-  "names": [],
-  "one_line": "SSA Marine sets a container throughput record by surpassing 3 million TEUs at the Manzanillo International Terminal in Panama.",
-  "recent": [
-   {
-    "published": "2026-12-09T19:26:29+00:00",
-    "source": "Marine News Magazine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T19:21:19+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-09T19:36:23+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Marine News Magazine",
-   "MarineLink",
-   "gCaptain"
-  ],
-  "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
-  "topic": "SSA Marine cargo record",
-  "us": true
- },
  "sse-cadeler-berwick-bank": {
   "alerted": null,
   "big_sent": false,
@@ -35718,6 +35729,39 @@
   ],
   "title": "Sexy Senior Shane Dorian On The Decrepitude That Spares No Surfer, Kelly Slater Included",
   "topic": "Surfing aging and athletes",
+  "us": false
+ },
+ "suriname-coast-guard-smugglers-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T20:16:05+00:00",
+  "headlines": [
+   "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T20:16:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNsRzdHeGxTdWNGaUEtX1RUaDBJelAyZ3FtRlJpSEFPVm1FVklSUzFETm51eUJSb1ZLTHVDNlItMjk2ZmYzWkx0VFRMMWVhTjZJaXg4WVc5U2d3M3BpdHY0LXIwbHptSTFjT1Rud3dYNHhBTUQ1aWZuWU90d1BaSFNORjdlQ0RjODFnUFlWRWM2SjJrUTJZVGZoVEZ5S1V5N3QzMUxpZ0ViUQ?oc=5",
+   "published": "2026-12-16T20:00:00+00:00",
+   "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNsRzdHeGxTdWNGaUEtX1RUaDBJelAyZ3FtRlJpSEFPVm1FVklSUzFETm51eUJSb1ZLTHVDNlItMjk2ZmYzWkx0VFRMMWVhTjZJaXg4WVc5U2d3M3BpdHY0LXIwbHptSTFjT1Rud3dYNHhBTUQ1aWZuWU90d1BaSFNORjdlQ0RjODFnUFlWRWM2SjJrUTJZVGZoVEZ5S1V5N3QzMUxpZ0ViUQ?oc=5",
+  "names": [],
+  "one_line": "The Suriname Coast Guard rescued drug smugglers who had been left adrift at sea for 20 days.",
+  "recent": [
+   {
+    "published": "2026-12-16T20:00:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
+  "topic": "Suriname Coast Guard rescues drug smugglers",
   "us": false
  },
  "suriname-semi-submersible-cocaine": {
@@ -39139,12 +39183,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 140,
+    "hours": 141,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.4,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 100644
+    "views": 100743
    }
   ]
  },
@@ -41311,12 +41355,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 173,
+    "hours": 174,
     "id": "nlOrn9mQSC8",
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 133809
+    "views": 134016
    }
   ]
  },
@@ -41342,21 +41386,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 221,
+    "hours": 222,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 157323
+    "views": 157352
    },
    {
     "channel": "Unreal Zone",
-    "hours": 149,
+    "hours": 150,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 84611
+    "views": 84806
    },
    {
     "channel": "Unreal Zone",
@@ -41391,12 +41435,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 2.6,
+    "ratio": 2.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 129273
+    "views": 130530
    },
    {
     "channel": "Unreal Zone",
@@ -41434,12 +41478,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 78,
+    "hours": 79,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.4,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 254520
+    "views": 256693
    }
   ]
  },
@@ -41465,12 +41509,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 152,
+    "hours": 153,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 22.4,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 82911
+    "views": 83052
    }
   ]
  },

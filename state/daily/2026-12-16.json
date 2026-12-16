@@ -1,5 +1,5 @@
 {
- "ai_calls": 470,
+ "ai_calls": 476,
  "alerts": [],
  "blocked": [
   {
@@ -2543,6 +2543,41 @@
    "story": "kent-co-first-snowfall-crashes",
    "title": "NOW: Multiple central Ohio interchanges blocked off due to overnight crashes",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "idaho-casino-fireworks-blastoff",
+   "title": "Idaho casino fireworks celebration turns into blastoff during setup",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-64-multi-vehicle-crash",
+   "title": "Multi-vehicle crash shuts down I-64W; detour in place",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "greenacres-jet-crash-ntsb",
+   "title": "NTSB says jet dropped 50,000 feet per minute before Greenacres crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "suriname-coast-guard-smugglers-rescue",
+   "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
+   "us": false
   }
  ],
  "morning_sent": true,
