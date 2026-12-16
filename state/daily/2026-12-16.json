@@ -1,5 +1,5 @@
 {
- "ai_calls": 207,
+ "ai_calls": 188,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 90,
    "reason": "Tanker security issues directly linked to maritime attacks in regional conflict zones",
    "title": "Saudi minister: No new Opec+ quotas until tanker security problems resolved"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC announces seizure of third US unmanned boat in Strait of Hormuz"
   }
  ],
  "items": [
