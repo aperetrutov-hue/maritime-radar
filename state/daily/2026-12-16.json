@@ -1,5 +1,5 @@
 {
- "ai_calls": 320,
+ "ai_calls": 333,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,16 @@
    "conf": 75,
    "reason": "False AIS transmissions are heavily used by shadow fleets evading war-linked sanctions.",
    "title": "Study: One Third of AIS Transmissions From Tankers are False"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iranian Navy Reports Fire on an Oil Tanker Following a Collision with a Mine East of the Strait of Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Cargo ship hit by a drone and runs aground",
+   "title": "Drone-hit cargo ship runs aground off Türkiye's Black Sea coast after engine failure"
   }
  ],
  "items": [
@@ -973,29 +983,50 @@
   {
    "breaking": true,
    "score": 10,
-   "story": "alexandria-electric-bus-pharmacy-crash",
+   "story": "alexandria-electric-bus-crash",
    "title": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
    "us": false
   },
   {
    "breaking": true,
-   "score": 25,
+   "score": 15,
    "story": "jappina-mogaru-tanker-car-crash",
    "title": "Mangaluru: Car Crushed in Tanker Collision on National Highway at Jeppinamogaru",
    "us": false
   },
   {
    "breaking": true,
-   "score": 45,
-   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "score": 68,
+   "story": "po-cruise-ship-technical-fault",
    "title": "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
    "us": false
   },
   {
    "breaking": false,
-   "score": 10,
-   "story": "jacky-liang-subway-killing-trial",
-   "title": "Lawyer for 15-year-old girl charged in Jacky Liang subway killing blames chef for his own murder",
+   "score": 0,
+   "story": "timberlake-away-girls-basketball",
+   "title": "Timberlake vs Away - Girls Varsity Basketball 12/19/2026 | Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "wgno-freeze-watch-weather",
+   "title": "Much colder this morning, Freeze Watch issued for tomorrow morning",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ss-united-states-reef",
+   "title": "The SS United States Broke the Atlantic Record. Now the Fish Are Moving In.",
    "us": true
   }
  ],
