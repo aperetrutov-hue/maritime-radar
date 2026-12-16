@@ -1,5 +1,5 @@
 {
- "ai_calls": 234,
+ "ai_calls": 240,
  "alerts": [],
  "blocked": [
   {
@@ -43,9 +43,14 @@
    "title": "IRGC announces seizure of third US unmanned boat in Strait of Hormuz"
   },
   {
-   "conf": 100,
-   "reason": "conflict word (safety layer)",
-   "title": "Two ships sink near Hormuz after being hit by projectiles amid surge in attacks"
+   "conf": 90,
+   "reason": "Discusses the use of armed merchant ships and explosive boats in modern warfare.",
+   "title": "The return of the armed merchant ship – this time with explosive boats"
+  },
+  {
+   "conf": 95,
+   "reason": "Iranian gunboat targeting a container ship off the coast of Oman in an active conflict context.",
+   "title": "Iranian gunboat targets container ship off Oman coast"
   }
  ],
  "items": [
@@ -538,6 +543,90 @@
    "story": "jfk-plane-collision",
    "title": "Six air traffic controllers fired after deadly LaGuardia collision",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "aztec-road-train-vehicle-crash",
+   "title": "One dead after train crashes into vehicle on Aztec Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "vanceboro-head-injury-incident",
+   "title": "33-year-old man with head injury at Piney Neck Road, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hantavirus-outbreak-cdc-level-3",
+   "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Europe faces a \"cocaine tsunami,\" while law enforcement lacks the resources to intercept hundreds of tonnes of drugs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "icon-of-the-seas-port-of-miami",
+   "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "florida-highway-violent-pileup-fire",
+   "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "portland-chest-pain-incident",
+   "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "museo-del-galeon-trans-pacific-exhibition",
+   "title": "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "museo-del-galeon-trans-pacific-exhibition",
+   "title": "Museo del Galeón opens new gallery, hosts sold-out 'After Hours' evening with Ambeth Ocampo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ly-son-high-speed-boats-issue",
+   "title": "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seaspan-dual-fuel-car-carrier-sea-trials",
+   "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials",
+   "us": false
   }
  ],
  "morning_sent": false,

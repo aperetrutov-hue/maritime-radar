@@ -1777,6 +1777,39 @@
   "topic": "Bodies of victims mixed up",
   "us": false
  },
+ "aztec-road-train-vehicle-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "One dead after train crashes into vehicle on Aztec Road"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEhqb2RIN2tvUVJrRXM2a0dlb0tFZy1ERm4zSEFuai1ZeDhKcGFDUTB6X2w5dGJoWmZad3NSd3hQajNXVWpnVUZLdUpTSmxxYmxpbVZPSkNzd3ItZ1FhMzNKWWc5U2dBdXAxMXRzbjNVNDdkdG9lSXZ5Y2FTSlg5bmxpRU9WUHFrREJEV3ZjSEQxY0lmb1M5cWluMGlTWEdVYU1WUjlNbjBqQTVLaWV6M1Bad1RGUTg?oc=5",
+   "published": "2026-12-15T18:29:55+00:00",
+   "title": "One dead after train crashes into vehicle on Aztec Road"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEhqb2RIN2tvUVJrRXM2a0dlb0tFZy1ERm4zSEFuai1ZeDhKcGFDUTB6X2w5dGJoWmZad3NSd3hQajNXVWpnVUZLdUpTSmxxYmxpbVZPSkNzd3ItZ1FhMzNKWWc5U2dBdXAxMXRzbjNVNDdkdG9lSXZ5Y2FTSlg5bmxpRU9WUHFrREJEV3ZjSEQxY0lmb1M5cWluMGlTWEdVYU1WUjlNbjBqQTVLaWV6M1Bad1RGUTg?oc=5",
+  "names": [],
+  "one_line": "One person died after a train collided with a vehicle on Aztec Road.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:29:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "One dead after train crashes into vehicle on Aztec Road",
+  "topic": "Train vehicle crash",
+  "us": true
+ },
  "b18-reconnaissance-usv-sea-trials": {
   "alerted": null,
   "big_sent": false,
@@ -6492,40 +6525,6 @@
   "topic": "Chinese deep-sea submersibles milestones",
   "us": false
  },
- "china-type-055-destroyer-zhuhai": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-09T04:40:30+00:00",
-  "headlines": [
-   "China names Type 055 destroyer Zhuhai"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T04:40:30+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/type-055-destroyer-zhuhai",
-   "published": "2026-12-09T03:57:51+00:00",
-   "title": "China names Type 055 destroyer Zhuhai"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-ships/type-055-destroyer-zhuhai",
-  "names": [],
-  "one_line": "China named its Type 055 destroyer Zhuhai as naval vessels opened to visitors at Gaolan Port.",
-  "recent": [
-   {
-    "published": "2026-12-09T03:57:51+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "China names Type 055 destroyer Zhuhai",
-  "topic": "China names destroyer Zhuhai",
-  "us": false
- },
  "china-wind-hydrogen-platform-mooring": {
   "alerted": null,
   "big_sent": false,
@@ -9938,40 +9937,6 @@
   "topic": "Deep-sea carrier snails shell decoration",
   "us": false
  },
- "deep-sea-creature-filmmakers-discovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-09T04:40:30+00:00",
-  "headlines": [
-   "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T04:40:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWxYV2dMVF9COWZkTXo5X0ZpUFJhUnd0YUNodE1ESHB6S0NnNlhmMlBJVHlyTjdnTFdFZE1vWC1SR1E5aE1ESEtiMW45ai1lYjF2aFcyREVIU2twdFdhdk9nQlRyUDdyZmx3UmJQNHFoRjBEWlBKZlZNMVJ0N09YcQ?oc=5",
-   "published": "2026-12-08T23:40:51+00:00",
-   "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWxYV2dMVF9COWZkTXo5X0ZpUFJhUnd0YUNodE1ESHB6S0NnNlhmMlBJVHlyTjdnTFdFZE1vWC1SR1E5aE1ESEtiMW45ai1lYjF2aFcyREVIU2twdFdhdk9nQlRyUDdyZmx3UmJQNHFoRjBEWlBKZlZNMVJ0N09YcQ?oc=5",
-  "names": [],
-  "one_line": "Filmmakers captured rare footage of an elusive deep-sea creature leading to an astonishing discovery.",
-  "recent": [
-   {
-    "published": "2026-12-08T23:40:51+00:00",
-    "source": "BBC Wildlife Magazine",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "BBC Wildlife Magazine"
-  ],
-  "title": "This deep-sea creature is rarely ever seen – and it led filmmakers to something astonishing",
-  "topic": "Rare deep sea creature",
-  "us": false
- },
  "deepest-explosive-volcano-found": {
   "alerted": null,
   "big_sent": false,
@@ -11276,10 +11241,11 @@
   "headlines": [
    "Europe hit by cocaine 'tsunami' despite record seizures",
    "European Cocaine Seizures Hit Record Levels",
-   "Three charged after 400kg cocaine seizure off Queensland, Australia"
+   "Three charged after 400kg cocaine seizure off Queensland, Australia",
+   "Europe faces a \"cocaine tsunami,\" while law enforcement lacks the resources to intercept hundreds of tonnes of drugs"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T03:08:46+00:00",
+  "last_seen": "2026-12-16T05:35:57+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/piracy/three-charged-after-400kg-cocaine-seizure-off-queensland-australia",
    "published": "2026-12-16T02:35:21+00:00",
@@ -11303,13 +11269,19 @@
     "published": "2026-12-16T02:35:21+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T02:15:07+00:00",
+    "source": "Українські Національні Новини (УНН)",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "vijesti.me",
    "MarineLink",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Українські Національні Новини (УНН)"
   ],
   "title": "European Cocaine Seizures Hit Record Levels",
   "topic": "Europe cocaine smuggling increase",
@@ -11381,49 +11353,6 @@
   ],
   "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line",
   "topic": "New towboat construction",
-  "us": true
- },
- "fairhaven-boat-explosion-storm": {
-  "alerted": "2026-12-08T11:05:02+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T05:19:08+00:00",
-  "brk_score": 78,
-  "eff": 22,
-  "first_seen": "2026-12-07T17:27:25+00:00",
-  "headlines": [
-   "Boston 25 News. . #WATCH: A boat exploded Monday morning after breaking free from its mooring during a storm and running aground in Fairhaven.",
-   "Battery-Electric Boat Explodes After Grounding off Fairhaven",
-   "Storm winds send Fairhaven boat ashore before explosion",
-   "WATCH: Boat explodes in Massachusetts after breaking free from mooring",
-   "Beached boat explodes twice in Massachusetts after saltwater reaches batteries"
-  ],
-  "hot": "fairhaven-boat-explosion-storm",
-  "last_seen": "2026-12-09T05:19:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1hmblVEa2NydlUwamh0S2dGQ1lyNHJiVVlaN2FrSTVnTHBsclg0RnFXUGhlY2w2SHRtamUyYlV6ZG5sQ2VSMTUwV0xJRnY0N3NnbkxLTGJmd2d0RWFka1FYc25xazJveGYyUlM4eFdUOVRMUHM2cGNseTZoNU1FdzVCUi1oV05PX211QXg4ZWYyb3ZXOUt6cWVsQlZ6LWFMN2I3M1FNS0FSMndEa19mdlZHMXF6RlRoTnc2MlNvczFXMmlvQ0owcnEzOA?oc=5",
-   "published": "2026-12-09T02:37:40+00:00",
-   "title": "Beached boat explodes twice in Massachusetts after saltwater reaches batteries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJd9IBpwFBVV95cUxPUU1rdEd4TUhGYS0tbU9NaXItNncwUXhHZ05ybGUwSUFGTHdDNVBpeW5YRHhQVVRWak5pdmduQ29iMjBfZGpwZ0ZDenl5LW8xRE1kYXBzN3VMLTJXa2twT2ExZUNmTEM0MnNIX2tqQ2NTX3libWJVdi1kd1FGQ1l2dlRoaTFEQUJEdU4tTVk5Zm1YTHRBVzFQN0pTVF9fS05BRXdXejdJdw?oc=5",
-  "names": [],
-  "one_line": "A boat exploded in Massachusetts after breaking free from its mooring.",
-  "recent": [
-   {
-    "published": "2026-12-09T02:37:40+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 78,
-  "sources": [
-   "Facebook",
-   "The Maritime Executive",
-   "NewsBreak: Local News & Alerts",
-   "KLFY.com"
-  ],
-  "title": "WATCH: Boat explodes in Massachusetts after breaking free from mooring",
-  "topic": "Boat explodes after breaking mooring in Fairhaven",
   "us": true
  },
  "family-reports-noise-illness-hawaii-cruise": {
@@ -11889,7 +11818,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 127,
+    "hours": 128,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.6,
@@ -12329,6 +12258,41 @@
   ],
   "title": "Florida flash flooding, severe storms Sunday to Tuesday",
   "topic": "Florida flash flooding forecast",
+  "us": true
+ },
+ "florida-highway-violent-pileup-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T05:35:57+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFNRMlNVZkdwd2o5bWtjRk40M2h1b1RtTHNMRTRUNkozLUo3VGp5N0gxZTZyRVBiaEdST0dlaTJiYVRVZ3Jyc1o0UTUzcXJ4ZEFiWERsSzZPMExEb2I1cG1DOGVGRE82N2V1a0dLeU1lS25sdlpfQlQ5MjFoLW52MmhrNnMwV1pGLTJMaGtQMzNyTVNnazVVeWxhTHVCZGtmQlVzaWFKak1STEdBZ0FtZ3VmU1YwdmVqcjZCSkR4dm5WcS1Tajh1TWVmcw?oc=5",
+   "published": "2026-12-15T18:30:00+00:00",
+   "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFNRMlNVZkdwd2o5bWtjRk40M2h1b1RtTHNMRTRUNkozLUo3VGp5N0gxZTZyRVBiaEdST0dlaTJiYVRVZ3Jyc1o0UTUzcXJ4ZEFiWERsSzZPMExEb2I1cG1DOGVGRE82N2V1a0dLeU1lS25sdlpfQlQ5MjFoLW52MmhrNnMwV1pGLTJMaGtQMzNyTVNnazVVeWxhTHVCZGtmQlVzaWFKak1STEdBZ0FtZ3VmU1YwdmVqcjZCSkR4dm5WcS1Tajh1TWVmcw?oc=5",
+  "names": [],
+  "one_line": "A violent pile-up on a Florida highway resulted in burning vehicles and multiple injuries.",
+  "recent": [
+   {
+    "published": "2026-12-15T18:30:00+00:00",
+    "source": "Entrevue.fr",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Entrevue.fr"
+  ],
+  "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical",
+  "topic": "Florida highway pileup and fire",
   "us": true
  },
  "florida-man-hamster-wheel-ocean": {
@@ -14929,30 +14893,37 @@
   "breaking": false,
   "first_seen": "2026-12-16T01:03:25+00:00",
   "headlines": [
-   "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency"
+   "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency",
+   "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:03:25+00:00",
+  "last_seen": "2026-12-16T05:35:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQlVCbXljcUhaZll3LUE5bnZUd3RvRFpCeXRZWVgwWWVjSllDbW8zUjRrRHRUNjBWcnpWMS0xbUxrYmcyZzRhU1o1WDg5OXJzcmRiRjhHZFRXRjdHbXVFQnl6bnRkX1RLTklXOGhRRFh4OFhLT2NVcUE5cWNMTGJSYW1jYmVJRTdwUFRaTkxDdVlCZjNRWW9STU8xbjdYMXg0b25vTFU2Wm15ODRvaHdjejgxc2E2b0Q3dWRadjhJd0VYTmpOMXpNclFDMy1LcjE2R1hyTtIB6AFBVV95cUxQMzBvRnVPSHo1Zlhvd1g1ODh4OVZTZ204dU9mNndkcXdDRnR6QVEwLTA0UnhPUkhQdlpYSEhDMlduS0JDUGh6bVBKN3hRbG1MbmJNeG9kcVAweU1PZnI3Sks1bnBqaUE2NG5DbVlFUlBjRkpuM05wRGxvR2swYmxTSlppVXB5S0VYV3VTU2xxY2JYbVVhNHFqSjRheDZicFd1S3dpckVXZk5tdjM5eDVUWnBrSGZfRHI0UlpLWnNQWnhrZ1RiRDBXbWlmRC1xRE5YMGJWbGFlc28tbnpuUS13QU9KYW0wLWll?oc=5",
-   "published": "2026-12-15T23:00:04+00:00",
-   "title": "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency"
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFZISmFJR0lza1pVTkwyUVJHVHcwWTYzcENvRzRDTVhlYVN0QXphZjdUQWRseGlCUkdRMjdFdWRBRHBwelBlZTU3VGJLWTFuclFnNGc3OUhzd214QmQ3Slp2QTF1V0Vpc3NrN21fUXNGYzQ4YjJ6X0ZyQVFnbDZ5ZWR2U3NzMVpDSFRyVFZ0YTZNSGdNTGZEaFZwLWt5MkdrNE9FMTZ5elk5eEcxVExGejhvUU0zd0VUNzZnbjVQWFZjdV9MYnBzZmhZM056NkY3Y3UwSW90X1ZlVG9EbDluTk1TU2tOWkxHOUh0aVBTNGJTNkNaYm0zejlLSFZPaU5xUEZnWF9vdXNnMW9BZHFjRjVST2lfSkpxTllndEc1V0F1X1lfazR1ZTVQajhaWmNRbGRLVU9VYllWNVZ4clNabC1RNGlRTkZ2cW5IMk5zN3Y3R28?oc=5",
+   "published": "2026-12-15T23:45:06+00:00",
+   "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
   },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQlVCbXljcUhaZll3LUE5bnZUd3RvRFpCeXRZWVgwWWVjSllDbW8zUjRrRHRUNjBWcnpWMS0xbUxrYmcyZzRhU1o1WDg5OXJzcmRiRjhHZFRXRjdHbXVFQnl6bnRkX1RLTklXOGhRRFh4OFhLT2NVcUE5cWNMTGJSYW1jYmVJRTdwUFRaTkxDdVlCZjNRWW9STU8xbjdYMXg0b25vTFU2Wm15ODRvaHdjejgxc2E2b0Q3dWRadjhJd0VYTmpOMXpNclFDMy1LcjE2R1hyTtIB6AFBVV95cUxQMzBvRnVPSHo1Zlhvd1g1ODh4OVZTZ204dU9mNndkcXdDRnR6QVEwLTA0UnhPUkhQdlpYSEhDMlduS0JDUGh6bVBKN3hRbG1MbmJNeG9kcVAweU1PZnI3Sks1bnBqaUE2NG5DbVlFUlBjRkpuM05wRGxvR2swYmxTSlppVXB5S0VYV3VTU2xxY2JYbVVhNHFqSjRheDZicFd1S3dpckVXZk5tdjM5eDVUWnBrSGZfRHI0UlpLWnNQWnhrZ1RiRDBXbWlmRC1xRE5YMGJWbGFlc28tbnpuUS13QU9KYW0wLWll?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFZISmFJR0lza1pVTkwyUVJHVHcwWTYzcENvRzRDTVhlYVN0QXphZjdUQWRseGlCUkdRMjdFdWRBRHBwelBlZTU3VGJLWTFuclFnNGc3OUhzd214QmQ3Slp2QTF1V0Vpc3NrN21fUXNGYzQ4YjJ6X0ZyQVFnbDZ5ZWR2U3NzMVpDSFRyVFZ0YTZNSGdNTGZEaFZwLWt5MkdrNE9FMTZ5elk5eEcxVExGejhvUU0zd0VUNzZnbjVQWFZjdV9MYnBzZmhZM056NkY3Y3UwSW90X1ZlVG9EbDluTk1TU2tOWkxHOUh0aVBTNGJTNkNaYm0zejlLSFZPaU5xUEZnWF9vdXNnMW9BZHFjRjVST2lfSkpxTllndEc1V0F1X1lfazR1ZTVQajhaWmNRbGRLVU9VYllWNVZ4clNabC1RNGlRTkZ2cW5IMk5zN3Y3R28?oc=5",
   "names": [],
-  "one_line": "The CDC classifies a hantavirus outbreak as a level 3 emergency.",
+  "one_line": "The CDC confirms there are no known US hantavirus cases following a cruise ship outbreak.",
   "recent": [
    {
     "published": "2026-12-15T23:00:04+00:00",
     "source": "95.5 WSB",
     "trade": false
+   },
+   {
+    "published": "2026-12-15T23:45:06+00:00",
+    "source": "WXLV",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 25,
   "sources": [
-   "95.5 WSB"
+   "95.5 WSB",
+   "WXLV"
   ],
-  "title": "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency",
+  "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms",
   "topic": "Hantavirus outbreak CDC emergency",
   "us": true
  },
@@ -16315,6 +16286,35 @@
   ],
   "title": "Video shows tanker crash involving 10 vehicles on I-90",
   "topic": "tanker crash on I-90",
+  "us": true
+ },
+ "icon-of-the-seas-port-of-miami": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMjZrSVZGWk9pWHU5Ry1Zd1VuQlNFNllvT2JBeFlZX0NHaG9KUUJ5YXJGVW9TbWpWRmFINkZCT1EybkJLcklVQlpMdGJxU0ZOQWhxMjlTaGVTbldFdEIzLWpBc3VSSm5JU0pxc1A5ZWszSDlaQXdJQjVFbUhZSHVSMkM2UzFPZlc4dXAzYi1WSy14c3dMdWpqWjg3cnJDR1ZOYmhlVF9Sb09tRTVMUlY2d2xFWHB2T1JYMVlnVDgwaUFZRzR3MnlNOG5Md29iUzk1ZnJteVBlQmJOakdTdXNacUtHSGliaUpyYll5ZFR2ZWlZdy1XWkpxV290bmtoSG5vMkZHOHd4ejM?oc=5",
+   "published": "2026-12-15T11:59:38+00:00",
+   "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMjZrSVZGWk9pWHU5Ry1Zd1VuQlNFNllvT2JBeFlZX0NHaG9KUUJ5YXJGVW9TbWpWRmFINkZCT1EybkJLcklVQlpMdGJxU0ZOQWhxMjlTaGVTbldFdEIzLWpBc3VSSm5JU0pxc1A5ZWszSDlaQXdJQjVFbUhZSHVSMkM2UzFPZlc4dXAzYi1WSy14c3dMdWpqWjg3cnJDR1ZOYmhlVF9Sb09tRTVMUlY2d2xFWHB2T1JYMVlnVDgwaUFZRzR3MnlNOG5Md29iUzk1ZnJteVBlQmJOakdTdXNacUtHSGliaUpyYll5ZFR2ZWlZdy1XWkpxV290bmtoSG5vMkZHOHd4ejM?oc=5",
+  "names": [
+   "Icon of the Seas"
+  ],
+  "one_line": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]",
+  "topic": "Icon of the Seas arrives in Miami",
   "us": true
  },
  "iconic-cruise-company-shutdown": {
@@ -18624,14 +18624,15 @@
    "DOT Fires Six Workers After Fatal LaGuardia Airport Crash",
    "Air Traffic Control: Six workers fired after LaGuardia audit",
    "2 La Guardia air traffic controllers who left their shifts early before deadly plane collision in March are fired",
-   "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash"
+   "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash",
+   "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:52:33+00:00",
+  "last_seen": "2026-12-16T05:35:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RNm5BcEd5TTFwWkRHQ3g2ZU1YdUtwNy1ZM2dEUWNFdl9lY0pfbkdGSDEwdGtKNl9KSHU0?oc=5",
-   "published": "2026-12-16T01:30:33+00:00",
-   "title": "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdoTnRaam9TaEtMY3Zyek1LSGpYZ1BfYWt5RGp0ZjdaWkprblZkZGJxTUkxZHBBMmU5ZTZ1X1FRVHQtanp2eThscUpXRkZISEp3WDVVenYxUWs0aGM1c1lUOVVIUWJyMUZQRUdfVmNMNDExOEQ5RlZMTkJMZGZ5UDBEOE4wODhBTmV2dkdUQ0tGc1lDV1lON3lJUQ?oc=5",
+   "published": "2026-12-16T04:43:00+00:00",
+   "title": "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
   "names": [],
@@ -18656,6 +18657,11 @@
     "published": "2026-12-16T01:30:33+00:00",
     "source": "Howl.Link",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T04:43:00+00:00",
+    "source": "Newsweek",
+    "trade": false
    }
   ],
   "score": 40,
@@ -18664,7 +18670,8 @@
    "bsinews.id",
    "شبكة تواصل الإخبارية",
    "Newsday",
-   "Howl.Link"
+   "Howl.Link",
+   "Newsweek"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -19514,40 +19521,6 @@
   "topic": "Lincoln Beach construction",
   "us": true
  },
- "literary-guild-library-donation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-09T05:19:08+00:00",
-  "headlines": [
-   "Literary guild donates $20,000 to library"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T05:19:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHlISzAySG5mSUZQUzlRLVJ1Vm0yeGlUcElDQTl3MFhCUUNDM0YyV1pTSEFEVUh1VE9STkZ5bmtLclBwUWE0RTFoZXNGVjBiWUlxZFFJbUN3NDg5OGpSQk9lelpLcVJ0OGZsX2FKQWNLeGNhQVpUYjZBWUU0U0J2MFJ3Y2tVMndDVl9SNnJlYjJyY2NDLVVtd2taQjBVTnlGOERZVy01V2lXcVBneDFkRkN4SFN0MVluVjRfUllWel9fMS1kTVFOcllyeVZMM0E?oc=5",
-   "published": "2026-12-09T05:00:00+00:00",
-   "title": "Literary guild donates $20,000 to library"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHlISzAySG5mSUZQUzlRLVJ1Vm0yeGlUcElDQTl3MFhCUUNDM0YyV1pTSEFEVUh1VE9STkZ5bmtLclBwUWE0RTFoZXNGVjBiWUlxZFFJbUN3NDg5OGpSQk9lelpLcVJ0OGZsX2FKQWNLeGNhQVpUYjZBWUU0U0J2MFJ3Y2tVMndDVl9SNnJlYjJyY2NDLVVtd2taQjBVTnlGOERZVy01V2lXcVBneDFkRkN4SFN0MVluVjRfUllWel9fMS1kTVFOcllyeVZMM0E?oc=5",
-  "names": [],
-  "one_line": "A literary guild donated $20,000 to a local library.",
-  "recent": [
-   {
-    "published": "2026-12-09T05:00:00+00:00",
-    "source": "The Brunswick News",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "The Brunswick News"
-  ],
-  "title": "Literary guild donates $20,000 to library",
-  "topic": "Library donation",
-  "us": true
- },
  "little-river-sailboat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -19954,6 +19927,39 @@
   ],
   "title": "150ft luxury yacht partially sinks on its side after striking a reef off the coast of a private island",
   "topic": "Luxury yacht strikes reef",
+  "us": false
+ },
+ "ly-son-high-speed-boats-issue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONC1PYkt0TW9zN2ZOTkhNZUNkcUJKcnhzd1A0ckdrcmhPdTRpLW5UdTM3Sm1kcVo2d1dmZmFJRjhjem1aZC1pU01fby01RU1Od0dYZ3Vaa1BTZmtlcXdJb09LSXJReVV0TDkyZGVyVFJyemp1TUtvTnczYjMzZHNaMi1paHV6cGYwRU9ka0cwaE12UkE?oc=5",
+   "published": "2026-12-16T03:59:40+00:00",
+   "title": "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one."
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONC1PYkt0TW9zN2ZOTkhNZUNkcUJKcnhzd1A0ckdrcmhPdTRpLW5UdTM3Sm1kcVo2d1dmZmFJRjhjem1aZC1pU01fby01RU1Od0dYZ3Vaa1BTZmtlcXdJb09LSXJReVV0TDkyZGVyVFJyemp1TUtvTnczYjMzZHNaMi1paHV6cGYwRU9ka0cwaE12UkE?oc=5",
+  "names": [],
+  "one_line": "Local authorities in Ly Son address the growing problem of high-speed boats docked for extended periods.",
+  "recent": [
+   {
+    "published": "2026-12-16T03:59:40+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "title": "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one.",
+  "topic": "High-speed boat storage issue in Ly Son",
   "us": false
  },
  "m4-motorway-collision-police": {
@@ -23530,6 +23536,48 @@
   "topic": "Murder suspect cruise ship arrest",
   "us": true
  },
+ "museo-del-galeon-trans-pacific-exhibition": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition",
+   "Museo del Galeón opens new gallery, hosts sold-out 'After Hours' evening with Ambeth Ocampo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNU0yU3daRGc5ZldGRDlnX3kxMU14SlBzQ2xKbEZkQmVyMzlmVTN3Y0djSWRhVlFnZU5QM0VHakJJMzlnbWEyMDZIMmhhZjhGQ3k1Z3oyMXNfYXdHNWVhUlVYN0tKM2lJSGpvaDN0QQ?oc=5",
+   "published": "2026-12-16T05:06:13+00:00",
+   "title": "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNU0yU3daRGc5ZldGRDlnX3kxMU14SlBzQ2xKbEZkQmVyMzlmVTN3Y0djSWRhVlFnZU5QM0VHakJJMzlnbWEyMDZIMmhhZjhGQ3k1Z3oyMXNfYXdHNWVhUlVYN0tKM2lJSGpvaDN0QQ?oc=5",
+  "names": [
+   "Ambeth Ocampo"
+  ],
+  "one_line": "Museo del Galeón launches a new exhibition exploring centuries of trans-Pacific trade.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:06:13+00:00",
+    "source": "www.speed.ph",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T03:51:25+00:00",
+    "source": "Manila Bulletin",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "www.speed.ph",
+   "Manila Bulletin"
+  ],
+  "title": "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition",
+  "topic": "Trans-Pacific trade exhibition at Museo del Galeón",
+  "us": false
+ },
  "muskegon-county-snow-prep": {
   "alerted": null,
   "big_sent": false,
@@ -23779,42 +23827,6 @@
   ],
   "title": "Video: Tanker hits bike in Rajasthan's Nagaur, drags it, kills 2 brothers",
   "topic": "Tanker bike collision Nagaur",
-  "us": false
- },
- "nakilat-lng-carrier-arabian-gulf-damage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T04:40:30+00:00",
-  "brk_score": 45,
-  "eff": -11,
-  "first_seen": "2026-12-09T04:40:30+00:00",
-  "headlines": [
-   "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T04:40:30+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/umm-slal-lng-carrier-struck",
-   "published": "2026-12-09T03:44:10+00:00",
-   "title": "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf"
-  },
-  "link": "https://www.bairdmaritime.com/security/incidents/umm-slal-lng-carrier-struck",
-  "names": [],
-  "one_line": "A Nakilat LNG carrier sustained damage from an unidentified object and experienced a fire in the Arabian Gulf.",
-  "recent": [
-   {
-    "published": "2026-12-09T03:44:10+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf",
-  "topic": "LNG carrier damaged",
   "us": false
  },
  "namyeongho-disaster-documentary": {
@@ -25863,9 +25875,9 @@
     "hours": 89,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 29.4,
+    "ratio": 29.5,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 29889
+    "views": 29943
    }
   ]
  },
@@ -29113,6 +29125,41 @@
   "topic": "Portland campus medical response",
   "us": true
  },
+ "portland-chest-pain-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T05:35:57+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQThRbk9jY3M5NnliRmVRTm9ZeG9weG1rNFd0YzhhNG9rdE05TUpfWDNLQjN4dUgwREpOQzJDTEdSOENGZWhoaTN5MG1uLXp1YmItZWV0RUVtSVdsSF9iV2ItRmNzYnF1V1RVYk5rU01FLUpuUEEwM0JzX0ZabUQ4M0YxUDZtTWRtTTRELWZGdDRXX3ZQdXlNQXcybkE2cFpQQ1RKTXZBTUJtZEx5cTVqQk9yN1c4dGJ3NHh3aW5RWTJkaGlj?oc=5",
+   "published": "2026-12-16T03:05:36+00:00",
+   "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQThRbk9jY3M5NnliRmVRTm9ZeG9weG1rNFd0YzhhNG9rdE05TUpfWDNLQjN4dUgwREpOQzJDTEdSOENGZWhoaTN5MG1uLXp1YmItZWV0RUVtSVdsSF9iV2ItRmNzYnF1V1RVYk5rU01FLUpuUEEwM0JzX0ZabUQ4M0YxUDZtTWRtTTRELWZGdDRXX3ZQdXlNQXcybkE2cFpQQ1RKTXZBTUJtZEx5cTVqQk9yN1c4dGJ3NHh3aW5RWTJkaGlj?oc=5",
+  "names": [],
+  "one_line": "A person experienced chest pain near Southwest Taylor Ferry in Portland, Oregon.",
+  "recent": [
+   {
+    "published": "2026-12-16T03:05:36+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR",
+  "topic": "Medical emergency at Southwest Taylor Ferry",
+  "us": true
+ },
  "portmiami-six-berth-overhaul": {
   "alerted": null,
   "big_sent": false,
@@ -29467,40 +29514,6 @@
   "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline",
   "topic": "Vessel interdiction near Puerto Rico",
   "us": true
- },
- "pune-station-expansion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-09T05:19:08+00:00",
-  "headlines": [
-   "Pune Station Expansion: Platforms 11, 12 in Final Stage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T05:19:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGI0UUxnaUMzNElid1BwRDBfRFhpUkRxWnpOOWlKTXNVaC1Pc3MwRGEzZFJIS0FNdU1JZkNxLV8tWHFacm85cG1mTlQ0QXdyWjRac3pUR2lFMTFqb2lDaXFEN0hIdV9yazBwSEZxMmE3OHItUXd3OFdpNENpakJaVHJzLUN0eUZHSGc?oc=5",
-   "published": "2026-12-09T05:02:38+00:00",
-   "title": "Pune Station Expansion: Platforms 11, 12 in Final Stage"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGI0UUxnaUMzNElid1BwRDBfRFhpUkRxWnpOOWlKTXNVaC1Pc3MwRGEzZFJIS0FNdU1JZkNxLV8tWHFacm85cG1mTlQ0QXdyWjRac3pUR2lFMTFqb2lDaXFEN0hIdV9yazBwSEZxMmE3OHItUXd3OFdpNENpakJaVHJzLUN0eUZHSGc?oc=5",
-  "names": [],
-  "one_line": "Pune station expansion enters its final stage.",
-  "recent": [
-   {
-    "published": "2026-12-09T05:02:38+00:00",
-    "source": "Pune Mirror",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Pune Mirror"
-  ],
-  "title": "Pune Station Expansion: Platforms 11, 12 in Final Stage",
-  "topic": "Pune Station Expansion",
-  "us": false
  },
  "putnam-county-i40-crash": {
   "alerted": null,
@@ -31996,6 +32009,39 @@
   ],
   "title": "Crew Welfare Maturity Report 2026",
   "topic": "Seafarer routine work injuries safety",
+  "us": false
+ },
+ "seaspan-dual-fuel-car-carrier-sea-trials": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "Seaspan's newest dual-fuel car carrier wraps up sea trials"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/seaspan-h1612-carrier-sea-trials",
+   "published": "2026-12-16T05:26:44+00:00",
+   "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/seaspan-h1612-carrier-sea-trials",
+  "names": [],
+  "one_line": "Seaspan's newest dual-fuel car carrier, hull H1612, successfully completes its sea trials.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:26:44+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials",
+  "topic": "Seaspan dual-fuel car carrier sea trials",
   "us": false
  },
  "seattle-parks-driftwood-relocation": {
@@ -38475,12 +38521,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 126,
+    "hours": 127,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 7.0,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 99056
+    "views": 99139
    }
   ]
  },
@@ -38688,6 +38734,41 @@
   "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun",
   "topic": "Valletta Malta walking tour",
   "us": false
+ },
+ "vanceboro-head-injury-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T05:35:57+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-16T05:35:57+00:00",
+  "headlines": [
+   "33-year-old man with head injury at Piney Neck Road, Vanceboro NC"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T05:35:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGxwRU50VUJieHV3eHZrZmJZeHhsVjRya2txbGtvRXJEY2NOLTBJcUhCZWdCOWluM1NrTnZab3pEbDB5dUFwcjRteWZFUUlOQVdKR3FXZkNIaEJRS3FydE5CSGZmSW1YYllMUDZCVlF4aWs5cExiaHp0dk1hY1kwTzVwd0NNOU9BOVRUXzVRXzFkRjRmU1ZJajA1U0pyYVR6SHIzbFFZRG8zMnZDcVAzZUFhLU9JdDR1TENOZFNVdw?oc=5",
+   "published": "2026-12-16T02:12:32+00:00",
+   "title": "33-year-old man with head injury at Piney Neck Road, Vanceboro NC"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGxwRU50VUJieHV3eHZrZmJZeHhsVjRya2txbGtvRXJEY2NOLTBJcUhCZWdCOWluM1NrTnZab3pEbDB5dUFwcjRteWZFUUlOQVdKR3FXZkNIaEJRS3FydE5CSGZmSW1YYllMUDZCVlF4aWs5cExiaHp0dk1hY1kwTzVwd0NNOU9BOVRUXzVRXzFkRjRmU1ZJajA1U0pyYVR6SHIzbFFZRG8zMnZDcVAzZUFhLU9JdDR1TENOZFNVdw?oc=5",
+  "names": [],
+  "one_line": "A 33-year-old man suffered a head injury on Piney Neck Road in Vanceboro, North Carolina.",
+  "recent": [
+   {
+    "published": "2026-12-16T02:12:32+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "33-year-old man with head injury at Piney Neck Road, Vanceboro NC",
+  "topic": "Medical emergency on Piney Neck Road",
+  "us": true
  },
  "vancouver-wind-storm-ferries-cancelled": {
   "alerted": null,
@@ -40450,7 +40531,7 @@
     "published": "2026-12-09T13:59:56+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 28 (Best of 2026)",
-    "views": 132468
+    "views": 132489
    }
   ]
  },
@@ -40481,7 +40562,7 @@
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 155894
+    "views": 155938
    },
    {
     "channel": "Unreal Zone",
@@ -40490,7 +40571,7 @@
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 83255
+    "views": 83284
    },
    {
     "channel": "Unreal Zone",
@@ -40530,7 +40611,7 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 122057
+    "views": 122180
    },
    {
     "channel": "Unreal Zone",
@@ -40571,9 +40652,9 @@
     "hours": 64,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 3.6,
+    "ratio": 3.7,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 224737
+    "views": 225354
    }
   ]
  },
@@ -40604,7 +40685,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 6.9,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 79863
+    "views": 79949
    }
   ]
  },
