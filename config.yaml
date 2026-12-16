@@ -136,6 +136,7 @@ world:
   daily_max_huge: 6      # potential 88+ may go a little over (was 18)
   tg_min_pot: 80         # was 72
   tg_min_pot_size9: 72   # size 9-10 needs less (was 64)
+  tg_size_gate: 8        # operator 2026-12-16: size 8+ in our niches goes out whatever its potential
   comp_ratio: 5          # a competitor of our channels (comp: true below) at 5x its normal within 48 h...
   comp_views: 30000      # ...and 30K+ views = proof the story is taking off
   board_min_pot: 40

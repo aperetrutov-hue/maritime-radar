@@ -1178,7 +1178,10 @@ def run_world(send=True, force=False):
         need = 0 if s.get("proven") and s["size"] >= 8 else W.get("min_outlets_huge", 4) if huge \
             else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
         gate = W.get("tg_min_pot", 72) if s["size"] < 9 else W.get("tg_min_pot_size9", 64)
-        if s.get("pot", 0) >= gate and len(s["outlets"]) >= need:
+        # operator 2026-12-16 («lower it»): in our niches size 8+ is enough, no potential floor (the backtest: a
+        # 1.6M-view helicopter crash had potential 64 and would never have been sent)
+        big_enough = s["size"] >= W.get("tg_size_gate", 99) or s.get("pot", 0) >= gate
+        if big_enough and len(s["outlets"]) >= need:
             ready.append((key, s))
     ready.sort(key=lambda x: -x[1]["pot"])
     for key, s in ready:
