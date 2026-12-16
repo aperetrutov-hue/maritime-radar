@@ -1,5 +1,5 @@
 {
- "ai_calls": 476,
+ "ai_calls": 478,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,56 @@
    "conf": 90,
    "reason": "Market reaction directly driven by ongoing tanker attacks in the Middle East conflict zone.",
    "title": "Oil Prices Rise More Than 3% After Surprise US Crude Draw, Tanker Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia’s First Hypersonic Missile Attack Submarine Arrives at Northern Fleet Base - Positioned for Atlantic Ops. Against NATO"
+  },
+  {
+   "conf": 70,
+   "reason": "AUKUS pact is a military alliance focused on submarine capabilities.",
+   "title": "‘Bemused’: Appointment of new AUKUS tsar raises eyebrows"
+  },
+  {
+   "conf": 60,
+   "reason": "Australian Submarine Agency leadership tied to military submarine fleet procurement.",
+   "title": "Michael Ellis to lead Australian Submarine Agency"
+  },
+  {
+   "conf": 50,
+   "reason": "Naval submarine industrial base and manufacturing.",
+   "title": "Alabama’s unlikely role in the submarine race"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear-powered military attack submarine operations.",
+   "title": "Newest Yasen-M submarine emerges through freezing mist at Zapadnaya Litsa"
+  },
+  {
+   "conf": 60,
+   "reason": "Naval strategy and fleet composition planning.",
+   "title": "Submarines or carriers? The strategic debate over India’s 230-ship naval plan"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing maritime attacks and armed conflict in the Gulf of Aden / Red Sea region.",
+   "title": "UKMTO reports 'illegal boarding' of vessel off Gulf of Aden"
+  },
+  {
+   "conf": 75,
+   "reason": "International military submarine export deal.",
+   "title": "HD Hyundai Nears First Overseas Submarine Export with Peru Deal Worth Up to $1.48 Billion"
+  },
+  {
+   "conf": 70,
+   "reason": "Federal defense budget allocations for military submarines and bases.",
+   "title": "New federal budget includes $21B for submarines, $224M for sub base"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear-armed strategic military submarine docks at a Northern Fleet naval base.",
+   "title": "Russia's Zircon hypersonic nuclear submarine has docked at the Northern Fleet base."
   }
  ],
  "items": [
@@ -2578,6 +2628,41 @@
    "story": "suriname-coast-guard-smugglers-rescue",
    "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "army-autonomous-cargo-ship-charleston",
+   "title": "PHOTOS: Army launches first operational autonomous surface vessel out of Charleston",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "isaac-peral-submarine-patrol",
+   "title": "The S-81 submarine 'Isaac Peral' patrols the south of Gran Canaria to protect submarine cables connecting Europe and Africa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "geomarin-v-survey-vessel-construction",
+   "title": "Deputy Minister picks PAL to build Geomarin V survey vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oceanalpha-v180-autonomous-vessel",
+   "title": "OceanAlpha Unveils 24-Meter Autonomous Vessel V180 with Month-Long Endurance and Deep-Sea Robot Control to 3000 Meters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "impounded-boat-sinks-ala-wai",
+   "title": "Impounded Boat Sinks at Ala Wai Harbor, Hawaii",
+   "us": true
   }
  ],
  "morning_sent": true,
