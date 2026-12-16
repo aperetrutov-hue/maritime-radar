@@ -1,5 +1,5 @@
 {
- "ai_calls": 419,
+ "ai_calls": 436,
  "alerts": [],
  "blocked": [
   {
@@ -196,6 +196,81 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to the historical Pearl Harbor attack during World War II.",
+   "title": "Menominee, Michigan native killed on USS Arizona during Pearl Harbor attack is identified"
+  },
+  {
+   "conf": 95,
+   "reason": "Piracy attack on a bulk carrier off the coast of Yemen in an active conflict and threat zone.",
+   "title": "Pirates leave damage on bulker bridge after boarding off Yemen"
+  },
+  {
+   "conf": 90,
+   "reason": "Updates regarding the ongoing Middle East conflict affecting the UAE.",
+   "title": "Middle East conflict: Key updates for UAE residents this evening, December 16"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on foreign tankers in Iraqi waters linked to the Israel-Iran war.",
+   "title": "Israel Iran war: Two foreign tankers get attacked by drones in Iraqi waters as ship catches fire after mis"
+  },
+  {
+   "conf": 85,
+   "reason": "Crude oil market reaction driven by ongoing Middle East tanker attacks and armed conflict.",
+   "title": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "Involves military KC-135 tankers and drone integration.",
+   "title": "Why Teaching Old Kc-135 Tankers To Talk To Drones Isn't Just A Wiring Patch"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone attack on oil tankers in regional conflict zone",
+   "title": "Hostile drones attack oil tankers in Iraqi waters, setting one ablaze"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on oil tankers in conflict-prone Middle East waters",
+   "title": "Two tankers struck in the Gulf with three seafarers reportedly missing"
+  },
+  {
+   "conf": 80,
+   "reason": "AIS manipulation investigation tied to shadow fleet and sanctions evasion",
+   "title": "Investigation reveals widespread AIS manipulation among tankers"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked off Djibouti resulting in sinking and casualties, tied to regional conflict.",
+   "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported"
+  },
+  {
+   "conf": 60,
+   "reason": "Diplomatic statements regarding US relations and international conflict tensions involving Iran.",
+   "title": "Iran’s president supports diplomacy but expresses doubts about U.S. seriousness"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sunk by military attack off Djibouti as part of expanding Middle East regional violence.",
+   "title": "Middle East violence spreads as attack sinks tanker off Djibouti"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked and sunk off Djibouti/Gulf of Aden, connected to regional militant attacks on shipping.",
+   "title": "Four seafarers missing after attack sinks Saudi-owned tanker off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker sunk in the Gulf of Aden due to a Houthi or regional militia attack, with crew missing.",
+   "title": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked and reported sunk off Djibouti in an armed conflict zone incident.",
+   "title": "Tanker reported sunk after attack off Djibouti, UKMTO says"
   }
  ],
  "items": [
@@ -1457,6 +1532,818 @@
    "score": 35,
    "story": "icon-of-the-seas-port-of-miami",
    "title": "Celebrity Cruises Orders Two Nirvana Class Cruise Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bar-harbor-cruise-congestion",
+   "title": "Tourism Analysis Delves into Cruise Ships' Potential Role in Bar Harbor Pedestrian Congestion.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "n2-crash-international-tourists",
+   "title": "6 Dead As Dangerous Overtaking Triggers N2 Crash Involving International Tourists",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "dca-mid-air-crash-safety",
+   "title": "LIVE: Families of DCA mid-air crash victims and the NTSB talk safety recommendations",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-575-cobb-county-crash",
+   "title": "First Alert Traffic: Crash blocks all lanes on I-575 in Cobb County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "billionaires-yachts-feature",
+   "title": "Yachts Even Billionaires Can't Afford (10 Floating Palaces)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "frozen-pond-rescue-colorado",
+   "title": "Firefighters rescue woman and dog from frozen Colorado pond",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "acua-ocean-usv-winter-trials",
+   "title": "ACUA Ocean's USV Weathers Heavy-Sea Trials in the Atlantic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "montgomery-county-fatal-crash-charges",
+   "title": "81-year-old man charged with homicide in Montgomery County crash that killed woman, injured child",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "arctic-sea-ice-thickening-experiment",
+   "title": "Scientists thickened sea ice by 50 centimeters in an Arctic area with an experiment to slow down melting",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "india-coal-mine-blast",
+   "title": "India coal mine blast kills 18 as rescue teams battle toxic gas and damaged tunnels",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bellingham-alabama-hill-homicide",
+   "title": "‘Never met him before’: 2 men killed, 1 hurt in random Bellingham home invasion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "fatal-collision-grandmother-charged",
+   "title": "Man charged after fatal collision that killed grandmother | ITV News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "semi-truck-freeway-overpass-crash",
+   "title": "Semi-Truck Plunged Off Southbound 605 Freeway Onto Baldwin Park Street After Pickup Truck Collision Trapped Two People Monday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "maritime-ferry-weather-cancellations",
+   "title": "Another round of windy weather cancels additional Maritime ferry crossings",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dave-keuning-home-invasion-escape",
+   "title": "Dave Keuning’s wife jumped from window to escape intruders",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pembroke-house-fire-fatality",
+   "title": "Pembroke, VA House Fire Leaves One Dead on Snidow’s Ferry Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "grant-county-tanker-accident-evacuation",
+   "title": "Grant County Sheriff’s Office issues evacuation notice after tanker truck accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wind-surf-refurbishment",
+   "title": "Windstar Cruises completes major refurbishment of Wind Surf",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "overdue-sailing-vessel-tow",
+   "title": "When Is a Rescue Not a Rescue?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "comac-rejects-faulty-tanker-claims",
+   "title": "COMAC rejects faulty tanker claims over Jema blast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "philadelphia-stolen-bmw-child-found",
+   "title": "Was the 2-year-old in the stolen BMW in Philadelphia found? Yes, asleep and safe in Grays Ferry",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "uruguayan-drug-smuggling-explosion-sentencing",
+   "title": "Cocaine-Smuggling Sailboat Explodes During Coast Guard Search, Man Gets 20 Years In Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-postcard-auction",
+   "title": "Titanic postcard sells at auction for over $41,000",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "volcanic-seamount-skate-eggs",
+   "title": "Volcanic Seamount Nurseries Hold an Estimated 2 Million Skate Eggs, but One Shows Signs of Fishing Pressure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "halifax-incident-sailor-phone-call",
+   "title": "Court hears sailor was on phone call as deadly Halifax incident unfolded",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "nyk-neptune-robotics-hull-cleaning",
+   "title": "NYK Car, Bulk Carriers to Support Testing of Neptune Robotics Hull Cleaning Technology",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "african-shipping-line-revived",
+   "title": "African line revived after nine years with first ship deal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "muskegon-county-overnight-snow",
+   "title": "Muskegon County hit by overnight snow | ROAD CONDITIONS",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kent-co-first-snowfall-crashes",
+   "title": "Kent Co. deputies responded to over 100 crashes during first snowfall of the season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-vessel-drug-transport-ecuador",
+   "title": "Coast Guard vessel that served in Busan for 30 years transports 2 tons of drugs in Ecuador",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Port of LA chemical scare prompts emergency response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-liberty-brooklyn-homeport-2028",
+   "title": "CCL's ship Carnival Liberty to operate year-round cruises from Brooklyn NYC, starting 2028",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "las-vegas-driver-crashes-bedroom",
+   "title": "Driver crashes into east Las Vegas bedroom where 3 children were sleeping",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "novopokrovka-minibus-truck-collision",
+   "title": "Seven killed, 13 injured in Egypt truck-minibus collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "flipped-truck-highway-95",
+   "title": "Flipped truck causes delays on Highway 95",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "“Who Paid Them to Walk Away?”: LaGuardia Controllers Fired for Leaving Tower Before Fatal Jet Crash — Where Were They?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "search-scallop-diver-vinalhaven",
+   "title": "Search suspended for missing scallop diver off Vinalhaven",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sanmar-tugs-rimorchiatori-napoletani",
+   "title": "SANMAR Delivers Two Newbuild Tugs to RIMORCHIATORI NAPOLETANI",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "wingd-mitsui-engine-license-agreement",
+   "title": "WinGD, Mitsui E&S DU Co Sign License Agreement on Engine Technology",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-liberty-brooklyn-homeport-2028",
+   "title": "CCL's ship Carnival Liberty will operate cruises from Brooklyn NYC in 2028-2029",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "fatal-wayne-county-crash",
+   "title": "Woman Charged in Fatal Wayne County Crash That Killed 2-Year-Old",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-army-saronic-unmanned-vessel",
+   "title": "Saronic and U.S. Army begin 90-day autonomous logistics mission with Marauder",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carmel-infant-death-charges",
+   "title": "Father Charged in Carmel Death of 4-Month-Old Son",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "chubbuck-fatal-intersection-crash",
+   "title": "Crash leaves one dead and shuts down busy Chubbuck intersection",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "westport-head-on-crash",
+   "title": "One dead after head-on crash in Town of Westport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "i-64-rockslide-tractor-trailer",
+   "title": "WATCH: Rockslide overturns a tractor-trailer, closes part of I-64 in Virginia indefinitely",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "tulum-market-drive-by-shooting",
+   "title": "Drive-by shooting leaves one dead, one injured in front of Tulum market",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "philadelphia-stolen-bmw-child-found",
+   "title": "Child dies following Saturday crash involving stolen car in Independence",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Europe faces cocaine ‘tsunami’ even as seizures hit record levels, report says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Safety risks highlighted in wake of ag aircraft crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "cancun-power-pole-collapse",
+   "title": "Part of Cancun left without power after heavy rain collapses set of high-voltage poles",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Two LaGuardia air traffic controllers fired for leaving an hour early on night of fatal Air Canada crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "carbon-robotics-autonomous-tractors",
+   "title": "Carbon Robotics turns John Deere tractors into autonomous vehicles",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-cruises-nirvana-series",
+   "title": "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-silverliner-iv-monitoring",
+   "title": "Equip your Silverliner IV fleet with an onboard monitoring system capable of: • detecting defects in critical components",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "spanish-police-fake-onions-cocaine",
+   "title": "Spanish police seize 100kg of cocaine stuffed in fake onions",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-75-fiery-crash-driver-identified",
+   "title": "Police ID driver killed in fiery crash on I-75",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "emirates-boeing-777-near-miss-ohare",
+   "title": "Emirates Boeing 777 Pilots Nearly Hit Aircraft During Pushback at Chicago O’Hare",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sudbury-moose-collision",
+   "title": "Sudbury driver seriously injured in collision with a moose",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "monterey-bodega-bay-oil-spill",
+   "title": "Old Shipwreck Off California Making Hundreds of Birds Sick",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wrightsville-beach-christmas-flotilla-boat-recovery",
+   "title": "Wrightsville Beach Christmas Flotilla participants seek community help to recover damaged boat",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "santa-monica-missing-au-pair",
+   "title": "Search underway for au pair from Brazil reported missing in Santa Monica",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "ladys-island-multi-vehicle-crash",
+   "title": "Person who died in multiple-vehicle crash on Lady's Island identified as Beaufort man",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "boyle-street-apartment-fire",
+   "title": "Boyle Street apartment evacuated for fire response",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "worlds-oldest-living-person-pennsylvania",
+   "title": "Pennsylvania woman, 116, named world’s oldest living person",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-bannockburn-disappearance-1902",
+   "title": "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-bannockburn-disappearance-1902",
+   "title": "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dp-world-methanol-feeders",
+   "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "us-army-saronic-unmanned-vessel",
+   "title": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "monterey-bodega-bay-oil-spill",
+   "title": "Hundreds of oil-covered birds recovered along California coast as 1953 shipwreck leaks oil",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Philippine rescuers pull more victims from charred ferry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "indonesia-ferry-capsizes",
+   "title": "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "tulum-market-drive-by-shooting",
+   "title": "A vehicle chase and shootout between police and criminals ends with arrests",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "tulum-market-drive-by-shooting",
+   "title": "Woman part of group extorting Cancun, Playa del Carmen, Tulum and Bacalar restaurants captured in Sonora",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cancun-power-pole-collapse",
+   "title": "Firemen shut road near airport while LP gas truck uprighted from ditch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "fairhaven-boat-explosion-storm",
+   "title": "Fire, flooding force 4 to abandon fishing boat near Woods Hole",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "french-navy-narco-sub",
+   "title": "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "magellan-discoverer-antarctic-cruise",
+   "title": "Scenic Eclipse to Resume Service in Puerto Madryn",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "india-hydrogen-containership-launch",
+   "title": "Cochin Shipyard launches world’s first green hydrogen-powered short-sea container ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "westport-head-on-crash",
+   "title": "1 person hospitalized after two-car crash in Westport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "barrie-downtown-collision",
+   "title": "Collision near downtown Barrie sends two to hospital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "delta-flight-bathroom-divert",
+   "title": "Delta Flight Diverts After Couple Lock Themselves in Bathroom",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "scedro-roman-shipwreck-jars",
+   "title": "How Divers Counted 350 Jars on a Roman Shipwreck off Šćedro Without Raising Them",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "dali-key-bridge",
+   "title": "Bids open for third contract in Key Bridge reconstruction",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hit-and-run-fatal-collision-arrest",
+   "title": "Man arrested after fleeing scene of collision that killed woman and injured juvenile",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-new-orleans",
+   "title": "What we learned one month since the American Heritage capsized in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "abandoned-building-arson-investigation",
+   "title": "Fire breaks out in abandoned building, treated as possible arson",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "vehicle-plunges-into-canal-sindh",
+   "title": "Seven children among 10 killed as vehicle plunges into canal in Sindh’s Matiari",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cozumel-fishermen-rescue-swim",
+   "title": "Cozumel fishermen swims 20 miles to summon help for five other crew dumped into choppy sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "krystal-sea-crew-fire-response",
+   "title": "Bering Marine Corporation's Krystal Sea crew praised for fire response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Europe is being “flooded” with Cocaine: Record seizures, but hundreds of tonnes are reaching the market",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Lake Superior wreck found after 146 years. What happened to Tom Boy",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "The Port's cocaine plot (I): Bubito, the docker who ended up \"sunk like the Titanic\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nc-12-task-force-meeting",
+   "title": "NC 12 task force to meet Wednesday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "anthrax-hippo-meat-kenya",
+   "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chambersburg-train-collision-charges",
+   "title": "Chambersburg Woman Charged in Fatal Train Collision in Antrim Township",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "topsham-collision-identification",
+   "title": "Man killed in Topsham collision has been identified",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pecos-texas-train-collision-ntsb",
+   "title": "Truck stalled on grade crossing in fatal UP collision in Pecos, Texas: NTSB",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "Scandal in the tower on the night of the accident at LaGuardia in which two pilots died! Two controllers were fired.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ntsb-accident-reports-tanker-explosion",
+   "title": "MIA85LA190 Final Report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "monterey-bodega-bay-oil-spill",
+   "title": "421 oil-covered birds recovered along California coast, rescuers say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "playa-del-carmen-highway-body",
+   "title": "Early morning commuters report sighting of body off Playa del Carmen highway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "LaGuardia Controllers Fired After Deadly Runway Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wartsila-disney-cruise-simulator",
+   "title": "Wärtsilä full-scale training simulator will support Disney Cruise Line’s growing fleet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ammonia-fueled-pacific-voyage",
+   "title": "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-luminosa-brisbane-summer-season",
+   "title": "Carnival Luminosa returns to Brisbane for fifth summer season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "anduril-fury-emerald-flag-test",
+   "title": "Anduril Says Fury Downed a Target at Emerald Flag",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "anthony-delisanti-korn-ferry-tour",
+   "title": "Sanborn native Anthony Delisanti earns Korn Ferry Tour card, one step from PGA Tour",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laswa-ferry-safety-training",
+   "title": "LASWA strengthens ferry safety with completion of watch keeping training",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "law-student-shooting-homicide-suspect",
+   "title": "Man wanted in connection with shooting death of law student who had only one semester left before graduating",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "totalenergies-sembcorp-lng-bunkering",
+   "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "berks-women-girl-scouts-honor",
+   "title": "4 Berks women to be honored by Girl Scouts",
    "us": true
   }
  ],
