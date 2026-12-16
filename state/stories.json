@@ -374,40 +374,6 @@
   "topic": "AI locates historic shipwreck",
   "us": false
  },
- "ai-platform-underwater-communication": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-09T07:06:31+00:00",
-  "headlines": [
-   "AI platform to advance underwater communication"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T07:06:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Tzd5NnVocG03WUpTVzhaV3FNUkZBOUpSd2wzalp4VFZhdHJka1Y1VGttdklPUDlCRUVmUGZWd3gydzF0SVZYS2doOE5zaHVocmR6NWJLdjBLTWtOVnBPR1FZNS1VRVpEdFZ2ZFRoVEFYYVVqTXVHUVUyQmU3Zw?oc=5",
-   "published": "2026-12-09T02:20:50+00:00",
-   "title": "AI platform to advance underwater communication"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Tzd5NnVocG03WUpTVzhaV3FNUkZBOUpSd2wzalp4VFZhdHJka1Y1VGttdklPUDlCRUVmUGZWd3gydzF0SVZYS2doOE5zaHVocmR6NWJLdjBLTWtOVnBPR1FZNS1VRVpEdFZ2ZFRoVEFYYVVqTXVHUVUyQmU3Zw?oc=5",
-  "names": [],
-  "one_line": "A new AI platform has been developed to advance underwater communication technologies.",
-  "recent": [
-   {
-    "published": "2026-12-09T02:20:50+00:00",
-    "source": "China Daily",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "China Daily"
-  ],
-  "title": "AI platform to advance underwater communication",
-  "topic": "AI platform underwater communication",
-  "us": false
- },
  "aida-cruises-booking-system-outage": {
   "alerted": null,
   "big_sent": false,
@@ -756,6 +722,33 @@
   "topic": "AMADEUS Douro 2028 itinerary",
   "us": false
  },
+ "amarillo-transit-overdose-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcDcydnF2MFd2VFBYWWNrSHBxblFRWkZfZ1NyWUZITVFMNUloUWM1ajg3NDVOQWhjM3hobjNnVUdqeDRyS3VBanRUX0NxYWM1M3lWY2Zvc0k4RUxsOWJyR0I3ekJ1NkptU1g0cjZ3Q2dQNGkxRW9kWG9xWWc1T3hTX1l1NU9Oa25JZ1phMWdvZHE3ekVpOS1pLWw3eGlqWWxrLUV1S3lNdFAzdkotaHZBLXpGcTByaE11bmVKamEwRU5PQ3ZQSGQ0?oc=5",
+   "published": "2026-12-15T18:14:54+00:00",
+   "title": "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcDcydnF2MFd2VFBYWWNrSHBxblFRWkZfZ1NyWUZITVFMNUloUWM1ajg3NDVOQWhjM3hobjNnVUdqeDRyS3VBanRUX0NxYWM1M3lWY2Zvc0k4RUxsOWJyR0I3ekJ1NkptU1g0cjZ3Q2dQNGkxRW9kWG9xWWc1T3hTX1l1NU9Oa25JZ1phMWdvZHE3ekVpOS1pLWw3eGlqWWxrLUV1S3lNdFAzdkotaHZBLXpGcTByaE11bmVKamEwRU5PQ3ZQSGQ0?oc=5",
+  "names": [],
+  "one_line": "Transit workers in Amarillo revived an unresponsive passenger following an apparent overdose.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger",
+  "topic": "Transit passenger overdose revival",
+  "us": true
+ },
  "american-cruise-lines-new-ships-2027": {
   "alerted": null,
   "big_sent": false,
@@ -907,6 +900,39 @@
   "topic": "American Cruise Lines coastal vessel milestone",
   "us": true
  },
+ "anchorage-plane-crash-remains": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Anchorage woman brings husband’s remains home months after fatal plane crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWm80VmpGOTZaZXN5TmJaRzc2aWhwb3lPRlhaMzRyZDN6dnhvcDktWWpjc1ROU2ZJZS1FeWdlT1k4Ml9RU2V1di1ielh5eTBvdTgzdWpnYWpHWEVZcmc2Mm9jN3pnZFgzOUI2RHF4Y0ZsUkY5MFhvckdYM0toM1pXSXh6c1pydjExSTZZOWQ5cUVOd2loVXdTRnBjcHN1Zjk1RWpkVmcyR2s3OVM1bmVRekhON3gtMkZfWWJwZTc5WXU1QjhDZzVEM0VWVXNkanNhRlIwakw2T2llX2Yw?oc=5",
+   "published": "2026-12-15T21:33:09+00:00",
+   "title": "Anchorage woman brings husband’s remains home months after fatal plane crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWm80VmpGOTZaZXN5TmJaRzc2aWhwb3lPRlhaMzRyZDN6dnhvcDktWWpjc1ROU2ZJZS1FeWdlT1k4Ml9RU2V1di1ielh5eTBvdTgzdWpnYWpHWEVZcmc2Mm9jN3pnZFgzOUI2RHF4Y0ZsUkY5MFhvckdYM0toM1pXSXh6c1pydjExSTZZOWQ5cUVOd2loVXdTRnBjcHN1Zjk1RWpkVmcyR2s3OVM1bmVRekhON3gtMkZfWWJwZTc5WXU1QjhDZzVEM0VWVXNkanNhRlIwakw2T2llX2Yw?oc=5",
+  "names": [],
+  "one_line": "An Anchorage woman brought her husband's remains home months after a fatal plane crash.",
+  "recent": [
+   {
+    "published": "2026-12-15T21:33:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Anchorage woman brings husband’s remains home months after fatal plane crash",
+  "topic": "Plane crash remains returned",
+  "us": true
+ },
  "ancient-world-wonder-divers-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -914,30 +940,37 @@
   "eff": 20,
   "first_seen": "2026-12-16T00:44:15+00:00",
   "headlines": [
-   "Divers recover sunken remains of an Ancient World Wonder"
+   "Divers recover sunken remains of an Ancient World Wonder",
+   "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T00:44:15+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2hkT1VlYWItUTBWMkNIUmVZVDJWRmVseFVXWjNyUG5GYmlIam1ZS1FrSVNhVVJLdGtDRExmakZDNjVFMzdESmtIaThQWl81cFo5UXhMUVFoeUNCVjNyN0ZraUpXTjVHNWlmcnp2N1lBdm9Yem1iMnYybU1XRk1McW1VMA?oc=5",
-   "published": "2026-12-16T00:15:56+00:00",
-   "title": "Divers recover sunken remains of an Ancient World Wonder"
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVFZVaGJkNm1MM1lXYlNpQzY3ZGppeUlUZGMxSmVJaExQZExDY2JRMjltVTFHSnVpNG41U2dkQjdJN01Hck5XTkNPbHoza2F2by0yM3czSXh6NjVSbE5BYWI5cU1tVlowZlFVQWpKWUJCM1AwZjVxRUp1S0s0VFBjVE9LZmdvRkNQZ0hidnAtdHo3ajhCZ2t4N1JIZW1uNUZuaE9hQmxFS29yZFBRTG1nVU41Y3dnRGN0MTJkdm9CY0lmSWkyUVBpVFlJZXV3R3FELS02YW9CNUY4bTU1VkxsLWpUZDd2Uy1yVG9KS09jVXVIR0NuZHF0RlZXeHNCNEM1LTlONFNQc3FuMUtrY3BYWkwzNmc5bnJpWFZwSkxUTlRRTS1IajJN0gGsAkFVX3lxTFBtZjVBNklSaW12ZHEyc3VmSERQTmUyM2pzRVNZbVFOekRndWk2LVNYeVNiSk9NX2lBSUFZeDV1T09MdmlTOVEwYTl0NGVtMWtkZDZQSGg0LXl3Z09uV2RYRnRuWWZjU1BpTlRsb3JGYnV2ZkVTWHVWcDB4RGFyUk1IRmRVNUIyMERLYzFNbldrc0tjdERSMk9KWk1PbnVnc19KeUhjOHRLcGIxcTk2aEdhT3I3Z1djVDZsTVBZME1yZjIxRnE2RTh3WWlFVVVIVjRzcE1XQ2YwMlpyVXBITzhCREZmbnROQTJSa3V3Vkk3Y0dud2tjdDBPM1YxWkVmRzg3UEJ2RE14eno1c0phT29IalVkTW1oZWVydXBKbEl4Qjl4bEM1aUY1Wkg5MA?oc=5",
+   "published": "2026-12-16T05:40:28+00:00",
+   "title": "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News"
   },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2hkT1VlYWItUTBWMkNIUmVZVDJWRmVseFVXWjNyUG5GYmlIam1ZS1FrSVNhVVJLdGtDRExmakZDNjVFMzdESmtIaThQWl81cFo5UXhMUVFoeUNCVjNyN0ZraUpXTjVHNWlmcnp2N1lBdm9Yem1iMnYybU1XRk1McW1VMA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVFZVaGJkNm1MM1lXYlNpQzY3ZGppeUlUZGMxSmVJaExQZExDY2JRMjltVTFHSnVpNG41U2dkQjdJN01Hck5XTkNPbHoza2F2by0yM3czSXh6NjVSbE5BYWI5cU1tVlowZlFVQWpKWUJCM1AwZjVxRUp1S0s0VFBjVE9LZmdvRkNQZ0hidnAtdHo3ajhCZ2t4N1JIZW1uNUZuaE9hQmxFS29yZFBRTG1nVU41Y3dnRGN0MTJkdm9CY0lmSWkyUVBpVFlJZXV3R3FELS02YW9CNUY4bTU1VkxsLWpUZDd2Uy1yVG9KS09jVXVIR0NuZHF0RlZXeHNCNEM1LTlONFNQc3FuMUtrY3BYWkwzNmc5bnJpWFZwSkxUTlRRTS1IajJN0gGsAkFVX3lxTFBtZjVBNklSaW12ZHEyc3VmSERQTmUyM2pzRVNZbVFOekRndWk2LVNYeVNiSk9NX2lBSUFZeDV1T09MdmlTOVEwYTl0NGVtMWtkZDZQSGg0LXl3Z09uV2RYRnRuWWZjU1BpTlRsb3JGYnV2ZkVTWHVWcDB4RGFyUk1IRmRVNUIyMERLYzFNbldrc0tjdERSMk9KWk1PbnVnc19KeUhjOHRLcGIxcTk2aEdhT3I3Z1djVDZsTVBZME1yZjIxRnE2RTh3WWlFVVVIVjRzcE1XQ2YwMlpyVXBITzhCREZmbnROQTJSa3V3Vkk3Y0dud2tjdDBPM1YxWkVmRzg3UEJ2RE14eno1c0phT29IalVkTW1oZWVydXBKbEl4Qjl4bEM1aUY1Wkg5MA?oc=5",
   "names": [],
-  "one_line": "Divers recovered and explored the sunken remains of an ancient world wonder underwater.",
+  "one_line": "Divers off the coast of Croatia excavated a 1,300-year-old Byzantine wreck, recovering over 600 grams of gold.",
   "recent": [
    {
     "published": "2026-12-16T00:15:56+00:00",
     "source": "geekspin",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T05:40:28+00:00",
+    "source": "Hindustan Times",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 45,
   "sources": [
-   "geekspin"
+   "geekspin",
+   "Hindustan Times"
   ],
-  "title": "Divers recover sunken remains of an Ancient World Wonder",
+  "title": "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News",
   "topic": "Divers explore sunken ancient world wonder",
   "us": false
  },
@@ -4023,6 +4056,41 @@
   "topic": "Buffalo vacant building fire",
   "us": true
  },
+ "bulk-carrier-pirates-yemen": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Bulk carrier crew regains control after pirates board vessel off Yemen"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
+   "published": "2026-12-16T06:12:11+00:00",
+   "title": "Bulk carrier crew regains control after pirates board vessel off Yemen"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
+  "names": [],
+  "one_line": "The crew of a bulk carrier regained control after suspected pirates boarded the vessel off Yemen and the crew sheltered in the citadel.",
+  "recent": [
+   {
+    "published": "2026-12-16T06:12:11+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Bulk carrier crew regains control after pirates board vessel off Yemen",
+  "topic": "Pirates board bulk carrier off Yemen",
+  "us": false
+ },
  "bureau-veritas-vessev-electric-hydrofoil": {
   "alerted": null,
   "big_sent": false,
@@ -4615,34 +4683,6 @@
   "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
   "topic": "Canton head-on crash",
   "us": true
- },
- "capo-teulada-migrant-boat-intercepted": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -40,
-  "first_seen": "2026-12-09T06:26:45+00:00",
-  "headlines": [
-   "A small boat intercepted at Capo Teulada, with 10 Algerian migrants disembarking in Cagliari."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:26:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFhjM0hkQ2lGN3pFQ2k1LXRGaF9NYzVYTjJCdTVrTUVuMEstVk55dFRQdlZVVmc0Qnk1cFdVTHB0MTZzVlNTUENpNm5SYmk0WDQ0c2ZBWk9Ea01EbmVaN0NtMjNFQUNMdzZxcFd1Wlp6VFdKOWZfU0h6cDJGMEdQTnlfWGZyQjhHanY4UzJPZDVWU1JqeGtRc1hkbHJyX19XYWRoblJjYlJVa19HdkxiTWhRTGd3VlUwVUlvU3E0c2Mya1cxSkhoa29JTkZ1Vk9NRHRndG9sNlVPYldtVkHSAd4BQVVfeXFMTmhYYzNIZENpRjd6RUNpNS10RmhfTWM1WE4yQnU1a01FbjBLLVZOeXRUUHZWVVZnNEJ5NXBXVUxwdDE2c1ZTU1BDaTZuUmJpNFg0NHNmQVpPRGtNRG5lWjdDbTIzRUFDTHc2cXBXdVpaelRXSjlmX1NIenAyRjBHUE55X1hmckI4R2p2OFMyT2Q1VlNSanhrUXNYZGxycl9fV2FkaG5SY2JSVWtfR3ZMYk1oUUxnd1ZVMFVJb1NxNHNjMmtXMUpIaGtvSU5GdVZPTUR0Z3RvbDZVT2JXbVZB?oc=5",
-   "published": "2026-12-08T06:52:54+00:00",
-   "title": "A small boat intercepted at Capo Teulada, with 10 Algerian migrants disembarking in Cagliari."
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFhjM0hkQ2lGN3pFQ2k1LXRGaF9NYzVYTjJCdTVrTUVuMEstVk55dFRQdlZVVmc0Qnk1cFdVTHB0MTZzVlNTUENpNm5SYmk0WDQ0c2ZBWk9Ea01EbmVaN0NtMjNFQUNMdzZxcFd1Wlp6VFdKOWZfU0h6cDJGMEdQTnlfWGZyQjhHanY4UzJPZDVWU1JqeGtRc1hkbHJyX19XYWRoblJjYlJVa19HdkxiTWhRTGd3VlUwVUlvU3E0c2Mya1cxSkhoa29JTkZ1Vk9NRHRndG9sNlVPYldtVkHSAd4BQVVfeXFMTmhYYzNIZENpRjd6RUNpNS10RmhfTWM1WE4yQnU1a01FbjBLLVZOeXRUUHZWVVZnNEJ5NXBXVUxwdDE2c1ZTU1BDaTZuUmJpNFg0NHNmQVpPRGtNRG5lWjdDbTIzRUFDTHc2cXBXdVpaelRXSjlmX1NIenAyRjBHUE55X1hmckI4R2p2OFMyT2Q1VlNSanhrUXNYZGxycl9fV2FkaG5SY2JSVWtfR3ZMYk1oUUxnd1ZVMFVJb1NxNHNjMmtXMUpIaGtvSU5GdVZPTUR0Z3RvbDZVT2JXbVZB?oc=5",
-  "names": [],
-  "one_line": "A small boat carrying Algerian migrants was intercepted at Capo Teulada near Cagliari.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "L'Unione Sarda"
-  ],
-  "title": "A small boat intercepted at Capo Teulada, with 10 Algerian migrants disembarking in Cagliari.",
-  "topic": "Migrant boat intercepted off Sardinia",
-  "us": false
  },
  "capsized-diesel-tanker-cartagena": {
   "alerted": "2026-12-09T15:10:24+00:00",
@@ -7251,42 +7291,32 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T13:26:17+00:00",
+  "brk_at": "2026-12-16T07:56:55+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-15T06:10:45+00:00",
   "headlines": [
-   "Cargo ship carrying coal sinks near Sundarbans, nine crew rescued",
    "Bangladesh Navy Rescues All Nine Crew Members as Coal-Laden Cargo Ship Sinks in Bay of Bengal",
    "Coal-laden vessel sinks in Bay of Bengal, 9 sailors rescued by Navy",
    "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
    "Sunken coal-laden vessel near Sundarbans yet to be salvaged",
-   "No salvage operation yet for sunken coal vessel in Sundarbans"
+   "No salvage operation yet for sunken coal vessel in Sundarbans",
+   "Coal carrying cargo ship sinks in Sundarbans"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWGNJVkw0U2tfM24zOVV6NkNOdnA1ZzVhMU0ycWdoOVNIbUw5anZLblBtc1AyejBPaDB0blJ5MlJvT09RdG5pb3dRX0h2S1FOZ1ZmOWUweTdiTWNxQXI0V0x4R19QUQ?oc=5",
-   "published": "2026-12-15T18:00:00+00:00",
-   "title": "No salvage operation yet for sunken coal vessel in Sundarbans"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmc3BfUFJyYWZGUXpYWTBsZ3Jyd1BQX2l6SGF5OUpZWnRPOWNJdmd1ZjI4bFp5WjJ2aTVSRUlVQV93eWdHWG9wTW1McDFZNzg?oc=5",
+   "published": "2026-12-16T01:30:59+00:00",
+   "title": "Coal carrying cargo ship sinks in Sundarbans"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1ZjdklIb0dVTUFwN1NlTGp0Z0ZvWXdSUks1TWkxU1p0RlFCRFd3SkJicWpONTI1Mm1oTTM4T3lVZEJDUzNHVnZkMzJicVc0TUpxZC1JTEVDUF9YLXkxSmFmUmdKODBkb0FrZXZHOTJyeU84dEZrM2ZIOE5aaWowcFZ3c29vQTBBV3VhOHNmekgtU3M3b1FaSVFvV254QWhfREdjaG5WT1dVWEQtLXFiS3c3V21nRC1aYU4xRTBIeVJrZw?oc=5",
   "names": [],
   "one_line": "A coal-laden ship sank near the Sundarbans, and the navy rescued all nine crew members.",
   "recent": [
    {
-    "published": "2026-12-15T13:08:11+00:00",
-    "source": "Nature World News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T16:17:06+00:00",
-    "source": "United News of Bangladesh",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T18:00:00+00:00",
-    "source": "www.daily-sun.com",
+    "published": "2026-12-16T01:30:59+00:00",
+    "source": "The New Nation",
     "trade": false
    }
   ],
@@ -7297,7 +7327,8 @@
    "Dhaka Tribune",
    "Nature World News",
    "United News of Bangladesh",
-   "www.daily-sun.com"
+   "www.daily-sun.com",
+   "The New Nation"
   ],
   "title": "Coal-Laden Ship Sinks Near the Sundarbans as Navy Rescues All Nine Crew",
   "topic": "Coal cargo ship sinks",
@@ -11290,29 +11321,22 @@
    "Europe hit by cocaine 'tsunami' despite record seizures",
    "European Cocaine Seizures Hit Record Levels",
    "Three charged after 400kg cocaine seizure off Queensland, Australia",
-   "Europe faces a \"cocaine tsunami,\" while law enforcement lacks the resources to intercept hundreds of tonnes of drugs"
+   "Europe faces a \"cocaine tsunami,\" while law enforcement lacks the resources to intercept hundreds of tonnes of drugs",
+   "The Port cocaine plot (I): Bubito, the stevedore who ended up \"sunk like the Titanic\""
   ],
   "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/piracy/three-charged-after-400kg-cocaine-seizure-off-queensland-australia",
-   "published": "2026-12-16T02:35:21+00:00",
-   "title": "Three charged after 400kg cocaine seizure off Queensland, Australia"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWhURGtSdlI0NFduWUd1Wk5pMGk4WkJDS1BpdUdTTlFTLXVKRENnWW84RXlZVGZJdENUMjAwalBSdkhoOHozRExhUmlKZWhZZjJQY3c4cGVwS3RJd1loVGpmeV82Rms5VEJoaWRUcXlWWjNYN2EzMXROTl8tN0RNQ09adXc3blVLalZhVmxmYnVqZE9VdFFyQlFHRDZXVE85Snh4NU1iVnBCWHljR2Z2dERtUXlLVjJsRTc0cTBR?oc=5",
+   "published": "2026-12-16T06:08:14+00:00",
+   "title": "The Port cocaine plot (I): Bubito, the stevedore who ended up \"sunk like the Titanic\""
   },
   "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
-  "names": [],
+  "names": [
+   "Bubito"
+  ],
   "one_line": "A European anti-drugs agency reported record cocaine seizures driven by increasingly sophisticated smuggling vessels.",
   "recent": [
-   {
-    "published": "2026-12-15T18:09:23+00:00",
-    "source": "vijesti.me",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T19:40:03+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
    {
     "published": "2026-12-16T02:35:21+00:00",
     "source": "Baird Maritime",
@@ -11322,6 +11346,11 @@
     "published": "2026-12-16T02:15:07+00:00",
     "source": "Українські Національні Новини (УНН)",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T06:08:14+00:00",
+    "source": "Diari ARA",
+    "trade": false
    }
   ],
   "score": 45,
@@ -11329,7 +11358,8 @@
    "vijesti.me",
    "MarineLink",
    "Baird Maritime",
-   "Українські Національні Новини (УНН)"
+   "Українські Національні Новини (УНН)",
+   "Diari ARA"
   ],
   "title": "European Cocaine Seizures Hit Record Levels",
   "topic": "Europe cocaine smuggling increase",
@@ -12561,6 +12591,41 @@
   "topic": "Fogo Island power outage",
   "us": false
  },
+ "fontana-nvidia-chips-theft": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUm9jRmJZVU5md0dxaHlUSmtZQ2dEZy1CMmhwRHU2TUFQUHh5QUppOU5KWnFCYlVIaGwxbG5EV21lVFZqWUxhVnVwQXNaM1VtTllwclVjelBvNGhvYjkyUkVzUGx1S2xzSUVvTzltSFRnb0E3OHVKUHg3RWVBaVJ2ejM1cWUxX1Z4VkVKbGh1V280eHdiSEQ1S2dTUHZTZDJKS0pnYVhCaHhUZlFCVVpZVE5BcG41MVNiTG1qX1loWk9hTDVqbHVRUXhkNmNqWjlaRmlnWjEzSzJsV0ZpQ3QtZnMtdkFPTEJvc1V2R0dsR0Mwem1SV205S3JqNzFWN0Vp?oc=5",
+   "published": "2026-12-16T06:44:22+00:00",
+   "title": "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUm9jRmJZVU5md0dxaHlUSmtZQ2dEZy1CMmhwRHU2TUFQUHh5QUppOU5KWnFCYlVIaGwxbG5EV21lVFZqWUxhVnVwQXNaM1VtTllwclVjelBvNGhvYjkyUkVzUGx1S2xzSUVvTzltSFRnb0E3OHVKUHg3RWVBaVJ2ejM1cWUxX1Z4VkVKbGh1V280eHdiSEQ1S2dTUHZTZDJKS0pnYVhCaHhUZlFCVVpZVE5BcG41MVNiTG1qX1loWk9hTDVqbHVRUXhkNmNqWjlaRmlnWjEzSzJsV0ZpQ3QtZnMtdkFPTEJvc1V2R0dsR0Mwem1SV205S3JqNzFWN0Vp?oc=5",
+  "names": [],
+  "one_line": "Police in Fontana recovered over $200 million in Nvidia chips from stolen tractor-trailers and arrested two men.",
+  "recent": [
+   {
+    "published": "2026-12-16T06:44:22+00:00",
+    "source": "Hindustan Times",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Hindustan Times"
+  ],
+  "title": "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested",
+  "topic": "Fontana stolen tractor-trailers chip recovery",
+  "us": true
+ },
  "fordham-apartment-building-fire": {
   "alerted": null,
   "big_sent": false,
@@ -13171,32 +13236,37 @@
   "alerted": "2026-12-11T14:40:37+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T08:54:00+00:00",
+  "brk_at": "2026-12-16T07:56:55+00:00",
   "brk_score": 78,
   "eff": 44,
   "first_seen": "2026-12-11T03:21:49+00:00",
   "headlines": [
-   "French Navy seizes over 7 tonnes of cocaine in Atlantic raid",
-   "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
    "French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
    "France intercepts a flagless ship in the Atlantic and seizes 7,021 kilos of cocaine",
    "7-ton drug bust by the French navy in the Atlantic! Macron on his way to the Antilles",
-   "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic"
+   "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic",
+   "Huge cocaine haul reported by France’s military",
+   "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific | Hindustan Times"
   ],
   "hot": "french-navy-narco-sub",
-  "last_seen": "2026-12-12T08:54:00+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEpIbHBWa2oxS1Rlb2pZYW9FVXpMWVJmSGpsbEJxb21GMGJiQU9vdWVWUlpDelR0OVZ2czhnOExHdjVVLWQ1VjdmSEpJb1Zpd3VXam1vRTNWeXFuMlR5TkpNb3FnTXdCRkVSWFRPSGlhbmlmTG1jQjd5R09ZMWlmZF94NHFZVENLNDVvOQ?oc=5",
-   "published": "2026-12-11T23:01:00+00:00",
-   "title": "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/huge-cocaine-haul-reported-by-frances-military/",
+   "published": "2026-12-16T06:33:13+00:00",
+   "title": "Huge cocaine haul reported by France’s military"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkpJak80Tm1sSEY0WElXWlFqV0pHRkFETVRmeVdjTlplRm81UUR0X0RTa3JWOTdaSlFBS2ljSDRISVJNaGFWS294RXYwdUdWcV9May1hR2Joc0dpWEJYOVdfeGNYcHFlV2lhNXJ1STB6QjBPMVpKVm9xWTQxMTVBcDlNR3FvTGF4MWo2Uy03RXVPbXZCVGRMVnFQajZvRHVUcDBRT1lOOXQwU01ybk4ydUUtZ29Nb3RaSms4?oc=5",
   "names": [],
   "one_line": "The French Navy seizes more than seven tonnes of cocaine in an Atlantic Ocean interception.",
   "recent": [
    {
-    "published": "2026-12-11T23:01:00+00:00",
-    "source": "Portal Stoczniowy",
+    "published": "2026-12-16T06:33:13+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-16T06:18:09+00:00",
+    "source": "Hindustan Times",
     "trade": false
    }
   ],
@@ -13211,7 +13281,9 @@
    "Yahoo News Singapore",
    "Demócrata",
    "Haberler.com",
-   "Portal Stoczniowy"
+   "Portal Stoczniowy",
+   "Insurance Marine News",
+   "Hindustan Times"
   ],
   "title": "Video. French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
   "topic": "French Navy cocaine seizure",
@@ -14707,42 +14779,6 @@
   ],
   "title": "Beyond The Ferry Ride: Can Guwahati Turn Brahmaputra Into a Tourism Destination?",
   "topic": "Guwahati Brahmaputra tourism potential",
-  "us": false
- },
- "guyana-ferry-inquiry-mv-barima": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-09T06:07:28+00:00",
-  "headlines": [
-   "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:07:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVBISWxkM3BNcFVHTEhWYnVQWW1jT3BTc1h0UnhHSTQzZUI5anFsTGZXWS1BUl96Slc0ZVd5V3VCTHJwdV9jVDBBQXdabDFHNDNrbjNuS19jeER5aU85dnYxYWZHMV9icjRscUpTQjRyeU9hbDdrdWVmVk9PNkMxV3pjRE9nbWVsTHZGMzBtaE1ncWZsdEZv?oc=5",
-   "published": "2026-12-09T05:25:12+00:00",
-   "title": "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVBISWxkM3BNcFVHTEhWYnVQWW1jT3BTc1h0UnhHSTQzZUI5anFsTGZXWS1BUl96Slc0ZVd5V3VCTHJwdV9jVDBBQXdabDFHNDNrbjNuS19jeER5aU85dnYxYWZHMV9icjRscUpTQjRyeU9hbDdrdWVmVk9PNkMxV3pjRE9nbWVsTHZGMzBtaE1ncWZsdEZv?oc=5",
-  "names": [
-   "MV Barima"
-  ],
-  "one_line": "An inquiry into the MV Barima ferry incident in Guyana hears testimony regarding hospital identification of victims.",
-  "recent": [
-   {
-    "published": "2026-12-09T05:25:12+00:00",
-    "source": "Antigua News",
-    "trade": false
-   }
-  ],
-  "score": 42,
-  "sources": [
-   "Antigua News"
-  ],
-  "title": "Guyana ferry inquiry hears how hospitals struggled to identify MV Barima victims",
-  "topic": "MV Barima ferry inquiry",
   "us": false
  },
  "ha-long-bay-tourist-boat-capsizes": {
@@ -16808,42 +16844,6 @@
   "topic": "Indiana Jones comic release",
   "us": true
  },
- "indonesia-ferry-capsizes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-03T04:00:57+00:00",
-  "brk_score": 95,
-  "eff": 29,
-  "first_seen": "2026-12-02T13:45:16+00:00",
-  "headlines": [
-   "At least 6 dead, more than 100 missing after Indonesian ferry capsizes, officials say",
-   "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
-   "Indonesia ferry death toll hits 66 as search enters 16th day",
-   "Indonesian ferry from Bali catches fire, leaving one dead, 172 rescued"
-  ],
-  "hot": "indonesia-ferry-capsizes",
-  "last_seen": "2026-12-09T05:38:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTduSXFTWk1qczJONGNSS3pDd19VYXNKR0c0QVFqek5Oenc1N1pXdDVzellub25GNXNEY2pza0s1SjdRazlGZHB3RWR6eFRDaGtXaVN4NTliTnZxVHJNSDB0MXN1cjgxenRhRTA3aVBaV3pVa2ZTVFRZVVFaN0ZMYS1JaEpNV3JCQVMxS1BMbkRuZS05M2ZsTEh0NEp2cmdFVV9kY21iSXFlX3JSbU5CVjY0QndJUQ?oc=5",
-   "published": "2026-12-08T08:47:00+00:00",
-   "title": "Indonesian ferry from Bali catches fire, leaving one dead, 172 rescued"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGZZT05PNDJobXFoRzhWTkNkSlhDbUxpeTBVb29GdzlZS0ZYSk9tdlNxM2UwX3FJWm9JX1JjM3Q3RER6RTU3cEhRejR5MGl2a0hlNEtFdkFxYVJFLVkxUlEybmw3M2U0Sml3VWhiT2RqQ25hc29zX3RxdGtkY1kzaHVHS0hIdmVDNDYzUEpiTnNIY25SYnZLUXREOFFiaGEwTV85OHVJMjBYVE9tTmRSLVM5MWwzS1RBTGVRTFlB?oc=5",
-  "names": [],
-  "one_line": "Indonesian rescuers battle turbulent seas to search for 129 people after a passenger ship capsizes.",
-  "recent": [],
-  "score": 95,
-  "sources": [
-   "ABC News - Breaking News, Latest News and Videos",
-   "DD News",
-   "VnExpress International"
-  ],
-  "started": "2026-09-12T07:00:00+00:00",
-  "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
-  "topic": "Indonesian ferry capsizes",
-  "us": false
- },
  "indonesia-military-helicopter-crash": {
   "alerted": null,
   "big_sent": false,
@@ -17056,6 +17056,41 @@
   ],
   "title": "ISA GTO 100 Yacht Combines Speed & Waterline Living",
   "topic": "ISA GTO 100 yacht",
+  "us": false
+ },
+ "isipingo-dashcam-car-truck-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdmFTbDZXZU4ycE5wUkRsUEd3RXdvZThoQ2VrbFVDOHRDejlOSFpEd040UUlNX0Q5RjBJTmxacllOZUZiOUFJNkFHMWw4em9KNkh5bzhNSldKc0Nnc3V5b3ZVTVJqVTBoMU1sSkZwSVlNb21KRjNUN2JfakhFekXSAYQBQVVfeXFMTy05RC1PNjZBTXZTQk5OOVRMUTlRUE1GcjJEYzczS2xONXZ6eUE3eld5REV4NUdoYndfUFpYY1JWWXo4NzczWk43NXpLMzlHZXNzMXNqQUlYY2xxLUtMMm1vb0RabmVVQnFIV3hEam9wclhkckgzWURsNENESGdOYlNVZWRs?oc=5",
+   "published": "2026-12-16T05:42:47+00:00",
+   "title": "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdmFTbDZXZU4ycE5wUkRsUEd3RXdvZThoQ2VrbFVDOHRDejlOSFpEd040UUlNX0Q5RjBJTmxacllOZUZiOUFJNkFHMWw4em9KNkh5bzhNSldKc0Nnc3V5b3ZVTVJqVTBoMU1sSkZwSVlNb21KRjNUN2JfakhFekXSAYQBQVVfeXFMTy05RC1PNjZBTXZTQk5OOVRMUTlRUE1GcjJEYzczS2xONXZ6eUE3eld5REV4NUdoYndfUFpYY1JWWXo4NzczWk43NXpLMzlHZXNzMXNqQUlYY2xxLUtMMm1vb0RabmVVQnFIV3hEam9wclhkckgzWURsNENESGdOYlNVZWRs?oc=5",
+  "names": [],
+  "one_line": "Dashcam footage captures a car plowing into a truck driver in Isipingo.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:42:47+00:00",
+    "source": "SA Trucker",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "SA Trucker"
+  ],
+  "title": "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo",
+  "topic": "Car plows into truck driver",
   "us": false
  },
  "isle-of-wight-boat-driver-alcohol-tragedy": {
@@ -17410,19 +17445,19 @@
   "eff": 65,
   "first_seen": "2026-12-15T08:06:56+00:00",
   "headlines": [
-   "Injuries Reported After Two Planes Collide at JFK Airport",
-   "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
    "Breaking News: Two LaGuardia air traffic controllers were fired for leaving their posts early before a deadly plane collision in March. Read more: https://nyti.ms/4jUizDV",
    "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
    "2 LaGuardia air traffic controllers fired for leaving shifts early before deadly plane collision in March, DOT says",
-   "Six air traffic controllers fired after deadly LaGuardia collision"
+   "Six air traffic controllers fired after deadly LaGuardia collision",
+   "Two LaGuardia Air Traffic Controllers Fired After Deadly Air Canada Crash",
+   "LaGuardia Fires Two Controllers After Fatal Runway Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T04:20:59+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1N3ZTJMVmdYaENxLVZTUEhUNzhkYk1BM05HTFFQN0JjYzExT2xWcHNJTHBZdnRUekFsRDh5eHBCcnlSYnB3VUtMMVc1MkQzVU96djl0Z2RsUUY5RmpIa083bThtbmJnTnRUR2Z4QnpNa2o3MTZ1Vmc3UVRPRFJmbHJRUkF3bUk?oc=5",
-   "published": "2026-12-16T03:00:00+00:00",
-   "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQck83LW5YN3BzdXQ3SHBEQlB2b3UtRVZpQ1ZWSU1DRGhsVGVSSDFnNjRqMUdZMlFlRG5IcTY5cUxqY0dGVWVMNktrOGJUTEhFU1YxdVJnSWtsU3M4QTNFaW1TLUpJMUFyWFdSb01DSlNrWjVsOE5WZTNSaWEtVnpicllzOUEwTFVjRzAweEpNMUhKbWxZam8tQ0JjUQ?oc=5",
+   "published": "2026-12-16T07:12:00+00:00",
+   "title": "Two LaGuardia Air Traffic Controllers Fired After Deadly Air Canada Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekc3cFFBYmZkSVJweTA2R2JwZ01vY3NZRmpIYklLRG82MlRtNldNV2oyTEllcWpoUktUZ2wtTUh2clM3MGZ1TmRhU2xjLWVjdFlRaWEwSno3NEtiNXVnczNVc2NhaTJ0ZUFyR25PQjNLcDlJNGVBVzV6TlFMSm5UVnBnVmVvdmpmbmlsLU4zdVl5Y1lIMVQ0TmZvT2hJRzVfdmpLam9mMVdZOGdNbTE3MnpoN2V2ejhwQmhOUEVzekFYYzBlUjY0aTNUNmxJRVMw?oc=5",
   "names": [],
@@ -17457,6 +17492,16 @@
     "published": "2026-12-15T22:40:51+00:00",
     "source": "PIX11",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T07:12:00+00:00",
+    "source": "Law Commentary",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T06:05:52+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
    }
   ],
   "score": 65,
@@ -17471,7 +17516,9 @@
    "Facebook",
    "CBC",
    "Newsday",
-   "PIX11"
+   "PIX11",
+   "Law Commentary",
+   "cwibc.co.id"
   ],
   "title": "Two planes collide at JFK Airport, injuring 3; Buffalo flight involved",
   "topic": "Planes collide on JFK tarmac",
@@ -18709,19 +18756,19 @@
   "eff": 40,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
    "DOT Fires Six Workers After Fatal LaGuardia Airport Crash",
    "Air Traffic Control: Six workers fired after LaGuardia audit",
    "2 La Guardia air traffic controllers who left their shifts early before deadly plane collision in March are fired",
    "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash",
-   "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA"
+   "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA",
+   "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdoTnRaam9TaEtMY3Zyek1LSGpYZ1BfYWt5RGp0ZjdaWkprblZkZGJxTUkxZHBBMmU5ZTZ1X1FRVHQtanp2eThscUpXRkZISEp3WDVVenYxUWs0aGM1c1lUOVVIUWJyMUZQRUdfVmNMNDExOEQ5RlZMTkJMZGZ5UDBEOE4wODhBTmV2dkdUQ0tGc1lDV1lON3lJUQ?oc=5",
-   "published": "2026-12-16T04:43:00+00:00",
-   "title": "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTU04NFJtbVhTdFl4U1BkWmpJQW05NlVZQUtPU2NtVDFfdmZjbk9qTlFQOGdzRFo2c19ucDEtQWs0RmlTb0RQUW95SGFVUmFBczktNjUyZ1BUUmh0RG8tbVZQQU9abko5U3ZLenBwcHlXY0llUkQzTXJjeGFtRmhleG5zRkRxQTVqRmM0Vm5EU0M?oc=5",
+   "published": "2026-12-16T05:25:58+00:00",
+   "title": "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
   "names": [],
@@ -18751,6 +18798,11 @@
     "published": "2026-12-16T04:43:00+00:00",
     "source": "Newsweek",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T05:25:58+00:00",
+    "source": "ИФЗ РАН",
+    "trade": false
    }
   ],
   "score": 40,
@@ -18760,7 +18812,8 @@
    "شبكة تواصل الإخبارية",
    "Newsday",
    "Howl.Link",
-   "Newsweek"
+   "Newsweek",
+   "ИФЗ РАН"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -19718,40 +19771,6 @@
   "title": "Local Whale Rescue Crew Returns Home",
   "topic": "Whale rescue crew returns home",
   "us": true
- },
- "lonavala-land-dispute-homicide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -65,
-  "first_seen": "2026-12-09T06:26:45+00:00",
-  "headlines": [
-   "Grandfather Accused of Killing Grandson in Lonavala Over Land Dispute Dies at Sassoon Hospital"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:26:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRl8wT2l6S3NIUVlvc2FTa1U2ZzFEbUQ2THp6dFZjLTJsRUgwWWlVREdOemhnMUx2RXctY05mcDRuNWN6R2plWmVSWEdMVXhRM0NyMldCV1FkYV9SWHVQeDdjQ3FWdHFleWNSSzVKVWM0NDNYdUF0NE1FSlNobWNjYnJfeUVhcVRHaVJRM1ktY29tOHgwQzlGelZVVlRocllxZDQ3M2tQZlE?oc=5",
-   "published": "2026-12-09T06:18:18+00:00",
-   "title": "Grandfather Accused of Killing Grandson in Lonavala Over Land Dispute Dies at Sassoon Hospital"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRl8wT2l6S3NIUVlvc2FTa1U2ZzFEbUQ2THp6dFZjLTJsRUgwWWlVREdOemhnMUx2RXctY05mcDRuNWN6R2plWmVSWEdMVXhRM0NyMldCV1FkYV9SWHVQeDdjQ3FWdHFleWNSSzVKVWM0NDNYdUF0NE1FSlNobWNjYnJfeUVhcVRHaVJRM1ktY29tOHgwQzlGelZVVlRocllxZDQ3M2tQZlE?oc=5",
-  "names": [],
-  "one_line": "A grandfather accused of killing his grandson over a land dispute dies at a hospital in Lonavala.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:18:18+00:00",
-    "source": "Pune Mirror",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Pune Mirror"
-  ],
-  "title": "Grandfather Accused of Killing Grandson in Lonavala Over Land Dispute Dies at Sassoon Hospital",
-  "topic": "Land dispute homicide in India",
-  "us": false
  },
  "london-santa-charity-run": {
   "alerted": null,
@@ -21736,40 +21755,6 @@
   ],
   "title": "Tui Cruises cancels Norway cruise of Mein Schiff 3 in March 2027 and changes Canary Islands route",
   "topic": "Mein Schiff 3 itinerary change",
-  "us": false
- },
- "mein-schiff-repairs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-09T06:36:32+00:00",
-  "headlines": [
-   "Mein Schiff will return for further repairs in March 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:36:32+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/mein-schiff-will-return-for-further-repairs-in-march-2027/",
-   "published": "2026-12-09T06:35:11+00:00",
-   "title": "Mein Schiff will return for further repairs in March 2027"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/mein-schiff-will-return-for-further-repairs-in-march-2027/",
-  "names": [],
-  "one_line": "Mein Schiff will return for further repairs in March 2027.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:35:11+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Insurance Marine News"
-  ],
-  "title": "Mein Schiff will return for further repairs in March 2027",
-  "topic": "Mein Schiff return for repairs",
   "us": false
  },
  "melaka-river-dog-rescue": {
@@ -25393,38 +25378,31 @@
   "topic": "Norwegian Star Antarctica cruise itinerary",
   "us": true
  },
- "norwegian-yacht-tragedy-diver-death": {
+ "novopokrovka-minibus-truck-collision": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-09T06:36:32+00:00",
+  "breaking": true,
+  "first_seen": "2026-12-16T07:56:55+00:00",
   "headlines": [
-   "Death of rescue diver compounded Norwegian yacht tragedy"
+   "A passenger minibus and a truck collided in the village of Novopokrovka."
   ],
   "hot": null,
-  "last_seen": "2026-12-09T06:36:32+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/death-of-rescue-diver-compounded-norwegian-yacht-tragedy/",
-   "published": "2026-12-09T06:36:02+00:00",
-   "title": "Death of rescue diver compounded Norwegian yacht tragedy"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMTltSlh1UklCeFVBNHlVQ2puZ3M4blRsVHh4aVVkamxBaHF4MGpyWUNhamJQYWl6QmRjSjRJYXBITnhhZ1R6UzUydW1Ga0VSbFc4Q2l4TnhXZ3Q5Ym9za0hHT2s3Zkd4cXJDT0VzcjJYVzJWRElzMEw0Z05qUkpBMVBVb2dvYUdyLVo1aEk0Nm8wSVAzYXJvd1BNcm1MY3NQSzJCQ3Rlb2RUczQ?oc=5",
+   "published": "2026-12-15T11:58:32+00:00",
+   "title": "A passenger minibus and a truck collided in the village of Novopokrovka."
   },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/death-of-rescue-diver-compounded-norwegian-yacht-tragedy/",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMTltSlh1UklCeFVBNHlVQ2puZ3M4blRsVHh4aVVkamxBaHF4MGpyWUNhamJQYWl6QmRjSjRJYXBITnhhZ1R6UzUydW1Ga0VSbFc4Q2l4TnhXZ3Q5Ym9za0hHT2s3Zkd4cXJDT0VzcjJYVzJWRElzMEw0Z05qUkpBMVBVb2dvYUdyLVo1aEk0Nm8wSVAzYXJvd1BNcm1MY3NQSzJCQ3Rlb2RUczQ?oc=5",
   "names": [],
-  "one_line": "The death of a rescue diver compounded a Norwegian yacht tragedy.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:36:02+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 45,
+  "one_line": "A passenger minibus and a truck collided in the village of Novopokrovka.",
+  "recent": [],
+  "score": 10,
   "sources": [
-   "Insurance Marine News"
+   "open.kg"
   ],
-  "title": "Death of rescue diver compounded Norwegian yacht tragedy",
-  "topic": "Norwegian yacht tragedy diver death",
+  "title": "A passenger minibus and a truck collided in the village of Novopokrovka.",
+  "topic": "Minibus and truck collision",
   "us": false
  },
  "nsib-accident-reports-tanker-explosion": {
@@ -28978,68 +28956,33 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T18:36:19+00:00",
+  "brk_at": "2026-12-16T07:56:55+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-15T07:28:13+00:00",
   "headlines": [
-   "UPDATE 1: Unified Command responds to hazardous substance release at Port of Los Angeles",
    "Hazardous container removed from Maersk ship in LA port",
    "LAFD and US Coast Guard Respond to Chemical Release on Container Ship in Port",
    "LAFD, Coast Guard Respond to Chemical Release on Container Ship",
    "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
-   "Hazardous Container Removed from Maersk Vessel in Port of LA"
+   "Hazardous Container Removed from Maersk Vessel in Port of LA",
+   "Container removed from ship following onboard gas leak at Port of Los Angeles"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/hazardous-container-removed-from-maersk-vessel-in-port-of-la",
-   "published": "2026-12-15T18:09:11+00:00",
-   "title": "Hazardous Container Removed from Maersk Vessel in Port of LA"
+   "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
+   "published": "2026-12-16T06:44:28+00:00",
+   "title": "Container removed from ship following onboard gas leak at Port of Los Angeles"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
   "one_line": "The Coast Guard and LAFD are working to contain a hazardous material release at the Port of LA.",
   "recent": [
    {
-    "published": "2026-12-15T07:08:42+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T07:11:32+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T09:24:20+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T10:10:12+00:00",
-    "source": "Seatrade Maritime News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T14:25:46+00:00",
-    "source": "MyNewsLA.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T14:26:00+00:00",
-    "source": "MyNewsLA.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T15:44:26+00:00",
-    "source": "gCaptain",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T18:09:11+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-16T06:44:28+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
@@ -29050,7 +28993,8 @@
    "Seatrade Maritime News",
    "MyNewsLA.com",
    "gCaptain",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Baird Maritime"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
@@ -30675,21 +30619,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-15T13:06:47+00:00",
+  "brk_at": "2026-12-16T07:56:55+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 73,
   "first_seen": "2026-12-14T11:08:35+00:00",
   "headlines": [
    "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
-   "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice"
+   "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice",
+   "Russian nuclear icebreaker arrives to free cargo ships trapped in Arctic for two weeks"
   ],
   "hot": "russia-nuclear-icebreaker-rescue",
-  "last_seen": "2026-12-15T13:06:47+00:00",
+  "last_seen": "2026-12-16T07:56:55+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/sibir-icebreaker-arctic-cargo-ships/?utm_source=rss&utm_medium=rss&utm_campaign=sibir-icebreaker-arctic-cargo-ships",
-   "published": "2026-12-15T12:59:10+00:00",
-   "title": "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/russian-nuclear-icebreaker-arrives-to-free-cargo-ships-trapped-in-arctic-for-two-weeks/",
+   "published": "2026-12-16T06:34:32+00:00",
+   "title": "Russian nuclear icebreaker arrives to free cargo ships trapped in Arctic for two weeks"
   },
   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
   "names": [
@@ -30698,15 +30643,16 @@
   "one_line": "Russia's nuclear-powered icebreaker Sibir reaches four cargo ships trapped in East Siberian Sea ice.",
   "recent": [
    {
-    "published": "2026-12-15T12:59:10+00:00",
-    "source": "Marine Insight",
+    "published": "2026-12-16T06:34:32+00:00",
+    "source": "Insurance Marine News",
     "trade": true
    }
   ],
   "score": 75,
   "sources": [
    "gCaptain",
-   "Marine Insight"
+   "Marine Insight",
+   "Insurance Marine News"
   ],
   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
   "topic": "Nuclear icebreaker frees cargo ships",
@@ -30779,42 +30725,6 @@
   "title": "Russian tycoon's nearly $800M London divorce fight draws in Zuckerberg's $300M yacht",
   "topic": "Russian tycoon London divorce yacht",
   "us": true
- },
- "russian-vessels-drifting-sea-ice": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T06:46:22+00:00",
-  "brk_score": 45,
-  "eff": -20,
-  "first_seen": "2026-12-09T06:46:22+00:00",
-  "headlines": [
-   "Russian vessels drifting in sea ice north of Russia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:46:22+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/russian-vessels-drifting-in-sea-ice-north-of-russia/",
-   "published": "2026-12-09T06:43:44+00:00",
-   "title": "Russian vessels drifting in sea ice north of Russia"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/russian-vessels-drifting-in-sea-ice-north-of-russia/",
-  "names": [],
-  "one_line": "Several Russian vessels are reportedly drifting in heavy sea ice north of Russia.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:43:44+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Insurance Marine News"
-  ],
-  "title": "Russian vessels drifting in sea ice north of Russia",
-  "topic": "Russian vessels drifting in sea ice",
-  "us": false
  },
  "saab-cb90-cx-combat-boat-delivery": {
   "alerted": null,
@@ -33594,6 +33504,41 @@
   "topic": "Fatal SUV crash on I-84",
   "us": true
  },
+ "spacex-starbase-facility-blaze": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T07:56:55+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-16T07:56:55+00:00",
+  "headlines": [
+   "Small blaze reported at SpaceX's Starbase facility in Texas; no injuries | Hindustan Times"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T07:56:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUlnODFRc0gzNkNWbjJjTXc3bHZYS2VzSnlDOWVvbEkyN3d5NHdSVnk2TVh6QTRNVXN6TktmeWJoN3JUNnNYWl81ZmRXTzMtdEJTRGxRa3FBMHd0RE54VFM2YnVHWVI4bUNwZ1lGUUVTbjZzS21KSEM4WmtnVWY4aDlVNlFLNExzZ3l5eGg1bmNqczl6VG9GQkxqU29kbUZCVlRSRWxkVUxZRFB4VTMyNzhRTUxKRTd4eGdHV0ZtYnVEOFdKbjV4dnl1am9KS2VWQ3dfcHlwNnTSAd4BQVVfeXFMTXlOdERVb3h1bGFRY2VzMVVLbEt3MWg3TXdkckpMRndpbnNkdFpMY0FncnNuZHYwLXNBM0RVNHBiOEgwdERXY1JENkFIdjFHUHFiVzVnTHhFX2RoTXE1a2c3YzZQcE9SNlpzelhyZHVNVi0tVUtPLXdYQ2xaaWRKbjl0UlFzNTN5Q0NLclJ1dkxXSlNaQUZxZGZtSmNELXNTdlNfNk8wX2VKd2ZwQ2xkc0NBQ3FaOWJvSEZ0emg1QzhDZkVicVhuTGdKV3J2TjVCUFVuN3RtXzN1UGVmRFVB?oc=5",
+   "published": "2026-12-16T05:57:32+00:00",
+   "title": "Small blaze reported at SpaceX's Starbase facility in Texas; no injuries | Hindustan Times"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUlnODFRc0gzNkNWbjJjTXc3bHZYS2VzSnlDOWVvbEkyN3d5NHdSVnk2TVh6QTRNVXN6TktmeWJoN3JUNnNYWl81ZmRXTzMtdEJTRGxRa3FBMHd0RE54VFM2YnVHWVI4bUNwZ1lGUUVTbjZzS21KSEM4WmtnVWY4aDlVNlFLNExzZ3l5eGg1bmNqczl6VG9GQkxqU29kbUZCVlRSRWxkVUxZRFB4VTMyNzhRTUxKRTd4eGdHV0ZtYnVEOFdKbjV4dnl1am9KS2VWQ3dfcHlwNnTSAd4BQVVfeXFMTXlOdERVb3h1bGFRY2VzMVVLbEt3MWg3TXdkckpMRndpbnNkdFpMY0FncnNuZHYwLXNBM0RVNHBiOEgwdERXY1JENkFIdjFHUHFiVzVnTHhFX2RoTXE1a2c3YzZQcE9SNlpzelhyZHVNVi0tVUtPLXdYQ2xaaWRKbjl0UlFzNTN5Q0NLclJ1dkxXSlNaQUZxZGZtSmNELXNTdlNfNk8wX2VKd2ZwQ2xkc0NBQ3FaOWJvSEZ0emg1QzhDZkVicVhuTGdKV3J2TjVCUFVuN3RtXzN1UGVmRFVB?oc=5",
+  "names": [],
+  "one_line": "A small blaze was reported at SpaceX's Starbase facility in Texas with no injuries.",
+  "recent": [
+   {
+    "published": "2026-12-16T05:57:32+00:00",
+    "source": "Hindustan Times",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Hindustan Times"
+  ],
+  "title": "Small blaze reported at SpaceX's Starbase facility in Texas; no injuries | Hindustan Times",
+  "topic": "SpaceX Starbase facility fire",
+  "us": true
+ },
  "spanish-police-valencia-drug-arrests": {
   "alerted": null,
   "big_sent": false,
@@ -35229,40 +35174,6 @@
   ],
   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
   "topic": "World's largest electric tug arrives",
-  "us": false
- },
- "sydney-ferry-scrapped-outrage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-09T06:07:28+00:00",
-  "headlines": [
-   "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:07:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSU9Ld29FUE8wS3gzb2dKYWxra3lyaW0xdGFsYkYwX1hENGVNbDIxeVVnV0QySDVVeHhTdjBFRjVSWlp1NXJWd0liNllDQUhpS1EyejlSSjhrRGJkaFZQWnR2TEhENXVRdE5KV0RBaHRGX3Q3Z01zZ0ZmU1BpZm5PV2N6Rk1NcXZnUDZld3NZRGNkZWFwQ091WlA1Z3hmZjVpbFVRTVV3M1gxWU5BS0U0UkN0ck9lcGlCb2p1eTNNRzlwOGNLejl3cHhNVFdSRXZ0cFowRUJDVmRPdXpOUThGOWxIN3NveGVZa1VndnMzU1BDOGlvYndPWktCVk85Z1l2cDllQjQ0UlNjLTJY0gGSAkFVX3lxTE1INzlmZzdDUEFJVGI1QnJMLS1WNWNJcUdJYU5fWWhHNFJyLXJGQjNEVVNaYzVQM051d1d0dUU2ZWZBaDUyUkxqX2JlQWJQSEpRZE0tWGhOZFNJM05TOG1IVk00M2Jsa1U2OHphTlRrRHpobjZFSl9xX2M5Rk8zWUVtWTNXZXNTeVJ6eVBZd01ROEx3a0JPS2YyaFJkNEdVQTkyTXg4MG9TSlByRHhLOWpwYXpucWlGX0xLc3ZvSnQ5T21SMXgwRGZhbDhrUVRnN2pyNkpKV09OUDJaNE92TFp3MXN1aGJ3Y0NEeUNrYTBxZGJxeW5zTG5NaEY2bmY4OU5UMEotSktPcVc2U21meC11cnc?oc=5",
-   "published": "2026-12-09T06:02:52+00:00",
-   "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSU9Ld29FUE8wS3gzb2dKYWxra3lyaW0xdGFsYkYwX1hENGVNbDIxeVVnV0QySDVVeHhTdjBFRjVSWlp1NXJWd0liNllDQUhpS1EyejlSSjhrRGJkaFZQWnR2TEhENXVRdE5KV0RBaHRGX3Q3Z01zZ0ZmU1BpZm5PV2N6Rk1NcXZnUDZld3NZRGNkZWFwQ091WlA1Z3hmZjVpbFVRTVV3M1gxWU5BS0U0UkN0ck9lcGlCb2p1eTNNRzlwOGNLejl3cHhNVFdSRXZ0cFowRUJDVmRPdXpOUThGOWxIN3NveGVZa1VndnMzU1BDOGlvYndPWktCVk85Z1l2cDllQjQ0UlNjLTJY0gGSAkFVX3lxTE1INzlmZzdDUEFJVGI1QnJMLS1WNWNJcUdJYU5fWWhHNFJyLXJGQjNEVVNaYzVQM051d1d0dUU2ZWZBaDUyUkxqX2JlQWJQSEpRZE0tWGhOZFNJM05TOG1IVk00M2Jsa1U2OHphTlRrRHpobjZFSl9xX2M5Rk8zWUVtWTNXZXNTeVJ6eVBZd01ROEx3a0JPS2YyaFJkNEdVQTkyTXg4MG9TSlByRHhLOWpwYXpucWlGX0xLc3ZvSnQ5T21SMXgwRGZhbDhrUVRnN2pyNkpKV09OUDJaNE92TFp3MXN1aGJ3Y0NEeUNrYTBxZGJxeW5zTG5NaEY2bmY4OU5UMEotSktPcVc2U21meC11cnc?oc=5",
-  "names": [],
-  "one_line": "Outrage erupts in Sydney after an iconic local ferry is covertly towed away to be scrapped.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:02:52+00:00",
-    "source": "News24",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "News24"
-  ],
-  "title": "‘Not befitting’: Outrage after iconic Sydney ferry covertly towed for scrap",
-  "topic": "Sydney ferry towed for scrap",
   "us": false
  },
  "syracuse-airport-drone-arrest": {
@@ -38383,42 +38294,6 @@
   "topic": "USCG recreational boating safety",
   "us": true
  },
- "uscg-icebreaker-healy-engine-assessment": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T06:46:22+00:00",
-  "brk_score": 50,
-  "eff": -15,
-  "first_seen": "2026-12-09T06:46:22+00:00",
-  "headlines": [
-   "US Coast Guard orders salvage assessment of icebreaker Healy’s engine"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:46:22+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/us-coast-guard-orders-salvage-assessment-of-icebreaker-healys-engine/",
-   "published": "2026-12-09T06:36:57+00:00",
-   "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/us-coast-guard-orders-salvage-assessment-of-icebreaker-healys-engine/",
-  "names": [],
-  "one_line": "The US Coast Guard ordered a salvage assessment for the engine of the icebreaker Healy.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:36:57+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Insurance Marine News"
-  ],
-  "title": "US Coast Guard orders salvage assessment of icebreaker Healy’s engine",
-  "topic": "US Coast Guard orders icebreaker engine assessment",
-  "us": true
- },
  "uscg-news-release-archive": {
   "alerted": null,
   "big_sent": false,
@@ -39034,40 +38909,6 @@
   ],
   "title": "PLATFORM REVIEW | Varig 001 – Enclosed steel fish farming cage for Norwegian post-smolt production",
   "topic": "Fish farming cage review",
-  "us": false
- },
- "vasa-warship-divers-discovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-09T06:07:28+00:00",
-  "headlines": [
-   "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T06:07:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVVnaWFhQXUtMEJQZ0huejdBdDVPNlMtd3gxOEowSkdHejF3MHhWS1hXUW9NNmI2aGhkTkF1OGJjSTQ1dUJOaklycVdOWWxGX2J6VDVidEpKbmhzOUZzaUVCSHlqb3c5T09ydjlsa2Fsa1dsYkFxRWVJelNyVTVIbF9LamNfaGU3SHpZenY3Zlo0SGhxUmVvOA?oc=5",
-   "published": "2026-12-09T06:00:00+00:00",
-   "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVVnaWFhQXUtMEJQZ0huejdBdDVPNlMtd3gxOEowSkdHejF3MHhWS1hXUW9NNmI2aGhkTkF1OGJjSTQ1dUJOaklycVdOWWxGX2J6VDVidEpKbmhzOUZzaUVCSHlqb3c5T09ydjlsa2Fsa1dsYkFxRWVJelNyVTVIbF9LamNfaGU3SHpZenY3Zlo0SGhxUmVvOA?oc=5",
-  "names": [],
-  "one_line": "Divers explore potential new pieces related to the historic sunken warship Vasa.",
-  "recent": [
-   {
-    "published": "2026-12-09T06:00:00+00:00",
-    "source": "DeeperBlue.com",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "DeeperBlue.com"
-  ],
-  "title": "Could Divers Have Found Missing Pieces Of The Sunken Warship Vasa?",
-  "topic": "Sunken warship Vasa divers",
   "us": false
  },
  "venezuela-cocaine-seizure-caribbean": {

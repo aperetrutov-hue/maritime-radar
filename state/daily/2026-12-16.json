@@ -1,5 +1,5 @@
 {
- "ai_calls": 276,
+ "ai_calls": 317,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Multiple incidents near Strait of Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "Territorial dispute and military tension between Venezuela and Guyana over offshore oil exploration.",
+   "title": "Venezuela warns Guyana over ExxonMobil offshore exploration plans"
+  },
+  {
+   "conf": 85,
+   "reason": "Cargo ship struck by a drone, connecting it to armed conflict/drone attacks in the region.",
+   "title": "The ship that was attacked by a drone ran aground in Trabzon! Its anchor did not hold, and it was dragged ashore."
+  },
+  {
+   "conf": 70,
+   "reason": "Military deployment and geopolitical tension involving US troops at Guantanamo Bay and Cuba.",
+   "title": "US plans to send troops to Guantanamo Bay amid mounting pressure on Cuba: Report | Hindustan Times"
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to Iranian attacks testing shuttle service in the Gulf of Oman.",
+   "title": "Dynacom VLCC fixed in Gulf of Oman as Iranian attacks test shuttle service"
+  },
+  {
+   "conf": 70,
+   "reason": "Connected to local insurgency issues impacting port operations.",
+   "title": "Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency"
   }
  ],
  "items": [
@@ -637,11 +662,131 @@
    "story": "seaspan-dual-fuel-car-carrier-sea-trials",
    "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ancient-world-wonder-divers-discovery",
+   "title": "Divers excavated a Byzantine wreck off Croatia; recovered over 600 grams of gold; 1,300-year-old cargo may point to a high-status passenger | World News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "russia-nuclear-icebreaker-rescue",
+   "title": "Russian nuclear icebreaker arrives to free cargo ships trapped in Arctic for two weeks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "french-navy-narco-sub",
+   "title": "Huge cocaine haul reported by France’s military",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "bulk-carrier-pirates-yemen",
+   "title": "Bulk carrier crew regains control after pirates board vessel off Yemen",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "novopokrovka-minibus-truck-collision",
+   "title": "A passenger minibus and a truck collided in the village of Novopokrovka.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coal-cargo-ship-sinks-sundarbans",
+   "title": "Coal carrying cargo ship sinks in Sundarbans",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "isipingo-dashcam-car-truck-collision",
+   "title": "Dashcam Captures Car Ploughing Into Truck Driver In Isipingo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "anchorage-plane-crash-remains",
+   "title": "Anchorage woman brings husband’s remains home months after fatal plane crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jfk-plane-collision",
+   "title": "Two LaGuardia Air Traffic Controllers Fired After Deadly Air Canada Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jfk-plane-collision",
+   "title": "LaGuardia Fires Two Controllers After Fatal Runway Crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "amarillo-transit-overdose-rescue",
+   "title": "Apparent overdose prompts Amarillo transit workers to revive unresponsive passenger",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "french-navy-narco-sub",
+   "title": "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific | Hindustan Times",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "fontana-nvidia-chips-theft",
+   "title": "Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "The Port cocaine plot (I): Bubito, the stevedore who ended up \"sunk like the Titanic\"",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "spacex-starbase-facility-blaze",
+   "title": "Small blaze reported at SpaceX's Starbase facility in Texas; no injuries | Hindustan Times",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Container removed from ship following onboard gas leak at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety",
+   "us": true
   }
  ],
  "morning_sent": true,
  "world_sent": [
-  "flatbush-brooklyn-building-collapse"
+  "flatbush-brooklyn-building-collapse",
+  "laguardia-crash-controllers-fired"
  ],
  "yt_searches": 0
 }
