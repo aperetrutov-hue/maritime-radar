@@ -1,5 +1,5 @@
 {
- "ai_calls": 361,
+ "ai_calls": 363,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,36 @@
    "conf": 90,
    "reason": "Boarding of a bulk carrier off the coast of Yemen, linked to regional conflict waters",
    "title": "Four Intruders Board Bulk Carrier off Yemen, UKMTO Says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Qatar’s LNG Carrier Al Kharsaah Hit By Unidentified Object In Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "US military autonomous cargo ship mission and defense contractor vessel trial",
+   "title": "US Army Launches First Operational Autonomous Cargo Ship Mission With Saronic's Marauder From Charleston"
+  },
+  {
+   "conf": 85,
+   "reason": "Piracy attack in Gulf of Aden near Yemen conflict zone",
+   "title": "Bulk Carrier Fortunelit Boarded By Four Suspected Pirates In Gulf Of Aden Off Yemen"
+  },
+  {
+   "conf": 95,
+   "reason": "Naval ship maintenance and military contracting agreement",
+   "title": "South Korea's Samsung Heavy Industries Signs US Navy Ship Repair Agreement To Bid For Warship Maintenance"
+  },
+  {
+   "conf": 75,
+   "reason": "Unidentified object strike on gas tanker in Middle East waters",
+   "title": "Unidentified Object Strikes Qatari Gas Tanker"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctioned Iranian shadow fleet ship evading US naval blockades and sanctions",
+   "title": "Sanctioned Iranian Ship RAMA 3 Reportedly Reaches Malaysia After Crossing US Naval Blockade"
   }
  ],
  "items": [
@@ -1190,6 +1220,76 @@
    "story": "dp-world-methanol-feeders",
    "title": "DP World Adds Four Methanol-Ready Container Ships to European Fleet",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "windcrest-elementary-bus-crash",
+   "title": "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "DOT Fires Two LaGuardia Controllers Who Left Shifts Early On Fatal Crash Night: 26 outlets compared",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laguardia-airport-crash-investigation",
+   "title": "What The Laguardia Air Canada Crash Firings Really Expose Ab",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "erie-penn-winter-weather-prep",
+   "title": "City of Erie, PennDOT prepare for incoming winter weather",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "port-of-la-methyl-bromide-container-leak",
+   "title": "Leaking Methyl Bromide Container Removed From Maersk Yosemite At Port Of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dnv-noise-class-notations-rs-atlantico",
+   "title": "World’s First Car Carrier To Receive Two DNV Noise Reduction Class Notations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "fleet-nuclear-hanwha-ocean-nuclear-barge",
+   "title": "South Korean Shipbuilder To Develop 100 MW Floating Nuclear Power Plant In US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "svitzer-balder-electric-tug-gothenburg",
+   "title": "World’s Largest Battery-Powered Escort Tug Arrives At Port Of Gothenburg In Sweden",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "indonesia-ferry-capsizes",
+   "title": "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "coweta-county-student-detained",
+   "title": "Coweta County high school student detained after alleged threats, district says",
+   "us": true
   }
  ],
  "morning_sent": true,

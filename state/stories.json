@@ -8597,6 +8597,41 @@
   "topic": "Cottonwood head-on crash",
   "us": true
  },
+ "coweta-county-student-detained": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-16T12:40:19+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-16T12:40:19+00:00",
+  "headlines": [
+   "Coweta County high school student detained after alleged threats, district says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T12:40:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckdnMkxKUzlXajl3S2JwaFVGX2NEamlCM3NhcUoxTjQtUm9fMm5QN1llOWpUTDVCMm1fakhPb2ZjcjFTY2lVdzd5Ql9yWnNpenB5Q1hsMXMyTXdENGNONGwtZUhvWmFHUUNLbnFtYTcwTzBzM2JSaHJXSXFNRi1LNXdORDdmV2FOZVprclRTY1p0UWNIOHZtamxyc0EtenpOMkRJc2ZNOWdhM3BHZkdWMG5TVTRIR2ZGZ1NQLU5xNmE?oc=5",
+   "published": "2026-12-16T04:03:52+00:00",
+   "title": "Coweta County high school student detained after alleged threats, district says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckdnMkxKUzlXajl3S2JwaFVGX2NEamlCM3NhcUoxTjQtUm9fMm5QN1llOWpUTDVCMm1fakhPb2ZjcjFTY2lVdzd5Ql9yWnNpenB5Q1hsMXMyTXdENGNONGwtZUhvWmFHUUNLbnFtYTcwTzBzM2JSaHJXSXFNRi1LNXdORDdmV2FOZVprclRTY1p0UWNIOHZtamxyc0EtenpOMkRJc2ZNOWdhM3BHZkdWMG5TVTRIR2ZGZ1NQLU5xNmE?oc=5",
+  "names": [],
+  "one_line": "A high school student in Coweta County was detained after allegedly making threats.",
+  "recent": [
+   {
+    "published": "2026-12-16T04:03:52+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Coweta County high school student detained after alleged threats, district says",
+  "topic": "Student detained for threats",
+  "us": true
+ },
  "coxs-bazar-fishing-trawler-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -10435,14 +10470,15 @@
   "first_seen": "2026-12-15T15:31:57+00:00",
   "headlines": [
    "DNV Awards Two Noise Class Notations to Eastern Pacific Shipping RS ATLANTICO",
-   "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations"
+   "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
+   "World’s First Car Carrier To Receive Two DNV Noise Reduction Class Notations"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-16T12:40:19+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/eps-rs-atlantico-delivered-with-dnvs-silent-e-and-quiet-notations",
-   "published": "2026-12-15T18:18:00+00:00",
-   "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNNlpaQUpaSTRxXzZVYm12VGx0RHVKN0M1T0tNUm5LcFhxWEpwS2pCNFBpTlNPY1ZHWFhrNk5OLXVyNTZIcS1pbUpGdUJjOUNCYWs5WE1CbVluWXdNc28yQ0QyY0FCMFZuYlY3WXF1WEUzUnE5cWhvUDFCcEg?oc=5",
+   "published": "2026-12-16T11:42:28+00:00",
+   "title": "World’s First Car Carrier To Receive Two DNV Noise Reduction Class Notations"
   },
   "link": "https://maritime-executive.com/article/eps-rs-atlantico-delivered-with-dnvs-silent-e-and-quiet-notations",
   "names": [
@@ -10451,20 +10487,16 @@
   "one_line": "Eastern Pacific Shipping's newbuild RS Atlantico received DNV's Silent(E) and Quiet class notations.",
   "recent": [
    {
-    "published": "2026-12-15T14:35:18+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T18:18:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
+    "published": "2026-12-16T11:42:28+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "MarineLink",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Insight"
   ],
   "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
   "topic": "RS Atlantico noise class notations",
@@ -11313,6 +11345,33 @@
   "title": "7 major engineering disasters of last decade and what went wrong",
   "topic": "Engineering disasters retrospective",
   "us": false
+ },
+ "erie-penn-winter-weather-prep": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T12:40:19+00:00",
+  "headlines": [
+   "City of Erie, PennDOT prepare for incoming winter weather"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T12:40:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0swREEtMWVqZFVKWm5JSVJRd19CYXZweTNkMkNBUDllUXc4Mlc3dWkxNXRrbDllZTZ3TmR6THhnNXJTbnlMbFllN1ctanpSWEpBbWpCYWhMRy10bzN2b3IyWnF2TVJQa1dyd3pVV1o1UnVERzV1RkhaelhlbnI1WW1COGFCTHBmRWdQZUJKTndLazZTUUZudE12SGduRlllV0Y0WUFFQ19mR1cxdGtPRDFIUQ?oc=5",
+   "published": "2026-12-15T23:25:02+00:00",
+   "title": "City of Erie, PennDOT prepare for incoming winter weather"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0swREEtMWVqZFVKWm5JSVJRd19CYXZweTNkMkNBUDllUXc4Mlc3dWkxNXRrbDllZTZ3TmR6THhnNXJTbnlMbFllN1ctanpSWEpBbWpCYWhMRy10bzN2b3IyWnF2TVJQa1dyd3pVV1o1UnVERzV1RkhaelhlbnI1WW1COGFCTHBmRWdQZUJKTndLazZTUUZudE12SGduRlllV0Y0WUFFQ19mR1cxdGtPRDFIUQ?oc=5",
+  "names": [],
+  "one_line": "Local authorities in Erie and PennDOT prepare equipment and crews for incoming winter weather.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "City of Erie, PennDOT prepare for incoming winter weather",
+  "topic": "Winter weather preparation",
+  "us": true
  },
  "escondido-helicopter-crash-report": {
   "alerted": null,
@@ -12203,32 +12262,34 @@
   "eff": 40,
   "first_seen": "2026-12-15T18:36:19+00:00",
   "headlines": [
-   "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant"
+   "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
+   "South Korean Shipbuilder To Develop 100 MW Floating Nuclear Power Plant In US"
   ],
   "hot": null,
-  "last_seen": "2026-12-15T18:36:19+00:00",
+  "last_seen": "2026-12-16T12:40:19+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/fleet-nuclear-and-hanwha-ocean-partner-on-nuclear-barge-demonstration-plant",
-   "published": "2026-12-15T18:14:00+00:00",
-   "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMGJDenVFM1hQNGhSNnlHeGktVDJ2bzB5UGtRQW92UTZUY05zdE5MdFJPZkJ1STlxX0pvSnVxdUx3bVZycnE0YXFjYXVFZnIyaTdpSGp0THJ3bThvY2taaTZYLU1CcjZzcGlRS2NNRGFhYV9pVFRtLVlhRml5OVlXLTNNZ21vWlU?oc=5",
+   "published": "2026-12-16T11:44:07+00:00",
+   "title": "South Korean Shipbuilder To Develop 100 MW Floating Nuclear Power Plant In US"
   },
   "link": "https://maritime-executive.com/article/fleet-nuclear-and-hanwha-ocean-partner-on-nuclear-barge-demonstration-plant",
   "names": [],
   "one_line": "Fleet Nuclear and Hanwha Ocean partnered to build a nuclear barge demonstration plant.",
   "recent": [
    {
-    "published": "2026-12-15T18:14:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
+    "published": "2026-12-16T11:44:07+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Insight"
   ],
   "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
   "topic": "Nuclear barge demonstration",
-  "us": false
+  "us": true
  },
  "flint-river-car-crash": {
   "alerted": null,
@@ -16784,6 +16845,39 @@
   "topic": "Indiana Jones comic release",
   "us": true
  },
+ "indonesia-ferry-capsizes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-16T12:40:19+00:00",
+  "headlines": [
+   "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking"
+  ],
+  "hot": "indonesia-ferry-capsizes",
+  "last_seen": "2026-12-16T12:40:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVNyeTM5dXhEakd0V3VJWDRBbGM3XzdDZVdlMVk2WjFzbTFFdnBGbmhZMUVWeXJRcks1OHZyMGpKWGhUeUZ4dmZBZFBXSGZlVGx5OWlUOUpjRDNvSjVaYXAxakQyX2lvWlktYm8waGdKb090SjhSd244RUxFYnlBQ0xPaHdsTnotdXFYY3EteWpHaXgweEFWckE0UnJKYktaZXA4?oc=5",
+   "published": "2026-12-16T12:34:17+00:00",
+   "title": "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVNyeTM5dXhEakd0V3VJWDRBbGM3XzdDZVdlMVk2WjFzbTFFdnBGbmhZMUVWeXJRcks1OHZyMGpKWGhUeUZ4dmZBZFBXSGZlVGx5OWlUOUpjRDNvSjVaYXAxakQyX2lvWlktYm8waGdKb090SjhSd244RUxFYnlBQ0xPaHdsTnotdXFYY3EteWpHaXgweEFWckE0UnJKYktaZXA4?oc=5",
+  "names": [],
+  "one_line": "Philippine Coast Guard sea marshals received an IMO award for saving 300 people in a prior ferry sinking.",
+  "recent": [
+   {
+    "published": "2026-12-16T12:34:17+00:00",
+    "source": "Philippine News Agency",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Philippine News Agency"
+  ],
+  "title": "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking",
+  "topic": "Sea marshals receive IMO award",
+  "us": false
+ },
  "indonesia-military-helicopter-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18811,15 +18905,15 @@
   "eff": 40,
   "first_seen": "2026-12-15T23:17:00+00:00",
   "headlines": [
-   "Six air traffic controllers fired over timekeeping fraud after deadly LaGuardia crash",
-   "Half of LaGuardia Tower Staff Missing During Deadly Crash: FAA",
    "What The Laguardia Air Canada Crash Firings Really Expose About Runway Safety",
    "FAA Faces Timekeeping Scandal After Fatal LaGuardia Collision as Six Air Traffic Controllers Are Dismissed",
    "Two controllers fired over deadly LaGuardia Airport crash",
-   "LaGuardia air traffic controllers left early on night of deadly crash"
+   "LaGuardia air traffic controllers left early on night of deadly crash",
+   "DOT Fires Two LaGuardia Controllers Who Left Shifts Early On Fatal Crash Night: 26 outlets compared",
+   "What The Laguardia Air Canada Crash Firings Really Expose Ab"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T11:51:41+00:00",
+  "last_seen": "2026-12-16T12:40:19+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0dKTXRQMG52V0s4YjlZNHNic0pvYk50c3VjQkJrVWNzamtZaHItaXhrX05sRnJnaTFZd1dQNDJvQ2xMVHJYclo5b0Q3WktEVEZYeWxzLW9oVzJsRms4QXB1Y3lQbFlRaEtPUkxaN0hsSVBYQjhFZGJnNnROR0Vmd3h4SjBOUmZGRGZuYlh6ZnZoSW9jdXNRd2o3aW9rV0k?oc=5",
    "published": "2026-12-16T11:18:00+00:00",
@@ -18829,16 +18923,6 @@
   "names": [],
   "one_line": "The NTSB reported that a runway safety system failed to alert during a deadly LaGuardia Airport crash.",
   "recent": [
-   {
-    "published": "2026-12-16T00:34:16+00:00",
-    "source": "bsinews.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T00:27:23+00:00",
-    "source": "شبكة تواصل الإخبارية",
-    "trade": false
-   },
    {
     "published": "2026-12-16T01:27:55+00:00",
     "source": "Newsday",
@@ -18873,6 +18957,16 @@
     "published": "2026-12-16T11:18:00+00:00",
     "source": "The Independent",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T04:20:19+00:00",
+    "source": "NewsCord",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T05:30:53+00:00",
+    "source": "ИФЗ РАН",
+    "trade": false
    }
   ],
   "score": 40,
@@ -18886,7 +18980,8 @@
    "ИФЗ РАН",
    "FL360aero",
    "Ticker News",
-   "The Independent"
+   "The Independent",
+   "NewsCord"
   ],
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
@@ -26375,47 +26470,6 @@
   "topic": "Ocracoke Hatteras ferry dredging",
   "us": true
  },
- "ocracoke-south-dock-dredging": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-09T08:52:24+00:00",
-  "headlines": [
-   "Final permit in hand, dredging set for Wednesday at Ocracoke-South Dock channel",
-   "Dredging expected to begin Wednesday to restore Hatteras-Ocracoke ferry service"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-09T12:35:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWt1U2hEdnBmLTFCY3FxWFpPRGVaMWZRTk43N1hGX0hNMmxUd2VFTHEwWkxxR2N0OF9DTmpBZjBRZndnV1pfQ0c1ODVIX2JIbTlqNWo3YVR6dlNRMG9KdVVFa2dWd3owTlZLdm91R1JxVFBkRndzcl9xUDhIRVpSeS1oaG5EMkpQeW9DUlBkSzVGQ0xCOFZlaWU0LV9nRFJEdUV1NXpheEROWHVqVUhLWHR1UEZzZkxISkpsbW0tcy1PdXc?oc=5",
-   "published": "2026-12-09T12:28:54+00:00",
-   "title": "Dredging expected to begin Wednesday to restore Hatteras-Ocracoke ferry service"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWt1U2hEdnBmLTFCY3FxWFpPRGVaMWZRTk43N1hGX0hNMmxUd2VFTHEwWkxxR2N0OF9DTmpBZjBRZndnV1pfQ0c1ODVIX2JIbTlqNWo3YVR6dlNRMG9KdVVFa2dWd3owTlZLdm91R1JxVFBkRndzcl9xUDhIRVpSeS1oaG5EMkpQeW9DUlBkSzVGQ0xCOFZlaWU0LV9nRFJEdUV1NXpheEROWHVqVUhLWHR1UEZzZkxISkpsbW0tcy1PdXc?oc=5",
-  "names": [],
-  "one_line": "Dredging is set to begin to restore the Hatteras-Ocracoke ferry service.",
-  "recent": [
-   {
-    "published": "2026-12-09T08:41:25+00:00",
-    "source": "WCTI",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T12:28:54+00:00",
-    "source": "Island Free Press",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WCTI",
-   "Island Free Press"
-  ],
-  "title": "Dredging expected to begin Wednesday to restore Hatteras-Ocracoke ferry service",
-  "topic": "Ocracoke South Dock dredging",
-  "us": true
- },
  "octopuses-using-trash-homes-brazil": {
   "alerted": null,
   "big_sent": false,
@@ -29027,40 +29081,44 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T08:03:04+00:00",
+  "brk_at": "2026-12-16T12:40:19+00:00",
   "brk_score": 60,
   "eff": 35,
   "first_seen": "2026-12-15T23:26:41+00:00",
   "headlines": [
    "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
-   "Container removed from ship following onboard gas leak at Port of Los Angeles"
+   "Container removed from ship following onboard gas leak at Port of Los Angeles",
+   "Leaking Methyl Bromide Container Removed From Maersk Yosemite At Port Of Los Angeles"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T08:03:04+00:00",
+  "last_seen": "2026-12-16T12:40:19+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
-   "published": "2026-12-16T06:44:28+00:00",
-   "title": "Container removed from ship following onboard gas leak at Port of Los Angeles"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVdXX3dYajJVR01Pc0hLQUJDeWhReHI2eHlzbnFvNTBpcFFlbVhIc0U3OEcxa1JXTTh1V3JGMnBXT2xBQUpCdVQ0WEdMbWZNYk5fOGlLeW5zWXZmVDR1VWwzYkE3OTZFcWV4SzBKd3BzV0d5R3JIbWNkZFM5SWlhcXZPRkt3U3NO?oc=5",
+   "published": "2026-12-16T11:38:58+00:00",
+   "title": "Leaking Methyl Bromide Container Removed From Maersk Yosemite At Port Of Los Angeles"
   },
   "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
-  "names": [],
+  "names": [
+   "Maersk Yosemite"
+  ],
   "one_line": "A container was removed from a ship following an onboard gas leak at the Port of Los Angeles, prompting US Coast Guard air monitoring.",
   "recent": [
-   {
-    "published": "2026-12-15T23:05:29+00:00",
-    "source": "Daily Breeze",
-    "trade": false
-   },
    {
     "published": "2026-12-16T06:44:28+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-16T11:38:58+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
    "Daily Breeze",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Marine Insight"
   ],
   "title": "Container removed from ship following onboard gas leak at Port of Los Angeles",
   "topic": "Methyl bromide container leak LA port",
@@ -35057,14 +35115,15 @@
   "headlines": [
    "World's Largest Electric Escort Tug Arrives in Gothenburg",
    "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
-   "World’s largest electric tug set to go to work at the Port of Gothenburg"
+   "World’s largest electric tug set to go to work at the Port of Gothenburg",
+   "World’s Largest Battery-Powered Escort Tug Arrives At Port Of Gothenburg In Sweden"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T01:52:33+00:00",
+  "last_seen": "2026-12-16T12:40:19+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
-   "published": "2026-12-15T18:18:00+00:00",
-   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TM3hJYnVWRklQWTJva09maEExV2dmREZYVlkwLVNmQmw2YmhnYWJCeUl6R09wZ0h4YnlfSGNnRl9UNGtScWVEY1BpanVrWXdza0NPMWVjSU5pV2ZfX0o5cnZIMThhS2EybTRsZWtMdk5TOHhDNnc?oc=5",
+   "published": "2026-12-16T11:44:55+00:00",
+   "title": "World’s Largest Battery-Powered Escort Tug Arrives At Port Of Gothenburg In Sweden"
   },
   "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
   "names": [
@@ -35073,13 +35132,8 @@
   "one_line": "The world's largest battery-driven escort tug, Svitzer Balder, arrived at the Port of Gothenburg.",
   "recent": [
    {
-    "published": "2026-12-15T18:18:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T16:48:02+00:00",
-    "source": "Marine Log",
+    "published": "2026-12-16T11:44:55+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
@@ -35087,7 +35141,8 @@
   "sources": [
    "MarineLink",
    "The Maritime Executive",
-   "Marine Log"
+   "Marine Log",
+   "Marine Insight"
   ],
   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
   "topic": "World's largest electric tug arrives",
@@ -39991,6 +40046,33 @@
   ],
   "title": "Wind Surf Wraps Up Phase Two of Its Biggest Drydock Yet",
   "topic": "Wind Surf drydock completion",
+  "us": true
+ },
+ "windcrest-elementary-bus-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-16T12:40:19+00:00",
+  "headlines": [
+   "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-16T12:40:19+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmFoYlFMTS03TTU2dnRFajU1d3BPbHdOVUxOREpkM3psa0llVXJtUVhKZFVLUzVOOWRDS3hWdE5leEgwUmp2S3JuWDg1N21BdkpHMWRHUFJwWlJYM2pxcVdJVmtzVWllVi1abmltWjBCVVp2LVdyVDdVQ0xxVllaVFFyODRtSlpTOHlja2I3SE5uc0tNYktN?oc=5",
+   "published": "2026-12-15T18:01:47+00:00",
+   "title": "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmFoYlFMTS03TTU2dnRFajU1d3BPbHdOVUxOREpkM3psa0llVXJtUVhKZFVLUzVOOWRDS3hWdE5leEgwUmp2S3JuWDg1N21BdkpHMWRHUFJwWlJYM2pxcVdJVmtzVWllVi1abmltWjBCVVp2LVdyVDdVQ0xxVllaVFFyODRtSlpTOHlja2I3SE5uc0tNYktN?oc=5",
+  "names": [],
+  "one_line": "A school bus carrying elementary students was involved in a crash with no injuries reported.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "cedarnews.net"
+  ],
+  "title": "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries",
+  "topic": "School bus crash",
   "us": true
  },
  "winona-county-pickup-tractor-crash": {
