@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 72,
  "alerts": [],
  "blocked": [
   {
@@ -278,6 +278,34 @@
    "story": "ancient-world-wonder-divers-discovery",
    "title": "Divers recover sunken remains of an Ancient World Wonder",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "grant-county-tanker-accident-evacuation",
+   "title": "Evacuation notice lifted in Grant County after tanker truck accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "grant-county-tanker-accident-evacuation",
+   "title": "Evacuation order lifted in Grant County following fuel spill",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hantavirus-outbreak-cdc-level-3",
+   "title": "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "clarks-summit-house-fire-victim",
+   "title": "Man killed in Clarks Summit house fire identified",
+   "us": true
   }
  ],
  "morning_sent": false,
