@@ -1,4 +1,4 @@
-# News board — Wed 16 Dec 15:19 Vilnius
+# News board — Wed 16 Dec 15:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,15 +6,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **77** 🇺🇸 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will publicly declined the financial bequest.
   - Angle: CNBC Anchor Named In Warren Buffett's Will Turns Down Money · Show: anchor photos
   - 0 outlets · first report 15 h ago · YT best: Inside Edition 741K in 14.6h · [news](https://youtu.be/vlT9QC6IDTQ)
-- **61** 🇺🇸 **Brightspeed Chapter 11 bankruptcy** — Brightspeed filed for Chapter 11 bankruptcy backed by Apollo, securing a $2.5 billion restructuring loan while maintaining operations.
-  - Angle: Apollo's Brightspeed Files for Chapter 11 Bankruptcy with $2.5B Restructuring Loan · Show: corporate logo · Next: bankruptcy court hearing
-  - 15 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5)
+- **61** 🇺🇸 **Brightspeed bankruptcy** — Brightspeed files for Chapter 11 bankruptcy securing $2.5 billion in restructuring loans.
+  - Angle: Brightspeed files for Chapter 11 bankruptcy with $2.5 billion in restructuring debt · Show: corporate logo · Next: Bankruptcy court hearing
+  - 16 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5)
 - **52** 🇺🇸 📹 **California doctor Medicare fraud extradition** — A California doctor who fled to Spain with a secret passport following a Medicare fraud plea was successfully extradited back to the United States.
   - Angle: California Doctor Who Fled to Spain After Medicare Fraud Plea Is Extradited to US · Show: mugshot and airport extradition photos · Next: federal court arraignment
   - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxONGZYeXVoVTZjNzZpd0l0cTFjcFl3TjVkNElnaDZEbzAwWWdRSUVmS1BIeGQ5OGo4RFhpakpZeFhWREhjclpWMWc0aXpnMWozR0hsMF8tOWdWSHYzTHUtY2RSZUZJZUZmeWNNTjNRTzYzSzdhWmN1dHlUSHQ3a3FjTEF1OTBVY1Z4X2VfbU9DRV9VWXZIbVI4TVVUaGdQSDZJR3Z4eFNWZURWaVVOUFJXSTNMRjRzQml2NUFmNA?oc=5)
 - **49** 🇺🇸 **Tucson Phoenix lottery winners** — A Tucson resident claims a $6.5 million lottery ticket while other players win big prizes in Phoenix and North Texas.
   - Angle: Tucson Resident Claims $6.5 Million Lottery Prize as Arizona and Texas See Big Wins · Show: lottery ticket winner photo
-  - 8 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
+  - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
 - **49** 🇺🇸 **Arizona lottery jackpot win** — A Tucson resident claims a $6.5 million Arizona Lottery jackpot win.
   - Angle: Lottery player in Arizona just won $6.5 million jackpot · Show: lottery ticket photos · Next: Winner press conference
   - 25 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1NIbVNydV9NeFQwaTNIS2lxWmNqLUJOb0FZanBMZmFzOXdUR0xZZ3JFWjJyZmQyaFVwQVl1dVdHSUNRNEJGc0FDQUs5SlVWRUN0d05CU2VWWFY4cTdOU19JMlR2NFQxTE84Rnl3WFJxT2JLTnlqcHh4blhwSl9lU2U1eXdVTmRueUdEOFhveXNNNXRqTHItNEk0V0VPZmN1czNkYVNWVUFCd1JjT2JydklVNmdJdV9wRVU4UVpSaHFaVWVoNVlmTVUyVEFid3VWWFBkWElSUHBRWHBiMHNCOXZIVHMteWc?oc=5)
