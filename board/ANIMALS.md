@@ -1,10 +1,10 @@
-# News board — Thu 17 Dec 03:46 Vilnius
+# News board — Thu 17 Dec 04:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **100** 🇺🇸 🎥 **Florida daycare raccoon attack** — An infant died after a raccoon attack at a Florida daycare, leading to arrests and court appearances.
-  - Angle: Florida baby dies after raccoon attack at daycare · Show: court appearance video · Next: court hearing
+- **100** 🇺🇸 🎥 **Florida daycare raccoon attack** — An infant died after being mauled by a pet raccoon at a Florida daycare, leading to the arrest of the owner and her husband.
+  - Angle: Florida baby dies after raccoon attack at daycare · Show: sheriff press conference · Next: court arraignment
   - 21 outlets · first report 37 h ago · YT best: Gulf Coast News 5K in 2.5h · [news](https://youtu.be/898KiMcHo6w)
 - **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old baby girl died after being attacked by a pet raccoon at an unlicensed Florida home daycare.
   - Angle: Pet Raccoon Kills 4-Month-Old Girl at Florida Day Care; Sheriff’s Deputy and Wife Charged · Show: press conference and home · Next: Court arraignment

@@ -1,5 +1,5 @@
 {
- "ai_calls": 77,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 95,
    "reason": "Saudi-linked tanker hit by projectile strike and sinks off Djibouti.",
    "title": "Saudi-linked tanker sinks off Djibouti after projectile strike, four crew missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Middle East attacks affecting crude oil shipping and trading markets.",
+   "title": "Middle East Attacks Cause Upward Blip In Crude Trading, But Continued Downward Spiral Seems Certain"
   }
  ],
  "items": [
@@ -581,6 +586,34 @@
    "score": 40,
    "story": "coast-guard-hitron-hangar-contract",
    "title": "Coast Guard Helicopter Interdiction Tactical Squadron reaches 1,000th drug interdiction at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "isipingo-truck-driver-car-crash",
+   "title": "Dashcam Captures Horrific Moment Car Ploughs Into Truck Driver, Killing Him in Isipingo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Passenger overboard from cruise ship off Hawke's Bay, search underway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historian-myth-busting",
+   "title": "Myth busting - with one of the world’s leading Titanic historians",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "impounded-boat-sinks-ala-wai",
+   "title": "Impounded Yacht Sinks At Ala Wai Harbor, Leaves Diesel Sheen On Waters",
    "us": true
   }
  ],
