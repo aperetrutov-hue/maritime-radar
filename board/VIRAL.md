@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 13:07 Vilnius
+# News board — Thu 17 Dec 13:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **88** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck bullet shield** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 14 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
-- **82** 🇺🇸 🎥 **Tesla Cybertruck shields bullets** — Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
+  - 0 outlets · first report 15 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
+- **82** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck shields bullets** — Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 14 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 15 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)

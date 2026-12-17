@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 13:07 Vilnius
+# News board — Thu 17 Dec 13:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 74 outlets · first report 27 h ago · YT best: Global Storm Desk 195K in 21.3h · [news](https://youtu.be/XETNFiSc680)
 - **56** 🇺🇸 📹 **Acton house fire bodies recovered** — Six bodies were recovered following a devastating house fire in Acton as officials provided updates on the ongoing investigation.
   - Angle: 6 Bodies Recovered Following Devastating House Fire in Acton · Show: fire scene aftermath · Next: Official cause of fire report
-  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)
+  - 4 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)
 - **45** 📹 **Tauranga City Council guilty plea over fatal landslide** — Tauranga City Council pleads guilty to three WorkSafe charges nearly one year after a fatal mount landslide.
   - Angle: Tauranga City Council pleads guilty to WorkSafe charges over fatal Mauao landslide · Show: landslide aftermath aerials · Next: Sentencing hearing
-  - 6 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkd0S0ZoYjRJa3NUYkR5S0xzcDE1akNXXzM5QXBwdk5lSXZyQXU4blgyVVNMQy1Zazc4LW13X3hfRV9JTVA0RE05RkdWSGFJb2V4QjJBdl9XT0YySXpnS3hlOUc3Rzd6SXVyZmY4ZW5aYXZjdnZTT2FwSXk2dVdHWE43RW1vQ0h0dzNuVUI3RWc3ZEhfcHc?oc=5)
+  - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkd0S0ZoYjRJa3NUYkR5S0xzcDE1akNXXzM5QXBwdk5lSXZyQXU4blgyVVNMQy1Zazc4LW13X3hfRV9JTVA0RE05RkdWSGFJb2V4QjJBdl9XT0YySXpnS3hlOUc3Rzd6SXVyZmY4ZW5aYXZjdnZTT2FwSXk2dVdHWE43RW1vQ0h0dzNuVUI3RWc3ZEhfcHc?oc=5)
