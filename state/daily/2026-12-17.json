@@ -1,5 +1,5 @@
 {
- "ai_calls": 287,
+ "ai_calls": 290,
  "alerts": [],
  "blocked": [
   {
@@ -461,6 +461,26 @@
    "conf": 90,
    "reason": "Tanker fire and sinking off Djibouti following attack",
    "title": "Seven remain missing from tanker off Djibouti coast after fire"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Claims Two Tankers Hit Mines as It Tightens Hormuz Controls"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical disruption and conflicts impacting global shipping markets",
+   "title": "Veson Nautical: Geopolitical disruption drives shipping market shifts in 2026"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile attack on oil tanker in the Gulf of Aden tied to regional conflict",
+   "title": "2 Indians Missing After Projectile Attack Sinks Oil Tanker In Gulf Of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on oil tanker off Djibouti in conflict-affected waters",
+   "title": "Oil Tanker Sinks In Gulf Of Aden After Attack Off Djibouti With 4 Crew Members Missing"
   }
  ],
  "items": [
@@ -1667,6 +1687,104 @@
    "story": "ponza-hydrofoil-crashes-into-rocks",
    "title": "Ponza: Hydrofoil Hits Rocks Off the Harbor",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "contships-feeder-container-ships-order",
+   "title": "Contships orders 10 fuel-efficient feeder container ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cosco-methanol-aframax-tanker-delivery",
+   "title": "COSCO Shipping delivers world’s first methanol dual-fuel Aframax tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "alphaliner-container-volume-record-october",
+   "title": "Alphaliner: Global container volumes hit new monthly record in October",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "classnk-cydome-maritime-cyber-risks",
+   "title": "ClassNK and Cydome highlight maritime supply chain cyber risks following attack",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "toowoomba-police-shooting",
+   "title": "What We Know About the Police Shooting in Toowoomba, Queensland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ben-harlow-panto-accident",
+   "title": "Ben Harlow Panto Accident: What Happened and Are the Blackpool Shows Still On?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seaquip-2027-conference-agenda",
+   "title": "Seaquip 2027 sets out conference agenda ahead of March event",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historian-myth-busting",
+   "title": "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "downtown-wilmington-property-crash",
+   "title": "Downtown Wilmington crash marks fourth property damage collision in a week",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Says Learjet Pilots Changed Course Before Florida Thunderstorm Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "oceania-sonata-coin-ceremony",
+   "title": "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laswa-ferry-safety-training",
+   "title": "LASWA trains ferry operators on watchkeeping to boost waterway safety",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "governors-island-vessel-fire",
+   "title": "Vessel fire near Governors Island reported out, New York NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB: Jet that crashed down was breaking apart midair",
+   "us": true
   }
  ],
  "learned": [

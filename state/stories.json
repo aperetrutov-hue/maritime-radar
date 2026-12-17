@@ -861,6 +861,39 @@
   "topic": "Border security cannabis seizure",
   "us": false
  },
+ "alphaliner-container-volume-record-october": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Alphaliner: Global container volumes hit new monthly record in October"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnA5NEN1MERtR2d0TWNoNkdfeDg0R3hCTlFJNHNnWGk0Q1JzSS1NMlRKakVjb0RyOWRZY2ZFS2YzRkVHVlk0MUEyZHlLZzIzWHB2a3YxS3dEcU5fb2hWWG13R1haWmcyQllfWWE0eWY2NmVac0szTEF2Mm83elE3cVBESVAyNFBtQXo2YWVGSkk5aWUybEs3Zg?oc=5",
+   "published": "2026-12-17T11:11:03+00:00",
+   "title": "Alphaliner: Global container volumes hit new monthly record in October"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnA5NEN1MERtR2d0TWNoNkdfeDg0R3hCTlFJNHNnWGk0Q1JzSS1NMlRKakVjb0RyOWRZY2ZFS2YzRkVHVlk0MUEyZHlLZzIzWHB2a3YxS3dEcU5fb2hWWG13R1haWmcyQllfWWE0eWY2NmVac0szTEF2Mm83elE3cVBESVAyNFBtQXo2YWVGSkk5aWUybEs3Zg?oc=5",
+  "names": [],
+  "one_line": "Alphaliner reports that global container volumes hit a new monthly record in October.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:11:03+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Alphaliner: Global container volumes hit new monthly record in October",
+  "topic": "Global container volumes record",
+  "us": false
+ },
  "amadeus-douro-itinerary-2028": {
   "alerted": null,
   "big_sent": false,
@@ -3073,6 +3106,35 @@
   ],
   "title": "Ben Ainslie returns to the helm for final America’s Cup campaign",
   "topic": "Ben Ainslie America's Cup return",
+  "us": false
+ },
+ "ben-harlow-panto-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Ben Harlow Panto Accident: What Happened and Are the Blackpool Shows Still On?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWTJrUzhXNkJfUFVUZVpRYWZUcWZSaldCcWxLWmNTRHV1NHR0aF82TC1DN2puVHVmWDcwUWZUMExSMTktcGxBeFBoU1VlOHcyb3I1ODZWOG9vTGxIUWN1ZGFtNWFhWjdtcE1YZ2pMN0N3d1QzSnNYT2RTdV83SjdHd0VNVVZaVEJFTkhENHF4dW9yZ2w1T1ktN05xV0x5VDlVSERSWXpEZDRhMDhhNm9aTG43S2o?oc=5",
+   "published": "2026-12-16T17:10:56+00:00",
+   "title": "Ben Harlow Panto Accident: What Happened and Are the Blackpool Shows Still On?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWTJrUzhXNkJfUFVUZVpRYWZUcWZSaldCcWxLWmNTRHV1NHR0aF82TC1DN2puVHVmWDcwUWZUMExSMTktcGxBeFBoU1VlOHcyb3I1ODZWOG9vTGxIUWN1ZGFtNWFhWjdtcE1YZ2pMN0N3d1QzSnNYT2RTdV83SjdHd0VNVVZaVEJFTkhENHF4dW9yZ2w1T1ktN05xV0x5VDlVSERSWXpEZDRhMDhhNm9aTG43S2o?oc=5",
+  "names": [
+   "Ben Harlow"
+  ],
+  "one_line": "An update is provided on Ben Harlow following a panto stage accident and show status in Blackpool.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Around Prague"
+  ],
+  "title": "Ben Harlow Panto Accident: What Happened and Are the Blackpool Shows Still On?",
+  "topic": "Ben Harlow panto stage accident",
   "us": false
  },
  "bengaluru-bus-pedestrian-accident": {
@@ -5537,42 +5599,6 @@
   "topic": "Carlin Tunnel truck rescue",
   "us": true
  },
- "carmel-beach-shark-attack": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T00:28:48+00:00",
-  "brk_score": 40,
-  "eff": -23,
-  "first_seen": "2026-12-09T00:28:48+00:00",
-  "headlines": [
-   "‘Yesterday was a big deal’: Shark bites board off Carmel Beach",
-   "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
-   "Video shows bodyboarder attacked by possible great white shark at Carmel Beach",
-   "A shark took a bodyboard after knocking a man off at Carmel Beach"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T11:20:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlZIN2FMXy1hNGFULWF0QjZLLURwQU5wX2NDaExPX1BTVlJ1X0tFT0N1bm5xQUl1SFQyTXhzQ0pZMWttSmxrbE04MXF5UGFmQjZ0SG03bWtJeXkzdWNFNHVMbXBtWEx4ei1kcVk4U3NzbkpKNGlIWGR3Ny1VREphWnFtLTE0VThfVl8tOThrdjV1aWdZTjhtT3llXzBuTUpuZk1TNjZIanVzSXhDRmVnVS0wdEU1eDcwYnc?oc=5",
-   "published": "2026-12-09T19:47:59+00:00",
-   "title": "A shark took a bodyboard after knocking a man off at Carmel Beach"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jRzRMaEVtOV8zV0hmbzBrTmp5bDRVWHJoMnhBZi04UmRzQlQ3cFUxcVhUVzlRdDNZUXBOYVlzajNWNXVWTUV4U0l1VF8xQXlQWXpiY0NwYVE2U1FXVzlyck9tcEtEb2w1bldxM1FaN0JiNUhJT1llYTdn?oc=5",
-  "names": [],
-  "one_line": "A 15-foot great white shark attacked a California bodyboarder in an incident captured on camera.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "Santa Cruz Sentinel",
-   "SURFER Magazine",
-   "ABC7 Bay Area",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "15-Foot Great White Shark Attack on California Bodyboarder Caught on Camera: ‘Lucky to Be Alive’ (Video)",
-  "topic": "Carmel Beach shark attack",
-  "us": true
- },
  "carmel-infant-death-charges": {
   "alerted": null,
   "big_sent": false,
@@ -7432,6 +7458,39 @@
   "topic": "Ship carbon capture technology",
   "us": false
  },
+ "classnk-cydome-maritime-cyber-risks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "ClassNK and Cydome highlight maritime supply chain cyber risks following attack"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFY4UmRsSUlHTV9fVnFmQkhKd3pyZFdnNmUyY3JrczF5Nm0zRFhvRjhOSU15RnVTNlh3MkEwZTl6TlRHaFM5bXI3eXV1eFBQNXgxQTl3bm1JTWtLQ1RHaHRkT0NRN005cFNkWW5sWWl0Yl9Ldzhja3NhRnZzYlIyaU1zWUtqeGh4YUsxMDNfSnVoOWRmZTZ6Tnl6VFBZcTMzTy1acWVB?oc=5",
+   "published": "2026-12-17T11:10:52+00:00",
+   "title": "ClassNK and Cydome highlight maritime supply chain cyber risks following attack"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFY4UmRsSUlHTV9fVnFmQkhKd3pyZFdnNmUyY3JrczF5Nm0zRFhvRjhOSU15RnVTNlh3MkEwZTl6TlRHaFM5bXI3eXV1eFBQNXgxQTl3bm1JTWtLQ1RHaHRkT0NRN005cFNkWW5sWWl0Yl9Ldzhja3NhRnZzYlIyaU1zWUtqeGh4YUsxMDNfSnVoOWRmZTZ6Tnl6VFBZcTMzTy1acWVB?oc=5",
+  "names": [],
+  "one_line": "ClassNK and Cydome highlight maritime supply chain cyber risks following a recent attack.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:10:52+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "ClassNK and Cydome highlight maritime supply chain cyber risks following attack",
+  "topic": "Maritime supply chain cyber risks",
+  "us": false
+ },
  "classnk-indonesia-ship-recycling": {
   "alerted": null,
   "big_sent": false,
@@ -8751,6 +8810,39 @@
   "topic": "Containership stabilized off Kenya",
   "us": false
  },
+ "contships-feeder-container-ships-order": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Contships orders 10 fuel-efficient feeder container ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVUwTzROQ0tpX21vYWVpMjYzUE5EU3JTcHVvZUhEV3pPOW9DS1pKc1FjRkNOcHNYb1FDZHB2aGNKX2EwZXFXdG5xdkVlQVJERUtvYTN5N2gydE5TX2ZDMWVHMHNnTFltaFU1SjNBaGFnY09sNEZ2NnhyVmZrZUhwMmdiaGxubGFh?oc=5",
+   "published": "2026-12-17T11:10:51+00:00",
+   "title": "Contships orders 10 fuel-efficient feeder container ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVUwTzROQ0tpX21vYWVpMjYzUE5EU3JTcHVvZUhEV3pPOW9DS1pKc1FjRkNOcHNYb1FDZHB2aGNKX2EwZXFXdG5xdkVlQVJERUtvYTN5N2gydE5TX2ZDMWVHMHNnTFltaFU1SjNBaGFnY09sNEZ2NnhyVmZrZUhwMmdiaGxubGFh?oc=5",
+  "names": [],
+  "one_line": "Contships has placed an order for 10 fuel-efficient feeder container ships.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:10:51+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Contships orders 10 fuel-efficient feeder container ships",
+  "topic": "Contships container ships order",
+  "us": false
+ },
  "cookson-adventures-superyacht-expeditions": {
   "alerted": null,
   "big_sent": false,
@@ -8817,6 +8909,33 @@
   ],
   "title": "Perimeter breakwater completed for Copenhagen's Lynetteholmen peninsula",
   "topic": "Copenhagen Lynetteholmen breakwater completed",
+  "us": false
+ },
+ "cosco-methanol-aframax-tanker-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "COSCO Shipping delivers world’s first methanol dual-fuel Aframax tanker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkg1aElaUEw1YWliNEcxUUE3Y2ZJal9PZ0s4QktJUjF2eHp2aG01STRkc0twVnl4bnFkeFg0Wk9LQkJHYUpleXlUcXdJYlFscUdTdnVXNnBIa1RpYkFIMTlKNDhvTFhSbVdEbmNFNWhCTkpQU0VkWnE0YllqUVRwcWdXT0JOclBxU1N2Z3NYRjJrSVliU3pXVDRB?oc=5",
+   "published": "2026-12-16T13:11:11+00:00",
+   "title": "COSCO Shipping delivers world’s first methanol dual-fuel Aframax tanker"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkg1aElaUEw1YWliNEcxUUE3Y2ZJal9PZ0s4QktJUjF2eHp2aG01STRkc0twVnl4bnFkeFg0Wk9LQkJHYUpleXlUcXdJYlFscUdTdnVXNnBIa1RpYkFIMTlKNDhvTFhSbVdEbmNFNWhCTkpQU0VkWnE0YllqUVRwcWdXT0JOclBxU1N2Z3NYRjJrSVliU3pXVDRB?oc=5",
+  "names": [],
+  "one_line": "COSCO Shipping has delivered the world's first methanol dual-fuel Aframax tanker.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "COSCO Shipping delivers world’s first methanol dual-fuel Aframax tanker",
+  "topic": "Methanol dual-fuel Aframax tanker",
   "us": false
  },
  "cosco-shipping-methanol-containership": {
@@ -11234,6 +11353,39 @@
   "topic": "Doordash driver arrested speeding",
   "us": true
  },
+ "downtown-wilmington-property-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Downtown Wilmington crash marks fourth property damage collision in a week"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1N3QVdkNTc3SkcyTTV3MHVGMDlhUkZPblZYVTY2ZVYtczBJUzY4RF9vdmxRY0tLUWtpWGlSVmhweFZKODVrZVdpQ3QtMjJmcFJUV3B3VnFOZkpFYWpUSlJJS0xHX0t1M3NtaXp0aFNTVWpPS1FXX1dpYW5KeW43dllDRFlzaVU5aVZ6UEtkY0RFcG1RWEV3alJmbURrT0s2RFhmOXNDZHZaeS02RFN1NTZkZDVGOXJxblYw?oc=5",
+   "published": "2026-12-17T02:31:21+00:00",
+   "title": "Downtown Wilmington crash marks fourth property damage collision in a week"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1N3QVdkNTc3SkcyTTV3MHVGMDlhUkZPblZYVTY2ZVYtczBJUzY4RF9vdmxRY0tLUWtpWGlSVmhweFZKODVrZVdpQ3QtMjJmcFJUV3B3VnFOZkpFYWpUSlJJS0xHX0t1M3NtaXp0aFNTVWpPS1FXX1dpYW5KeW43dllDRFlzaVU5aVZ6UEtkY0RFcG1RWEV3alJmbURrT0s2RFhmOXNDZHZaeS02RFN1NTZkZDVGOXJxblYw?oc=5",
+  "names": [],
+  "one_line": "A vehicle crash in downtown Wilmington marks the fourth property damage collision in a week.",
+  "recent": [
+   {
+    "published": "2026-12-17T02:31:21+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Downtown Wilmington crash marks fourth property damage collision in a week",
+  "topic": "Downtown Wilmington property crash",
+  "us": true
+ },
  "dp-world-methanol-feeders": {
   "alerted": null,
   "big_sent": false,
@@ -13153,29 +13305,24 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-   "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'",
    "NTSB Says Learjet Reached 50,000-Foot-Per-Minute Descent Before Florida Crash",
    "Harrowing call for help from Learjet co-pilot moments before fatal crash",
    "Learjet that crashed in Florida was falling at over 50,000 feet per minute, NTSB report says",
-   "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation"
+   "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation",
+   "NTSB Says Learjet Pilots Changed Course Before Florida Thunderstorm Crash",
+   "NTSB: Jet that crashed down was breaking apart midair"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T10:28:56+00:00",
+  "last_seen": "2026-12-17T11:59:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjVjOHZKV1RQUjRZbFlZWlNtV3NvZFRBRXh5YS11dmsySmk3VGdNX3FhQkxBU2pzUzNFOVZMVldpeDQxNGdLSFNQVzVYMjJ3bjc2VXo5emFkamVKY2lpNVNkWkpwNnlPdm5hNjY3bHJOYnA4WjNsaElrZ3dHNlY3QUIzUFVPMTlzb2JfeFYtTmtzeWUzUTJ2bE96UkRVWHB4UlczNXFwVHd0RC1GZ3BndHp4eGpHakZUczdiRVlMYVdseFVwY1Rwbm9OS0x2Vy0xZnZZeGhSWVplajA?oc=5",
-   "published": "2026-12-17T10:18:04+00:00",
-   "title": "Learjet that crashed in Florida was falling at over 50,000 feet per minute, NTSB report says"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWRkLTBtUjZWUjF0ZnNwNjdYYWtSRERMc3llM0xqVEFvdjRwZjJybVB4T1NjaUtTNVN0M20zekk5YXdtNzVvTzdvMGNCUHNZQURVU1NPMG5LVUltalVRU1dlUTFvT1QtVjltcDFfXy1wSXBZZ3FqUWl0ek1FeXJmTFNDS3V1SzN1QTVrYURPQ2dLOHg4SEE?oc=5",
+   "published": "2026-12-17T11:10:00+00:00",
+   "title": "NTSB: Jet that crashed down was breaking apart midair"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
   "one_line": "NTSB report reveals Learjet pilot attempted to avoid bad weather before fatal Florida crash.",
   "recent": [
-   {
-    "published": "2026-12-16T23:32:00+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
    {
     "published": "2026-12-17T00:17:51+00:00",
     "source": "cwibc.co.id",
@@ -13187,26 +13334,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-16T23:34:00+00:00",
-    "source": "Limapagi",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T23:49:36+00:00",
-    "source": "NBC News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T22:47:00+00:00",
-    "source": "Limapagi",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T23:41:23+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
-   {
     "published": "2026-12-17T08:12:00+00:00",
     "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
     "trade": false
@@ -13214,6 +13341,16 @@
    {
     "published": "2026-12-17T10:18:04+00:00",
     "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T07:29:23+00:00",
+    "source": "gadget.qoo10.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T11:10:00+00:00",
+    "source": "WFSB",
     "trade": false
    }
   ],
@@ -13233,7 +13370,8 @@
    "NBC News",
    "The Sun",
    "gadget.qoo10.co.id",
-   "The Mirror US - News, Sports, Celebrities and Showbiz"
+   "The Mirror US - News, Sports, Celebrities and Showbiz",
+   "WFSB"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -15098,6 +15236,41 @@
   ],
   "title": "False alarm at Governors Island ferry terminal, New York NY",
   "topic": "Governors Island ferry false alarm",
+  "us": true
+ },
+ "governors-island-vessel-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T11:59:00+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Vessel fire near Governors Island reported out, New York NY"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3N5Mk9IMHVadV9MWnBKcDN3SzNiT1ZIQ09UcDVMOGVJV29WSVB1YjdzX1pkamNwQUV4TVA3R281U3NpUE5wc3FkQ1phcDlvaUhzUU9PUWFaZndHSTFERy1RY3VFWWtJSklZczg3LUQ5V2NTUHBiZFljTkFyaFpkX2tnajVlQktPWVJUc1lhODc1cVYtRU1aRThpQWs4UjZJc25uRmo0MDloMUhZRDVwWENlVXFEcElYanBUWEFn?oc=5",
+   "published": "2026-12-17T07:37:31+00:00",
+   "title": "Vessel fire near Governors Island reported out, New York NY"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3N5Mk9IMHVadV9MWnBKcDN3SzNiT1ZIQ09UcDVMOGVJV29WSVB1YjdzX1pkamNwQUV4TVA3R281U3NpUE5wc3FkQ1phcDlvaUhzUU9PUWFaZndHSTFERy1RY3VFWWtJSklZczg3LUQ5V2NTUHBiZFljTkFyaFpkX2tnajVlQktPWVJUc1lhODc1cVYtRU1aRThpQWs4UjZJc25uRmo0MDloMUhZRDVwWENlVXFEcElYanBUWEFn?oc=5",
+  "names": [],
+  "one_line": "A vessel fire near Governors Island in New York is reported extinguished by emergency responders.",
+  "recent": [
+   {
+    "published": "2026-12-17T07:37:31+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Vessel fire near Governors Island reported out, New York NY",
+  "topic": "Vessel fire near Governors Island",
   "us": true
  },
  "grand-pre-fatal-crash-charges": {
@@ -20379,42 +20552,6 @@
   "topic": "Festival of Trees parade",
   "us": true
  },
- "kzn-river-truck-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T11:40:25+00:00",
-  "brk_score": 25,
-  "eff": -38,
-  "first_seen": "2026-12-10T11:40:25+00:00",
-  "headlines": [
-   "WATCH: 3-Hour Rescue Mission After Truck Plunges Into KZN River On N2"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T11:40:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWOWFSY1F0MU15SHI5VW1RMDUzRVNGbGtKS09DSUxxNVNSTWZiV1hxY3ljcGY2enlhR1NlRlU4dlJYX182M21BaE95dEM0aUZudkVXVUxUSmxwUk5FUXZSakh5WS1yQmpkYlVIRzZZeDZQMkQ5eDZmeU5mQi0tV1HSAYQBQVVfeXFMUDF5TERJekFKd3dMc2VpMXp5allHdWZTTHE1YWkyUEVLSUszNDh1ZjJmbldnS1BkRWY1M250N0Rmd05uMTZQWHBpOHFOeWx2UVhYMFdMb25fazVjYUtCUHNaSHBVZFJncHpvRVBKa0JvV1FaUXVhVXloV01oWkF1LXkzWGl4?oc=5",
-   "published": "2026-12-10T10:28:05+00:00",
-   "title": "WATCH: 3-Hour Rescue Mission After Truck Plunges Into KZN River On N2"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWOWFSY1F0MU15SHI5VW1RMDUzRVNGbGtKS09DSUxxNVNSTWZiV1hxY3ljcGY2enlhR1NlRlU4dlJYX182M21BaE95dEM0aUZudkVXVUxUSmxwUk5FUXZSakh5WS1yQmpkYlVIRzZZeDZQMkQ5eDZmeU5mQi0tV1HSAYQBQVVfeXFMUDF5TERJekFKd3dMc2VpMXp5allHdWZTTHE1YWkyUEVLSUszNDh1ZjJmbldnS1BkRWY1M250N0Rmd05uMTZQWHBpOHFOeWx2UVhYMFdMb25fazVjYUtCUHNaSHBVZFJncHpvRVBKa0JvV1FaUXVhVXloV01oWkF1LXkzWGl4?oc=5",
-  "names": [],
-  "one_line": "A three-hour rescue mission takes place after a truck plunges into a river on the N2 in South Africa.",
-  "recent": [
-   {
-    "published": "2026-12-10T10:28:05+00:00",
-    "source": "SA Trucker",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "SA Trucker"
-  ],
-  "title": "WATCH: 3-Hour Rescue Mission After Truck Plunges Into KZN River On N2",
-  "topic": "Truck plunges into KZN river",
-  "us": false
- },
  "la-lune-wreck-exploration": {
   "alerted": null,
   "big_sent": false,
@@ -20755,40 +20892,6 @@
   "topic": "Lake George boat fire",
   "us": true
  },
- "lake-mead-water-levels-history": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-10T11:11:21+00:00",
-  "headlines": [
-   "Falling Lake Mead Levels Expose Ghost Town of St. Thomas and Sunken B-29 Bomber"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T11:11:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNU44N2xWeGZGRlQ5cG0yMEQ1ekQ4cm9kUUdENzlzdnBWOEpoWUROb1pNX09TcXg4dEkxRjZUMUZqNGtSZ3Q4WU5XSzVydWthN0Z4YklXVHNVbVFnajZlbzIxRzdHTXk5dmRRbFNxN0dTRjVrS2djNVhYTERiSGVpQTdn?oc=5",
-   "published": "2026-12-10T11:02:00+00:00",
-   "title": "Falling Lake Mead Levels Expose Ghost Town of St. Thomas and Sunken B-29 Bomber"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNU44N2xWeGZGRlQ5cG0yMEQ1ekQ4cm9kUUdENzlzdnBWOEpoWUROb1pNX09TcXg4dEkxRjZUMUZqNGtSZ3Q4WU5XSzVydWthN0Z4YklXVHNVbVFnajZlbzIxRzdHTXk5dmRRbFNxN0dTRjVrS2djNVhYTERiSGVpQTdn?oc=5",
-  "names": [],
-  "one_line": "Falling water levels in Lake Mead expose the ghost town of St. Thomas and a sunken B-29 bomber.",
-  "recent": [
-   {
-    "published": "2026-12-10T11:02:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Falling Lake Mead Levels Expose Ghost Town of St. Thomas and Sunken B-29 Bomber",
-  "topic": "Lake Mead water levels expose wrecks",
-  "us": true
- },
  "lake-michigan-fishing-boat-missing-1998": {
   "alerted": null,
   "big_sent": false,
@@ -20972,34 +21075,6 @@
   "topic": "Lancaster partial building collapse",
   "us": true
  },
- "lands-end-boat-capsizes-missing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -13,
-  "first_seen": "2026-12-10T11:11:21+00:00",
-  "headlines": [
-   "Boaters missing after vessel capsizes near Lands End"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T11:11:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VEVkdFNnZiRjBOajNhLTZ4Q21PVEdQY0RFMWtPYWFVZkdaNHpLX0pKNkpIZkt1NXg3S0xOU3NscFc5YWx1ZGJfMHNCZUVUUG14R1pIdnBvVjBKWjU3WTJxYkVXZi1MOGloc2RTQzRGWnNONDh4bTVHLUZqS2RBY00zeTJHR1dKZ2hvelRIY2lfQUFQUHRHZFZVTE8xNTdscXIxU3J3UHF0LXFiUThCR0tEVFJ1X3p4NjVTMzRTYw?oc=5",
-   "published": "2026-12-09T19:47:02+00:00",
-   "title": "Boaters missing after vessel capsizes near Lands End"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VEVkdFNnZiRjBOajNhLTZ4Q21PVEdQY0RFMWtPYWFVZkdaNHpLX0pKNkpIZkt1NXg3S0xOU3NscFc5YWx1ZGJfMHNCZUVUUG14R1pIdnBvVjBKWjU3WTJxYkVXZi1MOGloc2RTQzRGWnNONDh4bTVHLUZqS2RBY00zeTJHR1dKZ2hvelRIY2lfQUFQUHRHZFZVTE8xNTdscXIxU3J3UHF0LXFiUThCR0tEVFJ1X3p4NjVTMzRTYw?oc=5",
-  "names": [],
-  "one_line": "Boaters are missing after a vessel capsized near Lands End.",
-  "recent": [],
-  "score": 50,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Boaters missing after vessel capsizes near Lands End",
-  "topic": "Vessel capsizes near Lands End",
-  "us": false
- },
  "lanham-fatal-morning-crash": {
   "alerted": null,
   "big_sent": false,
@@ -21112,14 +21187,15 @@
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
    "LASWA strengthens ferry safety with completion of watch keeping training",
-   "LASWA advances ferry safety training with watchkeeping module"
+   "LASWA advances ferry safety training with watchkeeping module",
+   "LASWA trains ferry operators on watchkeeping to boost waterway safety"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T05:57:54+00:00",
+  "last_seen": "2026-12-17T11:59:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeTNRUU5pWDlkbTkzdkFtcUpqWGdJWTUwWWV3QTFuRkxBbko1amRnckszT0wwdGxHUzFyY3JZT1VsanhJWlJzXzdmSTlFaXVVS0hpckNfWXRDN2Q1Vk5pY3NFV3NNeW5rZWJQQTN2RzZBMndqZHVOQlQxd2Fvc051dVJSUzMyZ1ZIUGc?oc=5",
-   "published": "2026-12-17T00:08:41+00:00",
-   "title": "LASWA advances ferry safety training with watchkeeping module"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3NId24wRV85WVlKSnFzNm9fcU5kel9uVHVxYkZYUUJFYVgzclc2V1Fla1ZnQjkyZjNkdFY0Z29VakVTUDZsbk9zUDljV3dhMWhmVG5HVVBXWVpQbzM4WlBvZ1U0U2hTUk1uN25pWTJ2ZE0ybUFBTU1Zd0I3RnZReVJ5c3ZTMWQzSFkydXdsd3JyWUUyQnluOFMxYUJFMGlsNVRkeTVPTnFiUdIBrwFBVV95cUxOOWlmVXRkUy1BTXBMRHBtV0dNRTYtWDlpSHUxdzVJaHg1TlhfazFIbmZ2UUYyLVRuMHFNeElNVl9VQjlzdU9wdGZaZ2Z4SEowSk94aW83UkhIOEZLMzE3NVR5WTZsbXFXX3VqM05hTGpXTzZPdGxzSnh4VFVmVjA2bWZIelU4aTE2WmJOUXViaDJQc1lrYUswLUJRNTNhaEFEeGM3SUF4cy1WTTdZYkJJ?oc=5",
+   "published": "2026-12-17T11:40:06+00:00",
+   "title": "LASWA trains ferry operators on watchkeeping to boost waterway safety"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeTNRUU5pWDlkbTkzdkFtcUpqWGdJWTUwWWV3QTFuRkxBbko1amRnckszT0wwdGxHUzFyY3JZT1VsanhJWlJzXzdmSTlFaXVVS0hpckNfWXRDN2Q1Vk5pY3NFV3NNeW5rZWJQQTN2RzZBMndqZHVOQlQxd2Fvc051dVJSUzMyZ1ZIUGc?oc=5",
   "names": [],
@@ -21129,12 +21205,18 @@
     "published": "2026-12-17T00:08:41+00:00",
     "source": "Punch Newspapers",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T11:40:06+00:00",
+    "source": "Vanguard News",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "Eye Witness News",
-   "Punch Newspapers"
+   "Punch Newspapers",
+   "Vanguard News"
   ],
   "title": "LASWA advances ferry safety training with watchkeeping module",
   "topic": "LASWA ferry safety watch training",
@@ -28477,32 +28559,34 @@
   "eff": 22,
   "first_seen": "2026-12-16T12:11:09+00:00",
   "headlines": [
-   "Oceania Celebrates Coin Ceremony for Oceania Sonata"
+   "Oceania Celebrates Coin Ceremony for Oceania Sonata",
+   "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T12:11:09+00:00",
+  "last_seen": "2026-12-17T11:59:00+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceania-celebrates-coin-ceremony-for-oceania-sonata/",
-   "published": "2026-12-16T12:00:36+00:00",
-   "title": "Oceania Celebrates Coin Ceremony for Oceania Sonata"
+   "link": "https://www.cruisemapper.com/news/17064-oceania-sonata-marks-construction-milestone",
+   "published": "2026-12-17T11:59:00+00:00",
+   "title": "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceania-celebrates-coin-ceremony-for-oceania-sonata/",
   "names": [],
   "one_line": "Oceania Cruises celebrated the traditional coin ceremony for the new Oceania Sonata at Fincantieri's shipyard.",
   "recent": [
    {
-    "published": "2026-12-16T12:00:36+00:00",
-    "source": "Cruise Industry News",
+    "published": "2026-12-17T11:59:00+00:00",
+    "source": "CruiseMapper cruise news",
     "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "CruiseMapper cruise news"
   ],
   "title": "Oceania Celebrates Coin Ceremony for Oceania Sonata",
   "topic": "Oceania Sonata coin ceremony",
-  "us": false
+  "us": true
  },
  "oceania-world-voyages-schedule": {
   "alerted": null,
@@ -31476,42 +31560,6 @@
   "topic": "Port of Long Beach cargo record",
   "us": true
  },
- "port-of-mombasa-container-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T11:20:59+00:00",
-  "brk_score": 45,
-  "eff": -18,
-  "first_seen": "2026-12-10T11:20:59+00:00",
-  "headlines": [
-   "Truck driver killed in container accident at Port of Mombasa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T11:20:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRk9NaUxNT2JxY0F6MXhrRUZoeE50b3hyWkFYcEhqT1FFOE5OQWJoOHRLbkNfYUhDeW9fRnlvbkVzVmlaVFd3TVZHWFJDVUtORkZxMlBiSU9jRWFKMURydmttalV1eXZPVl80aF9tNlFOVWpvWXN4WUR5RFRmM0RzOHlnZ29ISkMtQmx4YkVjd1RTQTU4V1FMX2dudy0wRnNORTBCMjVyNXg?oc=5",
-   "published": "2026-12-10T11:14:23+00:00",
-   "title": "Truck driver killed in container accident at Port of Mombasa"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRk9NaUxNT2JxY0F6MXhrRUZoeE50b3hyWkFYcEhqT1FFOE5OQWJoOHRLbkNfYUhDeW9fRnlvbkVzVmlaVFd3TVZHWFJDVUtORkZxMlBiSU9jRWFKMURydmttalV1eXZPVl80aF9tNlFOVWpvWXN4WUR5RFRmM0RzOHlnZ29ISkMtQmx4YkVjd1RTQTU4V1FMX2dudy0wRnNORTBCMjVyNXg?oc=5",
-  "names": [],
-  "one_line": "A truck driver was killed in a container accident at the Port of Mombasa.",
-  "recent": [
-   {
-    "published": "2026-12-10T11:14:23+00:00",
-    "source": "WorldCargo News",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "WorldCargo News"
-  ],
-  "title": "Truck driver killed in container accident at Port of Mombasa",
-  "topic": "Port of Mombasa container accident",
-  "us": false
- },
  "port-tampa-bay-boat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -34338,6 +34386,39 @@
   ],
   "title": "Seafarer killed in mooring line accident in Indonesia",
   "topic": "Seafarer killed in mooring accident",
+  "us": false
+ },
+ "seaquip-2027-conference-agenda": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "Seaquip 2027 sets out conference agenda ahead of March event"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://marineindustrynews.co.uk/seaquip-2027-conference-topics-and-partners/",
+   "published": "2026-12-17T10:00:19+00:00",
+   "title": "Seaquip 2027 sets out conference agenda ahead of March event"
+  },
+  "link": "https://marineindustrynews.co.uk/seaquip-2027-conference-topics-and-partners/",
+  "names": [],
+  "one_line": "Organisers announce the conference agenda and partnerships for Seaquip 2027 in Milan.",
+  "recent": [
+   {
+    "published": "2026-12-17T10:00:19+00:00",
+    "source": "Marine Industry News",
+    "trade": true
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Marine Industry News"
+  ],
+  "title": "Seaquip 2027 sets out conference agenda ahead of March event",
+  "topic": "Seaquip 2027 conference agenda",
   "us": false
  },
  "search-scallop-diver-vinalhaven": {
@@ -38291,14 +38372,15 @@
   "first_seen": "2026-12-17T02:15:04+00:00",
   "headlines": [
    "Myth busting - with one of the world’s leading Titanic historians",
-   "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history"
+   "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history",
+   "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T11:04:19+00:00",
+  "last_seen": "2026-12-17T11:59:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUGVzUnh1WnJ0SVhaTl9yUGZ4eGc5VnZDSFowTU1CeWdyeEVUQ3BfLUhJenBVSUhiNnFvY0g4RndMbUhlOUZJTVVtMEFETmdaRFplcjZRbjEyNER6T3FvcEZ1bEhwc201WkpZLWJLaVpPTVVvaGJFR2UxcjVPRUl3VENaU3hud2c0RWFqaGM5U0JUSFBhSnpxczg0eU9mSjhPYk9fWERJYkN0ZHNBaUd5X2NiOGh0aXZ1NndHUTctQlNtRXhKbmFfLW1wdThBVWdp?oc=5",
-   "published": "2026-12-17T07:26:12+00:00",
-   "title": "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDJlcFdDMGhCQkNXZXQyVF93YlplQ1ZjM29LcWR0TVJFQkYxdlQ3bUxpYU4zbnl6cW90NVlPa21Jb1BXZEVBV3Y2enBtVFdjY1hBTGtVT25LTVhKa2l3NjZOR2ZKcGluYV9YdG1taUhkY0V3WG1lMm1jQXJNVTUtQndDemY4ZVZJUEc3NlpxdGUwS2YwN3VVYzF3?oc=5",
+   "published": "2026-12-17T10:47:29+00:00",
+   "title": "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUGVzUnh1WnJ0SVhaTl9yUGZ4eGc5VnZDSFowTU1CeWdyeEVUQ3BfLUhJenBVSUhiNnFvY0g4RndMbUhlOUZJTVVtMEFETmdaRFplcjZRbjEyNER6T3FvcEZ1bEhwc201WkpZLWJLaVpPTVVvaGJFR2UxcjVPRUl3VENaU3hud2c0RWFqaGM5U0JUSFBhSnpxczg0eU9mSjhPYk9fWERJYkN0ZHNBaUd5X2NiOGh0aXZ1NndHUTctQlNtRXhKbmFfLW1wdThBVWdp?oc=5",
   "names": [],
@@ -38313,12 +38395,18 @@
     "published": "2026-12-17T07:26:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T10:47:29+00:00",
+    "source": "Yahoo",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
    "Stuff",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Yahoo"
   ],
   "title": "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history",
   "topic": "Titanic historian myth busting",
@@ -39022,6 +39110,39 @@
   "title": "Today’s Hot Shots: Dec. 13, 2026",
   "topic": "Daily photo feature",
   "us": true
+ },
+ "toowoomba-police-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:59:00+00:00",
+  "headlines": [
+   "What We Know About the Police Shooting in Toowoomba, Queensland"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:59:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzhlLVdILXgyYVFvZW41VF9BNFAyOUkxdm42X245WndneXV1TDI2UEVSOUl4ZmVrbFFDNWE0dUMzMWtmeG5MM18zRjVDQVIxMHc0SDVmblctRHFrZUpzSnhZQ3hkeWwtOHhNN2c4RlpLVmNVWmZDZEVIOHRaTkFjam1YX0U0VGl0cm4teTNpa2NWOHZqVHg4TnFsa1BRMjdrZ1E?oc=5",
+   "published": "2026-12-17T10:03:39+00:00",
+   "title": "What We Know About the Police Shooting in Toowoomba, Queensland"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzhlLVdILXgyYVFvZW41VF9BNFAyOUkxdm42X245WndneXV1TDI2UEVSOUl4ZmVrbFFDNWE0dUMzMWtmeG5MM18zRjVDQVIxMHc0SDVmblctRHFrZUpzSnhZQ3hkeWwtOHhNN2c4RlpLVmNVWmZDZEVIOHRaTkFjam1YX0U0VGl0cm4teTNpa2NWOHZqVHg4TnFsa1BRMjdrZ1E?oc=5",
+  "names": [],
+  "one_line": "Details emerge regarding a police shooting incident in Toowoomba, Queensland.",
+  "recent": [
+   {
+    "published": "2026-12-17T10:03:39+00:00",
+    "source": "Around Prague",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Around Prague"
+  ],
+  "title": "What We Know About the Police Shooting in Toowoomba, Queensland",
+  "topic": "Police shooting in Toowoomba",
+  "us": false
  },
  "topsham-collision-identification": {
   "alerted": null,
