@@ -1,5 +1,5 @@
 {
- "ai_calls": 211,
+ "ai_calls": 212,
  "alerts": [],
  "blocked": [
   {
@@ -361,6 +361,16 @@
    "conf": 90,
    "reason": "Tanker attack off Djibouti with missing crew",
    "title": "Djibouti Tanker Attack Leaves Seven People Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Has the Oil Industry Found a Way Around the Hormuz Crisis?"
+  },
+  {
+   "conf": 100,
+   "reason": "A Chinese-flagged ship was hit by a projectile in the Gulf of Aden, directly connecting it to regional Houthi attacks and ongoing armed conflict in the Middle East.",
+   "title": "Two Indians among four missing after projectile hit Chinese-flagged ship in Gulf of Aden: Sonowal"
   }
  ],
  "items": [
@@ -1420,6 +1430,34 @@
    "story": "senegalese-survivor-migrant-crossing",
    "title": "Senegalese survivor recounts cursed migrant crossing",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Seven missing after Saudi-linked tanker sinks off Djibouti",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "new-bedford-vessel-fire-flooding-woods-hole",
+   "title": "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "twin-span-bridge-water-rescue-slidell",
+   "title": "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "carmel-man-in-water-search",
+   "title": "Coast Guard, partners search for man in water off Carmel",
+   "us": true
   }
  ],
  "learned": [

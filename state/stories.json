@@ -4880,40 +4880,6 @@
   "topic": "Canada orca protection buffer",
   "us": false
  },
- "canada-orca-distance-limit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "Distance limit between boats and endangered orcas is now permanent"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh0NmR3cDk4VHVXeWRxd1ByT2FqTTdVOWlsYU1hcThVZXViS2VRTXVEMmFUd3NCYUJRb01zZmZEUWtob2RqLXl2bGt5ZGp0bm5iSl9KTEtwMmg4T2dZQ2xwU2lRbUt2MXBaM25BU2NqOUhjdWxRcVBCZ0lldUQ2MDItZmdxZ0pzcWwxaF9xdGh3YVFzT3RjNQ?oc=5",
-   "published": "2026-12-10T08:56:13+00:00",
-   "title": "Distance limit between boats and endangered orcas is now permanent"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh0NmR3cDk4VHVXeWRxd1ByT2FqTTdVOWlsYU1hcThVZXViS2VRTXVEMmFUd3NCYUJRb01zZmZEUWtob2RqLXl2bGt5ZGp0bm5iSl9KTEtwMmg4T2dZQ2xwU2lRbUt2MXBaM25BU2NqOUhjdWxRcVBCZ0lldUQ2MDItZmdxZ0pzcWwxaF9xdGh3YVFzT3RjNQ?oc=5",
-  "names": [],
-  "one_line": "Canada makes the distance limit between boats and endangered orcas permanent.",
-  "recent": [
-   {
-    "published": "2026-12-10T08:56:13+00:00",
-    "source": "Canada's National Observer",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Canada's National Observer"
-  ],
-  "title": "Distance limit between boats and endangered orcas is now permanent",
-  "topic": "Orca distance limit rules",
-  "us": false
- },
  "cancun-bus-semi-crash": {
   "alerted": null,
   "big_sent": false,
@@ -5639,6 +5605,41 @@
   ],
   "title": "Father Charged in Carmel Death of 4-Month-Old Son",
   "topic": "Father charged in infant death",
+  "us": true
+ },
+ "carmel-man-in-water-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T09:21:43+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-17T09:21:43+00:00",
+  "headlines": [
+   "Coast Guard, partners search for man in water off Carmel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T09:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjVteHFxbDk2QUE4RHZmX3BGSmFmZV96OVhIUE5PZC0zVnYtY1I1U2l1V2dKV2ZVaENtNjZDS0pJYTNmYmhJRkdtaFM4SUNNRTI5anV6aVFESzN3U2VXbnlFVEFVc0NkcnhuYkZGSHV2ZDA3bkIzVjVoN0hvMkhhWTBxMnRFVjhLNVNIZV80WmdxZThlcHhzQnJ3WXNYcldaMTlmMnhPZnVIYTJfRUZuSFAtZw?oc=5",
+   "published": "2026-12-17T09:17:10+00:00",
+   "title": "Coast Guard, partners search for man in water off Carmel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjVteHFxbDk2QUE4RHZmX3BGSmFmZV96OVhIUE5PZC0zVnYtY1I1U2l1V2dKV2ZVaENtNjZDS0pJYTNmYmhJRkdtaFM4SUNNRTI5anV6aVFESzN3U2VXbnlFVEFVc0NkcnhuYkZGSHV2ZDA3bkIzVjVoN0hvMkhhWTBxMnRFVjhLNVNIZV80WmdxZThlcHhzQnJ3WXNYcldaMTlmMnhPZnVIYTJfRUZuSFAtZw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard and local partners are searching for a man in the water off Carmel.",
+  "recent": [
+   {
+    "published": "2026-12-17T09:17:10+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard, partners search for man in water off Carmel",
+  "topic": "Man in water search off Carmel",
   "us": true
  },
  "carmel-police-scam-warning": {
@@ -6996,40 +6997,6 @@
   ],
   "title": "Chinese builder secures order for two PSVs with options for two more",
   "topic": "Chinese builder secures PSV order",
-  "us": false
- },
- "chinese-haiyan-wig-craft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "New unmanned WIG craft introduced in China"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/ferry/flightwin-haiyan-wig-craft-zhuhai",
-   "published": "2026-12-10T08:53:37+00:00",
-   "title": "New unmanned WIG craft introduced in China"
-  },
-  "link": "https://www.bairdmaritime.com/passenger/ferry/flightwin-haiyan-wig-craft-zhuhai",
-  "names": [],
-  "one_line": "China introduces the four-tonne Haiyan unmanned WIG craft for island resupply and emergency response.",
-  "recent": [
-   {
-    "published": "2026-12-10T08:53:37+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "New unmanned WIG craft introduced in China",
-  "topic": "New unmanned WIG craft",
   "us": false
  },
  "chinese-rocket-recovery-vessel": {
@@ -22170,42 +22137,6 @@
   "topic": "M4 motorway collision",
   "us": false
  },
- "maasvlakte-hydrogen-pipeline-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T09:15:02+00:00",
-  "brk_score": 30,
-  "eff": -34,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "Police investigate possible arson after Maasvlakte hydrogen pipeline fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2pvV0tFOGZyb0R3d3A4ZXplWVE1WEF6TWJhblY0UE5GZ2pDMDZOSThCLVN3VW9fUEtXWXo3Ynp4RjRVRmZSNFdzYWNJWERIOGdKODhvTGk1UDN5U0N5ZEVpYzZwdUkxcmtLOFBFZFJSdl9CMm9laXg1TkgtM29PU3ZkSVY1UjVlbDhlZ21ZVl9VZjNLWng5TXRJSFFBVnhBZU5WV1JvSXdORWJCMzZZSjhPRlhrSXFhd0E?oc=5",
-   "published": "2026-12-10T09:13:52+00:00",
-   "title": "Police investigate possible arson after Maasvlakte hydrogen pipeline fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2pvV0tFOGZyb0R3d3A4ZXplWVE1WEF6TWJhblY0UE5GZ2pDMDZOSThCLVN3VW9fUEtXWXo3Ynp4RjRVRmZSNFdzYWNJWERIOGdKODhvTGk1UDN5U0N5ZEVpYzZwdUkxcmtLOFBFZFJSdl9CMm9laXg1TkgtM29PU3ZkSVY1UjVlbDhlZ21ZVl9VZjNLWng5TXRJSFFBVnhBZU5WV1JvSXdORWJCMzZZSjhPRlhrSXFhd0E?oc=5",
-  "names": [],
-  "one_line": "Police investigate possible arson following a hydrogen pipeline fire at Maasvlakte.",
-  "recent": [
-   {
-    "published": "2026-12-10T09:13:52+00:00",
-    "source": "WorldCargo News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "WorldCargo News"
-  ],
-  "title": "Police investigate possible arson after Maasvlakte hydrogen pipeline fire",
-  "topic": "Maasvlakte hydrogen pipeline fire",
-  "us": false
- },
  "mableton-car-house-crash": {
   "alerted": null,
   "big_sent": false,
@@ -26545,6 +26476,41 @@
   "topic": "Nevada tunnel fire",
   "us": true
  },
+ "new-bedford-vessel-fire-flooding-woods-hole": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T09:21:43+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-17T09:21:43+00:00",
+  "headlines": [
+   "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T09:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0xpOTdkRGlfVFRUcEc0T01MR0dPYXJmVlVnZjhOUjVTQUMzSk1zT3JzcU5tUFRrb050bWdldUJlMnlZTnU4emFFbGs5OVh6dmFlLVVpaElub3pScnZsQjhlQjdtdnNTZ1JZbE5KSE1DNmZlY0ZNQU5QOW1VVGhvVy1oblBoNldVOEMtSC1lN2Y1SURJc1NURVZkTmw1R2tyQjlwcDNtRjBhR0pVb2ZmWmNfTEVLREJ1ZmtSTWRjSFB1RjlabC15Yw?oc=5",
+   "published": "2026-12-16T22:12:11+00:00",
+   "title": "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0xpOTdkRGlfVFRUcEc0T01MR0dPYXJmVlVnZjhOUjVTQUMzSk1zT3JzcU5tUFRrb050bWdldUJlMnlZTnU4emFFbGs5OVh6dmFlLVVpaElub3pScnZsQjhlQjdtdnNTZ1JZbE5KSE1DNmZlY0ZNQU5QOW1VVGhvVy1oblBoNldVOEMtSC1lN2Y1SURJc1NURVZkTmw1R2tyQjlwcDNtRjBhR0pVb2ZmWmNfTEVLREJ1ZmtSTWRjSFB1RjlabC15Yw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard mobilized after a New Bedford vessel reported a fire and flooding near Woods Hole.",
+  "recent": [
+   {
+    "published": "2026-12-16T22:12:11+00:00",
+    "source": "New Bedford Guide",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "New Bedford Guide"
+  ],
+  "title": "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole",
+  "topic": "Vessel fire and flooding Woods Hole",
+  "us": true
+ },
  "new-lenox-woman-dominican-hospital-cruise-injury": {
   "alerted": null,
   "big_sent": false,
@@ -29966,40 +29932,6 @@
   "topic": "Panerai Submersible watch review",
   "us": false
  },
- "panerai-submersible-watch-test": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "Panerai puts the Submersible PAM01595 to the test beneath the frozen lakes of Canada"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wZlpLeE1mZDE0Y1lpLWVBSjd1azB4eEF3VmNSWTFJd0NnTERRMmZrT0doeTZpZ1F1Y2lsMjNreWZ4ODVpemdCWWZxU1Jpdw?oc=5",
-   "published": "2026-12-10T08:13:25+00:00",
-   "title": "Panerai puts the Submersible PAM01595 to the test beneath the frozen lakes of Canada"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wZlpLeE1mZDE0Y1lpLWVBSjd1azB4eEF3VmNSWTFJd0NnTERRMmZrT0doeTZpZ1F1Y2lsMjNreWZ4ODVpemdCWWZxU1Jpdw?oc=5",
-  "names": [],
-  "one_line": "Panerai tests the Submersible PAM01595 beneath the frozen lakes of Canada.",
-  "recent": [
-   {
-    "published": "2026-12-10T08:13:25+00:00",
-    "source": "senatus.net",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "senatus.net"
-  ],
-  "title": "Panerai puts the Submersible PAM01595 to the test beneath the frozen lakes of Canada",
-  "topic": "Panerai watch tested in Canada",
-  "us": false
- },
  "paradip-port-mv-ocean-winner-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -32181,40 +32113,6 @@
   "topic": "P&O Cruises onboard wedding",
   "us": false
  },
- "radiologist-bleach-iv-warrant": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "Radiologist Mixes Bleach Into Patient IVs, Weeps and Apologizes After Warrant Hearing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZ0haeVpwbWU3TmhlQ0JuM19uRFBvN1ZoVUNwa3hxWC1Hejc1RXM3VG0yeVVvNkhZMjIzRE9RY3BMSzNBSlQ0UFFSaVlSQnhMZlNqUlJjd2c4SFVfcVJ3bW84QVhZZ9IBZkFVX3lxTE1XZ0haeVpwbWU3TmhlQ0JuM19uRFBvN1ZoVUNwa3hxWC1Hejc1RXM3VG0yeVVvNkhZMjIzRE9RY3BMSzNBSlQ0UFFSaVlSQnhMZlNqUlJjd2c4SFVfcVJ3bW84QVhZZw?oc=5",
-   "published": "2026-12-10T07:37:00+00:00",
-   "title": "Radiologist Mixes Bleach Into Patient IVs, Weeps and Apologizes After Warrant Hearing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZ0haeVpwbWU3TmhlQ0JuM19uRFBvN1ZoVUNwa3hxWC1Hejc1RXM3VG0yeVVvNkhZMjIzRE9RY3BMSzNBSlQ0UFFSaVlSQnhMZlNqUlJjd2c4SFVfcVJ3bW84QVhZZ9IBZkFVX3lxTE1XZ0haeVpwbWU3TmhlQ0JuM19uRFBvN1ZoVUNwa3hxWC1Hejc1RXM3VG0yeVVvNkhZMjIzRE9RY3BMSzNBSlQ0UFFSaVlSQnhMZlNqUlJjd2c4SFVfcVJ3bW84QVhZZw?oc=5",
-  "names": [],
-  "one_line": "A radiologist mixes bleach into patient IVs and apologizes during a warrant hearing.",
-  "recent": [
-   {
-    "published": "2026-12-10T07:37:00+00:00",
-    "source": "SBS 뉴스",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SBS 뉴스"
-  ],
-  "title": "Radiologist Mixes Bleach Into Patient IVs, Weeps and Apologizes After Warrant Hearing",
-  "topic": "Radiologist bleach IV case",
-  "us": false
- },
  "rancho-cordova-depot-fire": {
   "alerted": null,
   "big_sent": false,
@@ -33833,7 +33731,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T08:13:48+00:00",
+  "brk_at": "2026-12-17T09:21:43+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -33843,14 +33741,15 @@
    "Dominica-flagged tanker Lilac reported sunk off Djibouti; 19 rescued",
    "Saudi-Linked Tanker Sinks Off Djibouti, Four Crew Members Missing",
    "Chinese Ship Sinks Off Djibouti, 2 Indians Among 4 Crew Members Missing",
-   "Lilac tanker sinks, 4 crew missing"
+   "Lilac tanker sinks, 4 crew missing",
+   "Seven missing after Saudi-linked tanker sinks off Djibouti"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T08:13:48+00:00",
+  "last_seen": "2026-12-17T09:21:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aYl9xU0lhM0xBTDNkR2VPRXVPNXRiX3cxNnZERWxHb2JpSVhYUzZHTnZQcUpfczh2OFJqNkl2emk5V3ZQaGdtaXRoLXpyWW5kRjlfampMQ2NSLU5OWXkwODVsbGlUQ2xuZ2h5cXhR?oc=5",
-   "published": "2026-12-17T08:10:00+00:00",
-   "title": "Lilac tanker sinks, 4 crew missing"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDB1VEhSejc5SkFDR0VTR2pfb1Z5MmI3X1hONjhISjJZNEtUeXBSZmd0TjJORHNnNGh0Ujd2cW9YOTZ0blRmMWZ2Z0IxbWE3MVZuY2EtU1RiYTJ6eDByTFhnaURJemxIZlIxbjZxdUhIdmgwcjZYaGdVVmFoRXpmYmhDdzhXLXItZTk3RUtpeTZSVHRKTFdSWXE3Nm9WcGxEeEFvNE13?oc=5",
+   "published": "2026-12-17T09:13:49+00:00",
+   "title": "Seven missing after Saudi-linked tanker sinks off Djibouti"
   },
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
   "names": [
@@ -33858,16 +33757,6 @@
   ],
   "one_line": "A Saudi-linked tanker sank off Djibouti, leaving seven missing and 19 rescued.",
   "recent": [
-   {
-    "published": "2026-12-16T21:14:40+00:00",
-    "source": "houseofsaud.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T20:55:32+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
    {
     "published": "2026-12-17T04:34:07+00:00",
     "source": "Times Now",
@@ -33877,6 +33766,11 @@
     "published": "2026-12-17T08:10:00+00:00",
     "source": "Oil & Gas Middle East",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T09:13:49+00:00",
+    "source": "Garowe Online",
+    "trade": false
    }
   ],
   "score": 65,
@@ -33885,7 +33779,8 @@
    "Antigua News",
    "Data Portuaria",
    "Times Now",
-   "Oil & Gas Middle East"
+   "Oil & Gas Middle East",
+   "Garowe Online"
   ],
   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
   "topic": "Tanker sinks off Djibouti",
@@ -36978,40 +36873,6 @@
   "topic": "Atlanta fire station damage",
   "us": true
  },
- "students-surprise-local-news": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-10T09:15:02+00:00",
-  "headlines": [
-   "Students get a big surprise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T09:15:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWl0X0drU3dja0hzaGFOSFhyOFNnUW5CcTJyaE1odUJsLTVHYVZTLWxGZ01KcTNvSGYzZlBmMklYWHpYY2dBS05ZbzNVUnpYTDc2Ml9WbkV2bzAzcl9nZXpXd09tY0NPSHdZVTM4OWppMm1GcDRKd2p2YjM0b0VOeUZJQWdpVDJrYnJmTHpfR0FQamc?oc=5",
-   "published": "2026-12-10T00:52:34+00:00",
-   "title": "Students get a big surprise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWl0X0drU3dja0hzaGFOSFhyOFNnUW5CcTJyaE1odUJsLTVHYVZTLWxGZ01KcTNvSGYzZlBmMklYWHpYY2dBS05ZbzNVUnpYTDc2Ml9WbkV2bzAzcl9nZXpXd09tY0NPSHdZVTM4OWppMm1GcDRKd2p2YjM0b0VOeUZJQWdpVDJrYnJmTHpfR0FQamc?oc=5",
-  "names": [],
-  "one_line": "A local news story about students receiving a surprise.",
-  "recent": [
-   {
-    "published": "2026-12-10T00:52:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Students get a big surprise",
-  "topic": "Student surprise news",
-  "us": true
- },
  "submarine-man-audio-feature": {
   "alerted": null,
   "big_sent": false,
@@ -39784,6 +39645,33 @@
   ],
   "title": "Coast Guard rescues man from water near Twin Spans Bridge",
   "topic": "Coast Guard bridge rescue",
+  "us": true
+ },
+ "twin-span-bridge-water-rescue-slidell": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T09:21:43+00:00",
+  "headlines": [
+   "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T09:21:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQazk4aWVwSVczc1NUUjNJSjhBTWNxRlNMUlV4RFFkcEJrdElVcGZ3d0k0LXptdzNnSGhDQm03aE5RcGhfZ1BueHdSREs1ckM5ZGFNenZNZTR2SGJGVV81d2IzclNYdEt2SnhkZ2ZWdXB4RC03bmFCSU1MSjQtRDd6TnZsZG41TEhWS2JlbGRtQUtoN2YxUVZqM1d3UGNTaTgzd21XWnV3?oc=5",
+   "published": "2026-12-16T14:45:01+00:00",
+   "title": "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQazk4aWVwSVczc1NUUjNJSjhBTWNxRlNMUlV4RFFkcEJrdElVcGZ3d0k0LXptdzNnSGhDQm03aE5RcGhfZ1BueHdSREs1ckM5ZGFNenZNZTR2SGJGVV81d2IzclNYdEt2SnhkZ2ZWdXB4RC03bmFCSU1MSjQtRDd6TnZsZG41TEhWS2JlbGRtQUtoN2YxUVZqM1d3UGNTaTgzd21XWnV3?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard pulled a man from the water after a jump near the Twin Span Bridge close to Slidell.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell",
+  "topic": "Twin Span Bridge water rescue",
   "us": true
  },
  "uae-coast-oil-spill-2026": {
