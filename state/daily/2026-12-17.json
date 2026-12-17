@@ -1,5 +1,5 @@
 {
- "ai_calls": 103,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -717,6 +717,13 @@
    "score": 20,
    "story": "i-64-rockslide-tractor-trailer",
    "title": "State of emergency declared to support recovery efforts following I-64 Rockslide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "morgantown-house-fire",
+   "title": "Firefighters battle Morgantown house fire, no injuries reported",
    "us": true
   }
  ],
