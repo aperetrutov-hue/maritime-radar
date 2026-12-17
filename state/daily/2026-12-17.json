@@ -1,5 +1,5 @@
 {
- "ai_calls": 165,
+ "ai_calls": 166,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,26 @@
    "conf": 75,
    "reason": "Ship sinking off Djibouti in the Gulf of Aden shipping lanes affected by regional conflict.",
    "title": "Two Indian seafarers missing after ship sinks off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Declares Strait of Hormuz Closed as ‘Unauthorised’ Vessel Hit"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Zelenskyy Arrives in Brussels After G20 as Trump Doubts Kyiv Wants a Deal"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker fleet swoop and joint ventures linked to shadow fleet operations and sanctions evasion tied to conflict.",
+   "title": "Precious linked to tanker fleet swoop after setting up joint ventures"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sunk following a projectile strike off Djibouti, indicating an armed conflict or militant attack.",
+   "title": "Tanker sinks with multiple casualties after projectile strike off Djibouti"
   }
  ],
  "items": [
@@ -1183,6 +1203,27 @@
    "score": 20,
    "story": "christmas-tree-ship-anniversary",
    "title": "Legacy of ‘Christmas Tree Ship’ lives on more than a century after it sank",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "itama-80-yacht-feature",
+   "title": "Itama 80 Yacht Is the Biggest Day Boat in the Family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "baltic-128-catamaran-yacht",
+   "title": "Baltic 128 Catamaran Yacht to Sail Into the History Books",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "jam-cruise-schedule-announcement",
+   "title": "Jam Cruise schedule is up; you’d best get in ship-shape NOW!",
    "us": true
   }
  ],
