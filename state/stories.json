@@ -4634,34 +4634,6 @@
   "topic": "Broadmeadows motorcycle collision",
   "us": false
  },
- "broadway-actress-melaka-river-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -45,
-  "first_seen": "2026-12-10T18:28:17+00:00",
-  "headlines": [
-   "Broadway actress jumps into Melaka River to rescue drowning puppy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T18:28:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUJoeTBMc1RJbnExeEJrZkMtWDlKWkMyd0w1eFlTM0hYWEM5ZmJYRWRUUW95V2pqTUNFMi0wa2dOZGVpOWlOcld5WGV1dnM3YkprNmdFR1o2dk1rTEJKOHpVcGRSSnZXNzQ5NWhha0tJSXhoWFJzT2RMbGxCZTRibEtFQXVMZ1JWaTJsOVJfS1J3bVFCWHBIV0V5Wml0TVlTMG5vR1dEVVFtUQ?oc=5",
-   "published": "2026-12-10T02:34:47+00:00",
-   "title": "Broadway actress jumps into Melaka River to rescue drowning puppy"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUJoeTBMc1RJbnExeEJrZkMtWDlKWkMyd0w1eFlTM0hYWEM5ZmJYRWRUUW95V2pqTUNFMi0wa2dOZGVpOWlOcld5WGV1dnM3YkprNmdFR1o2dk1rTEJKOHpVcGRSSnZXNzQ5NWhha0tJSXhoWFJzT2RMbGxCZTRibEtFQXVMZ1JWaTJsOVJfS1J3bVFCWHBIV0V5Wml0TVlTMG5vR1dEVVFtUQ?oc=5",
-  "names": [],
-  "one_line": "A Broadway actress jumps into the Melaka River to rescue a drowning puppy.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Newswav"
-  ],
-  "title": "Broadway actress jumps into Melaka River to rescue drowning puppy",
-  "topic": "Melaka River puppy rescue",
-  "us": false
- },
  "brooke-shields-husband-chris-henchy-dwi": {
   "alerted": null,
   "big_sent": false,
@@ -5716,6 +5688,41 @@
   "started": null,
   "title": "Crew rescued by rope from storm-hit ship off Istanbul",
   "topic": "Cargo ship aground off Istanbul",
+  "us": true
+ },
+ "cargo-ship-aground-sacramento-river": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T18:43:43+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUJESjNCUHpPSlRjdlhWamNtZFRqX0FnQkpWbi1iVkNYejRpcE91b0FGMWZKSURxYUlrS2ZXVS1NY1FBWlhhaTdzVDF3SU1mc0E3T0NycHgzd2FTdUVGRW1PdFVZelEwQzU2YkZVMEJ2YVo4SHEydGdOZ215N0hVNjFDS2U?oc=5",
+   "published": "2026-12-17T18:37:18+00:00",
+   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUJESjNCUHpPSlRjdlhWamNtZFRqX0FnQkpWbi1iVkNYejRpcE91b0FGMWZKSURxYUlrS2ZXVS1NY1FBWlhhaTdzVDF3SU1mc0E3T0NycHgzd2FTdUVGRW1PdFVZelEwQzU2YkZVMEJ2YVo4SHEydGdOZ215N0hVNjFDS2U?oc=5",
+  "names": [],
+  "one_line": "A cargo ship ran aground on the Sacramento River near the Rio Vista Bridge and stalled for hours.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:37:18+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
+  "topic": "Cargo ship aground Sacramento River",
   "us": true
  },
  "cargo-ship-aground-turkish-black-sea": {
@@ -12194,40 +12201,6 @@
   "topic": "Cruise passenger overboard East Coast",
   "us": true
  },
- "east-hampton-leviathan-end": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-10T18:28:17+00:00",
-  "headlines": [
-   "Another Leviathan Meets Its End"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T18:28:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0p3UWFOLVVZM09OaDRFNE1JNUppb2FxcWw4MmstaEJYZ2pwOWFxUWFYaXY4dV9OV2lhMmlKTlRZaVpjTE1feHRhQTROTDlrTUtzZHFxUW41V2M5RzBuLTNuT2NwWmk2UmZTVmpLQ0hvRzVZU0NHYWJnX2hPTm1ncG5UVHVLcVgz?oc=5",
-   "published": "2026-12-10T17:32:53+00:00",
-   "title": "Another Leviathan Meets Its End"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0p3UWFOLVVZM09OaDRFNE1JNUppb2FxcWw4MmstaEJYZ2pwOWFxUWFYaXY4dV9OV2lhMmlKTlRZaVpjTE1feHRhQTROTDlrTUtzZHFxUW41V2M5RzBuLTNuT2NwWmk2UmZTVmpLQ0hvRzVZU0NHYWJnX2hPTm1ncG5UVHVLcVgz?oc=5",
-  "names": [],
-  "one_line": "An East Hampton local story reports on another large structure or vessel meeting its end.",
-  "recent": [
-   {
-    "published": "2026-12-10T17:32:53+00:00",
-    "source": "The East Hampton Star",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "The East Hampton Star"
-  ],
-  "title": "Another Leviathan Meets Its End",
-  "topic": "Leviathan structure end",
-  "us": true
- },
  "east-la-taco-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -14037,14 +14010,15 @@
   "headlines": [
    "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
    "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
-   "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting"
+   "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
+   "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
   ],
   "hot": "florida-mom-missing-before-cruise",
-  "last_seen": "2026-12-17T18:23:56+00:00",
+  "last_seen": "2026-12-17T18:43:43+00:00",
   "latest": {
    "link": "https://nypost.com/2026/12/17/us-news/chilling-final-text-florida-mom-sent-son-before-vanishing-before-family-cruise/",
    "published": "2026-12-17T18:23:20+00:00",
-   "title": "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
+   "title": "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
   },
   "link": "https://nypost.com/2026/12/17/us-news/florida-mom-vanishes-before-family-cruise-cops-reveal-last-sighting/",
   "names": [],
@@ -14062,6 +14036,11 @@
    },
    {
     "published": "2026-12-17T16:11:22+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   },
+   {
+    "published": "2026-12-17T18:23:20+00:00",
     "source": "NY Post tag cruises",
     "trade": true
    }
@@ -17298,6 +17277,39 @@
   "topic": "Historic pedicab tour",
   "us": true
  },
+ "historic-sailing-ship-financial-troubles": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "Historic Sailing Ship Faces Uncertain Future Due to Financial Challenges"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/iconic-historic-ship-faces-uncertain-future-due-to-financial-challenges",
+   "published": "2026-12-17T18:23:00+00:00",
+   "title": "Historic Sailing Ship Faces Uncertain Future Due to Financial Challenges"
+  },
+  "link": "https://maritime-executive.com/article/iconic-historic-ship-faces-uncertain-future-due-to-financial-challenges",
+  "names": [],
+  "one_line": "A historic three-masted sailing ship honoring John Cabot faces an uncertain future due to financial challenges.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:23:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Historic Sailing Ship Faces Uncertain Future Due to Financial Challenges",
+  "topic": "Historic sailing ship financial crisis",
+  "us": false
+ },
  "historic-shipwreck-lock-decoded": {
   "alerted": null,
   "big_sent": false,
@@ -18190,6 +18202,41 @@
   ],
   "title": "Lanes closed after crash in DeKalb Co. on I-20 West",
   "topic": "I-20 traffic crash",
+  "us": true
+ },
+ "i-280-traffic-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T18:43:43+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "Thursday morning crash shuts down I-280 southbound | WTOL 11"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2paSHpWLVRqa0ZhZTcxUGxXRjZybENFTHRiYy1hQm5pUjJNZ1A4ZGJkT3RxOTdKUUV1Tkp3QjRQYmVRZW13ZW5pQmxqQ0hVQXVKQy1VNHBLWDhWNE1HWkwxWERxU0UwbVlkYkVuS1JxVWVNa0Q5eWoyWGJGczJpRXJISFh5T09GZEFobmM1VE83MTdSbURWUnEyTnZ3YnJLdVVPSjR3YmtodThYeHZRRVZfWQ?oc=5",
+   "published": "2026-12-17T10:35:04+00:00",
+   "title": "Thursday morning crash shuts down I-280 southbound | WTOL 11"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2paSHpWLVRqa0ZhZTcxUGxXRjZybENFTHRiYy1hQm5pUjJNZ1A4ZGJkT3RxOTdKUUV1Tkp3QjRQYmVRZW13ZW5pQmxqQ0hVQXVKQy1VNHBLWDhWNE1HWkwxWERxU0UwbVlkYkVuS1JxVWVNa0Q5eWoyWGJGczJpRXJISFh5T09GZEFobmM1VE83MTdSbURWUnEyTnZ3YnJLdVVPSjR3YmtodThYeHZRRVZfWQ?oc=5",
+  "names": [],
+  "one_line": "A highway crash shut down southbound I-280.",
+  "recent": [
+   {
+    "published": "2026-12-17T10:35:04+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Thursday morning crash shuts down I-280 southbound | WTOL 11",
+  "topic": "Highway traffic crash",
   "us": true
  },
  "i-40-trucker-crash": {
@@ -21797,6 +21844,39 @@
   ],
   "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan",
   "topic": "Lake Michigan fishing boat missing anniversary",
+  "us": true
+ },
+ "lake-superior-wreck-discovery-19th-century": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "Schooner of a Captain Who Survived 10 Shipwrecks Found in Lake Superior"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/schooner-of-a-captain-who-survived-10-shipwrecks-found-in-lake-superior",
+   "published": "2026-12-17T18:34:00+00:00",
+   "title": "Schooner of a Captain Who Survived 10 Shipwrecks Found in Lake Superior"
+  },
+  "link": "https://maritime-executive.com/article/schooner-of-a-captain-who-survived-10-shipwrecks-found-in-lake-superior",
+  "names": [],
+  "one_line": "A wooden schooner belonging to a 19th-century captain who survived 10 shipwrecks has been discovered in Lake Superior.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:34:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Schooner of a Captain Who Survived 10 Shipwrecks Found in Lake Superior",
+  "topic": "Lake Superior historic schooner found",
   "us": true
  },
  "lake-superior-wreck-tom-boy": {
@@ -29273,40 +29353,6 @@
   "topic": "NYC helicopter crash cause",
   "us": true
  },
- "nyk-line-dual-fuel-car-carrier": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-10T18:28:17+00:00",
-  "headlines": [
-   "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T18:28:17+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/nyk-eustoma-leader-delivery",
-   "published": "2026-12-10T17:34:02+00:00",
-   "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/nyk-eustoma-leader-delivery",
-  "names": [],
-  "one_line": "NYK Line takes delivery of a new 6,901-CEU dual-fuel car carrier built by Shin Kurushima.",
-  "recent": [
-   {
-    "published": "2026-12-10T17:34:02+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "NYK Line takes delivery of 6,901-CEU dual-fuel car carrier",
-  "topic": "Dual-fuel car carrier delivery",
-  "us": false
- },
  "nyk-neptune-robotics-hull-cleaning": {
   "alerted": null,
   "big_sent": false,
@@ -33299,30 +33345,37 @@
   "breaking": false,
   "first_seen": "2026-12-17T15:50:32+00:00",
   "headlines": [
-   "Reach Subsea Vessels Receive First DNV AROS Class Notations"
+   "Reach Subsea Vessels Receive First DNV AROS Class Notations",
+   "DNV Awards First AROS Class Notations to Reach Subsea Vessels"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T15:50:32+00:00",
+  "last_seen": "2026-12-17T18:43:43+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/reach-subsea-vessels-receive-first-dnv-545177",
-   "published": "2026-12-17T15:28:10+00:00",
-   "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations"
+   "link": "https://maritime-executive.com/article/dnv-awards-first-aros-class-notations-to-reach-subsea-vessels",
+   "published": "2026-12-17T15:38:00+00:00",
+   "title": "DNV Awards First AROS Class Notations to Reach Subsea Vessels"
   },
-  "link": "https://www.marinelink.com/news/reach-subsea-vessels-receive-first-dnv-545177",
+  "link": "https://maritime-executive.com/article/dnv-awards-first-aros-class-notations-to-reach-subsea-vessels",
   "names": [],
-  "one_line": "DNV has awarded its first Autonomous and Remotely Operated Ships class notations to two Reach Subsea vessels.",
+  "one_line": "DNV awarded its first Autonomous and Remotely Operated Ships class notations to two Reach Subsea vessels.",
   "recent": [
    {
     "published": "2026-12-17T15:28:10+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-17T15:38:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 18,
+  "score": 20,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "The Maritime Executive"
   ],
-  "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations",
+  "title": "DNV Awards First AROS Class Notations to Reach Subsea Vessels",
   "topic": "Reach Subsea DNV AROS notation",
   "us": false
  },
@@ -36884,6 +36937,33 @@
   ],
   "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes",
   "topic": "Battery-hybrid ferry review",
+  "us": false
+ },
+ "south-africa-rugby-world-cup": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "South Africa hold off New Zealand to win Rugby World Cup"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW5TbjJJYW1ySjRQSzEtSEVJdlQyRjdXTkFoMC1YRnc4M2dSNTU3MVR6a1FVUlJkODJBb05WUkp6THhLRjV4RWp1OGFDam1QSWRMTnVDNnQ3VHJtbGlsc3ZxRWlWSzRaaEdhUEt6YURuTVJuRm4tZXpxdnZ5R2h5eFA3UzN3UHQzeGpkWGtkUEFRR0dOS29QclNHWVZDZkM3ZUVxNm1xNA?oc=5",
+   "published": "2026-12-16T22:43:00+00:00",
+   "title": "South Africa hold off New Zealand to win Rugby World Cup"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW5TbjJJYW1ySjRQSzEtSEVJdlQyRjdXTkFoMC1YRnc4M2dSNTU3MVR6a1FVUlJkODJBb05WUkp6THhLRjV4RWp1OGFDam1QSWRMTnVDNnQ3VHJtbGlsc3ZxRWlWSzRaaEdhUEt6YURuTVJuRm4tZXpxdnZ5R2h5eFA3UzN3UHQzeGpkWGtkUEFRR0dOS29QclNHWVZDZkM3ZUVxNm1xNA?oc=5",
+  "names": [],
+  "one_line": "South Africa defeated New Zealand to win the Rugby World Cup.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Six Nations"
+  ],
+  "title": "South Africa hold off New Zealand to win Rugby World Cup",
+  "topic": "Rugby World Cup win",
   "us": false
  },
  "south-carolina-car-crash-tree": {
@@ -41113,6 +41193,33 @@
   "topic": "Freighter runs aground in Russia",
   "us": false
  },
+ "twin-bridge-water-rescue-henderson": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "Dispatch: Crews called to water rescue near northbound Twin Bridge in Henderson"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjYwZXU4Z0hTMXlnTzdFM0VJNkdLVklHLUlxWU0zdF9RdFJZWk5lQkY3NGNSYjhpLWREcU9ZaElqRGcyN2JJVUZqeVBLUmFaNndENFpjcTlFUHJQTldXSmNLTWljUzI2TEoyQkRzY2wtZmlQT2lEOE5UcUdsLWRKQU85OC1oOUMzeXdRWWRnUEZCMjUzdVQwbGoteEpiMEQ4bWcwdmIzbENHWFJNa1UyOGRZOXUyS054TnlvQ3FSUzlnb2FSaHVSVlJzek5NSzQ?oc=5",
+   "published": "2026-12-16T22:00:00+00:00",
+   "title": "Dispatch: Crews called to water rescue near northbound Twin Bridge in Henderson"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjYwZXU4Z0hTMXlnTzdFM0VJNkdLVklHLUlxWU0zdF9RdFJZWk5lQkY3NGNSYjhpLWREcU9ZaElqRGcyN2JJVUZqeVBLUmFaNndENFpjcTlFUHJQTldXSmNLTWljUzI2TEoyQkRzY2wtZmlQT2lEOE5UcUdsLWRKQU85OC1oOUMzeXdRWWRnUEZCMjUzdVQwbGoteEpiMEQ4bWcwdmIzbENHWFJNa1UyOGRZOXUyS054TnlvQ3FSUzlnb2FSaHVSVlJzek5NSzQ?oc=5",
+  "names": [],
+  "one_line": "Crews responded to a water rescue near the Twin Bridge in Henderson.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Dispatch: Crews called to water rescue near northbound Twin Bridge in Henderson",
+  "topic": "Water rescue near bridge",
+  "us": true
+ },
  "twin-span-bridge-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -41353,6 +41460,39 @@
   ],
   "title": "Convicted fraudster found guilty of murdering friend and storing her body in freezer",
   "topic": "Murder conviction and freezer body",
+  "us": false
+ },
+ "uk-pi-club-scrap-metal-safety": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:43:43+00:00",
+  "headlines": [
+   "UK P&I Club: Key safety checks when carrying scrap metal in bulk"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:43:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0VQM2JMSUdhUTVkQlRRVXRZOFRPamJ4Y2lBLTRPZ3B5NGhCWkN3alBkUnI5YzVyd3VURVBGSkdkUXk3UVBhZ3gtMXdzeGhEVHJ5U2ttUzhXMDc0WVUycHE4dzdfSUQzbXVuNWZvNDQ4eTQ2aENzVnVNSFNxcGJsTG9lUFNHVWhDRnZrM3JBUQ?oc=5",
+   "published": "2026-12-17T17:08:39+00:00",
+   "title": "UK P&I Club: Key safety checks when carrying scrap metal in bulk"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0VQM2JMSUdhUTVkQlRRVXRZOFRPamJ4Y2lBLTRPZ3B5NGhCWkN3alBkUnI5YzVyd3VURVBGSkdkUXk3UVBhZ3gtMXdzeGhEVHJ5U2ttUzhXMDc0WVUycHE4dzdfSUQzbXVuNWZvNDQ4eTQ2aENzVnVNSFNxcGJsTG9lUFNHVWhDRnZrM3JBUQ?oc=5",
+  "names": [],
+  "one_line": "The UK P&I Club published key safety checks for carrying scrap metal in bulk.",
+  "recent": [
+   {
+    "published": "2026-12-17T17:08:39+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "UK P&I Club: Key safety checks when carrying scrap metal in bulk",
+  "topic": "Scrap metal bulk transport safety",
   "us": false
  },
  "ultramar-ferry-cyberattack": {
@@ -43402,47 +43542,6 @@
   ],
   "title": "Weekend road work",
   "topic": "Weekend road work alerts",
-  "us": true
- },
- "weekend-roundup-generic": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-10T15:23:49+00:00",
-  "headlines": [
-   "The Weekend According to Mike December 11th through 13th",
-   "Hometown Holidays brings community together for Christmas festivities"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T18:37:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEVnVERyVnItUDFVRVlfV1RiN09HMU5GNFloV0ZETU9jN29YbVlEbzd0UjNILU1ENURaZ0luNDg1NV8wVENrTFMwUmd4MXlYQ1dvODhnaXhJeHUzOUpqa0VfbmNiWDlKQjNQa3g2UjBjeTRzZFdaalUzZ2hraWxvM21ZcG9aU3RCTW9aSjk5WExqSTVMS3FKN0JXbUgyUQ?oc=5",
-   "published": "2026-12-10T14:16:00+00:00",
-   "title": "The Weekend According to Mike December 11th through 13th"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGg4RUtyejhSX2dDSXpXQVNfRGx3MVVDSEFkZU11TC1aOVN2ZU51YmpuNFc4R3dqaWVoN2tjdUNRdDBjLTZSckpYOFVmd3dQMW1nZFU3RGtNOU5YZ0hpMFE1TFNaczBUVExBT3ZnTl92WURLRW9wTnRiRE9NWmMwVlpIMm5ldEZDYzRMczUyZ0RDMV83cUJOY3lyNUFndHNfOVdDNjF2UGk3OGQwX1ZiTGxFQzU1aWhBZ2c?oc=5",
-  "names": [],
-  "one_line": "Local community gathers for Christmas holiday celebrations.",
-  "recent": [
-   {
-    "published": "2026-12-10T14:16:00+00:00",
-    "source": "Audacy",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T08:00:00+00:00",
-    "source": "Bonners Ferry Herald",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Audacy",
-   "Bonners Ferry Herald"
-  ],
-  "title": "Hometown Holidays brings community together for Christmas festivities",
-  "topic": "Weekend event guide",
   "us": true
  },
  "west-caln-child-abuse-trial": {

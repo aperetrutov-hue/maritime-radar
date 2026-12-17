@@ -1,5 +1,5 @@
 {
- "ai_calls": 475,
+ "ai_calls": 476,
  "alerts": [],
  "blocked": [
   {
@@ -686,6 +686,16 @@
    "conf": 90,
    "reason": "Military procurement of amphibious bridging vehicles for army combat engineering",
    "title": "Netherlands orders amphibious bridging vehicles for army"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to seafarers killed or missing due to international conflicts and war zones.",
+   "title": "Op-Ed: Are We Becoming Accustomed to the Deaths of Civilian Seafarers?"
+  },
+  {
+   "conf": 95,
+   "reason": "Cargo ship hit by a drone and grounded off Turkiye.",
+   "title": "Drone-hit cargo ship runs aground off Türkiye"
   }
  ],
  "items": [
@@ -2879,6 +2889,69 @@
    "story": "florida-mom-missing-before-cruise",
    "title": "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-280-traffic-crash",
+   "title": "Thursday morning crash shuts down I-280 southbound | WTOL 11",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "twin-bridge-water-rescue-henderson",
+   "title": "Dispatch: Crews called to water rescue near northbound Twin Bridge in Henderson",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "south-africa-rugby-world-cup",
+   "title": "South Africa hold off New Zealand to win Rugby World Cup",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "uk-pi-club-scrap-metal-safety",
+   "title": "UK P&I Club: Key safety checks when carrying scrap metal in bulk",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-sailing-ship-financial-troubles",
+   "title": "Historic Sailing Ship Faces Uncertain Future Due to Financial Challenges",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "cargo-ship-aground-sacramento-river",
+   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Schooner of a Captain Who Survived 10 Shipwrecks Found in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "reach-subsea-dnv-aros-notation",
+   "title": "DNV Awards First AROS Class Notations to Reach Subsea Vessels",
+   "us": false
   }
  ],
  "learned": [
