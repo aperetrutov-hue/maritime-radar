@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 100,
    "reason": "EU sanctions against Russia targeting tankers, ports, and services due to the war in Ukraine.",
    "title": "EU Adds Tankers, Ports, and Services to Russian Sanctions"
+  },
+  {
+   "conf": 60,
+   "reason": "Geopolitical tensions and US-Iran relations",
+   "title": "Iran open to US talks but refuses to bow to Washingtons demands, says President Pezeshkian"
   }
  ],
  "items": [
@@ -74,6 +79,69 @@
    "story": "dca-mid-air-crash-safety",
    "title": "Congress overwhelmingly passes aviation safety bill prompted by fatal DC collision",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB: Learjet pilots did not heed warnings about additional turbulent weather before crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "sindia-shipwreck-anniversary",
+   "title": "The wreck of the Sindia remains an Ocean City mystery 125 years later",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "viking-sky-status",
+   "title": "The cruise ship “Viking Sky” is out of danger",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "celebrity-cruises-nirvana-class",
+   "title": "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "delhi-yamuna-river-cruise",
+   "title": "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "port-los-angeles-10-million-teu",
+   "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "cma-cgm-port-los-angeles-expansion",
+   "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cargo-ship-aground-sacramento-river",
+   "title": "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "msc-world-asia-passenger-medevac",
+   "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
+   "us": false
   }
  ],
  "morning_sent": false,

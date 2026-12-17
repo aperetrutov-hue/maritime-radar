@@ -5771,20 +5771,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T19:41:43+00:00",
+  "brk_at": "2026-12-17T23:07:02+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
    "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
-   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge"
+   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge",
+   "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T19:41:43+00:00",
+  "last_seen": "2026-12-17T23:07:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBieHB4QV9ubU9XamEzMXdfZ1k4cU1iWUs5YllwMFEzdDlvdUYxTWdZdkh3NmlFeW8xbkFxQngxbXlKN3VVOTlCNWtkaTM0NGlyNnJLbi1GVF9NZ0sxeTBmU0twY21ld9IBZkFVX3lxTE5qSW1tTlkxeTM5Z0JUbUtUMW5OUEYyWG9ETGFkdEdPMXdSNU02Y2c5dlozbE1kSnZqMXlDWUFtekQ1WVZiQzUwVnBFZUlSYXNvV2hSalQ3N2J3VWtEbEhPX295UGR1dw?oc=5",
-   "published": "2026-12-17T19:13:00+00:00",
-   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JOG0yUDA4U3BjekJtTGNWWEk4MjlfUzktNjFJTUxoejBPZ01mSVhoa01IdDQ4X210YmVMYnhPQ25lNlJ0cS1qMU5qVFNoaXBKOHR4SnhneWcyTTd2Sm1rMWZJdmtzdw?oc=5",
+   "published": "2026-12-17T22:56:34+00:00",
+   "title": "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup"
   },
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBieHB4QV9ubU9XamEzMXdfZ1k4cU1iWUs5YllwMFEzdDlvdUYxTWdZdkh3NmlFeW8xbkFxQngxbXlKN3VVOTlCNWtkaTM0NGlyNnJLbi1GVF9NZ0sxeTBmU0twY21ld9IBZkFVX3lxTE5qSW1tTlkxeTM5Z0JUbUtUMW5OUEYyWG9ETGFkdEdPMXdSNU02Y2c5dlozbE1kSnZqMXlDWUFtekQ1WVZiQzUwVnBFZUlSYXNvV2hSalQ3N2J3VWtEbEhPX295UGR1dw?oc=5",
   "names": [],
@@ -5797,6 +5798,11 @@
    },
    {
     "published": "2026-12-17T19:13:00+00:00",
+    "source": "Sacramento Bee",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T22:56:34+00:00",
     "source": "Sacramento Bee",
     "trade": false
    }
@@ -6597,6 +6603,41 @@
   ],
   "title": "Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean islands",
   "topic": "Celebrity Cruises excursion fatality",
+  "us": true
+ },
+ "celebrity-cruises-nirvana-class": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3cxeXZ1Yk1vV21kcDlqNzBobk13YXhBa0lSaHJBSTR3d19xWGRoYU96ZUQ5TlRUc1k1M3YxN3VZV2d2WllES1N6aW95QVFvUURNVEdBYmFSZG45Z3BMazJTVGZhT3BRMlNRbHJHNEZ6Smpmdzlhc0hEUGZ2ZHpqYl9UNE4wMDVLRDNPNg?oc=5",
+   "published": "2026-12-17T21:29:24+00:00",
+   "title": "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3cxeXZ1Yk1vV21kcDlqNzBobk13YXhBa0lSaHJBSTR3d19xWGRoYU96ZUQ5TlRUc1k1M3YxN3VZV2d2WllES1N6aW95QVFvUURNVEdBYmFSZG45Z3BMazJTVGZhT3BRMlNRbHJHNEZ6Smpmdzlhc0hEUGZ2ZHpqYl9UNE4wMDVLRDNPNg?oc=5",
+  "names": [],
+  "one_line": "Celebrity Cruises reveals plans for a new intimate Nirvana class of ships.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:29:24+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships",
+  "topic": "Celebrity Cruises new Nirvana class",
   "us": true
  },
  "celebrity-cruises-nirvana-series": {
@@ -8068,6 +8109,41 @@
   ],
   "title": "Eight Hospitalized After Multivehicle Crash at Remsen Avenue and Rutland Road in East Flatbush",
   "topic": "Clearwater vehicle crash",
+  "us": true
+ },
+ "cma-cgm-port-los-angeles-expansion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
+   "published": "2026-12-17T21:17:05+00:00",
+   "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles"
+  },
+  "link": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
+  "names": [],
+  "one_line": "CMA CGM unveils a $1 billion plan to expand Pier 300 at the Port of Los Angeles.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:17:05+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+  "topic": "CMA CGM Port of Los Angeles expansion",
   "us": true
  },
  "coal-cargo-ship-sinks-sundarbans": {
@@ -10158,40 +10234,6 @@
   "topic": "Cruise passenger chair barricade",
   "us": true
  },
- "cruise-passenger-conduct-warning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-10T22:59:23+00:00",
-  "headlines": [
-   "Cruise Passenger Seeks Explanation for Formal Conduct Warning"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T22:59:23+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/cruise-passenger-seeks-explanation-for-formal-conduct-warning/227972",
-   "published": "2026-12-10T22:53:14+00:00",
-   "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning"
-  },
-  "link": "https://www.cruisehive.com/cruise-passenger-seeks-explanation-for-formal-conduct-warning/227972",
-  "names": [],
-  "one_line": "A passenger aboard the MSC Seashore seeks an explanation after receiving a formal conduct warning.",
-  "recent": [
-   {
-    "published": "2026-12-10T22:53:14+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Cruise Passenger Seeks Explanation for Formal Conduct Warning",
-  "topic": "MSC Seashore conduct warning",
-  "us": true
- },
  "cruise-passenger-missed-ship-death": {
   "alerted": null,
   "big_sent": false,
@@ -11342,6 +11384,41 @@
   "topic": "Car crashes into store",
   "us": true
  },
+ "delhi-yamuna-river-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0tIVHo2aTRtclZzNDZ4OHhFUkpuWnhBM1FjVFBhOEd0MlFXNE5hcXlmbDNOR2xQQzJKb0t6bm9nUmVTMlRsbHkxcGZ1QlVsa21YSG1maGtROFU4OFhMNWtDdndhbFNhVTIyTDVkS3A2MDZ3dUdUZkxiTU0xZjlxcFlZbEtLOUVzbzNQLXZVa2pDXzVTbmQtUmY4UVdQSXJFeml4ZXpOUFI2YVhlVndGTTFYVkY2cll2?oc=5",
+   "published": "2026-12-17T20:23:56+00:00",
+   "title": "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0tIVHo2aTRtclZzNDZ4OHhFUkpuWnhBM1FjVFBhOEd0MlFXNE5hcXlmbDNOR2xQQzJKb0t6bm9nUmVTMlRsbHkxcGZ1QlVsa21YSG1maGtROFU4OFhMNWtDdndhbFNhVTIyTDVkS3A2MDZ3dUdUZkxiTU0xZjlxcFlZbEtLOUVzbzNQLXZVa2pDXzVTbmQtUmY4UVdQSXJFeml4ZXpOUFI2YVhlVndGTTFYVkY2cll2?oc=5",
+  "names": [],
+  "one_line": "Delhi launches its first-of-its-kind river cruise on the Yamuna.",
+  "recent": [
+   {
+    "published": "2026-12-17T20:23:56+00:00",
+    "source": "Mid-Day",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Mid-Day"
+  ],
+  "title": "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise",
+  "topic": "Delhi Yamuna river cruise launch",
+  "us": false
+ },
  "delta-flight-bathroom-divert": {
   "alerted": null,
   "big_sent": false,
@@ -12384,42 +12461,6 @@
   ],
   "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA",
   "topic": "Pursuit ends in taco truck crash",
-  "us": true
- },
- "east-providence-scooter-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T22:59:23+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-10T22:59:23+00:00",
-  "headlines": [
-   "Battery fire damages East Providence scooter warehouse, prompting environmental response"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T22:59:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGt4UHlGbmlrUlpHLU1jZ1JYbld3dXFJZmh4ZXlMcGJ4ZW1XdkpnbnpZb0t1WjlCMzBKZ3VQZXVYOGJIdm1nMzBpaElfOFU0UmtxUjdld0R1dWt4VzkwNVN1eFloeFVYRzIxTUtHQlVLVjl2eWpMWUF2T3ROVVJrODA0MWRmZ3pLdHRPYTZCNmpON1ZGcmVMNVd3SXhsQjdIcWJtc2xDUzd2V0duazJZdW5SRVJrM1Y2TF9kSXd6X0F5REo1bGQtNWlza25VWGpwellDVjVPdU50WDVsUXFqOURB?oc=5",
-   "published": "2026-12-10T17:23:35+00:00",
-   "title": "Battery fire damages East Providence scooter warehouse, prompting environmental response"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGt4UHlGbmlrUlpHLU1jZ1JYbld3dXFJZmh4ZXlMcGJ4ZW1XdkpnbnpZb0t1WjlCMzBKZ3VQZXVYOGJIdm1nMzBpaElfOFU0UmtxUjdld0R1dWt4VzkwNVN1eFloeFVYRzIxTUtHQlVLVjl2eWpMWUF2T3ROVVJrODA0MWRmZ3pLdHRPYTZCNmpON1ZGcmVMNVd3SXhsQjdIcWJtc2xDUzd2V0duazJZdW5SRVJrM1Y2TF9kSXd6X0F5REo1bGQtNWlza25VWGpwellDVjVPdU50WDVsUXFqOURB?oc=5",
-  "names": [],
-  "one_line": "A battery fire damaged an East Providence scooter warehouse.",
-  "recent": [
-   {
-    "published": "2026-12-10T17:23:35+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Battery fire damages East Providence scooter warehouse, prompting environmental response",
-  "topic": "East Providence scooter warehouse fire",
   "us": true
  },
  "eastern-iowans-favorite-photos-2026": {
@@ -13997,15 +14038,15 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Doomed Learjet plummeted over 50,000 feet per minute before horrifying Florida crash that killed 9: NTSB",
    "Florida Learjet 60 crash: what the NTSB report reveals",
    "NTSB releases preliminary report detailing deadly plane crash that killed 6 en route to Fort Myers",
    "Pilots ignored storm warnings before deadly Florida Learjet crash, report says",
    "Learjet dropped 50,000 feet per minute before Florida crash, NTSB says",
-   "NTSB's preliminary report reveals details on the deadly Learjet crash in Palm Beach"
+   "NTSB's preliminary report reveals details on the deadly Learjet crash in Palm Beach",
+   "NTSB: Learjet pilots did not heed warnings about additional turbulent weather before crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T22:18:13+00:00",
+  "last_seen": "2026-12-17T23:07:02+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcVFVZ1lwanU5Ql9qRUd4RUJtY1BOcUVYTTFlSmpBN0hMczFSRlZZeVlWX2t4WjF3T21xOUlfVEIxSl9Kc0FRM1p3MkJYSnUycTdFRVVtaVJLOHNWZGF3NE9EWE1HQTN5V0FCd09HbjNYWF81LXlLVk5fQXhlZzd4UWNDYlc3VEd2ek1JZDA5QUtFODNvam9yV2dHRzBtTm1URFJ2Ukp3UUlZSVdrTExBY052bVJaYmVmenRkSzhqLU80OWJqbGVKLUsySHN5azZXcVVQVGNUeWs5bU84RzJBVXVOYVdkYTBBbU5lbjJtQWdyZjlZWkd1OHA1TXRDajl1Y0E?oc=5",
    "published": "2026-12-17T19:57:21+00:00",
@@ -14036,11 +14077,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-17T10:44:48+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-17T16:47:39+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -14063,6 +14099,11 @@
    {
     "published": "2026-12-17T17:35:58+00:00",
     "source": "10News.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T11:25:50+00:00",
+    "source": "WPXI",
     "trade": false
    }
   ],
@@ -14096,7 +14137,8 @@
    "KarloBag.eu",
    "WINK News - Southwest Florida",
    "10News.com",
-   "MSN"
+   "MSN",
+   "WPXI"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -14621,40 +14663,6 @@
   ],
   "title": "Driver arrested on suspicion of DUI after crash north of Fort Bragg",
   "topic": "Fort Bragg DUI crash",
-  "us": true
- },
- "fort-lauderdale-scuba-reefs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-10T22:59:23+00:00",
-  "headlines": [
-   "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T22:59:23+00:00",
-  "latest": {
-   "link": "https://nypost.com/2026/12/10/lifestyle/why-fort-lauderdale-is-one-of-floridas-best-scuba-scenes/",
-   "published": "2026-12-10T22:36:19+00:00",
-   "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot"
-  },
-  "link": "https://nypost.com/2026/12/10/lifestyle/why-fort-lauderdale-is-one-of-floridas-best-scuba-scenes/",
-  "names": [],
-  "one_line": "A feature highlights Fort Lauderdale's scuba diving scene and artificial wrecks.",
-  "recent": [
-   {
-    "published": "2026-12-10T22:36:19+00:00",
-    "source": "NY Post tag yachts",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NY Post tag yachts"
-  ],
-  "title": "Reef-a madness: Florida’s sexiest scuba scene is hidden beneath the waves of this yacht spot",
-  "topic": "Fort Lauderdale scuba reefs",
   "us": true
  },
  "fort-wayne-snowstorm-crashes": {
@@ -27047,6 +27055,41 @@
   "topic": "MSC cruise season South America",
   "us": false
  },
+ "msc-world-asia-passenger-medevac": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "MSC World Asia Passenger Dies After Italian Coast Guard Medevac"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjBDZXpzck5wU0swNWlRcTRvTlNKRUVzYkJoVTN4MkEwQTBmSmVscGIwUFU2OWhRV0dfX3BPSU03ZWdVU1pfTWlxZms5RXd0WmhJUW83R1pwblBXWHhUS2cyNnRxbS0wQ0hlS0hBc1dfYXB1anQ2akhTel85VS1JNnNZeVZiRWJiUUVvQ1NTWUhKMnRsUVB0WkZrd2lJZw?oc=5",
+   "published": "2026-12-17T23:01:16+00:00",
+   "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjBDZXpzck5wU0swNWlRcTRvTlNKRUVzYkJoVTN4MkEwQTBmSmVscGIwUFU2OWhRV0dfX3BPSU03ZWdVU1pfTWlxZms5RXd0WmhJUW83R1pwblBXWHhUS2cyNnRxbS0wQ0hlS0hBc1dfYXB1anQ2akhTel85VS1JNnNZeVZiRWJiUUVvQ1NTWUhKMnRsUVB0WkZrd2lJZw?oc=5",
+  "names": [],
+  "one_line": "An MSC World Asia passenger passes away following an Italian Coast Guard medevac.",
+  "recent": [
+   {
+    "published": "2026-12-17T23:01:16+00:00",
+    "source": "Cruise Hive",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
+  "topic": "MSC World Asia passenger medevac death",
+  "us": false
+ },
  "msc-world-europa-dominica": {
   "alerted": null,
   "big_sent": false,
@@ -32748,6 +32791,41 @@
   "topic": "Port Hedland bypass channel",
   "us": false
  },
+ "port-los-angeles-10-million-teu": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
+   "published": "2026-12-17T21:32:50+00:00",
+   "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On"
+  },
+  "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
+  "names": [],
+  "one_line": "The Port of Los Angeles surpasses 10 million TEUs in 11 months amid a record cargo surge.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:32:50+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+  "topic": "Port of Los Angeles cargo record",
+  "us": true
+ },
  "port-miami-10-million-passengers": {
   "alerted": null,
   "big_sent": false,
@@ -36937,6 +37015,39 @@
   "title": "LR confirms power savings from Silverstream® System on cruise ship | LR",
   "topic": "Air lubrication system power savings",
   "us": false
+ },
+ "sindia-shipwreck-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "The wreck of the Sindia remains an Ocean City mystery 125 years later"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRUZ3NFLUtiaHRMWmRnV0FENjBuWFM4THZMaGkzV21GRW5JRjRDSnV3MkxzRVVhRWZhdVh3Z0VnQnNXdTI0TGs0aGhQZGc1UVhRZ0h2Y2FYNVowTTNnRkJQOTdwaXJWaG13TWx2QzBRSVdwWEF1ZlplNHdYSkw3RzRCekd1SlVNS3M1LVU0bmplT21GX1dPUWc2ZUFmZw?oc=5",
+   "published": "2026-12-17T21:40:22+00:00",
+   "title": "The wreck of the Sindia remains an Ocean City mystery 125 years later"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRUZ3NFLUtiaHRMWmRnV0FENjBuWFM4THZMaGkzV21GRW5JRjRDSnV3MkxzRVVhRWZhdVh3Z0VnQnNXdTI0TGs0aGhQZGc1UVhRZ0h2Y2FYNVowTTNnRkJQOTdwaXJWaG13TWx2QzBRSVdwWEF1ZlplNHdYSkw3RzRCekd1SlVNS3M1LVU0bmplT21GX1dPUWc2ZUFmZw?oc=5",
+  "names": [],
+  "one_line": "The historic shipwreck of the Sindia remains an Ocean City mystery 125 years later.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:40:22+00:00",
+    "source": "Shore Local",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Shore Local"
+  ],
+  "title": "The wreck of the Sindia remains an Ocean City mystery 125 years later",
+  "topic": "Sindia shipwreck Ocean City history",
+  "us": true
  },
  "sinton-crossover-stop-signs": {
   "alerted": null,
@@ -42555,40 +42666,6 @@
   "topic": "Fatal highway crash in Spain",
   "us": false
  },
- "valletta-malta-walking-tour": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-10T22:59:23+00:00",
-  "headlines": [
-   "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T22:59:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rMFRFbUhJb3ZRazBObm90WWs0NGVBZTFXVkFteGxaNXdTaWdBbndJRmJmQzAxT2ZmTDh4WGVxSFI3UQ?oc=5",
-   "published": "2026-12-10T13:00:29+00:00",
-   "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rMFRFbUhJb3ZRazBObm90WWs0NGVBZTFXVkFteGxaNXdTaWdBbndJRmJmQzAxT2ZmTDh4WGVxSFI3UQ?oc=5",
-  "names": [],
-  "one_line": "A walking tour video explores Valletta, Malta.",
-  "recent": [
-   {
-    "published": "2026-12-10T13:00:29+00:00",
-    "source": "YouTube",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "YouTube"
-  ],
-  "title": "Valletta, Malta - Elevator Lift, Barrakka Gardens, City Walking Tour, Noon Gun",
-  "topic": "Valletta Malta walking tour",
-  "us": false
- },
  "vanceboro-head-injury-incident": {
   "alerted": null,
   "big_sent": false,
@@ -43059,6 +43136,33 @@
   "title": "NEPTUN WERFT Delivers 75th Viking River Cruise Ship",
   "topic": "Viking river cruise ship delivered",
   "us": true
+ },
+ "viking-sky-status": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T23:07:02+00:00",
+  "headlines": [
+   "The cruise ship “Viking Sky” is out of danger"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:07:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YU0d0WHNhWW95QlZzQVlHSXZBekJqZ0ZkeG1ObThMdU93bFBPcGYzcDVFeUhvdEg1R2h4OFZlZTJRczJXdlp0bDI5U0RYcXBldFlNemNuUXBwM25lVUZVZlhXZEV3dms4QXJ3QTJR?oc=5",
+   "published": "2026-12-17T05:57:11+00:00",
+   "title": "The cruise ship “Viking Sky” is out of danger"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YU0d0WHNhWW95QlZzQVlHSXZBekJqZ0ZkeG1ObThMdU93bFBPcGYzcDVFeUhvdEg1R2h4OFZlZTJRczJXdlp0bDI5U0RYcXBldFlNemNuUXBwM25lVUZVZlhXZEV3dms4QXJ3QTJR?oc=5",
+  "names": [],
+  "one_line": "The cruise ship Viking Sky is confirmed to be out of danger.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "The cruise ship “Viking Sky” is out of danger",
+  "topic": "Viking Sky cruise ship safety",
+  "us": false
  },
  "vilano-inlet-sailboat-rescue": {
   "alerted": null,
