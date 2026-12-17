@@ -1,5 +1,5 @@
 {
- "ai_calls": 151,
+ "ai_calls": 155,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,26 @@
    "conf": 100,
    "reason": "Bulk carrier hit by drones in the Black Sea war zone.",
    "title": "Bulk carrier hit by drones in Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "The Russian Navy has received its first nuclear-powered attack submarine armed with hypersonic missiles"
+  },
+  {
+   "conf": 90,
+   "reason": "Bulk carrier sinks in the Gulf of Aden, a high-threat conflict and Houthi attack zone.",
+   "title": "2 Indians Among 4 Missing After Chinese Bulk Carrier Sinks In Gulf Of Aden"
+  },
+  {
+   "conf": 90,
+   "reason": "Chinese-flagged carrier sinks in the Gulf of Aden conflict zone.",
+   "title": "Chinese-flagged carrier sinks in Gulf of Aden; 2 Indians missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Iran seizing an unmanned US naval vessel is a direct military and geopolitical conflict incident.",
+   "title": "Iran Claims to Seize Unmanned U.S. Vessel, Threatens to Steal Aircraft"
   }
  ],
  "items": [
@@ -1066,6 +1086,34 @@
    "story": "port-of-la-hazardous-substance-response",
    "title": "Hazardous container removed from Maersk ship in Port of Los Angeles",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "vehicle-crashes-semi-truck-hollister",
+   "title": "Vehicle Crashes into Semi-Truck Trailer South of Hollister",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "army-autonomous-cargo-ship-charleston",
+   "title": "Army Launches First Theater Resupply Autonomous Surface Vessel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "army-autonomous-cargo-ship-charleston",
+   "title": "US Army launches autonomous surface vessel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-nuclear-submarines-construction",
+   "title": "India has begun making 2 nuclear attack submarines with conventional weapons",
+   "us": false
   }
  ],
  "learned": [
@@ -1081,7 +1129,7 @@
    "video": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow"
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "santa-helicopter-crash-philippines",
   "florida-learjet-crash-weather-warning",
