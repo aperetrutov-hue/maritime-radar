@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 85,
    "reason": "Middle East attacks affecting crude oil shipping and trading markets.",
    "title": "Middle East Attacks Cause Upward Blip In Crude Trading, But Continued Downward Spiral Seems Certain"
+  },
+  {
+   "conf": 80,
+   "reason": "Pirates boarding off Yemen in a known conflict-adjacent shipping lane",
+   "title": "Bulk Carrier Fortunelit Boarded by Pirates off Yemen; Crew Regains Control"
   }
  ],
  "items": [
@@ -691,6 +696,27 @@
    "score": 25,
    "story": "kaufman-county-plane-crash-report",
    "title": "NTSB releases preliminary report of Kaufman County plane crash that killed 2 flight instructors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ammonia-fueled-pacific-voyage",
+   "title": "Everllence B&W ME-LGIA Builds Sea-Going Experience with Ammonia Propulsion",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Saudi-Linked Tanker Sinks Off Djibouti, Four Crew Members Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "i-64-rockslide-tractor-trailer",
+   "title": "State of emergency declared to support recovery efforts following I-64 Rockslide",
    "us": true
   }
  ],
