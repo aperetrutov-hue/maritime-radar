@@ -1,5 +1,5 @@
 {
- "ai_calls": 498,
+ "ai_calls": 502,
  "alerts": [],
  "blocked": [
   {
@@ -766,6 +766,46 @@
    "conf": 100,
    "reason": "Tanker sunk following an attack in the Gulf of Aden with 7 crew missing, connected to ongoing regional armed conflict.",
    "title": "Tanker sinks after Gulf of Aden attack, 7 crew missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial vessel attacked off East Africa in conflict zone context.",
+   "title": "Saudi-Owned Vessel Sinks After Being Attacked Off East Africa"
+  },
+  {
+   "conf": 80,
+   "reason": "Military security overhaul and nuclear submarine defence policy.",
+   "title": "Japan’s Ruling Parties Back Security Overhaul With 2027 Nuclear Sub Deadline"
+  },
+  {
+   "conf": 75,
+   "reason": "Major military naval defense contract for nuclear submarine reactors.",
+   "title": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy"
+  },
+  {
+   "conf": 70,
+   "reason": "Military submarine acquisition strategy analysis.",
+   "title": "Drones vs depth: why the Philippines’ submarine plan could become a ‘cost-trap’"
+  },
+  {
+   "conf": 70,
+   "reason": "Diplomatic discussions regarding military nuclear submarines and operational control.",
+   "title": "(News Focus) Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: U.S. experts"
+  },
+  {
+   "conf": 60,
+   "reason": "Naval submarine infrastructure project.",
+   "title": "Sub infrastructure project for Halifax moves closer to reality as Ottawa issues advance notice"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval military production of nuclear attack submarines.",
+   "title": "India begins producing 2 nuclear attack submarines with conventional weapons"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial vessel attack and missing crew in active regional conflict zone off Djibouti.",
+   "title": "MEA Condemns Attack On Commercial Vessel Off Djibouti, 2 Indians Feared Missing"
   }
  ],
  "items": [
@@ -3105,6 +3145,90 @@
    "score": 75,
    "story": "mississippi-river-tanker-allision",
    "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "shippax-newsletter-week-51",
+   "title": "Shippax Newsletter– week 51",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB releases preliminary report detailing deadly plane crash that killed 6 en route to Fort Myers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-rescues-fishing-crew-island",
+   "title": "Coast Guard rescues fishing crew near Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historian-myth-busting",
+   "title": "Shipyard to graveyard: Following the Titanic’s history across the Atlantic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uss-dallas-sail-museum",
+   "title": "A 120,000-pound sail cut from the nuclear submarine that starred in 'The Hunt for Red October' is rolling into Oak Ridge, Tennessee, in three pieces on truck trailers, where it will be put back together and lifted into place outside the city's science museum",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "titan-agragrow-tires",
+   "title": "Titan’s AgraGrow Radial Implement Tires Target Tough Field Conditions",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "hd-hyundai-philippine-shipyard",
+   "title": "HD Hyundai completes 1st vessel at Philippine shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "atlantis-submarines-barbados-anniversary",
+   "title": "Atlantis Submarines marks 40 years in Barbados",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-samudra-prachet-pollution-vessel",
+   "title": "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "driver-charged-fatal-june-crash",
+   "title": "Driver charged in fatal June crash on 97 Street",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-cocaine-seizure-300000",
+   "title": "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
    "us": true
   }
  ],
