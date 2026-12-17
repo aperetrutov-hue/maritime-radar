@@ -1,5 +1,5 @@
 {
- "ai_calls": 485,
+ "ai_calls": 492,
  "alerts": [],
  "blocked": [
   {
@@ -721,6 +721,21 @@
    "conf": 95,
    "reason": "Tanker attacked off Djibouti with crew members missing",
    "title": "Tanker Sinks Off Djibouti After Attack Leaves Seven Missing"
+  },
+  {
+   "conf": 75,
+   "reason": "Tanker sinks off Djibouti following a fire with multiple missing crew members, potentially linked to regional maritime conflict/attacks",
+   "title": "Tanker Sinks Off Djibouti After Fire Leaves Seven Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military strikes by Iran on multiple oil tankers in the Middle East amid an active armed conflict",
+   "title": "Iran Strikes Eight Tankers in 24 Hours"
+  },
+  {
+   "conf": 100,
+   "reason": "Temporary holiday ceasefire agreement directly affecting naval and maritime operations in the Black Sea war zone",
+   "title": "Temporary Holiday Ceasefire Between Russia, Ukraine Will Include the Black Sea"
   }
  ],
  "items": [
@@ -3004,6 +3019,13 @@
    "score": 75,
    "story": "cruise-ship-generator-fire-christmas-cancelled",
    "title": "Cruise Ship Evacuated After Fire Breaks Out",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-280-traffic-crash",
+   "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
    "us": true
   }
  ],

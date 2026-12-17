@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 21:02 Vilnius
+# News board — Thu 17 Dec 21:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMk42VE5meEFoSFhOaVFCQ3JQTmNwRFdOOUhkdy0xeHRrZExoT1pvN20wYnBaNGg5Z2JqdUpiZGxqcFpvdHZPeUN5ZHljR0lLcWZvcE1rWnV1UE9QdzZsMjZnU04wOVhDWlpiZW9pQ1VRaFJHdEE3REdqeFJ5WUJOQ21UdXFjNExvTU5NdmhXU01Fc0plUDJ4VUtLOE1JSE9wLWxQMUFNaFRLT3lTX1ZFZ2xzNE5pOUg2ZHJlWjZ6clVBMDlHbThVYm5QZlY2QQ?oc=5)
 - **47** 📹 **Rogue elephant rampage India** — A captive elephant that went rogue killed three people including crushing a journalist's vehicle in Namsai, Arunachal Pradesh before being tranquilised.
   - Angle: Rogue Elephant Goes on Rampage, Killing Three in Arunachal Pradesh · Show: crushed vehicle and rescue · Next: Wildlife authority report
-  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
+  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
 - **46** **Fitzroy Island crocodile attack** — A 23-year-old woman was hospitalized after being mauled by a crocodile while swimming at a popular tourist hotspot off Cairns, Australia.
   - Angle: 23-Year-Old Woman Hospitalized After Crocodile Attack Off Fitzroy Island · Show: hospital/beach photos · Next: Medical update on victim
   - 16 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdE5QQjR2NGJnb3NKX0dyeGE2bTFLTmhNdmF4bENoSXcyenlwYmRhWHBxT0QzMDlqYmJpWWd1SEhsSDRwcENiSlVVa25kTnVDd0JIMkxfSGdCWW1nOHc2dWVKUzBSZWtkV01YUFRmT2JrR19BeE91ZFNiZDF4VVdHcjlBVkhMVG8?oc=5)

@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 21:02 Vilnius
+# News board — Thu 17 Dec 21:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **88** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck shields shooting** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Father and Daughter From Dozens of Bullets · Show: surveillance footage · Next: suspect arrest
-  - 0 outlets · first report 22 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 23 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
 - **83** 🇺🇸 🟢 open field **Jensen Huang affairs scandal** — Nvidia CEO Jensen Huang faces public scrutiny following reports regarding personal conduct.
   - Angle: Nvidia CEO Jensen Huang Personal Scandal and Market Overhang · Show: photos of CEO · Next: corporate response
   - 5 outlets · first report 40 h ago · YT best: CNN 442K in 9.8h · [news](https://youtu.be/d-pA4J3XEoI)
@@ -20,16 +20,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
 - **59** **South Korean major banks AI hack data breach** — All four major South Korean banks suffered data breaches and hacking incidents, prompting security overhauls.
   - Angle: All Four Major South Korean Banks Hit by Massive AI-Aided Hacking Breach · Show: bank app security screens · Next: cybersecurity audit findings
-  - 12 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5)
+  - 12 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5)
 - **53** **South Korean banks AI hack data breach** — All four major South Korean banks were hit by AI-aided cyberattacks, exposing customer information and prompting security overhauls.
   - Angle: All Four Major South Korean Banks Hit by AI-Aided Hacking · Show: bank logo · Next: Security audit report
   - 11 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5)
 - **53** 🇺🇸 **State systems cyberattacks** — The governors of Missouri and Virginia announced emergency actions following cyberattacks targeting state unemployment systems.
   - Angle: Governors of Missouri and Virginia Announce Emergency Actions Over Cyberattacks on State Unemployment Systems · Show: press conference · Next: investigation findings
-  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
+  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
 - **51** 🇺🇸 **Deloitte and TKO data breaches** — Deloitte notifies US staff of a payroll breach exposing Social Security numbers and bank data, alongside a TKO Worldwide data breach.
   - Angle: Deloitte Notifies US Staff of Payroll Breach Exposing SSNs and Bank Data · Show: cybersecurity warning
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPREJDREFKVkRlQjd0MlhiMEF4bjQ5WWctdG1GVEZEQjVPMURrNHhTRll6NjdiRl81OXlWa1VEZXVNS254a3F0OEVNd084N0h1bUZJVWU3dlNGd0VqVTZQMEVMR3BNdi1TeWJZQ1RMVGl2RkQ1M2dId2IyMjM2QnNDSlFpWDFnYWgzNzdOeDVaLUZVSTR1c3lsTWhJNkR5eEsxNTJ3OTBHblZ4Tzhj?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPREJDREFKVkRlQjd0MlhiMEF4bjQ5WWctdG1GVEZEQjVPMURrNHhTRll6NjdiRl81OXlWa1VEZXVNS254a3F0OEVNd084N0h1bUZJVWU3dlNGd0VqVTZQMEVMR3BNdi1TeWJZQ1RMVGl2RkQ1M2dId2IyMjM2QnNDSlFpWDFnYWgzNzdOeDVaLUZVSTR1c3lsTWhJNkR5eEsxNTJ3OTBHblZ4Tzhj?oc=5)
 - **46** **Bank of Baroda net banking outage** — Bank of Baroda net banking and mobile app services experienced a major outage, leaving customers locked out for over 24 hours.
   - Angle: Bank of Baroda Outage Leaves Customers Locked Out for Over 24 Hours · Show: app error screens · Next: Bank service restoration notice
   - 6 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk80dDQ5QnhWRGpYdmdselV4OWxKX0dmd2c5bHNfYmZzQkh2eW9JYzdTbklpTUVJckh2WXJBTjB6aUhTUUhFR0Z1TFFQdEJkcGI5Vl9saHhvNldKWnBiaTN2eGk1WTF0OXo0Qk44bnU1Nzc1MFUwbTdCUk5TSXcwRHVCR2RYLWJyNHJ6SzA1VGJwb20wb2FVeFVpbFlPNmNLU2trQXpQZGFVWHRWLXFDd2Rwb2tkYXVpanNPZDBSZEs5Vk5ZcEJNTmlpaDlVM211OVp0OTQzMmdFNTBieEhIN0NPUGYtR25W0gHuAUFVX3lxTE92d1NWTzU3RFk4dzRSd3g0Wmh0ZlBtcDl5VWJhQ1pEeFlJU0FMMjBLeG8xWXB5eEtBUnBMTGNlYVJEQ2tjaFFldFkyRlJSX3NGS0M2VFFLcFJEcHlRd1hpMS1HWl9IRmJLQXV4a0FwQ19iTG5GbFB4bXZOa2FjSmktcW13ejZIbkd0WUR4TExBZHVESzNyRU1BQlBCazZfYkY2VUVZQmg0endQNGx6R3NpYlFmTThyNWFOZDdYdGFsVUg2ei1JTkI1enJlRFZCaFpuUFYwWl9ERzY3cExOeVRBVlJCVXRxWERoRllZbHc?oc=5)

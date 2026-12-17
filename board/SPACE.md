@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 21:02 Vilnius
+# News board — Thu 17 Dec 21:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,12 +12,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **70** 🇺🇸 🎥 **SpaceX Falcon 9 Vandenberg Space Force launch** — SpaceX successfully launches a classified Space Force data satellite mission from Vandenberg Space Force Base and nails the booster landing.
   - Angle: SpaceX launches classified Space Force mission from Vandenberg and nails landing · Show: rocket launch and booster landing · Next: Next SpaceX launch
   - 9 outlets · first report 42 h ago · YT best: Spaceflight Now 19K in 6.8h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
-- **68** 🇺🇸 🎥 **SpaceX Falcon 9 USSF-491 launch** — SpaceX launched a Falcon 9 rocket on a classified mission for the U.S. Space Force from Vandenberg.
-  - Angle: SpaceX launches classified mission for U.S. Space Force from Vandenberg · Show: rocket night launch · Next: Next Space Force launch
-  - 10 outlets · first report 34 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
+- **68** 🇺🇸 🎥 **SpaceX Falcon 9 USSF-491 classified launch Vandenberg** — SpaceX launched a Falcon 9 rocket carrying classified payloads for the U.S. Space Force from Vandenberg Space Force Base.
+  - Angle: SpaceX Falcon 9 Launches Classified USSF-491 Mission for U.S. Space Force · Show: Falcon 9 rocket launch · Next: Next SpaceX launch window
+  - 10 outlets · first report 35 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
 - **68** 🇺🇸 🎥 **SpaceX classified launch Vandenberg** — SpaceX successfully launched a Falcon 9 rocket carrying classified data satellites for the U.S. Space Force from Vandenberg.
   - Angle: SpaceX Falcon 9 Launches Classified Satellites for U.S. Space Force · Show: night rocket launch video · Next: next space force launch
-  - 9 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
+  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
 - **62** 🇺🇸 📹 **SpaceX Starbase test site fire** — A fire broke out at the SpaceX Starbase test site in Texas with no injuries reported, as preparations continue for an upcoming Starship launch.
   - Angle: Fire Breaks Out at SpaceX Starship Test Site in Texas Ahead of Upcoming Launch · Show: starbase test site · Next: Starship test launch
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)
