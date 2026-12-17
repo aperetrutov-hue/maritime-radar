@@ -1,5 +1,5 @@
 {
- "ai_calls": 204,
+ "ai_calls": 205,
  "alerts": [],
  "blocked": [
   {
@@ -356,6 +356,11 @@
    "conf": 90,
    "reason": "Oil tanker attack and sinking in a conflict-affected zone with missing crew",
    "title": "Oil tanker sinks off Djibouti after attack, seven crew members missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack off Djibouti with missing crew",
+   "title": "Djibouti Tanker Attack Leaves Seven People Missing"
   }
  ],
  "items": [
@@ -1359,6 +1364,41 @@
    "story": "dali-key-bridge",
    "title": "Bidding opens for Key Bridge south land approach contract",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Harrowing call for help from Learjet co-pilot moments before fatal crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aidan-kearney-bail-violation",
+   "title": "Blogger known as 'Turtleboy' sent back to jail",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cannigione-boat-crashes-rocks",
+   "title": "Boat crashes into rocks at Cannigione: one injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "poisoned-breath-report",
+   "title": "The poisoned breath",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "oakville-u-haul-jewelry-store-crash",
+   "title": "Video shows stolen U-Haul crashing into Oakville jewelry store in daylight smash-and-grab",
+   "us": false
   }
  ],
  "learned": [
