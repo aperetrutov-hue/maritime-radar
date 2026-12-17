@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 22:59 Vilnius
+# News board — Thu 17 Dec 23:29 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,16 +14,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 39 h ago · YT best: Times Of India 4K in 4.4h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)
 - **68** 🇺🇸 🎥 **SpaceX Falcon 9 USSF-491 classified launch Vandenberg** — SpaceX launched a Falcon 9 rocket carrying classified payloads for the U.S. Space Force from Vandenberg Space Force Base.
   - Angle: SpaceX Falcon 9 Launches Classified USSF-491 Mission for U.S. Space Force · Show: Falcon 9 rocket launch · Next: Next SpaceX launch window
-  - 10 outlets · first report 36 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
+  - 10 outlets · first report 37 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
 - **68** 🇺🇸 🎥 **SpaceX classified launch Vandenberg** — SpaceX successfully launched a Falcon 9 rocket carrying classified data satellites for the U.S. Space Force from Vandenberg.
   - Angle: SpaceX Falcon 9 Launches Classified Satellites for U.S. Space Force · Show: night rocket launch video · Next: next space force launch
-  - 9 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
+  - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
+- **66** 🇺🇸 📹 **NASA OSIRIS-APEX Earth glint** — NASA's OSIRIS-APEX spacecraft captured Earth's ocean glint from 10 million miles away to assist in finding habitable exoplanets.
+  - Angle: NASA Spacecraft Spots Earth Ocean Glint from Millions of Miles Away · Show: spacecraft Earth imagery · Next: Further data publication
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)
 - **62** 🇺🇸 📹 **SpaceX Starbase test site fire** — A fire broke out at the SpaceX Starbase test site in Texas with no injuries reported, as preparations continue for an upcoming Starship launch.
   - Angle: Fire Breaks Out at SpaceX Starship Test Site in Texas Ahead of Upcoming Launch · Show: starbase test site · Next: Starship test launch
   - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)
-- **60** 🇺🇸 📹 **NASA OSIRIS-APEX earth glint observation** — NASA's OSIRIS-APEX captured Earth's ocean glint from millions of miles away to help search for alien worlds.
-  - Angle: NASA Spacecraft Spots Ocean Glint on Earth to Aid Exoplanet Search · Show: spacecraft imagery · Next: Further data analysis publication
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)
 - **56** 🇺🇸 📹 **Starship test site fire in Texas** — A fire broke out at the SpaceX Starbase test site in Texas with no injuries reported, leaving Ship 45 safe ahead of the planned December launch.
   - Angle: Fire breaks out at SpaceX Starbase test site ahead of upcoming launch · Show: test site fire smoke · Next: Starship flight countdown updates
   - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)

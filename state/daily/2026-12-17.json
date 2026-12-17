@@ -1,5 +1,5 @@
 {
- "ai_calls": 518,
+ "ai_calls": 527,
  "alerts": [],
  "blocked": [
   {
@@ -3356,6 +3356,20 @@
    "score": 0,
    "story": "u-s-90-tanker-crash",
    "title": "Collision between two tanker trucks forces shut down of U.S. 90 West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "Pilots ignored storm warnings before deadly Florida Learjet crash, report says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "west-valley-home-fire",
+   "title": "Grease fire engulfs Valley mansion",
    "us": true
   }
  ],
