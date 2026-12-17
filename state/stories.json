@@ -5732,34 +5732,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T18:43:43+00:00",
-  "brk_score": 50,
+  "brk_at": "2026-12-17T19:41:43+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours"
+   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
+   "Cargo ship runs aground on Sacramento River near Rio Vista Bridge"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T18:43:43+00:00",
+  "last_seen": "2026-12-17T19:41:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUJESjNCUHpPSlRjdlhWamNtZFRqX0FnQkpWbi1iVkNYejRpcE91b0FGMWZKSURxYUlrS2ZXVS1NY1FBWlhhaTdzVDF3SU1mc0E3T0NycHgzd2FTdUVGRW1PdFVZelEwQzU2YkZVMEJ2YVo4SHEydGdOZ215N0hVNjFDS2U?oc=5",
-   "published": "2026-12-17T18:37:18+00:00",
-   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBieHB4QV9ubU9XamEzMXdfZ1k4cU1iWUs5YllwMFEzdDlvdUYxTWdZdkh3NmlFeW8xbkFxQngxbXlKN3VVOTlCNWtkaTM0NGlyNnJLbi1GVF9NZ0sxeTBmU0twY21ld9IBZkFVX3lxTE5qSW1tTlkxeTM5Z0JUbUtUMW5OUEYyWG9ETGFkdEdPMXdSNU02Y2c5dlozbE1kSnZqMXlDWUFtekQ1WVZiQzUwVnBFZUlSYXNvV2hSalQ3N2J3VWtEbEhPX295UGR1dw?oc=5",
+   "published": "2026-12-17T19:13:00+00:00",
+   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge"
   },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUJESjNCUHpPSlRjdlhWamNtZFRqX0FnQkpWbi1iVkNYejRpcE91b0FGMWZKSURxYUlrS2ZXVS1NY1FBWlhhaTdzVDF3SU1mc0E3T0NycHgzd2FTdUVGRW1PdFVZelEwQzU2YkZVMEJ2YVo4SHEydGdOZ215N0hVNjFDS2U?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBieHB4QV9ubU9XamEzMXdfZ1k4cU1iWUs5YllwMFEzdDlvdUYxTWdZdkh3NmlFeW8xbkFxQngxbXlKN3VVOTlCNWtkaTM0NGlyNnJLbi1GVF9NZ0sxeTBmU0twY21ld9IBZkFVX3lxTE5qSW1tTlkxeTM5Z0JUbUtUMW5OUEYyWG9ETGFkdEdPMXdSNU02Y2c5dlozbE1kSnZqMXlDWUFtekQ1WVZiQzUwVnBFZUlSYXNvV2hSalQ3N2J3VWtEbEhPX295UGR1dw?oc=5",
   "names": [],
-  "one_line": "A cargo ship ran aground on the Sacramento River near the Rio Vista Bridge and stalled for hours.",
+  "one_line": "A cargo ship ran aground on the Sacramento River near the Rio Vista Bridge.",
   "recent": [
    {
     "published": "2026-12-17T18:37:18+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T19:13:00+00:00",
+    "source": "Sacramento Bee",
+    "trade": false
    }
   ],
-  "score": 50,
+  "score": 65,
   "sources": [
-   "CBS News"
+   "CBS News",
+   "Sacramento Bee"
   ],
-  "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
+  "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge",
   "topic": "Cargo ship aground Sacramento River",
   "us": true
  },
@@ -8723,6 +8731,39 @@
   ],
   "title": "Coast Guard stops boat smuggling Chinese and Ecuadorian migrants, feds say",
   "topic": "Coast Guard migrant smuggling interdiction",
+  "us": true
+ },
+ "coast-guard-operation-renew": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T19:41:43+00:00",
+  "headlines": [
+   "Coast Guard announces Operation RENEW 2027 to maintain heating oil supply"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T19:41:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYVdvSm83QTdoUklKVkRMeFAySW1iU3dGeWJrNmQwNFNfZ0NjMzVkOWEzMnRBSHlWQ0pCZXFkbUlZendwVllVZWp3cjBhSWVxeFB6N0cwZnNXaTNtUUlrbHpFYk9jV0FhWklzTkVRNUwwN2hyRC1pOUxOQ0NRTU9LMnVtUnFhQV92WUVqdEVnSlFvemdIX3AwemF2NVZPOTNGTWxzdGNmQlJmZXAzSU1teU9jam84cHJBYXhJa0pZQUxtT3B0b0lWU2R4Yw?oc=5",
+   "published": "2026-12-17T19:19:16+00:00",
+   "title": "Coast Guard announces Operation RENEW 2027 to maintain heating oil supply"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYVdvSm83QTdoUklKVkRMeFAySW1iU3dGeWJrNmQwNFNfZ0NjMzVkOWEzMnRBSHlWQ0pCZXFkbUlZendwVllVZWp3cjBhSWVxeFB6N0cwZnNXaTNtUUlrbHpFYk9jV0FhWklzTkVRNUwwN2hyRC1pOUxOQ0NRTU9LMnVtUnFhQV92WUVqdEVnSlFvemdIX3AwemF2NVZPOTNGTWxzdGNmQlJmZXAzSU1teU9jam84cHJBYXhJa0pZQUxtT3B0b0lWU2R4Yw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard announces Operation RENEW 2027 to maintain the heating oil supply.",
+  "recent": [
+   {
+    "published": "2026-12-17T19:19:16+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard announces Operation RENEW 2027 to maintain heating oil supply",
+  "topic": "Coast Guard Operation RENEW",
   "us": true
  },
  "coast-guard-seeks-missing-sailing-trio-nc-florida": {
@@ -13871,19 +13912,19 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB Says Learjet Pilots Did Not Heed Storm Warnings Before Fatal Florida Crash: 27 outlets compared",
-   "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute",
-   "NTSB Releases Preliminary Report in Learjet 60 N722BD Crash in Florida",
    "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
    "A preliminary report by the National Transportation Safety Board (NTSB) says pilots of a Learjet 60 that crashed in Florida, claiming the lives of nine people, flew into severe weather despite repeated warnings from air traffic...",
-   "NTSB: Crashed Learjet was falling 50,000 feet per minute"
+   "NTSB: Crashed Learjet was falling 50,000 feet per minute",
+   "NTSB Reveals New Findings in Fatal Florida Learjet Crash During Bahamas Flight",
+   "Doomed Learjet plummeted over 50,000 feet per minute before horrifying Florida crash that killed 9: NTSB",
+   "Florida Learjet 60 crash: what the NTSB report reveals"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
+  "last_seen": "2026-12-17T19:41:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUEMtQjVzTU1zOC1SX195b3FEZVpxTzVJZndGQWI0d0t5SmVHblVmVlVpY2REXzVfNlBWZFR6N1dsazQweVZQbVlZLU9BVmJTOV9POEtZendjTEhTcFJyOG9mYklCXzJDWXFBZnJyQlNWZEhVSmdGbFB0RmtHdDhVaXR2WGZid2RMMm00dHJUWWN3bTVsYXlHOE5ZT0tLUS1Bbmp5dnp3bzBTSHNmdTlkMg?oc=5",
-   "published": "2026-12-17T16:47:39+00:00",
-   "title": "NTSB: Crashed Learjet was falling 50,000 feet per minute"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnYwb2ZpSi00Y1Byb2lTcGVpZnJjNUxWZnRFWHk0cDBSWjF4M201Z3V5WUtESllCVzB2RTdMTjR1MVRrUzVmY3lCUzJ2Y1VhYWVlYjE4eGF1QlhpYUMyeDFQSTN6SWkwM3dPeUZsR0ZEUjZIbDVtak9kc0p5M19PajBJMHZRSkY2UFdzN2JFQXFDNlI2S1FMcndJV180WmZwMllXbWVMMDJLZUdCOXk4VHJXQ0djQVRq?oc=5",
+   "published": "2026-12-17T19:23:07+00:00",
+   "title": "Florida Learjet 60 crash: what the NTSB report reveals"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
@@ -13900,11 +13941,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-17T07:29:23+00:00",
-    "source": "gadget.qoo10.co.id",
-    "trade": false
-   },
-   {
     "published": "2026-12-17T11:10:00+00:00",
     "source": "WFSB",
     "trade": false
@@ -13917,11 +13953,6 @@
    {
     "published": "2026-12-17T15:10:18+00:00",
     "source": "qz.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T06:31:45+00:00",
-    "source": "MyJoyOnline",
     "trade": false
    },
    {
@@ -13942,6 +13973,16 @@
    {
     "published": "2026-12-17T16:47:39+00:00",
     "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T13:06:15+00:00",
+    "source": "Rus Tourism News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T19:23:07+00:00",
+    "source": "KarloBag.eu",
     "trade": false
    }
   ],
@@ -13969,7 +14010,10 @@
    "MyJoyOnline",
    "Clifford Law Offices",
    "Bloomberg.com",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Rus Tourism News",
+   "New York Post",
+   "KarloBag.eu"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -24459,6 +24503,33 @@
   "title": "\"Prayers For A Speedy Recovery\" Tributes Flow For World Surf Champ Mark 'Occy' Occhiliupo",
   "topic": "Surfing champion health tributes",
   "us": false
+ },
+ "marksheffel-road-project-finished": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T19:41:43+00:00",
+  "headlines": [
+   "Marksheffel Road project finished four years early"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T19:41:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0lzTzVnRkpBTkh0NXNIZFR4WUNFM0piZW4zZkdKZzFSaW4wdHl2ZDRKM2ZzNUhBTElDeGh3TVBwLWRQQy1YY0lkcjdURk1nT1AzbER6N3FrOWV4OWx0YlZKQ0dfdzFEaTlhaEhXUkhBMDlsaVhyMmVHZFVTUV94eUs1bEpIbnhSU0hralZYSklyVlktSmloYzdhV2FYNmZONGpjTXdn?oc=5",
+   "published": "2026-12-17T00:52:28+00:00",
+   "title": "Marksheffel Road project finished four years early"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0lzTzVnRkpBTkh0NXNIZFR4WUNFM0piZW4zZkdKZzFSaW4wdHl2ZDRKM2ZzNUhBTElDeGh3TVBwLWRQQy1YY0lkcjdURk1nT1AzbER6N3FrOWV4OWx0YlZKQ0dfdzFEaTlhaEhXUkhBMDlsaVhyMmVHZFVTUV94eUs1bEpIbnhSU0hralZYSklyVlktSmloYzdhV2FYNmZONGpjTXdn?oc=5",
+  "names": [],
+  "one_line": "Marksheffel Road project finished four years early.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Marksheffel Road project finished four years early",
+  "topic": "Road project finished early",
+  "us": true
  },
  "martins-ferry-basketball-broadcast": {
   "alerted": null,

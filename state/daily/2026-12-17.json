@@ -1,5 +1,5 @@
 {
- "ai_calls": 492,
+ "ai_calls": 494,
  "alerts": [],
  "blocked": [
   {
@@ -736,6 +736,31 @@
    "conf": 100,
    "reason": "Temporary holiday ceasefire agreement directly affecting naval and maritime operations in the Black Sea war zone",
    "title": "Temporary Holiday Ceasefire Between Russia, Ukraine Will Include the Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker sinks off Djibouti in ‘likely’ Houthi attack"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked offshore in a conflict zone, leading to sailor rescue.",
+   "title": "Djibouti Reports on Rescue of Sailors from Tanker Attacked Offshore"
+  },
+  {
+   "conf": 60,
+   "reason": "Involves armed gangs threatening gold-mining districts and cross-border security assistance.",
+   "title": "Guyana wants Brazil and Venezuela to help tackle armed gangs threatening its gold-mining districts"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly connected to war-linked sanctions and Russian crude oil trade restrictions.",
+   "title": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing geopolitical conflict, shadow fleet, and maritime sabotage concerns involving Russia.",
+   "title": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues"
   }
  ],
  "items": [
@@ -3026,6 +3051,48 @@
    "score": 10,
    "story": "i-280-traffic-crash",
    "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "marksheffel-road-project-finished",
+   "title": "Marksheffel Road project finished four years early",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cargo-ship-aground-sacramento-river",
+   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Reveals New Findings in Fatal Florida Learjet Crash During Bahamas Flight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Doomed Learjet plummeted over 50,000 feet per minute before horrifying Florida crash that killed 9: NTSB",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Florida Learjet 60 crash: what the NTSB report reveals",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-operation-renew",
+   "title": "Coast Guard announces Operation RENEW 2027 to maintain heating oil supply",
    "us": true
   }
  ],
