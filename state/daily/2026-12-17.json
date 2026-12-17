@@ -1,5 +1,5 @@
 {
- "ai_calls": 440,
+ "ai_calls": 441,
  "alerts": [],
  "blocked": [
   {
@@ -586,6 +586,16 @@
    "conf": 90,
    "reason": "Tanker struck by a projectile off Djibouti, causing it to sink and leaving crew missing in a conflict-adjacent zone.",
    "title": "Saudi-Linked Tanker Sinks Off Djibouti After Projectile Strike, Leaving Up to Seven Missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and sunk off the coast of Djibouti",
+   "title": "Two Indians missing as tanker sinks after attack off Djibouti coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and sunk near Djibouti",
+   "title": "Four Crew Missing After Tanker Sinks Near Djibouti Following Attack"
   }
  ],
  "items": [
@@ -2491,6 +2501,34 @@
    "score": 30,
    "story": "durban-families-recount-injuries",
    "title": "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-15-crash-oil-spill-las-vegas",
+   "title": "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-mh-60-helicopter-simulators",
+   "title": "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "cowichan-marine-sar-sailboat-rescue",
+   "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore",
    "us": false
   }
  ],

@@ -8500,6 +8500,39 @@
   "topic": "Coast Guard trawler medevac",
   "us": true
  },
+ "coast-guard-mh-60-helicopter-simulators": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T16:47:06+00:00",
+  "headlines": [
+   "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T16:47:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdV9qQWxOUU5Wa0M3WmU2REF3UUdVNjV4WVI0dGF5V1FjVHRSOHp4RnFxelBVVE5YSExFQ2pubG5sR2owd0x1T2xhMGdpdkNadGpvMEVNR3VhdEpNb0lyNnN6RmVoTTVWWkVZaWNCeWNUUmtXQmhmeVpldi1JMklMYkJwUGhfSklndkEwUXVKX3FqdUhHUmpibXpMbG9XbTVEN0dmZURQVUJ2UEVj?oc=5",
+   "published": "2026-12-17T16:33:19+00:00",
+   "title": "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdV9qQWxOUU5Wa0M3WmU2REF3UUdVNjV4WVI0dGF5V1FjVHRSOHp4RnFxelBVVE5YSExFQ2pubG5sR2owd0x1T2xhMGdpdkNadGpvMEVNR3VhdEpNb0lyNnN6RmVoTTVWWkVZaWNCeWNUUmtXQmhmeVpldi1JMklMYkJwUGhfSklndkEwUXVKX3FqdUhHUmpibXpMbG9XbTVEN0dmZURQVUJ2UEVj?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard has awarded a 26 million dollar contract to buy new MH-60 helicopter training simulators.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:33:19+00:00",
+    "source": "Military.com",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Military.com"
+  ],
+  "title": "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews",
+  "topic": "Coast Guard purchases helicopter simulators",
+  "us": true
+ },
  "coast-guard-migrant-smuggling-miami": {
   "alerted": null,
   "big_sent": false,
@@ -9396,6 +9429,41 @@
   "topic": "Student detained for threats",
   "us": true
  },
+ "cowichan-marine-sar-sailboat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T16:47:06+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-17T16:47:06+00:00",
+  "headlines": [
+   "Cowichan marine SAR team rescues sailboat that was drifting towards shore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T16:47:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9MRVRuem5CaVZyZzNiRFhla2dHbFIwT0VnTXdoNVhSX0dtUGRqQ2hQOUhEU0hXMktLVkxaNUVsVm5uS21fTnhvWm8zUU1PWXZoUWhnMlNVLVl0X1ZaUnBBUFM0bWFfWGxLM04tTzFUZTZReFV6MDFaRFhKc29WVXNLQU1uc0lmWnk5SUl1VkpRNUpSLUZuZFBCblJlRWlQVVNvTQ?oc=5",
+   "published": "2026-12-17T16:30:00+00:00",
+   "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9MRVRuem5CaVZyZzNiRFhla2dHbFIwT0VnTXdoNVhSX0dtUGRqQ2hQOUhEU0hXMktLVkxaNUVsVm5uS21fTnhvWm8zUU1PWXZoUWhnMlNVLVl0X1ZaUnBBUFM0bWFfWGxLM04tTzFUZTZReFV6MDFaRFhKc29WVXNLQU1uc0lmWnk5SUl1VkpRNUpSLUZuZFBCblJlRWlQVVNvTQ?oc=5",
+  "names": [],
+  "one_line": "A Cowichan marine search and rescue team successfully rescued a sailboat that was drifting toward the shore.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:30:00+00:00",
+    "source": "CHEK News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CHEK News"
+  ],
+  "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore",
+  "topic": "Marine SAR rescues drifting sailboat",
+  "us": false
+ },
  "coxs-bazar-coast-guard-raid": {
   "alerted": null,
   "big_sent": false,
@@ -10099,7 +10167,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_at": "2026-12-17T16:47:06+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
@@ -10108,22 +10176,23 @@
    "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
    "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
    "Cruise ship fire breaks out in generator room during Japan sailing",
-   "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled"
+   "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
+   "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled"
   ],
   "hot": "cruise-ship-generator-fire-christmas-cancelled",
-  "last_seen": "2026-12-17T09:31:01+00:00",
+  "last_seen": "2026-12-17T16:47:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTnhGQ1NXVllTdmpaa3JxNWs3VnFwclYzQ20zTHFOb0FVTThwb1JlaWszRFY3a25NbUxBLVdNRUIwdUVlVGFUWGNLalJIWGJER2RRRjB5NnNWVjNmdlhZcHhYbG5oeHpBVjlGS1lqVjRNZWs5R0FIbEdsc1hGX1liSHh1Xy1rLXloRnhzV3BzLWNIWGNKbGdMd0pwTERSdENHN0lnQjhuMGdVdFI2cWpnQVNXQzh4QjBacGlWSl9sOURKWk05bG1tVmlUWG9LaDE4ZmpzblVhWVNWUDN2WTVxd3FjTEtCRzdoc2hUMGhPU1RfbzFRNnc?oc=5",
-   "published": "2026-12-16T21:43:16+00:00",
-   "title": "Cruise ship fire breaks out in generator room during Japan sailing"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUJhdVFvZjNCelBsMmZ6bTI3eFBFSU1SVEUwam11Wmo3eXBQR3BzenFHZGhuNWdwTEI3RzM1cEgyZmd5Z1VYTXJ2LXVOT0NJUFh0NS1pZ1cteDZsTWpJUnNRT18zU2dxd3lEVzlRV2t4eWtVYnlmMHlZWUtYNmp0T0c0MkdwMHhfVVFXV2FFMU1OOU9SRVh6VGozR0dMWlRQLXdSeURqV1lTSEhpR05GbzJ1SFBHWTU1Vld2VHpB?oc=5",
+   "published": "2026-12-17T16:29:34+00:00",
+   "title": "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
   "names": [],
   "one_line": "A luxury cruise ship lost power and drifted at sea after an engine room fire.",
   "recent": [
    {
-    "published": "2026-12-16T21:43:16+00:00",
-    "source": "Central Oregon Daily",
+    "published": "2026-12-17T16:29:34+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -10131,7 +10200,8 @@
   "sources": [
    "Cruise Mummy",
    "People.com",
-   "Central Oregon Daily"
+   "Central Oregon Daily",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
   "topic": "Cruise ship generator fire",
@@ -15032,42 +15102,6 @@
   "topic": "Kamsarmax dry bulk carrier delivery",
   "us": false
  },
- "genbu-autonomous-containership": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-10T16:41:22+00:00",
-  "headlines": [
-   "Inside GENBU, Japan's Autonomous Commercial Containership"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T16:41:22+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/inside-genbu-japans-autonomous-commercial-544968",
-   "published": "2026-12-10T15:53:11+00:00",
-   "title": "Inside GENBU, Japan's Autonomous Commercial Containership"
-  },
-  "link": "https://www.marinelink.com/news/inside-genbu-japans-autonomous-commercial-544968",
-  "names": [
-   "Genbu"
-  ],
-  "one_line": "Japan's autonomous 700-TEU containership Genbu has entered commercial service.",
-  "recent": [
-   {
-    "published": "2026-12-10T15:53:11+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Inside GENBU, Japan's Autonomous Commercial Containership",
-  "topic": "Japan autonomous containership Genbu",
-  "us": false
- },
  "general-jackson-showboat-shuts-down": {
   "alerted": null,
   "big_sent": false,
@@ -17733,6 +17767,41 @@
   ],
   "title": "One injured in semi truck collision on I-10 in Desert Center",
   "topic": "Semi truck collision Desert Center",
+  "us": true
+ },
+ "i-15-crash-oil-spill-las-vegas": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T16:47:06+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T16:47:06+00:00",
+  "headlines": [
+   "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T16:47:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakRQS2tSbkxQdUdBUm9pcGF2ZWhvVmtyY3QwOWRkdnhPZ1UzcVctODhlaERyaU5LTkVNZC1IdkpBSWdNaW1aWGxmcTFvSFEyeF9udW92N0EzQ05helU3Qk5xSk9ld2ZSWFJ2bGg4UjF0MldMRzR2dU5jd2hFNDEwd19FSUNRbTlvMzg4MC1pQS11bVBFSlo2bDNYWFFGeHdoU1V6ZnJsckRxalNOZ2xfYzF0Y2NvODNWbkxCbmRUTC1OWnZzTUxlUkZ5Rl8yTWx3U0dRa3RtbmQxb081RDZnSk45dnU1dw?oc=5",
+   "published": "2026-12-17T13:36:36+00:00",
+   "title": "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakRQS2tSbkxQdUdBUm9pcGF2ZWhvVmtyY3QwOWRkdnhPZ1UzcVctODhlaERyaU5LTkVNZC1IdkpBSWdNaW1aWGxmcTFvSFEyeF9udW92N0EzQ05helU3Qk5xSk9ld2ZSWFJ2bGg4UjF0MldMRzR2dU5jd2hFNDEwd19FSUNRbTlvMzg4MC1pQS11bVBFSlo2bDNYWFFGeHdoU1V6ZnJsckRxalNOZ2xfYzF0Y2NvODNWbkxCbmRUTC1OWnZzTUxlUkZ5Rl8yTWx3U0dRa3RtbmQxb081RDZnSk45dnU1dw?oc=5",
+  "names": [],
+  "one_line": "A morning crash and oil spill backed up traffic on Interstate 15 near Allegiant Stadium.",
+  "recent": [
+   {
+    "published": "2026-12-17T13:36:36+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium",
+  "topic": "Highway traffic crash and oil spill",
   "us": true
  },
  "i-15-fatal-crash-investigation": {
