@@ -10283,25 +10283,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T18:14:11+00:00",
+  "brk_at": "2026-12-17T19:12:33+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-16T10:24:43+00:00",
   "headlines": [
-   "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
    "Cruise ship fire breaks out in generator room during Japan sailing",
    "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
    "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled",
    "Engine room fire forces cruise ship to cancel nine sailings",
-   "Fire breaks out on cruise ship"
+   "Fire breaks out on cruise ship",
+   "Cruise Ship Evacuated After Fire Breaks Out"
   ],
   "hot": "cruise-ship-generator-fire-christmas-cancelled",
-  "last_seen": "2026-12-17T18:14:11+00:00",
+  "last_seen": "2026-12-17T19:12:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9leFN3bUxfME9OM0h5LVBTZ1JjcmNhaU5CQS15a0ZSR1NKSzMwVmphVlVTVTMzV2ZMTmN3a0ZxUUxJU3RZQldCc3JTbmZKNjdVRVJvRmJjZ3lSN21STnNqMHdmdnJfY0k3SGVabGdxTDFLUTNreEHSAYoBQVVfeXFMUDIxVjF3bjA1RktEc1drQUZDZ2toTUdTcjlrWURoQVFaV3U2ODZiRUhETzVXWWxzeDBqNEJGS1ZiQkk4Tlo5MWRZbzZ2TlFHZllwaGJpZDM5MXBKVTFUdmU3eFI3Y0N2MUpGQm1hSi1xazlMbS1Dd2NiVXhHeG4yS0pwd1RlOW16eHFR?oc=5",
-   "published": "2026-12-17T17:12:00+00:00",
-   "title": "Fire breaks out on cruise ship"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QbFZyaUd0bWdGX05sNHZNM0hwWjVua3puakEwRUtkRE5JTV9sZ09fUmYtTDRMblZMWVppaFFtZlR1eFhhTmlXSFV4N1VabVNhWDdBRDNDblhZeFVvYlJxVW4wck5Gb280RDcyMlctdTVVRndXYnIyRFdMZ0Rsdw?oc=5",
+   "published": "2026-12-17T18:27:22+00:00",
+   "title": "Cruise Ship Evacuated After Fire Breaks Out"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
   "names": [],
@@ -10321,6 +10321,11 @@
     "published": "2026-12-17T17:12:00+00:00",
     "source": "NJ.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T18:27:22+00:00",
+    "source": "The Daily Beast",
+    "trade": false
    }
   ],
   "score": 85,
@@ -10330,7 +10335,8 @@
    "Central Oregon Daily",
    "NewsBreak: Local News & Alerts",
    "safety4sea",
-   "NJ.com"
+   "NJ.com",
+   "The Daily Beast"
   ],
   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
   "topic": "Cruise ship generator fire",

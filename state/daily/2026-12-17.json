@@ -1,5 +1,5 @@
 {
- "ai_calls": 483,
+ "ai_calls": 485,
  "alerts": [],
  "blocked": [
   {
@@ -706,6 +706,21 @@
    "conf": 90,
    "reason": "Attack on an oil tanker near a conflict/chokepoint area with missing crew",
    "title": "Attack targets Saudi-linked oil tanker off Djibouti, 7 crew members missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and sunk off Djibouti amid regional conflict",
+   "title": "Fire Sinks Saudi Linked Tanker Off Djibouti Coast"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sunk off Djibouti after suspected military or militant attack",
+   "title": "Tanker Sinks Off Djibouti After Suspected Attack"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked off Djibouti with crew members missing",
+   "title": "Tanker Sinks Off Djibouti After Attack Leaves Seven Missing"
   }
  ],
  "items": [
@@ -2983,6 +2998,13 @@
    "story": "titanique-uk-tour",
    "title": "Titaníque announces more dates for first UK tour",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Cruise Ship Evacuated After Fire Breaks Out",
+   "us": true
   }
  ],
  "learned": [
