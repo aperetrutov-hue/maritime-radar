@@ -8220,24 +8220,24 @@
   "alerted": "2026-12-11T17:54:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-16T21:24:43+00:00",
+  "brk_at": "2026-12-17T23:46:29+00:00",
   "brk_score": 75,
   "eff": 88,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "The Civil Guard's Abyssal Operation Concludes with the Largest Drug Trafficking Seizure: 30.2 Tons of Cocaine in 1,279 Bales",
    "U.S. Coast Guard Seizes 19,195 Pounds of Cocaine Worth $144.5 Million in Eastern Pacific",
    "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
    "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
    "Second interdiction by HNLMS Friesland in the Caribbean Region",
-   "Coast Guard interdicts 67 aliens near San Diego"
+   "Coast Guard interdicts 67 aliens near San Diego",
+   "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-16T21:24:43+00:00",
+  "last_seen": "2026-12-17T23:46:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDRhdnhROWZPemt5NG5zTFVUaWNCTTQ2SUdFN1cwQWRmdEt2ZlRESTJ1bmhSOFFXdHdjUVZpcnV1RzU5U1NjcU5hMjYyb092OENiYXdNckxUdF92UFQtQkNtNXU1Nm0wdENBcmVtVE9yeU40VXdDZF9NR0lzWnkyYldtTHdCX0xUZ2RoY1pGZDdBb0JtM0g1dVJwSExOcy1hdzhXb0xwMlQ?oc=5",
-   "published": "2026-12-16T21:05:56+00:00",
-   "title": "Coast Guard interdicts 67 aliens near San Diego"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbk4xQUktOFVlc0Y5aDhWNjRhdEhNQ1I2WmxfVG1razZ0ellnVlF5cU56OXpjNDJza1R2aHR2Qkw5SjRyTW1aR0E5NW5nbE5kemJUbTNIZDV1QUM4MXE2OTJNMXFSb3M4c2d0MFJ3MVdQSHlIMzFmSExvOWl3bHE2VXgtQ1dFVVVXUXhpT2sySEJIdjRNUTEyQk1EaE53UWx0ZFBIb2kwbHFZTVptdzVFX09MNUgyMXl0dnNCVGV2YVY2dEgzWUswN25B?oc=5",
+   "published": "2026-12-17T23:38:22+00:00",
+   "title": "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [
@@ -8246,8 +8246,8 @@
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
   "recent": [
    {
-    "published": "2026-12-16T21:05:56+00:00",
-    "source": "United States Coast Guard News (.mil)",
+    "published": "2026-12-17T23:38:22+00:00",
+    "source": "San Diego Union-Tribune",
     "trade": false
    }
   ],
@@ -8268,7 +8268,8 @@
    "Puente de Mando",
    "Homeland Security Today",
    "NoticiaCla",
-   "SMN News"
+   "SMN News",
+   "San Diego Union-Tribune"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -19609,48 +19610,41 @@
  "indonesia-ferry-capsizes": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:46:29+00:00",
+  "brk_score": 75,
   "eff": 60,
   "first_seen": "2026-12-16T12:40:19+00:00",
   "headlines": [
    "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking",
    "Philippine rescuers pull more victims from charred ferry",
-   "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan"
+   "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan",
+   "One dead, 172 rescued as second ferry in days catches fire in Indonesia"
   ],
   "hot": "indonesia-ferry-capsizes",
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-17T23:46:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWJ3MVZidi1GSXhzanVwUkdva3VsSklCVU8wWlNJbGV5XzFJWkxhMW51M3VUMnc1NzZpOXlaSnVZdE40dGc2UGJTUUpkV1ZoWUZKN1huaWZzQUhOTHdVR2d2Z29QdnU0NExialJzaTRkSEJPbXA4enhzQ05seE9pcmJkVTMzQWkyTGNFaWI2TE03Ql91Z1ZoTHR0cUNZbjF3MEt5ai1aVENHMEN1RkhLUlVMcHJzMUlLamxCbzhXc1RLMWNVZ3ZTaDdDVQ?oc=5",
-   "published": "2026-12-16T13:37:02+00:00",
-   "title": "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OT2l5bE5WX01sclRHcHItTHgwTlRQOFVkanRKZTQydVhoRnJ1TGc5NlR5QlRXcHdsTDV3NXpXczZ3SHNIWHBUOGdONFM3eW5EaW5DREM0WFVEUFl6SG5OMmtoc05HTVRRWTdVSUZudjk?oc=5",
+   "published": "2026-12-17T18:14:00+00:00",
+   "title": "One dead, 172 rescued as second ferry in days catches fire in Indonesia"
   },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KN1BUY1VuMnlYQ3hWZE5hQWkyZy1CTlliQS1Bd3VxdlptTzdxelAzXzhZcG95OVV6ODc0bjVnazliOG5haF9haVBCSWdoSEhJZzhwRjFVOFFWWkJEdFdNOU1kUW1zcXI3WGgwREpicUh4aTdTakE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OT2l5bE5WX01sclRHcHItTHgwTlRQOFVkanRKZTQydVhoRnJ1TGc5NlR5QlRXcHdsTDV3NXpXczZ3SHNIWHBUOGdONFM3eW5EaW5DREM0WFVEUFl6SG5OMmtoc05HTVRRWTdVSUZudjk?oc=5",
   "names": [],
-  "one_line": "Rescuers in the Philippines pulled more victims from a charred ferry.",
+  "one_line": "One person died and 172 were rescued after a passenger ferry caught fire in Indonesia.",
   "recent": [
    {
-    "published": "2026-12-16T12:34:17+00:00",
-    "source": "Philippine News Agency",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T12:05:41+00:00",
+    "published": "2026-12-17T18:14:00+00:00",
     "source": "New Age BD",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T13:37:02+00:00",
-    "source": "BusinessMirror",
     "trade": false
    }
   ],
-  "score": 60,
+  "score": 75,
   "sources": [
    "Philippine News Agency",
    "New Age BD",
    "BusinessMirror"
   ],
-  "title": "Philippine rescuers pull more victims from charred ferry",
+  "title": "One dead, 172 rescued as second ferry in days catches fire in Indonesia",
   "topic": "Sea marshals receive IMO award",
   "us": false
  },

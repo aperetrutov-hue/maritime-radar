@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -155,6 +155,20 @@
    "score": 15,
    "story": "west-valley-home-fire",
    "title": "James Taylor says fire that destroyed Lenox home was likely electrical fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "indonesia-ferry-capsizes",
+   "title": "One dead, 172 rescued as second ferry in days catches fire in Indonesia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights",
    "us": true
   }
  ],
