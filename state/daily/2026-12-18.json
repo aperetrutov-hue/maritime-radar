@@ -1,11 +1,16 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "Involves US naval blockade and interdictions of Iranian merchant vessels.",
    "title": "Iran asks IMO to intervene over US naval blockade of its ports"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and sunk near Djibouti coast in conflict-related waters.",
+   "title": "Tanker Lilac Sinks After Attack Near Djibouti Coast"
   }
  ],
  "items": [
@@ -29,6 +34,34 @@
    "story": "yacht-fire-alassio-sinks",
    "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "toledo-car-crashes-post-office",
+   "title": "Woman taken to hospital after car crashes into Toledo post office",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-280-traffic-crash",
+   "title": "I-280 South traffic slowly clearing after crash closes interstate",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet dropped 50,000 feet per minute before Florida crash, NTSB says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB's preliminary report reveals details on the deadly Learjet crash in Palm Beach",
+   "us": true
   }
  ],
  "morning_sent": false,
