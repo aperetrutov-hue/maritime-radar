@@ -1,17 +1,20 @@
-# News board — Thu 17 Dec 05:42 Vilnius
+# News board — Thu 17 Dec 06:11 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## WEATHER
+- **66** 🇺🇸 📹 **New Jersey power outages from severe wind gusts** — Thousands were left without power as severe wind gusts lashed New Jersey.
+  - Angle: Thousands Without Power as Severe Wind Gusts Lash New Jersey · Show: storm damage and downed lines · Next: Power restoration estimates
+  - 5 outlets · first report 41 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
 - **66** 🇺🇸 📹 **Metro Detroit winter storm snow totals** — A heavy winter storm across Michigan triggers school closures and significant snowfall totals across multiple cities.
   - Angle: Metro Detroit Winter Storm: School Closings and Snow Totals · Show: snow-covered roads · Next: Weather advisory expiration
   - 3 outlets · first report 17 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
 - **60** 🇺🇸 📹 **Northeast Ohio lake effect snow** — Heavy bands of lake effect snow hit Northeast Ohio, impacting road conditions around Cleveland, Akron, and Canton.
   - Angle: TRACKING: Heavy Lake Effect Snow Bands Slam Northeast Ohio · Show: snow-covered roads · Next: Winter storm advisory updates
-  - 2 outlets · first report 15 h ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
+  - 2 outlets · first report 16 h ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
 - **60** 🇺🇸 📹 **Minnesota winter storm snow** — A widespread band of light snow is forecast to hit Minnesota followed by milder air.
   - Angle: Minnesota Weather Authority Alert: Light Snow and Milder Air Incoming · Show: snow storm radar and road footage
-  - 3 outlets · first report 15 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
+  - 3 outlets · first report 16 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
 - **50** 🇺🇸 📹 **Disney Blizzard Beach closure extended** — Disney World extended the closure of its Blizzard Beach water park through Thursday due to ongoing rainy weather and storms in Orlando.
   - Angle: Disney World Extends Blizzard Beach Water Park Closure Through Thursday · Show: water park entrance photos · Next: Park reopening
   - 7 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUlTMzlkaTRnNVpLN21lMkt2NWZoaTFHNWRKZDRDZXZvSUhUVmgxRU1hZ2xqcEtLa1UwcnBob3BqVWdjWlFENnZwSl9iT29zZ2V6aDYxRWlXVFlWNVBqREJEQlZxZk4xY3BUSTVLd3BiMXh5VS04RkdtTHoxSVRwRjd2aXZhVDVJVFRhMHB6TDlFYlJSX1lz?oc=5)
