@@ -1,5 +1,5 @@
 {
- "ai_calls": 372,
+ "ai_calls": 373,
  "alerts": [],
  "blocked": [
   {
@@ -541,6 +541,16 @@
    "conf": 75,
    "reason": "Fire and missing crew on tanker off Djibouti in a conflict-adjacent maritime zone",
    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Seven People still missing after the Dominican Tanker was struck by missiles in red sea near Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on oil tanker off Djibouti linked to regional conflict context",
+   "title": "Oil Tanker Sinks After Attack Off Djibouti, Four Crew Members Remain Missing"
   }
  ],
  "items": [
