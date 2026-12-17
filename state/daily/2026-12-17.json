@@ -1,5 +1,5 @@
 {
- "ai_calls": 344,
+ "ai_calls": 372,
  "alerts": [],
  "blocked": [
   {
@@ -531,6 +531,16 @@
    "conf": 90,
    "reason": "Tanker sunk off Djibouti by an unidentified projectile with missing crew",
    "title": "Unidentified Projectile Sinks Tanker Off Djibouti; Search Continues for Missing Crew: 23 outlets compared"
+  },
+  {
+   "conf": 75,
+   "reason": "Tanker sinking off Djibouti in an area impacted by regional conflict/attacks",
+   "title": "2 Indians missing as oil tanker sinks off Djibouti"
+  },
+  {
+   "conf": 75,
+   "reason": "Fire and missing crew on tanker off Djibouti in a conflict-adjacent maritime zone",
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast"
   }
  ],
  "items": [
@@ -2097,17 +2107,17 @@
   },
   {
    "breaking": false,
-   "score": 20,
-   "story": "ntsb-accident-data-release",
-   "title": "DCA82AA015.aspx",
+   "score": 0,
+   "story": "mobile-measles-vaccination-halifax",
+   "title": "Mobile measles vaccination clinic to make stop in Halifax County",
    "us": true
   },
   {
-   "breaking": true,
-   "score": 65,
-   "story": "saudi-linked-tanker-sinks-djibouti",
-   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "us": false
+   "breaking": false,
+   "score": 25,
+   "story": "ntsb-accident-data-release",
+   "title": "DCA82AA015.aspx",
+   "us": true
   }
  ],
  "learned": [

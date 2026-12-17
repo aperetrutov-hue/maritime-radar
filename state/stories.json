@@ -24952,6 +24952,39 @@
   "topic": "Maritime agency seizes smuggled eggs",
   "us": false
  },
+ "mobile-measles-vaccination-halifax": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T14:14:46+00:00",
+  "headlines": [
+   "Mobile measles vaccination clinic to make stop in Halifax County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T14:14:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NWSU5PbHlTOFZ1d1RTTHhQQXVDZncxRVl6Ulo0djEyazl5Q01TXzRyMmVad1Jwd2lSQ0dmRXFpTXFEYkk0QmZFOWFEWEJyOVNWdzFLT0Q3VGc2VVJObUtXVC1qUC1vUjVGN2UtUW9OSk4yMGJqbmxxZzhsZUVwQXpOTk51Ym12QnpPMVlRSFp0QWFBdGZR?oc=5",
+   "published": "2026-12-17T13:55:00+00:00",
+   "title": "Mobile measles vaccination clinic to make stop in Halifax County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NWSU5PbHlTOFZ1d1RTTHhQQXVDZncxRVl6Ulo0djEyazl5Q01TXzRyMmVad1Jwd2lSQ0dmRXFpTXFEYkk0QmZFOWFEWEJyOVNWdzFLT0Q3VGc2VVJObUtXVC1qUC1vUjVGN2UtUW9OSk4yMGJqbmxxZzhsZUVwQXpOTk51Ym12QnpPMVlRSFp0QWFBdGZR?oc=5",
+  "names": [],
+  "one_line": "A mobile measles vaccination clinic is scheduled to make a stop in Halifax County.",
+  "recent": [
+   {
+    "published": "2026-12-17T13:55:00+00:00",
+    "source": "WDBJ7",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "WDBJ7"
+  ],
+  "title": "Mobile measles vaccination clinic to make stop in Halifax County",
+  "topic": "Mobile measles vaccination clinic",
+  "us": true
+ },
  "moby-drea-asbestos-removal": {
   "alerted": null,
   "big_sent": false,
@@ -27775,7 +27808,7 @@
    "DCA82AA015.aspx"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T14:09:28+00:00",
+  "last_seen": "2026-12-17T14:14:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TakNreFRlVUF3blVhRF8tZGxVYkNZRzlmd2hpRDJKSS0wNWJTX29QbHljWXZXaUZhSEdRaERrV2dYSTJabWdWNFBFOXc1aXlyZDRwQi10alZwUktjandwSUdGdHJVdGVq?oc=5",
    "published": "2026-12-17T10:34:25+00:00",
@@ -27783,7 +27816,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TakNreFRlVUF3blVhRF8tZGxVYkNZRzlmd2hpRDJKSS0wNWJTX29QbHljWXZXaUZhSEdRaERrV2dYSTJabWdWNFBFOXc1aXlyZDRwQi10alZwUktjandwSUdGdHJVdGVq?oc=5",
   "names": [],
-  "one_line": "An NTSB document file has been published online.",
+  "one_line": "The NTSB released a document containing transportation accident data.",
   "recent": [
    {
     "published": "2026-12-17T10:34:25+00:00",
@@ -27791,7 +27824,7 @@
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
    "NTSB (.gov)"
   ],
@@ -30485,7 +30518,7 @@
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.4,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 88293
+    "views": 88389
    }
   ]
  },
@@ -41024,7 +41057,7 @@
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.6,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 104060
+    "views": 104086
    }
   ]
  },
