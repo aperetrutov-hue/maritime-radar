@@ -1,5 +1,5 @@
 {
- "ai_calls": 182,
+ "ai_calls": 194,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,11 @@
    "conf": 90,
    "reason": "Article discusses European fuel prices driven by the ongoing Iran war.",
    "title": "Diesel at €2.14: Europe’s workers are paying for the Iran war"
+  },
+  {
+   "conf": 80,
+   "reason": "Ship sinks in the Gulf of Aden, a high-threat conflict zone associated with Houthi attacks on shipping.",
+   "title": "Two Indians Missing After Chinese-Flagged Ship Sinks In Gulf Of Aden"
   }
  ],
  "items": [
