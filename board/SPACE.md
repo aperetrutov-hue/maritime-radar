@@ -1,8 +1,11 @@
-# News board — Thu 17 Dec 05:13 Vilnius
+# News board — Thu 17 Dec 05:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
+- **88** 🇺🇸 🎥 **Starship Flight 16 countdown to launch** — SpaceX began the countdown for Starship Flight 16 following regulatory approval.
+  - Angle: No longer Pending Regulatory Approval - Starship Flight 16 - Countdown to Launch · Show: rocket countdown stream · Next: Starship Flight 16 launch
+  - 0 outlets · first report 6 h ago · YT best: NASASpaceflight 86K in 6h · [news](https://youtu.be/zGUsj1yECnQ)
 - **72** 🇺🇸 🎥 **SpaceX Starbase test site fire** — Fire breaks out at SpaceX Starbase test site in Texas with no injuries reported.
   - Angle: Fire Breaks Out at SpaceX Starbase Test Site in Texas · Show: test site smoke and fire · Next: Starship launch attempt
   - 6 outlets · first report 21 h ago · YT best: Times Of India 4K in 4.4h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)
