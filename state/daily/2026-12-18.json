@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 90,
    "reason": "Tanker attacked and sunk near Djibouti coast in conflict-related waters.",
    "title": "Tanker Lilac Sinks After Attack Near Djibouti Coast"
+  },
+  {
+   "conf": 100,
+   "reason": "EU sanctions against Russia targeting tankers, ports, and services due to the war in Ukraine.",
+   "title": "EU Adds Tankers, Ports, and Services to Russian Sanctions"
   }
  ],
  "items": [
@@ -62,8 +67,19 @@
    "story": "florida-learjet-crash-report",
    "title": "NTSB's preliminary report reveals details on the deadly Learjet crash in Palm Beach",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Congress overwhelmingly passes aviation safety bill prompted by fatal DC collision",
+   "us": true
   }
  ],
  "morning_sent": false,
+ "world_sent": [
+  "florida-learjet-crash-ntsb-details",
+  "florida-learjet-crash-weather-warning"
+ ],
  "yt_searches": 0
 }

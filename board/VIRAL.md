@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 23:58 Vilnius
+# News board — Fri 18 Dec 00:27 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnh2Q1JXeUVmQUozblpxMV9PdENlX2owS2x5b0NKQzlKT255WFZLLVhTdWhqZGJRdWRpQXhrbGl6dWZkX21BZUcyLTlDUW1PMTlkZGp0YS1qVjd0VExLRWViWGFxNTF4YXJxVVIweE12Vnk0Nm1DMGZ0Rnpubm9LN3RZZVNKZGpiY0ZLS3FfdTByYWpCaVNNWFhsZ3BPMmE5RlowaEdxN1ByTFNU?oc=5)
 - **40** **Amaljith railway death** — Indian actor and influencer Amaljith was found dead on railway tracks at the age of 32.
   - Angle: Actor and Influencer Amaljith Found Dead on Railway Tracks at 32 · Show: photos of actor · Next: Police autopsy report
-  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
+  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
