@@ -1,5 +1,5 @@
 {
- "ai_calls": 195,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,26 @@
    "conf": 80,
    "reason": "Discusses armed merchant ships and explosive boats in the context of modern naval combat and asymmetric warfare.",
    "title": "OPINION | The return of the armed merchant ship – this time with explosive boats"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Seven People still missing after the Lilac Tanker was struck by missiles"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker sunk off Djibouti amid regional conflict and projectile strikes",
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile strike sinks Chinese bulk carrier in a conflict-affected region",
+   "title": "Projectile Strike Sinks Chinese Bulk Carrier Off Djibouti; 2 Indian Seafarers Among 4 Missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone strike on tankers in anchorage",
+   "title": "Drones strike Sinokor tankers in Fujairah anchorage, sparking fire and injuring seafarer"
   }
  ],
  "items": [
@@ -1309,6 +1329,20 @@
    "score": 35,
    "story": "philippine-marine-corps-unmanned-catamarans",
    "title": "VESSEL REVIEW | Philippine Marine Corps acquires unmanned catamarans for reconnaissance and resupply",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-ships-painted-white-reason",
+   "title": "The Unexpected Reason Why Cruise Ships Are Almost Always Painted White",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "dali-key-bridge",
+   "title": "Bidding opens for Key Bridge south land approach contract",
    "us": true
   }
  ],
