@@ -1,5 +1,5 @@
 {
- "ai_calls": 507,
+ "ai_calls": 510,
  "alerts": [],
  "blocked": [
   {
@@ -811,6 +811,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Germany Might Board Uncooperative Russian Shadow Fleet Vessels"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker strikes linked to Iran",
+   "title": "Maritime Sources Link Eight Tanker Strikes to Iran"
   }
  ],
  "items": [
@@ -3255,6 +3260,48 @@
    "score": 5,
    "story": "i-44-vehicle-fire",
    "title": "I-44 reopened after vehicle fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "williamsburg-bridge-water-rescue",
+   "title": "Person pulled from water near Williamsburg Bridge, New York NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ponza-ferry-incident",
+   "title": "Incident of the ferry in Ponza: the solidarity of ANCI Lazio with the Mayor and the island community",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "bonners-ferry-timberlake-basketball",
+   "title": "Bonners Ferry vs Timberlake - Boys Varsity Basketball 02/18/2027 | Live & On Demand",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "lyondellbasell-channelview-plant-fire",
+   "title": "LyondellBasell Channelview fire: Crews continue monitoring hot spots",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "‘Rapid descent’: NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "historic-shipwreck-discovery-jet-search",
+   "title": "150-year-old shipwreck discovered during search for downed Air Force jet",
    "us": true
   }
  ],
