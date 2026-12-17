@@ -6555,6 +6555,41 @@
   "topic": "New restaurant opens in Carmel",
   "us": true
  },
+ "chattogram-bound-cargo-ship-sinks-phuket": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T12:25:28+00:00",
+  "brk_score": 62,
+  "first_seen": "2026-12-17T12:25:28+00:00",
+  "headlines": [
+   "Chattogram-bound cargo ship sinks near Phuket; all 16 Bangladeshis rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:25:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVdXbUY2OUF4T2lodFZ1VE9XU3VNTkQtTXpaM09EdnJuV091cDU1NllubFBYQUVxQS05S04zVWF2Sm9iZW1kNVBxenpYa1pMemluUGxCYlFuRGhWYUdRR0Y4UzRLVW15ZVU0THdYZXFzcmV0blRCTGJ0T0ZmMHFVVU1hT0pRXzFpODM1aGN4RFMtVXZoUkJiVEFCeG5ITjlJWFRVVFBJYTdoN0RKRW5tdExKdw?oc=5",
+   "published": "2026-12-17T08:39:06+00:00",
+   "title": "Chattogram-bound cargo ship sinks near Phuket; all 16 Bangladeshis rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVdXbUY2OUF4T2lodFZ1VE9XU3VNTkQtTXpaM09EdnJuV091cDU1NllubFBYQUVxQS05S04zVWF2Sm9iZW1kNVBxenpYa1pMemluUGxCYlFuRGhWYUdRR0Y4UzRLVW15ZVU0THdYZXFzcmV0blRCTGJ0T0ZmMHFVVU1hT0pRXzFpODM1aGN4RFMtVXZoUkJiVEFCeG5ITjlJWFRVVFBJYTdoN0RKRW5tdExKdw?oc=5",
+  "names": [],
+  "one_line": "A Chattogram-bound cargo ship sank near Phuket, and all 16 Bangladeshi crew members were successfully rescued.",
+  "recent": [
+   {
+    "published": "2026-12-17T08:39:06+00:00",
+    "source": "The Bangladesh Monitor",
+    "trade": false
+   }
+  ],
+  "score": 62,
+  "sources": [
+   "The Bangladesh Monitor"
+  ],
+  "title": "Chattogram-bound cargo ship sinks near Phuket; all 16 Bangladeshis rescued",
+  "topic": "Cargo ship sinks off Phuket",
+  "us": false
+ },
  "cheetah-marine-ceases-trading": {
   "alerted": null,
   "big_sent": false,
@@ -15308,34 +15343,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T11:59:00+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-17T12:25:28+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-17T11:59:00+00:00",
   "headlines": [
-   "Vessel fire near Governors Island reported out, New York NY"
+   "Vessel fire near Governors Island reported out, New York NY",
+   "Boat fire reported south of Governors Island, New York NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T11:59:00+00:00",
+  "last_seen": "2026-12-17T12:25:28+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3N5Mk9IMHVadV9MWnBKcDN3SzNiT1ZIQ09UcDVMOGVJV29WSVB1YjdzX1pkamNwQUV4TVA3R281U3NpUE5wc3FkQ1phcDlvaUhzUU9PUWFaZndHSTFERy1RY3VFWWtJSklZczg3LUQ5V2NTUHBiZFljTkFyaFpkX2tnajVlQktPWVJUc1lhODc1cVYtRU1aRThpQWs4UjZJc25uRmo0MDloMUhZRDVwWENlVXFEcElYanBUWEFn?oc=5",
    "published": "2026-12-17T07:37:31+00:00",
    "title": "Vessel fire near Governors Island reported out, New York NY"
   },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3N5Mk9IMHVadV9MWnBKcDN3SzNiT1ZIQ09UcDVMOGVJV29WSVB1YjdzX1pkamNwQUV4TVA3R281U3NpUE5wc3FkQ1phcDlvaUhzUU9PUWFaZndHSTFERy1RY3VFWWtJSklZczg3LUQ5V2NTUHBiZFljTkFyaFpkX2tnajVlQktPWVJUc1lhODc1cVYtRU1aRThpQWs4UjZJc25uRmo0MDloMUhZRDVwWENlVXFEcElYanBUWEFn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUWYtel9GY2M4RWdqdjZDLWQ2M2VPY2swUFVTSTlHZ0s5a3piamd4eWg3aUZyYWxvcWh1WmtzLVhxRklGX0syUkxyYi02dVgzOFdnLWpYc0w4ZjJudHRwQmFZUmw2aGc1NFVkQzF6SUNqcFNiMEQwSi1SckNTdU1JLWV1ZDQ4blU4NVdwODFWcTJWWDZKUEZVM3BadXZSQkUzUm9RLVhBZUtmVmFhaEg3UFZlV3hlWnRSRTFr?oc=5",
   "names": [],
-  "one_line": "A vessel fire near Governors Island in New York is reported extinguished by emergency responders.",
+  "one_line": "A boat fire was reported just south of Governors Island in New York.",
   "recent": [
    {
     "published": "2026-12-17T07:37:31+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T07:26:50+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 55,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Vessel fire near Governors Island reported out, New York NY",
+  "title": "Boat fire reported south of Governors Island, New York NY",
   "topic": "Vessel fire near Governors Island",
   "us": true
  },

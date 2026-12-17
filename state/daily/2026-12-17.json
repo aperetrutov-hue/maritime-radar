@@ -1,5 +1,5 @@
 {
- "ai_calls": 292,
+ "ai_calls": 298,
  "alerts": [],
  "blocked": [
   {
@@ -506,6 +506,16 @@
    "conf": 85,
    "reason": "Oil tanker sinking in the Gulf of Aden near Djibouti, connected to regional maritime security incidents.",
    "title": "Saudi-linked oil tanker sank off Djibouti, seven people missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UK extends detention of Russian shadow fleet tanker"
+  },
+  {
+   "conf": 90,
+   "reason": "Deteriorating maritime security in the Middle East is directly tied to regional armed conflicts and Houthi shipping attacks.",
+   "title": "Maritime security deteriorates in the Middle East"
   }
  ],
  "items": [
@@ -1887,6 +1897,20 @@
    "story": "adora-flora-city-silk-road-voyage",
    "title": "Adora Kicks Off 17-Night Maritime Silk Road Voyage From Guangzhou",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "chattogram-bound-cargo-ship-sinks-phuket",
+   "title": "Chattogram-bound cargo ship sinks near Phuket; all 16 Bangladeshis rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "governors-island-vessel-fire",
+   "title": "Boat fire reported south of Governors Island, New York NY",
+   "us": true
   }
  ],
  "learned": [
