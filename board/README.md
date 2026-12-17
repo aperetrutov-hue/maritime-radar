@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 09:05 Vilnius
+# News board — Thu 17 Dec 09:34 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **6** 🚗 **Afton Mountain rockslide on I-64** — other: Governor Spanberger has declared a state of emergency following the major rockslide that closed I-64 on Afton Mountain. · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZrQ3NLalBSRDkwbzJ5anhFbzJ6QUZrYmJwLWtoc1VfS09KSUxaLXdKY3R4dGROZkpmX2pMS2pleHZ1XzJkcHlvSXFyNndKM3IzSDRnVmI2ZDg2ZDdFbGFNQmdJc2VaTDdScVMtSDFXd05rQWtWSXE1VnFNUlBEbjllZHFUbWFMWFFJUHJMSVkwQ1NlM3ZsStIBngFBVV95cUxQZGtoTGo1WDI5Y0pKYThpUmxfb19yb1lpYmtpVGc1ZjdZYjMxb3A0Q2JkdDlhQVBJaGE2YWphamU1bjdNbThXMk9Jb3prVUR0ZUo0cUY0WENtYWxhbDh6UHBPLVRLMDJUdHRqa09BV1pkSWt0SDVFQnlQVnlDT09wV2RHWEZiaFZ6THNMaXpRNHRsdTF2QmpmUjhCRGNudw?oc=5)
 - **6** 🏗 **Asansol India coal mine explosion death toll** — arrest: The death toll from the Asansol coal mine explosion rose to 18 with bodies recovered, and a third suspect was arrested. · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONDRDaDhMR3VvWlhjdGVIUUtRSk9UMUNLSjljS2RKLXRCc24telZ2ak1RUWN6WG9zd04wbVA4V1EwV1Y1azhVVFJOQndxY0dUOEN4NUdEYUZodW8wZUc2SkJXQkZzTmtzTTFITHd1ZkFXMjRpNHZHT1kxd1dsNGd3YWJVd0pJTXA2QjJfS0xLZnhnWDZsOG00YV9fMVRwSXlmcXgtbXU2bkNVUUVTRFptZXhVYlpGZTZMNUFFQVo4UUFHQ3hqV2ZFYTlGam1yWm1TdjA4VHVtTmptUGdESVpZRXAzckRLajROdDZsdHIyemxIUkxxS1FBTVc5Y9IBgAJBVV95cUxOTlNFbGQ5OHVKWVF0VDJkTzVWR0tybVZnR2pUVDBxNUpSN0FEVDQta3ptSWJBRWJQc2hGZVVMUEFkemMtUE9VSWtacHM1Z2ZnTEQ5YjR5dUp0bldnOXBaU3E5REUzUjJKc1JvNXZuclItUHBDblU5ZkVNM2tTMFVnSXVjekFpbGh1OWNReXFwUTFjeHpEYzdXelQ4OTR0Q2p0aFVzbW9DQjRoRG50OWZDRXhRVFlxSjFkck9YS1MzX0NPbEdCQ05YbUVMcmp2aFhLYUhvSmptYmhzQVU5QUlycGFVVFMtdU4tRFBxOGdsS1A0SjYwWXlOVmMzUFZxNzdD?oc=5)
 - **4** 📱 **Postal worker returns after viral video** — other: The Houston postal worker involved in the viral confrontation returned to work following his public plea. · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3pFWVFQYjdfQ2xlS1RSVUo2Q3QzWVdNSElTSlFZRWJSaTcyay1lWENtLVpFUWRITEY2a1ZEYW1uY0JqY2l1Yms0Ql9oSVQ3N25DYm9LM0JxNzkyT2s0U3NFcHRlT1paRXJqTFdrakF4THhQN3V4ZkZiWHhRYzVzVm5RbUNEWG5DV1ItRExTR2xlRjJ6RGRSNF9LTVJvZTFtNXRJNzl5TzTSAa4BQVVfeXFMTmJvbHpGWkNMc0l1TW54T09VMzB4THo1a1FxV0pFekF4ZVB5ejZhQjZGdFhmY2w0ajFYRk1kNGY0UkhZaWxWNGZBdXU0czJVck5QU0hBN1JPR3dXYjZlSVlFMm00REFqLUJ6XzJfR3hYbUdERjlCTXhmbVVyNlpqc3BLb1FVVTRhdDZhd0dRcUZtcUQtV2NjYXl6R3hUMVlwakIwbjJHTzVwbm1LbGVn?oc=5)
-- **7** 🚗 **I-64 Afton Mountain rockslide closure** — report: Virginia Governor Spanberger declared a state of emergency following a major rockslide on Afton Mountain that closed I-64 indefinitely. · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZrQ3NLalBSRDkwbzJ5anhFbzJ6QUZrYmJwLWtoc1VfS09KSUxaLXdKY3R4dGROZkpmX2pMS2pleHZ1XzJkcHlvSXFyNndKM3IzSDRnVmI2ZDg2ZDdFbGFNQmdJc2VaTDdScVMtSDFXd05rQWtWSXE1VnFNUlBEbjllZHFUbWFMWFFJUHJMSVkwQ1NlM3ZsStIBngFBVV95cUxQZGtoTGo1WDI5Y0pKYThpUmxfb19yb1lpYmtpVGc1ZjdZYjMxb3A0Q2JkdDlhQVBJaGE2YWphamU1bjdNbThXMk9Jb3prVUR0ZUo0cUY0WENtYWxhbDh6UHBPLVRLMDJUdHRqa09BV1pkSWt0SDVFQnlQVnlDT09wV2RHWEZiaFZ6THNMaXpRNHRsdTF2QmpmUjhCRGNudw?oc=5)
+- **7** 🚗 **I-64 rockslide Afton Mountain closure** — report: Virginia Governor Spanberger declared a state of emergency following a major rockslide on Afton Mountain that closed I-64 indefinitely. · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZrQ3NLalBSRDkwbzJ5anhFbzJ6QUZrYmJwLWtoc1VfS09KSUxaLXdKY3R4dGROZkpmX2pMS2pleHZ1XzJkcHlvSXFyNndKM3IzSDRnVmI2ZDg2ZDdFbGFNQmdJc2VaTDdScVMtSDFXd05rQWtWSXE1VnFNUlBEbjllZHFUbWFMWFFJUHJMSVkwQ1NlM3ZsStIBngFBVV95cUxQZGtoTGo1WDI5Y0pKYThpUmxfb19yb1lpYmtpVGc1ZjdZYjMxb3A0Q2JkdDlhQVBJaGE2YWphamU1bjdNbThXMk9Jb3prVUR0ZUo0cUY0WENtYWxhbDh6UHBPLVRLMDJUdHRqa09BV1pkSWt0SDVFQnlQVnlDT09wV2RHWEZiaFZ6THNMaXpRNHRsdTF2QmpmUjhCRGNudw?oc=5)
 - **8** ✈️ **Congress passes aviation safety bill** — report: Congress officially passed the sweeping aviation safety bill prompted by the DCA midair collision, sending it to the White House. · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlRlZWttbTBlUmVnMk56WlpBdVF6X3dBZFhqZXZWRVdoWVVwYUV4blJaMWpfQVY4dVZ1SVJjbE5jcTFmNkpCRTluQWVORkpVN0JyU2JTVW1TRTRBXzRUZDVUaGpFMGJKc292QUhJbDNLMVZqTEg5TXAzX1dGVFNuVEJR?oc=5)
 - **5** ✈️ **SoCal police helicopter laser strike** — arrest: Bodycam and air support video footage was released showing a suspect being arrested after striking a Southern California police helicopter with a laser. · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZSdzN6b040MVMzLUZxa1c5bXRUeVZjVzFsZWZ1MXNTTk9iOVdIMWdYZmVEMThVcDgwSjlSb25qeEVuVmJNcWNicW82OUNLVlJXOWZZYnpHR2hZWnI3aXF1T0txbGJvdUlUZU1ZRTF4X3dPeThzVVNNcExtVGZDUmlOQdIBiAFBVV95cUxORnpNODFFaExlOWdiRzNGNTNjRE04ZF96dGFPQm40Q3BkTGpMbmppSHozUWFzRW5CX0ZjRi1HblVEWFF4cUhTUzlFSzIydGM5WVUxUWlyTHd1Ti0xbXVhUFVVRXB6WmFJVkxFRkRJQzBPeVJNNk1sbFl0MnlpcktzeGJQVHVxMmRk?oc=5)
 - **9** ✈️ **Learjet 60 plunged at 50000 fpm before crash** — report: The NTSB released its preliminary report revealing that the Learjet 60 broke apart in midair and plummeted at over 50,000 feet per minute before crashing in Florida. · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5)
@@ -27,7 +27,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **8** ✈️ **LaGuardia air traffic controllers fired** — other: Two air traffic controllers at LaGuardia were fired for leaving work early on the night of the deadly plane collision. · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOE1CX2ZwMXI2OWo2S3VtWUdDRWxMSUN5SHBFZVV6dmR3dU9QaEwwZ0VFUFdGeUZObzQxcmd1cXFyRlJYXzNZTnpyQUVoSjdhc25oTFMwZXgtaktUNUs3S3NMRkg5MmU2dGhFR0NaUDMyNlpYWHE4Wml6UWJ1TzBVblVkNE1WR2JaVGhTb1RUQmlXbFlvRGZjVGpiS3NHb210WG5EdTJLMWpDNE1CMHJGdFdWN0pORWtBTmtyWU1BeGlnRUYy?oc=5)
 - **6** ✈️ **US jet weather avoidance turbulence crash** — report: An official report reveals the doomed Florida Learjet turned to avoid bad weather before encountering fatal turbulence. · [news](https://news.google.com/rss/articles/CBMinAJBVV95cUxQVnBGNUtGZklSeTJTSkktc3NZWVZ5WUE1LWlpd1NmLVNvZjhZMU8zWVRvOG5nb3IxdlE1U1hyVnNycXBIOGpOekNhMWd0QmI3N3VMSm1PVkhVenl4a05kT1RfQ282ODh1Y0NZMGRYNFdzTVV2MER6clFSOEp0ZVhidk5XN0JKOHpMWUZ0QUlEYmpIZW9BcFIxZS1XMlc1M3VNajZQVHF6bjdyd2tLWDFEN1RIUUhBMm13V19sZ2o1UVZNR0w1cklKTTFvRnpkZGx6cjB4VTBoRl9JODQzZUN6YVJkekxxQ0Itel96d1Y1NDdNOS05QzE0eTdqWkxabTE4dzJKdk5QbzlwelZlTUllNHdBX1lmSklOY2UtTw?oc=5)
 - **7** ✈️ **NTSB report pilots weather warnings plane crash** — report: The NTSB released a report revealing that pilots received multiple weather warnings prior to the fatal Florida Learjet crash. · [news](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdGY4RTBSTDU5ZnNwdTlXRjVnTjVuaG1Za0xYQWNWZGktSlgwOHdFZHpiRWV4NGZzT0tjRm8zOV9fcmRaekN4UGxUTndWR05UNW5mcWJpeWNnNF8xYWs1M3JCb2hqZFQxSGtUZnFBZXh4NDlWWU8xS2FuX3d2ZC0zQmZLcGRmRDFPbkhuQVBURWxLR2E5VjJKOU5MQm5vSDdpazRHb2V4SU8tQy1VckZ4SXlDR0o5ZWwyZTE2SW9HVTVFZ05DS3NwcmxXZ1ZPZGVLVkZPXzV5Yzk5R2FVa0dTWjdyT1o3cDQ1bkItTWw4MnpmaU1KVlU4?oc=5)
-- **9** 🏗 **New Zealand mine disaster manslaughter charges** — charges: Police have filed 29 counts of manslaughter against a suspect 16 years after the Pike River mine disaster. · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmptbTdjTE1fY3pPS3VESUJOWGN1clkzdUNyUUt3Q2pLMWNrWndSaFpOVWFKVjBRaGdsNFFheXRxLVpMS2hPMmIxY2hIMmNabjBDTnBxbTZ3RWx0eUJSWmltWmEtcFRIUkZWTEFkNjFScDl3YjI3bUtrYUw0bi1yaG5RemlVV25qUHF5ZmpKSXVLZDViWjBhVVl5WUFoaV9DVjlDR0VR?oc=5)
+- **9** 🏗 **Manslaughter charges filed over 2010 New Zealand mine explosion** — charges: Police have filed 29 counts of manslaughter against a suspect 16 years after the Pike River mine disaster. · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmptbTdjTE1fY3pPS3VESUJOWGN1clkzdUNyUUt3Q2pLMWNrWndSaFpOVWFKVjBRaGdsNFFheXRxLVpMS2hPMmIxY2hIMmNabjBDTnBxbTZ3RWx0eUJSWmltWmEtcFRIUkZWTEFkNjFScDl3YjI3bUtrYUw0bi1yaG5RemlVV25qUHF5ZmpKSXVLZDViWjBhVVl5WUFoaV9DVjlDR0VR?oc=5)
 - **7** 🚆 **Father and child train murder-suicide** — other: Authorities officially identified the 4-year-old boy and his father killed in the alleged Glendale Metrolink train murder-suicide. · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMjFSZXlrYnEwVkxnRHRNd3h1Y2Fqd0RhUDBpNHJxbElRUVd3RDVqR0k3NjRjdmsxeTdtNEtBZnRLN0NvcnI0c25uVUNlNkZFUUFsLU1nRGEzUmUtTlNoRThDUThpeWczTDVCUDdRRkR6LWthN0xpaVVlUTN2WGRJSWt3X0hzb2VZb3daVlZDV2pYcVpSOEk2azByTlVGdUxPd3BjcUJR?oc=5)
 
 ## 📅 COMING UP (expected next developments)
@@ -37,10 +37,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-17 · 🌪 **St. Louis winter storm school closures** — Weather clear
 - 2026-12-17 · 🌪 **NC12 emergency declaration** — storm damage assessment
 - 2026-12-18 · 🚗 **I-64 rockslide Afton Mountain closure** — Highway reopening update
-- 2026-12-18 · 🏗 **Asansol India coal mine explosion death toll** — Rescue operation updates
 - 2026-12-18 · 📰 **California Supreme Court Rejects Death Sentences** — Official ruling release
 - 2026-12-18 · 🦈 **Florida baby dies after raccoon attack at daycare** — Court arraignment
 - 2026-12-18 · 🌪 **South Daytona storm and Florida flooding** — Flood warning updates
+- 2026-12-18 · 🌪 **South Daytona 70 mph storm and Florida flooding** — Damage assessment report
 - 2026-12-18 · ⭐ **Jensen Huang affairs scandal** — NVIDIA stock market response
 - 2026-12-18 · 🌋 **Kilauea volcano eruption Hawaii** — USGS volcanic activity update
 - 2026-12-18 · 🌪 **New Jersey wind power outages** — power restoration updates
@@ -55,56 +55,59 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-18 · 🚗 **Virginia rockslide I-64** — Interstate reopening update
 - 2026-12-18 · 🚗 **Virginia mountain collapse I-64** — Highway reopening update
 - 2026-12-18 · 🚗 **Virginia mountain collapses onto I-64** — debris clearance update
-- 2026-12-19 · 🧗 **Missing Arizona man found alive near Black Canyon City** — Hospital recovery statement
+- 2026-12-19 · 🧗 **Missing Arizona man found alive** — Hospital recovery statement
+- 2026-12-19 · 🏗 **Asansol India coal mine explosion death toll** — Rescue operation status update
 - 2026-12-19 · ✈️ **SoCal police helicopter laser strike** — Arraignment
 - 2026-12-19 · 🌪 **The Villages Florida flooding** — Weather cleanup updates
 - 2026-12-19 · 🌋 **China Gansu earthquake** — Disaster relief updates
 - 2026-12-19 · 🏗 **Asansol India coal mine explosion** — rescue operation updates
-- 2026-12-19 · 🏗 **Texas petrochemical plant explosion fire** — official damage report
 
-## 🌪 WEATHER (7) — [all](WEATHER.md)
+## 🌪 WEATHER (8) — [all](WEATHER.md)
 - **66** 🇺🇸 📹 **New Jersey power outages from severe wind gusts** — Thousands were left without power as severe wind gusts lashed New Jersey.
   - Angle: Thousands Without Power as Severe Wind Gusts Lash New Jersey · Show: storm damage and downed lines · Next: Power restoration estimates
   - 5 outlets · first report 44 h ago · YT best: Daily Weather US Report 89 in 19.8h · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
 - **66** 🇺🇸 📹 **Metro Detroit winter storm snow totals** — A heavy winter storm across Michigan triggers school closures and significant snowfall totals across multiple cities.
   - Angle: Metro Detroit Winter Storm: School Closings and Snow Totals · Show: snow-covered roads · Next: Weather advisory expiration
-  - 3 outlets · first report 20 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
+  - 3 outlets · first report 21 h ago · YT best: TrendsNewsDrop 0 in 1.3h · [news](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/)
 - **60** 🇺🇸 📹 **Northeast Ohio lake effect snow** — Heavy bands of lake effect snow hit Northeast Ohio, impacting road conditions around Cleveland, Akron, and Canton.
   - Angle: TRACKING: Heavy Lake Effect Snow Bands Slam Northeast Ohio · Show: snow-covered roads · Next: Winter storm advisory updates
   - 2 outlets · first report 19 h ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
 - **60** 🇺🇸 📹 **Minnesota winter storm snow** — A widespread band of light snow is forecast to hit Minnesota followed by milder air.
   - Angle: Minnesota Weather Authority Alert: Light Snow and Milder Air Incoming · Show: snow storm radar and road footage
   - 3 outlets · first report 19 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
-- **50** 🇺🇸 📹 **Disney Blizzard Beach closure extended** — Disney World extended the closure of its Blizzard Beach water park through Thursday due to ongoing rainy weather and storms in Orlando.
-  - Angle: Disney World Extends Blizzard Beach Water Park Closure Through Thursday · Show: water park entrance photos · Next: Park reopening
-  - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUlTMzlkaTRnNVpLN21lMkt2NWZoaTFHNWRKZDRDZXZvSUhUVmgxRU1hZ2xqcEtLa1UwcnBob3BqVWdjWlFENnZwSl9iT29zZ2V6aDYxRWlXVFlWNVBqREJEQlZxZk4xY3BUSTVLd3BiMXh5VS04RkdtTHoxSVRwRjd2aXZhVDVJVFRhMHB6TDlFYlJSX1lz?oc=5)
+- **60** 🇺🇸 📹 **New Jersey wind power outages** — Fierce wind gusts lashed New Jersey, leaving thousands of residents without power.
+  - Angle: Thousands Without Power Across New Jersey as Fierce Wind Gusts Lash State · Show: downed power lines and wind · Next: Power restoration update
+  - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
 
 ## 🌋 DISASTER (1) — [all](DISASTER.md)
 - **56** 🇺🇸 📹 **Acton house fire bodies recovered** — Six bodies were recovered following a devastating house fire in Acton as officials provided updates on the ongoing investigation.
   - Angle: 6 Bodies Recovered Following Devastating House Fire in Acton · Show: fire scene aftermath · Next: Official cause of fire report
-  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)
+  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)
 
-## ✈️ FLIGHT (76) — [all](FLIGHT.md)
+## ✈️ FLIGHT (78) — [all](FLIGHT.md)
 - **88** 🇺🇸 📹 **LaGuardia air traffic controllers fired** — Two air traffic controllers are fired after an internal memo reveals they left their shift early on the night of a fatal LaGuardia runway crash.
   - Angle: Two LaGuardia Air Traffic Controllers Fired for Leaving Early Before Fatal Crash · Show: NTSB memo and airport · Next: NTSB final safety recommendations
   - 120 outlets · first report 31 h ago · YT best: Eyewitness News ABC7NY 889K in 7.8h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRFdhVHVnT0xsX2hFVmxMa0xvNUg5RU9scTJlUk93UjdlNWRjVk5KNGpnRk9KSGZTMzVjeDFrMUhZQmdvQVlmZmZjcTNjVDdKYkNWVzhaSlhJUUU?oc=5)
-- **88** 🇺🇸 📹 📨 sent **LaGuardia air traffic controllers fired** — Two air traffic controllers were fired for leaving their shifts early before the fatal LaGuardia plane crash.
-  - Angle: Two LaGuardia Air Traffic Controllers Fired Before Deadly Jet Crash · Show: archive crash footage · Next: NTSB safety recommendations
+- **88** 🇺🇸 📹 📨 sent **LaGuardia air traffic controllers fired** — Two air traffic controllers were fired for leaving their shifts early on the night a jet struck a truck at LaGuardia Airport.
+  - Angle: Two LaGuardia Air Traffic Controllers Fired For Leaving Early Before Fatal Crash · Show: airport press conference · Next: NTSB final findings
   - 160 outlets · first report 31 h ago · YT best: Eyewitness News ABC7NY 1.1M in 9.3h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRFdhVHVnT0xsX2hFVmxMa0xvNUg5RU9scTJlUk93UjdlNWRjVk5KNGpnRk9KSGZTMzVjeDFrMUhZQmdvQVlmZmZjcTNjVDdKYkNWVzhaSlhJUUU?oc=5)
 - **82** 🇺🇸 📹 **Learjet midair breakup Florida** — The NTSB revealed that the private Learjet that crashed in Greenacres, Florida, broke apart in midair.
   - Angle: NTSB Reveals Florida Learjet Broke Apart in Midair Before Plunging · Show: wreckage aerials · Next: NTSB final report
-  - 7 outlets · first report 9 h ago · YT best: CBS Miami 25K in 2.6h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVRYLVRDejlxMnRaUy1wYjQ5ajdKUlItdXlnZTlKUWpRTzZPOVpvLVZ1ck1KcDlMOXowNDh4NlNlZmI3aW4yZFNrV3prcVMwVmdzN0xhWnNHWkJ3bWlUZUYySU10QWdFYVFJUzVhclFPa2tqS2U2d0cyTzMyb2tQS2VJZXgyRlBhZjhCSkU1UjFEei1U?oc=5)
+  - 7 outlets · first report 10 h ago · YT best: CBS Miami 25K in 2.6h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVRYLVRDejlxMnRaUy1wYjQ5ajdKUlItdXlnZTlKUWpRTzZPOVpvLVZ1ck1KcDlMOXowNDh4NlNlZmI3aW4yZFNrV3prcVMwVmdzN0xhWnNHWkJ3bWlUZUYySU10QWdFYVFJUzVhclFPa2tqS2U2d0cyTzMyb2tQS2VJZXgyRlBhZjhCSkU1UjFEei1U?oc=5)
 - **82** 🇺🇸 📹 📨 sent **Greenacres Florida plane crash NTSB** — The NTSB has released new findings regarding the fatal Greenacres plane crash in Florida.
   - Angle: NTSB Releases New Details on Greenacres Plane Crash in Florida · Show: crash site aerials · Next: final NTSB findings
   - 12 outlets · first report 21 h ago · YT best: CBS Miami 46K in 3.6h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEV0bXJFR3Y3VkZmbm1JOVdXRUw3NDRzakVZWVA5VE9pN3pwcUh3SUx3MlZKTU01U2VOLUE0M01lZzZtdEtuR0RzekR3WmszNlpDSTVJX29TV1hBbVBJWWZCcGkyVzk2blhKb3dQX25sRHZUZm1HZDBfbHNDSjN2ZGJyaEFLb2tQZjE2cFJVYW9reGRLLVpObEZCRzl4TmZXU0ZF?oc=5)
-- **82** 🇺🇸 📹 **Florida Learjet crash NTSB preliminary report** — NTSB reports a Learjet dropped at over 50,000 feet per minute before a fatal crash in Florida.
-  - Angle: NTSB Reveals Doomed Jet Dropped 50,000 Feet Per Minute in Florida Crash · Show: NTSB wreckage aerials · Next: NTSB final report
+- **82** 🇺🇸 📹 **Florida Learjet crash NTSB preliminary report** — The NTSB revealed that the Learjet which crashed in Florida dropped at over 50,000 feet per minute before impact.
+  - Angle: NTSB: Florida Learjet Plunged at 50,000 Feet Per Minute Before Fatal Crash · Show: crash site aerials · Next: NTSB probable cause report
   - 80 outlets · first report 15 h ago · YT best: CBS Miami 46K in 3.6h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUl9KX09aS0NpVTZTRUd1cFhqYXNYc3g5TVdfSkREdkhsLVZGZ3R4WnhTM2NvX2RmYlJXb0pTcVhrWHFsYXhNYkMtUUQ0dTdIazJNZXctZmxIMFJqYjNpdHN5emZtcGFWOGxCaWEwQnpwblp4TC1mb1FNVV9XMERFbDNNX21TR2NXQ1JMdVVSWGk4eFY3WDhmSy1ta3BuX1UyX2RyWDh3?oc=5)
 
-## 🚗 ROAD (22) — [all](ROAD.md)
+## 🚗 ROAD (23) — [all](ROAD.md)
 - **94** 🇺🇸 🎥 📨 sent **I-64 rockslide Afton Mountain closure** — A massive rockslide on Interstate 64 in Virginia sent boulders crashing onto vehicles and completely halted traffic.
   - Angle: Massive Rockslide on I-64 in Virginia Smashes Vehicles and Shuts Down Highway · Show: dashcam rockslide video · Next: Highway reopening update
   - 95 outlets · first report 31 h ago · YT best: Global Storm Desk 177K in 13.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
+- **88** 🇺🇸 🎥 **I-64 rockslide Afton Mountain closure** — A massive rockslide on Virginia's Afton Mountain sent giant boulders crashing onto Interstate 64, crushing vehicles and forcing an indefinite closure.
+  - Angle: Dashcam Captures Massive Rockslide Crashing Onto I-64 in Virginia and Smashing Cars · Show: dashcam rockslide impact · Next: Interstate reopening timeline
+  - 74 outlets · first report 23 h ago · YT best: Global Storm Desk 195K in 20.2h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **88** 🇺🇸 🎥 📨 sent **Virginia mountain collapse I-64** — A massive rockslide sent huge boulders crashing onto I-64 in Virginia, overturning vehicles and closing the interstate.
   - Angle: MASSIVE ROCKSLIDE ON I-64 — Boulders Crush Trucks and Close Virginia Interstate · Show: dashcam rockslide video · Next: Highway reopening update
   - 6 outlets · first report 32 h ago · YT best: Global Storm Desk 163K in 10.5h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
@@ -114,54 +117,51 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Afton Mountain rockslide on I-64** — A massive rockslide on Virginia's Afton Mountain sent boulders crashing onto I-64, overturning vehicles and injuring two people.
   - Angle: Massive Rockslide Crushes Cars and Semis, Shuts Down I-64 in Virginia · Show: Dashcam of rockslide hitting semi · Next: Highway reopening updates
   - 6 outlets · first report 32 h ago · YT best: Global Storm Desk 161K in 10h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
-- **88** 🇺🇸 🎥 🟢 open field 📨 sent **Virginia mountain collapses onto I-64** — A massive rockslide sent huge boulders crashing across I-64 in Virginia, overturning vehicles and shutting down traffic in both directions.
-  - Angle: Virginia Mountain Collapses Onto I-64, Closing Interstate Both Ways Indefinitely · Show: boulders blocking highway · Next: debris clearance update
-  - 2 outlets · first report 16 h ago · YT best: Global Storm Desk 143K in 8.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 
 ## 🚆 RAIL (4) — [all](RAIL.md)
-- **78** 🇺🇸 🎥 **LA Metro bus utility pole crash** — At least 12 people are injured after an LA Metro bus crashes into a utility pole in Silver Lake.
+- **74** 🇺🇸 🎥 **LA Metro bus utility pole crash** — At least 12 people are injured after an LA Metro bus crashes into a utility pole in Silver Lake.
   - Angle: At least 12 injured after LA Metro bus crashes into utility pole in Silver Lake · Show: bus crashed into pole · Next: NTSB transit safety report
-  - 9 outlets · first report 41 h ago · YT best: Bleacher Report 626K in 18h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxONkFnY2diWnhIbFZlazNYYjhVYUxmMnZJRTZwZU9fM19iME1SaGFCekNIMzRvaVRocGRYcUpXNUF5RjJfMzlGRS1HUlZRZnpJZmt3QlRiN0dGUkFyQ2hNTmp2ZmdLZkhOeUUxZFgzSGlxUE1XRWNQSG0tV0tydDdteXlKQmdtcXEzamk2TFlCYTZkdjlKaEEtRVN3RmZCQ2E4NjIw?oc=5)
+  - 9 outlets · first report 42 h ago · YT best: Bleacher Report 626K in 18h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxONkFnY2diWnhIbFZlazNYYjhVYUxmMnZJRTZwZU9fM19iME1SaGFCekNIMzRvaVRocGRYcUpXNUF5RjJfMzlGRS1HUlZRZnpJZmt3QlRiN0dGUkFyQ2hNTmp2ZmdLZkhOeUUxZFgzSGlxUE1XRWNQSG0tV0tydDdteXlKQmdtcXEzamk2TFlCYTZkdjlKaEEtRVN3RmZCQ2E4NjIw?oc=5)
 - **62** 🇺🇸 📹 **San Luis firefighter train crash** — A San Luis, Arizona firefighter died after a train collided with his vehicle.
   - Angle: San Luis Firefighter Dies After Train Crashes Into His Vehicle · Show: crash scene · Next: Police investigation findings
-  - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
+  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
 - **56** 🇺🇸 📹 **NJ Transit Gladstone derailment** — NJ Transit Gladstone Branch resumes normal service after a minor train derailment in Somerset County.
   - Angle: NJ Transit Gladstone Branch service resumes following minor train derailment in Somerset County · Show: train on tracks · Next: NTSB brief report
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNllXXy1OVFZlSHpCcEF2UmFieG82eHhjRk9Vc1RkTFBhX0tVTkhuZmJHQU9PcnpxTUVnR1ZwVWtGQnZXVlFVQThsU09VY3lacXNIWThJWXdBNkh1c29xUFk5R1RBLXg5QjhENFhSX2Y1RFpNVDdfVFl4Vi1mdmZjUi1PcWNmSDJLeFFrZlMwVldaS25pSE9oRUdxLUxwQVlIZm1ROWhWWEN6SFh1N0daRm91a0w?oc=5)
+  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNllXXy1OVFZlSHpCcEF2UmFieG82eHhjRk9Vc1RkTFBhX0tVTkhuZmJHQU9PcnpxTUVnR1ZwVWtGQnZXVlFVQThsU09VY3lacXNIWThJWXdBNkh1c29xUFk5R1RBLXg5QjhENFhSX2Y1RFpNVDdfVFl4Vi1mdmZjUi1PcWNmSDJLeFFrZlMwVldaS25pSE9oRUdxLUxwQVlIZm1ROWhWWEN6SFh1N0daRm91a0w?oc=5)
 - **49** 📹 **Madrid-Seville high-speed rail reopening** — Spain is set to reopen the Madrid-Seville high-speed rail line weeks after a fatal crash that killed 69 people.
   - Angle: Spain to Reopen Madrid-Seville High-Speed Rail Line Weeks After Deadly Crash · Show: train line aerials · Next: Line reopening ceremony
-  - 9 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNVF1ME1SMXRmR0xnWmJ4WDBJTDhHYWhZY3BBNDNJaUhacGYwTTIzdXhRZm1RM1NzSnZ3YjZLRTAwdzg1MElPRFZLUnRBclV3UHNLVWRZdkg3amxsVWlZLXpLUmMyckgyVTRRRndnSXI0TkZpcjU2M2E1dXV1aEV6MlRvczNQVldIcmpMSWZZWEZ6Z2JNNkY3c01uZ2lZMzRfaHlWLVkxYjRhNGdxa0Y4UklGWEZ1TThwaHc?oc=5)
+  - 9 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNVF1ME1SMXRmR0xnWmJ4WDBJTDhHYWhZY3BBNDNJaUhacGYwTTIzdXhRZm1RM1NzSnZ3YjZLRTAwdzg1MElPRFZLUnRBclV3UHNLVWRZdkg3amxsVWlZLXpLUmMyckgyVTRRRndnSXI0TkZpcjU2M2E1dXV1aEV6MlRvczNQVldIcmpMSWZZWEZ6Z2JNNkY3c01uZ2lZMzRfaHlWLVkxYjRhNGdxa0Y4UklGWEZ1TThwaHc?oc=5)
 
-## ⚓ BOAT (30) — [all](BOAT.md)
-- **78** 🇺🇸 🎥 **1880 Lake Superior shipwreck discovery** — A ship that sank in Lake Superior in 1880 has been found in remarkably good condition.
-  - Angle: 1880 Lake Superior Shipwreck Discovered In Remarkably Good Condition · Show: sonar photos · Next: marine archaeologist press conference
-  - 34 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5)
+## ⚓ BOAT (29) — [all](BOAT.md)
 - **72** 🇺🇸 🎥 **Massachusetts boat rescue** — The Coast Guard successfully rescues a crew aboard a grounded boat off the Massachusetts coast.
   - Angle: Coast Guard Rescues Crew Aboard Grounded Boat Off Massachusetts Coast · Show: Coast Guard boat rescue · Next: vessel salvage operation
-  - 8 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFKX0d3MG5Gc1NsbVU3MF8wU3lUZGRMMmxvOEM3S1pWbmdLVE84a18yZFRSbmNsQ1FUWG9VMEpmQ0w0azBhVHZKX2RzaVh6cUp1THkxTEVONkpMZHFSRnh2OFl2djF1eDV0NzBrbFN2d2dFajNqSDdRVmF2dGFQZnhKRjRKMjV1N0FmUjZzdGFKaHlDOWJhS2NiaEIzQXp4djBvLXRKTnA0dUF2NkI0NFQ3TG9yeGdj0gG-AUFVX3lxTE9Kb0ZvcExIWWVINDVDRWEtbTFHZkpuamwxclFGSnhKRlRQNUpTZE5kT3lCaHVYa0VnT2FleGdENXQwdkZ2UXRMTTZVZ1NQRG5jemJ4Qld2RnlVenFRMUpXU0tLdUlmbXZGczZPcXZWYUR1WUliNklPek9BQnBELXZXVmlNQjJnMWhUM3JpWTNMVXdfOEgxNG5PYVFGdENWT1ZlMzZNNUNKN0lUQ1VrUmZVdE94clNvSVRPcTFzeFE?oc=5)
-- **72** 🇺🇸 🎥 🟢 open field **Coast Guard rescues grounded ship Massachusetts** — The US Coast Guard rescued the crew aboard a grounded boat off the Massachusetts coast.
-  - Angle: Coast Guard Rescues Crew Aboard Grounded Boat Off Massachusetts Coast · Show: coast guard boat · Next: Vessel salvage operations
+  - 8 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFKX0d3MG5Gc1NsbVU3MF8wU3lUZGRMMmxvOEM3S1pWbmdLVE84a18yZFRSbmNsQ1FUWG9VMEpmQ0w0azBhVHZKX2RzaVh6cUp1THkxTEVONkpMZHFSRnh2OFl2djF1eDV0NzBrbFN2d2dFajNqSDdRVmF2dGFQZnhKRjRKMjV1N0FmUjZzdGFKaHlDOWJhS2NiaEIzQXp4djBvLXRKTnA0dUF2NkI0NFQ3TG9yeGdj0gG-AUFVX3lxTE9Kb0ZvcExIWWVINDVDRWEtbTFHZkpuamwxclFGSnhKRlRQNUpTZE5kT3lCaHVYa0VnT2FleGdENXQwdkZ2UXRMTTZVZ1NQRG5jemJ4Qld2RnlVenFRMUpXU0tLdUlmbXZGczZPcXZWYUR1WUliNklPek9BQnBELXZXVmlNQjJnMWhUM3JpWTNMVXdfOEgxNG5PYVFGdENWT1ZlMzZNNUNKN0lUQ1VrUmZVdE94clNvSVRPcTFzeFE?oc=5)
+- **72** 🇺🇸 🎥 🟢 open field **Coast Guard rescues grounded boat** — The Coast Guard successfully rescued a crew aboard a grounded boat off the Massachusetts coast.
+  - Angle: Coast Guard Rescues Crew Aboard Grounded Boat Off Massachusetts Coast · Show: coast guard rescue · Next: Vessel salvage operations
   - 14 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFKX0d3MG5Gc1NsbVU3MF8wU3lUZGRMMmxvOEM3S1pWbmdLVE84a18yZFRSbmNsQ1FUWG9VMEpmQ0w0azBhVHZKX2RzaVh6cUp1THkxTEVONkpMZHFSRnh2OFl2djF1eDV0NzBrbFN2d2dFajNqSDdRVmF2dGFQZnhKRjRKMjV1N0FmUjZzdGFKaHlDOWJhS2NiaEIzQXp4djBvLXRKTnA0dUF2NkI0NFQ3TG9yeGdj0gG-AUFVX3lxTE9Kb0ZvcExIWWVINDVDRWEtbTFHZkpuamwxclFGSnhKRlRQNUpTZE5kT3lCaHVYa0VnT2FleGdENXQwdkZ2UXRMTTZVZ1NQRG5jemJ4Qld2RnlVenFRMUpXU0tLdUlmbXZGczZPcXZWYUR1WUliNklPek9BQnBELXZXVmlNQjJnMWhUM3JpWTNMVXdfOEgxNG5PYVFGdENWT1ZlMzZNNUNKN0lUQ1VrUmZVdE94clNvSVRPcTFzeFE?oc=5)
 - **68** 🇺🇸 🎥 **Caught on Camera lithium-ion boat explosion** — Footage captures a dramatic boat explosion in Massachusetts triggered by damaged lithium-ion batteries.
   - Angle: Caught on Camera: Damaged Lithium-Ion Batteries Trigger Boat Explosion in Massachusetts · Show: boat battery explosion footage
-  - 2 outlets · first report 35 h ago · YT best: KIMT News 3 451 in 3.4h · [news](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0R6Nm13Sk82am9NaFA4VHhBVTRQQm9PUUlrZ1BzcXd6R1o0YUVXNmpFbkQxWHlBeThJazdXNl9VTDA1UzU3ZFZDenltMGU1TEZZMUVqVjg0Sm41M2R1a0t6R0tFcDliQUNfRzVZWkhMb2Q4WXFsYXg4RWxXTzFiOU9LcnpCeWxhY0YyUG1FWXBMcGVWVEtGYjNIS1ZISUdaQVh1TkswaUozVXY5X0tFT0xLbWNLN2JhZkhoRFM4cDNlZ0Rpay1HZm5TZEFRaDBqS2hadTBBckZDQXEzLWpZdUtvR3dzX0x2a2JQZkxva2FHZlU?oc=5)
-- **66** 🇺🇸 📹 **California 1953 shipwreck oil leak** — Hundreds of oil-covered birds were recovered along the Northern California coast following an oil leak from a 1953 shipwreck.
-  - Angle: 1953 Shipwreck Leaks Oil, Coating Hundreds of Seabirds Along California Coast · Show: oil-covered birds and sheen · Next: cleanup update
+  - 2 outlets · first report 36 h ago · YT best: KIMT News 3 451 in 3.4h · [news](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0R6Nm13Sk82am9NaFA4VHhBVTRQQm9PUUlrZ1BzcXd6R1o0YUVXNmpFbkQxWHlBeThJazdXNl9VTDA1UzU3ZFZDenltMGU1TEZZMUVqVjg0Sm41M2R1a0t6R0tFcDliQUNfRzVZWkhMb2Q4WXFsYXg4RWxXTzFiOU9LcnpCeWxhY0YyUG1FWXBMcGVWVEtGYjNIS1ZISUdaQVh1TkswaUozVXY5X0tFT0xLbWNLN2JhZkhoRFM4cDNlZ0Rpay1HZm5TZEFRaDBqS2hadTBBckZDQXEzLWpZdUtvR3dzX0x2a2JQZkxva2FHZlU?oc=5)
+- **66** 🇺🇸 📹 **California 1953 shipwreck oil leak wildlife** — An oil leak from a 1953 shipwreck coated hundreds of seabirds along the Northern California coast.
+  - Angle: 1953 Shipwreck Oil Leak Coats Hundreds of Seabirds Along Northern California Coast · Show: oil-covered birds and cleanup · Next: Wildlife cleanup status report
   - 3 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWxVZEl1M0dWYzdUdndOdkpCcVhvVlpUbHkzT3lac1FjWHMxdFhnT1VaRVBGdG1FTXRoY2ZYdTQ1X1pVMDhxVEtfa0Jlb3FkRm9PRnVFX3oxcDdBQjFRc3ptelNjXzliNFVqbUhPTzJ5QmoybGpjWVRhdEI4X1oxZVFQcF9sSmVXX0E?oc=5)
+- **66** 🇺🇸 📹 **Cruise ship passenger overboard** — A rescue search is underway after a passenger was reported overboard from a cruise ship.
+  - Angle: Search Underway After Passenger Reported Overboard From Cruise Ship · Show: cruise ship search · Next: Coast guard search update
+  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDJEUElyYjktQTJHZURBY2lfdnBNLTd5X0t1cU5nNEZsUnZsRktVclJlMWRLSmpnYXJyYmVsakF0QXpGMlJyR01xNFh0MkNpWkJvNkRoX2V1M0RsWFlaVk1sMXlFRHFvbXFtR0tiNGV1VGV0cldmaGxqWlFQZ3kwel91Rk8yWkRhaEYweVFfYXRFRm1lLXVGcG9rVEZxQXg4YzNNR29nWWtmTC10U3dnMDJ6WWYtSXM4N1BnSUttcWVXWGtrOFFXaGJYYWgzNjllNkE?oc=5)
 
-## 🏗 ENG (42) — [all](ENG.md)
-- **94** 🇺🇸 🎥 📨 sent **LyondellBasell Channelview plant fire and explosion** — A massive fire broke out at the LyondellBasell chemical complex in Channelview, Texas, prompting a shelter-in-place advisory.
-  - Angle: Massive Fire Erupts at Texas Chemical Plant Prompting Evacuations · Show: massive plant fire video · Next: Cause investigation report
-  - 40 outlets · first report 30 h ago · YT best: KHOU 11 29K in 4.1h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0dCWi02VVc0N1VQV1Zwb2dlU093WUVmVnVFOTRKZlpuRGdwZzA4YWZXYS1EOFJpaV84cElXTjdVbnpnaF9wODF3bWtXcVpObDBYTmF4YXRiWlBVR1ZSWVhac25UUEI4SVNDVC15ZXZqa3RGMzI0Sm5qOHRZSDdCLUpjem1jZEgwX3NqSXZEREdJVnp1ejFSZ0Y0ZVpfLWgxVjZ1X19rTDZrTi1NS3NnSUM5bjFHbDd2ODN4Q01n?oc=5)
+## 🏗 ENG (46) — [all](ENG.md)
+- **94** 🇺🇸 🎥 📨 sent **LyondellBasell Channelview plant explosion** — A massive explosion and fire at the LyondellBasell chemical plant in Channelview, Texas triggered a shelter-in-place order and school closures.
+  - Angle: Massive Chemical Plant Explosion Erupts Into Flames Near Houston · Show: massive plant flames · Next: Plant safety investigation update
+  - 40 outlets · first report 31 h ago · YT best: KHOU 11 29K in 4.1h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUG9tQnNLMDlmQVptWHV1bG4tVGRjOWdGTDJVbGxQQjdfd2NxR3BWNDQwUFdjWWpJY0RkSUV6LXBhTTVwZE9DOHprMEw3MEQzS2VLWDZWMG1qMGNyUVZCYndieHQydmxfb1lxVUhmT2ZBSkhWSFpldHh1N3hnMG5XdS1nZTZSOTY5eC1UZHliejhXcXVTcVVVR0pzN19CSUFyQlgtSXM0c2FrYTNicmo0WmI0Q1N1RmZqbXRuSHhsamZfRGxaNVVJ?oc=5)
 - **88** 🇺🇸 🎥 **LyondellBasell Channelview plant fire and explosion** — An explosion and fire at the LyondellBasell Channelview plant near Houston triggered a shelter-in-place order and school closures.
   - Angle: LyondellBasell Channelview Plant Explosion Triggers Massive Fire And Shelter-In-Place Order · Show: industrial plant fire · Next: Cause investigation report
-  - 21 outlets · first report 30 h ago · YT best: KFOR Oklahoma's News 4 130K in 15.7h · [news](https://globalincidenttracker.com/incident/lyondellbasell-channelview-plant-fire-shelter-in-place-order-issued-after-explosion-near-h-640958)
+  - 21 outlets · first report 31 h ago · YT best: KFOR Oklahoma's News 4 130K in 15.7h · [news](https://globalincidenttracker.com/incident/lyondellbasell-channelview-plant-fire-shelter-in-place-order-issued-after-explosion-near-h-640958)
 - **84** 🇺🇸 🎥 🟢 open field 📨 sent **Brooklyn building collapse death toll 8** — A Brooklyn building collapse killed 8 people, including 2 children, as rescue crews searched the rubble in the rain.
   - Angle: Brooklyn Building Collapse Death Toll Rises to 8 Including Children · Show: Rubble search footage · Next: Subcontractor fine or inspection report
   - 24 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTnRfZnZ4d3hzQndlbHVLNTdXOFVvaVNpSUdJWkVxU1U4cnNHZFhreUxjX0hDVE01VkFnLXZPT29rOTNOeHNNZW1MR0lxZjczTGtXWjJDTGZWNThSaVhqaEhqMzZfOWZhMXZ6RnFlck1KaTBKLXFtLVNwd3RuYUF0NDNJODNMUXFkNS1rMW02N29zVGJaaEc2YnRfZU56N3VESmhFT2xDaGVEaW5zZVhhUTV4NHo2ZlhGenJiMlRwYVdXZWcyUk5sNXVDYjZMVDJzZmwyd0k3MlJtRFdQZ0hISzNWLXlTekZ0dEN6RmZqUlg1THlkU1MyTjNRd2xVYXAzWV9nRS13djJ6YlhJMVJ5anhfMTR1R0hTdXhvakVENjlMcGZUS1BFTFNkM1BCQmF0TV8wZVhvYWpCRy1xeE1tV2M3bmtVTmpaNk8yTWVLbk91WGg1TE1DQ3B4TXYxU09sc3c?oc=5)
 - **78** 🇺🇸 🎥 **Texas chemical plant explosion fire** — A massive explosion and fire occurred at a Texas chemical plant near Houston.
   - Angle: BREAKING: EXPLOSION at Texas Chemical Plant, MASSIVE FIRE Near Houston · Show: massive plant fire · Next: Official containment update
-  - 3 outlets · first report 12 h ago · [news](https://www.youtube.com/live/cwiVfLDwj08?is=nIQ6_3bJ3k4WQ6Xi)
+  - 3 outlets · first report 13 h ago · [news](https://www.youtube.com/live/cwiVfLDwj08?is=nIQ6_3bJ3k4WQ6Xi)
 - **78** 🇺🇸 🎥 **Texas petrochemical plant explosion fire** — An explosion sparked a massive fire at a Texas petrochemical plant, triggering shelter-in-place orders for nearby residents.
   - Angle: Texas Petrochemical Plant Blast Triggers Massive Fire, Residents Told to Stay Indoors · Show: plant explosion fire footage · Next: official damage report
   - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVdmbDU1LVlDVnRoNV9HOUNxOW1LSGwzMWV3MzExamZ1aVZ5b2doZUhiMWcweWhaVXY2UDBzRFViSzQ2ZHl2TjYtT05nRk5SYjczcGhiaHBpVzVGMUFPS1hrZ2lteWdOek85dUE4M29VQVU3WllrRFJVb3BVWktEa2V2SmRXU3pnUHFMMTlSNTlXZXFXT3dXdHpDTEw0MF9YWnVubXpvWVNZdnBPYUU5ZURyR0s?oc=5)
@@ -186,30 +186,30 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## ⭐ CELEB (9) — [all](CELEB.md)
 - **82** 🇺🇸 📹 **CNBC Anchor Named in Warren Buffett's Will** — A CNBC anchor was named in Warren Buffett's will and announced she is turning down the money.
   - Angle: CNBC Anchor Named In Warren Buffett's Will, And She’s Turning Down The Money · Show: photos
-  - 0 outlets · first report 32 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
+  - 0 outlets · first report 33 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
   - 3 outlets · first report 28 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **60** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
-  - 3 outlets · first report 9 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
+  - 3 outlets · first report 10 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
 - **60** 🇺🇸 📹 **Savannah Guthrie outfit change on TODAY** — Savannah Guthrie shocked co-stars with a mid-show outfit change and bold leopard look on the TODAY show.
   - Angle: Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch · Show: broadcast studio appearance
-  - 4 outlets · first report 5 h ago · [news](https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html)
+  - 4 outlets · first report 6 h ago · [news](https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html)
 - **57** 🇺🇸 **Brooke Shields husband Chris Henchy DWI arrest Hamptons** — Producer Chris Henchy, husband of Brooke Shields, was arrested in the Hamptons on misdemeanor DWI charges.
   - Angle: Brooke Shields’ Producer Husband Chris Henchy Arrested for DWI in the Hamptons · Show: mugshot and couple photos · Next: Court arraignment
-  - 12 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzJlQUlZZy1WQ1JyMWF6MHV0S095NDk2WUk1bGNBWHZvT1JIVWlLLWowYmV6ZkpoTENfNEZkSnNPczBfV01Ed1JnQ01kRllORHhIUTFXRWdoQzFVVktkQUlvUnpFdWo5ck1lNGVPcV9ZdlZISWJPbnI4S2NtcGtaOC0yYmFoRHlmT0NkVE5tWDRBczFrVG1mR2xoQ0tUNjU1eHhJa1JJZWxlV0tyQzZMcmRlMkNJaFZqTEE0NVU0OU5mdw?oc=5)
+  - 12 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzJlQUlZZy1WQ1JyMWF6MHV0S095NDk2WUk1bGNBWHZvT1JIVWlLLWowYmV6ZkpoTENfNEZkSnNPczBfV01Ed1JnQ01kRllORHhIUTFXRWdoQzFVVktkQUlvUnpFdWo5ck1lNGVPcV9ZdlZISWJPbnI4S2NtcGtaOC0yYmFoRHlmT0NkVE5tWDRBczFrVG1mR2xoQ0tUNjU1eHhJa1JJZWxlV0tyQzZMcmRlMkNJaFZqTEE0NVU0OU5mdw?oc=5)
 
 ## 📱 VIRAL (3) — [all](VIRAL.md)
 - **88** 🇺🇸 🎥 **Tesla Cybertruck bullet shield** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 10 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 11 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
 - **82** 🇺🇸 🎥 **Tesla Cybertruck shields bullets** — Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 10 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 11 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
 - **72** 🇺🇸 🎥 **SoCal police helicopter laser strike** — California police helicopter crew uses thermal video to help arrest a suspect who struck the aircraft with a laser.
   - Angle: Video Shows Laser Striking Southern California Police Helicopter; Suspect Arrested · Show: helicopter thermal laser video · Next: Arraignment
-  - 2 outlets · first report 21 h ago · YT best: KTLA 5 17K in 4.2h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZSdzN6b040MVMzLUZxa1c5bXRUeVZjVzFsZWZ1MXNTTk9iOVdIMWdYZmVEMThVcDgwSjlSb25qeEVuVmJNcWNicW82OUNLVlJXOWZZYnpHR2hZWnI3aXF1T0txbGJvdUlUZU1ZRTF4X3dPeThzVVNNcExtVGZDUmlOQdIBiAFBVV95cUxORnpNODFFaExlOWdiRzNGNTNjRE04ZF96dGFPQm40Q3BkTGpMbmppSHozUWFzRW5CX0ZjRi1HblVEWFF4cUhTUzlFSzIydGM5WVUxUWlyTHd1Ti0xbXVhUFVVRXB6WmFJVkxFRkRJQzBPeVJNNk1sbFl0MnlpcktzeGJQVHVxMmRk?oc=5)
+  - 2 outlets · first report 22 h ago · YT best: KTLA 5 17K in 4.2h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZSdzN6b040MVMzLUZxa1c5bXRUeVZjVzFsZWZ1MXNTTk9iOVdIMWdYZmVEMThVcDgwSjlSb25qeEVuVmJNcWNicW82OUNLVlJXOWZZYnpHR2hZWnI3aXF1T0txbGJvdUlUZU1ZRTF4X3dPeThzVVNNcExtVGZDUmlOQdIBiAFBVV95cUxORnpNODFFaExlOWdiRzNGNTNjRE04ZF96dGFPQm40Q3BkTGpMbmppSHozUWFzRW5CX0ZjRi1HblVEWFF4cUhTUzlFSzIydGM5WVUxUWlyTHd1Ti0xbXVhUFVVRXB6WmFJVkxFRkRJQzBPeVJNNk1sbFl0MnlpcktzeGJQVHVxMmRk?oc=5)
 
 ## 🦈 ANIMALS (5) — [all](ANIMALS.md)
 - **100** 🇺🇸 🎥 **Florida baby dies after raccoon attack at daycare** — An infant tragically dies following a raccoon attack at a Florida daycare, leading to arrests and a sheriff press conference.
@@ -217,32 +217,37 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 21 outlets · first report 42 h ago · YT best: Gulf Coast News 5K in 2.5h · [news](https://youtu.be/898KiMcHo6w)
 - **88** 🇺🇸 📹 **Florida daycare pet raccoon attack** — A 4-month-old baby girl died after being attacked by a pet raccoon at an unlicensed Florida home daycare.
   - Angle: Pet Raccoon Kills 4-Month-Old Girl at Florida Day Care; Sheriff’s Deputy and Wife Charged · Show: press conference and home · Next: Court arraignment
-  - 29 outlets · first report 42 h ago · YT best: WCNC 15K in 7.2h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2pGUXJ2R0YtQnU2cWl6ZFFPSHpGa2VLQURWYmp6R3FiYjB1bC0zWjhKSENzZ2VvOUdzdkZjU2p3ejYtcHMxbXNKcGVFUHBXZGxIbFRkeXI4SFNnN010S0gzYjFVZmNHUmV4bGl1aklGM0tZMWxqY1hRcEJXVDFQbkR4ZGEwZkZDZ1M0T3NEb2F1SDFoSHlTZ1habHN4NktaeDVjRlVHVE5haThS?oc=5)
+  - 29 outlets · first report 43 h ago · YT best: WCNC 15K in 7.2h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2pGUXJ2R0YtQnU2cWl6ZFFPSHpGa2VLQURWYmp6R3FiYjB1bC0zWjhKSENzZ2VvOUdzdkZjU2p3ejYtcHMxbXNKcGVFUHBXZGxIbFRkeXI4SFNnN010S0gzYjFVZmNHUmV4bGl1aklGM0tZMWxqY1hRcEJXVDFQbkR4ZGEwZkZDZ1M0T3NEb2F1SDFoSHlTZ1habHN4NktaeDVjRlVHVE5haThS?oc=5)
 - **62** 🇺🇸 📹 **FCC implements Lulu's Law shark alerts** — Following relentless advocacy, the FCC is implementing Lulu's Law nationwide to improve beach safety and shark warnings.
   - Angle: FCC Moves to Implement Lulu's Law Nationwide for Beach Shark Alerts · Show: beach safety signage · Next: Nationwide rollout of alert system
-  - 8 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmxhY1hxSDBoUjc5cElVVXE2RVJfZm5DZDRSeWphWE4ycnJCUXkxM2VCdXFnd2V4Nk9QY2JTR1JldkY0Z1l0Y1RHSDNMU3RfUmlwQnlBMmw5VWNXVS1jbGJWc3VVM2dqQjZXLVhOLUpPRU5vbEd6cnRLNThvV08ySGFFblLSAZgBQVVfeXFMUHhybGpzVDZKWG81TzEyTlUzbzVBZ0xJbGUzSkFMcERadWVYeko2UExkVEwyQUpvWGNpRG5BNXBjUXpwbFgzMUVtRzRWbE9aLUpHam45NER2SlpVekxyOThUVFlHODJwUFBzT3lORjhlWW9tbGtVSE1BTnBPX0tTYVVmdTBnWDJuM3QwbFdZS2dQYUJ1ekhZV3g?oc=5)
+  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmxhY1hxSDBoUjc5cElVVXE2RVJfZm5DZDRSeWphWE4ycnJCUXkxM2VCdXFnd2V4Nk9QY2JTR1JldkY0Z1l0Y1RHSDNMU3RfUmlwQnlBMmw5VWNXVS1jbGJWc3VVM2dqQjZXLVhOLUpPRU5vbEd6cnRLNThvV08ySGFFblLSAZgBQVVfeXFMUHhybGpzVDZKWG81TzEyTlUzbzVBZ0xJbGUzSkFMcERadWVYeko2UExkVEwyQUpvWGNpRG5BNXBjUXpwbFgzMUVtRzRWbE9aLUpHam45NER2SlpVekxyOThUVFlHODJwUFBzT3lORjhlWW9tbGtVSE1BTnBPX0tTYVVmdTBnWDJuM3QwbFdZS2dQYUJ1ekhZV3g?oc=5)
 - **56** 🇺🇸 📹 **Humpback whale Jones Beach** — A juvenile humpback whale washed ashore at Jones Beach State Park, marking the second dead whale on Long Island this month.
   - Angle: Dead Humpback Whale Washes Ashore at Jones Beach, Second This Month · Show: beached whale drone footage · Next: Necropsy results
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVG1sNE5jWEhIT1dCWE9yRWo5dzBFNmZySEZEQmZwaWVCM21SRU1janJDcHByZkVTYUpjYlNyeloyM21XZ3NPVGpSRFZJQzhPNlQxakk5c2RYeUNhSWEyWWQ3c245LVM4WFhiLU5CeEgyTlphMGctSDNteC1OODVTOTgtRFN5NXRsUlgzU0EteFJDa0dEektCTXZPaFItdnR5OGpyVUhYMFBOT0ZSS0hPNEVrQTh5NXpPUnB0d1N3MDhUTTBxOFJTdzBQdmNnUjhwWXZpTXdn?oc=5)
 - **45** 📹 **Vandalur Zoo escaped tiger recaptured** — A tiger that escaped from Chennai's Vandalur Zoo was recaptured after an eight-day search utilizing rescue drones and elephants.
   - Angle: Escaped Tiger Recaptured After 8-Day Search Near Vandalur Zoo · Show: zoo rescue search · Next: Internal zoo security review
-  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 6 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
 
 ## 🧗 SURVIVAL (3) — [all](SURVIVAL.md)
-- **78** 🇺🇸 🎥 🟢 open field **Missing Arizona man found alive near Black Canyon City** — A man who had been missing since Thanksgiving was found alive in poor health in a remote Arizona backcountry area near Black Canyon City.
-  - Angle: Man missing since Thanksgiving found alive in Arizona · Show: rescue personnel and backcountry · Next: Hospital recovery statement
-  - 11 outlets · first report 30 h ago · YT best: FOX 10 Phoenix 64K in 16.8h · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDBoQktBS1NmSTQydDNMWWdGSG5KVkIyazFXRWdSZFJRTXVZRVUzREdYUkFNeVh6V015ZWhIX1l0eV9vWnN1TjNjWWZWZ0N6QzV1bTlkZ1FVS3haOUlPRWZCeDlpUWFfWGNfdk9IYi0wa2RiajVLaTd4NnBTYi1nZzg2ZExESmg3WFNFMmxzaFZfellYT0xBSA?oc=5)
+- **78** 🇺🇸 🎥 🟢 open field **Missing Arizona man found alive** — A man missing in a remote Arizona backcountry area since Thanksgiving was found alive in poor health.
+  - Angle: Man Missing Since Thanksgiving Found Alive in Remote Arizona Backcountry · Show: backcountry rescue footage · Next: Hospital recovery statement
+  - 11 outlets · first report 31 h ago · YT best: FOX 10 Phoenix 64K in 16.8h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxORF9HU1hMd01xTzNyUi1vRDlaeHh6U2hEbUZDSzFtZnJIVU45akY5WGRQTDNSTC0wZGJlN1ZCcHRDaUxhRjZYVS1fMldEdXVFOThWWjFlQjZTcGl4eU5ndlc2STBOcjAtV1N3dUh3Qm9uWjNhTDlyT2NOakNXd2Ryekt1VmxJSEJ3bkEwT1pUOFRDTjDSAZgBQVVfeXFMUGxlNlVpdXN6M2lkNXk0ODAyNjdkYjVWNkJtQ0Y4QVB3alNISWY2dTY1MnF5ckxBcGg2TnRJd3FaaWNLNzF6TmhMNDRPUHJnU0lJQmtESEdhc3dDSWpCUlV0Q3g1dGFEcVRGWUdfT2loRGlqaElXb2VHa1FnVEptUV9qZ1dLNE5XRFlTanhwSUNtTUZSV0doaVQ?oc=5)
 - **66** 🇺🇸 📹 **Missing Arizona man found alive near Black Canyon City** — A man missing since Thanksgiving was found alive but in poor health in a remote Arizona backcountry area near Black Canyon City.
   - Angle: Missing Arizona Man Found Alive in Remote Backcountry After Since Thanksgiving · Show: search and rescue footage · Next: Hospital recovery update
-  - 5 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTTlleHdDUHpGOTJhQ2ZXUmNlNnoybW95MTlfX19TSkZibVFnYnJ4Q1d2Z1RKbUxYTjhrNmFoTkpIZ3h6Q1o4T3otYV9nZGdZemdFbUFJcjZINFZBclEtZ2wzQlhmZUZEUkNtR3BhVFlLdnpYbHlpRnZ4V0MzSl8xSWpsZ2stSXlZaTdtWTl4WDZ5bFR3LWZBOWYyMlNZdGZGMlM0cGNRc3dxRnNYcmFUUTZGSG9uYy1GN0p5M1BqUjhOZ0lBQmJEWVExQ0NkaVhEZWFTaVNCaWRFb09sOHQ1dw?oc=5)
+  - 5 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTTlleHdDUHpGOTJhQ2ZXUmNlNnoybW95MTlfX19TSkZibVFnYnJ4Q1d2Z1RKbUxYTjhrNmFoTkpIZ3h6Q1o4T3otYV9nZGdZemdFbUFJcjZINFZBclEtZ2wzQlhmZUZEUkNtR3BhVFlLdnpYbHlpRnZ4V0MzSl8xSWpsZ2stSXlZaTdtWTl4WDZ5bFR3LWZBOWYyMlNZdGZGMlM0cGNRc3dxRnNYcmFUUTZGSG9uYy1GN0p5M1BqUjhOZ0lBQmJEWVExQ0NkaVhEZWFTaVNCaWRFb09sOHQ1dw?oc=5)
 - **49** 🇺🇸 **Maine scallop diver missing Vinalhaven** — Maine Marine Patrol suspended the search for a missing scallop diver off Vinalhaven due to hazardous weather.
   - Angle: Search Suspended for Missing Scallop Diver Off Vinalhaven Coast · Show: coast guard search boats · Next: Search resumption update
   - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdEMtX3JpNVRMcVJRcFpmemJFaVlYVk1mbnMxQV91dW9sZkRrV2hPZ3E5UDVNcDlpNGQ5dHI5MVRKMGxUbGdYTUhaUk1qbWNJQ3F4bGNXN2lLMllxVnpqQmZPME8xQnhiMklmTFhGSEpubVRVZlpCUzIzVXNES1hnLVRreGdVUmV1T0gtWWoxbUVuZl9Yc2gtZ0NfNVZCTlhwaG04WnRVUXczbV9GQXJwXzdjcFo5dFpVLW5Bc0xyajA?oc=5)
 
+## 🛸 MYSTERY (1) — [all](MYSTERY.md)
+- **78** 🇺🇸 🎥 **1880 Lake Superior shipwreck discovery** — A ship that sank in Lake Superior in 1880 was discovered in remarkably good condition by researchers.
+  - Angle: 1880 Lake Superior Shipwreck Discovered in Remarkably Good Condition · Show: shipwreck sonar photos · Next: marine archaeologist press conference
+  - 35 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5)
+
 ## 💻 TECH (8) — [all](TECH.md)
 - **88** 🇺🇸 🎥 **Tesla Cybertruck shields shooting** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Father and Daughter From Dozens of Bullets · Show: surveillance footage · Next: suspect arrest
-  - 0 outlets · first report 10 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 11 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
 - **83** 🇺🇸 🟢 open field **Jensen Huang affairs scandal** — Nvidia CEO Jensen Huang faces public scrutiny following reports regarding personal conduct.
   - Angle: Nvidia CEO Jensen Huang Personal Scandal and Market Overhang · Show: photos of CEO · Next: corporate response
   - 5 outlets · first report 28 h ago · YT best: CNN 442K in 9.8h · [news](https://youtu.be/d-pA4J3XEoI)
@@ -251,7 +256,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 52 outlets · first report 45 h ago · YT best: CNN 304K in 9.3h · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
 - **57** 🇺🇸 **State systems cyberattacks** — The governors of Missouri and Virginia announced emergency actions following cyberattacks targeting state unemployment systems.
   - Angle: Governors of Missouri and Virginia Announce Emergency Actions Over Cyberattacks on State Unemployment Systems · Show: press conference · Next: investigation findings
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
+  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
 - **53** 🇺🇸 **mtg commander brackets** — Wizards of the Coast introduces sweeping bracket changes and unbans powerhouse cards in the biggest Magic: The Gathering Commander rules update in years.
   - Angle: Wizards of the Coast Issues Biggest Commander Rules Change in Years and Unbans Powerhouse Cards · Show: trading card artwork · Next: Rules committee follow-up statement
   - 3 outlets · first report 44 h ago · [news](https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned)
@@ -262,7 +267,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 41 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5)
 - **63** 🇺🇸 **FDA multi-cancer blood test approval** — The FDA grants its first historic approval to a multi-cancer early detection blood test for individuals aged 50 and older.
   - Angle: FDA Grants First Approval to Multicancer Detection Blood Test for Adults 50 and Older · Show: medical test graphics · Next: rollout details
-  - 4 outlets · first report 37 h ago · YT best: GRAIL 291 in 1.9h · [news](https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri)
+  - 4 outlets · first report 38 h ago · YT best: GRAIL 291 in 1.9h · [news](https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri)
 - **55** 🇺🇸 **Pennsylvania measles deaths** — Pennsylvania reports 2 new measles deaths, bringing the state total to 11 and national total to 20.
   - Angle: Pennsylvania Measles Outbreak Claims 2 More Lives As National Toll Hits 20 · Show: chart photos · Next: Health department weekly update
   - 24 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5)
@@ -273,34 +278,37 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 💰 MONEY (5) — [all](MONEY.md)
 - **53** 🇺🇸 **Brightspeed bankruptcy** — Brightspeed files for Chapter 11 bankruptcy securing $2.5 billion in restructuring loans.
   - Angle: Brightspeed files for Chapter 11 bankruptcy with $2.5 billion in restructuring debt · Show: corporate logo · Next: Bankruptcy court hearing
-  - 16 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5)
-- **45** 🇺🇸 **Tucson Phoenix lottery winners** — A Tucson resident claims a $6.5 million lottery ticket while other players win big prizes in Phoenix and North Texas.
-  - Angle: Tucson Resident Claims $6.5 Million Lottery Prize as Arizona and Texas See Big Wins · Show: lottery ticket winner photo
-  - 8 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
+  - 16 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5)
 - **45** 📹 **Matheesha Pathirana IPL auction record** — Mumbai Indians signed Matheesha Pathirana for a record-shattering ₹28 crore in the IPL auction history.
   - Angle: Mumbai Indians Shatter IPL Auction Record With ₹28 Crore Bid For Matheesha Pathirana · Show: auction room footage · Next: IPL tournament start
   - 33 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTJIRm9RZFJfYVBRUjFndVZFdU9fQ2I4OTZzZE1PTWlaODBTWng2SERCVlk1UzJjUlJkbXpTS3pOZU9kcHVidG1SeWFGSnNmZzdlZVNkcDlTLVE3UzNUcVA1T1cxRXFXRzJEVG1UOEN4NGEyTk12ZnpJT0o3QUxsU3hNWWw0WFBSMFJkVGZIWm5ZTmVVbnpVTlljdnNMVEVseDBNd2tUQ2RDejZ0cjJob0NDWm1GaVZuWWlzUW9sdzVkZFhwXzlWazI4d2I2Zw?oc=5)
 - **45** 📹 **Matheesha Pathirana IPL auction record** — Matheesha Pathirana breaks IPL auction record with a ₹28 crore signing by Mumbai Indians.
   - Angle: Matheesha Pathirana Breaks IPL Auction Record with ₹28 Crore Sign · Show: auction room footage · Next: IPL season start
   - 34 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWJ6Z2I4Y3VVcS10Z3FXZElzS2pxWkdUR3gwX2tKUVdHVUtLMFNkcG5kU2t4MktWcVgtY2lOM1BSekFPN0hHWUVEVXpIWVM2RUZkbU10bjFjYV9GaUx5MEZUdmh0a3FsNmN4Z3FBSHIyQk56ZXAwRGVzT1RDQ2tYeTZtV2tDM2w2Z2UybkYyb0xuMDdycXN6VHE0ZmZsVFJfSk1XQkVhOTJxcEZ0Vm5RTmVpOW1COGtsclE?oc=5)
+- **41** 🇺🇸 **Tucson Phoenix lottery winners** — A Tucson resident claims a $6.5 million lottery ticket while other players win big prizes in Phoenix and North Texas.
+  - Angle: Tucson Resident Claims $6.5 Million Lottery Prize as Arizona and Texas See Big Wins · Show: lottery ticket winner photo
+  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUnVvVzZUSWRubndTeW5GaTc1M1d2SmlaQUxOVElJbFJvZ0NQUVJXOERqN0hmbmF2cjZWX081TWJWWjltMlZmUmNqc190UVNhZ1dicEVSeWZpeUdKVUExeHZSOENDNHU3bTZ3LV9KMkZOWWtsRmVXOHdKS1ZnWmZhcUNwTnF2ZHZhWkpCZHNTckNlTlRkRE9lQjFCSi13Zw?oc=5)
 - **41** 🇺🇸 **Arizona lottery jackpot win** — A Tucson resident claims a $6.5 million Arizona Lottery jackpot win.
   - Angle: Lottery player in Arizona just won $6.5 million jackpot · Show: lottery ticket photos · Next: Winner press conference
-  - 25 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1NIbVNydV9NeFQwaTNIS2lxWmNqLUJOb0FZanBMZmFzOXdUR0xZZ3JFWjJyZmQyaFVwQVl1dVdHSUNRNEJGc0FDQUs5SlVWRUN0d05CU2VWWFY4cTdOU19JMlR2NFQxTE84Rnl3WFJxT2JLTnlqcHh4blhwSl9lU2U1eXdVTmRueUdEOFhveXNNNXRqTHItNEk0V0VPZmN1czNkYVNWVUFCd1JjT2JydklVNmdJdV9wRVU4UVpSaHFaVWVoNVlmTVUyVEFid3VWWFBkWElSUHBRWHBiMHNCOXZIVHMteWc?oc=5)
+  - 25 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1NIbVNydV9NeFQwaTNIS2lxWmNqLUJOb0FZanBMZmFzOXdUR0xZZ3JFWjJyZmQyaFVwQVl1dVdHSUNRNEJGc0FDQUs5SlVWRUN0d05CU2VWWFY4cTdOU19JMlR2NFQxTE84Rnl3WFJxT2JLTnlqcHh4blhwSl9lU2U1eXdVTmRueUdEOFhveXNNNXRqTHItNEk0V0VPZmN1czNkYVNWVUFCd1JjT2JydklVNmdJdV9wRVU4UVpSaHFaVWVoNVlmTVUyVEFid3VWWFBkWElSUHBRWHBiMHNCOXZIVHMteWc?oc=5)
 
 ## 🔬 SCIENCE (2) — [all](SCIENCE.md)
 - **51** 🇺🇸 **New US land mammal discovery Colorado** — Scientists at CU discovered a new species of shrew in Colorado's mountains, marking the first new US land mammal discovery in over 80 years.
   - Angle: First New US Land Mammal in 8 Decades Discovered in Colorado Mountains · Show: new shrew specimen photos · Next: Scientific paper publication
-  - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1JYkdrYURiOEI4dXhlT0ZGR3ExUTlraVFpLTN0LUFPbWxTOU9BemkxaFo0cUQyRjVNOGdnRnBsUnNiS3czQnRSZ1A1ckJ6RVNjYlZNOTJtaXNIZ0ZvaEk2ZU5ZQlhSdnRBaDVQa3ZEa3RBWWV5Sm93?oc=5)
+  - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1JYkdrYURiOEI4dXhlT0ZGR3ExUTlraVFpLTN0LUFPbWxTOU9BemkxaFo0cUQyRjVNOGdnRnBsUnNiS3czQnRSZ1A1ckJ6RVNjYlZNOTJtaXNIZ0ZvaEk2ZU5ZQlhSdnRBaDVQa3ZEa3RBWWV5Sm93?oc=5)
 - **51** 🇺🇸 **New short-armed dinosaur species discovery** — Paleontologists have discovered a new species of meat-eating dinosaur characterized by unexpectedly short arms.
   - Angle: New Species of Meat-Eating Dinosaur with 'Unexpectedly Short Arms' Discovered · Show: dinosaur fossil illustration · Next: Fossil display announcement
-  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTl1U1IteHYzYTJETV92Q0JZdEVCTDdUSXVNMmNTVVBNRF81V0J4TmY2cTlNOG9LM3pVd281aExfQWdxME9QT0N5aWNmVnlhWHFEU2xNcTdIUFpKdDZkMVVLbEtHYWhlX3FTdHM5RXJWZDNtZGdoWEtMQTY5R2pkdGlhV0gzNEdjZXhYbFRFV0IzVko5MW5FeFphbnZ4RFluQUtMRGpLcHR3UmRqSFB4VTlwQ3Y1QVVZVkwyeWhoWVIzRFFDaHJCTTlhZWZBYjF3eHFMajgzbUFhbmhYWEUtQlZFUVBuaXcyZGc?oc=5)
+  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTl1U1IteHYzYTJETV92Q0JZdEVCTDdUSXVNMmNTVVBNRF81V0J4TmY2cTlNOG9LM3pVd281aExfQWdxME9QT0N5aWNmVnlhWHFEU2xNcTdIUFpKdDZkMVVLbEtHYWhlX3FTdHM5RXJWZDNtZGdoWEtMQTY5R2pkdGlhV0gzNEdjZXhYbFRFV0IzVko5MW5FeFphbnZ4RFluQUtMRGpLcHR3UmRqSFB4VTlwQ3Y1QVVZVkwyeWhoWVIzRFFDaHJCTTlhZWZBYjF3eHFMajgzbUFhbmhYWEUtQlZFUVBuaXcyZGc?oc=5)
 
-## 🎖 MILITARY (1) — [all](MILITARY.md)
+## 🎖 MILITARY (2) — [all](MILITARY.md)
+- **58** 📹 **Romanian F16 shoots down mystery balloon** — A Romanian Air Force F-16 intercepted and shot down a mystery weather balloon after it crossed nearly the entire country.
+  - Angle: Romanian F-16 shoots down mystery balloon after cross-country chase · Show: fighter jet photos · Next: Military briefing
+  - 3 outlets · first report 19 h ago · [news](https://airlive.net/military/2026/12/16/romanian-f-16-shoots-down-mystery-balloon-after-chase-across-the-country/)
 - **45** 📹 **Six Army personnel injured in Ramban road accident** — Six army personnel sustained injuries when their vehicle plunged into a deep gorge in Ramban, Jammu and Kashmir.
   - Angle: 6 Army Personnel Injured As Vehicle Plunges Into Gorge in Ramban · Show: wreckage in gorge
-  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUUlDMnFYcWtldUxlcVJtTmlTOUUyMXJYYThGSkdfdkZvWF9vbERNX2t2OWdqdzZoYnhjRThPeWktMzlzT0RGTndDemxObHlQc2JOLThkbzZZR25XTHRaYnVNTjg3U0V5cGJLcURYSk5jS3ZQLWxTR0J6MVJaVzFEZVpTeUtjaUVrYnNiaERyUmt0X3ZwTXc?oc=5)
+  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUUlDMnFYcWtldUxlcVJtTmlTOUUyMXJYYThGSkdfdkZvWF9vbERNX2t2OWdqdzZoYnhjRThPeWktMzlzT0RGTndDemxObHlQc2JOLThkbzZZR25XTHRaYnVNTjg3U0V5cGJLcURYSk5jS3ZQLWxTR0J6MVJaVzFEZVpTeUtjaUVrYnNiaERyUmt0X3ZwTXc?oc=5)
 
 ## 📰 OTHER (1) — [all](OTHER.md)
 - **43** 🇺🇸 **WCCO anchors retirement** — Husband-and-wife co-anchors Amelia Santaniello and Frank Vascellaro announced they will retire together after over 20 years on the air at WCCO.
   - Angle: Longtime WCCO Co-Anchors Amelia Santaniello and Frank Vascellaro Announce Retirement · Show: news anchor retirement announcement · Next: Final news broadcast farewell
-  - 3 outlets · first report 22 h ago · [news](https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station)
+  - 3 outlets · first report 23 h ago · [news](https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station)
