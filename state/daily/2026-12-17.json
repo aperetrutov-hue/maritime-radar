@@ -1,5 +1,5 @@
 {
- "ai_calls": 333,
+ "ai_calls": 370,
  "alerts": [],
  "blocked": [
   {
@@ -2065,6 +2065,27 @@
    "score": 55,
    "story": "lake-superior-wreck-tom-boy",
    "title": "Searchers Looking for a Missing Air Force Jet Found a Wooden Ship That Sank in 1880 Instead",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Djibouti and French forces search for seven missing after tanker MT Lilac sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "jema-tanker-blast-investigation",
+   "title": "Police say some Jema blast victims were filming before the tanker exploded",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "terre-haute-missing-teen",
+   "title": "Search Continues for Missing Terre Haute 17-Year-Old",
    "us": true
   }
  ],
