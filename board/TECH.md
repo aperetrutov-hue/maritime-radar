@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 13:36 Vilnius
+# News board — Thu 17 Dec 13:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBMVnNUbEEtU05jQVZPZWlwbExxU0FPek5GNVJ3YV84RDB6VlBEZDZRTS1oTHlzT2h0azFFcUxxbVNLbEhJUWNHcnlENFpVS1JBaUEyWUJRLTN2WTV2U2pYVFhkRlhFQTBsdWVUZnJ4OG5QMWdRZ1Q0ZWsxTGxidlk?oc=5)
 - **60** 🇺🇸 📹 **Unauthorized drone near Trump National Doral** — The Secret Service investigates an unauthorized drone incident near Trump National Doral following the G20 Summit.
   - Angle: Secret Service investigates unauthorized drone near Trump National Doral · Show: Trump National Doral · Next: Secret Service investigation report
-  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
+  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
 - **57** 🇺🇸 **State systems cyberattacks** — The governors of Missouri and Virginia announced emergency actions following cyberattacks targeting state unemployment systems.
   - Angle: Governors of Missouri and Virginia Announce Emergency Actions Over Cyberattacks on State Unemployment Systems · Show: press conference · Next: investigation findings
   - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)

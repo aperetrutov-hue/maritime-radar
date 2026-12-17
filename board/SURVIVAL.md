@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 13:36 Vilnius
+# News board — Thu 17 Dec 13:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **78** 🇺🇸 🎥 🟢 open field **Arizona missing man rescue** — A man missing in the Arizona backcountry since Thanksgiving was found alive in poor health with the help of off-roaders.
-  - Angle: Man Missing Since Thanksgiving Found Alive in Arizona Wilderness · Show: rescue operation photos · Next: First interview with survivor
-  - 16 outlets · first report 35 h ago · YT best: FOX 10 Phoenix 64K in 16.8h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxORF9HU1hMd01xTzNyUi1vRDlaeHh6U2hEbUZDSzFtZnJIVU45akY5WGRQTDNSTC0wZGJlN1ZCcHRDaUxhRjZYVS1fMldEdXVFOThWWjFlQjZTcGl4eU5ndlc2STBOcjAtV1N3dUh3Qm9uWjNhTDlyT2NOakNXd2Ryekt1VmxJSEJ3bkEwT1pUOFRDTjDSAZgBQVVfeXFMUGxlNlVpdXN6M2lkNXk0ODAyNjdkYjVWNkJtQ0Y4QVB3alNISWY2dTY1MnF5ckxBcGg2TnRJd3FaaWNLNzF6TmhMNDRPUHJnU0lJQmtESEdhc3dDSWpCUlV0Q3g1dGFEcVRGWUdfT2loRGlqaElXb2VHa1FnVEptUV9qZ1dLNE5XRFlTanhwSUNtTUZSV0doaVQ?oc=5)
+- **78** 🇺🇸 🎥 🟢 open field **Man missing since Thanksgiving found in Arizona** — A man missing in the Arizona backcountry since Thanksgiving was found alive near Black Canyon City in poor health.
+  - Angle: Man Missing Since Thanksgiving Found Alive in Poor Health in Arizona Wilderness · Show: rescue helicopter footage · Next: Hospital condition update
+  - 18 outlets · first report 35 h ago · YT best: FOX 10 Phoenix 64K in 16.8h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHJPZnVLcGYwdzdLMGdsQm9Idk5YWFRrTTRoeU9lU29jOFBNTVY0ZHM4VTc0dVhSTkZpZ0pjR2REZXo5RW9vVUNxY3NCWDRtems0X0pVUHpfenpXYUYybGM5UGx3anhGSjdMaXBKQnA2Y3Q2ajJWRDkxVy1YbTdhdDJGOXlxbUdub09HMzV0UGJqLVFvVThnVnFBZnp4TVdxSEp4VWhXMHR4MjFMa0ZrS0VtVGRfaVN2azhTR25iY9IBvwFBVV95cUxNaHJPZnVLcGYwdzdLMGdsQm9Idk5YWFRrTTRoeU9lU29jOFBNTVY0ZHM4VTc0dVhSTkZpZ0pjR2REZXo5RW9vVUNxY3NCWDRtems0X0pVUHpfenpXYUYybGM5UGx3anhGSjdMaXBKQnA2Y3Q2ajJWRDkxVy1YbTdhdDJGOXlxbUdub09HMzV0UGJqLVFvVThnVnFBZnp4TVdxSEp4VWhXMHR4MjFMa0ZrS0VtVGRfaVN2azhTR25iYw?oc=5)
 - **66** 🇺🇸 📹 **Missing Arizona man found alive near Black Canyon City** — A man missing since Thanksgiving was found alive but in poor health in a remote Arizona backcountry area near Black Canyon City.
   - Angle: Missing Arizona Man Found Alive in Remote Backcountry After Since Thanksgiving · Show: search and rescue footage · Next: Hospital recovery update
   - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTTlleHdDUHpGOTJhQ2ZXUmNlNnoybW95MTlfX19TSkZibVFnYnJ4Q1d2Z1RKbUxYTjhrNmFoTkpIZ3h6Q1o4T3otYV9nZGdZemdFbUFJcjZINFZBclEtZ2wzQlhmZUZEUkNtR3BhVFlLdnpYbHlpRnZ4V0MzSl8xSWpsZ2stSXlZaTdtWTl4WDZ5bFR3LWZBOWYyMlNZdGZGMlM0cGNRc3dxRnNYcmFUUTZGSG9uYy1GN0p5M1BqUjhOZ0lBQmJEWVExQ0NkaVhEZWFTaVNCaWRFb09sOHQ1dw?oc=5)

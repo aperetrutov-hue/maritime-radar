@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 13:36 Vilnius
+# News board — Thu 17 Dec 13:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,6 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Savannah Guthrie outfit change on TODAY** — Savannah Guthrie shocked co-stars with a mid-show outfit change and bold leopard look on the TODAY show.
   - Angle: Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch · Show: broadcast studio appearance
   - 4 outlets · first report 10 h ago · [news](https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html)
+- **53** **Sex Pistols star hospitalized** — Sex Pistols star Steve Jones, 71, was rushed to the hospital with health issues minutes before a scheduled stage appearance.
+  - Angle: Sex Pistols Guitarist Steve Jones Rushed to Hospital, Canceling Gig · Show: archive band photos · Next: hospital health update
+  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
 - **51** 📹 **Home and Away star charged with rape** — A former Home and Away soap star appeared in court facing severe charges of rape and torture.
   - Angle: Former Home and Away Star Faces Court Charged With Rape and Torture · Show: court exterior footage · Next: Next court appearance
   - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZalUyejBhRFJUMTdoTHJmemFraFdBaGRVVEFFRTJBWDB4NEdOZjk4Z0VnZ2J3blphRTlj?oc=5)

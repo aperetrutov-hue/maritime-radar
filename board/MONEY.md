@@ -1,9 +1,9 @@
-# News board — Thu 17 Dec 13:36 Vilnius
+# News board — Thu 17 Dec 13:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor was named in Warren Buffett's will and declined the money.
+- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor was named in Warren Buffett's will and turned down the money.
   - Angle: CNBC Anchor Named In Warren Buffett's Will, And She’s Turning Down The Money · Show: photos
   - 0 outlets · first report 37 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **45** 📹 **Matheesha Pathirana IPL auction record** — Matheesha Pathirana breaks IPL auction record with a ₹28 crore signing by Mumbai Indians.
