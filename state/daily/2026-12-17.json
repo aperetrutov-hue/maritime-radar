@@ -1,5 +1,5 @@
 {
- "ai_calls": 427,
+ "ai_calls": 439,
  "alerts": [],
  "blocked": [
   {
@@ -576,6 +576,11 @@
    "conf": 90,
    "reason": "Directly follows the sinking of the tanker off Djibouti after being hit by a projectile.",
    "title": "Two Indians among four missing after Dominica-flagged ship sinks off Djibouti"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: Why Is Japan Investing Billions in the Philippines?"
   }
  ],
  "items": [
@@ -2355,6 +2360,104 @@
    "score": 25,
    "story": "holland-america-half-moon-cay-anniversary",
    "title": "How to Get the Most Out Of Your Day at Holland America’s Expanded RelaxAway Half Moon Cay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "us-91-commercial-vehicle-crash",
+   "title": "Man killed in commercial vehicle crash on northbound US-91 in Chubbuck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "banderas-bay-rock-removal",
+   "title": "Company ordered to conduct technical study to remove tons of rock they placed along Banderas Bay beach",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Releases Preliminary Report in Learjet 60 N722BD Crash in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cavaliers-spurs-trade-rumor",
+   "title": "Cavaliers solution to Evan Mobley trade is targeting Stephon Castle on the Spurs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "viking-sjofn-delivery",
+   "title": "Viking Fleet Grows with Addition of 190-Guest Sjofn",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dart-accident-ntsb-report",
+   "title": "NTSB Determines Probable Cause of 2025 DART Accident",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Japan’s Asuka Cruise Cancels Nine Asuka II Departures",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mystic-cruises-abb-power",
+   "title": "Mystic Cruises picks ABB power, propulsion and automation package for new expedition yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "dali-key-bridge",
+   "title": "Maryland Opens Bids for Key Bridge South Land Approach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "seabourn-encore-dry-dock",
+   "title": "Seabourn Encore completes 2-week dry dock with fleetwide upgrades",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "big-sur-hiker-ocean-search",
+   "title": "Massive ocean search triggered after sighting of hiker who vanished while camping in Big Sur",
    "us": true
   }
  ],
