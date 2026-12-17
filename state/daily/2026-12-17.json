@@ -1,5 +1,5 @@
 {
- "ai_calls": 108,
+ "ai_calls": 109,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 80,
    "reason": "Pirates boarding off Yemen in a known conflict-adjacent shipping lane",
    "title": "Bulk Carrier Fortunelit Boarded by Pirates off Yemen; Crew Regains Control"
+  },
+  {
+   "conf": 85,
+   "reason": "Ship sinks in the Gulf of Aden, a major conflict zone for Houthi shipping attacks and regional naval conflict.",
+   "title": "2 Indian nationals missing after Chinese-flagged ship sinks in Gulf of Aden: Shipping Minister Sonowal"
   }
  ],
  "items": [
@@ -759,6 +764,13 @@
    "score": 10,
    "story": "firefighter-sets-roadside-grass-fire",
    "title": "Firefighter Sets Roadside Grass on Fire in Unusual Bid to Help Flowers Grow",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'",
    "us": true
   }
  ],

@@ -13035,15 +13035,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
    "NTSB releases preliminary report on Learjet crash",
    "NTSB Finds Florida Learjet Broke Apart Midair",
    "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence, NTSB finds",
    "NTSB Reveals Learjet Broke Apart During Florida Crash",
-   "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals"
+   "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+   "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T04:20:47+00:00",
+  "last_seen": "2026-12-17T04:30:48+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
    "published": "2026-12-17T00:17:51+00:00",
@@ -13132,6 +13132,11 @@
     "published": "2026-12-16T21:22:25+00:00",
     "source": "Yahoo News Singapore",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T23:41:23+00:00",
+    "source": "The Sun",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13147,7 +13152,8 @@
    "Yahoo",
    "NBC 6 South Florida",
    "Limapagi",
-   "NBC News"
+   "NBC News",
+   "The Sun"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
