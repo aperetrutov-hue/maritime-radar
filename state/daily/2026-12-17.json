@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 97,
  "alerts": [],
  "blocked": [
   {
@@ -643,6 +643,55 @@
    "story": "hybrid-windfarm-sov-launch",
    "title": "Indian yard launches two new hybrid windfarm SOVs",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "padma-river-bus-ferry-terminal",
+   "title": "Passenger bus falls into Padma River at Daulatdia Ferry Terminal in Bangladesh",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "doordash-driver-arrested-speeding",
+   "title": "Doordash Driver Arrested After Being Clocked at 100MPH With an 86-Year-Old Passenger",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "laguardia-air-traffic-controllers-fired",
+   "title": "Two LaGuardia controllers fired for leaving tower early on night of fatal runway crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Reveals Learjet Broke Apart During Florida Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mcdermott-harriet-alpha-decommissioning",
+   "title": "McDermott completes decommissioning of Santos’ Harriet Alpha platform off Western Australia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "bread-recall-several-states",
+   "title": "Bread recalled in several states",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "kaufman-county-plane-crash-report",
+   "title": "NTSB releases preliminary report of Kaufman County plane crash that killed 2 flight instructors",
+   "us": true
   }
  ],
  "morning_sent": false,
