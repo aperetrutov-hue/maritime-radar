@@ -1,5 +1,5 @@
 {
- "ai_calls": 212,
+ "ai_calls": 213,
  "alerts": [],
  "blocked": [
   {
@@ -1457,6 +1457,13 @@
    "score": 40,
    "story": "carmel-man-in-water-search",
    "title": "Coast Guard, partners search for man in water off Carmel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
    "us": true
   }
  ],
