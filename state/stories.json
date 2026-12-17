@@ -1947,6 +1947,39 @@
   "topic": "Bus rams oil tanker",
   "us": false
  },
+ "astraea-marine-stoic-usv": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Exclusive: Astraea Marine readies Stoic USV for pre-production"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVo4ZmEzZ0NUcmlDYWppcDJVNWJ2RWp6VjFpb3d2Y09SLU9YcXM4eUtaVVVjWjNLS0U5cGVxUVpSeDJ0S3hhd0hCd3pZeHBtY2NOOUtFN1RGeVBuaHVMLThnZVVEMGhLUGh0MGN5YUVIX2U3WkFEcTB6Z0oyOGthaHJjTlByODkyR2tfajVTZ0RDMVhoaVE?oc=5",
+   "published": "2026-12-17T11:18:17+00:00",
+   "title": "Exclusive: Astraea Marine readies Stoic USV for pre-production"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVo4ZmEzZ0NUcmlDYWppcDJVNWJ2RWp6VjFpb3d2Y09SLU9YcXM4eUtaVVVjWjNLS0U5cGVxUVpSeDJ0S3hhd0hCd3pZeHBtY2NOOUtFN1RGeVBuaHVMLThnZVVEMGhLUGh0MGN5YUVIX2U3WkFEcTB6Z0oyOGthaHJjTlByODkyR2tfajVTZ0RDMVhoaVE?oc=5",
+  "names": [],
+  "one_line": "Astraea Marine is preparing its Stoic uncrewed surface vessel for pre-production.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:18:17+00:00",
+    "source": "DSEI Gateway",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "DSEI Gateway"
+  ],
+  "title": "Exclusive: Astraea Marine readies Stoic USV for pre-production",
+  "topic": "Stoic USV pre-production",
+  "us": true
+ },
  "astronomers-spot-black-holes": {
   "alerted": null,
   "big_sent": false,
@@ -4002,40 +4035,6 @@
   "topic": "Bonners Ferry park fire",
   "us": true
  },
- "bound4blue-model-1-esail": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-10T14:45:04+00:00",
-  "headlines": [
-   "bound4blue Introduces Model 1 eSAIL"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T14:45:04+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/boundblue-introduces-model-esail-544965",
-   "published": "2026-12-10T14:37:22+00:00",
-   "title": "bound4blue Introduces Model 1 eSAIL"
-  },
-  "link": "https://www.marinelink.com/news/boundblue-introduces-model-esail-544965",
-  "names": [],
-  "one_line": "bound4blue has introduced the Model 1 eSAIL designed to provide commercial and environmental benefits to smaller vessels.",
-  "recent": [
-   {
-    "published": "2026-12-10T14:37:22+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "bound4blue Introduces Model 1 eSAIL",
-  "topic": "New eSAIL wind propulsion model",
-  "us": false
- },
  "bournemouth-fatal-crash-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -4443,6 +4442,41 @@
   "topic": "road traffic crash Bristol",
   "us": false
  },
+ "british-sub-tanker-collision-gibraltar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T15:50:32+00:00",
+  "brk_score": 85,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
+  ],
+  "hot": "british-sub-tanker-collision-gibraltar",
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
+   "published": "2026-12-17T06:20:39+00:00",
+   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjFkdWxZTmlidDJoV2lZSk80ZFdCMkRJT3JNcFY5b2RRc3VaaDc3Q29yN0lvU2hzenZvQmtNUk5HZVJPbE5pUGJTay1GbVFubHJfTUJCWlBYTHFLLU9UUWdESF9tQkhscUo3NmZBVFhTM01KdDM4bU5YQTBLZzVabjJva2tFZw?oc=5",
+  "names": [],
+  "one_line": "A British nuclear submarine collided with a tanker in Gibraltar.",
+  "recent": [
+   {
+    "published": "2026-12-17T06:20:39+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
+  "topic": "Submarine and tanker collision",
+  "us": true
+ },
  "britoil-acquires-seacor-marine": {
   "alerted": null,
   "big_sent": false,
@@ -4644,6 +4678,33 @@
   ],
   "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m.",
   "topic": "Nuclear plant emergency drill",
+  "us": true
+ },
+ "brunswick-county-ocean-highway-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Crash disrupts traffic along Ocean Highway in Brunswick County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd29fS0xGRnNvaG1BdFJWUFcyNXpDVGFXU08zQ2h5cWMzSzBwSTBqbHpoLUdpVEZ6Q0V4RkxCNE02aUY2UVRyWko2VXhNX19WcFR3S2JKQXIzWk9mV1E1Q2NIcGtzVWJOclA0Q1lqS3Qyc1VITTZOZVZTSGQ3VGtqOWc2d3l6OVpiLUxVN242TERiYmgySlQ0aWI3OEhuZ256NmpUSngxUWl6ZmdFSnNwNllhekx0Zw?oc=5",
+   "published": "2026-12-16T16:38:02+00:00",
+   "title": "Crash disrupts traffic along Ocean Highway in Brunswick County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd29fS0xGRnNvaG1BdFJWUFcyNXpDVGFXU08zQ2h5cWMzSzBwSTBqbHpoLUdpVEZ6Q0V4RkxCNE02aUY2UVRyWko2VXhNX19WcFR3S2JKQXIzWk9mV1E1Q2NIcGtzVWJOclA0Q1lqS3Qyc1VITTZOZVZTSGQ3VGtqOWc2d3l6OVpiLUxVN242TERiYmgySlQ0aWI3OEhuZ256NmpUSngxUWl6ZmdFSnNwNllhekx0Zw?oc=5",
+  "names": [],
+  "one_line": "A traffic crash disrupted vehicles along Ocean Highway in Brunswick County.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Crash disrupts traffic along Ocean Highway in Brunswick County",
+  "topic": "Traffic crash Ocean Highway",
   "us": true
  },
  "buffalo-main-street-vacant-building-fire": {
@@ -8761,40 +8822,6 @@
   "topic": "Connacht vs Exeter rugby match",
   "us": false
  },
- "constellation-foresea-merger": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-10T15:23:49+00:00",
-  "headlines": [
-   "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeEtNek5LbzJxbm9YTzhFQ1E4S0UyVHZ5bWhkUmdNQUlsWDJZUnlfVEdGeE1uMHlvektVR09OdnE4Ui0wVXhlVjJrMlZWMnpFenRPRHVqdFNKUjdBOThYR0lCQmRyMDkzeExNZkdubUZzTXZTY0dEUmQ2bjJpTFpoRm8waDV5QjlxWTlQTlN3SGpzdWZhZVZ0LS1jRW1DdDdyQjFlbjFFc3hfMDZhd3dvd3dUc1g2OUR5a0x6eFNYMFdkS0stN0xmeEkxRzI5WXUxQjJpRWR4TDdZeVpKS25XSlRzdFpRYy1rVXd1eTlPS05zLTlOb3FlMw?oc=5",
-   "published": "2026-12-10T09:13:34+00:00",
-   "title": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeEtNek5LbzJxbm9YTzhFQ1E4S0UyVHZ5bWhkUmdNQUlsWDJZUnlfVEdGeE1uMHlvektVR09OdnE4Ui0wVXhlVjJrMlZWMnpFenRPRHVqdFNKUjdBOThYR0lCQmRyMDkzeExNZkdubUZzTXZTY0dEUmQ2bjJpTFpoRm8waDV5QjlxWTlQTlN3SGpzdWZhZVZ0LS1jRW1DdDdyQjFlbjFFc3hfMDZhd3dvd3dUc1g2OUR5a0x6eFNYMFdkS0stN0xmeEkxRzI5WXUxQjJpRWR4TDdZeVpKS25XSlRzdFpRYy1rVXd1eTlPS05zLTlOb3FlMw?oc=5",
-  "names": [],
-  "one_line": "Constellation and Foresea merge to create a major offshore floater driller.",
-  "recent": [
-   {
-    "published": "2026-12-10T09:13:34+00:00",
-    "source": "Offshore Energy",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Offshore Energy"
-  ],
-  "title": "Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog",
-  "topic": "Offshore driller merger",
-  "us": false
- },
  "container-fire-lessons-cssf-meeting": {
   "alerted": null,
   "big_sent": false,
@@ -9098,58 +9125,6 @@
   "topic": "Methanol dual-fuel Aframax tanker",
   "us": false
  },
- "cosco-shipping-methanol-containership": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-09T18:14:49+00:00",
-  "headlines": [
-   "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-   "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China",
-   "China Names 24,168 TEU Methanol Dual-Fuel Containership COSCO Shipping Pride At Dalian",
-   "Cosco Shipping Development signs $200m container ship order backed by 15-year charters"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVUhXY05UMUg0eUN2dmxveFFGQ1p1R3EtQTcyYkRZUUp4eTRFRUwtdjdOTWUxbkc3ZlBwRjUyYXNkcHJkeHFOOFFZNk1MTGU0Q18zWXdfU3dEd0xoejZxVWQxbmZ2ZWVOS1E2WWN3Qzl3NEdzVzh2a3dFYzJoRG9MVXBtVVVzbUo3b0ZFUjQtTHhUZUNTRzBQYm1WVG9fZjc5bDlOa1dmSHc1S1Q5RGtiUHVpTy1hSTIwZDNHRFRKdHBBYlBvQmFVMElFcEkwSjZVQV94YWlB?oc=5",
-   "published": "2026-12-10T14:53:45+00:00",
-   "title": "Cosco Shipping Development signs $200m container ship order backed by 15-year charters"
-  },
-  "link": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
-  "names": [
-   "COSCO Shipping Pride"
-  ],
-  "one_line": "COSCO Shipping names its first ultra-large methanol dual-fuel containership.",
-  "recent": [
-   {
-    "published": "2026-12-10T05:01:28+00:00",
-    "source": "Ship & Bunker",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T12:18:26+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-10T14:53:45+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain",
-   "Ship & Bunker",
-   "Marine Insight",
-   "TradeWinds News"
-  ],
-  "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-  "topic": "Giant methanol containership naming",
-  "us": false
- },
  "cosmoledo-explorer-yacht-design": {
   "alerted": null,
   "big_sent": false,
@@ -9183,42 +9158,6 @@
   "title": "A first look at 66m Cosmoledo explorer yacht’s new design",
   "topic": "Cosmoledo explorer yacht design",
   "us": false
- },
- "costa-deliziosa-new-york": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-10T15:23:49+00:00",
-  "headlines": [
-   "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk1MbVA2MlkwVlkzNG1SVG9QYWRJVEM5S19NRXcxTTl2c2FJQWVURXVnWk5XTHkzUy1RZExkQ29DZ2Z3MzNJa3pMc19DbkhOVTRiS2t1X0trWkQ4NE51UlBUcGxpRVI4Q2FjcDhtUjJxeVhLX0R5c050Q2xVWDdVRURaY3dFSFNUNTJhS3ZwMGZ1cWJwRU9PSEFVQ05la3pLT1BWZjFYZGJLZw?oc=5",
-   "published": "2026-12-10T12:50:04+00:00",
-   "title": "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk1MbVA2MlkwVlkzNG1SVG9QYWRJVEM5S19NRXcxTTl2c2FJQWVURXVnWk5XTHkzUy1RZExkQ29DZ2Z3MzNJa3pMc19DbkhOVTRiS2t1X0trWkQ4NE51UlBUcGxpRVI4Q2FjcDhtUjJxeVhLX0R5c050Q2xVWDdVRURaY3dFSFNUNTJhS3ZwMGZ1cWJwRU9PSEFVQ05la3pLT1BWZjFYZGJLZw?oc=5",
-  "names": [
-   "Costa Deliziosa"
-  ],
-  "one_line": "The Costa Deliziosa made an overnight stop in New York City during its world cruise.",
-  "recent": [
-   {
-    "published": "2026-12-10T12:50:04+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Costa Deliziosa Makes Overnight Stop in New York City on Its 139-Day World Cruise",
-  "topic": "Cruise ship visits New York",
-  "us": true
  },
  "costa-favolosa-passenger-missing-st-kitts": {
   "alerted": "2026-12-13T23:42:22+00:00",
@@ -9369,6 +9308,41 @@
   "title": "Coweta County high school student detained after alleged threats, district says",
   "topic": "Student detained for threats",
   "us": true
+ },
+ "coxs-bazar-coast-guard-raid": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T15:50:32+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "16 arrested with stolen goods worth Tk 1.99cr in Coast Guard raid in Cox’s Bazar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDlhc2lyUmlJemhTdlBhbDdNZUVSU3FfcFlGa3dqdUJPMFJ2Y1UyTXBzZU1TM2JXdVFJNXhLbURpcm1mdEt3VGdQazlxZmFFLUZ1ckRaMW9hSTlYUVRUOWVjMWpQVFI3aDNjV0RFUUNyMEtxRGIxWkxLeDlsNkVOWk5CYnNEcVg0Ym5MX3FocmpHd3Z2aUJUV0dDMVZIa1JmMGowbFdhRzdzYkRXQ0xQblprdUNPZ25JWlFHLQ?oc=5",
+   "published": "2026-12-17T13:28:15+00:00",
+   "title": "16 arrested with stolen goods worth Tk 1.99cr in Coast Guard raid in Cox’s Bazar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDlhc2lyUmlJemhTdlBhbDdNZUVSU3FfcFlGa3dqdUJPMFJ2Y1UyTXBzZU1TM2JXdVFJNXhLbURpcm1mdEt3VGdQazlxZmFFLUZ1ckRaMW9hSTlYUVRUOWVjMWpQVFI3aDNjV0RFUUNyMEtxRGIxWkxLeDlsNkVOWk5CYnNEcVg0Ym5MX3FocmpHd3Z2aUJUV0dDMVZIa1JmMGowbFdhRzdzYkRXQ0xQblprdUNPZ25JWlFHLQ?oc=5",
+  "names": [],
+  "one_line": "Sixteen individuals were arrested with stolen goods during a Coast Guard raid in Cox's Bazar.",
+  "recent": [
+   {
+    "published": "2026-12-17T13:28:15+00:00",
+    "source": "Bangladesh Post",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Bangladesh Post"
+  ],
+  "title": "16 arrested with stolen goods worth Tk 1.99cr in Coast Guard raid in Cox’s Bazar",
+  "topic": "Coast Guard arrests smugglers",
+  "us": false
  },
  "coxs-bazar-fishing-trawler-sinking": {
   "alerted": null,
@@ -11233,42 +11207,6 @@
   ],
   "title": "EPS’ RS Atlantico Delivered With DNV’s Silent(E) and Quiet Notations",
   "topic": "RS Atlantico noise class notations",
-  "us": false
- },
- "dnv-ntua-nuclear-commercial-shipping": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-09T18:14:49+00:00",
-  "headlines": [
-   "DNV and NTUA explore potential for nuclear-powered commercial shipping",
-   "International Conference on Nuclear Propulsion for Shipping Tackles Deployment Barriers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/international-conference-nuclear-544967",
-   "published": "2026-12-10T14:50:41+00:00",
-   "title": "International Conference on Nuclear Propulsion for Shipping Tackles Deployment Barriers"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakU5UFIzeEpDSXIwRDJVcThLbHFLRTdaU3kzZkZBZFA3TFhrOXhnSnlXNTlpZXNHc19EM1oxb2FGUmR0ZWZoSTNoWUJiS0x0OEVsY1IzLVZ5YmJQSU53bFRWeG5nQlFnaDhRN2tTY2FYUWs5U1BGWE51NGcxMWZwZ2xuQ0ROaTlSU1F5bDNyclU3czJpdnZVTjJR?oc=5",
-  "names": [],
-  "one_line": "DNV and NTUA are exploring the potential for nuclear-powered commercial shipping.",
-  "recent": [
-   {
-    "published": "2026-12-10T14:50:41+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "safety4sea",
-   "MarineLink"
-  ],
-  "title": "DNV and NTUA explore potential for nuclear-powered commercial shipping",
-  "topic": "Nuclear-powered commercial shipping",
   "us": false
  },
  "dolphin-autonomous-submersible-vietnam": {
@@ -13474,19 +13412,19 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Harrowing call for help from Learjet co-pilot moments before fatal crash",
-   "Learjet that crashed in Florida was falling at over 50,000 feet per minute, NTSB report says",
-   "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation",
    "NTSB Says Learjet Pilots Changed Course Before Florida Thunderstorm Crash",
    "NTSB: Jet that crashed down was breaking apart midair",
-   "Florida Learjet airplane crash: NTSB reveals new investigation findings"
+   "Florida Learjet airplane crash: NTSB reveals new investigation findings",
+   "The NTSB's preliminary report details the Florida Learjet 60 crash",
+   "NTSB Says Learjet Pilots Did Not Heed Storm Warnings Before Fatal Florida Crash: 27 outlets compared",
+   "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T14:41:08+00:00",
+  "last_seen": "2026-12-17T15:50:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMm9MMVJ1SEM3eDQ0cDQtcndJOXdxd21wM1lueWpRQTRLSXV1TnF0NUJoeEloZjRHNkVOMWRxNUowR0RwVElzeWU1N3ZPLV9Ta3VoZjg3QkpwVFZSV3o1Smk4SlFyOHYteGkzTEpPNTRmOGdjSVNEVHhndkpKRUpUZUxwUjd3QzYzWHhCYnZMdnY2dlBCSzRJcE1Vb1FjZw?oc=5",
-   "published": "2026-12-17T11:51:58+00:00",
-   "title": "Florida Learjet airplane crash: NTSB reveals new investigation findings"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEVCN1F4YTVrQUE0UVV1YUljTW9hbEwxVl9xNGN2aFhlSWxkNGhxNVRtcF9lZE5OSldmdFBOWWtVN2ptMTM3NVg3VkdYbVgyNGlnamNDQ0htbFhHWENvY0RHaUJPaXJCYm9SYTFiTWw0ZkFIU2ZhRjJXeU1aYjRhbl9MNXQ5UUFSNkh1SlNB?oc=5",
+   "published": "2026-12-17T15:10:18+00:00",
+   "title": "The NTSB's preliminary report details the Florida Learjet 60 crash"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
@@ -13516,6 +13454,16 @@
     "published": "2026-12-17T11:51:58+00:00",
     "source": "Beinsure",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T15:10:18+00:00",
+    "source": "qz.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T06:31:45+00:00",
+    "source": "MyJoyOnline",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13536,7 +13484,10 @@
    "gadget.qoo10.co.id",
    "The Mirror US - News, Sports, Celebrities and Showbiz",
    "WFSB",
-   "Beinsure"
+   "Beinsure",
+   "qz.com",
+   "NewsCord",
+   "MyJoyOnline"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -17087,6 +17038,39 @@
   "topic": "Holland America Book Club",
   "us": true
  },
+ "holland-america-half-moon-cay-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "How to Get the Most Out Of Your Day at Holland America’s Expanded RelaxAway Half Moon Cay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://cruiseradio.net/how-to-get-the-most-out-of-your-day-at-holland-americas-expanded-relaxaway-half-moon-cay/",
+   "published": "2026-12-17T15:48:34+00:00",
+   "title": "How to Get the Most Out Of Your Day at Holland America’s Expanded RelaxAway Half Moon Cay"
+  },
+  "link": "https://cruiseradio.net/how-to-get-the-most-out-of-your-day-at-holland-americas-expanded-relaxaway-half-moon-cay/",
+  "names": [],
+  "one_line": "Holland America Line prepares to celebrate the 30th anniversary of its private Caribbean destination Half Moon Cay.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:48:34+00:00",
+    "source": "Cruise Radio",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Radio"
+  ],
+  "title": "How to Get the Most Out Of Your Day at Holland America’s Expanded RelaxAway Half Moon Cay",
+  "topic": "Holland America Half Moon Cay",
+  "us": true
+ },
  "holland-america-zuiderdam-cafe": {
   "alerted": null,
   "big_sent": false,
@@ -17457,6 +17441,39 @@
   "title": "Hyères harbour blaze destroys four boats",
   "topic": "Hyeres harbor boat fire",
   "us": false
+ },
+ "i-10-construction-phoenix": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "More Construction Comes to I-10 between Phoenix and Casa Grande"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR25nUlNYZkxCSFAtRm4xaWFLcjhCa1Axa00xd1VORVdxbHdhWVpUczYzbTRVdHFISm8weGZmdTZRWVJCaFlBVG10TWlBY21Cc2g1TWxNMXBfRHBFcDVNY3R2YU5qRzNFSHVCUnowYlJESFZoNHAwd2lLMERRdkRLSVZqX0pzZHBmR1NQeVlVYm5uMDQxOVNKV2E0NmhKU2YxT2J4bWRXMHBmV0Y3WTh5LUxiNkpQeUdsb0E?oc=5",
+   "published": "2026-12-17T13:59:27+00:00",
+   "title": "More Construction Comes to I-10 between Phoenix and Casa Grande"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR25nUlNYZkxCSFAtRm4xaWFLcjhCa1Axa00xd1VORVdxbHdhWVpUczYzbTRVdHFISm8weGZmdTZRWVJCaFlBVG10TWlBY21Cc2g1TWxNMXBfRHBFcDVNY3R2YU5qRzNFSHVCUnowYlJESFZoNHAwd2lLMERRdkRLSVZqX0pzZHBmR1NQeVlVYm5uMDQxOVNKV2E0NmhKU2YxT2J4bWRXMHBmV0Y3WTh5LUxiNkpQeUdsb0E?oc=5",
+  "names": [],
+  "one_line": "More construction work commenced on I-10 between Phoenix and Casa Grande.",
+  "recent": [
+   {
+    "published": "2026-12-17T13:59:27+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "More Construction Comes to I-10 between Phoenix and Casa Grande",
+  "topic": "I-10 highway construction",
+  "us": true
  },
  "i-10-semi-truck-collision-desert-center": {
   "alerted": null,
@@ -19517,6 +19534,33 @@
   "topic": "Planes collide on JFK tarmac",
   "us": true
  },
+ "joe-andruzzi-foundation-family": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Joe Andruzzi Foundation helps Manchester family facing childhood cancer"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmVuSzhzdjdYYzlTcFl5eFRnRmxvQWVzOFFvVFpfMjVBbzFlX2hTSVhGbDhVUHNiQ3V1TFBYaU02aWx3el9Mc0Y5UHNpcHZ0SlRheHFvRUl2SmdrUy1CajZNa1NJTGxlX012cDdheUFWSXFOa1dGV3o4ZU9RcDZhM3ZLOFpjMjVRUHhFdHFGWFo4dHVFWDhrVzZaaVdIXzliSS02WDR5M2s5ajc0?oc=5",
+   "published": "2026-12-17T03:26:14+00:00",
+   "title": "Joe Andruzzi Foundation helps Manchester family facing childhood cancer"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmVuSzhzdjdYYzlTcFl5eFRnRmxvQWVzOFFvVFpfMjVBbzFlX2hTSVhGbDhVUHNiQ3V1TFBYaU02aWx3el9Mc0Y5UHNpcHZ0SlRheHFvRUl2SmdrUy1CajZNa1NJTGxlX012cDdheUFWSXFOa1dGV3o4ZU9RcDZhM3ZLOFpjMjVRUHhFdHFGWFo4dHVFWDhrVzZaaVdIXzliSS02WDR5M2s5ajc0?oc=5",
+  "names": [],
+  "one_line": "The Joe Andruzzi Foundation assisted a Manchester family facing childhood cancer.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "WTNH.com"
+  ],
+  "title": "Joe Andruzzi Foundation helps Manchester family facing childhood cancer",
+  "topic": "Foundation helps cancer family",
+  "us": true
+ },
  "joe-lewis-superyacht-refit": {
   "alerted": null,
   "big_sent": false,
@@ -21550,6 +21594,41 @@
   "title": "Man wanted in connection with shooting death of law student who had only one semester left before graduating",
   "topic": "Wanted suspect in law student shooting",
   "us": false
+ },
+ "lawrence-county-rollover-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T15:50:32+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Rollover crash leaves debris over roadway in Lawrence County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkU1OHJKSXowM211b2FhUjBPZUI2ZmoyeVhxUHVQTU9UN3YwQ1FldGtRNjBsWGZQejZPdzNvc3JLWnp4dXdMR0VrcmhFVWtvZ1lrdThGMHptQzlQbkJRRm9YSUQ2MVp0SEI2QmY2c2NSSDhMcVJlQ3Jac3hJNDhtdWtwVEs2UzV2Z0lPVTFLTHpKS2c2R2ctbUlfTC1KZTN6NlFRVWRaS3FRTmFEM2g0Zy1YZUsya3dhdDVUbQ?oc=5",
+   "published": "2026-12-17T11:10:29+00:00",
+   "title": "Rollover crash leaves debris over roadway in Lawrence County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkU1OHJKSXowM211b2FhUjBPZUI2ZmoyeVhxUHVQTU9UN3YwQ1FldGtRNjBsWGZQejZPdzNvc3JLWnp4dXdMR0VrcmhFVWtvZ1lrdThGMHptQzlQbkJRRm9YSUQ2MVp0SEI2QmY2c2NSSDhMcVJlQ3Jac3hJNDhtdWtwVEs2UzV2Z0lPVTFLTHpKS2c2R2ctbUlfTC1KZTN6NlFRVWRaS3FRTmFEM2g0Zy1YZUsya3dhdDVUbQ?oc=5",
+  "names": [],
+  "one_line": "A rollover crash scattered debris over a roadway in Lawrence County.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:10:29+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Rollover crash leaves debris over roadway in Lawrence County",
+  "topic": "Rollover crash debris",
+  "us": true
  },
  "leander-fisher-wind-propulsion-funding": {
   "alerted": null,
@@ -24411,6 +24490,39 @@
   "topic": "Methanol-electric Ro-Ro vessel Yangtze",
   "us": false
  },
+ "mexico-homicide-suspects-detained": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Judge orders suspects to remain detained following aggravated homicide charges"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTEdtRDZhRDdIcFo1YnJEMktodXMzSk1pTjRKODc1M0FUenhqRFMyaEtsbkRaZzdSd2xaWDBsWlNDOHMycy1oQWFrLVF4RjU5cDhINlRfVExDU0pDRmZTdUpMcHQtM3VrRld0cTlhTEgzZS15NzZGSVBCVnJOd0pKcXBHSElxX01TZmJfVW9QMk5zd09rZ1Fqc1FnTHFES2VMWndlYlVYRzhyLWRsS0haM012WlEzWEw4M0E?oc=5",
+   "published": "2026-12-17T15:13:58+00:00",
+   "title": "Judge orders suspects to remain detained following aggravated homicide charges"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTEdtRDZhRDdIcFo1YnJEMktodXMzSk1pTjRKODc1M0FUenhqRFMyaEtsbkRaZzdSd2xaWDBsWlNDOHMycy1oQWFrLVF4RjU5cDhINlRfVExDU0pDRmZTdUpMcHQtM3VrRld0cTlhTEgzZS15NzZGSVBCVnJOd0pKcXBHSElxX01TZmJfVW9QMk5zd09rZ1Fqc1FnTHFES2VMWndlYlVYRzhyLWRsS0haM012WlEzWEw4M0E?oc=5",
+  "names": [],
+  "one_line": "A judge ordered suspects to remain detained following aggravated homicide charges in Mexico.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:13:58+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Judge orders suspects to remain detained following aggravated homicide charges",
+  "topic": "Suspects detained for homicide",
+  "us": false
+ },
  "mickle-trafford-pedestrian-collision": {
   "alerted": null,
   "big_sent": false,
@@ -24924,6 +25036,39 @@
    }
   ]
  },
+ "mitsubishi-lng-fuel-supply-orders": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/mitsubishi-shipbuilding-receives-orders-545179",
+   "published": "2026-12-17T15:35:55+00:00",
+   "title": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels"
+  },
+  "link": "https://www.marinelink.com/news/mitsubishi-shipbuilding-receives-orders-545179",
+  "names": [],
+  "one_line": "Mitsubishi Shipbuilding has reached a cumulative total of 30 orders for its marine LNG fuel supply systems.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:35:55+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels",
+  "topic": "Mitsubishi LNG fuel orders",
+  "us": false
+ },
  "mitsui-ocean-sakura-debut-award": {
   "alerted": null,
   "big_sent": false,
@@ -25377,6 +25522,66 @@
   "topic": "Morgantown house fire",
   "us": true
  },
+ "morning-weather-forecast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Next Weather: WBZ morning forecast for December 17, 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2VoVTJSak5Cc0haUVkzWTJscHRDbVhiV2ZPQnMtQ3VjVGRycGFpQ3ZBZVZsc3prbWhuWEZCQURTVXNLeEhJeXI3Mi1taEtuVjJQVHVGc1NyOXlLLXJSY2FMa05xV1A1UkZodnJFbk9INm1rdjN6bjZ5ZmJsOW1tZ214WXMzc3o1RjlFMktJZ2w5LW5CUEpz?oc=5",
+   "published": "2026-12-17T11:13:00+00:00",
+   "title": "Next Weather: WBZ morning forecast for December 17, 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2VoVTJSak5Cc0haUVkzWTJscHRDbVhiV2ZPQnMtQ3VjVGRycGFpQ3ZBZVZsc3prbWhuWEZCQURTVXNLeEhJeXI3Mi1taEtuVjJQVHVGc1NyOXlLLXJSY2FMa05xV1A1UkZodnJFbk9INm1rdjN6bjZ5ZmJsOW1tZ214WXMzc3o1RjlFMktJZ2w5LW5CUEpz?oc=5",
+  "names": [],
+  "one_line": "A morning weather forecast for Boston and surrounding areas.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:13:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Next Weather: WBZ morning forecast for December 17, 2026",
+  "topic": "Morning weather forecast",
+  "us": true
+ },
+ "mossy-head-shed-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Passing driver reports shed fire north of Mossy Head"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUENrSU1ERTNIejctMTZ3bzBVTGFSb21ZaDdvdXlBNFBfaFRWTm8xVXVvQy03SXZKS2NwdERFWks0QW1oVU1lSnYyUTdadnlnOEdSUVBMU083RmVFQzliVDIwUHpPZEVIcjZZcy1WY3N4S3dSM0NDbWg0ZFZYTjRHNGlMZkNCX3p3ZWcxa2g1VmRZbEVJdUwtVlFhdnczWmVwOHFlT3JUOE8?oc=5",
+   "published": "2026-12-16T18:04:44+00:00",
+   "title": "Passing driver reports shed fire north of Mossy Head"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUENrSU1ERTNIejctMTZ3bzBVTGFSb21ZaDdvdXlBNFBfaFRWTm8xVXVvQy03SXZKS2NwdERFWks0QW1oVU1lSnYyUTdadnlnOEdSUVBMU083RmVFQzliVDIwUHpPZEVIcjZZcy1WY3N4S3dSM0NDbWg0ZFZYTjRHNGlMZkNCX3p3ZWcxa2g1VmRZbEVJdUwtVlFhdnczWmVwOHFlT3JUOE8?oc=5",
+  "names": [],
+  "one_line": "A passing driver reported a shed fire north of Mossy Head.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Passing driver reports shed fire north of Mossy Head",
+  "topic": "Shed fire reported",
+  "us": true
+ },
  "mountain-house-i205-car-overturn": {
   "alerted": null,
   "big_sent": false,
@@ -25572,40 +25777,6 @@
   ],
   "title": "MSC Cruises canceled a sailing after the Coast Guard detained its ship in Miami",
   "topic": "MSC cruise ship detained in Miami",
-  "us": true
- },
- "msc-cruises-caribbean-programme": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-10T15:23:49+00:00",
-  "headlines": [
-   "MSC Cruises launches winter 2028-29 Caribbean programme"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T15:23:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR183WkYyRnY2LTdaMzVnTWNXUHZkV1BGTEQzcmsydFVvR3JUaFBxYTFfT1VUM2dtTnJhbG1udVRzb2c1MXNxd0g3ZDJCMnhIYldMdXpuWlNIb1VrRlV4dk9Odk9CS1Bmc29jLVppVU5VYjctckJfSnFlQkswZUJGUFpJNFhVUE9wZ00tbnIySHY?oc=5",
-   "published": "2026-12-10T13:56:00+00:00",
-   "title": "MSC Cruises launches winter 2028-29 Caribbean programme"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR183WkYyRnY2LTdaMzVnTWNXUHZkV1BGTEQzcmsydFVvR3JUaFBxYTFfT1VUM2dtTnJhbG1udVRzb2c1MXNxd0g3ZDJCMnhIYldMdXpuWlNIb1VrRlV4dk9Odk9CS1Bmc29jLVppVU5VYjctckJfSnFlQkswZUJGUFpJNFhVUE9wZ00tbnIySHY?oc=5",
-  "names": [],
-  "one_line": "MSC Cruises announced its upcoming winter Caribbean cruise programme.",
-  "recent": [
-   {
-    "published": "2026-12-10T13:56:00+00:00",
-    "source": "Travel Weekly - Home",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Travel Weekly - Home"
-  ],
-  "title": "MSC Cruises launches winter 2028-29 Caribbean programme",
-  "topic": "MSC Caribbean cruise schedule",
   "us": true
  },
  "msc-cruises-caribbean-winter-2028": {
@@ -27223,6 +27394,41 @@
   "topic": "Greek owner massive ship order",
   "us": false
  },
+ "nmgl-new-president-ceo": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Kate Fineske Named President and CEO of the National Museum of the Great Lakes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/kate-fineske-named-president-ceo-national-545180",
+   "published": "2026-12-17T15:44:02+00:00",
+   "title": "Kate Fineske Named President and CEO of the National Museum of the Great Lakes"
+  },
+  "link": "https://www.marinelink.com/news/kate-fineske-named-president-ceo-national-545180",
+  "names": [
+   "Kate Fineske"
+  ],
+  "one_line": "Kate Fineske was named President and CEO of the National Museum of the Great Lakes.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:44:02+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Kate Fineske Named President and CEO of the National Museum of the Great Lakes",
+  "topic": "Great Lakes museum CEO appointment",
+  "us": true
+ },
  "noordam-penguin-conservation-kangaroo-island": {
   "alerted": null,
   "big_sent": false,
@@ -28828,31 +29034,37 @@
   "first_seen": "2026-12-16T12:11:09+00:00",
   "headlines": [
    "Oceania Celebrates Coin Ceremony for Oceania Sonata",
-   "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri"
+   "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri",
+   "Oceania Sonata ship's coin ceremony held at Fincantieri Marghera"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T11:59:00+00:00",
+  "last_seen": "2026-12-17T15:50:32+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17064-oceania-sonata-marks-construction-milestone",
-   "published": "2026-12-17T11:59:00+00:00",
-   "title": "Oceania Sonata marks construction milestone with coin ceremony at Fincantieri"
+   "published": "2026-12-17T15:50:32+00:00",
+   "title": "Oceania Sonata ship's coin ceremony held at Fincantieri Marghera"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceania-celebrates-coin-ceremony-for-oceania-sonata/",
+  "link": "https://www.cruisemapper.com/news/17064-oceania-sonata-marks-construction-milestone",
   "names": [],
-  "one_line": "Oceania Cruises celebrated the traditional coin ceremony for the new Oceania Sonata at Fincantieri's shipyard.",
+  "one_line": "The coin ceremony for the new Oceania Sonata ship was held at Fincantieri Marghera.",
   "recent": [
    {
     "published": "2026-12-17T11:59:00+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-17T15:50:32+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
    "Cruise Industry News",
    "CruiseMapper cruise news"
   ],
-  "title": "Oceania Celebrates Coin Ceremony for Oceania Sonata",
+  "title": "Oceania Sonata ship's coin ceremony held at Fincantieri Marghera",
   "topic": "Oceania Sonata coin ceremony",
   "us": true
  },
@@ -32478,6 +32690,39 @@
   "topic": "Ravens season outlook",
   "us": true
  },
+ "reach-subsea-dnv-aros-notation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Reach Subsea Vessels Receive First DNV AROS Class Notations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/reach-subsea-vessels-receive-first-dnv-545177",
+   "published": "2026-12-17T15:28:10+00:00",
+   "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations"
+  },
+  "link": "https://www.marinelink.com/news/reach-subsea-vessels-receive-first-dnv-545177",
+  "names": [],
+  "one_line": "DNV has awarded its first Autonomous and Remotely Operated Ships class notations to two Reach Subsea vessels.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:28:10+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 18,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations",
+  "topic": "Reach Subsea DNV AROS notation",
+  "us": false
+ },
  "reconcraft-shipbuilding-expansion-oregon": {
   "alerted": null,
   "big_sent": false,
@@ -35860,6 +36105,41 @@
   "topic": "Sitka fishing boat sinking report",
   "us": true
  },
+ "smith-county-fm-14-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T15:50:32+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "FM 14 shut down after rollover crash in Smith County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0c5SWJvX1Q3YU9naVd2VzlldFVIdllVd1J3TDdyMUpDWmZEMlE1bnYweXh3QVFGdFd2NjNKV0xobHhiX0V2ZV9fdGgwNkxKNk1wdjViV3pLaUE4NmRiYTdkQ1hxejdSdzNpOU5LbmN1OU0zMzhhLVQ3N19mUkljZlMzS3FGekt5T1E0MGtQTlVoRXhSX0ZBZExBZ24tM3NTUnNMZVpZUDQ?oc=5",
+   "published": "2026-12-17T04:15:18+00:00",
+   "title": "FM 14 shut down after rollover crash in Smith County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0c5SWJvX1Q3YU9naVd2VzlldFVIdllVd1J3TDdyMUpDWmZEMlE1bnYweXh3QVFGdFd2NjNKV0xobHhiX0V2ZV9fdGgwNkxKNk1wdjViV3pLaUE4NmRiYTdkQ1hxejdSdzNpOU5LbmN1OU0zMzhhLVQ3N19mUkljZlMzS3FGekt5T1E0MGtQTlVoRXhSX0ZBZExBZ24tM3NTUnNMZVpZUDQ?oc=5",
+  "names": [],
+  "one_line": "FM 14 was shut down in Smith County following a rollover crash.",
+  "recent": [
+   {
+    "published": "2026-12-17T04:15:18+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "FM 14 shut down after rollover crash in Smith County",
+  "topic": "Road shutdown after crash",
+  "us": true
+ },
  "snorkeler-orca-encounter-norway": {
   "alerted": null,
   "big_sent": false,
@@ -35976,18 +36256,19 @@
   "breaking": false,
   "first_seen": "2026-12-17T13:13:55+00:00",
   "headlines": [
-   "Driver killed when car runs off South Carolina road and hits tree, cops say"
+   "Driver killed when car runs off South Carolina road and hits tree, cops say",
+   "Chattanooga N. Moore Road Crash Kills 41-Year-Old Woman, Police Say"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T13:13:55+00:00",
+  "last_seen": "2026-12-17T15:50:32+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZjBsdk1DY0s4dmo5SW1ocXdLNzI4Q285NU1FVHJZbTBXT3BpMG8zaFJTN1l4VkFFUEg0ZGhSNGRhY3oxQl9IWjlvSXlsRHh4cEdHaEVaRlRVLU9sUEdqbWYwbUdhUWNmandR0gFrQVVfeXFMT2NjelNkNGlySXpBTFJINlFWbm5mLVlnRlFPbWVoSEI4U3ZoWWlPbmE1OVd6dlZ4Tk5TT2dqM1BwTF9ndUlIeHE1SS03WTJsUWdGb3J6MVBrT0ZpOEkxMHVCcGJPRGt5NTBPajg?oc=5",
    "published": "2026-12-17T12:44:41+00:00",
    "title": "Driver killed when car runs off South Carolina road and hits tree, cops say"
   },
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZjBsdk1DY0s4dmo5SW1ocXdLNzI4Q285NU1FVHJZbTBXT3BpMG8zaFJTN1l4VkFFUEg0ZGhSNGRhY3oxQl9IWjlvSXlsRHh4cEdHaEVaRlRVLU9sUEdqbWYwbUdhUWNmandR0gFrQVVfeXFMT2NjelNkNGlySXpBTFJINlFWbm5mLVlnRlFPbWVoSEI4U3ZoWWlPbmE1OVd6dlZ4Tk5TT2dqM1BwTF9ndUlIeHE1SS03WTJsUWdGb3J6MVBrT0ZpOEkxMHVCcGJPRGt5NTBPajg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMENUOXZTcmw4NlRLOEp2dkdtZkd1aGY3TDlYMGc1c1hrUlRnSDdqcmpUbG9MZ0xPb1ZFc2hVbF9YQTFjUnR4UUd5cnNMaWtyaVRnWFRicUUxTXdlc09sdUFtX1NVM05ydUJVUF9vMUNwaW1NbFl0WmRsMm1zZnB5bVFXaWRyQUNCclgyOWg1UG9qTG51MWFXTmI2MDdpYklzNnJZMkJxQ0UwNmFMNXpnQzg1MlE4Ql9LUGRfZVlLTmY2THdoeGc?oc=5",
   "names": [],
-  "one_line": "A driver was killed when a car ran off a South Carolina road and hit a tree.",
+  "one_line": "A 41-year-old woman was killed in a car crash on N. Moore Road in Chattanooga.",
   "recent": [
    {
     "published": "2026-12-17T12:44:41+00:00",
@@ -35995,11 +36276,12 @@
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 10,
   "sources": [
-   "The State"
+   "The State",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "Driver killed when car runs off South Carolina road and hits tree, cops say",
+  "title": "Chattanooga N. Moore Road Crash Kills 41-Year-Old Woman, Police Say",
   "topic": "South Carolina car crash",
   "us": true
  },
@@ -36779,6 +37061,39 @@
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
   "topic": "SS United States reefing",
+  "us": true
+ },
+ "ssa-marine-panama-terminal-teu": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "SSA Marine's Panama terminal handles 3 million TEU in a year for the first time"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQekxSNzY5bFhaMHJ0S3dwdVZleC1vLUswRFVTM0ZHdlNwWkxUOFNZOGREMUhxNU4yeEZFVFVPQjdPbFhveXVudWpVWWk4YmNtaWZMbWpNQjNBT3Z3ZkdHcHdENk5HZ01pVklZVXZIeVhsMnRoMUlNeU5sS0tlbExqM3g2ajFOV0daUm9WTVptelloSHRrOEhNU3VYM2lwZTFBNnFJRkp6bnpYaFZfaE8zNDRfT0RoX2lJbTluOTdyTmhuMEhLMkpFbzdwS1A?oc=5",
+   "published": "2026-12-17T15:27:00+00:00",
+   "title": "SSA Marine's Panama terminal handles 3 million TEU in a year for the first time"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQekxSNzY5bFhaMHJ0S3dwdVZleC1vLUswRFVTM0ZHdlNwWkxUOFNZOGREMUhxNU4yeEZFVFVPQjdPbFhveXVudWpVWWk4YmNtaWZMbWpNQjNBT3Z3ZkdHcHdENk5HZ01pVklZVXZIeVhsMnRoMUlNeU5sS0tlbExqM3g2ajFOV0daUm9WTVptelloSHRrOEhNU3VYM2lwZTFBNnFJRkp6bnpYaFZfaE8zNDRfT0RoX2lJbTluOTdyTmhuMEhLMkpFbzdwS1A?oc=5",
+  "names": [],
+  "one_line": "SSA Marine's Panama terminal handled 3 million TEU in a year for the first time.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:27:00+00:00",
+    "source": "MarketScale",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "MarketScale"
+  ],
+  "title": "SSA Marine's Panama terminal handles 3 million TEU in a year for the first time",
+  "topic": "Panama terminal handles 3M TEU",
   "us": true
  },
  "sse-cadeler-berwick-bank": {
@@ -38819,24 +39134,20 @@
   "headlines": [
    "Myth busting - with one of the world’s leading Titanic historians",
    "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history",
-   "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun"
+   "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun",
+   "Shipyard to graveyard : Following the Titanic’s history across the Atlantic"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T11:59:00+00:00",
+  "last_seen": "2026-12-17T15:50:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDJlcFdDMGhCQkNXZXQyVF93YlplQ1ZjM29LcWR0TVJFQkYxdlQ3bUxpYU4zbnl6cW90NVlPa21Jb1BXZEVBV3Y2enBtVFdjY1hBTGtVT25LTVhKa2l3NjZOR2ZKcGluYV9YdG1taUhkY0V3WG1lMm1jQXJNVTUtQndDemY4ZVZJUEc3NlpxdGUwS2YwN3VVYzF3?oc=5",
-   "published": "2026-12-17T10:47:29+00:00",
-   "title": "Cruisin' Connecticut: Immerse yourself in the Titanic's history at Mohegan Sun"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNl9oYlZ2WWQ3TTR4QnR4TEdScWZ6VzdhYU1naURLcVJCT2JsS1ByZ0NGeGp0dk5XUWNpeDV1SW12dGUzeFp0aUhTZDFmQ1JfbGRNWnhFdkw4WGhqOXRfUnNhN2NBcEtwdmhPdkEyR2Y3Y2NJVDBVbmt0REFYaXdRaExZOUNPZVl5WG9ibWc2b3pydGhwVlBFdDJ4WERlU3FidTRkZVN0OEh3WTNXdzctamtn?oc=5",
+   "published": "2026-12-17T14:45:24+00:00",
+   "title": "Shipyard to graveyard : Following the Titanic’s history across the Atlantic"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUGVzUnh1WnJ0SVhaTl9yUGZ4eGc5VnZDSFowTU1CeWdyeEVUQ3BfLUhJenBVSUhiNnFvY0g4RndMbUhlOUZJTVVtMEFETmdaRFplcjZRbjEyNER6T3FvcEZ1bEhwc201WkpZLWJLaVpPTVVvaGJFR2UxcjVPRUl3VENaU3hud2c0RWFqaGM5U0JUSFBhSnpxczg0eU9mSjhPYk9fWERJYkN0ZHNBaUd5X2NiOGh0aXZ1NndHUTctQlNtRXhKbmFfLW1wdThBVWdp?oc=5",
   "names": [],
   "one_line": "A video explores the technical and physical reasons why raising the Titanic remains impossible.",
   "recent": [
-   {
-    "published": "2026-12-17T01:44:34+00:00",
-    "source": "Stuff",
-    "trade": false
-   },
    {
     "published": "2026-12-17T07:26:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -38846,13 +39157,19 @@
     "published": "2026-12-17T10:47:29+00:00",
     "source": "Yahoo",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T14:45:24+00:00",
+    "source": "Canadian Geographic",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
    "Stuff",
    "NewsBreak: Local News & Alerts",
-   "Yahoo"
+   "Yahoo",
+   "Canadian Geographic"
   ],
   "title": "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history",
   "topic": "Titanic historian myth busting",
@@ -40309,6 +40626,33 @@
   "topic": "Marine wildlife sightings in UAE",
   "us": false
  },
+ "uconn-basketball-news": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Auriemma: UConn supported Strong in Creighton win"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGxaSGcyVmpEU3g5LWRoVEFUTTdFTjR4TkZ6WllfSTFSeGI4NDNhdWxwUEx6NFlTbGFnbTduZ29GSWkxZFNYVzB2clhZa3JyVUZaOXg0eGxsYXVwRlVER2tFTUM4TVRxWUlPbzczU25RNHhtanJsZGxJMjJxbjRWQ0RhLU9JdGt3cFp1NHc4WTNvUkdwN0N2Q3dUVTE?oc=5",
+   "published": "2026-12-17T02:26:00+00:00",
+   "title": "Auriemma: UConn supported Strong in Creighton win"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGxaSGcyVmpEU3g5LWRoVEFUTTdFTjR4TkZ6WllfSTFSeGI4NDNhdWxwUEx6NFlTbGFnbTduZ29GSWkxZFNYVzB2clhZa3JyVUZaOXg0eGxsYXVwRlVER2tFTUM4TVRxWUlPbzczU25RNHhtanJsZGxJMjJxbjRWQ0RhLU9JdGt3cFp1NHc4WTNvUkdwN0N2Q3dUVTE?oc=5",
+  "names": [],
+  "one_line": "UConn basketball supported player Strong during their win against Creighton.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "Yahoo Sports"
+  ],
+  "title": "Auriemma: UConn supported Strong in Creighton win",
+  "topic": "UConn basketball game update",
+  "us": true
+ },
  "uk-coast-historic-shipwreck-treasure": {
   "alerted": null,
   "big_sent": false,
@@ -40412,6 +40756,39 @@
   ],
   "title": "Ultramar ferry passenger services affected by weekend cyberattack",
   "topic": "Ultramar ferry cyberattack",
+  "us": false
+ },
+ "ultramar-ferry-website-hack": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "Ultramar ferry tickets issued manually after second website hack in a week"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3JsYngtUnNOdDE1SVhlTDVKQ0lKWVhkb192OG0yVmdBUjFlVXA4emNITU9ESXd4WTA5dHlfUkpZa2tOWFQ2dUI1eEM1RFcwaWh1cjZabXB5eWZBWUFQS3RfUnhLbWZjOUt2d3ZheVRqOXBCTmVsT0FLdFQ1Wm0xemRsSGxqd2tpMWwwVGg1bldDdTlfMXlia3N4MVVuWXNYMU9VTDVfdndENEpWVGt2eWdmUWM?oc=5",
+   "published": "2026-12-17T15:31:10+00:00",
+   "title": "Ultramar ferry tickets issued manually after second website hack in a week"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3JsYngtUnNOdDE1SVhlTDVKQ0lKWVhkb192OG0yVmdBUjFlVXA4emNITU9ESXd4WTA5dHlfUkpZa2tOWFQ2dUI1eEM1RFcwaWh1cjZabXB5eWZBWUFQS3RfUnhLbWZjOUt2d3ZheVRqOXBCTmVsT0FLdFQ1Wm0xemRsSGxqd2tpMWwwVGg1bldDdTlfMXlia3N4MVVuWXNYMU9VTDVfdndENEpWVGt2eWdmUWM?oc=5",
+  "names": [],
+  "one_line": "Ultramar ferry tickets had to be issued manually following a second website hack in a week.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:31:10+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Ultramar ferry tickets issued manually after second website hack in a week",
+  "topic": "Ferry tickets manual issue",
   "us": false
  },
  "uncruise-adventures-wilderness-explorer-2027": {
@@ -41663,6 +42040,41 @@
   "topic": "Rebuilt PCTC vessel joins MSC",
   "us": false
  },
+ "viking-sjofn-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T15:50:32+00:00",
+  "headlines": [
+   "NEPTUN WERFT Delivers 75th Viking River Cruise Ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T15:50:32+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/neptun-werft-delivers-th-viking-river-545181",
+   "published": "2026-12-17T15:43:11+00:00",
+   "title": "NEPTUN WERFT Delivers 75th Viking River Cruise Ship"
+  },
+  "link": "https://www.marinelink.com/news/neptun-werft-delivers-th-viking-river-545181",
+  "names": [
+   "Viking Sjofn"
+  ],
+  "one_line": "Neptun Werft handed over the 75th river cruise ship, Viking Sjofn, to Viking.",
+  "recent": [
+   {
+    "published": "2026-12-17T15:43:11+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "NEPTUN WERFT Delivers 75th Viking River Cruise Ship",
+  "topic": "Viking river cruise ship delivered",
+  "us": true
+ },
  "vilano-inlet-sailboat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -42841,18 +43253,19 @@
   "first_seen": "2026-12-17T09:11:35+00:00",
   "headlines": [
    "Man jailed for fraud offences following collision in Wirral",
-   "Wirral man jailed for fraud after giving false identity at crash"
+   "Wirral man jailed for fraud after giving false identity at crash",
+   "New Ferry man jailed for fraud offences after collision in Wirral"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T12:35:22+00:00",
+  "last_seen": "2026-12-17T15:50:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmQycVlxbWQtcWxvVXByUC1ZOFFxMmE5TkJYdEZMQ0hKQTJfVVlxak5jNTExMzJmYi1NWVJVMzNtQkZKRVh2VklBNWQ2N0RkeDlzenhwMVdKdzMtU3ZFM1Zzem1kX1VOa0VsdFExWVJONTMyQnhCcTZIRzMtTm9RR3FieDk5aFZBSXhndEFUNEQ?oc=5",
-   "published": "2026-12-17T09:29:30+00:00",
-   "title": "Wirral man jailed for fraud after giving false identity at crash"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2NBaG40THZNZXd1d2xnTEY4eUxpVlB3cFJJazM1ekJSZGJxemFIeklldHZVQTRJR3dnTGlhYkppUnJBZG5ERUFLWW1yWEJZNWVPUmRhRGlCdXBYbXJQR1dwNWtEdHdFQTdfbnVBWVJCcmw5NGFadmxrRXVBWFhLWTVhcDZsdUhpeW5vXzAtblBzTWhVdmd2YXZwQThfMVgwSzF6ZE1qS1liX2hNX2RaT282TDY5SlNvcmZtd0txMA?oc=5",
+   "published": "2026-12-17T12:53:58+00:00",
+   "title": "New Ferry man jailed for fraud offences after collision in Wirral"
   },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDQtRkxkTW9uLU9LWWk1VUlEVjBQclQ5bzhaa09lWW5RR2ZVaDdJQ0FCbXlSTndPZGZFX0RlR0xWRnlhLVFqRjhzV3FFejdKaXdGcC13YTM3djN3bUh5eXFDV0xGRlYxR3R2bDBtUzdVbjQ4ZENyRzdWY0hYM0VqNlNua1EtOXRTazY5eVM2Q2RrcmFjOGxPbUNWUXNXU0psbFpOUXlqUHd3eHZxS1lGYUFqZWZlaEVNN1I5UW5uMlRVQjl5RkJJ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2NBaG40THZNZXd1d2xnTEY4eUxpVlB3cFJJazM1ekJSZGJxemFIeklldHZVQTRJR3dnTGlhYkppUnJBZG5ERUFLWW1yWEJZNWVPUmRhRGlCdXBYbXJQR1dwNWtEdHdFQTdfbnVBWVJCcmw5NGFadmxrRXVBWFhLWTVhcDZsdUhpeW5vXzAtblBzTWhVdmd2YXZwQThfMVgwSzF6ZE1qS1liX2hNX2RaT282TDY5SlNvcmZtd0txMA?oc=5",
   "names": [],
-  "one_line": "A man has been jailed for fraud offences following a vehicle collision in Wirral.",
+  "one_line": "A New Ferry man was jailed for fraud offences stemming from a collision in Wirral.",
   "recent": [
    {
     "published": "2026-12-17T09:08:00+00:00",
@@ -42863,14 +43276,20 @@
     "published": "2026-12-17T09:29:30+00:00",
     "source": "Wirral Globe",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T12:53:58+00:00",
+    "source": "Wirral Today",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
    "Merseyside Police",
-   "Wirral Globe"
+   "Wirral Globe",
+   "Wirral Today"
   ],
-  "title": "Man jailed for fraud offences following collision in Wirral",
+  "title": "New Ferry man jailed for fraud offences after collision in Wirral",
   "topic": "Collision fraud sentencing",
   "us": false
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 414,
+ "ai_calls": 418,
  "alerts": [],
  "blocked": [
   {
@@ -556,6 +556,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "China and Houthis Traded Red Sea Safe Passage for Arms Parts"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC Claims Tanker Explosions in Strait of Hormuz Mark New Phase of 'Intelligent Surveillance'"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions reimposed on LNG tankers due to Russian gas deliveries tied to the Ukraine conflict.",
+   "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker hit by a projectile off Djibouti, connected to regional conflict attacks in the Red Sea/Gulf of Aden area.",
+   "title": "Tanker LILAC Sinks off Djibouti After Being Hit by Projectile"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly follows the sinking of the tanker off Djibouti after being hit by a projectile.",
+   "title": "Two Indians among four missing after Dominica-flagged ship sinks off Djibouti"
   }
  ],
  "items": [
@@ -2153,6 +2173,188 @@
    "score": 20,
    "story": "cessna-172-strikes-deer",
    "title": "Cessna 172 Strikes Deer During Night Landing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-carolina-car-crash-tree",
+   "title": "Chattanooga N. Moore Road Crash Kills 41-Year-Old Woman, Police Say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historian-myth-busting",
+   "title": "Shipyard to graveyard : Following the Titanic’s history across the Atlantic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "morning-weather-forecast",
+   "title": "Next Weather: WBZ morning forecast for December 17, 2026",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "lawrence-county-rollover-crash",
+   "title": "Rollover crash leaves debris over roadway in Lawrence County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "smith-county-fm-14-crash",
+   "title": "FM 14 shut down after rollover crash in Smith County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "brunswick-county-ocean-highway-crash",
+   "title": "Crash disrupts traffic along Ocean Highway in Brunswick County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "oceania-sonata-coin-ceremony",
+   "title": "Oceania Sonata ship's coin ceremony held at Fincantieri Marghera",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "british-sub-tanker-collision-gibraltar",
+   "title": "A British Nuclear Submarine Collides with a Tanker in Gibraltar",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ultramar-ferry-website-hack",
+   "title": "Ultramar ferry tickets issued manually after second website hack in a week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mexico-homicide-suspects-detained",
+   "title": "Judge orders suspects to remain detained following aggravated homicide charges",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "mossy-head-shed-fire",
+   "title": "Passing driver reports shed fire north of Mossy Head",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "florida-learjet-crash-report",
+   "title": "The NTSB's preliminary report details the Florida Learjet 60 crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Says Learjet Pilots Did Not Heed Storm Warnings Before Fatal Florida Crash: 27 outlets compared",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "florida-learjet-crash-report",
+   "title": "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "i-10-construction-phoenix",
+   "title": "More Construction Comes to I-10 between Phoenix and Casa Grande",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "joe-andruzzi-foundation-family",
+   "title": "Joe Andruzzi Foundation helps Manchester family facing childhood cancer",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "astraea-marine-stoic-usv",
+   "title": "Exclusive: Astraea Marine readies Stoic USV for pre-production",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "uconn-basketball-news",
+   "title": "Auriemma: UConn supported Strong in Creighton win",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ssa-marine-panama-terminal-teu",
+   "title": "SSA Marine's Panama terminal handles 3 million TEU in a year for the first time",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "wirral-collision-fraud-sentencing",
+   "title": "New Ferry man jailed for fraud offences after collision in Wirral",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coxs-bazar-coast-guard-raid",
+   "title": "16 arrested with stolen goods worth Tk 1.99cr in Coast Guard raid in Cox’s Bazar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "viking-sjofn-delivery",
+   "title": "NEPTUN WERFT Delivers 75th Viking River Cruise Ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "nmgl-new-president-ceo",
+   "title": "Kate Fineske Named President and CEO of the National Museum of the Great Lakes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mitsubishi-lng-fuel-supply-orders",
+   "title": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 18,
+   "story": "reach-subsea-dnv-aros-notation",
+   "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "holland-america-half-moon-cay-anniversary",
+   "title": "How to Get the Most Out Of Your Day at Holland America’s Expanded RelaxAway Half Moon Cay",
    "us": true
   }
  ],
