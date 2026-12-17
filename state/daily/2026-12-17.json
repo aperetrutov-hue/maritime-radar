@@ -1,5 +1,5 @@
 {
- "ai_calls": 301,
+ "ai_calls": 308,
  "alerts": [],
  "blocked": [
   {
@@ -526,6 +526,11 @@
    "conf": 80,
    "reason": "Tanker sinking linked to regional conflict waters near Djibouti/Red Sea.",
    "title": "Saudi-linked tanker sinks off Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker sunk off Djibouti by an unidentified projectile with missing crew",
+   "title": "Unidentified Projectile Sinks Tanker Off Djibouti; Search Continues for Missing Crew: 23 outlets compared"
   }
  ],
  "items": [
@@ -1955,6 +1960,20 @@
    "score": 10,
    "story": "bournemouth-fatal-crash-investigation",
    "title": "Arrested man released under investigation after fatal crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "new-hampshire-plane-pilot-missing",
+   "title": "Pilot of missing New Hampshire plane no longer in U.S., investigators believe",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bilgin-170-tamasha-superyacht",
+   "title": "On board first Bilgin 170 superyacht Tamasha with \"party mode\" sundeck",
    "us": false
   }
  ],

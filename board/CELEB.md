@@ -1,20 +1,17 @@
-# News board — Thu 17 Dec 14:25 Vilnius
+# News board — Thu 17 Dec 14:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will publicly turns down the money.
-  - Angle: CNBC Anchor named in Warren Buffett's will turns down money · Show: photos
-  - 0 outlets · first report 38 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
-- **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
+- **83** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
-  - 3 outlets · first report 33 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
+  - 3 outlets · first report 33 h ago · YT best: ABC News 655K in 9.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **60** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
   - 3 outlets · first report 15 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
 - **60** 🇺🇸 📹 **Savannah Guthrie outfit change on TODAY** — Savannah Guthrie shocked co-stars with a mid-show outfit change and bold leopard look on the TODAY show.
   - Angle: Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch · Show: broadcast studio appearance
-  - 4 outlets · first report 10 h ago · [news](https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html)
+  - 4 outlets · first report 11 h ago · [news](https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html)
 - **58** 🇺🇸 📹 **Chris Henchy DWI arrest** — Brooke Shields' husband, Chris Henchy, was arrested in the Hamptons on suspicion of DWI following an alleged hit-and-run.
   - Angle: Brooke Shields' Husband Chris Henchy Smirks in Mugshot After Hamptons DWI Arrest · Show: mugshot photo · Next: First court appearance
   - 14 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ04tQmt5cENGLXlvQ3RUMWxuNU9PbTZTczhkWnJNb216YjV3ZGNIeGFnc0c4NzBISVd0bmNtOWxUV0xNWUg3Q3Bwa3ZGaGZnWVVLYzBEWC1jeGpzOURkdHU1WEpENDlOVERlUFk5U2RuWFNnU3R3dDRSTmM1SmpwUlJvVHQxUVFNa013Z05GUVdpN2tDSnJPU0dxeVo3cGhWdDNyZdIBrAFBVV95cUxPYndINkRXekIzSHF3TDhTUmVCQ3VfR0Q1NG5EcjllN01kaVhWR28xdHlWVHZLTmtVNXR6clpRN1djdWlVdkR4LUp1ZDg2TE90bGVWR1lqVHZVWEhGYVhVenNLcjlleVl5blFVRnFBV2RSNGZoakp0Q3lQc2lPeHZmUnIzdlRyQktHVTMxWXJiUmxVWUUxVk82a1FxVkNVWkloRUF0U3cxNHBKRklV?oc=5)
@@ -23,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
 - **51** 📹 **Home and Away star charged with rape** — A former Home and Away soap star appeared in court facing severe charges of rape and torture.
   - Angle: Former Home and Away Star Faces Court Charged With Rape and Torture · Show: court exterior footage · Next: Next court appearance
-  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZalUyejBhRFJUMTdoTHJmemFraFdBaGRVVEFFRTJBWDB4NEdOZjk4Z0VnZ2J3blphRTlj?oc=5)
+  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZalUyejBhRFJUMTdoTHJmemFraFdBaGRVVEFFRTJBWDB4NEdOZjk4Z0VnZ2J3blphRTlj?oc=5)
 - **46** **Sex Pistols guitarist Steve Jones hospitalized** — Sex Pistols guitarist Steve Jones, 71, was rushed to the hospital with heart issues, forcing the band to cancel their concert minutes before stage appearance.
   - Angle: Sex Pistols star Steve Jones rushed to hospital with health issue minutes before show · Show: archive photos of Steve Jones · Next: Band health update
   - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
