@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -142,6 +142,20 @@
    "story": "msc-world-asia-passenger-medevac",
    "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-280-traffic-crash",
+   "title": "Updating Breaking News: Driver dies after a single-vehicle collision in Citrus County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "west-valley-home-fire",
+   "title": "James Taylor says fire that destroyed Lenox home was likely electrical fire",
+   "us": true
   }
  ],
  "morning_sent": false,

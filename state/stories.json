@@ -3297,40 +3297,6 @@
   "topic": "Ben Harlow panto stage accident",
   "us": false
  },
- "bengaluru-bus-pedestrian-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-10T23:28:22+00:00",
-  "headlines": [
-   "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T23:28:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGctXzA4ZkZ1SlpFZG00Sk1qMEtOZl94QzZ5dGpoUVNMTmxqcnF1NFhBQ3FtYVNGcVJVR0h1Q2ozT1ZyMW0wMzlMUWZmam03UHdaUllsc2tJQ0F4U0tBc1lBMFRIVzFPWkpsbjR5a2pCMWVlWE1lODVUMUsxY2JvRWFiZUd2ZWxXclBzM2tCM0dhZ2JpbXVFdjBDVHJ2Mk0xR1lSOFI4RWpPWURqTWhsZFM1d2R5WDVESzJrYlkzVXFLdXRabU5oRUV5Z2FIUFdyVVA5WmRTUHExMDVYR2c?oc=5",
-   "published": "2026-12-10T13:03:46+00:00",
-   "title": "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGctXzA4ZkZ1SlpFZG00Sk1qMEtOZl94QzZ5dGpoUVNMTmxqcnF1NFhBQ3FtYVNGcVJVR0h1Q2ozT1ZyMW0wMzlMUWZmam03UHdaUllsc2tJQ0F4U0tBc1lBMFRIVzFPWkpsbjR5a2pCMWVlWE1lODVUMUsxY2JvRWFiZUd2ZWxXclBzM2tCM0dhZ2JpbXVFdjBDVHJ2Mk0xR1lSOFI4RWpPWURqTWhsZFM1d2R5WDVESzJrYlkzVXFLdXRabU5oRUV5Z2FIUFdyVVA5WmRTUHExMDVYR2c?oc=5",
-  "names": [],
-  "one_line": "A pedestrian was killed by an employee bus near Bengaluru, prompting an angry mob to set the vehicle on fire.",
-  "recent": [
-   {
-    "published": "2026-12-10T13:03:46+00:00",
-    "source": "Udayavani",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Udayavani"
-  ],
-  "title": "Pedestrian killed as bus ferrying employees hits him near Bengaluru; irate mob sets vehicle on fire",
-  "topic": "Pedestrian killed by bus near Bengaluru",
-  "us": false
- },
  "berks-couple-straw-purchases": {
   "alerted": null,
   "big_sent": false,
@@ -4405,40 +4371,6 @@
   "title": "Bread recalled in several states",
   "topic": "Bread recalled in several states",
   "us": true
- },
- "breathless-horror-tugboat-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-10T23:28:22+00:00",
-  "headlines": [
-   "Breathless Turns a Sunken Tugboat Into a Death Trap"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T23:28:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVNRdlpxbUNFVzdwbHBKdkJyNXViWVpXTHVNLVMzUWZ6SFY2bzNkSy1vdTBCVDA5dThZSG43Z3U1bWhTRHlQR1FyZE9NUGNzd1hVNVhwVW5VY2lBRXRmemstdXZKc0NYVUU2SzlodVpxQi15MmJQQVIyeEtFbzBpUUJBS2V1WlRxWWR3?oc=5",
-   "published": "2026-12-10T23:00:42+00:00",
-   "title": "Breathless Turns a Sunken Tugboat Into a Death Trap"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVNRdlpxbUNFVzdwbHBKdkJyNXViWVpXTHVNLVMzUWZ6SFY2bzNkSy1vdTBCVDA5dThZSG43Z3U1bWhTRHlQR1FyZE9NUGNzd1hVNVhwVW5VY2lBRXRmemstdXZKc0NYVUU2SzlodVpxQi15MmJQQVIyeEtFbzBpUUJBS2V1WlRxWWR3?oc=5",
-  "names": [],
-  "one_line": "A horror media review examines a sunken tugboat featured in the work Breathless.",
-  "recent": [
-   {
-    "published": "2026-12-10T23:00:42+00:00",
-    "source": "Horror Obsessive",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Horror Obsessive"
-  ],
-  "title": "Breathless Turns a Sunken Tugboat Into a Death Trap",
-  "topic": "Breathless movie review sunken tugboat",
-  "us": false
  },
  "brendan-dassey-early-release": {
   "alerted": null,
@@ -18475,16 +18407,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T19:32:03+00:00",
+  "brk_at": "2026-12-17T23:36:19+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
    "Thursday morning crash shuts down I-280 southbound | WTOL 11",
    "Multiple people taken to hospital after head-on crash on Wolcott Road",
-   "I-280 South traffic slowly clearing after crash closes interstate"
+   "I-280 South traffic slowly clearing after crash closes interstate",
+   "Updating Breaking News: Driver dies after a single-vehicle collision in Citrus County"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T22:18:13+00:00",
+  "last_seen": "2026-12-17T23:36:19+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWRzZWg5UXpfSmh6d09xYTFfb25TcXhieG1tU1NYRE95el9UeFZiTnVRUGN4UWt5VHE3RnQtQ3FCdjk5eF9yTldISlNVMDJyaGhDYUhRdHBHTzBfSm43QmFiZjdPTmJGZmJ5QUpYYVpSa1NBd2lXV2R5ZTRRTGkzWE5PcS1EZTFndWU3dXltNFBYbEhJY3dnNXFXNG5vNWx1SXpZZzMtQ2dHMUhCVzVBTTFwOXA?oc=5",
    "published": "2026-12-17T19:07:11+00:00",
@@ -18495,17 +18428,12 @@
   "one_line": "A highway crash shut down southbound I-280.",
   "recent": [
    {
-    "published": "2026-12-17T10:35:04+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-17T19:07:11+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
-    "published": "2026-12-17T11:36:17+00:00",
+    "published": "2026-12-17T15:55:27+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -25187,34 +25115,6 @@
   "title": "Five more die with measles symptoms in 24 hours",
   "topic": "Measles outbreak deaths",
   "us": false
- },
- "meat-drive-bonners-ferry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-10T23:28:22+00:00",
-  "headlines": [
-   "Third annual meat drive raises $3,820 for local seniors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T23:28:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdE1SOElLa3VHV2lCVGlvU1AtUnlteHBZWkxNV3owLS1ta0xrS2tXWWUzdHFXLUlRMzMxcmFwek5jSEVTcGlieGpvUU1QRmFTNi1zOFhSd29FLWl1b1M2SEpqWmZHeXo1dVhPQUx4X2hMWFhBTE9lbkpOaHlKc1hhXzlSWjVmVHUyd0VkRHhySHJ3X0ZIekhZaWN6TXJXRUNOc2cteQ?oc=5",
-   "published": "2026-12-10T08:00:00+00:00",
-   "title": "Third annual meat drive raises $3,820 for local seniors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdE1SOElLa3VHV2lCVGlvU1AtUnlteHBZWkxNV3owLS1ta0xrS2tXWWUzdHFXLUlRMzMxcmFwek5jSEVTcGlieGpvUU1QRmFTNi1zOFhSd29FLWl1b1M2SEpqWmZHeXo1dVhPQUx4X2hMWFhBTE9lbkpOaHlKc1hhXzlSWjVmVHUyd0VkRHhySHJ3X0ZIekhZaWN6TXJXRUNOc2cteQ?oc=5",
-  "names": [],
-  "one_line": "A local meat drive in Bonners Ferry raised funds for seniors.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "Bonners Ferry Herald"
-  ],
-  "title": "Third annual meat drive raises $3,820 for local seniors",
-  "topic": "Bonners Ferry meat drive",
-  "us": true
  },
  "mecca-two-vehicle-collision": {
   "alerted": null,
@@ -43834,18 +43734,21 @@
   "first_seen": "2026-12-17T17:25:53+00:00",
   "headlines": [
    "Massive fire tears through West Valley home",
-   "Grease fire engulfs Valley mansion"
+   "Grease fire engulfs Valley mansion",
+   "James Taylor says fire that destroyed Lenox home was likely electrical fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T21:29:34+00:00",
+  "last_seen": "2026-12-17T23:36:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSElnaDlVM1M4T01nUGFhQm11LXFEa1p0THk4enJ3Nm1jMjFKQ2hZU3I1WHc4QTN0SEdfejhtZnFaZ1l3R0VYbTNNX3p6aFp1eFl3bWJSRGdhYUJLTmpBUGtmVGh3QW9PU0tBQkl4WU5vN05oemNfVG9mazA5TEFVdmZ6eEpudV9FVDRYQVkwR0R0Y1E?oc=5",
-   "published": "2026-12-17T20:15:10+00:00",
-   "title": "Grease fire engulfs Valley mansion"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc08yRjdHbzBBZU5OMXlseGN1UDY1SEFFbkw0UlYzaHROQmI3c3dmWGxRcEtaNWNmLVJrWmk5U0JjWTdoMkFqRW5yQnpIMTJ2Y3A5ams4S3VHNUR2bnBxdXlibUQxTThoVmFRNU9xOUp5S2g3bF9lRzUtUElWODJsV1kwalpZaUpmUHBKekdnckdOMlVONFpaQ1Y2a0ItQlptRFFCNlROLXg4TkZVUEh4TlotNA?oc=5",
+   "published": "2026-12-17T22:18:00+00:00",
+   "title": "James Taylor says fire that destroyed Lenox home was likely electrical fire"
   },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDlBcTZuRUVnVk5KTnFhT0Z1azVKYUdjMXBFeExQZDJzdmZWRkF1VE5kYWRTZTFHWHNFV0VKN3NWREVTODZlWHI4eWdSdTVPam9zTFp3MDdvNWlrcWZLME9zUmRpM2NNWjB0LVlUVEFzN01MTlhPVFlibE1CUFlrOGlYU01EaWJDWW50X3NUVk1qWU1ZYTdaT1JoNE85aWM?oc=5",
-  "names": [],
-  "one_line": "A massive fire tore through a home in West Valley.",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc08yRjdHbzBBZU5OMXlseGN1UDY1SEFFbkw0UlYzaHROQmI3c3dmWGxRcEtaNWNmLVJrWmk5U0JjWTdoMkFqRW5yQnpIMTJ2Y3A5ams4S3VHNUR2bnBxdXlibUQxTThoVmFRNU9xOUp5S2g3bF9lRzUtUElWODJsV1kwalpZaUpmUHBKekdnckdOMlVONFpaQ1Y2a0ItQlptRFFCNlROLXg4TkZVUEh4TlotNA?oc=5",
+  "names": [
+   "James Taylor"
+  ],
+  "one_line": "James Taylor stated that a fire which destroyed his Lenox home was likely electrical.",
   "recent": [
    {
     "published": "2026-12-17T16:33:16+00:00",
@@ -43856,13 +43759,19 @@
     "published": "2026-12-17T20:15:10+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T22:18:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
-  "score": 5,
+  "score": 15,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "CBS News"
   ],
-  "title": "Massive fire tears through West Valley home",
+  "title": "James Taylor says fire that destroyed Lenox home was likely electrical fire",
   "topic": "West Valley home fire",
   "us": true
  },
