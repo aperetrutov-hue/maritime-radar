@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 11:11 Vilnius
+# News board — Thu 17 Dec 11:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Starship Flight 16 countdown to launch** — SpaceX began the countdown for Starship Flight 16 following regulatory approval.
   - Angle: No longer Pending Regulatory Approval - Starship Flight 16 - Countdown to Launch · Show: rocket countdown stream · Next: Starship Flight 16 launch
   - 0 outlets · first report 11 h ago · YT best: NASASpaceflight 86K in 6h · [news](https://youtu.be/zGUsj1yECnQ)
+- **74** 🇺🇸 🎥 **SpaceX Falcon 9 Vandenberg Space Force launch** — SpaceX successfully launches a classified Space Force data satellite mission from Vandenberg Space Force Base and nails the booster landing.
+  - Angle: SpaceX launches classified Space Force mission from Vandenberg and nails landing · Show: rocket launch and booster landing · Next: Next SpaceX launch
+  - 9 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
 - **72** 🇺🇸 🎥 **SpaceX Starbase test site fire** — Fire breaks out at SpaceX Starbase test site in Texas with no injuries reported.
   - Angle: Fire Breaks Out at SpaceX Starbase Test Site in Texas · Show: test site smoke and fire · Next: Starship launch attempt
   - 6 outlets · first report 27 h ago · YT best: Times Of India 4K in 4.4h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5)

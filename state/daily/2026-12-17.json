@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 218,
  "alerts": [],
  "blocked": [
   {
@@ -371,6 +371,16 @@
    "conf": 100,
    "reason": "A Chinese-flagged ship was hit by a projectile in the Gulf of Aden, directly connecting it to regional Houthi attacks and ongoing armed conflict in the Middle East.",
    "title": "Two Indians among four missing after projectile hit Chinese-flagged ship in Gulf of Aden: Sonowal"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Kongsberg: Denmark Acquires Joint Strike Missile"
   }
  ],
  "items": [

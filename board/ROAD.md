@@ -1,8 +1,11 @@
-# News board — Thu 17 Dec 11:11 Vilnius
+# News board — Thu 17 Dec 11:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
+- **94** 🇺🇸 🎥 📨 sent **Virginia I-64 closed indefinitely** — State officials announced that Interstate 64 on Afton Mountain will remain closed indefinitely following a massive rockslide.
+  - Angle: Interstate 64 Closed Indefinitely After Massive Afton Mountain Rockslide · Show: aerial rockslide footage · Next: VDOT traffic reopening update
+  - 108 outlets · first report 33 h ago · YT best: Global Storm Desk 177K in 13.4h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VM25tY1JKdlVBNVFyM0hjN2tRQnZtSWNfOU1kR3dmem1yOEctRktPVFpDN0NuMTRHaGh6Wmt4dFlHbDB0SERXNHJJNkJXVEJQaFU5UDE2NFRLVk82WERPdzZ4akdSbFYyUC1kY01FOE5rVFZZZ011bHFyZGE?oc=5)
 - **94** 🇺🇸 🎥 **Virginia I-64 Afton Mountain rockslide** — A massive rockslide on Afton Mountain forced the indefinite closure of I-64 in Virginia after boulders struck cars and injured two people.
   - Angle: Massive Virginia mountain rockslide on I-64 crushes cars and closes interstate indefinitely · Show: rockslide aftermath aerials · Next: Geotechnical cleanup and reopening schedule
   - 74 outlets · first report 25 h ago · YT best: Global Storm Desk 195K in 21.3h · [news](https://youtu.be/XETNFiSc680)
@@ -44,31 +47,31 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 10 h ago · [news](https://bit.ly/3WstBsd)
 - **57** 🎥 **Lagos-Ibadan expressway multi-vehicle crash** — Four people were killed and 15 injured in a multi-vehicle crash on the Lagos-Ibadan Expressway, causing hours of gridlock.
   - Angle: Four Killed, 15 Injured in Multi-Vehicle Crash on Lagos-Ibadan Expressway · Show: highway gridlock and wreckage · Next: Road clearance update
-  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
 - **55** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalled more than 142,000 U.S. vehicles over potential Takata airbag inflator ruptures.
   - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Over Takata Airbag Risk · Show: vehicle photos
   - 14 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVnB2RFFCa05GN1dZaGV1WnNvZHFMTjJ6Y01Fd1dRM19DTEZZOVE3dklpRDFPQ1pPb3YtQTRMbDBqZGd2VjFPY3pJb05nU1RQVm1IUmN2YlFPeml4YmQ4dWxBTTBkOGNxWG5zZnNPUG1OazNaa2JVVVVNTWhnaUFCX1ZBNzBTeThhWFM5SkxR0gGTAUFVX3lxTFBnczNmS3JpVXcyNG1qZjNjU3lCUnY0dWdxa2M1aXRmRHZXeW9vVlRHeC1oc3M5UVItb1VZaHgwNFJjRVJFU0tBS2xRUS1iX0FQWXJUcXBQaGhaSXc3SlY4WTZXd2wzTzgwTGVRMC1EVkh0UmVpclRlMVZYWkxaTVU5R3RLbUIwOWh1MWZoSFRBdUk1TQ?oc=5)
-- **54** 🇺🇸 📹 **Pedestrian hit-and-run crashes** — Pedestrians were struck in separate hit-and-run crashes in Silver Spring and Melbourne.
-  - Angle: Pedestrians struck in separate hit-and-run crashes · Show: accident scene · Next: Suspect arrest updates
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
 - **53** 🇺🇸 **Mazda Takata airbag recall 142k vehicles** — Mazda issued an urgent recall for 142,024 U.S. vehicles due to a risk that replacement Takata airbag inflators could rupture.
   - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Because Takata Fix May Rupture · Show: recalled vehicles · Next: NHTSA recall notice updates
   - 15 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxObTI5V0MzVVZ0NUU3WTNIZ2JKbTM3MXJSN3dyc1RSSmVMS05GOHB1bFcwc25vbUxoTlBudkdhOXVtY0h0WC10VjdrVGpsZy1VT1E3WUFHb3VaX3hNV0REZ29kVjNKVS1veWtKMFZESmxKZHdoVGhIdzdGal9kUloxcGl0NnJuY3kwR1YwcHJ4TGJYcVV3US04SVBTZGZEQlIyYThxLUR3Q3owOF92ZzA4Z2NFaS1IYkFTQ3c?oc=5)
 - **52** 🇺🇸 📹 **Hit-and-run pedestrian crash** — Police search for drivers involved in pedestrian hit-and-run crashes across multiple locations.
   - Angle: Police Search for Driver After Fatal Hit-and-Run Crash · Show: police scene photos · Next: Suspect arrest
-  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+- **50** 🇺🇸 📹 **Pedestrian hit-and-run crashes** — Pedestrians were struck in separate hit-and-run crashes in Silver Spring and Melbourne.
+  - Angle: Pedestrians struck in separate hit-and-run crashes · Show: accident scene · Next: Suspect arrest updates
+  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
 - **45** 🇺🇸 **Pedestrian Killed In Hit Run Crash** — A pedestrian was killed in a hit-and-run crash in Florence Township as police search for the driver.
   - Angle: Police Search for Driver After Pedestrian Killed in Florence Township Hit-and-Run · Show: police tape scene · Next: suspect arrest
-  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **45** 🇺🇸 **Florence Township hit-and-run** — Pedestrians injured in separate hit-and-run crashes as police search for suspects.
   - Angle: Police search for driver following hit-and-run pedestrian crash · Show: police tape scene
-  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **45** 📹 **Matiari road accident family deaths** — A tragic road accident in Matiari claimed 10 lives, including 8 children from a single family.
   - Angle: Matiari Road Accident Claims 10 Lives, Including 8 Children From Same Family · Show: accident scene wreckage
-  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQelg3cHNPVWM3c1EtWUg0OFpETDd5VDdJNmJRR09CX1RjNGJVcHBNaHlaRnAwNmxxU2lfc05NMlVsTWVrZVdueWhuTGEtdjR5dnRLdElNQXZZc3NlbUdRVDlJeUlraGJGNFRmSlZoUWlfZG5kR0JCUTUzTGVfT3pxZEpxQUpUSHZpa05wRWQ2eVZzUzF0bFFkXzhXeTlhSUY0RmRjeA?oc=5)
+  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQelg3cHNPVWM3c1EtWUg0OFpETDd5VDdJNmJRR09CX1RjNGJVcHBNaHlaRnAwNmxxU2lfc05NMlVsTWVrZVdueWhuTGEtdjR5dnRLdElNQXZZc3NlbUdRVDlJeUlraGJGNFRmSlZoUWlfZG5kR0JCUTUzTGVfT3pxZEpxQUpUSHZpa05wRWQ2eVZzUzF0bFFkXzhXeTlhSUY0RmRjeA?oc=5)
 - **45** 📹 **Army vehicle plunges into gorge in Ramban** — Six soldiers were injured when an army vehicle plunged into a gorge along the Srinagar-Jammu highway in Ramban.
   - Angle: Six Soldiers Injured As Army Vehicle Plunges Into Gorge Along Srinagar-Jammu Highway In Ramban · Show: overturned vehicle in gorge
-  - 13 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYl9fRDJuUjRTUDdiVHpaYUxXWmZtbVNVemQ4QzgwUXpRSG12RERMMW1xY1Y4UzJLQVgyM29kNGZ6eXlDazFJWHYxY1lySFJodXVTYkphejhaV0NYWnppdXROQmNsN1lUeVRScXdyN05UVFdIRmQ0dFJ5VjlEWm1kY2VucThheUpEdUctNTl3bXhOb3o4Qkx2WnhWd0JSdzlhQ1dkTWNXQkJsYnc?oc=5)
+  - 13 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYl9fRDJuUjRTUDdiVHpaYUxXWmZtbVNVemQ4QzgwUXpRSG12RERMMW1xY1Y4UzJLQVgyM29kNGZ6eXlDazFJWHYxY1lySFJodXVTYkphejhaV0NYWnppdXROQmNsN1lUeVRScXdyN05UVFdIRmQ0dFJ5VjlEWm1kY2VucThheUpEdUctNTl3bXhOb3o4Qkx2WnhWd0JSdzlhQ1dkTWNXQkJsYnc?oc=5)
 - **41** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu, Nepal, rose to six with 32 others injured.
   - Angle: Tanahu Bus Accident: Death Toll Rises to Six With 32 Injured · Show: bus crash wreckage aerials · Next: Official investigation report
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
