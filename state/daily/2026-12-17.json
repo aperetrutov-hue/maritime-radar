@@ -1,5 +1,5 @@
 {
- "ai_calls": 527,
+ "ai_calls": 533,
  "alerts": [],
  "blocked": [
   {
@@ -821,6 +821,11 @@
    "conf": 90,
    "reason": "US blockade and tensions with Iran involving maritime safety and ports",
    "title": "Iran Asserts to IMO That US Blockade Is Unlawful and Endangers Safety"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly discusses diplomatic stances on the war in Ukraine.",
+   "title": "Lavrov hails Sri Lanka's 'balanced' Ukraine stance as Herath visits Moscow"
   }
  ],
  "items": [
@@ -3371,6 +3376,90 @@
    "story": "west-valley-home-fire",
    "title": "Grease fire engulfs Valley mansion",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "box-office-mojo-drama-portugal",
+   "title": "Genre Keyword: Drama (Portugal)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-lighthouse-fresnel-lens-mou",
+   "title": "Coast Guard and U.S. Lighthouse Society Sign MOU to Support Fresnel Lens Preservation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "i-485-overturned-vehicle-crash",
+   "title": "Overturned vehicle crash closes I-485 outer loop near Moores Chapel Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "nigerian-soccer-player-dies-canada",
+   "title": "Nigerian soccer player, 15, dies in Canada while seated on team bench during match",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "doechii-gotye-lawsuit",
+   "title": "Doechii’s team responds to Gotye’s $10M lawsuit over the sampling of his song on her hit single",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "howard-university-student-found",
+   "title": "Howard University student reported missing has been found",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "american-basketball-player-indonesia-release",
+   "title": "American basketball player Jarred Shaw released from Indonesian prison after serving 19 months",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "daytime-talk-show-theme-grammy-nomination",
+   "title": "Meet the couple behind the first daytime talk show theme song to receive a Grammy nomination",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cardoso-sundowns-psg-final",
+   "title": "Cardoso hopes the world won’t forget Sundowns who earned a place in a PSG final",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "white-chapel-of-senusret-i",
+   "title": "White Chapel of Senusret I",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "offshore-vessel-news-roundup-dec-2026",
+   "title": "Offshore Vessel News Roundup | December 18 – Indian yard's SOV launches, Chinese and Korean FPU developments and more",
+   "us": false
   }
  ],
  "learned": [

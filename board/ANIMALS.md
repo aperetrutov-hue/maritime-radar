@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 23:29 Vilnius
+# News board — Thu 17 Dec 23:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,12 +9,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **67** 🇺🇸 **Montana hiker fatal grizzly attack** — A Montana hiker left a final chilling voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search area photos · Next: Wildlife officials report
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
-- **67** 🇺🇸 **Montana grizzly bear attack** — A Montana hiker left a final chilling voicemail to his father moments before being killed in a fatal grizzly bear attack.
-  - Angle: Montana Hiker's Final Voicemail Released Before Fatal Grizzly Bear Attack · Show: wilderness search photos · Next: Wildlife services final report
-  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
-- **58** 📹 **Fitzroy Island crocodile attack** — A 23-year-old international student was hospitalized after being mauled by a crocodile while swimming at Fitzroy Island in Australia.
-  - Angle: 23-Year-Old Woman Hospitalized After Fitzroy Island Crocodile Attack · Show: beach rescue aerials · Next: Hospital condition update
-  - 22 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaThYMXdmN2YxTzhlVW02TERGYkZ4UW9yZnpOWXVac0RJQ1FQVTFpNUNsY1JsYnZaOEcxUWFzQTBEejc3T0IzWGpfdU1SQ3hzcU5nckRsck83SnNZRDVhVjNZTW4?oc=5)
+- **67** 🇺🇸 **Montana hiker fatal grizzly bear attack** — A Montana hiker left a final voicemail for his father moments before being killed in a fatal grizzly bear attack.
+  - Angle: Hiker leaves heartbreaking final voicemail before fatal grizzly bear attack · Show: search area photos · Next: Wildlife officials final report
+  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+- **58** 📹 **Fitzroy Island crocodile attack** — A 23-year-old international student was hospitalized after being mauled by a crocodile while swimming off Fitzroy Island in Australia.
+  - Angle: 23-year-old woman attacked and mauled by crocodile at tourist hotspot · Show: hospital and beach photos · Next: Victim condition update
+  - 23 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdE5QQjR2NGJnb3NKX0dyeGE2bTFLTmhNdmF4bENoSXcyenlwYmRhWHBxT0QzMDlqYmJpWWd1SEhsSDRwcENiSlVVa25kTnVDd0JIMkxfSGdCWW1nOHc2dWVKUzBSZWtkV01YUFRmT2JrR19BeE91ZFNiZDF4VVdHcjlBVkhMVG8?oc=5)
 - **51** 📹 **Arunachal rogue elephant attack** — A rogue elephant killed three people and crushed a journalist's vehicle during a rampage in Arunachal Pradesh's Namsai.
   - Angle: Rogue Elephant Goes on Rampage, Killing Three and Crushing Vehicle in Arunachal Pradesh · Show: crushed vehicle footage · Next: Local wildlife authority briefing
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
@@ -23,7 +23,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger recaptured** — A tiger that escaped from Chennai's Vandalur Zoo was recaptured after an eight-day search utilizing rescue drones and elephants.
   - Angle: Escaped Tiger Recaptured After 8-Day Search Near Vandalur Zoo · Show: zoo rescue search · Next: Internal zoo security review
-  - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger official transfer** — Several zoo officials and staff members were transferred following an investigation into the tiger escape incident at Vandalur Zoo.
   - Angle: Tamil Nadu Zoo Officials Transferred After Tiger Escape and Drone Search · Show: zoo officials and drone search
-  - 9 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+- **40** **Wycombe Wanderers tiger attack tribute** — Wycombe Wanderers is honoring a 24-year-old supporter who was tragically killed by a tiger at the Yorkshire Wildlife Park.
+  - Angle: Football club to hold emotional tribute for fan killed by tiger · Show: memorial and tribute photos · Next: Coroner inquiry findings
+  - 7 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybXJKR19OdmI2RU4zNnVpWWdUSkdTb01DbkhGeDNZV09NZWVQWlYyMDdXMi02WmhyemFMNzFsM3FXZEYzdnBPX1hRZXBWMjJVOFZiSERMNTlpNHVxeXc?oc=5)
