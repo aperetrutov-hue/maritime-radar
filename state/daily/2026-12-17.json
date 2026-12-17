@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 220,
  "alerts": [],
  "blocked": [
   {
@@ -381,6 +381,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Kongsberg: Denmark Acquires Joint Strike Missile"
+  },
+  {
+   "conf": 95,
+   "reason": "Oil tanker hit by a projectile strike off Djibouti in a conflict zone",
+   "title": "Saudi-linked oil tanker sinks off Djibouti after projectile strike, seven missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker attacked and sunk in the Gulf of Aden by hostile action",
+   "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Gulf of Aden"
   }
  ],
  "items": [
@@ -1474,6 +1484,48 @@
    "score": 75,
    "story": "cruise-ship-generator-fire-christmas-cancelled",
    "title": "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "celebrity-cruises-nirvana-series",
+   "title": "Celebrity Cruises unveils its new Nirvana ship class",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "150-year-old shipwreck discovered intact in Lake Superior during search for Air Force jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gaming-news-update",
+   "title": "[Today's steam] Season 2 start, AION 2 global concurrent players surge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "russia-nuclear-icebreaker-rescue",
+   "title": "Slow Going for Russia's Last Westbound Convoy of the Year on Arctic Route",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "semi-truck-flatbed-accident",
+   "title": "Semi-truck driver dies after flatbed trailer loaded with metal poles comes loose",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "stena-immaculate-imo-award",
+   "title": "Stena Immaculate Crew Recognised by IMO for Allision Response",
    "us": true
   }
  ],
