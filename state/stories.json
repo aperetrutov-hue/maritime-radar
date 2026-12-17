@@ -17041,25 +17041,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T21:09:47+00:00",
+  "brk_at": "2026-12-17T22:08:21+00:00",
   "brk_score": 75,
   "checked_old": "2026-03-30T07:00:00+00:00",
   "eff": 65,
   "first_seen": "2026-12-17T00:18:54+00:00",
   "headlines": [
-   "Search underway for passenger reported overboard from cruise ship",
    "Passenger overboard from cruise ship off Hawke's Bay, search underway",
    "Search underway for cruise passenger overboard off Hawke’s Bay",
    "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports",
    "Search continues for person who went overboard from cruise ship near Māhia Peninsula",
-   "Mayday calls broadcast overnight in search for person overboard from cruise ship"
+   "Mayday calls broadcast overnight in search for person overboard from cruise ship",
+   "Person who went overboard from cruise ship remains missing, rāhui in place"
   ],
   "hot": "hawkes-bay-cruise-passenger-overboard",
-  "last_seen": "2026-12-17T21:09:47+00:00",
+  "last_seen": "2026-12-17T22:08:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXRxZTlScm9iTXBwWWNUS094YWdydEhyOFd6LWNubXJmbUtUcUNSTDNDdzdtVi1WdG5OWVR6dkVVU0FBQjg3Ql9fcGRmMV9PcC15ck1IQUNGM0F3ektVMWlCY2xJVVhFeTVkWGI1bVF4ZDdfMVdjOXd5ZDU1eXhBYXAycThDWDJNc2NsQmtsNXBCX19UMlJMYnFMeHNMeGp6d0VpUG1STjVGR1hPMk9n?oc=5",
-   "published": "2026-12-17T20:10:30+00:00",
-   "title": "Mayday calls broadcast overnight in search for person overboard from cruise ship"
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhCNlAzMTZ2N0o4aWtxZlRTRHg2cS1zWXloSnNtTm5wTHd3MHAtWVpScFRXSUlBR3UwVVJwYjIzY2pfaGlYVkF6b3FuY2htWVJvbUgyXzE3cVBtbnNPc3JqalhFYUVmXzBCYkZRV0U3VG01T3hWa2dQeUF6QThWMVprVVllSmkxLW5rRlUxTndRdWdINGxTMldxUGljZUlEMVVDdXB4bDB2UGdncGZUYnE1ZFBoMm8yWDV1TUlYUzhrM0V0Ukg4Zm9zbk1DSklJVEpJV1VERlYzNUxWdGVSUFQxZGg5OWg2ZmR6UTlHU29HNGc?oc=5",
+   "published": "2026-12-17T22:01:01+00:00",
+   "title": "Person who went overboard from cruise ship remains missing, rāhui in place"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHpsakFIVXJaMHVMNG5PVUN0YmpxVk5UOFA1SUwwLTU5Q0h0RnFxUk1SdDdnVENPbUpHeW5Bb0NCeE1Ka3huZVJDUDRQbmpQN3FzQ3Z6TXctNm9LRlJvVi1ncVJoZi1adk5hMWlDd3UxVkVzWW5FVXRHWE93UlVpX1lpSjJ4LVVwSVlNVk1zU1pCOUNzYW1hbWl5MklrRF9NbFHSAbIBQVVfeXFMTklmZ2l4VGlJV25XR016V3JJT0hMWTlrNGRsNUNnWkRCd3ExWTZEX1VXWHBWR3hUUWNDa3E0SjBYLVRpTXlZa3h0Q1FXaGpqM0NaaUszNUJkLUFXSGZldTh2WnVGMnJlYUFTV21xZ0tGUzYyNk13TGJ3ZUh4NGdEa3ZRdUJsOTNxOHZWeWU1TkRqdzJXSXRyd21GV0JFU2ZMdV9rWFZUTFFadU5hWmVPdFgxQQ?oc=5",
   "names": [],
@@ -17078,6 +17078,11 @@
    {
     "published": "2026-12-17T20:10:30+00:00",
     "source": "Stuff",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T22:01:01+00:00",
+    "source": "NZ Herald",
     "trade": false
    }
   ],
@@ -43105,6 +43110,39 @@
   "topic": "Wind storm cancels ferries in Vancouver",
   "us": true
  },
+ "vcu-pep-band-director-saves-life": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T22:08:21+00:00",
+  "headlines": [
+   "VCU pep band director saves life of Siegel Center employee"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T22:08:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFBuN200TFVNcHN3ZGhVMXFLYnkwSUhtSFdGZzlWUXRvRXR6SWJ3c2MyVzdGZG02djBOVDdkOUR1M0otZUxVb3QyZGFReTJqV3ZDRWo4OVhuS0VGNTcxRHQ3WVNBdkxwLUs4a0lOcFVqTmtSSHE2YzZDQnNhVURQM2ZJaE8wbTh4NnBRTWY5eXliRUY0SGNxRXRhNnpaNzhDc0NiQ00tbVRLLUlPeTEwTzBoN3BBZWFPVndCTmlzMA?oc=5",
+   "published": "2026-12-17T20:08:18+00:00",
+   "title": "VCU pep band director saves life of Siegel Center employee"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFBuN200TFVNcHN3ZGhVMXFLYnkwSUhtSFdGZzlWUXRvRXR6SWJ3c2MyVzdGZG02djBOVDdkOUR1M0otZUxVb3QyZGFReTJqV3ZDRWo4OVhuS0VGNTcxRHQ3WVNBdkxwLUs4a0lOcFVqTmtSSHE2YzZDQnNhVURQM2ZJaE8wbTh4NnBRTWY5eXliRUY0SGNxRXRhNnpaNzhDc0NiQ00tbVRLLUlPeTEwTzBoN3BBZWFPVndCTmlzMA?oc=5",
+  "names": [],
+  "one_line": "A university pep band director saved the life of a sports center employee.",
+  "recent": [
+   {
+    "published": "2026-12-17T20:08:18+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "VCU pep band director saves life of Siegel Center employee",
+  "topic": "University band director saves life",
+  "us": true
+ },
  "vehicle-crashes-semi-truck-hollister": {
   "alerted": null,
   "big_sent": false,
@@ -45130,6 +45168,41 @@
   "title": "Former WWE wrestler accused of vehicular homicide, FHP says",
   "topic": "Vehicular homicide arrest",
   "us": true
+ },
+ "yacht-fire-alassio-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T22:08:21+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-17T22:08:21+00:00",
+  "headlines": [
+   "Yacht Fire off Alassio: 20-Metre Vessel Sinks"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T22:08:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzQzY1JUdWhnWjF3NnFiZi10SDUxYlgtd1dOMElwbjFRZzRBNENSSlFYdXI3czhlMFNvUWU0eE1WeGx0VWhKYzI5eW81a0NhS0tsWHdadi1MVkYyT0Q1TnpLUEVZQ1czWVJEMndxOWFfSHpVZHhlY3NxZ0pacmxMc2NOTGxvRmpobWlFTzhkWGRoQmU3?oc=5",
+   "published": "2026-12-17T20:44:03+00:00",
+   "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzQzY1JUdWhnWjF3NnFiZi10SDUxYlgtd1dOMElwbjFRZzRBNENSSlFYdXI3czhlMFNvUWU0eE1WeGx0VWhKYzI5eW81a0NhS0tsWHdadi1MVkYyT0Q1TnpLUEVZQ1czWVJEMndxOWFfSHpVZHhlY3NxZ0pacmxMc2NOTGxvRmpobWlFTzhkWGRoQmU3?oc=5",
+  "names": [],
+  "one_line": "A 20-meter yacht caught fire and sank off the coast of Alassio.",
+  "recent": [
+   {
+    "published": "2026-12-17T20:44:03+00:00",
+    "source": "Daily Nautica",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Daily Nautica"
+  ],
+  "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
+  "topic": "Yacht fire and sinking off Alassio",
+  "us": false
  },
  "yacht-readers-sailing-mishaps": {
   "alerted": null,

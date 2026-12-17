@@ -1,0 +1,36 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "Involves US naval blockade and interdictions of Iranian merchant vessels.",
+   "title": "Iran asks IMO to intervene over US naval blockade of its ports"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Person who went overboard from cruise ship remains missing, rāhui in place",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "vcu-pep-band-director-saves-life",
+   "title": "VCU pep band director saves life of Siegel Center employee",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "yacht-fire-alassio-sinks",
+   "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
