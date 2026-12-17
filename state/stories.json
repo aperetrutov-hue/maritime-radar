@@ -12407,6 +12407,39 @@
   "topic": "federal highway fatal collision",
   "us": false
  },
+ "felicity-ace-car-carrier-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T11:07:49+00:00",
+  "headlines": [
+   "Cargo ship carrying over 3,000 new cars sank after setting on fire and there's still unanswered questions over what happened"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T11:07:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12MktKZE5DdGRhOWl6RHVmbnNzYjc1SHFxWFBsekIxdTB0alJmZndyYVZMUHg0T3NZOWhTckZKM2N1LXZ5UzJWNFhRZkVkajUtOGdnZF9GcURLajJBNENSNmhXWEJ6aEd3Y2htd3YzVm1KZw?oc=5",
+   "published": "2026-12-17T11:01:00+00:00",
+   "title": "Cargo ship carrying over 3,000 new cars sank after setting on fire and there's still unanswered questions over what happened"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12MktKZE5DdGRhOWl6RHVmbnNzYjc1SHFxWFBsekIxdTB0alJmZndyYVZMUHg0T3NZOWhTckZKM2N1LXZ5UzJWNFhRZkVkajUtOGdnZF9GcURLajJBNENSNmhXWEJ6aEd3Y2htd3YzVm1KZw?oc=5",
+  "names": [],
+  "one_line": "Unanswered questions remain following the fire and sinking of a cargo ship carrying over 3,000 new cars.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:01:00+00:00",
+    "source": "supercarblondie.com",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "supercarblondie.com"
+  ],
+  "title": "Cargo ship carrying over 3,000 new cars sank after setting on fire and there's still unanswered questions over what happened",
+  "topic": "Car carrier fire and sinking",
+  "us": false
+ },
  "ferry-collision-boat-breaks-apart": {
   "alerted": null,
   "big_sent": false,
@@ -31152,16 +31185,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T10:09:43+00:00",
+  "brk_at": "2026-12-17T11:07:49+00:00",
   "brk_score": 75,
   "eff": 55,
   "first_seen": "2026-12-16T22:03:12+00:00",
   "headlines": [
    "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition.",
-   "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued"
+   "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
+   "Ponza: Hydrofoil Hits Rocks Off the Harbor"
   ],
-  "hot": null,
-  "last_seen": "2026-12-17T10:09:43+00:00",
+  "hot": "ponza-hydrofoil-crashes-into-rocks",
+  "last_seen": "2026-12-17T11:07:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFRkNWpFcWQzZ0ZZZFB4UmdwaVJxSHRkVnJaMGVxOTRQV25tenZNa3praGF1MzhGaE5aM2ZiUXdQLUFoRm1IVk5Kd1U5OFk5N2oxYk9RYll2R09LY3k3dlo4QnYxSVZ5ejR4Y2dQYkU1WkcxUWNJM3lHMzN0TkkzMw?oc=5",
    "published": "2026-12-17T10:04:26+00:00",
@@ -31175,12 +31209,18 @@
     "published": "2026-12-17T10:04:26+00:00",
     "source": "needtoknow.co.uk",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T06:33:30+00:00",
+    "source": "italien.news",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "L'Unione Sarda",
-   "needtoknow.co.uk"
+   "needtoknow.co.uk",
+   "italien.news"
   ],
   "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
   "topic": "Hydrofoil crashes into rocks",
@@ -33658,25 +33698,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T09:21:43+00:00",
+  "brk_at": "2026-12-17T11:07:49+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
    "Dominica-flagged tanker Lilac reported sunk off Djibouti; 19 rescued",
    "Saudi-Linked Tanker Sinks Off Djibouti, Four Crew Members Missing",
    "Chinese Ship Sinks Off Djibouti, 2 Indians Among 4 Crew Members Missing",
    "Lilac tanker sinks, 4 crew missing",
-   "Seven missing after Saudi-linked tanker sinks off Djibouti"
+   "Seven missing after Saudi-linked tanker sinks off Djibouti",
+   "2 Indians missing as Chinese-flagged carrier sinks off Djibouti"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T09:21:43+00:00",
+  "last_seen": "2026-12-17T11:07:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDB1VEhSejc5SkFDR0VTR2pfb1Z5MmI3X1hONjhISjJZNEtUeXBSZmd0TjJORHNnNGh0Ujd2cW9YOTZ0blRmMWZ2Z0IxbWE3MVZuY2EtU1RiYTJ6eDByTFhnaURJemxIZlIxbjZxdUhIdmgwcjZYaGdVVmFoRXpmYmhDdzhXLXItZTk3RUtpeTZSVHRKTFdSWXE3Nm9WcGxEeEFvNE13?oc=5",
-   "published": "2026-12-17T09:13:49+00:00",
-   "title": "Seven missing after Saudi-linked tanker sinks off Djibouti"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXdPbzB3a2pKV0NhMHJZXzNKYk0xd2U1MUxwWEJObWRpNGQtUE8yRVJjeFFJVzBQZFlqbXhsdWZZX09fQ0NHdU9tSFhTZUhHeXo0N2F0UXlqQTVuRDFSTHhQN2pUeFZULW5DUXdVOWw2d21YRENpTF80SWhkdjUzNU53TkQ5Wjl0OEYycmhCbkc2QUVabS1LaDlNMnZySk90aUVwdGtUWE5uZXFmbXpXbdIBswFBVV95cUxORERDalRBOVJ5Z3MtN2MtMlduTHMzOHVfY3R0aDREWDdOdmExUEJJTnhleTRoUjF1WlZlZFVVMzI0dlJkRm4wM3dsb2ZNWFRRMG90RFdoS1U5TVM3cDNBajNKRTJ5dThsOUtiSnB0SUlKbFo0UnlhLUc0empQTEhXaHkzQ2hPVUUyRm5vRVpvMUk4Ny1FTHdWWjZOVHZnVnZRalQ3Ykh1Wk9kWVNXWG1HcmNjUQ?oc=5",
+   "published": "2026-12-17T10:55:28+00:00",
+   "title": "2 Indians missing as Chinese-flagged carrier sinks off Djibouti"
   },
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
   "names": [
@@ -33698,6 +33738,11 @@
     "published": "2026-12-17T09:13:49+00:00",
     "source": "Garowe Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T10:55:28+00:00",
+    "source": "Rediff.com",
+    "trade": false
    }
   ],
   "score": 65,
@@ -33707,7 +33752,8 @@
    "Data Portuaria",
    "Times Now",
    "Oil & Gas Middle East",
-   "Garowe Online"
+   "Garowe Online",
+   "Rediff.com"
   ],
   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
   "topic": "Tanker sinks off Djibouti",

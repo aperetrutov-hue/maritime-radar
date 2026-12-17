@@ -1,5 +1,5 @@
 {
- "ai_calls": 264,
+ "ai_calls": 271,
  "alerts": [],
  "blocked": [
   {
@@ -1645,6 +1645,27 @@
    "score": 30,
    "story": "itama-80-yacht-feature",
    "title": "Itama’s largest yacht yet moves closer to launch",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "2 Indians missing as Chinese-flagged carrier sinks off Djibouti",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "felicity-ace-car-carrier-sinking",
+   "title": "Cargo ship carrying over 3,000 new cars sank after setting on fire and there's still unanswered questions over what happened",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Ponza: Hydrofoil Hits Rocks Off the Harbor",
    "us": false
   }
  ],
