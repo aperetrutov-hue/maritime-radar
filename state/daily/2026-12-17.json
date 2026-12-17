@@ -1,5 +1,5 @@
 {
- "ai_calls": 516,
+ "ai_calls": 517,
  "alerts": [],
  "blocked": [
   {
@@ -3322,6 +3322,34 @@
    "story": "ponza-ferry-incident",
    "title": "Italian Fast Ferry Hits Rock off Ponza, Injuring Four Crewmembers",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "fire-island-ferry-swimmer-rescue",
+   "title": "Fire Island Ferries Crew Save Distressed Windsurfer from Great South Bay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "kansas-murder-accused",
+   "title": "Kansas man accused in the murder of estranged wife",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Mayday calls broadcast overnight in search for person overboard from cruise ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "historic-shipwreck-discovery-jet-search",
+   "title": "Long-lost shipwreck found during search for crashed Air Force jet",
+   "us": true
   }
  ],
  "learned": [
