@@ -1,5 +1,5 @@
 {
- "ai_calls": 114,
+ "ai_calls": 115,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,16 @@
    "conf": 85,
    "reason": "Ship sinks in the Gulf of Aden, a major conflict zone for Houthi shipping attacks and regional naval conflict.",
    "title": "2 Indian nationals missing after Chinese-flagged ship sinks in Gulf of Aden: Shipping Minister Sonowal"
+  },
+  {
+   "conf": 75,
+   "reason": "Chinese-flagged vessel sinks in the Gulf of Aden with missing crew, an area impacted by Houthi attacks.",
+   "title": "Two Indians missing after Chinese-flagged vessel sinks in Gulf of Aden, 19 crew rescued: Sonowal"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile strike on tanker MV Lilac near Djibouti, indicating armed conflict involvement.",
+   "title": "MV LILAC sinks near Djibouti after projectile strike, search on"
   }
  ],
  "items": [
@@ -800,6 +810,20 @@
    "story": "tempe-railway-safety-trial",
    "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "laguardia-air-traffic-controllers-fired",
+   "title": "Two LaGuardia controllers fired after fatal Air Canada crash",
+   "us": true
   }
  ],
  "morning_sent": false,
