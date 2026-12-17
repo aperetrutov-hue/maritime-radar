@@ -1,5 +1,5 @@
 {
- "ai_calls": 239,
+ "ai_calls": 240,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,21 @@
    "conf": 90,
    "reason": "Attack and sinking of a vessel near Djibouti in a conflict-adjacent region.",
    "title": "Two Indians Missing After Attack Sinks Chinese Vessel Near Djibouti"
+  },
+  {
+   "conf": 85,
+   "reason": "Linked to international sanctions (Economic Fury) targeting Russian shipping.",
+   "title": "Russian shipowner fights to halt scrapping of VLCC after ‘Economic Fury’ sanctions"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker attack off the coast of Djibouti, connected to regional conflict-related shipping threats.",
+   "title": "2 Indians missing after ship struck off Djibouti coast"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker attacked and sunk off Djibouti, tied to regional conflict zone shipping attacks.",
+   "title": "Tanker sinks off Djibouti after attack; four crew missing"
   }
  ],
  "items": [
@@ -1564,6 +1579,34 @@
    "story": "ponza-hydrofoil-crashes-into-rocks",
    "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "europe-cocaine-tsunami-seizures",
+   "title": "Cocaine hidden in fake onions: Spanish police bust international drug ring",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "korean-mother-son-snorkeling-rescue",
+   "title": "PCG rescues missing South Korean mother, son in waters off Mabini, Batangas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet that crashed in Florida was falling at over 50,000 feet per minute, NTSB report says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-learjet-crash-report",
+   "title": "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation",
+   "us": true
   }
  ],
  "learned": [
