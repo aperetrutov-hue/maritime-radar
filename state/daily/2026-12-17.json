@@ -1,5 +1,5 @@
 {
- "ai_calls": 181,
+ "ai_calls": 182,
  "alerts": [],
  "blocked": [
   {
@@ -1250,6 +1250,27 @@
    "score": 60,
    "story": "korean-mother-son-snorkeling-rescue",
    "title": "Swept 5.5 km While Snorkeling... Korean Mother and Son Survive 20 Hours in Open Sea Before Dramatic Rescue",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "tivat-russian-owned-ship-sinks",
+   "title": "Tivat: Russian-owned tourist ship sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Container With Hazardous Fumigant Removed From Ship at Port of Los Angeles",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "suriname-coast-guard-smugglers-rescue",
+   "title": "Suriname Coast Guard rescues three from drifting semi-submersible, seizes record 6.3 tonnes of cocaine",
    "us": false
   }
  ],
