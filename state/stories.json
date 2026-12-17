@@ -12589,7 +12589,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 149,
+    "hours": 150,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.7,
@@ -12597,6 +12597,41 @@
     "views": 72036
    }
   ]
+ },
+ "firefighter-sets-roadside-grass-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T04:20:47+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T04:20:47+00:00",
+  "headlines": [
+   "Firefighter Sets Roadside Grass on Fire in Unusual Bid to Help Flowers Grow"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:20:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc2xmT0t0UU9GRnpjdEx4MV9GRGhrM1QxREt0V3luN0lEa1JhQkNHYjJ2T1pnX0wzSVpGblVNcVNsMjlvTVBmWmc3dzJMbnUySTQ0c2xOVGQ2MVVRcUo0Qkg3WUp2OUtZQ1hMRWhQUlh4MERhUFRUQm5nc3dxMXFkeXhBVERZR2FuLUlKeUY0dmY0U0hWRHh0MWUxT0JodTBnM0UzNGR1LU41T0prNHllNXh3MDFrRWxtUnhqSmZjRER2R0pUSnhSQ1gxUlpGX0J4eHJEdA?oc=5",
+   "published": "2026-12-16T19:01:15+00:00",
+   "title": "Firefighter Sets Roadside Grass on Fire in Unusual Bid to Help Flowers Grow"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc2xmT0t0UU9GRnpjdEx4MV9GRGhrM1QxREt0V3luN0lEa1JhQkNHYjJ2T1pnX0wzSVpGblVNcVNsMjlvTVBmWmc3dzJMbnUySTQ0c2xOVGQ2MVVRcUo0Qkg3WUp2OUtZQ1hMRWhQUlh4MERhUFRUQm5nc3dxMXFkeXhBVERZR2FuLUlKeUY0dmY0U0hWRHh0MWUxT0JodTBnM0UzNGR1LU41T0prNHllNXh3MDFrRWxtUnhqSmZjRER2R0pUSnhSQ1gxUlpGX0J4eHJEdA?oc=5",
+  "names": [],
+  "one_line": "A firefighter was reported for setting a roadside grass fire in an unusual attempt to help flowers grow.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:01:15+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Firefighter Sets Roadside Grass on Fire in Unusual Bid to Help Flowers Grow",
+  "topic": "Firefighter sets roadside grass fire",
+  "us": true
  },
  "fishing-boat-sinks-coast-guard-rescue": {
   "alerted": null,
@@ -13000,15 +13035,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Live Florida updates: NTSB preliminary report on Learjet crash that killed 9",
    "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
    "NTSB releases preliminary report on Learjet crash",
    "NTSB Finds Florida Learjet Broke Apart Midair",
    "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence, NTSB finds",
-   "NTSB Reveals Learjet Broke Apart During Florida Crash"
+   "NTSB Reveals Learjet Broke Apart During Florida Crash",
+   "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T03:13:10+00:00",
+  "last_seen": "2026-12-17T04:20:47+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
    "published": "2026-12-17T00:17:51+00:00",
@@ -13091,6 +13126,11 @@
    {
     "published": "2026-12-16T22:47:00+00:00",
     "source": "Limapagi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-16T21:22:25+00:00",
+    "source": "Yahoo News Singapore",
     "trade": false
    }
   ],
@@ -15037,6 +15077,41 @@
   "topic": "Grant County tanker accident",
   "us": true
  },
+ "granville-county-train-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T04:20:47+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-17T04:20:47+00:00",
+  "headlines": [
+   "Train carrying tanker cars crashes in Granville County; sheriff’s office investigating"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:20:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWdJQ1VOUHIwVFNjV0JwSXNNVHJkZUZYNk5JUkFKVXpBdTZTRmVVYjJZVVZFN08xdHVGSVk1YzFHaFg5WV9jaGd1UlBXdHJUaS11UFVsNjYxdjFwekpmaXNKN09JRDdQUzJ4T3pEbWx5MjFPNXFWUENjOTVJSTVlUVZsRk00ejFoMTVGSTR1YnJCUkl0eEE1aXdn?oc=5",
+   "published": "2026-12-17T03:14:47+00:00",
+   "title": "Train carrying tanker cars crashes in Granville County; sheriff’s office investigating"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWdJQ1VOUHIwVFNjV0JwSXNNVHJkZUZYNk5JUkFKVXpBdTZTRmVVYjJZVVZFN08xdHVGSVk1YzFHaFg5WV9jaGd1UlBXdHJUaS11UFVsNjYxdjFwekpmaXNKN09JRDdQUzJ4T3pEbWx5MjFPNXFWUENjOTVJSTVlUVZsRk00ejFoMTVGSTR1YnJCUkl0eEE1aXdn?oc=5",
+  "names": [],
+  "one_line": "A train carrying tanker cars crashed in Granville County, prompting an active sheriff's office investigation.",
+  "recent": [
+   {
+    "published": "2026-12-17T03:14:47+00:00",
+    "source": "cedarnews.net",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "cedarnews.net"
+  ],
+  "title": "Train carrying tanker cars crashes in Granville County; sheriff’s office investigating",
+  "topic": "Train carrying tanker cars crashes",
+  "us": true
+ },
  "great-barrier-reef-bleaching-heat": {
   "alerted": null,
   "big_sent": false,
@@ -16929,6 +17004,41 @@
   "title": "Construction begins on 10,800CEU dual-fuel PCTC for Hyundai Glovis",
   "topic": "Hyundai Glovis dual-fuel PCTC construction",
   "us": false
+ },
+ "i-10-semi-truck-collision-desert-center": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T04:20:47+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T04:20:47+00:00",
+  "headlines": [
+   "One injured in semi truck collision on I-10 in Desert Center"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:20:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMDlYaUotQWUyNnU4OEtUZUpDS21wRGpmYzlRNHh6azZRYUZ5V0Nubk9ZNDQ0Z19KN3o3eHdSY3NGUlYyOTV1ZzBwSTU3ZXBnN0owWXZpTTF0MXNzbE9IUS1tWmVldUc2R0FGNGxYT0ZvOW9Zd2ZkY2sxdjZMbFE2cTNCQllQNnJMYUtoY183S0s0bUpnY3VpSTNBUzd5cXNTcWQ2QkJRWXJTODJfb29VYWQyMjR5MVJscjZYRE9kZ0hrMmRnVzBn?oc=5",
+   "published": "2026-12-17T01:54:15+00:00",
+   "title": "One injured in semi truck collision on I-10 in Desert Center"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMDlYaUotQWUyNnU4OEtUZUpDS21wRGpmYzlRNHh6azZRYUZ5V0Nubk9ZNDQ0Z19KN3o3eHdSY3NGUlYyOTV1ZzBwSTU3ZXBnN0owWXZpTTF0MXNzbE9IUS1tWmVldUc2R0FGNGxYT0ZvOW9Zd2ZkY2sxdjZMbFE2cTNCQllQNnJMYUtoY183S0s0bUpnY3VpSTNBUzd5cXNTcWQ2QkJRWXJTODJfb29VYWQyMjR5MVJscjZYRE9kZ0hrMmRnVzBn?oc=5",
+  "names": [],
+  "one_line": "One person was injured in a semi truck collision on I-10 in Desert Center.",
+  "recent": [
+   {
+    "published": "2026-12-17T01:54:15+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "One injured in semi truck collision on I-10 in Desert Center",
+  "topic": "Semi truck collision Desert Center",
+  "us": true
  },
  "i-15-fatal-crash-investigation": {
   "alerted": null,
@@ -27397,6 +27507,39 @@
   "topic": "NTSB marine accident report",
   "us": true
  },
+ "ntsb-pecos-train-derailment-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T04:20:47+00:00",
+  "headlines": [
+   "NTSB releases its final investigation of the deadly 2024 train derailment in Pecos"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:20:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlRTZnRyU0phX1N4YWc0a1o4c0xGcHJMUjhzU1R4SmRrWlhLZUlOTU9ZbDNVX3FEZ2lWa2gyN2ppUHQycEg5ZzVKWEg5U3MwOFpXdS1Jdy1LWWdZekRHeWE5T0JndkVPaXZSRk5oU2xEeDhXUkxWT2FqT0w2NmxpMHl5cnJNQlBxYVlnbFBFOXZzcjE5Ml9QYy13?oc=5",
+   "published": "2026-12-17T01:21:00+00:00",
+   "title": "NTSB releases its final investigation of the deadly 2024 train derailment in Pecos"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlRTZnRyU0phX1N4YWc0a1o4c0xGcHJMUjhzU1R4SmRrWlhLZUlOTU9ZbDNVX3FEZ2lWa2gyN2ppUHQycEg5ZzVKWEg5U3MwOFpXdS1Jdy1LWWdZekRHeWE5T0JndkVPaXZSRk5oU2xEeDhXUkxWT2FqT0w2NmxpMHl5cnJNQlBxYVlnbFBFOXZzcjE5Ml9QYy13?oc=5",
+  "names": [],
+  "one_line": "The NTSB released its final investigation report regarding the deadly 2024 train derailment in Pecos.",
+  "recent": [
+   {
+    "published": "2026-12-17T01:21:00+00:00",
+    "source": "Yahoo",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Yahoo"
+  ],
+  "title": "NTSB releases its final investigation of the deadly 2024 train derailment in Pecos",
+  "topic": "NTSB final report on Pecos train derailment",
+  "us": true
+ },
  "ntsb-scottsdale-learjet-crash": {
   "alerted": null,
   "big_sent": false,
@@ -27917,7 +28060,7 @@
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.5,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30094
+    "views": 30107
    }
   ]
  },
@@ -40126,12 +40269,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 148,
+    "hours": 149,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.5,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 101983
+    "views": 102343
    }
   ]
  },
@@ -42360,21 +42503,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 229,
+    "hours": 230,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 158504
+    "views": 158746
    },
    {
     "channel": "Unreal Zone",
-    "hours": 157,
+    "hours": 158,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 85926
+    "views": 86051
    },
    {
     "channel": "Unreal Zone",
@@ -42409,12 +42552,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 85,
+    "hours": 86,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 136738
+    "views": 137113
    },
    {
     "channel": "Unreal Zone",
@@ -42452,12 +42595,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 86,
+    "hours": 87,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.6,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 270283
+    "views": 271279
    }
   ]
  },
@@ -42486,9 +42629,9 @@
     "hours": 161,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 22.6,
+    "ratio": 22.7,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 83761
+    "views": 83831
    }
   ]
  },

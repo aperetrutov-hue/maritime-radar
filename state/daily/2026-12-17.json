@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 108,
  "alerts": [],
  "blocked": [
   {
@@ -724,6 +724,41 @@
    "score": 10,
    "story": "morgantown-house-fire",
    "title": "Firefighters battle Morgantown house fire, no injuries reported",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-10-semi-truck-collision-desert-center",
+   "title": "One injured in semi truck collision on I-10 in Desert Center",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "granville-county-train-tanker-crash",
+   "title": "Train carrying tanker cars crashes in Granville County; sheriff’s office investigating",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-pecos-train-derailment-report",
+   "title": "NTSB releases its final investigation of the deadly 2024 train derailment in Pecos",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "firefighter-sets-roadside-grass-fire",
+   "title": "Firefighter Sets Roadside Grass on Fire in Unusual Bid to Help Flowers Grow",
    "us": true
   }
  ],
