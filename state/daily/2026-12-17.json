@@ -1,5 +1,5 @@
 {
- "ai_calls": 439,
+ "ai_calls": 440,
  "alerts": [],
  "blocked": [
   {
@@ -581,6 +581,11 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: Why Is Japan Investing Billions in the Philippines?"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker struck by a projectile off Djibouti, causing it to sink and leaving crew missing in a conflict-adjacent zone.",
+   "title": "Saudi-Linked Tanker Sinks Off Djibouti After Projectile Strike, Leaving Up to Seven Missing"
   }
  ],
  "items": [
@@ -2459,6 +2464,34 @@
    "story": "big-sur-hiker-ocean-search",
    "title": "Massive ocean search triggered after sighting of hiker who vanished while camping in Big Sur",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wirral-collision-fraud-sentencing",
+   "title": "New Ferry man jailed for two years following road traffic collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "cozumel-crocodile-attack",
+   "title": "Female passenger facing federal charges after Cozumel police dog marks her luggage positive",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "florida-learjet-crash-report",
+   "title": "A preliminary report by the National Transportation Safety Board (NTSB) says pilots of a Learjet 60 that crashed in Florida, claiming the lives of nine people, flew into severe weather despite repeated warnings from air traffic...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "durban-families-recount-injuries",
+   "title": "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island",
+   "us": false
   }
  ],
  "learned": [

@@ -9467,6 +9467,41 @@
   "topic": "fishing trawler collision",
   "us": false
  },
+ "cozumel-crocodile-attack": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T16:37:22+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-17T16:37:22+00:00",
+  "headlines": [
+   "Female passenger facing federal charges after Cozumel police dog marks her luggage positive"
+  ],
+  "hot": "cozumel-crocodile-attack",
+  "last_seen": "2026-12-17T16:37:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3RfRlA0bkFlbndPY2t0QWl3anZGS3pOcFo2ZzNKTXVCMDV6ZmZEMHpBWmNvLU1ScUMwdF9MLWdOWFNLTmZMNDJscldtRkIyQ2xvZ0x4N3ZrdUl6blJFSFRESDU2dHhaRDF6WnFnbWZXeVJfcXBkN3QzRW9GMWUxMFF4UkVqSjZQZFJrRHZlM2xQYklWTW16aVdFdVVJMEtEcEV1NG13YmZHNFltbjJ2Rjhqanl0MGoyR1lxajhoZFBkSjh1azh5NHNXdw?oc=5",
+   "published": "2026-12-17T16:30:39+00:00",
+   "title": "Female passenger facing federal charges after Cozumel police dog marks her luggage positive"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3RfRlA0bkFlbndPY2t0QWl3anZGS3pOcFo2ZzNKTXVCMDV6ZmZEMHpBWmNvLU1ScUMwdF9MLWdOWFNLTmZMNDJscldtRkIyQ2xvZ0x4N3ZrdUl6blJFSFRESDU2dHhaRDF6WnFnbWZXeVJfcXBkN3QzRW9GMWUxMFF4UkVqSjZQZFJrRHZlM2xQYklWTW16aVdFdVVJMEtEcEV1NG13YmZHNFltbjJ2Rjhqanl0MGoyR1lxajhoZFBkSjh1azh5NHNXdw?oc=5",
+  "names": [],
+  "one_line": "A female passenger faces federal charges after a police dog marked her luggage in Cozumel.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:30:39+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Female passenger facing federal charges after Cozumel police dog marks her luggage positive",
+  "topic": "Cozumel passenger drug charges",
+  "us": true
+ },
  "cozumel-fishermen-rescue-swim": {
   "alerted": null,
   "big_sent": false,
@@ -11655,6 +11690,39 @@
   "topic": "Dunedin cruise ship visits",
   "us": false
  },
+ "durban-families-recount-injuries": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T16:37:22+00:00",
+  "headlines": [
+   "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T16:37:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSUxsOWV1N2MyVjNieGFxT2Zib0d4YXBCcUxnekJfbjN0dGxkTXR1TDQ5Ylhvemdhb1VRZXBSZnF5VkcyWWJPUzZXazVnREdJY1JOWElia0ZjX1lCc3I3WTJvOENEOWl6UWQ1UjdRRzhQbk1JandVNFEtUkFzejd5MXk5QjVBcEx1SGluY3R2Q0h3czAwLTVTVUI0NjRIQ29qR0ZZaXV0eGgzQ3JFMFlnbmltLW1tSGNDdmtmTnFWMGswbmxzakpuRUlvZENFaDI1WUE?oc=5",
+   "published": "2026-12-17T16:31:58+00:00",
+   "title": "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSUxsOWV1N2MyVjNieGFxT2Zib0d4YXBCcUxnekJfbjN0dGxkTXR1TDQ5Ylhvemdhb1VRZXBSZnF5VkcyWWJPUzZXazVnREdJY1JOWElia0ZjX1lCc3I3WTJvOENEOWl6UWQ1UjdRRzhQbk1JandVNFEtUkFzejd5MXk5QjVBcEx1SGluY3R2Q0h3czAwLTVTVUI0NjRIQ29qR0ZZaXV0eGgzQ3JFMFlnbmltLW1tSGNDdmtmTnFWMGswbmxzakpuRUlvZENFaDI1WUE?oc=5",
+  "names": [],
+  "one_line": "Durban families recount injuries, panic, and being stranded on Portuguese Island after a cruise incident.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:31:58+00:00",
+    "source": "thestar.co.za",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "thestar.co.za"
+  ],
+  "title": "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island",
+  "topic": "Durban families recount injuries",
+  "us": false
+ },
  "dutch-containership-sandbank-grounding": {
   "alerted": null,
   "big_sent": false,
@@ -13528,15 +13596,15 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Florida Learjet airplane crash: NTSB reveals new investigation findings",
    "The NTSB's preliminary report details the Florida Learjet 60 crash",
    "NTSB Says Learjet Pilots Did Not Heed Storm Warnings Before Fatal Florida Crash: 27 outlets compared",
    "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute",
    "NTSB Releases Preliminary Report in Learjet 60 N722BD Crash in Florida",
-   "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida"
+   "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
+   "A preliminary report by the National Transportation Safety Board (NTSB) says pilots of a Learjet 60 that crashed in Florida, claiming the lives of nine people, flew into severe weather despite repeated warnings from air traffic..."
   ],
   "hot": null,
-  "last_seen": "2026-12-17T16:27:46+00:00",
+  "last_seen": "2026-12-17T16:37:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEVCN1F4YTVrQUE0UVV1YUljTW9hbEwxVl9xNGN2aFhlSWxkNGhxNVRtcF9lZE5OSldmdFBOWWtVN2ptMTM3NVg3VkdYbVgyNGlnamNDQ0htbFhHWENvY0RHaUJPaXJCYm9SYTFiTWw0ZkFIU2ZhRjJXeU1aYjRhbl9MNXQ5UUFSNkh1SlNB?oc=5",
    "published": "2026-12-17T15:10:18+00:00",
@@ -13590,6 +13658,11 @@
     "published": "2026-12-17T09:41:49+00:00",
     "source": "Bloomberg.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T10:44:48+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13615,7 +13688,8 @@
    "NewsCord",
    "MyJoyOnline",
    "Clifford Law Offices",
-   "Bloomberg.com"
+   "Bloomberg.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -43474,14 +43548,15 @@
   "headlines": [
    "Man jailed for fraud offences following collision in Wirral",
    "Wirral man jailed for fraud after giving false identity at crash",
-   "New Ferry man jailed for fraud offences after collision in Wirral"
+   "New Ferry man jailed for fraud offences after collision in Wirral",
+   "New Ferry man jailed for two years following road traffic collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T15:50:32+00:00",
+  "last_seen": "2026-12-17T16:37:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2NBaG40THZNZXd1d2xnTEY4eUxpVlB3cFJJazM1ekJSZGJxemFIeklldHZVQTRJR3dnTGlhYkppUnJBZG5ERUFLWW1yWEJZNWVPUmRhRGlCdXBYbXJQR1dwNWtEdHdFQTdfbnVBWVJCcmw5NGFadmxrRXVBWFhLWTVhcDZsdUhpeW5vXzAtblBzTWhVdmd2YXZwQThfMVgwSzF6ZE1qS1liX2hNX2RaT282TDY5SlNvcmZtd0txMA?oc=5",
-   "published": "2026-12-17T12:53:58+00:00",
-   "title": "New Ferry man jailed for fraud offences after collision in Wirral"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMlQwRU9yN01LN1lUUWozVm5Da1NsYkRjc2Z3ZVRZZFdRMk4talE4ZThOQmtoOXM2SnhmN0NWenpiV3lWYlo4Y0s1Yy04ZFphbi05Q1R1T2J6dHhwb05JRHB0cFVGNzZyTUItalNWMlhMejIwbExDelJ3SUdub0tZc1lJRnJLTHdFVDBJSXJILWFnOTZYMXQteVBKdUJ4SW8?oc=5",
+   "published": "2026-12-17T16:29:41+00:00",
+   "title": "New Ferry man jailed for two years following road traffic collision"
   },
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2NBaG40THZNZXd1d2xnTEY4eUxpVlB3cFJJazM1ekJSZGJxemFIeklldHZVQTRJR3dnTGlhYkppUnJBZG5ERUFLWW1yWEJZNWVPUmRhRGlCdXBYbXJQR1dwNWtEdHdFQTdfbnVBWVJCcmw5NGFadmxrRXVBWFhLWTVhcDZsdUhpeW5vXzAtblBzTWhVdmd2YXZwQThfMVgwSzF6ZE1qS1liX2hNX2RaT282TDY5SlNvcmZtd0txMA?oc=5",
   "names": [],
@@ -43501,13 +43576,19 @@
     "published": "2026-12-17T12:53:58+00:00",
     "source": "Wirral Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T16:29:41+00:00",
+    "source": "Birkenhead News",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "Merseyside Police",
    "Wirral Globe",
-   "Wirral Today"
+   "Wirral Today",
+   "Birkenhead News"
   ],
   "title": "New Ferry man jailed for fraud offences after collision in Wirral",
   "topic": "Collision fraud sentencing",
