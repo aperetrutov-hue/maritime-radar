@@ -1,5 +1,5 @@
 {
- "ai_calls": 158,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -1128,6 +1128,27 @@
    "score": 30,
    "story": "india-nuclear-submarines-construction",
    "title": "India has begun making 2 nuclear attack submarines with conventional weapons",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "houston-chemical-plant-fire",
+   "title": "Fire breaks out at Houston chemical plant",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dong-fang-offshore-sov-sea-trials",
+   "title": "Dong Fang Offshore's new SOV begins sea trials",
    "us": false
   }
  ],
