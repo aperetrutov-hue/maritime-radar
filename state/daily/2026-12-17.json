@@ -1,5 +1,5 @@
 {
- "ai_calls": 205,
+ "ai_calls": 211,
  "alerts": [],
  "blocked": [
   {
@@ -1398,6 +1398,27 @@
    "score": 10,
    "story": "oakville-u-haul-jewelry-store-crash",
    "title": "Video shows stolen U-Haul crashing into Oakville jewelry store in daylight smash-and-grab",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wirral-collision-fraud-sentencing",
+   "title": "Man jailed for fraud offences following collision in Wirral",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "lucknow-dense-fog-multi-vehicle-collision",
+   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "senegalese-survivor-migrant-crossing",
+   "title": "Senegalese survivor recounts cursed migrant crossing",
    "us": false
   }
  ],

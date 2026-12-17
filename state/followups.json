@@ -4,11 +4,11 @@
   "first": "2026-12-15T23:44:29+00:00",
   "last_check": "2026-12-17T08:05:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdm9WUzRZZHhjQzBvQUtVdV9WaVNjdXR0NnA2UWpubGxVSzVTa0pfYzRoWjYzNEg5VFJvWW5BMExabHA2TDB5em1pNUdKZFNtY2cwaUlLa1AyOUxDTGxQbVU2WDlBcEk4NFk2Qzc4U0Q3bzE3dHN4WGM4NFVPODdYeQ?oc=5",
-  "next": "Geological assessment and highway repair schedule",
-  "next_date": "2026-12-21",
+  "next": "Geological survey report",
+  "next_date": "2027-01-15",
   "niche": "ROAD",
-  "one_line": "Interstate 64 remained closed indefinitely after a major rockslide struck Afton Mountain in Virginia, drawing warnings from geologists.",
-  "topic": "Virginia I-64 rockslide closure",
+  "one_line": "A catastrophic rockslide on Afton Mountain forced an indefinite closure of Interstate 64 in Virginia, prompting a state of emergency.",
+  "topic": "Virginia I-64 Afton Mountain rockslide",
   "waves": [
    {
     "at": "2026-12-17T00:47:58+00:00",
@@ -48,7 +48,7 @@
   "first": "2026-12-14T05:02:54+00:00",
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
-  "next": "Further updates from state cybersecurity task forces",
+  "next": "Cybersecurity task force update",
   "next_date": "2026-12-20",
   "niche": "TECH",
   "one_line": "Governors in Missouri and Virginia declared states of emergency following AI-powered cyberattacks targeting unemployment systems.",
@@ -155,7 +155,7 @@
   "next": "First interview with survivor",
   "next_date": "2026-12-20",
   "niche": "SURVIVAL",
-  "one_line": "An Arizona man missing since Thanksgiving in the remote backcountry was found alive in poor health with the help of off-roaders.",
+  "one_line": "A man missing since Thanksgiving was found alive in poor health in a remote Arizona wilderness area with the help of off-roaders.",
   "topic": "Missing Arizona man found alive",
   "waves": [
    {
@@ -174,11 +174,11 @@
   "first": "2026-12-15T14:32:29+00:00",
   "last_check": "2026-12-17T06:07:47+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-  "next": "Rescue and recovery updates",
-  "next_date": "2026-12-19",
+  "next": "Rescue operation status update",
+  "next_date": "2026-12-18",
   "niche": "ENG",
-  "one_line": "Up to 55 miners remain feared trapped following a deadly coal mine blast in India as the death toll climbs.",
-  "topic": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
+  "one_line": "The death toll climbed to 33 after an explosion at an Indian coal mine in Asansol, with up to 55 miners initially feared trapped.",
+  "topic": "India coal mine blast death toll rises",
   "waves": [
    {
     "at": "2026-12-16T21:24:43+00:00",
@@ -201,15 +201,38 @@
    }
   ]
  },
+ "asansol-coal-mine-rescue": {
+  "added": "2026-12-17T09:11:35+00:00",
+  "first": "2026-12-16T01:57:15+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanpTYUs0aTZYZGF6WmZfUWxyNXhyWXNWQV9oUV9BQXc3dkJGRDduTXdzQWRVNXRTUldXN2R4U2JLTWpybkd4endrYTZveG9TZmlQTkNMTkFuRWpUYURCaGl5YjlEdXptckdsWk51R2RjWTlubDFndDRBQVhpSlpGQWdmdUs1SUxmNGo2cGg2SGwyaFZ6RkZ3MWNhWE50c3ZlZWFFaXJWN0diWlpOWmxZM2t2Y9IBuwFBVV95cUxNSU1rdXJSS2R1X3JYbTVDaS0zMG95ejM2TGZudzZ6WjNmbFZKOFJ3dHN1Y1JKUmZtZ2t5VWJfcUlyLUtRRmppOW9tYUpobktXbkNDS1JGVGpickpmQUFydWVZMl84M2doalVYcFg0N3BxVXBXRzVuRVhKazBua1FrYjN3dUZMUU5kLTBMNzktb3Z5SUJtU0JnYklzMWtsTkcwc1hZYWtqRVVLX2tSVXd2MjRuLVE5UllwSi1F?oc=5",
+  "next": "Rescue operation status update or official inquiry report",
+  "next_date": "2026-12-20",
+  "niche": "ENG",
+  "one_line": "Australian tunnel expert Arnold Dix joins rescue operations at the Asansol coal mine amid toxic gas and explosion risks.",
+  "topic": "Arnold Dix joins Asansol mine rescue",
+  "waves": [
+   {
+    "at": "2026-12-17T09:11:35+00:00",
+    "headline": "Australian Expert Arnold Dix Joins Asansol Mine Rescue As Death Toll Rises To 33",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zYjA0T281OFlBTmpKOWhNemJ1WlZNdUI4Q3N2d1k2emZaWkRBUFJtSE54Rkx2LXpGV0JzVU52ZEFFY0R2Mkoya05GZDBZdjZaTm9ydE9XeU1acUNPYWpiaHNKMXZCaUFxM20zTkkzV1JDUExac1VKRTZNYUk?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "tg": "2026-12-17T09:11:35+00:00",
+    "what": "The death toll at the Asansol coal mine rescue operation rose to 33 as Australian tunnel expert Arnold Dix joined the efforts."
+   }
+  ]
+ },
  "aviation-safety-bill-congress": {
   "added": "2026-12-17T05:38:34+00:00",
   "first": "2026-12-15T21:45:00+00:00",
   "last_check": "2026-12-17T05:38:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZ5Ymo5R2hBUlZLMTc2b2tjaUZ0TzV4VmlxbGNnYURqamNzQmpjRzNwZ3dOUHp1ZUZnVzJoeTBWQTJKR3Q3QTRLeWpZVzRhQXZFMlZnUmJiWGNTU3RERm1GaUFpY3REVHlNV050WE5WSjBIcjQyQ2R3VGRnQVNjc0dB?oc=5",
-  "next": "President Trump signing bill into law",
+  "next": "President signing into law",
   "next_date": "2026-12-20",
   "niche": "FLIGHT",
-  "one_line": "Following push from victims' families, Congress passed a major aviation safety reform bill stemming from a fatal midair collision.",
+  "one_line": "Congress officially passed sweeping aviation safety legislation stemming from the fatal mid-air collision at DCA.",
   "topic": "Congress passes aviation safety bill",
   "waves": [
    {
@@ -230,8 +253,8 @@
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://youtu.be/K8bCMBQPBY0",
   "niche": "MYSTERY",
-  "one_line": "An underwater drone explores the depths of the Bermuda Triangle, capturing mysterious footage.",
-  "topic": "Bermuda Triangle underwater drone",
+  "one_line": "Explorers sent an underwater drone to the depths of the Bermuda Triangle, capturing unusual footage.",
+  "topic": "Bermuda Triangle underwater drone footage",
   "waves": []
  },
  "brooklyn-building-collapse-8-dead": {
@@ -261,10 +284,10 @@
  "california-avalanche-lawsuit": {
   "added": "2026-12-15T06:49:32+00:00",
   "first": "2026-12-13T11:19:30+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPei1jUC0wRGRCOWkwTlllSXh0dEZRV2pLcmVrZDRDSnNtUkRpc1N3UjA5V3dDTnYxVnlBUEJkclBQcWtVeXU4OTZMOTZJempiaDRLbnBSWWg3R1RvTVM2eTFROU9EVEJZa1FIcGhsdjM0cW96THJuU0wtOG0yZkp0QW94VloydEU1S3NLa25ZbXBBSEdFSEp2d3poRWltbTdHcU5La2Z5a2s4cHcxWERCejlyRjNLSTRRRVVDNUg4MmwwV1R3NzN1LW82ZmEzMTd5blJLZkNKTC1pYWRmamtza2g5eXBIb3ZQcFE?oc=5",
-  "next": "court hearing",
-  "next_date": "2027-01-20",
+  "next": "Court hearing or preliminary injunction decision",
+  "next_date": "2026-12-28",
   "niche": "OTHER",
   "one_line": "The City of Fresno joined nonprofits in a second lawsuit to stop CEMEX from mine blasting along the San Joaquin River.",
   "topic": "San Joaquin River mine blasting lawsuits",
@@ -304,6 +327,15 @@
     "outlets": 5,
     "size": 6,
     "what": "The City of Fresno joined nonprofits in filing a second lawsuit against Fresno County over the controversial CEMEX quarry expansion and mine blasting."
+   },
+   {
+    "at": "2026-12-17T09:11:35+00:00",
+    "headline": "Fresno Co. sued by City of Fresno, nonprofits over CEMEX quarry expansion",
+    "kind": "lawsuit",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdVdTUFpZODlqWHlnZjBIZHIyZThmd3pHMF94aU0zU1Bod2ZXN09VVHNRZWktU3ZYbUtSWk1KY1FVbF8xMmZvZ3Zxb0lzN0l0cTNHZERrUDNoWnhqdzRCMEptUmt6YjFqRWg3WVpfSmxzSU1IRUtkd3ByeUFURHM?oc=5",
+    "outlets": 6,
+    "size": 6,
+    "what": "The City of Fresno and local nonprofits filed a formal lawsuit against Fresno County over the CEMEX quarry project's impact on the San Joaquin River."
    }
   ]
  },
@@ -378,7 +410,7 @@
   "next": "NHP official report",
   "next_date": "2026-12-24",
   "niche": "ROAD",
-  "one_line": "Police released bodycam footage showing the smoky interior of the Carlin Tunnel on I-80 during the vehicle fire incident.",
+  "one_line": "Police bodycam footage reveals the smoky interior and rescue efforts following the severe Carlin Tunnel fire on I-80 in Nevada.",
   "topic": "Carlin Tunnel fire bodycam",
   "waves": [
    {
@@ -450,7 +482,7 @@
  "caught-on-camera-compilation-dec-2026": {
   "added": "2026-12-16T13:19:11+00:00",
   "first": "2026-12-15T02:12:07+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd1dhbWNIeTMzdG1qTldWWHZwOS15UlpQX3N6TUREWjhlUzF4Q1lyNXMtSmtfUksyZXFKN1ktZlB1SlVHako2NTdfeGRMbnNhM0hSRG5PTDdESElGWm50WGtIbDNTQTIyNE8wQ1F5ZVU5bEhqSUFwWDRGZ2JBb0NuMA?oc=5",
   "niche": "VIRAL",
   "one_line": "Home security cameras across America captured unexpected and wild moments from home invasions to crosswalk close calls.",
@@ -460,12 +492,12 @@
  "central-florida-storm-flooding": {
   "added": "2026-12-14T11:56:59+00:00",
   "first": "2026-12-13T23:56:59+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://youtu.be/hfpOXw3S7Ts",
   "next": "Weather cleanup updates",
   "next_date": "2026-12-19",
   "niche": "WEATHER",
-  "one_line": "Severe flooding struck The Villages in Florida after 9 inches of rain left vehicles stranded on roads.",
+  "one_line": "Severe storms dumped 9 inches of rain across central Florida, flooding The Villages and stranding cars on County Road 103.",
   "topic": "The Villages Florida flooding rain",
   "waves": [
    {
@@ -628,7 +660,7 @@
   "next_date": "2026-12-19",
   "niche": "BOAT",
   "one_line": "The Coast Guard successfully rescued the crew aboard a grounded boat off the Massachusetts coast.",
-  "topic": "Coast Guard rescues crew aboard grounded boat off Massachusetts coast",
+  "topic": "Coast Guard rescues grounded boat Massachusetts",
   "waves": []
  },
  "connecticut-i84-fiery-crash": {
@@ -800,11 +832,11 @@
   "first": "2026-12-16T04:49:00+00:00",
   "last_check": "2026-12-17T06:07:47+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWlGamgtcWp4TVJMWjY2c0dNd1Z3ck5ROHBhWE1TVm5ISDRpWGt3NzhhNmxEd1FUQmNMNGNNY2NTTGVTQnNJQ1NDV0tVSVNOSk5sY3p4Nl9zRGFBYlB0TE1iUTc1cHdjUXRvV2hueTNuUW9sRDdJLUNpUzdGQ2tIaGJQUUVSQWtibnFsTzlSaEt0QlJacHVoQUlUd1RLdTZ0V2pKaExOVHBEUi1WQzRRLTVUTkRLUQ?oc=5",
-  "next": "FAA turbulence analysis report",
-  "next_date": "2027-01-17",
+  "next": "FAA safety advisory",
+  "next_date": "2027-01-16",
   "niche": "FLIGHT",
-  "one_line": "Five passenger jets declared emergencies and forced ground stops due to severe turbulence near Washington Dulles Airport.",
-  "topic": "Severe turbulence struck multiple planes near Dulles Airport Tuesday",
+  "one_line": "At least five passenger jets declared emergencies after encountering severe turbulence near Washington Dulles Airport.",
+  "topic": "Severe turbulence near Washington Dulles",
   "waves": []
  },
  "eamonn-holmes-funeral": {
@@ -1020,10 +1052,10 @@
   "first": "2026-12-13T10:44:38+00:00",
   "last_check": "2026-12-17T06:36:43+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQemR4RlpVRnNFa0dTTUttLU10YTJyTk5GZmdtS0RpaGVXQ3dWRWo4ak5famxUYko1R3h4RnFBMjgxcmJGZDFDWFh6cWRxZ1ZpaFo4aW5ncW1kQ1dhZjV2ck1mQU1peDRFbHhWTVhwcm93aXM1bDBMZklibXkwaTJGSW1STGx5S1M1UDVSYXZjTXR0MjRILW8xbWVEb2dESzhoeGI4bEZucmo4X1drWkJtQ25QbDRlaFN4TVUtSmxGWGJMbmRDS3hkeTRzVHVhYTJTS0I0ZVJxVnFxN2tOd0dQRF9QZmllaV84cnVwaDNCM1ZLRlhsZDJOdDAwOGk2b1FkcXdkeUtMUFJybWl1Rk10b3RjUk0?oc=5",
-  "next": "FAA preliminary incident report",
+  "next": "FAA preliminary report",
   "next_date": "2027-01-16",
   "niche": "FLIGHT",
-  "one_line": "A student pilot and instructor walked away uninjured after a small plane made an emergency landing hitting a utility pole in Tallmadge.",
+  "one_line": "A small plane made a safe emergency landing in a Tallmadge front yard with both occupants uninjured.",
   "topic": "Tallmadge emergency plane landing",
   "waves": [
    {
@@ -1101,10 +1133,10 @@
   "first": "2026-12-15T12:45:48+00:00",
   "last_check": "2026-12-17T07:34:46+00:00",
   "link": "https://youtu.be/898KiMcHo6w",
-  "next": "Court arraignment for arrested daycare owners",
-  "next_date": "2026-12-18",
+  "next": "Court arraignment",
+  "next_date": "2026-12-19",
   "niche": "ANIMALS",
-  "one_line": "An infant died in Florida following a raccoon attack at a daycare facility, leading to arrests.",
+  "one_line": "A Florida infant tragically died following a raccoon attack at a local daycare, leading to arrests and investigations.",
   "topic": "Florida daycare raccoon attack infant death",
   "waves": [
    {
@@ -1164,8 +1196,8 @@
   "first": "2026-12-16T23:21:00+00:00",
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHZpN1dxRDIwVFAtM0hFRFBCSGdmRGNLX2d5eEo2R2JaOVhXNDVqdjMtQTdTeVhBNmZRSWRya0JPWmtGYmhMZ25UaEVjTzFfRGFmT05ncFVSdXlaSHZ4U1NBX1BSVVhPM0tWVnF5c0phVVFsTHN1NTRKU2MwcE5PX1MzVG9qODFfSU40X1hUMDA?oc=5",
-  "next": "Additional safety recommendations or public hearings",
-  "next_date": "2027-01-15",
+  "next": "NTSB final report",
+  "next_date": "2027-12-17",
   "niche": "FLIGHT",
   "one_line": "Shocking details regarding the doomed jet's final moments were revealed in the newly released NTSB report.",
   "topic": "Shocking Details Revealed About Doomed Jet’s Final Moments",
@@ -1232,10 +1264,10 @@
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T01:46:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUl9KX09aS0NpVTZTRUd1cFhqYXNYc3g5TVdfSkREdkhsLVZGZ3R4WnhTM2NvX2RmYlJXb0pTcVhrWHFsYXhNYkMtUUQ0dTdIazJNZXctZmxIMFJqYjNpdHN5emZtcGFWOGxCaWEwQnpwblp4TC1mb1FNVV9XMERFbDNNX21TR2NXQ1JMdVVSWGk4eFY3WDhmSy1ta3BuX1UyX2RyWDh3?oc=5",
-  "next": "NTSB probable cause determination",
-  "next_date": "2027-11-01",
+  "next": "NTSB investigative update",
+  "next_date": "2027-01-16",
   "niche": "FLIGHT",
-  "one_line": "The NTSB released preliminary findings showing a fatal Florida Learjet crashed after entering a 50,000 feet-per-minute nosedive.",
+  "one_line": "The NTSB released its preliminary report revealing a Learjet plunged at over 50,000 feet per minute before crashing in Florida.",
   "topic": "Florida Learjet crash NTSB preliminary report",
   "waves": []
  },
@@ -1921,10 +1953,10 @@
   "first": "2026-12-16T00:32:24+00:00",
   "last_check": "2026-12-17T03:13:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRFdhVHVnT0xsX2hFVmxMa0xvNUg5RU9scTJlUk93UjdlNWRjVk5KNGpnRk9KSGZTMzVjeDFrMUhZQmdvQVlmZmZjcTNjVDdKYkNWVzhaSlhJUUU?oc=5",
-  "next": "NTSB final accident report",
-  "next_date": "2027-11-15",
+  "next": "Federal safety board hearing",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "Official memos revealed that air traffic controllers were fired for leaving shifts early prior to the fatal LaGuardia plane crash.",
+  "one_line": "Two air traffic controllers were fired for leaving their shifts early on the night a jet struck a truck at LaGuardia Airport.",
   "topic": "LaGuardia air traffic controllers fired",
   "waves": [
    {
@@ -1987,7 +2019,7 @@
   "next": "Further maritime archaeological analysis",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "A ship that sank in Lake Superior in 1880 was discovered resting in remarkably good condition.",
+  "one_line": "Explorers discovered a remarkably well-preserved shipwreck that sank in Lake Superior back in 1880.",
   "topic": "1880 Lake Superior shipwreck discovery",
   "waves": []
  },
@@ -1999,7 +2031,7 @@
   "next": "Project completion audit report",
   "next_date": "2027-03-01",
   "niche": "ENG",
-  "one_line": "The $3.3 billion automated people mover train at LAX faces ongoing operational delays preventing passenger service.",
+  "one_line": "Los Angeles International Airport's $3.3 billion automated people mover train system faces continued delays in carrying passengers.",
   "topic": "LAX automated people mover delay",
   "waves": []
  },
@@ -2199,12 +2231,12 @@
   "added": "2026-12-17T02:44:20+00:00",
   "first": "2026-12-16T21:47:14+00:00",
   "last_check": "2026-12-17T02:44:20+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
-  "next": "NTSB public docket release",
-  "next_date": "2027-03-17",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1JIcGo5d2dhQkhBZ2IwYjc4eUczd2tBWjNiUHdQUzdqLXdCREdEYkQyU1A5RzJIZE5DVTNpeWMwT2NqY2tVQWUzNzJ2Q1lwaldZWFJWRFlyTUx0Z1lqTlEzcnhOc2R0MWprRnI0d1FYTTd2QzZzODEwVjV5TWNXUk9MbllCdmpiNThCS0dGR0lwa1JlVFJodVVCNWNrSnYzcDM0RjdkVml0UkZqc2hEaVRzWQ?oc=5",
+  "next": "Final NTSB accident report",
+  "next_date": "2027-11-16",
   "niche": "FLIGHT",
-  "one_line": "The NTSB detailed critical weather warnings issued to pilots before the fatal Learjet crash during a Florida storm.",
-  "topic": "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
+  "one_line": "NTSB findings reveal the doomed US jet attempted to avoid icy weather before encountering severe turbulence leading to a crash.",
+  "topic": "Learjet weather warning NTSB report",
   "waves": [
    {
     "at": "2026-12-17T02:44:20+00:00",
@@ -2259,10 +2291,10 @@
   "last_check": "2026-12-17T03:13:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOC1yQ01pYnJyTFVJdHV4SGpKcVJ6NDF4V0VQU0FRUFBkdzdVc2ZVbkItSXZqOWhwYVdUNDVfN3RrQnhFSnRSODg5R3FTYzZuS0JTMDVrZnM4dGY1NUJHcUxlaVNqbGpNYkUzenlfLV8wWTVDVkg5Z2RWUHdjN3M1Y3dqbWE3U0U4cXpzbVdGcjdRT3JpOWpnbXNMdDByRW45bWdqZHN3dUVTaThkY1dreTJaYTNBOUxDSElFcVNPLTJTZFdDQjVwczlkN0xLanhkMk5wTjdpZExTTUpJ?oc=5",
   "next": "Official cause investigation report",
-  "next_date": "2027-01-17",
+  "next_date": "2027-01-16",
   "niche": "ENG",
-  "one_line": "A massive fire and explosion at the LyondellBasell plant in Channelview prompted a shelter-in-place advisory and highway closures.",
-  "topic": "LyondellBasell Channelview plant fire and explosion",
+  "one_line": "A massive fire erupted at the LyondellBasell chemical plant in Channelview, Texas, prompting shelter-in-place orders and highway closures.",
+  "topic": "LyondellBasell Channelview plant fire",
   "waves": [
    {
     "at": "2026-12-16T19:17:41+00:00",
@@ -2509,8 +2541,8 @@
   "first": "2026-12-14T23:10:00+00:00",
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://www.ibtimes.co.uk/mikhail-popovich-kick-channel-thailand-livestream-incident-1838688",
-  "next": "Deportation completion and official legal proceedings",
-  "next_date": "2026-12-22",
+  "next": "Platform ban decision",
+  "next_date": "2026-12-18",
   "niche": "VIRAL",
   "one_line": "Streamer Mikhail Popovich's BigBoy Kick channel goes offline after a viral livestream incident where a bottle struck a woman in Thailand.",
   "topic": "mikhail-popovich-kick-incident",
@@ -2575,10 +2607,10 @@
  "minnesota-snowstorm-crashes": {
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-12T14:41:55+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWlJMVNsNUZKT1lEaGtFcDhpQUstTi01NWh3VDBWVXJpSlZmQjY2ZEtXM196OEhwaHNKcHNwRm45MkhCU3V1dkZJVnhMX19RdEhab0gzMTQ1WW1mSHVYdGVBLUNFcGNDbURYRDRlUmFGdEtRaFBVMHFQaWM1NW1XTVNoTE9Hd2Y0VVg5cUs5blNtaGsybHVTUUVB?oc=5",
-  "next": "Weather clear",
-  "next_date": "2026-12-17",
+  "next": "Police investigation and coroner report",
+  "next_date": "2026-12-19",
   "niche": "WEATHER",
   "one_line": "St. Louis schools closed or shifted to remote learning as a winter storm brought snow and over 150 closures.",
   "topic": "St. Louis winter storm school closures",
@@ -2591,6 +2623,15 @@
     "outlets": 6,
     "size": 3,
     "what": "St. Louis closed schools and reported over 150 cancellations as a potent winter storm dumped significant snowfall across the region."
+   },
+   {
+    "at": "2026-12-17T09:11:35+00:00",
+    "headline": "Child found dead in St. Louis elementary school's HVAC system",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0hiRm1BWmc1NFk5WnhGbDhqd1ZvRVk5cm9GcWd3UU1UMml4a0F5dFdoLTlEcTZnR0s5TGIxYWhpQlV4WkpWNGRvdzNEbi1UR3B5aFJCWlNkUDE0VDI4S0tNZkR2N3hVNHA3QWM4eHBsWnVfRDBYVVJwVDkxVmhLZnVmQmFSemE3RFlDd2dycUlZQVRuaGkzUE5zdGNWdTNmT3FWTklmS0xqM3NRcGc0czg0WGhXckdjSkJJd2hIN0N0aU1tMF9aSzNzU1EtelZKVHNVVHdKcnM?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "A child was found dead inside a St. Louis elementary school's HVAC system following the recent winter storm closures."
    }
   ]
  },
@@ -2638,7 +2679,7 @@
  "nc12-state-of-emergency": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-14T18:48:08+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGZwajZndmJyMzZDSmxiemRCbTMzNV9TNFZDRm84UlJyT05BanotajNNcS1QWjVsN0RnUmp1eFQwejVkMHY4TmR1a09MRXpQOEFoeDFEbUNSdG8tanZ0NU1pMHllc1hlcUxRWGNjekZ5SHVEdG1qSGlBYkg0aW1nZTJKbEx1b0lUQnV3dkxTUGRZY1VrMV9kZXdrUHAwRWdzbkEzdWlQSzNtWkcyV195REJySjlnQ0RtbzBJZW1n?oc=5",
   "next": "FEMA damage assessment and federal disaster declaration decision",
   "next_date": "2026-12-22",
@@ -3046,8 +3087,8 @@
   "first": "2026-12-15T12:30:40+00:00",
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2pGUXJ2R0YtQnU2cWl6ZFFPSHpGa2VLQURWYmp6R3FiYjB1bC0zWjhKSENzZ2VvOUdzdkZjU2p3ejYtcHMxbXNKcGVFUHBXZGxIbFRkeXI4SFNnN010S0gzYjFVZmNHUmV4bGl1aklGM0tZMWxqY1hRcEJXVDFQbkR4ZGEwZkZDZ1M0T3NEb2F1SDFoSHlTZ1habHN4NktaeDVjRlVHVE5haThS?oc=5",
-  "next": "Arraignment and subsequent court hearings",
-  "next_date": "2027-01-05",
+  "next": "Court arraignment",
+  "next_date": "2026-12-18",
   "niche": "ANIMALS",
   "one_line": "A 4-month-old baby girl died after being attacked by a pet raccoon at an unlicensed Florida home daycare.",
   "topic": "Florida daycare pet raccoon attack",
@@ -3262,7 +3303,7 @@
  "serbia-explosives-factory-blast": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T22:36:56+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jeUU3WUw5bUFfbURja2gzM29aMmhDZ0Nzd2xubDJVR3NxWXZhUk9wT1NyX0NTb3ZvajBwc21rQzBHMXY2eDhrMnBrMA?oc=5",
   "next": "Official investigation findings on the factory blast cause",
   "next_date": "2026-12-20",
@@ -3330,7 +3371,7 @@
  "southern-california-windstorm": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T19:01:06+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://youtu.be/QMGIoIMdIj8",
   "next": "storm damage assessment",
   "next_date": "2026-12-17",
@@ -3423,7 +3464,7 @@
  "spacex-ussf-321-launch": {
   "added": "2026-12-14T11:27:57+00:00",
   "first": "2026-12-13T12:59:40+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
   "next": "Next military satellite launch",
   "next_date": "2027-01-15",
@@ -3466,7 +3507,7 @@
  "state-of-emergency-cyberattacks": {
   "added": "2026-12-16T12:49:54+00:00",
   "first": "2026-12-15T09:59:48+00:00",
-  "last_check": "2026-12-17T01:16:59+00:00",
+  "last_check": "2026-12-17T09:11:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5",
   "next": "Federal cybersecurity briefing",
   "next_date": "2026-12-18",
@@ -3581,8 +3622,8 @@
   "first": "2026-12-15T15:10:00+00:00",
   "last_check": "2026-12-17T08:42:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5",
-  "next": "NHTSA further findings or potential vehicle recalls",
-  "next_date": "2027-01-10",
+  "next": "NHTSA investigation update",
+  "next_date": "2027-02-10",
   "niche": "ROAD",
   "one_line": "NHTSA filings and Tesla reports confirmed that Autopilot or FSD was engaged during a crash that killed a 12-year-old child in Florida.",
   "topic": "Tesla Autopilot active in fatal Florida child crash",

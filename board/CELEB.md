@@ -1,14 +1,14 @@
-# News board — Thu 17 Dec 10:42 Vilnius
+# News board — Thu 17 Dec 11:11 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **82** 🇺🇸 📹 **CNBC anchor Warren Buffett will** — A CNBC anchor named in Warren Buffett's will publicly declined to accept the money.
   - Angle: CNBC anchor unexpectedly named in Warren Buffett's will and turns down money · Show: photos
-  - 0 outlets · first report 34 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
+  - 0 outlets · first report 35 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
-  - 3 outlets · first report 29 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
+  - 3 outlets · first report 30 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **60** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
   - 3 outlets · first report 11 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZalUyejBhRFJUMTdoTHJmemFraFdBaGRVVEFFRTJBWDB4NEdOZjk4Z0VnZ2J3blphRTlj?oc=5)
 - **47** **Influencer Peter Yuill hit and run death** — Two people were arrested following the alleged hit-and-run death of outdoor social media influencer Peter Yuill at age 39.
   - Angle: Two Arrested Over Alleged Hit-and-Run Death of Social Media Influencer Peter Yuill · Show: social media photos · Next: Court arraignment
-  - 37 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQbmFXeDE5RzJPdURvR3BEeGNiajgxVWNucFc1clVUbEZNLTltQnhUblA2OHktZXZXMC1YVkpkc0h2dWhPaWM1aTRWSnRTOUJWQkZZU3kwaUF6TDlXNXNxQU5feFpCRFNPSDFycWR3T1dBa0dVLW03MzJ6cHRJUV8xOGEwVG94bGlMU25SUU5lRVFKeW4ycXA0NWM5VlN6Zw?oc=5)
+  - 37 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQbmFXeDE5RzJPdURvR3BEeGNiajgxVWNucFc1clVUbEZNLTltQnhUblA2OHktZXZXMC1YVkpkc0h2dWhPaWM1aTRWSnRTOUJWQkZZU3kwaUF6TDlXNXNxQU5feFpCRFNPSDFycWR3T1dBa0dVLW03MzJ6cHRJUV8xOGEwVG94bGlMU25SUU5lRVFKeW4ycXA0NWM5VlN6Zw?oc=5)
 - **45** 📹 **Nagma Shaikh drug arrest** — Social media influencer Nagma Shaikh was arrested in Mumbai for possessing drugs worth 45 lakh rupees.
   - Angle: Social Media Influencer Nagma Shaikh Arrested For Possessing MD Drugs Worth Rs 45 Lakh · Show: police photos · Next: Court hearing
   - 42 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQejMySnVLYmxIdkMtSVE2ckxFUWJzNGFQbkljNE02RlBEYTJXMnE0dHZoU0dUb0d5RmNmSWxQTV83TTk3dzVkNzlxcFlFSXBRUFV3eVI2d3pZTXRhMWRXOWcwS1UtMUJjdkRYaEo0ODBOUnhWT3JwSEhkcThPcm5Ga25XX2YxX2dNb0dpaXBfT2ZzRUdRNmxiV21EVkh3bTJvYVE?oc=5)
