@@ -1,11 +1,8 @@
-# News board — Thu 17 Dec 06:11 Vilnius
+# News board — Thu 17 Dec 06:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **56** 🇺🇸 📹 **Acton house fire bodies recovered** — Six bodies were recovered following a devastating house fire in Acton as officials provided updates on the ongoing investigation.
   - Angle: 6 Bodies Recovered Following Devastating House Fire in Acton · Show: fire scene aftermath · Next: Official cause of fire report
-  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)
-- **52** 🇺🇸 📹 **Port Williams beach landslide search** — A search is underway for a missing 82-year-old woman who may be trapped under a landslide at Port Williams Beach in Sequim.
-  - Angle: Search underway for missing 82-year-old woman near landslide at Port Williams Beach · Show: beach landslide search area · Next: Search updates
-  - 8 outlets · first report 47 h ago · YT best: KOMO News 31K in 20h · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yeUNDRTJSb0VPQy1LRnVDSnJHWWtEbjkyQlhNSEZaWW11LTNVV1ZqM3lGS2IzbFMtS05HalZnS093VUY0bndYRDg0Vm8?oc=5)
+  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlRNlFmT0lpNkhySDg3WmplT0ltRFE4azZZSHlJNGp4aHl0aHg4c2g2NTZ4WTF0MEd2RVVxdUg2OTNsd01wU1dLRnhYWGNVa3c1SlFxUzdsdWhkazlVUWI4TEp1cWtzemllM3lVTGw1OUhWS2hDV25YdWpBWS1SeG1wcVZidWhjRldNRnlCeEhPWEZhbEJhRmlmcWZFSDR3MkdVSHNQWlRzd254NXRLT1ZPTVdVb1I5ZnJ4bG5B?oc=5)

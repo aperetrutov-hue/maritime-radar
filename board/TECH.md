@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 06:11 Vilnius
+# News board — Thu 17 Dec 06:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **88** 🇺🇸 🎥 **Tesla Cybertruck shields shooting** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Father and Daughter From Dozens of Bullets · Show: surveillance footage · Next: suspect arrest
-  - 0 outlets · first report 7 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 8 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
 - **83** 🇺🇸 🟢 open field **Jensen Huang affairs scandal** — Nvidia CEO Jensen Huang faces public scrutiny following reports regarding personal conduct.
   - Angle: Nvidia CEO Jensen Huang Personal Scandal and Market Overhang · Show: photos of CEO · Next: corporate response
   - 5 outlets · first report 25 h ago · YT best: CNN 442K in 9.8h · [news](https://youtu.be/d-pA4J3XEoI)
@@ -15,18 +15,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **68** 🇺🇸 📹 **China-tied crypto web on Oklahoma grid** — An investigative report reveals a hidden China-tied crypto mining network plugged into Oklahoma's power grid.
   - Angle: Hidden China-tied crypto mining operation plugged into Oklahoma grid · Show: news report footage · Next: Official state grid investigation report
   - 0 outlets · first report 45 h ago · YT best: KFOR Oklahoma's News 4 131K in 16.5h · [news](https://youtu.be/Asv6ktzhY48)
-- **61** 🇺🇸 **State systems cyberattacks** — The governors of Missouri and Virginia announced emergency actions following cyberattacks targeting state unemployment systems.
-  - Angle: Governors of Missouri and Virginia Announce Emergency Actions Over Cyberattacks on State Unemployment Systems · Show: press conference · Next: investigation findings
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
 - **57** 🇺🇸 **mtg commander brackets** — Wizards of the Coast introduces sweeping bracket changes and unbans powerhouse cards in the biggest Magic: The Gathering Commander rules update in years.
   - Angle: Wizards of the Coast Issues Biggest Commander Rules Change in Years and Unbans Powerhouse Cards · Show: trading card artwork · Next: Rules committee follow-up statement
   - 3 outlets · first report 41 h ago · [news](https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned)
+- **57** 🇺🇸 **State systems cyberattacks** — The governors of Missouri and Virginia announced emergency actions following cyberattacks targeting state unemployment systems.
+  - Angle: Governors of Missouri and Virginia Announce Emergency Actions Over Cyberattacks on State Unemployment Systems · Show: press conference · Next: investigation findings
+  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5)
 - **51** 🇺🇸 **Evolve Bank data breach settlement** — Evolve Bank agreed to a $1.1 million settlement with the New York AG after a data breach exposed data of over 900,000 residents.
   - Angle: Evolve Bank to Pay $1.1 Million Over Data Breach Exposing 900,000 New Yorkers · Show: documents and logos · Next: Victim compensation payout
-  - 11 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0Y1VW44SzZGeUJtcWFPLUQ0ekhpdTVONVhIODFjR0lGeW0yb2FvTXJBbnBpZXJUYjc2TlRoWGc1cU0xT2NrQzNQRDdsNDBlRlVWSzJFS1FmdUxXTVA5OUYwcmZTOFBGMm05NG1nR3Z6d3E0dkQ0Z0lVeHY4QW9MZXowVE8wcE1QVmZDYjltZ2J0eVd0eGJuWXZSMmVnMEp1OV96VEtpMXNoYmpVZ2hMeUxSNm1YM2xfaVVTNGVEVGJfbGVOY0lTQQ?oc=5)
+  - 11 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0Y1VW44SzZGeUJtcWFPLUQ0ekhpdTVONVhIODFjR0lGeW0yb2FvTXJBbnBpZXJUYjc2TlRoWGc1cU0xT2NrQzNQRDdsNDBlRlVWSzJFS1FmdUxXTVA5OUYwcmZTOFBGMm05NG1nR3Z6d3E0dkQ0Z0lVeHY4QW9MZXowVE8wcE1QVmZDYjltZ2J0eVd0eGJuWXZSMmVnMEp1OV96VEtpMXNoYmpVZ2hMeUxSNm1YM2xfaVVTNGVEVGJfbGVOY0lTQQ?oc=5)
 - **51** 🇺🇸 **Congressional panel warns of crippling AI cyber attacks** — A congressional panel was warned that the United States remains at risk of crippling AI-powered cyber attacks.
   - Angle: US at risk of crippling AI cyber attacks, congressional panel is warned · Show: congressional panel hearing · Next: Congressional cyber security report publication
   - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVZ3U1dfMUNCSXozdlhQVmVZdmF5ODhvU01xbklGR1NIMW1NNkJhMUNnLVJsYlZ5WWVJQ0NiRFhrQUZuYzVpR1RUOFlTRXFzbll4TGl6OEVFd3RqMF82ZEtoZ0gyLUpSTHUzbU1Ra3NLSHJOYlAzc2pQTGNzTmNvYldLNEhoVnZLQi1OR20wT2R0YUxZOUw5SVY2ekZ4bE4xQTlpSTNubHVmdElKbTRnNUw5UUxfcGFDU1RDNTRrcjZQMDE3blFNWUVBXzJaUWJyczFnOXF4TTM3WXQ4Mmc?oc=5)
 - **45** 🇺🇸 **Anonymous cyber attack warning** — Anonymous warns of impending cyber attacks targeting major digital infrastructure.
   - Angle: Anonymous Warns Of Major Cyber Threats Facing US Systems · Show: documents
-  - 2 outlets · first report 10 h ago · [news](https://x.com/TheStripesGirl/status/2133207292988231971?s=09)
+  - 2 outlets · first report 11 h ago · [news](https://x.com/TheStripesGirl/status/2133207292988231971?s=09)

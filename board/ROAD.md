@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 06:11 Vilnius
+# News board — Thu 17 Dec 06:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
-- **94** 🇺🇸 🎥 📨 sent **I-64 rockslide Afton Mountain closure** — Interstate 64 remains closed indefinitely on Afton Mountain in Virginia following a massive rockslide that caused vehicle damage.
-  - Angle: Interstate 64 closed indefinitely after Afton Mountain rockslide · Show: rockslide debris on highway · Next: Geotechnical stability assessment report
-  - 92 outlets · first report 28 h ago · YT best: Global Storm Desk 177K in 13.4h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE02R01OZG9sSFRrQVk0cW9RQ0RubjFXMlhTYjFjQ1lpdzhxMXJrNDBpbUVBU0pGRVd4ZFRXbE5XVjI1bW14aGstMzFiOEQ1eHNSMjMzTE1yZEdLV1ZwV0tUWno2TVdPMUxHMGZvU2dVMzBwNnpVTVNONnRuTm4?oc=5)
+- **94** 🇺🇸 🎥 📨 sent **Afton Mountain rockslide I-64** — A massive rockslide on Afton Mountain shut down Interstate 64 in Virginia indefinitely after boulders hit cars and injured 2 people.
+  - Angle: Massive Rockslide Shuts Down I-64 on Afton Mountain After Boulders Hit Cars · Show: dashcam rockslide · Next: Interstate reopening update
+  - 92 outlets · first report 28 h ago · YT best: Global Storm Desk 177K in 13.4h · [news](https://youtu.be/XETNFiSc680)
 - **88** 🇺🇸 🎥 **Interstate 64 closed indefinitely** — A massive rockslide on Afton Mountain in Nelson County, Virginia, left two injured and closed I-64 indefinitely.
   - Angle: Interstate 64 Closed Indefinitely After Massive Rockslide in Virginia · Show: rockslide aftermath aerials · Next: Highway reopening updates
   - 65 outlets · first report 28 h ago · YT best: Global Storm Desk 172K in 12h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1vV252M0txZlVqZGFrbmhjUVpLc1B6UC11aHJwUVBsNmVxOEJZUkhnUjBsbElJSmdlYUdoVHY3NUdnSFJhV18wb0VMZ2M3R2FGT1puNkxlM08zSmlzYXNQV190VnFhcG5RbDFGVURtRlVVTW5zQzJpUjVzWkI?oc=5)
@@ -33,33 +33,36 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 📹 🟢 open field **Tesla Autopilot fatal crash 12-year-old** — A filing reveals Tesla admitted Autopilot or FSD was engaged in a Florida crash that killed a 12-year-old child.
   - Angle: Tesla Admits Autopilot Was Engaged in Fatal Crash That Killed 12-Year-Old · Show: crash scene aftermath · Next: NHTSA investigation report
   - 5 outlets · first report 37 h ago · YT best: Silicon Machines Radio 4 in 8.2h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5)
+- **72** 🇺🇸 🎥 **I-64 rockslide Afton Mountain closure** — A massive rockslide on Virginia's Afton Mountain sent boulders crashing onto I-64, crushing vehicles and halting traffic.
+  - Angle: Massive Rockslide Indefinitely Shuts Down I-64 on Afton Mountain · Show: dashcam rockslide impact · Next: Interstate reopening
+  - 6 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnM4RnZ0OGprMmEwckNrS2pHb0FEUHViMDJaTTN1VDRBSm9NZm1jMC05Q1V3Mk4yNU12YkVGeUlFa2prc21iRFhxUFpCNldXRVZFcG9sUU5fZ3A1bGhaRzhkX1l1QllMdXo1MmIxTU8xVzEzSlJJY1B1VlBWQ2xXZXRENHJyODhvQVJMUQ?oc=5)
 - **68** 🇺🇸 📹 **Tesla Autopilot active in fatal Florida child crash** — NHTSA filings and Tesla reports confirmed that Autopilot or FSD was engaged during a crash that killed a 12-year-old child in Florida.
   - Angle: Tesla's own report confirms Autopilot or FSD was engaged in Florida crash that killed 12-year-old · Show: crash aftermath and NHTSA filing · Next: NHTSA investigation update
   - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5)
 - **66** 🇺🇸 🎥 **Police escort commuters from burning tunnel** — Police bodycam footage shows officers escorting commuters out of a smoke-filled tunnel before a fire engulfs vehicles.
   - Angle: Watch: Police escort commuters out of tunnel before fire engulfs vehicles · Show: police bodycam tunnel evacuation
   - 5 outlets · first report 5 h ago · [news](https://bit.ly/3WstBsd)
-- **57** 🎥 **Lagos-Ibadan expressway multi-vehicle crash** — Four people were killed and 15 injured in a multiple-vehicle crash on the Lagos-Ibadan Expressway.
-  - Angle: Four Killed, 15 Injured in Multi-Vehicle Crash on Lagos-Ibadan Expressway · Show: crash aftermath video · Next: Official traffic update
-  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
+- **57** 🎥 **Lagos-Ibadan expressway multi-vehicle crash** — Four people are killed and 15 injured in a multiple vehicle crash on the Lagos-Ibadan Expressway, stranding motorists.
+  - Angle: Four Killed and 15 Injured in Multiple Vehicle Crash on Lagos-Ibadan Expressway · Show: crash wreckage and gridlock · Next: Road clearance update
+  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
 - **57** 🇺🇸 **Mazda Takata airbag recall 142k vehicles** — Mazda issued an urgent recall for 142,024 U.S. vehicles due to a risk that replacement Takata airbag inflators could rupture.
   - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Because Takata Fix May Rupture · Show: recalled vehicles · Next: NHTSA recall notice updates
   - 15 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxObTI5V0MzVVZ0NUU3WTNIZ2JKbTM3MXJSN3dyc1RSSmVMS05GOHB1bFcwc25vbUxoTlBudkdhOXVtY0h0WC10VjdrVGpsZy1VT1E3WUFHb3VaX3hNV0REZ29kVjNKVS1veWtKMFZESmxKZHdoVGhIdzdGal9kUloxcGl0NnJuY3kwR1YwcHJ4TGJYcVV3US04SVBTZGZEQlIyYThxLUR3Q3owOF92ZzA4Z2NFaS1IYkFTQ3c?oc=5)
 - **56** 🇺🇸 📹 **Hit-and-run pedestrian crash** — Police search for drivers involved in pedestrian hit-and-run crashes across multiple locations.
   - Angle: Police Search for Driver After Fatal Hit-and-Run Crash · Show: police scene photos · Next: Suspect arrest
-  - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **54** 🇺🇸 📹 **Pedestrian hit-and-run crashes** — Pedestrians were struck in separate hit-and-run crashes in Silver Spring and Melbourne.
   - Angle: Pedestrians struck in separate hit-and-run crashes · Show: accident scene · Next: Suspect arrest updates
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
 - **45** 🇺🇸 **Pedestrian Killed In Hit Run Crash** — A pedestrian was killed in a hit-and-run crash in Florence Township as police search for the driver.
   - Angle: Police Search for Driver After Pedestrian Killed in Florence Township Hit-and-Run · Show: police tape scene · Next: suspect arrest
-  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **45** 🇺🇸 **Florence Township hit-and-run** — Pedestrians injured in separate hit-and-run crashes as police search for suspects.
   - Angle: Police search for driver following hit-and-run pedestrian crash · Show: police tape scene
-  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
+  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **45** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu, Nepal, rose to six with 32 others injured.
   - Angle: Tanahu Bus Accident: Death Toll Rises to Six With 32 Injured · Show: bus crash wreckage aerials · Next: Official investigation report
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
 - **40** **Toyota Hilux recalled fire risk** — Toyota issued a recall for the all-new HiLux due to a faulty bolt posing potential fire risks.
   - Angle: Toyota Recalls All-New HiLux Over Faulty Bolt That Could Trigger Fire · Show: Toyota Hilux truck · Next: Dealer inspection notices
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE55enVhVGpJNi1IMURVYVpOclU1ZFZ0YkF5enhFQWlHdUY2SWxNVmNPX3RBelcycndYWFlyY3VBZXBfUUhHWjVJc1A2d3NhcjUtUTRCYmZ2SEdqOXgwMTZ0VEI1NGQ5UFhfNVhpb2lnUi1fSVQwMnlydA?oc=5)

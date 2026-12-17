@@ -18705,6 +18705,39 @@
   "topic": "Tanker crushes car on highway",
   "us": false
  },
+ "jaw-patient-health-board-concerns": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T04:40:20+00:00",
+  "headlines": [
+   "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:40:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTl6LXM1THlFTlJlT1Y1Tno3M2k3bFk2UWx0cGhqVnZQSVdxeU1zWlk0NFc2V19kZElRdWQzYzd3Qk1RUzVqMm5HZW9PdWpVRmM3eV9MeUFWdEQ2VHNjM2x2bUhaS3lUOGJQVjNIRDF5X1RDekZ5WTVnZlU5b1RqanREYkZuSXdxLWfSAY8BQVVfeXFMTV9qY3Iyd2VpMmVSTXJITFhDTXBiRDhwc1I2V1VfSjlEYWhrZTJUaWt4V1owZmZrcGU3UER3eHlzcUtGX1JvWXIydjVMNmRWVGtUZWpkZ2UxVE9BZ0NFUm9WTW5EeEs5R3Eyc0NITExzSEFXNmxnUkFtTFd5VWFTUVZwNkxpWkdyblZNMXpRRVk?oc=5",
+   "published": "2026-12-17T04:30:00+00:00",
+   "title": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTl6LXM1THlFTlJlT1Y1Tno3M2k3bFk2UWx0cGhqVnZQSVdxeU1zWlk0NFc2V19kZElRdWQzYzd3Qk1RUzVqMm5HZW9PdWpVRmM3eV9MeUFWdEQ2VHNjM2x2bUhaS3lUOGJQVjNIRDF5X1RDekZ5WTVnZlU5b1RqanREYkZuSXdxLWfSAY8BQVVfeXFMTV9qY3Iyd2VpMmVSTXJITFhDTXBiRDhwc1I2V1VfSjlEYWhrZTJUaWt4V1owZmZrcGU3UER3eHlzcUtGX1JvWXIydjVMNmRWVGtUZWpkZ2UxVE9BZ0NFUm9WTW5EeEs5R3Eyc0NITExzSEFXNmxnUkFtTFd5VWFTUVZwNkxpWkdyblZNMXpRRVk?oc=5",
+  "names": [],
+  "one_line": "A jaw patient who cannot eat expresses fear after reportedly being abandoned by a health board.",
+  "recent": [
+   {
+    "published": "2026-12-17T04:30:00+00:00",
+    "source": "Daily Record",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Daily Record"
+  ],
+  "title": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board",
+  "topic": "Jaw patient medical abandonment fears",
+  "us": false
+ },
  "jema-market-fuel-tanker-explosion": {
   "alerted": null,
   "big_sent": false,
@@ -27330,6 +27363,39 @@
   "topic": "NSIB accident reports review",
   "us": true
  },
+ "ntsb-accident-data-release": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T04:40:20+00:00",
+  "headlines": [
+   "R-26-27 - Accident Data"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:40:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82N3FXMFpuZ1JuTExDMWhobFdabE11Vnk0RnMzRzRvaExGZW1YZ05nd2k2c0daQlZkUHpFcGRvZ2UyeWVmMzVNeXB6eU8yV2trZUdCZXZJUDMyVHJDNzZRMHM1U21sRTMtRzBr?oc=5",
+   "published": "2026-12-17T02:07:17+00:00",
+   "title": "R-26-27 - Accident Data"
+  },
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82N3FXMFpuZ1JuTExDMWhobFdabE11Vnk0RnMzRzRvaExGZW1YZ05nd2k2c0daQlZkUHpFcGRvZ2UyeWVmMzVNeXB6eU8yV2trZUdCZXZJUDMyVHJDNzZRMHM1U21sRTMtRzBr?oc=5",
+  "names": [],
+  "one_line": "The NTSB has released new accident data reports.",
+  "recent": [
+   {
+    "published": "2026-12-17T02:07:17+00:00",
+    "source": "NTSB (.gov)",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NTSB (.gov)"
+  ],
+  "title": "R-26-27 - Accident Data",
+  "topic": "NTSB accident data release",
+  "us": true
+ },
  "ntsb-accident-reports-tanker-explosion": {
   "alerted": null,
   "big_sent": false,
@@ -29006,40 +29072,6 @@
   "title": "Police Arrest Two Drivers After Orwell Bridge Collision",
   "topic": "Orwell Bridge car collision",
   "us": false
- },
- "osceola-county-fentanyl-arrests": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-10T04:34:27+00:00",
-  "headlines": [
-   "35 Arrested in Major Fentanyl Trafficking Investigation in Osceola County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T04:34:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSDFoV19LZHdFSDBvQ00ydVktVmY0UkZVRV9qVEx3M2IwUUJpc1Jma25FaElQSkg0c1Y1RW9CcTNsYl9sSEE3ZGphZGdnQmpxQTkzQmliTzAxcDNVMHNNdGhFR3kxN0pFRjVzWHFnNi1aN2dUdVBRVlExMEpaRUk4Q3RRNnNYTm5wam5EcTVkUGxEUmtyVnUtdzdwWU5Fd0luSHdtVkF3Zjl4ZnYyMEMyRXowUEZCUF8tUVMyS2lJRWZwMnZocU5jZnd5Z3VNQQ?oc=5",
-   "published": "2026-12-09T21:18:34+00:00",
-   "title": "35 Arrested in Major Fentanyl Trafficking Investigation in Osceola County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSDFoV19LZHdFSDBvQ00ydVktVmY0UkZVRV9qVEx3M2IwUUJpc1Jma25FaElQSkg0c1Y1RW9CcTNsYl9sSEE3ZGphZGdnQmpxQTkzQmliTzAxcDNVMHNNdGhFR3kxN0pFRjVzWHFnNi1aN2dUdVBRVlExMEpaRUk4Q3RRNnNYTm5wam5EcTVkUGxEUmtyVnUtdzdwWU5Fd0luSHdtVkF3Zjl4ZnYyMEMyRXowUEZCUF8tUVMyS2lJRWZwMnZocU5jZnd5Z3VNQQ?oc=5",
-  "names": [],
-  "one_line": "Law enforcement arrested 35 people in a major fentanyl trafficking investigation in Osceola County.",
-  "recent": [
-   {
-    "published": "2026-12-09T21:18:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "35 Arrested in Major Fentanyl Trafficking Investigation in Osceola County",
-  "topic": "Osceola County fentanyl trafficking arrests",
-  "us": true
  },
  "ostheim-titanic-revival-dance": {
   "alerted": null,
@@ -34436,6 +34468,33 @@
   "topic": "Senegalese Navy migrant rescue",
   "us": false
  },
+ "sensory-santa-holiday-wishes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T04:40:20+00:00",
+  "headlines": [
+   "\"Sensory Santa\" gives safe space for children to share holiday wishes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:40:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVRyNzhublhpbnhNOHA2Zkk3X0wxUnQxVlFNdkhxd1A2SUZxeFRNbEVkLVNPMUxJeWEzWm9QQ0ZJMURUSDB5dmVadFlrVkI3WjlGWW9YeWtzQ0p4WlJMVjNtaWJmbzBnck5manBtb0Vhdk41eEJQSHN6NnlkcGtZLVZ0LW5BRFJ1REJ3bWxQaWE4TTVPdWx5Z191QkUta0RRWlY0U3ZxbE4?oc=5",
+   "published": "2026-12-16T12:03:00+00:00",
+   "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVRyNzhublhpbnhNOHA2Zkk3X0wxUnQxVlFNdkhxd1A2SUZxeFRNbEVkLVNPMUxJeWEzWm9QQ0ZJMURUSDB5dmVadFlrVkI3WjlGWW9YeWtzQ0p4WlJMVjNtaWJmbzBnck5manBtb0Vhdk41eEJQSHN6NnlkcGtZLVZ0LW5BRFJ1REJ3bWxQaWE4TTVPdWx5Z191QkUta0RRWlY0U3ZxbE4?oc=5",
+  "names": [],
+  "one_line": "A Sensory Santa event provides a safe space for children to share their holiday wishes.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes",
+  "topic": "Sensory Santa holiday event",
+  "us": true
+ },
  "serbian-explosion-death-toll": {
   "alerted": null,
   "big_sent": false,
@@ -37480,6 +37539,33 @@
   "topic": "Temecula helicopter crash investigation",
   "us": true
  },
+ "tempe-railway-safety-trial": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T04:40:20+00:00",
+  "headlines": [
+   "Tempe trial hears staff shortages prevented compliance with railway safety rules"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T04:40:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQldoVlRoNVlrV0NlT3pQTklUWkpwUEN3bk92VlYxbGdQT19jVldvY0xJRnZLNVBTTjJkOXJXZHlQZFI4ZGg2YXk2VlBxakVCN24zdlZ4YUFiTUZ0cUdEblJKaVVMNi1IZ3BfSWRfaW5hNDNPcnk4UEZQZ2w3c0ZFNnhPX3NBRVFJVFFGVmw2Q0RsQ3hCRGpRcEFJa0V2Q3A1aTZWZ0l5WjhCWGhtRTdvaXZxTTBWRmxJZzZpUEQ3b2g?oc=5",
+   "published": "2026-12-16T16:20:18+00:00",
+   "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQldoVlRoNVlrV0NlT3pQTklUWkpwUEN3bk92VlYxbGdQT19jVldvY0xJRnZLNVBTTjJkOXJXZHlQZFI4ZGg2YXk2VlBxakVCN24zdlZ4YUFiTUZ0cUdEblJKaVVMNi1IZ3BfSWRfaW5hNDNPcnk4UEZQZ2w3c0ZFNnhPX3NBRVFJVFFGVmw2Q0RsQ3hCRGpRcEFJa0V2Q3A1aTZWZ0l5WjhCWGhtRTdvaXZxTTBWRmxJZzZpUEQ3b2g?oc=5",
+  "names": [],
+  "one_line": "A trial in Tempe hears testimony that staff shortages prevented compliance with railway safety rules.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "eKathimerini.com"
+  ],
+  "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules",
+  "topic": "Tempe railway safety staff shortages",
+  "us": false
+ },
  "tenerife-beach-choking-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -37870,49 +37956,6 @@
   ],
   "title": "Ghosts of the Abyss: Shoes from dead men on the Titanic Found",
   "topic": "Titanic artifacts and ghosts",
-  "us": true
- },
- "titanic-era-law-yacht-death-lawsuit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -11,
-  "first_seen": "2026-12-09T16:47:16+00:00",
-  "headlines": [
-   "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
-   "Could a Titanic-Era Maritime Law Cap Damages in Irish Designer's Yacht Death?",
-   "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T04:34:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFpDdW85TFJMNkZzY0ZyQ2FGdEZucjFyS1BLWWJEODI4aXRILU5FMEdySmJ2WkJjVHl1bGxWbkNSVEs0N0NnZFFzNHFnN28xdDdORm96QktaOVJGLXZEcEJXclBJMElYMkhvRUltX0pWazM2SDV5VkFsLTRlU24xTzF0YzNMMXdkVDN0Q2ZwalZmVmhlekJubTBYRUZrM0JPNWpZV01yeDdYVmpoa2xJSA?oc=5",
-   "published": "2026-12-10T04:07:00+00:00",
-   "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzFVOUZGbDA0b0RTakZnX0xmWU9lZzBTT3M4VzBDbkQxcDBIeGtPVWhKVFdQbDJ1cExrY0RDRHV1REhHdmJ0aWN6V1V1ZGZoUG12T3pkNDlXVnFwTG9VeHlvSDBzYjUtRHlsdm5tUlQ3d3FoaWwwS2lOQUJDeHFJNEdOT3VJVWpMS1HSAY8BQVVfeXFMTmVxMFQ1aFRzYkVqNnZza1pDWU5LOHNvNmhLV1ZWbURTbkdua1UyMnIyaHlHX2VtUmVNbDN2eF8xNkdrQ0xLY3UzQ19tcVJQdzRVMFRMSXB0V0FheFI2SkptaFFFeEpzYnZJV0NYcFNfVVZPZmV0VjFWd1NkYjdlOGVKSl90OXJyamV5WFF5d1k?oc=5",
-  "names": [],
-  "one_line": "A Titanic-era law is being used to challenge a $50 million lawsuit over an Irishwoman's death on a yacht in New York.",
-  "recent": [
-   {
-    "published": "2026-12-09T16:59:26+00:00",
-    "source": "The Daily Dazzling Dawn",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T04:07:00+00:00",
-    "source": "FOX 8 Live WVUE",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Irish Mirror",
-   "The Daily Dazzling Dawn",
-   "FOX 8 Live WVUE"
-  ],
-  "title": "Titanic-era law used to challenge $50m lawsuit over Irishwoman's New York yacht death",
-  "topic": "Titanic-era law yacht lawsuit",
   "us": true
  },
  "titanic-general-reference": {
@@ -42260,40 +42303,6 @@
   "title": "Wuhu Shipyard Weihai Shipbuilding Kicks Off Construction of First 45,000 DWT General Cargo Ship",
   "topic": "Cargo ship construction kickoff",
   "us": false
- },
- "wvlt-suspect-lighting-flammable-liquid": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-10T04:34:27+00:00",
-  "headlines": [
-   "Suspect seen lighting flammable liquid trying to escape arrest in deputy bodycam video"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T04:34:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUtDT0JTNHg0U1lsb3puTXJjdzZqNGVhYm4ycnlnWnpFVHpicW1ZaXNqTkVwWUJGRndWZG9oeS14d1EtdzJQRW9XUTFBdFBmR29ybUVUcm1mZUgzbV9GUS1ZeTA4NXY4eVIzaTdxZnpGTUF5RVBkUXJHbWdVdWNwNkJrNDFJdXpIMURyeWcySkZrZlVYVjJZdVdGZlJNQWRhX21rMlpuZXNBWjZTcE5sdjBtMlJndllkTDBsWDRrdXViLWdzUWfSAcYBQVVfeXFMUHlLQ09CUzR4NFNZbG96bk1yY3c2ajRlYWJuMnJ5Z1p6RVR6YnFtWWlzak5FcFlCRkZ3VmRvaHkteHdRLXcyUEVvV1ExQXRQZkdvcm1FVHJtZmVIM21fRlEtWXkwODV2OHlSM2k3cWZ6Rk1BeUVQZFFyR21nVXVjcDZCazQxSXV6SDFEcnlnMkpGa2ZVWFYyWXVXRmZSTUFkYV9tazJabmVzQVo2U3BObHYwbTJSZ3ZZZEwwbFg0a3V1Yi1nc1Fn?oc=5",
-   "published": "2026-12-10T00:18:00+00:00",
-   "title": "Suspect seen lighting flammable liquid trying to escape arrest in deputy bodycam video"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUtDT0JTNHg0U1lsb3puTXJjdzZqNGVhYm4ycnlnWnpFVHpicW1ZaXNqTkVwWUJGRndWZG9oeS14d1EtdzJQRW9XUTFBdFBmR29ybUVUcm1mZUgzbV9GUS1ZeTA4NXY4eVIzaTdxZnpGTUF5RVBkUXJHbWdVdWNwNkJrNDFJdXpIMURyeWcySkZrZlVYVjJZdVdGZlJNQWRhX21rMlpuZXNBWjZTcE5sdjBtMlJndllkTDBsWDRrdXViLWdzUWfSAcYBQVVfeXFMUHlLQ09CUzR4NFNZbG96bk1yY3c2ajRlYWJuMnJ5Z1p6RVR6YnFtWWlzak5FcFlCRkZ3VmRvaHkteHdRLXcyUEVvV1ExQXRQZkdvcm1FVHJtZmVIM21fRlEtWXkwODV2OHlSM2k3cWZ6Rk1BeUVQZFFyR21nVXVjcDZCazQxSXV6SDFEcnlnMkpGa2ZVWFYyWXVXRmZSTUFkYV9tazJabmVzQVo2U3BObHYwbTJSZ3ZZZEwwbFg0a3V1Yi1nc1Fn?oc=5",
-  "names": [],
-  "one_line": "A suspect was caught on deputy bodycam video lighting flammable liquid while trying to escape arrest.",
-  "recent": [
-   {
-    "published": "2026-12-10T00:18:00+00:00",
-    "source": "WVLT",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WVLT"
-  ],
-  "title": "Suspect seen lighting flammable liquid trying to escape arrest in deputy bodycam video",
-  "topic": "Suspect lighting flammable liquid bodycam",
-  "us": true
  },
  "wwe-wrestler-vehicular-homicide": {
   "alerted": null,

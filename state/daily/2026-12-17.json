@@ -1,5 +1,5 @@
 {
- "ai_calls": 109,
+ "ai_calls": 114,
  "alerts": [],
  "blocked": [
   {
@@ -772,6 +772,34 @@
    "story": "florida-learjet-crash-report",
    "title": "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sensory-santa-holiday-wishes",
+   "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "jaw-patient-health-board-concerns",
+   "title": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ntsb-accident-data-release",
+   "title": "R-26-27 - Accident Data",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tempe-railway-safety-trial",
+   "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules",
+   "us": false
   }
  ],
  "morning_sent": false,
