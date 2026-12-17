@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 126,
  "alerts": [],
  "blocked": [
   {
@@ -855,6 +855,19 @@
    "story": "gabriel-house-fire-charges",
    "title": "Gabriel House owners facing criminal charges after deadly fire",
    "us": true
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [
+    "WorldAtlas",
+    "Tenby Observer",
+    "The Pembrokeshire Herald"
+   ],
+   "known_before_video": false,
+   "news_lead_hours": 519,
+   "story": "paul-r-tregurtha-captain-retirement-duluth",
+   "video": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow"
   }
  ],
  "morning_sent": false,
