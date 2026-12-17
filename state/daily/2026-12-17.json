@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -462,6 +462,55 @@
    "story": "keys-sailboat-power-outage",
    "title": "Sailboat snuffs out power for 30,000 in the Lower Keys on Dec. 14",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB releases preliminary report on Learjet crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "MARINA suspends MV Filipinas Jagna crew for 30 days",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "austins-ferry-weapon-theft",
+   "title": "Men in custody after guns, swords stolen in Austins Ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-905-vehicle-crash",
+   "title": "TRAFFIC ADVISORY - HIGHWAY 905\n\nPlease avoid the area of Highway 905 and Old Reaves Ferry Road in Conway, as lanes of traffic are currently blocked due to response to a two-vehicle crash.\n\nTwo people are being transported to the hospital with injuries at this time.\n\nHorry County Fire Rescue was dispatched at 7:14 p.m.\n\nSouth Carolina Highway Patrol is investigating.\n\nPlease avoid the area to avoid possible delays, and for the safety of those on scene.\n\n#HCFR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-40-trucker-crash",
+   "title": "Wet road conditions causes crash, killing trucker on I-40",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Search underway for passenger reported overboard from cruise ship",
+   "us": false
   }
  ],
  "morning_sent": false,
