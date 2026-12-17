@@ -1,11 +1,14 @@
-# News board — Thu 17 Dec 07:38 Vilnius
+# News board — Thu 17 Dec 08:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
+- **82** 🇺🇸 📹 **CNBC Anchor Named in Warren Buffett's Will** — A CNBC anchor was named in Warren Buffett's will and announced she is turning down the money.
+  - Angle: CNBC Anchor Named In Warren Buffett's Will, And She’s Turning Down The Money · Show: photos
+  - 0 outlets · first report 31 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **77** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
-  - 3 outlets · first report 26 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
+  - 3 outlets · first report 27 h ago · YT best: CNN 381K in 7.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **60** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
   - 3 outlets · first report 8 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)

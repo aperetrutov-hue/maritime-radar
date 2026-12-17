@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 146,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,36 @@
    "conf": 100,
    "reason": "Chinese-flagged bulk carrier sinks off Djibouti due to conflict-related strike",
    "title": "Two Indian seafarers missing after Chinese-flagged bulk carrier sinks off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Tanker Incident Near Strait of Hormuz After Sea Mine Collision"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile hit on a ship in the Gulf of Aden",
+   "title": "Two Indians among four missing after projectile hit Chinese-flagged ship in Gulf of Aden"
+  },
+  {
+   "conf": 90,
+   "reason": "Vessel sinking in the Gulf of Aden conflict zone",
+   "title": "Four Crew Members Missing After Vessel Sinks in Gulf of Aden"
+  },
+  {
+   "conf": 80,
+   "reason": "Russian diesel tanker rerouted due to sanctions and war context",
+   "title": "Final tanker (of four), meant to bring Russian diesel to US, goes to Brazil"
+  },
+  {
+   "conf": 60,
+   "reason": "Crude oil transit shifts in the Middle East conflict region",
+   "title": "High number of VLCCs shuttling crude in the Middle East, distances set to increase"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct consequence of Ukraine war strikes on Russian refineries",
+   "title": "Russian oil output plunges after Ukraine strikes on refineries"
   }
  ],
  "items": [
@@ -994,6 +1024,13 @@
    "score": 25,
    "story": "laswa-ferry-safety-training",
    "title": "LASWA advances ferry safety training with watchkeeping module",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "industrial-scale-ais-fraud",
+   "title": "Industrial-scale AIS fraud, says SkyTruth",
    "us": false
   }
  ],
