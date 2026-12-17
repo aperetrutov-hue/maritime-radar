@@ -6005,6 +6005,33 @@
   "topic": "Caspian Sea cargo ship rescue",
   "us": false
  },
+ "caspian-sea-cargo-ship-sinks-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T06:17:18+00:00",
+  "headlines": [
+   "Seven crew members remain missing after cargo ship sinks in northern Iran"
+  ],
+  "hot": "caspian-sea-cargo-ship-sinks-dec-2026",
+  "last_seen": "2026-12-17T06:17:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTThyX2FfaENUUmUxR3ZsWm1pd0JMY0NCYk44ZTJsMTV1d09HY0tqcHBiWkMtdUZQQVM1U0lOS25RczNSTlZGM1QyV01zNXdpdnc?oc=5",
+   "published": "2026-12-16T12:39:11+00:00",
+   "title": "Seven crew members remain missing after cargo ship sinks in northern Iran"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTThyX2FfaENUUmUxR3ZsWm1pd0JMY0NCYk44ZTJsMTV1d09HY0tqcHBiWkMtdUZQQVM1U0lOS25RczNSTlZGM1QyV01zNXdpdnc?oc=5",
+  "names": [],
+  "one_line": "Seven crew members remain missing after a cargo ship sinks in northern Iran.",
+  "recent": [],
+  "score": 75,
+  "sources": [
+   "Iran International"
+  ],
+  "title": "Seven crew members remain missing after cargo ship sinks in northern Iran",
+  "topic": "Cargo ship sinks Caspian Sea",
+  "us": false
+ },
  "cdc-measles-death-toll": {
   "alerted": null,
   "big_sent": false,
@@ -12680,12 +12707,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 151,
+    "hours": 152,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.7,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72036
+    "views": 72094
    }
   ]
  },
@@ -19473,35 +19500,6 @@
   "topic": "Goods vehicle collision in Karnataka",
   "us": false
  },
- "kaufman-county-plane-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-08T11:05:02+00:00",
-  "headlines": [
-   "2 men identified as victims of Kaufman County plane crash",
-   "Family mourns victim killed in Kaufman County plane crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:11:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHBvTFNLR0FmY2VPQS16ZnpjNDVnX3VpVEJObXh2eWUzVVc0Q2pkZFFzWHNZYTZMaHVxMTBNYUw1bUQzVkhmRzZUYUxseHo4ektqRVY1ZVBESS1XRlJ5UG9sMFhoZmpmbVhyZU1LTHg0dlFlRXdSbmJMYlFKTmlISVcwX1pnelVnWnlGbklUMF8yekdUcjhkZ242dlFhaHZlRE5fRTdwZHRiVk05c3c?oc=5",
-   "published": "2026-12-09T07:32:39+00:00",
-   "title": "Family mourns victim killed in Kaufman County plane crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQl9lN0hoUkJNUWNkcm1tT1g4Y3BOdTk3Vk5LRU0wdUR2TldkekpqTXBYZFdnckFfeHFqRFJmZkhpUjBTVmJQblNoa01QYkd6cGxJRHVPREttemlYTEx4aU1zanVZekppbnZKVVJ3N3dHVksySTl6dF85aVhRb1hCd2ZhTmxGZ19Ha3huVDAxbTBHeTZKZVNSaTdiX2ZOa2k1VENXdVR6QWI3WE1yR1dCZW1nZHNMTUhxVVBpbkhNbnQwV2tWcEVXdWZHRQ?oc=5",
-  "names": [],
-  "one_line": "Two men were identified as victims of a plane crash in Kaufman County.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "2 men identified as victims of Kaufman County plane crash",
-  "topic": "Kaufman County plane crash victims",
-  "us": true
- },
  "kaufman-county-plane-crash-report": {
   "alerted": null,
   "big_sent": false,
@@ -23856,34 +23854,6 @@
   "topic": "Methanol-electric Ro-Ro vessel Yangtze",
   "us": false
  },
- "metrolink-train-pedestrian-strike": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -40,
-  "first_seen": "2026-12-10T06:11:20+00:00",
-  "headlines": [
-   "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:11:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVBrbVVYS2kwbUVxOEU4Qmg3eVlvZkp5M1RFTEZRN3B4YnRWNnRTVzR4WU9saVctSFNXY1Z0UldJZVZwcEE3TzlrNTRWWlNrNEd3RjZWcTVIT0xsMW9aWVUwTVh3VGt0U1pQV0dvQ1V0VGt4YVljRWZQTV94QU96enBST0ZJWUxORHFScDM2M1dtUXN1ZVk4M3FpMzA3ekg0R3VkcWhaZUNEdkU?oc=5",
-   "published": "2026-12-09T16:36:00+00:00",
-   "title": "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVBrbVVYS2kwbUVxOEU4Qmg3eVlvZkp5M1RFTEZRN3B4YnRWNnRTVzR4WU9saVctSFNXY1Z0UldJZVZwcEE3TzlrNTRWWlNrNEd3RjZWcTVIT0xsMW9aWVUwTVh3VGt0U1pQV0dvQ1V0VGt4YVljRWZQTV94QU96enBST0ZJWUxORHFScDM2M1dtUXN1ZVk4M3FpMzA3ekg0R3VkcWhaZUNEdkU?oc=5",
-  "names": [],
-  "one_line": "A Metrolink train strikes and kills two pedestrians.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "BREAKING NEWS: Metrolink train hits, kills 2 pedestrians",
-  "topic": "Metrolink train pedestrian strike",
-  "us": true
- },
  "miami-underwater-art-installation": {
   "alerted": null,
   "big_sent": false,
@@ -26049,40 +26019,6 @@
   ],
   "title": "'Tails of Tales' Traces the 1970 Namyeongho Disaster: A 4% Survival Rate Lower Than the Titanic",
   "topic": "Namyeongho ferry disaster history",
-  "us": false
- },
- "namyoung-ho-1970-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-10T06:11:20+00:00",
-  "headlines": [
-   "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:11:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkdBUTV3NFd6ZjNzSXRNYk1tMlRZM1ZOTjFBTzdoZHM3MDBnNThOZDk0WEl4akRuZzNIVzA0MW83aGhBbnRKS3NSWnRvMUNTbzRzYzhoRUJlY2x1MlhlZXJJR25VbTdIWE0wOE5kYnJ1OW50RGNvbmFfTHJYbERKd1FqaVpBWEt2YlZCZHUyLVBDX1dJWUV4ekJOYkxBN3RUV1NWLVBFOTNvYmd6bFFiUl9wWnp3dUc3M2RvLS02T3pOcGpZdWdqc0hmSko1eVlrb19hcXhtR0FVaXRtSGNCYkhXSWYtT1RmbTU4?oc=5",
-   "published": "2026-12-10T05:52:03+00:00",
-   "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkdBUTV3NFd6ZjNzSXRNYk1tMlRZM1ZOTjFBTzdoZHM3MDBnNThOZDk0WEl4akRuZzNIVzA0MW83aGhBbnRKS3NSWnRvMUNTbzRzYzhoRUJlY2x1MlhlZXJJR25VbTdIWE0wOE5kYnJ1OW50RGNvbmFfTHJYbERKd1FqaVpBWEt2YlZCZHUyLVBDX1dJWUV4ekJOYkxBN3RUV1NWLVBFOTNvYmd6bFFiUl9wWnp3dUc3M2RvLS02T3pOcGpZdWdqc0hmSko1eVlrb19hcXhtR0FVaXRtSGNCYkhXSWYtT1RmbTU4?oc=5",
-  "names": [],
-  "one_line": "A new documentary sheds light on the historical 1970 sinking of the ferry Namyoung-ho.",
-  "recent": [
-   {
-    "published": "2026-12-10T05:52:03+00:00",
-    "source": "SBS Star",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "SBS Star"
-  ],
-  "title": "More Devastating than the Titanic: 'Tails of Tales' Sheds Light on the Truth Behind the 1970 Sinking of the Namyoung-ho",
-  "topic": "Namyoung-ho 1970 sinking documentary",
   "us": false
  },
  "napoleon-marengo-saber-auction": {
@@ -28259,12 +28195,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 112,
+    "hours": 113,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
-    "ratio": 29.5,
+    "ratio": 29.6,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30111
+    "views": 30133
    }
   ]
  },
@@ -30293,12 +30229,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 29,
+    "hours": 30,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.3,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 79874
+    "views": 82468
    }
   ]
  },
@@ -31326,19 +31262,19 @@
   "eff": 65,
   "first_seen": "2026-12-15T07:28:13+00:00",
   "headlines": [
-   "Container removed from ship following onboard gas leak at Port of Los Angeles",
    "Container removed from ship following hazardous gas release at Port of Los Angeles",
    "Port of LA chemical scare prompts emergency response",
    "Port of Los Angeles chemical scare prompts emergency response",
    "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los",
-   "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los Angeles"
+   "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los Angeles",
+   "Hazardous container removed from Maersk ship in Port of Los Angeles"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T04:59:41+00:00",
+  "last_seen": "2026-12-17T06:17:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM2JNYU1IamJmazh4RkJMM1lCM3JMdUVZVU4zQjl0Rm5mcEFOZm5CZDhjdTI4eFhjdVJ3QWNOR0FTc2p2ejlPMVg1cjdpNHRqSzYwRU44MDNZakFZdnJOOWlCUDB3eC1wMHNUM2NQdjBWMUltV0U0YWl2Z09tRlZXdzR5RFVjRTl6VE5EQ050SnJ2ODdRM2ljQXNTWDMwZVU3eUhCXzlCRkpBdWFYdmxjQ0sxaVpCdWlYUjRZUk0weGxYaG5aR0hSZ0taMGtEbVVTS0dz?oc=5",
-   "published": "2026-12-16T23:48:33+00:00",
-   "title": "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los Angeles"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/hazardous-container-removed-from-maersk-ship-in-port-of-los-angeles/",
+   "published": "2026-12-17T06:10:06+00:00",
+   "title": "Hazardous container removed from Maersk ship in Port of Los Angeles"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
   "names": [],
@@ -31358,6 +31294,11 @@
     "published": "2026-12-16T23:48:33+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T06:10:06+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
    }
   ],
   "score": 65,
@@ -31371,7 +31312,8 @@
    "Baird Maritime",
    "safety4sea",
    "dailydispatch.com",
-   "DailyDispatch.com"
+   "DailyDispatch.com",
+   "Insurance Marine News"
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
@@ -34994,40 +34936,6 @@
   ],
   "title": "PLATFORM REVIEW | Topside module with cooling and power plant for 2.3MW undersea data centre off Shanghai",
   "topic": "Shanghai undersea data centre",
-  "us": false
- },
- "shanghai-xingtong-wanbang-chemical-tanker": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-10T06:11:20+00:00",
-  "headlines": [
-   "Shanghai Xingtong Wanbang takes delivery of new chemical tanker"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:11:20+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/long-da-07-bareboat-charter",
-   "published": "2026-12-10T05:51:53+00:00",
-   "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/long-da-07-bareboat-charter",
-  "names": [],
-  "one_line": "Shanghai Xingtong Wanbang takes delivery of a new chemical tanker adding cargo capacity.",
-  "recent": [
-   {
-    "published": "2026-12-10T05:51:53+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Shanghai Xingtong Wanbang takes delivery of new chemical tanker",
-  "topic": "New chemical tanker delivery",
   "us": false
  },
  "shenhai-yongshi-1000th-dive": {
@@ -40592,12 +40500,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 150,
+    "hours": 151,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.5,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 102653
+    "views": 103011
    }
   ]
  },
@@ -42792,21 +42700,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 231,
+    "hours": 232,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
-    "ratio": 3.2,
+    "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 158939
+    "views": 159152
    },
    {
     "channel": "Unreal Zone",
-    "hours": 159,
+    "hours": 160,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 86185
+    "views": 86294
    },
    {
     "channel": "Unreal Zone",
@@ -42841,12 +42749,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 87,
+    "hours": 88,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 137445
+    "views": 137831
    },
    {
     "channel": "Unreal Zone",
@@ -42884,12 +42792,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 88,
+    "hours": 89,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 3.6,
+    "ratio": 3.7,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 272289
+    "views": 273778
    }
   ]
  },
@@ -42915,12 +42823,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 162,
+    "hours": 163,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 22.7,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 83939
+    "views": 84110
    }
   ]
  },

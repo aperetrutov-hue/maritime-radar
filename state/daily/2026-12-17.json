@@ -1,5 +1,5 @@
 {
- "ai_calls": 146,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -211,6 +211,26 @@
    "conf": 100,
    "reason": "Direct consequence of Ukraine war strikes on Russian refineries",
    "title": "Russian oil output plunges after Ukraine strikes on refineries"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Attacks continue around Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked off the coast of Djibouti, connected to regional conflict shipping attacks.",
+   "title": "Tanker sinks after attack off Djibouti; four crew members missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Border defense system built in response to tensions with Russia.",
+   "title": "Finland builds drone defense system on its border with Russia"
+  },
+  {
+   "conf": 100,
+   "reason": "Bulk carrier hit by drones in the Black Sea war zone.",
+   "title": "Bulk carrier hit by drones in Black Sea"
   }
  ],
  "items": [
@@ -1032,6 +1052,20 @@
    "story": "industrial-scale-ais-fraud",
    "title": "Industrial-scale AIS fraud, says SkyTruth",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "caspian-sea-cargo-ship-sinks-dec-2026",
+   "title": "Seven crew members remain missing after cargo ship sinks in northern Iran",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "Hazardous container removed from Maersk ship in Port of Los Angeles",
+   "us": true
   }
  ],
  "learned": [
