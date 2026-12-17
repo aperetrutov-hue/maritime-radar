@@ -1,5 +1,5 @@
 {
- "ai_calls": 476,
+ "ai_calls": 483,
  "alerts": [],
  "blocked": [
   {
@@ -696,6 +696,16 @@
    "conf": 95,
    "reason": "Cargo ship hit by a drone and grounded off Turkiye.",
    "title": "Drone-hit cargo ship runs aground off Türkiye"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Middle East news"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on an oil tanker near a conflict/chokepoint area with missing crew",
+   "title": "Attack targets Saudi-linked oil tanker off Djibouti, 7 crew members missing"
   }
  ],
  "items": [
@@ -2951,6 +2961,27 @@
    "score": 20,
    "story": "reach-subsea-dnv-aros-notation",
    "title": "DNV Awards First AROS Class Notations to Reach Subsea Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "lower-keys-dog-rescue-us1",
+   "title": "Lower Keys Sgt. Garrett Bragg saved this rascal wandering in U.S. 1 traffic on Big Coppitt Key! Deputy River Cutino-Lyda assisted with getting the dog to SPCA.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "azamara-pursuit-overboard-new-zealand",
+   "title": "Person Overboard From Azamara Ship Prompts New Zealand Search",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanique-uk-tour",
+   "title": "Titaníque announces more dates for first UK tour",
    "us": false
   }
  ],
