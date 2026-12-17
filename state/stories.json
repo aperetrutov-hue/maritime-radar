@@ -15830,6 +15830,41 @@
   "topic": "Hatteras Ocracoke ferry resumes service",
   "us": true
  },
+ "hawkes-bay-cruise-passenger-overboard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T00:18:54+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-17T00:18:54+00:00",
+  "headlines": [
+   "Search underway for person overboard from cruise ship off Hawke’s Bay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T00:18:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJHSnM2X2htd0czMW5oZS1Lb25OZG9IYkpJeG9oZ0I2bmUyM1FYRGw0cUQ5TWpNX0k0ck9VLWliaHZySnl4dEZTWmdwVTRrUE1ZaXVPTjhvcVdZdUpNbGZScGNBWWR1V2hIQnFzSVk5Mk1aMVhhTmg4dnRwODI2aW5zZjBVcUVEYWFjM0plMFNySTNENFo2UWp0QjJLZw?oc=5",
+   "published": "2026-12-17T00:16:11+00:00",
+   "title": "Search underway for person overboard from cruise ship off Hawke’s Bay"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJHSnM2X2htd0czMW5oZS1Lb25OZG9IYkpJeG9oZ0I2bmUyM1FYRGw0cUQ5TWpNX0k0ck9VLWliaHZySnl4dEZTWmdwVTRrUE1ZaXVPTjhvcVdZdUpNbGZScGNBWWR1V2hIQnFzSVk5Mk1aMVhhTmg4dnRwODI2aW5zZjBVcUVEYWFjM0plMFNySTNENFo2UWp0QjJLZw?oc=5",
+  "names": [],
+  "one_line": "A search is underway for a person who went overboard from a cruise ship off Hawke's Bay.",
+  "recent": [
+   {
+    "published": "2026-12-17T00:16:11+00:00",
+    "source": "Stuff",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Stuff"
+  ],
+  "title": "Search underway for person overboard from cruise ship off Hawke’s Bay",
+  "topic": "Cruise passenger overboard Hawke's Bay",
+  "us": false
+ },
  "hazle-township-copper-wire-heist": {
   "alerted": null,
   "big_sent": false,
@@ -17925,42 +17960,6 @@
   "topic": "Indonesia military helicopter crash",
   "us": false
  },
- "indonesia-warehouse-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T00:13:15+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-10T00:13:15+00:00",
-  "headlines": [
-   "Massive fire torches 21 warehouses in Indonesia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T00:13:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTE0X2ZJanE5R0dNZ18xeWNVbU55R3NNYjQzUk9NS0RWQWRMZTBuZFVIa2kwMnJFRmRqUGx1RUhnRVl3enBvMXpDek43RGhOX21UYXk2MkZ2RXFmNGlXOG45VzV2Nk50ZEZMdndzdy1aZFdSRHVHNHl4aWdQMWJwZU80NnlLd0FjUncwdDl5OWF5SWlsNU5oNFM3RzBwejJhQlR5Um12VmhhRXJr?oc=5",
-   "published": "2026-12-09T15:45:24+00:00",
-   "title": "Massive fire torches 21 warehouses in Indonesia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTE0X2ZJanE5R0dNZ18xeWNVbU55R3NNYjQzUk9NS0RWQWRMZTBuZFVIa2kwMnJFRmRqUGx1RUhnRVl3enBvMXpDek43RGhOX21UYXk2MkZ2RXFmNGlXOG45VzV2Nk50ZEZMdndzdy1aZFdSRHVHNHl4aWdQMWJwZU80NnlLd0FjUncwdDl5OWF5SWlsNU5oNFM3RzBwejJhQlR5Um12VmhhRXJr?oc=5",
-  "names": [],
-  "one_line": "A massive fire destroys 21 warehouses in Indonesia.",
-  "recent": [
-   {
-    "published": "2026-12-09T15:45:24+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Massive fire torches 21 warehouses in Indonesia",
-  "topic": "Massive warehouse fire Indonesia",
-  "us": false
- },
  "interstate-76-portage-county-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19181,6 +19180,41 @@
   ],
   "title": "Coast Guard searches for missing 77-year-old boater near Key West",
   "topic": "Coast Guard search missing boater Key West",
+  "us": true
+ },
+ "keys-sailboat-power-outage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T00:18:54+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-17T00:18:54+00:00",
+  "headlines": [
+   "Sailboat snuffs out power for 30,000 in the Lower Keys on Dec. 14"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T00:18:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEw4dlVLUXhqNkZNYTJUZXZOSWFneFUzR2twblY1QXJqMnBSU3hpZVViR3BsdGo5OWhqYjhxdVFpT2lsbkw3MHZta1RMdUo1MHBpYjhvMGpYQmpqMnVpWmt3d3BnOEdOSFduRENKNTRjeVdWcm50Y0FMZ29NckVPdU1UVUpPOEdueU10SEZmU0xyZlc5?oc=5",
+   "published": "2026-12-16T19:18:13+00:00",
+   "title": "Sailboat snuffs out power for 30,000 in the Lower Keys on Dec. 14"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEw4dlVLUXhqNkZNYTJUZXZOSWFneFUzR2twblY1QXJqMnBSU3hpZVViR3BsdGo5OWhqYjhxdVFpT2lsbkw3MHZta1RMdUo1MHBpYjhvMGpYQmpqMnVpWmt3d3BnOEdOSFduRENKNTRjeVdWcm50Y0FMZ29NckVPdU1UVUpPOEdueU10SEZmU0xyZlc5?oc=5",
+  "names": [],
+  "one_line": "A sailboat caused a power outage affecting 30,000 residents in the Lower Keys.",
+  "recent": [
+   {
+    "published": "2026-12-16T19:18:13+00:00",
+    "source": "Keys Weekly Newspapers",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Keys Weekly Newspapers"
+  ],
+  "title": "Sailboat snuffs out power for 30,000 in the Lower Keys on Dec. 14",
+  "topic": "Sailboat cuts power in Lower Keys",
   "us": true
  },
  "khagrachhari-shop-shooting": {

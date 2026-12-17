@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 47,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 90,
    "reason": "Tanker strike and sinking off Djibouti connected to regional armed conflict.",
    "title": "Djibouti tanker sinks after strike, with four crew reported missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and sunk off Djibouti, active conflict incident in Red Sea region",
+   "title": "Oil tanker sunk, four crew missing after attack off Djibouti"
   }
  ],
  "items": [
@@ -443,12 +448,28 @@
    "story": "mississippi-river-tanker-allision",
    "title": "Crew member sues for negligence after injury from New Orleans riverboat collision",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Search underway for person overboard from cruise ship off Hawke’s Bay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "keys-sailboat-power-outage",
+   "title": "Sailboat snuffs out power for 30,000 in the Lower Keys on Dec. 14",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "santa-helicopter-crash-philippines",
-  "florida-learjet-crash-weather-warning"
+  "florida-learjet-crash-weather-warning",
+  "lyondellbasell-channelview-plant-fire",
+  "florida-learjet-crash-ntsb-details"
  ],
  "yt_searches": 0
 }
