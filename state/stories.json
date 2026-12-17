@@ -1889,19 +1889,19 @@
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Fire in Asuka II’s generator room forces temporary loss of propulsion during Christmas voyage",
    "NYK Cruises' ship Asuka II experienced engine room fire and loss of power/propulsion during Christmas voyage",
    "Cruise Ship Fire Cuts Power Overnight, Holiday Sailing Cancelled",
    "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire",
    "Asuka II Restores Power After Engine Room Fire Off Japan",
-   "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises"
+   "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises",
+   "Asuka II Cruise Ship: What We Know About the Fire and Power Loss"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-16T23:01:05+00:00",
+  "last_seen": "2026-12-17T01:46:07+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/engine-room-fire-forces-nyk-s-japanese-cruise-ship-to-cancel-cruises",
-   "published": "2026-12-16T22:58:57+00:00",
-   "title": "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0hta0doeVc5ZEswZm5CenkyNWpHNmFiTmJWT1NMOU9jVW9ad2xvZVpkZkNLRHVWcUVRWC0yMVI2OFlUWGVzb1NlNTZjZE9aOEVWNlB3dEJOUURvSFpUQzdKVW9nVzdnUy1LQVRoYm1Cd00tNTkyWHdnakNkblB2aDlrcWtoS1NHSHZ1Wnl5dTB5WjczTTRjU2dQckZ2aTZyWmdN?oc=5",
+   "published": "2026-12-17T01:25:20+00:00",
+   "title": "Asuka II Cruise Ship: What We Know About the Fire and Power Loss"
   },
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcW9SbkNXT0pFdEI3cG5sbGJENVNRNW5LSUxIeTZnSnJITGdTNXFWT1MxTmZHXzBXVm8wbk9heC0yWHFDZVRObkZtc1R1ZXRfa19VVw?oc=5",
   "names": [
@@ -1923,6 +1923,11 @@
     "published": "2026-12-16T22:58:57+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-17T01:25:20+00:00",
+    "source": "Around Prague",
+    "trade": false
    }
   ],
   "score": 85,
@@ -1937,7 +1942,8 @@
    "Cruise Hive",
    "Cruise Industry News",
    "www.suaralandak.co.id",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Around Prague"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
@@ -11468,6 +11474,41 @@
   "topic": "East Brunswick home fire",
   "us": true
  },
+ "east-coast-cruise-passenger-overboard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T01:46:07+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-17T01:46:07+00:00",
+  "headlines": [
+   "Search underway for person overboard from cruise ship off East Coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T01:46:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm8wOGcwem5uUEZSV3lLTC1GVnNtTHRPYlBOWkp2dWs4LWVxNlUwTXp3Y0lTbHZ4VDc5bUZBNFliZEVOZE5JTFJkOUNxbGExNndEWVhkSWRvU2N3N2MyRUVNazFvNi1uM0JnUU9jWkd3UVB0ckJIX3dIdVhhdEEtUHNoUG44Q3RHS2kzRXg3cE1EY05aOFBtRzl4bFN6ZENhcjJqV01RVl92WmMtRkRQN0JTaHJWbWMyTlYyNlVR?oc=5",
+   "published": "2026-12-17T01:07:23+00:00",
+   "title": "Search underway for person overboard from cruise ship off East Coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm8wOGcwem5uUEZSV3lLTC1GVnNtTHRPYlBOWkp2dWs4LWVxNlUwTXp3Y0lTbHZ4VDc5bUZBNFliZEVOZE5JTFJkOUNxbGExNndEWVhkSWRvU2N3N2MyRUVNazFvNi1uM0JnUU9jWkd3UVB0ckJIX3dIdVhhdEEtUHNoUG44Q3RHS2kzRXg3cE1EY05aOFBtRzl4bFN6ZENhcjJqV01RVl92WmMtRkRQN0JTaHJWbWMyTlYyNlVR?oc=5",
+  "names": [],
+  "one_line": "A search is underway for a person who went overboard from a cruise ship off the US East Coast.",
+  "recent": [
+   {
+    "published": "2026-12-17T01:07:23+00:00",
+    "source": "RNZ",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "RNZ"
+  ],
+  "title": "Search underway for person overboard from cruise ship off East Coast",
+  "topic": "Cruise passenger overboard East Coast",
+  "us": true
+ },
  "east-hampton-leviathan-end": {
   "alerted": null,
   "big_sent": false,
@@ -14162,42 +14203,6 @@
   "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam",
   "topic": "Galicia plane crash wreckage",
   "us": false
- },
- "galveston-shooting-indictment": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-10T01:40:18+00:00",
-  "headlines": [
-   "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T01:40:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQakJVNE5DZlptdVdUZk9CQ3J5X1Flb0o0Sld3YkgxN3VLSmNzcWNpWHRld2x6OW42dU91VlpfNTFRUmxUdmFuZUtsYWNnR0pETWI5SHM1RnV5aDNKTndUUVlpOHpYNG1EU0JDem9fdXpBN0FJeXI5amJDT3cwblZPUGxCWnBnOTliRXk2R2d3TnlYNDVuTm1jbFpzTjNjbUxpUFB4b29KcUNLQVBUUEF2cnlyQXFLcTRla0NEYmRNclhqOEU4dDZKYjlEQ1pUTldRWW5pcGFFMExsWjJBbmF4U3MxTU9RcUZYSTA5ajVyN3JfMGvSAfMBQVVfeXFMUGpCVTROQ2ZabXVXVGZPQkNyeV9RZW9KNEpXd2JIMTd1S0pjc3FjaVh0ZXdsejluNnVPdVZaXzUxUVJsVHZhbmVLbGFjZ0dKRE1iOUhzNUZ1eWgzSk53VFFZaTh6WDRtRFNCQ3pvX3V6QTdBSXlyOWpiQ093MG5WT1BsQlpwZzk5YkV5Nkdnd055WDQ1bk5tY2xac04zY21MaVBQeG9vSnFDS0FQVFBBdnJ5ckFxS3E0ZWtDRGJkTXJYajhFOHQ2SmI5RENaVE5XUVluaXBhRTBMbFoyQW5heFNzMU1PUXFGWEkwOWo1cjdyXzBr?oc=5",
-   "published": "2026-12-09T14:06:25+00:00",
-   "title": "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQakJVNE5DZlptdVdUZk9CQ3J5X1Flb0o0Sld3YkgxN3VLSmNzcWNpWHRld2x6OW42dU91VlpfNTFRUmxUdmFuZUtsYWNnR0pETWI5SHM1RnV5aDNKTndUUVlpOHpYNG1EU0JDem9fdXpBN0FJeXI5amJDT3cwblZPUGxCWnBnOTliRXk2R2d3TnlYNDVuTm1jbFpzTjNjbUxpUFB4b29KcUNLQVBUUEF2cnlyQXFLcTRla0NEYmRNclhqOEU4dDZKYjlEQ1pUTldRWW5pcGFFMExsWjJBbmF4U3MxTU9RcUZYSTA5ajVyN3JfMGvSAfMBQVVfeXFMUGpCVTROQ2ZabXVXVGZPQkNyeV9RZW9KNEpXd2JIMTd1S0pjc3FjaVh0ZXdsejluNnVPdVZaXzUxUVJsVHZhbmVLbGFjZ0dKRE1iOUhzNUZ1eWgzSk53VFFZaTh6WDRtRFNCQ3pvX3V6QTdBSXlyOWpiQ093MG5WT1BsQlpwZzk5YkV5Nkdnd055WDQ1bk5tY2xac04zY21MaVBQeG9vSnFDS0FQVFBBdnJ5ckFxS3E0ZWtDRGJkTXJYajhFOHQ2SmI5RENaVE5XUVluaXBhRTBMbFoyQW5heFNzMU1PUXFGWEkwOWo1cjdyXzBr?oc=5",
-  "names": [
-   "Connor Hilton"
-  ],
-  "one_line": "A Galveston County jury indicted a mother for a fatal 2023 shooting.",
-  "recent": [
-   {
-    "published": "2026-12-09T14:06:25+00:00",
-    "source": "Houston Public Media",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Houston Public Media"
-  ],
-  "title": "Mother of Connor Hilton indicted by Galveston County jury for fatal 2023 Friendswood shooting",
-  "topic": "Galveston County shooting indictment",
-  "us": true
  },
  "gando-shoal-wreck-dive": {
   "alerted": null,
@@ -37567,53 +37572,6 @@
   "topic": "Titanic artifact recovery",
   "us": false
  },
- "titanic-breaking-news-1912": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-09T21:47:52+00:00",
-  "headlines": [
-   "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
-   "What Most People Get Wrong About Titanic News Coverage In 19",
-   "What Most People Get Wrong About Titanic News Coverage In 1912"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T01:40:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3aGNsSU5lcmhkbklZXzZvanhISFZVeW5HN1RZc055NExaSm8xSGxDdUlsZHZGbkxiY2hUY0hkZXFaU0JGMUJwNFFOaWt3NVJCWlEtMDRQVm83VUZJMlRQZE9jNHdYVTEtYnR3LUUwczdFUHRIMG5r?oc=5",
-   "published": "2026-12-09T23:21:44+00:00",
-   "title": "What Most People Get Wrong About Titanic News Coverage In 1912"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS10RDRkR0owdGF0dGZ1V1REVTZMcjUxTmNpZkFxb1NSblhvR1RLNXlYZVBXUnpmTUN1SXNiNUxVb0w0RVNzblFvczFJX2xjUWtnSERIOUtDQU5uOVJtVXdIVnhydjBGTW9HNjd1TDN0VkpMOW50OGFCNEFTZWN6UVdXNGU2RFVyVDJNSTNzUDZlWUYwdVZj?oc=5",
-  "names": [],
-  "one_line": "An article looks back at how breaking news was reported during the Titanic disaster in 1912.",
-  "recent": [
-   {
-    "published": "2026-12-09T21:18:38+00:00",
-    "source": "The New York Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T23:21:44+00:00",
-    "source": "ИФЗ РАН",
-    "trade": false
-   },
-   {
-    "published": "2026-12-09T23:21:44+00:00",
-    "source": "ИФЗ РАН",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The New York Times",
-   "ИФЗ РАН"
-  ],
-  "title": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
-  "topic": "Titanic 1912 breaking news history",
-  "us": true
- },
  "titanic-dead-men-shoes-ghosts-abyss": {
   "alerted": null,
   "big_sent": false,
@@ -41496,42 +41454,6 @@
   ],
   "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged",
   "topic": "Wilmington pedestrian crash",
-  "us": true
- },
- "wilmington-vehicle-pedestrian-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T01:40:18+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-10T01:40:18+00:00",
-  "headlines": [
-   "Vehicle-pedestrian collision in Wilmington under police investigation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T01:40:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw5am1zOW83MmlnZ1V1eVRlWk5NVDRBSk1hXzRvMEpndlpWT1Vwc3p5U185NkdQb3VUS2thNWpVN3BsVFJyZjZneTZBUTJrMkZCZkI1cU11UG5qQ0ZjRHhDVlVMNG1Dem82bFllWm85dENFRFNXdE1Oa3p0S3VtT3RSX0FZUUpXR3BjRTVhd2lvRkVSZ0pvVzRnVkE2dUd0akpWTTBJSE9LZzdSNXc?oc=5",
-   "published": "2026-12-09T22:49:10+00:00",
-   "title": "Vehicle-pedestrian collision in Wilmington under police investigation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw5am1zOW83MmlnZ1V1eVRlWk5NVDRBSk1hXzRvMEpndlpWT1Vwc3p5U185NkdQb3VUS2thNWpVN3BsVFJyZjZneTZBUTJrMkZCZkI1cU11UG5qQ0ZjRHhDVlVMNG1Dem82bFllWm85dENFRFNXdE1Oa3p0S3VtT3RSX0FZUUpXR3BjRTVhd2lvRkVSZ0pvVzRnVkE2dUd0akpWTTBJSE9LZzdSNXc?oc=5",
-  "names": [],
-  "one_line": "Police in Wilmington are investigating a vehicle-pedestrian collision.",
-  "recent": [
-   {
-    "published": "2026-12-09T22:49:10+00:00",
-    "source": "McDowell News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "McDowell News"
-  ],
-  "title": "Vehicle-pedestrian collision in Wilmington under police investigation",
-  "topic": "Wilmington vehicle-pedestrian collision",
   "us": true
  },
  "wilson-county-highway-109-crash": {

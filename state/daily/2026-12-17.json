@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -524,6 +524,20 @@
    "score": 65,
    "story": "saudi-linked-tanker-sinks-djibouti",
    "title": "Dominica-flagged tanker Lilac reported sunk off Djibouti; 19 rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "east-coast-cruise-passenger-overboard",
+   "title": "Search underway for person overboard from cruise ship off East Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Asuka II Cruise Ship: What We Know About the Fire and Power Loss",
    "us": false
   }
  ],
