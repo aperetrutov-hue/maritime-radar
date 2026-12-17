@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 77,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tankers hit across Gulf waters as attacks spread from Hormuz to Basra, Fujairah and Djibouti"
+  },
+  {
+   "conf": 95,
+   "reason": "Oil tanker attacked off Djibouti with missing crew members.",
+   "title": "Oil tanker attacked off the coast of Djibouti, 4 crew members missing."
+  },
+  {
+   "conf": 95,
+   "reason": "Saudi-linked tanker hit by projectile strike and sinks off Djibouti.",
+   "title": "Saudi-linked tanker sinks off Djibouti after projectile strike, four crew missing"
   }
  ],
  "items": [
@@ -544,6 +554,34 @@
    "story": "asuka-ii-generator-fire-drifts",
    "title": "Asuka II Cruise Ship: What We Know About the Fire and Power Loss",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-905-vehicle-crash",
+   "title": "Two people injured in two-vehicle crash on highway 905 in Conway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "wanaka-christchurch-flight-route",
+   "title": "Wānaka back on the flight map as Originair launches Christchurch route",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "colombia-submersible-cocaine-seizure",
+   "title": "Colombian Navy Seizes 3.75 Tons of Cocaine From Semi-Submersible Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-hitron-hangar-contract",
+   "title": "Coast Guard Helicopter Interdiction Tactical Squadron reaches 1,000th drug interdiction at sea",
+   "us": true
   }
  ],
  "morning_sent": false,
