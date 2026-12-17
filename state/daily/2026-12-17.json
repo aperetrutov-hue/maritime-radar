@@ -1,5 +1,5 @@
 {
- "ai_calls": 139,
+ "ai_calls": 140,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,26 @@
    "conf": 75,
    "reason": "Sinking occurred in the Gulf of Aden, a high-risk conflict and piracy area",
    "title": "Two Indians among four missing after Chinese-flagged bulk carrier sinks in Gulf of Aden"
+  },
+  {
+   "conf": 80,
+   "reason": "Drone-damaged cargo ship drifting aground in Turkey connected to regional conflict",
+   "title": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores"
+  },
+  {
+   "conf": 100,
+   "reason": "Chinese bulk carrier struck and sunk by projectile in the Gulf of Aden conflict zone",
+   "title": "Chinese bulk carrier sinks in Gulf of Aden; two Indians among four missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Chinese ship sinks after projectile strike in Gulf of Aden conflict zone",
+   "title": "Two Indians Missing as Chinese Ship Sinks After Projectile Strike in Gulf of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "Chinese-flagged bulk carrier sinks off Djibouti due to conflict-related strike",
+   "title": "Two Indian seafarers missing after Chinese-flagged bulk carrier sinks off Djibouti"
   }
  ],
  "items": [
@@ -960,6 +980,20 @@
    "score": 25,
    "story": "alaska-100th-anniversary-cruise",
    "title": "Video: 100th anniversary cruise to Alaska a voyage to remember",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "biker-killed-tractor-collision",
+   "title": "Biker Killed in Tractor Collision Near Kalavara",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "laswa-ferry-safety-training",
+   "title": "LASWA advances ferry safety training with watchkeeping module",
    "us": false
   }
  ],
