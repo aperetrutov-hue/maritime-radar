@@ -1,8 +1,11 @@
-# News board — Fri 18 Dec 00:27 Vilnius
+# News board — Fri 18 Dec 00:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **94** 🇺🇸 📹 **Congress overrides Epstein veto** — Congress overrode the presidential veto to pass the Epstein transparency bill into law.
+  - Angle: Congress Overrides Veto on Epstein Transparency Bill · Show: Congress live stream · Next: DOJ document release
+  - 3 outlets · first report 7 h ago · YT best: Forbes Breaking News 154K in 1.2h · [news](https://youtu.be/SEdiSMFTn7w)
 - **88** 🇺🇸 📹 **Howard Lutnick Senate hearing on Nvidia** — Commerce Secretary Howard Lutnick faces tough questions from senators regarding Nvidia chip exports and trade policies.
   - Angle: Kennedy Grills Lutnick in Heated Senate Hearing Over Nvidia Chips · Show: Senate hearing footage · Next: Further export control announcements
   - 0 outlets · first report 5 h ago · YT best: Scripps News 951K in 5h · [news](https://youtu.be/-22F3i5VtdU)

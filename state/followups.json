@@ -3,12 +3,12 @@
   "added": "2026-12-17T00:47:58+00:00",
   "first": "2026-12-15T23:44:29+00:00",
   "last_check": "2026-12-17T17:06:36+00:00",
-  "link": "https://youtu.be/XETNFiSc680",
-  "next": "Interstate reopening assessment",
-  "next_date": "2026-12-22",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTEtT3JKdzhIV1VjN3pveVZqa0ltRHdGeHRqaXVUb0phVVhVeGw5ZlQ3REtSQlM5VlVGQlM0emUtRnoxSVdKeVpSS0gyTmhvY1daRVptMEJCUEYxN1BJMEFadkJudUYyQ3BndGl0cHdvdnJkTEg1TWcyRU1adzU2UHhCTzZIMlVmeUJlYXBQTnBUTmc3bXZTdkpQSGZWSklpcmNJUDdyRVo4RVdrMFRqX280bmNLQQ?oc=5",
+  "next": "Eastbound lanes reopening",
+  "next_date": "2026-12-21",
   "niche": "ROAD",
-  "one_line": "Massive boulders from an Afton Mountain rockslide struck vehicles on Interstate 64 in Virginia, injuring 2 people and closing the highway indefinitely.",
-  "topic": "Virginia I-64 rockslide boulders hit cars",
+  "one_line": "A state of emergency was declared in Virginia after boulders from an Afton Mountain rockslide struck cars on I-64.",
+  "topic": "Virginia I-64 rockslide Afton Mountain state of emergency",
   "waves": [
    {
     "at": "2026-12-17T00:47:58+00:00",
@@ -33,9 +33,9 @@
  "afton-mountain-rockslide-i64-2": {
   "added": "2026-12-17T04:40:20+00:00",
   "first": "2026-12-16T15:04:55+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5",
-  "next": "Highway reopening assessment",
+  "next": "Road clearance timeline and reopening schedule",
   "next_date": "2026-12-20",
   "niche": "ROAD",
   "one_line": "A massive rockslide on Virginia's Afton Mountain slammed into vehicles, injured two people, and shut down part of Interstate 64.",
@@ -59,6 +59,15 @@
     "size": 8,
     "tg": "2026-12-17T12:54:36+00:00",
     "what": "Virginia officials declared a state of emergency and announced extended closures on I-64 following the massive Afton Mountain rockslide."
+   },
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "VDOT: Extended I-64 closures expected on Afton Mountain after rockslide",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2NBb3ljQWVDekVnR3dNemRINEdoOXdUNWhFbE4zcmo5QnA5RkdPNjA5MmxyUGhQVEdCeTBSblduQm8xM0d3NzFPS1MxRm5sMExIcnBRTDVkR3dUUjVEa0RYdFphVFdyZDhCNFFBY0xIQ3dnT2UyX19yWXZmSnlBWXN5SkZlVEdqZ2RLQ01WR1hjaF9VeEd3N01jMGVyZFR0Z1E?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "VDOT announced that extended closures are expected on Interstate 64 at Afton Mountain following a massive rockslide."
    }
   ]
  },
@@ -270,15 +279,38 @@
    }
   ]
  },
+ "asansol-coal-mine-explosion-death-toll-33": {
+  "added": "2026-12-17T22:57:09+00:00",
+  "first": "2026-12-17T05:04:23+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzlqaG5CbTcyMU1VSFE3RU1BVVJmazI5ZFJfX3pELXBkVGxBYUgwMXliaGlRRkNuaTZuUTZoVElCOFQ4UDUySTEydmc1Y0VEN29wOEVDYkFRcTk0SVM5U2YyYk85UllOOHlBM1RVU1I2a19pTjJzUGI4dUxmb1NrbzU2ZEQyS21hLWtnZEVuaUNjWFVRX2Nz?oc=5",
+  "next": "Further rescue operations and official inquiry reports",
+  "next_date": "2026-12-21",
+  "niche": "ENG",
+  "one_line": "Hopes of finding survivors faded as the death toll reached 33 following an Indian coal mine explosion.",
+  "topic": "Asansol coal mine explosion death toll 33",
+  "waves": [
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "15 More Bodies Located and Manager Arrested, Asansol's Chinakuri Mine Blast Toll Reaches 33 - News Live",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZS1JlSTBBN3NWMUI3dldUZlBHYVRvYTVFVFdSQjM0VEM1NnZEaTQtZzl3X0hIbEt0UWg4?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-17T22:57:09+00:00",
+    "what": "The death toll in the Asansol coal mine explosion rose to 33 with 15 more bodies located and the manager arrested."
+   }
+  ]
+ },
  "asansol-coal-mine-explosion-death-toll-36": {
   "added": "2026-12-17T21:58:39+00:00",
   "first": "2026-12-17T05:16:00+00:00",
   "last_check": "2026-12-17T21:58:39+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
-  "next": "Safety probe report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUJxcmo4ZUZMYThVMzkxUUZuTVgyQUdnM2pPSS1ERDB2T1dKVjRWOVB0Y3VrMFpBZTNmV2xqMzBnMUlUX2dVNjloWWJQWDFhbEExd2dlOGF4Snd2cThRcHJBUkF1dC1JdVFzWjB6S1RQckZQaGEwTGZCdXdOa1EydHE5eTd3MTZ2U1FYSGlVMkF5SXJQbURCR2dmQjFCVy14UF9OelpHSkswOUJSUDd6Ym44MV96bWQ2c1VxVFd5YWNkOXpTOHJuRElKUktEQkNDbVpsclV30gHcAUFVX3lxTE5ZVTVmUTZkVm1wUFFNUmFQTDVqTFNJdjFobTdwUlBxcnNYWmdhT1IyZHBlR3dSem9vVGpXMnNVY1VneDV4cF9pcVhRWlNrdDVqdHA0bHNVcEdiQUZoR1FZZVJMUlVuaXJLb0JxLWZzSjVaTXRqcmo3RlpfQ2dzZkNKSjhrZTJ2a2FPbTBIWmxpQ0JwQmYwa0d1YWpFLXV0cFdTVHAxaWZSVno2RDRUdzBTWFBlSEQxdDM5dm10ODR2bGxoOTIxMUpWV0Y3c2k4NWVPX0ItdnRGbmkzMUI?oc=5",
+  "next": "Expert safety committee findings",
+  "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Death toll rises to 36 in the Indian coal mine blast as prospects dim for trapped miners.",
+  "one_line": "36 people were confirmed dead in the Bengal mine blast while experts warned of secondary explosion risks.",
   "topic": "Asansol coal mine explosion death toll 36",
   "waves": [
    {
@@ -350,10 +382,10 @@
  "aviation-safety-bill-congress": {
   "added": "2026-12-17T05:38:34+00:00",
   "first": "2026-12-15T21:45:00+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://bit.ly/49muR33",
-  "next": "Presidential signature",
-  "next_date": "2026-12-20",
+  "next": "Presidential signing of the aviation safety bill",
+  "next_date": "2026-12-22",
   "niche": "FLIGHT",
   "one_line": "Congress passes major aviation safety legislation aimed at preventing midair collisions, sending the bill to the president.",
   "topic": "Congress passes aviation safety bill",
@@ -377,6 +409,16 @@
     "size": 8,
     "tg": "2026-12-17T12:54:36+00:00",
     "what": "Congress passed the ROTOR Act aviation safety bill, sending the legislation to the President."
+   },
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "Congress passes air safety bill",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHgwRkV4czJwdnRnOWpBUDRONDBKeXZOck9vcjgyY3FWUGZmd2dmcVprVjhJeWw5Q0lVMER5S0wydVVHQmdaX19LVEhjMnFzb1NDNWxxVnhnMzU2UHc5VmhfaHVuTFl4MG9VWlVqMHlwdHh1VDNsWW1zTkhrenYtVDR3?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "tg": "2026-12-17T22:57:09+00:00",
+    "what": "Congress officially passed a sweeping aviation safety bill aimed at preventing midair collisions, sending it to the president."
    }
   ]
  },
@@ -538,10 +580,10 @@
  "california-police-helicopter-laser-strike": {
   "added": "2026-12-17T05:38:34+00:00",
   "first": "2026-12-16T09:20:25+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZSdzN6b040MVMzLUZxa1c5bXRUeVZjVzFsZWZ1MXNTTk9iOVdIMWdYZmVEMThVcDgwSjlSb25qeEVuVmJNcWNicW82OUNLVlJXOWZZYnpHR2hZWnI3aXF1T0txbGJvdUlUZU1ZRTF4X3dPeThzVVNNcExtVGZDUmlOQdIBiAFBVV95cUxORnpNODFFaExlOWdiRzNGNTNjRE04ZF96dGFPQm40Q3BkTGpMbmppSHozUWFzRW5CX0ZjRi1HblVEWFF4cUhTUzlFSzIydGM5WVUxUWlyTHd1Ti0xbXVhUFVVRXB6WmFJVkxFRkRJQzBPeVJNNk1sbFl0MnlpcktzeGJQVHVxMmRk?oc=5",
-  "next": "Court arraignment",
-  "next_date": "2026-12-19",
+  "next": "Arraignment and formal charges filed by the district attorney",
+  "next_date": "2026-12-21",
   "niche": "FLIGHT",
   "one_line": "Police in Southern California arrested a suspect after video captured a green laser striking a police helicopter.",
   "topic": "California police helicopter laser strike arrest",
@@ -563,13 +605,22 @@
     "outlets": 1,
     "size": 5,
     "what": "Authorities released video showing the apprehension of a suspect who targeted a Southern California police helicopter with a laser."
+   },
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "Laser Strike On Police Helicopter In Inland Empire Leads To Arrest",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblhJUG9PYmVZNWlYaVYxTVdoMFVYSXZLbU5WeGFTTk94cGM4azVBY042NXVRWWlVMWlUVm1mYW8tWEItWUc3d3NIVEpZQloyWGRacnVuYjhNMVJ6OUpXVllmUkN6bVhVbGFwWEF1QlRWNnJOcEpUd2h1X2hkejBFU190SnM4dDJYcFdVZzZkRjVoTWpPN1hrcXR4M2dvRVB5dUd4VjhB0gHDAUFVX3lxTFB6azBmd3NzQ0VvZENvR1RpX20tRjdNc1E2ZkRYVktPRnZBMFRNcE5vYkxlTzNkUzIzaUh6V1hfdzVjcmk4Y3VrUUY5bGFDcTlPemsxVks1NVZZb25TRUVPaVVHc1I2YUhDZVhsSkdJOUM3T2RlNjhjU1piWWI0RzM2Mml1THRjNEFGWUZyd0FYOVAwdVJqWGJqWjU1YkN2WFFINmhzR0c4c1h1cUUyekhGZ1NqbWl5dUZOU1ltN1ZIUTNacw?oc=5",
+    "outlets": 2,
+    "size": 5,
+    "what": "Southern California police arrested a suspect following a laser strike incident targeting a police helicopter in the Inland Empire."
    }
   ]
  },
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkNnlXNFdIVlFlbkFWT2laMFMwNzZRWlJYRG9zcnpOMU0wR0RoOVEwQzlJbHlTbWExZ1VRNzkzUG5PeUF3NVhNbTlBRGcwdHFNMjR3Uy1qYkgwTDVUbWVrZF9GSTUyQU80cDZKNFBESW1XdU5J0gF6QVVfeXFMTUdMV0N1V2ZlQWtkcHFfZEY5eWw2dFdXb3pId3FOMkJiY2otaHB1QWtXcEdjYUhqZTJQVDJOdDN5bUJldTNfOFkwZkJ1b3B4QjJ5Y21PSkgtTW10RjczZnZkSFE3ZHVMUDdVVmNrNWpGVDkwb05HNmx3OFE?oc=5",
   "next": "Highway reopening update",
   "next_date": "2026-12-18",
@@ -862,8 +913,8 @@
   "next": "Vessel towing operation",
   "next_date": "2026-12-18",
   "niche": "BOAT",
-  "one_line": "US Coast Guard vessel deploys to rescue a grounded ship off the coast of Massachusetts.",
-  "topic": "US Coast Guard rescues grounded ship Massachusetts",
+  "one_line": "The US Coast Guard came to the rescue of a grounded ship off the coast of Massachusetts.",
+  "topic": "US Coast Guard rescues grounded ship in Massachusetts",
   "waves": []
  },
  "congress-aviation-safety-bill": {
@@ -874,8 +925,8 @@
   "next": "Presidential signature",
   "next_date": "2026-12-20",
   "niche": "FLIGHT",
-  "one_line": "House overwhelmingly sends major aviation safety bill to the President's desk.",
-  "topic": "Congress passes aviation safety bill",
+  "one_line": "The House overwhelmingly passed aviation safety legislation prompted by families of victims from a deadly midair collision.",
+  "topic": "House passes aviation safety bill",
   "waves": [
    {
     "at": "2026-12-17T10:38:38+00:00",
@@ -1094,12 +1145,12 @@
   "added": "2026-12-17T22:27:48+00:00",
   "first": "2026-12-17T07:47:14+00:00",
   "last_check": "2026-12-17T22:27:48+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEdYU2dPLTBJNlFqbzRLekJVd216V3IzSk1UQ0FRYjZyejNQTmhLTHRvdUgydEVCYlFkRkR3dEdHQUJoREVFU3dnQ3NmTk9XeTZZR3dvX0ZFWEFuakpBN0xRdDY4OU52VU03Yk9ZY3ZNaDBKVk5uV2NpOThBOVl1S1MzNVBNek1BNFE?oc=5",
+  "link": "http://dlvr.it/TWlx91",
   "next": "FAA statement",
   "next_date": "2026-12-21",
   "niche": "FLIGHT",
-  "one_line": "Delta A350 pilots report mystery lights moving at extreme speeds over Oklahoma in released ATC audio.",
-  "topic": "Delta pilots spot UFOs over Oklahoma",
+  "one_line": "Delta A350 pilots reported multiple UFOs over Oklahoma moving at extreme speeds in released ATC audio.",
+  "topic": "Delta pilots UFO sighting Oklahoma",
   "waves": []
  },
  "demolition-worst-place-on-earth": {
@@ -1122,8 +1173,8 @@
   "next": "FAA safety advisory on turbulence",
   "next_date": "2026-12-24",
   "niche": "FLIGHT",
-  "one_line": "Five passenger jets declare emergencies after encountering severe turbulence near Washington Dulles airport.",
-  "topic": "Dulles severe turbulence plane emergencies",
+  "one_line": "At least five passenger jets declared emergencies after encountering severe turbulence near Washington Dulles Airport.",
+  "topic": "5 passenger jets turbulence emergencies Dulles",
   "waves": []
  },
  "eamonn-holmes-funeral": {
@@ -1222,12 +1273,12 @@
   "added": "2026-12-17T20:00:57+00:00",
   "first": "2026-12-17T15:40:00+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://youtu.be/YN6HYJdvJe4",
-  "next": "Release of unsealed Epstein files",
-  "next_date": "2027-01-15",
+  "link": "https://youtu.be/SEdiSMFTn7w",
+  "next": "DOJ document release",
+  "next_date": "2027-01-18",
   "niche": "OTHER",
-  "one_line": "Congress successfully overrides the presidential veto on the bipartisan Epstein transparency bill, turning it into federal law.",
-  "topic": "Congress overrides Epstein bill veto",
+  "one_line": "Congress overrode the presidential veto to pass the Epstein transparency bill into law.",
+  "topic": "Congress overrides Epstein veto",
   "waves": [
    {
     "at": "2026-12-17T20:00:57+00:00",
@@ -1464,8 +1515,8 @@
   "next": "State daycare inspection report",
   "next_date": "2026-12-24",
   "niche": "ANIMALS",
-  "one_line": "An infant's tragic death following a raccoon attack at a Florida daycare raises serious questions regarding exotic pets and childcare safety.",
-  "topic": "Florida daycare raccoon attack",
+  "one_line": "An incident at a Florida daycare involving a raccoon raised public safety questions about exotic pets.",
+  "topic": "Daycare raccoon incident safety",
   "waves": [
    {
     "at": "2026-12-16T01:13:05+00:00",
@@ -1502,6 +1553,29 @@
     "outlets": 8,
     "size": 8,
     "what": "The operator of an unlicensed Florida daycare made her first court appearance and faces charges of aggravated manslaughter and child neglect after a pet raccoon fatally mauled a baby."
+   }
+  ]
+ },
+ "florida-learjet-crash-final-minutes": {
+  "added": "2026-12-17T22:57:09+00:00",
+  "first": "2026-12-16T23:21:00+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSmlsQ0VyZnp3amFCNTVWbG5fdWJ5RDAtNGZhZENMOFdxdVFxR2pOcEY5dnBIbUI3dXBNX0tRSGxVRXJVbjNHdzRadDVwS0RURkU4ZF9Ydm14WGhCTnprZTBfWnlvS1JIOFpoMnlrZFFTUm9MeVM2TjJ4d2x5Q2x4a3NpLVNETS1vaU82X0VoSmlVSklPSzdibDNSSjIwTXRpOFdFS2dHZE5vWHg3OUlucDRYR2taMFNmNjVnQ2xudXd0VFlxNmpHZ3pXa0QwVzVtVkY3blhwS1pfUXAyMVRrSWdUZm0yUFZXbUg3cDRTRXpxR2Y1eXBBRC1SYw?oc=5",
+  "next": "Preliminary NTSB docket release or press briefing",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "Report details the final minutes before a fatal Florida jet crash as pilots battled severe ice and turbulence.",
+  "topic": "Florida Learjet crash pilots fight ice and turbulence",
+  "waves": [
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "NTSB: Pilots reported ice buildup, turbulence 5 minutes before deadly South Florida Learjet crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWlWTW1aQTVYVDRxTWRfQlFjY1JxYTkyUHl0T0VRQ1lTVlp2ZXU1cnlNYnRRU1FacndfQTduSnlDWDUtTzkyOU8wSmsyVi1WZk9OdlJMQldqWEs0WDdXRDROUE5abGhrd0poVm92a3NSODByNXl5Y1B5ZGpZcmtGdVY4S3VNcFJiMVNZcFJ3?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-17T22:57:09+00:00",
+    "what": "An NTSB report detailed the final minutes before a fatal Florida Learjet crash, revealing the pilots battled severe ice and turbulence."
    }
   ]
  },
@@ -1641,12 +1715,12 @@
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1ZJVmc0WXJzQWlGckZlcEdEcGRiTnpXUVpET3pVMVA4S19BUDZXSUM5a252NHJBbFZ5ZVZGZkNRRlRhUWVVT0g2V0xjS21ydU44bEMtMlI3V2VRaVMxTmhnS3lQVFMtSzRxVFZWWkc3Ym5POWdiTU1CcEhOY21rdHVWUjN5TkdkZkpaYmNUSjZkQkY4UlNPVFVlYWxLekZmdVlmVEVSMm1vN0dfbEFZRmIyRG1SWEg50gHMAUFVX3lxTE80Y0h2WVJjamNpd0hyY2ZzNTJPN2JuSTc5X0hkbzc3SmlCR1VTdTNwQk84dnZCNGVQbjFHdnhyMk1tVG5lS1RjY3RrOFA0Z1JYTVhWVTAxd2FVcUxPYVBfR1AxdFJjM0RkRi1wYjFjQWFkRXRZX1Y4M2JzRTA4TVdmaEY3bDJtNlE4S2FDdmhyOGdPdFpLVHJMaFJ3VEVReWMtcnUwcGNjWmpHbG8xemtJSmNaWXNxZnFuSDdpN0lYSEU2NFdHT3lCdTFtUw?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-11-18",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2JJajJHYTJ5Zm9uYzVRT2ZHZHdBS2pWYy1sMHFXWHZFQmtpTDQ3clQ4TVFEUmYtSW0tb1RqdVNqa29uLTRqdHRkNlEzNFBaT3RuR1BUbTVLczFKYXVwNkJVYVdHalNJVmVMUUY1clJPOHJTanJ0UzlfeWxLU1pDeVlTaUpNS3VqeGFJNThDMDE1Vkg3NlJSWlNQX0lad0REUjJnQTBDZTg?oc=5",
+  "next": "NTSB factual report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB releases preliminary findings detailing the final moments of the fatal Florida Learjet crash.",
-  "topic": "Florida Learjet crash NTSB report",
+  "one_line": "The NTSB preliminary report on the fatal Florida Learjet crash revealed the aircraft was breaking apart midair.",
+  "topic": "NTSB Florida Learjet midair breakup",
   "waves": [
    {
     "at": "2026-12-17T09:40:35+00:00",
@@ -1695,10 +1769,10 @@
  "florida-learjet-crash-ntsb-report": {
   "added": "2026-12-16T20:44:43+00:00",
   "first": "2026-12-16T19:53:52+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTjh6YjEwLVRwSjJwNUZ0LVZTVWNIaWpGM2J0WHBURTRlVG1EUk83eW9xYVFtaGVJODU2S3VjUUI0Ymg0TWN5VjU1a1BKeDhUOGlWY29uZ3d5UUEtZ2N1MHc0djBKYVEtc2R6T1hHNTZ6clljRXg2emtFbGtCTHI3LXlud2ZYSXZza2Y1XzJobHhMeHF4Sm9QeQ?oc=5",
-  "next": "NTSB preliminary report follow-up",
-  "next_date": "2027-01-16",
+  "next": "Further NTSB investigative updates on structural failure",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
   "one_line": "The NTSB reported that the Learjet involved in the fatal Florida crash was breaking apart midair after plummeting at over 50,000 feet per minute.",
   "topic": "NTSB reports Florida Learjet broke apart midair",
@@ -1721,6 +1795,16 @@
     "outlets": 8,
     "size": 8,
     "what": "The NTSB released its report revealing that the fatal Florida Learjet flew into severe turbulence and ignored repeated weather warnings before entering a rapid nosedive."
+   },
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
+    "outlets": 4,
+    "size": 8,
+    "tg": "2026-12-17T22:57:09+00:00",
+    "what": "The NTSB revealed that the Learjet involved in the Florida crash was breaking apart in midair during its rapid descent."
    }
   ]
  },
@@ -1729,11 +1813,11 @@
   "first": "2026-12-16T20:58:02+00:00",
   "last_check": "2026-12-17T16:27:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVp5WnhpckNJNkxmNnFOY0JROGhtdEtpRWhZMXpjMnpEWFBLYndfSEE0cWV6dC14SlpFbUxRbk9vVk01Z1Q1VzFraW5BZDlBUllJMXJpY0JCbm5kejdkQ3lZbFVQRHJuOG1wM2pLNVZjU1RWaGE0eEJqMFJuejRVM3BhbXFmQkkxRko1Qkl2ZHF1N09PN2JXVXZVSlN6aGJfX3RJ?oc=5",
-  "next": "NTSB update",
-  "next_date": "2027-01-15",
+  "next": "NTSB final report",
+  "next_date": "2027-12-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB findings confirm the crew of the fatal Florida Learjet flight received weather warnings prior to the accident.",
-  "topic": "Learjet crew warned of storms before crash",
+  "one_line": "The NTSB reported that the Learjet crew was warned about severe storms prior to the fatal Florida crash.",
+  "topic": "Learjet crew warned of storms before Florida crash NTSB",
   "waves": [
    {
     "at": "2026-12-16T23:49:38+00:00",
@@ -1807,10 +1891,10 @@
  "formentera-cliff-migrant-rescue": {
   "added": "2026-12-17T22:27:48+00:00",
   "first": "2026-12-17T09:18:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2dFN3JYTERZRnk4Wm5PNjAxU2s2TjJneFRLcThQWXBGdnZIclZldUpQQkpUdWRDbElVX1dmTHgzODU5aWQ2TEtyaXdtQjhvQnc5eG5qN3UyLVFLYnFBZDNwR0RveUpZLUF0SG5yNTZyc2N2OXJzMU5tUHFlMUkyUXRqek5Cc3pQZ3VMTVgtVElXVUZHMWx0QzRoTnk1eWtzRVNvdHgwSllMbmpLa1Y0Q084TUZzS3U3?oc=5",
   "niche": "BOAT",
-  "one_line": "Two migrants dramatically winched from 100-metre cliff after boat landing in Formentera.",
+  "one_line": "Two migrants were dramatically winched from a 100-metre cliff in Formentera after their boat landing.",
   "topic": "Formentera cliff migrant rescue",
   "waves": []
  },
@@ -2682,14 +2766,25 @@
  "lake-superior-shipwreck-1880-found": {
   "added": "2026-12-16T19:46:51+00:00",
   "first": "2026-12-16T13:21:51+00:00",
-  "last_check": "2026-12-17T12:54:36+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
-  "next": "Marine archeology report",
-  "next_date": "2027-01-15",
+  "next": "Maritime historical society documentation and sonar imaging release",
+  "next_date": "2027-01-05",
   "niche": "BOAT",
   "one_line": "A ship that sank in Lake Superior in 1880 has been found in remarkably good condition.",
   "topic": "Lake Superior 1880 shipwreck found",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "150-year-old shipwreck discovered intact in Lake Superior during search for Air Force jet",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGlRalFZeW5sYzBxRVlNVVdjQzhwcWFsWXFiRFZOYWh0QzBNYjFsdUthWm4zN1dBMGZ1aUR4dl9GdjRwdWRxMEp1ZmdabnEzcFdialkxNVptSFZaRFRHWmJMd0xadnFiNDNHTVc2V2FxVXRFbWpiTEd6ZFNHTXd0anZSUDRnUHBZdUw0Tk9XeDMwYWJCbG9KS1lVY2Vrbi1JUzhnblFpMUIzNHJhUGZ3RjVYWlVpTnRDd045d3dzWQ?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "tg": "2026-12-17T22:57:09+00:00",
+    "what": "Explorers searching for a lost Air Force jet discovered the 1880 schooner Tom Boy shipwreck intact in Lake Superior."
+   }
+  ]
  },
  "lax-people-mover-delay": {
   "added": "2026-12-17T02:44:20+00:00",
@@ -2699,8 +2794,8 @@
   "next": "Project review update",
   "next_date": "2027-02-01",
   "niche": "ENG",
-  "one_line": "LAX's $3.3 billion automated people mover project faces continued delays without carrying passengers.",
-  "topic": "LAX Automated People Mover delays",
+  "one_line": "Investigations highlighted ongoing delays and billions in costs for the LAX automated people mover train project.",
+  "topic": "LAX automated people mover delay",
   "waves": []
  },
  "learjet-60-midair-breakup": {
@@ -3126,6 +3221,28 @@
     "size": 7,
     "tg": "2026-12-17T18:33:40+00:00",
     "what": "The massive fire at the LyondellBasell chemical plant in Texas has been extinguished, with crews monitoring remaining hot spots."
+   }
+  ]
+ },
+ "lyondellbasell-chemical-plant-fire-houston": {
+  "added": "2026-12-17T22:57:09+00:00",
+  "first": "2026-12-16T23:23:10+00:00",
+  "last_check": "2026-12-17T22:57:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
+  "next": "Environmental agency investigation findings on emissions and cause",
+  "next_date": "2026-12-23",
+  "niche": "ENG",
+  "one_line": "A massive fire erupted at a LyondellBasell chemical plant near Houston, triggering emergency responses.",
+  "topic": "LyondellBasell chemical plant fire Houston",
+  "waves": [
+   {
+    "at": "2026-12-17T22:57:09+00:00",
+    "headline": "Blaze Extinguished at LyondellBasell Chemical Plant in Texas",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGJ6ZGxFUVpITUZQQnE2MGJTYWotaE9PZlY1R204M2tJN0VQNXJ0LWJhRlB5al9IYjVtbFNIRWZlTUtOcndBQ0RPSW9KSjd5V0cxOEtfeEwyam5WR0oyaDdiS1VqcEJYTEJQaEpia3FYSEwwaXhJaWE2SFJybnNULXhQcHRLOUdJaWJMYlNEZnlDYmUtZ3RNdWJkdUVndFc5S29XMGExZw?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "The massive fire at the LyondellBasell chemical plant near Houston was successfully extinguished by emergency crews."
    }
   ]
  },

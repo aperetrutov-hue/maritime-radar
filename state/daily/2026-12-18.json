@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
@@ -79,7 +79,8 @@
  "morning_sent": false,
  "world_sent": [
   "florida-learjet-crash-ntsb-details",
-  "florida-learjet-crash-weather-warning"
+  "florida-learjet-crash-weather-warning",
+  "lake-superior-shipwreck-1880-found"
  ],
  "yt_searches": 0
 }

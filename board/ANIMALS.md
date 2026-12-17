@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 00:27 Vilnius
+# News board — Fri 18 Dec 00:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,10 +26,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger recaptured** — A tiger that escaped from Chennai's Vandalur Zoo was recaptured after an eight-day search utilizing rescue drones and elephants.
   - Angle: Escaped Tiger Recaptured After 8-Day Search Near Vandalur Zoo · Show: zoo rescue search · Next: Internal zoo security review
-  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger official transfer** — Several zoo officials and staff members were transferred following an investigation into the tiger escape incident at Vandalur Zoo.
   - Angle: Tamil Nadu Zoo Officials Transferred After Tiger Escape and Drone Search · Show: zoo officials and drone search
-  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 9 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
 - **40** **Wycombe Wanderers tiger attack tribute** — Wycombe Wanderers to honor 24-year-old supporter killed by tiger at Yorkshire Wildlife Park.
   - Angle: Wycombe Wanderers to hold emotional tribute for fan killed by tiger · Show: football club memorial · Next: Matchday tribute
   - 8 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybXJKR19OdmI2RU4zNnVpWWdUSkdTb01DbkhGeDNZV09NZWVQWlYyMDdXMi02WmhyemFMNzFsM3FXZEYzdnBPX1hRZXBWMjJVOFZiSERMNTlpNHVxeXc?oc=5)

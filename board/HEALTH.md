@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 00:27 Vilnius
+# News board — Fri 18 Dec 00:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGNGazNXWnE3RUhKQ1YtVWhXeFNMQlpucm9oaUE2Nkx3Ti0tOEt5X3VEYWpOdlNFa1JINk9zaXV4bFJKemNBS0tiNmNRR3BYdE9ULWVWdEVVWnMwNkNwU1FiZTJ3WjlMZ0pXZXNwY1U2THREbHRjUV9xVXFoVkJTSlNqQ19ZZVp6WjZTdVNWaERFeFF4X3c?oc=5)
 - **59** **Kenya anthrax hippo meat outbreak** — Five people, including a 5-year-old girl, die and 23 are infected with anthrax after eating contaminated hippo meat in Kilifi, Kenya.
   - Angle: 5 Dead, 23 Infected After Eating Anthrax-Contaminated Hippo Meat in Kenya · Show: village hospital photos
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5)
