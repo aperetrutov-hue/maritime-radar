@@ -1,5 +1,5 @@
 {
- "ai_calls": 370,
+ "ai_calls": 344,
  "alerts": [],
  "blocked": [
   {
@@ -2071,22 +2071,43 @@
    "breaking": true,
    "score": 65,
    "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "2 Indians missing as oil tanker sinks off Djibouti",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
    "title": "Djibouti and French forces search for seven missing after tanker MT Lilac sinks",
    "us": false
   },
   {
    "breaking": false,
-   "score": 15,
-   "story": "jema-tanker-blast-investigation",
+   "score": 30,
+   "story": "jema-tanker-explosion-investigation",
    "title": "Police say some Jema blast victims were filming before the tanker exploded",
    "us": false
   },
   {
    "breaking": true,
-   "score": 5,
-   "story": "terre-haute-missing-teen",
+   "score": 15,
+   "story": "missing-terre-haute-teen",
    "title": "Search Continues for Missing Terre Haute 17-Year-Old",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ntsb-accident-data-release",
+   "title": "DCA82AA015.aspx",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "us": false
   }
  ],
  "learned": [

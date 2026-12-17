@@ -1,8 +1,11 @@
-# News board — Thu 17 Dec 15:52 Vilnius
+# News board — Thu 17 Dec 16:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
+- **94** 🇺🇸 🎥 📨 sent **Virginia Afton Mountain I-64 rockslide** — A massive rockslide on Afton Mountain in Virginia sent giant boulders crashing onto I-64, injuring two people and closing the interstate indefinitely.
+  - Angle: Virginia Mountain Collapses onto I-64: Massive Rockslide Shuts Interstate Indefinitely · Show: drone view of massive rockslide blocking interstate · Next: VDOT reopening schedule update
+  - 112 outlets · first report 38 h ago · YT best: Global Storm Desk 177K in 13.4h · [news](https://youtu.be/XETNFiSc680)
 - **94** 🇺🇸 🎥 **Afton Mountain rockslide on I-64** — A massive rockslide on Virginia's Afton Mountain sent boulders crashing onto I-64, overturning vehicles and injuring two people.
   - Angle: Massive Rockslide Crushes Cars and Semis, Shuts Down I-64 in Virginia · Show: Dashcam of rockslide hitting semi · Next: Highway reopening updates
   - 6 outlets · first report 39 h ago · YT best: NBC4 Washington 1.3M in 34.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
@@ -11,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 39 h ago · YT best: Global Storm Desk 163K in 10.5h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **88** 🇺🇸 🎥 **Virginia mountain collapses I-64** — A massive rockslide sent boulders and debris crashing onto I-64 in Virginia, smashing vehicles and closing the interstate indefinitely.
   - Angle: MASSIVE ROCKSLIDE SMASHES CARS — Virginia Mountain Collapses Onto I-64 · Show: dashcam rockslide · Next: Highway reopening update
-  - 5 outlets · first report 22 h ago · YT best: Global Storm Desk 166K in 11h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
+  - 5 outlets · first report 23 h ago · YT best: Global Storm Desk 166K in 11h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **88** 🇺🇸 🎥 🟢 open field 📨 sent **Virginia mountain collapses onto I-64** — A massive rockslide sent huge boulders crashing across I-64 in Virginia, overturning vehicles and shutting down traffic in both directions.
   - Angle: Virginia Mountain Collapses Onto I-64, Closing Interstate Both Ways Indefinitely · Show: boulders blocking highway · Next: debris clearance update
-  - 2 outlets · first report 22 h ago · YT best: Global Storm Desk 143K in 8.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
+  - 2 outlets · first report 23 h ago · YT best: Global Storm Desk 143K in 8.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **84** 🇺🇸 🎥 **Interstate 64 closed indefinitely** — A massive rockslide on Afton Mountain in Nelson County, Virginia, left two injured and closed I-64 indefinitely.
   - Angle: Interstate 64 Closed Indefinitely After Massive Rockslide in Virginia · Show: rockslide aftermath aerials · Next: Highway reopening updates
   - 65 outlets · first report 38 h ago · YT best: Global Storm Desk 172K in 12h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1vV252M0txZlVqZGFrbmhjUVpLc1B6UC11aHJwUVBsNmVxOEJZUkhnUjBsbElJSmdlYUdoVHY3NUdnSFJhV18wb0VMZ2M3R2FGT1puNkxlM08zSmlzYXNQV190VnFhcG5RbDFGVURtRlVVTW5zQzJpUjVzWkI?oc=5)
@@ -35,16 +38,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5)
 - **66** 🇺🇸 🎥 **Police escort commuters from burning tunnel** — Police bodycam footage shows officers escorting commuters out of a smoke-filled tunnel before a fire engulfs vehicles.
   - Angle: Watch: Police escort commuters out of tunnel before fire engulfs vehicles · Show: police bodycam tunnel evacuation
-  - 5 outlets · first report 14 h ago · [news](https://bit.ly/3WstBsd)
+  - 5 outlets · first report 15 h ago · [news](https://bit.ly/3WstBsd)
 - **57** 🎥 **Lagos-Ibadan expressway multi-vehicle crash** — Four people were killed and 15 injured in a multi-vehicle crash on the Lagos-Ibadan Expressway, causing hours of gridlock.
   - Angle: Four Killed, 15 Injured in Multi-Vehicle Crash on Lagos-Ibadan Expressway · Show: highway gridlock and wreckage · Next: Road clearance update
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
-- **55** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalled 142,024 U.S. vehicles including RX-8, Mazda6, and MPV models due to Takata airbag inflator rupture risks.
-  - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Over Takata Airbag Rupture Risk · Show: car photos · Next: NHTSA safety bulletin update
-  - 15 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXFBZW9sTExVYWI0OW5yT1kzVDRLNzEzUjltVWtKbTVmRkl6OUpRYW5kSXF6S0p2c2hfRkYtLU5xZm1yNGdlX3dtYnJLb01UZTJTdWNUTm80bEo5Y0hTd25KbjJ3YkNVc0VNVTFFMnlMdlpEbS1UY1k2MGlrUFNoMXloODdEOGZQS2ROejBVLWd4ZWFJQlR5MWdHMG5Bd2w0RUNDVlNMVjlQNzMtSHBkQQ?oc=5)
 - **55** 🇺🇸 **Stellantis recall brake booster airbag US** — Stellantis recalls about 87,793 US vehicles over brake booster and curtain airbag safety issues.
   - Angle: Stellantis Recalls Nearly 88,000 US Vehicles Over Brake Booster and Airbag Safety Defects · Show: Stellantis vehicle photos · Next: NHTSA recall notices mailed
   - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5)
+- **51** 🇺🇸 **Mazda Takata airbag recall** — Mazda recalled 142,024 U.S. vehicles including RX-8, Mazda6, and MPV models due to Takata airbag inflator rupture risks.
+  - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Over Takata Airbag Rupture Risk · Show: car photos · Next: NHTSA safety bulletin update
+  - 15 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXFBZW9sTExVYWI0OW5yT1kzVDRLNzEzUjltVWtKbTVmRkl6OUpRYW5kSXF6S0p2c2hfRkYtLU5xZm1yNGdlX3dtYnJLb01UZTJTdWNUTm80bEo5Y0hTd25KbjJ3YkNVc0VNVTFFMnlMdlpEbS1UY1k2MGlrUFNoMXloODdEOGZQS2ROejBVLWd4ZWFJQlR5MWdHMG5Bd2w0RUNDVlNMVjlQNzMtSHBkQQ?oc=5)
 - **50** 🇺🇸 📹 **Pedestrian hit-and-run crashes** — Pedestrians were struck in separate hit-and-run crashes in Silver Spring and Melbourne.
   - Angle: Pedestrians struck in separate hit-and-run crashes · Show: accident scene · Next: Suspect arrest updates
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWEhzT1QyWS1sMjNvQ0dQS2F0OGRzNElPbUZpbUtOeFNHNjY1M2V1amdWWTUwM1FsenZ6NHpwOWx2NWNGeTM2dnpNUy1vTDZDVjVsNXlJTHh6NVI5a0HSAWNBVV95cUxQek9ZaGluSDRpQnpza3dnYWozanlsbWZfZ054eTZzb1lBR0taZWN1N0lHeThfeHJhQ0JRT3U4Z0U3eTBtUGdsWmV4OXhrZEgyQUV5d2xSRGRFVEd1bEpYWlM0Vk0?oc=5)
@@ -65,4 +68,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RoenktaUJZLVdWalgxWVJvVVVjYklSaTFzNm1yMlMtWThjXzFmeVBwa3JZTFFQRWNUbVFGcHpQdER2ZUhxa191NENuSEFWMEMxcnhkcFRlSzhrZkZSb1ZrRFF4cThwNW90UENxQ3RIRnJBajUtRVItTVlUYkw2X1NWZWtnY2lsTmxqQmdUMThhWWFIbzY3ZHEtSVc4a2tXRGp1TGRjTE5peElHYnc?oc=5)
 - **41** 📹 **Tanahu bus accident Nepal** — The death toll from a bus accident in Tanahu, Nepal, rose to six with 32 others injured.
   - Angle: Tanahu Bus Accident: Death Toll Rises to Six With 32 Injured · Show: bus crash wreckage aerials · Next: Official investigation report
-  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
+  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXc2SVZuUmlBY1MtZW13ZGE3bDZRTTdXOEYweVNDOGFKR0pqOVFFdEZWaFFwU19vT1dkNEVBQll6U0NfSHJVZVcxMHhlSkRnZkp5S0NadzlzUERrbV9EcHFETW9RTE5fOGFGdEFxek5mLTI1YTRnSE9TOFJCcVdlZEp4a3NlUFJKcUtr?oc=5)
