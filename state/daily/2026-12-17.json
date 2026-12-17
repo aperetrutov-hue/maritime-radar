@@ -1,5 +1,5 @@
 {
- "ai_calls": 127,
+ "ai_calls": 138,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,31 @@
    "conf": 100,
    "reason": "Israeli military strike on a UN post in an active conflict zone",
    "title": "What We Know About the Israeli Strike on a UN Post in Syria That Killed Peacekeepers"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "An oil tanker sank off the coast of Djibouti after being hit by a projectile / It is suspected that it was attacked \"most likely\" by Houthi rebels"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker struck and sunk by a projectile off Djibouti in the Gulf of Aden conflict zone",
+   "title": "Djibouti Oil Tanker Attack: Vessel Sinks After Strike, Four Crew Members Missing and 19 Rescued"
+  },
+  {
+   "conf": 100,
+   "reason": "Bulk carrier struck by a projectile and sunk off Djibouti",
+   "title": "Bulk Carrier MV Lilac Sinks Off Djibouti After Projectile Strike; Two Indians Among Four Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Ship sunk in the Gulf of Aden following an attack",
+   "title": "2 Indians Missing After Ship Sinks in Gulf of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "Ship sunk in the Gulf of Aden conflict zone",
+   "title": "2 Indians missing after Chinese ship sinks in Gulf of Aden"
   }
  ],
  "items": [
