@@ -1,5 +1,5 @@
 {
- "ai_calls": 138,
+ "ai_calls": 139,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,16 @@
    "conf": 100,
    "reason": "Ship sunk in the Gulf of Aden conflict zone",
    "title": "2 Indians missing after Chinese ship sinks in Gulf of Aden"
+  },
+  {
+   "conf": 75,
+   "reason": "Ship sinks in the Gulf of Aden near Yemen conflict zone",
+   "title": "2 Indian seafarers missing after Chinese-flagged bulk carrier sinks off Djibouti"
+  },
+  {
+   "conf": 75,
+   "reason": "Sinking occurred in the Gulf of Aden, a high-risk conflict and piracy area",
+   "title": "Two Indians among four missing after Chinese-flagged bulk carrier sinks in Gulf of Aden"
   }
  ],
  "items": [
