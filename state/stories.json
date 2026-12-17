@@ -6475,6 +6475,41 @@
   "topic": "Central America geography reference",
   "us": false
  },
+ "cessna-172-strikes-deer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T14:41:08+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-17T14:41:08+00:00",
+  "headlines": [
+   "Cessna 172 Strikes Deer During Night Landing"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T14:41:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUJnRDdycG8zYlVpZGZnX3I5ZGtFQWFDakZkWWViWDdRM0xnaVFmQTBaUkp5ZV9xY0tZNUt1OHBOVFJIdkgzNW1YV280dV8zMzhnNlU4OU9tMUhFMUNFcUFldXJHZ2M0S2JLdlFIbDdlMVp3d2NMTlQ2Y1Y4MHhPNmxSVHp5TXJiOGw4TG5VZXl5dw?oc=5",
+   "published": "2026-12-17T14:09:00+00:00",
+   "title": "Cessna 172 Strikes Deer During Night Landing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUJnRDdycG8zYlVpZGZnX3I5ZGtFQWFDakZkWWViWDdRM0xnaVFmQTBaUkp5ZV9xY0tZNUt1OHBOVFJIdkgzNW1YV280dV8zMzhnNlU4OU9tMUhFMUNFcUFldXJHZ2M0S2JLdlFIbDdlMVp3d2NMTlQ2Y1Y4MHhPNmxSVHp5TXJiOGw4TG5VZXl5dw?oc=5",
+  "names": [],
+  "one_line": "A Cessna 172 struck a deer during a night landing.",
+  "recent": [
+   {
+    "published": "2026-12-17T14:09:00+00:00",
+    "source": "General Aviation News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "General Aviation News"
+  ],
+  "title": "Cessna 172 Strikes Deer During Night Landing",
+  "topic": "Cessna strikes deer",
+  "us": true
+ },
  "chambersburg-train-collision-charges": {
   "alerted": null,
   "big_sent": false,
@@ -13439,34 +13474,24 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB Says Learjet Reached 50,000-Foot-Per-Minute Descent Before Florida Crash",
    "Harrowing call for help from Learjet co-pilot moments before fatal crash",
    "Learjet that crashed in Florida was falling at over 50,000 feet per minute, NTSB report says",
    "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation",
    "NTSB Says Learjet Pilots Changed Course Before Florida Thunderstorm Crash",
-   "NTSB: Jet that crashed down was breaking apart midair"
+   "NTSB: Jet that crashed down was breaking apart midair",
+   "Florida Learjet airplane crash: NTSB reveals new investigation findings"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T11:59:00+00:00",
+  "last_seen": "2026-12-17T14:41:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWRkLTBtUjZWUjF0ZnNwNjdYYWtSRERMc3llM0xqVEFvdjRwZjJybVB4T1NjaUtTNVN0M20zekk5YXdtNzVvTzdvMGNCUHNZQURVU1NPMG5LVUltalVRU1dlUTFvT1QtVjltcDFfXy1wSXBZZ3FqUWl0ek1FeXJmTFNDS3V1SzN1QTVrYURPQ2dLOHg4SEE?oc=5",
-   "published": "2026-12-17T11:10:00+00:00",
-   "title": "NTSB: Jet that crashed down was breaking apart midair"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMm9MMVJ1SEM3eDQ0cDQtcndJOXdxd21wM1lueWpRQTRLSXV1TnF0NUJoeEloZjRHNkVOMWRxNUowR0RwVElzeWU1N3ZPLV9Ta3VoZjg3QkpwVFZSV3o1Smk4SlFyOHYteGkzTEpPNTRmOGdjSVNEVHhndkpKRUpUZUxwUjd3QzYzWHhCYnZMdnY2dlBCSzRJcE1Vb1FjZw?oc=5",
+   "published": "2026-12-17T11:51:58+00:00",
+   "title": "Florida Learjet airplane crash: NTSB reveals new investigation findings"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
   "one_line": "NTSB report reveals Learjet pilot attempted to avoid bad weather before fatal Florida crash.",
   "recent": [
-   {
-    "published": "2026-12-17T00:17:51+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T00:09:32+00:00",
-    "source": "NBC 6 South Florida",
-    "trade": false
-   },
    {
     "published": "2026-12-17T08:12:00+00:00",
     "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
@@ -13485,6 +13510,11 @@
    {
     "published": "2026-12-17T11:10:00+00:00",
     "source": "WFSB",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T11:51:58+00:00",
+    "source": "Beinsure",
     "trade": false
    }
   ],
@@ -13505,7 +13535,8 @@
    "The Sun",
    "gadget.qoo10.co.id",
    "The Mirror US - News, Sports, Celebrities and Showbiz",
-   "WFSB"
+   "WFSB",
+   "Beinsure"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -16243,6 +16274,43 @@
   "title": "Cornelia woman among two seriously injured in Hart County crash",
   "topic": "Hart County car crash",
   "us": true
+ },
+ "harwal-yacht-haigan-fire-dubai": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T14:41:08+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-17T14:41:08+00:00",
+  "headlines": [
+   "Fire onboard 27m Harwal yacht Haigan in Dubai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T14:41:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZfLUpJQmpKS3lKYTF6dXJJSDlnc2Y2T2hRU3FYZ3pPbGRaUk8yWXlnLWdMc2x2VHEwYkpkWjZsTkNySWRhTXpfWFVZRS1FMktlckpqVTRHVnRSSTRMUV9TLWpaMkFHNk1MS3pIUjNBaml5blJJMkZwd0tSd3FPRg?oc=5",
+   "published": "2026-12-17T14:15:00+00:00",
+   "title": "Fire onboard 27m Harwal yacht Haigan in Dubai"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZfLUpJQmpKS3lKYTF6dXJJSDlnc2Y2T2hRU3FYZ3pPbGRaUk8yWXlnLWdMc2x2VHEwYkpkWjZsTkNySWRhTXpfWFVZRS1FMktlckpqVTRHVnRSSTRMUV9TLWpaMkFHNk1MS3pIUjNBaml5blJJMkZwd0tSd3FPRg?oc=5",
+  "names": [
+   "Haigan"
+  ],
+  "one_line": "A fire broke out onboard the 27-meter Harwal yacht Haigan in Dubai.",
+  "recent": [
+   {
+    "published": "2026-12-17T14:15:00+00:00",
+    "source": "SuperYacht Times",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "SuperYacht Times"
+  ],
+  "title": "Fire onboard 27m Harwal yacht Haigan in Dubai",
+  "topic": "Haigan yacht fire Dubai",
+  "us": false
  },
  "hatteras-ocracoke-ferry-weather": {
   "alerted": null,

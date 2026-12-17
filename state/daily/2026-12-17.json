@@ -1,5 +1,5 @@
 {
- "ai_calls": 373,
+ "ai_calls": 386,
  "alerts": [],
  "blocked": [
   {
@@ -2127,6 +2127,27 @@
    "score": 25,
    "story": "ntsb-accident-data-release",
    "title": "DCA82AA015.aspx",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "harwal-yacht-haigan-fire-dubai",
+   "title": "Fire onboard 27m Harwal yacht Haigan in Dubai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Florida Learjet airplane crash: NTSB reveals new investigation findings",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "cessna-172-strikes-deer",
+   "title": "Cessna 172 Strikes Deer During Night Landing",
    "us": true
   }
  ],
