@@ -1,5 +1,5 @@
 {
- "ai_calls": 517,
+ "ai_calls": 518,
  "alerts": [],
  "blocked": [
   {
@@ -3349,6 +3349,13 @@
    "score": 40,
    "story": "historic-shipwreck-discovery-jet-search",
    "title": "Long-lost shipwreck found during search for crashed Air Force jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "u-s-90-tanker-crash",
+   "title": "Collision between two tanker trucks forces shut down of U.S. 90 West",
    "us": true
   }
  ],

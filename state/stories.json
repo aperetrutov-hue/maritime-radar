@@ -41541,6 +41541,39 @@
   "topic": "Twin Span Bridge water rescue",
   "us": true
  },
+ "u-s-90-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T21:19:50+00:00",
+  "headlines": [
+   "Collision between two tanker trucks forces shut down of U.S. 90 West"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T21:19:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm9oZjhFMlZhUXNBS1VsblFZRzdyTDF3dFNuLVd6a3NLRThSOU5kZ2l0VVQ3QWNjY2UycDRRNVJVVHRNMDRyN3JYTXYtWTFKTDRpUTRLVzZsYlZTUm1KUHdXT01yTU1QbVNzR2ZJVTVVUjV2UXR0TDJ3UWlpRmFXTWk1NDVhUjJ3a0NMb1VnazllS2Qt?oc=5",
+   "published": "2026-12-17T21:06:50+00:00",
+   "title": "Collision between two tanker trucks forces shut down of U.S. 90 West"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm9oZjhFMlZhUXNBS1VsblFZRzdyTDF3dFNuLVd6a3NLRThSOU5kZ2l0VVQ3QWNjY2UycDRRNVJVVHRNMDRyN3JYTXYtWTFKTDRpUTRLVzZsYlZTUm1KUHdXT01yTU1QbVNzR2ZJVTVVUjV2UXR0TDJ3UWlpRmFXTWk1NDVhUjJ3a0NMb1VnazllS2Qt?oc=5",
+  "names": [],
+  "one_line": "A collision between two tanker trucks shut down U.S. 90 West.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:06:50+00:00",
+    "source": "San Antonio Express-News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "San Antonio Express-News"
+  ],
+  "title": "Collision between two tanker trucks forces shut down of U.S. 90 West",
+  "topic": "Tanker truck highway crash",
+  "us": true
+ },
  "uae-coast-oil-spill-2026": {
   "alerted": null,
   "big_sent": false,
