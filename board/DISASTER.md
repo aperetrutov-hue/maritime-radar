@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 02:47 Vilnius
+# News board — Thu 17 Dec 03:16 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 46 h ago · YT best: TRT World 6K in 8.6h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2ZqeXExTkJUNnJSUHpwYmtlQ0FNcUR0OHZkQ0dGVEpuU0pCMm01UE5weVhuUDloaHNpTjFBTHpaN0JnWkhmbG9tQ0xNLTl3SzN3ZlhkMURVS1k2RTEwVUhtdVFRY1pEQWtLV2Vrbk9nZ2lVQTVVRFV3TzBUby1SUmREWHota09uQUctS2lsVQ?oc=5)
 - **52** 🇺🇸 📹 **Port Williams beach landslide search** — A search is underway for a missing 82-year-old woman who may be trapped under a landslide at Port Williams Beach in Sequim.
   - Angle: Search underway for missing 82-year-old woman near landslide at Port Williams Beach · Show: beach landslide search area · Next: Search updates
-  - 8 outlets · first report 44 h ago · YT best: KOMO News 31K in 20h · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yeUNDRTJSb0VPQy1LRnVDSnJHWWtEbjkyQlhNSEZaWW11LTNVV1ZqM3lGS2IzbFMtS05HalZnS093VUY0bndYRDg0Vm8?oc=5)
+  - 8 outlets · first report 45 h ago · YT best: KOMO News 31K in 20h · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yeUNDRTJSb0VPQy1LRnVDSnJHWWtEbjkyQlhNSEZaWW11LTNVV1ZqM3lGS2IzbFMtS05HalZnS093VUY0bndYRDg0Vm8?oc=5)
