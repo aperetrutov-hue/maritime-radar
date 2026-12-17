@@ -1,5 +1,5 @@
 {
- "ai_calls": 115,
+ "ai_calls": 116,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 100,
    "reason": "Projectile strike on tanker MV Lilac near Djibouti, indicating armed conflict involvement.",
    "title": "MV LILAC sinks near Djibouti after projectile strike, search on"
+  },
+  {
+   "conf": 100,
+   "reason": "Article discusses US/Israel-Iran war impacts and regional security.",
+   "title": "US/Israel-Iran war: What UAE residents need to know today (Dec. 17)"
   }
  ],
  "items": [
@@ -823,6 +828,20 @@
    "score": 30,
    "story": "laguardia-air-traffic-controllers-fired",
    "title": "Two LaGuardia controllers fired after fatal Air Canada crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Chinese Ship Sinks Off Djibouti, 2 Indians Among 4 Crew Members Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "port-of-la-hazardous-substance-response",
+   "title": "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los Angeles",
    "us": true
   }
  ],
