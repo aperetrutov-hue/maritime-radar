@@ -5006,40 +5006,6 @@
   "topic": "Candela electric ferry Mumbai",
   "us": false
  },
- "candida-auris-surge-us": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-10T02:19:04+00:00",
-  "headlines": [
-   "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T02:19:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZXNoLXNhMjF4aVZlRDZqVUF2S2cxUkprSTB6ZlRrRGdqQjVLQk1Gbk5SdmxsY1I2YmQ5NnJTLVNvN3JseHA3Z2FLOU81WmFTdl8xV25oaHBuaXQtU0hTc2p0UVQyVjdLM091emtTaXNXR1phajMwWHJFdDZHVkY3MXNRV0pwQ2VLZUNkRGVkcGp1eXRrdzFtbHNTUHpXemlob2c4UFpqQ0pmcU9USVNqTGpBVWZoNThtSXpOd19DeElMa1hXWEZjc01lX0NwREVrdkRkWlctM1Q0X1NXSlMwU211Qm1icE8ybmxF?oc=5",
-   "published": "2026-12-09T17:29:28+00:00",
-   "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZXNoLXNhMjF4aVZlRDZqVUF2S2cxUkprSTB6ZlRrRGdqQjVLQk1Gbk5SdmxsY1I2YmQ5NnJTLVNvN3JseHA3Z2FLOU81WmFTdl8xV25oaHBuaXQtU0hTc2p0UVQyVjdLM091emtTaXNXR1phajMwWHJFdDZHVkY3MXNRV0pwQ2VLZUNkRGVkcGp1eXRrdzFtbHNTUHpXemlob2c4UFpqQ0pmcU9USVNqTGpBVWZoNThtSXpOd19DeElMa1hXWEZjc01lX0NwREVrdkRkWlctM1Q0X1NXSlMwU211Qm1icE8ybmxF?oc=5",
-  "names": [],
-  "one_line": "Cases of the drug-resistant fungus Candida auris are rising in the US, according to the CDC.",
-  "recent": [
-   {
-    "published": "2026-12-09T17:29:28+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat",
-  "topic": "Candida auris superbug rise",
-  "us": true
- },
  "canton-head-on-crash": {
   "alerted": null,
   "big_sent": false,
@@ -7703,19 +7669,25 @@
   "breaking": false,
   "first_seen": "2026-12-16T22:41:45+00:00",
   "headlines": [
-   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d"
+   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d",
+   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific deployment"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:41:45+00:00",
+  "last_seen": "2026-12-17T02:34:27+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
    "published": "2026-12-16T22:24:49+00:00",
-   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d"
+   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific deployment"
   },
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
   "names": [],
   "one_line": "US Coast Guard Cutter Bertholf returned home following a 158-day Western Pacific deployment.",
   "recent": [
+   {
+    "published": "2026-12-16T22:24:49+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
    {
     "published": "2026-12-16T22:24:49+00:00",
     "source": "United States Coast Guard News (.mil)",
@@ -11714,40 +11686,6 @@
   "topic": "Viking Wind Power vessel contract",
   "us": false
  },
- "electric-mooring-boat-france-lamanage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-10T02:19:04+00:00",
-  "headlines": [
-   "Electric mooring boat delivered to France's Lamanage Huchet Desmars"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T02:19:04+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/ocea-delivers-electric-mooring-boat",
-   "published": "2026-12-10T01:41:05+00:00",
-   "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars"
-  },
-  "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/ocea-delivers-electric-mooring-boat",
-  "names": [],
-  "one_line": "An electric mooring boat has been delivered to France to support tanker operations on the Loire.",
-  "recent": [
-   {
-    "published": "2026-12-10T01:41:05+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Electric mooring boat delivered to France's Lamanage Huchet Desmars",
-  "topic": "Electric mooring boat delivered to France",
-  "us": false
- },
  "elmont-drunk-driver-crash": {
   "alerted": null,
   "big_sent": false,
@@ -13056,15 +12994,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB Finds Learjet 60 Broke Apart Midair in Florida Crash",
    "NTSB Reports Learjet Broke Apart During Florida Crash",
    "Live Florida updates: NTSB preliminary report on Learjet crash that killed 9",
    "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
    "NTSB releases preliminary report on Learjet crash",
-   "NTSB Finds Florida Learjet Broke Apart Midair"
+   "NTSB Finds Florida Learjet Broke Apart Midair",
+   "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence, NTSB finds"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T01:07:17+00:00",
+  "last_seen": "2026-12-17T02:34:27+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
    "published": "2026-12-17T00:17:51+00:00",
@@ -13138,6 +13076,11 @@
     "published": "2026-12-16T23:34:00+00:00",
     "source": "Limapagi",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T23:49:36+00:00",
+    "source": "NBC News",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13152,7 +13095,8 @@
    "Demokratis.co.id",
    "Yahoo",
    "NBC 6 South Florida",
-   "Limapagi"
+   "Limapagi",
+   "NBC News"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -16873,6 +16817,39 @@
   "topic": "Hybrid-electric ferry fabrication",
   "us": true
  },
+ "hybrid-windfarm-sov-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T02:34:27+00:00",
+  "headlines": [
+   "Indian yard launches two new hybrid windfarm SOVs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T02:34:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/cochin-shipyard-offshore-wind-launch",
+   "published": "2026-12-17T02:19:03+00:00",
+   "title": "Indian yard launches two new hybrid windfarm SOVs"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/cochin-shipyard-offshore-wind-launch",
+  "names": [],
+  "one_line": "An Indian shipyard launched two new hybrid service operation vessels for offshore windfarms.",
+  "recent": [
+   {
+    "published": "2026-12-17T02:19:03+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Indian yard launches two new hybrid windfarm SOVs",
+  "topic": "Indian yard launches windfarm service vessels",
+  "us": false
+ },
  "hyeres-harbour-boat-fire": {
   "alerted": null,
   "big_sent": false,
@@ -20412,10 +20389,11 @@
    "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
    "A 300-Foot Steel Ship Vanished in Lake Superior in 1892. Searchers Finally Found Its Wreck 132 Years Later",
    "Lake Superior wreck found after 145 years. What happened to Tom Boy",
-   "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery"
+   "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
+   "Researchers find intact 1880 shipwreck near Marquette"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T21:13:58+00:00",
+  "last_seen": "2026-12-17T02:34:27+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnRzMXpiZTRGRjdXMW5rUzFCUGRQXzZQTjNScGJJaks0SUxxc0pPOEE4dXhaM3EzWjdOQTBTU2JVSko2aXltcWN5LUxVRmRIWHZDUnlqc2pOay1jVHRseXlmM2hvOFdBY3ZpZ2hudjJwX2J4cnhZSzhYTndmVml4RldqQkNtcjVqT3dEd1NhZTZzdWg3am43d3hEMVN1Y0pWYXNwUGR3OWh1dzhNOVpJZnQ3YzBLNHBIX1dNOUNVZ21IOThrQzlCbElVTW9yZFk?oc=5",
    "published": "2026-12-16T21:04:00+00:00",
@@ -20457,7 +20435,8 @@
    "WOODTV.com",
    "The Daily Galaxy",
    "Detroit Free Press",
-   "Upper Michigan's Source"
+   "Upper Michigan's Source",
+   "WJRT ABC12"
   ],
   "title": "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
   "topic": "Lake Superior wreck Tom Boy found",
@@ -35966,40 +35945,6 @@
   ],
   "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
   "topic": "St. Scholastica soccer win",
-  "us": true
- },
- "stanislaus-county-knights-ferry-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-10T02:19:04+00:00",
-  "headlines": [
-   "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T02:19:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9Id0tNX1BCZnEyMFBrS0hyOUtJWi1WaENHaU1HajhzZkU2MFZ3aW9rTndUTmgtckdOYzk1azlCQlFid0hWeG1ySUhGN0ZuaEI4NUNWMFZudlJCdTNYLXJNSHFvQkg1Y0hoWmk1eHFqTVVtYjVjNFIxVElKY1BkaWwzb184TkpERnUtcm8yc0NTM0lyajZHTWtXell4MkF5WVE?oc=5",
-   "published": "2026-12-10T00:09:57+00:00",
-   "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9Id0tNX1BCZnEyMFBrS0hyOUtJWi1WaENHaU1HajhzZkU2MFZ3aW9rTndUTmgtckdOYzk1azlCQlFid0hWeG1ySUhGN0ZuaEI4NUNWMFZudlJCdTNYLXJNSHFvQkg1Y0hoWmk1eHFqTVVtYjVjNFIxVElKY1BkaWwzb184TkpERnUtcm8yc0NTM0lyajZHTWtXell4MkF5WVE?oc=5",
-  "names": [],
-  "one_line": "Three people were injured in a two-vehicle crash near Knights Ferry in Stanislaus County, California.",
-  "recent": [
-   {
-    "published": "2026-12-10T00:09:57+00:00",
-    "source": "Arash Law",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Arash Law"
-  ],
-  "title": "[12-07-2026] Stanislaus County, CA – Three Injured, Two Seriously, in Two-Vehicle Crash Near Knights Ferry",
-  "topic": "Vehicle crash near Knights Ferry",
   "us": true
  },
  "star-of-the-seas-live-blog": {

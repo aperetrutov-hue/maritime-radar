@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 84,
  "alerts": [],
  "blocked": [
   {
@@ -615,6 +615,34 @@
    "story": "impounded-boat-sinks-ala-wai",
    "title": "Impounded Yacht Sinks At Ala Wai Harbor, Leaves Diesel Sheen On Waters",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence, NTSB finds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-cutter-bertholf-pacific",
+   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific deployment",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Researchers find intact 1880 shipwreck near Marquette",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hybrid-windfarm-sov-launch",
+   "title": "Indian yard launches two new hybrid windfarm SOVs",
+   "us": false
   }
  ],
  "morning_sent": false,
