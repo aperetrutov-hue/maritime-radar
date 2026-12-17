@@ -5553,50 +5553,6 @@
   "topic": "Cargo ship grounding off Norway",
   "us": false
  },
- "cargo-ship-marino-papenburg-collision": {
-  "alerted": "2026-12-09T20:11:10+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T06:49:59+00:00",
-  "brk_score": 68,
-  "checked_old": null,
-  "eff": 3,
-  "first_seen": "2026-12-09T12:44:51+00:00",
-  "headlines": [
-   "Cargo Ship Marino Partly Sinks In Papenburg Sea Lock In Germany After Fog Collision",
-   "Collision Between Velox and Barge Marino Blocks Papenburg Lock",
-   "Partial sinking at Papenburg Port after collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:49:59+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/partial-sinking-at-papenburg-port-after-collision/",
-   "published": "2026-12-10T06:44:55+00:00",
-   "title": "Partial sinking at Papenburg Port after collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2lrUGZRMjN4TTRHQzZDQndPMTZYd3dJeUptc0tHbG5EZ1JKZ1lFTTR3ZEVIMXQxX1FtV0tGdk94TVQtS09FZlMyZndnRDBaR0swR3FERFd2RE13ZGlMU0hId3FVRWtfR2I5dlFwSEpQbkpINnRneGxSR1NfNnBnLW8yMnNySFNQRWN5RGxZc3VhYmsxSXNWc1FQWUhhcEcybkc1emdKU21ibEZlV3c?oc=5",
-  "names": [
-   "Marino",
-   "Velox"
-  ],
-  "one_line": "A collision between the vessel Velox and the barge Marino blocks the Papenburg lock.",
-  "recent": [
-   {
-    "published": "2026-12-10T06:44:55+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "Marine Insight",
-   "Data Portuaria",
-   "Insurance Marine News"
-  ],
-  "title": "Collision Between Velox and Barge Marino Blocks Papenburg Lock",
-  "topic": "Cargo ship Marino sinks in lock",
-  "us": false
- },
  "carlin-tunnel-truck-fire-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -30077,45 +30033,6 @@
   ],
   "title": "Bengal: Paradip Port under scrutiny after MV Ocean Winner sinking",
   "topic": "MV Ocean Winner sinking",
-  "us": false
- },
- "paraguay-river-bridge-barge-strike": {
-  "alerted": "2026-12-09T01:17:15+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T06:49:59+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 0,
-  "first_seen": "2026-12-09T01:17:15+00:00",
-  "headlines": [
-   "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
-   "Bridge over Paraguay River damaged by barge strike"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T06:49:59+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/bridge-over-paraguay-river-damaged-by-barge-strike/",
-   "published": "2026-12-10T06:42:45+00:00",
-   "title": "Bridge over Paraguay River damaged by barge strike"
-  },
-  "link": "https://maritime-executive.com/article/bridge-over-paraguay-river-seriously-damaged-in-barge-strike",
-  "names": [],
-  "one_line": "A bridge crossing the Paraguay River suffered serious structural damage after being struck by a towboat and tank barges.",
-  "recent": [
-   {
-    "published": "2026-12-10T06:42:45+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "The Maritime Executive",
-   "Insurance Marine News"
-  ],
-  "title": "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
-  "topic": "Paraguay River bridge barge strike",
   "us": false
  },
  "partick-arbroath-football": {

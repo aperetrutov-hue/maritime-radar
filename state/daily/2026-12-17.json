@@ -1,5 +1,5 @@
 {
- "ai_calls": 155,
+ "ai_calls": 156,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,16 @@
    "conf": 100,
    "reason": "Iran seizing an unmanned US naval vessel is a direct military and geopolitical conflict incident.",
    "title": "Iran Claims to Seize Unmanned U.S. Vessel, Threatens to Steal Aircraft"
+  },
+  {
+   "conf": 95,
+   "reason": "Chinese-flagged bulk carrier hit by a projectile/attack off Djibouti in the Gulf of Aden conflict zone",
+   "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile strike sinks bulk carrier off Djibouti in the Red Sea / Gulf of Aden conflict zone",
+   "title": "Indian Seafarers Missing After Projectile Strike Sinks Chinese-Flagged Bulk Carrier Off Djibouti; 19 Rescued"
   }
  ],
  "items": [
