@@ -1,5 +1,5 @@
 {
- "ai_calls": 502,
+ "ai_calls": 503,
  "alerts": [],
  "blocked": [
   {
@@ -3229,6 +3229,27 @@
    "score": 65,
    "story": "coast-guard-cocaine-seizure-300000",
    "title": "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fire-island-ferry-swimmer-rescue",
+   "title": "Fire Island ferry out of Ocean Beach rescues windsurfer from rough seas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fire-island-ferry-swimmer-rescue",
+   "title": "Fire Island Ferries staff rescues windsurfer from rough seas off Ocean Beach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "i-44-vehicle-fire",
+   "title": "I-44 reopened after vehicle fire",
    "us": true
   }
  ],

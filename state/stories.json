@@ -10243,40 +10243,6 @@
   "topic": "Cruise passenger missed by ship",
   "us": true
  },
- "cruise-passenger-missing-generic": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-10T20:14:44+00:00",
-  "headlines": [
-   "Cruise Ship Passenger Goes Missing, Echoing Previous Cases"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T20:14:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUhDRkVqV01OVjZzVG1lRFk4M3lYWmRtMlBNNkZZM1gzXzJHUi1lZ3A5RE5JZ3pjRXY2X2hWU1FSa1NfRjhlcEQxQTJ1eDgxRHhrQTZWdW5NUDBMUmN5Q1l2c2xNdlhUaE9HcV94ZkFoYXZORWp5d1FkSlVPdGRrSHNiUnctWkNXZHRzWXBKdEF4Z0pGV0E?oc=5",
-   "published": "2026-12-10T20:08:00+00:00",
-   "title": "Cruise Ship Passenger Goes Missing, Echoing Previous Cases"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUhDRkVqV01OVjZzVG1lRFk4M3lYWmRtMlBNNkZZM1gzXzJHUi1lZ3A5RE5JZ3pjRXY2X2hWU1FSa1NfRjhlcEQxQTJ1eDgxRHhrQTZWdW5NUDBMUmN5Q1l2c2xNdlhUaE9HcV94ZkFoYXZORWp5d1FkSlVPdGRrSHNiUnctWkNXZHRzWXBKdEF4Z0pGV0E?oc=5",
-  "names": [],
-  "one_line": "A cruise ship passenger has gone missing at sea, drawing attention to ongoing safety concerns.",
-  "recent": [
-   {
-    "published": "2026-12-10T20:08:00+00:00",
-    "source": "Newsweek",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Newsweek"
-  ],
-  "title": "Cruise Ship Passenger Goes Missing, Echoing Previous Cases",
-  "topic": "Cruise passenger missing case",
-  "us": true
- },
  "cruise-passenger-overboard-widow-dispute": {
   "alerted": null,
   "big_sent": false,
@@ -13348,18 +13314,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T13:23:33+00:00",
+  "brk_at": "2026-12-17T20:20:20+00:00",
   "brk_score": 45,
   "first_seen": "2026-12-17T13:23:33+00:00",
   "headlines": [
-   "Fire Island Ferry Workers Rescue Distressed Swimmer From Great South Bay"
+   "Fire Island Ferry Workers Rescue Distressed Swimmer From Great South Bay",
+   "Fire Island ferry out of Ocean Beach rescues windsurfer from rough seas",
+   "Fire Island Ferries staff rescues windsurfer from rough seas off Ocean Beach"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T13:23:33+00:00",
+  "last_seen": "2026-12-17T20:20:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFVvUTF2cndtcGtabW5hOGhJVVN4QXFxaDgtT0s4Z1NRLURXdnJYSktXOWRQRmZ1VUt3TjFpNnlQeV9SNnZxajREc2pLWFJ6R25zQ2t4M3hqSVozM3NGQ0h0SVZuTl9QWXBuUzl3UHh4OTVZaGIzcXE4STVWbVlEYlhXdllJOVl5TlJ1bXd3Qkhuc1VQanlBZVItYnJhUlBiTk1ZdEU1QlI3Q0hNeUxrYzhVSzdZZlZKY01ERDByV2ZCZVhMcEltUnFmSmhkQzRJenc?oc=5",
-   "published": "2026-12-17T10:55:52+00:00",
-   "title": "Fire Island Ferry Workers Rescue Distressed Swimmer From Great South Bay"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUQya3pqOUZaVjc0cnNSUUtSQlExcVU4V1FoREtyT1dQRTZQdFZORFFGcTN2TTNNSHBJNks3VkI1U05IR2x1S20xeGlLTG5DdFRSVlNOa2VZa0FtbHBnNTBaMVpJejRzOVI1VWJ3Rzlic216T3BCck44eDZOazlVZVYxenhzaWs0ZmZITWY2QWM2WWxz?oc=5",
+   "published": "2026-12-17T20:15:07+00:00",
+   "title": "Fire Island Ferries staff rescues windsurfer from rough seas off Ocean Beach"
   },
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFVvUTF2cndtcGtabW5hOGhJVVN4QXFxaDgtT0s4Z1NRLURXdnJYSktXOWRQRmZ1VUt3TjFpNnlQeV9SNnZxajREc2pLWFJ6R25zQ2t4M3hqSVozM3NGQ0h0SVZuTl9QWXBuUzl3UHh4OTVZaGIzcXE4STVWbVlEYlhXdllJOVl5TlJ1bXd3Qkhuc1VQanlBZVItYnJhUlBiTk1ZdEU1QlI3Q0hNeUxrYzhVSzdZZlZKY01ERDByV2ZCZVhMcEltUnFmSmhkQzRJenc?oc=5",
   "names": [],
@@ -13369,11 +13337,22 @@
     "published": "2026-12-17T10:55:52+00:00",
     "source": "News12 | Long Island",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T20:10:27+00:00",
+    "source": "Newsday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T20:15:07+00:00",
+    "source": "Newsday",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "News12 | Long Island"
+   "News12 | Long Island",
+   "Newsday"
   ],
   "title": "Fire Island Ferry Workers Rescue Distressed Swimmer From Great South Bay",
   "topic": "Fire Island ferry swimmer rescue",
@@ -18474,6 +18453,41 @@
   ],
   "title": "Wet road conditions causes crash, killing trucker on I-40",
   "topic": "Fatal highway truck crash",
+  "us": true
+ },
+ "i-44-vehicle-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T20:20:20+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-17T20:20:20+00:00",
+  "headlines": [
+   "I-44 reopened after vehicle fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T20:20:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWndISENWam83YjhIak5IcTJQa3dSZGZ1VG1jVWcxOUx4dFNTaVp6NXVydno1RUF4cGUwcHNHMmREaFZRSUlIaFpCQjRzT2tPSHRiVjNCd2IxM2NRbXVleUswWG01cFA5Z08wSDJ6amJOdE5wSks0RWpnUTNVbVJMM1hqM0FiUGlJM3R1R0FxaFg4VkVibTVOaXdn?oc=5",
+   "published": "2026-12-17T18:10:09+00:00",
+   "title": "I-44 reopened after vehicle fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWndISENWam83YjhIak5IcTJQa3dSZGZ1VG1jVWcxOUx4dFNTaVp6NXVydno1RUF4cGUwcHNHMmREaFZRSUlIaFpCQjRzT2tPSHRiVjNCd2IxM2NRbXVleUswWG01cFA5Z08wSDJ6amJOdE5wSks0RWpnUTNVbVJMM1hqM0FiUGlJM3R1R0FxaFg4VkVibTVOaXdn?oc=5",
+  "names": [],
+  "one_line": "Interstate 44 was reopened following a vehicle fire.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:10:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "I-44 reopened after vehicle fire",
+  "topic": "I-44 vehicle fire reopened",
   "us": true
  },
  "i-575-cobb-county-crash": {
