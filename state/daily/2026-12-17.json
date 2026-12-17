@@ -1,5 +1,5 @@
 {
- "ai_calls": 290,
+ "ai_calls": 291,
  "alerts": [],
  "blocked": [
   {
@@ -481,6 +481,11 @@
    "conf": 100,
    "reason": "Attack on oil tanker off Djibouti in conflict-affected waters",
    "title": "Oil Tanker Sinks In Gulf Of Aden After Attack Off Djibouti With 4 Crew Members Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attack on oil tankers in a Middle Eastern conflict zone near Iraq",
+   "title": "Drones Hit Two Oil Tankers Near Iraq’s Basra Port And Set One On Fire"
   }
  ],
  "items": [
@@ -1784,6 +1789,55 @@
    "score": 25,
    "story": "florida-learjet-crash-report",
    "title": "NTSB: Jet that crashed down was breaking apart midair",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "viking-christmas-market-cruises",
+   "title": "Viking Celebrates Europe’s Christmas Market Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "acua-ocean-uncrewed-vessel-trials",
+   "title": "Uncrewed Twin-Hull Vessel Completes Winter Atlantic Trials With 6.5 Tonnes Payload In 7.4-Metre Waves",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sarvatra-offshore-patrol-vessel-keel",
+   "title": "Indian Navy Lays Keel Of Sarvatra Offshore Patrol Vessel In 11-Ship Domestic Programme",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shandong-zhihai-methanol-ore-carrier",
+   "title": "China Delivers World’s First Wind-Assisted Methanol Dual-Fuel Ore Carrier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "maersk-line-us-flag-fleet-upgrade",
+   "title": "Maersk Line Replaces Older Ships With Larger Newer Vessels In Its US Flag Fleet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Shipwreck Of Schooner Sunk In 1880 Found Upright In Lake Superior Near Marquette In Michigan",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "port-miami-10-million-passengers",
+   "title": "All aboard! PortMiami smashes record and claims the cruise crown",
    "us": true
   }
  ],

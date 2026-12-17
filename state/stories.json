@@ -249,6 +249,39 @@
   "topic": "Acton community house fire",
   "us": true
  },
+ "acua-ocean-uncrewed-vessel-trials": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "Uncrewed Twin-Hull Vessel Completes Winter Atlantic Trials With 6.5 Tonnes Payload In 7.4-Metre Waves"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/uncrewed-twin-hull-vessel-atlantic-trials/?utm_source=rss&utm_medium=rss&utm_campaign=uncrewed-twin-hull-vessel-atlantic-trials",
+   "published": "2026-12-17T11:50:38+00:00",
+   "title": "Uncrewed Twin-Hull Vessel Completes Winter Atlantic Trials With 6.5 Tonnes Payload In 7.4-Metre Waves"
+  },
+  "link": "https://www.marineinsight.com/uncrewed-twin-hull-vessel-atlantic-trials/?utm_source=rss&utm_medium=rss&utm_campaign=uncrewed-twin-hull-vessel-atlantic-trials",
+  "names": [],
+  "one_line": "ACUA Ocean's uncrewed twin-hull vessel completed winter Atlantic sea trials off south-west England.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:50:38+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Uncrewed Twin-Hull Vessel Completes Winter Atlantic Trials With 6.5 Tonnes Payload In 7.4-Metre Waves",
+  "topic": "Uncrewed vessel winter Atlantic trials",
+  "us": false
+ },
  "acua-ocean-usv-winter-trials": {
   "alerted": null,
   "big_sent": false,
@@ -20929,31 +20962,38 @@
   "eff": 60,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
    "A 300-Foot Steel Ship Vanished in Lake Superior in 1892. Searchers Finally Found Its Wreck 132 Years Later",
    "Lake Superior wreck found after 145 years. What happened to Tom Boy",
    "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
    "Researchers find intact 1880 shipwreck near Marquette",
-   "150-year-old shipwreck discovered intact in Lake Superior during search for Air Force jet"
+   "150-year-old shipwreck discovered intact in Lake Superior during search for Air Force jet",
+   "Shipwreck Of Schooner Sunk In 1880 Found Upright In Lake Superior Near Marquette In Michigan"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T09:50:19+00:00",
+  "last_seen": "2026-12-17T12:06:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGlRalFZeW5sYzBxRVlNVVdjQzhwcWFsWXFiRFZOYWh0QzBNYjFsdUthWm4zN1dBMGZ1aUR4dl9GdjRwdWRxMEp1ZmdabnEzcFdialkxNVptSFZaRFRHWmJMd0xadnFiNDNHTVc2V2FxVXRFbWpiTEd6ZFNHTXd0anZSUDRnUHBZdUw0Tk9XeDMwYWJCbG9KS1lVY2Vrbi1JUzhnblFpMUIzNHJhUGZ3RjVYWlVpTnRDd045d3dzWQ?oc=5",
-   "published": "2026-12-17T09:29:00+00:00",
-   "title": "150-year-old shipwreck discovered intact in Lake Superior during search for Air Force jet"
+   "link": "https://www.marineinsight.com/schooner-tom-boy-lake-superior-wreck/?utm_source=rss&utm_medium=rss&utm_campaign=schooner-tom-boy-lake-superior-wreck",
+   "published": "2026-12-17T11:47:07+00:00",
+   "title": "Shipwreck Of Schooner Sunk In 1880 Found Upright In Lake Superior Near Marquette In Michigan"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTndBWlNwNEt3Yk4zNjZRR3ZjQi1VRmdYWmppZElQallCUWtjT0ZRMlF5T0d2YXZxRTl6d2RNcW1yZ0c2b091OGgzMWFteUJreTRYZjRvakhjSFkwNHl4akFvOTgwb3ZQZmVaNHRJS0s5YUxOT01FWG9fRExzeElqVV9XQkFmdXo4elBDLXFOblVUWGt3ejFNeDFoNm12Tm9aR3M5YnIxMXJVTkJISG9leHZn0gG3AUFVX3lxTE5OR0FmTWFpNUpuWE1pS2s2RGxKcVZtLWdMak9zS0NyUmFiNWtXRTFqdEI4dDRCXzVHcTBlUFhBaDNSUHdlVEdtaGdCbktuUkgxVXdZcnE4QzFFZjY3SktTdmdZRGNEY193blEyV2l5Ny1WYUVhdHFESGkzTG9DY2JmN21OVG16dHlqNnVBdW5hNWRsMldnWE91TFMxc3RGU0U5U0ExMHJLVmdSbjdtRFdETjFQMkV4MA?oc=5",
-  "names": [],
-  "one_line": "A 146-year-old steel ship that vanished in Lake Superior has been discovered in remarkably good condition after 132 years.",
+  "link": "https://www.marineinsight.com/schooner-tom-boy-lake-superior-wreck/?utm_source=rss&utm_medium=rss&utm_campaign=schooner-tom-boy-lake-superior-wreck",
+  "names": [
+   "Tom Boy"
+  ],
+  "one_line": "The 1880 shipwreck of the schooner Tom Boy was discovered upright and in remarkably good condition in Lake Superior.",
   "recent": [
    {
     "published": "2026-12-17T09:29:00+00:00",
     "source": "New York Post",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T11:47:07+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "Belleville News-Democrat",
    "WOODTV.com",
@@ -20961,9 +21001,10 @@
    "Detroit Free Press",
    "Upper Michigan's Source",
    "WJRT ABC12",
-   "New York Post"
+   "New York Post",
+   "Marine Insight"
   ],
-  "title": "146-year-old shipwreck found in Lake Superior in ‘remarkably good condition’",
+  "title": "Shipwreck Of Schooner Sunk In 1880 Found Upright In Lake Superior Near Marquette In Michigan",
   "topic": "Lake Superior wreck Tom Boy found",
   "us": true
  },
@@ -22390,6 +22431,39 @@
   "title": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
   "topic": "Madrid-Seville rail line reopening",
   "us": false
+ },
+ "maersk-line-us-flag-fleet-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "Maersk Line Replaces Older Ships With Larger Newer Vessels In Its US Flag Fleet"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/maersk-line-us-flag-fleet-larger-newer-vessels/?utm_source=rss&utm_medium=rss&utm_campaign=maersk-line-us-flag-fleet-larger-newer-vessels",
+   "published": "2026-12-17T11:47:55+00:00",
+   "title": "Maersk Line Replaces Older Ships With Larger Newer Vessels In Its US Flag Fleet"
+  },
+  "link": "https://www.marineinsight.com/maersk-line-us-flag-fleet-larger-newer-vessels/?utm_source=rss&utm_medium=rss&utm_campaign=maersk-line-us-flag-fleet-larger-newer-vessels",
+  "names": [],
+  "one_line": "Maersk Line Limited is reflagging and replacing older ships with larger vessels in its US flag fleet.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:47:55+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Maersk Line Replaces Older Ships With Larger Newer Vessels In Its US Flag Fleet",
+  "topic": "Maersk upgrades US flag cargo fleet",
+  "us": true
  },
  "magellan-discoverer-antarctic-cruise": {
   "alerted": null,
@@ -31378,6 +31452,45 @@
   "topic": "Port of Constanta patrol drones",
   "us": true
  },
+ "port-miami-10-million-passengers": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "All aboard! PortMiami smashes record and claims the cruise crown"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://nypost.com/2026/12/17/lifestyle/time-to-cruise-out-of-miamis-record-breaking-boatyard/",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "All aboard! PortMiami smashes record and claims the cruise crown"
+  },
+  "link": "https://nypost.com/2026/12/17/lifestyle/time-to-cruise-out-of-miamis-record-breaking-boatyard/",
+  "names": [],
+  "one_line": "PortMiami became the world's first cruise port to welcome 10 million passengers in a single year.",
+  "recent": [
+   {
+    "published": "2026-12-17T12:00:00+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   },
+   {
+    "published": "2026-12-17T12:00:00+00:00",
+    "source": "NY Post tag yachts",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "NY Post tag cruises",
+   "NY Post tag yachts"
+  ],
+  "title": "All aboard! PortMiami smashes record and claims the cruise crown",
+  "topic": "PortMiami reaches 10 million passengers",
+  "us": true
+ },
  "port-of-la-hazardous-substance-response": {
   "alerted": null,
   "big_sent": false,
@@ -33742,6 +33855,39 @@
   "topic": "Saranac tree removal accident",
   "us": true
  },
+ "sarvatra-offshore-patrol-vessel-keel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "Indian Navy Lays Keel Of Sarvatra Offshore Patrol Vessel In 11-Ship Domestic Programme"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/sarvatra-offshore-patrol-vessel-keel-laying/?utm_source=rss&utm_medium=rss&utm_campaign=sarvatra-offshore-patrol-vessel-keel-laying",
+   "published": "2026-12-17T11:49:11+00:00",
+   "title": "Indian Navy Lays Keel Of Sarvatra Offshore Patrol Vessel In 11-Ship Domestic Programme"
+  },
+  "link": "https://www.marineinsight.com/sarvatra-offshore-patrol-vessel-keel-laying/?utm_source=rss&utm_medium=rss&utm_campaign=sarvatra-offshore-patrol-vessel-keel-laying",
+  "names": [],
+  "one_line": "Goa Shipyard Limited held a keel laying ceremony for the Indian Navy offshore patrol vessel Sarvatra.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:49:11+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Indian Navy Lays Keel Of Sarvatra Offshore Patrol Vessel In 11-Ship Domestic Programme",
+  "topic": "Indian Navy patrol vessel keel laying",
+  "us": false
+ },
  "saudi-linked-tanker-sinks-djibouti": {
   "alerted": null,
   "big_sent": false,
@@ -35004,6 +35150,41 @@
   ],
   "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade",
   "topic": "Wind-assisted VLOC delivery",
+  "us": false
+ },
+ "shandong-zhihai-methanol-ore-carrier": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "China Delivers World’s First Wind-Assisted Methanol Dual-Fuel Ore Carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/shandong-zhihai-wind-assisted-ore-carrier/?utm_source=rss&utm_medium=rss&utm_campaign=shandong-zhihai-wind-assisted-ore-carrier",
+   "published": "2026-12-17T11:48:31+00:00",
+   "title": "China Delivers World’s First Wind-Assisted Methanol Dual-Fuel Ore Carrier"
+  },
+  "link": "https://www.marineinsight.com/shandong-zhihai-wind-assisted-ore-carrier/?utm_source=rss&utm_medium=rss&utm_campaign=shandong-zhihai-wind-assisted-ore-carrier",
+  "names": [
+   "Shandong Zhihai"
+  ],
+  "one_line": "China delivered the Shandong Zhihai, the world's first ore carrier combining rotor sails with a methanol dual-fuel engine.",
+  "recent": [
+   {
+    "published": "2026-12-17T11:48:31+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "China Delivers World’s First Wind-Assisted Methanol Dual-Fuel Ore Carrier",
+  "topic": "First wind-assisted methanol ore carrier",
   "us": false
  },
  "shanghai-port-automated-terminal-west-i": {
@@ -41272,6 +41453,39 @@
   "title": "Viettel's nearly two-year journey to create a 'submarine dolphin' capable of diving to a depth of 200 meters.",
   "topic": "Submarine dolphin robot development",
   "us": false
+ },
+ "viking-christmas-market-cruises": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:06:09+00:00",
+  "headlines": [
+   "Viking Celebrates Europe’s Christmas Market Season"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:06:09+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/viking-celebrates-europes-christmas-market-season/",
+   "published": "2026-12-17T12:00:25+00:00",
+   "title": "Viking Celebrates Europe’s Christmas Market Season"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/viking-celebrates-europes-christmas-market-season/",
+  "names": [],
+  "one_line": "Viking announced its 2026 European Christmas market river cruise season is underway.",
+  "recent": [
+   {
+    "published": "2026-12-17T12:00:25+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Viking Celebrates Europe’s Christmas Market Season",
+  "topic": "Viking Christmas market cruises",
+  "us": true
  },
  "viking-ningbo-msc-fleet-rebuilt": {
   "alerted": null,
