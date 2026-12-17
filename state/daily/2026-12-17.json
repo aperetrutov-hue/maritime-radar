@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 158,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,11 @@
    "conf": 95,
    "reason": "Projectile strike sinks bulk carrier off Djibouti in the Red Sea / Gulf of Aden conflict zone",
    "title": "Indian Seafarers Missing After Projectile Strike Sinks Chinese-Flagged Bulk Carrier Off Djibouti; 19 Rescued"
+  },
+  {
+   "conf": 85,
+   "reason": "Chinese cargo ship sinks in the Gulf of Aden, a primary conflict zone for Houthi attacks and regional hostilities.",
+   "title": "Two Indians Missing as Chinese Cargo Ship Sinks in Gulf of Aden"
   }
  ],
  "items": [
