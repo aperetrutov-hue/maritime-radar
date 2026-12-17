@@ -1,5 +1,5 @@
 {
- "ai_calls": 494,
+ "ai_calls": 495,
  "alerts": [],
  "blocked": [
   {
@@ -761,6 +761,11 @@
    "conf": 95,
    "reason": "Connected to ongoing geopolitical conflict, shadow fleet, and maritime sabotage concerns involving Russia.",
    "title": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker sunk following an attack in the Gulf of Aden with 7 crew missing, connected to ongoing regional armed conflict.",
+   "title": "Tanker sinks after Gulf of Aden attack, 7 crew missing"
   }
  ],
  "items": [
