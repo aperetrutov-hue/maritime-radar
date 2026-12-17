@@ -1,5 +1,5 @@
 {
- "ai_calls": 196,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,21 @@
    "conf": 95,
    "reason": "Drone strike on tankers in anchorage",
    "title": "Drones strike Sinokor tankers in Fujairah anchorage, sparking fire and injuring seafarer"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Seven People still missing after the Dominican Tanker was struck by missiles at red sea near Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack linked to ongoing regional conflict and Gulf shipping attacks",
+   "title": "Lilac tanker sinks off Djibouti with four crew missing as Gulf tanker attacks continue"
+  },
+  {
+   "conf": 90,
+   "reason": "Oil tanker attack and sinking in a conflict-affected zone with missing crew",
+   "title": "Oil tanker sinks off Djibouti after attack, seven crew members missing"
   }
  ],
  "items": [
