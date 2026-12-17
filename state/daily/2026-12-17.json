@@ -1,5 +1,5 @@
 {
- "ai_calls": 298,
+ "ai_calls": 299,
  "alerts": [],
  "blocked": [
   {
@@ -516,6 +516,11 @@
    "conf": 90,
    "reason": "Deteriorating maritime security in the Middle East is directly tied to regional armed conflicts and Houthi shipping attacks.",
    "title": "Maritime security deteriorates in the Middle East"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a tanker ship off Djibouti linked to regional conflict.",
+   "title": "Four missing, feared dead, after attack sinks Saudi tanker off Djibouti"
   }
  ],
  "items": [
@@ -1911,6 +1916,20 @@
    "story": "governors-island-vessel-fire",
    "title": "Boat fire reported south of Governors Island, New York NY",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "alaska-overturned-boat-rescue",
+   "title": "Teen rescued from atop overturned boat in deadly capsize off Alaska coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wirral-collision-fraud-sentencing",
+   "title": "Wirral man jailed for fraud after giving false identity at crash",
+   "us": false
   }
  ],
  "learned": [
