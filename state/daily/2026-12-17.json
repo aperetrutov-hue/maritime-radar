@@ -1,5 +1,5 @@
 {
- "ai_calls": 503,
+ "ai_calls": 507,
  "alerts": [],
  "blocked": [
   {
@@ -806,6 +806,11 @@
    "conf": 95,
    "reason": "Commercial vessel attack and missing crew in active regional conflict zone off Djibouti.",
    "title": "MEA Condemns Attack On Commercial Vessel Off Djibouti, 2 Indians Feared Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Germany Might Board Uncooperative Russian Shadow Fleet Vessels"
   }
  ],
  "items": [
