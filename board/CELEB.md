@@ -1,13 +1,13 @@
-# News board — Thu 17 Dec 18:57 Vilnius
+# News board — Thu 17 Dec 19:06 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **83** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
   - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
-  - 3 outlets · first report 37 h ago · YT best: ABC News 655K in 9.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
-- **82** 🇺🇸 📹 **CNBC anchor turns down Warren Buffett will money** — A CNBC anchor made headlines after revealing she was named in Warren Buffett's will and decided to turn down the money.
-  - Angle: CNBC Anchor Turns Down Millions Named in Warren Buffett's Will · Show: anchor photos
+  - 3 outlets · first report 38 h ago · YT best: ABC News 655K in 9.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
+- **82** 🇺🇸 📹 **CNBC anchor named in Warren Buffett will** — A CNBC anchor named in Warren Buffett's will publicly turned down the unexpected inheritance money.
+  - Angle: CNBC Anchor Named In Warren Buffett's Will Turns Down The Money · Show: photos and interview
   - 0 outlets · first report 42 h ago · YT best: Inside Edition 1.2M in 25.2h · [news](https://youtu.be/vlT9QC6IDTQ)
 - **60** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 14 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ04tQmt5cENGLXlvQ3RUMWxuNU9PbTZTczhkWnJNb216YjV3ZGNIeGFnc0c4NzBISVd0bmNtOWxUV0xNWUg3Q3Bwa3ZGaGZnWVVLYzBEWC1jeGpzOURkdHU1WEpENDlOVERlUFk5U2RuWFNnU3R3dDRSTmM1SmpwUlJvVHQxUVFNa013Z05GUVdpN2tDSnJPU0dxeVo3cGhWdDNyZdIBrAFBVV95cUxPYndINkRXekIzSHF3TDhTUmVCQ3VfR0Q1NG5EcjllN01kaVhWR28xdHlWVHZLTmtVNXR6clpRN1djdWlVdkR4LUp1ZDg2TE90bGVWR1lqVHZVWEhGYVhVenNLcjlleVl5blFVRnFBV2RSNGZoakp0Q3lQc2lPeHZmUnIzdlRyQktHVTMxWXJiUmxVWUUxVk82a1FxVkNVWkloRUF0U3cxNHBKRklV?oc=5)
 - **53** **Sex Pistols star hospitalized** — Sex Pistols star Steve Jones, 71, was rushed to the hospital with health issues minutes before a scheduled stage appearance.
   - Angle: Sex Pistols Guitarist Steve Jones Rushed to Hospital, Canceling Gig · Show: archive band photos · Next: hospital health update
-  - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
+  - 7 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
 - **51** 📹 **Home and Away actor Dan Ewing charged with rape** — Former Home and Away star Dan Ewing appeared in court charged with 27 offences including rape and torture.
   - Angle: Former Home and Away Star Dan Ewing Charged With 27 Rape and Torture Offences · Show: court appearance · Next: Court hearing
   - 11 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2tDYXZmN1NjRG5YUTNTZlBhczZYb3FsUkp3UEMyS0NuN3Q5YW9RNEZBU0ptU01mSDdkcnI4ZVVRY19FRW5yOHlyX1pVblRaeVBZRmNEbmZwME53dWdFSXg2ZmRoaHFtVGh0NWFTTWFqZnhkRlB4dHJ2QXgwdHJtYjdUdUgwSmI1UFpHV0I1Uk9ibktxVldlRFJYQVJmOS0xc0I1RlBzajNJdFRXTzh3Y3VZRWprWjFnQVFuRXZHcFdFTjdfaU5uLXJRVTEzQXowNUdQa0Q4NnNDd2t3U2VRRlBJM0ZvMGM1YjdtN3FaQkxpc0h3a1R4eHluZXNJNVJnNHdwaVVB0gGLAkFVX3lxTE9sVTdxZHFzV0gzczVTRXVic04xam9Ick9BeFpMWDQ5enRFY3JIZWhqUUp1OU04cmpaZnFpT3lIek00LUpJMnVRNlZEZ0JkSXZySzVMZjJ5ajNUc0FyaDdua292TkVIc0prQzZUWFRNSkYyV3BjTkF4aHlPUnZPTEtxY1d6VEtLQnZQMW5KM0ZadlVIQU5mSWVWcGNvTUxuYWZDUHVrRE9FTE53U1JpSUhzNmlmQmFoSWZmQ0JXa2J0d3BNZ2pGRTZYTUY2eXhwbUxsclhjRVJzNmtHUHU3T0VHWFFEZ1VBWWQyYVZYZl9TSjUwdU1YZlVYc3k0cjRnX3o5SDR0a2dwcExfQQ?oc=5)

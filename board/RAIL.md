@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 18:57 Vilnius
+# News board — Thu 17 Dec 19:06 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **58** 🇺🇸 📹 **San Luis firefighter train crash** — A San Luis, Arizona firefighter died after a train collided with his vehicle.
   - Angle: San Luis Firefighter Dies After Train Crashes Into His Vehicle · Show: crash scene · Next: Police investigation findings
-  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
+  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFVYOURhN3RBNzFNMUloUEVabE55RktJRnF6QkFIYkZLaXBKVDF5cW9Lb0VPSENSNHNHOVhtQUxvRGprckxPR3ZZa1Qtek5Vc3ZqYUZMaTdLQ2lxSWpmejljNzYyVWJQbGhGZk9hSmJjeTlBNkdvNnlYTHpWdEJFZ3ozUkdYQkxhVUdZTHVsU3FTX0dOYlROaEVVUlVMVHR4bnlaZFRORWpZa2JubnBHek5LUGtpT3p3V2pHUHNPZ2p4elJnRlRlU2N3Zw?oc=5)
 - **55** 🇺🇸 **Chambersburg woman charged in fatal train collision** — A Chambersburg woman was charged following a fatal train collision in Antrim Township.
   - Angle: Chambersburg Woman Charged Following Fatal Train Collision in Antrim Township · Show: crash scene photos · Next: court appearance
   - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUhSX0ZFbHBGMzh3TTRkQ2lJS3ltd3dsbHVTTDYyQUR5MTRySC02SW1FT1dpOVh2NTVkbHE4bHc0RXBhUWdnV2huaDBSSjh0MDJOLVFiUlZKSWZZTGlnQWxnbzgwdW1VaTY5Z1VrU19GelNndHhzN3VkZ1U2WEZGbmp6Qzl5RWRDX2JaRGo3MlQ0R0oxcUZwSGNNMThhVXJhT1E?oc=5)

@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 18:57 Vilnius
+# News board — Thu 17 Dec 19:06 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **67** 🇺🇸 **Montana hiker fatal grizzly attack voicemail** — A Montana hiker left a final voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search team photos · Next: Wildlife service report
-  - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
+  - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
 - **52** 🇺🇸 📹 **Humpback whale at Jones Beach** — A dead humpback whale washed ashore at Jones Beach, believed to be struck by a ship in the second such incident in a week.
   - Angle: Dead Humpback Whale Washes Ashore at Jones Beach · Show: whale on beach aerials · Next: Necropsy results
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTR4QnpNTXp0d0d5Qkdlb1JPVXZFX0wweFlaekhibDdvV1JsRzhmeVpibjBEUDNGeWVkNF9PS09LZkJLY2g5R3ZfVHRvWVFQbjl1N1VMNldQck82QVNxWWdfVGxULS1MaW54cnd1UUJTb1g2V1RTN3YwUFRtZVQ5X1F1QTl5blZHRVVpMkFSQUhORWM?oc=5)
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3BpbFU3Uzd5dzZoQWJRRUE5RHdKX0NTM0lKM1NmYk5pR3ZoSFU4S2xJYWY2YjRkOHRreElKWnotaU1DQWswTkNFT2Q2azF5U253RHh4aTVJRU5sVHJBaHZNNmpBU2dSRDdEcjFCZEloalNCYzMxNXlKY2YwMkEtZzMxcVdlZkpXaDc5WGZOYVdycDJ1QkVWZk1jXzZfamVkTXpHcWZZd3ZxOVlLNGhEc3l1MUhPc1VLTWRPZ25HblhPODVhVUVPcmxyX0fSAdIBQVVfeXFMTS1zQ3VzbnplTjYxOG5zZVZwa1E2aGtuSTNOTTRwMWZXWTZqeTNCUTVpY1o3VTlOZXNYR0tONEdkMmFwT2tRbjNQWl9OM0liWV9nNV93Qi1Jb2RlTi1aRVEwM3JjYTNmNlIwQlBmR3JZSXM5cU1tTXpCcWppak5wckpYaXU4RE1XVnRIeVVFUlh3X21Da0g2N1VwNFRpd0txUXpOYzdUUXRjYVF0U2FVcXhHeHI3LWlDaDZMYmJWeXRyNEk4OXprNXpKc2dGUkVpZUl3?oc=5)
 - **46** **Fitzroy Island crocodile attack** — A 23-year-old woman was hospitalized after being attacked and bitten by a crocodile while swimming off Fitzroy Island in Australia.
   - Angle: 23-Year-Old Woman Hospitalized After Crocodile Attack at Fitzroy Island · Show: hospital and beach photos · Next: Queensland wildlife department report
-  - 15 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdE5QQjR2NGJnb3NKX0dyeGE2bTFLTmhNdmF4bENoSXcyenlwYmRhWHBxT0QzMDlqYmJpWWd1SEhsSDRwcENiSlVVa25kTnVDd0JIMkxfSGdCWW1nOHc2dWVKUzBSZWtkV01YUFRmT2JrR19BeE91ZFNiZDF4VVdHcjlBVkhMVG8?oc=5)
+  - 15 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdE5QQjR2NGJnb3NKX0dyeGE2bTFLTmhNdmF4bENoSXcyenlwYmRhWHBxT0QzMDlqYmJpWWd1SEhsSDRwcENiSlVVa25kTnVDd0JIMkxfSGdCWW1nOHc2dWVKUzBSZWtkV01YUFRmT2JrR19BeE91ZFNiZDF4VVdHcjlBVkhMVG8?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger recaptured** — A tiger that escaped from Chennai's Vandalur Zoo was recaptured after an eight-day search utilizing rescue drones and elephants.
   - Angle: Escaped Tiger Recaptured After 8-Day Search Near Vandalur Zoo · Show: zoo rescue search · Next: Internal zoo security review
   - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)

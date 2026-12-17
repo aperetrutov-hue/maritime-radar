@@ -1,5 +1,5 @@
 {
- "ai_calls": 460,
+ "ai_calls": 450,
  "alerts": [],
  "blocked": [
   {
@@ -598,18 +598,28 @@
    "title": "Four Crew Missing After Tanker Sinks Near Djibouti Following Attack"
   },
   {
-   "conf": 100,
-   "reason": "Tanker hit by projectile strike in a conflict zone near Djibouti",
-   "title": "Tanker Lilac sinks off Djibouti after projectile strike; up to 7 missing"
-  },
-  {
-   "conf": 100,
-   "reason": "Indian Navy searching for missing crew after attack on tanker Lilac",
+   "conf": 95,
+   "reason": "Tanker attack and sinking off Djibouti connected to regional armed conflict",
    "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti"
   },
   {
+   "conf": 95,
+   "reason": "Projectile strike on tanker in a conflict zone",
+   "title": "Tanker Lilac sinks off Djibouti after projectile strike; up to 7 missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Oil tanker sinking following an attack in a conflict zone",
+   "title": "Two Indian Seafarers Missing After Oil Tanker Sinks Off Djibouti"
+  },
+  {
+   "conf": 95,
+   "reason": "Ship sinking in the Gulf of Aden due to conflict",
+   "title": "Two Indians Missing After Ship Sinks in Gulf of Aden"
+  },
+  {
    "conf": 100,
-   "reason": "Multiple oil tankers hit by strikes during ongoing armed conflict with Iran",
+   "reason": "Multiple oil tanker strikes by Iran in an ongoing armed conflict",
    "title": "Iran Hits at Least Eight Oil Tankers in a Day"
   }
  ],
@@ -2549,27 +2559,34 @@
   {
    "breaking": false,
    "score": 15,
-   "story": "windstar-french-polynesia-anniversary",
-   "title": "Windstar marks 40 years in French Polynesia with expanded sailings",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 25,
    "story": "dca-mid-air-crash-safety",
    "title": "Congress passes aviation safety reform bill based on DC midair collision",
    "us": true
   },
   {
    "breaking": true,
-   "score": 20,
-   "story": "highway-72-bridge-strike",
+   "score": 10,
+   "story": "highway-72-arvada-bridge-hit",
    "title": "Highway 72 in Arvada to stay closed for days after semi hits bridge",
    "us": true
   },
   {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB: Crashed Learjet was falling 50,000 feet per minute",
+   "us": true
+  },
+  {
    "breaking": true,
-   "score": 55,
+   "score": 10,
+   "story": "indiana-road-rage-arrest",
+   "title": "Trucker arrested after road rage incident in Indiana",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
    "story": "woods-hole-vessel-flooding-rescue",
    "title": "Coast Guard rescues four fishermen off Woods Hole after vessel was ‘taking on water’",
    "us": true
@@ -2577,9 +2594,9 @@
   {
    "breaking": false,
    "score": 40,
-   "story": "cuba-lost-shipwreck-vikings",
+   "story": "cuba-lost-wreck-vikings",
    "title": "Did the Vikings reach Cuba hundreds of years before Columbus? A lost wreck in Cuba could offer clues.",
-   "us": true
+   "us": false
   },
   {
    "breaking": false,
@@ -2587,6 +2604,13 @@
    "story": "port-hedland-bypass-channel",
    "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "holland-america-european-cruises-2028",
+   "title": "HAL-Holland America Line announces year-round European cruises for 2028-2029",
+   "us": true
   },
   {
    "breaking": false,
