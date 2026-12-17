@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 127,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,21 @@
    "conf": 85,
    "reason": "Chinese-flagged ship sinks in the Gulf of Aden, a high-risk zone for Houthi militant attacks related to the ongoing Middle East conflict.",
    "title": "Two Indian nationals missing after Chinese-flagged ship sinks in Gulf of Aden: Shipping Minister"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile attack on a commercial bulk carrier off Djibouti",
+   "title": "Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker sunk by projectile strike in conflict-affected region",
+   "title": "Tanker Sinks After Projectile Strike Off Djibouti, Multiple Casualties Reported"
+  },
+  {
+   "conf": 100,
+   "reason": "Israeli military strike on a UN post in an active conflict zone",
+   "title": "What We Know About the Israeli Strike on a UN Post in Syria That Killed Peacekeepers"
   }
  ],
  "items": [
@@ -855,6 +870,62 @@
    "story": "gabriel-house-fire-charges",
    "title": "Gabriel House owners facing criminal charges after deadly fire",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nurse-killed-in-crash-investigation",
+   "title": "22-year-old Mecosta County driver hospitalized with significant head injury after crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "suriname-coast-guard-smugglers-rescue",
+   "title": "Suriname Seizes 6,268 Kg of Suspected Cocaine From Drifting Narco-Sub",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "panama-canal-bull-shark",
+   "title": "A bull shark was caught in Panama Canal waters—scientists say it may signal a weakening freshwater barrier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "aidan-kearney-bail-violation",
+   "title": "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sinton-crossover-stop-signs",
+   "title": "New four-way stop signs at deadly TX 89, US 77 crossover near Sinton",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tallin-christmas-market",
+   "title": "Tallin Christmas Market Old Town",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "alaska-100th-anniversary-cruise",
+   "title": "Video: 100th anniversary cruise to Alaska a voyage to remember",
+   "us": false
   }
  ],
  "learned": [

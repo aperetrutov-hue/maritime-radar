@@ -451,6 +451,35 @@
   "topic": "AIDA Cruises booking system outage",
   "us": false
  },
+ "aidan-kearney-bail-violation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-17T05:28:46+00:00",
+  "headlines": [
+   "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T05:28:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzVzYjF6MUdWQkJ2QVNrbmJaQkNodUV2Z3hYRVRubWZXeERoTGluZ0tXd2JCLVJuSXhvNzd5VkJNZzZ6Zk0xTWlJSjV1ZVdiR3RiRFExdjNtcnlxQVJKV0cxVnZtb0ZBd016Uld0ZlRIMUVqRjVLQ3VsTjZtVDVIVHktb0YybWczMWlFSzdiVUlueVlPYmFGR1AtaHUxaFZOTFJzem5WUzFoZGpHM25sTGlaWQ?oc=5",
+   "published": "2026-12-16T17:10:00+00:00",
+   "title": "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzVzYjF6MUdWQkJ2QVNrbmJaQkNodUV2Z3hYRVRubWZXeERoTGluZ0tXd2JCLVJuSXhvNzd5VkJNZzZ6Zk0xTWlJSjV1ZVdiR3RiRFExdjNtcnlxQVJKV0cxVnZtb0ZBd016Uld0ZlRIMUVqRjVLQ3VsTjZtVDVIVHktb0YybWczMWlFSzdiVUlueVlPYmFGR1AtaHUxaFZOTFJzem5WUzFoZGpHM25sTGlaWQ?oc=5",
+  "names": [
+   "Aidan Kearney"
+  ],
+  "one_line": "Aidan Kearney was taken into custody and jailed following a bail violation.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation",
+  "topic": "Aidan Kearney jailed bail violation",
+  "us": true
+ },
  "aidaperla-rolling-stone-music-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -665,6 +694,33 @@
   ],
   "title": "Two Alang Ship Recycling Yards In India Win EU Member State Backing For European List",
   "topic": "Alang ship recycling yards EU list",
+  "us": false
+ },
+ "alaska-100th-anniversary-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T05:28:46+00:00",
+  "headlines": [
+   "Video: 100th anniversary cruise to Alaska a voyage to remember"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T05:28:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUlFWdXdRNmloOVdyT093NnBoczhuU0dwRmxnQVhjWXVkaEhRek4waUthRWZONndFQjdhakJRWDhfY0Q0aDZTbVU3eEt3cUlOaklVTjNoNDBNSG02S2RhQWVsUUdCOFhRaDVQVWozNy1WVFpxTHpz?oc=5",
+   "published": "2026-12-16T08:38:34+00:00",
+   "title": "Video: 100th anniversary cruise to Alaska a voyage to remember"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUlFWdXdRNmloOVdyT093NnBoczhuU0dwRmxnQVhjWXVkaEhRek4waUthRWZONndFQjdhakJRWDhfY0Q0aDZTbVU3eEt3cUlOaklVTjNoNDBNSG02S2RhQWVsUUdCOFhRaDVQVWozNy1WVFpxTHpz?oc=5",
+  "names": [],
+  "one_line": "A commemorative look at a special 100th-anniversary cruise voyage to Alaska.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Vancouver Sun"
+  ],
+  "title": "Video: 100th anniversary cruise to Alaska a voyage to remember",
+  "topic": "100th anniversary Alaska cruise",
   "us": false
  },
  "albany-apartment-tower-utility-issue": {
@@ -27139,7 +27195,7 @@
   "alerted": "2026-12-13T17:35:22+00:00",
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-14T11:47:18+00:00",
+  "brk_at": "2026-12-17T05:28:46+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 72,
@@ -27149,14 +27205,15 @@
    "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
    "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
    "Norwegian Aqua turns around to rescue a boater in the Bahamas",
-   "Norwegian Aqua Reportedly Rescues Stranded Boater In The Bahamas"
+   "Norwegian Aqua Reportedly Rescues Stranded Boater In The Bahamas",
+   "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat"
   ],
   "hot": "norwegian-aqua-rescues-stranded-boater",
-  "last_seen": "2026-12-14T11:47:18+00:00",
+  "last_seen": "2026-12-17T05:28:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2pvbmh5eFRKNFBjOTZrVHZORk1YWUpJSVRPTW81M1VxQlhZOXhhZHFuVmNFbTFDRm9GU2JwSTh3TUpHR3M2d29xTE8tQXN1c2dPYlgtR1pJbENENVJyZ2dGWjJMaFRtMzFCNzhWYVFzWW9yNnJEbUdjQWM5OWFiTU95NTlJSHd5Q1ZlU0l0aTFFWVNxRDdQaFVZVQ?oc=5",
-   "published": "2026-12-14T08:05:47+00:00",
-   "title": "Norwegian Aqua turns around to rescue a boater in the Bahamas"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWNQWlBFY2dfSFFxRmRZaE1xQVNvVmpXZ2lxUVN3TW5XTFE4U2RPUzlVc3lqdC1QRXA3V3kwdjB4TWkybUpIOGVwWVNsWGd6aUVqQTN0MWVCbXJpNVlMUkROZE5HRGprLVRiYXJmWDQ1VnBMV0liU2xQUVFUXzlDSTZFa1ZXWHcwR3VJV1pvb0p6T1ZGdlNN?oc=5",
+   "published": "2026-12-17T04:03:00+00:00",
+   "title": "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWVZNWw5ZFBvbHY3RktSQm5WTk9fT2hpalpNaldySGJmYUJUNUhFVlJNWUVUeVBoZ2s0LV9BWFBwQ3ZpQVp4cEx0OVRtbFFJcGlUczdURE5CV0Z6UHdRYmdqSHduU19GM0EzdnJSUzVSMEZVSlR2Ri1JcnJQeTNSWEZLY1dxMlJIa2J3WEhQZGhPSG83VEtnclNHSzRGOFNmNFZLWS13WG16X00?oc=5",
   "names": [
@@ -27165,13 +27222,8 @@
   "one_line": "The cruise ship Norwegian Aqua used its lifeboat to rescue a stranded boater near Great Stirrup Cay.",
   "recent": [
    {
-    "published": "2026-12-14T08:05:47+00:00",
-    "source": "Pirates and Princesses",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T04:07:04+00:00",
-    "source": "Cruise Addicts",
+    "published": "2026-12-17T04:03:00+00:00",
+    "source": "https://travelhost.com/",
     "trade": false
    }
   ],
@@ -27181,7 +27233,8 @@
    "Wisevoter",
    "Cruise Fever",
    "Pirates and Princesses",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "https://travelhost.com/"
   ],
   "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
   "topic": "Norwegian Aqua rescues stranded boater",
@@ -27813,17 +27866,20 @@
  "nurse-killed-in-crash-investigation": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T05:28:46+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-16T22:03:12+00:00",
   "headlines": [
-   "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says"
+   "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says",
+   "22-year-old Mecosta County driver hospitalized with significant head injury after crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T22:03:12+00:00",
+  "last_seen": "2026-12-17T05:28:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMW1qQ1pybFY2UE4yLUc4OC1pNHhYSzdvdktIUV9wYWhfMzBRYW1WcHJaR2dCblBQcHVqMmRrUk1mUl9mVHRuM1lKRVJ3ekpOc1gyUFpXSW8xM1NKM0FDR3Y0RF84THVybDNlRW1lZDZaUVJKdjYyb2IybWhmY2ltM1VwWm1MVGQ3VjRCZDd3MjdRTEI5UWRSa2RWLURYeGtsWExVYlhCNVI3QktESWN2M2dQNUVKakZxOGxPSllrM1F5NXN0Wnc?oc=5",
-   "published": "2026-12-16T19:57:29+00:00",
-   "title": "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGtKR0F1eGZla2dlV01sZXRfRVRuSDNjOW1fMkhKajJEOEV2Y1U4Nnotc2dvQkJrZkJRQ09rdUhZR1M1ZkV6dmVnQVpzU1ZINmcxSTgzcEdFYjNGUzJ5R2tzbE96RzMyNUN5dXRWUlB4VDlzb04xYkNmeHRQLWpscUFSaFUxNkJnT05ienRCdElnTFlocUstVkE2UHZwR3hZX0MtUVZmSDdDa1pYeVFUR0NhZUMyRVIxaFUxU1hrYmxpS0ZBZnZoalV1VEZpM19tOS1vZUxNdw?oc=5",
+   "published": "2026-12-17T01:43:51+00:00",
+   "title": "22-year-old Mecosta County driver hospitalized with significant head injury after crash"
   },
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMW1qQ1pybFY2UE4yLUc4OC1pNHhYSzdvdktIUV9wYWhfMzBRYW1WcHJaR2dCblBQcHVqMmRrUk1mUl9mVHRuM1lKRVJ3ekpOc1gyUFpXSW8xM1NKM0FDR3Y0RF84THVybDNlRW1lZDZaUVJKdjYyb2IybWhmY2ltM1VwWm1MVGQ3VjRCZDd3MjdRTEI5UWRSa2RWLURYeGtsWExVYlhCNVI3QktESWN2M2dQNUVKakZxOGxPSllrM1F5NXN0Wnc?oc=5",
   "names": [],
@@ -27833,15 +27889,21 @@
     "published": "2026-12-16T19:57:29+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T01:43:51+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "CTV News"
+   "CTV News",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Nurse killed in crash involving off-duty police officer was not a pedestrian, IIO says",
   "topic": "Nurse killed in crash",
-  "us": false
+  "us": true
  },
  "nyc-ferry-staten-island-collision": {
   "alerted": "2026-12-10T00:13:15+00:00",
@@ -29533,6 +29595,39 @@
   ],
   "title": "Boat operator rescued after motorbanca sinks off Palawan",
   "topic": "Motorbanca sinks off Palawan",
+  "us": false
+ },
+ "panama-canal-bull-shark": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T05:28:46+00:00",
+  "headlines": [
+   "A bull shark was caught in Panama Canal waters—scientists say it may signal a weakening freshwater barrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T05:28:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMTdfMW1sRm1nbzhncmt0aElqdWQ5d3BsYmVQUEJwUHp2Vl81TEExaEhYRm1YZHZOaUJxblJXU3NaUXdaQmk4TWh1QzhuM0d5SFByRFg3bFBoelBESHRYdERjVlo5TllqdWN0RnVjejR2eFoyemRGU3pIWUhTSkpSTVJxS3c?oc=5",
+   "published": "2026-12-17T05:13:10+00:00",
+   "title": "A bull shark was caught in Panama Canal waters—scientists say it may signal a weakening freshwater barrier"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMTdfMW1sRm1nbzhncmt0aElqdWQ5d3BsYmVQUEJwUHp2Vl81TEExaEhYRm1YZHZOaUJxblJXU3NaUXdaQmk4TWh1QzhuM0d5SFByRFg3bFBoelBESHRYdERjVlo5TllqdWN0RnVjejR2eFoyemRGU3pIWUhTSkpSTVJxS3c?oc=5",
+  "names": [],
+  "one_line": "Scientists note that a bull shark caught in Panama Canal waters may signal a weakening freshwater barrier.",
+  "recent": [
+   {
+    "published": "2026-12-17T05:13:10+00:00",
+    "source": "Latin Times",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Latin Times"
+  ],
+  "title": "A bull shark was caught in Panama Canal waters—scientists say it may signal a weakening freshwater barrier",
+  "topic": "Bull shark Panama Canal",
   "us": false
  },
  "panama-canal-el-nino-2027": {
@@ -35219,6 +35314,33 @@
   "topic": "Air lubrication system power savings",
   "us": false
  },
+ "sinton-crossover-stop-signs": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T05:28:46+00:00",
+  "headlines": [
+   "New four-way stop signs at deadly TX 89, US 77 crossover near Sinton"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T05:28:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzZodGxxdS0wYkpITnVPNXJqUnpxVFhEdTNLSV9WTFdrMm9EblhUZnhQUTRweEpmakpFdG9vRHBjdzBOc2dsMUh5bzYzME5IUU1zUzJScEgzem1RQmRkRkFOcVAxMGtDbXhyTU5xS250N0gzUmpvVGlTMEVmT25JRnpxRHJXSVBjYzRVa241VEl0OGg5Q3lDYWF4V3dlNWltZEN3YVREaU45ZjZTTm5fQ2hNeEg5eUNvc1M1OXVjZUZobXUz?oc=5",
+   "published": "2026-12-16T12:06:54+00:00",
+   "title": "New four-way stop signs at deadly TX 89, US 77 crossover near Sinton"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzZodGxxdS0wYkpITnVPNXJqUnpxVFhEdTNLSV9WTFdrMm9EblhUZnhQUTRweEpmakpFdG9vRHBjdzBOc2dsMUh5bzYzME5IUU1zUzJScEgzem1RQmRkRkFOcVAxMGtDbXhyTU5xS250N0gzUmpvVGlTMEVmT25JRnpxRHJXSVBjYzRVa241VEl0OGg5Q3lDYWF4V3dlNWltZEN3YVREaU45ZjZTTm5fQ2hNeEg5eUNvc1M1OXVjZUZobXUz?oc=5",
+  "names": [],
+  "one_line": "New four-way stop signs have been installed at a dangerous highway crossover near Sinton, Texas.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "New four-way stop signs at deadly TX 89, US 77 crossover near Sinton",
+  "topic": "New stop signs Sinton crossover",
+  "us": true
+ },
  "sister-bay-liberty-grove-fire": {
   "alerted": null,
   "big_sent": false,
@@ -37009,33 +37131,42 @@
  "suriname-coast-guard-smugglers-rescue": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T05:28:46+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days"
+   "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
+   "Suriname Seizes 6,268 Kg of Suspected Cocaine From Drifting Narco-Sub"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T20:16:05+00:00",
+  "last_seen": "2026-12-17T05:28:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNsRzdHeGxTdWNGaUEtX1RUaDBJelAyZ3FtRlJpSEFPVm1FVklSUzFETm51eUJSb1ZLTHVDNlItMjk2ZmYzWkx0VFRMMWVhTjZJaXg4WVc5U2d3M3BpdHY0LXIwbHptSTFjT1Rud3dYNHhBTUQ1aWZuWU90d1BaSFNORjdlQ0RjODFnUFlWRWM2SjJrUTJZVGZoVEZ5S1V5N3QzMUxpZ0ViUQ?oc=5",
-   "published": "2026-12-16T20:00:00+00:00",
-   "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGRXRnBkU2FvQWU2Nm9HOV9lR2pvVmdBeFNXSmdhc09kN0Z2aG04eHMzcnVMRUxXaUk2WkMtREJ0dWVhUl9IVndsU2VNLUJaQmpHR0c4WkF3eThOaUR1S0E3WWZWY1RXZU5DcDZmMkhBSlhTTndPd1lZN3JsNUtxeDFDNFUxSzBrNFczWg?oc=5",
+   "published": "2026-12-17T05:14:40+00:00",
+   "title": "Suriname Seizes 6,268 Kg of Suspected Cocaine From Drifting Narco-Sub"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNsRzdHeGxTdWNGaUEtX1RUaDBJelAyZ3FtRlJpSEFPVm1FVklSUzFETm51eUJSb1ZLTHVDNlItMjk2ZmYzWkx0VFRMMWVhTjZJaXg4WVc5U2d3M3BpdHY0LXIwbHptSTFjT1Rud3dYNHhBTUQ1aWZuWU90d1BaSFNORjdlQ0RjODFnUFlWRWM2SjJrUTJZVGZoVEZ5S1V5N3QzMUxpZ0ViUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGRXRnBkU2FvQWU2Nm9HOV9lR2pvVmdBeFNXSmdhc09kN0Z2aG04eHMzcnVMRUxXaUk2WkMtREJ0dWVhUl9IVndsU2VNLUJaQmpHR0c4WkF3eThOaUR1S0E3WWZWY1RXZU5DcDZmMkhBSlhTTndPd1lZN3JsNUtxeDFDNFUxSzBrNFczWg?oc=5",
   "names": [],
-  "one_line": "The Suriname Coast Guard rescued drug smugglers who had been left adrift at sea for 20 days.",
+  "one_line": "Authorities in Suriname seized 6,268 kilograms of suspected cocaine from a drifting narco-sub.",
   "recent": [
    {
     "published": "2026-12-16T20:00:00+00:00",
     "source": "The Maritime Executive",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T05:14:40+00:00",
+    "source": "Latin Times",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 55,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Latin Times"
   ],
-  "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
+  "title": "Suriname Seizes 6,268 Kg of Suspected Cocaine From Drifting Narco-Sub",
   "topic": "Suriname Coast Guard rescues drug smugglers",
   "us": false
  },
@@ -37351,6 +37482,39 @@
   ],
   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
   "topic": "Taiwan vaccine smuggling ring",
+  "us": false
+ },
+ "tallin-christmas-market": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T05:28:46+00:00",
+  "headlines": [
+   "Tallin Christmas Market Old Town"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T05:28:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnFhRXkycEtSRnJ1NnZPUHlqVk1iUVlsdTBqeW5VcVgtYlJlRzhWTUhINE9fdHc1NUlfRTVFUGxQemJrQ2hnZ2RIVExvczRIang3TzhUei1HdVhwb1FwTlFGTFJVT3N0S0dOM1lRZzRSTDQ5MmZBWnd4TllQS19VZHZRSWRHTFEteThOSkxoMjdxWnJHNUFKNVhB?oc=5",
+   "published": "2026-12-17T00:12:50+00:00",
+   "title": "Tallin Christmas Market Old Town"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnFhRXkycEtSRnJ1NnZPUHlqVk1iUVlsdTBqeW5VcVgtYlJlRzhWTUhINE9fdHc1NUlfRTVFUGxQemJrQ2hnZ2RIVExvczRIang3TzhUei1HdVhwb1FwTlFGTFJVT3N0S0dOM1lRZzRSTDQ5MmZBWnd4TllQS19VZHZRSWRHTFEteThOSkxoMjdxWnJHNUFKNVhB?oc=5",
+  "names": [],
+  "one_line": "A look at the historic Christmas market in Tallinn's Old Town.",
+  "recent": [
+   {
+    "published": "2026-12-17T00:12:50+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Tallin Christmas Market Old Town",
+  "topic": "Tallin Christmas Market Old Town",
   "us": false
  },
  "tampa-surplus-store-demolition": {
