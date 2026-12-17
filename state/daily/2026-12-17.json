@@ -1,5 +1,5 @@
 {
- "ai_calls": 308,
+ "ai_calls": 310,
  "alerts": [],
  "blocked": [
   {
@@ -1975,6 +1975,55 @@
    "story": "bilgin-170-tamasha-superyacht",
    "title": "On board first Bilgin 170 superyacht Tamasha with \"party mode\" sundeck",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "south-carolina-car-crash-tree",
+   "title": "Driver killed when car runs off South Carolina road and hits tree, cops say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "prysmian-cable-laying-vessel-alessandro-volta",
+   "title": "Prysmian Takes Delivery of Giant VARD-Built CLV Alessandro Volta",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "tampa-ebicycle-crash",
+   "title": "Man hospitalized following e-bicycle crash in Tampa, investigation underway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i-20-traffic-crash",
+   "title": "First Alert Traffic: Crash on I-20 causing heavy delays",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "historic-pedicab-tour",
+   "title": "Historic Pedicab Tour Hits The Streets",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dan-ewing-court-hearing",
+   "title": "Dan Ewing Court Hearing: Why the Magistrate Refused Bail and What Comes Next",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "ss-united-states-reef",
+   "title": "With The Sinking Of The SS United States, Is The Ocean Liner Era Over?",
+   "us": true
   }
  ],
  "learned": [
