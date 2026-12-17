@@ -1,11 +1,11 @@
-# News board — Thu 17 Dec 21:32 Vilnius
+# News board — Thu 17 Dec 22:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **72** 🇺🇸 📹 **Pennsylvania measles outbreak deaths** — Pennsylvania reports 2 new measles-associated deaths, raising the state toll to 11 and national total to 20.
   - Angle: Pennsylvania Measles Outbreak Death Toll Rises to 11 · Show: hospital and charts · Next: CDC update on national measles numbers
-  - 64 outlets · first report 29 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
+  - 64 outlets · first report 30 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
 - **61** 🇺🇸 **Pennsylvania measles outbreak deaths** — Pennsylvania reported two new measles deaths, bringing the state's total to 11 and the national total to 20 amid a growing outbreak near 2,000 cases.
   - Angle: Pennsylvania Reports 2 New Measles Deaths as National Total Climbs to 20 · Show: hospital exterior photos · Next: CDC health advisory update
   - 34 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5)

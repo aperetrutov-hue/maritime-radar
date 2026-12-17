@@ -1,5 +1,5 @@
 {
- "ai_calls": 495,
+ "ai_calls": 498,
  "alerts": [],
  "blocked": [
   {
@@ -3098,6 +3098,13 @@
    "score": 20,
    "story": "coast-guard-operation-renew",
    "title": "Coast Guard announces Operation RENEW 2027 to maintain heating oil supply",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "mississippi-river-tanker-allision",
+   "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
    "us": true
   }
  ],
