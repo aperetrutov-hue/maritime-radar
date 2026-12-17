@@ -1,5 +1,5 @@
 {
- "ai_calls": 468,
+ "ai_calls": 469,
  "alerts": [],
  "blocked": [
   {
@@ -2837,6 +2837,48 @@
    "story": "beached-vessel-officers-suspended",
    "title": "Beached vessel’s officers suspended",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "terminator-2-critical-praise",
+   "title": "Why Critics and Arnold Schwarzenegger Both Praise Terminator 2: Judgment Day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "massachusetts-car-collision-death",
+   "title": "Siobhan Hoffman Obituary Reports: Massachusetts Car Collision Death Remains Unconfirmed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mozambique-navy-first-frigate-china",
+   "title": "China Supplies First Frigate for Mozambique's Navy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "hagland-shipping-pollux-delivery",
+   "title": "Hagland Shipping launches sixth self-unloading bulk carrier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
+   "us": true
   }
  ],
  "learned": [

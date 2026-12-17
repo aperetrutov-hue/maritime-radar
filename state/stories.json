@@ -14030,34 +14030,47 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T16:27:46+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-17T18:23:56+00:00",
+  "brk_score": 85,
+  "checked_old": null,
   "first_seen": "2026-12-17T16:27:46+00:00",
   "headlines": [
-   "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting"
+   "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
+   "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
+   "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting"
   ],
-  "hot": null,
-  "last_seen": "2026-12-17T16:27:46+00:00",
+  "hot": "florida-mom-missing-before-cruise",
+  "last_seen": "2026-12-17T18:23:56+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/17/us-news/florida-mom-vanishes-before-family-cruise-cops-reveal-last-sighting/",
-   "published": "2026-12-17T16:11:22+00:00",
-   "title": "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting"
+   "link": "https://nypost.com/2026/12/17/us-news/chilling-final-text-florida-mom-sent-son-before-vanishing-before-family-cruise/",
+   "published": "2026-12-17T18:23:20+00:00",
+   "title": "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
   },
   "link": "https://nypost.com/2026/12/17/us-news/florida-mom-vanishes-before-family-cruise-cops-reveal-last-sighting/",
   "names": [],
-  "one_line": "A Florida mother vanished hours before she was scheduled to leave on a family cruise.",
+  "one_line": "A Florida woman mysteriously disappeared just hours before she was scheduled to go on a family cruise.",
   "recent": [
+   {
+    "published": "2026-12-17T16:11:22+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   },
+   {
+    "published": "2026-12-17T18:23:20+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
+   },
    {
     "published": "2026-12-17T16:11:22+00:00",
     "source": "NY Post tag cruises",
     "trade": true
    }
   ],
-  "score": 45,
+  "score": 85,
   "sources": [
    "NY Post tag cruises"
   ],
-  "title": "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
+  "title": "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
   "topic": "Florida mom vanishes before family cruise",
   "us": true
  },
@@ -16441,6 +16454,41 @@
   ],
   "title": "28 dead as Ha Long Bay tourist boat capsizes",
   "topic": "Ha Long Bay boat capsize",
+  "us": false
+ },
+ "hagland-shipping-pollux-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:23:56+00:00",
+  "headlines": [
+   "Hagland Shipping launches sixth self-unloading bulk carrier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:23:56+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/hagland-pollux-bulk-carrier-launch",
+   "published": "2026-12-17T18:14:36+00:00",
+   "title": "Hagland Shipping launches sixth self-unloading bulk carrier"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/hagland-pollux-bulk-carrier-launch",
+  "names": [
+   "Hagland Pollux"
+  ],
+  "one_line": "Hagland Shipping has launched its sixth self-unloading bulk carrier, Hagland Pollux.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:14:36+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Hagland Shipping launches sixth self-unloading bulk carrier",
+  "topic": "Hagland bulk carrier launch",
   "us": false
  },
  "hainan-semi-submersible-hydrogen-platform": {
@@ -24345,6 +24393,41 @@
   "topic": "Marvel Avengers movie casting",
   "us": true
  },
+ "massachusetts-car-collision-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:23:56+00:00",
+  "headlines": [
+   "Siobhan Hoffman Obituary Reports: Massachusetts Car Collision Death Remains Unconfirmed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:23:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkQyNm5sYWNGQ3JuVlliV1RlVUI5ZG0wZnF2VkljRnZONW53ZWo1bExYTkFSZE1NSFgwdjlucXVQV3pXQ0RQVndUTDM2MGo5cFZlRldMU1VwRFVjb1o5azNFclJJY2ZxcW9oQk1SSDJaTEp6NmdNeklpbFVQWENteUwtbF9DNDhOTzNQWnFUTi1yazJVSWlLLXFZYUl3UE01S2pnMk45VmV3X0hwcTJhTTRB?oc=5",
+   "published": "2026-12-17T09:14:36+00:00",
+   "title": "Siobhan Hoffman Obituary Reports: Massachusetts Car Collision Death Remains Unconfirmed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkQyNm5sYWNGQ3JuVlliV1RlVUI5ZG0wZnF2VkljRnZONW53ZWo1bExYTkFSZE1NSFgwdjlucXVQV3pXQ0RQVndUTDM2MGo5cFZlRldMU1VwRFVjb1o5azNFclJJY2ZxcW9oQk1SSDJaTEp6NmdNeklpbFVQWENteUwtbF9DNDhOTzNQWnFUTi1yazJVSWlLLXFZYUl3UE01S2pnMk45VmV3X0hwcTJhTTRB?oc=5",
+  "names": [
+   "Siobhan Hoffman"
+  ],
+  "one_line": "Reports regarding a Massachusetts car collision death remain unconfirmed.",
+  "recent": [
+   {
+    "published": "2026-12-17T09:14:36+00:00",
+    "source": "www.mcgoo.com.au",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "www.mcgoo.com.au"
+  ],
+  "title": "Siobhan Hoffman Obituary Reports: Massachusetts Car Collision Death Remains Unconfirmed",
+  "topic": "Massachusetts car collision",
+  "us": true
+ },
  "master-boat-builders-suderman-young-tug": {
   "alerted": null,
   "big_sent": false,
@@ -26195,6 +26278,39 @@
   ],
   "title": "Two dead and seven missing after fishing vessel sinks off Mozambique",
   "topic": "Fishing vessel sinks off Mozambique",
+  "us": false
+ },
+ "mozambique-navy-first-frigate-china": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:23:56+00:00",
+  "headlines": [
+   "China Supplies First Frigate for Mozambique's Navy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:23:56+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/china-supplies-first-frigate-for-mozambique-s-navy",
+   "published": "2026-12-17T18:22:00+00:00",
+   "title": "China Supplies First Frigate for Mozambique's Navy"
+  },
+  "link": "https://maritime-executive.com/article/china-supplies-first-frigate-for-mozambique-s-navy",
+  "names": [],
+  "one_line": "The Mozambique Navy is set to receive its first frigate delivered from China.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:22:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "China Supplies First Frigate for Mozambique's Navy",
+  "topic": "Mozambique navy first frigate",
   "us": false
  },
  "ms-volendam-amazon-sandbar": {
@@ -39249,6 +39365,41 @@
   ],
   "title": "Video Tennessee nurse, mother of 2 killed by prison inmate: Officials",
   "topic": "Tennessee nurse killed by inmate",
+  "us": true
+ },
+ "terminator-2-critical-praise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:23:56+00:00",
+  "headlines": [
+   "Why Critics and Arnold Schwarzenegger Both Praise Terminator 2: Judgment Day"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:23:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkhJbkVxZExYRVAzREpYOUdXTXJMWUJuNW5STGZHNC1LYjBHY29PYm9PRUxVMFUyaU16YzlibVh4SURBel9FSW5ScUhsOFRpQ3drMG5YTmo5NDhyemh1c0NyaVFRMk1JMTFtNVlvTWU4TU5feU5HOU9odkZJSG1NWHRnUTRoeXZvYi1aMA?oc=5",
+   "published": "2026-12-17T13:30:00+00:00",
+   "title": "Why Critics and Arnold Schwarzenegger Both Praise Terminator 2: Judgment Day"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkhJbkVxZExYRVAzREpYOUdXTXJMWUJuNW5STGZHNC1LYjBHY29PYm9PRUxVMFUyaU16YzlibVh4SURBel9FSW5ScUhsOFRpQ3drMG5YTmo5NDhyemh1c0NyaVFRMk1JMTFtNVlvTWU4TU5feU5HOU9odkZJSG1NWHRnUTRoeXZvYi1aMA?oc=5",
+  "names": [
+   "Arnold Schwarzenegger"
+  ],
+  "one_line": "Critics and Arnold Schwarzenegger praise Terminator 2: Judgment Day.",
+  "recent": [
+   {
+    "published": "2026-12-17T13:30:00+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "AOL.co.uk"
+  ],
+  "title": "Why Critics and Arnold Schwarzenegger Both Praise Terminator 2: Judgment Day",
+  "topic": "Terminator 2 movie praise",
   "us": true
  },
  "terra-nova-antarctica-ship-switch": {
