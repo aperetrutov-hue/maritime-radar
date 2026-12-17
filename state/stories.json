@@ -13018,15 +13018,15 @@
   "breaking": false,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB Reveals Learjet Broke Apart Before Florida Crash",
    "NTSB Finds Learjet 60 Broke Apart Midair in Florida Crash",
    "NTSB Reports Learjet Broke Apart During Florida Crash",
    "Live Florida updates: NTSB preliminary report on Learjet crash that killed 9",
    "NTSB Details Weather Warnings Before Fatal Florida Learjet Crash",
-   "NTSB releases preliminary report on Learjet crash"
+   "NTSB releases preliminary report on Learjet crash",
+   "NTSB Finds Florida Learjet Broke Apart Midair"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T00:57:36+00:00",
+  "last_seen": "2026-12-17T01:07:17+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
    "published": "2026-12-17T00:17:51+00:00",
@@ -13095,6 +13095,11 @@
     "published": "2026-12-17T00:09:32+00:00",
     "source": "NBC 6 South Florida",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T23:34:00+00:00",
+    "source": "Limapagi",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13108,7 +13113,8 @@
    "cwibc.co.id",
    "Demokratis.co.id",
    "Yahoo",
-   "NBC 6 South Florida"
+   "NBC 6 South Florida",
+   "Limapagi"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -31425,42 +31431,6 @@
   "topic": "Vessel interdiction near Puerto Rico",
   "us": true
  },
- "putnam-county-i40-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T01:01:32+00:00",
-  "brk_score": 10,
-  "eff": -48,
-  "first_seen": "2026-12-10T01:01:32+00:00",
-  "headlines": [
-   "Charges pending after crash closes I-40 in Putnam County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T01:01:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUFlMVRqeTJyV0VaTm1NM0d4TFNVR3V6dDZ6LUJtZ3dUQ0ZVZjF4bjZBNjZ5VW9SX0hkaXpNVmstVTlud1FOSVl2YTI1ZU5OdUpwa3k5b05VaXNlUkIwYmRleXVpXzhJTy1nX0MydVc2Wjhucm8tRDEyMkdWY016NHpqM1A2aVJhaW1Kb3dOdTdqTzdvMFFONEZRSnliX29JWFAxeW15bDhkZjIxQnZ3dzVwMjBfaGs?oc=5",
-   "published": "2026-12-09T17:15:55+00:00",
-   "title": "Charges pending after crash closes I-40 in Putnam County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUFlMVRqeTJyV0VaTm1NM0d4TFNVR3V6dDZ6LUJtZ3dUQ0ZVZjF4bjZBNjZ5VW9SX0hkaXpNVmstVTlud1FOSVl2YTI1ZU5OdUpwa3k5b05VaXNlUkIwYmRleXVpXzhJTy1nX0MydVc2Wjhucm8tRDEyMkdWY016NHpqM1A2aVJhaW1Kb3dOdTdqTzdvMFFONEZRSnliX29JWFAxeW15bDhkZjIxQnZ3dzVwMjBfaGs?oc=5",
-  "names": [],
-  "one_line": "A highway crash closes Interstate 40 in Putnam County with charges pending.",
-  "recent": [
-   {
-    "published": "2026-12-09T17:15:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Charges pending after crash closes I-40 in Putnam County",
-  "topic": "Highway crash in Putnam County",
-  "us": true
- },
  "qatar-lng-production-resume": {
   "alerted": null,
   "big_sent": false,
@@ -33254,32 +33224,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-16T23:20:35+00:00",
+  "brk_at": "2026-12-17T01:07:17+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued"
+   "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
+   "Dominica-flagged tanker Lilac reported sunk off Djibouti; 19 rescued"
   ],
   "hot": null,
-  "last_seen": "2026-12-16T23:20:35+00:00",
+  "last_seen": "2026-12-17T01:07:17+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
    "published": "2026-12-16T21:14:40+00:00",
    "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued"
   },
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SM0UwbWFDNVFnTHpuS3ZiRGJYNkdaVjV5ck5PXy1jbFFDMDJHeHozRHVVd25NOURMQ2dDUFNwbGVyZXk4LTUzUlc0ZnVZbF81WkxjY2YzaktwQV9teW5kYWI0U09WU0V6X24yTW1uRWRXc2Qt?oc=5",
-  "names": [],
+  "names": [
+   "Lilac"
+  ],
   "one_line": "A Saudi-linked tanker sank off Djibouti, leaving seven missing and 19 rescued.",
   "recent": [
    {
     "published": "2026-12-16T21:14:40+00:00",
     "source": "houseofsaud.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T18:59:34+00:00",
+    "source": "Antigua News",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "houseofsaud.com"
+   "houseofsaud.com",
+   "Antigua News"
   ],
   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
   "topic": "Tanker sinks off Djibouti",
@@ -40009,42 +39989,6 @@
   ],
   "title": "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire",
   "topic": "Historic supercarrier fire account",
-  "us": true
- },
- "uss-john-warner-pipe-repair": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -13,
-  "first_seen": "2026-12-10T01:01:32+00:00",
-  "headlines": [
-   "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T01:01:32+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/phoenix-completes-pipe-repair-aboard-uss-544942",
-   "published": "2026-12-10T00:23:14+00:00",
-   "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER"
-  },
-  "link": "https://www.marinelink.com/news/phoenix-completes-pipe-repair-aboard-uss-544942",
-  "names": [
-   "USS John Warner"
-  ],
-  "one_line": "Phoenix International successfully completed an emergent SUBSAFE pipe repair aboard the nuclear attack submarine USS John Warner.",
-  "recent": [
-   {
-    "published": "2026-12-10T00:23:14+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER",
-  "topic": "USS John Warner ballast tank repair",
   "us": true
  },
  "uss-missouri-drydock-maintenance": {

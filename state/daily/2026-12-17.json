@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -510,6 +510,20 @@
    "score": 65,
    "story": "hawkes-bay-cruise-passenger-overboard",
    "title": "Search underway for passenger reported overboard from cruise ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Finds Florida Learjet Broke Apart Midair",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Dominica-flagged tanker Lilac reported sunk off Djibouti; 19 rescued",
    "us": false
   }
  ],
