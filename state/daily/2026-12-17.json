@@ -1,5 +1,5 @@
 {
- "ai_calls": 180,
+ "ai_calls": 181,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,11 @@
    "conf": 95,
    "reason": "Tanker sunk following a projectile strike off Djibouti, indicating an armed conflict or militant attack.",
    "title": "Tanker sinks with multiple casualties after projectile strike off Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Article discusses European fuel prices driven by the ongoing Iran war.",
+   "title": "Diesel at €2.14: Europe’s workers are paying for the Iran war"
   }
  ],
  "items": [
@@ -1225,6 +1230,27 @@
    "story": "jam-cruise-schedule-announcement",
    "title": "Jam Cruise schedule is up; you’d best get in ship-shape NOW!",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Search underway for cruise passenger overboard off Hawke’s Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mcminnville-helicopter-collision-ntsb",
+   "title": "NTSB report offers new details on deadly helicopter collision near McMinnville",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "korean-mother-son-snorkeling-rescue",
+   "title": "Swept 5.5 km While Snorkeling... Korean Mother and Son Survive 20 Hours in Open Sea Before Dramatic Rescue",
+   "us": false
   }
  ],
  "learned": [
