@@ -1,5 +1,5 @@
 {
- "ai_calls": 450,
+ "ai_calls": 452,
  "alerts": [],
  "blocked": [
   {
@@ -2618,6 +2618,34 @@
    "story": "silver-muse-mumbai-cruise-season",
    "title": "Silver Muse opens Mumbai’s international cruise season",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "east-la-taco-truck-crash",
+   "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "french-creek-marina-boat-fire",
+   "title": "Boat fire at French Creek Marina causes extensive damage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Search continues for person who went overboard from cruise ship near Māhia Peninsula",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "west-valley-home-fire",
+   "title": "Massive fire tears through West Valley home",
+   "us": true
   }
  ],
  "learned": [

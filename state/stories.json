@@ -12074,6 +12074,41 @@
   "topic": "Leviathan structure end",
   "us": true
  },
+ "east-la-taco-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T17:25:53+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-17T17:25:53+00:00",
+  "headlines": [
+   "Pursuit ends after possible robbery suspect crashes into taco truck in East LA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T17:25:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUkVwWmtuZ1NXdDNsV3lqNVdHalFNUjNCbmRzc09KU1U2RzMyZGlwS2NNVUp6ek5icHVjbWJWdEJqTF9XTkhJbDlOSHM0RjBsOEI0OVBFeEJyZ1ZPT2tIUV9kTzFaaUZOdmctb1hDZWFOUzEyd19wMVpfT3NPeXdoV0hYTXBCMC1rMTNKOTBwWmFYLU5TZV84dTBrQ0dLQUlsc2o5SEdnS3Btbkh5SGJTSGx6amt5U2xiSnBaVnQ2OHQ?oc=5",
+   "published": "2026-12-17T06:20:40+00:00",
+   "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUkVwWmtuZ1NXdDNsV3lqNVdHalFNUjNCbmRzc09KU1U2RzMyZGlwS2NNVUp6ek5icHVjbWJWdEJqTF9XTkhJbDlOSHM0RjBsOEI0OVBFeEJyZ1ZPT2tIUV9kTzFaaUZOdmctb1hDZWFOUzEyd19wMVpfT3NPeXdoV0hYTXBCMC1rMTNKOTBwWmFYLU5TZV84dTBrQ0dLQUlsc2o5SEdnS3Btbkh5SGJTSGx6amt5U2xiSnBaVnQ2OHQ?oc=5",
+  "names": [],
+  "one_line": "A police pursuit in East LA ended when a suspect crashed into a taco truck.",
+  "recent": [
+   {
+    "published": "2026-12-17T06:20:40+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA",
+  "topic": "Pursuit ends in taco truck crash",
+  "us": true
+ },
  "east-providence-scooter-fire": {
   "alerted": null,
   "big_sent": false,
@@ -14554,6 +14589,41 @@
   "topic": "Vehicle crash on Carnifex Ferry Road",
   "us": true
  },
+ "french-creek-marina-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T17:25:53+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-17T17:25:53+00:00",
+  "headlines": [
+   "Boat fire at French Creek Marina causes extensive damage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T17:25:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3VpNFpNWjB0dUhVMk53MnpGYl9XRW5YR3JfQkpoa2ZZZ2k1VmwwS2NOSkVLdjBLTURGUjAyVXJSTVo3eG1VZnQzQmxUSFVRdjJrQkk2TG9Ca1ozU2R2MHFmNG9XOFc4b0VVYVBmTWktckliSG1kbm5peEw2SzI1YkpoaTdoQVNZMm5ER3d5d3JVdw?oc=5",
+   "published": "2026-12-17T17:23:16+00:00",
+   "title": "Boat fire at French Creek Marina causes extensive damage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3VpNFpNWjB0dUhVMk53MnpGYl9XRW5YR3JfQkpoa2ZZZ2k1VmwwS2NOSkVLdjBLTURGUjAyVXJSTVo3eG1VZnQzQmxUSFVRdjJrQkk2TG9Ca1ozU2R2MHFmNG9XOFc4b0VVYVBmTWktckliSG1kbm5peEw2SzI1YkpoaTdoQVNZMm5ER3d5d3JVdw?oc=5",
+  "names": [],
+  "one_line": "A fire at French Creek Marina caused extensive damage to a boat.",
+  "recent": [
+   {
+    "published": "2026-12-17T17:23:16+00:00",
+    "source": "Parksville Qualicum News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Parksville Qualicum News"
+  ],
+  "title": "Boat fire at French Creek Marina causes extensive damage",
+  "topic": "French Creek Marina boat fire",
+  "us": false
+ },
  "french-navy-cocaine-seizure-west-africa": {
   "alerted": null,
   "big_sent": false,
@@ -16513,7 +16583,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T16:27:46+00:00",
+  "brk_at": "2026-12-17T17:25:53+00:00",
   "brk_score": 75,
   "checked_old": "2026-03-30T07:00:00+00:00",
   "eff": 65,
@@ -16523,14 +16593,15 @@
    "Search underway for passenger reported overboard from cruise ship",
    "Passenger overboard from cruise ship off Hawke's Bay, search underway",
    "Search underway for cruise passenger overboard off Hawke’s Bay",
-   "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports"
+   "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports",
+   "Search continues for person who went overboard from cruise ship near Māhia Peninsula"
   ],
   "hot": "hawkes-bay-cruise-passenger-overboard",
-  "last_seen": "2026-12-17T16:27:46+00:00",
+  "last_seen": "2026-12-17T17:25:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzItYkRYUE9SQTFKWnhab3YyckFXUnpERHRKSThGclVQU1pkMXJFdjh5Z0Z2MDVoZWEyeEtRSTM0WW4weE45UDBwOGwyT043Y3R0TTU3bUhaMmZFZTEzQ1ZVVl9NWnlyQzFqT3B3VXVTRjUyUEhBcnZXNVJjUU83NVktbTdQbVFnV1pFRVNMM2tLUQ?oc=5",
-   "published": "2026-12-17T16:18:36+00:00",
-   "title": "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEp3UG80cUFjelpJNFl6Szh2dFN2NjAyczlLUEpQVWtpWGVzRk85TUVpYVQ0LVJGeTluNHZpTDg2RlF1c2ctc2lIY3h2WlZQeWtmejlvUHcya1F4ZWhjSEVZaTNyZ3Bta2NlT2xiNmRQTzJSczRTZVZpcXNaRHp3WTBvLUxkZDhDMUhiaEQ4emp3dWlvYW1IbW9xTlBNc1ZkUEltWnVTd2hTNnB5XzlYLW1uZWlZZUlSb1hXVkQ0ZEZ1Vl9yY25lNlotVzR3YVNERm0w?oc=5",
+   "published": "2026-12-17T17:17:54+00:00",
+   "title": "Search continues for person who went overboard from cruise ship near Māhia Peninsula"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHpsakFIVXJaMHVMNG5PVUN0YmpxVk5UOFA1SUwwLTU5Q0h0RnFxUk1SdDdnVENPbUpHeW5Bb0NCeE1Ka3huZVJDUDRQbmpQN3FzQ3Z6TXctNm9LRlJvVi1ncVJoZi1adk5hMWlDd3UxVkVzWW5FVXRHWE93UlVpX1lpSjJ4LVVwSVlNVk1zU1pCOUNzYW1hbWl5MklrRF9NbFHSAbIBQVVfeXFMTklmZ2l4VGlJV25XR016V3JJT0hMWTlrNGRsNUNnWkRCd3ExWTZEX1VXWHBWR3hUUWNDa3E0SjBYLVRpTXlZa3h0Q1FXaGpqM0NaaUszNUJkLUFXSGZldTh2WnVGMnJlYUFTV21xZ0tGUzYyNk13TGJ3ZUh4NGdEa3ZRdUJsOTNxOHZWeWU1TkRqdzJXSXRyd21GV0JFU2ZMdV9rWFZUTFFadU5hWmVPdFgxQQ?oc=5",
   "names": [],
@@ -16540,6 +16611,11 @@
     "published": "2026-12-17T16:18:36+00:00",
     "source": "People.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T17:17:54+00:00",
+    "source": "RNZ",
+    "trade": false
    }
   ],
   "score": 75,
@@ -16548,7 +16624,8 @@
    "NZ Herald",
    "1News",
    "Indian Weekender",
-   "People.com"
+   "People.com",
+   "RNZ"
   ],
   "started": "2026-03-30T07:00:00+00:00",
   "title": "Search underway for cruise passenger overboard off Hawke’s Bay",
@@ -43134,6 +43211,41 @@
   ],
   "title": "Motorcyclist killed in collision with SUV on West Charleston Boulevard",
   "topic": "West Charleston motorcycle collision",
+  "us": true
+ },
+ "west-valley-home-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T17:25:53+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-17T17:25:53+00:00",
+  "headlines": [
+   "Massive fire tears through West Valley home"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T17:25:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDlBcTZuRUVnVk5KTnFhT0Z1azVKYUdjMXBFeExQZDJzdmZWRkF1VE5kYWRTZTFHWHNFV0VKN3NWREVTODZlWHI4eWdSdTVPam9zTFp3MDdvNWlrcWZLME9zUmRpM2NNWjB0LVlUVEFzN01MTlhPVFlibE1CUFlrOGlYU01EaWJDWW50X3NUVk1qWU1ZYTdaT1JoNE85aWM?oc=5",
+   "published": "2026-12-17T16:33:16+00:00",
+   "title": "Massive fire tears through West Valley home"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDlBcTZuRUVnVk5KTnFhT0Z1azVKYUdjMXBFeExQZDJzdmZWRkF1VE5kYWRTZTFHWHNFV0VKN3NWREVTODZlWHI4eWdSdTVPam9zTFp3MDdvNWlrcWZLME9zUmRpM2NNWjB0LVlUVEFzN01MTlhPVFlibE1CUFlrOGlYU01EaWJDWW50X3NUVk1qWU1ZYTdaT1JoNE85aWM?oc=5",
+  "names": [],
+  "one_line": "A massive fire tore through a home in West Valley.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:33:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Massive fire tears through West Valley home",
+  "topic": "West Valley home fire",
   "us": true
  },
  "westport-head-on-crash": {
