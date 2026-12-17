@@ -1,5 +1,5 @@
 {
- "ai_calls": 194,
+ "ai_calls": 195,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,11 @@
    "conf": 80,
    "reason": "Ship sinks in the Gulf of Aden, a high-threat conflict zone associated with Houthi attacks on shipping.",
    "title": "Two Indians Missing After Chinese-Flagged Ship Sinks In Gulf Of Aden"
+  },
+  {
+   "conf": 80,
+   "reason": "Discusses armed merchant ships and explosive boats in the context of modern naval combat and asymmetric warfare.",
+   "title": "OPINION | The return of the armed merchant ship – this time with explosive boats"
   }
  ],
  "items": [
@@ -1277,6 +1282,34 @@
    "story": "suriname-coast-guard-smugglers-rescue",
    "title": "Suriname Coast Guard rescues three from drifting semi-submersible, seizes record 6.3 tonnes of cocaine",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Lilac tanker sinks, 4 crew missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "acton-house-fire",
+   "title": "Acton community mourns devastating loss following a house fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "df-295-french-customs-boat",
+   "title": "VESSEL REVIEW | DF 295 – French customs coast guard's 65-knot interceptor to take on counter-drug missions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "philippine-marine-corps-unmanned-catamarans",
+   "title": "VESSEL REVIEW | Philippine Marine Corps acquires unmanned catamarans for reconnaissance and resupply",
+   "us": true
   }
  ],
  "learned": [
