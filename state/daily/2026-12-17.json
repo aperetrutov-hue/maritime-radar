@@ -1,5 +1,5 @@
 {
- "ai_calls": 460,
+ "ai_calls": 461,
  "alerts": [],
  "blocked": [
   {
@@ -631,6 +631,11 @@
    "conf": 85,
    "reason": "Chinese aircraft carrier extended deployment in disputed waters",
    "title": "Record deployment: Chinese aircraft carrier spends more than two months at sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi-linked MT LILAC sunk by Houthis near Bab el Mandeb, two Indians feared missing as vessel sinks off Djibouti coast; what we know so far"
   }
  ],
  "items": [
@@ -2690,6 +2695,41 @@
    "score": 10,
    "story": "dicaprio-joins-jolie-movie",
    "title": "Leonardo DiCaprio Joins New Angelina Jolie Movie, Titanic Star Gives Statement",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "carnival-festivale-delivery-2027",
+   "title": "The \"Carnival Festivale\" Cruise Ship Advances Towards Its Delivery to Carnival Cruise Line in 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "gabriel-house-fire-charges",
+   "title": "Gabriel House owners facing criminal charges in fire that killed 10 residents",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "houston-chemical-plant-fire",
+   "title": "Houston shelter-in-place lifted after oil and gas fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jema-tanker-explosion-investigation",
+   "title": "Fire Breaks Out on Oil Tanker as Rescuers Search for 7 Missing Crew Members",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "san-diego-migrant-smuggling-detained",
+   "title": "67 Suspected Migrants Detained Along San Diego County Coast",
    "us": true
   }
  ],
