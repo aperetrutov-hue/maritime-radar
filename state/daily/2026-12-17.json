@@ -1,5 +1,5 @@
 {
- "ai_calls": 262,
+ "ai_calls": 264,
  "alerts": [],
  "blocked": [
   {
@@ -436,6 +436,31 @@
    "conf": 85,
    "reason": "Tanker attacked and sunk off Djibouti, tied to regional conflict zone shipping attacks.",
    "title": "Tanker sinks off Djibouti after attack; four crew missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "OPINION | Has the oil industry moved past its reliance on the Strait of Hormuz?"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker attacks and oil price spikes tied to armed conflict threats",
+   "title": "Oil prices climb for second day as tanker attacks fuel supply fears"
+  },
+  {
+   "conf": 90,
+   "reason": "Oil tanker struck by unidentified projectile and sinks",
+   "title": "Daily_Brief: Seven missing after oil tanker struck by unidentified projectile and sinks off #Djibouti coast"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on merchant vessel MV Lilac off Djibouti coast",
+   "title": "India condemns attack on MV LILAC off Djibouti coast, 2 Indian seafarers missing after ship sinks"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker fire and sinking off Djibouti following attack",
+   "title": "Seven remain missing from tanker off Djibouti coast after fire"
   }
  ],
  "items": [
@@ -1607,6 +1632,20 @@
    "story": "florida-learjet-crash-report",
    "title": "Final moments inside cockpit of deadly Florida plane crash revealed by NTSB investigation",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-historian-myth-busting",
+   "title": "🌟Why Raising the Titanic Impossible?🌟#creatorsearchinsights #titanic #history",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "itama-80-yacht-feature",
+   "title": "Itama’s largest yacht yet moves closer to launch",
+   "us": false
   }
  ],
  "learned": [
