@@ -13971,34 +13971,24 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "Florida Learjet 60 crash: what the NTSB report reveals",
-   "NTSB releases preliminary report detailing deadly plane crash that killed 6 en route to Fort Myers",
    "Pilots ignored storm warnings before deadly Florida Learjet crash, report says",
    "Learjet dropped 50,000 feet per minute before Florida crash, NTSB says",
    "NTSB's preliminary report reveals details on the deadly Learjet crash in Palm Beach",
-   "NTSB: Learjet pilots did not heed warnings about additional turbulent weather before crash"
+   "NTSB: Learjet pilots did not heed warnings about additional turbulent weather before crash",
+   "NTSB: Plane carrying SW Florida family plunged 24,000 feet per minute",
+   "Learjet turned to avoid weather before Florida crash but flew into turbulence: NTSB report"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
+  "last_seen": "2026-12-17T23:55:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcVFVZ1lwanU5Ql9qRUd4RUJtY1BOcUVYTTFlSmpBN0hMczFSRlZZeVlWX2t4WjF3T21xOUlfVEIxSl9Kc0FRM1p3MkJYSnUycTdFRVVtaVJLOHNWZGF3NE9EWE1HQTN5V0FCd09HbjNYWF81LXlLVk5fQXhlZzd4UWNDYlc3VEd2ek1JZDA5QUtFODNvam9yV2dHRzBtTm1URFJ2Ukp3UUlZSVdrTExBY052bVJaYmVmenRkSzhqLU80OWJqbGVKLUsySHN5azZXcVVQVGNUeWs5bU84RzJBVXVOYVdkYTBBbU5lbjJtQWdyZjlZWkd1OHA1TXRDajl1Y0E?oc=5",
-   "published": "2026-12-17T19:57:21+00:00",
-   "title": "NTSB releases preliminary report detailing deadly plane crash that killed 6 en route to Fort Myers"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTFETExxUW1GenJXQzhNU19pYzRUenFrY3k4bVRDNVBaZ2RwWFJZVG1IbXRZVkFsdEt5QVhGdGJsQjZGXzF2dEg5bmNlUnRyY2J4bzZlQTFnX29SbGNmY3kzSlFYdnBXTFd5Y1FNclNUZWV4eUdPYW1DemlUc0c1NVlUMU0tS0hWR084UDNuZU4ydlJJaUY2NW1BRW9hc3RSSGo1TDJQb0RlYjJCd0Vn?oc=5",
+   "published": "2026-12-17T23:36:00+00:00",
+   "title": "NTSB: Plane carrying SW Florida family plunged 24,000 feet per minute"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW9nYkQ3bGtaSHBPR2pNbFB3NFpSRmExZmxmNENWQWE1WC12R0dwOU0yZmlmSy1lNkpSTGZFNjN0UDZFblVkZ0ZNRk5EVXJ4ZUMwaTNULXVWVUVsSUFUSUQwSHl4V1ktd0tMZ3JpbG9hVnozcWJHajhSZHhjT2NyWkF4WHgyT3R5TmQ0OHBHcEkwdnFyNEQyOUdUbGRRVmFUU1dUM1pmaTdoUDdUT0lOWHBucTZRMFU?oc=5",
   "names": [],
   "one_line": "NTSB report reveals Learjet pilot attempted to avoid bad weather before fatal Florida crash.",
   "recent": [
-   {
-    "published": "2026-12-17T11:10:00+00:00",
-    "source": "WFSB",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T11:51:58+00:00",
-    "source": "Beinsure",
-    "trade": false
-   },
    {
     "published": "2026-12-17T15:10:18+00:00",
     "source": "qz.com",
@@ -14035,8 +14025,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-17T11:25:50+00:00",
-    "source": "WPXI",
+    "published": "2026-12-17T23:36:00+00:00",
+    "source": "The News-Press",
     "trade": false
    }
   ],
@@ -14071,7 +14061,9 @@
    "WINK News - Southwest Florida",
    "10News.com",
    "MSN",
-   "WPXI"
+   "WPXI",
+   "The News-Press",
+   "KEYC News Now"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -25419,6 +25411,41 @@
   "title": "Judge orders suspects to remain detained following aggravated homicide charges",
   "topic": "Suspects detained for homicide",
   "us": false
+ },
+ "miami-fedex-plane-runway-slip": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T23:55:57+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-17T23:55:57+00:00",
+  "headlines": [
+   "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T23:55:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPemtRWi11MUR3cFpoUmI2WV85SFBNMUhFc0JNYzhSb2xyT1BZT0NpYXIxM3p4LUtvbDh2Smt2TkZxNVA1RzF3Wjl5RDR0ZUo4SWJoTzl4M2RtWEZPTURhalRKTGNpQWdEMnR0Z2NESzhlV0gwWjdqOGNPb29ybE5iSU1LQ3lQUQ?oc=5",
+   "published": "2026-12-17T22:59:56+00:00",
+   "title": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPemtRWi11MUR3cFpoUmI2WV85SFBNMUhFc0JNYzhSb2xyT1BZT0NpYXIxM3p4LUtvbDh2Smt2TkZxNVA1RzF3Wjl5RDR0ZUo4SWJoTzl4M2RtWEZPTURhalRKTGNpQWdEMnR0Z2NESzhlV0gwWjdqOGNPb29ybE5iSU1LQ3lQUQ?oc=5",
+  "names": [],
+  "one_line": "FedEx pilots report sliding off a Miami runway and disrupting holiday travel.",
+  "recent": [
+   {
+    "published": "2026-12-17T22:59:56+00:00",
+    "source": "Yahoo News Singapore",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Yahoo News Singapore"
+  ],
+  "title": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
+  "topic": "Miami FedEx plane runway slip",
+  "us": true
  },
  "mickle-trafford-pedestrian-collision": {
   "alerted": null,

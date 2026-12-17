@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 01:26 Vilnius
+# News board — Fri 18 Dec 01:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,6 +12,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Wisconsin measles outbreak high cases** — Wisconsin led the nation in measles activity as statewide cases surpassed 2,600.
   - Angle: Wisconsin leads the nation in measles cases as outbreak tops 2,600 · Show: health clinic sign · Next: Health department update
   - 8 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGNGazNXWnE3RUhKQ1YtVWhXeFNMQlpucm9oaUE2Nkx3Ti0tOEt5X3VEYWpOdlNFa1JINk9zaXV4bFJKemNBS0tiNmNRR3BYdE9ULWVWdEVVWnMwNkNwU1FiZTJ3WjlMZ0pXZXNwY1U2THREbHRjUV9xVXFoVkJTSlNqQ19ZZVp6WjZTdVNWaERFeFF4X3c?oc=5)
+- **61** 🇺🇸 **Pennsylvania and Indiana measles outbreak deaths** — Pennsylvania and Indiana report new measles deaths, bringing the national total to 20 amid a worsening outbreak.
+  - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths, Bringing U.S. Total to 20 · Show: hospital exterior photos · Next: CDC weekly health update
+  - 16 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)
 - **59** **Kenya anthrax hippo meat outbreak** — Five people, including a 5-year-old girl, die and 23 are infected with anthrax after eating contaminated hippo meat in Kilifi, Kenya.
   - Angle: 5 Dead, 23 Infected After Eating Anthrax-Contaminated Hippo Meat in Kenya · Show: village hospital photos
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5)
+- **55** 🇺🇸 **Philadelphia measles exposure at CHOP** — The Philadelphia Department of Health issued warnings regarding a potential measles exposure at the Children's Hospital of Philadelphia.
+  - Angle: Health Officials Warn of Possible Measles Exposure at Children's Hospital of Philadelphia · Show: hospital sign photos · Next: Health department exposure monitoring update
+  - 6 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3psSzFFUWUxdDJDRnBUZzZLN3JtMWIzdUw3VmtlQURDbnVIbEpQUjR3bThQWjNrbFdyVkVWNUxuei1NNk5RR1p6WVRjN3FKSHlTQXRDN3Q5UnBYbDBnWndDMEZuLWxGUHpRek1YS0JRSXZhTF83U1RZYXlBemdFMEViS2RmTlBxVnpMNjRDbDh5TmhWMlJHcm82ZnlFclJNMTRradIBqgFBVV95cUxNOWNGWXpWRDVEdWYzWFdsTFZEd0VzTEltV0xiMUVCYlA2bi16dkNYTWRxcHl2cEVzNDM3a250X2NTb3BySHowZFBvbTJSN244UjBmQ0dKM0RfSUxKa0NGcmtpMjVXQUV2VXBRNXllVnRUcmQ3TVdyV1RnTHFaRWc5Qk50WVZBNEpabEZIT1RqcWgyX29xRlpxUk1NNFFUSlNtWENLMExBT3pGQQ?oc=5)

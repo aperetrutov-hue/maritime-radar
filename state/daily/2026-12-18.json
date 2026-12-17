@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,16 @@
    "conf": 60,
    "reason": "Geopolitical tensions and US-Iran relations",
    "title": "Iran open to US talks but refuses to bow to Washingtons demands, says President Pezeshkian"
+  },
+  {
+   "conf": 100,
+   "reason": "Iranian attacks on commercial tankers in an active conflict zone",
+   "title": "Iran attacks most tankers in single day since start of war"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sinking and missing sailors in the Gulf of Aden war zone",
+   "title": "Four Sailors Missing After Tanker Sinks in Gulf of Aden"
   }
  ],
  "items": [
@@ -169,6 +179,27 @@
    "score": 60,
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB: Plane carrying SW Florida family plunged 24,000 feet per minute",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet turned to avoid weather before Florida crash but flew into turbulence: NTSB report",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "miami-fedex-plane-runway-slip",
+   "title": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
    "us": true
   }
  ],
