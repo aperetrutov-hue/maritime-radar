@@ -1,5 +1,5 @@
 {
- "ai_calls": 328,
+ "ai_calls": 333,
  "alerts": [],
  "blocked": [
   {
@@ -2045,6 +2045,27 @@
    "story": "tempe-crash-trial-bone-fragments",
    "title": "Court orders lab exams on bone fragments in Tempe crash trial",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-20-traffic-crash",
+   "title": "Lanes closed after crash in DeKalb Co. on I-20 West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "‘Totally intact’ shipwreck found in Lake Superior after nearly 150 years",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-tom-boy",
+   "title": "Searchers Looking for a Missing Air Force Jet Found a Wooden Ship That Sank in 1880 Instead",
+   "us": true
   }
  ],
  "learned": [
