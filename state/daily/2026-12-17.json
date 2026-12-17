@@ -1,5 +1,5 @@
 {
- "ai_calls": 164,
+ "ai_calls": 165,
  "alerts": [],
  "blocked": [
   {
@@ -266,6 +266,26 @@
    "conf": 85,
    "reason": "Chinese cargo ship sinks in the Gulf of Aden, a primary conflict zone for Houthi attacks and regional hostilities.",
    "title": "Two Indians Missing as Chinese Cargo Ship Sinks in Gulf of Aden"
+  },
+  {
+   "conf": 75,
+   "reason": "Ship sinks in the Gulf of Aden near Djibouti, an area heavily affected by Houthi rebel attacks and regional armed conflict.",
+   "title": "Two Indians among four missing after Chinese-flagged cargo ship sinks off Djibouti"
+  },
+  {
+   "conf": 75,
+   "reason": "Cargo ship sinking in the Gulf of Aden amidst high maritime security risks in the active conflict zone.",
+   "title": "2 Indians among four missing after cargo ship sinks in Gulf of Aden"
+  },
+  {
+   "conf": 80,
+   "reason": "The sinking of the bulk carrier MV Lilac in the Gulf of Aden occurs in a high-risk armed conflict region.",
+   "title": "Chinese-Flagged Bulk Carrier MV LILAC Sinks in Gulf of Aden; 2 Indians Among 4 Missing"
+  },
+  {
+   "conf": 75,
+   "reason": "Ship sinking off Djibouti in the Gulf of Aden shipping lanes affected by regional conflict.",
+   "title": "Two Indian seafarers missing after ship sinks off Djibouti"
   }
  ],
  "items": [
@@ -1150,6 +1170,20 @@
    "story": "dong-fang-offshore-sov-sea-trials",
    "title": "Dong Fang Offshore's new SOV begins sea trials",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Says Learjet Reached 50,000-Foot-Per-Minute Descent Before Florida Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "christmas-tree-ship-anniversary",
+   "title": "Legacy of ‘Christmas Tree Ship’ lives on more than a century after it sank",
+   "us": true
   }
  ],
  "learned": [

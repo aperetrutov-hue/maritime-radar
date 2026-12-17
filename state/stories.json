@@ -7286,6 +7286,39 @@
   "topic": "Suspect returned to parish prison",
   "us": true
  },
+ "christmas-tree-ship-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T07:15:24+00:00",
+  "headlines": [
+   "Legacy of ‘Christmas Tree Ship’ lives on more than a century after it sank"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T07:15:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRklDQXAtWURialdBR3RPSTd2UlFfQnRiQ0dRcmZyLWJBOFhyMHhQbUdSZlU1UGJZSkh0Z1Q2bjJ6ZTd5MDk3S096V2h6NzdSOVloUmV6N0V2VG9qX243VzBJNHpJdXhoUWhILVJIYzRlZF9saVQ1eDcwTmZfcWFpc3VNTGg3WUxxelZuazF2UTVtb3hIaEhXM2RGNDRmY0lhN3ZwR1BINEk4bml1WVFOMmpkTEtSVnluSDNoZFhKVVM0a2pWUTVDNFNsVkFwb0V2?oc=5",
+   "published": "2026-12-17T06:58:44+00:00",
+   "title": "Legacy of ‘Christmas Tree Ship’ lives on more than a century after it sank"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRklDQXAtWURialdBR3RPSTd2UlFfQnRiQ0dRcmZyLWJBOFhyMHhQbUdSZlU1UGJZSkh0Z1Q2bjJ6ZTd5MDk3S096V2h6NzdSOVloUmV6N0V2VG9qX243VzBJNHpJdXhoUWhILVJIYzRlZF9saVQ1eDcwTmZfcWFpc3VNTGg3WUxxelZuazF2UTVtb3hIaEhXM2RGNDRmY0lhN3ZwR1BINEk4bml1WVFOMmpkTEtSVnluSDNoZFhKVVM0a2pWUTVDNFNsVkFwb0V2?oc=5",
+  "names": [],
+  "one_line": "The historical legacy of the sunken Christmas Tree Ship is remembered over a century after its disappearance.",
+  "recent": [
+   {
+    "published": "2026-12-17T06:58:44+00:00",
+    "source": "The Iron Mountain Daily News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Iron Mountain Daily News"
+  ],
+  "title": "Legacy of ‘Christmas Tree Ship’ lives on more than a century after it sank",
+  "topic": "Christmas Tree Ship legacy",
+  "us": true
+ },
  "chubbuck-fatal-intersection-crash": {
   "alerted": null,
   "big_sent": false,
@@ -12696,7 +12729,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 152,
+    "hours": 153,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.7,
@@ -13145,15 +13178,15 @@
   "eff": 45,
   "first_seen": "2026-12-16T20:16:05+00:00",
   "headlines": [
-   "NTSB releases preliminary report on Learjet crash",
    "NTSB Finds Florida Learjet Broke Apart Midair",
    "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence, NTSB finds",
    "NTSB Reveals Learjet Broke Apart During Florida Crash",
    "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-   "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'"
+   "Florida Learjet that crashed into ground killing 9 'plunged 50,000ft per minute after pilots ignored warnings'",
+   "NTSB Says Learjet Reached 50,000-Foot-Per-Minute Descent Before Florida Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T04:30:48+00:00",
+  "last_seen": "2026-12-17T07:15:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTjZ0V1NRTUxQV3F6ZGhSM09FTFYwc25Tc3Rqb0I3ZUI5RWllNnFpMU1qS1dzZk8yYnd6cVd6N3I2RUxjRVVIaE1CZWNXZEZuRzJMR3duZzExMFVlT0F0cFZYWl93NlE?oc=5",
    "published": "2026-12-17T00:17:51+00:00",
@@ -13247,6 +13280,11 @@
     "published": "2026-12-16T23:41:23+00:00",
     "source": "The Sun",
     "trade": false
+   },
+   {
+    "published": "2026-12-16T22:22:55+00:00",
+    "source": "gadget.qoo10.co.id",
+    "trade": false
    }
   ],
   "score": 45,
@@ -13263,7 +13301,8 @@
    "NBC 6 South Florida",
    "Limapagi",
    "NBC News",
-   "The Sun"
+   "The Sun",
+   "gadget.qoo10.co.id"
   ],
   "title": "Learjet pilot tried to avoid bad weather before crash that killed 9 in Florida, NTSB report says",
   "topic": "Florida Learjet turbulence crash report",
@@ -26616,44 +26655,6 @@
   "topic": "Car crashes into building",
   "us": true
  },
- "new-orleans-harbor-boat-capsizing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T05:32:35+00:00",
-  "brk_score": 65,
-  "eff": 0,
-  "first_seen": "2026-12-10T05:32:35+00:00",
-  "headlines": [
-   "U.S. Coast Guard responds to capsizing of passenger vessel in New Orleans [Image 10 of 10]",
-   "Electrical component under scrutiny in New Orleans cruise ship sinking"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T07:09:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaTl2X3RaYWF4NS1sN19SbDlEVkxTelp4UGczN21SVDlURWY2OFNydUZpcGtudHN4aF9qaU9HaVVfVUdwVE81RUFfQkQzMUY2dkFPb2N5WGx6QktoY3hqbjlJU0QwMEJYNWdPWTFpV1NIaXFGQVVZdHBsOG1XeHowS3BzMkthVjVDamVXX1U2NGRjNWxrZUZxaw?oc=5",
-   "published": "2026-12-10T07:05:09+00:00",
-   "title": "Electrical component under scrutiny in New Orleans cruise ship sinking"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmlUVFREU0ZRNHRCVV9lYXJCZEMwVV9xSTFUREZIdmFKSmprTXc2b1BFeXZ6a0Zvc1VnT3RabW9lUkRhZ2hOM19rUGk1WmZOTnBPLXcwWU12Z1ByS3IycnBybHBFNndjdFRLVXk4eVBBQTlBWHpxSHF0eUQ3QWVEM1pRMzJMZkRjMFBLdUk5cWxWbVlrdjJIZE9hMTQxb1NldlB3Ug?oc=5",
-  "names": [],
-  "one_line": "The U.S. Coast Guard responded to the capsizing of a passenger vessel in New Orleans.",
-  "recent": [
-   {
-    "published": "2026-12-10T07:05:09+00:00",
-    "source": "Splash247",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "DVIDS",
-   "Splash247"
-  ],
-  "title": "U.S. Coast Guard responds to capsizing of passenger vessel in New Orleans [Image 10 of 10]",
-  "topic": "Passenger vessel capsizing in New Orleans",
-  "us": true
- },
  "new-orleans-joe-brown-park-carousel": {
   "alerted": null,
   "big_sent": false,
@@ -28330,7 +28331,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 113,
+    "hours": 114,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.6,
@@ -30333,12 +30334,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 30,
+    "hours": 31,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.3,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 82468
+    "views": 83898
    }
   ]
  },
@@ -40611,12 +40612,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 151,
+    "hours": 152,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.5,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 103011
+    "views": 103266
    }
   ]
  },
@@ -42863,21 +42864,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 232,
+    "hours": 233,
     "id": "VsVrHJ9F8o8",
     "published": "2026-12-07T13:59:55+00:00",
     "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 27 (Best of 2026)",
-    "views": 159152
+    "views": 159306
    },
    {
     "channel": "Unreal Zone",
-    "hours": 160,
+    "hours": 161,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 86294
+    "views": 86394
    },
    {
     "channel": "Unreal Zone",
@@ -42912,12 +42913,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 88,
+    "hours": 89,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 2.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 137831
+    "views": 138092
    },
    {
     "channel": "Unreal Zone",
@@ -42955,12 +42956,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 89,
+    "hours": 90,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 3.7,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 273778
+    "views": 275113
    }
   ]
  },
@@ -42986,12 +42987,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 163,
+    "hours": 164,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 22.7,
+    "ratio": 22.8,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 84110
+    "views": 84265
    }
   ]
  },
