@@ -1,5 +1,5 @@
 {
- "ai_calls": 291,
+ "ai_calls": 292,
  "alerts": [],
  "blocked": [
   {
@@ -486,6 +486,26 @@
    "conf": 100,
    "reason": "Drone attack on oil tankers in a Middle Eastern conflict zone near Iraq",
    "title": "Drones Hit Two Oil Tankers Near Iraq’s Basra Port And Set One On Fire"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi-linked tanker sunk in suspected Houthi attack"
+  },
+  {
+   "conf": 85,
+   "reason": "Vessel sinking and rescue in the Gulf of Aden, a high-threat zone connected to regional armed conflict.",
+   "title": "Indians missing after Chinese-flagged vessel sinks in Gulf of Aden, 19 crew rescued: Sonowal"
+  },
+  {
+   "conf": 85,
+   "reason": "Oil tanker sinking in the Gulf of Aden near Djibouti in a conflict-adjacent maritime chokepoint.",
+   "title": "2 Indians Missing After Oil Tanker Sinks in Gulf of Aden Near Djibouti"
+  },
+  {
+   "conf": 85,
+   "reason": "Oil tanker sinking in the Gulf of Aden near Djibouti, connected to regional maritime security incidents.",
+   "title": "Saudi-linked oil tanker sank off Djibouti, seven people missing"
   }
  ],
  "items": [
@@ -1839,6 +1859,34 @@
    "story": "port-miami-10-million-passengers",
    "title": "All aboard! PortMiami smashes record and claims the cruise crown",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "lyondellbasell-channelview-plant-fire",
+   "title": "Massive fire breaks out at LyondellBasell’s Channelview plant",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "keys-sailboat-power-outage",
+   "title": "Runaway sailboat snuffs out power for 30,000 in Lower Keys & Key West",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "suriname-coast-guard-smugglers-rescue",
+   "title": "Suriname Seizes 6,268 Kilograms of Suspected Cocaine From Drifting Semi-Submersible",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "adora-flora-city-silk-road-voyage",
+   "title": "Adora Kicks Off 17-Night Maritime Silk Road Voyage From Guangzhou",
+   "us": false
   }
  ],
  "learned": [
