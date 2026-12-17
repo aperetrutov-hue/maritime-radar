@@ -1,5 +1,5 @@
 {
- "ai_calls": 222,
+ "ai_calls": 239,
  "alerts": [],
  "blocked": [
   {
@@ -401,6 +401,26 @@
    "conf": 85,
    "reason": "Oil tanker sinks following an attack off the coast of Djibouti in a conflict-adjacent maritime zone.",
    "title": "An Oil Tanker Sinks After Attack Off the Coast of Djibouti: 19 Rescued, 4 Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi-linked tanker sinks off Djibouti, coalition repels Houthi strike | Daily Sabah"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Improved Hormuz supply lifts UAE's Fujairah bunker sales for third straight month"
+  },
+  {
+   "conf": 85,
+   "reason": "Refers to ships avoiding the Red Sea due to Houthi militant attacks linked to the Gaza conflict.",
+   "title": "Explainer: Why the long way round is closing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack and sinking of a vessel near Djibouti in a conflict-adjacent region.",
+   "title": "Two Indians Missing After Attack Sinks Chinese Vessel Near Djibouti"
   }
  ],
  "items": [
@@ -1537,6 +1557,13 @@
    "story": "stena-immaculate-imo-award",
    "title": "Stena Immaculate Crew Recognised by IMO for Allision Response",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
+   "us": false
   }
  ],
  "learned": [
@@ -1558,7 +1585,8 @@
   "florida-learjet-crash-weather-warning",
   "lyondellbasell-channelview-plant-fire",
   "florida-learjet-crash-ntsb-details",
-  "afton-mountain-rockslide-i64"
+  "afton-mountain-rockslide-i64",
+  "afton-mountain-rockslide-i64-2"
  ],
  "yt_searches": 0
 }
