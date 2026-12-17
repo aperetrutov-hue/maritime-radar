@@ -184,11 +184,11 @@
   "first": "2026-12-15T14:32:29+00:00",
   "last_check": "2026-12-17T14:09:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONXE5QTFjeUJGejBrVXpvaUZXZTMydzZLU1ZfR0dxQVg1VVlHdWdkMWlxS0FEcE10TW9RTTN3RVVXZm5QZ0FOSFpLajBmcGowREFyekIzSW5lSTVfLTB0NDdlQzBzTUFEdlI3UDlwQmZUcVlDVE8zTHFQcTY4U0Yxc29sUlFSR2pO?oc=5",
-  "next": "continued rescue operations",
+  "next": "final search and rescue tally",
   "next_date": "2026-12-19",
   "niche": "ENG",
-  "one_line": "The death toll in the West Bengal coal mine explosion climbed to 33 as rescue teams recovered 15 more bodies, with nearly 40 still trapped.",
-  "topic": "Bengal coal mine blast death toll rises to 33",
+  "one_line": "The death toll in the West Bengal coal mine explosion rose to 33 after rescue teams recovered 15 more bodies, with nearly 30 miners still trapped.",
+  "topic": "Bengal coal mine blast death toll 33",
   "waves": [
    {
     "at": "2026-12-16T21:24:43+00:00",
@@ -297,6 +297,16 @@
     "what": "Congress passed the ROTOR Act aviation safety bill, sending the legislation to the President."
    }
   ]
+ },
+ "bermuda-triangle-deep-sea-drone": {
+  "added": "2026-12-17T15:27:09+00:00",
+  "first": "2026-12-16T16:03:09+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
+  "link": "https://youtu.be/K8bCMBQPBY0",
+  "niche": "SCIENCE",
+  "one_line": "An underwater drone expedition to the bottom of the Bermuda Triangle captured unusual deep-sea footage.",
+  "topic": "Bermuda Triangle underwater drone footage",
+  "waves": []
  },
  "bermuda-triangle-drone-footage": {
   "added": "2026-12-17T00:47:58+00:00",
@@ -470,7 +480,7 @@
   "next": "Highway reopening schedule",
   "next_date": "2026-12-19",
   "niche": "ROAD",
-  "one_line": "A fiery 16-vehicle crash inside the Carlin Tunnel on I-80 in Nevada resulted in minor injuries and temporary closures.",
+  "one_line": "Officials released new details confirming minor injuries and no deaths following a massive 16-vehicle fiery crash in the I-80 Carlin Tunnel.",
   "topic": "Carlin tunnel fire Nevada",
   "waves": [
    {
@@ -604,9 +614,9 @@
  "china-gansu-earthquake": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T10:25:00+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1lEX1JmSEIybVlCazF4U1FkaXR2SGpYckFrUjBXdjh1S3FBRDJVaWdFaU9HZGNTZ2ZyRmFfOTh3UFpIV1huQmkzYk5YTXQyWUl0d182Mi1kajNrdEZiMXdrSTRFYVJSMWh3UWRkZTR1Mjc4LWJncG9XWTJnZVlOc3BzZnhLdWZiNkJoTEgwT2lRME1uZWdhbEFwc3Y?oc=5",
-  "next": "Rescue updates",
+  "next": "Rescue and relief efforts update",
   "next_date": "2026-12-19",
   "niche": "DISASTER",
   "one_line": "An earthquake of magnitude 5.8 strikes China's Gansu province, killing over 60 people, trapping dozens and damaging thousands of homes.",
@@ -675,6 +685,15 @@
     "outlets": 5,
     "size": 6,
     "what": "The death toll from the Gansu earthquake rose to 62 as thousands of displaced residents faced extreme freezing temperatures."
+   },
+   {
+    "at": "2026-12-17T15:27:09+00:00",
+    "headline": "Thousands displaced by deadly Gansu earthquake face forecast lows of −17 °C, China - The Watchers",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTV1ckxxalFEbTNDWVBET2RDUmJUNlhKbjNTbThJMUR4UzBsOXlUMDUwRzNQLTgtSjBJNmhpOXRqOXFyUjFKM3F2VE5CUmlueUZBbzdNNjBSdkNmSEZtOGtIRGVXR2FnemRlX2NzaDRNQlgzcHNCWGFmX0ZCSkxmQlBEbw?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Displaced residents facing freezing temperatures of -17°C have become the primary crisis following the Gansu earthquake that claimed 62 lives."
    }
   ]
  },
@@ -718,7 +737,7 @@
   "last_check": "2026-12-17T14:09:28+00:00",
   "link": "https://youtu.be/vlT9QC6IDTQ",
   "niche": "CELEB",
-  "one_line": "A CNBC anchor named in Warren Buffett's will decided to turn down the money.",
+  "one_line": "A CNBC anchor was named in Warren Buffett's will and chose to turn down the money.",
   "topic": "CNBC anchor Warren Buffett will",
   "waves": [
    {
@@ -744,7 +763,7 @@
  "coast-guard-rescues-grounded-ship-massachusetts": {
   "added": "2026-12-16T21:53:21+00:00",
   "first": "2026-12-15T22:33:00+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2dYa051bk5BUTZNYWhxbFRkY0lKcVk1ZGtPZS1la2N3WVJhazJyN09GdTZVS3Z0OGVUM2RETUhiYlFEazlyaUhfblBab1dHeXJ4ZTFaQXZsbjhDek44NVFjN2NpWjV6eEhxTDVfNnZCTUgwZU5rdWhENWM5dDNfdmk0RzFmZ3BmVG1qTk5mS0FTUEdsSkxVV3lZMA?oc=5",
   "next": "towing salvage operation",
   "next_date": "2026-12-18",
@@ -761,7 +780,7 @@
   "next": "President signing bill into law",
   "next_date": "2026-12-20",
   "niche": "FLIGHT",
-  "one_line": "Nearly two years after a deadly midair plane crash, Congress passes a major aviation safety bill sending it to the White House.",
+  "one_line": "The US House passed major aviation safety legislation prompted by families of victims from a deadly midair crash.",
   "topic": "Congress passes aviation safety bill",
   "waves": [
    {
@@ -881,7 +900,7 @@
  "deen-castronovo-death": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T16:28:55+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWlPWFZta1RmNWxpZmMyWXhtQlRpVUIwWVZSU1RzNFBYajg1WUE1TmtrRHdoREdBeGI0X2VHWnA1bmxvUXBHVFBqM0hkZzl4VjIxNHlpN2hzWE53YmhVMVJUZV9nUGJxRkZ4QWh1VXVCc0pEWHB4cl85TU42UnR3NjAxdGhTWUREU0dieVJTSHA0cUE?oc=5",
   "next": "Band tribute concert",
   "next_date": "2026-12-20",
@@ -1056,7 +1075,7 @@
  "escaped-tiger-captured-india": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:46:00+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cnpXSWp3M2FVdi1CTEJsdXNsWVVnQ2xPMk9SQ3FmZGxVWkVhbE9Cd21IN3FwVWpYLU9fZElJUWxEZUVEZEdSREFnRnRXZkRxOFVTaWdtcXcySG5QYmJ1VHU1U2Nzb0J0eXcyWFNfR0Z4dw?oc=5",
   "next": "Zoo security review",
   "next_date": "2026-12-25",
@@ -1181,7 +1200,7 @@
  "flagler-beach-plane-emergency-landing": {
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-13T10:44:38+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQemR4RlpVRnNFa0dTTUttLU10YTJyTk5GZmdtS0RpaGVXQ3dWRWo4ak5famxUYko1R3h4RnFBMjgxcmJGZDFDWFh6cWRxZ1ZpaFo4aW5ncW1kQ1dhZjV2ck1mQU1peDRFbHhWTVhwcm93aXM1bDBMZklibXkwaTJGSW1STGx5S1M1UDVSYXZjTXR0MjRILW8xbWVEb2dESzhoeGI4bEZucmo4X1drWkJtQ25QbDRlaFN4TVUtSmxGWGJMbmRDS3hkeTRzVHVhYTJTS0I0ZVJxVnFxN2tOd0dQRF9QZmllaV84cnVwaDNCM1ZLRlhsZDJOdDAwOGk2b1FkcXdkeUtMUFJybWl1Rk10b3RjUk0?oc=5",
   "next": "FAA preliminary report",
   "next_date": "2027-01-16",
@@ -1264,11 +1283,11 @@
   "first": "2026-12-15T12:45:48+00:00",
   "last_check": "2026-12-17T07:34:46+00:00",
   "link": "https://youtu.be/898KiMcHo6w",
-  "next": "court sentencing hearing",
-  "next_date": "2027-01-15",
+  "next": "daycare inspection report",
+  "next_date": "2027-01-17",
   "niche": "ANIMALS",
-  "one_line": "The daycare owner where a pet raccoon fatally attacked an infant girl broke down in court as new details emerged.",
-  "topic": "Florida daycare raccoon attack baby death",
+  "one_line": "An infant died in Florida following a rare and tragic raccoon attack at a local daycare facility.",
+  "topic": "Florida daycare raccoon attack infant death",
   "waves": [
    {
     "at": "2026-12-16T01:13:05+00:00",
@@ -1394,12 +1413,12 @@
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T09:40:35+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDI2YXREdHpXOFFvLXpZMXFPVWVMNHZSencyUFdLak92OWRteHZ3eElWOUpiTERiRnJ3OEw4U01XeWxHTnRqcFJMM1NDQmpNRHlqLS1lNXlaRmhUSU9tcERrZF9vQnZBVy1JWWp3T3d5VjJocGo5a0NsODlGWHBMdW5JYUlTUjQ4bTNGU0VDRGhNQUJa0gGaAUFVX3lxTE9rNnYtU1RuUXdIRFdQQ3dtNjNYXzJVdTFQVWlSQnlyQ2Q1M3Y4T3JUeU9DZjNqcFdEUVUtYkZtbnVCekRneFFTX3loNXRIM2pTcVZmSnJNTG1GeDhEU3ZMTkxWX2lUZGEwa1ptVkp0MVBvYlAtSmlhVFpVNlBBS2pET3RqVk5YOGJaTGRsNHUtbW9JckdWamVHamc?oc=5",
-  "next": "NTSB preliminary report docket release",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGprU2FacFRrQkpCc3FpWDllbE12aDBJTEt4Y0FmUnpZSkE1X3lJQjVPdlRVMHZTemszYXpHSG91RnNHbExaWG9LakZFX2tJLTVJTGt3MTlRbEZjeGZFbjF5Y01rVzBrQkNSNENSZXlpN0NYS0wxSzllVzRjV3dhYW9hblRaOU9TREJrQm1yUkJwZUNkZVlVS0lxajQ?oc=5",
+  "next": "NTSB investigative update",
   "next_date": "2027-01-17",
   "niche": "FLIGHT",
-  "one_line": "A new NTSB report reveals that the Learjet that crashed in Florida was dropping at a staggering rate of more than 50,000 feet per minute.",
-  "topic": "Florida Learjet 50,000 fpm plunge",
+  "one_line": "The NTSB reported that the Learjet that crashed in Florida was breaking apart midair during its rapid descent.",
+  "topic": "Florida Learjet midair breakup NTSB",
   "waves": [
    {
     "at": "2026-12-17T09:40:35+00:00",
@@ -2094,10 +2113,10 @@
   "last_check": "2026-12-17T10:09:43+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRFdhVHVnT0xsX2hFVmxMa0xvNUg5RU9scTJlUk93UjdlNWRjVk5KNGpnRk9KSGZTMzVjeDFrMUhZQmdvQVlmZmZjcTNjVDdKYkNWVzhaSlhJUUU?oc=5",
   "next": "NTSB final report",
-  "next_date": "2027-11-16",
+  "next_date": "2027-11-17",
   "niche": "FLIGHT",
-  "one_line": "Two air traffic controllers were fired for leaving their shifts early on the night of the deadly LaGuardia collision.",
-  "topic": "LaGuardia crash air traffic controllers fired",
+  "one_line": "Two air traffic controllers were fired for leaving early before the fatal LaGuardia crash.",
+  "topic": "LaGuardia air traffic controllers fired",
   "waves": [
    {
     "at": "2026-12-16T13:19:11+00:00",
@@ -2210,8 +2229,8 @@
   "next": "Marine archeology report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "Researchers discovered an intact ship that sank in 1880 on the floor of Lake Superior in remarkably well-preserved condition.",
-  "topic": "Lake Superior 1880 shipwreck found",
+  "one_line": "A ship that sank in Lake Superior in 1880 has been found in remarkably good condition.",
+  "topic": "1880 shipwreck found in Lake Superior",
   "waves": []
  },
  "lax-people-mover-delay": {
@@ -2222,8 +2241,8 @@
   "next": "official opening date announcement",
   "next_date": "2027-02-01",
   "niche": "ENG",
-  "one_line": "Los Angeles International Airport's $3.3 billion automated people mover faces ongoing delays and is still unable to carry passengers.",
-  "topic": "LAX 3.3 billion people mover delay",
+  "one_line": "Los Angeles International Airport's $3.3 billion automated people mover train system faced ongoing delays preventing passenger service.",
+  "topic": "LAX automated people mover delay",
   "waves": []
  },
  "learjet-60-midair-breakup": {
@@ -2525,12 +2544,12 @@
   "added": "2026-12-17T09:40:35+00:00",
   "first": "2026-12-16T19:05:55+00:00",
   "last_check": "2026-12-17T09:40:35+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOC1yQ01pYnJyTFVJdHV4SGpKcVJ6NDF4V0VQU0FRUFBkdzdVc2ZVbkItSXZqOWhwYVdUNDVfN3RrQnhFSnRSODg5R3FTYzZuS0JTMDVrZnM4dGY1NUJHcUxlaVNqbGpNYkUzenlfLV8wWTVDVkg5Z2RWUHdjN3M1Y3dqbWE3U0U4cXpzbVdGcjdRT3JpOWpnbXNMdDByRW45bWdqZHN3dUVTaThkY1dreTJaYTNBOUxDSElFcVNPLTJTZFdDQjVwczlkN0xLanhkMk5wTjdpZExTTUpJ?oc=5",
-  "next": "Containment and air quality updates",
-  "next_date": "2026-12-18",
+  "link": "https://youtu.be/-sd0I9EuBdE",
+  "next": "official cause investigation report",
+  "next_date": "2027-01-17",
   "niche": "ENG",
-  "one_line": "A massive fire erupted at the LyondellBasell chemical plant in Channelview, Texas, triggering shelter-in-place orders and highway closures.",
-  "topic": "LyondellBasell plant fire Channelview",
+  "one_line": "The LyondellBasell plant facility in Channelview, Texas erupted into massive flames, sparking a major emergency response.",
+  "topic": "LyondellBasell plant fire Channelview Texas",
   "waves": []
  },
  "lyondellbasell-channelview-plant-explosion": {
@@ -3388,10 +3407,10 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZGNSUmhxM0JPOW14cFlwMmZKTEFKV0NSZGJEVGpHZmF2WWlDSHBWeWJmT0VTcVYzXzQ4UEE3M284ejNualBGTVFsMXBWb19zb19zeFhRMjRxbTZKd0g5NF9lc2VtWDhKMGZDcjJDNEVyQ2ExUk9WVGJkN3JXUQ?oc=5",
-  "next": "Further declassified archive releases",
-  "next_date": "2027-01-15",
+  "next": "Pentagon or White House official response to the declassified email",
+  "next_date": "2026-12-20",
   "niche": "MYSTERY",
   "one_line": "Newly declassified US government UFO files from 2006 reveal a White House email discussing the alleged recovery of an alien body.",
   "topic": "New Pentagon UFO files alien body claim",
@@ -3440,6 +3459,15 @@
     "outlets": 4,
     "size": 8,
     "what": "Newly declassified 2006 Pentagon UFO files reveal a White House email claiming the government recovered an alien body."
+   },
+   {
+    "at": "2026-12-17T15:27:09+00:00",
+    "headline": "‘He saw one, up close and personal’: New Pentagon UFO files include a chilling claim of an encounter with an alien body",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRHQ2YmloNnQyY2M0T0xwNTRvV1V0ZUxMMVdWSHkydnJLeW9rM0ZldGtMTzg0Q25MSDcyTmNybFBaRUJhOTl2RFpEQ1JGVHI5UE5KdFJpZTRrTDlTTTVabnpnMXZPZkNLcWhuU2JmSlJlbEMwMlllVXBHLTRxMGY4NlZ3eGpXaFJrTFZVbU1PNDJ1WEdwMkRpZHh6cXFmb1M3NU5HRldMWkJGcDBuT1Qtc0wzN3FidWROeXFkUU1QWVpnR2hqTXh0QUVYQUQ5TTVKWmhHZllR?oc=5",
+    "outlets": 3,
+    "size": 8,
+    "what": "Newly declassified Pentagon files from 2006 revealed a White House email claiming government agents guarded an alleged recovered alien body at Minot Air Force Base."
    }
   ]
  },
@@ -4216,6 +4244,29 @@
    }
   ]
  },
+ "virginia-i64-afton-mountain-rockslide": {
+  "added": "2026-12-17T15:27:09+00:00",
+  "first": "2026-12-16T15:03:09+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
+  "link": "https://youtu.be/XETNFiSc680",
+  "next": "Interstate reopening timeline and geological stabilization assessment",
+  "next_date": "2026-12-20",
+  "niche": "ENG",
+  "one_line": "A massive rockslide on Afton Mountain in Virginia sent giant boulders crashing onto I-64, injuring two people and closing the interstate indefinitely.",
+  "topic": "Virginia I-64 Afton Mountain rockslide",
+  "waves": [
+   {
+    "at": "2026-12-17T15:27:09+00:00",
+    "headline": "Geologist says I-64 rockslide on Afton Mountain ‘was not a surprise’",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZrQ3NLalBSRDkwbzJ5anhFbzJ6QUZrYmJwLWtoc1VfS09KSUxaLXdKY3R4dGROZkpmX2pMS2pleHZ1XzJkcHlvSXFyNndKM3IzSDRnVmI2ZDg2ZDdFbGFNQmdJc2VaTDdScVMtSDFXd05rQWtWSXE1VnFNUlBEbjllZHFUbWFMWFFJUHJMSVkwQ1NlM3ZsStIBngFBVV95cUxQZGtoTGo1WDI5Y0pKYThpUmxfb19yb1lpYmtpVGc1ZjdZYjMxb3A0Q2JkdDlhQVBJaGE2YWphamU1bjdNbThXMk9Jb3prVUR0ZUo0cUY0WENtYWxhbDh6UHBPLVRLMDJUdHRqa09BV1pkSWt0SDVFQnlQVnlDT09wV2RHWEZiaFZ6THNMaXpRNHRsdTF2QmpmUjhCRGNudw?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "tg": "2026-12-17T15:27:09+00:00",
+    "what": "Virginia Governor Spanberger declared a state of emergency and VDOT announced extended closures after a massive rockslide on Afton Mountain injured five people."
+   }
+  ]
+ },
  "virginia-i64-rockslide": {
   "added": "2026-12-16T23:20:35+00:00",
   "first": "2026-12-15T23:43:43+00:00",
@@ -4346,10 +4397,20 @@
   "topic": "Virginia mountain collapses onto I-64",
   "waves": []
  },
+ "weasel-chases-man-michigan": {
+  "added": "2026-12-17T15:27:09+00:00",
+  "first": "2026-12-16T23:45:09+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
+  "link": "https://youtu.be/XFTIbA4QtaI",
+  "niche": "ANIMALS",
+  "one_line": "A home security camera in Michigan captured a fearless weasel aggressively chasing a man and his chickens.",
+  "topic": "Weasel chases man and chickens Michigan",
+  "waves": []
+ },
  "yavapai-county-semi-crash-caught-on-camera": {
   "added": "2026-12-17T06:07:47+00:00",
   "first": "2026-12-17T00:11:00+00:00",
-  "last_check": "2026-12-17T15:10:25+00:00",
+  "last_check": "2026-12-17T15:27:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5",
   "niche": "ROAD",
   "one_line": "Dramatic dashcam footage captured a semi-truck crash in Yavapai County.",
