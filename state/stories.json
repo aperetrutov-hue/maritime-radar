@@ -21473,42 +21473,6 @@
   "topic": "Aircraft collision report",
   "us": false
  },
- "lake-george-excursion-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T17:10:28+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-10T17:10:28+00:00",
-  "headlines": [
-   "Electrical fault suspected in Lake George excursion boat fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T17:10:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWJGOU9RUnJjNVVQVkEtSTU3b0FYUEFOZ1ZYSkw4b1lBQ0V3bHo1amRJUUdUZXFWaGRqcHdXMHkzQjh0bjVnTkdmQkdFanZxTXE5eEdEN0Z6YWw1TWRBa2MzcHlhTkkwUGpuSjI5ZEpnc0pwRmZQcFNfVHJBOGRpVHpqQnhDU0QyR3VHa0pVMA?oc=5",
-   "published": "2026-12-10T16:30:00+00:00",
-   "title": "Electrical fault suspected in Lake George excursion boat fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWJGOU9RUnJjNVVQVkEtSTU3b0FYUEFOZ1ZYSkw4b1lBQ0V3bHo1amRJUUdUZXFWaGRqcHdXMHkzQjh0bjVnTkdmQkdFanZxTXE5eEdEN0Z6YWw1TWRBa2MzcHlhTkkwUGpuSjI5ZEpnc0pwRmZQcFNfVHJBOGRpVHpqQnhDU0QyR3VHa0pVMA?oc=5",
-  "names": [],
-  "one_line": "An electrical fault is suspected in an excursion boat fire on Lake George.",
-  "recent": [
-   {
-    "published": "2026-12-10T16:30:00+00:00",
-    "source": "WorkBoat",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "WorkBoat"
-  ],
-  "title": "Electrical fault suspected in Lake George excursion boat fire",
-  "topic": "Lake George boat fire",
-  "us": true
- },
  "lake-michigan-fishing-boat-missing-1998": {
   "alerted": null,
   "big_sent": false,
