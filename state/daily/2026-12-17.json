@@ -1,5 +1,5 @@
 {
- "ai_calls": 441,
+ "ai_calls": 460,
  "alerts": [],
  "blocked": [
   {
@@ -596,6 +596,21 @@
    "conf": 90,
    "reason": "Tanker attacked and sunk near Djibouti",
    "title": "Four Crew Missing After Tanker Sinks Near Djibouti Following Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker hit by projectile strike in a conflict zone near Djibouti",
+   "title": "Tanker Lilac sinks off Djibouti after projectile strike; up to 7 missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Indian Navy searching for missing crew after attack on tanker Lilac",
+   "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "Multiple oil tankers hit by strikes during ongoing armed conflict with Iran",
+   "title": "Iran Hits at Least Eight Oil Tankers in a Day"
   }
  ],
  "items": [
@@ -2530,6 +2545,55 @@
    "story": "cowichan-marine-sar-sailboat-rescue",
    "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "windstar-french-polynesia-anniversary",
+   "title": "Windstar marks 40 years in French Polynesia with expanded sailings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Congress passes aviation safety reform bill based on DC midair collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-72-bridge-strike",
+   "title": "Highway 72 in Arvada to stay closed for days after semi hits bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "woods-hole-vessel-flooding-rescue",
+   "title": "Coast Guard rescues four fishermen off Woods Hole after vessel was ‘taking on water’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cuba-lost-shipwreck-vikings",
+   "title": "Did the Vikings reach Cuba hundreds of years before Columbus? A lost wreck in Cuba could offer clues.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-hedland-bypass-channel",
+   "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "silver-muse-mumbai-cruise-season",
+   "title": "Silver Muse opens Mumbai’s international cruise season",
+   "us": false
   }
  ],
  "learned": [
@@ -2553,7 +2617,8 @@
   "florida-learjet-crash-ntsb-details",
   "afton-mountain-rockslide-i64",
   "afton-mountain-rockslide-i64-2",
-  "virginia-mountain-collapse-i64"
+  "virginia-mountain-collapse-i64",
+  "afton-mountain-rockslide-i64"
  ],
  "yt_searches": 0
 }
