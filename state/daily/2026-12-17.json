@@ -1,5 +1,5 @@
 {
- "ai_calls": 452,
+ "ai_calls": 460,
  "alerts": [],
  "blocked": [
   {
@@ -621,6 +621,16 @@
    "conf": 100,
    "reason": "Multiple oil tanker strikes by Iran in an ongoing armed conflict",
    "title": "Iran Hits at Least Eight Oil Tankers in a Day"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two oil tankers hit mines in Hormuz as Iran claims new traffic control phase"
+  },
+  {
+   "conf": 85,
+   "reason": "Chinese aircraft carrier extended deployment in disputed waters",
+   "title": "Record deployment: Chinese aircraft carrier spends more than two months at sea"
   }
  ],
  "items": [
@@ -2645,6 +2655,41 @@
    "score": 5,
    "story": "west-valley-home-fire",
    "title": "Massive fire tears through West Valley home",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "norwegian-cruise-ship-rescues-boater",
+   "title": "Norwegian cruise ship rescues person from boat adrift at sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "umaine-suspicious-device",
+   "title": "Live updates: Feds assisting after suspicious device found on UMaine campus",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "florida-boat-taking-water-rescue",
+   "title": "4 Rescued After Boat Begins Taking On Water Off Florida Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nineties-memories-list",
+   "title": "35 Random '90s Memories You Totally Forgot About",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dicaprio-joins-jolie-movie",
+   "title": "Leonardo DiCaprio Joins New Angelina Jolie Movie, Titanic Star Gives Statement",
    "us": true
   }
  ],
