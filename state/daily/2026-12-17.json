@@ -1,5 +1,5 @@
 {
- "ai_calls": 310,
+ "ai_calls": 328,
  "alerts": [],
  "blocked": [
   {
@@ -2024,6 +2024,27 @@
    "story": "ss-united-states-reef",
    "title": "With The Sinking Of The SS United States, Is The Ocean Liner Era Over?",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fire-island-ferry-swimmer-rescue",
+   "title": "Fire Island Ferry Workers Rescue Distressed Swimmer From Great South Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "long-island-government-building-fire",
+   "title": "Long Island Fire Guts Government Building Housing Range Office and 12 Rooms",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tempe-crash-trial-bone-fragments",
+   "title": "Court orders lab exams on bone fragments in Tempe crash trial",
+   "us": false
   }
  ],
  "learned": [
