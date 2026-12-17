@@ -1,5 +1,5 @@
 {
- "ai_calls": 299,
+ "ai_calls": 301,
  "alerts": [],
  "blocked": [
   {
@@ -521,6 +521,11 @@
    "conf": 90,
    "reason": "Attack on a tanker ship off Djibouti linked to regional conflict.",
    "title": "Four missing, feared dead, after attack sinks Saudi tanker off Djibouti"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker sinking linked to regional conflict waters near Djibouti/Red Sea.",
+   "title": "Saudi-linked tanker sinks off Djibouti"
   }
  ],
  "items": [
@@ -1929,6 +1934,27 @@
    "score": 10,
    "story": "wirral-collision-fraud-sentencing",
    "title": "Wirral man jailed for fraud after giving false identity at crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "celebrity-carnival-ships-close-encounter",
+   "title": "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 48,
+   "story": "florida-deputies-rescue-sinking-boat",
+   "title": "Florida deputies rescue four from sinking boat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bournemouth-fatal-crash-investigation",
+   "title": "Arrested man released under investigation after fatal crash",
    "us": false
   }
  ],

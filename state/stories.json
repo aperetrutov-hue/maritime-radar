@@ -4001,6 +4001,39 @@
   "topic": "New eSAIL wind propulsion model",
   "us": false
  },
+ "bournemouth-fatal-crash-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:44:54+00:00",
+  "headlines": [
+   "Arrested man released under investigation after fatal crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:44:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0ZTN1U1Qm5vblFpdTgxRnVGdDV6MEhndzBreEZTMWpfWVFTakQ3cDBJVHkybm1HcTVhTExTcVd0NWdES1VZT0FpQUR1U0Jya2NQWF9CU0s4R3hrSlVpdTRsTHl0UHJGb2lpTGdUekRxQXFyYVlhYm5Za2FXVHRoS0pCdkNMS2ZWYlplMUdDVUtrU3hadHd4dnRPdWY?oc=5",
+   "published": "2026-12-17T08:54:45+00:00",
+   "title": "Arrested man released under investigation after fatal crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0ZTN1U1Qm5vblFpdTgxRnVGdDV6MEhndzBreEZTMWpfWVFTakQ3cDBJVHkybm1HcTVhTExTcVd0NWdES1VZT0FpQUR1U0Jya2NQWF9CU0s4R3hrSlVpdTRsTHl0UHJGb2lpTGdUekRxQXFyYVlhYm5Za2FXVHRoS0pCdkNMS2ZWYlplMUdDVUtrU3hadHd4dnRPdWY?oc=5",
+  "names": [],
+  "one_line": "An arrested man was released under investigation following a fatal crash.",
+  "recent": [
+   {
+    "published": "2026-12-17T08:54:45+00:00",
+    "source": "Bournemouth Echo",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Bournemouth Echo"
+  ],
+  "title": "Arrested man released under investigation after fatal crash",
+  "topic": "Fatal crash investigation arrest",
+  "us": false
+ },
  "bowling-green-tornado-recall": {
   "alerted": null,
   "big_sent": false,
@@ -6139,6 +6172,39 @@
   "title": "Life extension work completed on Royal Canadian Navy frigate Toronto",
   "topic": "Canadian Navy frigate life extension",
   "us": false
+ },
+ "celebrity-carnival-ships-close-encounter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T12:44:54+00:00",
+  "headlines": [
+   "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:44:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGRJMzRjaEdsZU5SU1hOZTZKUEhXV0xRNlZBX1QtZmJzc2lkU0xJMUd1TGNwZ0N1QUFncnc2ZlFRd0JOZWw4QnFqRTJXaE9LOW84Y3dVeGFSd1Q1eG5MbWl2LVIwRmVIVFNlV2E1YnZSMzZ1MjVEZW5FcWJZejFMMjRDR0ZMZnZQRFdqSnlPcDgzbncteTZnT1NNakF5LVZqYTJHZC1abTdCSnJ3a21BLQ?oc=5",
+   "published": "2026-12-17T12:21:20+00:00",
+   "title": "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGRJMzRjaEdsZU5SU1hOZTZKUEhXV0xRNlZBX1QtZmJzc2lkU0xJMUd1TGNwZ0N1QUFncnc2ZlFRd0JOZWw4QnFqRTJXaE9LOW84Y3dVeGFSd1Q1eG5MbWl2LVIwRmVIVFNlV2E1YnZSMzZ1MjVEZW5FcWJZejFMMjRDR0ZMZnZQRFdqSnlPcDgzbncteTZnT1NNakF5LVZqYTJHZC1abTdCSnJ3a21BLQ?oc=5",
+  "names": [],
+  "one_line": "Celebrity Cruises and Carnival Cruise Line ships had a tense close encounter at sea.",
+  "recent": [
+   {
+    "published": "2026-12-17T12:21:20+00:00",
+    "source": "TheTravel",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "TheTravel"
+  ],
+  "title": "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea",
+  "topic": "Cruise ships close encounter",
+  "us": true
  },
  "celebrity-cruises-excursion-death": {
   "alerted": null,
@@ -13296,6 +13362,41 @@
   ],
   "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
   "topic": "Florida dengue outbreak",
+  "us": true
+ },
+ "florida-deputies-rescue-sinking-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-17T12:44:54+00:00",
+  "brk_score": 48,
+  "first_seen": "2026-12-17T12:44:54+00:00",
+  "headlines": [
+   "Florida deputies rescue four from sinking boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T12:44:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV01hSTBZMjZsMFdZd0dNd2ZVamM0Z3FRM25XTVloSWNOX0dYRXRVTl9tMEZqa0Q2WVdnSnJ5R0hkR09qRkxyNVA0eU9HS3ZWWkNqMEtlV01GcTJ3U0NBSk1aMVhxT0ZZcTlYampqdmNsc2xOdVl5MnlBUURqZW5ud0RHakExTjJHbnVVb0UtNzNiNkVsVVJjM1NjdVNPNVZLTVpmd3pkZ2JDVm5sQ1VDLVVVQzhkb1VTYlJVdlJOYw?oc=5",
+   "published": "2026-12-17T10:42:34+00:00",
+   "title": "Florida deputies rescue four from sinking boat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV01hSTBZMjZsMFdZd0dNd2ZVamM0Z3FRM25XTVloSWNOX0dYRXRVTl9tMEZqa0Q2WVdnSnJ5R0hkR09qRkxyNVA0eU9HS3ZWWkNqMEtlV01GcTJ3U0NBSk1aMVhxT0ZZcTlYampqdmNsc2xOdVl5MnlBUURqZW5ud0RHakExTjJHbnVVb0UtNzNiNkVsVVJjM1NjdVNPNVZLTVpmd3pkZ2JDVm5sQ1VDLVVVQzhkb1VTYlJVdlJOYw?oc=5",
+  "names": [],
+  "one_line": "Florida deputies successfully rescued four people from a sinking boat.",
+  "recent": [
+   {
+    "published": "2026-12-17T10:42:34+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 48,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Florida deputies rescue four from sinking boat",
+  "topic": "Florida deputies rescue sinking boat",
   "us": true
  },
  "florida-flash-flooding-storms": {
