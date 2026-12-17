@@ -1,5 +1,5 @@
 {
- "ai_calls": 461,
+ "ai_calls": 467,
  "alerts": [],
  "blocked": [
   {
@@ -636,6 +636,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Saudi-linked MT LILAC sunk by Houthis near Bab el Mandeb, two Indians feared missing as vessel sinks off Djibouti coast; what we know so far"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulk Carrier Sema M Runs Aground in Turkey After Drone Attack in the Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Germany signals tougher line with potential boardings of uncooperative Russian \"shadow fleet\" ships"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Drone strikes keep Russian seaborne grain exports near record lows in November"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to war-linked asset seizures involving Russian property.",
+   "title": "NY Times: How Ukrainian Lawyers Stalked, Then Seized a Russian Cruise Ship"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to ongoing Middle East maritime conflict and tanker losses.",
+   "title": "Middle East Maritime Crisis Escalates Amid Tanker Losses"
   }
  ],
  "items": [
@@ -2731,6 +2756,20 @@
    "story": "san-diego-migrant-smuggling-detained",
    "title": "67 Suspected Migrants Detained Along San Diego County Coast",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "california-beach-person-search",
+   "title": "Possible sighting triggers massive search for person off California beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "NYK Cruises cancels more sailings after ship fire off Japan",
+   "us": false
   }
  ],
  "learned": [
