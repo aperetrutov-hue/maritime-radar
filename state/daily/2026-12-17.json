@@ -1,5 +1,5 @@
 {
- "ai_calls": 467,
+ "ai_calls": 468,
  "alerts": [],
  "blocked": [
   {
@@ -661,6 +661,31 @@
    "conf": 95,
    "reason": "Connected to ongoing Middle East maritime conflict and tanker losses.",
    "title": "Middle East Maritime Crisis Escalates Amid Tanker Losses"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hormuz and Wider Escalations Indicate the IRGC is Still in Charge"
+  },
+  {
+   "conf": 85,
+   "reason": "Ship sinking in the Gulf of Aden during regional armed conflict",
+   "title": "Two Indian Nationals Missing After Chinese-Flagged Ship Sinks in Gulf of Aden, Says Shipping Minister..."
+  },
+  {
+   "conf": 95,
+   "reason": "Black Sea truce terms and military warnings related to the Russia-Ukraine war",
+   "title": "Russia says Black Sea included in holiday truces with Ukraine, warns of response if violated"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military wave of tanker strikes in an ongoing armed conflict",
+   "title": "Iran launches biggest 24-hour wave of tanker strikes since war began"
+  },
+  {
+   "conf": 90,
+   "reason": "Military procurement of amphibious bridging vehicles for army combat engineering",
+   "title": "Netherlands orders amphibious bridging vehicles for army"
   }
  ],
  "items": [
@@ -2769,6 +2794,48 @@
    "score": 75,
    "story": "asuka-ii-generator-fire-drifts",
    "title": "NYK Cruises cancels more sailings after ship fire off Japan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 72,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Engine room fire forces cruise ship to cancel nine sailings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "The Norwegian Aqua cruise ship.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cruise-ship-generator-fire-christmas-cancelled",
+   "title": "Fire breaks out on cruise ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Fire breaks out in cruise ship generator room during Japan voyage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "beached-vessel-officers-suspended",
+   "title": "Beached vessel’s officers suspended",
    "us": false
   }
  ],

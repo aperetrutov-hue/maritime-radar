@@ -2062,15 +2062,15 @@
   "eff": 85,
   "first_seen": "2026-12-14T14:12:48+00:00",
   "headlines": [
-   "Asuka II Cruises Canceled Through Mid-January After Engine Room Fire",
    "Asuka II Restores Power After Engine Room Fire Off Japan",
    "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises",
    "Asuka II Cruise Ship: What We Know About the Fire and Power Loss",
    "Japan’s Asuka Cruise Cancels Nine Asuka II Departures",
-   "NYK Cruises cancels more sailings after ship fire off Japan"
+   "NYK Cruises cancels more sailings after ship fire off Japan",
+   "Fire breaks out in cruise ship generator room during Japan voyage"
   ],
   "hot": "asuka-ii-generator-fire-drifts",
-  "last_seen": "2026-12-17T18:04:29+00:00",
+  "last_seen": "2026-12-17T18:14:11+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/passenger/cruise/asuka-ii-fire-cruise-cancellations",
    "published": "2026-12-17T17:41:25+00:00",
@@ -2103,12 +2103,13 @@
    "The Maritime Executive",
    "Around Prague",
    "Travel And Tour World",
-   "Baird Maritime"
+   "Baird Maritime",
+   "USA Today"
   ],
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
   "topic": "Asuka II engine room fire",
-  "us": false
+  "us": true
  },
  "austins-ferry-weapon-theft": {
   "alerted": null,
@@ -2967,6 +2968,39 @@
   "title": "How air pockets may offer a fighting chance to those on board sunken Bayesian yacht",
   "topic": "Panama Canal Neopanamax draft",
   "us": true
+ },
+ "beached-vessel-officers-suspended": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-17T18:14:11+00:00",
+  "headlines": [
+   "Beached vessel’s officers suspended"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-17T18:14:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXVQUFVramRKMlMzUmZWLVlvY2laSnZYb19xQm10T2lEVnlPN3RNSkctd2FKbWpIaXQ0VEtxZXdkQWpUbV9zd1pSSkNmd0NoUjZTOVRWQjFPdjYtWkhfVzlmMlRJOE9GQ1VLRHpucllReHh3RVVETlh2OGFoWDg1ZnFQSkQycjRIV2FJYUlR?oc=5",
+   "published": "2026-12-17T16:00:00+00:00",
+   "title": "Beached vessel’s officers suspended"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXVQUFVramRKMlMzUmZWLVlvY2laSnZYb19xQm10T2lEVnlPN3RNSkctd2FKbWpIaXQ0VEtxZXdkQWpUbV9zd1pSSkNmd0NoUjZTOVRWQjFPdjYtWkhfVzlmMlRJOE9GQ1VLRHpucllReHh3RVVETlh2OGFoWDg1ZnFQSkQycjRIV2FJYUlR?oc=5",
+  "names": [],
+  "one_line": "Officers of a beached vessel face official suspension following an investigation.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:00:00+00:00",
+    "source": "Philstar.com",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Philstar.com"
+  ],
+  "title": "Beached vessel’s officers suspended",
+  "topic": "Beached vessel officers suspended",
+  "us": false
  },
  "beech-island-motorcycle-crash": {
   "alerted": null,
@@ -10238,24 +10272,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T16:47:06+00:00",
+  "brk_at": "2026-12-17T18:14:11+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-16T10:24:43+00:00",
   "headlines": [
-   "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
    "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
    "Cruise ship fire breaks out in generator room during Japan sailing",
    "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
-   "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled"
+   "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled",
+   "Engine room fire forces cruise ship to cancel nine sailings",
+   "Fire breaks out on cruise ship"
   ],
   "hot": "cruise-ship-generator-fire-christmas-cancelled",
-  "last_seen": "2026-12-17T16:47:06+00:00",
+  "last_seen": "2026-12-17T18:14:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUJhdVFvZjNCelBsMmZ6bTI3eFBFSU1SVEUwam11Wmo3eXBQR3BzenFHZGhuNWdwTEI3RzM1cEgyZmd5Z1VYTXJ2LXVOT0NJUFh0NS1pZ1cteDZsTWpJUnNRT18zU2dxd3lEVzlRV2t4eWtVYnlmMHlZWUtYNmp0T0c0MkdwMHhfVVFXV2FFMU1OOU9SRVh6VGozR0dMWlRQLXdSeURqV1lTSEhpR05GbzJ1SFBHWTU1Vld2VHpB?oc=5",
-   "published": "2026-12-17T16:29:34+00:00",
-   "title": "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9leFN3bUxfME9OM0h5LVBTZ1JjcmNhaU5CQS15a0ZSR1NKSzMwVmphVlVTVTMzV2ZMTmN3a0ZxUUxJU3RZQldCc3JTbmZKNjdVRVJvRmJjZ3lSN21STnNqMHdmdnJfY0k3SGVabGdxTDFLUTNreEHSAYoBQVVfeXFMUDIxVjF3bjA1RktEc1drQUZDZ2toTUdTcjlrWURoQVFaV3U2ODZiRUhETzVXWWxzeDBqNEJGS1ZiQkk4Tlo5MWRZbzZ2TlFHZllwaGJpZDM5MXBKVTFUdmU3eFI3Y0N2MUpGQm1hSi1xazlMbS1Dd2NiVXhHeG4yS0pwd1RlOW16eHFR?oc=5",
+   "published": "2026-12-17T17:12:00+00:00",
+   "title": "Fire breaks out on cruise ship"
   },
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
   "names": [],
@@ -10265,6 +10300,16 @@
     "published": "2026-12-17T16:29:34+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T17:08:40+00:00",
+    "source": "safety4sea",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T17:12:00+00:00",
+    "source": "NJ.com",
+    "trade": false
    }
   ],
   "score": 85,
@@ -10272,7 +10317,9 @@
    "Cruise Mummy",
    "People.com",
    "Central Oregon Daily",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "safety4sea",
+   "NJ.com"
   ],
   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
   "topic": "Cruise ship generator fire",
@@ -28250,19 +28297,19 @@
   "eff": 85,
   "first_seen": "2026-12-13T17:35:22+00:00",
   "headlines": [
-   "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay",
    "Norwegian Aqua Rescues Stranded Boater Near Bahamas' Great Stirrup Cay on December 12",
    "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
    "Norwegian Aqua turns around to rescue a boater in the Bahamas",
    "Norwegian Aqua Reportedly Rescues Stranded Boater In The Bahamas",
-   "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat"
+   "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat",
+   "The Norwegian Aqua cruise ship."
   ],
   "hot": "norwegian-aqua-rescues-stranded-boater",
-  "last_seen": "2026-12-17T05:28:46+00:00",
+  "last_seen": "2026-12-17T18:14:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWNQWlBFY2dfSFFxRmRZaE1xQVNvVmpXZ2lxUVN3TW5XTFE4U2RPUzlVc3lqdC1QRXA3V3kwdjB4TWkybUpIOGVwWVNsWGd6aUVqQTN0MWVCbXJpNVlMUkROZE5HRGprLVRiYXJmWDQ1VnBMV0liU2xQUVFUXzlDSTZFa1ZXWHcwR3VJV1pvb0p6T1ZGdlNN?oc=5",
-   "published": "2026-12-17T04:03:00+00:00",
-   "title": "Norwegian Aqua Turns Back near Bahamas After Crew Spots a Small Boat"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNck5DM3NySFk1aTU3dmlaRVRkYUpKbUNQLXJReV9FdEJlbHBaQjdNR2phU0o3TGxmWVZtUTcxWTNCbTNDWk1pTWU5ZTJpYjNGcVY4YXpUYVcyb3EwTUJMOHdtSUFOMnpDWkNlOWNhZjFzZkhMbW5lWVpRZV9OM3A1TXo0b3VOUkZKOXhzSmNsSVl5VEVoLUlFUkQzVHJVNURYWEN6b241eWpPdVBReW45bnE1U0tjSTNsRnRXMDBfRmkzeTNpYzJR?oc=5",
+   "published": "2026-12-17T17:05:36+00:00",
+   "title": "The Norwegian Aqua cruise ship."
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWVZNWw5ZFBvbHY3RktSQm5WTk9fT2hpalpNaldySGJmYUJUNUhFVlJNWUVUeVBoZ2s0LV9BWFBwQ3ZpQVp4cEx0OVRtbFFJcGlUczdURE5CV0Z6UHdRYmdqSHduU19GM0EzdnJSUzVSMEZVSlR2Ri1JcnJQeTNSWEZLY1dxMlJIa2J3WEhQZGhPSG83VEtnclNHSzRGOFNmNFZLWS13WG16X00?oc=5",
   "names": [
@@ -28271,8 +28318,8 @@
   "one_line": "The cruise ship Norwegian Aqua used its lifeboat to rescue a stranded boater near Great Stirrup Cay.",
   "recent": [
    {
-    "published": "2026-12-17T04:03:00+00:00",
-    "source": "https://travelhost.com/",
+    "published": "2026-12-17T17:05:36+00:00",
+    "source": "The Lufkin Daily News",
     "trade": false
    }
   ],
@@ -28283,7 +28330,8 @@
    "Cruise Fever",
    "Pirates and Princesses",
    "Cruise Addicts",
-   "https://travelhost.com/"
+   "https://travelhost.com/",
+   "The Lufkin Daily News"
   ],
   "title": "Norwegian Aqua Uses Lifeboat to Rescue Boater Just 75 Miles from Great Stirrup Cay",
   "topic": "Norwegian Aqua rescues stranded boater",
@@ -28858,19 +28906,19 @@
   "eff": 51,
   "first_seen": "2026-12-10T08:55:43+00:00",
   "headlines": [
-   "NTSB reviews steering controls in tanker-riverboat crash",
    "National Transportation Safety Board Zeroes in on Steering Gear Component in Mississippi River Cruise Ship Collision",
    "NTSB Examines Atlantic Asphalt Steering Gear",
    "NTSB Examines Tanker Steering Failure in New Orleans Collision",
    "NTSB Examines Steering Failure in New Orleans Ship Collision",
-   "NTSB Probes Steering Failure in New Orleans Cruise Ship Crash"
+   "NTSB Probes Steering Failure in New Orleans Cruise Ship Crash",
+   "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says"
   ],
   "hot": "ntsb-tanker-steering-failure-cruise-ship",
-  "last_seen": "2026-12-12T08:54:00+00:00",
+  "last_seen": "2026-12-17T18:14:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QOXlHX3lkZlRqLUZrd2pJYXZkeUFheWpMa1VWa1JPT21maFViQlp3LXpNZUdtaE9SaWU4cEdhUGtJSURRdmwxM1FjbUFKdzdYa1R5Vm1pWkhpeTdrZ3QyZ1BXUVAtTzBJM3c?oc=5",
-   "published": "2026-12-12T07:28:58+00:00",
-   "title": "NTSB Examines Steering Failure in New Orleans Ship Collision"
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxObzFxa0xLQzhwVWlIelZJOWMzdml6VUY3c0ZTcmNGRERGWXdjVXdIaWZ3dEF6S0tMRU9iMVhkUEdZa016TV80VFJvSHo2SVlJOFoybVRYUVZwOHlWQi1reVFKQUFIVkZteWV4ZnlUWmFZVXh0ZVBzTDNDVkl0ZFJkZ3NuT3g3a3hDQnV0N0I1emF1RHdqbFRqeXNKRTliMUNTaTMwd3piaHBqSVNCMTZKR3VfazFMcjlsZVQ0bXQ3NXBvNVVSdzNseFBacmxPUnlNa2FTMkNpeTB5cllQUXdZd04wRzRRYndEOVQtalE3UFFTYU5oaEtxVnZMb01QaXUxNlo0T1FCNk5MbHJaX0lEcUc5bWlsRkJJdzBlUkwtNzBybEtTbkwxQ0ZZWVc1eE9MRmNGamZzaDNGNVkzbzlEdEtQSlFOUXB3MEpMNU1WNGFnQzc2UmhDb29MSjdOQnBPakZpbHdPb2RUWUl4bzB6endxYS1tUFpIQUdaTWloTHdPZU9TM3RkdmJqSEhWa3RlMGJKWXRB?oc=5",
+   "published": "2026-12-17T13:36:25+00:00",
+   "title": "Tanker's rudder stuck 2 minutes before New Orleans riverboat crash, NTSB says"
   },
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZOUWQ5YkNaR3NjVGRGRWRQa3FnSXpVUld2RzM3RVFtdHZObHZuaDR3THhleERqaWs1ZkVPU1RyYTRTamtHZUJkNnpUczVsRE1ad25qZm03NUtPXzhmbkc2cE81NjB1ckVjb3dSUTAySEFHd240Rm5XMXZqUlNvWXNUZWJDcHF4ajFvVHh3ak12ajZleERiOWE3R0I0SV9rX2FfWExodGFTUXZoV2lZZ3VoYWUwdHFzSjZqUWlpbWcyWEN3?oc=5",
   "names": [
@@ -28881,23 +28929,8 @@
   "one_line": "Federal investigators suspect a steering part malfunction after a tanker sank a riverboat in New Orleans.",
   "recent": [
    {
-    "published": "2026-12-12T07:27:40+00:00",
-    "source": "SuaraGarut.ID",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T07:28:08+00:00",
-    "source": "bsinews.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T07:28:58+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T07:28:09+00:00",
-    "source": "Limapagi",
+    "published": "2026-12-17T13:36:25+00:00",
+    "source": "WPDE",
     "trade": false
    }
   ],
@@ -28918,7 +28951,8 @@
    "The Waterways Journal",
    "SuaraGarut.ID",
    "cwibc.co.id",
-   "Limapagi"
+   "Limapagi",
+   "WPDE"
   ],
   "started": "2026-11-13T08:00:00+00:00",
   "title": "Federal investigators suspect steering part malfunction after tanker sinks riverboat in New Orleans",
