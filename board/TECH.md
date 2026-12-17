@@ -1,4 +1,4 @@
-# News board — Thu 17 Dec 22:30 Vilnius
+# News board — Thu 17 Dec 22:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,13 +11,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 41 h ago · YT best: CNN 442K in 9.8h · [news](https://youtu.be/d-pA4J3XEoI)
 - **63** 🇺🇸 **DOJ AI cyberattack** — The U.S. Justice Department confirmed a cyberattack on its legacy emergency alert system amidst an AI-powered hacking wave.
   - Angle: Justice Department Breached by Hackers Using AI-Powered Attack Tools · Show: DOJ seal and servers · Next: Congressional cyber committee briefing
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5)
 - **61** 🇺🇸 **Tesla California driverless testing permit** — Tesla applied for a California DMV permit to test fully driverless vehicles on public roads.
   - Angle: Tesla applies for California DMV permit to test fully driverless vehicles · Show: Tesla autonomous car · Next: DMV permit decision
-  - 12 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWW1BUlNWaHM0RHlkOHh2c09nMVM4ODA5LVBWWGh0R0xUR2ZjdEJBS1kyM1RPXzRMakJJbHdOYkV2dmJFMkhqUGZoR2oyaVFJSk5lckEyVW9mdV81cklLQjZSTmEwek9NM1JjNEM1TlYydw?oc=5)
+  - 12 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWW1BUlNWaHM0RHlkOHh2c09nMVM4ODA5LVBWWGh0R0xUR2ZjdEJBS1kyM1RPXzRMakJJbHdOYkV2dmJFMkhqUGZoR2oyaVFJSk5lckEyVW9mdV81cklLQjZSTmEwek9NM1JjNEM1TlYydw?oc=5)
 - **60** 🇺🇸 📹 **Unauthorized drone near Trump National Doral** — The Secret Service investigates an unauthorized drone incident near Trump National Doral following the G20 Summit.
   - Angle: Secret Service investigates unauthorized drone near Trump National Doral · Show: Trump National Doral · Next: Secret Service investigation report
-  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
+  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
 - **59** **South Korean major banks AI hack data breach** — All four major South Korean banks suffered data breaches and hacking incidents, prompting security overhauls.
   - Angle: All Four Major South Korean Banks Hit by Massive AI-Aided Hacking Breach · Show: bank app security screens · Next: cybersecurity audit findings
   - 12 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5)
@@ -35,4 +35,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk80dDQ5QnhWRGpYdmdselV4OWxKX0dmd2c5bHNfYmZzQkh2eW9JYzdTbklpTUVJckh2WXJBTjB6aUhTUUhFR0Z1TFFQdEJkcGI5Vl9saHhvNldKWnBiaTN2eGk1WTF0OXo0Qk44bnU1Nzc1MFUwbTdCUk5TSXcwRHVCR2RYLWJyNHJ6SzA1VGJwb20wb2FVeFVpbFlPNmNLU2trQXpQZGFVWHRWLXFDd2Rwb2tkYXVpanNPZDBSZEs5Vk5ZcEJNTmlpaDlVM211OVp0OTQzMmdFNTBieEhIN0NPUGYtR25W0gHuAUFVX3lxTE92d1NWTzU3RFk4dzRSd3g0Wmh0ZlBtcDl5VWJhQ1pEeFlJU0FMMjBLeG8xWXB5eEtBUnBMTGNlYVJEQ2tjaFFldFkyRlJSX3NGS0M2VFFLcFJEcHlRd1hpMS1HWl9IRmJLQXV4a0FwQ19iTG5GbFB4bXZOa2FjSmktcW13ejZIbkd0WUR4TExBZHVESzNyRU1BQlBCazZfYkY2VUVZQmg0endQNGx6R3NpYlFmTThyNWFOZDdYdGFsVUg2ei1JTkI1enJlRFZCaFpuUFYwWl9ERzY3cExOeVRBVlJCVXRxWERoRllZbHc?oc=5)
 - **45** 🇺🇸 **Anonymous cyber attack warning** — Anonymous warns of impending cyber attacks targeting major digital infrastructure.
   - Angle: Anonymous Warns Of Major Cyber Threats Facing US Systems · Show: documents
-  - 2 outlets · first report 26 h ago · [news](https://x.com/TheStripesGirl/status/2133207292988231971?s=09)
+  - 2 outlets · first report 27 h ago · [news](https://x.com/TheStripesGirl/status/2133207292988231971?s=09)

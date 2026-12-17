@@ -12295,34 +12295,6 @@
   "topic": "Eamonn Holmes remembered",
   "us": false
  },
- "east-brunswick-home-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -49,
-  "first_seen": "2026-12-10T20:53:35+00:00",
-  "headlines": [
-   "Fire leaves East Brunswick home under construction uninhabitable"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T20:53:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajExN1FDR1R6Z1BBOGJodHpWTDh1aWtieFJKaVBJR2VCeHA2Z0x4a2drRDRFQUprQm5LemJSbDRZSm9ad2hJVUIwZFU0WElRaEx3OGF1WWNEdjF6OGExemgwY3VHRHFfVDlfaHlHRlBybUxmQUliUE53RzZFVTloMFNtdEd1bnptbXpiQzYwbUUtVm41aXRCYjU3Smp5TURzM2RTaXFBY18tRXFuSEFFdGFjSmNxS0V0V0JqTQ?oc=5",
-   "published": "2026-12-09T23:31:06+00:00",
-   "title": "Fire leaves East Brunswick home under construction uninhabitable"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajExN1FDR1R6Z1BBOGJodHpWTDh1aWtieFJKaVBJR2VCeHA2Z0x4a2drRDRFQUprQm5LemJSbDRZSm9ad2hJVUIwZFU0WElRaEx3OGF1WWNEdjF6OGExemgwY3VHRHFfVDlfaHlHRlBybUxmQUliUE53RzZFVTloMFNtdEd1bnptbXpiQzYwbUUtVm41aXRCYjU3Smp5TURzM2RTaXFBY18tRXFuSEFFdGFjSmNxS0V0V0JqTQ?oc=5",
-  "names": [],
-  "one_line": "A fire leaves an East Brunswick home under construction uninhabitable.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Fire leaves East Brunswick home under construction uninhabitable",
-  "topic": "East Brunswick home fire",
-  "us": true
- },
  "east-coast-cruise-passenger-overboard": {
   "alerted": null,
   "big_sent": false,
@@ -17550,14 +17522,15 @@
   "breaking": false,
   "first_seen": "2026-12-17T20:10:45+00:00",
   "headlines": [
-   "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds"
+   "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds",
+   "Oil from the SS Jacob Luckenbach, a freighter that sank in 1953, is linked to hundreds of oiled birds on California beaches"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T20:10:45+00:00",
+  "last_seen": "2026-12-17T20:59:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIVFBWdWxGdGpJZURYQVdZMGViQXUxNHlOd2puY045a09MR0poNGtFb1BLa3MxV3dnQ19wX3U4V3VvNExzbUlLNmFpQU5wc0Qwa3ZXa3UzbDRnOHNzTGV1Xzg1czZoblJpOEdNYWJ2ejk1VmZfZVl5NG9BT2Q?oc=5",
-   "published": "2026-12-17T13:49:51+00:00",
-   "title": "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzNNNmhQQ3REaVFMd3FxZ3R2cWdxNVFTek9QX0lEU2JDVTI4V3RWOXoxWEtSX2RvaDl5U2pLbFpTeXducDE0bkJfVV9fY200LVB2MTZqNE5MOGRJeGNJUlBXdmo5WXpMSmZRS195Q2NTSHotRmZiU2U5bEMzNVRxVHVjYTYtSk9Edy1TWEJiaHk4aWRkOUpFOUdjaC1kbGM?oc=5",
+   "published": "2026-12-17T20:54:00+00:00",
+   "title": "Oil from the SS Jacob Luckenbach, a freighter that sank in 1953, is linked to hundreds of oiled birds on California beaches"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIVFBWdWxGdGpJZURYQVdZMGViQXUxNHlOd2puY045a09MR0poNGtFb1BLa3MxV3dnQ19wX3U4V3VvNExzbUlLNmFpQU5wc0Qwa3ZXa3UzbDRnOHNzTGV1Xzg1czZoblJpOEdNYWJ2ejk1VmZfZVl5NG9BT2Q?oc=5",
   "names": [],
@@ -17567,15 +17540,21 @@
     "published": "2026-12-17T13:49:51+00:00",
     "source": "Wodne Sprawy",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T20:54:00+00:00",
+    "source": "ECOticias.com",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "Wodne Sprawy"
+   "Wodne Sprawy",
+   "ECOticias.com"
   ],
   "title": "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds",
   "topic": "Shipwreck oil pollution affecting birds",
-  "us": false
+  "us": true
  },
  "historical-rescue-never-happened": {
   "alerted": null,
@@ -32268,34 +32247,6 @@
   "topic": "Pipe Masters surfing chat",
   "us": true
  },
- "pipeline-masters-live-chat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-10T20:53:35+00:00",
-  "headlines": [
-   "Live Chat real Day 1 of Pipeline Masters: “The difference between stupidity and genius is that genius has its limits”"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T20:53:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MUGNSOTE0UHc0T1JldndmdkZsd1c3ek1EbzlfNjNNV0VwbFZaM0p2U2ZmZzN3NWRfRk1veXFzVUxmUTRCNFdJWGFIT3l2SHJjNlQ4dXVvbE9XaWZlbXdQSTNPWlA2Vm1KeVE0QjZzU0d2ZGVPbVRjemh0UQ?oc=5",
-   "published": "2026-12-09T21:56:57+00:00",
-   "title": "Live Chat real Day 1 of Pipeline Masters: “The difference between stupidity and genius is that genius has its limits”"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MUGNSOTE0UHc0T1JldndmdkZsd1c3ek1EbzlfNjNNV0VwbFZaM0p2U2ZmZzN3NWRfRk1veXFzVUxmUTRCNFdJWGFIT3l2SHJjNlQ4dXVvbE9XaWZlbXdQSTNPWlA2Vm1KeVE0QjZzU0d2ZGVPbVRjemh0UQ?oc=5",
-  "names": [],
-  "one_line": "Surfing enthusiasts participate in a live chat for Day 1 of the Pipeline Masters.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "BeachGrit.com"
-  ],
-  "title": "Live Chat real Day 1 of Pipeline Masters: “The difference between stupidity and genius is that genius has its limits”",
-  "topic": "Pipeline Masters surfing live chat",
-  "us": true
- },
  "plane-crash-wreckage-bodies-spain": {
   "alerted": null,
   "big_sent": false,
@@ -32623,30 +32574,37 @@
   "breaking": false,
   "first_seen": "2026-12-17T20:49:39+00:00",
   "headlines": [
-   "Incident of the ferry in Ponza: the solidarity of ANCI Lazio with the Mayor and the island community"
+   "Incident of the ferry in Ponza: the solidarity of ANCI Lazio with the Mayor and the island community",
+   "Italian Fast Ferry Hits Rock off Ponza, Injuring Four Crewmembers"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T20:49:39+00:00",
+  "last_seen": "2026-12-17T20:59:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2dtNFFuWEZTMm5BSnpjOEtsSDNjZE5oRUJkUUloSGQtOW9RSU1sYUpYOUlULV9tQU5DakJhckxnWDhQOExuVUVpamhVbGJsMElDQndxcW9UbmxlUF9UY2cwQWNnLTdldHZNcjBXZlRBczdQV242R3VKZUE4eWdOY1JNdXJjN2ZYQTJKQ2RHVF9WZ3c0eVRHa0hCdnYxalNabk5OX0RzYWxSQ3dGaGhndUREcFZORFVYZXUzbW1pX1RWV2RWUTI4?oc=5",
-   "published": "2026-12-17T17:24:47+00:00",
-   "title": "Incident of the ferry in Ponza: the solidarity of ANCI Lazio with the Mayor and the island community"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVhydFN1WnJKVDRVNU05elAyUEhvUGg4SjRKYllXX3lONncwbTJ5eEVqeHR2SVFhQmJ4UG81dW5QSkF0VWJNTTJGSFhlUFhYYjNzQWJqMEI4eGNGSVZHUTBmclRqdkVkXzVCSEd3bF9UMmwtZmQ4ZnlIaWgxNU9ERFNacW1TNHF4Zm9DLVRrWmRRTTZGZWJ2enZoMzFiSV9wWGVqUTZ3?oc=5",
+   "published": "2026-12-17T20:51:00+00:00",
+   "title": "Italian Fast Ferry Hits Rock off Ponza, Injuring Four Crewmembers"
   },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2dtNFFuWEZTMm5BSnpjOEtsSDNjZE5oRUJkUUloSGQtOW9RSU1sYUpYOUlULV9tQU5DakJhckxnWDhQOExuVUVpamhVbGJsMElDQndxcW9UbmxlUF9UY2cwQWNnLTdldHZNcjBXZlRBczdQV242R3VKZUE4eWdOY1JNdXJjN2ZYQTJKQ2RHVF9WZ3c0eVRHa0hCdnYxalNabk5OX0RzYWxSQ3dGaGhndUREcFZORFVYZXUzbW1pX1RWV2RWUTI4?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVhydFN1WnJKVDRVNU05elAyUEhvUGg4SjRKYllXX3lONncwbTJ5eEVqeHR2SVFhQmJ4UG81dW5QSkF0VWJNTTJGSFhlUFhYYjNzQWJqMEI4eGNGSVZHUTBmclRqdkVkXzVCSEd3bF9UMmwtZmQ4ZnlIaWgxNU9ERFNacW1TNHF4Zm9DLVRrWmRRTTZGZWJ2enZoMzFiSV9wWGVqUTZ3?oc=5",
   "names": [],
-  "one_line": "Local authorities express solidarity following a ferry incident in Ponza.",
+  "one_line": "An Italian fast ferry struck a rock off the island of Ponza, resulting in injuries to four crewmembers.",
   "recent": [
    {
     "published": "2026-12-17T17:24:47+00:00",
     "source": "Anci Lazio",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T20:51:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
-   "Anci Lazio"
+   "Anci Lazio",
+   "The Maritime Executive"
   ],
-  "title": "Incident of the ferry in Ponza: the solidarity of ANCI Lazio with the Mayor and the island community",
+  "title": "Italian Fast Ferry Hits Rock off Ponza, Injuring Four Crewmembers",
   "topic": "Ferry incident in Ponza",
   "us": false
  },
@@ -36036,40 +35994,6 @@
   "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials",
   "topic": "Seaspan dual-fuel car carrier sea trials",
   "us": false
- },
- "seattle-parks-driftwood-relocation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-10T20:53:35+00:00",
-  "headlines": [
-   "Seattle Parks Crew Relocates Driftwood at Don Armeni Boat Ramp as High Tides Reach 12 Feet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T20:53:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnVOa0lXU195ZWVMemp5d0l2VFQ5cXNOcExOMXlxcVhFYmZWQldEY043TDFvYnpRSzZ2S045cnViUDJWeG1KYlVYY1RGVXk0WnBhdkVYSi1zM2xhMHM2RG1TWWZWME1tU2xPX2FtMVp4REx5WVdrUkhVMWtiMW5rMVpOTkhqNWxuWGpaMzYwTmlhb1NLM0Jvd3RuWGF6QQ?oc=5",
-   "published": "2026-12-10T20:31:00+00:00",
-   "title": "Seattle Parks Crew Relocates Driftwood at Don Armeni Boat Ramp as High Tides Reach 12 Feet"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnVOa0lXU195ZWVMemp5d0l2VFQ5cXNOcExOMXlxcVhFYmZWQldEY043TDFvYnpRSzZ2S045cnViUDJWeG1KYlVYY1RGVXk0WnBhdkVYSi1zM2xhMHM2RG1TWWZWME1tU2xPX2FtMVp4REx5WVdrUkhVMWtiMW5rMVpOTkhqNWxuWGpaMzYwTmlhb1NLM0Jvd3RuWGF6QQ?oc=5",
-  "names": [],
-  "one_line": "Seattle parks crew relocates driftwood at Don Armeni Boat Ramp during high tides.",
-  "recent": [
-   {
-    "published": "2026-12-10T20:31:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Seattle Parks Crew Relocates Driftwood at Don Armeni Boat Ramp as High Tides Reach 12 Feet",
-  "topic": "Seattle driftwood relocation",
-  "us": true
  },
  "seema-sajdeh-yohan-sohail-khan": {
   "alerted": null,
@@ -39835,42 +39759,6 @@
   ],
   "title": "Search Continues for Missing Terre Haute 17-Year-Old",
   "topic": "Missing Terre Haute teenager",
-  "us": true
- },
- "thalia-street-recovery-briefing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T20:53:35+00:00",
-  "brk_score": 45,
-  "eff": -14,
-  "first_seen": "2026-12-10T20:53:35+00:00",
-  "headlines": [
-   "MEDIA AVAILABILITY: Thalia Street Recovery Unified Command to hold press briefing for Amer"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-10T20:53:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnNGR0RWcVRoeHVTLUF3SFBUTzRGbzdlVURjaXRKMXhiS3V5dVdJQkFyYkNJWlJhUE5tSHZEYnhjTDhJWGJ5UFlJVWFSQUJzMWpRQ3puSF9JUlplZnpjdnphME5OYkx5Rm5MWXp3dTktZS1ueVFxRUxXNG5NVk56VGVwZ3V1dkxRRzlmVnVtVU51bFN1LU1GQzc4YVVzaHZwTFM1REs4eFlxZGxoeVBRb21ic0FDVjNhRWdCQWFsR2ZqNEl5N3JRM2N4VTg5M1N1RG9n?oc=5",
-   "published": "2026-12-10T20:45:43+00:00",
-   "title": "MEDIA AVAILABILITY: Thalia Street Recovery Unified Command to hold press briefing for Amer"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnNGR0RWcVRoeHVTLUF3SFBUTzRGbzdlVURjaXRKMXhiS3V5dVdJQkFyYkNJWlJhUE5tSHZEYnhjTDhJWGJ5UFlJVWFSQUJzMWpRQ3puSF9JUlplZnpjdnphME5OYkx5Rm5MWXp3dTktZS1ueVFxRUxXNG5NVk56VGVwZ3V1dkxRRzlmVnVtVU51bFN1LU1GQzc4YVVzaHZwTFM1REs4eFlxZGxoeVBRb21ic0FDVjNhRWdCQWFsR2ZqNEl5N3JRM2N4VTg5M1N1RG9n?oc=5",
-  "names": [],
-  "one_line": "The US Coast Guard holds a press briefing for the Thalia Street recovery unified command.",
-  "recent": [
-   {
-    "published": "2026-12-10T20:45:43+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "MEDIA AVAILABILITY: Thalia Street Recovery Unified Command to hold press briefing for Amer",
-  "topic": "Thalia Street recovery briefing",
   "us": true
  },
  "thiruvallam-backwater-tourism-accident": {

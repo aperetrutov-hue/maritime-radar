@@ -1,5 +1,5 @@
 {
- "ai_calls": 510,
+ "ai_calls": 516,
  "alerts": [],
  "blocked": [
   {
@@ -816,6 +816,11 @@
    "conf": 90,
    "reason": "Tanker strikes linked to Iran",
    "title": "Maritime Sources Link Eight Tanker Strikes to Iran"
+  },
+  {
+   "conf": 90,
+   "reason": "US blockade and tensions with Iran involving maritime safety and ports",
+   "title": "Iran Asserts to IMO That US Blockade Is Unlawful and Endangers Safety"
   }
  ],
  "items": [
@@ -3303,6 +3308,20 @@
    "story": "historic-shipwreck-discovery-jet-search",
    "title": "150-year-old shipwreck discovered during search for downed Air Force jet",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Oil from the SS Jacob Luckenbach, a freighter that sank in 1953, is linked to hundreds of oiled birds on California beaches",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ponza-ferry-incident",
+   "title": "Italian Fast Ferry Hits Rock off Ponza, Injuring Four Crewmembers",
+   "us": false
   }
  ],
  "learned": [
