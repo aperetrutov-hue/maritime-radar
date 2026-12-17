@@ -1,5 +1,5 @@
 {
- "ai_calls": 220,
+ "ai_calls": 222,
  "alerts": [],
  "blocked": [
   {
@@ -391,6 +391,16 @@
    "conf": 100,
    "reason": "Tanker attacked and sunk in the Gulf of Aden by hostile action",
    "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Gulf of Aden"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on a tanker off Djibouti, likely linked to regional Houthi/armed conflict threats in the Red Sea/Gulf of Aden corridor.",
+   "title": "Four seafarers feared dead after attack sinks Saudi-owned tanker off Djibouti"
+  },
+  {
+   "conf": 85,
+   "reason": "Oil tanker sinks following an attack off the coast of Djibouti in a conflict-adjacent maritime zone.",
+   "title": "An Oil Tanker Sinks After Attack Off the Coast of Djibouti: 19 Rescued, 4 Missing"
   }
  ],
  "items": [
