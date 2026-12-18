@@ -1,5 +1,5 @@
 {
- "ai_calls": 530,
+ "ai_calls": 539,
  "alerts": [],
  "blocked": [
   {
@@ -466,6 +466,11 @@
    "conf": 65,
    "reason": "Involves transnational drug trafficking via a vessel with Pakistani nationals, linked to maritime security operations.",
    "title": "Indian Navy, Mauritius seize Rs 540 crore drug vessel; 4 Pakistanis onboard"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three"
   }
  ],
  "items": [
