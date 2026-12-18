@@ -1,7 +1,13 @@
 {
- "ai_calls": 0,
+ "ai_calls": 9,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Day 295 | IRGC warns of crackdown on ship-to-ship transfers of oil"
+  }
+ ],
  "items": [],
  "morning_sent": false,
  "yt_searches": 0
