@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 11:41 Vilnius
+# News board — Fri 18 Dec 12:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,6 +15,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **Optimum files for bankruptcy** — Cable operator Optimum filed for Chapter 11 bankruptcy, putting billionaire Patrick Drahi's control at risk.
   - Angle: Cable Giant Optimum Files for Chapter 11 Bankruptcy · Show: corporate logo · Next: Restructuring hearings
   - 28 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)
-- **57** 🇺🇸 **Optimum files Chapter 11** — Telecommunications giant Optimum Communications filed for Chapter 11 bankruptcy protection to restructure its debt.
+- **53** 🇺🇸 **Optimum files Chapter 11** — Telecommunications giant Optimum Communications filed for Chapter 11 bankruptcy protection to restructure its debt.
   - Angle: Cable Giant Optimum Files Chapter 11 Bankruptcy: What Customers Need to Know · Show: corporate logos documents · Next: First bankruptcy court hearing
-  - 47 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)
+  - 47 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)

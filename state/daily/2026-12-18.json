@@ -1,5 +1,5 @@
 {
- "ai_calls": 299,
+ "ai_calls": 317,
  "alerts": [],
  "blocked": [
   {
@@ -1326,6 +1326,27 @@
    "score": 15,
    "story": "i-20-hinds-county-truck-crash",
    "title": "18-wheeler crashes on I-20 in Hinds County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "liverpool-titanic-exhibition",
+   "title": "New Titanic exhibition will have Kate Winslet's dress 👀",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "liverpool-titanic-exhibition",
+   "title": "Permanent Titanic exhibition to open on Liverpool’s waterfront in January",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "pacific-princess-final-voyage",
+   "title": "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard",
    "us": true
   }
  ],
