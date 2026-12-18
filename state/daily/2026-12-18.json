@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 88,
  "alerts": [],
  "blocked": [
   {
@@ -534,6 +534,41 @@
    "score": 25,
    "story": "coast-guard-smuggling-myanmar",
    "title": "Coast Guard foils fertiliser smuggling to Myanmar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "penang-ferry-ridership",
+   "title": "Penang ferry ridership hits 3.01 million, up 5.65pct in 11 months",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-route-10-overpass-damage",
+   "title": "Major I-95 closures planned after tractor-trailer damages Route 10 overpass",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "historic-shipwreck-discovery-jet-search",
+   "title": "150-Year-Old Shipwreck Discovered in Lake Superior During Search for Jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "disney-cruise-line-fireworks-party",
+   "title": "Disney Cruise Line Tests Elite New Option for Fireworks Viewing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "town-quay-tragedy-tributes",
+   "title": "Tributes to man named by friends after Town Quay tragedy",
    "us": false
   }
  ],
