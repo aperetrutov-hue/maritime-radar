@@ -171,6 +171,8 @@ world:
     - {key: our-new-orleans-tanker, niche: BOAT, topic: "New Orleans tanker crash NTSB rudder", one_line: "tanker lost steering and crashed in New Orleans, NTSB found locked rudder part", first: "2026-11-16T00:00:00+00:00"}
     - {key: our-titan-sub, niche: BOAT, topic: "Titan submersible OceanGate", one_line: "OceanGate Titan submersible implosion, Coast Guard final report", first: "2023-06-18T00:00:00+00:00"}
     - {key: our-key-bridge-dali, niche: BOAT, topic: "Baltimore Key Bridge Dali", one_line: "Dali struck the Francis Scott Key Bridge, new bridge built", first: "2024-03-26T00:00:00+00:00"}
+    - {key: our-tom-boy-1880, niche: BOAT, topic: "Tom Boy schooner Lake Superior shipwreck", one_line: "1880 schooner Tom Boy found intact in Lake Superior near Marquette by GLSHS", first: "2026-12-16T00:00:00+00:00"}
+    - {key: our-flagler-biplane, niche: FLIGHT, topic: "Flagler Beach biplane crash", one_line: "biplane crashed upside down in the surf at Flagler Beach, Florida", first: "2026-12-01T00:00:00+00:00"}
     - {key: our-alalunga-v, niche: BOAT, topic: "Alalunga V Brazil fishing boat", one_line: "fishing boat Alalunga V sank off Brazil, 15 missing", first: "2026-12-10T00:00:00+00:00"}
   junk_outlets: [Nacionale, Demokratis.co.id, Limapagi]   # content farms (2026-12-14: they inflated a minor O'Hare incident)
   drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
