@@ -1,5 +1,5 @@
 {
- "ai_calls": 474,
+ "ai_calls": 475,
  "alerts": [],
  "blocked": [
   {
@@ -2291,72 +2291,51 @@
   {
    "breaking": false,
    "score": 10,
-   "story": "riviera-maya-flight-weather",
+   "story": "cancun-flights-weather-diversion",
    "title": "Inclement weather forces flights bound for Cancun International to land elsewhere",
    "us": false
   },
   {
    "breaking": true,
    "score": 15,
-   "story": "i-91-wallingford-crash",
+   "story": "i-91-wallingford-bizarre-crash",
    "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash",
    "us": true
   },
   {
    "breaking": false,
-   "score": 0,
+   "score": 5,
    "story": "gatchells-illuminate-county-avenue",
    "title": "Gatchells illuminate County Avenue again",
    "us": true
   },
   {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-caribbean-celebrity-shared-design",
+   "title": "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?",
+   "us": true
+  },
+  {
    "breaking": true,
    "score": 40,
-   "story": "coast-guard-cocaine-seizure-330000",
+   "story": "coast-guard-san-diego-migrant-detention",
    "title": "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights",
    "us": true
   },
   {
-   "breaking": false,
-   "score": 0,
-   "story": "riviera-maya-illegal-dumping",
-   "title": "City inspectors respond to residential PDC complaints of illegal dumping behind their community",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 0,
-   "story": "obituary-arnold-shane-fisher",
-   "title": "Arnold Shane Fisher Obituary (2026) - Winchester, IN",
+   "breaking": true,
+   "score": 10,
+   "story": "us-195-albion-two-vehicle-collision",
+   "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion",
    "us": true
   },
   {
-   "breaking": false,
-   "score": 35,
-   "story": "italy-migrant-dinghy-rocks-deaths",
-   "title": "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa (2)",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 10,
-   "story": "seafarers-christmas-campaign",
-   "title": "Watch: Christmas campaign highlights the unseen sacrifices of seafarers",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 35,
-   "story": "somali-pirate-attacks-high",
-   "title": "Danish Shipping: Piracy off Somalia nearly quadruples in 2026",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 55,
-   "story": "capsized-diesel-tanker-cartagena",
-   "title": "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
-   "us": false
+   "breaking": true,
+   "score": 15,
+   "story": "westmoreland-bridge-wrong-way-crash",
+   "title": "Wrong-way driver crashes into deputy over Westmoreland Bridge",
+   "us": true
   }
  ],
  "morning_sent": true,

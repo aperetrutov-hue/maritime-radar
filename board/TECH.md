@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 17:32 Vilnius
+# News board — Fri 18 Dec 17:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWW1BUlNWaHM0RHlkOHh2c09nMVM4ODA5LVBWWGh0R0xUR2ZjdEJBS1kyM1RPXzRMakJJbHdOYkV2dmJFMkhqUGZoR2oyaVFJSk5lckEyVW9mdV81cklLQjZSTmEwek9NM1JjNEM1TlYydw?oc=5)
 - **52** 🇺🇸 📹 **Unauthorized drone near Trump National Doral** — The Secret Service investigates an unauthorized drone incident near Trump National Doral following the G20 Summit.
   - Angle: Secret Service investigates unauthorized drone near Trump National Doral · Show: Trump National Doral · Next: Secret Service investigation report
-  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
+  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVvSnlmMFFDYkJEQTFHbVVLUmxYbWR4RGZ1RTl5a0d0WUhuTGpWdEtSSWEzRzFxaWZkOUVoY0NxSEM4NnNwdXFaRkRNLW5yRVlvRkhTZTU4Z2NEelU2QUhTOEVSZEM4VHJJQmFjSFJ6V0hMUWd2S3NNNGEwWkhJVVpLZGdKemJYel9oTW1nN1RTNENyTW5rVHYyRnhZUFFvQ0lzanZBRUtQNkF2ZVppV2dEVWNRZWplN0I0?oc=5)
 - **43** **Data breach at Turkish bank** — A data breach at a Turkish bank has affected the personal information of over 17,000 customers.
   - Angle: Data Breach at Turkish Bank: Information of Over 17,000 Customers Affected · Show: cybersecurity graphic · Next: Regulatory cybersecurity audit
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbGpHVmdEQkhIUDVDcGpaTm5HNlEwdTVpSzhzWVo1NnNfQW9wRWxaWmJZRVNQTF9iOXEyNVg5OHdjZ2s4R2JkcU9IRUNfNnI3ODlsS2V3YTVrZw?oc=5)

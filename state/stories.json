@@ -3522,43 +3522,6 @@
   "topic": "Floating battery chemical tanker trial",
   "us": false
  },
- "boa-barge-38-vigo-arrival": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\""
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZ3F5RDF1eDZkcEhwcnhGOXpIeVk5V1lBNE4xdTRNVFphS0lZbVdoajI3dGpsMTRKeU1BWVUwU2hHUGdlV0VCUDNIb2JhNDdhcTZLbTFaa1pNeUhPREl6TktWMExnX1UzUWpMd0U3MVpJZUkyakRr?oc=5",
-   "published": "2026-12-11T13:59:23+00:00",
-   "title": "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\""
-  },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZ3F5RDF1eDZkcEhwcnhGOXpIeVk5V1lBNE4xdTRNVFphS0lZbVdoajI3dGpsMTRKeU1BWVUwU2hHUGdlV0VCUDNIb2JhNDdhcTZLbTFaa1pNeUhPREl6TktWMExnX1UzUWpMd0U3MVpJZUkyakRr?oc=5",
-  "names": [
-   "Boa Barge 38",
-   "Boa Heimdal"
-  ],
-  "one_line": "The semi-submersible barge Boa Barge 38 arrived at the port of Vigo towed by the tugboat Boa Heimdal.",
-  "recent": [
-   {
-    "published": "2026-12-11T13:59:23+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "The semi-submersible barge \"Boa Barge 38\" arrives at the port of Vigo towed by the Norwegian tugboat \"Boa Heimdal\"",
-  "topic": "Boa Barge 38 arrives in Vigo",
-  "us": false
- },
  "boatus-derelict-vessels-new-orleans": {
   "alerted": null,
   "big_sent": false,
@@ -4983,6 +4946,39 @@
   ],
   "title": "Two passengers hurt after Cancun city bus driver slams into back of semi",
   "topic": "Cancun bus crash",
+  "us": false
+ },
+ "cancun-flights-weather-diversion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T15:50:56+00:00",
+  "headlines": [
+   "Inclement weather forces flights bound for Cancun International to land elsewhere"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:50:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
+   "published": "2026-12-18T15:30:44+00:00",
+   "title": "Inclement weather forces flights bound for Cancun International to land elsewhere"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
+  "names": [],
+  "one_line": "Bad weather forces flights bound for Cancun International Airport to land elsewhere.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:30:44+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Inclement weather forces flights bound for Cancun International to land elsewhere",
+  "topic": "Inclement weather flight diversions",
   "us": false
  },
  "cancun-isla-mujeres-structure-fire": {
@@ -8392,6 +8388,41 @@
   ],
   "title": "Coast Guard rescues fishing crew near Island",
   "topic": "Coast Guard fishing crew rescue",
+  "us": true
+ },
+ "coast-guard-san-diego-migrant-detention": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:50:56+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-18T15:50:56+00:00",
+  "headlines": [
+   "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:50:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTRQbEsxcUNIV0w1aGFPc0lUZ2s5ZnpseTJzRW5YTy1LMWZyanpzTlVzbFFOdGgwWUU0dkpuakYyd0lOWkVKU05fRTY2VkJNSnNfaUxEdEhrT3VmaWF6dXlvaUdCVHRoR1BKbnFHSFVrdUg0TTFHc0Q4OUtBNDRTcUkySFp2ZG1wT1VZQXpBMTV3cHd4YlFZUC1FaWtsQk9kQTBMSV9nTG4wLWFPZTJjcjVJMzdFSDdjT2p5VU1Dd2g0RUZzUGtMZmF3?oc=5",
+   "published": "2026-12-18T15:17:32+00:00",
+   "title": "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTRQbEsxcUNIV0w1aGFPc0lUZ2s5ZnpseTJzRW5YTy1LMWZyanpzTlVzbFFOdGgwWUU0dkpuakYyd0lOWkVKU05fRTY2VkJNSnNfaUxEdEhrT3VmaWF6dXlvaUdCVHRoR1BKbnFHSFVrdUg0TTFHc0Q4OUtBNDRTcUkySFp2ZG1wT1VZQXpBMTV3cHd4YlFZUC1FaWtsQk9kQTBMSV9nTG4wLWFPZTJjcjVJMzdFSDdjT2p5VU1Dd2g0RUZzUGtMZmF3?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard detains 67 suspected migrants near San Diego, including 19 aboard a boat decorated with holiday lights.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:17:32+00:00",
+    "source": "nationalenquirer.com",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "nationalenquirer.com"
+  ],
+  "title": "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights",
+  "topic": "Coast Guard detains migrants near San Diego",
   "us": true
  },
  "coast-guard-seeks-missing-sailing-trio-nc-florida": {
@@ -15002,12 +15033,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T15:32:56+00:00",
+  "first_seen": "2026-12-18T15:50:56+00:00",
   "headlines": [
    "Gatchells illuminate County Avenue again"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
+  "last_seen": "2026-12-18T15:50:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWdENWtyQU45QmRlRGNrakxvb25LbnB3LVU1OXBZVTdTVm9MV2xjemtJS3doQXdPY2Vic0FZbDY4cVU5djFtVU5NNGFnUXJkTHRBTkstTGFQYl9oUkRlel9lTE9RcV9ZclVUOXFhQ3haclgxazE1V2FqQWVxVHF1MGJ3?oc=5",
    "published": "2026-12-18T14:59:46+00:00",
@@ -15015,7 +15046,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWdENWtyQU45QmRlRGNrakxvb25LbnB3LVU1OXBZVTdTVm9MV2xjemtJS3doQXdPY2Vic0FZbDY4cVU5djFtVU5NNGFnUXJkTHRBTkstTGFQYl9oUkRlel9lTE9RcV9ZclVUOXFhQ3haclgxazE1V2FqQWVxVHF1MGJ3?oc=5",
   "names": [],
-  "one_line": "Residents illuminate County Avenue for the holidays.",
+  "one_line": "County Avenue is illuminated for the holidays by the Gatchells.",
   "recent": [
    {
     "published": "2026-12-18T14:59:46+00:00",
@@ -15023,12 +15054,12 @@
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 5,
   "sources": [
    "MV Times"
   ],
   "title": "Gatchells illuminate County Avenue again",
-  "topic": "County Avenue holiday lights",
+  "topic": "County Avenue holiday illumination",
   "us": true
  },
  "gazipur-passenger-bus-fire": {
@@ -17785,40 +17816,6 @@
   "topic": "Houston local news broadcast",
   "us": true
  },
- "houston-ship-channel-history": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/freedom-needed-a-harbor-houston-ship-545006",
-   "published": "2026-12-11T15:23:38+00:00",
-   "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America"
-  },
-  "link": "https://www.marinelink.com/news/freedom-needed-a-harbor-houston-ship-545006",
-  "names": [],
-  "one_line": "An article traces the history of how the Houston Ship Channel transformed into a major commercial shipping lane.",
-  "recent": [
-   {
-    "published": "2026-12-11T15:23:38+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America",
-  "topic": "Houston Ship Channel history",
-  "us": true
- },
  "howard-university-student-found": {
   "alerted": null,
   "big_sent": false,
@@ -18637,18 +18634,18 @@
   "topic": "SUV bridge pier crash",
   "us": true
  },
- "i-91-wallingford-crash": {
+ "i-91-wallingford-bizarre-crash": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T15:32:56+00:00",
+  "brk_at": "2026-12-18T15:50:56+00:00",
   "brk_score": 15,
-  "first_seen": "2026-12-18T15:32:56+00:00",
+  "first_seen": "2026-12-18T15:50:56+00:00",
   "headlines": [
    "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
+  "last_seen": "2026-12-18T15:50:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjhYWE5MS1NORi1teHVMOUowUlluMG5QXzNGd21tZXRHVzVlZWNNT3JWaE1aZjNBaGpINXhNOVIwcXVIVGRWWDEyQ3RuMEZsbFo5VFIxZ1dVWDlYZW0zTV85UHZSWFlLaDlPUGI2TXU3SGZhdURsaGlLLUVFRnQtSHFJV0FkTmI1NENhbVpuREFEYnA5bmt3ZXJBUmc2RjdrVGNSRHZrZW90Tlg0UV9lWk9tbEZBTEpMQXNhaW4wVmlyVXVzdGg3QjBR?oc=5",
    "published": "2026-12-18T10:13:04+00:00",
@@ -18656,7 +18653,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjhYWE5MS1NORi1teHVMOUowUlluMG5QXzNGd21tZXRHVzVlZWNNT3JWaE1aZjNBaGpINXhNOVIwcXVIVGRWWDEyQ3RuMEZsbFo5VFIxZ1dVWDlYZW0zTV85UHZSWFlLaDlPUGI2TXU3SGZhdURsaGlLLUVFRnQtSHFJV0FkTmI1NENhbVpuREFEYnA5bmt3ZXJBUmc2RjdrVGNSRHZrZW90Tlg0UV9lWk9tbEZBTEpMQXNhaW4wVmlyVXVzdGg3QjBR?oc=5",
   "names": [],
-  "one_line": "A Wallingford man was arrested following a bizarre crash on Interstate 91.",
+  "one_line": "A Wallingford man was arrested following a bizarre crash on Interstate 91 in Connecticut.",
   "recent": [
    {
     "published": "2026-12-18T10:13:04+00:00",
@@ -18669,7 +18666,7 @@
    "NewsBreak: Local News & Alerts"
   ],
   "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash",
-  "topic": "Wallingford I-91 crash",
+  "topic": "Wallingford man arrested I-91 crash",
   "us": true
  },
  "i-95-route-10-overpass-damage": {
@@ -26231,40 +26228,6 @@
   "topic": "Mississippi plane crash NTSB",
   "us": true
  },
- "mississippi-river-low-water-barges": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "What Happens If The Mississippi Drops Too Low For Barges"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeURFZFV2TFp6ZlllWVllamx0dXpoTWktTGpwb2JKVFF2c2VhM2ZCbUNaSmVjZEdkaVhBSThUdHE1QW5zMEg4djZpeWluSDI0dVhBS083YlJyRXNZaXFkcU92YmRLM201OGExTmlOeU1pdzFUUjdId25PbzIxOG9fd0RHaHJBSkMtQWxjck96dkU3c09HTksyNTdUVQ?oc=5",
-   "published": "2026-12-11T15:00:00+00:00",
-   "title": "What Happens If The Mississippi Drops Too Low For Barges"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeURFZFV2TFp6ZlllWVllamx0dXpoTWktTGpwb2JKVFF2c2VhM2ZCbUNaSmVjZEdkaVhBSThUdHE1QW5zMEg4djZpeWluSDI0dVhBS083YlJyRXNZaXFkcU92YmRLM201OGExTmlOeU1pdzFUUjdId25PbzIxOG9fd0RHaHJBSkMtQWxjck96dkU3c09HTksyNTdUVQ?oc=5",
-  "names": [],
-  "one_line": "An analysis examines the operational impacts on barge traffic if Mississippi River water levels drop too low.",
-  "recent": [
-   {
-    "published": "2026-12-11T15:00:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "WorldAtlas"
-  ],
-  "title": "What Happens If The Mississippi Drops Too Low For Barges",
-  "topic": "Mississippi River water levels",
-  "us": true
- },
  "mississippi-river-ship-sinking-rescue": {
   "alerted": "2026-12-12T07:26:58+00:00",
   "big_sent": true,
@@ -28893,34 +28856,6 @@
   ],
   "title": "Nigerian soccer player, 15, dies in Canada while seated on team bench during match",
   "topic": "Nigerian soccer player dies in Canada",
-  "us": false
- },
- "nikolas-pateras-mass-ship-order": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZsSjh6Sk9DZjMzTXQ4ZDJJRUlFTWVQeWozLWh2Q0NieEtSMG16clVWbUZDRWh3OV9BQUxaRWNTNUJPLWQ0eFdCXzM3bzlDdkRUeWpmaUQ5RWZVXy1FRUxxTGo3cmtnblBfaVhLVTBlUXVQSEFvS3dISGhOMEM3eHB6S3F3aERVWGZpSFcxRk8yczJoY0wzNHYwY3JDdkltVlF2OE9uTTJGX1hmd1BzQjR1VU5pLUdwejdMRTRjbExaWk0?oc=5",
-   "published": "2026-12-10T23:23:08+00:00",
-   "title": "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZsSjh6Sk9DZjMzTXQ4ZDJJRUlFTWVQeWozLWh2Q0NieEtSMG16clVWbUZDRWh3OV9BQUxaRWNTNUJPLWQ0eFdCXzM3bzlDdkRUeWpmaUQ5RWZVXy1FRUxxTGo3cmtnblBfaVhLVTBlUXVQSEFvS3dISGhOMEM3eHB6S3F3aERVWGZpSFcxRk8yczJoY0wzNHYwY3JDdkltVlF2OE9uTTJGX1hmd1BzQjR1VU5pLUdwejdMRTRjbExaWk0?oc=5",
-  "names": [],
-  "one_line": "Greek shipping owner Nikolas Pateras has firmed up a milestone order for up to 30 new ships.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "TradeWinds News"
-  ],
-  "title": "Greek owner Nikolas Pateras firms up ‘milestone’ order for up to 30 ships",
-  "topic": "Greek owner massive ship order",
   "us": false
  },
  "nineties-memories-list": {
@@ -32136,40 +32071,6 @@
   "topic": "Chevron refinery fire Pascagoula",
   "us": true
  },
- "pasig-river-vessel-salvage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "Agencies Coordinate Pasig River Vessel Salvage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2UxN2RPMXI4YV9Kb3pEQmo2bWIxbUJwYVJoRmpiVmwxbks2ZGJjSF90eVV2NEpJaWVmRmV4VU9TT3FUU1ZqMWlsUXlzYlBsbWp0bDBCamNYVkJCbUdBeU56dGxJODQ0UGJEX1NNbTkxNl9GQnNEY3N3THotMG9sLWxfUHpNWnMwMTN4TnQ3OUFlTWhFd0F5Y2dR?oc=5",
-   "published": "2026-12-11T14:34:00+00:00",
-   "title": "Agencies Coordinate Pasig River Vessel Salvage"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2UxN2RPMXI4YV9Kb3pEQmo2bWIxbUJwYVJoRmpiVmwxbks2ZGJjSF90eVV2NEpJaWVmRmV4VU9TT3FUU1ZqMWlsUXlzYlBsbWp0bDBCamNYVkJCbUdBeU56dGxJODQ0UGJEX1NNbTkxNl9GQnNEY3N3THotMG9sLWxfUHpNWnMwMTN4TnQ3OUFlTWhFd0F5Y2dR?oc=5",
-  "names": [],
-  "one_line": "Government agencies are coordinating the salvage of a sunken vessel in the Pasig River.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:34:00+00:00",
-    "source": "Metro News Central",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Metro News Central"
-  ],
-  "title": "Agencies Coordinate Pasig River Vessel Salvage",
-  "topic": "Pasig River vessel salvage",
-  "us": false
- },
  "patkamla-geledek-indonesian-navy": {
   "alerted": null,
   "big_sent": false,
@@ -32306,7 +32207,7 @@
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.8,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 112106
+    "views": 112310
    }
   ]
  },
@@ -33835,40 +33736,6 @@
   "topic": "Fall tree closes road",
   "us": true
  },
- "portmiami-six-berth-overhaul": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "Expanded $791m six-berth overhaul approved at PortMiami"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakUzWTZsZzBycjIwNEdNNzY5eVQta1RUSVloTFMxd3o5M0p1M2w4enFISDUxSUNXdmJ6VUhDa2J6WmpEX010alBKVzVsUGRna2JkamlRazZxVEJGR2tJaGZjclNZSF9hRGxFOEFBMnFKbkI0WXZrX2xRYjBEQVZOb3BYVENmaDc0U3h3SU83eTVWdnZzajZZWXEtYzdNekJ5U1loTlNzTFI?oc=5",
-   "published": "2026-12-11T14:41:36+00:00",
-   "title": "Expanded $791m six-berth overhaul approved at PortMiami"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakUzWTZsZzBycjIwNEdNNzY5eVQta1RUSVloTFMxd3o5M0p1M2w4enFISDUxSUNXdmJ6VUhDa2J6WmpEX010alBKVzVsUGRna2JkamlRazZxVEJGR2tJaGZjclNZSF9hRGxFOEFBMnFKbkI0WXZrX2xRYjBEQVZOb3BYVENmaDc0U3h3SU83eTVWdnZzajZZWXEtYzdNekJ5U1loTlNzTFI?oc=5",
-  "names": [],
-  "one_line": "PortMiami has approved an expanded $791 million six-berth infrastructure overhaul.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:41:36+00:00",
-    "source": "Seatrade Cruise News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Seatrade Cruise News"
-  ],
-  "title": "Expanded $791m six-berth overhaul approved at PortMiami",
-  "topic": "PortMiami berth overhaul",
-  "us": true
- },
  "portree-rnli-capsized-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -34122,42 +33989,6 @@
   "title": "Prysmian Takes Delivery of Giant VARD-Built CLV Alessandro Volta",
   "topic": "New cable laying vessel Alessandro Volta",
   "us": false
- },
- "puerto-rico-migrant-narcotics-vessel-interdiction": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T15:38:44+00:00",
-  "brk_score": 55,
-  "eff": -6,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNektRMjU2YWdra0hfWUtKVjVzaUlIcE93a05pbFhPWmJRMmFMbkJzbTk0NjFfaXBYRzlWOTJac19UUTg1WHJieWpKMDZqQlFkdWk4cEpVaW9DU0VaSXVtMWxNOTRvVUdUcGJUZTRsZ0Jpbkljdzl3cTRrUk5qWXVyaXJEeURKNlc4MWdwQjFMQUdVaHJkWkMwX0VXcHJ0eGJLRHFrM1VYQzY5SGxZeDJ4TmZKQVRuUzhHQy15UjhKUllMQQ?oc=5",
-   "published": "2026-12-11T15:37:00+00:00",
-   "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNektRMjU2YWdra0hfWUtKVjVzaUlIcE93a05pbFhPWmJRMmFMbkJzbTk0NjFfaXBYRzlWOTJac19UUTg1WHJieWpKMDZqQlFkdWk4cEpVaW9DU0VaSXVtMWxNOTRvVUdUcGJUZTRsZ0Jpbkljdzl3cTRrUk5qWXVyaXJEeURKNlc4MWdwQjFMQUdVaHJkWkMwX0VXcHJ0eGJLRHFrM1VYQzY5SGxZeDJ4TmZKQVRuUzhHQy15UjhKUllMQQ?oc=5",
-  "names": [],
-  "one_line": "Authorities interdicted a migrant and narcotics-laden vessel near the Puerto Rico coastline.",
-  "recent": [
-   {
-    "published": "2026-12-11T15:37:00+00:00",
-    "source": "Breitbart",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Breitbart"
-  ],
-  "title": "EXCLUSIVE: Migrant, Narcotics-Laden Vessel Interdicted near Puerto Rico Coastline",
-  "topic": "Vessel interdiction near Puerto Rico",
-  "us": true
  },
  "qatar-lng-production-resume": {
   "alerted": null,
@@ -34865,6 +34696,39 @@
   "title": "Rouen Ends 2026 Ocean Season with Most Passengers Since 2019",
   "topic": "Rouen cruise season record",
   "us": false
+ },
+ "royal-caribbean-celebrity-shared-design": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T15:50:56+00:00",
+  "headlines": [
+   "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:50:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFVjN013aXRBdEZkZ0RQbE1DSldoeHpJWk4ycWxtVjNpOU05azROR2JUN0ZkSUtseUtIcW9mbUdXQ3VPVHJmMVZlR3duMC1Ma0pDTnd4TXBiM2NOcThoNzlGczV4TGpoOWpmMmVwQmVqTDhPZXU2cWFTaWxIRGVUSjVlTHp2ZGlpNUdQWG83dmVmbkEzc2JndXJFMzAwMWN3MXBFdVdBY3N3b2x2X1h6cUVjOTg0WV81b1RNV2s1R1BOSUJXWl9oTlF3?oc=5",
+   "published": "2026-12-18T15:07:23+00:00",
+   "title": "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFVjN013aXRBdEZkZ0RQbE1DSldoeHpJWk4ycWxtVjNpOU05azROR2JUN0ZkSUtseUtIcW9mbUdXQ3VPVHJmMVZlR3duMC1Ma0pDTnd4TXBiM2NOcThoNzlGczV4TGpoOWpmMmVwQmVqTDhPZXU2cWFTaWxIRGVUSjVlTHp2ZGlpNUdQWG83dmVmbkEzc2JndXJFMzAwMWN3MXBFdVdBY3N3b2x2X1h6cUVjOTg0WV81b1RNV2s1R1BOSUJXWl9oTlF3?oc=5",
+  "names": [],
+  "one_line": "Speculation arises over whether Royal Caribbean and Celebrity Cruises are developing a shared ship design.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:07:23+00:00",
+    "source": "Royal Caribbean Blog",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Royal Caribbean Blog"
+  ],
+  "title": "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?",
+  "topic": "Royal Caribbean and Celebrity shared design",
+  "us": true
  },
  "royal-caribbean-meyer-turku-icon-8-9": {
   "alerted": null,
@@ -42544,42 +42408,6 @@
   "topic": "UMaine campus suspicious device",
   "us": true
  },
- "uncruise-adventures-wilderness-explorer-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-11T15:38:44+00:00",
-  "headlines": [
-   "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17038-uncruise-adventures-return-wilderness-explorer-alaska",
-   "published": "2026-12-11T15:38:44+00:00",
-   "title": "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027"
-  },
-  "link": "https://www.cruisemapper.com/news/17038-uncruise-adventures-return-wilderness-explorer-alaska",
-  "names": [
-   "Wilderness Explorer"
-  ],
-  "one_line": "UnCruise Adventures announced that its ship Wilderness Explorer will resume Alaskan cruises in 2027.",
-  "recent": [
-   {
-    "published": "2026-12-11T15:38:44+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "UnCruise Adventures' ship Wilderness Explorer to resume Alaskan cruises in 2027",
-  "topic": "Wilderness Explorer Alaskan cruises",
-  "us": true
- },
  "uniondale-car-crash-house": {
   "alerted": null,
   "big_sent": false,
@@ -42816,6 +42644,41 @@
   ],
   "title": "Cocaine-Smuggling Sailboat Explodes During Coast Guard Search, Man Gets 20 Years In Florida",
   "topic": "Smuggling vessel explosion sentencing",
+  "us": true
+ },
+ "us-195-albion-two-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:50:56+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-18T15:50:56+00:00",
+  "headlines": [
+   "One Injured in Two-Vehicle Collision on US 195 Near Albion"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:50:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmlia0dqUnJUcjFITDdaa2tNRGJSeHRKVDFsSl9Lbkw3MG9qVWdZWktLRTEyNVY4MEJHNmwzbVljaDBCNmxoSUFhSmhhX1JsSjVZdFhVR3dfdWRETFBBOW9hUUkzTkVmSmxQU1lENUJtX2ljSUZrUnZNOUI1WS1jaEFiVXM1cEpXeF9QLTQtUU9jTXlxMEMycjlsYVozOGpqNV9BSUtPX2MzQ0lqdlFPeW1BU2lMOWhiUzd3MXlYdw?oc=5",
+   "published": "2026-12-18T14:38:55+00:00",
+   "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmlia0dqUnJUcjFITDdaa2tNRGJSeHRKVDFsSl9Lbkw3MG9qVWdZWktLRTEyNVY4MEJHNmwzbVljaDBCNmxoSUFhSmhhX1JsSjVZdFhVR3dfdWRETFBBOW9hUUkzTkVmSmxQU1lENUJtX2ljSUZrUnZNOUI1WS1jaEFiVXM1cEpXeF9QLTQtUU9jTXlxMEMycjlsYVozOGpqNV9BSUtPX2MzQ0lqdlFPeW1BU2lMOWhiUzd3MXlYdw?oc=5",
+  "names": [],
+  "one_line": "One person is injured following a two-vehicle collision on US 195 near Albion.",
+  "recent": [
+   {
+    "published": "2026-12-18T14:38:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion",
+  "topic": "US 195 collision near Albion",
   "us": true
  },
  "us-91-commercial-vehicle-crash": {
@@ -43728,48 +43591,6 @@
   "topic": "Viking Sky cruise ship safety",
   "us": false
  },
- "vilano-inlet-sailboat-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T15:38:44+00:00",
-  "brk_score": 65,
-  "eff": 4,
-  "first_seen": "2026-12-11T13:32:52+00:00",
-  "headlines": [
-   "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off",
-   "Deep water: Two cling to tipped sailboat at Vilano Inlet until jet ski crew plucks them off"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:38:44+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fLVpDZVB2YlR4dGlTNmJqcUY1SG9nWGdoSHhjOFFDRXRWajhkaWNTZEU1bFBvRW1RN0FJOFBUWjhaS1R4ZDN1Z3MxNTBnTDNZMmhzOTBLSWE4QU4yc0pXMWFUM3AxYmREQW5n?oc=5",
-   "published": "2026-12-11T13:30:00+00:00",
-   "title": "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off"
-  },
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fLVpDZVB2YlR4dGlTNmJqcUY1SG9nWGdoSHhjOFFDRXRWajhkaWNTZEU1bFBvRW1RN0FJOFBUWjhaS1R4ZDN1Z3MxNTBnTDNZMmhzOTBLSWE4QU4yc0pXMWFUM3AxYmREQW5n?oc=5",
-  "names": [],
-  "one_line": "Two people clinging to a swamped sailboat at Vilano Inlet were rescued by a Jet Ski crew.",
-  "recent": [
-   {
-    "published": "2026-12-11T13:30:00+00:00",
-    "source": "St. Johns Citizen",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T13:29:35+00:00",
-    "source": "St. Johns Citizen",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "St. Johns Citizen"
-  ],
-  "title": "Stuck on the Shoals: Two cling to swamped sailboat at Vilano Inlet until Jet Ski crew plucks them off",
-  "topic": "Vilano Inlet sailboat swamped rescue",
-  "us": true
- },
  "villa-vie-odyssey": {
   "alerted": null,
   "big_sent": false,
@@ -44593,6 +44414,41 @@
   ],
   "title": "Man crossing road fatally struck by car in Westbury",
   "topic": "Westbury pedestrian fatal crash",
+  "us": true
+ },
+ "westmoreland-bridge-wrong-way-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:50:56+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-18T15:50:56+00:00",
+  "headlines": [
+   "Wrong-way driver crashes into deputy over Westmoreland Bridge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:50:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDFQSXYxeHRqeEkxa0FOMDA5RzFQSDFRdG50TmljLTFrYnpka19IeWZrTGNQMlFSMHdJVEdCRWljdDB6STNRWjM3SGcxQWRlTklEQWhFdHpZU2xkMkZqbk0wVzdhRmlyM0d1UzNFSEZ0ck1OeFBJTlVrLTVOemFzelJ2NS1VQkoxRHVqUHFCV3B3aTQ0cUV3S3p6d3NRN3Rhb21ISDg4VE5Kdw?oc=5",
+   "published": "2026-12-18T10:35:04+00:00",
+   "title": "Wrong-way driver crashes into deputy over Westmoreland Bridge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDFQSXYxeHRqeEkxa0FOMDA5RzFQSDFRdG50TmljLTFrYnpka19IeWZrTGNQMlFSMHdJVEdCRWljdDB6STNRWjM3SGcxQWRlTklEQWhFdHpZU2xkMkZqbk0wVzdhRmlyM0d1UzNFSEZ0ck1OeFBJTlVrLTVOemFzelJ2NS1VQkoxRHVqUHFCV3B3aTQ0cUV3S3p6d3NRN3Rhb21ISDg4VE5Kdw?oc=5",
+  "names": [],
+  "one_line": "A wrong-way driver crashes into a sheriff's deputy over the Westmoreland Bridge.",
+  "recent": [
+   {
+    "published": "2026-12-18T10:35:04+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Wrong-way driver crashes into deputy over Westmoreland Bridge",
+  "topic": "Wrong-way driver crashes into deputy",
   "us": true
  },
  "westport-head-on-crash": {
@@ -45819,21 +45675,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 193,
+    "hours": 194,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 89423
+    "views": 89454
    },
    {
     "channel": "Unreal Zone",
-    "hours": 49,
+    "hours": 50,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 64601
+    "views": 64646
    },
    {
     "channel": "Unreal Zone",
@@ -45868,12 +45724,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 121,
+    "hours": 122,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 154363
+    "views": 154529
    },
    {
     "channel": "Unreal Zone",
@@ -45916,7 +45772,7 @@
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.2,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 310883
+    "views": 311185
    }
   ]
  },
@@ -45947,7 +45803,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 24.1,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 89239
+    "views": 89292
    }
   ]
  },
@@ -45977,7 +45833,7 @@
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.4,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 61951
+    "views": 62284
    }
   ]
  },

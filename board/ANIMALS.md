@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 17:32 Vilnius
+# News board — Fri 18 Dec 17:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -42,15 +42,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 📹 **Four killed in elephant attack Kodagu** — Four people were killed and two seriously injured in a wild elephant attack in Karnataka's Kodagu district.
   - Angle: Four Killed in Wild Elephant Attack in Karnataka's Kodagu · Show: village search video · Next: Compensation announcement
   - 25 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
-- **51** 📹 **Four killed in elephant attack in Kodagu** — A wild elephant attack killed four workers and seriously injured two others in Karnataka's Kodagu district.
-  - Angle: Wild Elephant Attack Kills Four Workers and Injures Two in Karnataka's Kodagu · Show: officials at attack site
-  - 20 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
 - **45** 📹 **Wycombe Wanderers football fan tiger attack tribute** — Wycombe Wanderers football club planned an emotional tribute for a 24-year-old supporter who was killed by a tiger at a Yorkshire wildlife park.
   - Angle: Wycombe Wanderers to Hold Emotional Tribute for Fan Killed by Tiger at Wildlife Park · Show: football stadium tribute · Next: Matchday tribute
   - 9 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnowcXdJVEJJYlR5SGJucEtWcmFHYlhJZ2FPcGFSa3l3TDAtaHQxQm1lczBwV05Ta0c5SWgwMVVWSDlyUU1IQ2VkVTBmYzZkXy03UGtpRXpMZmVXUnNnSHRSS3BxbDFSeUhqekJpczh2Rm9rNDQ3a21KSjJOUlJ0bC0tamlVLWNjVXJXakNzeGh2LVVnRWRPVUVn?oc=5)
 - **40** **Tiger attack victim body controversy** — The family of a fatal tiger attack victim expressed outrage after learning medics viewed his body without permission following the tragedy.
   - Angle: Tiger Attack Victim's Family Slam 'Unauthorised Viewing' of His Body · Show: inquest photos · Next: Inquest findings
-  - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
+  - 10 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
 - **40** **Tiger attack victim family inquest controversy** — The family of a tiger attack victim raised concerns that repeated safety alarms were ignored and criticized medics for unauthorized viewing of his body.
   - Angle: Tiger Attack Victim's Family Slam 'Unauthorized Viewing' of Body After Repeated Alarms Ignored · Show: family press conference · Next: inquest findings
-  - 9 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
+  - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
