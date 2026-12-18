@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 12:10 Vilnius
+# News board — Fri 18 Dec 12:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2RvaGRxMzV5emN4ZmVkVEd6cHZqdUgtTGVGZTA0N2czQ3VuemhLWXgzZ3NVQkpnTTFOSVBHUF9kN2twWGFYSFl5UnJmNHk4eUJDdkY4NlhNNGNEVjNOUDdmdzd0NHllcXh1bG9yYUNmbjZGZTJJQjZxd0JYNExRNjE5Nm9BczBnclI1QXd3a28zZlIwRHY0SjZJSS1vWnhUTzdtdlN1Tmk?oc=5)
 - **45** 📹 **North Wales rail sinkhole** — A sinkhole discovered beneath train tracks near Penmaenmawr shut down the North Wales main line for urgent emergency repairs.
   - Angle: Sinkhole Opens Under Railway Tracks in North Wales, Halting Trains · Show: track sinkhole footage · Next: rail line reopening
-  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)
+  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)
 - **45** 📹 **Sinkhole shuts North Wales railway line** — A sinkhole discovered on the tracks shut down the North Wales railway line between Llandudno and Holyhead for urgent repairs.
   - Angle: Sinkhole Shuts North Wales Railway Line Between Llandudno and Holyhead · Show: aerial sinkhole footage · Next: rail line reopening
-  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3ktN0s2R2FBaEh5aW9TMDVQX1BxcVEzY3lqNGZTd2dINjdvNkpubGVXNjVPeDVyb0lMeDVEOGtObzVYUU5jdE9IUExlNlZpUm5RRGxPdUl2b29pbVNMTWFEMWpBdFBVTl9LamxsdlNsLVI2aVpIWGNXUy01eExzSllHWVNXbEdNSUZCQTF4a1ZmQUM5T3A3UDBZRENsRThQZGhiQlNEZktHNjDSAacBQVVfeXFMTmFKSG1XS05tZVhlN2JqM25oUm9DQ1BVZTJJdThLNDNYLUpENTFCMWktX0VnLW1nNGNEN2szN0djRW1zdTFzbEEyNE1sTUV3LVppSmVlc1RwYVk2ZHR0Mk5lSmlmQV9BQmtIOWtCLUE1ODRGN3ppYkJEdDNKek8xSjg2TExEeng4dTk4V1djazlZR1QzcU1MdzBpVzZGM3dBbXUybnhnNTQ?oc=5)
+  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3ktN0s2R2FBaEh5aW9TMDVQX1BxcVEzY3lqNGZTd2dINjdvNkpubGVXNjVPeDVyb0lMeDVEOGtObzVYUU5jdE9IUExlNlZpUm5RRGxPdUl2b29pbVNMTWFEMWpBdFBVTl9LamxsdlNsLVI2aVpIWGNXUy01eExzSllHWVNXbEdNSUZCQTF4a1ZmQUM5T3A3UDBZRENsRThQZGhiQlNEZktHNjDSAacBQVVfeXFMTmFKSG1XS05tZVhlN2JqM25oUm9DQ1BVZTJJdThLNDNYLUpENTFCMWktX0VnLW1nNGNEN2szN0djRW1zdTFzbEEyNE1sTUV3LVppSmVlc1RwYVk2ZHR0Mk5lSmlmQV9BQmtIOWtCLUE1ODRGN3ppYkJEdDNKek8xSjg2TExEeng4dTk4V1djazlZR1QzcU1MdzBpVzZGM3dBbXUybnhnNTQ?oc=5)
 - **45** 📹 **Sinkhole shuts North Wales railway line** — A sinkhole has forced the emergency closure of the North Wales railway line between Llandudno and Holyhead for urgent repairs.
   - Angle: Sinkhole Shuts North Wales Railway Line with Urgent Repairs Underway · Show: railway sinkhole damage · Next: Railway reopening announcement
-  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)
+  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)

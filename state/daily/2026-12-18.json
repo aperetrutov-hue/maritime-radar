@@ -1,5 +1,5 @@
 {
- "ai_calls": 319,
+ "ai_calls": 332,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,26 @@
    "conf": 95,
    "reason": "Targeting and attack on commercial shipping near Djibouti",
    "title": "Targeting Of Commercial Ships Must Stop: India Condemns Attack On Vessel Near Djibouti; Two Indians Missing"
+  },
+  {
+   "conf": 80,
+   "reason": "Discussion on civilian seafarer deaths linked to ongoing regional conflicts and attacks.",
+   "title": "Are we becoming accustomed to the deaths of civilian seafarers?"
+  },
+  {
+   "conf": 95,
+   "reason": "Directly links high shipping costs to ongoing Middle East conflict and disruptions.",
+   "title": "High shipping costs here to stay until Middle East conflict is resolved, Goldman Sachs says"
+  },
+  {
+   "conf": 75,
+   "reason": "Involves joint submarine construction and naval military cooperation agreements.",
+   "title": "South Korea and Peru agree to boost shipbuilding cooperation, including joint submarine construction"
+  },
+  {
+   "conf": 90,
+   "reason": "Oil price fluctuations driven directly by Iranian attacks on tankers in the Middle East.",
+   "title": "Oil Prices Ease After Sharp Gains on Middle East Supply Fears"
   }
  ],
  "items": [
@@ -1430,6 +1450,41 @@
    "score": 20,
    "story": "welsh-seagrass-mooring-trial",
    "title": "Mooring technology put to the test in Welsh seagrass conservation trial",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "georgetown-teen-killed-oak-orchard-crash",
+   "title": "Georgetown teen killed, two others injured in Oak Orchard crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "westbury-pedestrian-fatal-crash",
+   "title": "Man crossing road fatally struck by car in Westbury",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "taic-barge-aground-safety-management",
+   "title": "TAIC Investigation: Barge runs aground amid inadequate safety management",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "recaap-armed-robbery-dec-2026",
+   "title": "ReCAAP ISC: One incident of armed robbery 8 to 14 December",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "maritimo-m70-yacht-launch",
+   "title": "Australia’s Maritimo introduces new M70",
    "us": false
   }
  ],
