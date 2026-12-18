@@ -1,5 +1,5 @@
 {
- "ai_calls": 383,
+ "ai_calls": 387,
  "alerts": [],
  "blocked": [
   {
@@ -416,6 +416,11 @@
    "conf": 100,
    "reason": "Direct attacks on oil tankers in an active regional armed conflict.",
    "title": "Iran Hits At Least 8 Oil Tankers Across Middle East In 24 Hours In Biggest Daily Toll Since War Began"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ships Waiting Off Jeddah Port In Saudi Arabia Fall By About 40% After Houthi Threats"
   }
  ],
  "items": [
@@ -1909,6 +1914,48 @@
    "story": "italian-navy-fincantieri-ags-vessel",
    "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-audience-reviews",
+   "title": "Long Before ‘Titanic,’ Gloria Stuart Starred with Boris Karloff in a 1932 Horror Film Once Thought Lost",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "water-rescue-team-air-mobility-exercise",
+   "title": "Water Rescue Team Air Mobility Exercise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 14 dead, including 6 children, in migrant-boat wreck off Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indian-navy-ins-amini-dsc-a22",
+   "title": "Indian Navy Commissions Anti-Submarine Craft INS Amini & Diving Support Craft DSC A22 In Visakhapatnam",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "brazil-commissions-hms-bulwark",
+   "title": "Brazil Commissions Former Royal Navy Ship HMS Bulwark As NDM Oiapoque In Plymouth In UK",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "lake-victoria-lng-bunkering-us",
+   "title": "First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Completed At Port of Davisville",
+   "us": true
   }
  ],
  "morning_sent": true,
