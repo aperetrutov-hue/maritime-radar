@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "Ongoing armed conflict vessel attacks reported in maritime threat zones.",
    "title": "December 17th sees two more attacks reported by lunchtime"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tankers burn as Iran claims tighter grip on Hormuz traffic"
   }
  ],
  "items": [
