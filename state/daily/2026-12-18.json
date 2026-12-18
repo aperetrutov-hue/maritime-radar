@@ -1,5 +1,5 @@
 {
- "ai_calls": 439,
+ "ai_calls": 474,
  "alerts": [],
  "blocked": [
   {
@@ -436,6 +436,21 @@
    "conf": 85,
    "reason": "Foreign ministers meeting to discuss shipping security amid ongoing armed conflicts threatening vital maritime trade routes.",
    "title": "Eight Nations Discuss Shipping Security in Berlin"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Suspected Houthi strike ignites tanker near Djibouti; 2 Indian crew missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a ship in the Gulf of Aden tied to regional conflict.",
+   "title": "2 Indians among 4 missing as ship sinks in Gulf of Aden"
+  },
+  {
+   "conf": 90,
+   "reason": "Oil tanker attacked in a high-risk conflict zone sea lane.",
+   "title": "Panic at Sea as Oil Tanker Is Attacked, 7 Crew Members Missing"
   }
  ],
  "items": [
@@ -2271,6 +2286,76 @@
    "score": 25,
    "story": "liverpool-titanic-exhibition",
    "title": "New Titanic exhibition featuring 250 artefacts to open in Liverpool",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "riviera-maya-flight-weather",
+   "title": "Inclement weather forces flights bound for Cancun International to land elsewhere",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-91-wallingford-crash",
+   "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gatchells-illuminate-county-avenue",
+   "title": "Gatchells illuminate County Avenue again",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-cocaine-seizure-330000",
+   "title": "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "riviera-maya-illegal-dumping",
+   "title": "City inspectors respond to residential PDC complaints of illegal dumping behind their community",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "obituary-arnold-shane-fisher",
+   "title": "Arnold Shane Fisher Obituary (2026) - Winchester, IN",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa (2)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seafarers-christmas-campaign",
+   "title": "Watch: Christmas campaign highlights the unseen sacrifices of seafarers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "somali-pirate-attacks-high",
+   "title": "Danish Shipping: Piracy off Somalia nearly quadruples in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
    "us": false
   }
  ],
