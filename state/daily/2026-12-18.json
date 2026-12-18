@@ -391,6 +391,11 @@
    "conf": 100,
    "reason": "Military strike on the Crimean Kerch Bridge during the Russia-Ukraine war",
    "title": "Ukraine strikes key bridge that connects Russia with Crimea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Attack Sinks Tanker in Gulf of Aden; Houthis Suspected of Being Behind It"
   }
  ],
  "items": [
@@ -1674,6 +1679,48 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sefu-yacht-construction-portugal",
+   "title": "Sefu Construction Progressing in Portugal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "standish-suv-school-bus-crash",
+   "title": "SUV collides with school bus in Standish; two hospitalized with non-life-threatening injuries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mississippi-plane-crash-ntsb",
+   "title": "Pilot made no distress call in Mississippi plane crash that killed 6 family members: NTSB",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Report Details Weather Conditions Before Deadly Florida Learjet Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dca-mid-air-crash-safety",
+   "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bradenton-bar-shooting-charges",
+   "title": "5 men charged with murder in fatal Bradenton bar shooting. Here's what to know",
+   "us": true
   },
   {
    "breaking": false,
