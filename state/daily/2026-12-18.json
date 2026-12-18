@@ -1,5 +1,5 @@
 {
- "ai_calls": 375,
+ "ai_calls": 377,
  "alerts": [],
  "blocked": [
   {
@@ -411,6 +411,11 @@
    "conf": 90,
    "reason": "Involves an attack on a tanker near Djibouti tied to regional conflict zones and militant actions.",
    "title": "Djibouti provides updates on tanker attack as search for missing seafarers continues"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct attacks on oil tankers in an active regional armed conflict.",
+   "title": "Iran Hits At Least 8 Oil Tankers Across Middle East In 24 Hours In Biggest Daily Toll Since War Began"
   }
  ],
  "items": [
@@ -1805,6 +1810,104 @@
    "score": 25,
    "story": "island-offshore-hybrid-vessel-naming",
    "title": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cruise-ship-evacuation-costs-australia",
+   "title": "Aussies face ‘exorbitant’ $100k cruise ship evacuation warning as January claims spike",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "oldest-surviving-christmas-tree",
+   "title": "Is this the oldest surviving Christmas tree",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-cocaine-seizure-330000",
+   "title": "US Coast Guard Seizes 330,000 Pounds of Cocaine at Sea | America News",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "youtuber-rc-titanic-permit",
+   "title": "YouTuber Built a 27.5-Foot Rideable RC Titanic for 2 Crew—Then Needed a Government Permit to Sail It",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "fincantieri-us-navy-landing-ships",
+   "title": "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Italian Hydrofoil Rigel Grounding Leaves At Least 4 Crew Injured Near Ponza Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-samudra-prachet-pollution-vessel",
+   "title": "Indian Coast Guard takes delivery of second pollution control ship in series",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "wimbledon-school-crash-trial",
+   "title": "Driver in Wimbledon school crash denies charges three years after deaths of two girls",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "haigan-yacht-fire-dubai",
+   "title": "27.5-Metre Motor Yacht Haigan Catches Fire At Dubai Harbour With No Injuries Reported",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Coastguard stood down, police search coastline after woman goes overboard from cruise ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "suriname-us-drug-flights-intercept",
+   "title": "Suriname Seizes 6,268 Kg Of Cocaine From Narco Submarine In Largest Drug Bust In Its History",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "lake-victoria-lng-bunkering-us",
+   "title": "Eastern Pacific Shipping Completes First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Lake Victoria",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oceanwide-expeditions-ross-sea-2028",
+   "title": "Oceanwide Expeditions Going Back to Ross Sea in 2028-29",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "italian-navy-fincantieri-ags-vessel",
+   "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel",
    "us": false
   }
  ],
