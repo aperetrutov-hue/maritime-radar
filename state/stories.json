@@ -11767,40 +11767,6 @@
   "topic": "Drunk driver fatal wreck",
   "us": true
  },
- "dunedin-double-cruise-visits": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-11T16:46:26+00:00",
-  "headlines": [
-   "‘Double, double’ cruise ship visits put Dunedin in ‘overdrive’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T16:46:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSE16WFZGQm0xa0F3REs4bWtvcENoZWlMNjA2cmdzdWdmQmE2Z09SWGZvX0NzVmlfTFFwbmNRemV2TFhLaHR2U1NYVVMzbW5hVE1pYnVYTFBYSzN0cVlwMjlVaVNrQ24yOTZZd1Q3TW1lbmJQRGFvQkZpVEE5MGpjRWdvRUgtOGVrZ2dXZTJJakFmcmV3bGdqeFFTcXlDR0VIbGtJ?oc=5",
-   "published": "2026-12-11T16:32:31+00:00",
-   "title": "‘Double, double’ cruise ship visits put Dunedin in ‘overdrive’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSE16WFZGQm0xa0F3REs4bWtvcENoZWlMNjA2cmdzdWdmQmE2Z09SWGZvX0NzVmlfTFFwbmNRemV2TFhLaHR2U1NYVVMzbW5hVE1pYnVYTFBYSzN0cVlwMjlVaVNrQ24yOTZZd1Q3TW1lbmJQRGFvQkZpVEE5MGpjRWdvRUgtOGVrZ2dXZTJJakFmcmV3bGdqeFFTcXlDR0VIbGtJ?oc=5",
-  "names": [],
-  "one_line": "Double cruise ship visits put Dunedin in tourism overdrive.",
-  "recent": [
-   {
-    "published": "2026-12-11T16:32:31+00:00",
-    "source": "ODT",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "ODT"
-  ],
-  "title": "‘Double, double’ cruise ship visits put Dunedin in ‘overdrive’",
-  "topic": "Dunedin cruise ship visits",
-  "us": false
- },
  "durban-families-recount-injuries": {
   "alerted": null,
   "big_sent": false,
@@ -13028,30 +12994,37 @@
   "breaking": false,
   "first_seen": "2026-12-18T12:46:52+00:00",
   "headlines": [
-   "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships"
+   "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships",
+   "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
+  "last_seen": "2026-12-18T17:01:08+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/fincantieri-bags-b-deal-four-us-navy-545210",
-   "published": "2026-12-18T12:13:57+00:00",
-   "title": "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships"
+   "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+   "published": "2026-12-18T16:22:31+00:00",
+   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships"
   },
-  "link": "https://www.marinelink.com/news/fincantieri-bags-b-deal-four-us-navy-545210",
+  "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
   "names": [],
-  "one_line": "Fincantieri secures a $1.2 billion contract to build landing ships for the U.S. Navy.",
+  "one_line": "Fincantieri Marine Group has won a $1.2 billion contract to build four landing ships for the U.S. Navy.",
   "recent": [
    {
     "published": "2026-12-18T12:13:57+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-18T16:22:31+00:00",
+    "source": "gCaptain",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 40,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "gCaptain"
   ],
-  "title": "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships",
+  "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
   "topic": "Fincantieri US Navy landing ships",
   "us": true
  },
@@ -13233,12 +13206,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 186,
+    "hours": 187,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.9,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72276
+    "views": 72274
    }
   ]
  },
@@ -16610,6 +16583,39 @@
   "topic": "Harmony of the Seas vacation",
   "us": true
  },
+ "harpers-ferry-snow-tubing-expansion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:01:08+00:00",
+  "headlines": [
+   "Snow Riders in Harpers Ferry, WV Expands! New Snow Tubing Hill Opens with 12 More Lanes!"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:01:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODduN0hMNDV2Zi1sdHVuMlpELVc3dFBTV1J4ZTJlV3BsMl9iSEJOS1RwelRLX2xoUHN4VXQ5WkIzQ3JsQzJXUFhaYlJiS1JIeXlsX0pjeUY3TjJoQnA1b3M4aER0Z3FKOTdaUGdTSTZOVzlyYlhBRkE2N0dpQ1ZZeERiZ0Rwa29mQy02QTdPX0dFaTZyWV9oV2lzSloyTnpqTXdTQjhUTEZiVWtOLThlX0ZLZlBTTnZMRFZjWlZaQnlIZnRC?oc=5",
+   "published": "2026-12-18T16:22:40+00:00",
+   "title": "Snow Riders in Harpers Ferry, WV Expands! New Snow Tubing Hill Opens with 12 More Lanes!"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODduN0hMNDV2Zi1sdHVuMlpELVc3dFBTV1J4ZTJlV3BsMl9iSEJOS1RwelRLX2xoUHN4VXQ5WkIzQ3JsQzJXUFhaYlJiS1JIeXlsX0pjeUY3TjJoQnA1b3M4aER0Z3FKOTdaUGdTSTZOVzlyYlhBRkE2N0dpQ1ZZeERiZ0Rwa29mQy02QTdPX0dFaTZyWV9oV2lzSloyTnpqTXdTQjhUTEZiVWtOLThlX0ZLZlBTTnZMRFZjWlZaQnlIZnRC?oc=5",
+  "names": [],
+  "one_line": "A new snow tubing hill with 12 lanes has opened in Harpers Ferry, West Virginia.",
+  "recent": [
+   {
+    "published": "2026-12-18T16:22:40+00:00",
+    "source": "WJLA",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WJLA"
+  ],
+  "title": "Snow Riders in Harpers Ferry, WV Expands! New Snow Tubing Hill Opens with 12 More Lanes!",
+  "topic": "Harpers Ferry snow tubing",
+  "us": true
+ },
  "hart-county-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18602,12 +18608,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T16:40:47+00:00",
+  "first_seen": "2026-12-18T17:01:08+00:00",
   "headlines": [
    "I-65 reopens in Sumner County after crane crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T16:40:47+00:00",
+  "last_seen": "2026-12-18T17:01:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdkJzMHM4aW5XaG1KNjJhWDFZXzlPdnJMdm5icklQdlRYcS04QVlSNUx6TmNXQ05SU25acFAydXJETVhZM2lMRTFiQ3NkcHFsdW96Ni0wanVqN1BpNElYV3RRblpLZkJVQVBfd0xTaHVKM2NiSDc2UDcxNlJxMHFwMnRYTXBzNHpvMDVDTjh6YnZHV1k2dmlBNWV6UmJuLU5RLVcxaURPaUwtbnc?oc=5",
    "published": "2026-12-18T13:12:00+00:00",
@@ -18615,7 +18621,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdkJzMHM4aW5XaG1KNjJhWDFZXzlPdnJMdm5icklQdlRYcS04QVlSNUx6TmNXQ05SU25acFAydXJETVhZM2lMRTFiQ3NkcHFsdW96Ni0wanVqN1BpNElYV3RRblpLZkJVQVBfd0xTaHVKM2NiSDc2UDcxNlJxMHFwMnRYTXBzNHpvMDVDTjh6YnZHV1k2dmlBNWV6UmJuLU5RLVcxaURPaUwtbnc?oc=5",
   "names": [],
-  "one_line": "Interstate 65 reopened in Sumner County following a crane crash.",
+  "one_line": "Interstate 65 has reopened in Sumner County following a crane crash.",
   "recent": [
    {
     "published": "2026-12-18T13:12:00+00:00",
@@ -18623,12 +18629,12 @@
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
   "title": "I-65 reopens in Sumner County after crane crash",
-  "topic": "I-65 crane crash reopening",
+  "topic": "I-65 crane crash",
   "us": true
  },
  "i-70-semi-crash": {
@@ -20218,23 +20224,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_at": "2026-12-18T17:01:08+00:00",
   "brk_score": 58,
   "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
-   "14 migrants drown in Lampedusa shipwreck, 32 survivors",
    "At least 15 migrants, including 7 children, die in shipwreck off Italian island of Lampedusa",
    "Shipwreck off Lampedusa. Children are among the victims",
    "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa",
    "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
-   "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa (2)"
+   "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa (2)",
+   "At Least 16 Migrants Drown Off Italy's Lampedusa Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
+  "last_seen": "2026-12-18T17:01:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGFta0hMSW5YS0pXdnhEY0pBdS16Y21Nb2M4UThuZ3VuMjNncGxxak40VkdzVTdyV1NBcC00dDA0a1MyanFtY0pDamY1VFJkOFVhaTJLYURZV1EyeVlIaWdlWGxFd1ZUUFVRbnNBZGg0U0dGZjVSbnBkMU9IS011d9IBlAFBVV95cUxNU1RtZzFiSXRNZmlMWndLNkJjV01VN1R3QVM4RlV1cFktdnNmaTJ1QzlCeElTZ1lmQkc1ZjREMEROLVlLMDdpdlpuWko0Z0tmYll6eDM0T3ZfNVhLYzE2QzJZdzZidHJ4bFhTaWE3UXhyTzBiYmJYVDR0MTREd2wxcDYxb0thOUxYU2o5WFVQeDM0b3Zq?oc=5",
-   "published": "2026-12-18T14:34:34+00:00",
-   "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemVyWllmR0VSdWNOX2ZEVEVaZkJMaHI2N3NZWWFQV2tiZ0FqblItR1Y5U2EwMjlLZHpvU19WZmJkNkc3RGIxR0ZYeXpIMlQ4WVFEU2stMzFldFZqNnY4U3J3ZEZZbDNlWmxUWHFuUW5mVGJvZGFCRWt1Z3VZWlNVdjRGdXVUb2dhXy0xTXI5SUZFdw?oc=5",
+   "published": "2026-12-18T16:14:00+00:00",
+   "title": "At Least 16 Migrants Drown Off Italy's Lampedusa Island"
   },
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGFta0hMSW5YS0pXdnhEY0pBdS16Y21Nb2M4UThuZ3VuMjNncGxxak40VkdzVTdyV1NBcC00dDA0a1MyanFtY0pDamY1VFJkOFVhaTJLYURZV1EyeVlIaWdlWGxFd1ZUUFVRbnNBZGg0U0dGZjVSbnBkMU9IS011d9IBlAFBVV95cUxNU1RtZzFiSXRNZmlMWndLNkJjV01VN1R3QVM4RlV1cFktdnNmaTJ1QzlCeElTZ1lmQkc1ZjREMEROLVlLMDdpdlpuWko0Z0tmYll6eDM0T3ZfNVhLYzE2QzJZdzZidHJ4bFhTaWE3UXhyTzBiYmJYVDR0MTREd2wxcDYxb0thOUxYU2o5WFVQeDM0b3Zq?oc=5",
   "names": [],
@@ -20289,6 +20295,11 @@
     "published": "2026-12-18T14:14:29+00:00",
     "source": "ANSA",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T16:14:00+00:00",
+    "source": "streamlinefeed.co.ke",
+    "trade": false
    }
   ],
   "score": 58,
@@ -20300,7 +20311,8 @@
    "Bangladesh Sangbad Sangstha (BSS)",
    "Rocky Mount Telegram",
    "Il Foglio",
-   "WSOC TV"
+   "WSOC TV",
+   "streamlinefeed.co.ke"
   ],
   "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
   "topic": "Italy migrant dinghy fatal crash",
@@ -20452,12 +20464,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T16:40:47+00:00",
+  "first_seen": "2026-12-18T17:01:08+00:00",
   "headlines": [
    "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T16:40:47+00:00",
+  "last_seen": "2026-12-18T17:01:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjJKN0tDbFp2cWhNMUs2Tm5HMWZlanJDa0ZNUjdSNGtlZkdDZUFzaHhXZnFRdkxTQ29NNmp1Z2czYW42cDVkb3FYcmNoWkFNUVZJaW5QdV9fdHpESjhESEtpYUFXcFJ3UnVSUEU5U25vSWpXWGdKanNIN243MnIxRHM2TVdFY0E?oc=5",
    "published": "2026-12-17T22:15:28+00:00",
@@ -20467,9 +20479,9 @@
   "names": [
    "James Taylor"
   ],
-  "one_line": "Singer James Taylor spoke about the fire that destroyed his home.",
+  "one_line": "James Taylor speaks publicly about the fire that destroyed his home.",
   "recent": [],
-  "score": 5,
+  "score": 10,
   "sources": [
    "Newsday"
   ],
@@ -27682,42 +27694,6 @@
   "topic": "MSC World Europa Saint Lucia",
   "us": true
  },
- "mumbai-port-silver-muse": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-11T16:46:26+00:00",
-  "headlines": [
-   "Mumbai Port Authority Welcomes Season’s First Foreign Cruise Ship; MV Silver Muse Facilitates Turnaround of 928 Passengers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T16:46:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16VS1TR2JGUlN1cHVZNnFzLU5aTENiMUpLYmpKcjVLUmZjSHhtVGwwd3ltZy1pZG5GRWlEUlV0Y1lHZlRFVGt5N1lON2JoS19UdlBwZWpweEhjbmtNdEFGTDdPeGhCMHJza0E4N2c3NllrZWc5X2xYQ3M2SFc?oc=5",
-   "published": "2026-12-11T13:13:00+00:00",
-   "title": "Mumbai Port Authority Welcomes Season’s First Foreign Cruise Ship; MV Silver Muse Facilitates Turnaround of 928 Passengers"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16VS1TR2JGUlN1cHVZNnFzLU5aTENiMUpLYmpKcjVLUmZjSHhtVGwwd3ltZy1pZG5GRWlEUlV0Y1lHZlRFVGt5N1lON2JoS19UdlBwZWpweEhjbmtNdEFGTDdPeGhCMHJza0E4N2c3NllrZWc5X2xYQ3M2SFc?oc=5",
-  "names": [
-   "Silver Muse"
-  ],
-  "one_line": "Mumbai Port Authority welcomed the season's first foreign cruise ship, MV Silver Muse, facilitating the turnaround of 928 passengers.",
-  "recent": [
-   {
-    "published": "2026-12-11T13:13:00+00:00",
-    "source": "Press Information Bureau",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Press Information Bureau"
-  ],
-  "title": "Mumbai Port Authority Welcomes Season’s First Foreign Cruise Ship; MV Silver Muse Facilitates Turnaround of 928 Passengers",
-  "topic": "Mumbai Port first foreign cruise ship",
-  "us": false
- },
  "museo-del-galeon-trans-pacific-exhibition": {
   "alerted": null,
   "big_sent": false,
@@ -30498,12 +30474,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 147,
+    "hours": 148,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30237
+    "views": 30242
    }
   ]
  },
@@ -32408,12 +32384,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 64,
+    "hours": 65,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.8,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 112310
+    "views": 112838
    }
   ]
  },
@@ -34903,6 +34879,39 @@
   "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon",
   "topic": "Sea turtle deaths in Romblon",
   "us": false
+ },
+ "rotor-act-congress-passage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:01:08+00:00",
+  "headlines": [
+   "Congress passes ROTOR Act nearly 2 years after deadly midair collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:01:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOE5UYUdhajBIN0xJQm5qaG5ib3ljNVJScjF4UEFBbm9fMEZaQkNRVVVIV0FJZzlVWUFGT0Z0b2VKZDBveFpuM2tlS1hCXzF4RzhWRXh5LVI5ZXFTb0J2TFZNb3lyR3lqVHZEc0t1Vko0RXpQbTdUUi1GaTlHcjZtZ1BKZnN5cDR3Z09OcXdURXhZMmtaMEc3VEpiQWlUbVNOUzRKS093RlJuSzdFS2wtMFNXYjNXbWVSU0RVWVJvdw?oc=5",
+   "published": "2026-12-18T11:32:52+00:00",
+   "title": "Congress passes ROTOR Act nearly 2 years after deadly midair collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOE5UYUdhajBIN0xJQm5qaG5ib3ljNVJScjF4UEFBbm9fMEZaQkNRVVVIV0FJZzlVWUFGT0Z0b2VKZDBveFpuM2tlS1hCXzF4RzhWRXh5LVI5ZXFTb0J2TFZNb3lyR3lqVHZEc0t1Vko0RXpQbTdUUi1GaTlHcjZtZ1BKZnN5cDR3Z09OcXdURXhZMmtaMEc3VEpiQWlUbVNOUzRKS093RlJuSzdFS2wtMFNXYjNXbWVSU0RVWVJvdw?oc=5",
+  "names": [],
+  "one_line": "Congress has passed the ROTOR Act nearly two years after a deadly midair collision.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:32:52+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Congress passes ROTOR Act nearly 2 years after deadly midair collision",
+  "topic": "ROTOR Act passed by Congress",
+  "us": true
  },
  "rouen-ocean-season-2026": {
   "alerted": null,
@@ -43354,12 +43363,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 185,
+    "hours": 186,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.7,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 106903
+    "views": 107110
    }
   ]
  },
@@ -45855,6 +45864,36 @@
   "topic": "YouTuber RC Titanic permit",
   "us": false
  },
+ "yt-cruise-casual-dress-code-news": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:06:30+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-18T17:06:30+00:00",
+  "link": "https://youtu.be/5QwCRAbR-Oc",
+  "names": [],
+  "one_line": "Discussion regarding cruise ship casual dress code policies and passenger attire.",
+  "recent": [],
+  "score": 49,
+  "sources": [],
+  "title": "Cruise Casual Goes to Far! Cruise News",
+  "topic": "Cruise Casual Dress Code News",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Embrace Today",
+    "hours": 28,
+    "id": "5QwCRAbR-Oc",
+    "published": "2026-12-17T13:00:22+00:00",
+    "ratio": 1.3,
+    "title": "Cruise Casual Goes to Far! Cruise News",
+    "views": 43055
+   }
+  ]
+ },
  "yt-cruise-line-terminology-guide": {
   "alerted": null,
   "big_sent": false,
@@ -45951,21 +45990,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 194,
+    "hours": 195,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 89454
+    "views": 89495
    },
    {
     "channel": "Unreal Zone",
-    "hours": 50,
+    "hours": 51,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 64646
+    "views": 64742
    },
    {
     "channel": "Unreal Zone",
@@ -46000,12 +46039,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 122,
+    "hours": 123,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 154529
+    "views": 155012
    },
    {
     "channel": "Unreal Zone",
@@ -46043,12 +46082,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 122,
+    "hours": 123,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.2,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 311185
+    "views": 312038
    }
   ]
  },
@@ -46074,12 +46113,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 197,
+    "hours": 198,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 24.1,
+    "ratio": 24.2,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 89292
+    "views": 89462
    }
   ]
  },
@@ -46104,12 +46143,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 27,
+    "hours": 28,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.4,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 62284
+    "views": 63117
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 520,
+ "ai_calls": 526,
  "alerts": [],
  "blocked": [
   {
@@ -456,6 +456,11 @@
    "conf": 95,
    "reason": "Projectile strike on oil tanker in the Gulf of Aden linked to regional conflict",
    "title": "Oil tanker burns after projectile strike in Gulf of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on merchant shipping by Iranian forces in an active conflict zone.",
+   "title": "Gulf Shipping Attacks Reach Wartime High"
   }
  ],
  "items": [
@@ -2415,43 +2420,43 @@
   {
    "breaking": false,
    "score": 10,
-   "story": "king-street-bridge-truck-hit",
-   "title": "Not again! Another Truck Hits King Street Bridge on Merritt",
+   "story": "harpers-ferry-snow-tubing-expansion",
+   "title": "Snow Riders in Harpers Ferry, WV Expands! New Snow Tubing Hill Opens with 12 More Lanes!",
    "us": true
   },
   {
    "breaking": false,
-   "score": 15,
-   "story": "broadwater-county-search-rescue-boat",
-   "title": "Broadwater County Search and Rescue adds new boat and mobile command center to its fleet",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 5,
+   "score": 10,
    "story": "james-taylor-home-fire",
    "title": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
    "us": true
   },
   {
    "breaking": false,
-   "score": 10,
+   "score": 20,
    "story": "i-65-sumner-county-crane-crash",
    "title": "I-65 reopens in Sumner County after crane crash",
    "us": true
   },
   {
    "breaking": true,
-   "score": 65,
-   "story": "lampedusa-migrant-shipwreck-dec-2026",
-   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
+   "score": 45,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At Least 16 Migrants Drown Off Italy's Lampedusa Island",
    "us": false
   },
   {
    "breaking": false,
-   "score": 0,
-   "story": "regina-king-interview-grief",
-   "title": "Regina King explains why she’s not who she was after her son died by suicide",
+   "score": 25,
+   "story": "rotor-act-congress-passage",
+   "title": "Congress passes ROTOR Act nearly 2 years after deadly midair collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "fincantieri-us-navy-landing-ships",
+   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
    "us": true
   }
  ],

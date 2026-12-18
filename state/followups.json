@@ -7,8 +7,8 @@
   "next": "archaeological survey report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "A well-preserved 146-year-old shipwreck with standing masts was discovered in Lake Superior during the search for a missing US Air Force jet.",
-  "topic": "146-year-old shipwreck found during Air Force jet search",
+  "one_line": "A long-lost shipwreck was discovered in Lake Superior during the search for a crashed Air Force jet.",
+  "topic": "Shipwreck found during Air Force jet search",
   "waves": [
    {
     "at": "2026-12-18T14:33:50+00:00",
@@ -920,8 +920,8 @@
   "first": "2026-12-18T13:55:40+00:00",
   "last_check": "2026-12-18T16:07:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
-  "next": "Official cause of the building collapse and city investigation findings",
-  "next_date": "2027-01-10",
+  "next": "Investigation report on collapse cause",
+  "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "A pregnant woman rescued from the deadly Brooklyn building collapse broke down in tears during an emotional meeting with her rescuers.",
   "topic": "Pregnant woman rescued from Brooklyn building collapse",
@@ -1754,7 +1754,7 @@
  "demolition-worst-place-on-earth": {
   "added": "2026-12-15T10:12:44+00:00",
   "first": "2026-12-14T17:00:44+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://youtu.be/iO3PdfCWiwU",
   "next": "Project groundbreaking",
   "next_date": "2027-03-01",
@@ -1789,7 +1789,7 @@
  "eamonn-holmes-funeral": {
   "added": "2026-12-15T01:59:18+00:00",
   "first": "2026-12-14T13:57:18+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://youtu.be/jJtZrWX8Wwc",
   "niche": "CELEB",
   "one_line": "Mourners and family attended the funeral of television legend Eamonn Holmes.",
@@ -1882,12 +1882,12 @@
   "added": "2026-12-17T20:00:57+00:00",
   "first": "2026-12-17T15:40:00+00:00",
   "last_check": "2026-12-18T10:39:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlgzYWZ0ZEdZVHhlbDAzRVdhQVlDSHNsVEo2TG5TS3lFNnRCNXcxWDNaWnBVSlY0WkVUZ2VXV19TTGVlZmxWdG5sSTljcENkLWRMU3NDNEdheWstbHppWWMtWndIVGduamFkMG02eXRkSnNRVzg1SEt6ZXVyNFlvbDBjUE9XMEFodkU2ZWVwbi02ekRCR2FENkJsbDc0VWp3V3BOLUlqRHF0V3NiRV9FVTRIWUFVZkxRZzlTT0dqYWRIcW8?oc=5",
-  "next": "DOJ document release",
-  "next_date": "2027-01-18",
+  "link": "https://youtu.be/iso7jt111EY",
+  "next": "Lawsuits and document releases",
+  "next_date": "2027-01-15",
   "niche": "OTHER",
-  "one_line": "Congress overwhelmingly votes to override President Trump's veto of the Epstein Files Transparency Act, sending the bill into law.",
-  "topic": "Congress overrides Epstein veto",
+  "one_line": "Congress overwhelmingly voted to override the veto of the Epstein Files Transparency Act, making it law.",
+  "topic": "Congress overrides Epstein files bill veto",
   "waves": [
    {
     "at": "2026-12-17T20:00:57+00:00",
@@ -2293,13 +2293,36 @@
    }
   ]
  },
+ "florida-learjet-50000-feet-per-minute": {
+  "added": "2026-12-18T17:01:08+00:00",
+  "first": "2026-12-17T19:06:31+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
+  "next": "Additional NTSB findings on the cause of the rapid descent",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "The jet that left Austin plunged more than 50,000 feet per minute before crashing, according to the NTSB.",
+  "topic": "Jet from Austin plunged 50,000 feet per minute",
+  "waves": [
+   {
+    "at": "2026-12-18T17:01:08+00:00",
+    "headline": "Jet that left Austin plunged more than 50,000 feet per minute before crash: NTSB",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "tg": "2026-12-18T17:01:08+00:00",
+    "what": "Federal investigators announced that the private jet that crashed in Florida plunged at more than 50,000 feet per minute."
+   }
+  ]
+ },
  "florida-learjet-breaking-apart-midair": {
   "added": "2026-12-18T15:50:56+00:00",
   "first": "2026-12-17T21:32:15+00:00",
   "last_check": "2026-12-18T16:25:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVFUUGQ0blowUmVESHp4ZHFLTUdzRjFrbEFMMU0wa1ZCTkhLT252NUhMQVhFOWZCeFoxaDB1dXN3dDFQMDFnV216a1BsZGxRQmViMWRxZEx0ZzFKMFpPTzU4dnlzSW1mVEMzM0lnWk1zaFpmODFZRnotOEVqM2FESGZucXh2cm1DbDFKcGY5bFhpdXVsT0tjb1FUNlN4U1QtaG9xQTczWDVMRHotV2ZlbEJhN3JwZklOMURkVm9zOVJKWjZ0QTVXa0dXVW9BMlBlYzRGYnhaN3EzdFpGQVdfanBQZFlMS29VQ3hoVk9SUjI3aUE?oc=5",
-  "next": "Full NTSB investigative report",
-  "next_date": "2027-01-15",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB reveals that the Learjet that plummeted into the ground in Florida was breaking apart in midair prior to the fatal crash.",
   "topic": "Florida Learjet breaking apart midair NTSB",
@@ -2336,6 +2359,29 @@
     "size": 9,
     "tg": "2026-12-18T08:42:21+00:00",
     "what": "The NTSB released a new report stating the doomed Learjet plunged at a rate of more than 50,000 feet per minute before the fatal Florida crash."
+   }
+  ]
+ },
+ "florida-learjet-crash-fdr-lawsuit": {
+  "added": "2026-12-18T17:01:08+00:00",
+  "first": "2026-12-17T20:43:18+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1NJRHAxWW1NUlhPeXZnWVA2U29meWtxbm9fLU9obUFWNnpxMjMzSEdQanFKekJvdjhucFhUclRDZWp1NlBiVlF3bDRWSU9DVTIxYlVRNUstMXlpREZqalp6d2txVXZaR01sMVlmOHU5STh2ZkpZb0Fxbmx4bXpVUFdSV1p1Qy00TllUdmZ0SUhvbDR2emtxRDJRcVpTUzFsa0dtcHpwMmU1RFdUVFFFbDFaSDN3YkRkWmpmTzlma1dxSkpMdmRaa2JB?oc=5",
+  "next": "NTSB update or further investigative findings",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "The lawyer for a family killed in the Florida Learjet crash criticized the lack of a flight data recorder.",
+  "topic": "Florida Learjet crash missing flight data recorder",
+  "waves": [
+   {
+    "at": "2026-12-18T17:01:08+00:00",
+    "headline": "NTSB Preliminary Report: Learjet 60 Near Greenacres, Florida Descended at More Than 50,000 fpm Before Crash That Killed Nine",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UWTZhMmV4aVYzWlRNTG03RmRFS01NSjBCSHlmRTlNX3hmaGo2MWU0NzNwM2pfVXpkdk5RSm5JZWhWYUxVQ1YwNVlVRm1fVGsyMzdkRVNlenJ5X25WRDlGM205MFFvSnJHczF4VmgzdlRzVHc?oc=5",
+    "outlets": 6,
+    "size": 8,
+    "tg": "2026-12-18T17:01:08+00:00",
+    "what": "The NTSB released its preliminary report revealing the Learjet descended at over 50,000 feet per minute and that its flight data recorder had been removed per regulations."
    }
   ]
  },
@@ -2664,8 +2710,8 @@
   "first": "2026-12-17T16:28:01+00:00",
   "last_check": "2026-12-18T16:25:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
-  "next": "Additional safety recommendations or cockpit voice recorder transcripts",
-  "next_date": "2027-01-10",
+  "next": "NTSB final investigative report",
+  "next_date": "2027-11-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB preliminary report reveals a Florida-bound Learjet plunged at more than 50,000 feet per minute before its fatal crash.",
   "topic": "Florida Learjet crash NTSB report 50000 fpm descent",
@@ -2948,7 +2994,7 @@
  "g20-summit-florida-2026": {
   "added": "2026-12-14T20:11:08+00:00",
   "first": "2026-12-14T12:18:09+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0",
   "next": "Summit closing statements",
   "next_date": "2026-12-16",
@@ -3683,8 +3729,8 @@
   "added": "2026-12-18T15:32:56+00:00",
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T15:32:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOVRTQVlIblBCMlFxMUNrZzcyWHVuZURqanFSbVMzY2tOYUxmbVdkcjh2RHZnRzFldmVhVy1GM0xRcWlubDdiUDR4REpGai1EMTBqLTJRZjhnLXZ5LXVkN1ZyZXhLSDlSajE5NmF3SGRVajF2bWEyYlN5LVZHV3VmYTU0a2xJdS12b010enJfckZNcW9KRE85VnRna3ZRc3EzQXAtNzRoVXotdVdsVUFRZzF5WU5rQ2duOEZmTWFmU2NyNWZZd0FRMUNwRmdBamxpZXY2OXRFdlJVOTdxNFptaXRIaHJhZw?oc=5",
-  "next": "NTSB crash findings",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
+  "next": "NTSB final crash investigation findings",
   "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "Two LaGuardia air traffic controllers were suspended rather than fired for leaving their tower early before a runway collision.",
@@ -3987,12 +4033,12 @@
   "added": "2026-12-18T14:04:38+00:00",
   "first": "2026-12-18T08:46:00+00:00",
   "last_check": "2026-12-18T14:04:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3c1ZVcxRWVoekxGYmhwUDFXZlNMUHBjbHZmb0lENS1RNUcxSm41WU1CV0E4RlB1cjhEbUZKSXZ1SDRpdVIyRjliY2N6bXpDLTUzbkM5SWp6OEhzbkZKdTlHdlhLd2dsSWxnSUMzR2ZiYlBoekJiUUN3UjREU29IbVlyNjJTWWVtUm9yX0lfcTJZNDgzMnpnd01jdkg0bjlldHdOcG5tV2tEdUI3ZW1JYg?oc=5",
-  "next": "Search updates for missing",
+  "link": "https://www.vublox.com/posts/15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa-jy07db",
+  "next": "Search operations update",
   "next_date": "2026-12-20",
   "niche": "BOAT",
-  "one_line": "At least 15 migrants, including six children, drowned after a boat carrying 49 people struck rocks off Lampedusa.",
-  "topic": "Lampedusa migrant boat shipwreck",
+  "one_line": "At least 15 women and children drowned as a migrant boat hit rocks off Lampedusa and Italy.",
+  "topic": "Migrant boat hits rocks off Lampedusa",
   "waves": []
  },
  "lax-people-mover-delay": {
@@ -4098,8 +4144,8 @@
   "first": "2026-12-17T16:28:01+00:00",
   "last_check": "2026-12-18T16:07:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
-  "next": "NTSB investigative update or public docket release",
-  "next_date": "2027-03-18",
+  "next": "NTSB investigative updates",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB released its preliminary report revealing that the Learjet carrying a Florida family plunged at more than 50,000 feet per minute before crashing.",
   "topic": "Learjet fatal crash NTSB preliminary report",
@@ -4186,8 +4232,8 @@
   "first": "2026-12-16T21:43:18+00:00",
   "last_check": "2026-12-18T16:25:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXRXODE0M3NuUktJVnV0UWhvekNQR1lkd0tYRVNzM0lVLUxPYmwzcGVzcHNoSVgtR0N4QTFfYWdfMGdhcDVJbmN1Z3ByY2I2cnJ5aFJEeHRETmF1NWQxYlZuSElYdFdtWS1uRkNBMU1YYzFqLUhfd3F2Q0JmVm5CLWtaRlVWZmN5S0hYWVVQaWZsaUt3ZkhDNnBhVmwxdDFWTnhhaUVBcjdNOWNpQzNhR2l3b0JUUXVnamw5RjdtMjNWTVRueTQ2RnEzVmRkR2hYdjg5YktDYl94czBjT0EzVkY2Um5GTkU?oc=5",
-  "next": "Further NTSB factual reports",
-  "next_date": "2027-03-18",
+  "next": "NTSB update",
+  "next_date": "2027-01-16",
   "niche": "FLIGHT",
   "one_line": "NTSB report details the final minutes of the Learjet before its fatal Florida crash.",
   "topic": "Learjet final minutes report",
@@ -4304,8 +4350,8 @@
   "first": "2026-12-16T20:58:00+00:00",
   "last_check": "2026-12-18T16:07:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2Rmb0RsTEx6ZmdBb3ZSM3cxVzRqaUhfUEVROEFXQ1FuNjNoaHZfLUZ5eVBwMU1tYXNTb0psbmU4OTJSaThQVVc0U2gybDREQzNaZGtlTWdENEx5X18tOFkyeWQ0Y0diWFhSN3dMcUZqWnlYZ3NCZHhwczU3Q09DcGpwRVRjdjQ1ek1lcDA4TXBndGJjR21rY2ZodFdmZFhHY0NlVkhla1NpeXYzMEZJV05R?oc=5",
-  "next": "Air traffic control audio and radar data release",
-  "next_date": "2027-02-05",
+  "next": "NTSB investigative updates",
+  "next_date": "2027-02-15",
   "niche": "FLIGHT",
   "one_line": "An NTSB report detailed that a Learjet trying to navigate around bad weather in Florida suffered a fatal crash.",
   "topic": "Learjet weather avoidance crash NTSB",
@@ -4394,10 +4440,33 @@
   "topic": "Learjet pilots warned of weather before crash",
   "waves": []
  },
+ "learjet-weather-turbulence-ntsb": {
+  "added": "2026-12-18T17:01:08+00:00",
+  "first": "2026-12-17T18:05:19+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43MWVDbVJzd2ZBU0wtd2hOYVNWU3pDd3I2NDdKZHdHYndURkI1ZjFjOXptOWVkanVsNWJzVk5TT1Q1VmstZTZRUUU4cHF6ZGh5ODVScjdWQ0lpd2t0VDNWdkFsQdIBaEFVX3lxTE9zQ1VIN1pScnYzb0xNMGVZaDU3bzhUU0VubEVGUkE0RnVRT1BjeHJCM0g2X1JrX3JwajlocmdZT3U0WmRLSHhuWFRnYnlWTDQxdUJDVE5qem53RmpBQnpYT1U1aGRYN0ZN?oc=5",
+  "next": "Further updates from the NTSB investigation",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "NTSB preliminary report reveals the Palm Beach Learjet fell at 50,000 feet per minute before the fatal crash.",
+  "topic": "Palm Beach Learjet crash NTSB report",
+  "waves": [
+   {
+    "at": "2026-12-18T17:01:08+00:00",
+    "headline": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "tg": "2026-12-18T17:01:08+00:00",
+    "what": "The NTSB preliminary report detailed that the Learjet was breaking apart in midair and plummeted at 50,000 feet per minute."
+   }
+  ]
+ },
  "learjet-weather-warning-ntsb-report": {
   "added": "2026-12-17T02:44:20+00:00",
   "first": "2026-12-16T21:47:14+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZ2WFNCWW0yc1Y4TDR6dEJrNVJ2Q0g5MnEtMVhhLXkxd1hUMDJjRS1KSGN6SmVDOHMycVRDRnBCZHhwVXFzdlRpV3pnSTJVanV2VFFHTVowVkZEZ2h5dWU0TDE2UHc1SzdBc0pLQXp2UnB1VlRhNUxRMXhrMl8zRThhMEdvSUdMV05FVzBmNHVwUjZ3RVBkTUtVMTMxd0hHYnR1U0hFd1JRTUdvdDFZVEZ3UDh5ODFFZjA1UGEzQ2NTdlpLeHlKeGp4aE5wNkxJRGpUWkRrekdjOW44V1pWREN3?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-11-15",
@@ -5200,12 +5269,12 @@
   "added": "2026-12-18T07:53:19+00:00",
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-18T07:53:19+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWdqd3NiSURoSkg1bHdQNGNLQVR0Zk9RVVRPaXRjT0dmc05PcHd4aDBTV0ktQ3JrTUJkMUV5eFJiQS1yQWJudFAzOEpfMlhRdDJ4cXo5MGlLbTJUc256eUltMzJvTXFlSXd2UXJvdmZRaDMweUxYdmZoeEZlalFQNDJpbGlpcFhKbjFuWWJqM0I2YjdmM0E?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB reports that the pilot made no distress call in the Mississippi plane crash that killed six family members.",
-  "topic": "Mississippi plane crash no distress call",
+  "one_line": "The NTSB reported that the pilot made no distress call in a Mississippi plane crash that killed 6 family members.",
+  "topic": "NTSB: No distress call before Mississippi Sound crash",
   "waves": [
    {
     "at": "2026-12-18T07:53:19+00:00",
@@ -6149,10 +6218,10 @@
  "pennsylvania-measles-outbreak-deaths": {
   "added": "2026-12-17T11:07:49+00:00",
   "first": "2026-12-16T14:00:00+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5",
-  "next": "CDC update on national measles numbers",
-  "next_date": "2026-12-24",
+  "next": "Updated health department figures on the measles outbreak",
+  "next_date": "2026-12-25",
   "niche": "HEALTH",
   "one_line": "Pennsylvania reports 2 new measles-associated deaths, raising the state toll to 11 and national total to 20.",
   "topic": "Pennsylvania measles outbreak deaths",
@@ -6174,6 +6243,15 @@
     "outlets": 3,
     "size": 8,
     "what": "Pennsylvania's measles-related death toll rose to 11 with two new deaths reported, and 74 new cases were confirmed."
+   },
+   {
+    "at": "2026-12-18T17:01:08+00:00",
+    "headline": "Pennsylvania Measles Deaths Reach 11 as Statewide Cases Near 2,000",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWkzb0d4VHVZLTRzTmxrOXgtWGtUUnVHWlhXcHE5LWtBTjlVT21UZGdBZ2VoLVdlUnI4QlFERG1DQ0tqdGxZWUxwdjNzUWtPMWttRHRFZFM1Um40UEhwSjJnZGxRMzAxVG8yLTFKdWkwN1pDV2lDRmNGSWVqUkhNcFptOWF4aGhwRDk0ZEJjQnhkeUgzM1k2eTYzN3AxYmd4Y21kZ0g1am92TVh5eE5Nb0NJMHRJaFBjVDBBanV2VQ?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Pennsylvania reported two more measles-associated deaths, bringing the state's death toll to 11 and total cases near 2,000."
    }
   ]
  },
@@ -6896,7 +6974,7 @@
  "spacex-vandenberg-space-force-launch": {
   "added": "2026-12-17T11:48:58+00:00",
   "first": "2026-12-16T08:17:03+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5",
   "next": "next space force launch",
   "next_date": "2027-01-15",
@@ -7224,7 +7302,7 @@
  "us-measles-outbreak-death": {
   "added": "2026-12-15T00:03:23+00:00",
   "first": "2026-12-13T21:46:00+00:00",
-  "last_check": "2026-12-17T21:29:34+00:00",
+  "last_check": "2026-12-18T17:01:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0h1cEtxRzRYZExXMnBPOW1lTzBKR1BGU1lHQkxieS1jaEpMR0lwYkNiLXFXbDdTcmpKWWZXaTJKU0gxVGNmWHg5TnN5b29SSDVJYnNITmZ2UHYzQnl4RFN0eC1xMzFLcC1XLU5VNUxNRTF1V2NvZDJCOVc3dmhKMXAzdEdnaEFmTnB5SWNwY2RvZ0JoQnYwVFN3Q2hJZkFLM1FYVS15TDV1cnNWa1NV?oc=5",
   "next": "State health department update",
   "next_date": "2026-12-21",
