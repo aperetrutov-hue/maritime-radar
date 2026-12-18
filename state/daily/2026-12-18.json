@@ -1,5 +1,5 @@
 {
- "ai_calls": 415,
+ "ai_calls": 417,
  "alerts": [],
  "blocked": [
   {
@@ -2138,6 +2138,27 @@
    "story": "dci-officer-arrested-kenya",
    "title": "DCI officer arrested as police recover Ksh.7.09M, recruitment documents",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "palm-springs-art-theater-comedy",
+   "title": "7 Places to See Art, Theater, and Comedy in Palm Springs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ireland-celebrates-season-advisors",
+   "title": "Ireland Celebrates the Season with Advisors: “Greatest Ambassadors”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "saints-vs-bucs-prediction",
+   "title": "Saints vs. Bucs Prediction: Righting the Ship or Sinking in the NFC South",
+   "us": true
   }
  ],
  "morning_sent": true,
