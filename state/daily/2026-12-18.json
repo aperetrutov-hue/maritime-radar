@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -333,6 +333,27 @@
    "story": "coastal-bend-weekend-holiday-events",
    "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "azamara-pursuit-overboard-new-zealand",
+   "title": "Search Underway After Azamara Pursuit Passenger Reported Overboard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "helicopter-hits-tree",
+   "title": "Caught on camera: Helicopter hits tree",
+   "us": true
   }
  ],
  "morning_sent": false,
@@ -340,7 +361,9 @@
   "florida-learjet-crash-ntsb-details",
   "florida-learjet-crash-weather-warning",
   "lake-superior-shipwreck-1880-found",
-  "asansol-coal-mine-explosion-death-toll-36"
+  "asansol-coal-mine-explosion-death-toll-36",
+  "florida-learjet-crash-weather-warnings",
+  "nigeria-nationwide-blackout-grid-collapse"
  ],
  "yt_searches": 0
 }

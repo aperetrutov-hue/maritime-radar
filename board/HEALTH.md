@@ -1,11 +1,14 @@
-# News board — Fri 18 Dec 02:54 Vilnius
+# News board — Fri 18 Dec 03:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **72** 🇺🇸 📹 **Pennsylvania measles outbreak deaths** — Pennsylvania reports 2 new measles-associated deaths, raising the state toll to 11 and national total to 20.
   - Angle: Pennsylvania Measles Outbreak Death Toll Rises to 11 · Show: hospital and charts · Next: CDC update on national measles numbers
-  - 64 outlets · first report 34 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
+  - 64 outlets · first report 35 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
+- **66** 🇺🇸 📹 **Measles outbreak US deaths** — Pennsylvania and Indiana reported additional measles-associated deaths, bringing the nationwide outbreak toll higher.
+  - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths · Show: health officials press conference · Next: CDC weekly measles update
+  - 15 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)
 - **61** 🇺🇸 **Pennsylvania and Indiana measles outbreak deaths** — Pennsylvania and Indiana report new measles deaths, bringing the national total to 20 amid a worsening outbreak.
   - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths, Bringing U.S. Total to 20 · Show: hospital exterior photos · Next: CDC weekly health update
   - 16 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)
@@ -24,3 +27,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **Philadelphia measles exposure at CHOP** — The Philadelphia Department of Health issued warnings regarding a potential measles exposure at the Children's Hospital of Philadelphia.
   - Angle: Health Officials Warn of Possible Measles Exposure at Children's Hospital of Philadelphia · Show: hospital sign photos · Next: Health department exposure monitoring update
   - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3psSzFFUWUxdDJDRnBUZzZLN3JtMWIzdUw3VmtlQURDbnVIbEpQUjR3bThQWjNrbFdyVkVWNUxuei1NNk5RR1p6WVRjN3FKSHlTQXRDN3Q5UnBYbDBnWndDMEZuLWxGUHpRek1YS0JRSXZhTF83U1RZYXlBemdFMEViS2RmTlBxVnpMNjRDbDh5TmhWMlJHcm82ZnlFclJNMTRradIBqgFBVV95cUxNOWNGWXpWRDVEdWYzWFdsTFZEd0VzTEltV0xiMUVCYlA2bi16dkNYTWRxcHl2cEVzNDM3a250X2NTb3BySHowZFBvbTJSN244UjBmQ0dKM0RfSUxKa0NGcmtpMjVXQUV2VXBRNXllVnRUcmQ3TVdyV1RnTHFaRWc5Qk50WVZBNEpabEZIT1RqcWgyX29xRlpxUk1NNFFUSlNtWENLMExBT3pGQQ?oc=5)
+- **49** 🇺🇸 **Wisconsin measles cases undercounted** — Wisconsin health officials reported that measles cases in the state have not peaked and are likely being undercounted.
+  - Angle: Wisconsin Health Officials Warn Measles Cases Likely Undercounted · Show: health department graphics
+  - 3 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2plaEJkU1dpcDRnVWxRTUhjZzZfS2l3TnloMkZESXhCWFdqNUtpVi1FeGlrWFZMWEd5T0tVOG1aWVd6RXl2SlJCeWVPZDFSSG9PSE5RWkh2bHpxbG1Na0Y5ODFmMkFONERub0lYY09nZE1GZ2o3RFEwYlRKN0dkS044T3hwYmUwaS0tWHZUM1FJa3o5LVJQNVlqQWJyTlhV0gG0AUFVX3lxTE02MklETkY5MkRFOVJNWi1qamVVNE4ybmdVbFF2Z1NMdW1VNnNtOHJkX3VWcFpuSEJ3UmpJNHh2aF9qYjlEM0FMSklwR3hfUVN6ZE5SMzJUaWdaTGprYUlsUG95bVNBMTBuSzFrcExpVHZZeERWSS1UT2VpOU8xQ19vbWtuSGpuOXN5eUZnZGdRVFRxSDZhRXlYZXRIN3d0MnhEc3FNZmJZSmZoXy0tbHMtZXVxcw?oc=5)

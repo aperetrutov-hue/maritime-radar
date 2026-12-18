@@ -2350,27 +2350,28 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T01:04:04+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-18T01:23:45+00:00",
+  "brk_score": 75,
   "checked_old": null,
   "first_seen": "2026-12-17T19:02:46+00:00",
   "headlines": [
    "Person Overboard From Azamara Ship Prompts New Zealand Search",
    "Woman who went overboard from cruise ship remains missing, rāhui in place",
-   "Person who went overboard from cruise ship near Mahia remains missing, rāhui in place"
+   "Person who went overboard from cruise ship near Mahia remains missing, rāhui in place",
+   "Search Underway After Azamara Pursuit Passenger Reported Overboard"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
+  "last_seen": "2026-12-18T01:23:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhCNlAzMTZ2N0o4aWtxZlRTRHg2cS1zWXloSnNtTm5wTHd3MHAtWVpScFRXSUlBR3UwVVJwYjIzY2pfaGlYVkF6b3FuY2htWVJvbUgyXzE3cVBtbnNPc3JqalhFYUVmXzBCYkZRV0U3VG01T3hWa2dQeUF6QThWMVprVVllSmkxLW5rRlUxTndRdWdINGxTMldxUGljZUlEMVVDdXB4bDB2UGdncGZUYnE1ZFBoMm8yWDV1TUlYUzhrM0V0Ukg4Zm9zbk1DSklJVEpJV1VERlYzNUxWdGVSUFQxZGg5OWg2ZmR6UTlHU29HNGc?oc=5",
    "published": "2026-12-17T23:26:15+00:00",
    "title": "Woman who went overboard from cruise ship remains missing, rāhui in place"
   },
-  "link": "https://www.cruisehive.com/person-overboard-from-azamara-ship-prompts-new-zealand-search/228397",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tc3ljZ2FSdkNLMWVwNEZjS1ZJZ0Iyakc5R0VCZTJlb0JKMlFlRTBNN0dVcVhBY3JpOHpwdmQ2Mm5WTms4dGdQUEJVVzR6ZGJ2ZkhVUHZVVWNLajl5b0RGRHF4LUc1VEF1MndYWExwVklqWlZWUnVrbWdIeXVmREE?oc=5",
   "names": [
    "Azamara Pursuit"
   ],
-  "one_line": "A search is underway off the coast of New Zealand after a person went overboard from the cruise ship Azamara Pursuit.",
+  "one_line": "A search is underway after an Azamara Pursuit passenger was reported overboard in New Zealand.",
   "recent": [
    {
     "published": "2026-12-17T18:46:48+00:00",
@@ -2386,14 +2387,20 @@
     "published": "2026-12-17T22:01:56+00:00",
     "source": "NZ Herald",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T18:06:59+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
    "Cruise Hive",
-   "NZ Herald"
+   "NZ Herald",
+   "Cruise Addicts"
   ],
-  "title": "Person Overboard From Azamara Ship Prompts New Zealand Search",
+  "title": "Search Underway After Azamara Pursuit Passenger Reported Overboard",
   "topic": "Cruise passenger overboard New Zealand",
   "us": true
  },
@@ -13563,7 +13570,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 170,
+    "hours": 171,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.9,
@@ -17209,6 +17216,33 @@
   "title": "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards",
   "topic": "HD Hyundai safety deficiencies",
   "us": false
+ },
+ "helicopter-hits-tree": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T01:23:45+00:00",
+  "headlines": [
+   "Caught on camera: Helicopter hits tree"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:23:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakdMcTRGZmpVN2JzUHp4bi1nclZhX3p5TTdIUkZkQklsX3A5b2pKbWVaZHVzWWNYdkMxUHprdDlCM0lBQmNXM1dsVU14eUVQSThpMEdZNHRHa09YZng5S0ZTLVpMVlpTNEZERlVmZEJkZnZHa0lsclp4WWY3VENrTFR3RTBkRjVZVmo5RTRQWl9hOGgwTHBGMERfSi1iWjNm?oc=5",
+   "published": "2026-12-17T10:59:16+00:00",
+   "title": "Caught on camera: Helicopter hits tree"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakdMcTRGZmpVN2JzUHp4bi1nclZhX3p5TTdIUkZkQklsX3A5b2pKbWVaZHVzWWNYdkMxUHprdDlCM0lBQmNXM1dsVU14eUVQSThpMEdZNHRHa09YZng5S0ZTLVpMVlpTNEZERlVmZEJkZnZHa0lsclp4WWY3VENrTFR3RTBkRjVZVmo5RTRQWl9hOGgwTHBGMERfSi1iWjNm?oc=5",
+  "names": [],
+  "one_line": "Footage captures a helicopter striking a tree.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Caught on camera: Helicopter hits tree",
+  "topic": "Helicopter hits tree",
+  "us": true
  },
  "henri-lloyd-apparel-care": {
   "alerted": null,
@@ -30048,12 +30082,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 132,
+    "hours": 133,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.6,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30205
+    "views": 30212
    }
   ]
  },
@@ -31921,12 +31955,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 48,
+    "hours": 49,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.5,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 96963
+    "views": 98015
    }
   ]
  },
@@ -35444,15 +35478,15 @@
   "eff": 65,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Lilac tanker sinks, 4 crew missing",
    "Seven missing after Saudi-linked tanker sinks off Djibouti",
    "2 Indians missing as Chinese-flagged carrier sinks off Djibouti",
    "2 Indians missing as oil tanker sinks off Djibouti",
    "Djibouti and French forces search for seven missing after tanker MT Lilac sinks",
-   "Seven missing after fire breaks out on tanker off Djibouti's coast"
+   "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "Djibouti says 19 rescued, 7 missing after oil tanker catches fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T14:09:28+00:00",
+  "last_seen": "2026-12-18T01:23:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81aDJ6Zy11UnF6c2h6YWlNLTdFY1BQa0RUVHRkb0J1dWk5dldZZ3BZY3dUM2N4aDhTd29CcV9iaUhac2NEaF90blQ3WlBjblpwR1BpN2JHU3REREliaVYyUWdsYUpJMHduSXdZdU8xSl8?oc=5",
    "published": "2026-12-17T13:46:21+00:00",
@@ -35465,38 +35499,8 @@
   "one_line": "A Saudi-linked tanker sank off Djibouti, leaving seven missing and 19 rescued.",
   "recent": [
    {
-    "published": "2026-12-17T04:34:07+00:00",
-    "source": "Times Now",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T08:10:00+00:00",
-    "source": "Oil & Gas Middle East",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T09:13:49+00:00",
-    "source": "Garowe Online",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T10:55:28+00:00",
-    "source": "Rediff.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T10:55:28+00:00",
-    "source": "Rediff.com",
-    "trade": false
-   },
-   {
     "published": "2026-12-17T13:46:21+00:00",
     "source": "3News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T11:22:57+00:00",
-    "source": "BBC",
     "trade": false
    }
   ],
@@ -35510,7 +35514,8 @@
    "Garowe Online",
    "Rediff.com",
    "3News",
-   "BBC"
+   "BBC",
+   "TimesLIVE"
   ],
   "title": "Djibouti says seven missing after Saudi-linked tanker sinks, 19 rescued",
   "topic": "Tanker sinks off Djibouti",
@@ -42614,12 +42619,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 169,
+    "hours": 170,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.6,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 104945
+    "views": 105143
    }
   ]
  },
@@ -45176,21 +45181,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 178,
+    "hours": 179,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 88488
+    "views": 88529
    },
    {
     "channel": "Unreal Zone",
-    "hours": 34,
+    "hours": 35,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 63228
+    "views": 63401
    },
    {
     "channel": "Unreal Zone",
@@ -45225,12 +45230,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 106,
+    "hours": 107,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 149821
+    "views": 150137
    },
    {
     "channel": "Unreal Zone",
@@ -45268,12 +45273,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 107,
+    "hours": 108,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.0,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 297375
+    "views": 298284
    }
   ]
  },
@@ -45299,12 +45304,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 182,
+    "hours": 183,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 23.3,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 86169
+    "views": 86248
    }
   ]
  },
