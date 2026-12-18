@@ -1,20 +1,20 @@
-# News board — Fri 18 Dec 11:11 Vilnius
+# News board — Fri 18 Dec 11:41 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **84** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck bullet shield** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 36 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 37 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
 - **78** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck shields bullets** — Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 36 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 37 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
 - **72** 🇺🇸 🎥 **Olivia Kim Quinn dashcam video release** — Full dashcam footage sparks national debate after capturing Olivia Kim Quinn threatening a fatal attack before a police-involved shooting.
   - Angle: Chilling Dashcam Video Captures Olivia Kim Quinn Threatening 'I'm Going to Kill You' · Show: chilling dashcam video · Next: Civil rights legal proceedings
-  - 8 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5)
-- **68** 🇺🇸 🎥 **Cicero firework explosion video** — Security camera footage captured a dramatic firework explosion in Cicero.
-  - Angle: VIDEO: Cicero Firework Explosion Caught on Camera · Show: CCTV explosion footage · Next: Medical update
-  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5)
+  - 8 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5)
+- **68** 🇺🇸 🎥 **Cicero fireworks explosion video** — Dramatic video captured a firework explosion and a helicopter hitting a tree.
+  - Angle: Caught on camera: Cicero firework explosion and helicopter incident · Show: fireworks explosion video · Next: Medical update
+  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5)
 - **66** 🇺🇸 🎥 **Car crashes into Fairfax building** — Surveillance footage captured the moment a car crashed into a Fairfax building with no injuries reported.
   - Angle: CAUGHT ON CAMERA: Car Crashes Directly Into Fairfax Building With No Injuries · Show: CCTV of car crash
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
