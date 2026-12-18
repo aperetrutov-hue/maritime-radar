@@ -1,5 +1,5 @@
 {
- "ai_calls": 548,
+ "ai_calls": 556,
  "alerts": [],
  "blocked": [
   {
@@ -471,6 +471,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukraine strikes Kerch Bridge again, disrupting rail traffic to Crimea"
   }
  ],
  "items": [
@@ -2510,6 +2515,160 @@
    "story": "celebrity-solstice-bangkok-delay",
    "title": "Celebrity Solstice Faces Last-Minute Holiday Itinerary Changes",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Moment 520-foot tanker struck a river cruise ship in New Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "stephen-schneider-vessel-homicide-indictment",
+   "title": "LACEY TOWNSHIP MAN INDICTED ON\nTWO COUNTS OF DEATH BY VESSEL AND\nTWO COUNTS OF STRICT LIABILITY VESSEL HOMICIDE\n\nOcean County Prosecutor Bradley D. Billhimer announced that on December 17, 2026, Stephen Schneider, 64, of Lacey Township, was indicted by a Grand Jury sitting in Ocean County on the charges of two counts of Death by Vessel and two counts of Strict Liability Vessel Homicide in connection with a vessel crash that occurred on the Intracoastal Waterway in Berkeley Township on July 19, 2026.\n\nOn July 19, 2026, at approximately 9:10 p.m., State Troopers from the New Jersey State Police Marine Bureau responded to the area of Intracoastal Waterway Channel Marker number 39 in Berkeley Township for a report of two unresponsive juveniles.  Responding Troopers learned that two children, a nine-year-old girl and a seven-year-old boy, had been ejected from a vessel and subsequently rescued from the water.  Both children were transported to Community Medical Center in Toms River, where t",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ala-wai-harbor-fuel-cleanup",
+   "title": "Owners of sunken boat could be charged as fuel cleanup continues at Ala Wai harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "portree-kyle-lifeboats-rescue-capsized-vessel",
+   "title": "News - Portree and Kyle lifeboats rescue capsized vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Two Indians missing after oil vessel sinks off Djibouti",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ala-wai-harbor-fuel-cleanup",
+   "title": "12/17/26 – STATE WORKING TO ADDRESS FUEL LEAK AND BOAT REMOVAL AT OʻAHU’S ALA WAI SMALL BOAT HARBOR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "‘Toy Boy’ Found After Sinking 145 Years Ago Near Marquette",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Daily_Brief: #Ethiopians among 49 migrants on boat that sank off #Lampedusa, leaving 14 dead, including six children\n\nAddis Abeba – Fourteen migrants, including six children, have died after a boat carrying 49 people, among them Ethiopian nationals, from #Libya struck rocks and sank off the #Italian island of Lampedusa, while three others remain missing, the Italian coast guard said on Friday.\n\nhttps://addisstandard.com/brief/n-62214/",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 14 killed after migrant boat smashes into rocks & sinks off coast of Italy as rescuers scour sea for survivors",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "causeway-bay-boat-sinks",
+   "title": "Person safely ashore after boat sinks in Causeway Bay Typhoon Shelter",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "highlands-coast-boat-capsizes-rescue",
+   "title": "Two people rescued after boat capsizes off Highlands coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Researchers Identify 1880 Schooner Wreck in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "14 migrants killed in boat sinking off Italy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "When Will the NTSB Final Report Come Out? Fort Myers Cessna Case",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "'Attack On Titan' Is Getting A Movie From A Controversial Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "obituary-susans-lynn-williams",
+   "title": "Susan Lynn WILLIAMS",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "philadelphia-firefighter-wrong-home-shooting",
+   "title": "‘Didn’t have to end this way’ - Philadelphia firefighter fatally shot after mistakenly going to wrong home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 15 migrants, including seven children, die as dinghy hits rocks off Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "Romania Searches for Missing Cargo Ship Captain",
+   "us": false
   }
  ],
  "morning_sent": true,
