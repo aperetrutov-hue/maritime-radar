@@ -1,5 +1,5 @@
 {
- "ai_calls": 612,
+ "ai_calls": 617,
  "alerts": [],
  "blocked": [
   {
@@ -546,6 +546,11 @@
    "conf": 85,
    "reason": "EU naval forces boarding a sanctioned shadow fleet tanker in the Gulf of Aden",
    "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Targeted in the Houthi Ports of Salif and Ras Isa"
   }
  ],
  "items": [
