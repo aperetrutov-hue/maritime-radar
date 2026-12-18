@@ -1,5 +1,5 @@
 {
- "ai_calls": 332,
+ "ai_calls": 334,
  "alerts": [],
  "blocked": [
   {
@@ -1485,6 +1485,48 @@
    "score": 15,
    "story": "maritimo-m70-yacht-launch",
    "title": "Australia’s Maritimo introduces new M70",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nassau-suffolk-pedestrian-crash",
+   "title": "Man killed in Ronkonkoma crash after driver strikes him, then hits tree",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "n3-tanker-fire-cedara",
+   "title": "Military Tanker Fire Shuts Down N3 Near Cedara",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "sirena-42-yacht-launch",
+   "title": "Video: Onboard the first Sirena 42 yacht with a secret owner’s terrace",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "connecticut-first-snowflakes",
+   "title": "First snowflakes of the season come down in Connecticut",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "foxconn-nvidia-chip-theft-probe",
+   "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "explomar-neptun-bat-distribution",
+   "title": "ExploMar strengthens Nordic presence",
    "us": false
   }
  ],
