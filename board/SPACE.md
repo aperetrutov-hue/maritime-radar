@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 06:09 Vilnius
+# News board — Fri 18 Dec 06:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,10 +23,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
 - **64** 🇺🇸 🎥 **SpaceX Falcon 9 USSF-491 classified launch Vandenberg** — SpaceX launched a Falcon 9 rocket carrying classified payloads for the U.S. Space Force from Vandenberg Space Force Base.
   - Angle: SpaceX Falcon 9 Launches Classified USSF-491 Mission for U.S. Space Force · Show: Falcon 9 rocket launch · Next: Next SpaceX launch window
-  - 10 outlets · first report 43 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
+  - 10 outlets · first report 44 h ago · YT best: Spaceflight Now 22K in 11.9h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5)
 - **64** 🇺🇸 🎥 **SpaceX classified launch Vandenberg** — SpaceX successfully launched a Falcon 9 rocket carrying classified data satellites for the U.S. Space Force from Vandenberg.
   - Angle: SpaceX Falcon 9 Launches Classified Satellites for U.S. Space Force · Show: night rocket launch video · Next: next space force launch
-  - 9 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
+  - 9 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5)
 - **62** 🇺🇸 📹 **NASA OSIRIS-APEX Earth photos** — NASA's repurposed OSIRIS-APEX spacecraft photographed Earth's ocean glint from millions of miles away to aid the search for habitable alien worlds.
   - Angle: NASA Spacecraft Captures Earth's Ocean Glint From Millions of Miles Away · Show: spacecraft Earth photos · Next: Further data publication
   - 10 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)
 - **60** 🇺🇸 📹 **Geminid meteor shower 2026** — Stargazers across the globe capture stunning views of the December meteor showers lighting up the night sky.
   - Angle: Geminid Meteor Shower 2026: Why the Sky Lit Up in December · Show: meteor shower footage · Next: Ursid meteor shower peak
-  - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
+  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
 - **60** 🇺🇸 🎥 **December 2026 meteor showers Geminids Ursids** — Stargazers caught stunning views of the December meteor showers including the Geminids and upcoming Ursids.
   - Angle: Geminids and Ursids Meteor Showers: How to Watch the Final Shooting Star Displays of 2026 · Show: meteor shower timelapse
   - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
