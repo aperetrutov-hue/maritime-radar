@@ -1,5 +1,5 @@
 {
- "ai_calls": 417,
+ "ai_calls": 427,
  "alerts": [],
  "blocked": [
   {
@@ -2158,6 +2158,34 @@
    "score": 10,
    "story": "saints-vs-bucs-prediction",
    "title": "Saints vs. Bucs Prediction: Righting the Ship or Sinking in the NFC South",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "michigan-avenue-fatal-crash",
+   "title": "2 Dead, Multiple Injured After Crash on Michigan Avenue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia resumes search for 53 shipwreck victims missing since Sept",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "edison-building-smoke-incident",
+   "title": "Smoke coming from window at Edison building, Edison NJ",
    "us": true
   }
  ],
