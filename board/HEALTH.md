@@ -1,11 +1,11 @@
-# News board — Fri 18 Dec 03:52 Vilnius
+# News board — Fri 18 Dec 04:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **72** 🇺🇸 📹 **Pennsylvania measles outbreak deaths** — Pennsylvania reports 2 new measles-associated deaths, raising the state toll to 11 and national total to 20.
   - Angle: Pennsylvania Measles Outbreak Death Toll Rises to 11 · Show: hospital and charts · Next: CDC update on national measles numbers
-  - 64 outlets · first report 35 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
+  - 64 outlets · first report 36 h ago · YT best: FRONTLINE PBS | Official 181K in 36.2h · [news](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5)
 - **66** 🇺🇸 📹 **Measles outbreak US deaths** — Pennsylvania and Indiana reported additional measles-associated deaths, bringing the nationwide outbreak toll higher.
   - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths · Show: health officials press conference · Next: CDC weekly measles update
   - 15 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)

@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 03:52 Vilnius
+# News board — Fri 18 Dec 04:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,10 +17,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5)
 - **66** 🇺🇸 🎥 **Car crashes into Fairfax building** — Surveillance footage captured the moment a car crashed into a Fairfax building with no injuries reported.
   - Angle: CAUGHT ON CAMERA: Car Crashes Directly Into Fairfax Building With No Injuries · Show: CCTV of car crash
-  - 3 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
+  - 3 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
 - **47** **Influencer dog mauling** — An influencer says she is unrecognizable and suffered a broken nose after being savagely mauled by her family's dog.
   - Angle: Italian Influencer Unrecognizable After Being Mauled by Family Dog · Show: photos of influencer · Next: Recovery updates
   - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnh2Q1JXeUVmQUozblpxMV9PdENlX2owS2x5b0NKQzlKT255WFZLLVhTdWhqZGJRdWRpQXhrbGl6dWZkX21BZUcyLTlDUW1PMTlkZGp0YS1qVjd0VExLRWViWGFxNTF4YXJxVVIweE12Vnk0Nm1DMGZ0Rnpubm9LN3RZZVNKZGpiY0ZLS3FfdTByYWpCaVNNWFhsZ3BPMmE5RlowaEdxN1ByTFNU?oc=5)
 - **40** **Amaljith railway death** — Indian actor and influencer Amaljith was found dead on railway tracks at the age of 32.
   - Angle: Actor and Influencer Amaljith Found Dead on Railway Tracks at 32 · Show: photos of actor · Next: Police autopsy report
-  - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
+  - 4 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)

@@ -1,11 +1,11 @@
-# News board — Fri 18 Dec 03:52 Vilnius
+# News board — Fri 18 Dec 04:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **51** 🇺🇸 **Chambersburg woman charged in fatal train collision** — A Chambersburg woman was charged following a fatal train collision in Antrim Township.
   - Angle: Chambersburg Woman Charged Following Fatal Train Collision in Antrim Township · Show: crash scene photos · Next: court appearance
-  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUhSX0ZFbHBGMzh3TTRkQ2lJS3ltd3dsbHVTTDYyQUR5MTRySC02SW1FT1dpOVh2NTVkbHE4bHc0RXBhUWdnV2huaDBSSjh0MDJOLVFiUlZKSWZZTGlnQWxnbzgwdW1VaTY5Z1VrU19GelNndHhzN3VkZ1U2WEZGbmp6Qzl5RWRDX2JaRGo3MlQ0R0oxcUZwSGNNMThhVXJhT1E?oc=5)
+  - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUhSX0ZFbHBGMzh3TTRkQ2lJS3ltd3dsbHVTTDYyQUR5MTRySC02SW1FT1dpOVh2NTVkbHE4bHc0RXBhUWdnV2huaDBSSjh0MDJOLVFiUlZKSWZZTGlnQWxnbzgwdW1VaTY5Z1VrU19GelNndHhzN3VkZ1U2WEZGbmp6Qzl5RWRDX2JaRGo3MlQ0R0oxcUZwSGNNMThhVXJhT1E?oc=5)
 - **45** 📹 **North Wales railway sinkhole** — A sudden sinkhole forced the urgent closure of a North Wales railway line between Llandudno and Holyhead, halting train services.
   - Angle: Sinkhole Shuts North Wales Railway Line for Urgent Repairs · Show: sinkhole track aerials · Next: rail line reopening
   - 6 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)
