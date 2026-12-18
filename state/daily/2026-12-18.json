@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "IRGC Navy Reports Explosion of Fourth Tanker in Strait of Hormuz -"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker attacked and sunk in the Gulf of Aden with missing crew, consistent with Houthi attacks in the region.",
+   "title": "Attack sinks tanker in Gulf of Aden, 2 Indians missing"
   }
  ],
  "items": [
@@ -403,6 +408,13 @@
    "story": "german-sea-rescue-prototype",
    "title": "German sea rescue service acquires response boat prototype",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "american-cruise-lines-kimmswick-stop",
+   "title": "American Cruise Lines to make Kimmswick a regular stop on Mississippi River cruises",
+   "us": true
   }
  ],
  "morning_sent": false,
