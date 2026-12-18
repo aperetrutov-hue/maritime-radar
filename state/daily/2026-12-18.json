@@ -1,5 +1,5 @@
 {
- "ai_calls": 291,
+ "ai_calls": 292,
  "alerts": [],
  "blocked": [
   {
@@ -1270,6 +1270,41 @@
    "score": 35,
    "story": "korean-embassy-pcg-rescue-awards",
    "title": "Korean Embassy presents Certificates of Appreciation to 15 PCG, other personnel for role in rescuing Korean nationals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-10-whitewater-big-rig-crash",
+   "title": "SIG Alert issued on I-10 in Whitewater after crash involving big rig, one person injured",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mv-barima-murder-case-ruling",
+   "title": "MV Barima murder case ruling set for January 25",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "ss-united-states-reef",
+   "title": "990-foot ocean liner sunk off Florida becomes world's largest artificial reef — and a living lab",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "liverpool-titanic-exhibition",
+   "title": "New major Titanic exhibition to open opposite Liverpool’s Three Graces with Kate Winslet dress",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
    "us": false
   }
  ],
