@@ -1,5 +1,5 @@
 {
- "ai_calls": 356,
+ "ai_calls": 357,
  "alerts": [],
  "blocked": [
   {
@@ -1728,6 +1728,34 @@
    "story": "sefu-yacht-construction-portugal",
    "title": "Sefu Construction Progressing in Portugal",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "world-best-cruise-ships-2027",
+   "title": "Gold standard: These are the world’s 13 best cruise ships for 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-81-suv-bridge-pier-crash",
+   "title": "Driver killed after SUV crashes into bridge pier, catches fire on I-81 in Susquehanna Co.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "guyana-prison-boat-collision",
+   "title": "Two injured in collision between prison boat, civilian boat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "veterans-expressway-car-fire",
+   "title": "Car fire on Veterans Expressway in Pasco County leads to miles of backups",
+   "us": true
   }
  ],
  "morning_sent": true,

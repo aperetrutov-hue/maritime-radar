@@ -16313,6 +16313,41 @@
   "topic": "Gulfport lane closure ends",
   "us": true
  },
+ "guyana-prison-boat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T11:57:45+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-18T11:57:45+00:00",
+  "headlines": [
+   "Two injured in collision between prison boat, civilian boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:57:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOW8tQUYyWG5RLWQ1a0Z5SEc2ekJxTE1ReE1MUEl2eVBoT2tnd0dhaFNwcENiN3dwS0UyWGlwbGt1NElic280eTRTYWJsbUJEVlFhaUNNSFFSWDFpUVFuZzZURlEzSkNHbGRWX2VzNTJVemFjM1QydGxKTGcwcWVwQXk5QVo1THRhMlV1LWlabklhSkoxTDNqekpXNHI?oc=5",
+   "published": "2026-12-18T11:51:32+00:00",
+   "title": "Two injured in collision between prison boat, civilian boat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOW8tQUYyWG5RLWQ1a0Z5SEc2ekJxTE1ReE1MUEl2eVBoT2tnd0dhaFNwcENiN3dwS0UyWGlwbGt1NElic280eTRTYWJsbUJEVlFhaUNNSFFSWDFpUVFuZzZURlEzSkNHbGRWX2VzNTJVemFjM1QydGxKTGcwcWVwQXk5QVo1THRhMlV1LWlabklhSkoxTDNqekpXNHI?oc=5",
+  "names": [],
+  "one_line": "Two people were injured in a collision between a prison boat and a civilian boat in Guyana.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:51:32+00:00",
+    "source": "Demerara Waves Online News- Guyana",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Demerara Waves Online News- Guyana"
+  ],
+  "title": "Two injured in collision between prison boat, civilian boat",
+  "topic": "Prison boat civilian boat collision",
+  "us": false
+ },
  "ha-long-bay-tourist-boat-capsizes": {
   "alerted": null,
   "big_sent": false,
@@ -18630,6 +18665,33 @@
   ],
   "title": "Police ID driver killed in fiery crash on I-75",
   "topic": "Fiery crash on I-75",
+  "us": true
+ },
+ "i-81-suv-bridge-pier-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T11:57:45+00:00",
+  "headlines": [
+   "Driver killed after SUV crashes into bridge pier, catches fire on I-81 in Susquehanna Co."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:57:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVNROGdiVTNVRnltNHRHWlBnZ25iRlZXWkx6cE5FR0pwV0JtYV9wQ19xQUFHcjc4UFRCQThzcWdwYkhEbWk4YlJOWHhfbV9uMUp2SFpEZnY0c2Q2R3RpV1dVTGN2UEphRk9rRFFmZjhTbVUwd1gwTXp1S3RwbFpNWnRfTXloZGJKUllRTU1GSU1PU1lnSzNWeE5lY29GSGdtcjZINFNnX1NURS10Q2M1RzRFU3hIQzJ4NGotbGJjSE5fcTVDM3Z1eE1xcks?oc=5",
+   "published": "2026-12-17T14:55:27+00:00",
+   "title": "Driver killed after SUV crashes into bridge pier, catches fire on I-81 in Susquehanna Co."
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVNROGdiVTNVRnltNHRHWlBnZ25iRlZXWkx6cE5FR0pwV0JtYV9wQ19xQUFHcjc4UFRCQThzcWdwYkhEbWk4YlJOWHhfbV9uMUp2SFpEZnY0c2Q2R3RpV1dVTGN2UEphRk9rRFFmZjhTbVUwd1gwTXp1S3RwbFpNWnRfTXloZGJKUllRTU1GSU1PU1lnSzNWeE5lY29GSGdtcjZINFNnX1NURS10Q2M1RzRFU3hIQzJ4NGotbGJjSE5fcTVDM3Z1eE1xcks?oc=5",
+  "names": [],
+  "one_line": "A driver was killed after an SUV crashed into a bridge pier and caught fire on I-81 in Pennsylvania.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver killed after SUV crashes into bridge pier, catches fire on I-81 in Susquehanna Co.",
+  "topic": "SUV bridge pier crash",
   "us": true
  },
  "i-95-route-10-overpass-damage": {
@@ -43425,6 +43487,33 @@
   "topic": "Vestas turbine blade failure",
   "us": false
  },
+ "veterans-expressway-car-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T11:57:45+00:00",
+  "headlines": [
+   "Car fire on Veterans Expressway in Pasco County leads to miles of backups"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:57:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1ctUkptZ3F6T1UxWUdpbk1sQUZDbjMtZm5vMEJMWERCXzdCdU01M0lPMGdLeUdqS0doUUdKZ1JSeXpRNGk0a05YX2pyUjhwbGlTdjh0VlN0WU9YWjhibEZET2JLZlVkXzFhNDZiUmhXX3Nrekk3QzJLNUVTYUtsLWxwYUZ0SzJveTFFRVN3Z1Jhc3hMTWJxYk40NTk0ZVlGNGpuR0hsZlExb2hUWDdTNC1ZU3laUC11SUljcjJHVU9ud3QtMDBZNkNTQlc5UQ?oc=5",
+   "published": "2026-12-17T12:09:48+00:00",
+   "title": "Car fire on Veterans Expressway in Pasco County leads to miles of backups"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1ctUkptZ3F6T1UxWUdpbk1sQUZDbjMtZm5vMEJMWERCXzdCdU01M0lPMGdLeUdqS0doUUdKZ1JSeXpRNGk0a05YX2pyUjhwbGlTdjh0VlN0WU9YWjhibEZET2JLZlVkXzFhNDZiUmhXX3Nrekk3QzJLNUVTYUtsLWxwYUZ0SzJveTFFRVN3Z1Jhc3hMTWJxYk40NTk0ZVlGNGpuR0hsZlExb2hUWDdTNC1ZU3laUC11SUljcjJHVU9ud3QtMDBZNkNTQlc5UQ?oc=5",
+  "names": [],
+  "one_line": "A car fire on the Veterans Expressway in Pasco County caused major traffic backups.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Car fire on Veterans Expressway in Pasco County leads to miles of backups",
+  "topic": "Veterans Expressway car fire",
+  "us": true
+ },
  "vietnam-submarine-dolphin-development": {
   "alerted": null,
   "big_sent": false,
@@ -45104,6 +45193,39 @@
   "title": "Workboat News Roundup | December 17 – Chinese rocket recovery ship, French electric mooring launch and more",
   "topic": "Workboat news roundup",
   "us": false
+ },
+ "world-best-cruise-ships-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:57:45+00:00",
+  "headlines": [
+   "Gold standard: These are the world’s 13 best cruise ships for 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:57:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZGFkemtIaHc1UlVtQnJlQkhBTElDMFNLcnh5bnNqMkdwclI1N0U2eERxVHlKbzJ3QmNBbzVjNmpKb0VNNVhqb09jRjEyd2JxbHFfWmc0VS1hd3lQZ1QzdXdQZ29jRnM4azlIcVMyMmxObmpMNE9F?oc=5",
+   "published": "2026-12-18T06:00:00+00:00",
+   "title": "Gold standard: These are the world’s 13 best cruise ships for 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZGFkemtIaHc1UlVtQnJlQkhBTElDMFNLcnh5bnNqMkdwclI1N0U2eERxVHlKbzJ3QmNBbzVjNmpKb0VNNVhqb09jRjEyd2JxbHFfWmc0VS1hd3lQZ1QzdXdQZ29jRnM4azlIcVMyMmxObmpMNE9F?oc=5",
+  "names": [],
+  "one_line": "An article lists the top 13 cruise ships in the world for 2027.",
+  "recent": [
+   {
+    "published": "2026-12-18T06:00:00+00:00",
+    "source": "Yahoo News Australia",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Yahoo News Australia"
+  ],
+  "title": "Gold standard: These are the world’s 13 best cruise ships for 2027",
+  "topic": "World best cruise ships 2027",
+  "us": true
  },
  "worlds-oldest-living-person-pennsylvania": {
   "alerted": null,
