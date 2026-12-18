@@ -1,5 +1,5 @@
 {
- "ai_calls": 526,
+ "ai_calls": 530,
  "alerts": [],
  "blocked": [
   {
@@ -461,6 +461,11 @@
    "conf": 100,
    "reason": "Attacks on merchant shipping by Iranian forces in an active conflict zone.",
    "title": "Gulf Shipping Attacks Reach Wartime High"
+  },
+  {
+   "conf": 65,
+   "reason": "Involves transnational drug trafficking via a vessel with Pakistani nationals, linked to maritime security operations.",
+   "title": "Indian Navy, Mauritius seize Rs 540 crore drug vessel; 4 Pakistanis onboard"
   }
  ],
  "items": [
@@ -2457,6 +2462,48 @@
    "score": 40,
    "story": "fincantieri-us-navy-landing-ships",
    "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "penang-ferry-ridership-2026",
+   "title": "Penang ferry ridership hits 3.01 million in 11 months as pedestrian numbers surge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "disney-magic-panama-canal-log",
+   "title": "Trip Log Day 2: 14-Night Panama Canal Cruise on Disney Magic – At Sea – November 7, 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "burton-bradstock-whale-stranding",
+   "title": "Whale dies after becoming stranded on beach at Burton Bradstock",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Sixteen Migrants, Eight Children, Die in Lampedusa Wreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "taic-barge-aground-safety-management",
+   "title": "TAIC Investigation: Barge grounding highlights gaps in operational risk management",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "celebrity-solstice-bangkok-delay",
+   "title": "Celebrity Solstice Faces Last-Minute Holiday Itinerary Changes",
    "us": true
   }
  ],

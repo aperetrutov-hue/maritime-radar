@@ -4731,6 +4731,39 @@
   "topic": "Tanker crashes into airport fence",
   "us": true
  },
+ "burton-bradstock-whale-stranding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:10:52+00:00",
+  "headlines": [
+   "Whale dies after becoming stranded on beach at Burton Bradstock"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:10:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nSGFGT0M5MV96aGRCbWh5TXBzbnVMQU1rUUxjVDdOa3VWVTIwN3VrN2U5bS03NXNXQmkxR1pzNmgwTWUzcGpUUDFrcWk4QUhsWjM4ZmtoTWd1ekpRanc?oc=5",
+   "published": "2026-12-18T16:44:18+00:00",
+   "title": "Whale dies after becoming stranded on beach at Burton Bradstock"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nSGFGT0M5MV96aGRCbWh5TXBzbnVMQU1rUUxjVDdOa3VWVTIwN3VrN2U5bS03NXNXQmkxR1pzNmgwTWUzcGpUUDFrcWk4QUhsWjM4ZmtoTWd1ekpRanc?oc=5",
+  "names": [],
+  "one_line": "A whale died after becoming stranded on the beach at Burton Bradstock.",
+  "recent": [
+   {
+    "published": "2026-12-18T16:44:18+00:00",
+    "source": "BBC",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "BBC"
+  ],
+  "title": "Whale dies after becoming stranded on beach at Burton Bradstock",
+  "topic": "Whale strands on Burton Bradstock beach",
+  "us": false
+ },
  "california-beach-person-search": {
   "alerted": null,
   "big_sent": false,
@@ -6362,6 +6395,43 @@
   ],
   "title": "Celebrity River Cruises reveals onboard experiences for its 2 new ships",
   "topic": "Celebrity River Cruises onboard experiences",
+  "us": true
+ },
+ "celebrity-solstice-bangkok-delay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T17:10:52+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-18T17:10:52+00:00",
+  "headlines": [
+   "Celebrity Solstice Faces Last-Minute Holiday Itinerary Changes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:10:52+00:00",
+  "latest": {
+   "link": "https://www.cruisehive.com/celebrity-solstice-faces-last-minute-holiday-itinerary-changes/228456",
+   "published": "2026-12-18T17:06:30+00:00",
+   "title": "Celebrity Solstice Faces Last-Minute Holiday Itinerary Changes"
+  },
+  "link": "https://www.cruisehive.com/celebrity-solstice-faces-last-minute-holiday-itinerary-changes/228456",
+  "names": [
+   "Celebrity Solstice"
+  ],
+  "one_line": "Celebrity Solstice faced a last-minute sailing delay from Singapore due to a berthing conflict in Bangkok.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:06:30+00:00",
+    "source": "Cruise Hive",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Celebrity Solstice Faces Last-Minute Holiday Itinerary Changes",
+  "topic": "Celebrity Solstice holiday itinerary changes",
   "us": true
  },
  "cement-smuggling-arrests": {
@@ -11352,6 +11422,41 @@
   ],
   "title": "Disney Cruise Line Tests Elite New Option for Fireworks Viewing",
   "topic": "Disney Cruise Line dessert party",
+  "us": true
+ },
+ "disney-magic-panama-canal-log": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:10:52+00:00",
+  "headlines": [
+   "Trip Log Day 2: 14-Night Panama Canal Cruise on Disney Magic – At Sea – November 7, 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:10:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0JLRG40bzJPRS1TRUFldFJENHViSHBDcndIRk82RXN3X2RLMDR0ZjliR19QVUFYVmtZWGI5Unl5OG1tMXpKd1dkdkwtMTJyQ0pTSjhQUW5LOG5WSWg2LXY1TzZtVVA0cTF1WmZfNXdxMTg0ZWp4cFZXOFF5OUtiamFRRmd6U1MyS2FkQWlDS3pzT3JRNzlUNkZHZzV2SnNra2tVTEJCdktaTEZWNnBLYWJ5a2VnbDBFa1g3OVVJcWhJUQ?oc=5",
+   "published": "2026-12-18T16:29:31+00:00",
+   "title": "Trip Log Day 2: 14-Night Panama Canal Cruise on Disney Magic – At Sea – November 7, 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0JLRG40bzJPRS1TRUFldFJENHViSHBDcndIRk82RXN3X2RLMDR0ZjliR19QVUFYVmtZWGI5Unl5OG1tMXpKd1dkdkwtMTJyQ0pTSjhQUW5LOG5WSWg2LXY1TzZtVVA0cTF1WmZfNXdxMTg0ZWp4cFZXOFF5OUtiamFRRmd6U1MyS2FkQWlDS3pzT3JRNzlUNkZHZzV2SnNra2tVTEJCdktaTEZWNnBLYWJ5a2VnbDBFa1g3OVVJcWhJUQ?oc=5",
+  "names": [
+   "Disney Magic"
+  ],
+  "one_line": "A travel log details Day 2 of a 14-night Panama Canal cruise aboard the Disney Magic.",
+  "recent": [
+   {
+    "published": "2026-12-18T16:29:31+00:00",
+    "source": "The Disney Cruise Line Blog",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Disney Cruise Line Blog"
+  ],
+  "title": "Trip Log Day 2: 14-Night Panama Canal Cruise on Disney Magic – At Sea – November 7, 2026",
+  "topic": "Disney Magic Panama Canal cruise log",
   "us": true
  },
  "dnv-noise-class-notations-rs-atlantico": {
@@ -22758,18 +22863,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T16:40:47+00:00",
+  "brk_at": "2026-12-18T17:10:52+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "Lampedusa shipwreck results in at least 14 dead, nearly half of them children"
+   "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
+   "Sixteen Migrants, Eight Children, Die in Lampedusa Wreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T16:40:47+00:00",
+  "last_seen": "2026-12-18T17:10:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREhwZm5wZFRZR19TWUVNRXVZUjJrZzNoeGV4UHZZNmc1ZHE5YXBBZ0s4WTdxd0FCSnJySDVReXY1YUNvSDQySUpCclRsdzJqaEFtTm9tX29BR0lmVWJZdV9nWnZyOFdNZjVWbkxweU5RRVFfYkVRTWZDemM0VTYxSGNSc0pMSVg5SnFTSUVKNjdYWXFBVS1LOU9JbFFqMmxIcGg4MjNBVTg0S0thQkVNS180MEtlNmliSHZn?oc=5",
-   "published": "2026-12-18T14:05:33+00:00",
-   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdJeXdlNXlRSzY3R01mR3JlQkdrdTlaN2R4VVZNOTBxSkxuZk13aXUxUl84LU9hbGQ5eEhrcDBsZVNLMS1IYkVhd285anRmRjRNZkpLWWZDckltR2tkb1YyZGpYeDFCc1h2aloyNXRpSDlPV1A3am5YcFZNR3ZiLTdaY3ZGYzVBb3o2VS1LczhnUQ?oc=5",
+   "published": "2026-12-18T16:26:00+00:00",
+   "title": "Sixteen Migrants, Eight Children, Die in Lampedusa Wreck"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREhwZm5wZFRZR19TWUVNRXVZUjJrZzNoeGV4UHZZNmc1ZHE5YXBBZ0s4WTdxd0FCSnJySDVReXY1YUNvSDQySUpCclRsdzJqaEFtTm9tX29BR0lmVWJZdV9nWnZyOFdNZjVWbkxweU5RRVFfYkVRTWZDemM0VTYxSGNSc0pMSVg5SnFTSUVKNjdYWXFBVS1LOU9JbFFqMmxIcGg4MjNBVTg0S0thQkVNS180MEtlNmliSHZn?oc=5",
   "names": [],
@@ -22779,11 +22886,17 @@
     "published": "2026-12-18T14:05:33+00:00",
     "source": "InfoMigrants",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T16:26:00+00:00",
+    "source": "streamlinefeed.co.ke",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "InfoMigrants"
+   "InfoMigrants",
+   "streamlinefeed.co.ke"
   ],
   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
   "topic": "Lampedusa migrant shipwreck deaths",
@@ -32569,6 +32682,33 @@
   "topic": "Penang ferry ridership stats",
   "us": false
  },
+ "penang-ferry-ridership-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T17:10:52+00:00",
+  "headlines": [
+   "Penang ferry ridership hits 3.01 million in 11 months as pedestrian numbers surge"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T17:10:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdXVXVm5NVjlJRGVXbkFqYllZaF92OXZHdDd0QkhObFoyUEFsOWZwNUVEcEJsY0U3MTkyQlQ5RnFOdUJzNkFFNGdQcUwzU1lDSmswSUNKX3Bpd2laeDR6bi1ZMHNlTjNRZWNHVzlVRFhqeVVReDhJSzI2bktmaWMycThkUEJ1U285cEVNQUxfeVNFMW5uTjdDSVRab0JiSzFhdU9jQXJyN2NfVEE3WXl5ZTRKeThCUkpoUTV4T0NGVnV6SUVfakxyeFVYTFdKSzZMRnNEedIB2gFBVV95cUxOUGlOUExJVjlaMVk5NDJ1Zlc4QktMZXJ5Rk02Ul90YzE0Qi1KVEIzWHRSMkpmQzBGYXBFVUlMYVhxUGVTeFY2ZENXeG40RnJxVTRxdjlMQ3A3aWRFSkpuRG9OdUlBQlBnWFFvZDZULUZ2c0htMFdndUtSUzhQem1mWk9vQTRlcFlwUmhpNllxUXFaS2NvRnl3Z2FkbGtUTWFKTEMzYkltd3RJeUZMRUpaN04zLUpsazdkLVk0MXpqZGwxd25lMV9LZkg2TE43LWw5eXRVQ1FBQzZSZw?oc=5",
+   "published": "2026-12-18T04:46:14+00:00",
+   "title": "Penang ferry ridership hits 3.01 million in 11 months as pedestrian numbers surge"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdXVXVm5NVjlJRGVXbkFqYllZaF92OXZHdDd0QkhObFoyUEFsOWZwNUVEcEJsY0U3MTkyQlQ5RnFOdUJzNkFFNGdQcUwzU1lDSmswSUNKX3Bpd2laeDR6bi1ZMHNlTjNRZWNHVzlVRFhqeVVReDhJSzI2bktmaWMycThkUEJ1U285cEVNQUxfeVNFMW5uTjdDSVRab0JiSzFhdU9jQXJyN2NfVEE3WXl5ZTRKeThCUkpoUTV4T0NGVnV6SUVfakxyeFVYTFdKSzZMRnNEedIB2gFBVV95cUxOUGlOUExJVjlaMVk5NDJ1Zlc4QktMZXJ5Rk02Ul90YzE0Qi1KVEIzWHRSMkpmQzBGYXBFVUlMYVhxUGVTeFY2ZENXeG40RnJxVTRxdjlMQ3A3aWRFSkpuRG9OdUlBQlBnWFFvZDZULUZ2c0htMFdndUtSUzhQem1mWk9vQTRlcFlwUmhpNllxUXFaS2NvRnl3Z2FkbGtUTWFKTEMzYkltd3RJeUZMRUpaN04zLUpsazdkLVk0MXpqZGwxd25lMV9LZkg2TE43LWw5eXRVQ1FBQzZSZw?oc=5",
+  "names": [],
+  "one_line": "Penang ferry ridership reached 3.01 million over eleven months due to rising pedestrian numbers.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "Malay Mail"
+  ],
+  "title": "Penang ferry ridership hits 3.01 million in 11 months as pedestrian numbers surge",
+  "topic": "Penang ferry ridership surge",
+  "us": false
+ },
  "pennsylvania-christmas-road-trip": {
   "alerted": null,
   "big_sent": false,
@@ -40095,14 +40235,15 @@
   "breaking": false,
   "first_seen": "2026-12-18T10:39:43+00:00",
   "headlines": [
-   "TAIC Investigation: Barge runs aground amid inadequate safety management"
+   "TAIC Investigation: Barge runs aground amid inadequate safety management",
+   "TAIC Investigation: Barge grounding highlights gaps in operational risk management"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T10:39:43+00:00",
+  "last_seen": "2026-12-18T17:10:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHRlejVwamswaVFDVU5wZUxNOEtUWnZtLTJYVVFSMEZGVE5HSnhhMGZmeWN1MTNRRFpkNUtLVzRmSS1pNEdFTUVHZXZBYkxaWXZsQ1RSeHI0RTZqSUNlQ3ZXMW4xTDlCV3h4clYtcHFpZnRvamRGMV9nTjJHalJpMkpNTnVoVjZ0cU1maHVBT3A4R1Nsa3dCQ3pWZw?oc=5",
-   "published": "2026-12-18T10:36:24+00:00",
-   "title": "TAIC Investigation: Barge runs aground amid inadequate safety management"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGhIc0hjVFhrb04zWTBOY2RENHcwaWpQZllEWU9PekZQMFYtNFZoM0VVU1ZGWDFBbGRwOU1RcDRzV0pRZXowLWtlOWlPQjZodWVyazl4X1BiaDVvbEcxRGc3YVdWaklmR05BQzBVWXFaTjROdlZWNlA5ZmRzNHozLUgyWTA0Q2pFS25jWHotTFhCWmE4N01ETzBuamdYcjMtbGxWZkgzMjI?oc=5",
+   "published": "2026-12-18T15:13:24+00:00",
+   "title": "TAIC Investigation: Barge grounding highlights gaps in operational risk management"
   },
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHRlejVwamswaVFDVU5wZUxNOEtUWnZtLTJYVVFSMEZGVE5HSnhhMGZmeWN1MTNRRFpkNUtLVzRmSS1pNEdFTUVHZXZBYkxaWXZsQ1RSeHI0RTZqSUNlQ3ZXMW4xTDlCV3h4clYtcHFpZnRvamRGMV9nTjJHalJpMkpNTnVoVjZ0cU1maHVBT3A4R1Nsa3dCQ3pWZw?oc=5",
   "names": [],
@@ -40110,6 +40251,11 @@
   "recent": [
    {
     "published": "2026-12-18T10:36:24+00:00",
+    "source": "safety4sea",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T15:13:24+00:00",
     "source": "safety4sea",
     "trade": false
    }
