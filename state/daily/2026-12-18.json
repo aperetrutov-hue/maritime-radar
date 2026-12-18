@@ -1,5 +1,5 @@
 {
- "ai_calls": 143,
+ "ai_calls": 144,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 90,
    "reason": "Targeting of commercial shipping in conflict zone",
    "title": "‘Targeting of commercial shipping must end’: India condemns attack off Djibouti coast as 2 nationals go missing | India News"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical tensions and official statements concerning potential conflict between Iran and the US.",
+   "title": "Tehran seeks to end state of ‘neither war nor peace' with US: Iranian president"
   }
  ],
  "items": [
@@ -718,6 +723,27 @@
    "score": 35,
    "story": "coast-guard-cocaine-seizure-300000",
    "title": "US Coast Guard says it has seized over 330,000 pounds of cocaine in Eastern Pacific since August 2025",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "jetstar-plane-runway-van",
+   "title": "Jetstar plane carrying 185 people passes metres over delivery van on runway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "opp-lucan-collision-investigation",
+   "title": "OPP investigate collision near Lucan, suspect at large",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-cocaine-seizure-300000",
+   "title": "Coast Guard surpasses 330,000-pound cocaine interdiction milestone in Operation Pacific Viper",
    "us": true
   }
  ],
