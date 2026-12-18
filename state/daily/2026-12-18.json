@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 41,
  "alerts": [],
  "blocked": [
   {
@@ -354,6 +354,55 @@
    "story": "helicopter-hits-tree",
    "title": "Caught on camera: Helicopter hits tree",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ntsb-indiana-harbor-belt-conductor-injury",
+   "title": "NTSB releases preliminary report on injury to Indiana Harbor Belt conductor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dca-mid-air-crash-safety",
+   "title": "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "maury-county-calf-sinkhole-rescue",
+   "title": "Calf saved after falling into sink hole in Maury County, TN",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sanford-clinic-suv-crash",
+   "title": "SUV crashes into Sanford clinic; worker injured, driver cited, officials say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "u-s-90-tanker-crash",
+   "title": "Collision between two tanker trucks forced shut down of U.S. 90 West",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "indiana-measles-deaths",
+   "title": "Indiana reports 2 more measles deaths, including an infant",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "german-sea-rescue-prototype",
+   "title": "German sea rescue service acquires response boat prototype",
+   "us": false
   }
  ],
  "morning_sent": false,

@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 03:23 Vilnius
+# News board — Fri 18 Dec 03:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)
 - **41** 🇺🇸 **NTSB final report Pecos train derailment** — The NTSB released its final investigation report regarding the deadly train derailment in Pecos.
   - Angle: NTSB Releases Final Investigation Report on Deadly Pecos Train Derailment · Show: NTSB report documents
-  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSDU5cGs3WXgwcE9wWkQyR2ZyMzdJZEkzMzN3TWw5UEVSeURlN0tsSC1pbHZnMlZ5bDNoU3JvWUV1WDQ5WDE4LTMtTjMwQ21WZ0tQLW5YRzBsWXVJNzUwSWFFYktybzVsN1BiME5WbEVJWlFZYnF2anRYNWlnWlcxV0x6SjVXX0RjaHdkUm5qQXVVejhsUFNiWXRneUI1X3RDbGlrVGR4RjBYdHJnbjNRQXVPcWRkbFFQY2E5Q21WODFFQk8ybFh0d3JXeGM4NTdja1g4NGZzeUpRdkNoWXFOcDUxQ3dJYkxrc2QtZHd2NGdFTEJUN3FGa0V3?oc=5)
+  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSDU5cGs3WXgwcE9wWkQyR2ZyMzdJZEkzMzN3TWw5UEVSeURlN0tsSC1pbHZnMlZ5bDNoU3JvWUV1WDQ5WDE4LTMtTjMwQ21WZ0tQLW5YRzBsWXVJNzUwSWFFYktybzVsN1BiME5WbEVJWlFZYnF2anRYNWlnWlcxV0x6SjVXX0RjaHdkUm5qQXVVejhsUFNiWXRneUI1X3RDbGlrVGR4RjBYdHJnbjNRQXVPcWRkbFFQY2E5Q21WODFFQk8ybFh0d3JXeGM4NTdja1g4NGZzeUpRdkNoWXFOcDUxQ3dJYkxrc2QtZHd2NGdFTEJUN3FGa0V3?oc=5)

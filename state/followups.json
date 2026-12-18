@@ -124,6 +124,28 @@
   "topic": "Air traffic controllers fired over runway collision",
   "waves": []
  },
+ "air-traffic-controllers-suspended-laguardia": {
+  "added": "2026-12-18T01:52:36+00:00",
+  "first": "2026-12-16T20:55:32+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWHdralkxYU0yMlBGQW5JcU1VVmp0UWo3a0JQX2tzTVlJdHVGc29tQjlOM3ltUkhEUk9WckpnQ2JtMHJtNllHNUxrS1BhXzA3WVlEN3dQYUt5VlBQV2tsbHg4blJ2Q00ycWZGa2VERXdJdGxvZzYzOTFyNmpVaDgyNW8wbU1WbTJoTG1zNWpNUTI3eHlpUVQ1Z1dNdHFCY3BFTHBNTnhOcjV4dk5RUjN2emFmS3VfM0RsemhpRlc0bTlFcU9MZG9pdFVNN2d6WWlRdURPMGJQUVVtQktMVnR6d2dvWXkwYTJXdk9pSDFLZ09HNHlNVTN5Nnk4NndSdXAwT1owQkFXdkstbHAyZ095cFFCbkJsZ2xoY0s4LWxqZw?oc=5",
+  "next": "Official NTSB findings on the controller timeline",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "AP sources reported that two LaGuardia air traffic controllers were suspended rather than fired for leaving early on the night of a deadly crash.",
+  "topic": "LaGuardia controllers suspended not fired",
+  "waves": [
+   {
+    "at": "2026-12-18T01:52:36+00:00",
+    "headline": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObXc2bTQyd2ljZTRxbXFQUjlYQ3c2cnJVRGV1Z0ItZ05aWVdNTURFSUJnZ2poQ0xRd19TcnBvTUMzVGtSaWZnS2NfcXI5N3QzU2RQX21XSzNTVjBHSmdBeFdlOFE4ejdjNjFrWlhEMWMwT3N3cGdEbHJYRjUwekI5OE55S1BpSmViZ1M2dDBVeXdScE5xdDJnVy1zbXB2US1YOXdkUG00TlNuSmFTcEJrc3BickMzNnVqRk1RYV9FaExVd1pvdkV3bHktZGhycVRIQ3I1MGhvSl9BV1U?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Two LaGuardia air traffic controllers were suspended rather than fired for leaving early on the night of a fatal jet crash."
+   }
+  ]
+ },
  "airline-data-breach-2026": {
   "added": "2026-12-14T19:12:55+00:00",
   "first": "2026-12-13T21:54:57+00:00",
@@ -204,7 +226,7 @@
   "next": "Medical condition update",
   "next_date": "2026-12-20",
   "niche": "SURVIVAL",
-  "one_line": "A man was rescued in a tearful operation after being lost in the Arizona wilderness since Thanksgiving.",
+  "one_line": "Man rescued in tearful operation after being lost in Arizona wilderness since Thanksgiving.",
   "topic": "Man rescued after lost in Arizona wilderness",
   "waves": [
    {
@@ -233,8 +255,8 @@
   "first": "2026-12-15T14:32:29+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0l0cHgtdGU1djNXSlRqNk1EY0QzQW5ObFl2Wm5ZbkJDWkgzWUpwRkJUYzUyZFlKenJGREJ2UjBqSFdISTlFZGFsd0RHS2hLTFN4OWo0LW02Qnpka082Um5QM0QydHhWQzVZbzNDWEU3QVhKLXFoT08yTl9RdGthVnYtN1JSMmpnV2FxaVBOb1BMM25LV1UwLWpqSlR6ZDYxSDFiYWtmWdIBrAFBVV95cUxOMm5uWllKUzVfU2tMOXI1cncybnZ0a1Z6WXpNVHlGNVRRSTc3R2V6dDR3b182bV9aeUJxcEdUaGVqYjJJUmppV3c5amdkQjB5d1YxVzBtdDl2OWd2NVY1ai1iQm1yamE3NUgwSUtTMGl2cXBvQkRlVE5LY3V3SENsVC1KRHFoVE5YSFd0VE80eWZtSTZiX0xhS2ZHNmY0MGdMbVBKV0tGQUZuMDVn?oc=5",
-  "next": "Official inquiry commission findings into mine safety",
-  "next_date": "2027-01-20",
+  "next": "Rescue operation updates",
+  "next_date": "2026-12-19",
   "niche": "ENG",
   "one_line": "Tunnel expert Arnold Dix warned that a second blast threat persists at the Chinakuri mine following a massive explosion.",
   "topic": "Arnold Dix second blast warning Chinakuri mine",
@@ -306,10 +328,10 @@
   "first": "2026-12-17T05:04:23+00:00",
   "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDhnMjFTOFYyV3RLem9DLUxKZ2xQbHhsSW8xTS1QQ2VEMFZnU284ZWlYNE1sNGI4aWphcHlUc3g2cXlDQnNOTEgzV2VCMGtuVnFCNEhxb29tNW1lWHZVX3NFYW5nUjd6YmlnbW5Hd1BsYXZLYV8zNzM3VDVDX3A3R0RkWjJVQkRjVUZJV3VNOEowNk9pTXV6XzVqSWppdzQ0NDJ3amVB?oc=5",
-  "next": "Final mine rescue and casualty recovery report",
-  "next_date": "2026-12-21",
+  "next": "rescue operation updates",
+  "next_date": "2026-12-20",
   "niche": "ENG",
-  "one_line": "The death toll from the coal mine explosion in West Bengal, India, rises to 33 as rescue teams search for trapped miners.",
+  "one_line": "The death toll from an Indian coal mine explosion rose to 33 with dozens still trapped as rescuers continued searching for survivors.",
   "topic": "India coal mine explosion death toll 33",
   "waves": [
    {
@@ -332,7 +354,7 @@
   "next": "Mine rescue operation status",
   "next_date": "2026-12-20",
   "niche": "ENG",
-  "one_line": "An explosion at an Indian coal mine killed 36 people, with prospects dimming for about two dozen trapped miners.",
+  "one_line": "India coal mine explosion kills 36 as prospects dim for about two dozen trapped miners.",
   "topic": "India mine blast death toll 36",
   "waves": [
    {
@@ -785,7 +807,7 @@
   "next": "OSHA investigation report",
   "next_date": "2027-02-18",
   "niche": "DISASTER",
-  "one_line": "A fire broke out at the LyondellBasell chemical plant in Texas, with company officials confirming the flames were put out.",
+  "one_line": "LyondellBasell reports fire is out after a chemical plant blast and fire breaks out in Texas.",
   "topic": "LyondellBasell chemical plant fire Texas",
   "waves": []
  },
@@ -975,12 +997,12 @@
   "added": "2026-12-17T10:38:38+00:00",
   "first": "2026-12-17T00:13:41+00:00",
   "last_check": "2026-12-17T20:59:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMGpiZHhyc2NHa1puZ3BhQzBoRE1EdndVdVE3MEdRX2h2Mm5UbG40NXd1OWwzQno5NEU0N1NaODdQUmFXNzFnV1o4X3JJVi1lekpHeFVjeml5OGw3MllEcmZVZnV4MF9sQzlzZVIzb3k0Vy0wbzdlelpoZnJ2QmNkWmt3?oc=5",
-  "next": "President signing bill into law",
-  "next_date": "2026-12-22",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUOE1CYWJ4Z1ZfZU9zQXBieVZZWkxhVjkzV2JPanc0a3M1dDM2UGRZYjh2aHRieWZ2QngtRG05b0RCcktoYzFtLS1pa25wa2NaOW1qdEZnOEFfUG1tMEHSAWNBVV95cUxQbWRod184b3NWZ0VmRUM1R2Vhb3p3T1c2bHV4RGtlWmtkczVHMEt5czVzQ05CTDZteHQ1aHVMRDFTSC1zbTVUNEMxQVdOX0VGcmtiLW9MUW11WnFyZERrZTgxTUE?oc=5",
+  "next": "Presidential signature",
+  "next_date": "2026-12-21",
   "niche": "FLIGHT",
-  "one_line": "Congress overwhelmingly passes aviation safety legislation, including the ROTOR Act, sending the bill to the President's desk.",
-  "topic": "Congress passes aviation safety bill",
+  "one_line": "The House overwhelmingly passed aviation safety legislation prompted by families of midair crash victims, sending the bill to the President's desk.",
+  "topic": "House passes aviation safety bill",
   "waves": [
    {
     "at": "2026-12-17T10:38:38+00:00",
@@ -1203,7 +1225,7 @@
   "next": "FAA statement",
   "next_date": "2026-12-21",
   "niche": "FLIGHT",
-  "one_line": "Released ATC audio revealed Delta A350 pilots reporting multiple UFOs moving at extreme speeds over Oklahoma.",
+  "one_line": "Delta A350 pilots report multiple mystery lights moving way faster than any airplane over Oklahoma in released ATC audio.",
   "topic": "Delta pilots UFO sighting Oklahoma",
   "waves": []
  },
@@ -1224,10 +1246,10 @@
   "first": "2026-12-16T04:49:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTJJZmIybnh1UExjUTZwUTBuX2l0VktkWVR2T0FpYl9KSDlLN3VVNWgxckdvZWtCaG5ybDJueGpUM1NTWldWYkZWS1NRNDlvSUVPQTUyUnZHNEFYWHhnVFo4ZFNjbE11SmhJc0QwNFdNUUtKbkZNNm01dG0zYXVVbzhIZW01YXJOQ2J1S3dmVjQ4Y1NEOUhzNjlwOEU?oc=5",
-  "next": "FAA and NTSB turbulence incident review",
-  "next_date": "2027-01-10",
+  "next": "FAA turbulence safety findings",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "At least 5 passenger jets declared emergency landings after encountering completely uncontrollable severe turbulence near Washington Dulles.",
+  "one_line": "At least 5 passenger jets declare emergencies after hitting severe and uncontrollable turbulence near Washington Dulles.",
   "topic": "Passenger jets declare emergencies severe turbulence Dulles",
   "waves": [
    {
@@ -1339,11 +1361,11 @@
   "first": "2026-12-17T15:40:00+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
   "link": "https://youtu.be/D2rUNwg21VI",
-  "next": "DOJ compliance report on file release",
+  "next": "DOJ compliance report on files release",
   "next_date": "2027-01-18",
   "niche": "OTHER",
-  "one_line": "Congress successfully overrides President Trump's veto to pass the Epstein Files Transparency Act into law.",
-  "topic": "Epstein files bill veto override",
+  "one_line": "House and Senate overwhelmingly voted to override the president's veto of the Epstein files transparency bill.",
+  "topic": "Congress overrides Epstein files bill veto",
   "waves": [
    {
     "at": "2026-12-17T20:00:57+00:00",
@@ -1499,7 +1521,7 @@
   "next": "NTSB minor incident review",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "A student pilot and instructor walked away safely after executing an emergency plane landing on a roadway.",
+  "one_line": "Student pilot and instructor walk away safely after executing an emergency plane landing on a Florida road.",
   "topic": "Student pilot emergency road landing",
   "waves": [
    {
@@ -1726,11 +1748,11 @@
   "first": "2026-12-17T16:29:39+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEcwRjEtd01lYVVPbUwwSko4b0ZCZDRJZXhmbm5rZkpyZEU2WEVGcktwZ2JuS0JFNTl0MWc2VjVIUEJlZ2l6SWZuQ18wWEg0aWVld04yVDRCamJKVTNHN2Rzd05qdUJFNXpxZnpUSkZyZThkU1d2Mmx2bnktUnRlZUphR2JFZUE1Q2h1dWlMVDJyMTE0ZENSdnZqY1NvWWNNRHpFX2NYVVA0dmlHSW4yYms3TkJWVE85NzVXUnJvTXVyN0k?oc=5",
-  "next": "Final NTSB investigation report and safety recommendations",
-  "next_date": "2027-06-15",
+  "next": "legal proceedings",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "Attorneys representing victims of the fatal Florida Learjet crash voice strong criticism over the aircraft lacking a flight data recorder.",
-  "topic": "Florida Learjet crash flight data recorder criticism",
+  "one_line": "A lawyer representing a family killed in the Florida Learjet crash criticized the absence of a flight data recorder.",
+  "topic": "Florida Learjet crash missing flight recorder criticism",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -1749,11 +1771,11 @@
   "first": "2026-12-16T20:00:10+00:00",
   "last_check": "2026-12-17T16:57:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDI2YXREdHpXOFFvLXpZMXFPVWVMNHZSencyUFdLak92OWRteHZ3eElWOUpiTERiRnJ3OEw4U01XeWxHTnRqcFJMM1NDQmpNRHlqLS1lNXlaRmhUSU9tcERrZF9vQnZBVy1JWWp3T3d5VjJocGo5a0NsODlGWHBMdW5JYUlTUjQ4bTNGU0VDRGhNQUJa0gGaAUFVX3lxTE9rNnYtU1RuUXdIRFdQQ3dtNjNYXzJVdTFQVWlSQnlyQ2Q1M3Y4T3JUeU9DZjNqcFdEUVUtYkZtbnVCekRneFFTX3loNXRIM2pTcVZmSnJNTG1GeDhEU3ZMTkxWX2lUZGEwa1ptVkp0MVBvYlAtSmlhVFpVNlBBS2pET3RqVk5YOGJaTGRsNHUtbW9JckdWamVHamc?oc=5",
-  "next": "NTSB preliminary factual report",
-  "next_date": "2027-01-16",
+  "next": "NTSB updates",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB data reveals a Florida-bound Learjet plummeted at more than 50,000 feet per minute before crashing in Greenacres.",
-  "topic": "Florida Learjet 50000 feet per minute plunge",
+  "one_line": "Investigators confirmed that the Learjet that crashed in Florida suffered a catastrophic descent of over 50,000 feet per minute.",
+  "topic": "Florida Learjet 50000 fpm plunge",
   "waves": [
    {
     "at": "2026-12-17T16:57:16+00:00",
@@ -1803,12 +1825,12 @@
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1ZJVmc0WXJzQWlGckZlcEdEcGRiTnpXUVpET3pVMVA4S19BUDZXSUM5a252NHJBbFZ5ZVZGZkNRRlRhUWVVT0g2V0xjS21ydU44bEMtMlI3V2VRaVMxTmhnS3lQVFMtSzRxVFZWWkc3Ym5POWdiTU1CcEhOY21rdHVWUjN5TkdkZkpaYmNUSjZkQkY4UlNPVFVlYWxLekZmdVlmVEVSMm1vN0dfbEFZRmIyRG1SWEg50gHMAUFVX3lxTE80Y0h2WVJjamNpd0hyY2ZzNTJPN2JuSTc5X0hkbzc3SmlCR1VTdTNwQk84dnZCNGVQbjFHdnhyMk1tVG5lS1RjY3RrOFA0Z1JYTVhWVTAxd2FVcUxPYVBfR1AxdFJjM0RkRi1wYjFjQWFkRXRZX1Y4M2JzRTA4TVdmaEY3bDJtNlE4S2FDdmhyOGdPdFpLVHJMaFJ3VEVReWMtcnUwcGNjWmpHbG8xemtJSmNaWXNxZnFuSDdpN0lYSEU2NFdHT3lCdTFtUw?oc=5",
-  "next": "NTSB investigative update",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2JJajJHYTJ5Zm9uYzVRT2ZHZHdBS2pWYy1sMHFXWHZFQmtpTDQ3clQ4TVFEUmYtSW0tb1RqdVNqa29uLTRqdHRkNlEzNFBaT3RuR1BUbTVLczFKYXVwNkJVYVdHalNJVmVMUUY1clJPOHJTanJ0UzlfeWxLU1pDeVlTaUpNS3VqeGFJNThDMDE1Vkg3NlJSWlNQX0lad0REUjJnQTBDZTg?oc=5",
+  "next": "NTSB preliminary report updates",
   "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "The NTSB released its preliminary report revealing the fatal Florida Learjet turned to avoid bad weather before flying into severe turbulence.",
-  "topic": "Florida Learjet crash NTSB report",
+  "one_line": "The NTSB revealed that the Learjet which crashed in Florida plunged at more than 50,000 feet per minute before breaking apart.",
+  "topic": "Florida Learjet midair breakup NTSB report",
   "waves": [
    {
     "at": "2026-12-17T09:40:35+00:00",
@@ -1858,12 +1880,12 @@
   "added": "2026-12-16T20:44:43+00:00",
   "first": "2026-12-16T19:53:52+00:00",
   "last_check": "2026-12-17T22:57:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkgyZW91azBwMHBlTUxUR0JKX3k1TmZ5SVEzdjZ4Q2J6QWtBRk03c041TUx3NHUtZVNCc3dJRzQyYVZyazh5SEdWY1hNZ0tyNTlOdkZGazh6RUZwNU1ocVdKNTE3ZlFicXZyX0ZPMGE3cUdZT2lidjJyVE4ySlBZdzRxTDdMWnJ3UUJfd3ctcjZ5Mm1RbXB0Q0w1RWRWYlpjUDNxRlpCbTdXMWNFMlBXaXF0QjNnblR10gHMAUFVX3lxTFBiZGhBckJEN1BYNDdhM3FfSGdRS3RuVVRBLTF2eUJEdTUxM0lhOVdVdmtxazFXLVpoX2Y4Q0dHMFpCM2tjOF80THpCZ1BQeG9aemlUY2E0STdhWnVmUlk2YW9tdGRaeXRQRlNPQW5PTVBaY2xUTEZtUmRaMGZNZDI0VFY0ZnRxTkZ1YWZsLU1VVkI3VGxkcEdmcjFHejJqb0I4ZC1kY3NPUFd4MEV3bVYtQnJwQlN2aEFwelh6NkJvem8tVndpZ1ZDOXVlTA?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-12-18",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
+  "next": "NTSB factual report",
+  "next_date": "2027-03-18",
   "niche": "FLIGHT",
-  "one_line": "The NTSB reported that a Learjet turned to avoid bad weather before its fatal crash in Florida but flew into severe turbulence.",
-  "topic": "Florida Learjet crash NTSB report",
+  "one_line": "The NTSB released its preliminary report on the fatal Learjet crash in Greenacres that killed six people en route to Fort Myers.",
+  "topic": "NTSB preliminary report Palm Beach Learjet crash",
   "waves": [
    {
     "at": "2026-12-16T20:44:43+00:00",
@@ -1923,12 +1945,12 @@
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T20:00:00+00:00",
   "last_check": "2026-12-17T16:27:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTVWeFJuQWZhSUViaGUyZ0xUcXBLcXlHTHppbThVLXJjWWZzenlFcThhcy0tSDdxODMxRk5MdmRSd19tbjZaMGRYZnF2OHJya3V6aHVNNEEtd2RpaHVsaENXMVZaYThRS1RpLWd5TVZYU1E0Z0JFUEY2VnlwZ3pVM1lCejVscTZBNmJIWGczbHc3b2JibnBxMDJDTVNZYjhKZGl0dEUzZllYTFpXbnk4Y9IBtgFBVV95cUxQZktFSHFqT0V1VlNQdnlqeFZRUFA1c0lHT0ZXY0M4SWxDSDBrMHlfR0R1cFBJU1lZNXdFZjJobXZNaEdqQm5PendieWtIdVVISnJUbl9adzVtbmhjQVVYbFhibXJjZVZsVkdkVWdSQTF3LVlfZmdkN2lhOUJEYlNwYldMQ0NwdzdhbEdDeXdwRXktVTBhRWlhc2M5bFJGUEMwbXVDelJ6b0NEQlNsYnlUeFB3aFJNZw?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-12-18",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
+  "next": "NTSB weather findings",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Reports revealed that doomed Learjet pilots were warned of severe weather moments before their fatal crash in Florida.",
-  "topic": "Learjet crash weather warnings",
+  "one_line": "Reports indicate pilots were warned of bad weather and severe conditions before the fatal Florida jet crash.",
+  "topic": "Weather warnings before fatal Florida jet crash",
   "waves": [
    {
     "at": "2026-12-16T23:49:38+00:00",
@@ -1947,8 +1969,8 @@
   "first": "2026-12-17T13:52:29+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
-  "next": "Additional safety findings from NTSB investigators",
-  "next_date": "2027-03-01",
+  "next": "NTSB weather data report release",
+  "next_date": "2027-01-16",
   "niche": "FLIGHT",
   "one_line": "Investigators reveal that pilots were explicitly warned of hazardous weather and turbulence before the fatal Florida Learjet crash.",
   "topic": "Pilots warned of bad weather before Florida jet crash",
@@ -2003,10 +2025,10 @@
   "added": "2026-12-17T22:27:48+00:00",
   "first": "2026-12-17T09:18:00+00:00",
   "last_check": "2026-12-17T22:57:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlZkb3ZYUFR1aWpWMHA2aUJiMkhrRHV2OHhoZnhQbDZ4dXdmSF9kQnVFMVJjNFdNOE92ZmgySVNtNzlkTnBQWHBOcTI5clpjbVV6UHVPZVd4N3VjS2FDdFJNU1ByeXZBNUIwTTNJY21HLVlyVVNydUFEMmJFYnVQWHJMV0M?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2dFN3JYTERZRnk4Wm5PNjAxU2s2TjJneFRLcThQWXBGdnZIclZldUpQQkpUdWRDbElVX1dmTHgzODU5aWQ2TEtyaXdtQjhvQnc5eG5qN3UyLVFLYnFBZDNwR0RveUpZLUF0SG5yNTZyc2N2OXJzMU5tUHFlMUkyUXRqek5Cc3pQZ3VMTVgtVElXVUZHMWx0QzRoTnk1eWtzRVNvdHgwSllMbmpLa1Y0Q084TUZzS3U3?oc=5",
   "niche": "BOAT",
-  "one_line": "Two migrants were dramatically winched from a 100-metre cliff in Formentera after their boat landed.",
-  "topic": "Formentera cliff migrant rescue",
+  "one_line": "Two migrants were dramatically winched by helicopter from a 100-metre cliff in Formentera after becoming trapped on a rocky ledge.",
+  "topic": "Formentera cliff migrant helicopter rescue",
   "waves": []
  },
  "former-dolton-mayor-indicted": {
@@ -2552,10 +2574,10 @@
  "jensen-huang-affairs-scandal": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-16T03:01:26+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-  "next": "NVIDIA stock market response",
-  "next_date": "2026-12-18",
+  "next": "Potential divorce filings or further congressional disclosures",
+  "next_date": "2027-01-05",
   "niche": "CELEB",
   "one_line": "NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.",
   "topic": "Jensen Huang affairs scandal",
@@ -2577,6 +2599,15 @@
     "outlets": 8,
     "size": 9,
     "what": "Nvidia CEO Jensen Huang acknowledged additional affairs with foreign nationals, prompting board discussions and public fallout."
+   },
+   {
+    "at": "2026-12-18T01:52:36+00:00",
+    "headline": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd0x6bEdqZmliSzBjX3pGZzlOcVdwZmh4RTh0VHpzSC1RLUlxRnVKWno2bHJjZzdmaXJYb2JFNUJPLXlNeVA5TTRqRjFhMDJjWW50Y3FVQ3RaSU8yWFBmM0swVmtXZ2dwUWdldWxxazFPVkNkSnEwNjhlLWRVT1ZzcmJmVkl6ZWtkMFVxcjJNX1AwaTZHR2lIaEttZmtVdk1WSXNKRTl6TC15OTVCN20wdkNncXBHMF9FQ0xzWWZVd3V5aW1HLVZuaFMzUnhjM21pMmcxd2FEU1VnWVRQc1JteUZMVGRiS2JfMVRn?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "what": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during a closed-door congressional grilling."
    }
   ]
  },
@@ -3406,8 +3437,8 @@
   "first": "2026-12-17T10:43:30+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
-  "next": "Official cause determination by fire marshals and safety regulators",
-  "next_date": "2027-01-10",
+  "next": "OSHA plant safety inspection report",
+  "next_date": "2027-02-18",
   "niche": "ENG",
   "one_line": "Dramatic video captured a massive chemical plant blast in Texas before emergency crews successfully extinguished the fire.",
   "topic": "LyondellBasell chemical plant fire Texas",
@@ -3427,19 +3458,30 @@
  "lyondellbasell-plant-fire-channelview": {
   "added": "2026-12-17T14:09:28+00:00",
   "first": "2026-12-16T19:15:28+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://youtu.be/-sd0I9EuBdE",
-  "next": "Official cause and air quality reports",
-  "next_date": "2026-12-20",
+  "next": "Environmental agency investigation report on the cause",
+  "next_date": "2027-01-10",
   "niche": "ENG",
   "one_line": "A massive fire erupted at the LyondellBasell chemical plant facility in Channelview, Texas, sending flames and thick smoke into the air.",
   "topic": "LyondellBasell plant fire Channelview Texas",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-18T01:52:36+00:00",
+    "headline": "LyondellBasell Channelview fire released more than 13 tons of estimated air pollution, report shows",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSFZkMFo4V0RUeXQ1X285NW13WDFSMllCbzMxZGlNRE5zc3F6VW9nLWRuWEM1enBrbHFCTGFKQ21kTDBkLWFhN2dzRjc4ZHFRYS0wVGJHN204Tl82YUlKZnVWVjAyT21vbnd6YTEwVF9lS0hGMmpEQlU5cnE4eUpLY0phc1ZxN2ptcU1KMzVUOGJrVTAtc3RuM2dWbC1PbVd0bzZjUHdkUnI1VlRfSUQ4THA5UzlYRnpLajlTQVBYLUllRHlES3JNTHFieGRybGRhYUlRODU3LWtzWWNJTkYtQXZvTC11Zw?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "tg": "2026-12-18T01:52:36+00:00",
+    "what": "The massive LyondellBasell chemical plant fire in Channelview was extinguished as reports revealed it released over 13 tons of air pollution."
+   }
+  ]
  },
  "maine-severe-winds-power-outages": {
   "added": "2026-12-15T17:18:40+00:00",
   "first": "2026-12-14T17:45:23+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-18",
@@ -3772,7 +3814,7 @@
  "missing-howard-university-student-found": {
   "added": "2026-12-14T22:07:12+00:00",
   "first": "2026-12-14T11:37:12+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://youtu.be/f8R4l9P_MCo",
   "next": "family medical update",
   "next_date": "2026-12-18",
@@ -3861,11 +3903,11 @@
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-  "next": "NTSB preliminary accident report",
-  "next_date": "2027-01-15",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB confirms that the pilot of a small plane made no distress call before a fatal crash in Mississippi that killed six family members.",
-  "topic": "Mississippi plane crash 6 family members no distress call",
+  "one_line": "The NTSB reported that the pilot made no distress call during the Mississippi small plane crash that killed six family members.",
+  "topic": "Mississippi plane crash no distress call",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -3951,13 +3993,25 @@
    }
   ]
  },
+ "nigeria-nationwide-blackout-grid-collapse": {
+  "added": "2026-12-18T01:52:36+00:00",
+  "first": "2026-12-17T00:34:49+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVpBbVJwd0JrVEFrSDg4cjR4ODlrdDhTdHY3Z3J0dTRsSkw0RllNWlB0LXpkUGk2NkhyUTNuU1V3aGZFMnlkaXRkai15NHNTOElsYjFxV05FcmItYkJxT3F1VDdPTjhpc2pCVGVRVUFVRDRJX3d0b0V1LVlyR0N4UVFFZF92M2pKRjhDUWI2RQ?oc=5",
+  "next": "National grid restoration status report",
+  "next_date": "2026-12-19",
+  "niche": "ENG",
+  "one_line": "Nigeria suffers a nationwide blackout after its national power grid collapses twice within 24 hours.",
+  "topic": "Nigeria nationwide blackout grid collapse",
+  "waves": []
+ },
  "nvidia-ceo-jensen-huang": {
   "added": "2026-12-16T08:57:31+00:00",
   "first": "2026-12-16T03:03:31+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://youtu.be/d-pA4J3XEoI",
-  "next": "corporate response",
-  "next_date": "2026-12-20",
+  "next": "Official statements from Nvidia board of directors",
+  "next_date": "2026-12-22",
   "niche": "TECH",
   "one_line": "Nvidia CEO Jensen Huang faces public scrutiny following reports regarding personal conduct.",
   "topic": "Jensen Huang affairs scandal",
@@ -3979,6 +4033,15 @@
     "outlets": 8,
     "size": 9,
     "what": "Nvidia CEO Jensen Huang acknowledged additional affairs with foreign nationals as the board indicated it does not intend to reinstate him."
+   },
+   {
+    "at": "2026-12-18T01:52:36+00:00",
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlNZYUZiZFh2eWVxc3BvUndEZjJhTXJ4NXhHd2FvYWJ1N2RkX19XNGNnQjA2dV9lUnBFV2t2RDI3Rl9IMk9KNl82Wi11QkhpdF9FRW5QTHBYUmJUUzB4RXcyUFIzRmFQVVoySFBkaVphaWlHZ0ZEMEhRTkpaeXdiRkJtc1BXdXFYOEs2VEE5eDBGcUlzZnJWeHMzamR2dDJnN3A1MQ?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "what": "Nvidia CEO Jensen Huang disclosed additional affairs to U.S. lawmakers during closed-door hearings."
    }
   ]
  },
@@ -4617,7 +4680,7 @@
  "postal-worker-viral-video": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-16T00:14:43+00:00",
-  "last_check": "2026-12-17T14:41:08+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://youtu.be/4L2JdUDXh-4",
   "niche": "VIRAL",
   "one_line": "A postal worker returned to work after a heated confrontation at a post office was caught on camera.",
@@ -5049,7 +5112,7 @@
  "suv-flips-utah-neighborhood-crash": {
   "added": "2026-12-15T02:57:31+00:00",
   "first": "2026-12-14T15:13:51+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BR2JIS3gtNGRaYU5zZ09Va3hiNElkWWF3Vk1rUC01UFpub3kySWFqR0E0dEI2bGp1X29MeTRfRlZRbk9kdmZQak9sRDA?oc=5",
   "next": "Driver court appearance",
   "next_date": "2026-12-18",
@@ -5185,8 +5248,8 @@
   "first": "2026-12-17T09:15:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5",
-  "next": "Police investigation findings and regulatory review",
-  "next_date": "2027-01-05",
+  "next": "NHTSA robotaxi probe update",
+  "next_date": "2027-01-18",
   "niche": "TECH",
   "one_line": "A Tesla Cybercab crashed into a guardrail in Round Rock, Texas, leading Tesla to pull robotaxis from high-speed roads.",
   "topic": "Tesla Cybercab crash Round Rock",
@@ -5225,7 +5288,7 @@
  "tesla-fsd-crash-12-year-old": {
   "added": "2026-12-16T08:28:26+00:00",
   "first": "2026-12-15T15:10:00+00:00",
-  "last_check": "2026-12-17T14:09:28+00:00",
+  "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5",
   "next": "NHTSA investigation report",
   "next_date": "2027-01-15",

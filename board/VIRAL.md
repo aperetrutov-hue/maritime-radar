@@ -1,17 +1,17 @@
-# News board — Fri 18 Dec 03:23 Vilnius
+# News board — Fri 18 Dec 03:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **88** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck bullet shield** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 28 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 29 h ago · YT best: New York Post 170K in 4.3h · [news](https://youtu.be/wIyX6p0ySO8)
 - **82** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck shields bullets** — Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Family From Bullets · Show: surveillance footage
-  - 0 outlets · first report 28 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
+  - 0 outlets · first report 29 h ago · YT best: New York Post 187K in 4.8h · [news](https://youtu.be/wIyX6p0ySO8)
 - **72** 🇺🇸 🎥 **Cicero fireworks explosion caught on camera** — Surveillance video captured a dramatic fireworks explosion in Cicero, sending shockwaves through the neighborhood.
   - Angle: Dramatic CCTV Shows Massive Fireworks Explosion Caught on Camera · Show: CCTV explosion footage · Next: Medical update
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5)
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5)
 - **72** 🇺🇸 🎥 **Olivia Kim Quinn dashcam video release** — Full dashcam footage sparks national debate after capturing Olivia Kim Quinn threatening a fatal attack before a police-involved shooting.
   - Angle: Chilling Dashcam Video Captures Olivia Kim Quinn Threatening 'I'm Going to Kill You' · Show: chilling dashcam video · Next: Civil rights legal proceedings
   - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
 - **47** **Influencer dog mauling** — An influencer says she is unrecognizable and suffered a broken nose after being savagely mauled by her family's dog.
   - Angle: Italian Influencer Unrecognizable After Being Mauled by Family Dog · Show: photos of influencer · Next: Recovery updates
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnh2Q1JXeUVmQUozblpxMV9PdENlX2owS2x5b0NKQzlKT255WFZLLVhTdWhqZGJRdWRpQXhrbGl6dWZkX21BZUcyLTlDUW1PMTlkZGp0YS1qVjd0VExLRWViWGFxNTF4YXJxVVIweE12Vnk0Nm1DMGZ0Rnpubm9LN3RZZVNKZGpiY0ZLS3FfdTByYWpCaVNNWFhsZ3BPMmE5RlowaEdxN1ByTFNU?oc=5)
+  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnh2Q1JXeUVmQUozblpxMV9PdENlX2owS2x5b0NKQzlKT255WFZLLVhTdWhqZGJRdWRpQXhrbGl6dWZkX21BZUcyLTlDUW1PMTlkZGp0YS1qVjd0VExLRWViWGFxNTF4YXJxVVIweE12Vnk0Nm1DMGZ0Rnpubm9LN3RZZVNKZGpiY0ZLS3FfdTByYWpCaVNNWFhsZ3BPMmE5RlowaEdxN1ByTFNU?oc=5)
 - **40** **Amaljith railway death** — Indian actor and influencer Amaljith was found dead on railway tracks at the age of 32.
   - Angle: Actor and Influencer Amaljith Found Dead on Railway Tracks at 32 · Show: photos of actor · Next: Police autopsy report
   - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
