@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 18:07 Vilnius
+# News board — Fri 18 Dec 18:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 42 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQck9YcUQyMmZaY28tT0RHd2FlYUdyMnZTQTU2OWdiaEtwZFdhaGZ6Q3hIMmYyaHJoM1FaTHdYa3BQOGxOMlBmQ2ROeDZvUlhlcDBNOS1WVXZKMTFGZ0tXZE0wRFhVaU4tNWllejVvMjZIeWNkaDVTU25TQXZmZ2ZLLUFBZnNjdWJjVURQLXFmUGhJbWNrVTU3TkVrbUppVGNOZnRYV1ZJSWRqOXo0YWx4cVRac9IBuAFBVV95cUxPckozZnd2emZ5VUdaUGNPaEQzWlBNSEw1UUVsenJwZnZlX3lZYTdLZHRTVEFhOG91RFhRczNqQkt2SkN2YWs2b1YyU2RnRGJpc0ZZNzhnUjVJV3E5ckp3d3hPZ3JYYk5odndzMkVQa1hKY2x2MnItZWRoNjR3MW1rcFlpTEFjYVFpMkdUUEhYQlY4YVN3bWpJeXAzWGR4SVZvZ0xxdU5aekpkTFJUMGZXTXpvRzBwdmds?oc=5)
 - **64** 📹 **Magnitude 7.2 earthquake strikes Hokkaido Japan** — A powerful magnitude 7.2 earthquake struck off the coast of Hokkaido, Japan, prompting tsunami alerts and shaking the region.
   - Angle: Magnitude 7.2 Earthquake Strikes Off Japan's Hokkaido Coast · Show: aftermath and shaking · Next: tsunami and damage updates
-  - 21 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKb1JzSzRrYmdGMEhhRHBJQmhhQndGS1MzdVFwUlM0N2VIX0pEWGw4Z1hZVUlTa3ZkUmJuNjNSTnJ1UGY2RUI3MlpXdi1LanVFLTBCRUNOUE9FaXh3NTdmWk54RXRaa00?oc=5)
+  - 21 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKb1JzSzRrYmdGMEhhRHBJQmhhQndGS1MzdVFwUlM0N2VIX0pEWGw4Z1hZVUlTa3ZkUmJuNjNSTnJ1UGY2RUI3MlpXdi1LanVFLTBCRUNOUE9FaXh3NTdmWk54RXRaa00?oc=5)
 - **60** 📹 **Peru Andes landslide disaster** — At least 19 people were killed and 13 missing after a massive mudslide buried homes in the Peruvian Andes.
   - Angle: At Least 19 Dead After Devastating Mudslide in Peruvian Andes · Show: mudslide aftermath aerials · Next: Search operation reports
   - 61 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUzF0UzRKekM1VHprbXpvc00tTHFtWVZJZTV0eTEwSFNlVWtxbGtIWDAwYUt3Qm1SQTJHdEVIeHJxX1d3UHlZMVhVYWI1UjhxOEtVLUZhOHhrVEk?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEw4Q3Q2RXZSeDk0NVViSzV4cjUwTTBudllhSzRDdVJlSEJMRldpd2FWWUFYTjRoTXpYX1FLZ25CZEpFb3UtUDhxZUo5RERuLWpFVTB5el9VbmExYVBUcVd4bnE4VllodGtxM09WcDVKQkstdzdfc0tsT2hiOVczV2x2eksxaWtkX0NMZy1OalktU2lPSmhEVFFNOWlhMG9ON0RNN1k4akVHdDAzbVA3QTNVQjBFQQ?oc=5)
 - **42** **Penhalonga mining tragedy all miners dead** — All nine miners trapped in the Penhalonga shaft at Mabanana Mine have been confirmed dead following rescue efforts.
   - Angle: All Nine Trapped Miners Confirmed Dead At Mabanana Mine In Penhalonga · Show: mine shaft rescue photos · Next: Investigation report
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQSE5nYmpycnR2SE9qRHBzdGVEV0toMnpoSHpDXzEydEdXdER3cFh1cWVuX05UNkRaaWFROGtMdk9pVWFJMnFHYktSbUtuVFIxZFFCdk1CbDRTbmQ0dVVVTHhrRXMxUE0zZ0R0ME9JdjhxSGFHNDFMYUJxLVdqaFZUZ3ZHeU5na1NPVk9WLTRIRU5jeDRvVjlvdElkZURGdw?oc=5)
+  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQSE5nYmpycnR2SE9qRHBzdGVEV0toMnpoSHpDXzEydEdXdER3cFh1cWVuX05UNkRaaWFROGtMdk9pVWFJMnFHYktSbUtuVFIxZFFCdk1CbDRTbmQ0dVVVTHhrRXMxUE0zZ0R0ME9JdjhxSGFHNDFMYUJxLVdqaFZUZ3ZHeU5na1NPVk9WLTRIRU5jeDRvVjlvdElkZURGdw?oc=5)
 - **41** 📹 **Tauranga City Council guilty plea over fatal landslide** — Tauranga City Council pleads guilty to three WorkSafe charges nearly one year after a fatal mount landslide.
   - Angle: Tauranga City Council pleads guilty to WorkSafe charges over fatal Mauao landslide · Show: landslide aftermath aerials · Next: Sentencing hearing
-  - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkd0S0ZoYjRJa3NUYkR5S0xzcDE1akNXXzM5QXBwdk5lSXZyQXU4blgyVVNMQy1Zazc4LW13X3hfRV9JTVA0RE05RkdWSGFJb2V4QjJBdl9XT0YySXpnS3hlOUc3Rzd6SXVyZmY4ZW5aYXZjdnZTT2FwSXk2dVdHWE43RW1vQ0h0dzNuVUI3RWc3ZEhfcHc?oc=5)
+  - 6 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkd0S0ZoYjRJa3NUYkR5S0xzcDE1akNXXzM5QXBwdk5lSXZyQXU4blgyVVNMQy1Zazc4LW13X3hfRV9JTVA0RE05RkdWSGFJb2V4QjJBdl9XT0YySXpnS3hlOUc3Rzd6SXVyZmY4ZW5aYXZjdnZTT2FwSXk2dVdHWE43RW1vQ0h0dzNuVUI3RWc3ZEhfcHc?oc=5)

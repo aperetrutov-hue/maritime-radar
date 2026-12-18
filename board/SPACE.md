@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 18:07 Vilnius
+# News board — Fri 18 Dec 18:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -24,8 +24,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **68** 🇺🇸 🎥 **SpaceX classified Space Force launch** — SpaceX successfully launches a classified payload for the U.S. Space Force from California with a Falcon 9 booster landing.
   - Angle: SpaceX Launches Secret Space Force Mission From California · Show: launch video and photos
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
-- **66** 🇺🇸 📹 **NASA targets Jan 19 for Boeing Starliner launch** — NASA targets January 19 for the bounceback uncrewed launch of Boeing's Starliner astronaut taxi to the International Space Station.
-  - Angle: NASA Targets January 19 for Boeing's Starliner Uncrewed Launch to ISS · Show: starliner rocket launch · Next: Starliner launch attempt
+- **66** 🇺🇸 📹 **NASA targets Jan 19 for Boeing Starliner launch** — NASA targets January 19 for the bounceback uncrewed launch of Boeing's Starliner astronaut taxi to the ISS.
+  - Angle: NASA Targets January 19 for Boeing's Uncrewed Starliner-1 Launch · Show: Starliner rocket launch pad · Next: Starliner launch attempt
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **66** 🇺🇸 📹 **NASA Starliner bounceback launch January 19** — NASA targets January 19 for the bounceback launch of Boeing's Starliner astronaut taxi following previous test flight issues.
   - Angle: NASA Targets January 19 for Boeing Starliner's Return to Flight · Show: Boeing Starliner spacecraft on pad · Next: Starliner uncrewed test flight launch
@@ -45,12 +45,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **NASA Starliner launch Jan 19** — NASA targeted January 19 for the bounceback launch of Boeing's Starliner astronaut taxi following its 2024 test flight.
   - Angle: NASA Targets January 19 for Boeing Starliner's First Launch Since 2024 · Show: Starliner spacecraft rollout · Next: Starliner launch attempt
   - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
-- **60** 🇺🇸 📹 **NASA targets Jan. 19 for Starliner launch** — NASA targeted January 19 for the bounceback uncrewed Starliner-1 astronaut taxi launch to the International Space Station.
-  - Angle: NASA Targets Jan. 19 for Boeing's Uncrewed Starliner-1 Launch · Show: starliner rocket on pad · Next: Launch attempt
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **56** 🇺🇸 📹 **Geminid meteor shower 2026** — Stargazers across the globe capture stunning views of the December meteor showers lighting up the night sky.
   - Angle: Geminid Meteor Shower 2026: Why the Sky Lit Up in December · Show: meteor shower footage · Next: Ursid meteor shower peak
-  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
+  - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
 - **56** 🇺🇸 🎥 **December 2026 meteor showers Geminids Ursids** — Stargazers caught stunning views of the December meteor showers including the Geminids and upcoming Ursids.
   - Angle: Geminids and Ursids Meteor Showers: How to Watch the Final Shooting Star Displays of 2026 · Show: meteor shower timelapse
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
