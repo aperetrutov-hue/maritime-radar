@@ -1,5 +1,5 @@
 {
- "ai_calls": 666,
+ "ai_calls": 669,
  "alerts": [],
  "blocked": [
   {
@@ -551,6 +551,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Targeted in the Houthi Ports of Salif and Ras Isa"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on merchant vessels by Russian forces near the Sulina Canal amid ongoing armed conflict.",
+   "title": "Three Vessels Struck off Romania as Russia Accelerates Attacks Before Truce"
   }
  ],
  "items": [
@@ -2898,6 +2903,111 @@
    "story": "azamara-quest-suites-penthouse",
    "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "points-north-landing-plane-crash",
+   "title": "Wrong grease led to plane crash at Points North Landing airport",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": ">>>ANSA/15 women and 7 children die in migrant-boat wreck off Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "country-knolls-dui-crash",
+   "title": "0.18% BAC Driver Cuffed After Two-Car Crash In Country Knolls: State Police",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "burtonport-ferry-christmas-surprise",
+   "title": "Burtonport man stunned by ‘ferry’ special Christmas surprise!",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "jonesboro-fatal-collision",
+   "title": "Woman killed in Jonesboro collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mississippi-plane-crash-ntsb",
+   "title": "NTSB preliminary report reveals new details in deadly Horn Island plane crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "new-york-water-main-sinkhole",
+   "title": "Sinkhole wrecks New York street after water main break tears up neighborhood",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 15 people drown after migrant boat capsizes off Lampedusa on Mediterranean route from Libya",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Hundreds of oily birds rescued along California coast linked to 1953 shipwreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 48,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 16 migrants, including 8 children, killed in shipwreck off Italian island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 48,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "burton-bradstock-whale-stranding",
+   "title": "Whale dies after becoming stranded on beach",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck Kills 15 Migrants Off Italy's Lampedusa Island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa Shipwreck Kills at Least 14 Migrants Off Italy",
+   "us": false
   }
  ],
  "morning_sent": true,

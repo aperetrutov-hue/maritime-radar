@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 21:56 Vilnius
+# News board — Fri 18 Dec 22:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,9 +8,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 4 h ago · YT best: Weatherman Plus 6K in 1h · [news](https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow)
 - **60** 🇺🇸 📹 **Arkansas Siloam Springs tornado disaster aid** — Arkansas requested federal disaster aid following the destructive Siloam Springs tornado.
   - Angle: Arkansas Requests Federal Disaster Aid Following Siloam Springs Tornado · Show: tornado damage aerials · Next: Federal disaster declaration decision
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVFMWEVXREZSYjRTLV9rSHRYY1Z5aXNIbzVVMFB4U3F5MUtFVDZ2Y01aQVdHZkNQS1pFSjBacjlKUGZSQ3AzcDNjRU1EdFNHUjY1N0kxeHpKdEJJak0wUnVlS2VDWDl1ZERHMkVHZjN3UWxDeElnbmRldnR4dTNnamc0RGE5MnBkMjgzbXRiaUt0NWJoZkpmVmNOVHBmTWZMMHBuZTBGSUd2MnB3X2c?oc=5)
-- **60** 🇺🇸 📹 **Maine storm power outages** — A severe storm sweeping through Maine leaves thousands of residents without electricity.
-  - Angle: Severe Maine Storm Leaves Thousands Without Power · Show: downed power lines and storm damage · Next: Power restoration updates
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVFMWEVXREZSYjRTLV9rSHRYY1Z5aXNIbzVVMFB4U3F5MUtFVDZ2Y01aQVdHZkNQS1pFSjBacjlKUGZSQ3AzcDNjRU1EdFNHUjY1N0kxeHpKdEJJak0wUnVlS2VDWDl1ZERHMkVHZjN3UWxDeElnbmRldnR4dTNnamc0RGE5MnBkMjgzbXRiaUt0NWJoZkpmVmNOVHBmTWZMMHBuZTBGSUd2MnB3X2c?oc=5)
+- **60** 🇺🇸 📹 **Maine storm power outages** — A severe storm in Maine left thousands of residents without power.
+  - Angle: Maine Winter Storm Leaves Thousands Without Power · Show: storm damage aftermath
   - 2 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05ONIB-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05OA?oc=5)
 - **54** 🇺🇸 📹 **Maine storm power outages** — A winter storm in Maine left thousands of residents without power.
   - Angle: Maine Storm Leaves Thousands Without Power · Show: downed power lines
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
 - **51** 📹 **Dar es Salaam flood death toll 8** — Heavy rains and flooding in Dar es Salaam, Tanzania, left eight people dead and hundreds homeless.
   - Angle: Deadly Flooding in Dar es Salaam Leaves Eight Dead and Hundreds Homeless · Show: flood rescue video
-  - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3UwbWFheDd4VURlVF80WUJUY043dlYtSGJnNGVvUTFNSURwSTJfVjRwNzhhbE4zSUI3OHFhQS1MWDBuQjdzSjBQaUZvRjVMZ0EtTUtPa3JwYkJITE5CYjd4b1NsN0VrQzIya3ljbjVscVJRVVU1OFlOWDgyeXBLWXY0UTQ1NzQ1VHBuT2Y5M3dBWFhnU09ZMlJjVGdGUEhLWkZwckp5Um5jVzhCa0Fxalp5MjNQRmE1WW5wTdIBwgFBVV95cUxQUDBpaXhxM3AydHB1ZEZHS3JxRkpiZEpVenJSTndSRFpxMGR6Q3dBMGE1RE0zZ0hDNHZISl9xQXR0TW1WbFZ6Ry1YNzAxTS1odngwU3pWV0k2azNpeXVxQkxadTR4RGRoUl9QY2k3R3daXzRKemVUT2M2Z2otcHc3T0xPbGlKZWgzS182Z2RYRFJtS0hYY3BtNk4wNFdCRGVKVmRxRE0yNkdjVnF5VlNGNEVsWTFXbGhqOENMUi1yQWtSQQ?oc=5)
+  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3UwbWFheDd4VURlVF80WUJUY043dlYtSGJnNGVvUTFNSURwSTJfVjRwNzhhbE4zSUI3OHFhQS1MWDBuQjdzSjBQaUZvRjVMZ0EtTUtPa3JwYkJITE5CYjd4b1NsN0VrQzIya3ljbjVscVJRVVU1OFlOWDgyeXBLWXY0UTQ1NzQ1VHBuT2Y5M3dBWFhnU09ZMlJjVGdGUEhLWkZwckp5Um5jVzhCa0Fxalp5MjNQRmE1WW5wTdIBwgFBVV95cUxQUDBpaXhxM3AydHB1ZEZHS3JxRkpiZEpVenJSTndSRFpxMGR6Q3dBMGE1RE0zZ0hDNHZISl9xQXR0TW1WbFZ6Ry1YNzAxTS1odngwU3pWV0k2azNpeXVxQkxadTR4RGRoUl9QY2k3R3daXzRKemVUT2M2Z2otcHc3T0xPbGlKZWgzS182Z2RYRFJtS0hYY3BtNk4wNFdCRGVKVmRxRE0yNkdjVnF5VlNGNEVsWTFXbGhqOENMUi1yQWtSQQ?oc=5)
 - **47** 🇺🇸 **New Jersey wind power outages** — Thousands of residents in New Jersey were left without power as damaging wind gusts swept across the state.
   - Angle: Thousands Without Power in New Jersey as Strong Wind Gusts Lash State · Show: downed power lines
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)

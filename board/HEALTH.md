@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 21:56 Vilnius
+# News board — Fri 18 Dec 22:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE5pWWk0WF9TOHB5czZkbGFZV0NGUGN6dWg1c0d0M0dMYjVTTllRM2tJNjNrbDAzRmo2YjRUblNDcW9kUTNvZDltbEhRUHlRdklOVWlZLThwbUo0UkJLc0hPTlk1N0pnWWtXY0JFd1F1RWVPd1FjVTltSEd4WQ?oc=5)
 - **57** 🇺🇸 **US measles outbreak death toll rises** — Indiana and Pennsylvania reported new measles-related deaths, bringing the total US death toll to 22 amid rising cases.
   - Angle: US Measles Death Toll Rises to 22 With New Deaths in Indiana and Pennsylvania · Show: health graphics · Next: updated CDC case numbers
-  - 79 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFQaDBKV2dJVktqU0F5SGxQdGZYaGVLc1Y2eXJ1QXRFSm1JSzBDYU80X2JMcklXWGVTaXgweXE1Rmlhc0xfbnJxRGZRSVJibmFBOWZJNGsySDRadHlYMWVucHdlMTFyR2d1T3ljTDU3cDZNUVAxNjZIdHFkTThuNzY0Y2l1dHg4cjk4NjVrMVQzbFNvNjNydXhMLXRpdw?oc=5)
+  - 79 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFQaDBKV2dJVktqU0F5SGxQdGZYaGVLc1Y2eXJ1QXRFSm1JSzBDYU80X2JMcklXWGVTaXgweXE1Rmlhc0xfbnJxRGZRSVJibmFBOWZJNGsySDRadHlYMWVucHdlMTFyR2d1T3ljTDU3cDZNUVAxNjZIdHFkTThuNzY0Y2l1dHg4cjk4NjVrMVQzbFNvNjNydXhMLXRpdw?oc=5)
 - **55** 🇺🇸 **Philadelphia measles exposure at CHOP** — The Philadelphia Department of Health issued warnings regarding a potential measles exposure at the Children's Hospital of Philadelphia.
   - Angle: Health Officials Warn of Possible Measles Exposure at Children's Hospital of Philadelphia · Show: hospital sign photos · Next: Health department exposure monitoring update
   - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3psSzFFUWUxdDJDRnBUZzZLN3JtMWIzdUw3VmtlQURDbnVIbEpQUjR3bThQWjNrbFdyVkVWNUxuei1NNk5RR1p6WVRjN3FKSHlTQXRDN3Q5UnBYbDBnWndDMEZuLWxGUHpRek1YS0JRSXZhTF83U1RZYXlBemdFMEViS2RmTlBxVnpMNjRDbDh5TmhWMlJHcm82ZnlFclJNMTRradIBqgFBVV95cUxNOWNGWXpWRDVEdWYzWFdsTFZEd0VzTEltV0xiMUVCYlA2bi16dkNYTWRxcHl2cEVzNDM3a250X2NTb3BySHowZFBvbTJSN244UjBmQ0dKM0RfSUxKa0NGcmtpMjVXQUV2VXBRNXllVnRUcmQ3TVdyV1RnTHFaRWc5Qk50WVZBNEpabEZIT1RqcWgyX29xRlpxUk1NNFFUSlNtWENLMExBT3pGQQ?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3psSzFFUWUxdDJDRnBUZzZLN3JtMWIzdUw3VmtlQURDbnVIbEpQUjR3bThQWjNrbFdyVkVWNUxuei1NNk5RR1p6WVRjN3FKSHlTQXRDN3Q5UnBYbDBnWndDMEZuLWxGUHpRek1YS0JRSXZhTF83U1RZYXlBemdFMEViS2RmTlBxVnpMNjRDbDh5TmhWMlJHcm82ZnlFclJNMTRradIBqgFBVV95cUxNOWNGWXpWRDVEdWYzWFdsTFZEd0VzTEltV0xiMUVCYlA2bi16dkNYTWRxcHl2cEVzNDM3a250X2NTb3BySHowZFBvbTJSN244UjBmQ0dKM0RfSUxKa0NGcmtpMjVXQUV2VXBRNXllVnRUcmQ3TVdyV1RnTHFaRWc5Qk50WVZBNEpabEZIT1RqcWgyX29xRlpxUk1NNFFUSlNtWENLMExBT3pGQQ?oc=5)
 - **55** 🇺🇸 **Indiana reports measles deaths as US toll hits 22** — Indiana reported two additional measles-related deaths, including an infant, bringing the total US death toll for 2026 to 22.
   - Angle: Indiana Reports Two Measles Deaths as US Toll Rises to 22 · Show: health lab photos · Next: CDC health advisory update
-  - 45 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFc1Y2tta1RtY255Q1hZODJsc3ktZ1dYOFYxZmszQ21LV3VLVkpQb1FUTEJMamlCYldWTWg0OXl6M1RnSkRMa0pjOFNaMXVUWTRlYzc0aHBOR3VNYXhjUmtLYzc5VWFnY2x0RHMzOHl6SVlNU3c0OE1vQ0FoSHd2MUhVT0NjN0dCRjVPeDczOC1za0Q3c016dEtR?oc=5)
+  - 45 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFc1Y2tta1RtY255Q1hZODJsc3ktZ1dYOFYxZmszQ21LV3VLVkpQb1FUTEJMamlCYldWTWg0OXl6M1RnSkRMa0pjOFNaMXVUWTRlYzc0aHBOR3VNYXhjUmtLYzc5VWFnY2x0RHMzOHl6SVlNU3c0OE1vQ0FoSHd2MUhVT0NjN0dCRjVPeDczOC1za0Q3c016dEtR?oc=5)
 - **53** 🇺🇸 **Pennsylvania and Indiana measles outbreak deaths** — Pennsylvania and Indiana report new measles deaths, bringing the national total to 20 amid a worsening outbreak.
   - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths, Bringing U.S. Total to 20 · Show: hospital exterior photos · Next: CDC weekly health update
   - 16 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)

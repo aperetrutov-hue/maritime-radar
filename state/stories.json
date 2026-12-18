@@ -4945,31 +4945,71 @@
   "breaking": false,
   "first_seen": "2026-12-18T17:10:52+00:00",
   "headlines": [
-   "Whale dies after becoming stranded on beach at Burton Bradstock"
+   "Whale dies after becoming stranded on beach at Burton Bradstock",
+   "Whale dies after becoming stranded on beach"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T17:10:52+00:00",
+  "last_seen": "2026-12-18T20:14:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nSGFGT0M5MV96aGRCbWh5TXBzbnVMQU1rUUxjVDdOa3VWVTIwN3VrN2U5bS03NXNXQmkxR1pzNmgwTWUzcGpUUDFrcWk4QUhsWjM4ZmtoTWd1ekpRanc?oc=5",
-   "published": "2026-12-18T16:44:18+00:00",
-   "title": "Whale dies after becoming stranded on beach at Burton Bradstock"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblc4THJXRlF6LS16aEVZNGxKQURDbFZ1MWhjMTRDcm5DWmZ3aWZoVDYwV05wb1JXV0RfSC1lT3RaT1NGWGdjN041LWk0bldMRW5FdzE1YWp0S2pUNEFGaURaTHBaalM1WEFwNU1MZ3dBbnEzel9TXzFGQlc5eGdWSFg2R2R5dzFXUlFlTzJlRXVBWk9ISUE?oc=5",
+   "published": "2026-12-18T16:44:22+00:00",
+   "title": "Whale dies after becoming stranded on beach"
   },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nSGFGT0M5MV96aGRCbWh5TXBzbnVMQU1rUUxjVDdOa3VWVTIwN3VrN2U5bS03NXNXQmkxR1pzNmgwTWUzcGpUUDFrcWk4QUhsWjM4ZmtoTWd1ekpRanc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblc4THJXRlF6LS16aEVZNGxKQURDbFZ1MWhjMTRDcm5DWmZ3aWZoVDYwV05wb1JXV0RfSC1lT3RaT1NGWGdjN041LWk0bldMRW5FdzE1YWp0S2pUNEFGaURaTHBaalM1WEFwNU1MZ3dBbnEzel9TXzFGQlc5eGdWSFg2R2R5dzFXUlFlTzJlRXVBWk9ISUE?oc=5",
   "names": [],
-  "one_line": "A whale died after becoming stranded on the beach at Burton Bradstock.",
+  "one_line": "A whale died after becoming stranded on a beach.",
   "recent": [
    {
     "published": "2026-12-18T16:44:18+00:00",
     "source": "BBC",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T16:44:22+00:00",
+    "source": "Yahoo",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "BBC"
+   "BBC",
+   "Yahoo"
   ],
-  "title": "Whale dies after becoming stranded on beach at Burton Bradstock",
+  "title": "Whale dies after becoming stranded on beach",
   "topic": "Whale strands on Burton Bradstock beach",
+  "us": false
+ },
+ "burtonport-ferry-christmas-surprise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T20:14:20+00:00",
+  "headlines": [
+   "Burtonport man stunned by ‘ferry’ special Christmas surprise!"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T20:14:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzJSdnVodENYalVncGpRR1IyNjVMS0lpYU5OS3hxN3VQNktIRk9VWlpBOHE1UkNSUkVJNHJHaWhuSkFXNFZGX0o1VzNhR1ZZMjFaRlctczNfLThyWkI2Sy1mMHRQN1lQRDB1QVNGdmZiRUpfeUVoSm00U0tqS3ZkOUd3MXZXa0ZrWVlIWXctQzBtVnIta3F0ME54RWh1VTd4czF6by1WNA?oc=5",
+   "published": "2026-12-18T19:00:27+00:00",
+   "title": "Burtonport man stunned by ‘ferry’ special Christmas surprise!"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzJSdnVodENYalVncGpRR1IyNjVMS0lpYU5OS3hxN3VQNktIRk9VWlpBOHE1UkNSUkVJNHJHaWhuSkFXNFZGX0o1VzNhR1ZZMjFaRlctczNfLThyWkI2Sy1mMHRQN1lQRDB1QVNGdmZiRUpfeUVoSm00U0tqS3ZkOUd3MXZXa0ZrWVlIWXctQzBtVnIta3F0ME54RWh1VTd4czF6by1WNA?oc=5",
+  "names": [],
+  "one_line": "A Burtonport man received a special ferry-themed Christmas surprise.",
+  "recent": [
+   {
+    "published": "2026-12-18T19:00:27+00:00",
+    "source": "Donegal Daily",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Donegal Daily"
+  ],
+  "title": "Burtonport man stunned by ‘ferry’ special Christmas surprise!",
+  "topic": "Burtonport ferry Christmas surprise",
   "us": false
  },
  "california-beach-person-search": {
@@ -9629,6 +9669,39 @@
   "topic": "Cottonwood head-on crash",
   "us": true
  },
+ "country-knolls-dui-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T20:14:20+00:00",
+  "headlines": [
+   "0.18% BAC Driver Cuffed After Two-Car Crash In Country Knolls: State Police"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T20:14:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLVNhU2RYLS14ZHRQS1ZCN0RwcWhhWGNHS2tTWGpSWkJiczd5LS1fWnNtSTRzRVhTQzVjU1dmR3dJQ1dKNGlEbnF5cGI0UUxrTXB4TkVlLUJDUkhIcERJOGJ5R3M4NDA5OU9SSnhJQmZDX1d2bGw5TmJ0NDNWTUk3cWFCLVZWLURJdXp5aDJCVmhIN01CaW03Rkd1c2hIUW5aZk05YVhKYnIzQW5MZ0E0WjR2aVIyUGF1cjhrX0JWWGdvQ3pkVlA4bzBHcTI?oc=5",
+   "published": "2026-12-18T19:29:10+00:00",
+   "title": "0.18% BAC Driver Cuffed After Two-Car Crash In Country Knolls: State Police"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLVNhU2RYLS14ZHRQS1ZCN0RwcWhhWGNHS2tTWGpSWkJiczd5LS1fWnNtSTRzRVhTQzVjU1dmR3dJQ1dKNGlEbnF5cGI0UUxrTXB4TkVlLUJDUkhIcERJOGJ5R3M4NDA5OU9SSnhJQmZDX1d2bGw5TmJ0NDNWTUk3cWFCLVZWLURJdXp5aDJCVmhIN01CaW03Rkd1c2hIUW5aZk05YVhKYnIzQW5MZ0E0WjR2aVIyUGF1cjhrX0JWWGdvQ3pkVlA4bzBHcTI?oc=5",
+  "names": [],
+  "one_line": "A driver with a high BAC was arrested by State Police after a two-car crash in Country Knolls.",
+  "recent": [
+   {
+    "published": "2026-12-18T19:29:10+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "0.18% BAC Driver Cuffed After Two-Car Crash In Country Knolls: State Police",
+  "topic": "Country Knolls DUI crash",
+  "us": true
+ },
  "coweta-county-student-detained": {
   "alerted": null,
   "big_sent": false,
@@ -13559,12 +13632,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 189,
+    "hours": 190,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.9,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72283
+    "views": 72297
    }
   ]
  },
@@ -17725,19 +17798,19 @@
   "eff": 50,
   "first_seen": "2026-12-17T20:10:45+00:00",
   "headlines": [
-   "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds",
    "Oil from the SS Jacob Luckenbach, a freighter that sank in 1953, is linked to hundreds of oiled birds on California beaches",
    "Shipwreck linked to hundreds of oil-covered birds on California coast",
    "Ship That Sank In 1953 Linked To Hundreds Of Oil-Covered Birds In California",
    "A ship sank off California in 1953 carrying 457,000 gallons of oil; its wreck was sealed in 2002, but 73",
-   "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds"
+   "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds",
+   "Hundreds of oily birds rescued along California coast linked to 1953 shipwreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:38:59+00:00",
+  "last_seen": "2026-12-18T20:14:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjZWYlIyUGxnbFk4cklUdEwzdGhyNHZKck8xdC1nSGU2ZGhNX3lVVHhjSkd1MVNKSUt0cGtLQVA1ZTQ2dndYTy16UnlUTGsxZTd0SlpZT3NYTVlwbjZlYVB6QWdKN1ByM3oyUDF2T2pOX0tuRFhKUE9oNVVKdWo0RFI0anB6Q2VlN0xzOHpSYkFacFVpQ2d0RHZaM2hHZw?oc=5",
-   "published": "2026-12-18T10:53:44+00:00",
-   "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds"
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZlBDV2Z2UmpSdnItUS1BVnRDUk8wekg0Y0pLLTgzUGROd0l4SHBCWEM0b2pESEdCYUhUenQwbUlXOGFqQmpvVjBxSTc0ZWJBOEpRRlNkdFNhbDFSTUFPSDFLNVJrNUplVkdVMtIBbEFVX3lxTFA2UGtBTjMxWXlNY3pSZklGSVlrR2wyYzFjTXlPcUZjWTJ4WHgwM3dvb1JYSmI0WDRRYVZrcTMyYzNmYlV4NTczX0MtdWJWSUYzZW9wWjgtaHo4OEZicVV1SmVqUGp5WmZvSWJ1aw?oc=5",
+   "published": "2026-12-18T18:22:35+00:00",
+   "title": "Hundreds of oily birds rescued along California coast linked to 1953 shipwreck"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjZWYlIyUGxnbFk4cklUdEwzdGhyNHZKck8xdC1nSGU2ZGhNX3lVVHhjSkd1MVNKSUt0cGtLQVA1ZTQ2dndYTy16UnlUTGsxZTd0SlpZT3NYTVlwbjZlYVB6QWdKN1ByM3oyUDF2T2pOX0tuRFhKUE9oNVVKdWo0RFI0anB6Q2VlN0xzOHpSYkFacFVpQ2d0RHZaM2hHZw?oc=5",
   "names": [],
@@ -17757,6 +17830,11 @@
     "published": "2026-12-18T10:53:44+00:00",
     "source": "FlipItMoney",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T18:22:35+00:00",
+    "source": "Sacramento Bee",
+    "trade": false
    }
   ],
   "score": 65,
@@ -17766,7 +17844,8 @@
    "The Desert Sun",
    "NDTV",
    "The Times of India",
-   "FlipItMoney"
+   "FlipItMoney",
+   "Sacramento Bee"
   ],
   "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds",
   "topic": "Shipwreck oil pollution affecting birds",
@@ -21299,6 +21378,39 @@
   "topic": "Superyacht refit comment",
   "us": false
  },
+ "jonesboro-fatal-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T20:14:20+00:00",
+  "headlines": [
+   "Woman killed in Jonesboro collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T20:14:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2YyOTRNWEJBMFE5NU45OEotU0NEeFNKUjk4Ym4wNVFaZzJFdVhKZmRFb0VLWlI4eUR1WEVOWnc4bjRvNXFmWEppSHk4NjdFZkVycTE3dWdYU1NmMFAtUzdSS2QxYzdubmpQZ3k4NktGSGRhUmhPS3kyakNFUFp2OGhzX28yUGlxSUpGWEFaY2toQjQ0Tjd4Y3g5a0VNRUt4QUhJ?oc=5",
+   "published": "2026-12-18T19:13:14+00:00",
+   "title": "Woman killed in Jonesboro collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2YyOTRNWEJBMFE5NU45OEotU0NEeFNKUjk4Ym4wNVFaZzJFdVhKZmRFb0VLWlI4eUR1WEVOWnc4bjRvNXFmWEppSHk4NjdFZkVycTE3dWdYU1NmMFAtUzdSS2QxYzdubmpQZ3k4NktGSGRhUmhPS3kyakNFUFp2OGhzX28yUGlxSUpGWEFaY2toQjQ0Tjd4Y3g5a0VNRUt4QUhJ?oc=5",
+  "names": [],
+  "one_line": "A woman was killed in a vehicle collision in Jonesboro.",
+  "recent": [
+   {
+    "published": "2026-12-18T19:13:14+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Woman killed in Jonesboro collision",
+  "topic": "Jonesboro fatal collision",
+  "us": true
+ },
  "jordan-porter-trial": {
   "alerted": null,
   "big_sent": false,
@@ -22334,36 +22446,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T16:07:37+00:00",
-  "brk_score": 35,
+  "brk_at": "2026-12-18T20:14:20+00:00",
+  "brk_score": 65,
   "first_seen": "2026-12-18T16:07:37+00:00",
   "headlines": [
-   "Korean mom, son rescued after night at sea"
+   "Korean mom, son rescued after night at sea",
+   "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T16:07:37+00:00",
+  "last_seen": "2026-12-18T20:14:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZGVzJTRl93aURDUm1rMHFfVEswZHNxeWxZRWJxemI2Z3Q3dUcyVlFHdERmdmE3MW15VVJEV0E5VWJsR3dqSXdPT2pwajZ3ekg5NGthbU0zaW1lbDJLQ3dTS0xpakF0cmc0c2pka2xjeDFzUm5TT1dxLWZOSklrcER3?oc=5",
-   "published": "2026-12-18T07:40:00+00:00",
-   "title": "Korean mom, son rescued after night at sea"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5",
+   "published": "2026-12-18T19:29:26+00:00",
+   "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report"
   },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZGVzJTRl93aURDUm1rMHFfVEswZHNxeWxZRWJxemI2Z3Q3dUcyVlFHdERmdmE3MW15VVJEV0E5VWJsR3dqSXdPT2pwajZ3ekg5NGthbU0zaW1lbDJLQ3dTS0xpakF0cmc0c2pka2xjeDFzUm5TT1dxLWZOSklrcER3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5",
   "names": [],
-  "one_line": "A Korean mother and her son were rescued after spending a night adrift at sea.",
+  "one_line": "A cruise ship altered its course to initiate a rescue operation for a person drifting at sea on a small boat.",
   "recent": [
    {
-    "published": "2026-12-18T07:40:00+00:00",
-    "source": "Manila Bulletin",
+    "published": "2026-12-18T19:29:26+00:00",
+    "source": "People.com",
     "trade": false
    }
   ],
-  "score": 35,
+  "score": 65,
   "sources": [
-   "Manila Bulletin"
+   "Manila Bulletin",
+   "People.com"
   ],
-  "title": "Korean mom, son rescued after night at sea",
+  "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
   "topic": "At-sea mother son rescue",
-  "us": false
+  "us": true
  },
  "korean-mother-son-snorkeling-rescue": {
   "alerted": null,
@@ -23161,24 +23275,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T17:50:43+00:00",
+  "brk_at": "2026-12-18T20:14:20+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-   "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
-   "Daily_Brief: #Ethiopians among 49 migrants on boat that sank off #Lampedusa, leaving 14 dead, including six children\n\nAddis Abeba – Fourteen migrants, including six children, have died after a boat carrying 49 people, among them Ethiopian nationals, from #Libya struck rocks and sank off the #Italian island of Lampedusa, while three others remain missing, the Italian coast guard said on Friday.\n\nhttps://addisstandard.com/brief/n-62214/",
-   "At least 14 killed after migrant boat smashes into rocks & sinks off coast of Italy as rescuers scour sea for survivors",
-   "14 migrants killed in boat sinking off Italy",
-   "At least 15 migrants, including seven children, die as dinghy hits rocks off Lampedusa"
+   ">>>ANSA/15 women and 7 children die in migrant-boat wreck off Lampedusa",
+   "At least 15 people drown after migrant boat capsizes off Lampedusa on Mediterranean route from Libya",
+   "At least 16 migrants, including 8 children, killed in shipwreck off Italian island",
+   "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
+   "Shipwreck Kills 15 Migrants Off Italy's Lampedusa Island",
+   "Lampedusa Shipwreck Kills at Least 14 Migrants Off Italy"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T17:50:43+00:00",
+  "last_seen": "2026-12-18T20:14:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVBIbkxxam52OGwzZUxhOHo0bTJYNjRFUkdlT1RFS05zM21hSnFMSkF1SWp3U0hrNUZFOTJqVkw2MWRFYWwzUUVNa1FHQ1ZjS3RXdWRINlQzODFtZnZlcS1KQzFIejBESzliUXM5UzVoc1EwRzFMU1RRWHhjT3NlMWNPUm5rVEFfMjZQZTNWNWg1THR1RlBuWENIQU92ZGk4SDVYSG5zU0I4dnR5RXgzSjRXdnVGaWtGMzJ5cjI0UkzSAcABQVVfeXFMTlVQSG5McWpudjhsM2VMYTh6NG0yWDY0RVJHZU9URUtOczNtYUpxTEpBdUlqd1NIazVGRTkyalZMNjFkRWFsM1FFTWtRR0NWY0t0V3VkSDZUMzgxbWZ2ZXEtSkMxSHowREs5YlFzOVM1aHNRMEcxTFNUUVh4Y09zZTFjT1Jua1RBXzI2UGUzVjVoNUx0dUZQblhDSEFPdmRpOEg1WEhuc1NCOHZ0eUV4M0o0V3Z1RmlrRjMyeXIyNFJM?oc=5",
-   "published": "2026-12-18T17:32:07+00:00",
-   "title": "At least 15 migrants, including seven children, die as dinghy hits rocks off Lampedusa"
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcGdobjFhRXFSTm1WUG5tN1YwUWFMYVZEYTVOcTNldjBFdGhkclNtUVZCTS14Sy0yNWVfTjlmcGpiT3JTdlJtaUoxcnNtcnFEYzF2bzJrR203ekJveWhrRlNTTlNQdy1hSW16T2Y5c2NVanJzZFh5blV2VGlkS3Z0S2pYaG4xM0FXbzg1RkhrUlc4Zk9XR1BHT01uR2xqNnhlbVI5R25CeWxfbmE3cFk5TjN2UlVmdmd2bkxzeHF1Tkl2dTFpZjBIZ0h1d2FLdHJMSGNFUzhrdDRSVFVzbGwxeDFkUlR4UklhdjFfSU1KZGd6OGtXd1hZVk5aR2FVVUFsenBSVlJoVk8?oc=5",
+   "published": "2026-12-18T18:14:32+00:00",
+   "title": ">>>ANSA/15 women and 7 children die in migrant-boat wreck off Lampedusa"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREhwZm5wZFRZR19TWUVNRXVZUjJrZzNoeGV4UHZZNmc1ZHE5YXBBZ0s4WTdxd0FCSnJySDVReXY1YUNvSDQySUpCclRsdzJqaEFtTm9tX29BR0lmVWJZdV9nWnZyOFdNZjVWbkxweU5RRVFfYkVRTWZDemM0VTYxSGNSc0pMSVg5SnFTSUVKNjdYWXFBVS1LOU9JbFFqMmxIcGg4MjNBVTg0S0thQkVNS180MEtlNmliSHZn?oc=5",
   "names": [],
@@ -23210,11 +23324,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-18T08:06:00+00:00",
-    "source": "The Sun",
-    "trade": false
-   },
-   {
     "published": "2026-12-18T13:20:52+00:00",
     "source": "Operativ Məlumat Mərkəzi",
     "trade": false
@@ -23222,6 +23331,36 @@
    {
     "published": "2026-12-18T17:32:07+00:00",
     "source": "Social News XYZ",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T18:14:32+00:00",
+    "source": "ANSA",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T16:40:03+00:00",
+    "source": "DW.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T17:08:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T15:29:27+00:00",
+    "source": "News-Press NOW",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T15:23:27+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T15:24:39+00:00",
+    "source": "Demokratis.co.id",
     "trade": false
    }
   ],
@@ -23234,7 +23373,13 @@
    "Facebook",
    "The Sun",
    "Operativ Məlumat Mərkəzi",
-   "Social News XYZ"
+   "Social News XYZ",
+   "ANSA",
+   "DW.com",
+   "New York Post",
+   "News-Press NOW",
+   "cwibc.co.id",
+   "Demokratis.co.id"
   ],
   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
   "topic": "Lampedusa migrant shipwreck deaths",
@@ -23846,40 +23991,6 @@
   "title": "345 passengers rescued from grounded vessel in Leyte",
   "topic": "Vessel grounded in Leyte",
   "us": false
- },
- "lhsaa-football-championship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmI2S0RfdXF5QTFPS1ZLMlRLV0RCSkJjQXVIR09PUEJpOVdOUXpPXzRLYmRzQUNHZ3RDTFN0c0tzUDlZQkthZTQwRVhPeURYZ2VnbER0U0ctSHcwdS1FSU9fMzluS1FNMGlnMDg4UUVnb1ZrNDlmOXhNZ2RKTm40UFhJd1NDcXlPNFhGd2hsRWpjb3J4aFl0eVdmWkJoTHp5?oc=5",
-   "published": "2026-12-11T17:30:00+00:00",
-   "title": "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmI2S0RfdXF5QTFPS1ZLMlRLV0RCSkJjQXVIR09PUEJpOVdOUXpPXzRLYmRzQUNHZ3RDTFN0c0tzUDlZQkthZTQwRVhPeURYZ2VnbER0U0ctSHcwdS1FSU9fMzluS1FNMGlnMDg4UUVnb1ZrNDlmOXhNZ2RKTm40UFhJd1NDcXlPNFhGd2hsRWpjb3J4aFl0eVdmWkJoTHp5?oc=5",
-  "names": [],
-  "one_line": "University Lab is set to face Calvary Baptist for the LHSAA Division III Select Title at Caesars Superdome.",
-  "recent": [
-   {
-    "published": "2026-12-11T17:30:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "University Lab to Face Calvary Baptist for LHSAA Division III Select Title at Caesars Superdome",
-  "topic": "LHSAA football championship",
-  "us": true
  },
  "liberty-county-fatal-car-crash": {
   "alerted": null,
@@ -26906,28 +27017,30 @@
   "breaking": false,
   "first_seen": "2026-12-18T11:50:15+00:00",
   "headlines": [
-   "Pilot made no distress call in Mississippi plane crash that killed 6 family members: NTSB"
+   "Pilot made no distress call in Mississippi plane crash that killed 6 family members: NTSB",
+   "NTSB preliminary report reveals new details in deadly Horn Island plane crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:50:15+00:00",
+  "last_seen": "2026-12-18T20:14:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-   "published": "2026-12-18T00:21:00+00:00",
-   "title": "Pilot made no distress call in Mississippi plane crash that killed 6 family members: NTSB"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGlveTg1TWt6YVpfYS1mVDhNTFRCSmJsLXdSN3NxSWtlOVY4VmFVWWN0ZEdMbHpUQWdGZHE0SktpTG9waFFlR2JWWmZRT0NkQS1nVWhyY2hpREd1d3YxdUF3XzktUmFYLWZaWDl2cHdhVWtFYVU3cjAzNVIwQWFUZUdud1pKbzdaWlphYzNDdTVWakRtV3Mtd0NvaGRKRi1WNWs0?oc=5",
+   "published": "2026-12-18T20:01:27+00:00",
+   "title": "NTSB preliminary report reveals new details in deadly Horn Island plane crash"
   },
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
   "names": [],
   "one_line": "The NTSB reported that the pilot made no distress call before a Mississippi plane crash that killed six family members.",
   "recent": [
    {
-    "published": "2026-12-18T00:21:00+00:00",
-    "source": "New York Post",
+    "published": "2026-12-18T20:01:27+00:00",
+    "source": "WXXV News 25",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "New York Post"
+   "New York Post",
+   "WXXV News 25"
   ],
   "title": "Pilot made no distress call in Mississippi plane crash that killed 6 family members: NTSB",
   "topic": "Mississippi plane crash NTSB",
@@ -29487,6 +29600,41 @@
   "topic": "New Shannon flight and Ryder Cup",
   "us": true
  },
+ "new-york-water-main-sinkhole": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T20:14:20+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-18T20:14:20+00:00",
+  "headlines": [
+   "Sinkhole wrecks New York street after water main break tears up neighborhood"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T20:14:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3Rrb250cmwzc3ZPMmQtUkRhbVM0UTg2a2s0MXRoSFBueDRxVTRUYllqZ3UzUjVGRDhuRVh4djAxckVqVFlaRDBMLVM1QkxoTlEwWWZRVF9sa3U4a0FYdnIyeDYyUy1sd1l4SEJHTi15Sms3Y1RJLW5rREE1d09LNThOTEEtUUMycVdWVmI3MmNwLWUtSkI5VHpZTE50OVhQUzNYZFRkV2JKOFpybEJBelk3T0kzclc2ZXZ2azQxQ2tab1pWOV9BRVpnRzlzQQ?oc=5",
+   "published": "2026-12-18T17:28:55+00:00",
+   "title": "Sinkhole wrecks New York street after water main break tears up neighborhood"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3Rrb250cmwzc3ZPMmQtUkRhbVM0UTg2a2s0MXRoSFBueDRxVTRUYllqZ3UzUjVGRDhuRVh4djAxckVqVFlaRDBMLVM1QkxoTlEwWWZRVF9sa3U4a0FYdnIyeDYyUy1sd1l4SEJHTi15Sms3Y1RJLW5rREE1d09LNThOTEEtUUMycVdWVmI3MmNwLWUtSkI5VHpZTE50OVhQUzNYZFRkV2JKOFpybEJBelk3T0kzclc2ZXZ2azQxQ2tab1pWOV9BRVpnRzlzQQ?oc=5",
+  "names": [],
+  "one_line": "A water main break tore up a New York neighborhood and caused a large sinkhole.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:28:55+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Sinkhole wrecks New York street after water main break tears up neighborhood",
+  "topic": "New York water main sinkhole",
+  "us": true
+ },
  "nextfloat-project-med-wind": {
   "alerted": null,
   "big_sent": false,
@@ -30962,7 +31110,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 151,
+    "hours": 152,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32907,12 +33055,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 68,
+    "hours": 69,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.8,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 114434
+    "views": 115100
    }
   ]
  },
@@ -33822,6 +33970,39 @@
   ],
   "title": "Poinsettias: surprising secrets about the Christmas plant",
   "topic": "Poinsettia plant facts",
+  "us": false
+ },
+ "points-north-landing-plane-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T20:14:20+00:00",
+  "headlines": [
+   "Wrong grease led to plane crash at Points North Landing airport"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T20:14:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbklyYXNsZ2trU3AtekhaWFZ2M09wMXRZbWlHX1VPRTdYeTdFanlJYmpkMlZWSUZld1R5RVdKVkRpQWw0cFVKc3poOGJ1WEdFd1Jnbk5zRkU3bEtqRmhZdjBla1ZqYzQ3U2dwQm1aSkVfdVRvS3p3RGUydlFOTkU2ZGxsS2NLNTRKVVBUUm13X25NOWFKTGdQLQ?oc=5",
+   "published": "2026-12-18T19:35:07+00:00",
+   "title": "Wrong grease led to plane crash at Points North Landing airport"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbklyYXNsZ2trU3AtekhaWFZ2M09wMXRZbWlHX1VPRTdYeTdFanlJYmpkMlZWSUZld1R5RVdKVkRpQWw0cFVKc3poOGJ1WEdFd1Jnbk5zRkU3bEtqRmhZdjBla1ZqYzQ3U2dwQm1aSkVfdVRvS3p3RGUydlFOTkU2ZGxsS2NLNTRKVVBUUm13X25NOWFKTGdQLQ?oc=5",
+  "names": [],
+  "one_line": "An investigation revealed wrong grease led to a plane crash at Points North Landing airport.",
+  "recent": [
+   {
+    "published": "2026-12-18T19:35:07+00:00",
+    "source": "paNOW",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "paNOW"
+  ],
+  "title": "Wrong grease led to plane crash at Points North Landing airport",
+  "topic": "Plane crash investigation",
   "us": false
  },
  "poisoned-breath-report": {
@@ -38381,40 +38562,6 @@
   "topic": "Court attack medical emergency",
   "us": false
  },
- "sidi-kerir-oil-terminal-resumes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-11T19:59:57+00:00",
-  "headlines": [
-   "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:59:57+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
-   "published": "2026-12-11T19:21:07+00:00",
-   "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude"
-  },
-  "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
-  "names": [],
-  "one_line": "Oil loading operations have resumed at Egypt's Sidi Kerir terminal after a brief idle period.",
-  "recent": [
-   {
-    "published": "2026-12-11T19:21:07+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-  "topic": "Sidi Kerir oil terminal operations resume",
-  "us": true
- },
  "silver-muse-mumbai-cruise-season": {
   "alerted": null,
   "big_sent": false,
@@ -39409,42 +39556,6 @@
   "topic": "SS Morro Castle memorial dedication",
   "us": true
  },
- "ss-mount-temple-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSFQtSVRSaUFrbjJYdXBTbG9ieFc3RFlaanY3MnFXN21oWUhwbUNyUkxyRVJVaXMyVl9CMFhhSU5oazhXMUJjYm1aVGZPT1NuemRtbEhkUzR3V3hkT2I3NmZvb1A1aGM1QmpuV2MwQm5veVVscUd4M3Nsd1ZfZkNMVEtRVVc1RnRDdVNsdjAzSmhHaDFKX05BckZXZHBOQ2xHNGw5QWlqWjNHTU5sclJBT19wcXFtbkdyYlQtWEl5UU9kMjNqdGVXMlV2SHZod0RkdDJIQTNBRFFVWU9lMXhQUDQ4UV9KVUI3cDNCcm55Z0ltLU5iT2F1S0I1cThGTkR0QldTX2dIcUxLZWhTakZlUnN2NzFRX2s3TzV1ZU9HWERtaGp3enJ0M1hwMXlTYWFtd0FuMUtGck83YkpUWEpIUEt1NTBkeE9rQWtoMDdGWk5NTTkyWFpNaW9hOFNaV1BPaDEwWjMybzZqbmRHcDdUNlFGV1RVRHhVbHc1SGVraWRlT0VEdWpZ0gGMA0FVX3lxTE5tUE9Xc0VoZkh1VWV3MDVQX2dyN1dRR1pmdEIzcjhZZ2R1cmFzblFyTkJSaWRSMW1RektDcU0xRkxaejA0eTJ5NkFQb3daNEViRElXWDFsOW5JR0sxWlQwNU9jcnpmc3JURXpySDAycTU1bUxEZWtfcE4zdDhSMHZCSVpEZE8yNzZ0eUZsSUJmNHh1U20td2w1NWotT2ZXRWhCV2lXX0M1X0tLVF9fbGp5ZDhrTVZoVWFjTGx3VnJKZ1BvRDVLNEEtSUQwbjJ3d254TXBfMWJ6MGdNVm9UVkJtWWd3NVoyQjdsSGxWTkxXWEFKcm5NOVJtaURCMUtyckM1dlFBenpCOEFnQlZLNTJxeFpmamh0Szd3WTVsTlI4Y0FVWXdVclptMlViVnlqeF9YTGYxTl9FN1JsWVVsVmFiRU5LUWRVRkNjMEVvYThULWs3VXlORV9NZ2dOS0UxTVlqVEY1bzdXTmRvTVpwb1lrQ2F0UWFBazhOZHlsaTdMLWgzekdOTXZKTk1wWA?oc=5",
-   "published": "2026-12-11T19:08:00+00:00",
-   "title": "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSFQtSVRSaUFrbjJYdXBTbG9ieFc3RFlaanY3MnFXN21oWUhwbUNyUkxyRVJVaXMyVl9CMFhhSU5oazhXMUJjYm1aVGZPT1NuemRtbEhkUzR3V3hkT2I3NmZvb1A1aGM1QmpuV2MwQm5veVVscUd4M3Nsd1ZfZkNMVEtRVVc1RnRDdVNsdjAzSmhHaDFKX05BckZXZHBOQ2xHNGw5QWlqWjNHTU5sclJBT19wcXFtbkdyYlQtWEl5UU9kMjNqdGVXMlV2SHZod0RkdDJIQTNBRFFVWU9lMXhQUDQ4UV9KVUI3cDNCcm55Z0ltLU5iT2F1S0I1cThGTkR0QldTX2dIcUxLZWhTakZlUnN2NzFRX2s3TzV1ZU9HWERtaGp3enJ0M1hwMXlTYWFtd0FuMUtGck83YkpUWEpIUEt1NTBkeE9rQWtoMDdGWk5NTTkyWFpNaW9hOFNaV1BPaDEwWjMybzZqbmRHcDdUNlFGV1RVRHhVbHc1SGVraWRlT0VEdWpZ0gGMA0FVX3lxTE5tUE9Xc0VoZkh1VWV3MDVQX2dyN1dRR1pmdEIzcjhZZ2R1cmFzblFyTkJSaWRSMW1RektDcU0xRkxaejA0eTJ5NkFQb3daNEViRElXWDFsOW5JR0sxWlQwNU9jcnpmc3JURXpySDAycTU1bUxEZWtfcE4zdDhSMHZCSVpEZE8yNzZ0eUZsSUJmNHh1U20td2w1NWotT2ZXRWhCV2lXX0M1X0tLVF9fbGp5ZDhrTVZoVWFjTGx3VnJKZ1BvRDVLNEEtSUQwbjJ3d254TXBfMWJ6MGdNVm9UVkJtWWd3NVoyQjdsSGxWTkxXWEFKcm5NOVJtaURCMUtyckM1dlFBenpCOEFnQlZLNTJxeFpmamh0Szd3WTVsTlI4Y0FVWXdVclptMlViVnlqeF9YTGYxTl9FN1JsWVVsVmFiRU5LUWRVRkNjMEVvYThULWs3VXlORV9NZ2dOS0UxTVlqVEY1bzdXTmRvTVpwb1lrQ2F0UWFBazhOZHlsaTdMLWgzekdOTXZKTk1wWA?oc=5",
-  "names": [
-   "SS Mount Temple"
-  ],
-  "one_line": "A Canadian fossil expert hopes to locate the 1916 WWI shipwreck SS Mount Temple.",
-  "recent": [
-   {
-    "published": "2026-12-11T19:08:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Times of India"
-  ],
-  "title": "Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipwreck carrying 75-million-year-old d",
-  "topic": "SS Mount Temple fossil search",
-  "us": false
- },
  "ss-united-states-reef": {
   "alerted": "2026-12-03T07:43:01+00:00",
   "big_sent": true,
@@ -39624,42 +39735,6 @@
   ],
   "title": "Snow winds down this evening | St. Louis forecast",
   "topic": "St. Louis snow forecast",
-  "us": true
- },
- "st-scholastica-hannan-soccer": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhEcEdwVEQ1V2dHbHl1WTd3QUJteFlpN25La3hoUU5jZ21yaF9SNE1nN0dLbjBkMmdKVTM5SW82SXlMSzZwc2FDekVUTzhpRFpFcmFESTA5S0Z2M3hTc0VQeXY2ZkxVZ3MxUGVQRmhBWFJxMXVKVzBQZGxxZ3o3Tl9oMHRHY2pvY2RLaV9YOXVIOXlIVVhZeHdRd1NyUQ?oc=5",
-   "published": "2026-12-11T11:24:00+00:00",
-   "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhEcEdwVEQ1V2dHbHl1WTd3QUJteFlpN25La3hoUU5jZ21yaF9SNE1nN0dLbjBkMmdKVTM5SW82SXlMSzZwc2FDekVUTzhpRFpFcmFESTA5S0Z2M3hTc0VQeXY2ZkxVZ3MxUGVQRmhBWFJxMXVKVzBQZGxxZ3o3Tl9oMHRHY2pvY2RLaV9YOXVIOXlIVVhZeHdRd1NyUQ?oc=5",
-  "names": [
-   "Lola Koenig"
-  ],
-  "one_line": "St. Scholastica edges defending champion Hannan 1-0 on Lola Koenig's stoppage-time goal.",
-  "recent": [
-   {
-    "published": "2026-12-11T11:24:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
-  "topic": "St. Scholastica soccer win",
   "us": true
  },
  "standish-suv-school-bus-crash": {
@@ -41218,40 +41293,6 @@
   ],
   "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules",
   "topic": "Tempe railway safety staff shortages",
-  "us": false
- },
- "tenerife-beach-choking-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFFsN0NtM3J4Y3Z0anVYLVlVdUdnR1lpc20tY1hUaXZYQzZhSmQtYWJpQjRyZ3pRS2w0MVpkc0c5bEhOalUtMFoxWEZaNDNja2xsVlpYd3VhU1BNcFFwVHB6c3hBd0RzbVBlYlQwelhhSkxWNmRnVm8zbVE1Y1BYNXdBV2JEd3RR?oc=5",
-   "published": "2026-12-11T10:12:00+00:00",
-   "title": "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFFsN0NtM3J4Y3Z0anVYLVlVdUdnR1lpc20tY1hUaXZYQzZhSmQtYWJpQjRyZ3pRS2w0MVpkc0c5bEhOalUtMFoxWEZaNDNja2xsVlpYd3VhU1BNcFFwVHB6c3hBd0RzbVBlYlQwelhhSkxWNmRnVm8zbVE1Y1BYNXdBV2JEd3RR?oc=5",
-  "names": [],
-  "one_line": "Remote emergency help saved a choking one-year-old British girl at a Tenerife beach restaurant.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:12:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Remote Emergency Help Saves Choking One-Year-Old British Girl at Tenerife Beach Restaurant",
-  "topic": "Tenerife beach choking rescue",
   "us": false
  },
  "terminator-2-critical-praise": {
@@ -44091,12 +44132,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 188,
+    "hours": 189,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.7,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 107319
+    "views": 107386
    }
   ]
  },
@@ -44782,42 +44823,6 @@
   ],
   "title": "Virgin Gorda boat collision leaves captain seriously injured",
   "topic": "Virgin Gorda boat collision injury",
-  "us": false
- },
- "virgin-gorda-yacht-harbour-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T19:59:57+00:00",
-  "brk_score": 40,
-  "eff": -20,
-  "first_seen": "2026-12-11T19:59:57+00:00",
-  "headlines": [
-   "Marine Safety Investigation Underway into Virgin Gorda Yacht Harbour Collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:59:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOendLTXdkRVNUcy1BdEx6cWdtdzR4MDN1VkpNczhQTGVyUEZRbEh1dVllcERUTVVpWFBUVE5kSF96ZmpyUmh3OEVVZW9lNDgzUFBJS2x1VTZlbERNaTJ5eWZlYVRBYmxzaTlVYnFpRDRBVEtvUm9mRG93NndCYXFhVzZVU05JV0FnZWgwYTM4Wkx2c0VobHZKRw?oc=5",
-   "published": "2026-12-11T19:00:45+00:00",
-   "title": "Marine Safety Investigation Underway into Virgin Gorda Yacht Harbour Collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOendLTXdkRVNUcy1BdEx6cWdtdzR4MDN1VkpNczhQTGVyUEZRbEh1dVllcERUTVVpWFBUVE5kSF96ZmpyUmh3OEVVZW9lNDgzUFBJS2x1VTZlbERNaTJ5eWZlYVRBYmxzaTlVYnFpRDRBVEtvUm9mRG93NndCYXFhVzZVU05JV0FnZWgwYTM4Wkx2c0VobHZKRw?oc=5",
-  "names": [],
-  "one_line": "A marine safety investigation is underway following a collision at Virgin Gorda Yacht Harbour.",
-  "recent": [
-   {
-    "published": "2026-12-11T19:00:45+00:00",
-    "source": "GOV.VG",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "GOV.VG"
-  ],
-  "title": "Marine Safety Investigation Underway into Virgin Gorda Yacht Harbour Collision",
-  "topic": "Virgin Gorda yacht harbour collision",
   "us": false
  },
  "visund-platform-fire-restart-delay": {
@@ -45678,40 +45683,6 @@
   "topic": "Water rescue near Williamsburg Bridge",
   "us": true
  },
- "wilmington-pedestrian-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "Pedestrian dies after downtown Wilmington crash; 18-year-old charged"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T19:40:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWdteVRURjNLWEpVNVR3dlg5WEQybHBxLXpQVzhRVUJVbVc4MzdjSjVhc2JibnRlTWhobVU0b3Vfd0lfU3pocWZwLUItN1VKX0VsV0hBUDJZU19pd3hJWVo0OVdXWU9nWEhvektCdTBJYmRGUXAtZHBMeHpOZHQtQ3g2VVVPRURVYVZzVXpPSXVNZlNRbFg4?oc=5",
-   "published": "2026-12-11T18:51:50+00:00",
-   "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWdteVRURjNLWEpVNVR3dlg5WEQybHBxLXpQVzhRVUJVbVc4MzdjSjVhc2JibnRlTWhobVU0b3Vfd0lfU3pocWZwLUItN1VKX0VsV0hBUDJZU19pd3hJWVo0OVdXWU9nWEhvektCdTBJYmRGUXAtZHBMeHpOZHQtQ3g2VVVPRURVYVZzVXpPSXVNZlNRbFg4?oc=5",
-  "names": [],
-  "one_line": "A pedestrian died following a downtown Wilmington crash and an 18-year-old was charged.",
-  "recent": [
-   {
-    "published": "2026-12-11T18:51:50+00:00",
-    "source": "WWAYTV3",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "WWAYTV3"
-  ],
-  "title": "Pedestrian dies after downtown Wilmington crash; 18-year-old charged",
-  "topic": "Wilmington pedestrian crash",
-  "us": true
- },
  "wilson-county-highway-109-crash": {
   "alerted": null,
   "big_sent": false,
@@ -46554,43 +46525,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 30,
+    "hours": 31,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.3,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 44641
-   }
-  ]
- },
- "yt-cruise-line-terminology-guide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -11,
-  "first_seen": "2026-12-11T19:31:11+00:00",
-  "headlines": [],
-  "hot": null,
-  "kind": "evergreen",
-  "last_seen": "2026-12-11T19:31:11+00:00",
-  "link": "https://youtu.be/xiI7_LHIeDk",
-  "names": [],
-  "one_line": "An informative guide explaining five common cruise line terms that often confuse first-time passengers.",
-  "recent": [],
-  "score": 49,
-  "sources": [],
-  "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-  "topic": "Cruise line terminology guide",
-  "us": false,
-  "yt": [
-   {
-    "channel": "Embrace Today",
-    "hours": 239,
-    "id": "xiI7_LHIeDk",
-    "published": "2026-12-03T21:14:01+00:00",
-    "ratio": 3.0,
-    "title": "Cruise Line Secret Language: 5 Terms That Confuse First-Time Cruisers",
-    "views": 115094
+    "views": 45154
    }
   ]
  },
@@ -46659,21 +46599,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 197,
+    "hours": 198,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 89743
+    "views": 89850
    },
    {
     "channel": "Unreal Zone",
-    "hours": 53,
+    "hours": 54,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 64997
+    "views": 65098
    },
    {
     "channel": "Unreal Zone",
@@ -46708,21 +46648,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 125,
+    "hours": 126,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 156258
+    "views": 156578
    },
    {
     "channel": "Unreal Zone",
-    "hours": 5,
+    "hours": 6,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
-    "ratio": 1.3,
+    "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 62923
+    "views": 66473
    },
    {
     "channel": "Unreal Zone",
@@ -46760,12 +46700,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 126,
+    "hours": 127,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.2,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 314257
+    "views": 314994
    }
   ]
  },
@@ -46791,12 +46731,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 201,
+    "hours": 202,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 24.3,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 89878
+    "views": 89995
    }
   ]
  },
@@ -46821,12 +46761,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 31,
+    "hours": 32,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.5,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 65402
+    "views": 65908
    }
   ]
  },
