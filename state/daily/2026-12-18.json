@@ -1,5 +1,5 @@
 {
- "ai_calls": 557,
+ "ai_calls": 565,
  "alerts": [],
  "blocked": [
   {
@@ -476,6 +476,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ukraine strikes Kerch Bridge again, disrupting rail traffic to Crimea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Captain missing, fire aboard ship in Romanian waters after suspected drone strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?"
   }
  ],
  "items": [
