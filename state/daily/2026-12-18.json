@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 191,
  "alerts": [],
  "blocked": [
   {
@@ -745,6 +745,48 @@
    "story": "coast-guard-cocaine-seizure-300000",
    "title": "Coast Guard surpasses 330,000-pound cocaine interdiction milestone in Operation Pacific Viper",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nassau-suffolk-pedestrian-crash",
+   "title": "2 pedestrians struck, killed by vehicles in Nassau and Suffolk, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet that crashed in Florida avoided worst weather but turned into turbulence and ice: NTSB",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Report Reveals Crew Reports Of Ice And Turbulence Before Fatal Learjet Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "florida-learjet-crash-report",
+   "title": "Florida Learjet crash: Pilots warned of 'nasty' weather before jet plunged to ground, killing 9",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "meth-seizure-cosmetic-boxes",
+   "title": "Record seizure of 781kg of meth found hidden inside cosmetic gift boxes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "eddie-aikau-surf-competition",
+   "title": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves",
+   "us": false
   }
  ],
  "morning_sent": false,
