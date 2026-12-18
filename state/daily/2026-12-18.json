@@ -1,5 +1,5 @@
 {
- "ai_calls": 292,
+ "ai_calls": 293,
  "alerts": [],
  "blocked": [
   {
@@ -1306,6 +1306,27 @@
    "story": "saudi-linked-tanker-sinks-djibouti",
    "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dca-mid-air-crash-safety",
+   "title": "Kan. lawmakers celebrate passage of aviation safety reform bill based on DC midair collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ponza-ferry-incident",
+   "title": "Incident involving the ferryboat in Ponza: ANCI Lazio’s solidarity with the Mayor and the island community",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-20-hinds-county-truck-crash",
+   "title": "18-wheeler crashes on I-20 in Hinds County",
+   "us": true
   }
  ],
  "morning_sent": true,
