@@ -9024,6 +9024,33 @@
   "topic": "Coast Guard smuggling boat Biscayne",
   "us": true
  },
+ "coast-guard-smuggling-myanmar": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T03:10:43+00:00",
+  "headlines": [
+   "Coast Guard foils fertiliser smuggling to Myanmar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T03:10:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jN2JXTXhLa3dlelZtOGQ1amRrYlUtT2NGTkFsLTNUSG5mZzRMZFo1SGNUZklGaWVfRjJuM0lKYWRpelkyanNpMVN1Yy01SC1BTldKZlllOGlmVkdiUWNXRWtNcDlpd1pQQzNSZHpNSUxOLW5B?oc=5",
+   "published": "2026-12-17T11:44:00+00:00",
+   "title": "Coast Guard foils fertiliser smuggling to Myanmar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jN2JXTXhLa3dlelZtOGQ1amRrYlUtT2NGTkFsLTNUSG5mZzRMZFo1SGNUZklGaWVfRjJuM0lKYWRpelkyanNpMVN1Yy01SC1BTldKZlllOGlmVkdiUWNXRWtNcDlpd1pQQzNSZHpNSUxOLW5B?oc=5",
+  "names": [],
+  "one_line": "Coast Guard foils fertiliser smuggling attempt to Myanmar.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "Coast Guard foils fertiliser smuggling to Myanmar",
+  "topic": "Coast guard smuggling interception",
+  "us": false
+ },
  "coast-guard-vessel-drug-transport-ecuador": {
   "alerted": null,
   "big_sent": false,
@@ -12511,21 +12538,22 @@
   "eff": 75,
   "first_seen": "2026-12-17T01:46:07+00:00",
   "headlines": [
-   "Search underway for person overboard from cruise ship off East Coast"
+   "Search underway for person overboard from cruise ship off East Coast",
+   "Coastguard no longer involved in search for person overboard from cruise ship off East Coast"
   ],
-  "hot": null,
-  "last_seen": "2026-12-17T01:46:07+00:00",
+  "hot": "east-coast-cruise-passenger-overboard",
+  "last_seen": "2026-12-18T03:10:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm8wOGcwem5uUEZSV3lLTC1GVnNtTHRPYlBOWkp2dWs4LWVxNlUwTXp3Y0lTbHZ4VDc5bUZBNFliZEVOZE5JTFJkOUNxbGExNndEWVhkSWRvU2N3N2MyRUVNazFvNi1uM0JnUU9jWkd3UVB0ckJIX3dIdVhhdEEtUHNoUG44Q3RHS2kzRXg3cE1EY05aOFBtRzl4bFN6ZENhcjJqV01RVl92WmMtRkRQN0JTaHJWbWMyTlYyNlVR?oc=5",
-   "published": "2026-12-17T01:07:23+00:00",
-   "title": "Search underway for person overboard from cruise ship off East Coast"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWHpDdWVIMVJicjhDX0hRcHkxb2p5U0EtZzZiWFVxb1E1OWtWWlN1TG1tT0lMZF9TblcxdXZyU25ydUdwQ2RMTG1tWXc1cUFDb2tjaFVGb01MMHhKcjUzTjBsdllocVN5Qkt2ZGFBMXdjUXlNZlo2U0VTY0UwQXRfQzRnSFNKXzBNZFcxNU1mTHc1bmtNNkk3OGhfNHNycy10SUpfTklSbFphMVk0UE8xZ2JwQVM2bjZRLWptZWhFeTR5SUs3SGlYVVI5WmVIS1JWV1RPcUFGbGRaSmt5aHc?oc=5",
+   "published": "2026-12-18T02:44:39+00:00",
+   "title": "Coastguard no longer involved in search for person overboard from cruise ship off East Coast"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm8wOGcwem5uUEZSV3lLTC1GVnNtTHRPYlBOWkp2dWs4LWVxNlUwTXp3Y0lTbHZ4VDc5bUZBNFliZEVOZE5JTFJkOUNxbGExNndEWVhkSWRvU2N3N2MyRUVNazFvNi1uM0JnUU9jWkd3UVB0ckJIX3dIdVhhdEEtUHNoUG44Q3RHS2kzRXg3cE1EY05aOFBtRzl4bFN6ZENhcjJqV01RVl92WmMtRkRQN0JTaHJWbWMyTlYyNlVR?oc=5",
   "names": [],
   "one_line": "A search is underway for a person who went overboard from a cruise ship off the US East Coast.",
   "recent": [
    {
-    "published": "2026-12-17T01:07:23+00:00",
+    "published": "2026-12-18T02:44:39+00:00",
     "source": "RNZ",
     "trade": false
    }
@@ -28148,6 +28176,33 @@
   ],
   "title": "11AM: NCDOT: Highway 12 open, potential hazardous conditions ahead of coastal storm",
   "topic": "NC Highway 12 coastal storm",
+  "us": true
+ },
+ "ncl-turns-60": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T03:10:43+00:00",
+  "headlines": [
+   "NCL Turns 60, Six Decades After Its First Bahamas Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T03:10:43+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFFMejFqaW5FVzdQTXFjODlFNnRzRkJZZHZET3kwVDg3X09kYzEtcnRjNDFTS2Z6bXdLbGtPMlR0S2E3cHFZcGlmRzhfS0t6RTFHSXJVVDIySHF1Qm5tOHRrNmsyOU80d24zaXlydTljc3pucjBsV0YwckN0aGRmdUszT0Z6QQ?oc=5",
+   "published": "2026-12-17T09:57:00+00:00",
+   "title": "NCL Turns 60, Six Decades After Its First Bahamas Cruise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFFMejFqaW5FVzdQTXFjODlFNnRzRkJZZHZET3kwVDg3X09kYzEtcnRjNDFTS2Z6bXdLbGtPMlR0S2E3cHFZcGlmRzhfS0t6RTFHSXJVVDIySHF1Qm5tOHRrNmsyOU80d24zaXlydTljc3pucjBsV0YwckN0aGRmdUszT0Z6QQ?oc=5",
+  "names": [],
+  "one_line": "Norwegian Cruise Line celebrates its 60th anniversary.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Crew Center"
+  ],
+  "title": "NCL Turns 60, Six Decades After Its First Bahamas Cruise",
+  "topic": "Norwegian Cruise Line anniversary",
   "us": true
  },
  "nepal-flood-survivors-rebuild": {

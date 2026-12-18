@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 60,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Naval Mine Incident Leaves Tanker Ablaze East of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile strike on a Chinese ship in a conflict area",
+   "title": "Two Indians among crew missing after projectile hits Chinese ship"
   }
  ],
  "items": [
@@ -509,6 +514,27 @@
    "story": "coast-guard-cocaine-seizure-300000",
    "title": "Coast Guard cocaine bust marks historic haul at sea",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "east-coast-cruise-passenger-overboard",
+   "title": "Coastguard no longer involved in search for person overboard from cruise ship off East Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ncl-turns-60",
+   "title": "NCL Turns 60, Six Decades After Its First Bahamas Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-smuggling-myanmar",
+   "title": "Coast Guard foils fertiliser smuggling to Myanmar",
+   "us": false
   }
  ],
  "morning_sent": false,
