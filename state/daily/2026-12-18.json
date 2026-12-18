@@ -1,5 +1,5 @@
 {
- "ai_calls": 248,
+ "ai_calls": 272,
  "alerts": [],
  "blocked": [
   {
@@ -158,9 +158,14 @@
    "title": "Tankers burn as Iran claims tighter grip on Hormuz traffic"
   },
   {
-   "conf": 85,
-   "reason": "Precious Shipping acquiring Chinese tankers linked to the Russian shadow fleet under Western sanctions.",
+   "conf": 90,
+   "reason": "Precious targeting the Russian shadow fleet/sanctioned tankers",
    "title": "Precious swoops on Chinese tanker fleet after setting up joint ventures"
+  },
+  {
+   "conf": 80,
+   "reason": "Tanker fire and sinking off Djibouti linked to regional conflict context / Houthi threats",
+   "title": "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks"
   }
  ],
  "items": [
@@ -915,93 +920,100 @@
   },
   {
    "breaking": true,
-   "score": 15,
+   "score": 0,
    "story": "washington-park-trench-collapse",
    "title": "Recovery underway after trench collapse in Washington Park",
    "us": true
   },
   {
    "breaking": false,
-   "score": 40,
-   "story": "florida-plane-crash-ntsb-report",
-   "title": "Learjet that crashed in Florida was falling at over 50,000 feet per minute. NTSB report details the crew's final calls.",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 25,
-   "story": "suriname-us-drug-flights-intercept",
-   "title": "Suriname backs US help to intercept drug flights, keeps command of its skies",
-   "us": true
-  },
-  {
-   "breaking": true,
-   "score": 75,
-   "story": "saudi-linked-tanker-sinks-djibouti",
-   "title": "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks",
-   "us": false
-  },
-  {
-   "breaking": false,
    "score": 0,
-   "story": "cumberland-fire-trail-santa-mailbox",
+   "story": "cumberland-fire-trail-santas-mailbox",
    "title": "Cumberland Fire Trail brings back Santa’s mailbox",
    "us": true
   },
   {
    "breaking": false,
-   "score": 35,
-   "story": "coastal-ferry-redondo-debut",
+   "score": 25,
+   "story": "redondo-coastal-ferry-debut",
    "title": "Coastal ferry to debut with Redondo stop in February",
    "us": true
   },
   {
-   "breaking": false,
-   "score": 40,
-   "story": "florida-plane-crash-ntsb-report",
-   "title": "NTSB Releases Preliminary Report on Fatal Palm Beach County Learjet Crash",
-   "us": true
-  },
-  {
    "breaking": true,
-   "score": 75,
+   "score": 60,
    "story": "hawkes-bay-cruise-passenger-overboard",
    "title": "Police leading search for overboard cruise ship passenger",
    "us": false
   },
   {
    "breaking": false,
-   "score": 10,
+   "score": 0,
    "story": "titanic-audience-reviews",
    "title": "Titanic | Audience Reviews",
-   "us": true
+   "us": false
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "india-matsya-deep-sea-exploration",
+   "score": 35,
+   "story": "india-matsya-6000-deep-sea",
    "title": "Exclusive | India’s Matsya 6000 Set For Human Deep-Sea Exploration Next Year",
    "us": false
   },
   {
    "breaking": false,
-   "score": 30,
-   "story": "panama-canal-record-treasury-transfer",
-   "title": "Panama Canal Transfers Record $3.73 Billion to National Treasury",
-   "us": true
+   "score": 0,
+   "story": "rising-vehicle-repair-costs-total-loss",
+   "title": "Why Rising Repair Costs Are Pushing More Vehicles Into Total Loss",
+   "us": false
   },
   {
    "breaking": false,
-   "score": 35,
+   "score": 25,
    "story": "shanzu-court-methamphetamine-trial",
    "title": "Shanzu Court Convicts Six Iranians After High-Seas Methamphetamine Trial",
    "us": false
   },
   {
-   "breaking": false,
+   "breaking": true,
    "score": 30,
-   "story": "container-fires-safety-forum",
-   "title": "Container fires dominate safety forum meeting",
+   "story": "port-of-la-hazardous-fumigant-container",
+   "title": "Port of LA Removes Container With Hazardous Fumigant",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet that crashed in Florida was falling at over 50,000 feet per minute. NTSB report details the crew's final calls.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "supersized-el-nino-un-warning",
+   "title": "'Supersized' El Nino may become strongest ever recorded, UN says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seaborg-maritime-services-workboat-acquisition",
+   "title": "VESSEL REVIEW | Seaborg – French maritime services provider acquires workboat for robotics trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "searoad-i-lng-roro-delivery",
+   "title": "VESSEL REVIEW | SeaRoad I – LNG dual-fuel Ro-Ro for Australia's Bass Strait freight routes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "abu-al-bakhoush-dredger-review",
+   "title": "VESSEL REVIEW | Abu Al Bakhoush – NMDC Group's new dredger combines long navigation range and independent sand pumping capability",
    "us": false
   }
  ],
