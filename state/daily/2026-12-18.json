@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Mozambique's first frigate identified as ex-Chinese Type 053H3 during Sri Lanka port call"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Vessel Catches Fire After Hitting Naval Mine in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC Navy Reports Explosion of Fourth Tanker in Strait of Hormuz -"
   }
  ],
  "items": [
@@ -217,6 +227,111 @@
    "score": 65,
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "Lake Superior gives up a watery secret after researchers make remarkable discovery",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "chor-nikal-ke-bhaga-2-netflix",
+   "title": "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cdc-oyster-outbreak-over",
+   "title": "CDC reports oyster outbreak is over",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "carnegie-library-exhibit",
+   "title": "‘All Aboard at the Carnegie!’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greek-company-marpol-guilty",
+   "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "lucknow-fog-vehicle-collision",
+   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "gta-6-bugatti-junkyard",
+   "title": "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Multiple injuries reported after hydrofoil ferry strikes rock off Ponza, Italy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "Jet that left Austin plunged more than 50,000 feet per minute before crash: NTSB",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "azamara-pursuit-overboard-new-zealand",
+   "title": "Woman who went overboard from cruise ship remains missing, rāhui in place",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "azamara-pursuit-overboard-new-zealand",
+   "title": "Person who went overboard from cruise ship near Mahia remains missing, rāhui in place",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "unsolved-murder-dump-search",
+   "title": "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "joseph-b-arruda-jr-obituary",
+   "title": "Joseph B. Arruda Jr.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "historical-column-remembrance",
+   "title": "SLATTERY: The right time to remember",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "kairos-public-schools-award",
+   "title": "Kairos Public Schools recommended for ‘School To Watch’ honor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "coastal-bend-weekend-holiday-events",
+   "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas",
    "us": true
   }
  ],

@@ -2350,19 +2350,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T19:02:46+00:00",
+  "brk_at": "2026-12-18T01:04:04+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-17T19:02:46+00:00",
   "headlines": [
-   "Person Overboard From Azamara Ship Prompts New Zealand Search"
+   "Person Overboard From Azamara Ship Prompts New Zealand Search",
+   "Woman who went overboard from cruise ship remains missing, rāhui in place",
+   "Person who went overboard from cruise ship near Mahia remains missing, rāhui in place"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T19:02:46+00:00",
+  "last_seen": "2026-12-18T01:04:04+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/person-overboard-from-azamara-ship-prompts-new-zealand-search/228397",
-   "published": "2026-12-17T18:46:48+00:00",
-   "title": "Person Overboard From Azamara Ship Prompts New Zealand Search"
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhCNlAzMTZ2N0o4aWtxZlRTRHg2cS1zWXloSnNtTm5wTHd3MHAtWVpScFRXSUlBR3UwVVJwYjIzY2pfaGlYVkF6b3FuY2htWVJvbUgyXzE3cVBtbnNPc3JqalhFYUVmXzBCYkZRV0U3VG01T3hWa2dQeUF6QThWMVprVVllSmkxLW5rRlUxTndRdWdINGxTMldxUGljZUlEMVVDdXB4bDB2UGdncGZUYnE1ZFBoMm8yWDV1TUlYUzhrM0V0Ukg4Zm9zbk1DSklJVEpJV1VERlYzNUxWdGVSUFQxZGg5OWg2ZmR6UTlHU29HNGc?oc=5",
+   "published": "2026-12-17T23:26:15+00:00",
+   "title": "Woman who went overboard from cruise ship remains missing, rāhui in place"
   },
   "link": "https://www.cruisehive.com/person-overboard-from-azamara-ship-prompts-new-zealand-search/228397",
   "names": [
@@ -2374,11 +2376,22 @@
     "published": "2026-12-17T18:46:48+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-17T23:26:15+00:00",
+    "source": "NZ Herald",
+    "trade": false
+   },
+   {
+    "published": "2026-12-17T22:01:56+00:00",
+    "source": "NZ Herald",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "NZ Herald"
   ],
   "title": "Person Overboard From Azamara Ship Prompts New Zealand Search",
   "topic": "Cruise passenger overboard New Zealand",
@@ -4027,34 +4040,6 @@
   "title": "When the Bondi lifeguard rescues the couple from a rip.....but watch what happens after the lifeguard drops them back to shore",
   "topic": "Bondi lifeguard rescue footage",
   "us": false
- },
- "bonners-ferry-bowling-scores": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T00:46:56+00:00",
-  "headlines": [
-   "Area Bowling Scores"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T00:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmxIZHpWUXM1MXZBSnlJRm0yQ2o3eWdnM1hPb2VhSEczZ1JENmhjWnZYRHdtNVFIWl9NUW00VTZWQUVhOEtMaW14blB2VjZoRDdZenhUMEZZN0RqZ29kdldyVzY2aXA5eC1nRExLY3J6Vzk3YWdmNUt4ODhBT3FYNmpwRldCcWM?oc=5",
-   "published": "2026-12-10T08:00:00+00:00",
-   "title": "Area Bowling Scores"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmxIZHpWUXM1MXZBSnlJRm0yQ2o3eWdnM1hPb2VhSEczZ1JENmhjWnZYRHdtNVFIWl9NUW00VTZWQUVhOEtMaW14blB2VjZoRDdZenhUMEZZN0RqZ29kdldyVzY2aXA5eC1nRExLY3J6Vzk3YWdmNUt4ODhBT3FYNmpwRldCcWM?oc=5",
-  "names": [],
-  "one_line": "Local bowling scores from Bonners Ferry were published.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Bonners Ferry Herald"
-  ],
-  "title": "Area Bowling Scores",
-  "topic": "Bonners Ferry bowling scores",
-  "us": true
  },
  "bonners-ferry-park-fire": {
   "alerted": null,
@@ -6004,6 +5989,39 @@
   "topic": "Carmel police scam warning",
   "us": true
  },
+ "carnegie-library-exhibit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "‘All Aboard at the Carnegie!’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12N1VoaGZaaERFRnY1S0lNNDRFaVNHb2hDQ0M4bHM0MjFZVE5DOG41X2ItcTJOUHgxZ1hjV3k2bzdKN1hkUy1BbzhQX0ZMMm5xUThCTmZGYWtHOEpnX3NqR0MyakNMZk5CSUY1cXh3bw?oc=5",
+   "published": "2026-12-17T16:29:11+00:00",
+   "title": "‘All Aboard at the Carnegie!’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12N1VoaGZaaERFRnY1S0lNNDRFaVNHb2hDQ0M4bHM0MjFZVE5DOG41X2ItcTJOUHgxZ1hjV3k2bzdKN1hkUy1BbzhQX0ZMMm5xUThCTmZGYWtHOEpnX3NqR0MyakNMZk5CSUY1cXh3bw?oc=5",
+  "names": [],
+  "one_line": "A local community event titled 'All Aboard at the Carnegie!' is being held.",
+  "recent": [
+   {
+    "published": "2026-12-17T16:29:11+00:00",
+    "source": "MV Times",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "MV Times"
+  ],
+  "title": "‘All Aboard at the Carnegie!’",
+  "topic": "Carnegie library event",
+  "us": true
+ },
  "carnival-cruise-pollution-settlement": {
   "alerted": null,
   "big_sent": false,
@@ -6415,6 +6433,33 @@
   ],
   "title": "CDC adopts national definition for measles-related deaths, updates official total",
   "topic": "Measles outbreak death toll",
+  "us": true
+ },
+ "cdc-oyster-outbreak-over": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "CDC reports oyster outbreak is over"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk5hcTl6eVZidXRZY1l3cl9USUk2WnRicHY2WVQyUk0wT1FYa2YyandBTWpQN1NGOGU3dkV2elQzcDhjdU5jVzE1dFN3UHk1Wm5aQWxfZVZuNHUzeXlaSkpRQmYyT3NUUkVLLVRrTzM4dlNXNUxHMjNIdnRTLXZ5UC14X3E3WHNnSzZoeDkxTEw0dzhzZmdTOVdtX0xZU1BLSFpCVw?oc=5",
+   "published": "2026-12-17T05:09:26+00:00",
+   "title": "CDC reports oyster outbreak is over"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk5hcTl6eVZidXRZY1l3cl9USUk2WnRicHY2WVQyUk0wT1FYa2YyandBTWpQN1NGOGU3dkV2elQzcDhjdU5jVzE1dFN3UHk1Wm5aQWxfZVZuNHUzeXlaSkpRQmYyT3NUUkVLLVRrTzM4dlNXNUxHMjNIdnRTLXZ5UC14X3E3WHNnSzZoeDkxTEw0dzhzZmdTOVdtX0xZU1BLSFpCVw?oc=5",
+  "names": [],
+  "one_line": "The CDC reports that the recent oyster-related foodborne illness outbreak is officially over.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "CDC reports oyster outbreak is over",
+  "topic": "CDC oyster outbreak over",
   "us": true
  },
  "cde63bb42548": {
@@ -7636,6 +7681,39 @@
   ],
   "title": "Chios Court Hands Moroccan Man 16 Life Sentences Over Shipwreck",
   "topic": "Court sentences man over shipwreck",
+  "us": false
+ },
+ "chor-nikal-ke-bhaga-2-netflix": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MajJTT1IyYzZLM0tGNVpBUVo3Z1JrT0I0Q2hpaFpITHpMN0c3eDNMdWhkeXJmSzY0aTROemNXVGZVOVVxZmM3OWxIZUlCdm5NLTB6TGR6SW1sMGIxc1RVOGxEcEhNT0QzWG9Qa19Sejc?oc=5",
+   "published": "2026-12-17T21:01:00+00:00",
+   "title": "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MajJTT1IyYzZLM0tGNVpBUVo3Z1JrT0I0Q2hpaFpITHpMN0c3eDNMdWhkeXJmSzY0aTROemNXVGZVOVVxZmM3OWxIZUlCdm5NLTB6TGR6SW1sMGIxc1RVOGxEcEhNT0QzWG9Qa19Sejc?oc=5",
+  "names": [],
+  "one_line": "Chor Nikal Ke Bhaga 2 debuts on Netflix featuring a cruise ship heist plot.",
+  "recent": [
+   {
+    "published": "2026-12-17T21:01:00+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "BeritaJejaring.co.id"
+  ],
+  "title": "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist",
+  "topic": "Cruise ship heist movie",
   "us": false
  },
  "chp-christmas-lights-car-stop": {
@@ -9005,6 +9083,39 @@
   "title": "Coast Guard vessel that served in Busan for 30 years transports 2 tons of drugs in Ecuador",
   "topic": "Coast Guard vessel drug transport Ecuador",
   "us": false
+ },
+ "coastal-bend-weekend-holiday-events": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Coastal Bend Weekend: Holiday fun for the whole family before Christmas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFlhTWFUV2I4dmNjM25wd01TbFJyMWxzWFNUMldlb3FtUGtrYktrNEwtUklBQm9DdUhfdWVaQlFuYkl0Wm85cUc4X0liTzFkcW1KRXg3UE1ORDJWd2dnT2MyYUwtNTUxQm82d2RLNV91ZnlmYXZFdVUyYk9PdThOeVotbE1sSHl6czh2LXAwS3NMMS1RLTJudzdfVkhMal91ckJsQlJESDJFMkdjOElDMDB3?oc=5",
+   "published": "2026-12-17T23:44:19+00:00",
+   "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFlhTWFUV2I4dmNjM25wd01TbFJyMWxzWFNUMldlb3FtUGtrYktrNEwtUklBQm9DdUhfdWVaQlFuYkl0Wm85cUc4X0liTzFkcW1KRXg3UE1ORDJWd2dnT2MyYUwtNTUxQm82d2RLNV91ZnlmYXZFdVUyYk9PdThOeVotbE1sSHl6czh2LXAwS3NMMS1RLTJudzdfVkhMal91ckJsQlJESDJFMkdjOElDMDB3?oc=5",
+  "names": [],
+  "one_line": "Local guides highlight holiday events and family activities across the Coastal Bend region before Christmas.",
+  "recent": [
+   {
+    "published": "2026-12-17T23:44:19+00:00",
+    "source": "KRIS 6 News Corpus Christi",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "KRIS 6 News Corpus Christi"
+  ],
+  "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas",
+  "topic": "Coastal Bend weekend holiday events",
+  "us": true
  },
  "cochlear-implant-proposal-story": {
   "alerted": null,
@@ -14164,18 +14275,19 @@
   "first_seen": "2026-12-17T20:49:39+00:00",
   "headlines": [
    "‘Rapid descent’: NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
-   "NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers"
+   "NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
+   "Jet that left Austin plunged more than 50,000 feet per minute before crash: NTSB"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T21:58:39+00:00",
+  "last_seen": "2026-12-18T01:04:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRmJqOUNxSVVOeGpETVM4SlI3MjM5bU84NU52QVVmTUljandDdTVuRjRIZzNheV9NLVdDTFJrU2w3Wi1iM01WZjU5cW5tMWhzb3ZoeUdFbnlVX0YxaXFTdDVCX01ETElHUG03NGZBR1huQkFHWWVSLWhCTXZIUkpHakw0bHU1WnhDYVJtaUtQc0NtYnlWWHNTOFZyT0d5cFNmWk01QVJRT0NvV1l1ZGdRbnFVSG5UYU9fX3I3SU1VWWVkZFdTWXRmYlQwZjBZclBqQXY3MWxIb3lZZERCT1p0V0ZBa2I3ektxeHJUb0xieUp0czFKVVRRcW5RVQ?oc=5",
    "published": "2026-12-17T19:30:00+00:00",
    "title": "NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers"
   },
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRmJqOUNxSVVOeGpETVM4SlI3MjM5bU84NU52QVVmTUljandDdTVuRjRIZzNheV9NLVdDTFJrU2w3Wi1iM01WZjU5cW5tMWhzb3ZoeUdFbnlVX0YxaXFTdDVCX01ETElHUG03NGZBR1huQkFHWWVSLWhCTXZIUkpHakw0bHU1WnhDYVJtaUtQc0NtYnlWWHNTOFZyT0d5cFNmWk01QVJRT0NvV1l1ZGdRbnFVSG5UYU9fX3I3SU1VWWVkZFdTWXRmYlQwZjBZclBqQXY3MWxIb3lZZERCT1p0V0ZBa2I3ektxeHJUb0xieUp0czFKVVRRcW5RVQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaF83VDBRUzNTZXZqcVlENkV1djBKc0FVeGVxVzJBbHl6XzlzQmFhNFl4djBibWJ1UDhzSk9HQmQwMDNtWnFuSWNmMlpLNm9QZVpCQl9XVExTWDZJRmhVVElyRmhWYjFMbmNYdUJ6blpMMVJ0YUNpdkREWmxseDMxcEMycWZkN1UyRmc?oc=5",
   "names": [],
-  "one_line": "The NTSB releases a preliminary report on a fatal plane crash en route to Fort Myers.",
+  "one_line": "The NTSB released details showing a jet that left Austin plunged more than 50,000 feet per minute before crashing.",
   "recent": [
    {
     "published": "2026-12-17T19:30:00+00:00",
@@ -14186,13 +14298,19 @@
     "published": "2026-12-17T19:30:00+00:00",
     "source": "WINK News - Southwest Florida",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T19:06:31+00:00",
+    "source": "Yahoo",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
-   "WINK News - Southwest Florida"
+   "WINK News - Southwest Florida",
+   "Yahoo"
   ],
-  "title": "‘Rapid descent’: NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
+  "title": "Jet that left Austin plunged more than 50,000 feet per minute before crash: NTSB",
   "topic": "Plane crash preliminary report",
   "us": true
  },
@@ -16161,6 +16279,39 @@
   "topic": "Greece crash survivor health update",
   "us": false
  },
+ "greek-company-marpol-guilty": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWhPempqR0ZxWV9KTXhpSUxXZFBfN1FIUG9tbDFaYkUyMjNZUURFbS14elJqN040UVdoODNuUTZWUzFnTWNZNlV4ZGxBRkd1b3hsUGZhT1pzdkllc1UtOGVvZTRCaXZqX2lEOTEtalhVVTVQdkRxcjBTWW9ldWpoTVRvS3NmS3MyVzJVVm9EbTFfRkRZX3VIZ0IwQ0hWc2E1Zlk4T2FIYTdacFJpZVB1R3Z3?oc=5",
+   "published": "2026-12-18T00:51:17+00:00",
+   "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWhPempqR0ZxWV9KTXhpSUxXZFBfN1FIUG9tbDFaYkUyMjNZUURFbS14elJqN040UVdoODNuUTZWUzFnTWNZNlV4ZGxBRkd1b3hsUGZhT1pzdkllc1UtOGVvZTRCaXZqX2lEOTEtalhVVTVQdkRxcjBTWW9ldWpoTVRvS3NmS3MyVzJVVm9EbTFfRkRZX3VIZ0IwQ0hWc2E1Zlk4T2FIYTdacFJpZVB1R3Z3?oc=5",
+  "names": [],
+  "one_line": "A Greek shipping company pled guilty to US MARPOL violations and was ordered to pay a $2 million fine.",
+  "recent": [
+   {
+    "published": "2026-12-18T00:51:17+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine",
+  "topic": "Greek shipping company MARPOL fine",
+  "us": true
+ },
  "greenacres-jet-crash-ntsb": {
   "alerted": null,
   "big_sent": false,
@@ -16370,6 +16521,39 @@
   "title": "Woman, 47, suffers chest pain at High Rock Landing, Groton CT",
   "topic": "Groton residence lift assist",
   "us": true
+ },
+ "gta-6-bugatti-junkyard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjdreG9WVW5yNEVlMjNUYzlyRlFGclpvNzJqbHd6UXZkNTE4ZGFuTEExQl9nQVhCQWlYM2JYNllsMklQR0tzaTFrZWx0dUtPM0tfMWZUeXZMal9fZ3dSTXdDMWJwdjZ3bzZYWGR6YmdEOG40SjhRb3FBRlpOTjR4VVNoOGFfWmhvbms1N1Nn?oc=5",
+   "published": "2026-12-17T22:20:24+00:00",
+   "title": "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjdreG9WVW5yNEVlMjNUYzlyRlFGclpvNzJqbHd6UXZkNTE4ZGFuTEExQl9nQVhCQWlYM2JYNllsMklQR0tzaTFrZWx0dUtPM0tfMWZUeXZMal9fZ3dSTXdDMWJwdjZ3bzZYWGR6YmdEOG40SjhRb3FBRlpOTjR4VVNoOGFfWmhvbms1N1Nn?oc=5",
+  "names": [],
+  "one_line": "An article discusses a forgotten Bugatti vehicle easter egg found in the context of GTA 6.",
+  "recent": [
+   {
+    "published": "2026-12-17T22:20:24+00:00",
+    "source": "HotCars",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "HotCars"
+  ],
+  "title": "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved",
+  "topic": "GTA 6 bugatti junkyard",
+  "us": false
  },
  "guatemala-cocaine-seizure-narco-vessel": {
   "alerted": null,
@@ -17495,6 +17679,39 @@
   ],
   "title": "The ship sank 73 years ago. Today, oil from the wreck is poisoning hundreds of birds",
   "topic": "Shipwreck oil pollution affecting birds",
+  "us": true
+ },
+ "historical-column-remembrance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "SLATTERY: The right time to remember"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDYydHhsYklYTllwQTN2SHBYOC14R3VCMURFR2ZYTy1mWTN1VWRqa3Y3a2FUeU00OXlRaU5aT1dZT0dYVWZVajJFOTV0VlY5dlBGYVg3T2JwRFVuay1xS1g1blRmS1FlaHJ0blR2MzRBT0tfRC1XaGE3YkxFYmU0MmZ2WFAwdnVGNDVYVmJzUkYybE82YWlFTTVvbUpfNWNETmxnVjRuc2JKQXFwQ3ZDQW00eUpFRkxTRkJndw?oc=5",
+   "published": "2026-12-18T00:30:00+00:00",
+   "title": "SLATTERY: The right time to remember"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDYydHhsYklYTllwQTN2SHBYOC14R3VCMURFR2ZYTy1mWTN1VWRqa3Y3a2FUeU00OXlRaU5aT1dZT0dYVWZVajJFOTV0VlY5dlBGYVg3T2JwRFVuay1xS1g1blRmS1FlaHJ0blR2MzRBT0tfRC1XaGE3YkxFYmU0MmZ2WFAwdnVGNDVYVmJzUkYybE82YWlFTTVvbUpfNWNETmxnVjRuc2JKQXFwQ3ZDQW00eUpFRkxTRkJndw?oc=5",
+  "names": [],
+  "one_line": "A local opinion column reflects on the historical significance of remembrance.",
+  "recent": [
+   {
+    "published": "2026-12-18T00:30:00+00:00",
+    "source": "Herald-Zeitung",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Herald-Zeitung"
+  ],
+  "title": "SLATTERY: The right time to remember",
+  "topic": "Local historical column",
   "us": true
  },
  "historical-rescue-never-happened": {
@@ -20549,6 +20766,41 @@
   "topic": "Jordan Porter trial testimony",
   "us": true
  },
+ "joseph-b-arruda-jr-obituary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Joseph B. Arruda Jr."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RZ2xXdEo1aENTcVZvc2I0RGdKa1Awdm9ycGlFTXRpbE02WmhLZUxVN0FlcHVwajFGVDdETmlYUlBNbk5XNDdITXNQbnFOMU85NGhQVXo1QU5KRi14TkpUeXVGZWk?oc=5",
+   "published": "2026-12-17T18:50:45+00:00",
+   "title": "Joseph B. Arruda Jr."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RZ2xXdEo1aENTcVZvc2I0RGdKa1Awdm9ycGlFTXRpbE02WmhLZUxVN0FlcHVwajFGVDdETmlYUlBNbk5XNDdITXNQbnFOMU85NGhQVXo1QU5KRi14TkpUeXVGZWk?oc=5",
+  "names": [
+   "Joseph B. Arruda Jr."
+  ],
+  "one_line": "An obituary notice is published for Joseph B. Arruda Jr.",
+  "recent": [
+   {
+    "published": "2026-12-17T18:50:45+00:00",
+    "source": "MV Times",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "MV Times"
+  ],
+  "title": "Joseph B. Arruda Jr.",
+  "topic": "Local obituary notice",
+  "us": true
+ },
  "journey-drummer-sudden-death": {
   "alerted": null,
   "big_sent": false,
@@ -20612,6 +20864,39 @@
   "title": "Three futsal players have been killed in a traffic accident in Kalakan district of Kabul province.\n\nThe Taliban’s district governor in Kalakan said on Saturday, December 12, that the accident occurred on Friday night, December 11.\n\nHe identified the victims as Sahel Sadat, Sayed Mubashir Sadat and Burhanuddin Sulaimankhel, residents of the Mashwani area of Kalakan district.\n\nRead more…",
   "topic": "Traffic accident in Kabul",
   "us": false
+ },
+ "kairos-public-schools-award": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Kairos Public Schools recommended for ‘School To Watch’ honor"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak56emNaT3U5Q0VpVkJKSFVnRmpURVhFd050Z09VVjFYeGlJd183VmtpbjdXUUlYUDQtSUo3OGFBUUVYdzJLZFl5YTF2UEhUQTBKcW1ndGUzM0ZlUUFHZXgwd1RJcTNMbVpzV3pDTi12a3R2SThRNURZSmZIQmVoVHlzTGx2SGU1em9vc01pMjZzZ0NUV24wVVViOTZPbWEw?oc=5",
+   "published": "2026-12-18T00:44:35+00:00",
+   "title": "Kairos Public Schools recommended for ‘School To Watch’ honor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak56emNaT3U5Q0VpVkJKSFVnRmpURVhFd050Z09VVjFYeGlJd183VmtpbjdXUUlYUDQtSUo3OGFBUUVYdzJLZFl5YTF2UEhUQTBKcW1ndGUzM0ZlUUFHZXgwd1RJcTNMbVpzV3pDTi12a3R2SThRNURZSmZIQmVoVHlzTGx2SGU1em9vc01pMjZzZ0NUV24wVVViOTZPbWEw?oc=5",
+  "names": [],
+  "one_line": "Kairos Public Schools receive a recommendation for a prestigious 'School To Watch' honor.",
+  "recent": [
+   {
+    "published": "2026-12-18T00:44:35+00:00",
+    "source": "The Vacaville Reporter",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "The Vacaville Reporter"
+  ],
+  "title": "Kairos Public Schools recommended for ‘School To Watch’ honor",
+  "topic": "Kairos Public Schools watch honor",
+  "us": true
  },
  "kairos-tanker-grounding-sozopol": {
   "alerted": "2026-12-10T10:13:09+00:00",
@@ -22554,42 +22839,6 @@
   "topic": "Death of Lee Majors",
   "us": true
  },
- "lee-seung-gi-hospital-performance": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T00:46:56+00:00",
-  "headlines": [
-   "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\""
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T00:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQdIBZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQQ?oc=5",
-   "published": "2026-12-10T23:18:00+00:00",
-   "title": "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\""
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQdIBZkFVX3lxTE1HSXFLV2Fld0lNNHpGSEd0NmFRak9McmFpdE41VnMwWWpaYkhsUWRsckVvQnlqZ2pCQmRZd0VsNm9FWGNYVWZMMUVqSUFLbnRFMmNkNUREeGZtc3E0eGhpRTNTeDdHQQ?oc=5",
-  "names": [
-   "Lee Seung-gi"
-  ],
-  "one_line": "Singer Lee Seung-gi held a surprise performance at Seoul National University Children's Hospital.",
-  "recent": [
-   {
-    "published": "2026-12-10T23:18:00+00:00",
-    "source": "SBS 뉴스",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SBS 뉴스"
-  ],
-  "title": "Lee Seung-gi Holds Surprise Performance at Seoul National University Children's Hospital...\"Wanted to Give Good Memories at Year-End\"",
-  "topic": "Lee Seung-gi hospital performance",
-  "us": false
- },
  "lee-supermarket-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -23367,6 +23616,33 @@
   ],
   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured",
   "topic": "Lucknow multi vehicle collision",
+  "us": false
+ },
+ "lucknow-fog-vehicle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0HSAdIBQVVfeXFMTVpycmNiSE1oZ3NPdGVLMzNvZ292cFVBM0lTYnNKMVpwdWkzcWV0ZzFZaGNCdllvNjFpeHR0RDFIVkV4M0ZFX05PVURWRDU4ZTNjc0s3eHVGS1B0SHhqbmN4V2hhZVN6ZmJSYUhyNjRFSURsWXJRMlotRGJicWtBN2h2WEJsSVhlckFlRXJyTDczMWE0emJwNkYyd1JYT25CMVFYNG9pRThBOGR5SE9TVVlmLUlFSzRaeFlYQnVxM3VrMGYtNV9Vdm1mNWpqRzduandn?oc=5",
+   "published": "2026-12-17T08:48:55+00:00",
+   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0HSAdIBQVVfeXFMTVpycmNiSE1oZ3NPdGVLMzNvZ292cFVBM0lTYnNKMVpwdWkzcWV0ZzFZaGNCdllvNjFpeHR0RDFIVkV4M0ZFX05PVURWRDU4ZTNjc0s3eHVGS1B0SHhqbmN4V2hhZVN6ZmJSYUhyNjRFSURsWXJRMlotRGJicWtBN2h2WEJsSVhlckFlRXJyTDczMWE0emJwNkYyd1JYT25CMVFYNG9pRThBOGR5SE9TVVlmLUlFSzRaeFlYQnVxM3VrMGYtNV9Vdm1mNWpqRzduandn?oc=5",
+  "names": [],
+  "one_line": "Seven vehicles collided amid dense fog in Lucknow, resulting in two injuries.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "Hindustan Times"
+  ],
+  "title": "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times",
+  "topic": "Lucknow fog vehicle collision",
   "us": false
  },
  "lusby-road-rage-vehicle-crash": {
@@ -32542,42 +32818,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T11:07:49+00:00",
+  "brk_at": "2026-12-18T01:04:04+00:00",
   "brk_score": 75,
   "eff": 55,
   "first_seen": "2026-12-16T22:03:12+00:00",
   "headlines": [
    "Ponza: Hydrofoil crashes into rocks, leaving four injured, one in serious condition.",
    "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
-   "Ponza: Hydrofoil Hits Rocks Off the Harbor"
+   "Ponza: Hydrofoil Hits Rocks Off the Harbor",
+   "Multiple injuries reported after hydrofoil ferry strikes rock off Ponza, Italy"
   ],
   "hot": "ponza-hydrofoil-crashes-into-rocks",
-  "last_seen": "2026-12-17T11:07:49+00:00",
+  "last_seen": "2026-12-18T01:04:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFRkNWpFcWQzZ0ZZZFB4UmdwaVJxSHRkVnJaMGVxOTRQV25tenZNa3praGF1MzhGaE5aM2ZiUXdQLUFoRm1IVk5Kd1U5OFk5N2oxYk9RYll2R09LY3k3dlo4QnYxSVZ5ejR4Y2dQYkU1WkcxUWNJM3lHMzN0TkkzMw?oc=5",
-   "published": "2026-12-17T10:04:26+00:00",
-   "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued"
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/rigel-hydrofoil-grounding-ponza",
+   "published": "2026-12-18T00:25:12+00:00",
+   "title": "Multiple injuries reported after hydrofoil ferry strikes rock off Ponza, Italy"
   },
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFRkNWpFcWQzZ0ZZZFB4UmdwaVJxSHRkVnJaMGVxOTRQV25tenZNa3praGF1MzhGaE5aM2ZiUXdQLUFoRm1IVk5Kd1U5OFk5N2oxYk9RYll2R09LY3k3dlo4QnYxSVZ5ejR4Y2dQYkU1WkcxUWNJM3lHMzN0TkkzMw?oc=5",
   "names": [],
   "one_line": "A passenger hydrofoil smashed into rocks, leaving the captain fighting for life as the crew was rescued.",
   "recent": [
    {
-    "published": "2026-12-17T10:04:26+00:00",
-    "source": "needtoknow.co.uk",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T06:33:30+00:00",
-    "source": "italien.news",
-    "trade": false
+    "published": "2026-12-18T00:25:12+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 75,
   "sources": [
    "L'Unione Sarda",
    "needtoknow.co.uk",
-   "italien.news"
+   "italien.news",
+   "Baird Maritime"
   ],
   "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
   "topic": "Hydrofoil crashes into rocks",
@@ -36554,42 +36827,6 @@
   ],
   "title": "China's Deep-Sea Warrior submersible completes 1,000 dives",
   "topic": "Deep-sea submersible milestone",
-  "us": false
- },
- "shindong-tesla-modification-apology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T00:46:56+00:00",
-  "headlines": [
-   "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T00:46:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSd9IBZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSdw?oc=5",
-   "published": "2026-12-10T23:22:00+00:00",
-   "title": "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSd9IBZkFVX3lxTE1UbDlGZ0tZT3FqaXRkZnljdWNVOUluTklzXzBzYmlMbVlHQ1U3OFphU0lUMm50TDRFbVdobndPVEtfRkpPanZieGRsVU5sa0JGUDRod1NkbmhObXR0OWgtLUozRjJSdw?oc=5",
-  "names": [
-   "Shindong"
-  ],
-  "one_line": "Super Junior member Shindong apologized over a video involving an illegally modified Tesla.",
-  "recent": [
-   {
-    "published": "2026-12-10T23:22:00+00:00",
-    "source": "SBS 뉴스",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SBS 뉴스"
-  ],
-  "title": "Super Junior's Shindong Issues Apology Over Tesla 'Illegal Modification' Video Controversy",
-  "topic": "Shindong Tesla modification apology",
   "us": false
  },
  "ship-simulator-trials-clearance": {
@@ -41882,6 +42119,39 @@
   ],
   "title": "Unmanned narco subs; New regional drug threat",
   "topic": "Unmanned narco submarines regional threat",
+  "us": false
+ },
+ "unsolved-murder-dump-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T01:04:04+00:00",
+  "headlines": [
+   "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T01:04:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVhiOWVfSEZvOUlac2trZFFieUJUbkN0MFRqdHdwRUxVTXdhQ1ZnajRXUmVod1o2dFN4Vkwzblh0SndrMDNUZlhRenk5Z0Jlc3RRT3lXU0xqVFdGUHpONFRUZGx5OXlJVERQelBMcEU1TklGXzM1MzJ5LUdtREZ2WHRBNTdVRTN1anNmRmx5bkphREFYRGhwWFZ6bHVsUU14cExWV05jUnh2ZGlTR3BsQWFkdWt6TEpsLXFF?oc=5",
+   "published": "2026-12-17T23:00:00+00:00",
+   "title": "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVhiOWVfSEZvOUlac2trZFFieUJUbkN0MFRqdHdwRUxVTXdhQ1ZnajRXUmVod1o2dFN4Vkwzblh0SndrMDNUZlhRenk5Z0Jlc3RRT3lXU0xqVFdGUHpONFRUZGx5OXlJVERQelBMcEU1TklGXzM1MzJ5LUdtREZ2WHRBNTdVRTN1anNmRmx5bkphREFYRGhwWFZ6bHVsUU14cExWV05jUnh2ZGlTR3BsQWFkdWt6TEpsLXFF?oc=5",
+  "names": [],
+  "one_line": "A sister expresses outrage that police did not search a rubbish dump during an unsolved murder investigation.",
+  "recent": [
+   {
+    "published": "2026-12-17T23:00:00+00:00",
+    "source": "Stuff",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Stuff"
+  ],
+  "title": "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump",
+  "topic": "Unsolved murder police search",
   "us": false
  },
  "upper-providence-first-responders": {
