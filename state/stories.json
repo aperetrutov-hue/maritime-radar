@@ -2396,6 +2396,39 @@
   "topic": "Avatar 4 release doubt",
   "us": true
  },
+ "avenir-lng-bunker-vessel-order": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T18:42:57+00:00",
+  "headlines": [
+   "Avenir LNG orders bunker vessel pair from Chinese shipbuilder"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T18:42:57+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels",
+   "published": "2026-12-18T18:03:56+00:00",
+   "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels",
+  "names": [],
+  "one_line": "Avenir LNG ordered a pair of bunker vessels from a Chinese shipbuilder to supply the Caribbean.",
+  "recent": [
+   {
+    "published": "2026-12-18T18:03:56+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder",
+  "topic": "Avenir LNG bunker vessel order",
+  "us": true
+ },
  "azamara-pursuit-overboard-new-zealand": {
   "alerted": null,
   "big_sent": false,
@@ -2521,6 +2554,44 @@
   ],
   "title": "Salesman, 22, Found Dead in Bahawalpur Plaza Room",
   "topic": "Salesman found dead in plaza",
+  "us": false
+ },
+ "baifuyang-bulk-carrier-sinks-china": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T18:42:57+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-18T18:42:57+00:00",
+  "headlines": [
+   "Eight missing, three rescued after bulk carrier sinks in Chinese waters"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T18:42:57+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang",
+   "published": "2026-12-18T17:57:32+00:00",
+   "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang",
+  "names": [
+   "Baifuyang"
+  ],
+  "one_line": "Eight crew members are missing and three have been rescued after a bulk carrier loaded with iron ore sank in Chinese waters.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:57:32+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters",
+  "topic": "Bulk carrier sinks in Chinese waters",
   "us": false
  },
  "ballymena-multi-vehicle-collision": {
@@ -4482,6 +4553,41 @@
   "title": "Brooke Shields’ Husband Chris Henchy Charged With DWI After Hamptons Collision",
   "topic": "Brooke Shields husband DWI collision",
   "us": true
+ },
+ "broughty-ferry-pedestrian-struck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T18:42:57+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-18T18:42:57+00:00",
+  "headlines": [
+   "Woman taken to hospital after being struck by car in Broughty Ferry"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T18:42:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1hOR1J6ZmJMZ0V6cXdqbVFMWFVTZmpTLUZjenk2MU5mdkljZGtEN29wWEFrTlAzakR3QmhSdjV6Mlpod2t6dU5VQWRWcDZKejhZR2hrQlFlUzhGekh1UENtYWlOVnVySzBhakphZGdLM3ZlZkt3UXlGWG9lbEkzNjhCd2p6WjlVVG5rSFljcW01M3dlVUVxQg?oc=5",
+   "published": "2026-12-18T18:40:14+00:00",
+   "title": "Woman taken to hospital after being struck by car in Broughty Ferry"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1hOR1J6ZmJMZ0V6cXdqbVFMWFVTZmpTLUZjenk2MU5mdkljZGtEN29wWEFrTlAzakR3QmhSdjV6Mlpod2t6dU5VQWRWcDZKejhZR2hrQlFlUzhGekh1UENtYWlOVnVySzBhakphZGdLM3ZlZkt3UXlGWG9lbEkzNjhCd2p6WjlVVG5rSFljcW01M3dlVUVxQg?oc=5",
+  "names": [],
+  "one_line": "A woman was taken to the hospital after being struck by a car in Broughty Ferry.",
+  "recent": [
+   {
+    "published": "2026-12-18T18:40:14+00:00",
+    "source": "STV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "STV News"
+  ],
+  "title": "Woman taken to hospital after being struck by car in Broughty Ferry",
+  "topic": "Pedestrian struck by car in Broughty Ferry",
+  "us": false
  },
  "brunswick-county-ocean-highway-crash": {
   "alerted": null,
@@ -13085,18 +13191,19 @@
   "first_seen": "2026-12-18T12:46:52+00:00",
   "headlines": [
    "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships",
-   "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships"
+   "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+   "$1.2b construction contract awarded for four US Navy landing ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T17:01:08+00:00",
+  "last_seen": "2026-12-18T18:42:57+00:00",
   "latest": {
-   "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
-   "published": "2026-12-18T16:22:31+00:00",
-   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships"
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/fincantieri-navy-landing-ship-contract",
+   "published": "2026-12-18T18:24:36+00:00",
+   "title": "$1.2b construction contract awarded for four US Navy landing ships"
   },
-  "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+  "link": "https://www.bairdmaritime.com/security/naval/naval-ships/fincantieri-navy-landing-ship-contract",
   "names": [],
-  "one_line": "Fincantieri Marine Group has won a $1.2 billion contract to build four landing ships for the U.S. Navy.",
+  "one_line": "A 1.2 billion dollar construction contract was awarded for four US Navy landing ships to be built in Wisconsin.",
   "recent": [
    {
     "published": "2026-12-18T12:13:57+00:00",
@@ -13107,14 +13214,20 @@
     "published": "2026-12-18T16:22:31+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-18T18:24:36+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "MarineLink",
-   "gCaptain"
+   "gCaptain",
+   "Baird Maritime"
   ],
-  "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+  "title": "$1.2b construction contract awarded for four US Navy landing ships",
   "topic": "Fincantieri US Navy landing ships",
   "us": true
  },
@@ -13921,7 +14034,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T18:23:56+00:00",
+  "brk_at": "2026-12-18T18:42:57+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
@@ -13930,36 +14043,24 @@
    "Florida mom vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
    "Chilling final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
    "Florida grandma vanishes just hours before she was set to embark on family cruise — as cops reveal last sighting",
-   "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
+   "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’",
+   "Devastated daughter reveals mom Nancy Keck was prepping for cruise just hours before vanishing: ‘Complete mystery’"
   ],
   "hot": "florida-mom-missing-before-cruise",
-  "last_seen": "2026-12-17T18:43:43+00:00",
+  "last_seen": "2026-12-18T18:42:57+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/17/us-news/chilling-final-text-florida-mom-sent-son-before-vanishing-before-family-cruise/",
-   "published": "2026-12-17T18:23:20+00:00",
-   "title": "Haunting final text grandma sent son before vanishing on eve of family cruise: ‘I thought she was being facetious’"
+   "link": "https://nypost.com/2026/12/18/us-news/devastated-daughter-reveals-mom-nancy-keck-was-prepping-for-cruise-just-hours-before-vanishing/",
+   "published": "2026-12-18T18:11:36+00:00",
+   "title": "Devastated daughter reveals mom Nancy Keck was prepping for cruise just hours before vanishing: ‘Complete mystery’"
   },
   "link": "https://nypost.com/2026/12/17/us-news/florida-mom-vanishes-before-family-cruise-cops-reveal-last-sighting/",
-  "names": [],
+  "names": [
+   "Nancy Keck"
+  ],
   "one_line": "A Florida woman mysteriously disappeared just hours before she was scheduled to go on a family cruise.",
   "recent": [
    {
-    "published": "2026-12-17T16:11:22+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   },
-   {
-    "published": "2026-12-17T18:23:20+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   },
-   {
-    "published": "2026-12-17T16:11:22+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   },
-   {
-    "published": "2026-12-17T18:23:20+00:00",
+    "published": "2026-12-18T18:11:36+00:00",
     "source": "NY Post tag cruises",
     "trade": true
    }
@@ -16282,6 +16383,41 @@
   "topic": "GTA 6 bugatti junkyard",
   "us": false
  },
+ "guardia-civil-patrol-boat-rio-alias": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T18:42:57+00:00",
+  "headlines": [
+   "Spain’s Guardia Civil takes delivery of new patrol boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T18:42:57+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/non-naval-security/police/rodman-66-patrol-boat-delivery",
+   "published": "2026-12-18T17:43:49+00:00",
+   "title": "Spain’s Guardia Civil takes delivery of new patrol boat"
+  },
+  "link": "https://www.bairdmaritime.com/security/non-naval-security/police/rodman-66-patrol-boat-delivery",
+  "names": [
+   "Río Alías"
+  ],
+  "one_line": "Spain's Guardia Civil took delivery of a new all-weather patrol boat named Río Alías.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:43:49+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Spain’s Guardia Civil takes delivery of new patrol boat",
+  "topic": "Guardia Civil new patrol boat",
+  "us": false
+ },
  "gulfport-pass-road-lane-closure-ends": {
   "alerted": null,
   "big_sent": false,
@@ -18079,40 +18215,6 @@
   ],
   "title": "Teen Killed In Hyattsville Crash That Hospitalized Five Others Identified By Police",
   "topic": "Teen killed in car crash",
-  "us": true
- },
- "hybrid-electric-ferry-fabrication": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-11T18:23:12+00:00",
-  "headlines": [
-   "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T18:23:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMm9IQy1ZckVLdlduSEFUWEwwYnZ3Z21mS2p0bjZTaWNvUFhoSTRGUlFKZm53V1VxbVFlOXV1b3NWNDlZSU9KT0wtYUtsVng0QXQ2d2NrQzNmMXJMdWFSd21iR0JIS3ZNN0lKVUI1YTNZaVRiUi14ZC15eGlWejVkQWY2ZDFwcW1oUUNZRnNFbDA1eWJ4WXhOS2VDTHRXSVRmdmNB?oc=5",
-   "published": "2026-12-11T18:14:51+00:00",
-   "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMm9IQy1ZckVLdlduSEFUWEwwYnZ3Z21mS2p0bjZTaWNvUFhoSTRGUlFKZm53V1VxbVFlOXV1b3NWNDlZSU9KT0wtYUtsVng0QXQ2d2NrQzNmMXJMdWFSd21iR0JIS3ZNN0lKVUI1YTNZaVRiUi14ZC15eGlWejVkQWY2ZDFwcW1oUUNZRnNFbDA1eWJ4WXhOS2VDTHRXSVRmdmNB?oc=5",
-  "names": [],
-  "one_line": "Washington State Ferries provides an update on hybrid-electric ferry construction and onboard events.",
-  "recent": [
-   {
-    "published": "2026-12-11T18:14:51+00:00",
-    "source": "Orcasonian",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Orcasonian"
-  ],
-  "title": "WSF Weekly Report | Hybrid-electric ferry fabrication underway; stars onboard",
-  "topic": "Hybrid-electric ferry fabrication",
   "us": true
  },
  "hybrid-windfarm-sov-launch": {
@@ -43556,6 +43658,35 @@
   ],
   "title": "John McCain almost died when the Navy’s first ‘supercarrier’ caught fire",
   "topic": "Historic supercarrier fire account",
+  "us": true
+ },
+ "uss-fitzgerald-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T18:42:57+00:00",
+  "headlines": [
+   "Seven Missing After USS Fitzgerald Destroyer Collision in Japan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T18:42:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenY1VV9sRkp2RU41MjFCRGViUGVzUUxDTG13UmZGanRQMlJZTS1qdG9JaTM1OXJxbDhkV0ZfalUyTkEzaGFSdnFtY3p1M0d6TVgtOUQwR3c4Y0Zac01ZWG04NE9UMEFmRlJ3ZWVwMXkxOGwzQWxBZF9VMC11aDh1Q0pKbWk?oc=5",
+   "published": "2026-12-18T05:52:01+00:00",
+   "title": "Seven Missing After USS Fitzgerald Destroyer Collision in Japan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenY1VV9sRkp2RU41MjFCRGViUGVzUUxDTG13UmZGanRQMlJZTS1qdG9JaTM1OXJxbDhkV0ZfalUyTkEzaGFSdnFtY3p1M0d6TVgtOUQwR3c4Y0Zac01ZWG04NE9UMEFmRlJ3ZWVwMXkxOGwzQWxBZF9VMC11aDh1Q0pKbWk?oc=5",
+  "names": [
+   "USS Fitzgerald"
+  ],
+  "one_line": "Seven sailors went missing after the destroyer USS Fitzgerald collided with a container ship off Japan.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "Seven Missing After USS Fitzgerald Destroyer Collision in Japan",
+  "topic": "USS Fitzgerald collision",
   "us": true
  },
  "uss-maine-springfield-trapdoor": {

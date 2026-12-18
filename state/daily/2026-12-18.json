@@ -1,5 +1,5 @@
 {
- "ai_calls": 565,
+ "ai_calls": 559,
  "alerts": [],
  "blocked": [
   {
@@ -478,14 +478,29 @@
    "title": "Ukraine strikes Kerch Bridge again, disrupting rail traffic to Crimea"
   },
   {
-   "conf": 100,
-   "reason": "conflict word (safety layer)",
-   "title": "Captain missing, fire aboard ship in Romanian waters after suspected drone strike"
+   "conf": 95,
+   "reason": "Tanker hit by projectile in the Black Sea conflict zone",
+   "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
   },
   {
-   "conf": 100,
-   "reason": "conflict word (safety layer)",
-   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?"
+   "conf": 90,
+   "reason": "Sanctions targeting Russian shadow fleet and war financing",
+   "title": "EU adds 74 vessels to Russia sanctions list and bars services to Russian-insured tankers"
+  },
+  {
+   "conf": 95,
+   "reason": "Diplomatic talks regarding ongoing Red Sea and maritime armed attacks",
+   "title": "Eight nations urge end to ship attacks, Iran criticises talks"
+  },
+  {
+   "conf": 98,
+   "reason": "Drone strike on tanker in Black Sea conflict zone",
+   "title": "Tanker Anchored Off Romania is Struck by Drone"
+  },
+  {
+   "conf": 98,
+   "reason": "Drone attack on merchant vessel in Black Sea conflict zone",
+   "title": "Tanker struck by drone near Romania, captain missing"
   }
  ],
  "items": [
@@ -2679,6 +2694,55 @@
    "story": "cargo-ship-aground-turkish-black-sea",
    "title": "Romania Searches for Missing Cargo Ship Captain",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-fitzgerald-collision",
+   "title": "Seven Missing After USS Fitzgerald Destroyer Collision in Japan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "baifuyang-bulk-carrier-sinks-china",
+   "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "guardia-civil-patrol-boat-rio-alias",
+   "title": "Spain’s Guardia Civil takes delivery of new patrol boat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "broughty-ferry-pedestrian-struck",
+   "title": "Woman taken to hospital after being struck by car in Broughty Ferry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "fincantieri-us-navy-landing-ships",
+   "title": "$1.2b construction contract awarded for four US Navy landing ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "avenir-lng-bunker-vessel-order",
+   "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Devastated daughter reveals mom Nancy Keck was prepping for cruise just hours before vanishing: ‘Complete mystery’",
+   "us": true
   }
  ],
  "morning_sent": true,
