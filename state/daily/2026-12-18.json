@@ -1,5 +1,5 @@
 {
- "ai_calls": 581,
+ "ai_calls": 612,
  "alerts": [],
  "blocked": [
   {
@@ -514,37 +514,37 @@
   },
   {
    "conf": 100,
-   "reason": "Iranian military strikes hitting oil tankers in the Gulf amid conflict",
-   "title": "Iran hits at least 8 oil tankers in 24 hours across Gulf, highest daily toll of war"
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says it downed US drone near Strait of Hormuz"
   },
   {
-   "conf": 100,
-   "reason": "Attacks on commercial tankers linked to ongoing Middle East conflict",
-   "title": "Eight tankers hit across the Gulf in record single-day attacks"
-  },
-  {
-   "conf": 95,
-   "reason": "Missile attack on commercial vessel linked to regional armed conflict",
+   "conf": 90,
+   "reason": "Attack on oil tanker in Gulf of Aden linked to regional conflict",
    "title": "Saudi-linked oil tanker catches fire in Gulf of Aden, 2 Indians feared missing"
   },
   {
    "conf": 95,
-   "reason": "Commercial tanker struck by military projectile off Djibouti",
+   "reason": "Projectile strike on tanker off Djibouti in active conflict zone",
    "title": "Tanker hit by unidentified projectile off Djibouti — 7 missing as ship remains on fire"
   },
   {
-   "conf": 100,
-   "reason": "Wartime Iranian strikes targeting commercial shipping across the Gulf",
+   "conf": 90,
+   "reason": "Escalation of tanker attacks in ongoing war",
    "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Iran attacks most tankers in single day since start of war"
   },
   {
    "conf": 95,
-   "reason": "Commercial Greek tanker struck by projectile in Black Sea conflict zone",
+   "reason": "Oil tanker strike and fire in conflict-affected waters",
+   "title": "Saudi-owned tanker LILAC burning off Djibouti after strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Military projectile strike on Greek tanker in the Black Sea conflict zone",
    "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
   },
   {
    "conf": 85,
-   "reason": "EU naval boarding of sanctions-linked shadow fleet tanker operating without nationality",
+   "reason": "EU naval forces boarding a sanctioned shadow fleet tanker in the Gulf of Aden",
    "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden"
   }
  ],
@@ -2791,85 +2791,106 @@
   },
   {
    "breaking": false,
-   "score": 5,
-   "story": "duluth-christmas-travel-safety",
-   "title": "Our View: The best Christmas gift is getting there safely",
-   "us": true
-  },
-  {
-   "breaking": true,
-   "score": 88,
-   "story": "ponza-hydrofoil-crashes-into-rocks",
-   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
-   "us": false
-  },
-  {
-   "breaking": false,
    "score": 10,
-   "story": "laguardia-air-traffic-controllers-suspended",
-   "title": "Controllers Suspended, Not Fired, Following Fatal LaGuardia Collision",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 2,
-   "story": "the-deep-vocal-post",
+   "story": "the-deep-vocal",
    "title": "The Deep",
    "us": false
   },
   {
    "breaking": false,
-   "score": 20,
-   "story": "azamara-quest-refurbishment",
+   "score": 25,
+   "story": "azamara-quest-suites-penthouse",
    "title": "Azamara Quest Set To Debut New Penthouse Deck And 12 Suites",
    "us": true
   },
   {
-   "breaking": false,
-   "score": 62,
-   "story": "lake-superior-wreck-discovery-19th-century",
-   "title": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship",
-   "us": true
-  },
-  {
    "breaking": true,
-   "score": 55,
-   "story": "somaliland-coast-guard-pirate-arrests",
+   "score": 30,
+   "story": "somaliland-coast-guard-pirates-arrest",
    "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast",
    "us": false
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "mauritius-crystal-meth-bust",
-   "title": "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation",
+   "score": 50,
+   "story": "msc-armonia-passengers-stranded",
+   "title": "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders",
    "us": false
   },
   {
    "breaking": false,
-   "score": 58,
-   "story": "msc-armonia-passengers-stranded",
-   "title": "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders",
-   "us": true
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Maritime Administration Begins Hydrographic Survey of Area Around Tanker Kairos",
+   "us": false
   },
   {
-   "breaking": true,
-   "score": 74,
+   "breaking": false,
+   "score": 60,
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Tanker Kairos to be pulled off rocks near Sozopol",
    "us": false
   },
   {
    "breaking": false,
-   "score": 30,
-   "story": "msc-world-asia-ship-review",
+   "score": 25,
+   "story": "msc-world-asia-review",
    "title": "New ship review: MSC Cruises’ MSC World Asia",
-   "us": true
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-cement-smuggling-arrest",
+   "title": "Coast Guard arrests 9 while ‘smuggling’ cement to Myanmar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation",
+   "us": false
   },
   {
    "breaking": false,
-   "score": 25,
-   "story": "azamara-quest-refurbishment",
+   "score": 35,
+   "story": "rheinmetall-tampa-frigate-shipyard",
+   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "aponte-fast-ferry-sinks-rocks-italy",
+   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Nearly 150-Year-Old Tom Boy Shipwreck Found Intact in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Med Emre: Transfer of 7,000 metric tons of diesel begins in Cartagena",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "azamara-quest-suites-penthouse",
    "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
    "us": true
   }

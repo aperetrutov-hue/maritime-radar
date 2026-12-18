@@ -1753,6 +1753,41 @@
   "topic": "Corn ship sinks at Iranian port",
   "us": false
  },
+ "aponte-fast-ferry-sinks-rocks-italy": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T19:29:30+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-18T19:29:30+00:00",
+  "headlines": [
+   "Aponte-managed fast ferry sinks after hitting rocks in Italy"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:29:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVJWVp4QmNPazYwQUlWTE9ZVm1LZ1h2VVNady16UVdIaldIeEN4a2YwWXZLdzFsYmNNWmtkVk1HUXBOX2FQZkdpMzhqcEQ5ZDVlQzQydnFkTFlldnpjanE0dXNxZzNZdHY0bTJZRFI2VnhCamhPMWVvdzhFbV9hNGM3YmNoN3lqTElKekxSaDZFa3dyRW5tNnVrbVFZWG5MaVpqQVg1dXZZRGZlejRBQVB5RU8?oc=5",
+   "published": "2026-12-18T15:25:44+00:00",
+   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVJWVp4QmNPazYwQUlWTE9ZVm1LZ1h2VVNady16UVdIaldIeEN4a2YwWXZLdzFsYmNNWmtkVk1HUXBOX2FQZkdpMzhqcEQ5ZDVlQzQydnFkTFlldnpjanE0dXNxZzNZdHY0bTJZRFI2VnhCamhPMWVvdzhFbV9hNGM3YmNoN3lqTElKekxSaDZFa3dyRW5tNnVrbVFZWG5MaVpqQVg1dXZZRGZlejRBQVB5RU8?oc=5",
+  "names": [],
+  "one_line": "An Aponte-managed fast ferry sank after striking rocks in Italy.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:25:44+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
+  "topic": "Fast ferry sinks after hitting rocks",
+  "us": false
+ },
  "arctic-sea-ice-thickening-experiment": {
   "alerted": null,
   "big_sent": false,
@@ -2488,27 +2523,27 @@
   "topic": "Cruise passenger overboard New Zealand",
   "us": true
  },
- "azamara-quest-refurbishment": {
+ "azamara-quest-suites-penthouse": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T19:20:24+00:00",
+  "first_seen": "2026-12-18T19:29:30+00:00",
   "headlines": [
    "Azamara Quest Set To Debut New Penthouse Deck And 12 Suites",
    "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://cruiseindustrynews.com/cruise-news/2026/12/quest-sports-fresh-look-as-first-ship-to-get-azamara-forward-treatment/",
-   "published": "2026-12-18T19:20:24+00:00",
+   "published": "2026-12-18T19:20:38+00:00",
    "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/quest-sports-fresh-look-as-first-ship-to-get-azamara-forward-treatment/",
   "names": [
    "Azamara Quest"
   ],
-  "one_line": "Azamara Cruises introduced the transformed Azamara Quest in Miami following extensive refits in Greece.",
+  "one_line": "Azamara Cruises celebrated the debut of its newly enhanced Azamara Quest in Miami following an extensive transformation.",
   "recent": [
    {
     "published": "2026-12-18T14:34:05+00:00",
@@ -2516,18 +2551,18 @@
     "trade": false
    },
    {
-    "published": "2026-12-18T19:20:24+00:00",
+    "published": "2026-12-18T19:20:38+00:00",
     "source": "Cruise Industry News",
     "trade": true
    }
   ],
-  "score": 25,
+  "score": 30,
   "sources": [
    "Cruise Addicts",
    "Cruise Industry News"
   ],
   "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
-  "topic": "Azamara Quest suite expansion",
+  "topic": "Azamara Quest penthouse deck",
   "us": true
  },
  "aztec-road-train-vehicle-crash": {
@@ -5392,20 +5427,20 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T11:38:59+00:00",
+  "brk_at": "2026-12-18T19:29:30+00:00",
   "brk_score": 85,
   "eff": 72,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Med Emre spill slows leveling work at Cartagena port",
    "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage",
    "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel",
    "Med Emre Capsized tanker secured",
    "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas",
-   "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\""
+   "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
+   "Med Emre: Transfer of 7,000 metric tons of diesel begins in Cartagena"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-18T15:32:56+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RQUg1NjhOak95cnoza3FfYmhGbjZidl85MmdYVzZJUjFScUFaU1l3X3hITVpoQmRNWkRVWWhsRjRkN2NvMHROUlVhaFBFd2EtUlNodWVTTWZpUS0wSkk1TldVNFc1MXk0VDljemJzakRFOXdJVHp6QTZB?oc=5",
    "published": "2026-12-18T12:40:10+00:00",
@@ -5425,6 +5460,11 @@
    {
     "published": "2026-12-18T12:40:10+00:00",
     "source": "Puente de Mando",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T09:43:03+00:00",
+    "source": "Forbes España",
     "trade": false
    }
   ],
@@ -7928,6 +7968,41 @@
   "title": "WATCH: A makeshift boat packed with 66 migrants is intercepted by the U.S. Coast Guard in the Caribbean, with aerial footage capturing the vessel as crews move in to assist those onboard. ⠀ The Coast Guard says the vessel was stop",
   "topic": "Coast Guard migrant boat interdiction",
   "us": true
+ },
+ "coast-guard-cement-smuggling-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T19:29:30+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-18T19:29:30+00:00",
+  "headlines": [
+   "Coast Guard arrests 9 while ‘smuggling’ cement to Myanmar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:29:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJd3BnMGtPa2F2RnJwdG1GR0QtdktteFp3UjBmU1owTFpoNTBGUVQzUFVzZ0JuVUlQTUVDZEZ6b093Z21JN3ZBM2QtRzM2Uzdia1k3OFNRWHRZNUZ6QnB5WktZV2o2S3VHcmQ4MjFteDh6RDg?oc=5",
+   "published": "2026-12-18T10:32:53+00:00",
+   "title": "Coast Guard arrests 9 while ‘smuggling’ cement to Myanmar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJd3BnMGtPa2F2RnJwdG1GR0QtdktteFp3UjBmU1owTFpoNTBGUVQzUFVzZ0JuVUlQTUVDZEZ6b093Z21JN3ZBM2QtRzM2Uzdia1k3OFNRWHRZNUZ6QnB5WktZV2o2S3VHcmQ4MjFteDh6RDg?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard arrested nine individuals for smuggling cement to Myanmar.",
+  "recent": [
+   {
+    "published": "2026-12-18T10:32:53+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "New Age BD"
+  ],
+  "title": "Coast Guard arrests 9 while ‘smuggling’ cement to Myanmar",
+  "topic": "Coast Guard arrests cement smugglers",
+  "us": false
  },
  "coast-guard-cocaine-seizure-19000": {
   "alerted": "2026-12-11T17:54:13+00:00",
@@ -21406,19 +21481,19 @@
   "eff": 69,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "No air pollution in Sozopol from the damaged tanker Kairos",
    "Oman says oil spill from stranded tanker has affected some beaches",
    "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring",
    "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed",
    "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun",
+   "Maritime Administration Begins Hydrographic Survey of Area Around Tanker Kairos",
    "Tanker Kairos to be pulled off rocks near Sozopol"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFFkNjJPWWR4RkVlLXJMRzdPOHk0Q1lPb1pzNHk3d0h0LWVDOWY4Z09iTFFQdXBEMFYwRkhjNnMxaS1zLXpycW81dm51QkxSVkFHdllsWUhtOVUwaWV2MF9hT0J4TTd6blJvT1Nhd3BSR0JtYzdhVmRYaE04cVJkbV9MU0UwdUpLYXM1b2Y4Z18zWXJnRjg5QktGQmk2LTBHRW55TDhxdGh5eWlxVVptVVpJRF9OTmYxOWtmM2NTNWlHdzVDT3hr?oc=5",
-   "published": "2026-12-18T12:30:37+00:00",
-   "title": "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2xpeWY2aTJFWmZzcURxX01OUGdKV2xKYVFibWV0Njh6VURFRFJuam1sdEpVeC1vZFYwUC1tRlIwYWNVWUV3U1ZFaW5aV3gzeEMxWFFHdmpIdi1peWJrU1NHOXhhcnNGd090X0t3LTFRY0lCOHJ6NlZoVGh3V2RKaEl3b0ZLbkZQY0ZRa3ZOUDJtYk9icXJMZ0Y2cF92U01Zb1llY2pzZ3dtS2VWMlBUNF8xUk9iT0oweWU0TzdGYUw?oc=5",
+   "published": "2026-12-18T14:52:17+00:00",
+   "title": "Maritime Administration Begins Hydrographic Survey of Area Around Tanker Kairos"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
@@ -21434,6 +21509,11 @@
    {
     "published": "2026-12-18T12:30:37+00:00",
     "source": "The Sofia Globe",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T14:52:17+00:00",
+    "source": "БТА",
     "trade": false
    },
    {
@@ -22877,23 +22957,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T08:23:15+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-18T19:29:30+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Researchers Identify 1880 Schooner on Lake Superior",
    "150-year-old intact shipwreck discovered in the depths of Lake Superior",
    "‘Toy Boy’ Found After Sinking 145 Years Ago Near Marquette",
    "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
    "Researchers Identify 1880 Schooner Wreck in Lake Superior",
+   "Nearly 150-Year-Old Tom Boy Shipwreck Found Intact in Lake Superior",
    "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWtzODhfaVlyQ1Yyb3JUTmh1QVdkcDUxTVdBU1hieUdPSklPX3VjdXZybkZRZU1sRXhiMGNIZktQWlJJbENDVGZRMnNabHBhYnZVY2pvZThkX2llLW9CeUczaXl4NHdJaW5QSzNSREJMUUlQU2NHTzBxd0xGVjc5X3JZdlBDaGo5NmtZ?oc=5",
-   "published": "2026-12-18T19:16:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUdVSUYwZ0F2Z3FQdDJaX1Y2M281c1BVQy1kajNzcmJLTWZYZUIzV1MzcWNlYUtEOGthWTlnQWRZRWVEWTZqcV9RdWFxcjk5TE1RZUFQejZRM0h1bk5uTXRaZWFoS1dJY1NTMzlRMndEc0NYaWViUW9MU3Z0Mkh5VnVuaGNIclNV?oc=5",
+   "published": "2026-12-18T19:21:19+00:00",
    "title": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHd2Zk5jVDhlaGpXYm9Lb3lJZUg3dkcweEJlVVlQbXRyRnlUa3J4M01Ba1ZBOEJIMnI0SUU4U1FXQlBHMnkzWUtJM3RSTTlhVW1JNEE1dlFZSmE1TEMybzFEMTZJTDNFZVJXdi1WajB0Wm5vQjVHNlotRXlHbEZFNElLbnI3Vy1YYjdnbm1oWXVPYS1rRWRMSA?oc=5",
@@ -22906,8 +22987,13 @@
     "trade": false
    },
    {
-    "published": "2026-12-18T19:16:55+00:00",
-    "source": "Huron Daily Tribune",
+    "published": "2026-12-18T18:02:42+00:00",
+    "source": "Aktualita.co",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T19:21:19+00:00",
+    "source": "Manistee News Advocate",
     "trade": false
    }
   ],
@@ -22921,7 +23007,8 @@
    "Radioresultsnetwork.com",
    "Geo News",
    "cwibc.co.id",
-   "Huron Daily Tribune"
+   "Aktualita.co",
+   "Manistee News Advocate"
   ],
   "title": "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
   "topic": "Lake Superior historic schooner found",
@@ -25889,7 +25976,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_at": "2026-12-18T19:29:30+00:00",
   "brk_score": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
@@ -25898,7 +25985,7 @@
    "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTFiUktBT2dTd01mN3puTExsby0weENONUtDU1R3Z0wxOG8xY28yemJCNEVjSzVfaGtKa3hkdjc2cDZfUE5MS2JkZW8ycmN4TE51NU1mS0liNmZNMWxINnZ4YzZGQU9UN0FHQnNfcm1fTnQ4RmJvRjA4THhyaWVRek5IdEJRcHFWcjZUTDdlQzRBOUNYSFBHRlJXWDR6LWl6NFFZWl8yYWtoS0ZBYmotWjAwY0ctLTJnazY4VE1Eel9nM05ieF9kQUF2MHkwZ0Jwb1h1WDVNc3drVTAyTlHSAeMBQVVfeXFMT2tGbkZhdWQxV1FVVzhCNExyNHlCVEZnSkpBcFN1b2lubWdLdEV0allDck9hNUxlYW5tMDhXOHRDWEtUYURjLXhqUS01ZkQ0Vkt3UlhzUjd4aVJqZzNMZXp3RU1nUXRlclJkVkszLVVqNFlfLUZXRHB6UFZ6N2RMSTYtU0dlQ2xaeXJXMmdmSkdvTTF5UnQ1UUN6QVhGZFgyZDFPVEVxUGlMcl9Uc3FxWDloOE1pa2NKTTVNQ3R3LWZ4OXg3ZC0xRnMwVVd3bVZMMHhZeXEwREFDREY5b291T0Z5WjQ?oc=5",
    "published": "2026-12-18T18:23:47+00:00",
@@ -27685,7 +27772,7 @@
    "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders"
   ],
   "hot": "msc-armonia-passengers-stranded",
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSV29lN1NiN2tkR2hrd1VKMWhFZVNmSHJUcXA4eG5RQl85VFh3V3hwejVkSVpXc1JORGltczdPeEhabDJIZEJkazdFbmNWS3ZBaFFXRjZDUXdQMUsxeFZzbVZhbTdDRGxWcnBWRWltYXdsUQ?oc=5",
    "published": "2026-12-18T14:34:48+00:00",
@@ -28024,26 +28111,24 @@
   "topic": "MSC World Asia passenger medevac death",
   "us": false
  },
- "msc-world-asia-ship-review": {
+ "msc-world-asia-review": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T19:20:24+00:00",
+  "first_seen": "2026-12-18T19:29:30+00:00",
   "headlines": [
    "New ship review: MSC Cruises’ MSC World Asia"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bFNkUXVJa21lUDBrQmUxbFhRaFhycWs2bm9fOE5kdmJ4UUpZYjhFekE0TFJjWVVqc1lzZjA4V2tLS2xSd054Q0ZOZFZ4QUJiQXVqc1kzMlc2UFFHVThDWWtCWXU2clNGNk84VGM1dzVyalFiNDdaelNlNUJqc2s?oc=5",
    "published": "2026-12-18T15:24:05+00:00",
    "title": "New ship review: MSC Cruises’ MSC World Asia"
   },
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bFNkUXVJa21lUDBrQmUxbFhRaFhycWs2bm9fOE5kdmJ4UUpZYjhFekE0TFJjWVVqc1lzZjA4V2tLS2xSd054Q0ZOZFZ4QUJiQXVqc1kzMlc2UFFHVThDWWtCWXU2clNGNk84VGM1dzVyalFiNDdaelNlNUJqc2s?oc=5",
-  "names": [
-   "MSC World Asia"
-  ],
-  "one_line": "Travel Weekly reviewed the amenities and layout of MSC Cruises' new ship MSC World Asia.",
+  "names": [],
+  "one_line": "A new ship review examines MSC Cruises’ MSC World Asia.",
   "recent": [
    {
     "published": "2026-12-18T15:24:05+00:00",
@@ -28051,13 +28136,13 @@
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 25,
   "sources": [
    "Travel Weekly - Home"
   ],
   "title": "New ship review: MSC Cruises’ MSC World Asia",
-  "topic": "MSC World Asia review",
-  "us": true
+  "topic": "MSC World Asia ship review",
+  "us": false
  },
  "msc-world-europa-saint-lucia": {
   "alerted": null,
@@ -35146,6 +35231,39 @@
   "topic": "Hybrid offshore vessel energy-recovery crane",
   "us": false
  },
+ "rheinmetall-tampa-frigate-shipyard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T19:29:30+00:00",
+  "headlines": [
+   "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:29:30+00:00",
+  "latest": {
+   "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+   "published": "2026-12-18T18:49:19+00:00",
+   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection"
+  },
+  "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+  "names": [],
+  "one_line": "American Rheinmetall and Port Tampa Bay agreed to pursue a new Florida shipyard contingent on a US Navy frigate selection.",
+  "recent": [
+   {
+    "published": "2026-12-18T18:49:19+00:00",
+    "source": "gCaptain",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+  "topic": "Rheinmetall Tampa frigate shipyard",
+  "us": true
+ },
  "richard-camaur-obituary": {
   "alerted": null,
   "big_sent": false,
@@ -38685,18 +38803,18 @@
   "topic": "Somali pirate attacks high",
   "us": false
  },
- "somaliland-coast-guard-pirate-arrests": {
+ "somaliland-coast-guard-pirates-arrest": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T19:20:24+00:00",
-  "brk_score": 55,
-  "first_seen": "2026-12-18T19:20:24+00:00",
+  "brk_at": "2026-12-18T19:29:30+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-18T19:29:30+00:00",
   "headlines": [
    "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVhtM3lxRnZybkhaMVdnVk5EckFObzRtTUVEclUwN3E2dk5HNGFoc3RicnZhQlM2dVg0OUpmMFo5VFlVTXozV2FMRmMwVEhYRjBkdm1OdGdfUWdDRGVkZDBoTzJCMXJBMnh2b09kUlZSbm5adzRTQ291OTZjcHF5RkZoQlI0MkcwLWtIcVVRU0JSb2NrVHc3ZGVtSmt0TE9BaS1EZ1FKd3NMMW95R2JINXdPVUdJNTlFSUpNU0MwbkhqUQ?oc=5",
    "published": "2026-12-18T17:41:36+00:00",
@@ -38704,7 +38822,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVhtM3lxRnZybkhaMVdnVk5EckFObzRtTUVEclUwN3E2dk5HNGFoc3RicnZhQlM2dVg0OUpmMFo5VFlVTXozV2FMRmMwVEhYRjBkdm1OdGdfUWdDRGVkZDBoTzJCMXJBMnh2b09kUlZSbm5adzRTQ291OTZjcHF5RkZoQlI0MkcwLWtIcVVRU0JSb2NrVHc3ZGVtSmt0TE9BaS1EZ1FKd3NMMW95R2JINXdPVUdJNTlFSUpNU0MwbkhqUQ?oc=5",
   "names": [],
-  "one_line": "The Somaliland Coast Guard intercepted and arrested six suspected pirates operating off the Sanaag coast.",
+  "one_line": "Somaliland Coast Guard arrested six suspected pirates off the Sanaag coast.",
   "recent": [
    {
     "published": "2026-12-18T17:41:36+00:00",
@@ -38712,12 +38830,12 @@
     "trade": false
    }
   ],
-  "score": 55,
+  "score": 30,
   "sources": [
    "Hiiraan Online"
   ],
   "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast",
-  "topic": "Somaliland pirate arrests",
+  "topic": "Somaliland Coast Guard pirate arrests",
   "us": false
  },
  "south-africa-rugby-world-cup": {
@@ -41242,16 +41360,16 @@
   "topic": "Missing Terre Haute teenager",
   "us": true
  },
- "the-deep-vocal-post": {
+ "the-deep-vocal": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T19:20:24+00:00",
+  "first_seen": "2026-12-18T19:29:30+00:00",
   "headlines": [
    "The Deep"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T19:20:24+00:00",
+  "last_seen": "2026-12-18T19:29:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRHItMFBSUkhfWDZkTzdxbnMwSl9mZV9XYXdraC1uOWJxVU0zNWxPUU9OTnUwNTVYcE9fODN4cDdnbW9kcWNZY2lnbUlvM2pYLUUtUFRLYW96Vmpj?oc=5",
    "published": "2026-12-18T17:59:13+00:00",
@@ -41259,7 +41377,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRHItMFBSUkhfWDZkTzdxbnMwSl9mZV9XYXdraC1uOWJxVU0zNWxPUU9OTnUwNTVYcE9fODN4cDdnbW9kcWNZY2lnbUlvM2pYLUUtUFRLYW96Vmpj?oc=5",
   "names": [],
-  "one_line": "A blog post titled 'The Deep' was published on Vocal.",
+  "one_line": "An article titled The Deep was published on Vocal.",
   "recent": [
    {
     "published": "2026-12-18T17:59:13+00:00",
@@ -41267,12 +41385,12 @@
     "trade": false
    }
   ],
-  "score": 2,
+  "score": 10,
   "sources": [
    "Vocal"
   ],
   "title": "The Deep",
-  "topic": "Vocal post The Deep",
+  "topic": "The Deep narrative article",
   "us": false
  },
  "thiruvallam-backwater-tourism-accident": {
