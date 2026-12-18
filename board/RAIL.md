@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 09:53 Vilnius
+# News board — Fri 18 Dec 10:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2RvaGRxMzV5emN4ZmVkVEd6cHZqdUgtTGVGZTA0N2czQ3VuemhLWXgzZ3NVQkpnTTFOSVBHUF9kN2twWGFYSFl5UnJmNHk4eUJDdkY4NlhNNGNEVjNOUDdmdzd0NHllcXh1bG9yYUNmbjZGZTJJQjZxd0JYNExRNjE5Nm9BczBnclI1QXd3a28zZlIwRHY0SjZJSS1vWnhUTzdtdlN1Tmk?oc=5)
 - **47** 🇺🇸 **Chambersburg woman charged in fatal train collision** — A Chambersburg woman was charged following a fatal train collision in Antrim Township.
   - Angle: Chambersburg Woman Charged Following Fatal Train Collision in Antrim Township · Show: crash scene photos · Next: court appearance
-  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUhSX0ZFbHBGMzh3TTRkQ2lJS3ltd3dsbHVTTDYyQUR5MTRySC02SW1FT1dpOVh2NTVkbHE4bHc0RXBhUWdnV2huaDBSSjh0MDJOLVFiUlZKSWZZTGlnQWxnbzgwdW1VaTY5Z1VrU19GelNndHhzN3VkZ1U2WEZGbmp6Qzl5RWRDX2JaRGo3MlQ0R0oxcUZwSGNNMThhVXJhT1E?oc=5)
+  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUhSX0ZFbHBGMzh3TTRkQ2lJS3ltd3dsbHVTTDYyQUR5MTRySC02SW1FT1dpOVh2NTVkbHE4bHc0RXBhUWdnV2huaDBSSjh0MDJOLVFiUlZKSWZZTGlnQWxnbzgwdW1VaTY5Z1VrU19GelNndHhzN3VkZ1U2WEZGbmp6Qzl5RWRDX2JaRGo3MlQ0R0oxcUZwSGNNMThhVXJhT1E?oc=5)
 - **45** 📹 **North Wales rail sinkhole** — A sinkhole discovered beneath train tracks near Penmaenmawr shut down the North Wales main line for urgent emergency repairs.
   - Angle: Sinkhole Opens Under Railway Tracks in North Wales, Halting Trains · Show: track sinkhole footage · Next: rail line reopening
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)

@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 09:53 Vilnius
+# News board — Fri 18 Dec 10:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,8 +12,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **Olivia Kim Quinn dashcam video release** — Full dashcam footage sparks national debate after capturing Olivia Kim Quinn threatening a fatal attack before a police-involved shooting.
   - Angle: Chilling Dashcam Video Captures Olivia Kim Quinn Threatening 'I'm Going to Kill You' · Show: chilling dashcam video · Next: Civil rights legal proceedings
   - 8 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5)
-- **68** 🇺🇸 🎥 **Cicero firework explosion video** — Security camera footage captured a dramatic firework explosion in Cicero.
-  - Angle: VIDEO: Cicero Firework Explosion Caught on Camera · Show: CCTV explosion footage · Next: Medical update
+- **68** 🇺🇸 🎥 **Cicero firework explosion caught on camera** — Dramatic footage captured a fireworks explosion and a helicopter striking a tree.
+  - Angle: Dramatic Video Shows Cicero Firework Explosion Caught on Camera · Show: explosion caught on camera · Next: Medical update
   - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5)
 - **66** 🇺🇸 🎥 **Car crashes into Fairfax building** — Surveillance footage captured the moment a car crashed into a Fairfax building with no injuries reported.
   - Angle: CAUGHT ON CAMERA: Car Crashes Directly Into Fairfax Building With No Injuries · Show: CCTV of car crash
@@ -26,4 +26,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnh2Q1JXeUVmQUozblpxMV9PdENlX2owS2x5b0NKQzlKT255WFZLLVhTdWhqZGJRdWRpQXhrbGl6dWZkX21BZUcyLTlDUW1PMTlkZGp0YS1qVjd0VExLRWViWGFxNTF4YXJxVVIweE12Vnk0Nm1DMGZ0Rnpubm9LN3RZZVNKZGpiY0ZLS3FfdTByYWpCaVNNWFhsZ3BPMmE5RlowaEdxN1ByTFNU?oc=5)
 - **40** **Amaljith railway death** — Indian actor and influencer Amaljith was found dead on railway tracks at the age of 32.
   - Angle: Actor and Influencer Amaljith Found Dead on Railway Tracks at 32 · Show: photos of actor · Next: Police autopsy report
-  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)

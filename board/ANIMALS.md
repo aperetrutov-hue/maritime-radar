@@ -1,26 +1,26 @@
-# News board — Fri 18 Dec 09:53 Vilnius
+# News board — Fri 18 Dec 10:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **88** 🇺🇸 🎥 **Daycare raccoon attack** — Baby's daycare death raises questions after raccoon attack.
-  - Angle: Baby Killed in Raccoon Attack at Daycare · Show: daycare building photos · Next: court arraignment
-  - 3 outlets · first report 33 h ago · YT best: Inside Edition 209K in 28.8h · [news](https://youtu.be/iDpnv8JRy4E)
+- **88** 🇺🇸 🎥 **Daycare raccoon attack baby death** — A tragic daycare incident in which a pet raccoon attacks and kills a baby sparks national outrage and arrests in Florida.
+  - Angle: Baby's Daycare Death Raises Questions Over Pet Raccoon Safety · Show: bodycam video of arrest · Next: court trial
+  - 3 outlets · first report 33 h ago · YT best: Law&Crime Network 510K in 32.1h · [news](https://youtu.be/iDpnv8JRy4E)
 - **67** 🇺🇸 **Montana hiker fatal grizzly attack voicemail** — A Montana hiker left a final voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search team photos · Next: Wildlife service report
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
 - **67** 🇺🇸 **Montana hiker fatal grizzly attack** — A Montana hiker left a final chilling voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search area photos · Next: Wildlife officials report
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **67** 🇺🇸 **Montana fatal grizzly bear attack** — A Montana hiker left a final voicemail for his father moments before being killed in a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail Before Fatal Grizzly Bear Attack · Show: search team photos · Next: Wildlife department final report
-  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **67** 🇺🇸 **Montana hiker grizzly attack voicemail** — Montana hiker leaves final voicemail to his father moments before fatal grizzly bear attack.
   - Angle: Hiker leaves final voicemail to dad moments before fatal grizzly bear attack · Show: wilderness search area · Next: Wildlife agency report
-  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **64** 📹 **Fitzroy Island crocodile attack** — A 23-year-old woman was hospitalized after being bitten by a juvenile crocodile while swimming off Fitzroy Island near Cairns, Australia.
   - Angle: Crocodile Attacks Swimmer at Popular Fitzroy Island Tourist Resort · Show: island scene video · Next: Wildlife department beach safety report
-  - 31 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaThYMXdmN2YxTzhlVW02TERGYkZ4UW9yZnpOWXVac0RJQ1FQVTFpNUNsY1JsYnZaOEcxUWFzQTBEejc3T0IzWGpfdU1SQ3hzcU5nckRsck83SnNZRDVhVjNZTW4?oc=5)
+  - 31 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaThYMXdmN2YxTzhlVW02TERGYkZ4UW9yZnpOWXVac0RJQ1FQVTFpNUNsY1JsYnZaOEcxUWFzQTBEejc3T0IzWGpfdU1SQ3hzcU5nckRsck83SnNZRDVhVjNZTW4?oc=5)
 - **51** 📹 **Arunachal rogue elephant kills 3** — A captive elephant turned rogue killed three people and crushed a vehicle in Arunachal Pradesh's Namsai district before being tranquilized.
   - Angle: Rogue Elephant Rampage Kills 3, Crushes Car in Arunachal Pradesh · Show: aftermath and crushed car · Next: Local wildlife authority briefing
   - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbDdqbERxQ3lRMnotRF9kTDY4S25QaWV6WUNTcmNDOGVzQm9rdUgwWjdTNE9HQk1JVmlSay1VUTZlTDV2UHRBaW54VmlxbnFxUFpkM3lhVzNRU1FXX3N0WDNQc2haWTRHWVZoZnRaMWFoaDk4OVhuUjU3M2tuU2tyWHp2RUFwRHJfS3pwdGIwWGNpYXJrci1qeFlaTEdXa2xycGswZUlMWXB3aUJGLXFfeEYzTWp5RGlhTDRQZFBvNEN5ZVRwdHkxbUk5a3ZDcDhrRHMwRm1GSEJXYkJodkYwWC1rb3hGM0Ji?oc=5)

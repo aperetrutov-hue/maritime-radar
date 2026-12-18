@@ -1,8 +1,11 @@
-# News board — Fri 18 Dec 09:53 Vilnius
+# News board — Fri 18 Dec 10:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
+- **100** 🇺🇸 📹 **Congress overrides Epstein files veto** — Congress overwhelmingly overrides President Trump's veto of the Epstein files transparency bill, forcing it into law.
+  - Angle: Congress Overrides Trump's Veto on Epstein Files Bill · Show: Congress voting · Next: DOJ document release
+  - 3 outlets · first report 16 h ago · YT best: New York Post 2.4M in 5.1h · [news](https://youtu.be/sA4eHR0tkgo)
 - **61** 🇺🇸 **Michael Durrell death** — Actor Michael Durrell, best known for roles in 'Beverly Hills, 90210' and 'Matlock', has died at age 87.
   - Angle: Michael Durrell, 'Beverly Hills, 90210' and 'Matlock' Actor, Dies at 87 · Show: photos clips of actor
   - 80 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iV1RWVy1ONmJKYUNCb2lFTWExUDNEYnJUSWd2XzZJU2Y5d1JfWDJBZlBGNU1FUlhiaS16ZTZPWkVKMHBuN2RnYXVWeWh1ZDl0dXo5cTUySEpuNmd6VWd4UzBR?oc=5)
@@ -23,10 +26,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2tDYXZmN1NjRG5YUTNTZlBhczZYb3FsUkp3UEMyS0NuN3Q5YW9RNEZBU0ptU01mSDdkcnI4ZVVRY19FRW5yOHlyX1pVblRaeVBZRmNEbmZwME53dWdFSXg2ZmRoaHFtVGh0NWFTTWFqZnhkRlB4dHJ2QXgwdHJtYjdUdUgwSmI1UFpHV0I1Uk9ibktxVldlRFJYQVJmOS0xc0I1RlBzajNJdFRXTzh3Y3VZRWprWjFnQVFuRXZHcFdFTjdfaU5uLXJRVTEzQXowNUdQa0Q4NnNDd2t3U2VRRlBJM0ZvMGM1YjdtN3FaQkxpc0h3a1R4eHluZXNJNVJnNHdwaVVB0gGLAkFVX3lxTE9sVTdxZHFzV0gzczVTRXVic04xam9Ick9BeFpMWDQ5enRFY3JIZWhqUUp1OU04cmpaZnFpT3lIek00LUpJMnVRNlZEZ0JkSXZySzVMZjJ5ajNUc0FyaDdua292TkVIc0prQzZUWFRNSkYyV3BjTkF4aHlPUnZPTEtxY1d6VEtLQnZQMW5KM0ZadlVIQU5mSWVWcGNvTUxuYWZDUHVrRE9FTE53U1JpSUhzNmlmQmFoSWZmQ0JXa2J0d3BNZ2pGRTZYTUY2eXhwbUxsclhjRVJzNmtHUHU3T0VHWFFEZ1VBWWQyYVZYZl9TSjUwdU1YZlVYc3k0cjRnX3o5SDR0a2dwcExfQQ?oc=5)
 - **45** **Sex Pistols star hospitalized** — Sex Pistols star Steve Jones, 71, was rushed to the hospital with health issues minutes before a scheduled stage appearance.
   - Angle: Sex Pistols Guitarist Steve Jones Rushed to Hospital, Canceling Gig · Show: archive band photos · Next: hospital health update
-  - 7 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
+  - 7 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVEd2o3TDZZU1FacUkxemtLU1dtZUpQNWZzdnFnTm9MOEEtWUlYc3ZLaDE1ekRPRjl4TjdzN19kSGE4RndWUzZ3WnlPakEwZ2MzT3oxTXpJX3JSOHhKcDZfUzU2M19xWWVfVTFvUlcwbjlQdllhaDZtZHhmelNtOW9seWVST05QQVBUN0pjWEFZUTZCaUhyLWxaM0RzUERwVjRsSHZnRU1Ralk?oc=5)
 - **40** **Actor Amaljith railway death** — Actor and influencer Amaljith was found dead on railway tracks at the age of 32, triggering a police investigation.
   - Angle: Actor and influencer Amaljith found dead on railway tracks at 32 · Show: actor portraits · Next: Police investigation findings
-  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
 - **40** **Poojitha Jonnalagadda death** — Veteran Telugu actor Poojitha Jonnalagadda passes away at 50, leaving family and fans in mourning.
   - Angle: Veteran Telugu actor Poojitha Jonnalagadda dies at age 50 · Show: actor portrait photos · Next: Memorial service
-  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0xOVjBSb19VQjY4RzB3VGVIWl9fSWc2UlZmLWJWMmhUZ0JaaVJqY1JlWFlCSWpvUWVvWHFYM052NHZiS0Q0UzhKZmplRzYyNVcwa3BwZ3ZDTm1OdHl5Q2VCNjR4QWUzQ255RjJiZ3lGMmdycVBWTG1vWEpwSTR2eGJJYw?oc=5)
+  - 7 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0xOVjBSb19VQjY4RzB3VGVIWl9fSWc2UlZmLWJWMmhUZ0JaaVJqY1JlWFlCSWpvUWVvWHFYM052NHZiS0Q0UzhKZmplRzYyNVcwa3BwZ3ZDTm1OdHl5Q2VCNjR4QWUzQ255RjJiZ3lGMmdycVBWTG1vWEpwSTR2eGJJYw?oc=5)

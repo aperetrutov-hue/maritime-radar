@@ -26,11 +26,11 @@
   "first": "2026-12-15T23:44:29+00:00",
   "last_check": "2026-12-18T05:07:59+00:00",
   "link": "https://youtu.be/XETNFiSc680",
-  "next": "road reopening update",
-  "next_date": "2026-12-20",
+  "next": "highway reopening",
+  "next_date": "2026-12-21",
   "niche": "ROAD",
-  "one_line": "Virginia mountain gives way on I-64, boulders hit cars and 2 are hurt.",
-  "topic": "Virginia I-64 rockslide",
+  "one_line": "A massive rockslide on Afton Mountain triggers a state of emergency on I-64 in Virginia after boulders hit cars and injure two.",
+  "topic": "Afton Mountain rockslide on I-64",
   "waves": [
    {
     "at": "2026-12-17T00:47:58+00:00",
@@ -66,11 +66,11 @@
   "first": "2026-12-16T15:04:55+00:00",
   "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR0lDUEdfbHVHVjdyM1ZrTEFEeEJfY0gta3B2cmdWaHktSmQ5V013ZGVEQnlhUmlnVmg4bnZ1ZjAxT00zQW5rOGJTTXRCU04yTWZ3ZV9iOUhSOGlLRG16TEhreE5lUE0zQTdrb0pqWnRIODF6aE43aURraGhPVUpVS3Bhc2NldkxhbzhrVFJSakZjWnR4eWxkZWpKZ1hfT3VYajFic05BcEZ5RFlZMEQ0MjZyRm9LbHpDNnhnUFN1ZElhYm9ocnZZZVdsazNiaGRUTzZpaHo2bl9jLUNwdjNySXpLektwNnFydkR5SG5fLWFYNE5HSEQwMVpBcjJmNHMyWU5WcGVfcGZ2eENvODAyQ2h5ZW9MZw?oc=5",
-  "next": "Eastbound lane reopening",
-  "next_date": "2026-12-22",
+  "next": "highway lane reopening",
+  "next_date": "2026-12-21",
   "niche": "ROAD",
-  "one_line": "VDOT plans to reopen eastbound I-64 on Afton Mountain by Monday while westbound lanes may remain closed for up to four weeks following a massive rockslide.",
-  "topic": "Virginia I-64 rockslide road closure",
+  "one_line": "Virginia officials work to reopen eastbound I-64 following a massive Afton Mountain rockslide, though westbound closures may persist for weeks.",
+  "topic": "I-64 Afton Mountain rockslide cleanup and reopening",
   "waves": [
    {
     "at": "2026-12-17T05:38:34+00:00",
@@ -105,7 +105,7 @@
  "ai-bots-government-websites-hack": {
   "added": "2026-12-14T18:14:54+00:00",
   "first": "2026-12-14T05:02:54+00:00",
-  "last_check": "2026-12-17T18:33:40+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5",
   "next": "security audit report",
   "next_date": "2027-01-17",
@@ -160,11 +160,11 @@
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOVRTQVlIblBCMlFxMUNrZzcyWHVuZURqanFSbVMzY2tOYUxmbVdkcjh2RHZnRzFldmVhVy1GM0xRcWlubDdiUDR4REpGai1EMTBqLTJRZjhnLXZ5LXVkN1ZyZXhLSDlSajE5NmF3SGRVajF2bWEyYlN5LVZHV3VmYTU0a2xJdS12b010enJfckZNcW9KRE85VnRna3ZRc3EzQXAtNzRoVXotdVdsVUFRZzF5WU5rQ2duOEZmTWFmU2NyNWZZd0FRMUNwRmdBamxpZXY2OXRFdlJVOTdxNFptaXRIaHJhZw?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-10",
+  "next": "FAA safety report",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Two air traffic controllers at New York's LaGuardia Airport were suspended after leaving work early on the night a passenger jet struck a vehicle.",
-  "topic": "LaGuardia controllers suspended",
+  "one_line": "Two LaGuardia air traffic controllers are suspended, rather than fired, for leaving early on the night a jet struck a truck.",
+  "topic": "LaGuardia air traffic controllers suspended",
   "waves": [
    {
     "at": "2026-12-18T01:52:36+00:00",
@@ -254,11 +254,11 @@
   "first": "2026-12-16T23:50:00+00:00",
   "last_check": "2026-12-18T03:39:51+00:00",
   "link": "https://youtu.be/dFEX6D8tTYM",
-  "next": "Official identification of aircraft debris",
+  "next": "recovery operation",
   "next_date": "2026-12-22",
   "niche": "FLIGHT",
-  "one_line": "Canadian officials have located a plane from the U.S. amid the ongoing search for a missing New Hampshire pilot.",
-  "topic": "Missing New Hampshire plane search in Canada",
+  "one_line": "Canadian officials locate a plane linked to a missing New Hampshire pilot in Quebec during search operations.",
+  "topic": "Missing NH pilot plane found in Quebec",
   "waves": []
  },
  "arizona-man-survives-weeks-lost": {
@@ -425,39 +425,26 @@
   ]
  },
  "asansol-coal-mine-explosion-death-toll-42": {
-  "added": "2026-12-18T07:53:19+00:00",
+  "added": "2026-12-18T08:08:34+00:00",
   "first": "2026-12-17T07:37:48+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMU13bnREck0zZ3NZYmdaUGRmS0RqVFNQMVdtdmp6bUJKSHY1a3BiRVpDS3I0S2F4MlU1dmRRd3BjaFY5Yl83NjVEeXRfcmRRZGZ0RGtMeE5sM2pVZkhscDAxUnZpTWtnTzJiYUg0d1BZVDY1N2RDeDJ3dm5BVnJBbzVpOGhJMldOUGFidkVJb1hsX2pCbC04?oc=5",
-  "next": "Further arrests of mine operators and official safety inquiry reports",
-  "next_date": "2026-12-25",
+  "last_check": "2026-12-18T08:08:34+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+  "next": "Further arrests and safety inspection findings",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "The death toll from an Indian coal mine blast rose to 42 as rescue teams continue searching for trapped workers.",
-  "topic": "Asansol coal mine explosion",
+  "one_line": "The death toll from the coal mine explosion in Asansol, India, rose to 42 as rescuers struggled through toxic passages to reach trapped workers.",
+  "topic": "Asansol coal mine explosion death toll",
   "waves": [
    {
-    "at": "2026-12-18T07:53:19+00:00",
+    "at": "2026-12-18T08:08:34+00:00",
     "headline": "42 dead in Asansol coal mine blast: Who are the three people arrested?",
     "kind": "arrest",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDROMkZuc3VCR3c0N0xaNHNyNnVYcGhTa1ZIMEZTaGFSZjJpZWh3dkVXcF9keWZranhmMi01OXR6VXNjS25WTmVDOTl3ZlFwU29QTnVMbjhiX05BRzFxcHlFajBNWmtJZzZSanFDZENLcDNFSnJzWk9BMDJsYjJVZ2YtVU8zdmU1M0VVS3N5cmpQR3VnYlJVX2Q0bWhGSTJ0cWQyV1JybjZSVlFTeEdDRGxsdW1sRXBWT1hr0gHAAUFVX3lxTFBxWlhkMWpnVGFoLUs3WVVxVFhjN2RpbllGOFNKb2tEY0ZyM3hCZGhxOUlueTFIUXREMmg1UlZYQVVPVkNOTTh5MHVGV1VjZ0dhVmU3VmV6bkxmaERQSEVwV29UUXktdEtEZ0JLVWVmanlkNWFfcndhSGJCQzhabDFxWWNQcl9YNXl4QzZfcmlYd3RvdmpJempLLVBKNHF1OTFJV0U4UmNKQXpnMXhjTVdESVNsOUxfUHQ0a0pzT3paNA?oc=5",
     "outlets": 7,
-    "size": 7,
-    "tg": "2026-12-18T07:53:19+00:00",
-    "what": "The death toll from the Asansol coal mine explosion rose to 42 as three people have been arrested in connection with the disaster."
+    "size": 6,
+    "what": "The death toll from the Asansol coal mine explosion rose to 42 as three people, including officials and a director, were arrested."
    }
   ]
- },
- "asansol-coal-mine-explosion-rescue-720-meters": {
-  "added": "2026-12-18T07:53:19+00:00",
-  "first": "2026-12-17T11:46:07+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1ZwekxudzhveGtaM1ZXQTItUXBZajdDd3FJTEpVelM4SUdmU2t3eC0tWnZpRnp3UnF1cWFua1BZX0ZaVThpWEFWenh0Yjc0aERGRWMwc0hMTU5qQlFacG9JVWZBQkJ4RDBiLWlmUk95MFZZUzR1Wmh1TjE0eDhtVjVodmJ3QTIyR1d5a1FQbw?oc=5",
-  "next": "Rescue breakthrough attempt",
-  "next_date": "2026-12-19",
-  "niche": "ENG",
-  "one_line": "Rescue teams in West Bengal are battling extreme heat and gas across 720 meters of toxic shafts to locate trapped workers as the death toll hit 36.",
-  "topic": "Bengal mine blast rescuers face 720 metres of toxic passages",
-  "waves": []
  },
  "asansol-coal-mine-explosion-rescue-arnold-dix": {
   "added": "2026-12-18T05:07:59+00:00",
@@ -1525,12 +1512,12 @@
   "added": "2026-12-17T20:00:57+00:00",
   "first": "2026-12-17T15:40:00+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://youtu.be/SEdiSMFTn7w",
-  "next": "Release of unsealed Epstein documents",
+  "link": "https://youtu.be/sA4eHR0tkgo",
+  "next": "DOJ document release",
   "next_date": "2027-01-18",
   "niche": "OTHER",
-  "one_line": "Congress voted overwhelmingly to override President Trump's veto of the Epstein Files Transparency Act, enacting the bill into law.",
-  "topic": "Congress overrides Epstein veto",
+  "one_line": "Congress overwhelmingly overrides President Trump's veto of the Epstein files transparency bill, forcing it into law.",
+  "topic": "Congress overrides Epstein files veto",
   "waves": [
    {
     "at": "2026-12-17T20:00:57+00:00",
@@ -1547,12 +1534,12 @@
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:46:00+00:00",
   "last_check": "2026-12-18T02:21:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96Nm9OWU5IWEdVb1VnZGNQeVUwY3kzUU5pT1VkWnVfU1d4ZUthaDZyaXgxN1A1dUlXb25abHd3Mm9KQlNTSk5GTUFvSEY3VXFxdkpYZjJDcGtaMXJwaWQya2VUekNaQzQ4ZE84QlNseFA0dlU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82Yng2azk2RmxISGdpR3FMd0w1VWwzQ0RuT0xpd1BUUGd6cVBHcjgtYjhjNWpvUG9sRDVpQm9zNzFqZW9wWVh3RnZ4dWJBaTQ2LVRpMTc4ZEZLRjd4dnhmVlN4dVQ1Nlh4NlNCVTF3TENMUEJEdTlBSQ?oc=5",
   "next": "Inquest findings",
   "next_date": "2027-01-10",
   "niche": "ANIMALS",
-  "one_line": "Three zoo staff members were transferred following administrative reviews of an escaped tiger that had already been safely recaptured in Tamil Nadu.",
-  "topic": "Vandalur zoo tiger escape staff action",
+  "one_line": "An escaped tiger from Vandalur Zoo in India was recaptured after an eight-day search, leading to the transfer of three zoo officials.",
+  "topic": "Vandalur zoo tiger escape",
   "waves": [
    {
     "at": "2026-12-14T10:00:56+00:00",
@@ -1680,12 +1667,22 @@
  "fearless-weasel-chases-man-michigan": {
   "added": "2026-12-17T18:33:40+00:00",
   "first": "2026-12-16T23:45:40+00:00",
-  "last_check": "2026-12-17T18:33:40+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://youtu.be/XFTIbA4QtaI",
   "niche": "ANIMALS",
   "one_line": "A home security camera in Michigan captured a fearless little weasel aggressively chasing a man and his chickens outside his home.",
   "topic": "Weasel chases man and chickens Michigan",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-18T08:08:34+00:00",
+    "headline": "Fearless little weasel chases man, chickens outside Michigan home",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jT3c5ZUswVVl6dV8tSUpOckMtUS1vYVB5QzBPQnZXd2FTNmM4aTZUemxDZmhON1VoZ3dkbW1IYlJnTGE3NXpwczh4Yl96TndqZUE?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "Viral home security footage captured a tiny weasel aggressively chasing a Michigan man and his chickens across his yard."
+   }
+  ]
  },
  "flagler-beach-plane-emergency-landing": {
   "added": "2026-12-14T10:29:55+00:00",
@@ -1831,11 +1828,11 @@
   "first": "2026-12-17T10:45:29+00:00",
   "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://youtu.be/iDpnv8JRy4E",
-  "next": "court arraignment",
-  "next_date": "2026-12-21",
+  "next": "court trial",
+  "next_date": "2027-01-10",
   "niche": "ANIMALS",
-  "one_line": "Baby's daycare death raises questions after raccoon attack.",
-  "topic": "Daycare raccoon attack",
+  "one_line": "A tragic daycare incident in which a pet raccoon attacks and kills a baby sparks national outrage and arrests in Florida.",
+  "topic": "Daycare raccoon attack baby death",
   "waves": [
    {
     "at": "2026-12-18T03:03:12+00:00",
@@ -2029,10 +2026,10 @@
  "florida-learjet-crash-ntsb-details": {
   "added": "2026-12-17T00:18:54+00:00",
   "first": "2026-12-16T10:01:03+00:00",
-  "last_check": "2026-12-17T18:33:40+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFNISlZzZmhaLWJEYWxNdEFyM0hiTm05cUhzWHFaRWg3Nmo1dVcyX3lGSW9md2pjdFAxZ2hURHE1cFNLdU5rZHVsYkhsQVdlQnU2WDhfOHd2bGJUcXdSakJRdzRkMW9TaDZJcmZsZmlISFlkZ1R1T0NDVGdqbkd0ZXZ2RG81aWcyU2FXWjJKT3h1aE5HN3A5ajB2S2ZmbEZSRV9lUjBkR3pMa1FE?oc=5",
-  "next": "NTSB investigative updates",
-  "next_date": "2027-06-17",
+  "next": "Further NTSB investigative updates and data recovery reports",
+  "next_date": "2027-01-05",
   "niche": "FLIGHT",
   "one_line": "The NTSB released its preliminary report detailing the final moments and extreme descent profile of the Learjet 60 crash in Florida that killed nine people.",
   "topic": "NTSB releases preliminary report in Florida jet crash",
@@ -2055,6 +2052,16 @@
     "outlets": 8,
     "size": 8,
     "what": "The NTSB released its preliminary report revealing the Florida Learjet dropped at over 50,000 feet per minute after encountering turbulence."
+   },
+   {
+    "at": "2026-12-18T08:08:34+00:00",
+    "headline": "NTSB releases preliminary report on Learjet crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0dKalU5cHJ3cmdiQmZmT3VRWURScEdoNVROVEtseE5YOGxOc0JYdTBMeDZFa3AzQTZFU2RGUWhqM1NrQ0t5dDNfZUc3SEJaWGg1dk5hZlpiaUp0SEs3UG5ZNEVoRllNcWt5Ym5xSHdFZE9HRGZ0M2Nfd00ycjFuRGJyUHpILV84a09rUFVVRmhtUERNOE5LUHJDSnRxd0N5c0HSAaoBQVVfeXFMT0dkLWxKYnpqcV95WGpBWU55Y20yd1hZWlRiaS0ySGdpd2tqSzV5V1dZaU02NklFREw2cW4zaWUxZ3RyYk55LWlvNEN4RGFrRjhGdEVXQjd5ZHp6M0hYd1BZZXpmYXNybm5Ic2FvNmpobmtWbkd4d1hzSm9OOTFaYVVyakh4aWtkZjdLU0dUWGlqZXNGakE4SVpXOHdCdVN3QnV4aDc2RTVvd2c?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "tg": "2026-12-18T08:08:34+00:00",
+    "what": "The NTSB released its preliminary report revealing the Florida Learjet dropped at more than 50,000 feet per minute after encountering severe turbulence."
    }
   ]
  },
@@ -2062,12 +2069,12 @@
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWhsSnVzUzFPYUJ5UXZ6M1Q2WDJsNFJmb1dPaTRMQVJ5V09HcG54eGVNcV8wOGt2U0VaSS0wSGY5dHE2cFljMXBkeXJyS09IMS1TN2tvSGRpYXJKZ3l4b2tmZkxJWW1RVjgxX3Uzd3YwS1Q3YVNOMzltcnFyZmpRaUtVYzJBaG11Z1prcEhGUVY1WVhXb3FYWW53NkJlR1FZaXM1VjZpTnJ3azRBellxSXVSZ3pTUQ?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEVYYWpITncxT0NSMno2V3o5VVc1dXprZ0daNXl2TE9fYm40OXJfR3VFeENUa3Q0NU9DYnVjRkpNaGF0WVdFR0ZPYTltdTJRTTNSaXZfbC1POWZLSDRIaDJreGdJRE1jTVdZSU1YR0ZPenRjcGFSNkhTdVJnWDJCVjNFQ2lBdjhkRmpwaEZNUzA4Uk9OQl9BZkRwX0lTdw?oc=5",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Federal aviation regulators officially issued their initial factual findings into the Palm Beach County Learjet crash that killed all 9 aboard.",
-  "topic": "NTSB preliminary report Palm Beach Learjet crash",
+  "one_line": "NTSB preliminary findings reveal the Florida Learjet broke apart midair after plunging at more than 50,000 feet per minute.",
+  "topic": "Florida Learjet crash NTSB preliminary report",
   "waves": [
    {
     "at": "2026-12-17T09:40:35+00:00",
@@ -2264,7 +2271,7 @@
   "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlZkb3ZYUFR1aWpWMHA2aUJiMkhrRHV2OHhoZnhQbDZ4dXdmSF9kQnVFMVJjNFdNOE92ZmgySVNtNzlkTnBQWHBOcTI5clpjbVV6UHVPZVd4N3VjS2FDdFJNU1ByeXZBNUIwTTNJY21HLVlyVVNydUFEMmJFYnVQWHJMV0M?oc=5",
   "niche": "BOAT",
-  "one_line": "Two migrants were dramatically winched from a 100-meter cliff in Formentera after becoming trapped on a rocky ledge following a boat landing.",
+  "one_line": "Two migrants were dramatically winched from a 100-metre cliff in Formentera after their boat landed.",
   "topic": "Formentera cliff migrant rescue",
   "waves": []
  },
@@ -2450,10 +2457,10 @@
  "house-overrides-epstein-veto": {
   "added": "2026-12-17T17:35:35+00:00",
   "first": "2026-12-17T16:10:00+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://youtu.be/D2rUNwg21VI",
-  "next": "Release of the newly mandated government documents on Jeffrey Epstein",
-  "next_date": "2027-01-15",
+  "next": "Release schedule and public access details for the Epstein files",
+  "next_date": "2026-12-21",
   "niche": "OTHER",
   "one_line": "Congress overwhelmingly overrides President Trump's veto to enact the Epstein Files Transparency Act.",
   "topic": "Congress overrides Epstein veto",
@@ -2468,23 +2475,23 @@
     "what": "The US House of Representatives voted in a landslide 415-5 to override President Trump's veto of the Epstein transparency bill, sending it to the Senate."
    },
    {
-    "at": "2026-12-18T07:53:19+00:00",
+    "at": "2026-12-18T08:08:34+00:00",
     "headline": "Epstein files bill becomes law after Congress overrides Trump veto",
-    "kind": "other",
+    "kind": "lawsuit",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
     "outlets": 8,
-    "size": 10,
-    "what": "Congress successfully overrode President Trump's veto to enact the Epstein Files Transparency Act into law."
+    "size": 9,
+    "what": "Congress overwhelmingly overrode President Trump's veto to enact the Epstein Files Transparency Act into law."
    }
   ]
  },
  "howard-lutnick-senate-hearing-nvidia": {
   "added": "2026-12-17T17:35:35+00:00",
   "first": "2026-12-17T17:05:35+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://youtu.be/vesCKv5eKHs",
-  "next": "Further Department of Commerce document disclosures regarding export controls",
-  "next_date": "2027-01-08",
+  "next": "Additional Congressional inquiries or policy changes",
+  "next_date": "2026-12-23",
   "niche": "TECH",
   "one_line": "Commerce Secretary Howard Lutnick faced intense questioning in a Senate hearing regarding Nvidia microchip diversions to China.",
   "topic": "Howard Lutnick Senate hearing",
@@ -2499,13 +2506,13 @@
     "what": "Commerce Secretary Howard Lutnick testified before the Senate regarding the Nvidia chip export scandal and stated that Chinese businesswoman Alice Huang will be indicted soon."
    },
    {
-    "at": "2026-12-18T07:53:19+00:00",
-    "headline": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+    "at": "2026-12-18T08:08:34+00:00",
+    "headline": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
     "kind": "report",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWoxaFU3RjM0dUxnM1ZZVUNuYkdYQk4teHlmeXN4cUpLRzl0RUNmSkhucU5ZbWRhRFd2WDNNWEZFLS1iVlVmUUEtakIzZmdzbnNXdjZIR09VYkRqdHc2R0hpSDF2TlpZMngtQ05WRDBPYnFkMTBYV2Q0bTFkSlRBN0hGWDJoNVhaOVBDT0Z3?oc=5",
     "outlets": 8,
     "size": 8,
-    "what": "Commerce Secretary Howard Lutnick faced intense bipartisan questioning and criticism during a Senate Banking Committee hearing regarding Nvidia chip diversions to China."
+    "what": "Commerce Secretary Howard Lutnick faced combative questioning and bipartisan anger in a Senate hearing regarding Nvidia chip sales to China."
    }
   ]
  },
@@ -2811,7 +2818,7 @@
  "indianapolis-i69-i465-pileup": {
   "added": "2026-12-16T01:42:04+00:00",
   "first": "2026-12-15T10:48:00+00:00",
-  "last_check": "2026-12-17T18:33:40+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdC1BQjl6UmJwaUtGUEtQb2xETE1oZmwxVUpCbFZ2WklsTHNsRjhIVy00VTlEWHdrakk5MjhsMUg1YlloQXBhY2VuZ2ZxMGZ2OVJLdmcybW1VNnQ2VmJuM2diLTMtVFJkY2FFUlFMRUZveE1DODNEUGM4bEFIRDk1ZmdvRQ?oc=5",
   "next": "State police crash reconstruction report",
   "next_date": "2027-01-15",
@@ -3484,7 +3491,7 @@
  "learjet-storm-warning-ntsb-report": {
   "added": "2026-12-17T00:18:54+00:00",
   "first": "2026-12-16T20:58:00+00:00",
-  "last_check": "2026-12-17T18:33:40+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1JIcGo5d2dhQkhBZ2IwYjc4eUczd2tBWjNiUHdQUzdqLXdCREdEYkQyU1A5RzJIZE5DVTNpeWMwT2NqY2tVQWUzNzJ2Q1lwaldZWFJWRFlyTUx0Z1lqTlEzcnhOc2R0MWprRnI0d1FYTTd2QzZzODEwVjV5TWNXUk9MbllCdmpiNThCS0dGR0lwa1JlVFJodVVCNWNrSnYzcDM0RjdkVml0UkZqc2hEaVRzWQ?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-16",
@@ -4286,7 +4293,7 @@
  "new-york-power-plant-explosion-blackout": {
   "added": "2026-12-18T06:35:22+00:00",
   "first": "2026-12-17T23:58:49+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW9Gek1sNk93S2s4TnpzT3c1Z3FLQmxNZkFycWNzTjZxdl91Rk1YTTZ0alEwNlFEQk00aThzOHExUngybDRibkxjWU82bnl1dzhGUjFEOUx3bTg3dzRoS20xUlFqVkprTzRoNGZ0bEowRzZkV0xHbnF1bVJXblhWVW9Bb1ZQcW9rUVdyT21KWVFaRmk0eGVPUGFSbVF1WUlSTDhZTXJzbkhET0ZNMGktdw?oc=5",
   "next": "official cause report",
   "next_date": "2026-12-20",
@@ -5406,15 +5413,37 @@
    }
   ]
  },
+ "spacex-starship-booster-florida-test": {
+  "added": "2026-12-18T08:08:34+00:00",
+  "first": "2026-12-17T11:00:00+00:00",
+  "last_check": "2026-12-18T08:08:34+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5",
+  "next": "Propellant test completion at Kennedy Space Center",
+  "next_date": "2026-12-19",
+  "niche": "SPACE",
+  "one_line": "SpaceX moved its first Florida-bound Starship booster to Launch Complex 39A at Kennedy Space Center for fueling and propulsion tests.",
+  "topic": "SpaceX first Florida Starship booster at Pad 39A",
+  "waves": [
+   {
+    "at": "2026-12-18T08:08:34+00:00",
+    "headline": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3o1S0dwLVlmQnlYeDNWVzlXZUhQNk9oX0dUZlhpaUJwVWItR0J3YU1nNUcxd3NKYi1rR2Zrd2padzRFZFJuRk9DbW5sMzBiS2pPbF9ua0dNcTRTdFdxYWJDM1VOd0loeXVYNzZsdVJXN3hXTDBMSHdmSVpSWldfS1otelBibjFwRXE2aFoxOE5TS21BOV9EaUoxcGNpZDMwT3N1eS1ENlVnWTFKcG5fbDRnZTQ?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "SpaceX moved its first Florida-bound Starship booster to Launch Complex 39A for testing ahead of fueling."
+   }
+  ]
+ },
  "spacex-starship-flight-16": {
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-18T00:54:13+00:00",
   "link": "https://youtu.be/Kj3_epu2cHE",
-  "next": "flight test",
-  "next_date": "2026-12-25",
+  "next": "flight launch",
+  "next_date": "2026-12-23",
   "niche": "SPACE",
-  "one_line": "SpaceX places the Starship booster on the pad in Florida for critical testing ahead of upcoming flight plans.",
+  "one_line": "SpaceX confirms preparation and flight plans for the upcoming Starship Flight 16 test mission.",
   "topic": "SpaceX Starship Flight 16 launch plans",
   "waves": []
  },
@@ -5719,10 +5748,10 @@
   "first": "2026-12-17T09:15:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
-  "next": "Regulatory review and robotaxi service update",
-  "next_date": "2027-01-02",
+  "next": "NHTSA safety inquiry update",
+  "next_date": "2027-01-18",
   "niche": "TECH",
-  "one_line": "A Tesla Cybercab crashed into a guardrail in Round Rock, Texas, leading to service pauses in local cities.",
+  "one_line": "A Tesla Cybercab crashed into a guardrail in Round Rock, Texas, resulting in zero injuries and the temporary pause of the robotaxi service.",
   "topic": "Tesla Cybercab crash Round Rock Texas",
   "waves": [
    {
