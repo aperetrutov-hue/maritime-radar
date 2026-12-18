@@ -1,5 +1,5 @@
 {
- "ai_calls": 334,
+ "ai_calls": 337,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,11 @@
    "conf": 90,
    "reason": "Oil price fluctuations driven directly by Iranian attacks on tankers in the Middle East.",
    "title": "Oil Prices Ease After Sharp Gains on Middle East Supply Fears"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "All 15 Indian Seafarers Safe After Oil Tanker Targeted in Strait of Hormuz Attack: Shipping Minister"
   }
  ],
  "items": [
@@ -1527,6 +1532,20 @@
    "score": 15,
    "story": "explomar-neptun-bat-distribution",
    "title": "ExploMar strengthens Nordic presence",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-280-traffic-crash",
+   "title": "Perrysburg woman killed in I-280 collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "african-boating-conference-2027",
+   "title": "African Boating Conference secures early backing for 2027 edition",
    "us": false
   }
  ],
