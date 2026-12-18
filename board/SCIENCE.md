@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 06:38 Vilnius
+# News board — Fri 18 Dec 07:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXhBQXdQV25pbjgtU3RNbTZlVXFzRzZOajVBcE5ZdExJQWp3ZlVnRTBjRkZNaWM2TXM5TGZ6LVFzV2dXRkI4UWh0Uk8xVFhnQ1FHQWNHVFZXSEtLLVJ1ZlFuZWRLU19HdFF0NHJUaEtFaTB2UkZXeTI0UEVLYi1mWHY2Q1F5c0QtZ3pHeGhMVTVQSFBQZmMwZXA1Uzg2Qlp0YjdPTjZaMVdWTDBRTV8zOGZUZlh2cWJHdk9Pd0ZPNWgyMlpBVnlzOXZ2Y1NDVmtxbllNanNKVWRCVGU1Y0E?oc=5)
 - **45** 📹 **Ra'anana sinkhole building evacuations** — A massive sinkhole opened in Ra'anana, prompting the emergency evacuation of two buildings and elevator warnings.
   - Angle: Massive Sinkhole Opens in Ra'anana, Forcing Immediate Building Evacuations · Show: massive sinkhole aerials · Next: Structural engineering assessment
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FXzZLc29UR2syaGFrNGxVaFNKNDVpWXpsX3Vwc2VYbEFrM1pSVllkXzFpaWc3eEQ5TkR5OUw2eWh2Ujl5N0JHZ2VVSjVvU3JmTEtFeQ?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FXzZLc29UR2syaGFrNGxVaFNKNDVpWXpsX3Vwc2VYbEFrM1pSVllkXzFpaWc3eEQ5TkR5OUw2eWh2Ujl5N0JHZ2VVSjVvU3JmTEtFeQ?oc=5)
