@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 15:06 Vilnius
+# News board — Fri 18 Dec 15:35 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -27,15 +27,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **68** 🇺🇸 🎥 **SpaceX classified Space Force launch** — SpaceX successfully launches a classified payload for the U.S. Space Force from California with a Falcon 9 booster landing.
   - Angle: SpaceX Launches Secret Space Force Mission From California · Show: launch video and photos
   - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
+- **66** 🇺🇸 📹 **NASA Starliner bounceback launch January 19** — NASA targets January 19 for the bounceback launch of Boeing's Starliner astronaut taxi following previous test flight issues.
+  - Angle: NASA Targets January 19 for Boeing Starliner's Return to Flight · Show: Boeing Starliner spacecraft on pad · Next: Starliner uncrewed test flight launch
+  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **62** 🇺🇸 🎥 **SpaceX classified Space Force mission launch** — SpaceX successfully launched a classified payload to orbit for the U.S. Space Force from California, landing the booster.
   - Angle: SpaceX Successfully Launches Second Classified U.S. Space Force Mission in Four Days · Show: Falcon 9 night launch · Next: Next Space Force payload deployment
   - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
 - **62** 🇺🇸 🎥 **SpaceX classified Space Force mission California** — SpaceX successfully launched a Falcon 9 rocket on a classified mission for the U.S. Space Force from California.
   - Angle: SpaceX Launches Secret U.S. Space Force Mission From California · Show: falcon 9 rocket launch
   - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
-- **61** 🇺🇸 **NASA targets Jan 19 Boeing Starliner launch** — NASA targets January 19 for bounceback launch of Boeing's Starliner astronaut taxi.
-  - Angle: NASA Targets January 19 For Boeing Starliner First Launch Since 2024 Test · Show: Boeing Starliner spacecraft · Next: Starliner launch
-  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **60** 🇺🇸 📹 **NASA Starliner launch Jan 19** — NASA targeted January 19 for the bounceback launch of Boeing's Starliner astronaut taxi following its 2024 test flight.
   - Angle: NASA Targets January 19 for Boeing Starliner's First Launch Since 2024 · Show: Starliner spacecraft rollout · Next: Starliner launch attempt
   - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
@@ -47,7 +47,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)
 - **56** 🇺🇸 📹 **Geminid meteor shower 2026** — Stargazers across the globe capture stunning views of the December meteor showers lighting up the night sky.
   - Angle: Geminid Meteor Shower 2026: Why the Sky Lit Up in December · Show: meteor shower footage · Next: Ursid meteor shower peak
-  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
+  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)
 - **56** 🇺🇸 🎥 **December 2026 meteor showers Geminids Ursids** — Stargazers caught stunning views of the December meteor showers including the Geminids and upcoming Ursids.
   - Angle: Geminids and Ursids Meteor Showers: How to Watch the Final Shooting Star Displays of 2026 · Show: meteor shower timelapse
   - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa08xazRVUWItYTl4OFBQZG1UaUxJbjUzR2NGMUZyeEVjbU5MN1Myd0VXYlhEOWk5Z2FHcXBueDBNTDlRb2NUMEdvQUgtcjB5MlRLYWRCd2FDMTgyQlcyenZRcUdpejNQOVVqQ3NqajBBWWRsTXV5LThB?oc=5)

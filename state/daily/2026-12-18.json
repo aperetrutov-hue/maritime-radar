@@ -1,5 +1,5 @@
 {
- "ai_calls": 387,
+ "ai_calls": 403,
  "alerts": [],
  "blocked": [
   {
@@ -1955,6 +1955,83 @@
    "score": 35,
    "story": "lake-victoria-lng-bunkering-us",
    "title": "First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Completed At Port of Davisville",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "attack-on-titan-review",
+   "title": "Attack on Titan 3 Review: The Problem With Adaptations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "New ‘Attack on Titan’ Movie May Actually Happen With ‘Jurassic World: Fallen Kingdom’ Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "callaway-epic-fairway-woods",
+   "title": "Callaway GBB Epic and Epic Sub Zero Fairway Woods: What you need to know",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "'Attack on Titan' live-action adaptation to be directed by 'Jurassic World' filmmaker",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nuapada-sub-jail-escape",
+   "title": "Convict Serving 20 Years Escapes Nuapada Sub‑Jail",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "msc-armonia-passengers-stranded",
+   "title": "WATCH: Chaos as MSC cruise passengers stranded on Portuguese Island after rough seas halt transfers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "dooley-family-anniversary",
+   "title": "Dooley family celebrates 70 years in Canada, with links to the Beach going back more than 60",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Seven missing after oil tanker fire off African coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "jane-mcdonald-2027-fan-cruise",
+   "title": "Jane McDonald announces 2027 fan cruise with Nathan Carter and Mary Mac",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cruise-deals-expert-picks",
+   "title": "I’m a cruise expert and these are the best deals available now",
    "us": true
   }
  ],
