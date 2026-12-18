@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 95,
    "reason": "Sanctions tied to the Russian shadow fleet and energy trade connected to the Ukraine war.",
    "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Mozambique's first frigate identified as ex-Chinese Type 053H3 during Sri Lanka port call"
   }
  ],
  "items": [
@@ -219,7 +224,8 @@
  "world_sent": [
   "florida-learjet-crash-ntsb-details",
   "florida-learjet-crash-weather-warning",
-  "lake-superior-shipwreck-1880-found"
+  "lake-superior-shipwreck-1880-found",
+  "asansol-coal-mine-explosion-death-toll-36"
  ],
  "yt_searches": 0
 }

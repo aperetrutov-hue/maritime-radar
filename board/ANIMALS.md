@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 02:25 Vilnius
+# News board — Fri 18 Dec 02:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXdTbUpSalk3a1dnbXo4VHNqbC1aajRmTDhNT1o5VGF5RzgzRnltWGhodUtIdmV6SEVla2toelRXV1Zod2RZYnNEUVFOTGR3SWQxMU5tcjAwX0llUGFhcUJYUFFLTF9KM0RRNy1xbDJuUFpXaHVyVVpwVzdQaGkycjJkLTA3bHM1ck9pYWRLX0NuVVBEcE1aQzJFTkxfMjJFRHlDaTZXQ1hqYzZ1Snc?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger recaptured** — A tiger that escaped from Chennai's Vandalur Zoo was recaptured after an eight-day search utilizing rescue drones and elephants.
   - Angle: Escaped Tiger Recaptured After 8-Day Search Near Vandalur Zoo · Show: zoo rescue search · Next: Internal zoo security review
-  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
 - **41** 📹 **Vandalur Zoo escaped tiger official transfer** — Several zoo officials and staff members were transferred following an investigation into the tiger escape incident at Vandalur Zoo.
   - Angle: Tamil Nadu Zoo Officials Transferred After Tiger Escape and Drone Search · Show: zoo officials and drone search
-  - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
+  - 9 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbE9Eem9Jd2g0bEY5cklsODd5ZUVYbXhCYUd6SXc0a0dwai11UUdLN25NN3BLaENmdDg5MDU2TzVuaTNKWkJrclB6STQzQXM3NTdwQ0ZYTmpaUXRLS3BBX0xmeG0wbHAtaDN3c2g0R2RkZXM?oc=5)
