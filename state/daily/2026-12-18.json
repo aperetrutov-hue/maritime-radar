@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 26,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 95,
    "reason": "Tanker sinking and missing sailors in the Gulf of Aden war zone",
    "title": "Four Sailors Missing After Tanker Sinks in Gulf of Aden"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctions tied to the Russian shadow fleet and energy trade connected to the Ukraine war.",
+   "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests"
   }
  ],
  "items": [
@@ -200,6 +205,13 @@
    "score": 30,
    "story": "miami-fedex-plane-runway-slip",
    "title": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Lake Superior gives up a watery secret after researchers make remarkable discovery",
    "us": true
   }
  ],
