@@ -1,5 +1,5 @@
 {
- "ai_calls": 272,
+ "ai_calls": 273,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,76 @@
    "conf": 80,
    "reason": "Tanker fire and sinking off Djibouti linked to regional conflict context / Houthi threats",
    "title": "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "‘Deeply worrisome’: India condemns attack on vessel off Djibouti as 2 Indians go missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "Deeply worrisome: India condemns Djibouti vessel attack as 2 Indians remain missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "India condemns attack on vessel, MT LILAC, carrying 12 Indians off Djibouti coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "'Deeply worrisome': MEA condemns attack on shipping vessel after 2 Indians go missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "Two Indians Feared Missing After MT LILAC Attacked Off Djibouti; Navy Joins Rescue Efforts"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "2 Indian sailors missing after attack on vessel off Djibouti coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "Two Indians feared missing after vessel attacked off Djibouti, India calls for end to shipping attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "Two Indians Missing After Vessel Sinks Off Djibouti; India Condemns Attack On Commercial Shipping"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "India Condemns MT LILAC Attack, Two Indian Nationals Feared Missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "Djibouti Ship Attack: Two Indians Missing After MT Lilac Sinks, Indian Navy Joins Rescue Operation"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "India condemns MT LILAC attack, 2 Indian crew feared missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "India condemns attack on vessel off Djibouti, urges end to targeting of commercial shipping"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "'Indian Navy actively undertaking search and rescue ops': India condemns attack on vessel off Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker off the coast of Djibouti",
+   "title": "India Condemns MT Lilac Attack Near Djibouti"
   }
  ],
  "items": [
@@ -1015,6 +1085,27 @@
    "story": "abu-al-bakhoush-dredger-review",
    "title": "VESSEL REVIEW | Abu Al Bakhoush – NMDC Group's new dredger combines long navigation range and independent sand pumping capability",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "ohio-police-station-car-crash",
+   "title": "Rolls-Royce Crashes Through Front of Ohio Police Station, Pregnant Officer Injured",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "masterton-pine-forest-fire",
+   "title": "Two hectares of pine trees ablaze in rural Masterton",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "150-year-old intact shipwreck discovered in the depths of Lake Superior",
+   "us": true
   }
  ],
  "morning_sent": true,
