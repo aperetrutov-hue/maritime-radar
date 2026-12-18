@@ -1,5 +1,5 @@
 {
- "ai_calls": 219,
+ "ai_calls": 218,
  "alerts": [],
  "blocked": [
   {
@@ -904,7 +904,7 @@
    "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "florida-learjet-crash-ntsb-details",
   "florida-learjet-crash-weather-warning",
