@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 13:29 Vilnius
+# News board — Fri 18 Dec 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,6 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **84** 🇺🇸 🎥 🟢 open field **Tesla Cybertruck shields shooting** — Surveillance footage captured a Tesla Cybertruck shielding a father and daughter from dozens of bullets.
   - Angle: Surveillance Footage Captures Tesla Cybertruck Shielding Father and Daughter From Dozens of Bullets · Show: surveillance footage · Next: suspect arrest
   - 0 outlets · first report 39 h ago · YT best: New York Post 238K in 6.2h · [news](https://youtu.be/wIyX6p0ySO8)
+- **78** 🇺🇸 🎥 **Tesla Cybercab crash Round Rock Texas** — A Tesla Cybercab crashed in Round Rock, Texas, prompting robotaxi service pauses and police investigations into the autonomous vehicle's evasive action.
+  - Angle: Tesla Cybercab Crash in Texas Prompts Robotaxi Pause and Police Investigation · Show: Tesla robotaxi wreckage and street footage · Next: Police investigation report
+  - 23 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN1dzeF9Fck5MOHpyUXZqejhjTjkwN1N3S3U2bG9VTEJwOTlvVjZ3LU1XcUpRQlpRQ1QxVGVWdTJoRVVOVEVWV1Y3WExRVHl6VXQtOFFpSmdjdFdlNUQyWmNROGY5djNSajhNeGxfdUpERG5ldnlxNFE3ZTdBTUhoN2gzcFgyU0tiQ3R3SmF3bmxMZE9jRjBSN1pPVHZySXhSYUV0ZnJsVzJOTWNSb0R2TDF5UUU1MU10Wm9vanVZbXFWeVdSRHl6eHpacGtGTDJTZUQ2Vm1ZalJIUQ?oc=5)
 - **62** 🇺🇸 📹 **Tesla robotaxi crash Round Rock Texas** — Tesla restricted its robotaxi service and pulled vehicles from 45+ mph roads following a Cybercab crash in Round Rock, Texas.
   - Angle: Tesla Pulls Robotaxis From Roads After Cybercab Crashes and Strikes Guardrail in Texas · Show: crashed robotaxi photos · Next: NHTSA safety probe update
   - 12 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5)
@@ -51,6 +54,3 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **42** **Woori Bank and SC First Bank data breach** — Woori Bank and SC First Bank suffer cyber breaches compromising personal data records for thousands of customers.
   - Angle: Major Data Breach Hits Woori Bank and SC First Bank · Show: Bank logos and data screens · Next: Regulatory cyber audit report
   - 11 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbGpHVmdEQkhIUDVDcGpaTm5HNlEwdTVpSzhzWVo1NnNfQW9wRWxaWmJZRVNQTF9iOXEyNVg5OHdjZ2s4R2JkcU9IRUNfNnI3ODlsS2V3YTVrZw?oc=5)
-- **41** 🇺🇸 **Anonymous cyber attack warning** — Anonymous warns of impending cyber attacks targeting major digital infrastructure.
-  - Angle: Anonymous Warns Of Major Cyber Threats Facing US Systems · Show: documents
-  - 2 outlets · first report 41 h ago · [news](https://x.com/TheStripesGirl/status/2133207292988231971?s=09)

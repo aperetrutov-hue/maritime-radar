@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 13:29 Vilnius
+# News board — Fri 18 Dec 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,8 +6,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 📹 🟢 open field **Army veteran de-escalation interview** — An army veteran shared details on how he used de-escalation techniques when targeted by an attacker who assumed he was an easy target.
   - Angle: Army veteran reveals how he handled unexpected street attacker · Show: Interview footage
   - 0 outlets · first report 27 h ago · YT best: Fox News Clips 612K in 13h · [news](https://youtu.be/lW05Tjz0Hfg)
-- **72** 🇺🇸 📹 **Man lost in Arizona wilderness since Thanksgiving** — A man shares his tearful rescue account after being lost in the Arizona wilderness since Thanksgiving.
-  - Angle: Tearful Rescue: Man Says He Was Lost in Arizona Wilderness Since Thanksgiving · Show: rescue interview photos · Next: interview feature
+- **72** 🇺🇸 📹 **Man lost in Arizona wilderness since Thanksgiving** — A man was rescued after wandering the Arizona desert, claiming he had been lost since Thanksgiving.
+  - Angle: Tearful Rescue: Man Says He Was Lost in Arizona Wilderness Since Thanksgiving · Show: rescue interview · Next: interview feature
   - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUNrX3UyMTNzOGtaZGhXckdpczQwYzhZWFFuOTJzMElDN3VtWFd3SGFIcEZUYU11U3hVTFZ4VjhxSTJzRWZoNUNNS3BZcXlWdVgxaERoNG9mc0ZmRFNBNldqRDY5bjVoQ193MFJ3dW5DdFc4TUs2eEFSdmdxNkhlX25HWWZTR055WHZQc2c5aENzUkJrUHM0UnE2UHFMRlJKa05VbVdPSEJreEstb3pDNzJsc0ZZLVdmbkRwLXRWSmgtMzNBNm00Zk5xdkdxMzTSAc8BQVVfeXFMTUlDa191MjEzczhrWmRoV3JHaXM0MGM4WVhRbjkyczBJQzd1bVhXd0hhSHBGVGFNdVN4VUxWeFY4cUkyc0VmaDVDTUtwWXF5VnVYMWhEaDRvZnNGZkRTQTZXakQ2OW41aENfdzBSd3VuQ3RXOE1LNnhBUnZncTZIZV9uR1lmU0dOeVh2UHNnOWhDc1JCa1BzNFJxNlBxTEZSSmtOVW1XT0hCa3hLLW96QzcybHNGWS1XZm5EcC10VkpoLTMzQTZtNGZOcXZHcTM0?oc=5)
 - **70** 🎥 **Formentera cliff helicopter rescue** — Two migrants were dramatically winched by helicopter from a 100-meter cliff in Formentera after becoming trapped on a rocky ledge.
   - Angle: Dramatic Helicopter Rescue: Two Migrants Winched From 100-Metre Cliff in Formentera · Show: helicopter cliff rescue
@@ -15,12 +15,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 🎥 **Norwegian cruise ship rescue** — A Norwegian Cruise Line ship safely rescued an individual spotted adrift on a disabled boat at sea.
   - Angle: Norwegian Cruise Ship Rescues Person Drifting on Small Boat at Sea · Show: passenger phone video
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5)
-- **60** 🇺🇸 📹 **Big Sur hiker search** — A massive ocean and land search was triggered in Big Sur after a possible sighting of a vanished camper.
-  - Angle: Massive ocean search triggered after sighting of hiker who vanished in Big Sur · Show: search and rescue aerials
+- **60** 🇺🇸 📹 **Big Sur hiker search rescue** — A massive search was triggered in Big Sur after a sighting of a hiker who vanished while camping.
+  - Angle: Massive ocean and mountain search triggered for hiker who vanished in Big Sur · Show: mountain search rescue helicopter · Next: Search updates
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZsdm1HczljQi14cnNlMGN1UGVmQ3VXR2JaLW5wQkJDZnc5bk1SMjAyZWRiM25HeGRRTlAyZWhOWXAyRm5zaDE0aUpDLWJmQXZOLTN1VnNsbHI4NktBZElUdDA4azB4S3lYZW9DbzVLcXA3RkdDay1xZnYwdjlQanBIc0dCWWQ1dUNB?oc=5)
-- **60** 🇺🇸 📹 **California beach missing person search** — Emergency crews launched a massive search off a California beach following a possible person sighting.
-  - Angle: Possible sighting triggers massive search for person off California beach · Show: search team footage
-  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
+- **60** 🇺🇸 📹 **California beach missing person search** — A possible sighting triggered a massive search for a missing person off a California beach.
+  - Angle: Possible sighting triggers massive search for person off California beach · Show: beach search helicopter · Next: Search updates
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
 - **60** 🇺🇸 📹 **Arizona wilderness rescue** — A man was rescued in the Arizona desert after claiming he had been lost in the wilderness since Thanksgiving.
   - Angle: Man Rescued After Being Lost in Arizona Wilderness Since Thanksgiving · Show: rescue interview
   - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUNrX3UyMTNzOGtaZGhXckdpczQwYzhZWFFuOTJzMElDN3VtWFd3SGFIcEZUYU11U3hVTFZ4VjhxSTJzRWZoNUNNS3BZcXlWdVgxaERoNG9mc0ZmRFNBNldqRDY5bjVoQ193MFJ3dW5DdFc4TUs2eEFSdmdxNkhlX25HWWZTR055WHZQc2c5aENzUkJrUHM0UnE2UHFMRlJKa05VbVdPSEJreEstb3pDNzJsc0ZZLVdmbkRwLXRWSmgtMzNBNm00Zk5xdkdxMzTSAc8BQVVfeXFMTUlDa191MjEzczhrWmRoV3JHaXM0MGM4WVhRbjkyczBJQzd1bVhXd0hhSHBGVGFNdVN4VUxWeFY4cUkyc0VmaDVDTUtwWXF5VnVYMWhEaDRvZnNGZkRTQTZXakQ2OW41aENfdzBSd3VuQ3RXOE1LNnhBUnZncTZIZV9uR1lmU0dOeVh2UHNnOWhDc1JCa1BzNFJxNlBxTEZSSmtOVW1XT0hCa3hLLW96QzcybHNGWS1XZm5EcC10VkpoLTMzQTZtNGZOcXZHcTM0?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlZkb3ZYUFR1aWpWMHA2aUJiMkhrRHV2OHhoZnhQbDZ4dXdmSF9kQnVFMVJjNFdNOE92ZmgySVNtNzlkTnBQWHBOcTI5clpjbVV6UHVPZVd4N3VjS2FDdFJNU1ByeXZBNUIwTTNJY21HLVlyVVNydUFEMmJFYnVQWHJMV0M?oc=5)
 - **48** 🇺🇸 📹 **California beach person overboard search** — A possible sighting has triggered a massive search for a missing person off a California beach.
   - Angle: Massive Search Underway After Possible Sighting Off California Beach · Show: beach search operations
-  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
 - **46** 📹 **Big Sur missing hiker ocean search** — A massive ocean search was launched after a sighting of a hiker who vanished while camping in Big Sur.
   - Angle: Massive Ocean Search Triggered for Missing Hiker in Big Sur · Show: ocean search rescue
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZsdm1HczljQi14cnNlMGN1UGVmQ3VXR2JaLW5wQkJDZnc5bk1SMjAyZWRiM25HeGRRTlAyZWhOWXAyRm5zaDE0aUpDLWJmQXZOLTN1VnNsbHI4NktBZElUdDA4azB4S3lYZW9DbzVLcXA3RkdDay1xZnYwdjlQanBIc0dCWWQ1dUNB?oc=5)

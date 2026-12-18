@@ -1,11 +1,11 @@
-# News board — Fri 18 Dec 13:29 Vilnius
+# News board — Fri 18 Dec 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
-- **84** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch plans** — SpaceX officially confirms launch preparations and flight plans for the upcoming Starship Flight 16 mission.
-  - Angle: SpaceX Confirms Starship Flight 16 Launch Plans and Updates · Show: Starship rocket on launchpad · Next: Starship Flight 16 launch attempt
-  - 0 outlets · first report 35 h ago · YT best: NASASpaceflight 266K in 25.6h · [news](https://youtu.be/Kj3_epu2cHE)
+- **84** 🇺🇸 🎥 **NASA targets Jan 19 Boeing Starliner launch** — NASA targets January 19 for the bounceback launch of Boeing's Starliner astronaut taxi.
+  - Angle: NASA Targets January 19 for Boeing Starliner's First Launch Since 2024 Test Flight · Show: Starliner spacecraft · Next: Starliner launch
+  - 4 outlets · first report 35 h ago · YT best: NASASpaceflight 266K in 25.6h · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **84** 🇺🇸 🎥 **Starship Flight 16 countdown to launch** — SpaceX began the countdown for Starship Flight 16 following regulatory approval.
   - Angle: No longer Pending Regulatory Approval - Starship Flight 16 - Countdown to Launch · Show: rocket countdown stream · Next: Starship Flight 16 launch
   - 0 outlets · first report 37 h ago · YT best: NASASpaceflight 86K in 6h · [news](https://youtu.be/zGUsj1yECnQ)
@@ -17,13 +17,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 24 h ago · YT best: NASASpaceflight 298K in 34.9h · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX first Florida Starship booster at LC-39A** — SpaceX moved its first Florida-bound Starship booster to Launch Complex 39A at Kennedy Space Center for fueling tests.
   - Angle: SpaceX moves its first Florida Starship booster onto pad 39A for historic tests · Show: rocket booster transport and pad video · Next: Propellant test at KSC
-  - 7 outlets · first report 24 h ago · YT best: NASASpaceflight 300K in 35.7h · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5)
+  - 7 outlets · first report 24 h ago · YT best: NASASpaceflight 301K in 35.9h · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX Starship Booster 24 Pad 39A Florida** — SpaceX gears up for its first Florida Starship-Super Heavy launch by moving Booster 24 to Pad 39A for propellant testing.
   - Angle: SpaceX Rolls Giant Starship Super Heavy Booster to Pad 39A for Historic First Florida Test · Show: giant rocket booster roll · Next: Starship propellant static fire test
-  - 6 outlets · first report 29 h ago · YT best: NASASpaceflight 300K in 35.7h · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPako4Umh3d3ZnR0dXSy0yUFAybTNVdG96NWJqZU55VnQxbFA1Zl90NDdVU1BqWG1HRnZaajc3d0xYYk1GN0U4Ull2blZDSTlpeUlUZjNWSS0xVTU3NzAzYnNadndFRGhqSDJUUkx5cERNVVRKQUhrbnlGVF9PcmgyM3BacUw1Z2Y2U2ZDMGNDQmNEYlplM2RFZkhMMVJSVnczZEp0T1I4SEFReGs?oc=5)
+  - 6 outlets · first report 29 h ago · YT best: NASASpaceflight 301K in 35.9h · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPako4Umh3d3ZnR0dXSy0yUFAybTNVdG96NWJqZU55VnQxbFA1Zl90NDdVU1BqWG1HRnZaajc3d0xYYk1GN0U4Ull2blZDSTlpeUlUZjNWSS0xVTU3NzAzYnNadndFRGhqSDJUUkx5cERNVVRKQUhrbnlGVF9PcmgyM3BacUw1Z2Y2U2ZDMGNDQmNEYlplM2RFZkhMMVJSVnczZEp0T1I4SEFReGs?oc=5)
 - **72** 🇺🇸 🎥 **SpaceX classified Space Force launch** — SpaceX successfully launches a classified payload for the U.S. Space Force from California with a Falcon 9 booster landing.
   - Angle: SpaceX Launches Secret Space Force Mission From California · Show: launch video and photos
-  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
+  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
 - **72** 🇺🇸 📹 **SpaceX Starship Flight 16 plans** — SpaceX rolled its Super Heavy booster to Launch Complex 39A as flight preparations for Starship Flight 16 advance.
   - Angle: SpaceX Confirms Starship Flight 16 Launch Plans as Booster Rolls to Pad 39A · Show: rocket rollout footage · Next: Starship Flight 16 launch attempt
   - 0 outlets · first report 35 h ago · YT best: NASASpaceflight 287K in 30.8h · [news](https://youtu.be/Kj3_epu2cHE)
@@ -32,7 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
 - **66** 🇺🇸 🎥 **SpaceX classified Space Force mission California** — SpaceX successfully launched a Falcon 9 rocket on a classified mission for the U.S. Space Force from California.
   - Angle: SpaceX Launches Secret U.S. Space Force Mission From California · Show: falcon 9 rocket launch
-  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
+  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5)
 - **58** 🇺🇸 📹 **NASA OSIRIS-APEX Earth photos** — NASA's repurposed OSIRIS-APEX spacecraft photographed Earth's ocean glint from millions of miles away to aid the search for habitable alien worlds.
   - Angle: NASA Spacecraft Captures Earth's Ocean Glint From Millions of Miles Away · Show: spacecraft Earth photos · Next: Further data publication
   - 10 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5)

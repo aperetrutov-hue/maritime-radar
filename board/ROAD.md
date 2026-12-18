@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 13:29 Vilnius
+# News board — Fri 18 Dec 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,9 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **78** 🇺🇸 🎥 **Interstate 64 rockslide closure Virginia** — Interstate 64 remains closed indefinitely in Virginia after a massive mountain rockslide hurled boulders onto cars, injuring two.
   - Angle: Interstate 64 Closed Indefinitely After Massive Virginia Mountain Rockslide · Show: drone video of rockslide · Next: DOT reopening timeline announcement
   - 39 outlets · first report 42 h ago · YT best: American Weather System 88K in 32.9h · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tc3JoT2hUNnpXNmtvSXFRZ0Y0dnRhSWJ2MkExdG9yRzl3aDZ6dUxKUzJoZFRkTkV6Zy0td3IwX2tQUGpsWVZpN1Q1VklmcGVxRTlUbklJOWZOU2h5QXFHSHpmbERjSk9telZMWHVOM0pxMnVncmtKYWZpWQ?oc=5)
-- **72** 🇺🇸 🎥 **Tesla Cybercab crash in Texas** — A Tesla Cybercab crashed in Round Rock, Texas, prompting police investigations and a temporary service pause.
-  - Angle: Tesla Cybercab service paused in Round Rock and Pflugerville after crash · Show: crash scene photos · Next: Police investigation report
-  - 20 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5)
+- **72** 🇺🇸 🎥 **Seattle police chief mall crash video** — Surveillance video shows the former Seattle police chief driving off after a mall parking lot crash.
+  - Angle: Video shows former Seattle police chief driving off after mall crash · Show: CCTV of parking lot crash · Next: Court appearance
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9zcEVUY1ZEaklxX3VBN1FaMXNsamFJbHkxbGRhV0NiT18xMmhrZHJoampJU01ieXU5OFpUNm5pc2NpdjVXLVlVbEU5QjJZNW1QRWNVQU92dFBVSUllc3hydkc0bDQzMHFsUFI3S0lIWnJwaUxuVi1fSkx6YmIxN1d4NWxncWNkUnBNb1gyY0ctNTZCZGllckhTYWl2ZXh2bW1JN1JUMFh1TXFMS05yaWlLaC1wSUpXM3JuY3puTGN1RkZ2NDJiaUxUSEtDQQ?oc=5)
 - **68** 🇺🇸 🎥 **Semi truck crash Yavapai County dashcam** — Dramatic dashcam footage captured a semi-truck crash in Yavapai County.
   - Angle: Dramatic Dashcam Captures Fiery Semi-Truck Crash in Yavapai County · Show: dashcam crash footage
   - 3 outlets · first report 35 h ago · YT best: First Feed News 0 in 11.8h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5)
@@ -44,22 +44,25 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5)
 - **54** 🇺🇸 📹 **Fort Pitt Bridge truck rollover** — Outbound lanes of the Fort Pitt Bridge reopened after being shut down due to an overturned tractor-trailer spilling its load.
   - Angle: Fort Pitt Bridge Reopens After Tractor-Trailer Rollover Spills Load · Show: overturned truck aerials
-  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTBmZmxnWDNnbmNacy1UZG5zbGtMNFc0QmcxSjJUTHF5ckdCLU9aYUtMaURPVWYzVnV5WjB4TVJtUXV2RURRRHpxRkpTVXY4THZwOUxqU3FyNTF0dnBwRkdScGJMd1ZfWGd2Wm1ZT082a0xQNlVwcmRhNXdqRGdSejB2ajF1U0J4eGJ0dGVDc1U3RjVBZThBdnhyVm9faE0?oc=5)
+  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTBmZmxnWDNnbmNacy1UZG5zbGtMNFc0QmcxSjJUTHF5ckdCLU9aYUtMaURPVWYzVnV5WjB4TVJtUXV2RURRRHpxRkpTVXY4THZwOUxqU3FyNTF0dnBwRkdScGJMd1ZfWGd2Wm1ZT082a0xQNlVwcmRhNXdqRGdSejB2ajF1U0J4eGJ0dGVDc1U3RjVBZThBdnhyVm9faE0?oc=5)
 - **54** 🇺🇸 📹 **I-95 Cranston overpass beam removal closure** — I-95 South in Cranston, Rhode Island, was scheduled to close overnight to remove an overpass beam that was struck by a truck.
   - Angle: I-95 South in Cranston to Close Overnight to Remove Overpass Beam Struck by Truck · Show: overpass damage and crane · Next: road reopening
   - 5 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxPeDNZdk42Nk9CUHdHRFowQjBJc0RsNklzVFFtV1UzYXA2THNOSXFPUlpRR1FxTXkxNkNhSVNSX28wS3Jkelg2NU9VNUpLTEk2cFd3c0hCTFlsR0FqUTI0Q0x1Nl9SRWk0TXNTUDhoc1FtQjVLc0kzZDJnRUM1T2tfY1pOLXJBTHhjRGc1Z1JrOVF4WkZKb2NmcVJfMzhoMGFUVFdFaF9tbGpUUUFrOEt4ejZBbGhDdGc?oc=5)
 - **51** 🇺🇸 **Stellantis vehicle recall brake airbag** — Stellantis recalled nearly 88,000 vehicles in the US across multiple models due to separate brake booster and curtain airbag safety defects.
   - Angle: Stellantis Recalls Nearly 88,000 US Vehicles Over Brake and Airbag Defects · Show: recalled vehicle photos · Next: NHTSA recall completion updates
-  - 14 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5)
+  - 14 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5)
 - **51** 🇺🇸 **Stellantis vehicle recall** — Stellantis is recalling nearly 88,000 US vehicles, including Ram pickup trucks, over brake booster and curtain airbag defects.
   - Angle: Stellantis Recalls Nearly 88,000 Chrysler and Ram Vehicles Over Air Bag and Brake Issues · Show: recalled vehicle models · Next: NHTSA recall completion report
   - 18 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWcxNnoyU3RONWpTWDdKY2N3V1h5Sjd5b1MyUzZQa2xscFpZSVJoYk1ETHFLMWowb3FSdmpaZ2dtOWFGMm43MHRpMU9tcnhnS1RTZ0d3R3lJWnFpcm5rVHoxekxjaG1rQlhLSC16NFR4SXpZNHhGYVFfd1ZWQkpCVHV1RFljRG5vcnlxb2NRU0hNZXJHbGozV1B0a0swckF4bkNoM3N0TlJoWVl1S1dmemhrUElMekJvQUJKRTQwbTdUUUlGbWl2cmp0NA?oc=5)
+- **51** 🎥 **Military tanker fire N3 Cedara** — The N3 highway was reopened after a military tanker caught fire near Cedara, causing major travel disruptions.
+  - Angle: Military Tanker Fire Shuts Down N3 Near Cedara · Show: tanker fire video
+  - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzRLeGRsczd0ZWQyek0xQ2xYdXZQMEE2ZzM0emFfSnM4Z3JRZHhfcjBvUXhJaXhTVzJBdmozUHNUU3NiSVhUOThWWUxvTEV1QTFRVm1GUS0zUDYzbzlDMzRzXzF1TFFlY1BmWVpfWVNPMmF6MHdWNkVEa0l1WmZwZHJ5ZnBla2tzcFBOMFg4Y2JxZUtFaUtqRks1TVBvb3QydklWNGhB?oc=5)
 - **49** 🇺🇸 **Beaufort multi-vehicle crash** — Authorities identified the Beaufort man killed in a severe multi-vehicle crash in South Carolina.
   - Angle: Beaufort Man Killed in Multi-Vehicle South Carolina Crash Identified · Show: crash scene photos · Next: Investigation findings
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzY0MjFRTTdKREhIcjJxamExaHFwaXJNZF9FOXVCTWF5SFJnQ3VBOGpwdFA2aURRT1JOMzZDdmhtaFhQMGcxb253YkxacGhwTzdxejl0SEJRb2hYNWZjclZKRno2UDllYllMY1RZU3JIYUc2b0JQbjcwNUsxUXlEcnB6QXVidkduRVdCZA?oc=5)
 - **49** 🎥 **Lagos-Ibadan expressway multi-vehicle crash** — Four people were killed and 15 injured in a multi-vehicle crash on the Lagos-Ibadan Expressway, causing hours of gridlock.
   - Angle: Four Killed, 15 Injured in Multi-Vehicle Crash on Lagos-Ibadan Expressway · Show: highway gridlock and wreckage · Next: Road clearance update
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1pYTGdVSlZSLVE3djhCVHpwTlRhRkVPc25Sd2ZSalJBZnFoSm4yenFKVEs4dEdlN1puNnlHYS1HQTR3TzBWMFctajVmUUgybHVrbFpVSUpGSGJHRk45VXUzZmdXdUEtUG4zWk1BamcxYXE1YjhjdTVUdFRORmx1WWZudzdBTktXM2ktMlIzY0JLSzlBM2c?oc=5)
 - **49** 🇺🇸 **Nevada crash 3 Los Gatos students** — Investigators sought answers as new details emerged in a head-on crash in Nevada that killed three Los Gatos college students.
   - Angle: New Details Emerge in Head-On Crash That Killed 3 Los Gatos College Students · Show: crash scene photos
   - 2 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzdCMkp0NE9yY0VSTzRfU0FNZE51ZWFnUWQ0eTZOaEY2RVZtZjZIRkxrSzJ5WGhqcGg0RWNadDhoQW9TLWJMUXJUWVVMVy1jUmpNYzdEMXp4RTl6dFRxS3I5eDBzdzUxNlQ2NFIwRWNMRm5HMjN0c1BuTG14WDBLMXhEZC1uNldL?oc=5)

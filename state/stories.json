@@ -3169,43 +3169,6 @@
   "topic": "Belt Parkway crash Brooklyn",
   "us": true
  },
- "ben-ainslie-americas-cup-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-11T11:36:46+00:00",
-  "headlines": [
-   "Ben Ainslie returns to the helm for final America’s Cup campaign"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/ben-ainslie-final-americas-cup-campaign/",
-   "published": "2026-12-11T10:00:22+00:00",
-   "title": "Ben Ainslie returns to the helm for final America’s Cup campaign"
-  },
-  "link": "https://marineindustrynews.co.uk/ben-ainslie-final-americas-cup-campaign/",
-  "names": [
-   "Ben Ainslie",
-   "Dylan Fletcher"
-  ],
-  "one_line": "Sir Ben Ainslie returns to the helm of Britain's America's Cup team for the 2027 competition.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:00:22+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Ben Ainslie returns to the helm for final America’s Cup campaign",
-  "topic": "Ben Ainslie America's Cup return",
-  "us": false
- },
  "ben-harlow-panto-accident": {
   "alerted": null,
   "big_sent": false,
@@ -5199,7 +5162,7 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T11:29:29+00:00",
+  "brk_at": "2026-12-18T11:38:59+00:00",
   "brk_score": 85,
   "eff": 72,
   "first_seen": "2026-12-02T12:20:38+00:00",
@@ -5212,7 +5175,7 @@
    "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjhnUk1qNmxJbjJHTGdGY2RIUGs3c3pYeEJkQm1NcVgxYzhhd2NESlVpZGROYjRWRXRFWm80RTJHMkJhaWlsb2RBQy1DYS1tQjdqblk2NW4tS2hPRkpqVzN2T1VwQzNLQWZXa0V5MGptZ2VlaEd0U0tjMFIxbUVJNUJRMFhKc3c?oc=5",
    "published": "2026-12-18T11:00:00+00:00",
@@ -5988,6 +5951,39 @@
   "title": "The sea was very rough😱",
   "topic": "Carnival Sunshine weather delay",
   "us": true
+ },
+ "cartoon-movie-2027-irish-selection": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:38:59+00:00",
+  "headlines": [
+   "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:38:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UbGI1RkRNamFXY0Jkd3F5MmRMN3dYZDlJNkJkNFhZU2NWODRpdk50bEhiamJzeUJYZlI5MjRpbFVtTlV0cWMySDJfaERwVWdiVmRBRXd4aDBuZEVHc0NMOXc1OC1iOWpWYkl3M1dVd0VKZw?oc=5",
+   "published": "2026-12-18T11:18:18+00:00",
+   "title": "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UbGI1RkRNamFXY0Jkd3F5MmRMN3dYZDlJNkJkNFhZU2NWODRpdk50bEhiamJzeUJYZlI5MjRpbFVtTlV0cWMySDJfaERwVWdiVmRBRXd4aDBuZEVHc0NMOXc1OC1iOWpWYkl3M1dVd0VKZw?oc=5",
+  "names": [],
+  "one_line": "Two ocean-themed animated films were among five Irish-backed features selected for Cartoon Movie 2027.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:18:18+00:00",
+    "source": "Scannain",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Scannain"
+  ],
+  "title": "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027",
+  "topic": "Cartoon Movie 2027 animation selections",
+  "us": false
  },
  "caspian-sea-cargo-ship-rescue": {
   "alerted": null,
@@ -11188,40 +11184,6 @@
   "topic": "Train derailment in Sylhet",
   "us": false
  },
- "designer-wrongful-death-lawsuit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-11T11:36:46+00:00",
-  "headlines": [
-   "Dead fashion designer’s family get major blow in wrongful death lawsuit"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcGxjUnpMNi1Ld3lsaXlCNjA4dFVYcWI3akozLVJmOWo0TDV5MEptbWpJM3BMbzNwUkVNdjFGVnZ6bXdSSHMtU0JySm8tMFJwNFE3dTNsX1k2ZTRhNWtOemtOYVgyZmpCd25z?oc=5",
-   "published": "2026-12-11T10:31:52+00:00",
-   "title": "Dead fashion designer’s family get major blow in wrongful death lawsuit"
-  },
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KcGxjUnpMNi1Ld3lsaXlCNjA4dFVYcWI3akozLVJmOWo0TDV5MEptbWpJM3BMbzNwUkVNdjFGVnZ6bXdSSHMtU0JySm8tMFJwNFE3dTNsX1k2ZTRhNWtOemtOYVgyZmpCd25z?oc=5",
-  "names": [],
-  "one_line": "Family of a deceased fashion designer receives a major blow in a wrongful death lawsuit.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:31:52+00:00",
-    "source": "Newsner",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Newsner"
-  ],
-  "title": "Dead fashion designer’s family get major blow in wrongful death lawsuit",
-  "topic": "Wrongful death lawsuit blow",
-  "us": false
- },
  "df-295-french-customs-boat": {
   "alerted": null,
   "big_sent": false,
@@ -13216,12 +13178,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 181,
+    "hours": 182,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.9,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72264
+    "views": 72267
    }
   ]
  },
@@ -17302,7 +17264,10 @@
  "historic-shipwreck-oil-pollution": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T11:38:59+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "eff": 50,
   "first_seen": "2026-12-17T20:10:45+00:00",
   "headlines": [
@@ -17310,24 +17275,20 @@
    "Oil from the SS Jacob Luckenbach, a freighter that sank in 1953, is linked to hundreds of oiled birds on California beaches",
    "Shipwreck linked to hundreds of oil-covered birds on California coast",
    "Ship That Sank In 1953 Linked To Hundreds Of Oil-Covered Birds In California",
-   "A ship sank off California in 1953 carrying 457,000 gallons of oil; its wreck was sealed in 2002, but 73"
+   "A ship sank off California in 1953 carrying 457,000 gallons of oil; its wreck was sealed in 2002, but 73",
+   "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T10:36:31+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3BtVWtwVVNHTENiaXdHREJOal8xZlVrdV9LWUl1cVdlYmpKY09OS0RfbDJ5S1B4WTlzdmU2cUxpbEU3U21yWkh0OGFiQVFfRUtjZ0xzRHZyOVpzdHRUcGcyMXB5b1FvNUo1WWxfM1U1bl81NVNsWFk2Q0NDOURPVjNvN2lLTmV4RTdqcDFhRHF5VUNqRkFFa2FRLXU0QUs4dEdmWGVkQTlPYm05NWpZY0VpaDl2c2di0gHAAUFVX3lxTFBzbFdhS0U4S2Jobzl6bHdmYXRKNlFYT3kzWE9hMlBNOXE0UUZDU2daOWhPdTRVa05iazlLZFNsWGpiQmVQdGNfWTVhaDQ2RjVvWnVCV3N6RTBqZlRTUjdHVmRKRzNoUWhGV1VtNUdjNFdJVXRqMDZndEdsZjF4NEo2TTJRbTFfcnVFZ200cFMwNHRpc1NfVHlwVm92bTIyQ054b1UyRmVGYjROa0FGbFNfQUpnWWUxZjYzUHdwbG81dA?oc=5",
-   "published": "2026-12-18T10:27:43+00:00",
-   "title": "Ship That Sank In 1953 Linked To Hundreds Of Oil-Covered Birds In California"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjZWYlIyUGxnbFk4cklUdEwzdGhyNHZKck8xdC1nSGU2ZGhNX3lVVHhjSkd1MVNKSUt0cGtLQVA1ZTQ2dndYTy16UnlUTGsxZTd0SlpZT3NYTVlwbjZlYVB6QWdKN1ByM3oyUDF2T2pOX0tuRFhKUE9oNVVKdWo0RFI0anB6Q2VlN0xzOHpSYkFacFVpQ2d0RHZaM2hHZw?oc=5",
+   "published": "2026-12-18T10:53:44+00:00",
+   "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds"
   },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanpBU1g1eU81bmlEUi1OaU9ob1lyeDgxWFloVmdUOUNEVFg3UW54NExNWi1kVThsT1ZGOG5La29aSWpVOUM4OFd0Tmh6MGpjRGs0eTZQXzBBaldXa3lyQ1BTbHRHcVMtY3JTbmozYTdMMFMxeW5XR2xHTkdMb1BGOXMxamJqSWZFNVo3eTd2eVpFU0NFdllCTlRXVVUtVnkxdDlENWpRVkVNdURQTE1pMG4ydE1BNTZPX2ptUG1SN3dGcTVnUzBkVHdZQ19TMFE4elk3Mg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjZWYlIyUGxnbFk4cklUdEwzdGhyNHZKck8xdC1nSGU2ZGhNX3lVVHhjSkd1MVNKSUt0cGtLQVA1ZTQ2dndYTy16UnlUTGsxZTd0SlpZT3NYTVlwbjZlYVB6QWdKN1ByM3oyUDF2T2pOX0tuRFhKUE9oNVVKdWo0RFI0anB6Q2VlN0xzOHpSYkFacFVpQ2d0RHZaM2hHZw?oc=5",
   "names": [],
-  "one_line": "An aging shipwreck is linked to hundreds of oil-covered birds washing up on the California coast.",
+  "one_line": "A 1953 California shipwreck has begun leaking fuel oil again, polluting coastal waters and harming seabirds.",
   "recent": [
-   {
-    "published": "2026-12-17T22:45:00+00:00",
-    "source": "The Desert Sun",
-    "trade": false
-   },
    {
     "published": "2026-12-18T10:27:43+00:00",
     "source": "NDTV",
@@ -17337,17 +17298,23 @@
     "published": "2026-12-18T09:42:00+00:00",
     "source": "The Times of India",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T10:53:44+00:00",
+    "source": "FlipItMoney",
+    "trade": false
    }
   ],
-  "score": 50,
+  "score": 65,
   "sources": [
    "Wodne Sprawy",
    "ECOticias.com",
    "The Desert Sun",
    "NDTV",
-   "The Times of India"
+   "The Times of India",
+   "FlipItMoney"
   ],
-  "title": "Shipwreck linked to hundreds of oil-covered birds on California coast",
+  "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds",
   "topic": "Shipwreck oil pollution affecting birds",
   "us": true
  },
@@ -19972,18 +19939,18 @@
   "topic": "Mafia banana export drug ring",
   "us": false
  },
- "italy-migrant-dinghy-rocks-crash": {
+ "italy-migrant-dinghy-rocks-deaths": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T11:29:29+00:00",
-  "brk_score": 45,
-  "first_seen": "2026-12-18T11:29:29+00:00",
+  "brk_at": "2026-12-18T11:38:59+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
    "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/piracy/rubber-dinghy-hits-rocks-off-italy-killing-10-illegal-migrants",
    "published": "2026-12-18T10:50:44+00:00",
@@ -19991,7 +19958,7 @@
   },
   "link": "https://www.bairdmaritime.com/security/incidents/piracy/rubber-dinghy-hits-rocks-off-italy-killing-10-illegal-migrants",
   "names": [],
-  "one_line": "Ten migrants died after a rubber dinghy crashed into rocks off the coast of Italy.",
+  "one_line": "A rubber dinghy carrying migrants struck rocks off the coast of Italy, killing at least 10 people.",
   "recent": [
    {
     "published": "2026-12-18T10:50:44+00:00",
@@ -19999,12 +19966,12 @@
     "trade": true
    }
   ],
-  "score": 45,
+  "score": 55,
   "sources": [
    "Baird Maritime"
   ],
   "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants",
-  "topic": "Migrant boat hits rocks Italy",
+  "topic": "Italy migrant dinghy fatal crash",
   "us": false
  },
  "itama-80-yacht-feature": {
@@ -20754,7 +20721,7 @@
   "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T11:29:29+00:00",
+  "brk_at": "2026-12-18T11:38:59+00:00",
   "brk_score": 75,
   "eff": 69,
   "first_seen": "2026-12-06T18:52:30+00:00",
@@ -20767,7 +20734,7 @@
    "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0UtWXBHNHhZM1ZKX09hZVl3aXpDUjVLWmU1aVBaTWV1T0RaVkpzVUNzUjI4OWRXV0dMZVV5eDFfZDQ2NHFhREt1RElYa2Z5WXowV0dXTW5rRlRCWUZ2NUthX2lMaFFJenVucE1YellIY2Fra0dUX3pGNi1pcXRESDMyRXVpem85VXlCOXpWSnBtQ2xKbTVjam56dGRpSno1aEFlLUMwU2pzYkhVT1laUTN4SDduMzNiSmRB0gHAAUFVX3lxTE1iaG5idmJUeWQ1UF9wUExKcTRJUlhybHFJRHlJSnY4QWs0QndlNXR6bFllNU1CcUI2cWZEMFFPZzhBSF9vcEl6YUVvQjRSdE50ZjN6YlZUdEw0T0FfdERYNlpYSVdFMHU1X09ET0xGLUhVUi03elp1LXdjY2MtUHhQYnJBbDdnN2RGd3h5RExLeGt4RkhqNUJoVHdTb1d2THE2YUtFeGdLYTkzQWltbWVMcHNnQXdLUUhJVzM0c09hdA?oc=5",
    "published": "2026-12-18T09:55:49+00:00",
@@ -21363,62 +21330,6 @@
   "topic": "Rescued crew welfare check",
   "us": false
  },
- "killer-whales-khor-fakkan": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-10T19:45:46+00:00",
-  "headlines": [
-   "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
-   "Emirati spots five killer whales near fishing boat off Khor Fakkan",
-   "Scientists perform health checks on orcas with drones and a poop-sniffing dog",
-   "Killer whales spotted in UAE waters: Are they dangerous to humans?",
-   "'I wish to see them again': Emirati fisherman recalls spotting orcas off Khor Fakkan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFJsbkJjN29DdmxTdHZvd1hDdHRJdzF0anFqTHpXRlBxX3lscllDNklYTHU1MDZpb3NQTThPaDNPandHV09NZzZYdUo2d2VJcER6d0RCeFJ1cUNMUnVWc2hhOGUzVkNBOFg5NmlZOFhqM2YyR1NReDh3UHVPYllHOUJmd2RNck9QNUkzZVZhSUx0bzTSAZsBQVVfeXFMTm5odzdJbmo0NnVrX3FPcUF3M2xtcmxuVTJIR1UtTnptOHlpSDdCblRUbmY1bzZXaW5oWWZYc29fU2Q1WktiVHBNRzgyTGg3Wm5LY29fU2kxZm9SZHI3bEx6ek50eGw0WUxGYk5wMlRENWFhTFk4dmR0NlhwWUpOVGhJYlpQa1NKWkpHdmpSWDJTdDBuMzczbWRXTW8?oc=5",
-   "published": "2026-12-11T11:05:10+00:00",
-   "title": "'I wish to see them again': Emirati fisherman recalls spotting orcas off Khor Fakkan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmNUZUh1VWdOM05jdTJMUFlvaUJ2V1JUdTkwcDI4ZTlYeHllQVFJQ2lUV3ZueEg0RklkMVFUZlFlUDF4WktNSUdCREpXaTB4M29heEM4bnhqNEsyTEJWOUx4QUpXNVF1UUhjRWNqQU9pTUpXOURQcjFnakFYSUI3emFMYmU0MFN5MGJHS0tkS0FzYWN4bHVjbnpQRW9Cb2dfNW1IZVQtQXRRUGczSGfSAcABQVVfeXFMUHZOOEFRSnlhOHpfSHNod1BPZ0lJR25pa2RBUTYyOHlTSGtmd3FHdFBCWm9nZDVFajEyeDRBdDRnNDhJb2szUDNjWEw0OEN3eHQ4OTc2NVBoNjFXSzBSN3dRTklTQm1uanJJellGT3JzM0ZlVVdSS2swclprRjJwNnVkXzRRLU8yQ0YzeW4xc3QxTWVJcERzZXgwdmdhSmNqNTVlR201ZzlZRFY4eUxsNXZ2Qno5ZG01cjJ5SmZGcXZp?oc=5",
-  "names": [],
-  "one_line": "An Emirati man spotted five killer whales off the coast of Khor Fakkan.",
-  "recent": [
-   {
-    "published": "2026-12-11T04:58:35+00:00",
-    "source": "Madhyamam",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T07:00:00+00:00",
-    "source": "The Star",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T08:30:00+00:00",
-    "source": "Gulf News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T11:05:10+00:00",
-    "source": "Khaleej Times",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Gulf News",
-   "Madhyamam",
-   "The Star",
-   "Khaleej Times"
-  ],
-  "title": "Watch: Emirati man spots five killer whales off Khor Fakkan coast",
-  "topic": "Killer whales off Khor Fakkan",
-  "us": true
- },
  "knox-county-diesel-spill": {
   "alerted": null,
   "big_sent": false,
@@ -21997,6 +21908,39 @@
   ],
   "title": "Two LaGuardia controllers fired after fatal Air Canada crash",
   "topic": "LaGuardia air traffic controllers fired",
+  "us": true
+ },
+ "laguardia-air-traffic-controllers-suspended": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:38:59+00:00",
+  "headlines": [
+   "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:38:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM0pFRnRVbThIWXMycTdLTms1eXBnZDVMdjNJWkw2NUR4YjdUTUVTVlAzNElLTFdVZVRHcERKampQbW40WnFSZUFUYnRfZTMxMEh4bjhJdjRiQnltVFQ5SG5qUnV1V0FjQ2ZtcWZ2UU15RU5VeHgweFFBeE81WnlnZUJLNnVBMGRTckVCSE14bFF4Zml5MktiTnptZVJzTU02NEJ2czlITWRTZFNOaFMxcUNaYklEd2pGUHVpQUxFZ1Fjam1pX29GdlFDNC1KWnpjQThYRWhn?oc=5",
+   "published": "2026-12-18T11:21:20+00:00",
+   "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM0pFRnRVbThIWXMycTdLTms1eXBnZDVMdjNJWkw2NUR4YjdUTUVTVlAzNElLTFdVZVRHcERKampQbW40WnFSZUFUYnRfZTMxMEh4bjhJdjRiQnltVFQ5SG5qUnV1V0FjQ2ZtcWZ2UU15RU5VeHgweFFBeE81WnlnZUJLNnVBMGRTckVCSE14bFF4Zml5MktiTnptZVJzTU02NEJ2czlITWRTZFNOaFMxcUNaYklEd2pGUHVpQUxFZ1Fjam1pX29GdlFDNC1KWnpjQThYRWhn?oc=5",
+  "names": [],
+  "one_line": "Two LaGuardia air traffic controllers were suspended after leaving their posts early prior to a crash.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:21:20+00:00",
+    "source": "ABC11 News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "ABC11 News"
+  ],
+  "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash",
+  "topic": "LaGuardia air traffic controllers suspended",
   "us": true
  },
  "laguardia-airport-crash-investigation": {
@@ -23119,10 +23063,10 @@
    "Titanic treasures to go on show as new Liverpool exhibition opens in January"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVJtZFQ3b1VPLTlmNTdUVFFtUmdiemlHMlVIR0hVVlhEWGVBRHZUZURRZkN1TV9VQllKbEdRb0paZ1BBUWlyNHYwN3BfWTA3VnJrZHR4SjgwRzhycGR0TjFmVXlIbzNCZEpLNVhaVmYyZktfTWZLSWVVejB5X0prT3RfLU1ydTIwdWhfRjNwOURENnhaLTFGSVI2Tkd1TnFqM2JKY1hKZF9GZVdXMGlLdVZQamhlYVc3?oc=5",
-   "published": "2026-12-18T11:24:03+00:00",
+   "published": "2026-12-18T11:23:54+00:00",
    "title": "Titanic treasures to go on show as new Liverpool exhibition opens in January"
   },
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzVKRmRLU09GSGJrT2ZEaThIR19sUTNrMVZLMXBHZGpvZDNIdmlZTm1adFpiNjUwdGV6ZlNTckp3Nk0xTDFPN0gxWDdUOFA4ZVVwbllDZEg3Qk5FSGphRWV4TjFnOFdJajV3MVhLQVBWWWdmREVoM0NnTlF5TFBlTzBiUm1OZw?oc=5",
@@ -23153,7 +23097,7 @@
     "trade": false
    },
    {
-    "published": "2026-12-18T11:24:03+00:00",
+    "published": "2026-12-18T11:23:54+00:00",
     "source": "The European Magazine",
     "trade": false
    }
@@ -26874,14 +26818,14 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T11:29:29+00:00",
-  "brk_score": 78,
-  "first_seen": "2026-12-18T11:29:29+00:00",
+  "brk_at": "2026-12-18T11:38:59+00:00",
+  "brk_score": 80,
+  "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
    "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFVsSDJjUHhmaEM0ZlRpeC1WWEJxSEptMXdjZjdTdXFhYThoVGwyaXhERjlXWmNEVTcwSW5vbVRtTG4wejNzRVhjRVVNV1JDUkVKamJIMEk3SXZsSDhSckZiMEtBeXZGOU43RkZLam5uaFhBcHdBOVdJVzUyTXFOSkgxVFRUcGZfakhlMU91SjA4Y2YwN190YkhpbmoyTFdydzFpaHFpZw?oc=5",
    "published": "2026-12-18T11:09:00+00:00",
@@ -26891,7 +26835,7 @@
   "names": [
    "MSC Armonia"
   ],
-  "one_line": "MSC Armonia cruise passengers stranded on an island describe scenes of panic and injuries.",
+  "one_line": "Passengers stranded on an island from the cruise ship MSC Armonia described widespread panic and injuries.",
   "recent": [
    {
     "published": "2026-12-18T11:09:00+00:00",
@@ -26899,7 +26843,7 @@
     "trade": false
    }
   ],
-  "score": 78,
+  "score": 80,
   "sources": [
    "JournalArta"
   ],
@@ -27211,42 +27155,6 @@
   ],
   "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
   "topic": "MSC World Asia passenger medevac death",
-  "us": false
- },
- "msc-world-europa-dominica": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-11T11:36:46+00:00",
-  "headlines": [
-   "MSC World Europa scheduled to make inaugural call in Dominica"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEdVbnBoWDRuVGRITkVHZlZHMlZKaURPRlZvQ1ZPYmE2QzZCbHdhODJWZW51bkQxNW56dkx3aThMN3dmcjBUTFlPeWZickRMNmRfMlFpN2cycDNCajVDVEJLRUNoYm92ZXc4bGREQkl5cUloVEZFWGlZZVBEWnVmYlNEcThHMjNoT1hRUHpEWDFxNktK?oc=5",
-   "published": "2026-12-11T11:15:02+00:00",
-   "title": "MSC World Europa scheduled to make inaugural call in Dominica"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEdVbnBoWDRuVGRITkVHZlZHMlZKaURPRlZvQ1ZPYmE2QzZCbHdhODJWZW51bkQxNW56dkx3aThMN3dmcjBUTFlPeWZickRMNmRfMlFpN2cycDNCajVDVEJLRUNoYm92ZXc4bGREQkl5cUloVEZFWGlZZVBEWnVmYlNEcThHMjNoT1hRUHpEWDFxNktK?oc=5",
-  "names": [
-   "MSC World Europa"
-  ],
-  "one_line": "MSC World Europa scheduled to make inaugural call in Dominica.",
-  "recent": [
-   {
-    "published": "2026-12-11T11:15:02+00:00",
-    "source": "WIC News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WIC News"
-  ],
-  "title": "MSC World Europa scheduled to make inaugural call in Dominica",
-  "topic": "MSC World Europa Dominica call",
   "us": false
  },
  "msc-world-europa-saint-lucia": {
@@ -29221,16 +29129,16 @@
   "topic": "Norwegian Fjords cruise rerouting",
   "us": false
  },
- "norwegian-salmon-dark-spots": {
+ "norwegian-salmon-dark-spots-decline": {
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T11:29:29+00:00",
+  "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
    "News - Dark spots in Norwegian salmon fillets decline"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1SEZSSEZFTmJkSjBkdW1MQ1dPNlhoUTg0a1ZrQldhQkszUUdJNlg2eVFqRnBrVTVIRHVzNXpQT1NncnVyN3FIelpjdExabkUxelpjTjdPcE42bTYtdFVCbVhxTEFzWkNjdjc5V1cwWG9adw?oc=5",
    "published": "2026-12-18T11:02:54+00:00",
@@ -29238,7 +29146,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1SEZSSEZFTmJkSjBkdW1MQ1dPNlhoUTg0a1ZrQldhQkszUUdJNlg2eVFqRnBrVTVIRHVzNXpQT1NncnVyN3FIelpjdExabkUxelpjTjdPcE42bTYtdFVCbVhxTEFzWkNjdjc5V1cwWG9adw?oc=5",
   "names": [],
-  "one_line": "Dark spots in Norwegian farmed salmon fillets have reportedly declined.",
+  "one_line": "A report indicates a decrease in dark pigmentation spots found in Norwegian farmed salmon fillets.",
   "recent": [
    {
     "published": "2026-12-18T11:02:54+00:00",
@@ -29251,7 +29159,7 @@
    "Fish Farmer"
   ],
   "title": "News - Dark spots in Norwegian salmon fillets decline",
-  "topic": "Norwegian salmon fillet study",
+  "topic": "Norwegian salmon fillet quality",
   "us": false
  },
  "norwegian-star-antarctica-cruise-2028": {
@@ -32045,7 +31953,7 @@
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.7,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 110162
+    "views": 110242
    }
   ]
  },
@@ -32229,12 +32137,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-18T11:29:29+00:00",
+  "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
    "A Pennsylvania Christmas road trip worth making"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:38:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3UtT1ZhTDZFVmFCVzIwdE83RTZDTVBLX0RSYmhuZnlHRnNiZWpXaDh1eDNTVGtNczRhX0Z4bmVoVjlRengyZ2lYMmhFNFh1bmZSN3hnZ2tGVjlhU0J1eU1tMXpvVHhhNjN2cThvMXRUZ0NQMDBobTI4Q1lYOGhxdi05OVNSSDBDYldsOUQ2U3V4bXRrUGZmWG5PWjMxU1I2SzJ0aHVR?oc=5",
    "published": "2026-12-18T11:20:37+00:00",
@@ -32242,7 +32150,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3UtT1ZhTDZFVmFCVzIwdE83RTZDTVBLX0RSYmhuZnlHRnNiZWpXaDh1eDNTVGtNczRhX0Z4bmVoVjlRengyZ2lYMmhFNFh1bmZSN3hnZ2tGVjlhU0J1eU1tMXpvVHhhNjN2cThvMXRUZ0NQMDBobTI4Q1lYOGhxdi05OVNSSDBDYldsOUQ2U3V4bXRrUGZmWG5PWjMxU1I2SzJ0aHVR?oc=5",
   "names": [],
-  "one_line": "Axios profiles a holiday-themed scenic driving route through Pennsylvania.",
+  "one_line": "A lifestyle piece recommends a holiday-themed scenic road trip through Pennsylvania.",
   "recent": [
    {
     "published": "2026-12-18T11:20:37+00:00",
@@ -35957,42 +35865,6 @@
   "topic": "Roman shipwreck jars on Šćedro",
   "us": false
  },
- "scenic-eclipse-drydock-rio": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-11T11:36:46+00:00",
-  "headlines": [
-   "Scenic Eclipse Enters Drydock in Rio de Janeiro"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-eclipse-enters-drydock-in-rio-de-janeiro/",
-   "published": "2026-12-11T11:10:48+00:00",
-   "title": "Scenic Eclipse Enters Drydock in Rio de Janeiro"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-eclipse-enters-drydock-in-rio-de-janeiro/",
-  "names": [
-   "Scenic Eclipse"
-  ],
-  "one_line": "Scenic Eclipse enters drydock in Rio de Janeiro for propulsion repairs following Antarctica cruise cancellation.",
-  "recent": [
-   {
-    "published": "2026-12-11T11:10:48+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Scenic Eclipse Enters Drydock in Rio de Janeiro",
-  "topic": "Scenic Eclipse drydock repairs",
-  "us": false
- },
  "scenic-eclipse-repairs-rio-de-janeiro": {
   "alerted": null,
   "big_sent": false,
@@ -36612,6 +36484,41 @@
   ],
   "title": "Seema Sajdeh reveals why son Yohan left her home to live with Sohail Khan: 'I was a wreck'",
   "topic": "Celebrity family living arrangement",
+  "us": false
+ },
+ "sefu-yacht-construction-portugal": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:38:59+00:00",
+  "headlines": [
+   "Sefu Construction Progressing in Portugal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:38:59+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/sefu-construction-progressing-in-portugal/",
+   "published": "2026-12-18T11:32:40+00:00",
+   "title": "Sefu Construction Progressing in Portugal"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/sefu-construction-progressing-in-portugal/",
+  "names": [
+   "Sefu"
+  ],
+  "one_line": "Construction of the 117-meter superyacht Sefu is progressing at a Portuguese shipyard following its float-out.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:32:40+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Sefu Construction Progressing in Portugal",
+  "topic": "Sefu yacht construction progress",
   "us": false
  },
  "sellafield-floating-platform-waste": {
@@ -38726,6 +38633,33 @@
   ],
   "title": "St. Scholastica Edges Defending Champion Hannan 1-0 on Lola Koenig's Stoppage-Time Goal",
   "topic": "St. Scholastica soccer win",
+  "us": true
+ },
+ "standish-suv-school-bus-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T11:38:59+00:00",
+  "headlines": [
+   "SUV collides with school bus in Standish; two hospitalized with non-life-threatening injuries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:38:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS3d6aFU2SHJpX0ZjT3BpTjlONk1RRkxPVkt4djM0dS14R2ZfRTBTQVpNck5RSDVZWkw4RlpyX2tXSTdBZXpuUzU1NnNmc25hQnVYTjV1ZmxwZDJfWHp0dkh0ZnZjdVdSWVhvUzBva2h3RXZ6Wi1HTVc4bTFFU05manVPZHcwNXBFWmlDbnFpbW1wd0JXM1NLZk9pTzI3T2FFcUVtWHpuMGVtSEhfOUZCaS1ZQVA5RmZsZWpuU2s0cDZ1eS1Gc0ZaekZRWERjY0JJMndMM3hqdnFyNWoxUTh4SHBvTURJNjVDc3czTFJR?oc=5",
+   "published": "2026-12-17T23:17:39+00:00",
+   "title": "SUV collides with school bus in Standish; two hospitalized with non-life-threatening injuries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS3d6aFU2SHJpX0ZjT3BpTjlONk1RRkxPVkt4djM0dS14R2ZfRTBTQVpNck5RSDVZWkw4RlpyX2tXSTdBZXpuUzU1NnNmc25hQnVYTjV1ZmxwZDJfWHp0dkh0ZnZjdVdSWVhvUzBva2h3RXZ6Wi1HTVc4bTFFU05manVPZHcwNXBFWmlDbnFpbW1wd0JXM1NLZk9pTzI3T2FFcUVtWHpuMGVtSEhfOUZCaS1ZQVA5RmZsZWpuU2s0cDZ1eS1Gc0ZaekZRWERjY0JJMndMM3hqdnFyNWoxUTh4SHBvTURJNjVDc3czTFJR?oc=5",
+  "names": [],
+  "one_line": "Two people were hospitalized after an SUV collided with a school bus in Standish.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "SUV collides with school bus in Standish; two hospitalized with non-life-threatening injuries",
+  "topic": "Standish school bus collision",
   "us": true
  },
  "star-of-the-seas-live-blog": {
@@ -42020,51 +41954,6 @@
   "topic": "Lorry and car collision in Tumakuru",
   "us": false
  },
- "turkish-freighter-shelekhov-aground-kabardinka": {
-  "alerted": "2026-12-10T23:09:04+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T11:36:46+00:00",
-  "brk_score": 68,
-  "checked_old": null,
-  "eff": 5,
-  "first_seen": "2026-12-10T14:45:04+00:00",
-  "headlines": [
-   "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
-   "The grounded cargo ship has raised concerns about pollution along the coast near Kabardinka.",
-   "Cargo Ship Shelekhov Runs Aground on Beach in Kabardinka, on Russia's Black Sea Coast",
-   "Cargo ship runs aground during storm off Russia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:36:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByNkdlX3F4MU5lWnBoS1ZpbHRRQURyeDV5MlMtbkVDeGZrVDhtRWZxV2ZhMXh5UGNMWExoemR0aDB4TWdZZngxXzlCRjVRc0lxcnJrc3VoX3FPSkh3RFRTVHNCUWtjRzRMRHUtRE5ES2VNT0JMMi1sclRGWQ?oc=5",
-   "published": "2026-12-11T11:26:15+00:00",
-   "title": "Cargo ship runs aground during storm off Russia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJzbUZScVMwSGhVaXdqR0hUaEo1dWpQUk9BRldBeUdwRFduMWNmMVRUX194NmVVdGQ1bjBKbktDY2p5cmhUMDR6WHhrNGV1Y2p1RDA1M1pYSkVHekNBbjkzUVpzNUFhVnhBUU02c2JZMnhsaWY2czRtOFRQVGZ5eXUtRzdmYVFhNUZyaQ?oc=5",
-  "names": [
-   "Shelekhov"
-  ],
-  "one_line": "The Turkish freighter Shelekhov ran aground off Russia's Kabardinka coast after a storm broke its anchor chain.",
-  "recent": [
-   {
-    "published": "2026-12-11T11:26:15+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "Wisevoter",
-   "Caucasian Knot",
-   "Data Portuaria",
-   "safety4sea"
-  ],
-  "title": "Turkish Freighter Shelekhov Runs Aground Off Russia's Kabardinka Coast After Storm Breaks Its Anchor Chain",
-  "topic": "Freighter runs aground in Russia",
-  "us": false
- },
  "twin-bridge-water-rescue-henderson": {
   "alerted": null,
   "big_sent": false,
@@ -43157,7 +43046,7 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 180,
+    "hours": 181,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.7,
@@ -45590,7 +45479,7 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 152041
+    "views": 152124
    },
    {
     "channel": "Unreal Zone",
@@ -45633,7 +45522,7 @@
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.1,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 307335
+    "views": 307488
    }
   ]
  },
@@ -45664,7 +45553,7 @@
     "published": "2026-12-10T10:22:47+00:00",
     "ratio": 23.9,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 88382
+    "views": 88456
    }
   ]
  },
@@ -45694,7 +45583,7 @@
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.3,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 59336
+    "views": 59408
    }
   ]
  },

@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 13:29 Vilnius
+# News board — Fri 18 Dec 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · YT best: FOX 5 DC 9K in 2.4h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDhfSGVXQWQ2VjAyLWVTcmIxRlRCT2ZBT2RyVkZmTTJ4N2J0MzUwNk5keEpCR18xNFpFT3BEbWZfTDlod3FtdWZ3aUZuRW5hcWxXWEJhUHF6TFpMM3VxOFBEQ2ZRVnNxbnlHSjZteV9EN3psRkZubXRUQ3hNM25OT2JRb2RqeEo5UFBJVC1YYTMyU1VGUDcySjFFeW5TUGY5MGVMTHktS0ktMU1aUWtacUJ4ampqcDhkdGMydmRNM1V4VlBfZm9yMXFyUQ?oc=5)
 - **57** 🇺🇸 **Optimum files for bankruptcy** — Cable operator Optimum filed for Chapter 11 bankruptcy, putting billionaire Patrick Drahi's control at risk.
   - Angle: Cable Giant Optimum Files for Chapter 11 Bankruptcy · Show: corporate logo · Next: Restructuring hearings
-  - 28 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)
+  - 28 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)
 - **53** 🇺🇸 **Optimum files Chapter 11** — Telecommunications giant Optimum Communications filed for Chapter 11 bankruptcy protection to restructure its debt.
   - Angle: Cable Giant Optimum Files Chapter 11 Bankruptcy: What Customers Need to Know · Show: corporate logos documents · Next: First bankruptcy court hearing
   - 47 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWgyTFZDcjJFUVJJSlFxWjZMRnNHcVRldk01TktWbElVQW1sSmNPaTgtRmduUHVobXRHVlNORl9kT2pYOWgxREdqaEFkYnpnZ3dwVHFIYXNfTTMtTkVIS3k5VkJiZl9WeWlPZXVZSHh5dzJaYmJaWUZUSE1aX3pCY01aREp0Ty1aSTFmaThSZEhILUtx?oc=5)

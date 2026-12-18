@@ -1,5 +1,5 @@
 {
- "ai_calls": 354,
+ "ai_calls": 356,
  "alerts": [],
  "blocked": [
   {
@@ -350,41 +350,46 @@
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
-   "title": "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks"
+   "title": "Attack Sinks Tanker in Gulf of Aden; Houthis Suspected of Being Behind It"
   },
   {
-   "conf": 90,
-   "reason": "Tanker Lilac attacked and sunk off Djibouti/Gulf of Aden, tied to Red Sea / Gulf of Aden conflict",
+   "conf": 95,
+   "reason": "Commercial tanker attacked and sunk in the Gulf of Aden conflict zone",
    "title": "Saudi-linked oil tanker sunk in Gulf of Aden, seven missing"
   },
   {
-   "conf": 90,
-   "reason": "Attack and fire on Saudi-linked tanker off Djibouti in active conflict waterway",
+   "conf": 95,
+   "reason": "Tanker destroyed by fire in the Gulf of Aden conflict zone following an attack",
    "title": "Seven missing after fire destroys Saudi-linked tanker off Djibouti"
   },
   {
    "conf": 95,
-   "reason": "Ship attacked off Djibouti in the Red Sea / Gulf of Aden conflict zone",
+   "reason": "Merchant ship attacked in the Red Sea / Gulf of Aden conflict zone",
    "title": "Seven missing after ship blaze off Djibouti, India condemns ‘attack’"
   },
   {
-   "conf": 90,
-   "reason": "Commercial ship attack and sinking in the Gulf of Aden conflict theater",
+   "conf": 95,
+   "reason": "Merchant ship attacked and sunk in the Gulf of Aden conflict zone",
    "title": "Chinese-flagged ship sinks in Gulf of Aden, two Indians missing | The Daily Guardian"
   },
   {
-   "conf": 90,
-   "reason": "Ship attacked in conflict waters off the Horn of Africa / Gulf of Aden",
+   "conf": 95,
+   "reason": "Tanker sunk as part of the expanding Middle East armed conflict",
+   "title": "Saudi tanker sunk off East Africa as Mid-East conflict expands"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on merchant vessel connected to the Middle East shipping conflict",
    "title": "Two Indians among four missing after ship attack"
   },
   {
-   "conf": 90,
-   "reason": "Tanker attacked and burning in the Gulf of Aden / Red Sea conflict zone",
+   "conf": 95,
+   "reason": "Tanker Lilac ablaze after being attacked in the Gulf of Aden conflict zone",
    "title": "Saudi-Linked Tanker Lilac Still Afloat, Burning Off Djibouti; 2 Indians Feared Missing"
   },
   {
    "conf": 100,
-   "reason": "Ukrainian military strike on the Kerch / Crimea Bridge connecting Russia and occupied Crimea",
+   "reason": "Military strike on the Crimean Kerch Bridge during the Russia-Ukraine war",
    "title": "Ukraine strikes key bridge that connects Russia with Crimea"
   }
  ],
@@ -1594,22 +1599,43 @@
    "us": false
   },
   {
+   "breaking": true,
+   "score": 55,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "standish-suv-school-bus-crash",
+   "title": "SUV collides with school bus in Standish; two hospitalized with non-life-threatening injuries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "laguardia-air-traffic-controllers-suspended",
+   "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash",
+   "us": true
+  },
+  {
    "breaking": false,
    "score": 5,
-   "story": "alone-in-ocean-cartoon-movie",
+   "story": "cartoon-movie-2027-irish-selection",
    "title": "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027",
    "us": false
   },
   {
    "breaking": true,
-   "score": 78,
+   "score": 80,
    "story": "msc-armonia-passengers-stranded",
    "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries",
    "us": true
   },
   {
    "breaking": false,
-   "score": 38,
+   "score": 30,
    "story": "liverpool-titanic-exhibition",
    "title": "Titanic treasures to go on show as new Liverpool exhibition opens in January",
    "us": true
@@ -1617,7 +1643,7 @@
   {
    "breaking": false,
    "score": 5,
-   "story": "norwegian-salmon-dark-spots",
+   "story": "norwegian-salmon-dark-spots-decline",
    "title": "News - Dark spots in Norwegian salmon fillets decline",
    "us": false
   },
@@ -1630,23 +1656,30 @@
   },
   {
    "breaking": true,
-   "score": 78,
+   "score": 65,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
    "story": "capsized-diesel-tanker-cartagena",
    "title": "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas",
    "us": false
   },
   {
    "breaking": true,
-   "score": 70,
+   "score": 75,
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed",
    "us": false
   },
   {
-   "breaking": true,
-   "score": 45,
-   "story": "italy-migrant-dinghy-rocks-crash",
-   "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants",
+   "breaking": false,
+   "score": 20,
+   "story": "sefu-yacht-construction-portugal",
+   "title": "Sefu Construction Progressing in Portugal",
    "us": false
   }
  ],
