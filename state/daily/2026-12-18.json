@@ -1,5 +1,5 @@
 {
- "ai_calls": 510,
+ "ai_calls": 520,
  "alerts": [],
  "blocked": [
   {
@@ -2411,6 +2411,48 @@
    "story": "mauritius-crystal-meth-bust",
    "title": "4 Pakistanis aboard ship seized by Mauritius, Indian Navy in Rs 540 crore drug haul",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "king-street-bridge-truck-hit",
+   "title": "Not again! Another Truck Hits King Street Bridge on Merritt",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "broadwater-county-search-rescue-boat",
+   "title": "Broadwater County Search and Rescue adds new boat and mobile command center to its fleet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "james-taylor-home-fire",
+   "title": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-65-sumner-county-crane-crash",
+   "title": "I-65 reopens in Sumner County after crane crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "regina-king-interview-grief",
+   "title": "Regina King explains why she’s not who she was after her son died by suicide",
+   "us": true
   }
  ],
  "morning_sent": true,
