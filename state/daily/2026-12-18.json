@@ -1,5 +1,5 @@
 {
- "ai_calls": 317,
+ "ai_calls": 319,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,61 @@
    "conf": 98,
    "reason": "Escalation of Iranian attacks on international merchant shipping in an active conflict zone.",
    "title": "Iranian Attacks on Shipping Hit Record Levels"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked and on fire in the Gulf of Aden near Djibouti",
+   "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says"
+  },
+  {
+   "conf": 90,
+   "reason": "Commercial tanker attacked and sunk off Djibouti",
+   "title": "Tanker sinks off Djibouti coast following attack, casualties reported"
+  },
+  {
+   "conf": 85,
+   "reason": "Geopolitical military tensions and potential blockade breakout operations",
+   "title": "Iran may launch preemptive operation to break blockade"
+  },
+  {
+   "conf": 95,
+   "reason": "Vessel attack off Djibouti in the Gulf of Aden conflict zone",
+   "title": "India condemns vessel attack off Djibouti as two Indian sailors remain missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial vessel attack and missing crew members off Djibouti",
+   "title": "MT Lilac attack: India says two nationals missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Armed attack on a bulk carrier in the Gulf of Aden",
+   "title": "'Deeply Worrisome': India Condemns Attack on Chinese Bulk Carrier in Gulf of Aden; Two Indians Among Missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on a commercial vessel off Djibouti",
+   "title": "Two Indians feared missing after attack on commercial vessel off Djibouti coast: MEA"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile attack on a vessel off Djibouti",
+   "title": "India Condemns Attack on Vessel Off Djibouti; Two Indian Nationals Feared Missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile attack and sinking of a vessel in the Gulf of Aden",
+   "title": "Two Indians missing after vessel sinks in Gulf of Aden following projectile attack off Djibouti"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial vessel attack off Djibouti",
+   "title": "India condemns attack on commercial vessel off Djibouti coast, 2 Indians feared missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Targeting and attack on commercial shipping near Djibouti",
+   "title": "Targeting Of Commercial Ships Must Stop: India Condemns Attack On Vessel Near Djibouti; Two Indians Missing"
   }
  ],
  "items": [
@@ -1348,6 +1403,34 @@
    "story": "pacific-princess-final-voyage",
    "title": "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Ship That Sank In 1953 Linked To Hundreds Of Oil-Covered Birds In California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "A ship sank off California in 1953 carrying 457,000 gallons of oil; its wreck was sealed in 2002, but 73",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cma-cgm-port-los-angeles-expansion",
+   "title": "CMA CGM, Port of Los Angeles unveil $1b container terminal expansion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "welsh-seagrass-mooring-trial",
+   "title": "Mooring technology put to the test in Welsh seagrass conservation trial",
+   "us": false
   }
  ],
  "morning_sent": true,
