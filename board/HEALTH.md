@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 17:50 Vilnius
+# News board — Fri 18 Dec 18:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE5pWWk0WF9TOHB5czZkbGFZV0NGUGN6dWg1c0d0M0dMYjVTTllRM2tJNjNrbDAzRmo2YjRUblNDcW9kUTNvZDltbEhRUHlRdklOVWlZLThwbUo0UkJLc0hPTlk1N0pnWWtXY0JFd1F1RWVPd1FjVTltSEd4WQ?oc=5)
 - **61** 🇺🇸 **US measles outbreak death toll rises** — Indiana and Pennsylvania reported new measles-related deaths, bringing the total US death toll to 22 amid rising cases.
   - Angle: US Measles Death Toll Rises to 22 With New Deaths in Indiana and Pennsylvania · Show: health graphics · Next: updated CDC case numbers
-  - 79 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFQaDBKV2dJVktqU0F5SGxQdGZYaGVLc1Y2eXJ1QXRFSm1JSzBDYU80X2JMcklXWGVTaXgweXE1Rmlhc0xfbnJxRGZRSVJibmFBOWZJNGsySDRadHlYMWVucHdlMTFyR2d1T3ljTDU3cDZNUVAxNjZIdHFkTThuNzY0Y2l1dHg4cjk4NjVrMVQzbFNvNjNydXhMLXRpdw?oc=5)
+  - 79 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFQaDBKV2dJVktqU0F5SGxQdGZYaGVLc1Y2eXJ1QXRFSm1JSzBDYU80X2JMcklXWGVTaXgweXE1Rmlhc0xfbnJxRGZRSVJibmFBOWZJNGsySDRadHlYMWVucHdlMTFyR2d1T3ljTDU3cDZNUVAxNjZIdHFkTThuNzY0Y2l1dHg4cjk4NjVrMVQzbFNvNjNydXhMLXRpdw?oc=5)
 - **57** 🇺🇸 **Pennsylvania and Indiana measles outbreak deaths** — Pennsylvania and Indiana report new measles deaths, bringing the national total to 20 amid a worsening outbreak.
   - Angle: Measles Outbreak Escalates as Pennsylvania and Indiana Report New Deaths, Bringing U.S. Total to 20 · Show: hospital exterior photos · Next: CDC weekly health update
   - 16 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3VCTUZIOUxJcm1VRzZ1MUlVb3pyRlRzTVQ1RDFtVk5vSVFyS3hrR0JjcXBjU3I4S1pZak9WZ2tXcUdzeFRUS1dyNWhnc0VuNjNuZHI4QjVTamZDSzBqZUxNLXQ4YlVsSDk3UFNtWDlZaWRBNFJxQk0yVDF2VHRfZExMaUwtUXh5U21BZEc1T0cyUVhq?oc=5)
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGNGazNXWnE3RUhKQ1YtVWhXeFNMQlpucm9oaUE2Nkx3Ti0tOEt5X3VEYWpOdlNFa1JINk9zaXV4bFJKemNBS0tiNmNRR3BYdE9ULWVWdEVVWnMwNkNwU1FiZTJ3WjlMZ0pXZXNwY1U2THREbHRjUV9xVXFoVkJTSlNqQ19ZZVp6WjZTdVNWaERFeFF4X3c?oc=5)
 - **52** 📹 **Lapland Finland norovirus outbreak Jet2 stranded** — A norovirus outbreak at a Lapland resort left Jet2 passengers stranded in Finland for 48 hours.
   - Angle: Norovirus Outbreak at Lapland Santa Resort Leaves Jet2 Passengers Stranded · Show: snowy resort and travelers
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWS0xYjhtbEtRRXpTQUp4a28zcFVLMHNRYkxxWjhaTGlzRk1KbTZCSWsxTlR0am14MnBaQTRSVXBHTHJoU0l2U2VrY2d5ejk1SVE1VVZuYTI1cm5lQm1QLURvVXIyRzhfdWxlNWlNZ2tnSkRyWlJkOU9OSnhzVlBsRVlxS3NMbzc1UzJfUExfMmw4YWVJd0kyWtIBngFBVV95cUxNMllLSnR5cVhLZ19jOHJHeVIxM1NQQ2o3R1VFRnk1U2hOOTBKWDRNV2NKMnBTNk8waGlMY09TRlA3bkNFeG12Z1doc3dTRXo2TFF3Nk1LeU41a29tcDJ1UjJ5bU1RdmE1UEpDYkdTYWU2ZldzWUo4Qy1ZMDMyaTdYbkRnNnoxQThCekhqMk5YQTdnSnhvdmZOYjlmNWxkUQ?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWS0xYjhtbEtRRXpTQUp4a28zcFVLMHNRYkxxWjhaTGlzRk1KbTZCSWsxTlR0am14MnBaQTRSVXBHTHJoU0l2U2VrY2d5ejk1SVE1VVZuYTI1cm5lQm1QLURvVXIyRzhfdWxlNWlNZ2tnSkRyWlJkOU9OSnhzVlBsRVlxS3NMbzc1UzJfUExfMmw4YWVJd0kyWtIBngFBVV95cUxNMllLSnR5cVhLZ19jOHJHeVIxM1NQQ2o3R1VFRnk1U2hOOTBKWDRNV2NKMnBTNk8waGlMY09TRlA3bkNFeG12Z1doc3dTRXo2TFF3Nk1LeU41a29tcDJ1UjJ5bU1RdmE1UEpDYkdTYWU2ZldzWUo4Qy1ZMDMyaTdYbkRnNnoxQThCekhqMk5YQTdnSnhvdmZOYjlmNWxkUQ?oc=5)
 - **51** **Kenya anthrax hippo meat outbreak** — Five people, including a 5-year-old girl, die and 23 are infected with anthrax after eating contaminated hippo meat in Kilifi, Kenya.
   - Angle: 5 Dead, 23 Infected After Eating Anthrax-Contaminated Hippo Meat in Kenya · Show: village hospital photos
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 475,
+ "ai_calls": 517,
  "alerts": [],
  "blocked": [
   {
@@ -451,6 +451,11 @@
    "conf": 90,
    "reason": "Oil tanker attacked in a high-risk conflict zone sea lane.",
    "title": "Panic at Sea as Oil Tanker Is Attacked, 7 Crew Members Missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile strike on oil tanker in the Gulf of Aden linked to regional conflict",
+   "title": "Oil tanker burns after projectile strike in Gulf of Aden"
   }
  ],
  "items": [
@@ -2331,11 +2336,81 @@
    "us": true
   },
   {
+   "breaking": false,
+   "score": 35,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa (2)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seafarers-christmas-campaign",
+   "title": "Watch: Christmas campaign highlights the unseen sacrifices of seafarers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "somali-pirate-attacks-high",
+   "title": "Danish Shipping: Piracy off Somalia nearly quadruples in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-195-albion-collision",
+   "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion",
+   "us": true
+  },
+  {
    "breaking": true,
    "score": 15,
    "story": "westmoreland-bridge-wrong-way-crash",
    "title": "Wrong-way driver crashes into deputy over Westmoreland Bridge",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sanlorenzo-virtuosity-delivery",
+   "title": "First superyacht with living tree delivered: Sanlorenzo’s Virtuosity",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "Korean mom, son rescued after night at sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oldest-surviving-christmas-tree",
+   "title": "The 116-year-old Christmas tree that is still used every year",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "gta-6-bugatti-junkyard",
+   "title": "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard For One Tiny Reason",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "4 Pakistanis aboard ship seized by Mauritius, Indian Navy in Rs 540 crore drug haul",
+   "us": false
   }
  ],
  "morning_sent": true,
