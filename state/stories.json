@@ -857,42 +857,6 @@
   "topic": "Teen rescued from overturned boat",
   "us": true
  },
- "albany-city-mission-medical-call": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T11:05:09+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Female reported sick at City Mission in Albany, Albany NY"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXZMSUQxTV9DQURncUxyNFNXcEYxMVZhZkwwUkVuZWdrY0thcVRQb3VrY0lUQzkwSEVRYzROZlVZV1lhczVSUUlKSjR5dFRVc0N1d09ac1otb0JEcnJGa2VORFk5S01pZVJ6dFc3VlFKb01FUTgxSDE0RE5qSlNDcU1jZkRVMzRLRlV3NmE0T2xtcVFrcm94N0xUMTZEWjBmbmVXVFZwd1MzQnlONEhMLU5IYjZtVi1VVUNB?oc=5",
-   "published": "2026-12-11T07:13:41+00:00",
-   "title": "Female reported sick at City Mission in Albany, Albany NY"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXZMSUQxTV9DQURncUxyNFNXcEYxMVZhZkwwUkVuZWdrY0thcVRQb3VrY0lUQzkwSEVRYzROZlVZV1lhczVSUUlKSjR5dFRVc0N1d09ac1otb0JEcnJGa2VORFk5S01pZVJ6dFc3VlFKb01FUTgxSDE0RE5qSlNDcU1jZkRVMzRLRlV3NmE0T2xtcVFrcm94N0xUMTZEWjBmbmVXVFZwd1MzQnlONEhMLU5IYjZtVi1VVUNB?oc=5",
-  "names": [],
-  "one_line": "Emergency services responded to a medical report at the City Mission in Albany, New York.",
-  "recent": [
-   {
-    "published": "2026-12-11T07:13:41+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Female reported sick at City Mission in Albany, Albany NY",
-  "topic": "Albany emergency medical incident",
-  "us": true
- },
  "alexandria-electric-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -961,6 +925,39 @@
   ],
   "title": "Algerian Army Seizes 295kg of Cannabis Along Morocco Border in Major Security Operations",
   "topic": "Border security cannabis seizure",
+  "us": false
+ },
+ "alone-in-ocean-cartoon-movie": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:29:29+00:00",
+  "headlines": [
+   "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UbGI1RkRNamFXY0Jkd3F5MmRMN3dYZDlJNkJkNFhZU2NWODRpdk50bEhiamJzeUJYZlI5MjRpbFVtTlV0cWMySDJfaERwVWdiVmRBRXd4aDBuZEVHc0NMOXc1OC1iOWpWYkl3M1dVd0VKZw?oc=5",
+   "published": "2026-12-18T11:18:18+00:00",
+   "title": "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UbGI1RkRNamFXY0Jkd3F5MmRMN3dYZDlJNkJkNFhZU2NWODRpdk50bEhiamJzeUJYZlI5MjRpbFVtTlV0cWMySDJfaERwVWdiVmRBRXd4aDBuZEVHc0NMOXc1OC1iOWpWYkl3M1dVd0VKZw?oc=5",
+  "names": [],
+  "one_line": "Irish-backed animated features were selected for the Cartoon Movie 2027 event.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:18:18+00:00",
+    "source": "Scannain",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Scannain"
+  ],
+  "title": "Ooops! 3 and Alone in the Ocean among five Irish-backed features selected for Cartoon Movie 2027",
+  "topic": "Cartoon Movie selections 2027",
   "us": false
  },
  "alphaliner-container-volume-record-october": {
@@ -3590,42 +3587,6 @@
   "topic": "BIO-UV ballast treatment contract",
   "us": false
  },
- "birch-road-truck-taxi-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T11:05:09+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Six Killed In Head-On Crash Between Truck And Taxi On Birch Road"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNU56a1ZSaFE2QkFFYmNXYUY5Q2tMUklfd0JObjI1d1hrQ1VVUVFWaFUwdGI3bGFVS01FSGFiU2k1WW9rM2JWV2xSMURNTmhRcDZrRmF5bmc0LU13RWduN0ZsenluRXpyYi1PREExMUpfVEREUnRvYjJ30gF_QVVfeXFMTXk5ZzhnTXIyY2ZSbzNoS2FobUxrbVNmZmljZWFTWWlBbmxDTHh2aDZUaUNJMWZZa3NfMVFTS0xVNGswRElkYWlkbmpzODB1OGhfM1E5amo4YUZFTkRjX2Z3Yk5nenh5Q1BhNnZDSzNVMS1qZENhRUNGY2xGbG85WQ?oc=5",
-   "published": "2026-12-11T10:00:29+00:00",
-   "title": "Six Killed In Head-On Crash Between Truck And Taxi On Birch Road"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNU56a1ZSaFE2QkFFYmNXYUY5Q2tMUklfd0JObjI1d1hrQ1VVUVFWaFUwdGI3bGFVS01FSGFiU2k1WW9rM2JWV2xSMURNTmhRcDZrRmF5bmc0LU13RWduN0ZsenluRXpyYi1PREExMUpfVEREUnRvYjJ30gF_QVVfeXFMTXk5ZzhnTXIyY2ZSbzNoS2FobUxrbVNmZmljZWFTWWlBbmxDTHh2aDZUaUNJMWZZa3NfMVFTS0xVNGswRElkYWlkbmpzODB1OGhfM1E5amo4YUZFTkRjX2Z3Yk5nenh5Q1BhNnZDSzNVMS1qZENhRUNGY2xGbG85WQ?oc=5",
-  "names": [],
-  "one_line": "Six people were killed in a head-on collision between a truck and a taxi on Birch Road.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:00:29+00:00",
-    "source": "SA Trucker",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "SA Trucker"
-  ],
-  "title": "Six Killed In Head-On Crash Between Truck And Taxi On Birch Road",
-  "topic": "Head-on truck and taxi crash",
-  "us": false
- },
  "blake-baker-lsu-ohio-state": {
   "alerted": null,
   "big_sent": false,
@@ -5238,24 +5199,24 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-15T19:15:00+00:00",
+  "brk_at": "2026-12-18T11:29:29+00:00",
   "brk_score": 85,
   "eff": 72,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "An 8,267-ton tanker upside down in a Spanish port still holds about 2.1 million gallons of diesel, and salvors have to pump every drop out with the hull still capsized before tugboats and winches can try to roll it back onto its keel",
    "An 8,267-ton capsized tanker in a Spanish port is being leveled with compressed air pumped into its ballast tanks, so it can be shifted about 330 feet along the dock and drained of roughly 2 million gallons of diesel before it's rolled back onto its keel",
    "Med Emre spill slows leveling work at Cartagena port",
    "Oily Sheen Appears in Cartagena Port During Capsized Med Emre Salvage",
    "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel",
-   "Med Emre Capsized tanker secured"
+   "Med Emre Capsized tanker secured",
+   "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-16T11:15:13+00:00",
+  "last_seen": "2026-12-18T11:29:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGQ5MFV0VHZNQTh3VGVQeFFyRy1QdzhjT0FFcjdmQjk2TGZ6aGxIYVcwUVM3Sko0ZXdMR2lHVXUzTW9HOVloNm9YemU5M0NQcm5MbDJzOG9GMi02Y0pjUFctNnhkYlBjOERZeDN3VHpJbnY4TTFkdUhVVXUzUERUaWZ6c0pQLVlYcUo5S2dCdmxkS0lnVHpyaTFka3NCc1l0X2FMUmNvY1I3cDNT?oc=5",
-   "published": "2026-12-16T10:47:08+00:00",
-   "title": "Med Emre Capsized tanker secured"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjhnUk1qNmxJbjJHTGdGY2RIUGs3c3pYeEJkQm1NcVgxYzhhd2NESlVpZGROYjRWRXRFWm80RTJHMkJhaWlsb2RBQy1DYS1tQjdqblk2NW4tS2hPRkpqVzN2T1VwQzNLQWZXa0V5MGptZ2VlaEd0U0tjMFIxbUVJNUJRMFhKc3c?oc=5",
+   "published": "2026-12-18T11:00:00+00:00",
+   "title": "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -5264,8 +5225,8 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-16T10:47:08+00:00",
-    "source": "Euro Weekly News",
+    "published": "2026-12-18T11:00:00+00:00",
+    "source": "Autonocion.com",
     "trade": false
    }
   ],
@@ -11024,40 +10985,6 @@
   "topic": "Deep-sea carrier snails behavior",
   "us": false
  },
- "deepest-explosive-volcano-found": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Marine Geologists Find Deepest-Known Explosive Volcanic Eruption on Earth, 4 Miles Below the Surface"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVQ3TVB4ZDliUGhUVG5VOEhhOVJhU0doODNIakNabXVRYTZtRVRGMGpFSnhtemJvTUpKS3RnY3pvWVJ1dUxDMWE4QUU1V1ZvQThlRFhCbnk0U3RidTUyV2tqWVpMaEhjMlZFSG9tS3pydnBlaHY4eEhxX0kzLXQ1REtranBmX3R6ZWxmbkNNOA?oc=5",
-   "published": "2026-12-11T09:02:00+00:00",
-   "title": "Marine Geologists Find Deepest-Known Explosive Volcanic Eruption on Earth, 4 Miles Below the Surface"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVQ3TVB4ZDliUGhUVG5VOEhhOVJhU0doODNIakNabXVRYTZtRVRGMGpFSnhtemJvTUpKS3RnY3pvWVJ1dUxDMWE4QUU1V1ZvQThlRFhCbnk0U3RidTUyV2tqWVpMaEhjMlZFSG9tS3pydnBlaHY4eEhxX0kzLXQ1REtranBmX3R6ZWxmbkNNOA?oc=5",
-  "names": [],
-  "one_line": "Marine geologists discovered the deepest-known explosive volcanic eruption on Earth, four miles below the surface.",
-  "recent": [
-   {
-    "published": "2026-12-11T09:02:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Marine Geologists Find Deepest-Known Explosive Volcanic Eruption on Earth, 4 Miles Below the Surface",
-  "topic": "Deepest explosive volcanic eruption",
-  "us": false
- },
  "deepocean-charters-subsea-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -13289,7 +13216,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 180,
+    "hours": 181,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 70.9,
@@ -16285,60 +16212,6 @@
   "topic": "18-wheeler slides off highway",
   "us": true
  },
- "groton-residence-lift-assist": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T11:05:09+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-11T06:15:54+00:00",
-  "headlines": [
-   "Fire department assists with lift at Groton residence, Groton CT",
-   "Woman, 47, suffers chest pain at High Rock Landing, Groton CT",
-   "Lift assist call at residence resolved with neighbor's key, Groton CT",
-   "Lift assist call at Gales Ferry Road residence, Groton CT"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGlXUl8wTDZqYTRPcEtndUlGcndzRWcydE9OVjdpY055azh6bUVDZDktM1B1bWJhSXdTTnNGRm5BNHNWdE5FRzg3SXBBc016eF9FeVpjME9sYjZVNWZ1N2pRcTdXUkJkQWFzSkU2aWFMeENRN3lRM3RPNWtTbTQwUGlxOU9ZRlFNenZTRGRFUW12aUlOcnEtM3lRY1FOWlpKbVRXeXNyM2lzdmcxR21aTHgtOFpja1RTT0dSYmxrSUxTMTU3?oc=5",
-   "published": "2026-12-11T02:16:08+00:00",
-   "title": "Lift assist call at residence resolved with neighbor's key, Groton CT"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON0R1bDRhczNnUXM4bGZ0WS1RTXA2cUcwQU1ySGJBUEpFOEw4ellfZVBUeEZFd3JqUi1MTmRNN3AtN0RSSVNZb2daUm5hb1hvZS1ZcTJFVmgzZ2tOanFJN2hZVDFNc2pEVnVSVWdPbHJGWjhlTEFmWlFSSVYzejJfa21GTllNb05yYmZnQ2hicmw0c0dFQWM1M3lUdUZ4MER4dzFPRW00eHZnaXF4ZkphMnEzNXdTUQ?oc=5",
-  "names": [],
-  "one_line": "A woman suffers chest pain at a landing in Groton, Connecticut.",
-  "recent": [
-   {
-    "published": "2026-12-11T02:15:37+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T02:10:17+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T02:16:08+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-11T02:16:07+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Woman, 47, suffers chest pain at High Rock Landing, Groton CT",
-  "topic": "Groton residence lift assist",
-  "us": true
- },
  "gta-6-bugatti-junkyard": {
   "alerted": null,
   "big_sent": false,
@@ -17060,40 +16933,6 @@
   "title": "Caught on camera: Helicopter hits tree",
   "topic": "Helicopter hits tree",
   "us": true
- },
- "henri-lloyd-apparel-care": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Henri-Lloyd targets longer life for technical sailing clothing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/henri-lloyd-launches-storm-wash-and-proofing-system/",
-   "published": "2026-12-11T08:45:00+00:00",
-   "title": "Henri-Lloyd targets longer life for technical sailing clothing"
-  },
-  "link": "https://marineindustrynews.co.uk/henri-lloyd-launches-storm-wash-and-proofing-system/",
-  "names": [],
-  "one_line": "Henri-Lloyd introduced new garment aftercare products to extend the lifespan of technical sailing clothing.",
-  "recent": [
-   {
-    "published": "2026-12-11T08:45:00+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Henri-Lloyd targets longer life for technical sailing clothing",
-  "topic": "Henri-Lloyd apparel care range",
-  "us": false
  },
  "hialeah-bomb-threat-arrest": {
   "alerted": null,
@@ -20133,6 +19972,41 @@
   "topic": "Mafia banana export drug ring",
   "us": false
  },
+ "italy-migrant-dinghy-rocks-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T11:29:29+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-18T11:29:29+00:00",
+  "headlines": [
+   "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/rubber-dinghy-hits-rocks-off-italy-killing-10-illegal-migrants",
+   "published": "2026-12-18T10:50:44+00:00",
+   "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/piracy/rubber-dinghy-hits-rocks-off-italy-killing-10-illegal-migrants",
+  "names": [],
+  "one_line": "Ten migrants died after a rubber dinghy crashed into rocks off the coast of Italy.",
+  "recent": [
+   {
+    "published": "2026-12-18T10:50:44+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants",
+  "topic": "Migrant boat hits rocks Italy",
+  "us": false
+ },
  "itama-80-yacht-feature": {
   "alerted": null,
   "big_sent": false,
@@ -20880,31 +20754,37 @@
   "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-10T10:22:55+00:00",
+  "brk_at": "2026-12-18T11:29:29+00:00",
   "brk_score": 75,
   "eff": 69,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "RIOSV-Burgas checks air around the ship „Kairos“ in Sozopol",
    "Divers continue inspecting the grounded Kairos tanker near Sozopol",
    "BNR Burgas reports on water monitoring near the tanker Kyros",
    "No air pollution in Sozopol from the damaged tanker Kairos",
    "Oman says oil spill from stranded tanker has affected some beaches",
-   "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring"
+   "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring",
+   "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-17T04:49:56+00:00",
+  "last_seen": "2026-12-18T11:29:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLVBUc05kVmllREVuN2hjblRkV2w1VlEwY0VlRnM4NzhJR0xYUG1xaDJoNWVOcnM0WU9aeWN3eXh2R3pCanpsZUNmUG1sa0JLMklqNzlRZUJWVDJvOVlSOWdSSnJadDMtOURZUUFoajVsdmFHM2ZkSXpod3NlVTdsRW1veDRZTGhVRmFXbV9MQUZmWGRaaTh0Rk9nblZ2SWtIamo3UjlsRnVQTWfSAbABQVVfeXFMT2NmN1pOZTA4ZTBWWW1vOVA1a3BJaWYyZm52aThtY1h6QnBvZE0xZDJxaEZ4SXJpUDAwWUt2ZXh3a2tSOGd1bHBReGZEZFAzTmg3aHJIQy12VXcwd19QWnRKU3VlQ2FWVWxRM2Nock92VVJGT2NTWmhaYWVxV09JNzZsa1p1UHF6NEFpZlltR09vcHRpSG5WcFAzcDRMenpidjJyTzY1Z29SczF0QXNvNlo?oc=5",
-   "published": "2026-12-16T16:16:46+00:00",
-   "title": "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0UtWXBHNHhZM1ZKX09hZVl3aXpDUjVLWmU1aVBaTWV1T0RaVkpzVUNzUjI4OWRXV0dMZVV5eDFfZDQ2NHFhREt1RElYa2Z5WXowV0dXTW5rRlRCWUZ2NUthX2lMaFFJenVucE1YellIY2Fra0dUX3pGNi1pcXRESDMyRXVpem85VXlCOXpWSnBtQ2xKbTVjam56dGRpSno1aEFlLUMwU2pzYkhVT1laUTN4SDduMzNiSmRB0gHAAUFVX3lxTE1iaG5idmJUeWQ1UF9wUExKcTRJUlhybHFJRHlJSnY4QWs0QndlNXR6bFllNU1CcUI2cWZEMFFPZzhBSF9vcEl6YUVvQjRSdE50ZjN6YlZUdEw0T0FfdERYNlpYSVdFMHU1X09ET0xGLUhVUi03elp1LXdjY2MtUHhQYnJBbDdnN2RGd3h5RExLeGt4RkhqNUJoVHdTb1d2THE2YUtFeGdLYTkzQWltbWVMcHNnQXdLUUhJVzM0c09hdA?oc=5",
+   "published": "2026-12-18T09:55:49+00:00",
+   "title": "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWkwdTJWTHZ2VktGYzFDWS01X0hILThUNWlVcTdYVUkyRVFwbjNBWVMtdGdSSENBeG1WR2NHY1dFQ3hVQ2dDbWFtV2xGeE9CeWFINWJQVWRPYS0xT0NFZDFYT3VvZVJRTHlyUlN1dXhvbVN2Z1hCaWhZdERXR2FCd0h5Qy1EUzZfVW1TaVhwU2pjbFNQcWZ3U2tPcVZWaHJhclJhTDJMb0ZOVkVSTnh1U0ItSFRZdUdvWk1V0gHAAUFVX3lxTE5idTRwU09abmZib1VsMjQwa3B0WDZXSDVUaW9GQ2Z0bWl6bS1WQTNOZVlKZjlFSlplLUVzd0RsVHBtS2RwakVYRzlqelpjZ1RjRTFsRk4yNVktaGtYdWw1V2prMXowWnF4TnoyZk04LVRCbEo3OHh1U2ZET3BPTVV3NThFMkRKa2ltYnN5MFZOWjBBRFFqTHFVSlVFdi13c1dTeWxSeHhzR0dWWThKNzl3UTh2c1NpWWJXUXhEb2d4Xw?oc=5",
   "names": [
    "Kairos"
   ],
   "one_line": "A military helicopter rescues the final two crew members from the grounded tanker Kairos near Sozopol.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-18T09:55:49+00:00",
+    "source": "BurgasMedia",
+    "trade": false
+   }
+  ],
   "score": 75,
   "sources": [
    "BurgasMedia",
@@ -21377,36 +21257,6 @@
   ],
   "title": "Man shot dead inside shop in Khagrachhari",
   "topic": "Man shot dead in shop",
-  "us": false
- },
- "khan-sir-road-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Khan Sir Injured in Road Accident in Bihar; Family Plans to Airlift Him to Delhi for Treatment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUE1DUGZTcGJOM3ZndndsNkowbUQ1bFg2VzlUaHhBcmlDQ2RFeGx3b2ZwUFp1NmF0RnRwT1g0dnFoU0x0S254TTU0TmV3Zm9pR0Q3N1RxMWxnSWV6Q0xwMGx2VXl6d0I3czR0SEdSMzlzcWlzeF9HSzZYMEtSaTdUZE01dDBsQVI2ZlhRZDNvUzVLdw?oc=5",
-   "published": "2026-12-10T12:33:21+00:00",
-   "title": "Khan Sir Injured in Road Accident in Bihar; Family Plans to Airlift Him to Delhi for Treatment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUE1DUGZTcGJOM3ZndndsNkowbUQ1bFg2VzlUaHhBcmlDQ2RFeGx3b2ZwUFp1NmF0RnRwT1g0dnFoU0x0S254TTU0TmV3Zm9pR0Q3N1RxMWxnSWV6Q0xwMGx2VXl6d0I3czR0SEdSMzlzcWlzeF9HSzZYMEtSaTdUZE01dDBsQVI2ZlhRZDNvUzVLdw?oc=5",
-  "names": [
-   "Khan Sir"
-  ],
-  "one_line": "Khan Sir was injured in a road accident in Bihar and plans to travel to Delhi for medical treatment.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Pune Mirror"
-  ],
-  "title": "Khan Sir Injured in Road Accident in Bihar; Family Plans to Airlift Him to Delhi for Treatment",
-  "topic": "Khan Sir road accident",
   "us": false
  },
  "khulna-housing-office-fire": {
@@ -23265,18 +23115,20 @@
   "headlines": [
    "New major Titanic exhibition to open opposite Liverpool’s Three Graces with Kate Winslet dress",
    "New Titanic exhibition will have Kate Winslet's dress 👀",
-   "Permanent Titanic exhibition to open on Liverpool’s waterfront in January"
+   "Permanent Titanic exhibition to open on Liverpool’s waterfront in January",
+   "Titanic treasures to go on show as new Liverpool exhibition opens in January"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T10:10:52+00:00",
+  "last_seen": "2026-12-18T11:29:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkNTcEQwNnFTWHJZWldzai1mWEY3aGc1NVBLME0yZjFfay15WXQyTmZ5T19MenoyVS1pZmxfTmZlU0UxamRDLW9JTnhQTHotTEV6UWFxUjZqeFU1eVI0UmpLVnRva1RVT055MnpISE5wVVFENmVRaHJPZE42aGoxcDNGMkV4V2dvN1VsNzQ2dFNKbFZvSHAzbGJpYlZrbTBmQVJZZnZB?oc=5",
-   "published": "2026-12-18T09:35:28+00:00",
-   "title": "Permanent Titanic exhibition to open on Liverpool’s waterfront in January"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVJtZFQ3b1VPLTlmNTdUVFFtUmdiemlHMlVIR0hVVlhEWGVBRHZUZURRZkN1TV9VQllKbEdRb0paZ1BBUWlyNHYwN3BfWTA3VnJrZHR4SjgwRzhycGR0TjFmVXlIbzNCZEpLNVhaVmYyZktfTWZLSWVVejB5X0prT3RfLU1ydTIwdWhfRjNwOURENnhaLTFGSVI2Tkd1TnFqM2JKY1hKZF9GZVdXMGlLdVZQamhlYVc3?oc=5",
+   "published": "2026-12-18T11:24:03+00:00",
+   "title": "Titanic treasures to go on show as new Liverpool exhibition opens in January"
   },
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzVKRmRLU09GSGJrT2ZEaThIR19sUTNrMVZLMXBHZGpvZDNIdmlZTm1adFpiNjUwdGV6ZlNTckp3Nk0xTDFPN0gxWDdUOFA4ZVVwbllDZEg3Qk5FSGphRWV4TjFnOFdJajV3MVhLQVBWWWdmREVoM0NnTlF5TFBlTzBiUm1OZw?oc=5",
   "names": [
-   "Kate Winslet"
+   "Kate Winslet",
+   "Titanic"
   ],
   "one_line": "A new major Titanic exhibition featuring a Kate Winslet dress is set to open in Liverpool.",
   "recent": [
@@ -23299,6 +23151,11 @@
     "published": "2026-12-18T09:35:28+00:00",
     "source": "The Guide Liverpool |",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T11:24:03+00:00",
+    "source": "The European Magazine",
+    "trade": false
    }
   ],
   "score": 40,
@@ -23306,11 +23163,12 @@
    "Yahoo News UK",
    "Liverpool Echo",
    "Facebook",
-   "The Guide Liverpool |"
+   "The Guide Liverpool |",
+   "The European Magazine"
   ],
   "title": "New major Titanic exhibition to open opposite Liverpool’s Three Graces with Kate Winslet dress",
   "topic": "Titanic exhibition Liverpool",
-  "us": false
+  "us": true
  },
  "livestock-carrier-incidents-safety": {
   "alerted": null,
@@ -27012,6 +26870,43 @@
   "topic": "MS Volendam sandbar grounding",
   "us": true
  },
+ "msc-armonia-passengers-stranded": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T11:29:29+00:00",
+  "brk_score": 78,
+  "first_seen": "2026-12-18T11:29:29+00:00",
+  "headlines": [
+   "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFVsSDJjUHhmaEM0ZlRpeC1WWEJxSEptMXdjZjdTdXFhYThoVGwyaXhERjlXWmNEVTcwSW5vbVRtTG4wejNzRVhjRVVNV1JDUkVKamJIMEk3SXZsSDhSckZiMEtBeXZGOU43RkZLam5uaFhBcHdBOVdJVzUyTXFOSkgxVFRUcGZfakhlMU91SjA4Y2YwN190YkhpbmoyTFdydzFpaHFpZw?oc=5",
+   "published": "2026-12-18T11:09:00+00:00",
+   "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFVsSDJjUHhmaEM0ZlRpeC1WWEJxSEptMXdjZjdTdXFhYThoVGwyaXhERjlXWmNEVTcwSW5vbVRtTG4wejNzRVhjRVVNV1JDUkVKamJIMEk3SXZsSDhSckZiMEtBeXZGOU43RkZLam5uaFhBcHdBOVdJVzUyTXFOSkgxVFRUcGZfakhlMU91SjA4Y2YwN190YkhpbmoyTFdydzFpaHFpZw?oc=5",
+  "names": [
+   "MSC Armonia"
+  ],
+  "one_line": "MSC Armonia cruise passengers stranded on an island describe scenes of panic and injuries.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:09:00+00:00",
+    "source": "JournalArta",
+    "trade": false
+   }
+  ],
+  "score": 78,
+  "sources": [
+   "JournalArta"
+  ],
+  "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries",
+  "topic": "MSC Armonia passengers stranded",
+  "us": true
+ },
  "msc-cruise-ship-detained-miami": {
   "alerted": null,
   "big_sent": false,
@@ -29326,6 +29221,39 @@
   "topic": "Norwegian Fjords cruise rerouting",
   "us": false
  },
+ "norwegian-salmon-dark-spots": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:29:29+00:00",
+  "headlines": [
+   "News - Dark spots in Norwegian salmon fillets decline"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1SEZSSEZFTmJkSjBkdW1MQ1dPNlhoUTg0a1ZrQldhQkszUUdJNlg2eVFqRnBrVTVIRHVzNXpQT1NncnVyN3FIelpjdExabkUxelpjTjdPcE42bTYtdFVCbVhxTEFzWkNjdjc5V1cwWG9adw?oc=5",
+   "published": "2026-12-18T11:02:54+00:00",
+   "title": "News - Dark spots in Norwegian salmon fillets decline"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1SEZSSEZFTmJkSjBkdW1MQ1dPNlhoUTg0a1ZrQldhQkszUUdJNlg2eVFqRnBrVTVIRHVzNXpQT1NncnVyN3FIelpjdExabkUxelpjTjdPcE42bTYtdFVCbVhxTEFzWkNjdjc5V1cwWG9adw?oc=5",
+  "names": [],
+  "one_line": "Dark spots in Norwegian farmed salmon fillets have reportedly declined.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:02:54+00:00",
+    "source": "Fish Farmer",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Fish Farmer"
+  ],
+  "title": "News - Dark spots in Norwegian salmon fillets decline",
+  "topic": "Norwegian salmon fillet study",
+  "us": false
+ },
  "norwegian-star-antarctica-cruise-2028": {
   "alerted": null,
   "big_sent": false,
@@ -30143,7 +30071,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 142,
+    "hours": 143,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32112,12 +32040,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 59,
+    "hours": 60,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 1.7,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 109722
+    "views": 110162
    }
   ]
  },
@@ -32296,6 +32224,39 @@
   "title": "Penang ferry ridership hits 3.01 million, up 5.65pct in 11 months",
   "topic": "Penang ferry ridership stats",
   "us": false
+ },
+ "pennsylvania-christmas-road-trip": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T11:29:29+00:00",
+  "headlines": [
+   "A Pennsylvania Christmas road trip worth making"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3UtT1ZhTDZFVmFCVzIwdE83RTZDTVBLX0RSYmhuZnlHRnNiZWpXaDh1eDNTVGtNczRhX0Z4bmVoVjlRengyZ2lYMmhFNFh1bmZSN3hnZ2tGVjlhU0J1eU1tMXpvVHhhNjN2cThvMXRUZ0NQMDBobTI4Q1lYOGhxdi05OVNSSDBDYldsOUQ2U3V4bXRrUGZmWG5PWjMxU1I2SzJ0aHVR?oc=5",
+   "published": "2026-12-18T11:20:37+00:00",
+   "title": "A Pennsylvania Christmas road trip worth making"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3UtT1ZhTDZFVmFCVzIwdE83RTZDTVBLX0RSYmhuZnlHRnNiZWpXaDh1eDNTVGtNczRhX0Z4bmVoVjlRengyZ2lYMmhFNFh1bmZSN3hnZ2tGVjlhU0J1eU1tMXpvVHhhNjN2cThvMXRUZ0NQMDBobTI4Q1lYOGhxdi05OVNSSDBDYldsOUQ2U3V4bXRrUGZmWG5PWjMxU1I2SzJ0aHVR?oc=5",
+  "names": [],
+  "one_line": "Axios profiles a holiday-themed scenic driving route through Pennsylvania.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:20:37+00:00",
+    "source": "Axios",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Axios"
+  ],
+  "title": "A Pennsylvania Christmas road trip worth making",
+  "topic": "Pennsylvania Christmas road trip",
+  "us": true
  },
  "pennsylvania-measles-outbreak-deaths": {
   "alerted": null,
@@ -37172,40 +37133,6 @@
   "topic": "Shanghai port automated terminal",
   "us": false
  },
- "shanghai-salvage-semi-submersible-keel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "Keel laid for Shanghai Salvage Bureau's 65,000-tonne semi-submersible"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/emergency-services/salvage/gsi-salvage-semi-submersible-keel",
-   "published": "2026-12-11T10:28:37+00:00",
-   "title": "Keel laid for Shanghai Salvage Bureau's 65,000-tonne semi-submersible"
-  },
-  "link": "https://www.bairdmaritime.com/security/emergency-services/salvage/gsi-salvage-semi-submersible-keel",
-  "names": [],
-  "one_line": "A keel was laid for the Shanghai Salvage Bureau's new 65,000-tonne semi-submersible vessel.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:28:37+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Keel laid for Shanghai Salvage Bureau's 65,000-tonne semi-submersible",
-  "topic": "Semi-submersible vessel keel laying",
-  "us": false
- },
  "shanghai-undersea-data-centre": {
   "alerted": null,
   "big_sent": false,
@@ -40892,34 +40819,6 @@
   "topic": "Titanic empty lifeboats",
   "us": true
  },
- "titanic-mcconaughey-audition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-11T11:05:09+00:00",
-  "headlines": [
-   "McConaughey walked out of his Titanic audition sure he was Jack, and he never got the call"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T11:05:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3dzNE5aMjREa1RuYzZsTUVKUFN1N2h2RktNZjNiOFlGVERfYmk4WEZhLUFET1B3YThfV3ljbmduZ3NKUWdQNFNvTzFWOXkzX1dqTjJ2OVZBTTZnelhFR3NhaGYwbG9NajNoTlMwb2JYQ0JYYWo3UHRTdjFnQjVJLTJJQi1HbnJaVEMzZkNjcDBaZ1FDRWc1YTBEc1lfM1g3RDFjLXQzbmRiQkVXWF9V?oc=5",
-   "published": "2026-12-10T18:53:24+00:00",
-   "title": "McConaughey walked out of his Titanic audition sure he was Jack, and he never got the call"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3dzNE5aMjREa1RuYzZsTUVKUFN1N2h2RktNZjNiOFlGVERfYmk4WEZhLUFET1B3YThfV3ljbmduZ3NKUWdQNFNvTzFWOXkzX1dqTjJ2OVZBTTZnelhFR3NhaGYwbG9NajNoTlMwb2JYQ0JYYWo3UHRTdjFnQjVJLTJJQi1HbnJaVEMzZkNjcDBaZ1FDRWc1YTBEc1lfM1g3RDFjLXQzbmRiQkVXWF9V?oc=5",
-  "names": [],
-  "one_line": "Matthew McConaughey shared that he once auditioned for the lead role in Titanic.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "3DVF"
-  ],
-  "title": "McConaughey walked out of his Titanic audition sure he was Jack, and he never got the call",
-  "topic": "Matthew McConaughey Titanic audition",
-  "us": true
- },
  "titanic-murdoch-orders": {
   "alerted": null,
   "big_sent": false,
@@ -43258,12 +43157,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 179,
+    "hours": 180,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.7,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 106707
+    "views": 106745
    }
   ]
  },
@@ -45637,7 +45536,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 188,
+    "hours": 189,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.8,
@@ -45646,7 +45545,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 44,
+    "hours": 45,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
@@ -45686,12 +45585,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 116,
+    "hours": 117,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 151733
+    "views": 152041
    },
    {
     "channel": "Unreal Zone",
@@ -45729,12 +45628,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 117,
+    "hours": 118,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.1,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 306484
+    "views": 307335
    }
   ]
  },
@@ -45760,12 +45659,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 192,
+    "hours": 193,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 23.8,
+    "ratio": 23.9,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 88223
+    "views": 88382
    }
   ]
  },
@@ -45790,12 +45689,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 22,
+    "hours": 23,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.3,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 58908
+    "views": 59336
    }
   ]
  },

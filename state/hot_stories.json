@@ -92,7 +92,7 @@
  },
  "capsized-diesel-tanker-cartagena": {
   "added": "2026-12-02T12:20:38+00:00",
-  "last_seen": "2026-12-15T19:15:00+00:00",
+  "last_seen": "2026-12-18T11:29:29+00:00",
   "names": [
    "Med Emre"
   ],
@@ -395,6 +395,14 @@
    "Volendam"
   ],
   "topic": "MS Volendam sandbar grounding"
+ },
+ "msc-armonia-passengers-stranded": {
+  "added": "2026-12-18T11:29:29+00:00",
+  "last_seen": "2026-12-18T11:29:29+00:00",
+  "names": [
+   "MSC Armonia"
+  ],
+  "topic": "MSC Armonia passengers stranded"
  },
  "msc-poesia": {
   "added": "2026-12-02T00:00:00+00:00",
