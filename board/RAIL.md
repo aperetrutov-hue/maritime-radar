@@ -1,14 +1,14 @@
-# News board — Fri 18 Dec 15:35 Vilnius
+# News board — Fri 18 Dec 16:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **56** 🇺🇸 📹 **Granville County freight train derailment Oxford NC** — At least two freight train cars derailed north of Durham along Old NC 75 near Oxford in Granville County.
   - Angle: At least two freight train cars derail near Oxford in Granville County, North Carolina · Show: derailed train cars aftermath · Next: NTSB or railroad cleanup report
-  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vcER5QlFvSEpWLWFrREdNbDQxbnljUWNHejlSOXdYZ2daWGs4bU5oajNUcGN6LTBKUEl5VHRUblZOUExJNGhRT3o3YVhaNlhQWWdQcnBxSHpRXzVERUN4bThuRm1LUEZuLXg3alRB0gFuQVVfeXFMTlN1a1ZOeWhEaG1COTlwN2ZVVUFWemhuVkxjTXlxaGdXeUp4R2pHQzJhM0E1UHdwMV9aQWdYaEVqN0RERVMzSHVzbjc4ZFNmNEptT3ZRRmUyTGJFRi1aeGNOemZhdUwxQkduZXhDZXc?oc=5)
+  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vcER5QlFvSEpWLWFrREdNbDQxbnljUWNHejlSOXdYZ2daWGs4bU5oajNUcGN6LTBKUEl5VHRUblZOUExJNGhRT3o3YVhaNlhQWWdQcnBxSHpRXzVERUN4bThuRm1LUEZuLXg3alRB0gFuQVVfeXFMTlN1a1ZOeWhEaG1COTlwN2ZVVUFWemhuVkxjTXlxaGdXeUp4R2pHQzJhM0E1UHdwMV9aQWdYaEVqN0RERVMzSHVzbjc4ZFNmNEptT3ZRRmUyTGJFRi1aeGNOemZhdUwxQkduZXhDZXc?oc=5)
 - **45** 🇺🇸 **Cedar Park vehicle train crash driver hospitalized** — A vehicle-train crash in Cedar Park sent a driver to the hospital and forced temporary road closures.
   - Angle: Cedar Park vehicle-train collision sends driver to hospital and closes local roads · Show: crash scene photos · Next: Police traffic report
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2RvaGRxMzV5emN4ZmVkVEd6cHZqdUgtTGVGZTA0N2czQ3VuemhLWXgzZ3NVQkpnTTFOSVBHUF9kN2twWGFYSFl5UnJmNHk4eUJDdkY4NlhNNGNEVjNOUDdmdzd0NHllcXh1bG9yYUNmbjZGZTJJQjZxd0JYNExRNjE5Nm9BczBnclI1QXd3a28zZlIwRHY0SjZJSS1vWnhUTzdtdlN1Tmk?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2RvaGRxMzV5emN4ZmVkVEd6cHZqdUgtTGVGZTA0N2czQ3VuemhLWXgzZ3NVQkpnTTFOSVBHUF9kN2twWGFYSFl5UnJmNHk4eUJDdkY4NlhNNGNEVjNOUDdmdzd0NHllcXh1bG9yYUNmbjZGZTJJQjZxd0JYNExRNjE5Nm9BczBnclI1QXd3a28zZlIwRHY0SjZJSS1vWnhUTzdtdlN1Tmk?oc=5)
 - **45** 📹 **North Wales rail sinkhole** — A sinkhole discovered beneath train tracks near Penmaenmawr shut down the North Wales main line for urgent emergency repairs.
   - Angle: Sinkhole Opens Under Railway Tracks in North Wales, Halting Trains · Show: track sinkhole footage · Next: rail line reopening
   - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSmpnV1hWSHNKUmluTlVMVjNMbE8yWXlkbEYyRFJFMXNPSjFacjBYaWFadzFYd3kxaHExZnA3aXNjZ2pKNU1ISTBnY3JuaWYtLU1QSURnVVBPZ0E?oc=5)

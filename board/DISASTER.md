@@ -1,11 +1,11 @@
-# News board — Fri 18 Dec 15:35 Vilnius
+# News board — Fri 18 Dec 16:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **70** 🎥 🟢 open field **Peru Huancavelica landslide disaster** — At least 13 people were killed and four were missing after a landslide buried homes in Peru's Huancavelica region.
   - Angle: At least 13 dead in Peru landslide triggered by heavy rains · Show: aerial landslide aftermath · Next: Search and rescue updates
-  - 13 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2xpXzlfRzZlN0lUOWtnWXJEa184bElvSkJwazhyb0pXbTJ0WnF0ZlJ5aFVLc2JnMlR5cV9OZmdTTUpZcXp6U0tqRkt4bUxrYWRqQ05uYm5EM25yRy1GV1JpX3NoS0VRV0FaRHljbkp5SnlscC1maHBfN3EzYzc5S2JVbjJxazcxNkdZTzRxUVZ2bWZadDlKYUxKYkNNc0dQcDdHd3hRRXJUWkwtSl9ZWWlMZWdkZw?oc=5)
+  - 13 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2xpXzlfRzZlN0lUOWtnWXJEa184bElvSkJwazhyb0pXbTJ0WnF0ZlJ5aFVLc2JnMlR5cV9OZmdTTUpZcXp6U0tqRkt4bUxrYWRqQ05uYm5EM25yRy1GV1JpX3NoS0VRV0FaRHljbkp5SnlscC1maHBfN3EzYzc5S2JVbjJxazcxNkdZTzRxUVZ2bWZadDlKYUxKYkNNc0dQcDdHd3hRRXJUWkwtSl9ZWWlMZWdkZw?oc=5)
 - **60** 📹 **Peru Andes landslide disaster** — Heavy rains trigger a massive landslide in the central-western Peruvian Andes, leaving at least 13 people dead and 4 missing.
   - Angle: Massive Mudslide in Peruvian Andes Leaves at Least 13 Dead and 4 Missing · Show: mudslide wreckage in Andean valley · Next: Search operation reports
   - 55 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUzF0UzRKekM1VHprbXpvc00tTHFtWVZJZTV0eTEwSFNlVWtxbGtIWDAwYUt3Qm1SQTJHdEVIeHJxX1d3UHlZMVhVYWI1UjhxOEtVLUZhOHhrVEk?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU3NzRHdhWDBXTV9HTE5tUnhjcDdiemN6eFUzVFk0M2dvRzc3RXNTS1NZR1g4alJ1aU5vSnBMSTREVE52YWI4ZTljMGNINmY5TmVnMDBYMXd1T0dpajh1ejFLM2s4TmhqVllGSVlUSnVneWNpaUpaSzdHcUlBMGhLdDh5MkZDMFdjblRqYjFCTVVWb09VSDBKYlhhdzdibXYzRWdod3VpOXM1UdIBrwFBVV95cUxOZGxOX2VxMUJ6UVBRUHRyYU1ONFJWb1FMN0xrM2ZpZkNlN2hFc0ZERmx4RnpDZ3l2bHNNWS1UcVkzbVYxTDhmRlNOSjlmMG5wOTJJSnB4czRHeGREaFZaV0wxNXdib3lkYUxSR3M4SHVrYUlVNUZZVmNXYWxIa2RrdUZxSjV0ejFJRTZBVVA2em5WX19VY21XOXJ5d25Fd0hwN1NlbFRGUnR5TE9xLWVV?oc=5)
 - **47** 📹 **Mount Maunganui landslide council guilty plea** — Tauranga City Council pleads guilty to three charges filed over the fatal Mount Maunganui landslide.
   - Angle: Tauranga City Council Pleads Guilty Over Fatal Mauao Landslide · Show: landslide site footage · Next: Sentencing hearing
-  - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEw4Q3Q2RXZSeDk0NVViSzV4cjUwTTBudllhSzRDdVJlSEJMRldpd2FWWUFYTjRoTXpYX1FLZ25CZEpFb3UtUDhxZUo5RERuLWpFVTB5el9VbmExYVBUcVd4bnE4VllodGtxM09WcDVKQkstdzdfc0tsT2hiOVczV2x2eksxaWtkX0NMZy1OalktU2lPSmhEVFFNOWlhMG9ON0RNN1k4akVHdDAzbVA3QTNVQjBFQQ?oc=5)
+  - 7 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEw4Q3Q2RXZSeDk0NVViSzV4cjUwTTBudllhSzRDdVJlSEJMRldpd2FWWUFYTjRoTXpYX1FLZ25CZEpFb3UtUDhxZUo5RERuLWpFVTB5el9VbmExYVBUcVd4bnE4VllodGtxM09WcDVKQkstdzdfc0tsT2hiOVczV2x2eksxaWtkX0NMZy1OalktU2lPSmhEVFFNOWlhMG9ON0RNN1k4akVHdDAzbVA3QTNVQjBFQQ?oc=5)
 - **42** **Penhalonga mining tragedy all miners dead** — All nine miners trapped in the Penhalonga shaft at Mabanana Mine have been confirmed dead following rescue efforts.
   - Angle: All Nine Trapped Miners Confirmed Dead At Mabanana Mine In Penhalonga · Show: mine shaft rescue photos · Next: Investigation report
   - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQSE5nYmpycnR2SE9qRHBzdGVEV0toMnpoSHpDXzEydEdXdER3cFh1cWVuX05UNkRaaWFROGtMdk9pVWFJMnFHYktSbUtuVFIxZFFCdk1CbDRTbmQ0dVVVTHhrRXMxUE0zZ0R0ME9JdjhxSGFHNDFMYUJxLVdqaFZUZ3ZHeU5na1NPVk9WLTRIRU5jeDRvVjlvdElkZURGdw?oc=5)

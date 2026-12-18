@@ -1,5 +1,5 @@
 {
- "ai_calls": 404,
+ "ai_calls": 415,
  "alerts": [],
  "blocked": [
   {
@@ -2053,6 +2053,90 @@
    "score": 0,
    "story": "udta-teer-netflix-release",
    "title": "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "liverpool-titanic-exhibition",
+   "title": "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "historical-column-remembrance",
+   "title": "Old Post Files: A look back over the last 100 years on Dec. 18, 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "new-shannon-flight-ryder-cup",
+   "title": "New Shannon Flight, Ryder Cup Headline Ireland's 2027 for Canadian Advisors",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "norwegian-sun-final-us-season",
+   "title": "Norwegian Sun Begins Final US Season before Transfer to Cordelia Cruises",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uss-maine-springfield-trapdoor",
+   "title": "POTD: USS Maine Springfield Trapdoor – A Marine Rifle From the Maine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 14 migrants, including 6 children, die in shipwreck off Italian island of Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "14 migrants drown in Lampedusa shipwreck, 32 survivors",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "At least 15 migrants, including 7 children, die in shipwreck off Italian island of Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "crystal-palace-treasure-shipwreck",
+   "title": "The 'Crystal Palace' treasure: How China raised an 800-year-old shipwreck intact #CoolChina",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "Shipwreck off Lampedusa. Children are among the victims",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "The hydrofoil that sank after the collision off Ponza. “The challenge now is to recover the wreck”",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dci-officer-arrested-kenya",
+   "title": "DCI officer arrested as police recover Ksh.7.09M, recruitment documents",
    "us": false
   }
  ],

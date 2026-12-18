@@ -1,32 +1,32 @@
-# News board — Fri 18 Dec 15:35 Vilnius
+# News board — Fri 18 Dec 16:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **88** 🇺🇸 🎥 **Baby daycare death and pet raccoon safety** — An infant's death at a daycare raises urgent questions regarding the safety of keeping a raccoon as a household pet.
-  - Angle: Baby Daycare Death Sparks Safety Questions Over Pet Raccoons · Show: daycare building exterior · Next: Investigation report release
-  - 0 outlets · first report 39 h ago · YT best: Inside Edition 206K in 27.1h · [news](https://youtu.be/iDpnv8JRy4E)
+- **88** 🇺🇸 🎥 **Baby daycare death and pet raccoon safety** — Following a tragic daycare death incident involving a child found in an HVAC system, questions are raised about keeping pet raccoons.
+  - Angle: Baby Daycare Death Raises Questions Over Pet Raccoon Safety · Show: Daycare building photos · Next: Investigation report release
+  - 0 outlets · first report 39 h ago · YT best: KCTV5 27K in 35.1h · [news](https://youtu.be/iDpnv8JRy4E)
 - **88** 🇺🇸 🎥 **Daycare raccoon attack and pet safety** — A tragic daycare incident involving a pet raccoon attacking a baby sparks national debate on exotic pets and childcare safety.
   - Angle: Baby's Daycare Death Raises Question: Is It Safe To Keep A Raccoon As A Pet? · Show: Daycare building exterior · Next: Daycare investigation report
   - 3 outlets · first report 39 h ago · YT best: Inside Edition 219K in 34.9h · [news](https://youtu.be/iDpnv8JRy4E)
 - **64** 🎥 **Fitzroy Island crocodile attack snorhkeller** — A 23-year-old snorkeller was hospitalized after a rare juvenile crocodile attack off Fitzroy Island in Queensland.
   - Angle: Snorkeller Mauled by Crocodile in Rare Attack at Fitzroy Island · Show: attack aftermath video · Next: Wildlife department cull decision
-  - 15 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGNKWEFPZ3gtYWI1Q1g5WFVrV0FMazRwWEx2aXJhLVQzck8yT3NrM2M0eHl0NEx5dHROOVFlNVU2WkItQ1FuOVM5eWwwUk9XN3ZpX1cwMmVxRVp1aFpjMExHOWtyZHhpdDhkVTZwRk1xT0VlN0EwMWpmZ0tnWmJEdEZFT2s4cHkxazRPcDVCMVJwa2c2T1lMeEtCRWVoZHJ0ZENhZE1aTFl6aHVLZ1gwY1dLa0VZaVlZd0hNVzhxaVEtR0s4Rlc1UDJnNjFtdnVWZkktaFJfclFvT0FUdGUtN1QwQ3d5dw?oc=5)
+  - 15 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGNKWEFPZ3gtYWI1Q1g5WFVrV0FMazRwWEx2aXJhLVQzck8yT3NrM2M0eHl0NEx5dHROOVFlNVU2WkItQ1FuOVM5eWwwUk9XN3ZpX1cwMmVxRVp1aFpjMExHOWtyZHhpdDhkVTZwRk1xT0VlN0EwMWpmZ0tnWmJEdEZFT2s4cHkxazRPcDVCMVJwa2c2T1lMeEtCRWVoZHJ0ZENhZE1aTFl6aHVLZ1gwY1dLa0VZaVlZd0hNVzhxaVEtR0s4Rlc1UDJnNjFtdnVWZkktaFJfclFvT0FUdGUtN1QwQ3d5dw?oc=5)
 - **64** 📹 **Crocodile bites snorkeller at Fitzroy Island** — A 23-year-old international student was hospitalized after being bitten by a juvenile crocodile at Fitzroy Island.
   - Angle: Juvenile Crocodile Bites Snorkeller at Fitzroy Island · Show: hospital and beach photos · Next: crocodile removal update
-  - 31 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaThYMXdmN2YxTzhlVW02TERGYkZ4UW9yZnpOWXVac0RJQ1FQVTFpNUNsY1JsYnZaOEcxUWFzQTBEejc3T0IzWGpfdU1SQ3hzcU5nckRsck83SnNZRDVhVjNZTW4?oc=5)
+  - 31 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaThYMXdmN2YxTzhlVW02TERGYkZ4UW9yZnpOWXVac0RJQ1FQVTFpNUNsY1JsYnZaOEcxUWFzQTBEejc3T0IzWGpfdU1SQ3hzcU5nckRsck83SnNZRDVhVjNZTW4?oc=5)
 - **63** 🇺🇸 **Montana hiker fatal grizzly attack voicemail** — A Montana hiker left a final voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search team photos · Next: Wildlife service report
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEJhSXBpWkJacGgtd2w3a1V1REsyeThUeXdhMXZobzFGU2RkZ1JtZnlpdVBCVGE5anczQ3JDUFktZnpOWDB1bU5Sc3h3SGlnRjEzRmFzSVRGTTBFRWREbGdqQVpYcUtuRU9ZMDcyUmVhNEFkbWYwRVo5NWhGYk9wY0EteWRnNjZYTF8xaERTUXlZUdIBlwFBVV95cUxQNUoxa0hyYl80VElPNFR1WFhGdDR5Mzg4Y3o4NXNrS1h0LXY2Q25jMWNoRjBhRE5mV1FWMENMMU1PRldmYnNJMVVPelotREZ5YkRoNC02bTN1aGlNc096S3dIeXlvMWVIZHZWd0ktTS1JTkNUQWNCQzFMNGg2b1RrRmk0VER0X2doMHQwbVVRdlFjRHNLQk44?oc=5)
 - **63** 🇺🇸 **Montana hiker fatal grizzly attack** — A Montana hiker left a final chilling voicemail to his father moments before a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail to Dad Moments Before Fatal Grizzly Bear Attack · Show: search area photos · Next: Wildlife officials report
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **63** 🇺🇸 **Montana fatal grizzly bear attack** — A Montana hiker left a final voicemail for his father moments before being killed in a fatal grizzly bear attack.
   - Angle: Montana Hiker Left Final Voicemail Before Fatal Grizzly Bear Attack · Show: search team photos · Next: Wildlife department final report
-  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **63** 🇺🇸 **Montana hiker grizzly attack voicemail** — Montana hiker leaves final voicemail to his father moments before fatal grizzly bear attack.
   - Angle: Hiker leaves final voicemail to dad moments before fatal grizzly bear attack · Show: wilderness search area · Next: Wildlife agency report
-  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
+  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTRjV2lrUC02dzRRY2ZaRVY4R3ZWSDhmTkY3UE16QjYyb25qNkluQms1VjYtTzBxOHpLNWtRZVMxSjFzWnJ1MmJPTnN6akFYSWVrN1VlWk9mNzg3eUQtUWpZX21jQmdGTGFtZ1lXSE9sc1dKbjg0aFVuTkxrSFotdURLdE52ZUk?oc=5)
 - **57** 🎥 **Tiger attack victim family concerns** — The family of a man killed in a tiger attack raised repeated concerns and criticized unauthorized viewing of his body.
   - Angle: Family Raises Alarms Over Unauthorized Viewing After Fatal Tiger Attack · Show: inquest footage · Next: Inquest findings
   - 22 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnowcXdJVEJJYlR5SGJucEtWcmFHYlhJZ2FPcGFSa3l3TDAtaHQxQm1lczBwV05Ta0c5SWgwMVVWSDlyUU1IQ2VkVTBmYzZkXy03UGtpRXpMZmVXUnNnSHRSS3BxbDFSeUhqekJpczh2Rm9rNDQ3a21KSjJOUlJ0bC0tamlVLWNjVXJXakNzeGh2LVVnRWRPVUVn?oc=5)
 - **40** **Tiger attack victim body controversy** — The family of a fatal tiger attack victim expressed outrage after learning medics viewed his body without permission following the tragedy.
   - Angle: Tiger Attack Victim's Family Slam 'Unauthorised Viewing' of His Body · Show: inquest photos · Next: Inquest findings
-  - 10 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
+  - 10 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
 - **40** **Tiger attack victim family inquest controversy** — The family of a tiger attack victim raised concerns that repeated safety alarms were ignored and criticized medics for unauthorized viewing of his body.
   - Angle: Tiger Attack Victim's Family Slam 'Unauthorized Viewing' of Body After Repeated Alarms Ignored · Show: family press conference · Next: inquest findings
-  - 9 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
+  - 9 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)
