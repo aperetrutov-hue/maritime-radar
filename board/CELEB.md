@@ -1,11 +1,8 @@
-# News board — Fri 18 Dec 04:51 Vilnius
+# News board — Fri 18 Dec 05:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **83** 🇺🇸 **Jensen Huang affairs scandal** — NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.
-  - Angle: Jensen Huang Divorce Speculation As He Discloses More Affairs · Show: photos · Next: NVIDIA stock market response
-  - 3 outlets · first report 47 h ago · YT best: ABC News 655K in 9.9h · [news](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 - **61** 🇺🇸 **Michael Durrell death at 87** — Michael Durrell, known for his roles in Beverly Hills, 90210 and Matlock, died at the age of 87 after a six-decade career.
   - Angle: 'Beverly Hills, 90210' and 'Matlock' Star Michael Durrell Dead at 87 · Show: actor portraits
   - 74 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iV1RWVy1ONmJKYUNCb2lFTWExUDNEYnJUSWd2XzZJU2Y5d1JfWDJBZlBGNU1FUlhiaS16ZTZPWkVKMHBuN2RnYXVWeWh1ZDl0dXo5cTUySEpuNmd6VWd4UzBR?oc=5)
@@ -35,4 +32,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
 - **40** **Poojitha Jonnalagadda death** — Veteran Telugu actor Poojitha Jonnalagadda passes away at 50, leaving family and fans in mourning.
   - Angle: Veteran Telugu actor Poojitha Jonnalagadda dies at age 50 · Show: actor portrait photos · Next: Memorial service
-  - 7 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0xOVjBSb19VQjY4RzB3VGVIWl9fSWc2UlZmLWJWMmhUZ0JaaVJqY1JlWFlCSWpvUWVvWHFYM052NHZiS0Q0UzhKZmplRzYyNVcwa3BwZ3ZDTm1OdHl5Q2VCNjR4QWUzQ255RjJiZ3lGMmdycVBWTG1vWEpwSTR2eGJJYw?oc=5)
+  - 7 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0xOVjBSb19VQjY4RzB3VGVIWl9fSWc2UlZmLWJWMmhUZ0JaaVJqY1JlWFlCSWpvUWVvWHFYM052NHZiS0Q0UzhKZmplRzYyNVcwa3BwZ3ZDTm1OdHl5Q2VCNjR4QWUzQ255RjJiZ3lGMmdycVBWTG1vWEpwSTR2eGJJYw?oc=5)

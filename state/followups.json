@@ -7,8 +7,8 @@
   "next": "I-64 eastbound reopening",
   "next_date": "2026-12-21",
   "niche": "ROAD",
-  "one_line": "A state of emergency was declared after a major rockslide on Afton Mountain closed I-64 in both directions and injured five people.",
-  "topic": "Virginia I-64 rockslide state of emergency",
+  "one_line": "A massive rockslide on Afton Mountain injured five people and closed I-64, with westbound closures expected to last weeks.",
+  "topic": "Virginia I-64 rockslide Afton Mountain",
   "waves": [
    {
     "at": "2026-12-17T00:47:58+00:00",
@@ -328,11 +328,11 @@
   "first": "2026-12-17T05:04:23+00:00",
   "last_check": "2026-12-17T22:57:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDhnMjFTOFYyV3RLem9DLUxKZ2xQbHhsSW8xTS1QQ2VEMFZnU284ZWlYNE1sNGI4aWphcHlUc3g2cXlDQnNOTEgzV2VCMGtuVnFCNEhxb29tNW1lWHZVX3NFYW5nUjd6YmlnbW5Hd1BsYXZLYV8zNzM3VDVDX3A3R0RkWjJVQkRjVUZJV3VNOEowNk9pTXV6XzVqSWppdzQ0NDJ3amVB?oc=5",
-  "next": "Further rescue updates",
-  "next_date": "2026-12-19",
+  "next": "further rescue updates",
+  "next_date": "2026-12-20",
   "niche": "ENG",
-  "one_line": "The death toll in the coal mine explosion in India rose to 33 as rescuers continued searching for more survivors.",
-  "topic": "India coal mine explosion death toll 33",
+  "one_line": "The death toll from the coal mine explosion in West Bengal, India rose to 33 as rescuers continued searching for trapped miners.",
+  "topic": "India coal mine blast death toll 33",
   "waves": [
    {
     "at": "2026-12-17T22:57:09+00:00",
@@ -351,11 +351,11 @@
   "first": "2026-12-17T05:16:00+00:00",
   "last_check": "2026-12-17T21:58:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
-  "next": "Final rescue report",
-  "next_date": "2026-12-21",
+  "next": "mine rescue report",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "An India mine blast killed 36 people, with dim prospects remaining for about two dozen trapped miners.",
-  "topic": "India coal mine explosion death toll 36",
+  "one_line": "An explosion at an Indian coal mine killed 36 workers, with dim prospects for dozens more trapped underground.",
+  "topic": "India mine blast death toll 36",
   "waves": [
    {
     "at": "2026-12-17T21:58:39+00:00",
@@ -814,8 +814,8 @@
   "first": "2026-12-16T19:10:25+00:00",
   "last_check": "2026-12-18T02:21:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
-  "next": "Cause of plant fire",
-  "next_date": "2027-01-05",
+  "next": "OSHA investigation report",
+  "next_date": "2027-02-18",
   "niche": "DISASTER",
   "one_line": "Lyondell confirmed a fire was extinguished after a Texas chemical plant erupted into flames.",
   "topic": "LyondellBasell chemical plant fire Texas",
@@ -929,7 +929,7 @@
  "china-tied-crypto-web-oklahoma-grid": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-15T06:45:54+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://youtu.be/Asv6ktzhY48",
   "next": "Official state grid investigation report",
   "next_date": "2027-01-15",
@@ -1051,6 +1051,28 @@
     "outlets": 8,
     "size": 9,
     "what": "U.S. Congress officially passed the ROTOR Act aviation safety bill requiring ADS-B In on most aircraft, following pushback from crash victims' families."
+   }
+  ]
+ },
+ "congress-overrides-epstein-veto": {
+  "added": "2026-12-18T03:03:12+00:00",
+  "first": "2026-12-17T23:39:12+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
+  "link": "https://youtu.be/sA4eHR0tkgo",
+  "next": "Release schedule and initial batch of declassified documents",
+  "next_date": "2027-01-15",
+  "niche": "OTHER",
+  "one_line": "Congress overwhelmingly overrides President Trump's veto of the Epstein Files Transparency Act, making the bill law.",
+  "topic": "Congress overrides Epstein files veto",
+  "waves": [
+   {
+    "at": "2026-12-18T03:03:12+00:00",
+    "headline": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGE0NlQyc1JweUFINXhZc0pDNGRJRnZkQVdDRzlZT2dXUVh6T0ZuUU90WWdQX2o1cHRycGhnZzV0a2g3dHFJNVNYZTFHNTNoOV9VRFMwXzRwb3U0bGQwcEltQWNodFZMOTJYeWhQZWMyeThjUDlnY1NLZFNQVG9qZEFXOC1PRFlzeTRTcV9waExfYlZ0NV80OFRJckRMSS10VUIxSC1aNUNZTTFoblk3TDM0U2wwcW8?oc=5",
+    "outlets": 6,
+    "size": 9,
+    "what": "Congress overwhelmingly overrode President Trump's veto, officially passing the Epstein Files Transparency Act into law."
    }
   ]
  },
@@ -1227,7 +1249,7 @@
  "delta-a350-ufos-oklahoma": {
   "added": "2026-12-17T15:58:48+00:00",
   "first": "2026-12-16T17:29:03+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "http://dlvr.it/TWlx91",
   "next": "FAA report",
   "next_date": "2027-01-15",
@@ -1556,11 +1578,11 @@
   "first": "2026-12-13T10:44:38+00:00",
   "last_check": "2026-12-18T02:21:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTm1LS3NqVEVNbkQ0OHFGdndpNWZ2aDlnNWFEMXBxVE5tWGRGUWVweUFFNnEtWlBvNU1HRW1yYW1LaVloSDRrWkEzWEVqbWVxNHU1OEtlSXAweUFaSjl5V0VzXzJuZlVhcjY0TW4xZ0NxNkpwQUpxZU95MHpXbGZ1dDY1eHRvaFZsaWtvOXk3WdIBlAFBVV95cUxOR2NzaG9zc2VJSW9JVU5IZzlWMDV6TlVCTlE1TUwzNmVlSS1GdURVVW9oSjA1VDBrb0xadUhhdllhV2JmNGpLa0JEZVE0Z2g2R3NuZW5FMUFLOFQtekRyaDM5cFlWbVJ2ZWxVZTV6d3E0bF9UcFU1VFJZdjVlVEdMN0J0d195T1RJNG5yYjJUVGw1RWVt?oc=5",
-  "next": "FAA incident review",
-  "next_date": "2027-01-10",
+  "next": "FAA inspection report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "A student pilot and instructor walked away unharmed after carrying out an emergency road landing.",
-  "topic": "Emergency road landing",
+  "one_line": "A student pilot and instructor walked away safely after conducting an emergency landing on a roadway.",
+  "topic": "Student pilot emergency road landing",
   "waves": [
    {
     "at": "2026-12-14T10:58:58+00:00",
@@ -1681,6 +1703,28 @@
    }
   ]
  },
+ "florida-daycare-raccoon-attack-baby": {
+  "added": "2026-12-18T03:03:12+00:00",
+  "first": "2026-12-17T10:45:29+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDBjY2hiR3hzdDdXT3haVWhkbG9VQ1haR01ESW9pNVNMMFZjVHdWX0o5NVVIc3dRXzdzNW91ODdXMnA5c2N6NlVsbWVQaUotYzVnX1gycXBMN2h3cEp4YlpmQUlYNzQ1UDRQVGQwMUNpUkhUOGxwYldwWmxLemVhZ1B2ZGJuS3dPbGVtWmtncDhKNHdONDkzZUQ3OVlseU9nN1Jka3ZGbWZGa2xDVkt4WUhYRkxrZzZITUE?oc=5",
+  "next": "First court appearance and formal charges arraignment",
+  "next_date": "2027-01-08",
+  "niche": "ANIMALS",
+  "one_line": "Parents express heartbreak and bodycam footage reveals the arrest of a Florida daycare owner after a pet raccoon killed a baby girl.",
+  "topic": "Florida daycare pet raccoon baby attack bodycam",
+  "waves": [
+   {
+    "at": "2026-12-18T03:03:12+00:00",
+    "headline": "Bodycam video shows emotional arrest of daycare owner after raccoon attack",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbV9SZHctMG5ZbG1SMHNWaGRhNDBCbUJ5czZVdS1uU2Y5cGY0UGxHdkMwV2hvQk1RajY2NVZhaGNEajFoRU9ZWTczY0dPLWhoUVVLOU5sZVJGMThZYkwzMm82T3Ayb19CRkFRVmNMUnZaN1FtZVZOakZKamRZZ0cyYkhQSUN2d9IBiwFBVV95cUxOcFJIWDJTZFluZVBsZndQY1BKbTktcGhfUk9hQnc1WE4zN29WNVl0a2U3Y0FnWkVPRE1lOHg5N3hJem9hVG1ZZ0V5OEhvd19sMVdUcGgzbnBVQ2pHS3dwT3A0aFA5cGkyUTYtQXV5QUoyM1hJcWpZNkxrWnpfYnRfYWc0UXNXRVBZSEFJ?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "what": "Bodycam footage was released showing the emotional arrest of the Florida daycare owner after her pet raccoon fatally mauled a baby."
+   }
+  ]
+ },
  "florida-learjet-crash-final-minutes": {
   "added": "2026-12-17T22:57:09+00:00",
   "first": "2026-12-16T23:21:00+00:00",
@@ -1785,12 +1829,12 @@
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T16:29:39+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3BfNEN3UTZkM0pyMTlXbG9YS1FpTmROTXdTQ0w4MlZEbGIxQy0zUUttenJvT2Z1aDJmdTBZNF9jXzRSdzZfMmVvaktkTWhQVnFudlhJSmhsYVZpWUlrUU9tcXhIaWZhRnMzQmJDSXM4U2R2aG1GNms3dU03M2FaWC14WkdBS1BUYlMwdEFCaG80dC1CTGdxM0Z4MGh5S1VQRzRtN0pIOUJnRlFnVFdPejNEdHZnRUMzVEd1czlFVQ?oc=5",
-  "next": "legal hearing",
-  "next_date": "2026-01-10",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdENfNm5lSkxEZHRHMm9oVFpJVWw2VHFiNHZjUXFGdFFPOVhYLUxfUERyelYtNTlwZHNLZlEtTDRsbTZFeHhpQ3gzU3RSN2lJaUJCSUN0MzAzcTY3b3NubTNfWW8zSThlYUdjLV9KTTI2VXRYNXJoa1RCVXI4eTJDbXAwSlFfU1NJcWtsMnRLaTdoaWRnaXR6dmM4Ukc5NlRyX3pMTGl1bV9hQnpOTHZqLTZmRUhqWGtnekgzQXFoSVRtUQ?oc=5",
+  "next": "NTSB updates",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Legal counsel representing victims of the fatal Florida Learjet crash criticized the absence of a flight data recorder.",
-  "topic": "Florida Learjet crash recorder",
+  "one_line": "The lawyer representing the family killed in the Florida Learjet crash criticized the absence of a flight data recorder.",
+  "topic": "Florida Learjet crash flight recorder criticism",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -1863,12 +1907,12 @@
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
   "last_check": "2026-12-17T20:00:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDI2YXREdHpXOFFvLXpZMXFPVWVMNHZSencyUFdLak92OWRteHZ3eElWOUpiTERiRnJ3OEw4U01XeWxHTnRqcFJMM1NDQmpNRHlqLS1lNXlaRmhUSU9tcERrZF9vQnZBVy1JWWp3T3d5VjJocGo5a0NsODlGWHBMdW5JYUlTUjQ4bTNGU0VDRGhNQUJa0gGaAUFVX3lxTE9rNnYtU1RuUXdIRFdQQ3dtNjNYXzJVdTFQVWlSQnlyQ2Q1M3Y4T3JUeU9DZjNqcFdEUVUtYkZtbnVCekRneFFTX3loNXRIM2pTcVZmSnJNTG1GeDhEU3ZMTkxWX2lUZGEwa1ptVkp0MVBvYlAtSmlhVFpVNlBBS2pET3RqVk5YOGJaTGRsNHUtbW9JckdWamVHamc?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-12-18",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2JJajJHYTJ5Zm9uYzVRT2ZHZHdBS2pWYy1sMHFXWHZFQmtpTDQ3clQ4TVFEUmYtSW0tb1RqdVNqa29uLTRqdHRkNlEzNFBaT3RuR1BUbTVLczFKYXVwNkJVYVdHalNJVmVMUUY1clJPOHJTanJ0UzlfeWxLU1pDeVlTaUpNS3VqeGFJNThDMDE1Vkg3NlJSWlNQX0lad0REUjJnQTBDZTg?oc=5",
+  "next": "NTSB investigative update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB report reveals a Learjet plunged at more than 50,000 feet per minute before a fatal crash in Palm Beach County, Florida.",
-  "topic": "Florida Learjet crash NTSB preliminary report",
+  "one_line": "The NTSB releases its preliminary report revealing that the Learjet carrying a Southwest Florida family plummeted at over 50,000 feet per minute before breaking apart midair.",
+  "topic": "Florida Learjet crash NTSB report",
   "waves": [
    {
     "at": "2026-12-17T09:40:35+00:00",
@@ -2006,12 +2050,12 @@
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T13:52:29+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
-  "next": "NTSB weather data report release",
-  "next_date": "2027-01-16",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9Zc0lmaExTa1cwZzg5bmF4ZDM5Y3I3RnpGU3NqX0tINTg4dEtnOUxtS0VnM01qT1dtSlEwQ240c1NFbkFWZFlwbkFDYlZqTXFaVkhYLUZGS0hyZTJ4MDJiX1lXb1RMQ0I5LU1iQjJSZzJMRUdkS2JCYUQ2UkRLdWstMlY3MmlNdl9BNk8td1YweUhYa3JSa3p0UmM3cno4THR3QUZOb3VYZw?oc=5",
+  "next": "NTSB updates",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Investigators reveal that pilots were explicitly warned of hazardous weather and turbulence before the fatal Florida Learjet crash.",
-  "topic": "Pilots warned of bad weather before Florida jet crash",
+  "one_line": "A report revealed that pilots were warned about bad weather before the fatal Florida Learjet crash.",
+  "topic": "Florida Learjet crash weather warnings report",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -2891,12 +2935,12 @@
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:29:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORXZpU2xUQkIzM3N0Rm03V1U0VFhDd2xrVTFabDVsRnNObndVM0dqdndRQnhhMFF6VGJCTmVwMHZKLTU5NHdQaHU1OW1IaDd2LUdPTVltd2tsT0l5NlBJQ2l3VEZjV2JhTVh5NkdMVzFjbkpvU1VOWF8wTmxPaDVYNWtjb3hXZGlNWi1wemg5WmczeTVwc1JKenZ4SFE0c2czdU1MM1ZabURCVkc2SXdsN3N5SzBrUDN6eEJUN25obDR2VHg0VFdjTHp6bnpNWElxSzE0SmpNQzIwZHRnNTBHMXhRaWtVV1FEMzlPZG5iNVE?oc=5",
-  "next": "Historical identification and archaeological assessment of the wreck",
-  "next_date": "2027-01-20",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWx3dlpTRmw4QkVzZE53UXRya1QtRFJWQmpmZHZmaDVIUFpjNTV1Z2FzTWVlMUJyN1VtZGdfTkFjYTVmX3h6SUVFUE9aNHpGSFhhNnlLQWRIcVZtdHZpSDBBUlF2Z1psYi1JUUJKMEtUdVFqWmcwaU02Y1cyY216OTc5Q2xHZw?oc=5",
+  "next": "Archaeological survey report",
+  "next_date": "2027-01-18",
   "niche": "BOAT",
-  "one_line": "Researchers discovered a nearly 150-year-old shipwreck in remarkably intact condition in Lake Superior while searching for a missing US Air Force jet.",
-  "topic": "Lake Superior 150 year old shipwreck",
+  "one_line": "Researchers discover a nearly 150-year-old shipwreck in remarkably good condition with masts still standing in Lake Superior while searching for a missing Air Force jet.",
+  "topic": "Lake Superior intact shipwreck discovery",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -3277,6 +3321,18 @@
    }
   ]
  },
+ "learjet-weather-avoidance-turbulence-crash": {
+  "added": "2026-12-18T03:03:12+00:00",
+  "first": "2026-12-17T11:20:00+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTVWeFJuQWZhSUViaGUyZ0xUcXBLcXlHTHppbThVLXJjWWZzenlFcThhcy0tSDdxODMxRk5MdmRSd19tbjZaMGRYZnF2OHJya3V6aHVNNEEtd2RpaHVsaENXMVZaYThRS1RpLWd5TVZYU1E0Z0JFUEY2VnlwZ3pVM1lCejVscTZBNmJIWGczbHc3b2JibnBxMDJDTVNZYjhKZGl0dEUzZllYTFpXbnk4Y9IBtgFBVV95cUxQZktFSHFqT0V1VlNQdnlqeFZRUFA1c0lHT0ZXY0M4SWxDSDBrMHlfR0R1cFBJU1lZNXdFZjJobXZNaEdqQm5PendieWtIdVVISnJUbl9adzVtbmhjQVVYbFhibXJjZVZsVkdkVWdSQTF3LVlfZmdkN2lhOUJEYlNwYldMQ0NwdzdhbEdDeXdwRXktVTBhRWlhc2M5bFJGUEMwbXVDelJ6b0NEQlNsYnlUeFB3aFJNZw?oc=5",
+  "next": "NTSB preliminary findings",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "Doomed Learjet pilots were warned about severe weather moments before their fatal crash in Florida.",
+  "topic": "Learjet pilots warned of weather before crash",
+  "waves": []
+ },
  "learjet-weather-warning-ntsb-report": {
   "added": "2026-12-17T02:44:20+00:00",
   "first": "2026-12-16T21:47:14+00:00",
@@ -3475,10 +3531,10 @@
   "first": "2026-12-17T10:43:30+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
-  "next": "OSHA plant safety inspection report",
-  "next_date": "2027-02-18",
+  "next": "safety investigation",
+  "next_date": "2027-01-18",
   "niche": "ENG",
-  "one_line": "Dramatic video captured a massive chemical plant blast in Texas before emergency crews successfully extinguished the fire.",
+  "one_line": "A fire broke out at a Texas chemical plant after an explosion, prompting dramatic video footage before being extinguished.",
   "topic": "LyondellBasell chemical plant fire Texas",
   "waves": [
    {
@@ -3941,11 +3997,11 @@
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-  "next": "NTSB update",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "The NTSB reported that the pilot made no distress call during the Mississippi small plane crash that killed six family members.",
-  "topic": "Mississippi plane crash no distress call",
+  "one_line": "The NTSB reports that the pilot made no distress call during a small plane crash in Mississippi that killed six family members.",
+  "topic": "Mississippi plane crash NTSB",
   "waves": [
    {
     "at": "2026-12-18T01:23:45+00:00",
@@ -4042,6 +4098,29 @@
   "one_line": "Nigeria suffers a nationwide blackout after its national power grid collapses twice within 24 hours.",
   "topic": "Nigeria nationwide blackout grid collapse",
   "waves": []
+ },
+ "ntsb-preliminary-report-florida-learjet": {
+  "added": "2026-12-18T03:03:12+00:00",
+  "first": "2026-12-17T04:38:00+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWhsSnVzUzFPYUJ5UXZ6M1Q2WDJsNFJmb1dPaTRMQVJ5V09HcG54eGVNcV8wOGt2U0VaSS0wSGY5dHE2cFljMXBkeXJyS09IMS1TN2tvSGRpYXJKZ3l4b2tmZkxJWW1RVjgxX3Uzd3YwS1Q3YVNOMzltcnFyZmpRaUtVYzJBaG11Z1prcEhGUVY1WVhXb3FYWW53NkJlR1FZaXM1VjZpTnJ3azRBellxSXVSZ3pTUQ?oc=5",
+  "next": "NTSB investigative update or public docket release",
+  "next_date": "2027-02-15",
+  "niche": "FLIGHT",
+  "one_line": "The NTSB releases its preliminary report detailing the fatal crash of Learjet 60 N722BD in Florida.",
+  "topic": "NTSB preliminary report Florida Learjet crash",
+  "waves": [
+   {
+    "at": "2026-12-18T03:03:12+00:00",
+    "headline": "Learjet plummeted at 50,000 feet per minute before Florida crash, NTSB says",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaE1KSmtsTnlacjZZS2dNQ1ZNd2ZfeXBXenFDNnhueDd3ZGI3R1JjblkyYW94M1gxT1BGaHdPUktUbFNSVmk5RXdLVmZseWV2WVpuX0dZRUQ3SEQwa2ZHQ01KX3laMDZvS2hkT2FpY3ZPYThYQXRqRC01WmhSZ2FoU08wRnduWUpSLTFIQ1NNQ1FYcXdfN2tka2xXZWJqN0RfbV9WQ0o3cTkyVDZSUmJTbzJITjczclF2akpuMQ?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "tg": "2026-12-18T03:03:12+00:00",
+    "what": "The NTSB released its preliminary report revealing the Florida Learjet was in a 50,000 feet-per-minute nosedive before crashing."
+   }
+  ]
  },
  "nvidia-ceo-jensen-huang": {
   "added": "2026-12-16T08:57:31+00:00",
@@ -4520,7 +4599,7 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZGNSUmhxM0JPOW14cFlwMmZKTEFKV0NSZGJEVGpHZmF2WWlDSHBWeWJmT0VTcVYzXzQ4UEE3M284ejNualBGTVFsMXBWb19zb19zeFhRMjRxbTZKd0g5NF9lc2VtWDhKMGZDcjJDNEVyQ2ExUk9WVGJkN3JXUQ?oc=5",
   "next": "Further declassified archive releases",
   "next_date": "2027-01-15",
@@ -5285,11 +5364,11 @@
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:15:00+00:00",
   "last_check": "2026-12-18T01:23:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
-  "next": "investigative findings",
-  "next_date": "2027-01-08",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5",
+  "next": "NHTSA safety inquiry update",
+  "next_date": "2027-01-18",
   "niche": "TECH",
-  "one_line": "A Tesla Cybercab crashed into a guardrail in Round Rock, Texas, resulting in zero reported injuries but leading to a temporary pause in robotaxi operations in the area.",
+  "one_line": "A Tesla Cybercab crashed into a guardrail in Round Rock, Texas, prompting temporary service restrictions on roads over 45 mph.",
   "topic": "Tesla Cybercab crash Round Rock Texas",
   "waves": [
    {
@@ -5477,10 +5556,10 @@
  "virginia-i64-afton-mountain-rockslide": {
   "added": "2026-12-17T15:27:09+00:00",
   "first": "2026-12-16T15:03:09+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://youtu.be/XETNFiSc680",
-  "next": "highway reopening update",
-  "next_date": "2026-12-19",
+  "next": "Full reopening of westbound lanes",
+  "next_date": "2027-01-05",
   "niche": "ENG",
   "one_line": "A massive rockslide on Afton Mountain in Virginia sent giant boulders crashing onto I-64, injuring two people and closing the interstate indefinitely.",
   "topic": "Virginia I-64 Afton Mountain rockslide",
@@ -5494,6 +5573,16 @@
     "size": 7,
     "tg": "2026-12-17T15:27:09+00:00",
     "what": "Virginia Governor Spanberger declared a state of emergency and VDOT announced extended closures after a massive rockslide on Afton Mountain injured five people."
+   },
+   {
+    "at": "2026-12-18T03:03:12+00:00",
+    "headline": "Eastbound I-64 on Afton Mountain expected to reopen before Monday rush hour after massive rockslide",
+    "kind": "reopening",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbjBwdnY3Vm0wT3N2TnJnR0RYOG8zcGk2ck9oMEFtYjVfVVV5YU5jcG4yd3BxSGRPRHFrejZEa1B1ajBEWlJ5anBkVHdVbVNKOFBMZTd1SnZpakg1Y0RRc0R4b1VDWmVqTzFXSl9DVmx4WUMxVkZJUGszNEd0WUVTaGN2RHRfWG1DQ2FNVUI5Mm1Zdzg4Y2Fqb1d2VFdleW9xTWhjTjNhS0U2VVRpblJSblUybElydDdGX1J6cmFHMWVkVEViU1Z1dkRWVFhTTWxfOWVPTlM0WUtrRzc2NlIwNi0zeU9JaWJSaEVyLWNHN20yWm5kYWRwSzdKeEJaLWZSRHNJRWs2WllPMklJRWh1U3JKdnUyZV9IRno0QU9EUQ?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "tg": "2026-12-18T03:03:12+00:00",
+    "what": "VDOT announced that eastbound I-64 on Afton Mountain is expected to reopen before Monday rush hour following the massive rockslide."
    }
   ]
  },
@@ -5680,7 +5769,7 @@
  "weasel-chases-man-michigan": {
   "added": "2026-12-17T15:27:09+00:00",
   "first": "2026-12-16T23:45:09+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://youtu.be/XFTIbA4QtaI",
   "niche": "ANIMALS",
   "one_line": "A home security camera captured a fearless little weasel chasing a man and chickens outside a Michigan home.",
@@ -5690,7 +5779,7 @@
  "yavapai-county-semi-crash-caught-on-camera": {
   "added": "2026-12-17T06:07:47+00:00",
   "first": "2026-12-17T00:11:00+00:00",
-  "last_check": "2026-12-18T02:51:04+00:00",
+  "last_check": "2026-12-18T03:03:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5",
   "niche": "ROAD",
   "one_line": "Dramatic dashcam footage captured a semi-truck crash in Yavapai County.",

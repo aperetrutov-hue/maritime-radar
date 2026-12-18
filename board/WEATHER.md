@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 04:51 Vilnius
+# News board — Fri 18 Dec 05:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -35,4 +35,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348)
 - **41** 📹 **Cyclone Arnab damage assessment Odisha** — OSDMA began conducting post-disaster damage assessments in Ganjam and Gajapati following Cyclone Arnab.
   - Angle: OSDMA Begins Damage Assessment in Odisha Following Cyclone Arnab · Show: storm damage aerial footage · Next: Damage assessment report
-  - 10 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUlkcV9TeG1rVGNfVHNjdnB5SGlmekhyeVhHX09ZSG16NFdUU2p3NHkySUhRLUw2WFdJbk5JSUlUNHZnbGtza09Yenc0VUVOUEhzal9UdzFjSkQ1VWw0QUpWV3lNaTV5Wk1McGtaMWphWHoyRXZfbHRDM3hwLTZUM25rRF8zYlBzN0FVaXVCalQ0czZxOW9wSXZwWHp5NmdLSGdTcl9vVS1wS2Z0Znp1ZmVUektlc3hGTmRva0tKUFhBVmlFRUt6cUR0cHdqU1nSAdwBQVVfeXFMTW1zZm1naEJobmtNUGw4MzFjUVk0V0hfRjRNYzJOcUNPV3JudkpOM2FIQ0hfVWVibTJEQVdCbkdzaTRQWGJTR1ptME9KZ3NBbTJVNUFuZE1uVUJfa1lMRE1laWdpaUhzZ3ZnVmQ2LTJPaEhSYWRvMWwtcFNubEFOR3FHWTItTm9TZ2s4X21Xb1gzUnZSYzVhZzZxaDBXcHVsY3BVVjFtV3d4Q3puWVMtQ3MwWTM4VEt5eFA1MUZOQzVyY0xWdC1QUndhTURaN3JwX2tfcmxWWlpjVUlNSg?oc=5)
+  - 10 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUlkcV9TeG1rVGNfVHNjdnB5SGlmekhyeVhHX09ZSG16NFdUU2p3NHkySUhRLUw2WFdJbk5JSUlUNHZnbGtza09Yenc0VUVOUEhzal9UdzFjSkQ1VWw0QUpWV3lNaTV5Wk1McGtaMWphWHoyRXZfbHRDM3hwLTZUM25rRF8zYlBzN0FVaXVCalQ0czZxOW9wSXZwWHp5NmdLSGdTcl9vVS1wS2Z0Znp1ZmVUektlc3hGTmRva0tKUFhBVmlFRUt6cUR0cHdqU1nSAdwBQVVfeXFMTW1zZm1naEJobmtNUGw4MzFjUVk0V0hfRjRNYzJOcUNPV3JudkpOM2FIQ0hfVWVibTJEQVdCbkdzaTRQWGJTR1ptME9KZ3NBbTJVNUFuZE1uVUJfa1lMRE1laWdpaUhzZ3ZnVmQ2LTJPaEhSYWRvMWwtcFNubEFOR3FHWTItTm9TZ2s4X21Xb1gzUnZSYzVhZzZxaDBXcHVsY3BVVjFtV3d4Q3puWVMtQ3MwWTM4VEt5eFA1MUZOQzVyY0xWdC1QUndhTURaN3JwX2tfcmxWWlpjVUlNSg?oc=5)

@@ -1,14 +1,14 @@
-# News board — Fri 18 Dec 04:51 Vilnius
+# News board — Fri 18 Dec 05:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **94** 🇺🇸 🎥 📨 sent **Virginia I-64 rockslide and road closure** — A massive rockslide on Virginia's Afton Mountain slammed into vehicles, injured two people, and shut down part of Interstate 64.
   - Angle: Rockslide Slams Vehicles and Shuts Down Interstate 64 in Virginia · Show: rockslide boulders on highway · Next: Highway reopening assessment
-  - 83 outlets · first report 42 h ago · YT best: Global Storm Desk 195K in 21.3h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5)
+  - 83 outlets · first report 43 h ago · YT best: Global Storm Desk 195K in 21.3h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbU5JX3FmU3psb0lQc1F4anc4V2JOczR6TVVIOXBzZF9hbEY3eTBUX0ktbUxEVTE0Y1FLaXIyek41OW5MWWpBYnhRbk1mVFFxb2FqczA1WnFOeHdjUlZlS3FaNUMtRFZGbEQtZEFSNDhpZzFyMDItTVdCTzRQRm5WRmFoMjh3NHhURW5rTGd2RzZNN2hZNVQ5c0QxN0R0czdVT1kyYUEtV0JzRjRJQV9QejVqcVh4WEFGT2xSZDRzM19iTkE?oc=5)
 - **88** 🇺🇸 🎥 **Virginia mountain collapses I-64** — A massive rockslide sent boulders and debris crashing onto I-64 in Virginia, smashing vehicles and closing the interstate indefinitely.
   - Angle: MASSIVE ROCKSLIDE SMASHES CARS — Virginia Mountain Collapses Onto I-64 · Show: dashcam rockslide · Next: Highway reopening update
-  - 5 outlets · first report 35 h ago · YT best: Global Storm Desk 166K in 11h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
+  - 5 outlets · first report 36 h ago · YT best: Global Storm Desk 166K in 11h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
 - **88** 🇺🇸 🎥 🟢 open field 📨 sent **Virginia mountain collapses onto I-64** — A massive rockslide sent huge boulders crashing across I-64 in Virginia, overturning vehicles and shutting down traffic in both directions.
   - Angle: Virginia Mountain Collapses Onto I-64, Closing Interstate Both Ways Indefinitely · Show: boulders blocking highway · Next: debris clearance update
   - 2 outlets · first report 35 h ago · YT best: Global Storm Desk 143K in 8.4h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5)
@@ -23,7 +23,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 19 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcE9GWnlXM1dhQ05hTTdfY2FKcFVROC1IbGRGUjhHb0VSek41a0Y2dUNZLWQzX3JxbGVKWi1kSkJlcDNzeU9pTkdXVTY2RUZtbWxLQVVKM2J5S0w1OXhEMnd6M3hiNk84Y01Nd0VrbWotVFYwN1BETmNkSjRqOUdFdVpoRVJVTWdJR3VlTllpRmVHUmo3QV9IamtHMjFGOEhsNkpuStIBqgFBVV95cUxQa2lwcFNqMTk3b3ZETUFnMXZWeDVxRWFQdTRURUJWSFhUYkhJM1NFTmd2SmtWY1RjSXo5N1ljendWU3VfWWs5VEFabVhzY3J4Y0pYMDFkS3VoeFliWllUa29GZFZQeEF2WTBHNkdRdVhGLTY4YnNQMzhCTkxQT0sxcWNLSU1sNjRIbEJVUHFIdEk4cEtjbUpWMDhDSHFTaGNkMHRiaTdsQzJXUQ?oc=5)
 - **66** 🇺🇸 🎥 **Police escort commuters from burning tunnel** — Police bodycam footage shows officers escorting commuters out of a smoke-filled tunnel before a fire engulfs vehicles.
   - Angle: Watch: Police escort commuters out of tunnel before fire engulfs vehicles · Show: police bodycam tunnel evacuation
-  - 5 outlets · first report 27 h ago · [news](https://bit.ly/3WstBsd)
+  - 5 outlets · first report 28 h ago · [news](https://bit.ly/3WstBsd)
+- **66** 🇺🇸 📹 **Virginia state of emergency I64 rockslide Afton Mountain** — Virginia Governor Spanberger declared a state of emergency following an Afton Mountain rockslide that damaged I-64.
+  - Angle: Gov. Spanberger declares state of emergency to support I-64 rockslide recovery on Afton Mountain · Show: aerial highway rockslide video · Next: Highway reopening update
+  - 3 outlets · first report 12 h ago · YT best: WSET ABC 13 14K in 13.8h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWpxaF9Va01iTE45dkZKVmZrQW0zeGhwQ3NRTWdGRDNzYnZDWlVoMkdLeldwOU04VXRhTlEwMmlWUGhyRUlUZnd2YlBTaVluVUpHRWNWazBRS1k2SEFaX2F3aThPOU9fRUVsbWtxWFk3WXVJQjdOUUxJZ0t4Wmd1MUxZbGlYTEY5ZU5vbTNIaWFMT0NRNFlpcFRrWFUtWDdtUHdlMEZvc096TzhrcEYwOXRqRU53TmlvWnJITkhB?oc=5)
 - **60** 🇺🇸 📹 **I-95 Cranston overpass strike** — I-95 south in Cranston, Rhode Island, is scheduled for an overnight closure to remove a bridge beam struck by a truck.
   - Angle: I-95 South in Cranston to Close Overnight After Truck Strikes Overpass · Show: highway closure aerials · Next: highway reopening
   - 5 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxPeDNZdk42Nk9CUHdHRFowQjBJc0RsNklzVFFtV1UzYXA2THNOSXFPUlpRR1FxTXkxNkNhSVNSX28wS3Jkelg2NU9VNUpLTEk2cFd3c0hCTFlsR0FqUTI0Q0x1Nl9SRWk0TXNTUDhoc1FtQjVLc0kzZDJnRUM1T2tfY1pOLXJBTHhjRGc1Z1JrOVF4WkZKb2NmcVJfMzhoMGFUVFdFaF9tbGpUUUFrOEt4ejZBbGhDdGc?oc=5)
@@ -44,7 +47,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 18 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWcxNnoyU3RONWpTWDdKY2N3V1h5Sjd5b1MyUzZQa2xscFpZSVJoYk1ETHFLMWowb3FSdmpaZ2dtOWFGMm43MHRpMU9tcnhnS1RTZ0d3R3lJWnFpcm5rVHoxekxjaG1rQlhLSC16NFR4SXpZNHhGYVFfd1ZWQkpCVHV1RFljRG5vcnlxb2NRU0hNZXJHbGozV1B0a0swckF4bkNoM3N0TlJoWVl1S1dmemhrUElMekJvQUJKRTQwbTdUUUlGbWl2cmp0NA?oc=5)
 - **49** 🇺🇸 **Beaufort multi-vehicle crash** — Authorities identified the Beaufort man killed in a severe multi-vehicle crash in South Carolina.
   - Angle: Beaufort Man Killed in Multi-Vehicle South Carolina Crash Identified · Show: crash scene photos · Next: Investigation findings
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzY0MjFRTTdKREhIcjJxamExaHFwaXJNZF9FOXVCTWF5SFJnQ3VBOGpwdFA2aURRT1JOMzZDdmhtaFhQMGcxb253YkxacGhwTzdxejl0SEJRb2hYNWZjclZKRno2UDllYllMY1RZU3JIYUc2b0JQbjcwNUsxUXlEcnB6QXVidkduRVdCZA?oc=5)
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzY0MjFRTTdKREhIcjJxamExaHFwaXJNZF9FOXVCTWF5SFJnQ3VBOGpwdFA2aURRT1JOMzZDdmhtaFhQMGcxb253YkxacGhwTzdxejl0SEJRb2hYNWZjclZKRno2UDllYllMY1RZU3JIYUc2b0JQbjcwNUsxUXlEcnB6QXVidkduRVdCZA?oc=5)
 - **47** 🇺🇸 **Mazda Takata airbag recall** — Mazda is recalling 142,000 U.S. vehicles over dangerous Takata passenger airbag risks.
   - Angle: Mazda Recalls Over 142,000 U.S. Vehicles Over Takata Airbag Risk · Show: recalled vehicle photos · Next: NHTSA recall campaign notice
   - 20 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTFBBS0Zna0tnUVlDUDhOdU1hZldlVk4wcUdNblNmRjhqMDIxVnZ5c3pNS3A1UzMwbGJ1NUdmQmhSOElFTzdvV3FJeHE5bmZzYU1PNVFJTVJ3RzlPNVVOQzZoZEZncktFckI0NWVr?oc=5)
