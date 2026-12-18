@@ -1,5 +1,5 @@
 {
- "ai_calls": 403,
+ "ai_calls": 404,
  "alerts": [],
  "blocked": [
   {
@@ -2033,6 +2033,27 @@
    "story": "cruise-deals-expert-picks",
    "title": "I’m a cruise expert and these are the best deals available now",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "windstar-tahiti-2029-cruise",
+   "title": "Which Windstar Ship Should You Book for Tahiti in 2029?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "supreme-court-motor-vehicles-act-compensation",
+   "title": "Supreme Court Upholds Claim for Compensation Under Motor Vehicles Act — Explosion Linked to Earlier Collision.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "udta-teer-netflix-release",
+   "title": "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix",
+   "us": false
   }
  ],
  "morning_sent": true,
