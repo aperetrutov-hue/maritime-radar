@@ -1,14 +1,14 @@
-# News board — Fri 18 Dec 21:03 Vilnius
+# News board — Fri 18 Dec 21:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **88** 🇺🇸 🎥 **Baby daycare death and pet raccoon safety** — Following a tragic daycare death incident involving a child found in an HVAC system, questions are raised about keeping pet raccoons.
   - Angle: Baby Daycare Death Raises Questions Over Pet Raccoon Safety · Show: Daycare building photos · Next: Investigation report release
-  - 0 outlets · first report 44 h ago · YT best: KCTV5 27K in 35.1h · [news](https://youtu.be/iDpnv8JRy4E)
+  - 0 outlets · first report 45 h ago · YT best: KCTV5 27K in 35.1h · [news](https://youtu.be/iDpnv8JRy4E)
 - **88** 🇺🇸 🎥 **Daycare raccoon attack and pet safety** — A tragic daycare incident involving a pet raccoon attacking a baby sparks national debate on exotic pets and childcare safety.
   - Angle: Baby's Daycare Death Raises Question: Is It Safe To Keep A Raccoon As A Pet? · Show: Daycare building exterior · Next: Daycare investigation report
-  - 3 outlets · first report 44 h ago · YT best: Inside Edition 219K in 34.9h · [news](https://youtu.be/iDpnv8JRy4E)
+  - 3 outlets · first report 45 h ago · YT best: Inside Edition 219K in 34.9h · [news](https://youtu.be/iDpnv8JRy4E)
 - **64** 🎥 **Fitzroy Island crocodile attack snorhkeller** — A 23-year-old snorkeller was hospitalized after a rare juvenile crocodile attack off Fitzroy Island in Queensland.
   - Angle: Snorkeller Mauled by Crocodile in Rare Attack at Fitzroy Island · Show: attack aftermath video · Next: Wildlife department cull decision
   - 15 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGNKWEFPZ3gtYWI1Q1g5WFVrV0FMazRwWEx2aXJhLVQzck8yT3NrM2M0eHl0NEx5dHROOVFlNVU2WkItQ1FuOVM5eWwwUk9XN3ZpX1cwMmVxRVp1aFpjMExHOWtyZHhpdDhkVTZwRk1xT0VlN0EwMWpmZ0tnWmJEdEZFT2s4cHkxazRPcDVCMVJwa2c2T1lMeEtCRWVoZHJ0ZENhZE1aTFl6aHVLZ1gwY1dLa0VZaVlZd0hNVzhxaVEtR0s4Rlc1UDJnNjFtdnVWZkktaFJfclFvT0FUdGUtN1QwQ3d5dw?oc=5)
@@ -33,9 +33,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 📹 **Four killed in wild elephant attack Kodagu** — Four workers are killed in a wild elephant attack in Kodagu, sparking village tension.
   - Angle: Four Killed In Wild Elephant Attack In Karnataka Kodagu Village · Show: village rescue scene
   - 17 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
-- **57** 🎥 **Vandalur Zoo tiger escape and recapture** — An escaped tiger from Vandalur Zoo was recaptured after an eight-day search near Chennai utilizing kumki elephants and tranquilizer darts.
-  - Angle: Escaped tiger recaptured after multi-day search near Chennai zoo · Show: tiger capture footage
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5DQTdQbThReTFEYnRVWlRnWmVRYUlMNkM2dnVyR2Z2RXZCblowbWRLdTZKUS1tUEh1UUFYcmVmVTFLa3pwQ2FmdDNmWHYzbU9OdGZYc3YzNEQyR1YwM2lQOFpTMXc0ZGcxX3dHdGNnNnZYdw?oc=5)
 - **51** 📹 **Kodagu wild elephant attack** — Four people, including two women, were killed in a wild elephant attack at a coffee estate in Karnataka's Kodagu district, triggering angry protests.
   - Angle: Wild Elephant Attack Kills 4 on Karnataka Coffee Estate, Sparking Outrage · Show: protest aftermath photos · Next: Compensation announcement
   - 33 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
@@ -44,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 20 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
 - **45** 📹 **Wycombe Wanderers football fan tiger attack tribute** — Wycombe Wanderers football club planned an emotional tribute for a 24-year-old supporter who was killed by a tiger at a Yorkshire wildlife park.
   - Angle: Wycombe Wanderers to Hold Emotional Tribute for Fan Killed by Tiger at Wildlife Park · Show: football stadium tribute · Next: Matchday tribute
-  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnowcXdJVEJJYlR5SGJucEtWcmFHYlhJZ2FPcGFSa3l3TDAtaHQxQm1lczBwV05Ta0c5SWgwMVVWSDlyUU1IQ2VkVTBmYzZkXy03UGtpRXpMZmVXUnNnSHRSS3BxbDFSeUhqekJpczh2Rm9rNDQ3a21KSjJOUlJ0bC0tamlVLWNjVXJXakNzeGh2LVVnRWRPVUVn?oc=5)
+  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnowcXdJVEJJYlR5SGJucEtWcmFHYlhJZ2FPcGFSa3l3TDAtaHQxQm1lczBwV05Ta0c5SWgwMVVWSDlyUU1IQ2VkVTBmYzZkXy03UGtpRXpMZmVXUnNnSHRSS3BxbDFSeUhqekJpczh2Rm9rNDQ3a21KSjJOUlJ0bC0tamlVLWNjVXJXakNzeGh2LVVnRWRPVUVn?oc=5)
 - **40** **Tiger attack victim body controversy** — The family of a fatal tiger attack victim expressed outrage after learning medics viewed his body without permission following the tragedy.
   - Angle: Tiger Attack Victim's Family Slam 'Unauthorised Viewing' of His Body · Show: inquest photos · Next: Inquest findings
   - 10 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEFvVFNMRzVSTURFS0h1ZDVkVkVHNl8zS1dqb0hueVNPVmFJMEU5anNwUHIyM05FWUMtVHdZUUpNejJSRUxnZkp2NkM4TEVLSk1pRmFzbHZGVmFnd2pmSDQ5SWNhWjBKNVEtcUZpYTdLZTZFQ0JpZ0hOU0t3cUZPM1poNA?oc=5)

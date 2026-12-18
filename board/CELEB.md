@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 21:03 Vilnius
+# News board — Fri 18 Dec 21:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 5 h ago · [news](https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html)
 - **65** 🇺🇸 **Joy Behar leaves The View** — Joy Behar revealed plans to step down from her full-time role on 'The View' following a serious injury.
   - Angle: Joy Behar Reveals Plan to Step Down From The View · Show: photos
-  - 3 outlets · first report 2 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
+  - 3 outlets · first report 3 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
 - **61** 🇺🇸 **Michael Durrell death at 87** — Michael Durrell, known for his roles in 'Beverly Hills, 90210' and 'Sister Act', has died at 87 from pneumonia.
   - Angle: ‘Beverly Hills, 90210’ star Michael Durrell dead at 87 · Show: archive photos
   - 113 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUxhaHhzQzdmSmRjOXpFaGthaERvRXVOUjFLZTlFUExTQ2xnN3RUN0ZxOGN3MDZGQzczbHBxTjlaSUswUGtXNlN2Y2NUUUZXdHpiM2liQmpRbHdBbHJoV2c0SlFRc1NnSENOYmNmRnBjMFp5NFdobTFRY2pZOXFPVWlkZ3FFa2NncVk4akY1cw?oc=5)
@@ -32,10 +32,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXBwMlFtZXB2RmtLaTAzZWdjbG5jUEhIU2xNdnRoVFdTTW9feFlweUw5elBmVk9kX2IxVG01bGpUTGJCQVQ1bXJaTnhkeWtaWUo2blZ1THkyTkZ4ZW1zN3QxcjhhUzJRaDE2R3lldmN0ak9xM2ZIakxEaFNUaWh3c1g3ODlsT25mbHhGMUtNeE1oZUlFSjZCT2dCaWI2OG8?oc=5)
 - **52** 🇺🇸 📹 **Robert Downey Jr Indio appearance** — Robert Downey Jr. appears publicly with his 33-year-old son Indio at a Hollywood Walk of Fame celebration event.
   - Angle: Robert Downey Jr. makes rare public appearance with son Indio · Show: red carpet photos
-  - 3 outlets · first report 45 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
+  - 3 outlets · first report 46 h ago · [news](https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/)
 - **47** 📹 **Home and Away actor Dan Ewing charged with rape** — Former Home and Away star Dan Ewing appeared in court charged with 27 offences including rape and torture.
   - Angle: Former Home and Away Star Dan Ewing Charged With 27 Rape and Torture Offences · Show: court appearance · Next: Court hearing
   - 11 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2tDYXZmN1NjRG5YUTNTZlBhczZYb3FsUkp3UEMyS0NuN3Q5YW9RNEZBU0ptU01mSDdkcnI4ZVVRY19FRW5yOHlyX1pVblRaeVBZRmNEbmZwME53dWdFSXg2ZmRoaHFtVGh0NWFTTWFqZnhkRlB4dHJ2QXgwdHJtYjdUdUgwSmI1UFpHV0I1Uk9ibktxVldlRFJYQVJmOS0xc0I1RlBzajNJdFRXTzh3Y3VZRWprWjFnQVFuRXZHcFdFTjdfaU5uLXJRVTEzQXowNUdQa0Q4NnNDd2t3U2VRRlBJM0ZvMGM1YjdtN3FaQkxpc0h3a1R4eHluZXNJNVJnNHdwaVVB0gGLAkFVX3lxTE9sVTdxZHFzV0gzczVTRXVic04xam9Ick9BeFpMWDQ5enRFY3JIZWhqUUp1OU04cmpaZnFpT3lIek00LUpJMnVRNlZEZ0JkSXZySzVMZjJ5ajNUc0FyaDdua292TkVIc0prQzZUWFRNSkYyV3BjTkF4aHlPUnZPTEtxY1d6VEtLQnZQMW5KM0ZadlVIQU5mSWVWcGNvTUxuYWZDUHVrRE9FTE53U1JpSUhzNmlmQmFoSWZmQ0JXa2J0d3BNZ2pGRTZYTUY2eXhwbUxsclhjRVJzNmtHUHU3T0VHWFFEZ1VBWWQyYVZYZl9TSjUwdU1YZlVYc3k0cjRnX3o5SDR0a2dwcExfQQ?oc=5)
 - **40** **Actor Amaljith railway death** — Actor and influencer Amaljith was found dead on railway tracks at the age of 32, triggering a police investigation.
   - Angle: Actor and influencer Amaljith found dead on railway tracks at 32 · Show: actor portraits · Next: Police investigation findings
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVI5Sms2bVVQc2hJOUFBSG5tNmZVNzlhdl9QTWZkVGlMZlNVSTR5b1BhSGpWbnFKSWZPY0lrcU1yakdQT3pPRzlSSUFURkcwaGViQjR3VnlaOFIzZURSamRYV2hIMjVmaEllS0VtQXVVTlZybmJ4c0dsZmt4VVNfbzBKTXQ4cnh2VmhQbGQwMDQzV0NLY3hFSA?oc=5)

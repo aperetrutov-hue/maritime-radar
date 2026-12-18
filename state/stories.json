@@ -2488,6 +2488,48 @@
   "topic": "Cruise passenger overboard New Zealand",
   "us": true
  },
+ "azamara-quest-refurbishment": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T19:20:24+00:00",
+  "headlines": [
+   "Azamara Quest Set To Debut New Penthouse Deck And 12 Suites",
+   "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:20:24+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/quest-sports-fresh-look-as-first-ship-to-get-azamara-forward-treatment/",
+   "published": "2026-12-18T19:20:24+00:00",
+   "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/quest-sports-fresh-look-as-first-ship-to-get-azamara-forward-treatment/",
+  "names": [
+   "Azamara Quest"
+  ],
+  "one_line": "Azamara Cruises introduced the transformed Azamara Quest in Miami following extensive refits in Greece.",
+  "recent": [
+   {
+    "published": "2026-12-18T14:34:05+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T19:20:24+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Addicts",
+   "Cruise Industry News"
+  ],
+  "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
+  "topic": "Azamara Quest suite expansion",
+  "us": true
+ },
  "aztec-road-train-vehicle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11963,6 +12005,39 @@
   "topic": "Drunk driver fatal wreck",
   "us": true
  },
+ "duluth-christmas-travel-safety": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T19:20:24+00:00",
+  "headlines": [
+   "Our View: The best Christmas gift is getting there safely"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnVNZG1iLXdURm5Pa20zZWw5cGFiOE1aVUVqNE1xS1dWMmVlQzZoejRNWGlJa1c0YlZhemF4WGFHQ1BkQVF0aW5WdUtheGRsNkhVX1VXNnk0OHRuX2d3YVk1OVlHaWU0OU1DOUgzTUJKTmhyelhsLXZkVEkxWnYyUmtxWEJIRVBFWGczYTVreTdUaXdPSndGbU5RUzFiU1VNTmZKc3NpUEtTOHkyM1E?oc=5",
+   "published": "2026-12-18T15:26:14+00:00",
+   "title": "Our View: The best Christmas gift is getting there safely"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnVNZG1iLXdURm5Pa20zZWw5cGFiOE1aVUVqNE1xS1dWMmVlQzZoejRNWGlJa1c0YlZhemF4WGFHQ1BkQVF0aW5WdUtheGRsNkhVX1VXNnk0OHRuX2d3YVk1OVlHaWU0OU1DOUgzTUJKTmhyelhsLXZkVEkxWnYyUmtxWEJIRVBFWGczYTVreTdUaXdPSndGbU5RUzFiU1VNTmZKc3NpUEtTOHkyM1E?oc=5",
+  "names": [],
+  "one_line": "Duluth News Tribune published an editorial on safe holiday driving.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:26:14+00:00",
+    "source": "Duluth News Tribune",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Duluth News Tribune"
+  ],
+  "title": "Our View: The best Christmas gift is getting there safely",
+  "topic": "Holiday driving safety editorial",
+  "us": true
+ },
  "durban-families-recount-injuries": {
   "alerted": null,
   "big_sent": false,
@@ -21326,20 +21401,20 @@
   "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T13:35:33+00:00",
+  "brk_at": "2026-12-18T19:20:24+00:00",
   "brk_score": 75,
   "eff": 69,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "BNR Burgas reports on water monitoring near the tanker Kyros",
    "No air pollution in Sozopol from the damaged tanker Kairos",
    "Oman says oil spill from stranded tanker has affected some beaches",
    "Provincial governor: \"Kairos\" will be towed away from Sozopol by spring",
    "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed",
-   "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun"
+   "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun",
+   "Tanker Kairos to be pulled off rocks near Sozopol"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-18T13:35:33+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFFkNjJPWWR4RkVlLXJMRzdPOHk0Q1lPb1pzNHk3d0h0LWVDOWY4Z09iTFFQdXBEMFYwRkhjNnMxaS1zLXpycW81dm51QkxSVkFHdllsWUhtOVUwaWV2MF9hT0J4TTd6blJvT1Nhd3BSR0JtYzdhVmRYaE04cVJkbV9MU0UwdUpLYXM1b2Y4Z18zWXJnRjg5QktGQmk2LTBHRW55TDhxdGh5eWlxVVptVVpJRF9OTmYxOWtmM2NTNWlHdzVDT3hr?oc=5",
    "published": "2026-12-18T12:30:37+00:00",
@@ -21359,6 +21434,11 @@
    {
     "published": "2026-12-18T12:30:37+00:00",
     "source": "The Sofia Globe",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T12:16:55+00:00",
+    "source": "BurgasMedia",
     "trade": false
    }
   ],
@@ -22594,14 +22674,15 @@
   "breaking": false,
   "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
-   "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash"
+   "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash",
+   "Controllers Suspended, Not Fired, Following Fatal LaGuardia Collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T11:38:59+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM0pFRnRVbThIWXMycTdLTms1eXBnZDVMdjNJWkw2NUR4YjdUTUVTVlAzNElLTFdVZVRHcERKampQbW40WnFSZUFUYnRfZTMxMEh4bjhJdjRiQnltVFQ5SG5qUnV1V0FjQ2ZtcWZ2UU15RU5VeHgweFFBeE81WnlnZUJLNnVBMGRTckVCSE14bFF4Zml5MktiTnptZVJzTU02NEJ2czlITWRTZFNOaFMxcUNaYklEd2pGUHVpQUxFZ1Fjam1pX29GdlFDNC1KWnpjQThYRWhn?oc=5",
-   "published": "2026-12-18T11:21:20+00:00",
-   "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczNVMmtOWUNvc1c0cGhQZ01RZVpqa25TYWZlSzk3bHV0bE1MaFhhNjZKLXFSVFQybU1YcE5TWGo4UVg0NWRqcG1wZkhaM1hxaDR0RnFGMVgteGNhb3IwNFdZOUpBdlFaWGVGLXNWVEZYUlZGZVJYTlZHQU9Sb0JsTGlUN29IM0ktX2NkemUybzNPem9DZjg0Y3FR?oc=5",
+   "published": "2026-12-18T19:01:40+00:00",
+   "title": "Controllers Suspended, Not Fired, Following Fatal LaGuardia Collision"
   },
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM0pFRnRVbThIWXMycTdLTms1eXBnZDVMdjNJWkw2NUR4YjdUTUVTVlAzNElLTFdVZVRHcERKampQbW40WnFSZUFUYnRfZTMxMEh4bjhJdjRiQnltVFQ5SG5qUnV1V0FjQ2ZtcWZ2UU15RU5VeHgweFFBeE81WnlnZUJLNnVBMGRTckVCSE14bFF4Zml5MktiTnptZVJzTU02NEJ2czlITWRTZFNOaFMxcUNaYklEd2pGUHVpQUxFZ1Fjam1pX29GdlFDNC1KWnpjQThYRWhn?oc=5",
   "names": [],
@@ -22611,11 +22692,17 @@
     "published": "2026-12-18T11:21:20+00:00",
     "source": "ABC11 News",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T19:01:40+00:00",
+    "source": "FLYING Magazine",
+    "trade": false
    }
   ],
   "score": 15,
   "sources": [
-   "ABC11 News"
+   "ABC11 News",
+   "FLYING Magazine"
   ],
   "title": "2 air traffic controllers at New York’s LaGuardia Airport were suspended, not fired, for leaving early before crash",
   "topic": "LaGuardia air traffic controllers suspended",
@@ -22795,19 +22882,19 @@
   "eff": 65,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Lake team find intact 1880 gunpowder wreck",
    "Researchers Identify 1880 Schooner on Lake Superior",
    "150-year-old intact shipwreck discovered in the depths of Lake Superior",
    "‘Toy Boy’ Found After Sinking 145 Years Ago Near Marquette",
    "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
-   "Researchers Identify 1880 Schooner Wreck in Lake Superior"
+   "Researchers Identify 1880 Schooner Wreck in Lake Superior",
+   "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T17:50:43+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHd2Zk5jVDhlaGpXYm9Lb3lJZUg3dkcweEJlVVlQbXRyRnlUa3J4M01Ba1ZBOEJIMnI0SUU4U1FXQlBHMnkzWUtJM3RSTTlhVW1JNEE1dlFZSmE1TEMybzFEMTZJTDNFZVJXdi1WajB0Wm5vQjVHNlotRXlHbEZFNElLbnI3Vy1YYjdnbm1oWXVPYS1rRWRMSA?oc=5",
-   "published": "2026-12-18T16:49:00+00:00",
-   "title": "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWtzODhfaVlyQ1Yyb3JUTmh1QVdkcDUxTVdBU1hieUdPSklPX3VjdXZybkZRZU1sRXhiMGNIZktQWlJJbENDVGZRMnNabHBhYnZVY2pvZThkX2llLW9CeUczaXl4NHdJaW5QSzNSREJMUUlQU2NHTzBxd0xGVjc5X3JZdlBDaGo5NmtZ?oc=5",
+   "published": "2026-12-18T19:16:55+00:00",
+   "title": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHd2Zk5jVDhlaGpXYm9Lb3lJZUg3dkcweEJlVVlQbXRyRnlUa3J4M01Ba1ZBOEJIMnI0SUU4U1FXQlBHMnkzWUtJM3RSTTlhVW1JNEE1dlFZSmE1TEMybzFEMTZJTDNFZVJXdi1WajB0Wm5vQjVHNlotRXlHbEZFNElLbnI3Vy1YYjdnbm1oWXVPYS1rRWRMSA?oc=5",
   "names": [],
@@ -22816,6 +22903,11 @@
    {
     "published": "2026-12-18T16:49:00+00:00",
     "source": "Geo News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T19:16:55+00:00",
+    "source": "Huron Daily Tribune",
     "trade": false
    }
   ],
@@ -22828,7 +22920,8 @@
    "Global News",
    "Radioresultsnetwork.com",
    "Geo News",
-   "cwibc.co.id"
+   "cwibc.co.id",
+   "Huron Daily Tribune"
   ],
   "title": "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
   "topic": "Lake Superior historic schooner found",
@@ -25801,14 +25894,15 @@
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
    "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea",
-   "4 Pakistanis aboard ship seized by Mauritius, Indian Navy in Rs 540 crore drug haul"
+   "4 Pakistanis aboard ship seized by Mauritius, Indian Navy in Rs 540 crore drug haul",
+   "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T16:07:37+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRDNpZ0ZJRThSSEo1TExKTTNMSjd2SUxTa24yMURQQTRwRFhtN2FaRTA3aDRFSVpKSGNENE1FOTVKa0dkVk02YjZ0SFpZYTBOdkJkMXl0bUo5bTlRbmd0bmtNYjRQTTdjMWdLd0ozcHYwcHFtWHJIYVdWWFUtNERSMHZ1alliOHcxQ2I3dHVIekl3RkxQYk5BQ0ZUT3phdE9ZMmJVcTJXYW80S05XN3dnc2VoWm1tb2JiZ1lrc2VFc19JY0s1ZmRHQ0ZZNEg5VC1OM3dvR0NtVFRoX1pjQ3R5ZUF3bDVpYnpUT3FGa9IB8gFBVV95cUxORzhHcGpfU2hpZzJJZ0RvVGJzRE1ONVRWcmMyRUNmcU5Ia0JLNUdNN00tSGY2T2tRUk9RSzl5U3lZUGVuODY4NWQ2T2FUREpCcElPNU9ybTltZlhIX2NOVGxDUTBrbDl1bDhCOFpiX2RQSFhYZy1tbHZuMTNzeGlVUHlobHZIMFlGTTlSWlNGaFd0YW4zZEJYVEktV3FWcFdJbzJFNEM1WW5HQzhueElaTUh0MEpCUEJUTWFxa2RxN3hEU0hDVC1YUUphODh2a2lYd3VTSUJvNXZkdEJ5Z2hoSmlfYTAwRndEeEpKNWVOYW9idw?oc=5",
-   "published": "2026-12-18T15:45:38+00:00",
-   "title": "4 Pakistanis aboard ship seized by Mauritius, Indian Navy in Rs 540 crore drug haul"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTFiUktBT2dTd01mN3puTExsby0weENONUtDU1R3Z0wxOG8xY28yemJCNEVjSzVfaGtKa3hkdjc2cDZfUE5MS2JkZW8ycmN4TE51NU1mS0liNmZNMWxINnZ4YzZGQU9UN0FHQnNfcm1fTnQ4RmJvRjA4THhyaWVRek5IdEJRcHFWcjZUTDdlQzRBOUNYSFBHRlJXWDR6LWl6NFFZWl8yYWtoS0ZBYmotWjAwY0ctLTJnazY4VE1Eel9nM05ieF9kQUF2MHkwZ0Jwb1h1WDVNc3drVTAyTlHSAeMBQVVfeXFMT2tGbkZhdWQxV1FVVzhCNExyNHlCVEZnSkpBcFN1b2lubWdLdEV0allDck9hNUxlYW5tMDhXOHRDWEtUYURjLXhqUS01ZkQ0Vkt3UlhzUjd4aVJqZzNMZXp3RU1nUXRlclJkVkszLVVqNFlfLUZXRHB6UFZ6N2RMSTYtU0dlQ2xaeXJXMmdmSkdvTTF5UnQ1UUN6QVhGZFgyZDFPVEVxUGlMcl9Uc3FxWDloOE1pa2NKTTVNQ3R3LWZ4OXg3ZC0xRnMwVVd3bVZMMHhZeXEwREFDREY5b291T0Z5WjQ?oc=5",
+   "published": "2026-12-18T18:23:47+00:00",
+   "title": "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation"
   },
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlRvRkdaeG1rdWlVSFJTWTE5c3FpdGJTU3pQd2RuZ21uSXg5V2l4X3RUZmpmUDBLRnZacXBxVUM3czIzSThiUC1KQm1CazM0OElncW9hSmlyMjlwLU5lWVNvNUM5aVdBeHI0Sk1pTF9BYUFuZ2hyLTlNTERacVZjMnVDcFN4R042NXdRV1M2Sms5R1FkNHQtTWRlMEVuSGthU0k2UzVWX3hyOTdNSjd4bjZIYS1NeENLUllhM0l6SlZVdzBCVHNNYm9MMFJ4SFBEYnfSAdcBQVVfeXFMTzFhV0VjOWNqdUpoSDVwZkl6Y3J5alZ5UjB2VFY1QWw3OWtQbmpva01pQmxRcHVVbW13QmJXYnp5VVc5eGxINF9sM1VrQ1ZKdEpmaHBJTmFtblA1dUkxc3huVXNCeEhiUnVQYXU2eEtOTndCWUpBZXBUUG5MS1dJUGhaOGZxMjJhb1c5ZzF2UHZZLUFLRnd3d2pCQWhlc2RvbE9BQXJNWUc4Tlo0azZaekxIN3ZzSlhCU2tMMHZ1M1RiaURpUmFpaHRpNm5NR3I3S3NfWHh0d3c?oc=5",
   "names": [],
@@ -25823,12 +25917,18 @@
     "published": "2026-12-18T15:45:38+00:00",
     "source": "India Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T18:23:47+00:00",
+    "source": "Vartha Bharati",
+    "trade": false
    }
   ],
   "score": 52,
   "sources": [
    "News18",
-   "India Today"
+   "India Today",
+   "Vartha Bharati"
   ],
   "title": "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea",
   "topic": "Indian Navy crystal meth seizure",
@@ -27581,14 +27681,15 @@
   "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
    "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries",
-   "WATCH: Chaos as MSC cruise passengers stranded on Portuguese Island after rough seas halt transfers"
+   "WATCH: Chaos as MSC cruise passengers stranded on Portuguese Island after rough seas halt transfers",
+   "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders"
   ],
   "hot": "msc-armonia-passengers-stranded",
-  "last_seen": "2026-12-18T13:35:33+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFVsSDJjUHhmaEM0ZlRpeC1WWEJxSEptMXdjZjdTdXFhYThoVGwyaXhERjlXWmNEVTcwSW5vbVRtTG4wejNzRVhjRVVNV1JDUkVKamJIMEk3SXZsSDhSckZiMEtBeXZGOU43RkZLam5uaFhBcHdBOVdJVzUyTXFOSkgxVFRUcGZfakhlMU91SjA4Y2YwN190YkhpbmoyTFdydzFpaHFpZw?oc=5",
-   "published": "2026-12-18T11:09:00+00:00",
-   "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSV29lN1NiN2tkR2hrd1VKMWhFZVNmSHJUcXA4eG5RQl85VFh3V3hwejVkSVpXc1JORGltczdPeEhabDJIZEJkazdFbmNWS3ZBaFFXRjZDUXdQMUsxeFZzbVZhbTdDRGxWcnBWRWltYXdsUQ?oc=5",
+   "published": "2026-12-18T14:34:48+00:00",
+   "title": "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFVsSDJjUHhmaEM0ZlRpeC1WWEJxSEptMXdjZjdTdXFhYThoVGwyaXhERjlXWmNEVTcwSW5vbVRtTG4wejNzRVhjRVVNV1JDUkVKamJIMEk3SXZsSDhSckZiMEtBeXZGOU43RkZLam5uaFhBcHdBOVdJVzUyTXFOSkgxVFRUcGZfakhlMU91SjA4Y2YwN190YkhpbmoyTFdydzFpaHFpZw?oc=5",
   "names": [
@@ -27602,15 +27703,16 @@
     "trade": false
    },
    {
-    "published": "2026-12-18T05:09:26+00:00",
-    "source": "IOL",
+    "published": "2026-12-18T14:34:48+00:00",
+    "source": "Cruise Addicts",
     "trade": false
    }
   ],
   "score": 80,
   "sources": [
    "JournalArta",
-   "IOL"
+   "IOL",
+   "Cruise Addicts"
   ],
   "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries",
   "topic": "MSC Armonia passengers stranded",
@@ -27921,6 +28023,41 @@
   "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
   "topic": "MSC World Asia passenger medevac death",
   "us": false
+ },
+ "msc-world-asia-ship-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T19:20:24+00:00",
+  "headlines": [
+   "New ship review: MSC Cruises’ MSC World Asia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bFNkUXVJa21lUDBrQmUxbFhRaFhycWs2bm9fOE5kdmJ4UUpZYjhFekE0TFJjWVVqc1lzZjA4V2tLS2xSd054Q0ZOZFZ4QUJiQXVqc1kzMlc2UFFHVThDWWtCWXU2clNGNk84VGM1dzVyalFiNDdaelNlNUJqc2s?oc=5",
+   "published": "2026-12-18T15:24:05+00:00",
+   "title": "New ship review: MSC Cruises’ MSC World Asia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bFNkUXVJa21lUDBrQmUxbFhRaFhycWs2bm9fOE5kdmJ4UUpZYjhFekE0TFJjWVVqc1lzZjA4V2tLS2xSd054Q0ZOZFZ4QUJiQXVqc1kzMlc2UFFHVThDWWtCWXU2clNGNk84VGM1dzVyalFiNDdaelNlNUJqc2s?oc=5",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "Travel Weekly reviewed the amenities and layout of MSC Cruises' new ship MSC World Asia.",
+  "recent": [
+   {
+    "published": "2026-12-18T15:24:05+00:00",
+    "source": "Travel Weekly - Home",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Travel Weekly - Home"
+  ],
+  "title": "New ship review: MSC Cruises’ MSC World Asia",
+  "topic": "MSC World Asia review",
+  "us": true
  },
  "msc-world-europa-saint-lucia": {
   "alerted": null,
@@ -33743,30 +33880,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T12:46:52+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-18T19:20:24+00:00",
+  "brk_score": 88,
   "eff": 75,
   "first_seen": "2026-12-16T22:03:12+00:00",
   "headlines": [
-   "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
    "Ponza: Hydrofoil Hits Rocks Off the Harbor",
    "Multiple injuries reported after hydrofoil ferry strikes rock off Ponza, Italy",
    "Ponza, hydrofoil sinks after collision: “The challenge now is to recover the wreck”",
    "Italian Hydrofoil Rigel Grounding Leaves At Least 4 Crew Injured Near Ponza Port",
-   "The hydrofoil that sank after the collision off Ponza. “The challenge now is to recover the wreck”"
+   "The hydrofoil that sank after the collision off Ponza. “The challenge now is to recover the wreck”",
+   "Aponte-managed fast ferry sinks after hitting rocks in Italy"
   ],
   "hot": "ponza-hydrofoil-crashes-into-rocks",
-  "last_seen": "2026-12-18T14:04:38+00:00",
+  "last_seen": "2026-12-18T19:20:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JcG9heUJjSVhPUzBwaVdZcE1UTGZaRHhEbkt1RUlpRnpJRG5LUG44bEZlU3E4QlV1M0hWLS1BQ0dtY0pFVnotc2Y2bHVESlQ1Q21IY0dLdlgtWGUtTEJqMDgwNTFVTWlRcVVGUw?oc=5",
-   "published": "2026-12-18T11:45:44+00:00",
-   "title": "Italian Hydrofoil Rigel Grounding Leaves At Least 4 Crew Injured Near Ponza Port"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVJWVp4QmNPazYwQUlWTE9ZVm1LZ1h2VVNady16UVdIaldIeEN4a2YwWXZLdzFsYmNNWmtkVk1HUXBOX2FQZkdpMzhqcEQ5ZDVlQzQydnFkTFlldnpjanE0dXNxZzNZdHY0bTJZRFI2VnhCamhPMWVvdzhFbV9hNGM3YmNoN3lqTElKekxSaDZFa3dyRW5tNnVrbVFZWG5MaVpqQVg1dXZZRGZlejRBQVB5RU8?oc=5",
+   "published": "2026-12-18T15:25:44+00:00",
+   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy"
   },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFRkNWpFcWQzZ0ZZZFB4UmdwaVJxSHRkVnJaMGVxOTRQV25tenZNa3praGF1MzhGaE5aM2ZiUXdQLUFoRm1IVk5Kd1U5OFk5N2oxYk9RYll2R09LY3k3dlo4QnYxSVZ5ejR4Y2dQYkU1WkcxUWNJM3lHMzN0TkkzMw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVJWVp4QmNPazYwQUlWTE9ZVm1LZ1h2VVNady16UVdIaldIeEN4a2YwWXZLdzFsYmNNWmtkVk1HUXBOX2FQZkdpMzhqcEQ5ZDVlQzQydnFkTFlldnpjanE0dXNxZzNZdHY0bTJZRFI2VnhCamhPMWVvdzhFbV9hNGM3YmNoN3lqTElKekxSaDZFa3dyRW5tNnVrbVFZWG5MaVpqQVg1dXZZRGZlejRBQVB5RU8?oc=5",
   "names": [
    "Rigel"
   ],
-  "one_line": "A passenger hydrofoil smashed into rocks, leaving the captain fighting for life as the crew was rescued.",
+  "one_line": "A fast passenger ferry managed by an Aponte entity sank off Ponza after crashing into rocks.",
   "recent": [
    {
     "published": "2026-12-18T11:45:44+00:00",
@@ -33777,18 +33914,24 @@
     "published": "2026-12-18T07:23:59+00:00",
     "source": "la Repubblica",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T15:25:44+00:00",
+    "source": "TradeWinds News",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 88,
   "sources": [
    "L'Unione Sarda",
    "needtoknow.co.uk",
    "italien.news",
    "Baird Maritime",
    "la Repubblica",
-   "Marine Insight"
+   "Marine Insight",
+   "TradeWinds News"
   ],
-  "title": "Passenger hydrofoil smashes into rocks leaving captain fighting for life as crew rescued",
+  "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
   "topic": "Hydrofoil crashes into rocks",
   "us": false
  },
@@ -38542,6 +38685,41 @@
   "topic": "Somali pirate attacks high",
   "us": false
  },
+ "somaliland-coast-guard-pirate-arrests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T19:20:24+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-18T19:20:24+00:00",
+  "headlines": [
+   "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVhtM3lxRnZybkhaMVdnVk5EckFObzRtTUVEclUwN3E2dk5HNGFoc3RicnZhQlM2dVg0OUpmMFo5VFlVTXozV2FMRmMwVEhYRjBkdm1OdGdfUWdDRGVkZDBoTzJCMXJBMnh2b09kUlZSbm5adzRTQ291OTZjcHF5RkZoQlI0MkcwLWtIcVVRU0JSb2NrVHc3ZGVtSmt0TE9BaS1EZ1FKd3NMMW95R2JINXdPVUdJNTlFSUpNU0MwbkhqUQ?oc=5",
+   "published": "2026-12-18T17:41:36+00:00",
+   "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVhtM3lxRnZybkhaMVdnVk5EckFObzRtTUVEclUwN3E2dk5HNGFoc3RicnZhQlM2dVg0OUpmMFo5VFlVTXozV2FMRmMwVEhYRjBkdm1OdGdfUWdDRGVkZDBoTzJCMXJBMnh2b09kUlZSbm5adzRTQ291OTZjcHF5RkZoQlI0MkcwLWtIcVVRU0JSb2NrVHc3ZGVtSmt0TE9BaS1EZ1FKd3NMMW95R2JINXdPVUdJNTlFSUpNU0MwbkhqUQ?oc=5",
+  "names": [],
+  "one_line": "The Somaliland Coast Guard intercepted and arrested six suspected pirates operating off the Sanaag coast.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:41:36+00:00",
+    "source": "Hiiraan Online",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Hiiraan Online"
+  ],
+  "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast",
+  "topic": "Somaliland pirate arrests",
+  "us": false
+ },
  "south-africa-rugby-world-cup": {
   "alerted": null,
   "big_sent": false,
@@ -41063,6 +41241,39 @@
   "title": "Search Continues for Missing Terre Haute 17-Year-Old",
   "topic": "Missing Terre Haute teenager",
   "us": true
+ },
+ "the-deep-vocal-post": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T19:20:24+00:00",
+  "headlines": [
+   "The Deep"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T19:20:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRHItMFBSUkhfWDZkTzdxbnMwSl9mZV9XYXdraC1uOWJxVU0zNWxPUU9OTnUwNTVYcE9fODN4cDdnbW9kcWNZY2lnbUlvM2pYLUUtUFRLYW96Vmpj?oc=5",
+   "published": "2026-12-18T17:59:13+00:00",
+   "title": "The Deep"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRHItMFBSUkhfWDZkTzdxbnMwSl9mZV9XYXdraC1uOWJxVU0zNWxPUU9OTnUwNTVYcE9fODN4cDdnbW9kcWNZY2lnbUlvM2pYLUUtUFRLYW96Vmpj?oc=5",
+  "names": [],
+  "one_line": "A blog post titled 'The Deep' was published on Vocal.",
+  "recent": [
+   {
+    "published": "2026-12-18T17:59:13+00:00",
+    "source": "Vocal",
+    "trade": false
+   }
+  ],
+  "score": 2,
+  "sources": [
+   "Vocal"
+  ],
+  "title": "The Deep",
+  "topic": "Vocal post The Deep",
+  "us": false
  },
  "thiruvallam-backwater-tourism-accident": {
   "alerted": null,

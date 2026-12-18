@@ -1,5 +1,5 @@
 {
- "ai_calls": 607,
+ "ai_calls": 581,
  "alerts": [],
  "blocked": [
   {
@@ -488,9 +488,64 @@
    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?"
   },
   {
+   "conf": 95,
+   "reason": "Diplomatic talks regarding ongoing Red Sea and maritime armed attacks",
+   "title": "Eight nations urge end to ship attacks, Iran criticises talks"
+  },
+  {
+   "conf": 98,
+   "reason": "Drone strike on tanker in Black Sea conflict zone",
+   "title": "Tanker Anchored Off Romania is Struck by Drone"
+  },
+  {
+   "conf": 98,
+   "reason": "Drone attack on merchant vessel in Black Sea conflict zone",
+   "title": "Tanker struck by drone near Romania, captain missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says it downed US drone near Strait of Hormuz"
+  },
+  {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "Iranian military strikes hitting oil tankers in the Gulf amid conflict",
+   "title": "Iran hits at least 8 oil tankers in 24 hours across Gulf, highest daily toll of war"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial tankers linked to ongoing Middle East conflict",
+   "title": "Eight tankers hit across the Gulf in record single-day attacks"
+  },
+  {
+   "conf": 95,
+   "reason": "Missile attack on commercial vessel linked to regional armed conflict",
+   "title": "Saudi-linked oil tanker catches fire in Gulf of Aden, 2 Indians feared missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial tanker struck by military projectile off Djibouti",
+   "title": "Tanker hit by unidentified projectile off Djibouti — 7 missing as ship remains on fire"
+  },
+  {
+   "conf": 100,
+   "reason": "Wartime Iranian strikes targeting commercial shipping across the Gulf",
+   "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Iran attacks most tankers in single day since start of war"
+  },
+  {
+   "conf": 95,
+   "reason": "Commercial Greek tanker struck by projectile in Black Sea conflict zone",
+   "title": "Greek tanker on fire with master missing after being hit by projectile in Black Sea"
+  },
+  {
+   "conf": 85,
+   "reason": "EU naval boarding of sanctions-linked shadow fleet tanker operating without nationality",
+   "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden"
   }
  ],
  "items": [
@@ -2732,6 +2787,90 @@
    "score": 65,
    "story": "florida-mom-missing-before-cruise",
    "title": "Devastated daughter reveals mom Nancy Keck was prepping for cruise just hours before vanishing: ‘Complete mystery’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "duluth-christmas-travel-safety",
+   "title": "Our View: The best Christmas gift is getting there safely",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 88,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "laguardia-air-traffic-controllers-suspended",
+   "title": "Controllers Suspended, Not Fired, Following Fatal LaGuardia Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 2,
+   "story": "the-deep-vocal-post",
+   "title": "The Deep",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "azamara-quest-refurbishment",
+   "title": "Azamara Quest Set To Debut New Penthouse Deck And 12 Suites",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "somaliland-coast-guard-pirate-arrests",
+   "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Nearly 360 kg of drugs seized by Indian Navy, Mauritius Coast Guard; Rajnath praises joint operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 58,
+   "story": "msc-armonia-passengers-stranded",
+   "title": "MSC Armonia Passengers Wait Hours Ashore As Rough Seas Halt Tenders",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 74,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Tanker Kairos to be pulled off rocks near Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-world-asia-ship-review",
+   "title": "New ship review: MSC Cruises’ MSC World Asia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "azamara-quest-refurbishment",
+   "title": "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
    "us": true
   }
  ],
