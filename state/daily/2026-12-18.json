@@ -1,5 +1,5 @@
 {
- "ai_calls": 559,
+ "ai_calls": 607,
  "alerts": [],
  "blocked": [
   {
@@ -483,24 +483,14 @@
    "title": "Master missing from burning Greek tanker that was hit by projectile in Black Sea"
   },
   {
-   "conf": 90,
-   "reason": "Sanctions targeting Russian shadow fleet and war financing",
-   "title": "EU adds 74 vessels to Russia sanctions list and bars services to Russian-insured tankers"
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?"
   },
   {
-   "conf": 95,
-   "reason": "Diplomatic talks regarding ongoing Red Sea and maritime armed attacks",
-   "title": "Eight nations urge end to ship attacks, Iran criticises talks"
-  },
-  {
-   "conf": 98,
-   "reason": "Drone strike on tanker in Black Sea conflict zone",
-   "title": "Tanker Anchored Off Romania is Struck by Drone"
-  },
-  {
-   "conf": 98,
-   "reason": "Drone attack on merchant vessel in Black Sea conflict zone",
-   "title": "Tanker struck by drone near Romania, captain missing"
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks"
   }
  ],
  "items": [
