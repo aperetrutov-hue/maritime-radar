@@ -857,6 +857,33 @@
   "topic": "Teen rescued from overturned boat",
   "us": true
  },
+ "alassio-yacht-fire-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "20-Metre Yacht Catches Fire and Sinks off Alassio: Three People on Board Rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzQzY1JUdWhnWjF3NnFiZi10SDUxYlgtd1dOMElwbjFRZzRBNENSSlFYdXI3czhlMFNvUWU0eE1WeGx0VWhKYzI5eW81a0NhS0tsWHdadi1MVkYyT0Q1TnpLUEVZQ1czWVJEMndxOWFfSHpVZHhlY3NxZ0pacmxMc2NOTGxvRmpobWlFTzhkWGRoQmU3?oc=5",
+   "published": "2026-12-17T20:44:03+00:00",
+   "title": "20-Metre Yacht Catches Fire and Sinks off Alassio: Three People on Board Rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzQzY1JUdWhnWjF3NnFiZi10SDUxYlgtd1dOMElwbjFRZzRBNENSSlFYdXI3czhlMFNvUWU0eE1WeGx0VWhKYzI5eW81a0NhS0tsWHdadi1MVkYyT0Q1TnpLUEVZQ1czWVJEMndxOWFfSHpVZHhlY3NxZ0pacmxMc2NOTGxvRmpobWlFTzhkWGRoQmU3?oc=5",
+  "names": [],
+  "one_line": "A 20-meter yacht caught fire and sank off Alassio, Italy, with all three people on board rescued safely.",
+  "recent": [],
+  "score": 62,
+  "sources": [
+   "Daily Nautica"
+  ],
+  "title": "20-Metre Yacht Catches Fire and Sinks off Alassio: Three People on Board Rescued",
+  "topic": "Yacht catches fire and sinks Alassio",
+  "us": false
+ },
  "alexandria-electric-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -2897,47 +2924,6 @@
   "topic": "Tourists rescued by ferry",
   "us": false
  },
- "bayesian-superyacht": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 18,
-  "first_seen": "2026-12-03T10:37:47+00:00",
-  "headlines": [
-   "Panama Canal sets 49-foot Neopanamax draft after driest November",
-   "How air pockets may offer a fighting chance to those on board sunken Bayesian yacht",
-   "Counterpoint: Prosecutor in Bayesian Case Seeks To Scapegoat Captain and Crew"
-  ],
-  "hot": "bayesian-superyacht",
-  "last_seen": "2026-12-11T14:40:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHQ3NVc4RWlGMDNMa1htVzBpSm5yV0dKb2JKMkdDbjVMT1ZWNWliWlhRMHNjc1ZqMnU5RmpzSFlFVUlsY2JMM2Fpb2o3MFZIWWhRV0lERmF1V2JmcjdFVV9TZG0ydHBocmJ0Rk9IVlBZcGdSNTRjYU9OU3EtMDVvbXA1OFIyU1FLbDVsMk9rOWtBRzYyR19RMkhkQzJ2VUhLYnppS094b1g0cHdzWlVHUk1BeDNFeGMxYVE5dS0telk3a0NsWmhiMnZlSUQ4ZTJzOElWRA?oc=5",
-   "published": "2026-12-11T13:54:42+00:00",
-   "title": "Counterpoint: Prosecutor in Bayesian Case Seeks To Scapegoat Captain and Crew"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TMXRiNHZvcmQySWFpRkRwdTlWamstX2tkOEZnWVBId0tWZkdYWWloSGNGMVZabEROY21NQ3dzTHYwallhWEhWSTJUcUNvcV9TV1Jr?oc=5",
-  "names": [
-   "Bayesian",
-   "Mike Lynch"
-  ],
-  "one_line": "An analysis examines how air pockets may have offered a chance of survival on the sunken Bayesian yacht.",
-  "recent": [
-   {
-    "published": "2026-12-11T13:54:42+00:00",
-    "source": "LOOSE CANNON | Peter Swanson",
-    "trade": false
-   }
-  ],
-  "score": 80,
-  "sources": [
-   "Port Technology",
-   "شبكة تواصل الإخبارية",
-   "LOOSE CANNON | Peter Swanson"
-  ],
-  "title": "How air pockets may offer a fighting chance to those on board sunken Bayesian yacht",
-  "topic": "Panama Canal Neopanamax draft",
-  "us": true
- },
  "beached-vessel-officers-suspended": {
   "alerted": null,
   "big_sent": false,
@@ -4474,42 +4460,6 @@
   ],
   "title": "Brooke Shields’ Husband Chris Henchy Charged With DWI After Hamptons Collision",
   "topic": "Brooke Shields husband DWI collision",
-  "us": true
- },
- "brooklyn-fire-trucks-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T15:00:00+00:00",
-  "brk_score": 15,
-  "eff": -47,
-  "first_seen": "2026-12-11T15:00:00+00:00",
-  "headlines": [
-   "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:00:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QdWxXbmV0UWQ3d2o2U3FtWndYUFlwZDBaanhQZ25MSUwxV1pEY05Zc2Q4SHBTOXRjY1B1dHlqUWhHaXgyUENhY29CdXZFWkdGLWZQc0kyN1A4OFY5ZEdhbXBxUVNmZnhERHhHSGpkMy1KbzhSSE00Q3ZQZw?oc=5",
-   "published": "2026-12-11T14:50:44+00:00",
-   "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QdWxXbmV0UWQ3d2o2U3FtWndYUFlwZDBaanhQZ25MSUwxV1pEY05Zc2Q4SHBTOXRjY1B1dHlqUWhHaXgyUENhY29CdXZFWkdGLWZQc0kyN1A4OFY5ZEdhbXBxUVNmZnhERHhHSGpkMy1KbzhSSE00Q3ZQZw?oc=5",
-  "names": [],
-  "one_line": "Eleven firefighters were injured after two FDNY fire trucks collided in Brooklyn.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:50:44+00:00",
-    "source": "Wide Open Country",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Wide Open Country"
-  ],
-  "title": "11 Firefighters Injured After Two FDNY Fire Trucks Collide in Brooklyn",
-  "topic": "FDNY fire trucks collide in Brooklyn",
   "us": true
  },
  "brunswick-county-ocean-highway-crash": {
@@ -14964,40 +14914,6 @@
   "topic": "Gaming news update",
   "us": false
  },
- "gando-shoal-wreck-dive": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-11T14:50:19+00:00",
-  "headlines": [
-   "Golden wreck-dive on Gando Shoal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T14:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUVkMWVoVUtFYkZNZ3Z4aXB2Nk13Q01tSEI2WVg4dVhFdjdUNXhJNUl1SHJrVVNBTVhYeFh0X191NW1zcjM1ajBYak1qRWNvTVNLc0ZVNEFFR0xYeG5MemNUUXNRXzdSYjN3NEVGOUZkUXZnWjdaMTdUcUpkbkVfYUFMX1dyazZRVFE?oc=5",
-   "published": "2026-12-11T08:40:55+00:00",
-   "title": "Golden wreck-dive on Gando Shoal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUVkMWVoVUtFYkZNZ3Z4aXB2Nk13Q01tSEI2WVg4dVhFdjdUNXhJNUl1SHJrVVNBTVhYeFh0X191NW1zcjM1ajBYak1qRWNvTVNLc0ZVNEFFR0xYeG5MemNUUXNRXzdSYjN3NEVGOUZkUXZnWjdaMTdUcUpkbkVfYUFMX1dyazZRVFE?oc=5",
-  "names": [],
-  "one_line": "Divers explored a historic shipwreck on Gando Shoal.",
-  "recent": [
-   {
-    "published": "2026-12-11T08:40:55+00:00",
-    "source": "Divernet",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Divernet"
-  ],
-  "title": "Golden wreck-dive on Gando Shoal",
-  "topic": "Shipwreck dive on Gando Shoal",
-  "us": false
- },
  "gangda-29-lng-roro-maiden-voyage": {
   "alerted": null,
   "big_sent": false,
@@ -17451,6 +17367,41 @@
   "title": "Man arrested after fleeing scene of collision that killed woman and injured juvenile",
   "topic": "Fatal hit-and-run collision arrest",
   "us": true
+ },
+ "hokkaido-earthquake-7-2": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtMnF4OFM2WDRScmFHQkVlTkNDeEpLbVNuT2JUM051WXpIdDdQMHpCTzV2Vk1FWThlbm9fVTNMT1QyUWs0V3hsTDFUN3I5REktM0JvdUU0ZVlnZDRXTDRtdmJRcE4xX0lzZExudHhyU0Q2OG9ycWZCYmtxQQ?oc=5",
+   "published": "2026-12-18T14:23:37+00:00",
+   "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtMnF4OFM2WDRScmFHQkVlTkNDeEpLbVNuT2JUM051WXpIdDdQMHpCTzV2Vk1FWThlbm9fVTNMT1QyUWs0V3hsTDFUN3I5REktM0JvdUU0ZVlnZDRXTDRtdmJRcE4xX0lzZExudHhyU0Q2OG9ycWZCYmtxQQ?oc=5",
+  "names": [],
+  "one_line": "An earthquake measuring magnitude 7.2 struck eastern Hokkaido, Japan.",
+  "recent": [
+   {
+    "published": "2026-12-18T14:23:37+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+  "topic": "Hokkaido magnitude 7.2 earthquake",
+  "us": false
  },
  "hokkaido-tour-boat-video": {
   "alerted": null,
@@ -20023,40 +19974,6 @@
   "topic": "Island Evolution naming ceremony",
   "us": false
  },
- "istanbul-shore-mucilage-phenomenon": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-11T14:50:19+00:00",
-  "headlines": [
-   "It covered the shore in Istanbul, extending for exactly 2 kilometers."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T14:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW1yY0NnNk5kRjRCdGgxV0dOLTdVNl9oWEpialBUaWxyWllTSGtId1pRa1JYVTlvbmRoZmxDN2U2STRycTNnd29Dbzk5RlZPMGNkejZQLUt1QnlVY2xEaDFfWjhQQm5IU19KaEo0T1YwdkQyRlZqYlplX3FwZkpndmtSQy1ybmll?oc=5",
-   "published": "2026-12-11T14:20:09+00:00",
-   "title": "It covered the shore in Istanbul, extending for exactly 2 kilometers."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW1yY0NnNk5kRjRCdGgxV0dOLTdVNl9oWEpialBUaWxyWllTSGtId1pRa1JYVTlvbmRoZmxDN2U2STRycTNnd29Dbzk5RlZPMGNkejZQLUt1QnlVY2xEaDFfWjhQQm5IU19KaEo0T1YwdkQyRlZqYlplX3FwZkpndmtSQy1ybmll?oc=5",
-  "names": [],
-  "one_line": "An unusual substance covered two kilometers of the shore in Istanbul.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:20:09+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Haberler.com"
-  ],
-  "title": "It covered the shore in Istanbul, extending for exactly 2 kilometers.",
-  "topic": "Istanbul shore pollution phenomenon",
-  "us": false
- },
  "italian-mafia-costa-rica-cocaine": {
   "alerted": null,
   "big_sent": false,
@@ -20128,27 +20045,27 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T14:33:50+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_score": 58,
   "first_seen": "2026-12-18T11:38:59+00:00",
   "headlines": [
-   "At least 14 dead, including 6 children, in migrant-boat wreck off Lampedusa",
    "At least 14 migrants, including 6 children, die in shipwreck off Italian island of Lampedusa",
    "14 migrants drown in Lampedusa shipwreck, 32 survivors",
    "At least 15 migrants, including 7 children, die in shipwreck off Italian island of Lampedusa",
    "Shipwreck off Lampedusa. Children are among the victims",
-   "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa"
+   "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa",
+   "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T14:33:50+00:00",
+  "last_seen": "2026-12-18T15:03:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd1VITE1iMzVnTTFaWGNuNjU4RVNOakR3ZFVCUU4yNkVWbTRhVnNxWFVSSVlMcjcyV0U5dkgxalRRX1pkYTA5Vk4wYVNaV1hFMmhmaTlZeVN3RC1yRXF6alAtTGdITm9GZDl2X2hkOEJ6XzhCU1poQi1hMWpRbW9sYkdCdU16QTNXR1pVWDFhR1dYcFhCVDVuSnBTOXhwOERRaU9VdU9Xa2ZFS21QNk1ONXNNTG1nT0dyV0g4SFJtS3Z1bFhPb0RYTmVtVEE1N25NclZrWjR0YW5XRmZhekVhWGdqUW9STDhwMmdtUHlZVUQwQUVzanpOWWsyMzh0TkhtTVFaczVmUdIBhwJBVV95cUxQd1VITE1iMzVnTTFaWGNuNjU4RVNOakR3ZFVCUU4yNkVWbTRhVnNxWFVSSVlMcjcyV0U5dkgxalRRX1pkYTA5Vk4wYVNaV1hFMmhmaTlZeVN3RC1yRXF6alAtTGdITm9GZDl2X2hkOEJ6XzhCU1poQi1hMWpRbW9sYkdCdU16QTNXR1pVWDFhR1dYcFhCVDVuSnBTOXhwOERRaU9VdU9Xa2ZFS21QNk1ONXNNTG1nT0dyV0g4SFJtS3Z1bFhPb0RYTmVtVEE1N25NclZrWjR0YW5XRmZhekVhWGdqUW9STDhwMmdtUHlZVUQwQUVzanpOWWsyMzh0TkhtTVFaczVmUQ?oc=5",
-   "published": "2026-12-18T13:37:01+00:00",
-   "title": "At least 15 dead, including 7 children, in migrant-boat wreck off Lampedusa"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGFta0hMSW5YS0pXdnhEY0pBdS16Y21Nb2M4UThuZ3VuMjNncGxxak40VkdzVTdyV1NBcC00dDA0a1MyanFtY0pDamY1VFJkOFVhaTJLYURZV1EyeVlIaWdlWGxFd1ZUUFVRbnNBZGg0U0dGZjVSbnBkMU9IS011d9IBlAFBVV95cUxNU1RtZzFiSXRNZmlMWndLNkJjV01VN1R3QVM4RlV1cFktdnNmaTJ1QzlCeElTZ1lmQkc1ZjREMEROLVlLMDdpdlpuWko0Z0tmYll6eDM0T3ZfNVhLYzE2QzJZdzZidHJ4bFhTaWE3UXhyTzBiYmJYVDR0MTREd2wxcDYxb0thOUxYU2o5WFVQeDM0b3Zq?oc=5",
+   "published": "2026-12-18T14:34:34+00:00",
+   "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children"
   },
-  "link": "https://www.bairdmaritime.com/security/incidents/piracy/rubber-dinghy-hits-rocks-off-italy-killing-10-illegal-migrants",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGFta0hMSW5YS0pXdnhEY0pBdS16Y21Nb2M4UThuZ3VuMjNncGxxak40VkdzVTdyV1NBcC00dDA0a1MyanFtY0pDamY1VFJkOFVhaTJLYURZV1EyeVlIaWdlWGxFd1ZUUFVRbnNBZGg0U0dGZjVSbnBkMU9IS011d9IBlAFBVV95cUxNU1RtZzFiSXRNZmlMWndLNkJjV01VN1R3QVM4RlV1cFktdnNmaTJ1QzlCeElTZ1lmQkc1ZjREMEROLVlLMDdpdlpuWko0Z0tmYll6eDM0T3ZfNVhLYzE2QzJZdzZidHJ4bFhTaWE3UXhyTzBiYmJYVDR0MTREd2wxcDYxb0thOUxYU2o5WFVQeDM0b3Zq?oc=5",
   "names": [],
-  "one_line": "A rubber dinghy carrying migrants struck rocks off the coast of Italy, killing at least 10 people.",
+  "one_line": "A shipwreck off the Italian island of Lampedusa killed at least 15 migrants, including 7 children.",
   "recent": [
    {
     "published": "2026-12-18T10:50:44+00:00",
@@ -20189,9 +20106,14 @@
     "published": "2026-12-18T13:37:01+00:00",
     "source": "ANSA",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T14:34:34+00:00",
+    "source": "WSOC TV",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 58,
   "sources": [
    "Baird Maritime",
    "ANSA",
@@ -20199,9 +20121,10 @@
    "Daily Sun",
    "Bangladesh Sangbad Sangstha (BSS)",
    "Rocky Mount Telegram",
-   "Il Foglio"
+   "Il Foglio",
+   "WSOC TV"
   ],
-  "title": "Rubber dinghy hits rocks off Italy, killing 10 illegal migrants",
+  "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
   "topic": "Italy migrant dinghy fatal crash",
   "us": false
  },
@@ -23337,18 +23260,19 @@
   "breaking": false,
   "first_seen": "2026-12-18T09:21:29+00:00",
   "headlines": [
-   "New major Titanic exhibition to open opposite Liverpool’s Three Graces with Kate Winslet dress",
    "New Titanic exhibition will have Kate Winslet's dress 👀",
    "Permanent Titanic exhibition to open on Liverpool’s waterfront in January",
    "Titanic treasures to go on show as new Liverpool exhibition opens in January",
-   "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront"
+   "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront",
+   "Titanic Belfast delivers £5.36m profit as revenues rise to £24.86m",
+   "New Titanic exhibition featuring 250 artefacts to open in Liverpool"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T14:04:38+00:00",
+  "last_seen": "2026-12-18T15:03:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDdoM2drN18xWk0tNXh4c2o0NHpvN0RfcEVkRWtNS19BbERvRUY5Q0xCVEM0enBTamVGZktOVGhFVF9RMEI4NHdNNjRfS0I0Y0NmV0FpcW5KSGpkZ1RIU1lFbHR0ZkdLMFRwaHI5WWtrRjZ3ZWE3SVdUZTdwcGJmN1VJaGhnR0xaQ1JMT2NlOGJIdy1Oak4tQk1NM21WVzhWYVpaMzlvLXJjYkdp?oc=5",
-   "published": "2026-12-18T13:50:46+00:00",
-   "title": "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1AtckFuSmNqUXlFa0E3TzdPaE1qRXVwclZndDRLSThiSmF5SDQxRVNNVDNDaVdWU2N3TkxTa0h2TWhOSTdrN3kxTE13eTJtclhQdWpWNUFLbzhqYTJsNHNNRElGTndqcWJtMnJGN0NGc2RxYlp6N2Vib2FnbmVEVlFwT05xeXBhcVZ3S0ZTV21qaTJJ?oc=5",
+   "published": "2026-12-18T15:00:00+00:00",
+   "title": "New Titanic exhibition featuring 250 artefacts to open in Liverpool"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDdoM2drN18xWk0tNXh4c2o0NHpvN0RfcEVkRWtNS19BbERvRUY5Q0xCVEM0enBTamVGZktOVGhFVF9RMEI4NHdNNjRfS0I0Y0NmV0FpcW5KSGpkZ1RIU1lFbHR0ZkdLMFRwaHI5WWtrRjZ3ZWE3SVdUZTdwcGJmN1VJaGhnR0xaQ1JMT2NlOGJIdy1Oak4tQk1NM21WVzhWYVpaMzlvLXJjYkdp?oc=5",
   "names": [
@@ -23386,6 +23310,16 @@
     "published": "2026-12-18T13:50:46+00:00",
     "source": "Explore Liverpool",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T14:34:51+00:00",
+    "source": "RTE.ie",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T15:00:00+00:00",
+    "source": "Wirral Globe",
+    "trade": false
    }
   ],
   "score": 45,
@@ -23395,7 +23329,9 @@
    "Facebook",
    "The Guide Liverpool |",
    "The European Magazine",
-   "Explore Liverpool"
+   "Explore Liverpool",
+   "RTE.ie",
+   "Wirral Globe"
   ],
   "title": "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront",
   "topic": "Titanic exhibition Liverpool",
@@ -23636,40 +23572,6 @@
   "title": "Lower Keys Sgt. Garrett Bragg saved this rascal wandering in U.S. 1 traffic on Big Coppitt Key! Deputy River Cutino-Lyda assisted with getting the dog to SPCA.",
   "topic": "Dog rescued on US-1",
   "us": true
- },
- "lowest-astronomical-tide-explained": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-11T15:00:00+00:00",
-  "headlines": [
-   "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:00:00+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/what-is-lowest-astronomical-tide/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-lowest-astronomical-tide",
-   "published": "2026-12-11T10:15:08+00:00",
-   "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It"
-  },
-  "link": "https://www.marineinsight.com/what-is-lowest-astronomical-tide/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-lowest-astronomical-tide",
-  "names": [],
-  "one_line": "An explanatory article details how the lowest astronomical tide sets chart datum for maritime navigation.",
-  "recent": [
-   {
-    "published": "2026-12-11T10:15:08+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Lowest Astronomical Tide Explained And Why Chart Datum Is Set Near It",
-  "topic": "Lowest astronomical tide and chart datum",
-  "us": false
  },
  "lucknow-dense-fog-multi-vehicle-collision": {
   "alerted": null,
@@ -25295,6 +25197,41 @@
   ],
   "title": "India's plan to send humans 6,000 metres underwater gets a boost as Matsya6000 reaches 503 metres",
   "topic": "Matsya6000 deep-sea trial",
+  "us": false
+ },
+ "mauritius-crystal-meth-bust": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_score": 52,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlRvRkdaeG1rdWlVSFJTWTE5c3FpdGJTU3pQd2RuZ21uSXg5V2l4X3RUZmpmUDBLRnZacXBxVUM3czIzSThiUC1KQm1CazM0OElncW9hSmlyMjlwLU5lWVNvNUM5aVdBeHI0Sk1pTF9BYUFuZ2hyLTlNTERacVZjMnVDcFN4R042NXdRV1M2Sms5R1FkNHQtTWRlMEVuSGthU0k2UzVWX3hyOTdNSjd4bjZIYS1NeENLUllhM0l6SlZVdzBCVHNNYm9MMFJ4SFBEYnfSAdcBQVVfeXFMTzFhV0VjOWNqdUpoSDVwZkl6Y3J5alZ5UjB2VFY1QWw3OWtQbmpva01pQmxRcHVVbW13QmJXYnp5VVc5eGxINF9sM1VrQ1ZKdEpmaHBJTmFtblA1dUkxc3huVXNCeEhiUnVQYXU2eEtOTndCWUpBZXBUUG5MS1dJUGhaOGZxMjJhb1c5ZzF2UHZZLUFLRnd3d2pCQWhlc2RvbE9BQXJNWUc4Tlo0azZaekxIN3ZzSlhCU2tMMHZ1M1RiaURpUmFpaHRpNm5NR3I3S3NfWHh0d3c?oc=5",
+   "published": "2026-12-18T13:51:30+00:00",
+   "title": "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlRvRkdaeG1rdWlVSFJTWTE5c3FpdGJTU3pQd2RuZ21uSXg5V2l4X3RUZmpmUDBLRnZacXBxVUM3czIzSThiUC1KQm1CazM0OElncW9hSmlyMjlwLU5lWVNvNUM5aVdBeHI0Sk1pTF9BYUFuZ2hyLTlNTERacVZjMnVDcFN4R042NXdRV1M2Sms5R1FkNHQtTWRlMEVuSGthU0k2UzVWX3hyOTdNSjd4bjZIYS1NeENLUllhM0l6SlZVdzBCVHNNYm9MMFJ4SFBEYnfSAdcBQVVfeXFMTzFhV0VjOWNqdUpoSDVwZkl6Y3J5alZ5UjB2VFY1QWw3OWtQbmpva01pQmxRcHVVbW13QmJXYnp5VVc5eGxINF9sM1VrQ1ZKdEpmaHBJTmFtblA1dUkxc3huVXNCeEhiUnVQYXU2eEtOTndCWUpBZXBUUG5MS1dJUGhaOGZxMjJhb1c5ZzF2UHZZLUFLRnd3d2pCQWhlc2RvbE9BQXJNWUc4Tlo0azZaekxIN3ZzSlhCU2tMMHZ1M1RiaURpUmFpaHRpNm5NR3I3S3NfWHh0d3c?oc=5",
+  "names": [],
+  "one_line": "The Indian Navy helped Mauritius seize 360 kilograms of crystal methamphetamine at sea in its biggest-ever drug bust.",
+  "recent": [
+   {
+    "published": "2026-12-18T13:51:30+00:00",
+    "source": "News18",
+    "trade": false
+   }
+  ],
+  "score": 52,
+  "sources": [
+   "News18"
+  ],
+  "title": "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea",
+  "topic": "Indian Navy crystal meth seizure",
   "us": false
  },
  "maury-county-calf-sinkhole-rescue": {
@@ -30350,6 +30287,39 @@
    }
   ]
  },
+ "obituary-barbara-maleonskie": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "Barbara T. Maleonskie"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5aHZYU0d5UnAwUkZCUlRhXzRqeWdpd1ppWVJNUjJiYVF5ejEwU3hqU0FYU29aODVlbnA1OHZUVGF0bHR2YkpCdHlmdm5WRzlqdm9QZTUwUS1lb0Z0VXI1OFR5OUdETUtxOFE?oc=5",
+   "published": "2026-12-18T14:48:47+00:00",
+   "title": "Barbara T. Maleonskie"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5aHZYU0d5UnAwUkZCUlRhXzRqeWdpd1ppWVJNUjJiYVF5ejEwU3hqU0FYU29aODVlbnA1OHZUVGF0bHR2YkpCdHlmdm5WRzlqdm9QZTUwUS1lb0Z0VXI1OFR5OUdETUtxOFE?oc=5",
+  "names": [],
+  "one_line": "Obituary for Barbara T. Maleonskie.",
+  "recent": [
+   {
+    "published": "2026-12-18T14:48:47+00:00",
+    "source": "The Poughkeepsie Journal",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Poughkeepsie Journal"
+  ],
+  "title": "Barbara T. Maleonskie",
+  "topic": "Obituary notice",
+  "us": true
+ },
  "ocean-city-shipwreck-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -32692,14 +32662,15 @@
   "eff": 30,
   "first_seen": "2026-12-18T04:28:46+00:00",
   "headlines": [
-   "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18"
+   "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18",
+   "PTV. . #PTVNewsTonight | PCG, MARINA intensify preparations for Christmas rush, with 6M passengers expected to travel via ports across PH"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T04:28:46+00:00",
+  "last_seen": "2026-12-18T15:03:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlZCSGJWWThHR2RDeUpDa0x4c1VUaDhMc0U1S3A2dFUtejNFNFEyTjJDRkExeDhzNXUzOTVNRTlBYkw2REpvSWhiaVotazhmOGRoQlBKODNXSmZENDFsYlc4TE9QQzBFbnJicXgyb3l5cXBORVZWc2FZX2RnM2FyNkVpVmpBOXVnUVVtM0tGdjFNajlGVmNpUElqTHRmc3dnWnQxcXlrT2VCTXhZWGhvczFRaEtidllyX1RRZUlTaXBjbXNjNDlVQmZkcw?oc=5",
-   "published": "2026-12-18T04:25:11+00:00",
-   "title": "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakpkMjJnd3ZhektCWlFXMjdIc2twamtGVTVoQ2RnMDBvX1RzRGpCZlhfLXFqamk5SU9aMjhub3pjQ183ZmhPdnE0aE45bVVFWUVEOFplX3dWcEdBT25BeDBIUVhsUDVVYUpWUmlkY1U4Y0hjaWJVSE5lbGh1ajlCemVkZHdCdmlhRV85a2w5c2J1Y1NKY2V6bjJCOE8zaFNSWnJZaS1Ob00tRkFPbkx3YUI4ZFVkaGJ4Qm8tU1J0RXo4aVhOUDJDaGRYTTNhdTByeWc?oc=5",
+   "published": "2026-12-18T14:38:55+00:00",
+   "title": "PTV. . #PTVNewsTonight | PCG, MARINA intensify preparations for Christmas rush, with 6M passengers expected to travel via ports across PH"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlZCSGJWWThHR2RDeUpDa0x4c1VUaDhMc0U1S3A2dFUtejNFNFEyTjJDRkExeDhzNXUzOTVNRTlBYkw2REpvSWhiaVotazhmOGRoQlBKODNXSmZENDFsYlc4TE9QQzBFbnJicXgyb3l5cXBORVZWc2FZX2RnM2FyNkVpVmpBOXVnUVVtM0tGdjFNajlGVmNpUElqTHRmc3dnWnQxcXlrT2VCTXhZWGhvczFRaEtidllyX1RRZUlTaXBjbXNjNDlVQmZkcw?oc=5",
   "names": [],
@@ -32709,11 +32680,17 @@
     "published": "2026-12-18T04:25:11+00:00",
     "source": "DZRH",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T14:38:55+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "DZRH"
+   "DZRH",
+   "Facebook"
   ],
   "title": "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18",
   "topic": "PCG holiday travel alert",
@@ -34539,6 +34516,41 @@
   "topic": "Rising vehicle repair costs total loss",
   "us": false
  },
+ "riviera-maya-shooting": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "Victim on bike chased down and shot by gunmen on motorcycle"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWkFNUW5kT0gwbTZXWjNkRUpMYy04NExLN1I3anJtZHd5U1M1RUNpb1pic3otRDBiTkJwS3poRGh5V2tHSFNQcEV2TFhkcGY3d3VSUkU5ZW1DdG9QSGx5WGFOVVZzdUp3a3BTTjJoUzVqb2NMbXNFNXc2NkV6SnJiRTdrZlNuWUNFanh4bG5aQWttVDZvMklibmREUzdZaE1x?oc=5",
+   "published": "2026-12-18T14:45:44+00:00",
+   "title": "Victim on bike chased down and shot by gunmen on motorcycle"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWkFNUW5kT0gwbTZXWjNkRUpMYy04NExLN1I3anJtZHd5U1M1RUNpb1pic3otRDBiTkJwS3poRGh5V2tHSFNQcEV2TFhkcGY3d3VSUkU5ZW1DdG9QSGx5WGFOVVZzdUp3a3BTTjJoUzVqb2NMbXNFNXc2NkV6SnJiRTdrZlNuWUNFanh4bG5aQWttVDZvMklibmREUzdZaE1x?oc=5",
+  "names": [],
+  "one_line": "A victim on a bicycle was chased down and shot by gunmen on a motorcycle in Riviera Maya.",
+  "recent": [
+   {
+    "published": "2026-12-18T14:45:44+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Victim on bike chased down and shot by gunmen on motorcycle",
+  "topic": "Riviera Maya motorcycle shooting",
+  "us": false
+ },
  "ro-ro-deck-fatal-crushing-accident": {
   "alerted": null,
   "big_sent": false,
@@ -35061,6 +35073,41 @@
   ],
   "title": "Adaptive sailing club opens doors for people with disabilities in Sacramento",
   "topic": "Adaptive sailing club Sacramento",
+  "us": true
+ },
+ "sagamore-hills-police-station-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-18T15:03:28+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-18T15:03:28+00:00",
+  "headlines": [
+   "Pregnant officer hurt after car crashes into Sagamore Hills police station"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T15:03:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQlEzcm90ZUh1TzdqUEVFZDBDSm9ieWdldlRzUWhhb3pTYlFrODg5MW9xZS01TF94dlN0anBVVkhWREl1QjNTcWw4Qk02blVBblFGY3lOSlJkbnFEZ2hiUDNiOTJ2VDEzRWR2cmxuUUFNSnVfeVBXSHNuU1lYZzhqdDZLSGV4bHdSelVJVXd5Vm1rWEw5N2VnWXBDWThHNG1IY0J1WUtWWjNqRUxjYldGYmtsSFJaNnNrOHRPa0kyR1hiaElta1FWMzcwR3A0UlFYeHZISW42VlhmN2s?oc=5",
+   "published": "2026-12-18T13:38:01+00:00",
+   "title": "Pregnant officer hurt after car crashes into Sagamore Hills police station"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQlEzcm90ZUh1TzdqUEVFZDBDSm9ieWdldlRzUWhhb3pTYlFrODg5MW9xZS01TF94dlN0anBVVkhWREl1QjNTcWw4Qk02blVBblFGY3lOSlJkbnFEZ2hiUDNiOTJ2VDEzRWR2cmxuUUFNSnVfeVBXSHNuU1lYZzhqdDZLSGV4bHdSelVJVXd5Vm1rWEw5N2VnWXBDWThHNG1IY0J1WUtWWjNqRUxjYldGYmtsSFJaNnNrOHRPa0kyR1hiaElta1FWMzcwR3A0UlFYeHZISW42VlhmN2s?oc=5",
+  "names": [],
+  "one_line": "A car crashed into the Sagamore Hills police station, injuring a pregnant officer.",
+  "recent": [
+   {
+    "published": "2026-12-18T13:38:01+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Pregnant officer hurt after car crashes into Sagamore Hills police station",
+  "topic": "Car crashes into police station",
   "us": true
  },
  "sagay-motorbanca-rescue-philippines": {
@@ -36648,40 +36695,6 @@
   "topic": "Sefu yacht construction",
   "us": false
  },
- "semi-truck-car-crash-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-11T14:50:19+00:00",
-  "headlines": [
-   "6-Month-Old Rescued From Burning Car Crushed Between Two Semis"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T14:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnFUOVJPOVl1c01RZUkwTkdKa1FzSGprcXZpN3ZuMFk4SzNvVG5WTWVCck9jSWZNRWFzNEl2b1VEWUh5YWRVNnJvaml2WkVkX0lxUUprNTRGUEFtUGlCOWRmT213V05kelRpNFIzWmFRTllHc2daUnEzU3ZlcXhqeThMSHBfQl9HWXNDNnFOWlY0TE9Zc19KZW1Vdw?oc=5",
-   "published": "2026-12-11T14:46:47+00:00",
-   "title": "6-Month-Old Rescued From Burning Car Crushed Between Two Semis"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnFUOVJPOVl1c01RZUkwTkdKa1FzSGprcXZpN3ZuMFk4SzNvVG5WTWVCck9jSWZNRWFzNEl2b1VEWUh5YWRVNnJvaml2WkVkX0lxUUprNTRGUEFtUGlCOWRmT213V05kelRpNFIzWmFRTllHc2daUnEzU3ZlcXhqeThMSHBfQl9HWXNDNnFOWlY0TE9Zc19KZW1Vdw?oc=5",
-  "names": [],
-  "one_line": "A six-month-old baby was rescued from a burning car crushed between two semi-trucks.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:46:47+00:00",
-    "source": "Wide Open Country",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Wide Open Country"
-  ],
-  "title": "6-Month-Old Rescued From Burning Car Crushed Between Two Semis",
-  "topic": "Infant rescued from crushed car",
-  "us": true
- },
  "semi-truck-flatbed-accident": {
   "alerted": null,
   "big_sent": false,
@@ -38184,42 +38197,6 @@
   "title": "Spencer firefighters rescue occupant from residential structure fire",
   "topic": "Spencer structure fire",
   "us": true
- },
- "spirit-of-tasmania-old-ferry-sold": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-10T23:28:22+00:00",
-  "headlines": [
-   "Old Spirit of Tasmania ferry sold to overseas operator",
-   "Spirit of Tasmania II, Born as Greece’s Superfast III, Sold to Egyptian Ferry Operator"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T14:40:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTJ5Njl6ZTdrZDA5RTFYV1dQS3dobFA4TDNuRDk3SWhyTTdYYXpoX2twRE03QnI0Ny1iV2hvOUZ4bzZvUDg0MDlmWDZTZWdtVDZmdGpPRkw5Y1g0eGQ3Z0ZJWXdrbGc5bHNaQUQyczBPQ3RQNU9FMGFvLXZNSlppS24xTmxQTE5zUUFtdzdR?oc=5",
-   "published": "2026-12-11T12:00:04+00:00",
-   "title": "Spirit of Tasmania II, Born as Greece’s Superfast III, Sold to Egyptian Ferry Operator"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTJ5Njl6ZTdrZDA5RTFYV1dQS3dobFA4TDNuRDk3SWhyTTdYYXpoX2twRE03QnI0Ny1iV2hvOUZ4bzZvUDg0MDlmWDZTZWdtVDZmdGpPRkw5Y1g0eGQ3Z0ZJWXdrbGc5bHNaQUQyczBPQ3RQNU9FMGFvLXZNSlppS24xTmxQTE5zUUFtdzdR?oc=5",
-  "names": [],
-  "one_line": "The former Spirit of Tasmania II ferry has been sold to an Egyptian ferry operator.",
-  "recent": [
-   {
-    "published": "2026-12-11T12:00:04+00:00",
-    "source": "Greek City Times",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "https://aapnews.aap.com.au/",
-   "Greek City Times"
-  ],
-  "title": "Spirit of Tasmania II, Born as Greece’s Superfast III, Sold to Egyptian Ferry Operator",
-  "topic": "Old Spirit of Tasmania ferry sold",
-  "us": false
  },
  "sr-14-newhall-avenue-collision": {
   "alerted": null,
@@ -41154,42 +41131,6 @@
    }
   ]
  },
- "titanic-turnaround-cam-ward": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-11T14:40:37+00:00",
-  "headlines": [
-   "Titanic Turnaround: Cam Ward Goes From Spectacular Franchise Flameout To Possible Franchise Quarterback In 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T14:40:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdGhrWE14NDdkbkR4YVJLbzI4WlozZmMxOEdIQVZkTG5UTXdRanJsUWhTOGNsTHl2NWRJRXdIREJQYXItekp4emZGeEMyZ1hXeE1VVlNKQUJLUE1SZVRMVHVtNzJsVVpQcm1zT19DRTMzNzQyVXR3WUwzMmM?oc=5",
-   "published": "2026-12-11T14:00:04+00:00",
-   "title": "Titanic Turnaround: Cam Ward Goes From Spectacular Franchise Flameout To Possible Franchise Quarterback In 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdGhrWE14NDdkbkR4YVJLbzI4WlozZmMxOEdIQVZkTG5UTXdRanJsUWhTOGNsTHl2NWRJRXdIREJQYXItekp4emZGeEMyZ1hXeE1VVlNKQUJLUE1SZVRMVHVtNzJsVVpQcm1zT19DRTMzNzQyVXR3WUwzMmM?oc=5",
-  "names": [
-   "Cam Ward"
-  ],
-  "one_line": "A sports commentary article profiles Cam Ward's football career turnaround.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:00:04+00:00",
-    "source": "Last Word On Sports",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Last Word On Sports"
-  ],
-  "title": "Titanic Turnaround: Cam Ward Goes From Spectacular Franchise Flameout To Possible Franchise Quarterback In 2026",
-  "topic": "Cam Ward football turnaround",
-  "us": true
- },
  "titanic-tv-christmas-tradition": {
   "alerted": null,
   "big_sent": false,
@@ -41838,42 +41779,6 @@
   "title": "Tulane Defeats UL 71-60 in Women's Basketball Matchup at Avron Fogelman Arena",
   "topic": "Tulane women basketball",
   "us": true
- },
- "tulcea-cargo-ship-tanker-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-11T15:00:00+00:00",
-  "brk_score": 68,
-  "eff": 6,
-  "first_seen": "2026-12-11T15:00:00+00:00",
-  "headlines": [
-   "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T15:00:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05aXhpUDZFMnBEZDI2NVNsbDd3cVFOdTVVZkllX21LRnhSQ1NUbkxMQ3lraFNEU0RlWVV5U25IY3QwR3pLa282LTNRdXNUTUtxX241SVNVWXJLZlg2S0Z1VXlPdktTNUlqb0owOEZrZ0ljN1hjTFZyeEc1QQ?oc=5",
-   "published": "2026-12-11T14:50:00+00:00",
-   "title": "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05aXhpUDZFMnBEZDI2NVNsbDd3cVFOdTVVZkllX21LRnhSQ1NUbkxMQ3lraFNEU0RlWVV5U25IY3QwR3pLa282LTNRdXNUTUtxX241SVNVWXJLZlg2S0Z1VXlPdktTNUlqb0owOEZrZ0ljN1hjTFZyeEc1QQ?oc=5",
-  "names": [],
-  "one_line": "A cargo ship carrying corn struck an anchored tanker near Tulcea, sustaining a hull breach.",
-  "recent": [
-   {
-    "published": "2026-12-11T14:50:00+00:00",
-    "source": "EcoPortal.net",
-    "trade": false
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "EcoPortal.net"
-  ],
-  "title": "A cargo ship carrying 3,020 metric tons of corn near Tulcea struck a tanker sitting at anchor, and the moving ship came away with the hole in its own hull",
-  "topic": "Cargo ship strikes anchored tanker near Tulcea",
-  "us": false
  },
  "tulum-hotel-fire": {
   "alerted": null,

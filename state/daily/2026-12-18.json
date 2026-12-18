@@ -1,5 +1,5 @@
 {
- "ai_calls": 427,
+ "ai_calls": 439,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ships Waiting Off Jeddah Port In Saudi Arabia Fall By About 40% After Houthi Threats"
+  },
+  {
+   "conf": 80,
+   "reason": "Operation Atalanta in the Gulf of Aden dealing with shipping security and shadow fleet enforcement in a conflict-adjacent region.",
+   "title": "EU Forces Board Tanker in Gulf of Aden for Flag Verification"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly connected to European sanctions and energy disengagement resulting from the Russia-Ukraine war.",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter"
+  },
+  {
+   "conf": 85,
+   "reason": "Foreign ministers meeting to discuss shipping security amid ongoing armed conflicts threatening vital maritime trade routes.",
+   "title": "Eight Nations Discuss Shipping Security in Berlin"
   }
  ],
  "items": [
@@ -2187,6 +2202,76 @@
    "story": "edison-building-smoke-incident",
    "title": "Smoke coming from window at Edison building, Edison NJ",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "liverpool-titanic-exhibition",
+   "title": "Titanic Belfast delivers £5.36m profit as revenues rise to £24.86m",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Helps Mauritius Seize 360 kg Of Crystal Meth In Its Biggest-Ever Drug Bust At Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "riviera-maya-shooting",
+   "title": "Victim on bike chased down and shot by gunmen on motorcycle",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "hokkaido-earthquake-7-2",
+   "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "philippines-coast-guard-christmas-alert",
+   "title": "PTV. . #PTVNewsTonight | PCG, MARINA intensify preparations for Christmas rush, with 6M passengers expected to travel via ports across PH",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "obituary-barbara-maleonskie",
+   "title": "Barbara T. Maleonskie",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "sagamore-hills-police-station-crash",
+   "title": "Pregnant officer hurt after car crashes into Sagamore Hills police station",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "alassio-yacht-fire-sinks",
+   "title": "20-Metre Yacht Catches Fire and Sinks off Alassio: Three People on Board Rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "liverpool-titanic-exhibition",
+   "title": "New Titanic exhibition featuring 250 artefacts to open in Liverpool",
+   "us": false
   }
  ],
  "morning_sent": true,
