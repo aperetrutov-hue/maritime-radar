@@ -4624,6 +4624,39 @@
   "topic": "Buffalo vacant building fire",
   "us": true
  },
+ "bulk-carrier-oily-water-fine-australia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T12:07:47+00:00",
+  "headlines": [
+   "Bulk carrier owner fined for illegal oily water discharge off Australia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T12:07:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjFEWVB5aVlQUXlBaEh1NExoQlVBRzVRdmlVMVBuenl2T3Q5YkNzNkJDcUFJZTBVY0s4M0lzYUhWTUVsM21KWW4zZmRzUVpiVkxNazg0UDhZS2NFcUFtS285WlFmbHdYZDVNeFQtRkJJY0pIa1N1SjZuYUpaS1Zlb3VjYjBvamlJS3k0NWQ4TmNxcEI3bzdPWFVzRQ?oc=5",
+   "published": "2026-12-18T11:51:07+00:00",
+   "title": "Bulk carrier owner fined for illegal oily water discharge off Australia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjFEWVB5aVlQUXlBaEh1NExoQlVBRzVRdmlVMVBuenl2T3Q5YkNzNkJDcUFJZTBVY0s4M0lzYUhWTUVsM21KWW4zZmRzUVpiVkxNazg0UDhZS2NFcUFtS285WlFmbHdYZDVNeFQtRkJJY0pIa1N1SjZuYUpaS1Zlb3VjYjBvamlJS3k0NWQ4TmNxcEI3bzdPWFVzRQ?oc=5",
+  "names": [],
+  "one_line": "A bulk carrier owner has been heavily fined for illegal oily water discharges off the coast of Australia.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:51:07+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Bulk carrier owner fined for illegal oily water discharge off Australia",
+  "topic": "Bulk carrier oily water fine",
+  "us": false
+ },
  "bulker-pirates-gulf-of-aden": {
   "alerted": null,
   "big_sent": false,
@@ -5367,7 +5400,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T23:07:02+00:00",
+  "brk_at": "2026-12-18T12:07:47+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -5375,39 +5408,33 @@
   "headlines": [
    "Cargo ship runs aground on Sacramento River near Rio Vista Bridge, stalls for hours",
    "Cargo ship runs aground on Sacramento River near Rio Vista Bridge",
-   "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup"
+   "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup",
+   "Bulk Carrier V Uno Runs Aground On Sacramento River In California After Losing Propulsion"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
+  "last_seen": "2026-12-18T12:07:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JOG0yUDA4U3BjekJtTGNWWEk4MjlfUzktNjFJTUxoejBPZ01mSVhoa01IdDQ4X210YmVMYnhPQ25lNlJ0cS1qMU5qVFNoaXBKOHR4SnhneWcyTTd2Sm1rMWZJdmtzdw?oc=5",
-   "published": "2026-12-17T22:56:34+00:00",
-   "title": "Cargo ship aground, Placer habitat protected and Highway 37 closures. Sacramento news roundup"
+   "link": "https://www.marineinsight.com/v-uno-grounding-sacramento-river/?utm_source=rss&utm_medium=rss&utm_campaign=v-uno-grounding-sacramento-river",
+   "published": "2026-12-18T12:06:50+00:00",
+   "title": "Bulk Carrier V Uno Runs Aground On Sacramento River In California After Losing Propulsion"
   },
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBieHB4QV9ubU9XamEzMXdfZ1k4cU1iWUs5YllwMFEzdDlvdUYxTWdZdkh3NmlFeW8xbkFxQngxbXlKN3VVOTlCNWtkaTM0NGlyNnJLbi1GVF9NZ0sxeTBmU0twY21ld9IBZkFVX3lxTE5qSW1tTlkxeTM5Z0JUbUtUMW5OUEYyWG9ETGFkdEdPMXdSNU02Y2c5dlozbE1kSnZqMXlDWUFtekQ1WVZiQzUwVnBFZUlSYXNvV2hSalQ3N2J3VWtEbEhPX295UGR1dw?oc=5",
-  "names": [],
+  "names": [
+   "V Uno"
+  ],
   "one_line": "A cargo ship ran aground on the Sacramento River near the Rio Vista Bridge.",
   "recent": [
    {
-    "published": "2026-12-17T18:37:18+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T19:13:00+00:00",
-    "source": "Sacramento Bee",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T22:56:34+00:00",
-    "source": "Sacramento Bee",
-    "trade": false
+    "published": "2026-12-18T12:06:50+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 65,
   "sources": [
    "CBS News",
-   "Sacramento Bee"
+   "Sacramento Bee",
+   "Marine Insight"
   ],
   "title": "Cargo ship runs aground on Sacramento River near Rio Vista Bridge",
   "topic": "Cargo ship aground Sacramento River",
@@ -19968,6 +19995,41 @@
   "topic": "Car crashes into truck",
   "us": false
  },
+ "island-offshore-hybrid-vessel-naming": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T12:07:47+00:00",
+  "headlines": [
+   "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T12:07:47+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/island-offshores-hybrid-subsea-545209",
+   "published": "2026-12-18T11:59:39+00:00",
+   "title": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name"
+  },
+  "link": "https://www.marinelink.com/news/island-offshores-hybrid-subsea-545209",
+  "names": [
+   "Island Evolution"
+  ],
+  "one_line": "Norwegian shipbuilder VARD held a naming ceremony for Island Offshore's new hybrid ocean energy construction vessel.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:59:39+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name",
+  "topic": "Island Evolution naming ceremony",
+  "us": false
+ },
  "istanbul-shore-mucilage-phenomenon": {
   "alerted": null,
   "big_sent": false,
@@ -26120,38 +26182,40 @@
   "alerted": "2026-12-12T07:26:58+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-12T07:26:58+00:00",
-  "brk_score": 80,
+  "brk_at": "2026-12-18T12:07:47+00:00",
+  "brk_score": 95,
   "eff": 57,
   "first_seen": "2026-12-05T17:54:24+00:00",
   "headlines": [
-   "Coast Guard Begins Plan to Remove American Heritage Wreck",
    "Coast Guard Finalizes Plan to Remove Sunken Cruise Ship in New Orleans",
    "Coast Guard Plans Cruise Ship Removal as Carnival Faces Pollution Case",
    "US Coast Guard Plans To Cut Capsized American Heritage Cruise Ship Into About 14 Sections By 2027",
    "American Heritage cruise ship will be removed from Mississippi River in stages, Coast Guard says",
-   "Capsized riverboat in New Orleans to be removed in pieces"
+   "Capsized riverboat in New Orleans to be removed in pieces",
+   "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision"
   ],
   "hot": "mississippi-river-ship-sinking-rescue",
-  "last_seen": "2026-12-14T17:55:33+00:00",
+  "last_seen": "2026-12-18T12:07:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2lOekYxUG5lMmFsYXV4SFZDOHk3c0lPYjR3VTRTTEJvV1ptVGl3cU1DM2d1ZkhrN2NkYjBlN0dpa1JyazFtMkctaXBmdlh6a3ptOTZqQTQ4Qk9udzMxblo3WGpUZlhieV9SOXhPT3dvaHZPVmxiUnVIMTE4bzVGUmRXMWV4TlpldVdfb3I3UQ?oc=5",
-   "published": "2026-12-14T17:53:51+00:00",
-   "title": "Capsized riverboat in New Orleans to be removed in pieces"
+   "link": "https://news.google.com/rss/articles/CBMi3g5BVV95cUxOTHFoczVRN1pobUVXTGxGWXhuenRLZDAya3Rsemt4MmRQVlRGa09mNmVwMHpmUDkwMm4tZGtKSERfMUhqWVpIWDdmU3NyVjBqUF81VUtkVzFGRERHZndnc1RjUTg2SmJCeWVyd3lyNHZtOVRtRThRQnh6SmYwdVZraFdMaVBDZHdQal8tNy0yRzFlMlIyOVlWdjVDUXFiXy0zZllZYmFMQ3dFU3g5dmhZNHZLOVRVaGYzOWZRNVhPRDRkTVdMUEZKMURhbHNGM1EweEtadTd1X2RKSjkxOFU0YmNzdzJLRHktMXE1VnlWNnBFbUVqTnRnU20yWGstWWd3UlphSmduUUtDeEdXNWVQbWFzX1ZtbVBkY2prbHIxRFFlcG1faDF5U2FvTl9ua3ktNTdaS3dUU3hDTG9FSHBnQmlTYV9Jb3NRMEpjbzhpeE9PaXVUVUhvWXV3ZE5USk5xTXVjQ0EwRDdmUWxqOXBuZklfazlqZXNKLTRDUjhhajV4TFdIeW5xMlNfU0phNlZjTU5Bd0xKTkphUk90aURuTzQ2Mkpyb1ZlN2RBTURjOUw3T1g0WjZTR29FZGtvSk0weWdTdC1FZVRJOGh1VWNCbUt0dlV1MHN5YWJsRXBBc1o0NGtUT1RqWFVIa0h3TVM2S2RmQUMzaU1xZlBPTTFCNmVQY1A4bVdIT2VDcHc4NWlFenRDZWpIZmxGbVpIYUZJbVNUNnh3R3hiSU1NeDU1enRrazEyUDlLWFZPaGNwM0g3WHJUdDgzRVlnTFFDbW1fY3NSa0x0U0t5Q3duWU1ncjJaLWlfYWhtTGN0bkFHQ1VtYXgyWlVnZjBNZGo3djQzd1lyRl9qMzM4RzROeXpHOFlHYVd0WG9hd0xlNm9TYWo3SVV1OU90VXRNVFNBMGE1T0NWSk9Ra0wwTXZkOWhRMWZ4SFZoOFM3YjdSSDlWS3dJUk5xX0ZGUnpNYm8yTFRON0EyV3ZFTElneVFiS0toX0ctZGFETDdwajBGdC1oSU9KMGt1ZWtwX0lMNGVDZVc0UXYyS2ZfejhiUjBmZ1QtR05OXzhZb3VsMHJQTzV2OE9NY3RjTkx0OXFfbFNFTU1GazdyX2UwM3FtS191dTlJMTJaVDNmdzRFUmpVTmF5dk93dEZCT3NQbmFBczB5MHRQUXVZWXpLbXVnaHpuMkwwUzlTRHRZVjh3eEtqY1poOHY2cmdPUXJXYk9mNlFXcTE2cmlLUDhNQ0kxbjQxRzVUQ09taWVpTUstWENUMi13MFIwNFl6VjAyeUtKZUhPQkpJdlAzelV0UjZGZXlQVDRiN3ZxMUdIbUxKbkRreEhaMGRobzUxVDFTZkJZRVBkamFkMHB4NDhrUXJ2UHRReFpsS2lObDBTQThQVzhad2U3WlhjNEhXQUt3X01iZExxOUhfWkJibzdnS0htNlZJTTRVQ2FFNG1LaXg0QmhDQ0dqc1BSN19TelpLMnpKNHNaRDNqRk92TGs3UFFFRXRHWTFDZlV5ZzluczFfVU10SE4wRXh4eVBNdFgyMkZ2akFPYkJvbkMtZ3RhaGdZQUxwYWVXbGZPVGczMXVTM04zZDRyZEc5SEdDaUFSSS1UNU1tMWcwLTNHWXNVOWx0ZTM3cWpMeVA3bl9lMTk0dmpUWE5zUGVwSlZnM1Rsc3p3M3pfRFBZdGNZazVDSFVZclNOdGRfdVZNdUFtNEpzMk9LUVNhbk4ycVhZdm1QcHhVZUJzUFZsWV9nM1pNckJ1WUU2SEU4Wmc3dlBNci1DVWtSRVVrYUhtczVYeHNYYUp3MUtsREFaU1BEeWU0TEZmUkRfR1B2OE1CRmJHcFA3NmtZVVd5SmZiNlU2NklyN3RtRnNjWTJMSFo1M0ZVY0dKYTNxOFNTSEplWUZ6TTdMYUNQZ3Z0RnVDdVhHUkVzV3MtU1FfclA0d1lJa09hU1ZiQzM4YUNYVUJ1b2RZZG9Nd0swYkotNjYzWDZkekV0Y1dsdnROM2VuTG1ocGxmOXBDOU4xMnlhak5hLTZCLUVmdThnaUNQM19ncE93S3NFYkFJWlpLRzN1QnRZMEduWEZqZzFVTlVZWFpiQ3ctY1llX1VaYy0yQlJTbVpiY0pvOU9mR2JzS0k5X1Rkdjh6SThBM3hheXh3SGhYMTV1dEE1anY3bnUzZkxwaWhDUXVRQURyZUlyZkl2YnU4UE53ZnMzQWRXeXNxVFY1ekY3VlhmekFlQ3d5M1p6ZTJBOVljeXlyczBZVi1VWWlDZ0VVZ0MwWFJnN3Y3aXNNV18xQmZvZWtZLXVNSm5YUXFMUklsSHpuTWduejlKdExSTk1DeU1XRDEwTFpJSWJZN0xjMjRBSTZfWlR3LWFObEJtcHV1RTdQeXAtM082RDJoTklLN25fMDY0LVJ5cHRFOVNpTkhvMGVGcGp2OFFKU1dRZkJMa2RycGpBOHNNMjNRbWN4NWxFYzZSTWd0NzRLd243cTZQM0s4cUpFME1WQ2pSTFFiZ3RSeVZwZw?oc=5",
+   "published": "2026-12-18T08:04:17+00:00",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision"
   },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKc2c3WXlwcEUzNXBhd18xSEFpVkxDaVhBOExoNE1QQjZZWTB5ZjZqY3BfWkkzOEJNWGtpRUhwQXNrTXBmSGpwWl92Y2hWRmx1eFZNZWVyUzk5S2FqdFY1dTkyal92NVhEc2xDXzFXWjJRN3V0dDZSRlk1ZHdndw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi3g5BVV95cUxOTHFoczVRN1pobUVXTGxGWXhuenRLZDAya3Rsemt4MmRQVlRGa09mNmVwMHpmUDkwMm4tZGtKSERfMUhqWVpIWDdmU3NyVjBqUF81VUtkVzFGRERHZndnc1RjUTg2SmJCeWVyd3lyNHZtOVRtRThRQnh6SmYwdVZraFdMaVBDZHdQal8tNy0yRzFlMlIyOVlWdjVDUXFiXy0zZllZYmFMQ3dFU3g5dmhZNHZLOVRVaGYzOWZRNVhPRDRkTVdMUEZKMURhbHNGM1EweEtadTd1X2RKSjkxOFU0YmNzdzJLRHktMXE1VnlWNnBFbUVqTnRnU20yWGstWWd3UlphSmduUUtDeEdXNWVQbWFzX1ZtbVBkY2prbHIxRFFlcG1faDF5U2FvTl9ua3ktNTdaS3dUU3hDTG9FSHBnQmlTYV9Jb3NRMEpjbzhpeE9PaXVUVUhvWXV3ZE5USk5xTXVjQ0EwRDdmUWxqOXBuZklfazlqZXNKLTRDUjhhajV4TFdIeW5xMlNfU0phNlZjTU5Bd0xKTkphUk90aURuTzQ2Mkpyb1ZlN2RBTURjOUw3T1g0WjZTR29FZGtvSk0weWdTdC1FZVRJOGh1VWNCbUt0dlV1MHN5YWJsRXBBc1o0NGtUT1RqWFVIa0h3TVM2S2RmQUMzaU1xZlBPTTFCNmVQY1A4bVdIT2VDcHc4NWlFenRDZWpIZmxGbVpIYUZJbVNUNnh3R3hiSU1NeDU1enRrazEyUDlLWFZPaGNwM0g3WHJUdDgzRVlnTFFDbW1fY3NSa0x0U0t5Q3duWU1ncjJaLWlfYWhtTGN0bkFHQ1VtYXgyWlVnZjBNZGo3djQzd1lyRl9qMzM4RzROeXpHOFlHYVd0WG9hd0xlNm9TYWo3SVV1OU90VXRNVFNBMGE1T0NWSk9Ra0wwTXZkOWhRMWZ4SFZoOFM3YjdSSDlWS3dJUk5xX0ZGUnpNYm8yTFRON0EyV3ZFTElneVFiS0toX0ctZGFETDdwajBGdC1oSU9KMGt1ZWtwX0lMNGVDZVc0UXYyS2ZfejhiUjBmZ1QtR05OXzhZb3VsMHJQTzV2OE9NY3RjTkx0OXFfbFNFTU1GazdyX2UwM3FtS191dTlJMTJaVDNmdzRFUmpVTmF5dk93dEZCT3NQbmFBczB5MHRQUXVZWXpLbXVnaHpuMkwwUzlTRHRZVjh3eEtqY1poOHY2cmdPUXJXYk9mNlFXcTE2cmlLUDhNQ0kxbjQxRzVUQ09taWVpTUstWENUMi13MFIwNFl6VjAyeUtKZUhPQkpJdlAzelV0UjZGZXlQVDRiN3ZxMUdIbUxKbkRreEhaMGRobzUxVDFTZkJZRVBkamFkMHB4NDhrUXJ2UHRReFpsS2lObDBTQThQVzhad2U3WlhjNEhXQUt3X01iZExxOUhfWkJibzdnS0htNlZJTTRVQ2FFNG1LaXg0QmhDQ0dqc1BSN19TelpLMnpKNHNaRDNqRk92TGs3UFFFRXRHWTFDZlV5ZzluczFfVU10SE4wRXh4eVBNdFgyMkZ2akFPYkJvbkMtZ3RhaGdZQUxwYWVXbGZPVGczMXVTM04zZDRyZEc5SEdDaUFSSS1UNU1tMWcwLTNHWXNVOWx0ZTM3cWpMeVA3bl9lMTk0dmpUWE5zUGVwSlZnM1Rsc3p3M3pfRFBZdGNZazVDSFVZclNOdGRfdVZNdUFtNEpzMk9LUVNhbk4ycVhZdm1QcHhVZUJzUFZsWV9nM1pNckJ1WUU2SEU4Wmc3dlBNci1DVWtSRVVrYUhtczVYeHNYYUp3MUtsREFaU1BEeWU0TEZmUkRfR1B2OE1CRmJHcFA3NmtZVVd5SmZiNlU2NklyN3RtRnNjWTJMSFo1M0ZVY0dKYTNxOFNTSEplWUZ6TTdMYUNQZ3Z0RnVDdVhHUkVzV3MtU1FfclA0d1lJa09hU1ZiQzM4YUNYVUJ1b2RZZG9Nd0swYkotNjYzWDZkekV0Y1dsdnROM2VuTG1ocGxmOXBDOU4xMnlhak5hLTZCLUVmdThnaUNQM19ncE93S3NFYkFJWlpLRzN1QnRZMEduWEZqZzFVTlVZWFpiQ3ctY1llX1VaYy0yQlJTbVpiY0pvOU9mR2JzS0k5X1Rkdjh6SThBM3hheXh3SGhYMTV1dEE1anY3bnUzZkxwaWhDUXVRQURyZUlyZkl2YnU4UE53ZnMzQWRXeXNxVFY1ekY3VlhmekFlQ3d5M1p6ZTJBOVljeXlyczBZVi1VWWlDZ0VVZ0MwWFJnN3Y3aXNNV18xQmZvZWtZLXVNSm5YUXFMUklsSHpuTWduejlKdExSTk1DeU1XRDEwTFpJSWJZN0xjMjRBSTZfWlR3LWFObEJtcHV1RTdQeXAtM082RDJoTklLN25fMDY0LVJ5cHRFOVNpTkhvMGVGcGp2OFFKU1dRZkJMa2RycGpBOHNNMjNRbWN4NWxFYzZSTWd0NzRLd243cTZQM0s4cUpFME1WQ2pSTFFiZ3RSeVZwZw?oc=5",
   "names": [
-   "American Heritage"
+   "American Heritage",
+   "Atlantic Asphalt",
+   "Carmel"
   ],
-  "one_line": "The US Coast Guard plans to cut the capsized American Heritage cruise ship into about 14 sections by 2027.",
+  "one_line": "All passengers and crew were successfully rescued after a riverboat capsized following a collision with a tanker near New Orleans.",
   "recent": [
    {
-    "published": "2026-12-14T17:53:51+00:00",
-    "source": "Travel Weekly",
+    "published": "2026-12-18T08:04:17+00:00",
+    "source": "ABC7 Los Angeles",
     "trade": false
    }
   ],
-  "score": 88,
+  "score": 95,
   "sources": [
    "FOX 8 Local First",
    "cedarnews.net",
@@ -26162,10 +26226,11 @@
    "cwibc.co.id",
    "Marine Insight",
    "Yahoo",
-   "Travel Weekly"
+   "Travel Weekly",
+   "ABC7 Los Angeles"
   ],
   "started": "2026-11-17T08:00:00+00:00",
-  "title": "US Coast Guard Plans To Cut Capsized American Heritage Cruise Ship Into About 14 Sections By 2027",
+  "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
   "topic": "Ship sinks near Mississippi River",
   "us": true
  },
@@ -44210,6 +44275,39 @@
   "title": "Recovery underway after trench collapse in Washington Park",
   "topic": "Washington Park trench collapse",
   "us": true
+ },
+ "water-hyacinths-parana-river": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T12:07:47+00:00",
+  "headlines": [
+   "Water hyacinths pose risk of propulsion loss on Paraná River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T12:07:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcG00dDVIdWJ6cl8tWnRMSDI3NnlZYmtsc3ltWWZrWEdWWWIyMV9Xd0QtUFRCc1ZLMjAzYWRDSW5tVHJDMFNvVkdtNkNDTWE1QlQycmpNa3pUSm5fZ2Z2eXZlUlVGV05aQ0dFYlQxVDZDekFYX3pDcnZ5WnY5S05CanpxR2l2ZU1BTVZVcg?oc=5",
+   "published": "2026-12-18T11:51:07+00:00",
+   "title": "Water hyacinths pose risk of propulsion loss on Paraná River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcG00dDVIdWJ6cl8tWnRMSDI3NnlZYmtsc3ltWWZrWEdWWWIyMV9Xd0QtUFRCc1ZLMjAzYWRDSW5tVHJDMFNvVkdtNkNDTWE1QlQycmpNa3pUSm5fZ2Z2eXZlUlVGV05aQ0dFYlQxVDZDekFYX3pDcnZ5WnY5S05CanpxR2l2ZU1BTVZVcg?oc=5",
+  "names": [],
+  "one_line": "Water hyacinths create propulsion loss risks for vessels navigating the Paraná River.",
+  "recent": [
+   {
+    "published": "2026-12-18T11:51:07+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Water hyacinths pose risk of propulsion loss on Paraná River",
+  "topic": "Water hyacinths Paraná River",
+  "us": false
  },
  "weather-forecast-rain-wind": {
   "alerted": null,

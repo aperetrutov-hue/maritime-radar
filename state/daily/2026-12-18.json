@@ -1,5 +1,5 @@
 {
- "ai_calls": 357,
+ "ai_calls": 370,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Attack Sinks Tanker in Gulf of Aden; Houthis Suspected of Being Behind It"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Germany considers boarding Russian shadow fleet vessels"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to ongoing military and intelligence operations in the Russia-Ukraine war.",
+   "title": "Russian Intelligence Operations Ramp Up in Ukraine"
+  },
+  {
+   "conf": 90,
+   "reason": "Involves an attack on a tanker near Djibouti tied to regional conflict zones and militant actions.",
+   "title": "Djibouti provides updates on tanker attack as search for missing seafarers continues"
   }
  ],
  "items": [
@@ -1756,6 +1771,41 @@
    "story": "veterans-expressway-car-fire",
    "title": "Car fire on Veterans Expressway in Pasco County leads to miles of backups",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "water-hyacinths-parana-river",
+   "title": "Water hyacinths pose risk of propulsion loss on Paraná River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "bulk-carrier-oily-water-fine-australia",
+   "title": "Bulk carrier owner fined for illegal oily water discharge off Australia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-aground-sacramento-river",
+   "title": "Bulk Carrier V Uno Runs Aground On Sacramento River In California After Losing Propulsion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "island-offshore-hybrid-vessel-naming",
+   "title": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name",
+   "us": false
   }
  ],
  "morning_sent": true,
