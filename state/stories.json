@@ -4582,40 +4582,6 @@
   "topic": "FDNY fire trucks collide in Brooklyn",
   "us": true
  },
- "browns-ferry-nuclear-drill": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-11T06:06:15+00:00",
-  "headlines": [
-   "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T06:06:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3JqdEVzcjRsaHl3Y0dLYmRjbURaQi1KNU5QQ0dndWgtSHRHN3Mwd2VIWmdVNE4zSDVJR050SjFXbTRoUFpVbDJHYl91LWhRWElnUmU3dzEyRlFjeHdyTEFwVzNtbU5BenVpdkxyME81ZFRfY2NlT1hhTWlzM000TlFVQzBEYzR0Q3VfWGcwaXk1bU13WVlsV3J0ZTZRejFNS3F6M21id2RUYWxmdk1mX21yZmMzOGQ4?oc=5",
-   "published": "2026-12-11T00:36:33+00:00",
-   "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3JqdEVzcjRsaHl3Y0dLYmRjbURaQi1KNU5QQ0dndWgtSHRHN3Mwd2VIWmdVNE4zSDVJR050SjFXbTRoUFpVbDJHYl91LWhRWElnUmU3dzEyRlFjeHdyTEFwVzNtbU5BenVpdkxyME81ZFRfY2NlT1hhTWlzM000TlFVQzBEYzR0Q3VfWGcwaXk1bU13WVlsV3J0ZTZRejFNS3F6M21id2RUYWxmdk1mX21yZmMzOGQ4?oc=5",
-  "names": [],
-  "one_line": "Brown's Ferry Nuclear Plant held an emergency preparedness drill.",
-  "recent": [
-   {
-    "published": "2026-12-11T00:36:33+00:00",
-    "source": "WHNT.com",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "WHNT.com"
-  ],
-  "title": "Brown's Ferry Nuclear Plant Emergency Preparedness Drill | Dec. 10, 2026 | News 19 at 6 p.m.",
-  "topic": "Nuclear plant emergency drill",
-  "us": true
- },
  "brunswick-county-ocean-highway-crash": {
   "alerted": null,
   "big_sent": false,
@@ -6400,14 +6366,15 @@
   "brk_score": 30,
   "first_seen": "2026-12-17T23:07:02+00:00",
   "headlines": [
-   "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships"
+   "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships",
+   "Celebrity Cruises orders its biggest ships ever, the Nirvana class"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
+  "last_seen": "2026-12-18T06:35:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3cxeXZ1Yk1vV21kcDlqNzBobk13YXhBa0lSaHJBSTR3d19xWGRoYU96ZUQ5TlRUc1k1M3YxN3VZV2d2WllES1N6aW95QVFvUURNVEdBYmFSZG45Z3BMazJTVGZhT3BRMlNRbHJHNEZ6Smpmdzlhc0hEUGZ2ZHpqYl9UNE4wMDVLRDNPNg?oc=5",
-   "published": "2026-12-17T21:29:24+00:00",
-   "title": "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTU1bHJ5bjBod0dnT3NWVm9SMTJTdGt1c1FWdnlPVTRva2tTSnNBN1Q3a3ZUb2o2ejRqcmpkZEVJdnFjbWxQOTNGbVdybmRzQlJmTTBUaEpkWnQ4dGttbkZfTkIyVkJSOXpxV1V4LUFDc2ZySFFJbi00UGwyRTRLSVdLcnFGZHc3dmw2OUhSb1I0c2lnNF9pZnA0VXZKM011?oc=5",
+   "published": "2026-12-18T06:03:33+00:00",
+   "title": "Celebrity Cruises orders its biggest ships ever, the Nirvana class"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3cxeXZ1Yk1vV21kcDlqNzBobk13YXhBa0lSaHJBSTR3d19xWGRoYU96ZUQ5TlRUc1k1M3YxN3VZV2d2WllES1N6aW95QVFvUURNVEdBYmFSZG45Z3BMazJTVGZhT3BRMlNRbHJHNEZ6Smpmdzlhc0hEUGZ2ZHpqYl9UNE4wMDVLRDNPNg?oc=5",
   "names": [],
@@ -6417,11 +6384,17 @@
     "published": "2026-12-17T21:29:24+00:00",
     "source": "AOL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T06:03:33+00:00",
+    "source": "Pirates and Princesses",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "AOL.com"
+   "AOL.com",
+   "Pirates and Princesses"
   ],
   "title": "Celebrity Cruises reveals plans for new ‘intimate’ Nirvana class of ships",
   "topic": "Celebrity Cruises new Nirvana class",
@@ -12310,21 +12283,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T04:28:46+00:00",
+  "brk_at": "2026-12-18T06:35:22+00:00",
   "brk_score": 85,
   "eff": 75,
   "first_seen": "2026-12-17T01:46:07+00:00",
   "headlines": [
    "Search underway for person overboard from cruise ship off East Coast",
    "Coastguard no longer involved in search for person overboard from cruise ship off East Coast",
-   "Police search shoreline for woman who went overboard from cruise ship off East Coast"
+   "Police search shoreline for woman who went overboard from cruise ship off East Coast",
+   "Police take over search for overboard cruise ship passenger"
   ],
   "hot": "east-coast-cruise-passenger-overboard",
-  "last_seen": "2026-12-18T04:28:46+00:00",
+  "last_seen": "2026-12-18T06:35:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ZaNkk0cHJlcVhNenBIVngxc29NNndSNTZNTmV3YjhJdVUyby1lRjJkUmVvbEczRm9yaXA0OG1kS01FVmlsVlRRNHRxUldBX3RPSUd5TThGYmNnZ2dRTmJDck1XU3RiY1lfdUpxT09rRUxPUmc4M2RoR0F0dm5BNDBhd3piNHBwQjdSRXZzZlFzUlNUWHlWTkZEUFFEcnNFUzBzMXJSek8xaHM0My1VMDhSZjVoYWV0dFphbnVCRUFLNHJPcFZKOV9CZ05VYkJvWTdR?oc=5",
-   "published": "2026-12-18T03:47:34+00:00",
-   "title": "Police search shoreline for woman who went overboard from cruise ship off East Coast"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVZOZTF3SWJfcmFLMVpmNS0wZWZxUGpZb2hDNDV5TkItWGV5U1FrbFZrdkQxYWFEX0RnWklodXZ3di0tOUl4RnctZ3BHQlRZcUgtTGlLdF9lVEI4eUJrWVFTYWVjS21tVFZEUnV3S3RIbHhNLU1IN2dYeGVSd1dVcU5BYWZwenBaZ1Q5SFBrMDdqRXdKNXp3d1ZvNTljREtJVVNFSmJoQQ?oc=5",
+   "published": "2026-12-18T04:14:33+00:00",
+   "title": "Police take over search for overboard cruise ship passenger"
   },
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3ZaNkk0cHJlcVhNenBIVngxc29NNndSNTZNTmV3YjhJdVUyby1lRjJkUmVvbEczRm9yaXA0OG1kS01FVmlsVlRRNHRxUldBX3RPSUd5TThGYmNnZ2dRTmJDck1XU3RiY1lfdUpxT09rRUxPUmc4M2RoR0F0dm5BNDBhd3piNHBwQjdSRXZzZlFzUlNUWHlWTkZEUFFEcnNFUzBzMXJSek8xaHM0My1VMDhSZjVoYWV0dFphbnVCRUFLNHJPcFZKOV9CZ05VYkJvWTdR?oc=5",
   "names": [],
@@ -12339,11 +12313,17 @@
     "published": "2026-12-18T03:47:34+00:00",
     "source": "RNZ",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T04:14:33+00:00",
+    "source": "ODT",
+    "trade": false
    }
   ],
   "score": 85,
   "sources": [
-   "RNZ"
+   "RNZ",
+   "ODT"
   ],
   "title": "Police search shoreline for woman who went overboard from cruise ship off East Coast",
   "topic": "Cruise passenger overboard East Coast",
@@ -18396,6 +18376,33 @@
   "topic": "I-15 fatal highway crash",
   "us": true
  },
+ "i-20-hinds-county-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T06:35:22+00:00",
+  "headlines": [
+   "Overturned 18-wheeler closes lane on I-20 East in Hinds County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T06:35:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMENVMXN0aHVyaVlqQlQwSThzblBPX0NEamEyVmZWeEM4dW9vU3A3QnFYbTNxTmNKZUN6NlAwbENjM2VLTFlzNkVrZE9aTDlHUE5ITFNUN3lmemFxT3VrMEctbVVMbWlFRjU5TENpb0Z6Y0FnbE5NUDNla0d0THd1b1dRRmQ4a0ctWWF3N0I0Uk5OTnpLczByMEowWTFta3hFNDUyd3NQMXR6WnpiNm83OWxXdllhZw?oc=5",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "Overturned 18-wheeler closes lane on I-20 East in Hinds County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMENVMXN0aHVyaVlqQlQwSThzblBPX0NEamEyVmZWeEM4dW9vU3A3QnFYbTNxTmNKZUN6NlAwbENjM2VLTFlzNkVrZE9aTDlHUE5ITFNUN3lmemFxT3VrMEctbVVMbWlFRjU5TENpb0Z6Y0FnbE5NUDNla0d0THd1b1dRRmQ4a0ctWWF3N0I0Uk5OTnpLczByMEowWTFta3hFNDUyd3NQMXR6WnpiNm83OWxXdllhZw?oc=5",
+  "names": [],
+  "one_line": "An overturned 18-wheeler caused lane closures on I-20 East in Hinds County.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Overturned 18-wheeler closes lane on I-20 East in Hinds County",
+  "topic": "Highway truck crash lane closure",
+  "us": true
+ },
  "i-20-traffic-crash": {
   "alerted": null,
   "big_sent": false,
@@ -18795,30 +18802,36 @@
   "brk_score": 10,
   "first_seen": "2026-12-18T03:39:51+00:00",
   "headlines": [
-   "Major I-95 closures planned after tractor-trailer damages Route 10 overpass"
+   "Major I-95 closures planned after tractor-trailer damages Route 10 overpass",
+   "RIDOT partially closes I-95 South to repair Route 10 overpass after tractor-trailer collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T03:39:51+00:00",
+  "last_seen": "2026-12-18T06:35:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXd5WHNwTHM4eW5JOTNKT082ZTJFSGp4ZnBnZ1VfMU9IZnhXbmQxWkJQaU1fcXpwTFU3MGpHQWNUWURYWFgySkV6NEhvdTVNRkZLYzNBb1JKV3RiSTZCOUJvZzJpNll1c3pvejZfaV9HbkhYN3VabjMySGZzYlc5bHZtUEJQcUpPV1g0eERDM01uV01DR2M0YTFxT25DQTNjTEQ4V3VDWGs5eUR3TTNDcTBvZjBHS2ZKUVNNRkxRWmIyd2NPV0Q2V3F3R3VpWThGcWc?oc=5",
-   "published": "2026-12-17T23:08:44+00:00",
-   "title": "Major I-95 closures planned after tractor-trailer damages Route 10 overpass"
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWFc2dE1jZlJ5NllZblU3WVZCRXBnVFJURTdpMU8wdVZLUDJMZE96VE5QZUctZ3BYT3RjcXJiR1RQT3ltdEQxV2ZNV1hsaFk5bTJxdHFjc0I2ckg2djhDZl9GVW1BbFN1SkdqWDY1S2hzQ2lzLWkwYmZlTGYzV0E3dUhnSDhCd1dVSDFsMXhDaUFtTnNNbzNENVNPR3hOSzhsbFJrZGlIS08zLWdoM3JsUlVyM3poLXhRcERRNmlCTkZySHJwcklEWUF4M19jbUpiMFZJdW9KaGwwTkNyVlVYSkZGSWowYS03M1E?oc=5",
+   "published": "2026-12-18T03:30:46+00:00",
+   "title": "RIDOT partially closes I-95 South to repair Route 10 overpass after tractor-trailer collision"
   },
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXd5WHNwTHM4eW5JOTNKT082ZTJFSGp4ZnBnZ1VfMU9IZnhXbmQxWkJQaU1fcXpwTFU3MGpHQWNUWURYWFgySkV6NEhvdTVNRkZLYzNBb1JKV3RiSTZCOUJvZzJpNll1c3pvejZfaV9HbkhYN3VabjMySGZzYlc5bHZtUEJQcUpPV1g0eERDM01uV01DR2M0YTFxT25DQTNjTEQ4V3VDWGs5eUR3TTNDcTBvZjBHS2ZKUVNNRkxRWmIyd2NPV0Q2V3F3R3VpWThGcWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWFc2dE1jZlJ5NllZblU3WVZCRXBnVFJURTdpMU8wdVZLUDJMZE96VE5QZUctZ3BYT3RjcXJiR1RQT3ltdEQxV2ZNV1hsaFk5bTJxdHFjc0I2ckg2djhDZl9GVW1BbFN1SkdqWDY1S2hzQ2lzLWkwYmZlTGYzV0E3dUhnSDhCd1dVSDFsMXhDaUFtTnNNbzNENVNPR3hOSzhsbFJrZGlIS08zLWdoM3JsUlVyM3poLXhRcERRNmlCTkZySHJwcklEWUF4M19jbUpiMFZJdW9KaGwwTkNyVlVYSkZGSWowYS03M1E?oc=5",
   "names": [],
-  "one_line": "Major I-95 closures are planned after a tractor-trailer damages the Route 10 overpass.",
+  "one_line": "RIDOT partially closed I-95 South to repair a Route 10 overpass damaged by a tractor-trailer collision.",
   "recent": [
    {
     "published": "2026-12-17T23:08:44+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T03:30:46+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 25,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Major I-95 closures planned after tractor-trailer damages Route 10 overpass",
+  "title": "RIDOT partially closes I-95 South to repair Route 10 overpass after tractor-trailer collision",
   "topic": "I-95 overpass damage closures",
   "us": true
  },
@@ -19427,6 +19440,33 @@
   ],
   "title": "India coal mine blast kills 18 as rescue teams battle toxic gas and damaged tunnels",
   "topic": "India coal mine explosion rescue",
+  "us": false
+ },
+ "india-coal-mine-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-18T06:35:22+00:00",
+  "headlines": [
+   "India coal mine rescue grows grimmer; mine safety concerns rise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T06:35:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEFZMHBrSU9fUmV4VlY0QklPb0pyZWJhVzNxRzY2SE5SQVNDX3dVUlJtZ25LVE80ZlVhODNqbGhJU0tnNW1ydjR2MHJEY2FzMHFpbmMwNmpuMmVkUURBVjRRY3M3VzhjUGRNVnh0OU5pZjM3UTIyRERTM29qT3BDOVBFWE56d3RfaXhDQmQ2UHlKVWROZmg1Y0l5c0ZmdDNKdXhheXRnVDJZWk5RN2h5bDd0bHhGWXZZ?oc=5",
+   "published": "2026-12-17T13:58:22+00:00",
+   "title": "India coal mine rescue grows grimmer; mine safety concerns rise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEFZMHBrSU9fUmV4VlY0QklPb0pyZWJhVzNxRzY2SE5SQVNDX3dVUlJtZ25LVE80ZlVhODNqbGhJU0tnNW1ydjR2MHJEY2FzMHFpbmMwNmpuMmVkUURBVjRRY3M3VzhjUGRNVnh0OU5pZjM3UTIyRERTM29qT3BDOVBFWE56d3RfaXhDQmQ2UHlKVWROZmg1Y0l5c0ZmdDNKdXhheXRnVDJZWk5RN2h5bDd0bHhGWXZZ?oc=5",
+  "names": [],
+  "one_line": "An ongoing coal mine rescue operation in India faces mounting safety concerns.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
+  "topic": "India coal mine rescue",
   "us": false
  },
  "india-coastal-police-upgrade": {
@@ -27794,6 +27834,39 @@
   "topic": "Nahoa Yachts selects Nanni engines",
   "us": false
  },
+ "naples-san-gennaro-blood": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T06:35:22+00:00",
+  "headlines": [
+   "San Gennaro’s Blood Stayed Solid at Naples Cathedral. The Abbot Had a Blunt Answer for Worshippers Who Feared a Bad Omen"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T06:35:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFVtN3B1dC1XQXZ5RTNYdm54SU1wbkotUHd4eFc5WnRJMEN0c1FqWngwXy01ZFZyZjBVSmtpaXZ0eURoSUh2b245UXJNRjZOSkhKQ1dFX3lPWWJjMXdQVnNlRWZwTW4xQi1DeFNiTXl6NzdZeDhkX1c4N3hlTDJXd3I1a3FJME1sc3JzZUF3TTNxR21jWU9DWk1CcHdJcVM4U3RNTmItUmZyNlJpRExqMDdXd1E2cGV6VnVIbUZMOGxIR2dlSUVCVnhoZnplb2Fzd3JqOHphMTB3ZXZBTWc?oc=5",
+   "published": "2026-12-18T06:10:54+00:00",
+   "title": "San Gennaro’s Blood Stayed Solid at Naples Cathedral. The Abbot Had a Blunt Answer for Worshippers Who Feared a Bad Omen"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFVtN3B1dC1XQXZ5RTNYdm54SU1wbkotUHd4eFc5WnRJMEN0c1FqWngwXy01ZFZyZjBVSmtpaXZ0eURoSUh2b245UXJNRjZOSkhKQ1dFX3lPWWJjMXdQVnNlRWZwTW4xQi1DeFNiTXl6NzdZeDhkX1c4N3hlTDJXd3I1a3FJME1sc3JzZUF3TTNxR21jWU9DWk1CcHdJcVM4U3RNTmItUmZyNlJpRExqMDdXd1E2cGV6VnVIbUZMOGxIR2dlSUVCVnhoZnplb2Fzd3JqOHphMTB3ZXZBTWc?oc=5",
+  "names": [],
+  "one_line": "The blood of San Gennaro remained solid at Naples Cathedral, prompting comments from the abbot.",
+  "recent": [
+   {
+    "published": "2026-12-18T06:10:54+00:00",
+    "source": "Creepy Catalog",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Creepy Catalog"
+  ],
+  "title": "San Gennaro’s Blood Stayed Solid at Naples Cathedral. The Abbot Had a Blunt Answer for Worshippers Who Feared a Bad Omen",
+  "topic": "San Gennaro blood solid Naples",
+  "us": false
+ },
  "napoleon-marengo-saber-auction": {
   "alerted": null,
   "big_sent": false,
@@ -30381,14 +30454,15 @@
   "breaking": false,
   "first_seen": "2026-12-17T21:58:39+00:00",
   "headlines": [
-   "Offshore Vessel News Roundup | December 18 – Indian yard's SOV launches, Chinese and Korean FPU developments and more"
+   "Offshore Vessel News Roundup | December 18 – Indian yard's SOV launches, Chinese and Korean FPU developments and more",
+   "Marine round-up : 18th December 2026"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T21:58:39+00:00",
+  "last_seen": "2026-12-18T06:35:22+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/offshore-vessel-news-roundup-december-18-indian-yards-sov-launches-chinese-and-korean-fpu-developments-and-more",
-   "published": "2026-12-17T21:38:37+00:00",
-   "title": "Offshore Vessel News Roundup | December 18 – Indian yard's SOV launches, Chinese and Korean FPU developments and more"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/marine-round-up-18th-december-2026/",
+   "published": "2026-12-18T06:17:14+00:00",
+   "title": "Marine round-up : 18th December 2026"
   },
   "link": "https://www.bairdmaritime.com/offshore/offshore-vessel-news-roundup-december-18-indian-yards-sov-launches-chinese-and-korean-fpu-developments-and-more",
   "names": [],
@@ -30398,11 +30472,17 @@
     "published": "2026-12-17T21:38:37+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-18T06:17:14+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "Insurance Marine News"
   ],
   "title": "Offshore Vessel News Roundup | December 18 – Indian yard's SOV launches, Chinese and Korean FPU developments and more",
   "topic": "Offshore vessel news roundup",
@@ -30610,19 +30690,25 @@
   "brk_score": 10,
   "first_seen": "2026-12-18T05:04:05+00:00",
   "headlines": [
-   "OPP investigate collision near Lucan, suspect at large"
+   "OPP investigate collision near Lucan, suspect at large",
+   "OPP conclude investigation near Lucan, roads reopen"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T05:04:05+00:00",
+  "last_seen": "2026-12-18T06:35:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVdBbEpXdFBIUXdaUkkyaVBiQm45dVZJemJKSDZRU0wzNnJXekxqdkNnWk5SSGR5aldZTHpvdG0tcVdiX1ZhMV9ubVRRdVQ2aW94cHFaLWdxWmxLSEdwMDJKbzRVWFlsRU1WTk5EOHBocUxfdk5ickIwU3NXcmI5N19zWkp6enNZQWdxLXVybnRSYUhJUTN3?oc=5",
    "published": "2026-12-17T22:24:18+00:00",
-   "title": "OPP investigate collision near Lucan, suspect at large"
+   "title": "OPP conclude investigation near Lucan, roads reopen"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVdBbEpXdFBIUXdaUkkyaVBiQm45dVZJemJKSDZRU0wzNnJXekxqdkNnWk5SSGR5aldZTHpvdG0tcVdiX1ZhMV9ubVRRdVQ2aW94cHFaLWdxWmxLSEdwMDJKbzRVWFlsRU1WTk5EOHBocUxfdk5ickIwU3NXcmI5N19zWkp6enNZQWdxLXVybnRSYUhJUTN3?oc=5",
   "names": [],
   "one_line": "Provincial police in Canada investigate a collision near Lucan with the suspect still at large.",
   "recent": [
+   {
+    "published": "2026-12-17T22:24:18+00:00",
+    "source": "CTV News",
+    "trade": false
+   },
    {
     "published": "2026-12-17T22:24:18+00:00",
     "source": "CTV News",
@@ -31413,6 +31499,33 @@
   ],
   "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
   "topic": "Panama Canal shipping outlook",
+  "us": true
+ },
+ "panama-canal-gatun-lake-salinity": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T06:35:22+00:00",
+  "headlines": [
+   "Bull Shark in Gatún Lake Signals Growing Salinity Threat to Panama Canal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T06:35:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITGRfWWlqWmJnMzh4YW51ZXpBSXZRQzhXeE1wSW1YX2x0cFdMbGdfYW03X1BSNEVFa095WExqVXFOMDQyVk0wQ2lEcl9TbHAtY0dxM2JuRU16a000MzNnYlZJWEpnbU1xbEE?oc=5",
+   "published": "2026-12-17T11:56:26+00:00",
+   "title": "Bull Shark in Gatún Lake Signals Growing Salinity Threat to Panama Canal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITGRfWWlqWmJnMzh4YW51ZXpBSXZRQzhXeE1wSW1YX2x0cFdMbGdfYW03X1BSNEVFa095WExqVXFOMDQyVk0wQ2lEcl9TbHAtY0dxM2JuRU16a000MzNnYlZJWEpnbU1xbEE?oc=5",
+  "names": [],
+  "one_line": "Bull sharks sighted in Gatun Lake indicate a growing salinity threat to the Panama Canal ecosystem.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "International Business Times"
+  ],
+  "title": "Bull Shark in Gatún Lake Signals Growing Salinity Threat to Panama Canal",
+  "topic": "Panama Canal salinity threat",
   "us": true
  },
  "panama-canal-hybrid-tugs-floating-dock": {
@@ -40361,40 +40474,6 @@
   "topic": "Titanic ownership and operation",
   "us": false
  },
- "titanic-passenger-fate-research": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-11T06:06:15+00:00",
-  "headlines": [
-   "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T06:06:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWNPWEtVa2F4a0ZTQU53S29laG5JcDl2X3NaSlRuYm5sak16S01Pd3RBcjdVamM2eC1NcW8ydklrSlc2N1dZM0RRaWdkZHZiVzRfMC0zM2phU2doclBfcGZ1NTFDWnlnbEg5WGlhTzd5alExYk1HMnFidHQwMml0enhjNUdmQQ?oc=5",
-   "published": "2026-12-11T05:55:00+00:00",
-   "title": "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWNPWEtVa2F4a0ZTQU53S29laG5JcDl2X3NaSlRuYm5sak16S01Pd3RBcjdVamM2eC1NcW8ydklrSlc2N1dZM0RRaWdkZHZiVzRfMC0zM2phU2doclBfcGZ1NTFDWnlnbEg5WGlhTzd5alExYk1HMnFidHQwMml0enhjNUdmQQ?oc=5",
-  "names": [],
-  "one_line": "Researchers discovered that a man believed to have died aboard the Titanic actually drowned 14 months later.",
-  "recent": [
-   {
-    "published": "2026-12-11T05:55:00+00:00",
-    "source": "The Cool Down",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Cool Down"
-  ],
-  "title": "Man believed to have died aboard Titanic actually drowned 14 months later, researchers discover",
-  "topic": "Titanic passenger death research",
-  "us": true
- },
  "titanic-passenger-william-hipkins": {
   "alerted": null,
   "big_sent": false,
@@ -44865,6 +44944,39 @@
   ],
   "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
   "topic": "Yacht fire and sinking off Alassio",
+  "us": false
+ },
+ "yacht-goal-space-light": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T06:35:22+00:00",
+  "headlines": [
+   "Yacht Goal Takes a Fresh Approach to Space and Light"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T06:35:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEYkJwcTNNYmtXTm1TVHhzazhGZFl6VzhjdHl0WmRDZXRwUGJReVFSTmZlbDN1b1BWOXBobDZvT3JNSE15V3hldlFvaEhiSEE4V01waERPcDc1Ry0zMVFlVk1SU095WGl1OTVtSHBvQkdsS2RZQWhN?oc=5",
+   "published": "2026-12-18T05:08:37+00:00",
+   "title": "Yacht Goal Takes a Fresh Approach to Space and Light"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEYkJwcTNNYmtXTm1TVHhzazhGZFl6VzhjdHl0WmRDZXRwUGJReVFSTmZlbDN1b1BWOXBobDZvT3JNSE15V3hldlFvaEhiSEE4V01waERPcDc1Ry0zMVFlVk1SU095WGl1OTVtSHBvQkdsS2RZQWhN?oc=5",
+  "names": [],
+  "one_line": "Yacht Goal showcases a fresh design approach focusing on space and light.",
+  "recent": [
+   {
+    "published": "2026-12-18T05:08:37+00:00",
+    "source": "Megayacht News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Megayacht News"
+  ],
+  "title": "Yacht Goal Takes a Fresh Approach to Space and Light",
+  "topic": "Yacht design and space",
   "us": false
  },
  "yacht-readers-sailing-mishaps": {

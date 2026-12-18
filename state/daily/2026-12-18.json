@@ -1,5 +1,5 @@
 {
- "ai_calls": 191,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,46 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Shafaq News..Iran reports blasts on four tankers near Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "VLCC tanker market affected by violent conflict in the Middle East.",
+   "title": "‘Fear and greed’ stalk VLCC market as veteran tankers fixed in violent Middle East"
+  },
+  {
+   "conf": 90,
+   "reason": "Foiled Russian sabotage plots targeting defense and energy sectors.",
+   "title": "Romania says it foiled Russian sabotage plots targeting its defence and energy sectors"
+  },
+  {
+   "conf": 85,
+   "reason": "Chinese operator withdraws from Gwadar Port due to local insurgency and security threats.",
+   "title": "Chinese Operator withdraws from Gwadar Port in Pakistan due to insurgency"
+  },
+  {
+   "conf": 95,
+   "reason": "Discussions on unlocking sanctioned tankers tied to geopolitical conflicts.",
+   "title": "US, Middle-East oil states, talk about unlocking sanctioned tankers"
+  },
+  {
+   "conf": 90,
+   "reason": "Insurance problems arising from war-related vessel sanctions (Niovi case).",
+   "title": "Niovi case highlights sanctions problems for insurers"
+  },
+  {
+   "conf": 100,
+   "reason": "Iran announces a new phase of management in its ongoing war on shipping.",
+   "title": "Iran announces new ‘phase of management’ in war on ships"
+  },
+  {
+   "conf": 100,
+   "reason": "Armed conflict attacks on ships in the Middle East resulting in a sinking with fatalities.",
+   "title": "Attacks far and wide in Middle East, one of them a sinking with fatalities"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing armed conflict vessel attacks reported in maritime threat zones.",
+   "title": "December 17th sees two more attacks reported by lunchtime"
   }
  ],
  "items": [
@@ -792,6 +832,76 @@
    "story": "eddie-aikau-surf-competition",
    "title": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "india-coal-mine-rescue",
+   "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "panama-canal-gatun-lake-salinity",
+   "title": "Bull Shark in Gatún Lake Signals Growing Salinity Threat to Panama Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-cruises-nirvana-class",
+   "title": "Celebrity Cruises orders its biggest ships ever, the Nirvana class",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "opp-lucan-collision-investigation",
+   "title": "OPP conclude investigation near Lucan, roads reopen",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "yacht-goal-space-light",
+   "title": "Yacht Goal Takes a Fresh Approach to Space and Light",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-20-hinds-county-truck-crash",
+   "title": "Overturned 18-wheeler closes lane on I-20 East in Hinds County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "east-coast-cruise-passenger-overboard",
+   "title": "Police take over search for overboard cruise ship passenger",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "naples-san-gennaro-blood",
+   "title": "San Gennaro’s Blood Stayed Solid at Naples Cathedral. The Abbot Had a Blunt Answer for Worshippers Who Feared a Bad Omen",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "offshore-vessel-news-roundup-dec-2026",
+   "title": "Marine round-up : 18th December 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "i-95-route-10-overpass-damage",
+   "title": "RIDOT partially closes I-95 South to repair Route 10 overpass after tractor-trailer collision",
+   "us": true
   }
  ],
  "morning_sent": false,
