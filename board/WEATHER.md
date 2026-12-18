@@ -1,4 +1,4 @@
-# News board — Fri 18 Dec 10:42 Vilnius
+# News board — Fri 18 Dec 11:11 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,10 +20,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
 - **52** 🇺🇸 📹 **Northeast Ohio lake effect snow** — Heavy bands of lake effect snow hit Northeast Ohio, impacting road conditions around Cleveland, Akron, and Canton.
   - Angle: TRACKING: Heavy Lake Effect Snow Bands Slam Northeast Ohio · Show: snow-covered roads · Next: Winter storm advisory updates
-  - 2 outlets · first report 44 h ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
+  - 2 outlets · first report 45 h ago · [news](https://fox8.com/weather/tracking-bands-of-lake-effect-snow/)
 - **52** 🇺🇸 📹 **Minnesota winter storm snow** — A widespread band of light snow is forecast to hit Minnesota followed by milder air.
   - Angle: Minnesota Weather Authority Alert: Light Snow and Milder Air Incoming · Show: snow storm radar and road footage
-  - 3 outlets · first report 44 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
+  - 3 outlets · first report 45 h ago · YT best: WCCO 6K in 8.1h · [news](https://kstp.com/kstp-news/top-news/minnesota-weather-authority-alert-light-snow-wednesday-afternoon-and-evening/)
 - **51** 🇺🇸 **New Jersey wind power outages** — Thousands of residents in New Jersey were left without power as damaging wind gusts swept across the state.
   - Angle: Thousands Without Power in New Jersey as Strong Wind Gusts Lash State · Show: downed power lines
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JuRTBlNVJ6MW5jSHZoUjc4UEU1Y2E1VUpFSWdwZEFTM2NITzlQVnlsYVU2bXdPMURaOU9uMUIwZGw1WUh1VGhFdUU0SGVzWWlzTjhuOUFvZ1VIU2pvZTBqWVBVMXJBZ095bGFvR2ZQRFdQT2ZiRWpSWHdweTZtdmhQSDlTcElLdHY3cWZLdV82TThnMXNJUFllSndETURYVDFfQWpCMkQ5bjZUMC1USWQ1a0xqcUhT?oc=5)
