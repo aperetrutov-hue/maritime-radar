@@ -1,5 +1,5 @@
 {
- "ai_calls": 101,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Another Oil Tanker Reportedly Hit in Strait of Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to Middle East conflict and tanker attacks",
+   "title": "UAE residents’ update: Tanker attacks, Iran warning and economic impact of Middle East conflict"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on commercial shipping linked to regional conflict off Djibouti",
+   "title": "Two Indian seafarers missing after Dominica-flagged oil vessel sinks off Djibouti"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on vessel off Djibouti condemned by India",
+   "title": "Two Indians feared missing after vessel sinks off Djibouti, India condemns attack"
+  },
+  {
+   "conf": 90,
+   "reason": "Targeting of commercial shipping in conflict zone",
+   "title": "‘Targeting of commercial shipping must end’: India condemns attack off Djibouti coast as 2 nationals go missing | India News"
   }
  ],
  "items": [
@@ -580,6 +600,125 @@
    "story": "town-quay-tragedy-tributes",
    "title": "Tributes to man named by friends after Town Quay tragedy",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "miami-fedex-plane-runway-slip",
+   "title": "NTSB: FedEx MD-11 Overran Ungrooved Miami Runway With No NOTAM In Place",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "east-coast-cruise-passenger-overboard",
+   "title": "Police search shoreline for woman who went overboard from cruise ship off East Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "somali-pirate-attacks-high",
+   "title": "Somali pirate attacks hit two-decade high as Danish Shipping sounds alarm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "mississippi-river-tanker-allision",
+   "title": "NTSB: No distress call before Mississippi Sound crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Woman who went overboard from cruise ship near Mahia remains missing, rāhui in place",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "scarborough-truck-crash-ditch",
+   "title": "Truck crashes into ditch in Scarborough; no injuries reported",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "philippines-coast-guard-christmas-alert",
+   "title": "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ala-wai-harbor-diesel-spill",
+   "title": "Residents report illnesses after diesel spill at Ala Wai harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "portree-rnli-capsized-vessel",
+   "title": "Portree RNLI lifeboat launched to capsized vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "portree-rnli-capsized-vessel",
+   "title": "Boat capsizes in horror conditions off coast of Skye as crew rescued from sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Brazil Suspends Search For 15 Missing Crew Members After Fishing Boat Sinks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Lake team find intact 1880 gunpowder wreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Researchers Identify 1880 Schooner on Lake Superior",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Shipwreck linked to hundreds of oil-covered birds on California coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "glc-live-charity-donation",
+   "title": "GLC Live at 20 Monroe donates $6,000 to local nonprofit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Ponza, hydrofoil sinks after collision: “The challenge now is to recover the wreck”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coast-guard-cocaine-seizure-300000",
+   "title": "US Coast Guard says it has seized over 330,000 pounds of cocaine in Eastern Pacific since August 2025",
+   "us": true
   }
  ],
  "morning_sent": false,
