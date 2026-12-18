@@ -1,5 +1,5 @@
 {
- "ai_calls": 283,
+ "ai_calls": 286,
  "alerts": [],
  "blocked": [
   {
@@ -241,6 +241,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran: Another vessel hits sea mine in Hormuz strait"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial vessel off East Africa linked to regional armed conflict / Houthi threats.",
+   "title": "Saudi-Owned Vessel Attacked Off East Africa"
+  },
+  {
+   "conf": 85,
+   "reason": "Vessel struck by an unknown projectile off the UAE coast amid a surge of regional shipping attacks.",
+   "title": "Vessel Struck by Unknown Projectile Off UAE Coast Amid Surge in Attacks, UKMTO Says"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sinking near the Bab al-Mandeb strait tied to regional Houthi attacks and armed conflict.",
+   "title": "Saudi-linked oil tanker sank near Bab al-Mandeb, 7 missing"
+  },
+  {
+   "conf": 98,
+   "reason": "Escalation of Iranian attacks on international merchant shipping in an active conflict zone.",
+   "title": "Iranian Attacks on Shipping Hit Record Levels"
   }
  ],
  "items": [
@@ -1111,6 +1131,146 @@
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "150-year-old intact shipwreck discovered in the depths of Lake Superior",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "A live-action Attack On Titan movie is on its way — and it has already found the perfect director",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Attack on Titan Officially Returns With New Hollywood Movie From Jurassic World Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Deadline: Warner Bros. Produces Hollywood Live-Action Attack on Titan Film",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Hollywood's 'Attack on Titan' Movie Has a New Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Live-Action 'Attack On Titan' Movie Takes Big Step Forward With Perfect Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "‘Attack on Titan’ Movie Officially Confirmed With ‘Jurassic World 2’ Director",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "'Jurassic World' Director Officially Adaptating 'Attack on Titan' Into a Live-Action Movie",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "titan-quest-2-release",
+   "title": "Titan Quest II Previews 1.0 Release",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Warner Bros’ Attack On Titan Live-Action Movie Lands Director After 10 Years Of Development",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Attack on Titan Gets Live-Action Movie at Warner Bros., Directed by Jurassic World: Fallen Kingdom's J. A. Bayona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Attack on Titan Live-Action Movie Lands Director of $1.3B Jurassic World Sequel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Attack on Titan: J.A. Bayona to direct feature adaptation for Warner Bros.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "'Attack on Titan' gets a Hollywood adaptation with J.A. Bayona at the helm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Attack on Titan Taps Oscar-Nominated Dinosaur Movie Director to Helm Live-Action Adaptation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "goa-shipyard-pollution-control-vessel",
+   "title": "Goa Shipyard completes delivery of second pollution control vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "titan-game-codes",
+   "title": "All The Titan Game Codes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "korean-embassy-pcg-rescue-awards",
+   "title": "Korean Embassy presents Certificates of Appreciation to 15 PCG, other personnel for role in rescuing Korean nationals",
+   "us": false
   }
  ],
  "morning_sent": true,
