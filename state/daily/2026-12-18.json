@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 95,
    "reason": "Tanker attacked and sunk in the Gulf of Aden with missing crew, consistent with Houthi attacks in the region.",
    "title": "Attack sinks tanker in Gulf of Aden, 2 Indians missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker attacks by Iran directly connected to ongoing Middle East armed conflict and shipping blockades.",
+   "title": "Record tanker attacks by Iran sink vessel, wound crew"
   }
  ],
  "items": [
@@ -414,6 +419,90 @@
    "score": 15,
    "story": "american-cruise-lines-kimmswick-stop",
    "title": "American Cruise Lines to make Kimmswick a regular stop on Mississippi River cruises",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sanford-clinic-suv-crash",
+   "title": "Victims identified, no charges filed in East Wind Chinese Restaurant crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dca-mid-air-crash-safety",
+   "title": "LaGuardia Controllers Suspended, Not Fired, After Deadly Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-samudra-prachet-pollution-vessel",
+   "title": "ICG Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dutch-builder-landing-craft-marines",
+   "title": "Dutch builder to supply new landing craft for Netherlands Marine Corps",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "collapsible-shipping-container-tech",
+   "title": "GenFlat & PMAC Successfully Demonstrate Collapsible Shipping Container Tech",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "nextfloat-project-med-wind",
+   "title": "NextFloat Project Secures Horizon Europe “GO” Decision to Deploy X1 Wind",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "dca-mid-air-crash-safety",
+   "title": "LaGuardia crash probe: 2 air traffic controllers suspended, not fired",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dart-accident-ntsb-report",
+   "title": "Federal investigators release report unveiling cause of 2025 DART train fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Rescuers Search for Cruise Passenger Missing Off Hawkes Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanique-uk-tour",
+   "title": "Broadway’s ‘Titaníque’ Announces National Tour for 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "historical-column-remembrance",
+   "title": "Why A WWII Hero Who Survived 47 Days At Sea Returned To Forgive His Captors 🫡(720P_HD)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-cocaine-seizure-300000",
+   "title": "Coast Guard cocaine bust marks historic haul at sea",
    "us": true
   }
  ],

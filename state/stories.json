@@ -8330,32 +8330,34 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T20:10:45+00:00",
+  "brk_at": "2026-12-18T02:41:23+00:00",
   "brk_score": 65,
   "first_seen": "2026-12-17T20:10:45+00:00",
   "headlines": [
-   "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper"
+   "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
+   "Coast Guard cocaine bust marks historic haul at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T20:10:45+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmhOX0poV2FkTU5oRnRZWm9mZHpPa3BoU21RQURkbUxpMHVxTTdGbjNTZkRqQy1UTkNvN1d3b2xJOWRxZS1fbjFtSjFreDQyZ1hwd2w3LWxBMnF3MFNNZUU0Tm9pT2o0U1NFWkVsWE4wVC1xQWk1bXh6QUxHUHZTSklB?oc=5",
-   "published": "2026-12-17T13:54:36+00:00",
-   "title": "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuOE04RGRhUXI0ei1ONUtuVnphbXViNm1ULXpKYWxYR0h6YlJFZUJqcFBYYlRldmFDNE5MdTI3ZW1qU1JsUE02cjNCZ0lIWHEtcDhtMVF3?oc=5",
+   "published": "2026-12-17T23:20:49+00:00",
+   "title": "Coast Guard cocaine bust marks historic haul at sea"
   },
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmhOX0poV2FkTU5oRnRZWm9mZHpPa3BoU21RQURkbUxpMHVxTTdGbjNTZkRqQy1UTkNvN1d3b2xJOWRxZS1fbjFtSjFreDQyZ1hwd2w3LWxBMnF3MFNNZUU0Tm9pT2o0U1NFWkVsWE4wVC1xQWk1bXh6QUxHUHZTSklB?oc=5",
   "names": [],
   "one_line": "The Coast Guard seized over 300,000 pounds of cocaine during Operation Pacific Viper.",
   "recent": [
    {
-    "published": "2026-12-17T13:54:36+00:00",
-    "source": "Yahoo",
+    "published": "2026-12-17T23:20:49+00:00",
+    "source": "Fox News",
     "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "Yahoo"
+   "Yahoo",
+   "Fox News"
   ],
   "title": "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
   "topic": "Coast Guard drug seizure",
@@ -9162,6 +9164,39 @@
   ],
   "title": "Two Cokaliong ro-ro vessels face separate Marina probes over consecutive sea mishaps",
   "topic": "Cokaliong vessels face Marina probes",
+  "us": false
+ },
+ "collapsible-shipping-container-tech": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T02:41:23+00:00",
+  "headlines": [
+   "GenFlat & PMAC Successfully Demonstrate Collapsible Shipping Container Tech"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T02:41:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXZPRGNiVW1ZV3ZKZW41T0NMdVZGZVRNNDQ3NGRrcGlCYV9nTFhWMGpPSElyb3dueC1iVWxKRkNSQy10UVAxT0h6ZVpGZ3NDMEtYMVl2eXZ5aERwNW14ZUJxeTlnQUFYbDRSTTIzZXpkTEJWOFgzMEZMeHRJbkxweGZad2V6STN0NkktekVhOWZDMVhTcldrakVHbmVlMGU1UDY4OGdtNC1mLTBQemlqcG1wUkg?oc=5",
+   "published": "2026-12-18T01:15:30+00:00",
+   "title": "GenFlat & PMAC Successfully Demonstrate Collapsible Shipping Container Tech"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXZPRGNiVW1ZV3ZKZW41T0NMdVZGZVRNNDQ3NGRrcGlCYV9nTFhWMGpPSElyb3dueC1iVWxKRkNSQy10UVAxT0h6ZVpGZ3NDMEtYMVl2eXZ5aERwNW14ZUJxeTlnQUFYbDRSTTIzZXpkTEJWOFgzMEZMeHRJbkxweGZad2V6STN0NkktekVhOWZDMVhTcldrakVHbmVlMGU1UDY4OGdtNC1mLTBQemlqcG1wUkg?oc=5",
+  "names": [],
+  "one_line": "Companies successfully demonstrated new collapsible shipping container technology to improve logistics efficiency.",
+  "recent": [
+   {
+    "published": "2026-12-18T01:15:30+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "GenFlat & PMAC Successfully Demonstrate Collapsible Shipping Container Tech",
+  "topic": "Collapsible shipping container tech",
   "us": false
  },
  "college-gymnast-shooting-verdict": {
@@ -10951,30 +10986,37 @@
   "breaking": false,
   "first_seen": "2026-12-17T16:27:46+00:00",
   "headlines": [
-   "NTSB Determines Probable Cause of 2025 DART Accident"
+   "NTSB Determines Probable Cause of 2025 DART Accident",
+   "Federal investigators release report unveiling cause of 2025 DART train fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T16:27:46+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONjY5M1JvRFNwaXlHVG1vT0ZuOWc0U0U3TFR2TFp4bEhYYVJGQUs2U0tjS21Hc0RkV3RZb0gtb1Q4NzRGZlhIVEFHa3p5R0lXWVQ4VlBNd2ttUmM0bjBFdzlnZlp1eDdBblNhcEFRYmlLZzg2Snc3Z0ZKdUFndjlrdjRQRjNFYUdtTzBzNXV1LWg?oc=5",
-   "published": "2026-12-17T15:07:08+00:00",
-   "title": "NTSB Determines Probable Cause of 2025 DART Accident"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG84TG96Z2RRSEVGWjRZLThXNFNXby1INmNoVW55RTF0NTVGVElicGZaOVRVb002VFUtWlZwellZZW9CcmV6MURVWGRQWnV1ZTZzdjA4NlFJbXY5YlAxY0xKbHgtYjk5dVEtalVzNDRoMTczMGFBSE1mMkZqMmwtdHZnVzJEUElWenh3?oc=5",
+   "published": "2026-12-18T02:29:20+00:00",
+   "title": "Federal investigators release report unveiling cause of 2025 DART train fire"
   },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONjY5M1JvRFNwaXlHVG1vT0ZuOWc0U0U3TFR2TFp4bEhYYVJGQUs2U0tjS21Hc0RkV3RZb0gtb1Q4NzRGZlhIVEFHa3p5R0lXWVQ4VlBNd2ttUmM0bjBFdzlnZlp1eDdBblNhcEFRYmlLZzg2Snc3Z0ZKdUFndjlrdjRQRjNFYUdtTzBzNXV1LWg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG84TG96Z2RRSEVGWjRZLThXNFNXby1INmNoVW55RTF0NTVGVElicGZaOVRVb002VFUtWlZwellZZW9CcmV6MURVWGRQWnV1ZTZzdjA4NlFJbXY5YlAxY0xKbHgtYjk5dVEtalVzNDRoMTczMGFBSE1mMkZqMmwtdHZnVzJEUElWenh3?oc=5",
   "names": [],
-  "one_line": "The NTSB determined the probable cause of the 2025 DART accident in a released report.",
+  "one_line": "Federal investigators have released a report detailing the cause of a previous train fire incident.",
   "recent": [
    {
     "published": "2026-12-17T15:07:08+00:00",
     "source": "Railway Age",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T02:29:20+00:00",
+    "source": "Dallas News",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "Railway Age"
+   "Railway Age",
+   "Dallas News"
   ],
-  "title": "NTSB Determines Probable Cause of 2025 DART Accident",
+  "title": "Federal investigators release report unveiling cause of 2025 DART train fire",
   "topic": "NTSB report on DART accident",
   "us": true
  },
@@ -11184,19 +11226,19 @@
   "eff": 30,
   "first_seen": "2026-12-16T19:07:30+00:00",
   "headlines": [
-   "Safety risks highlighted in wake of ag aircraft crash",
-   "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
    "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
    "Congress passes aviation safety reform bill based on DC midair collision",
    "Congress overwhelmingly passes aviation safety bill prompted by fatal DC collision",
-   "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash"
+   "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash",
+   "LaGuardia Controllers Suspended, Not Fired, After Deadly Crash",
+   "LaGuardia crash probe: 2 air traffic controllers suspended, not fired"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T01:52:36+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2hzcl9DWFJoT1ZyZE9OeWVRR3I0ZjdSTnlzRHhWWHJ5WW9JeTJvbG5vcVBnTHB6VF9uanhpR2RTMXRXRndYUWhtTzhqZzVCQ0xKRGFEUVRCYVhtbEgxamROaWEwZVJLOFgyR19YY3B2X0xxc0I2RXVvVmFNY2FDZlduMklWV1pUeWRLMFlMYTNEbnNLVHNoSk5faEdnTG1EbDdqbHlJaFM0X3R6cDNqUmJOcUpsSW5QZ1RmTzZQQndkamdMNlJyeGowNDFlUQ?oc=5",
-   "published": "2026-12-18T01:34:41+00:00",
-   "title": "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0tpSkJoWXRLUFdkOTZaMTMzS0lWallxY0pxUEZWWDRyYUlkQ2txRE80M01jWjM5cXlZQ0J1UVNiN3p5ZDRrWllWR2tOckR5OU80dlFpVHYzTHVZcFBTdVNNVTR0VHFlNFI3LTdDLTJocHZiRUtvMFI0NkJGV3lmMU9xMnZWa0ZzTzZ4NGdQYjZjdERNNkxpZXpuMmNBblhUMC1v0gGoAUFVX3lxTE1TZ3VRM0RyVC13SGtxY3luVE5fRzhtb1d1Q0Q1MkVxNmxiZHBla0xMSndyaEJNOVI4dDZxR3VQc3NGdXlHazFnVGJUMkZXTEpVS3YzNXMweWNqQTVhU1d4YUlHX2hfUFBxZDRmamlaTm1sdmJnRE55VGJYOVNCVmNwdHh2MmhkM0dFQlg3dVVyeGxkQnl3S3lOTVZPWEZkUkprTVRaSFhoTQ?oc=5",
+   "published": "2026-12-18T02:30:45+00:00",
+   "title": "LaGuardia crash probe: 2 air traffic controllers suspended, not fired"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd09WQVkwSUhtNDNQVXFlZTkzV281Y2hUT3o0SDJ5Y2RZSF9FREVGc3BRLUMxaXdJSG5oeklMNXZDaEZVblpmRjlmWUp6aEw1bHRsZEZHcG1TQlFnNC1uLW9oSnhwNW1jekRCRDBNdlBOa3FSNmhUcjR2UTNEbGdiR1llR3BWTS1VTVYzQzVOM3U2NHNwcW5kZGlkYndJZXpzNXZVZWpZU0IxNHNWYmFiSEJuaw?oc=5",
   "names": [],
@@ -11216,6 +11258,16 @@
     "published": "2026-12-18T01:30:09+00:00",
     "source": "inkl",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T00:43:11+00:00",
+    "source": "Newsmax",
+    "trade": false
+   },
+   {
+    "published": "2026-12-18T02:30:45+00:00",
+    "source": "ABC7 New York",
+    "trade": false
    }
   ],
   "score": 30,
@@ -11225,7 +11277,9 @@
    "MyJoyOnline",
    "Maryland Daily Record",
    "CHAT News Today",
-   "inkl"
+   "inkl",
+   "Newsmax",
+   "ABC7 New York"
   ],
   "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
   "topic": "DCA mid-air crash safety report",
@@ -12266,6 +12320,39 @@
   "topic": "Durban families recount injuries",
   "us": false
  },
+ "dutch-builder-landing-craft-marines": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T02:41:23+00:00",
+  "headlines": [
+   "Dutch builder to supply new landing craft for Netherlands Marine Corps"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T02:41:23+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/ihc-defence-landing-craft-contract",
+   "published": "2026-12-18T02:12:33+00:00",
+   "title": "Dutch builder to supply new landing craft for Netherlands Marine Corps"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/ihc-defence-landing-craft-contract",
+  "names": [],
+  "one_line": "A Dutch builder has been contracted to supply new landing craft designed for rough seas to the Netherlands Marine Corps.",
+  "recent": [
+   {
+    "published": "2026-12-18T02:12:33+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Dutch builder to supply new landing craft for Netherlands Marine Corps",
+  "topic": "New landing craft procurement",
+  "us": false
+ },
  "dutch-containership-sandbank-grounding": {
   "alerted": null,
   "big_sent": false,
@@ -12484,40 +12571,6 @@
   ],
   "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA",
   "topic": "Pursuit ends in taco truck crash",
-  "us": true
- },
- "eastern-iowans-favorite-photos-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T02:13:59+00:00",
-  "headlines": [
-   "Eastern Iowans Share the Stories Behind Their Favorite Photos of 2026 [GALLERY]"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T02:13:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzXzd4dWMxUG1tUWkzNS1Gd1pEQlhFaUl5UTZnVW9zZmVINEJxMlZhRmpGclBCU09qWG03SlRZdi1NQ0tpUzBvMnFhdWIxTnZXUzRzSmJhMGd2aHRYVFUwNg?oc=5",
-   "published": "2026-12-10T14:27:06+00:00",
-   "title": "Eastern Iowans Share the Stories Behind Their Favorite Photos of 2026 [GALLERY]"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzXzd4dWMxUG1tUWkzNS1Gd1pEQlhFaUl5UTZnVW9zZmVINEJxMlZhRmpGclBCU09qWG03SlRZdi1NQ0tpUzBvMnFhdWIxTnZXUzRzSmJhMGd2aHRYVFUwNg?oc=5",
-  "names": [],
-  "one_line": "Eastern Iowans share stories behind their favorite photos of 2026.",
-  "recent": [
-   {
-    "published": "2026-12-10T14:27:06+00:00",
-    "source": "98.1 KHAK",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "98.1 KHAK"
-  ],
-  "title": "Eastern Iowans Share the Stories Behind Their Favorite Photos of 2026 [GALLERY]",
-  "topic": "Eastern Iowans photo gallery",
   "us": true
  },
  "eide-fish-farm-loss-farming-system": {
@@ -17038,25 +17091,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T22:08:21+00:00",
+  "brk_at": "2026-12-18T02:41:23+00:00",
   "brk_score": 75,
   "checked_old": "2026-03-30T07:00:00+00:00",
   "eff": 65,
   "first_seen": "2026-12-17T00:18:54+00:00",
   "headlines": [
-   "Passenger overboard from cruise ship off Hawke's Bay, search underway",
    "Search underway for cruise passenger overboard off Hawke’s Bay",
    "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports",
    "Search continues for person who went overboard from cruise ship near Māhia Peninsula",
    "Mayday calls broadcast overnight in search for person overboard from cruise ship",
-   "Person who went overboard from cruise ship remains missing, rāhui in place"
+   "Person who went overboard from cruise ship remains missing, rāhui in place",
+   "Rescuers Search for Cruise Passenger Missing Off Hawkes Bay"
   ],
   "hot": "hawkes-bay-cruise-passenger-overboard",
-  "last_seen": "2026-12-17T22:08:21+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhCNlAzMTZ2N0o4aWtxZlRTRHg2cS1zWXloSnNtTm5wTHd3MHAtWVpScFRXSUlBR3UwVVJwYjIzY2pfaGlYVkF6b3FuY2htWVJvbUgyXzE3cVBtbnNPc3JqalhFYUVmXzBCYkZRV0U3VG01T3hWa2dQeUF6QThWMVprVVllSmkxLW5rRlUxTndRdWdINGxTMldxUGljZUlEMVVDdXB4bDB2UGdncGZUYnE1ZFBoMm8yWDV1TUlYUzhrM0V0Ukg4Zm9zbk1DSklJVEpJV1VERlYzNUxWdGVSUFQxZGg5OWg2ZmR6UTlHU29HNGc?oc=5",
-   "published": "2026-12-17T22:01:01+00:00",
-   "title": "Person who went overboard from cruise ship remains missing, rāhui in place"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DWFlndHhsbVVRNnRhLTBDQjFQTVZQWHNET3lmeFEtUWZKT2d6dENaNy1jcVNoRExMWEh2cGV2eWJRRVludU8xNUhRUFIyNzlLVHp2SlFyVlBzQVh2R3d0aXpuTG9qLUxqdG5QN0NXTzB4ZHd0V2c?oc=5",
+   "published": "2026-12-18T02:34:19+00:00",
+   "title": "Rescuers Search for Cruise Passenger Missing Off Hawkes Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHpsakFIVXJaMHVMNG5PVUN0YmpxVk5UOFA1SUwwLTU5Q0h0RnFxUk1SdDdnVENPbUpHeW5Bb0NCeE1Ka3huZVJDUDRQbmpQN3FzQ3Z6TXctNm9LRlJvVi1ncVJoZi1adk5hMWlDd3UxVkVzWW5FVXRHWE93UlVpX1lpSjJ4LVVwSVlNVk1zU1pCOUNzYW1hbWl5MklrRF9NbFHSAbIBQVVfeXFMTklmZ2l4VGlJV25XR016V3JJT0hMWTlrNGRsNUNnWkRCd3ExWTZEX1VXWHBWR3hUUWNDa3E0SjBYLVRpTXlZa3h0Q1FXaGpqM0NaaUszNUJkLUFXSGZldTh2WnVGMnJlYUFTV21xZ0tGUzYyNk13TGJ3ZUh4NGdEa3ZRdUJsOTNxOHZWeWU1TkRqdzJXSXRyd21GV0JFU2ZMdV9rWFZUTFFadU5hWmVPdFgxQQ?oc=5",
   "names": [],
@@ -17081,6 +17134,11 @@
     "published": "2026-12-17T22:01:01+00:00",
     "source": "NZ Herald",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T02:34:19+00:00",
+    "source": "www.suaralandak.co.id",
+    "trade": false
    }
   ],
   "score": 75,
@@ -17090,7 +17148,8 @@
    "1News",
    "Indian Weekender",
    "People.com",
-   "RNZ"
+   "RNZ",
+   "www.suaralandak.co.id"
   ],
   "started": "2026-03-30T07:00:00+00:00",
   "title": "Search underway for cruise passenger overboard off Hawke’s Bay",
@@ -17503,49 +17562,6 @@
   "topic": "Highway traffic accident response",
   "us": true
  },
- "historic-el-nino-forecast": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-10T15:23:49+00:00",
-  "headlines": [
-   "Historic El Niño to Peak Within Two Months, US Forecasters Say",
-   "Record El Niño Triggers Extreme Floods, Drought And Heat Worldwide",
-   "From California to the Amazon: How the strongest El Niño on record is hitting the world"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T02:33:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtbXByZnFYWlZMZTZYZG1tdV8yR3o1T1REOUNENXA0SFY1UXNLWjduNmVaNEpNbk1kV2pJcGQ3djVvSUFkaTRMemwwZ3owaVM5VVN2MzJlZkdLYnVJaWJkcThXczlIX0E0ZHR0aWhzZVlSZmE0ZkZiOGpxSWlhYm8?oc=5",
-   "published": "2026-12-10T19:08:44+00:00",
-   "title": "From California to the Amazon: How the strongest El Niño on record is hitting the world"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtbXByZnFYWlZMZTZYZG1tdV8yR3o1T1REOUNENXA0SFY1UXNLWjduNmVaNEpNbk1kV2pJcGQ3djVvSUFkaTRMemwwZ3owaVM5VVN2MzJlZkdLYnVJaWJkcThXczlIX0E0ZHR0aWhzZVlSZmE0ZkZiOGpxSWlhYm8?oc=5",
-  "names": [],
-  "one_line": "A report outlines how the strongest El Niño on record is impacting regions from California to the Amazon.",
-  "recent": [
-   {
-    "published": "2026-12-10T18:05:07+00:00",
-    "source": "ABP Live English",
-    "trade": false
-   },
-   {
-    "published": "2026-12-10T19:08:44+00:00",
-    "source": "NewsCord",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Bloomberg.com",
-   "ABP Live English",
-   "NewsCord"
-  ],
-  "title": "From California to the Amazon: How the strongest El Niño on record is hitting the world",
-  "topic": "Historic El Nino forecast",
-  "us": true
- },
  "historic-pedicab-tour": {
   "alerted": null,
   "big_sent": false,
@@ -17726,18 +17742,19 @@
   "breaking": false,
   "first_seen": "2026-12-18T01:04:04+00:00",
   "headlines": [
-   "SLATTERY: The right time to remember"
+   "SLATTERY: The right time to remember",
+   "Why A WWII Hero Who Survived 47 Days At Sea Returned To Forgive His Captors 🫡(720P_HD)"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDYydHhsYklYTllwQTN2SHBYOC14R3VCMURFR2ZYTy1mWTN1VWRqa3Y3a2FUeU00OXlRaU5aT1dZT0dYVWZVajJFOTV0VlY5dlBGYVg3T2JwRFVuay1xS1g1blRmS1FlaHJ0blR2MzRBT0tfRC1XaGE3YkxFYmU0MmZ2WFAwdnVGNDVYVmJzUkYybE82YWlFTTVvbUpfNWNETmxnVjRuc2JKQXFwQ3ZDQW00eUpFRkxTRkJndw?oc=5",
    "published": "2026-12-18T00:30:00+00:00",
    "title": "SLATTERY: The right time to remember"
   },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDYydHhsYklYTllwQTN2SHBYOC14R3VCMURFR2ZYTy1mWTN1VWRqa3Y3a2FUeU00OXlRaU5aT1dZT0dYVWZVajJFOTV0VlY5dlBGYVg3T2JwRFVuay1xS1g1blRmS1FlaHJ0blR2MzRBT0tfRC1XaGE3YkxFYmU0MmZ2WFAwdnVGNDVYVmJzUkYybE82YWlFTTVvbUpfNWNETmxnVjRuc2JKQXFwQ3ZDQW00eUpFRkxTRkJndw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQmVuNURITkhycGQ1MGdPajV4SzdwRTdrMGExVTN5ck1Ta3d4Nlc0TnNEZ2JRWE5PeU1mcFN4NHUyRVBCOEE0YWJwQWJfTnc1eVVfQnU4akc1bHkzZmU1LUdINVEyUDctdGlNUnRIMkJoWHNpS2VFU0VUUTcxaUlXQVB1LUVJQ3J0Rm5NR0FvQjhjZlRwRldiYnJtVEE0SmU1Uy16VENMaW5tVG1hR2tEWkNsLVU0eUJsd2dyRC0yRWJPazNFS1RSTnQ2QUVIVEh5djlSUDFsRFczSHQwNEFN?oc=5",
   "names": [],
-  "one_line": "A local opinion column reflects on the historical significance of remembrance.",
+  "one_line": "A historical profile highlights a World War II hero who survived weeks at sea and later forgave his captors.",
   "recent": [
    {
     "published": "2026-12-18T00:30:00+00:00",
@@ -17745,11 +17762,12 @@
     "trade": false
    }
   ],
-  "score": 5,
+  "score": 30,
   "sources": [
-   "Herald-Zeitung"
+   "Herald-Zeitung",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "SLATTERY: The right time to remember",
+  "title": "Why A WWII Hero Who Survived 47 Days At Sea Returned To Forgive His Captors 🫡(720P_HD)",
   "topic": "Local historical column",
   "us": true
  },
@@ -19687,14 +19705,15 @@
   "breaking": false,
   "first_seen": "2026-12-17T20:10:45+00:00",
   "headlines": [
-   "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel"
+   "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
+   "ICG Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T20:10:45+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3VXQURpY2RaNVhsVG5JS2U2aWJUVXc0RDJjTFF2ajhwemJpMDlwM21TaWpKWUN4djdtbkM4NWJUUGdueHNjM0F2Sy1ndE50bnpiTWZBZURFTFEzTXVPRHRkbENjV180Z2liekZYNFRpMEZjWkJsUl96Vjc0aHhTNmxxeHhHU3puTUpmUHFaa09LN1MtQWk0NEVFU19KVHd6UlNQcFR2ZFFETzctSHFWaHhnallsMnZtMl8tTmkySW40Rm5TYVBFZNIBzgFBVV95cUxNWGdjeDZHb2lLbTNvTlNhVjY2Znh2dWRXYzRPT1RjRUlDdk04cDROdXZmZzlLMDl1akdXd2ZVU0lzZUs1T0g4YzQ1c1ZWeXBDdE5kLWVQNlJzdzMzUW9pQVNydXpjUmpUNzVSMm1RLWNCQm5McmZqVE5mMG1XNm5hSVRwUkptOU8tMlNIdmp5TE5pU1FmM2JNUVdBT3NjSDdza0RqanlHV3lQRFZYbVFYWVVUN0NkYXdMQnhxeTZINjZqcWNxa1VoZ3NWU1BNUQ?oc=5",
-   "published": "2026-12-17T18:26:53+00:00",
-   "title": "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVG8zaXQ4LWpabkVjekoxeU53MlhQWW5lOHZWdzZUdlItZXh1NFBCUWppcG9INnZudnlJSDZabG9WTFdkWDMwNnJqd0dsRzllVzNVUVpaTHpWeS1ybnlVRG1zS0hRekxlc1lrckpTcW1yaFZ3OHo0YllQZmV5Mmo2alhJOE5LSUw5ODVQU2c4dlM1Z3JPTlRoRFhkcFhJelMxaWVzSVlGYUVrb1FCRHQzejk1VUI1amRCeENoUWFB0gHDAUFVX3lxTE1PNzljbVpjdHloY2daSUdpdi1lSEhIQUhQUWh6RVZ0cy1qX3ExNy0xZXg2MHdIc1dMRkN0RTg2cmFLMWNsN3NOR1JDWlc4RzVkRU5Ucm9HZjktZEd6WnVpRTBSbHpuRTRNYVZhV2hYTWRtTkgxVFQyREhqRHRndG0zM2ZzZE5UbXVEZWw2a0k4WkpOMm9URWJhZkFEV2Q5UWxvVTZwLUpGamZXeHhMLV9HclBJWndpWXhpYWlKb2txbTVFUQ?oc=5",
+   "published": "2026-12-18T02:16:03+00:00",
+   "title": "ICG Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'"
   },
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3VXQURpY2RaNVhsVG5JS2U2aWJUVXc0RDJjTFF2ajhwemJpMDlwM21TaWpKWUN4djdtbkM4NWJUUGdueHNjM0F2Sy1ndE50bnpiTWZBZURFTFEzTXVPRHRkbENjV180Z2liekZYNFRpMEZjWkJsUl96Vjc0aHhTNmxxeHhHU3puTUpmUHFaa09LN1MtQWk0NEVFU19KVHd6UlNQcFR2ZFFETzctSHFWaHhnallsMnZtMl8tTmkySW40Rm5TYVBFZNIBzgFBVV95cUxNWGdjeDZHb2lLbTNvTlNhVjY2Znh2dWRXYzRPT1RjRUlDdk04cDROdXZmZzlLMDl1akdXd2ZVU0lzZUs1T0g4YzQ1c1ZWeXBDdE5kLWVQNlJzdzMzUW9pQVNydXpjUmpUNzVSMm1RLWNCQm5McmZqVE5mMG1XNm5hSVRwUkptOU8tMlNIdmp5TE5pU1FmM2JNUVdBT3NjSDdza0RqanlHV3lQRFZYbVFYWVVUN0NkYXdMQnhxeTZINjZqcWNxa1VoZ3NWU1BNUQ?oc=5",
   "names": [
@@ -19706,11 +19725,17 @@
     "published": "2026-12-17T18:26:53+00:00",
     "source": "India Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-18T02:16:03+00:00",
+    "source": "ETV Bharat",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "India Today"
+   "India Today",
+   "ETV Bharat"
   ],
   "title": "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
   "topic": "India pollution control vessel induction",
@@ -28585,6 +28610,39 @@
   "topic": "New European river cruise routes",
   "us": true
  },
+ "nextfloat-project-med-wind": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-18T02:41:23+00:00",
+  "headlines": [
+   "NextFloat Project Secures Horizon Europe “GO” Decision to Deploy X1 Wind"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-18T02:41:23+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/nextfloat-project-secures-horizon-europe-go-decision-to-deploy-x1-wind",
+   "published": "2026-12-18T01:10:43+00:00",
+   "title": "NextFloat Project Secures Horizon Europe “GO” Decision to Deploy X1 Wind"
+  },
+  "link": "https://maritime-executive.com/article/nextfloat-project-secures-horizon-europe-go-decision-to-deploy-x1-wind",
+  "names": [],
+  "one_line": "The NextFloat Project has received approval to deploy a full-scale floating wind platform in the Mediterranean Sea.",
+  "recent": [
+   {
+    "published": "2026-12-18T01:10:43+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "NextFloat Project Secures Horizon Europe “GO” Decision to Deploy X1 Wind",
+  "topic": "Floating wind platform project",
+  "us": false
+ },
  "nigerian-soccer-player-dies-canada": {
   "alerted": null,
   "big_sent": false,
@@ -29462,40 +29520,6 @@
   ],
   "title": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations",
   "topic": "NTSB Flight 5342 briefing",
-  "us": true
- },
- "ntsb-hawkins-field-plane-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-11T02:33:27+00:00",
-  "headlines": [
-   "NTSB releases preliminary report on fatal plane crash at Hawkins Field"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T02:33:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORllQY3pZZDE5RGJtQ0s3VWNFT0R5X0lyRkM5NmJnVk0xRTNIa3NxekhwOEVhdlNSeWVpWjczMV8xNzNQTTRLWU5DT3JVbTJuenNTUG5XUGpidEE3YTZhTWs4RTJ6SzlOOFk2SWxERjZsY1BTcFdIUWkzY0k4eHRxeU5hdE9jbGpkOU5pQlJwUFktNHZrRWs4aTVzbDdKNE94UDNONWR6UHRnUWxo0gGyAUFVX3lxTE9XWUF0Rmt3ODBZRGJWM3VTUGZNNlJNejAtNC03MWtjNElYa2x3dWl4TDJkNHJnUjZEVXBWakJhdUtrX2FGTWJpYU5ZcTlOWnBYdmZ1RjFMZDZaRXVHVVlkTzZOVlVzWEppeWZDWUFDaUZaMWVNb0lfaG5SalI5VUM1eW12WjBMaEp3REN5RVJhd0lUODZPSjBlajdfWnFHUEdSSVVsY0Y5MEtCRHNMZGVsNmc?oc=5",
-   "published": "2026-12-10T16:30:52+00:00",
-   "title": "NTSB releases preliminary report on fatal plane crash at Hawkins Field"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORllQY3pZZDE5RGJtQ0s3VWNFT0R5X0lyRkM5NmJnVk0xRTNIa3NxekhwOEVhdlNSeWVpWjczMV8xNzNQTTRLWU5DT3JVbTJuenNTUG5XUGpidEE3YTZhTWs4RTJ6SzlOOFk2SWxERjZsY1BTcFdIUWkzY0k4eHRxeU5hdE9jbGpkOU5pQlJwUFktNHZrRWs4aTVzbDdKNE94UDNONWR6UHRnUWxo0gGyAUFVX3lxTE9XWUF0Rmt3ODBZRGJWM3VTUGZNNlJNejAtNC03MWtjNElYa2x3dWl4TDJkNHJnUjZEVXBWakJhdUtrX2FGTWJpYU5ZcTlOWnBYdmZ1RjFMZDZaRXVHVVlkTzZOVlVzWEppeWZDWUFDaUZaMWVNb0lfaG5SalI5VUM1eW12WjBMaEp3REN5RVJhd0lUODZPSjBlajdfWnFHUEdSSVVsY0Y5MEtCRHNMZGVsNmc?oc=5",
-  "names": [],
-  "one_line": "The NTSB released a preliminary report on a fatal plane crash at Hawkins Field.",
-  "recent": [
-   {
-    "published": "2026-12-10T16:30:52+00:00",
-    "source": "WJTV",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WJTV"
-  ],
-  "title": "NTSB releases preliminary report on fatal plane crash at Hawkins Field",
-  "topic": "Hawkins Field plane crash",
   "us": true
  },
  "ntsb-historical-accident-report": {
@@ -30437,43 +30461,6 @@
   "topic": "Ocracoke Hatteras ferry dredging",
   "us": true
  },
- "ode-to-my-father-sequel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T02:13:59+00:00",
-  "headlines": [
-   "Hit Film 'Ode to My Father' Returns for Sequel Starring Lee Sung-min & Kang Haneul, Set for January 2027 Release"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T02:13:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUjluQW5vN3BJbXRRR0xvRkREajZJUHdFQkczUEYwa2o1R1pyUEw0dEpxWTRpc3ROTUkxMzJnZGNCdUlhd1FDQXprZ0pyTDdmbFphelViOWhjZFEtREhfMjF4aVBWYmtOX2N4NmFfMVlIM3NlSlR2ekFHN3Z0RkNRZjM0dTU3ZE5vUlVtZ0dWcThwSU9DRDJrMEdqUDNZbkQ0SzVKTzl3WGF4V0YyXzR2MW50VGhCOVpXaVhPOVMzNEhzb016clMtVl9saUJZUm10dkJORm5kRTZZUQ?oc=5",
-   "published": "2026-12-11T00:30:00+00:00",
-   "title": "Hit Film 'Ode to My Father' Returns for Sequel Starring Lee Sung-min & Kang Haneul, Set for January 2027 Release"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUjluQW5vN3BJbXRRR0xvRkREajZJUHdFQkczUEYwa2o1R1pyUEw0dEpxWTRpc3ROTUkxMzJnZGNCdUlhd1FDQXprZ0pyTDdmbFphelViOWhjZFEtREhfMjF4aVBWYmtOX2N4NmFfMVlIM3NlSlR2ekFHN3Z0RkNRZjM0dTU3ZE5vUlVtZ0dWcThwSU9DRDJrMEdqUDNZbkQ0SzVKTzl3WGF4V0YyXzR2MW50VGhCOVpXaVhPOVMzNEhzb016clMtVl9saUJZUm10dkJORm5kRTZZUQ?oc=5",
-  "names": [
-   "Lee Sung-min",
-   "Kang Haneul"
-  ],
-  "one_line": "The hit film Ode to My Father returns for a sequel set for January 2027 release.",
-  "recent": [
-   {
-    "published": "2026-12-11T00:30:00+00:00",
-    "source": "SBS Star",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SBS Star"
-  ],
-  "title": "Hit Film 'Ode to My Father' Returns for Sequel Starring Lee Sung-min & Kang Haneul, Set for January 2027 Release",
-  "topic": "Ode to My Father sequel",
-  "us": false
- },
  "odisha-anugola-road-accident": {
   "alerted": null,
   "big_sent": false,
@@ -30610,40 +30597,6 @@
   "title": "More than 300 Oiled Birds Recovered from Monterey to Bodega Bay",
   "topic": "Oiled birds recovered along California coast",
   "us": true
- },
- "okay-madam-production-briefing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-11T02:13:59+00:00",
-  "headlines": [
-   "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-11T02:13:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZkdyTS04bi1Iam1zeFhRNEV3RncxZ2JoOWRXVmFXT0ZNNXZ4azg3c2E1N2VlUm9uTnUzb1gxVEM3eGNLaWw1ZDZMbktPSVdPRDdsS3dSS0VaTHZueVR3ZmdNYjVrY3lTcVdYQmJtOGFNXzRIOUpVMUZlRnU5T1F2OFZzeFE2NnJtRE93Q2syQ0dYYkxtel9ZX2JwUFpQYV96NDI2OS1B?oc=5",
-   "published": "2026-12-11T00:53:00+00:00",
-   "title": "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZkdyTS04bi1Iam1zeFhRNEV3RncxZ2JoOWRXVmFXT0ZNNXZ4azg3c2E1N2VlUm9uTnUzb1gxVEM3eGNLaWw1ZDZMbktPSVdPRDdsS3dSS0VaTHZueVR3ZmdNYjVrY3lTcVdYQmJtOGFNXzRIOUpVMUZlRnU5T1F2OFZzeFE2NnJtRE93Q2syQ0dYYkxtel9ZX2JwUFpQYV96NDI2OS1B?oc=5",
-  "names": [],
-  "one_line": "The cast of Okay! Madam gathers for an online production briefing.",
-  "recent": [
-   {
-    "published": "2026-12-11T00:53:00+00:00",
-    "source": "SBS Star",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SBS Star"
-  ],
-  "title": "[Throwback] Cast of 'Okay! Madam' Gathers for Online Production Briefing",
-  "topic": "Okay Madam production briefing",
-  "us": false
  },
  "oklahoma-taser-citation-thrown-out": {
   "alerted": null,
@@ -35256,22 +35209,30 @@
   "breaking": true,
   "first_seen": "2026-12-18T01:52:36+00:00",
   "headlines": [
-   "SUV crashes into Sanford clinic; worker injured, driver cited, officials say"
+   "SUV crashes into Sanford clinic; worker injured, driver cited, officials say",
+   "Victims identified, no charges filed in East Wind Chinese Restaurant crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T01:52:36+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWVRxWjVUdllTQ1N3SVFGemxTSG42bXAxMURPb3BvTHVTcXctWmFqaUJVYlpBZDBiU1VBX3pDcXNEUkdIdl80ZkgyYThEV1dUaElpNUhnWXVVSW1Ocl9oS1lISnNNS1pSSUdfaHJKM2pseWJKMkVwc1J1X2F1MER3SWJFLWpRQjVKNXRSTXZGTUNSMVZ5aFBXWFZHSE1WNE93bFdjQjZyZEdvaGpxTGY5QkgxVHhCMXYyVGV5MUczbzQ0T1FHeXUwa1Fza2NOTE1pNUdoYg?oc=5",
-   "published": "2026-12-17T13:44:30+00:00",
-   "title": "SUV crashes into Sanford clinic; worker injured, driver cited, officials say"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2lJc3lrNVNSUlFkeDNGamtJVUZsQU93SGQtekZLNDhRSFhzRF9GNFRCNmdvVDVObHlMbmpPZXZXb1B2ZHVxSUtVZ3pVSW10Q0hKY0hCaHF2R3Ntd2xocmxYNFg4aktSbHRRMUF1M0NNRkhHdnA3MXVHYW1EZ1kzVmhXelJ4RVhuQmc2eVUzbS1tNUQyWmFocm1lQXZhWkk?oc=5",
+   "published": "2026-12-17T19:19:59+00:00",
+   "title": "Victims identified, no charges filed in East Wind Chinese Restaurant crash"
   },
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWVRxWjVUdllTQ1N3SVFGemxTSG42bXAxMURPb3BvTHVTcXctWmFqaUJVYlpBZDBiU1VBX3pDcXNEUkdIdl80ZkgyYThEV1dUaElpNUhnWXVVSW1Ocl9oS1lISnNNS1pSSUdfaHJKM2pseWJKMkVwc1J1X2F1MER3SWJFLWpRQjVKNXRSTXZGTUNSMVZ5aFBXWFZHSE1WNE93bFdjQjZyZEdvaGpxTGY5QkgxVHhCMXYyVGV5MUczbzQ0T1FHeXUwa1Fza2NOTE1pNUdoYg?oc=5",
   "names": [],
   "one_line": "An SUV crashed into a Sanford clinic, resulting in a worker injury and a citation for the driver.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-17T19:19:59+00:00",
+    "source": "WWAYTV3",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "WWAYTV3"
   ],
   "title": "SUV crashes into Sanford clinic; worker injured, driver cited, officials say",
   "topic": "SUV crashes into clinic",
@@ -40777,32 +40738,39 @@
   "breaking": false,
   "first_seen": "2026-12-17T19:02:46+00:00",
   "headlines": [
-   "Titaníque announces more dates for first UK tour"
+   "Titaníque announces more dates for first UK tour",
+   "Broadway’s ‘Titaníque’ Announces National Tour for 2027"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T19:02:46+00:00",
+  "last_seen": "2026-12-18T02:41:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SMnRQbV9scUV5RUt2djBXVkl1bmdyWDIwVzZJUUJ6dVZxZnJ3TE5YWXhQY01oSy1VYlg3MnBUaHIwU1RLZkRYYjVuNFBJLTM2bDZjQ0dER0VITWc?oc=5",
    "published": "2026-12-17T18:56:20+00:00",
    "title": "Titaníque announces more dates for first UK tour"
   },
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SMnRQbV9scUV5RUt2djBXVkl1bmdyWDIwVzZJUUJ6dVZxZnJ3TE5YWXhQY01oSy1VYlg3MnBUaHIwU1RLZkRYYjVuNFBJLTM2bDZjQ0dER0VITWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS2x0VjhmWG9IdUxvdXhJUGRSb2pGajNhNWdSN1dEektWcVlhZ01ZVU5YYmdfMF91N0RfdWdWU2NLbFkzTGdqLWdiaS1kMFFZd1Q5N0h5YW1MVUVtbnRNVDgzZU1ybHM2S20xdUtMNHN2dDBPRlNERkdQc1RkSDhvWnpuVzJTTFZzblZZb1VhQ2gzZw?oc=5",
   "names": [],
-  "one_line": "The theatrical production Titaníque has announced more dates for its upcoming UK tour.",
+  "one_line": "The Broadway musical comedy 'Titaníque' has announced its upcoming national tour dates for 2027.",
   "recent": [
    {
     "published": "2026-12-17T18:56:20+00:00",
     "source": "ATV Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-17T18:19:28+00:00",
+    "source": "TicketNews",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "ATV Today"
+   "ATV Today",
+   "TicketNews"
   ],
-  "title": "Titaníque announces more dates for first UK tour",
+  "title": "Broadway’s ‘Titaníque’ Announces National Tour for 2027",
   "topic": "Titanique musical UK tour",
-  "us": false
+  "us": true
  },
  "tivat-russian-owned-ship-sinks": {
   "alerted": null,
