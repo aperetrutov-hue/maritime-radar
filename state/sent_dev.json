@@ -3583,6 +3583,18 @@
     "plant",
     "rose",
     "toll"
+   ],
+   [
+    "16",
+    "1700",
+    "arms",
+    "authoritie",
+    "death",
+    "explosion",
+    "factory",
+    "injured",
+    "raised",
+    "toll"
    ]
   ],
   "at": "2026-12-19T08:50:14+00:00",
@@ -3590,6 +3602,7 @@
    "iskra",
    "prva",
    "serbia",
+   "serbian",
    "serbias"
   ],
   "key": "serbia-explosives-factory-blast-death-toll-16",
@@ -3784,5 +3797,30 @@
    "year"
   ],
   "what": "A 136-year-old water main break caused a massive sinkhole in Brooklyn's Sunset Park, forcing the evacuation of four buildings and shifting a leaning structure."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-19T17:55:55+00:00",
+  "id": [
+   "canada",
+   "convicted",
+   "russia"
+  ],
+  "key": "missing-hacker-plane-found-canada-russia",
+  "kind": "arrest",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "canada",
+   "convicted"
+  ],
+  "tk": [
+   "escaped",
+   "fugitive",
+   "hacker",
+   "indicate",
+   "successfully"
+  ],
+  "what": "The plane of a convicted fugitive hacker was found in Canada as reports indicate he successfully escaped to Russia."
  }
 ]

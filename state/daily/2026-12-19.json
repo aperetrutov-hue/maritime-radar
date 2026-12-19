@@ -1,5 +1,5 @@
 {
- "ai_calls": 384,
+ "ai_calls": 391,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran escalates ship attacks beyond the Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships"
+  },
+  {
+   "conf": 100,
+   "reason": "A Panama-flagged tanker was hit by a drone in the Black Sea during ongoing armed conflict.",
+   "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
   }
  ],
  "items": [
@@ -1982,6 +1992,27 @@
    "score": 0,
    "story": "curling-match-final-result",
    "title": "Draw 1: Kyle Waddell 5, Joel Retornaz 6 (Final)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "liverpool-titanic-exhibition",
+   "title": "Permanent Titanic exhibition coming to Liverpool with £14.50 tickets",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "royal-princess-world-cruise",
+   "title": "Original Royal Princess Sets Sail On A 149-Day World Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "historic-shipwreck-discovered-intact",
+   "title": "Ship that sank 146 years ago found intact",
    "us": false
   }
  ],

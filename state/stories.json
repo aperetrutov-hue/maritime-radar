@@ -13610,7 +13610,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 211,
+    "hours": 212,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.0,
@@ -17280,44 +17280,6 @@
   "topic": "Highway 1 bridge crash",
   "us": true
  },
- "highway-33-gustine-fatal-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T04:52:29+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-12T04:52:29+00:00",
-  "headlines": [
-   "Head-on crash on Highway 33 claims one life south of Gustine",
-   "\"Warraq Disaster\": Court Renews Detention of Driver in Deadly Highway Crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T17:35:49+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bE1xWEp3N1gxMWpCMHFjb1NDVFYtVTZzemdILXNRNVdMZ0FiZ3VMbkhiem84UVdOb1FiX2VRRExxMzROclQ3UzRUMk9YNGZibFZDUg?oc=5",
-   "published": "2026-12-12T17:08:23+00:00",
-   "title": "\"Warraq Disaster\": Court Renews Detention of Driver in Deadly Highway Crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWh4bnZCRWtMbHYwaEVQR3J6MjJfMUxYQms3VGlNN0piVlNSMVluYmJjWXVEaldYeDZuZWhxYUFHR1JNbEI0b3dWbG1XZGd1V1hxb3pvYnZhSF85anhBd3B4bzRNS2RRX1RHdWRfWmFLV3cwaXJFSll6VE9ycmFPWDlNZk45d3F2c25wQTJUSVZZLWVoQVFVZ181R3JSdnNtUFo0RWdsTnQ?oc=5",
-  "names": [],
-  "one_line": "A head-on crash on Highway 33 south of Gustine resulted in one fatality.",
-  "recent": [
-   {
-    "published": "2026-12-12T17:08:23+00:00",
-    "source": "Yemen Online",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "Yemen Online"
-  ],
-  "title": "Head-on crash on Highway 33 claims one life south of Gustine",
-  "topic": "Highway 33 fatal crash",
-  "us": true
- },
  "highway-544-traffic-crash": {
   "alerted": null,
   "big_sent": false,
@@ -17648,6 +17610,41 @@
   "title": "150-year-old shipwreck discovered during search for another wreckt",
   "topic": "19th-century shipwreck artifact discovery",
   "us": true
+ },
+ "historic-shipwreck-discovered-intact": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T17:55:55+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-19T17:55:55+00:00",
+  "headlines": [
+   "Ship that sank 146 years ago found intact"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T17:55:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52N3Y5RXBJdk9XSGg5TUpuSEFzWHA4X3lqUG4zVm5BX0xhZmY1amZBb1AxM2lrR3dJWEhvdHVVaTZZc3d5bDN1QXdRVUlLOWJsWEpnR0xsYWNVZlo3VXdhUTdCMkVtT2hERUFCY25idTl6U2Qxdkh3Zm1tRThjdw?oc=5",
+   "published": "2026-12-19T08:15:00+00:00",
+   "title": "Ship that sank 146 years ago found intact"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52N3Y5RXBJdk9XSGg5TUpuSEFzWHA4X3lqUG4zVm5BX0xhZmY1amZBb1AxM2lrR3dJWEhvdHVVaTZZc3d5bDN1QXdRVUlLOWJsWEpnR0xsYWNVZlo3VXdhUTdCMkVtT2hERUFCY25idTl6U2Qxdkh3Zm1tRThjdw?oc=5",
+  "names": [],
+  "one_line": "A shipwreck that sank 146 years ago has been discovered remarkably intact.",
+  "recent": [
+   {
+    "published": "2026-12-19T08:15:00+00:00",
+    "source": "AzEdu.az",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "AzEdu.az"
+  ],
+  "title": "Ship that sank 146 years ago found intact",
+  "topic": "Historic shipwreck found intact",
+  "us": false
  },
  "historic-shipwreck-discovery-jet-search": {
   "alerted": null,
@@ -23888,19 +23885,19 @@
   "eff": 43,
   "first_seen": "2026-12-18T09:21:29+00:00",
   "headlines": [
-   "Titanic treasures to go on show as new Liverpool exhibition opens in January",
    "Titanic Exhibition Liverpool to open permanent attraction on city’s waterfront",
    "Titanic Belfast delivers £5.36m profit as revenues rise to £24.86m",
    "New Titanic exhibition featuring 250 artefacts to open in Liverpool",
    "VFX Voice looks back at the visual effects of Titanic on its thirtieth anniversary",
-   "‘Titanic’: Kathy Bates and the gruelling reality of filming a Hollywood blockbuster"
+   "‘Titanic’: Kathy Bates and the gruelling reality of filming a Hollywood blockbuster",
+   "Permanent Titanic exhibition coming to Liverpool with £14.50 tickets"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T17:55:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDJPLWdlMFVfbkR4bFU4dUlDb05xaFBMY0h4TUxLWmpiUUJ2VFFEVU44bVgyNFR1cllGaUpTTU51R1N2NVFPR0E3aTFQY2ZKS0psWmc2WEpGdktGU0Z1RThlX2tFTnFNZkUwQXpITkk5UWNDYjl2Y0NzVGJ1cU13ZUd0QUdGN3BfMVlUcnBLV05aRm9KMVh0MnZUWWRtZHdUWDNvOA?oc=5",
-   "published": "2026-12-19T05:00:00+00:00",
-   "title": "‘Titanic’: Kathy Bates and the gruelling reality of filming a Hollywood blockbuster"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUh2N2xYem1RLUE2dElXNmNvYmdIaXp5WGhsaDk1TEp5NEJpY0UtVUtHc3luSUxzOTIzVHlpNGxHcklubEJVOTEzTU83UGlmaEQ3MGt1QTItZFZDQzhXcjZFNlpsWUNDNWp1akd6UGE4am1lZWtrV1NQRkFqcHRHYWFGMWhBY1dLNmxNT21UdzVXcGwwbExvbHhPMlhjLTZJSGFBdXZsUU80XzFmR1E?oc=5",
+   "published": "2026-12-19T17:30:00+00:00",
+   "title": "Permanent Titanic exhibition coming to Liverpool with £14.50 tickets"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDdoM2drN18xWk0tNXh4c2o0NHpvN0RfcEVkRWtNS19BbERvRUY5Q0xCVEM0enBTamVGZktOVGhFVF9RMEI4NHdNNjRfS0I0Y0NmV0FpcW5KSGpkZ1RIU1lFbHR0ZkdLMFRwaHI5WWtrRjZ3ZWE3SVdUZTdwcGJmN1VJaGhnR0xaQ1JMT2NlOGJIdy1Oak4tQk1NM21WVzhWYVpaMzlvLXJjYkdp?oc=5",
   "names": [
@@ -23911,13 +23908,8 @@
   "one_line": "Titanic Exhibition Liverpool opens a permanent attraction on the city's waterfront.",
   "recent": [
    {
-    "published": "2026-12-18T23:18:09+00:00",
-    "source": "Foro3D",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T05:00:00+00:00",
-    "source": "Far Out Magazine",
+    "published": "2026-12-19T17:30:00+00:00",
+    "source": "Liverpool Echo",
     "trade": false
    }
   ],
@@ -30602,7 +30594,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 172,
+    "hours": 173,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32520,12 +32512,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 89,
+    "hours": 90,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.0,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 126692
+    "views": 127040
    }
   ]
  },
@@ -35676,6 +35668,39 @@
   ],
   "title": "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony",
   "topic": "Passenger reports influencer feeding seagulls",
+  "us": true
+ },
+ "royal-princess-world-cruise": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T17:55:55+00:00",
+  "headlines": [
+   "Original Royal Princess Sets Sail On A 149-Day World Cruise"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T17:55:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuOURfUUt4aEhMcktNNldfZFB6V05TS2ZSZDZPaHViMGtTZVBDRHk3SWZEMjZ6WWtNdjRjMDU3aHNRRzA3Vno0ejZlb1VGNjNmZXNxbWdzZUJUNFN1Z25yckNvZHRwOWs4SkVYaXE3WDY?oc=5",
+   "published": "2026-12-19T09:37:48+00:00",
+   "title": "Original Royal Princess Sets Sail On A 149-Day World Cruise"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuOURfUUt4aEhMcktNNldfZFB6V05TS2ZSZDZPaHViMGtTZVBDRHk3SWZEMjZ6WWtNdjRjMDU3aHNRRzA3Vno0ejZlb1VGNjNmZXNxbWdzZUJUNFN1Z25yckNvZHRwOWs4SkVYaXE3WDY?oc=5",
+  "names": [],
+  "one_line": "The cruise ship has embarked on a lengthy 149-day world voyage.",
+  "recent": [
+   {
+    "published": "2026-12-19T09:37:48+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Cruise Addicts"
+  ],
+  "title": "Original Royal Princess Sets Sail On A 149-Day World Cruise",
+  "topic": "Royal Princess world cruise",
   "us": true
  },
  "russia-nuclear-icebreaker-rescue": {
@@ -44272,7 +44297,7 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 210,
+    "hours": 211,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.8,
@@ -46761,12 +46786,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 51,
+    "hours": 52,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 50946
+    "views": 51109
    }
   ]
  },
@@ -46835,7 +46860,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 218,
+    "hours": 219,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
@@ -46844,7 +46869,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 74,
+    "hours": 75,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -46893,21 +46918,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 146,
+    "hours": 148,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 3.3,
+    "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 163636
+    "views": 164136
    },
    {
     "channel": "Unreal Zone",
-    "hours": 26,
+    "hours": 27,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 84583
+    "views": 85513
    },
    {
     "channel": "Unreal Zone",
@@ -46945,12 +46970,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 147,
+    "hours": 148,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 4.4,
+    "ratio": 4.5,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 332067
+    "views": 332778
    }
   ]
  },
@@ -46975,43 +47000,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 60,
+    "hours": 61,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 8.6,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 31669
-   }
-  ]
- },
- "yt-rise-of-philippine-maritime-industry": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -12,
-  "first_seen": "2026-12-12T17:46:03+00:00",
-  "headlines": [],
-  "hot": null,
-  "kind": "evergreen",
-  "last_seen": "2026-12-12T17:46:03+00:00",
-  "link": "https://youtu.be/lqd-1XrTIqE",
-  "names": [],
-  "one_line": "An analysis of how the Philippines became a global powerhouse in shipcrewing, shipbuilding, and port operations.",
-  "recent": [],
-  "score": 49,
-  "sources": [],
-  "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-  "topic": "Rise of Philippine maritime industry",
-  "us": false,
-  "yt": [
-   {
-    "channel": "Maritime Ledger",
-    "hours": 222,
-    "id": "lqd-1XrTIqE",
-    "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 25.7,
-    "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 95270
+    "views": 31956
    }
   ]
  },
@@ -47037,12 +47031,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 52,
+    "hours": 53,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 70264
+    "views": 70445
    }
   ]
  },
