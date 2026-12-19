@@ -1,5 +1,5 @@
 {
- "ai_calls": 275,
+ "ai_calls": 292,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 100,
    "reason": "Military drone strikes on ships related to the Ukraine grain export corridor and conflict.",
    "title": "Drones Strike Three Ships as Ukraine Plans Grain Export Fleet"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: CRIMEAN BRIDGE HIT AGAIN: Night Drone Attack Halts Trains for Hours — Was the Rail Arch Damaged?"
   }
  ],
  "items": [

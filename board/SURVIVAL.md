@@ -1,29 +1,29 @@
-# News board — Sat 19 Dec 11:19 Vilnius
+# News board — Sat 19 Dec 11:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **62** 🇺🇸 🎥 **Norwegian cruise ship rescue** — A Norwegian Cruise Line ship safely rescued an individual spotted adrift on a disabled boat at sea.
   - Angle: Norwegian Cruise Ship Rescues Person Drifting on Small Boat at Sea · Show: passenger phone video
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5)
-- **60** 🇺🇸 📹 **Cruise ship rescues drifting boater** — A cruise ship altered course to launch a rescue operation for an individual found drifting alone on a small boat at sea.
-  - Angle: Cruise Ship Diverts Course in Dramatic Rescue of Person Drifting at Sea · Show: passenger phone video · Next: Passenger debarkation
-  - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUpScTdzZkxmd1hHaDBNZ0l2VHhOV1ZtSk8wbDdEendQcmdyM0YyWng4QjI4cllrT1Nxa1RvMzRhUzhBU2hRc1pQZHAzd0dvUWstZVJjaUwyTFowbmtYOENZV3l3elB5UHBPNTVMODA4MGFNMjBJOTFIRUpndHBhSnRVMnY?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5)
+- **60** 🇺🇸 📹 **Cruise ship open ocean rescue** — A cruise ship diverted course after passengers spotted a lone individual drifting in a small disabled craft at sea, launching a successful rescue.
+  - Angle: Cruise Ship Diverts at Sea to Rescue Person Drifting on Small Boat · Show: passenger phone footage · Next: Passenger debarkation
+  - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5)
 - **56** 🇺🇸 📹 **Big Sur hiker search rescue** — A massive ocean search was triggered after the sighting of a hiker who vanished while camping in Big Sur.
   - Angle: Massive Ocean Search Triggered for Vanished Big Sur Hiker · Show: search helicopter aerials · Next: Search updates
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZsdm1HczljQi14cnNlMGN1UGVmQ3VXR2JaLW5wQkJDZnc5bk1SMjAyZWRiM25HeGRRTlAyZWhOWXAyRm5zaDE0aUpDLWJmQXZOLTN1VnNsbHI4NktBZElUdDA4azB4S3lYZW9DbzVLcXA3RkdDay1xZnYwdjlQanBIc0dCWWQ1dUNB?oc=5)
 - **52** 🇺🇸 📹 **California beach missing person search** — A possible sighting triggered a massive search for a missing person off a California beach.
   - Angle: Possible sighting triggers massive search for person off California beach · Show: beach search helicopter · Next: Search updates
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
 - **48** 🇺🇸 📹 **St Gabriel Mississippi River boat rescue** — A tugboat crew pulled a man to safety after his boat sank in the Mississippi River near St. Gabriel, Louisiana.
   - Angle: Tugboat Crew Rescues Man After Boat Sinks in Mississippi River · Show: rescue scene video
-  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5)
+  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5)
 - **42** 📹 **Big Sur missing hiker ocean search** — A massive ocean search was launched after a sighting of a hiker who vanished while camping in Big Sur.
   - Angle: Massive Ocean Search Triggered for Missing Hiker in Big Sur · Show: ocean search rescue
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZsdm1HczljQi14cnNlMGN1UGVmQ3VXR2JaLW5wQkJDZnc5bk1SMjAyZWRiM25HeGRRTlAyZWhOWXAyRm5zaDE0aUpDLWJmQXZOLTN1VnNsbHI4NktBZElUdDA4azB4S3lYZW9DbzVLcXA3RkdDay1xZnYwdjlQanBIc0dCWWQ1dUNB?oc=5)
 - **41** 📹 **Isle of Skye boat capsize** — A boat capsized in severe sea conditions off the coast of Skye in Scotland, prompting an emergency rescue of all crew members.
   - Angle: Boat Capsizes in Rough Seas Off Isle of Skye; Crew Rescued · Show: lifeboat rescue video
-  - 3 outlets · first report 38 h ago · [news](https://umlegacypressqsefc.com/boat-capsizes-in-horror-conditions-off-coast-of-skye-as-crew-rescued-from-sea/?utm_source=bluesky&utm_medium=jetpack_social)
+  - 3 outlets · first report 39 h ago · [news](https://umlegacypressqsefc.com/boat-capsizes-in-horror-conditions-off-coast-of-skye-as-crew-rescued-from-sea/?utm_source=bluesky&utm_medium=jetpack_social)
 - **40** 🇺🇸 📹 **California beach person overboard search** — A possible sighting has triggered a massive search for a missing person off a California beach.
   - Angle: Massive Search Underway After Possible Sighting Off California Beach · Show: beach search operations
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUtyTzNHMDJXOFh6SEFhcXZxdS1oX0ZiRkNrZEZveXF6VGJSMGk1R3hmVU82QkFBRzBCV3ctRTh5UGx0NWRtcHVkQmNyODRFTHRFSXhxMlc3OUt2emdTQW1FS2ZRTmhfYi1zdVZMVnliSlhuX2lXOHFNTXV5cTZiVFNkbGdRaERFa3JiU25VNWk?oc=5)
