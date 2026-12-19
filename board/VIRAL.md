@@ -1,11 +1,11 @@
-# News board — Sat 19 Dec 16:50 Vilnius
+# News board — Sat 19 Dec 17:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **62** 🇺🇸 🎥 **Car crashes into Fairfax building** — Surveillance footage captured the moment a car crashed into a Fairfax building with no injuries reported.
   - Angle: CAUGHT ON CAMERA: Car Crashes Directly Into Fairfax Building With No Injuries · Show: CCTV of car crash
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
 - **61** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' star Robert Maschio was arrested in Santa Monica on suspicion of domestic violence, though he denies the allegations.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor photos · Next: court arraignment
   - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
