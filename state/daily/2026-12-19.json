@@ -1,5 +1,5 @@
 {
- "ai_calls": 376,
+ "ai_calls": 377,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Drone attack hits tanker in Black Sea, Indian crew safe"
+  },
+  {
+   "conf": 75,
+   "reason": "Concerns nuclear submarine plans and regional security tensions involving naval forces.",
+   "title": "Japan's nuclear-sub plans hand Seoul leverage — and new risks"
+  },
+  {
+   "conf": 95,
+   "reason": "Involves Russian nuclear submarine deployment near Norway in a geopolitical context.",
+   "title": "Russia’s Newest Nuclear Submarine Takes Up Position Near Norway"
+  },
+  {
+   "conf": 80,
+   "reason": "Bilateral military agreement on submarine rescue and undersea safety between the US and India.",
+   "title": "India, US sign landmark submarine rescue agreement to enhance undersea safety"
+  },
+  {
+   "conf": 80,
+   "reason": "Military pact between India and the United States regarding submarine rescue operations.",
+   "title": "India, US Sign 10-Year Submarine Rescue Pact"
   }
  ],
  "items": [
@@ -1770,6 +1790,139 @@
    "score": 15,
    "story": "cancun-intersection-fatal-crash",
    "title": "Firemen regain pulse after pulling women from submerged pickup in Cancun Hotel Zone lagoon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "alaska-cruise-tips-secrets",
+   "title": "25 Cruise Ship Secrets And Tips I Wish I Knew Before Sailing Through Alaska For 12 Days",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "riviera-maya-single-vehicle-crash",
+   "title": "Speed and leftover rain puddle factored into single vehicle crash that killed driver",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "bangladesh-security-clashes-hasina",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "azamara-quest-suites-penthouse",
+   "title": "Azamara Quest ship debuts following major fleet refurbishment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "29 Years Since Titanic's Release: How Celine Dion's 'My Heart Will Go On' Became Iconic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "attack-on-titan-3-game-guide",
+   "title": "Every Achievement In Attack On Titan 3 And How To Unlock Them",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ellipal-titan-pqc-upgrade",
+   "title": "Ellipal’s Titan PQC Upgrade Uses Quantum-safe Keys Offline In 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "google-indian-ocean-submarine-cable",
+   "title": "Google plans a new submarine cable in the Indian Ocean to link Africa with Asia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "sri-lanka-drug-smuggling-navy",
+   "title": "Fishing vessel carrying suspected narcotics brought to Galle Harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "the-titan-game-codes",
+   "title": "The titan game codes (December 2026)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "attack-on-titan-3-game-guide",
+   "title": "Attack on Titan 3 News, Trailer, Guides, and More",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "emerald-yacht-cruises-expansion",
+   "title": "Emerald Yacht Cruises expands its global destinations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tromso-temporary-cruise-terminal",
+   "title": "Tromsø to open temporary cruise terminal in January 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "rough-notes-chuck-smith",
+   "title": "Rough Notes & Casual Thoughts by Chuck Smith",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cancun-intersection-fatal-crash",
+   "title": "Polish national wanted by Interpole located in living in Cancun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "la-commuter-ferry-service",
+   "title": "LA Commuter Ferry — New Coastal Waterway Service Planned for Next Year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "shetland-times-times-past",
+   "title": "TIMES PAST: ‘Sagging floors’ at council HQ; ferry fare reduction pledge; engineering firm forced out; first drug dog operation; women debate ‘chauvinist pigs’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "young-artists-ferry-trip-france",
+   "title": "Young artists invited to win family ferry trip to France",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "glasgow-carnival-ride-accident",
+   "title": "Glasgow carnival will not reopen this winter after ride accident",
    "us": false
   }
  ],
