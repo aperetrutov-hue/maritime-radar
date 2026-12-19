@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,20 @@
    "story": "canada-impaired-driving-fatal-collision",
    "title": "Man charged with impaired driving over fatal collision in September",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "paintsville-tanker-truck-crash",
+   "title": "Passenger killed in Paintsville crash involving tanker truck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "hartsville-bicyclist-fatal-collision",
+   "title": "Bicyclist dies after being hit by car near Hartsville",
+   "us": true
   }
  ],
  "morning_sent": false,
