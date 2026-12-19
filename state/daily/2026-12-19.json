@@ -1,5 +1,5 @@
 {
- "ai_calls": 396,
+ "ai_calls": 397,
  "alerts": [],
  "blocked": [
   {
@@ -2052,6 +2052,13 @@
    "story": "tonga-drug-seizures-geographic-vulnerability",
    "title": "US, NZ and French Polynesian drug seizures highlight UN concerns over Tonga’s role as a transit point and rising meth use",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "15 Dead, Including Girl Wearing ‘Hope’ Shirt, After Dinghy Struck Rocks and Sank Off Coast of Italian Island",
+   "us": false
   }
  ],
  "morning_sent": true,
