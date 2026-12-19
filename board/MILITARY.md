@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:55 Vilnius
+# News board — Sat 19 Dec 20:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,9 +12,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Singapore first F-35B roll out** — Singapore unveils its first F-35B stealth fighter jet during a roll-out ceremony in Texas.
   - Angle: Singapore Unveils First F-35B Stealth Fighter Jet in Texas · Show: jet rollout video · Next: Delivery flight to Singapore
   - 10 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjZSeEJjWkZOb0o1dzU5RTQ3Q1J2cXdXTVdHMFpLZ2FqcU4zNjNyU0hEWWpyb0Zub0hTTU9qVVBHZU1kTUFvc2FjN2ZEM2dkYUItRjVKRDNtcGRKZklBOVE4cVg3Sl80WFByenpETmlQejNKN09pWUg3MlVhcDhkMEhUcmRMUQ?oc=5)
-- **50** 🇺🇸 📹 **India and US sign submarine rescue pact** — India and the US signed a 10-year submarine rescue pact to share equipment, technical expertise, and strengthen naval cooperation.
-  - Angle: India and US Sign 10-Year Submarine Rescue Pact to Share Equipment and Expertise · Show: signing ceremony photos · Next: Joint military drills
-  - 15 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9ELTdQNmU4UDNhVlNCbkRSN28yVm1yVmRaSWJxb09leDVnOW9IUGFvWXdOREhsMXR4VEQ1d2lZLU9kVmxadm9DVDFHbUl4SDVMZUNjZ2ktMGZJcnlyLXY3dmUzWkRmWVpqMEMzcWFyS0ZZUQ?oc=5)
+- **50** 🇺🇸 📹 **India US submarine rescue pact** — India and the US signed a 10-year mutual submarine rescue support pact to share equipment and technical expertise.
+  - Angle: India, US Sign 10-Year Submarine Rescue Pact · Show: signing ceremony photos · Next: Joint military drills
+  - 15 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9ELTdQNmU4UDNhVlNCbkRSN28yVm1yVmRaSWJxb09leDVnOW9IUGFvWXdOREhsMXR4VEQ1d2lZLU9kVmxadm9DVDFHbUl4SDVMZUNjZ2ktMGZJcnlyLXY3dmUzWkRmWVpqMEMzcWFyS0ZZUQ?oc=5)
 - **46** 📹 **Singapore first F-35B roll-out** — Singapore unveils its first F-35B stealth fighter jet during a roll-out ceremony in Texas.
   - Angle: Singapore Unveils Its First F-35B Stealth Fighter Jet in Texas · Show: jet roll-out video
   - 10 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjZSeEJjWkZOb0o1dzU5RTQ3Q1J2cXdXTVdHMFpLZ2FqcU4zNjNyU0hEWWpyb0Zub0hTTU9qVVBHZU1kTUFvc2FjN2ZEM2dkYUItRjVKRDNtcGRKZklBOVE4cVg3Sl80WFByenpETmlQejNKN09pWUg3MlVhcDhkMEhUcmRMUQ?oc=5)

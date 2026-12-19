@@ -3822,5 +3822,29 @@
    "successfully"
   ],
   "what": "The plane of a convicted fugitive hacker was found in Canada as reports indicate he successfully escaped to Russia."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-19T18:25:00+00:00",
+  "id": [
+   "canada",
+   "hackers",
+   "russia"
+  ],
+  "key": "missing-hacker-plane-found-canada",
+  "kind": "other",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "canada",
+   "hackers"
+  ],
+  "tk": [
+   "escape",
+   "fugitive",
+   "hacker",
+   "missing"
+  ],
+  "what": "The missing plane of a fugitive US hacker was found in Canada as reports confirm his escape to Russia."
  }
 ]
