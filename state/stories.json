@@ -25438,15 +25438,15 @@
   "eff": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
-   "Indian Navy and Mauritius seize ₹540 crore drugs",
    "Indian Navy, Mauritius Coast Guard seize record 360 kg drugs from boat carrying five Iranians, four Pakistanis",
    "Indian Navy, Mauritius Coast guard intercept major drug smuggling vessel",
    "Tracking A Drug Shipment Across The Indian Ocean: Inside India's Operation With Mauritius",
    "Indian Navy and Mauritius Coast Guard Seize Record 360 kg Drugs at Sea",
-   "Indian Navy and Mauritius Coast Guard Seize Record Drug Haul at Sea"
+   "Indian Navy and Mauritius Coast Guard Seize Record Drug Haul at Sea",
+   "Indian Navy Helps Mauritius Make Its Largest-Ever Drug Seizure Of 360 Kg At Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T09:19:25+00:00",
+  "last_seen": "2026-12-19T09:29:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0VPaXZkQVNGeTJodGtHMTFMZUt1bVo5YmNSZGdUSFp3SmtTXzZKRkdJQnk0VUxwTDRsT0ozdThjaVdYZlcxakhvUGtrWnM5VjRfX0NhN052dkx4R0l4Z0t4cGpJaEh0MWRjaXhDTWRjb3BPX3REM3pZR0Q5cS1Tdm5GVzVzd3hlQ1d3SkotSHJBQWlGMmZkVVdJZUs3ZHA0NnYyU1hSU1FsN2Vy?oc=5",
    "published": "2026-12-19T09:05:52+00:00",
@@ -25510,6 +25510,11 @@
     "published": "2026-12-19T08:31:13+00:00",
     "source": "India News Network",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T08:47:37+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 55,
@@ -25527,7 +25532,8 @@
    "The New Indian Express",
    "The Assam Tribune",
    "Outlook India",
-   "India News Network"
+   "India News Network",
+   "Marine Insight"
   ],
   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
   "topic": "Indian Navy crystal meth seizure",
@@ -30898,6 +30904,41 @@
   "topic": "Ohio police car crash",
   "us": true
  },
+ "oil-tanker-engine-room-fire-indian-ocean": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T09:29:25+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-19T09:29:25+00:00",
+  "headlines": [
+   "23 Seafarers Rescued After Engine Room Fire Aboard Oil Tanker In Indian Ocean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:29:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmhVWXkyNk1rSHdsUHJPVHlnaFd6V0UyeW85bkNkVjVWdjYyTGVlMDh0bVNiNW5acDk3NlFMbEJPV09YbldDTlZVeW9MWGcydnJHMUJxQUhfZDNCQ2x0N2E2cmhaUHhMaHp4QkxJWm5OZ01MRFFCUFBIOE5iMHNKU0ZZaUc4eFU?oc=5",
+   "published": "2026-12-19T08:46:56+00:00",
+   "title": "23 Seafarers Rescued After Engine Room Fire Aboard Oil Tanker In Indian Ocean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmhVWXkyNk1rSHdsUHJPVHlnaFd6V0UyeW85bkNkVjVWdjYyTGVlMDh0bVNiNW5acDk3NlFMbEJPV09YbldDTlZVeW9MWGcydnJHMUJxQUhfZDNCQ2x0N2E2cmhaUHhMaHp4QkxJWm5OZ01MRFFCUFBIOE5iMHNKU0ZZaUc4eFU?oc=5",
+  "names": [],
+  "one_line": "Twenty-three seafarers were rescued after an engine room fire broke out aboard an oil tanker in the Indian Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-19T08:46:56+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "23 Seafarers Rescued After Engine Room Fire Aboard Oil Tanker In Indian Ocean",
+  "topic": "Oil tanker engine room fire",
+  "us": false
+ },
  "oklahoma-taser-citation-thrown-out": {
   "alerted": null,
   "big_sent": false,
@@ -32850,6 +32891,39 @@
   ],
   "title": "PCG goes on heightened alert for ‘Oplan Biyaheng Ayos: Pasko 2026’; over 31K passengers recorded on Dec. 18",
   "topic": "PCG holiday travel alert",
+  "us": false
+ },
+ "philippines-ferry-master-crew-suspended-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:29:25+00:00",
+  "headlines": [
+   "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:29:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95U0toNGd0cW9Ic3h5cjdlZk1QbmlHT0k5NHF4c20wczFNVG9lc0dtVlFTcS1wVHNOS3FPUDJhVElaY2JHNmpacnRKUkhRTi11dld0dHlITl8tS0FZZk5yODdQU09kazBOc3VTOE40dk5RWmprX0hHX0Jn?oc=5",
+   "published": "2026-12-19T08:49:21+00:00",
+   "title": "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95U0toNGd0cW9Ic3h5cjdlZk1QbmlHT0k5NHF4c20wczFNVG9lc0dtVlFTcS1wVHNOS3FPUDJhVElaY2JHNmpacnRKUkhRTi11dld0dHlITl8tS0FZZk5yODdQU09kazBOc3VTOE40dk5RWmprX0hHX0Jn?oc=5",
+  "names": [],
+  "one_line": "The Philippines suspends a ferry master and crew for 30 days following a grounding incident carrying 345 passengers.",
+  "recent": [
+   {
+    "published": "2026-12-19T08:49:21+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers",
+  "topic": "Philippines ferry grounding suspension",
   "us": false
  },
  "phoenix-canal-body-recovery": {

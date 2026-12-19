@@ -1,5 +1,5 @@
 {
- "ai_calls": 266,
+ "ai_calls": 267,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,11 @@
    "conf": 100,
    "reason": "Middle East armed conflict targeting oil tankers",
    "title": "Eight oil tankers targeted as Middle East tensions escalate"
+  },
+  {
+   "conf": 100,
+   "reason": "Merchant ships hit by drones in the Black Sea near Romania, directly connected to the ongoing war in Ukraine.",
+   "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing"
   }
  ],
  "items": [
@@ -912,6 +917,27 @@
    "story": "titanic-iceberg-hull-damage",
    "title": "29 Years Later, Jack's Titanic Line On Life Remains The Greatest Quote In Movie History",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "philippines-ferry-master-crew-suspended-grounding",
+   "title": "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "oil-tanker-engine-room-fire-indian-ocean",
+   "title": "23 Seafarers Rescued After Engine Room Fire Aboard Oil Tanker In Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Helps Mauritius Make Its Largest-Ever Drug Seizure Of 360 Kg At Sea",
+   "us": false
   }
  ],
  "morning_sent": true,
