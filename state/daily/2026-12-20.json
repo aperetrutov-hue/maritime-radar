@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 100,
    "reason": "Directly discusses the widening war in the Black Sea and tests of NATO red lines.",
    "title": "War widens in the Black Sea in a test of NATO red lines"
+  },
+  {
+   "conf": 90,
+   "reason": "Merchant ships with Azerbaijani crews attacked in the Black Sea amidst ongoing regional conflict.",
+   "title": "Merchant ships with Azerbaijanis among their crews attacked in the Black Sea"
   }
  ],
  "items": [
@@ -62,6 +67,20 @@
    "story": "mississippi-river-ship-sinking-rescue",
    "title": "New Orleans Riverboat Sinks After Tanker Collision on Mississippi River: Rescue Operation Underway",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pedestrian-bridge-car-driver",
+   "title": "Man allegedly drove over pedestrian bridge. Police have now tracked down the car",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "10 sailors rescued after a ship ran aground in Istanbul",
+   "us": false
   }
  ],
  "morning_sent": false,
