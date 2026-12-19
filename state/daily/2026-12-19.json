@@ -1,5 +1,5 @@
 {
- "ai_calls": 353,
+ "ai_calls": 354,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on a tanker in the Black Sea region connected to the Russia-Ukraine conflict.",
+   "title": "Two Indians safely evacuated as Panama-flagged tanker attacked in Black Sea"
   }
  ],
  "items": [
@@ -1670,6 +1675,20 @@
    "story": "gwadar-liquor-consignment-seizure",
    "title": "Pakistan Navy Seizes Large Liquor Consignment In Joint Anti-Smuggling Operation In Gwadar",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 72,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Grandma's haunting last text before vanishing on cruise vacation as body found",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "united-states-coast-guard-news",
+   "title": "261129-D-G0214-8750",
+   "us": true
   }
  ],
  "morning_sent": true,
