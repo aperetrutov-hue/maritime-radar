@@ -1,11 +1,11 @@
-# News board — Sat 19 Dec 21:53 Vilnius
+# News board — Sat 19 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **60** 🇺🇸 📹 **California pastor church fraud arrest** — A California pastor calling himself 'New Age Moses' was arrested and charged with wire fraud for allegedly spending nearly $2 million of church donations on luxury items.
-  - Angle: California Pastor Arrested for Spending Church Donations on Luxury Lifestyle · Show: court and suspect footage · Next: Arraignment hearing
-  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
+- **60** 🇺🇸 📹 **California pastor church donations fraud** — A 55-year-old California pastor was arrested and accused of diverting nearly $2 million in church donations to fund Teslas and Vegas hotels.
+  - Angle: California Pastor Arrested for Allegedly Spending Nearly $2 Million in Church Donations on Luxury Lifestyle · Show: mugshot and luxury cars · Next: Arraignment and bond hearing
+  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
 - **56** 🇺🇸 📹 **California pastor church fraud arrest** — A California pastor accused of spending over $2 million in church donations on luxury Vegas trips has been arrested for wire fraud.
   - Angle: Self-Proclaimed 'New Age Moses' Pastor Arrested in $3.3 Million Church Fraud Scheme · Show: police mugshot and church footage · Next: Arraignment hearing
   - 13 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
@@ -14,13 +14,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 23 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
 - **51** 🇺🇸 **Optimum and restaurant bankruptcy filings** — Optimum files for Chapter 11 bankruptcy to cut $17.9 billion in debt alongside restaurant closures.
   - Angle: Optimum Files For Chapter 11 Bankruptcy With Plan To Cut $17.9B Debt · Show: company logos
-  - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5)
+  - 7 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5)
 - **49** 🇺🇸 **Windsor police gift card scam warning** — Police issued warnings for holiday shoppers to check gift cards for tampering after scammers drained funds following purchase.
   - Angle: Police Issue Urgent Warning Over Tampered Gift Card Scam Draining Shopper Funds · Show: tampered gift card photos
-  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
+  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
 - **49** 🇺🇸 **Windsor police gift card tampering scam warning** — Police issued warnings for holiday shoppers to check gift cards for tampering after a scam drained funds post-purchase.
   - Angle: Police Issue Urgent Holiday Warning Over Gift Card Scam Draining Funds After Purchase · Show: tampered gift card photos
-  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
+  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
 - **45** 🇺🇸 **Mega Millions December 18 jackpot** — The Mega Millions $70 million jackpot drawing took place on December 18 with winning numbers announced across multiple states.
   - Angle: Mega Millions $70 Million Jackpot Winning Numbers for December 18 · Show: numbers
-  - 23 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)
+  - 23 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)

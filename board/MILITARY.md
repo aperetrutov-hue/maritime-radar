@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 21:53 Vilnius
+# News board — Sat 19 Dec 22:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzd3VFQ1ck9YUFVHTlJGWDZ1bmtGTGlwdUg0OHB0WTV2V2tjVUxqM1V5Ujc1bklVQUpfcF9xc19oR21sT1NKWk9TazJxVVY3T3F2R0NjV193c29FMXJETDRCOFJ4aThtdkFnZ04wdFZUVm9td2VxOWV1SENqQWRNeUM3d0tya181NzFqOXM4NGpXSEJzLVFCVVhOSEU3SEhNVWhOZTdnQzRidUhwZlJaZHg5Q3ZRS09TSU5uV2U4NXlpZUs5SE5PbE44bFRielVqZjZjMXUxR0JxNy1SSGtj?oc=5)
 - **50** 🇺🇸 📹 **India US submarine pact** — India and the US signed a 10-year submarine rescue pact to share equipment and technical expertise.
   - Angle: India and US Sign 10-Year Submarine Rescue Pact · Show: signing ceremony photos · Next: Joint military drills
-  - 15 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9ELTdQNmU4UDNhVlNCbkRSN28yVm1yVmRaSWJxb09leDVnOW9IUGFvWXdOREhsMXR4VEQ1d2lZLU9kVmxadm9DVDFHbUl4SDVMZUNjZ2ktMGZJcnlyLXY3dmUzWkRmWVpqMEMzcWFyS0ZZUQ?oc=5)
+  - 15 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9ELTdQNmU4UDNhVlNCbkRSN28yVm1yVmRaSWJxb09leDVnOW9IUGFvWXdOREhsMXR4VEQ1d2lZLU9kVmxadm9DVDFHbUl4SDVMZUNjZ2ktMGZJcnlyLXY3dmUzWkRmWVpqMEMzcWFyS0ZZUQ?oc=5)
 - **46** 📹 **Singapore first F-35B roll-out** — Singapore unveils its first F-35B stealth fighter jet during a roll-out ceremony in Texas.
   - Angle: Singapore Unveils Its First F-35B Stealth Fighter Jet in Texas · Show: jet roll-out video
   - 10 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjZSeEJjWkZOb0o1dzU5RTQ3Q1J2cXdXTVdHMFpLZ2FqcU4zNjNyU0hEWWpyb0Zub0hTTU9qVVBHZU1kTUFvc2FjN2ZEM2dkYUItRjVKRDNtcGRKZklBOVE4cVg3Sl80WFByenpETmlQejNKN09pWUg3MlVhcDhkMEhUcmRMUQ?oc=5)
