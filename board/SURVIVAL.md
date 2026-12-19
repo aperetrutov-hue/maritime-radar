@@ -1,11 +1,11 @@
-# News board — Sat 19 Dec 23:50 Vilnius
+# News board — Sun 20 Dec 00:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **60** 🇺🇸 📹 **North Carolina child saved in fatal crash** — A child was saved by a restraint in a crash that killed an impaired driver in North Carolina.
   - Angle: Child saved by restraint in crash that killed impaired driver, NC trooper says · Show: crash aftermath photos · Next: Court arraignment of driver
-  - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGZmNW5pVEZDZktFV18zYTlYRGZKWTRSME5tNlhsYl9xX0VPcGM5V2d1eWRKU0lRT1ZCcy1rOHhZTnRzVFdUQktCZUd1TzVHSE1zYjQ3ajl4TEd5SkY1Ri13dkYzc2VWOGN5cUJMTnhlRF9nQWtzUFpwUVdVQjEzTFA3Ml8xOUlB0gGIAUFVX3lxTE9tMVBtU0F4am9GcU4zR3VxYlFhOWlrRGxRZFJMMEFqZ0FMcG5mMW9PWld1eDYyY1dPQWJhdnBfSVFhWmttY2l3T3BFUUd1a3dsc3ZUaTBZNFBMSnhkNHhqams4ZmZqclFNTzV2OElNWDJNZG0wcEpESElCVWdFWk5WV3VmU1hDSUc?oc=5)
+  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGZmNW5pVEZDZktFV18zYTlYRGZKWTRSME5tNlhsYl9xX0VPcGM5V2d1eWRKU0lRT1ZCcy1rOHhZTnRzVFdUQktCZUd1TzVHSE1zYjQ3ajl4TEd5SkY1Ri13dkYzc2VWOGN5cUJMTnhlRF9nQWtzUFpwUVdVQjEzTFA3Ml8xOUlB0gGIAUFVX3lxTE9tMVBtU0F4am9GcU4zR3VxYlFhOWlrRGxRZFJMMEFqZ0FMcG5mMW9PWld1eDYyY1dPQWJhdnBfSVFhWmttY2l3T3BFUUd1a3dsc3ZUaTBZNFBMSnhkNHhqams4ZmZqclFNTzV2OElNWDJNZG0wcEpESElCVWdFWk5WV3VmU1hDSUc?oc=5)
 - **56** 🇺🇸 📹 **Climber hospitalized after 65-foot mountain fall** — An experienced mountaineer suffers serious injuries after falling 65 feet from a mountain.
   - Angle: Experienced Mountaineer Hospitalized After Horrific 65-Foot Mountain Fall · Show: mountain rescue helicopter and terrain · Next: hospital condition update
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 10 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
 - **47** **Desperate message of Andes plane crash survivors found** — A desperate note thrown across a river by survivors of the legendary Andes plane crash after 72 days in the mountains has been discovered.
   - Angle: Desperate Message Thrown Across River by Andes Plane Crash Survivors Discovered After 72 Days · Show: historical photos and handwritten note
-  - 6 outlets · first report 8 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
+  - 6 outlets · first report 9 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
 - **40** **Andes plane crash survivors message discovered across river** — A desperate message written by Andes plane crash survivors and thrown across a river after 72 days in the mountains has been discovered.
   - Angle: Desperate Message Thrown Across River by Andes Plane Crash Survivors Discovered · Show: historical survivor note photos · Next: Archival display opening
-  - 6 outlets · first report 8 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
+  - 6 outlets · first report 9 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
