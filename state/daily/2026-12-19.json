@@ -1,5 +1,5 @@
 {
- "ai_calls": 341,
+ "ai_calls": 348,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Indian seafarers safe after Panama-flagged tanker targeted in drone attack in Black Sea: Sonowal"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Panama-flagged tanker hit in Black Sea drone attack; 2 Indian seafarers onboard evacuated safely"
   }
  ],
  "items": [
@@ -1643,6 +1648,27 @@
    "score": 5,
    "story": "canadian-winter-season-feature",
    "title": "Bracing for winter: How enduring the season binds Canadians together",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "flanagan-road-medical-incident",
+   "title": "Person with altered consciousness at Flanagan Road, West Monroe LA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Ferry carrying 66 vehicles crashes into building at Kuala Perlis jetty",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "gwadar-liquor-consignment-seizure",
+   "title": "Pakistan Navy Seizes Large Liquor Consignment In Joint Anti-Smuggling Operation In Gwadar",
    "us": false
   }
  ],
