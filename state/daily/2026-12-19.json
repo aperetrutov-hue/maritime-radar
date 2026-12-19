@@ -1,5 +1,5 @@
 {
- "ai_calls": 239,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -11,9 +11,789 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea"
+  },
+  {
+   "conf": 100,
+   "reason": "Commercial ships struck by drones in the Black Sea amid the Russia-Ukraine war.",
+   "title": "Three Black Sea ships struck by drones, Romania says"
+  },
+  {
+   "conf": 100,
+   "reason": "Ships hit by drones in the Black Sea conflict zone.",
+   "title": "Two ships hit by drones in Romanian Black Sea waters, captain of third vessel missing"
+  },
+  {
+   "conf": 100,
+   "reason": "Escalating drone attacks on ships in the Black Sea war zone.",
+   "title": "More ships hit by drones off Romania as Black Sea tensions mount"
+  },
+  {
+   "conf": 100,
+   "reason": "Commemoration of HMS Neptune sinking during World War II.",
+   "title": "HMNB Clyde honours 764 sailors lost in HMS Neptune sinking in 1941"
+  },
+  {
+   "conf": 100,
+   "reason": "Commercial ships struck by drone attacks in the Black Sea region amid ongoing conflict.",
+   "title": "Three Black Sea ships struck by drones, Romania says, captain missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker fire and combat operations off Djibouti linked to regional conflict waters.",
+   "title": "Photos: Tanker is Drifting off Djibouti as Firefight Continues"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone strikes hitting merchant ships in the Black Sea near Sulina.",
+   "title": "Romanian officials: drones hit three merchant ships off Sulina in Black Sea, tanker on fire, captain missing"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone strikes targeting merchant vessels near Romania.",
+   "title": "Drones hit three ships off Romania, leaving one captain missing"
+  },
+  {
+   "conf": 100,
+   "reason": "drone strikes and attacks on merchant vessels in the Black Sea linked to the Russia-Ukraine conflict",
+   "title": "Attack on merchant vessels in the Black Sea: Romania accuses Russia"
+  },
+  {
+   "conf": 85,
+   "reason": "tanker hit off Djibouti in a region impacted by armed conflict and Houthi/regional attacks",
+   "title": "No Filipino seafarers aboard tanker hit off Djibouti – DMW"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone strike on a commercial cargo ship in a war zone heading for a Ukrainian port.",
+   "title": "A drone struck a ship heading for Izmail; the captain is missing"
+  },
+  {
+   "conf": 90,
+   "reason": "Follow-up on the military attack and sinking of a Saudi-linked tanker off Djibouti in an ongoing regional conflict context.",
+   "title": "No Filipinos were on board the oil tanker attacked near Djibouti, DMW says"
+  },
+  {
+   "conf": 100,
+   "reason": "Diplomatic calls regarding grain corridor safety and ship attacks amid the Russia-Ukraine war.",
+   "title": "8 nations urge Black Sea grain ceasefire as ship attacks mount"
   }
  ],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "richard-glossip-death-penalty-ap",
+   "title": "Oklahoma's Richard Glossip tells AP his case shows the risk of executing 'somebody innocent'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "beaverton-red-light-camera-lawsuit",
+   "title": "Beaverton red-light camera lawsuit seeks more than $10 million for drivers over red-lights",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "wisemans-ferry-rd-reopens",
+   "title": "Wisemans Ferry Rd reopens after lengthy closure toward Spencer",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "merrimac-ferry-seasonal-closure",
+   "title": "Merrimac Ferry to close for the season this Friday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "vanceboro-main-street-traffic-stop",
+   "title": "Possible traffic stop on Main Street in Vanceboro, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Six Iranians convicted over Ksh.8.2B meth haul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "coast-guard-seizes-peas-noakhali",
+   "title": "Coast Guard seizes peas in Noakhali",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "The hydrofoil crash in Ponza: the Rigel sinks to a depth of 15 metres. “Environmental risks are feared”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Hydrofoil sunk off Ponza: the key to the mysterious incident in a minute and a half",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "firefighter-man-overboard-footage-quest",
+   "title": "Crime Stories With Nancy Grace - Firefighter Dad Vanishes From Cruise, Ship Refuses To Reveal Video: Why?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "higden-home-fire",
+   "title": "Patients sheltered in home during fire response, Higden AR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-iceberg-hull-damage",
+   "title": "Titanic historian says iceberg may have ripped through ship’s hull",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "somali-migrant-sues-uk-rescue",
+   "title": "Somali migrant sues UK for not rescuing him after Channel disaster",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "inverlussa-vessel-named-after-deckhand",
+   "title": "News - Inverlussa to name new vessel after beloved deckhand who died in tragic accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "historic-shipwreck-cooking-pot-bones",
+   "title": "A Cooking Pot Still Holding Bones Emerged From a 19th-Century Shipwreck Buried Beneath the Sea After Storms Swept the Sand Away",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "bulk-carrier-oily-water-fine-australia",
+   "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "fincantieri-us-navy-landing-ships",
+   "title": "Fincantieri Selected by TOTE as Lead Shipyard for USN Landing Ship Program",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Eight More Asuka II Cruises Cancelled After Engine Room Fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "virginia-rockslide-interstate",
+   "title": "🪨 Massive rockslide strikes vehicles, shuts down Virginia interstate",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lawton-theatre-award-nominations",
+   "title": "Lawton Community Theatre earns 36 BroadwayWorld Oklahoma Regional Awards nominations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "birdon-federal-award-ship-manufacturing",
+   "title": "Birdon Applauds $50M Federal Award to Support Advanced Ship Manufacturing",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Body found in pond during search for missing Florida mom Nancy Keck who sent chilling ‘I’m drowning’ text",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "easthampton-ferry-street-sinkhole",
+   "title": "Ferry Street in Easthampton reopens after sinkhole repairs; city seeking state disaster aid",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "mississippi-river-tanker-allision",
+   "title": "Boat Salvage Plan Keeps Commerce Moving",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "penobscot-county-hiv-outbreak",
+   "title": "51st case reported in Penobscot County HIV outbreak",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Tugboat crew rescues man after boat sinks in Mississippi River in St. Gabriel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "'Dramatically Rescued After Drifting for 20 Hours,' South Korean Mother and Son Safe After Snorkeling in Philippines",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "Korea lauds 15 PCG personnel for rescuing Korean nationals",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "tiny-octopus-beer-can-eggs",
+   "title": "A Tiny Octopus Named for Cthulhu Laid 124 Eggs Inside a Discarded Beer Can",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "azamara-quest-suites-penthouse",
+   "title": "Which 3 Stops Did Azamara Quest Drop From Its Dec. 18 Cruise?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "Number of Oil-Covered Birds Found Along California Coast Climbs to Nearly 500 as Rescue Efforts Continue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Six Iranians Found Guilty of Smuggling Sh8.2 Billion Worth of Meth",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "Man rescued after boat sinks in Mississippi River in St. Gabriel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Cruise Ship Alters Course to Rescue Stranded Boater",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bicyclist-suv-collision",
+   "title": "St. Petersburg Bicyclist Dies Two Days After Collision With SUV On 94th Avenue North",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "car-crashes-into-fence",
+   "title": "1 dead, 2 seriously hurt after car crashes into fence in Kissimmee, FHP says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "tree-fire-in-louisiana",
+   "title": "Tree on fire at Whites Ferry Road in West Monroe, West Monroe LA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "traffic-stop-drug-arrest",
+   "title": "Passenger arrested with meth after traffic stop near Russell Stover in Wildwood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "fatal-high-speed-car-crash",
+   "title": "Driver fled fatal, high-speed crash after taking over from mate he thought was too slow",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "school-bus-parked-cars-collision",
+   "title": "Pembroke, Ont., school bus driver charged after colliding with parked cars",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "cargo-ship-aground-sacramento-river",
+   "title": "Bulk carrier runs aground on Sacramento River after losing propulsion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "florida-mom-missing-before-cruise",
+   "title": "Missing Florida mom Nancy Keck’s body found in retention pond — after she sent chilling ‘I’m drowning’ text: sheriff",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-san-diego-migrant-detention",
+   "title": "Coast Guard says boat disguised with Christmas lights on San Diego Bay was used in suspected human smuggling",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-544-traffic-crash",
+   "title": "TRAFFIC ADVISORY - HIGHWAY 544\n\nPlease avoid the area of Highway 544 and West Cox Ferry Road in Conway, as lanes of Conway-bound Highway 544 traffic are currently blocked due to response to a two-vehicle crash in which one of the involved vehicles overturned.\n\nOne person is being transported to the hospital with injuries at this time. Five people signed medical transport waivers.\n\nHorry County Fire Rescue was dispatched at 5:40 p.m.\n\nSouth Carolina Highway Patrol is investigating. City of Conway Fire Department assisted.\n\nPlease avoid the area to avoid possible delays, and for the safety of those on scene.\n\n#HCFR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-lexington-corpus-christi-museum",
+   "title": "Have breakfast with Santa onboard the USS Lexington",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "michigan-deputies-shot",
+   "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-1-bridge-crash",
+   "title": "3-4 car crash blocks Hwy 1 South river bridge; 3 hurt, Camden SC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-69-multi-vehicle-crash",
+   "title": "Multi-vehicle crash shuts down Highway 69 South in Smith County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "florida-learjet-crash-report",
+   "title": "NTSB Reveals Chilling Final Minutes of Palm Beach Learjet Crash That Killed All 9 Aboard — Pieces Fell Miles From the Site",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "sea-lion-california-highway",
+   "title": "Sea lion wanders onto California highway before relaxing on someone’s couch",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-san-diego-migrant-detention",
+   "title": "Dramatic moment feds intercept boat stuffed with illegal migrants off SoCal coast: ‘Can’t even get in there’s so many’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-544-traffic-crash",
+   "title": "1 injured in crash involving overturned car in Horry County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "boynton-beach-child-death-bond",
+   "title": "Judge grants $100K bond to Boynton Beach man charged in 3-year-old girl's death",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nyc-subway-chef-murder-release",
+   "title": "15-year-old girl charged in NYC subway chef murder released",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "situationship-husband-murder-charge",
+   "title": "66-year-old woman and 19-year-old man in ‘situationship’ allegedly killed woman’s husband",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "liverpool-merry-mad-friday",
+   "title": "Merry Mad Friday as Liverpool gets into the spirit of the season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "Hydrofoil sunk off Ponza: the captain of the Rigel is a suspect. “He did not switch on the night-vision goggles”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "chilly-saturday-weather-forecast",
+   "title": "Eric's First Alert: chilly Saturday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-544-traffic-crash",
+   "title": "1 person sent to hospital, 1 car overturned in 2-vehicle crash on Highway 544",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "historic-shipwreck-cooking-pot-bones",
+   "title": "150-year-old shipwreck discovered during search for another wreckt",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-cement-smuggling-arrest",
+   "title": "Coast Guard Stops Smuggling Boat Decked Out in Holiday Lights Off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gambia-migrants-day-memorial",
+   "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "spring-hill-structural-collapse-training",
+   "title": "Spring Hill firefighters use dilapidated home for structural collapse training",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "yaml-yacht-phi-detained",
+   "title": "Captain says detained Royal Huisman yacht Phi is a “ticking time bomb”",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "volunteers-pack-holiday-meals",
+   "title": "Volunteers pack holiday meals",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Rs 567 Crore Drugs Seized At Sea: How India Helped Mauritius Pull Off The Biggest-Ever Haul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "woman-accused-work-hours-cruise",
+   "title": "Woman Accused of Claiming Work Hours While on a Carnival Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uss-lexington-corpus-christi-museum",
+   "title": "Last day to buy tickets for Breakfast with Santa aboard USS Lexington",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "dominican-republic-missing-boat-feds",
+   "title": "Their boat disappeared after leaving Dominican Republic. Feds now investigating",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "country-knolls-dui-crash",
+   "title": "Man charged with DUI, reckless driving in connection with deadly Memphis collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Navy seizes fishing trawler over suspected drug smuggling off Dondra",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "san-joaquin-county-crash",
+   "title": "1 Killed in San Joaquin County Crash on SR-120 at French Camp Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "liverpool-titanic-exhibition",
+   "title": "VFX Voice looks back at the visual effects of Titanic on its thirtieth anniversary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kenya-meth-trafficking-conviction",
+   "title": "Kenyan court convicts six Iranians in $62 million meth trafficking case",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "passenger-ship-medicine-smuggling",
+   "title": "Russian Couple Smuggles Unauthorized Medicines Through International Passenger Ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Navy seizes suspected drug smuggling trawler off Dondra",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy and Mauritius seize ₹540 crore drugs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Centuries-old shipwreck discovered in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "msp-passenger-assault",
+   "title": "Man assaults passenger deboarding at MSP for moving too slowly: Charges",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "italy-migrant-dinghy-rocks-deaths",
+   "title": "DW News. . At least 15 migrants, including seven children, died after their boat struck rocks just off the Italian island of Lampedusa. On Friday International Migrants Day, the Italian coast guard was still searching for missing. \n#dwnews",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "uscg-king-tides-warning",
+   "title": "Coast Guard urges Bay Area residents, mariners to prepare for king tides, hazardous surf",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy, Mauritius Coast Guard seize record 360 kg drugs from boat carrying five Iranians, four Pakistanis",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "norwegian-aqua-rescues-stranded-boater",
+   "title": "Cruise Ship Picks Up Stranded Boater Near Bahamas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "NTSB report reveals new details about deadly helicopter crash near McMinnville",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "liverpool-titanic-exhibition",
+   "title": "‘Titanic’: Kathy Bates and the gruelling reality of filming a Hollywood blockbuster",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-matsya-6000-deep-sea",
+   "title": "Exclusive | India’s Matsya 6000 Set For Human Deep-Sea Exploration April Next Year",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "sri-lanka-heroin-seized-fishing-boat",
+   "title": "100kg of heroin seized from fishing boat intercepted off southern coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "beirut-explosion-orient-queen-ii",
+   "title": "The Beirut Explosion Destroys the Tourist Ship “Orient Queen II”",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "steilacoom-speeding-boat-crashes-rocks",
+   "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "fedex-jet-miami-runway-overrun",
+   "title": "NTSB says FedEx jet touched down 3,280 feet into Miami runway before overrun",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "delta-passenger-indicted-dfw-diversion",
+   "title": "Delta passenger indicted after urinating on a plane diverted to DFW",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "eric-weinberg-conviction",
+   "title": "Los Angeles Jury Convicts Former ‘Scrubs’ Producer Eric Weinberg of 11 Felony Sex Assault Counts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-transfers-aliens-bahamas",
+   "title": "Coast Guard transfers 19 aliens to The Bahamas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy, Mauritius Coast guard intercept major drug smuggling vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-learjet-crash-report",
+   "title": "Learjet that killed 9 in Florida fell over 50,000 feet a minute, NTSB says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Tracking A Drug Shipment Across The Indian Ocean: Inside India's Operation With Mauritius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "asuka-ii-generator-fire-drifts",
+   "title": "Asuka II cancels 8 more cruises after its engine room fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "united-states-coast-guard-news",
+   "title": "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania",
+   "us": true
+  }
+ ],
  "morning_sent": true,
  "world_sent": [
   "virginia-rockslide-i64"
