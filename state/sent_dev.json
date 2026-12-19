@@ -3139,7 +3139,12 @@
   "what": "Officials released new details and updates regarding the fiery crash inside the Carlin Tunnel on I-80."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "call",
+    "distress"
+   ]
+  ],
   "at": "2026-12-18T00:54:13+00:00",
   "id": [
    "mississippi"
@@ -3769,17 +3774,28 @@
   "what": "FAA orders ground stop at Los Angeles International Airport following a major radar outage during the holiday rush."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "185",
+    "airport",
+    "carrying",
+    "delivery",
+    "miss",
+    "runway"
+   ]
+  ],
   "at": "2026-12-19T11:55:32+00:00",
   "id": [
-   "australian"
+   "australian",
+   "townsville"
   ],
   "key": "australia-runway-near-collision-delivery-van",
   "kind": "video",
   "niche": "FLIGHT",
   "src": "followup",
   "tid": [
-   "australian"
+   "australian",
+   "townsville"
   ],
   "tk": [
    "185",
@@ -3797,7 +3813,23 @@
   "what": "Media reports and video emerged showing a passenger jet with 185 people having a near-miss with a delivery van after the driver got lost on the runway."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "136",
+    "break",
+    "building",
+    "disruption",
+    "evacuation",
+    "forcing",
+    "main",
+    "massive",
+    "opened",
+    "sinkhole",
+    "transit",
+    "water",
+    "year"
+   ]
+  ],
   "at": "2026-12-19T12:54:08+00:00",
   "id": [
    "brooklyn",
@@ -3917,5 +3949,27 @@
    "missing"
   ],
   "what": "The abandoned plane of a missing New Hampshire pilot has been found in Canada, with reports indicating he has fled to Russia."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-19T22:48:31+00:00",
+  "id": [
+   "florida"
+  ],
+  "key": "florida-learjet-crash-investigation",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "florida"
+  ],
+  "tk": [
+   "apart",
+   "broke",
+   "disclose",
+   "midair",
+   "private"
+  ],
+  "what": "Investigators disclose that a private jet broke apart in midair before a fatal Florida crash."
  }
 ]
