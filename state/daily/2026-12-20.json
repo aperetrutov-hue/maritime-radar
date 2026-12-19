@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -54,6 +54,13 @@
    "score": 10,
    "story": "hartsville-bicyclist-fatal-collision",
    "title": "Bicyclist dies after being hit by car near Hartsville",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "New Orleans Riverboat Sinks After Tanker Collision on Mississippi River: Rescue Operation Underway",
    "us": true
   }
  ],

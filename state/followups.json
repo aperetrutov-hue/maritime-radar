@@ -29,7 +29,7 @@
   "next": "Marine archaeological survey",
   "next_date": "2027-01-15",
   "niche": "SCIENCE",
-  "one_line": "A search for a missing Air Force jet in Lake Superior revealed an intact 1880 shipwreck sitting upright on the lake floor.",
+  "one_line": "An 1880 shipwreck has been discovered in surprising, intact, and upright condition in Lake Superior.",
   "topic": "1880 shipwreck found in Lake Superior",
   "waves": []
  },
@@ -251,7 +251,7 @@
  "ai-bots-government-websites-hack": {
   "added": "2026-12-14T18:14:54+00:00",
   "first": "2026-12-14T05:02:54+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5",
   "next": "security audit report",
   "next_date": "2027-01-17",
@@ -680,10 +680,10 @@
  "asansol-coal-mine-explosion-death-toll-42": {
   "added": "2026-12-18T08:08:34+00:00",
   "first": "2026-12-17T07:37:48+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk9OLVBkQmZQUlFHRi1LZnd5Y0p2QXNQaVlJZnAzYWVYVnN0WUdvNEYyZ1Jwd21tUHV3NlJVd29jSDRKS0xuczFld3VkMWlZLWdEalJhMTlWTVltYjBkYU5MY0dUbVRCU0hKOElvTnBsOEs3M2s0VnYtZzZfT1pzdld5VUI?oc=5",
-  "next": "Recovery operations update",
-  "next_date": "2026-12-21",
+  "next": "Conclusion of rescue operations for missing miners",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "Hopes fade for survivors nearly a week after an Asansol coal mine explosion killed 42.",
   "topic": "Asansol coal mine explosion 42 dead",
@@ -696,6 +696,16 @@
     "outlets": 7,
     "size": 6,
     "what": "The death toll from the Asansol coal mine explosion rose to 42 as three people, including officials and a director, were arrested."
+   },
+   {
+    "at": "2026-12-19T23:17:41+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "Company Director, 2 Others Surrender In Asansol Mine Blast Case",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The death toll from the Asansol coal mine explosion has risen to 50 as three company officials surrendered to authorities."
    }
   ]
  },
@@ -730,8 +740,8 @@
   "next": "probe panel report",
   "next_date": "2027-01-19",
   "niche": "ENG",
-  "one_line": "Grief and anger mounted as the death toll from the Asansol coal mine blast in India reached 50.",
-  "topic": "Asansol coal mine blast death toll 50",
+  "one_line": "Death toll reaches 50 as grief and anger mount following the Asansol coal mine disaster in India.",
+  "topic": "Asansol coal mine explosion death toll 50",
   "waves": [
    {
     "at": "2026-12-19T16:18:41+00:00",
@@ -2281,8 +2291,8 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "Dramatic footage captures a sudden plane crash and fiery explosion.",
-  "topic": "Dramatic plane crash explosion",
+  "one_line": "Dramatic footage shows a sudden plane crash resulting in a massive explosion.",
+  "topic": "Dramatic plane crash explosion footage",
   "waves": []
  },
  "dramatic-plane-crash-explosion-footage": {
@@ -2613,7 +2623,7 @@
  "fearless-weasel-chases-man-michigan": {
   "added": "2026-12-17T18:33:40+00:00",
   "first": "2026-12-16T23:45:40+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://youtu.be/XFTIbA4QtaI",
   "niche": "ANIMALS",
   "one_line": "A home security camera in Michigan captured a fearless little weasel aggressively chasing a man and his chickens outside his home.",
@@ -2634,12 +2644,12 @@
   "added": "2026-12-18T13:06:22+00:00",
   "first": "2026-12-17T20:48:00+00:00",
   "last_check": "2026-12-18T13:06:22+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdENRNndDd2ZreFRBakFrbXUtSnZyb3R1RnFFNGlWN0pJdXVYaXE4V0RyQjJhZFFGRXdvMm42aGtOWU9YWFhVeUl3Z1otTFItNl9FY2VFa0VVXzZ4Uk5yTmF4cGJmSkthR2lWdVd1czVSTjNPbWpYYlhzajRDZzl1Y3FOUWtDcmt1NlNuQkpZR0RTTUJnUm0wT0lRd2tINnNOUXJVbkEtY19ud3prMWFHVWhsRFdPREtVQ05ZVjh1WHVObFhz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHYyWFE5THhVcGtTS3BIcUJTSUlOR3lEa1JMQkphWllvNHhQOFZKQThQYWdicDFhY1FIcHEzRHFoREhaQlMtQ2hTWWd5VkFlbFpTdFY1dkwtZmlGanhXUTVTeGVUTWQ5RW55dF9rMnlaMU94WmZFenFHWktPLTVxNk81bkZuUERDeGEwb2xKUC1CN3gxdm1ENk1Va0tDUHQ4?oc=5",
   "next": "NTSB final accident report",
   "next_date": "2027-11-18",
   "niche": "FLIGHT",
-  "one_line": "The NTSB released its report detailing safety factors in the FedEx MD-11 Miami runway overrun, noting the crew touched down 3,280 feet into the runway without ungrooved runway warnings.",
-  "topic": "NTSB report FedEx MD-11 Miami runway overrun",
+  "one_line": "The NTSB reported that a FedEx MD-11 touched down nearly 3,280 feet down the runway before its Miami overrun incident.",
+  "topic": "FedEx MD-11 Miami Overrun NTSB Report",
   "waves": [
    {
     "at": "2026-12-18T13:06:22+00:00",
@@ -2652,6 +2662,16 @@
     "what": "The NTSB preliminary report on the FedEx MD-11 Miami runway overrun revealed pilots experienced sliding with no brakes on an ungrooved runway without a NOTAM."
    }
   ]
+ },
+ "firefighters-rescue-woman-dog-drone-video": {
+  "added": "2026-12-19T23:17:41+00:00",
+  "first": "2026-12-19T04:23:00+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRDTmpULWVuYUlpbzc1bXpkbFZ6MnpEVjFCRFd2bnZ5a0ZWa255U2tnTjZ6d3h2em1HdTZiWlZoOVhjWkJEZ012dnJid1BIOUlrMjlUV0Z2a1FoUzRpQU9LbUFQSnZIUGRmM211UW9Md0h5b3RWc2VKOERndWpTUFRmS3BHQVJFQS1BUw?oc=5",
+  "niche": "VIRAL",
+  "one_line": "Dramatic drone footage captures firefighters rescuing a woman and her dog from fast-moving flames.",
+  "topic": "Drone video shows firefighters rescue woman and dog",
+  "waves": []
  },
  "fishing-trip-fatal-plane-crash-rain-maneuver": {
   "added": "2026-12-19T14:50:41+00:00",
@@ -3131,8 +3151,8 @@
   "first": "2026-12-19T10:46:42+00:00",
   "last_check": "2026-12-19T22:48:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVlLW10M0RWSjZULUdILTVONlBlSjZhWkd0QWlVWktPXy1md2hfWlZMSmF5dVpLVEhvZHJadER1bWJwVXc4Z25KRnJyTDItYmgwb0xZa19rTnN1OGVoVWI1OXZ3bHh6OUVfZ1JLX0Z0NlF3VnZKUHhSSWJaVGlpQlVodU1ZbTlDVXNiNlpBODhGeEtlWGFQWjNB?oc=5",
-  "next": "Final NTSB probable cause report",
-  "next_date": "2027-03-20",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "Investigators disclose that a private jet broke apart in midair before a fatal Florida crash.",
   "topic": "Private jet broke apart before Florida crash",
@@ -3326,7 +3346,7 @@
  "florida-learjet-crash-ntsb-details": {
   "added": "2026-12-17T00:18:54+00:00",
   "first": "2026-12-16T10:01:03+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFNISlZzZmhaLWJEYWxNdEFyM0hiTm05cUhzWHFaRWg3Nmo1dVcyX3lGSW9md2pjdFAxZ2hURHE1cFNLdU5rZHVsYkhsQVdlQnU2WDhfOHd2bGJUcXdSakJRdzRkMW9TaDZJcmZsZmlISFlkZ1R1T0NDVGdqbkd0ZXZ2RG81aWcyU2FXWjJKT3h1aE5HN3A5ajB2S2ZmbEZSRV9lUjBkR3pMa1FE?oc=5",
   "next": "NTSB investigative updates",
   "next_date": "2027-06-17",
@@ -4124,10 +4144,10 @@
  "house-overrides-epstein-veto": {
   "added": "2026-12-17T17:35:35+00:00",
   "first": "2026-12-17T16:10:00+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://youtu.be/D2rUNwg21VI",
-  "next": "DOJ document release",
-  "next_date": "2027-01-18",
+  "next": "Release schedule of the unredacted Epstein files",
+  "next_date": "2026-12-27",
   "niche": "OTHER",
   "one_line": "Congress overwhelmingly overrides President Trump's veto to enact the Epstein Files Transparency Act.",
   "topic": "Congress overrides Epstein veto",
@@ -4149,16 +4169,25 @@
     "outlets": 8,
     "size": 9,
     "what": "Congress overwhelmingly overrode President Trump's veto to enact the Epstein Files Transparency Act into law."
+   },
+   {
+    "at": "2026-12-19T23:17:41+00:00",
+    "headline": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
+    "outlets": 7,
+    "size": 9,
+    "what": "Congress successfully overrode the presidential veto to enact the Epstein Files Transparency Act, prompting a state lawsuit against the DOJ."
    }
   ]
  },
  "howard-lutnick-senate-hearing-nvidia": {
   "added": "2026-12-17T17:35:35+00:00",
   "first": "2026-12-17T17:05:35+00:00",
-  "last_check": "2026-12-18T08:08:34+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://youtu.be/vesCKv5eKHs",
-  "next": "Further export control announcements",
-  "next_date": "2027-01-10",
+  "next": "Further congressional investigations into chip export controls",
+  "next_date": "2027-01-05",
   "niche": "TECH",
   "one_line": "Commerce Secretary Howard Lutnick faced intense questioning in a Senate hearing regarding Nvidia microchip diversions to China.",
   "topic": "Howard Lutnick Senate hearing",
@@ -4180,6 +4209,15 @@
     "outlets": 8,
     "size": 8,
     "what": "Commerce Secretary Howard Lutnick faced combative questioning and bipartisan anger in a Senate hearing regarding Nvidia chip sales to China."
+   },
+   {
+    "at": "2026-12-19T23:17:41+00:00",
+    "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "Following Commerce Secretary Howard Lutnick's fiery Senate hearing, the Commerce Department blacklisted Megaspeed Indonesia and dozens of other entities over Nvidia chip diversions."
    }
   ]
  },
@@ -4868,19 +4906,19 @@
   "next": "official casualty and damage briefing",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "A gas explosion at the NIPCO plant in Festac Town, Lagos, injured multiple people and sparked a major fire.",
-  "topic": "Lagos NIPCO gas plant explosion and fire",
+  "one_line": "A gas explosion at the NIPCO plant in Festac Town, Lagos, injured multiple people and sparked a massive fire.",
+  "topic": "Lagos NIPCO gas plant explosion",
   "waves": []
  },
  "laguardia-air-traffic-controllers-suspended": {
   "added": "2026-12-18T15:32:56+00:00",
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T15:32:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSHpwd2ZGRFkyLWtzU3ZPTVNHX1NhdjlJaktCLS11Q2FNQUNBSVU3U0xQamxsZUNJbmJHMTdOLVkxZzY4RWZ5M0U2clBBR0lMUzZBbEpRMDZKbjRGVEJFWE9PRmNPNXlB?oc=5",
   "next": "NTSB final safety recommendations",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Two LaGuardia air traffic controllers were suspended for 30 days for leaving shifts early ahead of a runway collision.",
+  "one_line": "Two LaGuardia air traffic controllers were suspended for 30 days for leaving their shifts early before a fatal runway collision.",
   "topic": "LaGuardia air traffic controllers suspended",
   "waves": [
    {
@@ -5286,8 +5324,8 @@
   "next": "FAA incident report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "All flights were temporarily grounded at Los Angeles International Airport following a TRACON radar disruption.",
-  "topic": "LAX ground stop due to radar outage",
+  "one_line": "A radar disruption triggered an FAA ground stop and delayed hundreds of flights at Los Angeles International Airport.",
+  "topic": "LAX radar glitch ground stop",
   "waves": [
    {
     "at": "2026-12-19T10:57:01+00:00",
@@ -6663,8 +6701,8 @@
   "next": "Official extradition or flight tracking confirmation",
   "next_date": "2026-12-25",
   "niche": "FLIGHT",
-  "one_line": "A plane linked to a fugitive US hacker accused in a massive data breach has been discovered in Canada amid reports he fled to Russia.",
-  "topic": "Hacker's plane found in Canada",
+  "one_line": "The plane of a missing American pilot linked to a hacking case was found in Canada as he reportedly escaped to Russia.",
+  "topic": "Missing hacker plane found Canada",
   "waves": [
    {
     "at": "2026-12-19T18:25:00+00:00",
@@ -7061,8 +7099,8 @@
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-19T22:48:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-  "next": "Preliminary NTSB accident report",
-  "next_date": "2027-01-10",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB reported that the pilot made no distress call in a Mississippi plane crash that killed 6 family members.",
   "topic": "NTSB: No distress call before Mississippi Sound crash",
@@ -7392,6 +7430,16 @@
    }
   ]
  },
+ "nyc-construction-site-building-collapse-landslide": {
+  "added": "2026-12-19T23:17:41+00:00",
+  "first": "2026-12-19T11:47:00+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV1IyNHI2S1BzOWV3T2NjOE9xM1BhbkhzNGl3S3c1QzB6X2x2TGxfeV9TeXdGWUxpY0UtaTZQclBSSmhyOWpKUVdwRzd4N1A1cXFBZVRtZ2lZUFR1MS15cUxta1NkNmx4Vmw5ckJMdTNRcVdobEF4UnFocm8wVHpWQ3A2TUQ2Z0txTHZoaW9vMlpHekFuY0M3NDBjYjZFS3ZDQWhkSUZWeXRZd3lmeTRuWGMxWVl0eXJnSzhvX3VaRQ?oc=5",
+  "niche": "DISASTER",
+  "one_line": "Two women were killed following a building collapse and landslide at a construction site in New York City.",
+  "topic": "NYC construction site building collapse landslide",
+  "waves": []
+ },
  "nyc-construction-site-collapse-landslide": {
   "added": "2026-12-19T20:22:10+00:00",
   "first": "2026-12-19T11:47:00+00:00",
@@ -7539,7 +7587,8 @@
  "oregon-washington-atmospheric-river": {
   "added": "2026-12-19T10:57:01+00:00",
   "aka": [
-   "pacific-northwest-winter-storm-arabella"
+   "pacific-northwest-winter-storm-arabella",
+   "pacific-northwest-winter-storm-dec-2026"
   ],
   "first": "2026-12-18T11:20:36+00:00",
   "last_check": "2026-12-19T10:57:01+00:00",
@@ -9195,7 +9244,7 @@
  "spacex-classified-space-force-mission-california": {
   "added": "2026-12-18T07:53:19+00:00",
   "first": "2026-12-17T06:38:48+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZIQ3NrUFZGWXFkR3NJMHJMREgzcnlNaWV2SThiS3d5TTkyTUZQTU5pNjA3RkdNQklqUGM1b1ZRMzNhcndhQTM2d1ZidmZKZVZGMzFRU1hIS0JuQlVKQ1V6UkoybF9oXzlXTnMwakVQMzFCaDFRam1ramczcmpVWVRvSm8yTnRfZUdua01jejhKekg3Y3UzYjVpT0Q4elBCV0YyZTg2eHZpd2hsWkYzRG5jLU9fR3lIX1FLZGtVQQ?oc=5",
   "niche": "SPACE",
   "one_line": "SpaceX successfully launches a classified payload for the U.S. Space Force from California with a Falcon 9 booster landing.",
@@ -9227,14 +9276,24 @@
  "spacex-first-florida-starship-booster-lc39a": {
   "added": "2026-12-18T07:53:19+00:00",
   "first": "2026-12-17T11:00:00+00:00",
-  "last_check": "2026-12-18T07:53:19+00:00",
+  "last_check": "2026-12-19T23:17:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5",
-  "next": "Propellant test at Launch Complex 39A",
-  "next_date": "2026-12-18",
+  "next": "Static fire test results",
+  "next_date": "2026-12-23",
   "niche": "SPACE",
   "one_line": "SpaceX moves its first Florida-bound Starship booster to Launch Complex 39A at Kennedy Space Center for fueling tests.",
   "topic": "SpaceX Florida Starship booster",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-19T23:17:41+00:00",
+    "headline": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3o1S0dwLVlmQnlYeDNWVzlXZUhQNk9oX0dUZlhpaUJwVWItR0J3YU1nNUcxd3NKYi1rR2Zrd2padzRFZFJuRk9DbW5sMzBiS2pPbF9ua0dNcTRTdFdxYWJDM1VOd0loeXVYNzZsdVJXN3hXTDBMSHdmSVpSWldfS1otelBibjFwRXE2aFoxOE5TS21BOV9EaUoxcGNpZDMwT3N1eS1ENlVnWTFKcG5fbDRnZTQ?oc=5",
+    "outlets": 6,
+    "size": 5,
+    "what": "SpaceX has placed its first Florida-bound Starship booster on the launch pad at Kennedy Space Center to begin propellant testing."
+   }
+  ]
  },
  "spacex-starbase-test-fire": {
   "added": "2026-12-16T11:15:13+00:00",
@@ -9260,6 +9319,9 @@
  },
  "spacex-starship-amazon-launch": {
   "added": "2026-12-19T10:57:01+00:00",
+  "aka": [
+   "spacex-launches-amazon-leo-satellites-florida"
+  ],
   "first": "2026-12-18T11:00:00+00:00",
   "last_check": "2026-12-19T10:57:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
@@ -9309,10 +9371,10 @@
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-19T09:59:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
-  "next": "Starship Flight 16 launch",
+  "next": "2026-12-20",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX stacks its megarocket ahead of the Starship Flight 16 historic double-catch attempt scheduled for Dec. 20.",
+  "one_line": "SpaceX prepared to launch Starship Flight 16 for a historic double-catch landing attempt at Starbase.",
   "topic": "SpaceX Starship Flight 16 double catch attempt",
   "waves": []
  },
