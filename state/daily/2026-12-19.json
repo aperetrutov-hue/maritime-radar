@@ -1,5 +1,5 @@
 {
- "ai_calls": 301,
+ "ai_calls": 306,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Türkiye plans to replace Russian S-400 missile systems with other weapons"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says 2nd tanker caught fire in Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly addresses attacks on merchant vessels in waterways, tied to ongoing geopolitical conflicts.",
+   "title": "Eight nations in Berlin urge halt to attacks on merchant vessels across three key waterways"
   }
  ],
  "items": [
@@ -1274,6 +1284,34 @@
    "story": "historic-shipwreck-cooking-pot-bones",
    "title": "In 2023, a Swedish auction buyer found a handwritten note inside a silver-plated teapot linking it to the",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "davie-three-vehicle-crash-i595",
+   "title": "Woman killed, 2 others injured in 3-vehicle crash in Davie shutting down I-595 lanes for hours",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "peru-andes-mudslide",
+   "title": "Peru mudslide kills at least 19 in Andes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "zimbabwe-boat-sinking-arrest",
+   "title": "World: Zimbabwe arrests official after boat sinking that kil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coast-guard-cocaine-seizure-san-juan",
+   "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
+   "us": true
   }
  ],
  "morning_sent": true,
