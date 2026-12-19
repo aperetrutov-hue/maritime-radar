@@ -1,5 +1,5 @@
 {
- "ai_calls": 395,
+ "ai_calls": 396,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,16 @@
    "conf": 100,
    "reason": "A Panama-flagged tanker was hit by a drone in the Black Sea during ongoing armed conflict.",
    "title": "Black Sea Attack: Panama-Flagged Tanker Carrying 2 Indian Seafarers Hit By Drone, Crew Evacuated"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly discusses NATO states on the Black Sea being drawn into the escalation of the Ukraine war.",
+   "title": "FACTBOX - How NATO states on the Black Sea are being drawn into Ukraine war escalation"
+  },
+  {
+   "conf": 90,
+   "reason": "US sanctions on ship managers, agents, and vessels as part of sanctions enforcement (shadow fleet/economic fury related to conflict/evasion).",
+   "title": "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues"
   }
  ],
  "items": [
@@ -2014,6 +2024,34 @@
    "story": "historic-shipwreck-discovered-intact",
    "title": "Ship that sank 146 years ago found intact",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Two killed in bike-tanker crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "karnataka-crusher-unit-tyre-theft",
+   "title": "Men in nightgowns steal 20 tyres from Karnataka minister, MP’s crusher units",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "san-diego-holiday-boat-parade-guide",
+   "title": "Jungle Bells, Holiday Boat Parade, Christmas Cruises: San Diego Weekend Guide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tonga-drug-seizures-geographic-vulnerability",
+   "title": "US, NZ and French Polynesian drug seizures highlight UN concerns over Tonga’s role as a transit point and rising meth use",
+   "us": true
   }
  ],
  "morning_sent": true,
