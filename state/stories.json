@@ -5204,6 +5204,41 @@
   "topic": "Inclement weather flight diversions",
   "us": false
  },
+ "cancun-intersection-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T15:39:21+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Driver arrested, two confirmed dead in Cancun intersection crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR09veWt1aE1vZlhhdHJqczFGUGVuZkM5WFQxTEZfWDZZb3JOMTdENEtncWpWWHNSR29hY1I5Rkp3aW1xaGR2UFN6ZkRFZ0NrblhRVFNVNHBqT1NQQXBGV2FvMzRyYjJSOUowNVFmYTlMNzEtajNFSl94d04xaHlkZzZ0ei11TkRwSnpCMzJfOFJyWjhMMUxiMlVOeG4tRGhqWEN0LXRn?oc=5",
+   "published": "2026-12-19T15:36:17+00:00",
+   "title": "Driver arrested, two confirmed dead in Cancun intersection crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR09veWt1aE1vZlhhdHJqczFGUGVuZkM5WFQxTEZfWDZZb3JOMTdENEtncWpWWHNSR29hY1I5Rkp3aW1xaGR2UFN6ZkRFZ0NrblhRVFNVNHBqT1NQQXBGV2FvMzRyYjJSOUowNVFmYTlMNzEtajNFSl94d04xaHlkZzZ0ei11TkRwSnpCMzJfOFJyWjhMMUxiMlVOeG4tRGhqWEN0LXRn?oc=5",
+  "names": [],
+  "one_line": "A driver was arrested and two people were confirmed dead in a Cancun intersection collision.",
+  "recent": [
+   {
+    "published": "2026-12-19T15:36:17+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Driver arrested, two confirmed dead in Cancun intersection crash",
+  "topic": "Cancun intersection crash",
+  "us": false
+ },
  "cancun-isla-mujeres-structure-fire": {
   "alerted": null,
   "big_sent": false,
@@ -9122,6 +9157,39 @@
   "topic": "COMAC rejects faulty tanker claims",
   "us": false
  },
+ "congress-original-fat-cat-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Meet Congress’ original fat cat | Holy Cow! History"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRllaX2pFemtUR08zdEpYdEZSX3RSVUlONzMxQmxUa1V4NXJPQ3VXRjJKdWxnY3E5eTk4YTVTSER6MHoxQmdzdDdaUEpmU0VweEl3RF9rWjlqb2pkRmJOZzBTdk9mTU5nVXR4bGxXTjFKM1R0NUQwYjRtdmpQYXJabzYzUkdsXzAxOHloYnBMYUF2dnQtZWNoTGxMVU1kNHVuNTQ5WGZYZHY2VHg3emdzZ09GZzRPUjRKTVhFNEhWS1l4aGpxWHhOUXdR?oc=5",
+   "published": "2026-12-19T15:00:00+00:00",
+   "title": "Meet Congress’ original fat cat | Holy Cow! History"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRllaX2pFemtUR08zdEpYdEZSX3RSVUlONzMxQmxUa1V4NXJPQ3VXRjJKdWxnY3E5eTk4YTVTSER6MHoxQmdzdDdaUEpmU0VweEl3RF9rWjlqb2pkRmJOZzBTdk9mTU5nVXR4bGxXTjFKM1R0NUQwYjRtdmpQYXJabzYzUkdsXzAxOHloYnBMYUF2dnQtZWNoTGxMVU1kNHVuNTQ5WGZYZHY2VHg3emdzZ09GZzRPUjRKTVhFNEhWS1l4aGpxWHhOUXdR?oc=5",
+  "names": [],
+  "one_line": "A historical feature examines political figures in early Congress.",
+  "recent": [
+   {
+    "published": "2026-12-19T15:00:00+00:00",
+    "source": "Lompoc Record",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Lompoc Record"
+  ],
+  "title": "Meet Congress’ original fat cat | Holy Cow! History",
+  "topic": "Congressional history feature",
+  "us": true
+ },
  "connacht-exeter-rugby-match": {
   "alerted": null,
   "big_sent": false,
@@ -12678,44 +12746,6 @@
   ],
   "title": "City of Erie, PennDOT prepare for incoming winter weather",
   "topic": "Winter weather preparation",
-  "us": true
- },
- "escondido-helicopter-crash-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-12T03:54:28+00:00",
-  "headlines": [
-   "Preliminary report details helicopter crash that killed Escondido pilot",
-   "NTSB Identifies Improper Landing Gear Installation In Fatal Learjet Crash In Arizona",
-   "California helicopter crash that killed 2 was a ‘discovery flight,’ preliminary findings say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:01:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW1ZQlZNMzh6bWZIRVBuTXMtcUVRdTFpTFlkbDktUlNyMTV6U0JES3pZb3FTVkJDd0xld1U5R29MT1BtS19lVk9VbmlXNTNwZTI2eHRtc1Z2dFBaeVZjYTdKak5pU2J1REd0REdreGU2QXB2YzExbG1MLVFlaHFsajYwQXA5R2ZmN29QNHl0RHFHdzU5RWstVTBCdmtBbVJWNDIyYUdGYkZWcHkwdk1MekdGSnNVS09TWFpaUDNYR1FPQQ?oc=5",
-   "published": "2026-12-12T05:45:30+00:00",
-   "title": "NTSB Identifies Improper Landing Gear Installation In Fatal Learjet Crash In Arizona"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWtqZTNZMDh4YU9SU1NrQjI4SFBweTBuRWx4ZmlOWWRDMHVLazkwSU1ULUdrbHo4dzJUMHNBa0ItLVloWjVma3ptenc3cDZrMUIta2JraHJWSDBNazI1YWdXRTVEQ20zUGhDOVZWNVJETDlKYk8yOGMzRjBSajk2YUJNTERySTRKRm02bW04bHU3Z1lEX1VzSFhEX3RjUQ?oc=5",
-  "names": [],
-  "one_line": "A preliminary report details the helicopter crash that killed an Escondido pilot.",
-  "recent": [
-   {
-    "published": "2026-12-12T05:45:30+00:00",
-    "source": "aviationtoday.in",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Coast News Group",
-   "aviationtoday.in",
-   "The Mercury News"
-  ],
-  "title": "Preliminary report details helicopter crash that killed Escondido pilot",
-  "topic": "Helicopter crash preliminary report",
   "us": true
  },
  "europe-cocaine-tsunami-seizures": {
@@ -17479,6 +17509,41 @@
   ],
   "title": "TRAFFIC ADVISORY - HIGHWAY 905\n\nPlease avoid the area of Highway 905 and Old Reaves Ferry Road in Conway, as lanes of traffic are currently blocked due to response to a two-vehicle crash.\n\nTwo people are being transported to the hospital with injuries at this time.\n\nHorry County Fire Rescue was dispatched at 7:14 p.m.\n\nSouth Carolina Highway Patrol is investigating.\n\nPlease avoid the area to avoid possible delays, and for the safety of those on scene.\n\n#HCFR",
   "topic": "Highway traffic accident response",
+  "us": true
+ },
+ "hilton-head-coast-guard-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T15:39:21+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Coast Guard rescues 2 people aboard vessel off Hilton Head Island"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXJXVmJUMkZSdUxwdVhpT2NHd1JSM1VfTmRlMXlzSHhLaEFzZmRtUFpROHNrQVY0ZGlLMHNoOWhtS3NPdElBLWFKZk10R0QtZjh5OFZ0Zk9JRnE2ejlwU2IybEc3M1lNWWlQWkRNTDlweEEzZ2ZReGxTeDJObEtZb053RTdoQWhqRnZSMGRvRXZiTFBRN3dzRi1xVXY3SHc?oc=5",
+   "published": "2026-12-19T15:06:00+00:00",
+   "title": "Coast Guard rescues 2 people aboard vessel off Hilton Head Island"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXJXVmJUMkZSdUxwdVhpT2NHd1JSM1VfTmRlMXlzSHhLaEFzZmRtUFpROHNrQVY0ZGlLMHNoOWhtS3NPdElBLWFKZk10R0QtZjh5OFZ0Zk9JRnE2ejlwU2IybEc3M1lNWWlQWkRNTDlweEEzZ2ZReGxTeDJObEtZb053RTdoQWhqRnZSMGRvRXZiTFBRN3dzRi1xVXY3SHc?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard rescued two people aboard a vessel off Hilton Head Island.",
+  "recent": [
+   {
+    "published": "2026-12-19T15:06:00+00:00",
+    "source": "WTOC",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "WTOC"
+  ],
+  "title": "Coast Guard rescues 2 people aboard vessel off Hilton Head Island",
+  "topic": "Coast Guard vessel rescue",
   "us": true
  },
  "historic-pedicab-tour": {
@@ -22763,34 +22828,6 @@
   "topic": "Aircraft collision report",
   "us": false
  },
- "lake-michigan-fishing-boat-missing-1998": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-12T15:20:38+00:00",
-  "headlines": [
-   "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:20:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTFpa2hVUmMyZXNEa3N4ZVRJN3dXZFF6ZHEwTmhnSWJJeU14VVl4QWpCTXpqYmZWOWh3cUQ0NDZ4bjMwVlFzT3Rsa0ZNcFRacWtMdDZyQ2U5V3JKSUtWT0kzWTJJVnhVWGp6bkdsbEx4dGJSLUdkRVUwb0E3WEx0TWFaTDlZaEdJUVBuSTVYYzdod08zSWlpQndpdlM1T0ZQZm5ic01XaXpTRmgxWE4tdjJQTkQ4NnV4RGR2VmxHeWpxSWZqNHdLVnJnb0g?oc=5",
-   "published": "2026-12-11T18:13:34+00:00",
-   "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTFpa2hVUmMyZXNEa3N4ZVRJN3dXZFF6ZHEwTmhnSWJJeU14VVl4QWpCTXpqYmZWOWh3cUQ0NDZ4bjMwVlFzT3Rsa0ZNcFRacWtMdDZyQ2U5V3JKSUtWT0kzWTJJVnhVWGp6bkdsbEx4dGJSLUdkRVUwb0E3WEx0TWFaTDlZaEdJUVBuSTVYYzdod08zSWlpQndpdlM1T0ZQZm5ic01XaXpTRmgxWE4tdjJQTkQ4NnV4RGR2VmxHeWpxSWZqNHdLVnJnb0g?oc=5",
-  "names": [],
-  "one_line": "A historical look-back at a fishing boat that went missing on Lake Michigan on December 11, 1998.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "This Day in History: December 11, 1998 - Fishing boat goes missing on Lake Michigan",
-  "topic": "Lake Michigan fishing boat missing anniversary",
-  "us": true
- },
  "lake-superior-wreck-discovery-19th-century": {
   "alerted": null,
   "big_sent": false,
@@ -24070,6 +24107,33 @@
   "topic": "Dog rescued on US-1",
   "us": true
  },
+ "lucas-county-measles-case": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Measles case reported in Lucas County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnhBX2p6OTZ1MGNGelpCc1RWSnk3aXBGWkduZ0ptUWd1VXZrenk1VkhWb3B1d2tHcEs3TW1BaXNnZ2VBT2RoZndKZFgzOW9IWFVaU29HVEhTRUt6UjAwWHAxeTJYb3JSbjFFbkluZHRqeU5aLWFlVkl4UVlFRV9fSVlsRGhLX1RWZnFZUzFfSjI2OUNrc3cydWt3TQ?oc=5",
+   "published": "2026-12-19T00:03:25+00:00",
+   "title": "Measles case reported in Lucas County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnhBX2p6OTZ1MGNGelpCc1RWSnk3aXBGWkduZ0ptUWd1VXZrenk1VkhWb3B1d2tHcEs3TW1BaXNnZ2VBT2RoZndKZFgzOW9IWFVaU29HVEhTRUt6UjAwWHAxeTJYb3JSbjFFbkluZHRqeU5aLWFlVkl4UVlFRV9fSVlsRGhLX1RWZnFZUzFfSjI2OUNrc3cydWt3TQ?oc=5",
+  "names": [],
+  "one_line": "A measles case has been reported in Lucas County.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Measles case reported in Lucas County",
+  "topic": "Measles case Lucas County",
+  "us": true
+ },
  "lucknow-dense-fog-multi-vehicle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -24748,35 +24812,6 @@
   "title": "Man repairing pump inside well dies, kin allege safety lapse",
   "topic": "Fatal well repair accident",
   "us": false
- },
- "manchester-airport-plane-wing-strike": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -47,
-  "first_seen": "2026-12-12T02:46:37+00:00",
-  "headlines": [
-   "Plane narrowly avoids wing strike at Manchester airport",
-   "Watch as a 767 narrowly avoids disaster by hitting a light pole and truck in New Jersey. Slow-mo footage reveals the close call with the left main gear! What do you think happened? Join the discussion below! #aviation #nearMiss..."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:01:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOcWhTRGRROVd2RHFOQ0pBUXNyYTJuc3I2Mmx2Y1g0YlBLdGZWelpTU3Z1bG5mTWpJZV94b2x5NmNCV0ZaLVFteUY3VHdrUm5KTnRkc1I0Nlc2RGhjcm9td2lBV2I3YjR3bElzcld3ODZxY2tSTFNwRVVoT3JMeVFjam5fNU9DYjJOVWhob2VmTXNLak5OOUY1YVE3azFkWExmS3ZEUVh0Q2x1RHhCQW9yTy1SUFF5bGFQbjNQSFk2VG5CWUxXQ1dpVXJVdTllWWVka3AyVGRRT25OSmtLcEdwRUlCcC1JNnBNNk92dWwxbTNTZXlvcVdvUTliTG8zV1JLQ1k1VjFibUVSc3ItTWg4V3J0am9ZcmxtMC1fWWo0TGdTUTVRa0U4MDVBdE84NjRIX1Q2VDFlRXFiLWFVQWVaWWZrUXZ4dUswbHlfY0MtN1I3b2E0ZXZzZ09MYzlQbEwzeEJPZWRfMm5ibWwxcUI1T1dSTkVydDdNVnY2SGpSejh1aWt1cTlFSUp1aUdIX1pJVjVkV1N6ejhHbkU?oc=5",
-   "published": "2026-12-11T22:14:57+00:00",
-   "title": "Watch as a 767 narrowly avoids disaster by hitting a light pole and truck in New Jersey. Slow-mo footage reveals the close call with the left main gear! What do you think happened? Join the discussion below! #aviation #nearMiss..."
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1lRUXNRZDBPTm1CdHJUMFN6YUp0UDhLZll3NEs3ME9DVllxZkN6LXZUcHUyOWhSdU92dVI4R09hcjZrNWthci0wQjBPMlhOeVVMUWFYUlBWb2dfWW41dGNNWEhIYWVwd3RSYWhzX1RTZ2VDX2xjUkl1T2FFZi1qaUZZRlgwWlpUYTlwNHJ6QmNFVVJiQlZaaGhDREFhYUhvX2ZBX194QWZPSjl1N3VSN1ZGQzNSX0xEYzhYRTFB?oc=5",
-  "names": [],
-  "one_line": "An airplane narrowly avoids a wing strike at Manchester airport.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Plane narrowly avoids wing strike at Manchester airport",
-  "topic": "Manchester airport plane near wing strike",
-  "us": true
  },
  "manly-surfer-irb-collision": {
   "alerted": null,
@@ -25582,19 +25617,19 @@
   "eff": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
-   "Indian Navy and Mauritius Coast Guard Seize 360 Kg of Suspected Drugs Worth Rs 1,050 Crore in Indian Ocean",
    "Indian Navys INS Ikshak Seizes 360 Kg Crystal Meth Worth Over ₹500 Crore In Joint Anti-Drug Operation Off",
    "Indian Navy Intercepts Drug Vessel off Mauritius; 4 Pakistanis Aboard",
    "INS Ikshak and P-8I aircraft help Mauritius record biggest maritime Crystal Meth bust in Indian Ocean",
    "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
-   "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore"
+   "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore",
+   "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T12:44:20+00:00",
+  "last_seen": "2026-12-19T15:39:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmdsSXpqUU0tSU9hOGhqLVFIQmJsTkc5a3UzLXhGdmJCNDEwQUZubmw5c2dLcUU4OXpnMkRnODdScW9RQXhmU21sTzFNN3VQdEtTRDVkNVVfdnFyZlg5YWtveXByODEwVE9vb3Q2ZnIzMU9YdVRXVkQ1NnVFaWZ4X3dTYWI2eDQ?oc=5",
-   "published": "2026-12-19T12:37:11+00:00",
-   "title": "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2NNNFlzUGxQd2NqZXdVcHBBaGNOTllhMG9xTmh3bmZRVGRhZTJQdVdZYnF0UzRQRTctVzZ1clZPdnlYcnVBLVo3NEFUYW0wMXdBcl9Sa3lObUhjWXVPcmF6dTRacVYwbGJCLTVTSU9NNFcxNUFycV9Nc1g2RHVTbXZlOGtsR0QtcExLQVQtNGZEb0U2NFVrSkJBYXVYeE0?oc=5",
+   "published": "2026-12-19T15:24:24+00:00",
+   "title": "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQi1nZzdoM1ZyUjFqTWNnV1ZULXNKZ05valB5ZEUyNlhNYzJjcXNNaG42QW05eWZVRURUeXhzVkZ4cGYzS2l1ckdQVmNibVVFanFqOGJWaElwYS13Z3JiV3cwaGhDc0NsYV9CQ0pvYkRxUF9OVUF5T1c2SGJFRFFQcktkck5aOHR1WjJGeW91TnVPSnkwSWs4eXI2Xy1IQXkteVFILVJuSVdxbWYtSk01bUlrc1Q4Mkxka3paQXpBZnFabjBKc2VoREs1Z2RmWXh1cHJBdi1UdTBXc3JjUEtFWDJsSHNYSDN6bXVkTUI4S2t0RzlNc2ZJUTlTMnZEQllfdG8yQkk5SFNrU3FZRTlXSEo1VDNHYnFPZGNrd0hGdlcxcTZteHdKZ3FsbkxDMzg2ckpqZ2VBMW83YzVQNzFZMkUyZ9IByAJBVV95cUxQRkV4b3NLbHA1NzBuY3hlczZ0QUN1by1rSHlvSVVOR0ZQdXdFZ0hxbWp6SUo5c0JuU1RSWjZRcU50N185UTEyamo3ejZ1R3lKZ0tYN3VGcGlrMzdpX25zNllhVnV0UExUUlJId2Nib0IyN242SVpwcXI2N2E1Sk9ObHRMOThFcW10QW9iVll5cHhyYXZhZlNlaGFOVGRfR1NuZ2Ztb0NOMlVaVFE0NGJlSHdpXzF1OE1VaXVxQ3BVRFItNkZVb09pY0dkejlXT01JTGZ4Ymlma1lBVjVRS2xlNFRuYjF2RkFwaFZKb3A0VW9Oc0cxXzZTYWlFSTJUNTZtQ0pubWJqRjdYUkViYTdMVGh3bjF2UUUtVnpwT0x2VWxTMjRYa1RqNXh1MDFiOE9aWjU5X2ZEN2RXY05KcGNjRzQxTk83bDZy?oc=5",
   "names": [
@@ -25603,16 +25638,6 @@
   "one_line": "India and Mauritius intercept a boat with foreign nationals carrying a massive drug haul using naval assets.",
   "recent": [
    {
-    "published": "2026-12-19T02:26:57+00:00",
-    "source": "Hiiraan Online",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T02:53:56+00:00",
-    "source": "Hiru News",
-    "trade": false
-   },
-   {
     "published": "2026-12-19T04:17:01+00:00",
     "source": "The Economic Times",
     "trade": false
@@ -25620,11 +25645,6 @@
    {
     "published": "2026-12-19T03:50:08+00:00",
     "source": "Newswire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T03:36:36+00:00",
-    "source": "News Karnataka",
     "trade": false
    },
    {
@@ -25673,11 +25693,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-19T02:56:45+00:00",
-    "source": "NKTV",
-    "trade": false
-   },
-   {
     "published": "2026-12-19T09:41:13+00:00",
     "source": "Free Press Journal",
     "trade": false
@@ -25695,6 +25710,11 @@
    {
     "published": "2026-12-19T12:37:11+00:00",
     "source": "INDToday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T15:24:24+00:00",
+    "source": "The 420.in",
     "trade": false
    }
   ],
@@ -25723,7 +25743,8 @@
    "Pragativadi",
    "prameyanews.com",
    "Dainik Jagran MP CG",
-   "INDToday"
+   "INDToday",
+   "The 420.in"
   ],
   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
   "topic": "Indian Navy crystal meth seizure",
@@ -28857,40 +28878,6 @@
   ],
   "title": "Pilot of missing New Hampshire plane no longer in U.S., investigators believe",
   "topic": "Missing New Hampshire plane pilot",
-  "us": true
- },
- "new-lenox-woman-dominican-hospital-cruise-injury": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-12T15:20:38+00:00",
-  "headlines": [
-   "New Lenox Woman, 75, Stranded in Dominican Hospital After Cruise Injury"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:20:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFhfdGZPa2hRbFlVbElkaHltNnNpaHJlajVZcUQ0UVMzRmxPM3pZTzM5djZmVVRQQU9najJ0SUI2MENNSnBUQXF6aXZYSTd5azg0S2RRTXViaFppWFNScmE3ckVOTjR6aURrTmJhQWQwYjE4WGNrQnhTR25oU3k4VGM4WVZrM1M5Z0VLVDlmRmlCdUNVempGN0RoVTRGRldq?oc=5",
-   "published": "2026-12-12T14:03:20+00:00",
-   "title": "New Lenox Woman, 75, Stranded in Dominican Hospital After Cruise Injury"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFhfdGZPa2hRbFlVbElkaHltNnNpaHJlajVZcUQ0UVMzRmxPM3pZTzM5djZmVVRQQU9najJ0SUI2MENNSnBUQXF6aXZYSTd5azg0S2RRTXViaFppWFNScmE3ckVOTjR6aURrTmJhQWQwYjE4WGNrQnhTR25oU3k4VGM4WVZrM1M5Z0VLVDlmRmlCdUNVempGN0RoVTRGRldq?oc=5",
-  "names": [],
-  "one_line": "A 75-year-old woman from Illinois is stranded in a Dominican hospital after suffering an injury during a cruise.",
-  "recent": [
-   {
-    "published": "2026-12-12T14:03:20+00:00",
-    "source": "Hoodline",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Hoodline"
-  ],
-  "title": "New Lenox Woman, 75, Stranded in Dominican Hospital After Cruise Injury",
-  "topic": "Cruise passenger stranded in Dominican hospital",
   "us": true
  },
  "new-london-car-building-crash": {
@@ -34583,6 +34570,41 @@
   "topic": "P&O Cruises onboard wedding",
   "us": false
  },
+ "raging-bull-anniversary-robert-de-niro": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Celebrating 46 Years of 'Raging Bull', Robert De Niro's Iconic Role in a Cinematic Masterpiece"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTi03OWpiUGVNRkNtU1MwdEVSeW96REtLWm9mbnVCZks1NGNvSE04TnBnVERTckZzNFB6QzFJSE5MTzl4Z090N0JGTXVtdlppUjR2dksyUlpZSS1wWTRVWHNUc3lyWGtoaFhsU0tNNHFVNldNdnl0WThuR3I1Yk5PcTZ3?oc=5",
+   "published": "2026-12-19T12:00:00+00:00",
+   "title": "Celebrating 46 Years of 'Raging Bull', Robert De Niro's Iconic Role in a Cinematic Masterpiece"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTi03OWpiUGVNRkNtU1MwdEVSeW96REtLWm9mbnVCZks1NGNvSE04TnBnVERTckZzNFB6QzFJSE5MTzl4Z090N0JGTXVtdlppUjR2dksyUlpZSS1wWTRVWHNUc3lyWGtoaFhsU0tNNHFVNldNdnl0WThuR3I1Yk5PcTZ3?oc=5",
+  "names": [
+   "Robert De Niro"
+  ],
+  "one_line": "An article celebrates the 46th anniversary of the film Raging Bull starring Robert De Niro.",
+  "recent": [
+   {
+    "published": "2026-12-19T12:00:00+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Celebrating 46 Years of 'Raging Bull', Robert De Niro's Iconic Role in a Cinematic Masterpiece",
+  "topic": "Raging Bull film anniversary",
+  "us": true
+ },
  "raphoe-creative-award-los-angeles": {
   "alerted": null,
   "big_sent": false,
@@ -39144,6 +39166,39 @@
   ],
   "title": "100kg of heroin seized from fishing boat intercepted off southern coast",
   "topic": "Heroin seized from fishing boat",
+  "us": false
+ },
+ "sri-lanka-navy-drug-smuggling-operation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T15:39:21+00:00",
+  "headlines": [
+   "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T15:39:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83ZXVFeHZyS2MzQ3Q3WElyVmhmVExpY2FrWmVaRUVFeldaSnpkWFRDTnJEQVJ1RTlPbFREUzF5Ujh5RDBIZmNN?oc=5",
+   "published": "2026-12-19T14:16:16+00:00",
+   "title": "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83ZXVFeHZyS2MzQ3Q3WElyVmhmVExpY2FrWmVaRUVFeldaSnpkWFRDTnJEQVJ1RTlPbFREUzF5Ujh5RDBIZmNN?oc=5",
+  "names": [],
+  "one_line": "The Sri Lanka Navy seized narcotics worth nearly Rs 121 billion during the 'A Nation United' operation.",
+  "recent": [
+   {
+    "published": "2026-12-19T14:16:16+00:00",
+    "source": "Ada Derana",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Ada Derana"
+  ],
+  "title": "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief",
+  "topic": "Navy drug seizure operation",
   "us": false
  },
  "ss-bannockburn-disappearance-1902": {
@@ -46077,28 +46132,30 @@
   "breaking": false,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "Woman Accused of Claiming Work Hours While on a Carnival Cruise"
+   "Woman Accused of Claiming Work Hours While on a Carnival Cruise",
+   "Louisiana Woman Arrested for Allegedly Cruising on Carnival on Medicaid’s Dime"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T15:39:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTdmSWgtaGhRYWhOQU9NM1NrQnU5VnBoV3UxRmpDcTFQd3NQSG1KQmw5VEVjSTN4WURqaHFPd05NV1pyRHVMdGxzU3NVVmhuNGV6X2lXb0R2S1lUcExTbWlVUDRUNUVjczFGXzRKTU5HNy1Sam84eHh3N2N5NzB5WkxXZHM4Vk9XWWFCUWduNkVSS2gydHNucURHMEIwQQ?oc=5",
-   "published": "2026-12-19T03:04:14+00:00",
-   "title": "Woman Accused of Claiming Work Hours While on a Carnival Cruise"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHpreEUxUDVoMmVBRnlHYUYycEwwNTkxRkJOeVhyX19lSVVONkJjaVFDWkFBX1VORC1YelNDNWZ0bzBUSFFSYnpTclJBY2drWnNZR1ppUmJtR1hncHFNdzlER1JmeXc2Q2l2a290cnpuNWlfWWREOThha01WZXIybUp2T2x2Zkc1WDNZSlZTVzR2NmZfckxn?oc=5",
+   "published": "2026-12-19T15:13:55+00:00",
+   "title": "Louisiana Woman Arrested for Allegedly Cruising on Carnival on Medicaid’s Dime"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTdmSWgtaGhRYWhOQU9NM1NrQnU5VnBoV3UxRmpDcTFQd3NQSG1KQmw5VEVjSTN4WURqaHFPd05NV1pyRHVMdGxzU3NVVmhuNGV6X2lXb0R2S1lUcExTbWlVUDRUNUVjczFGXzRKTU5HNy1Sam84eHh3N2N5NzB5WkxXZHM4Vk9XWWFCUWduNkVSS2gydHNucURHMEIwQQ?oc=5",
   "names": [],
   "one_line": "A woman was accused of claiming work hours while vacationing on a Carnival cruise.",
   "recent": [
    {
-    "published": "2026-12-19T03:04:14+00:00",
-    "source": "Cruise Hive",
+    "published": "2026-12-19T15:13:55+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Yahoo"
   ],
   "title": "Woman Accused of Claiming Work Hours While on a Carnival Cruise",
   "topic": "Working remotely from cruise ship fraud",

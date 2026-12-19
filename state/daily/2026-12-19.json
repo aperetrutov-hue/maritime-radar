@@ -1,5 +1,5 @@
 {
- "ai_calls": 359,
+ "ai_calls": 360,
  "alerts": [],
  "blocked": [
   {
@@ -1694,6 +1694,62 @@
    "story": "united-states-coast-guard-news",
    "title": "261129-D-G0214-8750",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "lucas-county-measles-case",
+   "title": "Measles case reported in Lucas County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "congress-original-fat-cat-history",
+   "title": "Meet Congress’ original fat cat | Holy Cow! History",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "woman-accused-work-hours-cruise",
+   "title": "Louisiana Woman Arrested for Allegedly Cruising on Carnival on Medicaid’s Dime",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hilton-head-coast-guard-rescue",
+   "title": "Coast Guard rescues 2 people aboard vessel off Hilton Head Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "raging-bull-anniversary-robert-de-niro",
+   "title": "Celebrating 46 Years of 'Raging Bull', Robert De Niro's Iconic Role in a Cinematic Masterpiece",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "cancun-intersection-fatal-crash",
+   "title": "Driver arrested, two confirmed dead in Cancun intersection crash",
+   "us": false
   }
  ],
  "morning_sent": true,
