@@ -1,5 +1,5 @@
 {
- "ai_calls": 402,
+ "ai_calls": 403,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,16 @@
    "conf": 90,
    "reason": "US sanctions on ship managers, agents, and vessels as part of sanctions enforcement (shadow fleet/economic fury related to conflict/evasion).",
    "title": "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes"
+  },
+  {
+   "conf": 85,
+   "reason": "Lifting of sanctions on companies and tankers linked to Iranian oil smuggling networks tied to geopolitical conflicts.",
+   "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers"
   }
  ],
  "items": [
@@ -2059,6 +2069,20 @@
    "story": "italy-migrant-dinghy-rocks-deaths",
    "title": "15 Dead, Including Girl Wearing ‘Hope’ Shirt, After Dinghy Struck Rocks and Sank Off Coast of Italian Island",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "danube-cargo-ship-tanker-collision",
+   "title": "A cargo ship turning in the lower Danube struck a tanker riding at anchor with nearly 5,000 tons of sunflower oil aboard, and the moving vessel came away with the hull breach",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "gladewater-early-morning-house-fire",
+   "title": "2 dead after early morning house fire in Gladewater",
+   "us": true
   }
  ],
  "morning_sent": true,

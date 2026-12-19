@@ -10654,6 +10654,41 @@
   "topic": "Grounded container ship salvage",
   "us": true
  },
+ "danube-cargo-ship-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T19:03:55+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-19T19:03:55+00:00",
+  "headlines": [
+   "A cargo ship turning in the lower Danube struck a tanker riding at anchor with nearly 5,000 tons of sunflower oil aboard, and the moving vessel came away with the hull breach"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T19:03:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFV2TlJQN3VWT1VOdjJERms5MmxNczFZVjgzdHFiWVM4X1NpR2FhazM1SmdiSGx3R0s1el80aFExbmV4bEE5Y0Vic203MHNNbVhkSVJvdFhoZ2tZak5PR0dZREtFUlpyQmNHZWJ4NFRxOVV3a0tKdTNFWS1OSGM?oc=5",
+   "published": "2026-12-19T14:50:00+00:00",
+   "title": "A cargo ship turning in the lower Danube struck a tanker riding at anchor with nearly 5,000 tons of sunflower oil aboard, and the moving vessel came away with the hull breach"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTFV2TlJQN3VWT1VOdjJERms5MmxNczFZVjgzdHFiWVM4X1NpR2FhazM1SmdiSGx3R0s1el80aFExbmV4bEE5Y0Vic203MHNNbVhkSVJvdFhoZ2tZak5PR0dZREtFUlpyQmNHZWJ4NFRxOVV3a0tKdTNFWS1OSGM?oc=5",
+  "names": [],
+  "one_line": "A cargo ship turning in the lower Danube struck an anchored tanker carrying sunflower oil, resulting in a hull breach.",
+  "recent": [
+   {
+    "published": "2026-12-19T14:50:00+00:00",
+    "source": "EcoPortal.net",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "EcoPortal.net"
+  ],
+  "title": "A cargo ship turning in the lower Danube struck a tanker riding at anchor with nearly 5,000 tons of sunflower oil aboard, and the moving vessel came away with the hull breach",
+  "topic": "Cargo ship tanker collision Danube",
+  "us": false
+ },
  "dart-accident-ntsb-report": {
   "alerted": null,
   "big_sent": false,
@@ -15596,6 +15631,33 @@
   ],
   "title": "One person found dead after Giles County house fire",
   "topic": "Giles County house fire",
+  "us": true
+ },
+ "gladewater-early-morning-house-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-19T19:03:55+00:00",
+  "headlines": [
+   "2 dead after early morning house fire in Gladewater"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T19:03:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcERCaEhhTzdKZExmdmVWU1cwbFZ0OUdFeVdoc3hWbUNwYTZiZGhWSThidUpUZzNPRXB4RGpSS0NEckl4b1J6aExXdldvM25RcEJGa0R3Uk92Q2lVWlYtZFliSzJ0R0ZpN19LZWRtUHBrNHROcWZ1QXA3RkcwakxFbkxYSVpkaEowM3l0NXBET3JmUGRQWl9ZR0tPQWhvUnRYVDc2UVBNdw?oc=5",
+   "published": "2026-12-18T23:04:23+00:00",
+   "title": "2 dead after early morning house fire in Gladewater"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcERCaEhhTzdKZExmdmVWU1cwbFZ0OUdFeVdoc3hWbUNwYTZiZGhWSThidUpUZzNPRXB4RGpSS0NEckl4b1J6aExXdldvM25RcEJGa0R3Uk92Q2lVWlYtZFliSzJ0R0ZpN19LZWRtUHBrNHROcWZ1QXA3RkcwakxFbkxYSVpkaEowM3l0NXBET3JmUGRQWl9ZR0tPQWhvUnRYVDc2UVBNdw?oc=5",
+  "names": [],
+  "one_line": "Two people died following an early morning house fire in Gladewater.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "2 dead after early morning house fire in Gladewater",
+  "topic": "Gladewater house fire deaths",
   "us": true
  },
  "glasgow-carnival-ride-accident": {
