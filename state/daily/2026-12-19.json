@@ -1,11 +1,16 @@
 {
- "ai_calls": 143,
+ "ai_calls": 134,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Day 295 | IRGC warns of crackdown on ship-to-ship transfers of oil"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea"
   }
  ],
  "items": [],
