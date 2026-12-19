@@ -1,8 +1,34 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Military Strikes Suspected Drug-Trafficking Vessel Off South America, 3 Crew Survive"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly discusses the widening war in the Black Sea and tests of NATO red lines.",
+   "title": "War widens in the Black Sea in a test of NATO red lines"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Over 20 injured; locals hear screams and rescue passengers trapped inside bus",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
+   "us": true
+  }
+ ],
  "morning_sent": false,
  "world_sent": [],
  "yt_searches": 0

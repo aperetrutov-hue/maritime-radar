@@ -7952,6 +7952,39 @@
   "topic": "Coast Guard cocaine seizure",
   "us": true
  },
+ "coast-guard-cocaine-seizure-pacific": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T22:28:52+00:00",
+  "headlines": [
+   "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T22:28:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGhPSmFpMllvRGZHSW1qd2NPVlBFbVMwb1V6V3JIV0NwemJOaU9lUEZRc3JXMUQzaGhvQy1rclFCTVJRRVBob0tCbXdVcGw1aHlKbzAteUdxSjMtVHJQUUdfZUdmU2sxZDVzYTU5bGR0dnNCT3VHck12V0tXSDBmbmw2RWc5S25LMGhNRGNCdV9HbjdHQUJyNUJmMnR4VE43cW5GalBCem96U1gtLTRiSmZyNGxkcGt4UVFxSlRmWk9ZU1BJZjBtVjZNaw?oc=5",
+   "published": "2026-12-19T16:24:50+00:00",
+   "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGhPSmFpMllvRGZHSW1qd2NPVlBFbVMwb1V6V3JIV0NwemJOaU9lUEZRc3JXMUQzaGhvQy1rclFCTVJRRVBob0tCbXdVcGw1aHlKbzAteUdxSjMtVHJQUUdfZUdmU2sxZDVzYTU5bGR0dnNCT3VHck12V0tXSDBmbmw2RWc5S25LMGhNRGNCdV9HbjdHQUJyNUJmMnR4VE43cW5GalBCem96U1gtLTRiSmZyNGxkcGt4UVFxSlRmWk9ZU1BJZjBtVjZNaw?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard seizes over 330,000 pounds of cocaine in a Pacific operation.",
+  "recent": [
+   {
+    "published": "2026-12-19T16:24:50+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
+  "topic": "Coast Guard Pacific drug seizure",
+  "us": true
+ },
  "coast-guard-cocaine-seizure-san-juan": {
   "alerted": null,
   "big_sent": false,
@@ -13875,35 +13908,6 @@
   ],
   "title": "4 Rescued After Boat Begins Taking On Water Off Florida Coast",
   "topic": "Florida boat taking on water rescue",
-  "us": true
- },
- "florida-dengue-outbreak": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-11T19:40:36+00:00",
-  "headlines": [
-   "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
-   "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNnFIemI5TWl3WTdGa3RVQjFpcFd0RzlrRnEzdkIzR3hDTFl1MU5rNjZFUFZGdG9GWlVpcXhjdi13UnZWWDFwcXNkcGV0VlJMOTRkcTVkUHY2VlEwTllBUFhoazNSNFFBREVVRWZvWmNtYWw5OUxVbmRLM1pidTZEYWhYU05pOHJ1RzVMZTU0eGFjOFl5NHp0ZzY5cWhoSFpaOEgtNHM2UWV3bjBxcmo4bVRwZ2dBYzlrMGF6Y2kxZTVzNkgwRkZsRmY2Q3NINGFMM09SMjY4ajRnZlJLaDVHag?oc=5",
-   "published": "2026-12-11T23:12:31+00:00",
-   "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNnFIemI5TWl3WTdGa3RVQjFpcFd0RzlrRnEzdkIzR3hDTFl1MU5rNjZFUFZGdG9GWlVpcXhjdi13UnZWWDFwcXNkcGV0VlJMOTRkcTVkUHY2VlEwTllBUFhoazNSNFFBREVVRWZvWmNtYWw5OUxVbmRLM1pidTZEYWhYU05pOHJ1RzVMZTU0eGFjOFl5NHp0ZzY5cWhoSFpaOEgtNHM2UWV3bjBxcmo4bVRwZ2dBYzlrMGF6Y2kxZTVzNkgwRkZsRmY2Q3NINGFMM09SMjY4ajRnZlJLaDVHag?oc=5",
-  "names": [],
-  "one_line": "Florida's dengue outbreak is waning, but experts are monitoring whether it has become endemic.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
-  "topic": "Florida dengue outbreak",
   "us": true
  },
  "florida-deputies-rescue-sinking-boat": {
@@ -21972,38 +21976,6 @@
   "topic": "casino fireworks setup blast",
   "us": true
  },
- "kootenai-river-inn-fireworks-mismatch": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T09:03:39+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-12T09:03:39+00:00",
-  "headlines": [
-   "Morning mishap sets off Kootenai River Inn Casino's fireworks display hours early",
-   "Mishap starts fire, sets off fireworks display"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:25:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGxvYlRqUXBFZDExdklfZVBVY0k3VTVMcV8zbm9WckJfSUUyaEVXSGRKc0lNUEc5SDd6YXJCaGlaeVdpV1pPX0xsTXFSVzh6X1RGdkFqLWwtYzBORDltdDV2aFpTNVlEMldJUG5aQVZIekUwenJlSElZT0hvMFJLRmN0Yk9NeVcxXzQ0UHluWVFLLVk?oc=5",
-   "published": "2026-12-12T08:00:00+00:00",
-   "title": "Morning mishap sets off Kootenai River Inn Casino's fireworks display hours early"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGxvYlRqUXBFZDExdklfZVBVY0k3VTVMcV8zbm9WckJfSUUyaEVXSGRKc0lNUEc5SDd6YXJCaGlaeVdpV1pPX0xsTXFSVzh6X1RGdkFqLWwtYzBORDltdDV2aFpTNVlEMldJUG5aQVZIekUwenJlSElZT0hvMFJLRmN0Yk9NeVcxXzQ0UHluWVFLLVk?oc=5",
-  "names": [],
-  "one_line": "A morning mishap sets off Kootenai River Inn Casino's fireworks display hours early.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Coeur d'Alene Press",
-   "Hagadone News Network"
-  ],
-  "title": "Morning mishap sets off Kootenai River Inn Casino's fireworks display hours early",
-  "topic": "Kootenai River Inn fireworks mishap",
-  "us": true
- },
  "korean-embassy-pcg-rescue-awards": {
   "alerted": null,
   "big_sent": false,
@@ -28111,7 +28083,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T19:14:01+00:00",
+  "brk_at": "2026-12-19T22:28:52+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
@@ -28119,10 +28091,11 @@
    "Four tourists, including two children, die in bus-tanker collision: Over 20 injured; locals hear screams an...",
    "Two killed in bike-tanker crash",
    "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur",
-   "Tourist bus collides with tanker in Rajasthan, four dead"
+   "Tourist bus collides with tanker in Rajasthan, four dead",
+   "Over 20 injured; locals hear screams and rescue passengers trapped inside bus"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T19:23:26+00:00",
+  "last_seen": "2026-12-19T22:28:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0Y5WE4weUpqaFYwWUE2U01jdk1KUDBXeC1kbUFucVhjSlBHZUpFRkllLXNxbXhtWjRpNmtOTUZHMGh2NWprZmVBSU9fZ2E3alRobDlHNzJTZE1yVS1qSUlRcFZWSFMtS3Vxa0hocTB3a0pZUVVTd0hjQzJXOEVjMWd2WThvWVNlcFNaVjZxdUd3dw?oc=5",
    "published": "2026-12-19T19:12:32+00:00",
@@ -28155,6 +28128,11 @@
    {
     "published": "2026-12-19T19:12:32+00:00",
     "source": "The News Mill",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T15:03:13+00:00",
+    "source": "Bhaskar English",
     "trade": false
    }
   ],
@@ -28311,40 +28289,6 @@
   "title": "2 pedestrians struck, killed by vehicles in Nassau and Suffolk, police say",
   "topic": "Pedestrian vehicle collision",
   "us": true
- },
- "nautical-movies-ranking-collider": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "The 10 Best Nautical Movies of All Time, Ranked"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40dGZhU0xxbnFyUGI0Wkh5SVRIcGRFU3RSeGhsdml5eTE3LWFRUnJ4cjkyOXRseTVzeDBzRUcyWmhqTERfYVRIOHc0ajNqYXp4eHZxR1Z4STdqX3dvREh1OGRhNUVqRWdLb3c?oc=5",
-   "published": "2026-12-12T21:38:12+00:00",
-   "title": "The 10 Best Nautical Movies of All Time, Ranked"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40dGZhU0xxbnFyUGI0Wkh5SVRIcGRFU3RSeGhsdml5eTE3LWFRUnJ4cjkyOXRseTVzeDBzRUcyWmhqTERfYVRIOHc0ajNqYXp4eHZxR1Z4STdqX3dvREh1OGRhNUVqRWdLb3c?oc=5",
-  "names": [],
-  "one_line": "Collider published a ranking of the ten best nautical movies of all time.",
-  "recent": [
-   {
-    "published": "2026-12-12T21:38:12+00:00",
-    "source": "Collider",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Collider"
-  ],
-  "title": "The 10 Best Nautical Movies of All Time, Ranked",
-  "topic": "best nautical movies",
-  "us": false
  },
  "navy-smuggling-arrests-myanmar": {
   "alerted": null,
@@ -41206,40 +41150,6 @@
   "topic": "Titan Quest II video game",
   "us": false
  },
- "titanic-artifact-recovery-controversy": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "Why has recovering artifacts from the Titanic wreck been controversial?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2VLNzBiclprSEVTUGJIcXBvQjJqVHRPcWNDdGdjY2FHVE56dTJDS214SzZCRS1yMjVOdEdZYU9KY2JfSWtwVnpzYkxXVENwZVJGUENTR24xTUtWUmwyZlZPaWQ2LTJIOVpoUDF0c1hzVXUta2xLTVkyVXFJbmdTWWlEMXB4Uy1OOE1zc0J4V0phbnhwUS1IRnFOWTFVLUNManVZOVVn?oc=5",
-   "published": "2026-12-12T20:15:45+00:00",
-   "title": "Why has recovering artifacts from the Titanic wreck been controversial?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2VLNzBiclprSEVTUGJIcXBvQjJqVHRPcWNDdGdjY2FHVE56dTJDS214SzZCRS1yMjVOdEdZYU9KY2JfSWtwVnpzYkxXVENwZVJGUENTR24xTUtWUmwyZlZPaWQ2LTJIOVpoUDF0c1hzVXUta2xLTVkyVXFJbmdTWWlEMXB4Uy1OOE1zc0J4V0phbnhwUS1IRnFOWTFVLUNManVZOVVn?oc=5",
-  "names": [],
-  "one_line": "An educational feature discusses the controversy surrounding artifact recovery from the Titanic.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:15:45+00:00",
-    "source": "Britannica",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Britannica"
-  ],
-  "title": "Why has recovering artifacts from the Titanic wreck been controversial?",
-  "topic": "Titanic artifact recovery",
-  "us": false
- },
  "titanic-audience-reviews": {
   "alerted": null,
   "big_sent": false,
@@ -41609,42 +41519,6 @@
   "topic": "Titanic movie anniversary",
   "us": true
  },
- "titanic-murdoch-orders": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "What orders did First Officer William Murdoch give when the iceberg was spotted?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWTVweUxfNmI4emE1cFFrRkFKSk1uVVpRQWg5R3RGbk40bFVnbXdsUjh6TG0xdGRxS2JqcUg1elNiNnNoZ2c3UTluLUZpeXNqSGdKVmxoYUthbjd3ZE90QWE2THVwNEdVX1Yzc0J6YTFTcHVydUxkeVgwcmRHbTM5LUszWnRBbWZEeXZSd3hnS3pTVExWajU1clk4T2xHTThBZk9OUHp4blpFMXpIVVlIdnJ3?oc=5",
-   "published": "2026-12-12T20:15:44+00:00",
-   "title": "What orders did First Officer William Murdoch give when the iceberg was spotted?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWTVweUxfNmI4emE1cFFrRkFKSk1uVVpRQWg5R3RGbk40bFVnbXdsUjh6TG0xdGRxS2JqcUg1elNiNnNoZ2c3UTluLUZpeXNqSGdKVmxoYUthbjd3ZE90QWE2THVwNEdVX1Yzc0J6YTFTcHVydUxkeVgwcmRHbTM5LUszWnRBbWZEeXZSd3hnS3pTVExWajU1clk4T2xHTThBZk9OUHp4blpFMXpIVVlIdnJ3?oc=5",
-  "names": [
-   "William Murdoch"
-  ],
-  "one_line": "An informational piece examines the orders given by First Officer William Murdoch when the Titanic spotted the iceberg.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:15:44+00:00",
-    "source": "Britannica",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Britannica"
-  ],
-  "title": "What orders did First Officer William Murdoch give when the iceberg was spotted?",
-  "topic": "Titanic iceberg orders",
-  "us": false
- },
  "titanic-musical-glasgow-debut": {
   "alerted": null,
   "big_sent": false,
@@ -41831,40 +41705,6 @@
   "topic": "Titanic replica shipbuilding",
   "us": false
  },
- "titanic-survival-rates-britannica": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "Which groups had the highest and lowest survival rates on the Titanic?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3ZfaFJhOFVHNTRkOEcyZmhYdUUwRVRBTXZscERqdG5hdHFHQ0M3cFh2WEJNaHFjdUNPSDFUM0xZQlRNZDFmb1dEZ3BLMGlYSFVmTnRmdi1jNm12RFVIQVp1c0MwcUR5ZWI0R1JKUU9CQXcxZ2d3enBYRkItQUpkZTVVVHBLSzBEeWNQdDQ3WDdEQWg5WTdxQi1jYk9YLTFSeGFFTw?oc=5",
-   "published": "2026-12-12T20:15:44+00:00",
-   "title": "Which groups had the highest and lowest survival rates on the Titanic?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3ZfaFJhOFVHNTRkOEcyZmhYdUUwRVRBTXZscERqdG5hdHFHQ0M3cFh2WEJNaHFjdUNPSDFUM0xZQlRNZDFmb1dEZ3BLMGlYSFVmTnRmdi1jNm12RFVIQVp1c0MwcUR5ZWI0R1JKUU9CQXcxZ2d3enBYRkItQUpkZTVVVHBLSzBEeWNQdDQ3WDdEQWg5WTdxQi1jYk9YLTFSeGFFTw?oc=5",
-  "names": [],
-  "one_line": "An educational article details the survival rates of different groups on the Titanic.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:15:44+00:00",
-    "source": "Britannica",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Britannica"
-  ],
-  "title": "Which groups had the highest and lowest survival rates on the Titanic?",
-  "topic": "Titanic survival rates",
-  "us": false
- },
  "titanic-titan": {
   "alerted": null,
   "big_sent": false,
@@ -41969,77 +41809,6 @@
   ],
   "title": "Titanic and the Christmas tradition born from a television rivalry",
   "topic": "Titanic TV Christmas tradition",
-  "us": false
- },
- "titanic-wireless-operators": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "How did Jack Phillips and Harold Bride call for help from the Titanic?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlFBelphSXFRcDBza1llZU9YeUtVWmMtdEtCb0FpTlFuREJOX2JxU0ZjZWh3WDZJcnlCX1JpYTVYTGN6TVAya2xqNV9VMWdzSkk5akJHRVdPYkRPWHpqS2YwOVhLeVZfTlRtVlN1UkoxbHJVN1VLYXdHWkM0MFk1dWVReFNOVGJfYU5vTzRUdmRsVWF5UmRxX05OUjJTZzJKdE9xYw?oc=5",
-   "published": "2026-12-12T20:15:44+00:00",
-   "title": "How did Jack Phillips and Harold Bride call for help from the Titanic?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlFBelphSXFRcDBza1llZU9YeUtVWmMtdEtCb0FpTlFuREJOX2JxU0ZjZWh3WDZJcnlCX1JpYTVYTGN6TVAya2xqNV9VMWdzSkk5akJHRVdPYkRPWHpqS2YwOVhLeVZfTlRtVlN1UkoxbHJVN1VLYXdHWkM0MFk1dWVReFNOVGJfYU5vTzRUdmRsVWF5UmRxX05OUjJTZzJKdE9xYw?oc=5",
-  "names": [
-   "Jack Phillips",
-   "Harold Bride"
-  ],
-  "one_line": "A historical overview describes how wireless operators called for help from the Titanic.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:15:44+00:00",
-    "source": "Britannica",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Britannica"
-  ],
-  "title": "How did Jack Phillips and Harold Bride call for help from the Titanic?",
-  "topic": "Titanic wireless operators",
-  "us": false
- },
- "titanic-wreck-discovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "When and how was the Titanic wreck discovered?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjQzOE51RzFsd2hWYUtLd3NpMGJOeDhVOUdZekdLZUxyNzFNMTVyMWZ2enBpTWRBYVFiUThmRTlNcjBGbUZQcHgwXzBZUkdJQTJuYU5ZczJtanI4c0pBWUw1OHhXSldHaUQ2YkstNnZKRmZSS19VNGJCYTVuU0NrVGlPRHY?oc=5",
-   "published": "2026-12-12T20:15:45+00:00",
-   "title": "When and how was the Titanic wreck discovered?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjQzOE51RzFsd2hWYUtLd3NpMGJOeDhVOUdZekdLZUxyNzFNMTVyMWZ2enBpTWRBYVFiUThmRTlNcjBGbUZQcHgwXzBZUkdJQTJuYU5ZczJtanI4c0pBWUw1OHhXSldHaUQ2YkstNnZKRmZSS19VNGJCYTVuU0NrVGlPRHY?oc=5",
-  "names": [],
-  "one_line": "An article explores when and how the wreck of the Titanic was discovered.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:15:45+00:00",
-    "source": "Britannica",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Britannica"
-  ],
-  "title": "When and how was the Titanic wreck discovered?",
-  "topic": "Titanic wreck discovery",
   "us": false
  },
  "titanique-uk-tour": {
@@ -42745,45 +42514,6 @@
   ],
   "title": "Drive-by shooting leaves one dead, one injured in front of Tulum market",
   "topic": "Drive-by shooting in Tulum",
-  "us": false
- },
- "tumakuru-lorry-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T22:15:54+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-12T22:15:54+00:00",
-  "headlines": [
-   "Zee Business. . Karnataka के Tumakuru में APMC के पास Congress MLA Belur Gopalakrishna के PA अजय की कार को पीछे से एक लॉरी ने टक्कर मार दी। हादसे में अजय के सिर में चोट आई है और उन्हें इलाज के लिए Private Hospital में भर्ती कराया गया है।\n\n#Tumakuru #Karnataka #RoadAccident #CarAccident #CongressMLA #BelurGopalakrishna #TumakuruAccident #KarnatakaNews #AccidentNews #BreakingNews"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T22:15:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNM3g3YzBra1g2cmVZTVhURk5aaGJrRXF3WU1faFVycHlHRjlUYl9LZldEaGRROGRaeTFSRjR0bk5OVjNQbzA0b1NaRlNnV1A3S1lZRGs1VUhrZkNvOHp3RE5ybGhtY0FaUmdNcW9wRzJma2tJVlFWNW5JX24ySXJuZ0U0NUUxTjdTb0JRZ3Y1N0tYRjRCTGpSNnRNVUlQNGxtNUhEZ1BfN3k4elpzdUZ6b2RsdmZTTzdwTFlFNGFUU3I4dVVrRG5IVzE4emhMYVkyY3ByRDRyQmFuT3FmbXRUaGp6M1dVMzRBTWh0SEt4d2tVQkh4TzRtZ1pXZmtFVDNLUk5wTmJqUnN3UEhKbmpzYmFKcmVQZ2l6azB1c2NfWjQ5cVRJOENvakJKdm1wR0cwQmgxUkFFT0FVeldvTUJzQWF0akppdnh6LXNxQWJyLUJWWFg1X3RsN2gwNjJCdlRhTzdHRHo0VlZ2SU9pZWowRDZtT3htaEo5VVFRQXZWM1c?oc=5",
-   "published": "2026-12-12T10:44:09+00:00",
-   "title": "Zee Business. . Karnataka के Tumakuru में APMC के पास Congress MLA Belur Gopalakrishna के PA अजय की कार को पीछे से एक लॉरी ने टक्कर मार दी। हादसे में अजय के सिर में चोट आई है और उन्हें इलाज के लिए Private Hospital में भर्ती कराया गया है।\n\n#Tumakuru #Karnataka #RoadAccident #CarAccident #CongressMLA #BelurGopalakrishna #TumakuruAccident #KarnatakaNews #AccidentNews #BreakingNews"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNM3g3YzBra1g2cmVZTVhURk5aaGJrRXF3WU1faFVycHlHRjlUYl9LZldEaGRROGRaeTFSRjR0bk5OVjNQbzA0b1NaRlNnV1A3S1lZRGs1VUhrZkNvOHp3RE5ybGhtY0FaUmdNcW9wRzJma2tJVlFWNW5JX24ySXJuZ0U0NUUxTjdTb0JRZ3Y1N0tYRjRCTGpSNnRNVUlQNGxtNUhEZ1BfN3k4elpzdUZ6b2RsdmZTTzdwTFlFNGFUU3I4dVVrRG5IVzE4emhMYVkyY3ByRDRyQmFuT3FmbXRUaGp6M1dVMzRBTWh0SEt4d2tVQkh4TzRtZ1pXZmtFVDNLUk5wTmJqUnN3UEhKbmpzYmFKcmVQZ2l6azB1c2NfWjQ5cVRJOENvakJKdm1wR0cwQmgxUkFFT0FVeldvTUJzQWF0akppdnh6LXNxQWJyLUJWWFg1X3RsN2gwNjJCdlRhTzdHRHo0VlZ2SU9pZWowRDZtT3htaEo5VVFRQXZWM1c?oc=5",
-  "names": [
-   "Ajay",
-   "Belur Gopalakrishna"
-  ],
-  "one_line": "A lorry collided with a car carrying a political assistant in Tumakuru, injuring him.",
-  "recent": [
-   {
-    "published": "2026-12-12T10:44:09+00:00",
-    "source": "Facebook",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Facebook"
-  ],
-  "title": "Zee Business. . Karnataka के Tumakuru में APMC के पास Congress MLA Belur Gopalakrishna के PA अजय की कार को पीछे से एक लॉरी ने टक्कर मार दी। हादसे में अजय के सिर में चोट आई है और उन्हें इलाज के लिए Private Hospital में भर्ती कराया गया है।\n\n#Tumakuru #Karnataka #RoadAccident #CarAccident #CongressMLA #BelurGopalakrishna #TumakuruAccident #KarnatakaNews #AccidentNews #BreakingNews",
-  "topic": "Lorry and car collision in Tumakuru",
   "us": false
  },
  "twin-bridge-water-rescue-henderson": {
