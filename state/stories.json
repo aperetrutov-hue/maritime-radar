@@ -3876,34 +3876,6 @@
   "topic": "Fatal crash investigation arrest",
   "us": false
  },
- "bowling-green-tornado-recall": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-12T12:55:34+00:00",
-  "headlines": [
-   "Bowling Green police officer recalls nearly 20 hours responding to 2021 tornado"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T12:55:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHpQSVpCeTkzcHBqRWx1MmRRY0hXMFFwOGlQMW9va2s3QXJYd2VxWW1PN3R1clRjYU1UOXJzNGwtaWRfVDJiYUpDT3VqSlFDUEllRzFKVUo2Sm0zUGswS192dEpRXzZTVGp1U2ZYeDAwRkJaV0d0Q3VBVmdzdXB5TkRmQmRxZTBkRVg1WmJtemthSnA2a2ZaRy15dElYLWJQVGNuLU94S20wZldkX0dqU3d3dWlkS1NlRG5jbUhtVDM1VHZCdjdrS0tuM0U?oc=5",
-   "published": "2026-12-11T22:00:00+00:00",
-   "title": "Bowling Green police officer recalls nearly 20 hours responding to 2021 tornado"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHpQSVpCeTkzcHBqRWx1MmRRY0hXMFFwOGlQMW9va2s3QXJYd2VxWW1PN3R1clRjYU1UOXJzNGwtaWRfVDJiYUpDT3VqSlFDUEllRzFKVUo2Sm0zUGswS192dEpRXzZTVGp1U2ZYeDAwRkJaV0d0Q3VBVmdzdXB5TkRmQmRxZTBkRVg1WmJtemthSnA2a2ZaRy15dElYLWJQVGNuLU94S20wZldkX0dqU3d3dWlkS1NlRG5jbUhtVDM1VHZCdjdrS0tuM0U?oc=5",
-  "names": [],
-  "one_line": "A Bowling Green police officer recalls responding to a 2021 tornado.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Bowling Green police officer recalls nearly 20 hours responding to 2021 tornado",
-  "topic": "tornado response recall",
-  "us": true
- },
  "box-office-mojo-drama-portugal": {
   "alerted": null,
   "big_sent": false,
@@ -12334,6 +12306,33 @@
   "topic": "Sinkhole repairs on Ferry Street",
   "us": true
  },
+ "ecu-kappa-alpha-suspension": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:03:50+00:00",
+  "headlines": [
+   "ECU suspends Kappa Alpha Order activities amid hazing, assault allegations"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:03:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3hEdExnYm5xU2ltV3FJNlBrb3hyaUxQcXEtSjhoTEhLXzVaVWNxSHNRWENfZXpKSklYZ2QwVmFfelpaOHlwbjhfVVlFaC14N2JZYmZ0bGx2MFVQY0l5c0RYZjc4cDZRWU1JVHRlMzhOcjJHaVg5bld3Yk56WUNWX3I2T0JSTmgtSTRWNllLaDBqd1BWNlR2NUdodW10WHk0RTRQYjVwSHVCRnVTS09Nd3FTYmRJN3RtLVE?oc=5",
+   "published": "2026-12-18T23:14:42+00:00",
+   "title": "ECU suspends Kappa Alpha Order activities amid hazing, assault allegations"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3hEdExnYm5xU2ltV3FJNlBrb3hyaUxQcXEtSjhoTEhLXzVaVWNxSHNRWENfZXpKSklYZ2QwVmFfelpaOHlwbjhfVVlFaC14N2JZYmZ0bGx2MFVQY0l5c0RYZjc4cDZRWU1JVHRlMzhOcjJHaVg5bld3Yk56WUNWX3I2T0JSTmgtSTRWNllLaDBqd1BWNlR2NUdodW10WHk0RTRQYjVwSHVCRnVTS09Nd3FTYmRJN3RtLVE?oc=5",
+  "names": [],
+  "one_line": "ECU suspended Kappa Alpha Order activities amid hazing and assault allegations.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "ECU suspends Kappa Alpha Order activities amid hazing, assault allegations",
+  "topic": "ECU fraternity suspension",
+  "us": true
+ },
  "eddie-aikau-surf-competition": {
   "alerted": null,
   "big_sent": false,
@@ -13606,7 +13605,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 206,
+    "hours": 207,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.0,
@@ -21957,6 +21956,33 @@
   "topic": "Knox County diesel spill",
   "us": true
  },
+ "knox-county-overturned-tanker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-19T13:03:50+00:00",
+  "headlines": [
+   "Overturned tanker closes southbound U.S. 41 in Knox County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:03:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT01aTmdEc19TZ05DOXF3RHNZVy0tWVNqR1VmcmFadGIxc1FZbGZvRk5tYVVSNDhySHBEZ0pqZGc3elB6c0s4NGp2VHhMbV9uMUJxRjhpS2R3Q09HQWl2TE9lSjVxeEVGZXRNRVRJajNvdEVtWjZ0N09nb2JSNGVJeWV2NkNfdkNs?oc=5",
+   "published": "2026-12-18T15:06:40+00:00",
+   "title": "Overturned tanker closes southbound U.S. 41 in Knox County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT01aTmdEc19TZ05DOXF3RHNZVy0tWVNqR1VmcmFadGIxc1FZbGZvRk5tYVVSNDhySHBEZ0pqZGc3elB6c0s4NGp2VHhMbV9uMUJxRjhpS2R3Q09HQWl2TE9lSjVxeEVGZXRNRVRJajNvdEVtWjZ0N09nb2JSNGVJeWV2NkNfdkNs?oc=5",
+  "names": [],
+  "one_line": "An overturned tanker truck closed southbound U.S. 41 in Knox County.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Overturned tanker closes southbound U.S. 41 in Knox County",
+  "topic": "Overturned tanker on US 41",
+  "us": true
+ },
  "komenda-trailer-collision-death": {
   "alerted": null,
   "big_sent": false,
@@ -23708,6 +23734,33 @@
   ],
   "title": "Truck Driver Dies After Being Ejected In Horror N1 Tyre Blowout Crash | SA Trucker",
   "topic": "Limpopo vehicle crash",
+  "us": false
+ },
+ "liquor-store-knifepoint-robbery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-19T13:03:50+00:00",
+  "headlines": [
+   "‘Ma’am open the till’: Liquor store staff allegedly held up at knifepoint"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:03:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeS1zQjZYYzU4RGdMSzdIUU1uOEtwUGxjTkw1REtIcVdraVlXZ0dMenNCVkhDYXptZ3JzYUpHNU5na3MtdnQ3Y0xiOThpc3cxTW16cGhVV0w3SjZFYXNrcVVDaXlsNTFPeXVmYWpBeHI1Vl9WMGc4clFRYWo3QVBMMlBqYTR1UzJQd0dfX1BxMjY5c0NfQ3lWRk14R1l0QlBWSEsw?oc=5",
+   "published": "2026-12-19T00:17:07+00:00",
+   "title": "‘Ma’am open the till’: Liquor store staff allegedly held up at knifepoint"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeS1zQjZYYzU4RGdMSzdIUU1uOEtwUGxjTkw1REtIcVdraVlXZ0dMenNCVkhDYXptZ3JzYUpHNU5na3MtdnQ3Y0xiOThpc3cxTW16cGhVV0w3SjZFYXNrcVVDaXlsNTFPeXVmYWpBeHI1Vl9WMGc4clFRYWo3QVBMMlBqYTR1UzJQd0dfX1BxMjY5c0NfQ3lWRk14R1l0QlBWSEsw?oc=5",
+  "names": [],
+  "one_line": "Liquor store staff were allegedly held up at knifepoint.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "Stuff"
+  ],
+  "title": "‘Ma’am open the till’: Liquor store staff allegedly held up at knifepoint",
+  "topic": "Liquor store knifepoint robbery",
   "us": false
  },
  "liverpool-merry-mad-friday": {
@@ -25971,38 +26024,6 @@
   ],
   "title": "Greenwich Fire Dept Releases Additional Details on Merritt Parkway Truck Crash",
   "topic": "Merritt Parkway tanker crash",
-  "us": true
- },
- "merritt-parkway-major-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T01:10:02+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-12T01:10:02+00:00",
-  "headlines": [
-   "Major Crash Closes Merritt Parkway In Greenwich: Police",
-   "The southbound Merritt Parkway near Greenwich reopened around 5 a.m."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T12:55:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUI3YUZGcm1JaXhTNVk4VnJuYjJVSTRQZ3BVemg1bS1TdVhNdXRIRDRkb1JHc3FnbFlhalItZ1ZsN3RpMXJsSjhGSWJVX3B3Rm10YklYa3pCX1RjWE12TzFRM2Jkd0EwUmtXMVE0cjF0VGZvVXN5WmlxeFlHclJscjZFTEZ6QTd3ZEZwOENlRGZMalNBd0HSAasBQVVfeXFMTVQ4bGFWb2dCSzhpclVmdldtYi1VYnk3dU1aWm92WVdDUnRvaGltaEJNY1dmcHdDT1lJVFFHcHoybVF3Tl9OTk9RTWVUeGd0Wm9SQjdmckdmdnNJWjh6MHU1SDkwN0dxUHgxY0VpS3dSTUNNVkhEQVhwWnpwTzFTZnJmNzliUDNIZ3U3RG5QY2tBOV9fX1cxdS1JSXZsTENhZUtyM05pX2lLNUdV?oc=5",
-   "published": "2026-12-12T00:01:00+00:00",
-   "title": "Major Crash Closes Merritt Parkway In Greenwich: Police"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUI3YUZGcm1JaXhTNVk4VnJuYjJVSTRQZ3BVemg1bS1TdVhNdXRIRDRkb1JHc3FnbFlhalItZ1ZsN3RpMXJsSjhGSWJVX3B3Rm10YklYa3pCX1RjWE12TzFRM2Jkd0EwUmtXMVE0cjF0VGZvVXN5WmlxeFlHclJscjZFTEZ6QTd3ZEZwOENlRGZMalNBd0HSAasBQVVfeXFMTVQ4bGFWb2dCSzhpclVmdldtYi1VYnk3dU1aWm92WVdDUnRvaGltaEJNY1dmcHdDT1lJVFFHcHoybVF3Tl9OTk9RTWVUeGd0Wm9SQjdmckdmdnNJWjh6MHU1SDkwN0dxUHgxY0VpS3dSTUNNVkhEQVhwWnpwTzFTZnJmNzliUDNIZ3U3RG5QY2tBOV9fX1cxdS1JSXZsTENhZUtyM05pX2lLNUdV?oc=5",
-  "names": [],
-  "one_line": "A major crash closes the Merritt Parkway in Greenwich, according to police.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Patch",
-   "CTPost"
-  ],
-  "title": "Major Crash Closes Merritt Parkway In Greenwich: Police",
-  "topic": "Merritt Parkway major crash",
   "us": true
  },
  "meth-seizure-cosmetic-boxes": {
@@ -29262,6 +29283,41 @@
   "topic": "Nineties memories roundup",
   "us": true
  },
+ "nipco-plant-gas-explosion-lagos": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T13:03:50+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-19T13:03:50+00:00",
+  "headlines": [
+   "Three Rescued as Gas Explosion Rocks NIPCO Plant in Lagos"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:03:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnYyM0JLS1NZZDdNdEs2eHJkUjlsS0pxRnR4b0Zrc25odURnc1J0czlZUkpKdTBpSGYzanp4eG9mTm9DUEFqQk9sdzNvdmtBOVJQSmxLaVVxdDhLNUlOOV8tOXFkRmlDeXNMZjF4Y1JXZ0lMN3BsQnRCSTBxZHFsOGRQU0hOc1dZbUQ4N0lFNEphdWc?oc=5",
+   "published": "2026-12-19T09:40:06+00:00",
+   "title": "Three Rescued as Gas Explosion Rocks NIPCO Plant in Lagos"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnYyM0JLS1NZZDdNdEs2eHJkUjlsS0pxRnR4b0Zrc25odURnc1J0czlZUkpKdTBpSGYzanp4eG9mTm9DUEFqQk9sdzNvdmtBOVJQSmxLaVVxdDhLNUlOOV8tOXFkRmlDeXNMZjF4Y1JXZ0lMN3BsQnRCSTBxZHFsOGRQU0hOc1dZbUQ4N0lFNEphdWc?oc=5",
+  "names": [],
+  "one_line": "Three people were rescued following a gas explosion at a NIPCO plant in Lagos.",
+  "recent": [
+   {
+    "published": "2026-12-19T09:40:06+00:00",
+    "source": "Real Broadcasting Network",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Real Broadcasting Network"
+  ],
+  "title": "Three Rescued as Gas Explosion Rocks NIPCO Plant in Lagos",
+  "topic": "NIPCO plant gas explosion",
+  "us": false
+ },
  "nmgl-new-president-ceo": {
   "alerted": null,
   "big_sent": false,
@@ -30567,7 +30623,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 167,
+    "hours": 168,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32486,12 +32542,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 84,
+    "hours": 85,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.0,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 125602
+    "views": 125805
    }
   ]
  },
@@ -34578,6 +34634,39 @@
   ],
   "title": "Race Across the World star to marry fiancé onboard popular P&O Cruises' ship",
   "topic": "P&O Cruises onboard wedding",
+  "us": false
+ },
+ "raphoe-creative-award-los-angeles": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:03:50+00:00",
+  "headlines": [
+   "Raphoe creative spark scoops gong in Los Angeles"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:03:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Qk9vcXZzbXhHZFJVMTNCeEVPekptZ3VYcFNTVW9MWmV2dVJ1OFkyWkdJdnBLVTNvUzFxNmM4X2xBaXJsMWVDOUFpZDZSeGxfSlJtVzZ2ZTlJWXZrQVluTURDWUdCbzluOUVEWnVyMS04aUkzZExZZGNTT00zQQ?oc=5",
+   "published": "2026-12-19T13:00:00+00:00",
+   "title": "Raphoe creative spark scoops gong in Los Angeles"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Qk9vcXZzbXhHZFJVMTNCeEVPekptZ3VYcFNTVW9MWmV2dVJ1OFkyWkdJdnBLVTNvUzFxNmM4X2xBaXJsMWVDOUFpZDZSeGxfSlJtVzZ2ZTlJWXZrQVluTURDWUdCbzluOUVEWnVyMS04aUkzZExZZGNTT00zQQ?oc=5",
+  "names": [],
+  "one_line": "A Raphoe creative professional scooped an award in Los Angeles.",
+  "recent": [
+   {
+    "published": "2026-12-19T13:00:00+00:00",
+    "source": "Donegal News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Donegal News"
+  ],
+  "title": "Raphoe creative spark scoops gong in Los Angeles",
+  "topic": "Creative award win in LA",
   "us": false
  },
  "ravens-season-outlook-zay-flowers": {
@@ -44093,7 +44182,7 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 205,
+    "hours": 206,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.8,
@@ -46514,12 +46603,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 47,
+    "hours": 48,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 50293
+    "views": 50420
    }
   ]
  },
@@ -46588,7 +46677,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 214,
+    "hours": 215,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
@@ -46597,12 +46686,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 70,
+    "hours": 71,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 65938
+    "views": 65994
    },
    {
     "channel": "Unreal Zone",
@@ -46646,21 +46735,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 142,
+    "hours": 143,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 161624
+    "views": 161986
    },
    {
     "channel": "Unreal Zone",
-    "hours": 22,
+    "hours": 23,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 82909
+    "views": 83109
    },
    {
     "channel": "Unreal Zone",
@@ -46698,12 +46787,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 142,
+    "hours": 143,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.4,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 328705
+    "views": 329548
    }
   ]
  },
@@ -46728,12 +46817,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 56,
+    "hours": 57,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 7.8,
+    "ratio": 8.0,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 28980
+    "views": 29595
    }
   ]
  },
@@ -46759,12 +46848,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 217,
+    "hours": 218,
     "id": "lqd-1XrTIqE",
     "published": "2026-12-10T10:22:47+00:00",
-    "ratio": 25.5,
+    "ratio": 25.6,
     "title": "How Philippines Built a Shipping Powerhouse (without anyone noticing)",
-    "views": 94318
+    "views": 94620
    }
   ]
  },
@@ -46790,12 +46879,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 47,
+    "hours": 48,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.5,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 69642
+    "views": 69729
    }
   ]
  },

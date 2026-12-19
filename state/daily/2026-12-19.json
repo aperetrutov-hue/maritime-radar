@@ -1,5 +1,5 @@
 {
- "ai_calls": 330,
+ "ai_calls": 331,
  "alerts": [],
  "blocked": [
   {
@@ -1569,6 +1569,41 @@
    "story": "old-saybrook-fatal-boat-crash-sentencing",
    "title": "Lyme Man Accepts 12-Year Sentence in Fatal Old Saybrook Boat Crash",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "knox-county-overturned-tanker",
+   "title": "Overturned tanker closes southbound U.S. 41 in Knox County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nipco-plant-gas-explosion-lagos",
+   "title": "Three Rescued as Gas Explosion Rocks NIPCO Plant in Lagos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "liquor-store-knifepoint-robbery",
+   "title": "‘Ma’am open the till’: Liquor store staff allegedly held up at knifepoint",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ecu-kappa-alpha-suspension",
+   "title": "ECU suspends Kappa Alpha Order activities amid hazing, assault allegations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "raphoe-creative-award-los-angeles",
+   "title": "Raphoe creative spark scoops gong in Los Angeles",
+   "us": false
   }
  ],
  "morning_sent": true,
