@@ -1,5 +1,5 @@
 {
- "ai_calls": 366,
+ "ai_calls": 367,
  "alerts": [],
  "blocked": [
   {
@@ -1749,6 +1749,13 @@
    "score": 20,
    "story": "cancun-intersection-fatal-crash",
    "title": "Driver arrested, two confirmed dead in Cancun intersection crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
    "us": false
   }
  ],

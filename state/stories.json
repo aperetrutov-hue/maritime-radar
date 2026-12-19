@@ -4162,36 +4162,6 @@
   "topic": "Bread recalled in several states",
   "us": true
  },
- "brendan-dassey-early-release": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "'Making a Murderer' subject Brendan Dassey seeks early prison release"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:59:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdEaFRqbUF6UTVhSjZhZ1Y1bDVTRzdReUxXSndLMDhxclphLXY2aU1kSnc1SGRmcTd6cjdQUS1rWjNfQ0p2QWxQTDdzN1M0WnY1cFN4WExtOVN6cExSRVdVMTQ4dkthaHU2RHV5azR1UGVmUXZmZGZ2dkpBU0hKMHBXOWJuY2xWdjlpNXZsc0tkZlhxSE1QVVJRZm9LNW5TZnFDVGtYLUZXU1hsbGZ0ZS16UkNiYzFaRTEwbDlfaHl5ZGhkSW9wMjB0M05aZw?oc=5",
-   "published": "2026-12-11T17:57:27+00:00",
-   "title": "'Making a Murderer' subject Brendan Dassey seeks early prison release"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdEaFRqbUF6UTVhSjZhZ1Y1bDVTRzdReUxXSndLMDhxclphLXY2aU1kSnc1SGRmcTd6cjdQUS1rWjNfQ0p2QWxQTDdzN1M0WnY1cFN4WExtOVN6cExSRVdVMTQ4dkthaHU2RHV5azR1UGVmUXZmZGZ2dkpBU0hKMHBXOWJuY2xWdjlpNXZsc0tkZlhxSE1QVVJRZm9LNW5TZnFDVGtYLUZXU1hsbGZ0ZS16UkNiYzFaRTEwbDlfaHl5ZGhkSW9wMjB0M05aZw?oc=5",
-  "names": [
-   "Brendan Dassey"
-  ],
-  "one_line": "Brendan Dassey seeks early release from prison.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "'Making a Murderer' subject Brendan Dassey seeks early prison release",
-  "topic": "Brendan Dassey prison release bid",
-  "us": true
- },
  "bright-field-ship-disaster-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -9922,40 +9892,6 @@
   ],
   "title": "Cozumel fishermen swims 20 miles to summon help for five other crew dumped into choppy sea",
   "topic": "Cozumel fisherman swims to summon help",
-  "us": false
- },
- "cozumel-marina-fire-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-12T16:08:47+00:00",
-  "headlines": [
-   "Police say man arrested for drug offences connected to Cozumel marina fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T16:08:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3NnVVliSXpnUEdROXBqRFZnOUk2QXpNZG1aRkNzQUx6Z0c3c0ZVSFdDaXVPR2g5ME0xVDFkU1NrTW5Yc1FfdFk3eWd5MlU3c1U1UDBzTmQweUtvYnJmUGIzWUEzcklpVUQyRFNlNEFhQ2FNSXpHbU9LX21mZ05BU1MxVUFWcFhQV01jWmx4aHI2R3JiMWZYbldwbWk0VklIZXZzQ3pUSXlJVzd1SXBNWklPeE0?oc=5",
-   "published": "2026-12-12T15:59:44+00:00",
-   "title": "Police say man arrested for drug offences connected to Cozumel marina fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3NnVVliSXpnUEdROXBqRFZnOUk2QXpNZG1aRkNzQUx6Z0c3c0ZVSFdDaXVPR2g5ME0xVDFkU1NrTW5Yc1FfdFk3eWd5MlU3c1U1UDBzTmQweUtvYnJmUGIzWUEzcklpVUQyRFNlNEFhQ2FNSXpHbU9LX21mZ05BU1MxVUFWcFhQV01jWmx4aHI2R3JiMWZYbldwbWk0VklIZXZzQ3pUSXlJVzd1SXBNWklPeE0?oc=5",
-  "names": [],
-  "one_line": "A man has been arrested for drug offenses connected to a marina fire in Cozumel.",
-  "recent": [
-   {
-    "published": "2026-12-12T15:59:44+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Police say man arrested for drug offences connected to Cozumel marina fire",
-  "topic": "Cozumel marina fire arrest",
   "us": false
  },
  "cruise-balcony-fall-incident": {
@@ -28310,6 +28246,41 @@
   "topic": "Tanker bike collision Nagaur",
   "us": false
  },
+ "nagaur-tourist-bus-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T16:08:48+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-19T16:08:48+00:00",
+  "headlines": [
+   "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T16:08:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ293OUl4WnpEVGxEWEhUUVZCWkdaUnQzQnhRUTNld29sMDh1d2JzV1h3bUhEZzlvWDdhbi1JOHowY3N5eFlwblpvZU5Wd3VnZjJsbWxFVmRFcWhyME9FX243YmV5SUR6WnRPX3l0QmNudEd0b3NKYm12V1FrNWpMR2xncFJNbmdmQlhWVmZuVnJ2cWlwS2xDTk9USDQzQWF3dGItcnZmRlBFdVE5VWNMaE1sVHc3R2liOXBhYzFEcnRySGxuS1RoUXdmWWY2bTd0MmZvMVFVOWY1UQ?oc=5",
+   "published": "2026-12-19T15:59:40+00:00",
+   "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ293OUl4WnpEVGxEWEhUUVZCWkdaUnQzQnhRUTNld29sMDh1d2JzV1h3bUhEZzlvWDdhbi1JOHowY3N5eFlwblpvZU5Wd3VnZjJsbWxFVmRFcWhyME9FX243YmV5SUR6WnRPX3l0QmNudEd0b3NKYm12V1FrNWpMR2xncFJNbmdmQlhWVmZuVnJ2cWlwS2xDTk9USDQzQWF3dGItcnZmRlBFdVE5VWNMaE1sVHc3R2liOXBhYzFEcnRySGxuS1RoUXdmWWY2bTd0MmZvMVFVOWY1UQ?oc=5",
+  "names": [],
+  "one_line": "Four people including two children were killed when a tourist bus collided with a tanker on National Highway 62 in Nagaur.",
+  "recent": [
+   {
+    "published": "2026-12-19T15:59:40+00:00",
+    "source": "First India",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "First India"
+  ],
+  "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
+  "topic": "Tourist bus tanker collision",
+  "us": false
+ },
  "nahoa-yachts-nanni-propulsion": {
   "alerted": null,
   "big_sent": false,
@@ -28722,42 +28693,6 @@
   ],
   "title": "LGHS alumni mourned following fatal crash in Nevada",
   "topic": "Nevada fatal crash alumni",
-  "us": true
- },
- "nevada-i80-carlin-tunnel-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T16:08:47+00:00",
-  "brk_score": 15,
-  "eff": -46,
-  "first_seen": "2026-12-12T16:08:47+00:00",
-  "headlines": [
-   "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T16:08:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHNoU3Q0blFzaFdKWlF5OGRfTzhhQ3RNbm9CM3VfemVQX0tSTGM0UVQwZWNQX2ZiVWtRcHRmb2tMalhQeFRVZDk1bll2YXRmZWd1eVllSnluWlloSGs4UHhwU2s4emxnbDd4ekJOajJhbklSZkNITldjak80NzFRU3hOWjQwa21kOVBsdFRXaC1XMTJIdFRpOTcySUtlZHYwYUdiQ0ROeG0?oc=5",
-   "published": "2026-12-12T14:25:01+00:00",
-   "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHNoU3Q0blFzaFdKWlF5OGRfTzhhQ3RNbm9CM3VfemVQX0tSTGM0UVQwZWNQX2ZiVWtRcHRmb2tMalhQeFRVZDk1bll2YXRmZWd1eVllSnluWlloSGs4UHhwU2s4emxnbDd4ekJOajJhbklSZkNITldjak80NzFRU3hOWjQwa21kOVBsdFRXaC1XMTJIdFRpOTcySUtlZHYwYUdiQ0ROeG0?oc=5",
-  "names": [],
-  "one_line": "Nevada I-80 was closed in both directions following a fire inside the Carlin Tunnel.",
-  "recent": [
-   {
-    "published": "2026-12-12T14:25:01+00:00",
-    "source": "Rus Tourism News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Rus Tourism News"
-  ],
-  "title": "Nevada I-80 Closed in Both Directions After Carlin Tunnel Fire",
-  "topic": "Nevada I-80 Carlin Tunnel fire",
   "us": true
  },
  "nevada-man-dies-powered-parachute-crash": {
@@ -29428,34 +29363,6 @@
   "title": "Oil leak from 1953 shipwreck coats hundreds of seabirds along Northern California coast",
   "topic": "Oil leak from 1953 shipwreck",
   "us": true
- },
- "northlander-passenger-train-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "CBC reporter reviews first Northlander passenger train north"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:59:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjY0Qjhzd1NTTHRrQkZBZmZIUjZIcmxZclNudTJvUWFVbnh2NVVhZHJSSENtZy1BT2VzZ010a2xMdFdfcmx5eFM2bEpoNlhTZ2ZIb0hoQkxhaDlHWlBuaHNiZS1RVXhFVjQ2d1lpZU5qS0RRMEVGSXo2MW1KUHMtdHZ2bDJ6SElTVVNROTZ1T0pxNUdhd2xpTWxrb0ZFcGZFaG0xYTREV2NVcXdtTVdfQW5UNThyeUhMU2Q1T0J2NU9LeHFh?oc=5",
-   "published": "2026-12-12T00:23:32+00:00",
-   "title": "CBC reporter reviews first Northlander passenger train north"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjY0Qjhzd1NTTHRrQkZBZmZIUjZIcmxZclNudTJvUWFVbnh2NVVhZHJSSENtZy1BT2VzZ010a2xMdFdfcmx5eFM2bEpoNlhTZ2ZIb0hoQkxhaDlHWlBuaHNiZS1RVXhFVjQ2d1lpZU5qS0RRMEVGSXo2MW1KUHMtdHZ2bDJ6SElTVVNROTZ1T0pxNUdhd2xpTWxrb0ZFcGZFaG0xYTREV2NVcXdtTVdfQW5UNThyeUhMU2Q1T0J2NU9LeHFh?oc=5",
-  "names": [],
-  "one_line": "A reporter reviews the first Northlander passenger train trip north.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "CBC reporter reviews first Northlander passenger train north",
-  "topic": "Northlander passenger train review",
-  "us": false
  },
  "norwegian-aqua-rescues-stranded-boater": {
   "alerted": "2026-12-13T17:35:22+00:00",
@@ -35531,34 +35438,6 @@
   ],
   "title": "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony",
   "topic": "Passenger reports influencer feeding seagulls",
-  "us": true
- },
- "runaway-car-i70-frisco": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -61,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "Runaway car slides across I-70 near Frisco, Colorado"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:59:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2c5MmJQNDNkU216VHNXaGpzcG5lb1M5bld5Wi1UTjJFUVhFTWxZeEl1dEFReUd6c25PbWpzS3FFN1BCWjFaS2k3b0kxWFY4eWgwd2Niel9pajRrWmdmaEltbnQ4SGhEZEtzaTdkUWpoSEpLYVQxbWxYV0tGWEhIMmNmNHlrdHJfampTQTZMRGZvUQ?oc=5",
-   "published": "2026-12-11T22:51:27+00:00",
-   "title": "Runaway car slides across I-70 near Frisco, Colorado"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2c5MmJQNDNkU216VHNXaGpzcG5lb1M5bld5Wi1UTjJFUVhFTWxZeEl1dEFReUd6c25PbWpzS3FFN1BCWjFaS2k3b0kxWFY4eWgwd2Niel9pajRrWmdmaEltbnQ4SGhEZEtzaTdkUWpoSEpLYVQxbWxYV0tGWEhIMmNmNHlrdHJfampTQTZMRGZvUQ?oc=5",
-  "names": [],
-  "one_line": "A runaway car slides across Interstate 70 near Frisco, Colorado.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "The Weather Channel"
-  ],
-  "title": "Runaway car slides across I-70 near Frisco, Colorado",
-  "topic": "Runaway car on I-70 Colorado",
   "us": true
  },
  "russia-nuclear-icebreaker-rescue": {
@@ -43270,42 +43149,6 @@
   ],
   "title": "UK P&I Club: Key safety checks when carrying scrap metal in bulk",
   "topic": "Scrap metal bulk transport safety",
-  "us": false
- },
- "ultramar-ferry-cyberattack": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T15:59:07+00:00",
-  "brk_score": 25,
-  "eff": -36,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "Ultramar ferry passenger services affected by weekend cyberattack"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T15:59:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONU5yOFJLWmRUbFhJOWZZTW5qUkFEOS1IYnVQUk50SWVOZGEtY3lnVUtMc1c4bWpYb0ZrVUYyS3ZjV3FGZjUwSzJfSlh2aDQwNi1XdWNna0M5dl9xX2hId1kxR3ZEdEQ5R1Y4d3dzdWY0eVl0UXVnZ2ZtWmc4WHAxZ053N1kwaDVhWjVNenU4TEVFYWhQV0haTUk0akJPS2dnQ0pGLW45S3c?oc=5",
-   "published": "2026-12-12T15:40:50+00:00",
-   "title": "Ultramar ferry passenger services affected by weekend cyberattack"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONU5yOFJLWmRUbFhJOWZZTW5qUkFEOS1IYnVQUk50SWVOZGEtY3lnVUtMc1c4bWpYb0ZrVUYyS3ZjV3FGZjUwSzJfSlh2aDQwNi1XdWNna0M5dl9xX2hId1kxR3ZEdEQ5R1Y4d3dzdWY0eVl0UXVnZ2ZtWmc4WHAxZ053N1kwaDVhWjVNenU4TEVFYWhQV0haTUk0akJPS2dnQ0pGLW45S3c?oc=5",
-  "names": [],
-  "one_line": "Ultramar ferry passenger services are disrupted following a weekend cyberattack.",
-  "recent": [
-   {
-    "published": "2026-12-12T15:40:50+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Ultramar ferry passenger services affected by weekend cyberattack",
-  "topic": "Ultramar ferry cyberattack",
   "us": false
  },
  "ultramar-ferry-website-hack": {
