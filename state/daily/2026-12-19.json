@@ -1,5 +1,5 @@
 {
- "ai_calls": 404,
+ "ai_calls": 409,
  "alerts": [],
  "blocked": [
   {
@@ -2090,6 +2090,20 @@
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Tourist bus collides with tanker in Rajasthan, four dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "young-artists-ferry-trip-france",
+   "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip",
+   "us": true
   }
  ],
  "morning_sent": true,

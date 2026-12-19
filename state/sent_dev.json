@@ -3848,12 +3848,24 @@
   "what": "The missing plane of a fugitive US hacker was found in Canada as reports confirm his escape to Russia."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "abandoned",
+    "airfield",
+    "discovered",
+    "fled",
+    "missing",
+    "suggesting"
+   ]
+  ],
   "at": "2026-12-19T18:54:18+00:00",
   "id": [
+   "andrew",
    "canada",
    "hampshire",
+   "mahn",
    "massport",
+   "quebec",
    "russia"
   ],
   "key": "missing-american-pilot-russia-plane-found",

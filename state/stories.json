@@ -4490,42 +4490,6 @@
   "topic": "Traffic crash Ocean Highway",
   "us": true
  },
- "buffalo-main-street-vacant-building-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T19:22:04+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-12T19:22:04+00:00",
-  "headlines": [
-   "Buffalo firefighters battle fire at vacant building on Main Street"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:22:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmVoMXg0ZXc1NWRreDZPTVJ2QnFWTEdvdm04dWVnWjdrQzFESkRqZGZiU0xTa2JWblFHbkZHQkRrcDN1NDBiUXRhaXB3NXlyaXhCckYxNmdqLXZUVmotUkl6WWJyOHJrYWFzRTJyLUhIMnpuNUhWYkZFWjJoaFZTak1zcWhDa0N2dmN1SnhSYS10WnJoekR4TU91TzMybThxS2IzUmRiNTVzbXVSaF9ReVI3TERMNXMzZzhFR20wVEVBOEJPZkZzMkMtVkZXYWdEcFdpMFcxQkstNWFnNl8xYzNqUmk?oc=5",
-   "published": "2026-12-12T16:25:00+00:00",
-   "title": "Buffalo firefighters battle fire at vacant building on Main Street"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmVoMXg0ZXc1NWRreDZPTVJ2QnFWTEdvdm04dWVnWjdrQzFESkRqZGZiU0xTa2JWblFHbkZHQkRrcDN1NDBiUXRhaXB3NXlyaXhCckYxNmdqLXZUVmotUkl6WWJyOHJrYWFzRTJyLUhIMnpuNUhWYkZFWjJoaFZTak1zcWhDa0N2dmN1SnhSYS10WnJoekR4TU91TzMybThxS2IzUmRiNTVzbXVSaF9ReVI3TERMNXMzZzhFR20wVEVBOEJPZkZzMkMtVkZXYWdEcFdpMFcxQkstNWFnNl8xYzNqUmk?oc=5",
-  "names": [],
-  "one_line": "Buffalo firefighters battle a fire at a vacant building on Main Street.",
-  "recent": [
-   {
-    "published": "2026-12-12T16:25:00+00:00",
-    "source": "WGRZ",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WGRZ"
-  ],
-  "title": "Buffalo firefighters battle fire at vacant building on Main Street",
-  "topic": "Buffalo vacant building fire",
-  "us": true
- },
  "bulk-carrier-oily-water-fine-australia": {
   "alerted": null,
   "big_sent": false,
@@ -4932,42 +4896,6 @@
   ],
   "title": "Hundreds of oil-covered birds wash up along California's coastline",
   "topic": "California oil-covered birds",
-  "us": true
- },
- "california-to-arizona-balloon-house": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-12T01:38:55+00:00",
-  "headlines": [
-   "A house lifted by balloons takes to the skies in incredible California-to-Arizona adventure",
-   "House lifted by hundreds of balloons in real-life “Up” house stunt"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:22:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHh5TllwRTh1d0tlN29YOFB3S2ZTdUdWNm9YUGdSaWVUVlRwczhTUXY4SGNzR3RTREZzUzRsTVdad1M3OEFDdnZYRW0xYmJ6VzVEbU1qZ016QzRycGFyUHBUYUhjQlVxcmJ4UGg0RmIxa0hwVGdsRnRaYmZUYlpkUVRZS1B3czA?oc=5",
-   "published": "2026-12-12T16:33:07+00:00",
-   "title": "House lifted by hundreds of balloons in real-life “Up” house stunt"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHh5TllwRTh1d0tlN29YOFB3S2ZTdUdWNm9YUGdSaWVUVlRwczhTUXY4SGNzR3RTREZzUzRsTVdad1M3OEFDdnZYRW0xYmJ6VzVEbU1qZ016QzRycGFyUHBUYUhjQlVxcmJ4UGg0RmIxa0hwVGdsRnRaYmZUYlpkUVRZS1B3czA?oc=5",
-  "names": [],
-  "one_line": "A real-life 'Up' house stunt lifts a house using hundreds of balloons.",
-  "recent": [
-   {
-    "published": "2026-12-12T16:33:07+00:00",
-    "source": "The Weather Channel",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "The Weather Channel"
-  ],
-  "title": "House lifted by hundreds of balloons in real-life “Up” house stunt",
-  "topic": "House lifted by balloons",
   "us": true
  },
  "callaway-epic-fairway-woods": {
@@ -9930,47 +9858,6 @@
   ],
   "title": "Cruise operator agrees to pay $10.1 million over wastewater discharge violations",
   "topic": "Cruise operator wastewater fine",
-  "us": true
- },
- "cruise-passenger-chair-barricade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-12T19:22:04+00:00",
-  "headlines": [
-   "Cruise Passenger Blocks Pool Deck With Makeshift Chair Barricade",
-   "Cruise passengers erupt at entitled vacationer’s extreme ‘chair hogging’ by the pool"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:22:04+00:00",
-  "latest": {
-   "link": "https://nypost.com/2026/12/12/lifestyle/cruise-passengers-erupt-when-entitled-vacationer-hoards-prime-poolside-deck-space/",
-   "published": "2026-12-12T18:45:40+00:00",
-   "title": "Cruise passengers erupt at entitled vacationer’s extreme ‘chair hogging’ by the pool"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tY3RTMjFwMWZmc3dmOVBQVjY2N0hmSzRoZjF6QVNKMnBWYWZ6RkZXdThaVVdJN1N5VXNPRUZDOVdNNThCVTZfUDhJdGVPdm1mRWZyd2ZjbXZlTzBOSkNqSGlvbWtBQQ?oc=5",
-  "names": [],
-  "one_line": "A cruise passenger blocked the pool deck with a makeshift chair barricade, sparking online criticism.",
-  "recent": [
-   {
-    "published": "2026-12-12T17:06:00+00:00",
-    "source": "Demokratis.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T18:45:40+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Demokratis.co.id",
-   "NY Post tag cruises"
-  ],
-  "title": "Cruise Passenger Blocks Pool Deck With Makeshift Chair Barricade",
-  "topic": "Cruise passenger chair barricade",
   "us": true
  },
  "cruise-passenger-missed-ship-death": {
@@ -24472,40 +24359,6 @@
   "topic": "Car crashes into Mableton home",
   "us": true
  },
- "madison-hs-grad-boat-rescue-honor": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-12T19:22:04+00:00",
-  "headlines": [
-   "Madison H.S. and Butler Tech grad honored for helping save 49 from capsized boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:22:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNm5sSGJ2RkxLQWlkTGJXVWgzRTh0NnBkTDVsQUROYWppYXdueHZ4Zk5ya3p1SS1EYzhoWEI0Z2NGMlpWcHBtTnpWMzN0bHhFdHZScHZtS2xJREhLSHhQTDk2T1RTLUlNeDRyb3BrRjFHVXlGRFVvX3g2T2NjeUc2MkRjQzkzZUtQVHQ3M2xBMDg3TnJRZDV6N0x6ZnNVeXlzS2VxNWVrVE9WaHFmS0s1dlIteUVGMkdaU1l2b1hOOFA0M3hra0JQcHBfczVDTVlWZV9QZGpoY0szdGZ4RVlIZ3lDZW15ZVg3QU56MHFBUzVUYURINHJ3?oc=5",
-   "published": "2026-12-12T10:30:00+00:00",
-   "title": "Madison H.S. and Butler Tech grad honored for helping save 49 from capsized boat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNm5sSGJ2RkxLQWlkTGJXVWgzRTh0NnBkTDVsQUROYWppYXdueHZ4Zk5ya3p1SS1EYzhoWEI0Z2NGMlpWcHBtTnpWMzN0bHhFdHZScHZtS2xJREhLSHhQTDk2T1RTLUlNeDRyb3BrRjFHVXlGRFVvX3g2T2NjeUc2MkRjQzkzZUtQVHQ3M2xBMDg3TnJRZDV6N0x6ZnNVeXlzS2VxNWVrVE9WaHFmS0s1dlIteUVGMkdaU1l2b1hOOFA0M3hra0JQcHBfczVDTVlWZV9QZGpoY0szdGZ4RVlIZ3lDZW15ZVg3QU56MHFBUzVUYURINHJ3?oc=5",
-  "names": [],
-  "one_line": "A high school graduate is honored for helping rescue 49 people from a capsized boat.",
-  "recent": [
-   {
-    "published": "2026-12-12T10:30:00+00:00",
-    "source": "Journal-News.com",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Journal-News.com"
-  ],
-  "title": "Madison H.S. and Butler Tech grad honored for helping save 49 from capsized boat",
-  "topic": "Capsized boat rescue honor",
-  "us": true
- },
  "madrid-alan-settlement-archaeology": {
   "alerted": null,
   "big_sent": false,
@@ -28371,14 +28224,15 @@
    "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
    "Four tourists, including two children, die in bus-tanker collision: Over 20 injured; locals hear screams an...",
    "Two killed in bike-tanker crash",
-   "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur"
+   "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur",
+   "Tourist bus collides with tanker in Rajasthan, four dead"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T19:14:01+00:00",
+  "last_seen": "2026-12-19T19:23:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObnR2LWJSeWljbjlPUGJDc0UwLXhBWFg5dXNqeUh6WTZBc2VaYWpBbkhYY1hBVzRZQmZOUUpuNU9Cbm9yX01hQ1ZGeTFrU0NMNGhJN0M4eXpOOEllMWVJR05ZQmtVLVZlSUtnR3Q2WkdIMVhXWF9QeTRxUHlqckxVdXl4Qi1GLUdiNGxrUy1VdVVmYTNQVk1scGZwdHd2d1pRYkE5dndYNkJYVFVrRkpCZHI5T2ZRMGVCcmNsTENkNmNsbndZdzUzRlRNRlNVek1pemx0YzBtMXBHWEF4SERvakxkd0ljMmtTYW82bWNFQUtUZw?oc=5",
-   "published": "2026-12-19T19:07:39+00:00",
-   "title": "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0Y5WE4weUpqaFYwWUE2U01jdk1KUDBXeC1kbUFucVhjSlBHZUpFRkllLXNxbXhtWjRpNmtOTUZHMGh2NWprZmVBSU9fZ2E3alRobDlHNzJTZE1yVS1qSUlRcFZWSFMtS3Vxa0hocTB3a0pZUVVTd0hjQzJXOEVjMWd2WThvWVNlcFNaVjZxdUd3dw?oc=5",
+   "published": "2026-12-19T19:12:32+00:00",
+   "title": "Tourist bus collides with tanker in Rajasthan, four dead"
   },
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ293OUl4WnpEVGxEWEhUUVZCWkdaUnQzQnhRUTNld29sMDh1d2JzV1h3bUhEZzlvWDdhbi1JOHowY3N5eFlwblpvZU5Wd3VnZjJsbWxFVmRFcWhyME9FX243YmV5SUR6WnRPX3l0QmNudEd0b3NKYm12V1FrNWpMR2xncFJNbmdmQlhWVmZuVnJ2cWlwS2xDTk9USDQzQWF3dGItcnZmRlBFdVE5VWNMaE1sVHc3R2liOXBhYzFEcnRySGxuS1RoUXdmWWY2bTd0MmZvMVFVOWY1UQ?oc=5",
   "names": [],
@@ -28403,6 +28257,11 @@
     "published": "2026-12-19T19:07:39+00:00",
     "source": "Dailyhunt",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T19:12:32+00:00",
+    "source": "The News Mill",
+    "trade": false
    }
   ],
   "score": 10,
@@ -28410,7 +28269,8 @@
    "First India",
    "Bhaskar English",
    "The Times of India",
-   "Dailyhunt"
+   "Dailyhunt",
+   "The News Mill"
   ],
   "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
   "topic": "Tourist bus tanker collision",
@@ -38562,46 +38422,6 @@
   "topic": "Road shutdown after crash",
   "us": true
  },
- "snorkeler-orca-encounter-norway": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "Watch: Snorkeler records close encounter with orca whale in Norway",
-   "Orca comes close to snorkeler"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:22:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOWtHMGpVeXVwQVpncmc2NUtBdmhfZ2FMS0xjUkM4SDlsVkEyMFBOOWhtdTU4eHFtYlZlcjM4a1Z0aEd4VXNjdVlwRGctbDdhUE8xS3JKR3NkQW92UjJwRE5tN1VuWUIzTDk1MkItbGNpZS1JcTNrQ0JFNDBsOEpHT0lacXdTVEtvWHB4WjNXOTRpcTFYVDh6WXJR?oc=5",
-   "published": "2026-12-12T15:14:37+00:00",
-   "title": "Orca comes close to snorkeler"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHY2SUJhcmY1NjVaOFJTdmxjXzVXem12UGJVUmM2OTN6Z3BrOWFqYm5VNVQxTk1ocnlhQnF3ckFkQmlPQktodHFBVHBlc3h1OFVDdG1QNEVETDQ1ZldPX2tBMUZMV2xSWHdmOTVkM0ZLbUJSeUhpRnhwZHZwQTgzNDF5eVQ5N29nSzQ1aFFzS0NIQ2xGY1RjZnZkX1VQQ1NL?oc=5",
-  "names": [],
-  "one_line": "A snorkeler records a close-up encounter with an orca whale in Norway.",
-  "recent": [
-   {
-    "published": "2026-12-12T15:01:07+00:00",
-    "source": "The Weather Channel",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T15:14:37+00:00",
-    "source": "The Weather Channel",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "The Weather Channel"
-  ],
-  "title": "Watch: Snorkeler records close encounter with orca whale in Norway",
-  "topic": "Snorkeler orca encounter in Norway",
-  "us": false
- },
  "soholmen-battery-ferry-review": {
   "alerted": null,
   "big_sent": false,
@@ -46684,32 +46504,39 @@
   "breaking": false,
   "first_seen": "2026-12-19T16:57:30+00:00",
   "headlines": [
-   "Young artists invited to win family ferry trip to France"
+   "Young artists invited to win family ferry trip to France",
+   "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T16:57:30+00:00",
+  "last_seen": "2026-12-19T19:23:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUNOdG52T3g5MzZFOU01NldET3liTDVZTWZGN3dPN1N0TlZuOXdsbWliR2hLejIzVjJMOFRINVZoVmhzWGQwRGI2ck44Z1B3OUNjVmFTU2lWVWxCc2k1WHc5RDJYOVRXRVkzeGhyT3FQQWhwd054TzlpbzdHMzhMSXZESVVIZDAtUUltbGNVZkNYRmV1RzJQblpWcF9jTzN3T1JHRWhjSk1GY2hpdUtVaS1B?oc=5",
-   "published": "2026-12-19T09:15:00+00:00",
-   "title": "Young artists invited to win family ferry trip to France"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0N2SzE2UU9NSVZoQlEtdGlGYlk3bUhOczhobkxZRExIT1pDTko5b2x0UElkUlFPdDdBblpzSWRoelJLMkN5OGlhS1FsTjlPbnF0MFRNNnlGYk00Q3REbGZvSUx6NE1oWFhyYzRJNHZvYjNtWlNwbmRTT29GelNfUWZLNWpQSHhGcEhPVm1kd2l3S0NrLUhMWmdhVFJYWmJvbzJiWmFFWmt4ekRyd2c?oc=5",
+   "published": "2026-12-19T19:17:08+00:00",
+   "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip"
   },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUNOdG52T3g5MzZFOU01NldET3liTDVZTWZGN3dPN1N0TlZuOXdsbWliR2hLejIzVjJMOFRINVZoVmhzWGQwRGI2ck44Z1B3OUNjVmFTU2lWVWxCc2k1WHc5RDJYOVRXRVkzeGhyT3FQQWhwd054TzlpbzdHMzhMSXZESVVIZDAtUUltbGNVZkNYRmV1RzJQblpWcF9jTzN3T1JHRWhjSk1GY2hpdUtVaS1B?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0N2SzE2UU9NSVZoQlEtdGlGYlk3bUhOczhobkxZRExIT1pDTko5b2x0UElkUlFPdDdBblpzSWRoelJLMkN5OGlhS1FsTjlPbnF0MFRNNnlGYk00Q3REbGZvSUx6NE1oWFhyYzRJNHZvYjNtWlNwbmRTT29GelNfUWZLNWpQSHhGcEhPVm1kd2l3S0NrLUhMWmdhVFJYWmJvbzJiWmFFWmt4ekRyd2c?oc=5",
   "names": [],
-  "one_line": "Young artists are invited to enter a competition to win a family ferry trip to France.",
+  "one_line": "Students were hospitalized abroad following suspected food poisoning during a school cruise trip.",
   "recent": [
    {
     "published": "2026-12-19T09:15:00+00:00",
     "source": "NorthernIrelandWorld",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T19:17:08+00:00",
+    "source": "People.com",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 25,
   "sources": [
-   "NorthernIrelandWorld"
+   "NorthernIrelandWorld",
+   "People.com"
   ],
-  "title": "Young artists invited to win family ferry trip to France",
+  "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip",
   "topic": "Young artists ferry trip to France contest",
-  "us": false
+  "us": true
  },
  "youtuber-rc-titanic-permit": {
   "alerted": null,
