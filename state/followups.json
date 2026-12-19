@@ -5662,7 +5662,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -5692,7 +5692,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -5753,7 +5753,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -5776,7 +5776,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "next": "Reopening of eastbound lanes",
   "next_date": "2026-12-21",
   "niche": "ENG",
@@ -5829,7 +5829,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -5839,7 +5839,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -5859,9 +5859,9 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "next": "FAA audit results and further disciplinary actions",
-  "next_date": "",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead",
   "ours": true,
@@ -5942,15 +5942,25 @@
     "outlets": 6,
     "size": 8,
     "what": "Two air traffic controllers who left their shift early before the deadly LaGuardia Airport crash were suspended rather than fired, according to sources."
+   },
+   {
+    "at": "2026-12-19T07:44:15+00:00",
+    "headline": "Two LaGuardia controllers suspended for leaving early before Air Canada crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzYwc0E1ZDBSUnNHdVZoT2VuZWExaHA3SnYtWENRS2Q1SWFUeFRZSmMwYldlZ3Fod1BpYUxRU3NHWWJaRDBzT3FDNHdiM1dlVDBfamdHaEZyNzFpQlNVWk1FWG1lN2dwQk5LNWFmczJkMERodzlfNnhrTWR1QUNENmVZZ29pM1I4aEotZDdteVlLRS1oN1NreWVxLTByd25KUVZ2Wm51eGN4VE9BZE83MGFucE5MQQ?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "tg": "2026-12-19T07:44:15+00:00",
+    "what": "Two LaGuardia air traffic controllers were suspended after leaving the tower early prior to the deadly Air Canada Express crash."
    }
   ]
  },
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
-  "next": "Preliminary NTSB report on black box data",
-  "next_date": "",
+  "last_check": "2026-12-19T07:44:15+00:00",
+  "next": "Filing of the official lawsuit in court",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
   "one_line": "Learjet 60 crash near Greenacres, Palm Beach County, 9 dead, NTSB investigation",
   "ours": true,
@@ -6029,13 +6039,23 @@
     "outlets": 7,
     "size": 9,
     "what": "The NTSB revealed that the Learjet involved in the Greenacres crash plunged at more than 50,000 feet per minute after the crew reported ice and turbulence."
+   },
+   {
+    "at": "2026-12-19T07:44:15+00:00",
+    "headline": "Legal Team for Austin Family Plans Lawsuit After NTSB Report on Florida Learjet 60 Crash That Killed 9",
+    "kind": "lawsuit",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KQ0xTd3BNT2ZXeUJYeHJWYVFrZHc5Uzhqc3ZWZEY2eFl4OURaTEl2c013N2ZVWmRZdHpSZVNmSjlJTnM3UjFVUjBia0t6ZE10ajN0Mnk3WEVWU2NyMTdkSlVNTXNCNGJSUzF6VnEwYTB0Wms?oc=5",
+    "outlets": 6,
+    "size": 8,
+    "tg": "2026-12-19T07:44:15+00:00",
+    "what": "The legal team representing the Austin family announced plans to file a lawsuit following the NTSB preliminary report on the Florida Learjet 60 crash."
    }
   ]
  },
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-18T19:20:24+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "niche": "ENG",
   "one_line": "grain silo explosion in Maine",
   "ours": true,
@@ -6108,7 +6128,7 @@
  "our-tom-boy-1880": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-18T16:25:32+00:00",
+  "last_check": "2026-12-19T07:44:15+00:00",
   "next": "Further underwater footage and exploration of the wreck",
   "next_date": "2027-01-05",
   "niche": "BOAT",
