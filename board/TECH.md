@@ -1,11 +1,11 @@
-# News board — Sat 19 Dec 11:48 Vilnius
+# News board — Sat 19 Dec 11:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **88** 🇺🇸 📹 **Howard Lutnick Senate hearing** — Commerce Secretary Howard Lutnick faced intense questioning in a Senate hearing regarding Nvidia microchip diversions to China.
   - Angle: Howard Lutnick Grilled in Combative Senate Hearing Over Nvidia Chips Diverted to China · Show: congressional testimony video · Next: Further export control announcements
-  - 0 outlets · first report 40 h ago · YT best: Scripps News 951K in 5h · [news](https://youtu.be/vesCKv5eKHs)
+  - 0 outlets · first report 41 h ago · YT best: Scripps News 951K in 5h · [news](https://youtu.be/vesCKv5eKHs)
 - **78** 🇺🇸 🎥 **Tesla Cybercab crash Round Rock Texas** — A Tesla Cybercab crashed in Round Rock, Texas, prompting police investigations and disrupting robotaxi expansion plans.
   - Angle: Tesla Cybercab Crash in Texas Threatens Robotaxi Expansion · Show: crash aftermath video · Next: Police investigation report
   - 22 outlets · first report 42 h ago · YT best: Now You Know 32K in 19.4h · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXhncl9pc0FoME9YSDUydkRQY3BxRDBIb1ljS3ZrM3hOUTJEZEdScFd3WU1KaDNuQmFxajhlOUhjR3hJV3UwU3d4Q0diYzFoSlJybHFtMG9ESXNUVnRHbkpnWmpNNkVkbzU2UFdTX2RCbkNuYkROelZMQTQtV1J3MzdCemFONDBWOHoybnVDajNUamtnaVpVUlFXWW1sMnJId196RXAwRFNZdUxwOG0tQnY0RGxDVmNmZnRUd1lKVmdxcTR5VDhScFlhTmF1R0xQMS1rWHlnamw2ek5nMnpoUmRBVQ?oc=5)
@@ -36,3 +36,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🇺🇸 **GTA 6 record US launch November sales** — GTA 6 shattered US launch records, driving November spending to a record $7.14 billion according to Circana.
   - Angle: GTA 6 sets historic US launch record as November gaming spend hits $7.14 billion · Show: game graphics photos · Next: Circana monthly report
   - 15 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjB4ZC1NbmZmbkRKckx4Sk56M0J2ZG90NEZxLUJmczRBWFQ1Nnp0SENyaW54REdQT1RQQXJkd0FDWS1ldVI5aURTdGJ5eURFeXJ0T2pmWHJfS054ZEdPTktwZW5tbUVYaVBycHoxZEZjd29NN0FDU0kyZ09wN010SXVTQnYxa0M4N0tDZlhad1VPclJHeXpwczdmaENsZkE?oc=5)
+- **45** 🇺🇸 **Anthropic previews Rattle language** — Anthropic previews Rattle, a verified Rust-like language built for proofs, gaining massive developer attention.
+  - Angle: Anthropic Previews Rattle, a Language Built for Proofs · Show: code documentation · Next: Developer parser patch release
+  - 3 outlets · first report 1 h ago · [news](https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs)

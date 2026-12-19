@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 11:48 Vilnius
+# News board — Sat 19 Dec 11:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🇺🇸 🎥 **Norwegian cruise ship rescue** — A Norwegian Cruise Line ship safely rescued an individual spotted adrift on a disabled boat at sea.
   - Angle: Norwegian Cruise Ship Rescues Person Drifting on Small Boat at Sea · Show: passenger phone video
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5)
-- **60** 🇺🇸 📹 **Cruise ship open ocean rescue** — A cruise ship diverted course after passengers spotted a lone individual drifting in a small disabled craft at sea, launching a successful rescue.
-  - Angle: Cruise Ship Diverts at Sea to Rescue Person Drifting on Small Boat · Show: passenger phone footage · Next: Passenger debarkation
-  - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5)
+- **60** 🇺🇸 📹 **Cruise ship rescues drifting boater** — A cruise ship altered course to launch a rescue operation for an individual found drifting alone on a small boat at sea.
+  - Angle: Cruise Ship Diverts Course in Dramatic Rescue of Person Drifting at Sea · Show: passenger phone video · Next: Passenger debarkation
+  - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUpScTdzZkxmd1hHaDBNZ0l2VHhOV1ZtSk8wbDdEendQcmdyM0YyWng4QjI4cllrT1Nxa1RvMzRhUzhBU2hRc1pQZHAzd0dvUWstZVJjaUwyTFowbmtYOENZV3l3elB5UHBPNTVMODA4MGFNMjBJOTFIRUpndHBhSnRVMnY?oc=5)
 - **56** 🇺🇸 📹 **Big Sur hiker search rescue** — A massive ocean search was triggered after the sighting of a hiker who vanished while camping in Big Sur.
   - Angle: Massive Ocean Search Triggered for Vanished Big Sur Hiker · Show: search helicopter aerials · Next: Search updates
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZsdm1HczljQi14cnNlMGN1UGVmQ3VXR2JaLW5wQkJDZnc5bk1SMjAyZWRiM25HeGRRTlAyZWhOWXAyRm5zaDE0aUpDLWJmQXZOLTN1VnNsbHI4NktBZElUdDA4azB4S3lYZW9DbzVLcXA3RkdDay1xZnYwdjlQanBIc0dCWWQ1dUNB?oc=5)

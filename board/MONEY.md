@@ -1,8 +1,11 @@
-# News board — Sat 19 Dec 11:48 Vilnius
+# News board — Sat 19 Dec 11:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **100** 🇺🇸 📹 **Congress overrides Epstein veto** — Congress successfully overrode the presidential veto on the Epstein files bill.
+  - Angle: Congress Overrides Veto on Epstein Files Bill Despite Pushback · Show: congressional hearing footage · Next: Lawsuits and release of documents
+  - 25 outlets · first report 42 h ago · YT best: WHAS11 261K in 3.8h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3ZRMkZHbFVsdEF4XzZfY3h4YzZXc2ZBeTN3NWFYQlplVzFUVmFqZmJpT2pzVWE3ZGFFTkctX2tEVkJxVlh0NDhTeEFWTG96VzZCV3FiM1ktZGZmaEpXMzZwMkwyYUlUMHBJaG8xemxCOXRSaUFxZnYtbkwzT2tyY0ZqU1h5aEFKcExpSWNnekpHS0lIRGdYOGVB?oc=5)
 - **60** 🇺🇸 📹 **California pastor church fraud arrest** — A California pastor was arrested for allegedly spending nearly $3 million of church donations on a lavish lifestyle and luxury hotel stays.
   - Angle: Self-Proclaimed 'New Age Moses' Arrested in $3.3 Million Church Fraud Scheme · Show: mugshot and church photos · Next: Arraignment hearing
   - 13 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
