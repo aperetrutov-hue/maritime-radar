@@ -1,5 +1,5 @@
 {
- "ai_calls": 318,
+ "ai_calls": 322,
  "alerts": [],
  "blocked": [
   {
@@ -221,6 +221,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Is this Putin's new £500m yacht? Floating palace with gold staircase, massage rooms & ‘football lounge’ linked to tyrant"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "USS Zumwalt Enters Pacific After Hypersonic Missile Modernization and Panama Canal Transit"
   }
  ],
  "items": [
