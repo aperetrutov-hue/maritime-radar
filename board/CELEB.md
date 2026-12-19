@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 22:22 Vilnius
+# News board — Sat 19 Dec 22:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 32 h ago · YT best: New York Post 128K in 2.2h · [news](https://youtu.be/Fi7P8cBVBFw)
 - **82** 🇺🇸 📹 **Funeral for NYC subway attack victim Jacky Liang** — Hundreds of mourners and family members gather in New York City for the funeral of chef Jacky Liang.
   - Angle: Hundreds Gather for Funeral of Chef Jacky Liang Killed in NYC Subway Attack · Show: funeral memorial footage · Next: court sentencing updates
-  - 6 outlets · first report 31 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
+  - 6 outlets · first report 32 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
 - **67** 🇺🇸 **Chi McBride cause of death heart disease Hawaii Five-0** — The medical cause of death for 'Hawaii Five-0' and 'Boston Public' actor Chi McBride has been confirmed as heart disease at age 66.
   - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed as Heart Disease at 66 · Show: actor portraits
   - 16 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUF1TE1ueGtyNjdGQktMSURKUUpVYU9LTE5jNHNoN3oxckNUMnlpQkpGdlRlYnN6RFRmZzdCWlFLQ3hoaElKbkJ2dEk3V0hoS2hjd2FNYTV3eHVKSmJUZ1VoZXd6dlVxRWdMYlY1T2FZaXFVM0JCNEROMlhwNjZ0Y2ppUllLVWRuYjVLbmlrampiak1iTnBtYks1Q0N4WmhvU1dFQ3Zn?oc=5)
@@ -21,54 +21,51 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Chi McBride cause of death** — The cause of death for 'Hawaii Five-0' star Chi McBride has been revealed as heart disease at age 66.
   - Angle: Hawaii Five-0 Star Chi McBride's Cause of Death Revealed at Age 66 · Show: photos of actor
   - 20 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
-- **61** 🇺🇸 **Chi McBride cause of death revealed** — The cause of death for 'Hawaii Five-0' and 'Boston Public' actor Chi McBride is revealed as heart disease at age 66.
-  - Angle: Hawaii Five-0 Star Chi McBride's Cause of Death Revealed at 66 · Show: actor portrait photos
-  - 14 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUF1TE1ueGtyNjdGQktMSURKUUpVYU9LTE5jNHNoN3oxckNUMnlpQkpGdlRlYnN6RFRmZzdCWlFLQ3hoaElKbkJ2dEk3V0hoS2hjd2FNYTV3eHVKSmJUZ1VoZXd6dlVxRWdMYlY1T2FZaXFVM0JCNEROMlhwNjZ0Y2ppUllLVWRuYjVLbmlrampiak1iTnBtYks1Q0N4WmhvU1dFQ3Zn?oc=5)
+- **61** 🇺🇸 **Chi McBride cause of death revealed** — The official cause of death has been revealed weeks after 'Hawaii Five-0' and 'Boston Public' star Chi McBride passed away at age 66.
+  - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed at 66 · Show: actor photos
+  - 20 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
 - **61** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested in Los Angeles on suspicion of domestic violence.
   - Angle: ‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence · Show: actor photos · Next: Court arraignment
-  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+  - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
 - **55** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated Canadian actor Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at age 84.
   - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dead at 84 · Show: archive movie portrait photos · Next: Memorial service announcements
   - 26 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **55** 🇺🇸 **Nicole Cerro death** — Blue Bloods makeup artist Nicole Cerro has died at age 37 following a battle with breast cancer, prompting tributes from Donnie Wahlberg and other stars.
   - Angle: Donnie Wahlberg Mourns Death Of Blue Bloods Makeup Artist Nicole Cerro · Show: photos of makeup artist
-  - 3 outlets · first report 28 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
+  - 3 outlets · first report 29 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
 - **55** 🇺🇸 **Pat Vegas death at 85** — Pat Vegas, founder and bassist of the Native American rock band Redbone, passes away at the age of 85.
   - Angle: Pat Vegas Dies: Redbone ‘Come and Get Your Love’ Singer Was 85 · Show: archive photos
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
 - **55** 🇺🇸 **Scrubs actor Robert Maschio domestic violence arrest** — Scrubs actor Robert Maschio was arrested in California on suspicion of domestic violence.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor mugshot photos · Next: First court appearance
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
-- **55** 🇺🇸 **Robert Maschio arrest** — 'Scrubs' actor Robert Maschio was arrested on suspicion of domestic violence.
-  - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: mugshot or actor photos · Next: court arraignment
-  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+- **55** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested in the US on suspicion of domestic violence.
+  - Angle: 'Scrubs' Star Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor photos · Next: court appearance
+  - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxOclowV0o2dWpJV0JpTlU2S1kxeUItRmJrT1QwbmszcWpDc0FJTjBUSVZXU3N2YVU0MFRHUUdfbEpuNzZCY053amd2d1VTSjNTYWd5RDFiX0ZmdW1OZTJ3R05RX2Z0ZVA4aDRDOGZ5NWVGbnlhNHdYWkF3OWVfQW9ROUw0MzkzbEk?oc=5)
 - **55** 🇺🇸 **Scrubs actor Robert Maschio arrested on suspicion of domestic violence** — 'Scrubs' actor Robert Maschio was arrested in Los Angeles on suspicion of domestic violence, with the actor denying the allegations.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photo · Next: arraignment hearing
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
 - **54** 🎥 **Lagos Police Summon Burna Boy Over Viral Gun Video** — Lagos police summoned Nigerian music star Burna Boy for questioning following a viral video showing him with a suspected firearm during a street clash.
   - Angle: Lagos Police Summon Burna Boy Over Viral Video Showing Him With a Gun · Show: viral street clash video · Next: police questioning appearance
-  - 6 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
+  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
 - **53** **Geneviève Bujold death** — Oscar-nominated screen star Geneviève Bujold passed away at the age of 84.
   - Angle: Geneviève Bujold, Star of 'Anne of the Thousand Days,' Dies at 84 · Show: archival film photos · Next: memorial service updates
   - 47 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm81M1lITS1TT1UwRTcxTjM5M3hUcUo3YmtUQ21semVLdWNoYmZwbjlWTHBGc21GMzg1Vnhrc3JZZkl6eVZVRGtGV1kwcmczMDZ6Wkt0anNac1FKeTVMM0NlQkVTQk1EUjVIVXhJTFcycjdMNUwtRTIyZHRCNmVHelVvRXlibktwclRXZnFJbFRwbzZmUUROSy1qUmF4Tms?oc=5)
-- **53** **Genevieve Bujold death at 84** — Oscar-nominated Canadian actress Geneviève Bujold, star of 'Anne of the Thousand Days', has died at age 84.
-  - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' dead at 84 · Show: film tribute photos · Next: memorial service announcements
-  - 33 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
+- **53** **Geneviève Bujold, Oscar-nominated star, dies at 84** — Canadian actor and Oscar nominee Geneviève Bujold, known for 'Anne of the Thousand Days' and 'Dead Ringers', has died at 84.
+  - Angle: Geneviève Bujold, Oscar-Nominated Star of ‘Anne of the Thousand Days,’ Dies at 84 · Show: archive movie stills and portrait photos · Next: memorial service announcements
+  - 47 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jeW9GMEg4OHhqNEgyREZCVkJsMDF3STVOZGNJd0FucEF0YWhvVGdJZHcxTjJmTnM5RWVrWVBmMUdhSHNzaXBKR1BzTnVsM1RCaDZqeDJJeW1FOXlkRTAxcllwUUFMLUdHX0kyMlI5ZDE?oc=5)
 - **49** 🇺🇸 **Landman season 3 cast changes** — Landman Season 3 officially confirms star-studded cast changes with Tommy Norris facing a new rival.
   - Angle: Landman Season 3 Officially Confirms Major Cast Changes · Show: cast photos
-  - 3 outlets · first report 4 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
+  - 3 outlets · first report 5 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
 - **49** 🇺🇸 **Pat Vegas death** — Redbone bassist and singer Pat Vegas, famous for the hit 'Come and Get Your Love', passes away at age 85.
   - Angle: Pat Vegas, Redbone 'Come and Get Your Love' Singer, Dies at 85 · Show: archive photos
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
 - **49** 🇺🇸 **Sia awards Survivor 51 castaway Ori Jean-Charles $100,000** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000 following the conclusion of the season.
   - Angle: Sia Awards Castaway Ori Jean-Charles $100,000 After Survivor 51 · Show: Survivor show photos
-  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
-- **47** 🇺🇸 **Hans Beimler Star Trek producer death** — Hans Beimler, veteran writer and producer for 'Star Trek: The Next Generation' and 'Deep Space Nine', has died at age 73.
-  - Angle: ‘Star Trek: The Next Generation’ and ‘Deep Space Nine’ Producer Hans Beimler Dead at 73 · Show: portrait photos
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
+  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **47** 🇺🇸 **Redbone singer Pat Vegas dies at 85** — Pat Vegas, founder and bassist of Native American rock band Redbone, dies at age 85.
   - Angle: Redbone Come and Get Your Love Singer Pat Vegas Dies at 85 · Show: band photos · Next: Memorial or tribute announcements
-  - 7 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
+  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
 - **45** 🇺🇸 **Michael Durrell death at 87** — 'Beverly Hills, 90210' actor Michael Durrell dies at age 87 from pneumonia, prompting tributes from co-stars.
   - Angle: 'Beverly Hills, 90210' Actor Michael Durrell Dies at 87 of Pneumonia · Show: actor photos
-  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
+  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)

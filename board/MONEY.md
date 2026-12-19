@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 22:22 Vilnius
+# News board — Sat 19 Dec 22:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
 - **56** 🇺🇸 📹 **California pastor church fraud arrest** — A California pastor accused of spending over $2 million in church donations on luxury Vegas trips has been arrested for wire fraud.
   - Angle: Self-Proclaimed 'New Age Moses' Pastor Arrested in $3.3 Million Church Fraud Scheme · Show: police mugshot and church footage · Next: Arraignment hearing
-  - 13 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
+  - 13 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
 - **51** 🇺🇸 **Evolve Bank NY data breach settlement** — New York Attorney General won $1.1 million from Evolve Bank over a data breach that exposed personal consumer information.
   - Angle: AG James Wins $1.1M From Evolve Bank Over New York Data Breach · Show: press conference photos
-  - 23 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
+  - 23 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
 - **51** 🇺🇸 **Optimum and restaurant bankruptcy filings** — Optimum files for Chapter 11 bankruptcy to cut $17.9 billion in debt alongside restaurant closures.
   - Angle: Optimum Files For Chapter 11 Bankruptcy With Plan To Cut $17.9B Debt · Show: company logos
   - 7 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5)

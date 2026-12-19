@@ -165,14 +165,24 @@
  "afton-mountain-rockslide-i64-repairs": {
   "added": "2026-12-19T20:22:10+00:00",
   "first": "2026-12-18T17:57:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5",
-  "next": "VDOT reopening schedule update",
-  "next_date": "2026-12-26",
+  "next": "Updates on the progress of the four-phase reopening plan",
+  "next_date": "2026-12-23",
   "niche": "ROAD",
   "one_line": "VDOT announced that westbound Interstate 64 repairs following the Afton Mountain rockslide could cost $5 million and take weeks.",
   "topic": "Afton Mountain rockslide VDOT repairs",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-19T20:51:44+00:00",
+    "headline": "VDOT unveils four-phase plan to reopen I-64, estimates rockslide repairs at $5 million",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEhZZDFnWTRSZWlKWm1aOU05YmxNaDFkVHhVWmtjRnl2aFg3UE1YazJCc2ZLNUlOVlRQeXRQbmw5aE9ubVRHRnZ2YW5mNlkycXVPTFRVMU9tTHctVzc0LWtsc1A2aTlrX3BraGJPenNPN1lOTDZBM0c0SHIzbXkzLXRzbGk0RnVpUFhBMURTbnBoVnZPd1ZSTjBrVTNRRTNsZmNQTXQzaExRWW1lQTR0b3BQb9IBxwFBVV95cUxNdzlkWGVFWXNxcUZsNUt6UDVNeWItNU9NMkg4c082czZFaEdZSmVSVjNWcWp3VWhDWDF4ME8xUE1UY1RfUjlYWTBCYVJ1WkFGRTc3TW96M25mUWRnV3dVaEV3SXVDU0NtZ3h3MHhJemVsNlBlWmdVbjRsVVptQ1JpVUJPVUU3V0hBQTdoekZUSGVwSVZtcWR0QjRQcUpibGtSdkpVZ2VBRFVEOXhCLTJGMmJyZUJQMEhDRzVmZWd3VkwwRXJzNTFn?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "VDOT unveiled a four-phase plan to repair the Afton Mountain rockslide, estimating costs at $5 million and weeks of closures for westbound I-64."
+   }
+  ]
  },
  "afton-mountain-rockslide-i64-repairs-cost": {
   "added": "2026-12-19T13:52:24+00:00",
@@ -632,11 +642,11 @@
   "first": "2026-12-17T07:37:48+00:00",
   "last_check": "2026-12-18T08:08:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYjNfTGNhTWFfV1lCZGNmOUVBb19NNmFCQkZYTnBLUFdtaVZMUXI5RURaYWhfdUs2aW5mS3BNcGxOdEgzdFotbHp3V0pxUmxqQUlkcldsRjBSQ1pfZjR4TnNTMDFWYnVvU1RkbVhkYjZCSXBNRnlnQU1zczhuS1lfRzdVWHVhMXZVS2dTdUtZem9SdDZFZW04SzIydVdhTjRKMzdCbi1WVkNKblI2WGkzaVkyNzk5dDZnckZuY1ZsX0JWUElibjBNT0Z0amhOczl0Z09mMlVranVERlpobHBnNVJZemtRU3hMS2dUaDluTFViX3BQWW44OA?oc=5",
-  "next": "Rescue operation status update",
-  "next_date": "2026-12-20",
+  "next": "NTSB or official safety report",
+  "next_date": "2027-01-19",
   "niche": "ENG",
-  "one_line": "The death toll in India's Asansol coal mine disaster reached 42 after 11 more bodies were recovered, with 20 miners still trapped.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "Death toll reaches 42 at the Asansol coal mine explosion in India as rescue operations continue and 34 bodies are recovered.",
+  "topic": "Asansol coal mine disaster death toll 42",
   "waves": [
    {
     "at": "2026-12-18T08:08:34+00:00",
@@ -836,6 +846,7 @@
    "florida-learjet-crash-fishing-trip-family-6-killed",
    "florida-learjet-crash-investigation",
    "florida-learjet-crash-investigation-findings",
+   "florida-learjet-crash-lawsuit-details",
    "florida-learjet-crash-new-details",
    "florida-learjet-crash-ntsb-spiral",
    "florida-learjet-crash-steep-spiral",
@@ -910,10 +921,10 @@
   "first": "2026-12-18T13:39:13+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYThiYUNjdjVjcndmUTdKbG9WeFRlcnRsMl9hNFppRXlqZ2hjRFhLN3ZhQm9kVURDU3FmWjlhV1I1ZkdhWWFYdEVyZDg1a2ZCc0l6dlJoYmZqbGZlam51cFp4VWUwcHpQODN1X2VxRXppNmNyLVVWaWVRaXNvOGtQN3VkVTRiYXROdXNZQQ?oc=5",
-  "next": "Aviation safety report",
+  "next": "aviation safety authority report",
   "next_date": "2027-01-19",
   "niche": "FLIGHT",
-  "one_line": "A plane carrying 185 people had a close near miss with a delivery van on the runway in Australia.",
+  "one_line": "A plane carrying 185 people had a near miss with a delivery van on the runway in Australia.",
   "topic": "Townsville runway incursion with delivery van",
   "waves": []
  },
@@ -1310,6 +1321,18 @@
     "what": "A massive sinkhole caused by a 130-year-old water main break in Brooklyn forced the evacuation of four buildings and subway disruptions."
    }
   ]
+ },
+ "brooklyn-water-main-break-sinkhole": {
+  "added": "2026-12-19T20:51:44+00:00",
+  "first": "2026-12-18T21:18:15+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUEtOUWlhMjZkU1lmaTR6VGFDdzVhRm9nelpqaHlwcS10dV95MnhEMmZnd280VkN0b0twS1hWSkx2amh2VTNBTV9McVh5U1dCOVJyQllHOUdDSWRBdVpBeWtzcG01QVpubnZuRHJ3bjJ5bXBKR2RqcWVzZ1AzeWJGWEE1cEozc2ZLNG5SZlptZUJRREFPc1JFVmZSZmdsaGc3ZVZUalZGTndMT29sQnRaWm1Nc05FZzZNbU1Ec3VqLUROV0N0TFpHNXNybnJJb1c4ZlNkZVVjUHdha1lrTUZ3VUNQeFczdWpPYzFNZHlqWWRGdXV4SC1hbGdR?oc=5",
+  "next": "building stability assessment",
+  "next_date": "2026-12-21",
+  "niche": "ENG",
+  "one_line": "A 136-year-old water main break opened a massive sinkhole in Brooklyn, forcing the evacuation of four buildings.",
+  "topic": "Massive sinkhole opens in Brooklyn after water main break",
+  "waves": []
  },
  "brooklyn-water-main-sinkhole": {
   "added": "2026-12-18T15:32:56+00:00",
@@ -3000,6 +3023,18 @@
    }
   ]
  },
+ "florida-learjet-crash-investigation-findings": {
+  "added": "2026-12-19T20:51:44+00:00",
+  "first": "2026-12-19T10:46:42+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVlLW10M0RWSjZULUdILTVONlBlSjZhWkd0QWlVWktPXy1md2hfWlZMSmF5dVpLVEhvZHJadER1bWJwVXc4Z25KRnJyTDItYmgwb0xZa19rTnN1OGVoVWI1OXZ3bHh6OUVfZ1JLX0Z0NlF3VnZKUHhSSWJaVGlpQlVodU1ZbTlDVXNiNlpBODhGeEtlWGFQWjNB?oc=5",
+  "next": "NTSB final report",
+  "next_date": "2027-11-19",
+  "niche": "FLIGHT",
+  "one_line": "Investigators revealed that a private jet broke apart mid-air before its deadly crash in Florida.",
+  "topic": "Private jet broke apart Florida crash investigation",
+  "waves": []
+ },
  "florida-learjet-crash-last-minutes": {
   "added": "2026-12-17T08:42:45+00:00",
   "first": "2026-12-16T23:21:00+00:00",
@@ -3931,8 +3966,8 @@
   "first": "2026-12-18T20:40:12+00:00",
   "last_check": "2026-12-19T20:22:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
-  "next": "The issuance of the final NTSB factual report",
-  "next_date": "",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "A pilot returning from a fishing trip tried to maneuver around rain just minutes before a fatal crash killed all 6 on board.",
   "topic": "Horn Island family plane crash",
@@ -4195,10 +4230,10 @@
  "india-coal-mine-explosion": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
-  "last_check": "2026-12-18T03:39:51+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
-  "next": "Rescue and recovery updates",
-  "next_date": "2026-12-18",
+  "next": "Conclusion of rescue operations and official investigation report",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "The death toll in the Indian coal mine explosion rose to 33 as rescue efforts continued for trapped workers.",
   "topic": "India coal mine blast death toll rises",
@@ -4286,13 +4321,23 @@
     "outlets": 8,
     "size": 7,
     "what": "The death toll in the Indian coal mine explosion climbed to 33 as rescuers continued their search for survivors."
+   },
+   {
+    "at": "2026-12-19T20:51:44+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "Grief and anger mount as death toll rises to 50 in India mine blast",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "The death toll in the Indian coal mine explosion rose to 50 as rescue operations faced setbacks from toxic gas and broken equipment."
    }
   ]
  },
  "indiana-mall-shooting": {
   "added": "2026-12-14T22:36:15+00:00",
   "first": "2026-12-13T23:00:57+00:00",
-  "last_check": "2026-12-18T03:39:51+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2wwMFY4Ni11NU5Pc01WUFBqOXpMcndRQU9MeUFud2hSdjN2ZXk3VUFoWV9LM00wY2ZSWWdWS0p3OU0wak90UlAxVVllQ0NxeGV2SGgxMmkyUFpnZ2RjSXBOeTZXTTNXLVo4Qnd2LTBfT2ZoUU0td0JCR3RoNFBseDVmRFFwaXJVR2RPenFhUTlJR1FZbklZWFdNM21LYWdKMWpiYmxQUl9qOElMSHdsYTVSYTdieXhXWGVzVUNiM2c?oc=5",
   "next": "Independent prosecutorial review of the officer's actions",
   "next_date": "2027-01-05",
@@ -4682,11 +4727,11 @@
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T15:32:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
-  "next": "FAA disciplinary review",
-  "next_date": "2027-01-05",
+  "next": "NTSB final runway collision report",
+  "next_date": "2027-11-19",
   "niche": "FLIGHT",
-  "one_line": "Two LaGuardia air traffic controllers were suspended after leaving their shifts early before a fatal tarmac incident.",
-  "topic": "LaGuardia air traffic controllers suspended",
+  "one_line": "LaGuardia air traffic controllers who left their shift early ahead of a fatal runway collision were suspended for 30 days.",
+  "topic": "Air traffic controllers suspended over LaGuardia crash",
   "waves": [
    {
     "at": "2026-12-18T15:32:56+00:00",
@@ -5064,11 +5109,11 @@
   "first": "2026-12-18T08:46:00+00:00",
   "last_check": "2026-12-18T14:04:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTNYcXlFYV95Zm9RcGJxVEM3QnVNalA0RW5KNTM2LVNxdVZ4V09la2VqZFlQY2FKdGRZanJ4czRBWl9rSUtoMFlwQjNRRU9USjFRVlBXeVpGTUh4STlXSEFFb1Y2U2s3bWI2SlpNcmRJcTBFLW9GU0NfV1NzQlFob2p0bkRBSmN5RG5GdGV6amxFcGUtaGxJUFJ5QVRTbGRBZDNRdQ?oc=5",
-  "next": "Search updates for missing migrants",
-  "next_date": "2026-12-22",
+  "next": "search and rescue updates",
+  "next_date": "2026-12-21",
   "niche": "BOAT",
-  "one_line": "At least 19 migrants, including 9 children, died after a migrant boat struck rocks off Italy's Lampedusa Island, with 2 missing.",
-  "topic": "Lampedusa migrant shipwreck",
+  "one_line": "The death toll rose to 19, including 9 children, after a migrant boat struck rocks off Italy's Lampedusa Island.",
+  "topic": "19 dead after migrant boat sinks off Lampedusa",
   "waves": []
  },
  "lax-people-mover-delay": {
@@ -6020,6 +6065,9 @@
  },
  "manhattan-building-evacuation-buckling-beams": {
   "added": "2026-12-19T17:55:55+00:00",
+  "aka": [
+   "midtown-manhattan-building-evacuation-beams"
+  ],
   "first": "2026-12-19T11:50:58+00:00",
   "last_check": "2026-12-19T17:55:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
@@ -6961,7 +7009,7 @@
  "new-york-power-plant-explosion": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-17T23:58:49+00:00",
-  "last_check": "2026-12-18T03:39:51+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW9Gek1sNk93S2s4TnpzT3c1Z3FLQmxNZkFycWNzTjZxdl91Rk1YTTZ0alEwNlFEQk00aThzOHExUngybDRibkxjWU82bnl1dzhGUjFEOUx3bTg3dzRoS20xUlFqVkprTzRoNGZ0bEowRzZkV0xHbnF1bVJXblhWVW9Bb1ZQcW9rUVdyT21KWVFaRmk0eGVPUGFSbVF1WUlSTDhZTXJzbkhET0ZNMGktdw?oc=5",
   "next": "Utility company incident report",
   "next_date": "2026-12-21",
@@ -7165,7 +7213,7 @@
  "nyc-construction-site-collapse-landslide": {
   "added": "2026-12-19T20:22:10+00:00",
   "first": "2026-12-19T11:47:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
   "next": "DOB inspection report",
   "next_date": "2027-01-05",
@@ -7252,10 +7300,10 @@
  "olivia-kim-quinn-road-rage": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-17T21:57:51+00:00",
-  "last_check": "2026-12-18T03:39:51+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://youtu.be/_VWIe2BApxg",
-  "next": "Court appearance",
-  "next_date": "2026-12-22",
+  "next": "Filing of the official wrongful death lawsuit by civil rights attorneys",
+  "next_date": "2026-12-28",
   "niche": "ROAD",
   "one_line": "New surveillance and dashcam footage emerges showing Olivia Kim Quinn involved in a previous road rage incident.",
   "topic": "Olivia Kim Quinn road rage",
@@ -7269,6 +7317,16 @@
     "size": 8,
     "tg": "2026-12-18T03:39:51+00:00",
     "what": "Dashcam video of the fatal road-rage shooting of Olivia Kim Quinn by an off-duty CBP officer was officially released, sparking massive public debate and calls for his arrest."
+   },
+   {
+    "at": "2026-12-19T20:51:44+00:00",
+    "cap": true,
+    "headline": "Olivia Kim Quinn linked to five prior road rage incidents prior to shooting, police say",
+    "kind": "lawsuit",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWUtT09VYmZPNHVXYnRTNWF1TGtabkc1QVVpbDA0SF9zVWpXWFQ1LUpIUnZZUE14ZzBPN3RTclpNQURHeHlYXzc2M3RTYzNNT1JrYndVNWNITGc4am9xNDJRN0h4bEZIUXlqTl9yUklLTmwxODBORTh6MHFYUFZfeUtHOTFsdHo3bTNia0gxUHdVZGVhZk95V05hNTg4OHNMTk1xY0NVYWJSZw?oc=5",
+    "outlets": 7,
+    "size": 9,
+    "what": "Police disclosed that Olivia Kim Quinn was linked to five prior road rage incidents, and her family announced plans to file a wrongful death lawsuit."
    }
   ]
  },
@@ -8496,6 +8554,18 @@
    }
   ]
  },
+ "sanford-retention-pond-car-body": {
+  "added": "2026-12-19T20:51:44+00:00",
+  "first": "2026-12-18T22:05:04+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
+  "link": "https://youtu.be/rVxg0WrGGfQ",
+  "next": "police report release",
+  "next_date": "2026-12-23",
+  "niche": "ROAD",
+  "one_line": "The body of a missing 76-year-old woman was found inside a submerged car in a Sanford retention pond.",
+  "topic": "Body of missing woman found in Sanford retention pond",
+  "waves": []
+ },
  "sanford-retention-pond-submerged-car-body": {
   "added": "2026-12-19T16:47:44+00:00",
   "aka": [
@@ -9682,7 +9752,7 @@
  "virginia-mountain-collapses-i64": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-16T14:58:25+00:00",
-  "last_check": "2026-12-18T03:39:51+00:00",
+  "last_check": "2026-12-19T20:51:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5",
   "next": "Highway reopening update",
   "next_date": "2026-12-19",
@@ -9793,8 +9863,8 @@
   "next": "Storm progression updates",
   "next_date": "2026-12-20",
   "niche": "WEATHER",
-  "one_line": "Winter Storm Arabella is bringing heavy rain, high winds, and up to 3 feet of mountain snow to the Pacific Northwest.",
-  "topic": "Winter Storm Arabella in Pacific Northwest",
+  "one_line": "Winter Storm Arabella brings heavy rain, high winds, and snow to the Pacific Northwest with up to 3 feet expected in the Cascades.",
+  "topic": "Winter Storm Arabella Pacific Northwest",
   "waves": []
  },
  "yavapai-county-semi-crash-caught-on-camera": {

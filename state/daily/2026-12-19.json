@@ -1,5 +1,5 @@
 {
- "ai_calls": 421,
+ "ai_calls": 426,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,11 @@
    "conf": 100,
    "reason": "Commercial vessels hit in the Black Sea blamed on Russia during the ongoing conflict.",
    "title": "DW News. . Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow. #dwnews"
+  },
+  {
+   "conf": 100,
+   "reason": "Court ruling regarding ships damaged by a military drone attack in Ukraine",
+   "title": "The Odessa Court of Appeals Overturned the Debt for Ships Damaged by a Drone"
   }
  ],
  "items": [
@@ -2177,6 +2182,20 @@
    "story": "brooklyn-community-news-roundup",
    "title": "The Week in Brooklyn: Community news, December 13–19, 2026",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "ardennollville-road-traffic-accident",
+   "title": "Car fire after crash sparks brush fire on Arden Nollville Rd, Martinsburg WV",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "Wrong grease blamed in 2024 northern Sask. plane crash",
+   "us": false
   }
  ],
  "morning_sent": true,
