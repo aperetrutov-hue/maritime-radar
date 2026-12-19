@@ -296,6 +296,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran escalates ship attacks beyond the Strait of Hormuz"
   }
  ],
  "items": [
@@ -1953,10 +1958,31 @@
   },
   {
    "breaking": false,
+   "score": 25,
+   "story": "la-commuter-ferry-service",
+   "title": "A $50 ferry could connect 7 L.A. County beach cities across a 40.5-mile coastal route, with trial sailings planned for Super Bowl festivities",
+   "us": true
+  },
+  {
+   "breaking": false,
    "score": 10,
-   "story": "oregon-helicopter-collision",
+   "story": "cancun-intersection-fatal-crash",
+   "title": "Polish national wanted by Interpol located in living in Cancun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "florida-plane-crash-ntsb-report",
    "title": "Harrowing details revealed in midair helicopter collision that killed 3 near Oregon airport",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "curling-match-final-result",
+   "title": "Draw 1: Kyle Waddell 5, Joel Retornaz 6 (Final)",
+   "us": false
   }
  ],
  "morning_sent": true,

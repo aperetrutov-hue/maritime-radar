@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:16 Vilnius
+# News board — Sat 19 Dec 19:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
 - **55** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated Canadian actor Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at age 84.
   - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dead at 84 · Show: archive movie portrait photos · Next: Memorial service announcements
-  - 26 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
+  - 26 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **55** 🇺🇸 **Nicole Cerro death** — Blue Bloods makeup artist Nicole Cerro has died at age 37 following a battle with breast cancer, prompting tributes from Donnie Wahlberg and other stars.
   - Angle: Donnie Wahlberg Mourns Death Of Blue Bloods Makeup Artist Nicole Cerro · Show: photos of makeup artist
   - 3 outlets · first report 25 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)

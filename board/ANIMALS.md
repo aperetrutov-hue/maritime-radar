@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:16 Vilnius
+# News board — Sat 19 Dec 19:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,8 +21,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **New mammal species discovered in Colorado** — Scientists at CU Boulder discovered the Sorex miipuvuchi shrew, marking the first new land mammal species found in the US in 88 years.
   - Angle: First New US Land Mammal in 88 Years Discovered in Colorado Rockies · Show: new shrew species photos
   - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUVHYWdpbnhWdGdtbk9PSU1XamlNa0ZuZzg4aGU5RTlOYzhDWUwwZUNfY0RZRnBQNUNPTnlzX25COGJHXy15Z0hhM0trUXluRU42VzhzYTdzaXJ3X1duMC1XYnRQcG83LVBha1RGY01HdlBVZ2MxSnRJaS1FeUpWSjR4cUlxNzUyMG91Z1hlalVDZWJ5T0tvbFRxMDBqTkM1bTk4MkJyNzB6Y2k1Y0Vfcg?oc=5)
-- **55** 🎥 **Vandalur Zoo escaped tiger recaptured** — Escaped tiger recaptured after an eight-day search near Chennai's Vandalur Zoo using tranquilizer darts and kumki elephants.
-  - Angle: Escaped Tiger Recaptured After Eight-Day Search Near Vandalur Zoo · Show: tranquilized tiger capture · Next: Zoo security review report
+- **55** 🎥 **Vandalur Zoo tiger escape recapture** — An escaped tiger from Chennai's Vandalur Zoo was successfully tracked, tranquilized, and recaptured after an eight-day search.
+  - Angle: Escaped Vandalur Zoo Tiger Tranquilized and Recaptured After 8-Day Search · Show: tranquilized tiger and search teams · Next: zoo safety report
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5TaWd0VnNiczd4MEliZkFKZlFjZUQxQW9VaUUxeFlTZDRwc1pqTmVKOUx0anloYUtDei0zNUFzRjNibmM2aWJxTkZseml3T3paNjFHNk5qV29Jd1NqbEJRc2JtMzRtTG1jN0xZcDBjdExrQjg?oc=5)
 - **53** **Australia tourist crocodile attack survivor** — A tourist survives a rare crocodile attack at an Australian hotspot after being rescued by a nearby boater.
   - Angle: Tourist Survives Vicious Crocodile Attack in Australia After Boater Intervenes · Show: hospital interview photos · Next: Victim hospital recovery interview
@@ -30,9 +30,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** 📹 **Four killed in wild elephant attack Kodagu** — Four workers are killed in a wild elephant attack in Kodagu, sparking village tension.
   - Angle: Four Killed In Wild Elephant Attack In Karnataka Kodagu Village · Show: village rescue scene
   - 17 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzFKd2h0SlB1LTIzNzVVZm5HNFJYZlNJeHFSYUhOVlhPOW9NcGZqcVRzbzRaUjAybXRLUGVFV3NqZWdfOGdMbjN2Z1ZWSnpPYVRLa3pFOEczX254SGhMOXNCR2k0Zk1tdXpyQ0gyUXZzaGp5UFZWdndDd2lWMGtpMkxqbmx3Z1RXcmllRE5HZnBXUGtNdHFvOGZTTklnQ2RNTUVfbkFOZk9ISVHSAbIBQVVfeXFMTTgtSVgyQTFvYnlmNjU5YnVNNjV3ZGtiRzV4dXhaSzBDTWtmVmRLb0tCcnQ3N0FIV3BtbDFLT0g4U3RJaDNncktVa0lHb0xpTXJoZ21xazBES05RVzY2bi1hcnJoR2t6SkdheVhGbFN6SDRHT2pJVXktTWl4VDZSeVlMdEZQYmxEWXltRjlXMldTaE5idExXOHo1YXdBaUFqdWpfZG9SZmxwZTcxSER0by05UQ?oc=5)
-- **51** 🎥 **Vandalur Zoo escaped tiger captured Chennai** — A tiger that escaped from Vandalur Zoo near Chennai was successfully recaptured after an eight-day search.
-  - Angle: Escaped Tiger Recaptured After Eight-Day Search Near Chennai's Vandalur Zoo · Show: tranquilized tiger and rescue teams · Next: Zoo security report
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5TaWd0VnNiczd4MEliZkFKZlFjZUQxQW9VaUUxeFlTZDRwc1pqTmVKOUx0anloYUtDei0zNUFzRjNibmM2aWJxTkZseml3T3paNjFHNk5qV29Jd1NqbEJRc2JtMzRtTG1jN0xZcDBjdExrQjg?oc=5)
 - **49** 🎥 **Vandalur Zoo tiger escape and recapture** — An escaped tiger from Vandalur Zoo was recaptured after an eight-day search near Chennai utilizing kumki elephants and tranquilizer darts.
   - Angle: Escaped tiger recaptured after multi-day search near Chennai zoo · Show: tiger capture footage
   - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5DQTdQbThReTFEYnRVWlRnWmVRYUlMNkM2dnVyR2Z2RXZCblowbWRLdTZKUS1tUEh1UUFYcmVmVTFLa3pwQ2FmdDNmWHYzbU9OdGZYc3YzNEQyR1YwM2lQOFpTMXc0ZGcxX3dHdGNnNnZYdw?oc=5)

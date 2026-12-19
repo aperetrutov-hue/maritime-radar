@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:16 Vilnius
+# News board — Sat 19 Dec 19:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,24 +9,21 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Indiana measles outbreak deaths surge** — As US measles cases surpass 9,000, Indiana reports two additional deaths, bringing the state toll to three.
   - Angle: US Measles Cases Pass 9,000 as Indiana Reports Two More Deaths · Show: health department press conference photos · Next: CDC health advisory update
   - 15 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjJ1aGdDOWR2ZEhjanNraHFjeTR0S05NVGtNcGFhcDV3NVRDTUNHeWlSQjA1SXVoWUZNWDdFQTRRWktxaGEwUDlMWU1aQ0I5N0I2b0JrY1ZDNE5vbTdNbWVIaThBVWxTRTFubFBZbm1pdkt0cldGZk9OMXR6SzNFZ3J2eEdNUTUtVkxfb1lyeEt0Qm9xNXc?oc=5)
-- **61** 🇺🇸 **US measles outbreak deaths** — US measles cases have surpassed 9,000 with 22 deaths reported nationwide, including recent fatalities in Indiana.
-  - Angle: US Measles Cases Pass 9,000 As Indiana Reports Additional Deaths · Show: medical briefing · Next: CDC weekly update
-  - 14 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjJ1aGdDOWR2ZEhjanNraHFjeTR0S05NVGtNcGFhcDV3NVRDTUNHeWlSQjA1SXVoWUZNWDdFQTRRWktxaGEwUDlMWU1aQ0I5N0I2b0JrY1ZDNE5vbTdNbWVIaThBVWxTRTFubFBZbm1pdkt0cldGZk9OMXR6SzNFZ3J2eEdNUTUtVkxfb1lyeEt0Qm9xNXc?oc=5)
 - **57** 🇺🇸 **Indiana Measles Deaths and US Toll** — Indiana reported two additional measles-related deaths, including an infant, bringing the total US death toll for 2026 to 22.
   - Angle: US Measles Death Toll Reaches 22 After Indiana Reports New Fatalities · Show: health department briefing · Next: CDC health advisory update
   - 41 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFQaDBKV2dJVktqU0F5SGxQdGZYaGVLc1Y2eXJ1QXRFSm1JSzBDYU80X2JMcklXWGVTaXgweXE1Rmlhc0xfbnJxRGZRSVJibmFBOWZJNGsySDRadHlYMWVucHdlMTFyR2d1T3ljTDU3cDZNUVAxNjZIdHFkTThuNzY0Y2l1dHg4cjk4NjVrMVQzbFNvNjNydXhMLXRpdw?oc=5)
 - **55** 🇺🇸 **Indiana measles deaths surge** — Indiana reported two additional measles deaths, including an infant, as nationwide cases surpassed 9,000.
   - Angle: Indiana Reports Two More Measles Deaths as US Cases Surpass 9,000 · Show: health department graphics · Next: CDC weekly update
   - 16 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjJ1aGdDOWR2ZEhjanNraHFjeTR0S05NVGtNcGFhcDV3NVRDTUNHeWlSQjA1SXVoWUZNWDdFQTRRWktxaGEwUDlMWU1aQ0I5N0I2b0JrY1ZDNE5vbTdNbWVIaThBVWxTRTFubFBZbm1pdkt0cldGZk9OMXR6SzNFZ3J2eEdNUTUtVkxfb1lyeEt0Qm9xNXc?oc=5)
-- **55** 🇺🇸 **Pennsylvania measles outbreak surge** — Pennsylvania measles cases climb to 1,978 as state officials call for urgent accountability amid the nationwide outbreak.
-  - Angle: Pennsylvania Measles Cases Surge to 1,978 Amid Nationwide Outbreak · Show: health department data graphics · Next: Pennsylvania health department update
+- **55** 🇺🇸 **Pennsylvania measles cases surge 1978** — Pennsylvania measles cases surged to 1,978 amid a severe nationwide outbreak, prompting health officials to call for heightened accountability.
+  - Angle: Pennsylvania measles cases surge to 1,978 amid nationwide outbreak · Show: hospital health graphics · Next: Pennsylvania Department of Health update
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNeV8yX0tQdkNQVkFoV2h6MExSaXVTSFowQTFZUG10b1N5dkw5dEs1dGxJMWdwblJLNGVTSno2d0tmVkx5QzJscUdyeXVKQ3VvNElhWmlpRDltcTJuR2xOUjVYV2MtWkRxWjFYa1VOX0d6X3RGMWJYd1FESFM0cEs5SzNRRTJwLW95aklTT2pFZG0tbjJjdnFkNDc3S3FqUQ?oc=5)
 - **55** 🇺🇸 **US CDC 22 measles deaths 2026** — The US CDC officially reported a total of 22 measles-related deaths for the year 2026 after a reporting lag.
   - Angle: US CDC Reports Total of 22 Measles-Related Deaths in 2026 Following Data Lag · Show: CDC health report documents · Next: Updated CDC health statistics
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
-- **55** 🇺🇸 **Pennsylvania measles cases surge** — Pennsylvania measles cases surged to 1,978 as health officials call for heightened awareness during the nationwide outbreak.
-  - Angle: Pennsylvania Measles Cases Surge To 1,978 Amid Ongoing Nationwide Outbreak · Show: health official press conference · Next: State health department report
-  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNeV8yX0tQdkNQVkFoV2h6MExSaXVTSFowQTFZUG10b1N5dkw5dEs1dGxJMWdwblJLNGVTSno2d0tmVkx5QzJscUdyeXVKQ3VvNElhWmlpRDltcTJuR2xOUjVYV2MtWkRxWjFYa1VOX0d6X3RGMWJYd1FESFM0cEs5SzNRRTJwLW95aklTT2pFZG0tbjJjdnFkNDc3S3FqUQ?oc=5)
+  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
+- **55** 🇺🇸 **Wisconsin measles outbreak surge** — Wisconsin measles cases climbed 10% in one week, placing the state at the forefront of the nation's ongoing measles outbreak.
+  - Angle: Wisconsin measles cases climb 10% in a single week, leading the nation in outbreak growth · Show: vaccination clinic photos · Next: Wisconsin Department of Health weekly update
+  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXNtbVJfMUhTYTNQRW80MVNSRnhUUDBnSTQ0OGw2ZzhOWFBlTTZkdmV1dlBrdFJRSVU0NDFkNW11cnRtRGNHaFNUSXhMNWJFUlQxazZ4LVpEQk4zcVlsak9JWW9FNmtSakREUE1XbjBxSEJ4UkNuWWFoTGdmRnN4M2xhXzVmMTNtalE2d2UzQzhVYUI4eHZabA?oc=5)
 - **54** 🇺🇸 📹 **Holiday travel rush and measles surge** — Hartsfield-Jackson sees record holiday travel rush as Iowa measles cases climb to highest level in 40 years.
   - Angle: Record Holiday Travel Surge Begins Amid Measles Outbreak · Show: airport crowds
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2NJSFVMMUFGbDVPREtNalcwNG95ZWhVbjJ6bjZqenh4WGF5WTc1TTVJWmt5LTRMRVF4ZmotaldhaXBWc0NabWxtSGhVXzdVU1hudmlnaDk0T01sc2lfWWl1Y3lpZWYtblFYUG12am15WHRTT1pyckRuWXkwZjgwdV9GSGNPeDBZOEk1T19id0pfbG11M3RqaFJicHZtcDdLVFdiNjk0ejUzaXF6NUc1bERaVQ?oc=5)
@@ -38,12 +35,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTE9mSklMOGgwLXg0eVNqbUNkSUhGX0tOVUtQT0h3eTNGNENHTHRlVnlYY0VkU2Z5Zm43MVFtdExaci1xakNQOWtoS3JMeWk1MlRtamZmSXdMdVhWTDc3YkVyNFpreGhTYVJwWlhVRjhYbXFINFBHc1RxQzUyU0RsWFhESzdBY2JNWFFfRUNDVXdDdkZSbl9KUmUwVWxQVGJFMkdfNjZnRXBpSmtaeEdzRGVFN3NCZTAzSXRobEk4VDNrSW1wcjZ2YkxCNmpEQmhlS2syQ1paOVl4RmZrZnpYcGQ0V29td0tCSzdxczdnSXRzNXJqUHBId3VJY3V4STBLRjRoLWFBdnI?oc=5)
 - **49** 🇺🇸 **CDC 2026 measles deaths report** — The US CDC confirmed a total of 22 measles-related deaths across the United States for 2026 following a reporting delay.
   - Angle: US CDC Reports 22 Measles-Related Deaths Following Data Reporting Lag · Show: CDC report documents
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
+  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
 - **49** 🇺🇸 **Wisconsin measles surge** — Wisconsin measles cases climb 10% in a single week as the state leads the nation in current outbreak numbers.
   - Angle: Wisconsin Leads Nation as Measles Cases Climb 10% in One Week · Show: health department graphics · Next: Wisconsin health officials weekly briefing
-  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXNtbVJfMUhTYTNQRW80MVNSRnhUUDBnSTQ0OGw2ZzhOWFBlTTZkdmV1dlBrdFJRSVU0NDFkNW11cnRtRGNHaFNUSXhMNWJFUlQxazZ4LVpEQk4zcVlsak9JWW9FNmtSakREUE1XbjBxSEJ4UkNuWWFoTGdmRnN4M2xhXzVmMTNtalE2d2UzQzhVYUI4eHZabA?oc=5)
-- **49** 🇺🇸 **Wisconsin measles outbreak** — Wisconsin measles cases climbed 10% in a single week, making the state a focal point of the ongoing national outbreak.
-  - Angle: Wisconsin Measles Cases Climb 10% In One Week As State Leads Nation In Outbreak · Show: vaccine clinic lines · Next: State health department weekly metrics
   - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXNtbVJfMUhTYTNQRW80MVNSRnhUUDBnSTQ0OGw2ZzhOWFBlTTZkdmV1dlBrdFJRSVU0NDFkNW11cnRtRGNHaFNUSXhMNWJFUlQxazZ4LVpEQk4zcVlsak9JWW9FNmtSakREUE1XbjBxSEJ4UkNuWWFoTGdmRnN4M2xhXzVmMTNtalE2d2UzQzhVYUI4eHZabA?oc=5)
 - **47** 🇺🇸 **Indiana reports measles deaths as US toll hits 22** — Indiana reported two additional measles-related deaths, including an infant, bringing the total US death toll for 2026 to 22.
   - Angle: Indiana Reports Two Measles Deaths as US Toll Rises to 22 · Show: health lab photos · Next: CDC health advisory update
@@ -53,7 +47,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMjg0akp5QllscFNpZzNWb0NFVUVOby0xSUU4VlZRVkNKa3NSeEJOUDNUd1cwSExnYWVoQnpVNS05Qlc3ckdVTUJkWHZDVF8yT1NTLVd1cWpDLWlNcnRXWlRuWThBckxPaVg5Ykh1QU40dDVPSjgwakRUZnRVUEZnREM5UmV3VVhqS2RReA?oc=5)
 - **45** 🇺🇸 **US CDC reports 22 measles deaths in 2026** — The US CDC confirmed a total of 22 measles-related deaths across the United States in 2026 following a reporting delay.
   - Angle: US CDC Reports 22 Measles-Related Deaths in 2026 After Reporting Lag · Show: CDC press conference graphics · Next: Updated public health guidance on vaccination rates
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1NyWEVld281TFVVWkVySEdyVlk1MVBUeGFXVXJlNVExWFR2a3h4aG9WcVlQUXdZMlRmcXRmRVQwNVJwY3J5M09hWjFtQ3ZSSk9fY2daLVdQR3dvMUFiNUZDOXIwLWhZbGwyT1lGSUk2OWx6eElkeU9MWUh1Rm9NUGNKSVFmQQ?oc=5)
 - **45** 🇺🇸 **Wisconsin measles cases continue to climb** — Wisconsin health officials reported a 10% increase in measles cases over a single week as the regional outbreak persists.
   - Angle: Wisconsin Measles Cases Climb 10% in One Week Amid Outbreak · Show: health department graphics · Next: State health department weekly case update
   - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXNtbVJfMUhTYTNQRW80MVNSRnhUUDBnSTQ0OGw2ZzhOWFBlTTZkdmV1dlBrdFJRSVU0NDFkNW11cnRtRGNHaFNUSXhMNWJFUlQxazZ4LVpEQk4zcVlsak9JWW9FNmtSakREUE1XbjBxSEJ4UkNuWWFoTGdmRnN4M2xhXzVmMTNtalE2d2UzQzhVYUI4eHZabA?oc=5)
@@ -69,3 +63,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **40** **Asthma medication urgent recall** — UK health authorities issue an urgent recall for Uniphyllin asthma tablets after two patient deaths are investigated.
   - Angle: Urgent Asthma Medication Recall Issued After Two Deaths · Show: medication packaging · Next: MHRA investigation findings
   - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxPek1tbDVuSmNRenp0OVF3bm12d2JaLUg1c3otTVRoZW5fQThIQ19TeTFlSV8zM3dTUkhEZi1KRlJGWjhGSkNfZ01MZ2NnQlRrdkkwZlhETWlMMkotYmg1QTRRRGs0UjcyQVFkTFJuTVB0dThGZC05ak1ZWGFaeG1EY1llN19LVDZYNmJ0dlZXQkzSAZYBQVVfeXFMT3dodXJaTnVEUWZVcGlnS2FpNlZWMS1sX1JJN0pMTTdIMjh5ZGY2SVlncTk3T011TkpxWE1aLW1VVlpqMEN4S2Jnb2hSNUgyLW5NWEl4SWplVlFDNGMxd0pPeHB1blhzejh6ZkVaNDhxTzJ0THNzTXVvWjlCR0NSRGEzM0VoMkVFUE1pMDRHWTlMbHJVUnpR?oc=5)
+- **40** **DR Congo Ebola outbreak IMF support** — Democratic Republic of Congo health authorities are racing to contain an Ebola outbreak nearing a city of 17 million, backed by $755 million in IMF support.
+  - Angle: Congo races to contain Ebola outbreak nearing city of 17 million as IMF announces $755M support · Show: medical response team photos · Next: WHO health emergency briefing
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHBueW1wdGhvMVN1dkFLek9TaXd2R0NmVVB1WDNOTXFlYU5pLTJTSzFna2ZGTkpFSmZsVG54eGxrOVJHbjE2QUdNazBFRFV6cVM4UHBGcTduTnR0X1NkdnF5WWZDaDUtWV9oNjQ1MmZiaF9taldQNkk4czRsa2l6RE1jSzQxcHJ3eUMxbzQxWmVmODZkZnhQbncxc1diRGli?oc=5)

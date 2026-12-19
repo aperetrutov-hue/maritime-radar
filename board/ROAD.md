@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:16 Vilnius
+# News board — Sat 19 Dec 19:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,11 +9,11 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 📹 🟢 open field **Gov. Spanberger gives update on Interstate 64 Afton Mountain rockslide** — Virginia Governor Abigail Spanberger and state leaders shared a phased approach to the massive rockslide that keeps Interstate 64 shut down in Afton.
   - Angle: Virginia Governor Outlines Phased Approach to I-64 Afton Mountain Rockslide Cleanup · Show: drone video of rockslide · Next: VDOT reopening milestone
   - 12 outlets · first report 24 h ago · YT best: Global Storm Desk 48K in 40.4h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5)
-- **72** 🇺🇸 📹 **Virginia Gov. Spanberger I-64 rockslide update** — Virginia Governor Abigail Spanberger and state leaders detailed a phased response and timeline to clear the I-64 Afton Mountain rockslide.
-  - Angle: Gov. Spanberger Shares Phased Approach And Timeline For I-64 Rockslide Reopening · Show: press conference and rockslide · Next: VDOT update on clearing operations
+- **72** 🇺🇸 📹 **Gov. Spanberger I-64 rockslide update** — Virginia Governor Abigail Spanberger and state leaders outlined a phased approach and timeline for cleaning up the massive rockslide shutting down I-64.
+  - Angle: Gov. Spanberger gives update on phased I-64 rockslide response and closure timeline · Show: press conference aerials · Next: VDOT reopening schedule update
   - 17 outlets · first report 26 h ago · YT best: Global Storm Desk 48K in 39h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5)
-- **72** 🇺🇸 📹 **Virginia I-64 Afton Mountain rockslide repairs** — Virginia officials outline a phased $5 million cleanup plan for the massive Afton Mountain rockslide that closed westbound I-64.
-  - Angle: Virginia Outlines $5 Million Plan To Clear And Reopen I-64 After Rockslide · Show: rockslide highway damage · Next: VDOT reopening milestone
+- **72** 🇺🇸 📹 **Afton Mountain rockslide repairs and cost** — VDOT estimated Afton Mountain rockslide repairs at $5 million as westbound I-64 closure is expected to last weeks.
+  - Angle: Afton Mountain Rockslide Repairs Estimated at $5 Million as VDOT Outlines Reopening Plan · Show: rockslide highway damage · Next: VDOT repair progress report
   - 10 outlets · first report 26 h ago · YT best: Global Storm Desk 48K in 40.9h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5)
 - **72** 🇺🇸 📹 🟢 open field **Virginia outlines plan to reopen I-64 after Nelson County rockslide** — Virginia transportation officials estimated repairs for the Afton Mountain rockslide at $5 million, warning westbound I-64 closures could last weeks.
   - Angle: Afton Mountain Rockslide Repairs Estimated at $5 Million as Westbound I-64 Closure Could Last Weeks · Show: highway damage aerials · Next: VDOT repair update
@@ -24,6 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **Seattle police chief mall crash video** — Surveillance video shows the former Seattle police chief driving off after a mall parking lot crash.
   - Angle: Video shows former Seattle police chief driving off after mall crash · Show: CCTV of parking lot crash · Next: Court appearance
   - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9zcEVUY1ZEaklxX3VBN1FaMXNsamFJbHkxbGRhV0NiT18xMmhrZHJoampJU01ieXU5OFpUNm5pc2NpdjVXLVlVbEU5QjJZNW1QRWNVQU92dFBVSUllc3hydkc0bDQzMHFsUFI3S0lIWnJwaUxuVi1fSkx6YmIxN1d4NWxncWNkUnBNb1gyY0ctNTZCZGllckhTYWl2ZXh2bW1JN1JUMFh1TXFMS05yaWlLaC1wSUpXM3JuY3puTGN1RkZ2NDJiaUxUSEtDQQ?oc=5)
+- **72** 🇺🇸 📹 **Virginia I-64 Afton Mountain rockslide repairs** — Virginia officials estimate repairs for the massive Afton Mountain rockslide on Interstate 64 will cost $5 million and take weeks as westbound closures continue.
+  - Angle: Virginia outlines $5 million plan to clear and reopen I-64 after massive Afton Mountain rockslide · Show: rockslide aftermath aerials · Next: VDOT reopening milestone update
+  - 8 outlets · first report 23 h ago · YT best: WSET ABC 13 3K in 15.4h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5)
 - **66** 🇺🇸 📹 **I-64 Afton Mountain rockslide repairs** — Virginia officials outlined a four-phase plan to clean up and reopen Interstate 64 following the massive Afton Mountain rockslide, with repairs expected to cost $5 million.
   - Angle: Virginia Outlines Phased Plan and $5M Cost to Reopen I-64 After Afton Mountain Rockslide · Show: aerial view of rockslide · Next: VDOT reopening milestone update
   - 8 outlets · first report 26 h ago · YT best: Global Storm Desk 47K in 36.3h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2Y0Ync2VFJEN0FmaXh3RU81QmZ5aVFBVnlHN0duMXJuUm5MRlh0QjlseFhZOXRFYkRlWE43cW96LUdaTG9xd2NLc1pjTGhQd2tmN3laMzI0RXpNVXZKZTNSd0g2bnUzdFI5LXNnX0U2TnprMms3MW1Scy1xSzFqelNPMm0wVERWU0d6YUFjVmxYWU9QNERRN2tRSnFvUGPSAbMBQVVfeXFMTzJCNUtrWUJjaUpKOWZlanRoSmpJT2dHSDhIalZfQ3VESkt6eVNOSVg4endWbnNYdTlTNUxJaHU0MEV1SnpKQmZ0c3REWGh1Y3M0LS1Ddlg1WV9FWHJlZHcxcVdqRjI2eEREcVVCYkRubDhjem1YUUE2bklsOG83QmRRN3B6ZGtJRHJHRmd3RTdKYUVsWVJxT255SXM3VXJxY05hOGdSMlltRUMwOHdlckpGWFE?oc=5)
@@ -45,6 +48,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Gov. Spanberger I-64 rockslide update** — Virginia Governor Abigail Spanberger and state leaders shared a phased approach and response update regarding the closed I-64.
   - Angle: Gov. Abigail Spanberger Provides Live Update on I-64 Afton Mountain Rockslide Response · Show: press conference footage · Next: Next VDOT progress briefing
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5)
+- **60** 🇺🇸 📹 **Child saved by restraint impaired driver crash NC** — A child was safely saved by a proper restraint system during a severe crash caused by an impaired driver in North Carolina.
+  - Angle: Child Saved by Child Restraint in Severe Crash Caused by Impaired Driver · Show: crash aftermath footage · Next: Driver court arraignment
+  - 2 outlets · first report 59 min ago · [news](https://bit.ly/4ugB0Y3)
 - **58** 🇺🇸 📹 **I-64 Afton Mountain rockslide survivors** — Survivors spoke out after their car was wrecked in the massive I-64 rockslide on Afton Mountain in Virginia.
   - Angle: Survivors Speak Out After Car Wrecked in I-64 Rockslide · Show: damaged car and rockslide · Next: I-64 reopening
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTFBuN28tSUotc1hMU3RiWlVvSG9tTGVuUWx4aU41RHFwaVYzSzA2N3l6cnJPVmt1X2JlOE5wSTZmdDItMnpvSTI5MTNpOUg5b043UjVDS1ZJYTRkRmVVcEN1RWloZjFnWXY2OGtYUWVZaE9yX3ZaLVVR?oc=5)
@@ -86,7 +92,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm9oZjhFMlZhUXNBS1VsblFZRzdyTDF3dFNuLVd6a3NLRThSOU5kZ2l0VVQ3QWNjY2UycDRRNVJVVHRNMDRyN3JYTXYtWTFKTDRpUTRLVzZsYlZTUm1KUHdXT01yTU1QbVNzR2ZJVTVVUjV2UXR0TDJ3UWlpRmFXTWk1NDVhUjJ3a0NMb1VnazllS2Qt?oc=5)
 - **49** 🇺🇸 **Jaguar Permanently Limits I-Pace Battery Capacity Fire Risk** — Jaguar has permanently limited I-Pace battery capacity to 90% in response to ongoing vehicle fire risks.
   - Angle: Jaguar Permanently Limits I-Pace Battery Capacity to 90% Over Fire Risk · Show: Jaguar I-Pace EV car · Next: recall software update release
-  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXM0ZwRjJpaGhPby1TZ1hhYmZCVVI3ZFNxYW8wa0RPbS0wWXFvRS01VE5nOVhaQXh5YWwzZG5nZ1F2dU9kX0dhU3gyT3pCSVRHUEJhN0xrbW1LM2g4bUU4by1SQjR6NW5wZ080?oc=5)
+  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXM0ZwRjJpaGhPby1TZ1hhYmZCVVI3ZFNxYW8wa0RPbS0wWXFvRS01VE5nOVhaQXh5YWwzZG5nZ1F2dU9kX0dhU3gyT3pCSVRHUEJhN0xrbW1LM2g4bUU4by1SQjR6NW5wZ080?oc=5)
 - **49** 🇺🇸 **Jaguar I-Pace battery capacity limit** — Jaguar permanently limits the battery capacity of I-Pace electric vehicles to 90 percent due to fire safety concerns.
   - Angle: Jaguar Permanently Limits I-Pace Battery Capacity to 90% Over Fire Risks · Show: EV vehicle photos
   - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXM0ZwRjJpaGhPby1TZ1hhYmZCVVI3ZFNxYW8wa0RPbS0wWXFvRS01VE5nOVhaQXh5YWwzZG5nZ1F2dU9kX0dhU3gyT3pCSVRHUEJhN0xrbW1LM2g4bUU4by1SQjR6NW5wZ080?oc=5)
@@ -99,9 +105,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** 🇺🇸 **Ram trucks recall 88000 vehicles** — Stellantis recalls nearly 88,000 Ram trucks in the United States due to brake and airbag stability control defects.
   - Angle: Ram Recalls Nearly 88,000 Trucks Over Brake and Airbag Defects · Show: Ram truck photos · Next: NHTSA recall completion report
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ3ZhSFRveTNJaERLS0VQT0NQWUl3Qk9UVGFldUtBZlhRWlJiYU9aMzNqOE4zUjFCbnpBVmNEc3FKekdlTFIxQUpxSHowelZDXzhDNkozX1EwVDd5a1hMSm4xcktVVHZQa3BwQktQUGJtdFJiZzlHWVROVDJTTnV4OVprOXY1QXRSczVYRF8yTDl1RnRvX2c?oc=5)
-- **49** 🇺🇸 **NC child saved in crash** — A child was saved by a proper restraint in a North Carolina crash that killed an impaired driver.
-  - Angle: Child Saved by Car Seat in Fatal Crash Caused by Impaired Driver · Show: crash scene photos · Next: Court arraignment
-  - 2 outlets · first report 54 min ago · [news](https://bit.ly/4ugB0Y3)
 - **47** 🎥 **Military tanker fire N3 Cedara** — The N3 highway was reopened after a military tanker caught fire near Cedara, causing major travel disruptions.
   - Angle: Military Tanker Fire Shuts Down N3 Near Cedara · Show: tanker fire video
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzRLeGRsczd0ZWQyek0xQ2xYdXZQMEE2ZzM0emFfSnM4Z3JRZHhfcjBvUXhJaXhTVzJBdmozUHNUU3NiSVhUOThWWUxvTEV1QTFRVm1GUS0zUDYzbzlDMzRzXzF1TFFlY1BmWVpfWVNPMmF6MHdWNkVEa0l1WmZwZHJ5ZnBla2tzcFBOMFg4Y2JxZUtFaUtqRks1TVBvb3QydklWNGhB?oc=5)

@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 19:16 Vilnius
+# News board — Sat 19 Dec 19:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,10 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTlEN0JaLXU3ZnlqMFowc0U4dHNocEF3b1gyTlp1ellHZHdQN2Jhb1M5WElDRGxnVlFkN2pTdEUzVUV0blVJS05zWXFna2lCdHdoUS0tTmZSOHU4UTRHbTljN2twNHlKTURtRGFfRklkZVVES0VWNEtJUkVEZ0NzSHVZaDhLcm1wbmJBTmo0ZzJiY2E2UG4yelROQ2w0NlNsU19NckdXWUplNE5fZl9mQmgyTnI?oc=5)
 - **63** 🇺🇸 **Quest Diagnostics data breach** — Quest Diagnostics confirms a data breach exposing medical test results and Social Security numbers of 2.45 million patients.
   - Angle: Quest Diagnostics Breach Exposes Data of 2.45 Million Patients · Show: company logos and graphics · Next: Class action lawsuit filings
-  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5)
-- **63** 🇺🇸 **Quest Diagnostics data breach** — Quest Diagnostics confirmed a data breach exposing medical test results and Social Security numbers for 2.45 million patients.
-  - Angle: Quest Diagnostics Confirms Massive Data Breach Exposing 2.45 Million Patients · Show: cybersecurity warning graphic · Next: Class action lawsuit filings
-  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5)
+  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5)
 - **61** 🇺🇸 **FAA AI air traffic control whistleblower** — An FAA whistleblower warned that the rollout of the AI-powered SMART traffic system threatens flight safety.
   - Angle: FAA Whistleblower Warns AI Air Traffic Control System Increases Crash Risks · Show: FAA documents · Next: congressional hearing on AI safety
   - 12 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVlTSE1OZVFpOUJNLU9US2FtRHdJZkd1WTBKblJ5YnZxcDg1a1hLYUh4Q09uQ0g1Qmh2SXNaQjJDZUVHZ1VCb0FGcmVlaGtUYnNhVERubzZPbDh4dWZGZjBhd0NOTS1EYkpPXzVyel9qUnJpeVRGWHFLX1JnaXdFaUlVdVZQb0pWLUZUZk55NlpwNU54VFFoSUVsNXVyOHBzMXJ6dFNpbG1yaVc4RXR6MGdnYXpzcUd3bXQtVThB?oc=5)
@@ -33,6 +30,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Multiple bank and healthcare data breaches** — Recent data breaches across Evolve Bank, AMP Bank, OhioHealth, and Deloitte expose millions of records.
   - Angle: Major Data Breaches Expose Millions of Americans' Personal Info · Show: Document screenshots
   - 23 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
+- **61** 🇺🇸 **Quest Diagnostics data breach 2.45 million** — Quest Diagnostics confirmed a massive data breach exposing private medical test results and Social Security numbers for 2.45 million patients.
+  - Angle: 2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results and SSNs Exposed · Show: company logo documents · Next: Regulatory filings and class action lawsuit updates
+  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5)
 - **60** 🇺🇸 📹 **FAA major oversight changes after aviation telecom outage** — Transportation officials announced significant FAA oversight changes following a nationwide aviation telecommunications ground stop.
   - Angle: U.S. Making Significant Oversight Changes After Nationwide Aviation Telecom Outage · Show: FAA press conference footage · Next: FAA oversight report
   - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObThVSGpzUWlpRXJSZ2dyQU1iS3ZWQUdmRTY5SVNJT2xvWGN5aEFmYlBfcWlVZVk3cmQzVElpSWp0RTZnNEdsUktrZ0szR3QxckR1WkZvdG5GR0ZGZFVVenozRXE3YUpjdlpVTjlubjF0elFDcXRBZy1NREVOSFhWNms1MWk0UTZWYTFWZjJuSU5CTU1SeEIxek9PZUZBOW9XVkt5azFmV0FDQdIBrwFBVV95cUxQU3JIRHljQ1Z5MTBLODFiOElGbGxxYnJXOTkwalZoc2JkVnlkUHlaYzEyMllnTDUxT1BCNC1VYjUyZkRIbVpTVWNRN0cxbWdiSG5qbkdxUlhsLW1hZUFlVXhRR1JtUXhTcjNvNkJSZUpHOTYtczFFSVpBUzdheTVkX0ZaWG1DRXlFQk5MY1BBUEZrMkNCUjV4Y2tyOFhLd3MyVzRvUGFUX2pfX3hPcWtR?oc=5)
@@ -56,10 +56,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMG1JMkQtXzg5X2p4MHdRdHRpdk16dnI1d19tX1J5bzFxUkNxNUQ0RlpVNXkyamJlQTlnZUQzcDZwc3lrYjBMZUQ4YWh3dTJDY3lGNlcyNnJ6dGxyWUN3ODVLX3oteFY1dkRQU2E0QWNwS2RhTVZ1Yzc4d2w4dG92ZzlGUVFmV2xkclFYcTZVNjBmdEVFTWpySDlaTkdwYTA?oc=5)
 - **51** 🇺🇸 **Multiple corporate data breaches December 2026** — Recent data breaches expose personal and payroll data across major entities including AMP Bank, Deloitte, and OhioHealth.
   - Angle: Major data breaches hit AMP Bank, Deloitte payroll, and OhioHealth · Show: cybersecurity warning graphics · Next: regulatory enforcement updates
-  - 25 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
+  - 25 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
 - **51** 🇺🇸 **Quest Diagnostics and OhioHealth massive data breach** — Quest Diagnostics and OhioHealth confirmed major data breaches exposing the personal and medical data of millions of patients.
   - Angle: Quest Diagnostics Confirms Data Breach Impacting 2.45 Million Patients · Show: company logos and graphics · Next: Class action lawsuits and regulatory filings
-  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5)
+  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5)
 - **49** 🇺🇸 **Anthropic Rattle verified programming language** — Anthropic previews Rattle, a verified Rust-like programming language built for proofs.
   - Angle: Anthropic previews Rattle: A language built for proofs · Show: code snippets · Next: Developer beta release
   - 3 outlets · first report 8 h ago · [news](https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs)
