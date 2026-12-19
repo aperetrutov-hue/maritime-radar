@@ -358,8 +358,8 @@
   "first": "2026-12-16T23:50:00+00:00",
   "last_check": "2026-12-19T19:23:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtakhmMlZtc184SDVaRzhYcXhEay1lUlFwSnIzdzBkYUtReGdWUThMQnJwYnpWYVh2Q0ViWU8zQTROdU1pVE8wZnVvdkdyY05vY2ZqaE80aGFyZHB6a0VPQUs1bnd1ZUE?oc=5",
-  "next": "FBI and international law enforcement updates on the fugitive pilot",
-  "next_date": "2026-12-22",
+  "next": "international arrest warrant update",
+  "next_date": "2026-12-21",
   "niche": "FLIGHT",
   "one_line": "The FBI took over the search for New Hampshire pilot Andrew Mahn after his abandoned plane was located in Canada amid reports he fled abroad.",
   "topic": "Missing New Hampshire plane found in Canada",
@@ -822,6 +822,7 @@
   "aka": [
    "florida-learjet-break-apart-ntsb",
    "florida-learjet-crash-fishing-trip-family-6-killed",
+   "florida-learjet-crash-investigation",
    "florida-learjet-crash-investigation-findings",
    "florida-learjet-crash-new-details",
    "florida-learjet-crash-ntsb-spiral",
@@ -1263,6 +1264,9 @@
  },
  "brooklyn-sunset-park-water-main-sinkhole": {
   "added": "2026-12-19T08:50:14+00:00",
+  "aka": [
+   "brooklyn-sinkhole-water-main-break"
+  ],
   "first": "2026-12-18T14:15:00+00:00",
   "last_check": "2026-12-19T09:19:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVlyMVVQa0std2pZWDQzSXRrVE9XZFoxSk01RnBvVjJueHFDdW9NRFFCYXFkNExwZlh5SE5pV3M2TG1LSmhDZklrZUg4b1dPSm5zR3dqTEFlMk5MY1pURkMyVUMxZGU5N2pvZ2hLRHYzaS1lWGdqcEI3NUZYNTFsMnA1S3BIMUN1Y3dkU1pBN1MxZ3lyVkE1QlFfMllHSS1PZ2NNTmgzQnRWaXAybWo2MGtMcjc0UQ?oc=5",
@@ -2654,8 +2658,8 @@
   "first": "2026-12-15T12:45:48+00:00",
   "last_check": "2026-12-19T19:23:26+00:00",
   "link": "https://youtu.be/rWMOM4tM-Ak",
-  "next": "Court arraignment and formal charges announcement",
-  "next_date": "2026-12-22",
+  "next": "arraignment",
+  "next_date": "2026-12-20",
   "niche": "ANIMALS",
   "one_line": "Daycare operators were arrested after a pet raccoon attacked and killed an infant in Florida.",
   "topic": "Daycare raccoon attack baby",
@@ -3910,6 +3914,18 @@
    }
   ]
  },
+ "horn-island-family-fishing-plane-crash": {
+  "added": "2026-12-19T19:53:04+00:00",
+  "first": "2026-12-18T20:40:12+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "A pilot returning from a fishing trip tried to maneuver around rain just minutes before a fatal crash killed all 6 on board.",
+  "topic": "Horn Island family plane crash",
+  "waves": []
+ },
  "house-overrides-epstein-veto": {
   "added": "2026-12-17T17:35:35+00:00",
   "first": "2026-12-17T16:10:00+00:00",
@@ -4645,10 +4661,10 @@
   "last_check": "2026-12-18T15:32:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
   "next": "NTSB final safety recommendations",
-  "next_date": "2027-01-15",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Two air traffic controllers were suspended for 30 days for leaving their shifts early before a deadly LaGuardia runway collision.",
-  "topic": "LaGuardia air traffic controllers suspended",
+  "one_line": "Two air traffic controllers at LaGuardia were suspended for 30 days after leaving their shifts early prior to a fatal runway collision.",
+  "topic": "LaGuardia air traffic controllers suspended over fatal crash",
   "waves": [
    {
     "at": "2026-12-18T15:32:56+00:00",
@@ -5985,10 +6001,10 @@
   "first": "2026-12-19T11:50:58+00:00",
   "last_check": "2026-12-19T17:55:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
-  "next": "Department of Buildings structural report",
+  "next": "DOB safety inspection report",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Midtown Manhattan buildings were evacuated after beams were found buckling at a construction site, leaving two dead.",
+  "one_line": "Midtown Manhattan buildings were evacuated after steel beams buckled at an active construction site, following a deadly NYC collapse.",
   "topic": "Midtown Manhattan building evacuation buckling beams",
   "waves": []
  },
@@ -7295,7 +7311,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -7325,7 +7341,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -7386,7 +7402,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -7409,7 +7425,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "next": "Reopening of eastbound lanes",
   "next_date": "2026-12-21",
   "niche": "ENG",
@@ -7462,7 +7478,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -7472,7 +7488,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -7492,9 +7508,9 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
-  "next": "Official NTSB findings on controller actions",
-  "next_date": "2027-02-15",
+  "last_check": "2026-12-19T19:53:04+00:00",
+  "next": "Official NTSB investigative report on the collision",
+  "next_date": "",
   "niche": "FLIGHT",
   "one_line": "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead",
   "ours": true,
@@ -7594,13 +7610,23 @@
     "outlets": 5,
     "size": 6,
     "what": "Two air traffic controllers who left the tower early before the deadly LaGuardia crash were suspended rather than fired."
+   },
+   {
+    "at": "2026-12-19T19:53:04+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "2 LaGuardia air traffic controllers scapegoated for March tarmac incident",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSHpwd2ZGRFkyLWtzU3ZPTVNHX1NhdjlJaktCLS11Q2FNQUNBSVU3U0xQamxsZUNJbmJHMTdOLVkxZzY4RWZ5M0U2clBBR0lMUzZBbEpRMDZKbjRGVEJFWE9PRmNPNXlB?oc=5",
+    "outlets": 4,
+    "size": 6,
+    "what": "Two LaGuardia air traffic controllers were suspended rather than fired for leaving early before the deadly March tarmac crash."
    }
   ]
  },
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "next": "NTSB docket release or final accident report",
   "next_date": "2027-06-01",
   "niche": "FLIGHT",
@@ -7707,7 +7733,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
+  "last_check": "2026-12-19T19:53:04+00:00",
   "niche": "ENG",
   "one_line": "grain silo explosion in Maine",
   "ours": true,
@@ -7780,9 +7806,9 @@
  "our-tom-boy-1880": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-19T13:52:24+00:00",
-  "next": "Further underwater footage and exploration of the wreck",
-  "next_date": "2027-01-05",
+  "last_check": "2026-12-19T19:53:04+00:00",
+  "next": "Further historical documentation and mapping of the schooner wreck",
+  "next_date": "",
   "niche": "BOAT",
   "one_line": "1880 schooner Tom Boy found intact in Lake Superior near Marquette by GLSHS",
   "ours": true,
@@ -7797,6 +7823,16 @@
     "size": 7,
     "tg": "2026-12-18T16:25:32+00:00",
     "what": "Researchers discovered the 1880 schooner Tom Boy sitting upright and intact in Lake Superior after nearly 150 years."
+   },
+   {
+    "at": "2026-12-19T19:53:04+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "150-year-old shipwreck found in Lake Superior: the schooner Tom Boy, sunk in 1880, still has its masts up",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdUNFNUNZX1pMZHJHcXZ6YkwtY2w4bVpTOHpxTkNjVzgtMm9JaE5IQmFObHI4Y3VsMmExNVA1LTRhOXZzVDJuTFJ0V2wwMk5CTG9tV3FTRW9rTkFRRUdBSGdyWFdBeDdOd0gwN2JKSDhLMXlVWFVVdHhIaGpnYW5YeEVwOGV3RGtFNEFveUd2WkZlOFEwcFJIb01ZWXE4aUN6UlJMQ2ZFZnpXdnVMWkliRF9R?oc=5",
+    "outlets": 6,
+    "size": 5,
+    "what": "Researchers searching for a 1962 Air Force jet in Lake Superior discovered the intact 1880 schooner Tom Boy with its masts still up."
    }
   ]
  },
@@ -9488,8 +9524,8 @@
   "first": "2026-12-16T15:03:09+00:00",
   "last_check": "2026-12-19T19:23:26+00:00",
   "link": "https://youtu.be/XETNFiSc680",
-  "next": "Eastbound lane reopening and updated repair timeline",
-  "next_date": "2026-12-21",
+  "next": "highway reopening update",
+  "next_date": "2026-12-19",
   "niche": "ENG",
   "one_line": "A massive rockslide on Afton Mountain in Virginia sent giant boulders crashing onto I-64, injuring two people and closing the interstate indefinitely.",
   "topic": "Virginia I-64 Afton Mountain rockslide",
