@@ -1163,6 +1163,7 @@ def run_world(send=True, force=False):
     n_upd = lambda: sum(1 for k_ in set(sent_today) if k_ in stories and is_today(stories[k_].get("update_sent")))
     recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
     ready = []
+    sd = sent_devs()  # everything already sent, under any key (first alerts, updates, follow-ups)
     for key, s in stories.items():
         if not eligible(s) or key in sent_keys and not s.get("sent"): continue
         if not tg_niche_ok(s.get("niche"), s.get("size", 0)): continue  # Telegram: our channels' niches only (2026-12-15)
@@ -1178,6 +1179,14 @@ def run_world(send=True, force=False):
         elif any(o is not s and o.get("niche") == s.get("niche") and same_story(
                 " ".join([s.get("topic", ""), s.get("title", "")]), o, need=3) for o in recent_sent):
             s["dup_of_sent"] = True; continue  # the AI gave a sent event a new key: never send it twice
+        ev = dedupe.make(key, s.get("niche"), "update" if s.get("sent") else "event", s.get("one_line"), s.get("topic"),
+                         s.get("one_line"), iso(NOW))
+        if s.get("sent"):  # an UPDATE repeats nothing that went out as a follow-up in the last 24 h
+            if any(NOW - parse(d_["at"]) < timedelta(hours=24) and (d_["key"] == key or dedupe.same_event(ev, d_))
+                   for d_ in sd if d_.get("src") != "first"): continue
+        else:  # operator 2026-12-19: the same NTSB report came as a "new event" under new keys; same event + same news = sent
+            why, _ = dedupe.find_dup(ev, sd, NOW, days=W.get("followup_dedupe_days", 7), strict=True)
+            if why: s["dup_of_sent"] = True; s["dup_why"] = why; continue
         huge = s["size"] >= 9 or s.get("proven")
         need = 0 if s.get("proven") and s["size"] >= 8 else W.get("min_outlets_huge", 4) if huge \
             else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
@@ -1206,6 +1215,9 @@ def run_world(send=True, force=False):
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
             this_run.append(s)
+            sd.append(dict(dedupe.make(key, s.get("niche"), "update" if upd else "event", s.get("one_line"), s.get("topic"),
+                                       s.get("one_line"), iso(NOW)), src="update" if upd else "first"))
+            save("sent_dev.json", sd)
             if upd: s["update_sent"] = iso(NOW)
             else:
                 s["sent"] = iso(NOW)
@@ -1306,6 +1318,31 @@ def yt_check(stories, day):
 FOLLOW_WORDS = ('(report OR bodycam OR "body camera" OR "911 call" OR released OR footage OR charged OR arrested OR '
                 'indicted OR verdict OR sentenced OR lawsuit OR NTSB OR cause OR identified OR "death toll" OR investigation)')
 
+import dedupe  # one development of one event is sent once (2026-12-19)
+
+
+def sent_devs():
+    """Developments already sent to Telegram (first alerts, updates, follow-ups), newest last, 21 days. Built once
+    from the watchlist's sent waves, so the rule knows the past from its first run."""
+    sd = load("sent_dev.json", None)
+    if sd is None:
+        sd = []
+        wl = load("followups.json", {})
+        old = sorted([(w_["at"], k_, f, w_) for k_, f in wl.items() for w_ in f.get("waves", []) if w_.get("tg")],
+                     key=lambda x: x[0])
+        for at, k_, f, w_ in old:
+            d = dedupe.make(k_, f.get("niche"), w_.get("kind"), w_.get("what"), f.get("topic"), f.get("one_line"), at)
+            try: hit, _ = dedupe.find_dup(d, sd, parse(at))
+            except Exception: hit = None
+            if not hit: sd.append(dict(d, src="followup"))
+        for k_, st in load("world_stories.json", {}).items():
+            if st.get("sent"):
+                sd.append(dict(dedupe.make(k_, st.get("niche"), "event", st.get("one_line"), st.get("topic"),
+                                           st.get("one_line"), st["sent"]), src="first"))
+        sd.sort(key=lambda d: d.get("at") or "")
+    return [d for d in sd if d.get("at") and NOW - parse(d["at"]) < timedelta(days=21)]
+
+
 FOLLOW = """You track follow-ups of big news events for US YouTube news channels. Today is {today}.
 For each EVENT below you get fresh headlines (last 2 days) found by searching its name with follow-up words.
 Decide for each event whether there is a REAL NEW DEVELOPMENT that would start a new wave of YouTube videos:
@@ -1327,8 +1364,16 @@ def followups(stories, day, send):
     follow-up words (young events every 6 h, older ones every 3 days, at most world.followup_checks_per_run per run).
     Gemini confirms real new developments; size 7+ goes to Telegram as 🔁 FOLLOW-UP; all go to the board."""
     wl = load("followups.json", {})
+    recent_wl = {k_: dedupe.make(k_, f.get("niche"), "event", "", f.get("topic"), f.get("one_line"), f.get("added"))
+                 for k_, f in wl.items() if NOW - parse(f["added"]) < timedelta(days=7)}
     for key, s in stories.items():
         if (s.get("sent") or s.get("pot", 0) >= W.get("followup_min_pot", 70)) and eligible(s):
+            if key not in wl:  # 2026-12-19: one crash had 68 watch keys; a new name for a watched event is filed under it
+                me = dedupe.make(key, s.get("niche"), "event", "", s.get("topic"), s.get("one_line"), iso(NOW))
+                twin = next((k_ for k_, d_ in recent_wl.items() if dedupe.same_event(me, d_)), None)
+                if twin:
+                    wl[twin]["aka"] = sorted(set(wl[twin].get("aka", [])) | {key})[-60:]; continue
+                recent_wl[key] = me
             f = wl.setdefault(key, {"topic": s.get("topic"), "niche": s.get("niche"), "first": s.get("first"),
                                     "added": iso(NOW), "last_check": None, "waves": []})
             f.update(topic=s.get("topic") or f["topic"], one_line=s.get("one_line", ""), link=s.get("link"))
@@ -1381,6 +1426,7 @@ def followups(stories, day, send):
         res = gemini(FOLLOW.format(today=local_today(), events=ev), day)
     except AIError as ex:
         print("followup AI failed:", ex); return
+    sent_dev = sent_devs()
     for r in res if isinstance(res, list) else []:
         if not isinstance(r, dict) or r.get("key") not in found: continue
         f, hs = wl[r["key"]], found[r["key"]]
@@ -1394,20 +1440,31 @@ def followups(stories, day, send):
         if r.get("next"): f["next"], f["next_date"] = str(r["next"])[:160], str(r.get("next_date") or "")[:10]
         st = stories.get(r["key"])
         if st is not None: st["last_dev"] = iso(NOW)
-        # one message per event per 24 h, but a new KIND of development (e.g. bodycam video after a report) still
-        # goes through: it is what the channels need (operator 2026-12-16: Carlin bodycam was held back by a
-        # witness-appeal update sent 6 h earlier). Same kind twice in 24 h stays blocked.
-        recent = [w_ for w_ in f["waves"][:-1] if NOW - parse(w_["at"]) < timedelta(hours=24) and w_.get("tg")
-                  and w_.get("kind") == wave["kind"]]
+        # ONE development of ONE event is sent ONCE (operator 2026-12-19: the same NTSB report came 56 times in four
+        # days, because the AI had given the Learjet crash 68 keys and each key sent its own follow-up). dedupe.py
+        # compares with everything sent in the last days, whatever key it was sent under. A new KIND on a known
+        # event (bodycam after a report, a lawsuit, a verdict) still goes through once (operator 2026-12-16).
         min_size = W.get("our_tg_size", 5) if f.get("ours") else W.get("followup_tg_size", 7)
-        if size >= min_size and not recent and (f.get("ours") or tg_niche_ok(f.get("niche"), size)):
+        if not (size >= min_size and (f.get("ours") or tg_niche_ok(f.get("niche"), size))): continue
+        dev = dedupe.make(r["key"], f.get("niche"), wave["kind"], wave["what"], f.get("topic"), f.get("one_line"), iso(NOW))
+        why, _ = dedupe.find_dup(dev, sent_dev, NOW, days=W.get("followup_dedupe_days", 7))
+        if why:
+            wave["dup"] = why; print("followup not sent (already sent):", r["key"], "|", why); continue
+        fu_today = sum(1 for d_ in sent_dev if d_.get("src") == "followup" and parse(d_["at"]).astimezone(TZ).date().isoformat() == local_today())
+        if fu_today >= W.get("followup_daily_max", 6):
+            wave["cap"] = True; print("followup not sent (daily cap):", r["key"]); continue
+        if True:
             text = (f'{W.get("label", "🌍 WORLD")} · 🔁 FOLLOW-UP{" · ⭐ OUR VIDEO TOPIC" if f.get("ours") else ""} · {NICHE_ICON.get(f.get("niche"), "📰")} {e(f.get("niche"))} · {e(wave["kind"])} · size {size}/10\n'
                     f'<b>{e(f["topic"])}</b> (first report {dm(f.get("first") or f["added"])})\n{e(wave["what"])}\n'
                     f'<a href="{e(wave["link"])}">{e(wave["headline"])}</a>'
                     + (f'\n⏭ {e(f["next"])}' + (f' ({e(f["next_date"])})' if f.get("next_date") else "") if f.get("next") else ""))
             if not send: print("WOULD SEND FOLLOW-UP:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); wave["tg"] = True
             elif tg(text, preview=True): wave["tg"] = iso(NOW)
+            if wave.get("tg"):
+                sent_dev.append(dict(dev, src="followup"))
+                if send: save("sent_dev.json", sent_dev)  # at once: a crash later must never send it twice
     save("followups.json", wl)
+    if send: save("sent_dev.json", sent_dev)  # also keeps the wordings learned from blocked repeats
     print(f"followups: {len(wl)} watched, {len(todo)} checked, {len(found)} with fresh headlines")
 
 def followup_md():

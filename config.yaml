@@ -151,6 +151,8 @@ world:
   followup_min_pot: 70   # events watched for follow-ups (reports, bodycam, charges, verdicts) for 12 months
   followup_checks_per_run: 6
   followup_tg_size: 7    # a new wave this big goes to Telegram as FOLLOW-UP
+  followup_dedupe_days: 7   # operator 2026-12-19: one development of one event is sent once (dedupe.py), whatever key the AI gave it
+  followup_daily_max: 8     # a safety net on top: never more FOLLOW-UP messages than this in one day (there were 61 on 2026-12-18)
   our_tg_size: 5          # operator 2026-12-16: a new wave on OUR video topic goes to Telegram from size 5
   our_checks_per_run: 4   # extra follow-up searches per run reserved for our topics
   our_topics:             # every event we made a video about (operator 2026-12-16). Add a line per new video.
