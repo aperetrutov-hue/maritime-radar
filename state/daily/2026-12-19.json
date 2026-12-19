@@ -1,5 +1,5 @@
 {
- "ai_calls": 432,
+ "ai_calls": 437,
  "alerts": [],
  "blocked": [
   {
@@ -2229,6 +2229,48 @@
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "A Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "emerald-yacht-cruises-expansion",
+   "title": "China expands into large cruise ship market with domestic orders",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 15 migrants, including seven children, die after boat from Libya hits rocks near Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "Korean mother and son rescued — 20-Hour Drift at Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Wreck of the Tom Boy | 1880 shipwreck found in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Explore a centuries-old Lake Superior shipwreck through underwater photos",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll rises to 20 after refugee boat sinks off Lampedusa",
+   "us": false
   }
  ],
  "morning_sent": true,

@@ -9500,42 +9500,6 @@
   "topic": "Cruise passenger missing after ship departs St. Kitts",
   "us": true
  },
- "cottonwood-head-on-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T21:37:22+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-12T21:37:22+00:00",
-  "headlines": [
-   "Two Dead, One Injured in Head-On Crash North of Cottonwood"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T21:37:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkYxUUpOT1c3MHQ3TndvN0ZiV3M3SnJianNDQl9acXNVR0hJcnMxaEtsS2hfdC1jNEFleWU5TXpiWEd6empNUk5KcDB6SFlGa0paMmwwY0h0VG5TSkY4VmZsN1VJNl9hTWtTbk1UZk5LYzB3ajdBSlNFQ0I2WWxyaVlvUG55RnUtOGs5UWlLV3p3Uk5IOXczdE1rZmNpdGsyXzhzekFjQVc4VnhyUlRZSzgxcy1faXhXaW0tc2R3?oc=5",
-   "published": "2026-12-12T20:01:21+00:00",
-   "title": "Two Dead, One Injured in Head-On Crash North of Cottonwood"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkYxUUpOT1c3MHQ3TndvN0ZiV3M3SnJianNDQl9acXNVR0hJcnMxaEtsS2hfdC1jNEFleWU5TXpiWEd6empNUk5KcDB6SFlGa0paMmwwY0h0VG5TSkY4VmZsN1VJNl9hTWtTbk1UZk5LYzB3ajdBSlNFQ0I2WWxyaVlvUG55RnUtOGs5UWlLV3p3Uk5IOXczdE1rZmNpdGsyXzhzekFjQVc4VnhyUlRZSzgxcy1faXhXaW0tc2R3?oc=5",
-  "names": [],
-  "one_line": "Two people died and one was injured in a head-on vehicle crash north of Cottonwood.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:01:21+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Two Dead, One Injured in Head-On Crash North of Cottonwood",
-  "topic": "Cottonwood head-on crash",
-  "us": true
- },
  "country-knolls-dui-crash": {
   "alerted": null,
   "big_sent": false,
@@ -12477,30 +12441,37 @@
   "breaking": false,
   "first_seen": "2026-12-19T16:57:30+00:00",
   "headlines": [
-   "Emerald Yacht Cruises expands its global destinations"
+   "Emerald Yacht Cruises expands its global destinations",
+   "China expands into large cruise ship market with domestic orders"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T16:57:30+00:00",
+  "last_seen": "2026-12-19T21:50:01+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17075-emerald-yacht-cruises-expands-its-global-destinations",
-   "published": "2026-12-19T16:57:30+00:00",
-   "title": "Emerald Yacht Cruises expands its global destinations"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFN3ay1jOUd4eGFiZFpGQ2VuUWpIcHphVFVCSHNSY2F4akxnTC1CQnNCRmJ0LU1ISlFkTzd5SGdvTDBIRE93UXpEa2pDT1FnbXJBQXVreVJMdW1CMHZfYzJJak9xbkY4YUhUaGJsM29KRHQydWtYR2V5NmR3dzBoOTdn0gGWAUFVX3lxTE1XaTZjOTA3VUdnTzdENHJGLV9RSWljTXRsUlVvaWgtSHJ3cUpFRjBQZ2lReVZJWHBtd05hQktBTDg4M3FyUm9UdDg3aGRURnpzQmtWZ1ptbVV6dGlaWVZtaWpRVk9Tam0zZGt6WWYxSnNXM0QzbWttRXhVZ3dmWlkwZUJSTWhBSVlGM2ZOMFJ4eXB3Z2FMUQ?oc=5",
+   "published": "2026-12-19T21:00:00+00:00",
+   "title": "China expands into large cruise ship market with domestic orders"
   },
-  "link": "https://www.cruisemapper.com/news/17075-emerald-yacht-cruises-expands-its-global-destinations",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFN3ay1jOUd4eGFiZFpGQ2VuUWpIcHphVFVCSHNSY2F4akxnTC1CQnNCRmJ0LU1ISlFkTzd5SGdvTDBIRE93UXpEa2pDT1FnbXJBQXVreVJMdW1CMHZfYzJJak9xbkY4YUhUaGJsM29KRHQydWtYR2V5NmR3dzBoOTdn0gGWAUFVX3lxTE1XaTZjOTA3VUdnTzdENHJGLV9RSWljTXRsUlVvaWgtSHJ3cUpFRjBQZ2lReVZJWHBtd05hQktBTDg4M3FyUm9UdDg3aGRURnpzQmtWZ1ptbVV6dGlaWVZtaWpRVk9Tam0zZGt6WWYxSnNXM0QzbWttRXhVZ3dmWlkwZUJSTWhBSVlGM2ZOMFJ4eXB3Z2FMUQ?oc=5",
   "names": [],
-  "one_line": "Emerald Yacht Cruises announces an expansion of its global travel destinations.",
+  "one_line": "China is expanding its presence in the large cruise ship market through new domestic orders.",
   "recent": [
    {
     "published": "2026-12-19T16:57:30+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-19T21:00:00+00:00",
+    "source": "Chosunbiz",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Chosunbiz"
   ],
-  "title": "Emerald Yacht Cruises expands its global destinations",
+  "title": "China expands into large cruise ship market with domestic orders",
   "topic": "Emerald Yacht Cruises destination expansion",
   "us": false
  },
@@ -13530,12 +13501,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 215,
+    "hours": 216,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.1,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72409
+    "views": 72413
    }
   ]
  },
@@ -14713,42 +14684,6 @@
   ],
   "title": "Woman injured after hitting vehicle in parking lot, Fredericksburg VA",
   "topic": "Parking lot vehicle crash in Fredericksburg",
-  "us": true
- },
- "fredericksburg-vehicle-crash-carnifex": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T21:37:22+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-12T21:37:22+00:00",
-  "headlines": [
-   "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T21:37:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2FialEwYXp2WEdKeC1nM2VVd1JEcUtfYTZOM2pWRGI3YWtYYjFwUFpCeDVzT0VKSkU2azlsX2JvWTVpNnJQZzZNYk93RXFqXzBVMjdEQnkzQlNQMnZKMUNaNlNIS2cwc2xRQ1RTQWtYR3pmR3kweEt0NWZxemdRbUZ5SXdsYkFlQURzWWk3RUZ2OEVxQjVaN1ZnUERXeU9pM2NibC1iS2poNGx0RV9MaHEwblphd3pYR0NUTzhTLWtsdmJVOVE?oc=5",
-   "published": "2026-12-12T15:10:40+00:00",
-   "title": "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2FialEwYXp2WEdKeC1nM2VVd1JEcUtfYTZOM2pWRGI3YWtYYjFwUFpCeDVzT0VKSkU2azlsX2JvWTVpNnJQZzZNYk93RXFqXzBVMjdEQnkzQlNQMnZKMUNaNlNIS2cwc2xRQ1RTQWtYR3pmR3kweEt0NWZxemdRbUZ5SXdsYkFlQURzWWk3RUZ2OEVxQjVaN1ZnUERXeU9pM2NibC1iS2poNGx0RV9MaHEwblphd3pYR0NUTzhTLWtsdmJVOVE?oc=5",
-  "names": [],
-  "one_line": "Emergency responders performed an extrication following a vehicle crash on Carnifex Ferry Road in Fredericksburg, Virginia.",
-  "recent": [
-   {
-    "published": "2026-12-12T15:10:40+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Vehicle crash with extrication on Carnifex Ferry Road, Fredericksburg VA",
-  "topic": "Vehicle crash on Carnifex Ferry Road",
   "us": true
  },
  "french-creek-marina-boat-fire": {
@@ -22115,24 +22050,32 @@
    "Korean mom, son rescued after night at sea",
    "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
    "'Dramatically Rescued After Drifting for 20 Hours,' South Korean Mother and Son Safe After Snorkeling in Philippines",
-   "Korea lauds 15 PCG personnel for rescuing Korean nationals"
+   "Korea lauds 15 PCG personnel for rescuing Korean nationals",
+   "Korean mother and son rescued — 20-Hour Drift at Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T21:50:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5",
-   "published": "2026-12-18T19:29:26+00:00",
-   "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmJwTGtGWS1ZbWVYUEN3NjNCUmd5U2tvMUdpS2RLeVh0OGIyYXFpLW43TjdMdFA3ZnFUY0hDTy1OMFFZUk1jT2Nvenk0QTcxSXJPVXB3Q3FHOWh6c183SWxzaVN0QkcwQlphbjZseThqdFU0RmJlbHVSYlpKbDJUdHJjZkE?oc=5",
+   "published": "2026-12-19T12:10:49+00:00",
+   "title": "Korean mother and son rescued — 20-Hour Drift at Sea"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5",
   "names": [],
   "one_line": "A cruise ship altered its course to initiate a rescue operation for a person drifting at sea on a small boat.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-19T12:10:49+00:00",
+    "source": "The Korea Daily",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
    "Manila Bulletin",
    "People.com",
-   "뉴스1"
+   "뉴스1",
+   "The Korea Daily"
   ],
   "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
   "topic": "At-sea mother son rescue",
@@ -22784,15 +22727,15 @@
   "eff": 70,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Researchers Identify 1880 Schooner Wreck in Lake Superior",
-   "Nearly 150-Year-Old Tom Boy Shipwreck Found Intact in Lake Superior",
    "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship",
    "Centuries-old shipwreck discovered in Lake Superior",
    "Lake Superior Shipwreck From 1880 Is Found Intact",
-   "A Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright"
+   "A Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
+   "Wreck of the Tom Boy | 1880 shipwreck found in Lake Superior",
+   "Explore a centuries-old Lake Superior shipwreck through underwater photos"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T21:20:50+00:00",
+  "last_seen": "2026-12-19T21:50:01+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
    "published": "2026-12-19T20:46:42+00:00",
@@ -22811,6 +22754,16 @@
     "published": "2026-12-19T20:46:42+00:00",
     "source": "The New York Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T20:34:00+00:00",
+    "source": "wfmynews2.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T19:23:00+00:00",
+    "source": "USA Today",
+    "trade": false
    }
   ],
   "score": 70,
@@ -22826,7 +22779,9 @@
    "Aktualita.co",
    "Manistee News Advocate",
    "NewsBreak: Local News & Alerts",
-   "The New York Times"
+   "The New York Times",
+   "wfmynews2.com",
+   "USA Today"
   ],
   "title": "‘Totally intact' 1880 shipwreck found upright in Lake Superior, its captain survived EIGHT other wrecks",
   "topic": "Lake Superior historic schooner found",
@@ -22980,37 +22935,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T10:27:44+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-19T21:50:01+00:00",
+  "brk_score": 68,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "Lampedusa Shipwreck Kills at Least 14 Migrants Off Italy",
-   "Lampedusa shipwreck kills at least 16 migrants, half of them children",
    "14 migrants drown in Lampedusa shipwreck",
    "15 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
    "Lampedusa dinghy wreck kills 15 migrants including seven children as two remain missing",
-   "15 migrants die in boat accident on Italian island"
+   "15 migrants die in boat accident on Italian island",
+   "At least 15 migrants, including seven children, die after boat from Libya hits rocks near Lampedusa",
+   "Death toll rises to 20 after refugee boat sinks off Lampedusa"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T12:44:20+00:00",
+  "last_seen": "2026-12-19T21:50:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5zZy1DNF81WmZ5TzVMQk5nM2xkUC1pdXViN28tQW15bmc2WVNSTUFJOUozSEtMS05xN1dKZWZxUFlRbkll?oc=5",
-   "published": "2026-12-19T08:36:46+00:00",
-   "title": "Lampedusa dinghy wreck kills 15 migrants including seven children as two remain missing"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGs0cDVZR3NxMFIwMTRjNE5rMUNCMkluNFh2bXU4ZFJQSDA3WDl2LUVGQXNzbDFGbUloSGRWajhXRTdnV3ZpR3h4SnRNWkRJS0ZwSzVNN0t6WVhhdVRoZEZkSjVlZDh6czE5ZG5NYy1MSDZObC12YUl0TUEyYjlhTWwyVzJmal9VeUJqTA?oc=5",
+   "published": "2026-12-19T17:18:31+00:00",
+   "title": "Death toll rises to 20 after refugee boat sinks off Lampedusa"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREhwZm5wZFRZR19TWUVNRXVZUjJrZzNoeGV4UHZZNmc1ZHE5YXBBZ0s4WTdxd0FCSnJySDVReXY1YUNvSDQySUpCclRsdzJqaEFtTm9tX29BR0lmVWJZdV9nWnZyOFdNZjVWbkxweU5RRVFfYkVRTWZDemM0VTYxSGNSc0pMSVg5SnFTSUVKNjdYWXFBVS1LOU9JbFFqMmxIcGg4MjNBVTg0S0thQkVNS180MEtlNmliSHZn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGs0cDVZR3NxMFIwMTRjNE5rMUNCMkluNFh2bXU4ZFJQSDA3WDl2LUVGQXNzbDFGbUloSGRWajhXRTdnV3ZpR3h4SnRNWkRJS0ZwSzVNN0t6WVhhdVRoZEZkSjVlZDh6czE5ZG5NYy1MSDZObC12YUl0TUEyYjlhTWwyVzJmal9VeUJqTA?oc=5",
   "names": [],
-  "one_line": "A migrant shipwreck off Lampedusa resulted in at least 14 deaths, including children.",
+  "one_line": "The death toll has risen to 20 after a refugee boat sank off the coast of Lampedusa.",
   "recent": [
    {
-    "published": "2026-12-19T08:36:46+00:00",
-    "source": "www.mltzm.com",
+    "published": "2026-12-19T15:57:41+00:00",
+    "source": "Latin Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T17:18:31+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
-  "score": 65,
+  "score": 68,
   "sources": [
    "InfoMigrants",
    "streamlinefeed.co.ke",
@@ -23030,9 +22990,11 @@
    "The New Nation",
    "Euronews.com",
    "www.mltzm.com",
-   "Punch Newspapers"
+   "Punch Newspapers",
+   "Latin Times",
+   "Yahoo"
   ],
-  "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
+  "title": "Death toll rises to 20 after refugee boat sinks off Lampedusa",
   "topic": "Lampedusa migrant shipwreck deaths",
   "us": false
  },
@@ -27406,40 +27368,6 @@
   "topic": "MSC Lirica skips Alexandria",
   "us": false
  },
- "msc-seascape": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-12T21:37:22+00:00",
-  "headlines": [
-   "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?"
-  ],
-  "hot": "msc-seascape-homicide-galveston",
-  "last_seen": "2026-12-12T21:37:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWbnRHOWxKbWhLUW51WUVRbkFMbElHMWJfZFBEaFNzZWJmb1JzZXViYjdXdGN0QW5XQWlZNEVzNEVOUQ?oc=5",
-   "published": "2026-12-12T18:00:17+00:00",
-   "title": "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWbnRHOWxKbWhLUW51WUVRbkFMbElHMWJfZFBEaFNzZWJmb1JzZXViYjdXdGN0QW5XQWlZNEVzNEVOUQ?oc=5",
-  "names": [],
-  "one_line": "A cruise vlogger reviews whether skipping paid extras on the MSC Seascape is worth it.",
-  "recent": [
-   {
-    "published": "2026-12-12T18:00:17+00:00",
-    "source": "YouTube",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "YouTube"
-  ],
-  "title": "I Skipped the Paid Extras on MSC Seascape for a Day. Did I Miss Out?",
-  "topic": "MSC Seascape extras review",
-  "us": true
- },
  "msc-seascape-homicide-galveston": {
   "alerted": null,
   "big_sent": false,
@@ -30424,7 +30352,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 176,
+    "hours": 177,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32342,12 +32270,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 93,
+    "hours": 94,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.0,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 127977
+    "views": 128011
    }
   ]
  },
@@ -44072,12 +44000,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 214,
+    "hours": 215,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.8,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 109218
+    "views": 109222
    }
   ]
  },
@@ -46568,12 +46496,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 55,
+    "hours": 56,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 51519
+    "views": 51545
    }
   ]
  },
@@ -46642,7 +46570,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 222,
+    "hours": 223,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
@@ -46651,7 +46579,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 78,
+    "hours": 79,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -46700,21 +46628,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 150,
+    "hours": 151,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 165282
+    "views": 165367
    },
    {
     "channel": "Unreal Zone",
-    "hours": 30,
+    "hours": 31,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 87858
+    "views": 87985
    },
    {
     "channel": "Unreal Zone",
@@ -46752,12 +46680,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 151,
+    "hours": 152,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.5,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 335083
+    "views": 335319
    }
   ]
  },
@@ -46782,12 +46710,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 64,
+    "hours": 65,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 8.9,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 32769
+    "views": 32818
    }
   ]
  },
@@ -46813,12 +46741,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 56,
+    "hours": 57,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 70885
+    "views": 70918
    }
   ]
  },
