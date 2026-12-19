@@ -1,5 +1,5 @@
 {
- "ai_calls": 323,
+ "ai_calls": 325,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,11 @@
    "conf": 75,
    "reason": "Ship sinking off Djibouti in the Gulf of Aden near a conflict/anti-piracy zone.",
    "title": "19 crew members rescued after Chinese-flagged vessel sinks off Djibouti in Gulf of Aden"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ships in Hormuz hit by strikes, not mines: Report"
   }
  ],
  "items": [
@@ -1508,6 +1513,62 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Operator arrested after boat capsizes in New York Harbor, killing 2, including a baby, and injuring 12",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "thermal-dui-crash-death",
+   "title": "La Quinta woman dies months after suspected DUI crash in Thermal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "san-francisco-boat-capsizes",
+   "title": "SF Boat Capsize Survivor Speaks at Golden Gate Vigil",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "15 migrants die in boat accident on Italian island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "portree-kyle-lifeboats-rescue-capsized-vessel",
+   "title": "All Content - WCT - Portree and Kyle lifeboats rescue capsized vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "old-saybrook-fatal-boat-crash-sentencing",
+   "title": "Connecticut Man Accepts 12-Year Sentence in Fatal Boat Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "old-saybrook-fatal-boat-crash-sentencing",
+   "title": "Lyme Man Accepts 12-Year Sentence in Fatal Old Saybrook Boat Crash",
+   "us": true
   }
  ],
  "morning_sent": true,
