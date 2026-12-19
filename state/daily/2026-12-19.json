@@ -1,5 +1,5 @@
 {
- "ai_calls": 335,
+ "ai_calls": 336,
  "alerts": [],
  "blocked": [
   {
@@ -1603,6 +1603,41 @@
    "score": 0,
    "story": "raphoe-creative-award-los-angeles",
    "title": "Raphoe creative spark scoops gong in Los Angeles",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "wirral-police-weekly-news-roundup",
+   "title": "Wirral Police weekly news round-up, 19 December 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historic-menus-collection",
+   "title": "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "tommy-farrow-lilac-release",
+   "title": "Tommy Farrow Returns to Purified Records With ‘Lilac’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-cocaine-seizure-san-juan",
+   "title": "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "canadian-winter-season-feature",
+   "title": "Bracing for winter: How enduring the season binds Canadians together",
    "us": false
   }
  ],

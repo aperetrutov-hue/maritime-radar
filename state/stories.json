@@ -5103,6 +5103,39 @@
   "topic": "Impaired driving fatal crash",
   "us": false
  },
+ "canadian-winter-season-feature": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:42:42+00:00",
+  "headlines": [
+   "Bracing for winter: How enduring the season binds Canadians together"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:42:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdkdpZzFoQzZzbUd2YmVNaVl0UGdlaEYwUURvdVFoc0lzclF5UG9sd2l2Y3BSSEFmWXhibzRmU0RTekZ3VWNGeS1meEw1T0R4d2N2OXF4dkgyclVTQ3c0MURR?oc=5",
+   "published": "2026-12-19T12:00:00+00:00",
+   "title": "Bracing for winter: How enduring the season binds Canadians together"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdkdpZzFoQzZzbUd2YmVNaVl0UGdlaEYwUURvdVFoc0lzclF5UG9sd2l2Y3BSSEFmWXhibzRmU0RTekZ3VWNGeS1meEw1T0R4d2N2OXF4dkgyclVTQ3c0MURR?oc=5",
+  "names": [],
+  "one_line": "An editorial explores how enduring the winter season brings Canadians together.",
+  "recent": [
+   {
+    "published": "2026-12-19T12:00:00+00:00",
+    "source": "National Post",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "National Post"
+  ],
+  "title": "Bracing for winter: How enduring the season binds Canadians together",
+  "topic": "Bracing for winter in Canada",
+  "us": false
+ },
  "cancun-bus-semi-crash": {
   "alerted": null,
   "big_sent": false,
@@ -8028,10 +8061,11 @@
   "first_seen": "2026-12-19T09:39:07+00:00",
   "headlines": [
    "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
-   "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny"
+   "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
+   "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T10:57:01+00:00",
+  "last_seen": "2026-12-19T13:42:42+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbW80ZWlMa3ctTzlfWHppQmk1akVmSGgtSjY1QXM5NTBlRlFvVVJsSHhTTGQzSUVlZFl2dGxlOEZyN2t2NjR0MC1kN3JZNXNsaUNYaG1jYmhnLUx3SUp4YjhvMEM3dk9YZXEtUHlZZGRsSzZWbmc?oc=5",
    "published": "2026-12-19T03:32:21+00:00",
@@ -8045,12 +8079,18 @@
     "published": "2026-12-19T03:32:21+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T03:08:16+00:00",
+    "source": "Washington Times",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
    "United States Coast Guard News (.mil)",
-   "Daily American Republic"
+   "Daily American Republic",
+   "Washington Times"
   ],
   "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
   "topic": "Coast Guard cocaine offload Puerto Rico",
@@ -17591,34 +17631,6 @@
   "title": "150-Year-Old Shipwreck Discovered in Lake Superior During Search for Jet",
   "topic": "Historic shipwreck discovery",
   "us": true
- },
- "historic-shipwreck-lock-decoded": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-12T13:34:14+00:00",
-  "headlines": [
-   "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T13:34:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEc4QTRJX1pfTjNQcjhYbUMteFpZZlZ3ZklzY3d5V1VYYXptcUdhcEkta296bnFicE5iX3NsdnBLT0pvT3ZyenhoMWoxNkozYWZzNlpEZC1zM19FR3hyZ25tam9rY0RyZUh5NlVweGVxeWZTWkFfLXo0NFRZOG1rTTdTdw?oc=5",
-   "published": "2026-12-11T15:42:53+00:00",
-   "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEc4QTRJX1pfTjNQcjhYbUMteFpZZlZ3ZklzY3d5V1VYYXptcUdhcEkta296bnFicE5iX3NsdnBLT0pvT3ZyenhoMWoxNkozYWZzNlpEZC1zM19FR3hyZ25tam9rY0RyZUh5NlVweGVxeWZTWkFfLXo0NFRZOG1rTTdTdw?oc=5",
-  "names": [],
-  "one_line": "Scientists successfully open and analyze a lock recovered from a 1583 shipwreck.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "The Daily Galaxy"
-  ],
-  "title": "A Lock Recovered From a 1583 Shipwreck Had Remained Closed for Centuries. Scientists Finally Cracked Its Code",
-  "topic": "1583 shipwreck lock decoded",
-  "us": false
  },
  "historic-shipwreck-oil-pollution": {
   "alerted": null,
@@ -35637,40 +35649,6 @@
   "topic": "Nuclear icebreaker frees cargo ships",
   "us": false
  },
- "russian-billionaire-feadship-yacht-price-cut": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-12T13:34:14+00:00",
-  "headlines": [
-   "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T13:34:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
-   "published": "2026-12-12T12:39:41+00:00",
-   "title": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
-  "names": [],
-  "one_line": "A billionaire has slashed the asking price for a 240-foot Feadship superyacht.",
-  "recent": [
-   {
-    "published": "2026-12-12T12:39:41+00:00",
-    "source": "Luxurylaunches",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Luxurylaunches"
-  ],
-  "title": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed",
-  "topic": "Feadship superyacht price reduction",
-  "us": true
- },
  "russian-tycoon-divorce-yacht-dispute": {
   "alerted": null,
   "big_sent": false,
@@ -41668,6 +41646,41 @@
   "topic": "Titanic historian myth busting",
   "us": true
  },
+ "titanic-historic-menus-collection": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:42:42+00:00",
+  "headlines": [
+   "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:42:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUmw3NmhqZE4xZWk3elBNc0VTcGNkd25NUE5wMzVoQjNnNk1VQnBuVVBXbi1QTm9xRzBLeTRhUlN3TGx6S1psZ1VWeGlOTUdmaHQwb1VxSlNSX2NiVkh4RnFQUlBvd2t4NnRiQnVERnNpdUVMNXQ2elY3VVNlM2pPTWpGNklPdWhpZTN5azlZNHpHVzlUUWNsdUdCVl95bzMxWG96eTBTaExDWW5DcnRWN1dzUlU2Q3J1SXprUEs1blp4RktIN1M1VlR3dGExZktTQTBIMVNQRXk3cUY5NllNMW1IbHZRYmpOUUdXeVNROGFpZnls?oc=5",
+   "published": "2026-12-19T09:34:26+00:00",
+   "title": "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUmw3NmhqZE4xZWk3elBNc0VTcGNkd25NUE5wMzVoQjNnNk1VQnBuVVBXbi1QTm9xRzBLeTRhUlN3TGx6S1psZ1VWeGlOTUdmaHQwb1VxSlNSX2NiVkh4RnFQUlBvd2t4NnRiQnVERnNpdUVMNXQ2elY3VVNlM2pPTWpGNklPdWhpZTN5azlZNHpHVzlUUWNsdUdCVl95bzMxWG96eTBTaExDWW5DcnRWN1dzUlU2Q3J1SXprUEs1blp4RktIN1M1VlR3dGExZktTQTBIMVNQRXk3cUY5NllNMW1IbHZRYmpOUUdXeVNROGFpZnls?oc=5",
+  "names": [
+   "Garibaldi"
+  ],
+  "one_line": "A collection of historic menus including food from the Titanic has been featured.",
+  "recent": [
+   {
+    "published": "2026-12-19T09:34:26+00:00",
+    "source": "la Repubblica",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "la Repubblica"
+  ],
+  "title": "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’",
+  "topic": "Titanic historic menus collection",
+  "us": false
+ },
  "titanic-iceberg-hull-damage": {
   "alerted": null,
   "big_sent": false,
@@ -42391,6 +42404,35 @@
   "title": "Woman taken to hospital after car crashes into Toledo post office",
   "topic": "Car crashes into post office",
   "us": true
+ },
+ "tommy-farrow-lilac-release": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:42:42+00:00",
+  "headlines": [
+   "Tommy Farrow Returns to Purified Records With ‘Lilac’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:42:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNk9UMFJpVkFlbm84R0UtSXRqX0NoVnVkV2phUE1QeV9wNXo1THhlR0QtclRxdEp5UnhUWkQ3bXp5RkJMNlYyVHZ4VHNTOTlacHFCUTYzLTZ3M0h4dEd4Vjl2aWpzUQ?oc=5",
+   "published": "2026-12-18T19:54:38+00:00",
+   "title": "Tommy Farrow Returns to Purified Records With ‘Lilac’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNk9UMFJpVkFlbm84R0UtSXRqX0NoVnVkV2phUE1QeV9wNXo1THhlR0QtclRxdEp5UnhUWkQ3bXp5RkJMNlYyVHZ4VHNTOTlacHFCUTYzLTZ3M0h4dEd4Vjl2aWpzUQ?oc=5",
+  "names": [
+   "Tommy Farrow"
+  ],
+  "one_line": "Tommy Farrow returned to Purified Records with a new track titled Lilac.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "EDMTunes"
+  ],
+  "title": "Tommy Farrow Returns to Purified Records With ‘Lilac’",
+  "topic": "Tommy Farrow music release",
+  "us": false
  },
  "tonga-drug-seizures-geographic-vulnerability": {
   "alerted": null,
@@ -46048,6 +46090,39 @@
   ],
   "title": "New Ferry man jailed for fraud offences after collision in Wirral",
   "topic": "Collision fraud sentencing",
+  "us": false
+ },
+ "wirral-police-weekly-news-roundup": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T13:42:42+00:00",
+  "headlines": [
+   "Wirral Police weekly news round-up, 19 December 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T13:42:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUF9ROHExUEdWU2RDcUJuSG1RajhUQVpBWktHQWdUMFNiQ0YxUE42aUlXMHEtdGF3bDZpNV9EejJXZE1KVlBPTkoyQ21PbUZnZXJibTN1SjcxdzM1TVdSM3pTbnBhT3BGdUc0M3NlRGdqRmtDMWs2V2ZtNUpTakcwOVQ2YWprU1E?oc=5",
+   "published": "2026-12-19T13:01:34+00:00",
+   "title": "Wirral Police weekly news round-up, 19 December 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUF9ROHExUEdWU2RDcUJuSG1RajhUQVpBWktHQWdUMFNiQ0YxUE42aUlXMHEtdGF3bDZpNV9EejJXZE1KVlBPTkoyQ21PbUZnZXJibTN1SjcxdzM1TVdSM3pTbnBhT3BGdUc0M3NlRGdqRmtDMWs2V2ZtNUpTakcwOVQ2YWprU1E?oc=5",
+  "names": [],
+  "one_line": "Wirral Police published their weekly local news round-up.",
+  "recent": [
+   {
+    "published": "2026-12-19T13:01:34+00:00",
+    "source": "Birkenhead News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Birkenhead News"
+  ],
+  "title": "Wirral Police weekly news round-up, 19 December 2026",
+  "topic": "Wirral police news round-up",
   "us": false
  },
  "wisemans-ferry-rd-reopens": {
