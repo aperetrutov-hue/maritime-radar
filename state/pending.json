@@ -94,7 +94,7 @@
   "direct": false,
   "id": "f5b85151f646",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVhoU0JHWl9MeXFtZDR4d2pmRzJDQ3AtUGJIUml1LXRSRGQyRjZTNDhOWi12aUh6UXVab3dzWk8wdGFCdF93SmF3bHhhRk03QURud1UwUHJSTE80OFFUNy16TzhOZjZkRm15eFFucmRjOHFSSjFDOGNwMXZIcnd6UDFXeVBldDctY0wwRW9XTFBRRGI1dWE3clI4NA?oc=5",
-  "published": "2026-12-18T20:26:57+00:00",
+  "published": "2026-12-19T02:26:57+00:00",
   "source": "Hiiraan Online",
   "summary": "",
   "title": "Six Iranians convicted over Ksh.8.2B meth haul"
@@ -427,12 +427,12 @@
  },
  {
   "also": [],
-  "direct": true,
+  "direct": false,
   "id": "35a057428047",
-  "link": "https://www.cruisehive.com/eight-more-asuka-ii-cruises-cancelled-after-engine-room-fire/228497",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHNFWWlxODBWaWtsX0dBUVVJWU5NUVNPUkxEaXl5SFEwN1Q5Nmo0ci0xMHpqQ2Mzb29hbmN5VFU1UEtlUjdYWXZ4ekEwcjh1Q1Y5Uk0xVmxnVW44enp0d3Z0T3p3dlBpZURsVWF4NUk4UmI3X2FSU1luVjJVMFpWM3dncVZTUTdFQko2YWd1bkVfTDB3MmNrTzJ3?oc=5",
   "published": "2026-12-18T20:52:54+00:00",
   "source": "Cruise Hive",
-  "summary": "Asuka Cruise has cancelled eight more Asuka II voyages after an engine room fire. See which sailings from December 19 to January 15 are affected.    Eight More Asuka II Cruises Cancelled After Engine Room Fire",
+  "summary": "",
   "title": "Eight More Asuka II Cruises Cancelled After Engine Room Fire"
  },
  {
@@ -456,14 +456,20 @@
   "title": "Lawton Community Theatre earns 36 BroadwayWorld Oklahoma Regional Awards nominations"
  },
  {
-  "also": [],
+  "also": [
+   {
+    "direct": false,
+    "published": "2026-12-18T15:14:37+00:00",
+    "source": "NewsBreak: Local News & Alerts"
+   }
+  ],
   "direct": false,
   "id": "1bddb30ceba0",
-  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNX29rc3YtaXJUWjRMUVNWX1g1V204SmNYZUNhQllnYXFQeVMzRE92YXRJS09scE03cnN1VW5IQl9oQTNkQkZYZ0lDNGhER0dIeDNEN0JuM0lDWldIUGxDUHRIRm1nQUJ1czF3OTVqS0lfbUJDbkJ4VUxCQ3pTVmxDZW5xY0lrOElMUmhCZk9BaGlFdGJHZ2lSUjk0dWZ1VE5zQWs2Qlk3Z1dtek9mdUdHTWc5R3QtU0x6Z2FVU3duTEFlbDhzSC16Q0ZRUm5OUmJlM045ZWV0enZMeEpGZlo5MEVMU2JGa1Z3d0lJUUdmV2J6ZmRxenA3a3N5b0RFNkY5Q0JmWDhoTWo?oc=5",
-  "published": "2026-12-18T15:14:37+00:00",
-  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1RucmQ0Q3YtNnlCTDJTUGstT2ZXT0lGVlFuTEdhYUJJcWotY3RTVHVTa2pLRkxmZlFTdGNYdkJjMlllYnY0QXBsN0N2NTNaZlJ3X2JFUnJVWVhwUmZwc0hmRHlRUDJvOUFMMTNZLWUyTEs2ZFhiT0RIVjd2ckNoaFpNRWg0Y1owLWpwYUhuNjROanlJSE1TWURNR2FjNzRKaUJPRzlCMUhhSzJzdGIwRlNnd3I4ajZPcXRSN2tkVFpoS1pMcjhDN3BUM2RtRzVCN2NEekZ3dnRGZlU?oc=5",
+  "published": "2026-12-18T14:36:34+00:00",
+  "source": "2paragraphs.com",
   "summary": "",
-  "title": "Kellyanne Conway Rejects Epstein Override as a \"Break With Trump\" - Massie: Trump Is \"Bailing Water Into the Titanic\""
+  "title": "Kellyanne Conway Rejects Epstein Override as a “Break With Trump” — Massie: Trump Is “Bailing Water Into the Titanic”"
  },
  {
   "also": [],
@@ -1149,22 +1155,22 @@
  {
   "also": [],
   "direct": false,
+  "id": "e690f5ef5e8a",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWkNZSS15dVViNk45QUV1ZDliSGZodFhSN250TkJVMGFETFVzOHJBSmxKUTA3OTB5UTgxN0RJZ29xcXdLYzBFQXhZdl92Nkk2TDVGX0loaFVNOC1Rc1F5N0FTdHVfcjd5aUZVYk1qRHlMa1Y1dHFrcTdmcXl2b1BUcXAxVHo3RmlSbndXdmY0QzJOOVlET0Eycm8wMjRJaml4MGxWLS1pLTNqRDY2eDVQNWVrV0hXNjU1T2ZRS0dleUY2RzJSb2pRTFd5dEtWREhqdjdCWHdFcV8tRHNWRFE?oc=5",
+  "published": "2026-12-19T02:04:02+00:00",
+  "source": "NewsBreak: Local News & Alerts",
+  "summary": "",
+  "title": "Mayor Mamdani announces safety upgrades for 195 of city's most dangerous street corridors"
+ },
+ {
+  "also": [],
+  "direct": false,
   "id": "87ef349eba83",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGptRDB2dzdYNktNYTE1Uy1pSDhOMEIxa1pxRUhJeHRwdWNLb0FTa2pQMU5vdnlVV0NBTENVUmhMX1Y3LUtxdnM2a2Y3b094TVFNWHdaOGNTam5IRTRaaEpnaEZLcFhDb0ZjRlVFWnFXSTc4YVVZOFdXNzhVdUNQSDNwUlNwS2JXSWVkcXJpUWIycVhCNGxMMGlqQ2VPLW0xcUJJVHBVaVNSTE9hajd3WXphQ1oxb2RXSG5TQjFtSzVfTi1UZ1pXM2hMOEVFLTB1QUI2VA?oc=5",
   "published": "2026-12-18T22:41:09+00:00",
   "source": "NewsBreak: Local News & Alerts",
   "summary": "",
   "title": "Spring Hill firefighters use dilapidated home for structural collapse training"
- },
- {
-  "also": [],
-  "direct": false,
-  "id": "ec55f7cb1e1e",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYW1YWThNa2FYRVNTTWRFbThnUkpwd2FhTm1OLWdiazRPaGdzOElYajN0VExwbnJwS240SlZNbHBsZ0JGMXgtcGx0NXVvM0NheS1nR3VMRDhVbm82UVhBd2JieTMtWUNILUhZZlRyb0NReUQ1X2tfM3hyUVpCMFZVWExFTEJpVXBDUHNhQVJzRjlqR3FDSElsaEoteFZIcDFwbExhMHhwVUYyVTBxNlVZcnhnWnFIUnEzQ3pEd3JhRUtDZ1o0LUpFVTJxTU9SRkM2dkxlMUNR?oc=5",
-  "published": "2026-12-18T23:41:03+00:00",
-  "source": "NewsBreak: Local News & Alerts",
-  "summary": "",
-  "title": "Their boat disappeared after leaving Dominican Republic. Feds now investigating"
  },
  {
   "also": [],
@@ -1205,35 +1211,5 @@
   "source": "Republic World",
   "summary": "",
   "title": "Rs 567 Crore Drugs Seized At Sea: How India Helped Mauritius Pull Off The Biggest-Ever Haul"
- },
- {
-  "also": [],
-  "direct": false,
-  "id": "df4d6d5ea5bf",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlZ3U0Y3cnNzQ0c4T2NoWkR0UHFuWWY2V0p4MnFfYngxUEt3QmlkbFljN05PT0ZXcmZPdG1ObWx5enZJelVVbEZ3ZTdhdmkzMHByZHpzbFVNcC1VNnBTdXByZ2tkUmNkR3VnVUdxUDAzdEs5WmpvLXV2SlVXYjF4MWVBRUpyWVJUYmlkc0VQZ3FmaHlBMGk0?oc=5",
-  "published": "2026-12-18T21:15:00+00:00",
-  "source": "Newser",
-  "summary": "",
-  "title": "Cruise Ship Picks Up Stranded Boater Near Bahamas"
- },
- {
-  "also": [],
-  "direct": false,
-  "id": "9da9f26d58e7",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlNudk5Yd2xwaHRBaWV4TzNCcUFyOWJpdU14U05DOHhORDNzUnZnVExpLVlud21kRnZjVmNESGlHU2xYY2RiZktrajFNb3psU19JdWpLNjF1M0NNVmhMbFl1cmRDdE03ajY4OUZNMXZVRWRpWFBWbUlfNElscWRidUNINHpyYzZSSXZHdzN6N1dxYzNWa2J3X25rNDRzTHlFM2kwRUREbTk1aFpJWDhTLUM0cDgzM0h6TkZYcUlRYmhQYWhnUk9Yd01Lc3hmZnc?oc=5",
-  "published": "2026-12-18T21:40:41+00:00",
-  "source": "TradeWinds News",
-  "summary": "",
-  "title": "Clarksons shipping rate index pulls back as tanker market continues downward spiral"
- },
- {
-  "also": [],
-  "direct": false,
-  "id": "316d6b8eed93",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMHBReG1oT3BqM09ZcnhpR1NxdThvVUpYOGY3UTAxZ0EyRzRvM3VLQXJRT21laXZ3dHgyRnBMdDdFMXd0YzZSZ2stc3hCTWgyU0hNYUJYejYzQmhENHpGeXJDY1Q1NDIxMnMtbk5wbmFvUGVoYjJfbmtlSjdRbnZxVE90NzBocmdrRzBNTGhIc0ZzcS1VaGZxQ0NJSngxamNmMG5ucS1pN0RTbkYzbzJQTkZtdGtlQjNtOW03VlpCZXkzX05EYnRDY1hBakJiQUVVUkZ6WjJ2R0RpODZLdWhidTdFbVB4SGs?oc=5",
-  "published": "2026-12-18T13:45:26+00:00",
-  "source": "kiiitv.com",
-  "summary": "",
-  "title": "Last day to buy tickets for Breakfast with Santa aboard USS Lexington"
  }
 ]
