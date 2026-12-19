@@ -1,5 +1,5 @@
 {
- "ai_calls": 413,
+ "ai_calls": 414,
  "alerts": [],
  "blocked": [
   {
@@ -2103,6 +2103,34 @@
    "score": 25,
    "story": "young-artists-ferry-trip-france",
    "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tromso-temporary-cruise-terminal",
+   "title": "Tromso Port to open temporary cruise terminal in January 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hilton-head-coast-guard-rescue",
+   "title": "Coast Guard rescues two from vessel taking on water near Hilton Head",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "azamara-quest-suites-penthouse",
+   "title": "Azamara Quest ship debuts following \"Azamara Forward\" drydock refurbishment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav",
    "us": true
   }
  ],
