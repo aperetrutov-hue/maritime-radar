@@ -14422,42 +14422,6 @@
   "topic": "Fordham apartment fire",
   "us": true
  },
- "former-coast-guard-commandant-paul-zukunft-dies": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-12T08:15:28+00:00",
-  "headlines": [
-   "Former Coast Guard Commandant Paul Zukunft dies at 71"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T08:15:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalNPdFNNcUVsZHhiM3ROd0JhbzNSc0lQYUsxWHdWYy1sU3NGd0NWcG9vOENDXzJ1YWp6bmlFUkhPUFA0S2wwTThabmJNUEx5UC1RMG1ibXR6dnhZbGNVVUY2eDlMb3MzV3FhUzJMN1JscUlhTjhwUHMyRV95M1RFaElicHFHQlE4b0pYX1I4Zi1CZVZLUlJsYm1RRnBCRjMzRlFiZnJaMTNUczAyMGxlUnkxTzRQeXMwR1dB?oc=5",
-   "published": "2026-12-12T00:27:07+00:00",
-   "title": "Former Coast Guard Commandant Paul Zukunft dies at 71"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalNPdFNNcUVsZHhiM3ROd0JhbzNSc0lQYUsxWHdWYy1sU3NGd0NWcG9vOENDXzJ1YWp6bmlFUkhPUFA0S2wwTThabmJNUEx5UC1RMG1ibXR6dnhZbGNVVUY2eDlMb3MzV3FhUzJMN1JscUlhTjhwUHMyRV95M1RFaElicHFHQlE4b0pYX1I4Zi1CZVZLUlJsYm1RRnBCRjMzRlFiZnJaMTNUczAyMGxlUnkxTzRQeXMwR1dB?oc=5",
-  "names": [
-   "Paul Zukunft"
-  ],
-  "one_line": "Former Coast Guard Commandant Paul Zukunft passes away at age 71.",
-  "recent": [
-   {
-    "published": "2026-12-12T00:27:07+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Former Coast Guard Commandant Paul Zukunft dies at 71",
-  "topic": "Death of Paul Zukunft",
-  "us": true
- },
  "former-texas-college-basketball-star-dies": {
   "alerted": null,
   "big_sent": false,
@@ -17104,21 +17068,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-19T08:40:36+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "Patients sheltered in home during fire response, Higden AR"
+   "Patients sheltered in home during fire response, Higden AR",
+   "Sheriff issues statement following tragic house fire in Buna on Friday morning"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T08:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWNkTlUwUEpVTlY1ZHl1MVg2cF9JMFdpemFMR05UT2xxUWF5TGZXcE9zbm9Cbk1RNHBlSlZpanlGT2F2bW5rWU10T0xBV0dIVDFITkctZkFyNUxwUzN3QlVUSmg2c1hHXzVZa0VGcjFfRnlBSlJfZXFVTVZSR1RFbGZTQlllYWd2T2ZhYUktVDl3aDlOcnZQUFlxQkVsajR3dkVtYW9aVm8tR2VsamUxaTZKQU44Y1RWMHc?oc=5",
-   "published": "2026-12-18T02:37:05+00:00",
-   "title": "Patients sheltered in home during fire response, Higden AR"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkV1RzE5d0dDcmVXMzZFandmNVotWUczNUJiQkI1emlfcjlieG9IdHlQQW9TdEpJVmFNdEEtUUFSaG5pTmFiTDlNX21IYlloQVA3b21kQjZBOC03QWsxQ0ZwUDJ1V0w4c3RWLWtULW0ydmdGc3hfTFNUQVdNNHVlb0k3V3dIeVBtQ2QxVzJ5SmZaQjJnXzFCWFJhYm5nN2JSWS1uUGMzNFJOVjlPdTZ4Nkt5ZmVnOHE0end6UlhEVmQ?oc=5",
+   "published": "2026-12-19T00:33:56+00:00",
+   "title": "Sheriff issues statement following tragic house fire in Buna on Friday morning"
   },
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWNkTlUwUEpVTlY1ZHl1MVg2cF9JMFdpemFMR05UT2xxUWF5TGZXcE9zbm9Cbk1RNHBlSlZpanlGT2F2bW5rWU10T0xBV0dIVDFITkctZkFyNUxwUzN3QlVUSmg2c1hHXzVZa0VGcjFfRnlBSlJfZXFVTVZSR1RFbGZTQlllYWd2T2ZhYUktVDl3aDlOcnZQUFlxQkVsajR3dkVtYW9aVm8tR2VsamUxaTZKQU44Y1RWMHc?oc=5",
   "names": [],
   "one_line": "Patients were sheltered in a home during a fire response in Higden, Arkansas.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-19T00:33:56+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -33130,6 +33103,33 @@
   "topic": "Pipe Masters surfing chat",
   "us": true
  },
+ "pistons-wizards-basketball": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T08:40:36+00:00",
+  "headlines": [
+   "Pistons outlast Wizards in double-overtime thriller"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T08:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3pVV2FmdXVwcWozaEtPMy1HRHJPR2dULWtqU204YXV4WWpFN2hnMk1XWmZLM1c4eTB3ZG9tYlh2U3hJSHd0Uk05dko5Z1RZLXEzSWxySFppWWRXYS1OZmR2amgwa2xjWU9EdmxFYUtYVFhhTTlNNnpkb0RsVDlxSnRnZnZTOFhhMDI1VFhESDlVXzRBcEZtb242dWtvUDBSaFg3NzdHU3ZqcG9ENDU4?oc=5",
+   "published": "2026-12-18T20:38:25+00:00",
+   "title": "Pistons outlast Wizards in double-overtime thriller"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3pVV2FmdXVwcWozaEtPMy1HRHJPR2dULWtqU204YXV4WWpFN2hnMk1XWmZLM1c4eTB3ZG9tYlh2U3hJSHd0Uk05dko5Z1RZLXEzSWxySFppWWRXYS1OZmR2amgwa2xjWU9EdmxFYUtYVFhhTTlNNnpkb0RsVDlxSnRnZnZTOFhhMDI1VFhESDlVXzRBcEZtb242dWtvUDBSaFg3NzdHU3ZqcG9ENDU4?oc=5",
+  "names": [],
+  "one_line": "The Pistons defeated the Wizards in a double-overtime basketball game.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Washington Times"
+  ],
+  "title": "Pistons outlast Wizards in double-overtime thriller",
+  "topic": "NBA basketball game",
+  "us": true
+ },
  "plane-crash-wreckage-bodies-spain": {
   "alerted": null,
   "big_sent": false,
@@ -42876,14 +42876,15 @@
   "breaking": false,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania"
+   "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania",
+   "260908-G-DV874-1013"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T08:40:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
-   "published": "2026-12-19T06:05:14+00:00",
-   "title": "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Fb25xVEZaSnRqcXEtY0xHVWtVOVRLMVRKeEJoNnhtOUJNNlp6M2FlNzdoaGU1dFpNclpKdGZvNXpobVZMU0g4OFZNY2lCWXRHNmpuNHJfSi0zSEFLMzRxWndXZWlXZ1pfUFJoQkFPN1RHNFNORlE?oc=5",
+   "published": "2026-12-19T06:32:28+00:00",
+   "title": "260908-G-DV874-1013"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
   "names": [],
@@ -42891,6 +42892,11 @@
   "recent": [
    {
     "published": "2026-12-19T06:05:14+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T06:32:28+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
@@ -46160,19 +46166,28 @@
   "breaking": false,
   "eff": 49,
   "first_seen": "2026-12-14T05:30:23+00:00",
-  "headlines": [],
+  "headlines": [
+   "Accidents of the Week"
+  ],
   "hot": null,
   "kind": "evergreen",
-  "last_seen": "2026-12-18T19:37:49+00:00",
+  "last_seen": "2026-12-19T08:40:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuV25JaW40bWdFSlA2eGtNUE92bWNuY2h3eVp1TkRROVQ0YTRNZmhiUzJHcU55dndDcElkRGd6dXBIUFdxNFRVWV80LUM5M3lVZTdQMDRwdDNhajMySDNOV3lmYVlyUENiSWNlNg?oc=5",
+   "published": "2026-12-18T19:30:34+00:00",
+   "title": "Accidents of the Week"
+  },
   "link": "https://youtu.be/X9JkkYPwxrc",
   "names": [],
   "one_line": "A compilation video showcasing various boat mishaps, near misses, and navigational errors caught on camera.",
   "recent": [],
   "score": 49,
-  "sources": [],
+  "sources": [
+   "BoatTEST"
+  ],
   "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
   "topic": "Idiots in boats compilation 2026",
-  "us": false,
+  "us": true,
   "yt": [
    {
     "channel": "Unreal Zone",

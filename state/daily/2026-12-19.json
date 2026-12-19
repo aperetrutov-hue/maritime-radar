@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 250,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,21 @@
    "conf": 100,
    "reason": "Diplomatic calls regarding grain corridor safety and ship attacks amid the Russia-Ukraine war.",
    "title": "8 nations urge Black Sea grain ceasefire as ship attacks mount"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis to Blame? Saudi-Linked Tanker Burns Off Djibouti, Indians Feared Missing | Firstpost Africa"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran reports multiple vessel fires and mine strikes near Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Middle East armed conflict targeting oil tankers",
+   "title": "Eight oil tankers targeted as Middle East tensions escalate"
   }
  ],
  "items": [
@@ -791,6 +806,34 @@
    "score": 25,
    "story": "united-states-coast-guard-news",
    "title": "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yt-idiots-in-boats-compilation-2026",
+   "title": "Accidents of the Week",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "higden-home-fire",
+   "title": "Sheriff issues statement following tragic house fire in Buna on Friday morning",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "united-states-coast-guard-news",
+   "title": "260908-G-DV874-1013",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "pistons-wizards-basketball",
+   "title": "Pistons outlast Wizards in double-overtime thriller",
    "us": true
   }
  ],
