@@ -1,5 +1,5 @@
 {
- "ai_calls": 379,
+ "ai_calls": 384,
  "alerts": [],
  "blocked": [
   {
@@ -1950,6 +1950,13 @@
    "story": "rhodes-migrant-boat-sinking",
    "title": "38 migrants found on Ro after boat carrying them sank",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "oregon-helicopter-collision",
+   "title": "Harrowing details revealed in midair helicopter collision that killed 3 near Oregon airport",
+   "us": true
   }
  ],
  "morning_sent": true,
