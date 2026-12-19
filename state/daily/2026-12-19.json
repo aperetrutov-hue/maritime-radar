@@ -1,5 +1,5 @@
 {
- "ai_calls": 420,
+ "ai_calls": 421,
  "alerts": [],
  "blocked": [
   {
@@ -331,6 +331,16 @@
    "conf": 85,
    "reason": "Lifting of sanctions on companies and tankers linked to Iranian oil smuggling networks tied to geopolitical conflicts.",
    "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "I can stop Italy sinking like Titanic, says Putin-loving ex-general"
+  },
+  {
+   "conf": 100,
+   "reason": "Commercial vessels hit in the Black Sea blamed on Russia during the ongoing conflict.",
+   "title": "DW News. . Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow. #dwnews"
   }
  ],
  "items": [
@@ -2131,6 +2141,41 @@
    "score": 30,
    "story": "us-navy-receives-uss-arkansas",
    "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "chilly-saturday-weather-forecast",
+   "title": "❄️ Wet & Windy Saturday, But Could Snow Be Next?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "air-canada-montreal-seville-flights",
+   "title": "Air Canada schedules seasonal Montreal–Seville flights starting in 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ardennollville-road-traffic-accident",
+   "title": "Traffic accident on Arden Nollville Road, Martinsburg WV",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "southampton-charity-seafarers-campaign",
+   "title": "Southampton Charity Launches Campaign Highlighting Seafarers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "brooklyn-community-news-roundup",
+   "title": "The Week in Brooklyn: Community news, December 13–19, 2026",
    "us": true
   }
  ],
