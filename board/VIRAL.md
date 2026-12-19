@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 10:20 Vilnius
+# News board — Sat 19 Dec 10:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,4 +8,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19iSllSUG9hT2tMUmJHU2UxR2k5OW9zVG1Ec3QtWUhnY1c0T0xLUTRCeEF6QjF6WUJhR3pFZVpzc3FNdmhrQmVWSmRCLU1ieV94TkdUQ0pVa0xlQnkzZ3pOLUdpQ0tidjV4NkYyZ2lOcllIZ05SSk43U2tRSHl4cDU4a3JHTzdVUnVrR1RVLUV0RWtPMVpOb0EyaTYxNW45QmFBVE1fWkJDWVJMTWc?oc=5)
 - **43** 🇺🇸 **Butler skydiving plane memorial error** — A misspelling on a memorial monument honoring victims of the Butler skydiving plane crash drew backlash from grieving families.
   - Angle: Typo Sparks Outrage at Memorial for Butler Skydiving Plane Crash Victims · Show: memorial photos
-  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xWHpYWW5VVGdXdFF4Q3VnNENTV3lidmpjaGVld3lCRTRBUW1xOXBDdV9ZWl9zQmwzS2c4ckRQZ0haaGRrOVFKWkEwaExsUEQ0UHZBR29LQ1VyM1RGZzdVUVU4U0RjSzhmTThZ0gFrQVVfeXFMTUllWHpKRVdJbmpXMlRFaUhnWEVhdDJOcnhnOFo1LVozZWRJbG1NUEwxc0stdnJiSlFhMTBMLUItaHd4ZUZEbHBjOUJpb1Mtd296S3lKSE9fLUkyYThDYU1MVHlMTktacWRYM3M?oc=5)
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xWHpYWW5VVGdXdFF4Q3VnNENTV3lidmpjaGVld3lCRTRBUW1xOXBDdV9ZWl9zQmwzS2c4ckRQZ0haaGRrOVFKWkEwaExsUEQ0UHZBR29LQ1VyM1RGZzdVUVU4U0RjSzhmTThZ0gFrQVVfeXFMTUllWHpKRVdJbmpXMlRFaUhnWEVhdDJOcnhnOFo1LVozZWRJbG1NUEwxc0stdnJiSlFhMTBMLUItaHd4ZUZEbHBjOUJpb1Mtd296S3lKSE9fLUkyYThDYU1MVHlMTktacWRYM3M?oc=5)

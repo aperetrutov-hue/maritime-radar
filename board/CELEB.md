@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 10:20 Vilnius
+# News board — Sat 19 Dec 10:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,19 +14,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
 - **61** 🇺🇸 **Michael Durrell death** — Actor Michael Durrell, known for his roles in Beverly Hills, 90210 and Matlock, has died at age 87.
   - Angle: Beverly Hills, 90210 and Matlock Star Michael Durrell Dead at 87 · Show: photos
-  - 122 outlets · first report 38 h ago · YT best: Entertainment Tonight 51K in 17.7h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUxhaHhzQzdmSmRjOXpFaGthaERvRXVOUjFLZTlFUExTQ2xnN3RUN0ZxOGN3MDZGQzczbHBxTjlaSUswUGtXNlN2Y2NUUUZXdHpiM2liQmpRbHdBbHJoV2c0SlFRc1NnSENOYmNmRnBjMFp5NFdobTFRY2pZOXFPVWlkZ3FFa2NncVk4akY1cw?oc=5)
+  - 122 outlets · first report 39 h ago · YT best: Entertainment Tonight 51K in 17.7h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUxhaHhzQzdmSmRjOXpFaGthaERvRXVOUjFLZTlFUExTQ2xnN3RUN0ZxOGN3MDZGQzczbHBxTjlaSUswUGtXNlN2Y2NUUUZXdHpiM2liQmpRbHdBbHJoV2c0SlFRc1NnSENOYmNmRnBjMFp5NFdobTFRY2pZOXFPVWlkZ3FFa2NncVk4akY1cw?oc=5)
 - **57** 🇺🇸 **Michael Durrell death at 87** — Beloved 'Beverly Hills, 90210' and 'Matlock' actor Michael Durrell passes away in hospital at age 87.
   - Angle: Beverly Hills, 90210 and Matlock Star Michael Durrell Dead at 87 · Show: actor throwback photos
-  - 62 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJanpmLVNLcFZlQXVRX1l3MUJZTEtjNkFZcklmTFMxMVhyTEpFekdnN3ctNGI2VjRTYjg5aXE0dV9FTDhqTHZJcGQyT0tGR0d4VS1qSzlnaEVmbVVYUTBEZllvRlJxTzgwWG9Udll2a0hTZ3YxbzFUMURRSENSalF4Qm1samFIYkRfWW9IUGxoU0ZyRi1xMml0bUM1SXo0d0t2Y25hZVBQNTh1RW9tMW1tTGFEVEdPa1VsLVR4RmM?oc=5)
+  - 62 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJanpmLVNLcFZlQXVRX1l3MUJZTEtjNkFZcklmTFMxMVhyTEpFekdnN3ctNGI2VjRTYjg5aXE0dV9FTDhqTHZJcGQyT0tGR0d4VS1qSzlnaEVmbVVYUTBEZllvRlJxTzgwWG9Udll2a0hTZ3YxbzFUMURRSENSalF4Qm1samFIYkRfWW9IUGxoU0ZyRi1xMml0bUM1SXo0d0t2Y25hZVBQNTh1RW9tMW1tTGFEVEdPa1VsLVR4RmM?oc=5)
 - **55** 🇺🇸 **Nicole Cerro death** — Blue Bloods makeup artist Nicole Cerro has died at age 37 following a battle with breast cancer, prompting tributes from Donnie Wahlberg and other stars.
   - Angle: Donnie Wahlberg Mourns Death Of Blue Bloods Makeup Artist Nicole Cerro · Show: photos of makeup artist
-  - 3 outlets · first report 16 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
+  - 3 outlets · first report 17 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
 - **51** 🇺🇸 **Hans Beimler Star Trek producer death** — Hans Beimler, veteran writer and producer for 'Star Trek: The Next Generation' and 'Deep Space Nine', has died at age 73.
   - Angle: ‘Star Trek: The Next Generation’ and ‘Deep Space Nine’ Producer Hans Beimler Dead at 73 · Show: portrait photos
-  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
+  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
 - **51** 🇺🇸 **Michael Durrell death at 87** — Actor Michael Durrell, known for his roles in 'Beverly Hills, 90210' and 'Matlock', passes away at age 87 from pneumonia.
   - Angle: Michael Durrell, 'Beverly Hills, 90210' and 'Matlock' Actor, Dies at 87 · Show: actor throwback photos
   - 30 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2RtemJlM0NBOXIwbjlVZFczaUVWYVdydmJHT0xqVDg0WFNHU2hjaUVfbTQyaGkxWWM3MnlQcmRmejNUZ3hfV0ZKYTdQZ2RWVHRWSGFodUp6UXJOWVI0WXo3RnJwVGJQeFd4MTh4ODdIVGlLTlRBWGV6SlNZTU9NNW1QS2liZVNrYjA5d1VmV2hIWlkyV3g0VnJHTnRDVnN2OVFkTk5mQnc?oc=5)
 - **51** 🇺🇸 **Pat Vegas death Redbone** — Pat Vegas, co-founder of the Native American rock band Redbone and writer of 'Come and Get Your Love,' has died at age 85.
   - Angle: Pat Vegas, Redbone Co-Founder Behind 'Come and Get Your Love,' Dies at 85 · Show: archive photos
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXBwMlFtZXB2RmtLaTAzZWdjbG5jUEhIU2xNdnRoVFdTTW9feFlweUw5elBmVk9kX2IxVG01bGpUTGJCQVQ1bXJaTnhkeWtaWUo2blZ1THkyTkZ4ZW1zN3QxcjhhUzJRaDE2R3lldmN0ak9xM2ZIakxEaFNUaWh3c1g3ODlsT25mbHhGMUtNeE1oZUlFSjZCT2dCaWI2OG8?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXBwMlFtZXB2RmtLaTAzZWdjbG5jUEhIU2xNdnRoVFdTTW9feFlweUw5elBmVk9kX2IxVG01bGpUTGJCQVQ1bXJaTnhkeWtaWUo2blZ1THkyTkZ4ZW1zN3QxcjhhUzJRaDE2R3lldmN0ak9xM2ZIakxEaFNUaWh3c1g3ODlsT25mbHhGMUtNeE1oZUlFSjZCT2dCaWI2OG8?oc=5)
