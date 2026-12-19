@@ -1,5 +1,5 @@
 {
- "ai_calls": 322,
+ "ai_calls": 323,
  "alerts": [],
  "blocked": [
   {
@@ -226,6 +226,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "USS Zumwalt Enters Pacific After Hypersonic Missile Modernization and Panama Canal Transit"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tehran Tightens Control of Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack in the Middle East region with missing crew.",
+   "title": "India condemns oil tanker attack as seven seafarers remain missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Filipino seafarer status check following a regional tanker attack.",
+   "title": "DMW: No Filipino seafarers aboard tanker attacked in Arabian Gulf"
+  },
+  {
+   "conf": 75,
+   "reason": "Ship sinking off Djibouti in the Gulf of Aden near a conflict/anti-piracy zone.",
+   "title": "19 crew members rescued after Chinese-flagged vessel sinks off Djibouti in Gulf of Aden"
   }
  ],
  "items": [
@@ -1438,6 +1458,55 @@
    "score": 30,
    "story": "mauritius-crystal-meth-bust",
    "title": "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "brazil-northeast-coast-oil-spill",
+   "title": "Brazil investigates suspected oil spill on northeast coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-plane-crash-ntsb-report",
+   "title": "New Info From NTSB Preliminary Investigation On Learjet Crash-1 Blackbox Damaged, 1 Removed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Leonardo DiCaprio Classic That Won 11 Oscars Was Released 29 Years Ago Today",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "scotland-hit-and-run-fatal-collision",
+   "title": "Woman, 75, dies after being hit by vehicle which failed to stop",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-musical-glasgow-debut",
+   "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "tonga-drug-seizures-geographic-vulnerability",
+   "title": "Major drug seizures on both sides of Pacific highlight Tonga’s geographical vulnerability",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
    "us": false
   }
  ],

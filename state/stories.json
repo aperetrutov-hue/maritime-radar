@@ -1200,40 +1200,6 @@
   "topic": "American Heritage collision, New Orleans",
   "us": true
  },
- "american-pioneer-first-year": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-12T12:16:48+00:00",
-  "headlines": [
-   "American Pioneer Completes First Year of Service"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T12:16:48+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/american-pioneer-completes-first-year-of-service/",
-   "published": "2026-12-12T12:00:05+00:00",
-   "title": "American Pioneer Completes First Year of Service"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/american-pioneer-completes-first-year-of-service/",
-  "names": [],
-  "one_line": "American Cruise Lines coastal vessel American Pioneer completes its first year of service.",
-  "recent": [
-   {
-    "published": "2026-12-12T12:00:05+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "American Pioneer Completes First Year of Service",
-  "topic": "American Cruise Lines coastal vessel milestone",
-  "us": true
- },
  "ammonia-fueled-pacific-voyage": {
   "alerted": null,
   "big_sent": false,
@@ -4151,6 +4117,41 @@
   ],
   "title": "10 Rescued, 15 Missing After Fishing Ship Sinks Off Brazil's Southern Coast",
   "topic": "Fishing ship sinks off Brazil",
+  "us": false
+ },
+ "brazil-northeast-coast-oil-spill": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-19T12:34:36+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-19T12:34:36+00:00",
+  "headlines": [
+   "Brazil investigates suspected oil spill on northeast coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T12:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN25NMWxJYjdaTVEyZVpsZ0ZHNkQ3ZnhEV0RCT2tNRFZIdURsZ3JzNWdza1d6TGdiLW5KN0p4YkpEaE5lMmozWXJ3M1pXamVMM2FIeGdyNVFwUVZFMnBsck43d0haZkpMUjNqTG9YSThoWE1ucmZvTl9lVW5wMFE2TGRnVW1oVk5xSlE?oc=5",
+   "published": "2026-12-19T09:15:00+00:00",
+   "title": "Brazil investigates suspected oil spill on northeast coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN25NMWxJYjdaTVEyZVpsZ0ZHNkQ3ZnhEV0RCT2tNRFZIdURsZ3JzNWdza1d6TGdiLW5KN0p4YkpEaE5lMmozWXJ3M1pXamVMM2FIeGdyNVFwUVZFMnBsck43d0haZkpMUjNqTG9YSThoWE1ucmZvTl9lVW5wMFE2TGRnVW1oVk5xSlE?oc=5",
+  "names": [],
+  "one_line": "Authorities in Brazil are investigating a suspected oil spill affecting the country's northeast coast.",
+  "recent": [
+   {
+    "published": "2026-12-19T09:15:00+00:00",
+    "source": "https://novanews.co.za/",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "https://novanews.co.za/"
+  ],
+  "title": "Brazil investigates suspected oil spill on northeast coast",
+  "topic": "Brazil coast oil spill",
   "us": false
  },
  "bread-recall-several-states": {
@@ -14209,15 +14210,15 @@
   "eff": 39,
   "first_seen": "2026-12-17T20:49:39+00:00",
   "headlines": [
-   "NTSB releases preliminary report on plane crash that killed 6 en route to Fort Myers",
    "Jet that left Austin plunged more than 50,000 feet per minute before crash: NTSB",
    "Learjet that crashed in Florida was falling at over 50,000 feet per minute. NTSB report details the crew's final calls.",
    "NTSB Releases Preliminary Report on Fatal Palm Beach County Learjet Crash",
    "When Will the NTSB Final Report Come Out? Fort Myers Cessna Case",
-   "NTSB report reveals new details about deadly helicopter crash near McMinnville"
+   "NTSB report reveals new details about deadly helicopter crash near McMinnville",
+   "New Info From NTSB Preliminary Investigation On Learjet Crash-1 Blackbox Damaged, 1 Removed"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T12:34:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFpNTzE3dW0yb1NMMjB4NS1aS0RVb2c0czhFczRlZ1A2VlBfSHdQbE1lYmVBSk9YUXBWUHljQkZjOEwxV0ctZE1xWUxpSUZjcTExdU5feVdXOUpsdlpvU1h2OExlczd1Rk52d3NuRzVLaEJjUWkxdmI0dzllcXB3SVpnd0dMd04yWEtnakVzdTlubnhQdGZUUUVqdVpjVWRKTGw1WXM5YXdzUmw3aHFXUHJMUXY4dGUyaS16OGszRlR2TjRqbnI0dVdjX1VBOXcxeXdwNUFKc0ZLMFM3VjRLNnZ4c0p0dDQ?oc=5",
    "published": "2026-12-19T04:53:00+00:00",
@@ -21295,15 +21296,15 @@
   "eff": 75,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Repairs begin on \"Kairos\" near Sozopol: pumping starts and leaks are being sealed",
    "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun",
    "Maritime Administration Begins Hydrographic Survey of Area Around Tanker Kairos",
    "Tanker Kairos to be pulled off rocks near Sozopol",
    "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
-   "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident"
+   "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident",
+   "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-19T12:34:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3M2eHY3QlNjVm1VQjNyc2JMWEVENTdHVE5zaHFLWlEyV2UxX2h6NjBiYkVOYnZfdFROTWg5anBRUHh4WDhNVWNIUEpWaDZPcnhCWWFNV3lYX2xPcGlNTXlWRDJRakJpano3cEdiSXNVSGJiS281VC1RVFRQa005blVrOWNqQVhLZS1NTG44eURRazRrbzBrWGxUNUo3cWx4dEZtWHlMZFgzWDhGSlR6cWFCamVWQXZnbC1pQkxrVQ?oc=5",
    "published": "2026-12-18T23:54:20+00:00",
@@ -21314,13 +21315,7 @@
    "Kairos"
   ],
   "one_line": "The tanker Kairos broke its anchor and ran aground near Sozopol amid strong winds and rough seas.",
-  "recent": [
-   {
-    "published": "2026-12-18T23:54:20+00:00",
-    "source": "БТА",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "BurgasMedia",
@@ -32039,57 +32034,6 @@
   "topic": "Bull shark Panama Canal",
   "us": false
  },
- "panama-canal-el-nino-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-10T12:48:06+00:00",
-  "headlines": [
-   "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
-   "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
-   "El Niño Puts Global Shipping at Risk Through 2027",
-   "Between 10 and 15 Days to Cross the Panama Canal Without a Reservation",
-   "El Nino Has Hit Hard from California to the Amazon, and It's Not Over",
-   "The Driest November on Record: How a Record El Niño Is Reaching Panama, and Then the Rest of Global Trade"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T12:16:48+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYkhkTGxnN2wzNjVseHFCeVp4bXEyVWNXbklfWkRTWDFuQ2JnSTk3UGotd1RsRU9YZU5LNmt4aWdXU05wMzZxblR5LS1TZHF5WkIycXBvSG8xZDhfRVpEU2tyRFpCU3Z4bUxtcmhmQk9rd2REUkppRlhmMFFPYWVfOWIxUG45blY4eHNMVzlLbDRVdV81VDZ3NUdVeEM2aXlGQkt6aWc3b1JHRXFNTl91WDBJdENGR0JOUkF1TXUxWDRZRk9YLURQdXlyUE9GcGNyVmo1YmtFcXM3UkkyV0NMZ2NweWMzV0JQSmdqdWNqRF9sM1YwNngyWFBB?oc=5",
-   "published": "2026-12-12T11:48:13+00:00",
-   "title": "The Driest November on Record: How a Record El Niño Is Reaching Panama, and Then the Rest of Global Trade"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFowdmFHVHhyX2VPTnppWFpLdnFER1BVdlRsbEx6V1l1MlBHdXRTclJDLTZ6cTI1ZkcxOEhTYUdXN3pQYjNlYWhVVThFQWRtVW1BZWt3WVBTUkJWLWNkVUw5OWI4c2VYMm5jZHluTkYzQU5fMU9zWlUzaVFCNDBnLThlcnhKOXk5NXlxSWIxdC11ZklwSTZRY2lwblEtLW9ja3VoeEJvRWxIWXVTYkFEVTBaRXZ3UQ?oc=5",
-  "names": [],
-  "one_line": "A record-breaking El Nino threatens global shipping disruptions and higher freight costs into 2027.",
-  "recent": [
-   {
-    "published": "2026-12-12T10:25:08+00:00",
-    "source": "Tempo.co English",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T11:48:13+00:00",
-    "source": "Portogente",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "safety4sea",
-   "Smart Water Magazine",
-   "gCaptain",
-   "Ships & Ports",
-   "Global Trade Magazine",
-   "Puente de Mando",
-   "Tempo.co English",
-   "Portogente"
-  ],
-  "title": "Record-Breaking El Niño Threatens Shipping Disruptions, Higher Freight Costs Into 2027",
-  "topic": "Panama Canal shipping outlook",
-  "us": true
- },
  "panama-canal-gatun-lake-salinity": {
   "alerted": null,
   "big_sent": false,
@@ -36969,6 +36913,33 @@
   "topic": "Historic sunken ocean liner exploration",
   "us": true
  },
+ "scotland-hit-and-run-fatal-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-19T12:34:36+00:00",
+  "headlines": [
+   "Woman, 75, dies after being hit by vehicle which failed to stop"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T12:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzZDLWc1VW9MMWwwdGowYnVaM3hOelBBZmNOd2ZibVR0NDNud2M3TXdici1qRDc2QVBfb0p2UEJyemJsdjVIam01Zy1Ub0RpQ0NiaHFBMEdTSy1GXzhYOFEyTFZiVVM3akNVbXBEVXRvUmc3YUtEOXlIRmtONUtRR3Y3bUprTnNkOUlwR3JBU2dEZm5ETmUzcHZmcFNoM2xfM0dCbHFzaHdTUXo5aV8yUXB3?oc=5",
+   "published": "2026-12-18T21:18:14+00:00",
+   "title": "Woman, 75, dies after being hit by vehicle which failed to stop"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzZDLWc1VW9MMWwwdGowYnVaM3hOelBBZmNOd2ZibVR0NDNud2M3TXdici1qRDc2QVBfb0p2UEJyemJsdjVIam01Zy1Ub0RpQ0NiaHFBMEdTSy1GXzhYOFEyTFZiVVM3akNVbXBEVXRvUmc3YUtEOXlIRmtONUtRR3Y3bUprTnNkOUlwR3JBU2dEZm5ETmUzcHZmcFNoM2xfM0dCbHFzaHdTUXo5aV8yUXB3?oc=5",
+  "names": [],
+  "one_line": "A 75-year-old woman has died after being struck by a vehicle that failed to stop.",
+  "recent": [],
+  "score": 20,
+  "sources": [
+   "STV News"
+  ],
+  "title": "Woman, 75, dies after being hit by vehicle which failed to stop",
+  "topic": "Hit-and-run pedestrian fatality",
+  "us": false
+ },
  "scottish-family-musical-christmas-tree": {
   "alerted": null,
   "big_sent": false,
@@ -41599,32 +41570,40 @@
   "breaking": false,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "29 Years Ago Today, One of the Highest-Grossing Movies Ever Hit Theaters—And Celine Dion's Song Became an Instant Classic"
+   "29 Years Ago Today, One of the Highest-Grossing Movies Ever Hit Theaters—And Celine Dion's Song Became an Instant Classic",
+   "Leonardo DiCaprio Classic That Won 11 Oscars Was Released 29 Years Ago Today"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T11:55:32+00:00",
+  "last_seen": "2026-12-19T12:34:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWJXdnZvUUxTeDJxbnBDMjhrSXlEcnZPaXc0UDA5ZmhfS1g0d0lZSUtkb3hNdHpEMjdWLTlDTG51dkxTMmNOTmtueS1pbTV1NGVFbG5nRUczQTZDcTA0bmh6ckdQdEdJUXgwRGRUUTFJRkk5WndJMEtiVTM3S0NaY0dhdVNLLXB2bHpxWG1Qc2NZZkxEWGZlMk5LcnBYQ2FkQmJZZUczbkhhOW9TTVViaml1U1U3dl9GUjJzbXozcktWRHZwNXdXN0lKZ19XS1duS1VzWW13TVM?oc=5",
-   "published": "2026-12-19T11:41:00+00:00",
-   "title": "29 Years Ago Today, One of the Highest-Grossing Movies Ever Hit Theaters—And Celine Dion's Song Became an Instant Classic"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWJYRjAyY2JNNzJITEhpV3BBRnZVNUdUNTdpUnViWkpPNE9PMnJxVGZSZlBVZUJwNW0xYUJQWmNZY2hwXzgweEx6c2pIbnMzQ05nNWpzTWtHQ3c1LW13NnA0eVp6ZkV5UTh4MEZfWVg1RUZNMm50LVh1LUJiRi1vdDlCbXlRc2xlX0JQaEt2ZFhoSWRadmpsWWZpLWVZR1BZaWxpNDlKWVg5Q2MyNm9vYUVkTFFteWtCM2c?oc=5",
+   "published": "2026-12-19T12:10:00+00:00",
+   "title": "Leonardo DiCaprio Classic That Won 11 Oscars Was Released 29 Years Ago Today"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWJXdnZvUUxTeDJxbnBDMjhrSXlEcnZPaXc0UDA5ZmhfS1g0d0lZSUtkb3hNdHpEMjdWLTlDTG51dkxTMmNOTmtueS1pbTV1NGVFbG5nRUczQTZDcTA0bmh6ckdQdEdJUXgwRGRUUTFJRkk5WndJMEtiVTM3S0NaY0dhdVNLLXB2bHpxWG1Qc2NZZkxEWGZlMk5LcnBYQ2FkQmJZZUczbkhhOW9TTVViaml1U1U3dl9GUjJzbXozcktWRHZwNXdXN0lKZ19XS1duS1VzWW13TVM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWJYRjAyY2JNNzJITEhpV3BBRnZVNUdUNTdpUnViWkpPNE9PMnJxVGZSZlBVZUJwNW0xYUJQWmNZY2hwXzgweEx6c2pIbnMzQ05nNWpzTWtHQ3c1LW13NnA0eVp6ZkV5UTh4MEZfWVg1RUZNMm50LVh1LUJiRi1vdDlCbXlRc2xlX0JQaEt2ZFhoSWRadmpsWWZpLWVZR1BZaWxpNDlKWVg5Q2MyNm9vYUVkTFFteWtCM2c?oc=5",
   "names": [
-   "Titanic"
+   "Titanic",
+   "Leonardo DiCaprio"
   ],
-  "one_line": "A retrospective on the release of the movie Titanic and its iconic theme song.",
+  "one_line": "An entertainment retrospective marks the anniversary of the release of James Cameron's Oscar-winning film Titanic.",
   "recent": [
    {
     "published": "2026-12-19T11:41:00+00:00",
     "source": "Parade Magazine",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T12:10:00+00:00",
+    "source": "Men's Journal",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "Parade Magazine"
+   "Parade Magazine",
+   "Men's Journal"
   ],
-  "title": "29 Years Ago Today, One of the Highest-Grossing Movies Ever Hit Theaters—And Celine Dion's Song Became an Instant Classic",
+  "title": "Leonardo DiCaprio Classic That Won 11 Oscars Was Released 29 Years Ago Today",
   "topic": "Titanic movie anniversary",
   "us": true
  },
@@ -41662,6 +41641,39 @@
   ],
   "title": "What orders did First Officer William Murdoch give when the iceberg was spotted?",
   "topic": "Titanic iceberg orders",
+  "us": false
+ },
+ "titanic-musical-glasgow-debut": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T12:34:36+00:00",
+  "headlines": [
+   "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T12:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeS15ZURJU0NTZFJ4WFFLMDBldG1DZnZtbFFJYndrbVFPVzhGa3Jld25rVmhpTzFwb3RnclRHREFsVFVOcFJpbV9WR1VQT1NNczdfck1aMm9qWmp6V0ZGX0FJS3cxUDNkYmxmVUE2UnBtRDNDNktCa2lZT0ZBS2U0dkRSOEdUSjhoQnE3OHJJenVmc2dkb215TFpOb1lHRzR0U3Q5U2ExVkFZdw?oc=5",
+   "published": "2026-12-19T12:11:57+00:00",
+   "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeS15ZURJU0NTZFJ4WFFLMDBldG1DZnZtbFFJYndrbVFPVzhGa3Jld25rVmhpTzFwb3RnclRHREFsVFVOcFJpbV9WR1VQT1NNczdfck1aMm9qWmp6V0ZGX0FJS3cxUDNkYmxmVUE2UnBtRDNDNktCa2lZT0ZBS2U0dkRSOEdUSjhoQnE3OHJJenVmc2dkb215TFpOb1lHRzR0U3Q5U2ExVkFZdw?oc=5",
+  "names": [],
+  "one_line": "A Titanic-themed musical featuring Celine Dion classics has announced its upcoming debut in Glasgow.",
+  "recent": [
+   {
+    "published": "2026-12-19T12:11:57+00:00",
+    "source": "Glasgow Times",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Glasgow Times"
+  ],
+  "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut",
+  "topic": "Titanic musical Glasgow debut",
   "us": false
  },
  "titanic-ownership-history": {
@@ -42200,6 +42212,39 @@
   "title": "Woman taken to hospital after car crashes into Toledo post office",
   "topic": "Car crashes into post office",
   "us": true
+ },
+ "tonga-drug-seizures-geographic-vulnerability": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T12:34:36+00:00",
+  "headlines": [
+   "Major drug seizures on both sides of Pacific highlight Tonga’s geographical vulnerability"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T12:34:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNEUnRJMHBCUWVGeGVpYUxzeWFoVUdvd2pmMTBiU3NaSVo1SVVzZnV6QmQ3OVc3MUNHdVZvenNHclFRYllUdkpyMFZrZHljY2RBb2NFcXc1a1d0VmwzNEMyZWlidzc1R2pwRlpDbERyRnFiYmt3NGVaVzEwY2pDM2Z6aDhoR1BLZmx5SnlLa19BaTJYcVhYQ2Q0TGNhNDQ2V0FRRkFHWmJGZmd1UHZ3LXdVSzItMzNiSl81a1NpWnY?oc=5",
+   "published": "2026-12-19T12:31:09+00:00",
+   "title": "Major drug seizures on both sides of Pacific highlight Tonga’s geographical vulnerability"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNEUnRJMHBCUWVGeGVpYUxzeWFoVUdvd2pmMTBiU3NaSVo1SVVzZnV6QmQ3OVc3MUNHdVZvenNHclFRYllUdkpyMFZrZHljY2RBb2NFcXc1a1d0VmwzNEMyZWlidzc1R2pwRlpDbERyRnFiYmt3NGVaVzEwY2pDM2Z6aDhoR1BLZmx5SnlLa19BaTJYcVhYQ2Q0TGNhNDQ2V0FRRkFHWmJGZmd1UHZ3LXdVSzItMzNiSl81a1NpWnY?oc=5",
+  "names": [],
+  "one_line": "Recent major drug seizures highlight Tonga's geographic vulnerability to maritime smuggling.",
+  "recent": [
+   {
+    "published": "2026-12-19T12:31:09+00:00",
+    "source": "Kaniva Tonga News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Kaniva Tonga News"
+  ],
+  "title": "Major drug seizures on both sides of Pacific highlight Tonga’s geographical vulnerability",
+  "topic": "Tonga drug smuggling seizures",
+  "us": false
  },
  "toowoomba-police-shooting": {
   "alerted": null,
