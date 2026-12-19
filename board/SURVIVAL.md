@@ -1,20 +1,17 @@
-# News board — Sat 19 Dec 18:18 Vilnius
+# News board — Sat 19 Dec 18:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **60** 🇺🇸 📹 **Climber hospitalized after 65-foot mountain fall** — An experienced mountaineer suffers serious injuries after falling 65 feet from a mountain.
   - Angle: Experienced Mountaineer Hospitalized After Horrific 65-Foot Mountain Fall · Show: mountain rescue helicopter and terrain · Next: hospital condition update
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
-- **60** 🇺🇸 📹 **Cruise ship open ocean rescue** — A cruise ship diverted course after passengers spotted a lone individual drifting in a small disabled craft at sea, launching a successful rescue.
-  - Angle: Cruise Ship Diverts at Sea to Rescue Person Drifting on Small Boat · Show: passenger phone footage · Next: Passenger debarkation
-  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5)
-- **58** 🇺🇸 🎥 **Norwegian cruise ship rescue** — A Norwegian Cruise Line ship safely rescued an individual spotted adrift on a disabled boat at sea.
-  - Angle: Norwegian Cruise Ship Rescues Person Drifting on Small Boat at Sea · Show: passenger phone video
-  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
 - **55** 🇺🇸 **Climber serious injuries 65 foot fall** — An experienced mountaineer suffers serious injuries after falling 65 feet from a mountain slope before being rescued.
   - Angle: Experienced Mountaineer Hospitalized After Surviving 65-Foot Fall · Show: mountain rescue photos · Next: hospital condition update
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
+- **49** 🇺🇸 **Sia awards Survivor 51 castaway** — Sia has awarded Survivor 51 castaway Ori Jean-Charles $100,000.
+  - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: show photos
+  - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **48** 🇺🇸 📹 **St Gabriel Mississippi River boat rescue** — A tugboat crew pulled a man to safety after his boat sank in the Mississippi River near St. Gabriel, Louisiana.
   - Angle: Tugboat Crew Rescues Man After Boat Sinks in Mississippi River · Show: rescue scene video
-  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5)
+  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5)
