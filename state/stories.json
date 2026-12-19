@@ -15705,42 +15705,6 @@
   "topic": "Fashion Institute alarm Governors Island",
   "us": true
  },
- "governors-island-ferry-false-alarm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T19:31:41+00:00",
-  "brk_score": 15,
-  "eff": -45,
-  "first_seen": "2026-12-12T19:31:41+00:00",
-  "headlines": [
-   "False alarm at Governors Island ferry terminal, New York NY"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:31:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0JYVV82Mi0wTUF5ZWhQT2RMTGpiX0k0bTlIcTdCZVJYODcySjNGV2JnQlNDa3Rja3gydTA2RE5vcjhZRGVXck55dnBWcm5Od19PTGgwTW5qa0FoNlkyYVk2ZUpYTGtta2JpY2FhRHQ5QjZ3RzdabllaeXFqRllTY25jdzl5WWFISDBIRHNtNGxDek5CSmM0VkljOXN1YTljMktSMTA5eWg0dF9zaHlwTWpVLUJhUTNRTU9BTE1B?oc=5",
-   "published": "2026-12-12T18:09:09+00:00",
-   "title": "False alarm at Governors Island ferry terminal, New York NY"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0JYVV82Mi0wTUF5ZWhQT2RMTGpiX0k0bTlIcTdCZVJYODcySjNGV2JnQlNDa3Rja3gydTA2RE5vcjhZRGVXck55dnBWcm5Od19PTGgwTW5qa0FoNlkyYVk2ZUpYTGtta2JpY2FhRHQ5QjZ3RzdabllaeXFqRllTY25jdzl5WWFISDBIRHNtNGxDek5CSmM0VkljOXN1YTljMktSMTA5eWg0dF9zaHlwTWpVLUJhUTNRTU9BTE1B?oc=5",
-  "names": [],
-  "one_line": "A false alarm was reported at the Governors Island ferry terminal in New York.",
-  "recent": [
-   {
-    "published": "2026-12-12T18:09:09+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "False alarm at Governors Island ferry terminal, New York NY",
-  "topic": "Governors Island ferry false alarm",
-  "us": true
- },
  "governors-island-vessel-fire": {
   "alerted": null,
   "big_sent": false,
@@ -25014,49 +24978,6 @@
   ],
   "title": "Marina grounds Negros boat, warns Cokaliong",
   "topic": "Marina grounds boat",
-  "us": false
- },
- "marina-summons-cokaliong-ship-mishaps": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -15,
-  "first_seen": "2026-12-12T15:59:07+00:00",
-  "headlines": [
-   "Marina summons Cokaliong over ship mishaps",
-   "Marina is investigating two Cokaliong ships in three days, including the ferry that rescued 345 people"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T19:31:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1BGX0ctSHhSRWZybjcyVUpZTXdTUW5EOFUwckRZRVgzT0MxM3ItRWhhc193TWtjTWY3RHVMbVY0cXJCbTFQRENtZDJzTU90R2liQ1lNNk1KWUZLVVB0SDl3dVN4X0ZDMlFyZTY4WEdPRnBYN0RJd0xteUtaRUdEVDBZS2hWQjJoZzlNcjBYMnpFZw?oc=5",
-   "published": "2026-12-12T15:33:54+00:00",
-   "title": "Marina is investigating two Cokaliong ships in three days, including the ferry that rescued 345 people"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1BGX0ctSHhSRWZybjcyVUpZTXdTUW5EOFUwckRZRVgzT0MxM3ItRWhhc193TWtjTWY3RHVMbVY0cXJCbTFQRENtZDJzTU90R2liQ1lNNk1KWUZLVVB0SDl3dVN4X0ZDMlFyZTY4WEdPRnBYN0RJd0xteUtaRUdEVDBZS2hWQjJoZzlNcjBYMnpFZw?oc=5",
-  "names": [
-   "Cokaliong"
-  ],
-  "one_line": "Maritime authorities are investigating two Cokaliong ships following recent incidents, including a major ferry rescue.",
-  "recent": [
-   {
-    "published": "2026-12-12T14:26:26+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T15:33:54+00:00",
-    "source": "astig.ph",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Daily Tribune",
-   "astig.ph"
-  ],
-  "title": "Marina is investigating two Cokaliong ships in three days, including the ferry that rescued 345 people",
-  "topic": "Marina summons Cokaliong over ship mishaps",
   "us": false
  },
  "marina-suspends-ship-master-grounding": {
