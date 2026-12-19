@@ -1,5 +1,5 @@
 {
- "ai_calls": 377,
+ "ai_calls": 379,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,11 @@
    "conf": 80,
    "reason": "Military pact between India and the United States regarding submarine rescue operations.",
    "title": "India, US Sign 10-Year Submarine Rescue Pact"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis"
   }
  ],
  "items": [
@@ -1923,6 +1928,27 @@
    "score": 10,
    "story": "glasgow-carnival-ride-accident",
    "title": "Glasgow carnival will not reopen this winter after ride accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mel-fisher-atocha-galleon-history",
+   "title": "Mel Fisher spent 16 years hunting the Atocha, a galleon sunk by a 1622 hurricane off the Florida Keys, and his son drowned during the search. In 1985, another son radioed: “Put away the charts; we’ve found the main pile!”",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "new-jersey-fatal-boating-crash-indictment",
+   "title": "New Jersey grandfather indicted in boating crash that killed 2 grandchildren",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "rhodes-migrant-boat-sinking",
+   "title": "38 migrants found on Ro after boat carrying them sank",
    "us": false
   }
  ],
