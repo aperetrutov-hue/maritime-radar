@@ -1,5 +1,5 @@
 {
- "ai_calls": 336,
+ "ai_calls": 341,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Ships in Hormuz hit by strikes, not mines: Report"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Indian seafarers safe after Panama-flagged tanker targeted in drone attack in Black Sea: Sonowal"
   }
  ],
  "items": [

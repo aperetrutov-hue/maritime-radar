@@ -138,8 +138,8 @@
   "first": "2026-12-18T16:39:19+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
-  "next": "Partial reopening of eastbound I-64",
-  "next_date": "2026-12-21",
+  "next": "VDOT reopening milestone",
+  "next_date": "2026-12-25",
   "niche": "ROAD",
   "one_line": "Virginia Governor Abigail Spanberger and state leaders shared a phased approach to the massive rockslide that keeps Interstate 64 shut down in Afton.",
   "topic": "Gov. Spanberger gives update on Interstate 64 Afton Mountain rockslide",
@@ -154,6 +154,18 @@
     "what": "Virginia officials announced a $5 million repair cost and a phased reopening plan following the Afton Mountain rockslide on I-64."
    }
   ]
+ },
+ "afton-mountain-rockslide-i64-repairs-cost": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T15:09:17+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5",
+  "next": "cleanup update",
+  "next_date": "2026-12-24",
+  "niche": "ROAD",
+  "one_line": "Virginia officials announce a $5 million repair plan and phased reopening timeline for Interstate 64 following the massive Afton Mountain rockslide.",
+  "topic": "I-64 Afton Mountain rockslide repairs and cost",
+  "waves": []
  },
  "afton-mountain-rockslide-repairs-cost": {
   "added": "2026-12-19T13:23:16+00:00",
@@ -559,12 +571,12 @@
   "added": "2026-12-18T08:08:34+00:00",
   "first": "2026-12-17T07:37:48+00:00",
   "last_check": "2026-12-18T08:08:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckQxMkFXTzJsSkVVcUIwNWRrbFpyd1l3VERRUkRlMmZHRHJkaGhzZFZlSXNSdklVV2pVdmtFN3VlU3k3bllqcHBsOV9kandxZENmeDVrVy15V291am5MQndzM2t1bUdkQldiUnpFVnUtejhtY2JLNmlzV2xYMk5DbXQzSnhJUGhxMTRQcWVQTV8wajQwM0l3UExJTWNyZUk1RkN5NEh0VQ?oc=5",
-  "next": "Official probe panel report",
-  "next_date": "2027-01-18",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVVXNm93SkpRWUlPYVlTOFQzZmUwRlpEZnljYmFSdGNIOTdmdGpEWGJKUXlWczZWZUFxdFVyVXpEOVFiOXIyZi01dDRHX0x4LUg5dmRXamxOZEs5T2t4cU1wU0pDcnk0bVowSFdtQkJUMTlDTWxjWU94RllHUTA5RjhxNl9mWDBIdFRNTFBlQkxQak9NOFR3TXcyM29CYVFQREo0eQ?oc=5",
+  "next": "Official inquiry commission report",
+  "next_date": "2027-01-19",
   "niche": "ENG",
-  "one_line": "Rescue teams reached trapped worker areas in the Chinakuri coal mine blast in West Bengal, with 34 of 42 bodies recovered.",
-  "topic": "Asansol coal mine rescue update",
+  "one_line": "Eleven more bodies were recovered overnight, bringing the death toll in the Asansol coal mine disaster to 42 as search efforts continue into day 7.",
+  "topic": "Asansol coal mine disaster death toll 42",
   "waves": [
    {
     "at": "2026-12-18T08:08:34+00:00",
@@ -765,7 +777,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "The NTSB reveals that a plane that left New Orleans went into a steep spiral before a crash killed 6 people.",
+  "one_line": "The NTSB reported that a Learjet departing New Orleans entered a steep spiral before a crash that killed all 6 people on board.",
   "topic": "New Orleans to Florida Learjet crash NTSB",
   "waves": []
  },
@@ -797,11 +809,11 @@
   "first": "2026-12-18T13:39:13+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYThiYUNjdjVjcndmUTdKbG9WeFRlcnRsMl9hNFppRXlqZ2hjRFhLN3ZhQm9kVURDU3FmWjlhV1I1ZkdhWWFYdEVyZDg1a2ZCc0l6dlJoYmZqbGZlam51cFp4VWUwcHpQODN1X2VxRXppNmNyLVVWaWVRaXNvOGtQN3VkVTRiYXROdXNZQQ?oc=5",
-  "next": "Aviation safety authority investigation report",
-  "next_date": "2027-01-18",
+  "next": "Aviation safety authority report",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Footage captured the terrifying moment a passenger plane carrying 185 people had a near-miss collision with a lost delivery van on an airport runway.",
-  "topic": "Plane near miss with delivery van on runway",
+  "one_line": "A passenger plane carrying 185 people narrowly avoided a collision with a lost delivery van on an airport runway.",
+  "topic": "Australia airport runway near miss with delivery van",
   "waves": []
  },
  "australian-airport-runway-near-collision-van": {
@@ -992,12 +1004,12 @@
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T00:15:22+00:00",
   "last_check": "2026-12-19T09:19:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0ZoQmxCUUZGUjBPWUpSVENRTmgwbmdEbS16QWZqMTJ0eFctWWUzblBYMTk4Q3pGQWNkYXpyczJnUVdRb3Y2dnp4ZFdoR1dtVmFST1ZkMElHQ2J5ZzRwWVhGRUJmSmpCcjNhUWp5YVlRaUlGVktfeG1WUGVkYnN3SlhOZXVzUkpZQl9EMkp1QkxTTWVZb0Z1eFR3c1dpVGE5azgwb19PeTXSAa4BQVVfeXFMTUpmbTFZNkdiNWI0bFMtcEVwU0o0R3F6anpuUEEzN3pLdng5QkRxUzY3cThtTkR5QnpHLVhyX0ZqWjJ4eGVjdERNWmhMaVV0TGl1ZTJzYlZrZ0xZd09sdWZmY09xYWw5V1lpSXNWRWRUOV9qRXJERHY4RUQxaUhJQ3ZxTHFHbnlneGZ5Wm5hdHBnbDRwX0Vjb1ZMYVJWV2lGWG02WC1haVZpUjlXOW9n?oc=5",
-  "next": "Official investigation findings",
-  "next_date": "2027-01-10",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
+  "next": "Building safety investigation findings",
+  "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "The pregnant woman who was rescued from the devastating Brooklyn building collapse spoke out about her harrowing ordeal.",
-  "topic": "Brooklyn building collapse pregnant survivor speaks out",
+  "one_line": "A pregnant survivor pulled from the deadly Brooklyn building collapse broke down in tears as she reunited with her rescuers.",
+  "topic": "Pregnant woman rescued from Brooklyn building collapse meets heroes",
   "waves": []
  },
  "brooklyn-building-collapse-pregnant-survivor-heroes": {
@@ -1153,12 +1165,12 @@
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T14:15:00+00:00",
   "last_check": "2026-12-19T09:19:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlJXX2pzTkVVSm9Fd3NsSFpUVUFSNUFXM2plZkxFakp1NkcwV2JQZVRVeEswVVJJdEJ2MFV4dGFPNU9FdDBSWi1Zdlo4bE1nM2lNcDlzUDVNYk9CVkhIclFpemRHMkJydDQxWWdXcG9McTZTdUJ3WkFZdDFpUVhGNC1tN1d0SmlmZDNGNTJxRHI?oc=5",
-  "next": "Building structural inspection report",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjdldDhSd1o5aWVvbTJKUlY3OXFoeTNTeEFySW1hbHpkQmUxZGtoajdkRGh3ZVZnSHE4QWJUVkI3UHNNQVBIakYxamF1X2RLemNBZEFNWll3ZlBDZldGZnZPVnhkSGFnalVtZXBlNWNONkFvS1YwblNwVjloMGxOZXQwNVdDbG1zMGYzVE9vUUt3SXhaekhacUtUQ1ZDdFdKSWxFRWhEeF9DSFNYa25ob1FkbzA5Yy1ZWUE?oc=5",
+  "next": "repair and street reopening updates",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "A broken 136-year-old water main opened a massive sinkhole in Brooklyn's Sunset Park, prompting building evacuations and subway disruptions.",
-  "topic": "Brooklyn Sunset Park water main sinkhole",
+  "one_line": "A massive sinkhole opened in Brooklyn's Sunset Park neighborhood following a water main break, forcing building evacuations.",
+  "topic": "Brooklyn Sunset Park sinkhole",
   "waves": []
  },
  "brooklyn-water-main-sinkhole": {
@@ -3544,11 +3556,11 @@
   "first": "2026-12-18T23:43:09+00:00",
   "last_check": "2026-12-19T12:25:09+00:00",
   "link": "https://youtu.be/MoygdzBa318",
-  "next": "arraignment",
+  "next": "court appearance",
   "next_date": "2026-12-22",
   "niche": "VIRAL",
-  "one_line": "A Hialeah postal employee was charged after a confrontation with a customer was captured on social media video.",
-  "topic": "Hialeah postal employee charged",
+  "one_line": "A Hialeah postal employee was charged following a heated confrontation with a customer caught on social media video.",
+  "topic": "Hialeah postal worker arrested",
   "waves": [
    {
     "at": "2026-12-19T12:25:09+00:00",
@@ -4074,6 +4086,30 @@
   "niche": "SURVIVAL",
   "one_line": "The survivor who was pushed onto NYC subway tracks spoke out in an exclusive interview detailing the harrowing ordeal.",
   "topic": "Man who survived NYC subway push speaks out",
+  "waves": []
+ },
+ "japan-7-1-earthquake-hokkaido": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T14:15:21+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5",
+  "next": "JMA seismic aftershock advisory update",
+  "next_date": "2026-12-22",
+  "niche": "DISASTER",
+  "one_line": "A powerful 7.1 magnitude earthquake struck off the coast of Hokkaido, Japan, prompting an initial megaquake advisory before the tsunami threat was lifted.",
+  "topic": "Magnitude 7.1 earthquake strikes near Hokkaido Japan tsunami threat lifted",
+  "waves": []
+ },
+ "japan-7-4-earthquake-hokkaido": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T14:33:31+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/ADSWbhrxIuI",
+  "next": "aftershock updates",
+  "next_date": "2026-12-22",
+  "niche": "DISASTER",
+  "one_line": "A powerful 7.4 magnitude earthquake struck Japan, prompting a megaquake advisory for Hokkaido.",
+  "topic": "Japan 7.4 earthquake Hokkaido",
   "waves": []
  },
  "japan-hokkaido-7-4-earthquake-megaquake-advisory": {
@@ -4796,8 +4832,8 @@
   "first": "2026-12-18T19:16:04+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
-  "next": "Further NTSB investigative updates",
-  "next_date": "2027-01-15",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB reports that the Learjet that crashed and killed 9 people in Florida dropped over 50,000 feet a minute.",
   "topic": "Learjet fell 50000 feet per minute NTSB",
@@ -4824,6 +4860,18 @@
   "niche": "FLIGHT",
   "one_line": "Investigators confirmed that one blackbox was damaged and one was removed from the wreckage of the fatal Learjet crash.",
   "topic": "Learjet blackbox recovery and investigation",
+  "waves": []
+ },
+ "learjet-crash-final-moments-ntsb": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T15:09:50+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
+  "next": "NTSB voice recorder transcript release",
+  "next_date": "2027-01-20",
+  "niche": "FLIGHT",
+  "one_line": "A preliminary NTSB report detailed the final moments of a fatal Learjet crash, indicating pilots ignored severe storm warnings.",
+  "topic": "Preliminary NTSB report details final moments fatal Learjet crash",
   "waves": []
  },
  "learjet-crash-ntsb-preliminary-report": {
@@ -4866,8 +4914,8 @@
   "first": "2026-12-18T15:09:50+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
-  "next": "Expanded investigative findings",
-  "next_date": "2027-01-15",
+  "next": "NTSB preliminary report release",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "A preliminary NTSB report details the final moments of the fatal Learjet 60 crash as pilots allegedly ignored storm warnings.",
   "topic": "Preliminary NTSB report fatal Learjet 60 crash",
@@ -4924,6 +4972,18 @@
     "what": "An NTSB preliminary report revealed that Learjet pilots ignored repeated severe weather warnings and entered a 50,000-feet-per-minute nosedive before the fatal Florida crash."
    }
   ]
+ },
+ "learjet-florida-crash-50000-feet-minute": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T19:16:04+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
+  "next": "NTSB preliminary accident report",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "The NTSB reported that the Learjet that crashed and killed 9 people in Florida plunged at a staggering rate of over 50,000 feet per minute.",
+  "topic": "Learjet 9 dead Florida crash 50000 feet per minute NTSB",
+  "waves": []
  },
  "learjet-florida-crash-ntsb": {
   "added": "2026-12-18T13:35:33+00:00",
@@ -6490,6 +6550,18 @@
    }
   ]
  },
+ "oklahoma-apartment-fire-dog-rescue": {
+  "added": "2026-12-19T13:52:24+00:00",
+  "first": "2026-12-18T21:39:56+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5",
+  "next": "Cause of fire investigation",
+  "next_date": "2026-12-22",
+  "niche": "BIG",
+  "one_line": "Dramatic drone video captured firefighters rescuing a woman and her dog from fast-moving flames at an Oklahoma apartment complex.",
+  "topic": "Drone video shows Oklahoma apartment fire rescue woman dog",
+  "waves": []
+ },
  "oklahoma-apartment-fire-rescue-drone": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T21:39:56+00:00",
@@ -6615,7 +6687,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -6645,7 +6717,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -6706,7 +6778,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -6729,7 +6801,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "next": "Reopening of eastbound lanes",
   "next_date": "2026-12-21",
   "niche": "ENG",
@@ -6782,7 +6854,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -6792,7 +6864,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -6812,9 +6884,9 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
-  "next": "FAA audit results and further disciplinary actions",
-  "next_date": "2027-01-15",
+  "last_check": "2026-12-19T13:52:24+00:00",
+  "next": "Official NTSB findings on controller actions",
+  "next_date": "2027-02-15",
   "niche": "FLIGHT",
   "one_line": "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead",
   "ours": true,
@@ -6905,15 +6977,24 @@
     "size": 7,
     "tg": "2026-12-19T07:44:15+00:00",
     "what": "Two LaGuardia air traffic controllers were suspended after leaving the tower early prior to the deadly Air Canada Express crash."
+   },
+   {
+    "at": "2026-12-19T13:52:24+00:00",
+    "headline": "2 LaGuardia controllers were suspended, not fired, for leaving early before crash, AP source says",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelBWTVlJVWNlaXVUSmlWT2tMOC0wNU1jQTBzT1JpMW5LaERTN3dNZ2NzRnpsQTBJNmwyR05uc016aEtzZGRNbHN5Y0xxaF9NbDFzVndncWZKU2RmVWt4RW45Q0FnSFhyWG1nUEh4ZkNCTmI5S3B2YUxHWXV0TEd1cDRB?oc=5",
+    "outlets": 5,
+    "size": 6,
+    "what": "Two air traffic controllers who left the tower early before the deadly LaGuardia crash were suspended rather than fired."
    }
   ]
  },
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
-  "next": "Filing of the official lawsuit in court",
-  "next_date": "2027-01-10",
+  "last_check": "2026-12-19T13:52:24+00:00",
+  "next": "NTSB docket release or final accident report",
+  "next_date": "2027-06-01",
   "niche": "FLIGHT",
   "one_line": "Learjet 60 crash near Greenacres, Palm Beach County, 9 dead, NTSB investigation",
   "ours": true,
@@ -7002,13 +7083,23 @@
     "size": 8,
     "tg": "2026-12-19T07:44:15+00:00",
     "what": "The legal team representing the Austin family announced plans to file a lawsuit following the NTSB preliminary report on the Florida Learjet 60 crash."
+   },
+   {
+    "at": "2026-12-19T13:52:24+00:00",
+    "headline": "The NTSB's preliminary report details the Florida Learjet 60 crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEVCN1F4YTVrQUE0UVV1YUljTW9hbEwxVl9xNGN2aFhlSWxkNGhxNVRtcF9lZE5OSldmdFBOWWtVN2ptMTM3NVg3VkdYbVgyNGlnamNDQ0htbFhHWENvY0RHaUJPaXJCYm9SYTFiTWw0ZkFIU2ZhRjJXeU1aYjRhbl9MNXQ5UUFSNkh1SlNB?oc=5",
+    "outlets": 3,
+    "size": 5,
+    "tg": "2026-12-19T13:52:24+00:00",
+    "what": "The NTSB released its preliminary report detailing the fatal Learjet 60 crash in Greenacres, Florida."
    }
   ]
  },
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "niche": "ENG",
   "one_line": "grain silo explosion in Maine",
   "ours": true,
@@ -7081,7 +7172,7 @@
  "our-tom-boy-1880": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-19T07:44:15+00:00",
+  "last_check": "2026-12-19T13:52:24+00:00",
   "next": "Further underwater footage and exploration of the wreck",
   "next_date": "2027-01-05",
   "niche": "BOAT",
@@ -8101,12 +8192,12 @@
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-19T09:59:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
-  "next": "Starship Flight 16 launch",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
+  "next": "Starship Flight 16 launch attempt",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX prepares for Starship Flight 16 featuring a historic double booster catch attempt in Florida.",
-  "topic": "SpaceX Starship Flight 16 double catch attempt",
+  "one_line": "SpaceX prepared for Starship Flight 16, attempting a historic double-tower rocket catch test this weekend.",
+  "topic": "SpaceX Starship flight 16 double catch launch weekend",
   "waves": []
  },
  "spacex-starship-flight-16-preparations": {
@@ -8560,8 +8651,8 @@
   "first": "2026-12-19T00:21:00+00:00",
   "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
-  "next": "NTSB hearing and final report vote",
-  "next_date": "2027-05-19",
+  "next": "NTSB board meeting",
+  "next_date": "2027-05-15",
   "niche": "FLIGHT",
   "one_line": "The NTSB sets a date in May to vote on the probable cause of the deadly UPS plane crash that killed 15.",
   "topic": "NTSB vote on UPS plane crash cause",
