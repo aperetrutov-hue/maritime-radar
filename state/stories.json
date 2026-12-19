@@ -5029,19 +5029,26 @@
   "breaking": false,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "Man charged with impaired driving causing death after fatal collision"
+   "Man charged with impaired driving causing death after fatal collision",
+   "Man charged with impaired driving over fatal collision in September"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T11:55:32+00:00",
+  "last_seen": "2026-12-19T22:38:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaW5QcmxJVkp6ZVpQUkI3VjU2VVZ4b3A5U3c3Q29jUEhpRHJneVFLTmJOWFVWcC15cVljR0RodUZUWm9wdzF6WU1jUTV1SDRlVEt0a1dUbkVFOU9UTXVuNjJSa3RRNUZVb3YtV1dOZ3RRM2EyMEJHS0M1T2lZay0wX0xlaw?oc=5",
-   "published": "2026-12-18T23:21:07+00:00",
-   "title": "Man charged with impaired driving causing death after fatal collision"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RV2hpMnZycVlobUlwczBjWmZTUXRkSi1rZVA5dEpvZUpQRm5sRlg3cHN1elpmajQxajBNdThSLXgwZFVPU0g0MFhiTThqN09GR2JwN0VDQkJ2UWF3WjlDWDB0SDh3MmI0ZHZUNnpkQXNNOGk1ckQ0Rk9EdlRVTW8?oc=5",
+   "published": "2026-12-19T22:11:36+00:00",
+   "title": "Man charged with impaired driving over fatal collision in September"
   },
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaW5QcmxJVkp6ZVpQUkI3VjU2VVZ4b3A5U3c3Q29jUEhpRHJneVFLTmJOWFVWcC15cVljR0RodUZUWm9wdzF6WU1jUTV1SDRlVEt0a1dUbkVFOU9UTXVuNjJSa3RRNUZVb3YtV1dOZ3RRM2EyMEJHS0M1T2lZay0wX0xlaw?oc=5",
   "names": [],
   "one_line": "A man was charged with impaired driving causing death after a fatal collision.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-19T22:11:36+00:00",
+    "source": "Yahoo News Canada",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
    "Yahoo News Canada"
@@ -20408,6 +20415,33 @@
   "title": "Lawyer for 15-year-old girl charged in Jacky Liang subway killing blames chef for his own murder",
   "topic": "Subway killing trial defense",
   "us": true
+ },
+ "jalpaiguri-dense-fog-road-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T22:38:45+00:00",
+  "headlines": [
+   "WB: Two medical college doctors die in road accident amid dense fog in Jalpaiguri"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T22:38:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSkZ0WlpQemd2V2RhSTh1N1V0SVNUdE0tdk40MVB1ckFqeFAyaU05T25zdEE1UEtuaF9mOVRUbmt2OXFvUmtrT2piMzRTM0xaZlNndUtRN0M1Q2l6bzdVNlhpa09zVS1sZXhlLTFwRGhzZm51RzBUSkk5eVJMaXpEZjJPRGkxd3FNcHFYN01KN0ctbzAzblhpbkh6WTJlX2VGZ3R4WktkdDVCN0RaT0EyLWtIUHo2X3AwOHAtaWdKd3FhNEhIMW0wMnpqNE1ZZkJrM1FhaDZEdWNoZkc1RWc?oc=5",
+   "published": "2026-12-19T03:41:00+00:00",
+   "title": "WB: Two medical college doctors die in road accident amid dense fog in Jalpaiguri"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSkZ0WlpQemd2V2RhSTh1N1V0SVNUdE0tdk40MVB1ckFqeFAyaU05T25zdEE1UEtuaF9mOVRUbmt2OXFvUmtrT2piMzRTM0xaZlNndUtRN0M1Q2l6bzdVNlhpa09zVS1sZXhlLTFwRGhzZm51RzBUSkk5eVJMaXpEZjJPRGkxd3FNcHFYN01KN0ctbzAzblhpbkh6WTJlX2VGZ3R4WktkdDVCN0RaT0EyLWtIUHo2X3AwOHAtaWdKd3FhNEhIMW0wMnpqNE1ZZkJrM1FhaDZEdWNoZkc1RWc?oc=5",
+  "names": [],
+  "one_line": "Two medical doctors died in a road accident amid dense fog in Jalpaiguri.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "ANI News"
+  ],
+  "title": "WB: Two medical college doctors die in road accident amid dense fog in Jalpaiguri",
+  "topic": "jalpaiguri fog road accident",
+  "us": false
  },
  "jam-cruise-schedule-announcement": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -27,6 +27,20 @@
    "story": "coast-guard-cocaine-seizure-pacific",
    "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "jalpaiguri-dense-fog-road-accident",
+   "title": "WB: Two medical college doctors die in road accident amid dense fog in Jalpaiguri",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "canada-impaired-driving-fatal-collision",
+   "title": "Man charged with impaired driving over fatal collision in September",
+   "us": false
   }
  ],
  "morning_sent": false,
