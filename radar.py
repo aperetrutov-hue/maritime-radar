@@ -1163,7 +1163,8 @@ def run_world(send=True, force=False):
     n_upd = lambda: sum(1 for k_ in set(sent_today) if k_ in stories and is_today(stories[k_].get("update_sent")))
     recent_sent = [s for s in stories.values() if s.get("sent") and NOW - parse(s["sent"]) < timedelta(hours=72)]
     ready = []
-    sd = sent_devs()  # everything already sent, under any key (first alerts, updates, follow-ups)
+    try: sd = sent_devs()  # everything already sent, under any key (first alerts, updates, follow-ups)
+    except Exception as ex: print("sent_dev failed (alerts go on without it):", repr(ex)); sd = []
     for key, s in stories.items():
         if not eligible(s) or key in sent_keys and not s.get("sent"): continue
         if not tg_niche_ok(s.get("niche"), s.get("size", 0)): continue  # Telegram: our channels' niches only (2026-12-15)
@@ -1179,14 +1180,18 @@ def run_world(send=True, force=False):
         elif any(o is not s and o.get("niche") == s.get("niche") and same_story(
                 " ".join([s.get("topic", ""), s.get("title", "")]), o, need=3) for o in recent_sent):
             s["dup_of_sent"] = True; continue  # the AI gave a sent event a new key: never send it twice
-        ev = dedupe.make(key, s.get("niche"), "update" if s.get("sent") else "event", s.get("one_line"), s.get("topic"),
-                         s.get("one_line"), iso(NOW))
-        if s.get("sent"):  # an UPDATE repeats nothing that went out as a follow-up in the last 24 h
-            if any(NOW - parse(d_["at"]) < timedelta(hours=24) and (d_["key"] == key or dedupe.same_event(ev, d_))
-                   for d_ in sd if d_.get("src") != "first"): continue
-        else:  # operator 2026-12-19: the same NTSB report came as a "new event" under new keys; same event + same news = sent
-            why, _ = dedupe.find_dup(ev, sd, NOW, days=W.get("followup_dedupe_days", 7), strict=True)
-            if why: s["dup_of_sent"] = True; s["dup_why"] = why; continue
+        try:  # a fault in this check must never stop an alert: on any error the event goes on as before
+            ev = dedupe.make(key, s.get("niche"), "update" if s.get("sent") else "event", s.get("one_line"), s.get("topic"),
+                             s.get("one_line"), iso(NOW))
+            if s.get("sent"):  # an UPDATE repeats nothing that went out as a follow-up in the last 24 h
+                rep_ = any(NOW - parse(d_["at"]) < timedelta(hours=24) and (d_["key"] == key or dedupe.same_event(ev, d_))
+                           for d_ in sd if d_.get("src") != "first")
+            else:  # operator 2026-12-19: the same NTSB report came as a "new event" under new keys; same event + same news = sent
+                rep_, _ = dedupe.find_dup(ev, sd, NOW, days=W.get("followup_dedupe_days", 7), strict=True)
+                if rep_: s["dup_of_sent"] = True; s["dup_why"] = rep_
+        except Exception as ex:
+            print("dedupe check failed for", key, repr(ex)); rep_ = None
+        if rep_: continue
         huge = s["size"] >= 9 or s.get("proven")
         need = 0 if s.get("proven") and s["size"] >= 8 else W.get("min_outlets_huge", 4) if huge \
             else W.get("min_outlets_8", 6) if s["size"] >= 8 else W.get("min_outlets", 8)
@@ -1215,9 +1220,11 @@ def run_world(send=True, force=False):
             print("WOULD SEND:\n" + re.sub(r"<[^>]+>", "", text) + "\n"); sent_today.append(key); continue
         if tg(text, preview=True):
             this_run.append(s)
-            sd.append(dict(dedupe.make(key, s.get("niche"), "update" if upd else "event", s.get("one_line"), s.get("topic"),
-                                       s.get("one_line"), iso(NOW)), src="update" if upd else "first"))
-            save("sent_dev.json", sd)
+            try:
+                sd.append(dict(dedupe.make(key, s.get("niche"), "update" if upd else "event", s.get("one_line"), s.get("topic"),
+                                           s.get("one_line"), iso(NOW)), src="update" if upd else "first"))
+                save("sent_dev.json", sd)
+            except Exception as ex: print("sent_dev save failed:", repr(ex))
             if upd: s["update_sent"] = iso(NOW)
             else:
                 s["sent"] = iso(NOW)
