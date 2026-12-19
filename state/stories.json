@@ -28364,20 +28364,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T16:08:48+00:00",
+  "brk_at": "2026-12-19T19:14:01+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
    "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
    "Four tourists, including two children, die in bus-tanker collision: Over 20 injured; locals hear screams an...",
-   "Two killed in bike-tanker crash"
+   "Two killed in bike-tanker crash",
+   "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T18:34:44+00:00",
+  "last_seen": "2026-12-19T19:14:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzBlN05mbDBZLWg5TWlRSnpBaWlUblBKR1IwSlRBdlRJUkZqaDBkblkxdjUzeXZsMXZMbU9xdElrTXk5d2d0RXcxTTJZa3FId2ltcjBPSXNVeTY0YnJfSlNtdFhuTFdSTGhxVGlhTTdjNWxYU3ZiYjNfbjgtNDdnU1Bla3IyZ0dOLWRIclpFcVV6U3VCek1PODdjYTRqanVfTlJUazFaYWpycWvSAbABQVVfeXFMUDlBZDgxQW1CM3pFaUpBanNudmNoYWdINW1sSTFfelhzMHNhSE4wOEdKLXJkZ3lNc3ItekdmakhDamp6eEJQWmtMaVdQOGtud3Jpa2pqUE1ERjY0Mi1iVkREUzBWX0hSTGVVU0toTkNjcnZiYjNtT2s2eG1Gb3QtZXRxN3dldkVqeG0wR0NleVRReUVjMW5fMFU3amp0ZVN1Y3c4TlZlMWhpeHRHYUxhNFI?oc=5",
-   "published": "2026-12-19T18:03:00+00:00",
-   "title": "Two killed in bike-tanker crash"
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObnR2LWJSeWljbjlPUGJDc0UwLXhBWFg5dXNqeUh6WTZBc2VaYWpBbkhYY1hBVzRZQmZOUUpuNU9Cbm9yX01hQ1ZGeTFrU0NMNGhJN0M4eXpOOEllMWVJR05ZQmtVLVZlSUtnR3Q2WkdIMVhXWF9QeTRxUHlqckxVdXl4Qi1GLUdiNGxrUy1VdVVmYTNQVk1scGZwdHd2d1pRYkE5dndYNkJYVFVrRkpCZHI5T2ZRMGVCcmNsTENkNmNsbndZdzUzRlRNRlNVek1pemx0YzBtMXBHWEF4SERvakxkd0ljMmtTYW82bWNFQUtUZw?oc=5",
+   "published": "2026-12-19T19:07:39+00:00",
+   "title": "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur"
   },
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ293OUl4WnpEVGxEWEhUUVZCWkdaUnQzQnhRUTNld29sMDh1d2JzV1h3bUhEZzlvWDdhbi1JOHowY3N5eFlwblpvZU5Wd3VnZjJsbWxFVmRFcWhyME9FX243YmV5SUR6WnRPX3l0QmNudEd0b3NKYm12V1FrNWpMR2xncFJNbmdmQlhWVmZuVnJ2cWlwS2xDTk9USDQzQWF3dGItcnZmRlBFdVE5VWNMaE1sVHc3R2liOXBhYzFEcnRySGxuS1RoUXdmWWY2bTd0MmZvMVFVOWY1UQ?oc=5",
   "names": [],
@@ -28397,13 +28398,19 @@
     "published": "2026-12-19T18:03:00+00:00",
     "source": "The Times of India",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T19:07:39+00:00",
+    "source": "Dailyhunt",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "First India",
    "Bhaskar English",
-   "The Times of India"
+   "The Times of India",
+   "Dailyhunt"
   ],
   "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
   "topic": "Tourist bus tanker collision",

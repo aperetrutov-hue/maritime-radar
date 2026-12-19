@@ -1,5 +1,5 @@
 {
- "ai_calls": 403,
+ "ai_calls": 404,
  "alerts": [],
  "blocked": [
   {
@@ -2083,6 +2083,13 @@
    "story": "gladewater-early-morning-house-fire",
    "title": "2 dead after early morning house fire in Gladewater",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Rajasthan:4 killed, 27 injured as tourist bus collides with tanker in Nagaur",
+   "us": false
   }
  ],
  "morning_sent": true,
