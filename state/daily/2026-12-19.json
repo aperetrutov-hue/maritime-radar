@@ -1,5 +1,5 @@
 {
- "ai_calls": 426,
+ "ai_calls": 427,
  "alerts": [],
  "blocked": [
   {
@@ -2201,6 +2201,27 @@
    "story": "florida-plane-crash-ntsb-report",
    "title": "Wrong grease blamed in 2024 northern Sask. plane crash",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 52,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Lake Superior Shipwreck From 1880 Is Found Intact",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-windsor-rollover-crash",
+   "title": "Two people taken to the hospital after rollover crash in South Windsor, fire officials say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "austal-usa-usns-lansing-trials",
+   "title": "Austal USA’s final EPF, USNS Lansing, completes acceptance trials",
+   "us": true
   }
  ],
  "morning_sent": true,
