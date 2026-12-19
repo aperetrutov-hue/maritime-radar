@@ -1,5 +1,5 @@
 {
- "ai_calls": 294,
+ "ai_calls": 300,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Claims Hormuz Mine Strikes as Tanker Attacks Surge"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe"
   }
  ],
  "items": [
@@ -1212,6 +1217,27 @@
    "story": "fincantieri-us-navy-landing-ships",
    "title": "Italian Shipbuilder Fincantieri Secures $1.2 Billion Contract To Build 4 US Navy Landing Ships",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "naf-river-yaba-seizure",
+   "title": "7 Rohingyas held with yaba tablets worth Tk10cr in Naf River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "laguardia-airport-collision-timeline",
+   "title": "A timeline of the deadly LaGuardia Airport collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa dinghy wreck kills 15 migrants including seven children as two remain missing",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -1219,7 +1245,8 @@
   "virginia-rockslide-i64",
   "austin-family-lawsuit-florida-jet-crash",
   "japan-hokkaido-7-4-earthquake-megaquake-advisory",
-  "serbia-explosives-factory-blast-death-toll-16"
+  "serbia-explosives-factory-blast-death-toll-16",
+  "lax-radar-outage-ground-stop"
  ],
  "yt_searches": 0
 }
