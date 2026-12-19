@@ -1,5 +1,5 @@
 {
- "ai_calls": 313,
+ "ai_calls": 318,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,21 @@
    "conf": 100,
    "reason": "Merchant ships struck by drones in a conflict zone off Romania",
    "title": "Three Merchant Ships Struck by Drones Off Romania as Tanker Captain Goes Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy's hypersonic missile destroyer USS Zumwalt enters the Pacific after transiting the Panama Canal"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on merchant ships in the Black Sea linked to the ongoing war in Ukraine.",
+   "title": "Drones struck three ships in the Black Sea; one was heading toward Izmail"
+  },
+  {
+   "conf": 100,
+   "reason": "Merchant ships hit by drones near Romania are directly tied to regional conflict risks.",
+   "title": "Three Merchant Ships Hit by Drones Off Romania Near Sulina Canal"
   }
  ],
  "items": [
@@ -1371,6 +1386,48 @@
    "score": 10,
    "story": "douglas-dc-7-history",
    "title": "Douglas DC-7 — History, Specs & Stories",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "auckland-dead-puppies-dumped",
+   "title": "‘Beyond comprehension’: dead puppies dumped by Auckland motorway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-behind-the-scenes-retrospective",
+   "title": "Titanic After 29 Years: Behind-the-Scenes Secrets, Cast Choices, On-Set Chaos and 11 Oscar Wins",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "luigi-mangione-sentencing-brian-thompson",
+   "title": "At Luigi Mangione’s Sentencing, Brian Thompson’s Mother Recalled the Text She Sent Her Son the Morning He Was Killed",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "29 Years Ago Today, One of the Highest-Grossing Movies Ever Hit Theaters—And Celine Dion's Song Became an Instant Classic",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "canada-impaired-driving-fatal-collision",
+   "title": "Man charged with impaired driving causing death after fatal collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
    "us": false
   }
  ],

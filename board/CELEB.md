@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 13:26 Vilnius
+# News board — Sat 19 Dec 13:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,10 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 19 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
 - **61** 🇺🇸 **Michael Durrell death** — Beverly Hills 90210 actor Michael Durrell dies at age 87 from pneumonia.
   - Angle: Beverly Hills 90210 Star Michael Durrell Dead at 87 · Show: photos
-  - 122 outlets · first report 41 h ago · YT best: Entertainment Tonight 51K in 17.7h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
-- **57** 🇺🇸 **Michael Durrell death at 87** — Beloved 'Beverly Hills, 90210' and 'Matlock' actor Michael Durrell passes away in hospital at age 87.
-  - Angle: Beverly Hills, 90210 and Matlock Star Michael Durrell Dead at 87 · Show: actor throwback photos
-  - 62 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJanpmLVNLcFZlQXVRX1l3MUJZTEtjNkFZcklmTFMxMVhyTEpFekdnN3ctNGI2VjRTYjg5aXE0dV9FTDhqTHZJcGQyT0tGR0d4VS1qSzlnaEVmbVVYUTBEZllvRlJxTzgwWG9Udll2a0hTZ3YxbzFUMURRSENSalF4Qm1samFIYkRfWW9IUGxoU0ZyRi1xMml0bUM1SXo0d0t2Y25hZVBQNTh1RW9tMW1tTGFEVEdPa1VsLVR4RmM?oc=5)
+  - 122 outlets · first report 42 h ago · YT best: Entertainment Tonight 51K in 17.7h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
 - **57** 🇺🇸 **Beverly Hills 90210 actor Michael Durrell dies at 87** — Michael Durrell, known for his role in 'Beverly Hills, 90210', dies at age 87 from pneumonia as co-stars pay tribute.
   - Angle: 'Beverly Hills, 90210' Actor Michael Durrell Dies at 87 of Pneumonia as Tributes Pour In · Show: actor throwback photos
   - 35 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
@@ -29,22 +26,28 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 26 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **55** 🇺🇸 **Nicole Cerro death** — Blue Bloods makeup artist Nicole Cerro has died at age 37 following a battle with breast cancer, prompting tributes from Donnie Wahlberg and other stars.
   - Angle: Donnie Wahlberg Mourns Death Of Blue Bloods Makeup Artist Nicole Cerro · Show: photos of makeup artist
-  - 3 outlets · first report 19 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
-- **51** 🎥 **Burna Boy Lagos police viral gun video summons** — Lagos police summoned musician Burna Boy following a viral video showing him with a suspected firearm.
-  - Angle: Lagos Police Summon Burna Boy Over Viral Firearm Video · Show: viral firearm video · Next: Police questioning update
-  - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
+  - 3 outlets · first report 20 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
+- **55** 🇺🇸 **Scrubs actor Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested in Los Angeles on suspicion of domestic violence.
+  - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor mugshot photos · Next: Court arraignment appearance
+  - 4 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+- **53** 🇺🇸 **Michael Durrell death at 87** — Beloved 'Beverly Hills, 90210' and 'Matlock' actor Michael Durrell passes away in hospital at age 87.
+  - Angle: Beverly Hills, 90210 and Matlock Star Michael Durrell Dead at 87 · Show: actor throwback photos
+  - 62 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJanpmLVNLcFZlQXVRX1l3MUJZTEtjNkFZcklmTFMxMVhyTEpFekdnN3ctNGI2VjRTYjg5aXE0dV9FTDhqTHZJcGQyT0tGR0d4VS1qSzlnaEVmbVVYUTBEZllvRlJxTzgwWG9Udll2a0hTZ3YxbzFUMURRSENSalF4Qm1samFIYkRfWW9IUGxoU0ZyRi1xMml0bUM1SXo0d0t2Y25hZVBQNTh1RW9tMW1tTGFEVEdPa1VsLVR4RmM?oc=5)
+- **51** 🎥 **Burna Boy Lagos police viral gun video** — Lagos police summoned Nigerian singer Burna Boy following a viral video showing him with a suspected firearm.
+  - Angle: Lagos Police Summon Burna Boy Over Viral Video Featuring Suspected Firearm · Show: viral gun video · Next: Police interview outcome
+  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
 - **51** 🇺🇸 **Hans Beimler Star Trek producer death** — Hans Beimler, veteran writer and producer for 'Star Trek: The Next Generation' and 'Deep Space Nine', has died at age 73.
   - Angle: ‘Star Trek: The Next Generation’ and ‘Deep Space Nine’ Producer Hans Beimler Dead at 73 · Show: portrait photos
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
 - **51** 🇺🇸 **Pat Vegas death at 85** — Pat Vegas, bassist and singer of the band Redbone known for 'Come and Get Your Love', dies at the age of 85.
   - Angle: Pat Vegas Dies: Redbone Singer and Bassist Was 85 · Show: archive performance photos · Next: Memorial or tribute announcements
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
+- **49** 🇺🇸 **Michael Durrell death at 87** — 'Beverly Hills, 90210' actor Michael Durrell dies at age 87 from pneumonia, prompting tributes from co-stars.
+  - Angle: 'Beverly Hills, 90210' Actor Michael Durrell Dies at 87 of Pneumonia · Show: actor photos
+  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
 - **49** 🇺🇸 **Pat Vegas death** — Redbone bassist and singer Pat Vegas, famous for the hit 'Come and Get Your Love', passes away at age 85.
   - Angle: Pat Vegas, Redbone 'Come and Get Your Love' Singer, Dies at 85 · Show: archive photos
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
-- **49** 🇺🇸 **Michael Durrell death at 87** — 'Beverly Hills, 90210' actor Michael Durrell dies at age 87 from pneumonia, prompting tributes from co-stars.
-  - Angle: 'Beverly Hills, 90210' Actor Michael Durrell Dies at 87 of Pneumonia · Show: actor photos
-  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
 - **49** 🇺🇸 **Pat Vegas Redbone singer death at 85** — Pat Vegas, bassist and singer of the Native American rock band Redbone, passes away at the age of 85.
   - Angle: Pat Vegas Dies: Redbone 'Come and Get Your Love' Singer Was 85 · Show: musician photos
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
