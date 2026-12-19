@@ -2207,21 +2207,6 @@
   "alts": [
    [
     "50000",
-    "doomed",
-    "feet",
-    "minute",
-    "plunged",
-    "rate"
-   ],
-   [
-    "50000",
-    "crashing",
-    "feet",
-    "minute",
-    "plunged"
-   ],
-   [
-    "50000",
     "apart",
     "broke",
     "feet",
@@ -2535,6 +2520,20 @@
     "apart",
     "broke",
     "private"
+   ],
+   [
+    "ignored",
+    "storm",
+    "warning"
+   ],
+   [
+    "controller",
+    "doomed",
+    "severe",
+    "traffic",
+    "turbulence",
+    "warned",
+    "weather"
    ]
   ],
   "at": "2026-12-16T20:44:43+00:00",

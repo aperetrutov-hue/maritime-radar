@@ -1,5 +1,5 @@
 {
- "ai_calls": 427,
+ "ai_calls": 432,
  "alerts": [],
  "blocked": [
   {
@@ -2221,6 +2221,13 @@
    "score": 25,
    "story": "austal-usa-usns-lansing-trials",
    "title": "Austal USA’s final EPF, USNS Lansing, completes acceptance trials",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 62,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "A Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
    "us": true
   }
  ],
