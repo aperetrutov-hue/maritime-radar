@@ -1,5 +1,5 @@
 {
- "ai_calls": 306,
+ "ai_calls": 307,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 100,
    "reason": "Directly addresses attacks on merchant vessels in waterways, tied to ongoing geopolitical conflicts.",
    "title": "Eight nations in Berlin urge halt to attacks on merchant vessels across three key waterways"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone strikes on commercial ships in the Black Sea area tied to the ongoing conflict.",
+   "title": "Drones Strike Three Ships Off Romania, Captain Missing"
   }
  ],
  "items": [
@@ -1312,6 +1317,27 @@
    "story": "coast-guard-cocaine-seizure-san-juan",
    "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "azamara-quest-suites-penthouse",
+   "title": "Azamara Quest Debuts New Penthouse Deck and 12 Luxury Suites in Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "scottish-family-musical-christmas-tree",
+   "title": "From The Titanic Era To 2026: How A Scottish Family Has Preserved Its Musical Christmas Tree For 116 Years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "INS Ikshak and P-8I aircraft help Mauritius record biggest maritime Crystal Meth bust in Indian Ocean",
+   "us": false
   }
  ],
  "morning_sent": true,
