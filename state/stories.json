@@ -10506,44 +10506,6 @@
   "topic": "Cumberland Fire Trail Santa mailbox",
   "us": true
  },
- "cyprus-ferry-capsizes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T11:38:10+00:00",
-  "brk_score": 50,
-  "eff": 12,
-  "first_seen": "2026-12-12T00:40:56+00:00",
-  "headlines": [
-   "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
-   "10 People Rescued After 36 Hours at Sea"
-  ],
-  "hot": "cyprus-ferry-capsizes",
-  "last_seen": "2026-12-12T11:38:10+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xbjh0bEZPZUIyWDRGUkxzSTNxR2JPSWxaTlVmZzNJekdfRTJvUTVXYUV0dER0aEIwcUFBZzJNd0htUGpvREJTcEVwaEhNSzg?oc=5",
-   "published": "2026-12-12T11:34:09+00:00",
-   "title": "10 People Rescued After 36 Hours at Sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa19rRng3dkh2anczT016bkk3VzBDbXF6T1NzekViME5WNnBJVDVjRUlmNHVjOXlEaXhuRFZrYUhuUGVpN2M4RllJZl90SlVzUXhGM3ktcUFVdUtmT3hWQ0picW12cF8wMXk4OHpIYmFOdUF6OVlod1prekNTamoyNnJzZHRPWjRuNFc1NUdseDg2bGhMZ2o4d2hGQ3ZnRjdWT1dra2E2d9IBrAFBVV95cUxQUFE3WlA5c1FyUUYzMEYtYWl6N0VMRHRUdHZzWTY0RV9zM1daMld1YnVHT0NTYjhuMmNyVWs1WDdaY1NWMjFUUlI5a2tIemlQakc3d01oUXh4dFRCQngtTzNZaGJsdHh4dl9GUUdSZ3hKUDZXdGpFVHAzRmdXS1RwQzhMYnVUbUdtalowQk5zRjVFeDBFeWN5NWRzUE1UVDJ1TVRFcHZyaDZvSDRN?oc=5",
-  "names": [],
-  "one_line": "Eight people die after a ferry carrying 267 passengers capsizes off the coast of Cyprus.",
-  "recent": [
-   {
-    "published": "2026-12-12T11:34:09+00:00",
-    "source": "MTV Lebanon",
-    "trade": false
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "ABC News - Breaking News, Latest News and Videos",
-   "MTV Lebanon"
-  ],
-  "title": "8 dead after ferry carrying 267 passengers capsizes off Cyprus, officials say",
-  "topic": "Ferry capsizes off Cyprus",
-  "us": false
- },
  "daesan-port-cruise-tourism": {
   "alerted": null,
   "big_sent": false,
@@ -11833,6 +11795,33 @@
   "title": "Doordash Driver Arrested After Being Clocked at 100MPH With an 86-Year-Old Passenger",
   "topic": "Doordash driver arrested speeding",
   "us": true
+ },
+ "douglas-dc-7-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T11:45:53+00:00",
+  "headlines": [
+   "Douglas DC-7 — History, Specs & Stories"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T11:45:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FRGpuN0hYTlBlbmlTdndrY3YyTkNheW5oeFBhZkNocVBJUDNGU2JfWlpqM3BzUDQzTW9IaElJbTlwVjc5RWNKSkNORUNMM2JrMERHbw?oc=5",
+   "published": "2026-12-18T21:26:45+00:00",
+   "title": "Douglas DC-7 — History, Specs & Stories"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FRGpuN0hYTlBlbmlTdndrY3YyTkNheW5oeFBhZkNocVBJUDNGU2JfWlpqM3BzUDQzTW9IaElJbTlwVjc5RWNKSkNORUNMM2JrMERHbw?oc=5",
+  "names": [],
+  "one_line": "A historical overview detailing the design, specifications, and history of the Douglas DC-7 aircraft.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "MiGFlug"
+  ],
+  "title": "Douglas DC-7 — History, Specs & Stories",
+  "topic": "Douglas DC-7 aircraft history",
+  "us": false
  },
  "downtown-wilmington-property-crash": {
   "alerted": null,
@@ -14595,44 +14584,6 @@
   ],
   "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers",
   "topic": "Mississippi River maintenance tug",
-  "us": true
- },
- "four-seasons-miami-cruise-sint-maarten": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-12T00:40:56+00:00",
-  "headlines": [
-   "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
-   "Ambassador Reveals Ambella’s Maiden Season"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T11:38:10+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/ambassador-reveals-ambellas-maiden-season/",
-   "published": "2026-12-12T11:11:59+00:00",
-   "title": "Ambassador Reveals Ambella’s Maiden Season"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmFoTDI0LUdlRmRXRjZnTE94d09ZUjM3d2lVRk5SZk5Yd1d1OXRQdW94V0locjdoejJ4akpnaDVoZWR1cGZTUG16TEtaMWJpWnk5S2tWd0NwRjFrQ1AyTjJya1lNSjRUQWltZnRtV28xaUU0WE15R1g0WC12WDFSdXRXTEhyRUVqY3dQUnRQVTA?oc=5",
-  "names": [
-   "Four Seasons I"
-  ],
-  "one_line": "The Four Seasons I cruise from Miami ends early in Sint Maarten.",
-  "recent": [
-   {
-    "published": "2026-12-12T11:11:59+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "deeparrival.com",
-   "Cruise Industry News"
-  ],
-  "title": "Four Seasons I’s Dec. 20 Miami Cruise Ends in Sint Maarten",
-  "topic": "Four Seasons cruise itinerary",
   "us": true
  },
  "foxconn-nvidia-chip-theft-probe": {
@@ -26765,6 +26716,33 @@
   ],
   "title": "Mobile measles vaccination clinic to make stop in Halifax County",
   "topic": "Mobile measles vaccination clinic",
+  "us": true
+ },
+ "modesto-electric-motorbike-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-19T11:45:53+00:00",
+  "headlines": [
+   "Kid on electric motorbike suffers major injuries after Modesto collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T11:45:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjNldGU2SW1weHJwUzZwR1dHd3FSbldWUWRlZTNoRDhjT2ZRMXlFWS1uQjMxXzdmam5Dc3J6Tk1ZcmRQYXFuSmMyMzR4NkZYbDFiS09DODYwYlpZVE9NQTdaenFKcjFrNTFIX2ktcy05M2R2NnkyRTdHd3U0Zi1oa1FvYWZLdzlKLXV2cHZFMzdsZW11bWsxRnR1X2JkUmZFNTBVZGRDdzVtQzl3TUR6MHA1QzdDTnpCdFVnb3plaE5QWF9fS25EbTYtSEh6NGlxd0E?oc=5",
+   "published": "2026-12-18T23:17:12+00:00",
+   "title": "Kid on electric motorbike suffers major injuries after Modesto collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjNldGU2SW1weHJwUzZwR1dHd3FSbldWUWRlZTNoRDhjT2ZRMXlFWS1uQjMxXzdmam5Dc3J6Tk1ZcmRQYXFuSmMyMzR4NkZYbDFiS09DODYwYlpZVE9NQTdaenFKcjFrNTFIX2ktcy05M2R2NnkyRTdHd3U0Zi1oa1FvYWZLdzlKLXV2cHZFMzdsZW11bWsxRnR1X2JkUmZFNTBVZGRDdzVtQzl3TUR6MHA1QzdDTnpCdFVnb3plaE5QWF9fS25EbTYtSEh6NGlxd0E?oc=5",
+  "names": [],
+  "one_line": "A child on an electric motorbike suffered major injuries after a collision in Modesto.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Kid on electric motorbike suffers major injuries after Modesto collision",
+  "topic": "Modesto electric motorbike crash",
   "us": true
  },
  "mol-wind-propulsion-bulk-carrier": {

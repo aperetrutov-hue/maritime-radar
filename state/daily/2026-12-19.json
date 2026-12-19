@@ -1,5 +1,5 @@
 {
- "ai_calls": 312,
+ "ai_calls": 313,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,26 @@
    "conf": 100,
    "reason": "Drone strikes on commercial ships in the Black Sea area tied to the ongoing conflict.",
    "title": "Drones Strike Three Ships Off Romania, Captain Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Fire Breaks Out on Second Violating Oil Tanker in East Hormuz Strait"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on commercial ships near NATO Black Sea coast",
+   "title": "Three Commercial Ships Hit by Drones Near NATO’s Black Sea Coast, Romania Scrambles F-16s"
+  },
+  {
+   "conf": 95,
+   "reason": "Oil tanker struck by projectile and sunk in high-risk maritime security waters off Djibouti",
+   "title": "No Filipino aboard ill-fated oil tanker struck off Djibouti – DMW\nBy Joyce Ann Rocamora \n\nMANILA – The Department of Migrant Workers (DMW) said on Saturday that no Filipino seafarers were aboard the ill-fated oil tanker MT Lilac when it was struck by an unidentified projectile off the coast of Djibouti. \n\nInitial reports indicate that 19 of the 23 people on board were safely brought ashore in Djibouti, while four remain missing. \n\nThe DMW, through the Seabased Accreditation Bureau, said it will continue to coordinate with the manning agency to verify details of the incident and closely follow the search efforts. \n\n“The department remains vigilant amid continuing maritime security concerns and is committed to safeguarding the lives and welfare of Filipino seafarers navigating high-risk waters,” it said. \n\nThe vessel was carrying 20 crew members and three armed security personnel when it sank on Dec. 16.\n\nThe Indian government later confirmed that 12 of the crew were Indian nationals, tw"
+  },
+  {
+   "conf": 100,
+   "reason": "Merchant ships struck by drones in a conflict zone off Romania",
+   "title": "Three Merchant Ships Struck by Drones Off Romania as Tanker Captain Goes Missing"
   }
  ],
  "items": [
@@ -1337,6 +1357,20 @@
    "score": 45,
    "story": "mauritius-crystal-meth-bust",
    "title": "INS Ikshak and P-8I aircraft help Mauritius record biggest maritime Crystal Meth bust in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "modesto-electric-motorbike-collision",
+   "title": "Kid on electric motorbike suffers major injuries after Modesto collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "douglas-dc-7-history",
+   "title": "Douglas DC-7 — History, Specs & Stories",
    "us": false
   }
  ],
