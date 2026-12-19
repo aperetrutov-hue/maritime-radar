@@ -1,5 +1,5 @@
 {
- "ai_calls": 254,
+ "ai_calls": 266,
  "alerts": [],
  "blocked": [
   {
@@ -834,6 +834,83 @@
    "score": 0,
    "story": "pistons-wizards-basketball",
    "title": "Pistons outlast Wizards in double-overtime thriller",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-iceberg-hull-damage",
+   "title": "Titanic Ocean 2027. Dubbed trailer",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa shipwreck kills at least 16 migrants, half of them children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "14 migrants drown in Lampedusa shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "higden-home-fire",
+   "title": "Drone video shows firefighters rescue woman and her dog from fast-moving flames",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "chapin-two-vehicle-crash",
+   "title": "Two-vehicle crash blocking road near Truist Bank, Chapin SC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "fedex-jet-miami-runway-overrun",
+   "title": "FedEx MD-11 Miami Overrun: NTSB Report",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "npfl-football-match",
+   "title": "Titanic as Rivers host Enyimba, Rangers face Pillars in NPFL",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "bernard-hill-obituary",
+   "title": "British actor Bernard Hill known for roles in Lord of the Rings, Titanic dies",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy and Mauritius Coast Guard Seize Record 360 kg Drugs at Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy and Mauritius Coast Guard Seize Record Drug Haul at Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-iceberg-hull-damage",
+   "title": "29 Years Later, Jack's Titanic Line On Life Remains The Greatest Quote In Movie History",
    "us": true
   }
  ],

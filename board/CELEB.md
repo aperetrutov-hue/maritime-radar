@@ -1,17 +1,17 @@
-# News board — Sat 19 Dec 10:50 Vilnius
+# News board — Sat 19 Dec 11:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **82** 🇺🇸 📹 **Jacky Liang funeral service** — Funeral services are held in Brooklyn for Jacky Liang, the chef killed in a subway attack.
   - Angle: Live Coverage of Funeral for Brooklyn Chef Jacky Liang · Show: funeral service footage
-  - 4 outlets · first report 20 h ago · YT best: New York Post 128K in 2.2h · [news](https://youtu.be/Fi7P8cBVBFw)
+  - 4 outlets · first report 21 h ago · YT best: New York Post 128K in 2.2h · [news](https://youtu.be/Fi7P8cBVBFw)
 - **66** 🇺🇸 📹 **Avengers Doomsday movie reviews and release** — As 'Avengers: Doomsday' hits theaters, early reviews from critics worldwide reveal franchise-low scores alongside massive fan anticipation.
   - Angle: Global Critics Give New ‘Avengers: Doomsday’ Movie Franchise-Low Review Scores · Show: movie trailer clips and red carpet · Next: box office opening weekend results
-  - 3 outlets · first report 18 h ago · [news](https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html)
+  - 3 outlets · first report 19 h ago · [news](https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html)
 - **65** 🇺🇸 **Joy Behar leaves The View** — Joy Behar revealed plans to step down from her full-time role on 'The View' following a serious injury.
   - Angle: Joy Behar Reveals Plan to Step Down From The View · Show: photos
-  - 3 outlets · first report 16 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
+  - 3 outlets · first report 17 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
 - **61** 🇺🇸 **Michael Durrell death** — Actor Michael Durrell, known for his roles in Beverly Hills, 90210 and Matlock, has died at age 87.
   - Angle: Beverly Hills, 90210 and Matlock Star Michael Durrell Dead at 87 · Show: photos
   - 122 outlets · first report 39 h ago · YT best: Entertainment Tonight 51K in 17.7h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUxhaHhzQzdmSmRjOXpFaGthaERvRXVOUjFLZTlFUExTQ2xnN3RUN0ZxOGN3MDZGQzczbHBxTjlaSUswUGtXNlN2Y2NUUUZXdHpiM2liQmpRbHdBbHJoV2c0SlFRc1NnSENOYmNmRnBjMFp5NFdobTFRY2pZOXFPVWlkZ3FFa2NncVk4akY1cw?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzlOcml2OWRQS2cxWjhaZ0FCTER1ZWVYYld6QzktOTY5QTVTbkxLOENvaUluMFZtbjY5d2VaUVY1QnRvNjFtQVN1WHdwbFBHZFdkcEw5dEtrSDJqeENEUnRKMllYZTB4TWJIYnJ6ZW41c0YweFlDS3pYSl9zVHZEdlQ4WXhVanlPeXhZZ0hxeVFtWHFTVTFTQmRUZTV6WXdFZXNEaUhNMG5DM25EZ3lrV2N2YnNYZzQ?oc=5)
 - **51** 🇺🇸 **Michael Durrell death at 87** — Actor Michael Durrell, known for his roles in 'Beverly Hills, 90210' and 'Matlock', passes away at age 87 from pneumonia.
   - Angle: Michael Durrell, 'Beverly Hills, 90210' and 'Matlock' Actor, Dies at 87 · Show: actor throwback photos
-  - 30 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2RtemJlM0NBOXIwbjlVZFczaUVWYVdydmJHT0xqVDg0WFNHU2hjaUVfbTQyaGkxWWM3MnlQcmRmejNUZ3hfV0ZKYTdQZ2RWVHRWSGFodUp6UXJOWVI0WXo3RnJwVGJQeFd4MTh4ODdIVGlLTlRBWGV6SlNZTU9NNW1QS2liZVNrYjA5d1VmV2hIWlkyV3g0VnJHTnRDVnN2OVFkTk5mQnc?oc=5)
+  - 30 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2RtemJlM0NBOXIwbjlVZFczaUVWYVdydmJHT0xqVDg0WFNHU2hjaUVfbTQyaGkxWWM3MnlQcmRmejNUZ3hfV0ZKYTdQZ2RWVHRWSGFodUp6UXJOWVI0WXo3RnJwVGJQeFd4MTh4ODdIVGlLTlRBWGV6SlNZTU9NNW1QS2liZVNrYjA5d1VmV2hIWlkyV3g0VnJHTnRDVnN2OVFkTk5mQnc?oc=5)
 - **51** 🇺🇸 **Pat Vegas death Redbone** — Pat Vegas, co-founder of the Native American rock band Redbone and writer of 'Come and Get Your Love,' has died at age 85.
   - Angle: Pat Vegas, Redbone Co-Founder Behind 'Come and Get Your Love,' Dies at 85 · Show: archive photos
   - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXBwMlFtZXB2RmtLaTAzZWdjbG5jUEhIU2xNdnRoVFdTTW9feFlweUw5elBmVk9kX2IxVG01bGpUTGJCQVQ1bXJaTnhkeWtaWUo2blZ1THkyTkZ4ZW1zN3QxcjhhUzJRaDE2R3lldmN0ak9xM2ZIakxEaFNUaWh3c1g3ODlsT25mbHhGMUtNeE1oZUlFSjZCT2dCaWI2OG8?oc=5)
