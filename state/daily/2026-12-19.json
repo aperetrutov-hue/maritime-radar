@@ -1,5 +1,5 @@
 {
- "ai_calls": 300,
+ "ai_calls": 301,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe"
+  },
+  {
+   "conf": 100,
+   "reason": "Drones striking ships near the Sulina Canal is a direct military action connected to the war in Ukraine.",
+   "title": "Drones Strike Three Ships Off Romania Near Sulina Canal"
+  },
+  {
+   "conf": 70,
+   "reason": "The historical retrospective explicitly references a nation at war during Christmas.",
+   "title": "HOLY COW! HISTORY | A surprise Christmas visitor for a nation at war"
   }
  ],
  "items": [
@@ -1237,6 +1247,27 @@
    "score": 45,
    "story": "lampedusa-migrant-shipwreck-dec-2026",
    "title": "Lampedusa dinghy wreck kills 15 migrants including seven children as two remain missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "historic-shipwreck-oil-pollution",
+   "title": "How El Niño may have turned a 73-year-old shipwreck into a threat to hundreds of birds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sea-lion-california-highway",
+   "title": "Sea lion lounges on couch after causing road closure on Northern California highway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-shipwreck-cooking-pot-bones",
+   "title": "In 2023, a Swedish auction buyer found a handwritten note inside a silver-plated teapot linking it to the",
    "us": false
   }
  ],
