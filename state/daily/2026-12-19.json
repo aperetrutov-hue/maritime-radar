@@ -1,5 +1,5 @@
 {
- "ai_calls": 298,
+ "ai_calls": 294,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,31 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: CRIMEAN BRIDGE HIT AGAIN: Night Drone Attack Halts Trains for Hours — Was the Rail Arch Damaged?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Expands Tanker Attacks Across Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to the ongoing war in Ukraine and its effects on Black Sea NATO members.",
+   "title": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to the ongoing Middle East conflict and Israeli settlements.",
+   "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news"
+  },
+  {
+   "conf": 95,
+   "reason": "Reports on shipping strikes related to geopolitical conflict involving Iran.",
+   "title": "Iran proves Trump wrong by hitting new record for shipping strikes: report"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to the sinking of a tanker off Djibouti linked to regional conflict attacks.",
+   "title": "DMW confirms no Filipino seafarers aboard oil tanker struck off Djibouti"
   }
  ],
  "items": [
@@ -1069,6 +1094,118 @@
    "score": 35,
    "story": "coast-guard-cocaine-seizure-san-juan",
    "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "arkansas-river-gas-spill",
+   "title": "Oil company fined $65K after gas spills into Arkansas River in Pueblo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "qew-tanker-crash-diesel-spill",
+   "title": "Driver whose ‘brake-checking’ caused QEW tanker crash and 15,000-litre diesel spill awaits sentence",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "otjiwarongo-kalkfeld-road-collision",
+   "title": "Two lives lost in collision on Otjiwarongo-Kalkfeld road",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "channelview-fire-update",
+   "title": "Channelview Fire Update",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Helps Mauritius Intercept Drug Trafficking Vessel, Recovers Narcotics Worth Over Rs 500 Crore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India-Mauritius Joint Operation Rocks Drug Trafficking Network! 360 Kg Meth Seized",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy, Mauritius Coast Guard Seize Drugs Worth USD 100 Million",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kenya-meth-trafficking-conviction",
+   "title": "Kenyan court convicts six Iranians over $62m meth haul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gwadar-liquor-consignment-seizure",
+   "title": "Large liquor consignment seized during joint operation in Gwadar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy and Mauritius Coast Guard Seize 360 Kg of Suspected Drugs Worth Rs 1,050 Crore in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kenya-meth-trafficking-conviction",
+   "title": "Six Iranians found guilty of trafficking meth worth Sh8.2 billion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navys INS Ikshak Seizes 360 Kg Crystal Meth Worth Over ₹500 Crore In Joint Anti-Drug Operation Off",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sri-lanka-drug-smuggling-navy",
+   "title": "Navy steps up efforts to block drug trafficking routes into Sri Lanka",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Intercepts Drug Vessel off Mauritius; 4 Pakistanis Aboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "US Navy Receives Its Newest Virginia-Class Nuclear-Powered Submarine Arkansas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "fincantieri-us-navy-landing-ships",
+   "title": "Italian Shipbuilder Fincantieri Secures $1.2 Billion Contract To Build 4 US Navy Landing Ships",
    "us": true
   }
  ],
