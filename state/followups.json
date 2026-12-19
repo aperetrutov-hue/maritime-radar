@@ -160,11 +160,11 @@
   "first": "2026-12-18T15:09:17+00:00",
   "last_check": "2026-12-19T14:21:44+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5",
-  "next": "cleanup update",
-  "next_date": "2026-12-24",
+  "next": "VDOT progress update on I-64 reopening",
+  "next_date": "2026-12-23",
   "niche": "ROAD",
-  "one_line": "Virginia officials announce a $5 million repair plan and phased reopening timeline for Interstate 64 following the massive Afton Mountain rockslide.",
-  "topic": "I-64 Afton Mountain rockslide repairs and cost",
+  "one_line": "Virginia officials estimate I-64 rockslide repairs will cost $5 million with westbound closures lasting weeks.",
+  "topic": "I-64 Afton Mountain rockslide repairs",
   "waves": [
    {
     "at": "2026-12-19T14:21:44+00:00",
@@ -395,10 +395,10 @@
  "asansol-coal-mine-explosion": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-15T14:32:29+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1ZwekxudzhveGtaM1ZXQTItUXBZajdDd3FJTEpVelM4SUdmU2t3eC0tWnZpRnp3UnF1cWFua1BZX0ZaVThpWEFWenh0Yjc0aERGRWMwc0hMTU5qQlFacG9JVWZBQkJ4RDBiLWlmUk95MFZZUzR1Wmh1TjE0eDhtVjVodmJ3QTIyR1d5a1FQbw?oc=5",
-  "next": "Recovery of remaining trapped miners",
-  "next_date": "2026-12-20",
+  "next": "Official final report on the ventilation failure and cause",
+  "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "Rescuers face 720 meters of toxic passages and unbearable heat to reach 26 trapped miners after an explosion in Asansol, India.",
   "topic": "Asansol mine blast rescue efforts",
@@ -440,6 +440,16 @@
     "size": 8,
     "tg": "2026-12-18T01:23:45+00:00",
     "what": "The death toll from the Indian coal mine blast rises to 33 as tunnel expert Arnold Dix warns of ongoing risks."
+   },
+   {
+    "at": "2026-12-19T15:49:10+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "DW News. . The death toll after Sunday's blast at a coal mine in India's West Bengal has passed 40, with hopes of finding survivors fading. Rescue operations were suspended for several hours on Friday after a ventilation fan broke down, frustrating relatives outside waiting for news of their loved ones.\n#dwnews",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTmgtdWsyY0NzeG53OXM0OVVOUERsTXJDdlo4bE9OeGtfdmNjWHItQzhEeTRwaHVmYUZFSUdyOVRjRzJ2c0MwdUNERzFFY3FwMjlJbUlWUC1XQW40dVl4eDdaQ1A2VHRsajRsYzc3aU1HX2xEYnJwR3RQOHRXdXVoNXJKUzdGaE9aYTl6dnp6MlQ5YjVHTURtaWRYYlN1UWtoUkV2RkNPb3Jsb1ZjVEZYankxSGtVbGhNWnB4NE02ZDNIVzF3QVB4OVRUamZSenhyMW43M0ZRMndKM042OGZiYnJn?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The death toll from the Asansol coal mine blast in India rose to 42 as rescue operations continued through toxic gases."
    }
   ]
  },
@@ -581,12 +591,12 @@
   "added": "2026-12-18T08:08:34+00:00",
   "first": "2026-12-17T07:37:48+00:00",
   "last_check": "2026-12-18T08:08:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONC14aF94akNvMTkxWFE3ZEFBOFVOdTZpRDhhaGtmNW5nWmNzdG1yaGVlZk5wSVY5a19mTDMydFVpMXNIRDc0dDdkNmF5a01wTWVUNU1JdVJSMkY5NDFTRmlaQzdTczlEdVRiNGpEU1NKUlIxSWI1OW1aNGpHT2k2Y0RjbXFFbDFsTE96NDhaTzN3OXB5R2dsRlZtMXZhTE9BeVZSUTdHeFZCNEZLU2hveNIBsAFBVV95cUxPOEFETWw4YjVWbEROWkhrN0E0dUlDMUtPVUZjNk9qM2pUbVpraG5la0lYc0Z3RThjZU9JNWxBMndYLVBtc1czdWtkZS1UaW4tRkl2SjNKZWFVdUw3b0I3enNhS3pSbWpURlR3UDd0SjkwZzF3T0NCVXFUdXBJVHY4REVDUnYwX0N1UE5jWXNIOWxwcHlwanU5YXRqVTZDd20tdDlnUzFzZnJ3eUgtZWlxOQ?oc=5",
-  "next": "Rescue operation status update",
-  "next_date": "2026-12-20",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckQxMkFXTzJsSkVVcUIwNWRrbFpyd1l3VERRUkRlMmZHRHJkaGhzZFZlSXNSdklVV2pVdmtFN3VlU3k3bllqcHBsOV9kandxZENmeDVrVy15V291am5MQndzM2t1bUdkQldiUnpFVnUtejhtY2JLNmlzV2xYMk5DbXQzSnhJUGhxMTRQcWVQTV8wajQwM0l3UExJTWNyZUk1RkN5NEh0VQ?oc=5",
+  "next": "Final rescue operations update",
+  "next_date": "2026-12-21",
   "niche": "ENG",
-  "one_line": "Death toll in the Asansol coal mine explosion in eastern India reached 42 as rescue hopes faded for trapped workers.",
-  "topic": "Asansol coal mine disaster death toll 42",
+  "one_line": "The death toll in the Asansol coal mine explosion in West Bengal rose to 50 as rescue teams reached trapped areas.",
+  "topic": "Asansol coal mine disaster death toll 50",
   "waves": [
    {
     "at": "2026-12-18T08:08:34+00:00",
@@ -762,7 +772,8 @@
   "aka": [
    "florida-learjet-crash-ntsb-spiral",
    "greenacres-learjet-crash-ntsb-dive",
-   "learjet-crash-50000-feet-per-minute-greenacres"
+   "learjet-crash-50000-feet-per-minute-greenacres",
+   "new-orleans-florida-learjet-crash"
   ],
   "first": "2026-12-17T20:43:18+00:00",
   "last_check": "2026-12-19T08:20:41+00:00",
@@ -1183,12 +1194,12 @@
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T14:15:00+00:00",
   "last_check": "2026-12-19T09:19:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVlyMVVQa0std2pZWDQzSXRrVE9XZFoxSk01RnBvVjJueHFDdW9NRFFCYXFkNExwZlh5SE5pV3M2TG1LSmhDZklrZUg4b1dPSm5zR3dqTEFlMk5MY1pURkMyVUMxZGU5N2pvZ2hLRHYzaS1lWGdqcEI3NUZYNTFsMnA1S3BIMUN1Y3dkU1pBN1MxZ3lyVkE1QlFfMllHSS1PZ2NNTmgzQnRWaXAybWo2MGtMcjc0UQ?oc=5",
-  "next": "street repair and building re-entry assessment",
-  "next_date": "2026-12-22",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjdldDhSd1o5aWVvbTJKUlY3OXFoeTNTeEFySW1hbHpkQmUxZGtoajdkRGh3ZVZnSHE4QWJUVkI3UHNNQVBIakYxamF1X2RLemNBZEFNWll3ZlBDZldGZnZPVnhkSGFnalVtZXBlNWNONkFvS1YwblNwVjloMGxOZXQwNVdDbG1zMGYzVE9vUUt3SXhaekhacUtUQ1ZDdFdKSWxFRWhEeF9DSFNYa25ob1FkbzA5Yy1ZWUE?oc=5",
+  "next": "Street repairs and reopening updates",
+  "next_date": "2026-12-21",
   "niche": "ENG",
-  "one_line": "A 136-year-old water main break opens a giant sinkhole in Brooklyn's Sunset Park, forcing building evacuations and transit delays.",
-  "topic": "Brooklyn Sunset Park water main break sinkhole",
+  "one_line": "A massive water main break opened a large sinkhole in Brooklyn's Sunset Park, forcing building evacuations and transit delays.",
+  "topic": "Brooklyn Sunset Park water main sinkhole",
   "waves": []
  },
  "brooklyn-water-main-sinkhole": {
@@ -1647,7 +1658,7 @@
  "cicero-fireworks-explosion-injury": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-16T23:34:06+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3J6WnJ5Vkd6dnRod2V1VDJEUm42RmU2c3AwLUJfLUVOUm9rTmNGV3JkMFFYbFFDUzd3ZEZMNWpYZFR4emV0V1JidC1teGRXQkc1V3J4c2NuS2ROOFFNV0pPdEpUQUZlSW9nZ0F5NnVYTUVfM1BuRnBFblMxR0x3WkxDVkNWVm1jd0E?oc=5",
   "next": "Medical update",
   "next_date": "2026-12-20",
@@ -1659,7 +1670,7 @@
  "cnbc-anchor-warren-buffett-will": {
   "added": "2026-12-16T08:57:31+00:00",
   "first": "2026-12-15T22:08:55+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://youtu.be/vlT9QC6IDTQ",
   "niche": "CELEB",
   "one_line": "A CNBC anchor declines money after being named in Warren Buffett's will.",
@@ -2032,7 +2043,7 @@
  "dulles-severe-turbulence-emergencies": {
   "added": "2026-12-16T21:13:58+00:00",
   "first": "2026-12-16T04:49:00+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUFZYVRuQURWdUZUa0J5QUswcVRiX3QtZ3E4c1ZCMGRpVkZjcDR1OW1tVWRvLWs0aGw3RzZVUHNTWnlSdUVkQ2JpSUJlcjI2bHlLZ0RrUktQYTRDUE1zOEZGRC13WkFnaDhvU2liSlYxcUhGTDA1ZnI1XzFfdV8zd2I4ODJrbUlITi02dEZiYUZuM0dIQUl4LVFtV1VyZ1dKelFPZVRIRmhDTUpwRlZlWUMwdmdoWnQ4?oc=5",
   "next": "FAA inquiry into wind shear",
   "next_date": "2027-01-05",
@@ -2857,10 +2868,10 @@
  "florida-learjet-crash-no-flight-recorder": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T16:29:39+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3BfNEN3UTZkM0pyMTlXbG9YS1FpTmROTXdTQ0w4MlZEbGIxQy0zUUttenJvT2Z1aDJmdTBZNF9jXzRSdzZfMmVvaktkTWhQVnFudlhJSmhsYVZpWUlrUU9tcXhIaWZhRnMzQmJDSXM4U2R2aG1GNms3dU03M2FaWC14WkdBS1BUYlMwdEFCaG80dC1CTGdxM0Z4MGh5S1VQRzRtN0pIOUJnRlFnVFdPejNEdHZnRUMzVEd1czlFVQ?oc=5",
-  "next": "Lawsuit developments and court filings",
-  "next_date": "2027-01-05",
+  "next": "Filing of the official wrongful death lawsuit",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
   "one_line": "The attorney representing a victim's family in the Florida Learjet crash criticized the absence of a flight data recorder.",
   "topic": "Florida Learjet crash flight recorder",
@@ -2874,6 +2885,16 @@
     "size": 8,
     "tg": "2026-12-18T01:23:45+00:00",
     "what": "An official NTSB preliminary report reveals that the fatal Florida Learjet crash lacked a flight data recorder."
+   },
+   {
+    "at": "2026-12-19T15:49:10+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Attorney plans lawsuit after Austin family killed in Florida jet crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUktzSGpjT0h5aVpZZktKUUk2WVJIeXl3RUNXbkRkUHNmUFNscG04X2xhcmZWbXBqcFQ1Tkl4TTM0NlFaSmZWWUlfTXNObGt1eGNDbHVvaHBMb016ZzlWRlhONURGUjJpME9VbkpIaWtZVWVSMHhmWEl3QWJrZDJwMEdiVmRzX2ktN3V4QmlnbGdDYi1CTlJzOHg1Zw?oc=5",
+    "outlets": 6,
+    "size": 8,
+    "what": "Investigators revealed the Learjet that crashed in Florida plunged at 50,000 feet a minute and lacked a flight data recorder, prompting an upcoming family lawsuit."
    }
   ]
  },
@@ -3213,10 +3234,10 @@
  "florida-learjet-crash-weather-warnings": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T13:52:29+00:00",
-  "last_check": "2026-12-18T01:23:45+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWlWTW1aQTVYVDRxTWRfQlFjY1JxYTkyUHl0T0VRQ1lTVlp2ZXU1cnlNYnRRU1FacndfQTduSnlDWDUtTzkyOU8wSmsyVi1WZk9OdlJMQldqWEs0WDdXRDROUE5abGhrd0poVm92a3NSODByNXl5Y1B5ZGpZcmtGdVY4S3VNcFJiMVNZcFJ3?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-18",
+  "next": "NTSB preliminary accident docket release",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "NTSB reports pilots reported ice buildup and turbulence five minutes before a deadly South Florida Learjet crash.",
   "topic": "Florida Learjet ice turbulence NTSB",
@@ -3230,6 +3251,16 @@
     "size": 8,
     "tg": "2026-12-18T01:23:45+00:00",
     "what": "An NTSB report confirms that pilots of the fatal Florida Learjet were explicitly warned about hazardous weather and turbulence before the crash."
+   },
+   {
+    "at": "2026-12-19T15:49:10+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Learjet 60 hit turbulence, dove 50,000 feet per minute in fatal crash: NTSB",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjN1VGQ2NW0xcVNfSkVsU1lCbFZvWTdTSWhhS2tRZE1jb0cwdENEM3ZZWkJCYzlXNC02SWZ5OXgzVTZ6M0lYY2RILXotZjRISVNMeEJISmtFY2tPbWJFUmd3a1ZiQWpDTmZHc2FXamp1cldDaDBVaFNEaVJIN3dwMjdfTW1EM0950gGOAUFVX3lxTE5hMFlqaHU0RGdTbzZtMDlRdUUwc3F0enNoVUJMckdGTzJKWWdvV2dJNXVNU09XVEZDWldKbmNhU2FGSGNXU2lNaEU5NjMwSTVOWFFTYjFkZGlhT0dhVDlqakVjNmZSUFBKaWNrcG5kVi1FOE1aSGdPUU52VUd1SGc2UXVpUlVjbTZtdWlGbUE?oc=5",
+    "outlets": 5,
+    "size": 7,
+    "what": "An NTSB report detailed that the crew reported ice buildup and severe turbulence just before the fatal South Florida Learjet crash."
    }
   ]
  },
@@ -4347,10 +4378,10 @@
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T15:32:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzNDNXhhdWc1OHA4dDdDV3NjTUhLZVY2dkVEN3R5Tmt1NkstZlRzSUxmWFVfdzFzNVhUMHRMTkRicWU2N0M1YVBqTGMyNFRoNkJPak0zc3BaWTZuSTVvV2xFQjVyb0NCaXdMT2t3SXZYMVpLRC02MVQzY0N0S3hoZGRvRUxrakEwYlpaYnphRGg5V1AwWDc3LWp4MNIBoAFBVV95cUxPQnN2WkF3dU91c2M2dVNiTEx4enlHc09QeVVKbDBiOGE2NWVqSGJMX1NTYWMzczJzWTN0aHhLNkhlOU5fTWV3Z19NdTk4ZmdPTWpVdzZIU3NCQTk0YnM1bnZtYWRxUWcwMVNIOU40aTJSRHc0aEF6MmF6UFJzYnFrUmNNVGNYU2VQamVDWDVfTGNjcmhoUk5WS1hoZU9kcWVz?oc=5",
-  "next": "NTSB human factors report",
+  "next": "NTSB preliminary findings release",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Two LaGuardia Airport air traffic controllers are suspended, rather than fired, for leaving their shifts early prior to a fatal crash.",
+  "one_line": "Two LaGuardia air traffic controllers were suspended after leaving their shifts early before a fatal crash.",
   "topic": "LaGuardia air traffic controllers suspended",
   "waves": [
    {
@@ -4752,12 +4783,12 @@
   "added": "2026-12-19T10:27:44+00:00",
   "first": "2026-12-19T02:46:00+00:00",
   "last_check": "2026-12-19T10:57:01+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
-  "next": "FAA system failure investigation report",
-  "next_date": "2027-01-20",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEFkWEZUdkw0d0FBZnhIc1BNbm1JcHU2bDIxd3JiYnduZDY0Y0ZLNHdCbUhDV0R1NDI4MVB6dFBONVVUTkU3bi1jNGtPN3FnZmVfQUxiQnREVHk4dGttY1hwZXpiX2dZNWI3SU5Ra3hoTU9wUk43TTVkX3p5UkFQSW9ZRG1KNlRoN2FrWFo0R250OFRXLU5TenlmVQ?oc=5",
+  "next": "FAA incident report",
+  "next_date": "2027-01-08",
   "niche": "FLIGHT",
-  "one_line": "FAA orders ground stop at Los Angeles International Airport following a major radar outage during the holiday rush.",
-  "topic": "LAX airport radar outage ground stop",
+  "one_line": "All flights were grounded at Los Angeles International Airport following a TRACON radar glitch.",
+  "topic": "LAX radar glitch ground stop",
   "waves": [
    {
     "at": "2026-12-19T10:57:01+00:00",
@@ -6154,8 +6185,8 @@
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-19T15:19:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-  "next": "Preliminary NTSB accident report",
-  "next_date": "2027-01-08",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-17",
   "niche": "FLIGHT",
   "one_line": "NTSB reports that the pilot made no distress call during a small plane crash in Mississippi that killed six family members.",
   "topic": "Mississippi plane crash no distress call",
@@ -6187,8 +6218,8 @@
   "first": "2026-12-18T00:21:00+00:00",
   "last_check": "2026-12-19T15:19:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjhGMlBMQTJmR0RwMFBuWk1XM29MTnJ3Z3kzakkxbDZva252WlRrbU9YU1JmSFV0Skl0LVVVZkQ5Z2VHRXdUS0loQktpVzZKb25mUUl0SzZVb0UzekNjOVdoaGRieFVId3FWenVxczZLVU9adnByc2dYSUxFdFVOYkJOZWoxNE1yTlBLVjdBenp1QVNqQ2FNblQ4QnJVWENRQTBOX0c2QUlCTUNuZ0thQzlVb2ItUV9zeUxtN2Y5RnQ0VTJLWmc?oc=5",
-  "next": "Preliminary NTSB accident report",
-  "next_date": "2027-01-08",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB reported that the pilot made no distress call during a Mississippi plane crash that killed six family members.",
   "topic": "Mississippi plane crash 6 family members",
@@ -6679,6 +6710,16 @@
   "topic": "Drone video shows Oklahoma apartment fire rescue woman dog",
   "waves": []
  },
+ "oklahoma-apartment-fire-rescue-dog": {
+  "added": "2026-12-19T15:49:10+00:00",
+  "first": "2026-12-18T21:39:56+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5",
+  "niche": "VIRAL",
+  "one_line": "Dramatic drone video captures firefighters rescuing a woman and her dog from fast-moving flames at an Oklahoma apartment.",
+  "topic": "Drone video Oklahoma apartment fire rescue",
+  "waves": []
+ },
  "oklahoma-apartment-fire-rescue-drone": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T21:39:56+00:00",
@@ -6706,7 +6747,7 @@
   "first": "2026-12-17T00:22:47+00:00",
   "last_check": "2026-12-19T15:19:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5",
-  "next": "Lawsuit filing in federal court",
+  "next": "Civil rights legal proceedings",
   "next_date": "2027-01-15",
   "niche": "VIRAL",
   "one_line": "Full dashcam footage sparks national debate after capturing Olivia Kim Quinn threatening a fatal attack before a police-involved shooting.",
@@ -6754,6 +6795,18 @@
     "what": "Dashcam video of the fatal road-rage shooting of Olivia Kim Quinn by an off-duty CBP officer was officially released, sparking massive public debate and calls for his arrest."
    }
   ]
+ },
+ "oregon-atmospheric-river-flood-risk": {
+  "added": "2026-12-19T15:49:10+00:00",
+  "first": "2026-12-18T18:38:00+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHF5S0JZSjFMczlub29IcFJtN0haWjZHS29SWkd4Tl9XN2tRZnpIMmwyTkxna01HV3ZVakhQM0Q1NmJXcUI1WnFZMGQ2cDlaRUF1dXgxVjZQdy1RS2M2a19pRWhtVFlRRXZIVlMyZkpsY1k1X0NVdFNnRjVNLWRhaHJVS0V2dUk3Qnc?oc=5",
+  "next": "Storm impact and rainfall totals update",
+  "next_date": "2026-12-21",
+  "niche": "WEATHER",
+  "one_line": "An incoming atmospheric river threatens western Oregon with heavy rain, potential flooding, and mountain snow.",
+  "topic": "Oregon atmospheric river storm",
+  "waves": []
  },
  "oregon-atmospheric-river-flooding": {
   "added": "2026-12-19T12:25:09+00:00",
@@ -8098,11 +8151,11 @@
   "first": "2026-12-17T19:19:06+00:00",
   "last_check": "2026-12-19T09:59:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
-  "next": "explosion cause official findings",
-  "next_date": "2027-01-05",
+  "next": "Official cause of explosion report",
+  "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "The death toll in Serbia's explosives factory blast rises to 16, with over 1,700 injured and extensive structural destruction.",
-  "topic": "Serbia explosives factory blast",
+  "one_line": "The death toll from the massive explosives factory blast in Serbia rose to 16 with over 1,700 injured.",
+  "topic": "Serbia explosives factory blast 16 dead",
   "waves": [
    {
     "at": "2026-12-19T09:59:33+00:00",
@@ -8331,11 +8384,11 @@
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-19T09:59:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
-  "next": "Starship Flight 16 launch attempt",
+  "next": "Starship Flight 16 launch",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX prepared for Starship Flight 16, attempting a historic double-tower rocket catch test this weekend.",
-  "topic": "SpaceX Starship flight 16 double catch launch weekend",
+  "one_line": "SpaceX prepares for Starship Flight 16 aiming for a historic double booster and ship catch this weekend.",
+  "topic": "SpaceX Starship Flight 16 double catch attempt",
   "waves": []
  },
  "spacex-starship-flight-16-preparations": {
@@ -8471,7 +8524,7 @@
  "starship-flight-16-countdown": {
   "added": "2026-12-17T03:42:09+00:00",
   "first": "2026-12-16T21:42:09+00:00",
-  "last_check": "2026-12-18T00:54:13+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://youtu.be/zGUsj1yECnQ",
   "next": "Starship Flight 16 launch",
   "next_date": "2026-12-18",
@@ -9076,7 +9129,7 @@
  "virginia-rockslide-i64": {
   "added": "2026-12-16T19:46:51+00:00",
   "first": "2026-12-16T15:04:55+00:00",
-  "last_check": "2026-12-18T00:54:13+00:00",
+  "last_check": "2026-12-19T15:49:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5",
   "next": "debris clearance update",
   "next_date": "2026-12-18",
