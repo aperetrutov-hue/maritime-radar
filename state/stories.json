@@ -5178,18 +5178,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T15:39:21+00:00",
+  "brk_at": "2026-12-19T16:18:41+00:00",
   "brk_score": 20,
   "first_seen": "2026-12-19T15:39:21+00:00",
   "headlines": [
-   "Driver arrested, two confirmed dead in Cancun intersection crash"
+   "Driver arrested, two confirmed dead in Cancun intersection crash",
+   "Firemen regain pulse after pulling women from submerged pickup in Cancun Hotel Zone lagoon"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T15:39:21+00:00",
+  "last_seen": "2026-12-19T16:18:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR09veWt1aE1vZlhhdHJqczFGUGVuZkM5WFQxTEZfWDZZb3JOMTdENEtncWpWWHNSR29hY1I5Rkp3aW1xaGR2UFN6ZkRFZ0NrblhRVFNVNHBqT1NQQXBGV2FvMzRyYjJSOUowNVFmYTlMNzEtajNFSl94d04xaHlkZzZ0ei11TkRwSnpCMzJfOFJyWjhMMUxiMlVOeG4tRGhqWEN0LXRn?oc=5",
-   "published": "2026-12-19T15:36:17+00:00",
-   "title": "Driver arrested, two confirmed dead in Cancun intersection crash"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd19wSzBvZHF0N1JfUl9CX1lfengzUUFqcVAyWGMwYXFabUdvU1NRQ3dPMER1TGdldFktdlFpOGhSNV9Ta2tNUU9rNnNvTTRBLTVLWVVqX09CVUFyYVBCVTJON1VJc3VYUGdWN3dubWw4V2t0TjhEeXp1QnhkQ2dKSXAtdTI5c3B0RUxPZmpsOElELVRHM3N2U1M3TXVhZll2LUtmR0lFSzg0WXM0YW1TeDgwTEhDTG5BWlBKLVJSczB2bkFmLVZHM2h3?oc=5",
+   "published": "2026-12-19T16:11:09+00:00",
+   "title": "Firemen regain pulse after pulling women from submerged pickup in Cancun Hotel Zone lagoon"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR09veWt1aE1vZlhhdHJqczFGUGVuZkM5WFQxTEZfWDZZb3JOMTdENEtncWpWWHNSR29hY1I5Rkp3aW1xaGR2UFN6ZkRFZ0NrblhRVFNVNHBqT1NQQXBGV2FvMzRyYjJSOUowNVFmYTlMNzEtajNFSl94d04xaHlkZzZ0ei11TkRwSnpCMzJfOFJyWjhMMUxiMlVOeG4tRGhqWEN0LXRn?oc=5",
   "names": [],
@@ -5197,6 +5198,11 @@
   "recent": [
    {
     "published": "2026-12-19T15:36:17+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-19T16:11:09+00:00",
     "source": "Riviera Maya News",
     "trade": false
    }
@@ -28254,10 +28260,11 @@
   "brk_score": 10,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62"
+   "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
+   "Four tourists, including two children, die in bus-tanker collision: Over 20 injured; locals hear screams an..."
   ],
   "hot": null,
-  "last_seen": "2026-12-19T16:08:48+00:00",
+  "last_seen": "2026-12-19T16:18:41+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ293OUl4WnpEVGxEWEhUUVZCWkdaUnQzQnhRUTNld29sMDh1d2JzV1h3bUhEZzlvWDdhbi1JOHowY3N5eFlwblpvZU5Wd3VnZjJsbWxFVmRFcWhyME9FX243YmV5SUR6WnRPX3l0QmNudEd0b3NKYm12V1FrNWpMR2xncFJNbmdmQlhWVmZuVnJ2cWlwS2xDTk9USDQzQWF3dGItcnZmRlBFdVE5VWNMaE1sVHc3R2liOXBhYzFEcnRySGxuS1RoUXdmWWY2bTd0MmZvMVFVOWY1UQ?oc=5",
    "published": "2026-12-19T15:59:40+00:00",
@@ -28271,11 +28278,17 @@
     "published": "2026-12-19T15:59:40+00:00",
     "source": "First India",
     "trade": false
+   },
+   {
+    "published": "2026-12-19T15:03:13+00:00",
+    "source": "Bhaskar English",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "First India"
+   "First India",
+   "Bhaskar English"
   ],
   "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
   "topic": "Tourist bus tanker collision",

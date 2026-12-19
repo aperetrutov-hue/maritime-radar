@@ -1,5 +1,5 @@
 {
- "ai_calls": 367,
+ "ai_calls": 372,
  "alerts": [],
  "blocked": [
   {
@@ -1756,6 +1756,20 @@
    "score": 10,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Nagaur Accident: Four Killed, Including Two Children, as Tourist Bus Collides with Tanker on NH-62",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Four tourists, including two children, die in bus-tanker collision: Over 20 injured; locals hear screams an...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "cancun-intersection-fatal-crash",
+   "title": "Firemen regain pulse after pulling women from submerged pickup in Cancun Hotel Zone lagoon",
    "us": false
   }
  ],
