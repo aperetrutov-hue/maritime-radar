@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 14:25 Vilnius
+# News board — Sat 19 Dec 14:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 21 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5)
 - **62** 🇺🇸 📹 **NASA Starliner launch Jan 19** — NASA targeted January 19 for the uncrewed Starliner-1 launch to the International Space Station.
   - Angle: NASA Targeting Jan. 19 for Bounceback Launch of Boeing's Starliner Astronaut Taxi · Show: Starliner spacecraft footage · Next: Starliner launch attempt
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **62** 🇺🇸 📹 **NASA targets Jan 19 for Boeing Starliner launch** — NASA targets January 19 for the bounceback uncrewed launch of Boeing's Starliner astronaut taxi to the ISS.
   - Angle: NASA Targets January 19 for Boeing's Uncrewed Starliner-1 Launch · Show: Starliner rocket launch pad · Next: Starliner launch attempt
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **56** 🇺🇸 📹 **NASA Starliner January 19 launch** — NASA targets January 19, 2027, for the uncrewed Starliner-1 launch to the ISS.
   - Angle: NASA Targets Jan. 19 for Boeing Starliner’s First Launch · Show: rocket launch · Next: Starliner launch
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
 - **56** 🇺🇸 📹 **NASA targets Jan. 19 for Starliner launch** — NASA targeted January 19 for the bounceback uncrewed Starliner-1 astronaut taxi launch to the International Space Station.
   - Angle: NASA Targets Jan. 19 for Boeing's Uncrewed Starliner-1 Launch · Show: starliner rocket on pad · Next: Launch attempt
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5)
@@ -36,9 +36,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Rocket Lab Space Force contract launch** — Rocket Lab completed its first launch under a record $266 million U.S. Space Force contract, boosting company stock.
   - Angle: Rocket Lab Successfully Completes First Mission Under Record $266M U.S. Space Force Contract · Show: rocket launch footage · Next: Next Space Force launch
   - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hYS21iR1c2aThOWUloaGxKRHJuNHNiVnlkWnBBclNkcGZNdFlRaUtOeHBUY1VndEtXOXJVZFFxWTBWbWh6bURNbjdfY1ZjSWNyam1fLXd5aHpTMzJEY2RHMnBEaWlUMkkwcWI5aUF4LUVHMlNBeTVycTNLY2lpZjFwYW1WVW90Tm1WM1N5X01BV3ZEMDRDX3FR?oc=5)
-- **54** 🇺🇸 📹 **Rocket Lab Space Force launch contract** — Rocket Lab successfully completed its first launch under a record $266 million U.S. Space Force contract.
-  - Angle: Rocket Lab Successfully Completes First Mission Under Record $266M U.S. Space Force Contract · Show: rocket launch footage · Next: Next Space Force mission milestone
-  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hYS21iR1c2aThOWUloaGxKRHJuNHNiVnlkWnBBclNkcGZNdFlRaUtOeHBUY1VndEtXOXJVZFFxWTBWbWh6bURNbjdfY1ZjSWNyam1fLXd5aHpTMzJEY2RHMnBEaWlUMkkwcWI5aUF4LUVHMlNBeTVycTNLY2lpZjFwYW1WVW90Tm1WM1N5X01BV3ZEMDRDX3FR?oc=5)
 - **54** 🇺🇸 📹 **Rocket Lab completes first U.S. Space Force contract mission** — Rocket Lab successfully completed its first mission under a record $266 million U.S. Space Force launch contract.
   - Angle: Rocket Lab Completes First Mission Under Record $266M U.S. Space Force Contract · Show: rocket launch footage · Next: Next mission under Space Force contract
   - 8 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hYS21iR1c2aThOWUloaGxKRHJuNHNiVnlkWnBBclNkcGZNdFlRaUtOeHBUY1VndEtXOXJVZFFxWTBWbWh6bURNbjdfY1ZjSWNyam1fLXd5aHpTMzJEY2RHMnBEaWlUMkkwcWI5aUF4LUVHMlNBeTVycTNLY2lpZjFwYW1WVW90Tm1WM1N5X01BV3ZEMDRDX3FR?oc=5)
+- **54** 🇺🇸 📹 **Rocket Lab Space Force launch contract** — Rocket Lab successfully completed its first launch under a record $266 million U.S. Space Force contract.
+  - Angle: Rocket Lab Successfully Completes First Mission Under Record $266M U.S. Space Force Contract · Show: rocket launch footage · Next: Next Space Force mission milestone
+  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hYS21iR1c2aThOWUloaGxKRHJuNHNiVnlkWnBBclNkcGZNdFlRaUtOeHBUY1VndEtXOXJVZFFxWTBWbWh6bURNbjdfY1ZjSWNyam1fLXd5aHpTMzJEY2RHMnBEaWlUMkkwcWI5aUF4LUVHMlNBeTVycTNLY2lpZjFwYW1WVW90Tm1WM1N5X01BV3ZEMDRDX3FR?oc=5)
