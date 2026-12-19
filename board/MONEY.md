@@ -1,4 +1,4 @@
-# News board — Sat 19 Dec 14:54 Vilnius
+# News board — Sat 19 Dec 15:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZHp2cFhLdG5NaVgxZXllN3BHMXlDZXNwM1RTeVhTbmJRT3ZuYzIwaUVjUlJmd3pkbVhHa0h1bWhYVU9LZXVPQ0RkOVNsSFFVV0JqV2poX3o0OU1SdENHdm5JdE9nclU4bHh0LTRoeFFlYzR4ZjdoYmZ6M3c?oc=5)
 - **49** 🇺🇸 **Windsor police gift card tampering scam warning** — Police issued warnings for holiday shoppers to check gift cards for tampering after a scam drained funds post-purchase.
   - Angle: Police Issue Urgent Holiday Warning Over Gift Card Scam Draining Funds After Purchase · Show: tampered gift card photos
-  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
+  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
 - **45** 🇺🇸 **Mega Millions December 18 jackpot** — The Mega Millions $70 million jackpot drawing took place on December 18 with winning numbers announced across multiple states.
   - Angle: Mega Millions $70 Million Jackpot Winning Numbers for December 18 · Show: numbers
-  - 23 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)
+  - 23 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)

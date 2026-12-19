@@ -88,7 +88,7 @@
   "first": "2026-12-16T15:04:55+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3VaY08wQVRKcFVQdmh2dXNvTDg5TDl0OFpDTjVlYU5sWXVXT1d5TDk0emJrTVFGVDNiOWxlZVZyaGtJNWNyV2tMeXBzYkpud2tGcnQzWTE5NWtBVnVoMzdvWlNTNXlFdUhpbGFoYk5RNU9hZzVVWmVxLURhZ3FfYlVKb0RzM0NmRUtTSU0zRlRrVV9heUJqM0JjRjRackZQUUtGUVl2YUpDdjZobVI5YTNrbV8yR3JIQlBqLUdn?oc=5",
-  "next": "Reopening of eastbound I-64 lanes following the rockslide",
+  "next": "I-64 eastbound reopening",
   "next_date": "2026-12-21",
   "niche": "ROAD",
   "one_line": "A state of emergency was declared after a massive rockslide on Afton Mountain closed I-64 lanes, injuring two.",
@@ -132,6 +132,40 @@
     "what": "Virginia officials estimated repairs for the massive Afton Mountain rockslide at $5 million while setting a reopening schedule for eastbound I-64."
    }
   ]
+ },
+ "afton-mountain-rockslide-i64-closures": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T16:39:19+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
+  "next": "Partial reopening of eastbound I-64",
+  "next_date": "2026-12-21",
+  "niche": "ROAD",
+  "one_line": "Virginia Governor Abigail Spanberger and state leaders shared a phased approach to the massive rockslide that keeps Interstate 64 shut down in Afton.",
+  "topic": "Gov. Spanberger gives update on Interstate 64 Afton Mountain rockslide",
+  "waves": [
+   {
+    "at": "2026-12-19T13:23:16+00:00",
+    "headline": "Afton Mountain rockslide repairs estimated at $5 million, westbound I-64 closure could last weeks",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0NPNVBYUUZrcEJaOTctVWZHWUkyVGllNG51QTdXcEJkTVZmUkJJTUgyY0QtX01ONWxIMm1qYlU5QzVZX0Jmd2k2S25vTExGR1FBSnVIUlNCeHdabkoxTEZBdmd5ZXNhX015NjBRYjZwamRnOVJ5X0dKNmR2emhzQ1k1MkY2UTNkcEdvNENNZlFYSTJIeC1uNkNqMm01eV9LcGRITlJVc0FfUlFGLUdIY09nbW8xTTE4T1JrYXBLN1JCNnJ1blNEN3Y5MWE4UDNQ?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Virginia officials announced a $5 million repair cost and a phased reopening plan following the Afton Mountain rockslide on I-64."
+   }
+  ]
+ },
+ "afton-mountain-rockslide-repairs-cost": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T15:09:17+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2Y0Ync2VFJEN0FmaXh3RU81QmZ5aVFBVnlHN0duMXJuUm5MRlh0QjlseFhZOXRFYkRlWE43cW96LUdaTG9xd2NLc1pjTGhQd2tmN3laMzI0RXpNVXZKZTNSd0g2bnUzdFI5LXNnX0U2TnprMms3MW1Scy1xSzFqelNPMm0wVERWU0d6YUFjVmxYWU9QNERRN2tRSnFvUGPSAbMBQVVfeXFMTzJCNUtrWUJjaUpKOWZlanRoSmpJT2dHSDhIalZfQ3VESkt6eVNOSVg4endWbnNYdTlTNUxJaHU0MEV1SnpKQmZ0c3REWGh1Y3M0LS1Ddlg1WV9FWHJlZHcxcVdqRjI2eEREcVVCYkRubDhjem1YUUE2bklsOG83QmRRN3B6ZGtJRHJHRmd3RTdKYUVsWVJxT255SXM3VXJxY05hOGdSMlltRUMwOHdlckpGWFE?oc=5",
+  "next": "VDOT repair update",
+  "next_date": "2026-12-26",
+  "niche": "ROAD",
+  "one_line": "Virginia transportation officials estimated repairs for the Afton Mountain rockslide at $5 million, warning westbound I-64 closures could last weeks.",
+  "topic": "Virginia outlines plan to reopen I-64 after Nelson County rockslide",
+  "waves": []
  },
  "ai-bots-government-websites-hack": {
   "added": "2026-12-14T18:14:54+00:00",
@@ -191,11 +225,11 @@
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-18T01:52:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
-  "next": "FAA investigation findings",
-  "next_date": "2027-01-15",
+  "next": "NTSB final report",
+  "next_date": "2027-12-18",
   "niche": "FLIGHT",
-  "one_line": "Two air traffic controllers were suspended for leaving their shift early ahead of the fatal LaGuardia Airport crash.",
-  "topic": "LaGuardia controllers suspended",
+  "one_line": "Two air traffic controllers were suspended for leaving their shifts early ahead of the fatal LaGuardia Airport crash.",
+  "topic": "LaGuardia air traffic controllers suspended",
   "waves": [
    {
     "at": "2026-12-18T01:52:36+00:00",
@@ -414,8 +448,8 @@
   "first": "2026-12-17T05:04:23+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUFsbXJObTAyT2dicmdpWWM3SVpucnRweWRldU45M3NQNTIweDFqNkR1YS1pbUFUakpEWWRBbkhVYzNyTkdGWS1ZM25JMkdHQ1hNQk1XSkwxWTAxd3BacHRyR0V1ZkxZU0Y5NGZEa1RzajI1WFNpTldKTXRRVTNQbGhwbERfNEdvN2VwZUpRdmNtNWkteXFrRlBiQQ?oc=5",
-  "next": "Further updates on the rescue and recovery operation for trapped miners",
-  "next_date": "2026-12-20",
+  "next": "Rescuer updates on trapped miners",
+  "next_date": "2026-12-19",
   "niche": "ENG",
   "one_line": "The coal mine blast death toll rose to 33 as search efforts tried to free 17 more trapped underground.",
   "topic": "Asansol coal mine explosion death toll 33",
@@ -525,12 +559,12 @@
   "added": "2026-12-18T08:08:34+00:00",
   "first": "2026-12-17T07:37:48+00:00",
   "last_check": "2026-12-18T08:08:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckQxMkFXTzJsSkVVcUIwNWRrbFpyd1l3VERRUkRlMmZHRHJkaGhzZFZlSXNSdklVV2pVdmtFN3VlU3k3bllqcHBsOV9kandxZENmeDVrVy15V291am5MQndzM2t1bUdkQldiUnpFVnUtejhtY2JLNmlzV2xYMk5DbXQzSnhJUGhxMTRQcWVQTV8wajQwM0l3UExJTWNyZUk1RkN5NEh0VQ?oc=5",
   "next": "Official probe panel report",
   "next_date": "2027-01-18",
   "niche": "ENG",
-  "one_line": "The death toll at the explosion-hit coal mine in eastern India's Asansol region has risen to 42 as rescue operations continue.",
-  "topic": "Asansol coal mine explosion death toll 42",
+  "one_line": "Rescue teams reached trapped worker areas in the Chinakuri coal mine blast in West Bengal, with 34 of 42 bodies recovered.",
+  "topic": "Asansol coal mine rescue update",
   "waves": [
    {
     "at": "2026-12-18T08:08:34+00:00",
@@ -727,12 +761,12 @@
   "added": "2026-12-18T17:50:43+00:00",
   "first": "2026-12-17T18:05:19+00:00",
   "last_check": "2026-12-18T17:50:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc2cwQlZYSGRpR1g1NzlRd2lESHdOeXA1dXk3Zkd5TTYtMFhvUm9FX2R4THVrVGRzUk9Bc25iLWRxc1JmYW1VUGxpQ0RveHhTWXM1clpLZGFIalJPLXRWbXhHS241UGZ3cHNWbVNxTlNBOGtPbGF2b3ZOc2djU3EyRDhJdGRRQmVuRV9qR052TW5vTTN3OFpCQlVzT1RteVhVbFNzbDNvS1ROblI3aXlMNWppYU9FYlpWX2puVWVnTXM2ZjNDOVFMSUp0U3oyLWN0MzJEX28xSVE0WDdrbzlLNGZnQnhjNE1wY1Jzc1kwWnFERXA0R2gtMllDNGJ2ajlXUG12ZEc0dVZWUQ?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "NTSB recovers cockpit voice recorder and reports a 50,000-foot-per-minute descent before the Florida Learjet crash that killed 9.",
-  "topic": "Florida Learjet crash NTSB findings",
+  "one_line": "The NTSB reveals that a plane that left New Orleans went into a steep spiral before a crash killed 6 people.",
+  "topic": "New Orleans to Florida Learjet crash NTSB",
   "waves": []
  },
  "australia-runway-near-collision-delivery-van": {
@@ -757,6 +791,18 @@
     "what": "Media reports and video emerged showing a passenger jet with 185 people having a near-miss with a delivery van after the driver got lost on the runway."
    }
   ]
+ },
+ "australia-runway-near-collision-van": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T13:39:13+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYThiYUNjdjVjcndmUTdKbG9WeFRlcnRsMl9hNFppRXlqZ2hjRFhLN3ZhQm9kVURDU3FmWjlhV1I1ZkdhWWFYdEVyZDg1a2ZCc0l6dlJoYmZqbGZlam51cFp4VWUwcHpQODN1X2VxRXppNmNyLVVWaWVRaXNvOGtQN3VkVTRiYXROdXNZQQ?oc=5",
+  "next": "Aviation safety authority investigation report",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "Footage captured the terrifying moment a passenger plane carrying 185 people had a near-miss collision with a lost delivery van on an airport runway.",
+  "topic": "Plane near miss with delivery van on runway",
+  "waves": []
  },
  "australian-airport-runway-near-collision-van": {
   "added": "2026-12-18T15:03:28+00:00",
@@ -817,8 +863,8 @@
   "first": "2026-12-15T21:45:00+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
   "link": "https://bit.ly/49muR33",
-  "next": "Presidential signing of the aviation safety bill",
-  "next_date": "2026-12-22",
+  "next": "Presidential signature",
+  "next_date": "2026-12-20",
   "niche": "FLIGHT",
   "one_line": "Congress passes major aviation safety legislation aimed at preventing midair collisions, sending the bill to the president.",
   "topic": "Congress passes aviation safety bill",
@@ -1085,8 +1131,8 @@
   "first": "2026-12-18T13:43:42+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWVFjU19Nc1U3SEQ1eklQUUEzcTdjNVRVWEFaOUVpdjZJZ3V4LWw1ZXV6eTJCLTRDY1FhcFNkZkFRVldEeEJrTjVLbk40ampMVWdsbTNUc21YM05QX3Q5UTlqNjRheXVnZUE5bVc1SjhnX2dYSUZWQk5DTllya0tHRlRMM3pDRjhhaElBV0Y2OExjdW9ocVNJbHNQWUpVc0xsb1RfZUtFdjBsZ19JN2xPYlZ0Q1hyTzNlbzJfQ251T25EOEJCbmtvVGtGbUI0WkFNVHVRZ0dYYlQ?oc=5",
-  "next": "Repairs of the water main and stabilization of the affected buildings",
-  "next_date": "2026-12-21",
+  "next": "street repair update",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "A massive sinkhole opened up in Sunset Park, Brooklyn, following a water main break, forcing building evacuations.",
   "topic": "Massive sinkhole opens in Brooklyn water main break",
@@ -1107,11 +1153,11 @@
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T14:15:00+00:00",
   "last_check": "2026-12-19T09:19:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWVFjU19Nc1U3SEQ1eklQUUEzcTdjNVRVWEFaOUVpdjZJZ3V4LWw1ZXV6eTJCLTRDY1FhcFNkZkFRVldEeEJrTjVLbk40ampMVWdsbTNUc21YM05QX3Q5UTlqNjRheXVnZUE5bVc1SjhnX2dYSUZWQk5DTllya0tHRlRMM3pDRjhhaElBV0Y2OExjdW9ocVNJbHNQWUpVc0xsb1RfZUtFdjBsZ19JN2xPYlZ0Q1hyTzNlbzJfQ251T25EOEJCbmtvVGtGbUI0WkFNVHVRZ0dYYlQ?oc=5",
-  "next": "repair and street reopening",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlJXX2pzTkVVSm9Fd3NsSFpUVUFSNUFXM2plZkxFakp1NkcwV2JQZVRVeEswVVJJdEJ2MFV4dGFPNU9FdDBSWi1Zdlo4bE1nM2lNcDlzUDVNYk9CVkhIclFpemRHMkJydDQxWWdXcG9McTZTdUJ3WkFZdDFpUVhGNC1tN1d0SmlmZDNGNTJxRHI?oc=5",
+  "next": "Building structural inspection report",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "A massive sinkhole opened in Brooklyn's Sunset Park neighborhood after a water main break, prompting evacuations.",
+  "one_line": "A broken 136-year-old water main opened a massive sinkhole in Brooklyn's Sunset Park, prompting building evacuations and subway disruptions.",
   "topic": "Brooklyn Sunset Park water main sinkhole",
   "waves": []
  },
@@ -2633,6 +2679,18 @@
    }
   ]
  },
+ "florida-learjet-crash-fishing-trip": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T20:40:12+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "A pilot returning with family from a fishing trip tried to maneuver around rain just minutes before a fatal crash killed 6.",
+  "topic": "Pilot returning from fishing trip fatal crash",
+  "waves": []
+ },
  "florida-learjet-crash-ice-turbulence": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T21:00:40+00:00",
@@ -3177,6 +3235,18 @@
     "what": "New NTSB details revealed that the Learjet involved in the fatal Florida crash was in a 50,000 feet-per-minute nosedive."
    }
   ]
+ },
+ "florida-private-jet-break-apart-ntsb": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T19:05:14+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVlLW10M0RWSjZULUdILTVONlBlSjZhWkd0QWlVWktPXy1md2hfWlZMSmF5dVpLVEhvZHJadER1bWJwVXc4Z25KRnJyTDItYmgwb0xZa19rTnN1OGVoVWI1OXZ3bHh6OUVfZ1JLX0Z0NlF3VnZKUHhSSWJaVGlpQlVodU1ZbTlDVXNiNlpBODhGeEtlWGFQWjNB?oc=5",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
+  "niche": "FLIGHT",
+  "one_line": "Investigators reveal that a private jet broke apart mid-air before its deadly crash in Florida.",
+  "topic": "Private jet broke apart deadly Florida crash",
+  "waves": []
  },
  "florida-private-jet-broke-apart": {
   "added": "2026-12-18T13:35:33+00:00",
@@ -4513,7 +4583,7 @@
  "lake-superior-shipwreck-1880-found": {
   "added": "2026-12-16T19:46:51+00:00",
   "first": "2026-12-16T13:21:51+00:00",
-  "last_check": "2026-12-17T22:57:09+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
   "next": "Marine archeology report",
   "next_date": "2027-01-15",
@@ -4538,10 +4608,10 @@
   "first": "2026-12-17T21:02:00+00:00",
   "last_check": "2026-12-19T08:50:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
-  "next": "additional sonar mapping results",
-  "next_date": "2027-01-05",
+  "next": "Further archaeological analysis",
+  "next_date": "2027-01-30",
   "niche": "SCIENCE",
-  "one_line": "Researchers searching Lake Superior for a lost Air Force jet instead discover a remarkably preserved 145-year-old shipwreck.",
+  "one_line": "Researchers searching for a lost Air Force jet at the bottom of Lake Superior discover a 145-year-old shipwreck.",
   "topic": "Lake Superior shipwreck found during jet search",
   "waves": [
    {
@@ -4721,6 +4791,29 @@
    }
   ]
  },
+ "learjet-crash-50000-feet-minute-ntsb": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T19:16:04+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
+  "next": "Further NTSB investigative updates",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "The NTSB reports that the Learjet that crashed and killed 9 people in Florida dropped over 50,000 feet a minute.",
+  "topic": "Learjet fell 50000 feet per minute NTSB",
+  "waves": [
+   {
+    "at": "2026-12-19T13:23:16+00:00",
+    "headline": "Learjet 60 hit turbulence, dove 50,000 feet per minute in fatal crash: NTSB",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjN1VGQ2NW0xcVNfSkVsU1lCbFZvWTdTSWhhS2tRZE1jb0cwdENEM3ZZWkJCYzlXNC02SWZ5OXgzVTZ6M0lYY2RILXotZjRISVNMeEJISmtFY2tPbWJFUmd3a1ZiQWpDTmZHc2FXamp1cldDaDBVaFNEaVJIN3dwMjdfTW1EM0950gGOAUFVX3lxTE5hMFlqaHU0RGdTbzZtMDlRdUUwc3F0enNoVUJMckdGTzJKWWdvV2dJNXVNU09XVEZDWldKbmNhU2FGSGNXU2lNaEU5NjMwSTVOWFFTYjFkZGlhT0dhVDlqakVjNmZSUFBKaWNrcG5kVi1FOE1aSGdPUU52VUd1SGc2UXVpUlVjbTZtdWlGbUE?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "tg": "2026-12-19T13:23:16+00:00",
+    "what": "The NTSB reported that the private Learjet experienced turbulence and fell at 50,000 feet per minute before its fatal crash."
+   }
+  ]
+ },
  "learjet-crash-damaged-blackbox-recovered": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T19:08:00+00:00",
@@ -4765,6 +4858,29 @@
     "size": 9,
     "tg": "2026-12-18T16:07:37+00:00",
     "what": "The NTSB released its preliminary report revealing that the Learjet carrying a Florida family was in a 50,000 feet-per-minute nosedive and breaking apart midair."
+   }
+  ]
+ },
+ "learjet-crash-preliminary-ntsb-report": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-18T15:09:50+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
+  "next": "Expanded investigative findings",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "A preliminary NTSB report details the final moments of the fatal Learjet 60 crash as pilots allegedly ignored storm warnings.",
+  "topic": "Preliminary NTSB report fatal Learjet 60 crash",
+  "waves": [
+   {
+    "at": "2026-12-19T13:23:16+00:00",
+    "headline": "Preliminary NTSB Report Details Final Moments of Fatal Learjet 60 Crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "tg": "2026-12-19T13:23:16+00:00",
+    "what": "A preliminary NTSB report was released detailing the final moments and dramatic descent of the fatal Florida Learjet 60 crash."
    }
   ]
  },
@@ -4826,8 +4942,8 @@
   "first": "2026-12-18T13:24:16+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
-  "next": "NTSB update on the contents of the damaged cockpit voice recorder",
-  "next_date": "2026-12-30",
+  "next": "NTSB preliminary accident report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB revealed that the Learjet carrying 9 people in Florida plunged over 50,000 feet per minute before the Greenacres crash and confirmed the cockpit voice recorder was recovered.",
   "topic": "Learjet crash Florida NTSB CVR 50000 feet per minute",
@@ -5302,10 +5418,10 @@
  "lyondellbasell-chemical-plant-fire-houston": {
   "added": "2026-12-17T22:57:09+00:00",
   "first": "2026-12-16T23:23:10+00:00",
-  "last_check": "2026-12-17T22:57:09+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
-  "next": "Environmental agency investigation findings on emissions and cause",
-  "next_date": "2026-12-23",
+  "next": "Environmental agency air quality findings",
+  "next_date": "2027-01-05",
   "niche": "ENG",
   "one_line": "A massive fire erupted at a LyondellBasell chemical plant near Houston, triggering emergency responses.",
   "topic": "LyondellBasell chemical plant fire Houston",
@@ -5318,6 +5434,15 @@
     "outlets": 8,
     "size": 6,
     "what": "The massive fire at the LyondellBasell chemical plant near Houston was successfully extinguished by emergency crews."
+   },
+   {
+    "at": "2026-12-19T13:23:16+00:00",
+    "headline": "LyondellBasell Channelview fire released more than 13 tons of estimated air pollution, report shows",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSFZkMFo4V0RUeXQ1X285NW13WDFSMllCbzMxZGlNRE5zc3F6VW9nLWRuWEM1enBrbHFCTGFKQ21kTDBkLWFhN2dzRjc4ZHFRYS0wVGJHN204Tl82YUlKZnVWVjAyT21vbnd6YTEwVF9lS0hGMmpEQlU5cnE4eUpLY0phc1ZxN2ptcU1KMzVUOGJrVTAtc3RuM2dWbC1PbVd0bzZjUHdkUnI1VlRfSUQ4THA5UzlYRnpLajlTQVBYLUllRHlES3JNTHFieGRybGRhYUlRODU3LWtzWWNJTkYtQXZvTC11Zw?oc=5",
+    "outlets": 2,
+    "size": 5,
+    "what": "Reports revealed that the LyondellBasell chemical plant fire released over 13 tons of estimated air pollution."
    }
   ]
  },
@@ -7790,11 +7915,11 @@
   "first": "2026-12-18T23:46:05+00:00",
   "last_check": "2026-12-19T11:55:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTUVadmlOMURPWllHOGVWcG9nSU9COXFPX282RkQzTkRkQ1l5S2VpaW9FY0FGZWtzcFNyaHVpb01XXzFPRmVlZUJlVUFBZWdCTDBtQl9hVzhncGxob25sU3VpMm8zU19BaHRCdzhzbmtlNXVlZHhHenMxN1NPNGhIWXpiS2s1Yk5GSkZ0eVhGRWVjdFFJTk5ycUdNa0xmbVBBazl1YzZCSTNhY2t4WjlNcTh5N2NJZE8tR0xsZVI1NDQ1MHlpSW1oMEMyWHFzWG0zTlctLU5xcjJlV1AwSEhhanhiRWTSAeoBQVVfeXFMT2c1RzFsT1Nmdzh3Zk8zRDJBb05PbGNzQVJWbk12UXY0NEJKQlZaZlZIX1I3czV5cF9kems0ZGozMElZYzdKSVJjSWs1bVJXM29ydnBTeHAxU3NMaEJON0VCQzdDOTJCV1dzV254dlRlS1JqOWpfRXNPWHZqY2tnbVFvSXBXSUh0N0E0M2hCbm5PQ19lRjNfenktWTJYUXVFdDQ3Q2JwQVN6X3hmb2tsNENHclVJLS1DaGVUcjhKa25aRzRaOGF4Snh3RDF0bEtyekxab3RVa2RNTEdrOUpZRlEyTUViMzItRExB?oc=5",
-  "next": "Investigation report on factory blast",
-  "next_date": "2027-01-10",
+  "next": "official safety report",
+  "next_date": "2027-01-18",
   "niche": "DISASTER",
-  "one_line": "The death toll rose to 16 following an explosion at Serbia's Prva Iskra factory, with 48 workers rescued from the site.",
-  "topic": "Serbia Prva Iskra factory explosion death toll 16",
+  "one_line": "The death toll rose to 16 following an explosion at Serbia's Prva Iskra factory, where emergency crews rescued 48 people and extinguished the massive fire.",
+  "topic": "Death Toll Rises to 16 in Serbia's Prva Iskra Factory Accident",
   "waves": []
  },
  "serbia-prva-iskra-factory-explosion-16-dead": {
@@ -8429,6 +8554,28 @@
   "one_line": "An explosion sparked a massive fire at a Texas petrochemical plant, triggering shelter-in-place orders for nearby residents.",
   "topic": "Texas petrochemical plant explosion fire",
   "waves": []
+ },
+ "ups-plane-crash-ntsb-date": {
+  "added": "2026-12-19T13:23:16+00:00",
+  "first": "2026-12-19T00:21:00+00:00",
+  "last_check": "2026-12-19T13:23:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
+  "next": "NTSB hearing and final report vote",
+  "next_date": "2027-05-19",
+  "niche": "FLIGHT",
+  "one_line": "The NTSB sets a date in May to vote on the probable cause of the deadly UPS plane crash that killed 15.",
+  "topic": "NTSB vote on UPS plane crash cause",
+  "waves": [
+   {
+    "at": "2026-12-19T13:23:16+00:00",
+    "headline": "NTSB sets date to vote on probable cause of UPS plane crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
+    "outlets": 1,
+    "size": 4,
+    "what": "The NTSB scheduled a date in May to vote on the probable cause of the fatal UPS plane crash."
+   }
+  ]
  },
  "us-measles-outbreak-death": {
   "added": "2026-12-15T00:03:23+00:00",
