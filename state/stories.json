@@ -1458,55 +1458,6 @@
   "topic": "Anduril Fury drone test",
   "us": true
  },
- "anemoi-mol-dual-wind-propulsion-bulk-carrier": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-11T14:01:51+00:00",
-  "headlines": [
-   "Anemoi, MOL Achieve Maritime First with Dual Wind Propulsion on Bulk Carrier",
-   "Anemoi Marine Technologies combines two different types of wind-assisted propulsion on Japanese vessel in world first",
-   "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
-   "First Bulker to Combine Two Wind Propulsion Technologies Delivered to MOL",
-   "Japan's MV Harmony Winds Becomes World's First Ship To Combine Rotor Sails And A Hard Sail"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-12T09:32:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jRVZHOUFxV0pXQ3VWYm5lM2lrVDQ3UDBKU21ySS0tM19BQ0pCdlZqVjhWV1JURWpvUjJHbmtuelUyT0pYSVFvVWFFeU52SUVnV3pXVkRnazVkTHlKTUpPYXlIcGFhandvOFF5TnppeE9UUUc3M0N5cjMyMms?oc=5",
-   "published": "2026-12-12T08:52:39+00:00",
-   "title": "Japan's MV Harmony Winds Becomes World's First Ship To Combine Rotor Sails And A Hard Sail"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jRVZHOUFxV0pXQ3VWYm5lM2lrVDQ3UDBKU21ySS0tM19BQ0pCdlZqVjhWV1JURWpvUjJHbmtuelUyT0pYSVFvVWFFeU52SUVnV3pXVkRnazVkTHlKTUpPYXlIcGFhandvOFF5TnppeE9UUUc3M0N5cjMyMms?oc=5",
-  "names": [
-   "Harmony Winds"
-  ],
-  "one_line": "Japan's MV Harmony Winds becomes the world's first ship to combine rotor sails and a hard sail.",
-  "recent": [
-   {
-    "published": "2026-12-12T01:29:35+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-12T08:52:39+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "MarineLink",
-   "Dry Bulk",
-   "gCaptain",
-   "The Maritime Executive",
-   "Marine Insight"
-  ],
-  "title": "Japan's MV Harmony Winds Becomes World's First Ship To Combine Rotor Sails And A Hard Sail",
-  "topic": "Dual wind propulsion bulk carrier",
-  "us": false
- },
  "antarctic-icebreaker-nuyina-milestone": {
   "alerted": null,
   "big_sent": false,
@@ -2069,6 +2020,34 @@
   "topic": "Atlantis Submarines Barbados anniversary",
   "us": false
  },
+ "attack-on-titan-3-game-guide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "How to Build an S-Rank Squad in Attack on Titan 3",
+   "Stuck on Prototype Gear in Attack on Titan 3? Here's the Fix"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUmVjdVZCNmVXNjlCUlJkRkRSNDBqbUNQZzBhMVZnZnl1dHJkTm9OZTJiNEtTN0p1a2dHYVNURWhyYktua1dFUTVtd0ZJN1lVNy1HeVYyTnZTbGZHQ0xXNk55MlFOY3pKU2ZVa283dTE?oc=5",
+   "published": "2026-12-18T19:13:40+00:00",
+   "title": "How to Build an S-Rank Squad in Attack on Titan 3"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUmVjdVZCNmVXNjlCUlJkRkRSNDBqbUNQZzBhMVZnZnl1dHJkTm9OZTJiNEtTN0p1a2dHYVNURWhyYktua1dFUTVtd0ZJN1lVNy1HeVYyTnZTbGZHQ0xXNk55MlFOY3pKU2ZVa283dTE?oc=5",
+  "names": [],
+  "one_line": "A gaming article details strategies for squad building in the game Attack on Titan 3.",
+  "recent": [],
+  "score": 1,
+  "sources": [
+   "GameRant"
+  ],
+  "title": "How to Build an S-Rank Squad in Attack on Titan 3",
+  "topic": "Attack on Titan 3 guide",
+  "us": false
+ },
  "attack-on-titan-live-action-movie": {
   "alerted": null,
   "big_sent": false,
@@ -2076,19 +2055,19 @@
   "eff": 19,
   "first_seen": "2026-12-18T08:52:07+00:00",
   "headlines": [
-   "Attack on Titan: J.A. Bayona to direct feature adaptation for Warner Bros.",
-   "'Attack on Titan' gets a Hollywood adaptation with J.A. Bayona at the helm",
-   "Attack on Titan Taps Oscar-Nominated Dinosaur Movie Director to Helm Live-Action Adaptation",
    "New ‘Attack on Titan’ Movie May Actually Happen With ‘Jurassic World: Fallen Kingdom’ Director",
    "'Attack on Titan' live-action adaptation to be directed by 'Jurassic World' filmmaker",
-   "'Attack On Titan' Is Getting A Movie From A Controversial Director"
+   "'Attack On Titan' Is Getting A Movie From A Controversial Director",
+   "Warner Bros. Is Making an ‘Attack on Titan’ Live-Action Film With Oscar-Nominated Director J.A. Bayona",
+   "J.A. Bayona to direct ATTACK ON TITAN movie",
+   "‘Attack on Titan’ Live-Action Movie Lands J.A. Bayona"
   ],
   "hot": null,
-  "last_seen": "2026-12-18T17:50:43+00:00",
+  "last_seen": "2026-12-19T09:39:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlVoQkd0VHlDU3dhRmVPUTRfWGpwX1B1Q05GamxoUVFxTGZDeXFsdlZuU3l0U3R4R0tWOV90bEtBNkVvOU1MZVB3QU1ENmlUT2l0RVYtd0gzZmhFNExmSGVlTnJIMG9tZTA4MV82SkZXMUJSUGkwM0Mwd0QtSEEtWHMwbms?oc=5",
-   "published": "2026-12-18T16:54:32+00:00",
-   "title": "'Attack On Titan' Is Getting A Movie From A Controversial Director"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWExZR094YU9fa2VrdExHU3pRckR4SVlYZUhJbTdBUkRteGdwbnk4Njh6aTA3OXVGTUxwRFFQTVdSZmJULTlla1JFcVZTOENGazd4WXJNdTR0cjZ4dzFWaVBwRGZfN3kwWnVEM2dFb0U3dnExc0QtcHZGRDdQWGc4X0Vn?oc=5",
+   "published": "2026-12-18T22:55:46+00:00",
+   "title": "‘Attack on Titan’ Live-Action Movie Lands J.A. Bayona"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlVoQkd0VHlDU3dhRmVPUTRfWGpwX1B1Q05GamxoUVFxTGZDeXFsdlZuU3l0U3R4R0tWOV90bEtBNkVvOU1MZVB3QU1ENmlUT2l0RVYtd0gzZmhFNExmSGVlTnJIMG9tZTA4MV82SkZXMUJSUGkwM0Mwd0QtSEEtWHMwbms?oc=5",
   "names": [
@@ -2097,13 +2076,8 @@
   "one_line": "Attack on Titan is being adapted into a live-action movie directed by J.A. Bayona.",
   "recent": [
    {
-    "published": "2026-12-18T09:06:00+00:00",
-    "source": "Philstar.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T16:54:32+00:00",
-    "source": "Inverse",
+    "published": "2026-12-18T22:55:46+00:00",
+    "source": "iHorror",
     "trade": false
    }
   ],
@@ -2125,7 +2099,10 @@
    "The Express Tribune",
    "ComingSoon.net",
    "Philstar.com",
-   "Inverse"
+   "Inverse",
+   "Men's Journal",
+   "Comics Beat",
+   "iHorror"
   ],
   "title": "'Attack On Titan' Is Getting A Movie From A Controversial Director",
   "topic": "Attack on Titan movie",
@@ -7989,6 +7966,39 @@
   "topic": "Coast Guard cocaine seizure",
   "us": true
  },
+ "coast-guard-cocaine-seizure-san-juan": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbW80ZWlMa3ctTzlfWHppQmk1akVmSGgtSjY1QXM5NTBlRlFvVVJsSHhTTGQzSUVlZFl2dGxlOEZyN2t2NjR0MC1kN3JZNXNsaUNYaG1jYmhnLUx3SUp4YjhvMEM3dk9YZXEtUHlZZGRsSzZWbmc?oc=5",
+   "published": "2026-12-19T03:32:21+00:00",
+   "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbW80ZWlMa3ctTzlfWHppQmk1akVmSGgtSjY1QXM5NTBlRlFvVVJsSHhTTGQzSUVlZFl2dGxlOEZyN2t2NjR0MC1kN3JZNXNsaUNYaG1jYmhnLUx3SUp4YjhvMEM3dk9YZXEtUHlZZGRsSzZWbmc?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard offloaded 5.5 million dollars in seized cocaine in San Juan, Puerto Rico.",
+  "recent": [
+   {
+    "published": "2026-12-19T03:32:21+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
+  "topic": "Coast Guard cocaine offload Puerto Rico",
+  "us": true
+ },
  "coast-guard-cutter-bertholf-pacific": {
   "alerted": null,
   "big_sent": false,
@@ -11026,6 +11036,41 @@
   ],
   "title": "DCI officer arrested as police recover Ksh.7.09M, recruitment documents",
   "topic": "DCI officer arrested",
+  "us": false
+ },
+ "dean-hall-submarine-management-game": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "Dean Hall has a new submarine management game out, and a new games store to launch it on"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0c5ek8tTXJOaUljX3lWWjlwMVdJU3ZLLVZ3a2RBd1ozb1dyLWQ5d292cFVFSlV5ZktKZmhCZUFZV1pMaFJxQzQ4anluckc0WmFZN3NZU3BmVUdSTFJrQUVXYkVQV2UyZnBFUUFsdGJwQmh4U1VuWDhTQjBRUXBfYXZiOTBLNThRSWs1SVBDUnNmanNSRGFxR00wNkJ3bXpTZ0VETDlBeERSa3BzMVZqdEc0emhUeEdxVnA4WkxlR0xSQUxIMFZZdU1BSC1DcGs4UnEySEpB?oc=5",
+   "published": "2026-12-19T00:11:02+00:00",
+   "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0c5ek8tTXJOaUljX3lWWjlwMVdJU3ZLLVZ3a2RBd1ozb1dyLWQ5d292cFVFSlV5ZktKZmhCZUFZV1pMaFJxQzQ4anluckc0WmFZN3NZU3BmVUdSTFJrQUVXYkVQV2UyZnBFUUFsdGJwQmh4U1VuWDhTQjBRUXBfYXZiOTBLNThRSWs1SVBDUnNmanNSRGFxR00wNkJ3bXpTZ0VETDlBeERSa3BzMVZqdEc0emhUeEdxVnA4WkxlR0xSQUxIMFZZdU1BSC1DcGs4UnEySEpB?oc=5",
+  "names": [
+   "Dean Hall"
+  ],
+  "one_line": "Game designer Dean Hall launches a new submarine management game alongside a new digital store.",
+  "recent": [
+   {
+    "published": "2026-12-19T00:11:02+00:00",
+    "source": "PC Gamer",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "PC Gamer"
+  ],
+  "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
+  "topic": "Submarine management video game",
   "us": false
  },
  "deborah-scaling-kiley-survival": {
@@ -19758,6 +19803,39 @@
   "topic": "India pollution control vessel induction",
   "us": false
  },
+ "indian-navy-inducts-amini-diving-support": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "Big boost for India’s maritime strength as Navy inducts sub hunter, diving support vessel",
+   "Navy commissions anti-submarine craft Amini in Visakhapatnam | Hindustan Times",
+   "Indian Navy Inducts GRSE-Built INS Amini to Bolster Anti-Submarine Warfare Capabilities Across Shallow Coastal Waters"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZE1EMHc0blppdkNUcGFqaVY3WnNnNVFTeG9UYjk4eDlDSF9KWDlNaU5sQ0s4Wk9kRHJ0TDlubXR3dGdId3RzazQ3WFB6VFVWWDhwRTI4ZzFCczFZaFFIQVRKWUJ0Uk0zMEQ0ZlIwbUhXbEpRMk5zeE1PQUNuN0w5T19BQVZFWXVXVGxvaldoT2EydWRVdk1pNmdRT21GX1NTWnhGY24wTUlxbk5NWWpDaHRnQ0ROZjhMbUQyN2VIU3FlTTNyV0pLMmVoN1hNM0M2THVORnl0WDV6YjVKZnlVS1JUeWRrSjBXaUNyakFKeUdINXNscXJma1NjZ9IBgAJBVV95cUxQV2R2amxpUUd0TmF5WXlRSm9mekJ2cTF5Y1VLX2ozVUFpWEJoamxxTWpjenhPUkpIUEl0QXBHQzFzUEZjbDRxTzVOOGRRRHRLWmpReU1NZUtqN2Z2czVBUkVRdjBLaEotRWtta3F4MEdYbk9Ubi1Bdk5kbjNscHVONGNnOU1pLVFFNnZ2Y0pGc2h2UDBuVW5JbU1aRHFvODhYYlBKSld4NmpBN0NuVWp5MEtSLVljNHUzUXlLY012RHNwTXJFazUyY3BGS1VxZG0zbUFYaF9jT2hPOTBVX3h4a1F2VXAzNG1mYVBvcHZoa0hTSU9HZVIwUlp3ckpobnlY?oc=5",
+   "published": "2026-12-18T18:29:00+00:00",
+   "title": "Big boost for India’s maritime strength as Navy inducts sub hunter, diving support vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZE1EMHc0blppdkNUcGFqaVY3WnNnNVFTeG9UYjk4eDlDSF9KWDlNaU5sQ0s4Wk9kRHJ0TDlubXR3dGdId3RzazQ3WFB6VFVWWDhwRTI4ZzFCczFZaFFIQVRKWUJ0Uk0zMEQ0ZlIwbUhXbEpRMk5zeE1PQUNuN0w5T19BQVZFWXVXVGxvaldoT2EydWRVdk1pNmdRT21GX1NTWnhGY24wTUlxbk5NWWpDaHRnQ0ROZjhMbUQyN2VIU3FlTTNyV0pLMmVoN1hNM0M2THVORnl0WDV6YjVKZnlVS1JUeWRrSjBXaUNyakFKeUdINXNscXJma1NjZ9IBgAJBVV95cUxQV2R2amxpUUd0TmF5WXlRSm9mekJ2cTF5Y1VLX2ozVUFpWEJoamxxTWpjenhPUkpIUEl0QXBHQzFzUEZjbDRxTzVOOGRRRHRLWmpReU1NZUtqN2Z2czVBUkVRdjBLaEotRWtta3F4MEdYbk9Ubi1Bdk5kbjNscHVONGNnOU1pLVFFNnZ2Y0pGc2h2UDBuVW5JbU1aRHFvODhYYlBKSld4NmpBN0NuVWp5MEtSLVljNHUzUXlLY012RHNwTXJFazUyY3BGS1VxZG0zbUFYaF9jT2hPOTBVX3h4a1F2VXAzNG1mYVBvcHZoa0hTSU9HZVIwUlp3ckpobnlY?oc=5",
+  "names": [
+   "INS Amini"
+  ],
+  "one_line": "The Indian Navy commissions a new anti-submarine craft alongside a specialized diving support vessel.",
+  "recent": [],
+  "score": 28,
+  "sources": [
+   "The Times of India",
+   "Hindustan Times",
+   "Defence.in"
+  ],
+  "title": "Big boost for India’s maritime strength as Navy inducts sub hunter, diving support vessel",
+  "topic": "Indian Navy vessel inductions",
+  "us": false
+ },
  "indian-navy-ins-amini-dsc-a22": {
   "alerted": null,
   "big_sent": false,
@@ -22834,15 +22912,15 @@
   "eff": 65,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "At least 16 migrants, including 8 children, killed in shipwreck off Italian island",
    "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
    "Shipwreck Kills 15 Migrants Off Italy's Lampedusa Island",
    "Lampedusa Shipwreck Kills at Least 14 Migrants Off Italy",
    "Lampedusa shipwreck kills at least 16 migrants, half of them children",
-   "14 migrants drown in Lampedusa shipwreck"
+   "14 migrants drown in Lampedusa shipwreck",
+   "15 migrants dead after vessel hits rocks off Italy's Lampedusa Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T09:19:25+00:00",
+  "last_seen": "2026-12-19T09:39:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcGdobjFhRXFSTm1WUG5tN1YwUWFMYVZEYTVOcTNldjBFdGhkclNtUVZCTS14Sy0yNWVfTjlmcGpiT3JTdlJtaUoxcnNtcnFEYzF2bzJrR203ekJveWhrRlNTTlNQdy1hSW16T2Y5c2NVanJzZFh5blV2VGlkS3Z0S2pYaG4xM0FXbzg1RkhrUlc4Zk9XR1BHT01uR2xqNnhlbVI5R25CeWxfbmE3cFk5TjN2UlVmdmd2bkxzeHF1Tkl2dTFpZjBIZ0h1d2FLdHJMSGNFUzhrdDRSVFVzbGwxeDFkUlR4UklhdjFfSU1KZGd6OGtXd1hZVk5aR2FVVUFsenBSVlJoVk8?oc=5",
    "published": "2026-12-18T18:14:32+00:00",
@@ -22869,7 +22947,8 @@
    "cwibc.co.id",
    "Demokratis.co.id",
    "MLQ.ai",
-   "The New Nation"
+   "The New Nation",
+   "Euronews.com"
   ],
   "title": "Lampedusa shipwreck results in at least 14 dead, nearly half of them children",
   "topic": "Lampedusa migrant shipwreck deaths",
@@ -34971,6 +35050,35 @@
   "topic": "Ro-ro deck fatal trailer accident",
   "us": false
  },
+ "roblox-vessel-game-codes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "Vessel codes (December 2026)",
+   "Vessel Codes (December 2026) — Free Credits & Defibs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUGpEYkhkbncyb0pobnRYa1lzYk9RNHhPS19xbjczZ2FyN25fMzB2NkFoMDA0S2ZXY2duckJHQjZEZDZCeVNsMVp3eENsSU5OTVJUcmFXMVRZQQ?oc=5",
+   "published": "2026-12-18T10:17:18+00:00",
+   "title": "Vessel Codes (December 2026) — Free Credits & Defibs"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbTFVWEtFZXJ0UHprTm5mdXI1Wk5jV0dwTTQ2WGJhQjlnQVlhaHdaaFBFSDZCTE1JMV9VUE5zUElOVk1hVHJtbm9XOFJ3S2tuNzlB?oc=5",
+  "names": [],
+  "one_line": "A gaming article lists active redemption codes for the game Vessel.",
+  "recent": [],
+  "score": 1,
+  "sources": [
+   "Destructoid",
+   "Pro Game Guides"
+  ],
+  "title": "Vessel codes (December 2026)",
+  "topic": "Vessel video game codes",
+  "us": false
+ },
  "romania-cargo-ship-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -38542,6 +38650,33 @@
   "topic": "Fatal SUV crash on I-84",
   "us": true
  },
+ "space-titan-life-building-blocks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT3haZm9ZUVFLc01iWjlWUE1MYThQeHdKeXJhMmlXMVo2eklOSTNtcWJzU3dtNjFFcHcxdUIxNFhubmVJNEYybmYxUDVMb2hNTzFRenY2cGlldUpHeXZsY1hzTGJMbkdUOElYakpEWDdUbUdXSEo5UG51aXNyVm9tejd1ckF2b2RWZU1aZTNSMGItc2lPUUdqZ21KWXRqX1pRVWJnYTFEcTE4eHJxbkk1NDJpTmdXVnpFcDN6UldBY3RuTXpKZ2hVUXpUakl3c3JY?oc=5",
+   "published": "2026-12-18T18:00:00+00:00",
+   "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT3haZm9ZUVFLc01iWjlWUE1MYThQeHdKeXJhMmlXMVo2eklOSTNtcWJzU3dtNjFFcHcxdUIxNFhubmVJNEYybmYxUDVMb2hNTzFRenY2cGlldUpHeXZsY1hzTGJMbkdUOElYakpEWDdUbUdXSEo5UG51aXNyVm9tejd1ckF2b2RWZU1aZTNSMGItc2lPUUdqZ21KWXRqX1pRVWJnYTFEcTE4eHJxbkk1NDJpTmdXVnpFcDN6UldBY3RuTXpKZ2hVUXpUakl3c3JY?oc=5",
+  "names": [],
+  "one_line": "Scientists detect a chemical precursor to building blocks of life in the atmosphere of Saturn's moon Titan.",
+  "recent": [],
+  "score": 5,
+  "sources": [
+   "Space"
+  ],
+  "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+  "topic": "Titan atmosphere life discovery",
+  "us": false
+ },
  "spacex-starbase-facility-blaze": {
   "alerted": null,
   "big_sent": false,
@@ -40728,6 +40863,33 @@
   ],
   "title": "The Deep",
   "topic": "The Deep narrative article",
+  "us": false
+ },
+ "the-titan-game-codes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "The Titan Game codes (December 2026): Full list and how to redeem"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QdzRUM2pRNWJ4ZGIxamp0dFhEZDU1YV9ZZC1QS1E3bHZvaHZ0LUJkdFRqdUVqRkxlY3doakhDbExULWlRNXdvbVdEZVZCMU5zZTNMR3VHcU5WMFAzejROTmktQl9Qd3ZmQjVMTTNodklhLV9V?oc=5",
+   "published": "2026-12-18T13:32:55+00:00",
+   "title": "The Titan Game codes (December 2026): Full list and how to redeem"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QdzRUM2pRNWJ4ZGIxamp0dFhEZDU1YV9ZZC1QS1E3bHZvaHZ0LUJkdFRqdUVqRkxlY3doakhDbExULWlRNXdvbVdEZVZCMU5zZTNMR3VHcU5WMFAzejROTmktQl9Qd3ZmQjVMTTNodklhLV9V?oc=5",
+  "names": [],
+  "one_line": "A gaming guide lists promo codes and redemption tips for The Titan Game.",
+  "recent": [],
+  "score": 1,
+  "sources": [
+   "Radio Times"
+  ],
+  "title": "The Titan Game codes (December 2026): Full list and how to redeem",
+  "topic": "The Titan Game codes",
   "us": false
  },
  "thiruvallam-backwater-tourism-accident": {
@@ -43220,6 +43382,35 @@
   ],
   "title": "'Follow All Signage': 11 U.S. Sailings Affected As Road Security Checkpoints Begin To Cause Congestion For Thousands Of Guests",
   "topic": "U.S. cruise port traffic congestion",
+  "us": true
+ },
+ "us-navy-receives-uss-arkansas": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-19T09:39:07+00:00",
+  "headlines": [
+   "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-19T09:39:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEMzYTFNVVpwX1VReFNYXzMyaWQ1RTRjVW9DTGhraHdDVlduaGdQNnhpTW1EbTdaay1nU0p3d0J3Y3JZUmprWXZ4a3ZWVmNmTVJmdkdLbUFFY0tvS3RVZ21ZNkR1NEhMUUtfT3NGRnBMc29KbWpZRDdsR0FwU1ZDOXZYX2h0MWlVSVhuZFJIZlk?oc=5",
+   "published": "2026-12-18T19:43:59+00:00",
+   "title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEMzYTFNVVpwX1VReFNYXzMyaWQ1RTRjVW9DTGhraHdDVlduaGdQNnhpTW1EbTdaay1nU0p3d0J3Y3JZUmprWXZ4a3ZWVmNmTVJmdkdLbUFFY0tvS3RVZ21ZNkR1NEhMUUtfT3NGRnBMc29KbWpZRDdsR0FwU1ZDOXZYX2h0MWlVSVhuZFJIZlk?oc=5",
+  "names": [
+   "USS Arkansas"
+  ],
+  "one_line": "The U.S. Navy officially accepts delivery of the new Virginia-class attack submarine Arkansas.",
+  "recent": [],
+  "score": 38,
+  "sources": [
+   "Naval News"
+  ],
+  "title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+  "topic": "Navy receives USS Arkansas",
   "us": true
  },
  "uscg-boating-flotation-devices-warning": {

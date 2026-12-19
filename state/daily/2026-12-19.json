@@ -1,5 +1,5 @@
 {
- "ai_calls": 267,
+ "ai_calls": 275,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,21 @@
    "conf": 100,
    "reason": "Merchant ships hit by drones in the Black Sea near Romania, directly connected to the ongoing war in Ukraine.",
    "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Taiwan indigenous submarine program directly tied to deterrence of Chinese cross-strait military invasion",
+   "title": "Taiwan’s first indigenously-built submarine nears delivery. Help comes from US, India & other allies"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on merchant ships off Romania linked to the Russia-Ukraine war.",
+   "title": "Drones attacked three merchant ships off the coast of Romania"
+  },
+  {
+   "conf": 100,
+   "reason": "Military drone strikes on ships related to the Ukraine grain export corridor and conflict.",
+   "title": "Drones Strike Three Ships as Ukraine Plans Grain Export Fleet"
   }
  ],
  "items": [
@@ -938,6 +953,118 @@
    "story": "mauritius-crystal-meth-bust",
    "title": "Indian Navy Helps Mauritius Make Its Largest-Ever Drug Seizure Of 360 Kg At Sea",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "space-titan-life-building-blocks",
+   "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 8,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "Warner Bros. Is Making an ‘Attack on Titan’ Live-Action Film With Oscar-Nominated Director J.A. Bayona",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 58,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "15 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "the-titan-game-codes",
+   "title": "The Titan Game codes (December 2026): Full list and how to redeem",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 8,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "J.A. Bayona to direct ATTACK ON TITAN movie",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 8,
+   "story": "attack-on-titan-live-action-movie",
+   "title": "‘Attack on Titan’ Live-Action Movie Lands J.A. Bayona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dean-hall-submarine-management-game",
+   "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 28,
+   "story": "indian-navy-inducts-amini-diving-support",
+   "title": "Big boost for India’s maritime strength as Navy inducts sub hunter, diving support vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 26,
+   "story": "indian-navy-inducts-amini-diving-support",
+   "title": "Navy commissions anti-submarine craft Amini in Visakhapatnam | Hindustan Times",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 26,
+   "story": "indian-navy-inducts-amini-diving-support",
+   "title": "Indian Navy Inducts GRSE-Built INS Amini to Bolster Anti-Submarine Warfare Capabilities Across Shallow Coastal Waters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "attack-on-titan-3-game-guide",
+   "title": "How to Build an S-Rank Squad in Attack on Titan 3",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "attack-on-titan-3-game-guide",
+   "title": "Stuck on Prototype Gear in Attack on Titan 3? Here's the Fix",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "roblox-vessel-game-codes",
+   "title": "Vessel codes (December 2026)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 1,
+   "story": "roblox-vessel-game-codes",
+   "title": "Vessel Codes (December 2026) — Free Credits & Defibs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "coast-guard-cocaine-seizure-san-juan",
+   "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
+   "us": true
   }
  ],
  "morning_sent": true,
