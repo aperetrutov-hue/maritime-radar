@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 251,
  "alerts": [],
  "blocked": [
   {
@@ -1474,6 +1474,20 @@
    "story": "redington-beach-boat-dock-lawsuit",
    "title": "Florida Town Blocks Girl Who Can’t Walk From Riding on Dad’s Boat",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "silversea-silver-nova-yacht-rescue",
+   "title": "Silversea Cruise Ship Diverts to Aid Yacht in the Atlantic",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "mediterranean-migrant-boat-rescue-dec-2026",
+   "title": "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called.",
+   "us": false
   }
  ],
  "morning_sent": true,
