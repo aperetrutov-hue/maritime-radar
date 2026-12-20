@@ -1,0 +1,53 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "US military strike on alleged drug-smuggling boat in the Caribbean.",
+   "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes on alleged drug-smuggling boat.",
+   "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia"
+  },
+  {
+   "conf": 60,
+   "reason": "Civil unrest and violent clashes resulting in fatalities.",
+   "title": "Bangladesh clashes kill 8; Home Minister says attackers fired 'indiscriminately'"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "svpd-electric-motorcycle-warning",
+   "title": "SVPD warns parents about electric motorcycles after teen injured in collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "kenya-meth-trafficking-conviction",
+   "title": "Kenya: 6 Iranians Guilty in $63m Meth Case",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "gambia-migrants-day-memorial",
+   "title": "Hundreds in Gambia mark Migrants Day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "india-mauritius-maritime-drug-bust",
+   "title": "India and Mauritius Seize Narcotics Worth Rs 1,050 Crore in Joint Maritime Operation",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
