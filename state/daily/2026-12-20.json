@@ -1,5 +1,5 @@
 {
- "ai_calls": 165,
+ "ai_calls": 170,
  "alerts": [],
  "blocked": [
   {
@@ -975,6 +975,34 @@
    "story": "police-investigating-reece-walsh",
    "title": "Police investigating Reece Walsh over alleged petrol station scuffle",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "m6-hgv-van-crash",
+   "title": "Two men killed in M6 horror crash after HGV hits broken down van",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "us-navy-ships-collision-caribbean",
+   "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "windstar-cruises-star-explorer-delivery",
+   "title": "Windstar Cruises takes delivery of Star Explorer following conversion in Portugal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "blue-dream-melody-auction",
+   "title": "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -983,7 +1011,8 @@
   "bangladesh-gopalganj-madaripur-clashes-7-dead",
   "laguardia-controllers-suspended-runway-collision",
   "florida-learjet-crash-weather-warnings",
-  "spacex-starship-flight-16-launch"
+  "spacex-starship-flight-16-launch",
+  "nagaur-bus-tanker-collision"
  ],
  "yt_searches": 0
 }

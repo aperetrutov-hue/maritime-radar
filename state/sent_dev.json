@@ -2286,18 +2286,6 @@
  {
   "alts": [
    [
-    "50000",
-    "apart",
-    "breaking",
-    "carrying",
-    "crashing",
-    "feet",
-    "midair",
-    "minute",
-    "nosedive",
-    "south"
-   ],
-   [
     "24000",
     "call",
     "distress",
@@ -2613,6 +2601,16 @@
     "killing",
     "minute",
     "plummeted"
+   ],
+   [
+    "24000",
+    "call",
+    "coast",
+    "distress",
+    "feet",
+    "killing",
+    "minute",
+    "plunged"
    ]
   ],
   "at": "2026-12-16T20:44:43+00:00",
@@ -3733,6 +3731,13 @@
     "recorder",
     "representing",
     "rule"
+   ],
+   [
+    "attorney",
+    "criticized",
+    "data",
+    "recorder",
+    "rule"
    ]
   ],
   "at": "2026-12-19T07:44:15+00:00",
@@ -4250,9 +4255,23 @@
   "what": "NTSB reports pilots reported ice buildup and turbulence five minutes before a deadly South Florida Learjet crash."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "16",
+    "arms",
+    "assessed",
+    "explosion",
+    "factory",
+    "intelligence",
+    "military",
+    "responsible",
+    "russia",
+    "service"
+   ]
+  ],
   "at": "2026-12-20T10:30:55+00:00",
   "id": [
+   "gru",
    "russias",
    "serbia",
    "serbian"
@@ -4278,9 +4297,21 @@
   "what": "US intelligence has assessed that Russia's military spy service was responsible for the deadly explosions at a Serbian explosives factory."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "16",
+    "attempting",
+    "catch",
+    "coast",
+    "double",
+    "launche",
+    "rocket",
+    "unprecedented"
+   ]
+  ],
   "at": "2026-12-20T11:00:00+00:00",
   "id": [
+   "space",
    "spacex",
    "starbase",
    "starship",
@@ -4305,5 +4336,29 @@
    "targeting"
   ],
   "what": "SpaceX is targeting a Sunday launch for Starship Flight 16 from Starbase, Texas, attempting a historic double catch."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T11:29:38+00:00",
+  "id": [
+   "nagaur",
+   "rajasthan"
+  ],
+  "key": "nagaur-bus-tanker-collision",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "nagaur"
+  ],
+  "tk": [
+   "32",
+   "between",
+   "collision",
+   "head",
+   "injured",
+   "tanker"
+  ],
+  "what": "Six people were killed and 32 injured in a head-on collision between a bus and a tanker in Nagaur, Rajasthan."
  }
 ]

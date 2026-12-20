@@ -31,6 +31,18 @@
   "topic": "1880 Lake Superior shipwreck found",
   "waves": []
  },
+ "1880-lake-superior-shipwreck-found-intact": {
+  "added": "2026-12-20T11:29:38+00:00",
+  "first": "2026-12-19T19:23:00+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
+  "next": "Underwater exploration documentary release",
+  "next_date": "2027-01-20",
+  "niche": "SCIENCE",
+  "one_line": "An 1880 shipwreck has been discovered intact in Lake Superior with underwater photos released.",
+  "topic": "1880 Lake Superior shipwreck found intact",
+  "waves": []
+ },
  "1880-shipwreck-found-lake-superior": {
   "added": "2026-12-19T21:50:01+00:00",
   "first": "2026-12-18T16:01:10+00:00",
@@ -102,6 +114,7 @@
  "afton-mountain-rockslide-i64": {
   "added": "2026-12-17T00:47:58+00:00",
   "aka": [
+   "afton-mountain-i64-rockslide-reopening",
    "afton-mountain-rockslide-i64-reopening",
    "afton-mountain-rockslide-i64-repairs",
    "i-64-afton-mountain-rockslide-reopening"
@@ -701,8 +714,8 @@
   "first": "2026-12-17T05:16:00+00:00",
   "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1ZwekxudzhveGtaM1ZXQTItUXBZajdDd3FJTEpVelM4SUdmU2t3eC0tWnZpRnp3UnF1cWFua1BZX0ZaVThpWEFWenh0Yjc0aERGRWMwc0hMTU5qQlFacG9JVWZBQkJ4RDBiLWlmUk95MFZZUzR1Wmh1TjE0eDhtVjVodmJ3QTIyR1d5a1FQbw?oc=5",
-  "next": "Official conclusion of rescue efforts and final casualty report",
-  "next_date": "2026-12-22",
+  "next": "Rescue operations update",
+  "next_date": "2026-12-19",
   "niche": "ENG",
   "one_line": "Rescuers made a final push through 720 meters of toxic passages as the Asansol mine blast death toll climbed to 36.",
   "topic": "Asansol mine blast final push to reach trapped miners",
@@ -1292,7 +1305,7 @@
  "brooklyn-building-collapse-8-dead": {
   "added": "2026-12-16T08:28:26+00:00",
   "first": "2026-12-16T00:23:32+00:00",
-  "last_check": "2026-12-19T10:57:01+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTnRfZnZ4d3hzQndlbHVLNTdXOFVvaVNpSUdJWkVxU1U4cnNHZFhreUxjX0hDVE01VkFnLXZPT29rOTNOeHNNZW1MR0lxZjczTGtXWjJDTGZWNThSaVhqaEhqMzZfOWZhMXZ6RnFlck1KaTBKLXFtLVNwd3RuYUF0NDNJODNMUXFkNS1rMW02N29zVGJaaEc2YnRfZU56N3VESmhFT2xDaGVEaW5zZVhhUTV4NHo2ZlhGenJiMlRwYVdXZWcyUk5sNXVDYjZMVDJzZmwyd0k3MlJtRFdQZ0hISzNWLXlTekZ0dEN6RmZqUlg1THlkU1MyTjNRd2xVYXAzWV9nRS13djJ6YlhJMVJ5anhfMTR1R0hTdXhvakVENjlMcGZUS1BFTFNkM1BCQmF0TV8wZVhvYWpCRy1xeE1tV2M3bmtVTmpaNk8yTWVLbk91WGg1TE1DQ3B4TXYxU09sc3c?oc=5",
   "next": "Subcontractor fine or inspection report",
   "next_date": "2027-01-15",
@@ -1802,6 +1815,16 @@
    }
   ]
  },
+ "car-slams-missouri-home-flip": {
+  "added": "2026-12-20T11:29:38+00:00",
+  "first": "2026-12-19T19:29:38+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
+  "link": "https://youtu.be/1S3XJlhBo3A",
+  "niche": "ROAD",
+  "one_line": "A car slammed into a Missouri home and the driver attempted to flip it back over.",
+  "topic": "Car crashes into Missouri home",
+  "waves": []
+ },
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
@@ -2071,7 +2094,8 @@
  "china-pulls-cnn-off-air-nvidia-report": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
-   "china-pulls-cnn-air-nvidia-report"
+   "china-pulls-cnn-air-nvidia-report",
+   "china-pulls-cnn-nvidia-report"
   ],
   "first": "2026-12-19T18:10:24+00:00",
   "last_check": "2026-12-20T04:10:24+00:00",
@@ -3774,7 +3798,7 @@
  "florida-learjet-crash-ntsb-50000-feet": {
   "added": "2026-12-19T09:59:33+00:00",
   "first": "2026-12-18T11:40:43+00:00",
-  "last_check": "2026-12-19T10:27:44+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
   "next": "NTSB preliminary report release",
   "next_date": "2027-01-18",
@@ -4488,8 +4512,8 @@
   "first": "2026-12-18T23:38:41+00:00",
   "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://youtu.be/MoygdzBa318",
-  "next": "First court appearance and arraignment",
-  "next_date": "2026-12-23",
+  "next": "Court appearance",
+  "next_date": "2027-01-05",
   "niche": "VIRAL",
   "one_line": "A Hialeah postal employee was charged after a heated confrontation with a customer was captured on social media video, drawing hundreds of thousands of views.",
   "topic": "Hialeah postal employee charged after confrontation video",
@@ -4532,7 +4556,7 @@
   "first": "2026-12-18T23:43:25+00:00",
   "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://youtu.be/MoygdzBa318",
-  "next": "Bond hearing or initial court date",
+  "next": "Court appearance",
   "next_date": "2026-12-22",
   "niche": "VIRAL",
   "one_line": "A Hialeah postal employee was charged after a heated confrontation with a customer was captured on social media video.",
@@ -5674,8 +5698,8 @@
   "first": "2026-12-18T10:25:00+00:00",
   "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
-  "next": "Release of underwater footage or historical society details",
-  "next_date": "2026-12-24",
+  "next": "marine archaeology documentation release",
+  "next_date": "2027-03-19",
   "niche": "SCIENCE",
   "one_line": "Researchers searching for a lost Air Force jet discovered a nearly intact 145-year-old shipwreck at the bottom of Lake Superior.",
   "topic": "Lake Superior shipwreck discovery",
@@ -7280,8 +7304,8 @@
   "next": "Federal updates on investigation",
   "next_date": "2026-12-24",
   "niche": "FLIGHT",
-  "one_line": "Reports indicate a missing American pilot and former Massport employee accused in a hacking case may have fled to Russia.",
-  "topic": "Missing American pilot may have fled to Russia",
+  "one_line": "Reports indicate a missing American pilot and former employee may have fled to Russia.",
+  "topic": "Missing American pilot",
   "waves": [
    {
     "at": "2026-12-19T21:50:01+00:00",
@@ -7440,10 +7464,10 @@
  "mississippi-coast-plane-crash-no-distress-call": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-15",
+  "next": "Preliminary NTSB accident report",
+  "next_date": "2027-01-08",
   "niche": "FLIGHT",
   "one_line": "NTSB reports that the pilot made no distress call before a plane plunged 24,000 feet per minute off the Mississippi coast, killing six family members.",
   "topic": "Mississippi plane crash no distress call NTSB",
@@ -7457,6 +7481,16 @@
     "size": 8,
     "tg": "2026-12-19T09:59:33+00:00",
     "what": "The NTSB released a new report revealing that the pilot made no distress call before the plane rapidly plummeted off the Mississippi coast."
+   },
+   {
+    "at": "2026-12-20T11:29:38+00:00",
+    "dup": "R3 same place, same kind, same words",
+    "headline": "Pilot Made No Distress Call Before Mississippi Crash That Killed Six Family Members, NTSB Says",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
+    "outlets": 3,
+    "size": 7,
+    "what": "The NTSB released a report revealing that the pilot made no distress call before the plane plunged 24,000 feet per minute off the Mississippi coast, killing six family members."
    }
   ]
  },
@@ -8061,7 +8095,7 @@
  "ntsb-ups-plane-crash-vote-date": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-19T00:21:00+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
   "next": "NTSB board meeting",
   "next_date": "2027-05-15",
@@ -8193,7 +8227,7 @@
  "oklahoma-apartment-fire-rescue-drone": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T21:39:56+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5",
   "next": "Official fire marshal cause determination",
   "next_date": "2026-12-23",
@@ -9457,7 +9491,7 @@
  "powerful-christmas-week-winter-storm": {
   "added": "2026-12-19T09:59:33+00:00",
   "first": "2026-12-19T08:10:00+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
   "next": "Storm landfall and travel disruption reports",
   "next_date": "2026-12-21",
@@ -9892,10 +9926,10 @@
  "serbia-explosives-factory-blast-16-dead": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-17T19:19:06+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
-  "next": "Official investigation report",
-  "next_date": "2027-01-19",
+  "next": "International investigation findings or Serbian government official response",
+  "next_date": "2026-12-28",
   "niche": "ENG",
   "one_line": "An arms factory explosion in Serbia killed 16 people and injured over 1,700, with intelligence probing potential sabotage.",
   "topic": "Serbia arms factory blast",
@@ -9909,6 +9943,16 @@
     "size": 7,
     "tg": "2026-12-19T09:59:33+00:00",
     "what": "The death toll from the massive explosives factory blast in Serbia has risen to 16 victims."
+   },
+   {
+    "at": "2026-12-20T11:29:38+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXhldDBxZEVKOVBpVTVrcy1kNzFvQ0E1LXVidEhzUTlRWHlUbWlSVDM0SlVmQWhpU19YMk9LaDU5NzNDOGN3Sm1DRjhDWFdXQUVwQXdoelRpRWoxVWxlRGNGMGt3cjRuaUlieC1pN2xHTWl4aV82bGJnWUU4SlczNDRYV3RFenlOd1JBcmttWWZjdXB2ckHSAZgBQVVfeXFMUExOb3NiTlpxVzVkdHBrcG96ejkyY2lEOVRzVE5FZmlDZjd4RUdPVmp6VUFuRnIxd2Y3TlZwQ2tFY3h6cy1DTUZLYnJuckZIM2Z5SkxHS1RfUHZ1MTg3d3J4OG42VERLdHkydVhzX0VQcUFlb3Nuc18zMWgzRF9Ld0lNelJDSERKNGZzTWFBNWMzdWYwc082WTQ?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "US intelligence officials assessed that Russia's military spy service (GRU) was responsible for the deadly arms factory explosions in Serbia that killed 16 people."
    }
   ]
  },
@@ -10019,11 +10063,11 @@
   "first": "2026-12-19T11:15:44+00:00",
   "last_check": "2026-12-20T04:10:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTldfMFphOTRzY2kxMldlZjdNcFhtbDlHTnQ3b2lGeWZnbk40dUJiWWpzaEJwOGthU09kTTVtRjFMQ09HNEFaUEVQcE9vSS0teUlzSmhXS3ZISmxLR1RLNUxLWXlLZHJvZDRpZlJPbXNRSDlGS0xfUFktYzgtakV5aFZZLU5yWndGUEVyN3U4aDRnamNMWV94eUN5NEZ0TU1TdGhuaNIBqgFBVV95cUxPUjB3OGxfMUZGX0NuTGhRNXB3Nll2S0pCMUR5dlZSbEpmbjM0VUlYS2pldUp6WHRnRnpoSGFaX2J0SWJNU2E0a2dPSmRYUXVnelUwdXJTT0pwcjNNdmlYT3JJem9RWTBuVjdlQkNiYVp1NWtYZWNSdk9UYVhNQlFFU0dHeEN6anJFdklxbWVqXzBmVzhXUE5HRlBtMUVHamFIUXB1VmFlOEdwUQ?oc=5",
-  "next": "NTSB aircraft recovery report",
+  "next": "NTSB preliminary accident report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "A small aircraft bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school with no injuries reported.",
-  "topic": "Small plane emergency landing Ventura school",
+  "one_line": "A small plane bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school.",
+  "topic": "Plane emergency landing Ventura school",
   "waves": []
  },
  "snowy-weekend-mountain-driving-conditions": {
@@ -10090,7 +10134,8 @@
   "added": "2026-12-18T07:53:19+00:00",
   "aka": [
    "spacex-falcon-9-amazon-leo-satellites",
-   "spacex-falcon-9-amazon-leo-satellites-30th-flight"
+   "spacex-falcon-9-amazon-leo-satellites-30th-flight",
+   "spacex-falcon-9-amazon-satellites-launch"
   ],
   "first": "2026-12-17T06:38:48+00:00",
   "last_check": "2026-12-19T23:17:41+00:00",
@@ -10218,13 +10263,13 @@
  "spacex-starship-flight-16-double-catch": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T11:05:00+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFFcEk5M3dHYXBLX0oxSGV3RlRBdXZnanE3LXVENndnTUNSSlNlTE5RNkZSenM0OFpPR0R3RHlfWFoxLVVldFdLb29MTXExNUZyWVVBX1RIQ2t2MmNpejN4c1JQWUs4NHk3a2hFdHNUV0FpdXZiSXdLazMtRm9fVXJBUXJ0VDRvX2ZmTV9Qak5RSjVSTnJzSFp6VG4?oc=5",
   "next": "Starship Flight 16 launch",
-  "next_date": "2026-12-20",
+  "next_date": "2027-01-15",
   "niche": "SPACE",
-  "one_line": "SpaceX prepares for Starship Flight 16 from Starbase Texas, attempting a historic double catch of the booster and ship.",
-  "topic": "SpaceX Starship Flight 16 double catch",
+  "one_line": "SpaceX attempts a historic double catch for Starship Flight 16 from Starbase Texas, with the rocket nailing its landing before an explosion.",
+  "topic": "SpaceX Starship Flight 16 double catch attempt",
   "waves": []
  },
  "spacex-starship-flight-16-preparations": {
