@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 117,
  "alerts": [],
  "blocked": [
   {
@@ -589,6 +589,27 @@
    "story": "bermuda-origin-british-shipwreck",
    "title": "Bermuda: 'An island paradise' born from a British shipwreck",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dharbandora-car-tanker-collision",
+   "title": "Three injured after car hits tanker lying on highway in Dharbandora",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "jaipur-suv-truck-collision",
+   "title": "Three Young Women from Same Family Killed as Speeding SUV Rams into Truck in Jaipur; Three Injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss",
+   "us": false
   }
  ],
  "morning_sent": true,

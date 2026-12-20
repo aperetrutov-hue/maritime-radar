@@ -11163,6 +11163,41 @@
   "topic": "French customs interceptor boat",
   "us": false
  },
+ "dharbandora-car-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T07:15:44+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-20T07:15:44+00:00",
+  "headlines": [
+   "Three injured after car hits tanker lying on highway in Dharbandora"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T07:15:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFdNY2puRnBNS2s5eHVnbnJpbXZNUWZmZGdDekhTWTU3NUpDRWNyeEVlRGN3UWwyTjlGVGRjNTh5Sl9aaFhUZlJha0ZoN1NhSTFjaTZubU1jMFRoRW1HSUZwcGI3R1g1VHhnMS1TVUpya1RnMlludjVtb0hVMTlhMDdfUF9EWkxOSVZsWGdJbkZjaXZMNnJuYkttSjZjMTFfS0VENEJ6cFhrZ2xtb0pBeHZB?oc=5",
+   "published": "2026-12-20T06:18:04+00:00",
+   "title": "Three injured after car hits tanker lying on highway in Dharbandora"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFdNY2puRnBNS2s5eHVnbnJpbXZNUWZmZGdDekhTWTU3NUpDRWNyeEVlRGN3UWwyTjlGVGRjNTh5Sl9aaFhUZlJha0ZoN1NhSTFjaTZubU1jMFRoRW1HSUZwcGI3R1g1VHhnMS1TVUpya1RnMlludjVtb0hVMTlhMDdfUF9EWkxOSVZsWGdJbkZjaXZMNnJuYkttSjZjMTFfS0VENEJ6cFhrZ2xtb0pBeHZB?oc=5",
+  "names": [],
+  "one_line": "Three people were injured after a car collided with a tanker lying on a highway in Dharbandora.",
+  "recent": [
+   {
+    "published": "2026-12-20T06:18:04+00:00",
+    "source": "The Goan",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Goan"
+  ],
+  "title": "Three injured after car hits tanker lying on highway in Dharbandora",
+  "topic": "Car tanker highway collision",
+  "us": false
+ },
  "dhl-peak-shipping-cvg": {
   "alerted": null,
   "big_sent": false,
@@ -20291,6 +20326,41 @@
   "topic": "Subway killing trial defense",
   "us": true
  },
+ "jaipur-suv-truck-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T07:15:44+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-20T07:15:44+00:00",
+  "headlines": [
+   "Three Young Women from Same Family Killed as Speeding SUV Rams into Truck in Jaipur; Three Injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T07:15:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFFkNFl2RDBaNzZTQU1Fc2VRQkVDbU90US1JemZGMHBNanpTVktSbEZabTV1VlpqRTl3X0d5YzVZRmpzUWlZWXFtbEJ2MTZYOW1wT1lpcmNUb1lhTWhNNWdseGF2RUlWdTBTVC1oSVpjaThfNHpGLWRhendTZjlaUGFZcUUwSVdzUVc5TFNXUi1ZUHlYejlqWkJpZXhkNU1VaG9aaC1MLTBJUVNralEwNDk5MUJPZE10bERrVTRxN0E?oc=5",
+   "published": "2026-12-20T06:55:55+00:00",
+   "title": "Three Young Women from Same Family Killed as Speeding SUV Rams into Truck in Jaipur; Three Injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFFkNFl2RDBaNzZTQU1Fc2VRQkVDbU90US1JemZGMHBNanpTVktSbEZabTV1VlpqRTl3X0d5YzVZRmpzUWlZWXFtbEJ2MTZYOW1wT1lpcmNUb1lhTWhNNWdseGF2RUlWdTBTVC1oSVpjaThfNHpGLWRhendTZjlaUGFZcUUwSVdzUVc5TFNXUi1ZUHlYejlqWkJpZXhkNU1VaG9aaC1MLTBJUVNralEwNDk5MUJPZE10bERrVTRxN0E?oc=5",
+  "names": [],
+  "one_line": "Three young women from the same family were killed and three others injured when a speeding SUV rammed into a truck in Jaipur.",
+  "recent": [
+   {
+    "published": "2026-12-20T06:55:55+00:00",
+    "source": "Udaipur Kiran",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Udaipur Kiran"
+  ],
+  "title": "Three Young Women from Same Family Killed as Speeding SUV Rams into Truck in Jaipur; Three Injured",
+  "topic": "SUV rams into truck",
+  "us": false
+ },
  "jalpaiguri-dense-fog-road-accident": {
   "alerted": null,
   "big_sent": false,
@@ -27751,20 +27821,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T06:46:16+00:00",
+  "brk_at": "2026-12-20T07:15:44+00:00",
   "brk_score": 15,
   "eff": 15,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Six Killed, 32 Injured as Tourist Bus Collides Head-On with Tanker in Rajasthan’s Nagaur",
    "6 Killed, More Than 20 Injured As Minibus Carrying Wedding Guests Hits Tanker In Rajasthan’s Nagaur",
    "Four killed, 27 injured as bus carrying wedding guests collides with tanker on Rajasthan's Nagaur-Jodhpur",
    "Rajasthan: 6 dead as mini bus collides with trailer in Nagaur, PM expresses grief",
    "6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan",
-   "Nagaur Bus Accident: Six Killed, 32 Injured in Tourist Bus-Tanker Collision; PM Modi Expresses Grief"
+   "Nagaur Bus Accident: Six Killed, 32 Injured in Tourist Bus-Tanker Collision; PM Modi Expresses Grief",
+   "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T06:46:16+00:00",
+  "last_seen": "2026-12-20T07:15:44+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGtiLWp2M3lBX3RscHhCZi1Vb1NjcUhsem5GeHpLMnNDZWt4UU12Y19Ua1pBQTlHb2NKR190QTNCX0pXc1NXa19kanFBU3pQa3EzVHVxdVcxTm1SOVUwOFR6dkVUS21OVDNKV3JXSllvcjQwWFA1ZDN4UUtUNEd4VldsUnU4UTNpYkM1NzcyZDJIMlQxUVZRa1RROElHa2Z4UXNZdFdhN0RCeEJfaTlmb0d2MWpCMXA4RFY3c2FXcjc?oc=5",
    "published": "2026-12-20T06:39:05+00:00",
@@ -27774,16 +27844,6 @@
   "names": [],
   "one_line": "Six people were killed and over twenty injured when a minibus carrying wedding guests collided with a trailer in Nagaur, Rajasthan.",
   "recent": [
-   {
-    "published": "2026-12-19T19:07:39+00:00",
-    "source": "Dailyhunt",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T19:12:32+00:00",
-    "source": "The News Mill",
-    "trade": false
-   },
    {
     "published": "2026-12-20T01:21:53+00:00",
     "source": "Republic World",
@@ -27838,6 +27898,11 @@
     "published": "2026-12-20T06:39:05+00:00",
     "source": "Udaipur Kiran",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T06:37:27+00:00",
+    "source": "Kalinga TV",
+    "trade": false
    }
   ],
   "score": 15,
@@ -27855,7 +27920,8 @@
    "The Economic Times",
    "News9live",
    "NDTV",
-   "Udaipur Kiran"
+   "Udaipur Kiran",
+   "Kalinga TV"
   ],
   "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
   "topic": "Tourist bus tanker collision",
