@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone strikes on merchant ships in the Black Sea during the ongoing Russia-Ukraine war.",
+   "title": "Drones strike three merchant ships off Romania’s Black Sea coast, leaving a tanker ablaze and its captain missing"
   }
  ],
  "items": [
@@ -223,6 +228,55 @@
    "score": 30,
    "story": "mauritius-crystal-meth-bust",
    "title": "Major anti-drug operation in the Indian Ocean, India and Mauritius recover narcotics worth ₹1,050 crore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "united-states-coast-guard-news",
+   "title": "261112-G-G0200-1002",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy, Mauritius Coast Guard Intercept Dhow With 360 Kg Drugs; 5 Iranians, 4 Pakistanis Held",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "french-navy-narco-sub",
+   "title": "After narco submarine has been spotted by fishermen:",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gambia-migrants-day-memorial",
+   "title": "Hundreds in Gambia mark International Migrants Day honouring Africans who died at sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "flanagan-road-medical-incident",
+   "title": "Female reported sick near Pearl Street in Albany, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Busts Drug Ship With Four Pakistanis, Seizes ₹1,050 Crore Meth After 36-Hour Operation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Sri Lanka arrests six suspects in major drug seizure",
    "us": false
   }
  ],

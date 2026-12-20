@@ -5963,55 +5963,6 @@
   "topic": "Carnival Luminosa Brisbane return",
   "us": true
  },
- "carnival-sunshine-rough-weather-delay": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T02:07:52+00:00",
-  "brk_score": 40,
-  "eff": -12,
-  "first_seen": "2026-12-12T03:54:28+00:00",
-  "headlines": [
-   "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed",
-   "Carnival Sunshine Delays Bahamas Cruise From Norfolk",
-   "The sea was very rough😱",
-   "Unfavorable Weather Delays Carnival Sunshine Operations in Norfolk"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T02:07:52+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/unfavorable-weather-delays-carnival-sunshine-operations-in-norfolk/",
-   "published": "2026-12-13T01:32:17+00:00",
-   "title": "Unfavorable Weather Delays Carnival Sunshine Operations in Norfolk"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3k2cXNoU0piTXZoOHBIaXhxSi12WWE3Nlp4WTd4REViUkNGQ0xXcWVnTjVOVzVPVkV0U282WThNX2tpMW5ZNDVqZXVpUVRlck5TX1I3dmZhT21IZjdVa2s5ZVRNU0h0aFFDTG1PZHpfT3FNM1d6MVBpeElreW90bDFQcmRWS0lSNjVfSXZzaUE?oc=5",
-  "names": [
-   "Carnival Sunshine"
-  ],
-  "one_line": "Footage emerges showing extremely rough sea conditions experienced by a cruise vessel.",
-  "recent": [
-   {
-    "published": "2026-12-12T14:55:54+00:00",
-    "source": "Rus Tourism News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T01:32:17+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Cruise Hive",
-   "Rus Tourism News",
-   "NewsBreak: Local News & Alerts",
-   "Cruise Industry News"
-  ],
-  "title": "The sea was very rough😱",
-  "topic": "Carnival Sunshine weather delay",
-  "us": true
- },
  "cartoon-movie-2027-irish-selection": {
   "alerted": null,
   "big_sent": false,
@@ -13723,33 +13674,36 @@
  "flanagan-road-medical-incident": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T02:22:46+00:00",
+  "brk_score": 5,
   "first_seen": "2026-12-19T14:21:44+00:00",
   "headlines": [
-   "Person with altered consciousness at Flanagan Road, West Monroe LA"
+   "Person with altered consciousness at Flanagan Road, West Monroe LA",
+   "Female reported sick near Pearl Street in Albany, Albany NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T14:21:44+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3FNZk1abS0zSkgycjJtOEZfeW43NjNSZlZ3TGt6SVRyR1pURHNEWEd6eER2d3dYVTUyUXctTlo3SFpualRUSXBlSFhTa0t5VWpjcGxCRjBVUGJzcjUwYU5ld0g5QVFxUDdQYnN2QlBZbk1VSUE0dk5CUXREemxmUWlnQ0JmT3NYWlBhdWNyVDBqVzRkTF8xdEFyNDhnbWdGcGhkTEw3X0s0RERMRGtkcTNHZVJlcTQ1ZHZJN2wyYUY?oc=5",
-   "published": "2026-12-19T04:37:30+00:00",
-   "title": "Person with altered consciousness at Flanagan Road, West Monroe LA"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWJEOTUyT2x1eGxhX2twd3JadThOZkFBUDdMY3BUQUJ4WUlrTkd1TXdnbzVQc190TjJYWEY1SWZWakZ2WEJwTnVPYVZjNERsTmtIdnFKTzQ4eFMwWDNyYTFLTWtDSXNOQWFhUVpRYTFNRG5Jd3ZYNEN5dVp1bTZGZXBaYmZyMGh6dHFVQ0d6RjJ3b2REcmp5cjBnTjJqMkpIWE5ZMGNPWTctS2ZZTkJjTXRpajJsQQ?oc=5",
+   "published": "2026-12-20T00:21:24+00:00",
+   "title": "Female reported sick near Pearl Street in Albany, Albany NY"
   },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3FNZk1abS0zSkgycjJtOEZfeW43NjNSZlZ3TGt6SVRyR1pURHNEWEd6eER2d3dYVTUyUXctTlo3SFpualRUSXBlSFhTa0t5VWpjcGxCRjBVUGJzcjUwYU5ld0g5QVFxUDdQYnN2QlBZbk1VSUE0dk5CUXREemxmUWlnQ0JmT3NYWlBhdWNyVDBqVzRkTF8xdEFyNDhnbWdGcGhkTEw3X0s0RERMRGtkcTNHZVJlcTQ1ZHZJN2wyYUY?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWJEOTUyT2x1eGxhX2twd3JadThOZkFBUDdMY3BUQUJ4WUlrTkd1TXdnbzVQc190TjJYWEY1SWZWakZ2WEJwTnVPYVZjNERsTmtIdnFKTzQ4eFMwWDNyYTFLTWtDSXNOQWFhUVpRYTFNRG5Jd3ZYNEN5dVp1bTZGZXBaYmZyMGh6dHFVQ0d6RjJ3b2REcmp5cjBnTjJqMkpIWE5ZMGNPWTctS2ZZTkJjTXRpajJsQQ?oc=5",
   "names": [],
-  "one_line": "Emergency services respond to a person with altered consciousness in West Monroe, Louisiana.",
+  "one_line": "Emergency services responded to a medical call involving a female in Albany, New York.",
   "recent": [
    {
-    "published": "2026-12-19T04:37:30+00:00",
+    "published": "2026-12-20T00:21:24+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
-  "score": 0,
+  "score": 5,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Person with altered consciousness at Flanagan Road, West Monroe LA",
+  "title": "Female reported sick near Pearl Street in Albany, Albany NY",
   "topic": "Medical emergency response",
   "us": true
  },
@@ -14795,32 +14749,32 @@
   "alerted": "2026-12-11T14:40:37+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-16T19:07:30+00:00",
+  "brk_at": "2026-12-20T02:22:46+00:00",
   "brk_score": 85,
   "eff": 65,
   "first_seen": "2026-12-11T03:21:49+00:00",
   "headlines": [
-   "France intercepts a flagless ship in the Atlantic and seizes 7,021 kilos of cocaine",
    "7-ton drug bust by the French navy in the Atlantic! Macron on his way to the Antilles",
    "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic",
    "Huge cocaine haul reported by France’s military",
    "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific | Hindustan Times",
-   "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust"
+   "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
+   "After narco submarine has been spotted by fishermen:"
   ],
   "hot": "french-navy-narco-sub",
-  "last_seen": "2026-12-16T19:07:30+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaER0VW5Jbmw3UjJZWnktcmVQWlhBNXhlTHJfZEtYX3hZeDVHQUh5UldfV3RSV2IteXM5QzFXbVRvcldNVXh6S1VtN2RpZHFPc2U5SkhWb3cyMFFJRGVhU0lSbXQ5ZGFod1d2WWhRY3NuSVFQR2ZTT2hDMWptTGtHcUxhUWM0U0FwTmZLV1NBMTFBSzJOWWZyNThnOEY1RVp4Rmc?oc=5",
-   "published": "2026-12-16T17:10:00+00:00",
-   "title": "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXZaeDVBRE1iR2drd2RsV0ZlTHJfYXZseEtfem9LN0xJeTEyWlhIdVEyWUFsXzRLQUFETDg2SDNjZ0VOejFmREV4NWZiNkZTeElFNGk0VURKRExGNW44Y003WVdxU0JiaHZuZHlScEwxZS1GWWxaVGhqTGhKRFFydXpscw?oc=5",
+   "published": "2026-12-20T02:02:27+00:00",
+   "title": "After narco submarine has been spotted by fishermen:"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaER0VW5Jbmw3UjJZWnktcmVQWlhBNXhlTHJfZEtYX3hZeDVHQUh5UldfV3RSV2IteXM5QzFXbVRvcldNVXh6S1VtN2RpZHFPc2U5SkhWb3cyMFFJRGVhU0lSbXQ5ZGFod1d2WWhRY3NuSVFQR2ZTT2hDMWptTGtHcUxhUWM0U0FwTmZLV1NBMTFBSzJOWWZyNThnOEY1RVp4Rmc?oc=5",
   "names": [],
   "one_line": "A semi-submersible drifting off Suriname was found carrying a record 6,268 kilograms of cocaine.",
   "recent": [
    {
-    "published": "2026-12-16T17:10:00+00:00",
-    "source": "NL Times",
+    "published": "2026-12-20T02:02:27+00:00",
+    "source": "Times of Suriname",
     "trade": false
    }
   ],
@@ -14838,7 +14792,8 @@
    "Portal Stoczniowy",
    "Insurance Marine News",
    "Hindustan Times",
-   "NL Times"
+   "NL Times",
+   "Times of Suriname"
   ],
   "title": "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
   "topic": "French Navy cocaine seizure",
@@ -15022,28 +14977,24 @@
   "breaking": false,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea"
+   "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
+   "Hundreds in Gambia mark International Migrants Day honouring Africans who died at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXVEVTlubFZWTHIzV0pUY3ZtSzVld3Zobzdaa1ZjX3pRVHNkbkUzdWFXbjRXSWlPRVhTeFhnbDBoNFFlampqbDJxTWhMRW5kNmhfUGNDRS0xREJEc1h4Vl9xSlB5V0dNRWFYb0FPSTZka0lDdV9ZdnFSNDZCRl9hR1lET3F0blExWVFiNmpzVDFGcklYZ09sV2hPY1lmdW0tVmkzNHFHbXFQby1penNyRGNXSmxRajJIWWNz0gHAAUFVX3lxTE5pVmtIaGFyV0J5aFVPVG9CeGRBSGp1NnNPOHJtY3NMcUpJYUlsRGFDT0UyWldlV1Q1SEVzMW95R3pYNGR4cDRENS1EREt3U2FsSGh5a0dJQ1U0T3ZRODZXQzR3NmNmTEZIdkRadm9pWGZCYk5EWVk3Z1JPTmllaDNrSElwRkNBdnRpaEFOejNhTFBVZFRTREEydDI0ejJhd0pxZkdNaE45bzJ2RkUxenkyU1JFazlDVnAzdUFlNHl0RA?oc=5",
-   "published": "2026-12-19T01:20:48+00:00",
-   "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea"
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbUtvclUtS29XWmRwdXFjSEJnMmMzLVplVXVEVE85NjVLMkZlbTNadFNXcXYwVk13WjlFc1ZqZVJYN2JnVlVGQ0puNjA4dWVyZlNIRnFHLVlVelJ6eXhXNHFSdF9CaUtfOUxsMG00Q2k2T1lDUVBETGkydnJtcWYyamhGcUYtbVhhQno1U2hSV0cyLV9vTDZlTjh0UW9QMlNUdjgwcnk2emJXVUxmVXBHUG1sanVUZnNfNEE3R0NRQ2ZSVHdCcmxXSVJYeEt3OG52blNvUlJHS2tPNlhmcHcwUTNNV05SQdIB6wFBVV95cUxOSkVrVFlOX2xmYlJUU0pwelFWZXdQZWltVmF1TnlyWUU5MGVEZF8wRXp2V1d0cUdxdkFiNk4wc1BhRVRxTlRJRU92Sm5tRFRmNWd5WV9ySFBERHd5QmZJU2JCY3ExdXdpMjZ0SGN5czhOU0RiQzd3LWNPYmNtallyWjZLZVNUaWd0ajZpczNKaGd2Vm5DY1dNQ1A0NllSVGNVSzJhdzRyLVVxUnRLZERzOHZUMlVLUlIwZXN6dkdVczNRYWVhbFowUVZMbmVEaGRhOVRCeU1OTDBNcGJhSHJSOG1jcWppQ0xUdHNj?oc=5",
+   "published": "2026-12-19T05:00:08+00:00",
+   "title": "Hundreds in Gambia mark International Migrants Day honouring Africans who died at sea"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXVEVTlubFZWTHIzV0pUY3ZtSzVld3Zobzdaa1ZjX3pRVHNkbkUzdWFXbjRXSWlPRVhTeFhnbDBoNFFlampqbDJxTWhMRW5kNmhfUGNDRS0xREJEc1h4Vl9xSlB5V0dNRWFYb0FPSTZka0lDdV9ZdnFSNDZCRl9hR1lET3F0blExWVFiNmpzVDFGcklYZ09sV2hPY1lmdW0tVmkzNHFHbXFQby1penNyRGNXSmxRajJIWWNz0gHAAUFVX3lxTE5pVmtIaGFyV0J5aFVPVG9CeGRBSGp1NnNPOHJtY3NMcUpJYUlsRGFDT0UyWldlV1Q1SEVzMW95R3pYNGR4cDRENS1EREt3U2FsSGh5a0dJQ1U0T3ZRODZXQzR3NmNmTEZIdkRadm9pWGZCYk5EWVk3Z1JPTmllaDNrSElwRkNBdnRpaEFOejNhTFBVZFRTREEydDI0ejJhd0pxZkdNaE45bzJ2RkUxenkyU1JFazlDVnAzdUFlNHl0RA?oc=5",
   "names": [],
   "one_line": "Hundreds gathered in Gambia on International Migrants Day to honor Africans who lost their lives attempting to cross the sea.",
-  "recent": [
-   {
-    "published": "2026-12-19T01:20:48+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 20,
   "sources": [
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "The Week"
   ],
   "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
   "topic": "International Migrants Day memorial",
@@ -21709,42 +21660,6 @@
   "topic": "Kenyan court convicts drug smugglers",
   "us": false
  },
- "kettering-sudden-death-appeal": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T02:07:52+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-13T02:07:52+00:00",
-  "headlines": [
-   "Police are appeal for witnesses following the sudden death of a man in Kettering"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T02:07:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTi1zb0tsUVpHaEE4WjV6elRneHItcEU2WmRBRWJteFNjeGtabFdUTXZWdzBPMGpVbVVfLTVoQk5ZanhPOGFaemYtRVVWTTZqMmVlNW1Ca1RtdHkxdWU4VElVZUpHeUx5dWUzTWw5NWZHMEp2Vkk5ZV92RG45d05KU2hjRU9wYUEza1lHZUQ5RG1xeWNWQ0FFbkdteEdPX2thT3ZhZGRHVEZBQQ?oc=5",
-   "published": "2026-12-12T19:10:00+00:00",
-   "title": "Police are appeal for witnesses following the sudden death of a man in Kettering"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTi1zb0tsUVpHaEE4WjV6elRneHItcEU2WmRBRWJteFNjeGtabFdUTXZWdzBPMGpVbVVfLTVoQk5ZanhPOGFaemYtRVVWTTZqMmVlNW1Ca1RtdHkxdWU4VElVZUpHeUx5dWUzTWw5NWZHMEp2Vkk5ZV92RG45d05KU2hjRU9wYUEza1lHZUQ5RG1xeWNWQ0FFbkdteEdPX2thT3ZhZGRHVEZBQQ?oc=5",
-  "names": [],
-  "one_line": "Police appeal for witnesses following the sudden death of a man in Kettering.",
-  "recent": [
-   {
-    "published": "2026-12-12T19:10:00+00:00",
-    "source": "Northamptonshire Telegraph",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Northamptonshire Telegraph"
-  ],
-  "title": "Police are appeal for witnesses following the sudden death of a man in Kettering",
-  "topic": "Police witness appeal for death",
-  "us": false
- },
  "keys-sailboat-power-outage": {
   "alerted": null,
   "big_sent": false,
@@ -25412,15 +25327,15 @@
   "eff": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
-   "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
-   "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore",
    "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean",
    "India and Mauritius conduct major operation seizing drugs worth 1050 crore rupees",
    "India-Mauritius joint operation leads to Rs 500 crore drug bust in Indian Ocean; 4 Pak nationals caught",
-   "Major anti-drug operation in the Indian Ocean, India and Mauritius recover narcotics worth ₹1,050 crore"
+   "Major anti-drug operation in the Indian Ocean, India and Mauritius recover narcotics worth ₹1,050 crore",
+   "Indian Navy, Mauritius Coast Guard Intercept Dhow With 360 Kg Drugs; 5 Iranians, 4 Pakistanis Held",
+   "Indian Navy Busts Drug Ship With Four Pakistanis, Seizes ₹1,050 Crore Meth After 36-Hour Operation"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T01:43:47+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2NNNFlzUGxQd2NqZXdVcHBBaGNOTllhMG9xTmh3bmZRVGRhZTJQdVdZYnF0UzRQRTctVzZ1clZPdnlYcnVBLVo3NEFUYW0wMXdBcl9Sa3lObUhjWXVPcmF6dTRacVYwbGJCLTVTSU9NNFcxNUFycV9Nc1g2RHVTbXZlOGtsR0QtcExLQVQtNGZEb0U2NFVrSkJBYXVYeE0?oc=5",
    "published": "2026-12-19T15:24:24+00:00",
@@ -25467,7 +25382,9 @@
    "The 420.in",
    "Zoom News",
    "Moneycontrol.com",
-   "The Uttam Hindu"
+   "The Uttam Hindu",
+   "Odisha Bytes",
+   "Newstrack English"
   ],
   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
   "topic": "Indian Navy crystal meth seizure",
@@ -39090,10 +39007,11 @@
   "headlines": [
    "Narcotics worth nearly Rs 121 billion seized under 'A Nation United’ operation: Navy Chief",
    "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
-   "Navy seizes fishing trawler suspected of drug smuggling off Dondra"
+   "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+   "Sri Lanka arrests six suspects in major drug seizure"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T00:55:15+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83ZXVFeHZyS2MzQ3Q3WElyVmhmVExpY2FrWmVaRUVFeldaSnpkWFRDTnJEQVJ1RTlPbFREUzF5Ujh5RDBIZmNN?oc=5",
    "published": "2026-12-19T14:16:16+00:00",
@@ -39102,18 +39020,13 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVF1bi1pY3BWZ0MtR24wNXVNZTNvTW1NQXpuNGJMcmk4a3BSSDI2dEhlQk9QR0d6WWtDS0M4QlR6LWthWGM1alFwTGp2TXYtT2l6a181ZF9WQzl4REZZZ29henZwSURkdmFyQVI0eEswVWJheGlILUFCQmxjckVadlc2NmxSTXpXNGNlNGZXRGF4ZjB3cTBqdUViOWZsdmdicTlHWGMtcUwyTF9w?oc=5",
   "names": [],
   "one_line": "The navy seizes a multi-day fishing trawler suspected of smuggling narcotics off the southern coast.",
-  "recent": [
-   {
-    "published": "2026-12-19T14:16:16+00:00",
-    "source": "Ada Derana",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "Ada Derana",
    "Island.lk",
-   "Daily Mirror - Sri Lanka"
+   "Daily Mirror - Sri Lanka",
+   "Latest news from Azerbaijan"
   ],
   "title": "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
   "topic": "Navy drug seizure operation",
@@ -42895,31 +42808,22 @@
   "headlines": [
    "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania",
    "260908-G-DV874-1013",
-   "261129-D-G0214-8750"
+   "261129-D-G0214-8750",
+   "261112-G-G0200-1002"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T15:00:41+00:00",
+  "last_seen": "2026-12-20T02:22:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZzYzVzFHS1RaTkE4aTdBUVFrdFQxQjZlSDBIZnFnR2RLR0o3TGs1ME1QUHhJQl94UGlZYWUwNG1uMHY3d21OSjd2a204YXlQTm50OGZsT0lzSXkyaFJaZFI1MkVmbklRSXRkTFljYkpOZUlKMEE?oc=5",
-   "published": "2026-12-19T13:49:12+00:00",
-   "title": "261129-D-G0214-8750"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtaG9lQzlzVzJvNE5oYmYwWGstSVBuRWxBR2JKS0JHZDN3eGxzZXVUbHF4dU5hYjJxTkRJc01Bc1RvcU10ZmRra21MOThkSFJTMHpfcVZtY3VGUEVGSHpUV0VhcWk2aEhweGtaSHJCT2tESFNIM3c?oc=5",
+   "published": "2026-12-19T23:35:49+00:00",
+   "title": "261112-G-G0200-1002"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
   "names": [],
   "one_line": "Coast Guard Cutter Oliver Berry returns home after a 42-day Operation Blue Pacific patrol.",
   "recent": [
    {
-    "published": "2026-12-19T06:05:14+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T06:32:28+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T13:49:12+00:00",
+    "published": "2026-12-19T23:35:49+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
