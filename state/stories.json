@@ -1,4 +1,37 @@
 {
+ "7bd6d84b707e": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T10:11:05+00:00",
+  "headlines": [
+   "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T10:11:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFJPd2lwc3dmTXpuVGxFOHdaVkpxYk5aNkxvN0hkUklWeUNxTVJQT3RGaFd4cEZJZDBYT2t4MmhfdWdLUExkTDZsbXNOU2xweVpXRXJyY2xhd1hkcmRGYXlIaU1mQXZ3ZmllSkdJOEg1V1AteGNMUVVXTzFKcnBHRGVubldDTnI3dzMwZ0FtUFo4V1FIS0NPYmRWRHduWmtSeTBGZGtGYXEwRk1aSHB3THRFYkE5SDA?oc=5",
+   "published": "2026-12-20T08:47:00+00:00",
+   "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFJPd2lwc3dmTXpuVGxFOHdaVkpxYk5aNkxvN0hkUklWeUNxTVJQT3RGaFd4cEZJZDBYT2t4MmhfdWdLUExkTDZsbXNOU2xweVpXRXJyY2xhd1hkcmRGYXlIaU1mQXZ3ZmllSkdJOEg1V1AteGNMUVVXTzFKcnBHRGVubldDTnI3dzMwZ0FtUFo4V1FIS0NPYmRWRHduWmtSeTBGZGtGYXEwRk1aSHB3THRFYkE5SDA?oc=5",
+  "names": [],
+  "one_line": "A car crashed through a cemetery fence and landed on top of a grave, leaving two people injured.",
+  "recent": [
+   {
+    "published": "2026-12-20T08:47:00+00:00",
+    "source": "Newswav",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Newswav"
+  ],
+  "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured",
+  "topic": "Car crashes into cemetery",
+  "us": false
+ },
  "a-guarda-vessel-cocaine-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -13063,6 +13096,41 @@
   ],
   "title": "Cargo ship carrying over 3,000 new cars sank after setting on fire and there's still unanswered questions over what happened",
   "topic": "Car carrier fire and sinking",
+  "us": false
+ },
+ "ferry-corsten-event": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T10:11:05+00:00",
+  "headlines": [
+   "Ferry Corsten (21+ Event)"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T10:11:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbnA2a3JfZWk3amFXZ182YTYtQ0RoTVhUR2xtbWRWczlfU244UGRzc2ZNWmJzbUNFaTVGX24tSG1TX25Ccm1FRmE3U0dKNDNwUWxjYW5oZlEyRUpMUXRLM1NkWUlQeVlLSkdXZDdQLXRCVURyREIxWkx6NUFDS0hsNFd3SWZhTTNYX3Y1NnNfdVM1WEk4NXc?oc=5",
+   "published": "2026-12-20T00:51:56+00:00",
+   "title": "Ferry Corsten (21+ Event)"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbnA2a3JfZWk3amFXZ182YTYtQ0RoTVhUR2xtbWRWczlfU244UGRzc2ZNWmJzbUNFaTVGX24tSG1TX25Ccm1FRmE3U0dKNDNwUWxjYW5oZlEyRUpMUXRLM1NkWUlQeVlLSkdXZDdQLXRCVURyREIxWkx6NUFDS0hsNFd3SWZhTTNYX3Y1NnNfdVM1WEk4NXc?oc=5",
+  "names": [
+   "Ferry Corsten"
+  ],
+  "one_line": "An event featuring Ferry Corsten is scheduled for adults aged 21 and over.",
+  "recent": [
+   {
+    "published": "2026-12-20T00:51:56+00:00",
+    "source": "The Facts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "The Facts"
+  ],
+  "title": "Ferry Corsten (21+ Event)",
+  "topic": "Music event announcement",
   "us": false
  },
  "ferry-landing-house-fire": {
@@ -27760,19 +27828,19 @@
   "eff": 15,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan",
    "Nagaur Bus Accident: Six Killed, 32 Injured in Tourist Bus-Tanker Collision; PM Modi Expresses Grief",
    "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss",
    "Six Killed, 32 Injured As Bus And Tanker Collide Head-On In Rajasthan’s Nagaur",
    "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan",
-   "Six tourists killed and 28 injured in a horrific bus tanker collision in Nagaur"
+   "Six tourists killed and 28 injured in a horrific bus tanker collision in Nagaur",
+   "Six Killed, 32 Injured in Nagaur Bus-Tanker Collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T09:32:18+00:00",
+  "last_seen": "2026-12-20T10:11:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclpYcWNZcWtmUUpfYkEweXRfNVVmYUNOVDJONkM0M1hFU3hHZHlJVXBIMUNxNm9UQTFqaExBdFBpQ1dBOWQ2RktpZzU4RWNrSkZFMHJIOWlPbkIzcVo1RF9nZlhNbFFLR0RvWXY0bkpFdU5PcUt0RzRHTjBldGxwUjQ5d1JCcTBveFAtZGQweUxoZmM0LS12bkdCOWNWR3RLZ3J5NGhsZnNpbXZ1eVE?oc=5",
-   "published": "2026-12-20T08:23:47+00:00",
-   "title": "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHhhQ1pRcnVlYTZCdnl0bGFxdHNGamtEYnRPUDZEWjRtS0RpMVd6TlVKX3ZnaFRSZXRYUlp5Qkl0T0lWS0Z3dTlqMy1DalBfMlhsYUZYU1hGVjRpdXVNcFNvdS1JY1dGczRlU29McVZOeXlaeFYyTTg2TUFZcWlwbVVGT1BGZVRHOGtpd1lxSQ?oc=5",
+   "published": "2026-12-20T10:09:53+00:00",
+   "title": "Six Killed, 32 Injured in Nagaur Bus-Tanker Collision"
   },
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFdRMEI0ZldCRHd5SFZOamxjU1paMDI1ZmRpMzk1djdfelNHeGxLQ2Vnd2J4X2M5bjJlVlFzYWVYZEx4dnhDLVBvcENIY2wxTFpISzZwdTRaLWRoczdQWGt4Z1EyOUg2c05XNXZkVGItNlNPNk00UFJ1WWZYRVlDSnhNSHlXSlpETUZDdDh1aUtac3VDOG1GcHBKWll1cndxcUY4WkU1VDM2ZDZCaEhGa1ZSTFg0RUhYTUNiRUcybmpqY2phRWNiWnBlaG50MHZiSlVYNkkyVGZpcFlUYXZv0gHkAUFVX3lxTE1xd1pJV09ZTkFMVlZnQ29ZMkpZZnJTWkxZNDEwVmowak1pR2tPemh6ZS1pTExUdVU2RmVfelhnd2pCOGl2RktlTjQ4Qi1Qc1BvR0tjNXRZOV9waE0zYXIxazhUNmNfSjBGdTBXdWRCUUxGYUU2MF96czVFU3ZrTmdLTm45T2NtczhaTDFPOG1HLVU4MHo5ZWdRdEdhYjRNbk1ONXZjT0dsV0xZdU54RDE1aVdJczhBRk5BRGp3NzB5N21xMjN6c091M3dXQzdxeHFsZ202VzFZaktxWTVRU0h6eW5BUw?oc=5",
   "names": [],
@@ -27852,6 +27920,11 @@
     "published": "2026-12-20T07:46:15+00:00",
     "source": "Zoom News",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T10:09:53+00:00",
+    "source": "globalgovernancenews.com",
+    "trade": false
    }
   ],
   "score": 15,
@@ -27873,7 +27946,8 @@
    "Kalinga TV",
    "Odisha Bytes",
    "DD India",
-   "Zoom News"
+   "Zoom News",
+   "globalgovernancenews.com"
   ],
   "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
   "topic": "Tourist bus tanker collision",
@@ -35205,40 +35279,6 @@
   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
   "topic": "Nuclear icebreaker frees cargo ships",
   "us": false
- },
- "russian-tycoon-divorce-yacht-dispute": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-13T10:10:50+00:00",
-  "headlines": [
-   "Russian tycoon's nearly $800M London divorce fight draws in Zuckerberg's $300M yacht"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T10:10:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnoyb3lYM1V6dkY4Tlh3V2VLMkptWnhUb0l3SWpseVNWOXdZVjh1S0NacjdFVDNzUzBDejlOeVNnbHpiTVJ6YUt3TzA2S3JCYko2MXVXZndiQ2dRUFMzT0FodXZ2ek1zY3AxYXE3LWN4dTY1ODhjVnpLRld5WjlqUms4Ull0cTFucFUxN3BSUFN1bXBxTGhJek1FZw?oc=5",
-   "published": "2026-12-13T05:26:00+00:00",
-   "title": "Russian tycoon's nearly $800M London divorce fight draws in Zuckerberg's $300M yacht"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnoyb3lYM1V6dkY4Tlh3V2VLMkptWnhUb0l3SWpseVNWOXdZVjh1S0NacjdFVDNzUzBDejlOeVNnbHpiTVJ6YUt3TzA2S3JCYko2MXVXZndiQ2dRUFMzT0FodXZ2ek1zY3AxYXE3LWN4dTY1ODhjVnpLRld5WjlqUms4Ull0cTFucFUxN3BSUFN1bXBxTGhJek1FZw?oc=5",
-  "names": [],
-  "one_line": "A Russian tycoon's multimillion-dollar London divorce battle draws in a luxury yacht asset.",
-  "recent": [
-   {
-    "published": "2026-12-13T05:26:00+00:00",
-    "source": "The Cool Down",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Cool Down"
-  ],
-  "title": "Russian tycoon's nearly $800M London divorce fight draws in Zuckerberg's $300M yacht",
-  "topic": "Russian tycoon London divorce yacht",
-  "us": true
  },
  "saab-cb90-cx-combat-boat-delivery": {
   "alerted": null,
@@ -44351,40 +44391,6 @@
   ],
   "title": "Wānaka back on the flight map as Originair launches Christchurch route",
   "topic": "New flight route launch",
-  "us": false
- },
- "warraq-fire-compensation-egypt": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-13T10:10:50+00:00",
-  "headlines": [
-   "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T10:10:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SWVNdHZUTkJuMjVTcEhvMkJBaDc1eVpINGViUl9TUG9IRXZmS3JZZVZHc1hKZTJHYlY3cFIxTEFZTm5NTGpnUkNJOVZZLXVsLXYwRDZlWWY?oc=5",
-   "published": "2026-12-13T09:58:30+00:00",
-   "title": "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SWVNdHZUTkJuMjVTcEhvMkJBaDc1eVpINGViUl9TUG9IRXZmS3JZZVZHc1hKZTJHYlY3cFIxTEFZTm5NTGpnUkNJOVZZLXVsLXYwRDZlWWY?oc=5",
-  "names": [],
-  "one_line": "Egypt completes most compensation procedures for Warraq fire victims and delivers new vehicles.",
-  "recent": [
-   {
-    "published": "2026-12-13T09:58:30+00:00",
-    "source": "Ahram Online",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Ahram Online"
-  ],
-  "title": "Egypt completes 75% of compensation procedures for Warraq fire victims, delivers 17 new vehicles - Society",
-  "topic": "Warraq fire victim compensation",
   "us": false
  },
  "wartsila-disney-cruise-simulator": {

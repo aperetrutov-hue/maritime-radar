@@ -1,5 +1,5 @@
 {
- "ai_calls": 151,
+ "ai_calls": 152,
  "alerts": [],
  "blocked": [
   {
@@ -924,6 +924,27 @@
    "score": 30,
    "story": "sri-lankan-navy-seizes-indian-boat",
    "title": "Sri Lankan Navy Seizes Indian Fishing Boat Near Jaffna, Arrests 7 Tamil Nadu Fishermen Over Alleged Maritime",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six Killed, 32 Injured in Nagaur Bus-Tanker Collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ferry-corsten-event",
+   "title": "Ferry Corsten (21+ Event)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "7bd6d84b707e",
+   "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured",
    "us": false
   }
  ],
