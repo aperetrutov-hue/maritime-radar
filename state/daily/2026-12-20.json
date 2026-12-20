@@ -1,5 +1,5 @@
 {
- "ai_calls": 215,
+ "ai_calls": 216,
  "alerts": [],
  "blocked": [
   {
@@ -1273,6 +1273,27 @@
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cozumel-playa-del-carmen-robbery-sentencing",
+   "title": "Suspect who left Cozumel to rob Playa del Carmen guards of over 2.7 million sentenced for robbery, kidnapping and murder",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "kleinmond-lagoon-boat-capsizes-teen-drowns",
+   "title": "Teenager, 19, drowns after boat capsizes at Kleinmond lagoon",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Swimmer missing after being pulled out to sea at popular SoCal beach destination",
+   "us": true
   }
  ],
  "morning_sent": true,
