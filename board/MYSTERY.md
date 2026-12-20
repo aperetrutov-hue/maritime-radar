@@ -1,11 +1,11 @@
-# News board — Mon 21 Dec 00:57 Vilnius
+# News board — Mon 21 Dec 01:27 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MYSTERY
 - **62** 🇺🇸 📹 **Mysterious object spotted in sky** — NASA images and pilots reported mysterious large objects near the Sun and over Chicago and Kenya, sparking online speculation.
   - Angle: Mysterious Large Object Spotted in Skies Over Chicago and Kenya Sparking UFO Frenzy · Show: mysterious sky object footage · Next: expert scientific explanation
-  - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 8 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **61** 🇺🇸 **Supreme Court memo on Dobbs leak probe** — A secret Supreme Court memo revealed a tense standoff with the Justice Department over the Dobbs leak inquiry.
   - Angle: Secret Supreme Court Memo Exposes Standoff With DOJ Over Dobbs Leak · Show: document photos · Next: Congressional or judicial committee response
   - 3 outlets · first report 23 h ago · [news](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
@@ -14,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **50** 🇺🇸 📹 **Mysterious object spotted in sky and near Sun** — NASA images and pilots report a mysterious object spotted near the Sun and over Chicago and Kenya.
   - Angle: Pilots And NASA Cameras Spot Mysterious Object In The Sky · Show: photos of object
-  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **48** 📹 **Mysterious object spotted Sun Kenya Chicago** — NASA SOHO images and pilot sightings of a mysterious large object in the sky sparked online speculation across Kenya and Chicago.
   - Angle: NASA Images Capture Mysterious Object Near Sun While Pilots Spot UFO in Sky · Show: sky footage and NASA SOHO images · Next: expert analysis reports
-  - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 8 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **42** 📹 **Mysterious object spotted near sun and in sky** — A mysterious object was captured by NASA near the Sun and spotted by pilots over Chicago and Kenya.
   - Angle: Mysterious Object Spotted Near Sun and in Skies Over Chicago and Kenya · Show: NASA and sky photos
-  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
