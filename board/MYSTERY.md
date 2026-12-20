@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 08:36 Vilnius
+# News board — Sun 20 Dec 09:05 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **56** 🇺🇸 📹 **Mysterious object spotted near Sun and Chicago** — Pilots spot a mysterious large object in the sky over Chicago while NASA images capture an anomaly near the Sun.
   - Angle: Pilots report mysterious large object in the sky over Chicago and near Sun · Show: SOHO NASA images · Next: Official agency explanation
-  - 11 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 11 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **54** 🇺🇸 📹 **Mysterious object spotted in sky and near Sun** — NASA images and pilots report a mysterious object spotted near the Sun and over Chicago and Kenya.
   - Angle: Pilots And NASA Cameras Spot Mysterious Object In The Sky · Show: photos of object
   - 7 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
