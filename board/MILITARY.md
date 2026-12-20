@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -38,7 +38,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9ELTdQNmU4UDNhVlNCbkRSN28yVm1yVmRaSWJxb09leDVnOW9IUGFvWXdOREhsMXR4VEQ1d2lZLU9kVmxadm9DVDFHbUl4SDVMZUNjZ2ktMGZJcnlyLXY3dmUzWkRmWVpqMEMzcWFyS0ZZUQ?oc=5)
 - **46** 📹 **Singapore F-35B stealth fighter rollout** — Singapore unveiled its first F-35B Lightning II stealth fighter at the Lockheed Martin plant in Texas.
   - Angle: Singapore Unveils First F-35B Stealth Fighter at Lockheed Plant · Show: jet rollout photos · Next: First flight test
-  - 12 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
+  - 12 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **46** 📹 **Singapore first F-35B stealth jet rollout** — Singapore unveils its first F-35B stealth fighter jet in Texas as part of its modernization program.
   - Angle: Singapore Unveils First F-35B Lightning II Stealth Fighter in Texas · Show: jet rollout photos
   - 12 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzd3VFQ1ck9YUFVHTlJGWDZ1bmtGTGlwdUg0OHB0WTV2V2tjVUxqM1V5Ujc1bklVQUpfcF9xc19oR21sT1NKWk9TazJxVVY3T3F2R0NjV193c29FMXJETDRCOFJ4aThtdkFnZ04wdFZUVm9td2VxOWV1SENqQWRNeUM3d0tya181NzFqOXM4NGpXSEJzLVFCVVhOSEU3SEhNVWhOZTdnQzRidUhwZlJaZHg5Q3ZRS09TSU5uV2U4NXlpZUs5SE5PbE44bFRielVqZjZjMXUxR0JxNy1SSGtj?oc=5)

@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 24 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbFlMT1hsZGFBbTJqclJuUy16bXBPTW4xUUhwaWU1WFNzNjFiX0RhREhuNVBHaGpNaGxxU2N1c2NBcVUzMTJEMWJ5QzRKMGNXblNFZEtVenVER3hDUDlBN0R3QlM0aV9Bc0tOU0ctWjYyTE9fVFRUVzRNMGVKc0h3dk01djBERDI4REVtVnUxbGdPc09HVkZzc1V3UUZ4Wl9YVWdqcE9MVnNZSUJkcmRLSWFWWE9OSHg2c2ZqT3NsOVhrNE1tZHFkWUVTS083MlZwNTdkZ2VNdmF0UQ?oc=5)
 - **66** 🇺🇸 🎥 **San Diego humpback whale rescue** — A young humpback whale was successfully rescued from a dangerous fishing line entanglement off the coast of San Diego.
   - Angle: Young Humpback Whale Rescued from Fishing Line Entanglement Off San Diego · Show: whale rescue drone footage
-  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEZsSVBxckt1Y0JxSEg0Z19yYm5ScnFNX1hIcnlXTUNHZFZxclBVZ2FMdUhnV1dxZWNoZGJONExxdFltbHRIcWZrRjcwR08wc0pKN3V2eHBpVXRsdGlhQW9zbUFzYU1ZbTdvXzQ0YV8xQjFWM0hHVHM4U1N3bUJKdTRUT2U5Rms?oc=5)
+  - 2 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEZsSVBxckt1Y0JxSEg0Z19yYm5ScnFNX1hIcnlXTUNHZFZxclBVZ2FMdUhnV1dxZWNoZGJONExxdFltbHRIcWZrRjcwR08wc0pKN3V2eHBpVXRsdGlhQW9zbUFzYU1ZbTdvXzQ0YV8xQjFWM0hHVHM4U1N3bUJKdTRUT2U5Rms?oc=5)
 - **63** 🎥 **Wild elephant that killed four captured in Nagarahole** — A wild elephant responsible for killing four people in Karnataka's Kodagu district was captured in the Nagarahole Tiger Reserve after a 21-hour operation.
   - Angle: Captured After 21-Hour Operation: Rogue Elephant Linked to Four Deaths in Karnataka · Show: wild elephant tranquilized and captured · Next: Veterinary health report
   - 20 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2JYRDdWZ2dIejFrNU9XZmQ1OXFPbkhETXM0U01qWEUwZ0cwN1UxZHlLRVhfcnY3c2R1YUM0cTF4UUdFTWtHTzNIeW4zSDJXbzFIaExPV3p2SXZ5S2ZBc1gySXBaVWdfLUtQX2Vwbjd1WktCWGZXSndvTVhCOUphQ0M3N1didm9jMXJ0MmFoUk1aNXlaeHpZV0RWX1VUSjB2RkRuSldZSmJlN2RNMG5jRm9xNDhSNjM2ODVTVHZvWUh1ZmPSAcoBQVVfeXFMTU9LdXBuVUV3LS1GQkhQV04tOTh4Vmpialk4elV6dWFpZldDalozeUloeE1qQWt6TmVtbEh0SmRnLWctNy1YR1paVm1GT3JhZk01U2dTX3c3bnRCWWJkcExJLWp5anRNN3RKS2lfN3VuLXREUXhOMmtYMXBUQ2o0TUpuWUdJMmFKMG9Ja1dxWThRMHRpWnhSVzlSRU9OSl93QUhadmRRMWx2N1BhcFdDT0d3LXJCTVBTY2N6ZFhNcUdUTzQ0bnBqeDd3QQ?oc=5)

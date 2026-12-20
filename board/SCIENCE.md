@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,15 +18,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **Colorado shrew Sorex miipuvuchi** — The Colorado shrew Sorex miipuvuchi under 3 grams is described as the first new U.S. land mammal since 1938.
   - Angle: Tiny Colorado Shrew is First New U.S. Land Mammal Since 1938 · Show: colorado shrew photos
   - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
-- **55** 🇺🇸 **New mammal species Colorado Brazil** — Scientists discover new mammal species in Colorado mountains and two new howler monkey species in Brazil.
-  - Angle: Scientists Discover New Colorado Shrew and Howler Monkey Species · Show: shrew and monkey photos
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamVfUXUybFBQOVFjMW5ZR2R0b0EydlBBNFNVR1pTTVhXT2NYSTEzQU1Ec0JWODdSQThlOXJka1VPb1l2d0Z6akYxejVRNDFtcVp6TEdnTW53NzBWTkgwY2xwakNrbzZWa3BSakhURDdqSjYyamlfbGV0R0oyX1h4UnlaakstUVJo?oc=5)
 - **51** 🇺🇸 **New shrew mammal discovered in Colorado** — Scientists identified a new shrew species, Sorex miipuvuchi, in Colorado's Rockies, marking the first new US land mammal discovery in 88 years.
   - Angle: First New Land Mammal From The US Discovered in 88 Years in Colorado · Show: shrew specimen photos
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUVHYWdpbnhWdGdtbk9PSU1XamlNa0ZuZzg4aGU5RTlOYzhDWUwwZUNfY0RZRnBQNUNPTnlzX25COGJHXy15Z0hhM0trUXluRU42VzhzYTdzaXJ3X1duMC1XYnRQcG83LVBha1RGY01HdlBVZ2MxSnRJaS1FeUpWSjR4cUlxNzUyMG91Z1hlalVDZWJ5T0tvbFRxMDBqTkM1bTk4MkJyNzB6Y2k1Y0Vfcg?oc=5)
 - **51** 🇺🇸 **First New Land Mammal From The US Discovered in 88 Years** — Researchers discovered a new terrestrial land mammal species in the United States, marking the first such discovery in the country in 88 years.
   - Angle: First New Land Mammal Species Discovered in the United States in 88 Years · Show: photos of new mammal species · Next: scientific journal publication
   - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUVHYWdpbnhWdGdtbk9PSU1XamlNa0ZuZzg4aGU5RTlOYzhDWUwwZUNfY0RZRnBQNUNPTnlzX25COGJHXy15Z0hhM0trUXluRU42VzhzYTdzaXJ3X1duMC1XYnRQcG83LVBha1RGY01HdlBVZ2MxSnRJaS1FeUpWSjR4cUlxNzUyMG91Z1hlalVDZWJ5T0tvbFRxMDBqTkM1bTk4MkJyNzB6Y2k1Y0Vfcg?oc=5)
+- **51** 🇺🇸 **New mammal species Colorado Brazil** — Scientists discover new mammal species in Colorado mountains and two new howler monkey species in Brazil.
+  - Angle: Scientists Discover New Colorado Shrew and Howler Monkey Species · Show: shrew and monkey photos
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamVfUXUybFBQOVFjMW5ZR2R0b0EydlBBNFNVR1pTTVhXT2NYSTEzQU1Ec0JWODdSQThlOXJka1VPb1l2d0Z6akYxejVRNDFtcVp6TEdnTW53NzBWTkgwY2xwakNrbzZWa3BSakhURDdqSjYyamlfbGV0R0oyX1h4UnlaakstUVJo?oc=5)
 - **41** 🇺🇸 **Mystery radio signal from nearby star hints at planet** — Astronomers detected a mysterious radio signal from a nearby star that may indicate an undiscovered planet.
   - Angle: Mysterious Radio Signal From Nearby Star Could Point to Hidden Planet · Show: star system data graphics
   - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVA0M1RsV1ZJX3VxeVo5a0w0aGhueDc1aFJMUHJPS1RXMy1KRmZXTTdpSjR3aUpwWXNlRzJHUGFEN2lqTVBiNWNvTnFkVkNmQkVDdEtMN3dENEhma0RRRWZnM2F2eDdRLW00TExiTEloZVpWY0d3RmFHZnl2TzJJSXRNREFRckh3VjlDT28xcHlxTXd3aFZ6Wm1KUnpubVVfUUNTWGRESGFfQTF4Y1NPRmlNZHFzV2pL?oc=5)

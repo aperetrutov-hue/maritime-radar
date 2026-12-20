@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,6 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Michigan measles outbreak surge** — Michigan recorded its highest measles case count since 1991, prompting health officials to urge early MMR shots for infants.
   - Angle: Michigan Measles Cases Reach Highest Level Since 1991 · Show: health official briefing · Next: State health department update
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUxILTl4LUpzUWx6Zm5UdlhqRXo3QnpnVUZnMzVBRnJjYnZ4YV9qaGN6RTQ0LXdyRDQ1dGp4UFRQbkJRVmFKRU54SUFreUxtSkVDQVFlUHdxcGNQSDZpdzQtdGFFX0JWTlZMRHZWdzgxcnBpOUhUb0FCMUVDYzNHdGpfWEJxbnFvbzdaRm92ejhfTHM?oc=5)
+- **61** 🇺🇸 **Enterovirus D68 rare paralysis children California** — A severe respiratory virus capable of causing rare paralysis in children has been detected circulating across California.
+  - Angle: Rare Respiratory Virus That Can Cause Paralysis in Children Detected Across California · Show: medical graphics · Next: CDC health advisory
+  - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUF9uNkxyWllQeWRRREZoV19kMGxRRW5taXpJX3NEenlQZ0pEQTRERmVxcGQ3Q2hpbHd0bWFMQThZZkFZTzlSX2lORHVwanZmTlZ3UTZ2bHhBRE9pZjZaX2lKbUVacS0zajFtWHNiTjUxam9ZRDBmQ1dKTmRRTUM3dzRaWW5VTGJMWnZYWGlrMm0yNDZIWHZRd3FEX3VqT3EwR192cWlJNXBEb1NOMk5QUXp1QlRJcVNxa3pMa1IwRGVaX09m?oc=5)
 - **57** 🇺🇸 **CDC measles outbreak 2026 deaths** — The CDC reported a sharp rise in 2026 measles cases and deaths, with Indiana confirming two additional deaths, including an infant.
   - Angle: CDC Reports Sharp Increase in Measles Deaths as US Cases Pass 9,000 · Show: CDC press conference photos · Next: Updated CDC health advisory
   - 13 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5)
@@ -45,6 +48,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** **China MERS virus cases and death** — China confirms its first MERS virus cases in over a decade, resulting in one death and raising new health concerns.
   - Angle: China Confirms First MERS Cases in Over a Decade Resulting in One Death · Show: medical graphics · Next: WHO health update
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11SHdiYy1HblNaNURsckNjTlgtYTZ6U2hwVllSZXlONHhMdVJfUERsZ0RrSmIyRFJ3d0dGY2VMTHhTUzVJY3FtQmhrQ0xWRVBSMldB?oc=5)
+- **53** **MERS virus China cases death Thailand risk** — China confirmed three new MERS virus cases and one death—the first in over a decade—prompting risk assessments in Thailand.
+  - Angle: China Confirms First MERS Cases in Over a Decade with One Death as Thailand Assesses Risk · Show: medical testing footage · Next: WHO MERS update
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)
 - **51** 🇺🇸 **Iowa measles cases holiday travel** — Iowa measles cases hit their highest level in 40 years as the holiday travel season gets underway.
   - Angle: Iowa Measles Cases Reach 40-Year High as Holiday Travel Season Begins · Show: medical graphics · Next: CDC health update
   - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUVKbFVwaXhSN3E3UTNDX0wxNEQwcU40Umc1c0RNeGZVXzIxN2k0ZXIxOW9MajZadVRReDI3b3RJeGU0MkprSmVsblZxWld3clFPYjVHbzZRTXdWNl82ak1mNWNvRkdWT2VoTmdVOEkyNTlhWmNmSUl6UXpxS3hoY3JrbWowd0xESTliT0RQeVpLX2toQktrRDdzMm4xYS1JUGR6QVJRdDR5NkU?oc=5)
@@ -86,7 +92,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMjg0akp5QllscFNpZzNWb0NFVUVOby0xSUU4VlZRVkNKa3NSeEJOUDNUd1cwSExnYWVoQnpVNS05Qlc3ckdVTUJkWHZDVF8yT1NTLVd1cWpDLWlNcnRXWlRuWThBckxPaVg5Ykh1QU40dDVPSjgwakRUZnRVUEZnREM5UmV3VVhqS2RReA?oc=5)
 - **47** 🇺🇸 **Indiana measles deaths** — Indiana confirms two additional measles deaths including an infant, pushing the US national toll to 22.
   - Angle: US Measles Toll Hits 22 As Indiana Reports Two More Deaths Including Infant · Show: hospital photos · Next: CDC weekly measles update
-  - 19 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkI1QmNjUURzeVhpUF9VXzFHeS1KTGh6RU9FMlVCMjVtMjZVby01UnVoaC1oQjlJZ2Jpc3R5azNMTzU2YW0yQkV5NFRHMjd3THNvSnpXQ0hnSjhHSVZvWUhRUnFETzlEZHNHeHBlV3hGMl91a0xseUl2UmdRdzYwaHF5YjF3Q3FiX1loQ2k4QmN5TUV4d0t0ckdQSXJCTjJHRWhJ?oc=5)
+  - 19 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkI1QmNjUURzeVhpUF9VXzFHeS1KTGh6RU9FMlVCMjVtMjZVby01UnVoaC1oQjlJZ2Jpc3R5azNMTzU2YW0yQkV5NFRHMjd3THNvSnpXQ0hnSjhHSVZvWUhRUnFETzlEZHNHeHBlV3hGMl91a0xseUl2UmdRdzYwaHF5YjF3Q3FiX1loQ2k4QmN5TUV4d0t0ckdQSXJCTjJHRWhJ?oc=5)
 - **47** **Nipah virus outbreak Telangana India** — The WHO confirms 7 confirmed Nipah virus cases and 5 deaths in Telangana, India.
   - Angle: WHO Confirms Nipah Virus Outbreak in Telangana With 7 Cases and 5 Deaths · Show: photos
   - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmRMOGFpd2U0QUdmWVlsZXlkZGlvd2VtdmtvMkF0YnFzTXMxRVhSQ2g4amo5a080OFRNUWNxMzlNbURUajVjZEtOb0Q0Q3g1T3pNaEpUREptazZIUUR2OUlFUTZ2ZWY3NUhfN0JOb1RHRkE0QVhrM2s4LXZ2TTB0M1VFRkktQ3FnQ3d4ZVV6ci0xLUx4WUJnbURZd1BRQmc40gGuAUFVX3lxTE9IbU1yTmdxZ3R5UDhndnh6VlJ2Q1NLbEVYcktBbGpIMnFtRVdCeGp5Qmh0VTg0QW1idFl2djRvQnd1YlJSRzNJdEE4RGVNcExoaG80Wjg4OU9NSWY5OFJ3emdzcXVtQjl2bEw1SGV5a3R2ZGM2OEEzRnZIczk0UVNxdnpidnJTSTBpVlBRUG1ZVGdBazBHeXM4YllSb2F1M1JSaVNTR2dzVnVicFJoQQ?oc=5)
@@ -126,3 +132,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **40** **Telangana Nipah virus outbreak 5 deaths** — The WHO confirmed 7 Nipah virus cases and 5 deaths in Telangana's Jagtial and Karimnagar districts.
   - Angle: WHO Confirms 7 Nipah Cases and 5 Deaths in Telangana, India · Show: hospital testing footage · Next: WHO health update
   - 5 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNanpGSjI3NW1CRjlwVkxudml2dG9tUC0zUE1OWjFQUTl3dHpublVnZ1JRZHlEdWd3MjlDcTlUanR5Ukdqcm14TlBfaC1pUjFvaDNoUmxUd0ZxLWtlemc0NVhsdlBNSUdQQ2ZxTDJET0tTWVBSbTdLUlZNWmdaQ01aWkVIZUx0NzdrdnZ4emYxYXlJbklQS1F0UjFWdHBCNVVMMTVja09FTDBUbVlYM1BSVW5xUDlvUdIBuwFBVV95cUxOZ3gwWVhJRHprY3M3NF9fZUVNYnNhZUxHVXZtWnZ2Tk1xdzRTVzVVVWVac1liMkxGSUJCMGJPbDE5RGpyWGRibmltRDNXUUp4THVpclVFQXU2bUlOeGREdFRUZXVlZXBVY244RF9zdVVYMWE4Zi14alNzN05XTUVCVWhHdXBQSTNYMlFaeEd1Zi0yOGVYeHktRzRldjFiQjdRTHFrNTR6QVVJdHhqaXVzN0hTZUtHN0tBTHhN?oc=5)
+- **40** **WHO Nipah virus outbreak Telangana deaths** — The WHO confirmed 7 Nipah cases and 5 deaths in Telangana, India, while rating the global public health risk as low.
+  - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana, Rates Global Risk Low · Show: medical testing photos · Next: WHO health update
+  - 8 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDadIB4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDaQ?oc=5)
+- **40** **Bangladesh measles-like symptoms children deaths** — Several children died from measles-like symptoms within 24 hours as hundreds of new cases were reported across Bangladesh.
+  - Angle: Children Die Amid Spiking Measles-Like Symptoms Across Bangladesh · Show: hospital photos · Next: health ministry update
+  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHVYcm5lbThuTmlzMXBfbUpUc0J6S0p5QjFQUmRNNTUwLW84ZS1kUl9kbHlCd0lJNGxuQm93T3NYdUROVXZuclo4ZTBpMVFKWk9ZNEttWTZ3UGw1QTA4Sm9lbG5uRFp0SkJKa2pRU1p3VWI4RjRKREZrbXB1d0lGdFM3V2VzNm16VmUyNlFRMmtxdw?oc=5)

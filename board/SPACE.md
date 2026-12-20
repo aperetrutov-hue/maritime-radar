@@ -1,11 +1,14 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
-- **76** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch** — SpaceX prepares for Starship Flight 16 at Starbase, aiming for a historic double-catch attempt.
-  - Angle: SpaceX Gears Up for Starship Flight 16 Historic Double Catch Attempt · Show: rocket launch and catch · Next: Flight 16 launch attempt
-  - 42 outlets · first report 44 h ago · YT best: Scientia Plus 35K in 12.2h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFFcEk5M3dHYXBLX0oxSGV3RlRBdXZnanE3LXVENndnTUNSSlNlTE5RNkZSenM0OFpPR0R3RHlfWFoxLVVldFdLb29MTXExNUZyWVVBX1RIQ2t2MmNpejN4c1JQWUs4NHk3a2hFdHNUV0FpdXZiSXdLazMtRm9fVXJBUXJ0VDRvX2ZmTV9Qak5RSjVSTnJzSFp6VG4?oc=5)
+- **78** 🇺🇸 🎥 **SpaceX Flight 16 dual Starship booster recovery** — SpaceX scheduled Flight 16 to attempt the world's first simultaneous catch and recovery of both the Starship and Super Heavy booster.
+  - Angle: SpaceX Targets First Simultaneous Starship and Booster Recovery on Flight 16 · Show: animation of dual catch · Next: Flight 16 launch attempt
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
+- **76** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch launch** — SpaceX prepared for Starship Flight 16 in Texas, targeting a historic simultaneous catch of the booster and ship.
+  - Angle: SpaceX Targets Sunday Launch for Starship Flight 16, Aims for Historic Double Catch · Show: rocket launch footage · Next: Flight 16 launch
+  - 43 outlets · first report 44 h ago · YT best: What about it!? 422K in 41.3h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFFcEk5M3dHYXBLX0oxSGV3RlRBdXZnanE3LXVENndnTUNSSlNlTE5RNkZSenM0OFpPR0R3RHlfWFoxLVVldFdLb29MTXExNUZyWVVBX1RIQ2t2MmNpejN4c1JQWUs4NHk3a2hFdHNUV0FpdXZiSXdLazMtRm9fVXJBUXJ0VDRvX2ZmTV9Qak5RSjVSTnJzSFp6VG4?oc=5)
 - **72** 🇺🇸 🎥 **Rocket Lab Space Force contract launch** — Rocket Lab completed its first successful mission under a record $266 million U.S. Space Force launch contract, boosting company shares.
   - Angle: Rocket Lab successfully launches first mission under record $266 million U.S. Space Force contract · Show: rocket launch footage · Next: Next Rocket Lab launch mission
   - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXpBX3NkMDFUQjkycGJFT1RsLTJvODFPM2pHT1ZxY2xOZkdkV3QtQVNidW5RZXNJQ3o5RGZxVzdMVGNWc05mby16a2pabFVjTjVUYlFqQzgyb2NBVXVPYU5ubDl4SE1MZTFGUUhvM3Y4T0RiVldIMHFHenVsV0JSQ3IwZXJpMkJJTERoOTUwUzBVNVpGVTloZV8zSElPQkRJYUhsU0tFR01WclR6cnB6UjhVY3JxY0E?oc=5)
@@ -18,6 +21,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **68** 🇺🇸 🎥 **SpaceX launches Amazon Leo satellites from Florida** — SpaceX closed Florida's 2026 launch calendar by successfully launching 24 Amazon Leo internet satellites and landing the booster.
   - Angle: SpaceX Successfully Launches 24 Amazon Leo Satellites from Florida in Final 2026 Mission · Show: falcon 9 rocket liftoff
   - 10 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5)
+- **66** 🇺🇸 📹 **SpaceX Super Heavy booster Kennedy Space Center** — A SpaceX Super Heavy booster arrived at Kennedy Space Center as teams fueled up for the first-ever Florida Starship launch.
+  - Angle: SpaceX Fuels Super Heavy Booster Ahead of First-Ever Florida Starship Launch · Show: booster photos · Next: Florida Starship launch
+  - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
+- **66** 🇺🇸 🎥 **SpaceX launches Amazon Leo satellites Falcon 9** — SpaceX launched 24 Amazon internet satellites to orbit from Florida on a Falcon 9 rocket, successfully landing the booster.
+  - Angle: SpaceX Closes 2026 Launch Calendar by Sending 24 Amazon Leo Satellites to Orbit · Show: rocket launch footage · Next: next Falcon 9 launch
+  - 7 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
 - **64** 🇺🇸 🎥 **SpaceX Starship and Amazon satellite launches** — SpaceX prepares for dual launch operations including Amazon Leo satellites and a historic Starship booster catch attempt.
   - Angle: SpaceX Aims for Historic Starship Catch and Amazon Satellite Launch · Show: rocket launch footage · Next: Launch window execution
   - 21 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5)

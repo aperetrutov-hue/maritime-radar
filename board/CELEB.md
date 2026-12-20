@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,15 +9,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 📹 **Funeral for NYC subway attack victim Jacky Liang** — Hundreds of mourners and family members gather in New York City for the funeral of chef Jacky Liang.
   - Angle: Hundreds Gather for Funeral of Chef Jacky Liang Killed in NYC Subway Attack · Show: funeral memorial footage · Next: court sentencing updates
   - 6 outlets · first report 42 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
+- **72** 🇺🇸 📹 **Avengers: Doomsday ending and post-credits** — Disney's Avengers: Doomsday opens in theaters with a divisive ending and post-credit scenes sparking massive US interest.
+  - Angle: Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet · Show: Movie poster and scenes
+  - 3 outlets · first report 50 min ago · YT best: CBS News 4K in 8.1h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
 - **67** 🇺🇸 **Don McLean death at 81** — Legendary 'American Pie' singer-songwriter Don McLean has passed away at the age of 81.
   - Angle: Don McLean, ‘American Pie’ Singer-Songwriter, Dies At 81 · Show: photos
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
 - **67** 🇺🇸 **Don McLean death** — Don McLean, legendary singer-songwriter of 'American Pie,' passed away at the age of 81.
   - Angle: Don McLean, ‘American Pie’ Singer-Songwriter, Dies at 81 · Show: Don McLean archive and concert photos · Next: Public memorial service details
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
 - **67** 🇺🇸 **Don McLean death** — Legendary 'American Pie' singer-songwriter Don McLean has died at the age of 81.
   - Angle: Don McLean, Singer of 'American Pie', Dies at 81 · Show: photos
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
 - **63** 🇺🇸 **Chi McBride cause of death** — Official records confirmed that 'Hawaii Five-0' star Chi McBride died of cardiovascular disease at age 66.
   - Angle: 'Hawaii Five-0' Star Chi McBride's Cause of Death Revealed · Show: actor photos and tribute images
   - 27 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
@@ -29,7 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 41 h ago · [news](https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html)
 - **61** 🇺🇸 **Joy Behar leaves The View** — Joy Behar revealed plans to step down from her full-time role on 'The View' following a serious injury.
   - Angle: Joy Behar Reveals Plan to Step Down From The View · Show: photos
-  - 3 outlets · first report 38 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
+  - 3 outlets · first report 39 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
 - **57** 🇺🇸 **Chi McBride cause of death revealed** — Official records revealed that 'Hawaii Five-0' actor Chi McBride passed away at age 66 due to cardiovascular disease.
   - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed at 66 · Show: actor photos
   - 24 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJuVUhFMnR5TzNPSUhrVUJjMUllVHEtdXdDYWtUN2RqUXRWMVZ4ZlBpdlhYb0FfZG9ZWGlWWVgzRE4zd05lcFNPRElJb3hwamNPS3E0eGhsU0xsT2NpVm9Mb3ZYaGJqU0ZvZHo0Wk9STjZDdnRNZ0RCc2JQU2RET1hsYk53N2dPY3hLb0QybTNLb2hKVHFONEVfWW9UTGxGVWRQQTJDU3ZqMVowa3VYMlpVeHAxendUb0l2QVhKMA?oc=5)

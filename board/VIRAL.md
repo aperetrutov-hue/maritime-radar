@@ -1,11 +1,11 @@
-# News board — Sun 20 Dec 09:05 Vilnius
+# News board — Sun 20 Dec 09:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **82** 🇺🇸 🎥 **TPUSA AmericaFest Day 3 live coverage** — Turning Point USA hosts MAGA voices at AmericaFest 2026 in Phoenix, Arizona, with high-profile speakers.
   - Angle: LIVE: JD Vance, Riley Gaines & Others Address TPUSA AmericaFest Day 3 · Show: live stage stream
-  - 0 outlets · first report 4 h ago · YT best: Forbes Breaking News 80K in 2h · [news](https://youtu.be/J1UZ77TMeik)
+  - 0 outlets · first report 5 h ago · YT best: Forbes Breaking News 80K in 2h · [news](https://youtu.be/J1UZ77TMeik)
 - **72** 🇺🇸 🎥 **Drone video shows firefighters rescue woman and dog** — Dramatic drone footage captures firefighters rescuing a woman and her dog from fast-moving flames.
   - Angle: Drone Video Shows Firefighters Rescue Woman and Her Dog From Fast-Moving Flames · Show: drone video of rescue
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRDTmpULWVuYUlpbzc1bXpkbFZ6MnpEVjFCRFd2bnZ5a0ZWa255U2tnTjZ6d3h2em1HdTZiWlZoOVhjWkJEZ012dnJid1BIOUlrMjlUV0Z2a1FoUzRpQU9LbUFQSnZIUGRmM211UW9Md0h5b3RWc2VKOERndWpTUFRmS3BHQVJFQS1BUw?oc=5)
@@ -21,9 +21,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **64** 🎥 **Drone video firefighter rescues woman and dog** — Dramatic drone video captured firefighters rescuing a woman and her dog from fast-moving flames.
   - Angle: Drone Video Shows Firefighters Rescue Woman and Her Dog From Flames · Show: drone rescue footage
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5)
+- **63** 🎥 **Boy struck by lightning football match CCTV** — CCTV captured the terrifying moment a 13-year-old boy was struck by lightning while playing football in Indonesia.
+  - Angle: CCTV Captures Terrifying Moment 13-Year-Old Boy Is Struck by Lightning During Football Match · Show: CCTV lightning strike
+  - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeVNobHY4cVdDb3hmRkRTbnNESmZzd2JhOHU0a1lWMjdXekFpTE91WFNIbkhFN3hMOUkxNC05MzBhVklvS3BOSFM5VTBIT2NRXy1tVUFWMnVSdXIyMEs5N19MNFp1TjdqaGdzTEVPbzU3RXJzRmtSTjdqSVIzRS14QUY5VXNzX3MxcEhDTGJSNGlscnRSXzZjQWtWSnFhX0h1RDc0akg5NWc1WkYxc3pTSFFJemlMbS1EWkhVQk9fUlc4czRwRnpFSHBJQllUY2JKVjJPQTUtM0ZPZEV3dEpyWjZBUE9MY3R3THVJTNIB8gFBVV95cUxOOVFWelRhVGVQUTAtMGg0eHd0QVBDOHlkckRVcGQyYlFrWkQ3WTFUeFlPV3BQVXJFOU85a1g5Mkx6dTR4Z05RN0VVS0x4aUdUckhhNDY4VXN5VGdkdERIbFFlMHBsN0xWYWd2ZWJiaGNCVHN3SkNUVWk1X2ROcG5jV0EzUGxtTkZtbk1DSHdSYUd4bmtsYS0zUEZkM2wxTW1KTTFDdzRlM2Z2ZktYc3JPWnQzYUJsRTEzNHB4N2JmYnNNclVENFFJdzlYdkxLSlJjTVMydERuY1dtT092YTNHczNQMzJXYzZRdUE2Qmpxa3JDUQ?oc=5)
 - **62** 🇺🇸 📹 **Funeral for NYC subway attack victim Jacky Liang** — Family, community members, and NYC leaders mourned Chinese immigrant chef Jacky Liang at his funeral following a fatal subway attack.
   - Angle: Mourners Gather for Funeral of Chinese Immigrant Chef Fatally Beaten in NYC Subway · Show: funeral memorial footage
   - 9 outlets · first report 38 h ago · YT best: FOX 5 New York 68K in 16.1h · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxXTDNkeFAyZHlkdmNpVzFjaUREaEtSSzdkdFBTLXA1YzkxZGg0NmZJVFRkYWJYNzQtOVh4SFVfZDg0V2EwWDdnTU5QLUk4QVNVUlNVbW1jMno0MW84OHRxSHFQa3B6VUhvMXJaRTlvRWN5OF8zVWw1bzFLQ19QWFZpWmRYTzZZNVk1Slg2T2toUk82QUVTQzFWTHIwNXBKWGF2OUIxcS1CVldUV3huTFNxWWZUWkdh?oc=5)
+- **62** 🇺🇸 📹 **San Francisco road rage shooting 911 call witness** — Police revealed that a witness called 911 reporting threats made by a driver prior to a fatal road rage shooting in San Francisco.
+  - Angle: Witness 911 Call Adds Crucial Evidence in Fatal San Francisco Road Rage Shooting · Show: police press conference · Next: court arraignment
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlY2WGFRLU5VRmpCc08tNlZZQVphUkJzZ3cwMklVbXlIRjFOS2l6WDdvNmhXMFZXTWYtdThMLTZiTEFGWWxsQXNlMmttTmt2MjdwS3VfLXk4Y2d2bW16VmZEaGhwVVpKRnZYYm4xVVF3Z2ZpeE9waXlzNGk4bVFzNXJDbEhrTHJCSXdJNm1SS0o2cWNnam90Mklob09mMDZlb1VPTFZvd2VnV1VZRzIxcE1zZHNBdw?oc=5)
 - **52** 🎥 **Firefighter dog rescue drone video** — Drone video captures firefighters rescuing a woman and her dog from fast-moving flames.
   - Angle: Drone Video Shows Dramatic Rescue of Woman and Dog From Fast-Moving Flames · Show: drone rescue video
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5)
@@ -47,4 +53,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmpfb1ZYVzlSQnNMeTFnZHAxZVkwRnJSQ25JZV9ZaUlNR21kNVBSZW9vd0dOMGVCVTgtWFZIVnRyUEt1bkJVbExwdEcxbmZxNmVpdFJDMlV0b3JHRXNhazBDdXR0VWo4ZnJEbEtFTEJJOHQ3MklhYUZiQnhVclJuWkZKUnVPM0RQblBpWVdST1V6MEYwZG1KM0lxalpWaVdJM0E3TmlRVlJONTlydkZnS2tsZm03WVh3SVpGRkdiS2M3UU1l?oc=5)
 - **45** 🎥 **Kohli Gambhir handshake viral moment** — An awkward handshake between Virat Kohli and Gautam Gambhir following India's victory in the 3rd ODI went viral on social media.
   - Angle: Awkward Kohli-Gambhir Handshake Goes Viral After India's Win Over Sri Lanka · Show: broadcast match footage
+  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRS1iZlhzVHlYeTNvV1F5b29OY3hwc1h6WmxfbGVNTHNWbWVuQ0Z3T1RsOTROaXJSMk40WUs3X01nNzhaVTJpUVhUODRTNlZxNWFaQ0FRMGR2SkNKZk92eEdBUE5jVUlfWmZNdV9EWFJXbkYtZlc5WDhHcEFpMThjZ0ljQzQ1RUFJWXVvanhlRG1vaTJnOXo5NTM5LW05eVFwcFZWamh4NFRqNk9OY2RXT2lleTlydVFYUW1YM1JHTkVMM1EzWXVFTG1rONIB0AFBVV95cUxNVDRCcnhBS3phTlVLR0pITmNDV1pCaTRKR3BJZmxORGJQWlpydThKMW05ZV9kOTEzSVhzM2doQVpIZ1pKaUJPRWxLTnRyT3hHWU1SRWJ5TnBTUlVwUXNSQUJZSVBIRWw2eEpBalRlSWFlN0ZoeVcxYnM5VlVzODlIU2ZSaWhZVFRzN1VaNlhIZlZDNFZFWUZ6TTRHQXVJb2dBQ3ZMWWpycFFEVno4Tk9KeUc1RFI5YXlianYzOThSWjdKY3U1S3lRdmxDUXVrSWEz?oc=5)
+- **45** 🎥 **Virat Kohli Gautam Gambhir handshake viral** — An awkward post-match handshake between Virat Kohli and Gautam Gambhir after India's win in the 3rd Sri Lanka ODI went viral.
+  - Angle: Awkward Kohli-Gambhir Handshake After India’s Win Goes Viral · Show: match broadcast video
   - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRS1iZlhzVHlYeTNvV1F5b29OY3hwc1h6WmxfbGVNTHNWbWVuQ0Z3T1RsOTROaXJSMk40WUs3X01nNzhaVTJpUVhUODRTNlZxNWFaQ0FRMGR2SkNKZk92eEdBUE5jVUlfWmZNdV9EWFJXbkYtZlc5WDhHcEFpMThjZ0ljQzQ1RUFJWXVvanhlRG1vaTJnOXo5NTM5LW05eVFwcFZWamh4NFRqNk9OY2RXT2lleTlydVFYUW1YM1JHTkVMM1EzWXVFTG1rONIB0AFBVV95cUxNVDRCcnhBS3phTlVLR0pITmNDV1pCaTRKR3BJZmxORGJQWlpydThKMW05ZV9kOTEzSVhzM2doQVpIZ1pKaUJPRWxLTnRyT3hHWU1SRWJ5TnBTUlVwUXNSQUJZSVBIRWw2eEpBalRlSWFlN0ZoeVcxYnM5VlVzODlIU2ZSaWhZVFRzN1VaNlhIZlZDNFZFWUZ6TTRHQXVJb2dBQ3ZMWWpycFFEVno4Tk9KeUc1RFI5YXlianYzOThSWjdKY3U1S3lRdmxDUXVrSWEz?oc=5)
