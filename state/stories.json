@@ -31047,34 +31047,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T13:26:57+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-20T17:55:14+00:00",
+  "brk_score": 25,
   "first_seen": "2026-12-20T13:26:57+00:00",
   "headlines": [
-   "Massive fire burns through roof of commercial building in Old Bethpage"
+   "Massive fire burns through roof of commercial building in Old Bethpage",
+   "Massive fire burns through roof of commercial cement facility in Old Bethpage"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T13:26:57+00:00",
+  "last_seen": "2026-12-20T17:55:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
-   "published": "2026-12-20T11:44:27+00:00",
-   "title": "Massive fire burns through roof of commercial building in Old Bethpage"
+   "published": "2026-12-20T16:15:20+00:00",
+   "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage"
   },
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
   "names": [],
-  "one_line": "A massive fire burns through the roof of a commercial building in Old Bethpage.",
+  "one_line": "A massive fire heavily damaged the roof of a commercial cement facility in Old Bethpage, New York.",
   "recent": [
    {
     "published": "2026-12-20T11:44:27+00:00",
     "source": "Newsday",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T16:15:20+00:00",
+    "source": "Newsday",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 25,
   "sources": [
    "Newsday"
   ],
-  "title": "Massive fire burns through roof of commercial building in Old Bethpage",
+  "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage",
   "topic": "Commercial building fire in Old Bethpage",
   "us": true
  },
@@ -33318,6 +33324,39 @@
   ],
   "title": "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise Cancelled",
   "topic": "P&O cruise ship technical fault",
+  "us": false
+ },
+ "po-cruises-antigua-land-sailing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T17:55:14+00:00",
+  "headlines": [
+   "P&O Cruises Adds Antigua Land Sailing for Ages 13 and Up"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T17:55:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk9GNW9KeGlqdWhnMFBaYkQ3VE9scUpFZ0NYWTFMZ1dqcnM2emtJa1F6YXJrWVIxUWZVUGRLVklvbkdqWTIyY0lxUDByZTN1emV2VW0wMTUzYS1ueFBrRTdBY2xXRkluczJEdVBxUl9lcHU4OWs0QjkwRDlIUlUzUmNYQTJmU2hXcnFr?oc=5",
+   "published": "2026-12-20T17:43:28+00:00",
+   "title": "P&O Cruises Adds Antigua Land Sailing for Ages 13 and Up"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk9GNW9KeGlqdWhnMFBaYkQ3VE9scUpFZ0NYWTFMZ1dqcnM2emtJa1F6YXJrWVIxUWZVUGRLVklvbkdqWTIyY0lxUDByZTN1emV2VW0wMTUzYS1ueFBrRTdBY2xXRkluczJEdVBxUl9lcHU4OWs0QjkwRDlIUlUzUmNYQTJmU2hXcnFr?oc=5",
+  "names": [],
+  "one_line": "P&O Cruises has introduced a new land sailing excursion in Antigua for teenagers and adults.",
+  "recent": [
+   {
+    "published": "2026-12-20T17:43:28+00:00",
+    "source": "deeparrival.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "deeparrival.com"
+  ],
+  "title": "P&O Cruises Adds Antigua Land Sailing for Ages 13 and Up",
+  "topic": "P&O Cruises Antigua land sailing",
   "us": false
  },
  "points-north-landing-plane-crash": {

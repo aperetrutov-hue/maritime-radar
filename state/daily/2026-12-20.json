@@ -1,5 +1,5 @@
 {
- "ai_calls": 225,
+ "ai_calls": 230,
  "alerts": [],
  "blocked": [
   {
@@ -1369,6 +1369,20 @@
    "score": 20,
    "story": "columbia-mccords-ferry-road-crash",
    "title": "Two people dead after three-vehicle crash on McCords Ferry Road, Columbia Police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "po-cruises-antigua-land-sailing",
+   "title": "P&O Cruises Adds Antigua Land Sailing for Ages 13 and Up",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "old-bethpage-commercial-building-fire",
+   "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage",
    "us": true
   }
  ],

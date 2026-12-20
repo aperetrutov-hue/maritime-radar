@@ -2299,11 +2299,6 @@
  {
   "alts": [
    [
-    "mayday",
-    "plunge",
-    "turbulence"
-   ],
-   [
     "50000",
     "county",
     "descent",
@@ -2626,6 +2621,13 @@
     "severe",
     "storm",
     "voice",
+    "warning"
+   ],
+   [
+    "cockpit",
+    "finding",
+    "ignored",
+    "moment",
     "warning"
    ]
   ],
