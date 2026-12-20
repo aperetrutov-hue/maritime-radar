@@ -4747,40 +4747,6 @@
   "topic": "Bulk carrier crew regains control from pirates",
   "us": false
  },
- "bureau-veritas-vessev-electric-hydrofoil": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-13T21:27:13+00:00",
-  "headlines": [
-   "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:27:13+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/bureau-veritas-grants-aip-for-vessevs-vs-9-electric-hydrofoil",
-   "published": "2026-12-13T15:57:00+00:00",
-   "title": "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil"
-  },
-  "link": "https://maritime-executive.com/article/bureau-veritas-grants-aip-for-vessevs-vs-9-electric-hydrofoil",
-  "names": [],
-  "one_line": "Bureau Veritas granted Approval in Principle for Vessev's electric hydrofoiling vessel, the VS-9.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:57:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Bureau Veritas Grants AiP for Vessev's VS-9 Electric Hydrofoil",
-  "topic": "Vessev electric hydrofoil",
-  "us": false
- },
  "burgas-pistol-shooter-bundesliga": {
   "alerted": null,
   "big_sent": false,
@@ -11200,40 +11166,6 @@
   "topic": "Delta passenger indicted for urinating",
   "us": true
  },
- "delta-queen-steamboat-restoration": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 1,
-  "first_seen": "2026-12-13T21:27:13+00:00",
-  "headlines": [
-   "Ambitious Plans to Restore Legendary Delta Queen Steamboat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:27:13+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/ambitious-plans-to-restore-legendary-delta-queen-steamboat",
-   "published": "2026-12-13T21:09:00+00:00",
-   "title": "Ambitious Plans to Restore Legendary Delta Queen Steamboat"
-  },
-  "link": "https://maritime-executive.com/article/ambitious-plans-to-restore-legendary-delta-queen-steamboat",
-  "names": [],
-  "one_line": "Ambitious plans are underway to restore the legendary overnight passenger steamboat Delta Queen in the U.S.",
-  "recent": [
-   {
-    "published": "2026-12-13T21:09:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Ambitious Plans to Restore Legendary Delta Queen Steamboat",
-  "topic": "Delta Queen steamboat restoration",
-  "us": true
- },
  "df-295-french-customs-boat": {
   "alerted": null,
   "big_sent": false,
@@ -13682,37 +13614,6 @@
   "topic": "Fishing vessel strikes drifting tanker",
   "us": false
  },
- "flagler-beach-plane-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T03:34:52+00:00",
-  "brk_score": 25,
-  "eff": -34,
-  "first_seen": "2026-12-13T03:34:52+00:00",
-  "headlines": [
-   "A plane crashed onto Flagler Beach Saturday just before noon",
-   "Plane is towed away after crash landing on Flagler Beach"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:36:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXlKWlJ5ZjhjVElsUDFmcERINmdsdWUyMmREbTNtenN5cW5uU0dVamFJUW90cGY4enB0b3FLdTFTakVLTFg5ck1mcnZja21NeFBqbFE1ZXZHdlRHdXFqUFprZE9WT1BkeEszYUxZNVhQQS1sTmtWalExazJtNEtWcnlHMTdfeVFfd1pNTU9fdXh1V21ud241RWZ2RVFhVXBuN1M2VExmYm5oaUpncWhCQ3dwY3dPRlVLNWFUZ3VCMkcyd18wRnNmTlAxUQ?oc=5",
-   "published": "2026-12-13T00:18:51+00:00",
-   "title": "Plane is towed away after crash landing on Flagler Beach"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzN5cUtmeTU5cFNvdjVLbzRxckhBNFh2NS0xNmlGOTd0WWllN3BwYWVfM1pnZ21zZGZYTXBDQ2R3UnpGaE9PdTFPRVZRWVJHRmpWbTJIbUlSTU0zOXNqcDlZSkU0Nm9hOHZHeHJKNHZWdzlPNTUwdVIxdUlEdE41T2pGWWQzd3hnYkl2alpWMnZDQWU3NTFoSldQaVdNN3lCTlBNOWZqNktlX1gzWFdRdVd2eXMycFhMSmxRSjA5VUtCY0ZKTTJSRkYzVGxFLWUw?oc=5",
-  "names": [],
-  "one_line": "A small plane crashed onto Flagler Beach in Florida.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "A plane crashed onto Flagler Beach Saturday just before noon",
-  "topic": "Plane crash on Flagler Beach",
-  "us": true
- },
  "flanagan-road-medical-incident": {
   "alerted": null,
   "big_sent": false,
@@ -14364,42 +14265,6 @@
   "title": "FlyTahoe signs lease term sheet for first electric ferry on Lake Tahoe",
   "topic": "Lake Tahoe electric ferry",
   "us": true
- },
- "fogo-island-power-outage-storm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T21:27:13+00:00",
-  "brk_score": 20,
-  "eff": -39,
-  "first_seen": "2026-12-13T21:27:13+00:00",
-  "headlines": [
-   "It could be days before power is restored to Fogo Island after winter storm, says mayor"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:27:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVdRb0Y0VTN0UjNHU1lLN2FsVTZWRC0yRlB5NEFDMWlsRTZyRVI5MFhMb3liWWNwVnRMT25telk5aVJmTkFvSVhuTFg1b1BibGtqZVBSZ2QwSGZva0QyRDNtdkltMlotQ0kxREpZMEZhUE9WWEVRVXdEU2NtZjBIZE5PN2k5RlU?oc=5",
-   "published": "2026-12-13T15:04:35+00:00",
-   "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVdRb0Y0VTN0UjNHU1lLN2FsVTZWRC0yRlB5NEFDMWlsRTZyRVI5MFhMb3liWWNwVnRMT25telk5aVJmTkFvSVhuTFg1b1BibGtqZVBSZ2QwSGZva0QyRDNtdkltMlotQ0kxREpZMEZhUE9WWEVRVXdEU2NtZjBIZE5PN2k5RlU?oc=5",
-  "names": [],
-  "one_line": "Power may take days to be restored to Fogo Island following a winter storm.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:04:35+00:00",
-    "source": "CBC",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "CBC"
-  ],
-  "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor",
-  "topic": "Fogo Island power outage",
-  "us": false
  },
  "fontana-stolen-chips-recovery": {
   "alerted": null,
@@ -17410,32 +17275,28 @@
   "eff": 60,
   "first_seen": "2026-12-19T17:55:55+00:00",
   "headlines": [
-   "Ship that sank 146 years ago found intact"
+   "Ship that sank 146 years ago found intact",
+   "The Bay With The Most Shipwrecks In America"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T17:55:55+00:00",
+  "last_seen": "2026-12-20T21:59:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52N3Y5RXBJdk9XSGg5TUpuSEFzWHA4X3lqUG4zVm5BX0xhZmY1amZBb1AxM2lrR3dJWEhvdHVVaTZZc3d5bDN1QXdRVUlLOWJsWEpnR0xsYWNVZlo3VXdhUTdCMkVtT2hERUFCY25idTl6U2Qxdkh3Zm1tRThjdw?oc=5",
-   "published": "2026-12-19T08:15:00+00:00",
-   "title": "Ship that sank 146 years ago found intact"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnd2cEZYN1VkT0ZvQ0RReGpKWko5emZ3NnBLVjNYX19TWWhkNjg1YTZjd3c3MnJ4QmRBdXBLVnNLaVQzOUJ5RFAwQ2RlRXR3dndQSFM5LWdLY09oVllmaF9ZNElsY1NFTmRXb1EyLVNaVXp2ODBBWk4wUS1fQzZYNEE2dG1BTzA?oc=5",
+   "published": "2026-12-20T09:00:00+00:00",
+   "title": "The Bay With The Most Shipwrecks In America"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52N3Y5RXBJdk9XSGg5TUpuSEFzWHA4X3lqUG4zVm5BX0xhZmY1amZBb1AxM2lrR3dJWEhvdHVVaTZZc3d5bDN1QXdRVUlLOWJsWEpnR0xsYWNVZlo3VXdhUTdCMkVtT2hERUFCY25idTl6U2Qxdkh3Zm1tRThjdw?oc=5",
   "names": [],
   "one_line": "A shipwreck that sank 146 years ago has been discovered remarkably intact.",
-  "recent": [
-   {
-    "published": "2026-12-19T08:15:00+00:00",
-    "source": "AzEdu.az",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 60,
   "sources": [
-   "AzEdu.az"
+   "AzEdu.az",
+   "WorldAtlas"
   ],
   "title": "Ship that sank 146 years ago found intact",
   "topic": "Historic shipwreck found intact",
-  "us": false
+  "us": true
  },
  "historic-shipwreck-discovery-jet-search": {
   "alerted": null,
@@ -22918,53 +22779,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T07:35:34+00:00",
+  "brk_at": "2026-12-20T21:59:07+00:00",
   "brk_score": 68,
   "checked_old": null,
   "eff": 68,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "At Least 9 Children Among 19 Dead in Migrant Shipwreck",
-   "Three more migrant bodies recovered off Italy’s Lampedusa",
-   "Death toll in Lampedusa shipwreck rises to 19",
    "Shipwreck Off Lampedusa Kills 19 People, Including Nine Children",
    "Shipwreck off Lampedusa kills 19 migrants, including nine children",
-   "Shipwreck Kills 19 Migrants Off Italy's Lampedusa Island"
+   "Shipwreck Kills 19 Migrants Off Italy's Lampedusa Island",
+   "Lampedusa shipwreck toll rises to 19 migrants, including nine children",
+   "Migrant Shipwreck Off Italy Kills 19, Including 9 Children, as 2026 Mediterranean Death Toll Tops 1,200",
+   "Death Toll in People Smuggler Shipwreck off Italy Rises to 19, Including Nine Children"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T12:47:32+00:00",
+  "last_seen": "2026-12-20T21:59:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlE4X3d6Q0k5WU82SUNUeEpoYVJGc1ZZbjBxWmhpT1pHXzBhMzZRakdMaUxIWm0xanRhS1hqcDBmNEVqTTJRbUpCWjNsdkdwTnhJaHB3aDN1SUxrYTMtOFJsc0J6VU1rTS12OE1QM2NSMS1uTndycFBEZkYtdGVyNlp1b05PUVkwYi1XNmp6X09mdw?oc=5",
-   "published": "2026-12-20T05:56:48+00:00",
-   "title": "Shipwreck Off Lampedusa Kills 19 People, Including Nine Children"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2VzRDUxeXpWNVBPekJFVDhuS2Y2OFUtWkc4YlpaZzZQNHFURk9JNWtnRVFRaVB2X1hwSjFyUXFRYUZLLUVMYk0tRWJyRGNKZFE4WUNRN2YzaFVoRFNwem12enh5SjVjaVR0M2Y5RjFhUmlTeVphYzBqTDR6QmVuaWJOUWNlZFRHa0pvNmsxTGp1UHhZYVo1T0dDZHA2Ujc5R3Y4S3NJRVN3N0RJaG53enBvYzB5eHJpYzhGYkxB?oc=5",
+   "published": "2026-12-20T12:32:31+00:00",
+   "title": "Migrant Shipwreck Off Italy Kills 19, Including 9 Children, as 2026 Mediterranean Death Toll Tops 1,200"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGs0cDVZR3NxMFIwMTRjNE5rMUNCMkluNFh2bXU4ZFJQSDA3WDl2LUVGQXNzbDFGbUloSGRWajhXRTdnV3ZpR3h4SnRNWkRJS0ZwSzVNN0t6WVhhdVRoZEZkSjVlZDh6czE5ZG5NYy1MSDZObC12YUl0TUEyYjlhTWwyVzJmal9VeUJqTA?oc=5",
   "names": [],
   "one_line": "The death toll has risen to 20 after a refugee boat sank off the coast of Lampedusa.",
   "recent": [
    {
-    "published": "2026-12-20T01:10:07+00:00",
-    "source": "Demokratis.co.id",
+    "published": "2026-12-20T10:15:00+00:00",
+    "source": "MLQ.ai",
     "trade": false
    },
    {
-    "published": "2026-12-20T01:12:20+00:00",
-    "source": "BeritaJejaring.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T05:49:53+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T01:11:53+00:00",
-    "source": "cwibc.co.id",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T05:56:48+00:00",
-    "source": "gadget.qoo10.co.id",
+    "published": "2026-12-20T12:32:31+00:00",
+    "source": "International Business Times, Singapore Edition",
     "trade": false
    }
   ],
@@ -23006,7 +22852,9 @@
    "Citizen Digital",
    "gadget.qoo10.co.id",
    "Dosya Haber",
-   "bsinews.id"
+   "bsinews.id",
+   "International Business Times, Singapore Edition",
+   "Breitbart"
   ],
   "title": "Death toll rises to 20 after refugee boat sinks off Lampedusa",
   "topic": "Lampedusa migrant shipwreck deaths",
@@ -34317,44 +34165,6 @@
   "topic": "ReCAAP armed robbery report",
   "us": false
  },
- "reconcraft-shipbuilding-expansion-oregon": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-09T11:46:49+00:00",
-  "headlines": [
-   "Major Shipbuilding Expansion Launched in the Pacific Northwest",
-   "Shipbuilder ReconCraft expands Oregon facilities, expects to double capacity",
-   "RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:27:13+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/reconcraft-launches-major-shipbuilding-expansion-in-the-pacific-northwest",
-   "published": "2026-12-13T15:58:00+00:00",
-   "title": "RECONCRAFT Launches Major Shipbuilding Expansion in the Pacific Northwest"
-  },
-  "link": "https://www.marinelink.com/news/major-shipbuilding-expansion-launched-544914",
-  "names": [],
-  "one_line": "RECONCRAFT announced a major shipyard expansion in Clackamas, Oregon, incorporating a former Vigor facility.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:58:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "MarineLink",
-   "Baird Maritime",
-   "The Maritime Executive"
-  ],
-  "title": "Major Shipbuilding Expansion Launched in the Pacific Northwest",
-  "topic": "Reconcraft shipbuilding expansion Oregon",
-  "us": true
- },
  "red-squirrel-oxygen-car-hit": {
   "alerted": null,
   "big_sent": false,
@@ -42783,36 +42593,26 @@
   "eff": 25,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "Coast Guard Cutter Oliver Berry returns home following 42-day Operation Blue Pacific patrol in Oceania",
    "260908-G-DV874-1013",
    "261129-D-G0214-8750",
    "261112-G-G0200-1002",
    "261101-G-MR731-1002",
-   "A1C Ownbey perfroms testing on a gas mask"
+   "A1C Ownbey perfroms testing on a gas mask",
+   "Coast Guard repatriates two aliens to Cuba"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T08:24:16+00:00",
+  "last_seen": "2026-12-20T21:59:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZHBlWE5iNUxpekp4MTNHSktKN1VEblgydW0yck9pRGFSUWdQTG9ZQjhSQmN3QUlselYyMDhKNE11bVRjU3pVX1dUbmlDN1pHbExUUm1sLThoaC1RN2JlTTdqRkpqWXpXaHZ4eHdKN0hzd3hocXc?oc=5",
-   "published": "2026-12-20T06:00:07+00:00",
-   "title": "A1C Ownbey perfroms testing on a gas mask"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DUVl4bV9mdEFlc3loaE1WeUhPalg3a2NhQ0ZNVXRCQm9nc1FXb3RtQnhLTVJzZ1pPQVlnd3pYTzFESkZ4Zzh1WjZBNUpWMjY3OGl6TGtjRmVNTU5XdEdZQ3ZxdUVhLUgyc1NSOUNpaDFqVzJLWEE?oc=5",
+   "published": "2026-12-20T20:55:53+00:00",
+   "title": "Coast Guard repatriates two aliens to Cuba"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
   "names": [],
   "one_line": "Coast Guard Cutter Oliver Berry returns home after a 42-day Operation Blue Pacific patrol.",
   "recent": [
    {
-    "published": "2026-12-19T23:35:49+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T04:40:45+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T06:00:07+00:00",
+    "published": "2026-12-20T20:55:53+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
@@ -43228,40 +43028,6 @@
   ],
   "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
   "topic": "US Navy ships collision",
-  "us": true
- },
- "uscg-boating-flotation-devices-warning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-13T21:27:13+00:00",
-  "headlines": [
-   "USCG: Too Many Boaters Disregard Flotation Devices"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T21:27:13+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/u-s-boaters-disregard-flotation-devices-as-deaths-remain-high",
-   "published": "2026-12-13T20:59:00+00:00",
-   "title": "USCG: Too Many Boaters Disregard Flotation Devices"
-  },
-  "link": "https://maritime-executive.com/article/u-s-boaters-disregard-flotation-devices-as-deaths-remain-high",
-  "names": [],
-  "one_line": "The U.S. Coast Guard reports continued high numbers of recreational boating deaths due to lack of flotation devices.",
-  "recent": [
-   {
-    "published": "2026-12-13T20:59:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "USCG: Too Many Boaters Disregard Flotation Devices",
-  "topic": "USCG recreational boating safety",
   "us": true
  },
  "uscg-king-tides-warning": {

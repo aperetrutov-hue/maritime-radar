@@ -1,5 +1,5 @@
 {
- "ai_calls": 263,
+ "ai_calls": 268,
  "alerts": [],
  "blocked": [
   {
@@ -1567,6 +1567,41 @@
    "score": 35,
    "story": "alaska-humpback-whale-spotting",
    "title": "A humpback breaks the surface for maybe two seconds on an Alaska run, and crews get only about three such chances to spot it before it is gone",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "historic-shipwreck-discovered-intact",
+   "title": "The Bay With The Most Shipwrecks In America",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa shipwreck toll rises to 19 migrants, including nine children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Migrant Shipwreck Off Italy Kills 19, Including 9 Children, as 2026 Mediterranean Death Toll Tops 1,200",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death Toll in People Smuggler Shipwreck off Italy Rises to 19, Including Nine Children",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "united-states-coast-guard-news",
+   "title": "Coast Guard repatriates two aliens to Cuba",
    "us": true
   }
  ],

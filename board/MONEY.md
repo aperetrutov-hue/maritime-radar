@@ -1,26 +1,29 @@
-# News board — Sun 20 Dec 23:23 Vilnius
+# News board — Sun 20 Dec 23:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
 - **66** 🇺🇸 📹 **California pastor church funds fraud** — A California pastor was charged with using nearly $2 million in church donations to buy Tesla cars, a beachfront home, and Las Vegas rooms.
   - Angle: 'New Age Moses' Pastor Accused of Blowing $2 Million in Church Funds on Teslas and Beachfront Home · Show: luxury home and car photos · Next: Court arraignment
-  - 6 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk5lUy0wOWZuMDZyTm9QdnJ6SDZabTVnOXkwSkVOZkx0eDhidUw5bnRJeDlkc3BITlM1RDZKaGVMZ1FhX0Rvek5DYkY0ajJ3ZjVjM1pPaS1TNW5YMUVNT2U3ZGtqYm0yNmNQVko3a3V2S255TmpjZVE5cnJUSDlZaG5FdWFJZnJvbDYxNzF0UEQ4RFBIUVpWNXpVSTdiOVV4dnpqaDhiWENENHFJUGJ4T1JxTTQ1bTRFa2pmRmFDNjlfUQ?oc=5)
-- **62** 🇺🇸 📹 **California pastor church wire fraud arrest** — A California pastor was arrested and charged with wire fraud for allegedly diverting nearly $2 million in church donations to fund a luxury lifestyle.
+  - 6 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk5lUy0wOWZuMDZyTm9QdnJ6SDZabTVnOXkwSkVOZkx0eDhidUw5bnRJeDlkc3BITlM1RDZKaGVMZ1FhX0Rvek5DYkY0ajJ3ZjVjM1pPaS1TNW5YMUVNT2U3ZGtqYm0yNmNQVko3a3V2S255TmpjZVE5cnJUSDlZaG5FdWFJZnJvbDYxNzF0UEQ4RFBIUVpWNXpVSTdiOVV4dnpqaDhiWENENHFJUGJ4T1JxTTQ1bTRFa2pmRmFDNjlfUQ?oc=5)
+- **58** 🇺🇸 📹 **California pastor church wire fraud arrest** — A California pastor was arrested and charged with wire fraud for allegedly diverting nearly $2 million in church donations to fund a luxury lifestyle.
   - Angle: California Pastor Arrested for Allegedly Spending Nearly $2M in Church Funds · Show: police booking photo · Next: Court arraignment
-  - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkYwZ0wzVUVHMk1uZTZCRmhTVTRUd0ZONGhpZk8zWk1ISWx6U1ljcEltU0lqQkxxcng1aVI0WmdFSTRRNnc5bkpjY00xUng3d1oyZENfNnkwVWxWY2plZVc0dS1xVW1pQ3FRTVdnNTJ1Mzl5TTloMWNVNHoyUHo5V3pvSmlPTThRZVdCbXdDM1VSUGhYTnJOVGQxSUJsNlY2Q1dEamxJZmI1R2Vo?oc=5)
+  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkYwZ0wzVUVHMk1uZTZCRmhTVTRUd0ZONGhpZk8zWk1ISWx6U1ljcEltU0lqQkxxcng1aVI0WmdFSTRRNnc5bkpjY00xUng3d1oyZENfNnkwVWxWY2plZVc0dS1xVW1pQ3FRTVdnNTJ1Mzl5TTloMWNVNHoyUHo5V3pvSmlPTThRZVdCbXdDM1VSUGhYTnJOVGQxSUJsNlY2Q1dEamxJZmI1R2Vo?oc=5)
+- **57** 🇺🇸 **WellSky healthcare platform cybersecurity shutdown** — WellSky shuts down its healthcare and care platforms following an urgent cybersecurity alert.
+  - Angle: WellSky Shuts Down Healthcare Platforms After Cybersecurity Alert · Show: cybersecurity warning screen · Next: Platform restoration update
+  - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
 - **51** 🇺🇸 **Michael Jordan patch card record sale** — An iconic 1998 Michael Jordan basketball card sells for a record US$5.55 million.
   - Angle: Iconic 1998 Michael Jordan Patch Card Sells for Record US$5.55M · Show: historic jordan card photos
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
 - **51** 🇺🇸 **Powerball winning numbers Dec 19 2026** — No ticket matched all numbers for the $64 million Powerball jackpot on Dec. 19, pushing the prize to $70 million.
   - Angle: Powerball jackpot climbs to $70 million after no winner in Saturday drawing · Show: lottery numbers graphic · Next: Next drawing
   - 41 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
 - **47** 🇺🇸 **Powerball and Mega Millions winning numbers and tickets sold** — Winning numbers for the Powerball and Mega Millions jackpots are drawn, with tickets sold in states including California and Ohio.
   - Angle: Powerball and Mega Millions Winning Numbers Drawn for Weekend Jackpots · Show: lottery winning numbers graphics · Next: Next lottery drawing
-  - 31 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE11QlZ1ODBPSk5qbWtibkF1UGF4MDZtUG5KbThPc0F1Y3VhTFllWEtYOUFvUzhMbl9KWGtfbmNvUElINldpRDNfM2pFNFNqcEhzaHBjSGlCN1RzRF9zYjRibHFDeHNUY3hma1pGZHA3T0FYUkd5?oc=5)
+  - 31 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE11QlZ1ODBPSk5qbWtibkF1UGF4MDZtUG5KbThPc0F1Y3VhTFllWEtYOUFvUzhMbl9KWGtfbmNvUElINldpRDNfM2pFNFNqcEhzaHBjSGlCN1RzRF9zYjRibHFDeHNUY3hma1pGZHA3T0FYUkd5?oc=5)
 - **45** 🇺🇸 **Michael Jordan basketball card sells for record $5.55M** — An iconic 1998 Michael Jordan patch card sold for a record price of $5.55 million.
   - Angle: Iconic 1998 Michael Jordan Patch Card Sells For Record $5.55 Million · Show: basketball card photos
-  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3pjOFFPWjlvc3pMY2NvM1Q0WkQ2U3hsWnExQTF3ejBIY3RRNUN3WVc5MGUzZXFPTi05cFRuLWozZFJaYjV4WWVyMmNBRUZJang5SHZzM1ZZdmQwS3p2MTdFUlR2Z0ZlTlFWcjU0QnNQdVNOakxuc3lQVmVzUWlqdW9LRDNnZTkyaDM0Rncwalo2SEYxMG5ibVIyWG1qa2VucHRsN1BZNDBCZkQxQlhsWA?oc=5)
+  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3pjOFFPWjlvc3pMY2NvM1Q0WkQ2U3hsWnExQTF3ejBIY3RRNUN3WVc5MGUzZXFPTi05cFRuLWozZFJaYjV4WWVyMmNBRUZJang5SHZzM1ZZdmQwS3p2MTdFUlR2Z0ZlTlFWcjU0QnNQdVNOakxuc3lQVmVzUWlqdW9LRDNnZTkyaDM0Rncwalo2SEYxMG5ibVIyWG1qa2VucHRsN1BZNDBCZkQxQlhsWA?oc=5)
 - **43** 🇺🇸 **Powerball winning numbers for Dec 19 2026** — The Powerball winning numbers for the $64 million jackpot on Saturday, Dec. 19, 2026, are announced with no jackpot winner.
   - Angle: Winning Powerball Numbers for the $64 Million Jackpot on Dec. 19, 2026 · Show: lottery numbers display
   - 22 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
