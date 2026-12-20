@@ -1,5 +1,5 @@
 {
- "ai_calls": 174,
+ "ai_calls": 175,
  "alerts": [],
  "blocked": [
   {
@@ -1003,6 +1003,34 @@
    "story": "blue-dream-melody-auction",
    "title": "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seabourn-2029-arctic-season",
+   "title": "Seabourn announces 2029 Arctic season across 5 regions",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "namibia-dashcam-truck-crash",
+   "title": "Dashcam Captures Massive Crash During Overtaking Manoeuvre In Namibia | SA Trucker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "azerbaijan-grand-prix-2026",
+   "title": "All the key moments from the 2026 Azerbaijan Grand Prix",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "yankees-parts-ways-with-slugger",
+   "title": "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger",
+   "us": true
   }
  ],
  "morning_sent": true,
