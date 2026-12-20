@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 90,
  "alerts": [],
  "blocked": [
   {
@@ -414,6 +414,13 @@
    "score": 45,
    "story": "korean-mom-son-rescued-sea",
    "title": "Korea honors Philippine rescuers after mother and son survive 20 hours adrift",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Rajasthan bus-tanker collision in Nagaur kills six, injures more than 30; PM Modi expresses grief",
    "us": false
   }
  ],
