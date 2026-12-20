@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 03:43 Vilnius
+# News board — Sun 20 Dec 04:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **56** 🇺🇸 📹 **Mysterious object spotted near Sun and Chicago** — Pilots spot a mysterious large object in the sky over Chicago while NASA images capture an anomaly near the Sun.
   - Angle: Pilots report mysterious large object in the sky over Chicago and near Sun · Show: SOHO NASA images · Next: Official agency explanation
-  - 11 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 11 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **55** 🇺🇸 **Mysterious object spotted** — Pilots and observers report sighting a mysterious large object in the sky over Chicago and Kenya.
   - Angle: Pilots Spot Mysterious Large Object in the Sky Over Chicago · Show: sky photos · Next: official explanation
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **51** 🇺🇸 **Southwest pilots mystery object Chicago Midway** — Southwest pilots spotted a mysterious large object in the sky near Chicago Midway Airport.
   - Angle: Southwest Pilots Report Mystery Object Near Chicago Midway · Show: photos · Next: FAA statement on object
   - 10 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
