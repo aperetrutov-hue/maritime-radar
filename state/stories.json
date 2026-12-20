@@ -20278,6 +20278,39 @@
   "topic": "Car crashes into truck",
   "us": false
  },
+ "isla-mujeres-crocodile-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T16:27:24+00:00",
+  "headlines": [
+   "Young crocodile relocated on island after Isla Mujeres firemen remove large hook"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T16:27:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUVE5c2ZGNWtuTk9GeUM1TmtlRXVIaVQxSjdjTFdtTFVLQkhQc2I3SzRiV0VmQTR3Mk14bVo2SUZjWjNkZVBCUmhIYkc4eTJ2ZDhGTUkwc0lPYzlrckpUNnYtWm9tdndWX0EyVVJSRmhOSE5qWDZKdmU3RFdENGpQSEsyUjlPaWRkYWF1WDJrUXpkbFc5LU1oM1pfeU1kZk5YYUtUbnptSHNjd0I3ejVfalEzUWE1RlVrT2RZRg?oc=5",
+   "published": "2026-12-20T16:17:37+00:00",
+   "title": "Young crocodile relocated on island after Isla Mujeres firemen remove large hook"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUVE5c2ZGNWtuTk9GeUM1TmtlRXVIaVQxSjdjTFdtTFVLQkhQc2I3SzRiV0VmQTR3Mk14bVo2SUZjWjNkZVBCUmhIYkc4eTJ2ZDhGTUkwc0lPYzlrckpUNnYtWm9tdndWX0EyVVJSRmhOSE5qWDZKdmU3RFdENGpQSEsyUjlPaWRkYWF1WDJrUXpkbFc5LU1oM1pfeU1kZk5YYUtUbnptSHNjd0I3ejVfalEzUWE1RlVrT2RZRg?oc=5",
+  "names": [],
+  "one_line": "Firemen safely remove a large hook from a young crocodile on Isla Mujeres.",
+  "recent": [
+   {
+    "published": "2026-12-20T16:17:37+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Young crocodile relocated on island after Isla Mujeres firemen remove large hook",
+  "topic": "Crocodile relocation Isla Mujeres",
+  "us": false
+ },
  "island-offshore-hybrid-vessel-naming": {
   "alerted": null,
   "big_sent": false,
@@ -27422,6 +27455,43 @@
   "topic": "MSC cruise season South America",
   "us": false
  },
+ "msc-world-asia-passenger-evacuation-sicily": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T16:27:24+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-20T16:27:24+00:00",
+  "headlines": [
+   "CRUISE TRAGEDY MSC World Asia passenger dies after emergency evacuation off Sicily"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T16:27:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxyWjlpMDBEQ0drZGpXRVFCTm41NXhKY09NRnNOSHg0RjdsS3ZpZzItV2dMQjEyZ19Ockc5OG9DUThmVnU4YnZ2TVlqeHRpWVYzMFBlZU5POWZUUlRHRFRSTEhZUkJ3amhEZ2RGak5ybHFuWWEzY0g2bVdaemIzTEo2RHpOc3NKWXJWbkNna05MZVdRSS1xMmxR?oc=5",
+   "published": "2026-12-20T16:07:00+00:00",
+   "title": "CRUISE TRAGEDY MSC World Asia passenger dies after emergency evacuation off Sicily"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxyWjlpMDBEQ0drZGpXRVFCTm41NXhKY09NRnNOSHg0RjdsS3ZpZzItV2dMQjEyZ19Ockc5OG9DUThmVnU4YnZ2TVlqeHRpWVYzMFBlZU5POWZUUlRHRFRSTEhZUkJ3amhEZ2RGak5ybHFuWWEzY0g2bVdaemIzTEo2RHpOc3NKWXJWbkNna05MZVdRSS1xMmxR?oc=5",
+  "names": [
+   "MSC World Asia"
+  ],
+  "one_line": "An MSC World Asia passenger dies following an emergency medical evacuation off the coast of Sicily.",
+  "recent": [
+   {
+    "published": "2026-12-20T16:07:00+00:00",
+    "source": "UKNIP",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "UKNIP"
+  ],
+  "title": "CRUISE TRAGEDY MSC World Asia passenger dies after emergency evacuation off Sicily",
+  "topic": "MSC World Asia passenger evacuation",
+  "us": false
+ },
  "msc-world-asia-passenger-medevac": {
   "alerted": null,
   "big_sent": false,
@@ -28114,34 +28184,24 @@
   "eff": 15,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss",
    "Six Killed, 32 Injured As Bus And Tanker Collide Head-On In Rajasthan’s Nagaur",
    "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan",
    "Six tourists killed and 28 injured in a horrific bus tanker collision in Nagaur",
    "Six Killed, 32 Injured in Nagaur Bus-Tanker Collision",
-   "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan"
+   "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan",
+   "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T12:58:14+00:00",
+  "last_seen": "2026-12-20T16:27:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlRRSFJZcnpSUklWbFBVNjlpX0NPUFYwdkFTYThsVDhCa0xtUElhUk14VFJFMm05SUZBRk9HMzVqYnA5Ym1jejIydWFNMThNRUNaR0ZuS3RFal96ajRVOE54YmhsVEFaM2x6X3Zxc3Z4WDNzazN3bGtHRzF5cC14Z3JoNFl2aXlwQlExWi1Ec25ZQlZSYVpXQg?oc=5",
    "published": "2026-12-20T12:48:52+00:00",
    "title": "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan"
   },
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFdRMEI0ZldCRHd5SFZOamxjU1paMDI1ZmRpMzk1djdfelNHeGxLQ2Vnd2J4X2M5bjJlVlFzYWVYZEx4dnhDLVBvcENIY2wxTFpISzZwdTRaLWRoczdQWGt4Z1EyOUg2c05XNXZkVGItNlNPNk00UFJ1WWZYRVlDSnhNSHlXSlpETUZDdDh1aUtac3VDOG1GcHBKWll1cndxcUY4WkU1VDM2ZDZCaEhGa1ZSTFg0RUhYTUNiRUcybmpqY2phRWNiWnBlaG50MHZiSlVYNkkyVGZpcFlUYXZv0gHkAUFVX3lxTE1xd1pJV09ZTkFMVlZnQ29ZMkpZZnJTWkxZNDEwVmowak1pR2tPemh6ZS1pTExUdVU2RmVfelhnd2pCOGl2RktlTjQ4Qi1Qc1BvR0tjNXRZOV9waE0zYXIxazhUNmNfSjBGdTBXdWRCUUxGYUU2MF96czVFU3ZrTmdLTm45T2NtczhaTDFPOG1HLVU4MHo5ZWdRdEdhYjRNbk1ONXZjT0dsV0xZdU54RDE1aVdJczhBRk5BRGp3NzB5N21xMjN6c091M3dXQzdxeHFsZ202VzFZaktxWTVRU0h6eW5BUw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZE8tQXEwa3ZPS2M4QS1Ydmt5a3dmeU5wWkVUTG1iVnplbVQyT09WcHVCeHZmZno3YjkyX3BzLWJ2d2xSMGZGUXVhcTgwNU5kUFdoWk00RzdXTzJydEV0elUzeVIwYklSMXpFNGc3ek9MVXN1OGdjY2NGNXdZM2FyaWNjcXdwb1J0N3BFeg?oc=5",
   "names": [],
-  "one_line": "Six people were killed and over twenty injured when a minibus carrying wedding guests collided with a trailer in Nagaur, Rajasthan.",
+  "one_line": "Prime Minister Modi expresses grief over a fatal road collision between a tourist bus and a tanker in Nagaur.",
   "recent": [
-   {
-    "published": "2026-12-20T01:21:53+00:00",
-    "source": "Republic World",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T04:16:39+00:00",
-    "source": "ETV Bharat",
-    "trade": false
-   },
    {
     "published": "2026-12-20T04:33:00+00:00",
     "source": "The Times of India",
@@ -28160,11 +28220,6 @@
    {
     "published": "2026-12-20T05:37:09+00:00",
     "source": "Gujarat Samachar",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T04:16:39+00:00",
-    "source": "ETV Bharat",
     "trade": false
    },
    {
@@ -28216,9 +28271,14 @@
     "published": "2026-12-20T12:48:52+00:00",
     "source": "G Plus News",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T09:32:02+00:00",
+    "source": "Hindusthan Samachar English",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "First India",
    "Bhaskar English",
@@ -28239,9 +28299,10 @@
    "DD India",
    "Zoom News",
    "globalgovernancenews.com",
-   "G Plus News"
+   "G Plus News",
+   "Hindusthan Samachar English"
   ],
-  "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
+  "title": "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
   "topic": "Tourist bus tanker collision",
   "us": false
  },
@@ -40814,6 +40875,33 @@
   ],
   "title": "70,000 Yaba pills seized in Teknaf",
   "topic": "Yaba pills seized in Teknaf",
+  "us": false
+ },
+ "temerloh-fuel-tanker-car-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-20T16:27:24+00:00",
+  "headlines": [
+   "Mother, son killed after fuel tanker crashes onto car in Temerloh"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T16:27:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQOHFBS01iMHhuWkFPLTB3Z1VFcUJKdERnRVlLNG5xUlExRENOYy1lYkFHdHdQY1ZZUnl2Rnpvd2JaYm1vbUpkVzMzamdpM2NPTXV0T3E4YUJDdXpPbEg2T0RVWnhyRHFCWDVPQTRKdGNpRTBTTGpKU2RNcEtkcl9xQ2h6RUVXb013VERxQVFYSXp2emluT3VMTmlwVXdOc0lYWm9OZFdsQ1ZRckVhbWdpVVppNFJ1NjBsWTNzQW5KQmhLT0tHUHVFMnp4U0dhcU40OTZyWHNaOWF4NktqSG9iRW5aOFd1NmJGZ3Vvcjl6NG1SY3JEbEFfMVY0MWpha01CbFRVZGFrdkV6RlF2WUJ1T1d4VkNKd3ozY0I2VmtzdkQ2OC1fR3FpcXhoVWhmanZGSWR4czZoYndVWU9OcE5rTDJrMEhUZnlkOGRHR01jVjlCQUtTVFhZNVJ0TThXaW5aSlpIazByV0dwS25IU1A4OWVNMHQtdlVDVEpZMHp1NEwzajB2M3VId0UzNTU0enM0dFQ0LTdVSVZOQkN4QW02VGJkWFJZSjVqSUpJSF82bEQ1OWpDck5iQVBVUDQyZF9uUHdoYy05d2VYd043b3fSAbMBQVVfeXFMTXYzOVFRUmxmWmNHV1ljTkVwWlhEYUJxeXdtVWlTTjRDUFc3eFE2WmVQa2pfVnFTbGRNdnJXZVlqS25Ka0IzNFpsTUptT1ZTNUN0N1Yxc3VnbE9fNTlSZkhsdGIwcHFNQmRPV1VqWU50YnNvSEc5b09fVm5IaEQ5VVBBOWdWVVA3WTZXalJZNkJRbXM2aU9yWHhQT2FyZUowWG9kakdMZU5PV2VSRkJaR25NdkE?oc=5",
+   "published": "2026-12-19T23:47:28+00:00",
+   "title": "Mother, son killed after fuel tanker crashes onto car in Temerloh"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQOHFBS01iMHhuWkFPLTB3Z1VFcUJKdERnRVlLNG5xUlExRENOYy1lYkFHdHdQY1ZZUnl2Rnpvd2JaYm1vbUpkVzMzamdpM2NPTXV0T3E4YUJDdXpPbEg2T0RVWnhyRHFCWDVPQTRKdGNpRTBTTGpKU2RNcEtkcl9xQ2h6RUVXb013VERxQVFYSXp2emluT3VMTmlwVXdOc0lYWm9OZFdsQ1ZRckVhbWdpVVppNFJ1NjBsWTNzQW5KQmhLT0tHUHVFMnp4U0dhcU40OTZyWHNaOWF4NktqSG9iRW5aOFd1NmJGZ3Vvcjl6NG1SY3JEbEFfMVY0MWpha01CbFRVZGFrdkV6RlF2WUJ1T1d4VkNKd3ozY0I2VmtzdkQ2OC1fR3FpcXhoVWhmanZGSWR4czZoYndVWU9OcE5rTDJrMEhUZnlkOGRHR01jVjlCQUtTVFhZNVJ0TThXaW5aSlpIazByV0dwS25IU1A4OWVNMHQtdlVDVEpZMHp1NEwzajB2M3VId0UzNTU0enM0dFQ0LTdVSVZOQkN4QW02VGJkWFJZSjVqSUpJSF82bEQ1OWpDck5iQVBVUDQyZF9uUHdoYy05d2VYd043b3fSAbMBQVVfeXFMTXYzOVFRUmxmWmNHV1ljTkVwWlhEYUJxeXdtVWlTTjRDUFc3eFE2WmVQa2pfVnFTbGRNdnJXZVlqS25Ka0IzNFpsTUptT1ZTNUN0N1Yxc3VnbE9fNTlSZkhsdGIwcHFNQmRPV1VqWU50YnNvSEc5b09fVm5IaEQ5VVBBOWdWVVA3WTZXalJZNkJRbXM2aU9yWHhQT2FyZUowWG9kakdMZU5PV2VSRkJaR25NdkE?oc=5",
+  "names": [],
+  "one_line": "A mother and son are killed after a fuel tanker crashes onto a car in Temerloh.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "NST Online"
+  ],
+  "title": "Mother, son killed after fuel tanker crashes onto car in Temerloh",
+  "topic": "Fuel tanker car crash Temerloh",
   "us": false
  },
  "tempe-crash-trial-bone-fragments": {

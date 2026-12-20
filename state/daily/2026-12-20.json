@@ -1,5 +1,5 @@
 {
- "ai_calls": 214,
+ "ai_calls": 215,
  "alerts": [],
  "blocked": [
   {
@@ -1244,6 +1244,34 @@
    "score": 30,
    "story": "deep-sea-robots-abyss-discovery",
    "title": "When deep sea robots descended into the abyss, where life was expected to struggle, scientists were amazed at what it found",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "temerloh-fuel-tanker-car-crash",
+   "title": "Mother, son killed after fuel tanker crashes onto car in Temerloh",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "isla-mujeres-crocodile-rescue",
+   "title": "Young crocodile relocated on island after Isla Mujeres firemen remove large hook",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "msc-world-asia-passenger-evacuation-sicily",
+   "title": "CRUISE TRAGEDY MSC World Asia passenger dies after emergency evacuation off Sicily",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
    "us": false
   }
  ],
