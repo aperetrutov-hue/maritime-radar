@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "3 survive US military drug boat strike; transferred to Coast Guard ship"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation"
   }
  ],
  "items": [
@@ -283,6 +288,20 @@
    "story": "sri-lanka-navy-drug-smuggling-operation",
    "title": "Sri Lanka arrests six suspects in major drug seizure",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "RoRo ferry crashes into Kuala Perlis terminal, causing RM300,000 in damage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "san-diego-gang-shooting",
+   "title": "Two shot, one arrested in downtown San Diego gang fight",
+   "us": true
   }
  ],
  "morning_sent": false,
