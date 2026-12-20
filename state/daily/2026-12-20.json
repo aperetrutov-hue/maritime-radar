@@ -1,5 +1,5 @@
 {
- "ai_calls": 204,
+ "ai_calls": 205,
  "alerts": [],
  "blocked": [
   {
@@ -1144,6 +1144,55 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "BTA :: Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pierce-county-crash-fatality",
+   "title": "Woman dies from injuries almost two months after Pierce County crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "adorable-pet-products",
+   "title": "Just 29 Delightfully Adorable Products For Your Equally Adorable Pet",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "libyan-coast-guard-migrants",
+   "title": "Libyan coast guard intercepts nearly 300 migrants east of Tripoli",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "seabourn-2029-arctic-season",
+   "title": "What Changes If You Join Seabourn Venture 14 Days Later?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "coram-single-car-crash",
+   "title": "Sfico Paul, of Medford, and Darren Rampersaud, of Greenlawn, killed in single-car crash in Coram",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "cacace-defeats-ball-belfast",
+   "title": "Cacace defeats Ball to retain world title in Belfast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-illegal-charter-hallandale",
+   "title": "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach",
+   "us": true
   }
  ],
  "morning_sent": true,
