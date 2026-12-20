@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 10:14 Vilnius
+# News board — Sun 20 Dec 10:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 📹 📨 sent **Bangladesh clashes 7 dead** — The death toll rose to 7 after political activists and law enforcers clashed during a lockdown in Gopalganj and Madaripur.
   - Angle: Death Toll Rises to 7 in Violent Clashes During Bangladesh Lockdown · Show: street clashes and protests · Next: security situation update
   - 11 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
+- **51** 📹 **Bangladesh Gopalganj Madaripur political clashes death toll** — The death toll rose to 7 with 50 injured following violent clashes between banned Awami League activists and law enforcement in Bangladesh.
+  - Angle: Death Toll Rises to Seven in Clashes During Awami League Lockdown in Bangladesh · Show: street clashes aftermath · Next: Official government security statement
+  - 13 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
 - **51** 📹 **Bangladesh Gopalganj Madaripur clashes death toll 7** — The death toll rose to 7 with 50 injured after violent clashes broke out between activists and law enforcers in Gopalganj and Madaripur.
   - Angle: Death Toll Rises to 7 in Violent Clashes During Bangladesh Lockdown · Show: street clashes and protests · Next: security updates
   - 10 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)

@@ -1,11 +1,11 @@
-# News board — Sun 20 Dec 10:14 Vilnius
+# News board — Sun 20 Dec 10:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SCIENCE
 - **64** 🇺🇸 🎥 **Lake Superior shipwreck discovery** — Researchers searching for a lost Air Force jet discovered a nearly intact 145-year-old shipwreck at the bottom of Lake Superior.
   - Angle: Researchers Looking for Air Force Jet Find 145-Year-Old Shipwreck in Lake Superior · Show: deep sea drone shipwreck footage · Next: marine archaeology documentation release
-  - 7 outlets · first report 45 h ago · YT best: The Family Daily 279 in 3.5h · [news](https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5)
+  - 7 outlets · first report 46 h ago · YT best: The Family Daily 279 in 3.5h · [news](https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5)
 - **60** 🇺🇸 📹 **New U.S. land mammal Colorado shrew discovered** — The Colorado shrew is the first new U.S. land mammal discovered in the field in 88 years, weighing less than a nickel.
   - Angle: First New U.S. Land Mammal Found In 88 Years Is Tiny Colorado Shrew · Show: shrew specimen photos
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
@@ -15,12 +15,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **First new US land mammal in 88 years Colorado shrew** — A tiny Colorado shrew weighing less than a nickel is the first new US land mammal discovered in the field since 1938.
   - Angle: Tiny Colorado Shrew Discovered as First New U.S. Land Mammal in 88 Years · Show: photos of tiny shrew
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
+- **55** 🇺🇸 **Colorado shrew new US land mammal** — The Colorado shrew weighing less than a nickel has been described as the first new US land mammal found in the field since 1938.
+  - Angle: First New U.S. Land Mammal Found in 88 Years: The Colorado Shrew · Show: tiny shrew photos · Next: Scientific journal publication
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
 - **55** 🇺🇸 **Colorado shrew Sorex miipuvuchi** — The Colorado shrew Sorex miipuvuchi under 3 grams is described as the first new U.S. land mammal since 1938.
   - Angle: Tiny Colorado Shrew is First New U.S. Land Mammal Since 1938 · Show: colorado shrew photos
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
 - **51** 🇺🇸 **New shrew mammal discovered in Colorado** — Scientists identified a new shrew species, Sorex miipuvuchi, in Colorado's Rockies, marking the first new US land mammal discovery in 88 years.
   - Angle: First New Land Mammal From The US Discovered in 88 Years in Colorado · Show: shrew specimen photos
-  - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUVHYWdpbnhWdGdtbk9PSU1XamlNa0ZuZzg4aGU5RTlOYzhDWUwwZUNfY0RZRnBQNUNPTnlzX25COGJHXy15Z0hhM0trUXluRU42VzhzYTdzaXJ3X1duMC1XYnRQcG83LVBha1RGY01HdlBVZ2MxSnRJaS1FeUpWSjR4cUlxNzUyMG91Z1hlalVDZWJ5T0tvbFRxMDBqTkM1bTk4MkJyNzB6Y2k1Y0Vfcg?oc=5)
+  - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUVHYWdpbnhWdGdtbk9PSU1XamlNa0ZuZzg4aGU5RTlOYzhDWUwwZUNfY0RZRnBQNUNPTnlzX25COGJHXy15Z0hhM0trUXluRU42VzhzYTdzaXJ3X1duMC1XYnRQcG83LVBha1RGY01HdlBVZ2MxSnRJaS1FeUpWSjR4cUlxNzUyMG91Z1hlalVDZWJ5T0tvbFRxMDBqTkM1bTk4MkJyNzB6Y2k1Y0Vfcg?oc=5)
 - **51** 🇺🇸 **New mammal species Colorado Brazil** — Scientists discover new mammal species in Colorado mountains and two new howler monkey species in Brazil.
   - Angle: Scientists Discover New Colorado Shrew and Howler Monkey Species · Show: shrew and monkey photos
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamVfUXUybFBQOVFjMW5ZR2R0b0EydlBBNFNVR1pTTVhXT2NYSTEzQU1Ec0JWODdSQThlOXJka1VPb1l2d0Z6akYxejVRNDFtcVp6TEdnTW53NzBWTkgwY2xwakNrbzZWa3BSakhURDdqSjYyamlfbGV0R0oyX1h4UnlaakstUVJo?oc=5)
