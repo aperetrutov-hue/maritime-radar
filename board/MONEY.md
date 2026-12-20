@@ -1,8 +1,11 @@
-# News board — Sun 20 Dec 05:11 Vilnius
+# News board — Sun 20 Dec 05:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **66** 🇺🇸 📹 **California pastor church wire fraud arrest** — A California pastor was arrested and charged with wire fraud for allegedly diverting nearly $2 million in church donations to fund a luxury lifestyle.
+  - Angle: California Pastor Arrested for Allegedly Spending Nearly $2M in Church Funds · Show: police booking photo · Next: Court arraignment
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkYwZ0wzVUVHMk1uZTZCRmhTVTRUd0ZONGhpZk8zWk1ISWx6U1ljcEltU0lqQkxxcng1aVI0WmdFSTRRNnc5bkpjY00xUng3d1oyZENfNnkwVWxWY2plZVc0dS1xVW1pQ3FRTVdnNTJ1Mzl5TTloMWNVNHoyUHo5V3pvSmlPTThRZVdCbXdDM1VSUGhYTnJOVGQxSUJsNlY2Q1dEamxJZmI1R2Vo?oc=5)
 - **60** 🇺🇸 📹 **California pastor church fraud** — A 55-year-old California pastor is arrested and charged with wire fraud for allegedly spending nearly $2 million in church donations on a luxury lifestyle.
   - Angle: California Pastor Charged With Wire Fraud for Spending $2 Million in Church Donations · Show: court arrest video · Next: Arraignment hearing
   - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxObkYwZ0wzVUVHMk1uZTZCRmhTVTRUd0ZONGhpZk8zWk1ISWx6U1ljcEltU0lqQkxxcng1aVI0WmdFSTRRNnc5bkpjY00xUng3d1oyZENfNnkwVWxWY2plZVc0dS1xVW1pQ3FRTVdnNTJ1Mzl5TTloMWNVNHoyUHo5V3pvSmlPTThRZVdCbXdDM1VSUGhYTnJOVGQxSUJsNlY2Q1dEamxJZmI1R2Vo?oc=5)
@@ -14,13 +17,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2NucGxBNlFvTElRUzNhSG54NlBUYmhsRGJHOTRWY2hvWEZ5SFF1RW54VG5aSHVaRWxsZUo5QWxkcUhaYzUySm5XdjFjVHQ3MnpXcHVfYmRkdFhHM3ZMNmJGX0JfTDVRcU05U09EelVLX2w1bTZDQndkN3ROanlCRTdhdmhJc0J4Nkllc2FCanJUclhrTEppSEszZmxBLXk3eGNOMExfcmJCMWxxUmt2REI4ckpnck9uNk9pdmlQOVhHclh0LWNz?oc=5)
 - **55** 🇺🇸 **Michael Jordan patch card record sale** — An iconic 1998 Michael Jordan basketball card sells for a record US$5.55 million.
   - Angle: Iconic 1998 Michael Jordan Patch Card Sells for Record US$5.55M · Show: historic jordan card photos
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
 - **55** 🇺🇸 **Powerball and Mega Millions winning numbers and tickets sold** — Winning numbers for the Powerball and Mega Millions jackpots are drawn, with tickets sold in states including California and Ohio.
   - Angle: Powerball and Mega Millions Winning Numbers Drawn for Weekend Jackpots · Show: lottery winning numbers graphics · Next: Next lottery drawing
   - 31 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE11QlZ1ODBPSk5qbWtibkF1UGF4MDZtUG5KbThPc0F1Y3VhTFllWEtYOUFvUzhMbl9KWGtfbmNvUElINldpRDNfM2pFNFNqcEhzaHBjSGlCN1RzRF9zYjRibHFDeHNUY3hma1pGZHA3T0FYUkd5?oc=5)
 - **51** 🇺🇸 **Evolve Bank NY data breach settlement** — New York Attorney General won $1.1 million from Evolve Bank over a data breach that exposed personal consumer information.
   - Angle: AG James Wins $1.1M From Evolve Bank Over New York Data Breach · Show: press conference photos
-  - 23 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
+  - 23 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5)
 - **47** 🇺🇸 **Optimum and restaurant bankruptcy filings** — Optimum files for Chapter 11 bankruptcy to cut $17.9 billion in debt alongside restaurant closures.
   - Angle: Optimum Files For Chapter 11 Bankruptcy With Plan To Cut $17.9B Debt · Show: company logos
   - 7 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5)

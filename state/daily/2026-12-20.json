@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,20 @@
    "score": 10,
    "story": "san-diego-gang-shooting",
    "title": "Two shot, one arrested in downtown San Diego gang fight",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "west-columbia-law-enforcement-crash-investigation",
+   "title": "Law enforcement investigates crash in West Columbia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nfl-football-match-preview",
+   "title": "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
    "us": true
   }
  ],
