@@ -1,5 +1,5 @@
 {
- "ai_calls": 240,
+ "ai_calls": 241,
  "alerts": [],
  "blocked": [
   {
@@ -1415,6 +1415,48 @@
    "story": "seaspan-longest-canadian-naval-vessel",
    "title": "Seaspan hosts naming ceremony for longest naval vessel built in Canada",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "historic-us-schooner-nova-scotia",
+   "title": "Historic U.S. schooner heading home after months stuck in N.S. harbour",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "california-king-tides-christmas",
+   "title": "King Tides Are Returning to California for Christmas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "taic-nz-barge-grounding-report",
+   "title": "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "austal-usa-usns-lansing-trials",
+   "title": "Austal USA Completes Acceptance Trials on Final EPF, USNS Lansing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "U.S. Coast Guard offloads more than $18.2 million in seized cocaine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-illegal-charter-hallandale",
+   "title": "Christmas boat decked in lights & tinsel raided by Coast Guard for dark reason",
+   "us": true
   }
  ],
  "morning_sent": true,

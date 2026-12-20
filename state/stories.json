@@ -2259,14 +2259,15 @@
   "eff": 25,
   "first_seen": "2026-12-19T21:11:09+00:00",
   "headlines": [
-   "Austal USA’s final EPF, USNS Lansing, completes acceptance trials"
+   "Austal USA’s final EPF, USNS Lansing, completes acceptance trials",
+   "Austal USA Completes Acceptance Trials on Final EPF, USNS Lansing"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T21:11:09+00:00",
+  "last_seen": "2026-12-20T19:03:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUgwZ0x5ZVFXY1B4V1FxSUlNblRrNVVORk5UUl9odnZqVVVOMUd2Q1QtWHI4MktXa2lPUkhPOTZPbG5GLUtZNjV2ek1TY0hBbzdONWVDZGNHRFZQTHFuaGhMQ0ZNWkw0cno4MGRfNUhwdVdGMXJ2cURjLVpNMmZXWTh3ZExyeWtlN2hDWHRBVF9KRHp0LU5KeWlB?oc=5",
-   "published": "2026-12-19T20:39:36+00:00",
-   "title": "Austal USA’s final EPF, USNS Lansing, completes acceptance trials"
+   "link": "https://maritime-executive.com/article/austal-usa-completes-acceptance-trials-on-final-epf-usns-lansing",
+   "published": "2026-12-20T14:50:00+00:00",
+   "title": "Austal USA Completes Acceptance Trials on Final EPF, USNS Lansing"
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUgwZ0x5ZVFXY1B4V1FxSUlNblRrNVVORk5UUl9odnZqVVVOMUd2Q1QtWHI4MktXa2lPUkhPOTZPbG5GLUtZNjV2ek1TY0hBbzdONWVDZGNHRFZQTHFuaGhMQ0ZNWkw0cno4MGRfNUhwdVdGMXJ2cURjLVpNMmZXWTh3ZExyeWtlN2hDWHRBVF9KRHp0LU5KeWlB?oc=5",
   "names": [
@@ -2275,14 +2276,15 @@
   "one_line": "Austal USA has completed acceptance trials for the final Expeditionary Fast Transport vessel, USNS Lansing.",
   "recent": [
    {
-    "published": "2026-12-19T20:39:36+00:00",
-    "source": "Marine Log",
-    "trade": false
+    "published": "2026-12-20T14:50:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 25,
   "sources": [
-   "Marine Log"
+   "Marine Log",
+   "The Maritime Executive"
   ],
   "title": "Austal USA’s final EPF, USNS Lansing, completes acceptance trials",
   "topic": "USNS Lansing acceptance trials",
@@ -4996,6 +4998,39 @@
   ],
   "title": "Possible sighting triggers massive search for person off California beach",
   "topic": "Search for person off California beach",
+  "us": true
+ },
+ "california-king-tides-christmas": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T19:03:42+00:00",
+  "headlines": [
+   "King Tides Are Returning to California for Christmas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T19:03:42+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/king-tides-are-returning-to-california-for-christmas",
+   "published": "2026-12-20T18:39:00+00:00",
+   "title": "King Tides Are Returning to California for Christmas"
+  },
+  "link": "https://maritime-executive.com/article/king-tides-are-returning-to-california-for-christmas",
+  "names": [],
+  "one_line": "Record-breaking king tides are returning to flood coastal streets and homes across California for Christmas.",
+  "recent": [
+   {
+    "published": "2026-12-20T18:39:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "King Tides Are Returning to California for Christmas",
+  "topic": "King tides return to California",
   "us": true
  },
  "california-oil-covered-birds": {
@@ -7806,26 +7841,32 @@
   "eff": 84,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "U.S. Coast Guard Seizes Over $144 Million in Cocaine in 72 Hours During Operation Pacific Viper",
    "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
    "Second interdiction by HNLMS Friesland in the Caribbean Region",
    "Coast Guard interdicts 67 aliens near San Diego",
    "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights",
-   "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months"
+   "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months",
+   "U.S. Coast Guard offloads more than $18.2 million in seized cocaine"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-19T08:06:40+00:00",
+  "last_seen": "2026-12-20T19:03:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamJrMWYwVDhMRTlleHhfYUwtZXdCUHpGQUhLVDY1TFU0MGs3dmswdVNma3pDaTBzNDBiVjFZNllHeGo5RS1WQXpmeFJKWkVpVTduUXkwOGZrQmhudlU0aVlfYkZWZTlfQ2dLNjRncFFXTTByM01rVHFva2VtRENwaWQzZkpKRy1jNElXT0ZBMmRpTlpQYTZkSTdZQWxBb0pXdkVfdnlhNUNZUEw3?oc=5",
-   "published": "2026-12-18T09:21:00+00:00",
-   "title": "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months"
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rcy1wVy1uSWdyMVBWZHVzOVpxckpJLTFOaHczeF95ZlkwMlQ5aXR5VG1kQXdzb0s5eGdaZEpYRTA1RWMtU0RXOUdHS1NVb1Q5bUUtbEJzSEl3OHdyU19Uc0RaOA?oc=5",
+   "published": "2026-12-20T11:14:25+00:00",
+   "title": "U.S. Coast Guard offloads more than $18.2 million in seized cocaine"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [
    "Zr.Ms. Friesland"
   ],
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-20T11:14:25+00:00",
+    "source": "Florida Today",
+    "trade": false
+   }
+  ],
   "score": 88,
   "sources": [
    "Wisevoter",
@@ -7845,7 +7886,8 @@
    "NoticiaCla",
    "SMN News",
    "San Diego Union-Tribune",
-   "Gazeta Express"
+   "Gazeta Express",
+   "Florida Today"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -8204,34 +8246,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T15:14:32+00:00",
-  "brk_score": 35,
+  "brk_at": "2026-12-20T19:03:42+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-20T15:14:32+00:00",
   "headlines": [
-   "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach"
+   "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach",
+   "Christmas boat decked in lights & tinsel raided by Coast Guard for dark reason"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
+  "last_seen": "2026-12-20T19:03:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByQTlXN0x6Tm5BdkZ5YUtZcUtmek9aMVk4U1FHV09JWWY0TVVtRE11U0lXLTZoMHJpblI0eHdTOWxndWFvenpnMS1pdWRmUWxxdW0tVnNQc185bDJyb19wc3RzaXVyQmhHTW9JYmNDZGk0WW00MGc?oc=5",
-   "published": "2026-12-20T14:09:09+00:00",
-   "title": "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemxseHJqOXZaSzFqanZOMnhQVmh1QllvMTFhWlN4czV0U05WcC1CaXNVd09tZkZDd2wzMkxBckZrRTNzRk5LNHFfRzlQVVlBZFowVkEzc28tbFctTmxYY1dMc3FvYlpEZXNtN2cteVlJaE9pZGpFX2o4YlFXb1FzREVlLUc5cnNDZlhrRnlCZ2VIZDhvZXc?oc=5",
+   "published": "2026-12-20T18:58:00+00:00",
+   "title": "Christmas boat decked in lights & tinsel raided by Coast Guard for dark reason"
   },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByQTlXN0x6Tm5BdkZ5YUtZcUtmek9aMVk4U1FHV09JWWY0TVVtRE11U0lXLTZoMHJpblI0eHdTOWxndWFvenpnMS1pdWRmUWxxdW0tVnNQc185bDJyb19wc3RzaXVyQmhHTW9JYmNDZGk0WW00MGc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemxseHJqOXZaSzFqanZOMnhQVmh1QllvMTFhWlN4czV0U05WcC1CaXNVd09tZkZDd2wzMkxBckZrRTNzRk5LNHFfRzlQVVlBZFowVkEzc28tbFctTmxYY1dMc3FvYlpEZXNtN2cteVlJaE9pZGpFX2o4YlFXb1FzREVlLUc5cnNDZlhrRnlCZ2VIZDhvZXc?oc=5",
   "names": [],
-  "one_line": "The US Coast Guard terminated an illegal charter voyage near Hallandale Beach.",
+  "one_line": "A holiday-themed boat decked out in lights and tinsel is intercepted and raided by the Coast Guard.",
   "recent": [
    {
     "published": "2026-12-20T14:09:09+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T18:58:00+00:00",
+    "source": "The Sun",
+    "trade": false
    }
   ],
-  "score": 35,
+  "score": 55,
   "sources": [
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "The Sun"
   ],
-  "title": "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach",
+  "title": "Christmas boat decked in lights & tinsel raided by Coast Guard for dark reason",
   "topic": "Coast Guard terminates illegal charter",
   "us": true
  },
@@ -17552,6 +17601,39 @@
   ],
   "title": "Decades-old 1953 California shipwreck leaks oil again, fouling seabirds",
   "topic": "Shipwreck oil pollution affecting birds",
+  "us": true
+ },
+ "historic-us-schooner-nova-scotia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T19:03:42+00:00",
+  "headlines": [
+   "Historic U.S. schooner heading home after months stuck in N.S. harbour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T19:03:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT29ONkNyUjdCR05QWm5zdjZZVGNISjVJb3QtZFRtc0tRd2VYR3VyUTBkOVpfaUJpRUZGWktfWld0ZlZlbUVteGk1ajhOd3hhTnQ0UVhBeGRVRnJ0Yi1ESzc1QkxmWXYwV2g5ZUh4X0lWaml0akJYUUxxT3dDM2lhMlU5bUFOTTRYRjBZcThWX2JWSTFuekNmbEdsNXh5QlhjRVFBNHdaeHFWOGFD?oc=5",
+   "published": "2026-12-20T18:32:36+00:00",
+   "title": "Historic U.S. schooner heading home after months stuck in N.S. harbour"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT29ONkNyUjdCR05QWm5zdjZZVGNISjVJb3QtZFRtc0tRd2VYR3VyUTBkOVpfaUJpRUZGWktfWld0ZlZlbUVteGk1ajhOd3hhTnQ0UVhBeGRVRnJ0Yi1ESzc1QkxmWXYwV2g5ZUh4X0lWaml0akJYUUxxT3dDM2lhMlU5bUFOTTRYRjBZcThWX2JWSTFuekNmbEdsNXh5QlhjRVFBNHdaeHFWOGFD?oc=5",
+  "names": [],
+  "one_line": "A historic U.S. schooner is finally heading home after being stuck in a Nova Scotia harbour for months.",
+  "recent": [
+   {
+    "published": "2026-12-20T18:32:36+00:00",
+    "source": "CityNews Halifax",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CityNews Halifax"
+  ],
+  "title": "Historic U.S. schooner heading home after months stuck in N.S. harbour",
+  "topic": "Historic schooner leaves harbour",
   "us": true
  },
  "historical-column-remembrance": {
@@ -40419,6 +40501,39 @@
   "topic": "TAIC barge grounding report",
   "us": false
  },
+ "taic-nz-barge-grounding-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T19:03:42+00:00",
+  "headlines": [
+   "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T19:03:42+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/taic-oversight-failures-and-vessel-limitations-behind-nz-barge-grounding",
+   "published": "2026-12-20T18:35:00+00:00",
+   "title": "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding"
+  },
+  "link": "https://maritime-executive.com/article/taic-oversight-failures-and-vessel-limitations-behind-nz-barge-grounding",
+  "names": [],
+  "one_line": "A safety report on a New Zealand barge grounding reveals oversight failures and foreign vessel limitations.",
+  "recent": [
+   {
+    "published": "2026-12-20T18:35:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding",
+  "topic": "New Zealand barge grounding report",
+  "us": false
+ },
  "taiwan-bird-flu-vaccine-smuggling": {
   "alerted": null,
   "big_sent": false,
@@ -41825,40 +41940,6 @@
     "views": 208440
    }
   ]
- },
- "titanic-tv-christmas-tradition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-13T19:02:22+00:00",
-  "headlines": [
-   "Titanic and the Christmas tradition born from a television rivalry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T19:02:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUF1QzBaQ2FidzFqRXpPX0R3b1RSelZMRldWa3pTa3h3VXNpZDc0eHNXTlZGTU16a3NBRW9rSld5c2ZzbzdTWFMtWUlLem9JM1JmX2dCODJUQktOYkY3djNqTU05UG9KRVduRkxWVE1BSUZhV3FHUzJLcXAycFJKQUlDREduUQ?oc=5",
-   "published": "2026-12-13T15:00:00+00:00",
-   "title": "Titanic and the Christmas tradition born from a television rivalry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUF1QzBaQ2FidzFqRXpPX0R3b1RSelZMRldWa3pTa3h3VXNpZDc0eHNXTlZGTU16a3NBRW9rSld5c2ZzbzdTWFMtWUlLem9JM1JmX2dCODJUQktOYkY3djNqTU05UG9KRVduRkxWVE1BSUZhV3FHUzJLcXAycFJKQUlDREduUQ?oc=5",
-  "names": [],
-  "one_line": "An article explores a Christmas tradition linked to television rivalries and Titanic.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:00:00+00:00",
-    "source": "Ciudad de México Secreta",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Ciudad de México Secreta"
-  ],
-  "title": "Titanic and the Christmas tradition born from a television rivalry",
-  "topic": "Titanic TV Christmas tradition",
-  "us": false
  },
  "titanique-uk-tour": {
   "alerted": null,
