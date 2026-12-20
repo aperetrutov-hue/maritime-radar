@@ -1322,6 +1322,24 @@
     "risen",
     "toll",
     "west"
+   ],
+   [
+    "42",
+    "blast",
+    "coal",
+    "death",
+    "faced",
+    "fading",
+    "failure",
+    "hope",
+    "mine",
+    "operation",
+    "rescue",
+    "rose",
+    "survivor",
+    "toll",
+    "ventilation",
+    "west"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -2220,15 +2238,6 @@
   "alts": [
    [
     "50000",
-    "apart",
-    "broke",
-    "feet",
-    "midair",
-    "minute",
-    "plunged"
-   ],
-   [
-    "50000",
     "60",
     "doomed",
     "feet",
@@ -2545,6 +2554,13 @@
     "severe",
     "traffic",
     "turbulence",
+    "warned",
+    "weather"
+   ],
+   [
+    "doomed",
+    "moment",
+    "severe",
     "warned",
     "weather"
    ]
@@ -3971,5 +3987,39 @@
    "private"
   ],
   "what": "Investigators disclose that a private jet broke apart in midair before a fatal Florida crash."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T00:16:16+00:00",
+  "id": [
+   "awami",
+   "bangladesh",
+   "gopalganj",
+   "league",
+   "madaripur"
+  ],
+  "key": "bangladesh-gopalganj-madaripur-clashes-7-dead",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "bangladesh",
+   "gopalganj",
+   "madaripur"
+  ],
+  "tk": [
+   "activist",
+   "between",
+   "clashe",
+   "death",
+   "force",
+   "political",
+   "rose",
+   "security",
+   "seven",
+   "toll",
+   "violent"
+  ],
+  "what": "The death toll rose to seven following violent political clashes between security forces and Awami League activists in Gopalganj and Madaripur."
  }
 ]
