@@ -1,5 +1,5 @@
 {
- "ai_calls": 104,
+ "ai_calls": 110,
  "alerts": [],
  "blocked": [
   {
@@ -539,6 +539,20 @@
    "score": 10,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Rajasthan: 6 dead as mini bus collides with trailer in Nagaur, PM expresses grief",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Coast Guard seizes Indian fishing vessel carrying over two tonnes of beedi leaves off Chilaw",
    "us": false
   }
  ],
