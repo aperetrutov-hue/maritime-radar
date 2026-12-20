@@ -235,8 +235,8 @@
   "first": "2026-12-18T16:39:19+00:00",
   "last_check": "2026-12-20T16:56:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
-  "next": "Reopening of eastbound I-64 lanes",
-  "next_date": "2026-12-21",
+  "next": "VDOT reopening milestone",
+  "next_date": "2026-12-25",
   "niche": "ROAD",
   "one_line": "Virginia Governor Abigail Spanberger and state leaders shared a phased approach to the massive rockslide that keeps Interstate 64 shut down in Afton.",
   "topic": "Gov. Spanberger gives update on Interstate 64 Afton Mountain rockslide",
@@ -286,7 +286,7 @@
  "afton-mountain-rockslide-i64-repairs-cost": {
   "added": "2026-12-19T13:52:24+00:00",
   "first": "2026-12-18T15:09:17+00:00",
-  "last_check": "2026-12-19T14:21:44+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5",
   "next": "VDOT reopening milestone",
   "next_date": "2027-01-09",
@@ -361,14 +361,24 @@
  "air-traffic-controllers-fired-crash": {
   "added": "2026-12-17T23:26:48+00:00",
   "first": "2026-12-16T20:55:32+00:00",
-  "last_check": "2026-12-19T14:50:41+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://www.thedailybeast.com/air-traffic-controllers-fired-after-deadly-laguardia-plane-crash",
-  "next": "FAA safety review",
-  "next_date": "2027-01-18",
+  "next": "Official NTSB investigative report release",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "Six personnel were fired following investigations into a high-profile runway collision incident.",
   "topic": "Air traffic controllers fired over runway collision",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T17:26:03+00:00",
+    "headline": "Air traffic controllers who left their shift early ahead of deadly LaGuardia Airport crash suspended, not fired: Source - ABC News",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzNDNXhhdWc1OHA4dDdDV3NjTUhLZVY2dkVEN3R5Tmt1NkstZlRzSUxmWFVfdzFzNVhUMHRMTkRicWU2N0M1YVBqTGMyNFRoNkJPak0zc3BaWTZuSTVvV2xFQjVyb0NCaXdMT2t3SXZYMVpLRC02MVQzY0N0S3hoZGRvRUxrakEwYlpaYnphRGg5V1AwWDc3LWp4MNIBoAFBVV95cUxPQnN2WkF3dU91c2M2dVNiTEx4enlHc09QeVVKbDBiOGE2NWVqSGJMX1NTYWMzczJzWTN0aHhLNkhlOU5fTWV3Z19NdTk4ZmdPTWpVdzZIU3NCQTk0YnM1bnZtYWRxUWcwMVNIOU40aTJSRHc0aEF6MmF6UFJzYnFrUmNNVGNYU2VQamVDWDVfTGNjcmhoUk5WS1hoZU9kcWVz?oc=5",
+    "outlets": 3,
+    "size": 5,
+    "what": "New reports clarify that the air traffic controllers involved in the LaGuardia collision were suspended rather than fired."
+   }
+  ]
  },
  "air-traffic-controllers-suspended-laguardia": {
   "added": "2026-12-18T01:52:36+00:00",
@@ -566,7 +576,8 @@
  "asansol-chinakuri-coal-mine-blast": {
   "added": "2026-12-20T05:08:48+00:00",
   "aka": [
-   "asansol-chinakuri-coal-mine-blast-50-dead"
+   "asansol-chinakuri-coal-mine-blast-50-dead",
+   "asansol-chinakuri-coal-mine-explosion-final-phase"
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
@@ -1923,8 +1934,8 @@
   "next": "Police report",
   "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "A car crashed into a Missouri home as the driver attempted to flip the vehicle back over.",
-  "topic": "Car crashes into Missouri home",
+  "one_line": "A car crashed into a Missouri home while the driver attempted to flip it back over, captured on video.",
+  "topic": "Car slams into Missouri home",
   "waves": []
  },
  "car-slams-into-missouri-home-driver-flips": {
@@ -3289,7 +3300,7 @@
  "fishing-trip-fatal-plane-crash-rain-maneuver": {
   "added": "2026-12-19T14:50:41+00:00",
   "first": "2026-12-18T20:40:12+00:00",
-  "last_check": "2026-12-19T14:50:41+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
   "next": "NTSB preliminary findings",
   "next_date": "2027-01-18",
@@ -5435,7 +5446,7 @@
  "japan-7-1-earthquake-hokkaido": {
   "added": "2026-12-19T13:52:24+00:00",
   "first": "2026-12-18T14:15:21+00:00",
-  "last_check": "2026-12-19T14:50:41+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5",
   "next": "JMA seismic aftershock advisory update",
   "next_date": "2026-12-22",
@@ -5457,7 +5468,7 @@
  "japan-7-4-earthquake-hokkaido": {
   "added": "2026-12-19T13:52:24+00:00",
   "first": "2026-12-18T14:33:31+00:00",
-  "last_check": "2026-12-19T14:50:41+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://youtu.be/ADSWbhrxIuI",
   "next": "aftershock and damage update",
   "next_date": "2026-12-21",
@@ -5975,6 +5986,18 @@
     "what": "A remarkably intact 150-year-old gunpowder shipwreck was discovered in Lake Superior during a separate search for an Air Force jet."
    }
   ]
+ },
+ "lake-superior-1880-shipwreck-found-intact": {
+  "added": "2026-12-20T17:26:03+00:00",
+  "first": "2026-12-19T19:23:00+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
+  "next": "Maritime museum artifact display announcement",
+  "next_date": "2027-03-01",
+  "niche": "BOAT",
+  "one_line": "Explorers have discovered a remarkably intact 1880 shipwreck resting at the bottom of Lake Superior.",
+  "topic": "1880 Lake Superior shipwreck found intact",
+  "waves": []
  },
  "lake-superior-air-force-jet-shipwreck-discovery": {
   "added": "2026-12-19T08:50:14+00:00",
@@ -7037,7 +7060,7 @@
  "lyondellbasell-chemical-plant-fire-houston": {
   "added": "2026-12-17T22:57:09+00:00",
   "first": "2026-12-16T23:23:10+00:00",
-  "last_check": "2026-12-19T13:23:16+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
   "next": "Environmental agency air quality findings",
   "next_date": "2027-01-05",
@@ -8242,11 +8265,11 @@
   "first": "2026-12-19T21:50:05+00:00",
   "last_check": "2026-12-20T12:58:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
-  "next": "Coast Guard investigation briefing",
-  "next_date": "2026-12-23",
+  "next": "Coast Guard marine casualty investigation report",
+  "next_date": "2027-01-20",
   "niche": "BOAT",
-  "one_line": "All passengers were successfully rescued in a miraculous operation after a New Orleans riverboat sank following a collision with a tanker on the Mississippi River.",
-  "topic": "New Orleans riverboat tanker collision",
+  "one_line": "In what officials called a miracle, all passengers and crew were successfully rescued after a New Orleans riverboat sank following a collision with a tanker on the Mississippi River.",
+  "topic": "New Orleans riverboat sinks after tanker collision rescue",
   "waves": []
  },
  "new-orleans-riverboat-tanker-collision": {
@@ -8786,7 +8809,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T11:00:00+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -10423,7 +10446,7 @@
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "A small aircraft bound for Oxnard Airport made an emergency landing on the field of an elementary school in Ventura, California.",
+  "one_line": "A small plane bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school.",
   "topic": "Small plane emergency landing Ventura elementary school",
   "waves": []
  },
@@ -10433,8 +10456,8 @@
   "last_check": "2026-12-20T04:10:24+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
-  "one_line": "A snowy weekend arrives in western mountain passes, prompting severe winter driving warnings for motorists.",
-  "topic": "Snowy mountain driving weekend",
+  "one_line": "A snowy weekend hits the mountains, bringing hazardous winter driving conditions across western states.",
+  "topic": "Snowy weekend mountain driving conditions",
   "waves": []
  },
  "snowy-weekend-mountains-driving": {
@@ -11119,6 +11142,16 @@
   "topic": "Texas petrochemical plant explosion fire",
   "waves": []
  },
+ "the-plaza-hotel-closing-renovations": {
+  "added": "2026-12-20T17:26:03+00:00",
+  "first": "2026-12-19T23:02:03+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
+  "link": "https://youtu.be/Au6Az76MDUI",
+  "niche": "MONEY",
+  "one_line": "The iconic Plaza hotel in New York City, featured in Home Alone 2, will close for 4 years for renovations.",
+  "topic": "The Plaza New York City hotel closing renovations",
+  "waves": []
+ },
  "tpusa-americafest-2026-live": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
@@ -11137,7 +11170,7 @@
  "ups-plane-crash-ntsb-date": {
   "added": "2026-12-19T13:23:16+00:00",
   "first": "2026-12-19T00:21:00+00:00",
-  "last_check": "2026-12-19T13:23:16+00:00",
+  "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
   "next": "NTSB board meeting",
   "next_date": "2027-05-15",

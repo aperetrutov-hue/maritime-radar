@@ -1,17 +1,17 @@
-# News board — Sun 20 Dec 18:56 Vilnius
+# News board — Sun 20 Dec 19:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
 - **72** 🇺🇸 📹 **Avengers Doomsday ending and infinity vision** — Fans search for meaning behind Avengers: Doomsday's divisive ending and post-credits scene.
   - Angle: Avengers: Doomsday Ending Explained and Infinity Vision Details · Show: movie poster and scene stills
-  - 3 outlets · first report 10 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
+  - 3 outlets · first report 11 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
 - **57** 📹 📨 sent **Bangladesh clashes 7 dead** — The death toll rose to 7 after political activists and law enforcers clashed during a lockdown in Gopalganj and Madaripur.
   - Angle: Death Toll Rises to 7 in Violent Clashes During Bangladesh Lockdown · Show: street clashes and protests · Next: security situation update
   - 11 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
 - **51** 📹 **Bangladesh Awami League clashes death toll** — Death toll rises to nine in violent clashes during Awami League road blockades and lockdown in Bangladesh, with 50 injured.
   - Angle: Death Toll Rises To Nine In Violent Clashes During Awami League Lockdown In Bangladesh · Show: street clash footage
-  - 12 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
+  - 12 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
 - **51** 📹 **Bangladesh clashes death toll nine** — The death toll rose to nine after violent clashes erupted between police and Awami League supporters in Bangladesh.
   - Angle: Death toll rises to nine after clashes between police and Awami League workers in Bangladesh · Show: street clashes protest video
   - 15 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNbDdXUm1LTTAwdjJiLUQtTmRtRjFQSVVZVTIxa0xDeFVVSGdTRlpFNUJhSjNIM094Y1lIX2wyS3BDQ2ZjNmF6QWxSVnAtb3pYMlp3M2lSdFExX0Jla0QzRTNiMndQWENabzlxNm0yQmVkRWF6d0duZG94MEJuWUE4X0ZLZ1JKTG5lbk9UT09TWUhPNE03ZzlyQXVMMzFaYjdadWU0Z2ZmN3JkbTVCQ3U4Rm1rVmFGS1BZVFJ1OHgyUHhvTGNISE1aV2lNZVZMalplTXhIU3JtOVhYWmZ3dU9uSE1sS2xCYkppd05lakk0dERxeGpBNnhFbU8ycGw0dUtOT1gwTVNVTlhPRjU5SkRNaDhNQmdpZjliVmpMa05BOE1VLXpiRk5YdjhKYTlZdXdYQXlOQXVQVE9TLTh3WlFuSG9oM0k3ZjV3elE1dS1RZy1XZHhQdGV1a0NFa3Q5N0wwNDNJejl2WXVQYmoyVEHSAe4CQVVfeXFMTWw3V1JtS00wMHYyYi1ELU5kbUYxUElVWVUyMWtMQ3hVVUhnU0ZaRTVCYUozSDNPeGNZSF9sMktwQ0NmYzZhekFsUlZwLW96WDJadzNpUnRRMV9CZWtEM0UzYjJ3UFhDWm85cTZtMkJlZEVhendHbmRveDBCbllBOF9GS2dSSkxuZW5PVE9PU1lITzRNN2c5ckF1TDMxWmI3WnVlNGdmZjdyZG01QkN1OEZta1ZhRktQWVRSdTh4MlB4b0xjSEhNWldpTWVWTGpaZU14SFNybTlYWFpmd3VPbkhNbEtsQmJKaXdOZWpJNHREcXhqQTZ4RW1PMnBsNHVLTk9YME1TVU5YT0Y1OUpETWg4TUJnaWY5YlZqTGtOQThNVS16YkZOWHY4SmE5WXV3WEF5TkF1UFRPUy04d1pRbkhvaDNJN2Y1d3pRNXUtUWctV2R4UHRldWtDRWt0OTdMMDQzSXo5dll1UGJqMlRB?oc=5)
