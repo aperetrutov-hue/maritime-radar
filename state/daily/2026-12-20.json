@@ -1,5 +1,5 @@
 {
- "ai_calls": 119,
+ "ai_calls": 123,
  "alerts": [],
  "blocked": [
   {
@@ -781,13 +781,21 @@
    "story": "gwadar-liquor-consignment-seizure",
    "title": "Pakistan Navy seizes large liquor consignment in Gwadar operation",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Search for missing swimmer at Sunset Cliffs shifts to recovery efforts",
+   "us": true
   }
  ],
  "morning_sent": true,
  "world_sent": [
   "florida-learjet-crash-investigation",
   "bangladesh-gopalganj-madaripur-clashes-7-dead",
-  "laguardia-controllers-suspended-runway-collision"
+  "laguardia-controllers-suspended-runway-collision",
+  "florida-learjet-crash-weather-warnings"
  ],
  "yt_searches": 0
 }
