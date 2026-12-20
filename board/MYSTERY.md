@@ -1,8 +1,11 @@
-# News board — Sun 20 Dec 11:41 Vilnius
+# News board — Sun 20 Dec 11:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MYSTERY
+- **71** 🇺🇸 **Missing American pilot in Russia** — Reports indicate a missing American pilot and former employee accused in a hacking case may have fled to Russia.
+  - Angle: Missing American Pilot and Hacking Suspect May Have Fled to Russia · Show: photos of pilot · Next: Federal updates on investigation
+  - 3 outlets · first report 29 h ago · YT best: WCVB 83K in 14.2h · [news](https://youtu.be/f_hU0BAtxWY)
 - **66** 🇺🇸 📹 **Mysterious object spotted in sky** — NASA images and pilots reported mysterious large objects near the Sun and over Chicago and Kenya, sparking online speculation.
   - Angle: Mysterious Large Object Spotted in Skies Over Chicago and Kenya Sparking UFO Frenzy · Show: mysterious sky object footage · Next: expert scientific explanation
   - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)

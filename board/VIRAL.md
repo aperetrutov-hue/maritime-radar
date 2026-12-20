@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 11:41 Vilnius
+# News board — Sun 20 Dec 11:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmpfb1ZYVzlSQnNMeTFnZHAxZVkwRnJSQ25JZV9ZaUlNR21kNVBSZW9vd0dOMGVCVTgtWFZIVnRyUEt1bkJVbExwdEcxbmZxNmVpdFJDMlV0b3JHRXNhazBDdXR0VWo4ZnJEbEtFTEJJOHQ3MklhYUZiQnhVclJuWkZKUnVPM0RQblBpWVdST1V6MEYwZG1KM0lxalpWaVdJM0E3TmlRVlJONTlydkZnS2tsZm03WVh3SVpGRkdiS2M3UU1l?oc=5)
 - **49** 🇺🇸 **Sia awards Survivor 51 Ori Jean-Charles** — Sia awards Survivor 51 castaway Ori Jean-Charles $100,000.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: survivor show clips
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **45** 🎥 **Johnny Lever Golmaal 5 viral handshake** — A viral video from the Golmaal 5 trailer launch shows producer Divy Sanjay Dangi appearing to ignore a handshake from comedian Johnny Lever.
   - Angle: Johnny Lever's Handshake Ignored by Golmaal 5 Producer Goes Viral · Show: viral event video
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmpfb1ZYVzlSQnNMeTFnZHAxZVkwRnJSQ25JZV9ZaUlNR21kNVBSZW9vd0dOMGVCVTgtWFZIVnRyUEt1bkJVbExwdEcxbmZxNmVpdFJDMlV0b3JHRXNhazBDdXR0VWo4ZnJEbEtFTEJJOHQ3MklhYUZiQnhVclJuWkZKUnVPM0RQblBpWVdST1V6MEYwZG1KM0lxalpWaVdJM0E3TmlRVlJONTlydkZnS2tsZm03WVh3SVpGRkdiS2M3UU1l?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 160,
+ "ai_calls": 151,
  "alerts": [],
  "blocked": [
   {
@@ -129,8 +129,23 @@
   },
   {
    "conf": 100,
-   "reason": "Drone attack on merchant ships leaving a captain missing in an active conflict zone",
+   "reason": "conflict word (safety layer)",
+   "title": "Shafaq News..Rubio: Hormuz traffic at 80% of normal"
+  },
+  {
+   "conf": 90,
+   "reason": "Filipinos rescued after being lured to fight for Russia in the Ukraine war",
+   "title": "Six Filipinos lured with P300,000 monthly pay to fight for Russia rescued in Zamboanga"
+  },
+  {
+   "conf": 95,
+   "reason": "Ships carrying crew hit by drones in an active conflict zone",
    "title": "Ships carrying 10 Azerbaijanis hit by drones – Captain missing"
+  },
+  {
+   "conf": 85,
+   "reason": "Iran oil exports and shadow fleet maneuvers under US sanctions and geopolitical conflict",
+   "title": "Irans Oil Exports Will ‘Continue Via Alternative Routes’, Says President Masoud Pezeshkian Amid US"
   }
  ],
  "items": [
@@ -906,9 +921,9 @@
   },
   {
    "breaking": true,
-   "score": 25,
-   "story": "turkish-coast-guard-rescues-asylum-seekers-dec-2026",
-   "title": "Turkish Coast Guard rescues 67 asylum seekers",
+   "score": 30,
+   "story": "sri-lankan-navy-seizes-indian-boat",
+   "title": "Sri Lankan Navy Seizes Indian Fishing Boat Near Jaffna, Arrests 7 Tamil Nadu Fishermen Over Alleged Maritime",
    "us": false
   }
  ],

@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 11:41 Vilnius
+# News board — Sun 20 Dec 11:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,21 +8,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 45 h ago · YT best: New York Post 128K in 2.2h · [news](https://youtu.be/Fi7P8cBVBFw)
 - **82** 🇺🇸 📹 **Funeral for NYC subway attack victim Jacky Liang** — Hundreds of mourners and family members gather in New York City for the funeral of chef Jacky Liang.
   - Angle: Hundreds Gather for Funeral of Chef Jacky Liang Killed in NYC Subway Attack · Show: funeral memorial footage · Next: court sentencing updates
-  - 6 outlets · first report 44 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
-- **72** 🇺🇸 📹 **Avengers: Doomsday ending and post-credits** — Disney's Avengers: Doomsday opens in theaters with a divisive ending and post-credit scenes sparking massive US interest.
-  - Angle: Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet · Show: Movie poster and scenes
-  - 3 outlets · first report 3 h ago · YT best: CBS News 4K in 8.1h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
+  - 6 outlets · first report 45 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
+- **73** 🇺🇸 **Don McLean death** — American Pie singer-songwriter Don McLean dies at the age of 81.
+  - Angle: 'American Pie' singer-songwriter Don McLean dead at 81 · Show: archival photos · Next: Public memorial service details
+  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXJfWllFWngyd2hjTnFfd2h5OXYtZHJ3Sl9rdFE0T2VnMmdoNlh3aXpxQ05FeUl5N0ZTWVdDZkNMVGh2X2NCak9fZHZELW4yZ09YQ25UZVpsSVFRUnVjVFJ0NGUzMmxtenlBbU9IX3JSX3QxbjNrUHZybTVLWXU3LU9mWTNQMmZ4QnN6TXdhZk1qd2loQnZERzMwTU5kNlRBT1lxXzZaZ2RwdktH?oc=5)
 - **67** 🇺🇸 **Don McLean death at 81** — Legendary 'American Pie' singer-songwriter Don McLean has passed away at the age of 81.
   - Angle: Don McLean, ‘American Pie’ Singer-Songwriter, Dies At 81 · Show: photos
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
-- **67** 🇺🇸 **Don McLean death at 81** — Don McLean, the legendary singer-songwriter known for 'American Pie,' has died at the age of 81.
-  - Angle: Don McLean, 'American Pie' Singer-Songwriter, Dies at 81 · Show: photos · Next: Public memorial service details
   - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
 - **67** 🇺🇸 **Don McLean death** — Legendary 'American Pie' singer-songwriter Don McLean has died at the age of 81.
   - Angle: Don McLean, Singer of 'American Pie', Dies at 81 · Show: photos
   - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
-- **63** 🇺🇸 **Chi McBride cause of death revealed** — Official records reveal that 'Hawaii Five-0' star Chi McBride passed away from cardiovascular disease at age 66.
-  - Angle: Official records reveal cause of death for 'Hawaii Five-0' star Chi McBride · Show: actor portraits
+- **63** 🇺🇸 **Chi McBride cause of death cardiovascular disease** — Official records revealed that 'Hawaii Five-0' star Chi McBride died of cardiovascular disease at the age of 66.
+  - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed · Show: actor portraits
   - 27 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
 - **63** 🇺🇸 **Chi McBride cause of death heart disease Hawaii Five-0** — The medical cause of death for 'Hawaii Five-0' and 'Boston Public' actor Chi McBride has been confirmed as heart disease at age 66.
   - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed as Heart Disease at 66 · Show: actor portraits
@@ -36,24 +33,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **Chi McBride cause of death revealed** — Official records revealed that 'Hawaii Five-0' actor Chi McBride passed away at age 66 due to cardiovascular disease.
   - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed at 66 · Show: actor photos
   - 24 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJuVUhFMnR5TzNPSUhrVUJjMUllVHEtdXdDYWtUN2RqUXRWMVZ4ZlBpdlhYb0FfZG9ZWGlWWVgzRE4zd05lcFNPRElJb3hwamNPS3E0eGhsU0xsT2NpVm9Mb3ZYaGJqU0ZvZHo0Wk9STjZDdnRNZ0RCc2JQU2RET1hsYk53N2dPY3hLb0QybTNLb2hKVHFONEVfWW9UTGxGVWRQQTJDU3ZqMVowa3VYMlpVeHAxendUb0l2QVhKMA?oc=5)
-- **57** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated actress Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at the age of 84.
-  - Angle: Oscar-nominated star Geneviève Bujold passes away at age 84 · Show: archive film photos · Next: Memorial service announcements
+- **57** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated actress Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers,' died at the age of 84.
+  - Angle: Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84 · Show: film stills and portraits · Next: Memorial service announcements
   - 58 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
 - **51** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated Canadian actor Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at age 84.
   - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dead at 84 · Show: archive movie portrait photos · Next: Memorial service announcements
   - 26 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **51** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested on suspicion of domestic violence, while calling the allegations false.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photos · Next: Arraignment hearing
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
 - **51** 🇺🇸 **Scrubs actor Robert Maschio arrested on suspicion of domestic violence** — 'Scrubs' actor Robert Maschio was arrested in Los Angeles on suspicion of domestic violence, with the actor denying the allegations.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photo · Next: arraignment hearing
-  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
 - **51** 🇺🇸 **Scrubs actor Robert Maschio arrested** — Scrubs actor Robert Maschio was arrested on suspicion of domestic violence.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Domestic Violence Charges · Show: mugshot and photos · Next: arraignment
   - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
 - **50** 🎥 **Lagos Police Summon Burna Boy Over Viral Gun Video** — Lagos police summoned Nigerian music star Burna Boy for questioning following a viral video showing him with a suspected firearm during a street clash.
   - Angle: Lagos Police Summon Burna Boy Over Viral Video Showing Him With a Gun · Show: viral street clash video · Next: police questioning appearance
-  - 6 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
+  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
 - **49** **Geneviève Bujold dies at 84** — Oscar-nominated actress Geneviève Bujold, celebrated for her role in 'Anne of the Thousand Days,' has died at age 84.
   - Angle: Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84 · Show: film stills and photos · Next: Memorial details
   - 53 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnR2XzVKLW9jQm9aTTRJNGZSTHRCOWhDYjdob2tMUnJVTEROX3FLVlJVbW5nWVRwV2dnWncwc3Z4bTVFam9CN0lsd3llUnZmbHo1Y2U4UHhqaEN5c1o3bTl6YXBUWTlQeERFTVZXc1gtUm9YZTRXeVkwQ0JJdGg5TnFmaWtRSDc2UnU5bXBvRnBDeEplaEpFQkd6dExvMjR3RWlZYlUxNGdPYUgyNS1GNEdQdzZGMzJQQmhZaWU1cGV3SUFyU0lvRjNn?oc=5)
@@ -68,7 +65,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
 - **41** 🇺🇸 **Michael Durrell death at 87** — 'Beverly Hills, 90210' actor Michael Durrell dies at age 87 from pneumonia, prompting tributes from co-stars.
   - Angle: 'Beverly Hills, 90210' Actor Michael Durrell Dies at 87 of Pneumonia · Show: actor photos
-  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
+  - 6 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjdWODZ5VW43eXhqTl9FTGRTZ2FVOHhqeFZObFpqSVVSU0JfSUtPVW85YUJYR080aVViaVdJMkk5anF2eXJFUEtjMmhTZWd1cVJESXJxQUZDeGlaUlZ3TS1mUGd6OXNaZVlJcHM0X2JwWjZnY09CRmY5aVRONjhTR0htVnhkYWUxb3pSQm5TZlRra2k2X0t1LTZ1VWx0bVFWcll1OUlVNG4wSlg0U0RnY0ZoV0hqNXpjREVac3l3YTF3Q3Vjd0QycC1oWkl6RjhHaDg5dldReWlhdw?oc=5)
 - **41** 🇺🇸 **Pat Vegas death** — Redbone bassist and singer Pat Vegas, famous for the hit 'Come and Get Your Love', passes away at age 85.
   - Angle: Pat Vegas, Redbone 'Come and Get Your Love' Singer, Dies at 85 · Show: archive photos
   - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
