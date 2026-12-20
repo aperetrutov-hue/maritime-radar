@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -554,9 +554,30 @@
    "story": "sri-lanka-navy-drug-smuggling-operation",
    "title": "Coast Guard seizes Indian fishing vessel carrying over two tonnes of beedi leaves off Chilaw",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Nagaur Bus Accident: Six Killed, 32 Injured in Tourist Bus-Tanker Collision; PM Modi Expresses Grief",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "top-gun-cast-then-and-now",
+   "title": "Top Gun (1986) cast then and now #ThenAndNow #cast #Nostalgia #beforeandafter #CaughtOnCamera",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 28,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Coast Guard, partners searching for missing swimmer near Sunset Cliffs",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "florida-learjet-crash-investigation",
   "bangladesh-gopalganj-madaripur-clashes-7-dead",
