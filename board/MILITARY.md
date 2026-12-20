@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 18:15 Vilnius
+# News board — Sun 20 Dec 18:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjZSeEJjWkZOb0o1dzU5RTQ3Q1J2cXdXTVdHMFpLZ2FqcU4zNjNyU0hEWWpyb0Zub0hTTU9qVVBHZU1kTUFvc2FjN2ZEM2dkYUItRjVKRDNtcGRKZklBOVE4cVg3Sl80WFByenpETmlQejNKN09pWUg3MlVhcDhkMEhUcmRMUQ?oc=5)
 - **54** 🎥 **Singapore first F-35B stealth fighter rollout** — Singapore unveiled its first F-35B Lightning II stealth fighter at a Lockheed Martin facility in Texas, marking a major milestone in RSAF modernization.
   - Angle: Singapore Unveils Its First F-35B Lightning II Stealth Fighter at Lockheed Martin Facility in Texas · Show: F-35B stealth jet rollout video · Next: Delivery flight to Singapore
-  - 8 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzd3VFQ1ck9YUFVHTlJGWDZ1bmtGTGlwdUg0OHB0WTV2V2tjVUxqM1V5Ujc1bklVQUpfcF9xc19oR21sT1NKWk9TazJxVVY3T3F2R0NjV193c29FMXJETDRCOFJ4aThtdkFnZ04wdFZUVm9td2VxOWV1SENqQWRNeUM3d0tya181NzFqOXM4NGpXSEJzLVFCVVhOSEU3SEhNVWhOZTdnQzRidUhwZlJaZHg5Q3ZRS09TSU5uV2U4NXlpZUs5SE5PbE44bFRielVqZjZjMXUxR0JxNy1SSGtj?oc=5)
+  - 8 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzd3VFQ1ck9YUFVHTlJGWDZ1bmtGTGlwdUg0OHB0WTV2V2tjVUxqM1V5Ujc1bklVQUpfcF9xc19oR21sT1NKWk9TazJxVVY3T3F2R0NjV193c29FMXJETDRCOFJ4aThtdkFnZ04wdFZUVm9td2VxOWV1SENqQWRNeUM3d0tya181NzFqOXM4NGpXSEJzLVFCVVhOSEU3SEhNVWhOZTdnQzRidUhwZlJaZHg5Q3ZRS09TSU5uV2U4NXlpZUs5SE5PbE44bFRielVqZjZjMXUxR0JxNy1SSGtj?oc=5)
 - **54** 🎥 **Singapore unveils first F-35B fighter jet Lockheed** — Singapore unveiled its first F-35B Lightning II stealth fighter jet at a Lockheed Martin facility in Texas under a $4 billion modernization program.
   - Angle: Singapore Unveils Its First F-35B Lightning II Stealth Fighter at Lockheed Plant · Show: F-35B stealth fighter jet rollout video · Next: Delivery flight to Singapore
   - 10 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)

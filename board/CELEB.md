@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 18:15 Vilnius
+# News board — Sun 20 Dec 18:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -38,7 +38,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
 - **47** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated Canadian actor Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at age 84.
   - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dead at 84 · Show: archive movie portrait photos · Next: Memorial service announcements
-  - 26 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
+  - 26 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **47** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested on suspicion of domestic violence, while calling the allegations false.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photos · Next: Arraignment hearing
   - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)

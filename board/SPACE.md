@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 18:15 Vilnius
+# News board — Sun 20 Dec 18:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **84** 🇺🇸 🎥 **SpaceX launching Starship megarocket's Flight 16** — SpaceX launches Starship Flight 16 from the Space Coast, attempting an unprecedented double rocket catch.
   - Angle: SpaceX Launches Starship Flight 16 And Attempts First Double Rocket Catch · Show: live rocket launch and tower catch footage · Next: next launch window
   - 3 outlets · first report 6 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
-- **78** 🇺🇸 🎥 **SpaceX Starship booster Kennedy Space Center** — A massive SpaceX Super Heavy booster arrived at Kennedy Space Center and was fueled ahead of the first-ever Starship launch from Florida.
-  - Angle: SpaceX fuels Starship Super Heavy booster ahead of historic first Florida launch from Brevard County · Show: Super Heavy booster transport and fueling · Next: First Florida Starship launch test
-  - 3 outlets · first report 13 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
+- **78** 🇺🇸 🎥 **Starship booster arrives Kennedy Space Center** — SpaceX massive Super Heavy booster arrives at Kennedy Space Center ahead of historic first Starship launch from Florida.
+  - Angle: First Starship Super Heavy Booster Arrives at Kennedy Space Center · Show: Super Heavy booster at Pad 39A · Next: First Florida Starship launch attempt
+  - 5 outlets · first report 13 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX Starship Florida booster fueling test** — SpaceX Super Heavy booster arrives at Kennedy Space Center and undergoes its first fueling test ahead of the historic Florida launch.
   - Angle: SpaceX Fuels Super Heavy Booster Ahead of Historic First Florida Starship Launch · Show: massive rocket booster at launch pad · Next: first Florida Starship launch
   - 5 outlets · first report 25 h ago · YT best: Stack & Catch 2K in 13.6h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
@@ -50,7 +50,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5)
 - **58** 🇺🇸 🎥 **Rocket Lab Space Force launch** — Rocket Lab successfully launched its first mission under a record $266 million U.S. Space Force contract.
   - Angle: Rocket Lab Successfully Completes First Mission Under Record $266M Space Force Contract · Show: rocket launch footage · Next: Next Space Force mission milestone
-  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXpBX3NkMDFUQjkycGJFT1RsLTJvODFPM2pHT1ZxY2xOZkdkV3QtQVNidW5RZXNJQ3o5RGZxVzdMVGNWc05mby16a2pabFVjTjVUYlFqQzgyb2NBVXVPYU5ubDl4SE1MZTFGUUhvM3Y4T0RiVldIMHFHenVsV0JSQ3IwZXJpMkJJTERoOTUwUzBVNVpGVTloZV8zSElPQkRJYUhsU0tFR01WclR6cnB6UjhVY3JxY0E?oc=5)
+  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXpBX3NkMDFUQjkycGJFT1RsLTJvODFPM2pHT1ZxY2xOZkdkV3QtQVNidW5RZXNJQ3o5RGZxVzdMVGNWc05mby16a2pabFVjTjVUYlFqQzgyb2NBVXVPYU5ubDl4SE1MZTFGUUhvM3Y4T0RiVldIMHFHenVsV0JSQ3IwZXJpMkJJTERoOTUwUzBVNVpGVTloZV8zSElPQkRJYUhsU0tFR01WclR6cnB6UjhVY3JxY0E?oc=5)
 - **56** 🇺🇸 📹 **Mysterious object spotted near Sun Chicago Kenya** — NASA imagery and pilot reports captured a mysterious large object in the sky over Chicago, Kenya, and near the Sun.
   - Angle: NASA Images Capture Mysterious Object Near Sun as Pilots Spot Large UFO Over Chicago · Show: SOHO satellite and pilot sky footage · Next: expert scientific analysis
   - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)

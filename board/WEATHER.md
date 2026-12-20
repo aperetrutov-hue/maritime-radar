@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 18:15 Vilnius
+# News board — Sun 20 Dec 18:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 25 h ago · YT best: CYCLENVARA NETWORK 354K in 20.2h · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVnd5dVc1R0FveVV2ZTRVaElSNlA3VjZpd2x6cmd1YnREWXhXeDVySzV3bkpZeVRlNVRLN29CX2Vzc2lZemMxV0tYTEIybDI0MFZ3Y0I4ZE1qeEk4c0t5ZEFZZmR4VHVRN1NTYWI0OGNWeGo5YmI5YnlCM3g4a0JvVkMtM0ZzWVBKVUNJ0gGQAUFVX3lxTFB6RE9XenVCZ1JCOG5yc0tINkRPcWNFWVlGWE9DcHhQa2xVT0NIWFk1cWV2VEtjWUp3ZVhNaGFoYXFtRkFuMmkxck1TM1g4YTR5VUhkWGY4RjlIQkF2ZTBsU05KVl9BVnFtaG9kWFZzMG1jLURLU2JxWHBMV0NYbzVFYzkteG0zdHQ3aVIxRVVtSA?oc=5)
 - **72** 🇺🇸 📹 **Christmas week winter storm across US** — A powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather, and snow.
   - Angle: Powerful Christmas week storm threatens travel across 35 states with heavy rain and snow · Show: weather map and snow forecast · Next: storm landfall and delays
-  - 3 outlets · first report 15 h ago · YT best: CYCLENVARA NETWORK 365K in 20.9h · [news](https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow)
+  - 3 outlets · first report 16 h ago · YT best: FOX Weather 36K in 10.9h · [news](https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow)
 - **72** 🇺🇸 📹 **Christmas week US storm** — A powerful Christmas week storm threatens holiday travel for millions across 35 states with heavy snow, severe storms and flooding.
   - Angle: Massive Christmas Week Storm Threatens Travel Across US · Show: storm and snow radar · Next: Storm landfall and travel delays
   - 6 outlets · first report 26 h ago · YT best: KARE 11 7K in 4.4h · [news](https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states)
@@ -143,7 +143,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnJYR3dTS3BDbGptNGlaLUpuS1pFNmU4TlFqcm10cWJXU2txS1pmaFNZYlE3RXJnekstLVVvWDNRNERzaHdWUENkV05xQ0hEMUFTZnkwM1NSbnBEbDZaNDB0NzJCckpVMHpRWlpPbUdmOFdPWGIwNkRvOEhLQ3E3aW9yRjV1WldqekprTzRBQXZkM2ZiSktmdUMyS1FRQVljYzNxM2FaTFZVY21mT3Z6dG5mcEVEd9IBvAFBVV95cUxPNTJxSjhIVWRDdXRqQ0I0U0ZXQkZOZVJoVzJxVlJKVTRaY0N0aXV0b0NJWTNqRWVxVi1qQUNfWEZCT1UtRkVpZTJGTHoyOXNjcmhjajNVS3hWMVBLekxndS13YVdFR3ltbUlmX1RpWmFMUWk4X1lmNnRUMmpjdHNEYjFCdUNpeEQ3V3ZaSkxMV042d0xuTVd2dWlEczAwcHRYbG1wa1k3anVxeE81ZEZxREIxdTI2ZDZTc09nRg?oc=5)
 - **52** 📹 **Ecuador heavy rains El Nino flooding** — Ecuador is searching for the missing after heavy rains turbocharged by El Niño unleashed deadly flooding.
   - Angle: Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding · Show: flood rescue aerials · Next: Search and rescue updates
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2FUaS1MaGlvdE4zemgtaXFNZ1kwRXNwZnpCVDlKcDBrcFlRNVo4VjhQaVpTSnQ5Z1cxSldCRnZHM1VYQm5kdTA3a3NzRFZGT1V2QVBVS015dllHQVVIb3o0ZVJEODk4SElVV2tWUG1TeW1TaExfcHZXODc3MGpJVjRZVjZTRk1ZRmZFM0dLN0NGNEE1VkhCcnNOOExNdWl1b1pUMUI3bGJlNzRYVGV5R1ZweDlyNlkwYWhUTg?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2FUaS1MaGlvdE4zemgtaXFNZ1kwRXNwZnpCVDlKcDBrcFlRNVo4VjhQaVpTSnQ5Z1cxSldCRnZHM1VYQm5kdTA3a3NzRFZGT1V2QVBVS015dllHQVVIb3o0ZVJEODk4SElVV2tWUG1TeW1TaExfcHZXODc3MGpJVjRZVjZTRk1ZRmZFM0dLN0NGNEE1VkhCcnNOOExNdWl1b1pUMUI3bGJlNzRYVGV5R1ZweDlyNlkwYWhUTg?oc=5)
 - **52** 🇺🇸 📹 **Maine storm power outages** — A severe storm system sweeping through Maine knocked out power to thousands of residents.
   - Angle: Severe Maine Storm Leaves Thousands Without Power · Show: Downed power lines · Next: Power restoration update
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05ONIB-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05OA?oc=5)
@@ -201,8 +201,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 📹 **Powerful floods leave 11 dead in Ecuador** — Powerful flash floods in western Ecuador have left at least 11 people dead and 12 others missing.
   - Angle: Powerful Floods Leave 11 Dead and 12 Missing in Western Ecuador · Show: flooded streets and rescue
   - 11 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnJYR3dTS3BDbGptNGlaLUpuS1pFNmU4TlFqcm10cWJXU2txS1pmaFNZYlE3RXJnekstLVVvWDNRNERzaHdWUENkV05xQ0hEMUFTZnkwM1NSbnBEbDZaNDB0NzJCckpVMHpRWlpPbUdmOFdPWGIwNkRvOEhLQ3E3aW9yRjV1WldqekprTzRBQXZkM2ZiSktmdUMyS1FRQVljYzNxM2FaTFZVY21mT3Z6dG5mcEVEd9IBvAFBVV95cUxPNTJxSjhIVWRDdXRqQ0I0U0ZXQkZOZVJoVzJxVlJKVTRaY0N0aXV0b0NJWTNqRWVxVi1qQUNfWEZCT1UtRkVpZTJGTHoyOXNjcmhjajNVS3hWMVBLekxndS13YVdFR3ltbUlmX1RpWmFMUWk4X1lmNnRUMmpjdHNEYjFCdUNpeEQ3V3ZaSkxMV042d0xuTVd2dWlEczAwcHRYbG1wa1k3anVxeE81ZEZxREIxdTI2ZDZTc09nRg?oc=5)
-- **45** 📹 **Cyclone Kaani Maldives aid** — Pakistan sends 100 tons of aid equipment to the Maldives after Cyclone Kaani.
-  - Angle: Pakistan Sends 100 Tons of Aid to Maldives After Cyclone Kaani · Show: aid delivery photos
+- **45** 📹 **Cyclone Kaani Maldives Pakistan aid** — 100 tons of aid equipment from Pakistan handed over to Maldives after Cyclone Kaani weakened.
+  - Angle: Pakistan Sends 100 Tons of Cyclone Relief to Maldives After Kaani · Show: aid handover ceremony photos
   - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUWl1NkxhT29HZXQxT3M0THN5SXowNU9pa1VTOVF3QU1HbnZIMlpQeHE3TUhtX3hwY2RlYnZvMDd5c1pvVmZUOV9BWV9JVHQwSmV1aE1uNVNKVEg3TzhWOGJmeEdKTDBPUXhKSHlXdXVQZGY1eUhNX2tZbUQycDlMZXdiLVBYMDRydEJWMUVBX2NJRkF0Y3hnZVRESEFXb0NvbkxLbnRUaS1SUQ?oc=5)
 - **45** 📹 **Ecuador floods landslides 11 dead** — Devastating floods and landslides leave 11 people dead and 12 missing across regions of Ecuador.
   - Angle: Powerful floods and landslides leave 11 dead and 12 missing in Ecuador · Show: floodwaters and landslides · Next: search and rescue updates

@@ -1,14 +1,17 @@
-# News board — Sun 20 Dec 18:15 Vilnius
+# News board — Sun 20 Dec 18:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **78** 🇺🇸 🎥 🟢 open field **New Orleans riverboat sinks tanker collision rescue** — All passengers were rescued in a miraculous operation after a New Orleans riverboat sank following a tanker collision on the Mississippi River.
-  - Angle: Miracle rescue after New Orleans riverboat sinks in Mississippi River tanker collision · Show: riverboat sinking video · Next: Coast Guard investigation report
+- **78** 🇺🇸 🎥 🟢 open field **New Orleans riverboat sinks** — All rescued from a capsized New Orleans riverboat that sank following a tanker collision on the Mississippi River.
+  - Angle: All Rescued After New Orleans Riverboat Sinks in Tanker Collision · Show: river rescue footage · Next: Coast Guard investigation briefing
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5)
 - **72** 🇺🇸 🎥 **1880 Lake Superior shipwreck found intact** — The 1880 shipwreck of the Tom Boy was discovered completely intact at the bottom of Lake Superior.
   - Angle: 1880 shipwreck of the Tom Boy found intact in Lake Superior · Show: sonar wreck footage · Next: Exploration documentary
   - 5 outlets · first report 20 h ago · YT best: En Pocas Historias 472 in 13.5h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
+- **72** 🇺🇸 🎥 **1880 Lake Superior shipwreck discovery** — A 146-year-old shipwreck dating back to 1880 is discovered intact and in remarkably good condition in Lake Superior.
+  - Angle: 146-Year-Old Shipwreck From 1880 Found Intact in Lake Superior in Remarkable Condition · Show: underwater shipwreck photos · Next: Underwater exploration documentary release
+  - 5 outlets · first report 20 h ago · YT best: En Pocas Historias 474 in 14.1h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
 - **72** 🇺🇸 🎥 **1880 Lake Superior shipwreck found** — An 1880 Lake Superior shipwreck known as the Tom Boy was found intact by researchers.
   - Angle: Remarkable 1880 Lake Superior Shipwreck Discovered Intact · Show: underwater shipwreck footage · Next: further expedition details
   - 4 outlets · first report 20 h ago · YT best: Hidden World Facts 1K in 20h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
@@ -33,9 +36,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 🇺🇸 📹 **Cruise ship rescues drifting boater at sea** — A cruise ship altered its course and initiated a rescue operation to pick up a person drifting at sea on a small boat.
   - Angle: Cruise Ship Alters Course to Initiate Rescue Operation for Person Drifting at Sea on Small Boat · Show: Cruise ship rescue footage
   - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5)
-- **58** 📹 **Lampedusa shipwreck death toll 19** — The death toll from the refugee boat sinking off Lampedusa rose to 19.
-  - Angle: Lampedusa shipwreck death toll rises to 19 after refugee boat sinks · Show: rescue boat photos · Next: search updates
-  - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxOdHdPc09qNVFQaGVqQlFwVzlFLUhKLVlKb0ZnRnNDT2gzMm51czRZRW5wUVYzSks3WU1PRG1Kcm9hRXNPNy1ieDFzN3ZIMGs4MFpsOENNWUVyX3lUbnlTM3V2NG5JVmxRcUdnMkNQOERzUWFNTUtDMF9pNEJzVTJqaGZ3?oc=5)
+- **58** 📹 **Lampedusa refugee boat sinks** — 20 dead after a refugee boat sinks off Lampedusa.
+  - Angle: 20 Dead After Refugee Boat Sinks Off Lampedusa · Show: rescue operation photos · Next: Death toll updates
+  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPVl9JdWNSUkRxT1IzVnFQOExFaHp4V0FWbXFTQzlfQnB0dEM0VHYzR3o3OE5ENjdxOWJCV2JNVDliNHRSOC1XNGhwNm5mS2g4ZzdOOTVxUHdTOVB0N1I1VGlWV0tHRjRFV1pORUZuVGVkZW1LUEVZcHFTVU9xclo5cGZrb0pHdkN0N3FIUVBPU2pfOUVKV3BJWXU5eGRjZw?oc=5)
 - **58** 🇺🇸 🎥 **Oklahoma apartment fire dog rescue** — Drone footage captured firefighters rescuing a woman and her dog from fast-moving flames at an Oklahoma apartment building.
   - Angle: Drone Video Shows Firefighters Rescue Woman and Dog From Oklahoma Apartment Fire · Show: drone video of rescue
   - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5)
@@ -47,7 +50,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYk13T1NTZGJQcGFnTVZiRTBVaDZHSkREZjJiWHB2TGd2aXl0aE5iYjFGTmMzc3VjbG1wbjZiVUozTWpUbnZyRHByWDk4TFNTTlZVQ1lKdWlPdnVRZEtFUnoyZThCTzFNZDYtVkpRSXJBUWhaNVZCeHhqNkJfcGhNdlQ4YnM2MzdmTkc1OS1vUGF6OE1zdkJyUDJSNGVEVTZfckZaaTJuczJTM09kbmlyaEhhSG5fTjg?oc=5)
 - **57** 📹 **Lampedusa migrant boat sinks 20 dead** — The death toll rose to 20 after a refugee boat carrying migrants sank off the coast of Lampedusa.
   - Angle: Death Toll Rises to 20 After Refugee Boat Sinks Off Lampedusa · Show: coast guard rescue boat and survivors
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPVl9JdWNSUkRxT1IzVnFQOExFaHp4V0FWbXFTQzlfQnB0dEM0VHYzR3o3OE5ENjdxOWJCV2JNVDliNHRSOC1XNGhwNm5mS2g4ZzdOOTVxUHdTOVB0N1I1VGlWV0tHRjRFV1pORUZuVGVkZW1LUEVZcHFTVU9xclo5cGZrb0pHdkN0N3FIUVBPU2pfOUVKV3BJWXU5eGRjZw?oc=5)
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPVl9JdWNSUkRxT1IzVnFQOExFaHp4V0FWbXFTQzlfQnB0dEM0VHYzR3o3OE5ENjdxOWJCV2JNVDliNHRSOC1XNGhwNm5mS2g4ZzdOOTVxUHdTOVB0N1I1VGlWV0tHRjRFV1pORUZuVGVkZW1LUEVZcHFTVU9xclo5cGZrb0pHdkN0N3FIUVBPU2pfOUVKV3BJWXU5eGRjZw?oc=5)
 - **57** 📹 **Lampedusa migrant boat shipwreck 19 dead** — At least 19 people, including nine children, died after a migrant boat crashed into rocks off Lampedusa, Italy.
   - Angle: At Least 19 Dead, Including 9 Children, After Migrant Shipwreck Off Lampedusa · Show: coast guard rescue operation and boat wreckage · Next: Search and rescue updates from Italian Coast Guard
   - 10 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbW92MXBOWGpHZ1pRS3dyLXdvcklKb3RCN29LMlpmRFU2RS0yYjUxWmhuckdsdUc3NVpQUkIyYWFtUFVQMU4yRUF2N0VqUnhwcEN0elVUdmQ2VjhUTUR3U3N2SlBXQ3RSZldZQzJVcVd6MjFIeUhDTHBUM2RmTmc1S3NfdjBiQQ?oc=5)
@@ -213,15 +216,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Teenager drowns after boat capsizes at Palmiet Lagoon** — A 19-year-old man drowned after a boat carrying five people capsized at Kleinmond's Palmiet Lagoon.
   - Angle: 19-year-old man drowns after boat capsizes at Kleinmond’s Palmiet Lagoon · Show: lagoon search and rescue boats · Next: inquest results
   - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzdfRDhTY1EyNjIxZEU1NXF1Q2xDdFp1OTEyTXFjbkFOZU51dktEYVhWV29YN25LWmttWjJJOWJqRHRFUTAxNV9Oamx0M0k4OTlaWXVLRTZxV2VGdTRKRFNEM3p4ZGVwbzNtQmZ6MW9meTBObWV4d0lhSnVIeGoxNlh3UzA2QUhjZ2RQY0xTYnk4SmdSaFl4alJEQjFhMF9ONVYwdWFDa244UVAwNDM0LUcwN0NBQm14TG1tTjU3X1ZvbU9teUZkT1VrNk5GOXViS0piWURn?oc=5)
-- **45** 📹 **Kleinmond Palmiet Lagoon boat capsizes teen drowns** — A 19-year-old man drowned after a boat carrying five people capsized at Kleinmond's Palmiet Lagoon in South Africa.
-  - Angle: 19-year-old drowns after boat carrying five capsizes at Palmiet Lagoon in Kleinmond · Show: lagoon search and rescue operation · Next: inquest findings
+- **45** 📹 **Kleinmond Palmiet Lagoon drowning** — A 19-year-old teenager drowns after a boat carrying five people capsizes at Kleinmond's Palmiet Lagoon in South Africa.
+  - Angle: 19-Year-Old Teen Drowns After Boat Capsizes at Kleinmond's Palmiet Lagoon · Show: lagoon rescue operation · Next: inquest findings
   - 7 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzdfRDhTY1EyNjIxZEU1NXF1Q2xDdFp1OTEyTXFjbkFOZU51dktEYVhWV29YN25LWmttWjJJOWJqRHRFUTAxNV9Oamx0M0k4OTlaWXVLRTZxV2VGdTRKRFNEM3p4ZGVwbzNtQmZ6MW9meTBObWV4d0lhSnVIeGoxNlh3UzA2QUhjZ2RQY0xTYnk4SmdSaFl4alJEQjFhMF9ONVYwdWFDa244UVAwNDM0LUcwN0NBQm14TG1tTjU3X1ZvbU9teUZkT1VrNk5GOXViS0piWURn?oc=5)
 - **45** 🇺🇸 **Lake Erie boat trip missing girl uncle interview** — The uncle of an 11-year-old girl missing after a Lake Erie boat trip stated that her death could have been prevented.
   - Angle: Uncle of Missing 11-Year-Old After Lake Erie Boat Trip Says Tragedy Was Preventable · Show: family interview and search photos · Next: Investigation updates
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFlNYTJpN0dnelMyV2dhQ2FwOXJyR2dEQ210YnNIaWpHZHlyVFp6NkxrQjRYblVNbVoxcDM0OUc1ZDBNMG00cW5rZUJHNGtQbEVWRlQ4dC1yRlhZbVNTaVNKVl9tNmRUbjdsby04QkNlTnFuM3FBYWUxYXlYYlFnQjVYVXdLZDJieFZrTWgtUUpDMGdpMkRJWjM1aTNhOVZQbm14VDdfWWpzNHUtdElWM2JELUZVUWNhQUJueTFlYmZhcGpSNjVja2VueDI?oc=5)
-- **45** 📹 **Palmiet Lagoon Kleinmond boat capsize drowning** — A 19-year-old teenager drowns after a boat carrying five people capsizes on the Palmiet Lagoon in Kleinmond, South Africa.
-  - Angle: 19-Year-Old Teen Drowns After Boat Capsizes on Palmiet Lagoon in Kleinmond · Show: rescue boats on lagoon water · Next: inquest findings
-  - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzdfRDhTY1EyNjIxZEU1NXF1Q2xDdFp1OTEyTXFjbkFOZU51dktEYVhWV29YN25LWmttWjJJOWJqRHRFUTAxNV9Oamx0M0k4OTlaWXVLRTZxV2VGdTRKRFNEM3p4ZGVwbzNtQmZ6MW9meTBObWV4d0lhSnVIeGoxNlh3UzA2QUhjZ2RQY0xTYnk4SmdSaFl4alJEQjFhMF9ONVYwdWFDa244UVAwNDM0LUcwN0NBQm14TG1tTjU3X1ZvbU9teUZkT1VrNk5GOXViS0piWURn?oc=5)
+- **45** 📹 **Canterbury jetboat flips** — One person dead and four in hospital after a jetboat flipped in Canterbury.
+  - Angle: One Dead After Jetboat Flips in Canterbury · Show: river rescue aftermath
+  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYThoR3ljbVNoRlJhMFpjM2k2ME1IR2JINW5QU20wU3VmNGJodWh3Y0pRNlAtOEduZVZ2S2MzUmJmWkZXVGlRRDhudzZrNENVSHRTeXA2Q1k5V1FhUzJkYjl5WGVtbEtvXzlXc05oc090T1VUVEVXdUpQekEweFRIN096RWIxcFNmY012WUJqM1YtSWtfaU01cklydHhmQUJaa3hmbzh5OA?oc=5)
 - **44** 📹 **Cruise ship rescue drifting boat at sea** — A cruise ship altered its course to initiate a rescue operation for a person drifting at sea on a small boat.
   - Angle: Cruise Ship Alters Course to Initiate Rescue Operation for Person Drifting at Sea · Show: cruise ship at sea · Next: Rescue outcome report
   - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5)
