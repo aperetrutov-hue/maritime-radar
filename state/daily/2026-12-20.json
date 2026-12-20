@@ -1,5 +1,5 @@
 {
- "ai_calls": 255,
+ "ai_calls": 256,
  "alerts": [],
  "blocked": [
   {
@@ -1487,6 +1487,13 @@
    "score": 30,
    "story": "mediterranean-migrant-boat-rescue-dec-2026",
    "title": "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Nigeria: At least 94 killed, 50 injured in fuel tanker explosion",
    "us": false
   }
  ],
