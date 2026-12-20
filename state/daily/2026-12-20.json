@@ -1,5 +1,5 @@
 {
- "ai_calls": 134,
+ "ai_calls": 135,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,26 @@
    "conf": 100,
    "reason": "Directly connected to the Russia-Ukraine war involving drone strikes and cargo ships hit in the Black Sea conflict zone.",
    "title": "Romania shoots down drone over Black Sea after three cargo ships hit in latest escalation"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US strike on alleged drug boat in Caribbean kills four"
+  },
+  {
+   "conf": 75,
+   "reason": "Connected to armed drug cartel conflicts affecting fishers at sea.",
+   "title": "Ecuador’s fishers caught between drug war and attacks at sea"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly linked to US naval blockade and geopolitical oil export conflicts.",
+   "title": "Iran says seeking new routes to export oil amid US naval blockade"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly linked to US naval blockade and geopolitical oil export conflicts.",
+   "title": "Pezeshkian Says Iran Is Developing Alternative Routes to Export Oil: 8 outlets compared"
   }
  ],
  "items": [
