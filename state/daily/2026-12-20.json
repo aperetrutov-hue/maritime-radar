@@ -1,5 +1,5 @@
 {
- "ai_calls": 139,
+ "ai_calls": 140,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 90,
    "reason": "Directly linked to US naval blockade and geopolitical oil export conflicts.",
    "title": "Pezeshkian Says Iran Is Developing Alternative Routes to Export Oil: 8 outlets compared"
+  },
+  {
+   "conf": 100,
+   "reason": "Military drone strikes on civilian ships in the Black Sea linked to the Russia-Ukraine conflict",
+   "title": "Romania Blames Russia After Drones Strike Three Black Sea Ships"
   }
  ],
  "items": [
@@ -841,6 +846,27 @@
    "story": "florida-man-jet-ski-dispute-arrest",
    "title": "Florida Man Arrested for Drawing Firearm Near Bridge in Jet Ski Dispute",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "german-u-boat-seabed-dispute",
+   "title": "106 years on the seabed: new dispute over an imperial German U-boat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "n1-bus-avanza-head-on-collision",
+   "title": "One Dead In Head-On Collision Between Bus And Avanza On N1",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ecuador-fishers-attacks",
+   "title": "Ecuador’s Fishers Face Attacks and Unanswered Questions",
+   "us": false
   }
  ],
  "morning_sent": true,
