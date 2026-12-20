@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 60,
    "reason": "Civil unrest and violent clashes resulting in fatalities.",
    "title": "Bangladesh clashes kill 8; Home Minister says attackers fired 'indiscriminately'"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Boxship Rescues Three Survivors After Latest U.S. Drug Boat Strike"
   }
  ],
  "items": [
@@ -49,5 +54,8 @@
   }
  ],
  "morning_sent": false,
+ "world_sent": [
+  "mesa-police-shooting-armed-teen-bodycam"
+ ],
  "yt_searches": 0
 }

@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 23:59 Vilnius
+# News board — Mon 21 Dec 00:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
 - **51** 🇺🇸 **Powerball winning numbers Dec 19 2026** — No ticket matched all numbers for the $64 million Powerball jackpot on Dec. 19, pushing the prize to $70 million.
   - Angle: Powerball jackpot climbs to $70 million after no winner in Saturday drawing · Show: lottery numbers graphic · Next: Next drawing
-  - 41 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
+  - 41 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
+- **49** 🇺🇸 **Powerball winning numbers jackpot rises to 70M** — The Powerball jackpot climbs to $70 million for the upcoming drawing after no ticket matched all numbers in Saturday's $64 million drawing.
+  - Angle: Powerball Jackpot Rises To $70M After No Winner In Saturday Drawing · Show: lottery numbers graphic
+  - 25 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
 - **47** 🇺🇸 **Powerball and Mega Millions winning numbers and tickets sold** — Winning numbers for the Powerball and Mega Millions jackpots are drawn, with tickets sold in states including California and Ohio.
   - Angle: Powerball and Mega Millions Winning Numbers Drawn for Weekend Jackpots · Show: lottery winning numbers graphics · Next: Next lottery drawing
   - 31 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE11QlZ1ODBPSk5qbWtibkF1UGF4MDZtUG5KbThPc0F1Y3VhTFllWEtYOUFvUzhMbl9KWGtfbmNvUElINldpRDNfM2pFNFNqcEhzaHBjSGlCN1RzRF9zYjRibHFDeHNUY3hma1pGZHA3T0FYUkd5?oc=5)
@@ -26,4 +29,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3pjOFFPWjlvc3pMY2NvM1Q0WkQ2U3hsWnExQTF3ejBIY3RRNUN3WVc5MGUzZXFPTi05cFRuLWozZFJaYjV4WWVyMmNBRUZJang5SHZzM1ZZdmQwS3p2MTdFUlR2Z0ZlTlFWcjU0QnNQdVNOakxuc3lQVmVzUWlqdW9LRDNnZTkyaDM0Rncwalo2SEYxMG5ibVIyWG1qa2VucHRsN1BZNDBCZkQxQlhsWA?oc=5)
 - **43** 🇺🇸 **Powerball winning numbers for Dec 19 2026** — The Powerball winning numbers for the $64 million jackpot on Saturday, Dec. 19, 2026, are announced with no jackpot winner.
   - Angle: Winning Powerball Numbers for the $64 Million Jackpot on Dec. 19, 2026 · Show: lottery numbers display
-  - 22 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
+  - 22 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)

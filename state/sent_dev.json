@@ -1414,10 +1414,25 @@
     "risen",
     "suspect",
     "toll"
+   ],
+   [
+    "50",
+    "coal",
+    "death",
+    "diver",
+    "indian",
+    "join",
+    "mine",
+    "missing",
+    "reache",
+    "search",
+    "toll",
+    "worker"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
   "id": [
+   "army",
    "arnold",
    "asansol",
    "australian",
@@ -1434,6 +1449,7 @@
   "niche": "ENG",
   "src": "followup",
   "tid": [
+   "army",
    "asansol",
    "bengal",
    "india"
@@ -2288,12 +2304,30 @@
     "shutting",
     "strike",
     "vehicle"
+   ],
+   [
+    "64",
+    "approach",
+    "cleanup",
+    "down",
+    "governor",
+    "kept",
+    "leader",
+    "massive",
+    "mountain",
+    "outlined",
+    "phased",
+    "rockslide",
+    "shut",
+    "state"
    ]
   ],
   "at": "2026-12-16T19:46:51+00:00",
   "id": [
+   "abigail",
    "afton",
    "i64",
+   "spanberger",
    "virginia"
   ],
   "key": "virginia-rockslide-i64",
@@ -2878,12 +2912,29 @@
     "rockslide",
     "track",
     "vdot"
+   ],
+   [
+    "64",
+    "approach",
+    "down",
+    "governor",
+    "interstate",
+    "keep",
+    "leader",
+    "massive",
+    "phased",
+    "rockslide",
+    "shared",
+    "shut",
+    "state",
+    "virginia"
    ]
   ],
   "at": "2026-12-16T22:51:22+00:00",
   "id": [
    "abigail",
    "afton",
+   "gov",
    "i64",
    "spanberger",
    "virginia",
@@ -2895,7 +2946,9 @@
   "src": "followup",
   "tid": [
    "afton",
+   "gov",
    "i64",
+   "spanberger",
    "virginia"
   ],
   "tk": [
@@ -3902,6 +3955,19 @@
     "rose",
     "spie",
     "toll"
+   ],
+   [
+    "16",
+    "60",
+    "assistance",
+    "climbed",
+    "death",
+    "explosion",
+    "explosive",
+    "factory",
+    "million",
+    "pledged",
+    "toll"
    ]
   ],
   "at": "2026-12-19T08:50:14+00:00",
@@ -4096,12 +4162,26 @@
     "transit",
     "water",
     "year"
+   ],
+   [
+    "access",
+    "broken",
+    "cause",
+    "closing",
+    "evacuation",
+    "forcing",
+    "main",
+    "massive",
+    "sinkhole",
+    "water"
    ]
   ],
   "at": "2026-12-19T12:54:08+00:00",
   "id": [
+   "avenue",
    "brooklyn",
    "brooklyns",
+   "fourth",
    "park",
    "sunset"
   ],
@@ -4489,5 +4569,31 @@
    "supervisor"
   ],
   "what": "Two foreign companies and a supervisor were indicted in the Baltimore bridge crash as a $2.5B settlement was reached with the state of Maryland."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T22:28:36+00:00",
+  "id": [
+   "mesa"
+  ],
+  "key": "mesa-police-shooting-armed-teen-bodycam",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "mesa"
+  ],
+  "tk": [
+   "armed",
+   "bodycam",
+   "footage",
+   "officer",
+   "police",
+   "shooting",
+   "stop",
+   "teen",
+   "traffic"
+  ],
+  "what": "Police released bodycam footage of the fatal officer-involved shooting of an armed teen following a traffic stop in Mesa."
  }
 ]
