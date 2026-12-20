@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -574,6 +574,20 @@
    "score": 28,
    "story": "sunset-cliffs-missing-swimmer-search",
    "title": "Coast Guard, partners searching for missing swimmer near Sunset Cliffs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "surat-factory-fire-nine-workers",
+   "title": "Tragic Fire Claims Lives of Nine Workers in Surat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "bermuda-origin-british-shipwreck",
+   "title": "Bermuda: 'An island paradise' born from a British shipwreck",
    "us": true
   }
  ],

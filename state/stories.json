@@ -3232,6 +3232,33 @@
   "topic": "Berks women honored by Girl Scouts",
   "us": true
  },
+ "bermuda-origin-british-shipwreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T06:55:56+00:00",
+  "headlines": [
+   "Bermuda: 'An island paradise' born from a British shipwreck"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T06:55:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy1xYW80WEtnSncwOF9lWXl6M2F2WmwxWEZmN2FjVzFXSU1fMkZ5bm1TVWVnUGhscjFCY2lkS2l5eENHNGJRejZBYk1XdjE0WHhJVTFsU2RJMGZNcmZ4d2VidzZiU0hQSTIwNnd3NDZqS1pLeHhrZzM4VGNzNnM1S2Q5ZmpuNWtDLWw2czJEOE43aERoTi1kU2V1dmtkRW1WLUE?oc=5",
+   "published": "2026-12-19T14:00:00+00:00",
+   "title": "Bermuda: 'An island paradise' born from a British shipwreck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy1xYW80WEtnSncwOF9lWXl6M2F2WmwxWEZmN2FjVzFXSU1fMkZ5bm1TVWVnUGhscjFCY2lkS2l5eENHNGJRejZBYk1XdjE0WHhJVTFsU2RJMGZNcmZ4d2VidzZiU0hQSTIwNnd3NDZqS1pLeHhrZzM4VGNzNnM1S2Q5ZmpuNWtDLWw2czJEOE43aERoTi1kU2V1dmtkRW1WLUE?oc=5",
+  "names": [],
+  "one_line": "A historical feature explores how Bermuda's island paradise originated from a British shipwreck.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "BBC"
+  ],
+  "title": "Bermuda: 'An island paradise' born from a British shipwreck",
+  "topic": "Bermuda British shipwreck history",
+  "us": true
+ },
  "bernard-hill-obituary": {
   "alerted": null,
   "big_sent": false,
@@ -17498,44 +17525,6 @@
   "topic": "Local historical column",
   "us": true
  },
- "historical-rescue-never-happened": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -20,
-  "first_seen": "2026-12-12T16:28:02+00:00",
-  "headlines": [
-   "HOLY COW! HISTORY | The rescue that never happened",
-   "South Korea: sunken Sewol ferry pulled up"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T06:48:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DY2ZaWkJnclhmLVh0b18xMFpWeXByb0ttT2RacnhMMGFEaVJMQXRKei1yVDFJYU1rallodDRTTEtpam9BQ2d1NW5EYTBqeFNmQnR2dGx1STFDdGkzRzVwczhlR1dzVUNHdldfMVhnbE5mUk93bVRNXzVwVkVVdw?oc=5",
-   "published": "2026-12-12T20:31:06+00:00",
-   "title": "South Korea: sunken Sewol ferry pulled up"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DY2ZaWkJnclhmLVh0b18xMFpWeXByb0ttT2RacnhMMGFEaVJMQXRKei1yVDFJYU1rallodDRTTEtpam9BQ2d1NW5EYTBqeFNmQnR2dGx1STFDdGkzRzVwczhlR1dzVUNHdldfMVhnbE5mUk93bVRNXzVwVkVVdw?oc=5",
-  "names": [
-   "Sewol"
-  ],
-  "one_line": "The sunken Sewol ferry was raised from the seabed during salvage operations.",
-  "recent": [
-   {
-    "published": "2026-12-12T20:31:06+00:00",
-    "source": "DW.com",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Latrobe Bulletin",
-   "DW.com"
-  ],
-  "title": "South Korea: sunken Sewol ferry pulled up",
-  "topic": "Historical maritime rescue story",
-  "us": true
- },
  "hit-and-run-fatal-collision-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -21190,42 +21179,6 @@
   ],
   "title": "Operation Olivia: Coast Guard rescues ridley turtle off Kakinada coast",
   "topic": "Coast Guard turtle rescue",
-  "us": false
- },
- "kanlaon-volcano-eruption": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T06:48:08+00:00",
-  "brk_score": 20,
-  "eff": -45,
-  "first_seen": "2026-12-13T06:48:08+00:00",
-  "headlines": [
-   "Kanlaon Volcano spews 3,000-meter ash plume in moderately explosive eruption"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T06:48:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemR3X1BFa1dRYjNZWWE4UkFzaVpqWG8wRHFWTHZXdW1mZERqY2NLU0lGa1R0MEU4NUtRMEFNVV9pcG1idHZFN21aMENBZjlmOGpyc3dtYTlkMkZVSTliVWItLThoOHVXYVAyTm1pSzRhXy01bDZzaEJZOUFqcW8tbmdUUS1jRThqZm9qMlBfSl9UTzZhRm85VUg4ckN0dVQtWkNfc09RTQ?oc=5",
-   "published": "2026-12-13T05:51:58+00:00",
-   "title": "Kanlaon Volcano spews 3,000-meter ash plume in moderately explosive eruption"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemR3X1BFa1dRYjNZWWE4UkFzaVpqWG8wRHFWTHZXdW1mZERqY2NLU0lGa1R0MEU4NUtRMEFNVV9pcG1idHZFN21aMENBZjlmOGpyc3dtYTlkMkZVSTliVWItLThoOHVXYVAyTm1pSzRhXy01bDZzaEJZOUFqcW8tbmdUUS1jRThqZm9qMlBfSl9UTzZhRm85VUg4ckN0dVQtWkNfc09RTQ?oc=5",
-  "names": [],
-  "one_line": "Kanlaon Volcano spewed a 3,000-meter ash plume during a moderately explosive eruption.",
-  "recent": [
-   {
-    "published": "2026-12-13T05:51:58+00:00",
-    "source": "DZRH News",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "DZRH News"
-  ],
-  "title": "Kanlaon Volcano spews 3,000-meter ash plume in moderately explosive eruption",
-  "topic": "Kanlaon Volcano ash plume",
   "us": false
  },
  "kansas-murder-accused": {
@@ -39939,6 +39892,39 @@
   ],
   "title": "Supreme Court Upholds Claim for Compensation Under Motor Vehicles Act — Explosion Linked to Earlier Collision.",
   "topic": "Supreme Court vehicle compensation",
+  "us": false
+ },
+ "surat-factory-fire-nine-workers": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T06:55:56+00:00",
+  "headlines": [
+   "Tragic Fire Claims Lives of Nine Workers in Surat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T06:55:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUJJaFFxOVRBLWtCaFN1djA0ZVpyUklQbF9JcmhZaEtISXl0anZiZnJ6cXg2U25sRVRtQS1RWWEzSXZjbmJSbklyUGhfUTMwQmdKMnZrUlBuQ0Fwa0JxYzV0MkU1YkczTDROLVk1SDBXaDFuQnYtSGo2bzFUbXpLbw?oc=5",
+   "published": "2026-12-20T06:45:10+00:00",
+   "title": "Tragic Fire Claims Lives of Nine Workers in Surat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUJJaFFxOVRBLWtCaFN1djA0ZVpyUklQbF9JcmhZaEtISXl0anZiZnJ6cXg2U25sRVRtQS1RWWEzSXZjbmJSbklyUGhfUTMwQmdKMnZrUlBuQ0Fwa0JxYzV0MkU1YkczTDROLVk1SDBXaDFuQnYtSGo2bzFUbXpLbw?oc=5",
+  "names": [],
+  "one_line": "A tragic fire in Surat claimed the lives of nine workers.",
+  "recent": [
+   {
+    "published": "2026-12-20T06:45:10+00:00",
+    "source": "Udaipur Kiran",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Udaipur Kiran"
+  ],
+  "title": "Tragic Fire Claims Lives of Nine Workers in Surat",
+  "topic": "Surat factory fire fatalities",
   "us": false
  },
  "surfing-aging-shane-dorian": {
