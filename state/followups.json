@@ -499,8 +499,8 @@
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQmFHU1ptTjM2MUJyZ2FHUU1jWTBvQnZyQ09IQ1RUaUthXzZzUFd0NkVDcl9hS1Yta25JVTl6X2pPamxWbE5OdkV5bE1xc25PZGtxREZkbnVCSzVuYlQ3c0IwTXp3WGZ2X2F5blFzOURFYXM3dFNCYmVKVTBrdUZndHJ1OGFrMEXSAZQBQVVfeXFMTlgzNmRSS2tOcXR1ZG9BN1Etc1d4Mm1abVJYbHM5OERXV2poWV9FYTBESFpHd0gtTnhiMWZCMzFjZXpZM3AtNU1UR3pCU0ZxYzAySzM3eGxfX2NLSnJKZG9OZ0dsa01kTjVHQW41bHlwMF9Hb0NlcEQ2SEtEaGtoNkFvN0Q3bW1saTFLR2dVYXJxNXBxVQ?oc=5",
-  "next": "Official final casualty report and investigation findings",
-  "next_date": "2026-12-25",
+  "next": "Official inquiry report",
+  "next_date": "2027-01-20",
   "niche": "ENG",
   "one_line": "Rescue operations are hampered by flooding and waterlogged conditions at the Chinakuri coal mine in West Bengal.",
   "topic": "Chinakuri coal mine disaster rescue",
@@ -1434,11 +1434,11 @@
   "first": "2026-12-18T19:36:37+00:00",
   "last_check": "2026-12-19T18:54:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVlJWTdDbWZrb0JLVUNvSmdsaXBsMHJKUGJDODc4ZlFxZGMwMnU2dExmUi1hRFdmQmFVVlQyd1dGSWgyRkpiN01wT0gxVjZkeWpvaTlfdlR5UEU0UnNOVHhEVXlZNGxGdGNQbXNjU2R5ak53bTdIOTN4bXBlN0pnSGd2emVNd0prSjUzcUxQd3VKa01xamRZTzUyN2hwM2JVak1lVDNQdEhsdjNmSFNYLXhoT3pYbWkzYnQ4RGtxcVQ3YkxtM3p4QURwcFMyMEVVQTVEZEs1dHZNbUxJbS1wdHdoRjBuYjI1SVFiMHhn?oc=5",
-  "next": "Repairs and street reopening",
-  "next_date": "2026-12-25",
+  "next": "repair and reopening update",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "A massive sinkhole opened in Sunset Park, Brooklyn, after a water main break, causing building evacuations and road closures.",
-  "topic": "Sunset Park Brooklyn sinkhole",
+  "one_line": "A massive sinkhole opened in Sunset Park, Brooklyn following a water main break, forcing the evacuation of 30 people and 4 buildings.",
+  "topic": "Sunset Park Brooklyn sinkhole water main break",
   "waves": []
  },
  "brooklyn-sunset-park-sinkhole-water-main": {
@@ -2099,6 +2099,18 @@
   "topic": "Powerful Christmas week storm threatens holiday travel",
   "waves": []
  },
+ "christmas-week-winter-storm-travel-threat": {
+  "added": "2026-12-20T05:38:16+00:00",
+  "first": "2026-12-19T18:05:34+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
+  "next": "Updated storm track and snowfall forecasts",
+  "next_date": "2026-12-21",
+  "niche": "WEATHER",
+  "one_line": "A powerful winter storm threatened holiday travel across multiple regions with heavy snow, high winds, and severe weather.",
+  "topic": "Christmas week winter storm travel",
+  "waves": []
+ },
  "cicero-fireworks-explosion-injury": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-16T23:34:06+00:00",
@@ -2164,7 +2176,7 @@
  "congress-aviation-safety-bill": {
   "added": "2026-12-17T10:38:38+00:00",
   "first": "2026-12-17T00:13:41+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnB0Q2dVS3VHTFYwMmdxbjRBMUc4YWtjaE1BdWREV0k5ZXlPSFkyU1lXQXVsM0ZheUQwU0lHM3FvcHVDVDk1SzhqS2h4aFZ4d3dveEVUclBpNDdLdVJ2d3FUdl8zekR0dU0yLXljZ0VsNzVxZW9CU0FOUlBIVlNhaVNSRWZiRzF2OC1GaDNFbUtXT3FERjVlRzRnY1M5Z0hjU0E3bUNEQVZnaW44OTJkS01LUFHSAboBQVVfeXFMTWVRaW5CRS1lQ0F1V00zd1U1LTFNOWZQVGR1dkFjS0J0S3NsY2FVMHM3NTcxeFJXMUx3alpXb2J5ZXZZQ0VfbHpFMF9GY0t0bi1mbm9IbC1JZFRibFlzdXZFeUhVVXdZc3F5aU5Fc0tpdVhXM2paeDU3a3owRlJucFBkVUVmSTdKVFNCSGNCWndvc19OU0paclJFNXRHRDZVZlJ5QVQ2V1FIV01zOUltSTF3bFNUYktUbUlB?oc=5",
   "next": "Presidential signature",
   "next_date": "2026-12-22",
@@ -2554,7 +2566,7 @@
   "next": "NTSB update",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "Dramatic footage captures a sudden plane crash and fiery explosion.",
+  "one_line": "New viral footage captured a dramatic plane crash and subsequent explosion.",
   "topic": "Dramatic plane crash explosion footage",
   "waves": []
  },
@@ -4218,7 +4230,7 @@
  "georgia-town-hall-mayor-kicked-out": {
   "added": "2026-12-15T01:01:21+00:00",
   "first": "2026-12-14T19:43:21+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://youtu.be/JqiRqddhC34",
   "next": "city council meeting",
   "next_date": "2026-12-21",
@@ -4983,14 +4995,24 @@
  "jacky-liang-subway-killing": {
   "added": "2026-12-17T10:09:43+00:00",
   "first": "2026-12-12T17:57:22+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://youtu.be/oRcrHZcisls",
-  "next": "suspect court hearing",
-  "next_date": "2026-12-22",
+  "next": "Further court proceedings or official charges updates",
+  "next_date": "2026-12-23",
   "niche": "SURVIVAL",
   "one_line": "A man who narrowly survived being shoved onto the New York subway tracks during the fatal assault on Jacky Liang gave his first detailed interview.",
   "topic": "NYC subway push survivor speaks",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T05:38:16+00:00",
+    "headline": "Teen girl arrested after Jacky Liang's fatal NYC subway beating released",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFRVbFVtTEdxTE94bVg0Q0tvSWxENFZIY2FLbk9mZmxnbnYyR3hjWWxLS3ZPYlZyNzJpcEgzSFlwakRqWVV0c0p6cmxTYlluVHpXejhoN21ySlJxS19Nd0FDYlFWRDdDcHcyTW1hSlJ5bWRpZHFySmhRZTZZMnNHejNVRmdfODF3VkVFd3BvS1VIYWpKREp5b1VmUkNSQVRHWEJqbw?oc=5",
+    "outlets": 1,
+    "size": 5,
+    "what": "A teenage girl who was previously arrested following the fatal NYC subway beating of Jacky Liang has now been released."
+   }
+  ]
  },
  "jacky-liang-subway-push-survivor": {
   "added": "2026-12-17T16:57:16+00:00",
@@ -5231,11 +5253,11 @@
   "first": "2026-12-19T09:03:28+00:00",
   "last_check": "2026-12-19T22:19:10+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUhjZkZLSm9WR3RNdVNfcTJzZ3ZmYU5DZU1lcEgxemsyZzFWeDFFU0hiSmFzOVMxMDlHYlJlajdxbXRsM1lRdjRVMU5feVFwampYVWhoTWtPaXZpa19CQkdfdVFOdVhUMzRnV3BxWUNMX3plSmJ0VEk1V2FjODN2c3BuOEg4RVIzQlVoaEhNeVhfTm8?oc=5",
-  "next": "Fire service final casualty update",
-  "next_date": "2026-12-21",
+  "next": "official damage assessment",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "An explosion rocked the NIPCO gas plant in Festac Town, Lagos, resulting in several casualties and three people rescued with severe burns.",
-  "topic": "Lagos NIPCO gas plant explosion fire",
+  "one_line": "An explosion at the NIPCO gas plant in Festac Town, Lagos resulted in several casualties and three rescues with burns.",
+  "topic": "Lagos NIPCO gas plant explosion and rescue",
   "waves": []
  },
  "laguardia-air-traffic-controllers-suspended": {
@@ -5634,12 +5656,12 @@
   "added": "2026-12-18T14:04:38+00:00",
   "first": "2026-12-18T08:46:00+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80Z2VCZXNpYXhTdVM4WnllODRFQlljOXNWNGR3bzhwSFJzTHhuSEZEZTNfX3RjdGRUX3hla25waDFFc2t5TGhhSW8xV3pER01DTHR6ZG9FaWRzY21HYmota1h0RjhWZzg1UjhhWlZJQlVQRk0xbjcyR2pKVQ?oc=5",
-  "next": "Identification of victims and survivor accounts",
-  "next_date": "2026-12-23",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGVJanM0MzRFR3lYUnNoTmozTmt4NFY1TUxhS192UjAwN3ZLUlRZUmVZMnQxNVdveFNfc1QxZGtUZ2dkaTA0RGZ1M01jaHpkV0ExMWJiaEZpdjJ0cDJnLU5oM2NKbTY1MzBsSkRfZkJzWkI2T0ZnVGhULTNBZllUQTkwMmQ3dGlUallaZS10VXFHTFlTb3pjVV9KQ0VNbjFWaTlMeGEwUHUwRExLRGYwMnd4OGV2QQ?oc=5",
+  "next": "Search and rescue updates",
+  "next_date": "2026-12-21",
   "niche": "BOAT",
-  "one_line": "The death toll rose to 19, including 9 children, after a migrant boat struck rocks off Italy's Lampedusa Island.",
-  "topic": "Migrant boat shipwreck off Lampedusa kills 19",
+  "one_line": "At least 15 migrants died after a boat carrying them sank near Italy, with 38 survivors rescued.",
+  "topic": "Italy migrant boat shipwreck",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -5657,11 +5679,11 @@
   "first": "2026-12-18T21:27:00+00:00",
   "last_check": "2026-12-20T03:11:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5",
-  "next": "FAA technical incident report",
-  "next_date": "2027-01-20",
+  "next": "FAA incident report",
+  "next_date": "2027-01-19",
   "niche": "FLIGHT",
-  "one_line": "A partial radar failure at SoCal TRACON prompted a 78-minute ground stop at LAX, delaying hundreds of holiday flights.",
-  "topic": "LAX ground stop radar outage",
+  "one_line": "A TRACON radar outage triggered a ground stop at LAX, delaying hundreds of flights before being lifted.",
+  "topic": "LAX radar outage ground stop",
   "waves": []
  },
  "lax-people-mover-delay": {
@@ -7551,6 +7573,18 @@
    }
   ]
  },
+ "nagarahole-wild-elephant-capture": {
+  "added": "2026-12-20T05:38:16+00:00",
+  "first": "2026-12-18T22:30:00+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbFlMT1hsZGFBbTJqclJuUy16bXBPTW4xUUhwaWU1WFNzNjFiX0RhREhuNVBHaGpNaGxxU2N1c2NBcVUzMTJEMWJ5QzRKMGNXblNFZEtVenVER3hDUDlBN0R3QlM0aV9Bc0tOU0ctWjYyTE9fVFRUVzRNMGVKc0h3dk01djBERDI4REVtVnUxbGdPc09HVkZzc1V3UUZ4Wl9YVWdqcE9MVnNZSUJkcmRLSWFWWE9OSHg2c2ZqT3NsOVhrNE1tZHFkWUVTS083MlZwNTdkZ2VNdmF0UQ?oc=5",
+  "next": "Wildlife department health report on captured elephant",
+  "next_date": "2026-12-22",
+  "niche": "ANIMALS",
+  "one_line": "A 16-year-old wild tusker responsible for four deaths in Karnataka was captured in Nagarahole after a 21-hour operation.",
+  "topic": "Nagarahole wild elephant capture",
+  "waves": []
+ },
  "nc12-state-of-emergency": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-14T18:48:08+00:00",
@@ -8749,7 +8783,7 @@
  "palm-beach-learjet-ntsb-preliminary-report": {
   "added": "2026-12-18T14:33:50+00:00",
   "first": "2026-12-17T15:05:28+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
   "next": "NTSB investigative update",
   "next_date": "2027-01-18",
@@ -8784,7 +8818,7 @@
  "passenger-jet-nearly-hits-van-australia-runway": {
   "added": "2026-12-18T14:33:50+00:00",
   "first": "2026-12-18T10:32:13+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1JlTDU2aWNvZFBNWHluRlA3ZWd2UkhwMGwzTU1iVWpteWFfRFdlR3ZPQTZPbkhiMExVZnpVcEVIcjNBaF8tbXZoVUNMV1JIZFdpYVlHRlNrZ0E2OXVxd1k1Z3dUTmdsMEdHcVZlVGpQTHZoODd6OE9oVWFUNl9IMVh1eWswUEN2c2VKNmFQbmtsdk40NU14Y1RTS0o5S3BCLWJKVmNRS2hxVnl1?oc=5",
   "next": "aviation safety board findings",
   "next_date": "2027-01-15",
@@ -8807,7 +8841,7 @@
  "passenger-jet-runway-van-near-miss": {
   "added": "2026-12-18T14:04:38+00:00",
   "first": "2026-12-18T10:32:13+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1JlTDU2aWNvZFBNWHluRlA3ZWd2UkhwMGwzTU1iVWpteWFfRFdlR3ZPQTZPbkhiMExVZnpVcEVIcjNBaF8tbXZoVUNMV1JIZFdpYVlHRlNrZ0E2OXVxd1k1Z3dUTmdsMEdHcVZlVGpQTHZoODd6OE9oVWFUNl9IMVh1eWswUEN2c2VKNmFQbmtsdk40NU14Y1RTS0o5S3BCLWJKVmNRS2hxVnl1?oc=5",
   "next": "Aviation safety authority investigation",
   "next_date": "2027-01-08",
@@ -10098,7 +10132,7 @@
  "tallmadge-plane-emergency-landing": {
   "added": "2026-12-17T09:40:35+00:00",
   "first": "2026-12-16T14:36:09+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWJHRm01ZEZOcVBaMmpmOVBBYVhJY0l4WmRnQTZVclROMjdrYnNmTWFNRlozQUFsT1NNcXFvWGRDanMzSkh3Skp4X2xSbnU1ZFNuaVdNZ0N6U3JNNUNobHhpclJrb1RCZ3lOZ3llSjhyUjBJUjREM0tXcFdBZEREeUt3?oc=5",
   "next": "FAA incident review",
   "next_date": "2027-01-16",
@@ -10236,7 +10270,7 @@
  "tesla-cybertruck-shooting-shield": {
   "added": "2026-12-17T01:16:59+00:00",
   "first": "2026-12-16T20:28:59+00:00",
-  "last_check": "2026-12-18T14:33:50+00:00",
+  "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://youtu.be/wIyX6p0ySO8",
   "niche": "VIRAL",
   "one_line": "Surveillance footage captures a Tesla Cybertruck shielding a father and daughter from dozens of bullets.",
@@ -10672,11 +10706,11 @@
   "first": "2026-12-18T11:01:14+00:00",
   "last_check": "2026-12-19T09:48:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzZycUNGN2trSW9iZzAzVGdlMkhoZFl4Q2R5RndoWlJkTVJEcmpGQndKMmpiYkliQ0dLeVc1eTJ2c3JlTXJXdGd0emt2eTBvekl6VTJGUzlxb01Ma3dZTDR0bUhDZEVoWFZKbS1hTEtYUFZPVGVpUndBQ0JETTA5WW54NG41V28zdFhqbUVMdk1NR2VqRzRFSUJ0SU9qMkRlR2JqZ3F4V3NjQjQ5VVljMTdOTDA3NV9FRngyZHdmb0ZqTTQ2NjZaNTh4cw?oc=5",
-  "next": "storm tracking and flood warnings",
+  "next": "storm tracking updates",
   "next_date": "2026-12-21",
   "niche": "WEATHER",
-  "one_line": "Winter Storm Arabella hits the Pacific Northwest, bringing heavy rain, mountain snow, and high winds across the region.",
-  "topic": "Winter Storm Arabella hits Pacific Northwest",
+  "one_line": "Winter Storm Arabella brought heavy rain, snow, and freezing temperatures across the Pacific Northwest.",
+  "topic": "Winter Storm Arabella Pacific Northwest heavy rain snow",
   "waves": []
  },
  "wrongfully-convicted-men-260m-settlement": {

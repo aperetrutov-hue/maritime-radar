@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 96,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "UN maritime organization pauses Strait of Hormuz ship escort operation after vessel attack"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack in the Black Sea linked to ongoing regional conflict",
+   "title": "Black Sea Tanker Attack: 2 Indians Safe, Return Arranged"
+  },
+  {
+   "conf": 95,
+   "reason": "Analysis of NATO states and Black Sea naval escalation in the Ukraine war",
+   "title": "How Nato states on Black Sea are being drawn into Ukraine war escalation"
   }
  ],
  "items": [
@@ -431,6 +441,69 @@
    "score": 0,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Rajasthan bus-tanker collision in Nagaur kills six, injures more than 30; PM Modi expresses grief",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "taiwan-cga-auctions-chinese-vessel",
+   "title": "CGA auctions off confiscated Chinese vessel in Kaohsiung",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "U.S. Navy gets new attack submarine Arkansas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "US Navy receives 27th Virginia-class submarine Arkansas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "humboldt-submarine-cable",
+   "title": "Humboldt Submarine Cable Connects Chile to Asia-Pacific",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-navy-receives-uss-arkansas",
+   "title": "US Navy receives Virginia-class submarine USS Arkansas amid widening production gap with China",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bengal-mine-disaster-body-retrieved",
+   "title": "Bengal mine disaster: One more body retrieved from shaft",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six Killed, 32 Injured as Tourist Bus Collides Head-On with Tanker in Rajasthan’s Nagaur",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "6 Killed, More Than 20 Injured As Minibus Carrying Wedding Guests Hits Tanker In Rajasthan’s Nagaur",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sonipat-bus-truck-collision",
+   "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat",
    "us": false
   }
  ],

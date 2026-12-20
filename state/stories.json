@@ -1904,44 +1904,6 @@
   "topic": "Stoic USV pre-production",
   "us": true
  },
- "asuka-ii-fire-power-loss": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T05:11:28+00:00",
-  "brk_score": 68,
-  "eff": 12,
-  "first_seen": "2026-12-13T05:11:28+00:00",
-  "headlines": [
-   "Asuka II restores power after fire and cancels its next cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T05:11:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalZEMkFsbGNqU1MtN2txQS1qNkNKdUdPMEJIS3JqakRBekRVekUzZzQ1R19MUjlDc1BEbHNlX252WDdva2tQT1lnODZMM3RIeVYwaGFzNlNGdUlEQWtxUThVdFBpRXFUdWhldlJsc0oyMGlIZUwxVXZZb1Y0NFZITWEySS1XeWtRRWcyVzNJbEVaWFFFcERTelhRVnF2SE0?oc=5",
-   "published": "2026-12-13T04:25:00+00:00",
-   "title": "Asuka II restores power after fire and cancels its next cruise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalZEMkFsbGNqU1MtN2txQS1qNkNKdUdPMEJIS3JqakRBekRVekUzZzQ1R19MUjlDc1BEbHNlX252WDdva2tQT1lnODZMM3RIeVYwaGFzNlNGdUlEQWtxUThVdFBpRXFUdWhldlJsc0oyMGlIZUwxVXZZb1Y0NFZITWEySS1XeWtRRWcyVzNJbEVaWFFFcERTelhRVnF2SE0?oc=5",
-  "names": [
-   "Asuka II"
-  ],
-  "one_line": "The cruise ship Asuka II restored power after experiencing an onboard fire, leading to the cancellation of its upcoming voyage.",
-  "recent": [
-   {
-    "published": "2026-12-13T04:25:00+00:00",
-    "source": "www.razonysaber.com",
-    "trade": false
-   }
-  ],
-  "score": 68,
-  "sources": [
-   "www.razonysaber.com"
-  ],
-  "title": "Asuka II restores power after fire and cancels its next cruise",
-  "topic": "Asuka II cruise ship fire and power loss",
-  "us": false
- },
  "asuka-ii-generator-fire-drifts": {
   "alerted": null,
   "big_sent": false,
@@ -3154,6 +3116,41 @@
   ],
   "title": "Ben Harlow Panto Accident: What Happened and Are the Blackpool Shows Still On?",
   "topic": "Ben Harlow panto stage accident",
+  "us": false
+ },
+ "bengal-mine-disaster-body-retrieved": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T05:38:16+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-20T05:38:16+00:00",
+  "headlines": [
+   "Bengal mine disaster: One more body retrieved from shaft"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T05:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJBcVU4MWg5cHRfLW1penIwQll0bWN6NVlJd256SE9FcFFxdnFscDN5cHBmeWV3NjRGU1lRU2E3RmlTcGZ4ajJuUXJMVjhWNzNmSTJQZkYtWkxmNk1FR19BMlVDT1BybFBIcU55VDZGa2RMY1lFV0xSOWlBbEJaVmhnandhWl9jN2I5X29NYnZpTkt1R3pid2ZjR28tQTFkVDFOQUxZRV9uamRGT1Rj?oc=5",
+   "published": "2026-12-20T05:15:51+00:00",
+   "title": "Bengal mine disaster: One more body retrieved from shaft"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJBcVU4MWg5cHRfLW1penIwQll0bWN6NVlJd256SE9FcFFxdnFscDN5cHBmeWV3NjRGU1lRU2E3RmlTcGZ4ajJuUXJMVjhWNzNmSTJQZkYtWkxmNk1FR19BMlVDT1BybFBIcU55VDZGa2RMY1lFV0xSOWlBbEJaVmhnandhWl9jN2I5X29NYnZpTkt1R3pid2ZjR28tQTFkVDFOQUxZRV9uamRGT1Rj?oc=5",
+  "names": [],
+  "one_line": "Rescue teams retrieved another body from the shaft following a mine disaster in Bengal.",
+  "recent": [
+   {
+    "published": "2026-12-20T05:15:51+00:00",
+    "source": "www.thehawk.in",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "www.thehawk.in"
+  ],
+  "title": "Bengal mine disaster: One more body retrieved from shaft",
+  "topic": "Bengal mine disaster body",
   "us": false
  },
  "berks-couple-straw-purchases": {
@@ -7307,40 +7304,6 @@
   "title": "Crash leaves one dead and shuts down busy Chubbuck intersection",
   "topic": "Fatal Chubbuck intersection crash",
   "us": true
- },
- "ciovo-sunken-yacht-salvage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -11,
-  "first_seen": "2026-12-13T05:11:28+00:00",
-  "headlines": [
-   "Two cranes and more than 20 straps: See how a sunken yacht was pulled out of Čiovo (PHOTO)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T05:11:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmlHRG1USnFTLXVGQ2t4M0UwU3UzcE9QbkxsQWg2Wk9rTnVLckV1UjBZeUN2cTFzUU8yOHFqWmMyUkJGWkpUOE8wZkpoMmQtc1QyNmctOERiRzM3YjVBd2xlWnpzRXZxcjVkQVdyNWNWeFdhVEtDc0pibXVzNEhFblgtOS1fNXhRdDlma3hB?oc=5",
-   "published": "2026-12-12T18:18:10+00:00",
-   "title": "Two cranes and more than 20 straps: See how a sunken yacht was pulled out of Čiovo (PHOTO)"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmlHRG1USnFTLXVGQ2t4M0UwU3UzcE9QbkxsQWg2Wk9rTnVLckV1UjBZeUN2cTFzUU8yOHFqWmMyUkJGWkpUOE8wZkpoMmQtc1QyNmctOERiRzM3YjVBd2xlWnpzRXZxcjVkQVdyNWNWeFdhVEtDc0pibXVzNEhFblgtOS1fNXhRdDlma3hB?oc=5",
-  "names": [],
-  "one_line": "Salvage crews successfully hoisted a sunken yacht out of the water in Ciovo using two cranes and multiple straps.",
-  "recent": [
-   {
-    "published": "2026-12-12T18:18:10+00:00",
-    "source": "Portal.hr",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Portal.hr"
-  ],
-  "title": "Two cranes and more than 20 straps: See how a sunken yacht was pulled out of Čiovo (PHOTO)",
-  "topic": "Sunken yacht salvage in Ciovo",
-  "us": false
  },
  "circassian-dedication-ceremony": {
   "alerted": null,
@@ -13471,7 +13434,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 222,
+    "hours": 223,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.1,
@@ -14587,42 +14550,6 @@
   ],
   "title": "Two Frederick Men Killed, Two Backseat Passengers Seriously Hurt In Violent Crash: Sheriff",
   "topic": "Frederick fatal car crash",
-  "us": true
- },
- "fredericksburg-parking-lot-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T05:11:28+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-13T05:11:28+00:00",
-  "headlines": [
-   "Woman injured after hitting vehicle in parking lot, Fredericksburg VA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T05:11:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjEzU2hxcVl6a2c0TnNzODF4R0MxQ19wQWZtQW55WVMwYWhGbmc3U1BXZDdIUWo3VFpWRzZUVWp3Y2NjOHM0SEJYZnJIRVNGWXdhR2dTVUJJZ0VwNWpsZGFrMFBiQmtKSFJQb1Vfd1FpRWhXeVdFMHNVakZQZUhueExjazVELUJyT3hHb2xDR1RUUlNBMnlzSVRGYlBEUXNMSjBoM0JORm1vcmdnYnpZWmtBR2lTNTZhSnRILXJWb1BocWs?oc=5",
-   "published": "2026-12-12T21:17:22+00:00",
-   "title": "Woman injured after hitting vehicle in parking lot, Fredericksburg VA"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjEzU2hxcVl6a2c0TnNzODF4R0MxQ19wQWZtQW55WVMwYWhGbmc3U1BXZDdIUWo3VFpWRzZUVWp3Y2NjOHM0SEJYZnJIRVNGWXdhR2dTVUJJZ0VwNWpsZGFrMFBiQmtKSFJQb1Vfd1FpRWhXeVdFMHNVakZQZUhueExjazVELUJyT3hHb2xDR1RUUlNBMnlzSVRGYlBEUXNMSjBoM0JORm1vcmdnYnpZWmtBR2lTNTZhSnRILXJWb1BocWs?oc=5",
-  "names": [],
-  "one_line": "A woman was injured following a vehicle collision in a Fredericksburg parking lot.",
-  "recent": [
-   {
-    "published": "2026-12-12T21:17:22+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Woman injured after hitting vehicle in parking lot, Fredericksburg VA",
-  "topic": "Parking lot vehicle crash in Fredericksburg",
   "us": true
  },
  "french-creek-marina-boat-fire": {
@@ -18010,6 +17937,33 @@
   "title": "Howard University student reported missing has been found",
   "topic": "Howard University student found safe",
   "us": true
+ },
+ "humboldt-submarine-cable": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T05:38:16+00:00",
+  "headlines": [
+   "Humboldt Submarine Cable Connects Chile to Asia-Pacific"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T05:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJuTmswUHZmajc0cnVxVjEzWk9rWkhfN3FFWEIyNEotOWlwclhseGhZcUdtZzdjU0k1eF8wa0lWRmJHN2VSQ25abVFJNjc2dGhkbHlRNTA5eVRSc3pjcWZtam1jQm1aSmJ2bFhjNmVjbHRscGpVRGZvelBMTEsyYl9zVlIxV2R4aVZ5azE5V1ZlaS1TTVhVbS1wdG5hZw?oc=5",
+   "published": "2026-12-19T07:06:04+00:00",
+   "title": "Humboldt Submarine Cable Connects Chile to Asia-Pacific"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJuTmswUHZmajc0cnVxVjEzWk9rWkhfN3FFWEIyNEotOWlwclhseGhZcUdtZzdjU0k1eF8wa0lWRmJHN2VSQ25abVFJNjc2dGhkbHlRNTA5eVRSc3pjcWZtam1jQm1aSmJ2bFhjNmVjbHRscGpVRGZvelBMTEsyYl9zVlIxV2R4aVZ5azE5V1ZlaS1TTVhVbS1wdG5hZw?oc=5",
+  "names": [],
+  "one_line": "The Humboldt Submarine Cable project successfully connects Chile to the Asia-Pacific region.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "StratNews Global"
+  ],
+  "title": "Humboldt Submarine Cable Connects Chile to Asia-Pacific",
+  "topic": "Humboldt submarine cable Chile",
+  "us": false
  },
  "huron-east-two-vehicle-crash": {
   "alerted": null,
@@ -27838,23 +27792,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T05:08:48+00:00",
+  "brk_at": "2026-12-20T05:38:16+00:00",
   "brk_score": 15,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Over 20 injured; locals hear screams and rescue passengers trapped inside bus",
-   "4 Killed, 27 Injured As Tourist Bus Returning From Wedding Collides With Tanker On Nagaur-Jodhpur Highway",
    "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
    "4 killed, 27 injured after bus collides with tanker on Rajasthan’s Nagaur-Jodhpur highway; 15 shifted to",
    "Six killed in bus-tanker collision in Rajasthan's Nagaur; PM Modi expresses grief",
-   "Rajasthan bus-tanker collision in Nagaur kills six, injures more than 30; PM Modi expresses grief"
+   "Rajasthan bus-tanker collision in Nagaur kills six, injures more than 30; PM Modi expresses grief",
+   "Six Killed, 32 Injured as Tourist Bus Collides Head-On with Tanker in Rajasthan’s Nagaur",
+   "6 Killed, More Than 20 Injured As Minibus Carrying Wedding Guests Hits Tanker In Rajasthan’s Nagaur"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T05:08:48+00:00",
+  "last_seen": "2026-12-20T05:38:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnQ2aVFTQ2dVeUxTbTZyY1ptbWV6YkJsX0J2Y3NsVU9pNDFSWTZENllGS0I3bHVhYjhpOUttWEVPYzJ5RE1zUV8zRG8tNmR6SjBZVVhqb0gtRDktNlRFbU5vVEdpaUttbzJzMDU1Mk5YaHBLN29Tdk5qYTkyRzU0MmtoSU1XWHM0TzUwc0FCbHNUc0VRR0xSenB6a3pGYTd0dEUyNGpzTTd1aTFlSWRYa0FkbE5kdDlDd2d5ei1YRQ?oc=5",
-   "published": "2026-12-20T05:05:21+00:00",
-   "title": "Rajasthan bus-tanker collision in Nagaur kills six, injures more than 30; PM Modi expresses grief"
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUGp3WHFxazNnbzJsTHh0cVh1WTZlYkozZVRkMVNna3BfOW5aZXp3VVdHemhaMzdmbWQ2dkNtbFp4U05Nb2FKQlMwbDBWcGpDV3JoOHFYMWRhLXdDNjhrTExwQURvMkRKNjBoQUFXU2VPQTVpZ2lGN0JkM3JNSEt3OUZOYlc4bVJYUnJtam53WENoQXB4Ml9uRlcxQWpPNHQxYkJDLVA5aTFJa3JJRW9UalhZc2V3aXBzcGdnZHNEMlctS3pKeEVfLUtqLS1fWENlUEg5dmFYU1RnYTJ6RG9maEt3?oc=5",
+   "published": "2026-12-20T05:37:09+00:00",
+   "title": "Six Killed, 32 Injured as Tourist Bus Collides Head-On with Tanker in Rajasthan’s Nagaur"
   },
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFdRMEI0ZldCRHd5SFZOamxjU1paMDI1ZmRpMzk1djdfelNHeGxLQ2Vnd2J4X2M5bjJlVlFzYWVYZEx4dnhDLVBvcENIY2wxTFpISzZwdTRaLWRoczdQWGt4Z1EyOUg2c05XNXZkVGItNlNPNk00UFJ1WWZYRVlDSnhNSHlXSlpETUZDdDh1aUtac3VDOG1GcHBKWll1cndxcUY4WkU1VDM2ZDZCaEhGa1ZSTFg0RUhYTUNiRUcybmpqY2phRWNiWnBlaG50MHZiSlVYNkkyVGZpcFlUYXZv0gHkAUFVX3lxTE1xd1pJV09ZTkFMVlZnQ29ZMkpZZnJTWkxZNDEwVmowak1pR2tPemh6ZS1pTExUdVU2RmVfelhnd2pCOGl2RktlTjQ4Qi1Qc1BvR0tjNXRZOV9waE0zYXIxazhUNmNfSjBGdTBXdWRCUUxGYUU2MF96czVFU3ZrTmdLTm45T2NtczhaTDFPOG1HLVU4MHo5ZWdRdEdhYjRNbk1ONXZjT0dsV0xZdU54RDE1aVdJczhBRk5BRGp3NzB5N21xMjN6c091M3dXQzdxeHFsZ202VzFZaktxWTVRU0h6eW5BUw?oc=5",
   "names": [],
@@ -27899,6 +27853,16 @@
     "published": "2026-12-20T05:05:21+00:00",
     "source": "Telangana Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T05:37:09+00:00",
+    "source": "Gujarat Samachar",
+    "trade": false
+   },
+   {
+    "published": "2026-12-20T04:16:39+00:00",
+    "source": "ETV Bharat",
+    "trade": false
    }
   ],
   "score": 15,
@@ -27911,7 +27875,8 @@
    "Republic World",
    "ETV Bharat",
    "www.thehawk.in",
-   "Telangana Today"
+   "Telangana Today",
+   "Gujarat Samachar"
   ],
   "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
   "topic": "Tourist bus tanker collision",
@@ -30095,12 +30060,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 184,
+    "hours": 185,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30264
+    "views": 30265
    }
   ]
  },
@@ -32048,12 +32013,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 101,
+    "hours": 102,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 130798
+    "views": 131223
    }
   ]
  },
@@ -36714,12 +36679,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 35,
+    "hours": 36,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 1.5,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 50495
+    "views": 51450
    }
   ]
  },
@@ -38273,6 +38238,41 @@
   ],
   "title": "Somaliland Coast Guard arrests six suspected pirates off Sanaag coast",
   "topic": "Somaliland Coast Guard pirate arrests",
+  "us": false
+ },
+ "sonipat-bus-truck-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T05:38:16+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-20T05:38:16+00:00",
+  "headlines": [
+   "One killed, several injured in bus-truck collision in Haryana's Sonipat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T05:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUMzTG1Da3lGU2lHbGtMWkxJdG9TdlVoeDBDS1hMc2JhU256UnZycDMyWDUtNWxiNEpUNWU3dzRTZC1VVkppeE9pUzV1LUZLcVJUX014YkVEbUdHRGNhNm1fWDFpSXhfVkRkNnJDWkhobXAtT21xeERpbDZGR2tqTnhoTjZJdV9DbVlzeDBWT2kxUVY0RGZxdWZXZTVzdVo4clotYm1GUjBmNHNQTzR5Y251aGlzTHdHTk1pVw?oc=5",
+   "published": "2026-12-20T05:25:52+00:00",
+   "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUMzTG1Da3lGU2lHbGtMWkxJdG9TdlVoeDBDS1hMc2JhU256UnZycDMyWDUtNWxiNEpUNWU3dzRTZC1VVkppeE9pUzV1LUZLcVJUX014YkVEbUdHRGNhNm1fWDFpSXhfVkRkNnJDWkhobXAtT21xeERpbDZGR2tqTnhoTjZJdV9DbVlzeDBWT2kxUVY0RGZxdWZXZTVzdVo4clotYm1GUjBmNHNQTzR5Y251aGlzTHdHTk1pVw?oc=5",
+  "names": [],
+  "one_line": "One person was killed and several others injured in a bus-truck collision in Haryana's Sonipat.",
+  "recent": [
+   {
+    "published": "2026-12-20T05:25:52+00:00",
+    "source": "The Hawk",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Hawk"
+  ],
+  "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat",
+  "topic": "Bus truck collision Sonipat",
   "us": false
  },
  "south-africa-rugby-world-cup": {
@@ -40128,6 +40128,33 @@
   ],
   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
   "topic": "Taiwan vaccine smuggling ring",
+  "us": false
+ },
+ "taiwan-cga-auctions-chinese-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T05:38:16+00:00",
+  "headlines": [
+   "CGA auctions off confiscated Chinese vessel in Kaohsiung"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T05:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0N3JqbWVwcVF2TmdhRGxtSEQ5dHNhTHRILTl5T21US3B2cXgxN2thZjR6R1FDTmxUZlJaQTR5RnFEcEdJSXBIU3JlVGUwamEzaC1PQnRXT3ZvNl9yaGlTOG5lcWxwcllMNWxKbGpRdWh2dVN5NEF3RUdB?oc=5",
+   "published": "2026-12-19T16:00:00+00:00",
+   "title": "CGA auctions off confiscated Chinese vessel in Kaohsiung"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0N3JqbWVwcVF2TmdhRGxtSEQ5dHNhTHRILTl5T21US3B2cXgxN2thZjR6R1FDTmxUZlJaQTR5RnFEcEdJSXBIU3JlVGUwamEzaC1PQnRXT3ZvNl9yaGlTOG5lcWxwcllMNWxKbGpRdWh2dVN5NEF3RUdB?oc=5",
+  "names": [],
+  "one_line": "Taiwan's Coast Guard Administration auctioned off a confiscated Chinese vessel in Kaohsiung.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "Taipei Times"
+  ],
+  "title": "CGA auctions off confiscated Chinese vessel in Kaohsiung",
+  "topic": "CGA auctions confiscated vessel",
   "us": false
  },
  "tallin-christmas-market": {
@@ -43108,10 +43135,13 @@
   "headlines": [
    "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
    "US Navy Receives Its Newest Virginia-Class Nuclear-Powered Submarine Arkansas",
-   "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav"
+   "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav",
+   "U.S. Navy gets new attack submarine Arkansas",
+   "US Navy receives 27th Virginia-class submarine Arkansas",
+   "US Navy receives Virginia-class submarine USS Arkansas amid widening production gap with China"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T20:02:35+00:00",
+  "last_seen": "2026-12-20T05:38:16+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-nav",
    "published": "2026-12-19T19:47:18+00:00",
@@ -43125,21 +43155,24 @@
   "one_line": "The US Navy officially takes delivery of its newest Virginia-class nuclear-powered submarine, the Arkansas.",
   "recent": [
    {
-    "published": "2026-12-19T09:20:59+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
     "published": "2026-12-19T19:47:18+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-19T17:55:00+00:00",
+    "source": "The Times of India",
+    "trade": false
    }
   ],
   "score": 60,
   "sources": [
    "Naval News",
    "Marine Insight",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "The Defence Blog",
+   "The Times of India",
+   "Army Recognition"
   ],
   "title": "US Navy Receives Its Newest Virginia-Class Nuclear-Powered Submarine Arkansas",
   "topic": "Navy receives USS Arkansas",
@@ -43454,12 +43487,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 221,
+    "hours": 222,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 109813
+    "views": 109895
    }
   ]
  },
@@ -43960,42 +43993,6 @@
   "title": "The cruise ship “Viking Sky” is out of danger",
   "topic": "Viking Sky cruise ship safety",
   "us": false
- },
- "vinalhaven-missing-scallop-diver": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T05:11:28+00:00",
-  "brk_score": 58,
-  "eff": 2,
-  "first_seen": "2026-12-13T05:11:28+00:00",
-  "headlines": [
-   "Officials searching for scallop diver who failed to surface near Vinalhaven"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T05:11:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZEJBRDV1dzh6T3cyZGEtb1dDeEJwMTd6S0lSVHNYbWQ1MkhjU1ZuUGtUX3J0Skd6MjBTcUJ3LVR1VXFvMjkwQUpvNThlbEM5ZlZ2VXByRUxReFo1T01yUU9BeXdEYXZiX25hRXN6c0dReDhuNWxPYUZqVVlsVVJLTk1UeTBCQWs5dWFPdGpmaEFCRXd4eWhCQ1ZFU2toenlnTXJHajEwNEFSUzZZRFFJblpiWllNeWsxOFdVWkExS0lyeFc4OVVtVHduVUxNNm9FSjlzcFd6Uks?oc=5",
-   "published": "2026-12-13T00:01:31+00:00",
-   "title": "Officials searching for scallop diver who failed to surface near Vinalhaven"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZEJBRDV1dzh6T3cyZGEtb1dDeEJwMTd6S0lSVHNYbWQ1MkhjU1ZuUGtUX3J0Skd6MjBTcUJ3LVR1VXFvMjkwQUpvNThlbEM5ZlZ2VXByRUxReFo1T01yUU9BeXdEYXZiX25hRXN6c0dReDhuNWxPYUZqVVlsVVJLTk1UeTBCQWs5dWFPdGpmaEFCRXd4eWhCQ1ZFU2toenlnTXJHajEwNEFSUzZZRFFJblpiWllNeWsxOFdVWkExS0lyeFc4OVVtVHduVUxNNm9FSjlzcFd6Uks?oc=5",
-  "names": [],
-  "one_line": "Authorities launched a search operation off the coast of Vinalhaven for a scallop diver who failed to resurface.",
-  "recent": [
-   {
-    "published": "2026-12-13T00:01:31+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 58,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Officials searching for scallop diver who failed to surface near Vinalhaven",
-  "topic": "Search for missing scallop diver near Vinalhaven",
-  "us": true
  },
  "vinalhaven-scallop-diver-missing": {
   "alerted": null,
@@ -46018,12 +46015,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 63,
+    "hours": 64,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
-    "ratio": 1.5,
+    "ratio": 1.6,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 53113
+    "views": 53513
    }
   ]
  },
@@ -46092,21 +46089,21 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 230,
+    "hours": 231,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 92134
+    "views": 92404
    },
    {
     "channel": "Unreal Zone",
-    "hours": 86,
+    "hours": 87,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 66863
+    "views": 66866
    },
    {
     "channel": "Unreal Zone",
@@ -46150,21 +46147,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 158,
+    "hours": 159,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
-    "ratio": 3.4,
+    "ratio": 3.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 168552
+    "views": 168977
    },
    {
     "channel": "Unreal Zone",
-    "hours": 38,
+    "hours": 39,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 90822
+    "views": 90958
    },
    {
     "channel": "Unreal Zone",
@@ -46202,12 +46199,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 159,
+    "hours": 160,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.6,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 343651
+    "views": 345117
    }
   ]
  },
@@ -46232,12 +46229,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 72,
+    "hours": 73,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 9.8,
+    "ratio": 9.9,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 36267
+    "views": 36740
    }
   ]
  },
@@ -46263,12 +46260,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 64,
+    "hours": 65,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 71565
+    "views": 71640
    }
   ]
  },
