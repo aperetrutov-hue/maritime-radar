@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -80,6 +80,20 @@
    "score": 70,
    "story": "cargo-ship-aground-istanbul",
    "title": "10 sailors rescued after a ship ran aground in Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "alaska-cruise-tips-secrets",
+   "title": "Costa Maya Cruise Port Tour: What to Do Without an Excursion",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
    "us": false
   }
  ],
