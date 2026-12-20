@@ -1,5 +1,5 @@
 {
- "ai_calls": 224,
+ "ai_calls": 225,
  "alerts": [],
  "blocked": [
   {
@@ -1320,6 +1320,55 @@
    "score": 45,
    "story": "tonga-cruise-ship-emergency-stop",
    "title": "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cancun-airport-busiest-day",
+   "title": "Cancun International records one of busiest days on heels of extreme weather improvement",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ancient-fish-longevity-discovery",
+   "title": "Scientists Just Discovered This Fish Is as Old as Montana, And Lives Well Over 100 Years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "lancaster-improv-comedy-event",
+   "title": "LNP | LancasterOnline Events - LIP At Large: Improv Comedy at St Peter's Church",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "leonardo-dicaprio-filmography",
+   "title": "Leonardo DiCaprio Movies and TV Shows, Newest First",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "christmas-island-maritime-archives",
+   "title": "Christmas Island Archives",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "columbia-mccords-ferry-road-crash",
+   "title": "Two people killed in three-vehicle crash on McCords Ferry Road, Columbia Police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "columbia-mccords-ferry-road-crash",
+   "title": "Two people dead after three-vehicle crash on McCords Ferry Road, Columbia Police say",
    "us": true
   }
  ],
