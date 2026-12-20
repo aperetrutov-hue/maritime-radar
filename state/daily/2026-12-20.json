@@ -1,5 +1,5 @@
 {
- "ai_calls": 205,
+ "ai_calls": 209,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Pakistani Engineer Among 4 Missing After Red Sea Drone Attack Sinks Ship"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania Says Russia Is Targeting Ships in Black Sea Drone Attacks"
   }
  ],
  "items": [
