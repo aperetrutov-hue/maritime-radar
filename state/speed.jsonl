@@ -23,3 +23,4 @@
 {"key": "lax-radar-outage-ground-stop", "niche": "FLIGHT", "size": 8, "pot": 72, "first": "2026-12-19T02:46:00+00:00", "first_seen": "2026-12-19T08:50:14+00:00", "sent": "2026-12-19T10:27:44+00:00", "lag_h": 7.7}
 {"key": "florida-learjet-crash-investigation", "niche": "FLIGHT", "size": 8, "pot": 82, "first": "2026-12-19T10:46:42+00:00", "first_seen": "2026-12-19T19:53:04+00:00", "sent": "2026-12-19T22:48:31+00:00", "lag_h": 12.0}
 {"key": "bangladesh-gopalganj-madaripur-clashes-7-dead", "niche": "DISASTER", "size": 8, "pot": 57, "first": "2026-12-19T12:50:25+00:00", "first_seen": "2026-12-19T22:48:31+00:00", "sent": "2026-12-20T00:16:16+00:00", "lag_h": 11.4}
+{"key": "laguardia-controllers-suspended-runway-collision", "niche": "FLIGHT", "size": 8, "pot": 68, "first": "2026-12-17T20:59:55+00:00", "first_seen": "2026-12-18T13:06:22+00:00", "sent": "2026-12-20T04:39:24+00:00", "lag_h": 55.7}

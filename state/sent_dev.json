@@ -3584,6 +3584,39 @@
     "recorder",
     "representing",
     "rule"
+   ],
+   [
+    "lawsuit",
+    "legal",
+    "plan",
+    "representing",
+    "team",
+    "victim"
+   ],
+   [
+    "attorney",
+    "criticize",
+    "data",
+    "recorder",
+    "representing",
+    "rule",
+    "sharply"
+   ],
+   [
+    "attorney",
+    "criticize",
+    "data",
+    "recorder",
+    "representing",
+    "rule"
+   ],
+   [
+    "attorney",
+    "criticized",
+    "data",
+    "recorder",
+    "representing",
+    "rule"
    ]
   ],
   "at": "2026-12-19T07:44:15+00:00",
@@ -3593,6 +3626,7 @@
    "florida",
    "greenacres",
    "learjet",
+   "n722bd",
    "palm"
   ],
   "key": "our-learjet60-greenacres",
@@ -4044,5 +4078,31 @@
    "violent"
   ],
   "what": "The death toll rose to seven following violent political clashes between security forces and Awami League activists in Gopalganj and Madaripur."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T04:39:24+00:00",
+  "id": [
+   "laguardia"
+  ],
+  "key": "laguardia-controllers-suspended-runway-collision",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "laguardia"
+  ],
+  "tk": [
+   "collision",
+   "controller",
+   "early",
+   "fired",
+   "incident",
+   "leaving",
+   "runway",
+   "suspended",
+   "traffic"
+  ],
+  "what": "Two LaGuardia air traffic controllers were suspended, not fired, for leaving early before a runway collision incident."
  }
 ]

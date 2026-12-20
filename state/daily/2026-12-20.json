@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 84,
  "alerts": [],
  "blocked": [
   {
@@ -372,12 +372,27 @@
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "4 killed, 27 injured after bus collides with tanker on Rajasthan’s Nagaur-Jodhpur highway; 15 shifted to",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "westside-seattle-crime-report",
+   "title": "Westside Seattle Crime Report",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "florida-learjet-crash-investigation",
-  "bangladesh-gopalganj-madaripur-clashes-7-dead"
+  "bangladesh-gopalganj-madaripur-clashes-7-dead",
+  "laguardia-controllers-suspended-runway-collision"
  ],
  "yt_searches": 0
 }
