@@ -21,6 +21,16 @@
    }
   ]
  },
+ "1880-lake-superior-shipwreck-found": {
+  "added": "2026-12-20T09:13:11+00:00",
+  "first": "2026-12-19T19:23:00+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
+  "niche": "SCIENCE",
+  "one_line": "Explorers discover an intact 1880 shipwreck in surprising condition at the bottom of Lake Superior.",
+  "topic": "1880 Lake Superior shipwreck found",
+  "waves": []
+ },
  "1880-shipwreck-found-lake-superior": {
   "added": "2026-12-19T21:50:01+00:00",
   "first": "2026-12-18T16:01:10+00:00",
@@ -1017,7 +1027,7 @@
    "new-orleans-learjet-crash-steep-spiral-ntsb"
   ],
   "first": "2026-12-17T18:05:19+00:00",
-  "last_check": "2026-12-18T17:50:43+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1lvWk9CNk1yVUZPOHlRa0ZrdkhTRmg0enFsY0UtZjFnR1FIRF9YRzd2ei1SMmhrU1p0ZWo2bVp4clViOHBRdXRPY3lIR0MxSC01cmpBU1h4MVg0U2tvWm9ncmc2SFJETHd4RUhiZnE3QlpIczgxMzJmdTI5ZE9DaXJpLXpWSEt6cVNLUE9WY2lKQQ?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-01",
@@ -1735,8 +1745,8 @@
   "next": "Police report on crash",
   "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "A car slammed into a Missouri home while the driver attempted to flip it back over.",
-  "topic": "Car slams into Missouri home",
+  "one_line": "A car crashed into a Missouri home, after which the driver attempted to flip the vehicle back over.",
+  "topic": "Car crashes into Missouri home",
   "waves": []
  },
  "car-slams-into-missouri-home-driver-flips": {
@@ -2026,8 +2036,8 @@
   "next": "Media network updates",
   "next_date": "2026-12-22",
   "niche": "TECH",
-  "one_line": "China pulled CNN off the air during a broadcast reporting on Nvidia.",
-  "topic": "China pulls CNN off air over Nvidia report",
+  "one_line": "Chinese authorities reportedly pulled CNN off the air during a broadcast covering an Nvidia report.",
+  "topic": "China pulls CNN off air",
   "waves": []
  },
  "china-tied-crypto-web-oklahoma-grid": {
@@ -2274,14 +2284,24 @@
  "congress-overrides-epstein-veto-aviation-bill": {
   "added": "2026-12-18T19:20:24+00:00",
   "first": "2026-12-17T17:45:00+00:00",
-  "last_check": "2026-12-18T20:14:20+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaVNNQ2EtRFdXaWRMOXFmbU9RRkJjR25fWjFVeWR1WlhWMmo5cEl2YkR2UGFTdy1ZV3YtWjNOdEc2UVlmVU9TdFp1VFFoNU5BT1JUbDBDSUJ5TF9QOTBrXzBRdW85VUh5RlhwYnF0OVhrNGFQU0V5TWgyQVRTLUVYUVVqU2JVang0V0gyNWZvTXo4TmQ1em5udlNqVHI2S2pMNEx5dG1mQjRta0pRb1ZmU2NMdEVkTDN0R2VkdA?oc=5",
-  "next": "release of Epstein files",
-  "next_date": "2027-01-02",
+  "next": "Release of the newly mandated Epstein government files",
+  "next_date": "2027-01-15",
   "niche": "OTHER",
   "one_line": "Congress overwhelmingly overrode the presidential veto of the Epstein Transparency Act while passing a major aviation safety bill.",
   "topic": "Congress Overrides Epstein Veto and Passes Aviation Bill",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T09:13:11+00:00",
+    "headline": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+    "outlets": 4,
+    "size": 8,
+    "what": "Congress successfully overrode the presidential veto of the Epstein Transparency Act, passing the records disclosure bill into law."
+   }
+  ]
  },
  "connecticut-i84-fiery-crash": {
   "added": "2026-12-14T11:56:59+00:00",
@@ -3653,7 +3673,7 @@
    "new-orleans-learjet-crash-steep-spiral-ntsb"
   ],
   "first": "2026-12-17T19:10:18+00:00",
-  "last_check": "2026-12-18T20:14:20+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVQyVUhUakNLWmFQNWZUSHFFcXY3Y1hkNE5DdGExN2YzUHpwal94Snp3U0ZYVFB6clgxS2RhRDduUE4wZWEyQnl1NmpDQklqY1lxMDRjQWEwUHJQT2FpUnhlZnNoNWs3bnliVDNNd3l3TzcwUlFnd0dlN1c4Ny1zRkNYT3MwdnVSNmprZVMwUQ?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-19",
@@ -5731,10 +5751,10 @@
   "first": "2026-12-18T21:27:00+00:00",
   "last_check": "2026-12-20T03:11:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5",
-  "next": "FAA technical incident report",
-  "next_date": "2027-01-20",
+  "next": "FAA incident report",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "A radar outage at SoCal TRACON triggered a 78-minute FAA ground stop at LAX, delaying hundreds of flights ahead of the Christmas rush.",
+  "one_line": "A TRACON radar disruption triggered a temporary ground stop at LAX, delaying hundreds of flights before being lifted.",
   "topic": "LAX ground stop radar outage",
   "waves": []
  },
@@ -6392,7 +6412,7 @@
  "learjet-weather-turbulence-ntsb": {
   "added": "2026-12-18T17:01:08+00:00",
   "first": "2026-12-17T18:05:19+00:00",
-  "last_check": "2026-12-18T17:01:08+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43MWVDbVJzd2ZBU0wtd2hOYVNWU3pDd3I2NDdKZHdHYndURkI1ZjFjOXptOWVkanVsNWJzVk5TT1Q1VmstZTZRUUU4cHF6ZGh5ODVScjdWQ0lpd2t0VDNWdkFsQdIBaEFVX3lxTE9zQ1VIN1pScnYzb0xNMGVZaDU3bzhUU0VubEVGUkE0RnVRT1BjeHJCM0g2X1JrX3JwajlocmdZT3U0WmRLSHhuWFRnYnlWTDQxdUJDVE5qem53RmpBQnpYT1U1aGRYN0ZN?oc=5",
   "next": "NTSB preliminary update",
   "next_date": "2027-01-18",
@@ -6415,7 +6435,7 @@
  "learjet-weather-warning-ntsb-report": {
   "added": "2026-12-17T02:44:20+00:00",
   "first": "2026-12-16T21:47:14+00:00",
-  "last_check": "2026-12-18T17:01:08+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZ2WFNCWW0yc1Y4TDR6dEJrNVJ2Q0g5MnEtMVhhLXkxd1hUMDJjRS1KSGN6SmVDOHMycVRDRnBCZHhwVXFzdlRpV3pnSTJVanV2VFFHTVowVkZEZ2h5dWU0TDE2UHc1SzdBc0pLQXp2UnB1VlRhNUxRMXhrMl8zRThhMEdvSUdMV05FVzBmNHVwUjZ3RVBkTUtVMTMxd0hHYnR1U0hFd1JRTUdvdDFZVEZ3UDh5ODFFZjA1UGEzQ2NTdlpLeHlKeGp4aE5wNkxJRGpUWkRrekdjOW44V1pWREN3?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-11-15",
@@ -7112,8 +7132,8 @@
   "next": "Federal updates on investigation",
   "next_date": "2026-12-24",
   "niche": "FLIGHT",
-  "one_line": "Reports suggest a missing American pilot and former Massport employee accused in a hacking case may have fled to Russia.",
-  "topic": "Missing American pilot may have fled to Russia",
+  "one_line": "Reports indicate a missing American pilot and former Massport employee accused in a hacking case may have fled to Russia.",
+  "topic": "Missing American pilot in Russia",
   "waves": [
    {
     "at": "2026-12-19T21:50:01+00:00",
@@ -8949,7 +8969,7 @@
  "pennsylvania-measles-outbreak-deaths": {
   "added": "2026-12-17T11:07:49+00:00",
   "first": "2026-12-16T14:00:00+00:00",
-  "last_check": "2026-12-18T17:01:08+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBicHl2SndxN2tYVWJqMmNsTV9YX25Qb0ViQVRlTVZUU1hwTi1YRE5OU19veWpONXdkMnlRYzNlTDR6QQ?oc=5",
   "next": "CDC update on national measles numbers",
   "next_date": "2026-12-24",
@@ -9334,7 +9354,8 @@
  "rocket-lab-viasat-launch": {
   "added": "2026-12-14T22:36:15+00:00",
   "aka": [
-   "spacex-flight-16-dual-starship-recovery"
+   "spacex-flight-16-dual-starship-recovery",
+   "spacex-starship-booster-kennedy-space-center"
   ],
   "first": "2026-12-14T13:30:00+00:00",
   "last_check": "2026-12-19T22:48:31+00:00",
@@ -9781,6 +9802,18 @@
    }
   ]
  },
+ "simi-valley-southern-california-earthquakes": {
+  "added": "2026-12-20T09:13:11+00:00",
+  "first": "2026-12-19T01:26:55+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdFduV2pib0VaZ3JRblhrR1ExZ19ra0FiR0pRMm5wRHJ6QW8tVGtkQ3pvd01EdWtRdkI3QjV3S1VxS2xzMlN6SG0yaXJ1cnVEUlRQR2Y4Z1A3N2x5a2diOHNsQlc4M2NsS1lhMjNaOUs2b2M?oc=5",
+  "next": "USGS aftershock update",
+  "next_date": "2026-12-22",
+  "niche": "DISASTER",
+  "one_line": "A magnitude 3.6 earthquake and subsequent tremors struck near Simi Valley, rattling Ventura County and parts of Los Angeles.",
+  "topic": "Simi Valley Southern California earthquakes",
+  "waves": []
+ },
  "small-plane-emergency-landing-ventura-school": {
   "added": "2026-12-20T04:10:24+00:00",
   "first": "2026-12-19T11:15:44+00:00",
@@ -9987,11 +10020,11 @@
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-19T09:59:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFFcEk5M3dHYXBLX0oxSGV3RlRBdXZnanE3LXVENndnTUNSSlNlTE5RNkZSenM0OFpPR0R3RHlfWFoxLVVldFdLb29MTXExNUZyWVVBX1RIQ2t2MmNpejN4c1JQWUs4NHk3a2hFdHNUV0FpdXZiSXdLazMtRm9fVXJBUXJ0VDRvX2ZmTV9Qak5RSjVSTnJzSFp6VG4?oc=5",
-  "next": "Flight 16 launch",
+  "next": "Starship Flight 16 launch",
   "next_date": "2026-12-20",
   "niche": "SPACE",
-  "one_line": "SpaceX prepared for Starship Flight 16 in Texas, targeting a historic simultaneous catch of the booster and ship.",
-  "topic": "SpaceX Starship Flight 16 double catch launch",
+  "one_line": "SpaceX prepares for Starship Flight 16 from Starbase Texas, attempting a historic double catch of the booster and ship.",
+  "topic": "SpaceX Starship Flight 16 double catch",
   "waves": []
  },
  "spacex-starship-flight-16-preparations": {
@@ -10125,7 +10158,7 @@
  "spacex-vandenberg-space-force-launch": {
   "added": "2026-12-17T11:48:58+00:00",
   "first": "2026-12-16T08:17:03+00:00",
-  "last_check": "2026-12-18T17:01:08+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5",
   "next": "next space force launch",
   "next_date": "2027-01-15",
@@ -10494,7 +10527,7 @@
  "us-measles-outbreak-death": {
   "added": "2026-12-15T00:03:23+00:00",
   "first": "2026-12-13T21:46:00+00:00",
-  "last_check": "2026-12-18T17:01:08+00:00",
+  "last_check": "2026-12-20T09:13:11+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0h1cEtxRzRYZExXMnBPOW1lTzBKR1BGU1lHQkxieS1jaEpMR0lwYkNiLXFXbDdTcmpKWWZXaTJKU0gxVGNmWHg5TnN5b29SSDVJYnNITmZ2UHYzQnl4RFN0eC1xMzFLcC1XLU5VNUxNRTF1V2NvZDJCOVc3dmhKMXAzdEdnaEFmTnB5SWNwY2RvZ0JoQnYwVFN3Q2hJZkFLM1FYVS15TDV1cnNWa1NV?oc=5",
   "next": "State health department update",
   "next_date": "2026-12-21",
