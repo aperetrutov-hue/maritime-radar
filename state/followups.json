@@ -383,10 +383,10 @@
  "air-traffic-controllers-suspended-laguardia": {
   "added": "2026-12-18T01:52:36+00:00",
   "first": "2026-12-16T20:55:32+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
-  "next": "FAA safety review",
-  "next_date": "2027-01-20",
+  "next": "NTSB preliminary investigation report release",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "Two air traffic controllers are disciplined following an investigation into a LaGuardia Airport runway collision.",
   "topic": "Air traffic controllers suspended LaGuardia crash",
@@ -409,6 +409,15 @@
     "outlets": 8,
     "size": 7,
     "what": "Two air traffic controllers have been officially suspended for 30 days after leaving their shifts early prior to the fatal LaGuardia Airport crash."
+   },
+   {
+    "at": "2026-12-20T19:23:29+00:00",
+    "headline": "LaGuardia controllers suspended 30 days over Air Canada runway collision",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEYyTUhkM01FMGdJVlB4QUNXaTZ1OW5sS1h2aGs4MnNtLXlGZW5GN2luWXptQ0NCeDFYLWRPTDV5MHZKUXkxQnNpT3RONVFpZzBrcmNRSE9xa29SLS1EZEYwUEstLTVMMi05S0JFQXcwQVJSRmQ0NDFDcHBiWlc5Mnp4Z1JkUlBMSTdmRkk1UTI1cExwa21JMUNZaUNPZ2R6alVSQw?oc=5",
+    "outlets": 3,
+    "size": 6,
+    "what": "Two air traffic controllers have been suspended for 30 days for leaving early prior to the LaGuardia runway collision."
    }
   ]
  },
@@ -582,11 +591,11 @@
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11cXpOMlpuLTZ1eWhWRzRLUVN0ZDRSUWxlS0R5R3NnNmpMS1p2dllOWDJKaG1Va1NMOXNjUHlzZGpKWWpEdGlEalF5RUFuc01pbV9NRmRpUDZ5a2h4SU0w?oc=5",
-  "next": "final rescue phase conclusion",
-  "next_date": "2026-12-21",
+  "next": "Final rescue phase results",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Army divers join the rescue operation at the flooded Asansol Chinakuri coal mine in India as bodies are recovered.",
-  "topic": "Army divers join India coal mine rescue after blast",
+  "one_line": "Indian army divers join the search after a coal mine explosion in West Bengal kills 42 people, with eight still missing.",
+  "topic": "Asansol coal mine explosion army divers",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -960,10 +969,10 @@
  "asansol-coal-mine-explosion-death-toll-50": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:32:21+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOREx0OU9PVXp2cXZsbUtjOU0zbDZwdU1mNUV0S2dyX0FXYUI1XzhEd3ZvWjZQT3BDMlZKTXhUVTEyRVVrWDI2U1VZMTBaV24xOHpERVU0cHBxUXRmRURRSTBjRTU3S2xSSnAxdG9mMmZmU05NQUJXdVJfeFJVRTRKQS0tR1RwUXVtc2k3ZHd3?oc=5",
-  "next": "Official inquiry report",
-  "next_date": "2027-01-20",
+  "next": "Conclusion of rescue operations and official inquiry findings",
+  "next_date": "2026-12-28",
   "niche": "ENG",
   "one_line": "The death toll in the Asansol coal mine blast rose to 50 with 35 bodies recovered as 142 rescue teams raced against time.",
   "topic": "Asansol coal mine blast 50 dead",
@@ -976,6 +985,16 @@
     "outlets": 6,
     "size": 6,
     "what": "The death toll from the coal mine explosion in West Bengal, India, has risen to 50 as rescue operations face difficulties."
+   },
+   {
+    "at": "2026-12-20T19:23:29+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "West Bengal mine blast toll reaches 50 as police arrest suspect for destroying CCTV evidence - News Live",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wNzQ0VzV2TEI3ZkVXWUpEelNXWUtWUnd2QjdlWDdfa1drTktFeXhBc2E1WVBENGtjNXBj?oc=5",
+    "outlets": 6,
+    "size": 7,
+    "what": "The death toll in the Asansol coal mine blast has risen to 50 with police arresting a suspect for destroying CCTV evidence."
    }
   ]
  },
@@ -1645,11 +1664,11 @@
   "first": "2026-12-18T19:36:37+00:00",
   "last_check": "2026-12-19T18:54:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
-  "next": "repairs update",
-  "next_date": "2026-12-23",
+  "next": "Street reconstruction completion",
+  "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "A massive sinkhole opens up in Brooklyn's Sunset Park, forcing evacuations and disrupting water service.",
-  "topic": "Sunset Park Brooklyn sinkhole",
+  "one_line": "A massive sinkhole in Sunset Park, Brooklyn, forces the evacuation of 30 people and disrupts water service.",
+  "topic": "Sunset Park Brooklyn massive sinkhole",
   "waves": []
  },
  "brooklyn-sunset-park-sinkhole-water-main": {
@@ -2336,8 +2355,8 @@
   "last_check": "2026-12-20T18:53:58+00:00",
   "link": "https://youtu.be/LrXpt-eKsSQ",
   "niche": "WEATHER",
-  "one_line": "A massive Christmas week storm is expected to bring rain and snow across the northern US.",
-  "topic": "Christmas week storm northern US",
+  "one_line": "A major Christmas week storm is expected to bring rain and snow across the US.",
+  "topic": "Christmas week winter storm",
   "waves": []
  },
  "christmas-week-storm-threatens-travel-35-states": {
@@ -4363,8 +4382,8 @@
   "first": "2026-12-17T13:52:29+00:00",
   "last_check": "2026-12-20T18:53:58+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWlWTW1aQTVYVDRxTWRfQlFjY1JxYTkyUHl0T0VRQ1lTVlp2ZXU1cnlNYnRRU1FacndfQTduSnlDWDUtTzkyOU8wSmsyVi1WZk9OdlJMQldqWEs0WDdXRDROUE5abGhrd0poVm92a3NSODByNXl5Y1B5ZGpZcmtGdVY4S3VNcFJiMVNZcFJ3?oc=5",
-  "next": "Preliminary NTSB accident investigation report",
-  "next_date": "2027-01-05",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "NTSB reports pilots reported ice buildup and turbulence five minutes before a deadly South Florida Learjet crash.",
   "topic": "Florida Learjet ice turbulence NTSB",
@@ -5566,7 +5585,7 @@
  "jensen-huang-affairs-scandal": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-16T03:01:26+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
   "next": "NVIDIA stock market response",
   "next_date": "2026-12-18",
@@ -5974,7 +5993,7 @@
  "lake-superior-150-year-old-shipwreck": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:29:00+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWx3dlpTRmw4QkVzZE53UXRya1QtRFJWQmpmZHZmaDVIUFpjNTV1Z2FzTWVlMUJyN1VtZGdfTkFjYTVmX3h6SUVFUE9aNHpGSFhhNnlLQWRIcVZtdHZpSDBBUlF2Z1psYi1JUUJKMEtUdVFqWmcwaU02Y1cyY216OTc5Q2xHZw?oc=5",
   "next": "Archaeological survey report",
   "next_date": "2027-01-18",
@@ -7162,7 +7181,7 @@
  "lyondellbasell-chemical-plant-fire-texas": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T10:43:30+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFZaTFgzeG01MGU3R2dkT1pvU3ppRnlmc0hZVFVlQmpLbEIzOFlNb3pOUWJfeFVuZE90WjdNTXFwT3hrTjZDMTQzTmFBT1otcHpBYnJMbGRFbTJMd18taVJoUzJTakVhV0JKbFB3WFROTzVpZGVjYWFpUTR4czRzOUo1bS1OcU9QLXp6MVpidlJmNGpqRE12eWI5OHFGc00?oc=5",
   "next": "safety investigation",
   "next_date": "2027-01-18",
@@ -7185,7 +7204,7 @@
  "lyondellbasell-plant-fire-channelview": {
   "added": "2026-12-17T14:09:28+00:00",
   "first": "2026-12-16T19:15:28+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://youtu.be/-sd0I9EuBdE",
   "next": "Official cause and air quality reports",
   "next_date": "2026-12-20",
@@ -7980,7 +7999,7 @@
  "mississippi-plane-crash-no-distress-call": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-18T00:21:00+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -8368,11 +8387,11 @@
   "first": "2026-12-19T21:50:05+00:00",
   "last_check": "2026-12-20T12:58:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
-  "next": "Coast Guard investigation briefing",
-  "next_date": "2026-12-23",
+  "next": "Coast Guard casualty report",
+  "next_date": "2027-01-10",
   "niche": "BOAT",
-  "one_line": "All passengers were miraculously rescued after a New Orleans riverboat sank following a collision with a tanker on the Mississippi River.",
-  "topic": "New Orleans riverboat sinks tanker collision",
+  "one_line": "All passengers were miraculously rescued after a New Orleans riverboat sank following a tanker collision on the Mississippi River.",
+  "topic": "New Orleans riverboat sinks tanker collision Mississippi",
   "waves": []
  },
  "new-orleans-riverboat-tanker-collision": {
@@ -9890,10 +9909,23 @@
   "topic": "Small plane emergency landing Ventura school",
   "waves": []
  },
+ "plane-emergency-landing-ventura-school": {
+  "added": "2026-12-20T19:23:29+00:00",
+  "first": "2026-12-19T11:15:44+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTldfMFphOTRzY2kxMldlZjdNcFhtbDlHTnQ3b2lGeWZnbk40dUJiWWpzaEJwOGthU09kTTVtRjFMQ09HNEFaUEVQcE9vSS0teUlzSmhXS3ZISmxLR1RLNUxLWXlLZHJvZDRpZlJPbXNRSDlGS0xfUFktYzgtakV5aFZZLU5yWndGUEVyN3U4aDRnamNMWV94eUN5NEZ0TU1TdGhuaNIBqgFBVV95cUxPUjB3OGxfMUZGX0NuTGhRNXB3Nll2S0pCMUR5dlZSbEpmbjM0VUlYS2pldUp6WHRnRnpoSGFaX2J0SWJNU2E0a2dPSmRYUXVnelUwdXJTT0pwcjNNdmlYT3JJem9RWTBuVjdlQkNiYVp1NWtYZWNSdk9UYVhNQlFFU0dHeEN6anJFdklxbWVqXzBmVzhXUE5HRlBtMUVHamFIUXB1VmFlOEdwUQ?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-20",
+  "niche": "FLIGHT",
+  "one_line": "A small plane makes an emergency landing on the field of an elementary school in Ventura, California.",
+  "topic": "Small plane lands at Ventura school",
+  "waves": []
+ },
  "plaza-hotel-nyc-close-renovations": {
   "added": "2026-12-20T16:56:55+00:00",
   "aka": [
    "the-plaza-nyc-hotel-close-four-years-renovations",
+   "the-plaza-nyc-hotel-close-renovations",
    "the-plaza-nyc-hotel-closes-renovations"
   ],
   "first": "2026-12-19T23:02:55+00:00",
@@ -10337,14 +10369,25 @@
  "serbia-arms-factory-explosion-death-toll-16": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:55:43+00:00",
-  "last_check": "2026-12-19T16:18:41+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
-  "next": "EU aid disbursement and official sabotage investigation results",
-  "next_date": "2026-12-24",
+  "next": "International investigation findings report",
+  "next_date": "2027-01-10",
   "niche": "ENG",
   "one_line": "The death toll from the Serbia arms factory explosions rose to 16 with over 1,700 injured, as US intelligence suggested Russian spy agency involvement.",
   "topic": "Serbia arms factory explosion 16 dead",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T19:23:29+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "US intelligence has linked Russian spies to the deadly Serbian factory explosions as the death toll reaches 16."
+   }
+  ]
  },
  "serbia-explosives-factory-blast": {
   "added": "2026-12-14T10:00:56+00:00",
@@ -10582,6 +10625,16 @@
   "topic": "Small plane emergency landing Ventura school",
   "waves": []
  },
+ "snowy-weekend-mountain-driving": {
+  "added": "2026-12-20T19:23:29+00:00",
+  "first": "2026-12-19T19:41:58+00:00",
+  "last_check": "2026-12-20T19:23:29+00:00",
+  "link": "https://youtu.be/e4q0C_7u_7A",
+  "niche": "WEATHER",
+  "one_line": "A snowy weekend arrives in the mountains, bringing hazardous winter driving conditions.",
+  "topic": "Mountain snow and winter driving",
+  "waves": []
+ },
  "snowy-weekend-mountain-driving-conditions": {
   "added": "2026-12-20T04:10:24+00:00",
   "first": "2026-12-19T19:46:24+00:00",
@@ -10790,10 +10843,10 @@
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-20T11:29:38+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE5ac213ZzZGNXJDVjNhUmdsLWdwTUZjVC1Ka0hUT21WaUhXTVNLSkxKNVE1WFNpQkxlVnJST1F6TmlYMTBsMHJLOS1hakJKZEdvWU9mU1RHM2gzOVRCRDNyektvQjVvM0JmTzJtaE1LazBlY254aG5SM1A2MGI0TmVuSU5QOTI5Y2JOYUlkSVJMZHUxS05FQ0ZkeFJhazlRaUUyZEpnNNIBtwFBVV95cUxPMWdJb0Zpb1BEWVhtaHZRQ0FoTmFUMmh5SWJGcFRLTlRjMmFYb3dFdS1fTmlaZ2tjS091VzJwNVNwRmRkRjJ4WEIxN0dWLW5FcU9FOHFOM1BaOXptc0hqV254SHkxS3RqcXBJVnUybEFubzdMZW56TjdaOXBmQU1kcGQyVmprajFlbHZGbFl4dkRaMXVfTzFmeE1NeE5zZmtmb1BSd3ZpWlZ5ajBNRlpSMXMzV2Rldzg?oc=5",
-  "next": "Flight 17 schedule",
-  "next_date": "2027-01-15",
+  "next": "Next Starship test flight",
+  "next_date": "2027-02-01",
   "niche": "SPACE",
-  "one_line": "SpaceX prepared for the historic Starship Flight 16 launch in Texas, aiming for a first-ever dual-stage catch.",
+  "one_line": "SpaceX prepares for the historic 16th Starship test flight in Texas, aiming for the first dual-stage catch.",
   "topic": "SpaceX Starship Flight 16 double catch",
   "waves": []
  },

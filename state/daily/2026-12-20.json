@@ -1,5 +1,5 @@
 {
- "ai_calls": 241,
+ "ai_calls": 245,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "This Could be Curtains for the Kerch Bridge"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Energy briefs–growing Iranian drone attacks and oil responds with increases"
   }
  ],
  "items": [

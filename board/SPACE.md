@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 20:53 Vilnius
+# News board — Sun 20 Dec 21:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **74** 🇺🇸 🎥 🟢 open field **SpaceX Flight 16 dual Starship booster recovery** — SpaceX scheduled Flight 16 to attempt the world's first simultaneous catch and recovery of both the Starship and Super Heavy booster.
   - Angle: SpaceX Targets First Simultaneous Starship and Booster Recovery on Flight 16 · Show: animation of dual catch · Next: Flight 16 launch attempt
-  - 3 outlets · first report 33 h ago · YT best: Terminal Value 50 in 16.2h · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
+  - 3 outlets · first report 34 h ago · YT best: Terminal Value 50 in 16.2h · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
 - **72** 🇺🇸 🎥 **SpaceX launches Amazon internet satellites Falcon 9** — SpaceX successfully launches 24 Amazon Leo internet satellites into orbit from Florida on a Falcon 9 rocket.
   - Angle: SpaceX Falcon 9 Launches 24 Amazon Internet Satellites to Orbit from Florida · Show: Falcon 9 rocket launch
   - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
@@ -38,10 +38,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5)
 - **62** 🇺🇸 🎥 **SpaceX Falcon 9 Amazon satellites launch** — SpaceX successfully launched 24 Amazon Leo internet satellites into orbit from Florida on a Falcon 9 rocket.
   - Angle: SpaceX Launches 24 Amazon Internet Satellites On Falcon 9's 30th Flight · Show: rocket launch video · Next: next SpaceX launch mission
-  - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
 - **60** 🎥 **SpaceX Falcon 9 Amazon satellites launch** — SpaceX successfully launched 24 Amazon Leo internet satellites into orbit from Florida on a Falcon 9 rocket's 30th flight.
   - Angle: SpaceX Launches 24 Amazon Internet Satellites to Orbit From Florida on Falcon 9 · Show: Falcon 9 rocket nighttime launch · Next: Next Starlink or Amazon launch
-  - 8 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
+  - 8 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
 - **60** 🇺🇸 📹 **Ursid meteor shower peak** — The Ursid meteor shower reaches its peak overnight on Dec. 21–22 under the glare of a bright moon.
   - Angle: Ursid Meteor Shower Peaks Dec. 21–22 Under Bright Moon: How to Watch · Show: meteor shower simulations · Next: meteor peak
   - 7 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LU05hMlk2d2pLSGRsSV9ZblI3N2I1UkxLRXRZSjRnOFRmLTNPV0xlN1ZETFNUNFVGUmJ0WHJVWV9NMy00dnJwSQ?oc=5)
@@ -53,7 +53,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **52** 📹 **Kenya night sky mysterious object SpaceX** — A mysterious bright object spotted moving across Kenya's night sky sparked an online frenzy before being linked to a SpaceX satellite re-entry.
   - Angle: Mysterious Bright Object Lit Up Kenya’s Night Sky Linked to SpaceX Satellite Re-entry · Show: night sky object footage
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5)
 - **49** 🇺🇸 **Ursid meteor shower peak** — The Ursid meteor shower is set to peak overnight on December 21-22, offering skywatchers a final major celestial show of the year.
   - Angle: How to watch the Ursid meteor shower peak overnight · Show: meteor footage · Next: Meteor shower peak
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5)
