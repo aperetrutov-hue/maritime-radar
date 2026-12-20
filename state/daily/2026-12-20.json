@@ -1,5 +1,5 @@
 {
- "ai_calls": 127,
+ "ai_calls": 128,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Commercial ship finds 3 survivors of US strike on alleged drug boat in Pacific"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to the Russia-Ukraine war involving drone strikes and cargo ships hit in the Black Sea conflict zone.",
+   "title": "Romania shoots down drone over Black Sea after three cargo ships hit in latest escalation"
   }
  ],
  "items": [
@@ -787,6 +792,20 @@
    "score": 15,
    "story": "sunset-cliffs-missing-swimmer-search",
    "title": "Search for missing swimmer at Sunset Cliffs shifts to recovery efforts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six Killed, 32 Injured As Bus And Tanker Collide Head-On In Rajasthan’s Nagaur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "united-states-coast-guard-news",
+   "title": "A1C Ownbey perfroms testing on a gas mask",
    "us": true
   }
  ],
