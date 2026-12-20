@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -344,6 +344,34 @@
    "story": "harbor-pilots-busy-port-feature",
    "title": "Being Harbor Pilots in One of the World’s Busiest Ports",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "flanagan-road-medical-incident",
+   "title": "Male overdose found unresponsive at Streets Ferry Road, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "south-windsor-rollover-crash",
+   "title": "Woman killed in Batote accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
+   "us": false
   }
  ],
  "morning_sent": false,
