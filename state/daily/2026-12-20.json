@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -95,6 +95,55 @@
    "story": "sri-lanka-navy-drug-smuggling-operation",
    "title": "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "florida-keys-motorcycle-gang-arrest",
+   "title": "Pagans Motorcycle Gang Member, Woman Arrested After Florida Keys Traffic Stop Turns Up Guns, Meth And LSD",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-behind-the-scenes-retrospective",
+   "title": "10 Harsh Realities Of Rewatching Titanic, 29 Years Later",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India and Mauritius conduct major operation seizing drugs worth 1050 crore rupees",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "columbus-head-on-collision",
+   "title": "Four hospitalized after head-on collision in West Columbus",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "cpkc-worker-death-investigation",
+   "title": "NTSB investigating death of CPKC worker in Missouri",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "rugby-match-report",
+   "title": "Dobbo, Ruhan hail ‘Robertson Express’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Carnival Sunrise Airlift Unfolds Night Before Miami Return",
+   "us": true
   }
  ],
  "morning_sent": false,

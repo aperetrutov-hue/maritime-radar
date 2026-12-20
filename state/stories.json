@@ -8371,42 +8371,38 @@
   "alerted": "2026-12-07T14:42:03+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-16T22:03:12+00:00",
+  "brk_at": "2026-12-20T00:45:31+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
   "eff": 66,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "USCG medevacs Cunard's Queen Elizabeth crew near Puerto Rico",
    "Coast Guard Medevacs Cruise Ship Crew Member Following Series Of Similar Rescues",
    "USCG medevacs Cunard's ship Queen Elizabeth crew near Puerto Rico",
    "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
    "Coast Guard evacuates passenger suffering suspected heart attack",
-   "Passenger Airlifted From Cruise Ship After Medical Emergency"
+   "Passenger Airlifted From Cruise Ship After Medical Emergency",
+   "Carnival Sunrise Airlift Unfolds Night Before Miami Return"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-16T22:03:12+00:00",
+  "last_seen": "2026-12-20T00:45:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0ZMZ3VYSkNZMEtxS0pYSlNFMGUxdUlMMzF1U1RpOEJEcTMtVWd5WGxlVU50NmdWTzRFM2IyRWtVQWxPMVB2Wl9fZXVXOXJvREk0bWNtYWpXSnBFQThPMmJ0ZXhsdmZfY05vbzJoZ1F0SzhmYV9pRjR5Q3FlTE9LZkdrVG84RDFvRHkzWGgzY3FpbTNZUmNvdmNOTkx5Z2s?oc=5",
-   "published": "2026-12-16T19:10:21+00:00",
-   "title": "Coast Guard evacuates passenger suffering suspected heart attack"
+   "link": "https://www.cruisehive.com/carnival-sunrise-airlift-unfolds-night-before-miami-return/228536",
+   "published": "2026-12-20T00:43:25+00:00",
+   "title": "Carnival Sunrise Airlift Unfolds Night Before Miami Return"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVB1VFhLMU5DelFBV2hlUXVaUWkwWWVzajBEanlLNGQtLW5VMDdrOHByNEx0SGhKck8yVTdTbWZKMGkyS3hVT3VOanlWS1ZLallYN1NVdXRUdmFIYjN5RkNVQVctb2F4T3Nob2NZb29QTlJYRHB6QlQ2a0hzODJDVFZrU3JYMGNFNFpBNFJPNnZiWnBXQkVqRVdSX2NmdFVJYkt0SEZR0gGuAUFVX3lxTE9GY2k2THhSTzhNVGZzSkZUdlpiSDhtNldac05DTEhwYmVrdjQwdXFHclpZUDJOeG10cGZrcUJnZ2U0dnBnd3R5UVo4ajlFZU92dFlnYmQyZ3ZucGZZTVBSQ2JaRzVaRklZZE5SbjJqQVlITmlmbUlmZFZDa193YzU2eWo3OUlhMkU4VlFJQ3c2cm1fajVQMWQySUFzc2NQejcyOTRsYU0wM0psQmp4QQ?oc=5",
   "names": [
    "Star Princess",
-   "Queen Elizabeth"
+   "Queen Elizabeth",
+   "Carnival Sunrise"
   ],
   "one_line": "Video shows the air rescue of a cruise ship passenger near Miami by the Coast Guard.",
   "recent": [
    {
-    "published": "2026-12-16T19:10:21+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T17:22:37+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
+    "published": "2026-12-20T00:43:25+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 85,
@@ -9031,6 +9027,41 @@
   "title": "Colombia, record seizure: submersible carrying 3.5 tonnes of cocaine bound for Costa Rica intercepted",
   "topic": "Submersible cocaine seizure Colombia",
   "us": false
+ },
+ "columbus-head-on-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T00:45:31+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-20T00:45:31+00:00",
+  "headlines": [
+   "Four hospitalized after head-on collision in West Columbus"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T00:45:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcm5FdWRVcjEzOE00RmROSERFS3I5SEZxVm16czg3REwyeEszN0cxUEhRZ1VCNG5JNTg0SHVxMGtDeVVicU1RYXh6eWdITnBGaVFQM1otb3Blc1ctUmNkWDNtN1Fua2xpbjNFeGtINXd3Y3Ita0VHUzd3Y1JhbmdYU002bHdMRXMwS0Q0a00tVUpMdktpSzFENDdFck91YnpwMllVVmlR?oc=5",
+   "published": "2026-12-19T22:39:34+00:00",
+   "title": "Four hospitalized after head-on collision in West Columbus"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcm5FdWRVcjEzOE00RmROSERFS3I5SEZxVm16czg3REwyeEszN0cxUEhRZ1VCNG5JNTg0SHVxMGtDeVVicU1RYXh6eWdITnBGaVFQM1otb3Blc1ctUmNkWDNtN1Fua2xpbjNFeGtINXd3Y3Ita0VHUzd3Y1JhbmdYU002bHdMRXMwS0Q0a00tVUpMdktpSzFENDdFck91YnpwMllVVmlR?oc=5",
+  "names": [],
+  "one_line": "Four people were hospitalized following a head-on vehicle collision in West Columbus.",
+  "recent": [
+   {
+    "published": "2026-12-19T22:39:34+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Four hospitalized after head-on collision in West Columbus",
+  "topic": "West Columbus head-on collision",
+  "us": true
  },
  "comac-rejects-faulty-tanker-claims": {
   "alerted": null,
@@ -9796,6 +9827,41 @@
   "title": "Cozumel fishermen swims 20 miles to summon help for five other crew dumped into choppy sea",
   "topic": "Cozumel fisherman swims to summon help",
   "us": false
+ },
+ "cpkc-worker-death-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T00:45:31+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-20T00:45:31+00:00",
+  "headlines": [
+   "NTSB investigating death of CPKC worker in Missouri"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T00:45:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZXE1N0VXWkVZNFIzU3hCR1hBdVhwMFFwb3Y0VTBlWjJLdXc0TDNlVmkwanB6UGZEWFFWR3Q0MHN0elRvdTFGNm1nV3pYTkJSQjI5UGRzRU11Nm80WmpaNG1fZ0RIaVJ1X0ROWXExTDB3ZUJHWlFPbE1VaFFnRDZKbHk2dWE4QUFRcjAtckdoWTE4cWRiVHVKeVhPWWZDYWxpOTIxQXc1bDdBVERoQ1JxYjVB?oc=5",
+   "published": "2026-12-19T21:45:44+00:00",
+   "title": "NTSB investigating death of CPKC worker in Missouri"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZXE1N0VXWkVZNFIzU3hCR1hBdVhwMFFwb3Y0VTBlWjJLdXc0TDNlVmkwanB6UGZEWFFWR3Q0MHN0elRvdTFGNm1nV3pYTkJSQjI5UGRzRU11Nm80WmpaNG1fZ0RIaVJ1X0ROWXExTDB3ZUJHWlFPbE1VaFFnRDZKbHk2dWE4QUFRcjAtckdoWTE4cWRiVHVKeVhPWWZDYWxpOTIxQXc1bDdBVERoQ1JxYjVB?oc=5",
+  "names": [],
+  "one_line": "The NTSB is investigating the death of a CPKC worker in Missouri.",
+  "recent": [
+   {
+    "published": "2026-12-19T21:45:44+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "NTSB investigating death of CPKC worker in Missouri",
+  "topic": "NTSB worker death investigation",
+  "us": true
  },
  "cruise-balcony-fall-incident": {
   "alerted": null,
@@ -13547,12 +13613,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 218,
+    "hours": 219,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.1,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72413
+    "views": 72420
    }
   ]
  },
@@ -13993,6 +14059,39 @@
   ],
   "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical",
   "topic": "Florida highway pileup and fire",
+  "us": true
+ },
+ "florida-keys-motorcycle-gang-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T00:45:31+00:00",
+  "headlines": [
+   "Pagans Motorcycle Gang Member, Woman Arrested After Florida Keys Traffic Stop Turns Up Guns, Meth And LSD"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T00:45:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVUs1RkpWVHVaRlhwT2xORzdGRXdJS3ZQUHhISVh5cmJ2NEtueERUbkVaSndicU9NWXRjd2REcmZWckJVb2FsdkUxT29EekFQenQ4aVR6RFVpNFhsbEprY0xWMkdPVmczQV9fVktzbGdRTHFXQ0hwMEE3ZnBManYwRGRJSmRkc1dQazlKZjBJQ2tXY1pPRklzTWt2NFhFYzRzZmM3d0FCcFR0SjYxYl94U1ZLa1RxNHlBc292cnQ4eHQ4NUJ5bGJpTjZodkpyRTY3MWp2OXlacE5Nb0c0UnNuYks5dFVzOEhXVU4wWDcwcWhueFh4anVRQmJhRGdDaDBW?oc=5",
+   "published": "2026-12-19T17:29:37+00:00",
+   "title": "Pagans Motorcycle Gang Member, Woman Arrested After Florida Keys Traffic Stop Turns Up Guns, Meth And LSD"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVUs1RkpWVHVaRlhwT2xORzdGRXdJS3ZQUHhISVh5cmJ2NEtueERUbkVaSndicU9NWXRjd2REcmZWckJVb2FsdkUxT29EekFQenQ4aVR6RFVpNFhsbEprY0xWMkdPVmczQV9fVktzbGdRTHFXQ0hwMEE3ZnBManYwRGRJSmRkc1dQazlKZjBJQ2tXY1pPRklzTWt2NFhFYzRzZmM3d0FCcFR0SjYxYl94U1ZLa1RxNHlBc292cnQ4eHQ4NUJ5bGJpTjZodkpyRTY3MWp2OXlacE5Nb0c0UnNuYks5dFVzOEhXVU4wWDcwcWhueFh4anVRQmJhRGdDaDBW?oc=5",
+  "names": [],
+  "one_line": "A motorcycle gang member and a woman were arrested during a traffic stop in the Florida Keys.",
+  "recent": [
+   {
+    "published": "2026-12-19T17:29:37+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Pagans Motorcycle Gang Member, Woman Arrested After Florida Keys Traffic Stop Turns Up Guns, Meth And LSD",
+  "topic": "Florida Keys traffic stop arrests",
   "us": true
  },
  "florida-learjet-crash-report": {
@@ -25364,15 +25463,15 @@
   "eff": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
-   "Indian Navys INS Ikshak Seizes 360 Kg Crystal Meth Worth Over ₹500 Crore In Joint Anti-Drug Operation Off",
    "Indian Navy Intercepts Drug Vessel off Mauritius; 4 Pakistanis Aboard",
    "INS Ikshak and P-8I aircraft help Mauritius record biggest maritime Crystal Meth bust in Indian Ocean",
    "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
    "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore",
-   "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean"
+   "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean",
+   "India and Mauritius conduct major operation seizing drugs worth 1050 crore rupees"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T15:39:21+00:00",
+  "last_seen": "2026-12-20T00:45:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2NNNFlzUGxQd2NqZXdVcHBBaGNOTllhMG9xTmh3bmZRVGRhZTJQdVdZYnF0UzRQRTctVzZ1clZPdnlYcnVBLVo3NEFUYW0wMXdBcl9Sa3lObUhjWXVPcmF6dTRacVYwbGJCLTVTSU9NNFcxNUFycV9Nc1g2RHVTbXZlOGtsR0QtcExLQVQtNGZEb0U2NFVrSkJBYXVYeE0?oc=5",
    "published": "2026-12-19T15:24:24+00:00",
@@ -25384,81 +25483,6 @@
   ],
   "one_line": "India and Mauritius intercept a boat with foreign nationals carrying a massive drug haul using naval assets.",
   "recent": [
-   {
-    "published": "2026-12-19T04:17:01+00:00",
-    "source": "The Economic Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T03:50:08+00:00",
-    "source": "Newswire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T04:38:25+00:00",
-    "source": "The New Indian Express",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T06:13:07+00:00",
-    "source": "The Assam Tribune",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T07:17:30+00:00",
-    "source": "Outlook India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T09:05:52+00:00",
-    "source": "India News Network",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T08:31:13+00:00",
-    "source": "India News Network",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T08:47:37+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T08:37:08+00:00",
-    "source": "Swarajya",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T08:58:34+00:00",
-    "source": "Indian Masterminds",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T06:12:30+00:00",
-    "source": "Bold News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T09:41:13+00:00",
-    "source": "Free Press Journal",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T11:10:18+00:00",
-    "source": "prameyanews.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T05:24:40+00:00",
-    "source": "Dainik Jagran MP CG",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T12:37:11+00:00",
-    "source": "INDToday",
-    "trade": false
-   },
    {
     "published": "2026-12-19T15:24:24+00:00",
     "source": "The 420.in",
@@ -25491,7 +25515,8 @@
    "prameyanews.com",
    "Dainik Jagran MP CG",
    "INDToday",
-   "The 420.in"
+   "The 420.in",
+   "Zoom News"
   ],
   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
   "topic": "Indian Navy crystal meth seizure",
@@ -30271,7 +30296,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 179,
+    "hours": 180,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -32224,12 +32249,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 96,
+    "hours": 97,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.0,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 128468
+    "views": 128926
    }
   ]
  },
@@ -35448,6 +35473,39 @@
   "topic": "Royal Princess world cruise",
   "us": true
  },
+ "rugby-match-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T00:45:31+00:00",
+  "headlines": [
+   "Dobbo, Ruhan hail ‘Robertson Express’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T00:45:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DaFR6NVpXanpqTkd5ZkNJTUV0blIxSHZyUzZadkFCRjMtaWR0Q2NidXJ0eUtSc1dPVVo5dDBHTTFGcWtyOGNZRHphNTJNY1BzTmlRYzhtSFN5UzN5blpRREt0TnYzSGF3RloySUh0eWhxQQ?oc=5",
+   "published": "2026-12-19T18:16:29+00:00",
+   "title": "Dobbo, Ruhan hail ‘Robertson Express’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DaFR6NVpXanpqTkd5ZkNJTUV0blIxSHZyUzZadkFCRjMtaWR0Q2NidXJ0eUtSc1dPVVo5dDBHTTFGcWtyOGNZRHphNTJNY1BzTmlRYzhtSFN5UzN5blpRREt0TnYzSGF3RloySUh0eWhxQQ?oc=5",
+  "names": [],
+  "one_line": "Rugby players comment on the Robertson Express performance.",
+  "recent": [
+   {
+    "published": "2026-12-19T18:16:29+00:00",
+    "source": "SA Rugby magazine",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "SA Rugby magazine"
+  ],
+  "title": "Dobbo, Ruhan hail ‘Robertson Express’",
+  "topic": "Rugby match commentary",
+  "us": false
+ },
  "russia-nuclear-icebreaker-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -36850,12 +36908,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 30,
+    "hours": 31,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 1.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 43889
+    "views": 45486
    }
   ]
  },
@@ -41190,14 +41248,15 @@
   "breaking": false,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "Titanic After 29 Years: Behind-the-Scenes Secrets, Cast Choices, On-Set Chaos and 11 Oscar Wins"
+   "Titanic After 29 Years: Behind-the-Scenes Secrets, Cast Choices, On-Set Chaos and 11 Oscar Wins",
+   "10 Harsh Realities Of Rewatching Titanic, 29 Years Later"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T11:55:32+00:00",
+  "last_seen": "2026-12-20T00:45:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUdwRGhUQ3lSOVdPcWItb1ZWempJdnQtb2NpNWxIcVdBMXJLOXFBQnBkeFg1MDMySGhXVGhTaDhldzJMa29TR1gyQVl0c1FpOVZtektlUXU4dGJZOXlhb2hDLWI4STlDb2U5cmNDQVhkQ3lGeHdZRzBiWGtqVGhtMXhWQXQ4YmZmYnB2d0lUTTJINzFreGJXenJ3alE5UUd6aFI5WTFsYnROT0RUc09Vd2dOMzJnUW15R3F5aGN2WGZHZw?oc=5",
-   "published": "2026-12-19T11:20:07+00:00",
-   "title": "Titanic After 29 Years: Behind-the-Scenes Secrets, Cast Choices, On-Set Chaos and 11 Oscar Wins"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43ekZ1VzltTWxwR1c3a0pYTXBnSVlpeDFKR1Jpb1BXSmhiVWRNNDBHcFhUN2k4YmtpWGoyZWs3YWFkVDFZb0hLY2FsTThYZjNYTWhaYU12b0ZtU0gwSXQ4OF8ybUxpU2tJRUs3Ykt3?oc=5",
+   "published": "2026-12-20T00:15:00+00:00",
+   "title": "10 Harsh Realities Of Rewatching Titanic, 29 Years Later"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUdwRGhUQ3lSOVdPcWItb1ZWempJdnQtb2NpNWxIcVdBMXJLOXFBQnBkeFg1MDMySGhXVGhTaDhldzJMa29TR1gyQVl0c1FpOVZtektlUXU4dGJZOXlhb2hDLWI4STlDb2U5cmNDQVhkQ3lGeHdZRzBiWGtqVGhtMXhWQXQ4YmZmYnB2d0lUTTJINzFreGJXenJ3alE5UUd6aFI5WTFsYnROT0RUc09Vd2dOMzJnUW15R3F5aGN2WGZHZw?oc=5",
   "names": [
@@ -41206,14 +41265,15 @@
   "one_line": "A look back at behind-the-scenes secrets and history of the movie Titanic.",
   "recent": [
    {
-    "published": "2026-12-19T11:20:07+00:00",
-    "source": "KarloBag.eu",
+    "published": "2026-12-20T00:15:00+00:00",
+    "source": "ScreenRant",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "KarloBag.eu"
+   "KarloBag.eu",
+   "ScreenRant"
   ],
   "title": "Titanic After 29 Years: Behind-the-Scenes Secrets, Cast Choices, On-Set Chaos and 11 Oscar Wins",
   "topic": "Titanic film retrospective",
@@ -43649,12 +43709,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 217,
+    "hours": 218,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
-    "ratio": 5.8,
+    "ratio": 5.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 109222
+    "views": 109419
    }
   ]
  },
@@ -46145,12 +46205,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 58,
+    "hours": 59,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 51777
+    "views": 51965
    }
   ]
  },
@@ -46219,7 +46279,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 225,
+    "hours": 226,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
@@ -46228,12 +46288,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 81,
+    "hours": 82,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 66515
+    "views": 66577
    },
    {
     "channel": "Unreal Zone",
@@ -46277,21 +46337,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 153,
+    "hours": 154,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 165883
+    "views": 166360
    },
    {
     "channel": "Unreal Zone",
-    "hours": 33,
+    "hours": 34,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 88899
+    "views": 89489
    },
    {
     "channel": "Unreal Zone",
@@ -46329,12 +46389,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 154,
+    "hours": 155,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.5,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 336758
+    "views": 338076
    }
   ]
  },
@@ -46359,12 +46419,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 67,
+    "hours": 68,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 9.0,
+    "ratio": 9.1,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 33289
+    "views": 33827
    }
   ]
  },
@@ -46390,12 +46450,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 59,
+    "hours": 60,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 71074
+    "views": 71187
    }
   ]
  },

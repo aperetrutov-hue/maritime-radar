@@ -1,11 +1,11 @@
-# News board — Sun 20 Dec 02:16 Vilnius
+# News board — Sun 20 Dec 02:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MYSTERY
 - **61** 🇺🇸 **Supreme Court memo on Dobbs leak probe** — A secret Supreme Court memo revealed a tense standoff with the Justice Department over the Dobbs leak inquiry.
   - Angle: Secret Supreme Court Memo Exposes Standoff With DOJ Over Dobbs Leak · Show: document photos · Next: Congressional or judicial committee response
-  - 3 outlets · first report 46 min ago · [news](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
+  - 3 outlets · first report 1 h ago · [news](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
 - **56** 🇺🇸 📹 **Mysterious object spotted near Sun and Chicago** — Pilots spot a mysterious large object in the sky over Chicago while NASA images capture an anomaly near the Sun.
   - Angle: Pilots report mysterious large object in the sky over Chicago and near Sun · Show: SOHO NASA images · Next: Official agency explanation
   - 11 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
@@ -14,13 +14,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **52** 📹 **Mysterious object spotted near Sun Chicago Kenya** — NASA images and pilot reports captured a mysterious large object in the sky over Chicago, Kenya, and near the Sun before it vanished.
   - Angle: Pilots and NASA Cameras Spot Mysterious Large Object in the Sky · Show: NASA and sky footage
-  - 7 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **51** 🇺🇸 **Southwest pilots mystery object Chicago Midway** — Southwest pilots spotted a mysterious large object in the sky near Chicago Midway Airport.
   - Angle: Southwest Pilots Report Mystery Object Near Chicago Midway · Show: photos · Next: FAA statement on object
-  - 10 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
+  - 10 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **47** 🇺🇸 **Southwest pilots mystery object Chicago Midway** — Southwest Airlines pilots reported spotting a mysterious, large object in the sky near Chicago Midway airport.
   - Angle: Southwest Pilots Report Mysterious Large Object in the Sky Near Chicago Midway · Show: flight path map · Next: FAA investigation findings
-  - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5)
+  - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5)
 - **41** 📹 **Guru Randhawa Punjab residence shooting** — Unidentified men opened fire at the ancestral home of Punjabi singer Guru Randhawa in Gurdaspur, with police recovering four empty cartridges.
   - Angle: Gunshots Fired at Punjabi Singer Guru Randhawa's Residence in Gurdaspur · Show: police forensic investigation at home · Next: Police suspect identification update
   - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZW9EczZkcXRpUk5oaGRGUHg2NVFjM01CX21XVVVpOEdxbTBURGI3ZlY3cncta2pnTHFfZ1pmWDNLeFNFNDNJak13cmdiNFZmTWdlWFhFY04xM3VuR2M5WjZ5ZjdESWUtOHE3T0Z3S0toeGR0QjRKbE5JOHNicWhDcTZjaVFKWjUzZmwwN2NEMnp5aVA2aHpaZExRUjlQZjN6Tk92WFlSSDhFSkZjalJEaDNFZ09jd2tFSEpuNmx1RjZvRk9laC1qWHhObkhkUmoyc2VPUkVxdmwzcjc2UUJrVnNpeE9GSFJEbDE5YnpGTWFXdUdFNnNzaTNzUUxSSzA?oc=5)
