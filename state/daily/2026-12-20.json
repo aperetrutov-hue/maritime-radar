@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -144,6 +144,27 @@
    "story": "coast-guard-medevac-cruise-ship",
    "title": "Carnival Sunrise Airlift Unfolds Night Before Miami Return",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "karnataka-crusher-unit-tyre-theft",
+   "title": "Karnataka: 12 injured in head-on collision between KSRTC bus and tempo traveller in Hassan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "canterbury-jetboat-flip",
+   "title": "One person dead after jetboat flipped in Canterbury; four in hospital",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+   "us": false
   }
  ],
  "morning_sent": false,
