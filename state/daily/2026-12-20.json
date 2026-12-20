@@ -1,5 +1,5 @@
 {
- "ai_calls": 117,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,16 @@
    "conf": 95,
    "reason": "Analysis of NATO states and Black Sea naval escalation in the Ukraine war",
    "title": "How Nato states on Black Sea are being drawn into Ukraine war escalation"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Commercial ship finds 3 survivors of US strike on alleged drug boat in Pacific"
   }
  ],
  "items": [
@@ -609,6 +619,167 @@
    "score": 15,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Four more bodies recovered off Lampedusa island after migrant shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Migrant death toll in Italy shipwreck rises to 17, all women and children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Children among 16 migrants killed in deadly Lampedusa shipwreck | Daily Sabah",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck off Lampedusa: More Bodies Recovered, Death Toll Rises to 17",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa shipwreck death toll rises to 19",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa Shipwreck Death Toll Reaches 19 Including Nine Children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa Shipwreck Death Toll Reaches 19 as Rescuers Recover Bodies",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At Least 9 Children Among 19 Dead in Migrant Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Three more migrant bodies recovered off Italy’s Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll in Lampedusa shipwreck rises to 19",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck Off Lampedusa Kills 19 People, Including Nine Children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck off Lampedusa kills 19 migrants, including nine children",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Recovers $54 Million in Meth From Boat Off Mauritius",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Search ongoing for body of missing man off Sunset Cliffs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "kenya-meth-trafficking-conviction",
+   "title": "Six Iranians convicted in Sh8.2 billion methamphetamine trafficking case",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy assists Mauritius in anti-narcotics operation, 360 kg crystal meth worth over Rs 500 crore seized",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy, Mauritius Coast Guard seize 360 kg crystal meth worth over Rs 500 crore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Mauritius drug haul: Indian Navy helps seize ₹1,050 crore meth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy assists Mauritius National Coast Guard in anti-narcotics operation off Mauritius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Indian Navy Scores Major Success: Drugs Worth 1,050 Crore Seized in Indian Ocean, Nine Foreign Nationals Detained",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Mauritius Drug Seizure: Massive 360 Kg Haul, Stunning Catch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "gwadar-liquor-consignment-seizure",
+   "title": "Pakistan Navy seizes large liquor consignment in Gwadar operation",
    "us": false
   }
  ],
