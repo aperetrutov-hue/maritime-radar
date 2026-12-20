@@ -1,11 +1,8 @@
-# News board — Sun 20 Dec 07:38 Vilnius
+# News board — Sun 20 Dec 08:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **72** 🇺🇸 🎥 **1880 shipwreck found in Lake Superior** — Explorers discovered the 1880 shipwreck of the Tom Boy intact in Lake Superior.
-  - Angle: 1880 Shipwreck Found Intact at the Bottom of Lake Superior · Show: sonar and underwater shipwreck footage · Next: Expedition artifact recovery report
-  - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
 - **72** 🇺🇸 🎥 **Drone video firefighters rescue woman dog** — Drone video captured firefighters rescuing a woman and her dog from fast-moving flames.
   - Angle: Drone Video Captures Dramatic Firefighter Rescue of Woman and Dog From Flames · Show: drone rescue footage
   - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRDTmpULWVuYUlpbzc1bXpkbFZ6MnpEVjFCRFd2bnZ5a0ZWa255U2tnTjZ6d3h2em1HdTZiWlZoOVhjWkJEZ012dnJid1BIOUlrMjlUV0Z2a1FoUzRpQU9LbUFQSnZIUGRmM211UW9Md0h5b3RWc2VKOERndWpTUFRmS3BHQVJFQS1BUw?oc=5)
@@ -26,13 +23,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxONGptd2lsek5kd3I3azJlQ1oyQUJZMFB6R2x0UzJXVUVQNEVxLTlReFJyLVZLM0NDZ3hUQ2FWTGRIR3dUeTJWRWlXSl9GdUpaQk1XUFNoY3ZmMVB4NkVacXZpc01ualVCclhMVjE4LVBjZ3drR3UzU2ZCWTlBdm9KY1Q2eHhXZmU0THVQZ2t5NFBJRmxjckVhUFZGZTNLcXA5aHBha3JNTEdUbGVsYWhxVmtBX21IWWpGUFpRRDhybVl3YXFaRXZ2TDd1Yw?oc=5)
 - **49** 🇺🇸 **Sia awards Survivor 51 castaway** — Singer Sia awards Survivor 51 castaway Ori Jean-Charles $100,000.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: photos of castaway
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+- **49** 🇺🇸 **Sia awards Survivor 51 castaway** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000 following the show's finale.
+  - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: show photos
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **44** 🇺🇸 📹 **St Gabriel Mississippi River boat rescue** — A tugboat crew pulled a man to safety after his boat sank in the Mississippi River near St. Gabriel, Louisiana.
   - Angle: Tugboat Crew Rescues Man After Boat Sinks in Mississippi River · Show: rescue scene video
   - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5)
 - **43** 🇺🇸 **Sia awards Survivor 51 castaway $100,000** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000 after the finale.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: show photos
-  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **43** 🇺🇸 **Sia awards Survivor 51 castaway** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000 following the show's finale.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: Survivor show photos
-  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)

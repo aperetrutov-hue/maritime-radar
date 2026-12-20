@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -525,6 +525,20 @@
    "score": 80,
    "story": "ponza-hydrofoil-crashes-into-rocks",
    "title": "The Rigel hydrofoil crashes into the Scoglio Rosso reef and sinks in Ponza",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Four killed, 27 injured as bus carrying wedding guests collides with tanker on Rajasthan's Nagaur-Jodhpur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Rajasthan: 6 dead as mini bus collides with trailer in Nagaur, PM expresses grief",
    "us": false
   }
  ],
