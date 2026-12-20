@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -63,6 +63,20 @@
    "story": "turkish-coast-guard-rescues-asylum-seekers-dec-2026",
    "title": "Turkish coast guard rescues 63 asylum seekers",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "zenobia-wreck-cyprus-lorries",
+   "title": "Inside the Zenobia wreck: 108 lorries beneath the waters of Cyprus",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 42,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
+   "us": true
   }
  ],
  "morning_sent": false,
