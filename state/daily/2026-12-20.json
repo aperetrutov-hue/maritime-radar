@@ -1,5 +1,5 @@
 {
- "ai_calls": 259,
+ "ai_calls": 263,
  "alerts": [],
  "blocked": [
   {
@@ -234,7 +234,7 @@
   },
   {
    "conf": 100,
-   "reason": "Oil tankers struck by drones in Iraq, a direct attack in a conflict zone.",
+   "reason": "Drone strike targeting oil tankers at an Iraqi port during regional conflict.",
    "title": "Two oil tankers struck by drone at Iraq’s Basra ports, say sources"
   }
  ],
@@ -1529,30 +1529,44 @@
   },
   {
    "breaking": false,
-   "score": 45,
+   "score": 30,
    "story": "seaspan-longest-canadian-naval-vessel",
    "title": "Seaspan Hosts Naming Ceremony for the Longest Naval Vessel Built in Canada",
    "us": true
   },
   {
    "breaking": true,
-   "score": 68,
+   "score": 65,
    "story": "nieuw-amsterdam-tender-half-moon-cay",
    "title": "Rough Water Stops Tender Reaching Nieuw Amsterdam at Half Moon Cay",
    "us": true
   },
   {
-   "breaking": true,
-   "score": 62,
+   "breaking": false,
+   "score": 55,
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
    "us": true
   },
   {
-   "breaking": true,
-   "score": 62,
+   "breaking": false,
+   "score": 25,
+   "story": "seattle-bainbridge-ferry-crew-shortage",
+   "title": "Crew shortage cancels several sailings on Seattle-Bainbridge Island ferry route",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "alaska-humpback-whale-spotting",
+   "title": "A humpback breaks the surface for maybe two seconds on an Alaska run, and crews get only about three such chances to spot it before it is gone",
    "us": true
   }
  ],
