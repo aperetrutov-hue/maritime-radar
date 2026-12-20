@@ -1357,6 +1357,22 @@
     "toxic",
     "ventilation",
     "west"
+   ],
+   [
+    "42",
+    "coal",
+    "death",
+    "delay",
+    "explosion",
+    "face",
+    "flooding",
+    "mine",
+    "operation",
+    "rescue",
+    "risen",
+    "severe",
+    "toll",
+    "toxic"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -2219,9 +2235,23 @@
   "what": "A man has been arrested and charged with 29 counts of manslaughter 16 years after the Pike River mine disaster."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "64",
+    "down",
+    "injuring",
+    "interstate",
+    "massive",
+    "mountain",
+    "rockslide",
+    "shutting",
+    "strike",
+    "vehicle"
+   ]
+  ],
   "at": "2026-12-16T19:46:51+00:00",
   "id": [
+   "afton",
    "i64",
    "virginia"
   ],
@@ -2230,6 +2260,7 @@
   "niche": "ROAD",
   "src": "first",
   "tid": [
+   "afton",
    "i64",
    "virginia"
   ],
@@ -2791,6 +2822,18 @@
     "mountain",
     "rockslide",
     "state"
+   ],
+   [
+    "64",
+    "eastbound",
+    "major",
+    "monday",
+    "mountain",
+    "remain",
+    "reopen",
+    "rockslide",
+    "track",
+    "vdot"
    ]
   ],
   "at": "2026-12-16T22:51:22+00:00",
@@ -3653,12 +3696,51 @@
     "representing",
     "rule",
     "sharply"
+   ],
+   [
+    "attorney",
+    "criticize",
+    "data",
+    "recorder",
+    "representing",
+    "rule",
+    "strongly"
+   ],
+   [
+    "attorney",
+    "carrying",
+    "certain",
+    "data",
+    "exempting",
+    "private",
+    "recorder",
+    "regulation",
+    "representing",
+    "slammed",
+    "victim"
+   ],
+   [
+    "criticized",
+    "data",
+    "recorder",
+    "representing",
+    "rule"
+   ],
+   [
+    "attorney",
+    "blasted",
+    "data",
+    "recorder",
+    "representing",
+    "rule"
    ]
   ],
   "at": "2026-12-19T07:44:15+00:00",
   "id": [
+   "attorney",
    "austin",
    "beach",
+   "fla",
    "florida",
    "greenacres",
    "learjet",
@@ -3670,6 +3752,8 @@
   "niche": "FLIGHT",
   "src": "followup",
   "tid": [
+   "attorney",
+   "fla",
    "florida",
    "greenacres",
    "learjet"
@@ -4192,5 +4276,34 @@
    "service"
   ],
   "what": "US intelligence has assessed that Russia's military spy service was responsible for the deadly explosions at a Serbian explosives factory."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T11:00:00+00:00",
+  "id": [
+   "spacex",
+   "starbase",
+   "starship",
+   "texas"
+  ],
+  "key": "spacex-starship-flight-16-launch",
+  "kind": "event",
+  "niche": "SPACE",
+  "src": "first",
+  "tid": [
+   "spacex",
+   "starship"
+  ],
+  "tk": [
+   "16",
+   "attempting",
+   "catch",
+   "double",
+   "historic",
+   "launch",
+   "sunday",
+   "targeting"
+  ],
+  "what": "SpaceX is targeting a Sunday launch for Starship Flight 16 from Starbase, Texas, attempting a historic double catch."
  }
 ]

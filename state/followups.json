@@ -699,10 +699,10 @@
  "asansol-coal-mine-explosion-death-toll-36": {
   "added": "2026-12-17T21:58:39+00:00",
   "first": "2026-12-17T05:16:00+00:00",
-  "last_check": "2026-12-19T09:48:46+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1ZwekxudzhveGtaM1ZXQTItUXBZajdDd3FJTEpVelM4SUdmU2t3eC0tWnZpRnp3UnF1cWFua1BZX0ZaVThpWEFWenh0Yjc0aERGRWMwc0hMTU5qQlFacG9JVWZBQkJ4RDBiLWlmUk95MFZZUzR1Wmh1TjE0eDhtVjVodmJ3QTIyR1d5a1FQbw?oc=5",
-  "next": "Rescue operations update",
-  "next_date": "2026-12-19",
+  "next": "Official conclusion of rescue efforts and final casualty report",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "Rescuers made a final push through 720 meters of toxic passages as the Asansol mine blast death toll climbed to 36.",
   "topic": "Asansol mine blast final push to reach trapped miners",
@@ -726,6 +726,16 @@
     "size": 7,
     "tg": "2026-12-19T09:48:46+00:00",
     "what": "The death toll from the West Bengal coal mine explosion has climbed to 42 as rescue workers battle toxic gases and heat to reach trapped miners."
+   },
+   {
+    "at": "2026-12-20T11:00:00+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "India news: West Bengal coal mine blast toll rises to 42 as rescuers fight toxic gas, heat",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3g3bW5tcEszUnNfbnlYVnNWSGxvbUZraDdnYXFhMTZkOGYxZDZUZEZsb3VtXzJTMEJwV1JGZ0FrQnpJa01nc19OVEhRU0RDLUhmVXVlLUU4X2FDVGdxRkxEWFN2djFqeURhYVJvMTA4eGVZZkpuR3R1cFZmM05reXQzeUtzN1N4S05KNDdLSmFuRkt3eVE?oc=5",
+    "outlets": 6,
+    "size": 8,
+    "what": "The death toll in the Asansol coal mine explosion has risen to 42 as rescue operations face severe delays from flooding and toxic gas."
    }
   ]
  },
@@ -1753,11 +1763,11 @@
   "first": "2026-12-19T19:26:48+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
   "link": "https://youtu.be/1S3XJlhBo3A",
-  "next": "Police report on crash",
+  "next": "driver court appearance",
   "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "A car crashed directly into a Missouri home, after which the driver attempted to flip the vehicle back over.",
-  "topic": "Car slams into Missouri home, driver attempts to flip it back over",
+  "one_line": "A car crashed directly into a Missouri home while the driver bizarrely attempted to flip the vehicle back over.",
+  "topic": "Car slams into Missouri home",
   "waves": []
  },
  "car-slams-into-missouri-home-driver-flips": {
@@ -3843,8 +3853,8 @@
   "first": "2026-12-18T11:55:57+00:00",
   "last_check": "2026-12-20T10:30:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUktzSGpjT0h5aVpZZktKUUk2WVJIeXl3RUNXbkRkUHNmUFNscG04X2xhcmZWbXBqcFQ1Tkl4TTM0NlFaSmZWWUlfTXNObGt1eGNDbHVvaHBMb016ZzlWRlhONURGUjJpME9VbkpIaWtZVWVSMHhmWEl3QWJrZDJwMEdiVmRzX2ktN3V4QmlnbGdDYi1CTlJzOHg1Zw?oc=5",
-  "next": "Court filings and defendant responses",
-  "next_date": "2027-01-10",
+  "next": "lawsuit filing",
+  "next_date": "2027-01-05",
   "niche": "FLIGHT",
   "one_line": "Attorneys representing the Austin family announced a lawsuit following the NTSB report on the Florida Learjet 60 crash that killed 9.",
   "topic": "Austin family Florida Learjet crash lawsuit",
@@ -4235,7 +4245,7 @@
  "florida-private-jet-broke-apart-ntsb": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T10:00:00+00:00",
-  "last_check": "2026-12-19T09:19:25+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlZidVdGcm5mQmZhU0UxaHhMd2hTb0Fac1h4R1E1N2RBeEswRkpzWVV5UmcwUTJEY0tDdTNvUVBvZHVMR2NmSWcxMkxWTldERW05QldFZ1B5dnAzU3E5MHh4YWtQYXRyaDBHQnppVW5hOS14MkFBUVBPOGxwd1RFTzBUZU51QQ?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
@@ -4476,14 +4486,24 @@
  "hialeah-postal-employee-charged-confrontation": {
   "added": "2026-12-19T09:59:33+00:00",
   "first": "2026-12-18T23:38:41+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://youtu.be/MoygdzBa318",
-  "next": "Court appearance",
-  "next_date": "2027-01-05",
+  "next": "First court appearance and arraignment",
+  "next_date": "2026-12-23",
   "niche": "VIRAL",
   "one_line": "A Hialeah postal employee was charged after a heated confrontation with a customer was captured on social media video, drawing hundreds of thousands of views.",
   "topic": "Hialeah postal employee charged after confrontation video",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T11:00:00+00:00",
+    "headline": "Hialeah postal employee charged after confrontation with customer seen in social media video",
+    "kind": "charges",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXRlUlpjLUJhQUgyQm5lOGdxc1BVRDRvMG9mRU1LR2Q0enhfMmtzMGt6MUt2V3JPTmRCZ3VIbEF2Z1Y2cnJHNkxzNXA3QnNoU21OVzFjMmtPU1RKT3BFdFFKemNKYnQ4T1dlSUlqaXNuMVZScjg1dnR0UzdFNzJkak80anhraGdCcmgtY2xRbFU3V2ZSR09Pel80WDR2MUtvcWV3RVhXSVRzVHp2WHpFOWVOS1ZpRnV0TGZUcjlvRldkRzJEd1NqeQ?oc=5",
+    "outlets": 5,
+    "size": 7,
+    "what": "The Hialeah postal worker involved in a viral customer confrontation has been officially charged with battery and robbery after turning himself in."
+   }
+  ]
  },
  "hialeah-postal-employee-charged-customer-confrontation": {
   "added": "2026-12-19T10:57:01+00:00",
@@ -4510,9 +4530,9 @@
  "hialeah-postal-employee-confrontation": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T23:43:25+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://youtu.be/MoygdzBa318",
-  "next": "Court appearance",
+  "next": "Bond hearing or initial court date",
   "next_date": "2026-12-22",
   "niche": "VIRAL",
   "one_line": "A Hialeah postal employee was charged after a heated confrontation with a customer was captured on social media video.",
@@ -4526,6 +4546,15 @@
     "outlets": 4,
     "size": 6,
     "what": "The Hialeah postal worker involved in a viral customer confrontation has surrendered and been charged with battery and robbery."
+   },
+   {
+    "at": "2026-12-20T11:00:00+00:00",
+    "headline": "USPS worker seen in profanity-laced tirade at Hialeah post office surrenders; 45-year-old charged with battery, robbery",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bThTODNQRmwtQ0lhTThXSEM5RUpxTzNJMTRoMFBhVXM3WkJpN24xWjhJLTJKN1NIdkJCbTBqYXpveTZ4VlE2dTh2SC1jOWRZNFlYbWVTbXFHRlgwcThHMU5taDh2WkRRalkwSks5S3gxX1RUZUtr?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "The USPS employee surrendered to Hialeah police and faces battery and robbery charges following the viral dispute."
    }
   ]
  },
@@ -5437,11 +5466,11 @@
   "first": "2026-12-16T20:55:32+00:00",
   "last_check": "2026-12-20T06:36:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
-  "next": "FAA disciplinary update",
-  "next_date": "2027-01-05",
+  "next": "NTSB preliminary crash investigation report",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
-  "one_line": "Air traffic controllers were suspended after leaving shifts early before the LaGuardia crash that killed pilots.",
-  "topic": "LaGuardia controllers suspended",
+  "one_line": "Air traffic controllers were suspended after leaving their shifts early prior to the LaGuardia runway crash that killed pilots.",
+  "topic": "LaGuardia air traffic controllers suspended",
   "waves": [
    {
     "at": "2026-12-18T15:32:56+00:00",
@@ -5643,14 +5672,24 @@
  "lake-superior-145-year-old-shipwreck-found": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T10:25:00+00:00",
-  "last_check": "2026-12-19T09:59:33+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
-  "next": "marine archaeology documentation release",
-  "next_date": "2027-03-19",
+  "next": "Release of underwater footage or historical society details",
+  "next_date": "2026-12-24",
   "niche": "SCIENCE",
   "one_line": "Researchers searching for a lost Air Force jet discovered a nearly intact 145-year-old shipwreck at the bottom of Lake Superior.",
   "topic": "Lake Superior shipwreck discovery",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T11:00:00+00:00",
+    "headline": "Lake Superior shipwreck found during jet search confirmed as 1880 sailing cargo ship",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWtzODhfaVlyQ1Yyb3JUTmh1QVdkcDUxTVdBU1hieUdPSklPX3VjdXZybkZRZU1sRXhiMGNIZktQWlJJbENDVGZRMnNabHBhYnZVY2pvZThkX2llLW9CeUczaXl4NHdJaW5QSzNSREJMUUlQU2NHTzBxd0xGVjc5X3JZdlBDaGo5NmtZ?oc=5",
+    "outlets": 2,
+    "size": 5,
+    "what": "The 1880 sailing cargo ship discovered in Lake Superior during a jet search has been officially confirmed as the shipwreck of the Tom Boy."
+   }
+  ]
  },
  "lake-superior-150-year-old-shipwreck": {
   "added": "2026-12-18T01:23:45+00:00",
@@ -5722,7 +5761,7 @@
  "lake-superior-air-force-jet-shipwreck-discovery": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T13:25:00+00:00",
-  "last_check": "2026-12-19T09:19:25+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
   "next": "archaeological survey report",
   "next_date": "2027-03-19",
@@ -7241,8 +7280,8 @@
   "next": "Federal updates on investigation",
   "next_date": "2026-12-24",
   "niche": "FLIGHT",
-  "one_line": "Reports indicate a missing American pilot and former employee accused in a hacking case may have fled to Russia.",
-  "topic": "Missing American pilot in Russia",
+  "one_line": "Reports indicate a missing American pilot and former Massport employee accused in a hacking case may have fled to Russia.",
+  "topic": "Missing American pilot may have fled to Russia",
   "waves": [
    {
     "at": "2026-12-19T21:50:01+00:00",
@@ -7599,7 +7638,7 @@
  "mississippi-plane-crash-no-distress-call-ntsb": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-19T09:19:25+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-19",
@@ -7823,7 +7862,7 @@
  "new-orleans-plane-crash-steep-spiral-ntsb": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T18:40:06+00:00",
-  "last_check": "2026-12-19T09:19:25+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc2cwQlZYSGRpR1g1NzlRd2lESHdOeXA1dXk3Zkd5TTYtMFhvUm9FX2R4THVrVGRzUk9Bc25iLWRxc1JmYW1VUGxpQ0RveHhTWXM1clpLZGFIalJPLXRWbXhHS241UGZ3cHNWbVNxTlNBOGtPbGF2b3ZOc2djU3EyRDhJdGRRQmVuRV9qR052TW5vTTN3OFpCQlVzT1RteVhVbFNzbDNvS1ROblI3aXlMNWppYU9FYlpWX2puVWVnTXM2ZjNDOVFMSUp0U3oyLWN0MzJEX28xSVE0WDdrbzlLNGZnQnhjNE1wY1Jzc1kwWnFERXA0R2gtMllDNGJ2ajlXUG12ZEc0dVZWUQ?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-18",
@@ -8265,7 +8304,8 @@
   "added": "2026-12-19T10:57:01+00:00",
   "aka": [
    "pacific-northwest-winter-storm-arabella",
-   "pacific-northwest-winter-storm-dec-2026"
+   "pacific-northwest-winter-storm-dec-2026",
+   "washington-oregon-snowy-weekend"
   ],
   "first": "2026-12-18T11:20:36+00:00",
   "last_check": "2026-12-19T10:57:01+00:00",
@@ -8392,7 +8432,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T04:39:24+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -9487,7 +9527,8 @@
   "aka": [
    "spacex-flight-16-dual-starship-recovery",
    "spacex-starship-booster-kennedy-space-center",
-   "spacex-starship-flight-16-catch"
+   "spacex-starship-flight-16-catch",
+   "spacex-starship-flight-16-launch"
   ],
   "first": "2026-12-14T13:30:00+00:00",
   "last_check": "2026-12-19T22:48:31+00:00",
@@ -9741,8 +9782,8 @@
   "first": "2026-12-18T14:42:33+00:00",
   "last_check": "2026-12-20T10:30:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQXo0bno0WjdzNmRYRU1UVHYyQWlHdGlqYUJsUG9CSFByejc4cGV1QXQ5OVluWjRwWkVkdVp4andHNUpmbkxDN0ZqMGZOMi1mTENtRE43MktnYnhhcVZHd04zZ0lSOGk5VlZGSDNOUnVmVS14Qmg4M3RXMFdYcXJCVFJuZjhTUzMtdDZlRmpVWDRRbXhMblowQnJWVTFfM1ZIOXd2V1ExRS1YVWlfZDExMF9EZEZqV0t2cm5Tc2czTWlYVmdBS1dmamo2RlVEUlYwRXd6NWpXY01HUThRVm1VU0dqTmM?oc=5",
-  "next": "Official Serbian government response or denial",
-  "next_date": "2026-12-22",
+  "next": "official safety inquiry report",
+  "next_date": "2027-01-19",
   "niche": "ENG",
   "one_line": "The death toll from an explosives factory blast in Serbia rises to 16, with over 1,700 injured.",
   "topic": "Serbia explosives factory explosion 16 dead",
@@ -9978,11 +10019,11 @@
   "first": "2026-12-19T11:15:44+00:00",
   "last_check": "2026-12-20T04:10:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTldfMFphOTRzY2kxMldlZjdNcFhtbDlHTnQ3b2lGeWZnbk40dUJiWWpzaEJwOGthU09kTTVtRjFMQ09HNEFaUEVQcE9vSS0teUlzSmhXS3ZISmxLR1RLNUxLWXlLZHJvZDRpZlJPbXNRSDlGS0xfUFktYzgtakV5aFZZLU5yWndGUEVyN3U4aDRnamNMWV94eUN5NEZ0TU1TdGhuaNIBqgFBVV95cUxPUjB3OGxfMUZGX0NuTGhRNXB3Nll2S0pCMUR5dlZSbEpmbjM0VUlYS2pldUp6WHRnRnpoSGFaX2J0SWJNU2E0a2dPSmRYUXVnelUwdXJTT0pwcjNNdmlYT3JJem9RWTBuVjdlQkNiYVp1NWtYZWNSdk9UYVhNQlFFU0dHeEN6anJFdklxbWVqXzBmVzhXUE5HRlBtMUVHamFIUXB1VmFlOEdwUQ?oc=5",
-  "next": "FAA and NTSB investigation report",
+  "next": "NTSB aircraft recovery report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "A small plane bound for Oxnard Airport made an emergency landing on the field of an elementary school in Ventura with no injuries reported.",
-  "topic": "Small plane emergency landing Ventura elementary school",
+  "one_line": "A small aircraft bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school with no injuries reported.",
+  "topic": "Small plane emergency landing Ventura school",
   "waves": []
  },
  "snowy-weekend-mountain-driving-conditions": {
@@ -11014,7 +11055,7 @@
  "winter-storm-arabella-pacific-northwest": {
   "added": "2026-12-19T09:48:46+00:00",
   "first": "2026-12-18T11:01:14+00:00",
-  "last_check": "2026-12-19T09:48:46+00:00",
+  "last_check": "2026-12-20T11:00:00+00:00",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tscGtwenFKZUVrOEhqVnlOUHNHOFVpRUQxYWhxb3hWSjJyajRBRWotd3oxMlBHbGpsY3c1eXRnSWk5RDBHSVFFTHc0RzN3QzN0Y2xZR0xBLXNnNnlVTnRyN2NQRmlnTE1TcEEyNEFPSE54ZlRFa245VzFlOE9BLXA0dmRBZGZaZk1mOWpzckVNT2NGWjBiQ19hUjRXUEtUQ2hycUhIX29NNTJqclN1bmxZUk9ZT3Fxbmc?oc=5",
   "next": "Storm progression report",
   "next_date": "2026-12-22",
