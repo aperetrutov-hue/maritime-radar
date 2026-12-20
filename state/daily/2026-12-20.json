@@ -1,5 +1,5 @@
 {
- "ai_calls": 128,
+ "ai_calls": 129,
  "alerts": [],
  "blocked": [
   {
@@ -806,6 +806,20 @@
    "score": 15,
    "story": "united-states-coast-guard-news",
    "title": "A1C Ownbey perfroms testing on a gas mask",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "florida-man-jet-ski-dispute-arrest",
+   "title": "Florida Man Arrested for Drawing Firearm Near Bridge in Jet Ski Dispute",
    "us": true
   }
  ],
