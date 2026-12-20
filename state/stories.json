@@ -19235,40 +19235,6 @@
   "topic": "Icon of the Seas arrives in Miami",
   "us": true
  },
- "iconic-cruise-company-shutdown": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-13T19:40:55+00:00",
-  "headlines": [
-   "Iconic cruise company to shut down after 41 years"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T19:40:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUZMdHN1bGl3VG1mcHFldmEzaTVweHg4WGk5UmszN0hhMllDSDVZU3VMV2w1UUFmck5ZaUtETllXS0hkaXVNS3pVMUFOdHlHVU5oS1Z4MEF4Ty1WNGdnbk1YWGVhVkdENFcwQzV3VkxIeTNCZlpxMU9lLWVzVHdxcUlnanhEVmFURXc?oc=5",
-   "published": "2026-12-13T19:31:59+00:00",
-   "title": "Iconic cruise company to shut down after 41 years"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUZMdHN1bGl3VG1mcHFldmEzaTVweHg4WGk5UmszN0hhMllDSDVZU3VMV2w1UUFmck5ZaUtETllXS0hkaXVNS3pVMUFOdHlHVU5oS1Z4MEF4Ty1WNGdnbk1YWGVhVkdENFcwQzV3VkxIeTNCZlpxMU9lLWVzVHdxcUlnanhEVmFURXc?oc=5",
-  "names": [],
-  "one_line": "An iconic cruise company is shutting down operations after 41 years.",
-  "recent": [
-   {
-    "published": "2026-12-13T19:31:59+00:00",
-    "source": "www.thestreet.com",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "www.thestreet.com"
-  ],
-  "title": "Iconic cruise company to shut down after 41 years",
-  "topic": "Cruise company shutting down",
-  "us": true
- },
  "iconsiam-pier-ferry-collision": {
   "alerted": "2026-12-14T05:20:24+00:00",
   "big_sent": true,
@@ -19983,49 +19949,6 @@
   ],
   "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
   "topic": "Sea marshals receive IMO award",
-  "us": false
- },
- "indonesia-military-helicopter-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T19:40:55+00:00",
-  "brk_score": 40,
-  "eff": -20,
-  "first_seen": "2026-12-13T15:10:24+00:00",
-  "headlines": [
-   "Indonesia military helicopter crash kills six, injures another",
-   "Six killed in Indonesian military helicopter crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T19:40:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
-   "published": "2026-12-13T19:29:09+00:00",
-   "title": "Six killed in Indonesian military helicopter crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZ25CX0lzQWZlXzMzczNmMGZaSUFBeWZXbjRsTXJOT3dCR0VKZGZYVGxJZ0VKV2xzc3hNdEFDd1ZjNUk1a0lvTTRMMUFjMkhnOW5qQldkMEYxRkE?oc=5",
-  "names": [],
-  "one_line": "Six people were killed in an Indonesian military helicopter crash.",
-  "recent": [
-   {
-    "published": "2026-12-13T13:37:52+00:00",
-    "source": "Dawn",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T19:29:09+00:00",
-    "source": "Sharjah24",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Dawn",
-   "Sharjah24"
-  ],
-  "title": "Six killed in Indonesian military helicopter crash",
-  "topic": "Indonesia military helicopter crash",
   "us": false
  },
  "industrial-scale-ais-fraud": {
@@ -24363,42 +24286,6 @@
   ],
   "title": "At Luigi Mangione’s Sentencing, Brian Thompson’s Mother Recalled the Text She Sent Her Son the Morning He Was Killed",
   "topic": "Luigi Mangione sentencing",
-  "us": true
- },
- "lusby-road-rage-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T19:40:55+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-13T19:40:55+00:00",
-  "headlines": [
-   "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T19:40:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFGTHhrS2N1Z3lsVms3dGZzeGxmcTNJUXNXaVNZR0JIRWFBbUxUc1Q3M2x6OEUtdHJ6Z3k1YUlIZWJJMURkN1AzWk5ONlJPeTdWdGgwMXBBRXN4N2Y0VHltZlk4M1NoT0E1bkNyUy0wQmhwbGE2aVpVZjFzdFV4RkZkU1pSQzRVb2JiVlh4Ql9Ec3ZWYks5MmNoSm9JejFHMU5DbXhJdV9md2tJNm5TLXVQWnZyZVJCVXRtYUZ1Zw?oc=5",
-   "published": "2026-12-13T16:15:05+00:00",
-   "title": "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFGTHhrS2N1Z3lsVms3dGZzeGxmcTNJUXNXaVNZR0JIRWFBbUxUc1Q3M2x6OEUtdHJ6Z3k1YUlIZWJJMURkN1AzWk5ONlJPeTdWdGgwMXBBRXN4N2Y0VHltZlk4M1NoT0E1bkNyUy0wQmhwbGE2aVpVZjFzdFV4RkZkU1pSQzRVb2JiVlh4Ql9Ec3ZWYks5MmNoSm9JejFHMU5DbXhJdV9md2tJNm5TLXVQWnZyZVJCVXRtYUZ1Zw?oc=5",
-  "names": [],
-  "one_line": "A vehicle crashed into a guardrail following a road rage incident in Lusby.",
-  "recent": [
-   {
-    "published": "2026-12-13T16:15:05+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Vehicle Crashes Into Guardrail Following Reported Road Rage Incident In Lusby",
-  "topic": "Lusby road rage vehicle crash",
   "us": true
  },
  "luxury-yacht-strikes-reef-private-island": {
@@ -34819,6 +34706,39 @@
   "topic": "Injured red squirrel rescue",
   "us": true
  },
+ "redington-beach-boat-dock-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T19:42:41+00:00",
+  "headlines": [
+   "Florida Town Blocks Girl Who Can’t Walk From Riding on Dad’s Boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T19:42:41+00:00",
+  "latest": {
+   "link": "https://loosecannon.substack.com/p/florida-town-blocks-girl-who-cant",
+   "published": "2026-12-20T16:54:09+00:00",
+   "title": "Florida Town Blocks Girl Who Can’t Walk From Riding on Dad’s Boat"
+  },
+  "link": "https://loosecannon.substack.com/p/florida-town-blocks-girl-who-cant",
+  "names": [],
+  "one_line": "A legal challenge is brought against a Florida town's dock rules affecting a disabled girl's boat access.",
+  "recent": [
+   {
+    "published": "2026-12-20T16:54:09+00:00",
+    "source": "Loose Cannon",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Loose Cannon"
+  ],
+  "title": "Florida Town Blocks Girl Who Can’t Walk From Riding on Dad’s Boat",
+  "topic": "Redington Beach dock rules lawsuit",
+  "us": true
+ },
  "redondo-coastal-ferry-debut": {
   "alerted": null,
   "big_sent": false,
@@ -42394,40 +42314,6 @@
   ],
   "title": "Tributes to man named by friends after Town Quay tragedy",
   "topic": "Town Quay tragedy tributes",
-  "us": false
- },
- "townsville-shipwreck-detective-stem-superstar": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-13T19:40:55+00:00",
-  "headlines": [
-   "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T19:40:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZnNibWZocF9SVGgtY3FLVzB5a2stU2xMU3oxQ1owS1lXTW9taENpQWIxR2JDTjUzVXpTOFRyckJDQmVWWDd5WW5aOU1UU1ZuRl9SWVBnU2U1ZDdBTlFQZmhlSTlhZzlpUzgtQmxPUFFXYnR1Qmx0R1B0amFza3VXS2ZYNFZBWHZ6NV9vdjdpUDV2Qk1YMTV4dHF1VDlrejN6Z3NGam44THItbVpZbUpIS0pBd0hNLTA1dFd4d1VvbVpIajhkNGFuclNNMUt0WTcySWgzZ09CZlRYX1dxcVoybnBtZVk3TE0tTUowczBld0FMNlhUUTIzQkV6bWN6eWlJbkJhcXUyTmM2WXls?oc=5",
-   "published": "2026-12-13T19:02:02+00:00",
-   "title": "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZnNibWZocF9SVGgtY3FLVzB5a2stU2xMU3oxQ1owS1lXTW9taENpQWIxR2JDTjUzVXpTOFRyckJDQmVWWDd5WW5aOU1UU1ZuRl9SWVBnU2U1ZDdBTlFQZmhlSTlhZzlpUzgtQmxPUFFXYnR1Qmx0R1B0amFza3VXS2ZYNFZBWHZ6NV9vdjdpUDV2Qk1YMTV4dHF1VDlrejN6Z3NGam44THItbVpZbUpIS0pBd0hNLTA1dFd4d1VvbVpIajhkNGFuclNNMUt0WTcySWgzZ09CZlRYX1dxcVoybnBtZVk3TE0tTUowczBld0FMNlhUUTIzQkV6bWN6eWlJbkJhcXUyTmM2WXls?oc=5",
-  "names": [],
-  "one_line": "A Townsville shipwreck researcher has been named one of Australia's STEM Superstars.",
-  "recent": [
-   {
-    "published": "2026-12-13T19:02:02+00:00",
-    "source": "Townsville Bulletin",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Townsville Bulletin"
-  ],
-  "title": "Townsville ‘shipwreck detective’ named one of Australia’s 60 STEM Superstars for 2027/28",
-  "topic": "Townsville shipwreck detective STEM award",
   "us": false
  },
  "traffic-stop-drug-arrest": {

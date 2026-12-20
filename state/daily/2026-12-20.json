@@ -1,5 +1,5 @@
 {
- "ai_calls": 245,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -221,6 +221,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Energy briefs–growing Iranian drone attacks and oil responds with increases"
+  },
+  {
+   "conf": 85,
+   "reason": "Discusses ships and crews stuck in the Persian Gulf amid regional security tensions and conflicts.",
+   "title": "Op-Ed: Who Will Sail the Ships Out of the Persian Gulf?"
   }
  ],
  "items": [
@@ -1461,6 +1466,13 @@
    "score": 55,
    "story": "coast-guard-illegal-charter-hallandale",
    "title": "Christmas boat decked in lights & tinsel raided by Coast Guard for dark reason",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "redington-beach-boat-dock-lawsuit",
+   "title": "Florida Town Blocks Girl Who Can’t Walk From Riding on Dad’s Boat",
    "us": true
   }
  ],
