@@ -1,5 +1,5 @@
 {
- "ai_calls": 180,
+ "ai_calls": 185,
  "alerts": [],
  "blocked": [
   {
@@ -1069,6 +1069,20 @@
    "story": "burnett-ferry-road-medical-incident",
    "title": "Patient fell at Burnett Ferry Road needs lift assistance, Rome GA",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nfl-football-match-preview",
+   "title": "AFC Leopards out to steady sinking ship against Mathare United",
+   "us": false
   }
  ],
  "morning_sent": true,

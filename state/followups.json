@@ -2128,7 +2128,7 @@
   "next": "Media network updates",
   "next_date": "2026-12-22",
   "niche": "TECH",
-  "one_line": "Chinese authorities pulled CNN off the air during a broadcast covering an Nvidia report.",
+  "one_line": "China pulled CNN off the air during a broadcast reporting on Nvidia.",
   "topic": "China pulls CNN off air during Nvidia report",
   "waves": []
  },
@@ -2229,11 +2229,11 @@
   "first": "2026-12-18T15:40:00+00:00",
   "last_check": "2026-12-20T07:05:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVnd5dVc1R0FveVV2ZTRVaElSNlA3VjZpd2x6cmd1YnREWXhXeDVySzV3bkpZeVRlNVRLN29CX2Vzc2lZemMxV0tYTEIybDI0MFZ3Y0I4ZE1qeEk4c0t5ZEFZZmR4VHVRN1NTYWI0OGNWeGo5YmI5YnlCM3g4a0JvVkMtM0ZzWVBKVUNJ0gGQAUFVX3lxTFB6RE9XenVCZ1JCOG5yc0tINkRPcWNFWVlGWE9DcHhQa2xVT0NIWFk1cWV2VEtjWUp3ZVhNaGFoYXFtRkFuMmkxck1TM1g4YTR5VUhkWGY4RjlIQkF2ZTBsU05KVl9BVnFtaG9kWFZzMG1jLURLU2JxWHBMV0NYbzVFYzkteG0zdHQ3aVIxRVVtSA?oc=5",
-  "next": "storm landfall and travel disruptions",
+  "next": "Storm landfall and travel impacts",
   "next_date": "2026-12-21",
   "niche": "WEATHER",
-  "one_line": "A powerful Christmas week storm threatens 35 states with snow, tornadoes, and flooding as 121 million people travel.",
-  "topic": "Christmas week winter storm 35 states",
+  "one_line": "A powerful winter storm threatens Christmas travel across 35 states with heavy snow, strong winds, and flooding affecting millions.",
+  "topic": "Powerful Christmas week winter storm",
   "waves": []
  },
  "christmas-week-winter-storm-holiday-travel": {
@@ -5975,8 +5975,8 @@
   "first": "2026-12-19T02:46:00+00:00",
   "last_check": "2026-12-20T12:28:06+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5",
-  "next": "Official FAA incident report on the radar failure",
-  "next_date": "2026-12-22",
+  "next": "FAA incident report",
+  "next_date": "2027-01-20",
   "niche": "FLIGHT",
   "one_line": "A TRACON radar outage and disruption triggered a temporary ground stop at LAX, delaying hundreds of flights.",
   "topic": "LAX radar glitch plane incident",
@@ -7859,6 +7859,28 @@
   "topic": "Missouri car slams into home",
   "waves": []
  },
+ "missouri-car-slams-into-home": {
+  "added": "2026-12-20T12:58:14+00:00",
+  "first": "2026-12-19T19:28:14+00:00",
+  "last_check": "2026-12-20T12:58:14+00:00",
+  "link": "https://youtu.be/1S3XJlhBo3A",
+  "next": "Police identification and charges against the driver",
+  "next_date": "2026-12-23",
+  "niche": "ROAD",
+  "one_line": "A car slammed into a Missouri home and the driver attempted to flip it back over.",
+  "topic": "Car slams into Missouri home",
+  "waves": [
+   {
+    "at": "2026-12-20T12:58:14+00:00",
+    "headline": "NBC 6. . Video shows a woman climbing out of a car after it crashes into a Kansas City, Missouri, home. The woman who posted the footage says her family is looking for her and that the car had no license plates.",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHZ3TnNxcnB5THNMT2hEdFhOZk93dVdMdDdkWWtiUW1LYXBMRmRoSXFxLTQxYmM1b1oyNk5WZmpJVmxGYk5QZFlubFk0QjhSbHBkVGNpQzNqVTZYSUl0blktcWNLNWdvNnVOQnJYUEZod2xNbDhwZlEyLXF4Rmc1cnVYQzJqVnVOQ05ldC1jcml1VVd1VmpBd2FlcmdJdkY0YlRQd0NpTVV1R0hJUkpaS1pqX0FHNXo3eWN5UlVZd0gybEpaWnBOdld5RE9MXzRaRGlIa24zUEhaMjVUVXhFVQ?oc=5",
+    "outlets": 1,
+    "size": 4,
+    "what": "Newly released video footage shows a woman climbing out of the car after it crashed into a Kansas City home, with the family reporting the vehicle had no license plates."
+   }
+  ]
+ },
  "mountain-snow-winter-driving-conditions": {
   "added": "2026-12-20T03:11:39+00:00",
   "first": "2026-12-19T19:47:39+00:00",
@@ -7869,6 +7891,16 @@
   "niche": "WEATHER",
   "one_line": "A snowy weekend arrives in the mountain passes, prompting warnings for hazardous winter driving conditions.",
   "topic": "Mountain snow and driving",
+  "waves": []
+ },
+ "mountains-snowy-weekend-storm": {
+  "added": "2026-12-20T12:58:14+00:00",
+  "first": "2026-12-19T19:46:14+00:00",
+  "last_check": "2026-12-20T12:58:14+00:00",
+  "link": "https://youtu.be/e4q0C_7u_7A",
+  "niche": "WEATHER",
+  "one_line": "A snowy weekend arrived in the mountains, prompting warnings for winter driving conditions.",
+  "topic": "Snowy weekend in the mountains",
   "waves": []
  },
  "na-pali-coast-helicopter-wreckage-recovered": {
@@ -8004,6 +8036,18 @@
   "niche": "FLIGHT",
   "one_line": "NTSB reports indicate a flight departing New Orleans entered a steep spiral before a crash that killed six people.",
   "topic": "New Orleans flight steep spiral crash NTSB",
+  "waves": []
+ },
+ "new-orleans-riverboat-sinks-tanker-collision": {
+  "added": "2026-12-20T12:58:14+00:00",
+  "first": "2026-12-19T21:50:05+00:00",
+  "last_check": "2026-12-20T12:58:14+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5",
+  "next": "Coast Guard briefing",
+  "next_date": "2026-12-21",
+  "niche": "BOAT",
+  "one_line": "All passengers were rescued in a miracle after a New Orleans riverboat sank following a collision with a tanker on the Mississippi River.",
+  "topic": "New Orleans riverboat sinks tanker collision",
   "waves": []
  },
  "new-york-power-plant-explosion": {
@@ -10056,8 +10100,8 @@
   "first": "2026-12-18T15:23:57+00:00",
   "last_check": "2026-12-20T12:28:06+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHkxZFlSX1lsc2x6LTN5Um9zNkliTi1iSUZMcTBuMXktZGhGY3NwUmhiV2pFb1ZKYmZycXM2ck5XR21HWE5XV1hJRGQyTWEtVDFmbmg4ZThSeU8xSklmczM4cEVKYmhrcU5UTnJ2R19CVGc4WTlxWmdZYXEyUllrckJlN1c5b0h1ZmcxU2lHWQ?oc=5",
-  "next": "Official investigative findings on the explosion",
-  "next_date": "2026-12-23",
+  "next": "investigation and aid distribution",
+  "next_date": "2026-12-24",
   "niche": "ENG",
   "one_line": "The death toll from the Serbian explosives factory explosion climbed to 16 as the EU pledged €60 million in assistance.",
   "topic": "Serbia blast death toll rises to 16 EU aid",
@@ -10125,6 +10169,7 @@
  "small-plane-emergency-landing-ventura-school": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
+   "plane-emergency-landing-ventura-school",
    "ventura-elementary-school-plane-emergency-landing"
   ],
   "first": "2026-12-19T11:15:44+00:00",
@@ -10806,6 +10851,9 @@
  },
  "tpusa-americafest-2026-live": {
   "added": "2026-12-20T04:10:24+00:00",
+  "aka": [
+   "jd-vance-heckled-americafest-2026"
+  ],
   "first": "2026-12-20T02:10:24+00:00",
   "last_check": "2026-12-20T04:10:24+00:00",
   "link": "https://youtu.be/J1UZ77TMeik",
