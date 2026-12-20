@@ -1,5 +1,5 @@
 {
- "ai_calls": 84,
+ "ai_calls": 85,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Three survive US military strike on suspected drug boat in Pacific, rescued by Coast Guard"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat"
   }
  ],
  "items": [
@@ -396,6 +401,20 @@
    "story": "westside-seattle-crime-report",
    "title": "Westside Seattle Crime Report",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six killed in bus-tanker collision in Rajasthan's Nagaur; PM Modi expresses grief",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "korean-mom-son-rescued-sea",
+   "title": "Korea honors Philippine rescuers after mother and son survive 20 hours adrift",
+   "us": false
   }
  ],
  "morning_sent": false,
