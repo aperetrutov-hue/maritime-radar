@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "Drone strikes on merchant ships in the Black Sea during the ongoing Russia-Ukraine war.",
    "title": "Drones strike three merchant ships off Romania’s Black Sea coast, leaving a tanker ablaze and its captain missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "3 survive US military drug boat strike; transferred to Coast Guard ship"
   }
  ],
  "items": [

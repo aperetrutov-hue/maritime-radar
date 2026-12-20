@@ -1356,14 +1356,24 @@
  "brooklyn-sinkhole-water-main-break": {
   "added": "2026-12-20T02:13:02+00:00",
   "first": "2026-12-18T21:18:15+00:00",
-  "last_check": null,
+  "last_check": "2026-12-20T02:42:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS18xZHBSLV84dDgzXzltS1Axc3ZUMUY0cWZrN3FKR0NTVTRXb1F0SnJ4ZWpBZFYzc3czdDlrZndCbmJKa0swSUI4V1lseXhIMEJ2RmVqTmhHbFdoT3RSWEowS3IyZzM4RXZHb0ptUk5Qc3VrUGxjUjE1aUVuTnlpOXhTUDFVa2lhcUIyX2VfbVVLM3V6THpwdFhCc0tQREU4LVo0djRCbEEtRlZfVXpqVWJKZ2lwZw?oc=5",
-  "next": "Street repair and utility restoration updates",
-  "next_date": "2026-12-23",
+  "next": "Official damage assessment and repair timeline by the NYC Department of Environmental Protection",
+  "next_date": "2026-12-22",
   "niche": "DISASTER",
   "one_line": "A massive sinkhole opens up in Brooklyn following a water main break, forcing the evacuation of multiple buildings and disrupting subway service.",
   "topic": "Brooklyn water main sinkhole",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T02:42:13+00:00",
+    "headline": "Huge sinkhole opens up in Brooklyn after water main break; 4 buildings evacuated",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS18xZHBSLV84dDgzXzltS1Axc3ZUMUY0cWZrN3FKR0NTVTRXb1F0SnJ4ZWpBZFYzc3czdDlrZndCbmJKa0swSUI4V1lseXhIMEJ2RmVqTmhHbFdoT3RSWEowS3IyZzM4RXZHb0ptUk5Qc3VrUGxjUjE1aUVuTnlpOXhTUDFVa2lhcUIyX2VfbVVLM3V6THpwdFhCc0tQREU4LVo0djRCbEEtRlZfVXpqVWJKZ2lwZw?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Four buildings were evacuated and subway service was disrupted after a massive sinkhole opened in Brooklyn following a water main break."
+   }
+  ]
  },
  "brooklyn-sunset-park-sinkhole": {
   "added": "2026-12-19T18:54:18+00:00",
@@ -1385,12 +1395,12 @@
   ],
   "first": "2026-12-18T13:43:42+00:00",
   "last_check": "2026-12-19T12:54:08+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVlyMVVQa0std2pZWDQzSXRrVE9XZFoxSk01RnBvVjJueHFDdW9NRFFCYXFkNExwZlh5SE5pV3M2TG1LSmhDZklrZUg4b1dPSm5zR3dqTEFlMk5MY1pURkMyVUMxZGU5N2pvZ2hLRHYzaS1lWGdqcEI3NUZYNTFsMnA1S3BIMUN1Y3dkU1pBN1MxZ3lyVkE1QlFfMllHSS1PZ2NNTmgzQnRWaXAybWo2MGtMcjc0UQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVlJWTdDbWZrb0JLVUNvSmdsaXBsMHJKUGJDODc4ZlFxZGMwMnU2dExmUi1hRFdmQmFVVlQyd1dGSWgyRkpiN01wT0gxVjZkeWpvaTlfdlR5UEU0UnNOVHhEVXlZNGxGdGNQbXNjU2R5ak53bTdIOTN4bXBlN0pnSGd2emVNd0prSjUzcUxQd3VKa01xamRZTzUyN2hwM2JVak1lVDNQdEhsdjNmSFNYLXhoT3pYbWkzYnQ4RGtxcVQ3YkxtM3p4QURwcFMyMEVVQTVEZEs1dHZNbUxJbS1wdHdoRjBuYjI1SVFiMHhn?oc=5",
   "next": "street and utility repair updates",
   "next_date": "2026-12-23",
   "niche": "ENG",
-  "one_line": "A massive sinkhole opened in Brooklyn's Sunset Park after a 136-year-old water main break, forcing building evacuations and transit disruptions.",
-  "topic": "Brooklyn water main break sinkhole",
+  "one_line": "A massive sinkhole caused by a broken water main in Sunset Park, Brooklyn, forced building evacuations and disrupted subways.",
+  "topic": "Brooklyn Sunset Park sinkhole water main break",
   "waves": [
    {
     "at": "2026-12-19T12:54:08+00:00",
@@ -2446,8 +2456,8 @@
   "next": "NTSB update",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "Dramatic footage captures a fiery plane crash explosion.",
-  "topic": "Dramatic plane crash explosion",
+  "one_line": "Dramatic footage captures a sudden plane crash and fiery explosion.",
+  "topic": "Dramatic plane crash explosion footage",
   "waves": []
  },
  "drone-video-firefighters-rescue-dog": {
@@ -4173,8 +4183,8 @@
   "next": "Court appearance",
   "next_date": "2027-01-05",
   "niche": "VIRAL",
-  "one_line": "A Hialeah postal employee was charged following a heated confrontation with a customer caught on video.",
-  "topic": "Hialeah postal employee charged after video",
+  "one_line": "A Hialeah postal employee was charged after a heated confrontation with a customer was captured on social media video, drawing hundreds of thousands of views.",
+  "topic": "Hialeah postal employee charged after confrontation video",
   "waves": []
  },
  "hialeah-postal-employee-charged-customer-confrontation": {
@@ -5079,7 +5089,7 @@
   "next": "Official casualty and safety inspection report",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "An explosion rocks the NIPCO gas plant in Festac Town, Lagos, injuring workers and sparking a major fire.",
+  "one_line": "An explosion rocks the NIPCO gas plant in Festac Town, Lagos, injuring workers and sparking a massive fire.",
   "topic": "Lagos NIPCO gas plant explosion",
   "waves": []
  },
@@ -5475,6 +5485,18 @@
   "niche": "BOAT",
   "one_line": "The death toll rose to 19, including 9 children, after a migrant boat struck rocks off Italy's Lampedusa Island.",
   "topic": "Migrant boat shipwreck off Lampedusa kills 19",
+  "waves": []
+ },
+ "lax-ground-stop-radar-outage": {
+  "added": "2026-12-20T02:42:13+00:00",
+  "first": "2026-12-18T21:27:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5",
+  "next": "FAA incident report and technical explanation",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "The FAA grounds flights and issues a ground stop at Los Angeles International Airport following a radar glitch and disruption.",
+  "topic": "LAX ground stop and radar outage",
   "waves": []
  },
  "lax-people-mover-delay": {
@@ -7799,7 +7821,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -7840,7 +7862,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -7850,7 +7872,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -8017,7 +8039,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "BOAT",
   "one_line": "Dali struck the Francis Scott Key Bridge, new bridge built",
   "ours": true,
@@ -8282,7 +8304,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -8292,7 +8314,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -8302,7 +8324,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -8325,7 +8347,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -8335,7 +8357,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-19T20:22:10+00:00",
+  "last_check": "2026-12-20T02:42:13+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,

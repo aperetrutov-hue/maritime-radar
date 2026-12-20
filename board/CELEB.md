@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 04:13 Vilnius
+# News board — Sun 20 Dec 04:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,14 +9,17 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 📹 **Funeral for NYC subway attack victim Jacky Liang** — Hundreds of mourners and family members gather in New York City for the funeral of chef Jacky Liang.
   - Angle: Hundreds Gather for Funeral of Chef Jacky Liang Killed in NYC Subway Attack · Show: funeral memorial footage · Next: court sentencing updates
   - 6 outlets · first report 37 h ago · YT best: FOX 5 New York 66K in 12.7h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5)
-- **67** 🇺🇸 **Chi McBride cause of death** — The cause of death was confirmed for 'Hawaii Five-0' and 'Boston Public' actor Chi McBride, who died at 66 from heart disease.
-  - Angle: Cause of Death Revealed for 'Hawaii Five-0' Star Chi McBride · Show: actor portraits
-  - 24 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
+- **67** 🇺🇸 **Chi McBride cause of death** — Official records reveal that 'Hawaii Five-0' star Chi McBride died of cardiovascular disease at the age of 66.
+  - Angle: 'Hawaii Five-0' Star Chi McBride's Cause of Death Revealed at 66 · Show: photos
+  - 26 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJuVUhFMnR5TzNPSUhrVUJjMUllVHEtdXdDYWtUN2RqUXRWMVZ4ZlBpdlhYb0FfZG9ZWGlWWVgzRE4zd05lcFNPRElJb3hwamNPS3E0eGhsU0xsT2NpVm9Mb3ZYaGJqU0ZvZHo0Wk9STjZDdnRNZ0RCc2JQU2RET1hsYk53N2dPY3hLb0QybTNLb2hKVHFONEVfWW9UTGxGVWRQQTJDU3ZqMVowa3VYMlpVeHAxendUb0l2QVhKMA?oc=5)
 - **67** 🇺🇸 **Chi McBride cause of death heart disease Hawaii Five-0** — The medical cause of death for 'Hawaii Five-0' and 'Boston Public' actor Chi McBride has been confirmed as heart disease at age 66.
   - Angle: ‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed as Heart Disease at 66 · Show: actor portraits
   - 16 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUF1TE1ueGtyNjdGQktMSURKUUpVYU9LTE5jNHNoN3oxckNUMnlpQkpGdlRlYnN6RFRmZzdCWlFLQ3hoaElKbkJ2dEk3V0hoS2hjd2FNYTV3eHVKSmJUZ1VoZXd6dlVxRWdMYlY1T2FZaXFVM0JCNEROMlhwNjZ0Y2ppUllLVWRuYjVLbmlrampiak1iTnBtYks1Q0N4WmhvU1dFQ3Zn?oc=5)
 - **67** 🇺🇸 **Don McLean American Pie singer dies at 81** — Don McLean, the iconic singer-songwriter behind 'American Pie,' has died at the age of 81.
   - Angle: Don McLean, Legendary Singer-Songwriter of 'American Pie,' Dies at 81 · Show: photos of Don McLean · Next: Public memorial service details
+  - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
+- **67** 🇺🇸 **Don McLean death at 81** — Legendary 'American Pie' singer-songwriter Don McLean has passed away at the age of 81.
+  - Angle: Don McLean, ‘American Pie’ Singer-Songwriter, Dies At 81 · Show: photos
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
 - **62** 🇺🇸 📹 **Avengers Doomsday movie reviews and release** — As 'Avengers: Doomsday' hits theaters, early reviews from critics worldwide reveal franchise-low scores alongside massive fan anticipation.
   - Angle: Global Critics Give New ‘Avengers: Doomsday’ Movie Franchise-Low Review Scores · Show: movie trailer clips and red carpet · Next: box office opening weekend results
@@ -27,12 +30,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Joy Behar leaves The View** — Joy Behar revealed plans to step down from her full-time role on 'The View' following a serious injury.
   - Angle: Joy Behar Reveals Plan to Step Down From The View · Show: photos
   - 3 outlets · first report 34 h ago · YT best: Entertainment Tonight 81K in 15.9h · [news](https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/)
-- **61** 🇺🇸 **Robert Maschio arrested domestic violence** — 'Scrubs' star Robert Maschio was arrested on suspicion of domestic violence, though the actor called the allegations salacious.
-  - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor mugshot · Next: Court arraignment
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
-- **57** 🇺🇸 **Genevieve Bujold Oscar-nominated star dies at 84** — Oscar-nominated actress Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers,' has died at the age of 84.
-  - Angle: Geneviève Bujold, Oscar-Nominated Star of 'Anne of the Thousand Days,' Dies at 84 · Show: archive photos of actress · Next: Memorial service announcements
-  - 54 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtV1JTU0ZmRjhpQlFvRkNrUTl1ZUZNTTY2U3RDNHNzNnk1Zjl0VVl0azdMYkdfZkgtNEo1c1FTUHg3dGhxSzFjMkw3ZUh4VVVaU3YtbmI4bGpNa1o5VHpxaGVueFZ6dk5ZdGtraQ?oc=5)
+- **57** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated actress Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', has died at age 84.
+  - Angle: Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84 · Show: archive photos of star · Next: Memorial service announcements
+  - 57 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGNsaEF5SERBR20xcFVHVjRYYmNIV2lGcFJ1Sm9iemhaU2hkWTRmNWFaRnYxQUpMcWltX0doRkJsTjBxbTlJQnM3MThKc3FLeWJ5czhzUV9CbjY5MGVUeURRd0ZFaWtGNnFMTTFxNlA4UnRSTXpIRkRZWnJRb0M5V1BHSk5qTDRrTEUxOERIa0daTmtSSzE1TUZfUHdOa2hpbnAw?oc=5)
 - **55** 🇺🇸 **Scrubs actor Robert Maschio domestic violence arrest** — Scrubs actor Robert Maschio was arrested in California on suspicion of domestic violence.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor mugshot photos · Next: First court appearance
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
@@ -41,25 +41,25 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
 - **55** 🇺🇸 **Scrubs actor Robert Maschio arrested** — Scrubs actor Robert Maschio was arrested on suspicion of domestic violence.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Domestic Violence Charges · Show: mugshot and photos · Next: arraignment
-  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
+  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
 - **54** 🎥 **Lagos Police Summon Burna Boy Over Viral Gun Video** — Lagos police summoned Nigerian music star Burna Boy for questioning following a viral video showing him with a suspected firearm during a street clash.
   - Angle: Lagos Police Summon Burna Boy Over Viral Video Showing Him With a Gun · Show: viral street clash video · Next: police questioning appearance
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2xud2ktR0s5SmhrMmlBUUtiM3Q4S1BDVjJmUXp0VFdjTWtONFVIZ3p5OWhuUjNZSlBXeFBBdU1tMEIwdm1LMkFvLWV0Z3k0dzRLWks1elVxcGlQR2R5bWNCVEVXNGhrQWFxQTNUaWFfMjNnMnMwZVlLUXlDS0kzd1pYQlpnSHVqclZNbE12aXBQRWxWWE1yMnRKMDFnZ1dCVnoxMnZuOVdBbEFya1NzcnFpaGs1ajN5MWJwVkdvTVFzUTJ4TUE?oc=5)
 - **51** 🇺🇸 **Genevieve Bujold death at 84** — Oscar-nominated Canadian actor Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dies at age 84.
   - Angle: Geneviève Bujold, star of 'Anne of the Thousand Days' and 'Dead Ringers', dead at 84 · Show: archive movie portrait photos · Next: Memorial service announcements
-  - 26 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
+  - 26 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVhRZHp6dUloc3VuWHl1MTFka05QWkVZVUhTSkhybmRrWXhrRzNfeE80bk1pcF9YcE51N2gwbVJFdExsdndUdTgyVnhJRThQbTFzYXA1anoza1YtNGVoR2ExUkxVZUlxVG1DZm43M1hNU3duUEt2cl9FQTA5c3hnZGtmblJiN2t2ck1wa1luazh6R0YyV2ZZQlVyeFNHNzFPUWFNNzhSWDZNR2Vn?oc=5)
 - **51** 🇺🇸 **Nicole Cerro death** — Blue Bloods makeup artist Nicole Cerro has died at age 37 following a battle with breast cancer, prompting tributes from Donnie Wahlberg and other stars.
   - Angle: Donnie Wahlberg Mourns Death Of Blue Bloods Makeup Artist Nicole Cerro · Show: photos of makeup artist
-  - 3 outlets · first report 34 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
+  - 3 outlets · first report 35 h ago · [news](https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/)
 - **51** 🇺🇸 **Pat Vegas death at 85** — Pat Vegas, founder and bassist of the Native American rock band Redbone, passes away at the age of 85.
   - Angle: Pat Vegas Dies: Redbone ‘Come and Get Your Love’ Singer Was 85 · Show: archive photos
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMlVtcWpUbFh2SWNFUjAyQ3FpZXRKVlJoQjZiZjM4WVNLdk1lTDV5MG1iUjhWYm5yUDJvRmM2R25abzJyZXZHZWFMMEl2WnNQWURfbW1KMHJGcGhEVk1TOXJraFd4dw?oc=5)
 - **49** **Geneviève Bujold dies at 84** — Oscar-nominated actress Geneviève Bujold, celebrated for her role in 'Anne of the Thousand Days,' has died at age 84.
   - Angle: Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84 · Show: film stills and photos · Next: Memorial details
-  - 53 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnR2XzVKLW9jQm9aTTRJNGZSTHRCOWhDYjdob2tMUnJVTEROX3FLVlJVbW5nWVRwV2dnWncwc3Z4bTVFam9CN0lsd3llUnZmbHo1Y2U4UHhqaEN5c1o3bTl6YXBUWTlQeERFTVZXc1gtUm9YZTRXeVkwQ0JJdGg5TnFmaWtRSDc2UnU5bXBvRnBDeEplaEpFQkd6dExvMjR3RWlZYlUxNGdPYUgyNS1GNEdQdzZGMzJQQmhZaWU1cGV3SUFyU0lvRjNn?oc=5)
+  - 53 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnR2XzVKLW9jQm9aTTRJNGZSTHRCOWhDYjdob2tMUnJVTEROX3FLVlJVbW5nWVRwV2dnWncwc3Z4bTVFam9CN0lsd3llUnZmbHo1Y2U4UHhqaEN5c1o3bTl6YXBUWTlQeERFTVZXc1gtUm9YZTRXeVkwQ0JJdGg5TnFmaWtRSDc2UnU5bXBvRnBDeEplaEpFQkd6dExvMjR3RWlZYlUxNGdPYUgyNS1GNEdQdzZGMzJQQmhZaWU1cGV3SUFyU0lvRjNn?oc=5)
 - **49** 🇺🇸 **Landman season 3 cast changes** — Landman Season 3 officially confirms star-studded cast changes with Tommy Norris facing a new rival.
   - Angle: Landman Season 3 Officially Confirms Major Cast Changes · Show: cast photos
-  - 3 outlets · first report 10 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
+  - 3 outlets · first report 11 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
 - **49** 🇺🇸 **Sia awards Survivor castaway** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: show photos
   - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
