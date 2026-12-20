@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -226,6 +226,11 @@
    "conf": 85,
    "reason": "Discusses ships and crews stuck in the Persian Gulf amid regional security tensions and conflicts.",
    "title": "Op-Ed: Who Will Sail the Ships Out of the Persian Gulf?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "What We Know About the Drone Attacks on Three Ships Off Romania"
   }
  ],
  "items": [
