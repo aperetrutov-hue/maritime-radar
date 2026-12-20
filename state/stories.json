@@ -7956,33 +7956,48 @@
  "coast-guard-cocaine-seizure-pacific": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T01:04:58+00:00",
+  "brk_score": 62,
   "first_seen": "2026-12-19T22:28:52+00:00",
   "headlines": [
-   "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation"
+   "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
+   "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-19T22:28:52+00:00",
+  "last_seen": "2026-12-20T01:04:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGhPSmFpMllvRGZHSW1qd2NPVlBFbVMwb1V6V3JIV0NwemJOaU9lUEZRc3JXMUQzaGhvQy1rclFCTVJRRVBob0tCbXdVcGw1aHlKbzAteUdxSjMtVHJQUUdfZUdmU2sxZDVzYTU5bGR0dnNCT3VHck12V0tXSDBmbmw2RWc5S25LMGhNRGNCdV9HbjdHQUJyNUJmMnR4VE43cW5GalBCem96U1gtLTRiSmZyNGxkcGt4UVFxSlRmWk9ZU1BJZjBtVjZNaw?oc=5",
-   "published": "2026-12-19T16:24:50+00:00",
-   "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation"
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNEdNTWcxbTFhZXBQQVZqWXpBTE9TVzJvT3V2YWwxU2RpeUk3bWtxdVhhN1lMTFNBWF9sRElSQmNXS0d4NGE4bVpDUTZ2cXc2WGJ1cmFMbXNueGlnaWxpcVBUeDZDUE56Q0FVd3YtMGpuZjctVDdwdjZZMG8wQUl1QTRqdnJUc1ltQUxaWmJQcVJVeHhpUFg0OGRHU1psdmxmY2c3T1RPOTE4NW5fWXFDRnl5YUVqSWFoSWxNTUQzeUZNLXpqeWdaaE1ITUpTVVVNaDZObw?oc=5",
+   "published": "2026-12-20T00:55:00+00:00",
+   "title": "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGhPSmFpMllvRGZHSW1qd2NPVlBFbVMwb1V6V3JIV0NwemJOaU9lUEZRc3JXMUQzaGhvQy1rclFCTVJRRVBob0tCbXdVcGw1aHlKbzAteUdxSjMtVHJQUUdfZUdmU2sxZDVzYTU5bGR0dnNCT3VHck12V0tXSDBmbmw2RWc5S25LMGhNRGNCdV9HbjdHQUJyNUJmMnR4VE43cW5GalBCem96U1gtLTRiSmZyNGxkcGt4UVFxSlRmWk9ZU1BJZjBtVjZNaw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNEdNTWcxbTFhZXBQQVZqWXpBTE9TVzJvT3V2YWwxU2RpeUk3bWtxdVhhN1lMTFNBWF9sRElSQmNXS0d4NGE4bVpDUTZ2cXc2WGJ1cmFMbXNueGlnaWxpcVBUeDZDUE56Q0FVd3YtMGpuZjctVDdwdjZZMG8wQUl1QTRqdnJUc1ltQUxaWmJQcVJVeHhpUFg0OGRHU1psdmxmY2c3T1RPOTE4NW5fWXFDRnl5YUVqSWFoSWxNTUQzeUZNLXpqeWdaaE1ITUpTVVVNaDZObw?oc=5",
   "names": [],
-  "one_line": "The Coast Guard seizes over 330,000 pounds of cocaine in a Pacific operation.",
+  "one_line": "Authorities intercepted a boat concealing drugs under Christmas lights and Santa hats off the California coast.",
   "recent": [
    {
     "published": "2026-12-19T16:24:50+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T00:55:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   },
+   {
+    "published": "2026-12-20T00:55:40+00:00",
+    "source": "NY Post tag coast-guard",
+    "trade": true
    }
   ],
-  "score": 40,
+  "score": 62,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "New York Post",
+   "NY Post tag coast-guard"
   ],
-  "title": "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
+  "title": "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
   "topic": "Coast Guard Pacific drug seizure",
   "us": true
  },
@@ -21154,6 +21169,41 @@
   "topic": "Journey drummer sudden death",
   "us": true
  },
+ "jurupa-freeway-motorcycle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T01:04:58+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-20T01:04:58+00:00",
+  "headlines": [
+   "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T01:04:58+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONk1TRE1ZTkRXMldkdDRQTnhJN0VSR0N3Sy04eTdhWGZxQW9tUGdkdE90Q3ByZEZxRTFmcjAycUxBcTJxdzE2UjVLb1JXNVlZRS1GajdtX3J2U1NEQ3lOdUtFb0M2bV9sb3dpb3d0QUJ1MmJxd2Nrd0RUMjQ0Ym4wMlppeUEwVUo1T3FFWDc2SFdrUzZfZ29zdnkwR2tKSUUtc3JJUTJhN2wxWXFJdXdLWDdIbUw1RjIz?oc=5",
+   "published": "2026-12-19T20:07:05+00:00",
+   "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONk1TRE1ZTkRXMldkdDRQTnhJN0VSR0N3Sy04eTdhWGZxQW9tUGdkdE90Q3ByZEZxRTFmcjAycUxBcTJxdzE2UjVLb1JXNVlZRS1GajdtX3J2U1NEQ3lOdUtFb0M2bV9sb3dpb3d0QUJ1MmJxd2Nrd0RUMjQ0Ym4wMlppeUEwVUo1T3FFWDc2SFdrUzZfZ29zdnkwR2tKSUUtc3JJUTJhN2wxWXFJdXdLWDdIbUw1RjIz?oc=5",
+  "names": [],
+  "one_line": "A motorcyclist suffered major injuries in a collision on the 60 Freeway in Jurupa.",
+  "recent": [
+   {
+    "published": "2026-12-19T20:07:05+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa",
+  "topic": "Jurupa freeway motorcycle collision",
+  "us": true
+ },
  "kabul-futsal-players-traffic-accident": {
   "alerted": null,
   "big_sent": false,
@@ -25382,15 +25432,15 @@
   "eff": 52,
   "first_seen": "2026-12-18T15:03:28+00:00",
   "headlines": [
-   "Indian Navy Intercepts Drug Vessel off Mauritius; 4 Pakistanis Aboard",
    "INS Ikshak and P-8I aircraft help Mauritius record biggest maritime Crystal Meth bust in Indian Ocean",
    "India Helps Mauritius Seize 360 Kg of Meth in Record Maritime Drug Bust",
    "India-Mauritius Operation Seizes Drugs Worth Rs. 1,050 Crore",
    "​Indian Navy and Mauritius Coast Guard seize Rs 1,054 crore drugs in Indian Ocean",
-   "India and Mauritius conduct major operation seizing drugs worth 1050 crore rupees"
+   "India and Mauritius conduct major operation seizing drugs worth 1050 crore rupees",
+   "India-Mauritius joint operation leads to Rs 500 crore drug bust in Indian Ocean; 4 Pak nationals caught"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T00:45:31+00:00",
+  "last_seen": "2026-12-20T01:04:58+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2NNNFlzUGxQd2NqZXdVcHBBaGNOTllhMG9xTmh3bmZRVGRhZTJQdVdZYnF0UzRQRTctVzZ1clZPdnlYcnVBLVo3NEFUYW0wMXdBcl9Sa3lObUhjWXVPcmF6dTRacVYwbGJCLTVTSU9NNFcxNUFycV9Nc1g2RHVTbXZlOGtsR0QtcExLQVQtNGZEb0U2NFVrSkJBYXVYeE0?oc=5",
    "published": "2026-12-19T15:24:24+00:00",
@@ -25435,7 +25485,8 @@
    "Dainik Jagran MP CG",
    "INDToday",
    "The 420.in",
-   "Zoom News"
+   "Zoom News",
+   "Moneycontrol.com"
   ],
   "title": "India & Mauritius catch 4 Pakistanis, 5 Iranians with drugs worth Rs 500 crore; Indian Navy's P-8I aircraf",
   "topic": "Indian Navy crystal meth seizure",

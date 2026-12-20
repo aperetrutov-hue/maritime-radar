@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [],
  "blocked": [
   {
@@ -164,6 +164,27 @@
    "score": 30,
    "story": "sri-lanka-navy-drug-smuggling-operation",
    "title": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "jurupa-freeway-motorcycle-collision",
+   "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "India-Mauritius joint operation leads to Rs 500 crore drug bust in Indian Ocean; 4 Pak nationals caught",
    "us": false
   }
  ],
