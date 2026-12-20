@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 158,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Nato fighter jets scrambled to shoot down drone in Romania as Putin accused of reckless new escalation over ship blitz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania condemns latest drone attacks on commercial ships in its Black Sea waters 2026"
   }
  ],
  "items": [
@@ -950,6 +955,20 @@
    "score": 0,
    "story": "7bd6d84b707e",
    "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 100,
+   "story": "dali-key-bridge",
+   "title": "2 foreign companies, supervisor indicted in Baltimore bridge crash as $2.5B settlement reached with state of Maryland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "police-investigating-reece-walsh",
+   "title": "Police investigating Reece Walsh over alleged petrol station scuffle",
    "us": false
   }
  ],
