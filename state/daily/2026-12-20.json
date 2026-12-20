@@ -1,5 +1,5 @@
 {
- "ai_calls": 209,
+ "ai_calls": 210,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Romania Says Russia Is Targeting Ships in Black Sea Drone Attacks"
+  },
+  {
+   "conf": 90,
+   "reason": "U.S. military boat strike and counter-narcotics armed operation in the Caribbean",
+   "title": "U.S. military says it killed four more people in Caribbean boat strike"
   }
  ],
  "items": [
@@ -1198,6 +1203,48 @@
    "story": "coast-guard-illegal-charter-hallandale",
    "title": "Coast Guard terminates illegal charter voyage in violation of COTP Order near Hallandale Beach",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "century-of-heavy-lifting-afloat",
+   "title": "Keeping a century of heavy lifting afloat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "greenpeace-kairos-tanker-burgas-bay",
+   "title": "Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "atlanta-lift-assistance-incident",
+   "title": "Person needing lift assist at apartment in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "jessamine-county-fatal-crash",
+   "title": "2 dead, 3 seriously injured in Jessamine County crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dharbandora-car-tanker-collision",
+   "title": "Tanker Tank Breaks Loose in Dharbandora, Injuring Three After Car Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deep-sea-robots-abyss-discovery",
+   "title": "When deep sea robots descended into the abyss, where life was expected to struggle, scientists were amazed at what it found",
+   "us": false
   }
  ],
  "morning_sent": true,

@@ -448,40 +448,6 @@
   "topic": "Aganan Flyover southbound lane",
   "us": false
  },
- "ai-chatbot-hiker-rescues": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-13T15:49:05+00:00",
-  "headlines": [
-   "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T15:49:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVjZXdS1RdU5URjZqNnQxaUlxZ0pxWWVpU29scmltbEJmWnB4VXNwSGptaUtKbW5vRG9fcEJNSVJPa3Y2Wk1UcXpvWmlQSW05VVZUTDZsUXFLN1BqZWQ3ZGRaSWhCWXoyT1FQQzZOVkk4RVk2eGxCUHhycw?oc=5",
-   "published": "2026-12-13T15:23:00+00:00",
-   "title": "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVjZXdS1RdU5URjZqNnQxaUlxZ0pxWWVpU29scmltbEJmWnB4VXNwSGptaUtKbW5vRG9fcEJNSVJPa3Y2Wk1UcXpvWmlQSW05VVZUTDZsUXFLN1BqZWQ3ZGRaSWhCWXoyT1FQQzZOVkk4RVk2eGxCUHhycw?oc=5",
-  "names": [],
-  "one_line": "Search teams report an increase in rescues of hikers who planned routes using AI chatbots.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:23:00+00:00",
-    "source": "Wisevoter",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Wisevoter"
-  ],
-  "title": "Search Teams Report Rising Rescues of Hikers Who Planned Routes With AI Chatbots",
-  "topic": "AI chatbot hiker rescues",
-  "us": true
- },
  "ai-locate-british-shipwreck": {
   "alerted": null,
   "big_sent": false,
@@ -2070,6 +2036,33 @@
   "started": "2026-07-15T07:00:00+00:00",
   "title": "Luxury Cruise Ship Asuka II Drifts at Sea After Fire",
   "topic": "Asuka II engine room fire",
+  "us": true
+ },
+ "atlanta-lift-assistance-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T15:53:57+00:00",
+  "headlines": [
+   "Person needing lift assist at apartment in Atlanta, Atlanta GA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T15:53:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVpKRlZBdFdxX3JicmNENGUyWFNlTVdtdlVMWHdNZHRmemhGREhPcmpvWGh6UUp3SkMwRmJFZDNYZlRlWG5lbEx0SE9pSGt6NjBUMTg0T2xFTFpzMldWX2d2ejVlTzNFanZ0OWpIYkx6dXVPZVlEZnZmRWxjS0hRZGdqZzhzX0V6YXRfRkthOFFRUnNiR3BtU0tzYUVqTlJxNDRDWkpQY2VRQi10UGlLRjVUVkZrcms2MVpv?oc=5",
+   "published": "2026-12-20T01:06:40+00:00",
+   "title": "Person needing lift assist at apartment in Atlanta, Atlanta GA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVpKRlZBdFdxX3JicmNENGUyWFNlTVdtdlVMWHdNZHRmemhGREhPcmpvWGh6UUp3SkMwRmJFZDNYZlRlWG5lbEx0SE9pSGt6NjBUMTg0T2xFTFpzMldWX2d2ejVlTzNFanZ0OWpIYkx6dXVPZVlEZnZmRWxjS0hRZGdqZzhzX0V6YXRfRkthOFFRUnNiR3BtU0tzYUVqTlJxNDRDWkpQY2VRQi10UGlLRjVUVkZrcms2MVpv?oc=5",
+  "names": [],
+  "one_line": "Emergency responders provided a lift assist at an Atlanta apartment.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Person needing lift assist at apartment in Atlanta, Atlanta GA",
+  "topic": "Patient lift assistance Atlanta",
   "us": true
  },
  "atlantis-submarines-barbados-anniversary": {
@@ -6533,6 +6526,39 @@
   "topic": "Central America geography reference",
   "us": false
  },
+ "century-of-heavy-lifting-afloat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T15:53:57+00:00",
+  "headlines": [
+   "Keeping a century of heavy lifting afloat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T15:53:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMldkNTRmZkdKa2NWSldpS0tiM3pqUG15M1g5MENDYk5PVWd5RjdVYl9kZ3YzSzNJclc5ZGtVR2Y5NEVsZlFpejhYUlBSejlGbDY5WjNiY2RIdkxCVGt1TmhyaHBRTkEydnhXRkRCSVdsbUJ2U2RCeGtleHFkejhEbHpLUTFCUGc?oc=5",
+   "published": "2026-12-20T15:00:00+00:00",
+   "title": "Keeping a century of heavy lifting afloat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMldkNTRmZkdKa2NWSldpS0tiM3pqUG15M1g5MENDYk5PVWd5RjdVYl9kZ3YzSzNJclc5ZGtVR2Y5NEVsZlFpejhYUlBSejlGbDY5WjNiY2RIdkxCVGt1TmhyaHBRTkEydnhXRkRCSVdsbUJ2U2RCeGtleHFkejhEbHpLUTFCUGc?oc=5",
+  "names": [],
+  "one_line": "An exploration into a century of maintaining heavy-lifting vessels afloat.",
+  "recent": [
+   {
+    "published": "2026-12-20T15:00:00+00:00",
+    "source": "The Post NZ",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Post NZ"
+  ],
+  "title": "Keeping a century of heavy lifting afloat",
+  "topic": "Heavy lifting maritime history",
+  "us": false
+ },
  "cessna-172-strikes-deer": {
   "alerted": null,
   "big_sent": false,
@@ -10993,6 +11019,39 @@
   "topic": "Submarine management video game",
   "us": false
  },
+ "deep-sea-robots-abyss-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T15:53:57+00:00",
+  "headlines": [
+   "When deep sea robots descended into the abyss, where life was expected to struggle, scientists were amazed at what it found"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T15:53:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XQ3d6YkJFUzRrSjVWS0xuNS1IWmpiaEtwa0QzUG9NNk1uU2NydWlDVmpLZnIwS0tMOG5fTVRDbm1wYVo2WWZtN0tjYmU2akhLVGF4ZExnY3h3Nml6TmVhUkp1Qm1XSXBTbUl6dGVjb2h3TkU2YkcxaWhYNmJsUmc?oc=5",
+   "published": "2026-12-20T10:12:08+00:00",
+   "title": "When deep sea robots descended into the abyss, where life was expected to struggle, scientists were amazed at what it found"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XQ3d6YkJFUzRrSjVWS0xuNS1IWmpiaEtwa0QzUG9NNk1uU2NydWlDVmpLZnIwS0tMOG5fTVRDbm1wYVo2WWZtN0tjYmU2akhLVGF4ZExnY3h3Nml6TmVhUkp1Qm1XSXBTbUl6dGVjb2h3TkU2YkcxaWhYNmJsUmc?oc=5",
+  "names": [],
+  "one_line": "Scientists discuss surprising discoveries made by deep-sea robots exploring the abyss.",
+  "recent": [
+   {
+    "published": "2026-12-20T10:12:08+00:00",
+    "source": "BBC Wildlife Magazine",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "BBC Wildlife Magazine"
+  ],
+  "title": "When deep sea robots descended into the abyss, where life was expected to struggle, scientists were amazed at what it found",
+  "topic": "Deep sea robots abyss discovery",
+  "us": false
+ },
  "deepocean-charters-subsea-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -11242,18 +11301,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T07:15:44+00:00",
+  "brk_at": "2026-12-20T15:53:57+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-20T07:15:44+00:00",
   "headlines": [
-   "Three injured after car hits tanker lying on highway in Dharbandora"
+   "Three injured after car hits tanker lying on highway in Dharbandora",
+   "Tanker Tank Breaks Loose in Dharbandora, Injuring Three After Car Crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T07:15:44+00:00",
+  "last_seen": "2026-12-20T15:53:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFdNY2puRnBNS2s5eHVnbnJpbXZNUWZmZGdDekhTWTU3NUpDRWNyeEVlRGN3UWwyTjlGVGRjNTh5Sl9aaFhUZlJha0ZoN1NhSTFjaTZubU1jMFRoRW1HSUZwcGI3R1g1VHhnMS1TVUpya1RnMlludjVtb0hVMTlhMDdfUF9EWkxOSVZsWGdJbkZjaXZMNnJuYkttSjZjMTFfS0VENEJ6cFhrZ2xtb0pBeHZB?oc=5",
-   "published": "2026-12-20T06:18:04+00:00",
-   "title": "Three injured after car hits tanker lying on highway in Dharbandora"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUG5QTjBBVGp0R0JqTU5hQUV2SEpXQU1GaUVRbk05VnZXaFgtZ3ZSVkR3eWJidW00V1ZpRDE0RW1HRHJJWFk0WlF1Qk9QcFlwZzh3NXAwWElVNDRWTktSLXpIXzB1Y3JWVlcwb3BWenpBX2dGd3BSZ3lCWkdHN3hwUjFqYWxURnB1TkJIc3p1UTJtWTlqRkc2MUE1OEt0UG9LakduVUVMYkpodWs?oc=5",
+   "published": "2026-12-20T15:33:26+00:00",
+   "title": "Tanker Tank Breaks Loose in Dharbandora, Injuring Three After Car Crash"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFdNY2puRnBNS2s5eHVnbnJpbXZNUWZmZGdDekhTWTU3NUpDRWNyeEVlRGN3UWwyTjlGVGRjNTh5Sl9aaFhUZlJha0ZoN1NhSTFjaTZubU1jMFRoRW1HSUZwcGI3R1g1VHhnMS1TVUpya1RnMlludjVtb0hVMTlhMDdfUF9EWkxOSVZsWGdJbkZjaXZMNnJuYkttSjZjMTFfS0VENEJ6cFhrZ2xtb0pBeHZB?oc=5",
   "names": [],
@@ -11263,11 +11323,17 @@
     "published": "2026-12-20T06:18:04+00:00",
     "source": "The Goan",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T15:33:26+00:00",
+    "source": "www.heraldgoa.in",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "The Goan"
+   "The Goan",
+   "www.heraldgoa.in"
   ],
   "title": "Three injured after car hits tanker lying on highway in Dharbandora",
   "topic": "Car tanker highway collision",
@@ -15972,6 +16038,43 @@
   "title": "NTSB says jet dropped 50,000 feet per minute before Greenacres crash",
   "topic": "Greenacres jet crash NTSB report",
   "us": true
+ },
+ "greenpeace-kairos-tanker-burgas-bay": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T15:53:57+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-20T15:53:57+00:00",
+  "headlines": [
+   "Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T15:53:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTNyRFpMNzJ2QXVqc3VtNkh4NzFBOGpxNDlFYjNTWE1obVg5MjlsdDhOMmhycERFOWN4QnZKY1VxLTNYUmJ5US1yd2tJOUs1dWZjMmJPWktESDhSVVNGRkRNSXNRTUU4Mmc1bzh5VE1MdXYtWDBPQ00zSTRHcEh2eUhOdUZZUjdQcUFWcGp2ZERmbXdMdTRueU9Md1JwR1JNRVpZXzFVc09qSDNqeUFVb0lpYXI0MU40YVJWRmJuWmdLR1dnR0lETENicw?oc=5",
+   "published": "2026-12-20T11:58:24+00:00",
+   "title": "Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTNyRFpMNzJ2QXVqc3VtNkh4NzFBOGpxNDlFYjNTWE1obVg5MjlsdDhOMmhycERFOWN4QnZKY1VxLTNYUmJ5US1yd2tJOUs1dWZjMmJPWktESDhSVVNGRkRNSXNRTUU4Mmc1bzh5VE1MdXYtWDBPQ00zSTRHcEh2eUhOdUZZUjdQcUFWcGp2ZERmbXdMdTRueU9Md1JwR1JNRVpZXzFVc09qSDNqeUFVb0lpYXI0MU40YVJWRmJuWmdLR1dnR0lETENicw?oc=5",
+  "names": [
+   "Kairos"
+  ],
+  "one_line": "Greenpeace activists painted slogans on the Kairos tanker in Burgas Bay.",
+  "recent": [
+   {
+    "published": "2026-12-20T11:58:24+00:00",
+    "source": "БТА",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "БТА"
+  ],
+  "title": "Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay",
+  "topic": "Greenpeace protests Kairos tanker",
+  "us": false
  },
  "greenwell-springs-road-crash": {
   "alerted": null,
@@ -20813,6 +20916,41 @@
   "topic": "Tanker explosion police investigation",
   "us": true
  },
+ "jessamine-county-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T15:53:57+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-20T15:53:57+00:00",
+  "headlines": [
+   "2 dead, 3 seriously injured in Jessamine County crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T15:53:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2IzbFF6UV9JQVRpb09kM2Z2S2JZRVVIdnVlalFWdjRYUkVlejNURWNySmp3a3BXSEl4ZW0wdGZuRWhOZ2RsUERCdUZYVlF2UlNJeTN5d09QRUNxM2cwSnVZTFUtdXpJbzFQS1hoMFZzNGMyZHNoZ2E1X3R5MXhMMkFKWnlVVlFpQUtZZGg0dnFBU2EzRDZpZUtrX3RuY0N1S3huSVgzM1BTeDRERTF3?oc=5",
+   "published": "2026-12-20T14:44:30+00:00",
+   "title": "2 dead, 3 seriously injured in Jessamine County crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2IzbFF6UV9JQVRpb09kM2Z2S2JZRVVIdnVlalFWdjRYUkVlejNURWNySmp3a3BXSEl4ZW0wdGZuRWhOZ2RsUERCdUZYVlF2UlNJeTN5d09QRUNxM2cwSnVZTFUtdXpJbzFQS1hoMFZzNGMyZHNoZ2E1X3R5MXhMMkFKWnlVVlFpQUtZZGg0dnFBU2EzRDZpZUtrX3RuY0N1S3huSVgzM1BTeDRERTF3?oc=5",
+  "names": [],
+  "one_line": "A car crash in Jessamine County results in fatalities and serious injuries.",
+  "recent": [
+   {
+    "published": "2026-12-20T14:44:30+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "2 dead, 3 seriously injured in Jessamine County crash",
+  "topic": "Jessamine County car crash",
+  "us": true
+ },
  "jetstar-plane-runway-van": {
   "alerted": null,
   "big_sent": false,
@@ -24799,44 +24937,6 @@
   ],
   "title": "Margaritaville’s Largest Ship Beachcomber Crosses Atlantic After Belfast Makeover",
   "topic": "Margaritaville at Sea makeover",
-  "us": true
- },
- "margaritaville-at-sea-beachcomber-miami": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-13T01:29:16+00:00",
-  "headlines": [
-   "Margaritaville at Sea Beachcomber Leaves Shipyard Ahead of Miami Debut",
-   "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T15:49:05+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17048-margaritaville-at-sea-beachcomber-ship-departs-belfast-after-refit",
-   "published": "2026-12-13T15:49:05+00:00",
-   "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff"
-  },
-  "link": "https://www.cruisemapper.com/news/17048-margaritaville-at-sea-beachcomber-ship-departs-belfast-after-refit",
-  "names": [
-   "Beachcomber"
-  ],
-  "one_line": "The Margaritaville at Sea Beachcomber ship departs Belfast following a £40M refit at Harland and Wolff.",
-  "recent": [
-   {
-    "published": "2026-12-13T15:49:05+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Industry News",
-   "CruiseMapper cruise news"
-  ],
-  "title": "Margaritaville at Sea Beachcomber ship departs Belfast after £40M refit at Harland and Wolff",
-  "topic": "Margaritaville at Sea Beachcomber shipyard departure",
   "us": true
  },
  "marietta-fiery-i75-crash": {
@@ -29463,42 +29563,6 @@
   "title": "News - Dark spots in Norwegian salmon fillets decline",
   "topic": "Norwegian salmon fillet quality",
   "us": false
- },
- "norwegian-star-antarctica-cruise-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-13T15:49:05+00:00",
-  "headlines": [
-   "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T15:49:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFM1WjA0UjBjaWp3aV83UWp6WnpXc1JtZFBOcWhIWU1IVW1wN2FnOUppV3AwWkJDX3lJOVV6UnhmNFVTZzVfTnlxeF9tdi1kalFTdnhJYkNhWVVvczlseGZDTTFvT3NWZlo5eU9Hd2JvWDhhR3Y1c3BEUFJjcVlhSnJGYzR0STZHUnB3eDRYNVdYRmtFeTNObUtDNA?oc=5",
-   "published": "2026-12-13T13:19:12+00:00",
-   "title": "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFM1WjA0UjBjaWp3aV83UWp6WnpXc1JtZFBOcWhIWU1IVW1wN2FnOUppV3AwWkJDX3lJOVV6UnhmNFVTZzVfTnlxeF9tdi1kalFTdnhJYkNhWVVvczlseGZDTTFvT3NWZlo5eU9Hd2JvWDhhR3Y1c3BEUFJjcVlhSnJGYzR0STZHUnB3eDRYNVdYRmtFeTNObUtDNA?oc=5",
-  "names": [
-   "Norwegian Star"
-  ],
-  "one_line": "An article discusses whether the Norwegian Star's 2028 Antarctica cruise includes landings.",
-  "recent": [
-   {
-    "published": "2026-12-13T13:19:12+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "deeparrival.com"
-  ],
-  "title": "Does Norwegian Star’s 2028 Antarctica Cruise Include Landings?",
-  "topic": "Norwegian Star Antarctica cruise itinerary",
-  "us": true
  },
  "norwegian-sun-final-us-season": {
   "alerted": null,
@@ -35174,42 +35238,6 @@
   "topic": "Cargo ships sink near Romania",
   "us": false
  },
- "romblon-sea-turtle-deaths": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-13T03:34:52+00:00",
-  "headlines": [
-   "One Pawikan Initiative seeks probe into deaths of over 70 sea turtles in Romblon",
-   "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T15:49:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3E0OWp0UVdZM3lGYW43NWNNLVlXS2cxSEdoMjE0ZVNPRGJIVU04UWpCMnR0VFRKdkZpdDdLel9WeE5DSFlrNlVndnU4M09XRUZMTzJxRk9VZnBBdC0tb21xbldQZXhnZnd2Ujk0bTlENC1fdEpVeWx0ZlVhWVp2MzV6aUFSUG9yWHBUUmxVZDhsb3MwMkxIWC1ZbzhzbnJLTjZHRkdwd3B1YWI4T2pjRTFQWHE0TDdRaE9WV3Bwek40MmZpRUN4ay0xcC1MLTA?oc=5",
-   "published": "2026-12-13T06:10:56+00:00",
-   "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3E0OWp0UVdZM3lGYW43NWNNLVlXS2cxSEdoMjE0ZVNPRGJIVU04UWpCMnR0VFRKdkZpdDdLel9WeE5DSFlrNlVndnU4M09XRUZMTzJxRk9VZnBBdC0tb21xbldQZXhnZnd2Ujk0bTlENC1fdEpVeWx0ZlVhWVp2MzV6aUFSUG9yWHBUUmxVZDhsb3MwMkxIWC1ZbzhzbnJLTjZHRkdwd3B1YWI4T2pjRTFQWHE0TDdRaE9WV3Bwek40MmZpRUN4ay0xcC1MLTA?oc=5",
-  "names": [],
-  "one_line": "More than 70 dead sea turtles were found in Romblon, prompting environmental concerns.",
-  "recent": [
-   {
-    "published": "2026-12-13T06:10:56+00:00",
-    "source": "ABS-CBN",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Howl.Link",
-   "ABS-CBN"
-  ],
-  "title": "'Napakalaking dagok sa environment': More than 70 sea turtles found dead in Romblon",
-  "topic": "Sea turtle deaths in Romblon",
-  "us": false
- },
  "rotor-act-congress-passage": {
   "alerted": null,
   "big_sent": false,
@@ -36342,40 +36370,6 @@
   "title": "SANMAR Delivers Two Newbuild Tugs to RIMORCHIATORI NAPOLETANI",
   "topic": "Sanmar delivers new tugs to Italy",
   "us": false
- },
- "santa-monica-10-freeway-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-13T15:49:05+00:00",
-  "headlines": [
-   "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T15:49:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1lFN0NoTkZkeHM1SG9BZlgyOHdyY2FwMTVWdnFRZ2c2SUNPT3luZFRjdFl2OGl5S3g5RVVSanpIQU9MM3FDSk1CdF9DNzVlZ2FyRl9nZmd6eHBYMGpkWGd4aWEyRXhyYkNTT0dzX092aGM4ckJMRi0walFUWEkyTzV0c1NVVjZvV2w5UVVWTTM0RWFqaUEzVzJpZ3VoVk5DdWxucVFvQUtTR2dWcDY3OXlJMG0wWEpLVmlOTTNyU3pfaFczY0ZrbjlGTXhXcHh4VUlMblNwTjBrZXdZMUxJ?oc=5",
-   "published": "2026-12-13T14:33:16+00:00",
-   "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1lFN0NoTkZkeHM1SG9BZlgyOHdyY2FwMTVWdnFRZ2c2SUNPT3luZFRjdFl2OGl5S3g5RVVSanpIQU9MM3FDSk1CdF9DNzVlZ2FyRl9nZmd6eHBYMGpkWGd4aWEyRXhyYkNTT0dzX092aGM4ckJMRi0walFUWEkyTzV0c1NVVjZvV2w5UVVWTTM0RWFqaUEzVzJpZ3VoVk5DdWxucVFvQUtTR2dWcDY3OXlJMG0wWEpLVmlOTTNyU3pfaFczY0ZrbjlGTXhXcHh4VUlMblNwTjBrZXdZMUxJ?oc=5",
-  "names": [],
-  "one_line": "Authorities identify a woman killed in a four-vehicle crash on the 10 Freeway in Santa Monica.",
-  "recent": [
-   {
-    "published": "2026-12-13T14:33:16+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Authorities identify 57-year-old woman killed in four-vehicle crash on the 10 Freeway in Santa Monica",
-  "topic": "Santa Monica freeway crash",
-  "us": true
  },
  "santa-monica-missing-au-pair": {
   "alerted": null,
